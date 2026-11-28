@@ -1,6 +1,6 @@
 ---
 status: Proposed
-title: A monitor that hears only of problems cannot tell nothing wrong from going unreported or going well
+title: Problem-monitor silence confounds three states
 statement: >-
   An organization that learns of its state only through reports of problems
   receives the same silence when nothing is wrong, when problems go
@@ -46,7 +46,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmpndl8b CLAIM-tmp0978f CLAIM-897 CLAIM-361 QUESTION-063 SYNTHESIS-tmplyx8o SYNTHESIS-tmp4fkt7 — Proposed or new; the premises, a neighbour, and the accounts this joins, filed or noted in the filing of 2026-11-28 -->
 
-# CLAIM-tmpofbt1: A monitor that hears only of problems cannot tell nothing wrong from going unreported or going well
+# CLAIM-tmpofbt1: Problem-monitor silence confounds three states
 
 ## The derivation
 

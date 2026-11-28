@@ -1,6 +1,6 @@
 ---
 status: Proposed
-title: An engineered food and an engagement-optimized feed capture precedence by one mechanism at two scales
+title: Food and feed capture precedence alike
 statement: >-
   A food reformulated against sales and a feed ranked against engagement
   capture an organization's regulatory precedence by one mechanism, once
@@ -61,7 +61,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu CLAIM-tmpoj45s TERM-tmpxp9gg CASE-tmpjq3qb QUESTION-tmpvka10 CLAIM-tmpotbk7 CLAIM-438 LEAD-tmpp01jo LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
 
-# CLAIM-tmpl6xq1: An engineered food and an engagement-optimized feed capture precedence by one mechanism at two scales
+# CLAIM-tmpl6xq1: Food and feed capture precedence alike
 
 ## The hypothesis
 
