@@ -54,22 +54,22 @@ summary: >-
   12). Both exchanges end on behavioural addiction, E1 from interoception
   and E2 from the feed; neither joins the two. It rests on A's E1 claim
   that a stimulus can capture precedence without falsifying the signals it
-  outweighs (CLAIM-tmp4l9z2), and names the optimizer in the loop as what
-  the two cases share. LEAD-tmpp01jo is its test by reading. The wording
+  outweighs ([CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md)), and names the optimizer in the loop as what
+  the two cases share. [LEAD-tmpp01jo](../leads.d/LEAD-tmpp01jo.md) is its test by reading. The wording
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu CLAIM-tmpoj45s TERM-tmpxp9gg CASE-tmpjq3qb QUESTION-tmpvka10 CLAIM-tmpotbk7 CLAIM-438 LEAD-tmpp01jo LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu TERM-tmpxp9gg CASE-tmpjq3qb CLAIM-tmpotbk7 CLAIM-438 LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
 
 # CLAIM-tmpl6xq1: Food and feed capture precedence alike
 
 ## The hypothesis
 
-At the bodily scale (CASE-tmpjq3qb), a hyper-palatable food is eaten past
-fullness while satiety signals stay accurate. CLAIM-tmp4l9z2 puts this as
+At the bodily scale ([CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md)), a hyper-palatable food is eaten past
+fullness while satiety signals stay accurate. [CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md) puts this as
 precedence captured without falsified signals. At the network scale,
-CLAIM-tmpjc2cq says a curator can shape its receivers' evaluation while
-hearing them only through behavioural proxies. CLAIM-tmp6r7lu says an
+[CLAIM-tmpjc2cq](CLAIM-tmpjc2cq.md) says a curator can shape its receivers' evaluation while
+hearing them only through behavioural proxies. [CLAIM-tmp6r7lu](CLAIM-tmp6r7lu.md) says an
 addictive disposition can be maintained partly by the feed.
 
 What the two have in common, on this hypothesis, is an optimizer in the
@@ -80,7 +80,7 @@ loop whose signal is the captured behaviour:
 
 In neither case is the signal the consummatory appraisal, so the optimizer
 selects for winning precedence, not for being liked. This is the
-wanting–liking dissociation (CLAIM-438) produced from outside the agent,
+wanting–liking dissociation ([CLAIM-438](CLAIM-438.md)) produced from outside the agent,
 by selection on wanting.
 
 ## The discriminating prediction
@@ -103,7 +103,7 @@ examples.
 
 ## Admission
 
-By discriminating prediction (ADR-075, step 5). The components leave open
+By discriminating prediction ([ADR-075](../decisions.d/ADR-075.md), step 5). The components leave open
 whether the two captures share a mechanism. The prediction above says
 which outcome goes against it.
 
@@ -114,6 +114,6 @@ which outcome goes against it.
 - Not that the optimizer intends capture. Selection on consumption is
   enough.
 - Not that the claims A made about the food industry are verified. They
-  are unread until LIT-tmppiqpu and LIT-tmp92gg9 are read.
+  are unread until [LIT-tmppiqpu](../literature.d/LIT-tmppiqpu.md) and [LIT-tmp92gg9](../literature.d/LIT-tmp92gg9.md) are read.
 
-It would join SYNTHESIS-tmpmh2jz (capture and addiction) as a component.
+It would join [SYNTHESIS-tmpmh2jz](../syntheses.d/SYNTHESIS-tmpmh2jz.md) (capture and addiction) as a component.

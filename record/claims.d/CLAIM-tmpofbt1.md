@@ -38,13 +38,13 @@ summary: >-
   "Hyper Palatable Foods Explained" and "Explain Questions Answer Game"
   and filed at the owner's request on 2026-11-28 (read-and-file step 12).
   It joins the owner's E2 U8 claim that only some processes can register
-  pleasantness (CLAIM-tmpndl8b) to A's E1 A16 identity that a count of
-  reports cannot tell fewer problems from less reporting (CLAIM-tmp0978f).
+  pleasantness ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)) to A's E1 A16 identity that a count of
+  reports cannot tell fewer problems from less reporting ([CLAIM-tmp0978f](CLAIM-tmp0978f.md)).
   Neither entry states that the two confounds are separate, or that each
   needs its own remedy. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpndl8b CLAIM-tmp0978f CLAIM-897 CLAIM-361 QUESTION-063 SYNTHESIS-tmplyx8o SYNTHESIS-tmp4fkt7 — Proposed or new; the premises, a neighbour, and the accounts this joins, filed or noted in the filing of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmpndl8b CLAIM-tmp0978f CLAIM-897 SYNTHESIS-tmplyx8o SYNTHESIS-tmp4fkt7 — Proposed or new; the premises, a neighbour, and the accounts this joins, filed or noted in the filing of 2026-11-28 -->
 
 # CLAIM-tmpofbt1: Problem-monitor silence confounds three states
 
@@ -52,8 +52,8 @@ summary: >-
 
 Take an organization whose monitor receives only reports of problems. Its
 constituents detect D problems and report each with probability p, so the
-monitor's expected reading is R = pD (CLAIM-tmp0978f). By the owner's
-E2 U8 (CLAIM-tmpndl8b), the monitor has no channel for a positive appraisal
+monitor's expected reading is R = pD ([CLAIM-tmp0978f](CLAIM-tmp0978f.md)). By the owner's
+E2 U8 ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)), the monitor has no channel for a positive appraisal
 P: every process can signal that something is wrong, but registering that
 an encounter went well needs a process of another class, which a
 problem-only monitor lacks. So R is a function of D and p alone, and P is
@@ -78,25 +78,25 @@ not four.
 
 ## Admission
 
-By derivation (ADR-075, step 5). The inference is valid and short, and no
-held claim states its conclusion. CLAIM-tmpndl8b says a problem-only monitor
-cannot characterize a pleasant stimulus. CLAIM-tmp0978f says reports cannot
+By derivation ([ADR-075](../decisions.d/ADR-075.md), step 5). The inference is valid and short, and no
+held claim states its conclusion. [CLAIM-tmpndl8b](CLAIM-tmpndl8b.md) says a problem-only monitor
+cannot characterize a pleasant stimulus. [CLAIM-tmp0978f](CLAIM-tmp0978f.md) says reports cannot
 separate a change in D from a change in p. Neither says that silence is
 compatible with all three states at once, or that the two confounds are
 independent, so that fixing one leaves the other.
 
 ## Where it meets the record
 
-- CLAIM-897 holds the evaluative-space neutral point, both channels low,
+- [CLAIM-897](CLAIM-897.md) holds the evaluative-space neutral point, both channels low,
   as "valence undefined, not neutral". This is its organizational analogue
   for the monitor. Low output on a problem-only channel is undefined as to
   the positive side, which the monitor does not have.
 - A9 §7 of the exchange "Hyper Palatable Foods Explained" says "affective
   silence is not evidence of satisfaction". That filing mapped it to
-  CLAIM-361 and to the inverse problem of QUESTION-063. This claim gives
+  [CLAIM-361](CLAIM-361.md) and to the inverse problem of [QUESTION-063](../questions.d/QUESTION-063.md). This claim gives
   the sentence its conditions.
-- It is a component for SYNTHESIS-tmplyx8o (self-correction) and
-  SYNTHESIS-tmp4fkt7 (pleasantness), neither of which yet integrates it.
+- It is a component for [SYNTHESIS-tmplyx8o](../syntheses.d/SYNTHESIS-tmplyx8o.md) (self-correction) and
+  [SYNTHESIS-tmp4fkt7](../syntheses.d/SYNTHESIS-tmp4fkt7.md) (pleasantness), neither of which yet integrates it.
 
 ## What it does not say
 
