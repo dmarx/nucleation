@@ -11,7 +11,7 @@ statement: >-
   answerability: to maintain feasible means for relevant violations to
   become knowable, contestable and correctable; it is a verdict only given
   an independently justified standard and a feasible alternative
-version: 13
+version: 15
 history:
 - version: 2
   date: '2026-11-07'
@@ -125,6 +125,17 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition or uses it as a step, in scope 11. No other
     change.
+- version: 14
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12, U9–A14, U10–A16. No other change.
+- version: 15
+  date: '2026-11-28'
+  note: >-
+    A dated note: A18 §16 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) extends the duty from criticism
+    now available to criticism still possible, filed as QUESTION-
+    tmplss33. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -194,6 +205,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-614 CLAIM-619 CLAIM-620 — filed from the same exchange, Proposed; the owner's thesis, A's companion claim and case, and the descriptive synthesis -->
 <!-- inactive-ok-file: CASE-229 ARG-055 — filed from A's review of the pull request, Proposed; the matched-harm construction and the argument from it -->
 <!-- inactive-ok-file: CLAIM-445 CLAIM-511 CLAIM-545 CLAIM-545 CLAIM-472 THEORY-145 TERM-083 QUESTION-068 — Proposed, Deferred or Superseded; components and boundaries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpfdw8i — Open or Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-624: A second-order duty of answerability
 
@@ -507,3 +519,22 @@ standing and this claim's duty as one relation seen from two ends,
 [CLAIM-1155](CLAIM-1155.md) restates this claim, and [ARG-228](../arguments.d/ARG-228.md) should conclude this
 claim's layer 6 (non-reduction) as well; that choice is set out in
 [CLAIM-1155](CLAIM-1155.md). No status change.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12, U9–A14, U10–A16
+
+<!-- inactive-ok-file: CLAIM-739 CLAIM-tmp8yofo CLAIM-tmpmrtjn — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A12 §10 (ChatGPT) cites this claim accurately and proposes a related principle, "a candidate **duty of affective answerability**": "Where an agent owes consideration to another's condition, that obligation can include maintaining adequate means through which the condition becomes recognizable and practically consequential, particularly when the agent controls the channels through which the other can communicate or seek correction." It differs from this claim in its object, a condition owed consideration rather than a violation of a justified standard, and agrees in its structure, a second-order duty to maintain the means; its clause on controlling the channels is CLAIM-739's ground of control over recourse. A14 §13 gives a normative argument for psychological safety from this claim, "The second argument need not depend on the first", and A16 §14 adds a distributive emphasis, who must bear the risk of making the organization learn its failures, which the filing of the exchange's later turns holds as CLAIM-tmp8yofo (the four burdens of correction placed on the harmed member) and CLAIM-tmpmrtjn (affective costs putting contestation out of reach). A12 §17 attributes to this claim "reflexive counter-normativity"; the record's counter-normativity of reproducing non-legibility is CLAIM-614's, on which this claim builds. A's principle is not filed as a claim of its own: it is this claim with its object widened, and the widening needs the normative premise A does not give, that the condition is owed consideration. The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U11 and A18
+
+A18 §16 says the epistemic selection of CLAIM-tmpcf3pz "deepens the
+second-order duty of answerability": "A responsible organization may need
+to preserve not only the channels through which existing criticism becomes
+available, but also the conditions under which future criticism remains
+possible." If the capacity to criticize can be lost and not restored by
+lifting a restriction (CLAIM-tmpfdw8i), the means this claim requires for
+violations to become knowable are not only channels but members able to use
+them. A18 does not argue the extension and says its "normative grounds and
+limits … require independent argument"; it is filed as A's question,
+QUESTION-tmplss33, not as a revision here. The claim is unchanged.

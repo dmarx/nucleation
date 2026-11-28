@@ -10,7 +10,7 @@ statement: >-
   fixed, with the person a constituent of the organization in one case and
   affected by the same arrangement without being a constituent in the other,
   to test whether membership adds an obligation
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-15'
@@ -21,6 +21,10 @@ history:
     is in the part of the line on what wholes and parts owe and claim.
     No relation supplies organizational-normativity to it (ADR-085).
     No other change.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 standing: stipulated
 kind: thought-experiment
 tags:
@@ -105,3 +109,9 @@ controllers or beneficiaries) and adds no result. Its three "views"
 (membership, vulnerability and control, institutional role) are the
 three results. The case is the owner's, from the review of [#488](https://github.com/dmarx/nucleation/issues/488), which
 A23 credits to "Nucleation". Unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+<!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-959 CLAIM-960 CLAIM-tmpddker — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A12 §13 (ChatGPT) cites this case accurately with CLAIM-959 and CLAIM-960, and extends it by a second factor, whether the person's condition is maintained as a concern within the whole, in a two-by-two filed as CASE-tmpb2jhm (variant_of this case), for CLAIM-tmpddker's thesis that obligations cannot "disappear through affective exclusion". The reading is the assistant's (Claude, in this session). No status change.

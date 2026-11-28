@@ -9,7 +9,7 @@ statement: >-
   effective action while its capacity to be effectively corrected by others
   degrades, because the two are maintained by different relations, so the
   first is no evidence of the second
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-10-29'
@@ -75,6 +75,10 @@ history:
     Joins the work governance-of-possibility (ADR-144), the owner's
     manuscript from the exchange "Explain First Contact RL": A48 §13
     states it: action capacity without correctability. No other change.
+- version: 11
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -328,3 +332,9 @@ with anticipation it can show as bolder action instead ([CLAIM-979](CLAIM-979.md
 which bears on this claim's second defeater: degraded correction then
 shows in the arrangement's ordinary outputs, but only against a
 counterfactual baseline. No change of status or title.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
+
+<!-- inactive-ok-file: CLAIM-tmp0978f CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A16 §5 (ChatGPT) cites this claim accurately and sets it in a control-theoretic table, observability, controllability, correctability and self-governance, "not equivalent achievements": "An organization may possess considerable power to intervene in its constituents' conditions while possessing very poor knowledge of those conditions." What it adds is the sensor point, that an organization's reporters change their willingness to report with how earlier reports were treated, filed as CLAIM-tmp0978f and CLAIM-tmpx4v58. An application. The reading is the assistant's (Claude, in this session). No status change.

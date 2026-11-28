@@ -11,7 +11,7 @@ statement: >-
   possible without the later ones, so an organization can widen access while
   every channel by which a less authoritative contribution could change the
   criteria of authority stays closed
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-10-21'
@@ -77,6 +77,10 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition or uses it as a step, in scope 10. No other
     change.
+- version: 11
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12, U9–A14, U10–A16. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -364,3 +368,9 @@ filed. No change.
 <!-- inactive-ok-file: THEORY-1968 — new theory of 2026-11-18, Proposed -->
 
 Arnstein 1969, read from an OCR scan ([NOTE-2037](../notes.d/NOTE-2037.md), [THEORY-1968](../theory.d/THEORY-1968.md)): it corroborates the claim independently ([THEORY-1968](../theory.d/THEORY-1968.md) carries `corroborates`). Her tokenism band is admission and recognition without uptake ("this rung of the ladder is still a sham since it offers no assurance that citizen concerns and ideas will be taken into account", p. 219), and her partnership rung reaches the claim's last stage, a part in revising the standards: "After the groundrules have been established through some form of give-and-take, they are not subject to unilateral change" (p. 221). No status changes.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12, U9–A14, U10–A16
+
+<!-- inactive-ok-file: CLAIM-tmp9q4q1 CLAIM-tmpt6543 TERM-tmplg5zc — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+Three turns of the exchange (ChatGPT) use this claim's stages. A12 §10 "extends the five separable stages" with a ladder of epistemic accessibility, perspectival recognition, normative recognition, practical responsiveness and reflexive correctability; its second rung is this claim's recognition in apt terms, which the exchange calls organizational empathy and whose failure it calls epistemic assimilation (TERM-tmplg5zc). A14 §6: "Psychological safety facilitates admission. Organizational learning additionally requires recognition, credibility, uptake and potentially participation in the revision of governing standards." A16 §9 puts psychological safety before admission. The exchange adds that admission itself is relational: safe on one edge of an organization and closed on the next (CLAIM-tmp9q4q1), and safe for operational contributions while unsafe for challenges to the standards that the fifth stage revises (CLAIM-tmpt6543). Cited accurately. The reading is the assistant's (Claude, in this session). No status change.

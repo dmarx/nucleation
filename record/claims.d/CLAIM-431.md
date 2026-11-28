@@ -11,7 +11,7 @@ statement: >-
   between harm as concern and harm as threat, and with it the line between a
   remorseful and a psychopathic corporation, does not hold, and the clinical
   word adds nothing to a description of its incentives
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-29'
@@ -34,6 +34,10 @@ history:
     corporation "does not hold", which is what QUESTION-265 asks of
     remorse in a corporation. Found when the corporate-affect part
     was checked for a root question (2026-11-10). No other change.
+- version: 5
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 role: counter
 warrant: interpretive
 tags:
@@ -173,3 +177,9 @@ way**: no case holds reputation and benefit fixed.
   of the record, not to the harm.
 
 The status is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+<!-- inactive-ok-file: DISTINCTION-tmpjofn1 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A12 §16 (ChatGPT) proposes "a counterfactual test of organizational concern" that is this claim's question without citing it: between two acts equivalent on the organization's "independently identified performance objectives", one improving a constituent's condition, a systematic preference for it "supplies some evidence that the constituent's condition has significance beyond its contribution to those objectives". A concedes this claim's point in its own words: willingness to bear costs "might reflect reputational benefits, expected future reciprocity or constraints not adequately controlled by the experiment". In the assistant's reading (Claude, in this session) the probe separates remorse, or direct concern, from prudence only if what is held equal includes everything this claim says installed concern serves, which is CLAIM-1169's condition for the reversion test; LEAD-tmp4rwtn files the probe with that condition. A10 §5's distinction between relieving a complaint's source and silencing the complaint (DISTINCTION-tmpjofn1) has the same limit, stated there. No status change.

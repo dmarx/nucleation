@@ -14,7 +14,7 @@ statement: >-
   concerns; that profile, threat without remorse, is the construct's, and it
   is changed by redesigning the corporation's concerns, not its members'
   characters
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-23'
@@ -57,6 +57,10 @@ history:
     CLAIM-448 on 2026-10-29. "What it does not say" called
     QUESTION-059 Deferred; it is Open from 2026-11-11. The claim is
     unchanged. No other change.
+- version: 6
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U7–A10, U8–A12. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -343,3 +347,9 @@ moved only by regulators and markets" is neither met nor answered.
   window has passed.
 
 The status is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U7–A10, U8–A12
+
+<!-- inactive-ok-file: CLAIM-431 TERM-tmpjays1 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A10 §8 (ChatGPT) asks "Can a corporation be compassionate?" and answers with four organizations responding to employee distress: one that "Does not detect" it, one that "Accurately measures distress but disregards it", one that "Addresses distress only when productivity declines", and one that "Maintains resources and governing arrangements oriented toward employee well-being itself". The third is this claim's profile carried from harm to others to constituents' well-being, threat without remorse: the condition gains precedence only through its effect on the corporation's own concerns. A10's "The compassion of an organization's constituents does not entail the compassion of the organization they constitute", and A12 §6's institutionalized care, which "can persist even when no constituent is presently experiencing compassion", restate this claim's remedy, that the profile "is changed by redesigning the corporation's concerns, not its members' characters". A does not cite the claim. The term filed for the fourth organization is TERM-tmpjays1; whether the third and fourth can be told apart is CLAIM-431's challenge, which LEAD-tmp4rwtn takes up. The reading is the assistant's (Claude, in this session). No status change.

@@ -10,7 +10,7 @@ statement: >-
   an institution's performance can merge states its members' claims must
   distinguish, so adequacy is fixed by the evaluative target, and the target
   cannot be justified solely by the description that preserves it
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-21'
@@ -59,6 +59,10 @@ history:
     its filing, under ADR-104's rule: the outline A11 §IX of the exchange
     "Alignment consequences brainstorm" uses its proposition as a step.
     No other change.
+- version: 8
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -382,3 +386,9 @@ registered unread ([LIT-3200](../literature.d/LIT-3200.md)) and is not evidence 
 V_S(x) = V_S(x′) and different judgments of a party's claims
 ([CLAIM-1252](CLAIM-1252.md)). Bearing: illustrations, and one candidate empirical case
 to be read. The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+<!-- inactive-ok-file: TERM-tmplg5zc — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A12 §9 (ChatGPT) cites this claim and CASE-110 accurately, M(w₁) = M(w₂) while V_i(w₁) ≠ V_i(w₂), and reads organizational empathy as "a capacity to preserve or recover **constituent-relative distinctions that disappear under the whole's ordinary coarse-graining**", with the qualification that representing every distinction is infeasible and the question is "whether it maintains means of discovering and acting upon those distinctions that matter under justified normative standards". The term is TERM-tmplg5zc. An application, not new evidence. The reading is the assistant's (Claude, in this session). No status change.

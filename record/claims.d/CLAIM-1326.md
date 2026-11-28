@@ -9,7 +9,12 @@ statement: >-
   recipient's reliance, can be held by that reliance past the provider's
   original reasons for the contribution, where the provider cannot cheaply
   exit
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -65,3 +70,9 @@ exit" is what it adds.
 - [SYNTHESIS-125](../syntheses.d/SYNTHESIS-125.md)'s "Not stated" item on A22 §22 declines a neighbouring
   link, dependency-mediated norm formation read as entrenchment. It does
   not test this claim.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+<!-- inactive-ok-file: CLAIM-1209 CLAIM-671 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A12 §14 (ChatGPT) proposes that "affective integration may explain norm formation without justifying norms": care repeated becomes a practice, the practice is institutionalized, participants "reorganize their lives around those arrangements", and "Independent moral principles may now establish additional obligations", so that "its institutionalization may establish obligations that survive changes in the participants' affective states". Its example is a community childcare arrangement. The genesis half is this claim's route, reliance holding an operative obligation past the provider's original reasons, with affect as the original reason. The validity half, that "independent moral principles" may then apply to the reliance so produced, is beyond this claim, which is about operative obligation; the record holds it as CLAIM-671's conditional (a vulnerability that grounds special obligations under an independently justified principle) and CLAIM-1209's exposure of the party who relies. A's "distinction between **normative genesis and normative validity**" is the line between this claim and those two. Not filed separately; A's Part IV candidate 8 is that pair of routes with care in place of contribution. A does not cite it. The reading is the assistant's (Claude, in this session). No status change.
