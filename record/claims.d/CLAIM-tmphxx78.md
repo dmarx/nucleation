@@ -1,0 +1,117 @@
+---
+status: Proposed
+title: 'Affect is level-conditional'
+statement: >-
+  Affect is attributable to a perspective only at a declared level of
+  organization: whether a circumstance is affectively significant, with
+  which sign and toward which actions, depends on whose concerns, at which
+  level, with which action repertoire, horizon and governing relations, so
+  that one event can be positively significant at one level, negatively at
+  another and irrelevant at a third, and affect at one level neither
+  entails nor is inherited by affect at another
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that the level adds nothing to CLAIM-437's relativity to a
+  perspective, because a composite and its constituents are only further
+  perspectives within one negotiation, so that the claim restates CLAIM-437;
+  or a case in which fixing the affect of every constituent fixes the
+  composite's affect whatever the composite's own concerns, repertoire and
+  governing relations, which would make the composite's affect inherited.
+  Not defeated by cases in which affect at two levels happens to agree.
+tags:
+- emotion-and-affect
+- individuation
+- agency
+date: '2026-11-28'
+line:
+- organizational-affect
+- distributed-agency
+rests_on:
+- CLAIM-437
+complements:
+- CLAIM-tmp85bhw
+- CLAIM-060
+bears_on:
+- QUESTION-544
+- QUESTION-053
+summary: >-
+  The owner's U5 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
+  2026-11-28), on A5's phrase "inter-level affective communication in a
+  composite agent": "I don't think we've previously characterized how
+  affect can be understood as a level-conditional phenomenon, but that
+  aligns nicely with our theory and we should flesh this out further." The
+  thesis is the owner's; the statement's wording and the five conditions
+  are A's (A7 §1, §10; A9 §1). The record held perspective-relative
+  valence within a negotiation (CLAIM-437) and claim and grant as two
+  levels of one kind (CLAIM-tmp85bhw), and the non-entailment for success
+  and well-being (CLAIM-060), but no claim that affect is indexed to a
+  level and not inherited across levels. The wording is A's (ChatGPT, in
+  the exchange "Hyper Palatable Foods Explained"); adopting it is the
+  owner's call.
+---
+
+<!-- inactive-ok-file: CLAIM-437 CLAIM-tmp85bhw CLAIM-tmps1h34 CLAIM-661 TERM-104 — Proposed; the held entries this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-tmpfy74l TERM-tmpu7s9n CLAIM-tmp7i837 CLAIM-tmptjo0d — filed from the same exchange, Proposed -->
+
+# CLAIM-tmphxx78: Affect is level-conditional
+
+## The claim
+
+The owner's U5, quoting A5's phrase: "double click on this. I don't think
+we've previously characterized how affect can be understood as a
+level-conditional phenomenon, but that aligns nicely with our theory and
+we should flesh this out further."
+
+A7 §1 put the conditional: "asking whether a system is in a positive or
+negative affective state is incomplete unless we specify **whose concerns,
+at what level of organization**." Its table for a person eating sets
+metabolic regulation (recruit nourishment), gastrointestinal regulation
+(inhibit further consumption), pursuit and consummatory processes,
+personal commitments and the household side by side, and concludes: "The
+same event can be positively significant at one level, negatively
+significant at another, and largely irrelevant at a third."
+
+A9 §1 lists what the attribution is conditional on:
+
+| Condition | What it determines |
+|---|---|
+| Organizational boundary | Which processes constitute the perspective |
+| Maintained concerns | Relative to what circumstances acquire significance |
+| Action repertoire | What the organization is capable of becoming disposed toward |
+| Temporal horizon | Over what duration a circumstance is evaluated |
+| Governing relations | How competing dispositions acquire practical authority |
+
+and adds A's affective reading of CLAIM-060: "**Constitutive dependence
+does not entail affective alignment.**" Its example, a tumour whose
+proliferation maintains its own organization while undermining its host's,
+"does not establish that the tumor possesses affect" (CLAIM-661 holds the
+case for self-governance).
+
+## What it adds to the record
+
+- **To CLAIM-437.** That claim makes valence relative to each perspective
+  in one negotiation, pursuit and consummation. This one makes the bearer's
+  level part of the index: the composite and its constituents need not
+  share concerns, repertoire or horizon, and the composite need not be one
+  of the parties to the constituents' negotiation.
+- **To CLAIM-tmp85bhw.** Alternative E reads claim and grant as one kind at
+  two levels. This claim says what the level fixes, and that what is
+  granted at one level need not carry the lower level's affect up with it.
+- **To CLAIM-060.** That claim is about success and well-being across
+  scales; this is the same non-entailment for affect.
+
+## What it does not say
+
+- **That every level has affect.** A7 §9: "Level-conditionality is not the
+  same as unrestricted observer-relativity." The conditions for attributing
+  affect at a level are CLAIM-tmpfy74l; TERM-104 already excludes a fixed
+  reflex.
+- **How affect at two levels is related when it is.** That is
+  CLAIM-tmptjo0d (communication constitutes rather than transmits) and
+  CLAIM-tmp7i837 (composite affect is not the aggregate), with
+  TERM-tmpu7s9n for the vocabulary.
+- **Which answer to QUESTION-544 is right.** The claim holds on D
+  (CLAIM-tmps1h34) and on E; on C, "affect names no single kind", it would
+  have to be stated for each kind.

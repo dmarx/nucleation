@@ -257,3 +257,9 @@ First Contact re-scores; First Contact trains no assistant there. The
 horizon at which the proxy turns positive is near the episode's maximum
 length (Fig. 2d). [CLAIM-787](CLAIM-787.md) reads that horizon as a level of a rate
 hierarchy.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U6–A9
+
+<!-- inactive-ok-file: CLAIM-tmptjo0d — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A9 §7 (ChatGPT, 2026-11-28) cites this claim correctly, "suppressing or removing a demand does not constitute relief of its frustration", with CLAIM-550, and extends it across levels as "**affective invisibility**": "A concern can remain active and consequential at its originating level while becoming effectively invisible to another level", a company whose employees stop complaining, a regulatory problem that stays subjectively imperceptible. "Affective silence is not evidence of satisfaction": an organization can improve the constituent's conditions or "change its sensitivity to the constituent's communication", and both reduce observable distress. That is this claim's suppression judged at the receiving level, with A's exclusion (CLAIM-tmptjo0d's taxonomy) as one route. Held here, not filed separately; the observational side is the note of the same date on QUESTION-063. No change.

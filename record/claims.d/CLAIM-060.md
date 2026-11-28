@@ -78,3 +78,9 @@ that learning objectives have interests or rights."
 ## Note of 2026-10-27: the edge says what the claim uses
 
 The status review of this date ([ADR-057](../decisions.d/ADR-057.md), [ADR-058](../decisions.d/ADR-058.md)) moved its four readings from `grounds` to `corroborated_by`. Each supplies an instance of the non-entailment (a platform profiting by abusing its users, cancer-like cheating, defectors undoing a collective, outcomes against opportunities), and the claim uses none of their general theses. [CASE-172](../cases.d/CASE-172.md) (Active, documented) moves from `illustrated_by` to `grounds`, because its success described at one level and losses borne by the programs is the forward direction documented.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U6–A9
+
+<!-- inactive-ok-file: CLAIM-tmphxx78 CLAIM-tmp7i837 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A9 (ChatGPT, 2026-11-28) cites this claim correctly twice. §1 gives it an affective reading, "**Constitutive dependence does not entail affective alignment**", filed within the owner's level-conditional affect (CLAIM-tmphxx78) and A's CLAIM-tmp7i837. §10 restates the note of 2026-10-18's cost-shifting cell as a two-by-two table ("Burden displacement or exploitation" where the composite is regulated and its constituents are not) and calls it "**asymmetric affective governance**"; A says "This is already partly articulated in CLAIM-060's discussion of cost shifting. What the affective account adds is a possible mechanism: selective modification of the channels and governing relations through which constituent concerns acquire composite-level significance and authority." That mechanism is the attenuation and exclusion of CLAIM-361's note of the same date. Not filed separately. No change.

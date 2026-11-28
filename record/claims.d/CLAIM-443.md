@@ -219,3 +219,9 @@ bias are one learned allocation, in and out of the conditions it was
 learned under ([CLAIM-1303](CLAIM-1303.md), A's, Proposed, resting on this claim). They
 cite this claim correctly, with its limit: "persistence alone does not
 demonstrate amortization". Bearing: an extension. The claim is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U3–A5
+
+<!-- inactive-ok-file: CASE-tmpl7s4k — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §8's third candidate (ChatGPT, 2026-11-28), "**Standing authority in reflexive regulation**: Reflexive regulation may be implemented through maintained relations of authority that make repeated negotiation or conscious deliberation unnecessary", is this claim's amortized governance applied to the owner's reflex example (U3; CASE-tmpl7s4k), and is not filed separately. It meets this claim's own test, "earlier work replaces later computation, communication or recruitment", with one difference: the earlier work is evolutionary and developmental, not the reward-modulated learning of the prior b_H. Whether an innate arc is a grant at all is the note of the same date on TERM-101. A9 §12 also cites this claim, correctly, for learned priors over who governs. No change.

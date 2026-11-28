@@ -149,3 +149,9 @@ sensitized 'wanting', which the record holds only through Berridge and
 colleagues' reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)); no primary study the record
 reads raises incentive salience while taste reactivity stays flat. It has
 no premise claim and no objection, so those readings are all that hold it.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U1–A5
+
+<!-- inactive-ok-file: CASE-tmpjq3qb LIT-tmpt30u9 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's research, it distinguishes incentive motivation from hedonic impact") and extends it with hyper-palatable food (CASE-tmpjq3qb) into four quantities, homeostatic, hedonic and motivational value and granted authority, "A fifth quantity would be conscious access": "It is conceivable for a person to continue eating something that they no longer particularly enjoy, do not physiologically need, and would reflectively prefer not to consume." A applies the claim without testing it. The registered DiFeliceantonio et al. (LIT-tmpt30u9), unread, would bear on it only if its valuation measure is 'wanting'. No change.

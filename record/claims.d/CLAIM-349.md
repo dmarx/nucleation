@@ -399,3 +399,9 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Bansal et al.** ([THEORY-1791](../theory.d/THEORY-1791.md)): **Corroborates by analogy.** In the study, explanations changed the *authority* of the AI's signal (more agreement) without making that authority conditional on the signal's correctness; confidence display and adaptive explanations are attempts to make it conditional (Fig. 5: lower agreement on low-confidence items). That is CLAIM-349's separation observed in human-AI teams; the claim's own scope is organizational regulation.
 
 The claim is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A9
+
+<!-- inactive-ok-file: CLAIM-tmpa4257 CLAIM-tmpe8c0w — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+The exchange (ChatGPT, 2026-11-28) leans on this claim throughout and cites it correctly. A5's closing: "the integrity of an agent's self-governance depends not only on what information circulates within it, but on the maintained relations through which that information acquires practical authority", a restatement. A7 §5's five relations (CLAIM-tmpa4257) extend its access, authority and action with interpretive and affective uptake. A9 §11's four regimes, affective rigidity, suppression, volatility and flexibility, with "An organization can remain responsive to a constituent perspective without becoming subordinate to it", restate A42's four classes in the body (undercontrol, overcontrol, authority capture, adaptive governance) for affect; volatility is undercontrol, suppression overcontrol, rigidity a context-blind authority. A9 §6's general locus claim is filed as CLAIM-tmpe8c0w. No change.
