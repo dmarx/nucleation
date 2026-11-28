@@ -49,7 +49,8 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1268 CLAIM-619 CLAIM-657 CLAIM-tmpcf3pz CLAIM-tmpx4v58 LIT-1823 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: LIT-1823 until 2027-02-28 — Unfetched; a premise this claim depends on (`grounds`): Edmondson 1996 is not read, so ask again whether the claim holds once it is -->
+<!-- inactive-ok-file: CLAIM-1268 CLAIM-619 CLAIM-657 CLAIM-tmpcf3pz CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-tmp0978f: A count of reports cannot tell fewer problems from less reporting
 
