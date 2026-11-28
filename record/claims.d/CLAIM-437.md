@@ -76,6 +76,7 @@ summary: >-
 bears_on:
 - QUESTION-267
 ---
+<!-- inactive-ok-file: CLAIM-tmpa97fi CLAIM-tmpdfz1y CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpqmwur — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-433 THEORY-893 THEORY-895 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
 
 # CLAIM-437: Wanting and liking are perspective-relative
@@ -229,3 +230,21 @@ Both are still Proposed objections to [CLAIM-440](CLAIM-440.md). [CLAIM-440](CLA
 premise, stays Proposed on them and on [CLAIM-039](CLAIM-039.md), as its own note of
 2026-10-30 says. [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) are still Proposed, and [TERM-072](../terms.d/TERM-072.md)
 still takes perspectives as given, so the second defeater is unanswered.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U6–A13, U9–A16
+
+The owner's U6 (CLAIM-tmpn3p6u) gives liking an operational face in the pursuit
+process: pleasantness as the propensity to pursue again immediately after
+consuming. A11 §6 cites this claim's note of 2026-10-24 accurately (hedonic
+impact, anticipated pleasure, incentive wanting, hedonic authority) and
+proposes the owner's construction as a measure of the fourth (CLAIM-tmpqmwur); in
+A11's own model that measure mixes authority with choice sensitivity and
+cannot separate it from strength without a choice-independent marker
+(CLAIM-tmpa97fi, the assistant's). A11 §5 and A13 (CLAIM-tmpdfz1y) object that post-consumption
+pursuit is net motivational change, so it cannot be liking itself, which
+is this claim's own reason for keeping pursuit and consummation apart. A16
+§3 builds on this claim for perspective-relative partial orderings (CLAIM-tmpfn2fg).
+The exchange supports the claim's separation, adds candidates for what the
+consummatory process appraises (QUESTION-tmpmqrto), and leaves its second defeater,
+individuating the two processes, where it was. In A's voice where not
+marked; the claim is unchanged.

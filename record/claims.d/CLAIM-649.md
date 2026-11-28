@@ -82,6 +82,7 @@ summary: >-
   the guarantee was violated; it is correct only when it was. The first
   is the general reading, the second its limiting case. Proposed.
 ---
+<!-- inactive-ok-file: CASE-240 CLAIM-tmpndl8b — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CASE-243 CLAIM-651 CASE-242 ARG-085 ARG-084 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-444 THEORY-220 — Proposed; readings cited with their standing -->
 
@@ -165,3 +166,17 @@ infallible evidence."
 
 The inference to the defeasible reading is [ARG-085](../arguments.d/ARG-085.md), and to the
 factive reading under a guarantee, [ARG-084](../arguments.d/ARG-084.md).
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15
+
+The owner's U8 (CLAIM-tmpndl8b) takes this claim's case as a premise: "an indicator
+sensor can 'communicate' that it is broken during a diagnostic that
+produces no output from the sensor", and generalizes it: "all processes are
+capable of communicating a negative appraisal". A15 §1 cites CASE-240,
+this claim and CLAIM-651 correctly and narrows the generalization: the
+failing process need not appraise; obstruction is general, negative
+evidence needs "an appropriate observational arrangement" (this claim's
+inserted intervention with an expected response profile), and negative
+appraisal needs an interpreting process. That is the claim's own scope: the
+evidence is carried "with nothing emitted", and the inference is the
+tester's. The claim is unchanged.

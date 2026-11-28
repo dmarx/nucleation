@@ -52,6 +52,7 @@ summary: >-
   distinction content is the assistant's, in the body. The wording is A's;
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpy0xlu TERM-tmpgrg7u — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1036 CLAIM-169 CLAIM-680 CLAIM-762 CLAIM-tmp1njmb LIT-tmpcyz53 LIT-tmpg01mm LIT-tmpro3rq TERM-tmp8nuak — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-tmpk8knm: A new value is a newly consequential distinction
@@ -125,3 +126,18 @@ from "changed beliefs, capabilities, incentives, or authority".
 - That autotelic agents cannot develop values. A21 §12's point is about
   goal generation under a fixed criterion, not about every learner that
   generates goals.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U9–A16, U10–A18
+
+A16 §7 and A18 §8, two days after this claim was filed, give its
+distinction in the consummatory case. A18 sorts the development of taste
+into revaluation ("An existing distinction acquires a different
+evaluation"), refinement ("Previously equivalent encounters become
+distinguishable"), domain expansion and integration, and says "A
+conventional learning model might assume a fixed state space and learn a
+reward function over it. That can characterize revaluation. But refinement
+and domain expansion involve learning the structure of the evaluative space
+itself." Revaluation is this claim's reweighting, refinement and domain
+expansion its new evaluative distinction. A's TERM-tmpgrg7u (taste) and CLAIM-tmpy0xlu (wants
+formed by positive appraisal of an unsought encounter) build on it, and
+LEAD-tmptlfes would test it for taste. A's voice; the claim is unchanged.

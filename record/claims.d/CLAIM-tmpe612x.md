@@ -1,0 +1,71 @@
+---
+status: Proposed
+title: 'A positive appraisal of an adequate encounter already orders its adequacy class'
+statement: >-
+  If positive appraisal is read, as A16 reads it, as an encounter's
+  standing above a neutral reference x₀, x ≻ x₀, and the neutral reference
+  is itself an acceptable encounter, Q(x₀) = 1, then any positive
+  appraisal of an acceptable encounter x is already an ordering within an
+  adequacy class, Q(x) = Q(x₀) and x ≻ x₀, so a process capable only of a
+  binary positive appraisal meets the strict form of the owner's
+  condition, evaluative refinement beyond adequacy; the condition fails
+  only for a process whose positive appraisals fall on encounters outside
+  the acceptable region or whose neutral reference is not acceptable
+version: 1
+role: thesis
+warrant: demonstrated
+defeated_if: >-
+  An error in the derivation; or a reading of positive appraisal, kept to
+  the exchange's terms, on which an encounter can be appraised positively
+  with no reference it is appraised above.
+tags:
+- mathematics
+- emotion-and-affect
+date: '2026-11-28'
+line:
+- organizational-affect
+- formal-apparatus
+complements:
+- CLAIM-tmpfn2fg
+summary: >-
+  A gap fill (ADR-137, a missing step) for A18 §17 of the exchange
+  "Explain Questions Answer Game" (ChatGPT, 2026-11-28), which leaves the
+  owner's U9 (CLAIM-tmpfn2fg) partly open: "we have not established that
+  pleasantness requires a nontrivial ordering among multiple acceptable
+  encounters—a process capable of only a binary positive appraisal might
+  already meet a weaker conception of pleasantness." The step uses A16 §4's
+  own reference construction. The wording is the assistant's (Claude, in
+  this session); adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-tmpfn2fg TERM-tmpauo0b — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+
+# CLAIM-tmpe612x: A positive appraisal of an adequate encounter already orders its adequacy class
+
+## The step
+
+A16 §4: positive appraisal needs "a reference condition", x ≻ᵢ x₀ positive,
+x ∼ᵢ x₀ neutral. A16 §2: the mark of the capacity is ∃ x, y with Q(x) =
+Q(y) = 1 and x ≻ᵢ y (TERM-tmpauo0b). A neutral encounter in A15 §3's sense is one in
+ordinary acceptable operation (S_N, all processes in their regions), so
+Q(x₀) = 1. A pleasant encounter that does not take the organization out of
+acceptable operation has Q(x) = 1. Then (x, x₀) is the pair the mark asks
+for. A binary appraiser, sorting acceptable encounters into "positive" and
+"not", orders the class in two levels and so refines it.
+
+## What it settles and what it does not
+
+- The weak form of the owner's CLAIM-tmpfn2fg (positive appraisal requires ordering
+  something against something) is entailed by A16's own reading of
+  positive appraisal; the strict form (ordering within an adequacy class)
+  follows for every positive appraisal of an acceptable encounter. A18's
+  residual doubt about binary appraisers does not arise under that
+  reading.
+- What remains open is whether pleasantness needs more than two levels,
+  a nontrivial order among several positively appraised encounters,
+  which A18 §4's resolution dimension of TERM-tmpauo0b would measure. The step
+  gives no reason to think it does.
+- The exception is real: an encounter positively appraised while it moves
+  the organization out of acceptable operation (A15 §7: "some encounters
+  may be positively appraised while simultaneously moving the organization
+  away from aspects of its homeostatic equilibrium") is ordered against x₀
+  across adequacy classes, which Q alone already separates.
