@@ -96,3 +96,14 @@ that specialization on the remaining users is wrong: A37 §8, "A product is
 allowed to specialize", and the normative issue arises only where the
 firm's claims of success concern a broader population than its data now
 represent.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §5, A25 §7, A26 §9
+
+<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpkgomx — Proposed or new; cited in the note of 2026-11-28 -->
+
+A's network model reaches the same lesson by another weighting: exposure
+skews, by curatorial reweighting across scales or by recirculation of a
+class reshared more often, while no taste changes. Filed as A's
+CLAIM-tmp6svtt (complements), with the assistant's bound under fresh supply,
+CLAIM-tmpkgomx. A parallel: here the population is fixed and the items move;
+in this claim the items are fixed and who is counted moves.

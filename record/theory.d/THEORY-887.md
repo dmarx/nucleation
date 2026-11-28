@@ -120,3 +120,17 @@ not, in the disassortative ones.
   the structural half of that: a collective majority attributed from an
   accurate but skewed sample. It supplies nothing about how the attribution
   organizes a person, which is the claim's own step.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §6
+
+<!-- inactive-ok-file: CLAIM-tmpgcb2f CLAIM-tmpt51iu — Proposed or new; cited in the note of 2026-11-28 -->
+
+A22 reads this result onto a curatorial network, with a star in which 1 of
+13 nodes favours X and every peripheral node sees X favoured by its only
+neighbour (the numbers are right), and adds a developmental step the reading
+does not carry: apparent prevalence leads peripheral nodes to encounter,
+appraise and curate the object. A says so ("This transition is not
+established by the majority-illusion study itself"). Filed as A's
+CLAIM-tmpgcb2f, which this reading grounds only for its first step. A28 §7
+also uses it for the illusion of consensus that recirculated copies give
+(CLAIM-tmpt51iu). A parallel, no change.

@@ -152,3 +152,18 @@ session); adopting it is the owner's call.
 <!-- inactive-ok-block: CLAIM-tmpsjxip CLAIM-tmpca3a7 — new; the claim and its objection filed on 2026-11-27 -->
 
 [CLAIM-tmpsjxip](CLAIM-tmpsjxip.md) reads a chatbot's part in a co-created delusion ([CLAIM-tmpca3a7](CLAIM-tmpca3a7.md)) as this claim's reflexive control of how an organization forms, intended by no one, and its sycophancy toward its evaluator as the same structure in training.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §9
+
+<!-- inactive-ok-file: CLAIM-tmp6r7lu — Proposed or new; cited in the note of 2026-11-28 -->
+
+A28 applies this claim and TERM-100's senses of provenance to taste: "The
+fact that a taste was socially formed does not establish that its present
+maintenance is externally controlled", with four regimes (externally
+supported, independently maintained, reciprocally maintained,
+self-developed) and three nested pathways of curatorial influence, over
+encounters, over response and over formation, the third reaching "encounters
+that the curator never presented". That is this claim's content in the
+domain of taste; no new entry. A31 §5 uses the converse for addiction, a
+disposition whose maintenance provenance lies partly outside the person
+(CLAIM-tmp6r7lu).
