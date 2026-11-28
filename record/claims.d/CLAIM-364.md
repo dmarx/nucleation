@@ -9,7 +9,7 @@ statement: >-
   same behaviour and supervisory cost as processes that negotiate, so the
   two part only under intervention, when a constituent dissents, or in their
   history
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-22'
@@ -49,6 +49,12 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 1 §5, Article 4 §6, method (ADR-
     tmpenzcn). No change of title or status.
+- version: 7
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §§1-2 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) gives the counter a mechanism by
+    which silencing is learned and self-maintaining. No other change.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -90,6 +96,7 @@ complements:
 <!-- inactive-ok-file: THEORY-040 THEORY-142 CLAIM-162 CLAIM-362 CLAIM-358 — Proposed; the objection's grounds and the claims it bears on, open -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the set-aside claim whose manipulation defeater this repeats -->
 <!-- inactive-ok-file: ARG-030 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
+<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpjc252 CLAIM-tmp4hu4p — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-364: Silenced and negotiating processes look alike
 
@@ -244,3 +251,22 @@ them no longer has a place where the objection could enter. It is the
 owner's friction thesis ([CLAIM-710](CLAIM-710.md)) seen from this objection's side.
 
 No status changes.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §2, after setting four ways of obtaining coordinated behaviour side by
+side, valuational synchronization (TERM-050), practical synchronization
+(TERM-061), supervisory arbitration and "conditioned conformity:
+constituents learn not to enact consequential disagreement", says: "This is
+already the substance of CLAIM-364 … What our recent discussion adds is a
+mechanism through which silencing can become learned, self-maintaining and
+eventually constitutive of the organization's epistemic repertoire." That
+is right. The mechanism is the selection of what members say by its
+consequences (CLAIM-tmpcf3pz) and the transformation of their concerns
+(CLAIM-tmpjc252). It supports the counter's premise that processes can be
+conditioned never to object, and says how; the counter's point, that the two
+look alike until intervention, dissent or history, is unchanged. A20 §1's
+"the disappearance of friction is not evidence that the sources of friction
+have been reconciled" is the same point. A20 §7 adds that the visible cost
+of coordination cannot tell them apart either (CLAIM-tmp4hu4p), and A20
+§19's experiment would separate them by perturbation (LEAD-tmpnxe59).

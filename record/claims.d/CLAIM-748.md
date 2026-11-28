@@ -10,7 +10,7 @@ statement: >-
   party's preferences unchanged, by raising what pursuing the objective
   costs, in spending or in time, above what that party can sustain until
   relief arrives
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
@@ -24,6 +24,13 @@ history:
     read; the law names the claim's tactics as improper purposes,
     corroborating that the mechanism is real, and marks a partial
     guard against it.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §11 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) carries the siege inside an
+    organization, with affective costs among the resources, filed as
+    CLAIM-tmpmrtjn. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -76,6 +83,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-287 CLAIM-723 CLAIM-722 CLAIM-731 — filed from the same exchange, Proposed or new -->
 <!-- inactive-ok-file: CLAIM-619 CLAIM-657 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-tmpmrtjn — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-748: Litigation as siege
 
@@ -229,3 +237,17 @@ Galanter 1974, read ([NOTE-2059](../notes.d/NOTE-2059.md), [THEORY-1981](../theo
 <!-- inactive-ok-file: THEORY-1966 — new reading and theory of 2026-11-18, Proposed -->
 
 Federal Rules of Civil Procedure, Rules 11, 26 and 37, read ([NOTE-2067](../notes.d/NOTE-2067.md), [THEORY-1966](../theory.d/THEORY-1966.md)): corroboration, which the THEORY carries, that the claim's mechanism is recognized in law as real and wrongful. Papers and discovery requests are certified not to be presented "for any improper purpose, such as to harass, cause unnecessary delay, or needlessly increase the cost of litigation" (Rules 11(b)(1), 26(g)(1)(B)(ii)); the 2015 Committee Note, quoting 1983, asks courts to prevent "use of discovery to wage a war of attrition or as a device to coerce a party, whether financially weak or affluent". The rules are also a partial guard, which bears on the claim's own "Not that sanctions cure it": Rule 11 "does not apply to disclosures and discovery requests" (11(d)), its sanctions are discretionary and limited to "what suffices to deter repetition" (11(c)(4)), discovery is policed separately, and delay by means proper under the rules is not reached. The texts say nothing of how often the guard works. No status changes.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §11 calls this "your earlier development of litigation as siege",
+rightly the owner's, and states its insight correctly: "one actor can make a
+corrective objective practically unreachable for another by raising the
+costs of pursuing it above what the latter can sustain. Neither the law, the
+merits of the claim nor the claimant's preferences need change." It then
+finds "an analogous structure" inside an organization, where repeated
+dismissals, demands for justification, hostility and procedural exhaustion
+spend a member's affective endurance until contesting stops, "resource-
+mediated epistemic exclusion" (CLAIM-tmpmrtjn, A's). That is an analogy: it
+supports neither this claim nor the new one, and widens the resources the
+siege can spend from money and time to affect.

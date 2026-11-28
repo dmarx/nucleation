@@ -11,7 +11,7 @@ statement: >-
   repeated encounters than escalating each instance to a higher-level
   process that mediates or overrides, though local negotiation and the
   relations it needs are not free
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-28'
@@ -51,6 +51,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 4 abstract, §5 (ADR-147). No
     change of title or status.
+- version: 7
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §§1 and 7 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) cite the claim's accommodation
+    and suppression fluencies and list five routes by which visible
+    coordination cost falls (CLAIM-tmp4hu4p). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -111,6 +118,7 @@ bears_on:
 <!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-070 THEORY-056 THEORY-062 THEORY-077 CLAIM-362 CLAIM-364 — Proposed; the claims and readings this one rests on or is set beside, open -->
 <!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
 <!-- inactive-ok-file: CASE-382 CLAIM-981 — new on 2026-11-22; the cost-side fit and its finding, cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-tmp4hu4p CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-358: Local accommodation amortizes arbitration
 
@@ -415,3 +423,17 @@ control." It takes [CLAIM-364](CLAIM-364.md)'s objection with it, distinguishing
 differ when a novel, legitimate demand is introduced", and "contractual
 friction can be informative. Not every interruption should be amortized
 away." An application that keeps the held objection; no change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §1 cites this claim correctly for distinguishing "fluency through
+accommodation" from "fluency through suppression", and supplies "a
+potential mechanism through which these two regimes emerge": the second
+arises when the consequences of speaking make the continued expression of a
+difference costly to its bearer (CLAIM-tmpcf3pz). §7 sets the claim's
+amortization among five routes by which visible coordination cost falls,
+amortization, specialization, displacement, suppression and deferral, which
+the visible cost cannot tell apart (CLAIM-tmp4hu4p), and §8 offers
+psychological safety as "affectively realized stored coordination work",
+with CLAIM-443's condition that it must be shown to replace later work. The
+claim itself is unchanged.

@@ -13,7 +13,7 @@ statement: >-
   original threat was real and the first protection apt, and it is a failure
   only where the regime has become less responsive to evidence that it is no
   longer needed
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-30'
@@ -64,6 +64,12 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.4, §13.7. No other
     change.
+- version: 7
+  date: '2026-11-28'
+  note: >-
+    A dated note: A22 §7 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) gives the pursuit-side form of
+    the claim, filed as CLAIM-tmpojysa. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -119,6 +125,7 @@ works:
 <!-- inactive-ok-file: ARG-064 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-tmpojysa CLAIM-tmpoj45s — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 
@@ -293,3 +300,19 @@ possible within a model, nothing more ([ARG-025](../arguments.d/ARG-025.md)). [C
 finding.
 
 No status change.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
+
+A22 §7 says addiction's negative-reinforcement loop "closely resembles" this
+claim, "regulatory arrangements whose interventions transform the
+conditions that subsequently justify their continuation", and proposes "a
+related organizational form: A regulatory process can acquire practical
+indispensability partly through its own consequences for the organization
+requiring regulation" (CLAIM-tmpojysa, A's). It is this claim's "threat
+environment" clause with pursuit in place of protection: the activity
+raises the demand it relieves. That is an analogy, not evidence for this
+claim; the new claim's defeater includes the objection that it adds nothing
+to this one. A31 of the exchange "Explain Questions Answer Game" (same day)
+makes the family explicit, anxiety beside addiction, as "a productive
+generalization" of this claim; that is filed from the other exchange. The
+account of addiction it belongs to is CLAIM-tmpoj45s.

@@ -9,7 +9,7 @@ statement: >-
   primitive: trust can be the temporal regularity of grants that policies
   earn by being right often, and the same loop entrenches whatever gained
   influence early
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-10-21'
@@ -53,6 +53,12 @@ history:
     A dated note added: A20 §10 of the exchange "Memes, Contracts, and
     Systemic Normativity" extends the loop to authority acquired through
     others' reliance. No change of status or title.
+- version: 9
+  date: '2026-11-28'
+  note: >-
+    A dated note: A18 §9 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) reads the claim's loop as
+    selection acting on its own future conditions. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -93,6 +99,7 @@ answers:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
+<!-- inactive-ok-file: CLAIM-tmp2bm64 CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 # CLAIM-277: Trust as a regularity of earned grants
 
 ## The claim
@@ -290,3 +297,17 @@ filed as [CLAIM-1216](CLAIM-1216.md), and the reserve that would check it is
 [CLAIM-1221](CLAIM-1221.md)'s constitutional redundancy ("its existence can prevent
 another process from acquiring unrestricted interpretive authority", A24
 §7). The claim is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U11 and A18
+
+A18 §9 cites this claim, correctly, for how "historically reinforced
+allocations of authority can entrench perspectives that acquire influence
+early", and with CLAIM-443 proposes "Epistemic selection can become
+reflexive": "A perspective can acquire authority through its compatibility
+with existing evaluative arrangements and then use that authority to
+reproduce the arrangements that established its compatibility." That is
+this claim's loop with the grant earned by compatibility rather than by
+being right; it is held here and in CLAIM-404's interpretation–authority
+loop, and not filed again. A18 §10's governance fitness depending on
+prevalence and authority, G_i(x_t, W_t), would model it and is not built
+(CLAIM-tmp2bm64). The selection it starts from is CLAIM-tmpcf3pz.

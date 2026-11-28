@@ -26,7 +26,7 @@ statement: >-
   increases during abstinence, while 'liking' need not rise and may fall;
   sensitized 'wanting' can oppose the person's cognitive desire, and
   incentive salience can run without any reportable change in feeling
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -46,6 +46,12 @@ history:
     and can run without any reportable change in feeling. QUESTION-267 and
     QUESTION-268 added to bears_on (ADR-060), as the Connections already
     said. The status is unchanged.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    A dated note: A22 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) uses the reading for behavioural
+    addiction, beyond drugs, and says so. No other change.
 tags:
 - motivation
 - psychopathology-and-treatment
@@ -69,6 +75,7 @@ bears_on:
 - QUESTION-268
 ---
 <!-- inactive-ok-file: THEORY-893 CLAIM-433 CLAIM-439 TERM-076 — Proposed; the earlier reading and the claims and term this account bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-tmpoj45s LIT-tmpms080 — Proposed or Deferred; filed or registered from the exchanges of 2026-11-28 -->
 
 # THEORY-895: Drugs sensitize wanting, not liking
 
@@ -164,3 +171,16 @@ measured by PET that tracks craving while hedonic ratings stay flat. A
 split into what the authors propose would free nothing: [CLAIM-438](../claims.d/CLAIM-438.md),
 [CLAIM-437](../claims.d/CLAIM-437.md) and [CLAIM-447](../claims.d/CLAIM-447.md) use sensitization as a fact, and the last two rest
 on Proposed claims besides.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
+
+A22 §1 cites incentive sensitization for behavioural addiction, adding that
+research "has explored this mechanism in gambling and other potentially
+addictive behaviors, although the evidence is more established for
+substance addictions". This reading is of drug sensitization and does not
+reach behaviour; A22's caveat is right. CLAIM-tmpoj45s, A's account of
+behavioural addiction as an affective regime, takes from it only the
+dissociation of wanting from liking, which THEORY-893 holds more generally.
+Robinson and Berridge's 2025 review, cited in A31 of the exchange "Explain
+Questions Answer Game" for the behavioural case, is registered as
+LIT-tmpms080 and not read.

@@ -11,7 +11,15 @@ statement: >-
   amortizing inquiry and coordination costs, and adaptive governance must
   keep the capacity to reallocate between answering existing questions and
   learning to ask and answer new ones
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §17 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) divides the claim's allocation
+    five ways and says affective governance can favour the first two.
+    No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,6 +55,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1070 ARG-238 CLAIM-755 — Proposed; the claim this complements, the argument for its second clause and the claim that narrows it -->
+<!-- inactive-ok-file: CLAIM-710 CLAIM-711 TERM-tmpjsjd1 — Proposed; held neighbours, and a term filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1060: Governance allocates resources across time
 
@@ -92,3 +101,18 @@ amortized result and shows that each can occur without the other, so
 "slow modes" here means the economic sense: structures formed at a cost and
 used cheaply many times. That some such structures are also slow in the
 dynamical sense is a further fact.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §17 cites this claim for intertemporal allocation and divides it among
+execution, coordination, inquiry, maintenance and reorganization:
+"Affective governance can systematically privilege the first two at the
+expense of the others. For example, rewarding employees exclusively for
+completed tasks can make the preservation of independent corrective capacity
+unattractive. We might therefore characterize some forms of productive
+friction as investments in future organizational correctability." It reads
+the CLAIM-710 and CLAIM-711 exchange as settling on "maintaining the
+capacities that friction sometimes realizes", not friction itself. This is
+the claim's own content with a finer division and a mechanism for its
+misallocation; nothing new is filed from it beyond TERM-tmpjsjd1, A20's name
+for the capacities kept.

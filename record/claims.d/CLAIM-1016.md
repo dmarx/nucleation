@@ -11,7 +11,15 @@ statement: >-
   formulated, so the remedies for the circle between evidence and permission
   work by changing the unit of authorization, and authorization's cost
   belongs in the joint inquiry relation as a third cost on the shared budget
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §9 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) sets standing grants beside
+    psychological safety as two parts of one cost landscape. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,6 +55,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1140 CASE-388 CLAIM-1119 CASE-386 — Proposed; the premises, the composition this joins and A58's joint relation -->
+<!-- inactive-ok-file: CLAIM-tmpmrtjn — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1016: Standing grants change the unit of authorization
 
@@ -113,3 +122,14 @@ not included in this per-inquiry calculation." Bearing: a restatement and
 a generalization from authorization to contract terms. The claim is
 unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §9 cites this claim and CLAIM-1140 correctly and reads them beside
+psychological safety: "Psychological safety can reduce anticipated
+interpersonal costs. Standing authorization can reduce procedural and
+political costs. Together, they can make previously unaffordable epistemic
+activities realizable. … Encouraging constituents to speak up is not
+equivalent to providing them with the resources necessary to develop
+consequential contributions." It is a remark on how this claim's remedy
+combines with another, the affective cost of CLAIM-tmpmrtjn; it adds no
+support and files no entry.

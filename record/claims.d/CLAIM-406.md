@@ -11,7 +11,7 @@ statement: >-
   sought produces, with no continuing prejudiced act; but the loop alone
   cannot tell perpetuated privilege from merited expertise, because that
   needs the prejudice condition the dynamics do not contain
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-10-21'
@@ -69,6 +69,13 @@ history:
   note: >-
     Ensign et al. (2017; FAT* 2018) read and filed with corroborates
     on this claim, for its loop form.
+- version: 10
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §10 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) adds a participation-cost loop
+    beside the trust loop and keeps the claim's limit. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -111,6 +118,7 @@ bears_on:
 <!-- inactive-ok-file: LIT-1311 LIT-1329 — Unavailable; Pohlhaus and Dotson, named as works A24 drew on that no lawful copy reached -->
 <!-- inactive-ok-file: CLAIM-276 THEORY-317 THEORY-326 THEORY-145 THEORY-151 — Proposed; claims and readings this one cites where it bears, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: CLAIM-tmpmrtjn CLAIM-tmppvumr — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-406: Pre-emptive testimonial injustice is a trust loop
 
@@ -268,3 +276,17 @@ alone cannot tell a neglected possibility from a worthless one.
 [CLAIM-1016](CLAIM-1016.md) (the assistant's) says what breaks it: authorizing a domain
 before its questions are formulated. No status change. The note is the
 assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §10 cites this claim for its loop, recognition to opportunity to
+evidence of competence to authority, and adds "a complementary feedback
+loop": low recognition raises a member's participation costs, which lowers
+contribution, which leaves sparse evidence of competence. "An organization
+need not explicitly deny the competence of a constituent. It can maintain
+arrangements under which demonstrating that competence becomes
+prohibitively costly." It keeps this claim's limit, that the loop alone
+"does not distinguish unjustly perpetuated privilege from legitimately
+earned expertise". The added loop is part of CLAIM-tmpmrtjn; A18 §15's
+credibility made contingent on loyalty is CLAIM-tmppvumr. Neither changes
+this claim.
