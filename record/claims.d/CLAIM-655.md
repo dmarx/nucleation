@@ -107,3 +107,16 @@ class reshared more often, while no taste changes. Filed as A's
 CLAIM-tmp6svtt (complements), with the assistant's bound under fresh supply,
 CLAIM-tmpkgomx. A parallel: here the population is fixed and the items move;
 in this claim the items are fixed and who is counted moves.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
+
+<!-- inactive-ok-file: CLAIM-tmpotbk7 CLAIM-657 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Applied, in A's voice. A7 §10, "Curation curates its own evaluators":
+readers dissatisfied with a paper leave, those who remain approve, and
+"Nobody's preferences need have changed", cited correctly as this claim.
+A separates three mechanisms, selection of consumers (this claim),
+transformation of consumers (the record's engineered demand,
+CLAIM-tmpotbk7) and selection of questions (CLAIM-657's costly
+discovery), and says the first and third are the owner's distinction in
+CLAIM-657, which is right.

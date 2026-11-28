@@ -12,7 +12,7 @@ statement: >-
   of the perspective whose ordering is the negotiation's potential, and
   ambivalence is strong saliences of opposite sign with no potential
   absorbing them
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-26'
@@ -37,6 +37,13 @@ history:
     prevailing on a cue-keyed proxy", the reading the question's note of
     2026-10-23 gives as a candidate answer. The question's first line is
     already this claim's, so no line is added (ADR-085). No other change.
+- version: 5
+  date: '2026-11-28'
+  note: >-
+    A dated note: A22 §3 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) gives a gambling case of the
+    claim's perspectives and prefers the claim's reading as an answer
+    to QUESTION-267. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -78,6 +85,7 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-tmpa97fi CLAIM-tmpdfz1y CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpqmwur — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-433 THEORY-893 THEORY-895 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-tmpoj45s CLAIM-tmphxx78 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-437: Wanting and liking are perspective-relative
 
@@ -248,3 +256,35 @@ The exchange supports the claim's separation, adds candidates for what the
 consummatory process appraises (QUESTION-tmpmqrto), and leaves its second defeater,
 individuating the two processes, where it was. In A's voice where not
 marked; the claim is unchanged.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
+
+<!-- inactive-ok-file: DISTINCTION-tmp6mbx8 CLAIM-tmpfbglx CLAIM-tmppqshj CLAIM-tmp4u58c — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Used by the owner as a lever, and extended by A. The owner's U5
+proposes "the wanting-liking distinction might be a useful lever for
+teasing these processes apart", supply–demand from production–consumption
+(QUESTION-tmpwgvc2). A9 quotes this claim's origin correctly and carries
+it to curation: appetitive and consummatory curation
+(DISTINCTION-tmp6mbx8), and two further dimensions of consumption beyond
+wanting and liking, functional and developmental (CLAIM-tmpfbglx). The
+assistant's fill finds that the separation A9 draws between the two
+relations does not use this distinction, which works within consumption
+(CLAIM-tmppqshj); for the owner's lever to separate the relations, wanting
+would have to be read as salience relative to an allocation process,
+which this claim does not do. A9 §11 adds a second-order operation, one
+perspective reweighting another's outputs (CLAIM-tmp4u58c).
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
+
+A22 §3 gives someone gambling despite intending to stop, with six
+perspectives and their signs: incentive-seeking (excitement), consummatory
+(pleasure, boredom or disappointment), protective (anxiety), relational
+(guilt), self-governing (frustration) and relief-seeking (readiness to
+resume). "There is no contradiction in these states coexisting. … the agent
+contains differentiated organizations of significance whose claims acquire
+different degrees of practical efficacy." That is this claim's
+perspective-relative valence and its ambivalence, illustrated, with the
+level-conditional framing of CLAIM-tmphxx78. A22 §12 prefers this claim's
+reading, constituent-relative valence, as the answer to QUESTION-267 (see
+the note there). An illustration, not evidence; part of CLAIM-tmpoj45s.

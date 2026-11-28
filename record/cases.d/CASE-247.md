@@ -119,3 +119,14 @@ From the reading in [NOTE-1761](../notes.d/NOTE-1761.md) ([LIT-2424](../literatu
 checked by the filer: the paper's anecdotes (Bell, California; Rocky
 Mountain News) illustrate the cost side of missing monitoring, not the
 case's demand-reading loop.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
+
+Used, in A's voice. A7 §6 calls this case "an almost exact precursor" of
+curatorial collapse as a capability trap and draws its loop, from
+allocation by engagement to "Further cuts appear economically justified",
+labelled "based on Nucleation's stipulated CASE-247", which is right
+about its standing. A adds that the newsroom loses "the sources,
+expertise, relationships and organizational memory needed to recognize
+what requires investigation", which the case already says, and ties the
+irreversibility to CLAIM-463.

@@ -78,3 +78,16 @@ institutional change".
 That an institution should end, or that its interest in surviving is
 illegitimate. The claim is about whether the finding can be reached
 independently of that interest.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
+
+<!-- inactive-ok-file: CLAIM-tmpohvol — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Applied, in A's voice. A7 §4 cites this claim for its "demand
+reproduction": a producer paid by continued attention may gain by
+keeping a question asked rather than resolving it (CLAIM-tmpohvol), and
+"A good curator should arguably retain the capacity to discover that
+further consumption is unnecessary. The same criterion applies to an AI
+assistant, a physician, an educational institution or a regulatory
+body." It is an analogy: this claim is about an institution ending its
+purpose, A7's about a producer ending a consumer's demand.

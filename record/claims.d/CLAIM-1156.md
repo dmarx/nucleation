@@ -99,3 +99,16 @@ dependency" in the other; an objection "Improves contractual
 specification" or "Diminishes the objector's standing") is this claim's
 learning-versus-suppression contrast applied to a relationship. An
 extension, filed as [CLAIM-1319](CLAIM-1319.md), which rests on this claim. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3
+
+An extension, in A's voice. A3 §5 extends the response kernel to both
+sides of a producer–consumer relation, K_{P,C}(d) = Law(g, u, k_P, k_C,
+P′, C′ | do(d), P, C), assessed through later activity as CLAIM-1095
+corrects, and classifies relations by their developmental effects (mutual
+development, mutual depletion, one side developed at the other's
+expense): "Two transactions can generate identical revenue and immediate
+consumer satisfaction while having radically different developmental
+consequences." The example, an assistant that develops or substitutes for
+a programmer's skill, is CLAIM-605's. Not filed separately: it is this
+claim's kernel with a second post-state.
