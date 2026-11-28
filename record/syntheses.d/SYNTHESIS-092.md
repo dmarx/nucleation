@@ -160,29 +160,29 @@ summary: >-
 ### Care is not the ground (version 3, "Hyper Palatable Foods Explained", 2026-11-28)
 
 The owner asked that the exchange's organizational accounts of empathy,
-sympathy and compassion (SYNTHESIS-018) be related to this question. A
-states QUESTION-460's two parts accurately, keeps the descriptive inquiry,
+sympathy and compassion ([SYNTHESIS-018](SYNTHESIS-018.md)) be related to this question. A
+states [QUESTION-460](../questions.d/QUESTION-460.md)'s two parts accurately, keeps the descriptive inquiry,
 how an organization comes to respond to its constituents, apart from the
-normative one, and adds a separation (QUESTION-460, note of 2026-11-28).
+normative one, and adds a separation ([QUESTION-460](../questions.d/QUESTION-460.md), note of 2026-11-28).
 Constitutive, affective and normative integration of a part into a whole
 come apart: a whole can be constituted by parts whose concerns it
 disregards, care for parts while denying them autonomy, and owe
 obligations to parts whose welfare does not figure in its motivational
-organization (CLAIM-tmpddker, A's). Its third separation, that what is owed
+organization ([CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md), A's). Its third separation, that what is owed
 does not depend on whether the whole has come to care, is held by no
 earlier entry, and it was admitted by a separating case that crosses
-CASE-256's membership with the whole's maintained concern, so that one can
+[CASE-256](../cases.d/CASE-256.md)'s membership with the whole's maintained concern, so that one can
 ask whether obligations track membership, existing concern, both or
-neither (CASE-tmpb2jhm, a variant of CASE-256; CASE-256, note of
+neither ([CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md), a variant of [CASE-256](../cases.d/CASE-256.md); [CASE-256](../cases.d/CASE-256.md), note of
 2026-11-28). Concern for a constituent and the constituent's authority
 vary independently, so care can be paternalistic and rights may protect
 someone from having to elicit the sympathy of those who govern them
-(CLAIM-tmpvdk7o, A's). On CLAIM-671's mechanism A offers one route by
+([CLAIM-tmpvdk7o](../claims.d/CLAIM-tmpvdk7o.md), A's). On [CLAIM-671](../claims.d/CLAIM-671.md)'s mechanism A offers one route by
 which integration raises vulnerability, regulatory capacities moved from
-the constituent to the whole, which is CLAIM-602's mechanism uncited
-(CLAIM-671, note of 2026-11-28). A's third part for the question, through
+the constituent to the whole, which is [CLAIM-602](../claims.d/CLAIM-602.md)'s mechanism uncited
+([CLAIM-671](../claims.d/CLAIM-671.md), note of 2026-11-28). A's third part for the question, through
 what mechanisms constituents' claims become consequential for the
-duty-bearer, is held as CLAIM-523's achievements and CLAIM-624's duty of
+duty-bearer, is held as [CLAIM-523](../claims.d/CLAIM-523.md)'s achievements and [CLAIM-624](../claims.d/CLAIM-624.md)'s duty of
 answerability, not as a part of this question.
 
 ### When a whole's need of a part becomes the part's authority
@@ -380,8 +380,8 @@ an obligation at all, is untouched by every component, as its notes say.
   not an agent ([QUESTION-468](../questions.d/QUESTION-468.md) part 3).
 - Whether [CASE-256](../cases.d/CASE-256.md)'s test has been run on any case.
 
-- **Care and control of terms.** CLAIM-tmpddker says an obligation to a
-  part survives the whole's lack of concern for it, and CLAIM-690 says
+- **Care and control of terms.** [CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md) says an obligation to a
+  part survives the whole's lack of concern for it, and [CLAIM-690](../claims.d/CLAIM-690.md) says
   control over the terms fixes on whom a strengthened responsibility
   falls. No entry joins them, to say that the surviving obligation falls on
   whoever controls the terms whatever they care about.

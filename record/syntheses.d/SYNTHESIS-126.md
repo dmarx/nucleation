@@ -212,39 +212,39 @@ choice of the apparatus, which a record drawn on for views reduces
 observation is that reliable quality assurance is failing in two places at
 once: conference reviewers are overwhelmed, and code written with LLMs
 passes the work of showing that the problem was solved from the developer
-to the reviewer (CLAIM-tmpf63mn). The mechanism is a move of work, not
+to the reviewer ([CLAIM-tmpf63mn](../claims.d/CLAIM-tmpf63mn.md)). The mechanism is a move of work, not
 only a rise in volume. The owner then joined both to the attention-driven
-decline of journalism the record had already examined (CLAIM-656) as one
-curatorial problem (CLAIM-tmpv5kyd). The owner's split gives it its terms:
+decline of journalism the record had already examined ([CLAIM-656](../claims.d/CLAIM-656.md)) as one
+curatorial problem ([CLAIM-tmpv5kyd](../claims.d/CLAIM-tmpv5kyd.md)). The owner's split gives it its terms:
 quality assurance decides what is made available, testing candidates
 against a standard of adequacy, wherever it is done, and curation favours
-some of what is available (TERM-tmpvccfp, DISTINCTION-tmprzhyk; curation
-in the owner's sense is SYNTHESIS-tmp8lqlr's). A's development of the
+some of what is available ([TERM-tmpvccfp](../terms.d/TERM-tmpvccfp.md), [DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md); curation
+in the owner's sense is [SYNTHESIS-tmp8lqlr](SYNTHESIS-tmp8lqlr.md)'s). A's development of the
 mechanism runs in four steps. Under a fixed review budget, more
 submissions let through more inadequate work, by volume, quality and
-congestion compounding (CLAIM-tmpkkn1e, demonstrated in A's model). A
+congestion compounding ([CLAIM-tmpkkn1e](../claims.d/CLAIM-tmpkkn1e.md), demonstrated in A's model). A
 producer charged only for its own verification rationally verifies less
 than the organization needs, capturing automation's benefit while another
-process absorbs its residual cost (CLAIM-tmpjzkiw). The reviewer's trust
+process absorbs its residual cost ([CLAIM-tmpjzkiw](../claims.d/CLAIM-tmpjzkiw.md)). The reviewer's trust
 that a producer has read and checked its own work is shared capital that
 amortizes verification, so displacing assurance raises every producer's
-verification cost and draws down the reviewers' capacity (CLAIM-tmpe8jb6),
+verification cost and draws down the reviewers' capacity ([CLAIM-tmpe8jb6](../claims.d/CLAIM-tmpe8jb6.md)),
 and shallower review can then make upstream diligence less rewarding, a
 reinforcing loop in which the organization may lose the ability to tell
-genuine from apparent productivity (CLAIM-tmpsu10j). Since evaluation is
+genuine from apparent productivity ([CLAIM-tmpsu10j](../claims.d/CLAIM-tmpsu10j.md)). Since evaluation is
 itself a question–answer game, assurance governs where its recursion
-stops and who pays to stop it (CLAIM-tmp8cmnk). The consequence for
+stops and who pays to stop it ([CLAIM-tmp8cmnk](../claims.d/CLAIM-tmp8cmnk.md)). The consequence for
 publishing is that peer review combines assurance and curation, so a
 reviewer spent on finding elementary errors has nothing left to compare
-the significance of adequate work (CLAIM-tmpxxoox), and generative
+the significance of adequate work ([CLAIM-tmpxxoox](../claims.d/CLAIM-tmpxxoox.md)), and generative
 abundance turns evaluation into assurance, after which production adapts
-to what is still evaluated (CLAIM-tmple6cc). The assistant's reading of A's
+to what is still evaluated ([CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md)). The assistant's reading of A's
 evaluation-budget toy shows how far the last step is supported: richer
 appraisal thins as one over the number of candidates under any split, and
-vanishes only where assurance has priority on the budget (CLAIM-tmpgi8hw,
+vanishes only where assurance has priority on the budget ([CLAIM-tmpgi8hw](../claims.d/CLAIM-tmpgi8hw.md),
 demonstrated), so the toy supports crowding-out only on that empirical
-premise (ARG-tmp4jnoo). A matched-task experiment with a shared review
-budget is the lead that would test the mechanism (LEAD-tmpk07np).
+premise ([ARG-tmp4jnoo](../arguments.d/ARG-tmp4jnoo.md)). A matched-task experiment with a shared review
+budget is the lead that would test the mechanism ([LEAD-tmpk07np](../leads.d/LEAD-tmpk07np.md)).
 
 **Editorial judgement goes to editors, and a journal is a feed over
 them.** The owner's architecture separates editorial judgement from
@@ -258,12 +258,12 @@ journal can tell a recommendation from a review and must declare what
 inclusion in its feed means ([CLAIM-1304](../claims.d/CLAIM-1304.md)). A feed's memory is the
 provenance of the decisions that shaped it, not a cache of what it showed
 ([CLAIM-1302](../claims.d/CLAIM-1302.md)). The owner has since corrected the word: a feed is just a
-cache, whose main property is its memory (TERM-tmpe1umo), and the
-structure CLAIM-1302 describes needs a name of its own, a record, a memory
+cache, whose main property is its memory ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)), and the
+structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a name of its own, a record, a memory
 that keeps distinctions about how its contents came to be there
-(TERM-tmpcxbrk, with A's definition; SYNTHESIS-017). The new term rivals
-TERM-177, and if the owner adopts it, CLAIM-1302, CLAIM-1321 and
-CLAIM-1344 would be restated in its terms (TERM-tmpe1umo, "What it would
+([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md), with A's definition; [SYNTHESIS-017](SYNTHESIS-017.md)). The new term rivals
+[TERM-177](../terms.d/TERM-177.md), and if the owner adopts it, [CLAIM-1302](../claims.d/CLAIM-1302.md), [CLAIM-1321](../claims.d/CLAIM-1321.md) and
+[CLAIM-1344](../claims.d/CLAIM-1344.md) would be restated in its terms ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), "What it would
 replace"); nothing is restated yet. The assistant's gap fill ([CLAIM-1321](../claims.d/CLAIM-1321.md)) then makes the
 journal exact, and it is demonstrated. A feed's memory divides into the
 history of its data, of its definition and of its judgements. Where the
@@ -373,8 +373,8 @@ What the line leaves open:
 
 ## Not stated on the record
 
-- **Displaced assurance and the editors' feed.** CLAIM-tmpxxoox has
-  reviewers spent on assurance unable to curate, and CLAIM-1344 moves
+- **Displaced assurance and the editors' feed.** [CLAIM-tmpxxoox](../claims.d/CLAIM-tmpxxoox.md) has
+  reviewers spent on assurance unable to curate, and [CLAIM-1344](../claims.d/CLAIM-1344.md) moves
   editorial judgement to taggers over work published anywhere. No entry
   says whether separating certification from hosting relieves the
   displacement or only moves it onto editors.

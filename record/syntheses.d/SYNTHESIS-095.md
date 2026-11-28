@@ -263,21 +263,21 @@ line's accounts, which the part accounts name.
 
 The filing of 2026-11-28 put the line's entries on fluency and the burdens
 of correction in a part synthesis whose first line is self-correction,
-SYNTHESIS-tmplyx8o, since they rest on the same exchange's account of
+[SYNTHESIS-tmplyx8o](SYNTHESIS-tmplyx8o.md), since they rest on the same exchange's account of
 affective selection of voice. They meet this line's parts through held
 entries they apply. A fall in visible coordination cost can be
 displacement among other things, and a whole can be fluent by exporting
-disfluency to its parts (CLAIM-tmp4hu4p, CLAIM-tmp1h9gx). Affective costs
+disfluency to its parts ([CLAIM-tmp4hu4p](../claims.d/CLAIM-tmp4hu4p.md), [CLAIM-tmp1h9gx](../claims.d/CLAIM-tmp1h9gx.md)). Affective costs
 can put contestation out of a member's reach without changing its merits,
-the owner's litigation as siege (CLAIM-748, in SYNTHESIS-098) carried
-inward (CLAIM-tmpmrtjn). Displaced corrective burdens fall hardest on the
-most conscientious, CLAIM-713's exploitable commitment (in
-SYNTHESIS-099), and may deplete the whole's capacity to correct itself
-(CLAIM-tmp8yofo). When control over the consequences of members' epistemic
+the owner's litigation as siege ([CLAIM-748](../claims.d/CLAIM-748.md), in [SYNTHESIS-098](SYNTHESIS-098.md)) carried
+inward ([CLAIM-tmpmrtjn](../claims.d/CLAIM-tmpmrtjn.md)). Displaced corrective burdens fall hardest on the
+most conscientious, [CLAIM-713](../claims.d/CLAIM-713.md)'s exploitable commitment (in
+[SYNTHESIS-099](SYNTHESIS-099.md)), and may deplete the whole's capacity to correct itself
+([CLAIM-tmp8yofo](../claims.d/CLAIM-tmp8yofo.md)). When control over the consequences of members' epistemic
 activity makes an organization responsible for their epistemic capacities
-is open (QUESTION-tmplss33). The exchange's entries on what a whole owes
-its parts regardless of care are in SYNTHESIS-092 (CLAIM-tmpddker,
-CASE-tmpb2jhm, CLAIM-tmpvdk7o).
+is open ([QUESTION-tmplss33](../questions.d/QUESTION-tmplss33.md)). The exchange's entries on what a whole owes
+its parts regardless of care are in [SYNTHESIS-092](SYNTHESIS-092.md) ([CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md),
+[CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md), [CLAIM-tmpvdk7o](../claims.d/CLAIM-tmpvdk7o.md)).
 
 ## Entries of this line mapped by organizational-normativity's parts
 

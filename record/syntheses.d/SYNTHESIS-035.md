@@ -198,24 +198,24 @@ unless a body is cited.
   [CLAIM-540](../claims.d/CLAIM-540.md) complements [CLAIM-025](../claims.d/CLAIM-025.md).
 **Capture, addiction and pleasantness** (version 6, the exchanges of
 2026-11-28). Two part syntheses shared with organizational-affect join the
-line. SYNTHESIS-tmpmh2jz holds that a stimulus can capture regulatory
+line. [SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md) holds that a stimulus can capture regulatory
 precedence without falsifying the signals it outweighs, on the line's split
 of claimed precedence from granted authority and of access, authority and
-action (CLAIM-tmp4l9z2, resting on CLAIM-283 and CLAIM-349 of
-SYNTHESIS-039), and that behavioural addiction is a regime reproducing the
-conditions of its own precedence (CLAIM-tmpoj45s), whose route of producing
+action ([CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md), resting on [CLAIM-283](../claims.d/CLAIM-283.md) and [CLAIM-349](../claims.d/CLAIM-349.md) of
+[SYNTHESIS-039](SYNTHESIS-039.md)), and that behavioural addiction is a regime reproducing the
+conditions of its own precedence ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)), whose route of producing
 the demand it relieves is the pursuit-side counterpart of
-SYNTHESIS-039's self-maintaining protective regimes (CLAIM-tmpojysa,
-beside CLAIM-445 and CLAIM-446); the record's checks find the exchange's
+[SYNTHESIS-039](SYNTHESIS-039.md)'s self-maintaining protective regimes ([CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md),
+beside [CLAIM-445](../claims.d/CLAIM-445.md) and [CLAIM-446](../claims.d/CLAIM-446.md)); the record's checks find the exchange's
 models stipulate their effects and cannot tell addiction from passion
-(CLAIM-tmpsjgyu, CLAIM-tmprmqsf, the latter CLAIM-1310's fold).
-SYNTHESIS-tmp4fkt7 reads hedonism as a regime granting consummatory
-feedback authority over the motivational ordering (CLAIM-tmpqmwur), the
-hedonic case of CLAIM-442's claims and grants in SYNTHESIS-044, and gluttony
+([CLAIM-tmpsjgyu](../claims.d/CLAIM-tmpsjgyu.md), [CLAIM-tmprmqsf](../claims.d/CLAIM-tmprmqsf.md), the latter [CLAIM-1310](../claims.d/CLAIM-1310.md)'s fold).
+[SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md) reads hedonism as a regime granting consummatory
+feedback authority over the motivational ordering ([CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md)), the
+hedonic case of [CLAIM-442](../claims.d/CLAIM-442.md)'s claims and grants in [SYNTHESIS-044](SYNTHESIS-044.md), and gluttony
 as that loop outrunning the concerns that should check it
-(CLAIM-tmpprff7). Whether a pursuit regime that produces its own demand and
+([CLAIM-tmpprff7](../claims.d/CLAIM-tmpprff7.md)). Whether a pursuit regime that produces its own demand and
 a protective regime that shapes its own evidence are one kind is stated by
-no entry (SYNTHESIS-tmpmh2jz, "Not stated on the record").
+no entry ([SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md), "Not stated on the record").
 
 Across to organizational-normativity ([SYNTHESIS-038](SYNTHESIS-038.md)), by dependency:
 

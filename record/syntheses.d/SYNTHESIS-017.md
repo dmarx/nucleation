@@ -161,24 +161,24 @@ justified its revision ([CLAIM-250](../claims.d/CLAIM-250.md)).
 line's object apart from its nearest neighbour. A feed is just a cache,
 whose main property is its memory: it keeps content made available by an
 ongoing process of encounter, and need not know why anything entered it
-(TERM-tmpe1umo, the owner's, in A's wording). That narrows the owner's own
+([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), the owner's, in A's wording). That narrows the owner's own
 earlier definition of a feed as a view with a memory, whose gloss, A's,
-had the memory keep what the view contained and why (TERM-177); the two
+had the memory keep what the view contained and why ([TERM-177](../terms.d/TERM-177.md)); the two
 rival each other, and which is adopted is the owner's call. The structure
 that keeps the why the owner named a record, to match the record's own
 usage: on A's definition, a maintained memory structured to preserve
 distinctions about past objects, events, judgements and relationships,
-with provenance a property it can have to varying degrees, in TERM-100's
-senses (TERM-tmpcxbrk). The distinction is the owner's, and its criterion
+with provenance a property it can have to varying degrees, in [TERM-100](../terms.d/TERM-100.md)'s
+senses ([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)). The distinction is the owner's, and its criterion
 A's: a feed lets the past condition the future, a record lets an
 organization interrogate how the past came to condition it; two feeds with
 the same contents, one formed by many independent evaluations and the
 other by recirculating one node's selection, have the same value as feeds
 and are told apart only as records, and respond differently when the
-influential node is withdrawn (DISTINCTION-tmpz91qv). The same holds at the
+influential node is withdrawn ([DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)). The same holds at the
 level of a collection: artifacts each correct do not make an adequate
 collection, since quality assurance works artifact by artifact and
-curation on the whole (CLAIM-tmplqqqc, A's, on the owner's split between
+curation on the whole ([CLAIM-tmplqqqc](../claims.d/CLAIM-tmplqqqc.md), A's, on the owner's split between
 the two).
 
 **Neither conclusions nor support topology fix revision, and sufficiency
@@ -282,9 +282,9 @@ to condensing ([CLAIM-tmpyk9r5](../claims.d/CLAIM-tmpyk9r5.md)).
 ## Where it stands
 
 The feed–record distinction is the owner's, Proposed, with A's definitions;
-it rivals the owner's earlier TERM-177, and the entries stated in that
-term's sense (CLAIM-1302, CLAIM-1321, CLAIM-1344) would be restated with
-TERM-tmpcxbrk if the owner adopts the new terms (TERM-tmpe1umo, "What it
+it rivals the owner's earlier [TERM-177](../terms.d/TERM-177.md), and the entries stated in that
+term's sense ([CLAIM-1302](../claims.d/CLAIM-1302.md), [CLAIM-1321](../claims.d/CLAIM-1321.md), [CLAIM-1344](../claims.d/CLAIM-1344.md)) would be restated with
+[TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md) if the owner adopts the new terms ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), "What it
 would replace").
 
 The formal core is firm: [CLAIM-293](../claims.d/CLAIM-293.md), [CLAIM-294](../claims.d/CLAIM-294.md), [CLAIM-299](../claims.d/CLAIM-299.md) and [CLAIM-300](../claims.d/CLAIM-300.md) are
@@ -345,11 +345,11 @@ no component cites it. [QUESTION-288](../questions.d/QUESTION-288.md) and [QUEST
   grounds keeps.
 
 - **The feed–record pair and the separations by construction.**
-  DISTINCTION-tmpz91qv's two feeds with the same contents and different
-  histories have the shape of CLAIM-294's two histories with the same
+  [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)'s two feeds with the same contents and different
+  histories have the shape of [CLAIM-294](../claims.d/CLAIM-294.md)'s two histories with the same
   conclusions and different revisions; no entry says the distinction is
-  that result, or that a record in TERM-tmpcxbrk's sense is what
-  CLAIM-294 shows a conclusion-only memory lacks.
+  that result, or that a record in [TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)'s sense is what
+  [CLAIM-294](../claims.d/CLAIM-294.md) shows a conclusion-only memory lacks.
 
 ## What it does not say
 
