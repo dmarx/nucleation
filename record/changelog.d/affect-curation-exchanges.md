@@ -5,3 +5,10 @@
   - A's: inter-level affective communication and affective capture; empathy and compassion as organizational relations, and obligation independent of care; affective governance as epistemic selection; corrective burdens and contestable fluency; the curatorial network; behavioural addiction as a regime that reproduces its own precedence.
   - Gap fills checking A's toy models, several of which do not show what A reads from them.
 - Thirty-two works registered as Deferred, among them the hyper-palatability criteria, I-PACE, Robinson and Berridge 2025, and the psychological-safety and voice literature.
+- Three contributions of the assistant's across both exchanges, filed at the owner's request:
+  - CLAIM-tmpofbt1 (demonstrated): a monitor that hears only of problems cannot tell nothing wrong from going unreported or going well, and the two confounds need separate remedies.
+  - CLAIM-tmpl6xq1 (a hypothesis): an engineered food and an engagement-optimized feed capture precedence by one mechanism at two scales, with LEAD-tmpp01jo to test it by reading.
+
+### Changed
+
+- The read-and-file skill, step 9a: a model's reading now also checks which conclusions the model builds in, and runs the model with the suspect term neutralized. The filing showed the step was missing: in three of A's models the verdict was built in.

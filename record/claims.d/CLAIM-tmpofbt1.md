@@ -1,0 +1,106 @@
+---
+status: Proposed
+title: A monitor that hears only of problems cannot tell nothing wrong from going unreported or going well
+statement: >-
+  An organization that learns of its state only through reports of problems
+  receives the same silence when nothing is wrong, when problems go
+  unreported and when things are going well, so its silence is evidence of
+  none of the three; telling them apart takes two remedies that neither
+  substitutes for the other: a channel for positive appraisal, which
+  separates going well from not, and an estimate of the reporting rate that
+  does not come from the reports, which separates nothing wrong from
+  unreported
+version: 1
+role: thesis
+warrant: demonstrated
+defeated_if: >-
+  An error in the derivation; or a problem-only monitor whose output
+  depends on something besides the number of problems and the rate at
+  which they are reported, so that silence does carry information about
+  positive states or about reporting; or a showing that a held entry
+  already states the two-remedy result, so that this restates it.
+tags:
+- epistemology
+- self-governance
+- emotion-and-affect
+date: '2026-11-28'
+line:
+- self-correction
+- organizational-affect
+- distributed-agency
+rests_on:
+- CLAIM-tmpndl8b
+- CLAIM-tmp0978f
+complements:
+- CLAIM-897
+summary: >-
+  The assistant's, offered at the close of the filing of the exchanges
+  "Hyper Palatable Foods Explained" and "Explain Questions Answer Game"
+  and filed at the owner's request on 2026-11-28 (read-and-file step 12).
+  It joins the owner's E2 U8 claim that only some processes can register
+  pleasantness (CLAIM-tmpndl8b) to A's E1 A16 identity that a count of
+  reports cannot tell fewer problems from less reporting (CLAIM-tmp0978f).
+  Neither entry states that the two confounds are separate, or that each
+  needs its own remedy. The wording is the assistant's (Claude, in this
+  session); adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-tmpndl8b CLAIM-tmp0978f CLAIM-897 CLAIM-361 QUESTION-063 SYNTHESIS-tmplyx8o SYNTHESIS-tmp4fkt7 — Proposed or new; the premises, a neighbour, and the accounts this joins, filed or noted in the filing of 2026-11-28 -->
+
+# CLAIM-tmpofbt1: A monitor that hears only of problems cannot tell nothing wrong from going unreported or going well
+
+## The derivation
+
+Take an organization whose monitor receives only reports of problems. Its
+constituents detect D problems and report each with probability p, so the
+monitor's expected reading is R = pD (CLAIM-tmp0978f). By the owner's
+E2 U8 (CLAIM-tmpndl8b), the monitor has no channel for a positive appraisal
+P: every process can signal that something is wrong, but registering that
+an encounter went well needs a process of another class, which a
+problem-only monitor lacks. So R is a function of D and p alone, and P is
+not an argument of it.
+
+Silence is R = 0. That holds when D = 0, whatever p and P are, and when
+p = 0, whatever D and P are. So the following give one reading:
+
+- nothing is wrong, and nothing is going especially well (D = 0, P = 0);
+- nothing is wrong, and things are going well (D = 0, P = 1);
+- problems go unreported (p = 0, D > 0), whatever P is.
+
+**Two remedies, not one.** Give the monitor a positive channel, so that it
+reads (R, P). Going well now separates from not going well, but at R = 0,
+D = 0 and p = 0 still give the same reading. Give it instead an estimate of
+p that does not come from R (an audit, a seeded report, a measured
+willingness to speak). Nothing wrong now separates from unreported, but
+going well still does not separate from merely not going badly. Each remedy
+removes one confound and leaves the other. Checked by enumerating the four
+states with `python3 -I`: all read R = 0, and adding P leaves two classes,
+not four.
+
+## Admission
+
+By derivation (ADR-075, step 5). The inference is valid and short, and no
+held claim states its conclusion. CLAIM-tmpndl8b says a problem-only monitor
+cannot characterize a pleasant stimulus. CLAIM-tmp0978f says reports cannot
+separate a change in D from a change in p. Neither says that silence is
+compatible with all three states at once, or that the two confounds are
+independent, so that fixing one leaves the other.
+
+## Where it meets the record
+
+- CLAIM-897 holds the evaluative-space neutral point, both channels low,
+  as "valence undefined, not neutral". This is its organizational analogue
+  for the monitor. Low output on a problem-only channel is undefined as to
+  the positive side, which the monitor does not have.
+- A9 §7 of the exchange "Hyper Palatable Foods Explained" says "affective
+  silence is not evidence of satisfaction". That filing mapped it to
+  CLAIM-361 and to the inverse problem of QUESTION-063. This claim gives
+  the sentence its conditions.
+- It is a component for SYNTHESIS-tmplyx8o (self-correction) and
+  SYNTHESIS-tmp4fkt7 (pleasantness), neither of which yet integrates it.
+
+## What it does not say
+
+- Not that problem-only monitoring is useless. It detects problems when
+  they are reported.
+- Not that positive appraisal is the only thing silence hides.
+- Not which estimate of p is available in a given organization.
