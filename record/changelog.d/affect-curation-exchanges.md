@@ -1,0 +1,7 @@
+### Added
+
+- Two ChatGPT exchanges filed together, "Hyper Palatable Foods Explained" and "Explain Questions Answer Game" (both shared 2026-11-28), with their curation entry of 2026-11-28. About 210 Proposed entries were filed and about 90 held entries received dated notes. Among them:
+  - The owner's: affect is level-conditional; a message can be consequential without being conscious; quality-assurance work displaced onto reviewers; curation as consumption, distinct from producer QA; pleasantness as the pull to pursue again; obstruction against positive appraisal; positive appraisal needs a partial ordering; the feed model; and feed (cache) against record.
+  - A's: inter-level affective communication and affective capture; empathy and compassion as organizational relations, and obligation independent of care; affective governance as epistemic selection; corrective burdens and contestable fluency; the curatorial network; behavioural addiction as a regime that reproduces its own precedence.
+  - Gap fills checking A's toy models, several of which do not show what A reads from them.
+- Thirty-two works registered as Deferred, among them the hyper-palatability criteria, I-PACE, Robinson and Berridge 2025, and the psychological-safety and voice literature.
