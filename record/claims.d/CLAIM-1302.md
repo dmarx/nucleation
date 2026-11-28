@@ -1,6 +1,6 @@
 ---
 number: 1302
-status: Proposed
+status: Superseded
 formerly:
 - CLAIM-tmpmq8lk
 title: 'A feed''s memory is provenance, not cache'
@@ -10,7 +10,7 @@ statement: >-
   was shown and a memory says why, so a feed can be modelled as a versioned
   query with an append-only history of editorial actions, and curation
   becomes part of the record it curates
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-25'
@@ -25,6 +25,15 @@ history:
     Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
     exchange "Hyper article interpretation" states its proposition without
     citing it, in §6. No other change.
+- version: 4
+  date: '2026-11-28'
+  note: >-
+    Superseded by CLAIM-tmpb476o, which restates it in the owner's terms
+    of U17 of the exchange "Explain Questions Answer Game" (2026-11-28): a
+    feed is a cache, and what this claim described is a record. The
+    content is unchanged; on U17 this wording, "a feed's memory is
+    provenance, not cache", is false by definition. Demonstrated at the
+    owner's request; merging it is the owner's adoption.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,9 +65,13 @@ summary: >-
   the owner's call.
 works:
 - hyperarticles
+superseded_by:
+- CLAIM-tmpb476o
 ---
+<!-- inactive-ok-file: CLAIM-tmpb476o — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
 
-<!-- inactive-ok-file: TERM-177 CLAIM-250 CLAIM-1321 — Proposed; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
+<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by TERM-tmpe1umo; this claim is itself superseded by CLAIM-tmpb476o, stated in the new terms -->
+<!-- inactive-ok-file: CLAIM-250 CLAIM-1321 — Proposed or Superseded; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
 
 # CLAIM-1302: A feed's memory is provenance, not cache
 

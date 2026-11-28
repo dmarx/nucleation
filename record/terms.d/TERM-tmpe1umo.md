@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'feed (cache)'
 statement: >-
   feed: a cache; the content a position in a network has received over a
@@ -7,7 +7,15 @@ statement: >-
   no account of why any item entered it; its one defining property is its
   memory, and the structure that would make that memory's formation
   reconstructible belongs to a record (TERM-tmpcxbrk), not to the feed
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    Adopted, superseding TERM-177, at the owner's request of 2026-11-28 to
+    demonstrate the recommendation: the term is the owner's own
+    correction, so it replaces the owner's earlier definition rather than
+    rivalling it. Merging this is the owner's adoption.
 tags:
 - information-retrieval
 - databases
@@ -15,8 +23,6 @@ date: '2026-11-28'
 line:
 - records-of-inquiry
 - organizational-affect
-rivals:
-- TERM-177
 summary: >-
   The owner's correction at U17 of the exchange "Explain Questions Answer
   Game" (ChatGPT, 2026-11-28): "[CLAIM-1302](../claims.d/CLAIM-1302.md) is describing a feed with
@@ -27,9 +33,10 @@ summary: >-
   the exchange "Hyper article interpretation", added a history of "what it
   contained and why"; the why is what U17 removes. A29's wording, "A cache
   of content accumulated through an ongoing process of encounter or
-  delivery", is A's. Filed in the owner's voice; adopting it, and settling
-  its rivalry with [TERM-177](TERM-177.md), is the owner's call.
+  delivery", is A's. Filed in the owner's voice; adopting it is the owner's call; it
+  supersedes TERM-177 (2026-11-28).
 ---
+<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmppiv05 CLAIM-tmptpeh3 DISTINCTION-tmpz91qv TERM-177 TERM-tmpcxbrk — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-tmpe1umo: feed (cache)
@@ -53,15 +60,21 @@ in ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)). That model needs a feed's 
 and its sampling rate ([CLAIM-tmptpeh3](../claims.d/CLAIM-tmptpeh3.md)), and nothing about the provenance of
 what it holds.
 
-## What it would replace
+## What it replaces
 
-[TERM-177](TERM-177.md), the owner's earlier definition, is a view with a memory, glossed
-(by A, not the owner) as keeping "what it contained and why". This term keeps
-the memory and drops the why. The two cannot both be adopted for the same
-use, so this one `rivals` it. If the owner adopts this one, [TERM-177](TERM-177.md) is
-Superseded and the hyperarticle entries stated in it ([CLAIM-1302](../claims.d/CLAIM-1302.md),
-[CLAIM-1321](../claims.d/CLAIM-1321.md), [CLAIM-1344](../claims.d/CLAIM-1344.md)) would be restated with [TERM-tmpcxbrk](TERM-tmpcxbrk.md) where they
-need the why.
+TERM-177, the owner's earlier definition, is a view with a memory. Its
+gloss, which was A's and not the owner's, keeps "what it contained and
+why". This term keeps the memory and drops the why. The two could not both
+be adopted for the same use. Since this one is the owner's own correction,
+it supersedes TERM-177 (2026-11-28). The hyperarticle claims stated in
+TERM-177 are restated where they need the why:
+
+- CLAIM-1302 as CLAIM-tmpb476o;
+- CLAIM-1321 as CLAIM-tmpwiyyr.
+
+Both successors are stated with TERM-tmpcxbrk. CLAIM-1344, the owner's
+"journal as a feed over editors", keeps its words; its note of 2026-11-28
+says what this term changes for it.
 
 ## Distinctions
 

@@ -3,7 +3,7 @@ number: 21
 status: Proposed
 formerly:
 - SYNTHESIS-tmpic4aw
-title: 'Organizational affect: seven parts on one root'
+title: 'Organizational affect: one functional root'
 statement: >-
   The organizational-affect line asks whether, and in what sense, an
   organization bears affect, and answers in seven parts that rest on one
@@ -17,7 +17,7 @@ statement: >-
   are joined by
   premises their components state, the root is held back by one unanswered
   objection, and the line makes no claim beyond its parts
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -39,6 +39,16 @@ history:
     from the body and not redone; they are in version 2 and the curation
     entry of 2026-11-10. Retitled from 'Organizational affect: three
     accounts on valence', which the seven parts made false.
+- version: 4
+  date: '2026-11-28'
+  note: >-
+    Retitled from "Organizational affect: seven parts on one root" to
+    "Organizational affect: one functional root" at the owner's request of
+    2026-11-28, to demonstrate the recommendation that a line account's
+    title carry no count of its parts, since a count goes stale with each
+    part added (this title was changed for that reason in its previous
+    version). ADR-148 makes a title an address; the statement, which holds
+    the count, is unchanged.
 defeated_if: >-
   A part synthesis or component misstated or misattributed here; an
   in-force component of the organizational-affect line that no part
@@ -77,7 +87,7 @@ bears_on:
 <!-- inactive-ok-file: ADR-151 CLAIM-039 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpaqezl CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 <!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpcyu83 SYNTHESIS-tmplyx8o — not in force; cited at drafting -->
 
-# SYNTHESIS-021: Organizational affect: seven parts on one root
+# SYNTHESIS-021: Organizational affect: one functional root
 
 *The synthesis of the organizational-affect line, over its seven part syntheses and one it shares with self-correction. The line was set aside on 2026-10-04 and reopened by the owner on 2026-10-23. Version 3 takes the exchanges "Hyper Palatable Foods Explained" and "Explain Questions Answer Game" (ChatGPT, 2026-11-28) into account, under [ADR-151](../decisions.d/ADR-151.md); their map of turns is in the curation entry. "A" is ChatGPT in those exchanges. It adds nothing. Its standing is its components'.*
 

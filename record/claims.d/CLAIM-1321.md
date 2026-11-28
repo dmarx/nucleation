@@ -1,6 +1,6 @@
 ---
 number: 1321
-status: Proposed
+status: Superseded
 formerly:
 - CLAIM-tmptn64c
 title: 'Only judgements need keeping as feed memory'
@@ -11,7 +11,7 @@ statement: >-
   why-provenance, so only judgements, such as an editor's tag or an owner's
   ruling, must be kept as events, and a luria record keeps them in its
   sources while its generated views keep none
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -20,6 +20,14 @@ history:
     tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
     atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
     documented as a line. No other change.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    Superseded by CLAIM-tmpwiyyr, the same claim in the owner's terms of
+    U17 of the exchange "Explain Questions Answer Game" (2026-11-28): a
+    feed's memory is a cache, and what must be kept of its history is a
+    record. Demonstrated at the owner's request; merging it is the owner's
+    adoption.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -51,9 +59,14 @@ summary: >-
   stored and when it can be recomputed, and where a luria record keeps
   each part. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
+superseded_by:
+- CLAIM-tmpwiyyr
 ---
+<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
 
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1344 CLAIM-1304 CLAIM-1242 — Proposed; the owner's feed and journal, A's claims on the memory and the tag, and the assistant's claim on what lives on the host -->
+<!-- inactive-ok-file: CLAIM-1302 until 2027-02-28 — Superseded; a premise this claim depends on (`rests_on`), restated as CLAIM-tmpb476o; this claim is itself superseded by CLAIM-tmpwiyyr -->
+<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by TERM-tmpe1umo -->
+<!-- inactive-ok-file: CLAIM-1344 CLAIM-1304 CLAIM-1242 — Proposed; the owner's feed and journal, A's claims on the memory and the tag, and the assistant's claim on what lives on the host -->
 
 # CLAIM-1321: Only judgements need keeping as feed memory
 

@@ -91,3 +91,22 @@ which "already uses volunteer taggers to curate scholarly information".
   assistant's) asks what a feed needs to be one.
 - Not who keeps the work available. That is the owner's U6,
   [CLAIM-1330](CLAIM-1330.md).
+
+## Note of 2026-11-28: TERM-177 superseded (the assistant, at the owner's request)
+
+<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`): replaced by TERM-tmpe1umo, so ask again whether the owner restates this claim in the new terms -->
+<!-- inactive-ok-file: TERM-tmpe1umo TERM-tmpcxbrk CLAIM-tmpwiyyr DISTINCTION-tmpz91qv — Proposed or new; the owner's new terms and the assistant's restatement of CLAIM-1321 -->
+
+This claim is stated in TERM-177, "a view (with a memory) over data". The
+owner's U17 in the exchange "Explain Questions Answer Game" narrows feed
+to a cache (TERM-tmpe1umo, which now supersedes TERM-177) and names the
+structured memory a record (TERM-tmpcxbrk; DISTINCTION-tmpz91qv). On those
+terms, what this claim's journal keeps (attributable judgements, kept as
+events, with a declared rule for combining them) is a record over
+editors, which readers consume as a feed. CLAIM-tmpwiyyr says so.
+
+This claim is the owner's and keeps the owner's words. Whether to restate
+it as "a journal can be a record over editors" is the owner's call. The
+assistant's recommendation is to restate it, so that no claim in force is
+stated in a superseded term. It is left as it is here because a
+restatement of the owner's own claim should be the owner's.

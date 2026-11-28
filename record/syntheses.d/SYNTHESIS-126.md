@@ -14,7 +14,7 @@ statement: >-
   from producers onto reviewers, which under a bounded review budget
   draws down shared trust, lets more inadequate work through and crowds
   out the curation the same reviewers were to do
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-28'
@@ -31,6 +31,14 @@ history:
     feed is only a cache and the structure CLAIM-1302 describes is a
     record, is set against the journal paragraph (TERM-tmpe1umo,
     TERM-tmpcxbrk). The title is unchanged.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    TERM-177 is superseded by the owner's TERM-tmpe1umo, and CLAIM-1302
+    and CLAIM-1321 are restated in the record term as CLAIM-tmpb476o and
+    CLAIM-tmpwiyyr, which replace them among the components, at the
+    owner's request of 2026-11-28 to demonstrate the recommendation.
+    CLAIM-1344 keeps the owner's words. The title is unchanged.
 defeated_if: >-
   A component misstated or misattributed here, its scope conditions
   included; an in-force entry carrying the line scholarly-publishing left
@@ -67,10 +75,9 @@ integrates:
 - QUESTION-542
 - QUESTION-534
 - CLAIM-1344
-- TERM-177
 - CLAIM-1304
-- CLAIM-1302
-- CLAIM-1321
+- CLAIM-tmpb476o
+- CLAIM-tmpwiyyr
 - CLAIM-1330
 - CLAIM-1291
 - CLAIM-1346
@@ -100,6 +107,7 @@ bears_on:
 - QUESTION-542
 - QUESTION-534
 ---
+<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
 
 <!-- inactive-ok-file: CLAIM-1229 CLAIM-1258 CLAIM-1306 CLAIM-1323 CLAIM-1325 CLAIM-178 CLAIM-1283 TERM-175 CLAIM-1292 CLAIM-1224 CLAIM-1273 CLAIM-1215 CLAIM-1223 CLAIM-1344 TERM-177 CLAIM-1304 CLAIM-1302 CLAIM-1321 CLAIM-1330 CLAIM-1291 CLAIM-1346 CLAIM-1242 CLAIM-1290 CLAIM-1226 CLAIM-1213 CLAIM-1314 CLAIM-1299 ADR-143 ADR-146 ADR-151 — Proposed; the line's components filed or mapped from the exchange "Hyper article interpretation", the manuscript protocol cited as context, and the decisions that made the line and this kind of synthesis -->
 <!-- inactive-ok-file: ARG-tmp4jnoo CLAIM-656 CLAIM-tmp8cmnk CLAIM-tmpe8jb6 CLAIM-tmpf63mn CLAIM-tmpgi8hw CLAIM-tmpjzkiw CLAIM-tmpkkn1e CLAIM-tmple6cc CLAIM-tmpsu10j CLAIM-tmpv5kyd CLAIM-tmpxxoox DISTINCTION-tmprzhyk SYNTHESIS-017 SYNTHESIS-tmp8lqlr TERM-tmpcxbrk TERM-tmpe1umo TERM-tmpvccfp — not in force; cited in version 2 from the exchange "Explain Questions Answer Game" -->
@@ -257,16 +265,17 @@ an editor to a particular version, with a stated meaning and reason, so a
 journal can tell a recommendation from a review and must declare what
 inclusion in its feed means ([CLAIM-1304](../claims.d/CLAIM-1304.md)). A feed's memory is the
 provenance of the decisions that shaped it, not a cache of what it showed
-([CLAIM-1302](../claims.d/CLAIM-1302.md)). The owner has since corrected the word: a feed is just a
+(CLAIM-1302, now restated as CLAIM-tmpb476o). The owner has since corrected the word: a feed is just a
 cache, whose main property is its memory ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)), and the
 structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a name of its own, a record, a memory
 that keeps distinctions about how its contents came to be there
-([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md), with A's definition; [SYNTHESIS-017](SYNTHESIS-017.md)). The new term rivals
-[TERM-177](../terms.d/TERM-177.md), and if the owner adopts it, [CLAIM-1302](../claims.d/CLAIM-1302.md), [CLAIM-1321](../claims.d/CLAIM-1321.md) and
-[CLAIM-1344](../claims.d/CLAIM-1344.md) would be restated in its terms ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), "What it would
-replace"); nothing is restated yet. The assistant's gap fill ([CLAIM-1321](../claims.d/CLAIM-1321.md)) then makes the
-journal exact, and it is demonstrated. A feed's memory divides into the
-history of its data, of its definition and of its judgements. Where the
+([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md), with A's definition; [SYNTHESIS-017](SYNTHESIS-017.md)). The feed term
+supersedes TERM-177. CLAIM-1302 is restated in the record term as
+CLAIM-tmpb476o: a record keeps the provenance of selection. The owner's
+CLAIM-1344 keeps its words, pending the owner. The assistant's gap fill,
+restated as CLAIM-tmpwiyyr, then makes the journal exact, and it is
+demonstrated. A feed's record divides into the history of its data, of
+its definition and of its judgements. Where the
 feed is a deterministic query, why an object was included can be
 recomputed from the first two, as its why-provenance. A ranking that reads
 engagement, or a random draw, counts as deterministic only once those
@@ -346,7 +355,7 @@ component applies them to editorial governance (see below).
 ## Where it stands
 
 The firm steps are the record's own: [CLAIM-469](../claims.d/CLAIM-469.md) and [CLAIM-299](../claims.d/CLAIM-299.md) with their
-cases, and the assistant's checked results, [CLAIM-1321](../claims.d/CLAIM-1321.md),
+cases, and the assistant's checked results, CLAIM-tmpwiyyr,
 [CLAIM-1290](../claims.d/CLAIM-1290.md) and [CLAIM-1242](../claims.d/CLAIM-1242.md). What publishing should become is a
 proposal. The architecture of hyperarticle, many views, journals as feeds
 over editors and hosts as publishers is the owner's. Its development into
