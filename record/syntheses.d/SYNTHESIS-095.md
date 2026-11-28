@@ -3,7 +3,7 @@ number: 95
 status: Proposed
 formerly:
 - SYNTHESIS-tmpt2tjp
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -63,7 +63,21 @@ history:
     directly, in a new section, since its scope is none of the six parts'.
     The summary's count of entries integrated directly changes from ten to
     eleven. The title is unchanged.
-title: 'Dependence-and-domination: six parts, no more'
+- version: 6
+  date: '2026-11-28'
+  note: >-
+    Revised to take the exchange "Hyper Palatable Foods Explained"
+    (ChatGPT, 2026-11-28) into account, under ADR-151. Its entries on
+    fluency and corrective burdens carry this line first and are
+    integrated by a cross-line part shared with self-correction,
+    SYNTHESIS-tmplyx8o, added to `integrates`; its entries on care and
+    obligation joined SYNTHESIS-092, now version 3. A section, "A part
+    shared with self-correction", says how the new part meets the six.
+    The rest of the body, its counts included, is unchanged and waits for
+    the line's rewrite under ADR-151. Retitled from
+    'Dependence-and-domination: six parts, no more', which the shared part
+    made false.
+title: 'Dependence-and-domination: six parts and a bridge'
 statement: >-
   The dependence-and-domination line is six accounts: what wholes and parts
   owe and claim; what those who govern an arrangement others depend on owe;
@@ -72,13 +86,15 @@ statement: >-
   contracting; remedies foreclosed before review; and answerability and
   contestability; the parts meet mostly where the later four use the first
   part's term for domination and point at its claims on control of terms,
-  and the line makes no claim beyond its parts
+  and the line makes no claim beyond its parts; a seventh part, shared with
+  self-correction, holds that a whole can be fluent by exporting
+  disfluency and corrective burdens to its parts
 defeated_if: >-
   A part account or component misstated or misattributed here, a
   component's declared sense of "organization" (TERM-074) among what can
   be misstated, or a component's ground of an obligation told as its
   bearer; an in-force component of the dependence-and-domination line
-  that neither one of the six part accounts nor this account integrates;
+  that neither one of the part accounts nor this account integrates;
   or a link stated here that neither a part account nor a component
   states, the counts of how the parts relate included.
 tags:
@@ -106,6 +122,7 @@ integrates:
 - QUESTION-485
 - ARG-117
 - CLAIM-760
+- SYNTHESIS-tmplyx8o
 bears_on:
 - QUESTION-460
 - QUESTION-461
@@ -148,8 +165,9 @@ summary: >-
 ---
 <!-- inactive-ok-file: ARG-103 ARG-110 ARG-113 ARG-115 ARG-116 ARG-117 CASE-256 CASE-257 CASE-261 CASE-264 CASE-279 CASE-281 CASE-282 CASE-285 CASE-286 CASE-287 CASE-288 CASE-289 CASE-290 CLAIM-423 CLAIM-428 CLAIM-445 CLAIM-478 CLAIM-603 CLAIM-619 CLAIM-624 CLAIM-669 CLAIM-670 CLAIM-671 CLAIM-682 CLAIM-684 CLAIM-685 CLAIM-690 CLAIM-700 CLAIM-701 CLAIM-702 CLAIM-707 CLAIM-708 CLAIM-709 CLAIM-710 CLAIM-713 CLAIM-715 CLAIM-720 CLAIM-721 CLAIM-722 CLAIM-723 CLAIM-724 CLAIM-726 CLAIM-728 CLAIM-730 CLAIM-731 CLAIM-732 CLAIM-734 CLAIM-736 CLAIM-737 CLAIM-739 CLAIM-743 CLAIM-744 CLAIM-745 CLAIM-746 CLAIM-747 CLAIM-748 SYNTHESIS-038 SYNTHESIS-091 SYNTHESIS-092 SYNTHESIS-093 SYNTHESIS-098 SYNTHESIS-099 SYNTHESIS-101 SYNTHESIS-102 SYNTHESIS-103 TERM-122 TERM-123 TERM-124 TERM-126 TERM-129 TERM-130 THEORY-1917 THEORY-1947 THEORY-1957 THEORY-1959 THEORY-1972 — Proposed; components, citations and the readings that support them, with their standing -->
 <!-- inactive-ok-file: ARG-099 — Rejected; cited with its standing -->
+<!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-tmp1h9gx CLAIM-tmp4hu4p CLAIM-tmp8yofo CLAIM-tmpddker CLAIM-tmpmrtjn CLAIM-tmpvdk7o SYNTHESIS-104 SYNTHESIS-106 SYNTHESIS-107 SYNTHESIS-tmplyx8o — not in force; cited in version 6 from the exchange "Hyper Palatable Foods Explained" -->
 
-# SYNTHESIS-095: Dependence-and-domination: six parts, no more
+# SYNTHESIS-095: Dependence-and-domination: six parts and a bridge
 
 *The account of the dependence-and-domination line, "Wholes, parts and dependence", split from organizational-normativity ([ADR-100](../decisions.d/ADR-100.md)) at the owner's approval of 2026-11-15 ("yes on the two line split"). It is a line account over the accounts of its parts ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)). Version 1 had two parts. Version 2 (2026-11-17) adds the four filed at the interim synthesis review of that day, after the filing of the exchange "Assess Depp Heard Abuse" (the curation entry of 2026-11-17, 20:57:46). Version 3 (2026-11-18) follows the readings of that exchange's works and the reconciliation of its two filings; the four later part accounts were revised with it, and the readings are cited by the part accounts as the support each component has, by the THEORY that carries the relation. "Organization" is [TERM-074](../terms.d/TERM-074.md)'s sense 1, a relational arrangement, by default, and the bearer of an obligation is kept apart from its ground; each part account says which sense each component declares, and assigns none where a component declares none. Every link below is attributed to the part account or component that states it.*
 
@@ -240,6 +258,26 @@ with the exceptions below, which this account integrates directly
 (and [CLAIM-760](../claims.d/CLAIM-760.md), added at version 5, which no part takes).
 Several entries also carry another line and are integrated again by that
 line's accounts, which the part accounts name.
+
+## A part shared with self-correction (added at version 6)
+
+The filing of 2026-11-28 put the line's entries on fluency and the burdens
+of correction in a part synthesis whose first line is self-correction,
+SYNTHESIS-tmplyx8o, since they rest on the same exchange's account of
+affective selection of voice. They meet this line's parts through held
+entries they apply. A fall in visible coordination cost can be
+displacement among other things, and a whole can be fluent by exporting
+disfluency to its parts (CLAIM-tmp4hu4p, CLAIM-tmp1h9gx). Affective costs
+can put contestation out of a member's reach without changing its merits,
+the owner's litigation as siege (CLAIM-748, in SYNTHESIS-098) carried
+inward (CLAIM-tmpmrtjn). Displaced corrective burdens fall hardest on the
+most conscientious, CLAIM-713's exploitable commitment (in
+SYNTHESIS-099), and may deplete the whole's capacity to correct itself
+(CLAIM-tmp8yofo). When control over the consequences of members' epistemic
+activity makes an organization responsible for their epistemic capacities
+is open (QUESTION-tmplss33). The exchange's entries on what a whole owes
+its parts regardless of care are in SYNTHESIS-092 (CLAIM-tmpddker,
+CASE-tmpb2jhm, CLAIM-tmpvdk7o).
 
 ## Entries of this line mapped by organizational-normativity's parts
 

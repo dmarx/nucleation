@@ -3,28 +3,47 @@ number: 21
 status: Proposed
 formerly:
 - SYNTHESIS-tmpic4aw
-title: 'Organizational affect: three accounts on valence'
+title: 'Organizational affect: seven parts on one root'
 statement: >-
-  The organizational-affect line is three accounts joined at the potential
-  account of valence: what valence is in an organization, a persistent
-  potential of its perspectives' negotiation; what affect a corporation can
-  bear and what that does to the line between remorse and prudence; and when
-  such a regime is felt and whose it is taken to be; the account of valence
-  rests on the functional thesis about corporate affect, the account of
-  feeling rests on the account of valence, and the line makes no claim
-  beyond its parts
-version: 2
+  The organizational-affect line asks whether, and in what sense, an
+  organization bears affect, and answers in seven parts that rest on one
+  root, that affect can be a functional property of an organized system:
+  what affect is and at which level it is borne; valence as a negotiated
+  potential; pleasantness, positive appraisal and taste; corporate affect,
+  remorse and affect toward others; feeling as access; curation as
+  affective communication in networks of feeds; and capture and addiction
+  as regimes that keep their own precedence; with an eighth, shared with
+  self-correction, on affective selection of what a whole knows; the parts
+  are joined by
+  premises their components state, the root is held back by one unanswered
+  objection, and the line makes no claim beyond its parts
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
   note: >-
     CLAIM-355 now rests on CLAIM-039 (2026-11-11), which version 1 gave
     as what it would rest on; the sentence says so. No other change.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    Revised to take the exchanges "Hyper Palatable Foods Explained" and
+    "Explain Questions Answer Game" (ChatGPT, both 2026-11-28) into
+    account, under ADR-151, and rewritten from an inventory into one
+    argument. Four parts are added: SYNTHESIS-tmpix86o (what affect is and
+    at which level), SYNTHESIS-tmp4fkt7 (pleasantness, positive appraisal
+    and taste), SYNTHESIS-tmp8lqlr (curation) and SYNTHESIS-tmpmh2jz
+    (capture and addiction, shared with will-organization); SYNTHESIS-018
+    is revised to version 3 with affect toward others. The count of pairs
+    within and across parts and the candidate links tested are dropped
+    from the body and not redone; they are in version 2 and the curation
+    entry of 2026-11-10. Retitled from 'Organizational affect: three
+    accounts on valence', which the seven parts made false.
 defeated_if: >-
-  A part account or component misstated or misattributed here; an
+  A part synthesis or component misstated or misattributed here; an
   in-force component of the organizational-affect line that no part
-  account integrates; or a link stated here that neither a part account
-  nor a component states.
+  synthesis integrates; or a link stated here that neither a part
+  synthesis nor a component states.
 tags:
 - emotion-and-affect
 - social-ontology
@@ -33,210 +52,150 @@ date: '2026-11-10'
 line:
 - organizational-affect
 integrates:
+- SYNTHESIS-tmpix86o
 - SYNTHESIS-020
+- SYNTHESIS-tmp4fkt7
 - SYNTHESIS-018
 - SYNTHESIS-022
+- SYNTHESIS-tmp8lqlr
+- SYNTHESIS-tmpmh2jz
+- SYNTHESIS-tmplyx8o
 - CLAIM-039
 - CLAIM-440
 - CLAIM-432
 - CLAIM-355
 - CLAIM-439
 - QUESTION-059
-summary: >-
-  The account of the organizational-affect line, over the accounts of its
-  three parts: the potential account of valence and its tests ([SYNTHESIS-020](SYNTHESIS-020.md)),
-  corporate affect and responsibility ([SYNTHESIS-018](SYNTHESIS-018.md)), and feeling and access
-  ([SYNTHESIS-022](SYNTHESIS-022.md)). They meet at [CLAIM-440](../claims.d/CLAIM-440.md), which rests on [CLAIM-039](../claims.d/CLAIM-039.md) and on which
-  [CLAIM-439](../claims.d/CLAIM-439.md) rests. No link between the parts that the record does not
-  state passed [ADR-075](../decisions.d/ADR-075.md)'s test, so the account adds nothing of its own; its
-  standing is its components'.
+- QUESTION-544
+- CLAIM-tmphxx78
+- CLAIM-tmpaqezl
+bears_on:
+- QUESTION-544
+- QUESTION-053
+- QUESTION-059
 ---
-<!-- inactive-ok-file: CLAIM-039 CLAIM-355 CLAIM-431 CLAIM-432 CLAIM-433 CLAIM-435 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-442 CLAIM-527 TERM-076 THEORY-101 — Proposed; components and citations, with their standing -->
-<!-- inactive-ok-file: CASE-014 — Deferred; a component of a part, set aside -->
-<!-- inactive-ok-file: CLAIM-003 — Proposed; a component of a part, reopened on 2026-11-11 -->
-<!-- inactive-ok-file: QUESTION-019 — Superseded; a component of SYNTHESIS-018, replaced by QUESTION-015 -->
+<!-- inactive-ok-file: ADR-151 CLAIM-039 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpaqezl CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpcyu83 SYNTHESIS-tmplyx8o — not in force; cited at drafting -->
 
-# SYNTHESIS-021: Organizational affect: three accounts on valence
+# SYNTHESIS-021: Organizational affect: seven parts on one root
 
-*The account of the organizational-affect line, over the accounts of its three parts ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)). The line was set aside on 2026-10-04 and reopened by the owner on 2026-10-23 ([CLAIM-039](../claims.d/CLAIM-039.md)'s note of that date); the reviews of 2026-11-07 found it had no account (curation entry of 2026-11-07, 170741).*
+*The synthesis of the organizational-affect line, over its seven part syntheses and one it shares with self-correction. The line was set aside on 2026-10-04 and reopened by the owner on 2026-10-23. Version 3 takes the exchanges "Hyper Palatable Foods Explained" and "Explain Questions Answer Game" (ChatGPT, 2026-11-28) into account, under ADR-151; their map of turns is in the curation entry. "A" is ChatGPT in those exchanges. It adds nothing. Its standing is its components'.*
 
-## The parts
+## The question
 
-- **[SYNTHESIS-020](SYNTHESIS-020.md), the potential account of valence and its tests** (26
-  components). [CLAIM-440](../claims.d/CLAIM-440.md) and [TERM-076](../terms.d/TERM-076.md): goal-conduciveness valence is a
-  persistent potential of the negotiation among an organization's
-  perspectives that ranks its own states by their bearing on its
-  maintenance, with the formal results that say what a record of wins can
-  show ([CLAIM-434](../claims.d/CLAIM-434.md), [CLAIM-436](../claims.d/CLAIM-436.md)), the concession that the regime tracks
-  'wanting' ([CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-433](../claims.d/CLAIM-433.md)), valence relative to a perspective
-  ([CLAIM-437](../claims.d/CLAIM-437.md)), the claim and grant sides ([CLAIM-442](../claims.d/CLAIM-442.md)), and the objections
-  on contest, flow, intensity, admission and cycles.
-- **[SYNTHESIS-018](SYNTHESIS-018.md), corporate affect and responsibility** (9 components).
-  [CLAIM-039](../claims.d/CLAIM-039.md): affect can be a functional property of an organized system.
-  [CLAIM-432](../claims.d/CLAIM-432.md) reads corporate psychopathy through it, with Wells Fargo
-  ([CASE-151](../cases.d/CASE-151.md)) as its case and [CLAIM-431](../claims.d/CLAIM-431.md)'s objection unanswered; [QUESTION-044](../questions.d/QUESTION-044.md)
-  and [QUESTION-053](../questions.d/QUESTION-053.md) ask what fixes such affect; the line's first framing
-  ([QUESTION-019](../questions.d/QUESTION-019.md), [CASE-014](../cases.d/CASE-014.md)) is retired, and [CASE-024](../cases.d/CASE-024.md) is held without links.
-- **[SYNTHESIS-022](SYNTHESIS-022.md), feeling and access** (7 components). [CLAIM-355](../claims.d/CLAIM-355.md): binding real,
-  owner constructed. [CLAIM-439](../claims.d/CLAIM-439.md): a regime felt, in the access sense, when
-  modelled. [QUESTION-059](../questions.d/QUESTION-059.md), whether functional affect must be felt;
-  [QUESTION-442](../questions.d/QUESTION-442.md), whether the two self-models are one; [CLAIM-003](../claims.d/CLAIM-003.md), [CASE-033](../cases.d/CASE-033.md)
-  and [QUESTION-061](../questions.d/QUESTION-061.md) on compartmented access. Three of its components are
-  shared with evidence-for-experience.
+Can an organization bear affect, and if so what is it, whose is it, when
+is it felt, what does it do to the organization's conduct toward others,
+and how does it travel and go wrong?
 
-## Where they meet
+## The argument
 
-The parts are joined by premises and by readings that components state.
+**The root.** Everything in the line rests on the owner's thesis that
+affect can be a functional property of an organized system, characterized
+through action readiness with control precedence, without implying
+experience (CLAIM-039). One objection holds it, Veit's identity of hedonic
+valence with a felt state (THEORY-101), and no entry answers it; so every
+part's claims are conditional on a root that is Proposed and contested.
 
-- **[SYNTHESIS-020](SYNTHESIS-020.md) on [SYNTHESIS-018](SYNTHESIS-018.md).**
-  - [CLAIM-440](../claims.d/CLAIM-440.md) rests on [CLAIM-039](../claims.d/CLAIM-039.md). [CLAIM-039](../claims.d/CLAIM-039.md)'s summary: "[CLAIM-432](../claims.d/CLAIM-432.md) and
-    [CLAIM-440](../claims.d/CLAIM-440.md) rest on it." So the objection that holds [CLAIM-039](../claims.d/CLAIM-039.md) holds
-    [CLAIM-440](../claims.d/CLAIM-440.md) too; [CLAIM-440](../claims.d/CLAIM-440.md)'s note of 2026-10-30: "the premise [CLAIM-039](../claims.d/CLAIM-039.md)
-    is held by [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt state,
-    which no claim in the record answers."
-  - [CLAIM-432](../claims.d/CLAIM-432.md)'s note of 2026-10-23 reads remorse in the potential
-    account's terms: "Remorse is others' harm entering the potential
-    ordering; threat without remorse is harm reaching the corporation
-    only as a fall along it", and reads Wells Fargo's cross-sell ranking as
-    potential in [TERM-076](../terms.d/TERM-076.md)'s sense. On that reading, it says, whether a
-    corporation has valence "becomes a question about its dynamics, not
-    about whether it is conscious".
-  - [QUESTION-267](../questions.d/QUESTION-267.md) asks whether that cross-sell potential, keyed to a proxy
-    for the bank's maintenance, was valence; [QUESTION-268](../questions.d/QUESTION-268.md) names [CASE-151](../cases.d/CASE-151.md) as
-    a conflict record.
-  - [CLAIM-548](../claims.d/CLAIM-548.md) bears on [QUESTION-044](../questions.d/QUESTION-044.md), and "is stated for processes".
-    [QUESTION-053](../questions.d/QUESTION-053.md)'s note of 2026-10-31 sets [CLAIM-437](../claims.d/CLAIM-437.md) beside Massumi's
-    differential attunement as "an analogy and not a shared mechanism".
-- **[SYNTHESIS-020](SYNTHESIS-020.md) on [SYNTHESIS-022](SYNTHESIS-022.md).**
-  - [CLAIM-439](../claims.d/CLAIM-439.md) rests on [CLAIM-440](../claims.d/CLAIM-440.md) and supplies the condition [CLAIM-440](../claims.d/CLAIM-440.md)
-    leaves open, when the regime is felt. [CLAIM-440](../claims.d/CLAIM-440.md)'s revision of
-    2026-10-23 records the hierarchy that ends there, which [TERM-076](../terms.d/TERM-076.md)
-    states as ordinal coherence ([TERM-077](../terms.d/TERM-077.md)), its persistence ([TERM-078](../terms.d/TERM-078.md)),
-    goal-conduciveness valence ([TERM-076](../terms.d/TERM-076.md)), "and felt valence as a
-    candidate only ([CLAIM-439](../claims.d/CLAIM-439.md))".
-  - The claims of [SYNTHESIS-020](SYNTHESIS-020.md) defer feeling to it: [CLAIM-437](../claims.d/CLAIM-437.md) ("Which valence
-    is felt. On [CLAIM-439](../claims.d/CLAIM-439.md), whichever the system models"), [CLAIM-442](../claims.d/CLAIM-442.md) ("That
-    either side is felt. That is [CLAIM-439](../claims.d/CLAIM-439.md)'s question."), [CLAIM-527](../claims.d/CLAIM-527.md), and
-    [CLAIM-438](../claims.d/CLAIM-438.md), which names [CLAIM-439](../claims.d/CLAIM-439.md)'s self-model as the candidate place
-    for hedonic valence and says it makes valence felt, not hedonic.
-  - [QUESTION-266](../questions.d/QUESTION-266.md)'s third layer is [CLAIM-439](../claims.d/CLAIM-439.md)'s model, and [QUESTION-442](../questions.d/QUESTION-442.md)
-    refines [QUESTION-266](../questions.d/QUESTION-266.md).
-- **[SYNTHESIS-018](SYNTHESIS-018.md) on [SYNTHESIS-022](SYNTHESIS-022.md).**
-  - [CLAIM-432](../claims.d/CLAIM-432.md)'s part 2 cites [CLAIM-355](../claims.d/CLAIM-355.md) for the binding of appraisal,
-    readiness and governance into one response being real.
-  - [CLAIM-355](../claims.d/CLAIM-355.md) rests on [CLAIM-039](../claims.d/CLAIM-039.md) (since 2026-11-11) and answers [QUESTION-053](../questions.d/QUESTION-053.md) in part.
-  - [QUESTION-059](../questions.d/QUESTION-059.md) is where [CLAIM-039](../claims.d/CLAIM-039.md)'s uncoupling of function from feeling
-    is tested, and its note of 2026-10-18 is where "the binding thesis
-    [CLAIM-355](../claims.d/CLAIM-355.md) meets [THEORY-101](../theory.d/THEORY-101.md)".
-  - [CLAIM-439](../claims.d/CLAIM-439.md) reads Wells Fargo's board, told of terminations "in the
-    range of 200-300", as "mis-felt valence, not unfelt valence", and
-    [QUESTION-266](../questions.d/QUESTION-266.md) reads it as "a mis-modelled potential, not an absent
-    one".
+**What affect is, and whose** (SYNTHESIS-tmpix86o). What kind affect is
+stays open among five answers (QUESTION-544), two of them the owner's: that
+emotion communicates affect to whatever grants it, and that claimed and
+granted readiness are one kind at two levels, on the owner's reading of
+readiness as subthreshold potentiation (CLAIM-tmpaqezl). What the filing
+of 2026-11-28 added is the owner's further thesis that, whichever kind it
+is, an attribution names a level (CLAIM-tmphxx78), with A's conditions that
+keep the index from being the observer's, and A's development of how
+levels relate: by constituting rather than copying states, so that a
+composite's affect is not its members' aggregate.
 
-**Whether the line falls into parts, and whether they hang together.**
-Counting each pair of the line's 42 components linked by a front-matter
-relation or by a mention in either's body or summary gives 137 pairs: 89
-within [SYNTHESIS-020](SYNTHESIS-020.md), 9 within [SYNTHESIS-018](SYNTHESIS-018.md) and 10 within [SYNTHESIS-022](SYNTHESIS-022.md); 11 between [SYNTHESIS-020](SYNTHESIS-020.md)
-and [SYNTHESIS-018](SYNTHESIS-018.md), 11 between [SYNTHESIS-020](SYNTHESIS-020.md) and [SYNTHESIS-022](SYNTHESIS-022.md), and 7 between [SYNTHESIS-018](SYNTHESIS-018.md) and
-[SYNTHESIS-022](SYNTHESIS-022.md). Only [SYNTHESIS-020](SYNTHESIS-020.md) is mostly closed. [SYNTHESIS-018](SYNTHESIS-018.md) has 18 pairs across and 9
-within, [SYNTHESIS-022](SYNTHESIS-022.md) 18 across and 10 within, and most of their crossings run
-through [CLAIM-039](../claims.d/CLAIM-039.md), [CLAIM-432](../claims.d/CLAIM-432.md), [CLAIM-355](../claims.d/CLAIM-355.md), [CLAIM-439](../claims.d/CLAIM-439.md), [CLAIM-440](../claims.d/CLAIM-440.md) and
-[QUESTION-059](../questions.d/QUESTION-059.md), which this account integrates for that reason. Counting
-front-matter relations alone gives 51 pairs, 37 within [SYNTHESIS-020](SYNTHESIS-020.md), 3 within
-each of the others, and 8 across; seven of the eight touch [CLAIM-440](../claims.d/CLAIM-440.md),
-[CLAIM-355](../claims.d/CLAIM-355.md) or [CLAIM-432](../claims.d/CLAIM-432.md). So the line is not a candidate to split. [SYNTHESIS-020](SYNTHESIS-020.md)
-does not split further: dividing it into the definition with its formal
-results and objections (15 components) and the wanting, claims-and-grants
-and motivation entries (11) leaves 38 pairs within the first, 20 within
-the second and 31 across. [CASE-024](../cases.d/CASE-024.md) has no link to any component.
+**Valence** (SYNTHESIS-020). In an organization, goal-conduciveness valence
+is a persistent potential of the negotiation among its perspectives that
+ranks its states by their bearing on its maintenance (CLAIM-440, the
+owner's reframing), resting on the root, and with valence relative to a
+perspective (CLAIM-437). The level thesis rests on that relativity, carrying
+it from the parties to one negotiation to the bearer's level
+(CLAIM-tmphxx78 rests on CLAIM-437).
 
-## Links tested as claims
+**Pleasantness** (SYNTHESIS-tmp4fkt7). Conceding that the potential tracks
+wanting placed liking at a separate appraisal, and the filing opened an
+account of it: the owner's operational proposal and A's objection that
+pursuit measures net motivation; the owner's asymmetry, with its formal
+core, that only processes able to order encounters within an adequacy
+class can appraise positively; and taste as developed consummatory
+orderings, which are not affect, since an ordering need not potentiate
+activity (CLAIM-tmp16lc7, resting on CLAIM-438, CLAIM-440 and
+CLAIM-tmpaqezl, which joins this part to the first two).
 
-None is filed as a claim. Each route of [ADR-075](../decisions.d/ADR-075.md)'s test (step 5) was tried
-against links between the parts that no part account states.
+**Corporate affect and affect toward others** (SYNTHESIS-018). On the root,
+a corporation can lack remorse when harms reach it only as threats
+(CLAIM-432), an objection says remorse cannot be told from prudence, and
+the test that would separate them separates only in a redesigned
+corporation once sanction lifts. The filing added A's organizational
+empathy and compassion, which come apart from legibility and from
+authority, and A's separation of constitutive, affective and normative
+integration of a part into a whole, which carries the line into what a
+whole owes its parts (CLAIM-tmpddker, bearing on QUESTION-460).
 
-- **Remorse as a claim or as a grant.** [CLAIM-442](../claims.d/CLAIM-442.md) puts an emotion on the
-  claim side: "The claim is the emotion whether or not it is granted".
-  [CLAIM-432](../claims.d/CLAIM-432.md) counts a corporation as lacking remorse when others' harm "is
-  not among the concerns its own appraisals track and gains precedence
-  ... only when a regulator or a market turns it into a threat", while
-  granting that "the signal can claim precedence, without being granted
-  it". Read through [CLAIM-442](../claims.d/CLAIM-442.md), [CASE-151](../cases.d/CASE-151.md)'s signals (the 2004 investigation,
-  which traced cheating to the goals and recommended cutting them; the
-  2012 HR project; the regional leaders' objections) would be functional
-  remorse claimed and not granted, and the bank's profile one of remorse
-  without grant rather than threat without remorse. The link turns on
-  whether a unit's appraisal is one of the corporation's own. [CLAIM-432](../claims.d/CLAIM-432.md)'s
-  own route through role duties says it is, and then the two claims
-  disagree about the case. A contradiction between components is not an
-  integration, so nothing is filed; it is recorded below.
-- **Wells Fargo under the admission condition.** [CLAIM-440](../claims.d/CLAIM-440.md)'s part 3,
-  since [CLAIM-448](../claims.d/CLAIM-448.md) was written in, reads a potential as the organization's
-  only on a record shown to admit the contests that bear on it. [CASE-151](../cases.d/CASE-151.md)
-  documents contests filtered and blocked on the way to authority.
-  Applied, the cross-sell potential [CLAIM-432](../claims.d/CLAIM-432.md)'s note reads as the bank's
-  is shown only as the admitted negotiation's. This is an application of
-  a stated clause to a stated case, and adds nothing a claim would hold;
-  it is recorded below because [CLAIM-432](../claims.d/CLAIM-432.md)'s note predates the clause.
-- **Veit's identity and the concession to goal conduciveness.** [CLAIM-435](../claims.d/CLAIM-435.md)
-  reads Veit's common currency as a compensatory regime of [CLAIM-440](../claims.d/CLAIM-440.md)'s
-  potential, and [CLAIM-433](../claims.d/CLAIM-433.md) places that potential's valence at goal
-  conduciveness, so restricting the account to goal conduciveness does
-  not take it out of [THEORY-101](../theory.d/THEORY-101.md)'s reach. Held in substance: [CLAIM-440](../claims.d/CLAIM-440.md)
-  says "Veit identifies felt valence with the currency ([THEORY-101](../theory.d/THEORY-101.md));
-  adopting that identity for this regime is a further step the record has
-  not taken", and [CLAIM-432](../claims.d/CLAIM-432.md)'s defeater names the route. The remainder
-  answers a position no entry takes.
-- **[CLAIM-439](../claims.d/CLAIM-439.md) as an answer to the objection that holds [CLAIM-039](../claims.d/CLAIM-039.md).** Stated
-  as not one: [QUESTION-059](../questions.d/QUESTION-059.md) records that [CLAIM-439](../claims.d/CLAIM-439.md) "declines the phenomenal
-  sense this question asks about", and [THEORY-101](../theory.d/THEORY-101.md)'s identity concerns that
-  sense.
-- **[CLAIM-548](../claims.d/CLAIM-548.md) against [CLAIM-431](../claims.d/CLAIM-431.md).** That a process can activate without
-  expecting benefit would let an installed harm-weighing procedure act on
-  harm and not on prudence. [CLAIM-548](../claims.d/CLAIM-548.md) states a possibility for processes,
-  and [CLAIM-431](../claims.d/CLAIM-431.md)'s demand, what keeps an installed concern answerable to
-  its end, is about corporations; the discriminating test is already
-  [CLAIM-432](../claims.d/CLAIM-432.md)'s part 5. It fails as a derivation.
-- **Responsibility and the constructed owner.** [CLAIM-432](../claims.d/CLAIM-432.md) takes fitness
-  to be held responsible from Pettit's authorised avowal, a collective
-  self-description, and [CLAIM-355](../claims.d/CLAIM-355.md) makes the single owner such a
-  description presents a construction. Joined, the corporation would be
-  responsible as an organization and not as the owner its avowal
-  presents. "Responsible as" is a free parameter: [CLAIM-355](../claims.d/CLAIM-355.md) allows the
-  represented owner to match the distribution of control, where "Drayson
-  is right and nothing is illusory", and no entry says what responsibility
-  attaches to. Not filed.
-- **The potential account and [QUESTION-044](../questions.d/QUESTION-044.md).** If valence is read off the
-  organization's record of wins, the potential account would fix
-  corporate valence by the organization and not the attributor. It turns
-  on the kind clause, an ordering "by their bearing on its maintenance",
-  whose criterion [QUESTION-267](../questions.d/QUESTION-267.md) asks for, and on which contests are
-  admitted ([CLAIM-448](../claims.d/CLAIM-448.md)): where the measurer fixes either, [QUESTION-044](../questions.d/QUESTION-044.md)'s
-  note of 2026-10-18 already says the attributor comes back. A free
-  parameter; not filed.
+**Feeling** (SYNTHESIS-022). Whether functional affect must be felt is open
+(QUESTION-059). The binding of a distributed response can be real while its
+single owner is a construction (CLAIM-355, resting on the root), and a
+regime of valence is felt in the access sense when the system models its
+own potential (CLAIM-439, resting on CLAIM-440). The filing's claim that
+affective communication can be granted with no experience at either end
+leaves that account of feeling standing (CLAIM-439, note of 2026-11-28).
+
+**Curation** (SYNTHESIS-tmp8lqlr). On the owner's account curation is a
+consumption that drives further consumption, apart from quality assurance,
+and in a network it is resharing from a feed. Read through the first
+part's alternative D, a recommendation is a claim to preferential
+consumption (CLAIM-tmptme3r, resting on CLAIM-tmps1h34); through the
+pleasantness part, curation can substitute for its receivers' appraisal or
+develop their evaluative capability; and the network's affect is, on A's
+qualification, an affective environment and not yet affect
+(CLAIM-tmpwrata, resting on CLAIM-tmpaqezl). A's thesis that curation
+individuates cultures rests on two claims of the first part
+(CLAIM-tmpdfttz on CLAIM-tmpod76p and CLAIM-tmpsj0eu).
+
+**Capture and addiction** (SYNTHESIS-tmpmh2jz, shared with
+will-organization). A stimulus can capture precedence without falsifying
+the signals it outweighs, and addiction is a regime that reproduces the
+conditions of its own precedence by changing the architecture the first
+part distinguishes from configuration (CLAIM-tmpoj45s rests on
+CLAIM-tmpsyvwo); gluttony rests on the pleasantness part's hedonism as a
+regime (CLAIM-tmpprff7 on CLAIM-tmpqmwur), and the regime's maintenance can
+run through the curation part's feeds (CLAIM-tmp6r7lu on CLAIM-tmppiv05).
+Whether a potential keyed to a proxy for maintenance is valence, the
+valence part's QUESTION-267, is where addiction and metric fixation are
+set side by side (QUESTION-267, note of 2026-11-28).
+
+**Affective selection of what a whole knows** (SYNTHESIS-tmplyx8o, a part
+of self-correction that takes two of this line's entries). An
+organization's response to what its members say also changes whether they
+will speak again, so the affective consequences of speaking can change what
+a whole knows with no member changing a belief (CLAIM-tmpcf3pz); and what a
+whole counts as friction can be a part's attempt at regulation, the first
+part's level index applied to friction (CLAIM-tmpcyu83; CLAIM-tmphxx78).
+
+## Where it stands
+
+The line's formal results are firm in their own terms: what a record of
+wins can show of a potential (in SYNTHESIS-020), the observability result
+for positive appraisal (in SYNTHESIS-tmp4fkt7) and the feed model's
+results (in SYNTHESIS-tmp8lqlr). Everything that says an organization has
+affect, valence, pleasantness, remorse or compassion is Proposed and rests
+on the root. The filing of 2026-11-28 widened the line from valence to
+affect's level, pleasantness, other-oriented affect, curation and
+addiction, mostly in A's voice on the owner's questions; the owner's own
+theses in it are the level index, the pleasantness proposal and asymmetry,
+curation as consumption and the feed model. It answered none of the line's
+open questions: QUESTION-544, QUESTION-053 and QUESTION-059 remain open,
+and each part's synthesis says what it left open.
 
 ## Not stated on the record
 
-- **Whether corporate remorse is read on claims or on grants.** [CLAIM-432](../claims.d/CLAIM-432.md)
-  and [CLAIM-442](../claims.d/CLAIM-442.md) give [CASE-151](../cases.d/CASE-151.md) different readings if a unit's appraisal is
-  the corporation's (the first candidate above). Neither entry cites the
-  other on this.
-- **Whether Wells Fargo's cross-sell potential meets [CLAIM-440](../claims.d/CLAIM-440.md)'s
-  admission condition** (the second candidate above).
-- **What responsibility attaches to, where a corporation's avowal
-  presents an owner** (the sixth candidate above).
-- **Whether the potential account settles [QUESTION-044](../questions.d/QUESTION-044.md) for valence**, the
-  kind clause and the admitted contests left fixed by the organization
-  (the seventh candidate above).
-- **An answer to [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt
-  state**, which holds [CLAIM-039](../claims.d/CLAIM-039.md) and with it [CLAIM-440](../claims.d/CLAIM-440.md) and [CLAIM-432](../claims.d/CLAIM-432.md)
-  ([CLAIM-039](../claims.d/CLAIM-039.md)'s note of 2026-10-29).
-
-## What it does not say
-
-- That any organization has goal-conduciveness valence, bears functional
-  affect or feels: each part says so of its own components.
-- That the parts form one argument stronger than the components: the line
-  rests at its root on [CLAIM-039](../claims.d/CLAIM-039.md), which is Proposed and held by one
-  unanswered objection.
-- Anything with standing of its own.
+- **An answer to THEORY-101's identification of valence with a felt
+  state**, which holds CLAIM-039 and with it every part.
+- **Which of QUESTION-544's answers the later parts assume.** The
+  curation and addiction parts use D's and E's vocabulary of claims, grants
+  and readiness; no entry says whether their claims survive on A, B or C.
+- **The links listed under "Not stated on the record" in each part
+  synthesis.**

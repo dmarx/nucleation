@@ -9,11 +9,18 @@ statement: >-
   implying experience, and so can be read as lacking remorse when others'
   harms reach its decisions only as threats, a reading Wells Fargo's sales
   practices document and an unanswered objection says cannot be told from
-  prudence; the functional reading is held back by the identity of valence
-  with a felt state, whether such affect needs a group subject or is fixed
-  by the attributor's concept is open, and the line's first framing, what it
-  is like to be a corporation, is retired
-version: 2
+  prudence; the reversion test that would separate them separates only in a
+  redesigned corporation once sanction lifts, and open sources hold no such
+  case; an organization's other-oriented affect falls into legibility of a
+  perspective, concern for it and mobilization on its behalf, which come
+  apart, with compassion told from self-oriented regulation by what an
+  intervention relieves, and concern for a constituent independent of the
+  constituent's authority; constitutive, affective and normative integration
+  of a part into a whole come apart, so obligation need not track care; the
+  functional reading is held back by the identity of valence with a felt
+  state, whether such affect needs a group subject or is fixed by the
+  attributor's concept is open, and the line's first framing is retired
+version: 3
 history:
 - version: 2
   date: '2026-11-10'
@@ -22,13 +29,28 @@ history:
     organizational-affect its second, as its `line` field has said since
     it was filed; version 1 called distributed-agency its second line.
     Found when the part was checked for a root question. No other change.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    Revised to take the exchange "Hyper Palatable Foods Explained" (ChatGPT,
+    2026-11-28) into account, under ADR-151, and rewritten from an
+    inventory into one argument. The exchange's empathy, sympathy and
+    compassion turns (U7 to U10) gave the part organizational other-oriented
+    affect and what a whole owes its parts; their entries are added
+    (TERM-tmplg5zc, TERM-tmpjays1, TERM-tmpy7ilr, CLAIM-tmpug2kj,
+    CLAIM-tmpvdk7o, CLAIM-tmpddker, CASE-tmpb2jhm, CLAIM-tmpa170k). The
+    run of LEAD-101 that the note of 2026-11-25 described is integrated
+    (CASE-405, CLAIM-1136, CLAIM-1169), as that note said a revision would
+    do. The per-component list and the candidate links tested are dropped
+    from the body; they are in version 2 and the curation entry of
+    2026-11-10. The title is unchanged.
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
-  the corporate-affect part of the organizational-affect line left out
-  without a reason given; or a link this account states that no
-  component states. Its standing is its components': a component retired
-  or demoted takes its clause with it, and nothing here holds the clause
-  up.
+  the corporate-affect part of the organizational-affect line, its
+  other-oriented affect included, left out without a reason given; or a
+  link this synthesis states that no component states. Its standing is its
+  components': a component retired or demoted takes its clause with it,
+  and nothing here holds the clause up.
 tags:
 - emotion-and-affect
 - social-ontology
@@ -41,185 +63,170 @@ integrates:
 - CLAIM-432
 - CLAIM-431
 - CASE-151
+- CASE-405
+- CLAIM-1136
+- CLAIM-1169
 - QUESTION-044
 - QUESTION-053
 - QUESTION-019
 - CASE-014
 - CASE-024
+- CLAIM-tmpug2kj
+- TERM-tmplg5zc
+- TERM-tmpjays1
+- TERM-tmpy7ilr
+- CLAIM-tmpvdk7o
+- CLAIM-tmpddker
+- CASE-tmpb2jhm
+- CLAIM-tmpa170k
+bears_on:
+- QUESTION-044
+- QUESTION-053
+- QUESTION-265
+- QUESTION-460
 ---
-<!-- inactive-ok-file: CLAIM-039 CLAIM-431 CLAIM-432 — Proposed; components of this part, with their standing -->
-<!-- inactive-ok-file: CLAIM-271 CLAIM-355 CLAIM-437 THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 THEORY-663 — Proposed; premises, readings and claims of sibling parts, cited as the components cite them -->
-<!-- inactive-ok-file: CASE-014 — Deferred; a component, set aside -->
-<!-- inactive-ok-file: QUESTION-009 — Deferred; a question the components cite -->
-<!-- inactive-ok-file: QUESTION-019 — Superseded; a component, replaced by QUESTION-015 -->
-<!-- inactive-ok-file: QUESTION-015 — Answered; the question that replaced QUESTION-019 -->
+<!-- inactive-ok-file: ADR-151 CASE-014 CASE-256 CASE-405 CASE-tmpb2jhm CLAIM-039 CLAIM-1136 CLAIM-1169 CLAIM-271 CLAIM-431 CLAIM-432 CLAIM-tmpa170k CLAIM-tmpddker CLAIM-tmpug2kj CLAIM-tmpvdk7o DISTINCTION-tmpjofn1 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpjays1 TERM-tmplg5zc TERM-tmpy7ilr THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-018: Corporations can bear affect without experience
 
-*A part account of the organizational-affect line ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)): corporate affect and responsibility. The line's account is built over it and its two sibling parts, [SYNTHESIS-020](SYNTHESIS-020.md) (the potential account of valence) and [SYNTHESIS-022](SYNTHESIS-022.md) (feeling and access).*
+*A part synthesis of organizational-affect: corporate affect, responsibility, and an organization's affect toward others. The line's synthesis is SYNTHESIS-021. Version 3 takes the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) into account, under ADR-151; its map of turns is in the curation entry. "A" is ChatGPT in that exchange. It adds nothing. Its standing is its components'.*
 
-## The account
+## The question
 
-**The thesis.** [CLAIM-039](../claims.d/CLAIM-039.md) (the owner's move at U19–U20, 2026-10-04;
-thesis, interpretive, Proposed): affective states can be properties of
-organized systems, characterized functionally through Frijda's action
-readiness with control precedence ([TERM-094](../terms.d/TERM-094.md)), "without implying
-subjective experience". It was set aside from the will paper on
-2026-10-04 and reopened by the owner on 2026-10-23: "one of the specific
-things our framework equips us to do is to assign affect to
-corporation-like things". What holds it back is one objection, named in
-its notes of 2026-10-12, 2026-10-23, 2026-10-29 and 2026-11-06: Veit's
-identity of hedonic valence with a felt regulatory state ([THEORY-101](../theory.d/THEORY-101.md)).
-The note of 2026-10-29: "The record holds no claim showing either that
-action readiness with control precedence ([TERM-094](../terms.d/TERM-094.md)) can be had without
-hedonic valence, or that Veit's identity, argued for animal valence and
-rated a sketch in [THEORY-101](../theory.d/THEORY-101.md), does not extend to it." Massumi's affect,
-its note of 2026-10-31 says, neither grounds nor defeats it.
+Can a corporation bear affect, and if it can, what does that let the
+record say about it that it could not say otherwise: whether it can lack
+remorse, whether it can be compassionate, and what it owes the parts it is
+made of?
 
-**Corporate remorse.** [CLAIM-432](../claims.d/CLAIM-432.md) (thesis, interpretive, Proposed; rests
-on [CLAIM-039](../claims.d/CLAIM-039.md) and [CLAIM-271](../claims.d/CLAIM-271.md); first line distributed-agency, then this one), the
-record's reading of Bakan's "institutional psychopath", filed at the
-owner's request and revised the same day at the owner's correction. A
-corporation can be an agent (French), fit to be held responsible
-(Pettit), and a bearer of functional affect. A harm it does to others
-reaches its decisions either as one of its own concerns, through
-procedures and role duties, which is functional remorse, or only as a
-threat from a regulator or a market, which is functional fear. A
-corporation with only the second has "threat without remorse", across
-the construct and to a degree. The profile is changed by redesigning the
-corporation's concerns, and the claim predicts "that a corporation
-changed only by sanction reverts when the sanction lifts, and one whose
-concerns were redesigned does not". It joins [CLAIM-283](../claims.d/CLAIM-283.md)'s and [CLAIM-349](../claims.d/CLAIM-349.md)'s
-distinctions: "a corporation can hold a signal of its harm, and the
-signal can claim precedence, without being granted it". Its defeater
-names the Veit route only joined to an accepted argument that a
-corporation is not phenomenally conscious (version 2).
+## The argument
 
-**The documented case.** [CASE-151](../cases.d/CASE-151.md) (documented, Active; primary line distributed-agency), from the independent directors' report:
-the Community Bank's sales model, enforced by performance management
-and a decentralized structure, with the signals of harm held by people
-without authority to act or filtered before the board. [CLAIM-432](../claims.d/CLAIM-432.md) reads
-it through the claim: concerns narrowed to fees, signals without
-precedence, misconduct appraised as employees' doing, change only after
-the regulators. The case says of itself: "The case is about routing and
-authority, not absence." It does not show intent, the absence of
-individual culpability, or "Anything about corporations in general".
+**The thesis and what holds it back.** The owner's move is that affective
+states can be properties of organized systems, characterized functionally
+through Frijda's action readiness with control precedence (TERM-094),
+without implying experience (CLAIM-039). It was set aside from the will
+paper on 2026-10-04 and reopened by the owner on 2026-10-23, as one of the
+things the framework equips the record to do. One objection holds it back:
+Veit's identity of hedonic valence with a felt regulatory state
+(THEORY-101), which no claim answers (CLAIM-039, notes of 2026-10-12 to
+2026-11-06). What affect is, as a kind, is QUESTION-544's question, and
+whose level an attribution names is the sibling part's
+(SYNTHESIS-tmpix86o).
 
-**The objection.** [CLAIM-431](../claims.d/CLAIM-431.md) (counter, interpretive, Proposed; rests on
-[CLAIM-418](../claims.d/CLAIM-418.md); primary line distributed-agency) objects that a
-corporation's functional remorse cannot be told from prudence: any
-procedure that makes others' harms its concern was installed for its own
-ends, so "The two routes differ in how far back the threat sits, not in
-kind". It grants [CLAIM-039](../claims.d/CLAIM-039.md). It names three answers, and its note of
-2026-10-30 says none is met: the test whether harms keep being weighed
-once sanction lifts is unrun, and "nothing in the record says what about
-a corporation, unlike a person, keeps an installed concern answerable to
-the end it was installed for". [CLAIM-039](../claims.d/CLAIM-039.md)'s note of 2026-10-23 adds
-Trivers ([THEORY-663](../theory.d/THEORY-663.md)) as sharpening the objection, and states the
-discriminating design: hold reputation, sanctions and commercial
-benefit roughly fixed and ask whether others' harms keep independent
-authority.
+**Remorse and threat.** On that thesis a corporation can be an agent, fit
+to be held responsible and a bearer of functional affect, and a harm it does
+reaches its decisions either as one of its own concerns, through procedures
+and role duties, which is functional remorse, or only as a threat from a
+regulator or a market, which is functional fear; a corporation with only
+the second has "threat without remorse", and is changed by redesigning its
+concerns, not its members' characters (CLAIM-432, the record's reading of
+Bakan, filed and revised at the owner's request and correction, resting on
+CLAIM-039 and CLAIM-271). Wells Fargo's sales practices are its documented
+case: a sales model whose signals of harm were held by people without
+authority to act or filtered before the board, which the case itself calls
+"about routing and authority, not absence" (CASE-151). The objection is
+that functional remorse cannot be told from prudence, since any procedure
+that makes others' harms a corporation's concern was installed for its own
+ends (CLAIM-431, granting CLAIM-039), and nothing on the record says what
+about a corporation keeps an installed concern answerable to the end it was
+installed for.
 
-**What fixes the affect.** [QUESTION-044](../questions.d/QUESTION-044.md) (Open) asks whether an
-organization's emotion is fixed by a mode of action readiness it has, or
-by the attributor's concept grouping variable states ([THEORY-055](../theory.d/THEORY-055.md) against
-[THEORY-057](../theory.d/THEORY-057.md)). Its note of 2026-10-18 says a regulation-defined condition
-sidesteps part of the split, but only "if the demands are the
-organization's own", since a choice made by whoever measures "brings the
-attributor back in". [QUESTION-053](../questions.d/QUESTION-053.md) (Open) asks whether organizational
-affect needs a group subject or only members' convergence ([THEORY-125](../theory.d/THEORY-125.md)
-against [THEORY-126](../theory.d/THEORY-126.md)). Its notes add a third option from Nowak et al., a
-coordinated configuration; record A27's separation of a state of the
-group from a subject that owns it, on which [CLAIM-355](../claims.d/CLAIM-355.md) answers in part
-([SYNTHESIS-022](SYNTHESIS-022.md)); and, from Massumi, differential attunement, whose nearest held
-account is [CLAIM-437](../claims.d/CLAIM-437.md) ([SYNTHESIS-020](SYNTHESIS-020.md)), "an analogy and not a shared mechanism".
+**The test, and what it can show.** CLAIM-432 predicts that a corporation
+changed only by sanction reverts when the sanction lifts and one whose
+concerns were redesigned does not. Worked through, both readings predict
+reversion of the sanction-only corporation and persistence of a redesigned
+one whose procedure still serves its ends; they differ only for a
+redesigned corporation once the sanction lifts and keeping the procedure
+earns it nothing (CLAIM-1169, demonstrated). LEAD-101, run on open sources,
+found no case that holds reputation and benefit fixed (CASE-405); what it
+found is that a monitor's effect on penalised violations lasts only while
+the monitor is on site, the first half of CLAIM-432's prediction for the
+increment a monitor adds, which does not separate the two readings
+(CLAIM-1136). So the objection is narrowed, not answered.
 
-**The first framing, retired.** [QUESTION-019](../questions.d/QUESTION-019.md) (Superseded by [QUESTION-015](../questions.d/QUESTION-015.md);
-the owner's U9), "What is it like to be Microsoft?", and [CASE-014](../cases.d/CASE-014.md)
-(stipulated, Deferred; primary line will-organization), the
-corporation that framing asked about, committed to as a touchstone and
-then dropped; its note of 2026-10-22 records the question asked again
-and redirected "from phenomenology to perspective". [CASE-024](../cases.d/CASE-024.md) (documented,
-Active; the owner's U30), a coral reef as a coordinated ecological
-whole, whose role "drifted" four times; its current use is a boundary
-case for [QUESTION-009](../questions.d/QUESTION-009.md), of distributed-agency. No component of the line
-cites it or is cited by it; it is listed because its `line` field places
-it here.
+**What fixes the affect.** Whether an organization's emotion is fixed by a
+mode of readiness it has or by the attributor's concept is open
+(QUESTION-044, THEORY-055 against THEORY-057); a regulation-defined
+condition sidesteps part of the split only if the demands are the
+organization's own. Whether organizational affect needs a group subject or
+only members' convergence is open too (QUESTION-053, THEORY-125 against
+THEORY-126), and the filing of 2026-11-28 gave it more answers than
+either, in the sibling parts: composite affect that is not the aggregate,
+complementary local affects, a collective taste kept by an apparatus
+(SYNTHESIS-tmpix86o, SYNTHESIS-tmp8lqlr; QUESTION-053, notes of
+2026-11-28).
 
-## The components
+**Affect toward others.** The owner asked for organizational accounts of
+empathy, sympathy and compassion, related to what a whole might owe its
+parts. A's answer separates three relations of one perspective to another:
+legibility of its condition, concern for it, and mobilization on its
+behalf, which come apart, so that an organization can read its
+constituents' distress exactly and not care, or care and be unable to act
+(CLAIM-tmpug2kj). Organizational empathy is the first, reconstructing the
+significance a circumstance has within another perspective without making
+it one's own (TERM-tmplg5zc); organizational compassion is readiness toward
+relieving another perspective's suffering (TERM-tmpjays1), and A's
+institutionalized care can persist when no member presently feels
+compassion (CLAIM-432, note of 2026-11-28). Its counterfeit is self-oriented regulation of
+another's distress, readiness to end the disturbing signal, issuing in
+silencing or withdrawal (TERM-tmpy7ilr), and the two are told apart only
+where ending the signal and relieving its source can be achieved
+separately (DISTINCTION-tmpjofn1). A's four organizations facing employee
+distress, the third addressing it only when productivity falls, carry
+CLAIM-432's profile from harm to others to constituents' well-being, and
+whether the third can be told from the fourth is CLAIM-431's challenge
+again (CLAIM-432, note of 2026-11-28). A's counterfactual test of concern,
+a preference between acts equal on the organization's performance
+objectives, separates concern from prudence only if what is held equal
+includes everything installed concern serves, which is CLAIM-1169's
+condition, and the lead that files it carries that condition
+(LEAD-tmp4rwtn; CLAIM-431, note of 2026-11-28). Within one person, on the
+composite-self hypothesis the record argues for, self-compassion reads as a
+regime of cross-level regulation, in which a constituent's condition is
+significant without having to justify itself by the composite's objectives
+(CLAIM-tmpa170k, supposed).
 
-- [CLAIM-039](../claims.d/CLAIM-039.md), the owner's (U19–U20); thesis, interpretive, Proposed.
-- [CLAIM-432](../claims.d/CLAIM-432.md), the record's reading of Bakan's thesis, filed and revised
-  at the owner's request and correction; thesis, interpretive, Proposed;
-  first line distributed-agency, then organizational-affect. It answers [QUESTION-265](../questions.d/QUESTION-265.md).
-- [CLAIM-431](../claims.d/CLAIM-431.md), the objection to that reading, revised with it; counter,
-  interpretive, Proposed; primary line distributed-agency.
-- [CASE-151](../cases.d/CASE-151.md), documented, from the directors' report read in [NOTE-1095](../notes.d/NOTE-1095.md);
-  Active; primary line distributed-agency.
-- [QUESTION-044](../questions.d/QUESTION-044.md) and [QUESTION-053](../questions.d/QUESTION-053.md), Open; filed in the fourth synthesis pass
-  and from the synthesis review of 2026-10-11.
-- [QUESTION-019](../questions.d/QUESTION-019.md), the owner's (U9), Superseded by [QUESTION-015](../questions.d/QUESTION-015.md).
-- [CASE-014](../cases.d/CASE-014.md), stipulated, Deferred; primary line will-organization.
-- [CASE-024](../cases.d/CASE-024.md), the owner's (U30), documented, Active.
+**Care, authority and obligation.** Concern for a constituent and the
+constituent's authority vary independently, so an organization can be
+benevolent and paternalistic at once, and compassion cannot substitute for
+justice or self-governance (CLAIM-tmpvdk7o). A's closing generalizes:
+constitutive, affective and normative integration of a part into a whole
+come apart, so a whole can be constituted by parts whose concerns it
+disregards, care for parts while denying them autonomy, and owe
+obligations to parts whose welfare does not figure in its motivational
+organization (CLAIM-tmpddker, bearing on QUESTION-460 and QUESTION-461).
+Its third separation, obligation independent of concern, is stated by no
+held entry and was admitted by a separating case, members and non-members
+cared for and not (CASE-tmpb2jhm, extending CASE-256). What a whole owes
+its parts is QUESTION-460, in the dependence-and-domination line, whose
+part on it is SYNTHESIS-092.
 
-## Links tested as claims
+**The first framing, retired.** The owner's first question, what it is like
+to be Microsoft (QUESTION-019), is Superseded by QUESTION-015, and the
+corporation it asked about (CASE-014) is Deferred; the question was asked
+again and redirected from phenomenology to perspective. A coral reef as a
+coordinated whole (CASE-024, the owner's) is here by its line field; no
+component cites it.
 
-None is filed as a claim. Each link above is in the entry cited for it.
-Two candidates within the part were tried.
+## Where it stands
 
-- **Derived: [CLAIM-432](../claims.d/CLAIM-432.md)'s attribution inherits [QUESTION-044](../questions.d/QUESTION-044.md)'s split.**
-  [QUESTION-044](../questions.d/QUESTION-044.md) states it for [CLAIM-039](../claims.d/CLAIM-039.md): "[CLAIM-039](../claims.d/CLAIM-039.md) inherits a
-  perceiver-relativity it does not state". [CLAIM-432](../claims.d/CLAIM-432.md) rests on [CLAIM-039](../claims.d/CLAIM-039.md),
-  so the inference is one step and trivial.
-- **Hypothesis: origin is not current function, for corporations.** This
-  is [CLAIM-431](../claims.d/CLAIM-431.md)'s own second answer, which its note of 2026-10-30 says is
-  unmet. Asserting it would be a claim against [CLAIM-431](../claims.d/CLAIM-431.md) with nothing to
-  stand on that the record holds.
+The part rests at its root on CLAIM-039, Proposed and held back by one
+unanswered objection, and so does everything the exchange added, which
+assumes functional affect. The test of remorse against prudence is now
+sharper and still unrun in the form that would separate them. The
+exchange's entries are A's, Proposed and interpretive except CASE-tmpb2jhm,
+a stipulated case; the owner's turns asked for them and did not adopt
+them. A did not cite CLAIM-432 or CLAIM-431, and the record's notes are
+what connect A's compassion to them.
 
 ## Not stated on the record
 
 - **What keeps an installed concern answerable to its end** in a
-  corporation and not in a person ([CLAIM-431](../claims.d/CLAIM-431.md)'s note of 2026-10-30).
-- **Whether any corporation reverts when sanction lifts.** [CLAIM-432](../claims.d/CLAIM-432.md)'s
-  part 5 test and [CLAIM-039](../claims.d/CLAIM-039.md)'s design are unrun.
-- **A case where convergence holds and integration fails, or the
-  reverse** ([QUESTION-053](../questions.d/QUESTION-053.md)). A29's Test B and Massumi's prediction are
-  designs, not cases.
-- **Whether [CASE-024](../cases.d/CASE-024.md) bears on anything in the line.**
-
-## What it does not say
-
-- That a corporation feels anything. The affect is functional ([CLAIM-039](../claims.d/CLAIM-039.md),
-  [CLAIM-432](../claims.d/CLAIM-432.md)), and whether functional affect must be felt is [QUESTION-059](../questions.d/QUESTION-059.md)
-  ([SYNTHESIS-022](SYNTHESIS-022.md)).
-- That the remorse–threat line is drawable for a corporation: [CLAIM-431](../claims.d/CLAIM-431.md)
-  is unanswered.
-- That Wells Fargo shows more than "one firm, one business line, one
-  decade" ([CASE-151](../cases.d/CASE-151.md)), or that its later change was remorse or fear
-  ([CLAIM-432](../claims.d/CLAIM-432.md)).
-- Anything with standing of its own.
-
-## Note of 2026-11-25: the test of remorse against prudence, run on open sources
-<!-- inactive-ok-file: CASE-405 CLAIM-1136 CLAIM-1169 — not in force; cited in the note of 2026-11-25 with their standing -->
-
-This account says, of [CLAIM-431](../claims.d/CLAIM-431.md)'s objection, that "the test whether harms
-keep being weighed once sanction lifts is unrun". [LEAD-101](../leads.d/LEAD-101.md) was run on
-open sources on 2026-11-23 ([CASE-405](../cases.d/CASE-405.md), Proposed), after this account
-(Article 4 G4.1; the audit of what was left out (2026-11-25), B21):
-
-- **No case meets the standard**: none holds reputation and benefit
-  fixed, so the test is "still unrun in the form this lead sets" ([LEAD-101](../leads.d/LEAD-101.md),
-  note of 2026-11-23). The account's sentence stands.
-- **What was found**: a monitor's effect on penalised violations lasts
-  only while it is on site ([CLAIM-1136](../claims.d/CLAIM-1136.md), Proposed, empirical); Wells
-  Fargo's growth restriction, this account's specimen, was lifted on
-  2025-06-03, too recent to trace.
-- **What the test can show** ([CLAIM-1169](../claims.d/CLAIM-1169.md), Proposed, demonstrated):
-  reversion by a sanction-only corporation is predicted by both readings,
-  so only a redesigned corporation's conduct after the lift separates
-  remorse from prudence.
-
-[CLAIM-1169](../claims.d/CLAIM-1169.md) narrows what would answer [CLAIM-431](../claims.d/CLAIM-431.md), which this account calls
-unanswered; it remains unanswered. A revision on the synthesis-review
-skill's stage 4 would integrate [CASE-405](../cases.d/CASE-405.md), [CLAIM-1136](../claims.d/CLAIM-1136.md) and [CLAIM-1169](../claims.d/CLAIM-1169.md); this
-note does not make it. No change of status. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+  corporation and not in a person (CLAIM-431's note of 2026-10-30), now the
+  condition on A's test of concern as well.
+- **A case where convergence holds and integration fails, or the reverse**
+  (QUESTION-053). The filing's cases are designs and stipulations.
+- **Whether DISTINCTION-tmpjofn1 reads CASE-151.** A bank that filtered
+  signals of harm before the board ended the signal without relieving its
+  source; no entry reads Wells Fargo as self-oriented regulation of
+  distress.
+- **Whether CASE-024 bears on anything in the line.**

@@ -3,7 +3,7 @@ number: 92
 status: Proposed
 formerly:
 - SYNTHESIS-tmpc1ohg
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-15'
@@ -14,6 +14,17 @@ history:
     of that line, whose account is SYNTHESIS-095. Its line,
     defeater, summary and introduction change to say so; its
     components and the links it states are unchanged.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    Revised to take the exchange "Hyper Palatable Foods Explained"
+    (ChatGPT, 2026-11-28) into account, under ADR-151. The owner's U8
+    asked that the exchange's accounts of empathy, sympathy and compassion
+    be related to QUESTION-460; A's answer is added (CLAIM-tmpddker,
+    CASE-tmpb2jhm, CLAIM-tmpvdk7o), with a subsection, "Care is not the
+    ground", and one link under "Not stated on the record". The rest of
+    the body, its per-component list included, is unchanged and waits for
+    the line's rewrite under ADR-151. The title is unchanged.
 title: 'Control of terms sorts dependence into domination'
 statement: >-
   What a whole and its parts can owe and claim: the ground of an obligation
@@ -22,7 +33,10 @@ statement: >-
   sort whether a whole's need of a part becomes the part's hold,
   exploitation and domination are defined relative to a declared standard,
   and a test is proposed for when dependence is presumptively domination by
-  those who control it
+  those who control it; what is owed a constituent is proposed not to
+  depend on whether the whole has come to care for it, since constitutive,
+  affective and normative integration of a part come apart, and concern for
+  a constituent varies independently of the constituent's authority
 defeated_if: >-
   A component misstated or misattributed here, its declared sense of
   "organization" (TERM-074) among what can be misstated, or a component's
@@ -60,6 +74,9 @@ integrates:
 - ARG-109
 - CLAIM-686
 - CASE-261
+- CLAIM-tmpddker
+- CASE-tmpb2jhm
+- CLAIM-tmpvdk7o
 bears_on:
 - QUESTION-460
 - QUESTION-461
@@ -89,6 +106,7 @@ summary: >-
 <!-- inactive-ok-file: SYNTHESIS-038 — Proposed; the line's account -->
 <!-- inactive-ok-file: CASE-256 CASE-257 CASE-261 CASE-264 CLAIM-428 CLAIM-545 CLAIM-603 CLAIM-624 CLAIM-669 CLAIM-670 CLAIM-671 CLAIM-682 CLAIM-690 TERM-083 TERM-123 TERM-124 ARG-100 ARG-109 ARG-110 THEORY-1817 THEORY-1818 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: ARG-099 — Rejected; a component, with its standing -->
+<!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-tmpddker CLAIM-tmpvdk7o SYNTHESIS-018 — not in force; cited in version 3 from the exchange "Hyper Palatable Foods Explained" -->
 
 # SYNTHESIS-092: Control of terms sorts dependence into domination
 
@@ -138,6 +156,34 @@ summary: >-
   tempting reading of Fineman ([THEORY-1818](../theory.d/THEORY-1818.md)), rejected for both titles: her
   vulnerability is universal and constant, and her whole is sense 3, the
   state.
+
+### Care is not the ground (version 3, "Hyper Palatable Foods Explained", 2026-11-28)
+
+The owner asked that the exchange's organizational accounts of empathy,
+sympathy and compassion (SYNTHESIS-018) be related to this question. A
+states QUESTION-460's two parts accurately, keeps the descriptive inquiry,
+how an organization comes to respond to its constituents, apart from the
+normative one, and adds a separation (QUESTION-460, note of 2026-11-28).
+Constitutive, affective and normative integration of a part into a whole
+come apart: a whole can be constituted by parts whose concerns it
+disregards, care for parts while denying them autonomy, and owe
+obligations to parts whose welfare does not figure in its motivational
+organization (CLAIM-tmpddker, A's). Its third separation, that what is owed
+does not depend on whether the whole has come to care, is held by no
+earlier entry, and it was admitted by a separating case that crosses
+CASE-256's membership with the whole's maintained concern, so that one can
+ask whether obligations track membership, existing concern, both or
+neither (CASE-tmpb2jhm, a variant of CASE-256; CASE-256, note of
+2026-11-28). Concern for a constituent and the constituent's authority
+vary independently, so care can be paternalistic and rights may protect
+someone from having to elicit the sympathy of those who govern them
+(CLAIM-tmpvdk7o, A's). On CLAIM-671's mechanism A offers one route by
+which integration raises vulnerability, regulatory capacities moved from
+the constituent to the whole, which is CLAIM-602's mechanism uncited
+(CLAIM-671, note of 2026-11-28). A's third part for the question, through
+what mechanisms constituents' claims become consequential for the
+duty-bearer, is held as CLAIM-523's achievements and CLAIM-624's duty of
+answerability, not as a part of this question.
 
 ### When a whole's need of a part becomes the part's authority
 
@@ -333,6 +379,12 @@ an obligation at all, is untouched by every component, as its notes say.
   [QUESTION-468](../questions.d/QUESTION-468.md) part 2), and where the duty falls when the arrangement is
   not an agent ([QUESTION-468](../questions.d/QUESTION-468.md) part 3).
 - Whether [CASE-256](../cases.d/CASE-256.md)'s test has been run on any case.
+
+- **Care and control of terms.** CLAIM-tmpddker says an obligation to a
+  part survives the whole's lack of concern for it, and CLAIM-690 says
+  control over the terms fixes on whom a strengthened responsibility
+  falls. No entry joins them, to say that the surviving obligation falls on
+  whoever controls the terms whatever they care about.
 
 ## What it does not say
 
