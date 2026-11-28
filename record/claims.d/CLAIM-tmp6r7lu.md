@@ -52,6 +52,8 @@ summary: >-
   not automatically be classified as a clinical behavioral addiction"
   and the institutional case is "an organizational analogy, not a clinical
   diagnosis". The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+complements:
+- CLAIM-tmpoj45s
 ---
 <!-- inactive-ok-file: CLAIM-445 CLAIM-tmp8jh70 CLAIM-tmpe432a CLAIM-tmphw13u CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 

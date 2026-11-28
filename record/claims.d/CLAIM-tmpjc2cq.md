@@ -48,6 +48,8 @@ summary: >-
   functional or developmental benefit." The wording is A's (ChatGPT, in the
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
+uses:
+- TERM-tmpxp9gg
 ---
 <!-- inactive-ok-file: CLAIM-442 CLAIM-655 CLAIM-tmpdfz1y CLAIM-tmpotbk7 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 

@@ -33,6 +33,7 @@ rests_on:
 uses:
 - TERM-104
 - TERM-077
+- TERM-tmpgrg7u
 summary: >-
   A24 §9 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), after the owner's U13: "we should not identify an

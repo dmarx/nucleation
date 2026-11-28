@@ -45,6 +45,8 @@ summary: >-
   persistence as a capacity for reinstatement", which is CLAIM-287 (and
   CLAIM-421, ceased enactment need not lose a perspective); A names no
   code. QUESTION-045 holds the individual-scale lock-in question. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+complements:
+- CLAIM-tmpoj45s
 ---
 <!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 

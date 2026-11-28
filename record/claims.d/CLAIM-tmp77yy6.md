@@ -42,6 +42,8 @@ summary: >-
   circumstances in which evaluative and affective processes develop. The
   consequence may therefore extend beyond conventional Goodhart effects."
   A cites them by the codes they have on the default branch. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+complements:
+- CLAIM-tmple6cc
 ---
 <!-- inactive-ok-file: CLAIM-tmpcv6i6 CLAIM-tmplbobh CLAIM-tmptpeh3 CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 

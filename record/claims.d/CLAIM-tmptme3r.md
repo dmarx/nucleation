@@ -39,6 +39,8 @@ summary: >-
   appraisal consequential beyond the perspective that generated it." The
   wording is A's (ChatGPT, in the exchange "Explain Questions Answer
   Game"); adopting it is the owner's call.
+uses:
+- TERM-tmpecif9
 ---
 <!-- inactive-ok-file: CLAIM-442 CLAIM-tmpjc2cq CLAIM-tmps1h34 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 

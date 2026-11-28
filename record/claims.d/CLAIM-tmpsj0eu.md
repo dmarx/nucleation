@@ -38,6 +38,8 @@ summary: >-
   organized." The owner prompted the review; the correction is A's.
   THEORY-1286 (affect reactivated, not transmitted) is the reading it
   agrees with, and A26 §6 says so. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+complements:
+- CLAIM-tmpd243w
 ---
 <!-- inactive-ok-file: CLAIM-tmpaqezl CLAIM-tmps1h34 THEORY-1286 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 

@@ -21,6 +21,7 @@ line:
 complements:
 - CLAIM-tmpn1q3j
 - CLAIM-656
+- CLAIM-tmpojysa
 statement: >-
   Where a producer is paid by continued attention, successfully resolving
   a consumer's demand, explaining the mechanism, resolving the

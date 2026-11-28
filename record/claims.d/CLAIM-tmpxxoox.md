@@ -23,6 +23,7 @@ rests_on:
 complements:
 - CLAIM-1288
 - CLAIM-tmpcv6i6
+- CLAIM-tmple6cc
 uses:
 - TERM-tmpvccfp
 - TERM-tmpecif9
@@ -85,3 +86,22 @@ applicable QA requirements."
   with producers optimizing against curators (A9 §8: researchers to
   conference criteria, publishers to recommenders, websites to search
   engines), which the record holds for search in CLAIM-tmpzml5c.
+
+## Note of 2026-11-28: the lead's reconciliation of the filing's sections
+
+<!-- inactive-ok-file: CLAIM-tmpgi8hw ARG-tmp4jnoo CLAIM-tmple6cc — Proposed; filed in the same pull request, from another section of the exchange -->
+
+This claim (A9 §9) and CLAIM-tmple6cc (A15 and A18) were filed by
+different sections of the same exchange and state one mechanism: a
+shared review budget is taken up by assurance work, and the
+comparative or curatorial judgement the same reviewers were to supply
+goes undone. They are now marked as complements. The condition that
+CLAIM-tmpgi8hw finds in A18's toy model, and that ARG-tmp4jnoo makes
+explicit, applies here too: displaced assurance crowds out curation
+only if assurance takes priority within the budget. Under a fixed
+split, both kinds of work dilute together as the number of
+submissions grows, and neither crowds out the other. Whether
+assurance takes priority in conference reviewing or code review is
+an empirical question, and this claim's `defeated_if` should be read
+with that in mind. The wording is the assistant's (Claude, in this
+session); adopting it is the owner's call.

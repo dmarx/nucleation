@@ -28,6 +28,7 @@ line:
 - transient-support
 complements:
 - CLAIM-tmp6r7lu
+- CLAIM-tmpoj45s
 rests_on:
 - CLAIM-1310
 summary: >-

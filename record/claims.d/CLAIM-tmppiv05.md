@@ -43,6 +43,8 @@ summary: >-
   gave curators a role of their own. A25 formalized it (CLAIM-tmptpeh3)
   and qualified its last clause (CLAIM-tmpwrata). Filed in the owner's
   voice; adopting it is the owner's call.
+complements:
+- CLAIM-tmpg35rg
 ---
 <!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpkgomx CLAIM-tmptpeh3 CLAIM-tmpwrata TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
