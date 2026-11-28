@@ -43,7 +43,7 @@ summary: >-
   one another**", K_ij(c, h), with "Affective configuration: {A_i(t)}" and
   "Affective architecture: {K_ij}". The record held the same split for the
   interpretation–cooperation loop, a change of state against a change of
-  coupling (CLAIM-429, Active), and asks in QUESTION-063 how coupling is told
+  coupling ([CLAIM-429](CLAIM-429.md), Active), and asks in [QUESTION-063](../questions.d/QUESTION-063.md) how coupling is told
   from a shared drive; not the split for affect. A7 §6's toy model, checked
   here, shows the split by construction; the check is the assistant's
   (Claude, in this session). The wording is A's (ChatGPT, in the
@@ -51,7 +51,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmphxx78 CLAIM-tmp4l9z2 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-tmp4l9z2 — filed from the same exchange, Proposed -->
 
 # CLAIM-tmpsyvwo: Affective architecture is not affective configuration
 
@@ -71,7 +71,7 @@ context c and over horizon h". It "need not be a scalar"; where cardinal
 and differentiable, K_ij = ∂A_j(t+Δt)/∂A_i(t). "But we should prefer an
 interventionist interpretation over a merely correlational one", and ask
 whether the relation "persist[s] when we account for shared environmental
-causes", which is QUESTION-063.
+causes", which is [QUESTION-063](../questions.d/QUESTION-063.md).
 
 "An intervention can change the architecture without immediately changing
 the configuration. Psychotherapy, institutional reform, socialization,
@@ -80,11 +80,11 @@ as processes that modify affective architecture."
 
 ## Where the record had it
 
-CLAIM-429 (Active): in the loop between interpretation and cooperation, "an
+[CLAIM-429](CLAIM-429.md) (Active): in the loop between interpretation and cooperation, "an
 intervention can change the loop's state or its coupling", and "where the
 coupling does not depend on the state, only the second changes how later
 evidence is taken". This claim is that split for affect, across
-perspectives and levels. TERM-051's drive profile is a related dispositional
+perspectives and levels. [TERM-051](../terms.d/TERM-051.md)'s drive profile is a related dispositional
 description of who drives, but of drive, not affect.
 
 ## The model, checked (the assistant)
@@ -104,15 +104,15 @@ construction. Two readings to keep:
   exceeds hunger readiness (45) only once weighted. The incentive enters
   outside w, so in this model the incentive is the one input governance
   does not condition, which is A5's hyper-palatability hypothesis built in,
-  not shown (CLAIM-tmp4l9z2).
+  not shown ([CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md)).
 - **w is architecture, h and s configuration.** The model's lesson is this
   claim's, and nothing more: A says so ("only a special illustrative
   case"). A test that the distinction predicts better than standard models
-  is LEAD-tmpkhlh1.
+  is [LEAD-tmpkhlh1](../leads.d/LEAD-tmpkhlh1.md).
 
 ## What it does not say
 
 That architecture is easy to measure. A's own condition, that the
 sensitivity survive control for shared causes, is the hard part, and
-QUESTION-063 records that directional measures under a one-sided drive need
+[QUESTION-063](../questions.d/QUESTION-063.md) records that directional measures under a one-sided drive need
 not follow the coupling.

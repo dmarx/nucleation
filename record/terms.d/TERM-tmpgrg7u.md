@@ -30,7 +30,7 @@ summary: >-
   function. It may involve the construction of new objects of evaluation."
   A20 §7: "a historically stabilized disposition to generate particular
   kinds of consummatory appraisal". Refinement against revaluation is the
-  distinction CLAIM-tmpk8knm draws for values in general. The wording is
+  distinction [CLAIM-tmpk8knm](../claims.d/CLAIM-tmpk8knm.md) draws for values in general. The wording is
   A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting
   it is the owner's call.
 ---
@@ -40,7 +40,7 @@ summary: >-
 
 ## The term
 
-Taste is TERM-tmpauo0b's evaluative capability in its consummatory form, held over
+Taste is [TERM-tmpauo0b](TERM-tmpauo0b.md)'s evaluative capability in its consummatory form, held over
 time. A16 §7: an organization that treats x₁ ∼ x₂ ∼ x₃ ∼ x₄ may come, through
 encounters, to x₃ ≻ x₁ ≻ x₄ with x₂ ∥ x₃: "It has acquired the capacity to
 make distinctions that were previously unavailable to it." Acquiring an
@@ -53,18 +53,18 @@ individual taste slower, a collective evaluative tradition slower still.
 
 ## The job it does
 
-It gives the record a word for what curation propagates (CLAIM-tmp8kk5p, CLAIM-tmpd243w,
-CLAIM-tmpnc0v3) and for what a person or institution can lose: A18 §14, "A person
+It gives the record a word for what curation propagates ([CLAIM-tmp8kk5p](../claims.d/CLAIM-tmp8kk5p.md), [CLAIM-tmpd243w](../claims.d/CLAIM-tmpd243w.md),
+[CLAIM-tmpnc0v3](../claims.d/CLAIM-tmpnc0v3.md)) and for what a person or institution can lose: A18 §14, "A person
 who loses the ability to appreciate a musical genre has not necessarily
 changed their preferences in the ordinary sense. Their evaluative world
-may have contracted" (CLAIM-tmple6cc).
+may have contracted" ([CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md)).
 
 ## Neighbours
 
-- CLAIM-tmpk8knm: a new value is a newly consequential distinction, as
+- [CLAIM-tmpk8knm](../claims.d/CLAIM-tmpk8knm.md): a new value is a newly consequential distinction, as
   against a reweighting. Taste's refinement and domain expansion are that
   claim's consummatory case; revaluation is the reweighting it sets apart.
-- CLAIM-341: judgements reshape the observer of later observations; A18
+- [CLAIM-341](../claims.d/CLAIM-341.md): judgements reshape the observer of later observations; A18
   §8: "The extension here is specifically consummatory."
-- CLAIM-839: learning as a branching order of distinctions, the
+- [CLAIM-839](../claims.d/CLAIM-839.md): learning as a branching order of distinctions, the
   representational analogue.

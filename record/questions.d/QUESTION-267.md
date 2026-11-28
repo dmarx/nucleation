@@ -157,10 +157,10 @@ addiction beside metric fixation in a table of eight correspondences
 wanting and mobilization toward the target, competing concerns and safety,
 quality and ethics, alternative capacity loss and eroded independent
 oversight, impaired regulation and difficulty revising the target), adding
-that "both can exhibit affective epistemic selection" (CLAIM-tmpcf3pz) and
+that "both can exhibit affective epistemic selection" ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)) and
 that it is "an organizational analogy, not evidence that a corporation
 literally suffers from a psychiatric disorder". Its account of addiction is
-CLAIM-tmpoj45s, which bears on the question.
+[CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), which bears on the question.
 
 §12 offers three candidate answers:
 
@@ -176,10 +176,10 @@ constitutes appropriate affective organization at another", and says it
 "does not completely settle" the question: "We still need independent
 criteria for when a motivating perspective maintains a concern of its own,
 and when its ordering genuinely bears on its maintenance rather than merely
-tracking an incentive." The second answer is CLAIM-437 (valence relative to
-a perspective) with CLAIM-442 (precedence claimed against authority
+tracking an incentive." The second answer is [CLAIM-437](../claims.d/CLAIM-437.md) (valence relative to
+a perspective) with [CLAIM-442](../claims.d/CLAIM-442.md) (precedence claimed against authority
 granted), applied; the first and third are the two horns the question
 already states. Nothing is filed as an answer, since A22 names the missing
-criterion and does not supply it; A22 §12 also cites CLAIM-433 and CLAIM-438
+criterion and does not supply it; A22 §12 also cites [CLAIM-433](../claims.d/CLAIM-433.md) and [CLAIM-438](../claims.d/CLAIM-438.md)
 correctly for separating goal-conduciveness and motivational valence from
 pleasantness. The question stays Open.

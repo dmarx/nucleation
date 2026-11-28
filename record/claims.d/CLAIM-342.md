@@ -394,11 +394,11 @@ A50 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this 
 
 <!-- inactive-ok-file: CLAIM-1087 CLAIM-tmp8cmnk — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
-Applied, in A's voice. A5 §9 cites this claim, with CLAIM-1087, for AI
+Applied, in A's voice. A5 §9 cites this claim, with [CLAIM-1087](CLAIM-1087.md), for AI
 review of AI-generated work: "If the production process and the evaluation
 process share the same blind spots, increasing their agreement need not
 increase the adequacy of their outputs", so "The relevant distinction is
 not human versus automated review. It is independent versus dependent
-assurance" (CLAIM-tmp8cmnk). That is this claim's criterion, evidence
+assurance" ([CLAIM-tmp8cmnk](CLAIM-tmp8cmnk.md)). That is this claim's criterion, evidence
 that does not pass through the interpretation it tests, applied to
 review; it is cited correctly.

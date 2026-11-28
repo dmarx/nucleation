@@ -34,7 +34,7 @@ complements:
 summary: >-
   Gap fill on A28 §8 of the exchange "Explain Questions Answer Game"
   (ChatGPT, 2026-11-28), which leaves the network threshold open: "The
-  threshold from CLAIM-1324 does not automatically carry over. A
+  threshold from [CLAIM-1324](CLAIM-1324.md) does not automatically carry over. A
   distributed model would need its own stability analysis, potentially
   involving the eigenstructure of the influence network and the local
   response functions." Derived and checked with python3 -I. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
@@ -45,8 +45,8 @@ summary: >-
 
 ## The model
 
-CLAIM-1324's agent adds a·y to its log odds ℓ while its reading tilts what it
-samples. In the network form of CLAIM-tmpx4y6g a node's sample is tilted not
+[CLAIM-1324](CLAIM-1324.md)'s agent adds a·y to its log odds ℓ while its reading tilts what it
+samples. In the network form of [CLAIM-tmpx4y6g](CLAIM-tmpx4y6g.md) a node's sample is tilted not
 by its own reading but by what its neighbours' curation passes on, summarized
 as (Aℓ)_i with A ≥ 0 the influence of j's reading on i's feed. With y = ±1
 balanced, E[y] = tanh(k(Aℓ)_i), so the expected update is
@@ -59,7 +59,7 @@ At ℓ = 0 the Jacobian is (1 − δ)I + akA. For A ≥ 0 its largest eigenvalue
 1 − δ + ak·ρ(A) (Perron), so the unbiased state is unstable exactly when
 ak·ρ(A) > δ (an oscillatory loss would need an eigenvalue of A below −(2 −
 δ)/ak, which a row-stochastic A cannot have while ak < 2 − δ). When every row
-of A sums to one, ρ(A) = 1 and the threshold is CLAIM-1324's, ak > δ. If
+of A sums to one, ρ(A) = 1 and the threshold is [CLAIM-1324](CLAIM-1324.md)'s, ak > δ. If
 influence is amplified, rows summing to 2 say, it halves. Check (python3 -I):
 two triangles of three nodes, rows summing to one, δ = 0.2, a = 1: the
 Jacobian's spectral radius is 0.95 at k = 0.15 and 1.05 at k = 0.25.

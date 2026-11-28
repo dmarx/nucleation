@@ -107,8 +107,8 @@ AI-assisted production and assurance ecology" whose hyperarticle design
 separates recommendation from review, as this claim does, and warns that
 the record "could itself become subject to assurance saturation if its
 capacity to generate claims, arguments and counterarguments grows faster
-than its capacity to critically assess them" (CLAIM-tmpkkn1e). A9 §4
+than its capacity to critically assess them" ([CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md)). A9 §4
 reads an editorial tag as what curation produces in the owner's sense
-(CLAIM-tmpg35rg): "a produced artifact resulting from an encounter with
+([CLAIM-tmpg35rg](CLAIM-tmpg35rg.md)): "a produced artifact resulting from an encounter with
 another artifact", so that "Curation produces relational objects that
 modify the salience of other objects".

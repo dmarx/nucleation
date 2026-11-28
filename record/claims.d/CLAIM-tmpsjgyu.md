@@ -34,7 +34,7 @@ summary: >-
   distinguish increasing motivational strength from increasing
   dependence". The numbers A's presets give are right. What its curves
   show needs reading: the distress curve rising to 1 is mostly the
-  stipulated drift, so the model supports CLAIM-tmpojysa's self-production
+  stipulated drift, so the model supports [CLAIM-tmpojysa](CLAIM-tmpojysa.md)'s self-production
   only through the burden parameter, and it has no hedonic variable, so it
   cannot show dependence without pleasure, only dependence by relief.
   Computed with scratch/formal/addiction_regulation_model_check.py under
@@ -84,7 +84,7 @@ At the default, distress reaches 1 at step 19.
    distress equilibrium is d* = (0.04 + 0.11b)/(0.12r): 1.117 at the
    default, clipped to 1, and 0.444 with b = 0. Without burden the activity
    is purely regulatory and holds distress well below its ceiling; with it,
-   regulatory and dysregulatory at once, which is CLAIM-tmpojysa's claim.
+   regulatory and dysregulatory at once, which is [CLAIM-tmpojysa](CLAIM-tmpojysa.md)'s claim.
    The model shows that claim only as far as b is set above 0; it
    stipulates the effect and does not derive it.
 3. **The learned bias is the relief parameter.** w moves toward r at rate
@@ -93,9 +93,9 @@ At the default, distress reaches 1 at step 19.
    widget is a lagged copy of relief, not a quantity learned apart from it.
 4. **No pleasure in the model.** It has no hedonic variable, only relief.
    It can show dependence growing with relief and falling alternatives
-   (k falls as 0.05·p·k, which is CLAIM-tmp29zzn stipulated), not
+   (k falls as 0.05·p·k, which is [CLAIM-tmp29zzn](CLAIM-tmp29zzn.md) stipulated), not
    dependence growing while hedonic reward stays flat, which is the
-   wanting–liking point CLAIM-tmpoj45s rests on.
+   wanting–liking point [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md) rests on.
 
 A22's stated purpose, to separate three routes to dependence, "because one
 activity becomes more effective, because alternatives become less

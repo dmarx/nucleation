@@ -17,7 +17,7 @@ published: '2010-05'
 doi: '10.1037/a0018807'
 first_author: 'Goetz'
 summary: >-
-  The review A10 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as treating compassion as "a distinctive affective response oriented toward helping those who suffer", which A maps onto the record's Frijda-style account of affect as concern-relative action readiness (CLAIM-039) to characterize organizational compassion (TERM-tmpjays1). Unverified until read.
+  The review A10 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as treating compassion as "a distinctive affective response oriented toward helping those who suffer", which A maps onto the record's Frijda-style account of affect as concern-relative action readiness ([CLAIM-039](../claims.d/CLAIM-039.md)) to characterize organizational compassion ([TERM-tmpjays1](../terms.d/TERM-tmpjays1.md)). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-039 TERM-tmpjays1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -30,4 +30,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The review A10 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as treating compassion as "a distinctive affective response oriented toward helping those who suffer", which A maps onto the record's Frijda-style account of affect as concern-relative action readiness (CLAIM-039) to characterize organizational compassion (TERM-tmpjays1). Unverified until read.
+Deferred. The review A10 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as treating compassion as "a distinctive affective response oriented toward helping those who suffer", which A maps onto the record's Frijda-style account of affect as concern-relative action readiness ([CLAIM-039](../claims.d/CLAIM-039.md)) to characterize organizational compassion ([TERM-tmpjays1](../terms.d/TERM-tmpjays1.md)). Unverified until read.

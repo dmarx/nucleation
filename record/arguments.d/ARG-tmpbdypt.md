@@ -28,10 +28,10 @@ summary: >-
   (ChatGPT, 2026-11-28) draws from the owner's U3 reflex example for "the
   grantor need not be a conscious subject", narrowed: A7 §9 itself says the
   reflex "does not, by itself, establish that the reflex is an affective
-  state", and TERM-104 excludes it from the motivating perspectives, so the
+  state", and [TERM-104](../terms.d/TERM-104.md) excludes it from the motivating perspectives, so the
   reflex is not an instance of affective communication and the inference
-  goes through by analogy, resting on CLAIM-039, Proposed and held back by
-  THEORY-101's objection. The wording is the assistant's (Claude, in this
+  goes through by analogy, resting on [CLAIM-039](../claims.d/CLAIM-039.md), Proposed and held back by
+  [THEORY-101](../theory.d/THEORY-101.md)'s objection. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
 
@@ -42,28 +42,28 @@ summary: >-
 
 ## The inference
 
-Source: CASE-tmpl7s4k, a signal detected, integrated and acted on with no
+Source: [CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md), a signal detected, integrated and acted on with no
 conscious participation. Target: affective communication, in alternative
 D's sense a claim to precedence addressed to processes that can grant it.
-Conclusion: CLAIM-tmpofhrc, that such communication can be consequential
+Conclusion: [CLAIM-tmpofhrc](../claims.d/CLAIM-tmpofhrc.md), that such communication can be consequential
 without experience at either end.
 
 ## Critical questions
 
 1. **Are source and target alike in the respect that matters?** In being
    signals that recruit a response through a maintained pathway, yes. In
-   being affective, no: TERM-104 says a fixed reflex lacks "the organized,
+   being affective, no: [TERM-104](../terms.d/TERM-104.md) says a fixed reflex lacks "the organized,
    revisable interpretation" a motivating perspective needs, and A7 §9
    agrees.
 2. **Is there a difference that defeats the analogy?** Possibly the one
-   THEORY-101 names: if functional valence is felt valence, affective
+   [THEORY-101](../theory.d/THEORY-101.md) names: if functional valence is felt valence, affective
    communication, unlike a reflex, would carry experience with it. The
-   analogy cannot answer that; CLAIM-039 must.
+   analogy cannot answer that; [CLAIM-039](../claims.d/CLAIM-039.md) must.
 3. **Is there a closer source?** Unconscious processing that meets the
-   record's broad sense of interpretation (CLAIM-411, Active) is closer
+   record's broad sense of interpretation ([CLAIM-411](../claims.d/CLAIM-411.md), Active) is closer
    than a reflex, because it is interpretation; it is still not shown to be
    affect.
 
 Verdict: Proposed, as an analogy. The owner's example establishes the
 general point, that consequence needs no consciousness, outright; it
-establishes the affective case only as far as CLAIM-039 does.
+establishes the affective case only as far as [CLAIM-039](../claims.d/CLAIM-039.md) does.

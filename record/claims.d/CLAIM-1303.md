@@ -152,8 +152,8 @@ of control. … In ordinary expertise, such standing allocations can make
 behavior remarkably efficient. In addiction, they may become insufficiently
 responsive to evidence that alternative governance is warranted." That is
 this claim's efficient-where-learned, erroneous-where-changed applied to a
-person, and part of CLAIM-tmpoj45s. A22's condition, that governance learning
+person, and part of [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md). A22's condition, that governance learning
 needs "evidence that the learned disposition concerns which process
 controls behavior, rather than merely which action is selected", is the test
-this claim has lacked; LEAD-tmpqpxl5 (the assistant's) designs it by
+this claim has lacked; [LEAD-tmpqpxl5](../leads.d/LEAD-tmpqpxl5.md) (the assistant's) designs it by
 transfer of control to untrained actions.

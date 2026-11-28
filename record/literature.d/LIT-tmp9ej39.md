@@ -38,11 +38,11 @@ summary: >-
   Palatable Foods Explained" (ChatGPT, 2026-11-28) cites it for how
   "social pressures can produce discrepancies between publicly expressed
   and privately held preferences, with consequences for collective
-  knowledge and political stability", beside hidden profiles (THEORY-1808),
+  knowledge and political stability", beside hidden profiles ([THEORY-1808](../theory.d/THEORY-1808.md)),
   as a literature its account of agreement conditional on how it was
-  produced could join. It bears on QUESTION-261 and THEORY-242, which hold
+  produced could join. It bears on [QUESTION-261](../questions.d/QUESTION-261.md) and [THEORY-242](../theory.d/THEORY-242.md), which hold
   the record's account of silence inflating an apparent consensus, and on
-  CLAIM-tmpcf3pz. Unverified until read.
+  [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md). Unverified until read.
 ---
 <!-- inactive-ok-file: THEORY-1808 CLAIM-tmpcf3pz — Proposed; the held reading on hidden profiles, and the claim filed from the same exchange -->
 
@@ -55,7 +55,7 @@ summary: >-
 ## Standing in the record
 
 Deferred. Registered because the record holds a model of silence making a
-minority look large (THEORY-242) and the open question whether correcting
-it dissolves the apparent norm (QUESTION-261), and not the work on
+minority look large ([THEORY-242](../theory.d/THEORY-242.md)) and the open question whether correcting
+it dissolves the apparent norm ([QUESTION-261](../questions.d/QUESTION-261.md)), and not the work on
 preference falsification that A18 names as their neighbour. Unverified
 until read.

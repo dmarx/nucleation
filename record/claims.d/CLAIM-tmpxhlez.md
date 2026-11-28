@@ -35,14 +35,14 @@ statement: >-
   an absence of need
 summary: >-
   A3 §§4 and 6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U2 (QUESTION-tmproep1): "the economic
-  counterpart of Nucleation's unasked-question problem", CLAIM-1003, which
+  2026-11-28), on the owner's U2 ([QUESTION-tmproep1](../questions.d/QUESTION-tmproep1.md)): "the economic
+  counterpart of Nucleation's unasked-question problem", [CLAIM-1003](CLAIM-1003.md), which
   holds that losing the ability to ask is harder to detect than losing the
   ability to answer, and of the query-induced capability trap of
-  CLAIM-1054. A3 illustrates it with a toy model; the assistant's check
+  [CLAIM-1054](CLAIM-1054.md). A3 illustrates it with a toy model; the assistant's check
   finds the model has no threshold and so no trap in the sense of
-  CLAIM-463 (CLAIM-tmpc0gv3, ARG-tmpp67y9). The claim's standing rests on
-  the analogy to CLAIM-1003, not on the model. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  [CLAIM-463](CLAIM-463.md) ([CLAIM-tmpc0gv3](CLAIM-tmpc0gv3.md), [ARG-tmpp67y9](../arguments.d/ARG-tmpp67y9.md)). The claim's standing rests on
+  the analogy to [CLAIM-1003](CLAIM-1003.md), not on the model. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpc0gv3 ARG-tmpp67y9 — filed from the same exchange, Proposed, Open or Deferred -->
@@ -68,14 +68,14 @@ indicate absence of the capacity to demand.**"
 
 ## Its relation to the record
 
-- **CLAIM-1003**: an unasked question leaves no recorded failure. Here an
+- **[CLAIM-1003](CLAIM-1003.md)**: an unasked question leaves no recorded failure. Here an
   unexpressed demand leaves no recorded shortfall.
-- **CLAIM-1054**: routine queries reward the ecosystem that optimized
+- **[CLAIM-1054](CLAIM-1054.md)**: routine queries reward the ecosystem that optimized
   away what only an unasked query needs. Here routine demand rewards the
   producer that dropped what only an unexpressed demand needs.
 - **The record's revealed-demand claims**: demand engineered or governed
-  by the supplier stops being evidence of service (CLAIM-tmpotbk7);
-  measured demand can move with no taste changing (CLAIM-655).
+  by the supplier stops being evidence of service ([CLAIM-tmpotbk7](CLAIM-tmpotbk7.md));
+  measured demand can move with no taste changing ([CLAIM-655](CLAIM-655.md)).
 
 ## What the toy model shows
 
@@ -83,6 +83,6 @@ Less than A3 §6 says. Its widget, labelled "a new toy model, not a
 result taken from Nucleation", has no threshold: from any start below
 full capacity both capacities decay to zero without independent
 maintenance, and with it they settle at a level that maintenance alone
-sets (CLAIM-tmpc0gv3). So it illustrates mutual decline, not a trap
+sets ([CLAIM-tmpc0gv3](CLAIM-tmpc0gv3.md)). So it illustrates mutual decline, not a trap
 whose outcome depends on where it starts. A trap with hysteresis needs
-reinforcement that outruns decay over a range, as in CLAIM-463.
+reinforcement that outruns decay over a range, as in [CLAIM-463](CLAIM-463.md).

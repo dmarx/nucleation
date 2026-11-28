@@ -44,7 +44,7 @@ summary: >-
   exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), on the
   owner's U8, which asked that the organizational accounts be related to
   "Nucleation's inquiry into what moral obligations a whole might have to
-  its constituent parts" (QUESTION-460): "These forms of integration can
+  its constituent parts" ([QUESTION-460](../questions.d/QUESTION-460.md)): "These forms of integration can
   develop together, but none entails the others." "To be constituted by
   another is not necessarily to care for them. To care for another is not
   necessarily to respect their autonomy. And to owe something to another
@@ -83,7 +83,7 @@ well-being beyond preserving their usefulness. That is not a failure of
 organizational intelligence. It may be a stable regime of highly selective
 motivational significance."
 
-A12 §13's application to membership is CASE-tmpb2jhm: "What would be
+A12 §13's application to membership is [CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md): "What would be
 especially problematic is an account that says B and D are owed less simply
 because the organization has failed to develop concern for them. That would
 allow moral obligations to disappear through affective exclusion. There is
@@ -99,13 +99,13 @@ whom it maintains no affective concern whatsoever."
 ## Admission
 
 What the claim adds to its components is the third separation. The first
-two are held: constitutive without affective is QUESTION-461's subject and
-CLAIM-060's (a whole's success does not establish its parts' good), and
-affective without normative standing over the whole is CLAIM-tmpvdk7o and
-CLAIM-1322. The third, normative standing independent of affective
-incorporation, is stated by no component: CLAIM-959 and CLAIM-960 dispute
+two are held: constitutive without affective is [QUESTION-461](../questions.d/QUESTION-461.md)'s subject and
+[CLAIM-060](CLAIM-060.md)'s (a whole's success does not establish its parts' good), and
+affective without normative standing over the whole is [CLAIM-tmpvdk7o](CLAIM-tmpvdk7o.md) and
+[CLAIM-1322](CLAIM-1322.md). The third, normative standing independent of affective
+incorporation, is stated by no component: [CLAIM-959](CLAIM-959.md) and [CLAIM-960](CLAIM-960.md) dispute
 whether membership adds an obligation and are silent on concern. It is
-admitted by a separating case, CASE-tmpb2jhm, in which every component
+admitted by a separating case, [CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md), in which every component
 holds and an account on which concern grounds obligation still
 distinguishes the cells.
 
@@ -113,6 +113,6 @@ distinguishes the cells.
 
 That affective integration is normatively idle. A12 §14 holds that
 maintained care can produce reliance and commitment to which independent
-principles then apply (CLAIM-1326's route), so concern can take part in
+principles then apply ([CLAIM-1326](CLAIM-1326.md)'s route), so concern can take part in
 how an obligation arises; the claim denies only that its absence cancels
 one.

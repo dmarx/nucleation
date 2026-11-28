@@ -15,12 +15,12 @@ refines:
 summary: >-
   A7 §10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's level-conditional affect (U5,
-  CLAIM-tmphxx78): "Under what organizational conditions do affective
+  [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)): "Under what organizational conditions do affective
   communications among constituent perspectives constitute a coherent
   affective state at the level of the composite, rather than merely
   influencing its behavior?", offered as "a bridge between the
   organizational-affect, distributed-agency, will-organization and
-  consciousness lines". It refines QUESTION-053, which asks whether
+  consciousness lines". It refines [QUESTION-053](QUESTION-053.md), which asks whether
   organizational affect needs a group subject or only members'
   convergence: this asks what makes the integration the composite's,
   through communication. A9 §14 adds the difficulty, telling "genuine
@@ -36,12 +36,12 @@ summary: >-
 
 ## Why it is a question
 
-CLAIM-tmp7i837 allows four relations between constituent and composite
+[CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md) allows four relations between constituent and composite
 affect, the fourth being that constituent states fail to constitute "a
 coherent system-level affective orientation". Which obtains, in a given
 organization, is not settled by the constituents' states, and the record
-has no condition for it. QUESTION-053 sets THEORY-125's integrated group
-state against THEORY-126's convergence; this asks for the conditions under
+has no condition for it. [QUESTION-053](QUESTION-053.md) sets [THEORY-125](../theory.d/THEORY-125.md)'s integrated group
+state against [THEORY-126](../theory.d/THEORY-126.md)'s convergence; this asks for the conditions under
 which the first holds, when the route is the constituents' communication.
 
 ## What would count as an answer
@@ -54,4 +54,4 @@ affective states while altering their organization. If the composite
 disposition changes systematically, and that disposition subsequently helps
 coordinate constituent activity, we have evidence for organizational
 dependence across levels." A notes that this is not yet enough; the third
-condition of CLAIM-tmpfy74l is what remains. LEAD-tmpkhlh1 would try it.
+condition of [CLAIM-tmpfy74l](../claims.d/CLAIM-tmpfy74l.md) is what remains. [LEAD-tmpkhlh1](../leads.d/LEAD-tmpkhlh1.md) would try it.

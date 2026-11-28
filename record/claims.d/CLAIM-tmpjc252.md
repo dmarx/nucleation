@@ -42,10 +42,10 @@ statement: >-
   together, must be told apart
 summary: >-
   A18 §12 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
-  2026-11-28), on the owner's U11. CLAIM-tmpcf3pz holds the members'
+  2026-11-28), on the owner's U11. [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md) holds the members'
   concerns fixed; this drops that assumption. The record holds reflexive
-  control seeding dispositions a target then maintains (CLAIM-1307) and
-  processes conditioned never to object (CLAIM-364); it holds no sequence
+  control seeding dispositions a target then maintains ([CLAIM-1307](CLAIM-1307.md)) and
+  processes conditioned never to object ([CLAIM-364](CLAIM-364.md)); it holds no sequence
   from compliance to transmitted perspective. The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
@@ -82,11 +82,11 @@ both can occur simultaneously."
 
 ## On the record
 
-The first two regimes are CLAIM-tmpcf3pz's selection with concerns fixed.
+The first two regimes are [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)'s selection with concerns fixed.
 The third and fourth change the members' dispositions and the meaning
-circumstances have for them, of the kind CLAIM-1307 has an outside
+circumstances have for them, of the kind [CLAIM-1307](CLAIM-1307.md) has an outside
 influence seed in a target, here exerted by the organization the members
-belong to. The fifth is where it meets CLAIM-tmpfdw8i's
+belong to. The fifth is where it meets [CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md)'s
 intergenerational loss: there, perspectives cease to be reproduced; here,
 a different one is reproduced in their place. The defeater turns on the
 measure the regimes need, the member's concerns read apart from what the

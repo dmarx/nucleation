@@ -36,13 +36,13 @@ bears_on:
 summary: >-
   A7 §9 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U5, A's own limit on the owner's
-  level-conditional affect (CLAIM-tmphxx78): "I would be cautious about
+  level-conditional affect ([CLAIM-tmphxx78](CLAIM-tmphxx78.md)): "I would be cautious about
   calling every regulatory signal affective", and "Level-conditionality is
   not the same as unrestricted observer-relativity." The first two
-  conditions are TERM-104's two features, concern-relative significance and
+  conditions are [TERM-104](../terms.d/TERM-104.md)'s two features, concern-relative significance and
   motivational coupling; the third is new, and the record's test for it,
-  the assistant's fill, is TERM-104's counterfactual criterion with
-  QUESTION-063's control for a shared drive. The wording is A's (ChatGPT, in
+  the assistant's fill, is [TERM-104](../terms.d/TERM-104.md)'s counterfactual criterion with
+  [QUESTION-063](../questions.d/QUESTION-063.md)'s control for a shared drive. The wording is A's (ChatGPT, in
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call. The fill's wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
@@ -58,7 +58,7 @@ summary: >-
 A7 §9: "A withdrawal reflex demonstrates that communication and
 consequential regulation do not require consciousness. It does not, by
 itself, establish that the reflex is an affective state or that its
-originating process constitutes an independent agent." (CASE-tmpl7s4k.)
+originating process constitutes an independent agent." ([CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md).)
 "I would require evidence of at least three things before attributing
 affect to a process at some organizational level:
 
@@ -73,26 +73,26 @@ attributions of affect to aggregates."
 
 ## Where the record had it
 
-The first two are TERM-104's "Concern-relative significance" and
-"Motivational coupling", and TERM-104 excludes the fixed reflex already.
-The third is not on the record as a condition on affect; TERM-044 makes an
+The first two are [TERM-104](../terms.d/TERM-104.md)'s "Concern-relative significance" and
+"Motivational coupling", and [TERM-104](../terms.d/TERM-104.md) excludes the fixed reflex already.
+The third is not on the record as a condition on affect; [TERM-044](../terms.d/TERM-044.md) makes an
 agent relative to a level of description, which is the observer-relativity
 the third condition limits.
 
 ## A test for the third condition (the assistant)
 
-A gives none. The record has two pieces of one. TERM-104's counterfactual
+A gives none. The record has two pieces of one. [TERM-104](../terms.d/TERM-104.md)'s counterfactual
 criterion, "changing how a circumstance is interpreted within the
 perspective changes the disposition to mobilize", locates a disposition in
-a perspective by intervening there. QUESTION-063 asks how coupling among
+a perspective by intervening there. [QUESTION-063](../questions.d/QUESTION-063.md) asks how coupling among
 members is told from a shared external drive. Together: a disposition
 belongs to the declared perspective if an intervention on that
 perspective's interpretation moves it with the members' own states and the
 common inputs held fixed; it is projected if it moves only with a variable
 the observer constructed. That is a proposal, not a design, and
-LEAD-tmpkhlh1 is where it would be tried.
+[LEAD-tmpkhlh1](../leads.d/LEAD-tmpkhlh1.md) is where it would be tried.
 
 ## What it does not say
 
 That only individuals have affect. The conditions are stated for any level;
-CLAIM-039 stands or falls by whether organizations meet them.
+[CLAIM-039](CLAIM-039.md) stands or falls by whether organizations meet them.

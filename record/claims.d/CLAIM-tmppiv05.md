@@ -40,8 +40,8 @@ summary: >-
   most other nodes. the affect of this network then can probably be
   characterized as a function of the properties of the content that we are
   likely to encounter at any given time." It replaces A22's model, which
-  gave curators a role of their own. A25 formalized it (CLAIM-tmptpeh3)
-  and qualified its last clause (CLAIM-tmpwrata). Filed in the owner's
+  gave curators a role of their own. A25 formalized it ([CLAIM-tmptpeh3](CLAIM-tmptpeh3.md))
+  and qualified its last clause ([CLAIM-tmpwrata](CLAIM-tmpwrata.md)). Filed in the owner's
   voice; adopting it is the owner's call.
 complements:
 - CLAIM-tmpg35rg
@@ -77,12 +77,12 @@ essentially the entire curatorial policy in your simplified model." A25:
 "Curation is an ordinary activity of network participation; curatorial
 authority is a consequence of the distribution of influence", and, in the
 record's vocabulary, "this establishes influence or potentially conferral,
-but not necessarily granted authority" (TERM-103, TERM-101).
+but not necessarily granted authority" ([TERM-103](../terms.d/TERM-103.md), [TERM-101](../terms.d/TERM-101.md)).
 
 ## What follows from it on the record
 
-- Coverage and churn: CLAIM-tmptpeh3.
-- Exposure skew with no taste changing: CLAIM-tmp6svtt, bounded under fresh
-  supply by CLAIM-tmpkgomx.
-- The last clause, qualified: CLAIM-tmpwrata.
-- The feed is the owner's cache, TERM-tmpe1umo, as U17 later made explicit.
+- Coverage and churn: [CLAIM-tmptpeh3](CLAIM-tmptpeh3.md).
+- Exposure skew with no taste changing: [CLAIM-tmp6svtt](CLAIM-tmp6svtt.md), bounded under fresh
+  supply by [CLAIM-tmpkgomx](CLAIM-tmpkgomx.md).
+- The last clause, qualified: [CLAIM-tmpwrata](CLAIM-tmpwrata.md).
+- The feed is the owner's cache, [TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), as U17 later made explicit.

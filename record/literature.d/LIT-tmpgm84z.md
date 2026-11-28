@@ -17,7 +17,7 @@ published: '2014-09'
 doi: '10.1016/j.cub.2014.06.054'
 first_author: 'Singer'
 summary: >-
-  The work A10 §5 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for the dissociation between empathic distress, "aversive, self-oriented responses and a desire to withdraw", and compassion, "other-oriented concern and motivation to help", which A generalizes to organizations as the difference between silencing a distress signal and relieving its source (DISTINCTION-tmpjofn1, TERM-tmpjays1, TERM-tmpy7ilr). Unverified until read.
+  The work A10 §5 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for the dissociation between empathic distress, "aversive, self-oriented responses and a desire to withdraw", and compassion, "other-oriented concern and motivation to help", which A generalizes to organizations as the difference between silencing a distress signal and relieving its source ([DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md), [TERM-tmpjays1](../terms.d/TERM-tmpjays1.md), [TERM-tmpy7ilr](../terms.d/TERM-tmpy7ilr.md)). Unverified until read.
 ---
 
 <!-- inactive-ok-file: DISTINCTION-tmpjofn1 TERM-tmpjays1 TERM-tmpy7ilr — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -30,4 +30,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The work A10 §5 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for the dissociation between empathic distress, "aversive, self-oriented responses and a desire to withdraw", and compassion, "other-oriented concern and motivation to help", which A generalizes to organizations as the difference between silencing a distress signal and relieving its source (DISTINCTION-tmpjofn1, TERM-tmpjays1, TERM-tmpy7ilr). Unverified until read.
+Deferred. The work A10 §5 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for the dissociation between empathic distress, "aversive, self-oriented responses and a desire to withdraw", and compassion, "other-oriented concern and motivation to help", which A generalizes to organizations as the difference between silencing a distress signal and relieving its source ([DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md), [TERM-tmpjays1](../terms.d/TERM-tmpjays1.md), [TERM-tmpy7ilr](../terms.d/TERM-tmpy7ilr.md)). Unverified until read.

@@ -22,8 +22,8 @@ summary: >-
   point that assurance is itself productive, realizing "warranted
   confidence in an artifact". Its job: to keep apart the work of
   establishing adequacy, which can be displaced downstream
-  (CLAIM-tmpf63mn), from curation (TERM-tmpecif9), which favours some of
-  what passed (DISTINCTION-tmprzhyk). The wording is the filing's;
+  ([CLAIM-tmpf63mn](../claims.d/CLAIM-tmpf63mn.md)), from curation ([TERM-tmpecif9](TERM-tmpecif9.md)), which favours some of
+  what passed ([DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)). The wording is the filing's;
   adopting it is the owner's call.
 ---
 
@@ -42,10 +42,10 @@ it on behalf of someone downstream (A9 §3).
 ## The job it does
 
 Two jobs. It lets the record locate the owner's mechanism in U3
-(CLAIM-tmpf63mn): the work of quality assurance can move from the
+([CLAIM-tmpf63mn](../claims.d/CLAIM-tmpf63mn.md)): the work of quality assurance can move from the
 producer to the reviewer. And it marks off the operation that changes
-what is available from curation (TERM-tmpecif9), which changes only what
-is consumed of what is available (DISTINCTION-tmprzhyk).
+what is available from curation ([TERM-tmpecif9](TERM-tmpecif9.md)), which changes only what
+is consumed of what is available ([DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)).
 
 ## What it is not
 

@@ -169,11 +169,11 @@ factive reading under a guarantee, [ARG-084](../arguments.d/ARG-084.md).
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15
 
-The owner's U8 (CLAIM-tmpndl8b) takes this claim's case as a premise: "an indicator
+The owner's U8 ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)) takes this claim's case as a premise: "an indicator
 sensor can 'communicate' that it is broken during a diagnostic that
 produces no output from the sensor", and generalizes it: "all processes are
-capable of communicating a negative appraisal". A15 §1 cites CASE-240,
-this claim and CLAIM-651 correctly and narrows the generalization: the
+capable of communicating a negative appraisal". A15 §1 cites [CASE-240](../cases.d/CASE-240.md),
+this claim and [CLAIM-651](CLAIM-651.md) correctly and narrows the generalization: the
 failing process need not appraise; obstruction is general, negative
 evidence needs "an appropriate observational arrangement" (this claim's
 inserted intervention with an expected response profile), and negative

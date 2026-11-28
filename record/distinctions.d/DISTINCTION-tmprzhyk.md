@@ -46,9 +46,9 @@ summary: >-
   consumer class. Curation involves currying favor to a selection of the
   population of outputs that are available to be consumed." A9 §3 gives
   the formal criterion and the proofreader and critic, and makes it
-  functional. It is the distinction CLAIM-tmpg35rg rests on, and the one
+  functional. It is the distinction [CLAIM-tmpg35rg](../claims.d/CLAIM-tmpg35rg.md) rests on, and the one
   A9 §9 uses for peer review, which "combines" the two
-  (CLAIM-tmpxxoox). The wording is the filing's; adopting it is the
+  ([CLAIM-tmpxxoox](../claims.d/CLAIM-tmpxxoox.md)). The wording is the filing's; adopting it is the
   owner's call.
 ---
 
@@ -58,9 +58,9 @@ summary: >-
 
 ## The two sides
 
-- **Quality assurance** (TERM-tmpvccfp): X_A = {x ∈ X_P : Q(x) ≥ θ}. It
+- **Quality assurance** ([TERM-tmpvccfp](../terms.d/TERM-tmpvccfp.md)): X_A = {x ∈ X_P : Q(x) ≥ θ}. It
   changes the admissible population.
-- **Curation** (TERM-tmpecif9): over a fixed X_A, p_i^K(x) ∝
+- **Curation** ([TERM-tmpecif9](../terms.d/TERM-tmpecif9.md)): over a fixed X_A, p_i^K(x) ∝
   w_K(x) p_i(x). It changes the distribution of attention within the
   population. A9's figure caption: "QA changes the admissible population;
   curation changes the distribution of attention within it."

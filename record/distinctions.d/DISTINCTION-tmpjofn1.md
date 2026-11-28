@@ -49,7 +49,7 @@ summary: >-
   silencing the complaint and alleviating its source can be independently
   achieved. That provides us with a useful counterfactual criterion for
   distinguishing organizational compassion from organizational
-  self-protection." It rests on CLAIM-361: a suppressed demand is not a
+  self-protection." It rests on [CLAIM-361](../claims.d/CLAIM-361.md): a suppressed demand is not a
   satisfied one. The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
@@ -60,11 +60,11 @@ summary: >-
 
 ## The sides
 
-- **Organizational compassion** (TERM-tmpjays1): A12 §3's "Compassionate
+- **Organizational compassion** ([TERM-tmpjays1](../terms.d/TERM-tmpjays1.md)): A12 §3's "Compassionate
   regulation", in which "The source's suffering becomes significant to the
   receiver", giving "Readiness to improve the condition of the source" and
   "Possible assistance, accommodation or structural change".
-- **Self-oriented regulation** (TERM-tmpy7ilr): "The receiver becomes
+- **Self-oriented regulation** ([TERM-tmpy7ilr](../terms.d/TERM-tmpy7ilr.md)): "The receiver becomes
   distressed by the communication", giving "Readiness to terminate the
   disturbing condition of the receiver" and "Possible silencing, avoidance
   or assistance".
@@ -79,7 +79,7 @@ A12 §3: "The same intervention might initially satisfy both objectives."
 The test needs a menu on which relief and silencing come apart, and A
 gives the corporation's case: responding to complaints "because it wants
 employees' conditions to improve, or because it wants the complaints to
-disappear". What CLAIM-361 adds is the reason the second is not relief: a
+disappear". What [CLAIM-361](../claims.d/CLAIM-361.md) adds is the reason the second is not relief: a
 demand "excised or suppressed has changed the comparison and has not been
 satisfied", so the observable is the source's condition, measured apart
 from the volume of its communication.
@@ -88,10 +88,10 @@ from the volume of its communication.
 
 That the self-oriented regime never helps; it helps whenever helping is
 the cheapest way to end the signal, which is why the choice must offer a
-cheaper way. Nor that the regime is a wrong: CLAIM-619's organization,
+cheaper way. Nor that the regime is a wrong: [CLAIM-619](../claims.d/CLAIM-619.md)'s organization,
 which treats the challenge as the problem, is this regime applied to
 challenges, and what makes that a wrong is that claim's question, not this
-distinction's. The test has CLAIM-431's limit: a corporation that relieves
+distinction's. The test has [CLAIM-431](../claims.d/CLAIM-431.md)'s limit: a corporation that relieves
 the source because doing so pays in reputation or liability passes it
 without the source's condition being its concern, so a passing choice shows
 the condition counts, not that it counts for its own sake.

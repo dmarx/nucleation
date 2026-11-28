@@ -34,7 +34,7 @@ summary: >-
   that "organizational arrangements and collective sensemaking can produce
   shared expectations that speaking up is unwise", one of the empirical
   footings it gives for affective consequences of speaking selecting a
-  whole's evidence (CLAIM-tmpcf3pz). Unverified until read.
+  whole's evidence ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)). Unverified until read.
 ---
 <!-- inactive-ok-file: CLAIM-tmpcf3pz — Proposed; filed from the same exchange -->
 

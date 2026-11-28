@@ -214,4 +214,4 @@ in making the problem available to those capacities in time. … Eventually
 hearing a concern is not necessarily equivalent to hearing it while action
 remains feasible." That is the term's deadline applied to the first
 stages; no change to the definition. The member's side of the first stage
-is CLAIM-tmpcyu83, and who bears each stage's cost is CLAIM-tmp8yofo.
+is [CLAIM-tmpcyu83](../claims.d/CLAIM-tmpcyu83.md), and who bears each stage's cost is [CLAIM-tmp8yofo](../claims.d/CLAIM-tmp8yofo.md).

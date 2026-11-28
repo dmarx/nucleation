@@ -38,7 +38,7 @@ complements:
 summary: >-
   A14 §6 and A16 §6 of the exchange "Hyper Palatable Foods Explained"
   (ChatGPT, 2026-11-28), on the owner's U9 and U10, after Morrison's review
-  of voice and silence (LIT-tmpyxe8j, not read): "Employees may remain
+  of voice and silence ([LIT-tmpyxe8j](../literature.d/LIT-tmpyxe8j.md), not read): "Employees may remain
   silent for at least two different reasons: Fear ... Futility", and
   "Actual protection", "Perceived safety" and "Communicative efficacy" are
   variables that "can come apart". "This suggests that removing barriers to
@@ -47,7 +47,7 @@ summary: >-
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp0978f CLAIM-tmp9q4q1 CLAIM-tmpq93ug LIT-tmps36hf LIT-tmpyxe8j THEORY-1918 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-tmp0978f CLAIM-tmpq93ug LIT-tmps36hf LIT-tmpyxe8j THEORY-1918 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-tmp37qi2: Silence from fear and silence from futility are separate, and so are actual protection and perceived safety
 
@@ -74,21 +74,21 @@ constituent anticipate? Communicative efficacy: What difference could
 speaking up actually make?" "An organization's historical treatment of
 dissent can therefore remain consequential even after its formal policies
 change", after Detert and Edmondson's implicit voice theories
-(LIT-tmps36hf, not read). A also reports, without a citation that could be
+([LIT-tmps36hf](../literature.d/LIT-tmps36hf.md), not read). A also reports, without a citation that could be
 identified, research finding "perceived impact is more strongly related to
 voice, whereas psychological safety is more strongly related to silence".
 
 ## How it stands to the record
 
-- Safe but ineffectual voice is CLAIM-403's admission without uptake and
-  CLAIM-523's legibility without volitional efficacy; THEORY-1918's
+- Safe but ineffectual voice is [CLAIM-403](CLAIM-403.md)'s admission without uptake and
+  [CLAIM-523](CLAIM-523.md)'s legibility without volitional efficacy; [THEORY-1918](../theory.d/THEORY-1918.md)'s
   "affective voice" without "effective voice" is the platform case.
 - The exchange's own model does not represent futile silence
-  (CLAIM-tmpq93ug, step 5); the claim's support is the literature, not
+  ([CLAIM-tmpq93ug](CLAIM-tmpq93ug.md), step 5); the claim's support is the literature, not
   read.
 
 ## What it does not say
 
 Which remedy is needed where; only that protection and uptake are two
 remedies, and that a count of what is said does not tell which is missing
-(CLAIM-tmp0978f).
+([CLAIM-tmp0978f](CLAIM-tmp0978f.md)).

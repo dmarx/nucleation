@@ -87,21 +87,21 @@ after changes in responses to reporting."
 
 ## How it stands to the record
 
-- The finding behind A14 §8 is Edmondson's earlier study (LIT-1823,
-  registered and Unfetched), registered for CLAIM-359 and CLAIM-349 as
+- The finding behind A14 §8 is Edmondson's earlier study ([LIT-1823](../literature.d/LIT-1823.md),
+  registered and Unfetched), registered for [CLAIM-359](CLAIM-359.md) and [CLAIM-349](CLAIM-349.md) as
   "the nearest observation in the record's reach of control suppressing
   disclosure": hospital units with punitive climates reporting fewer drug
   errors. A cites only "healthcare research"; the claim grounds its
-  consequence on LIT-1823, unread.
-- CLAIM-619 holds that suppressed challenge reads as success, and CLAIM-1268
+  consequence on [LIT-1823](../literature.d/LIT-1823.md), unread.
+- [CLAIM-619](CLAIM-619.md) holds that suppressed challenge reads as success, and [CLAIM-1268](CLAIM-1268.md)
   that monitoring produces the conformity it records; this claim is the
-  counting identity under both. CLAIM-657's two non-censoring routes are
+  counting identity under both. [CLAIM-657](CLAIM-657.md)'s two non-censoring routes are
   further ways D and p come apart from what is seen.
-- CLAIM-tmpcf3pz is the same unidentifiability for a distribution: an
+- [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md) is the same unidentifiability for a distribution: an
   organization meeting p_G(m) ∝ q(m)s_G(m) cannot recover what its members
   hold, q, without the selection s_G. This claim is its one-number case,
   for counts of problems rather than interpretations.
-- How governance moves p is CLAIM-tmpx4v58.
+- How governance moves p is [CLAIM-tmpx4v58](CLAIM-tmpx4v58.md).
 
 ## What it does not say
 

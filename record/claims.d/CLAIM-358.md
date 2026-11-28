@@ -430,10 +430,10 @@ A20 §1 cites this claim correctly for distinguishing "fluency through
 accommodation" from "fluency through suppression", and supplies "a
 potential mechanism through which these two regimes emerge": the second
 arises when the consequences of speaking make the continued expression of a
-difference costly to its bearer (CLAIM-tmpcf3pz). §7 sets the claim's
+difference costly to its bearer ([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)). §7 sets the claim's
 amortization among five routes by which visible coordination cost falls,
 amortization, specialization, displacement, suppression and deferral, which
-the visible cost cannot tell apart (CLAIM-tmp4hu4p), and §8 offers
+the visible cost cannot tell apart ([CLAIM-tmp4hu4p](CLAIM-tmp4hu4p.md)), and §8 offers
 psychological safety as "affectively realized stored coordination work",
-with CLAIM-443's condition that it must be shown to replace later work. The
+with [CLAIM-443](CLAIM-443.md)'s condition that it must be shown to replace later work. The
 claim itself is unchanged.

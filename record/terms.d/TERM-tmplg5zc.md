@@ -29,7 +29,7 @@ summary: >-
   had called it "cross-perspectival interpretation", interpretive access
   to another's concern-relative state, which "does not necessarily entail
   granting that perspective any practical authority". The record has no
-  term for it; its failure is close to the recognition stage of CLAIM-403.
+  term for it; its failure is close to the recognition stage of [CLAIM-403](../claims.d/CLAIM-403.md).
   The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
@@ -80,17 +80,17 @@ understanding can serve manipulation.
 
 ## How it stands to the record
 
-- Its failure is the recognition stage of CLAIM-403, a contribution
-  admitted but not "recognized in apt terms", and it is what CLAIM-348's
+- Its failure is the recognition stage of [CLAIM-403](../claims.d/CLAIM-403.md), a contribution
+  admitted but not "recognized in apt terms", and it is what [CLAIM-348](../claims.d/CLAIM-348.md)'s
   coarse-graining loses: A12 §9 reads organizational empathy as "a
   capacity to preserve or recover constituent-relative distinctions that
   disappear under the whole's ordinary coarse-graining".
-- Empathy without concern is CLAIM-1322's profile, legibility used for the
+- Empathy without concern is [CLAIM-1322](../claims.d/CLAIM-1322.md)'s profile, legibility used for the
   institution's own objective.
-- How it comes apart from concern and mobilization is CLAIM-tmpug2kj.
+- How it comes apart from concern and mobilization is [CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md).
 
 ## Distinctions
 
-From organizational compassion (TERM-tmpjays1), which is a readiness to
+From organizational compassion ([TERM-tmpjays1](TERM-tmpjays1.md)), which is a readiness to
 act and not an interpretation; their joint neighbour, the silencing of a
-distress signal, is DISTINCTION-tmpjofn1.
+distress signal, is [DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md).

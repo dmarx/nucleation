@@ -32,7 +32,7 @@ summary: >-
   A11 §8 and A16 §6 of the exchange "Explain Questions Answer Game"
   (ChatGPT, 2026-11-28), joining the owner's account of curation, earlier
   in the exchange, as consumption that curries favour toward selected
-  classes of output, to the owner's U6 (CLAIM-tmpn3p6u): "A consumption process
+  classes of output, to the owner's U6 ([CLAIM-tmpn3p6u](CLAIM-tmpn3p6u.md)): "A consumption process
   produces a differential salience signal that modifies the selection of
   future objects of consumption... Curation might be an inter-process or
   inter-organizational manifestation of this structure. Hedonic feedback
@@ -72,12 +72,12 @@ supply–demand" (A11 §8), the exchange's earlier distinction.
 
 - A13 §10: a curatorial mechanism "can become excessively biased toward
   the reproduction of whatever generates its own favorable feedback", the
-  organizational form of CLAIM-tmpprff7.
+  organizational form of [CLAIM-tmpprff7](CLAIM-tmpprff7.md).
 - A11 §9: a feed can use consumption itself as a proxy for consummatory
   endorsement, so "an engagement-driven curator can create an artificial
   feedback loop that resembles hedonic reinforcement while being
   insensitive to whether the consuming organization is actually
-  benefiting from it" (CLAIM-tmpjc2cq).
+  benefiting from it" ([CLAIM-tmpjc2cq](CLAIM-tmpjc2cq.md)).
 
 ## What it does not say
 

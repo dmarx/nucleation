@@ -248,6 +248,6 @@ merits of the claim nor the claimant's preferences need change." It then
 finds "an analogous structure" inside an organization, where repeated
 dismissals, demands for justification, hostility and procedural exhaustion
 spend a member's affective endurance until contesting stops, "resource-
-mediated epistemic exclusion" (CLAIM-tmpmrtjn, A's). That is an analogy: it
+mediated epistemic exclusion" ([CLAIM-tmpmrtjn](CLAIM-tmpmrtjn.md), A's). That is an analogy: it
 supports neither this claim nor the new one, and widens the resources the
 siege can spend from money and time to affect.

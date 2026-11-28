@@ -80,10 +80,10 @@ interdependence preserves answerability and revisability."
 
 ## How it stands to the record
 
-- CLAIM-600: safe withdrawal needs a self-sustaining process; the
+- [CLAIM-600](CLAIM-600.md): safe withdrawal needs a self-sustaining process; the
   after-withdrawal test is that claim's test applied to evaluative
   capability. A20 cites it for "substitutive and capability-building
   support", which it holds as the condition for safe withdrawal.
-- TERM-tmpgrg7u names what developmental curation develops; CLAIM-tmpd243w is the same
+- [TERM-tmpgrg7u](../terms.d/TERM-tmpgrg7u.md) names what developmental curation develops; [CLAIM-tmpd243w](CLAIM-tmpd243w.md) is the same
   distinction for affective communication in general.
-- LEAD-tmptlfes carries A18 §16's experiment.
+- [LEAD-tmptlfes](../leads.d/LEAD-tmptlfes.md) carries A18 §16's experiment.

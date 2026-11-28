@@ -33,7 +33,7 @@ rests_on:
 - CLAIM-tmptpeh3
 summary: >-
   A28 §5 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U16, reading CLAIM-272 (equal action budgets
+  2026-11-28), on the owner's U16, reading [CLAIM-272](CLAIM-272.md) (equal action budgets
   do not equalize influence, from r/place) as "almost exactly the
   distinction we need between a node's interaction rate and its curatorial
   influence". A states the approximation's limits: "fixed background
@@ -57,7 +57,7 @@ A28 §5 (https://chatgpt.com/share/6b0b4302-d914-83ea-a591-77a10c9f6ff2):
 
 "curatorial influence is not necessarily proportional to either of the first
 two quantities. It can also arise through coordination and repeated secondary
-circulation." With e_i(x) ≈ 1 − exp(−r_i/λ_i) (CLAIM-tmptpeh3), M_ij^(x) =
+circulation." With e_i(x) ≈ 1 − exp(−r_i/λ_i) ([CLAIM-tmptpeh3](CLAIM-tmptpeh3.md)), M_ij^(x) =
 W_ij e_i(x) q_i(x), v_{t+1} = M v_t, and "the spectral radius ρ(M^(x))
 characterizes whether the expected number of subsequent reshares grows or
 decays". "It also suggests that influence may be **content-relative**."
@@ -68,10 +68,10 @@ As written, e_i does not depend on x: r_i/λ_i belongs to the node, not the
 item, so content-relativity comes from q_i(x) alone unless sampling
 favours some content, which the owner's model allows (the chance of meeting
 an item depends on the feed's state). ρ(M) is the supercritical threshold
-that CLAIM-tmpkgomx needs.
+that [CLAIM-tmpkgomx](CLAIM-tmpkgomx.md) needs.
 
 ## What it rests on
 
-CLAIM-272's coordination route (a member's plan directing others' actions) is
+[CLAIM-272](CLAIM-272.md)'s coordination route (a member's plan directing others' actions) is
 the case of a node with low throughput and high influence. The claim extends
 it from coordination to recirculation.

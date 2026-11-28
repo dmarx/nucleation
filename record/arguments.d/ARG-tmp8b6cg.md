@@ -23,13 +23,13 @@ line:
 summary: >-
   A22 §10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28) offers its model "to distinguish increasing motivational
-  strength from increasing dependence". As support for CLAIM-tmpojysa and
-  CLAIM-tmp29zzn the application fails: each effect is a stipulated term
+  strength from increasing dependence". As support for [CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md) and
+  [CLAIM-tmp29zzn](../claims.d/CLAIM-tmp29zzn.md) the application fails: each effect is a stipulated term
   (the burden term, the decay of alternative capacity under use), and the
   model's rising distress is mostly a fixed drift that occurs without the
-  activity (CLAIM-tmpsjgyu). It illustrates the claims and does not
+  activity ([CLAIM-tmpsjgyu](../claims.d/CLAIM-tmpsjgyu.md)). It illustrates the claims and does not
   support them. Rejected as support. The claims' standing lives in each of
-  them, Proposed, unchanged; what would support CLAIM-tmpojysa is the
+  them, Proposed, unchanged; what would support [CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md) is the
   cross-lagged observation its defeater names, and no entry holds it. The
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
@@ -40,11 +40,11 @@ summary: >-
 
 ## The inference
 
-Premise (CLAIM-tmpsjgyu, the model as coded): distress d grows by 0.04 a
+Premise ([CLAIM-tmpsjgyu](../claims.d/CLAIM-tmpsjgyu.md), the model as coded): distress d grows by 0.04 a
 step and by 0.11·burden·p, falls with relief and with alternative
 regulation; alternative capacity k falls by 0.05·p·k and recovers with
-disuse of the activity. Conclusions: CLAIM-tmpojysa, an activity can
-produce the demand it relieves; CLAIM-tmp29zzn, it can wear away the
+disuse of the activity. Conclusions: [CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md), an activity can
+produce the demand it relieves; [CLAIM-tmp29zzn](../claims.d/CLAIM-tmp29zzn.md), it can wear away the
 alternatives.
 
 ## Critical questions

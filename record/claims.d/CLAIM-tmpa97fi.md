@@ -28,9 +28,9 @@ line:
 grounds:
 - CASE-tmphfm1y
 summary: >-
-  A gap fill (ADR-137, the model's reading) for A11 §2 and §6 of the
+  A gap fill ([ADR-137](../decisions.d/ADR-137.md), the model's reading) for A11 §2 and §6 of the
   exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28), which
-  says of its model (CASE-tmphfm1y): "This construction separates the magnitude of
+  says of its model ([CASE-tmphfm1y](../cases.d/CASE-tmphfm1y.md)): "This construction separates the magnitude of
   consummatory feedback from its authority over the organization's
   subsequent activity." Checked with `python3 -I`. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
@@ -58,7 +58,7 @@ formula does.
   parameter. The separation A claims holds only once h is measured apart
   from choice, which is what A11 §6 then proposes ("Suppose we
   independently manipulate or measure consummatory appraisal h"), and
-  what QUESTION-266's choice-independent hedonic marker would supply.
+  what [QUESTION-266](../questions.d/QUESTION-266.md)'s choice-independent hedonic marker would supply.
 - Even then A_H is not the authority α: it scales with β, how sharply the
   organization chooses at all, and with how differently the two options
   resemble what was consumed. Comparing A_H across organizations or
@@ -66,4 +66,4 @@ formula does.
   α alone only when β is estimated separately, say from choices among
   options the feedback does not touch (K equal), where β alone sets how
   far choice follows W⁰.
-- ARG-tmpa7yer records the support judgement on CLAIM-tmpqmwur.
+- [ARG-tmpa7yer](../arguments.d/ARG-tmpa7yer.md) records the support judgement on [CLAIM-tmpqmwur](CLAIM-tmpqmwur.md).

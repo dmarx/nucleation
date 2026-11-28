@@ -41,9 +41,9 @@ summary: >-
   A20 §4 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U12. A's table gives four pairs of the same
   event under the constituent's and the composite's description. It is the
-  level-conditional account of affect (CLAIM-tmphxx78, filed from the same
+  level-conditional account of affect ([CLAIM-tmphxx78](CLAIM-tmphxx78.md), filed from the same
   exchange's earlier turns) applied to friction, and it names why the selection of
-  CLAIM-tmpj8qhk is easy to fall into. The wording is A's (ChatGPT, in the
+  [CLAIM-tmpj8qhk](CLAIM-tmpj8qhk.md) is easy to fall into. The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
@@ -76,10 +76,10 @@ become visible at the macro-level."
 
 ## On the record
 
-The record's friction claims (CLAIM-710, CLAIM-731, CLAIM-1075) treat
+The record's friction claims ([CLAIM-710](CLAIM-710.md), [CLAIM-731](CLAIM-731.md), [CLAIM-1075](CLAIM-1075.md)) treat
 friction from the side of the process it slows or the power it checks.
 This one gives the part's side: friction as the first stage of
-correctability (TERM-085), detection and communication by the member who
+correctability ([TERM-085](../terms.d/TERM-085.md)), detection and communication by the member who
 bears the mismatch. "Legitimate" in A's first row is not established by
 the classification; the claim needs only that the communication carries
 the member's concern, whether or not the concern is justified.

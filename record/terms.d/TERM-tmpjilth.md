@@ -20,9 +20,9 @@ summary: >-
   A9 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), "provisional functional categories", drawn on the owner's
   reading of liking as salience relative to a consummatory process
-  (CLAIM-437), and reaching past liking to what consumption accomplishes
-  (CLAIM-tmpfbglx). A kind of curation (TERM-tmpecif9), kept apart from
-  appetitive curation (TERM-tmp366sr) by DISTINCTION-tmp6mbx8. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  ([CLAIM-437](../claims.d/CLAIM-437.md)), and reaching past liking to what consumption accomplishes
+  ([CLAIM-tmpfbglx](../claims.d/CLAIM-tmpfbglx.md)). A kind of curation ([TERM-tmpecif9](TERM-tmpecif9.md)), kept apart from
+  appetitive curation ([TERM-tmp366sr](TERM-tmp366sr.md)) by [DISTINCTION-tmp6mbx8](../distinctions.d/DISTINCTION-tmp6mbx8.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpfbglx TERM-tmpecif9 TERM-tmp366sr DISTINCTION-tmp6mbx8 CLAIM-tmp5s1lk — filed from the same exchange, Proposed, Open or Deferred -->
@@ -43,4 +43,4 @@ output), instruction (the ability to use it), critical interpretation
 It names what a literary critic does for a difficult novel, enhancing
 "the experience of reading" without "necessarily increasing its initial
 attractiveness", so that its loss under attention revenue can be stated
-(CLAIM-tmp5s1lk).
+([CLAIM-tmp5s1lk](../claims.d/CLAIM-tmp5s1lk.md)).

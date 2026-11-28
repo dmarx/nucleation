@@ -29,12 +29,12 @@ complements:
 - TERM-077
 summary: >-
   A16 §2 and A18 §1, §2 and §4 of the exchange "Explain Questions Answer
-  Game" (ChatGPT, 2026-11-28), after the owner's U9 (CLAIM-tmpfn2fg) and U10 ("flesh
+  Game" (ChatGPT, 2026-11-28), after the owner's U9 ([CLAIM-tmpfn2fg](../claims.d/CLAIM-tmpfn2fg.md)) and U10 ("flesh
   this out further"). A16: "We could describe this as evaluative
   refinement beyond adequacy." A18: "Evaluative capability is not merely
   the capacity to distinguish. It is the capacity to make distinctions
   matter in a particular direction." The term does a job the record's
-  terms did not: TERM-064 (legibility) says what is told apart, not
+  terms did not: [TERM-064](TERM-064.md) (legibility) says what is told apart, not
   whether it is favoured. The wording is A's (ChatGPT, in the exchange
   "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -62,21 +62,21 @@ realizations appraised through participation in them?") and developmental
 
 ## The job it does
 
-It names what CLAIM-tmpndl8b says obstruction detectors lack and CLAIM-tmpfn2fg says positive
+It names what [CLAIM-tmpndl8b](../claims.d/CLAIM-tmpndl8b.md) says obstruction detectors lack and [CLAIM-tmpfn2fg](../claims.d/CLAIM-tmpfn2fg.md) says positive
 appraisal needs, and it separates resolution from intensity: "The third
 observer need not experience more intense pleasure than the second. They
 possess greater evaluative resolution", and "someone might exhibit intense
 pursuit without possessing much consummatory evaluative resolution at
-all". TERM-tmpgrg7u (taste) is the consummatory case, developed over a history.
+all". [TERM-tmpgrg7u](TERM-tmpgrg7u.md) (taste) is the consummatory case, developed over a history.
 
 ## Neighbours
 
-- TERM-064, legibility, is relative to what an observer can tell apart;
+- [TERM-064](TERM-064.md), legibility, is relative to what an observer can tell apart;
   evaluative capability adds the direction.
-- TERM-077, ordinal potential, is an ordering that prevails a
+- [TERM-077](TERM-077.md), ordinal potential, is an ordering that prevails a
   negotiation; an evaluative relation need not prevail anything, and its
   authority is a separate dimension here.
-- CLAIM-622: two organizations can be equally adequate and draw
+- [CLAIM-622](../claims.d/CLAIM-622.md): two organizations can be equally adequate and draw
   incomparable sets of distinctions; evaluative capability is where such
   differences are evaluative.
 - A16 §3 prefers a partial preorder, and A18 §9 warns that real judgements

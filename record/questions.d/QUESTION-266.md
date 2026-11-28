@@ -133,7 +133,7 @@ motivational authority, reflexive availability), insisting "we must not
 operationalize all five quantities using the same observed action", and
 A18 §7 adds an intervention profile (removal, continuation, substitution,
 restoration, completion) and a neutral reference by matched encounters
-independently assessed. Both are carried in LEAD-tmp206ik (A's). The
-assistant's CLAIM-tmpa97fi shows why the choice-independent hedonic marker is needed
+independently assessed. Both are carried in [LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md) (A's). The
+assistant's [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) shows why the choice-independent hedonic marker is needed
 in A's own model: without it, feedback strength and its authority enter
 choice only as a product.

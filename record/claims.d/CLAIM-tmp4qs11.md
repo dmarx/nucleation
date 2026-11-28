@@ -41,7 +41,7 @@ summary: >-
   affect and subsequently communicate it, we might investigate how the
   organization of affective communication contributes to the individuation
   of agents.**" The record held a self's unity as established causally
-  (CLAIM-1175) and a meme as a nucleation site (CLAIM-1218), not affect's
+  ([CLAIM-1175](CLAIM-1175.md)) and a meme as a nucleation site ([CLAIM-1218](CLAIM-1218.md)), not affect's
   part in individuating a collective. A's caution: "affective integration
   alone would not establish agency". The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
@@ -71,11 +71,11 @@ boundaries of already individuated agents."
 
 ## Where it sits
 
-It turns CLAIM-tmptjo0d, communication that constitutes a state at another
+It turns [CLAIM-tmptjo0d](CLAIM-tmptjo0d.md), communication that constitutes a state at another
 level, on the level itself: the receiving organization is partly made by
-what it receives. CLAIM-1175 grounds a self's unity "through the causal
+what it receives. [CLAIM-1175](CLAIM-1175.md) grounds a self's unity "through the causal
 processes that coordinate, maintain and transform" its dispositions; this
-names affective communication among them. CLAIM-1218's seed is a meme; here
+names affective communication among them. [CLAIM-1218](CLAIM-1218.md)'s seed is a meme; here
 the nucleating process is affective integration.
 
 ## What it does not say
@@ -86,4 +86,4 @@ record's criteria of agency, maintenance and self-governance." And its
 figure caption: "A possible developmental progression, not an established
 sufficiency criterion for agency." No test is proposed; one would need a
 collective whose agency is tracked while its affective communication is
-varied, which LEAD-260's memetic nucleation design comes nearest to.
+varied, which [LEAD-260](../leads.d/LEAD-260.md)'s memetic nucleation design comes nearest to.

@@ -35,7 +35,7 @@ bears_on:
 - QUESTION-266
 summary: >-
   A11 §3 and §5 and A13 §6 and §7 of the exchange "Explain Questions
-  Answer Game" (ChatGPT, 2026-11-28), answering the owner's U6 (CLAIM-tmpn3p6u).
+  Answer Game" (ChatGPT, 2026-11-28), answering the owner's U6 ([CLAIM-tmpn3p6u](CLAIM-tmpn3p6u.md)).
   A11 defines a signed, intervention-relative measure, H_τ(x | s) =
   Pr(R_x^τ | do(C = x), s) − Pr(R_x^τ | do(C = c₀), s), and concludes that
   it identifies "the net consumption-induced change in motivational
@@ -90,7 +90,7 @@ additional distinctions are necessary to make it explanatory." What is
 left is a mechanism (consumption can reorder pursuit toward reproducing
 what was consumed, A11's "consummatory reinforcement of pursuit",
 "retrospective in origin but prospective in effect") and a regime (that
-mechanism given authority, CLAIM-tmpqmwur), not a definition of pleasantness.
+mechanism given authority, [CLAIM-tmpqmwur](CLAIM-tmpqmwur.md)), not a definition of pleasantness.
 
 A11 §7 tries to save the identity locally: pleasantness as "a local
 reproductive disposition of a consummatory process", H_local, with hedonic
@@ -99,12 +99,12 @@ music stops to meet an obligation. A11 itself warns of circularity
 ("we risk circularly defining a consummatory process as whichever process
 exhibits the behavior we want to call pleasant"), and A13 §6's pleasures
 of completion tell against the local version too. It is held as the first
-of three rival answers in QUESTION-tmpmqrto.
+of three rival answers in [QUESTION-tmpmqrto](../questions.d/QUESTION-tmpmqrto.md).
 
 ## How it stands to the record
 
-THEORY-893 (wanting can rise without liking) is the record's reading of
-the compulsive-repetition row. CLAIM-446 holds relief apart from positive
-pleasure and from reinforcement, as CLAIM-437's note of 2026-10-24 did.
-CLAIM-438 is the general form: an ordering read from pursuit tracks
+[THEORY-893](../theory.d/THEORY-893.md) (wanting can rise without liking) is the record's reading of
+the compulsive-repetition row. [CLAIM-446](CLAIM-446.md) holds relief apart from positive
+pleasure and from reinforcement, as [CLAIM-437](CLAIM-437.md)'s note of 2026-10-24 did.
+[CLAIM-438](CLAIM-438.md) is the general form: an ordering read from pursuit tracks
 wanting.

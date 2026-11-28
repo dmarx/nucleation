@@ -20,8 +20,8 @@ summary: >-
   whose positive evaluations constitute pleasantness from the other
   evaluative orderings an organization is capable of forming?" Filed as a
   question in A's words: the record placed pleasantness apart from
-  goal-conduciveness (CLAIM-433) and in the consummatory process
-  (CLAIM-437) without saying what it appraises. The wording is A's
+  goal-conduciveness ([CLAIM-433](../claims.d/CLAIM-433.md)) and in the consummatory process
+  ([CLAIM-437](../claims.d/CLAIM-437.md)) without saying what it appraises. The wording is A's
   (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it
   is the owner's call.
 ---
@@ -31,8 +31,8 @@ summary: >-
 
 ## Why it is asked
 
-CLAIM-433 concedes that the potential account is about goal-conduciveness
-valence, not intrinsic pleasantness, and CLAIM-437 locates liking in the
+[CLAIM-433](../claims.d/CLAIM-433.md) concedes that the potential account is about goal-conduciveness
+valence, not intrinsic pleasantness, and [CLAIM-437](../claims.d/CLAIM-437.md) locates liking in the
 consummatory process. A13 §2: "Saying that pleasantness is the appraisal
 performed by the consummatory process does not yet explain pleasantness.
 It primarily locates the phenomenon within the organization."
@@ -41,12 +41,12 @@ It primarily locates the phenomenon within the organization."
 
 - **A. Reproductive disposition.** "Pleasantness consists in a consummatory
   process's disposition to sustain or reproduce its encounter." Closest to
-  the owner's CLAIM-tmpn3p6u; its difficulty is telling it from reinforcement, habit
-  and self-maintenance, and CLAIM-tmpdfz1y's pleasures of completion.
+  the owner's [CLAIM-tmpn3p6u](../claims.d/CLAIM-tmpn3p6u.md); its difficulty is telling it from reinforcement, habit
+  and self-maintenance, and [CLAIM-tmpdfz1y](../claims.d/CLAIM-tmpdfz1y.md)'s pleasures of completion.
 - **B. Consummatory fluency.** "Pleasantness arises when a realization is
   readily incorporated into ongoing activity." Its difficulty is pleasant
   complexity, novelty, effort and surprise, and fluent activity that is
-  affectively neutral. THEORY-662 (fluency as inferred processing
+  affectively neutral. [THEORY-662](../theory.d/THEORY-662.md) (fluency as inferred processing
   precision) is the record's nearest reading.
 - **C. Consummatory facilitation.** "Pleasantness arises through a realized
   encounter's positively enabling or enriching the activity of a
@@ -69,13 +69,13 @@ each order the same performances differently. Its candidate: hedonic
 appraisal concerns "the relationship between a realization and the
 organization participating in its consumption, rather than primarily the
 relationship between that realization and an independently specified
-objective" (CLAIM-tmpb1jzc). A18 §17 concedes no "sufficient organizational
+objective" ([CLAIM-tmpb1jzc](../claims.d/CLAIM-tmpb1jzc.md)). A18 §17 concedes no "sufficient organizational
 criterion for distinguishing hedonic orderings from other consummatory
 orderings" has been found.
 
 ## What would answer it
 
-An answer names an observation on which the candidates differ: LEAD-tmp206ik's
+An answer names an observation on which the candidates differ: [LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md)'s
 continuation-versus-completion contrast separates A from the others, and
 a fluent encounter without facilitation, or the reverse, separates B from
 C.

@@ -178,9 +178,9 @@ A22 §1 cites incentive sensitization for behavioural addiction, adding that
 research "has explored this mechanism in gambling and other potentially
 addictive behaviors, although the evidence is more established for
 substance addictions". This reading is of drug sensitization and does not
-reach behaviour; A22's caveat is right. CLAIM-tmpoj45s, A's account of
+reach behaviour; A22's caveat is right. [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), A's account of
 behavioural addiction as an affective regime, takes from it only the
-dissociation of wanting from liking, which THEORY-893 holds more generally.
+dissociation of wanting from liking, which [THEORY-893](THEORY-893.md) holds more generally.
 Robinson and Berridge's 2025 review, cited in A31 of the exchange "Explain
 Questions Answer Game" for the behavioural case, is registered as
-LIT-tmpms080 and not read.
+[LIT-tmpms080](../literature.d/LIT-tmpms080.md) and not read.

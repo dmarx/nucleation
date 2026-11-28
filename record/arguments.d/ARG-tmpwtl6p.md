@@ -27,9 +27,9 @@ summary: >-
   A16 §7's "An organization may therefore be unable to restore its lost
   learning capacities simply by revoking the policies that originally
   undermined them". As support for that conclusion, held as
-  CLAIM-tmpfdw8i, the application fails: run, the model shows a transient
-  lag and the same long-run state from every history (CLAIM-tmpq93ug).
-  Rejected as support. CLAIM-tmpfdw8i's standing lives in that claim,
+  [CLAIM-tmpfdw8i](../claims.d/CLAIM-tmpfdw8i.md), the application fails: run, the model shows a transient
+  lag and the same long-run state from every history ([CLAIM-tmpq93ug](../claims.d/CLAIM-tmpq93ug.md)).
+  Rejected as support. [CLAIM-tmpfdw8i](../claims.d/CLAIM-tmpfdw8i.md)'s standing lives in that claim,
   unchanged; a lasting loss needs a model with a capacity that decays or
   an expectation that stops updating, which this one lacks. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
@@ -42,9 +42,9 @@ summary: >-
 
 ## The inference
 
-Premise (CASE-tmpwq77a): p = σ(6(d − 0.4 − r + 0.65e)), with r and e
+Premise ([CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md)): p = σ(6(d − 0.4 − r + 0.65e)), with r and e
 updated toward realized risk and impact by a step proportional to p.
-Conclusion (CLAIM-tmpfdw8i): suppressing what members say can end in losing
+Conclusion ([CLAIM-tmpfdw8i](../claims.d/CLAIM-tmpfdw8i.md)): suppressing what members say can end in losing
 what they can know, which lifting the suppression does not restore.
 
 ## Critical questions
@@ -52,7 +52,7 @@ what they can know, which lifting the suppression does not restore.
 1. **Does the model satisfy the conditions the conclusion needs?** The
    conclusion needs a state that outlasts the reform: something lost that
    lifting the suppression "does not restore". The model has a unique
-   long-run state for given governance (CLAIM-tmpq93ug, step 3): after 200
+   long-run state for given governance ([CLAIM-tmpq93ug](../claims.d/CLAIM-tmpq93ug.md), step 3): after 200
    punitive opportunities, voice returns to within 5% of its long-run level
    in 17 opportunities at the widget's default learning rate, against 4
    from a fresh start. It meets "slows", not "does not restore".
@@ -62,7 +62,7 @@ what they can know, which lifting the suppression does not restore.
    from what they are willing to say; so even a lasting effect on p would
    be a loss of willingness, not of knowledge.
 3. **Is there a variant that would?** Yes: one in which a member's
-   capacity to detect problems decays while unused, as CLAIM-602 holds for
+   capacity to detect problems decays while unused, as [CLAIM-602](../claims.d/CLAIM-602.md) holds for
    learned capacity under outside supply, or in which expectations stop
    updating below a floor of p. Either could give a loss reform does not
    undo; neither is the exchange's model.

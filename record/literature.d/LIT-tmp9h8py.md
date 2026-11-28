@@ -40,7 +40,7 @@ summary: >-
   behavioral priority and persistence despite harmful consequences,
   together with clinically significant distress or impairment", and uses
   it to tell addiction from habit, expertise, passion, flow and akrasia
-  (DISTINCTION-tmpvs0xa) for its account of addiction (CLAIM-tmpoj45s); A31 of the exchange "Explain Questions Answer
+  ([DISTINCTION-tmpvs0xa](../distinctions.d/DISTINCTION-tmpvs0xa.md)) for its account of addiction ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)); A31 of the exchange "Explain Questions Answer
   Game" (ChatGPT, 2026-11-28) maps the same three features onto the
   record's organizational quantities. A's description is unverified until
   read.

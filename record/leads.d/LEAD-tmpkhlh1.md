@@ -33,7 +33,7 @@ summary: >-
   Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpsyvwo CLAIM-tmpe8c0w CLAIM-tmpfy74l — filed from the same exchange, Proposed or Open -->
+<!-- inactive-ok-file: CLAIM-tmpfy74l — filed from the same exchange, Proposed or Open -->
 
 # LEAD-tmpkhlh1: Build organizations that behave alike and differ in affective architecture, perturb them, and test the distinction against standard models of action selection
 
@@ -60,7 +60,7 @@ they give the same response by construction (originating demand 15, 90, 90;
 response 15 in each, checked with `python3 -I`). It must show that a model
 carrying the architecture predicts the responses to perturbation better
 than a model of action selection fitted to the same unperturbed behaviour.
-That needs a held-out perturbation chosen before fitting. CLAIM-tmpfy74l's
-third condition and QUESTION-tmpvka10 add a second test: that the composite
+That needs a held-out perturbation chosen before fitting. [CLAIM-tmpfy74l](../claims.d/CLAIM-tmpfy74l.md)'s
+third condition and [QUESTION-tmpvka10](../questions.d/QUESTION-tmpvka10.md) add a second test: that the composite
 disposition, once changed, "subsequently helps coordinate constituent
 activity".

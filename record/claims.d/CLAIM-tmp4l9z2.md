@@ -44,11 +44,11 @@ summary: >-
   generalizes it (§7) to engagement-optimized media, distorted metrics and
   strategically presented reports: "A signal can be entirely accurate about
   what it detects while acquiring disproportionate authority." The record
-  held claimed precedence apart from granted authority (CLAIM-283) and
-  access apart from authority (CLAIM-349), and attention revenue's
-  selection effects (CLAIM-656), but not this route by which an outside
+  held claimed precedence apart from granted authority ([CLAIM-283](CLAIM-283.md)) and
+  access apart from authority ([CLAIM-349](CLAIM-349.md)), and attention revenue's
+  selection effects ([CLAIM-656](CLAIM-656.md)), but not this route by which an outside
   stimulus redirects an organization. A9 §12 names the general phenomenon
-  (TERM-tmpxp9gg). The wording is A's (ChatGPT, in the exchange "Hyper
+  ([TERM-tmpxp9gg](../terms.d/TERM-tmpxp9gg.md)). The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
@@ -87,13 +87,13 @@ A5 §4's table, the hypotheses the claim separates:
 "These are importantly different mechanisms, even if their observable
 behavioral consequences are identical." The first is the only one that
 falsifies a message; the claim is that the others exist. Which of them the
-evidence on hyper-palatable food supports is LEAD-tmptg95k; the case is
-CASE-tmpjq3qb.
+evidence on hyper-palatable food supports is [LEAD-tmptg95k](../leads.d/LEAD-tmptg95k.md); the case is
+[CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md).
 
 A9 §9 adds a temporal route: hyper-palatability "can potentially exploit
 differences in the timescales over which processes acquire and exercise
 motivational precedence", immediate incentive against concerns kept over
-longer horizons. That is CLAIM-1070's temporal response structure, applied.
+longer horizons. That is [CLAIM-1070](CLAIM-1070.md)'s temporal response structure, applied.
 
 ## The generalization
 
@@ -101,7 +101,7 @@ A5 §7: "Other potential instances include engagement-optimized media,
 artificial reward systems, distorted performance metrics and strategically
 presented organizational reports." "The common structure would not
 necessarily be deception." The record's attention-economy claim,
-CLAIM-656, is about which products selection favours; this claim is about
+[CLAIM-656](CLAIM-656.md), is about which products selection favours; this claim is about
 what such a product does inside the organization that consumes it.
 
 ## What it does not say
@@ -111,5 +111,5 @@ what such a product does inside the organization that consumes it.
   confirmation". A1 itself calls food addiction "a debated scientific
   concept".
 - **That pleasure is beside the point.** The wanting–liking dissociation
-  (CLAIM-438) is one way the competing claim can be strengthened without
+  ([CLAIM-438](CLAIM-438.md)) is one way the competing claim can be strengthened without
   more pleasure; the claim does not need it.

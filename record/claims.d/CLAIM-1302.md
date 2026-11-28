@@ -102,8 +102,8 @@ claim-1302 is describing. the main property of a feed is just its memory.
 maybe we could use the term "record" here". The owner's U14 had used "feed"
 for a cache of what a position has received, and A28 §1 first read this
 claim as describing a second function of one feed ("Feed as cache | Feed as
-memory"). U17 makes them two things: the feed (TERM-tmpe1umo) and the record
-(TERM-tmpcxbrk), bound by DISTINCTION-tmpz91qv. On that reading this claim's
+memory"). U17 makes them two things: the feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) and the record
+([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)), bound by [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). On that reading this claim's
 content survives as a claim about records, and A29 proposes the retitle
 "Curatorial records preserve the provenance of selection". Neither the title
 nor the status is changed here; restating the claim in the new term, and

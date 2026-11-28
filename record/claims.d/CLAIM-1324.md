@@ -114,9 +114,9 @@ threshold in the toy comes from.
 <!-- inactive-ok-file: CLAIM-tmp6pbsb CLAIM-tmpx4y6g — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 states this model correctly and proposes a distributed form in which
-neighbours' curation tilts a node's sample (CLAIM-tmpx4y6g), saying the
+neighbours' curation tilts a node's sample ([CLAIM-tmpx4y6g](CLAIM-tmpx4y6g.md)), saying the
 threshold "does not automatically carry over". The assistant's
-CLAIM-tmp6pbsb derives it: with the tilt through an influence matrix A, the
+[CLAIM-tmp6pbsb](CLAIM-tmp6pbsb.md) derives it: with the tilt through an influence matrix A, the
 unbiased state is lost when ak·ρ(A) exceeds the decay, which is this claim's
 threshold when A's rows sum to one, and weakly coupled communities can hold
 opposite readings stably. An extension; no change.

@@ -27,8 +27,8 @@ summary: >-
   2026-11-28) cites for hyper-palatability, energy density and eating speed
   being "all consistently associated with greater calorie consumption"
   across 2,733 meals and four dietary patterns. It is the evidence nearest
-  to hyper-palatability itself behind CASE-tmpjq3qb, and an association,
-  which cannot tell the mechanisms of LEAD-tmptg95k apart. A's account is
+  to hyper-palatability itself behind [CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md), and an association,
+  which cannot tell the mechanisms of [LEAD-tmptg95k](../leads.d/LEAD-tmptg95k.md) apart. A's account is
   unverified until read.
 ---
 

@@ -33,7 +33,7 @@ summary: >-
   constituent perspectives and between organizational levels", with three
   regimes for exhaustion, suppression, instrumental concern and
   compassionate concern. Role supposed: it holds on the composite-self
-  hypothesis the record argues for (CLAIM-417). The wording is A's
+  hypothesis the record argues for ([CLAIM-417](CLAIM-417.md)). The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
@@ -70,14 +70,14 @@ relevant normative principles."
 
 ## How it stands to the record
 
-- The composite self it supposes is CLAIM-417's organizational
+- The composite self it supposes is [CLAIM-417](CLAIM-417.md)'s organizational
   perspectives.
-- The three regimes are CLAIM-tmpug2kj's kinds of concern turned inward:
-  suppression lowers legibility or the signal's authority (CLAIM-550: a
+- The three regimes are [CLAIM-tmpug2kj](CLAIM-tmpug2kj.md)'s kinds of concern turned inward:
+  suppression lowers legibility or the signal's authority ([CLAIM-550](CLAIM-550.md): a
   raised threshold enlarges tolerance "without relieving any demand"),
   instrumental concern is concern of the first kind, compassionate concern
   of the third.
-- It is the inward case of CLAIM-tmpddker's affective integration, kept
+- It is the inward case of [CLAIM-tmpddker](CLAIM-tmpddker.md)'s affective integration, kept
   apart from the normative.
 
 ## What it does not say

@@ -37,14 +37,14 @@ summary: >-
   A22 §§5–6 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), and its candidate claim "Addiction can contract alternative
   regulatory capacity". A22 frames it with the record's resource-bounded
-  reachability (TERM-114) by adding a maintained repertoire of
+  reachability ([TERM-114](../terms.d/TERM-114.md)) by adding a maintained repertoire of
   competencies to the reach R(G, B, K, H). It is the individual form of
-  CLAIM-tmpfdw8i, filed from A18 of the same exchange, and relies on the
+  [CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md), filed from A18 of the same exchange, and relies on the
   record's distinction between capacity lost by disuse and capacity used
-  up (CLAIM-757). The wording is A's (ChatGPT, in the exchange "Hyper
+  up ([CLAIM-757](CLAIM-757.md)). The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpoj45s CLAIM-tmpfdw8i CLAIM-tmpsjgyu CLAIM-757 — Proposed; filed from the same exchange, and the held neighbour -->
+<!-- inactive-ok-file: CLAIM-tmpfdw8i CLAIM-tmpsjgyu CLAIM-757 — Proposed; filed from the same exchange, and the held neighbour -->
 
 # CLAIM-tmp29zzn: Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them
 
@@ -70,20 +70,20 @@ and meaningful activity".
 
 ## On the record
 
-TERM-114 indexes reach by a budget, not by a repertoire of maintained
+[TERM-114](../terms.d/TERM-114.md) indexes reach by a budget, not by a repertoire of maintained
 competencies; A22's K_t is an added index, not a defined one, and is not
-filed as a term. CLAIM-025 holds that a regime, its governance and the
-capacity to transform it fail separately; CLAIM-757 that whether lost
+filed as a term. [CLAIM-025](CLAIM-025.md) holds that a regime, its governance and the
+capacity to transform it fail separately; [CLAIM-757](CLAIM-757.md) that whether lost
 capacity returns depends on whether it decayed with disuse or was used up.
-On CLAIM-757's terms this claim is about disuse: alternatives
+On [CLAIM-757](CLAIM-757.md)'s terms this claim is about disuse: alternatives
 "undermaintained" while another activity takes their time. Disuse
 predicts that renewed practice restores them, before a threshold; the
 claim's "does not automatically restore" is the weaker point that
-stopping is not practising. CLAIM-tmpfdw8i makes the same point for an
+stopping is not practising. [CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md) makes the same point for an
 organization's suppressed members.
 
 ## Where it stands
 
 Interpretive. A22's toy model (§10) has an alternative capacity k that
 decays while the activity occurs and recovers while it does not; it
-stipulates the effect rather than showing it (CLAIM-tmpsjgyu).
+stipulates the effect rather than showing it ([CLAIM-tmpsjgyu](CLAIM-tmpsjgyu.md)).

@@ -28,9 +28,9 @@ line:
 complements:
 - CLAIM-tmpfn2fg
 summary: >-
-  A gap fill (ADR-137, a missing step) for A18 §17 of the exchange
+  A gap fill ([ADR-137](../decisions.d/ADR-137.md), a missing step) for A18 §17 of the exchange
   "Explain Questions Answer Game" (ChatGPT, 2026-11-28), which leaves the
-  owner's U9 (CLAIM-tmpfn2fg) partly open: "we have not established that
+  owner's U9 ([CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md)) partly open: "we have not established that
   pleasantness requires a nontrivial ordering among multiple acceptable
   encounters—a process capable of only a binary positive appraisal might
   already meet a weaker conception of pleasantness." The step uses A16 §4's
@@ -45,7 +45,7 @@ summary: >-
 
 A16 §4: positive appraisal needs "a reference condition", x ≻ᵢ x₀ positive,
 x ∼ᵢ x₀ neutral. A16 §2: the mark of the capacity is ∃ x, y with Q(x) =
-Q(y) = 1 and x ≻ᵢ y (TERM-tmpauo0b). A neutral encounter in A15 §3's sense is one in
+Q(y) = 1 and x ≻ᵢ y ([TERM-tmpauo0b](../terms.d/TERM-tmpauo0b.md)). A neutral encounter in A15 §3's sense is one in
 ordinary acceptable operation (S_N, all processes in their regions), so
 Q(x₀) = 1. A pleasant encounter that does not take the organization out of
 acceptable operation has Q(x) = 1. Then (x, x₀) is the pair the mark asks
@@ -54,7 +54,7 @@ for. A binary appraiser, sorting acceptable encounters into "positive" and
 
 ## What it settles and what it does not
 
-- The weak form of the owner's CLAIM-tmpfn2fg (positive appraisal requires ordering
+- The weak form of the owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) (positive appraisal requires ordering
   something against something) is entailed by A16's own reading of
   positive appraisal; the strict form (ordering within an adequacy class)
   follows for every positive appraisal of an acceptable encounter. A18's
@@ -62,7 +62,7 @@ for. A binary appraiser, sorting acceptable encounters into "positive" and
   reading.
 - What remains open is whether pleasantness needs more than two levels,
   a nontrivial order among several positively appraised encounters,
-  which A18 §4's resolution dimension of TERM-tmpauo0b would measure. The step
+  which A18 §4's resolution dimension of [TERM-tmpauo0b](../terms.d/TERM-tmpauo0b.md) would measure. The step
   gives no reason to think it does.
 - The exception is real: an encounter positively appraised while it moves
   the organization out of acceptable operation (A15 §7: "some encounters

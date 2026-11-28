@@ -62,23 +62,23 @@ summary: >-
 
 ## A first design (the assistant)
 
-1. **Stage 0, ecology only.** The owner's model (CLAIM-tmppiv05) with A25's
+1. **Stage 0, ecology only.** The owner's model ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)) with A25's
    equations: fixed W, r, T, q_i(x) = Q(f(x)), K_i fixed. Measure the
-   feed-conditioned profiles A_i(a) (CLAIM-tmpwrata) under the four weightings
-   of A25 §6. Check CLAIM-tmp6svtt's skew and CLAIM-tmpkgomx's bound against
-   simulation, and the threshold ρ(M) of CLAIM-tmpgu4gz.
+   feed-conditioned profiles A_i(a) ([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md)) under the four weightings
+   of A25 §6. Check [CLAIM-tmp6svtt](../claims.d/CLAIM-tmp6svtt.md)'s skew and [CLAIM-tmpkgomx](../claims.d/CLAIM-tmpkgomx.md)'s bound against
+   simulation, and the threshold ρ(M) of [CLAIM-tmpgu4gz](../claims.d/CLAIM-tmpgu4gz.md).
 2. **Stage 1, matched pairs.** Generate pairs of networks with matched
    consumption distributions and different architectures (common drive only;
    reciprocal coupling; a maintained governance relation). Apply the
    interventions one at a time. The discriminating result for
-   CLAIM-tmpdfttz is a difference after withdrawal, novelty or peripheral
-   challenge that consumption did not predict; for CLAIM-tmpfk3w1, that
+   [CLAIM-tmpdfttz](../claims.d/CLAIM-tmpdfttz.md) is a difference after withdrawal, novelty or peripheral
+   challenge that consumption did not predict; for [CLAIM-tmpfk3w1](../claims.d/CLAIM-tmpfk3w1.md), that
    suppressing between-community coupling separates what withdrawal does not.
 3. **Stage 2, development.** Let q and K learn from encounters
    (A22's θ update), and probe each node's q across transformed content
-   (CLAIM-tmpkgpxo) before and after, to tell exposure change from taste
+   ([CLAIM-tmpkgpxo](../claims.d/CLAIM-tmpkgpxo.md)) before and after, to tell exposure change from taste
    change.
 
-THEORY-329's anger-retweet association supplies one empirically grounded
+[THEORY-329](../theory.d/THEORY-329.md)'s anger-retweet association supplies one empirically grounded
 Q(f(x)) for stage 0. Field data would replace simulation only at stage 1's
 interventions, which platforms alone can run.

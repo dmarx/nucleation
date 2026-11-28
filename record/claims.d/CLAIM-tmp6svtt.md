@@ -37,7 +37,7 @@ summary: >-
   of the population", and in the owner's feed model of U14 "every
   generation of recirculation doubles the odds of encountering X relative
   to Y" when X is twice as likely to be reshared. The record held the same
-  result for measured demand (CLAIM-655, CLAIM-658: demand moves with no
+  result for measured demand ([CLAIM-655](CLAIM-655.md), [CLAIM-658](CLAIM-658.md): demand moves with no
   taste changing); not for curation across scales or recirculation. The
   arithmetic was checked by the assistant (Claude, in this session). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -52,7 +52,7 @@ preferential weight, p_i(x) = w_i(x)p(x)/Σ_y w_i(y)p(y), and through k curators
 in sequence, "under a simplified multiplicative model", p_{1:k}(x) ∝
 p(x)∏_ℓ w_ℓ(x). "Several modest curatorial biases can compound into
 overwhelming cultural visibility." A26 §9, in the owner's feed model
-(CLAIM-tmppiv05): p_t(X)/p_t(Y) = (p_0(X)/p_0(Y))(q_X/q_Y)^t. "There is no
+([CLAIM-tmppiv05](CLAIM-tmppiv05.md)): p_t(X)/p_t(Y) = (p_0(X)/p_0(Y))(q_X/q_Y)^t. "There is no
 requirement that anybody's preference changes during this process" (A25 §7).
 
 ## The check
@@ -65,7 +65,7 @@ approximation.
 
 ## What it adds to the held entries
 
-CLAIM-655 and CLAIM-658 move a measured preference by reweighting who is
+[CLAIM-655](CLAIM-655.md) and [CLAIM-658](CLAIM-658.md) move a measured preference by reweighting who is
 counted. Here the population and its tastes are fixed and what moves is
 which items reach them, by curation and recirculation. The two are the same
 lesson on different weights: an aggregate read off activity can change with
@@ -75,4 +75,4 @@ no member changing.
 
 The geometric law is for a cohort of content followed through t generations
 of resharing. A feed that keeps receiving fresh content settles at a bounded
-ratio unless a class is supercritical (CLAIM-tmpkgomx, the assistant's).
+ratio unless a class is supercritical ([CLAIM-tmpkgomx](CLAIM-tmpkgomx.md), the assistant's).

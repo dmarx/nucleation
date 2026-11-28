@@ -313,8 +313,8 @@ A11 §6 sets out the question's case as one corner of a two-by-two of
 hedonic impact and hedonic authority ("Pleasure is experienced but does not
 govern"), and A16 §5 separates forming, communicating, imposing and
 revising an evaluative ordering, any of which can fail while the others
-hold. CLAIM-tmpqmwur (A's) reads hedonism as the regime at the other corner, and
-LEAD-tmp206ik (A's) carries A13 §11's contrast "Vary the registration and
-uptake of appraisal". The assistant's CLAIM-tmpa97fi adds a measurement point: in the
+hold. [CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md) (A's) reads hedonism as the regime at the other corner, and
+[LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md) (A's) carries A13 §11's contrast "Vary the registration and
+uptake of appraisal". The assistant's [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) adds a measurement point: in the
 softmax model A offers, the authority of a registered appraisal is not
 identified from choices alone. Nothing here answers the question.

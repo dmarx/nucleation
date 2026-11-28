@@ -29,7 +29,7 @@ summary: >-
   the formula (q_X/q_Y)^t, while the same model's incoming rate λ_i = u_i +
   Σ_j W_ij s_j includes newly introduced content u. With u > 0 the feed's
   composition does not grow geometrically. It narrows the second clause of
-  CLAIM-tmp6svtt, not its conclusion that exposure skews with no taste
+  [CLAIM-tmp6svtt](CLAIM-tmp6svtt.md), not its conclusion that exposure skews with no taste
   changing: the bounded odds can still be large, 3 for R_X = 0.8 and R_Y =
   0.4, 5.5 for 0.9 and 0.45. Checked with python3 -I. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
@@ -68,4 +68,4 @@ The phenomenon A names survives: recirculation alone, with every policy and
 taste fixed, multiplies the odds of the favoured class by a factor set by how
 near to criticality it is. What fails is the unbounded doubling, except in
 the supercritical case, where the feed model and A28 §5's branching
-approximation (CLAIM-tmpgu4gz) say the same thing.
+approximation ([CLAIM-tmpgu4gz](CLAIM-tmpgu4gz.md)) say the same thing.

@@ -28,7 +28,7 @@ bears_on:
 - QUESTION-460
 summary: >-
   A12 §13 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
-  2026-11-28), extending CASE-256 ("Member and non-member, same harm") by a
+  2026-11-28), extending [CASE-256](CASE-256.md) ("Member and non-member, same harm") by a
   second factor: "Our affective account suggests an extension of this
   test." "This lets us ask whether obligations track membership, existing
   concern, both or neither." The wording is A's (ChatGPT, in the exchange
@@ -58,21 +58,21 @@ motivational organization."
 A12 §13:
 
 - "A theory of associative obligation might distinguish A and B from C and
-  D because of membership" (CLAIM-959's position, where membership is
+  D because of membership" ([CLAIM-959](../claims.d/CLAIM-959.md)'s position, where membership is
   thick).
 - "A theory grounding special responsibilities in commitments might
   distinguish A and C from B and D, but only if the maintained concern also
   realizes a morally relevant undertaking or relationship."
 - "A vulnerability-based theory might hold that all four are owed
-  equivalent consideration under the stipulated conditions" (CLAIM-960's
+  equivalent consideration under the stipulated conditions" ([CLAIM-960](../claims.d/CLAIM-960.md)'s
   position for a bare arrangement).
 
 The verdict A rules out is the one on which B and D are owed less only
-because the institution has not come to care for them: CLAIM-tmpddker.
+because the institution has not come to care for them: [CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md).
 
-## How it alters CASE-256
+## How it alters [CASE-256](CASE-256.md)
 
-CASE-256 varies membership alone with vulnerability, capacities and
+[CASE-256](CASE-256.md) varies membership alone with vulnerability, capacities and
 consequences fixed. This variant adds concern as a second factor, crossed
 with the first. The commitment reading's "only if" is the variant's
 subtlety: concern counts there not as concern but as the undertaking it may

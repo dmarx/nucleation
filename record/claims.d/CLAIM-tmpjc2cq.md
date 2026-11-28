@@ -70,18 +70,18 @@ timescales of motivation.
 
 ## How it stands to the record
 
-- CLAIM-tmpotbk7: revealed demand fails as evidence of alignment once the
+- [CLAIM-tmpotbk7](CLAIM-tmpotbk7.md): revealed demand fails as evidence of alignment once the
   system shapes it, by gaming its measurement, engineering it or governing
   the conditions it forms in; this claim is the third reach in affective
   terms, and adds the receivers' evaluative development as what is
   governed.
-- CLAIM-655: measured demand can move with no taste changing; here the
+- [CLAIM-655](CLAIM-655.md): measured demand can move with no taste changing; here the
   tastes can change, under the curator's influence.
-- CLAIM-442: a claim is not a grant; under capture the receivers' claims
+- [CLAIM-442](CLAIM-442.md): a claim is not a grant; under capture the receivers' claims
   reach the curator only as the proxies it reads.
-- CLAIM-403's stages of epistemic inclusion, which A cites, are where
+- [CLAIM-403](CLAIM-403.md)'s stages of epistemic inclusion, which A cites, are where
   the upward channel falls short: access without uptake.
-- CLAIM-tmpdfz1y is why the proxy fails: post-consumption pursuit is net
+- [CLAIM-tmpdfz1y](CLAIM-tmpdfz1y.md) is why the proxy fails: post-consumption pursuit is net
   motivational change, not pleasantness.
 
 ## What it does not say

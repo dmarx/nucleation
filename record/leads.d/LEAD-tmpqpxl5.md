@@ -24,8 +24,8 @@ summary: >-
   governance learning merely from behavioral repetition. Establishing it
   would require evidence that the learned disposition concerns which
   process controls behavior, rather than merely which action is
-  selected." Without that test CLAIM-tmpoj45s's regime reading and
-  CLAIM-1303's governance heuristics are not separated from action values.
+  selected." Without that test [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)'s regime reading and
+  [CLAIM-1303](../claims.d/CLAIM-1303.md)'s governance heuristics are not separated from action values.
   Stage idea. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -54,10 +54,10 @@ the process's other actions.
    predicts no change in either. Governance learning predicts that the new
    same-process action is taken up faster than in control contexts, and
    that the unrelated, deliberately governed choice is made worse there:
-   the learned prior favours the process, not the action (CLAIM-443's
+   the learned prior favours the process, not the action ([CLAIM-443](../claims.d/CLAIM-443.md)'s
    P(g | z, H)).
 2. **Where the record already has the instruments.** The arbitration
-   between model-based and model-free control (LIT-580) and outcome
+   between model-based and model-free control ([LIT-580](../literature.d/LIT-580.md)) and outcome
    devaluation give a measure of which process controls a choice. A
    context-specific shift toward model-free control that spreads to
    untrained actions, beyond what the trained action's value predicts, is

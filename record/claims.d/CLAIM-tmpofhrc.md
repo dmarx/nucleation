@@ -43,12 +43,12 @@ summary: >-
   be consequential without it being conscious. consider automatic reflex
   response". A3 agreed ("physiological signal" for the owner's "anatomical
   message") and A5 §1 carried the point to the record's alternative D for
-  QUESTION-544 (CLAIM-tmps1h34): "the grantor need not be a conscious
+  [QUESTION-544](../questions.d/QUESTION-544.md) ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)): "the grantor need not be a conscious
   subject"; A5 §8's first candidate states it. The observation is the
   owner's; its extension to affective communication and the statement are
-  A's. The record held affect without experience (CLAIM-039), unfelt
-  valence (CLAIM-439) and an internal addressee for emotion
-  (CLAIM-tmps1h34), but not that the communication itself, and its grant,
+  A's. The record held affect without experience ([CLAIM-039](CLAIM-039.md)), unfelt
+  valence ([CLAIM-439](CLAIM-439.md)) and an internal addressee for emotion
+  ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)), but not that the communication itself, and its grant,
   need no experience at either end. The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
@@ -72,7 +72,7 @@ communication itself. It is one possible consequence of that
 communication." Its four dimensions of hunger, "Physiological condition",
 "Physiological signaling", "Behavioral expression", "Phenomenological
 experience", of which "It is entirely possible for the first three to occur
-without the fourth". The specimens are CASE-tmpl7s4k.
+without the fourth". The specimens are [CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md).
 
 A5 §1 applied it to alternative D: "The important implication of your
 reflex example is that **the grantor need not be a conscious subject.** A
@@ -84,8 +84,8 @@ its originating perspective or its receiving organization."
 
 ## Why it is not already held
 
-CLAIM-039 says affective states can be had without experience; CLAIM-439
-says when valence is felt; CLAIM-tmps1h34 says the addressee of an
+[CLAIM-039](CLAIM-039.md) says affective states can be had without experience; [CLAIM-439](CLAIM-439.md)
+says when valence is felt; [CLAIM-tmps1h34](CLAIM-tmps1h34.md) says the addressee of an
 emotion may be internal. None says that the communicative act and its
 grant, which D makes the emotion, can run with no experience at either
 end. On D that is a consequence worth stating: an unfelt emotion.
@@ -94,11 +94,11 @@ end. On D that is a consequence worth stating: an unfelt emotion.
 
 - **That a reflex is affect.** A7 §9: the reflex "does not, by itself,
   establish that the reflex is an affective state or that its originating
-  process constitutes an independent agent". TERM-104 excludes a fixed
+  process constitutes an independent agent". [TERM-104](../terms.d/TERM-104.md) excludes a fixed
   reflex from the motivating perspectives. The reflex shows that
   consequential communication needs no experience; that the same holds of
-  affective communication is the claim's own step, and rests on CLAIM-039.
+  affective communication is the claim's own step, and rests on [CLAIM-039](CLAIM-039.md).
 - **That experience does nothing.** A5 §6: "Feeling could instead
   constitute an additional mode through which affective information
   becomes available to other organizational processes." That is
-  CLAIM-439's account, which this claim leaves standing.
+  [CLAIM-439](CLAIM-439.md)'s account, which this claim leaves standing.

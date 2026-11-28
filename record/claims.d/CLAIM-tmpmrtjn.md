@@ -45,16 +45,16 @@ statement: >-
 summary: >-
   A20 §§5–6 and §11 of the exchange "Hyper Palatable Foods Explained"
   (ChatGPT, 2026-11-28), on the owner's U12. A carries the owner's
-  litigation as siege (CLAIM-748) inward and adds affective endurance to
-  the resource-bounded constraint system's budget (TERM-114), with the
+  litigation as siege ([CLAIM-748](CLAIM-748.md)) inward and adds affective endurance to
+  the resource-bounded constraint system's budget ([TERM-114](../terms.d/TERM-114.md)), with the
   caveat that it "would require independent operationalization". The
   record holds the material and interpretive forms: friction moved from
-  power to contestation (CLAIM-731) and who pays for legibility
-  (CLAIM-1117). It does not hold affective cost as one of the resources.
+  power to contestation ([CLAIM-731](CLAIM-731.md)) and who pays for legibility
+  ([CLAIM-1117](CLAIM-1117.md)). It does not hold affective cost as one of the resources.
   The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-748 CLAIM-731 CLAIM-1117 CLAIM-1265 CLAIM-tmpcf3pz CLAIM-tmp8yofo — Proposed; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-748 CLAIM-731 CLAIM-1117 CLAIM-1265 CLAIM-tmp8yofo — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-tmpmrtjn: Affective costs can put contestation out of a member's reach without changing its merits
 
@@ -78,7 +78,7 @@ frontline member's own time, repeated appeals and continued advocacy. "The
 organization can be making coordination cheaper for itself by making
 correction more expensive for someone else."
 
-§11, on CLAIM-748: "one actor can make a corrective objective practically
+§11, on [CLAIM-748](CLAIM-748.md): "one actor can make a corrective objective practically
 unreachable for another by raising the costs of pursuing it above what the
 latter can sustain. … Affective governance may generate an analogous
 structure. … Their silence need not reflect agreement, revised judgment or
@@ -88,21 +88,21 @@ exclusion**."
 
 ## On the record
 
-- CLAIM-748, the owner's, has the siege between parties to litigation,
+- [CLAIM-748](CLAIM-748.md), the owner's, has the siege between parties to litigation,
   with spending and time as the costs.
-- CLAIM-731 has the cost of contesting a decision rising while the cost of
-  imposing it falls; CLAIM-1117, the cost of legibility set by who must pay
+- [CLAIM-731](CLAIM-731.md) has the cost of contesting a decision rising while the cost of
+  imposing it falls; [CLAIM-1117](CLAIM-1117.md), the cost of legibility set by who must pay
   it. Both are about procedure and interpretive labour.
-- CLAIM-406 has the trust loop by which an early exclusion keeps itself
+- [CLAIM-406](CLAIM-406.md) has the trust loop by which an early exclusion keeps itself
   going; A20 §10 adds that a member "with insufficient recognition" also
   faces higher participation costs, so that "an organization need not
   explicitly deny the competence of a constituent. It can maintain
   arrangements under which demonstrating that competence becomes
-  prohibitively costly." A20 keeps CLAIM-406's limit: the loop alone does
+  prohibitively costly." A20 keeps [CLAIM-406](CLAIM-406.md)'s limit: the loop alone does
   not tell perpetuated privilege from earned expertise.
-- CLAIM-1265 keeps the safeguard A20 §16 invokes: cost and permissibility
+- [CLAIM-1265](CLAIM-1265.md) keeps the safeguard A20 §16 invokes: cost and permissibility
   are separate predicates, and the affective account bears on
   affordability, not on what is permitted.
 
 What is new is affective cost as a resource the siege can spend. Who bears
-the corrective work this exclusion leaves undone is CLAIM-tmp8yofo.
+the corrective work this exclusion leaves undone is [CLAIM-tmp8yofo](CLAIM-tmp8yofo.md).

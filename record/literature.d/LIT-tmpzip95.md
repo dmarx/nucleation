@@ -16,7 +16,7 @@ published: '2023-01-23'
 doi: '10.1146/annurev-orgpsych-120920-055217'
 first_author: 'Edmondson'
 summary: >-
-  The review A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as documenting, over 185 empirical articles from about nine years, "a mature literature with increasingly differentiated findings about antecedents, mechanisms and boundary conditions". Background for the record's reading of Edmondson (LIT-1220, NOTE-1404). Unverified until read.
+  The review A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as documenting, over 185 empirical articles from about nine years, "a mature literature with increasingly differentiated findings about antecedents, mechanisms and boundary conditions". Background for the record's reading of Edmondson ([LIT-1220](LIT-1220.md), [NOTE-1404](../notes.d/NOTE-1404.md)). Unverified until read.
 ---
 
 
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The review A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as documenting, over 185 empirical articles from about nine years, "a mature literature with increasingly differentiated findings about antecedents, mechanisms and boundary conditions". Background for the record's reading of Edmondson (LIT-1220, NOTE-1404). Unverified until read.
+Deferred. The review A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as documenting, over 185 empirical articles from about nine years, "a mature literature with increasingly differentiated findings about antecedents, mechanisms and boundary conditions". Background for the record's reading of Edmondson ([LIT-1220](LIT-1220.md), [NOTE-1404](../notes.d/NOTE-1404.md)). Unverified until read.

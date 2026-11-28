@@ -33,7 +33,7 @@ summary: >-
   members, and a route by which the consequence changes influence and not
   belief. It carries no estimate of size, and the funding model's
   mechanism, more output and more trainees, is not the affective one,
-  fewer contributions; THEORY-242's silence model is the closer analogue
+  fewer contributions; [THEORY-242](../theory.d/THEORY-242.md)'s silence model is the closer analogue
   and has the effect too. Proposed. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
@@ -43,11 +43,11 @@ summary: >-
 
 ## The inference
 
-Source (THEORY-146): in a bandit model of honest Bayesian researchers who
+Source ([THEORY-146](../theory.d/THEORY-146.md)): in a bandit model of honest Bayesian researchers who
 differ in method, funding those whose methods favour a drug lowers the
 community's share on the better treatment, with no researcher's beliefs
 touched by the funding, and has no effect without methodological
-diversity. Target (CLAIM-tmpcf3pz): the consequences an organization
+diversity. Target ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)): the consequences an organization
 attaches to speaking select which interpretations reach it, so that it can
 see a consensus its members do not hold, with no member changing a belief.
 
@@ -59,7 +59,7 @@ see a consensus its members do not hold, with no member changing a belief.
    selects by which method a researcher already uses; the consequences of
    speaking select by which view a member already holds. The analogy
    needs the source's condition carried over: without heterogeneity there
-   is nothing to select, and CLAIM-tmpcf3pz's defeater names it.
+   is nothing to select, and [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s defeater names it.
 2. **Are there differences that defeat it?** One mechanism differs. In the
    funding model the favoured researchers produce more and train more of
    the next generation, so the bias grows by reproduction. In the target,
@@ -67,9 +67,9 @@ see a consensus its members do not hold, with no member changing a belief.
    apparent-consensus result does not need reproduction, so the
    difference does not defeat the conclusion; it does defeat any reading
    of the analogy as showing that the affective bias compounds across
-   generations, which is CLAIM-tmpfdw8i's separate thesis and needs its own
+   generations, which is [CLAIM-tmpfdw8i](../claims.d/CLAIM-tmpfdw8i.md)'s separate thesis and needs its own
    support.
-3. **Is there a closer analogue that tells against it?** THEORY-242's
+3. **Is there a closer analogue that tells against it?** [THEORY-242](../theory.d/THEORY-242.md)'s
    spiral of silence is closer, since its selection works on expression,
    not production, and it finds the same effect: a small fixed minority
    looks widespread "without any member changing belief". It supports the
@@ -80,7 +80,7 @@ see a consensus its members do not hold, with no member changing a belief.
    track truth" is carried, as in the source the selection follows a
    method's fit to a sponsor. No size, prevalence or real case is carried;
    A18's empirical footing for those is the voice literature it cites, not
-   read (LIT-tmp0bh39, LIT-tmps36hf, LIT-tmp8uqn1).
+   read ([LIT-tmp0bh39](../literature.d/LIT-tmp0bh39.md), [LIT-tmps36hf](../literature.d/LIT-tmps36hf.md), [LIT-tmp8uqn1](../literature.d/LIT-tmp8uqn1.md)).
 
 ## Verdict
 

@@ -43,11 +43,11 @@ statement: >-
 summary: >-
   A18 §15 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U11, with its candidate claim "Psychological
-  safety can protect epistemic plurality". It rests on CLAIM-tmpcf3pz's
-  selection, and its loop of credibility and opportunity is CLAIM-406's
-  trust loop and CLAIM-1140's circle between evidence and permission. A14
+  safety can protect epistemic plurality". It rests on [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)'s
+  selection, and its loop of credibility and opportunity is [CLAIM-406](CLAIM-406.md)'s
+  trust loop and [CLAIM-1140](CLAIM-1140.md)'s circle between evidence and permission. A14
   to A16 of the same exchange give psychological safety's own claims
-  (CLAIM-tmp9q4q1, CLAIM-tmpt6543). The wording is A's (ChatGPT, in the
+  ([CLAIM-tmp9q4q1](CLAIM-tmp9q4q1.md), [CLAIM-tmpt6543](CLAIM-tmpt6543.md)). The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
@@ -82,9 +82,9 @@ remains subject to demanding epistemic evaluation."
 
 ## On the record
 
-The example's loop is CLAIM-406's: whose word is sought decides who can
+The example's loop is [CLAIM-406](CLAIM-406.md)'s: whose word is sought decides who can
 show competence, and the indicators that only being sought produces keep
-the exclusion going. CLAIM-1140's circle is the same at the level of
+the exclusion going. [CLAIM-1140](CLAIM-1140.md)'s circle is the same at the level of
 inquiry. What the claim adds is the diagnosis: the separate stages of
 selection the record's correctability and legibility entries describe
 must answer to separate criteria, and the pathology is their merging, not

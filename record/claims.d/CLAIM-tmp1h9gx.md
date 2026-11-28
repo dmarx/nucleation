@@ -39,8 +39,8 @@ summary: >-
   (ChatGPT, 2026-11-28), on the owner's U12, and its candidate proposition
   "Organizational fluency is burden-relative". A20 asks "who pays for
   flow?" and calls the inquiry the "political economy of organizational
-  fluency". It is the displacement route of CLAIM-tmp4hu4p across levels,
-  with the level-conditional account of affect (CLAIM-tmphxx78) carried to
+  fluency". It is the displacement route of [CLAIM-tmp4hu4p](CLAIM-tmp4hu4p.md) across levels,
+  with the level-conditional account of affect ([CLAIM-tmphxx78](CLAIM-tmphxx78.md)) carried to
   flow. The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
@@ -70,12 +70,12 @@ activity of its constituents more sustainable."
 
 ## On the record
 
-CLAIM-1244 has a regulatory surplus captured by one party under the same
-visible harmony as one shared, between two cooperating parties. CLAIM-713
+[CLAIM-1244](CLAIM-1244.md) has a regulatory surplus captured by one party under the same
+visible harmony as one shared, between two cooperating parties. [CLAIM-713](CLAIM-713.md)
 has an institution running on what its conscientious members' commitment
 lets it avoid paying. This claim puts the same structure between levels of
 one organization and names the quantity that moves: disfluency. The
 hospital is A's illustration, not a documented case. That the members who
-absorb the burden can be used up is CLAIM-tmp8yofo; A20's term for the
+absorb the burden can be used up is [CLAIM-tmp8yofo](CLAIM-tmp8yofo.md); A20's term for the
 alternative, fluency that keeps its members' capacity to interrupt it, is
-TERM-tmpjsjd1.
+[TERM-tmpjsjd1](../terms.d/TERM-tmpjsjd1.md).

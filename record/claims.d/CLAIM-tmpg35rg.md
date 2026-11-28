@@ -41,9 +41,9 @@ summary: >-
   what outputs are even available to the consumer class. Curation involves
   currying favor to a selection of the population of outputs that are
   available to be consumed." A9 accepts it as changing "the topology of
-  the model" and formalizes it. Its terms are TERM-tmpecif9 and
-  TERM-tmpvccfp, their difference DISTINCTION-tmprzhyk. It revises
-  where A7 placed curation in developing the owner's U4 (CLAIM-tmpv5kyd),
+  the model" and formalizes it. Its terms are [TERM-tmpecif9](../terms.d/TERM-tmpecif9.md) and
+  [TERM-tmpvccfp](../terms.d/TERM-tmpvccfp.md), their difference [DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md). It revises
+  where A7 placed curation in developing the owner's U4 ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)),
   not U4 itself. The claim is the owner's; the filing's wording.
 ---
 
@@ -69,7 +69,7 @@ Three theses:
    the available outputs others consume.
 3. **The producer's filtering is quality assurance**, a different
    operation: it sets the population that is available at all, where
-   curation favours some of that population (DISTINCTION-tmprzhyk).
+   curation favours some of that population ([DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)).
 
 ## How A9 develops it, in A's voice
 
@@ -84,7 +84,7 @@ Three theses:
 - **What curation produces** (A9 §4): "an endorsement, review, ranking,
   recommendation, classification or other signal", so "Curation
   produces relational objects that modify the salience of other objects",
-  which A ties to the record's editorial tags (CLAIM-1304).
+  which A ties to the record's editorial tags ([CLAIM-1304](CLAIM-1304.md)).
 - **Function, not person** (A9 §3): "A producer can also act as a curator
   when recommending some of their available products over others, and a
   consumer can perform QA on behalf of a downstream organization." This

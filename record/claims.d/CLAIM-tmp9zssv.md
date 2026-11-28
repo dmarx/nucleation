@@ -40,7 +40,7 @@ summary: >-
   products of inquiry also circulate through that network and participate
   in reorganizing its affective dispositions ... **Curation may be one of
   the mechanisms through which an organization participates in the
-  formation of its own curiosity.**" TERM-092 is the inquiry frontier;
+  formation of its own curiosity.**" [TERM-092](../terms.d/TERM-092.md) is the inquiry frontier;
   the claim is about which formulable questions gain the precedence to be
   pursued. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -64,8 +64,8 @@ significant."
 ## What it rests on
 
 Selective circulation can remove the encounters through which a concern
-becomes salient (CLAIM-tmpa6dyf); affect is conditioned by the encounter
-distribution (CLAIM-tmpwrata). TERM-092's frontier is what can be formulated;
+becomes salient ([CLAIM-tmpa6dyf](CLAIM-tmpa6dyf.md)); affect is conditioned by the encounter
+distribution ([CLAIM-tmpwrata](CLAIM-tmpwrata.md)). [TERM-092](../terms.d/TERM-092.md)'s frontier is what can be formulated;
 this claim concerns which of the formulable questions acquire readiness to
 pursue them, a curated and affective selection within the frontier, and,
 through evaluative absence, a narrowing of the frontier itself.

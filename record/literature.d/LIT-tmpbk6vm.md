@@ -17,7 +17,7 @@ published: '1759'
 url: 'https://openlibrary.org/works/OL76826W'
 first_author: 'Smith'
 summary: >-
-  The book A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists first in its further reading, for "sympathy, imaginative perspective-taking and moral organization", beside its organizational account of empathy, sympathy and compassion (CLAIM-tmpug2kj). Listed, not used for any claim. Unverified until read.
+  The book A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists first in its further reading, for "sympathy, imaginative perspective-taking and moral organization", beside its organizational account of empathy, sympathy and compassion ([CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md)). Listed, not used for any claim. Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpug2kj — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -30,4 +30,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The book A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists first in its further reading, for "sympathy, imaginative perspective-taking and moral organization", beside its organizational account of empathy, sympathy and compassion (CLAIM-tmpug2kj). Listed, not used for any claim. Unverified until read.
+Deferred. The book A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists first in its further reading, for "sympathy, imaginative perspective-taking and moral organization", beside its organizational account of empathy, sympathy and compassion ([CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md)). Listed, not used for any claim. Unverified until read.

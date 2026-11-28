@@ -47,12 +47,12 @@ summary: >-
   A18 §3, §8, §13 and §17 of the exchange "Hyper Palatable Foods
   Explained" (ChatGPT, 2026-11-28), on the owner's U11, and its candidate
   claim "Affective selection can transform epistemic possibility". It
-  rests on the selection of CLAIM-tmpcf3pz. The record holds the
+  rests on the selection of [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md). The record holds the
   difference between capacity that decays with disuse and capacity used
-  up (CLAIM-757), and that a regime and the capacity to transform it fail
-  separately (CLAIM-025). A16's model of voice in the same exchange
-  recovers fully after reform (CLAIM-tmpq93ug), which is the first kind
-  of loss; this claim is about the second. The test is LEAD-tmpl7r2q. The
+  up ([CLAIM-757](CLAIM-757.md)), and that a regime and the capacity to transform it fail
+  separately ([CLAIM-025](CLAIM-025.md)). A16's model of voice in the same exchange
+  recovers fully after reform ([CLAIM-tmpq93ug](CLAIM-tmpq93ug.md)), which is the first kind
+  of loss; this claim is about the second. The test is [LEAD-tmpl7r2q](../leads.d/LEAD-tmpl7r2q.md). The
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
@@ -95,21 +95,21 @@ itself**."
 ## On the record
 
 - **A16's hysteresis** in the same exchange is the first kind: learned
-  expectations lag behind reform. Its model (CASE-tmpwq77a) recovers within
-  tens of opportunities and keeps no mark of its history (CLAIM-tmpq93ug,
-  ARG-tmpwtl6p). That is what this claim's defeater describes, so the
+  expectations lag behind reform. Its model ([CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md)) recovers within
+  tens of opportunities and keeps no mark of its history ([CLAIM-tmpq93ug](CLAIM-tmpq93ug.md),
+  [ARG-tmpwtl6p](../arguments.d/ARG-tmpwtl6p.md)). That is what this claim's defeater describes, so the
   model, if it were the whole mechanism, would defeat the claim; the claim
   says it is not the whole.
-- **CLAIM-757** separates capacity that decays with disuse, restored by
+- **[CLAIM-757](CLAIM-757.md)** separates capacity that decays with disuse, restored by
   renewed practice before a threshold, from capacity used up, restored
   only by renewing what was used up. Organizational forgetting through
   turnover is a third route: the capacity's bearers leave, and it returns
   only through recruitment or reteaching.
-- **The individual form** is CLAIM-tmp29zzn, alternatives worn away by an
+- **The individual form** is [CLAIM-tmp29zzn](CLAIM-tmp29zzn.md), alternatives worn away by an
   addictive activity; the burnout form, members selected out by the cost
-  of correcting, is CLAIM-tmp8yofo. Members' concerns transformed rather
-  than suppressed are CLAIM-tmpjc252.
-- **QUESTION-261** asks whether correcting information dissolves an
+  of correcting, is [CLAIM-tmp8yofo](CLAIM-tmp8yofo.md). Members' concerns transformed rather
+  than suppressed are [CLAIM-tmpjc252](CLAIM-tmpjc252.md).
+- **[QUESTION-261](../questions.d/QUESTION-261.md)** asks whether correcting information dissolves an
   apparent consensus or whether the public norm has acquired a force of
   its own. This claim gives one reason it may not dissolve: the dissenters'
   capacity, not only their voice, may be gone.

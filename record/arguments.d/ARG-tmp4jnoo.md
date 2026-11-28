@@ -22,10 +22,10 @@ line:
 summary: >-
   A18 §13 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28) offers its toy as revealing "a possible crowding-out
-  mechanism" for CLAIM-tmple6cc. The application holds in a narrowed form: the toy
+  mechanism" for [CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md). The application holds in a narrowed form: the toy
   shows crowding-out given assurance's budget priority, which it
-  stipulates, and dilution under any fixed budget (CLAIM-tmpgi8hw). Proposed with
-  that scope; CLAIM-tmple6cc's crowding-out clause stands on whether institutions
+  stipulates, and dilution under any fixed budget ([CLAIM-tmpgi8hw](../claims.d/CLAIM-tmpgi8hw.md)). Proposed with
+  that scope; [CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md)'s crowding-out clause stands on whether institutions
   in fact give assurance priority, which the toy does not show. The
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
@@ -36,9 +36,9 @@ summary: >-
 
 ## The inference
 
-Premise (CLAIM-tmpgi8hw): in the toy, coverage of richer appraisal is min(1, (B −
+Premise ([CLAIM-tmpgi8hw](../claims.d/CLAIM-tmpgi8hw.md)): in the toy, coverage of richer appraisal is min(1, (B −
 2N)/(8aN)) below N = B/2 and zero above, under assurance priority; under a
-fixed split it falls as 1/N. Conclusion (CLAIM-tmple6cc, its crowding-out clause).
+fixed split it falls as 1/N. Conclusion ([CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md), its crowding-out clause).
 
 ## Critical questions
 
@@ -56,4 +56,4 @@ fixed split it falls as 1/N. Conclusion (CLAIM-tmple6cc, its crowding-out clause
 Verdict: Proposed, as support for the clause conditional on assurance
 priority. Whether an institution's assurance is in fact served first, as
 when every submission must be checked before any is ranked, is the
-empirical premise the toy leaves to CLAIM-tmple6cc.
+empirical premise the toy leaves to [CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md).

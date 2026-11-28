@@ -43,7 +43,7 @@ summary: >-
   originating and receiving perspectives, organizational levels, contexts
   and categories of communication; its preservation within one
   relationship does not establish its preservation elsewhere." Its grounds
-  are two studies A cites, not read (LIT-tmpnyabv, LIT-tmpzzsgq). The
+  are two studies A cites, not read ([LIT-tmpnyabv](../literature.d/LIT-tmpnyabv.md), [LIT-tmpzzsgq](../literature.d/LIT-tmpzzsgq.md)). The
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
@@ -54,7 +54,7 @@ summary: >-
 
 ## The claim
 
-Edmondson's construct (LIT-1220, read in NOTE-1404) is "a shared belief
+Edmondson's construct ([LIT-1220](../literature.d/LIT-1220.md), read in [NOTE-1404](../notes.d/NOTE-1404.md)) is "a shared belief
 held by members of a team that the team is safe for interpersonal risk
 taking". A14 §4 indexes it instead "to: The originating perspective. The
 receiving perspective. The type of communication. The context of the
@@ -79,7 +79,7 @@ of revising its ends."
 
 ## The evidence A gives, and what it says
 
-- **Bienefeld and Grote** (LIT-tmpnyabv, not read). A14 §3 reads it as
+- **Bienefeld and Grote** ([LIT-tmpnyabv](../literature.d/LIT-tmpnyabv.md), not read). A14 §3 reads it as
   showing that safety "does not necessarily generalize from one
   organizational level or relationship to another". The abstract as
   OpenAlex indexes it, checked 2026-11-28, says more: in 1,490 aircrew
@@ -96,7 +96,7 @@ of revising its ends."
   across the boundary. A16 §10: "Local safety can therefore sometimes
   provide resources for communication across less supportive
   organizational environments."
-- **Fyhn and colleagues** (LIT-tmpzzsgq, not read): "the distribution and
+- **Fyhn and colleagues** ([LIT-tmpzzsgq](../literature.d/LIT-tmpzzsgq.md), not read): "the distribution and
   sharedness of psychological safety perceptions mattered for team
   performance, not merely their average level", in 1,149 members of 160
   management teams.
@@ -104,11 +104,11 @@ of revising its ends."
 ## How it stands to the record
 
 - The kinds of message that run from operational questions to challenges
-  to authority are CLAIM-tmpt6543's subject.
-- Safety is the condition of CLAIM-403's first stage, admission; the
+  to authority are [CLAIM-tmpt6543](CLAIM-tmpt6543.md)'s subject.
+- Safety is the condition of [CLAIM-403](CLAIM-403.md)'s first stage, admission; the
   directed index says admission can be open on one edge and shut on the
   next.
-- LEAD-tmpc2oso is the test A proposes.
+- [LEAD-tmpc2oso](../leads.d/LEAD-tmpc2oso.md) is the test A proposes.
 
 ## What it does not say
 

@@ -28,7 +28,7 @@ line:
 - formal-apparatus
 - scholarly-publishing
 summary: >-
-  A gap fill (ADR-137, the model's reading) for A18 §13 of the exchange
+  A gap fill ([ADR-137](../decisions.d/ADR-137.md), the model's reading) for A18 §13 of the exchange
   "Explain Questions Answer Game" (ChatGPT, 2026-11-28), whose figure
   stipulates "QA receives budget priority" and whose text concludes: "The
   model reveals a possible crowding-out mechanism. As production expands,
@@ -55,11 +55,11 @@ fB/8), coverage = min(1, fB/(8aN)), positive for every N and falling as 1/N.
 
 ## What it changes
 
-CLAIM-tmple6cc's crowding-out clause, that assurance takes an increasing portion of
+[CLAIM-tmple6cc](CLAIM-tmple6cc.md)'s crowding-out clause, that assurance takes an increasing portion of
 the budget, is true in the model because the model gives assurance
 priority. What any fixed budget gives is dilution: per-candidate richer
 appraisal falls as production grows, whatever the allocation. The two
 predict differently: under priority, an institution's richer appraisal
 stops at a volume threshold; under dilution it thins smoothly. Which holds
-of conference reviewing or code review is empirical. ARG-tmp4jnoo records the
+of conference reviewing or code review is empirical. [ARG-tmp4jnoo](../arguments.d/ARG-tmp4jnoo.md) records the
 support judgement.

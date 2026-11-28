@@ -40,8 +40,8 @@ summary: >-
   ("The zero-affect equilibrium becomes unstable when k>0.2"), and adds
   that "persistence by itself is insufficient to establish collective
   agency"; A24 §12, after the owner's U13, lists what else persistence can
-  be. QUESTION-063 and CASE-333 hold the identification problem for
-  synchrony under a shared drive, and CLAIM-1310 the threshold for a
+  be. [QUESTION-063](../questions.d/QUESTION-063.md) and [CASE-333](../cases.d/CASE-333.md) hold the identification problem for
+  synchrony under a shared drive, and [CLAIM-1310](CLAIM-1310.md) the threshold for a
   transient seed; this is their affective instance with a hub as the
   drive. The threshold was checked by the assistant (Claude, in this
   session). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
@@ -73,8 +73,8 @@ individual dispositions, residual exposure, continued authority or genuinely
 self-maintaining collective organization." The model's own persistence comes
 from coupling; a model with k = 0 and a slowly decaying individual term
 (0.8 replaced by a value near 1) persists for long after withdrawal too. That
-is CASE-333's lesson for oscillators: a shared drive hides the architecture,
+is [CASE-333](../cases.d/CASE-333.md)'s lesson for oscillators: a shared drive hides the architecture,
 and only perturbation and withdrawal of the couplings separate it. A24 §12's
 probes (suppress communication between communities; withdraw the curator's
 authority while keeping exposure; interrupt and watch resumption) are
-LEAD-tmpu96ro's.
+[LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md)'s.

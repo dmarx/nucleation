@@ -45,16 +45,16 @@ statement: >-
   arrangement is just or sustainable
 summary: >-
   A20 §§13–14 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
-  2026-11-28), on the owner's U12. It rests on CLAIM-713 (moral commitment
+  2026-11-28), on the owner's U12. It rests on [CLAIM-713](CLAIM-713.md) (moral commitment
   is an exploitable resource, the burden falling hardest on the most
   conscientious), whose cost A20 itemizes by stage of correction
-  (TERM-085), and adds the hypothesis that the burden used up is the
+  ([TERM-085](../terms.d/TERM-085.md)), and adds the hypothesis that the burden used up is the
   organization's corrective capacity, "burnout as the depletion of
   corrective capacity", which A does not reduce burnout to. The wording is
   A's (ChatGPT, in the exchange "Hyper Palatable Foods Explained");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 CLAIM-tmpmrtjn CLAIM-tmp1h9gx CLAIM-tmpfdw8i — Proposed; the held claim it rests on, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-713 CLAIM-tmpfdw8i — Proposed; the held claim it rests on, and entries filed from the same exchange -->
 
 # CLAIM-tmp8yofo: Displaced corrective burdens can deplete the capacity by which a whole corrects itself
 
@@ -72,7 +72,7 @@ A20 §13:
 "A whole might impose all four burdens on the same constituent. … The
 organization benefits from the employee's work twice: first through their
 ordinary contribution, and then through their unpaid work correcting the
-arrangements under which that contribution occurs." With CLAIM-713:
+arrangements under which that contribution occurs." With [CLAIM-713](CLAIM-713.md):
 "**Affective governance can selectively recruit the moral commitments of
 constituents while displacing the costs of acting upon those commitments
 back onto them.** … An organization may remain adaptive precisely because
@@ -91,10 +91,10 @@ capacities that its prevailing arrangements do not adequately reproduce."
 
 ## On the record
 
-CLAIM-713 holds the exploitation. The four burdens are the stages of
-correctability (TERM-085, from detection to execution) priced by bearer.
+[CLAIM-713](CLAIM-713.md) holds the exploitation. The four burdens are the stages of
+correctability ([TERM-085](../terms.d/TERM-085.md), from detection to execution) priced by bearer.
 The claim's own content is the depletion: what is used up is the
 organization's capacity to correct itself, and the selection is against
-the dispositions that capacity needs, the same loss CLAIM-tmpfdw8i
+the dispositions that capacity needs, the same loss [CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md)
 describes when it comes by suppression. A20 offers no evidence and its
 figure is "conceptual trajectories, not empirical burnout data".

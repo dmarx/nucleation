@@ -22,7 +22,7 @@ summary: >-
   shared perspective apart, and "A more revealing intervention would
   introduce a contribution that departs from the community's established
   selections", which "offers a new experimental setting for the existing
-  rivalry between TERM-148 and TERM-149". A adds the condition that makes
+  rivalry between [TERM-148](../terms.d/TERM-148.md) and [TERM-149](../terms.d/TERM-149.md)". A adds the condition that makes
   it a test: "we would need an independent way to establish warrant or
   criterion revision rather than reading these properties off
   popularity." Stage idea. The wording is A's (ChatGPT, in the exchange
@@ -43,7 +43,7 @@ A28 §10 (https://chatgpt.com/share/6b0b4302-d914-83ea-a591-77a10c9f6ff2):
 | Warranted deviations spread while unwarranted ones disappear | Evidence-sensitive shared evaluative organization |
 | Deviation transforms the community's evaluative criteria | Reflexive developmental organization |
 
-TERM-148 (restorative) predicts the first row and TERM-149 (evidential) the
+[TERM-148](../terms.d/TERM-148.md) (restorative) predicts the first row and [TERM-149](../terms.d/TERM-149.md) (evidential) the
 third; the second is neither (correlated responses), and the fourth goes past
 both.
 

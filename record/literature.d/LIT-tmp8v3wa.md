@@ -16,7 +16,7 @@ published: '2016-10-14'
 doi: '10.1111/peps.12183'
 first_author: 'Frazier'
 summary: >-
-  The meta-analysis A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 136 independent samples, over 22,000 individuals and nearly 5,000 groups, for positive associations of psychological safety with learning behaviour, information sharing, task performance and citizenship behaviour. Background for the record's reading of Edmondson (LIT-1220, NOTE-1404). Unverified until read.
+  The meta-analysis A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 136 independent samples, over 22,000 individuals and nearly 5,000 groups, for positive associations of psychological safety with learning behaviour, information sharing, task performance and citizenship behaviour. Background for the record's reading of Edmondson ([LIT-1220](LIT-1220.md), [NOTE-1404](../notes.d/NOTE-1404.md)). Unverified until read.
 ---
 
 
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The meta-analysis A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 136 independent samples, over 22,000 individuals and nearly 5,000 groups, for positive associations of psychological safety with learning behaviour, information sharing, task performance and citizenship behaviour. Background for the record's reading of Edmondson (LIT-1220, NOTE-1404). Unverified until read.
+Deferred. The meta-analysis A14 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 136 independent samples, over 22,000 individuals and nearly 5,000 groups, for positive associations of psychological safety with learning behaviour, information sharing, task performance and citizenship behaviour. Background for the record's reading of Edmondson ([LIT-1220](LIT-1220.md), [NOTE-1404](../notes.d/NOTE-1404.md)). Unverified until read.

@@ -24,10 +24,10 @@ summary: >-
   "Compassion would involve an organization becoming potentiated toward
   actions that might relieve another perspective's suffering", mapped onto
   the record's Frijda-style account of affect as concern-relative action
-  readiness (CLAIM-039); A12 Part IV, candidate 3: "rather than merely
+  readiness ([CLAIM-039](../claims.d/CLAIM-039.md)); A12 Part IV, candidate 3: "rather than merely
   terminating its communication or its consequences for the receiving
   organization". The record holds functional affect in corporations
-  (CLAIM-039, CLAIM-432) and no term for compassion. The wording is A's
+  ([CLAIM-039](../claims.d/CLAIM-039.md), [CLAIM-432](../claims.d/CLAIM-432.md)) and no term for compassion. The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
@@ -40,7 +40,7 @@ summary: >-
 
 A10 §3 takes the psychological characterization, "recognition of
 suffering, concern for the sufferer and a motivation to alleviate that
-suffering", from Goetz, Keltner and Simon-Thomas (LIT-tmp5dwvw, not read),
+suffering", from Goetz, Keltner and Simon-Thomas ([LIT-tmp5dwvw](../literature.d/LIT-tmp5dwvw.md), not read),
 and two qualifications: compassion "does not require actually succeeding in
 alleviating suffering. Nor does it necessarily require overt action", and
 "the originating and receiving perspectives can have entirely different
@@ -75,19 +75,19 @@ organization they constitute."
 
 ## How it stands to the record
 
-- Organization C is CLAIM-432's "threat without remorse": harm to others
+- Organization C is [CLAIM-432](../claims.d/CLAIM-432.md)'s "threat without remorse": harm to others
   gains precedence "only when a regulator or a market turns it into a
-  threat to the corporation's concerns", and CLAIM-432's remedy, redesigning
+  threat to the corporation's concerns", and [CLAIM-432](../claims.d/CLAIM-432.md)'s remedy, redesigning
   the corporation's concerns and not its members' characters, is A's
   institutionalized care.
-- Whether D can be told from C at all is CLAIM-431's challenge, which A12
-  §16's probe (LEAD-tmp4rwtn) takes up.
-- Its place among the other other-oriented relations is CLAIM-tmpug2kj.
+- Whether D can be told from C at all is [CLAIM-431](../claims.d/CLAIM-431.md)'s challenge, which A12
+  §16's probe ([LEAD-tmp4rwtn](../leads.d/LEAD-tmp4rwtn.md)) takes up.
+- Its place among the other other-oriented relations is [CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md).
 
 ## Distinctions
 
-From self-oriented regulation of another's distress (TERM-tmpy7ilr), the
-neighbour Singer and Klimecki (LIT-tmpgm84z, not read) call empathic
-distress: DISTINCTION-tmpjofn1. Gallagher, Raffone and Aglioti's pattern
-theory (LIT-tmp7a7vk, not read) is A's suggested reading for its
+From self-oriented regulation of another's distress ([TERM-tmpy7ilr](TERM-tmpy7ilr.md)), the
+neighbour Singer and Klimecki ([LIT-tmpgm84z](../literature.d/LIT-tmpgm84z.md), not read) call empathic
+distress: [DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md). Gallagher, Raffone and Aglioti's pattern
+theory ([LIT-tmp7a7vk](../literature.d/LIT-tmp7a7vk.md), not read) is A's suggested reading for its
 components.

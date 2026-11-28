@@ -16,7 +16,7 @@ published: '2023-01-23'
 doi: '10.1146/annurev-orgpsych-120920-054654'
 first_author: 'Morrison'
 summary: >-
-  The review A14 §6 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for silence from fear and silence from futility and the norms that reproduce silence, and A16 §1 for evidence that even explanations for not implementing a suggestion affect whether employees speak up again. A ranks it among its three priority readings. It is the main ground A gives for CLAIM-tmp37qi2 and bears on CLAIM-tmpx4v58. Unverified until read.
+  The review A14 §6 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for silence from fear and silence from futility and the norms that reproduce silence, and A16 §1 for evidence that even explanations for not implementing a suggestion affect whether employees speak up again. A ranks it among its three priority readings. It is the main ground A gives for [CLAIM-tmp37qi2](../claims.d/CLAIM-tmp37qi2.md) and bears on [CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp37qi2 CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The review A14 §6 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for silence from fear and silence from futility and the norms that reproduce silence, and A16 §1 for evidence that even explanations for not implementing a suggestion affect whether employees speak up again. A ranks it among its three priority readings. It is the main ground A gives for CLAIM-tmp37qi2 and bears on CLAIM-tmpx4v58. Unverified until read.
+Deferred. The review A14 §6 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for silence from fear and silence from futility and the norms that reproduce silence, and A16 §1 for evidence that even explanations for not implementing a suggestion affect whether employees speak up again. A ranks it among its three priority readings. It is the main ground A gives for [CLAIM-tmp37qi2](../claims.d/CLAIM-tmp37qi2.md) and bears on [CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md). Unverified until read.

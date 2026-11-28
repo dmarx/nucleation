@@ -308,11 +308,11 @@ claim, "regulatory arrangements whose interventions transform the
 conditions that subsequently justify their continuation", and proposes "a
 related organizational form: A regulatory process can acquire practical
 indispensability partly through its own consequences for the organization
-requiring regulation" (CLAIM-tmpojysa, A's). It is this claim's "threat
+requiring regulation" ([CLAIM-tmpojysa](CLAIM-tmpojysa.md), A's). It is this claim's "threat
 environment" clause with pursuit in place of protection: the activity
 raises the demand it relieves. That is an analogy, not evidence for this
 claim; the new claim's defeater includes the objection that it adds nothing
 to this one. A31 of the exchange "Explain Questions Answer Game" (same day)
 makes the family explicit, anxiety beside addiction, as "a productive
 generalization" of this claim; that is filed from the other exchange. The
-account of addiction it belongs to is CLAIM-tmpoj45s.
+account of addiction it belongs to is [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md).

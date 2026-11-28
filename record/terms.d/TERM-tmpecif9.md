@@ -20,8 +20,8 @@ summary: >-
   Game" (ChatGPT, 2026-11-28), "a form of consumption that drives
   additional consumption of selected output classes", with A9 §§3–5's
   formalization as a reweighting over the available population. Its job:
-  to keep curation apart from quality assurance (TERM-tmpvccfp), which
-  sets what is available (DISTINCTION-tmprzhyk), and from the record's own
+  to keep curation apart from quality assurance ([TERM-tmpvccfp](TERM-tmpvccfp.md)), which
+  sets what is available ([DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)), and from the record's own
   sense of curation, the journal of filing (the curation.d entries), which
   is not this concept. The wording is the filing's; adopting it is the
   owner's call.
@@ -49,8 +49,8 @@ An activity is curation when it
 It lets the record say that a recommender, a critic or a conference's
 selection of papers is a consumer whose consumption has effects on
 others, and keep that apart from a producer's or editor's filtering of
-what is released, which is quality assurance (TERM-tmpvccfp,
-DISTINCTION-tmprzhyk).
+what is released, which is quality assurance ([TERM-tmpvccfp](TERM-tmpvccfp.md),
+[DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)).
 
 ## Not to be confused with
 

@@ -25,11 +25,11 @@ illustrates:
 summary: >-
   A16 §15 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), "Toward a computational account", on the owner's U10: a
-  "minimal recursive system", built on CLAIM-550's activation threshold,
+  "minimal recursive system", built on [CLAIM-550](../claims.d/CLAIM-550.md)'s activation threshold,
   with an interactive widget whose code fixes the parameters stated here
   and offers three presets, responsive, punitive, and safe but ineffectual.
   A labels it "Illustrative dynamical model, not calibrated to empirical
-  data". The model is A's; what it shows when run is CLAIM-tmpq93ug.
+  data". The model is A's; what it shows when run is [CLAIM-tmpq93ug](../claims.d/CLAIM-tmpq93ug.md).
 ---
 
 <!-- inactive-ok-file: ARG-tmpwtl6p CLAIM-tmpq93ug — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -39,7 +39,7 @@ summary: >-
 ## The construction
 
 A16 §15 in general form: readiness z_i(t) = b_i(c_t) + α_i(c_t)d_i(t),
-"This follows the form of CLAIM-550"; threshold
+"This follows the form of [CLAIM-550](../claims.d/CLAIM-550.md)"; threshold
 θ_ij(t) = θ_i⁰ + λ_i r_ij(t) − μ_i e_ij(t), "where r_ij represents
 anticipated risk and e_ij represents expected impact"; probability
 p_ij(t) = σ(κ_i[z_i(t) − θ_ij(t)]); and exponential updating of r and e
@@ -64,5 +64,5 @@ exhibit genuine hysteresis, multiple attractors or discontinuous
 transitions would need to be established through a more complete model
 rather than assumed from this demonstration."
 
-What the widget's model does show, run, is CLAIM-tmpq93ug; the inference
-from it to slow recovery is ARG-tmpwtl6p.
+What the widget's model does show, run, is [CLAIM-tmpq93ug](../claims.d/CLAIM-tmpq93ug.md); the inference
+from it to slow recovery is [ARG-tmpwtl6p](../arguments.d/ARG-tmpwtl6p.md).

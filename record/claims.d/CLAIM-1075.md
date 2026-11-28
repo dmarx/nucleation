@@ -143,15 +143,15 @@ Two applications, both A's and Proposed, both citing this claim correctly.
   "may penalize precisely the communications that would reveal when
   interruption is warranted", so that fluency becomes self-immunizing, and
   psychological safety "can protect the organizational interruptibility
-  required for adaptive flow-regulation" (CLAIM-tmpj8qhk, which rests on
+  required for adaptive flow-regulation" ([CLAIM-tmpj8qhk](CLAIM-tmpj8qhk.md), which rests on
   this claim). A20 §4 adds that what the whole counts as an interruption
-  may be a member's attempt at regulation (CLAIM-tmpcyu83). A20's name for
+  may be a member's attempt at regulation ([CLAIM-tmpcyu83](CLAIM-tmpcyu83.md)). A20's name for
   flow that keeps its members' capacity to interrupt it is contestable
-  fluency (TERM-tmpjsjd1).
+  fluency ([TERM-tmpjsjd1](../terms.d/TERM-tmpjsjd1.md)).
 - **A22 §8**, on addiction: "The capacity to enter an absorbed state is
   different from the capacity to regulate entry, persistence, interruption
   and recovery. Addiction may involve an impairment of the latter even when
-  the former remains highly developed" (CLAIM-tmphf51l).
+  the former remains highly developed" ([CLAIM-tmphf51l](CLAIM-tmphf51l.md)).
 
 Both carry the claim's distinction beyond inquiry, to organizations and to
 persons; neither is evidence for it.

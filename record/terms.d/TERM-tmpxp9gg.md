@@ -26,10 +26,10 @@ summary: >-
   general form of which hyper-palatability is A's instance. A9 §15 lists
   it among "working concepts introduced here" whose novelty "has not been
   established through a comprehensive literature review". The record has
-  authority capture as one of CLAIM-349's four regime classes, governing an
-  organization through its evidence or criteria (CLAIM-404), and origin
-  apart from self-governance (CLAIM-661), but no term for capture through
-  affective architecture. The job it does: it names what CLAIM-tmp4l9z2
+  authority capture as one of [CLAIM-349](../claims.d/CLAIM-349.md)'s four regime classes, governing an
+  organization through its evidence or criteria ([CLAIM-404](../claims.d/CLAIM-404.md)), and origin
+  apart from self-governance ([CLAIM-661](../claims.d/CLAIM-661.md)), but no term for capture through
+  affective architecture. The job it does: it names what [CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md)
   states for one mechanism, with the six mechanisms kept apart. The
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
@@ -59,19 +59,19 @@ independently specified concerns of the affected organization."
 "The last mechanism is especially consequential": "Through repeated
 interactions and learning, it might modify the organization that
 determines subsequent affective states." Architecture is
-CLAIM-tmpsyvwo's sense.
+[CLAIM-tmpsyvwo](../claims.d/CLAIM-tmpsyvwo.md)'s sense.
 
 ## The job it does
 
 It names a route the record's will-organization line holds in other
 forms, and fixes it to affect:
 
-- **Authority capture** is one of CLAIM-349's four regime classes; here it
+- **Authority capture** is one of [CLAIM-349](../claims.d/CLAIM-349.md)'s four regime classes; here it
   is one mechanism of six.
-- **Evaluative capture** is CLAIM-404's second route, governing an
+- **Evaluative capture** is [CLAIM-404](../claims.d/CLAIM-404.md)'s second route, governing an
   organization through the criteria by which it weighs evidence; threshold
-  modification is CLAIM-550's raised threshold.
-- **Architectural capture** is a learned change in CLAIM-443's prior over
+  modification is [CLAIM-550](../claims.d/CLAIM-550.md)'s raised threshold.
+- **Architectural capture** is a learned change in [CLAIM-443](../claims.d/CLAIM-443.md)'s prior over
   who governs.
 
 "Independently specified concerns" does the normative work and is what an
@@ -80,7 +80,7 @@ application must supply; without it every change of disposition counts.
 ## What it is not
 
 - **Not defined by origin.** A9: "the origin of an influence does not
-  determine whether it constitutes capture" (CLAIM-661). "An external
+  determine whether it constitutes capture" ([CLAIM-661](../claims.d/CLAIM-661.md)). "An external
   influence can support self-governance. An internally originating process
   can undermine it."
 - **Not deception.** A5 §7: "A signal can be entirely accurate about what

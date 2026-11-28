@@ -42,9 +42,9 @@ summary: >-
   understood, in some cases, as the reactivation of a dormant
   organizational regime rather than the formation of an entirely new
   one." A appeals to "the record's broader characterization of
-  persistence as a capacity for reinstatement", which is CLAIM-287 (and
-  CLAIM-421, ceased enactment need not lose a perspective); A names no
-  code. QUESTION-045 holds the individual-scale lock-in question. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  persistence as a capacity for reinstatement", which is [CLAIM-287](CLAIM-287.md) (and
+  [CLAIM-421](CLAIM-421.md), ceased enactment need not lose a perspective); A names no
+  code. [QUESTION-045](../questions.d/QUESTION-045.md) holds the individual-scale lock-in question. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 complements:
 - CLAIM-tmpoj45s
 ---
@@ -66,10 +66,10 @@ Reencountering the feed can rapidly reactivate characteristic dispositions."
 
 ## What it rests on
 
-CLAIM-287: what persists through inactivity is the capacity to reinstate an
-organization, not its running. CLAIM-421: ceased enactment need not lose a
+[CLAIM-287](CLAIM-287.md): what persists through inactivity is the capacity to reinstate an
+organization, not its running. [CLAIM-421](CLAIM-421.md): ceased enactment need not lose a
 perspective. This claim locates part of that capacity in an external memory,
-and specifically in a feed (TERM-tmpe1umo), which needs no record of how the
-regime formed to reinstate it (DISTINCTION-tmpz91qv). It bears on
-QUESTION-045, whose regime is kept by behaviour that blocks its own
+and specifically in a feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)), which needs no record of how the
+regime formed to reinstate it ([DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)). It bears on
+[QUESTION-045](../questions.d/QUESTION-045.md), whose regime is kept by behaviour that blocks its own
 disconfirmation; the external half here is kept by the network.

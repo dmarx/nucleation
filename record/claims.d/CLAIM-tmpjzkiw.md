@@ -33,7 +33,7 @@ statement: >-
   can converge on a dysfunctional division of labour
 summary: >-
   A5 §4 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), making the owner's U3 (CLAIM-tmpf63mn) a strategic game:
+  2026-11-28), making the owner's U3 ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)) a strategic game:
   C_P(v) = c_g + v against C_system(v) = c_g + v + R(v) + H(v). The step
   from the costs to under-verification is the textbook externality
   argument and needs R and H to fall in v, which A5 assumes. A5's
@@ -69,4 +69,4 @@ about 18%, is right (2/8 and 13/11). The numbers are stipulated.
 
 That the producer's choice is wrong for the producer. It is the
 organization's loss; whether the producer bears any of it later (through
-reputation, or the trust of CLAIM-tmpe8jb6) is outside the model.
+reputation, or the trust of [CLAIM-tmpe8jb6](CLAIM-tmpe8jb6.md)) is outside the model.

@@ -323,7 +323,7 @@ into four, primary, epistemic, contestation and corrective, all of which a
 whole can place on one member. §14 adds a hypothesis: the repeated
 displacement "may deplete the capacities upon which the organization relies
 for self-correction", as the most conscientious withdraw, adapt or leave.
-Both are CLAIM-tmp8yofo, A's, which rests on this claim. A20 adds no evidence
+Both are [CLAIM-tmp8yofo](CLAIM-tmp8yofo.md), A's, which rests on this claim. A20 adds no evidence
 for this claim; it extends its consequence from the member to the
 organization. The cross-level form, a whole fluent because its parts bear
-the cost, is CLAIM-tmp1h9gx.
+the cost, is [CLAIM-tmp1h9gx](CLAIM-tmp1h9gx.md).

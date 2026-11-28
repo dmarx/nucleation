@@ -45,7 +45,7 @@ summary: >-
   salient to the receiver. It develops the receiver's capacity for that
   kind of salience"; "The propagation of taste can increase affective
   differentiation rather than affective convergence." A20 §12 offers it as
-  "productive pressure" on CLAIM-tmps1h34 (which A cites by its code on main). The wording is A's (ChatGPT, in the exchange "Explain
+  "productive pressure" on [CLAIM-tmps1h34](CLAIM-tmps1h34.md) (which A cites by its code on main). The wording is A's (ChatGPT, in the exchange "Explain
   Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmp8kk5p CLAIM-tmps1h34 THEORY-126 THEORY-1286 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
@@ -61,7 +61,7 @@ musical performances without understanding your criteria. Alternatively,
 through interacting with you, I might develop a previously absent
 capacity to appreciate musical structure."
 
-A20 §3, on THEORY-1286 (Massumi: affect is reactivated, not transmitted,
+A20 §3, on [THEORY-1286](../theory.d/THEORY-1286.md) (Massumi: affect is reactivated, not transmitted,
 and bodies cued by one event are attuned to it differentially): "The
 recommendation can be transmitted. The curator's account of their
 appraisal can be transmitted. But the receiver's affective response must be
@@ -87,15 +87,15 @@ an evaluative capability.
 
 ## How it stands to the record
 
-- CLAIM-tmps1h34 (the owner's, 2026-11-26; Proposed, alternative D of
-  QUESTION-544) makes an emotion the communication of affect as a claim
+- [CLAIM-tmps1h34](CLAIM-tmps1h34.md) (the owner's, 2026-11-26; Proposed, alternative D of
+  [QUESTION-544](../questions.d/QUESTION-544.md)) makes an emotion the communication of affect as a claim
   to precedence. This claim says a claim can seek more than present
   precedence. A20 notes it builds on that alternative "rather than
   assuming that the inquiry has settled it".
-- THEORY-123 (moods spread by contagion) and THEORY-126 (collective
+- [THEORY-123](../theory.d/THEORY-123.md) (moods spread by contagion) and [THEORY-126](../theory.d/THEORY-126.md) (collective
   emotion as convergence) hold the convergent mechanisms this claim sets
   beside education.
-- CLAIM-tmp8kk5p is the curatorial case.
+- [CLAIM-tmp8kk5p](CLAIM-tmp8kk5p.md) is the curatorial case.
 - A20 §13 concedes: "We also still need an independent criterion
   distinguishing the propagation of specifically affective evaluative
   capabilities from the propagation of evaluative capabilities in general."

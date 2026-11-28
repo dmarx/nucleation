@@ -16,7 +16,7 @@ published: '2022-09-27'
 doi: '10.1111/apps.12432'
 first_author: 'Liu'
 summary: >-
-  The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, an experiment and a two-wave field study, for humble versus abusive leader responses conditioning subsequent voice through psychological safety: evidence A gives that a response to voice changes later voice (CLAIM-tmpx4v58). Unverified until read.
+  The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, an experiment and a two-wave field study, for humble versus abusive leader responses conditioning subsequent voice through psychological safety: evidence A gives that a response to voice changes later voice ([CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md)). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, an experiment and a two-wave field study, for humble versus abusive leader responses conditioning subsequent voice through psychological safety: evidence A gives that a response to voice changes later voice (CLAIM-tmpx4v58). Unverified until read.
+Deferred. The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, an experiment and a two-wave field study, for humble versus abusive leader responses conditioning subsequent voice through psychological safety: evidence A gives that a response to voice changes later voice ([CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md)). Unverified until read.

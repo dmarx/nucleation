@@ -33,7 +33,7 @@ line:
 - formal-apparatus
 summary: >-
   The assistant's check of A16 §15 of the exchange "Hyper Palatable Foods
-  Explained" (ChatGPT, 2026-11-28), CASE-tmpwq77a, under ADR-137's rule for
+  Explained" (ChatGPT, 2026-11-28), [CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md), under [ADR-137](../decisions.d/ADR-137.md)'s rule for
   a model's reading: are the numbers right and does each parameter mean
   what the conclusion takes it to mean. Run with python3 -I
   scratch/formal/recursive_voice_model_check.py. It fills the gap between
@@ -50,7 +50,7 @@ summary: >-
 ## The check
 
 scratch/formal/recursive_voice_model_check.py transcribes the widget's
-update (CASE-tmpwq77a) and runs it. Its output, 2026-11-28:
+update ([CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md)) and runs it. Its output, 2026-11-28:
 
 1. **Presets after 24 opportunities, learning rate 0.25.** Responsive:
    r = 0.10, e = 0.85, d = 0.30, p = 0.89. Punitive: r = 0.85, e = 0.15,
@@ -89,9 +89,9 @@ update (CASE-tmpwq77a) and runs it. Its output, 2026-11-28:
 
 - **A16 §7's reading** of the model as slowing recovery is right in sign
   and transient in kind; whether a lasting loss follows suppression is
-  CLAIM-tmpfdw8i's question, which this model does not reach
-  (ARG-tmpwtl6p).
-- **CLAIM-tmp37qi2**, silence from futility as separate from silence from
+  [CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md)'s question, which this model does not reach
+  ([ARG-tmpwtl6p](../arguments.d/ARG-tmpwtl6p.md)).
+- **[CLAIM-tmp37qi2](CLAIM-tmp37qi2.md)**, silence from futility as separate from silence from
   fear: the exchange's own model does not represent the second route, and
   shows the opposite. That bears on the model as a representation of the
   claim, not on the claim: a model in which low expected impact raised the

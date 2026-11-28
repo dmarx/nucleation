@@ -16,7 +16,7 @@ published: '2006-09'
 doi: '10.2189/asqu.51.3.451'
 first_author: 'Gibson'
 summary: >-
-  The study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) calls "one of the most directly relevant studies of psychological safety in geographically distributed organizations": four dimensions of virtuality, interviews with 177 members of 14 teams and a study of 266 members of 56 aerospace design teams, with evidence that "a psychologically safe communication climate can mitigate several of the obstacles to innovation associated with virtuality". A ranks it among its three priority readings. It bears on CLAIM-tmp9q4q1 and LEAD-tmpc2oso. Unverified until read.
+  The study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) calls "one of the most directly relevant studies of psychological safety in geographically distributed organizations": four dimensions of virtuality, interviews with 177 members of 14 teams and a study of 266 members of 56 aerospace design teams, with evidence that "a psychologically safe communication climate can mitigate several of the obstacles to innovation associated with virtuality". A ranks it among its three priority readings. It bears on [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md) and [LEAD-tmpc2oso](../leads.d/LEAD-tmpc2oso.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp9q4q1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) calls "one of the most directly relevant studies of psychological safety in geographically distributed organizations": four dimensions of virtuality, interviews with 177 members of 14 teams and a study of 266 members of 56 aerospace design teams, with evidence that "a psychologically safe communication climate can mitigate several of the obstacles to innovation associated with virtuality". A ranks it among its three priority readings. It bears on CLAIM-tmp9q4q1 and LEAD-tmpc2oso. Unverified until read.
+Deferred. The study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) calls "one of the most directly relevant studies of psychological safety in geographically distributed organizations": four dimensions of virtuality, interviews with 177 members of 14 teams and a study of 266 members of 56 aerospace design teams, with evidence that "a psychologically safe communication climate can mitigate several of the obstacles to innovation associated with virtuality". A ranks it among its three priority readings. It bears on [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md) and [LEAD-tmpc2oso](../leads.d/LEAD-tmpc2oso.md). Unverified until read.

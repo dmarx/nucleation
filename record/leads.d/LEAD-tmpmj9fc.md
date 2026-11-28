@@ -22,8 +22,8 @@ summary: >-
   engagement-based curation increasingly select outputs with high
   acquisition propensity relative to their independently evaluated
   epistemic usefulness?" A states the hypothesis and no design. Stage
-  idea. It would test CLAIM-tmp5s1lk and the part of CLAIM-656 the
-  record's readings leave open (ARG-088). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  idea. It would test [CLAIM-tmp5s1lk](../claims.d/CLAIM-tmp5s1lk.md) and the part of [CLAIM-656](../claims.d/CLAIM-656.md) the
+  record's readings leave open ([ARG-088](../arguments.d/ARG-088.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp5s1lk DISTINCTION-tmp6mbx8 — filed from the same exchange, Proposed, Open or Deferred -->
@@ -35,7 +35,7 @@ summary: >-
 
 A9 §7, verbatim above. Two measures are needed: an output's acquisition
 propensity under a fixed exposure (randomized headline or placement
-tests give one, NOTE-1794's design), and an epistemic usefulness rated
+tests give one, [NOTE-1794](../notes.d/NOTE-1794.md)'s design), and an epistemic usefulness rated
 apart from engagement, by readers' later comprehension or by blind
 expert rating. The prediction is that the ratio rises in what an
 engagement-ranked feed or front page selects, against a control ranked
@@ -44,4 +44,4 @@ otherwise, and rises over time.
 ## What it needs first
 
 An operationalization of usefulness that engagement cannot move, or the
-test measures one side twice (the defeater of DISTINCTION-tmp6mbx8).
+test measures one side twice (the defeater of [DISTINCTION-tmp6mbx8](../distinctions.d/DISTINCTION-tmp6mbx8.md)).

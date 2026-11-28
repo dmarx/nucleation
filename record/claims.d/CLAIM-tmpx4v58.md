@@ -66,14 +66,14 @@ the conditions under which subsequent communications become possible."
 
 A's evidence, none of it read on the record:
 
-- Detert and Burris (LIT-tmpa0o2o): managerial openness associated with
+- Detert and Burris ([LIT-tmpa0o2o](../literature.d/LIT-tmpa0o2o.md)): managerial openness associated with
   voice, mediated by perceived safety, in 3,149 employees and 223 managers;
-- Liu and colleagues (LIT-tmpizdqf): humble against abusive leader
+- Liu and colleagues ([LIT-tmpizdqf](../literature.d/LIT-tmpizdqf.md)): humble against abusive leader
   responses conditioning later voice through safety, in an experiment and a
   two-wave field study;
-- Morrison (LIT-tmpyxe8j): "even explanations for not implementing
+- Morrison ([LIT-tmpyxe8j](../literature.d/LIT-tmpyxe8j.md)): "even explanations for not implementing
   suggestions can influence whether employees subsequently speak up";
-- Nieberle and Fladerer (LIT-tmpg4170), a review of voice's downstream
+- Nieberle and Fladerer ([LIT-tmpg4170](../literature.d/LIT-tmpg4170.md)), a review of voice's downstream
   consequences that names recursive relations as a research direction.
   A16 §16 concedes the point: "The recursive character of voice is already
   an emerging topic in the literature."
@@ -88,16 +88,16 @@ intend the production of collective ignorance."
 
 ## How it stands to the record
 
-- The self-immunizing organization is CLAIM-619's, which A16 §2 cites
+- The self-immunizing organization is [CLAIM-619](CLAIM-619.md)'s, which A16 §2 cites
   accurately: a credible challenge answered by reducing the capacity for
   future challenge, so that absence reads as success. This claim adds the
   dissociation, that the second-order effect is not fixed by the first, so
   that an organization can be responsive to every report it acts on and
-  still be CLAIM-619's.
-- CLAIM-1268, monitoring producing the conformity it records, is the
+  still be [CLAIM-619](CLAIM-619.md)'s.
+- [CLAIM-1268](CLAIM-1268.md), monitoring producing the conformity it records, is the
   same loop run through observation instead of response.
-- What an observer can infer from the resulting counts is CLAIM-tmp0978f.
-- CLAIM-tmpcf3pz, filed from the owner's U11, which took up A16 §3, holds
+- What an observer can infer from the resulting counts is [CLAIM-tmp0978f](CLAIM-tmp0978f.md).
+- [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md), filed from the owner's U11, which took up A16 §3, holds
   the aggregate consequence: responses that change members' disposition to
   speak select which interpretations reach the organization. This claim is
   the single response's two effects, and their independence, which that

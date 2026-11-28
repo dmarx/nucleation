@@ -16,7 +16,7 @@ published: '2024-07-25'
 doi: '10.1007/s10664-024-10512-1'
 first_author: 'Alami'
 summary: >-
-  The 2024 study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for how psychological safety supports quality-related practices in agile software teams, knowledge sharing and collaborative problem solving among them, in a domain where organizations must revise interpretations and detect failures central management cannot anticipate. Background for CLAIM-tmp9q4q1. Unverified until read.
+  The 2024 study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for how psychological safety supports quality-related practices in agile software teams, knowledge sharing and collaborative problem solving among them, in a domain where organizations must revise interpretations and detect failures central management cannot anticipate. Background for [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp9q4q1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The 2024 study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for how psychological safety supports quality-related practices in agile software teams, knowledge sharing and collaborative problem solving among them, in a domain where organizations must revise interpretations and detect failures central management cannot anticipate. Background for CLAIM-tmp9q4q1. Unverified until read.
+Deferred. The 2024 study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for how psychological safety supports quality-related practices in agile software teams, knowledge sharing and collaborative problem solving among them, in a domain where organizations must revise interpretations and detect failures central management cannot anticipate. Background for [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md). Unverified until read.

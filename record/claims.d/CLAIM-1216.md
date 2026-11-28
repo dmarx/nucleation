@@ -111,9 +111,9 @@ formation of a reciprocally maintained contract."
 Two applications, in A's voice. A3 §7: through repeated exchange each
 side stops maintaining what the other reliably supplies, so "The
 expectation of continued supply ... is embodied in what each participant
-has ceased to maintain", "almost exactly" this claim, with CLAIM-1237 for
+has ceased to maintain", "almost exactly" this claim, with [CLAIM-1237](CLAIM-1237.md) for
 the bargaining cost. A5 §5: a reviewer's workflow presupposes the
 author's upstream assurance, and "the implicit contract can be violated
 without any formal rule changing" when LLMs change production
-(CLAIM-tmpe8jb6, on the owner's CLAIM-tmpf63mn). Both apply the claim as
+([CLAIM-tmpe8jb6](CLAIM-tmpe8jb6.md), on the owner's [CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)). Both apply the claim as
 stated.

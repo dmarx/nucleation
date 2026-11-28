@@ -20,9 +20,9 @@ summary: >-
   A9 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), "provisional functional categories, not established
   neuroscientific terms", drawn on the owner's reading of wanting as
-  salience relative to a pursuit process (CLAIM-437). A kind of curation
-  in the owner's sense (TERM-tmpecif9), kept apart from consummatory
-  curation (TERM-tmpjilth) by DISTINCTION-tmp6mbx8. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  salience relative to a pursuit process ([CLAIM-437](../claims.d/CLAIM-437.md)). A kind of curation
+  in the owner's sense ([TERM-tmpecif9](TERM-tmpecif9.md)), kept apart from consummatory
+  curation ([TERM-tmpjilth](TERM-tmpjilth.md)) by [DISTINCTION-tmp6mbx8](../distinctions.d/DISTINCTION-tmp6mbx8.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: TERM-tmpecif9 TERM-tmpjilth DISTINCTION-tmp6mbx8 CLAIM-tmp5s1lk — filed from the same exchange, Proposed, Open or Deferred -->
@@ -41,5 +41,5 @@ endorsement (the motivation to acquire it).
 ## The job it does
 
 It names the half of curation that works on wanting, so that the record
-can say an attention economy optimizes it (CLAIM-tmp5s1lk) while the
-other half, consummatory curation (TERM-tmpjilth), goes unrewarded.
+can say an attention economy optimizes it ([CLAIM-tmp5s1lk](../claims.d/CLAIM-tmp5s1lk.md)) while the
+other half, consummatory curation ([TERM-tmpjilth](TERM-tmpjilth.md)), goes unrewarded.

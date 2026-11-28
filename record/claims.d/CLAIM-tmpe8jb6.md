@@ -37,11 +37,11 @@ statement: >-
   consuming the conditions of its reproduction
 summary: >-
   A5 §§5–6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U3 (CLAIM-tmpf63mn): "assurance capital" and
+  2026-11-28), on the owner's U3 ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)): "assurance capital" and
   "assurance commons" in A5 §12's table. The presupposition is A's
-  application of the record's structural expectations (CLAIM-1216); trust
-  as earned grants is CLAIM-277, and attention as a commons is Crawford's
-  account the record reads (THEORY-1839). "Submitting a paper is
+  application of the record's structural expectations ([CLAIM-1216](CLAIM-1216.md)); trust
+  as earned grants is [CLAIM-277](CLAIM-277.md), and attention as a commons is Crawford's
+  account the record reads ([THEORY-1839](../theory.d/THEORY-1839.md)). "Submitting a paper is
   simultaneously an act of production and an act of consumption." The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
@@ -56,7 +56,7 @@ summary: >-
 has read and understood the artifact", "has already checked
 straightforward correctness conditions", "can explain unexpected
 behavior". "The reviewer's workflow embodies assumptions about the
-producer's behavior", which is CLAIM-1216's structural expectation. "When
+producer's behavior", which is [CLAIM-1216](CLAIM-1216.md)'s structural expectation. "When
 production changes, the implicit contract can be violated without any
 formal rule changing." "Trust therefore functions as a form of
 organizational capital. It amortizes verification costs across repeated
@@ -76,6 +76,6 @@ the conditions of its reproduction."
 ## What it does not say
 
 That pooling is inevitable. Records that tell reliable producers apart
-(provenance, track records, CLAIM-277's earned grants) are what keep the
+(provenance, track records, [CLAIM-277](CLAIM-277.md)'s earned grants) are what keep the
 diligent from paying for the rest; the claim is about what happens
 without them.

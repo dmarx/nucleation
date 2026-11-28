@@ -39,13 +39,13 @@ summary: >-
   cannot substitute for justice or self-governance", with a two-by-two of
   other-oriented concern against constituent authority; Part IV, candidate
   7: "Care does not entail autonomy support". The record holds standing
-  without authority (CLAIM-1320) and cultivation without coercion
-  (CLAIM-680), not this independence. The wording is A's (ChatGPT, in the
+  without authority ([CLAIM-1320](CLAIM-1320.md)) and cultivation without coercion
+  ([CLAIM-680](CLAIM-680.md)), not this independence. The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1320 CLAIM-680 CLAIM-tmpug2kj THEORY-1968 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1320 CLAIM-680 THEORY-1968 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-tmpvdk7o: Concern for a constituent and the constituent's authority vary independently
 
@@ -84,13 +84,13 @@ assimilative.**"
 
 ## How it stands to the record
 
-- CLAIM-1320 holds that standing need not come with direct authority; this
+- [CLAIM-1320](CLAIM-1320.md) holds that standing need not come with direct authority; this
   claim holds that concern need not either, and that authority need not
   come with concern. Together they put concern, standing and authority on
   three axes.
-- CLAIM-680, cultivation and not coercion, is concern enabling as a limit
+- [CLAIM-680](CLAIM-680.md), cultivation and not coercion, is concern enabling as a limit
   on what judged worth licenses.
-- THEORY-1968's ladder of participation, meaningful as it shifts power, is
+- [THEORY-1968](../theory.d/THEORY-1968.md)'s ladder of participation, meaningful as it shifts power, is
   the authority axis for citizens.
 
 ## What it does not say

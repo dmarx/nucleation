@@ -114,4 +114,4 @@ A23 credits to "Nucleation". Unchanged.
 
 <!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-959 CLAIM-960 CLAIM-tmpddker — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
-A12 §13 (ChatGPT) cites this case accurately with CLAIM-959 and CLAIM-960, and extends it by a second factor, whether the person's condition is maintained as a concern within the whole, in a two-by-two filed as CASE-tmpb2jhm (variant_of this case), for CLAIM-tmpddker's thesis that obligations cannot "disappear through affective exclusion". The reading is the assistant's (Claude, in this session). No status change.
+A12 §13 (ChatGPT) cites this case accurately with [CLAIM-959](../claims.d/CLAIM-959.md) and [CLAIM-960](../claims.d/CLAIM-960.md), and extends it by a second factor, whether the person's condition is maintained as a concern within the whole, in a two-by-two filed as [CASE-tmpb2jhm](CASE-tmpb2jhm.md) (variant_of this case), for [CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md)'s thesis that obligations cannot "disappear through affective exclusion". The reading is the assistant's (Claude, in this session). No status change.

@@ -16,7 +16,7 @@ published: '2025-03-20'
 doi: '10.1177/20413866251317929'
 first_author: 'Nieberle'
 summary: >-
-  The review A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as investigating the downstream consequences of voice for voicers, co-workers and managers and identifying "potentially recursive relationships as an important research direction"; A takes it as showing that the recursive character of voice is already an emerging topic, which bears on whether CLAIM-tmpx4v58 adds anything to the literature. Unverified until read.
+  The review A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as investigating the downstream consequences of voice for voicers, co-workers and managers and identifying "potentially recursive relationships as an important research direction"; A takes it as showing that the recursive character of voice is already an emerging topic, which bears on whether [CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md) adds anything to the literature. Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The review A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as investigating the downstream consequences of voice for voicers, co-workers and managers and identifying "potentially recursive relationships as an important research direction"; A takes it as showing that the recursive character of voice is already an emerging topic, which bears on whether CLAIM-tmpx4v58 adds anything to the literature. Unverified until read.
+Deferred. The review A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as investigating the downstream consequences of voice for voicers, co-workers and managers and identifying "potentially recursive relationships as an important research direction"; A takes it as showing that the recursive character of voice is already an emerging topic, which bears on whether [CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md) adds anything to the literature. Unverified until read.

@@ -34,13 +34,13 @@ rests_on:
 summary: >-
   A25 §9 and A28 §8 of the exchange "Explain Questions Answer Game"
   (ChatGPT, 2026-11-28). A25 §9 names the two filters, "Curatorial
-  filtering" and "Resource-bounded sampling"; A28 §8 reads CLAIM-1324
-  (confirmation feedback makes the unbiased state unstable) and CLAIM-341
+  filtering" and "Resource-bounded sampling"; A28 §8 reads [CLAIM-1324](CLAIM-1324.md)
+  (confirmation feedback makes the unbiased state unstable) and [CLAIM-341](CLAIM-341.md)
   (the lucid loop runs judgement to observation) onto the network: "The
   local observer's evidence-selection mechanism is partly realized outside
-  the observer." A says "The threshold from CLAIM-1324 does not
-  automatically carry over"; the assistant's CLAIM-tmp6pbsb derives it.
-  CLAIM-342 (unselected evidence, not action, stops lock-in) says what
+  the observer." A says "The threshold from [CLAIM-1324](CLAIM-1324.md) does not
+  automatically carry over"; the assistant's [CLAIM-tmp6pbsb](CLAIM-tmp6pbsb.md) derives it.
+  [CLAIM-342](CLAIM-342.md) (unselected evidence, not action, stops lock-in) says what
   would break the loop. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmp6pbsb — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
@@ -66,18 +66,18 @@ nodes."
 
 ## Against the held entries
 
-A28 states CLAIM-1324's model correctly: sampling tilted as q(y | ℓ) ∝
+A28 states [CLAIM-1324](CLAIM-1324.md)'s model correctly: sampling tilted as q(y | ℓ) ∝
 p(y)exp(kℓy), and with decay the unbiased state unstable when ak exceeds the
-decay (CLAIM-1324 has the threshold κ = λ/a). CLAIM-341 is the loop, here
-split across nodes. CLAIM-342 gives the remedy in the network form: evidence
+decay ([CLAIM-1324](CLAIM-1324.md) has the threshold κ = λ/a). [CLAIM-341](CLAIM-341.md) is the loop, here
+split across nodes. [CLAIM-342](CLAIM-342.md) gives the remedy in the network form: evidence
 whose arrival does not pass through the interpretations it tests, which in a
 feed network is content whose delivery does not depend on neighbours'
 readings.
 
 ## The threshold
 
-Derived by the assistant in CLAIM-tmp6pbsb: with each node's sample tilted by
+Derived by the assistant in [CLAIM-tmp6pbsb](CLAIM-tmp6pbsb.md): with each node's sample tilted by
 its neighbours' log odds through an influence matrix A, the unbiased state is
-unstable when ak·ρ(A) exceeds the decay, which is CLAIM-1324's threshold when
+unstable when ak·ρ(A) exceeds the decay, which is [CLAIM-1324](CLAIM-1324.md)'s threshold when
 A's rows sum to one; weakly coupled communities can then hold opposite
 readings stably.

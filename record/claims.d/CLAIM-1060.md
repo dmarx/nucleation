@@ -111,8 +111,8 @@ expense of the others. For example, rewarding employees exclusively for
 completed tasks can make the preservation of independent corrective capacity
 unattractive. We might therefore characterize some forms of productive
 friction as investments in future organizational correctability." It reads
-the CLAIM-710 and CLAIM-711 exchange as settling on "maintaining the
+the [CLAIM-710](CLAIM-710.md) and [CLAIM-711](CLAIM-711.md) exchange as settling on "maintaining the
 capacities that friction sometimes realizes", not friction itself. This is
 the claim's own content with a finer division and a mechanism for its
-misallocation; nothing new is filed from it beyond TERM-tmpjsjd1, A20's name
+misallocation; nothing new is filed from it beyond [TERM-tmpjsjd1](../terms.d/TERM-tmpjsjd1.md), A20's name
 for the capacities kept.

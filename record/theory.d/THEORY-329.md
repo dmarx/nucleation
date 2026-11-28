@@ -152,5 +152,5 @@ as a candidate resharing function q_i(x) = Q_i(f(x)) for the feed model:
 "The study supplies candidate properties associated with differential
 recirculation, not measurements of readers' affective states." That keeps
 content sentiment, experienced emotion and readiness apart, as
-CLAIM-tmpwrata requires. Named in LEAD-tmpu96ro's first stage. Background,
+[CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md) requires. Named in [LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md)'s first stage. Background,
 no change.

@@ -52,17 +52,17 @@ summary: >-
   2026-11-28), on the owner's U11, which asks A to "double click on" A16
   §3's heading "Affective governance produces epistemic selection
   pressures", and A18's first two candidate claims. A generalizes Holman
-  and Bruner's industrial selection (THEORY-146), where funding, not
+  and Bruner's industrial selection ([THEORY-146](../theory.d/THEORY-146.md)), where funding, not
   persuasion, biases honest researchers, from material to affective
   consequences. The record holds the funding model, silence inflating a
-  minority (THEORY-242), hidden profiles (THEORY-1808), a legibility regime
-  selecting the contests it records (CLAIM-448) and a loop that selects
-  its own evidence (CLAIM-342); it holds no claim that the consequences a
+  minority ([THEORY-242](../theory.d/THEORY-242.md)), hidden profiles ([THEORY-1808](../theory.d/THEORY-1808.md)), a legibility regime
+  selecting the contests it records ([CLAIM-448](CLAIM-448.md)) and a loop that selects
+  its own evidence ([CLAIM-342](CLAIM-342.md)); it holds no claim that the consequences a
   member suffers for speaking are such a selector. The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1808 CLAIM-276 LIT-tmp0bh39 LIT-tmps36hf LIT-tmp8uqn1 LIT-tmpyxe8j LIT-tmp9ej39 CLAIM-tmpfdw8i CLAIM-tmp2bm64 CLAIM-tmpjc252 CLAIM-tmppvumr CLAIM-tmpq93ug CASE-tmpwq77a — Proposed or Deferred; held readings and claims, works registered in this filing, and entries filed from the same exchange -->
+<!-- inactive-ok-file: THEORY-1808 LIT-tmp0bh39 LIT-tmps36hf LIT-tmp8uqn1 LIT-tmpyxe8j LIT-tmp9ej39 CLAIM-tmpfdw8i CLAIM-tmp2bm64 CLAIM-tmpjc252 CLAIM-tmppvumr CLAIM-tmpq93ug CASE-tmpwq77a — Proposed or Deferred; held readings and claims, works registered in this filing, and entries filed from the same exchange -->
 
 # CLAIM-tmpcf3pz: Affective consequences of speaking can change what a whole knows with no member changing a belief
 
@@ -120,32 +120,32 @@ Computed with python3 -I.
 
 ## On the record
 
-- **THEORY-146** is the model generalized, and its reading carries a
+- **[THEORY-146](../theory.d/THEORY-146.md)** is the model generalized, and its reading carries a
   condition A18 does not state: funding "has no effect without
   methodological diversity". The affective form needs the same, members
   who differ in what they would say, which is what the defeater's last
   clause asks.
-- **THEORY-242** has silence making a small fixed minority look widespread
-  with no member changing belief; **QUESTION-261** and **QUESTION-356**
+- **[THEORY-242](../theory.d/THEORY-242.md)** has silence making a small fixed minority look widespread
+  with no member changing belief; **[QUESTION-261](../questions.d/QUESTION-261.md)** and **[QUESTION-356](../questions.d/QUESTION-356.md)**
   ask what happens when it is corrected, and whether silence explains the
   gap in a real community.
-- **CLAIM-448** has an acyclic record that is the artifact of selective
+- **[CLAIM-448](CLAIM-448.md)** has an acyclic record that is the artifact of selective
   contestation, so observed coherence is not evidence of integration;
-  **CLAIM-342** a loop that selects its own evidence; **CLAIM-404** an
+  **[CLAIM-342](CLAIM-342.md)** a loop that selects its own evidence; **[CLAIM-404](CLAIM-404.md)** an
   organization governed through the evidence its procedures receive. What
   this claim adds is the selector: the affective consequences members
   experience for speaking, exerted by the organization on its own sources.
 - **Empirical footing**, as A18 cites it: Morrison and Milliken on
-  organizational silence (LIT-tmp0bh39), Detert and Edmondson on implicit
-  voice theories (LIT-tmps36hf), Burris on managers' responses to
-  supportive and challenging voice (LIT-tmp8uqn1), Morrison's review
-  (LIT-tmpyxe8j); none read. Kuran (LIT-tmp9ej39) and hidden profiles
-  (THEORY-1808) are the neighbours A18 §14 names for consensus whose
+  organizational silence ([LIT-tmp0bh39](../literature.d/LIT-tmp0bh39.md)), Detert and Edmondson on implicit
+  voice theories ([LIT-tmps36hf](../literature.d/LIT-tmps36hf.md)), Burris on managers' responses to
+  supportive and challenging voice ([LIT-tmp8uqn1](../literature.d/LIT-tmp8uqn1.md)), Morrison's review
+  ([LIT-tmpyxe8j](../literature.d/LIT-tmpyxe8j.md)); none read. Kuran ([LIT-tmp9ej39](../literature.d/LIT-tmp9ej39.md)) and hidden profiles
+  ([THEORY-1808](../theory.d/THEORY-1808.md)) are the neighbours A18 §14 names for consensus whose
   meaning depends on how it was produced.
 
 What follows from it is filed apart: capacity loss that outlasts the
-suppression (CLAIM-tmpfdw8i), the divergence of an interpretation's
-fitnesses (CLAIM-tmp2bm64), the transformation of members' concerns
-(CLAIM-tmpjc252), and the collapse of selection criteria (CLAIM-tmppvumr).
+suppression ([CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md)), the divergence of an interpretation's
+fitnesses ([CLAIM-tmp2bm64](CLAIM-tmp2bm64.md)), the transformation of members' concerns
+([CLAIM-tmpjc252](CLAIM-tmpjc252.md)), and the collapse of selection criteria ([CLAIM-tmppvumr](CLAIM-tmppvumr.md)).
 A16 §§2–4 of the same exchange first set out the selection; A16 §15's
-model of voice is CASE-tmpwq77a, checked in CLAIM-tmpq93ug.
+model of voice is [CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md), checked in [CLAIM-tmpq93ug](CLAIM-tmpq93ug.md).

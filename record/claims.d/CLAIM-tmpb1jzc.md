@@ -41,7 +41,7 @@ summary: >-
   when hungry and unpleasant after satiation. We do not necessarily need to
   explain these differences as changes in an intrinsic valuation of the
   object. The relationship being appraised has changed." It is A's
-  candidate for the second part of QUESTION-tmpmqrto. The wording is A's (ChatGPT, in
+  candidate for the second part of [QUESTION-tmpmqrto](../questions.d/QUESTION-tmpmqrto.md). The wording is A's (ChatGPT, in
   the exchange "Explain Questions Answer Game"); adopting it is the
   owner's call.
 ---
@@ -71,9 +71,9 @@ consuming organizations."
 
 ## How it stands to the record
 
-CLAIM-437 makes valence relative to a perspective; this claim makes the
+[CLAIM-437](CLAIM-437.md) makes valence relative to a perspective; this claim makes the
 object of a perspective's consummatory appraisal relational as well.
-CLAIM-433's separation of intrinsic pleasantness from goal-conduciveness
+[CLAIM-433](CLAIM-433.md)'s separation of intrinsic pleasantness from goal-conduciveness
 is the jurisdiction clause's starting point. Satiation's effect on
 pleasantness (alliesthesia, in the literature) is stated by A without a
 citation and is not read here.

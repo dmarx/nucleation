@@ -35,13 +35,13 @@ statement: >-
 summary: >-
   A5 §§8–9 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), A5 §12's "triadic realization", on the owner's U3
-  (CLAIM-tmpf63mn) and the record's game (CLAIM-470, specifying as
-  resource-bounded realization in CLAIM-475). Its last clause, "The
+  ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)) and the record's game ([CLAIM-470](CLAIM-470.md), specifying as
+  resource-bounded realization in [CLAIM-475](CLAIM-475.md)). Its last clause, "The
   relevant distinction is not human versus automated review. It is
-  independent versus dependent assurance", is CLAIM-342's, evidence that
+  independent versus dependent assurance", is [CLAIM-342](CLAIM-342.md)'s, evidence that
   does not pass through the interpretation it tests, applied to AI review
   of AI output; the record's gamed-evaluator thread holds the wider
-  structure (CLAIM-tmpcv6i6). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  structure ([CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpf63mn — filed from the same exchange, Proposed, Open or Deferred -->
@@ -72,9 +72,9 @@ another language model evaluating plausibility."
 
 ## Its relation to the record
 
-- CLAIM-470 makes inquiry specification; CLAIM-475 makes specifying a
+- [CLAIM-470](CLAIM-470.md) makes inquiry specification; [CLAIM-475](CLAIM-475.md) makes specifying a
   resource-bounded realization. This claim adds evaluation as a third
   costly role.
-- The last clause applies CLAIM-342 and the co-adaptation model of
-  CLAIM-1087 (agreement without an independent target converges on its
+- The last clause applies [CLAIM-342](CLAIM-342.md) and the co-adaptation model of
+  [CLAIM-1087](CLAIM-1087.md) (agreement without an independent target converges on its
   starting point). It is held there; what is new is the recursion.

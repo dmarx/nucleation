@@ -33,11 +33,11 @@ statement: >-
 summary: >-
   A9 §1 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), on the owner's U5 skepticism that the processes are
-  "actually the same thing" (QUESTION-tmpwgvc2). A9 §12's "Non-equivalence
+  "actually the same thing" ([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md)). A9 §12's "Non-equivalence
   of coupling relations". A's six-process table adds wanting ("motivational
   salience of a possible realization") and liking ("hedonic appraisal of a
   realization"), but the separation itself turns on access against
-  incorporation (CLAIM-tmppqshj). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  incorporation ([CLAIM-tmppqshj](CLAIM-tmppqshj.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmppqshj — filed from the same exchange, Proposed, Open or Deferred -->
@@ -63,4 +63,4 @@ tightly coupled without being identical."
 
 From access against incorporation, not from wanting against liking: the
 last two dissociations A lists are within consumption. That is the
-assistant's reading (CLAIM-tmppqshj).
+assistant's reading ([CLAIM-tmppqshj](CLAIM-tmppqshj.md)).

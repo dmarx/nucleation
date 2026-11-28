@@ -16,7 +16,7 @@ published: '2006-09-21'
 doi: '10.1002/job.413'
 first_author: 'Nembhard'
 summary: >-
-  The study of 23 neonatal intensive care units that A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for leader inclusiveness mitigating the effect of professional status on psychological safety and participation in improvement, and for the point that "the organization's hierarchy of practical influence need not correspond to the distribution of relevant knowledge". It bears on CLAIM-403 and CLAIM-tmp9q4q1. Unverified until read.
+  The study of 23 neonatal intensive care units that A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for leader inclusiveness mitigating the effect of professional status on psychological safety and participation in improvement, and for the point that "the organization's hierarchy of practical influence need not correspond to the distribution of relevant knowledge". It bears on [CLAIM-403](../claims.d/CLAIM-403.md) and [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp9q4q1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The study of 23 neonatal intensive care units that A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for leader inclusiveness mitigating the effect of professional status on psychological safety and participation in improvement, and for the point that "the organization's hierarchy of practical influence need not correspond to the distribution of relevant knowledge". It bears on CLAIM-403 and CLAIM-tmp9q4q1. Unverified until read.
+Deferred. The study of 23 neonatal intensive care units that A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for leader inclusiveness mitigating the effect of professional status on psychological safety and participation in improvement, and for the point that "the organization's hierarchy of practical influence need not correspond to the distribution of relevant knowledge". It bears on [CLAIM-403](../claims.d/CLAIM-403.md) and [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md). Unverified until read.

@@ -37,10 +37,10 @@ summary: >-
   reinforcement, the motivational disposition can persist even when the
   original consummatory feedback becomes unfavorable. The activity has
   begun to maintain its own motivational conditions." A gives no condition
-  for "sufficiently strong". It also cites CLAIM-tmpyk6bi, which A
+  for "sufficiently strong". It also cites [CLAIM-tmpyk6bi](CLAIM-tmpyk6bi.md), which A
   describes as showing "self-maintaining interest is not inherently
   pathological"; that claim says rather that linear coupling leaves
-  support no role, and the fold it points to is CLAIM-1310's, which is
+  support no role, and the fold it points to is [CLAIM-1310](CLAIM-1310.md)'s, which is
    what this model is. A itself says "We need something beyond positive
   feedback to distinguish addiction"; the fill shows the model has no such
   term. Checked with python3 -I. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
@@ -74,7 +74,7 @@ side. Bistability appears between κ = 0.79 and 0.81 at these η and δ, at
 A's verbal conclusion holds with two conditions it leaves out: reinforcement
 must outrun decay by the logistic factor (ηκ > 4δ), and the fall in appraisal
 must stay inside the window; a large enough fall ends the regime. This is
-CLAIM-1310's fold with g as the state and the appraisal as the slow parameter.
+[CLAIM-1310](CLAIM-1310.md)'s fold with g as the state and the appraisal as the slow parameter.
 The fold is the same for any self-maintaining interest, so the model has no
 term that marks addiction: A31 §8's candidate marks (impaired responsiveness
 to competing concerns, constrained capacity to suspend pursuit) are not in it,

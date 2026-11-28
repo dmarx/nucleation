@@ -155,5 +155,5 @@ playlist placement, websites to search engines, so "The consumer's wants
 need not be what producers are directly optimizing for." A9 §9 calls the
 result "generative favoritism", which "can occur even when every
 individual artifact satisfies the applicable QA requirements"
-(CLAIM-tmpxxoox). That is this claim's structure with the optimizer
+([CLAIM-tmpxxoox](CLAIM-tmpxxoox.md)). That is this claim's structure with the optimizer
 outside and a curator as the bounded evaluator.

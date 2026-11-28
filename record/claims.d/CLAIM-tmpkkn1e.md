@@ -33,7 +33,7 @@ statement: >-
   rise in the first can lower the second
 summary: >-
   A5 §§1 and 3 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U3 (CLAIM-tmpf63mn): "assurance saturation".
+  2026-11-28), on the owner's U3 ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)): "assurance saturation".
   A5 calls quality assurance "itself productive", realizing "warranted
   confidence in an artifact". Checked with python3 -I
   (scratch/formal/s2a_assurance_saturation.py), with A5's
@@ -41,7 +41,7 @@ summary: >-
   inadequate artifacts escape (1.2% of those accepted); doubling λ gives
   8.9 (5.3%), the product of 2.0 from volume and 4.48 from halved effort,
   so A5's "compound rather than merely add" holds; with q = 0.6 as well,
-  17.9 (12.9%). The record's CLAIM-705 bounds timely review under overload
+  17.9 (12.9%). The record's [CLAIM-705](CLAIM-705.md) bounds timely review under overload
   at μ/λ; this claim is about what passes, not what is late. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 

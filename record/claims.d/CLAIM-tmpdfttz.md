@@ -74,14 +74,14 @@ after the removal of a dominant curator while the other cannot? Does one
 develop new concerns through novel encounters while the other continues
 reproducing established preferences?" Shared exposure alone predicts no such
 difference; the thesis predicts that it tracks the curatorial relations.
-LEAD-tmpu96ro carries the design.
+[LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md) carries the design.
 
 ## What it rests on
 
 The two corrections A24 made to A22's model, which this thesis survives: an
 affective change is the receiver's own, so curation forms affect and does not
-ship it (CLAIM-tmpsj0eu), and a collective's affect can be a complementarity
-of local affects rather than their alignment (CLAIM-tmpod76p). Whether a
-network so organized is an individual is QUESTION-260's and QUESTION-053's
+ship it ([CLAIM-tmpsj0eu](CLAIM-tmpsj0eu.md)), and a collective's affect can be a complementarity
+of local affects rather than their alignment ([CLAIM-tmpod76p](CLAIM-tmpod76p.md)). Whether a
+network so organized is an individual is [QUESTION-260](../questions.d/QUESTION-260.md)'s and [QUESTION-053](../questions.d/QUESTION-053.md)'s
 question; the thesis says only that curation is one route by which it could
 become one.

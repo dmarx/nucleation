@@ -30,7 +30,7 @@ summary: >-
   ultra-processed than a minimally processed diet, and gained about 0.9 kg
   in two weeks where they lost about 0.9 kg on the other. A says itself that
   it studied ultra-processing, not hyper-palatability. It bears on
-  CASE-tmpjq3qb as evidence that food properties move intake without
+  [CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md) as evidence that food properties move intake without
   instruction. The figures are A's, unverified until read.
 ---
 
@@ -49,5 +49,5 @@ Hall et al. (2019), Cell Metabolism 30(1), 67–77.e3.
 Deferred. Registered from A1 of the exchange "Hyper Palatable Foods
 Explained" as the evidence that eating changes with the food when nothing
 else is instructed. It is about ultra-processing, which A distinguishes
-from hyper-palatability, so it bears on CASE-tmpjq3qb only in part.
+from hyper-palatability, so it bears on [CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md) only in part.
 Unverified until read.

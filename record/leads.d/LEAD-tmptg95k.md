@@ -21,10 +21,10 @@ summary: >-
   which hyper-palatable food might keep eating going and says they can have
   "identical" behavioural consequences, then calls hyper-palatability "a
   biological instance" of capture without saying which mechanism the
-  evidence supports. Reading the four works A1 cites (LIT-tmppiqpu,
-  LIT-tmp92gg9, LIT-tmpt30u9, LIT-tmppp5yk) for what each measures would
+  evidence supports. Reading the four works A1 cites ([LIT-tmppiqpu](../literature.d/LIT-tmppiqpu.md),
+  [LIT-tmp92gg9](../literature.d/LIT-tmp92gg9.md), [LIT-tmpt30u9](../literature.d/LIT-tmpt30u9.md), [LIT-tmppp5yk](../literature.d/LIT-tmppp5yk.md)) for what each measures would
   say whether any separates an altered satiety message from a strengthened
-  competing claim, which CLAIM-tmp4l9z2 needs. Stage idea. The wording is
+  competing claim, which [CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md) needs. Stage idea. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -36,8 +36,8 @@ summary: >-
 
 ## The gap
 
-CLAIM-tmp4l9z2 needs a case in which a satiety signal stays intact while
-eating continues. CASE-tmpjq3qb reports only associations and a whole-diet
+[CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md) needs a case in which a satiety signal stays intact while
+eating continues. [CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md) reports only associations and a whole-diet
 comparison. None of A's reports says whether satiety hormones, fullness
 ratings or gastric signals were measured.
 
@@ -47,6 +47,6 @@ For each of the four works: what was measured beside intake (fullness or
 satiety ratings, gut hormones, eating rate, willingness to pay, taste
 reactivity), and so which rows of A5 §4's table its results can rule out.
 DiFeliceantonio et al.'s valuation measure decides whether its result is
-'wanting' or 'liking' in THEORY-893's sense. A finding that satiety signals
+'wanting' or 'liking' in [THEORY-893](../theory.d/THEORY-893.md)'s sense. A finding that satiety signals
 fall with hyper-palatable food would put the case in the first row, a
-modified message, which CLAIM-tmp4l9z2 says is not the only route.
+modified message, which [CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md) says is not the only route.

@@ -40,8 +40,8 @@ bears_on:
 - QUESTION-tmpwgvc2
 summary: >-
   A9 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), the job the owner's wanting–liking lever (QUESTION-tmpwgvc2,
-  CLAIM-437) does in A's development: "an organization can become
+  2026-11-28), the job the owner's wanting–liking lever ([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md),
+  [CLAIM-437](../claims.d/CLAIM-437.md)) does in A's development: "an organization can become
   exceptionally effective at appetitive curation while becoming
   progressively less effective at consummatory curation." The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -53,9 +53,9 @@ summary: >-
 
 ## The two sides
 
-- **Appetitive curation** (TERM-tmp366sr): visibility and endorsement,
+- **Appetitive curation** ([TERM-tmp366sr](../terms.d/TERM-tmp366sr.md)): visibility and endorsement,
   acting on pursuit.
-- **Consummatory curation** (TERM-tmpjilth): contextualization,
+- **Consummatory curation** ([TERM-tmpjilth](../terms.d/TERM-tmpjilth.md)): contextualization,
   instruction and interpretation, acting on what consumption does.
 
 "A curator can perform both activities. A recommendation might induce
@@ -66,4 +66,4 @@ their capacity to appreciate it." (A9 §6)
 
 Two measures taken apart: acquisition (clicks, purchases, time) and an
 outcome of consumption fixed independently of acquisition (comprehension,
-later use, an independently rated usefulness). The test is LEAD-tmpmj9fc.
+later use, an independently rated usefulness). The test is [LEAD-tmpmj9fc](../leads.d/LEAD-tmpmj9fc.md).

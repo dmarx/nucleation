@@ -29,7 +29,7 @@ summary: >-
   (over 25% of calories from fat with at least 300 mg sodium per 100 g; over
   20% from fat and over 20% from sugar; over 40% from carbohydrate with at
   least 200 mg sodium per 100 g). The record holds it as the definition
-  behind CASE-tmpjq3qb, its case of eating past fullness. A's thresholds,
+  behind [CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md), its case of eating past fullness. A's thresholds,
   and whether the paper's sugar criterion is sugar or simple sugars, are
   unverified until read.
 ---
@@ -48,5 +48,5 @@ Fazzino, Rohde and Sullivan (2019), Obesity 27(11), 1761–1768.
 
 Deferred. Registered as the definition A1 of the exchange "Hyper
 Palatable Foods Explained" relies on, which the record's case of eating
-past fullness (CASE-tmpjq3qb) takes from it. Everything said of it here is
+past fullness ([CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md)) takes from it. Everything said of it here is
 A's report, unverified until read.

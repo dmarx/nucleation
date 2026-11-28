@@ -37,13 +37,13 @@ uses:
 summary: >-
   A24 §9 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), after the owner's U13: "we should not identify an
-  evaluative ordering with affect itself", since TERM-104's motivating
+  evaluative ordering with affect itself", since [TERM-104](../terms.d/TERM-104.md)'s motivating
   perspective "explicitly requires both concern-relative significance and
   motivational coupling. A ranking alone is insufficient." A24 §10 keeps
   "Evaluative ordering versus affect" as an "Important distinction.
   Evaluation need not potentiate activity." The record held that the
-  potential tracks wanting and not liking (CLAIM-438) and that appraisal
-  is negotiation (CLAIM-440); not the three structures set side by side,
+  potential tracks wanting and not liking ([CLAIM-438](CLAIM-438.md)) and that appraisal
+  is negotiation ([CLAIM-440](CLAIM-440.md)); not the three structures set side by side,
   or the consequence for taste. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-438 CLAIM-440 CLAIM-tmpaqezl TERM-104 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
@@ -71,10 +71,10 @@ affective modulation should not be identified outright."
 
 ## Relation to held entries
 
-The negotiational potential is CLAIM-440's prevailing ordering (an ordinal
-potential, TERM-077, where one exists); the activation field is CLAIM-550's
-activation as CLAIM-tmpaqezl reads it; the consummatory ordering is the
-liking side of CLAIM-438, which says the potential tracks wanting, not
+The negotiational potential is [CLAIM-440](CLAIM-440.md)'s prevailing ordering (an ordinal
+potential, [TERM-077](../terms.d/TERM-077.md), where one exists); the activation field is [CLAIM-550](CLAIM-550.md)'s
+activation as [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md) reads it; the consummatory ordering is the
+liking side of [CLAIM-438](CLAIM-438.md), which says the potential tracks wanting, not
 liking. What the claim adds is the third consequence: that a curator who
 changes someone's taste has changed an input to their affect, not their
 affect.

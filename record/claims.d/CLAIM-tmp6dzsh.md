@@ -31,10 +31,10 @@ statement: >-
 summary: >-
   A7 §12 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), "curatorial scarcity" in A7 §13, on the owner's U4
-  (CLAIM-tmpv5kyd). A recalls Herbert Simon's remark that a wealth of
+  ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)). A recalls Herbert Simon's remark that a wealth of
   information creates a poverty of attention, not registered here, and
   claims "a stronger developmental claim". The non-fungibility of expert
-  reviewing is in CLAIM-tmpe8jb6. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  reviewing is in [CLAIM-tmpe8jb6](CLAIM-tmpe8jb6.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd CLAIM-tmpe8jb6 — filed from the same exchange, Proposed, Open or Deferred -->
@@ -61,5 +61,5 @@ capacities to direct attention consequentially**."
 ## What it adds to Simon
 
 That the scarce capacity has a history: it is built by practice and lost
-by disuse, so it falls under the record's capacity models (CLAIM-602)
+by disuse, so it falls under the record's capacity models ([CLAIM-602](CLAIM-602.md))
 rather than a budget alone. That is A's assertion; it is not derived.

@@ -129,4 +129,4 @@ labelled "based on Nucleation's stipulated CASE-247", which is right
 about its standing. A adds that the newsroom loses "the sources,
 expertise, relationships and organizational memory needed to recognize
 what requires investigation", which the case already says, and ties the
-irreversibility to CLAIM-463.
+irreversibility to [CLAIM-463](../claims.d/CLAIM-463.md).

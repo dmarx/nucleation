@@ -44,9 +44,9 @@ summary: >-
   aligns nicely with our theory and we should flesh this out further." The
   thesis is the owner's; the statement's wording and the five conditions
   are A's (A7 §1, §10; A9 §1). The record held perspective-relative
-  valence within a negotiation (CLAIM-437) and claim and grant as two
-  levels of one kind (CLAIM-tmp85bhw), and the non-entailment for success
-  and well-being (CLAIM-060), but no claim that affect is indexed to a
+  valence within a negotiation ([CLAIM-437](CLAIM-437.md)) and claim and grant as two
+  levels of one kind ([CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)), and the non-entailment for success
+  and well-being ([CLAIM-060](CLAIM-060.md)), but no claim that affect is indexed to a
   level and not inherited across levels. The wording is A's (ChatGPT, in
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
@@ -83,35 +83,35 @@ A9 §1 lists what the attribution is conditional on:
 | Temporal horizon | Over what duration a circumstance is evaluated |
 | Governing relations | How competing dispositions acquire practical authority |
 
-and adds A's affective reading of CLAIM-060: "**Constitutive dependence
+and adds A's affective reading of [CLAIM-060](CLAIM-060.md): "**Constitutive dependence
 does not entail affective alignment.**" Its example, a tumour whose
 proliferation maintains its own organization while undermining its host's,
-"does not establish that the tumor possesses affect" (CLAIM-661 holds the
+"does not establish that the tumor possesses affect" ([CLAIM-661](CLAIM-661.md) holds the
 case for self-governance).
 
 ## What it adds to the record
 
-- **To CLAIM-437.** That claim makes valence relative to each perspective
+- **To [CLAIM-437](CLAIM-437.md).** That claim makes valence relative to each perspective
   in one negotiation, pursuit and consummation. This one makes the bearer's
   level part of the index: the composite and its constituents need not
   share concerns, repertoire or horizon, and the composite need not be one
   of the parties to the constituents' negotiation.
-- **To CLAIM-tmp85bhw.** Alternative E reads claim and grant as one kind at
+- **To [CLAIM-tmp85bhw](CLAIM-tmp85bhw.md).** Alternative E reads claim and grant as one kind at
   two levels. This claim says what the level fixes, and that what is
   granted at one level need not carry the lower level's affect up with it.
-- **To CLAIM-060.** That claim is about success and well-being across
+- **To [CLAIM-060](CLAIM-060.md).** That claim is about success and well-being across
   scales; this is the same non-entailment for affect.
 
 ## What it does not say
 
 - **That every level has affect.** A7 §9: "Level-conditionality is not the
   same as unrestricted observer-relativity." The conditions for attributing
-  affect at a level are CLAIM-tmpfy74l; TERM-104 already excludes a fixed
+  affect at a level are [CLAIM-tmpfy74l](CLAIM-tmpfy74l.md); [TERM-104](../terms.d/TERM-104.md) already excludes a fixed
   reflex.
 - **How affect at two levels is related when it is.** That is
-  CLAIM-tmptjo0d (communication constitutes rather than transmits) and
-  CLAIM-tmp7i837 (composite affect is not the aggregate), with
-  TERM-tmpu7s9n for the vocabulary.
-- **Which answer to QUESTION-544 is right.** The claim holds on D
-  (CLAIM-tmps1h34) and on E; on C, "affect names no single kind", it would
+  [CLAIM-tmptjo0d](CLAIM-tmptjo0d.md) (communication constitutes rather than transmits) and
+  [CLAIM-tmp7i837](CLAIM-tmp7i837.md) (composite affect is not the aggregate), with
+  [TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md) for the vocabulary.
+- **Which answer to [QUESTION-544](../questions.d/QUESTION-544.md) is right.** The claim holds on D
+  ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)) and on E; on C, "affect names no single kind", it would
   have to be stated for each kind.

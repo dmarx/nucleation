@@ -85,7 +85,7 @@ independently of that interest.
 
 Applied, in A's voice. A7 §4 cites this claim for its "demand
 reproduction": a producer paid by continued attention may gain by
-keeping a question asked rather than resolving it (CLAIM-tmpohvol), and
+keeping a question asked rather than resolving it ([CLAIM-tmpohvol](CLAIM-tmpohvol.md)), and
 "A good curator should arguably retain the capacity to discover that
 further consumption is unnecessary. The same criterion applies to an AI
 assistant, a physician, an educational institution or a regulatory

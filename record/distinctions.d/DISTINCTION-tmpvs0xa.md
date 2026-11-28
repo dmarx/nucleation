@@ -60,7 +60,7 @@ summary: >-
   "responsiveness to competing concerns", "capacity to suspend pursuit" and
   "developmental consequences". A31 cites the record's self-maintaining
   interest for the point that self-maintenance "is not inherently
-  pathological"; the interest is CLAIM-tmp1njmb. The wording is A's
+  pathological"; the interest is [CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md). The wording is A's
   (ChatGPT, in both exchanges); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmp1njmb CLAIM-tmpoj45s CLAIM-tmp29zzn CLAIM-tmprmqsf LIT-tmp9h8py CLAIM-tmpyk6bi CLAIM-286 — Proposed or Deferred; the sides, the claim it rests on, a model that does not separate them, and the criterion it borrows -->
@@ -69,10 +69,10 @@ summary: >-
 
 ## The sides
 
-- **A self-maintaining interest** (CLAIM-tmp1njmb). Discrimination,
+- **A self-maintaining interest** ([CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md)). Discrimination,
   valuation, action and learning support one another, so an activity begun
   for other reasons comes to be kept up without what began it.
-- **An addictive regime** (CLAIM-tmpoj45s). The activity's repeated wins
+- **An addictive regime** ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)). The activity's repeated wins
   change the architecture under which later contests are decided, so its
   enactment reproduces its own precedence.
 
@@ -80,8 +80,8 @@ Both are self-reinforcing. A31 §3 makes the point: the record's account of
 self-maintaining interest "reminds us that self-maintaining interest is not
 inherently pathological. We need something beyond positive feedback to
 distinguish addiction." (A31 cites, by the concrete code it has on the default branch,
-CLAIM-tmpyk6bi, the result on the coupled competence–valuation model; the
-interest itself is CLAIM-tmp1njmb.)
+[CLAIM-tmpyk6bi](../claims.d/CLAIM-tmpyk6bi.md), the result on the coupled competence–valuation model; the
+interest itself is [CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md).)
 
 ## Telling them apart
 
@@ -113,7 +113,7 @@ distinguishes pathological persistence from ordinary commitment, rather
 than simply redescribing all strong motivations as addictions." A31
 labels its rows "candidate organizational distinctions, not diagnostic
 criteria". The record already models habit, akrasia and insight as regimes
-of one organization (CLAIM-286); this distinction adds addiction to that
+of one organization ([CLAIM-286](../claims.d/CLAIM-286.md)); this distinction adds addiction to that
 family by a criterion of its own.
 
 ## What it does not say

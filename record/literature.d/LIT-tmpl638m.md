@@ -44,7 +44,7 @@ summary: >-
   maintaining mechanisms", with compensation gaining weight later in some
   addictive processes, the premise of the claim that an activity can make
   itself indispensable by producing the demand it relieves
-  (CLAIM-tmpojysa). Unverified until read.
+  ([CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md)). Unverified until read.
 ---
 <!-- inactive-ok-file: CLAIM-tmpojysa LIT-tmps5ukb — Proposed or Deferred; filed from the same exchange -->
 
@@ -58,6 +58,6 @@ summary: >-
 
 Deferred. Registered for A22's reading of the I-PACE literature, that
 compensation grows in importance as some addictive behaviours develop. It
-would bear on CLAIM-tmpojysa, which needs more than negative
+would bear on [CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md), which needs more than negative
 reinforcement: that the behaviour raises the distress it relieves.
 Unverified until read.

@@ -44,12 +44,12 @@ statement: >-
 summary: >-
   A18 §7, §10 and §11 of the exchange "Hyper Palatable Foods Explained"
   (ChatGPT, 2026-11-28), on the owner's U11. A offers it as "a possible
-  mechanism explaining why those properties diverge" in CLAIM-276
+  mechanism explaining why those properties diverge" in [CLAIM-276](CLAIM-276.md)
   (coherence, fidelity and plurality are separate quantities), and sets it
-  against Kunda's individual motivated reasoning (LIT-tmperfd1, unread).
+  against Kunda's individual motivated reasoning ([LIT-tmperfd1](../literature.d/LIT-tmperfd1.md), unread).
   Its replicator model is an existence demonstration A calls such; the
   reflexive form, authority acquired by compatibility used to reproduce
-  that compatibility, is held (CLAIM-277, CLAIM-443). The wording is A's
+  that compatibility, is held ([CLAIM-277](CLAIM-277.md), [CLAIM-443](CLAIM-443.md)). The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
@@ -95,11 +95,11 @@ that the type with the larger weighted sum wins, which is true by
 construction; A calls it "a minimal existence demonstration rather than an
 empirical explanation". The interesting model, governance fitness
 depending on prevalence and authority, G_i(x_t, W_t), is named and not
-built; its loop is CLAIM-277's trust that entrenches what gained influence
-early, and CLAIM-443's learned prior over who governs.
+built; its loop is [CLAIM-277](CLAIM-277.md)'s trust that entrenches what gained influence
+early, and [CLAIM-443](CLAIM-443.md)'s learned prior over who governs.
 
 ## On the record
 
-CLAIM-276 says the three quantities can move apart; this claim says why
+[CLAIM-276](CLAIM-276.md) says the three quantities can move apart; this claim says why
 selection would move them apart: it acts on fitnesses other than the
-evidential one. It rests on CLAIM-tmpcf3pz's selection.
+evidential one. It rests on [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)'s selection.

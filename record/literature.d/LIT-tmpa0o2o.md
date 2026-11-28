@@ -16,7 +16,7 @@ published: '2007-08'
 doi: '10.5465/amj.2007.26279183'
 first_author: 'Detert'
 summary: >-
-  The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 3,149 employees and 223 managers, for managerial openness being associated with employee voice, mediated by perceived psychological safety: the first piece of its evidence that how an organization responds conditions future communication (CLAIM-tmpx4v58). Unverified until read.
+  The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 3,149 employees and 223 managers, for managerial openness being associated with employee voice, mediated by perceived psychological safety: the first piece of its evidence that how an organization responds conditions future communication ([CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md)). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 3,149 employees and 223 managers, for managerial openness being associated with employee voice, mediated by perceived psychological safety: the first piece of its evidence that how an organization responds conditions future communication (CLAIM-tmpx4v58). Unverified until read.
+Deferred. The study A16 §1 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites, 3,149 employees and 223 managers, for managerial openness being associated with employee voice, mediated by perceived psychological safety: the first piece of its evidence that how an organization responds conditions future communication ([CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md)). Unverified until read.

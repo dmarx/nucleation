@@ -82,9 +82,9 @@ of payoffs and equilibrium in the non-adversarial forms is open
 An extension, in A's voice. The owner asked whether production and
 consumption, "another pair of tightly coupled, resource-bounded
 processes", are "a manifestation of the same game or a member of a
-related family" (QUESTION-tmproep1). A3 reads a demand as a question put
+related family" ([QUESTION-tmproep1](../questions.d/QUESTION-tmproep1.md)). A3 reads a demand as a question put
 to a productive ecology and a product as a question put to consumers, and
 proposes a family of "reciprocal specification–realization games" of which
-this game would be one member (CLAIM-tmp0ja6g); after the owner's
-skepticism in U5, A9 prefers composition to identity (CLAIM-tmpe8qb2).
+this game would be one member ([CLAIM-tmp0ja6g](CLAIM-tmp0ja6g.md)); after the owner's
+skepticism in U5, A9 prefers composition to identity ([CLAIM-tmpe8qb2](CLAIM-tmpe8qb2.md)).
 Nothing in the exchange changes this claim's own content.

@@ -36,7 +36,7 @@ summary: >-
   affective transmission and formation was "Overstated. Better treated as
   different causal routes through which receivers become affectively
   organized." The owner prompted the review; the correction is A's.
-  THEORY-1286 (affect reactivated, not transmitted) is the reading it
+  [THEORY-1286](../theory.d/THEORY-1286.md) (affect reactivated, not transmitted) is the reading it
   agrees with, and A26 §6 says so. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 complements:
 - CLAIM-tmpd243w
@@ -71,9 +71,9 @@ appreciation in three communities).
 
 ## Relation to held entries
 
-It applies CLAIM-tmpaqezl (readiness is subthreshold potentiation) and
-CLAIM-tmps1h34 (emotion communicates affect as a claim; the communication is
-not the affect) to communication between organizations. THEORY-1286's
+It applies [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md) (readiness is subthreshold potentiation) and
+[CLAIM-tmps1h34](CLAIM-tmps1h34.md) (emotion communicates affect as a claim; the communication is
+not the affect) to communication between organizations. [THEORY-1286](../theory.d/THEORY-1286.md)'s
 affect "reactivated anew in each event" with bodies "attuned to it
 differentially" is a reading that agrees with it; the claim does not rest on
 it. A24's corrected parameterization keeps the point: m_ji "is a

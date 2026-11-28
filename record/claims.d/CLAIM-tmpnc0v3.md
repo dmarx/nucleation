@@ -33,7 +33,7 @@ bears_on:
 - QUESTION-053
 summary: >-
   A20 §5 and §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), answering the owner's U11, on QUESTION-053: "Consider a
+  2026-11-28), answering the owner's U11, on [QUESTION-053](../questions.d/QUESTION-053.md): "Consider a
   film festival. The festival develops a recognizable curatorial identity
   across many years, despite changes in its personnel... No individual
   programmer needs to possess precisely the ordering that characterizes
@@ -65,11 +65,11 @@ against B (checked with `python3 -I` by the assistant).
 
 ## How it stands to the record
 
-QUESTION-053 asks whether organizational affect needs a group subject
+[QUESTION-053](../questions.d/QUESTION-053.md) asks whether organizational affect needs a group subject
 or only the synchronized convergence of members' affect, and
-THEORY-126 holds the convergence answer for collective emotion. This
+[THEORY-126](../theory.d/THEORY-126.md) holds the convergence answer for collective emotion. This
 claim answers for taste that a third thing is possible: neither a group
-subject nor convergence, but a maintained apparatus. CLAIM-1179
+subject nor convergence, but a maintained apparatus. [CLAIM-1179](CLAIM-1179.md)
 (collective identity as a governed pseudo-self playing a question–answer
-game) is A20 §14's frame; CLAIM-436 holds that orderings need not be a
+game) is A20 §14's frame; [CLAIM-436](CLAIM-436.md) holds that orderings need not be a
 common currency.

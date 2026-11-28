@@ -41,15 +41,15 @@ summary: >-
   A22 §7 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), "Addiction as an endogenous production of regulatory
   demand", one of A22's six candidate claims ("Regulation can reproduce
-  regulatory demand"). A22 says it "closely resembles" CLAIM-445, protective
-  regimes whose interventions favour their own continuation; CLAIM-446 has
+  regulatory demand"). A22 says it "closely resembles" [CLAIM-445](CLAIM-445.md), protective
+  regimes whose interventions favour their own continuation; [CLAIM-446](CLAIM-446.md) has
   relief reinforcing a defence without being evidence of danger. This is
   the pursuit-side form, with the regime producing the demand rather than
   the evidence. A22 grounds negative reinforcement in the I-PACE literature
-  (LIT-tmpl638m, unread). The wording is A's (ChatGPT, in the exchange
+  ([LIT-tmpl638m](../literature.d/LIT-tmpl638m.md), unread). The wording is A's (ChatGPT, in the exchange
   "Hyper Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-445 CLAIM-446 CLAIM-tmpoj45s CLAIM-tmpsjgyu LIT-tmpl638m — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-445 CLAIM-446 CLAIM-tmpsjgyu LIT-tmpl638m — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-tmpojysa: An activity can make itself indispensable by producing the demand it relieves
 
@@ -73,8 +73,8 @@ dependence."
 
 ## What it adds to the record
 
-Negative reinforcement alone is held: CLAIM-446's relief reinforcing a
-defence. CLAIM-445 lists the ways a protective regime's interventions can
+Negative reinforcement alone is held: [CLAIM-446](CLAIM-446.md)'s relief reinforcing a
+defence. [CLAIM-445](CLAIM-445.md) lists the ways a protective regime's interventions can
 favour its continuation, among them shifting "the threat environment
 itself". The claim here is the case where the regime's own activity raises
 the very demand it meets, in a regime of pursuit rather than protection.
@@ -84,7 +84,7 @@ lower the demand and the activity would recur less.
 ## Where it stands
 
 Interpretive, with A's caveat that distress can arise independently. A22's
-toy model of it (§10) is checked in CLAIM-tmpsjgyu: there, distress rises
+toy model of it (§10) is checked in [CLAIM-tmpsjgyu](CLAIM-tmpsjgyu.md): there, distress rises
 by a stipulated drift whatever the activity does, and only its burden term
 makes the activity produce its own demand. The defeater is the observation
 that would separate the two.

@@ -48,7 +48,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp9q4q1 THEORY-145 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: THEORY-145 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-tmpt6543: Safety to challenge an arrangement is distinct from safety within it
 
@@ -66,7 +66,7 @@ A16 §13's ladder:
 | Challenging who possesses authority | Reflexive or constitutional |
 
 A14 §9 ties it to Argyris and Schön's single- and double-loop learning
-(THEORY-145): "Single-loop learning involves improving behavior relative to
+([THEORY-145](../theory.d/THEORY-145.md)): "Single-loop learning involves improving behavior relative to
 existing governing standards. Double-loop learning involves questioning and
 potentially transforming those standards themselves", and "We should
 distinguish safety in contributing to the organization's existing
@@ -91,16 +91,16 @@ are subjected to rigorous scrutiny."
 
 ## How it stands to the record
 
-- THEORY-145 is its ground: Argyris's defensive routines correct errors
+- [THEORY-145](../theory.d/THEORY-145.md) is its ground: Argyris's defensive routines correct errors
   within the governing values while the values "go unexamined", and make
   that undiscussable. The claim reads the asymmetry as a difference in
-  safety; THEORY-145 reads it as defensive routine. They are compatible.
-- CLAIM-359 holds that safeguards against capture can restrict the
+  safety; [THEORY-145](../theory.d/THEORY-145.md) reads it as defensive routine. They are compatible.
+- [CLAIM-359](CLAIM-359.md) holds that safeguards against capture can restrict the
   disagreement self-governance needs while audits "independent of the
   audited that protect dissent" serve both; A14 §10's protection of the
-  contributor apart from scrutiny of the contribution is CLAIM-349's access
+  contributor apart from scrutiny of the contribution is [CLAIM-349](CLAIM-349.md)'s access
   kept while authority is made conditional on evidence.
-- The top rung is CLAIM-403's fifth stage, a part in revising the
+- The top rung is [CLAIM-403](CLAIM-403.md)'s fifth stage, a part in revising the
   standards of uptake.
 
 ## What it does not say

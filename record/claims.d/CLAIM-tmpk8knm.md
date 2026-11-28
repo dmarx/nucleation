@@ -138,6 +138,6 @@ conventional learning model might assume a fixed state space and learn a
 reward function over it. That can characterize revaluation. But refinement
 and domain expansion involve learning the structure of the evaluative space
 itself." Revaluation is this claim's reweighting, refinement and domain
-expansion its new evaluative distinction. A's TERM-tmpgrg7u (taste) and CLAIM-tmpy0xlu (wants
+expansion its new evaluative distinction. A's [TERM-tmpgrg7u](../terms.d/TERM-tmpgrg7u.md) (taste) and [CLAIM-tmpy0xlu](CLAIM-tmpy0xlu.md) (wants
 formed by positive appraisal of an unsought encounter) build on it, and
-LEAD-tmptlfes would test it for taste. A's voice; the claim is unchanged.
+[LEAD-tmptlfes](../leads.d/LEAD-tmptlfes.md) would test it for taste. A's voice; the claim is unchanged.

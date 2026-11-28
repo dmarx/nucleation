@@ -45,17 +45,17 @@ summary: >-
   propositions, "Affective integration is not necessarily affective
   aggregation", with its four cases (alignment, divergence, emergent
   organizational distress, disintegration). A9 §2's constituent and
-  compositional affect (TERM-tmpu7s9n) give it its vocabulary. The record
-  held the non-entailment for success and well-being (CLAIM-060, whose note
+  compositional affect ([TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)) give it its vocabulary. The record
+  held the non-entailment for success and well-being ([CLAIM-060](CLAIM-060.md), whose note
   of 2026-10-18 has the cost-shifting cell), frustration apart from
-  distress (CLAIM-368), and in readings a group state "not its members'
-  states in aggregation" (THEORY-125, on QUESTION-053); not this claim of
+  distress ([CLAIM-368](CLAIM-368.md)), and in readings a group state "not its members'
+  states in aggregation" ([THEORY-125](../theory.d/THEORY-125.md), on [QUESTION-053](../questions.d/QUESTION-053.md)); not this claim of
   its own, nor the fourth case. The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmphxx78 TERM-tmpu7s9n — filed from the same exchange, Proposed or Open -->
+<!-- inactive-ok-file: TERM-tmpu7s9n — filed from the same exchange, Proposed or Open -->
 <!-- inactive-ok-file: THEORY-125 THEORY-126 CLAIM-440 — Proposed; the held reading and claim set beside this one -->
 
 # CLAIM-tmp7i837: Composite affect is not the aggregate of constituent affect
@@ -84,21 +84,21 @@ update "does **not** assume A_j = Σ_i A_i".
 
 ## What is new in it
 
-The first three cases are CLAIM-060's non-entailment, both ways, read for
+The first three cases are [CLAIM-060](CLAIM-060.md)'s non-entailment, both ways, read for
 affect. The fourth is not: it is the composite's lack of an affective
-orientation, which CLAIM-440 places where no ordering prevails in the
+orientation, which [CLAIM-440](CLAIM-440.md) places where no ordering prevails in the
 negotiation (ambivalence), here with the composite as the bearer. A7 ties
 it to the record's work on cyclic negotiations and on whether
 organizational valence exists. When constituents' states do constitute a
-composite orientation is the question it leaves, QUESTION-tmpvka10.
+composite orientation is the question it leaves, [QUESTION-tmpvka10](../questions.d/QUESTION-tmpvka10.md).
 
-A7 also reads CLAIM-368 at two levels: "constituent frustration need not
+A7 also reads [CLAIM-368](CLAIM-368.md) at two levels: "constituent frustration need not
 produce organizational distress", frustration being the primitive and
 distress "a possible integrated response".
 
 ## What it does not say
 
-That composite affect exists. On QUESTION-053's convergence option
-(THEORY-126) there is no composite state, and the claim's four cases
+That composite affect exists. On [QUESTION-053](../questions.d/QUESTION-053.md)'s convergence option
+([THEORY-126](../theory.d/THEORY-126.md)) there is no composite state, and the claim's four cases
 collapse into patterns of members' affect. The claim says only that if a
 composite has affect, it is not fixed by aggregation.

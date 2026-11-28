@@ -32,7 +32,7 @@ summary: >-
   establishing a correspondence between evaluative spaces: T_AB: Z_A → Z_B.
   An exact ordering-preserving correspondence may not exist." The record's
   pragmatic-transport line holds transport of meaning between frames and
-  CLAIM-350's judgement preserved iff constant on fibres; it held no claim
+  [CLAIM-350](CLAIM-350.md)'s judgement preserved iff constant on fibres; it held no claim
   that curation between communities is such a transport of evaluative
   orderings. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -54,11 +54,11 @@ transport** rather than transmission of a common scalar emotional quantity."
 
 ## Its place
 
-The transport is of orderings, so CLAIM-350 applies to it: a judgement made
+The transport is of orderings, so [CLAIM-350](CLAIM-350.md) applies to it: a judgement made
 on Z_A survives a map to Z_B only if it is constant on the map's fibres, which
 gives "preserving certain distinctions while transforming or losing others" a
 precise reading. A24 later corrected A22's scalar affect, and the
 corrections do not touch this section: what is transported is an evaluative
-ordering, which A24 §9 keeps apart from affect (CLAIM-tmp16lc7).
+ordering, which A24 §9 keeps apart from affect ([CLAIM-tmp16lc7](CLAIM-tmp16lc7.md)).
 A22 §11 names the role ("Translation | Reconstructs evaluative significance
 for differently organized communities").

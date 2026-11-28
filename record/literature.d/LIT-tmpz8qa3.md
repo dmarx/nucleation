@@ -16,7 +16,7 @@ published: '2023-07'
 doi: '10.1016/j.obhdp.2023.104255'
 first_author: 'Eldor'
 summary: >-
-  The paper A14 §11 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for nonlinear relations between psychological safety climate and performance in routine work, with collective accountability moderating adverse effects of very high safety; A reads it as showing that safety "is not a complete theory of effective organization", parallel to CLAIM-349's context-sensitive regulation. Unverified until read.
+  The paper A14 §11 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for nonlinear relations between psychological safety climate and performance in routine work, with collective accountability moderating adverse effects of very high safety; A reads it as showing that safety "is not a complete theory of effective organization", parallel to [CLAIM-349](../claims.d/CLAIM-349.md)'s context-sensitive regulation. Unverified until read.
 ---
 
 
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The paper A14 §11 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for nonlinear relations between psychological safety climate and performance in routine work, with collective accountability moderating adverse effects of very high safety; A reads it as showing that safety "is not a complete theory of effective organization", parallel to CLAIM-349's context-sensitive regulation. Unverified until read.
+Deferred. The paper A14 §11 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for nonlinear relations between psychological safety climate and performance in routine work, with collective accountability moderating adverse effects of very high safety; A reads it as showing that safety "is not a complete theory of effective organization", parallel to [CLAIM-349](../claims.d/CLAIM-349.md)'s context-sensitive regulation. Unverified until read.

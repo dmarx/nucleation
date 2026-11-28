@@ -54,9 +54,9 @@ intervention is withdrawn:
 
 ## What it would show
 
-Development without convergence supports CLAIM-tmp8kk5p and CLAIM-tmpd243w; recommendation
+Development without convergence supports [CLAIM-tmp8kk5p](../claims.d/CLAIM-tmp8kk5p.md) and [CLAIM-tmpd243w](../claims.d/CLAIM-tmpd243w.md); recommendation
 matching instruction on transfer, with agreement explaining the gain,
-defeats CLAIM-tmp8kk5p. A18: it "would not, by itself, establish that evaluative
-refinement constitutes pleasantness." CLAIM-600's withdrawal test is the
-model for the design; LEAD-tmp18reb's separating case of states that
+defeats [CLAIM-tmp8kk5p](../claims.d/CLAIM-tmp8kk5p.md). A18: it "would not, by itself, establish that evaluative
+refinement constitutes pleasantness." [CLAIM-600](../claims.d/CLAIM-600.md)'s withdrawal test is the
+model for the design; [LEAD-tmp18reb](LEAD-tmp18reb.md)'s separating case of states that
 diverge after capability building is a neighbour.

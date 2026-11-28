@@ -42,16 +42,15 @@ summary: >-
   composite"; "**maladaptation need not be located in a motivational
   perspective; it can be located in the organization of motivational
   perspectives.**" The record held flexibility as a property of maintained
-  influence relations and overcontrol as a maladaptive regime (CLAIM-349,
-  Active), habit to insight as regimes of one organization (CLAIM-286), and
+  influence relations and overcontrol as a maladaptive regime ([CLAIM-349](CLAIM-349.md),
+  Active), habit to insight as regimes of one organization ([CLAIM-286](CLAIM-286.md)), and
   anxiety whose pathology is defensive authority insensitive to evidence
-  (CLAIM-446), which A's threat example restates. What it adds is the
+  ([CLAIM-446](CLAIM-446.md)), which A's threat example restates. What it adds is the
   general locus claim, with the clause on levels. The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmphxx78 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-286 CLAIM-446 THEORY-895 — Proposed; the held entries set beside this claim -->
 
 # CLAIM-tmpe8c0w: Maladaptation can lie in how perspectives are organized
@@ -84,17 +83,17 @@ virtue of being the higher or lower level."
 
 ## Where the record had it
 
-- **CLAIM-349**: "flexibility is a context-sensitive property of maintained
+- **[CLAIM-349](CLAIM-349.md)**: "flexibility is a context-sensitive property of maintained
   influence relations, not of how much is inhibited". This claim is the
   general form of its locus, for any dysfunction and across levels.
-- **CLAIM-446**: anxiety's pathology "being defensive authority insensitive
+- **[CLAIM-446](CLAIM-446.md)**: anxiety's pathology "being defensive authority insensitive
   to corrective evidence". A's threat case is that claim.
-- **CLAIM-286**: several phenomena as regimes of one organization. A9:
+- **[CLAIM-286](CLAIM-286.md)**: several phenomena as regimes of one organization. A9:
   "The level-conditional account gives us a more systematic way to
   develop it."
 
 ## What it does not say
 
-That no perspective is ever at fault. Sensitized 'wanting' (THEORY-895) is
+That no perspective is ever at fault. Sensitized 'wanting' ([THEORY-895](../theory.d/THEORY-895.md)) is
 a perspective's own change, and the defeater asks whether
 hyper-palatability is that or a relational failure.

@@ -181,12 +181,12 @@ which fits exit 1 without showing it.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U7–A13 §9
 
-A13 §9 sets flow against a gluttonous regime (CLAIM-tmpprff7, A's): both can be
+A13 §9 sets flow against a gluttonous regime ([CLAIM-tmpprff7](CLAIM-tmpprff7.md), A's): both can be
 prolonged, focused and pleasant, but in flow several concerns converge on
 one activity and in gluttony one concern dominates despite countervailing
 concerns, and "An adequate account of pleasantness should ideally explain
 the possibility of pleasure under both organizational agreement and
-organizational conflict." A cites this objection and CLAIM-872 for what
+organizational conflict." A cites this objection and [CLAIM-872](CLAIM-872.md) for what
 they hold. The contrast restates this claim's first exit, that flow's
 positivity is intrinsic pleasantness, and adds no evidence on which exit
 holds; the claim is unchanged.

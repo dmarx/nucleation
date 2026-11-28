@@ -34,9 +34,9 @@ summary: >-
   A9 §2 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), on the owner's U5 and the owner's account of wanting and
   liking as saliences relative to the pursuit and consummatory processes
-  (CLAIM-437), on Berridge and Kringelbach's dissociation (THEORY-893,
-  NOTE-1110). The record holds that the negotiation's potential tracks
-  wanting and not liking (CLAIM-438); this claim adds that neither tracks
+  ([CLAIM-437](CLAIM-437.md)), on Berridge and Kringelbach's dissociation ([THEORY-893](../theory.d/THEORY-893.md),
+  [NOTE-1110](../notes.d/NOTE-1110.md)). The record holds that the negotiation's potential tracks
+  wanting and not liking ([CLAIM-438](CLAIM-438.md)); this claim adds that neither tracks
   benefit. A says the analogy "should not be mistaken for a demonstrated
   neurological equivalence between organisms and economic institutions".
   A9's "Hedonic: How pleasant is its consumption?" is the line the owner's
@@ -68,9 +68,9 @@ demand is an insufficient characterization of the value of consumption."
 
 ## Its relation to the record
 
-CLAIM-437 is the owner's: wanting and liking are saliences relative to
+[CLAIM-437](CLAIM-437.md) is the owner's: wanting and liking are saliences relative to
 pursuit and consummation. The developmental dimension is the record's
-capacity models, the programmer case being CLAIM-602 and CLAIM-605's
+capacity models, the programmer case being [CLAIM-602](CLAIM-602.md) and [CLAIM-605](CLAIM-605.md)'s
 substituted capacity. That revealed demand fails as evidence of service
-once shaped is CLAIM-tmpotbk7; this claim says it fails even unshaped,
+once shaped is [CLAIM-tmpotbk7](CLAIM-tmpotbk7.md); this claim says it fails even unshaped,
 because it measures the first dimension only.

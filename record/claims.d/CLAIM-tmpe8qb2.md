@@ -28,8 +28,8 @@ statement: >-
 summary: >-
   A9 §10 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28): "I am increasingly sympathetic to your skepticism", after
-  the owner's U5 (QUESTION-tmpwgvc2). It objects to the reading of A3's
-  join (CLAIM-tmp0ja6g) on which one fundamental dyad underlies the rest,
+  the owner's U5 ([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md)). It objects to the reading of A3's
+  join ([CLAIM-tmp0ja6g](CLAIM-tmp0ja6g.md)) on which one fundamental dyad underlies the rest,
   A3's "epistemic" and "metabolic primacy" included; it leaves open that
   the relations share a family resemblance. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -59,6 +59,6 @@ composed of these activities."
 
 That the five properties A3 gave its family are enough to make the
 relations one: they are shared, and the relations still differ in what
-they couple. A3 had itself named this as its defeater (CLAIM-tmp0ja6g).
+they couple. A3 had itself named this as its defeater ([CLAIM-tmp0ja6g](CLAIM-tmp0ja6g.md)).
 What it does not deny is that composition can be studied as one
 apparatus.

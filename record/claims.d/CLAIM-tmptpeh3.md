@@ -65,5 +65,5 @@ of items already met.
 ## Its use
 
 It is the owner's U14 point in a number: position fixes λ, attention fixes r.
-A28 §5 builds on it the propagation matrix (CLAIM-tmpgu4gz), and A28 §6 the
-pressure toward cheap signals on nodes with small ρ (CLAIM-tmp77yy6).
+A28 §5 builds on it the propagation matrix ([CLAIM-tmpgu4gz](CLAIM-tmpgu4gz.md)), and A28 §6 the
+pressure toward cheap signals on nodes with small ρ ([CLAIM-tmp77yy6](CLAIM-tmp77yy6.md)).

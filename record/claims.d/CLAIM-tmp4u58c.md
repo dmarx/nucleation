@@ -37,14 +37,14 @@ statement: >-
   internal attention economy
 summary: >-
   A9 §11 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), applying the owner's sense of curation (TERM-tmpecif9) to
-  the record's self as a mess of perspectives (CLAIM-1196) and to the
-  owner's perspective-relative wanting and liking (CLAIM-437): "a
+  2026-11-28), applying the owner's sense of curation ([TERM-tmpecif9](../terms.d/TERM-tmpecif9.md)) to
+  the record's self as a mess of perspectives ([CLAIM-1196](CLAIM-1196.md)) and to the
+  owner's perspective-relative wanting and liking ([CLAIM-437](CLAIM-437.md)): "a
   perspective does not merely possess its own salience ordering; it can
   modify the salience of outputs for other perspectives". A ties the
-  internal competition to CLAIM-438, that the negotiation's potential
+  internal competition to [CLAIM-438](CLAIM-438.md), that the negotiation's potential
   tracks wanting, not liking. The step inside a self of A7 §14's
-  collective claim (CLAIM-tmpdbs2c). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  collective claim ([CLAIM-tmpdbs2c](CLAIM-tmpdbs2c.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: TERM-tmpecif9 CLAIM-tmpdbs2c TERM-tmp366sr — filed from the same exchange, Proposed, Open or Deferred -->
@@ -69,7 +69,7 @@ functional benefit or long-term viability."
 
 ## Its relation to the record
 
-CLAIM-437 gives each perspective its own salience ordering; this claim
+[CLAIM-437](CLAIM-437.md) gives each perspective its own salience ordering; this claim
 adds a second-order operation, one perspective reweighting another's
-outputs for a third. CLAIM-438's sensitized wanting is the internal case
-of appetitive curation winning (TERM-tmp366sr).
+outputs for a third. [CLAIM-438](CLAIM-438.md)'s sensitized wanting is the internal case
+of appetitive curation winning ([TERM-tmp366sr](../terms.d/TERM-tmp366sr.md)).

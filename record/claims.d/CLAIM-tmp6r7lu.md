@@ -77,17 +77,17 @@ addictive dispositions among its consumers."
 
 ## What it rests on
 
-- The owner's feed model (CLAIM-tmppiv05), in which r_i was a parameter.
-- CLAIM-445: a protective regime becomes self-maintaining when what it
+- The owner's feed model ([CLAIM-tmppiv05](CLAIM-tmppiv05.md)), in which r_i was a parameter.
+- [CLAIM-445](CLAIM-445.md): a protective regime becomes self-maintaining when what it
   authorizes shifts the conditions of its own necessity, in a person, an
   institution or a system of states. This claim is a pursuit regime of the
   same shape whose conditions are partly held by another organization.
-- The owner's CLAIM-tmpe432a, the attention economy as paperclip
+- The owner's [CLAIM-tmpe432a](CLAIM-tmpe432a.md), the attention economy as paperclip
   maximizing, of which the institutional half is a case; the interaction
-  rate is one of CLAIM-tmphw13u's levers.
-- TERM-100's maintenance provenance, the sense in which the maintenance is
+  rate is one of [CLAIM-tmphw13u](CLAIM-tmphw13u.md)'s levers.
+- [TERM-100](../terms.d/TERM-100.md)'s maintenance provenance, the sense in which the maintenance is
   external while formation may have been the person's own.
 
 ## Persistence across absence
 
-How such a regime survives a break in use is CLAIM-tmp8jh70.
+How such a regime survives a break in use is [CLAIM-tmp8jh70](CLAIM-tmp8jh70.md).

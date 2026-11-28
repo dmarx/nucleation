@@ -39,11 +39,11 @@ statement: >-
 summary: >-
   The assistant's gap fill on A9 §§1–2 of the exchange "Explain Questions
   Answer Game" (ChatGPT, 2026-11-28), on the owner's U5
-  (QUESTION-tmpwgvc2): A9 opens "The wanting–liking distinction gives us
+  ([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md)): A9 opens "The wanting–liking distinction gives us
   a way to separate motivational selection from the consequences of
   actual consumption" and tabulates wanting beside demand and liking
   beside consumption, but its argument that supply–demand and
-  production–consumption differ (CLAIM-tmpya3sx) uses none of it, and the
+  production–consumption differ ([CLAIM-tmpya3sx](CLAIM-tmpya3sx.md)) uses none of it, and the
   dissociations it lists between wanting and liking ("consumed without
   being liked", "liked without being strongly wanted") are both within
   consumption. The link between the owner's lever and the separation is
@@ -72,16 +72,16 @@ difference between wanting and liking.
 
 1. **Where the separation comes from.** Allocating access (supply,
    demand, bidding) against coupling through use (production,
-   incorporation). A difference in what is coupled, which CLAIM-tmpya3sx
+   incorporation). A difference in what is coupled, which [CLAIM-tmpya3sx](CLAIM-tmpya3sx.md)
    states.
-2. **Where wanting and liking sit.** On the owner's account (CLAIM-437)
+2. **Where wanting and liking sit.** On the owner's account ([CLAIM-437](CLAIM-437.md))
    they are saliences relative to a pursuit process and a consummatory
    process of the same consumer. Both are on the consuming side. Demand
    is one expression of wanting under constraints; it is not the only
    one, and wanting can be strong where no market exists.
 3. **What the lever does in A9.** It splits curation into appetitive and
-   consummatory (DISTINCTION-tmp6mbx8) and explains why revealed demand
-   measures only one dimension of consumption (CLAIM-tmpfbglx). Those
+   consummatory ([DISTINCTION-tmp6mbx8](../distinctions.d/DISTINCTION-tmp6mbx8.md)) and explains why revealed demand
+   measures only one dimension of consumption ([CLAIM-tmpfbglx](CLAIM-tmpfbglx.md)). Those
    are real uses, and they are within the consuming side.
 
 ## What would make the lever do the owner's job

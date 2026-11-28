@@ -40,13 +40,13 @@ statement: >-
 summary: >-
   A9 §9 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), "curatorial crowding out" in A9 §12, joining the owner's U3
-  (CLAIM-tmpf63mn) and the owner's split between quality assurance and
-  curation (DISTINCTION-tmprzhyk): "The producer has displaced QA costs
+  ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)) and the owner's split between quality assurance and
+  curation ([DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)): "The producer has displaced QA costs
   onto a consumer who was also supposed to perform curation." The
-  crowding is CLAIM-1288's structure, reactive work consuming a shared
+  crowding is [CLAIM-1288](CLAIM-1288.md)'s structure, reactive work consuming a shared
   budget's transformative share; generative favouritism is the record's
   gamed-evaluator structure with the producer as optimizer
-  (CLAIM-tmpcv6i6). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  ([CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpf63mn DISTINCTION-tmprzhyk — filed from the same exchange, Proposed, Open or Deferred -->
@@ -78,25 +78,25 @@ applicable QA requirements."
 
 ## Its relation to the record
 
-- **CLAIM-1288**: reactive work and transformative engineering on one
+- **[CLAIM-1288](CLAIM-1288.md)**: reactive work and transformative engineering on one
   budget, the reactive taking precedence. Here assurance is the reactive
   work and curation the part consumed.
-- **CLAIM-tmpcv6i6**: what is selected against a bounded evaluator's
+- **[CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)**: what is selected against a bounded evaluator's
   verdicts acquires its cheap signals. Generative favouritism is that,
   with producers optimizing against curators (A9 §8: researchers to
   conference criteria, publishers to recommenders, websites to search
-  engines), which the record holds for search in CLAIM-tmpzml5c.
+  engines), which the record holds for search in [CLAIM-tmpzml5c](CLAIM-tmpzml5c.md).
 
 ## Note of 2026-11-28: the lead's reconciliation of the filing's sections
 
 <!-- inactive-ok-file: CLAIM-tmpgi8hw ARG-tmp4jnoo CLAIM-tmple6cc — Proposed; filed in the same pull request, from another section of the exchange -->
 
-This claim (A9 §9) and CLAIM-tmple6cc (A15 and A18) were filed by
+This claim (A9 §9) and [CLAIM-tmple6cc](CLAIM-tmple6cc.md) (A15 and A18) were filed by
 different sections of the same exchange and state one mechanism: a
 shared review budget is taken up by assurance work, and the
 comparative or curatorial judgement the same reviewers were to supply
 goes undone. They are now marked as complements. The condition that
-CLAIM-tmpgi8hw finds in A18's toy model, and that ARG-tmp4jnoo makes
+[CLAIM-tmpgi8hw](CLAIM-tmpgi8hw.md) finds in A18's toy model, and that [ARG-tmp4jnoo](../arguments.d/ARG-tmp4jnoo.md) makes
 explicit, applies here too: displaced assurance crowds out curation
 only if assurance takes priority within the budget. Under a fixed
 split, both kinds of work dilute together as the number of

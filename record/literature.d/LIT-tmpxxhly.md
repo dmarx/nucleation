@@ -16,7 +16,7 @@ published: '2022-09-02'
 doi: '10.3389/fpsyg.2022.899142'
 first_author: 'Hao'
 summary: >-
-  The survey study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) reports as finding, in 282 employees across 37 virtual teams, that psychological safety statistically mediated the relation between coworker trust and knowledge sharing, and that virtuality could strengthen the trust–safety relation; A itself warns the mediation is not causal proof. It bears on CLAIM-tmp9q4q1. Unverified until read.
+  The survey study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) reports as finding, in 282 employees across 37 virtual teams, that psychological safety statistically mediated the relation between coworker trust and knowledge sharing, and that virtuality could strengthen the trust–safety relation; A itself warns the mediation is not causal proof. It bears on [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp9q4q1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The survey study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) reports as finding, in 282 employees across 37 virtual teams, that psychological safety statistically mediated the relation between coworker trust and knowledge sharing, and that virtuality could strengthen the trust–safety relation; A itself warns the mediation is not causal proof. It bears on CLAIM-tmp9q4q1. Unverified until read.
+Deferred. The survey study A14 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) reports as finding, in 282 employees across 37 virtual teams, that psychological safety statistically mediated the relation between coworker trust and knowledge sharing, and that virtuality could strengthen the trust–safety relation; A itself warns the mediation is not causal proof. It bears on [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md). Unverified until read.

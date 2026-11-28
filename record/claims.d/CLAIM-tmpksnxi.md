@@ -31,12 +31,12 @@ statement: >-
   effective instrument of capture
 summary: >-
   A7 §8 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), A's development of the owner's U4 (CLAIM-tmpv5kyd), with
+  2026-11-28), A's development of the owner's U4 ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)), with
   "curatorial capture" from A7 §13. A's two-by-two: saturation,
   effective curation, compound failure, curatorial capture. The capture
   side is the record's account of a governing metric with unbounded
-  authority (CLAIM-1334) and of paperclip-style jurisdiction
-  (CLAIM-tmpzml5c); the saturation side is CLAIM-tmpkkn1e. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  authority ([CLAIM-1334](CLAIM-1334.md)) and of paperclip-style jurisdiction
+  ([CLAIM-tmpzml5c](CLAIM-tmpzml5c.md)); the saturation side is [CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd CLAIM-tmpkkn1e — filed from the same exchange, Proposed, Open or Deferred -->
@@ -64,7 +64,7 @@ should not be conflated."
 
 ## Its relation to the record
 
-Capture is the record's CLAIM-1334 (an accurate metric can still
+Capture is the record's [CLAIM-1334](CLAIM-1334.md) (an accurate metric can still
 dominate) seen from the curator; "Metric accuracy does not establish the
 legitimacy of its curatorial jurisdiction" (A7 §9). Saturation is
-CLAIM-tmpkkn1e.
+[CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md).

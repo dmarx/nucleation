@@ -38,10 +38,10 @@ summary: >-
   A7 §14 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), A's proposed join of the question–answer game, the
   production–consumption relation and the curatorial problem, applied to
-  the owner's pseudo-self (CLAIM-1179) and the record's identity as a slow
-  mode of the game (CLAIM-1165). "Under this account, governance of
+  the owner's pseudo-self ([CLAIM-1179](CLAIM-1179.md)) and the record's identity as a slow
+  mode of the game ([CLAIM-1165](CLAIM-1165.md)). "Under this account, governance of
   curation is governance of what an organization can become." A9 §11
-  takes the same step inside a self (CLAIM-tmp4u58c). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  takes the same step inside a self ([CLAIM-tmp4u58c](CLAIM-tmp4u58c.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp4u58c — filed from the same exchange, Proposed, Open or Deferred -->
@@ -64,7 +64,7 @@ its own continuation."
 
 ## What it rests on
 
-CLAIM-1165: a collective identity is the maintained organization of a
+[CLAIM-1165](CLAIM-1165.md): a collective identity is the maintained organization of a
 question–answer game. If that holds, and the game cannot be played
 without selection, what selects is part of the organization. The step
 from "part of the organization" to "constitutive of identity" is the

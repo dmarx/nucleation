@@ -18,7 +18,7 @@ line:
 - record-as-apparatus
 summary: >-
   The name is the owner's, at U17 of the exchange "Explain Questions Answer
-  Game" (ChatGPT, 2026-11-28): the structure CLAIM-1302 describes needs a
+  Game" (ChatGPT, 2026-11-28): the structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a
   new term, and "maybe we could use the term "record" here to align with
   the language we're already using for luria." The definition is A29's ("A
   maintained memory structured to preserve distinctions about past objects,
@@ -50,15 +50,15 @@ objects in the record."
 
 ## The job it does
 
-It holds what CLAIM-1302 and CLAIM-1321 say a feed's memory must be: the
+It holds what [CLAIM-1302](../claims.d/CLAIM-1302.md) and [CLAIM-1321](../claims.d/CLAIM-1321.md) say a feed's memory must be: the
 history of the decisions that shaped the contents, of which a deterministic
 query's why-provenance needs only the judgements kept. A29 proposes
-restating CLAIM-1302 as "Curatorial records preserve the provenance of
-selection" and applying CLAIM-1321's decomposition "to recordkeeping". Those
+restating [CLAIM-1302](../claims.d/CLAIM-1302.md) as "Curatorial records preserve the provenance of
+selection" and applying [CLAIM-1321](../claims.d/CLAIM-1321.md)'s decomposition "to recordkeeping". Those
 are proposals on held entries, recorded in their dated notes; no status or
 title was changed.
 
-The senses of provenance a record may keep are TERM-100's: formation,
+The senses of provenance a record may keep are [TERM-100](TERM-100.md)'s: formation,
 maintenance and source. A29 ties the term there: "Memory allows history to
 remain consequential without necessarily making that history legible ... A
 record can make aspects of that history available for interrogation."
@@ -69,11 +69,11 @@ record can make aspects of that history available for interrogation."
   record, and the term is general.
 - Not a feed with extra fields. A29: "Two feeds can be identical despite
   having different histories of formation. A suitably structured record
-  makes those differences legible." DISTINCTION-tmpz91qv.
+  makes those differences legible." [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md).
 - The word is already used throughout this record for luria's record; the
   owner chose it for that reason. A narrower word ("ledger", "register")
   would avoid the reflexive reading; that is the owner's call.
 
 ## Distinctions
 
-From a feed: DISTINCTION-tmpz91qv.
+From a feed: [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md).

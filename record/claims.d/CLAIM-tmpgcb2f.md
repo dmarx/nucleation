@@ -33,14 +33,14 @@ bears_on:
 - QUESTION-053
 summary: >-
   A22 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U12, reading THEORY-887 (Lerman, Yan and
+  2026-11-28), on the owner's U12, reading [THEORY-887](../theory.d/THEORY-887.md) (Lerman, Yan and
   Wu's majority illusion): "What began as a topological distortion of
   apparent affective prevalence can become a mechanism of actual affective
   formation." A says itself that "This transition is not established by
   the majority-illusion study itself. It is a developmental hypothesis our
-  framework adds to it." The record held the illusion (THEORY-887) and a
-  minority's apparent size inflated by silence (THEORY-242), and
-  CLAIM-415's person organized by a judgement no collective holds; not the
+  framework adds to it." The record held the illusion ([THEORY-887](../theory.d/THEORY-887.md)) and a
+  minority's apparent size inflated by silence ([THEORY-242](../theory.d/THEORY-242.md)), and
+  [CLAIM-415](CLAIM-415.md)'s person organized by a judgement no collective holds; not the
   step from perceived to formed affect. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-415 THEORY-887 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
@@ -59,11 +59,11 @@ encounters the favored objects, potentially develops a new appraisal, and
 perhaps begins curating those objects itself." The star's numbers are right
 (1/13 = 7.7%; each leaf's only neighbour is the hub).
 
-## What THEORY-887 carries and what it does not
+## What [THEORY-887](../theory.d/THEORY-887.md) carries and what it does not
 
-THEORY-887 carries the first step: how a rare attribute looks prevalent
+[THEORY-887](../theory.d/THEORY-887.md) carries the first step: how a rare attribute looks prevalent
 locally. It carries nothing about what the seeing does. The second step is
-the one CLAIM-415 states for judgements (a person shaped by a collective
+the one [CLAIM-415](CLAIM-415.md) states for judgements (a person shaped by a collective
 judgement that no collective holds), with apparent enthusiasm in place of a
 judgement and new encounters as the route; it is held here as A's
 hypothesis. The
@@ -72,6 +72,6 @@ apparent prevalence varied.
 
 ## Bearing
 
-On QUESTION-053: a convergence of member affect produced this way would be
+On [QUESTION-053](../questions.d/QUESTION-053.md): a convergence of member affect produced this way would be
 the convergence that question sets against a group subject, with a
 topological rather than a coupling cause.

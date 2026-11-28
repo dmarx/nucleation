@@ -39,13 +39,13 @@ summary: >-
   A22 §8 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), "Addiction, flow and the cost of internal coordination", and
   its candidate claim "Local fluency can coexist with systemic
-  maladaptation". It applies CLAIM-1075 (flow-regulation, not flow, is the
+  maladaptation". It applies [CLAIM-1075](CLAIM-1075.md) (flow-regulation, not flow, is the
   achievement) and the record's account of flow as coinciding valuations
-  (CLAIM-162) to addiction. A hypothesis A calls such. The wording is A's
+  ([CLAIM-162](CLAIM-162.md)) to addiction. A hypothesis A calls such. The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpojysa CLAIM-tmpoj45s CLAIM-tmp29zzn CLAIM-162 CLAIM-358 — Proposed; filed from the same exchange, and the held neighbours -->
+<!-- inactive-ok-file: CLAIM-tmpojysa CLAIM-tmp29zzn CLAIM-162 — Proposed; filed from the same exchange, and the held neighbours -->
 
 # CLAIM-tmphf51l: An addictive activity may be favoured because it offers cheap local coordination among competing concerns
 
@@ -77,17 +77,17 @@ A22's table:
 And: "The capacity to enter an absorbed state is different from the
 capacity to regulate entry, persistence, interruption and recovery.
 Addiction may involve an impairment of the latter even when the former
-remains highly developed", which is CLAIM-1075's distinction carried to a
+remains highly developed", which is [CLAIM-1075](CLAIM-1075.md)'s distinction carried to a
 person.
 
 ## On the record
 
-CLAIM-162 says flow is effortless because an activity's immediate reward
+[CLAIM-162](CLAIM-162.md) says flow is effortless because an activity's immediate reward
 and its longer-run value coincide, so nothing need be overridden. The
 claim here adds that the coincidence can be bought locally, inside an
 activity whose rules remove the conflicts, while the conflicts outside it
 are untouched; that is what makes it a refuge. Two rows of the table are
-CLAIM-tmp29zzn (alternatives less accessible) and CLAIM-tmpojysa's wider
+[CLAIM-tmp29zzn](CLAIM-tmp29zzn.md) (alternatives less accessible) and [CLAIM-tmpojysa](CLAIM-tmpojysa.md)'s wider
 disintegration, so the claim's own content is the first: the
 coordination's cheapness as a draw.
 

@@ -302,12 +302,12 @@ another process from acquiring unrestricted interpretive authority", A24
 
 A18 §9 cites this claim, correctly, for how "historically reinforced
 allocations of authority can entrench perspectives that acquire influence
-early", and with CLAIM-443 proposes "Epistemic selection can become
+early", and with [CLAIM-443](CLAIM-443.md) proposes "Epistemic selection can become
 reflexive": "A perspective can acquire authority through its compatibility
 with existing evaluative arrangements and then use that authority to
 reproduce the arrangements that established its compatibility." That is
 this claim's loop with the grant earned by compatibility rather than by
-being right; it is held here and in CLAIM-404's interpretation–authority
+being right; it is held here and in [CLAIM-404](CLAIM-404.md)'s interpretation–authority
 loop, and not filed again. A18 §10's governance fitness depending on
 prevalence and authority, G_i(x_t, W_t), would model it and is not built
-(CLAIM-tmp2bm64). The selection it starts from is CLAIM-tmpcf3pz.
+([CLAIM-tmp2bm64](CLAIM-tmp2bm64.md)). The selection it starts from is [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md).

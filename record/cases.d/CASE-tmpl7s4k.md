@@ -28,8 +28,8 @@ summary: >-
   raised carbon dioxide, raised glucose, raised temperature, gut
   distension). Textbook physiology, documented; A3's own citations were not
   named and are not registered. It is the record's first case of a reflex.
-  It illustrates CLAIM-tmpofhrc and is the boundary case A5 §2 names for
-  TERM-101 (is a reflex arc a grant?) and that TERM-104 excludes from the
+  It illustrates [CLAIM-tmpofhrc](../claims.d/CLAIM-tmpofhrc.md) and is the boundary case A5 §2 names for
+  [TERM-101](../terms.d/TERM-101.md) (is a reflex arc a grant?) and that [TERM-104](../terms.d/TERM-104.md) excludes from the
   motivating perspectives. The example is the owner's; the instances and
   wording are A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
@@ -62,15 +62,15 @@ response without requiring conscious deliberation."
 
 ## What it cannot show
 
-- **That the reflex is affect.** A7 §9, and TERM-104: "A fixed reflex may
+- **That the reflex is affect.** A7 §9, and [TERM-104](../terms.d/TERM-104.md): "A fixed reflex may
   recruit action without exhibiting the organized, revisable
   interpretation" an organizational perspective needs.
 - **That the arc is a grant.** A5 §2 offers it as "a *standing grant of
   authority*" and also as the test of the line between "a maintained
-  relation of authority" and "an ordinary causal mechanism". TERM-101's
+  relation of authority" and "an ordinary causal mechanism". [TERM-101](../terms.d/TERM-101.md)'s
   note of 2026-11-28 takes that up: the baroreflex's gain is reset by
   descending control, the withdrawal reflex can be suppressed at will, and
   those modulations are what a grant's maintained relation would be. The
-  case is also the nearest held instance of what CLAIM-443 calls
+  case is also the nearest held instance of what [CLAIM-443](../claims.d/CLAIM-443.md) calls
   amortized governance, with its amortization done by evolution and
   development rather than by learning.

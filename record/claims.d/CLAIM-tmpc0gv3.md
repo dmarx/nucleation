@@ -30,10 +30,10 @@ statement: >-
   gain of 2 capped at 1, which puts it at one half
 summary: >-
   The assistant's gap fill on A3 §6 of the exchange "Explain Questions
-  Answer Game" (ChatGPT, 2026-11-28), a model's reading in ADR-137's
+  Answer Game" (ChatGPT, 2026-11-28), a model's reading in [ADR-137](../decisions.d/ADR-137.md)'s
   sense: the widget's slider "Initial alternative production capacity"
   and its title "Illustrative mutual capability trap" suggest an outcome
-  that depends on the start, and A3's text a trap, which CLAIM-tmpxhlez
+  that depends on the start, and A3's text a trap, which [CLAIM-tmpxhlez](CLAIM-tmpxhlez.md)
   carries. Derived and checked with python3 -I
   (scratch/formal/s2a_coupled_capacity_trap.py): with e = 0 and the widget's start (0.65, 0.6), capacities
   after 60 cycles are 0.00008 and 0.00036, and from (0.999, 1.0) both
@@ -91,11 +91,11 @@ maintenance, and no trap.
 Reinforcement that outruns decay over some range. With the inflow
 min(1, 2c²) in place of c² and e = 0, there are fixed points at 0, 1/2
 and 1: starts at 0.49 decay to 0 and starts at 0.51 reach full capacity.
-That is the threshold structure of CLAIM-463 (the same conditions sustain
+That is the threshold structure of [CLAIM-463](CLAIM-463.md) (the same conditions sustain
 both the capacity and its absence), which A3's map lacks.
 
 ## What it does not say
 
-That A3's verbal claim (CLAIM-tmpxhlez) is false. A capacity to demand
+That A3's verbal claim ([CLAIM-tmpxhlez](CLAIM-tmpxhlez.md)) is false. A capacity to demand
 can be lost to disuse; the model just does not show that the loss is a
 trap.

@@ -169,8 +169,8 @@ first case, and this claim says nothing against it.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15
 
-A15 §4, after the owner's U8 (CLAIM-tmpndl8b), proposes two evaluative dimensions,
-v = (D, A), negative and positive appraisal, citing NOTE-1101 and NOTE-1108
+A15 §4, after the owner's U8 ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)), proposes two evaluative dimensions,
+v = (D, A), negative and positive appraisal, citing [NOTE-1101](../notes.d/NOTE-1101.md) and [NOTE-1108](../notes.d/NOTE-1108.md)
 but not this claim, and adds: "we should distinguish a zero-valued positive
 appraisal from the absence of a process capable of producing such an
 appraisal... A thermostat does not necessarily find its operating
@@ -181,5 +181,5 @@ neutrality. The owner's point adds an architectural reading that this
 claim does not state: an organization can have the apparatus for one
 channel and lack the other's. It supports the claim's reading of the
 channels as perspectives with authorities of their own over
-CLAIM-898's single-evaluator reading only as an analogy, and is noted,
+[CLAIM-898](CLAIM-898.md)'s single-evaluator reading only as an analogy, and is noted,
 not linked.

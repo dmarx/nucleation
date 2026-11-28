@@ -99,14 +99,14 @@ the model as stated.
 
 ## How it stands to the record
 
-- CLAIM-162: in flow no interest has to be overridden. A13 §9 sets
+- [CLAIM-162](CLAIM-162.md): in flow no interest has to be overridden. A13 §9 sets
   gluttony against it: both can be prolonged, focused and pleasant; in
   flow several concerns converge on one activity, in gluttony "one concern
   dominates despite countervailing concerns". The difference is in the
   organization of the activity, not its duration or intensity.
-- CLAIM-446's anxiety as a governance-maintained regime is the defensive
+- [CLAIM-446](CLAIM-446.md)'s anxiety as a governance-maintained regime is the defensive
   counterpart: a regime held by the authority it grants, not by a belief.
 - A13's close: "the capacity to be satisfied by a realization without
   becoming organized around its reproduction is itself an important form
-  of organizational autonomy." A13 §14 warns from THEORY-494 against
+  of organizational autonomy." A13 §14 warns from [THEORY-494](../theory.d/THEORY-494.md) against
   moralizing the account.

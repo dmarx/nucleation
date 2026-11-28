@@ -36,14 +36,14 @@ statement: >-
   revisability of the coupling itself
 summary: >-
   A3 §§3 and 10 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), A's answer to the owner's U2 (QUESTION-tmproep1), which
-  extends the record's query–target game (CLAIM-1031) and its exchanged
-  roles (CLAIM-1073): a product is an answer to a demand and also a
+  2026-11-28), A's answer to the owner's U2 ([QUESTION-tmproep1](../questions.d/QUESTION-tmproep1.md)), which
+  extends the record's query–target game ([CLAIM-1031](CLAIM-1031.md)) and its exchanged
+  roles ([CLAIM-1073](CLAIM-1073.md)): a product is an answer to a demand and also a
   question put to consumers. A names the family "reciprocal
   specification–realization games", gives it a coupled-state form and
   five distinguishing properties, and calls the join "a new synthesis of
   the repository's ideas, rather than an existing adopted thesis". A9 §10,
-  after the owner's U5, retreats from it to composition (CLAIM-tmpe8qb2).
+  after the owner's U5, retreats from it to composition ([CLAIM-tmpe8qb2](CLAIM-tmpe8qb2.md)).
   The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
@@ -68,7 +68,7 @@ concerns the maintenance and revisability of the coupling itself."
   ("Can you realize something that satisfies this need under these
   constraints?"); an offering is a question to a consumer ecology ("Can
   you find a use for this?"); an invention "interrogates the environment
-  for possible uses". So, with CLAIM-1073, each side both specifies and
+  for possible uses". So, with [CLAIM-1073](CLAIM-1073.md), each side both specifies and
   realizes.
 - **The form.** Processes A and B with states x_t, y_t: a_t ~ π_A(· | x_t,
   b_{t−1}), b_t ~ π_B(· | y_t, a_t), x_{t+1} = F_A(x_t, a_t, b_t),
@@ -79,11 +79,11 @@ concerns the maintenance and revisability of the coupling itself."
   learning, expression and interpretation, invention and adoption,
   variation and selection, offering and accepting, perception and
   action, metabolic production and utilization. "Strategic games would be
-  a subclass", which A ties to QUESTION-524.
+  a subclass", which A ties to [QUESTION-524](../questions.d/QUESTION-524.md).
 - **Precedents A names.** Marx's 1857 introduction to the Grundrisse
-  (LIT-tmpf8fuw: "Production thus not only creates an object for the
+  ([LIT-tmpf8fuw](../literature.d/LIT-tmpf8fuw.md): "Production thus not only creates an object for the
   subject, but also a subject for the object", checked against the text)
-  and Millikan's producer–consumer biosemantics (THEORY-2234, NOTE-2324).
+  and Millikan's producer–consumer biosemantics ([THEORY-2234](../theory.d/THEORY-2234.md), [NOTE-2324](../notes.d/NOTE-2324.md)).
 
 ## Where it stands
 

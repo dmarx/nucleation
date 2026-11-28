@@ -38,10 +38,10 @@ summary: >-
   process that overrides background motivational priors in favor of
   reproducing the results of recent consumption." Filed in the owner's
   voice, Proposed: the owner put it as a possibility ("I'm wondering if
-  maybe") and did not adopt it. A answered with a model (CASE-tmphfm1y), an
-  objection (CLAIM-tmpdfz1y) and a reading of hedonism as governance (CLAIM-tmpqmwur); the
+  maybe") and did not adopt it. A answered with a model ([CASE-tmphfm1y](../cases.d/CASE-tmphfm1y.md)), an
+  objection ([CLAIM-tmpdfz1y](CLAIM-tmpdfz1y.md)) and a reading of hedonism as governance ([CLAIM-tmpqmwur](CLAIM-tmpqmwur.md)); the
   owner's next turn (U7) asked whether the loop is better called gluttony
-  (CLAIM-tmpprff7).
+  ([CLAIM-tmpprff7](CLAIM-tmpprff7.md)).
 ---
 <!-- inactive-ok-file: CASE-tmphfm1y CLAIM-437 CLAIM-438 CLAIM-tmpdfz1y CLAIM-tmpprff7 CLAIM-tmpqmwur THEORY-893 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
@@ -59,23 +59,23 @@ agent brought to the encounter ("background motivational priors").
 Two parts are separable, as A13 noted at U7: that consumption generates
 a disposition toward reproducing what was consumed, and that the
 disposition overrides the background. The first is a candidate
-mechanism; the second is a matter of how motivation is governed (CLAIM-tmpqmwur).
+mechanism; the second is a matter of how motivation is governed ([CLAIM-tmpqmwur](CLAIM-tmpqmwur.md)).
 
 ## How it stands to the record
 
-- CLAIM-437 (the owner's, 2026-10-24) puts wanting and liking in
+- [CLAIM-437](CLAIM-437.md) (the owner's, 2026-10-24) puts wanting and liking in
   different processes, pursuit and consummation. This claim gives liking
   an operational face in the pursuit process: liking is read off its
   effect on wanting immediately after consumption. That is what
-  CLAIM-438 warns of: an ordering read from pursuit tracks wanting, and
-  THEORY-893 has wanting rise without liking.
-- CLAIM-437's note of 2026-10-24 already names hedonic authority, how
+  [CLAIM-438](CLAIM-438.md) warns of: an ordering read from pursuit tracks wanting, and
+  [THEORY-893](../theory.d/THEORY-893.md) has wanting rise without liking.
+- [CLAIM-437](CLAIM-437.md)'s note of 2026-10-24 already names hedonic authority, how
   much hedonic impact influences the negotiation; the owner's "overrides"
   is that authority made large.
 
 ## Objections and what it does not say
 
-- CLAIM-tmpdfz1y (A's) objects that the measure the claim suggests identifies the
+- [CLAIM-tmpdfz1y](CLAIM-tmpdfz1y.md) (A's) objects that the measure the claim suggests identifies the
   net change in motivation that consumption causes, which satiation,
   relief, learning and compulsion also move, and that pleasant
   encounters can end the wish for more.

@@ -317,5 +317,5 @@ and not a construction; the lead's stage stays idea. It keeps the lead's
 four predicates apart and says the affective account "principally
 contributes to affordability, activation and practical accessibility. It
 should not collapse normative permissibility into motivational costs",
-CLAIM-1265's safeguard. Affective cost as one of the resources is
-CLAIM-tmpmrtjn; what shrinks Q_i is CLAIM-tmpcf3pz's selection.
+[CLAIM-1265](../claims.d/CLAIM-1265.md)'s safeguard. Affective cost as one of the resources is
+[CLAIM-tmpmrtjn](../claims.d/CLAIM-tmpmrtjn.md); what shrinks Q_i is [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s selection.

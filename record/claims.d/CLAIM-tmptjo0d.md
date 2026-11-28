@@ -45,10 +45,10 @@ summary: >-
   communication can translate concern-relative significance between
   different repertoires of possible action.**" A9 names "**affective
   scaffolding of agency**" and the six outcomes from contagion to
-  exclusion. The record held claim and grant as levels (CLAIM-tmp85bhw),
-  communication as transduction in a reading (THEORY-1278), and Massumi's
-  affect as "not a content that can be transported" (THEORY-1286, on
-  QUESTION-053), but no claim of the record's own that inter-level
+  exclusion. The record held claim and grant as levels ([CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)),
+  communication as transduction in a reading ([THEORY-1278](../theory.d/THEORY-1278.md)), and Massumi's
+  affect as "not a content that can be transported" ([THEORY-1286](../theory.d/THEORY-1286.md), on
+  [QUESTION-053](../questions.d/QUESTION-053.md)), but no claim of the record's own that inter-level
   communication changes the kind of state and repertoire. A9 §4's
   consequence for empathy, "empathy need not require affective
   replication", is held here only as a consequence; the exchange's later
@@ -57,7 +57,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmphxx78 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-tmp85bhw THEORY-1278 THEORY-1286 THEORY-126 — Proposed; the held entries set beside this claim -->
 
 # CLAIM-tmptjo0d: Inter-level affective communication translates significance between action repertoires
@@ -110,15 +109,15 @@ responding to the concerns that originally generated the emotion".
 
 ## Where the record had it in part
 
-- **QUESTION-053** asks whether organizational affect is a group subject's
+- **[QUESTION-053](../questions.d/QUESTION-053.md)** asks whether organizational affect is a group subject's
   state or members' synchronized convergence. This claim takes neither
-  side; it says convergence (THEORY-126's option) is one outcome among six
+  side; it says convergence ([THEORY-126](../theory.d/THEORY-126.md)'s option) is one outcome among six
   and not what responsiveness needs.
-- **Massumi** (THEORY-1286): "There is no sameness of affect. There is
+- **Massumi** ([THEORY-1286](../theory.d/THEORY-1286.md)): "There is no sameness of affect. There is
   affective difference in the same event", and affect is "not a content
   that can be transported". A parallel, not a ground: Massumi's affect is
   not a perspective's concern-relative state.
-- **THEORY-1278**: communication as transduction, "the continuity of an
+- **[THEORY-1278](../theory.d/THEORY-1278.md)**: communication as transduction, "the continuity of an
   action through processes that it transforms". A7: "We need not adopt
   that theory wholesale to recognize that the significance of a
   communication can be transformed through its uptake."
@@ -127,4 +126,4 @@ responding to the concerns that originally generated the emotion".
 
 That translation is good. Attenuation, amplification, inversion and
 exclusion are translations too, and A9 §7 and §10 are about the ways they
-fail the sender (CLAIM-361, CLAIM-060).
+fail the sender ([CLAIM-361](CLAIM-361.md), [CLAIM-060](CLAIM-060.md)).

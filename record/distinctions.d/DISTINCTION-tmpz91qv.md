@@ -37,7 +37,7 @@ line:
 summary: >-
   The owner's distinction, at U17 of the exchange "Explain Questions Answer
   Game" (ChatGPT, 2026-11-28): a feed "is just a cache" whose main property
-  is its memory, and the structure CLAIM-1302 describes needs a term of its
+  is its memory, and the structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a term of its
   own, "record". The criterion and the slogan are A29's ("Feeds allow the
   past to condition the future. Records can allow the organization to
   interrogate how the past came to condition the future."), and the
@@ -51,11 +51,11 @@ summary: >-
 
 ## The sides
 
-- **Feed** (TERM-tmpe1umo). A29: "The feed's memory is primarily
+- **Feed** ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)). A29: "The feed's memory is primarily
   operational." It conditions future encounters, is bounded in time, holds
   available content and supports consumption (A28 §1's table, column "Feed
   as cache").
-- **Record** (TERM-tmpcxbrk). "The record's memory can additionally be
+- **Record** ([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)). "The record's memory can additionally be
   explanatory." It makes past selection reconstructible, may be durable,
   holds the provenance of availability and supports accountability and
   revision (A28 §1, column "Feed as memory", which U17 renames).
@@ -71,17 +71,17 @@ A memory that is only a feed cannot tell the pair apart; a record can.
 
 ## Why it matters here
 
-The network model of U14 (CLAIM-tmppiv05) needs only feeds: A29, "Our
+The network model of U14 ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)) needs only feeds: A29, "Our
 minimal curatorial network requires memory, but not recordkeeping." To
 understand, contest or govern what that network does to affect needs a
 record: A28 §1's "a provenance-preserving curatorial infrastructure could
 make the formation of an informational and affective environment legible to
 its participants". The same pair bears on addiction: a feed can reinstate a
-motivational regime without keeping how it was formed (CLAIM-tmp8jh70).
+motivational regime without keeping how it was formed ([CLAIM-tmp8jh70](../claims.d/CLAIM-tmp8jh70.md)).
 
 ## Relation to held entries
 
-CLAIM-1302 said a feed's memory "is the durable provenance ... and not a
+[CLAIM-1302](../claims.d/CLAIM-1302.md) said a feed's memory "is the durable provenance ... and not a
 cache"; on this distinction that sentence is about records. A28 first read
 the two as different functions of one feed; the owner's U17 makes them
-different things. Dated notes on CLAIM-1302, CLAIM-1321 and TERM-177 say so.
+different things. Dated notes on [CLAIM-1302](../claims.d/CLAIM-1302.md), [CLAIM-1321](../claims.d/CLAIM-1321.md) and [TERM-177](../terms.d/TERM-177.md) say so.

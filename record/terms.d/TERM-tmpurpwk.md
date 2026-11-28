@@ -26,8 +26,8 @@ summary: >-
   "Potentially useful, but requires evidence of organizational formation
   beyond persistent affective mobilization", and A28 §2 set it beside
   memetic reproduction and affective mobilization as three outcomes of
-  circulation. The record holds the memetic form (CLAIM-1218, CLAIM-1275,
-  CLAIM-1310) and no term for the affective one. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  circulation. The record holds the memetic form ([CLAIM-1218](../claims.d/CLAIM-1218.md), [CLAIM-1275](../claims.d/CLAIM-1275.md),
+  [CLAIM-1310](../claims.d/CLAIM-1310.md)) and no term for the affective one. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1218 CLAIM-1275 CLAIM-tmpfk3w1 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
@@ -62,10 +62,10 @@ A28 §2:
 A24 §10's condition is the operational one: persistence after the hub
 withdraws is not enough, since it can come from learned individual
 dispositions, residual exposure or continued authority
-(CLAIM-tmpfk3w1). The term applies only where new relations among members
-carry the activity, which is LEAD-260's measure for memetic nucleation, and
-where the organization passes QUESTION-260's test of constituting a
-perspective rather than influencing one. CLAIM-1275 already separates the
+([CLAIM-tmpfk3w1](../claims.d/CLAIM-tmpfk3w1.md)). The term applies only where new relations among members
+carry the activity, which is [LEAD-260](../leads.d/LEAD-260.md)'s measure for memetic nucleation, and
+where the organization passes [QUESTION-260](../questions.d/QUESTION-260.md)'s test of constituting a
+perspective rather than influencing one. [CLAIM-1275](../claims.d/CLAIM-1275.md) already separates the
 persistence of seed, organization and perspective; this term is that
 separation with the seed an affectively significant object and the route
 curation.

@@ -173,11 +173,11 @@ McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md), corroborate
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15, U10–A18
 
-A15 §3 and A18 §3 apply this result twice (CLAIM-tmp3i4vb, A's, demonstrated): an
+A15 §3 and A18 §3 apply this result twice ([CLAIM-tmp3i4vb](CLAIM-tmp3i4vb.md), A's, demonstrated): an
 observation map that records only departures from acceptable operation
 cannot tell a pleasant encounter from a neutral one inside the acceptable
 region, and a comparative appraisal that strictly orders two encounters of
 one adequacy class does not factor through the adequacy assessment of the
 pair, "the pairwise version" of this claim, as A18 says. A15 calls its
-version "a direct application" of CLAIM-348; the exact result is this
+version "a direct application" of [CLAIM-348](CLAIM-348.md); the exact result is this
 one. A new application, in the organizational-affect line.

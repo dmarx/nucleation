@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered from the exchange "Explain Questions Answer Game" (A3 §8), 2026-11-28; not read. A lawful copy is located at the Marxists Internet Archive, whose index states that the translation "is licensed by the copyright owner, Martin Nicolaus, exclusively to MIA" (ADR-102); only the passage A quotes was checked there.'
+status_note: 'Registered from the exchange "Explain Questions Answer Game" (A3 §8), 2026-11-28; not read. A lawful copy is located at the Marxists Internet Archive, whose index states that the translation "is licensed by the copyright owner, Martin Nicolaus, exclusively to MIA" ([ADR-102](../decisions.d/ADR-102.md)); only the passage A quotes was checked there.'
 title: 'Grundrisse: Foundations of the Critique of Political Economy (Rough Draft)'
 version: 1
 history:
@@ -32,10 +32,10 @@ summary: >-
   Marx's notebooks of 1857–58, whose Introduction treats production and
   consumption as mutually constitutive. Here because A3 §8 of the exchange
   "Explain Questions Answer Game" (ChatGPT, 2026-11-28) names it as "a
-  striking precedent" for the owner's U2 (QUESTION-tmproep1): "Production
+  striking precedent" for the owner's U2 ([QUESTION-tmproep1](../questions.d/QUESTION-tmproep1.md)): "Production
   thus not only creates an object for the subject, but also a subject for
   the object." It bears on A's family of reciprocal specification–realization
-  processes (CLAIM-tmp0ja6g). The quotation is checked; A's other claims
+  processes ([CLAIM-tmp0ja6g](../claims.d/CLAIM-tmp0ja6g.md)). The quotation is checked; A's other claims
   about the work are unverified until read.
 ---
 
@@ -58,8 +58,8 @@ Nicolaus, Penguin with New Left Review, 1973).
 
 ## Standing in the record
 
-Deferred. Named by A3 §8 for the owner's U2 (QUESTION-tmproep1), as the
+Deferred. Named by A3 §8 for the owner's U2 ([QUESTION-tmproep1](../questions.d/QUESTION-tmproep1.md)), as the
 precedent for production making consumers, which A3 §1 states as "The
 consumer is also a developmental product of the relationship". It bears
-on CLAIM-tmp0ja6g. Its account of production–consumption is unverified
+on [CLAIM-tmp0ja6g](../claims.d/CLAIM-tmp0ja6g.md). Its account of production–consumption is unverified
 until read.

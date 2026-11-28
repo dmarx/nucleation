@@ -42,10 +42,10 @@ summary: >-
   A20 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U12 ("look for points of contact with
   Nucleation's accounts of justice, flow, and resource bounded
-  coordination"). It rests on CLAIM-1075 (flow-regulation, not flow, is
+  coordination"). It rests on [CLAIM-1075](CLAIM-1075.md) (flow-regulation, not flow, is
   the achievement), whose kept interruptions are the ones this regime
   selects against, and joins it to the selection of communications by
-  their affective consequences (CLAIM-tmpcf3pz). A says nothing here about
+  their affective consequences ([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)). A says nothing here about
   a collective subject's experiencing flow. The wording is A's (ChatGPT, in
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
@@ -75,13 +75,13 @@ collective subject experiences psychological flow."
 
 ## On the record
 
-CLAIM-1075 says the achievement is to remove the interruptions that
+[CLAIM-1075](CLAIM-1075.md) says the achievement is to remove the interruptions that
 rediscover what was settled and keep those that expose an unaddressed
 objection. This claim is about the selection that a reward regime exerts
 on the second kind: the regime cannot tell them apart by their cost, since
-both cost the same in the moment, and so penalizes both. CLAIM-710 and
-CLAIM-711 argue whether removing friction removes interruptibility;
+both cost the same in the moment, and so penalizes both. [CLAIM-710](CLAIM-710.md) and
+[CLAIM-711](CLAIM-711.md) argue whether removing friction removes interruptibility;
 this is a third route, through what members learn not to raise, with no
-change to procedure. CLAIM-364's silenced processes are the outcome, seen
+change to procedure. [CLAIM-364](CLAIM-364.md)'s silenced processes are the outcome, seen
 from outside. That safety to challenge the arrangement differs from safety
-within it is CLAIM-tmpt6543, filed from A14 to A16 of the same exchange.
+within it is [CLAIM-tmpt6543](CLAIM-tmpt6543.md), filed from A14 to A16 of the same exchange.

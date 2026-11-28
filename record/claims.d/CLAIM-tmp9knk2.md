@@ -33,12 +33,12 @@ statement: >-
 summary: >-
   A7 §§2–3 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), "curatorial objective inversion" in A7 §13, on the owner's
-  U4 (CLAIM-tmpv5kyd). Reader-serving: max E[U(S)] subject to E[T(S)] ≤ B;
-  attention-maximizing: max E[R(T(S), E(S))] − C(π). It extends CLAIM-656,
+  U4 ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)). Reader-serving: max E[U(S)] subject to E[T(S)] ≤ B;
+  attention-maximizing: max E[R(T(S), E(S))] − C(π). It extends [CLAIM-656](CLAIM-656.md),
   which holds that attention revenue selects against investigation, from
   what is produced to what the curator is for; the record's search
   thread holds the same divergence for a ranking's owner, engagement and
-  revenue displacing relevance (CLAIM-tmpzml5c). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  revenue displacing relevance ([CLAIM-tmpzml5c](CLAIM-tmpzml5c.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd — filed from the same exchange, Proposed, Open or Deferred -->
@@ -63,6 +63,6 @@ objectives are not necessarily opposed ... But they are not equivalent."
 
 ## Its relation to the record
 
-CLAIM-656 is about what attention revenue selects against. This claim is
-about the curator's objective, which CLAIM-656 takes as given. The same
-inversion in search is CLAIM-tmpzml5c's engine side.
+[CLAIM-656](CLAIM-656.md) is about what attention revenue selects against. This claim is
+about the curator's objective, which [CLAIM-656](CLAIM-656.md) takes as given. The same
+inversion in search is [CLAIM-tmpzml5c](CLAIM-tmpzml5c.md)'s engine side.

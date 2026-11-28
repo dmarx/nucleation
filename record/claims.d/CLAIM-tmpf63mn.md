@@ -40,8 +40,8 @@ summary: >-
   problem was actually solved to the code reviewer rather than relying on
   the developer to submit trustworthy code". A5 §2 names the mechanism
   "assurance burden displacement". The record holds that who pays to make
-  work legible is an allocation (CLAIM-tmpg8c20) and that the monitoring a
-  reliance makes unnecessary can be divested by one side (CLAIM-1244); it
+  work legible is an allocation ([CLAIM-tmpg8c20](CLAIM-tmpg8c20.md)) and that the monitoring a
+  reliance makes unnecessary can be divested by one side ([CLAIM-1244](CLAIM-1244.md)); it
   held no claim that cheap generation shifts the work of assurance
   downstream. The claim is the owner's; the filing's wording.
 ---
@@ -70,18 +70,18 @@ establishing that the artifact is adequate".
 
 ## Its neighbours
 
-- **Who pays the cost of legibility** (CLAIM-tmpg8c20): writer or reader
+- **Who pays the cost of legibility** ([CLAIM-tmpg8c20](CLAIM-tmpg8c20.md)): writer or reader
   carries the load of making work intelligible to an authority. This
   claim is about a different cost, the cost of establishing that the work
   is adequate, which can be unpaid by the writer and still fall on the
   reader.
-- **Divested regulatory capacity** (CLAIM-1244): one side of a reliance
+- **Divested regulatory capacity** ([CLAIM-1244](CLAIM-1244.md)): one side of a reliance
   stops monitoring and verifying because the other carries it. Here the
   side that stops is the producer and the one that bears it is the
   reviewer.
-- **Overloaded review** (CLAIM-705): when work arrives faster than review
+- **Overloaded review** ([CLAIM-705](CLAIM-705.md)): when work arrives faster than review
   can resolve it, at most a share μ/λ is resolved in time.
-- **The record's reading of LLMs in review** (THEORY-1651): LLM-modified
+- **The record's reading of LLMs in review** ([THEORY-1651](../theory.d/THEORY-1651.md)): LLM-modified
   text in up to 17% of ML conference reviews, on the reviewer's side of
   the same pressure.
 
@@ -90,5 +90,5 @@ establishing that the artifact is adequate".
 That LLM assistance always displaces assurance. A5 §10 reports studies,
 not identified here, that found no fall in effort and more testing after
 adoption; the claim is of a mechanism whose conditions are open
-(LEAD-tmpk07np). Nor that the conference case is caused by LLMs: A5 §2
+([LEAD-tmpk07np](../leads.d/LEAD-tmpk07np.md)). Nor that the conference case is caused by LLMs: A5 §2
 says its submission figures "do not establish" that.

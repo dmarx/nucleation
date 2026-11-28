@@ -37,7 +37,7 @@ summary: >-
   relationships through which interpretations become collectively
   available and reproducible", so that a composite's bias "can be
   realized through the selective organization of otherwise heterogeneous
-  processes" (CLAIM-tmp2bm64). Unverified until read.
+  processes" ([CLAIM-tmp2bm64](../claims.d/CLAIM-tmp2bm64.md)). Unverified until read.
 ---
 <!-- inactive-ok-file: CLAIM-tmp2bm64 — Proposed; filed from the same exchange -->
 

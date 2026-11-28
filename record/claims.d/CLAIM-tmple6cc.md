@@ -40,7 +40,7 @@ complements:
 - CLAIM-1268
 summary: >-
   A15 §8 and §9 and A18 §11 to §14 of the exchange "Explain Questions
-  Answer Game" (ChatGPT, 2026-11-28), extending the owner's U8 (CLAIM-tmpndl8b) to
+  Answer Game" (ChatGPT, 2026-11-28), extending the owner's U8 ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)) to
   institutions and to the exchange's earlier subjects (LLM-written
   submissions, AI-generated code, journalism). A15: "Quality assurance is
   insufficient to establish the positive value of what survives
@@ -48,7 +48,7 @@ summary: >-
   selection unresolved." A18: "The capacity to realize possibilities can
   grow faster than the capacity to appreciate the differences among them."
   A18's toy budget model supports the crowding-out clause only under the
-  priority it stipulates (CLAIM-tmpgi8hw, ARG-tmp4jnoo). The wording is A's (ChatGPT, in the
+  priority it stipulates ([CLAIM-tmpgi8hw](CLAIM-tmpgi8hw.md), [ARG-tmp4jnoo](../arguments.d/ARG-tmp4jnoo.md)). The wording is A's (ChatGPT, in the
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
@@ -85,22 +85,22 @@ can evaluatively compare); "the frontiers need not expand together". A18
 kind of scientific contribution might no longer experience its absence as
 a loss", which "can undermine the organization's capacity to detect the
 degradation itself"; A relates it to the query-induced capability trap
-(LEAD-218).
+([LEAD-218](../leads.d/LEAD-218.md)).
 
 ## How it stands to the record
 
-- CLAIM-tmp3i4vb is the formal part: no accuracy of the assessment supplies the
+- [CLAIM-tmp3i4vb](CLAIM-tmp3i4vb.md) is the formal part: no accuracy of the assessment supplies the
   missing distinctions.
-- CLAIM-656: attention revenue selects against investigation, one of the
+- [CLAIM-656](CLAIM-656.md): attention revenue selects against investigation, one of the
   three domains named.
-- CLAIM-1323: an evaluating record must make legible the distinctions
+- [CLAIM-1323](CLAIM-1323.md): an evaluating record must make legible the distinctions
   the decision needs; this claim is why they go missing under load.
-- CLAIM-1268: monitoring can produce the conformity it records; here it
+- [CLAIM-1268](CLAIM-1268.md): monitoring can produce the conformity it records; here it
   is the producers who adapt to what is still distinguished.
-- CASE-290 and CLAIM-619: a fall in complaints, or of challenges, does
+- [CASE-290](../cases.d/CASE-290.md) and [CLAIM-619](CLAIM-619.md): a fall in complaints, or of challenges, does
   not show satisfaction, the negative-observability trap from the other
   side.
-- CLAIM-1231's self-sealing capture is the closest held entry to the
+- [CLAIM-1231](CLAIM-1231.md)'s self-sealing capture is the closest held entry to the
   loss that hides itself.
 
 ## What it does not say

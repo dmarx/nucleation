@@ -35,10 +35,10 @@ summary: >-
   curatorial problem. let's extend this analysis to consider the decline
   in quality of journalism driven by the attention economy (a topic which
   has already been previously explored in the Nucleation inquiry)". The
-  journalism case is the record's CLAIM-656 with CASE-247. A7 develops it
+  journalism case is the record's [CLAIM-656](CLAIM-656.md) with [CASE-247](../cases.d/CASE-247.md). A7 develops it
   and separates two failures within it, saturation and capture
-  (CLAIM-tmpksnxi); the owner's U5 then places curation as a form of
-  consumption (CLAIM-tmpg35rg). The claim is the owner's; the filing's
+  ([CLAIM-tmpksnxi](CLAIM-tmpksnxi.md)); the owner's U5 then places curation as a form of
+  consumption ([CLAIM-tmpg35rg](CLAIM-tmpg35rg.md)). The claim is the owner's; the filing's
   wording.
 ---
 
@@ -54,9 +54,9 @@ broader curatorial problem", extended to "the decline in quality of
 journalism driven by the attention economy (a topic which has already
 been previously explored in the Nucleation inquiry)".
 
-The earlier inquiry is CLAIM-656 (attention revenue selects against
-investigative journalism), its stipulated case CASE-247, and the readings
-ARG-088 weighs. The two LLM cases are the owner's U3 (CLAIM-tmpf63mn).
+The earlier inquiry is [CLAIM-656](CLAIM-656.md) (attention revenue selects against
+investigative journalism), its stipulated case [CASE-247](../cases.d/CASE-247.md), and the readings
+[ARG-088](../arguments.d/ARG-088.md) weighs. The two LLM cases are the owner's U3 ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)).
 
 ## How A develops it, in A's voice
 
@@ -66,11 +66,11 @@ evaluation, capability erosion and endogenous demand, and warns "These
 mechanisms should not be conflated": the conference and software cases
 "primarily concern insufficient curatorial capacity relative to
 production", journalism "the transformation of what curatorial capacity
-is used to accomplish" (CLAIM-tmpksnxi). So on A's development the cases
+is used to accomplish" ([CLAIM-tmpksnxi](CLAIM-tmpksnxi.md)). So on A's development the cases
 are one problem with two independent ways of failing, which is how this
 claim is to be read.
 
 ## What it does not say
 
 Where curation sits among production and consumption. A7 §1 put it
-between them; the owner's U5 corrects that (CLAIM-tmpg35rg).
+between them; the owner's U5 corrects that ([CLAIM-tmpg35rg](CLAIM-tmpg35rg.md)).

@@ -120,8 +120,8 @@ what the feed holds.
 A28 §1 summarizes this claim as a decomposition of a feed's history into
 "the history of its data, its definition and the editorial judgments",
 leaving out its conclusion that only the judgements need keeping. After the
-owner's U17 split feed from record (DISTINCTION-tmpz91qv), A29 proposes to
+owner's U17 split feed from record ([DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)), A29 proposes to
 "Retain the decomposition of historical reconstruction into data,
 definitions and judgments, but apply it to recordkeeping": the claim would
-be about what a record (TERM-tmpcxbrk) must keep. No change of status or
+be about what a record ([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)) must keep. No change of status or
 wording; that restatement is the owner's call.

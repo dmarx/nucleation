@@ -131,6 +131,6 @@ neighbour (the numbers are right), and adds a developmental step the reading
 does not carry: apparent prevalence leads peripheral nodes to encounter,
 appraise and curate the object. A says so ("This transition is not
 established by the majority-illusion study itself"). Filed as A's
-CLAIM-tmpgcb2f, which this reading grounds only for its first step. A28 §7
+[CLAIM-tmpgcb2f](../claims.d/CLAIM-tmpgcb2f.md), which this reading grounds only for its first step. A28 §7
 also uses it for the illusion of consensus that recirculated copies give
-(CLAIM-tmpt51iu). A parallel, no change.
+([CLAIM-tmpt51iu](../claims.d/CLAIM-tmpt51iu.md)). A parallel, no change.

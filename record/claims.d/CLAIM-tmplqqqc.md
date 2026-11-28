@@ -30,11 +30,11 @@ statement: >-
 summary: >-
   A7 §1 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), "collection-level adequacy" in A7 §13, on the owner's U4
-  (CLAIM-tmpv5kyd). It is the curatorial side of the owner's split
-  between quality assurance and curation (DISTINCTION-tmprzhyk): quality
+  ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)). It is the curatorial side of the owner's split
+  between quality assurance and curation ([DISTINCTION-tmprzhyk](../distinctions.d/DISTINCTION-tmprzhyk.md)): quality
   assurance works artifact by artifact, curation on the collection. The
   record holds the related route by which costly discovery leaves
-  questions unasked without anyone being censored (CLAIM-657). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  questions unasked without anyone being censored ([CLAIM-657](CLAIM-657.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd DISTINCTION-tmprzhyk CLAIM-tmpg35rg — filed from the same exchange, Proposed, Open or Deferred -->
@@ -56,6 +56,6 @@ activity. But curation has a broader remit than ensuring correctness."
 ## What it does not say
 
 That A7's placement of quality assurance inside curation stands. The
-owner's U5 separates them (CLAIM-tmpg35rg): verification of artifacts is
+owner's U5 separates them ([CLAIM-tmpg35rg](CLAIM-tmpg35rg.md)): verification of artifacts is
 quality assurance, and collection-level adequacy is what is left to
 curation.

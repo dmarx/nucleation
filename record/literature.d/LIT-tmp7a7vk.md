@@ -17,7 +17,7 @@ published: '2024-06'
 doi: '10.1016/j.tics.2024.04.005'
 first_author: 'Gallagher'
 summary: >-
-  The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as "a multicomponent account of compassion and its regulation", in its further reading for an organizational account of compassion (TERM-tmpjays1). A names no authors; Crossref gives Gallagher, Raffone and Aglioti. Unverified until read.
+  The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as "a multicomponent account of compassion and its regulation", in its further reading for an organizational account of compassion ([TERM-tmpjays1](../terms.d/TERM-tmpjays1.md)). A names no authors; Crossref gives Gallagher, Raffone and Aglioti. Unverified until read.
 ---
 
 <!-- inactive-ok-file: TERM-tmpjays1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -30,4 +30,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as "a multicomponent account of compassion and its regulation", in its further reading for an organizational account of compassion (TERM-tmpjays1). A names no authors; Crossref gives Gallagher, Raffone and Aglioti. Unverified until read.
+Deferred. The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as "a multicomponent account of compassion and its regulation", in its further reading for an organizational account of compassion ([TERM-tmpjays1](../terms.d/TERM-tmpjays1.md)). A names no authors; Crossref gives Gallagher, Raffone and Aglioti. Unverified until read.

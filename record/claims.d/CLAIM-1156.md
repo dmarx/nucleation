@@ -104,11 +104,11 @@ extension, filed as [CLAIM-1319](CLAIM-1319.md), which rests on this claim. The 
 
 An extension, in A's voice. A3 §5 extends the response kernel to both
 sides of a producer–consumer relation, K_{P,C}(d) = Law(g, u, k_P, k_C,
-P′, C′ | do(d), P, C), assessed through later activity as CLAIM-1095
+P′, C′ | do(d), P, C), assessed through later activity as [CLAIM-1095](CLAIM-1095.md)
 corrects, and classifies relations by their developmental effects (mutual
 development, mutual depletion, one side developed at the other's
 expense): "Two transactions can generate identical revenue and immediate
 consumer satisfaction while having radically different developmental
 consequences." The example, an assistant that develops or substitutes for
-a programmer's skill, is CLAIM-605's. Not filed separately: it is this
+a programmer's skill, is [CLAIM-605](CLAIM-605.md)'s. Not filed separately: it is this
 claim's kernel with a second post-state.

@@ -115,12 +115,12 @@ can also occasion development without first producing frustration."
 
 A22 gives the taste instance with a construction: three communities with
 coherent orderings X ≻ Y ≻ Z, Y ≻ Z ≻ X and Z ≻ X ≻ Y, equal votes, and a
-pairwise majority that cycles (correct; no ordinal potential, TERM-077). The
+pairwise majority that cycles (correct; no ordinal potential, [TERM-077](../terms.d/TERM-077.md)). The
 higher-scale curator may impose an ordering, keep several, rotate attention
 or develop new distinctions; "The choice of response is an act of
 governance", and "The resulting collective taste is not necessarily
 something that was already present in the members and simply needed to be
-aggregated." That is this claim with taste for purpose, and CLAIM-440's
+aggregated." That is this claim with taste for purpose, and [CLAIM-440](CLAIM-440.md)'s
 negotiation admitting no ordering; no new entry. A24 §10 keeps it "as a
 hypothesis about organizational individuation, not as something established
 by network structure".

@@ -255,18 +255,18 @@ No status changes.
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
 
 A20 §2, after setting four ways of obtaining coordinated behaviour side by
-side, valuational synchronization (TERM-050), practical synchronization
-(TERM-061), supervisory arbitration and "conditioned conformity:
+side, valuational synchronization ([TERM-050](../terms.d/TERM-050.md)), practical synchronization
+([TERM-061](../terms.d/TERM-061.md)), supervisory arbitration and "conditioned conformity:
 constituents learn not to enact consequential disagreement", says: "This is
 already the substance of CLAIM-364 … What our recent discussion adds is a
 mechanism through which silencing can become learned, self-maintaining and
 eventually constitutive of the organization's epistemic repertoire." That
 is right. The mechanism is the selection of what members say by its
-consequences (CLAIM-tmpcf3pz) and the transformation of their concerns
-(CLAIM-tmpjc252). It supports the counter's premise that processes can be
+consequences ([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)) and the transformation of their concerns
+([CLAIM-tmpjc252](CLAIM-tmpjc252.md)). It supports the counter's premise that processes can be
 conditioned never to object, and says how; the counter's point, that the two
 look alike until intervention, dissent or history, is unchanged. A20 §1's
 "the disappearance of friction is not evidence that the sources of friction
 have been reconciled" is the same point. A20 §7 adds that the visible cost
-of coordination cannot tell them apart either (CLAIM-tmp4hu4p), and A20
-§19's experiment would separate them by perturbation (LEAD-tmpnxe59).
+of coordination cannot tell them apart either ([CLAIM-tmp4hu4p](CLAIM-tmp4hu4p.md)), and A20
+§19's experiment would separate them by perturbation ([LEAD-tmpnxe59](../leads.d/LEAD-tmpnxe59.md)).

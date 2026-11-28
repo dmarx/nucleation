@@ -20,11 +20,11 @@ line:
 summary: >-
   A9 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U6 and the owner's level-conditional affect
-  (CLAIM-tmphxx78): "I would introduce a distinction between two types of
+  ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)): "I would introduce a distinction between two types of
   attribution", constituent and compositional affect. The job it does: it
-  lets CLAIM-tmp7i837 and CLAIM-tmptjo0d say which level a state belongs
+  lets [CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md) and [CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md) say which level a state belongs
   to without implying two kinds of affect, as alternative E
-  (CLAIM-tmp85bhw) reads claim and grant as two levels of one kind. One
+  ([CLAIM-tmp85bhw](../claims.d/CLAIM-tmp85bhw.md)) reads claim and grant as two levels of one kind. One
   term, because the two words name one relation seen from either end. The
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
@@ -54,7 +54,7 @@ becomes personal anxiety."
 
 ## The job it does
 
-It gives the level of CLAIM-tmphxx78 a name at the point of use. A9 reads
+It gives the level of [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md) a name at the point of use. A9 reads
 alternative E with it: "what is integrated at one level can become a claim
 upon another, but its success in constituting higher-level affect is
 contingent on the organization of the receiving level."
@@ -62,10 +62,10 @@ contingent on the organization of the receiving level."
 ## What it is not
 
 - **Not a kind.** Nothing is compositional affect simpliciter; the term
-  needs its level, as TERM-044's agent needs its level of description.
+  needs its level, as [TERM-044](TERM-044.md)'s agent needs its level of description.
 - **Not a claim that the composite has affect.** Whether an organization's
-  affect is compositional, or there is none, is CLAIM-tmpfy74l's
-  conditions and QUESTION-053's question.
+  affect is compositional, or there is none, is [CLAIM-tmpfy74l](../claims.d/CLAIM-tmpfy74l.md)'s
+  conditions and [QUESTION-053](../questions.d/QUESTION-053.md)'s question.
 - **A strict hierarchy is not assumed.** A9's figure caption: "Actual
   perspectives may overlap or cross organizational boundaries, rather than
   forming a strict hierarchy."

@@ -42,17 +42,16 @@ summary: >-
   bidirectional"; "We could have an affective regime that is maintained
   through recurrent communication between levels, without being
   independently maintained by any one level", "**cross-level affective
-  attractors**". It is TERM-051's bidirectional kind, circular causality
+  attractors**". It is [TERM-051](../terms.d/TERM-051.md)'s bidirectional kind, circular causality
   across levels, read for affect. The record held self-maintaining
-  protective regimes within one level (TERM-020, CLAIM-446, QUESTION-045)
+  protective regimes within one level ([TERM-020](../terms.d/TERM-020.md), [CLAIM-446](CLAIM-446.md), [QUESTION-045](../questions.d/QUESTION-045.md))
   and the bidirectional kind for drive, not an affective regime kept by
-  the loop between levels. The test is QUESTION-045's, cutting the
+  the loop between levels. The test is [QUESTION-045](../questions.d/QUESTION-045.md)'s, cutting the
   maintaining link, applied to each direction. The wording is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmphxx78 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-446 — Proposed; the held regime set beside this one -->
 
 # CLAIM-tmp3ytl6: An affective regime can be held in place between levels
@@ -79,13 +78,13 @@ altering the conditions under which another process operates."
 
 ## Where it sits
 
-- **TERM-051**: the bidirectional kind, "D > 0 while V is itself produced
+- **[TERM-051](../terms.d/TERM-051.md)**: the bidirectional kind, "D > 0 while V is itself produced
   by the parts' joint activity", circular causality. This claim is that
   kind with an affective regime as V.
-- **TERM-020, CLAIM-446, QUESTION-045**: a protective regime that keeps
+- **[TERM-020](../terms.d/TERM-020.md), [CLAIM-446](CLAIM-446.md), [QUESTION-045](../questions.d/QUESTION-045.md)**: a protective regime that keeps
   itself by blocking its own disconfirmation. Those are maintained within
   one level; this claim puts the maintaining link between levels.
-- **The test** is QUESTION-045's, the maintaining link cut with the
+- **The test** is [QUESTION-045](../questions.d/QUESTION-045.md)'s, the maintaining link cut with the
   regime's content held fixed, done once for each direction. A regime held
   between levels should fail when either is cut.
 

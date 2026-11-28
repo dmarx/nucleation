@@ -26,8 +26,8 @@ summary: >-
   challenging it". It names the upper-right cell of A20 §18's matrix of
   fluency against protection of constituent claims ("adaptive
   cooperation", against "extractive fluency"), and joins flow-regulation
-  (CLAIM-1075), which keeps interruptibility, to the record's
-  correctability (TERM-085) and answerability (CLAIM-624), which keep
+  ([CLAIM-1075](../claims.d/CLAIM-1075.md)), which keeps interruptibility, to the record's
+  correctability ([TERM-085](TERM-085.md)) and answerability ([CLAIM-624](../claims.d/CLAIM-624.md)), which keep
   correction feasible. A's limit: "It is not a sufficient criterion for
   justice." The wording is A's (ChatGPT, in the exchange "Hyper Palatable
   Foods Explained"); adopting it is the owner's call.
@@ -63,21 +63,21 @@ grants and appropriately organized interruptibility could enable both."
 
 ## What it must not be confused with
 
-- **Flow-regulation** (CLAIM-1075) is the capacity to enter, sustain,
+- **Flow-regulation** ([CLAIM-1075](../claims.d/CLAIM-1075.md)) is the capacity to enter, sustain,
   interrupt and recover fluent coordination. Contestable fluency adds whose
   capacity it is: the constituents', and to contest and transform, not
   only to interrupt.
-- **Correctability** (TERM-085) is a chance, for a given corrective
+- **Correctability** ([TERM-085](TERM-085.md)) is a chance, for a given corrective
   objective, of finding and carrying out a remedy in time. Contestable
   fluency is a standing property of the coordination, not of one
   objective.
 - **Friction.** A20 §17: "The more general organizational objective is
   therefore not friction itself. It is maintaining the capacities that
   friction sometimes realizes", after the record's debate between
-  CLAIM-710 and CLAIM-711.
+  [CLAIM-710](../claims.d/CLAIM-710.md) and [CLAIM-711](../claims.d/CLAIM-711.md).
 
 ## Limits
 
-Not operationalized. The selection that erodes it is CLAIM-tmpj8qhk, the
-exports that fake it are CLAIM-tmp1h9gx and CLAIM-tmp4hu4p, and the
-experiment that would compare it with its neighbours is LEAD-tmpnxe59.
+Not operationalized. The selection that erodes it is [CLAIM-tmpj8qhk](../claims.d/CLAIM-tmpj8qhk.md), the
+exports that fake it are [CLAIM-tmp1h9gx](../claims.d/CLAIM-tmp1h9gx.md) and [CLAIM-tmp4hu4p](../claims.d/CLAIM-tmp4hu4p.md), and the
+experiment that would compare it with its neighbours is [LEAD-tmpnxe59](../leads.d/LEAD-tmpnxe59.md).

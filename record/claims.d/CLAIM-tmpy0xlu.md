@@ -71,7 +71,7 @@ prospective want). "Demand is not necessarily an exhaustive specification
 of the realizations that would be positively appraised if they were
 encountered."
 
-A20 §9 is the communicative side: CLAIM-1262 has burn-rate alerting
+A20 §9 is the communicative side: [CLAIM-1262](CLAIM-1262.md) has burn-rate alerting
 recruit corrective activity; positive curatorial communication recruits
 resources around what no established demand asked for. "This is not a
 necessary asymmetry of all positive and negative affect. It is a
@@ -79,12 +79,12 @@ distinction between two particular mobilization mechanisms."
 
 ## How it stands to the record
 
-- CLAIM-tmpk8knm: a new value is a newly consequential distinction; this
+- [CLAIM-tmpk8knm](CLAIM-tmpk8knm.md): a new value is a newly consequential distinction; this
   claim names one route to it, positive consummatory appraisal of an
   unsought encounter.
-- CLAIM-447: model-based wanting ranks predicted futures; A18 §15 notes
+- [CLAIM-447](CLAIM-447.md): model-based wanting ranks predicted futures; A18 §15 notes
   that prospective evaluation "cannot always precede realization".
-- CLAIM-1131: a demand specification is not a regulation; here a demand
+- [CLAIM-1131](CLAIM-1131.md): a demand specification is not a regulation; here a demand
   specification is also not a specification of what would be valued.
 - A15 concedes the other directions: "Negative appraisal can also drive
   exploration and transformation, and positive appraisal can reinforce

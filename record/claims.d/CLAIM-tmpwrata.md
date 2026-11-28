@@ -32,7 +32,7 @@ summary: >-
   environment, while affect in our stricter action-readiness sense also
   depends on how those encounters potentiate activity. Holding that latter
   relationship fixed gives us a tractable first model." It objects to the
-  last clause of CLAIM-tmppiv05 only, and names the distinction A26 §9
+  last clause of [CLAIM-tmppiv05](CLAIM-tmppiv05.md) only, and names the distinction A26 §9
   draws between ecological and developmental affective reorganization. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmp85bhw CLAIM-tmpaqezl CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
@@ -59,7 +59,7 @@ A26 §9: "**Ecological affective reorganization** — the distribution of
 encounters changes, altering the network-conditioned dispositions of
 participants. **Developmental affective reorganization** — the participants'
 own evaluative capabilities, concerns or response dispositions change. The
-former can contribute to the latter, but does not entail it." CLAIM-tmp6svtt
+former can contribute to the latter, but does not entail it." [CLAIM-tmp6svtt](CLAIM-tmp6svtt.md)
 is the first with K and q fixed. A25 §8 orders the models: content
 circulation, affective reorganization, curatorial adaptation (q changes),
 taste formation, network development.
@@ -67,10 +67,10 @@ taste formation, network development.
 ## What the objection leaves to the owner
 
 Whether "affect of this network" in U14 meant the environment (then the two
-agree) or affect in CLAIM-tmpaqezl's sense (then K is needed). A25 §6 adds
+agree) or affect in [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md)'s sense (then K is needed). A25 §6 adds
 that the network's affect is "a field of position-relative affective
 dispositions", weighted by population, consumption, resharing or influence,
 each giving a different statistic, and that "Whether the entire network also
 possesses affect as an integrated collective organization, in the sense of"
-CLAIM-tmp85bhw (A cites it by the code it has on the default branch) "remains
+[CLAIM-tmp85bhw](CLAIM-tmp85bhw.md) (A cites it by the code it has on the default branch) "remains
 a separate question".

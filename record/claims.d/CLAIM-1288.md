@@ -125,9 +125,9 @@ case studies, of which only the Introduction is registered here.
 
 An instance, in A's voice, not cited by A. A9 §9: a reviewer who must
 establish elementary adequacy, because the producer displaced it (the
-owner's CLAIM-tmpf63mn), "has little remaining capacity to compare the
+owner's [CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)), "has little remaining capacity to compare the
 significance of otherwise adequate contributions"; "QA burden
 displacement crowds out higher-order curatorial activity"
-(CLAIM-tmpxxoox). It is this claim's shape, reactive work taking
+([CLAIM-tmpxxoox](CLAIM-tmpxxoox.md)). It is this claim's shape, reactive work taking
 precedence on a shared budget, with assurance as the reactive work and
 curation as the capacity consumed.

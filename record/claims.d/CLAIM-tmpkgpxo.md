@@ -32,12 +32,12 @@ rests_on:
 - CLAIM-1285
 summary: >-
   A28 §3 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U16, applying the owner's CLAIM-1227 (memes
+  2026-11-28), on the owner's U16, applying the owner's [CLAIM-1227](CLAIM-1227.md) (memes
   are characteristic values of perspectives, recording how a perspective
   responds to a kind of transformation) to the resharing policy of the
   owner's feed model: "**curatorial behavior may provide an observable
   expression of otherwise latent evaluative organization.**" A names
-  CLAIM-1227 "Memes sample a perspective's character", which paraphrases
+  [CLAIM-1227](CLAIM-1227.md) "Memes sample a perspective's character", which paraphrases
   its title, and warns: "We should not yet call these response profiles
   mathematical characters in the strict representation-theoretic sense."
   The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
@@ -62,10 +62,10 @@ organization of taste and affect."
 
 ## What it rests on
 
-CLAIM-1227 (the owner's): a meme records how a perspective responds to one
+[CLAIM-1227](CLAIM-1227.md) (the owner's): a meme records how a perspective responds to one
 kind of transformation, so a family of memes samples a character without
-being it. This claim puts the resharing decision where CLAIM-1227 puts the
-meme. CLAIM-1285 (memetic fidelity as preserved relations) is why the same
+being it. This claim puts the resharing decision where [CLAIM-1227](CLAIM-1227.md) puts the
+meme. [CLAIM-1285](CLAIM-1285.md) (memetic fidelity as preserved relations) is why the same
 profile can be found in different carriers. The probing is a measurement
-design, so a test of it would be a LEAD; LEAD-tmpu96ro lists it among the
+design, so a test of it would be a LEAD; [LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md) lists it among the
 extensions of the feed model.

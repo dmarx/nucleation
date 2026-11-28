@@ -16,7 +16,7 @@ published: '2022-09-09'
 doi: '10.1177/10464964221121273'
 first_author: 'Fyhn'
 summary: >-
-  The study A14 §4 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as precedent for moving beyond aggregate safety scores: in 1,149 members of 160 management teams, "the distribution and sharedness of psychological safety perceptions mattered for team performance, not merely their average level". It bears on CLAIM-tmp9q4q1 and LEAD-tmpc2oso. Unverified until read.
+  The study A14 §4 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as precedent for moving beyond aggregate safety scores: in 1,149 members of 160 management teams, "the distribution and sharedness of psychological safety perceptions mattered for team performance, not merely their average level". It bears on [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md) and [LEAD-tmpc2oso](../leads.d/LEAD-tmpc2oso.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp9q4q1 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The study A14 §4 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as precedent for moving beyond aggregate safety scores: in 1,149 members of 160 management teams, "the distribution and sharedness of psychological safety perceptions mattered for team performance, not merely their average level". It bears on CLAIM-tmp9q4q1 and LEAD-tmpc2oso. Unverified until read.
+Deferred. The study A14 §4 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites as precedent for moving beyond aggregate safety scores: in 1,149 members of 160 management teams, "the distribution and sharedness of psychological safety perceptions mattered for team performance, not merely their average level". It bears on [CLAIM-tmp9q4q1](../claims.d/CLAIM-tmp9q4q1.md) and [LEAD-tmpc2oso](../leads.d/LEAD-tmpc2oso.md). Unverified until read.

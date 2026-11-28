@@ -35,7 +35,7 @@ summary: >-
   voice as a thesis put as a question, Proposed. A16 agreed "with one
   important qualification": the capacity is "a structural prerequisite for
   positive appraisal, but not as something exclusive to positive
-  appraisal". The assistant's CLAIM-tmpe612x shows the weak form is met by any
+  appraisal". The assistant's [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows the weak form is met by any
   positive appraisal of an adequate encounter.
 ---
 <!-- inactive-ok-file: CLAIM-tmpe612x CLAIM-tmpndl8b TERM-tmpauo0b — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
@@ -44,7 +44,7 @@ summary: >-
 
 ## The claim
 
-Following CLAIM-tmpndl8b, the owner asks what the processes that can appraise
+Following [CLAIM-tmpndl8b](CLAIM-tmpndl8b.md), the owner asks what the processes that can appraise
 positively have that obstruction detectors lack, and proposes: the
 capability to impose an ordering, possibly partial, on what they
 encounter. "Impose" is the owner's word.
@@ -62,19 +62,19 @@ encounter. "Impose" is the owner's word.
   instrumental and moral evaluation too (A16 §8, A18 §5).
 - **Where it bites.** The ordering that matters is one among encounters
   equally adequate by the organization's functional assessment, A16's
-  "evaluative refinement beyond adequacy" (TERM-tmpauo0b): ∃ x, y with Q(x) = Q(y)
+  "evaluative refinement beyond adequacy" ([TERM-tmpauo0b](../terms.d/TERM-tmpauo0b.md)): ∃ x, y with Q(x) = Q(y)
   = 1 and x ≻ᵢ y. Three architectures, obstruction detection, graded
   obstruction detection and positive preferential appraisal, differ in
   that only the third orders within the acceptable class.
 - **Why partial.** "A total ordering would impose a common currency that
-  may not exist" (CLAIM-436 holds that admitting an ordering is weaker
+  may not exist" ([CLAIM-436](CLAIM-436.md) holds that admitting an ordering is weaker
   than admitting a currency); a partial preorder is the better start,
   "and even transitivity should be treated as a hypothesis about a
   particular appraisal regime".
 - **Imposing is not having.** A16 §5 separates forming, communicating,
   imposing and revising an ordering: legibility to other processes, and
   consequence for resource allocation, are further capacities, as in
-  CLAIM-349 and QUESTION-270.
+  [CLAIM-349](CLAIM-349.md) and [QUESTION-270](../questions.d/QUESTION-270.md).
 
 ## What it does not say
 
@@ -82,4 +82,4 @@ It does not say what makes an ordering hedonic rather than aesthetic or
 epistemic; A16 leaves that as "What distinguishes a consummatory ordering
 whose positive evaluations constitute pleasantness from the other
 evaluative orderings an organization is capable of forming?", held in
-QUESTION-tmpmqrto.
+[QUESTION-tmpmqrto](../questions.d/QUESTION-tmpmqrto.md).

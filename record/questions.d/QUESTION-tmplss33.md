@@ -19,7 +19,7 @@ summary: >-
   epistemic capacities of its constituents?" A18 §16 lists five candidate
   obligations and says "the normative grounds and limits of these
   obligations require independent argument". It extends the second-order
-  duty of answerability (CLAIM-624) from criticism now available to
+  duty of answerability ([CLAIM-624](../claims.d/CLAIM-624.md)) from criticism now available to
   criticism still possible later. Filed in A's voice; the owner has not
   taken it up. The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
@@ -48,22 +48,22 @@ available, but also the conditions under which future criticism remains
 possible."
 
 The facts that raise it are filed from the same turn: the selection of
-what members say by its consequences (CLAIM-tmpcf3pz), the loss of
-capacity that can follow (CLAIM-tmpfdw8i) and the transformation of their
-concerns (CLAIM-tmpjc252). Whether any of these wrongs a member is the
+what members say by its consequences ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)), the loss of
+capacity that can follow ([CLAIM-tmpfdw8i](../claims.d/CLAIM-tmpfdw8i.md)) and the transformation of their
+concerns ([CLAIM-tmpjc252](../claims.d/CLAIM-tmpjc252.md)). Whether any of these wrongs a member is the
 question.
 
 ## What an answer needs
 
 - **Standing.** A18: "Organizational differentiation alone does not
   establish moral standing, and not every interpretive constraint
-  constitutes wrongdoing." CLAIM-1267 keeps the functional and the moral
+  constitutes wrongdoing." [CLAIM-1267](../claims.d/CLAIM-1267.md) keeps the functional and the moral
   apart: a pathology needs no duty. An answer says which members have a
   justified claim to epistemic autonomy, and why.
-- **A standard and a feasible alternative.** CLAIM-624's duty of
+- **A standard and a feasible alternative.** [CLAIM-624](../claims.d/CLAIM-624.md)'s duty of
   answerability is "a verdict only given an independently justified
   standard and a feasible alternative"; an answer says what the standard
   is for capacities not yet exercised, and what preserving them would cost.
-- **Its relation to CLAIM-614**, the owner's claim that reproducing the
+- **Its relation to [CLAIM-614](../claims.d/CLAIM-614.md)**, the owner's claim that reproducing the
   non-legibility of a harm is a further wrong: losing the capacity to
   criticize may be one way the non-legibility is reproduced.

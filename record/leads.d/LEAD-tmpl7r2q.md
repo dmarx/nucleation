@@ -24,13 +24,13 @@ summary: >-
   under five regimes (epistemic, conformity, performance and affective
   selection, and reflexive governance), and the "especially discriminating
   intervention" of removing a biased regime after varying periods. It
-  separates loss of access from loss of capacity (CLAIM-tmpfdw8i). A's own
+  separates loss of access from loss of capacity ([CLAIM-tmpfdw8i](../claims.d/CLAIM-tmpfdw8i.md)). A's own
   caveat: a selection shown in a stipulated simulation "would not establish
   the distinctive explanatory value of our framework". Stage idea. The
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpfdw8i CLAIM-tmpcf3pz CASE-tmpwq77a CLAIM-tmpq93ug — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-tmpfdw8i CASE-tmpwq77a CLAIM-tmpq93ug — Proposed; filed from the same exchange -->
 
 # LEAD-tmpl7r2q: Remove a biased selection regime after varying periods and measure whether the organization's epistemic capacities recover at once or must be rebuilt
 
@@ -67,8 +67,8 @@ For the recovery test to separate the two losses, the model must have a
 capacity that can be lost apart from the expectation of speaking: members
 with competences that decay with disuse or leave with turnover, and
 newcomers trained by the members present. A16's model of voice in the same
-exchange (CASE-tmpwq77a) has only the expectation, and recovers fully
-(CLAIM-tmpq93ug); it is the control arm. A historical form is also
+exchange ([CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md)) has only the expectation, and recovers fully
+([CLAIM-tmpq93ug](../claims.d/CLAIM-tmpq93ug.md)); it is the control arm. A historical form is also
 possible: institutions whose restrictions on a line of work were lifted at
 a known date, read for how long the line took to return and whether it
 returned through the same people.

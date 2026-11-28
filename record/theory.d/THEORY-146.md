@@ -142,10 +142,10 @@ epistemic bias without individual epistemic corruption", and §5 generalizes
 it: "affective relations may produce analogous selection pressures, even
 where material resources remain relatively unchanged", encouragement,
 recognition and anticipated interpersonal risk in the place of funding. That
-generalization is CLAIM-tmpcf3pz, A's and Proposed; A18 §10's replicator
-model of competing orientations is CLAIM-tmp2bm64's. A18 leaves out a
+generalization is [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md), A's and Proposed; A18 §10's replicator
+model of competing orientations is [CLAIM-tmp2bm64](../claims.d/CLAIM-tmp2bm64.md)'s. A18 leaves out a
 condition this reading states: the funding has "no effect without
 methodological diversity". The affective form carries the same condition,
-members who would say different things, and CLAIM-tmpcf3pz's defeater names
+members who would say different things, and [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s defeater names
 it. The reading itself is unchanged: A18 adds no evidence from real fields,
-which QUESTION-315 asks for.
+which [QUESTION-315](../questions.d/QUESTION-315.md) asks for.

@@ -124,12 +124,12 @@ unchanged. The wording of this note is the assistant's (Claude, in this session)
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
 
-A20 §9 cites this claim and CLAIM-1140 correctly and reads them beside
+A20 §9 cites this claim and [CLAIM-1140](CLAIM-1140.md) correctly and reads them beside
 psychological safety: "Psychological safety can reduce anticipated
 interpersonal costs. Standing authorization can reduce procedural and
 political costs. Together, they can make previously unaffordable epistemic
 activities realizable. … Encouraging constituents to speak up is not
 equivalent to providing them with the resources necessary to develop
 consequential contributions." It is a remark on how this claim's remedy
-combines with another, the affective cost of CLAIM-tmpmrtjn; it adds no
+combines with another, the affective cost of [CLAIM-tmpmrtjn](CLAIM-tmpmrtjn.md); it adds no
 support and files no entry.

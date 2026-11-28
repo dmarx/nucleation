@@ -36,12 +36,12 @@ statement: >-
 summary: >-
   A5 §7 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), A5 §12's "developmental assurance trap", on the owner's U3
-  (CLAIM-tmpf63mn). A labels the loop "a hypothesis, not an established
+  ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)). A labels the loop "a hypothesis, not an established
   empirical result" and reports two studies, not identified, that found
   no fall in effort after AI-agent adoption, so it is "a contingent
   organizational mechanism whose enabling conditions we should identify"
-  (LEAD-tmpk07np). Whether the erosion is a trap in the record's sense
-  (CLAIM-463) is not shown. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  ([LEAD-tmpk07np](../leads.d/LEAD-tmpk07np.md)). Whether the erosion is a trap in the record's sense
+  ([CLAIM-463](CLAIM-463.md)) is not shown. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpf63mn CLAIM-tmpkkn1e CLAIM-tmpjzkiw — filed from the same exchange, Proposed, Open or Deferred -->
@@ -61,9 +61,9 @@ merely apparent productivity."
 
 ## Where it stands
 
-A's hypothesis. The first three links are CLAIM-tmpkkn1e; the last is
-CLAIM-tmpjzkiw's incentive. A5 §10 qualifies it with a study of
+A's hypothesis. The first three links are [CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md); the last is
+[CLAIM-tmpjzkiw](CLAIM-tmpjzkiw.md)'s incentive. A5 §10 qualifies it with a study of
 developers that found "no evidence of reduced productive effort following
 AI-agent adoption" and a study at Meta associating AI-containing changes
 with shorter review times; neither was identified for this filing. The
-test A proposes is LEAD-tmpk07np.
+test A proposes is [LEAD-tmpk07np](../leads.d/LEAD-tmpk07np.md).

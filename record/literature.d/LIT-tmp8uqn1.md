@@ -16,7 +16,7 @@ published: '2012-08'
 doi: '10.5465/amj.2010.0562'
 first_author: 'Burris'
 summary: >-
-  The paper A16 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for distinguishing supportive from challenging voice and for managers' responses depending on whether a communication supports or challenges existing practice, its evidence that "affective governance produces epistemic selection pressures" on what is said (the section the owner quotes back at U11, filed from that turn on). It bears on CLAIM-tmpx4v58. Unverified until read.
+  The paper A16 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for distinguishing supportive from challenging voice and for managers' responses depending on whether a communication supports or challenges existing practice, its evidence that "affective governance produces epistemic selection pressures" on what is said (the section the owner quotes back at U11, filed from that turn on). It bears on [CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The paper A16 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for distinguishing supportive from challenging voice and for managers' responses depending on whether a communication supports or challenges existing practice, its evidence that "affective governance produces epistemic selection pressures" on what is said (the section the owner quotes back at U11, filed from that turn on). It bears on CLAIM-tmpx4v58. Unverified until read.
+Deferred. The paper A16 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) cites for distinguishing supportive from challenging voice and for managers' responses depending on whether a communication supports or challenges existing practice, its evidence that "affective governance produces epistemic selection pressures" on what is said (the section the owner quotes back at U11, filed from that turn on). It bears on [CLAIM-tmpx4v58](../claims.d/CLAIM-tmpx4v58.md). Unverified until read.

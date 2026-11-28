@@ -48,12 +48,12 @@ summary: >-
   potentiate responses oriented toward improving the originating
   perspective's condition? These dimensions are potentially dissociable."
   The record holds the parallel triad for a normative discrepancy
-  (CLAIM-523) and legibility without standing (CLAIM-1322). The wording is
+  ([CLAIM-523](CLAIM-523.md)) and legibility without standing ([CLAIM-1322](CLAIM-1322.md)). The wording is
   A's (ChatGPT, in the exchange "Hyper Palatable Foods Explained");
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1322 CLAIM-431 CLAIM-432 LIT-tmpky777 TERM-tmpjays1 TERM-tmplg5zc — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1322 CLAIM-431 CLAIM-432 LIT-tmpky777 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-tmpug2kj: Legibility of another perspective, concern for it and mobilization on its behalf come apart
 
@@ -85,7 +85,7 @@ strongest sense is the third, which "potentially involves a transformation
 of the receiving organization's **structure of concerns**, not merely its
 current affective state". Sympathy is "affect *about* another's condition,
 rather than simply affect *corresponding to* their condition" (A10 §2,
-after the literature A lists, among it Malbois, LIT-tmpky777, not read).
+after the literature A lists, among it Malbois, [LIT-tmpky777](../literature.d/LIT-tmpky777.md), not read).
 
 **The organizational chain.** A16 §9 puts the relations in sequence for an
 organization, "a proposed decomposition of organizational responsiveness,
@@ -98,22 +98,22 @@ the others."
 
 ## How it stands to the record
 
-- CLAIM-523 holds a triad of the same shape for a normatively relevant
+- [CLAIM-523](CLAIM-523.md) holds a triad of the same shape for a normatively relevant
   discrepancy: legibility, volitional efficacy, correctability. This claim
   is its other-oriented counterpart, with concern between legibility and
   efficacy; neither entails the other, since a discrepancy need not be
   another's condition and another's condition need not be a normative
   discrepancy.
-- Legibility without concern is CLAIM-1322's profile, which A10 §8's
+- Legibility without concern is [CLAIM-1322](CLAIM-1322.md)'s profile, which A10 §8's
   organization B ("Accurately measures distress but disregards it")
-  restates; instrumental concern is CLAIM-432's "threat without remorse".
-- Identificatory concern is THEORY-1570's group-level reading of empathic
+  restates; instrumental concern is [CLAIM-432](CLAIM-432.md)'s "threat without remorse".
+- Identificatory concern is [THEORY-1570](../theory.d/THEORY-1570.md)'s group-level reading of empathic
   helping.
-- The first two links of the organizational chain are CLAIM-403's
+- The first two links of the organizational chain are [CLAIM-403](CLAIM-403.md)'s
   admission and recognition.
 
 ## What it does not say
 
 That the three are a sequence, or that more of one makes more of another.
-Nor which kind of concern a given organization has: that is CLAIM-431's
-problem, which LEAD-tmp4rwtn takes up.
+Nor which kind of concern a given organization has: that is [CLAIM-431](CLAIM-431.md)'s
+problem, which [LEAD-tmp4rwtn](../leads.d/LEAD-tmp4rwtn.md) takes up.

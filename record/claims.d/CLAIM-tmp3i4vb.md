@@ -34,8 +34,8 @@ rests_on:
 summary: >-
   A15 §3 ("A minimal impossibility result for homeostatic observability")
   and A18 §3 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), giving the owner's U8 (CLAIM-tmpndl8b) its formal core. A15 calls it
-  "a direct application" of CLAIM-348; the exact result is CLAIM-350,
+  2026-11-28), giving the owner's U8 ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)) its formal core. A15 calls it
+  "a direct application" of [CLAIM-348](CLAIM-348.md); the exact result is [CLAIM-350](CLAIM-350.md),
   which A18 §3 names: "This is the pairwise version". A15: "This is not a
   limitation of the intelligence of the observing process. Even an ideal
   observer cannot recover a distinction that its observational apparatus
@@ -58,7 +58,7 @@ O(S_P) = 0, and for every f, f(O(S_N)) = f(O(S_P)).
 process's comparative appraisal. Suppose Q(x) = Q(y) = 1 and x ≻ᵢ y. The
 ordered pairs (x, y) and (y, x) give the same observation (1, 1) and the
 judgements ≻ and ≺, so no j has Jᵢ(x, y) = jᵢ(Q(x), Q(y)). This is
-CLAIM-350 (a coarse-graining preserves a judgement exactly when the
+[CLAIM-350](CLAIM-350.md) (a coarse-graining preserves a judgement exactly when the
 judgement is constant on its fibres) applied to the pair map (x, y) ↦
 (Q(x), Q(y)).
 
@@ -73,7 +73,7 @@ accurate QA" in that sense does not help.
   general. A homeostatic system could possess additional signals").
 - It does not say the further distinctions are costly; A18 §3 adds that
   they "consume organizational resources to acquire, maintain, interpret
-  and communicate", which is the premise of CLAIM-tmple6cc, not part of this result.
+  and communicate", which is the premise of [CLAIM-tmple6cc](CLAIM-tmple6cc.md), not part of this result.
 - It does not say an assessment graded within the acceptable region is
   impossible; such an assessment is no longer an adequacy assessment in
-  the sense used, and is TERM-tmpauo0b's refinement beyond adequacy.
+  the sense used, and is [TERM-tmpauo0b](../terms.d/TERM-tmpauo0b.md)'s refinement beyond adequacy.

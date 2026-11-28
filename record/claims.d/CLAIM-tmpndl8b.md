@@ -47,7 +47,7 @@ summary: >-
   only monitors problematic departure from homeostasis is inadequate to
   characterize a 'pleasant' stimulus." Filed in the owner's voice,
   Proposed ("I'd posit"). A15's qualification and its formal core are
-  recorded in the body and in CLAIM-tmp3i4vb.
+  recorded in the body and in [CLAIM-tmp3i4vb](CLAIM-tmp3i4vb.md).
 ---
 <!-- inactive-ok-file: CASE-240 CLAIM-649 CLAIM-651 CLAIM-897 CLAIM-tmp3i4vb CLAIM-tmpfn2fg — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
@@ -60,9 +60,9 @@ Three parts, the owner's:
 1. **Negative signalling is universal.** Any process can communicate a
    negative appraisal, at least by silence where output is expected: the
    owner's sensor that "communicates" that it is broken by producing
-   nothing under a diagnostic. This is CASE-240's debugger's test with
-   test smoke, and CLAIM-649 holds that such an absence is diagnostic
-   evidence; CLAIM-651 that registering it needs no sentience.
+   nothing under a diagnostic. This is [CASE-240](../cases.d/CASE-240.md)'s debugger's test with
+   test smoke, and [CLAIM-649](CLAIM-649.md) holds that such an absence is diagnostic
+   evidence; [CLAIM-651](CLAIM-651.md) that registering it needs no sentience.
 2. **Positive appraisal is not.** Only certain classes of process can make
    or contribute to a positive appraisal of an encounter. Pleasantness is
    not framed as absence of negative valence.
@@ -79,7 +79,7 @@ obstruction (a process fails to realize a contribution), negative evidence
 (the failure becomes observable relative to some expectation) and negative
 appraisal (an interpreting process evaluates it as unfavourable). The
 first is general; the second needs an observational arrangement, which is
-CLAIM-649's inserted intervention with an expected response profile; the
+[CLAIM-649](CLAIM-649.md)'s inserted intervention with an expected response profile; the
 third needs an evaluative organization. A15 §12 declines to claim "that all
 processes can negatively appraise, nor that positive appraisal necessarily
 requires more organizational complexity than negative appraisal", and
@@ -87,21 +87,21 @@ keeps only that failures can become meaningful without the failing
 process having an evaluative apparatus.
 
 Part 3 has a demonstrated core, A15 §3's "homeostatic insufficiency" and
-A18 §3's factorization: CLAIM-tmp3i4vb. It holds for the stated observation map, not
+A18 §3's factorization: [CLAIM-tmp3i4vb](CLAIM-tmp3i4vb.md). It holds for the stated observation map, not
 for homeostatic systems in general, which may carry further signals.
 
 ## How it stands to the record
 
-- CLAIM-897 already holds that in the evaluative space model the point
+- [CLAIM-897](CLAIM-897.md) already holds that in the evaluative space model the point
   where both channels are low is no contest, where valence is undefined,
   not neutral. The owner's point adds an architectural reading: an
   organization can have the apparatus for one channel and lack the other,
   and A15 §4 puts it as "A = 0 ≠ A undefined": a thermostat need not find
   its conditions neutral; it may lack any consummatory perspective.
-- CLAIM-348: a description adequate to one evaluative target can merge
+- [CLAIM-348](CLAIM-348.md): a description adequate to one evaluative target can merge
   states another target must distinguish; obstruction monitoring is
   adequate to dysfunction and not to pleasantness.
-- CLAIM-tmpfn2fg, the owner's next turn, names what the further class of process has:
+- [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md), the owner's next turn, names what the further class of process has:
   the capacity to impose a (partial) ordering.
 
 ## What it does not say

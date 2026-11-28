@@ -26,12 +26,12 @@ summary: >-
   instrumental concern without simply relying on organizations'
   declarations about their values." The probe is A's; the condition in its
   title, and the section saying why, are the assistant's (Claude, in this
-  session), from CLAIM-431 and CLAIM-1169. The wording of A's part is A's
+  session), from [CLAIM-431](../claims.d/CLAIM-431.md) and [CLAIM-1169](../claims.d/CLAIM-1169.md). The wording of A's part is A's
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1169 CLAIM-431 CLAIM-432 CLAIM-tmpug2kj — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1169 CLAIM-431 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # LEAD-tmp4rwtn: Probe whether a whole's choices between performance-equivalent acts favour a constituent's welfare, with reputation, liability and reciprocity held fixed
 
@@ -56,13 +56,13 @@ probes, not a single observed act of assistance."
 ## What would count, and its limit (the assistant's)
 
 The probe separates direct concern from prudence only if the objectives
-held equal include everything CLAIM-431 says installed concern serves,
+held equal include everything [CLAIM-431](../claims.d/CLAIM-431.md) says installed concern serves,
 "reputation, liability or recruitment", and A's "expected future
 reciprocity". With only output held equal, a corporation that prefers a for
 its reputation passes, and the probe passes A10 §8's organization C as
-readily as its organization D. CLAIM-1169 found the same limit for the
+readily as its organization D. [CLAIM-1169](../claims.d/CLAIM-1169.md) found the same limit for the
 reversion test: it separates only "with reputation and benefit held fixed".
 So the lead's design must make the welfare-improving act unobserved, or
 unattributable, by anyone whose response the organization values, and its
 cost unrecoverable; a preference that survives that is evidence against
-CLAIM-431. That design is the lead; A12 gives its first step.
+[CLAIM-431](../claims.d/CLAIM-431.md). That design is the lead; A12 gives its first step.

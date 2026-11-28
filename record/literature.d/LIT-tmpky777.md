@@ -16,7 +16,7 @@ published: '2022-11-21'
 doi: '10.1177/17540739221140404'
 first_author: 'Malbois'
 summary: >-
-  The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as differentiating sympathy from empathy and examining its intentional structure; A uses the contrast, affect about another's condition rather than corresponding to it, for its organizational account of sympathy (CLAIM-tmpug2kj). Unverified until read.
+  The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as differentiating sympathy from empathy and examining its intentional structure; A uses the contrast, affect about another's condition rather than corresponding to it, for its organizational account of sympathy ([CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md)). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpug2kj — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
@@ -29,4 +29,4 @@ summary: >-
 
 ## Standing in the record
 
-Deferred. The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as differentiating sympathy from empathy and examining its intentional structure; A uses the contrast, affect about another's condition rather than corresponding to it, for its organizational account of sympathy (CLAIM-tmpug2kj). Unverified until read.
+Deferred. The paper A10 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28) lists as differentiating sympathy from empathy and examining its intentional structure; A uses the contrast, affect about another's condition rather than corresponding to it, for its organizational account of sympathy ([CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md)). Unverified until read.

@@ -40,10 +40,10 @@ summary: >-
   examining "interactions among individual characteristics, affective and
   cognitive responses, cue reactivity, reinforcement, inhibitory control
   and habitual behavior", and as "broadly compatible" with its account of
-  addiction as a transformation of affective architecture (CLAIM-tmpoj45s).
+  addiction as a transformation of affective architecture ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)).
   A's description is unverified until read; the 2016 paper addresses
   Internet-use disorders, and the generalization is the 2019 update's
-  (LIT-tmpl638m).
+  ([LIT-tmpl638m](LIT-tmpl638m.md)).
 ---
 <!-- inactive-ok-file: CLAIM-tmpoj45s LIT-tmpl638m — Proposed or Deferred; filed from the same exchange -->
 
@@ -58,5 +58,5 @@ summary: >-
 Deferred. Registered because A22 of the exchange "Hyper Palatable Foods
 Explained" (ChatGPT, 2026-11-28) rests its claim of fit between the
 record's account of addiction and an established model on I-PACE. Whether
-the model's process account matches CLAIM-tmpoj45s's regime account is
+the model's process account matches [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)'s regime account is
 unverified until read.

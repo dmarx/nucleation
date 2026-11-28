@@ -42,11 +42,11 @@ summary: >-
   A20 §§7–8 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U12, with its candidate proposition
   "Affective governance can amortize or suppress coordination". The record
-  holds amortization by local accommodation (CLAIM-358) with its caveat
-  that persistence is not amortization (CLAIM-443), stored work (CLAIM-761),
+  holds amortization by local accommodation ([CLAIM-358](CLAIM-358.md)) with its caveat
+  that persistence is not amortization ([CLAIM-443](CLAIM-443.md)), stored work ([CLAIM-761](CLAIM-761.md)),
   the asymmetric capture of the regulatory surplus under the same visible
-  harmony (CLAIM-1244) and the look-alike of silenced and negotiating
-  processes (CLAIM-364). It does not hold the five routes as alternatives
+  harmony ([CLAIM-1244](CLAIM-1244.md)) and the look-alike of silenced and negotiating
+  processes ([CLAIM-364](CLAIM-364.md)). It does not hold the five routes as alternatives
   that the visible cost cannot tell apart. The wording is A's (ChatGPT, in
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
@@ -57,8 +57,8 @@ summary: >-
 
 ## The claim
 
-A20 §7, against the record's stored coordination work (CLAIM-358,
-CLAIM-1060):
+A20 §7, against the record's stored coordination work ([CLAIM-358](CLAIM-358.md),
+[CLAIM-1060](CLAIM-1060.md)):
 
 | Mechanism | What happens to the cost |
 |---|---|
@@ -80,7 +80,7 @@ sustained coordination deteriorates."
 that "merely possessing stable expectations does not demonstrate
 amortization. We would need to show that those expectations actually
 replace subsequent negotiation, monitoring, defensive preparation or other
-expenditures", CLAIM-443's own condition. And the negative counterpart:
+expenditures", [CLAIM-443](CLAIM-443.md)'s own condition. And the negative counterpart:
 "An organization can store expectations of punishment or futility. It can
 become inexpensive to govern precisely because constituents no longer
 attempt to negotiate."
@@ -100,4 +100,4 @@ labels them "hypothetical scores on a shared illustrative scale".
 What the claim adds is the list as a set of alternatives behind one
 observation, and the consequence that coordination must be costed by
 bearer and over time before a fall in it can be read. The cross-level
-form, a whole fluent because its parts bear the cost, is CLAIM-tmp1h9gx.
+form, a whole fluent because its parts bear the cost, is [CLAIM-tmp1h9gx](CLAIM-tmp1h9gx.md).

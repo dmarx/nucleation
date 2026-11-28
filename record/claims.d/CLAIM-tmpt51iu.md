@@ -31,13 +31,13 @@ grounds:
 - THEORY-887
 summary: >-
   A28 §7 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U16, reading CLAIM-307 (retrieval pressure
+  2026-11-28), on the owner's U16, reading [CLAIM-307](CLAIM-307.md) (retrieval pressure
   and evidence pull apart) onto recirculation: "One hundred copies of the
   same proposition are not necessarily one hundred independent pieces of
   evidence ... curation can be understood as a form of distributed
-  indexing." A states CLAIM-307's search model correctly (m/(c+1)). The
-  record held the split for categories (CLAIM-307), retention by observed
-  use (CLAIM-tmp6tc1j) and NOTE-1038's selective sharing of genuine
+  indexing." A states [CLAIM-307](CLAIM-307.md)'s search model correctly (m/(c+1)). The
+  record held the split for categories ([CLAIM-307](CLAIM-307.md)), retention by observed
+  use ([CLAIM-tmp6tc1j](CLAIM-tmp6tc1j.md)) and [NOTE-1038](../notes.d/NOTE-1038.md)'s selective sharing of genuine
   evidence; not curation as the indexing that moves retrieval cost apart
   from evidence. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
@@ -58,12 +58,12 @@ generate an illusory sense of consensus."
 
 ## Against the held entries
 
-CLAIM-307 says evidence that a distinction exists grows with its copies while
+[CLAIM-307](CLAIM-307.md) says evidence that a distinction exists grows with its copies while
 the search a bin saves shrinks. Here the direction differs: recirculated
 copies are not independent, so the evidence term does not grow while the
-search term still falls. THEORY-887 is the route to the illusion of consensus
+search term still falls. [THEORY-887](../theory.d/THEORY-887.md) is the route to the illusion of consensus
 (copies concentrated on well-connected nodes look like a majority).
-NOTE-1038 (Weatherall, O'Connor and Bruner) shows selective propagation of
+[NOTE-1038](../notes.d/NOTE-1038.md) (Weatherall, O'Connor and Bruner) shows selective propagation of
 genuine evidence misleading a public, a sharper case where every copy is true.
-CLAIM-tmp6tc1j is the same loop inside a record: retrieval frequency produced
+[CLAIM-tmp6tc1j](CLAIM-tmp6tc1j.md) is the same loop inside a record: retrieval frequency produced
 by availability.

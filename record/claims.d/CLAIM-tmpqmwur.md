@@ -35,7 +35,7 @@ bears_on:
 - QUESTION-270
 summary: >-
   A11 §4, §6 and its close, in the exchange "Explain Questions Answer
-  Game" (ChatGPT, 2026-11-28), answering the owner's U6 (CLAIM-tmpn3p6u): "Hedonism,
+  Game" (ChatGPT, 2026-11-28), answering the owner's U6 ([CLAIM-tmpn3p6u](CLAIM-tmpn3p6u.md)): "Hedonism,
   in this framework, could be characterized as a governance regime in
   which consummatory feedback is granted unusually strong authority
   relative to other motivational processes"; "Traditional formulations
@@ -44,7 +44,7 @@ summary: >-
   motivational ordering, and on what timescale"; "distinguish an
   organization that experiences pleasure from an organization that is
   governed by pleasure". A11's model does not itself separate strength
-  from authority (CLAIM-tmpa97fi, ARG-tmpa7yer). The wording is A's (ChatGPT, in the
+  from authority ([CLAIM-tmpa97fi](CLAIM-tmpa97fi.md), [ARG-tmpa7yer](../arguments.d/ARG-tmpa7yer.md)). The wording is A's (ChatGPT, in the
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
@@ -67,7 +67,7 @@ of motivational precedence:
 
 Hedonism is the regime where the fourth row wins unusually often, on the
 short timescale the owner's "immediately following consumption" names.
-A11 §6 takes CLAIM-437's note of 2026-10-24, which lists hedonic
+A11 §6 takes [CLAIM-437](CLAIM-437.md)'s note of 2026-10-24, which lists hedonic
 impact, anticipated pleasure, incentive wanting and hedonic authority, and
 proposes the owner's construction as a way to measure the fourth: a local
 hedonic authority A_H = ∂/∂h log[π(R_x)/π(a_alt)], the sensitivity of
@@ -78,21 +78,21 @@ experienced but does not govern") as one corner.
 
 ## How it stands to the record
 
-- CLAIM-442: an emotion claims precedence and valence is read on what is
+- [CLAIM-442](CLAIM-442.md): an emotion claims precedence and valence is read on what is
   granted; this claim is the hedonic case, consummatory appraisal as the
   claimant and pursuit as what is granted.
-- QUESTION-270 asks when an organization registers a consummatory
+- [QUESTION-270](../questions.d/QUESTION-270.md) asks when an organization registers a consummatory
   evaluation and denies it authority; the strong-enjoyment, weak-influence
-  corner is that case, and CASE-355 is the record's executed study of it,
+  corner is that case, and [CASE-355](../cases.d/CASE-355.md) is the record's executed study of it,
   with the hedonic evaluation stipulated.
-- CLAIM-tmpprff7 is a pathology of the regime.
+- [CLAIM-tmpprff7](CLAIM-tmpprff7.md) is a pathology of the regime.
 
 ## A limit on its support
 
-A11's own model (CASE-tmphfm1y) is offered as a construction that "separates the
+A11's own model ([CASE-tmphfm1y](../cases.d/CASE-tmphfm1y.md)) is offered as a construction that "separates the
 magnitude of consummatory feedback from its authority". In it the two
 enter only as a product, and its A_H mixes authority with the policy's
-sensitivity β and the similarity kernel (CLAIM-tmpa97fi); ARG-tmpa7yer rejects the model as
+sensitivity β and the similarity kernel ([CLAIM-tmpa97fi](CLAIM-tmpa97fi.md)); [ARG-tmpa7yer](../arguments.d/ARG-tmpa7yer.md) rejects the model as
 support for the separability clause. The clause stands on the
 interventional reading, with strength measured apart from choice, as
-QUESTION-266 proposes a hedonic marker.
+[QUESTION-266](../questions.d/QUESTION-266.md) proposes a hedonic marker.

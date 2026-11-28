@@ -19,16 +19,16 @@ rivals:
 - TERM-177
 summary: >-
   The owner's correction at U17 of the exchange "Explain Questions Answer
-  Game" (ChatGPT, 2026-11-28): "CLAIM-1302 is describing a feed with
+  Game" (ChatGPT, 2026-11-28): "[CLAIM-1302](../claims.d/CLAIM-1302.md) is describing a feed with
   additional specific structure. a "feed" is just a cache, we should come
   up with a new term the structure claim-1302 is describing. the main
   property of a feed is just its memory." It narrows the owner's own
-  TERM-177 ("A 'view' (with a memory) over data"), whose gloss, A11's in
+  [TERM-177](TERM-177.md) ("A 'view' (with a memory) over data"), whose gloss, A11's in
   the exchange "Hyper article interpretation", added a history of "what it
   contained and why"; the why is what U17 removes. A29's wording, "A cache
   of content accumulated through an ongoing process of encounter or
   delivery", is A's. Filed in the owner's voice; adopting it, and settling
-  its rivalry with TERM-177, is the owner's call.
+  its rivalry with [TERM-177](TERM-177.md), is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmppiv05 CLAIM-tmptpeh3 DISTINCTION-tmpz91qv TERM-177 TERM-tmpcxbrk — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
@@ -49,23 +49,23 @@ inclusion. It needs only to retain content over some interval, making that
 content available for subsequent consumption."
 
 The job it does: it is the term the minimal network model of U14 is stated
-in (CLAIM-tmppiv05). That model needs a feed's retention, its arrival rate
-and its sampling rate (CLAIM-tmptpeh3), and nothing about the provenance of
+in ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)). That model needs a feed's retention, its arrival rate
+and its sampling rate ([CLAIM-tmptpeh3](../claims.d/CLAIM-tmptpeh3.md)), and nothing about the provenance of
 what it holds.
 
 ## What it would replace
 
-TERM-177, the owner's earlier definition, is a view with a memory, glossed
+[TERM-177](TERM-177.md), the owner's earlier definition, is a view with a memory, glossed
 (by A, not the owner) as keeping "what it contained and why". This term keeps
 the memory and drops the why. The two cannot both be adopted for the same
-use, so this one `rivals` it. If the owner adopts this one, TERM-177 is
-Superseded and the hyperarticle entries stated in it (CLAIM-1302,
-CLAIM-1321, CLAIM-1344) would be restated with TERM-tmpcxbrk where they
+use, so this one `rivals` it. If the owner adopts this one, [TERM-177](TERM-177.md) is
+Superseded and the hyperarticle entries stated in it ([CLAIM-1302](../claims.d/CLAIM-1302.md),
+[CLAIM-1321](../claims.d/CLAIM-1321.md), [CLAIM-1344](../claims.d/CLAIM-1344.md)) would be restated with [TERM-tmpcxbrk](TERM-tmpcxbrk.md) where they
 need the why.
 
 ## Distinctions
 
-From a record (TERM-tmpcxbrk), by the kind of memory kept:
-DISTINCTION-tmpz91qv. A29: "a record can be consumed as a feed, and a feed
+From a record ([TERM-tmpcxbrk](TERM-tmpcxbrk.md)), by the kind of memory kept:
+[DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). A29: "a record can be consumed as a feed, and a feed
 can be augmented with recordkeeping. Neither needs to be identified with the
 other."

@@ -44,7 +44,7 @@ wants employees' conditions to improve, or because it wants the complaints
 to disappear."
 
 The term names the second organization. Its source is Singer and
-Klimecki's empathic distress (LIT-tmpgm84z, not read), with the
+Klimecki's empathic distress ([LIT-tmpgm84z](../literature.d/LIT-tmpgm84z.md), not read), with the
 psychological claim that it is the regime of withdrawal and avoidance; the
 generalization to organizations is A's. Assistance is among its outputs
 when assistance is the cheapest way to end the signal, which is why it
@@ -52,11 +52,11 @@ cannot be read off conduct alone.
 
 ## How it stands to the record
 
-CLAIM-619's organization, which answers a credible challenge by
+[CLAIM-619](../claims.d/CLAIM-619.md)'s organization, which answers a credible challenge by
 "classifying the challenge as the problem and restricting the challenger",
 is this regime applied to challenges; A16 §8's "transform a communication
 *about a problem* into a problem *about the communicator*" restates it.
 
 ## Distinctions
 
-From organizational compassion (TERM-tmpjays1): DISTINCTION-tmpjofn1.
+From organizational compassion ([TERM-tmpjays1](TERM-tmpjays1.md)): [DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md).

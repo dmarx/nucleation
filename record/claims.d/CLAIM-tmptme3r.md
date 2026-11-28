@@ -33,7 +33,7 @@ bears_on:
 - QUESTION-544
 summary: >-
   A20 §1 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), answering the owner's U11, on CLAIM-tmps1h34 (which A cites by its code on main): "A recommendation, under this
+  2026-11-28), answering the owner's U11, on [CLAIM-tmps1h34](CLAIM-tmps1h34.md) (which A cites by its code on main): "A recommendation, under this
   interpretation, is not merely a descriptive proposition about the
   recommended object. It is an attempt to make a perspective-relative
   appraisal consequential beyond the perspective that generated it." The
@@ -65,7 +65,7 @@ is emotional under this account, but the overlap is substantial."
 
 ## How it stands to the record
 
-It rests on CLAIM-tmps1h34, alternative D of the open QUESTION-544, and
-falls with it. CLAIM-442's claim–grant gap is where curatorial influence
-lives: a recommendation claims, and its receivers grant. CLAIM-tmpjc2cq is the
+It rests on [CLAIM-tmps1h34](CLAIM-tmps1h34.md), alternative D of the open [QUESTION-544](../questions.d/QUESTION-544.md), and
+falls with it. [CLAIM-442](CLAIM-442.md)'s claim–grant gap is where curatorial influence
+lives: a recommendation claims, and its receivers grant. [CLAIM-tmpjc2cq](CLAIM-tmpjc2cq.md) is the
 pathology where the grant runs one way.

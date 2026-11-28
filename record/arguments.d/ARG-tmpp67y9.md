@@ -24,12 +24,12 @@ line:
 summary: >-
   The assistant's verdict on the support A3 §6 of the exchange "Explain
   Questions Answer Game" (ChatGPT, 2026-11-28) offers its "consumption-
-  induced capability trap" (CLAIM-tmpxhlez) by its widget. Rejected as a
+  induced capability trap" ([CLAIM-tmpxhlez](../claims.d/CLAIM-tmpxhlez.md)) by its widget. Rejected as a
   formal application: the model's only attractor is set by the
-  maintenance weight (CLAIM-tmpc0gv3). The conclusion's standing lives in
-  CLAIM-tmpxhlez itself, on its analogy to the record's unasked-question
-  claim (CLAIM-1003); hysteresis in a self-reinforcing capacity is held in
-  CLAIM-463, which A3's model is not an instance of. The wording is the
+  maintenance weight ([CLAIM-tmpc0gv3](../claims.d/CLAIM-tmpc0gv3.md)). The conclusion's standing lives in
+  [CLAIM-tmpxhlez](../claims.d/CLAIM-tmpxhlez.md) itself, on its analogy to the record's unasked-question
+  claim ([CLAIM-1003](../claims.d/CLAIM-1003.md)); hysteresis in a self-reinforcing capacity is held in
+  [CLAIM-463](../claims.d/CLAIM-463.md), which A3's model is not an instance of. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
@@ -41,8 +41,8 @@ summary: >-
 ## The inference
 
 Premise: A3 §6's map, p' = 0.84p + 0.16(e + (1 − e)c²), c' = 0.87c +
-0.13(e + (1 − e)p²), as derived in CLAIM-tmpc0gv3. Conclusion offered:
-CLAIM-tmpxhlez, that investment following consumption and consumption
+0.13(e + (1 − e)p²), as derived in [CLAIM-tmpc0gv3](../claims.d/CLAIM-tmpc0gv3.md). Conclusion offered:
+[CLAIM-tmpxhlez](../claims.d/CLAIM-tmpxhlez.md), that investment following consumption and consumption
 following production can trap both in the loss of an alternative, so
 that absent demand can be absent capacity to demand.
 
@@ -65,8 +65,8 @@ that absent demand can be absent capacity to demand.
    alternative demands could be expressed", which needs loss that
    outlasts its cause. That needs reinforcement outrunning decay over a
    range (with a gain of 2 the map has a threshold at one half), the
-   structure of CLAIM-463.
+   structure of [CLAIM-463](../claims.d/CLAIM-463.md).
 
-Verdict: Rejected as a formal application. CLAIM-tmpxhlez stands or falls
-on its analogy to CLAIM-1003 and on evidence of lost consumption
+Verdict: Rejected as a formal application. [CLAIM-tmpxhlez](../claims.d/CLAIM-tmpxhlez.md) stands or falls
+on its analogy to [CLAIM-1003](../claims.d/CLAIM-1003.md) and on evidence of lost consumption
 capability, not on this model.

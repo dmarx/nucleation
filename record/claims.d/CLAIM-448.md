@@ -191,10 +191,10 @@ different", and puts it in bold: "Agreement produced by the elimination of
 alternatives is not epistemically equivalent to agreement produced by their
 examination." It proposes "Consensus is conditional on its production
 history" as a claim. This claim already holds it, for an acyclic record as
-the product of selective contestation, and with CLAIM-322 (probe agreement
-counts only if the probes are independent) and THEORY-242 (silence inflating
+the product of selective contestation, and with [CLAIM-322](CLAIM-322.md) (probe agreement
+counts only if the probes are independent) and [THEORY-242](../theory.d/THEORY-242.md) (silence inflating
 a minority) the record holds the general point; it is not filed again. What
 A18 adds is the selector, the affective consequences of speaking
-(CLAIM-tmpcf3pz), and the neighbours it names, hidden profiles
-(THEORY-1808) and preference falsification (LIT-tmp9ej39, registered, not
+([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)), and the neighbours it names, hidden profiles
+([THEORY-1808](../theory.d/THEORY-1808.md)) and preference falsification ([LIT-tmp9ej39](../literature.d/LIT-tmp9ej39.md), registered, not
 read).

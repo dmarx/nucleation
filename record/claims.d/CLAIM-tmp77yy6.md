@@ -34,9 +34,9 @@ rests_on:
 - CLAIM-tmptpeh3
 summary: >-
   A28 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U16, reading CLAIM-tmpcv6i6 (a bounded
+  2026-11-28), on the owner's U16, reading [CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md) (a bounded
   evaluator reads cheap signals, and what is optimized against them learns
-  them) and CLAIM-tmplbobh (cognitive load as legibility to a bounded
+  them) and [CLAIM-tmplbobh](CLAIM-tmplbobh.md) (cognitive load as legibility to a bounded
   observer) onto the feed model: "the selection of cheap signals changes
   the distribution of future encounters, thereby changing the
   circumstances in which evaluative and affective processes develop. The
@@ -63,9 +63,9 @@ significance". "The network could eventually produce participants whose
 evaluative capacities are adapted to the very proxy-rich environment that the
 earlier resource constraints helped create."
 
-## What it adds to CLAIM-tmpcv6i6
+## What it adds to [CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)
 
-CLAIM-tmpcv6i6 has the optimizer learn the signal. Here the evaluator is
+[CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md) has the optimizer learn the signal. Here the evaluator is
 also changed, through the encounters it develops among: a developmental
-reorganization (CLAIM-tmpwrata) driven by an ecological one. Small coverage
-ρ = r/λ (CLAIM-tmptpeh3) is the bound that makes signals cheap.
+reorganization ([CLAIM-tmpwrata](CLAIM-tmpwrata.md)) driven by an ecological one. Small coverage
+ρ = r/λ ([CLAIM-tmptpeh3](CLAIM-tmptpeh3.md)) is the bound that makes signals cheap.

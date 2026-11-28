@@ -29,8 +29,8 @@ summary: >-
   2026-11-28) cites for the finding that foods combining fat and
   carbohydrate "were valued more highly, calorie for calorie, than foods
   predominantly containing either nutrient alone", with greater activity in
-  reward circuits. It is the supra-additivity behind CASE-tmpjq3qb. It bears
-  on CLAIM-438 and THEORY-893 only if its valuation measure is 'wanting'
+  reward circuits. It is the supra-additivity behind [CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md). It bears
+  on [CLAIM-438](../claims.d/CLAIM-438.md) and [THEORY-893](../theory.d/THEORY-893.md) only if its valuation measure is 'wanting'
   (willingness to pay) rather than 'liking', which is to be checked. A's
   account is unverified until read.
 ---

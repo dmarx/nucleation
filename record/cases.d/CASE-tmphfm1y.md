@@ -25,11 +25,11 @@ illustrates:
 - CLAIM-tmpqmwur
 summary: >-
   A11 §2 and §4 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), "A minimal formalization" of the owner's U6 (CLAIM-tmpn3p6u), with an
+  2026-11-28), "A minimal formalization" of the owner's U6 ([CLAIM-tmpn3p6u](../claims.d/CLAIM-tmpn3p6u.md)), with an
   interactive figure captioned "This is a stipulated motivational model,
   not an empirically fitted model of pleasure", and A's reading: "This
   construction separates the magnitude of consummatory feedback from its
-  authority over the organization's subsequent activity." CLAIM-tmpa97fi finds that
+  authority over the organization's subsequent activity." [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) finds that
   in the model the two enter only as a product. The wording is A's
   (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it
   is the owner's call.
@@ -57,4 +57,4 @@ A_H = ∂/∂h log[π(R_x)/π(a_alt)].
 
 It shows that consumption can reorder choice by similarity to what was
 consumed, not only raise activity. It does not separate strength from
-authority (CLAIM-tmpa97fi) and is not evidence about pleasure, as its caption says.
+authority ([CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md)) and is not evidence about pleasure, as its caption says.

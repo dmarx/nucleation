@@ -485,9 +485,9 @@ reference condition becomes an interesting theoretical problem in its own
 right". This claim already has a reference: valence's sign is whether the
 organization runs ahead of or behind a reference course along the
 potential ordering. That answers A16's problem for goal-conduciveness
-valence only. For pleasantness, which CLAIM-433 keeps apart, the record
+valence only. For pleasantness, which [CLAIM-433](CLAIM-433.md) keeps apart, the record
 has no reference yet; A18 §7 proposes matched encounters independently
-assessed as neutral (LEAD-tmp206ik). The assistant's CLAIM-tmpe612x shows that,
+assessed as neutral ([LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md)). The assistant's [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows that,
 with a neutral reference inside the acceptable region, any positive
 appraisal of an acceptable encounter already orders that region, as the
-owner's CLAIM-tmpfn2fg requires. A parallel, noted; the claim is unchanged.
+owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the claim is unchanged.

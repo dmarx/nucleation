@@ -138,7 +138,7 @@ A parallel in a population of two. Morrin et al. ([NOTE-tmpxg6hn](../notes.d/NOT
 
 <!-- inactive-ok-file: TERM-tmplg5zc — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
-A16 §12 (ChatGPT) cites this claim accurately and draws from it a distinction between **assimilative integration**, "Constituents become increasingly available to a prevailing organizational perspective", and **pluralistic integration**, "Constituents become mutually accessible while retaining differentiated perspectives", with the caution that "centralized coordination need not entail assimilation, and distributed networks need not preserve genuine plurality". "Greater integration need not mean greater agreement." It is this claim's separation of coherence from the plurality of live alternatives applied to how a composite forms, and it is the organizational form of the exchange's epistemic assimilation (TERM-tmplg5zc); not filed separately. The reading is the assistant's (Claude, in this session). No status change.
+A16 §12 (ChatGPT) cites this claim accurately and draws from it a distinction between **assimilative integration**, "Constituents become increasingly available to a prevailing organizational perspective", and **pluralistic integration**, "Constituents become mutually accessible while retaining differentiated perspectives", with the caution that "centralized coordination need not entail assimilation, and distributed networks need not preserve genuine plurality". "Greater integration need not mean greater agreement." It is this claim's separation of coherence from the plurality of live alternatives applied to how a composite forms, and it is the organizational form of the exchange's epistemic assimilation ([TERM-tmplg5zc](../terms.d/TERM-tmplg5zc.md)); not filed separately. The reading is the assistant's (Claude, in this session). No status change.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U11 and A18
 
@@ -146,7 +146,7 @@ A18 §7 cites this claim for its three quantities and offers "a possible
 mechanism explaining why those properties diverge": an interpretation's
 epistemic, motivational, governance and reproductive fitness need not
 coincide, so selection that acts on the last three can sustain "adaptive
-falsehood" (CLAIM-tmp2bm64, A's, resting on CLAIM-tmpcf3pz). It supports
+falsehood" ([CLAIM-tmp2bm64](CLAIM-tmp2bm64.md), A's, resting on [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)). It supports
 this claim as a mechanism would, by saying how the quantities come apart,
 not by showing that they do; A's replicator model is an existence
 demonstration of the kind this claim already has. The claim stays Proposed.

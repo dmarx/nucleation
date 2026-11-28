@@ -39,7 +39,7 @@ summary: >-
 
 ## The plan
 
-Five layers (A13 §11), extending QUESTION-266's three:
+Five layers (A13 §11), extending [QUESTION-266](../questions.d/QUESTION-266.md)'s three:
 
 | Layer | Candidate measurement |
 |---|---|
@@ -70,9 +70,9 @@ objectives fixed."
 
 ## Where it starts
 
-CASE-355 serves the last contrast in synthetic organizations, with the
+[CASE-355](../cases.d/CASE-355.md) serves the last contrast in synthetic organizations, with the
 hedonic evaluation stipulated (A13: "The more ambitious next model would
 attempt to generate consummatory appraisal endogenously"). The satiation
-and completion contrasts test CLAIM-tmpdfz1y and separate QUESTION-tmpmqrto's first candidate from
-the others. CLAIM-tmpa97fi says what the authority contrast must measure apart from
+and completion contrasts test [CLAIM-tmpdfz1y](../claims.d/CLAIM-tmpdfz1y.md) and separate [QUESTION-tmpmqrto](../questions.d/QUESTION-tmpmqrto.md)'s first candidate from
+the others. [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) says what the authority contrast must measure apart from
 choice.

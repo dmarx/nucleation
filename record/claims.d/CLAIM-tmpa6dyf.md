@@ -39,8 +39,8 @@ summary: >-
   particular concerns would become motivationally salient", and "The most
   interesting hypothesis is that selective circulation can transform
   informational absence into evaluative or affective absence over time."
-  CLAIM-1286 holds ignorance transmitted without falsehood and maintained
-  without intent, CLAIM-1271 its dependence on position; the affective
+  [CLAIM-1286](CLAIM-1286.md) holds ignorance transmitted without falsehood and maintained
+  without intent, [CLAIM-1271](CLAIM-1271.md) its dependence on position; the affective
   form and the conversion over time are A's addition. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1271 CLAIM-1286 CLAIM-tmp9zssv CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
@@ -61,11 +61,11 @@ the capacity to recognize the problem as something worth investigating."
 
 ## What it adds
 
-CLAIM-1286's ignorance concerns legibility, interpretation, authority,
+[CLAIM-1286](CLAIM-1286.md)'s ignorance concerns legibility, interpretation, authority,
 inquiry and correction. The affective absence is new: encounters that would
 have made a concern salient never occur, so no readiness forms
-(CLAIM-tmpwrata). The conversion is a developmental claim: lack of encounters
+([CLAIM-tmpwrata](CLAIM-tmpwrata.md)). The conversion is a developmental claim: lack of encounters
 leaves distinctions undeveloped (taste formation, A25 §8's table), so that
 supplying the content later does not restore the concern. A28 ties it to the
-inquiry frontier with which the exchange began; CLAIM-tmp9zssv states that
+inquiry frontier with which the exchange began; [CLAIM-tmp9zssv](CLAIM-tmp9zssv.md) states that
 link.

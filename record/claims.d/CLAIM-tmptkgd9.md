@@ -40,9 +40,9 @@ summary: >-
   owner's U13, revised that to "different causal relationships, not
   necessarily separate network structures", which is the form filed. The
   last clause is A22 §11's "danger". The record held the split between
-  claimed precedence and granted authority (CLAIM-283), influence apart
-  from action budget (CLAIM-272), and conferral and grant (TERM-103,
-  TERM-101); not this division of an influential node's reach. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  claimed precedence and granted authority ([CLAIM-283](CLAIM-283.md)), influence apart
+  from action budget ([CLAIM-272](CLAIM-272.md)), and conferral and grant ([TERM-103](../terms.d/TERM-103.md),
+  [TERM-101](../terms.d/TERM-101.md)); not this division of an influential node's reach. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpgu4gz — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
@@ -79,17 +79,17 @@ distinctions you're drawing here"): the exposure and affective networks are
 structures. Exposure can itself condition affect." And "Curatorial authority
 versus affective influence": "Retain the existing, more precise distinction
 between conferral, grant and activation." So the five are kinds of effect a
-node has, not five graphs. Governance centrality is where TERM-101's grant
-applies; the others are conferral (TERM-103) at most, and exposure need not
+node has, not five graphs. Governance centrality is where [TERM-101](../terms.d/TERM-101.md)'s grant
+applies; the others are conferral ([TERM-103](../terms.d/TERM-103.md)) at most, and exposure need not
 be even that.
 
 ## What it rests on
 
-- CLAIM-283: claimed precedence is not granted authority, the general form
+- [CLAIM-283](CLAIM-283.md): claimed precedence is not granted authority, the general form
   of exposure taken for evaluative standing.
-- CLAIM-272: equal action budgets do not equalize influence; A28 §5 uses it
+- [CLAIM-272](CLAIM-272.md): equal action budgets do not equalize influence; A28 §5 uses it
   for the gap between a node's consumption, its resharing and its effect
-  (CLAIM-tmpgu4gz).
+  ([CLAIM-tmpgu4gz](CLAIM-tmpgu4gz.md)).
 
 ## What it does not say
 

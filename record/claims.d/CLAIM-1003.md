@@ -112,9 +112,9 @@ does not reach it. No status change.
 
 Two applications, in A's voice. A3 §6 calls an absence of demand that is
 "an absence of the capacity to demand" "the economic counterpart of
-Nucleation's unasked-question problem" (CLAIM-tmpxhlez); its toy model
-does not show the trap it is offered for (CLAIM-tmpc0gv3, ARG-tmpp67y9).
+Nucleation's unasked-question problem" ([CLAIM-tmpxhlez](CLAIM-tmpxhlez.md)); its toy model
+does not show the trap it is offered for ([CLAIM-tmpc0gv3](CLAIM-tmpc0gv3.md), [ARG-tmpp67y9](../arguments.d/ARG-tmpp67y9.md)).
 A7 §6 reads the investigative journalist as "a specialized producer of
 questions that the public may not yet know how to ask", so that defunding
-investigation (CASE-247) is this claim's route in a newsroom. Both are
+investigation ([CASE-247](../cases.d/CASE-247.md)) is this claim's route in a newsroom. Both are
 analogies and add no evidence.
