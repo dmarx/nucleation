@@ -70,8 +70,11 @@ And then, deciding against rewriting the syntheses:
   5. what is open;
   6. what would move it next.
 
-  A closing "Where to read more" gives the codes; the prose above it
-  carries few or none. It tells the line as one story: what each part
+  A closing "Where to read more" gives the codes of the accounts,
+  readings and questions; the prose above it cites only the record's
+  TERMs, at first use, as ADR-038 requires wherever a concept is used in
+  the record's sense, so that a reader, or a manuscript compiled from the
+  summary, can reach each term's definition. It tells the line as one story: what each part
   gives the next, not each part in turn.
 - **Voice and reader.** It is written in the record's voice, in the third
   person. The epistemic state it reports is the record's, not any one

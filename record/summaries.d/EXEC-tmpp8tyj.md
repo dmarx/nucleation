@@ -18,6 +18,7 @@ bears_on:
 - QUESTION-059
 - QUESTION-053
 ---
+<!-- inactive-ok-file: TERM-076 TERM-tmpu7s9n TERM-tmpecif9 TERM-tmpe1umo TERM-tmpxp9gg — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
 
 # EXEC-tmpp8tyj: Organizational affect
@@ -37,25 +38,26 @@ proposed rather than settled, more for want of review than of evidence
 (see "How firm it is").
 
 The chain starts from one thesis: affect can be a functional property of
-an organized system. On this view, affect is a readiness to act that
-takes precedence over other activity, and it does not require
+an organized system (TERM-074). On this view, affect is a readiness to act (TERM-094)
+that takes precedence (TERM-017) over other activity, and it does not require
 experience. Everything else in the line assumes it.
 
-On that root, an organization's valence, what counts as good or bad for
-it, is the running outcome of a negotiation among its parts. That outcome
+On that root, an organization's valence (TERM-076), what counts as good
+or bad for it, is the running outcome of a negotiation among its
+perspectives (TERM-072), a persistent potential (TERM-078). That outcome
 ranks the organization's states by what they do for its maintenance.
 Affect also belongs to a level: whose affect it is can be said only once
 it is said which level of organization bears it. A company's affect is
-not the sum of its employees' affect, and passing affect from one level
+not the sum of its employees' affect (TERM-tmpu7s9n), and passing affect from one level
 to another makes a new state rather than copying one.
 
 The valence account has a gap: it tracks wanting, not liking. An account
 of pleasantness fills it. Only some kinds of process can register that
 something went well, and doing so takes the ability to rank outcomes,
-not just to flag problems. Curation is where the level account and the
+not just to flag problems. Curation (TERM-tmpecif9) is where the level account and the
 pleasantness account meet. A recommendation is a claim on someone else's
-appraisal, and a feed shapes the affective environment of everyone
-downstream of it. Addiction is where all three converge: a regime that
+appraisal, and a feed (TERM-tmpe1umo) shapes the affective environment of
+everyone downstream of it. Addiction is where all three converge: a regime (TERM-019) that
 keeps winning precedence by changing the structure that decides future
 contests, whether in a person, in a feed or in an institution.
 
@@ -94,8 +96,8 @@ the claims that leaned on them were narrowed.
 ## What moved recently
 
 Two exchanges in late November 2026 added four of the line's parts: the
-level account, pleasantness and taste, curation in feeds, and capture and
-addiction.
+level account, pleasantness and taste, curation in feeds, and affective capture (TERM-tmpxp9gg)
+and addiction.
 
 ## What is open
 
