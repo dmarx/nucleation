@@ -131,11 +131,11 @@ And then, deciding against rewriting the syntheses:
 - **One per synthesis.** An executive summary summarizes exactly one
   SYNTHESIS, and a synthesis has at most one current summary. So it
   follows the synthesis rules rather than adding its own: there is one
-  per scope, a line or a part of one, as ADR-083 has it for syntheses,
+  per scope, a line or a part of one, as [ADR-083](ADR-083.md) has it for syntheses,
   and a line's summary may draw on its parts' summaries as the line's
   account integrates its parts' accounts. A summary is written or
   replaced when its synthesis is revised, in the same pull request, so
-  the filing that revises a synthesis under ADR-151 revises its summary
+  the filing that revises a synthesis under [ADR-151](ADR-151.md) revises its summary
   too. A synthesis with no summary yet is not a finding; summaries are
   added as they are wanted. It is Proposed until the owner has read it.
   The owner, on 2026-11-29: "Let's go one per SYNTHESIS instead, or maybe
