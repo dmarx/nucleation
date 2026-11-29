@@ -1,6 +1,6 @@
 ---
 number: 438
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpe0iew
 title: 'The potential tracks wanting, not liking'
@@ -11,7 +11,7 @@ statement: >-
   hedonic impact measured by taste reactivity stays flat or falls, so the
   regime the account calls hedonic valence is motivational valence, and
   hedonic valence, if it is anywhere in the account, is elsewhere
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-27'
@@ -40,6 +40,17 @@ history:
     Active, which the note of 2026-10-27 corrects. Its sentence now
     says it was set Active then and has been Proposed since
     2026-10-27. The claim is unchanged. No other change.
+- version: 6
+  date: '2026-11-29'
+  note: >-
+    Promoted at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29
+    and assents by merging: its grounds THEORY-893 and THEORY-895 are held
+    under that decision and LIT-1468 is Active, nothing objects to it, and
+    the owner conceded it on 2026-10-23, with CLAIM-433 as the revision it
+    produced. This reverses the ruling of 2026-10-27 (version 2), whose
+    ground was that THEORY-893 was Proposed pending replication; that
+    demand is now LEAD-tmpn5932, not a condition of holding. Status
+    Proposed to Active.
 role: counter
 warrant: empirical
 tags:

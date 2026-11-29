@@ -25,7 +25,24 @@ statement: >-
   An appraisal of an event's pertinence to the agent's concerns elicits the
   emotion, as a state of action readiness, and emotions differ by their mode
   of action readiness
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Warrant and defeated_if added at ADR-tmpp4mz4's pilot; the owner asked
+    for it on 2026-11-29 and assents by merging; the defeat condition is
+    the promote_when's own against-clause. Warrant interpretive: the
+    source states the theory and argues from examples (NOTE-433, C1 and C2
+    theoretical). It stays Proposed under the new test because its rival
+    THEORY-057 is live and the record has not chosen between them. No
+    other change.
+warrant: interpretive
+defeated_if: >-
+  Instances that people and observers place in one emotion category with
+  no common mode of action readiness across contexts, or emotion where
+  no concern is at stake; or a ruling for THEORY-057 on a result that
+  only the order of explanation can account for.
 tags:
 - emotion-and-affect
 - cognition

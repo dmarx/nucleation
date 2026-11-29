@@ -334,11 +334,11 @@ vocabularies:
     terms:
       Active:
         label: The current account
-        blurb: the best explanation the record holds for why this happens
+        blurb: the account the record holds and argues in; how it is supported is its warrant, not its
+          status
       Proposed:
         label: Offered
-        blurb: stated and plausible, on evidence that is suggestive rather than settling — the document
-          says what would settle it
+        blurb: stated and plausible, not yet held — the document says what would make the record hold it
       Deferred:
         label: Not yet judged
         blurb: filed because the question is real; no position taken on the answer
@@ -429,9 +429,9 @@ vocabularies:
           May scope a whole work, as an independently warranted agent scopes the will paper
   claim-warrants:
     label: Warrants
-    blurb: How a CLAIM as stated is supported, apart from whether the record accepts it (status) and
-      in whose voice (role). Attached to the claim, never inherited along `rests_on` or `corroborates`
-      (ADR-043).
+    blurb: How a CLAIM or a THEORY as stated is supported, apart from whether the record accepts it
+      (status) and, for a claim, in whose voice (role). Attached to the entry, never inherited along
+      `rests_on`, `grounds` or `corroborates` (ADR-043; for readings, ADR-tmpp4mz4).
     alert: Closed. A claim whose parts are warranted differently is split, not given two warrants. How
       firmly the record holds it is the status, not the warrant.
     terms:
@@ -1181,9 +1181,10 @@ schemes:
     title: Accounts
     blurb: >-
       A claim about what is true, attributed to the work it comes from, with the evidence that
-      work gives. Its status is the record's credence in the account. A Proposed one says in
-      promote_when what would make it accepted, and asks only for what its title asserts
-      (ADR-065).
+      work gives. Its status is whether the record holds the account, and its warrant how the source
+      supports it (ADR-tmpp4mz4). A Proposed one says in promote_when what would make the record hold
+      it, and asks only for what its title asserts (ADR-065); an Active one may say in defeated_if what
+      would make the record give it up.
     dir: record/theory.d
     output: docs/theory
     active: Active
@@ -1353,6 +1354,20 @@ schemes:
           - Deferred
       status:
         vocabulary: theory-statuses
+      warrant:
+        vocabulary: claim-warrants
+        blurb: how the source supports the account as stated - by proof or construction, by observation,
+          or by argument - apart from whether the record holds it (ADR-tmpp4mz4). Optional while it is
+          piloted
+      defeated_if:
+        required_when:
+          warrant:
+          - demonstrated
+          - empirical
+          - interpretive
+        blurb: what would make the record give the reading up, or decline it - a kind of result or reading,
+          stated so that the wrong kind cannot satisfy it; required once the reading carries a warrant
+          (ADR-tmpp4mz4)
       primary_topic:
         derive: '{tags[0]}'
       published:

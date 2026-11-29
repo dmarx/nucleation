@@ -1,23 +1,8 @@
 ---
 number: 895
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp7r9j4
-promote_when: >-
-  Sensitization shown in primary studies the record reads, not through the
-  programme's reviews: in animals, a lasting rise in cue-triggered pursuit
-  (Pavlovian-instrumental transfer, cue-induced reinstatement) after
-  intermittent drug exposure, with taste reactivity to the same reward flat
-  or falling and the rise expressed only in drug-associated contexts; in
-  people, cue-triggered dopamine release (PET, not BOLD alone) that tracks
-  craving and relapse, with hedonic ratings that do not rise with it. It is
-  refuted for addiction if cue hyper-reactivity in abstinent addicts fades
-  on the timescale of tolerance and withdrawal, or if relapse is predicted
-  by anticipated pleasure or withdrawal relief once cue reactivity is held
-  fixed. The extension to behavioural addictions needs its own evidence:
-  sensitization-like cue reactivity produced by a non-drug reinforcement
-  schedule in a prospective design, not cross-sectional cue reactivity in
-  people already diagnosed.
 title: 'Drugs sensitize wanting, not liking'
 statement: >-
   Incentive sensitization: repeated drug exposure can make the mesolimbic
@@ -26,7 +11,7 @@ statement: >-
   increases during abstinence, while 'liking' need not rise and may fall;
   sensitized 'wanting' can oppose the person's cognitive desire, and
   incentive salience can run without any reportable change in feeling
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -52,6 +37,24 @@ history:
     A dated note: A22 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) uses the reading for behavioural
     addiction, beyond drugs, and says so. No other change.
+- version: 4
+  date: '2026-11-29'
+  note: >-
+    Held at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29 and
+    assents by merging. The source is read in full (NOTE-1109), no rival
+    reading is on the record, nothing meets the defeat condition, and
+    CLAIM-437, CLAIM-438, CLAIM-447 and CLAIM-tmpoj45s argue from it.
+    Warrant empirical: animal sensitization work and human PET and fMRI
+    cue reactivity, graded strong in the rat and moderate in people
+    (NOTE-1109, C3). The old promote_when, which asked for primary
+    studies, moves to LEAD-tmpn5932. Status Proposed to Active.
+warrant: empirical
+defeated_if: >-
+  A primary study the record reads in which repeated intermittent drug
+  exposure leaves cue-triggered pursuit in drug-associated contexts
+  unchanged, or raises taste reactivity with it; or human cue-reactivity
+  studies in which cue-triggered dopamine release does not track
+  craving.
 tags:
 - motivation
 - psychopathology-and-treatment

@@ -1,15 +1,8 @@
 ---
 number: 893
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmp0bbxk
-promote_when: >-
-  The liking–wanting dissociation shown in a primary study the record
-  reads, not through a review by the programme's authors: a manipulation
-  that raises incentive salience, by choice, effort or cue-triggered
-  pursuit, while orofacial taste reactivity to the same reward stays flat
-  or falls, replicated outside the originating laboratories. A review,
-  however thorough, cannot settle it.
 title: 'Wanting can rise without liking'
 statement: >-
   Reward has separable components: 'liking', its hedonic impact, measurable
@@ -18,7 +11,7 @@ statement: >-
   sensitization can raise 'wanting' without raising 'liking', so motivation
   can grow while pleasure stays flat or falls, and 'liking' reactions can
   occur without any subjective feeling of pleasure
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -35,6 +28,25 @@ history:
     THEORY-895's result, and CLAIM-447 now lists this reading under
     corroborated_by. QUESTION-266 added to bears_on, as the Connections
     already said. The claim and its status are unchanged.
+- version: 4
+  date: '2026-11-29'
+  note: >-
+    Held at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29 and
+    assents by merging. The source is read in full (NOTE-1110), no rival
+    reading is on the record, nothing meets the defeat condition, and
+    CLAIM-433, CLAIM-437, CLAIM-438, CLAIM-tmpoj45s and CLAIM-tmpdfz1y
+    argue from it. Warrant empirical: the dissociations the review reports
+    are experiments, graded strong in the rat (NOTE-1110, C1). The old
+    promote_when, which asked for a primary study and an outside
+    replication, moves to LEAD-tmpn5932; its against-clause becomes
+    defeated_if. Status Proposed to Active.
+warrant: empirical
+defeated_if: >-
+  A primary study the record reads in which a manipulation the review
+  names (mesolimbic dopamine, opioid-hotspot stimulation, sensitization)
+  raises orofacial taste reactivity to a reward together with its
+  incentive salience, or a replication outside the originating
+  laboratories that fails to separate the two.
 tags:
 - emotion-and-affect
 - motivation
