@@ -2,12 +2,12 @@
 status: Active
 title: 'feed (cache)'
 statement: >-
-  feed: a cache; the content a position in a network has received over a
-  window of time, retained so that it stays available to be consumed, with
-  no account of why any item entered it; its one defining property is its
-  memory, and the structure that would make that memory's formation
-  reconstructible belongs to a record (TERM-tmpcxbrk), not to the feed
-version: 2
+  feed: a view on a record that manages the availability of the record's
+  content to the consumers downstream of it, and so is functionally a
+  cache from their perspective; the persistence and provenance of the
+  items are the record's (TERM-tmpcxbrk), not the feed's, and a feed may
+  or may not publish provenance to its consumers
+version: 3
 history:
 - version: 2
   date: '2026-11-28'
@@ -16,6 +16,25 @@ history:
     demonstrate the recommendation: the term is the owner's own
     correction, so it replaces the owner's earlier definition rather than
     rivalling it. Merging this is the owner's adoption.
+- version: 3
+  date: '2026-11-29'
+  note: >-
+    Restated at the owner's review of dmarx/nucleation#889, 2026-11-29:
+    "importantly: the 'cache' is a *view* on a *record*. the persistence
+    and provenance of the items isn't the feed's problem: it's the
+    record's. The feed is a 'cache' to the extent that it manages
+    availability for its downstream consumers, so from their perspective
+    it is functionally a cache, and might or might not publish
+    provenance information to those consumers." The old statement made
+    the feed a memory of its own that retains content with no account of
+    why; a feed is now a view on a record, responsible for availability,
+    with persistence and provenance on the record. The old statement
+    read: "feed: a cache; the content a position in a network has
+    received over a window of time, retained so that it stays available
+    to be consumed, with no account of why any item entered it; its one
+    defining property is its memory, and the structure that would make
+    that memory's formation reconstructible belongs to a record (TERM-
+    tmpcxbrk), not to the feed".
 tags:
 - information-retrieval
 - databases
@@ -60,6 +79,18 @@ in ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)). That model needs a feed's 
 and its sampling rate ([CLAIM-tmptpeh3](../claims.d/CLAIM-tmptpeh3.md)), and nothing about the provenance of
 what it holds.
 
+## Note of 2026-11-29: a view on a record
+
+The owner, reviewing this term: "importantly: the "cache" is a *view* on a *record*. the persistence and provenance of the items isn't the feed's problem: it's the record's. The feed is a "cache" to the extent that it manages availability for its downstream consumers, so from their perspective it is functionally a cache, and might or might not publish provenance information to those consumers."
+
+So the feed is not a second kind of memory beside the record. It is a view
+on one, and what it manages is availability: which items its consumers can
+reach, and when. That is why it is a cache from their side. Whether it also
+tells them where an item came from is a choice the feed makes, not part of
+what a feed is. This brings back the "view" of the owner's earlier TERM-177
+("A 'view' (with a memory) over data"); what stays dropped is A11's gloss,
+which put the history of why on the feed.
+
 ## What it replaces
 
 [TERM-177](TERM-177.md), the owner's earlier definition, is a view with a memory. Its
@@ -78,7 +109,7 @@ says what this term changes for it.
 
 ## Distinctions
 
-From a record ([TERM-tmpcxbrk](TERM-tmpcxbrk.md)), by the kind of memory kept:
+From a record ([TERM-tmpcxbrk](TERM-tmpcxbrk.md)), by what each is responsible for (availability against persistence and provenance):
 [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). A29: "a record can be consumed as a feed, and a feed
 can be augmented with recordkeeping. Neither needs to be identified with the
 other."

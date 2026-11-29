@@ -1,20 +1,19 @@
 ---
 status: Proposed
-title: 'A feed keeps content; a record keeps how the content came to be there'
+title: 'A feed manages availability; a record keeps persistence and provenance'
 between:
 - TERM-tmpe1umo
 - TERM-tmpcxbrk
 statement: >-
-  A feed (TERM-tmpe1umo) and a record (TERM-tmpcxbrk) are distinct kinds of
-  memory: a feed retains content so that the past conditions what is
-  encountered next, and a record retains, in addition, enough of the
-  history of selection that how the past came to condition the future can
-  be reconstructed and contested
+  A feed (TERM-tmpe1umo) and a record (TERM-tmpcxbrk) are not two kinds
+  of memory but a view and what it is a view on: the record keeps the
+  items and enough of the history of their selection that how the past
+  came to condition the future can be reconstructed and contested, and
+  the feed manages which of the record's items its downstream consumers
+  can reach, and when, publishing provenance to them or not
 criterion: >-
-  What the memory retains: the feed only the consequences of past activity
-  (the items available), the record also distinctions about the events,
-  judgements and relationships that produced them, to some degree of
-  provenance
+  What each is responsible for: the record for persistence and
+  provenance, the feed for availability to its consumers
 tells_apart: >-
   Two memories with the same contents and different histories, as A28's
   two feeds, one formed by many independent evaluations and the other by
@@ -26,7 +25,19 @@ defeated_if: >-
   A showing that every memory that conditions later encounters already
   keeps, recoverably, the history that formed its contents, so that no
   feed lacks what a record has.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Restated at the owner's review of dmarx/nucleation#889 ("the 'cache'
+    is a *view* on a *record*"): the two terms are a view and its
+    record, not two kinds of memory, and they differ by responsibility,
+    availability against persistence and provenance. Old title: A feed
+    keeps content; a record keeps how the content came to be there. The
+    tells_apart case is unchanged: two feeds with the same contents over
+    records with different histories give consumers the same
+    availability, and only the records tell them apart.
 tags:
 - databases
 - information-retrieval
@@ -47,7 +58,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-tmp8jh70 CLAIM-tmppiv05 TERM-177 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
-# DISTINCTION-tmpz91qv: A feed keeps content; a record keeps how the content came to be there
+# DISTINCTION-tmpz91qv: A feed manages availability; a record keeps persistence and provenance
 
 ## The sides
 
@@ -59,6 +70,17 @@ summary: >-
   explanatory." It makes past selection reconstructible, may be durable,
   holds the provenance of availability and supports accountability and
   revision (A28 §1, column "Feed as memory", which U17 renames).
+
+## Note of 2026-11-29: a view and its record
+
+The owner, reviewing the feed term: "the "cache" is a *view* on a *record*.
+the persistence and provenance of the items isn't the feed's problem: it's
+the record's." A28 and A29 above describe both sides as memories, the
+feed's operational and the record's explanatory. On the owner's reading
+the feed's part is not a memory of its own but availability: which of the
+record's items its consumers can reach, and when, so that from their side
+it works as a cache. The two columns of A28 §1 still say what each side
+holds; the difference is what each is responsible for.
 
 ## How they come apart
 
