@@ -2598,10 +2598,11 @@ schemes:
     title: Executive summaries
     blurb: >-
       A line of inquiry told in the record's voice to a reader outside it (a new collaborator, someone
-      the argument is made to, a manuscript's reader): what the line asks, where it has got to, how
-      firm that is, what moved recently, what is open and what would move it next, in plain prose
-      that presumes a reader who has not read the line's entries. It summarizes the
-      line's account (SYNTHESIS) and adds nothing to it; the synthesis stays the record's working
+      the argument is made to, a manuscript's reader): what the line asks, where it has got to, its
+      standing, what is open and what would move it next, in plain prose that presumes a reader
+      who has not read the line's entries. It summarizes the line's account (SYNTHESIS); a gap
+      that writing it finds is filled on the record, as an entry it cites, never in its prose
+      alone; the synthesis stays the record's working
       map, and the executive summary is its reading for a person, and the nearest thing the record
       has to a manuscript's abstract (the decision adding the EXEC scheme).
     dir: record/summaries.d
@@ -2632,7 +2633,7 @@ schemes:
       summarizes:
         label: Summarizes
         blurb: the line's account (SYNTHESIS) this summary is the reading of, and any part accounts it
-          leans on; the summary adds nothing to them
+          leans on; what the summary needs and they lack is filed as its own entry and cited
         scheme: SYNTHESIS
         required: true
         many: true

@@ -13,7 +13,8 @@ summary: >-
   manuscript compiled from it). In plain prose it says what the line
   asks, where it has got to, its standing, what is open and what would
   move it next. It `summarizes` the line's account
-  (SYNTHESIS) and adds nothing to it. Syntheses stay the record's working
+  (SYNTHESIS); where writing it finds a gap in the account, the gap is
+  filled on the record, by an entry the summary cites. Syntheses stay the record's working
   maps, unchanged. The owner asked for it on 2026-11-29, as what the
   synthesis prose should have given a reader and as raw material from
   which manuscripts can be built more directly than from the piecewise
@@ -113,10 +114,20 @@ And then, deciding against rewriting the syntheses:
   "proposed items that evolve towards load bearing components over time
   should be treated as functionally held by the record and be
   highlighted as candidates for promotion via audit."
-- **What it may not do.** Add to the syntheses it summarizes. A claim
-  the summary seems to need is a claim, filed as one. A concept it uses
-  in the record's sense and cannot cite is a TERM, filed in the same pull
-  request as the summary that needs it.
+- **Gaps it finds are filled on the record.** Writing a summary is a
+  good way to find what a line's account lacks: a claim the story needs,
+  a concept used in the record's sense with no TERM, a question nobody
+  has asked. Filling those gaps is welcome. They are filled as entries,
+  not as summary prose: the claim is filed as a claim, the concept as a
+  TERM, the question as a QUESTION, in the same pull request as the
+  summary, which cites each one. The summary says nothing that lives only
+  in its own prose, so that what it adds can be found, argued with and
+  given a standing like anything else on the record. The owner, on
+  2026-11-29: "it cannot SILENTLY fill gaps. Adding is fine, good even.
+  If we find ourselves filling gaps in the account here, we just need to
+  make sure those objects are persisted appropriately." This pull request
+  is the first application: three TERMs, a claim and a question were
+  filed for the first summary.
 - **When.** One per line, written or replaced when a filing moves the
   line, in that filing's pull request, beside the synthesis revision
   [ADR-151](ADR-151.md) already requires. It is Proposed until the owner has read it.
