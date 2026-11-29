@@ -10,8 +10,8 @@ summary: >-
   tag `style`, and a view renders them into one page, docs/style-guide.md:
   each rule's summary and its Decision section, in force first, proposed
   after. Decisions stay where they are; the guide is derived and never
-  hand-kept (DP-002). First application: eight decisions tagged as a
-  sample (DP-007). Rejected: a separate GUIDE scheme, which `luria
+  hand-kept ([DP-002](../../docs/design-principles.md#dp-2)). First application: eight decisions tagged as a
+  sample ([DP-007](../../docs/design-principles.md#dp-7)). Rejected: a separate GUIDE scheme, which `luria
   migrate`'s `move_doc` would make cheap to populate, because one kind of
   rule would then live in two schemes; and a hand-written style guide,
   which would drift.
@@ -44,7 +44,7 @@ tag to the ones we want in the view."
   `record/views.d/style-guide.md.j2`. For each decision tagged `style` it
   prints the title and code, the summary and the Decision section. Those
   in force come first, then the proposed ones under their own heading.
-  The page is generated and never edited (DP-002).
+  The page is generated and never edited ([DP-002](../../docs/design-principles.md#dp-2)).
 - **What gets the tag.** A decision whose Decision section a writer
   applies while writing an entry: a field's meaning, a title rule, a
   citation rule, how an account or argument is written. Not a decision
@@ -52,15 +52,15 @@ tag to the ones we want in the view."
   one decision may be both.
 - **To change a rule,** change or supersede its decision, as now. To add
   a rule to the guide, tag its decision.
-- **Sample first (DP-007).** Eight decisions are tagged in this change:
-  - ADR-002, `published:` is the exact date of first appearance;
-  - ADR-038, a concept the record defines is cited by its TERM;
-  - ADR-052, ordinal first;
-  - ADR-060, bears_on against answers;
-  - ADR-065, promote_when asks only for what the title asserts;
-  - ADR-136, an argument's title names its route;
-  - ADR-148, titles are addresses;
-  - ADR-151, a synthesis states one argument.
+- **Sample first ([DP-007](../../docs/design-principles.md#dp-7)).** Eight decisions are tagged in this change:
+  - [ADR-002](ADR-002.md), `published:` is the exact date of first appearance;
+  - [ADR-038](ADR-038.md), a concept the record defines is cited by its TERM;
+  - [ADR-052](ADR-052.md), ordinal first;
+  - [ADR-060](ADR-060.md), bears_on against answers;
+  - [ADR-065](ADR-065.md), promote_when asks only for what the title asserts;
+  - [ADR-136](ADR-136.md), an argument's title names its route;
+  - [ADR-148](ADR-148.md), titles are addresses;
+  - [ADR-151](ADR-151.md), a synthesis states one argument.
 
   The rest are tagged once the owner has read the rendered page.
 
@@ -71,7 +71,7 @@ tag to the ones we want in the view."
   set it, and some decisions are both a choice and a rule. A tag lets one
   document be both.
 - **A hand-written style guide.** A projection of the decisions, kept by
-  hand; DP-002 says it drifts.
+  hand; [DP-002](../../docs/design-principles.md#dp-2) says it drifts.
 - **Status quo.** Writers keep finding the rules by search, and miss some.
 
 ## Consequences
