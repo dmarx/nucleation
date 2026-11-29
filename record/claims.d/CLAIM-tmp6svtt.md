@@ -76,3 +76,12 @@ no member changing.
 The geometric law is for a cohort of content followed through t generations
 of resharing. A feed that keeps receiving fresh content settles at a bounded
 ratio unless a class is supercritical ([CLAIM-tmpkgomx](CLAIM-tmpkgomx.md), the assistant's).
+
+## Note of 2026-11-29: filed with its concessions
+
+<!-- inactive-ok-file: CLAIM-tmpkgomx — Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+Filed with CLAIM-tmpkgomx's objection already in its text: the geometric
+growth of the odds is stated for a cohort of content followed through t
+generations, and its defeat condition records that fresh supply bounds the
+stationary odds, which narrows the second clause without defeating it.

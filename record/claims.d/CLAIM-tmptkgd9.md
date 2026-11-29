@@ -97,3 +97,14 @@ That the five are exhaustive, or that any is measured. A22 §11's list of hub
 specializations (discovery, amplification, interpretation, evaluation,
 translation, integration, preservation) is a finer division of the same
 space and is left in the curation entry.
+
+## Note of 2026-11-29: what holds it back
+
+<!-- inactive-ok-file: CLAIM-tmppiv05 — Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+No entry argues from it, and the owner's U13 ("I'm not confident I agree
+with all of the distinctions you're drawing here") and U14's
+simplification, in which a curator differs from other nodes only by having
+more influence (CLAIM-tmppiv05), stand unanswered against dividing that
+influence five ways. A24 §10's revision to five kinds of effect on one
+network has not been put to the owner.

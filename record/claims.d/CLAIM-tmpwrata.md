@@ -74,3 +74,13 @@ each giving a different statistic, and that "Whether the entire network also
 possesses affect as an integrated collective organization, in the sense of"
 [CLAIM-tmp85bhw](CLAIM-tmp85bhw.md) (A cites it by the code it has on the default branch) "remains
 a separate question".
+
+## Note of 2026-11-29: what holds it back
+
+<!-- inactive-ok-file: CLAIM-tmppiv05 — Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+Whether it objects to CLAIM-tmppiv05 at all turns on what the owner meant
+by "affect of this network" at U14: if the affective environment, the two
+agree and CLAIM-tmppiv05's last clause can be narrowed to say so; if affect
+in CLAIM-tmpaqezl's action-readiness sense, the response K is needed. The
+owner has not said which.

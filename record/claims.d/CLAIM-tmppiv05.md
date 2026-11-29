@@ -86,3 +86,12 @@ but not necessarily granted authority" ([TERM-103](../terms.d/TERM-103.md), [TER
   supply by [CLAIM-tmpkgomx](CLAIM-tmpkgomx.md).
 - The last clause, qualified: [CLAIM-tmpwrata](CLAIM-tmpwrata.md).
 - The feed is the owner's cache, [TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), as U17 later made explicit.
+
+## Note of 2026-11-29: what holds it back
+
+<!-- inactive-ok-file: TERM-tmpe1umo TERM-177 CLAIM-tmpwrata — Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+It uses TERM-tmpe1umo, whose rivalry with TERM-177 is unruled. Its last
+clause stands against CLAIM-tmpwrata's objection, which the owner has not
+answered: whether "the affect of this network" meant the affective
+environment or affect in the action-readiness sense.

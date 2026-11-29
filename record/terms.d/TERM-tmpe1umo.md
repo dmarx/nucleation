@@ -69,3 +69,14 @@ From a record ([TERM-tmpcxbrk](TERM-tmpcxbrk.md)), by the kind of memory kept:
 [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). A29: "a record can be consumed as a feed, and a feed
 can be augmented with recordkeeping. Neither needs to be identified with the
 other."
+
+## Note of 2026-11-29: what holds it back
+
+<!-- inactive-ok-file: TERM-177 CLAIM-1302 CLAIM-1321 CLAIM-1344 TERM-tmpcxbrk — Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+It rivals TERM-177, which is not Superseded, and CLAIM-1302, CLAIM-1321
+and CLAIM-1344 still use TERM-177's sense, in which a feed keeps why each
+item entered it ("A feed's memory is provenance, not cache"). The owner's
+U17 favours this term; the missing step is the ruling that supersedes
+TERM-177 and restates those three claims in TERM-tmpcxbrk where they need
+the why.
