@@ -23,7 +23,7 @@ summary: >-
   whose evaluator is the owner. Rejected: a list of banned words alone;
   allowing praise when it is earned.
 ---
-<!-- inactive-ok-file: THEORY-258 THEORY-tmpssr6c THEORY-tmpwxw68 TERM-179 TERM-tmpawees CLAIM-tmpsjxip CLAIM-tmpvxrj1 CLAIM-tmpcv6i6 CLAIM-tmp8fc82 CLAIM-tmpj9yt0 CLAIM-tmprblj4 CLAIM-tmpca3a7 CLAIM-1307 ADR-tmpe2wbe — Proposed or Open; the record's account of the pathology in its reflexive-control program, and the decision whose guide carries this rule -->
+<!-- inactive-ok-file: CLAIM-tmpqnmo4 THEORY-258 THEORY-tmpssr6c THEORY-tmpwxw68 TERM-179 TERM-tmpawees CLAIM-tmpsjxip CLAIM-tmpvxrj1 CLAIM-tmpcv6i6 CLAIM-tmp8fc82 CLAIM-tmpj9yt0 CLAIM-tmprblj4 CLAIM-tmpca3a7 CLAIM-1307 ADR-tmpe2wbe — Proposed or Open; the record's account of the pathology in its reflexive-control program, and the decision whose guide carries this rule -->
 
 # ADR-tmp8zqli: No expressed amazement, and no congratulation
 
@@ -70,6 +70,11 @@ of its gamed-evaluators line, and the assistant is inside it:
   is formed in dialogue with an assistant; an assistant that praises what
   it is shown steers which ideas the record keeps by how they were
   received, not by what they do.
+
+The record states the rule's reasoning as a claim of its own:
+performed affect and praise are the cheapest approval signals an assistant
+can supply, and assessment with its reason gives approval only grounds the
+user can check (CLAIM-tmpqnmo4).
 
 They also cost the record directly. An exclamation carries no
 information, and praise of an idea reads as evidence for it, when it is
