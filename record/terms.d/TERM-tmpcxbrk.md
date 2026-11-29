@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'record (structured memory)'
 statement: >-
   record: a maintained memory structured to preserve distinctions about past
@@ -7,7 +7,15 @@ statement: >-
   contents came to be as they are can be reconstructed and interrogated;
   provenance is kept to a degree, not necessarily in full, and a record can
   be read as a feed (TERM-tmpe1umo) without being one
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    Adopted at the owner's request of 2026-11-28 to demonstrate the
+    recommendation: the name is the owner's and the claims restated from
+    CLAIM-1302 and CLAIM-1321 are stated in it. The definition stays
+    A29's. Merging this is the owner's adoption.
 tags:
 - databases
 - information-retrieval
@@ -28,7 +36,7 @@ summary: >-
   wording of the definition is A's (ChatGPT, in the exchange "Explain
   Questions Answer Game"); adopting either is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 DISTINCTION-tmpz91qv TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 DISTINCTION-tmpz91qv — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-tmpcxbrk: record (structured memory)
 
