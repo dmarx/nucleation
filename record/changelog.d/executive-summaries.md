@@ -1,6 +1,6 @@
 ### Added
 
-- A new scheme, EXEC: executive summaries, a line of inquiry told to a human reader ([ADR-tmp2xmnx](record/decisions.d/ADR-tmp2xmnx.md), Proposed). The first is [EXEC-tmpp8tyj](record/summaries.d/EXEC-tmpp8tyj.md), for organizational affect.
+- A new scheme, EXEC: executive summaries, a line of inquiry told in the record's voice to a reader outside it, and raw material for manuscripts ([ADR-tmp2xmnx](record/decisions.d/ADR-tmp2xmnx.md), Proposed). The first is [EXEC-tmpp8tyj](record/summaries.d/EXEC-tmpp8tyj.md), for organizational affect.
 
 ### Changed
 
