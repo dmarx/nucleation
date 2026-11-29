@@ -37,7 +37,7 @@ summary: >-
   supersedes TERM-177 (2026-11-28).
 ---
 <!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmppiv05 CLAIM-tmptpeh3 DISTINCTION-tmpz91qv TERM-177 TERM-tmpcxbrk — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmppiv05 CLAIM-tmptpeh3 DISTINCTION-tmpz91qv TERM-177 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-tmpe1umo: feed (cache)
 
@@ -62,17 +62,17 @@ what it holds.
 
 ## What it replaces
 
-TERM-177, the owner's earlier definition, is a view with a memory. Its
+[TERM-177](TERM-177.md), the owner's earlier definition, is a view with a memory. Its
 gloss, which was A's and not the owner's, keeps "what it contained and
 why". This term keeps the memory and drops the why. The two could not both
 be adopted for the same use. Since this one is the owner's own correction,
-it supersedes TERM-177 (2026-11-28). The hyperarticle claims stated in
-TERM-177 are restated where they need the why:
+it supersedes [TERM-177](TERM-177.md) (2026-11-28). The hyperarticle claims stated in
+[TERM-177](TERM-177.md) are restated where they need the why:
 
-- CLAIM-1302 as CLAIM-tmpb476o;
-- CLAIM-1321 as CLAIM-tmpwiyyr.
+- [CLAIM-1302](../claims.d/CLAIM-1302.md) as [CLAIM-tmpb476o](../claims.d/CLAIM-tmpb476o.md);
+- [CLAIM-1321](../claims.d/CLAIM-1321.md) as [CLAIM-tmpwiyyr](../claims.d/CLAIM-tmpwiyyr.md).
 
-Both successors are stated with TERM-tmpcxbrk. CLAIM-1344, the owner's
+Both successors are stated with [TERM-tmpcxbrk](TERM-tmpcxbrk.md). [CLAIM-1344](../claims.d/CLAIM-1344.md), the owner's
 "journal as a feed over editors", keeps its words; its note of 2026-11-28
 says what this term changes for it.
 

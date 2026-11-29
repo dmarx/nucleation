@@ -88,7 +88,6 @@ memory, and what the memory must keep is [CLAIM-1302](../claims.d/CLAIM-1302.md)
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U14, U17, A29
 
-<!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpcxbrk TERM-tmpe1umo — Proposed or new; cited in the note of 2026-11-28 -->
 
 The owner, at U17: "a "feed" is just a cache ... the main property of a feed
 is just its memory", and the structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a new

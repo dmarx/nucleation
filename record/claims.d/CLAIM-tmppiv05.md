@@ -46,7 +46,7 @@ summary: >-
 complements:
 - CLAIM-tmpg35rg
 ---
-<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpkgomx CLAIM-tmptpeh3 CLAIM-tmpwrata TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpkgomx CLAIM-tmptpeh3 CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmppiv05: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met
 

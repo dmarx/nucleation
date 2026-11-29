@@ -105,7 +105,6 @@ its entries to stay true and leaves the history of what was written to git
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U14–A29
 
-<!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpcxbrk TERM-tmpe1umo — Proposed or new; cited in the note of 2026-11-28 -->
 
 The owner, at U17
 (https://chatgpt.com/share/6b0b4302-d914-83ea-a591-77a10c9f6ff2):

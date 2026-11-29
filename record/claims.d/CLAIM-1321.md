@@ -62,10 +62,9 @@ summary: >-
 superseded_by:
 - CLAIM-tmpwiyyr
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
 <!-- inactive-ok-file: CLAIM-1302 until 2027-02-28 — Superseded; a premise this claim depends on (`rests_on`), restated in the owner's terms; this claim is itself superseded -->
-<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by the owner's feed (cache) -->
 <!-- inactive-ok-file: CLAIM-1344 CLAIM-1304 CLAIM-1242 — Proposed; the owner's feed and journal, A's claims on the memory and the tag, and the assistant's claim on what lives on the host -->
 
 # CLAIM-1321: Only judgements need keeping as feed memory
@@ -128,7 +127,6 @@ what the feed holds.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28–A29
 
-<!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpcxbrk — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 §1 summarizes this claim as a decomposition of a feed's history into
 "the history of its data, its definition and the editorial judgments",

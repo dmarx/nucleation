@@ -139,7 +139,7 @@ integrates:
 <!-- inactive-ok-file: QUESTION-288 QUESTION-289 — Answered; components, with their standing -->
 <!-- inactive-ok-file: CLAIM-tmpu1fef CLAIM-tmp5zt7f TERM-tmp96b3g TERM-tmp3t5jq CLAIM-tmp48l62 CLAIM-tmpg2wk1 ARG-tmpedexz CLAIM-tmpdid0k CLAIM-tmp6toz6 CLAIM-tmpi0o8t CLAIM-tmpby6hz CLAIM-tmpwlw8t CLAIM-tmpdkwbk CLAIM-tmp6tc1j CLAIM-tmpnf6q4 CLAIM-tmp8gkmi CLAIM-tmpyk9r5 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
 <!-- inactive-ok-file: SYNTHESIS-015 ADR-151 — Proposed; the synthesis that holds the pricing of filing, and the decision on how a synthesis is written -->
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmplqqqc DISTINCTION-tmpz91qv TERM-177 TERM-tmpcxbrk TERM-tmpe1umo — not in force; cited in version 5 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmplqqqc DISTINCTION-tmpz91qv TERM-177 — not in force; cited in version 5 from the exchange "Explain Questions Answer Game" -->
 
 # SYNTHESIS-017: Records secure traceability, not correctness
 
@@ -172,7 +172,7 @@ whose main property is its memory: it keeps content made available by an
 ongoing process of encounter, and need not know why anything entered it
 ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), the owner's, in A's wording). That narrows the owner's own
 earlier definition of a feed as a view with a memory, whose gloss, A's,
-had the memory keep what the view contained and why (TERM-177, which the
+had the memory keep what the view contained and why ([TERM-177](../terms.d/TERM-177.md), which the
 new term supersedes). The structure
 that keeps the why the owner named a record, to match the record's own
 usage: on A's definition, a maintained memory structured to preserve
@@ -291,10 +291,10 @@ to condensing ([CLAIM-tmpyk9r5](../claims.d/CLAIM-tmpyk9r5.md)).
 ## Where it stands
 
 The feed–record distinction is the owner's, Proposed, with A's definitions.
-Its two terms are adopted, and the feed term supersedes TERM-177. The
-hyperarticle claims stated in TERM-177's sense are restated with the
-record term: CLAIM-1302 as CLAIM-tmpb476o, and CLAIM-1321 as
-CLAIM-tmpwiyyr. The owner's CLAIM-1344 keeps its words, pending the
+Its two terms are adopted, and the feed term supersedes [TERM-177](../terms.d/TERM-177.md). The
+hyperarticle claims stated in [TERM-177](../terms.d/TERM-177.md)'s sense are restated with the
+record term: [CLAIM-1302](../claims.d/CLAIM-1302.md) as [CLAIM-tmpb476o](../claims.d/CLAIM-tmpb476o.md), and [CLAIM-1321](../claims.d/CLAIM-1321.md) as
+[CLAIM-tmpwiyyr](../claims.d/CLAIM-tmpwiyyr.md). The owner's [CLAIM-1344](../claims.d/CLAIM-1344.md) keeps its words, pending the
 owner.
 
 The formal core is firm: [CLAIM-293](../claims.d/CLAIM-293.md), [CLAIM-294](../claims.d/CLAIM-294.md), [CLAIM-299](../claims.d/CLAIM-299.md) and [CLAIM-300](../claims.d/CLAIM-300.md) are

@@ -48,7 +48,6 @@ summary: >-
 complements:
 - CLAIM-tmpoj45s
 ---
-<!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmp8jh70: Relapse can be a dormant regime reinstated by re-encountering an external memory
 
