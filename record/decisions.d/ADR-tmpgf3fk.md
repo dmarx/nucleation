@@ -14,7 +14,9 @@ summary: >-
   "The argument" (numbered steps, each ending with the codes it uses),
   "Where it stands", "Not stated on the record", and "Also integrated"
   (components the argument does not use, so that `integrates` stays
-  complete). Status and voice are not restated in parentheses, since the
+  complete). A step stays only if a later step needs it (the deletion
+  test), so the body assembles its components instead of restating them
+  side by side. Status and voice are not restated in parentheses, since the
   views show them. Piloted on three syntheses before any sweep (DP-007).
   Rejected: titles only, as ADR-148 did elsewhere; generating the body
   from `integrates`; leaving the inventories.
@@ -37,8 +39,13 @@ and has been applied scheme by scheme. Syntheses are its hardest case:
   that a synthesis is an integration, not an inventory.
 
 The owner, on 2026-11-29: "both title and content of syntheses need to be
-reworked to be useful, like we did for titles in other schemes", and,
-asked for a sample, "show, don't tell".
+reworked to be useful, like we did for titles in other schemes". Asked for
+a sample: "show, don't tell". And on what is wrong with the present form:
+"there's a difference between assembling a bunch of ideas into a cohesive
+whole, and restating them in the same span of text. the current shape of
+the documents is an example of a 'shortcut'-esque misunderstanding of what
+'tie it all together' means." The deletion test below is the check that
+tells assembly from restatement.
 
 ## Decision
 
@@ -46,9 +53,11 @@ asked for a sample, "show, don't tell".
 no thesis and no count of parts. Examples: "Organizational affect: the
 line account", or a part's topic.
 
-**Statement.** One sentence giving what the components together
-establish about the scope's question, with their standing in words where
-it matters ("proposed", "open").
+**Statement.** The argument's spine, in about 50 words. It says what the
+components together establish and how its moves depend on each other,
+with standing in words where it matters ("proposed", "open"). It does not
+list the parts. A statement that lists them is co-location in one
+sentence.
 
 **Body**, five sections in this order:
 
@@ -56,10 +65,15 @@ it matters ("proposed", "open").
    what the scope asks, what the record holds, how firm it is, what is
    open.
 2. **The argument.** Numbered steps, each one move in plain words ending
-   with the codes it uses in parentheses. The steps form one argument,
-   each using what came before. Voice is named in words only where it
-   matters to the argument. Status is not restated. The target is under
-   about 600 words.
+   with the codes it uses in parentheses. Each step says what it takes
+   from an earlier step or supplies to a later one. **The deletion test:**
+   a step stays only if deleting it would leave a later step without its
+   footing, or if it is where earlier steps converge. A component that
+   fails the test goes to "Also integrated", as a branch hanging from the
+   step it uses. Where components pull against each other, the step says
+   how the account holds them together, or "Where it stands" says it does
+   not. Voice is named in words only where it matters to the argument.
+   Status is not restated. The target is under about 600 words.
 3. **Where it stands.** What is in force, what rests on proposals, what
    is contested, and which questions are open.
 4. **Not stated on the record.** Each link the account needs that no
