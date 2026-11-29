@@ -111,7 +111,7 @@ characterized functionally through action readiness with control
 precedence, without implying experience. It is the owner's thesis, and it
 is what lets every later step read an organization's states as affect at
 all; it is held by an unanswered objection, that hedonic valence is
-identical with a felt state. (CLAIM-039; THEORY-101)
+identical with a felt state. ([CLAIM-039](../claims.d/CLAIM-039.md); [THEORY-101](../theory.d/THEORY-101.md))
 
 2. **Valence ranks what the root lets an organization have.** The root
 gives an organization concerns and readiness; this step says what orders
@@ -119,7 +119,7 @@ them: the negotiation among its perspectives, whose persistent potential
 ranks its states by their bearing on its maintenance. It hands two things
 on. Valence is relative to a perspective, which step 3 lifts to levels;
 and the potential tracks wanting, not liking, which leaves the gap step 4
-fills. (SYNTHESIS-020; CLAIM-440, CLAIM-437, CLAIM-438)
+fills. ([SYNTHESIS-020](SYNTHESIS-020.md); [CLAIM-440](../claims.d/CLAIM-440.md), [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md))
 
 3. **The level index, and two tools.** Step 2's relativity among the
 parties to one negotiation is carried up to the bearer's level: affect is
@@ -127,8 +127,8 @@ attributable only at a declared level and is not inherited across levels.
 What affect is as a kind stays open, but this part supplies the later
 steps with readiness as subthreshold potentiation and with emotion as
 affect communicated, as a claim to precedence, to whatever can grant it.
-(SYNTHESIS-tmpix86o; CLAIM-tmphxx78, QUESTION-544, CLAIM-tmpaqezl,
-CLAIM-tmps1h34)
+([SYNTHESIS-tmpix86o](SYNTHESIS-tmpix86o.md); [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md), [QUESTION-544](../questions.d/QUESTION-544.md), [CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md),
+[CLAIM-tmps1h34](../claims.d/CLAIM-tmps1h34.md))
 
 4. **Pleasantness fills step 2's gap.** Since the potential tracks
 wanting, liking needs an appraisal of its own, and only a process that can
@@ -136,15 +136,15 @@ order encounters within an adequacy class can appraise positively. Step
 3's potentiation is what separates taste from affect: an ordering need not
 potentiate any activity. The part passes on an appraisal others can supply
 or develop, which step 5 uses, and hedonism as a regime, which step 6
-uses. (SYNTHESIS-tmp4fkt7; CLAIM-tmp16lc7, CLAIM-tmpqmwur)
+uses. ([SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md); [CLAIM-tmp16lc7](../claims.d/CLAIM-tmp16lc7.md), [CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md))
 
 5. **Curation is where steps 3 and 4 meet.** Read through step 3's claim
 to precedence, a recommendation is a claim to preferential consumption;
 read through step 4, curation can substitute for its receivers' appraisal
 or develop it; and by step 3's potentiation, what a feed fixes is an
 affective environment, not yet affect. It hands step 6 the network of
-feeds through which curation is resharing. (SYNTHESIS-tmp8lqlr;
-CLAIM-tmptme3r, CLAIM-tmpwrata, CLAIM-tmppiv05)
+feeds through which curation is resharing. ([SYNTHESIS-tmp8lqlr](SYNTHESIS-tmp8lqlr.md);
+[CLAIM-tmptme3r](../claims.d/CLAIM-tmptme3r.md), [CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md), [CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md))
 
 6. **Capture and addiction: where the chain converges, and where it
 pulls.** Addiction is a regime that reproduces the conditions of its own
@@ -156,38 +156,38 @@ concession: addiction's power is not its pleasantness, since wanting can
 grow while liking stays flat. It pulls against step 2's definition: a
 potential keyed to a proxy for maintenance may or may not be valence, and
 that question is where addiction and metric fixation are set side by side.
-(SYNTHESIS-tmpmh2jz; CLAIM-tmpoj45s, CLAIM-tmpsyvwo, CLAIM-tmpprff7,
-CLAIM-tmp6r7lu, QUESTION-267)
+([SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md); [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), [CLAIM-tmpsyvwo](../claims.d/CLAIM-tmpsyvwo.md), [CLAIM-tmpprff7](../claims.d/CLAIM-tmpprff7.md),
+[CLAIM-tmp6r7lu](../claims.d/CLAIM-tmp6r7lu.md), [QUESTION-267](../questions.d/QUESTION-267.md))
 
 ## Where it stands
 
 - Firm in their own terms: the formal results, what a record of wins can
-  show of a potential (SYNTHESIS-020), the observability result for
-  positive appraisal (SYNTHESIS-tmp4fkt7) and the feed model's results
-  (SYNTHESIS-tmp8lqlr).
+  show of a potential ([SYNTHESIS-020](SYNTHESIS-020.md)), the observability result for
+  positive appraisal ([SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md)) and the feed model's results
+  ([SYNTHESIS-tmp8lqlr](SYNTHESIS-tmp8lqlr.md)).
 - Resting on proposals: everything that says an organization has affect,
   valence, pleasantness, remorse or compassion, since all of it rests on
-  CLAIM-039. The owner's own theses among the later parts are the level
+  [CLAIM-039](../claims.d/CLAIM-039.md). The owner's own theses among the later parts are the level
   index, the pleasantness proposal and asymmetry, curation as consumption
   and the feed model; most of the rest is the other party's, on the
   owner's questions.
 - Branches that hang from the chain and feed nothing later in it: feeling
-  hangs from step 2 (CLAIM-439 rests on CLAIM-440) and from the root
-  (CLAIM-355); conduct toward others hangs from the root (CLAIM-432); what
-  a whole knows hangs from step 3 (CLAIM-tmpcyu83 complements
-  CLAIM-tmphxx78). No entry joins them to one another or to steps 4 to 6.
-- Pulling apart, not held together: the root against THEORY-101; step 6
-  against step 2's definition of valence, left open as QUESTION-267;
-  CLAIM-432 against the objection from prudence.
-- Open: QUESTION-544 (what affect is), QUESTION-059 (whether it must be
-  felt) and QUESTION-053 (whether it needs a group subject), and what each
+  hangs from step 2 ([CLAIM-439](../claims.d/CLAIM-439.md) rests on [CLAIM-440](../claims.d/CLAIM-440.md)) and from the root
+  ([CLAIM-355](../claims.d/CLAIM-355.md)); conduct toward others hangs from the root ([CLAIM-432](../claims.d/CLAIM-432.md)); what
+  a whole knows hangs from step 3 ([CLAIM-tmpcyu83](../claims.d/CLAIM-tmpcyu83.md) complements
+  [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)). No entry joins them to one another or to steps 4 to 6.
+- Pulling apart, not held together: the root against [THEORY-101](../theory.d/THEORY-101.md); step 6
+  against step 2's definition of valence, left open as [QUESTION-267](../questions.d/QUESTION-267.md);
+  [CLAIM-432](../claims.d/CLAIM-432.md) against the objection from prudence.
+- Open: [QUESTION-544](../questions.d/QUESTION-544.md) (what affect is), [QUESTION-059](../questions.d/QUESTION-059.md) (whether it must be
+  felt) and [QUESTION-053](../questions.d/QUESTION-053.md) (whether it needs a group subject), and what each
   part synthesis leaves open.
 
 ## Not stated on the record
 
-- An answer to THEORY-101's identification of valence with a felt state,
-  which holds CLAIM-039 and with it every part: no entry gives one.
-- Which of QUESTION-544's answers the later parts assume: the curation and
+- An answer to [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt state,
+  which holds [CLAIM-039](../claims.d/CLAIM-039.md) and with it every part: no entry gives one.
+- Which of [QUESTION-544](../questions.d/QUESTION-544.md)'s answers the later parts assume: the curation and
   addiction parts use the vocabulary of claims, grants and readiness, and
   no entry says whether their claims survive on the answers that do not
   use it.
@@ -196,12 +196,12 @@ CLAIM-tmp6r7lu, QUESTION-267)
 
 ## Also integrated
 
-- Feeling, a branch from step 2 and the root: SYNTHESIS-022, QUESTION-059,
-  CLAIM-355, CLAIM-439.
-- Conduct toward others, a branch from the root: SYNTHESIS-018, CLAIM-432,
-  CLAIM-tmpddker, QUESTION-460.
+- Feeling, a branch from step 2 and the root: [SYNTHESIS-022](SYNTHESIS-022.md), [QUESTION-059](../questions.d/QUESTION-059.md),
+  [CLAIM-355](../claims.d/CLAIM-355.md), [CLAIM-439](../claims.d/CLAIM-439.md).
+- Conduct toward others, a branch from the root: [SYNTHESIS-018](SYNTHESIS-018.md), [CLAIM-432](../claims.d/CLAIM-432.md),
+  [CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md), [QUESTION-460](../questions.d/QUESTION-460.md).
 - What a whole knows, a branch from step 3, shared with self-correction:
-  SYNTHESIS-tmplyx8o, CLAIM-tmpcf3pz, CLAIM-tmpcyu83.
+  [SYNTHESIS-tmplyx8o](SYNTHESIS-tmplyx8o.md), [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md), [CLAIM-tmpcyu83](../claims.d/CLAIM-tmpcyu83.md).
 - Curation as cultural individuation, the other party's thesis, which no
-  later step uses: CLAIM-tmpdfttz, resting on CLAIM-tmpod76p and
-  CLAIM-tmpsj0eu.
+  later step uses: [CLAIM-tmpdfttz](../claims.d/CLAIM-tmpdfttz.md), resting on [CLAIM-tmpod76p](../claims.d/CLAIM-tmpod76p.md) and
+  [CLAIM-tmpsj0eu](../claims.d/CLAIM-tmpsj0eu.md).

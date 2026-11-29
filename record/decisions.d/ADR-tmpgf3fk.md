@@ -6,7 +6,7 @@ tags:
 - record
 date: '2026-11-29'
 summary: >-
-  ADR-148 made titles addresses and moved assertions to `statement:`, and
+  [ADR-148](ADR-148.md) made titles addresses and moved assertions to `statement:`, and
   this carries it to the SYNTHESIS scheme, body included. A synthesis's
   title names its scope in 30 to 50 characters, with no code, thesis or
   part count. Its statement gives the account's argument in one sentence.
@@ -17,8 +17,8 @@ summary: >-
   complete). A step stays only if a later step needs it (the deletion
   test), so the body assembles its components instead of restating them
   side by side. Status and voice are not restated in parentheses, since the
-  views show them. Piloted on three syntheses before any sweep (DP-007).
-  Rejected: titles only, as ADR-148 did elsewhere; generating the body
+  views show them. Piloted on three syntheses before any sweep ([DP-007](../../docs/design-principles.md#dp-7)).
+  Rejected: titles only, as [ADR-148](ADR-148.md) did elsewhere; generating the body
   from `integrates`; leaving the inventories.
 ---
 
@@ -26,7 +26,7 @@ summary: >-
 
 ## Context
 
-ADR-148 made titles addresses and moved each assertion to `statement:`,
+[ADR-148](ADR-148.md) made titles addresses and moved each assertion to `statement:`,
 and has been applied scheme by scheme. Syntheses are its hardest case:
 - **Titles.** Their median title was 82 words on 2026-11-25. Several line
   accounts were then retitled with part counts ("seven parts, one
@@ -35,7 +35,7 @@ and has been applied scheme by scheme. Syntheses are its hardest case:
 - **Bodies.** The bodies are inventories. A typical paragraph names a
   dozen codes, each followed by its voice and status in parentheses, the
   information the generated current-account view already gives. A reader
-  cannot follow the argument through them, which defeats ADR-151's point
+  cannot follow the argument through them, which defeats [ADR-151](ADR-151.md)'s point
   that a synthesis is an integration, not an inventory.
 
 The owner, on 2026-11-29: "both title and content of syntheses need to be
@@ -77,28 +77,28 @@ sentence.
 3. **Where it stands.** What is in force, what rests on proposals, what
    is contested, and which questions are open.
 4. **Not stated on the record.** Each link the account needs that no
-   component states (ADR-075, ADR-131).
+   component states ([ADR-075](ADR-075.md), [ADR-131](ADR-131.md)).
 5. **Also integrated.** Every `integrates` code the argument does not
    use, grouped in a few words, so that the integration stays complete
    without cluttering the argument.
 
-**What does not change.** What a synthesis is (ADR-084, ADR-151): nothing
+**What does not change.** What a synthesis is ([ADR-084](ADR-084.md), [ADR-151](ADR-151.md)): nothing
 added, components keep their own status and voice, and `defeated_if`
 states fidelity. `integrates` loses nothing. Rewriting a synthesis into
 this form is a new version with a history note.
 
-**Pilot, then sweep (DP-007).** The first application is three syntheses
+**Pilot, then sweep ([DP-007](../../docs/design-principles.md#dp-7)).** The first application is three syntheses
 of different kinds, in this decision's pull request:
-- SYNTHESIS-039, an older part account of will-organization;
-- SYNTHESIS-021, the organizational-affect line account, over its parts;
-- SYNTHESIS-tmpix86o, a new part account filed on 2026-11-28.
+- [SYNTHESIS-039](../syntheses.d/SYNTHESIS-039.md), an older part account of will-organization;
+- [SYNTHESIS-021](../syntheses.d/SYNTHESIS-021.md), the organizational-affect line account, over its parts;
+- [SYNTHESIS-tmpix86o](../syntheses.d/SYNTHESIS-tmpix86o.md), a new part account filed on 2026-11-28.
 
 The sweep of the other syntheses waits for the owner's review of these
 three, and follows the form as the review leaves it.
 
 ## Alternatives considered
 
-- **Titles only, as ADR-148 did for the other schemes.** It fixes the
+- **Titles only, as [ADR-148](ADR-148.md) did for the other schemes.** It fixes the
   stale counts but leaves the inventories, which are what the owner said
   are not useful.
 - **Generate the body from `integrates`.** A generated list of
@@ -106,7 +106,7 @@ three, and follows the form as the review leaves it.
   is. The argument is the part only a writer can supply, and it is the
   part a synthesis exists for.
 - **Status quo.** Each revision appends another inventory paragraph, and
-  the syntheses grow (SYNTHESIS-104 is about 4,800 words) while staying
+  the syntheses grow ([SYNTHESIS-104](../syntheses.d/SYNTHESIS-104.md) is about 4,800 words) while staying
   unreadable.
 
 ## Consequences
