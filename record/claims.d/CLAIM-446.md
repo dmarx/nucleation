@@ -1,6 +1,6 @@
 ---
 number: 446
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp8z857
 title: 'Anxiety may be governance-maintained'
@@ -14,7 +14,7 @@ statement: >-
   evidence of danger; and the regime can outlast a corrected belief, its
   pathology, where present, being defensive authority insensitive to
   corrective evidence at avoidable cost
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-10-25'
@@ -106,6 +106,19 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 4 §6 (ADR-147). No change of
     title or status.
+- version: 10
+  date: '2026-11-29'
+  note: >-
+    Promoted to Active at the status review's ruling; the owner asked for
+    this audit on 2026-11-29 and assents by merging (ADR-057). The ruling
+    reads 'may be' as asserting a possibility, as the note of 2026-11-06
+    asked; LEAD-076's model (CASE-346) exhibits the decisive pattern. Its
+    defeated_if is read as not met by CLAIM-924's habit comparison, a
+    stipulated model rather than observed avoidance; CLAIM-924's two
+    readings stay with the owner. QUESTION-045 moves from answers to
+    bears_on, since the question asks for a clinical test of lasting
+    change that this claim does not supply (ADR-060). The claim is
+    unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -133,8 +146,6 @@ rests_on:
 - CLAIM-443
 - CLAIM-283
 - CLAIM-349
-answers:
-- QUESTION-045
 complements:
 - CLAIM-297
 - CLAIM-342
@@ -156,6 +167,7 @@ summary: >-
   measures authority in patients.
 bears_on:
 - QUESTION-325
+- QUESTION-045
 ---
 <!-- inactive-ok-file: THEORY-2242 — new; the reading cited in the note of 2026-11-22 (LEAD-032) -->
 <!-- inactive-ok-file: CLAIM-924 ARG-025 — new or Proposed; filed by LEAD-076 on 2026-11-22 and cited in its note of that date, ARG-025 for the grading -->

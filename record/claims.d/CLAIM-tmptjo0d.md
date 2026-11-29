@@ -127,3 +127,11 @@ responding to the concerns that originally generated the emotion".
 That translation is good. Attenuation, amplification, inversion and
 exclusion are translations too, and A9 §7 and §10 are about the ways they
 fail the sender ([CLAIM-361](CLAIM-361.md), [CLAIM-060](CLAIM-060.md)).
+
+## Note of 2026-11-29: what holds it back
+
+It rests on CLAIM-tmphxx78, which is not held. Its distinctive step,
+that what the receiver does is constituted by the communication rather
+than caused by it (its second defeater, against CLAIM-283), has no
+argument on the record beyond A7's examples; only CLAIM-tmp4qs11,
+itself Proposed, argues from it.

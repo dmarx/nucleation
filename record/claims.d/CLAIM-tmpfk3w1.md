@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'Shared affect can outlast a withdrawn hub past a coupling threshold, and persistence does not show a collective'
 statement: >-
   In A22's model of three communities driven by a common hub and coupled
@@ -11,7 +11,17 @@ statement: >-
   dispositions, residual exposure or continued authority, so telling a
   self-maintaining collective from these needs interventions on the
   relations among members, not withdrawal alone
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Promoted to Active at the status review's ruling; the owner asked for
+    this audit on 2026-11-29 and assents by merging (ADR-057). The
+    threshold was re-derived and rerun. A dated note is added: with the
+    symmetric gain a+k held fixed, the coupled model and uncoupled members
+    with a learned individual gain give identical trajectories, so
+    withdrawal alone separates nothing. The claim is unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -78,3 +88,14 @@ and only perturbation and withdrawal of the couplings separate it. A24 §12's
 probes (suppress communication between communities; withdraw the curator's
 authority while keeping exposure; interrupt and watch resumption) are
 [LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md)'s.
+
+## Note of 2026-11-29: withdrawal separates nothing at a fixed symmetric gain
+
+Under a symmetric hub, each member's state is the symmetric mode,
+a(t+1) = tanh((a+k)a(t) + b h(t)), so any two models with the same a + k
+produce the same observations. Run with b = 0.65 and withdrawal at t = 12,
+the coupled model (a = 0.8, k = 0.25) and independent members with no
+coupling (a = 1.05, k = 0) agree to within 1e-15 at every step and settle
+at 0.372. Withdrawal of the drive cannot tell coupling from a retained
+individual disposition; only interventions on the couplings can
+(CASE-333).

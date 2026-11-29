@@ -1,16 +1,17 @@
 ---
 number: 405
-status: Proposed
+status: Active
 formerly:
 - CASE-tmphvbov
 title: 'Corporate sanctions that ended'
 statement: >-
   Corporate sanctions that ended, coded from open sources for whether the
-  firm kept weighing others' harms after: a monitor's effect on violations
-  lasts only while it is on site, a sanction-only and a redesigned firm both
+  firm kept weighing others' harms after: the one estimate that separates
+  the periods finds a monitor's effect on penalised violations only while
+  it is on site (not distinguishable from zero after), a sanction-only and a redesigned firm both
   went on doing the harm by report or allegation, the record's own case is
   not yet ripe, and no case holds reputation and benefit fixed
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-23'
@@ -27,6 +28,15 @@ history:
     the Purdue sub-case for a different mechanism, jurisdiction over
     clinical judgment; the DOJ release of 2020 is registered. The
     study is unchanged.
+- version: 3
+  date: '2026-11-29'
+  note: >-
+    Promoted to Active at the status review's ruling; the owner asked for
+    this audit on 2026-11-29 and assents by merging (ADR-057). The study
+    has been run, and its tests and summary rerun unchanged. The statement
+    is narrowed to what Gallo et al.'s non-significant after-agreement
+    terms show; the old clause read 'a monitor's effect on violations
+    lasts only while it is on site'. No other change.
 standing: documented
 kind: executed-study
 tags:

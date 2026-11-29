@@ -84,3 +84,11 @@ relevant normative principles."
 
 That self-compassion as psychologists measure it is this regime; the
 reading is A's and no measure on the record tests it.
+
+## Note of 2026-11-29: what holds it back
+
+No entry argues from it and the owner has not adopted A's reading. It
+names no defeater, and no measure on the record separates
+compassionate concern from instrumental concern in a person.
+DISTINCTION-tmpjofn1, which is Proposed, is the nearest held
+distinction.

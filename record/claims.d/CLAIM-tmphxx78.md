@@ -115,3 +115,13 @@ case for self-governance).
 - **Which answer to [QUESTION-544](../questions.d/QUESTION-544.md) is right.** The claim holds on D
   ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)) and on E; on C, "affect names no single kind", it would
   have to be stated for each kind.
+
+## Note of 2026-11-29: what holds it back
+
+It is the owner's thesis and six claims rest on it, but it rests on
+CLAIM-437, which is held by CLAIM-440's unanswered objections
+(CLAIM-441, CLAIM-468). The sense of affect it indexes to a level is
+that of QUESTION-544's alternatives D and E (CLAIM-tmps1h34,
+CLAIM-tmp85bhw), neither held. It goes Active when CLAIM-437 does, or
+when one of D or E is held and CLAIM-437 is shown to be only a
+comparison.
