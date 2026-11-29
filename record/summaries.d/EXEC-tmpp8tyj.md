@@ -18,6 +18,7 @@ bears_on:
 - QUESTION-059
 - QUESTION-053
 ---
+<!-- inactive-ok-file: CLAIM-439 TERM-082 — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
 <!-- inactive-ok-file: CLAIM-039 CLAIM-440 CLAIM-438 CLAIM-tmphxx78 CLAIM-tmptjo0d CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmptme3r CLAIM-tmpwrata CLAIM-tmpoj45s — Proposed; the claims the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: TERM-076 TERM-tmpu7s9n TERM-tmpecif9 TERM-tmpe1umo TERM-tmpxp9gg — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
@@ -75,7 +76,10 @@ contests (CLAIM-tmpoj45s), whether in a person, in a feed or in an
 institution.
 
 Three further parts hang off this chain without feeding it:
-- whether organizational affect is felt;
+- whether organizational affect is felt (QUESTION-059). The line uses
+  "felt" in a functional sense, attended and available to the system's
+  other processes (CLAIM-439), not yet in the phenomenal sense of
+  consciousness (TERM-082);
 - how affect shapes an organization's conduct toward others, including
   what a whole owes its parts;
 - how affect decides what an organization comes to know.
@@ -116,7 +120,13 @@ and addiction.
 
 - **What affect is, as a kind.** The record holds five candidate answers
   and has chosen none.
-- **Whether organizational affect must be felt.**
+- **Whether organizational affect must be felt** (QUESTION-059), and
+  behind it what being felt, phenomenal experience, is at all. The
+  record asks the second in its line on evidence for experience: what
+  criterion would say whether an organized whole is a subject of
+  experience (QUESTION-046), and what separates an organization that
+  constitutes an experiential perspective from one that only processes
+  information (QUESTION-254).
 - **Whether it needs a group subject at all.**
 
 None of these blocks the chain above, which is written to hold on any
