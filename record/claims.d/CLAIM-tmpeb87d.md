@@ -28,7 +28,7 @@ line:
 rests_on:
 - CLAIM-tmpt7fwq
 summary: >-
-  The assistant's, filling the gap in the owner's CLAIM-tmpt7fwq: how to
+  The assistant's, filling the gap in the owner's [CLAIM-tmpt7fwq](CLAIM-tmpt7fwq.md): how to
   tell assembly from co-location, and how a synthesis can integrate
   without adding anything, which the record's rule for syntheses
   requires. The test was sent to the three workers piloting ADR-tmpgf3fk
@@ -42,9 +42,9 @@ summary: >-
 
 ## The gap
 
-The owner's CLAIM-tmpt7fwq distinguishes assembling ideas from restating
+The owner's [CLAIM-tmpt7fwq](CLAIM-tmpt7fwq.md) distinguishes assembling ideas from restating
 them side by side. The record's rule for syntheses says a synthesis adds
-nothing to its components (ADR-084). That raises a question: what does
+nothing to its components ([ADR-084](../decisions.d/ADR-084.md)). That raises a question: what does
 assembly add, if not new content? Without an answer, "integrate" and
 "add nothing" pull against each other. A writer under both rules can
 satisfy them only by restating, which is the co-location the owner
@@ -72,7 +72,7 @@ sets out those relations in the order the scope's argument needs them,
 and says where they meet. That is new as an arrangement, and adds no
 proposition. So the two rules are compatible. What a synthesis may not
 do is assert a link no component states; such a link goes under "Not
-stated on the record", or, if it passes ADR-075's routes, into a claim of
+stated on the record", or, if it passes [ADR-075](../decisions.d/ADR-075.md)'s routes, into a claim of
 its own.
 
 ## What it does not say

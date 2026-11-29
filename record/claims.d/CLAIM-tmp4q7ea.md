@@ -33,13 +33,13 @@ bears_on:
 - QUESTION-tmplsgfs
 summary: >-
   The assistant's reading of the owner's clause "that region is governed
-  by the momentum trajectory" in CLAIM-tmpuhaz6. It draws the consequence
+  by the momentum trajectory" in [CLAIM-tmpuhaz6](CLAIM-tmpuhaz6.md). It draws the consequence
   that intelligence so defined is local to where an inquiry is going. It
-  meets A's CLAIM-1106, that "two systems equally competent today can be
+  meets A's [CLAIM-1106](CLAIM-1106.md), that "two systems equally competent today can be
   unequally intelligent for the demand". The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-1106 QUESTION-tmplsgfs CLAIM-tmpu8s7a CLAIM-tmp9qno9 — Proposed, Open or new; the owner's claim, the held claim it meets, the question, the alternative and the split -->
+<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-1106 CLAIM-tmpu8s7a CLAIM-tmp9qno9 — Proposed, Open or new; the owner's claim, the held claim it meets, the question, the alternative and the split -->
 
 # CLAIM-tmp4q7ea: Intelligence on this account is relative to a trajectory
 
@@ -61,10 +61,10 @@ only there. Outside the region it can be anything.
 - **A meets B at the edge of the region.** A capability that opens new
   questions moves the inquiry off its current trajectory, into a region
   where the model was never required to be accurate. That is where the
-  assistant's CLAIM-tmp9qno9 puts reading B (CLAIM-tmpu8s7a). The
+  assistant's [CLAIM-tmp9qno9](CLAIM-tmp9qno9.md) puts reading B ([CLAIM-tmpu8s7a](CLAIM-tmpu8s7a.md)). The
   owner's account and reading B are then compatible. One is the measure
   of the model on the region; the other is where the region stops.
-- **It meets the record's held reading.** A's CLAIM-1106 holds that
+- **It meets the record's held reading.** A's [CLAIM-1106](CLAIM-1106.md) holds that
   "two systems equally competent today can be unequally intelligent for
   the demand". This claim says what the demand is relative to: the
   trajectory along which the demand will arrive.

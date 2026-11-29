@@ -30,7 +30,7 @@ rests_on:
 bears_on:
 - QUESTION-tmplsgfs
 summary: >-
-  The assistant's, filling a gap in the owner's CLAIM-tmpuhaz6, which asks
+  The assistant's, filling a gap in the owner's [CLAIM-tmpuhaz6](CLAIM-tmpuhaz6.md), which asks
   for a model that maps the current distribution of questions to the one
   brought about "to low error" without saying error in what. The worked
   example has a model four times further from the true distribution, in
@@ -38,16 +38,16 @@ summary: >-
   predicts. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp9ak24 CLAIM-tmpuhaz6 QUESTION-tmplsgfs — Proposed, Open or new; the premise, the owner's claim this fills, and the question -->
+<!-- inactive-ok-file: CLAIM-tmp9ak24 CLAIM-tmpuhaz6 — Proposed, Open or new; the premise, the owner's claim this fills, and the question -->
 
 # CLAIM-tmpbhlwx: Low error should be measured in utility, not distribution
 
 ## The gap
 
-The owner's CLAIM-tmpuhaz6 asks for a model that maps the current
+The owner's [CLAIM-tmpuhaz6](CLAIM-tmpuhaz6.md) asks for a model that maps the current
 distribution of questions to the distribution brought about "to low
 error". Error can be measured in the distribution itself, or in what the
-distribution is used for. By CLAIM-tmp9ak24, what it is used for is
+distribution is used for. By [CLAIM-tmp9ak24](CLAIM-tmp9ak24.md), what it is used for is
 pricing a capability p:
 
   U(p) = Σ_q μ_{E∪p}(q) · excess_p(q).

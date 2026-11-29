@@ -71,12 +71,12 @@ changes which questions the inquiry can reach.
 <!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-tmpbhlwx CLAIM-tmp4q7ea — Proposed or new; the owner's answer and the assistant's gap fills on it -->
 
 The owner answered in reading A's direction, sharpened.
-- CLAIM-tmpuhaz6: intelligence is possessing a model that maps, to low
+- [CLAIM-tmpuhaz6](../claims.d/CLAIM-tmpuhaz6.md): intelligence is possessing a model that maps, to low
   error, the current distribution to the one brought about, over a
   region governed by the momentum trajectory. It supersedes
-  CLAIM-tmp4g772.
-- The assistant's gap fills: CLAIM-tmpbhlwx (error measured in predicted
-  utility) and CLAIM-tmp4q7ea (intelligence relative to a trajectory).
+  [CLAIM-tmp4g772](../claims.d/CLAIM-tmp4g772.md).
+- The assistant's gap fills: [CLAIM-tmpbhlwx](../claims.d/CLAIM-tmpbhlwx.md) (error measured in predicted
+  utility) and [CLAIM-tmp4q7ea](../claims.d/CLAIM-tmp4q7ea.md) (intelligence relative to a trajectory).
 
 The question stays Open. Reading B has not been ruled on, and the account
 has not been tested.

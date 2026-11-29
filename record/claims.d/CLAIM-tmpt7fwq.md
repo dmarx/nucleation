@@ -59,7 +59,7 @@ met that way.
 ## Against the record's rules for syntheses
 
 The record's rules already say a synthesis is "an integration, not an
-inventory" (ADR-151). Its audit calls a synthesis that adds only labels
-a "recap" (ADR-075). This claim says why the rule has not been met: an
+inventory" ([ADR-151](../decisions.d/ADR-151.md)). Its audit calls a synthesis that adds only labels
+a "recap" ([ADR-075](../decisions.d/ADR-075.md)). This claim says why the rule has not been met: an
 inventory written as prose passes for an integration. The assistant's
-CLAIM-tmpeb87d proposes a test that tells the two apart.
+[CLAIM-tmpeb87d](CLAIM-tmpeb87d.md) proposes a test that tells the two apart.

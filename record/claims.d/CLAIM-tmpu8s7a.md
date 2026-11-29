@@ -70,13 +70,13 @@ reading B holds and reading A does not.
 
 ## Note of 2026-11-29: what the owner's sharper reading A leaves of this one
 
-<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-tmp4q7ea CLAIM-tmp9qno9 — Proposed or new; the owner's claim and the assistant's claims that place this one -->
+<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-tmp4q7ea — Proposed or new; the owner's claim and the assistant's claims that place this one -->
 
-The owner's next turn sharpened reading A into CLAIM-tmpuhaz6:
+The owner's next turn sharpened reading A into [CLAIM-tmpuhaz6](CLAIM-tmpuhaz6.md):
 intelligence is a low-error model of how the question distribution moves,
 over a region governed by the momentum trajectory. It did not address
-this reading. On the assistant's CLAIM-tmp4q7ea, the two are compatible.
+this reading. On the assistant's [CLAIM-tmp4q7ea](CLAIM-tmp4q7ea.md), the two are compatible.
 This reading marks where such a model's required accuracy ends:
 capabilities that move the inquiry off its trajectory, which is
-CLAIM-tmp9qno9's second kind. Which reading is kept, or whether both are,
+[CLAIM-tmp9qno9](CLAIM-tmp9qno9.md)'s second kind. Which reading is kept, or whether both are,
 is still the owner's call.

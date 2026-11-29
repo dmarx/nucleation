@@ -95,11 +95,11 @@ formulation needs.
 
 ## Note of 2026-11-29: the owner, "yeah, exactly"
 
-<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-tmpbhlwx — Proposed or new; the owner's claim built on this one and the assistant's gap fill on it -->
+<!-- inactive-ok-file: CLAIM-tmpuhaz6 — Proposed or new; the owner's claim built on this one and the assistant's gap fill on it -->
 
 The owner quoted this claim's point, that a capability's value has to be
 measured on the distribution it brings about, and answered "yeah,
-exactly". The owner then built CLAIM-tmpuhaz6 on it. The status is
+exactly". The owner then built [CLAIM-tmpuhaz6](CLAIM-tmpuhaz6.md) on it. The status is
 unchanged; the owner's endorsement is recorded here so that a later
 status decision can cite it.
 
@@ -107,14 +107,14 @@ status decision can cite it.
 
 <!-- inactive-ok-file: CLAIM-756 CLAIM-754 — Proposed; held claims found on the second search -->
 
-CLAIM-756 (A's, from the exchange "Topological protection explained",
+[CLAIM-756](CLAIM-756.md) (A's, from the exchange "Topological protection explained",
 2026-11-19) holds the learning-side form of this claim: "an acquisition
 can be worth making for what it does to the cost of other acquisitions",
 and valued only on a fixed task distribution it "can show a loss". This
 claim is the same point for coverage of questions: valued on the present
 distribution, a capability that moves the distribution is mispriced.
-CLAIM-754's inquiry frontier, what a learner can formulate and pursue, is
-the frontier that, on CLAIM-tmp9qno9, the second kind of capability moves.
+[CLAIM-754](CLAIM-754.md)'s inquiry frontier, what a learner can formulate and pursue, is
+the frontier that, on [CLAIM-tmp9qno9](CLAIM-tmp9qno9.md), the second kind of capability moves.
 The first search, for "momentum", "intelligence" and "capability before
 need", missed both; this is a corroborating parallel, recorded as a note
 with no edge.
