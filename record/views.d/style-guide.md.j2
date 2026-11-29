@@ -1,0 +1,40 @@
+{#- record/views.d/style-guide.md.j2
+    The record's style guide: every decision tagged `style`, the rule it sets
+    for how entries are written, read from the decision when the page is built
+    (DP-2: derived, never copied). In force first, then proposed. Codes are
+    written bare; the link fixer spells them. -#}
+{%- set active = docs("ADR", in_force=True, tags="style") -%}
+{%- set proposed = docs("ADR", status="Proposed", tags="style") -%}
+# Style guide
+
+*How the record's entries are written: every standing rule in one place.
+Generated from the decisions tagged `style` in `record/decisions.d/`. To
+change a rule, change or supersede its decision; to add one, tag it.*
+
+Each rule is the decision's own summary, followed by its Decision section,
+the rule as it was decided. A rule still proposed is listed after the
+rules in force and marked so.
+{% macro rule(d) %}
+
+## {{ d.title }} ({{ d.code }})
+{% if d.summary %}
+
+{{ d.summary }}
+{% endif %}
+
+{{ d.part("Decision") }}
+{% endmacro %}
+{%- if not active %}
+
+*No decision in force is tagged `style` yet.*
+{% endif %}
+{%- for d in active %}{{ rule(d) }}{% endfor %}
+{%- if proposed %}
+
+---
+
+# Proposed rules
+
+*Not yet in force: offered, awaiting the owner.*
+{% for d in proposed %}{{ rule(d) }}{% endfor %}
+{%- endif %}
