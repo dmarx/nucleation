@@ -1,6 +1,6 @@
 ---
 status: Proposed
-title: 'Organizational affect: where the line stands'
+title: 'Organizational affect'
 date: '2026-11-29'
 tags:
 - emotion-and-affect
@@ -20,7 +20,7 @@ bears_on:
 ---
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
 
-# EXEC-tmpp8tyj: Organizational affect: where the line stands
+# EXEC-tmpp8tyj: Organizational affect
 
 ## The question
 
