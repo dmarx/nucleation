@@ -14,7 +14,7 @@ summary: >-
   (SYNTHESIS) and adds nothing to it. Syntheses stay the record's working
   maps, unchanged. The owner asked for it on 2026-11-29, as what the
   synthesis prose should have given a reader and as a step toward a
-  compilable manuscript. DP-005 is widened beside it: outputs presume a
+  compilable manuscript. [DP-005](../../docs/design-principles.md#dp-5) is widened beside it: outputs presume a
   human audience. First application: the organizational-affect line.
   Rejected: rewriting the syntheses to serve both purposes, and a section
   inside each synthesis.
@@ -76,8 +76,8 @@ And then, deciding against rewriting the syntheses:
   needs it, not as codes.
 - **When.** One per line, written or replaced when a filing moves the
   line, in that filing's pull request, beside the synthesis revision
-  ADR-151 already requires. It is Proposed until the owner has read it.
-- **DP-005 is widened** in the same change. No private brains also runs
+  [ADR-151](ADR-151.md) already requires. It is Proposed until the owner has read it.
+- **[DP-005](../../docs/design-principles.md#dp-5) is widened** in the same change. No private brains also runs
   the other way: the assistant's outputs presume a human audience, and
   read the owner's intent where it is not fully articulated. The
   executive summary is its first application.
@@ -100,6 +100,6 @@ And then, deciding against rewriting the syntheses:
   matter. The write-manuscript skill can start from them.
 - **Each filing that moves a line has one more file to write.** The
   read-and-file skill's step 9b gains that step when this is adopted.
-- **The first summary is a sample (DP-007):** EXEC-tmpp8tyj, for
+- **The first summary is a sample ([DP-007](../../docs/design-principles.md#dp-7)):** [EXEC-tmpp8tyj](../summaries.d/EXEC-tmpp8tyj.md), for
   organizational affect. The other lines get theirs once the owner has
   read it and said what to change.

@@ -18,7 +18,7 @@ bears_on:
 - QUESTION-059
 - QUESTION-053
 ---
-<!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 LEAD-tmptg95k LEAD-tmpqpxl5 LEAD-tmpu96ro — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
+<!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
 
 # EXEC-tmpp8tyj: Organizational affect: where the line stands
 
@@ -113,16 +113,16 @@ answered its question.
 
 ## Where to read more
 
-The line's working account is SYNTHESIS-021. Its parts:
-- SYNTHESIS-tmpix86o, the level;
-- SYNTHESIS-020, valence;
-- SYNTHESIS-tmp4fkt7, pleasantness;
-- SYNTHESIS-tmp8lqlr, curation;
-- SYNTHESIS-tmpmh2jz, capture and addiction;
-- SYNTHESIS-022, feeling;
-- SYNTHESIS-018, conduct toward others;
-- SYNTHESIS-tmplyx8o, what a whole knows.
+The line's working account is [SYNTHESIS-021](../syntheses.d/SYNTHESIS-021.md). Its parts:
+- [SYNTHESIS-tmpix86o](../syntheses.d/SYNTHESIS-tmpix86o.md), the level;
+- [SYNTHESIS-020](../syntheses.d/SYNTHESIS-020.md), valence;
+- [SYNTHESIS-tmp4fkt7](../syntheses.d/SYNTHESIS-tmp4fkt7.md), pleasantness;
+- [SYNTHESIS-tmp8lqlr](../syntheses.d/SYNTHESIS-tmp8lqlr.md), curation;
+- [SYNTHESIS-tmpmh2jz](../syntheses.d/SYNTHESIS-tmpmh2jz.md), capture and addiction;
+- [SYNTHESIS-022](../syntheses.d/SYNTHESIS-022.md), feeling;
+- [SYNTHESIS-018](../syntheses.d/SYNTHESIS-018.md), conduct toward others;
+- [SYNTHESIS-tmplyx8o](../syntheses.d/SYNTHESIS-tmplyx8o.md), what a whole knows.
 
-The objection to the root is THEORY-101. The open questions are
-QUESTION-544, QUESTION-059 and QUESTION-053. The leads that would move
-the line are LEAD-tmptg95k, LEAD-tmpqpxl5 and LEAD-tmpu96ro.
+The objection to the root is [THEORY-101](../theory.d/THEORY-101.md). The open questions are
+[QUESTION-544](../questions.d/QUESTION-544.md), [QUESTION-059](../questions.d/QUESTION-059.md) and [QUESTION-053](../questions.d/QUESTION-053.md). The leads that would move
+the line are [LEAD-tmptg95k](../leads.d/LEAD-tmptg95k.md), [LEAD-tmpqpxl5](../leads.d/LEAD-tmpqpxl5.md) and [LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md).
