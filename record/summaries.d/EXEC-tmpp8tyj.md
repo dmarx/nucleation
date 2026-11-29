@@ -51,8 +51,12 @@ it is said which level of organization bears it. A company's affect is
 not the sum of its employees' affect (TERM-tmpu7s9n), and passing affect from one level
 to another makes a new state rather than copying one.
 
-The valence account has a gap: it tracks wanting, not liking. An account
-of pleasantness fills it. Only some kinds of process can register that
+The valence account turns out to describe wanting, not liking. In the
+evidence on incentive sensitization, what wins an agent's conflicts can
+grow while its pleasure stays flat or falls. So what the account calls
+valence is motivational, and pleasure itself, hedonic valence, is left
+without an account. The line's account of pleasantness begins one. Only
+some kinds of process can register that
 something went well, and doing so takes the ability to rank outcomes,
 not just to flag problems. Curation (TERM-tmpecif9) is where the level account and the
 pleasantness account meet. A recommendation is a claim on someone else's
