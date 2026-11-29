@@ -34,21 +34,21 @@ bears_on:
 - QUESTION-tmplsgfs
 summary: >-
   The assistant's: a condition under which the owner's two readings
-  (CLAIM-tmp4g772, CLAIM-tmpu8s7a) are both true, of different
-  capabilities. It rests on CLAIM-tmp9ak24's point that a capability's
+  ([CLAIM-tmp4g772](CLAIM-tmp4g772.md), [CLAIM-tmpu8s7a](CLAIM-tmpu8s7a.md)) are both true, of different
+  capabilities. It rests on [CLAIM-tmp9ak24](CLAIM-tmp9ak24.md)'s point that a capability's
   utility is coverage under the distribution of questions the capability
   itself brings about. Offered as a reconciliation; if the owner meant
   one reading only, it says where the other one's cases lie. The wording
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp9ak24 CLAIM-tmp4g772 CLAIM-tmpu8s7a QUESTION-tmplsgfs CLAIM-1042 CLAIM-1106 LEAD-tmplrmzp — Proposed, Open or new; the premise, the alternatives, the question, and the held entries it meets -->
+<!-- inactive-ok-file: CLAIM-tmp9ak24 CLAIM-tmp4g772 CLAIM-tmpu8s7a CLAIM-1106 — Proposed, Open or new; the premise, the alternatives, the question, and the held entries it meets -->
 
 # CLAIM-tmp9qno9: Reachable questions split the two readings of intelligence
 
 ## The split
 
-By CLAIM-tmp9ak24, a capability's utility is its excess coverage under the
+By [CLAIM-tmp9ak24](CLAIM-tmp9ak24.md), a capability's utility is its excess coverage under the
 distribution of questions the inquiry reaches once it holds the
 capability. Two kinds of capability then come apart.
 
@@ -56,14 +56,14 @@ capability. Two kinds of capability then come apart.
   capability leaves the distribution of questions roughly where it is,
   and the utility is the present excess. An inquirer can estimate that
   excess from the questions it already meets and its readiness for them.
-  Doing so well is reading A (CLAIM-tmp4g772): intelligence as inferring
+  Doing so well is reading A ([CLAIM-tmp4g772](CLAIM-tmp4g772.md)): intelligence as inferring
   where the inquiry is going.
 - **Capabilities that open questions.** Here the utility sits in
   questions the inquiry cannot yet formulate, because formulating them
   takes the findings the capability would bring. No estimate from inside
   can reach it. An inquirer that acquires such capabilities, and is right
   to, outruns any prediction of its course made beforehand. That is
-  reading B (CLAIM-tmpu8s7a). It meets that reading's objection, that
+  reading B ([CLAIM-tmpu8s7a](CLAIM-tmpu8s7a.md)). It meets that reading's objection, that
   unpredictability alone is cheap: the unpredictability here is of value,
   realized in hindsight in questions only the capability made reachable.
 
@@ -72,7 +72,7 @@ capability. Two kinds of capability then come apart.
 On this split, an inquirer strong in A and weak in B allocates well
 within its current neighbourhood of questions. Over time it fails to
 acquire the capabilities that would have moved it. An inquirer strong in B
-looks wasteful by the present distribution: CLAIM-tmp9ak24's example has a
+looks wasteful by the present distribution: [CLAIM-tmp9ak24](CLAIM-tmp9ak24.md)'s example has a
 capability worth 0 by the present measure and 0.27 by its own.
 
 The record has this tension already for reserves. A specialized capability
@@ -84,9 +84,9 @@ present demand.
 
 ## Where it meets the record
 
-- A's CLAIM-1106 makes intelligence the capacity to "mobilize,
+- A's [CLAIM-1106](CLAIM-1106.md) makes intelligence the capacity to "mobilize,
   coordinate, evaluate and expand" richness under demands. Its "expand"
   is reading B's side; its "mobilize" and "evaluate" are reading A's.
-- LEAD-tmplrmzp would test whether the classical arguments against
+- [LEAD-tmplrmzp](../leads.d/LEAD-tmplrmzp.md) would test whether the classical arguments against
   predicting future knowledge apply only to the second kind of
   capability, as this split says.

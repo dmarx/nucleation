@@ -33,10 +33,10 @@ summary: >-
   will end up in, i.e. predicting the utility of a new capability for
   furthering the inquiry". Filed as one of two alternative readings; the
   other, that intelligence varies inversely with that momentum's
-  predictability, is CLAIM-tmpu8s7a. The owner chooses. Filed in the
+  predictability, is [CLAIM-tmpu8s7a](CLAIM-tmpu8s7a.md). The owner chooses. Filed in the
   owner's voice.
 ---
-<!-- inactive-ok-file: QUESTION-tmplsgfs CLAIM-tmpu8s7a CLAIM-tmp9ak24 CLAIM-tmp9qno9 CLAIM-1042 CLAIM-1106 CLAIM-1134 CLAIM-1012 — Proposed or new; the question, the alternative, the assistant's claims and the held entries this is set against -->
+<!-- inactive-ok-file: CLAIM-tmpu8s7a CLAIM-tmp9ak24 CLAIM-1042 CLAIM-1106 CLAIM-1134 CLAIM-1012 — Proposed or new; the question, the alternative, the assistant's claims and the held entries this is set against -->
 
 # CLAIM-tmp4g772: Intelligence is inferring where an inquiry is going
 
@@ -51,21 +51,21 @@ infer an inquiry's momentum. The turn names it three ways, joined by
 3. predicting the utility of a new capability for furthering it.
 
 This is reading A of the turn's parenthesis, "the capability of (or
-inversely proportional to?)". Reading B is CLAIM-tmpu8s7a.
+inversely proportional to?)". Reading B is [CLAIM-tmpu8s7a](CLAIM-tmpu8s7a.md).
 
 ## Against the record
 
-- **Richness and foresight.** The owner's earlier CLAIM-1134 places
+- **Richness and foresight.** The owner's earlier [CLAIM-1134](CLAIM-1134.md) places
   intelligence in richness, the range of an organization's ways of asking
-  and answering. A's CLAIM-1106 places it in mobilizing and expanding
+  and answering. A's [CLAIM-1106](CLAIM-1106.md) places it in mobilizing and expanding
   that richness "under resource-bounded demands". This claim places it in
   foresight about where the demands will come from. The three can be held
   together: a perspective that can predict which questions are coming is
   what lets an ecology choose which richness to develop. So this is filed
-  as complementing CLAIM-1106, not rivalling it.
-- **The query side of the game.** CLAIM-1012 models an organization's
+  as complementing [CLAIM-1106](CLAIM-1106.md), not rivalling it.
+- **The query side of the game.** [CLAIM-1012](CLAIM-1012.md) models an organization's
   practical questions as queries in an interrogation game. On this claim,
   intelligence is a respondent's model of the query distribution, and of
   how that distribution moves.
 - **The three formulations are not equivalent**, and the third needs
-  more than the second. That gap is the assistant's CLAIM-tmp9ak24.
+  more than the second. That gap is the assistant's [CLAIM-tmp9ak24](CLAIM-tmp9ak24.md).

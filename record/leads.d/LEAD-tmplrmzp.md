@@ -24,11 +24,11 @@ summary: >-
   predicted, since predicting a discovery would be making it. Reading that
   literature, and the literature on the value of information and of
   options, would say whether the limit applies to every capability or
-  only to those that open new questions (CLAIM-tmp9qno9). Stage idea; no
+  only to those that open new questions ([CLAIM-tmp9qno9](../claims.d/CLAIM-tmp9qno9.md)). Stage idea; no
   work is registered yet. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpu8s7a CLAIM-tmp9qno9 CLAIM-tmp9ak24 — Proposed or new; the claims this lead would test -->
+<!-- inactive-ok-file: CLAIM-tmp9qno9 CLAIM-tmp9ak24 — Proposed or new; the claims this lead would test -->
 
 # LEAD-tmplrmzp: Read the arguments that future knowledge cannot be predicted
 
@@ -43,7 +43,7 @@ summary: >-
 2. **The value of information and of options.** How a decision-maker
    values an experiment, or a capability held in reserve, before knowing
    what it will show. Read for whether these valuations assume a fixed
-   space of questions, which is CLAIM-tmp9ak24's condition for the static
+   space of questions, which is [CLAIM-tmp9ak24](../claims.d/CLAIM-tmp9ak24.md)'s condition for the static
    excess to be right.
 3. **The adjacent possible.** Accounts that make what can be reached next
    depend on what has been reached, as a model of μ_{E∪p}.

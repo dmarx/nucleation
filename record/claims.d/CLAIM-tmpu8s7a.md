@@ -31,11 +31,11 @@ summary: >-
   to?) being able to infer the momentum of an inquiry". This takes the
   parenthesis as the claim: intelligence is inversely proportional to how
   far the inquiry's momentum can be inferred. Filed as one of two
-  alternative readings; the other is CLAIM-tmp4g772. The owner chooses.
+  alternative readings; the other is [CLAIM-tmp4g772](CLAIM-tmp4g772.md). The owner chooses.
   The wording of the statement is the assistant's reading of the owner's
   parenthesis.
 ---
-<!-- inactive-ok-file: QUESTION-tmplsgfs CLAIM-tmp4g772 CLAIM-tmp9ak24 CLAIM-tmp9qno9 CLAIM-470 LEAD-tmplrmzp — Proposed or new; the question, the alternative, the assistant's claims, the lead, and the held claim on inquiry as specification -->
+<!-- inactive-ok-file: CLAIM-tmp4g772 CLAIM-tmp9qno9 — Proposed or new; the question, the alternative, the assistant's claims, the lead, and the held claim on inquiry as specification -->
 
 # CLAIM-tmpu8s7a: Intelligence outruns predictions of its own inquiry
 
@@ -50,12 +50,12 @@ foreseeable.
 ## Why it could hold
 
 An inquiry's findings constrain the questions it can ask next
-(CLAIM-470, Active: a stabilized finding becomes a specification for later
+([CLAIM-470](CLAIM-470.md), Active: a stabilized finding becomes a specification for later
 inquiry). Predicting exactly which questions an inquiry will reach would
 then require already having the findings that open them. This is the
 shape of the classical argument that the growth of knowledge cannot be
 predicted, because a prediction of a discovery would be the discovery.
-LEAD-tmplrmzp reads that argument. On this reading, the limit on
+[LEAD-tmplrmzp](../leads.d/LEAD-tmplrmzp.md) reads that argument. On this reading, the limit on
 inference is the mark of the capability, not a defect in it.
 
 ## The objection it must meet
@@ -65,5 +65,5 @@ unpredictable and not intelligent. So the claim needs the
 unpredictability to be of a kind that is worth having. One candidate is
 an inquiry whose unforeseen questions turn out, in hindsight, to have
 been reachable only through its own findings. The defeater above says
-so. The assistant's CLAIM-tmp9qno9 proposes the condition under which
+so. The assistant's [CLAIM-tmp9qno9](CLAIM-tmp9qno9.md) proposes the condition under which
 reading B holds and reading A does not.

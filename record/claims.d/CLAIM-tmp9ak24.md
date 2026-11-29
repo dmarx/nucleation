@@ -34,13 +34,13 @@ summary: >-
   The assistant's, filling a gap in the owner's turn of 2026-11-29: its
   three formulations are joined by "i.e.", but predicting the utility of a
   new capability needs more than predicting the neighbourhood of
-  questions. With CLAIM-1042's coverage, the utility is the capability's
+  questions. With [CLAIM-1042](CLAIM-1042.md)'s coverage, the utility is the capability's
   excess readiness integrated over the distribution of future questions,
   and that distribution itself moves when the capability is acquired. The
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1042 QUESTION-tmplsgfs CLAIM-tmp4g772 CLAIM-tmpu8s7a CLAIM-tmp9qno9 CLAIM-470 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
+<!-- inactive-ok-file: CLAIM-1042 CLAIM-tmp9qno9 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
 
 # CLAIM-tmp9ak24: A capability's utility is coverage under its own future
 
@@ -55,22 +55,22 @@ whether holding the capability changes which questions come.
 
 ## The derivation
 
-Take CLAIM-1042's coverage. An inquiry holds capabilities E, each with a
+Take [CLAIM-1042](CLAIM-1042.md)'s coverage. An inquiry holds capabilities E, each with a
 readiness r_i(q) for each question q. With μ a distribution over the
 questions it will reach, its coverage is
 
   C(E; μ) = Σ_q μ(q) · max_{i∈E} r_i(q).
 
 Adding a capability p adds Σ_q μ(q) · max(0, r_p(q) − max_{i∈E} r_i(q)),
-CLAIM-1042's excess, **if μ is the same with and without p**. But which
+[CLAIM-1042](CLAIM-1042.md)'s excess, **if μ is the same with and without p**. But which
 questions an inquiry reaches depends on what it can already do: a finding
-becomes a specification for later inquiry (CLAIM-470). Write μ_E for the
+becomes a specification for later inquiry ([CLAIM-470](CLAIM-470.md)). Write μ_E for the
 distribution the inquiry reaches holding E. The utility of p is then
 
   U(p) = C(E ∪ {p}; μ_{E∪p}) − C(E; μ_{E∪p}),
 
 the excess under the distribution p itself brings about. It reduces to
-CLAIM-1042's excess under μ_E exactly when μ_{E∪p} = μ_E.
+[CLAIM-1042](CLAIM-1042.md)'s excess under μ_E exactly when μ_{E∪p} = μ_E.
 
 **Worked example** (checked with `python3 -I`):
 - Two capabilities a and b, three questions q1, q2 and q3. Neither a
@@ -86,7 +86,7 @@ CLAIM-1042's excess under μ_E exactly when μ_{E∪p} = μ_E.
 prediction about the inquiry's own course: where it would go if it had
 the capability. The second formulation in the turn, the neighbourhood of
 questions, is the special case in which the capability does not move the
-inquiry. CLAIM-tmp9qno9 builds on this.
+inquiry. [CLAIM-tmp9qno9](CLAIM-tmp9qno9.md) builds on this.
 
 ## What it does not say
 
