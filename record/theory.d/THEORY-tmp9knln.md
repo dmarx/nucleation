@@ -19,22 +19,22 @@ source:
 - LIT-1869
 summary: >-
   What Barad's 2012 essay says of the agential cut, in her own words, read
-  in full in NOTE-1458 on 2026-10-30 but never filed as a reading. Filed
-  under ADR-tmpxnntk so that TERM-087, whose agential sense is hers, draws
+  in full in [NOTE-1458](../notes.d/NOTE-1458.md) on 2026-10-30 but never filed as a reading. Filed
+  under [ADR-tmpxnntk](../decisions.d/ADR-tmpxnntk.md) so that [TERM-087](../terms.d/TERM-087.md), whose agential sense is hers, draws
   on a reading the record holds. It holds the report of what she asserts,
-  not that the ontology is true. It does not cover the parts of TERM-087
+  not that the ontology is true. It does not cover the parts of [TERM-087](../terms.d/TERM-087.md)
   the essay leaves out (an apparatus defined in general, a movable cut),
   which still rest on Faye and Jaksland's quotations from Barad 2007
-  (LIT-1657, Unavailable).
+  ([LIT-1657](../literature.d/LIT-1657.md), Unavailable).
 ---
-<!-- inactive-ok-file: LIT-1653 LIT-1657 TERM-087 — Unavailable or Proposed; Barad's article and book, unread, and the term this reading grounds -->
+<!-- inactive-ok-file: LIT-1657 TERM-087 — Unavailable or Proposed; Barad's article and book, unread, and the term this reading grounds -->
 
 # THEORY-tmp9knln: Barad holds that an intra-action enacts an agential cut within a phenomenon
 
 ## Source
 
 Barad (2012), "Nature's Queer Performativity", Kvinder, Køn & Forskning
-1–2, pp. 25–53, LIT-1869, read in full in NOTE-1458.
+1–2, pp. 25–53, [LIT-1869](../literature.d/LIT-1869.md), read in full in [NOTE-1458](../notes.d/NOTE-1458.md).
 
 ## What she holds
 
@@ -55,9 +55,9 @@ Barad (2012), "Nature's Queer Performativity", Kvinder, Køn & Forskning
 ## What this does not say
 
 It reports what Barad asserts; the record does not hold her ontology true,
-and NOTE-1458 grades her physical arguments (the quantum eraser, the
+and [NOTE-1458](../notes.d/NOTE-1458.md) grades her physical arguments (the quantum eraser, the
 macroscopic cases) as weak. The essay uses "apparatus" only of the two-slit
 set-up and never defines one in general, never says a cut is movable, and
-never mentions Heisenberg; those parts of TERM-087's third sense rest on
-Faye and Jaksland's quotations from Barad 2007 (THEORY-1076) and stay a
+never mentions Heisenberg; those parts of [TERM-087](../terms.d/TERM-087.md)'s third sense rest on
+Faye and Jaksland's quotations from Barad 2007 ([THEORY-1076](THEORY-1076.md)) and stay a
 second-hand report.
