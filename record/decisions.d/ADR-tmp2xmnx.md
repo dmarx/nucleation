@@ -1,0 +1,105 @@
+---
+status: Proposed
+title: 'Executive summaries'
+version: 1
+tags:
+- record
+- taxonomy
+date: '2026-11-29'
+summary: >-
+  A new scheme, EXEC: an executive summary of a line of inquiry, written
+  for a human reader, the owner first. In plain prose it says what the line
+  asks, where it has got to, how firm that is, what moved recently, what is
+  open and what would move it next. It `summarizes` the line's account
+  (SYNTHESIS) and adds nothing to it. Syntheses stay the record's working
+  maps, unchanged. The owner asked for it on 2026-11-29, as what the
+  synthesis prose should have given a reader and as a step toward a
+  compilable manuscript. DP-005 is widened beside it: outputs presume a
+  human audience. First application: the organizational-affect line.
+  Rejected: rewriting the syntheses to serve both purposes, and a section
+  inside each synthesis.
+---
+<!-- inactive-ok-file: ADR-151 — Proposed; a decision this one builds on or is applied in -->
+
+# ADR-tmp2xmnx: Executive summaries
+
+## Context
+
+The record's syntheses are integrations of a line's components, written
+for the record. They cite every component and say how each is used. That
+makes them good maps and poor reading. On 2026-11-29 the owner said what
+was missing:
+
+> "no private brains doesn't just mean the human needs to accommodate
+> their thinking to be external and public. the llm also needs to keep in
+> mind that its outputs should presume a human audience … let's think
+> about the prose of the synthesis documents, not just the fields and
+> their values. I'm looking for like an executive summary of the line of
+> inquiry. shit, should we just add a new object called that? I like that
+> a lot actually."
+
+And then, deciding against rewriting the syntheses:
+
+> "leave synthesis as they are since you clearly find them useful, and
+> we'll add an 'executive summary' object for me, which will also I think
+> bring us a big step closer to a compilable manuscript (work)."
+
+## Decision
+
+- **A scheme, EXEC** ("Executive summaries"), in `record/summaries.d/`,
+  rendered to `docs/summaries/`. Its fields:
+  - `status`, from the synthesis statuses (Current once the owner has
+    read it);
+  - `line` and `tags`, from the closed vocabularies, and optional
+    `works`;
+  - `summarizes`, required: the line's SYNTHESIS, and the part accounts
+    it leans on;
+  - `bears_on`, the questions it reports as answered or open;
+  - `superseded_by`, when the line moves and a new summary replaces it.
+
+  SYNTHESIS gains the derived converse `summarized_by`.
+- **What it says.** Six short sections of plain prose, written for a
+  reader who has not read the line's entries:
+  1. the question;
+  2. where it has got to;
+  3. how firm it is;
+  4. what moved recently;
+  5. what is open;
+  6. what would move it next.
+
+  A closing "Where to read more" gives the codes; the prose above it
+  carries few or none. It tells the line as one story: what each part
+  gives the next, not each part in turn.
+- **What it may not do.** Add to the syntheses it summarizes. A claim
+  the summary seems to need is a claim, filed as one. Standing is said in
+  words ("proposed", "your thesis", "the other assistant's"), as a reader
+  needs it, not as codes.
+- **When.** One per line, written or replaced when a filing moves the
+  line, in that filing's pull request, beside the synthesis revision
+  ADR-151 already requires. It is Proposed until the owner has read it.
+- **DP-005 is widened** in the same change. No private brains also runs
+  the other way: the assistant's outputs presume a human audience, and
+  read the owner's intent where it is not fully articulated. The
+  executive summary is its first application.
+
+## Alternatives considered
+
+- **Rewrite the syntheses to serve a reader as well.** Piloted on three
+  syntheses in dmarx/nucleation#891 and withdrawn. One document cannot be
+  both the complete map and the readable story, and the maps are in use.
+- **A section inside each synthesis.** It would sit inside an account
+  whose rules forbid adding, and it would be revised on the synthesis's
+  schedule, not the reader's.
+- **Generate it.** A generated summary restates the components side by
+  side, which is the co-location the owner objected to (2026-11-29).
+
+## Consequences
+
+- **The record gets a reader's layer.** A sequence of executive summaries
+  in the order of a `works` entry is close to a manuscript's front
+  matter. The write-manuscript skill can start from them.
+- **Each filing that moves a line has one more file to write.** The
+  read-and-file skill's step 9b gains that step when this is adopted.
+- **The first summary is a sample (DP-007):** EXEC-tmpp8tyj, for
+  organizational affect. The other lines get theirs once the owner has
+  read it and said what to change.

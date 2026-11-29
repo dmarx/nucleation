@@ -2552,6 +2552,15 @@ schemes:
         many: true
         converse: integrates
         derived: true
+      summarized_by:
+        label: Summarized in
+        blurb: the executive summaries (EXEC) that read this account for a person, written by `luria
+          link --fix` from their `summarizes`
+        scheme: EXEC
+        required: false
+        many: true
+        converse: summarizes
+        derived: true
       integrates:
         label: Integrates
         blurb: every entry the account puts together, its part accounts among them; the
@@ -2579,6 +2588,72 @@ schemes:
         label: Superseded by
         blurb: the account that revised this one, or the claim its content returned to (the decision making SYNTHESIS an account)
         scheme: [SYNTHESIS, CLAIM]
+        required: false
+        many: true
+        converse: supersedes
+        required_when:
+          status:
+          - Superseded
+  EXEC:
+    title: Executive summaries
+    blurb: >-
+      A line of inquiry told to a human reader, the owner first: what the line asks, where it has
+      got to, how firm that is, what moved recently, what is open and what would move it next, in
+      plain prose that presumes a reader who has not read the line's entries. It summarizes the
+      line's account (SYNTHESIS) and adds nothing to it; the synthesis stays the record's working
+      map, and the executive summary is its reading for a person, and the nearest thing the record
+      has to a manuscript's abstract (the decision adding the EXEC scheme).
+    dir: record/summaries.d
+    output: docs/summaries
+    active: Current
+    render: index
+    allocate: merge
+    fields:
+      status:
+        vocabulary: synthesis-statuses
+      tags:
+        vocabulary: topics
+        many: true
+        required: true
+        closed: true
+      line:
+        vocabulary: lines
+        many: true
+        required: true
+      works:
+        vocabulary: works
+        many: true
+        required: false
+    axis: line
+    retires_on: Superseded
+    successor: superseded_by
+    references:
+      summarizes:
+        label: Summarizes
+        blurb: the line's account (SYNTHESIS) this summary is the reading of, and any part accounts it
+          leans on; the summary adds nothing to them
+        scheme: SYNTHESIS
+        required: true
+        many: true
+        converse: summarized_by
+      bears_on:
+        label: Bears on
+        blurb: a question the summary reports as answered or open
+        scheme: QUESTION
+        required: false
+        many: true
+      supersedes:
+        label: Supersedes
+        blurb: the earlier summary of the same line, written by `luria link --fix` from its `superseded_by`
+        scheme: EXEC
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
+      superseded_by:
+        label: Superseded by
+        blurb: the summary that replaced this one when the line moved
+        scheme: EXEC
         required: false
         many: true
         converse: supersedes
