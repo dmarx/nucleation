@@ -87,7 +87,7 @@ So the feed is not a second kind of memory beside the record. It is a view
 on one, and what it manages is availability: which items its consumers can
 reach, and when. That is why it is a cache from their side. Whether it also
 tells them where an item came from is a choice the feed makes, not part of
-what a feed is. This brings back the "view" of the owner's earlier TERM-177
+what a feed is. This brings back the "view" of the owner's earlier [TERM-177](TERM-177.md)
 ("A 'view' (with a memory) over data"); what stays dropped is A11's gloss,
 which put the history of why on the feed.
 
