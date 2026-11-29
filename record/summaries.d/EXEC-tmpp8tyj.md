@@ -32,8 +32,9 @@ follow if it can.
 
 ## Where it has got to
 
-The record's answer is a chain of ideas, and almost all of it is still
-proposed rather than settled.
+The record's answer is a chain of ideas. Almost all of it is still
+proposed rather than settled, mostly for want of review rather than of
+evidence (see "How firm it is").
 
 It starts from your thesis that affect can be a functional property of an
 organized system. Affect, on this view, is a readiness to act that takes
@@ -68,13 +69,31 @@ Three further parts hang off this chain without feeding it:
 
 ## How firm it is
 
-Not very, and for a known reason. The root is held back by one objection
-no entry answers: that hedonic valence simply is a felt state, so an
-unfeeling organization cannot have it. Much of the newer material is the
-other assistant's proposal from two exchanges of 2026-11-28. When the
-record checked those exchanges' toy models, several did not show what
-they were said to show, and the claims that leaned on them were cut back
-accordingly.
+Of the line's 162 components, about 110 claims are still Proposed. That
+is mostly a backlog of review, not a shortage of evidence. There are
+three reasons, in order of size:
+
+- **Most of it is new.** About 110 of the 134 entries awaiting a status
+  were filed in the last two weeks, most of them from the two exchanges
+  of 2026-11-28. No status review has reached them yet.
+- **The older core is overdue for review.** Your root thesis and the
+  valence account date from October. They were last looked at in the
+  status reviews of late October, a month ago. The record's own setting
+  calls an undecided entry stale after 14 days, so about twenty of these
+  are overdue. Most are interpretive, so promoting them is a judgement
+  for you, not something a new result would settle.
+- **Some of it does wait on evidence.** About 25 claims rest on readings
+  that are themselves still Proposed (Frijda's appraisal account,
+  Berridge's wanting and liking, Veit's account of valence) or on works
+  registered and not yet read. The capture and addiction parts lean on
+  the second kind most.
+
+One thing holds the whole chain back however the review goes. The root
+faces an objection no entry answers: that hedonic valence simply is a
+felt state, so an unfeeling organization cannot have it. Separately, much
+of the newer material is the other assistant's proposal. When the record
+checked its toy models, several did not show what they were said to
+show, and the claims that leaned on them were cut back.
 
 ## What moved recently
 
@@ -101,6 +120,9 @@ answered its question.
 
 ## What would move it next
 
+- **A status review of the line.** It would decide the October core and
+  the readings it rests on, which is the largest single step toward
+  settling the chain.
 - **Reading.** The works the newest parts rest on are registered but
   unread: the hyper-palatability studies, the incentive-sensitization
   review, and the I-PACE model of behavioural addiction. Reading them
