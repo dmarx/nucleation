@@ -46,7 +46,6 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and readings this bears on, named -->
 
 # THEORY-907: Anxiety goes with less exploration in foraging
 

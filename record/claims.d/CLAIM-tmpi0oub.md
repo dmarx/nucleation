@@ -44,7 +44,7 @@ summary: >-
   from memory and has to be checked. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpaqezl CLAIM-tmp650up CLAIM-tmpjylns CLAIM-tmp23xiu CLAIM-tmps1h34 — new; the result, the two readings beside this one, and the question of what affect is -->
+<!-- inactive-ok-file: CLAIM-tmp650up CLAIM-tmpjylns CLAIM-tmp23xiu CLAIM-tmps1h34 — new; the result, the two readings beside this one, and the question of what affect is -->
 <!-- inactive-ok-file: TERM-076 DISTINCTION-tmpvz9hk TERM-tmpk4a7y — Proposed or new; the sense of valence set beside Lewin's, and the distinction and term that now hold them apart -->
 
 # CLAIM-tmpi0oub: In Lewin's sense, valence is an outcome's pull

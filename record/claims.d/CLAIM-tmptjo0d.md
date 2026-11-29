@@ -130,8 +130,8 @@ fail the sender ([CLAIM-361](CLAIM-361.md), [CLAIM-060](CLAIM-060.md)).
 
 ## Note of 2026-11-29: what holds it back
 
-It rests on CLAIM-tmphxx78, which is not held. Its distinctive step,
+It rests on [CLAIM-tmphxx78](CLAIM-tmphxx78.md), which is not held. Its distinctive step,
 that what the receiver does is constituted by the communication rather
-than caused by it (its second defeater, against CLAIM-283), has no
-argument on the record beyond A7's examples; only CLAIM-tmp4qs11,
+than caused by it (its second defeater, against [CLAIM-283](CLAIM-283.md)), has no
+argument on the record beyond A7's examples; only [CLAIM-tmp4qs11](CLAIM-tmp4qs11.md),
 itself Proposed, argues from it.

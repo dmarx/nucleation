@@ -46,7 +46,7 @@ summary: >-
   is negotiation ([CLAIM-440](CLAIM-440.md)); not the three structures set side by side,
   or the consequence for taste. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-438 CLAIM-440 CLAIM-tmpaqezl TERM-104 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-438 CLAIM-440 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmp16lc7: An evaluative ordering need not potentiate activity, so taste and affect are different structures
 

@@ -49,7 +49,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Explain Questions Answer
   Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-162 CLAIM-446 THEORY-494 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-162 THEORY-494 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpprff7: Gluttony is reproductive pursuit that outruns countervailing concerns
 

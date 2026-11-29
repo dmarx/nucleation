@@ -92,6 +92,6 @@ coincide; the claim is only that they need not.
 ## Note of 2026-11-29: what holds it back
 
 Promoting it makes due a concession in the owner's alternative D
-(CLAIM-tmps1h34): its clause "a grant is the claim's uptake" would
+([CLAIM-tmps1h34](CLAIM-tmps1h34.md)): its clause "a grant is the claim's uptake" would
 become "one kind of the claim's uptake". That revision of the owner's
 proposal is not yet ruled, and no held entry argues from this claim.

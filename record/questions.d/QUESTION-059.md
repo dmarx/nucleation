@@ -38,7 +38,6 @@ summary: >-
 presupposes:
 - QUESTION-tmpjemvb
 ---
-<!-- inactive-ok-file: CLAIM-039 — Proposed; the organizational-affect claim this question bears on, its line reopened on 2026-10-23 -->
 
 # QUESTION-059: Does a state that meets a functional characterization of affect thereby have to be felt, or does feeling need a mechanism, such as a body acting on the neurons that map it, that an organization lacks?
 

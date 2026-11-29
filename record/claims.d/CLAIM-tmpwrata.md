@@ -35,7 +35,7 @@ summary: >-
   last clause of [CLAIM-tmppiv05](CLAIM-tmppiv05.md) only, and names the distinction A26 §9
   draws between ecological and developmental affective reorganization. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmp85bhw CLAIM-tmpaqezl CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmp85bhw CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpwrata: A feed's prospective encounters are an affective environment, not yet affect
 
@@ -77,10 +77,9 @@ a separate question".
 
 ## Note of 2026-11-29: what holds it back
 
-<!-- inactive-ok-file: CLAIM-tmppiv05 — Proposed, Open or new; cited in the note of 2026-11-29 -->
 
-Whether it objects to CLAIM-tmppiv05 at all turns on what the owner meant
+Whether it objects to [CLAIM-tmppiv05](CLAIM-tmppiv05.md) at all turns on what the owner meant
 by "affect of this network" at U14: if the affective environment, the two
-agree and CLAIM-tmppiv05's last clause can be narrowed to say so; if affect
-in CLAIM-tmpaqezl's action-readiness sense, the response K is needed. The
+agree and [CLAIM-tmppiv05](CLAIM-tmppiv05.md)'s last clause can be narrowed to say so; if affect
+in [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md)'s action-readiness sense, the response K is needed. The
 owner has not said which.

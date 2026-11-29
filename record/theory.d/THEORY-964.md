@@ -70,7 +70,6 @@ summary: >-
   or finite-horizon constants, and its adversarial half excludes
   degenerate games.
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim whose example is classified here, nothing here rests on it -->
 # THEORY-964: Partial monitoring has four regret rates
 
 ## Source

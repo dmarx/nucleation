@@ -105,6 +105,6 @@ space and is left in the curation entry.
 No entry argues from it, and the owner's U13 ("I'm not confident I agree
 with all of the distinctions you're drawing here") and U14's
 simplification, in which a curator differs from other nodes only by having
-more influence (CLAIM-tmppiv05), stand unanswered against dividing that
+more influence ([CLAIM-tmppiv05](CLAIM-tmppiv05.md)), stand unanswered against dividing that
 influence five ways. A24 §10's revision to five kinds of effect on one
 network has not been put to the owner.

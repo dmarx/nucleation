@@ -202,4 +202,4 @@ show where trade-offs begin.
 
 ## Note of 2026-11-29: what holds it back
 
-Veit 2023, where the thesis is argued, is unread; NOTE-187 reads only the reply, which presupposes it. The record holds no comparative result placing motivational trade-offs where, and only where, other marks of felt valence appear; LIT-1466 gives one species at one cost.
+Veit 2023, where the thesis is argued, is unread; [NOTE-187](../notes.d/NOTE-187.md) reads only the reply, which presupposes it. The record holds no comparative result placing motivational trade-offs where, and only where, other marks of felt valence appear; [LIT-1466](../literature.d/LIT-1466.md) gives one species at one cost.

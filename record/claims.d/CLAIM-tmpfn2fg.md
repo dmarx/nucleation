@@ -38,7 +38,7 @@ summary: >-
   appraisal". The assistant's [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows the weak form is met by any
   positive appraisal of an adequate encounter.
 ---
-<!-- inactive-ok-file: CLAIM-tmpe612x CLAIM-tmpndl8b TERM-tmpauo0b — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmpndl8b TERM-tmpauo0b — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpfn2fg: Forming a positive appraisal takes the capacity to impose a partial ordering
 
@@ -86,4 +86,4 @@ evaluative orderings an organization is capable of forming?", held in
 
 ## Note of 2026-11-29: what holds it back
 
-It rests on CLAIM-tmpndl8b, which is Proposed. A16's graded obstruction detector, which orders encounters by severity without appraising any positively, is unanswered for the unrestricted ordering in the title; restricting it to an ordering within an adequacy class would answer it, and CLAIM-tmpe612x shows that form is met.
+It rests on [CLAIM-tmpndl8b](CLAIM-tmpndl8b.md), which is Proposed. A16's graded obstruction detector, which orders encounters by severity without appraising any positively, is unanswered for the unrestricted ordering in the title; restricting it to an ordering within an adequacy class would answer it, and [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows that form is met.

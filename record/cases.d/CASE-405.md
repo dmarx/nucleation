@@ -77,7 +77,7 @@ summary: >-
   well as by [CLAIM-432](../claims.d/CLAIM-432.md). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-431 CLAIM-432 CLAIM-039 — Proposed; the claims whose test this study runs -->
+<!-- inactive-ok-file: CLAIM-431 CLAIM-432 — Proposed; the claims whose test this study runs -->
 <!-- inactive-ok-file: THEORY-2304 CLAIM-1136 CLAIM-1169 CLAIM-1178 CLAIM-1113 — new, Proposed; the account used and the claims filed from this run -->
 
 # CASE-405: Corporate sanctions that ended

@@ -68,7 +68,7 @@ bears_on:
 - QUESTION-266
 - QUESTION-270
 ---
-<!-- inactive-ok-file: ARG-tmpa7yer CASE-tmphfm1y CLAIM-433 CLAIM-437 CLAIM-438 CLAIM-440 CLAIM-441 CLAIM-442 CLAIM-649 CLAIM-651 CLAIM-tmp16lc7 CLAIM-tmp3i4vb CLAIM-tmpa97fi CLAIM-tmpaqezl CLAIM-tmpb1jzc CLAIM-tmpdfz1y CLAIM-tmpe612x CLAIM-tmpfbglx CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpndl8b CLAIM-tmppqshj CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmpy0xlu SYNTHESIS-020 SYNTHESIS-021 TERM-tmpauo0b TERM-tmpgrg7u — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-tmpa7yer CASE-tmphfm1y CLAIM-433 CLAIM-437 CLAIM-438 CLAIM-440 CLAIM-441 CLAIM-442 CLAIM-649 CLAIM-651 CLAIM-tmp16lc7 CLAIM-tmp3i4vb CLAIM-tmpa97fi CLAIM-tmpb1jzc CLAIM-tmpdfz1y CLAIM-tmpfbglx CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpndl8b CLAIM-tmppqshj CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmpy0xlu SYNTHESIS-020 SYNTHESIS-021 TERM-tmpauo0b TERM-tmpgrg7u — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-tmp4fkt7: Pleasantness, positive appraisal and taste
 

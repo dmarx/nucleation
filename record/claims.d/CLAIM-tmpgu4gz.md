@@ -41,7 +41,7 @@ summary: >-
   deduplication effects." The linear algebra is standard; its use is A's.
   The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpkgomx CLAIM-tmptpeh3 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmptpeh3 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpgu4gz: Influence is content-relative and set by a propagation matrix, not by consumption or resharing volume
 

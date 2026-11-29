@@ -72,10 +72,9 @@ pathology where the grant runs one way.
 
 ## Note of 2026-11-29: what holds it back
 
-<!-- inactive-ok-file: CLAIM-tmps1h34 QUESTION-544 — Proposed, Open or new; cited in the note of 2026-11-29 -->
 
-It rests on CLAIM-tmps1h34, which is alternative D of the Open
-QUESTION-544 and still Proposed, and no entry argues from it. Its defeat
+It rests on [CLAIM-tmps1h34](CLAIM-tmps1h34.md), which is alternative D of the Open
+[QUESTION-544](../questions.d/QUESTION-544.md) and still Proposed, and no entry argues from it. Its defeat
 condition's first horn, a ranking computed from others' behaviour alone
 with the same uptake and effects as an appraisal-bearing recommendation, is
 untested on the record.

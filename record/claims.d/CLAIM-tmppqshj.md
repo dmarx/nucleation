@@ -108,4 +108,4 @@ record's account does not draw it, and it is the defeater above.
 
 ## Note of 2026-11-29: what holds it back
 
-Its reading rests on CLAIM-437's account of wanting and liking as saliences relative to pursuit and consummation, which is Proposed, and on A's CLAIM-tmpya3sx. The owner has not said whether U5's lever was meant to separate the two relations or the two curatorial effects, which is the question the claim answers (QUESTION-tmpwgvc2).
+Its reading rests on [CLAIM-437](CLAIM-437.md)'s account of wanting and liking as saliences relative to pursuit and consummation, which is Proposed, and on A's [CLAIM-tmpya3sx](CLAIM-tmpya3sx.md). The owner has not said whether U5's lever was meant to separate the two relations or the two curatorial effects, which is the question the claim answers ([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md)).

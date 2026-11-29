@@ -117,11 +117,11 @@ exists ([TERM-077](../terms.d/TERM-077.md)). Not the cyclic part of a Hodge deco
 be nonzero on an acyclic record ([CLAIM-434](CLAIM-434.md)).
 Every cycle lies within one strongly connected component of the win graph,
 since its options reach one another, and collapsing the components leaves an
-acyclic quotient (NOTE-1156). So nonintegrability is a fact about the
+acyclic quotient ([NOTE-1156](../notes.d/NOTE-1156.md)). So nonintegrability is a fact about the
 components, and its degree is theirs: no arc between components needs
 reversing. An ordinal potential over the components always exists one level
 up, but it orders sets of options, not the declared options, and is not a
-potential in TERM-077's sense.
+potential in [TERM-077](../terms.d/TERM-077.md)'s sense.
 
 **Three instabilities, not one.**
 
@@ -139,7 +139,7 @@ persistence in [TERM-078](../terms.d/TERM-078.md)'s sense: each window has a pot
 different orderings.
 Switching of control alone is not governance instability: Sato and
 Crutchfield's fixed learning rules switch control with no change of rule
-(THEORY-936, the note of 2026-10-24), and on this table that is realized
+([THEORY-936](../theory.d/THEORY-936.md), the note of 2026-10-24), and on this table that is realized
 collective nonintegrability, a fixed rule traversing a cycle. Where the
 state is not declared, the two rows cannot be told apart, and the claim
 does not apply.

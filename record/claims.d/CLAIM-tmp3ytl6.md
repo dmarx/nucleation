@@ -52,7 +52,6 @@ summary: >-
   it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the held regime set beside this one -->
 
 # CLAIM-tmp3ytl6: An affective regime can be held in place between levels
 

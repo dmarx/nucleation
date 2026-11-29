@@ -46,7 +46,7 @@ summary: >-
 complements:
 - CLAIM-tmpg35rg
 ---
-<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpkgomx CLAIM-tmptpeh3 CLAIM-tmpwrata TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmptpeh3 CLAIM-tmpwrata TERM-tmpe1umo — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmppiv05: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met
 
@@ -89,9 +89,9 @@ but not necessarily granted authority" ([TERM-103](../terms.d/TERM-103.md), [TER
 
 ## Note of 2026-11-29: what holds it back
 
-<!-- inactive-ok-file: TERM-tmpe1umo TERM-177 CLAIM-tmpwrata — Proposed, Open or new; cited in the note of 2026-11-29 -->
+<!-- inactive-ok-file: TERM-177 — Proposed, Open or new; cited in the note of 2026-11-29 -->
 
-It uses TERM-tmpe1umo, whose rivalry with TERM-177 is unruled. Its last
-clause stands against CLAIM-tmpwrata's objection, which the owner has not
+It uses [TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), whose rivalry with [TERM-177](../terms.d/TERM-177.md) is unruled. Its last
+clause stands against [CLAIM-tmpwrata](CLAIM-tmpwrata.md)'s objection, which the owner has not
 answered: whether "the affect of this network" meant the affective
 environment or affect in the action-readiness sense.

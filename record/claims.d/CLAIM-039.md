@@ -76,7 +76,7 @@ summary: >-
 uses:
 - TERM-094
 ---
-<!-- inactive-ok-file: CASE-405 CLAIM-431 CLAIM-432 — new or Proposed; the study filed by the lead run of 2026-11-23 and the claims it tests -->
+<!-- inactive-ok-file: CLAIM-431 CLAIM-432 — new or Proposed; the study filed by the lead run of 2026-11-23 and the claims it tests -->
 <!-- inactive-ok-file: CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
 <!-- inactive-ok-file: THEORY-2229 — Proposed; the reading of LEAD-112 cited in the note of 2026-11-22 -->
 
@@ -230,12 +230,12 @@ relation is written. The claim is unchanged.
 ## Note of 2026-11-29: Veit's identity does not reach this claim
 
 The note of 2026-10-29 asked for a showing that Veit's identity does not
-extend to action readiness. Veit's own text gives it (NOTE-187, pp. 10–12):
+extend to action readiness. Veit's own text gives it ([NOTE-187](../notes.d/NOTE-187.md), pp. 10–12):
 "Evaluation need not be of consciously experienced sensory states", and
 gastropods with rich evaluative capacities are withheld consciousness until
 high pathological complexity and motivational trade-offs are shown (C9). On
 his account, then, feeling is identical with a common currency under those
 conditions, not with evaluation or readiness as such, so the
-characterization this claim uses (TERM-094) does not import it. Whether an
-organization's currency regime would be felt is CLAIM-440's further step,
+characterization this claim uses ([TERM-094](../terms.d/TERM-094.md)) does not import it. Whether an
+organization's currency regime would be felt is [CLAIM-440](CLAIM-440.md)'s further step,
 which the record has not taken; it is not this claim's.

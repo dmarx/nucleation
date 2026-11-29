@@ -113,4 +113,4 @@ which pleasantness lacks.
 
 ## Note of 2026-11-29: what holds it back
 
-The owner's thesis, which CLAIM-tmpfn2fg and CLAIM-tmpofbt1 rest on, but its first part rests on CLAIM-649 and CLAIM-651, both Proposed and grounded on the stipulated CASE-240; it goes Active when they do.
+The owner's thesis, which [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) and [CLAIM-tmpofbt1](CLAIM-tmpofbt1.md) rest on, but its first part rests on [CLAIM-649](CLAIM-649.md) and [CLAIM-651](CLAIM-651.md), both Proposed and grounded on the stipulated [CASE-240](../cases.d/CASE-240.md); it goes Active when they do.

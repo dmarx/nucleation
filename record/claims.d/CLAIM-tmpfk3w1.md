@@ -98,4 +98,4 @@ the coupled model (a = 0.8, k = 0.25) and independent members with no
 coupling (a = 1.05, k = 0) agree to within 1e-15 at every step and settle
 at 0.372. Withdrawal of the drive cannot tell coupling from a retained
 individual disposition; only interventions on the couplings can
-(CASE-333).
+([CASE-333](../cases.d/CASE-333.md)).

@@ -90,5 +90,5 @@ reading is A's and no measure on the record tests it.
 No entry argues from it and the owner has not adopted A's reading. It
 names no defeater, and no measure on the record separates
 compassionate concern from instrumental concern in a person.
-DISTINCTION-tmpjofn1, which is Proposed, is the nearest held
+[DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md), which is Proposed, is the nearest held
 distinction.

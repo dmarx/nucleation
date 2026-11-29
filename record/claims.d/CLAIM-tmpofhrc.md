@@ -54,7 +54,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-039 CLAIM-tmps1h34 CLAIM-439 TERM-104 — Proposed; the held entries this claim rests on or is set beside -->
+<!-- inactive-ok-file: CLAIM-tmps1h34 CLAIM-439 — Proposed; the held entries this claim rests on or is set beside -->
 <!-- inactive-ok-file: CASE-tmpl7s4k — filed from the same exchange, Proposed -->
 
 # CLAIM-tmpofhrc: Affective communication can be consequential without phenomenal uptake

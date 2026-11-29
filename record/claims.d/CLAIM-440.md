@@ -136,14 +136,14 @@ summary: >-
   read through Frijda's marks of control precedence, the kind of ordering
   fixed as one over the system's own states, and five consequences drawn.
 ---
-<!-- inactive-ok-file: CLAIM-tmpe612x CLAIM-tmpfn2fg — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmpfn2fg — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 CASE-330 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
 <!-- inactive-ok-file: CLAIM-433 — Proposed; the reply filed with this batch, cited as open -->
 <!-- inactive-ok-file: LIT-1433 — Unavailable, unread; Moors 2022, named as the book the novelty claim must be checked against -->
 <!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the objection and reading filed with this batch, cited as open -->
 <!-- inactive-ok-file: LIT-1441 LIT-1453 LIT-1456 LIT-1445 — Unavailable or Deferred, unread; the papers that state the accounts read here through later work by the same authors, and the one to read next -->
-<!-- inactive-ok-file: CLAIM-039 THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
+<!-- inactive-ok-file: THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
 <!-- ref::uses-file: TERM-094 — Frijda's appraisal "eliciting action readiness with control precedence", read as a claim to authority over action, is TERM-094's sense -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
 <!-- inactive-ok-file: CASE-366 — new on 2026-11-22; the executed-study agenda model bearing on part 3, cited in the note of 2026-11-22 -->
@@ -505,13 +505,13 @@ owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the cla
 
 ## Note of 2026-11-29: what holds it back
 
-Three objections are unanswered: CLAIM-441's flow case, which presses
-through exits 1, 2 and 4 now that CLAIM-872 has removed exit 3; CLAIM-468,
-which holds clause 3 open for both signs, CLAIM-505's reply being Proposed;
-and the owner's CLAIM-tmphyvh3, which holds that consequence 1's "undefined"
+Three objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, which presses
+through exits 1, 2 and 4 now that [CLAIM-872](CLAIM-872.md) has removed exit 3; [CLAIM-468](CLAIM-468.md),
+which holds clause 3 open for both signs, [CLAIM-505](CLAIM-505.md)'s reply being Proposed;
+and the owner's [CLAIM-tmphyvh3](CLAIM-tmphyvh3.md), which holds that consequence 1's "undefined"
 should read "unobserved" where the rankings disagree on a pair the window
-did not present, neither conceded nor answered. Its term TERM-076 is
+did not present, neither conceded nor answered. Its term [TERM-076](../terms.d/TERM-076.md) is
 Proposed on the same three. The note of 2026-10-30 named the premise
-CLAIM-039 as held by THEORY-101's identification of valence with a felt
-state; CLAIM-039 goes Active at this review, so that no longer holds the
+[CLAIM-039](CLAIM-039.md) as held by [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt
+state; [CLAIM-039](CLAIM-039.md) goes Active at this review, so that no longer holds the
 claim back.

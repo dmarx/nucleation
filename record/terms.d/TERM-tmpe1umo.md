@@ -72,11 +72,10 @@ other."
 
 ## Note of 2026-11-29: what holds it back
 
-<!-- inactive-ok-file: TERM-177 CLAIM-1302 CLAIM-1321 CLAIM-1344 TERM-tmpcxbrk — Proposed, Open or new; cited in the note of 2026-11-29 -->
 
-It rivals TERM-177, which is not Superseded, and CLAIM-1302, CLAIM-1321
-and CLAIM-1344 still use TERM-177's sense, in which a feed keeps why each
+It rivals [TERM-177](TERM-177.md), which is not Superseded, and [CLAIM-1302](../claims.d/CLAIM-1302.md), [CLAIM-1321](../claims.d/CLAIM-1321.md)
+and [CLAIM-1344](../claims.d/CLAIM-1344.md) still use [TERM-177](TERM-177.md)'s sense, in which a feed keeps why each
 item entered it ("A feed's memory is provenance, not cache"). The owner's
 U17 favours this term; the missing step is the ruling that supersedes
-TERM-177 and restates those three claims in TERM-tmpcxbrk where they need
+[TERM-177](TERM-177.md) and restates those three claims in [TERM-tmpcxbrk](TERM-tmpcxbrk.md) where they need
 the why.

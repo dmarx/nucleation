@@ -72,9 +72,9 @@ contingent on the organization of the receiving level."
 
 ## Note of 2026-11-29: what holds it back
 
-Its definition carries CLAIM-tmphxx78's thesis, that affect is not
+Its definition carries [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)'s thesis, that affect is not
 inherited across levels ("each transition between levels is a fresh
 question of constitution"), and that claim is not held. Its one user,
-CLAIM-tmp7i837, writes "composite affect" rather than this term. It
-goes Active when CLAIM-tmphxx78 does and CLAIM-tmp7i837 names the term
+[CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md), writes "composite affect" rather than this term. It
+goes Active when [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md) does and [CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md) names the term
 at its point of use.

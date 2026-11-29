@@ -31,7 +31,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpic0m1 CLAIM-tmphyvh3 CLAIM-tmpzzeqo — new; the claims this lead would ground -->
-<!-- inactive-ok-file: CLAIM-918 CLAIM-446 SYNTHESIS-050 SYNTHESIS-087 — Proposed; the formal results it would draw on -->
+<!-- inactive-ok-file: CLAIM-918 SYNTHESIS-050 SYNTHESIS-087 — Proposed; the formal results it would draw on -->
 
 # LEAD-tmpuszbx: Formalize the will-organization as the state of the grant scheme
 

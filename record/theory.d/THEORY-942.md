@@ -67,7 +67,6 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
-<!-- inactive-ok-file: CLAIM-451 — Proposed; named in prose, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-1233 — Proposed; the converse half of Theorem 2.4.24, which extends this entry -->
 
 # THEORY-942: Infinite-intensity α-Rank tracks sink components

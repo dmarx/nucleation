@@ -89,5 +89,5 @@ the member's concern, whether or not the concern is justified.
 Its selection clause has no result on the record: no case or model
 shows a whole that scores interruptions by their coordination cost
 missing problems its members could see, which is the comparison its
-second defeater names. CLAIM-tmpj8qhk, whose selection it explains, is
+second defeater names. [CLAIM-tmpj8qhk](CLAIM-tmpj8qhk.md), whose selection it explains, is
 Proposed, and no held entry argues from it.

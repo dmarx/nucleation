@@ -193,8 +193,8 @@ holds; the claim is unchanged.
 
 ## Note of 2026-11-29: what holds it back
 
-Its premise CLAIM-162, that in flow nothing is contested, is Proposed. With
-exit 3 removed by CLAIM-872, the objection stands or falls on exits 1 and 2:
+Its premise [CLAIM-162](CLAIM-162.md), that in flow nothing is contested, is Proposed. With
+exit 3 removed by [CLAIM-872](CLAIM-872.md), the objection stands or falls on exits 1 and 2:
 no measure separating intrinsic pleasantness from goal conduciveness in flow
 is on the record, and no conflict record of a flow episode shows whether its
 pairs are contested and settled locally.

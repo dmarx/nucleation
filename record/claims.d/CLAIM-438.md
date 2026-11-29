@@ -158,4 +158,4 @@ A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's 
 
 ## Note of 2026-11-29: what holds it back
 
-The record argues from this counter (CLAIM-433 is its revision and CLAIM-tmp16lc7 rests on it), but its evidence is still only the two Berridge reviews (THEORY-893, THEORY-895), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when THEORY-893 and THEORY-895 do.
+The record argues from this counter ([CLAIM-433](CLAIM-433.md) is its revision and [CLAIM-tmp16lc7](CLAIM-tmp16lc7.md) rests on it), but its evidence is still only the two Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) do.

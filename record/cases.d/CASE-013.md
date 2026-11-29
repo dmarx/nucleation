@@ -19,7 +19,6 @@ summary: >-
 illustrates:
 - CLAIM-261
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 <!-- inactive-ok-file: ARG-005 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
 
 # CASE-013: The reluctant writer
