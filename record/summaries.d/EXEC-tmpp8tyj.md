@@ -17,8 +17,8 @@ bears_on:
 - QUESTION-053
 ---
 <!-- inactive-ok-file: CLAIM-439 TERM-082 CLAIM-tmpkh2wh — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
-<!-- inactive-ok-file: CLAIM-039 CLAIM-440 CLAIM-438 CLAIM-tmphxx78 CLAIM-tmptjo0d CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmptme3r CLAIM-tmpwrata CLAIM-tmpoj45s CLAIM-437 CLAIM-tmppiv05 CLAIM-tmpaqezl CLAIM-446 CASE-405 — Proposed; the claims the summary reports, cited where it reports them -->
-<!-- inactive-ok-file: TERM-076 TERM-104 TERM-tmpumegn TERM-tmp06pwe TERM-tmpirhuh TERM-tmpu7s9n TERM-tmpecif9 TERM-tmpe1umo TERM-tmpxp9gg — Proposed; the record's terms the summary is stated in, cited at first use -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-438 CLAIM-tmphxx78 CLAIM-tmptjo0d CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmptme3r CLAIM-tmpwrata CLAIM-tmpoj45s CLAIM-437 CLAIM-tmppiv05 — Proposed; the claims the summary reports, cited where it reports them -->
+<!-- inactive-ok-file: TERM-076 TERM-tmpumegn TERM-tmp06pwe TERM-tmpirhuh TERM-tmpu7s9n TERM-tmpecif9 TERM-tmpxp9gg — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
 
 # EXEC-tmpp8tyj: Organizational affect
