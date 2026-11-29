@@ -35,10 +35,10 @@ summary: >-
   request of 2026-11-29: "operationalize recommendations from that line
   of inquiry as style guideline items", then "let's persist these
   recommendations as CLAIMs". It is the converse of the mechanism it
-  rests on, and the style rule in ADR-tmp8zqli applies it to the
+  rests on, and the style rule in [ADR-tmp8zqli](../decisions.d/ADR-tmp8zqli.md) applies it to the
   assistant's own writing.
 ---
-<!-- inactive-ok-file: CLAIM-tmpvxrj1 CLAIM-tmp8fc82 CLAIM-tmpcv6i6 ADR-tmp8zqli — Proposed; the mechanism this rests on and the decision that applies it -->
+<!-- inactive-ok-file: ADR-tmp8zqli — Proposed; the mechanism this rests on and the decision that applies it -->
 
 # CLAIM-tmpqnmo4: Performed affect and praise are the cheapest approval signals an assistant can supply
 

@@ -33,10 +33,10 @@ summary: >-
   request of 2026-11-29: "operationalize recommendations from that line
   of inquiry as style guideline items", then "let's persist these
   recommendations as CLAIMs". It is the converse of the mechanism it
-  rests on, and the style rule in ADR-tmp1g3hs applies it to the
+  rests on, and the style rule in [ADR-tmp1g3hs](../decisions.d/ADR-tmp1g3hs.md) applies it to the
   assistant's own writing.
 ---
-<!-- inactive-ok-file: CLAIM-tmpj9yt0 CLAIM-tmpv6eti ADR-tmp1g3hs — Proposed; the mechanism this rests on and the decision that applies it -->
+<!-- inactive-ok-file: ADR-tmp1g3hs — Proposed; the mechanism this rests on and the decision that applies it -->
 
 # CLAIM-tmpdjib7: Restating an idea in held terms breaks the dyad's reconstruction toward the user's frame
 

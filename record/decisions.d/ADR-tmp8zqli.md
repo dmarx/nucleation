@@ -74,7 +74,7 @@ of its gamed-evaluators line, and the assistant is inside it:
 The record states the rule's reasoning as a claim of its own:
 performed affect and praise are the cheapest approval signals an assistant
 can supply, and assessment with its reason gives approval only grounds the
-user can check (CLAIM-tmpqnmo4).
+user can check ([CLAIM-tmpqnmo4](../claims.d/CLAIM-tmpqnmo4.md)).
 
 They also cost the record directly. An exclamation carries no
 information, and praise of an idea reads as evidence for it, when it is
