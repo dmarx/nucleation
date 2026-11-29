@@ -108,3 +108,19 @@ can also occasion development without first producing frustration."
   A17 §12: "A simulated collective developing a useful instrumental
   subgoal is not by itself evidence that it has constituted a new purpose
   in the stronger sense." [LEAD-tmpicg4k](../leads.d/LEAD-tmpicg4k.md) is its test.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §13
+
+<!-- inactive-ok-file: CLAIM-440 — Proposed or new; cited in the note of 2026-11-28 -->
+
+A22 gives the taste instance with a construction: three communities with
+coherent orderings X ≻ Y ≻ Z, Y ≻ Z ≻ X and Z ≻ X ≻ Y, equal votes, and a
+pairwise majority that cycles (correct; no ordinal potential, [TERM-077](../terms.d/TERM-077.md)). The
+higher-scale curator may impose an ordering, keep several, rotate attention
+or develop new distinctions; "The choice of response is an act of
+governance", and "The resulting collective taste is not necessarily
+something that was already present in the members and simply needed to be
+aggregated." That is this claim with taste for purpose, and [CLAIM-440](CLAIM-440.md)'s
+negotiation admitting no ordering; no new entry. A24 §10 keeps it "as a
+hypothesis about organizational individuation, not as something established
+by network structure".

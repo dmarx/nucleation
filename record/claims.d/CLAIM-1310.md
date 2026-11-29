@@ -143,3 +143,16 @@ with more than one dimension ([LEAD-260](../leads.d/LEAD-260.md)).
 <!-- inactive-ok-file: CASE-tmpaqihm CLAIM-tmpyk6bi — Proposed; filed from the exchange of 2026-11-26 -->
 
 A21 §5 proposes "A minimal dynamical model of axiological nucleation" ([CASE-tmpaqihm](../cases.d/CASE-tmpaqihm.md)): competence and motivational significance growing each other, with temporary support s(t). A21 notes the model has "a coupling threshold, not a finite-amplitude nucleation threshold". In this claim's terms it has only the two regimes outside the bistable window: past a spinodal when αβ > μν, where "no seed is needed", and no maintained state otherwise. [CLAIM-tmpyk6bi](CLAIM-tmpyk6bi.md) (the assistant's, checked) shows the support then decides nothing, and that making valuation grow sigmoidally in competence opens a window like this claim's: a stable zero and a stable interest separated by an unstable state, a critical support that falls with duration while the total support needed rises (0.0377 at duration 1, total 0.0645 at duration 20, in the stated parameters), as in this claim's table. Bearing: a parallel in two variables; the threshold this claim derives for the one-variable fold is what a transient-support reading of interest development needs. No change of status or statement.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §2
+
+<!-- inactive-ok-file: CLAIM-tmphyfuk CLAIM-tmprmqsf — Proposed or new; cited in the note of 2026-11-28 -->
+
+A28 proposes making this model's forcing endogenous to a network of feeds,
+m_i(t) = r_i p_i(M, t), so that the feed dynamics fix the forcing and the
+fold the response, and draws the consequence that virality does not measure
+what a seed nucleates. Filed as A's [CLAIM-tmphyfuk](CLAIM-tmphyfuk.md), which rests on this
+claim and leaves untouched its point that the model "expresses the
+environment's receptivity but not which organization a seed nucleates". The
+same fold is the assistant's reading of A31's reinforcement model of
+addiction ([CLAIM-tmprmqsf](CLAIM-tmprmqsf.md)).

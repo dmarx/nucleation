@@ -11,7 +11,7 @@ statement: >-
   party, without deception, coercion or any unreasonable choice by the
   party, and an institution can come to run on what it so avoids paying,
   with the burden falling hardest on its most conscientious members
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-11-16'
@@ -71,6 +71,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 abstract, §4 (ADR-147). No
     change of title or status.
+- version: 11
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §§13-14 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) prices the claim's burden by
+    stage of correction and adds a depletion hypothesis, filed as
+    CLAIM-tmp8yofo, which rests on this claim. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -132,6 +139,7 @@ summary: >-
 <!-- inactive-ok-file: TERM-127 CASE-288 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-690 TERM-123 — Proposed; the record's dependence and exploitation entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-tmp8yofo CLAIM-tmp1h9gx — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-713: Moral commitment is an exploitable resource
 
@@ -305,3 +313,17 @@ Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory
 The summary says A13 §4 "draws on Robillard and Strawser's 'moral exploitation' as A relays it". That stays unverified: Outsourcing Duty ([LIT-2692](../literature.d/LIT-2692.md)) is Unavailable and Robillard's dissertation ([LIT-2682](../literature.d/LIT-2682.md)) Unfetched. The publisher's description of the book ("wrongfully exploited by being made to shoulder an excessive amount of moral weight") and the dissertation's abstract ("exploited by being made to shoulder additional moral burdens") are consistent with A's relay, no more.
 
 No status changes.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §13 cites this claim for "an organization can come to rely upon the
+conscientiousness of constituents to perform corrective work that the
+organization itself does not adequately resource", and divides the burden
+into four, primary, epistemic, contestation and corrective, all of which a
+whole can place on one member. §14 adds a hypothesis: the repeated
+displacement "may deplete the capacities upon which the organization relies
+for self-correction", as the most conscientious withdraw, adapt or leave.
+Both are [CLAIM-tmp8yofo](CLAIM-tmp8yofo.md), A's, which rests on this claim. A20 adds no evidence
+for this claim; it extends its consequence from the member to the
+organization. The cross-level form, a whole fluent because its parts bear
+the cost, is [CLAIM-tmp1h9gx](CLAIM-tmp1h9gx.md).

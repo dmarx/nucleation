@@ -89,3 +89,23 @@ further and says where a luria record keeps each part.
 Not that the history must be append-only in a luria record, which rewrites
 its entries to stay true and leaves the history of what was written to git
 ([LU-DP-017](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-17)).
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U14–A29
+
+<!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpcxbrk TERM-tmpe1umo — Proposed or new; cited in the note of 2026-11-28 -->
+
+The owner, at U17
+(https://chatgpt.com/share/6b0b4302-d914-83ea-a591-77a10c9f6ff2):
+"CLAIM-1302 is describing a feed with additional specific structure. a
+"feed" is just a cache, we should come up with a new term the structure
+claim-1302 is describing. the main property of a feed is just its memory.
+maybe we could use the term "record" here". The owner's U14 had used "feed"
+for a cache of what a position has received, and A28 §1 first read this
+claim as describing a second function of one feed ("Feed as cache | Feed as
+memory"). U17 makes them two things: the feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) and the record
+([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)), bound by [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). On that reading this claim's
+content survives as a claim about records, and A29 proposes the retitle
+"Curatorial records preserve the provenance of selection". Neither the title
+nor the status is changed here; restating the claim in the new term, and
+whether "not cache" then still says anything about feeds, is the owner's
+call.

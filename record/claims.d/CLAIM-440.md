@@ -125,6 +125,7 @@ summary: >-
   read through Frijda's marks of control precedence, the kind of ordering
   fixed as one over the system's own states, and five consequences drawn.
 ---
+<!-- inactive-ok-file: CLAIM-tmpe612x CLAIM-tmpfn2fg — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 CASE-330 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
 <!-- inactive-ok-file: CLAIM-433 — Proposed; the reply filed with this batch, cited as open -->
@@ -474,3 +475,19 @@ held fixed at a Condorcet cycle, changing the admission rule alone changes which
 option the record ranks top; a chair can install any of the three. The run is
 entirely ordinal on the record of wins, so the Hodge direction this claim keeps
 for margins is not exercised. No status changes.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U9–A16 (the assistant's)
+
+A16 §4 holds that an ordering is not yet positive appraisal: "x ≻ y ≻ z...
+is consistent with all three being unpleasant", so positive appraisal needs
+a neutral reference encounter, and "the organizational origin of this
+reference condition becomes an interesting theoretical problem in its own
+right". This claim already has a reference: valence's sign is whether the
+organization runs ahead of or behind a reference course along the
+potential ordering. That answers A16's problem for goal-conduciveness
+valence only. For pleasantness, which [CLAIM-433](CLAIM-433.md) keeps apart, the record
+has no reference yet; A18 §7 proposes matched encounters independently
+assessed as neutral ([LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md)). The assistant's [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows that,
+with a neutral reference inside the acceptable region, any positive
+appraisal of an acceptable encounter already orders that region, as the
+owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the claim is unchanged.

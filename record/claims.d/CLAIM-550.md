@@ -13,7 +13,7 @@ statement: >-
   different tolerances across contexts through baseline and gain, a negative
   tolerance marks activation driven by something other than the discrepancy,
   and raising a threshold enlarges tolerance without relieving any demand
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -33,6 +33,10 @@ history:
     'CLAIM-538 gives per-overlap tolerances δ_e. Both take
     tolerances as given. This claim gives one way they can arise'.
     complements adds no line (ADR-085). No other change.
+- version: 4
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U9–A14, U10–A16. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -154,3 +158,9 @@ depends on κ. If α_i < 0 the inequality reverses.
   threshold "might reduce false alarms, while also preventing appropriate
   emergency responses."
 - Anything about how baseline and gain are measured in persons.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U9–A14, U10–A16
+
+<!-- inactive-ok-file: CASE-tmpwq77a CLAIM-tmp0978f CLAIM-tmpq93ug — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+Two turns of the exchange (ChatGPT) apply this claim's threshold to speaking up. A14 §5: P(m_i→j | c) = σ(κ[z_i − θ_ij(c)]), with "Psychological safety could be one determinant of the communication threshold, although not its only determinant". A16 §15 makes the threshold depend on anticipated risk and expected impact, θ_ij = θ_i⁰ + λ_i r_ij − μ_i e_ij, with r and e learned from responses, "This follows the form of CLAIM-550". The application is faithful. The model it yields is [CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md); run, it shows a transient lag after reform and no lasting one ([CLAIM-tmpq93ug](CLAIM-tmpq93ug.md)). This claim's last clause, that raising a threshold "enlarges tolerance without relieving any demand", is the form of the exchange's point that suppressed reports are not resolved problems ([CLAIM-tmp0978f](CLAIM-tmp0978f.md)). The reading is the assistant's (Claude, in this session). No status change.

@@ -11,7 +11,7 @@ statement: >-
   what was learned, so that a coordination system should remove the
   interruptions that rediscover what was settled while keeping those that
   expose an unaddressed objection or an inadequate premise
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -23,6 +23,13 @@ history:
     kinds of interruption can be sorted in advance without showing that
     they cannot be. Its complements CLAIM-710 and CLAIM-711 stay Proposed
     and are not premises.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §3 and A22 §8 of the exchange 'Hyper Palatable
+    Foods Explained' (ChatGPT, 2026-11-28) apply the claim to the
+    affective selection of interruptions and to addiction (CLAIM-
+    tmpj8qhk, CLAIM-tmphf51l). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -66,6 +73,7 @@ summary: >-
   2026-11-22); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-710 CLAIM-711 CLAIM-162 CLAIM-181 — Proposed; neighbours and the claim filed beside this one -->
+<!-- inactive-ok-file: CLAIM-tmpj8qhk CLAIM-tmphf51l CLAIM-tmpcyu83 TERM-tmpjsjd1 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1075: Flow-regulation, not flow, is the achievement
 
@@ -126,3 +134,24 @@ sorting fails where an objection is held under another name, which is the
 case step 2 of the read-and-file skill exists for. The wording of this
 paragraph is the assistant's (Claude, in this session); adopting it is the
 owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12–U13 and A20, A22
+
+Two applications, both A's and Proposed, both citing this claim correctly.
+
+- **A20 §3**: a reward regime that favours uninterrupted productivity
+  "may penalize precisely the communications that would reveal when
+  interruption is warranted", so that fluency becomes self-immunizing, and
+  psychological safety "can protect the organizational interruptibility
+  required for adaptive flow-regulation" ([CLAIM-tmpj8qhk](CLAIM-tmpj8qhk.md), which rests on
+  this claim). A20 §4 adds that what the whole counts as an interruption
+  may be a member's attempt at regulation ([CLAIM-tmpcyu83](CLAIM-tmpcyu83.md)). A20's name for
+  flow that keeps its members' capacity to interrupt it is contestable
+  fluency ([TERM-tmpjsjd1](../terms.d/TERM-tmpjsjd1.md)).
+- **A22 §8**, on addiction: "The capacity to enter an absorbed state is
+  different from the capacity to regulate entry, persistence, interruption
+  and recovery. Addiction may involve an impairment of the latter even when
+  the former remains highly developed" ([CLAIM-tmphf51l](CLAIM-tmphf51l.md)).
+
+Both carry the claim's distinction beyond inquiry, to organizations and to
+persons; neither is evidence for it.

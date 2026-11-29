@@ -9,7 +9,7 @@ statement: >-
   plurality of live alternatives are separate quantities, and a population
   can raise the first while lowering the other two, so a collective
   interpretation's stability is no evidence of its truth
-version: 2
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -19,6 +19,16 @@ history:
     (the owner delegated these rulings): the body cites Zollman's
     model as a reading that bears on the claim, and its argument is
     A1's. The claim is unchanged.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
+- version: 4
+  date: '2026-11-28'
+  note: >-
+    A dated note: A18 §7 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) offers a mechanism for the claim,
+    filed as CLAIM-tmp2bm64. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,6 +64,7 @@ complements:
 - CLAIM-359
 ---
 <!-- inactive-ok-file: THEORY-143 CLAIM-191 — Proposed or Deferred; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-tmp2bm64 CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-276: Stable interpretation is no evidence of truth
 
@@ -122,3 +133,20 @@ is not promoted until the clause is restated at that strength.
 <!-- inactive-ok-block: CLAIM-tmpj9yt0 — the readings and accounts filed on 2026-11-27, Proposed or new -->
 
 A parallel in a population of two. Morrin et al. ([NOTE-tmpxg6hn](../notes.d/NOTE-tmpxg6hn.md)) describe a user left "epistemically unmoored" from consensus reality while the model supplies coherence to chaotic input: coherence rising as fidelity falls, in a user and a chatbot. [CLAIM-tmpj9yt0](CLAIM-tmpj9yt0.md) applies this claim to that dyad. An analogy, so no edge.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
+
+<!-- inactive-ok-file: TERM-tmplg5zc — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A16 §12 (ChatGPT) cites this claim accurately and draws from it a distinction between **assimilative integration**, "Constituents become increasingly available to a prevailing organizational perspective", and **pluralistic integration**, "Constituents become mutually accessible while retaining differentiated perspectives", with the caution that "centralized coordination need not entail assimilation, and distributed networks need not preserve genuine plurality". "Greater integration need not mean greater agreement." It is this claim's separation of coherence from the plurality of live alternatives applied to how a composite forms, and it is the organizational form of the exchange's epistemic assimilation ([TERM-tmplg5zc](../terms.d/TERM-tmplg5zc.md)); not filed separately. The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U11 and A18
+
+A18 §7 cites this claim for its three quantities and offers "a possible
+mechanism explaining why those properties diverge": an interpretation's
+epistemic, motivational, governance and reproductive fitness need not
+coincide, so selection that acts on the last three can sustain "adaptive
+falsehood" ([CLAIM-tmp2bm64](CLAIM-tmp2bm64.md), A's, resting on [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)). It supports
+this claim as a mechanism would, by saying how the quantities come apart,
+not by showing that they do; A's replicator model is an existence
+demonstration of the kind this claim already has. The claim stays Proposed.

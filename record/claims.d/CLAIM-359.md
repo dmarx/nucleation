@@ -12,7 +12,7 @@ statement: >-
   and where they do security and self-governance trade off, while others,
   such as audits independent of the audited that protect dissent, serve
   both, so the two are distinct achievements and not opposed ones
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-29'
@@ -48,6 +48,10 @@ history:
   note: >-
     A dated note added: LEAD-180's run of CASE-108, which
     illustrates the claim. The claim is unchanged.
+- version: 6
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U9–A14. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -327,3 +331,9 @@ trade-off moved only with evidence independent of the proposals ([CLAIM-1194](CL
 and compromise of that evidence relocated it ([CLAIM-1077](CLAIM-1077.md)). Whether the
 adaptive arm moved it under compromise is filed as two readings, [CLAIM-1091](CLAIM-1091.md)
 and [CLAIM-1018](CLAIM-1018.md). Nothing meets the defeat condition. The claim is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U9–A14
+
+<!-- inactive-ok-file: CLAIM-tmpt6543 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A14 §10 (ChatGPT) cites this claim, [CASE-108](../cases.d/CASE-108.md) and [NOTE-1404](../notes.d/NOTE-1404.md) accurately and restates the tension as "analogous to immunity and autoimmunity", from "Insufficient safeguards: Manipulation and authority capture" to "Independent, revisable safeguards: Protection combined with corrective capacity". It adds a condition this claim implies and does not state: "Psychological safety does not require indiscriminately trusting or empowering all contributions. It requires distinguishing the interpersonal treatment of the contributor from the evaluation of the contribution", that is, [CLAIM-349](CLAIM-349.md)'s access kept with authority conditional on evidence, applied to the contributor. A16 §13 draws from the same point that independent recourse is part of self-governance where the authority challenged controls the challenger's safety ([CLAIM-tmpt6543](CLAIM-tmpt6543.md)). A14 §14 proposes extending [CASE-108](../cases.d/CASE-108.md) "to distinguish adversarial contributions from legitimate dissent" (in [LEAD-tmpc2oso](../leads.d/LEAD-tmpc2oso.md)). The reading is the assistant's (Claude, in this session). No status change.

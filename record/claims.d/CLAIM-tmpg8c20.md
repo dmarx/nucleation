@@ -89,3 +89,15 @@ legible to them are the ones that drop out.
 That every low-load form loses something. Some conversions only remove
 extraneous load. The loss comes when the conversion drops the distinction
 itself.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5
+
+<!-- inactive-ok-file: CLAIM-tmpf63mn — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+A neighbour, in the owner's voice. The owner's U3 holds that LLM-written
+code "passes the burden of ensuring the problem was actually solved to the
+code reviewer" ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)). This claim allocates the cost of making
+work legible between writer and reader; the owner's allocates the cost
+of establishing that it is adequate, which a writer can leave unpaid while
+the work stays legible. The two complement each other: a bounded reader
+pays both, and admits what is cheap on both.

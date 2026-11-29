@@ -73,3 +73,16 @@ pages `luria index` generates from the sources, which hold no hand-written
 file and keep no history of their own. What the owner's word adds is the
 memory, and what the memory must keep is [CLAIM-1302](../claims.d/CLAIM-1302.md) (A's) and
 [CLAIM-1321](../claims.d/CLAIM-1321.md) (the assistant's).
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U14, U17, A29
+
+<!-- inactive-ok-file: DISTINCTION-tmpz91qv TERM-tmpcxbrk TERM-tmpe1umo — Proposed or new; cited in the note of 2026-11-28 -->
+
+The owner, at U17: "a "feed" is just a cache ... the main property of a feed
+is just its memory", and the structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a new
+term, perhaps "record". That keeps this term's memory and drops the gloss's
+"and why", which was A11's in the exchange "Hyper article interpretation",
+not the owner's. Filed as the rival [TERM-tmpe1umo](TERM-tmpe1umo.md) (feed as cache), with
+[TERM-tmpcxbrk](TERM-tmpcxbrk.md) (record) and [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md) between them. A29 proposes
+to "Simplify feed to a content cache". This term's status is unchanged;
+which wins is the owner's call.

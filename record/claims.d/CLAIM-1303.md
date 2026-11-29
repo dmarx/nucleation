@@ -10,7 +10,15 @@ statement: >-
   intuitive expertise and entrenched bias can then be one learned allocation
   of authority, efficient where the conditions it was learned under still
   hold and a source of systematic error where they no longer do
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    A dated note: A22 §9 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) reads addiction as governance
+    learning and states what would show it, which LEAD-tmpqpxl5
+    designs. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -48,6 +56,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: LIT-3263 — Deferred; the work A11 cites for the conditions of valid intuition -->
+<!-- inactive-ok-file: CLAIM-tmpoj45s — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1303: Governance heuristics allocate authority
 
@@ -133,3 +142,18 @@ has one task and no deliberation channel, so it cannot speak to
 cue-generalization. The limit applies to tasks whose governing procedure
 masks its own outcome, not to this claim's test. The wording is the
 assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
+
+A22 §9 cites this claim correctly, "learning what to do from learning which
+process should determine what to do", and proposes that addiction involves
+both: "What becomes habitual may not merely be an action but an allocation
+of control. … In ordinary expertise, such standing allocations can make
+behavior remarkably efficient. In addiction, they may become insufficiently
+responsive to evidence that alternative governance is warranted." That is
+this claim's efficient-where-learned, erroneous-where-changed applied to a
+person, and part of [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md). A22's condition, that governance learning
+needs "evidence that the learned disposition concerns which process
+controls behavior, rather than merely which action is selected", is the test
+this claim has lacked; [LEAD-tmpqpxl5](../leads.d/LEAD-tmpqpxl5.md) (the assistant's) designs it by
+transfer of control to untrained actions.

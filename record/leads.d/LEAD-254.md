@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeo8wq
 title: 'Index the resource-bounded constraint system''s reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-26'
@@ -20,6 +20,12 @@ history:
     (ChatGPT, 2026-11-26), A19: resource-bounded coalition logic as a
     language for the lead's indexed reachability, and the worker example's
     five modalities. Scope and stage unchanged.
+- version: 4
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §16 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) adds a constituent's inquiry
+    repertoire to the reach the lead would index. No other change.
 stage: idea
 priority: medium
 method:
@@ -53,6 +59,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1016 CLAIM-603 CLAIM-670 CLAIM-1221 CLAIM-1265 TERM-116 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-tmpmrtjn CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # LEAD-254: Index the resource-bounded constraint system's reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition
 
@@ -295,3 +302,20 @@ Answering the owner's U11 ([QUESTION-tmpahfz9](../questions.d/QUESTION-tmpahfz9.
 A19's worker example separates five modalities of one outcome, a decision reversed: "Existential reachability", "Formal authorization" (the worker may object), "Procedural capability" (can initiate review), "Strategic capability" ("Workers can collectively secure a fair review despite management's opposition") and "Resource- and deadline-bounded strategic capability". The lead already separates feasibility, affordability, authorization and permissibility; the coalition logic adds strategic ability against opposition, which none of the four is, and the deontic entry A19 lists ([LIT-tmp8twg8](../literature.d/LIT-tmp8twg8.md)) the logic of permission. "The natural Nucleation extension would concern how the coalitions, capabilities, resources, and rules of the game themselves develop", which is this lead's construction, reach together growing while reach alone contracts.
 
 A19 §VI states the indexed sets R_i(x) as a theory of power, operational, developmental (changing "the accessible sets of others") and constitutional (changing "the mechanisms determining those accessible sets"), and of domination as "discretionary control over the accessibility conditions of another", which is [CLAIM-682](../claims.d/CLAIM-682.md)'s consequential discretion stated over possibility sets. A16 §10's operational, purposive and constitutional reach are the institutional counterpart ([TERM-tmpmdrmj](../terms.d/TERM-tmpmdrmj.md)). Scope and stage unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §6 writes the cost of a process by its bearer, κ_i(γ; G), and §16
+restates this lead's construction, R_O(G) ⊊ R_O(G′) with R_i(G′) ⊊ R_i(G),
+"precisely the kind of construction LEAD-254 seeks", and adds a second
+index: a constituent's "inquiry and communicative repertoire" Q_i(G, B_i, H),
+which affective governance changes "by changing the costs, expectations and
+capacities involved in epistemic activity". A transformation can then enlarge
+the whole's reach while Q_i(G′) ⊊ Q_i(G): "collective capability expansion
+and constituent epistemic capability contraction". A20 gives the relations
+and not a construction; the lead's stage stays idea. It keeps the lead's
+four predicates apart and says the affective account "principally
+contributes to affordability, activation and practical accessibility. It
+should not collapse normative permissibility into motivational costs",
+[CLAIM-1265](../claims.d/CLAIM-1265.md)'s safeguard. Affective cost as one of the resources is
+[CLAIM-tmpmrtjn](../claims.d/CLAIM-tmpmrtjn.md); what shrinks Q_i is [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s selection.

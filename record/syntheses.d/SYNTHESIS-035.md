@@ -3,7 +3,7 @@ number: 35
 status: Proposed
 formerly:
 - SYNTHESIS-tmp4u1pa
-title: 'Will-organization: five accounts, one thesis'
+title: 'Will-organization: seven parts, one thesis'
 statement: >-
   The will-organization line is five accounts that meet at its central
   thesis, that maintained relations of efficacy decide which of an agent's
@@ -11,8 +11,11 @@ statement: >-
   acts as one, frustration among demands, maintaining the capacity to
   govern, and freedom of will and self-formation; the line makes no claim
   beyond its parts, one of them is mostly closed, and normative judgment
-  about organizations, once a sixth part, is a line of its own
-version: 5
+  about organizations, once a sixth part, is a line of its own; two parts
+  shared with organizational-affect join it, capture and addiction as
+  regimes that keep their own precedence, and pleasantness and hedonic
+  pursuit
+version: 6
 history:
 - version: 2
   date: '2026-11-11'
@@ -47,6 +50,20 @@ history:
     of the line integrated; their counts under the parts change from 63 to
     65 and from 24 to 26, and the paragraph after the parts says so.
     Nothing is added to `integrates`; the title is unchanged.
+- version: 6
+  date: '2026-11-28'
+  note: >-
+    Revised to take the exchanges "Hyper Palatable Foods Explained" and
+    "Explain Questions Answer Game" (ChatGPT, both 2026-11-28) into
+    account, under ADR-151. Two part syntheses filed with them carry this
+    line second and are added to `integrates`: SYNTHESIS-tmpmh2jz
+    (capture and addiction) and SYNTHESIS-tmp4fkt7 (pleasantness,
+    positive appraisal and taste). A paragraph, "Capture, addiction and
+    pleasantness", says how they meet the line's parts. The rest of the
+    body, its counts and its per-part list included, is unchanged and
+    waits for the line's rewrite under ADR-151. Retitled from
+    'Will-organization: five accounts, one thesis', which the added parts
+    made false.
 defeated_if: >-
   A part account or component misstated or misattributed here; an
   in-force component of the will-organization line that no part account
@@ -65,6 +82,8 @@ integrates:
 - SYNTHESIS-044
 - SYNTHESIS-039
 - SYNTHESIS-041
+- SYNTHESIS-tmpmh2jz
+- SYNTHESIS-tmp4fkt7
 - CLAIM-027
 - CLAIM-025
 - CLAIM-079
@@ -94,8 +113,9 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-010 CLAIM-089 — Rejected; components and citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-015 QUESTION-304 — Answered; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-036 SYNTHESIS-037 SYNTHESIS-044 SYNTHESIS-039 SYNTHESIS-041 SYNTHESIS-038 — placeholders for the codes of this review's part accounts -->
+<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmprmqsf CLAIM-tmpsjgyu SYNTHESIS-tmp4fkt7 SYNTHESIS-tmpmh2jz — not in force; cited in version 6 from the exchanges of 2026-11-28 -->
 
-# SYNTHESIS-035: Will-organization: five accounts, one thesis
+# SYNTHESIS-035: Will-organization: seven parts, one thesis
 
 *The account of the will-organization line, over the accounts of its five parts ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)). A sixth part, normative judgment about organizations, became the line organizational-normativity at the split of will-organization ([ADR-089](../decisions.d/ADR-089.md)), and its 23 entries left this line. No account of the line was in force: the six syntheses that carry the line are Superseded, their content returned to claims ([ADR-084](../decisions.d/ADR-084.md)), and those claims are integrated here through the parts.*
 
@@ -176,6 +196,27 @@ unless a body is cited.
   [QUESTION-071](../questions.d/QUESTION-071.md).
 - **[SYNTHESIS-039](SYNTHESIS-039.md) and [SYNTHESIS-041](SYNTHESIS-041.md).** [CLAIM-523](../claims.d/CLAIM-523.md) complements [CLAIM-349](../claims.d/CLAIM-349.md) and [CLAIM-344](../claims.d/CLAIM-344.md);
   [CLAIM-540](../claims.d/CLAIM-540.md) complements [CLAIM-025](../claims.d/CLAIM-025.md).
+**Capture, addiction and pleasantness** (version 6, the exchanges of
+2026-11-28). Two part syntheses shared with organizational-affect join the
+line. [SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md) holds that a stimulus can capture regulatory
+precedence without falsifying the signals it outweighs, on the line's split
+of claimed precedence from granted authority and of access, authority and
+action ([CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md), resting on [CLAIM-283](../claims.d/CLAIM-283.md) and [CLAIM-349](../claims.d/CLAIM-349.md) of
+[SYNTHESIS-039](SYNTHESIS-039.md)), and that behavioural addiction is a regime reproducing the
+conditions of its own precedence ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)), whose route of producing
+the demand it relieves is the pursuit-side counterpart of
+[SYNTHESIS-039](SYNTHESIS-039.md)'s self-maintaining protective regimes ([CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md),
+beside [CLAIM-445](../claims.d/CLAIM-445.md) and [CLAIM-446](../claims.d/CLAIM-446.md)); the record's checks find the exchange's
+models stipulate their effects and cannot tell addiction from passion
+([CLAIM-tmpsjgyu](../claims.d/CLAIM-tmpsjgyu.md), [CLAIM-tmprmqsf](../claims.d/CLAIM-tmprmqsf.md), the latter [CLAIM-1310](../claims.d/CLAIM-1310.md)'s fold).
+[SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md) reads hedonism as a regime granting consummatory
+feedback authority over the motivational ordering ([CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md)), the
+hedonic case of [CLAIM-442](../claims.d/CLAIM-442.md)'s claims and grants in [SYNTHESIS-044](SYNTHESIS-044.md), and gluttony
+as that loop outrunning the concerns that should check it
+([CLAIM-tmpprff7](../claims.d/CLAIM-tmpprff7.md)). Whether a pursuit regime that produces its own demand and
+a protective regime that shapes its own evidence are one kind is stated by
+no entry ([SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md), "Not stated on the record").
+
 Across to organizational-normativity ([SYNTHESIS-038](SYNTHESIS-038.md)), by dependency:
 
 - **[SYNTHESIS-039](SYNTHESIS-039.md) and [SYNTHESIS-038](SYNTHESIS-038.md).** [CLAIM-624](../claims.d/CLAIM-624.md) and [ARG-064](../arguments.d/ARG-064.md) rest on [CLAIM-445](../claims.d/CLAIM-445.md), which

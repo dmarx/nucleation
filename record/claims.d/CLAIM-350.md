@@ -52,6 +52,7 @@ summary: >-
   judgment, never whether the judgment is right. A21's probabilistic and
   causal versions are recorded in the body, not claimed.
 ---
+<!-- inactive-ok-file: CLAIM-tmp3i4vb — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-127 — Proposed; cited in the note of 2026-10-21, nothing here rests on it -->
 
 # CLAIM-350: Judgment preserved iff constant on fibres
@@ -169,3 +170,14 @@ contexts ([THEORY-849](../theory.d/THEORY-849.md)).
 <!-- inactive-ok-file: THEORY-2072 — Proposed; cited from the readings of 2026-11-19 -->
 
 McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md), corroborates; [NOTE-2138](../notes.d/NOTE-2138.md)): Corollary 1 is this claim in pre-training form. A pre-training graph defined by class labels collapses each class, so nearest-neighbour accuracy on a later task is capped by how constant its label is within the pre-training classes, "once saturation is reached, it will not improve beyond this fixed upper bound relating to task correlation".
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15, U10–A18
+
+A15 §3 and A18 §3 apply this result twice ([CLAIM-tmp3i4vb](CLAIM-tmp3i4vb.md), A's, demonstrated): an
+observation map that records only departures from acceptable operation
+cannot tell a pleasant encounter from a neutral one inside the acceptable
+region, and a comparative appraisal that strictly orders two encounters of
+one adequacy class does not factor through the adequacy assessment of the
+pair, "the pairwise version" of this claim, as A18 says. A15 calls its
+version "a direct application" of [CLAIM-348](CLAIM-348.md); the exact result is this
+one. A new application, in the organizational-affect line.

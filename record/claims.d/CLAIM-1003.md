@@ -105,3 +105,16 @@ fully detectable, because a declared main task scores every question
 through the meta-gradient, and the method depends on that signal. This
 claim's hard case is the one with no such downstream signal, and the paper
 does not reach it. No status change.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U4–A7
+
+<!-- inactive-ok-file: CLAIM-tmpxhlez CLAIM-tmpc0gv3 ARG-tmpp67y9 CASE-247 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Two applications, in A's voice. A3 §6 calls an absence of demand that is
+"an absence of the capacity to demand" "the economic counterpart of
+Nucleation's unasked-question problem" ([CLAIM-tmpxhlez](CLAIM-tmpxhlez.md)); its toy model
+does not show the trap it is offered for ([CLAIM-tmpc0gv3](CLAIM-tmpc0gv3.md), [ARG-tmpp67y9](../arguments.d/ARG-tmpp67y9.md)).
+A7 §6 reads the investigative journalist as "a specialized producer of
+questions that the public may not yet know how to ask", so that defunding
+investigation ([CASE-247](../cases.d/CASE-247.md)) is this claim's route in a newsroom. Both are
+analogies and add no evidence.

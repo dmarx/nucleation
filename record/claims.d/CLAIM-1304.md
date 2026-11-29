@@ -97,3 +97,18 @@ than A10 assumes ([CLAIM-1290](CLAIM-1290.md)).
 ## What it does not say
 
 Not what vocabulary of tags a field should use.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5, U5–A9
+
+<!-- inactive-ok-file: CLAIM-tmpkkn1e CLAIM-tmpg35rg — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Two bearings, in A's voice. A5 §11 reads the record itself as "an
+AI-assisted production and assurance ecology" whose hyperarticle design
+separates recommendation from review, as this claim does, and warns that
+the record "could itself become subject to assurance saturation if its
+capacity to generate claims, arguments and counterarguments grows faster
+than its capacity to critically assess them" ([CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md)). A9 §4
+reads an editorial tag as what curation produces in the owner's sense
+([CLAIM-tmpg35rg](CLAIM-tmpg35rg.md)): "a produced artifact resulting from an encounter with
+another artifact", so that "Curation produces relational objects that
+modify the salience of other objects".

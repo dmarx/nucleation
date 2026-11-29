@@ -10,7 +10,7 @@ statement: >-
   that vulnerability grounds special obligations under an independently
   justified principle, the transformation can strengthen that agent's
   responsibilities toward the constituent
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-12'
@@ -73,6 +73,10 @@ history:
     unstated, that a dependency can strengthen responsibilities toward
     the dependent without conferring authority over them. No other
     change.
+- version: 9
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 role: supposed
 warrant: interpretive
 defeated_if: >-
@@ -307,3 +311,7 @@ A71 §2E of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6a
 It then adds what the claim does not say: "**Creating a dependency can generate or strengthen responsibilities without granting legitimate authority over the dependent.**" "Otherwise, an actor could gain moral authority simply by making others need it. That would give coercive dependency a route to legitimating itself." The claim speaks only of responsibilities. The rider fits it and its bearer: the agent whose discretion the vulnerability exposes the party to is, in [TERM-124](../terms.d/TERM-124.md)'s sense, a likely holder of domination, and the claim would be turned against its point if the same vulnerability also licensed that agent's authority. The rider is A's and interpretive.
 
 No status changes.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+A12 §11 (ChatGPT) cites this claim accurately, with its condition, and offers a mechanism for the increase in vulnerability: integration can move regulatory capacities from the constituent to the whole, so that "The constituent's needs may not have changed. What has changed is its capacity to address those needs independently", and the constituent comes to depend on "The whole's capacity to detect its condition", its interpretation, its willingness to allocate resources, its authorization of alternatives and its willingness to revise these arrangements. "If independently justified obligations already exist, control over these conditions can substantially change what discharging those obligations requires." The mechanism is [CLAIM-602](CLAIM-602.md)'s, which A does not cite: capacity learned by doing the work decays when the whole does it, so the order of supply decides the dependence. A cites [NOTE-1900](../notes.d/NOTE-1900.md) (Kittay's nested dependency) as close and says generalizing it beyond persons "would require additional moral argument". The reading is the assistant's (Claude, in this session). No status change.
