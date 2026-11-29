@@ -27,39 +27,37 @@ bears_on:
 Can an organization, a company, an institution or a team, have affect
 of its own, and if so, what is it? The line asks this without assuming
 that an organization feels anything. It asks whether the work affect does
-in a person can be done by an organization's structure, and what would
-follow if it can.
+in a person can be done by an organization's structure, and what follows
+if it can.
 
 ## Where it has got to
 
 The record's answer is a chain of ideas. Almost all of it is still
-proposed rather than settled, mostly for want of review rather than of
-evidence (see "How firm it is").
+proposed rather than settled, more for want of review than of evidence
+(see "How firm it is").
 
-It starts from your thesis that affect can be a functional property of an
-organized system. Affect, on this view, is a readiness to act that takes
-precedence over other activity, and it does not need experience.
-Everything else in the line assumes it.
+The chain starts from one thesis: affect can be a functional property of
+an organized system. On this view, affect is a readiness to act that
+takes precedence over other activity, and it does not require
+experience. Everything else in the line assumes it.
 
 On that root, an organization's valence, what counts as good or bad for
-it, is the running outcome of a negotiation among its parts. That
-outcome ranks the organization's states by what they do for its
-maintenance. Affect also belongs to a level. You can only say whose
-affect it is once you say which level of organization bears it. A
-company's affect is not the sum of its employees' affect, and passing
-affect from one level to another makes a new state rather than copying
-one.
+it, is the running outcome of a negotiation among its parts. That outcome
+ranks the organization's states by what they do for its maintenance.
+Affect also belongs to a level: whose affect it is can be said only once
+it is said which level of organization bears it. A company's affect is
+not the sum of its employees' affect, and passing affect from one level
+to another makes a new state rather than copying one.
 
-The valence account has a gap: it tracks wanting, not liking. The
-newest part fills it with an account of pleasantness. Only some kinds of
-process can register that something went well, and that takes the
-ability to rank outcomes, not just to flag problems. Curation is where
-the level account and the pleasantness account meet. A recommendation is
-a claim on someone else's appraisal, and a feed shapes the affective
-environment of everyone downstream of it. Addiction is where all three
-converge: a regime that keeps winning precedence by changing the
-structure that decides future contests, whether in a person, in a feed
-or in an institution.
+The valence account has a gap: it tracks wanting, not liking. An account
+of pleasantness fills it. Only some kinds of process can register that
+something went well, and doing so takes the ability to rank outcomes,
+not just to flag problems. Curation is where the level account and the
+pleasantness account meet. A recommendation is a claim on someone else's
+appraisal, and a feed shapes the affective environment of everyone
+downstream of it. Addiction is where all three converge: a regime that
+keeps winning precedence by changing the structure that decides future
+contests, whether in a person, in a feed or in an institution.
 
 Three further parts hang off this chain without feeding it:
 - whether organizational affect is felt;
@@ -69,43 +67,35 @@ Three further parts hang off this chain without feeding it:
 
 ## How firm it is
 
-Of the line's 162 components, about 110 claims are still Proposed. That
-is mostly a backlog of review, not a shortage of evidence. There are
+Of the line's 162 components, about 110 claims are still proposed, for
 three reasons, in order of size:
 
-- **Most of it is new.** About 110 of the 134 entries awaiting a status
-  were filed in the last two weeks, most of them from the two exchanges
-  of 2026-11-28. No status review has reached them yet.
-- **The older core is overdue for review.** Your root thesis and the
-  valence account date from October. They were last looked at in the
-  status reviews of late October, a month ago. The record's own setting
-  calls an undecided entry stale after 14 days, so about twenty of these
-  are overdue. Most are interpretive, so promoting them is a judgement
-  for you, not something a new result would settle.
-- **Some of it does wait on evidence.** About 25 claims rest on readings
-  that are themselves still Proposed (Frijda's appraisal account,
-  Berridge's wanting and liking, Veit's account of valence) or on works
-  registered and not yet read. The capture and addiction parts lean on
-  the second kind most.
+- **Most of it is new.** About 110 of the 134 entries not yet decided
+  were added in the last two weeks of November 2026, and none has yet
+  been reviewed.
+- **The older core awaits a decision.** The root thesis and the valence
+  account date from October 2026, and were last reviewed in late October.
+  Most of these claims are interpretive: what settles them is a judgement
+  about the argument, not a new result.
+- **Some of it waits on evidence.** About 25 claims rest on readings of
+  the literature that are themselves still proposed (Frijda's appraisal
+  account of emotion, Berridge's distinction between wanting and liking,
+  Veit's account of valence), or on works identified but not yet read.
+  The capture and addiction parts lean most on the second kind.
 
-One thing holds the whole chain back however the review goes. The root
-faces an objection no entry answers: that hedonic valence simply is a
-felt state, so an unfeeling organization cannot have it. Separately, much
-of the newer material is the other assistant's proposal. When the record
-checked its toy models, several did not show what they were said to
-show, and the claims that leaned on them were cut back.
+However the review goes, one objection holds the whole chain back. The
+root faces an argument no entry answers: that hedonic valence simply is
+a felt state, so an organization that feels nothing cannot have it.
+Much of the newest material was also developed in exploratory dialogue
+with a language model. When the record checked the toy models that
+dialogue offered, several did not show what they were said to show, and
+the claims that leaned on them were narrowed.
 
 ## What moved recently
 
-The two exchanges of 2026-11-28 added four of the line's parts:
-- the level account;
-- pleasantness and taste;
-- curation in feeds;
-- capture and addiction.
-
-They also added your correction that a feed is only a cache and that
-what keeps its history is a record. Whether to adopt that is waiting on
-you.
+Two exchanges in late November 2026 added four of the line's parts: the
+level account, pleasantness and taste, curation in feeds, and capture and
+addiction.
 
 ## What is open
 
@@ -115,23 +105,22 @@ you.
 - **Whether it needs a group subject at all.**
 
 None of these blocks the chain above, which is written to hold on any
-answer to the first, but each limits how far the line can claim to have
+answer to the first. But each limits how far the line can claim to have
 answered its question.
 
 ## What would move it next
 
-- **A status review of the line.** It would decide the October core and
-  the readings it rests on, which is the largest single step toward
-  settling the chain.
-- **Reading.** The works the newest parts rest on are registered but
-  unread: the hyper-palatability studies, the incentive-sensitization
-  review, and the I-PACE model of behavioural addiction. Reading them
-  would test the capture and addiction parts directly.
+- **A review of the line.** Deciding the October core, and the readings
+  it rests on, is the largest single step toward settling the chain.
+- **Reading.** The works the newest parts rest on have been identified
+  but not read: the hyper-palatability studies, a recent review of
+  incentive sensitization, and the I-PACE model of behavioural
+  addiction. Reading them would test the capture and addiction parts
+  directly.
 - **One model.** Running the minimal feed model the curation part
-  proposes would show whether its curation claims hold beyond
-  illustration.
-- **Two decisions of yours:** which answer to what affect is the line
-  should build on, and whether to adopt the feed/record terms.
+  proposes would show whether its claims hold beyond illustration.
+- **One choice.** Which answer to what affect is the line should build
+  on.
 
 ## Where to read more
 

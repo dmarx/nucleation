@@ -2597,9 +2597,10 @@ schemes:
   EXEC:
     title: Executive summaries
     blurb: >-
-      A line of inquiry told to a human reader, the owner first: what the line asks, where it has
-      got to, how firm that is, what moved recently, what is open and what would move it next, in
-      plain prose that presumes a reader who has not read the line's entries. It summarizes the
+      A line of inquiry told in the record's voice to a reader outside it (a new collaborator, someone
+      the argument is made to, a manuscript's reader): what the line asks, where it has got to, how
+      firm that is, what moved recently, what is open and what would move it next, in plain prose
+      that presumes a reader who has not read the line's entries. It summarizes the
       line's account (SYNTHESIS) and adds nothing to it; the synthesis stays the record's working
       map, and the executive summary is its reading for a person, and the nearest thing the record
       has to a manuscript's abstract (the decision adding the EXEC scheme).

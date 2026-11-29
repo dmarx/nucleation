@@ -8,13 +8,16 @@ tags:
 date: '2026-11-29'
 summary: >-
   A new scheme, EXEC: an executive summary of a line of inquiry, written
-  for a human reader, the owner first. In plain prose it says what the line
+  in the record's voice for a reader outside the record (a new
+  collaborator, someone the argument is made to, the reader of a
+  manuscript compiled from it). In plain prose it says what the line
   asks, where it has got to, how firm that is, what moved recently, what is
   open and what would move it next. It `summarizes` the line's account
   (SYNTHESIS) and adds nothing to it. Syntheses stay the record's working
   maps, unchanged. The owner asked for it on 2026-11-29, as what the
-  synthesis prose should have given a reader and as a step toward a
-  compilable manuscript. [DP-005](../../docs/design-principles.md#dp-5) is widened beside it: outputs presume a
+  synthesis prose should have given a reader and as raw material from
+  which manuscripts can be built more directly than from the piecewise
+  argument. [DP-005](../../docs/design-principles.md#dp-5) is widened beside it: outputs presume a
   human audience. First application: the organizational-affect line.
   Rejected: rewriting the syntheses to serve both purposes, and a section
   inside each synthesis.
@@ -70,9 +73,20 @@ And then, deciding against rewriting the syntheses:
   A closing "Where to read more" gives the codes; the prose above it
   carries few or none. It tells the line as one story: what each part
   gives the next, not each part in turn.
+- **Voice and reader.** It is written in the record's voice, in the third
+  person. The epistemic state it reports is the record's, not any one
+  collaborator's, so it never addresses the owner as "you". Its reader is
+  outside the record, so it explains rather than presumes the record's
+  machinery, gives dates rather than session references, and states
+  provenance as that reader needs it (an exploratory dialogue with a
+  language model, a published reading). The owner, on 2026-11-29: "the
+  content is being written for an external audience: a new collaborator,
+  someone we're making the argument to, someone reading a manuscript
+  compiled from prose we assembled from items on the record like this
+  one.
 - **What it may not do.** Add to the syntheses it summarizes. A claim
   the summary seems to need is a claim, filed as one. Standing is said in
-  words ("proposed", "your thesis", "the other assistant's"), as a reader
+  words ("proposed", "interpretive", "waits on a reading"), as a reader
   needs it, not as codes.
 - **When.** One per line, written or replaced when a filing moves the
   line, in that filing's pull request, beside the synthesis revision
@@ -95,9 +109,11 @@ And then, deciding against rewriting the syntheses:
 
 ## Consequences
 
-- **The record gets a reader's layer.** A sequence of executive summaries
-  in the order of a `works` entry is close to a manuscript's front
-  matter. The write-manuscript skill can start from them.
+- **The record gets a reader's layer.** Executive summaries are raw
+  material for manuscripts, closer to finished prose than the piecewise
+  argument. A sequence of them in the order of a `works` entry is close to
+  a manuscript's front matter, and the write-manuscript skill can start
+  from them.
 - **Each filing that moves a line has one more file to write.** The
   read-and-file skill's step 9b gains that step when this is adopted.
 - **The first summary is a sample ([DP-007](../../docs/design-principles.md#dp-7)):** [EXEC-tmpp8tyj](../summaries.d/EXEC-tmpp8tyj.md), for
