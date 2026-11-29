@@ -6,7 +6,7 @@ tags:
 - record
 date: '2026-11-29'
 summary: >-
-  A synthesis title is an address for its scope (ADR-148) and carries no
+  A synthesis title is an address for its scope ([ADR-148](ADR-148.md)) and carries no
   count of the parts or accounts it is over, since a count goes stale every
   time a part is added; a count, where it matters, goes in the statement,
   which is versioned. First application: the eleven line accounts whose
@@ -22,7 +22,7 @@ summary: >-
 
 ## Context
 
-ADR-148 made titles addresses and moved each assertion to `statement:`.
+[ADR-148](ADR-148.md) made titles addresses and moved each assertion to `statement:`.
 When the synthesis scheme was retitled under it, line accounts took titles
 of the form "<line>: N parts, <gist>". On 2026-11-28, one filing added part
 syntheses to three lines. Their titles ("three accounts on valence", "five
@@ -47,7 +47,7 @@ filed in a separate pull request.
 
 ## Decision
 
-- **No counts in synthesis titles.** A title names the scope, as ADR-148
+- **No counts in synthesis titles.** A title names the scope, as [ADR-148](ADR-148.md)
   says. It carries no number of parts, accounts or components, and no word
   that stands for one ("seven parts", "four accounts").
 - **The count, if wanted, goes in the statement.** The statement is
@@ -57,20 +57,20 @@ filed in a separate pull request.
 - **First application, all eleven.** The count was the only change, and
   the owner had already seen three of these titles reworded in
   dmarx/nucleation#889. So this is the whole sweep, not a pilot:
-  - SYNTHESIS-016, -021, -031, -035 and -038;
-  - SYNTHESIS-043, -049, -066 and -088;
-  - SYNTHESIS-095 and -118.
+  - [SYNTHESIS-016](../syntheses.d/SYNTHESIS-016.md), -021, -031, -035 and -038;
+  - [SYNTHESIS-043](../syntheses.d/SYNTHESIS-043.md), -049, -066 and -088;
+  - [SYNTHESIS-095](../syntheses.d/SYNTHESIS-095.md) and -118.
 
-  Bodies and statements are unchanged. As under ADR-148, a retitle that
+  Bodies and statements are unchanged. As under [ADR-148](ADR-148.md), a retitle that
   changes no assertion takes no version bump.
 
 ## Alternatives considered
 
 - **Keep counts and update them on each revision.** That is a
-  hand-maintained projection of the `integrates` list, which DP-002 says
+  hand-maintained projection of the `integrates` list, which [DP-002](../../docs/design-principles.md#dp-2) says
   will drift, and it did.
 - **Rewrite synthesis bodies into a fixed form** (piloted here on
-  SYNTHESIS-039, -021 and -tmpix86o, and withdrawn). It would have made
+  [SYNTHESIS-039](../syntheses.d/SYNTHESIS-039.md), -021 and -tmpix86o, and withdrawn). It would have made
   the syntheses readable, at the cost of rewriting 127 accounts that work
   as the record's internal maps. The owner chose to keep them and add a
   separate summary for a human reader.

@@ -30,7 +30,7 @@ summary: >-
   ideas into a cohesive whole, and restating them in the same span of
   text. the current shape of the documents is an example of a "shortcut"
   -esque misunderstanding of what "tie it all together" means." Filed in
-  the owner's voice. It is the diagnosis behind the pilot of ADR-tmpgf3fk
+  the owner's voice. It is the diagnosis behind the pilot of [ADR-tmpgf3fk](../decisions.d/ADR-tmpgf3fk.md)
   in its own pull request.
 ---
 <!-- inactive-ok-file: CLAIM-tmpeb87d — Proposed or new; the assistant's test for the distinction -->
