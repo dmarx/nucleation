@@ -102,3 +102,19 @@ measured on the distribution it brings about, and answered "yeah,
 exactly". The owner then built CLAIM-tmpuhaz6 on it. The status is
 unchanged; the owner's endorsement is recorded here so that a later
 status decision can cite it.
+
+## Note of 2026-11-29: a held neighbour, found on recheck
+
+<!-- inactive-ok-file: CLAIM-756 CLAIM-754 — Proposed; held claims found on the second search -->
+
+CLAIM-756 (A's, from the exchange "Topological protection explained",
+2026-11-19) holds the learning-side form of this claim: "an acquisition
+can be worth making for what it does to the cost of other acquisitions",
+and valued only on a fixed task distribution it "can show a loss". This
+claim is the same point for coverage of questions: valued on the present
+distribution, a capability that moves the distribution is mispriced.
+CLAIM-754's inquiry frontier, what a learner can formulate and pursue, is
+the frontier that, on CLAIM-tmp9qno9, the second kind of capability moves.
+The first search, for "momentum", "intelligence" and "capability before
+need", missed both; this is a corroborating parallel, recorded as a note
+with no edge.
