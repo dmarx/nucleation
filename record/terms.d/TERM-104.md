@@ -10,7 +10,7 @@ statement: >-
   maintains, and whose significance conditions action readiness, a claim to
   control that the will-organization may or may not grant; motivating as a
   disposition, whether or not it is activated, granted or operative
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-12'
@@ -29,6 +29,13 @@ history:
     CLAIM-1349, CLAIM-549 and CLAIM-tmpfy74l use it in this sense,
     CLAIM-tmpfy74l stating its conditions in the term's two features and
     counterfactual criterion. Individuation stays open (QUESTION-276).
+- version: 4
+  date: '2026-11-29'
+  note: >-
+    Now also draws on THEORY-tmphwztt, the held reading of Frijda's
+    characterization, under ADR-tmpxnntk. THEORY-055 stays for concern
+    pertinence's eliciting role, which the term reads as one
+    perspective's. No other change.
 tags:
 - motivation
 - emotion-and-affect
@@ -54,6 +61,7 @@ complements:
 - TERM-118
 draws_on:
 - THEORY-055
+- THEORY-tmphwztt
 ---
 <!-- inactive-ok-file: ADR-056 CLAIM-430 CLAIM-437 CLAIM-440 CLAIM-442 CLAIM-447 THEORY-055 THEORY-056 THEORY-680 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
