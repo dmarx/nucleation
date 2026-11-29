@@ -72,7 +72,7 @@ And then, deciding against rewriting the syntheses:
 
   A closing "Where to read more" gives the codes of the accounts,
   readings and questions; the prose above it cites only the record's
-  TERMs, at first use, as ADR-038 requires wherever a concept is used in
+  TERMs, at first use, as [ADR-038](ADR-038.md) requires wherever a concept is used in
   the record's sense, so that a reader, or a manuscript compiled from the
   summary, can reach each term's definition. It tells the line as one story: what each part
   gives the next, not each part in turn.

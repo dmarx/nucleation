@@ -38,17 +38,17 @@ proposed rather than settled, more for want of review than of evidence
 (see "How firm it is").
 
 The chain starts from one thesis: affect can be a functional property of
-an organized system (TERM-074). On this view, affect is a readiness to act (TERM-094)
-that takes precedence (TERM-017) over other activity, and it does not require
+an organized system ([TERM-074](../terms.d/TERM-074.md)). On this view, affect is a readiness to act ([TERM-094](../terms.d/TERM-094.md))
+that takes precedence ([TERM-017](../terms.d/TERM-017.md)) over other activity, and it does not require
 experience. Everything else in the line assumes it.
 
-On that root, an organization's valence (TERM-076), what counts as good
+On that root, an organization's valence ([TERM-076](../terms.d/TERM-076.md)), what counts as good
 or bad for it, is the running outcome of a negotiation among its
-perspectives (TERM-072), a persistent potential (TERM-078). That outcome
+perspectives ([TERM-072](../terms.d/TERM-072.md)), a persistent potential ([TERM-078](../terms.d/TERM-078.md)). That outcome
 ranks the organization's states by what they do for its maintenance.
 Affect also belongs to a level: whose affect it is can be said only once
 it is said which level of organization bears it. A company's affect is
-not the sum of its employees' affect (TERM-tmpu7s9n), and passing affect from one level
+not the sum of its employees' affect ([TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)), and passing affect from one level
 to another makes a new state rather than copying one.
 
 The valence account turns out to describe wanting, not liking. In the
@@ -58,10 +58,10 @@ valence is motivational, and pleasure itself, hedonic valence, is left
 without an account. The line's account of pleasantness begins one. Only
 some kinds of process can register that
 something went well, and doing so takes the ability to rank outcomes,
-not just to flag problems. Curation (TERM-tmpecif9) is where the level account and the
+not just to flag problems. Curation ([TERM-tmpecif9](../terms.d/TERM-tmpecif9.md)) is where the level account and the
 pleasantness account meet. A recommendation is a claim on someone else's
-appraisal, and a feed (TERM-tmpe1umo) shapes the affective environment of
-everyone downstream of it. Addiction is where all three converge: a regime (TERM-019) that
+appraisal, and a feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) shapes the affective environment of
+everyone downstream of it. Addiction is where all three converge: a regime ([TERM-019](../terms.d/TERM-019.md)) that
 keeps winning precedence by changing the structure that decides future
 contests, whether in a person, in a feed or in an institution.
 
@@ -100,7 +100,7 @@ the claims that leaned on them were narrowed.
 ## What moved recently
 
 Two exchanges in late November 2026 added four of the line's parts: the
-level account, pleasantness and taste, curation in feeds, and affective capture (TERM-tmpxp9gg)
+level account, pleasantness and taste, curation in feeds, and affective capture ([TERM-tmpxp9gg](../terms.d/TERM-tmpxp9gg.md))
 and addiction.
 
 ## What is open
