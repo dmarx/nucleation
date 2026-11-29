@@ -8,7 +8,7 @@ date: '2026-11-29'
 summary: >-
   Decisions that set a standing rule for how entries are written carry the
   tag `style`, and a view renders them into one page, docs/style-guide.md:
-  each rule's summary and its Decision section, in force first, proposed
+  each rule's title, code and Decision section, in force first, proposed
   after. Decisions stay where they are; the guide is derived and never
   hand-kept ([DP-002](../../docs/design-principles.md#dp-2)). First application: eight decisions tagged as a
   sample ([DP-007](../../docs/design-principles.md#dp-7)). Rejected: a separate GUIDE scheme, which `luria
@@ -42,7 +42,9 @@ tag to the ones we want in the view."
   may carry it beside its other tags.
 - **A view, `style-guide`,** renders `docs/style-guide.md` from
   `record/views.d/style-guide.md.j2`. For each decision tagged `style` it
-  prints the title and code, the summary and the Decision section. Those
+  prints the title and code and the Decision section, the rule as
+  decided, leaving context and reasons to the decision's own page (the
+  owner deferred the choice on 2026-11-29: "I'll defer to you"). Those
   in force come first, then the proposed ones under their own heading.
   The page is generated and never edited ([DP-002](../../docs/design-principles.md#dp-2)).
 - **What gets the tag.** A decision whose Decision section a writer

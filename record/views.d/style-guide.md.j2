@@ -11,16 +11,13 @@
 Generated from the decisions tagged `style` in `record/decisions.d/`. To
 change a rule, change or supersede its decision; to add one, tag it.*
 
-Each rule is the decision's own summary, followed by its Decision section,
-the rule as it was decided. A rule still proposed is listed after the
-rules in force and marked so.
+Each rule is its decision's Decision section, the rule as it was decided,
+under the decision's title and code; the context and the reasons are on the
+decision's own page. A rule still proposed is listed after the rules in
+force and marked so.
 {% macro rule(d) %}
 
 ## {{ d.title }} ({{ d.code }})
-{% if d.summary %}
-
-{{ d.summary }}
-{% endif %}
 
 {{ d.part("Decision") }}
 {% endmacro %}

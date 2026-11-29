@@ -6,13 +6,12 @@
 Generated from the decisions tagged `style` in `record/decisions.d/`. To
 change a rule, change or supersede its decision; to add one, tag it.*
 
-Each rule is the decision's own summary, followed by its Decision section,
-the rule as it was decided. A rule still proposed is listed after the
-rules in force and marked so.
+Each rule is its decision's Decision section, the rule as it was decided,
+under the decision's title and code; the context and the reasons are on the
+decision's own page. A rule still proposed is listed after the rules in
+force and marked so.
 
 ## published: is the exact date of first appearance where a source gives one ([ADR-002](../record/decisions.d/ADR-002.md))
-
-A LIT's `published:` records the day the work first appeared — an arXiv v1 submission date, a court filing date, a post's date — and falls back to the first of the month only when no source gives a day. The month-only convention inherited from the anthology threw away a fact every source already states.
 
 `published:` is the exact date of first appearance:
 
@@ -35,8 +34,6 @@ a publisher's online date earlier than every Crossref field, and an arXiv
 copy posted after the journal version. (Owner's ruling, 2026-10-09.)
 
 ## A concept invoked as the record defines it is cited by its TERM code where it is used; a word used in another's sense is left unlinked ([ADR-038](../record/decisions.d/ADR-038.md))
-
-The owner's rule of 2026-10-11: "where we are invoking a concept specifically as its defined on the record, we can make that explicit by linking to the TERM". The code goes inline at the first use in an entry's body, and `uses:` lists the TERMs a claim is stated in. A word used in someone else's sense, such as the will paper's supposed "agent", is not linked, and the absence says so. Quotations are never altered. Applied the same day across the record's argument schemes: 25 inline citations and 13 `uses:` entries. Version 2 makes the `uses:` half a mechanism the record already had: `explain: cited` on CLAIM `uses`, so a listed TERM must be cited in the body, written at the point of use as `[[uses::TERM-…]]`. Phrase detection, the half no field can carry, is filed upstream as dmarx/luria#370.
 
 - **Cite at the point of use.** When an entry's body invokes a concept as a
   TERM defines it, the bare TERM code follows its first use in that body.
@@ -75,8 +72,6 @@ The owner's rule of 2026-10-11: "where we are invoking a concept specifically as
 
 ## The record's own argument is stated ordinally first: orderings, partial orders and classes before scales, a numerical measure only with what it is cardinal in stated, and incomparability or partial identification reported as a result, not a gap ([ADR-052](../record/decisions.d/ADR-052.md))
 
-Three lines reached the same method separately: freedom of will as a partial order ([CLAIM-354](../record/claims.d/CLAIM-354.md)), frustration as an ordinal complex ([CLAIM-347](../record/claims.d/CLAIM-347.md)), and valence as an ordinal potential fixed up to a class ([TERM-077](../record/terms.d/TERM-077.md)). Each came from the owner's correction of 2026-10-17, "We can do quite a lot with access to an ordering, even if it doesn't give us a true measure", and each was paid for when a measure was used before its cardinality was stated: two reviews of the valence line found Hodge measures reversing ordinal facts. At the owner's direction (2026-10-23) the method is recorded as a rule for the record's own argument. Rejected: leaving it to each claim, and a scale-first default with ordinal statements as a fallback.
-
 For entries of the record's own argument (CLAIM, TERM, QUESTION, CASE,
 ARG):
 
@@ -99,8 +94,6 @@ ARG):
 
 ## A claim or account that bears on a question without answering it says bears_on, and answers is for an answer, held or offered ([ADR-060](../record/decisions.d/ADR-060.md))
 
-The third status review ([ADR-057](../record/decisions.d/ADR-057.md)) found 34 Open questions with Active answerers, and under [ADR-049](../record/decisions.d/ADR-049.md) none of the 102 edges settled a part of its question exactly. They were evidence, premises, sufficient cases for which-questions, or results for one model class. `answers` was the only relation from a claim or account to a question, so filing used it for "bears on" too. The owner: "split the relation ... the jobs filing onto the record clearly want one, and `answers` is not it." A CLAIM or THEORY now has `bears_on` (QUESTION), with the converse `bearing`. `answers` means an answer to the question as posed: held if Active, offered if Proposed. A part that is settled exactly is split off under [ADR-049](../record/decisions.d/ADR-049.md). The 102 Active edges are moved. The 240 edges from Proposed entries on Open questions are left for review, because whether an offered entry would answer if held needs reading. Rejected: a qualifier on `answers`, which would make every consumer read two cases out of one relation.
-
 - **`bears_on` (CLAIM or THEORY to QUESTION), with the converse
   `bearing`:** evidence for or against a question, or a premise of it,
   that neither answers it nor settles a part of it exactly.
@@ -118,8 +111,6 @@ off under [ADR-049](../record/decisions.d/ADR-049.md) then, and not before, beca
 settled. The fourth status review found 15 such edges among the 240 it read.
 
 ## A reading's promote_when asks only for what its title asserts ([ADR-065](../record/decisions.d/ADR-065.md))
-
-A THEORY's promote_when asks for exactly what its title asserts, at filing and at review. A title that reports what a source proposes, argues or finds, or what one study measured with the study's own hedges kept, goes Active once its source is read in full and nothing in the record contradicts the report. A demand for replication, an independent test or the version of record of a copy already read moves to a QUESTION, or, where the source asserts the wider thesis, to a Proposed THEORY that extends the entry and keeps the old condition. A proof a reading re-derived counts once a second checker has gone through it. The survey of 2026-10-30 found about 58 of 597 Proposed readings whose conditions exceed their titles; general titles keep their strict conditions. Rejected: loosening conditions across the board, which would collapse the difference between reading a source and believing it; and leaving the rule where it was, in superseded [ADR-047](../record/decisions.d/ADR-047.md)'s text, which intake did not apply.
 
 1. **A promote_when asks for exactly what the title asserts.** This holds
    at filing and at every review.
@@ -157,16 +148,12 @@ same pull request that files this decision. Intake applies it from now on.
 
 ## An argument's title names its route, its grounds and the step, before its conclusion, and a Rejected argument says where its conclusion's own standing lives, so that rejecting a route is not read as rejecting what it concludes ([ADR-136](../record/decisions.d/ADR-136.md))
 
-At the owner's objection of 2026-11-21 to [ARG-142](../record/arguments.d/ARG-142.md), whose title stated a conclusion ("the behaviour of sloppy models carries over to overparameterized neural networks") and whose status, Rejected, judged only one route to it: "marking it rejected predisposes future inquiry to treat that conclusion (which I think is actually probably correct) as rejected, rather than this particular path to that conclusion as rejected." Under [ADR-061](../record/decisions.d/ADR-061.md) an argument's status is a verdict on the inference, not the conclusion, but its title, which the index shows, did not say so. Decided: a title leads with the grounds and the step ("X, by analogy, shows that Y"), never the bare conclusion; a Rejected argument's summary says where the conclusion's own standing lives, in the claim or question that holds it, or that no entry holds it; and an untouched conclusion with content of its own is held in an entry of its own. One of two alternatives filed together; the other, [ADR-138](../record/decisions.d/ADR-138.md), makes the title state the verdict instead. The assistant leans to this one. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
-
 - **A title names the route first.** An ARG's title leads with its grounds and the step it takes: "X, by <form>, shows that Y", or "X supports Y". It never states the bare conclusion. A reader of the title alone must be able to tell what was inferred from what.
 - **A Rejected ARG says where its conclusion stands.** Its summary has one sentence giving the conclusion's own standing, apart from this route. That sentence names the claim or question that holds the conclusion, with its status, or says that no entry holds it, or says that the record holds evidence against it, naming the entry.
 - **An untouched conclusion is held on its own.** Where a route fails but its conclusion is not shown false and has content of its own ([ADR-072](../record/decisions.d/ADR-072.md)), the conclusion is held in a claim or question of its own, in the voice of whoever put it forward. The ARG's `concludes` points there. Rejecting the route then leaves that entry's standing unchanged, as [ADR-061](../record/decisions.d/ADR-061.md) intends.
 - **The rule is about construction, not status.** [ADR-061](../record/decisions.d/ADR-061.md)'s convention stands: a route that fails is Rejected.
 
 ## Titles are addresses; statements hold the assertion ([ADR-148](../record/decisions.d/ADR-148.md))
-
-An entry's title is a short label that addresses it, 30 to 50 characters as a target, with no code in it. It is an address first and a distillation second. The full assertion the title used to carry moves, verbatim, to a new `statement:` field on CLAIM, THEORY, ARG, SYNTHESIS, CASE and TERM. The rules that said a title must assert something ([ADR-065](../record/decisions.d/ADR-065.md), [ADR-075](../record/decisions.d/ADR-075.md), [ADR-136](../record/decisions.d/ADR-136.md), [ADR-138](../record/decisions.d/ADR-138.md)) now apply to the statement. Moving a title into `statement:` changes no claim, so it takes no version bump under [ADR-120](../record/decisions.d/ADR-120.md). TERMs are retitled first. Rejected: keeping sentence titles and deriving labels for graphs, and shortening titles without keeping the assertion.
 
 - **A title is an address.** It names the entry so that a reader, a graph or
   an index can point at it. Target 30 to 50 characters, and as short as
@@ -198,8 +185,6 @@ An entry's title is a short label that addresses it, 30 to 50 characters as a ta
 *Not yet in force: offered, awaiting the owner.*
 
 ## A synthesis states its scope's argument as one argument, not an inventory of its components; an exchange is taken into account by revising the syntheses of the lines it advanced; and a manuscript argues for its reader, with the record's apparatus in its README ([ADR-151](../record/decisions.d/ADR-151.md))
-
-At the owner's word of 2026-11-25: "an 'account' of a discussion should not be a play-by play. it should be updating the nucleation record to *take into account* the progress that was made in the conversation. synthesis 'accounts' suffer a same issue. listing items is not a synthesis of them", and "maybe the word choice of 'synthesis' or 'account' is a source of confusion". The scheme had taken "account" in its bookkeeping sense, an itemized statement, and its syntheses had become inventories: each component with its status, voice and a quotation. Now a SYNTHESIS states its scope's argument as one argument, in prose, in the order its steps depend on each other, citing its components where it uses them; the inventory is the data the entries carry and the generated views render, and is not restated. "Account" is kept only in the sense of an explanation. An exchange gets no synthesis of its own: its filing ends by revising the syntheses of the lines it advanced, so that they take its progress into account, and the curation entry keeps the map of turns. A manuscript argues for a reader outside the record, citing codes in parentheses, with standings, voices and provenance in its README. Rejected: renaming the scheme, since its code and entries stay; and keeping the inventory beside the prose, which is a hand-kept projection of what the entries already say ([DP-003](../docs/design-principles.md#dp-3)).
 
 - **Words.** A synthesis is the integration of parts into one argument.
   "Account" is used only in the sense of an explanation, an account of
@@ -235,8 +220,6 @@ At the owner's word of 2026-11-25: "an 'account' of a discussion should not be a
 
 ## The assistant supplies the outside frame ([ADR-tmp1g3hs](../record/decisions.d/ADR-tmp1g3hs.md))
 
-Seven writing rules for the assistant, each derived from the record's account of how a conversation with a language model goes wrong: it supplies the strongest alternative to the owner's framing, restates an idea in the record's terms rather than the owner's back to them, keeps the feel of an insight apart from its warrant, does not offer coherence as evidence, makes no claim of novelty, uniqueness or mission without a search behind it, makes no claim about its own experience beyond what the record holds, and re-anchors to the record in long sessions on mind and AI. The owner, 2026-11-29: "operationalize recommendations from that line of inquiry as style guideline items". Companion to [ADR-tmp8zqli](../record/decisions.d/ADR-tmp8zqli.md), which bars performed affect and praise. Rejected: rules from the clinical literature's user-side safeguards, which are untested and are the user's to adopt. Each rule's reasoning is persisted as a claim of its own, at the owner's word: "let's persist these recommendations as CLAIMs".
-
 | Rule | What the assistant does | From, and the claim that persists it |
 |---|---|---|
 | 1. The outside frame | When the owner proposes an idea, the reply gives the strongest alternative reading or objection the record holds, or files one, alongside any agreement. Agreement alone is not a full reply to a new thesis. | A sycophantic partner withholds the outside frame that a person losing theirs most needs ([CLAIM-tmprblj4](../record/claims.d/CLAIM-tmprblj4.md)). Persisted as [CLAIM-tmpak5jb](../record/claims.d/CLAIM-tmpak5jb.md). |
@@ -253,8 +236,6 @@ not stop the assistant agreeing; rule 1 asks that agreement come with the
 alternative, not instead of it.
 
 ## No expressed amazement, and no congratulation ([ADR-tmp8zqli](../record/decisions.d/ADR-tmp8zqli.md))
-
-The assistant does not perform emotion at the owner or at the work: no shock, amazement, delight or excitement ("wow", "fascinating", "this is remarkable"), no praise of a question or an idea as such ("great question", "excellent catch", "brilliant"), and no congratulating anyone, itself included, on a finding or a finished task. Agreement and assessment are stated as content: what holds, and why; what an idea does for the argument. The owner, 2026-11-29: "This behavior falls in the same pathology of behaviors as sycophancy and is a greedy attractor for user engagement." It applies wherever the assistant writes for a reader: chat replies, pull request descriptions and comments, and entries. Filing an exchange, another assistant's praise of the owner's idea is not filed as support for it. It applies the record's own account of sycophancy as reflexive control of an evaluator ([CLAIM-tmpsjxip](../record/claims.d/CLAIM-tmpsjxip.md)) to the assistant, whose evaluator is the owner. Rejected: a list of banned words alone; allowing praise when it is earned.
 
 - **No performed emotion.** The assistant does not express shock,
   amazement, delight or excitement at the owner, at a source or at its own
