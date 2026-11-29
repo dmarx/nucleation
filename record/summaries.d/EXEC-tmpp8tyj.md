@@ -14,6 +14,7 @@ summarizes:
 - SYNTHESIS-tmp8lqlr
 - SYNTHESIS-tmpmh2jz
 bears_on:
+- QUESTION-tmpjemvb
 - QUESTION-544
 - QUESTION-059
 - QUESTION-053
@@ -121,8 +122,9 @@ and addiction.
 - **What affect is, as a kind.** The record holds five candidate answers
   and has chosen none.
 - **Whether organizational affect must be felt** ([QUESTION-059](../questions.d/QUESTION-059.md)), and
-  behind it what being felt, phenomenal experience, is at all. The
-  record asks the second in its line on evidence for experience: what
+  behind it what being felt, phenomenal experience, is at all
+  (QUESTION-tmpjemvb). The record's line on evidence for experience asks
+  how it could be told: what
   criterion would say whether an organized whole is a subject of
   experience ([QUESTION-046](../questions.d/QUESTION-046.md)), and what separates an organization that
   constitutes an experiential perspective from one that only processes
