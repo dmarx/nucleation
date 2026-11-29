@@ -98,7 +98,7 @@ On the readings of the organizational-affect line that are on staging:
 
 CLAIM-438 goes Active with them: its grounds are now held, nothing objects
 to it, and the owner conceded it. The replication the Berridge readings
-asked for becomes LEAD-tmp (read a primary dissociation study and a
+asked for becomes LEAD-tmpn5932 (read a primary dissociation study and a
 replication outside the originating laboratories). The two readings filed
 in dmarx/nucleation#895 (Frijda's characterization and Barad's agential
 cut) take a warrant once that pull request has merged.
