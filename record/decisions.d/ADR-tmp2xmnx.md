@@ -11,8 +11,8 @@ summary: >-
   in the record's voice for a reader outside the record (a new
   collaborator, someone the argument is made to, the reader of a
   manuscript compiled from it). In plain prose it says what the line
-  asks, where it has got to, how firm that is, what moved recently, what is
-  open and what would move it next. It `summarizes` the line's account
+  asks, where it has got to, its standing, what is open and what would
+  move it next. It `summarizes` the line's account
   (SYNTHESIS) and adds nothing to it. Syntheses stay the record's working
   maps, unchanged. The owner asked for it on 2026-11-29, as what the
   synthesis prose should have given a reader and as raw material from
@@ -61,14 +61,17 @@ And then, deciding against rewriting the syntheses:
   - `superseded_by`, when the line moves and a new summary replaces it.
 
   SYNTHESIS gains the derived converse `summarized_by`.
-- **What it says.** Six short sections of plain prose, written for a
+- **What it says.** Five short sections of plain prose, written for a
   reader who has not read the line's entries:
   1. the question;
   2. where it has got to;
-  3. how firm it is;
-  4. what moved recently;
-  5. what is open;
-  6. what would move it next.
+  3. its standing;
+  4. what is open;
+  5. what would move it next.
+
+  It says nothing git already holds (what moved, and when), and nothing
+  true of the whole record rather than the line (that much of it was
+  developed in dialogue with language models).
 
   A closing "Where to read more" gives the codes of the accounts,
   readings and questions. The prose above it cites two kinds of entry
@@ -91,10 +94,26 @@ And then, deciding against rewriting the syntheses:
   someone we're making the argument to, someone reading a manuscript
   compiled from prose we assembled from items on the record like this
   one.
+- **Standing, in the record's words.** The summary says where the line
+  stands in the vocabulary the record already settles: the status
+  vocabulary's own glosses (Proposed is "offered … on evidence that is
+  suggestive rather than settling"), a claim's warrant (demonstrated,
+  empirical, interpretive), and status review and load-bearing as
+  ADR-057 uses them; not in words of its own such as "firm". It says
+  why the line is Proposed: not yet reviewed, awaiting a review, or
+  waiting on evidence.
+- **Load-bearing entries are promotion candidates.** A Proposed entry
+  that five or more entries rest on (luria's `load_bearing`) is one the
+  record already argues from. The summary lists the line's load-bearing
+  Proposed entries as functionally held and as the first candidates for
+  promotion at the next status review. The owner, on 2026-11-29:
+  "proposed items that evolve towards load bearing components over time
+  should be treated as functionally held by the record and be
+  highlighted as candidates for promotion via audit."
 - **What it may not do.** Add to the syntheses it summarizes. A claim
-  the summary seems to need is a claim, filed as one. Standing is said in
-  words ("proposed", "interpretive", "waits on a reading"), as a reader
-  needs it, not as codes.
+  the summary seems to need is a claim, filed as one. A concept it uses
+  in the record's sense and cannot cite is a TERM, filed in the same pull
+  request as the summary that needs it.
 - **When.** One per line, written or replaced when a filing moves the
   line, in that filing's pull request, beside the synthesis revision
   [ADR-151](ADR-151.md) already requires. It is Proposed until the owner has read it.

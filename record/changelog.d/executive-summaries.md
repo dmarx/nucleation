@@ -5,3 +5,8 @@
 ### Changed
 
 - [DP-005](docs/design-principles.md#dp-5), "No private brains", is widened at the owner's proposal to run both ways: an agent's outputs presume a human audience, and it reads the person's intent where they have not fully said it.
+
+### Added, for the first summary to cite
+
+- Three terms the organizational-affect line uses in its own sense: level (of organization) (TERM-tmpumegn), pleasantness (TERM-tmp06pwe) and behavioural addiction (TERM-tmpirhuh), all Proposed.
+- A's account of organizational self-perception, with three kinds of access that come apart (CLAIM-tmpkh2wh), and the owner's question whether phenomenal experience can be given an organizational account (QUESTION-tmpsphvk), refining what it is for a state to be felt.
