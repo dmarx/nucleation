@@ -398,6 +398,10 @@ vocabularies:
       migration:
         label: Migration
         blurb: what moves between this record and the Anthology of the SOTA, and why
+      style:
+        label: Style
+        blurb: a standing rule for how entries are written, applied each time one is; the style guide
+          (docs/style-guide.md) is generated from the decisions carrying this tag
   claim-roles:
     label: Voices
     blurb: "Whose voice a CLAIM is in, within the record's own deliberation. Not whether the record believes
@@ -2947,3 +2951,6 @@ views:
   readings-by-line:
     template: record/views.d/readings-by-line.md.j2
     output: docs/readings-by-line.md
+  style-guide:
+    template: record/views.d/style-guide.md.j2
+    output: docs/style-guide.md
