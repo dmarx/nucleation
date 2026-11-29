@@ -123,7 +123,7 @@ and addiction.
   and has chosen none.
 - **Whether organizational affect must be felt** ([QUESTION-059](../questions.d/QUESTION-059.md)), and
   behind it what being felt, phenomenal experience, is at all
-  (QUESTION-tmpjemvb). The record's line on evidence for experience asks
+  ([QUESTION-tmpjemvb](../questions.d/QUESTION-tmpjemvb.md)). The record's line on evidence for experience asks
   how it could be told: what
   criterion would say whether an organized whole is a subject of
   experience ([QUESTION-046](../questions.d/QUESTION-046.md)), and what separates an organization that
