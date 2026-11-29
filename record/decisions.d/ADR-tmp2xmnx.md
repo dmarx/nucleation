@@ -72,7 +72,7 @@ And then, deciding against rewriting the syntheses:
 
   A closing "Where to read more" gives the codes of the accounts,
   readings and questions. The prose above it cites two kinds of entry
-  where it uses them: the record's TERMs, at first use, as ADR-038
+  where it uses them: the record's TERMs, at first use, as [ADR-038](ADR-038.md)
   requires wherever a concept is used in the record's sense; and the
   claims it reports, at the sentence that reports each. A sentence that
   reads as a definition ("a recommendation is a claim on someone else's

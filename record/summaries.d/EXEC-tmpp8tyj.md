@@ -39,47 +39,47 @@ The record's answer is a chain of ideas. Almost all of it is still
 proposed rather than settled, more for want of review than of evidence
 (see "How firm it is").
 
-The chain starts from one thesis (CLAIM-039): affect can be a
-functional property of an organized system (TERM-074). On this view,
-affect is a readiness to act (TERM-094) that takes precedence (TERM-017)
+The chain starts from one thesis ([CLAIM-039](../claims.d/CLAIM-039.md)): affect can be a
+functional property of an organized system ([TERM-074](../terms.d/TERM-074.md)). On this view,
+affect is a readiness to act ([TERM-094](../terms.d/TERM-094.md)) that takes precedence ([TERM-017](../terms.d/TERM-017.md))
 over other activity, and it does not require experience. Everything else
 in the line assumes it.
 
-On that root, an organization's valence (TERM-076), what counts as good
+On that root, an organization's valence ([TERM-076](../terms.d/TERM-076.md)), what counts as good
 or bad for it, is the running outcome of a negotiation among its
-perspectives (TERM-072), a persistent potential (TERM-078) that ranks
+perspectives ([TERM-072](../terms.d/TERM-072.md)), a persistent potential ([TERM-078](../terms.d/TERM-078.md)) that ranks
 the organization's states by what they do for its maintenance
-(CLAIM-440). Affect also belongs to a level: whose affect it is can be
+([CLAIM-440](../claims.d/CLAIM-440.md)). Affect also belongs to a level: whose affect it is can be
 said only once it is said which level of organization bears it
-(CLAIM-tmphxx78). A company's affect is not the sum of its employees'
-affect (TERM-tmpu7s9n), and passing affect from one level to another
-makes a new state rather than copying one (CLAIM-tmptjo0d).
+([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)). A company's affect is not the sum of its employees'
+affect ([TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)), and passing affect from one level to another
+makes a new state rather than copying one ([CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md)).
 
 The valence account turns out to describe wanting, not liking
-(CLAIM-438). In the evidence on incentive sensitization, what wins an
+([CLAIM-438](../claims.d/CLAIM-438.md)). In the evidence on incentive sensitization, what wins an
 agent's conflicts can grow while its pleasure stays flat or falls. So
 what the account calls valence is motivational, and pleasure itself,
 hedonic valence, is left without an account. The line's account of
 pleasantness begins one. Only some kinds of process can register that
-something went well (CLAIM-tmpndl8b), and doing so takes the ability to
-rank outcomes, not just to flag problems (CLAIM-tmpfn2fg).
+something went well ([CLAIM-tmpndl8b](../claims.d/CLAIM-tmpndl8b.md)), and doing so takes the ability to
+rank outcomes, not just to flag problems ([CLAIM-tmpfn2fg](../claims.d/CLAIM-tmpfn2fg.md)).
 
-Curation (TERM-tmpecif9) is where the level account and the
+Curation ([TERM-tmpecif9](../terms.d/TERM-tmpecif9.md)) is where the level account and the
 pleasantness account meet. The line proposes that a recommendation is a
 claim on someone else's appraisal, a claim to their preferential
-consumption (CLAIM-tmptme3r), and that what a feed (TERM-tmpe1umo) holds
+consumption ([CLAIM-tmptme3r](../claims.d/CLAIM-tmptme3r.md)), and that what a feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) holds
 is the affective environment of everyone downstream of it
-(CLAIM-tmpwrata). Addiction is where all three converge. The line
-proposes that behavioural addiction is a regime (TERM-019) that keeps
+([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md)). Addiction is where all three converge. The line
+proposes that behavioural addiction is a regime ([TERM-019](../terms.d/TERM-019.md)) that keeps
 winning precedence by changing the structure that decides future
-contests (CLAIM-tmpoj45s), whether in a person, in a feed or in an
+contests ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)), whether in a person, in a feed or in an
 institution.
 
 Three further parts hang off this chain without feeding it:
-- whether organizational affect is felt (QUESTION-059). The line uses
+- whether organizational affect is felt ([QUESTION-059](../questions.d/QUESTION-059.md)). The line uses
   "felt" in a functional sense, attended and available to the system's
-  other processes (CLAIM-439), not yet in the phenomenal sense of
-  consciousness (TERM-082);
+  other processes ([CLAIM-439](../claims.d/CLAIM-439.md)), not yet in the phenomenal sense of
+  consciousness ([TERM-082](../terms.d/TERM-082.md));
 - how affect shapes an organization's conduct toward others, including
   what a whole owes its parts;
 - how affect decides what an organization comes to know.
@@ -113,20 +113,20 @@ the claims that leaned on them were narrowed.
 ## What moved recently
 
 Two exchanges in late November 2026 added four of the line's parts: the
-level account, pleasantness and taste, curation in feeds, and affective capture (TERM-tmpxp9gg)
+level account, pleasantness and taste, curation in feeds, and affective capture ([TERM-tmpxp9gg](../terms.d/TERM-tmpxp9gg.md))
 and addiction.
 
 ## What is open
 
 - **What affect is, as a kind.** The record holds five candidate answers
   and has chosen none.
-- **Whether organizational affect must be felt** (QUESTION-059), and
+- **Whether organizational affect must be felt** ([QUESTION-059](../questions.d/QUESTION-059.md)), and
   behind it what being felt, phenomenal experience, is at all. The
   record asks the second in its line on evidence for experience: what
   criterion would say whether an organized whole is a subject of
-  experience (QUESTION-046), and what separates an organization that
+  experience ([QUESTION-046](../questions.d/QUESTION-046.md)), and what separates an organization that
   constitutes an experiential perspective from one that only processes
-  information (QUESTION-254).
+  information ([QUESTION-254](../questions.d/QUESTION-254.md)).
 - **Whether it needs a group subject at all.**
 
 None of these blocks the chain above, which is written to hold on any
