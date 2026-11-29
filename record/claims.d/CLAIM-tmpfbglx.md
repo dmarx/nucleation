@@ -43,7 +43,7 @@ summary: >-
   next turn takes up. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-437 THEORY-893 CLAIM-438 CLAIM-tmpotbk7 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-tmpotbk7 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpfbglx: Consumption has motivational, hedonic, functional and developmental dimensions, and liking measures only one
 

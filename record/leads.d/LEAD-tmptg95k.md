@@ -30,7 +30,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp4l9z2 LIT-tmppiqpu LIT-tmp92gg9 LIT-tmpt30u9 LIT-tmppp5yk CASE-tmpjq3qb — filed or registered from the same exchange, Proposed or Deferred -->
-<!-- inactive-ok-file: THEORY-893 — Proposed; the wanting–liking reading the measures are to be set against -->
 
 # LEAD-tmptg95k: Read the hyper-palatability studies for which of five mechanisms their evidence can tell apart
 

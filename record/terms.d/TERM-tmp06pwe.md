@@ -27,7 +27,7 @@ summary: >-
   [CLAIM-438](../claims.d/CLAIM-438.md)'s split and leaves the owner's reframing as a claim about
   the concept, not its definition. Adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-076 CLAIM-440 CLAIM-438 CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpdfz1y — Proposed; the claims stated in this term, the owner's reframing and its objection -->
+<!-- inactive-ok-file: TERM-076 CLAIM-440 CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpdfz1y — Proposed; the claims stated in this term, the owner's reframing and its objection -->
 
 # TERM-tmp06pwe: pleasantness
 

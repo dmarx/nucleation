@@ -37,7 +37,7 @@ summary: >-
   about it are unverified until read. It updates the 2016 statement held
   as [LIT-1461](LIT-1461.md), read for [THEORY-895](../theory.d/THEORY-895.md) (drugs sensitize wanting, not liking).
 ---
-<!-- inactive-ok-file: CLAIM-tmp6r7lu CLAIM-tmprmqsf THEORY-895 THEORY-893 CLAIM-438 — new or Proposed; the claims it was registered for and the wanting-liking entries it bears on -->
+<!-- inactive-ok-file: CLAIM-tmp6r7lu CLAIM-tmprmqsf — new or Proposed; the claims it was registered for and the wanting-liking entries it bears on -->
 
 # LIT-tmpms080: The Incentive-Sensitization Theory of Addiction 30 Years On
 

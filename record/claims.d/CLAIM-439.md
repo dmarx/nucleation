@@ -104,7 +104,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-355 — Proposed; the other self-model QUESTION-442 links, cited in the history note of 2026-11-11 -->
 <!-- inactive-ok-file: CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
 <!-- inactive-ok-file: THEORY-882 — Proposed; the beautiful-loop account, a rival on sufficiency, cited as open -->
-<!-- inactive-ok-file: CLAIM-438 — Proposed; the objection and reading filed with this batch, cited as open -->
 <!-- inactive-ok-file: CLAIM-440 THEORY-662 THEORY-873 THEORY-090 — Proposed, Open or Deferred; the account this extends, the readings it is grounded in and the questions it bears on, cited as open -->
 
 # CLAIM-439: Valence is felt when the system models it

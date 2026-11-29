@@ -43,7 +43,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmp4l9z2 LIT-tmppiqpu LIT-tmp92gg9 LIT-tmpt30u9 LIT-tmppp5yk — filed or registered from the same exchange, Proposed or Deferred -->
-<!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the wanting–liking entries the case is set beside -->
 
 # CASE-tmpjq3qb: Eating hyper-palatable food past fullness
 

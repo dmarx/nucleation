@@ -48,7 +48,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: TERM-tmpecif9 CLAIM-tmpdbs2c TERM-tmp366sr — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1196 CLAIM-437 CLAIM-438 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1196 CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmp4u58c: A perspective can curate other perspectives' outputs, an internal attention economy within a self
 

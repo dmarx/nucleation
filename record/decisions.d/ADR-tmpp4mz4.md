@@ -8,18 +8,18 @@ date: '2026-11-29'
 summary: >-
   A THEORY's status says whether the record holds the reading, as a
   CLAIM's does, and a new `warrant` field, from the claims' vocabulary,
-  says how its source supports it. A reading is held by ADR-057's test:
+  says how its source supports it. A reading is held by [ADR-057](ADR-057.md)'s test:
   its source is read in full, no rival on the record is preferred to it,
   nothing meets its `defeated_if`, and the owner assents, the record's
   arguing from it counting as holding. Strict evidential demands that are
   not defeaters (a replication, a primary study behind a review) move to
-  a LEAD or a QUESTION, as ADR-065 already routes them. The status glosses
+  a LEAD or a QUESTION, as [ADR-065](ADR-065.md) already routes them. The status glosses
   shared by claims and readings are reworded so that neither says
   anything about strength of evidence. The owner, 2026-11-29: "We should
   use similar criteria for determining when a THEORY is functionally held
   by the record as we do for CLAIMs." Piloted on the organizational-affect
   line's readings: the two Berridge readings go Active, and through them
-  CLAIM-438. Rejected: leaving status to carry evidential strength; a
+  [CLAIM-438](../claims.d/CLAIM-438.md). Rejected: leaving status to carry evidential strength; a
   degree-of-support scale.
 ---
 
@@ -28,8 +28,8 @@ summary: >-
 ## Context
 
 A CLAIM has three independent fields: `status`, whether the record holds
-it; `role`, whose voice it is in; and `warrant` (ADR-043), how it is
-supported. ADR-057's test then says when a claim is held, and an
+it; `role`, whose voice it is in; and `warrant` ([ADR-043](ADR-043.md)), how it is
+supported. [ADR-057](ADR-057.md)'s test then says when a claim is held, and an
 interpretive claim can be Active without any experiment.
 
 A THEORY had only `status` and `promote_when`, and `promote_when` was
@@ -38,14 +38,14 @@ written as the evidence that would settle the source's thesis:
 record reads". So status carried evidential strength, and a reading stayed
 Proposed until the world settled its thesis, even when the record argued
 in it throughout. On staging on 2026-11-29, 1,234 readings were Proposed
-although every source they name has a NOTE with status Read. ADR-065
+although every source they name has a NOTE with status Read. [ADR-065](ADR-065.md)
 relieved part of this by letting a title that reports what a source says
 go Active once read; it narrowed titles instead of separating the axes.
 
 The status review of the organizational-affect line (dmarx/nucleation#895)
-showed the cost: the Berridge reviews (THEORY-893, THEORY-895) are read in
+showed the cost: the Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)) are read in
 full and argued from by five claims, but stayed Proposed for want of
-primary studies, and CLAIM-438, which the owner conceded on 2026-10-23,
+primary studies, and [CLAIM-438](../claims.d/CLAIM-438.md), which the owner conceded on 2026-10-23,
 stayed Proposed with them. The owner:
 
 > "We should use similar criteria for determining when a THEORY is
@@ -64,10 +64,10 @@ stayed Proposed with them. The owner:
   argued reading, an essay or a theoretical proposal is interpretive. The
   NOTE's claims table, which grades each of the source's claims, is where
   it is read off. Optional while piloted; required of new readings once
-  this is adopted, as ADR-043 did for claims.
+  this is adopted, as [ADR-043](ADR-043.md) did for claims.
 - **A reading that carries a warrant states its `defeated_if`:** what would
   make the record give it up, or decline it.
-- **A reading is held by ADR-057's test,** adapted:
+- **A reading is held by [ADR-057](ADR-057.md)'s test,** adapted:
   1. its source is read in full (a NOTE with status Read);
   2. no rival reading on the record is preferred to it (a live `rivals`
      edge to a reading the record has not ruled against holds it back);
@@ -76,7 +76,7 @@ stayed Proposed with them. The owner:
      grounding on it or a term drawing on it, is what makes it a candidate.
 - **Evidence that is not a defeater is not a condition.** A demand for a
   replication, a primary study behind a review, or an independent test
-  moves to a LEAD or a QUESTION when the reading is held, as ADR-065 routes
+  moves to a LEAD or a QUESTION when the reading is held, as [ADR-065](ADR-065.md) routes
   it. Promoting a reading deletes its `promote_when`, as before.
 - **The shared status glosses are reworded.** Active: "the account the
   record holds and argues in; how it is supported is its warrant, not its
@@ -90,15 +90,15 @@ On the readings of the organizational-affect line that are on staging:
 
 | Reading | Warrant | Held? | Why |
 |---|---|---|---|
-| THEORY-893, wanting can rise without liking | empirical | Active | read in full (NOTE-1110); no rival; argued from by CLAIM-433, CLAIM-437, CLAIM-438, CLAIM-tmpoj45s, CLAIM-tmpdfz1y |
-| THEORY-895, drugs sensitize wanting, not liking | empirical | Active | read in full (NOTE-1109); no rival; argued from by CLAIM-437, CLAIM-438, CLAIM-447, CLAIM-tmpoj45s |
-| THEORY-055, appraisal elicits emotion as action readiness | interpretive | stays Proposed | its rival THEORY-057 is live and the record has not chosen |
-| THEORY-057, emotion categories are not natural kinds | empirical | stays Proposed | its rival THEORY-055 is live |
-| THEORY-101, consciousness began as hedonic valence | interpretive | stays Proposed | the thesis is argued in Veit's book, unread; NOTE-187 reads only the reply |
+| [THEORY-893](../theory.d/THEORY-893.md), wanting can rise without liking | empirical | Active | read in full ([NOTE-1110](../notes.d/NOTE-1110.md)); no rival; argued from by [CLAIM-433](../claims.d/CLAIM-433.md), [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), [CLAIM-tmpdfz1y](../claims.d/CLAIM-tmpdfz1y.md) |
+| [THEORY-895](../theory.d/THEORY-895.md), drugs sensitize wanting, not liking | empirical | Active | read in full ([NOTE-1109](../notes.d/NOTE-1109.md)); no rival; argued from by [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-447](../claims.d/CLAIM-447.md), [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md) |
+| [THEORY-055](../theory.d/THEORY-055.md), appraisal elicits emotion as action readiness | interpretive | stays Proposed | its rival [THEORY-057](../theory.d/THEORY-057.md) is live and the record has not chosen |
+| [THEORY-057](../theory.d/THEORY-057.md), emotion categories are not natural kinds | empirical | stays Proposed | its rival [THEORY-055](../theory.d/THEORY-055.md) is live |
+| [THEORY-101](../theory.d/THEORY-101.md), consciousness began as hedonic valence | interpretive | stays Proposed | the thesis is argued in Veit's book, unread; [NOTE-187](../notes.d/NOTE-187.md) reads only the reply |
 
-CLAIM-438 goes Active with them: its grounds are now held, nothing objects
+[CLAIM-438](../claims.d/CLAIM-438.md) goes Active with them: its grounds are now held, nothing objects
 to it, and the owner conceded it. The replication the Berridge readings
-asked for becomes LEAD-tmpn5932 (read a primary dissociation study and a
+asked for becomes [LEAD-tmpn5932](../leads.d/LEAD-tmpn5932.md) (read a primary dissociation study and a
 replication outside the originating laboratories). The two readings filed
 in dmarx/nucleation#895 (Frijda's characterization and Barad's agential
 cut) take a warrant once that pull request has merged.
@@ -109,9 +109,9 @@ cut) take a warrant once that pull request has merged.
   read readings Proposed and the line's core held back by its own sources.
 - **A degree-of-support scale** (weak, moderate, strong) on THEORY. The
   NOTE already grades each source claim; a second scale on the reading
-  would be a hand-kept copy (DP-003). The warrant says the kind, and the
+  would be a hand-kept copy ([DP-003](../../docs/design-principles.md#dp-3)). The warrant says the kind, and the
   NOTE the degree.
-- **Loosen ADR-065 for general titles.** That would hold a general thesis
+- **Loosen [ADR-065](ADR-065.md) for general titles.** That would hold a general thesis
   on a reading; the test above holds it only when the record argues from
   it, no rival is preferred, and the owner assents.
 
@@ -122,6 +122,6 @@ cut) take a warrant once that pull request has merged.
   review of each line; the worklist's "Proposed readings no source of which
   is read in full" section stays as it is, and a section for read,
   argued-from, Proposed readings would list the next candidates.
-- It takes over the question #895 left open, whether ADR-tmpxnntk should
+- It takes over the question [#895](https://github.com/dmarx/nucleation/issues/895) left open, whether ADR-tmpxnntk should
   extend from terms to claims: under this decision a reading a held claim
   grounds on is held by the same test.
