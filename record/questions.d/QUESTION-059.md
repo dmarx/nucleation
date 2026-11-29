@@ -35,6 +35,8 @@ summary: >-
   bear on it; none answers it as posed, and the body gives each one's
   limit. Deferred with its line on filing; Open since 2026-11-11, the
   owner having reopened the line on 2026-10-23.
+presupposes:
+- QUESTION-tmpjemvb
 ---
 <!-- inactive-ok-file: CLAIM-039 — Proposed; the organizational-affect claim this question bears on, its line reopened on 2026-10-23 -->
 
