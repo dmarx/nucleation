@@ -1,122 +1,82 @@
 ---
 status: Proposed
-title: 'Synthesis bodies read as one argument'
+title: 'Synthesis titles carry no part counts'
 version: 1
 tags:
 - record
 date: '2026-11-29'
 summary: >-
-  ADR-148 made titles addresses and moved assertions to `statement:`, and
-  this carries it to the SYNTHESIS scheme, body included. A synthesis's
-  title names its scope in 30 to 50 characters, with no code, thesis or
-  part count. Its statement gives the account's argument in one sentence.
-  Its body has five sections in order: "In brief" (plain prose, no codes),
-  "The argument" (numbered steps, each ending with the codes it uses),
-  "Where it stands", "Not stated on the record", and "Also integrated"
-  (components the argument does not use, so that `integrates` stays
-  complete). A step stays only if a later step needs it (the deletion
-  test), so the body assembles its components instead of restating them
-  side by side. Status and voice are not restated in parentheses, since the
-  views show them. Piloted on three syntheses before any sweep (DP-007).
-  Rejected: titles only, as ADR-148 did elsewhere; generating the body
-  from `integrates`; leaving the inventories.
+  A synthesis title is an address for its scope (ADR-148) and carries no
+  count of the parts or accounts it is over, since a count goes stale every
+  time a part is added; a count, where it matters, goes in the statement,
+  which is versioned. First application: the eleven line accounts whose
+  titles carried a count are retitled, their statements unchanged. Piloted
+  and withdrawn in the same pull request: rewriting synthesis bodies into a
+  fixed five-section form. The owner kept the bodies as they are and asked
+  instead for an executive summary written for a human reader, which is a
+  decision of its own. Rejected: leaving counts and updating them on each
+  revision.
 ---
 
-# ADR-tmpgf3fk: Synthesis bodies read as one argument
+# ADR-tmpgf3fk: Synthesis titles carry no part counts
 
 ## Context
 
-ADR-148 made titles addresses and moved each assertion to `statement:`,
-and has been applied scheme by scheme. Syntheses are its hardest case:
-- **Titles.** Their median title was 82 words on 2026-11-25. Several line
-  accounts were then retitled with part counts ("seven parts, one
-  thesis"), which go stale every time a part is added. Three had to be
-  retitled for that reason on 2026-11-28.
-- **Bodies.** The bodies are inventories. A typical paragraph names a
-  dozen codes, each followed by its voice and status in parentheses, the
-  information the generated current-account view already gives. A reader
-  cannot follow the argument through them, which defeats ADR-151's point
-  that a synthesis is an integration, not an inventory.
+ADR-148 made titles addresses and moved each assertion to `statement:`.
+When the synthesis scheme was retitled under it, line accounts took titles
+of the form "<line>: N parts, <gist>". On 2026-11-28, one filing added part
+syntheses to three lines. Their titles ("three accounts on valence", "five
+accounts, one thesis", "six parts, no more") became false and had to be
+retitled. The next filing that adds a part will do the same to whichever
+line it touches. On 2026-11-29 eleven line accounts carried a count.
 
-The owner, on 2026-11-29: "both title and content of syntheses need to be
-reworked to be useful, like we did for titles in other schemes". Asked for
-a sample: "show, don't tell". And on what is wrong with the present form:
-"there's a difference between assembling a bunch of ideas into a cohesive
-whole, and restating them in the same span of text. the current shape of
-the documents is an example of a 'shortcut'-esque misunderstanding of what
-'tie it all together' means." The deletion test below is the check that
-tells assembly from restatement.
+This pull request first piloted a wider change: synthesis bodies rewritten
+into five fixed sections, the argument cut to the steps a later step needs
+(the owner's diagnosis: "there's a difference between assembling a bunch
+of ideas into a cohesive whole, and restating them in the same span of
+text"). The owner reviewed the three samples and decided otherwise:
+
+> "maybe instead of completely overhauling the synthesis scheme, we adopt
+> your ADR … about avoiding putting numbers in titles, and then leave
+> synthesis as they are since you clearly find them useful, and we'll add
+> an "executive summary" object for me"
+
+The syntheses stay the record's working accounts. The prose for a human
+reader of a line goes in a new object, which is a decision of its own,
+filed in a separate pull request.
 
 ## Decision
 
-**Title.** An address for the scope, 30 to 50 characters, with no code,
-no thesis and no count of parts. Examples: "Organizational affect: the
-line account", or a part's topic.
+- **No counts in synthesis titles.** A title names the scope, as ADR-148
+  says. It carries no number of parts, accounts or components, and no word
+  that stands for one ("seven parts", "four accounts").
+- **The count, if wanted, goes in the statement.** The statement is
+  versioned, so a stale count is caught when the synthesis is revised.
+- **The gist stays.** A title may keep the account's gist ("parts around
+  one thesis", "sparsely linked parts"); only the count goes.
+- **First application, all eleven.** The count was the only change, and
+  the owner had already seen three of these titles reworded in
+  dmarx/nucleation#889. So this is the whole sweep, not a pilot:
+  - SYNTHESIS-016, -021, -031, -035 and -038;
+  - SYNTHESIS-043, -049, -066 and -088;
+  - SYNTHESIS-095 and -118.
 
-**Statement.** The argument's spine, in about 50 words. It says what the
-components together establish and how its moves depend on each other,
-with standing in words where it matters ("proposed", "open"). It does not
-list the parts. A statement that lists them is co-location in one
-sentence.
-
-**Body**, five sections in this order:
-
-1. **In brief.** Three to six sentences of plain prose with no codes:
-   what the scope asks, what the record holds, how firm it is, what is
-   open.
-2. **The argument.** Numbered steps, each one move in plain words ending
-   with the codes it uses in parentheses. Each step says what it takes
-   from an earlier step or supplies to a later one. **The deletion test:**
-   a step stays only if deleting it would leave a later step without its
-   footing, or if it is where earlier steps converge. A component that
-   fails the test goes to "Also integrated", as a branch hanging from the
-   step it uses. Where components pull against each other, the step says
-   how the account holds them together, or "Where it stands" says it does
-   not. Voice is named in words only where it matters to the argument.
-   Status is not restated. The target is under about 600 words.
-3. **Where it stands.** What is in force, what rests on proposals, what
-   is contested, and which questions are open.
-4. **Not stated on the record.** Each link the account needs that no
-   component states (ADR-075, ADR-131).
-5. **Also integrated.** Every `integrates` code the argument does not
-   use, grouped in a few words, so that the integration stays complete
-   without cluttering the argument.
-
-**What does not change.** What a synthesis is (ADR-084, ADR-151): nothing
-added, components keep their own status and voice, and `defeated_if`
-states fidelity. `integrates` loses nothing. Rewriting a synthesis into
-this form is a new version with a history note.
-
-**Pilot, then sweep (DP-007).** The first application is three syntheses
-of different kinds, in this decision's pull request:
-- SYNTHESIS-039, an older part account of will-organization;
-- SYNTHESIS-021, the organizational-affect line account, over its parts;
-- SYNTHESIS-tmpix86o, a new part account filed on 2026-11-28.
-
-The sweep of the other syntheses waits for the owner's review of these
-three, and follows the form as the review leaves it.
+  Bodies and statements are unchanged. As under ADR-148, a retitle that
+  changes no assertion takes no version bump.
 
 ## Alternatives considered
 
-- **Titles only, as ADR-148 did for the other schemes.** It fixes the
-  stale counts but leaves the inventories, which are what the owner said
-  are not useful.
-- **Generate the body from `integrates`.** A generated list of
-  components with their status is what the current-account view already
-  is. The argument is the part only a writer can supply, and it is the
-  part a synthesis exists for.
-- **Status quo.** Each revision appends another inventory paragraph, and
-  the syntheses grow (SYNTHESIS-104 is about 4,800 words) while staying
-  unreadable.
+- **Keep counts and update them on each revision.** That is a
+  hand-maintained projection of the `integrates` list, which DP-002 says
+  will drift, and it did.
+- **Rewrite synthesis bodies into a fixed form** (piloted here on
+  SYNTHESIS-039, -021 and -tmpix86o, and withdrawn). It would have made
+  the syntheses readable, at the cost of rewriting 127 accounts that work
+  as the record's internal maps. The owner chose to keep them and add a
+  separate summary for a human reader.
 
 ## Consequences
 
-- **Cost.** Each synthesis is rewritten by reading its components, not by
-  a script: 127 syntheses, about the work of three readings each. The
-  pilot measures it.
-- **Fidelity is easier to check.** A step can be read against the codes
-  it ends with. Under the inventory form, fidelity meant reading every
-  code.
-- **The skills change.** The synthesis-review skill's stage 4 and the
-  read-and-file skill's step 9b describe the body. They are amended with
-  the sweep, not before, so the pilot can still change the form.
+- Line-account titles stop going stale when parts are added.
+- A writer revising a line account keeps the title count-free, and states
+  any count in the statement.

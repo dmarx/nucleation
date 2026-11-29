@@ -3,7 +3,7 @@ number: 49
 status: Proposed
 formerly:
 - SYNTHESIS-tmp8lbdb
-title: 'Distributed agency: ten parts, no further claim'
+title: 'Distributed agency: parts, no further claim'
 statement: >-
   The distributed-agency line is ten part accounts, of conferral and
   authority, of availability before a deadline, of partners coming to depend
@@ -117,7 +117,7 @@ summary: >-
 <!-- inactive-ok-file: QUESTION-295 — Answered; cited as it refines QUESTION-083 -->
 <!-- inactive-ok-file: CASE-028 — Superseded by CASE-006; named as not integrated -->
 
-# SYNTHESIS-049: Distributed agency: ten parts, no further claim
+# SYNTHESIS-049: Distributed agency: parts, no further claim
 
 *The account of the distributed-agency line ("Distributed agency": what an organized whole is, and how its operative direction relates to its members'), over the accounts of its parts ([ADR-083](../decisions.d/ADR-083.md)). It
 integrates every entry whose `line` includes distributed-agency on

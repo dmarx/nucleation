@@ -1,27 +1,20 @@
 ---
 status: Proposed
-title: 'Organizational affect: the level that bears it'
+title: 'Affect is conditioned on the level that bears it'
 statement: >-
-  With what affect is left open, the account rests on the owner's proposal,
-  stated to hold on every answer, that an attribution names its level under
-  conditions against an observer's choice; levels inherit
-  nothing, so communication constitutes a composite's affect rather than
-  summing it, and whether that affect is its own is open
-version: 2
+  The record has not settled what affect is, and holds five answers; what the
+  filing of 2026-11-28 adds is that whichever kind it is, an attribution of
+  it is indexed to the level of organization that bears it, under conditions
+  that keep the index from becoming an observer's choice; affect can be
+  communicated and granted with no experience at either end, uptake of it is
+  not a grant, and communication between levels constitutes a different state
+  rather than copying one, so that a composite's affect is not its members'
+  aggregate, can be made of complementary local affects, can be held in place
+  between levels and can be maladaptive in the organization of processes that
+  are each in order; whether such integration helps individuate the
+  composite is open, and so is what makes it the composite's own
+version: 1
 history:
-- version: 2
-  date: '2026-11-29'
-  note: >-
-    Rewritten into the form of ADR-tmpgf3fk as a pilot (DP-007): title an
-    address, statement the argument, body restructured; no component added
-    or removed, nothing added. The old thesis title went into the
-    statement. The argument keeps only the steps a later step stands on,
-    from the open kind through the level index and its conditions to the
-    open question that turns on them; the entries on the communication of
-    affect to a grantor, on contagion, and on regimes and maladaptation
-    between levels, which no later step uses, are listed under "Also
-    integrated", and the old body's readings of the composite cases through
-    CLAIM-060 and CLAIM-440 were dropped.
 - version: 1
   date: '2026-11-28'
   note: >-
@@ -74,136 +67,167 @@ bears_on:
 - QUESTION-053
 - QUESTION-tmpvka10
 ---
-<!-- inactive-ok-file: ARG-tmpbdypt CASE-tmpl7s4k CLAIM-039 CLAIM-1347 CLAIM-1348 CLAIM-1349 CLAIM-437 CLAIM-442 CLAIM-tmp3ytl6 CLAIM-tmp4qs11 CLAIM-tmp7i837 CLAIM-tmp85bhw CLAIM-tmpa4257 CLAIM-tmpaqezl CLAIM-tmpe8c0w CLAIM-tmpfy74l CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpofhrc CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptjo0d LEAD-tmpkhlh1 QUESTION-053 QUESTION-544 QUESTION-tmpvka10 SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-021 SYNTHESIS-022 TERM-tmpu7s9n THEORY-101 — not in force (Proposed or Open); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-tmpbdypt CASE-tmpl7s4k CLAIM-039 CLAIM-1347 CLAIM-1348 CLAIM-1349 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-tmp3ytl6 CLAIM-tmp4qs11 CLAIM-tmp7i837 CLAIM-tmp85bhw CLAIM-tmpa4257 CLAIM-tmpaqezl CLAIM-tmpe8c0w CLAIM-tmpfy74l CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpofhrc CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptjo0d SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-021 SYNTHESIS-022 TERM-104 TERM-tmpu7s9n THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
-# SYNTHESIS-tmpix86o: Organizational affect: the level that bears it
+# SYNTHESIS-tmpix86o: Affect is conditioned on the level that bears it
 
-## In brief
+*A part synthesis of organizational-affect, beside [SYNTHESIS-020](SYNTHESIS-020.md) (valence as a negotiated potential), [SYNTHESIS-018](SYNTHESIS-018.md) (corporate affect and other-oriented affect) and [SYNTHESIS-022](SYNTHESIS-022.md) (feeling and access); the line's synthesis is [SYNTHESIS-021](SYNTHESIS-021.md). It takes the exchanges "Hyper Palatable Foods Explained" and "Explain Questions Answer Game" (ChatGPT, 2026-11-28) into account, and [QUESTION-544](../questions.d/QUESTION-544.md)'s alternatives, which no synthesis held. "A" is ChatGPT in those exchanges. It adds nothing. Its standing is its components'.*
 
-This part of the organizational-affect account asks what affect is, and
-which level of an organization bears it when processes at several levels
-are concerned with the same event. The record has not settled what affect
-is, so the account is built on what it proposes holds whatever affect turns
-out to be: an attribution of affect names the level that bears it, under
-conditions that keep the level from being an observer's choice. Because
-affect at one level is not inherited by another, what passes between
-levels has to make a new state rather than copy one, so a composite's
-affect is not its members' sum and the members' states alone do not settle
-whether the composite has any. Everything here is proposed and
-interpretive. What is open is the question the conditions pose at the end:
-when such affect is the composite's own.
+## The question
+
+What is affect, as the kind the line's entries are kinds of, and which
+organization bears it when processes at several levels are each concerned
+with the same event ([QUESTION-544](../questions.d/QUESTION-544.md), [QUESTION-053](../questions.d/QUESTION-053.md))? Since the line's root is
+that affect can be a property of an organized system ([CLAIM-039](../claims.d/CLAIM-039.md), in
+[SYNTHESIS-018](SYNTHESIS-018.md)), the second half is the line's own question: if a corporation
+can bear affect, so can its departments, and the record must say whose affect
+an attribution names.
 
 ## The argument
 
-1. **What affect is stays open, so the account needs what holds on every
-   answer.** Five answers stand and nothing filed chooses among them. A
-   requirement that held on only one would make the rest of the account
-   depend on that choice. (QUESTION-544; CLAIM-1349, CLAIM-1348,
-   CLAIM-1347, CLAIM-tmps1h34, CLAIM-tmp85bhw)
+**The kind is open.** The owner asked on 2026-11-26 what "affect" is under
+the record's account ([QUESTION-544](../questions.d/QUESTION-544.md)), and five answers stand side by side. On
+A it is the side of a motive that claims precedence ([CLAIM-1349](../claims.d/CLAIM-1349.md)); on B it
+spans claim and grant ([CLAIM-1348](../claims.d/CLAIM-1348.md)); on C it names no single kind, only the
+distinct quantities [CLAIM-527](../claims.d/CLAIM-527.md) separates ([CLAIM-1347](../claims.d/CLAIM-1347.md)). The owner's two
+proposals reorganize these. On D, readiness is affect and the claim to
+precedence is the emotion, which communicates affect to whatever grants or
+withholds it ([CLAIM-tmps1h34](../claims.d/CLAIM-tmps1h34.md)). On E, claimed and granted readiness are one
+kind at two levels ([CLAIM-tmp85bhw](../claims.d/CLAIM-tmp85bhw.md)), on the owner's reading of Frijda's
+action readiness as subthreshold potentiation ([CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)). Nothing in
+the filing chooses among them ([QUESTION-544](../questions.d/QUESTION-544.md), note of 2026-11-28).
 
-2. **That requirement is the level index.** The owner proposes that
-   whether an event is affectively significant, and with which sign, depends
-   on whose concerns at which level, and that affect at one level is neither
-   entailed by nor inherited from another. It is stated to hold on both the
-   owner's answers, and quantity by quantity on the answer that affect is no
-   single kind, which is what step 1 asks of it. Every later step is about
-   affect at a declared level. (CLAIM-tmphxx78; CLAIM-437)
+**Whatever it is, its attribution names a level.** The owner's thesis is
+that affect is level-conditional ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)): asking whether a system
+is in a positive or negative state is incomplete until one says whose
+concerns, at what level, since one meal can be good news metabolically, bad
+news to the gut and nothing to the household. A gives the index five
+conditions: the boundary that fixes which processes constitute the
+perspective, its maintained concerns, its action repertoire, its temporal
+horizon and its governing relations; and constitutive dependence does not
+entail affective alignment. The claim extends [CLAIM-437](../claims.d/CLAIM-437.md)'s
+perspective-relative valence from parties to one negotiation to the
+bearer's level, and carries [CLAIM-060](../claims.d/CLAIM-060.md)'s non-entailment from success and
+well-being to affect. It holds on D and E, and on C it would have to be
+stated for each kind ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md), "What it does not say").
 
-3. **The index needs a guard, and the guard sets the last step's
-   question.** Without one, an observer could name any level and find
-   affect there. ChatGPT supplies three conditions, the third being that the
-   dispositions belong to the declared perspective and are not projected
-   onto it. Steps 4 and 5 assume a perspective that meets them; step 7 finds
-   that, for a composite, the third is not yet shown to be met.
-   (CLAIM-tmpfy74l)
+**The index is not the observer's to set.** A limits the owner's thesis
+itself: level-conditionality is not observer-relativity, and attributing
+affect at a level takes concern-relative significance, its coupling to
+dispositions, and evidence that those dispositions belong to the declared
+perspective rather than being projected onto it ([CLAIM-tmpfy74l](../claims.d/CLAIM-tmpfy74l.md)). The first
+two are [TERM-104](../terms.d/TERM-104.md)'s features; the third is new, and the assistant's test for
+it joins [TERM-104](../terms.d/TERM-104.md)'s counterfactual criterion to [QUESTION-063](../questions.d/QUESTION-063.md)'s control for a
+shared drive.
 
-4. **Since levels inherit nothing, a relation between them must
-   constitute, not copy.** If affect is not inherited, a signal that reaches
-   another level cannot carry its affect across; it takes part in a
-   differently organized state there, as a child's hunger makes a caregiver
-   concerned, not hungry. It qualifies the owner's answer that claim and
-   grant are one readiness at two levels: what one level grants can become a
-   claim on the next, but whether it constitutes affect there depends on the
-   receiving level. The two ends are named constituent and compositional
-   affect. (CLAIM-tmptjo0d, TERM-tmpu7s9n; CLAIM-tmp85bhw,
-   CLAIM-tmpaqezl)
+**Affect can be communicated and granted unfelt.** The owner's observation,
+that a bodily message can be consequential without being conscious, as a
+reflex is, was carried by A to affective communication: a claim to
+precedence can be received, granted and acted on with no experience at
+either end, so that on D an unfelt emotion is possible ([CLAIM-tmpofhrc](../claims.d/CLAIM-tmpofhrc.md),
+with the withdrawal reflex and the baroreflex as specimens, [CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md)).
+The specimens do not carry it directly. A reflex is not shown to be
+affective, and [TERM-104](../terms.d/TERM-104.md) excludes it from the motivating perspectives, so the
+example supports the claim only by analogy, and only with functional affect
+granted, which rests on [CLAIM-039](../claims.d/CLAIM-039.md) ([ARG-tmpbdypt](../arguments.d/ARG-tmpbdypt.md), the assistant's). Whether a
+reflex arc is a grant at all is [TERM-101](../terms.d/TERM-101.md)'s question, and its note of
+2026-11-28 (the assistant's) decides it by modulability: an arc the
+organization can suppress or reset confers influence through a relation it
+keeps, and one it cannot grants nothing. The claim
+leaves [CLAIM-439](../claims.d/CLAIM-439.md)'s account of feeling as access standing ([CLAIM-439](../claims.d/CLAIM-439.md), note of
+2026-11-28; [SYNTHESIS-022](SYNTHESIS-022.md)).
 
-5. **So a composite's affect is not its members' aggregate.** If the
-   composite's state is constituted and not copied, members can be
-   distressed while the composite is oriented well, or the reverse, or their
-   states can compose no orientation at all. That last case is the one step 7
-   inherits: the members' states alone do not settle whether there is a
-   composite affect. (CLAIM-tmp7i837)
+**Uptake is not a grant.** D says a grant is the claim's uptake. A
+separates what that joins: a communication can be transmitted, acquire
+significance in the receiver, move the receiver's readiness, obtain
+authority, and make a difference to the outcome, and the third can happen
+without the fourth, as when someone's distress moves me and I still decline
+what they ask ([CLAIM-tmpa4257](../claims.d/CLAIM-tmpa4257.md)). The objection leaves D's split of affect,
+valence and emotion standing; D would need a narrower "uptake", and the
+repair is D's to make.
 
-6. **What settles it lies in the relations, not the states.** Two
-   organizations can share every present state (their configuration) and
-   differ in how one state would move another (their architecture), and
-   architecture is found by intervention. This gives step 7 the form of its
-   test: hold the members' states fixed, change their organization, and see
-   whether the composite's disposition follows. (CLAIM-tmpsyvwo)
+**Between levels, communication constitutes a state rather than copying
+one.** A metabolic process cannot shop or cook, yet its signal can recruit a
+person's repertoire, and a child's hunger makes a caregiver concerned, not
+hungry; inter-level communication translates concern-relative significance
+between repertoires, and its fidelity is what of the originating concern
+becomes consequential, not whether the receiver reproduces it
+([CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md)). That fits E's recursion, in which what is granted at one
+level becomes a claim at the next ([CLAIM-tmp85bhw](../claims.d/CLAIM-tmp85bhw.md), note of 2026-11-28). A
+names the two ends of the relation constituent and compositional affect,
+one relation seen from either side rather than two kinds of affect
+([TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)). Three consequences follow in A's development. A composite's
+affect is not the aggregate of its constituents': members can be distressed
+while the organization runs ahead, the organization's concerns can be
+frustrated while members are satisfied, and the members' states can fail to
+compose any orientation at all ([CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md)); the first three cases are
+[CLAIM-060](../claims.d/CLAIM-060.md)'s non-entailment read for affect, and the fourth is where
+[CLAIM-440](../claims.d/CLAIM-440.md) has no prevailing ordering. Collective affect can be constituted
+by differently directed local affects, researchers, engineers and
+methodologists each readied for a different part of one programme, so that
+alignment and integration come apart; on E that is collective readiness
+only where the collective's governance grants the parts' claims together
+([CLAIM-tmpod76p](../claims.d/CLAIM-tmpod76p.md), a third answer to [QUESTION-053](../questions.d/QUESTION-053.md) beside a group subject and
+members' convergence). And contagion and affective formation differ by
+route, not kind, since every affective change must be realized in the
+receiver's own dispositions; A drew the line between them as kinds, and
+withdrew it after the owner doubted it against the record's formalization
+([CLAIM-tmpsj0eu](../claims.d/CLAIM-tmpsj0eu.md)).
 
-7. **Whether that makes the affect the composite's own is open.**
-   ChatGPT's furthest hypothesis is that affective communication between
-   levels may help individuate the composite, though integration alone is
-   not agency. The open question is when the constituted state is the
-   composite's own rather than a pattern that moves its behaviour. The test
-   of step 6 is its starting point, and the third condition of step 3 is
-   what the test does not yet reach. A lead would build the test.
-   (CLAIM-tmp4qs11, QUESTION-tmpvka10; LEAD-tmpkhlh1)
+**What holds a composite's affect, and where it goes wrong.** A regime can
+be maintained by recurrent communication between levels without being
+maintained by either, as anxious interpretation tightens the body and the
+body's state sustains the anxiety; that is [TERM-051](../terms.d/TERM-051.md)'s bidirectional kind
+with an affective regime as its variable, and its test is [QUESTION-045](../questions.d/QUESTION-045.md)'s,
+cutting the maintaining link ([CLAIM-tmp3ytl6](../claims.d/CLAIM-tmp3ytl6.md)). Two people equally calm can
+differ in how each process's state would move the others'; A separates
+affective configuration, the present states, from affective architecture,
+the counterfactual sensitivities among them, and an intervention can change
+the second without the first ([CLAIM-tmpsyvwo](../claims.d/CLAIM-tmpsyvwo.md)). It is the split [CLAIM-429](../claims.d/CLAIM-429.md)
+holds for the loop of interpretation and cooperation, carried to affect, and
+A's toy model shows the split by construction (the assistant's check, in
+the same entry). On that split, maladaptation need not
+lie in any process: a threat process can detect, report and be read
+correctly while the governing relations grant it authority that frustrates
+every other concern, and neither the higher nor the lower level has
+normative priority by being higher or lower ([CLAIM-tmpe8c0w](../claims.d/CLAIM-tmpe8c0w.md), resting on
+[CLAIM-349](../claims.d/CLAIM-349.md)).
+
+**Whether integration makes the composite.** A's more ambitious hypothesis
+turns the order round: rather than individuated agents having affect and
+then communicating it, the organization of affective communication may help
+individuate the agent, a collective's communications coming to maintain an
+organization of concern and readiness that none of its members maintained
+([CLAIM-tmp4qs11](../claims.d/CLAIM-tmp4qs11.md)). A says itself that affective integration alone would not
+establish agency. What makes the integration the composite's own, rather
+than a pattern that moves its behaviour, is the open question the filing
+leaves ([QUESTION-tmpvka10](../questions.d/QUESTION-tmpvka10.md), refining [QUESTION-053](../questions.d/QUESTION-053.md)). A's test, organizations
+that behave alike and differ in architecture, perturbed, states the
+condition a test must meet and gives no design ([LEAD-tmpkhlh1](../leads.d/LEAD-tmpkhlh1.md)).
 
 ## Where it stands
 
-- In force: nothing the argument stands on. Every step rests on the
-  owner's level thesis (CLAIM-tmphxx78), which is proposed and interpretive,
-  and on ChatGPT's development of it.
-- Checked: only that ChatGPT's toy model separates architecture from
-  configuration by construction (the assistant's check, in CLAIM-tmpsyvwo).
-- Open: what affect is (QUESTION-544), and when constituents' communication
-  makes the composite's own affect (QUESTION-tmpvka10), which refines the
-  group-subject question (QUESTION-053).
-- The owner's two answers pull against each other: D splits affect from
-  the emotion that communicates it to a grantor (CLAIM-tmps1h34), E makes
-  claim and grant one kind at two levels (CLAIM-tmp85bhw). The account does
-  not reconcile them. Step 2 is stated to hold on both, but step 4 uses E's
-  reading.
-- Also unreconciled: the objection that uptake is not a grant
-  (CLAIM-tmpa4257) stands against D's equation of the two, and D's repair is
-  D's to make.
-- The entries on D's communication to a grantor rest on functional affect
-  (CLAIM-039), which waits on an objection (THEORY-101), as the
-  corporate-affect part holds (SYNTHESIS-018). They are not in the argument,
-  so this weakness does not reach it.
-- Beside this part: valence as a negotiated potential (SYNTHESIS-020),
-  corporate and other-oriented affect (SYNTHESIS-018), feeling and access
-  (SYNTHESIS-022); the line's account is SYNTHESIS-021. It takes in the
-  exchanges "Hyper Palatable Foods Explained" and "Explain Questions Answer
-  Game" (ChatGPT, 2026-11-28).
+Every component is Proposed or Open, and none is demonstrated. The filing
+did not answer [QUESTION-544](../questions.d/QUESTION-544.md); it made one requirement on every answer, that
+an attribution say whose concerns at which level, and A conceded the
+owner's thesis a limit, that the index is not the observer's. The weakest
+link is the one the line's root carries: the unfelt-communication claim and
+the reflex rest on functional affect, which waits on [THEORY-101](../theory.d/THEORY-101.md)'s objection
+to [CLAIM-039](../claims.d/CLAIM-039.md) ([SYNTHESIS-018](SYNTHESIS-018.md)). The relations between levels are A's
+interpretive development of the owner's thesis, with the record's own
+check showing only that A's toy model separates architecture from
+configuration by construction.
 
 ## Not stated on the record
 
-- **The level index on the first two answers.** CLAIM-tmphxx78 says how it
-  stands on the no-single-kind answer, D and E; no entry says whether it
-  holds where affect is the claim side only (CLAIM-1349), or spans claim and
-  grant without levels (CLAIM-1348).
-- **Step 4 on D.** CLAIM-tmp85bhw's note of 2026-11-28 files CLAIM-tmptjo0d
-  as a qualification of E's recursion; no entry says how constitution
-  between levels reads where an emotion is a communication to a grantor
-  (CLAIM-tmps1h34).
+- **The level index on alternatives A and B.** [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md) says how it
+  stands on C, D and E. No entry says whether it holds where affect is the
+  claim side only, or spans claim and grant without levels.
 - **The third attribution condition for a collective still forming.**
-  CLAIM-tmpfy74l asks that dispositions belong to a declared perspective,
-  and CLAIM-tmp4qs11 has affective integration help make the perspective; no
+  [CLAIM-tmpfy74l](../claims.d/CLAIM-tmpfy74l.md) asks that dispositions belong to a declared perspective,
+  and [CLAIM-tmp4qs11](../claims.d/CLAIM-tmp4qs11.md) has affective integration help make the perspective. No
   entry says how the condition is met before the composite is individuated.
-- **Affective uptake and the claim–grant gap.** CLAIM-tmpa4257's uptake
-  without grant resembles CLAIM-442's valence on the claim side with the
-  system's on the grant side; no entry says they are the same relation seen
-  from the receiver.
-
-## Also integrated
-
-- Communication of affect to a grantor, on D (no later step stands on it):
-  CLAIM-tmpofhrc, CASE-tmpl7s4k, ARG-tmpbdypt, CLAIM-tmpa4257.
-- Contagion and affective formation: CLAIM-tmpsj0eu.
-- Consequences of the level index that no later step uses: complementary
-  local affects, CLAIM-tmpod76p; a regime held between levels,
-  CLAIM-tmp3ytl6; maladaptation in the organization of processes,
-  CLAIM-tmpe8c0w.
+- **Affective uptake and [CLAIM-442](../claims.d/CLAIM-442.md)'s gap.** [CLAIM-tmpa4257](../claims.d/CLAIM-tmpa4257.md)'s affective
+  uptake without grant resembles [CLAIM-442](../claims.d/CLAIM-442.md)'s valence on the claim side with
+  the system's on the grant side; no entry says they are the same relation
+  seen from the receiver.

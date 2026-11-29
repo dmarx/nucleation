@@ -3,28 +3,16 @@ number: 39
 status: Proposed
 formerly:
 - SYNTHESIS-tmpiwxet
-title: 'Will-organization: keeping the capacity to govern'
+title: 'Stability of a regime does not entail viability'
 statement: >-
-  Stability does not entail viability; a regime, its governance and the
-  capacity to change it fail apart; so acting and keeping the capacity to
-  govern are different achievements, and that separation, with authority
-  held apart from access, yields a proposed lock-in: authority kept by
-  avoidance hiding the evidence against it
-version: 2
-history:
-- version: 2
-  date: '2026-11-29'
-  note: >-
-    Rewritten into the form of ADR-tmpgf3fk as a pilot (DP-007): title an
-    address, statement the argument, body restructured; no component added
-    or removed, nothing added. The old title, a thesis taken from one
-    component, became an address. The per-component inventory and the
-    voice-and-status list were dropped, since the views give them. At the
-    owner's word of 2026-11-29, the argument keeps only the steps a later
-    step rests on, and the branches that no later step uses (correction,
-    release, resolve, capture robustness) are listed as also integrated.
-    The old "Links tested as claims" link went under "Not stated on the
-    record", and "What it does not say" went into "Where it stands".
+  Maintaining an effective regime and maintaining the capacity to govern
+  among regimes are different achievements, since stability does not entail
+  viability: a protective regime can keep itself in place by shaping the
+  evidence and authority that would end it, an organization can record a
+  correction without maintaining the capacity it needs, and resolve, release
+  and a learned prior over which processes govern are among the relations
+  that keep or lose that capacity
+version: 1
 defeated_if: >-
   A component misstated or misattributed here; an in-force component of
   the part of the will-organization line on maintaining the capacity to
@@ -94,58 +82,144 @@ summary: >-
   conditions moved off its readings. The account adds nothing of its own;
   its standing is its components'.
 ---
-<!-- inactive-ok-file: CLAIM-445 CLAIM-446 CLAIM-465 QUESTION-292 SYNTHESIS-020 — Proposed or Answered; cited as components with their standing -->
+<!-- inactive-ok-file: CLAIM-445 CLAIM-446 CLAIM-465 SYNTHESIS-020 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: QUESTION-292 — Answered; components and citations, with their standing -->
 
-# SYNTHESIS-039: Will-organization: keeping the capacity to govern
+# SYNTHESIS-039: Stability of a regime does not entail viability
 
-*A part account of the will-organization line; the line's account is built over it.*
+*A part account of the will-organization line ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)); the line's account is built over it.*
 
-## In brief
+## The account
 
-This part asks what it takes for an organization, a person or an institution, not only to act effectively but to keep the capacity to change how it acts. The will paper's main result, held in force, is that these are different achievements: a regime can stay stable while the capacity to leave or revise it decays, as in an emergency whose restrictions produce the anomalies that keep them in place. From the same separation the record traces how such a lock-in can work. Having a signal is one thing and letting it govern is another, and a learned bias over which processes govern can keep authority where it is. The owner proposes that defensive authority kept in place this way, under avoidance that hides the evidence against it, accounts for some persistent anxiety and, at larger scale, for protective policies that maintain themselves. Those two proposals rest on model-level and adjacent evidence, and whether any disorder is such a lock-in is open. The record's other consequences of the separation, on correction, release, resolve and robustness, are held beside this chain but not used by it.
+**The main result.** [CLAIM-025](../claims.d/CLAIM-025.md) (the paper's, Section 6.2; Active): an operative
+regime, the governing organization among regimes and the capacity to
+transform that organization can persist or fail separately. It grounds on
+[CASE-036](../cases.d/CASE-036.md) (Northstar's self-sustaining emergency, a variant of [CASE-023](../cases.d/CASE-023.md)),
+[CASE-111](../cases.d/CASE-111.md) and [CASE-112](../cases.d/CASE-112.md), and uses [TERM-020](../terms.d/TERM-020.md), protective lock-in. [CLAIM-079](../claims.d/CLAIM-079.md) (the
+paper's, from viability theory; demonstrated, Active): stability does not
+entail viability. [ARG-007](../arguments.d/ARG-007.md) (Active) rests on both, grounds on [CASE-036](../cases.d/CASE-036.md) and
+concludes [CLAIM-099](../claims.d/CLAIM-099.md) (Active), the paper's main result: maintaining a regime
+of effective action and maintaining the capacity to govern among regimes
+"are not the same achievement". [CLAIM-018](../claims.d/CLAIM-018.md) (Active) reads Canguilhem's
+capacity for norm-changing as transformation capacity; its summary says
+its absence from [ARG-007](../arguments.d/ARG-007.md)'s premises "is how the record says so", that it is
+an interpretation and not a premise. [CASE-036](../cases.d/CASE-036.md)'s note of 2026-10-22 reads the
+emergency as a loss of the evidence needed to lift it, and release as a
+separate capacity.
 
-## The argument
+**Access, authority and action.** [CLAIM-349](../claims.d/CLAIM-349.md) (the owner's idea at U42, in A42's
+form; Active) rests on [CLAIM-025](../claims.d/CLAIM-025.md) and [CLAIM-027](../claims.d/CLAIM-027.md) and uses [TERM-020](../terms.d/TERM-020.md): access to
+a signal, its authority over action, and action on it are separable;
+overcontrol "is a maladaptive regime and not more control". [CASE-127](../cases.d/CASE-127.md)
+(United 173 and crew resource management, the owner's case) illustrates it
+and [CLAIM-424](../claims.d/CLAIM-424.md).
 
-1. A system can sit in a stable regime while losing access to the trajectories that would keep satisfying its constraints: stability does not entail viability. This supplies step 3 with its general premise, the paper's, from viability theory. (CLAIM-079)
+**Correction, release and resolve.** [CLAIM-422](../claims.d/CLAIM-422.md) (A24 and A25 on the owner's
+cases; Active) rests on [CLAIM-025](../claims.d/CLAIM-025.md) and grounds on [CASE-138](../cases.d/CASE-138.md) (Challenger to
+Columbia) and [CASE-135](../cases.d/CASE-135.md) (the Brookhollow fire): a corrective act, a
+procedure and a maintained capacity are three things. [CLAIM-465](../claims.d/CLAIM-465.md) (A24's
+line, found in the audit of 2026-10-27; Proposed) grounds on [CASE-135](../cases.d/CASE-135.md) and
+complements [CLAIM-027](../claims.d/CLAIM-027.md) and [CLAIM-422](../claims.d/CLAIM-422.md): flexibility needs release conditions as
+well as escalation, and [CLAIM-027](../claims.d/CLAIM-027.md)'s relations and [TERM-017](../terms.d/TERM-017.md) "name
+suspension, not release". [CLAIM-344](../claims.d/CLAIM-344.md) (the owner's frame at U37, A37's
+definition; Active) rests on [CLAIM-099](../claims.d/CLAIM-099.md), [CLAIM-277](../claims.d/CLAIM-277.md) and [CLAIM-331](../claims.d/CLAIM-331.md): resolve
+keeps a policy effective while keeping the capacity to revise it, and mere
+persistence is not resolve. [CASE-188](../cases.d/CASE-188.md) (proposed by the owner) illustrates it
+as a study separating corrigible resolve from entrenchment. [CASE-128](../cases.d/CASE-128.md) (A18's,
+at the owner's U18; Active; authenticity first), a variant of [CASE-013](../cases.d/CASE-013.md),
+illustrates it too: a password given to a friend in calm and refused under
+temptation, beside the same restriction imposed without consent; its
+summary says the warrant for the override "can be the agent's own earlier
+authorization, and that it is read from history, not present behaviour". [CLAIM-359](../claims.d/CLAIM-359.md) (the
+owner's question at U41, A41's answer; Active; distributed-agency first)
+rests on [CLAIM-025](../claims.d/CLAIM-025.md) and [CLAIM-282](../claims.d/CLAIM-282.md): robustness to compromised constituents
+lies in the processes that allocate, audit and revise authority, and can
+trade off against self-governance.
 
-2. Step 1's gap opens inside an organization as three things that can persist or fail apart: the operative regime, the governing organization among regimes, and the capacity to transform that organization. The paper's case is a Northstar emergency whose restrictions defer maintenance and so generate the anomalies that keep them in place, which it names protective lock-in. This separation is the premise everything after it shares. The case is what step 4 rereads, and the term is what steps 6 and 7 carry to other scales. (CLAIM-025; CASE-036, CASE-111, CASE-112; TERM-020)
+**Learned authority and governance-maintained anxiety.** [CLAIM-443](../claims.d/CLAIM-443.md) (the
+owner's, 2026-10-23; Active) rests on [CLAIM-277](../claims.d/CLAIM-277.md): a learned prior over which
+processes govern is a candidate mechanism for durable authority, "but
+persistence is not amortization". [QUESTION-045](../questions.d/QUESTION-045.md) (the fourth synthesis pass;
+Open) asks whether a disorder that outlasts its trigger is a protective
+lock-in at the individual scale; [QUESTION-292](../questions.d/QUESTION-292.md), split from it by the status
+review of 2026-10-27, is Answered by [THEORY-053](../theory.d/THEORY-053.md). [CLAIM-446](../claims.d/CLAIM-446.md) (the owner's,
+2026-10-23; Proposed) answers [QUESTION-045](../questions.d/QUESTION-045.md), resting on [CLAIM-443](../claims.d/CLAIM-443.md), [CLAIM-283](../claims.d/CLAIM-283.md)
+and [CLAIM-349](../claims.d/CLAIM-349.md) and using [TERM-020](../terms.d/TERM-020.md): some persistent anxiety may be
+governance-maintained, since under the avoidance that authority selects
+danger and safety predict the same observation. [CLAIM-445](../claims.d/CLAIM-445.md) (the owner's;
+Proposed; distributed-agency first) rests on [CLAIM-446](../claims.d/CLAIM-446.md) and carries the
+mechanism to institutions and states: a protective regime becomes
+self-maintaining when its interventions shift the evidence and authority
+that judge it.
 
-3. From steps 1 and 2 the paper concludes its main result: maintaining a regime of effective action and maintaining the capacity to govern among regimes are not the same achievement. This is one conclusion of the account. The other, steps 4 to 7, builds on step 2's separation and not on this result. (ARG-007, CLAIM-099)
+**Promotion conditions.** Seventeen Open questions were moved off readings
+when status reviews narrowed and promoted them. They attach to this part
+through those readings, not through relations to its components:
 
-4. To see how step 2's capacity is lost, the record divides governance further, resting on step 2: access to a signal, its authority over action, and action on it are separable, and overcontrol, which cuts access, is a maladaptive regime rather than more control. Reread through this, the Northstar emergency is a policy that controls access to the evidence needed to lift it. That is the shape steps 6 and 7 generalize, and it is the distinction step 6 rests on. (CLAIM-349; CASE-036)
+- from the readings around [CLAIM-446](../claims.d/CLAIM-446.md) (anxiety and avoidance): [QUESTION-325](../questions.d/QUESTION-325.md),
+  which names the "two belief-maintained rivals [CLAIM-446](../claims.d/CLAIM-446.md)'s test must hold
+  fixed", and [QUESTION-326](../questions.d/QUESTION-326.md) to [QUESTION-331](../questions.d/QUESTION-331.md) and [QUESTION-333](../questions.d/QUESTION-333.md); [QUESTION-303](../questions.d/QUESTION-303.md)
+  (PTSD sampling) refines [QUESTION-045](../questions.d/QUESTION-045.md);
+- from the readings around [CLAIM-443](../claims.d/CLAIM-443.md) (implementation intentions, habit,
+  eligibility traces, DBT): [QUESTION-307](../questions.d/QUESTION-307.md) to [QUESTION-311](../questions.d/QUESTION-311.md), [QUESTION-313](../questions.d/QUESTION-313.md) and
+  [QUESTION-314](../questions.d/QUESTION-314.md); [QUESTION-313](../questions.d/QUESTION-313.md) and [QUESTION-314](../questions.d/QUESTION-314.md) refine [QUESTION-088](../questions.d/QUESTION-088.md) of the
+  first part, and [QUESTION-308](../questions.d/QUESTION-308.md) refines [QUESTION-095](../questions.d/QUESTION-095.md) of distributed-agency;
+- from [THEORY-140](../theory.d/THEORY-140.md), which corroborates [CLAIM-422](../claims.d/CLAIM-422.md) and reports [CASE-138](../cases.d/CASE-138.md):
+  [QUESTION-334](../questions.d/QUESTION-334.md), normalization of deviance outside NASA.
 
-5. Step 4 says that authority over action is granted apart from access. What keeps such a grant in place is supplied by a candidate mechanism, a learned prior over which processes govern, with the limit that its persistence is not amortization. Step 6 rests on it. (CLAIM-443)
+Most of their summaries say they were moved "as [THEORY-285](../theory.d/THEORY-285.md)'s moved to
+[QUESTION-303](../questions.d/QUESTION-303.md)", and that mention is the only tie most of them have to
+another component.
 
-6. The owner's proposal joins steps 4 and 5 at the individual scale: anticipated threat grants defensive processes authority, and under the avoidance that authority selects, danger and safety predict the same observation. Repeated safety then need not correct the threat estimate, and the regime can outlast a corrected belief, a protective lock-in in step 2's sense. This is the record's candidate answer to whether a disorder that outlasts its trigger is such a lock-in. (CLAIM-446, QUESTION-045)
+## The components
 
-7. The owner carries step 6 to institutions and states, returning to step 2's organizational scale and its term: a protective regime becomes self-maintaining when its interventions shift the evidence and authority that judge it. It adds the criterion that keeps this from condemning all persistence: the regime has failed only where it has become less responsive to evidence that it is no longer needed. (CLAIM-445)
+- [CLAIM-025](../claims.d/CLAIM-025.md), the paper's; thesis, interpretive, Active.
+- [CLAIM-079](../claims.d/CLAIM-079.md), the paper's; thesis, demonstrated, Active; also formal-apparatus.
+- [CLAIM-099](../claims.d/CLAIM-099.md), the paper's main result; thesis, interpretive, Active.
+- [CLAIM-018](../claims.d/CLAIM-018.md), the paper's interpretation; thesis, interpretive, Active.
+- [ARG-007](../arguments.d/ARG-007.md), Active. [CASE-036](../cases.d/CASE-036.md), the paper's, Active. [TERM-020](../terms.d/TERM-020.md), the paper's, Active.
+- [CLAIM-349](../claims.d/CLAIM-349.md), the owner's; thesis, interpretive, Active.
+- [CASE-127](../cases.d/CASE-127.md), [CASE-135](../cases.d/CASE-135.md) and [CASE-138](../cases.d/CASE-138.md), the owner's cases with A's instances, Active.
+- [CLAIM-422](../claims.d/CLAIM-422.md), A's; thesis, interpretive, Active.
+- [CLAIM-465](../claims.d/CLAIM-465.md), A's; thesis, interpretive, Proposed.
+- [CLAIM-344](../claims.d/CLAIM-344.md), the owner's frame, A's definition; thesis, interpretive, Active; also distributed-agency.
+- [CASE-188](../cases.d/CASE-188.md), the owner's proposed study, Active. [CASE-128](../cases.d/CASE-128.md), A18's, Active; first line authenticity.
+- [CLAIM-359](../claims.d/CLAIM-359.md), the owner's question, A's answer; thesis, interpretive, Active; first line distributed-agency.
+- [CLAIM-443](../claims.d/CLAIM-443.md), the owner's; thesis, interpretive, Active; also distributed-agency.
+- [CLAIM-446](../claims.d/CLAIM-446.md), the owner's; thesis, interpretive, Proposed; also organizational-affect.
+- [CLAIM-445](../claims.d/CLAIM-445.md), the owner's; thesis, interpretive, Proposed; first line distributed-agency.
+- [QUESTION-045](../questions.d/QUESTION-045.md), Open. [QUESTION-292](../questions.d/QUESTION-292.md), Answered.
+- [QUESTION-303](../questions.d/QUESTION-303.md), [QUESTION-307](../questions.d/QUESTION-307.md) to [QUESTION-311](../questions.d/QUESTION-311.md), [QUESTION-313](../questions.d/QUESTION-313.md), [QUESTION-314](../questions.d/QUESTION-314.md), [QUESTION-325](../questions.d/QUESTION-325.md) to [QUESTION-331](../questions.d/QUESTION-331.md), [QUESTION-333](../questions.d/QUESTION-333.md) and [QUESTION-334](../questions.d/QUESTION-334.md), promotion conditions, Open; [QUESTION-308](../questions.d/QUESTION-308.md), [QUESTION-313](../questions.d/QUESTION-313.md) and [QUESTION-314](../questions.d/QUESTION-314.md) also distributed-agency.
 
-## Where it stands
+Elsewhere: [CLAIM-446](../claims.d/CLAIM-446.md) is also integrated by organizational-affect's account
+([SYNTHESIS-020](SYNTHESIS-020.md)).
 
-- In force: the paper's chain to the main result (CLAIM-079, CLAIM-025, ARG-007, CLAIM-099), and the two steps the mechanism builds on (CLAIM-349, CLAIM-443).
-- Interpretation, not premise: Canguilhem's norm-changing capacity as transformation capacity, deliberately absent from ARG-007's premises (CLAIM-018). Nor does viability establish what ought to persist (CLAIM-075, in the part on normative judgment).
-- Proposed: the mechanism's two conclusions. Governance-maintained anxiety (CLAIM-446) has evidence that "is model-level and adjacent". For self-maintaining protection (CLAIM-445), of the literatures "none shows a single self-confirming loop".
-- Held beside the chain, in force, but not used by it: a recorded correction is not a maintained capacity (CLAIM-422), resolve is revisable persistence (CLAIM-344), and robustness lies in authority processes (CLAIM-359). Release conditions (CLAIM-465) is proposed.
-- Pulling against the chain: the release proposal reads a regime that keeps authority as one lacking a release condition, but step 6's regime has one, disconfirmation, which its avoidance keeps from being met. The account does not reconcile the two. See the first bullet below.
-- Persistence: step 7's criterion separates a failed protective regime from an apt one, and resolve (CLAIM-344) separates revisable persistence from mere persistence. The account does not say these are the same line.
-- Contested: no component here is objected to on the record.
-- Open: whether a disorder that outlasts its trigger is a protective lock-in (QUESTION-045), with its PTSD refinement (QUESTION-303). Its evidential part, what would show that a maintaining link keeps a disorder in place, is answered (QUESTION-292).
+## Links tested as claims
+
+None is filed as a claim.
+
+- **Governance-maintained anxiety as escalation without release.** That
+  [CLAIM-446](../claims.d/CLAIM-446.md)'s regime is [CLAIM-465](../claims.d/CLAIM-465.md)'s case. Wrong on the components' own terms:
+  [CLAIM-446](../claims.d/CLAIM-446.md)'s regime has a release condition, disconfirmation, which the
+  avoidance it selects keeps from being observed. The narrower link, that a
+  release condition is idle where the escalated regime controls the evidence
+  that would meet it, is [CASE-036](../cases.d/CASE-036.md)'s note of 2026-10-22.
 
 ## Not stated on the record
 
-- That governance-maintained anxiety is a case of escalation without release (CLAIM-446 as a case of CLAIM-465). It is wrong on the components' own terms: CLAIM-446's regime has a release condition, disconfirmation, which the avoidance it selects keeps from being observed. The narrower link, that a release condition is idle where the regime controls the evidence that would meet it, is CASE-036's note of 2026-10-22, which is used in step 4. No claim states either.
-- That the mechanism of steps 4 to 7 explains how the capacity in the main result is lost: none of CLAIM-349, CLAIM-443, CLAIM-446 or CLAIM-445 rests on CLAIM-099. They rest, directly or through each other, on CLAIM-025.
-- That step 7's failure criterion and resolve's revisability are one criterion: CLAIM-445 does not cite CLAIM-344, and CLAIM-344 does not cite CLAIM-445.
-- Whether any disorder is such a lock-in (QUESTION-045): no in-force entry answers it, and the trial read on 2026-10-29 (RefraMED) "gives nothing on mechanism".
-- Which of the promotion conditions below bear on which claim here: they attach through the readings they were moved from, not through relations to these components.
+- Whether any disorder is such a lock-in ([QUESTION-045](../questions.d/QUESTION-045.md)): no Active entry
+  answers it, and the trial read on 2026-10-29 (RefraMED) "gives nothing on
+mechanism".
+- Which of the seventeen promotion conditions bear on which claim here,
+  beyond the readings they were moved from.
 
-## Also integrated
+## What it does not say
 
-- Other consequences of step 2's separation that no step uses. Correction: CLAIM-422, grounded on CASE-138 and CASE-135. Release: CLAIM-465, on CASE-135. Resolve: CLAIM-344, resting on CLAIM-099, illustrated by CASE-128 and the proposed study CASE-188. Capture robustness: CLAIM-359.
-- An illustration of step 4 that the chain does not need: CASE-127.
-- The interpretation kept out of the premises: CLAIM-018.
-- Promotion conditions from the readings on anxiety and avoidance, around CLAIM-446: QUESTION-325 (the two belief-maintained rivals its test must hold fixed), QUESTION-326, QUESTION-327, QUESTION-328, QUESTION-329, QUESTION-330, QUESTION-331 and QUESTION-333. QUESTION-303 also refines QUESTION-045.
-- Promotion conditions from the readings on implementation intentions, habit, eligibility traces and DBT, around CLAIM-443: QUESTION-307, QUESTION-308, QUESTION-309, QUESTION-310, QUESTION-311, QUESTION-313 and QUESTION-314.
-- The promotion condition from the reading of the Columbia board, which corroborates CLAIM-422: QUESTION-334, on normalization of deviance outside NASA.
-
-CLAIM-446 is also integrated by organizational affect's account (SYNTHESIS-020).
+- That governance-maintained anxiety or self-maintaining protection is
+  shown: [CLAIM-446](../claims.d/CLAIM-446.md) and [CLAIM-445](../claims.d/CLAIM-445.md) are Proposed. [CLAIM-446](../claims.d/CLAIM-446.md)'s evidence "is
+  model-level and adjacent", and of [CLAIM-445](../claims.d/CLAIM-445.md)'s literatures "none shows a
+  single self-confirming loop".
+- That Canguilhem is a premise of the main result ([CLAIM-018](../claims.d/CLAIM-018.md)).
+- That viability establishes what ought to persist ([CLAIM-075](../claims.d/CLAIM-075.md), in the part
+  on normative judgment).
+- Anything with standing of its own.

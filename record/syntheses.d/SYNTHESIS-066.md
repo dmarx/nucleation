@@ -3,7 +3,7 @@ number: 66
 status: Proposed
 formerly:
 - SYNTHESIS-tmpk0nka
-title: 'Pragmatic transport: twelve parts around survival'
+title: 'Pragmatic transport: parts around survival'
 statement: >-
   The pragmatic-transport line is twelve part accounts, of communicative
   kinds, of fidelity relative to receivers, of the communicative object and
@@ -76,7 +76,7 @@ summary: >-
 <!-- inactive-ok-file: ARG-002 ARG-012 ARG-013 ARG-021 — Rejected; cited with its standing -->
 <!-- inactive-ok-file: SYNTHESIS-005 SYNTHESIS-011 — Superseded; named as not integrated -->
 
-# SYNTHESIS-066: Pragmatic transport: twelve parts around survival
+# SYNTHESIS-066: Pragmatic transport: parts around survival
 
 *The account of the pragmatic-transport line, over the accounts of its
 parts ([ADR-083](../decisions.d/ADR-083.md)). It integrates every entry whose `line` includes

@@ -3,7 +3,7 @@ number: 43
 status: Proposed
 formerly:
 - SYNTHESIS-tmpoclez
-title: 'Realizability: four accounts, one separation'
+title: 'Realizability: accounts on one separation'
 statement: >-
   The realizability line is four accounts, of reaching under resources, of
   budgeted individuation, of assembly and productive nucleation, and of
@@ -65,7 +65,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-646 CLAIM-654 CLAIM-663 CLAIM-697 CLAIM-695 CLAIM-699 CASE-236 CLAIM-478 CASE-214 CASE-215 CASE-219 CASE-220 CASE-225 CLAIM-573 CLAIM-576 CLAIM-611 CLAIM-615 CLAIM-616 CLAIM-623 TERM-116 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-003 SYNTHESIS-010 — Superseded; cited as the entries their claims returned to, and not integrated -->
 
-# SYNTHESIS-043: Realizability: four accounts, one separation
+# SYNTHESIS-043: Realizability: accounts on one separation
 
 *The account of the realizability line ("Resource-bounded realizability
 and individuation", [ADR-073](../decisions.d/ADR-073.md)), over the accounts of its four parts

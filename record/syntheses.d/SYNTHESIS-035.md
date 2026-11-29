@@ -3,7 +3,7 @@ number: 35
 status: Proposed
 formerly:
 - SYNTHESIS-tmp4u1pa
-title: 'Will-organization: seven parts, one thesis'
+title: 'Will-organization: parts around one thesis'
 statement: >-
   The will-organization line is five accounts that meet at its central
   thesis, that maintained relations of efficacy decide which of an agent's
@@ -115,7 +115,7 @@ summary: >-
 <!-- inactive-ok-file: SYNTHESIS-036 SYNTHESIS-037 SYNTHESIS-044 SYNTHESIS-039 SYNTHESIS-041 SYNTHESIS-038 — placeholders for the codes of this review's part accounts -->
 <!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmprmqsf CLAIM-tmpsjgyu SYNTHESIS-tmp4fkt7 SYNTHESIS-tmpmh2jz — not in force; cited in version 6 from the exchanges of 2026-11-28 -->
 
-# SYNTHESIS-035: Will-organization: seven parts, one thesis
+# SYNTHESIS-035: Will-organization: parts around one thesis
 
 *The account of the will-organization line, over the accounts of its five parts ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)). A sixth part, normative judgment about organizations, became the line organizational-normativity at the split of will-organization ([ADR-089](../decisions.d/ADR-089.md)), and its 23 entries left this line. No account of the line was in force: the six syntheses that carry the line are Superseded, their content returned to claims ([ADR-084](../decisions.d/ADR-084.md)), and those claims are integrated here through the parts.*
 
