@@ -4,7 +4,6 @@ title: 'A style guide generated from the decisions tagged style'
 version: 1
 tags:
 - record
-- style
 date: '2026-11-29'
 summary: >-
   Decisions that set a standing rule for how entries are written carry the
