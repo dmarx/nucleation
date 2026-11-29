@@ -65,3 +65,18 @@ changes which questions the inquiry can reach.
   distribution the inquiry reaches with the capability.
 - **What to read.** [LEAD-tmplrmzp](../leads.d/LEAD-tmplrmzp.md) lists the literature on whether future
   knowledge can be predicted at all.
+
+## Note of 2026-11-29: the owner's sharper answer
+
+<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-tmpbhlwx CLAIM-tmp4q7ea — Proposed or new; the owner's answer and the assistant's gap fills on it -->
+
+The owner answered in reading A's direction, sharpened.
+- CLAIM-tmpuhaz6: intelligence is possessing a model that maps, to low
+  error, the current distribution to the one brought about, over a
+  region governed by the momentum trajectory. It supersedes
+  CLAIM-tmp4g772.
+- The assistant's gap fills: CLAIM-tmpbhlwx (error measured in predicted
+  utility) and CLAIM-tmp4q7ea (intelligence relative to a trajectory).
+
+The question stays Open. Reading B has not been ruled on, and the account
+has not been tested.

@@ -92,3 +92,13 @@ inquiry. [CLAIM-tmp9qno9](CLAIM-tmp9qno9.md) builds on this.
 
 Not that μ can be known. Only that it is the quantity the turn's third
 formulation needs.
+
+## Note of 2026-11-29: the owner, "yeah, exactly"
+
+<!-- inactive-ok-file: CLAIM-tmpuhaz6 CLAIM-tmpbhlwx — Proposed or new; the owner's claim built on this one and the assistant's gap fill on it -->
+
+The owner quoted this claim's point, that a capability's value has to be
+measured on the distribution it brings about, and answered "yeah,
+exactly". The owner then built CLAIM-tmpuhaz6 on it. The status is
+unchanged; the owner's endorsement is recorded here so that a later
+status decision can cite it.

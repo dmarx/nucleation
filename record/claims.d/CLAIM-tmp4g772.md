@@ -1,11 +1,19 @@
 ---
-status: Proposed
+status: Superseded
 title: Intelligence is inferring where an inquiry is going
 statement: >-
   Intelligence is the capability to infer the momentum of an inquiry: to
   predict the neighbourhood of questions it will end up in, and so the
   utility of a new capability for furthering it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Superseded by CLAIM-tmpuhaz6, the owner's sharper statement of the
+    same reading: intelligence is a low-error model mapping the current
+    distribution of questions to the one brought about, not prediction of
+    the neighbourhood of questions alone.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,6 +34,8 @@ answers:
 - QUESTION-tmplsgfs
 complements:
 - CLAIM-1106
+superseded_by:
+- CLAIM-tmpuhaz6
 summary: >-
   The owner's, 2026-11-29 (this session, dialectic regime), in reading A of
   the turn: "intelligence as the capability of ... being able to infer the
