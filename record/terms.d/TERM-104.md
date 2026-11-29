@@ -1,6 +1,6 @@
 ---
 number: 104
-status: Proposed
+status: Active
 formerly:
 - TERM-tmpszrpp
 title: 'motivating perspective'
@@ -10,7 +10,7 @@ statement: >-
   maintains, and whose significance conditions action readiness, a claim to
   control that the will-organization may or may not grant; motivating as a
   disposition, whether or not it is activated, granted or operative
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
@@ -18,6 +18,17 @@ history:
     Now draws on THEORY-055: concern-relative significance is "Frijda's
     concern pertinence ... read as one perspective's". First application
     of draws_on (ADR-095). No other change.
+- version: 3
+  date: '2026-11-29'
+  note: >-
+    Adopted at the status review's ruling; the owner asked for this audit
+    on 2026-11-29 and assents by merging (ADR-057), which meets the
+    summary's "adopting it is the owner's call". The definition is
+    unchanged since version 1: no rival term or DISTINCTION disputes it,
+    TERM-118 records its sense of "disposition", and CLAIM-1233,
+    CLAIM-1349, CLAIM-549 and CLAIM-tmpfy74l use it in this sense,
+    CLAIM-tmpfy74l stating its conditions in the term's two features and
+    counterfactual criterion. Individuation stays open (QUESTION-276).
 tags:
 - motivation
 - emotion-and-affect

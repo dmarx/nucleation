@@ -15,7 +15,7 @@ statement: >-
   is how far the negotiation's decisions follow that ordering, and
   ambivalence, where no ordering prevails, differs from neutrality, where
   one prevails and the organization keeps to its course
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-27'
@@ -65,6 +65,18 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 4 abstract (ADR-147). No change
     of title or status.
+- version: 7
+  date: '2026-11-29'
+  note: >-
+    THEORY-101 removed from grounds at the status review's ruling; the
+    owner asked for this audit on 2026-11-29 and assents by merging
+    (ADR-058). The claim cites Veit for the phrase "common currency" that
+    part 2 reframes, and as the identity of felt valence with the
+    currency that "What it does not say" declines and that THEORY-101's
+    body sets beside this account as a rival regime; it does not stand on
+    Veit's thesis that consciousness began as hedonic valence. An
+    attribution and a rival take no edge, and the body keeps the
+    citation. Status unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -113,7 +125,6 @@ grounds:
 - LIT-1449
 - LIT-1438
 - THEORY-027
-- THEORY-101
 summary: >-
   The owner's, 2026-10-23, in the discussion of [THEORY-101](../theory.d/THEORY-101.md) that followed
   the corporate psychopathy filing: "what if the 'appraisal' is the
@@ -491,3 +502,16 @@ assessed as neutral ([LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md)). The assistan
 with a neutral reference inside the acceptable region, any positive
 appraisal of an acceptable encounter already orders that region, as the
 owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the claim is unchanged.
+
+## Note of 2026-11-29: what holds it back
+
+Three objections are unanswered: CLAIM-441's flow case, which presses
+through exits 1, 2 and 4 now that CLAIM-872 has removed exit 3; CLAIM-468,
+which holds clause 3 open for both signs, CLAIM-505's reply being Proposed;
+and the owner's CLAIM-tmphyvh3, which holds that consequence 1's "undefined"
+should read "unobserved" where the rankings disagree on a pair the window
+did not present, neither conceded nor answered. Its term TERM-076 is
+Proposed on the same three. The note of 2026-10-30 named the premise
+CLAIM-039 as held by THEORY-101's identification of valence with a felt
+state; CLAIM-039 goes Active at this review, so that no longer holds the
+claim back.

@@ -320,3 +320,12 @@ open; its fourth exit would change this definition's nonvacuity
 condition. The intensity clause is [CLAIM-440](../claims.d/CLAIM-440.md)'s clause 3, and Orehek et al.
 ([LIT-1854](../literature.d/LIT-1854.md)) find positive affect lowering a goal's priority where goals
 compete, which [CLAIM-468](../claims.d/CLAIM-468.md) presses against it.
+
+## Note of 2026-11-29: what holds it back
+
+The nonvacuity condition is disputed by the owner's CLAIM-tmphyvh3, which
+reads a window with no contested pair as leaving valence unobserved, not
+undefined, wherever the rankings disagree on a pair the window did not
+present; which reading the definition takes is the owner's choice, not yet
+made. CLAIM-441's flow case, whose fourth exit would change the same
+condition, and CLAIM-468's objection to the intensity clause are unanswered.

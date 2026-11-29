@@ -142,3 +142,11 @@ satisficing account reads the shift (Fulford et al., p. 1021), and which
 [CLAIM-505](CLAIM-505.md) presses as an objection. The claim does not argue the
 first, and until it does its positive half shows a goal losing priority,
 not the ordering losing its hold.
+
+## Note of 2026-11-29: what holds it back
+
+CLAIM-505's reply is unanswered: on Carver's satisficing reading a goal's
+lowered priority under positive affect is the prevailing ordering moving
+effort to the goal furthest behind, and this claim does not argue that it is
+instead a weaker hold of the ordering, which its positive half needs. Its
+negative half rests on one model, Hesp et al.'s T-maze agent.
