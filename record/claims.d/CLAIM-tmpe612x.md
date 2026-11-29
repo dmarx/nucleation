@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'A positive appraisal of an adequate encounter already orders its adequacy class'
 statement: >-
   If positive appraisal is read, as A16 reads it, as an encounter's
@@ -11,7 +11,17 @@ statement: >-
   condition, evaluative refinement beyond adequacy; the condition fails
   only for a process whose positive appraisals fall on encounters outside
   the acceptable region or whose neutral reference is not acceptable
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Set Active at the status review's ruling; the owner asked for this
+    audit on 2026-11-29 and assents by merging. A demonstrated
+    derivation, checked step by step: given A16 §4's reading of positive
+    appraisal and a neutral reference with Q(x₀) = 1, any positive
+    appraisal of an acceptable encounter is the witness evaluative
+    refinement beyond adequacy asks for. The claim is unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: >-

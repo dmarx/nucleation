@@ -83,3 +83,7 @@ epistemic; A16 leaves that as "What distinguishes a consummatory ordering
 whose positive evaluations constitute pleasantness from the other
 evaluative orderings an organization is capable of forming?", held in
 [QUESTION-tmpmqrto](../questions.d/QUESTION-tmpmqrto.md).
+
+## Note of 2026-11-29: what holds it back
+
+It rests on CLAIM-tmpndl8b, which is Proposed. A16's graded obstruction detector, which orders encounters by severity without appraising any positively, is unanswered for the unrestricted ordering in the title; restricting it to an ordering within an adequacy class would answer it, and CLAIM-tmpe612x shows that form is met.
