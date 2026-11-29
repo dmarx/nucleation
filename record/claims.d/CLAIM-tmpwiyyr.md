@@ -42,7 +42,7 @@ summary: >-
   recommendation. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-177 — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: TERM-177 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-1321 CLAIM-tmpb476o CLAIM-1344 CLAIM-1304 CLAIM-1242 TERM-tmpcxbrk TERM-tmpe1umo — Proposed or Superseded; the claim this restates, its premise, the owner's journal, A's tag, the assistant's claim on the host, and the owner's terms -->
 
 # CLAIM-tmpwiyyr: Only judgements need keeping in a feed's record

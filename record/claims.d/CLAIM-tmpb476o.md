@@ -42,7 +42,7 @@ summary: >-
   wording is A's (ChatGPT's, at A11 and A29); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1321 — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-1321 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-1302 CLAIM-250 CLAIM-tmpwiyyr TERM-tmpcxbrk TERM-tmpe1umo DISTINCTION-tmpz91qv — Proposed or Superseded; the claim this restates, its premise and successor, and the owner's terms -->
 
 # CLAIM-tmpb476o: A record keeps the provenance of selection

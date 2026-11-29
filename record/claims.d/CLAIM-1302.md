@@ -68,9 +68,9 @@ works:
 superseded_by:
 - CLAIM-tmpb476o
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-tmpb476o — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
-<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by TERM-tmpe1umo; this claim is itself superseded by CLAIM-tmpb476o, stated in the new terms -->
+<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by the owner's feed (cache); this claim is itself superseded, by its restatement in the new terms -->
 <!-- inactive-ok-file: CLAIM-250 CLAIM-1321 — Proposed or Superseded; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
 
 # CLAIM-1302: A feed's memory is provenance, not cache

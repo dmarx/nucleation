@@ -134,7 +134,7 @@ integrates:
 - TERM-tmpe1umo
 - CLAIM-tmplqqqc
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-178 CLAIM-181 CLAIM-189 CLAIM-250 CLAIM-295 CLAIM-314 CLAIM-301 CLAIM-184 CLAIM-762 CLAIM-763 CLAIM-764 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-288 QUESTION-289 — Answered; components, with their standing -->
 <!-- inactive-ok-file: CLAIM-tmpu1fef CLAIM-tmp5zt7f TERM-tmp96b3g TERM-tmp3t5jq CLAIM-tmp48l62 CLAIM-tmpg2wk1 ARG-tmpedexz CLAIM-tmpdid0k CLAIM-tmp6toz6 CLAIM-tmpi0o8t CLAIM-tmpby6hz CLAIM-tmpwlw8t CLAIM-tmpdkwbk CLAIM-tmp6tc1j CLAIM-tmpnf6q4 CLAIM-tmp8gkmi CLAIM-tmpyk9r5 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->

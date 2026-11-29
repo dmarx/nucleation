@@ -107,7 +107,7 @@ bears_on:
 - QUESTION-542
 - QUESTION-534
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
 <!-- inactive-ok-file: CLAIM-1229 CLAIM-1258 CLAIM-1306 CLAIM-1323 CLAIM-1325 CLAIM-178 CLAIM-1283 TERM-175 CLAIM-1292 CLAIM-1224 CLAIM-1273 CLAIM-1215 CLAIM-1223 CLAIM-1344 TERM-177 CLAIM-1304 CLAIM-1302 CLAIM-1321 CLAIM-1330 CLAIM-1291 CLAIM-1346 CLAIM-1242 CLAIM-1290 CLAIM-1226 CLAIM-1213 CLAIM-1314 CLAIM-1299 ADR-143 ADR-146 ADR-151 — Proposed; the line's components filed or mapped from the exchange "Hyper article interpretation", the manuscript protocol cited as context, and the decisions that made the line and this kind of synthesis -->
 <!-- inactive-ok-file: ARG-tmp4jnoo CLAIM-656 CLAIM-tmp8cmnk CLAIM-tmpe8jb6 CLAIM-tmpf63mn CLAIM-tmpgi8hw CLAIM-tmpjzkiw CLAIM-tmpkkn1e CLAIM-tmple6cc CLAIM-tmpsu10j CLAIM-tmpv5kyd CLAIM-tmpxxoox DISTINCTION-tmprzhyk SYNTHESIS-017 SYNTHESIS-tmp8lqlr TERM-tmpcxbrk TERM-tmpe1umo TERM-tmpvccfp — not in force; cited in version 2 from the exchange "Explain Questions Answer Game" -->

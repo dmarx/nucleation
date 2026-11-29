@@ -36,7 +36,7 @@ summary: >-
   delivery", is A's. Filed in the owner's voice; adopting it is the owner's call; it
   supersedes TERM-177 (2026-11-28).
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of CLAIM-1302 and CLAIM-1321 in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmppiv05 CLAIM-tmptpeh3 DISTINCTION-tmpz91qv TERM-177 TERM-tmpcxbrk — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # TERM-tmpe1umo: feed (cache)

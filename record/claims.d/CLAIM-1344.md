@@ -94,8 +94,8 @@ which "already uses volunteer taggers to curate scholarly information".
 
 ## Note of 2026-11-28: TERM-177 superseded (the assistant, at the owner's request)
 
-<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`): replaced by TERM-tmpe1umo, so ask again whether the owner restates this claim in the new terms -->
-<!-- inactive-ok-file: TERM-tmpe1umo TERM-tmpcxbrk CLAIM-tmpwiyyr DISTINCTION-tmpz91qv — Proposed or new; the owner's new terms and the assistant's restatement of CLAIM-1321 -->
+<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`): replaced by the owner's feed (cache), so ask again whether the owner restates this claim in the new terms -->
+<!-- inactive-ok-file: TERM-tmpe1umo TERM-tmpcxbrk CLAIM-tmpwiyyr DISTINCTION-tmpz91qv — Proposed or new; the owner's new terms and the assistant's restatement of the feed-memory claim -->
 
 This claim is stated in TERM-177, "a view (with a memory) over data". The
 owner's U17 in the exchange "Explain Questions Answer Game" narrows feed
