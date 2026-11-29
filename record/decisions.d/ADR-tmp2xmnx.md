@@ -69,9 +69,12 @@ And then, deciding against rewriting the syntheses:
   4. what is open;
   5. what would move it next.
 
-  It says nothing git already holds (what moved, and when), and nothing
-  true of the whole record rather than the line (that much of it was
-  developed in dialogue with language models).
+  It leaves out what can be derived mechanically from git (what moved,
+  and when), and what is true of the whole record rather than the line
+  (that much of it was developed in dialogue with language models). This
+  is not a bar on git as a source: where a commit message or pull request
+  says something about the line better than the record does, the summary
+  lifts it, and the record should take it in too.
 
   A closing "Where to read more" gives the codes of the accounts,
   readings and questions. The prose above it cites two kinds of entry
