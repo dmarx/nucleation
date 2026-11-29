@@ -3,7 +3,7 @@ number: 95
 status: Proposed
 formerly:
 - SYNTHESIS-tmpt2tjp
-version: 7
+version: 6
 history:
 - version: 2
   date: '2026-11-17'
@@ -77,17 +77,7 @@ history:
     the line's rewrite under ADR-151. Retitled from
     'Dependence-and-domination: six parts, no more', which the shared part
     made false.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    Retitled from "Dependence-and-domination: six parts and a bridge" to
-    "Dependence-and-domination: parts and a bridge" at the owner's request
-    of 2026-11-28, to demonstrate the recommendation that a line account's
-    title carry no count of its parts, since a count goes stale with each
-    part added (this title was changed for that reason in its previous
-    version). ADR-148 makes a title an address; the statement, which holds
-    the count, is unchanged.
-title: 'Dependence-and-domination: parts and a bridge'
+title: 'Dependence-and-domination: six parts and a bridge'
 statement: >-
   The dependence-and-domination line is six accounts: what wholes and parts
   owe and claim; what those who govern an arrangement others depend on owe;
@@ -177,7 +167,7 @@ summary: >-
 <!-- inactive-ok-file: ARG-099 — Rejected; cited with its standing -->
 <!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-tmp1h9gx CLAIM-tmp4hu4p CLAIM-tmp8yofo CLAIM-tmpddker CLAIM-tmpmrtjn CLAIM-tmpvdk7o SYNTHESIS-104 SYNTHESIS-106 SYNTHESIS-107 SYNTHESIS-tmplyx8o — not in force; cited in version 6 from the exchange "Hyper Palatable Foods Explained" -->
 
-# SYNTHESIS-095: Dependence-and-domination: parts and a bridge
+# SYNTHESIS-095: Dependence-and-domination: six parts and a bridge
 
 *The account of the dependence-and-domination line, "Wholes, parts and dependence", split from organizational-normativity ([ADR-100](../decisions.d/ADR-100.md)) at the owner's approval of 2026-11-15 ("yes on the two line split"). It is a line account over the accounts of its parts ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)). Version 1 had two parts. Version 2 (2026-11-17) adds the four filed at the interim synthesis review of that day, after the filing of the exchange "Assess Depp Heard Abuse" (the curation entry of 2026-11-17, 20:57:46). Version 3 (2026-11-18) follows the readings of that exchange's works and the reconciliation of its two filings; the four later part accounts were revised with it, and the readings are cited by the part accounts as the support each component has, by the THEORY that carries the relation. "Organization" is [TERM-074](../terms.d/TERM-074.md)'s sense 1, a relational arrangement, by default, and the bearer of an obligation is kept apart from its ground; each part account says which sense each component declares, and assigns none where a component declares none. Every link below is attributed to the part account or component that states it.*
 

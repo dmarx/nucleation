@@ -3,7 +3,7 @@ number: 35
 status: Proposed
 formerly:
 - SYNTHESIS-tmp4u1pa
-title: 'Will-organization: parts around one thesis'
+title: 'Will-organization: seven parts, one thesis'
 statement: >-
   The will-organization line is five accounts that meet at its central
   thesis, that maintained relations of efficacy decide which of an agent's
@@ -15,7 +15,7 @@ statement: >-
   shared with organizational-affect join it, capture and addiction as
   regimes that keep their own precedence, and pleasantness and hedonic
   pursuit
-version: 7
+version: 6
 history:
 - version: 2
   date: '2026-11-11'
@@ -64,16 +64,6 @@ history:
     waits for the line's rewrite under ADR-151. Retitled from
     'Will-organization: five accounts, one thesis', which the added parts
     made false.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    Retitled from "Will-organization: seven parts, one thesis" to "Will-
-    organization: parts around one thesis" at the owner's request of
-    2026-11-28, to demonstrate the recommendation that a line account's
-    title carry no count of its parts, since a count goes stale with each
-    part added (this title was changed for that reason in its previous
-    version). ADR-148 makes a title an address; the statement, which holds
-    the count, is unchanged.
 defeated_if: >-
   A part account or component misstated or misattributed here; an
   in-force component of the will-organization line that no part account
@@ -125,7 +115,7 @@ summary: >-
 <!-- inactive-ok-file: SYNTHESIS-036 SYNTHESIS-037 SYNTHESIS-044 SYNTHESIS-039 SYNTHESIS-041 SYNTHESIS-038 — placeholders for the codes of this review's part accounts -->
 <!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmprmqsf CLAIM-tmpsjgyu SYNTHESIS-tmp4fkt7 SYNTHESIS-tmpmh2jz — not in force; cited in version 6 from the exchanges of 2026-11-28 -->
 
-# SYNTHESIS-035: Will-organization: parts around one thesis
+# SYNTHESIS-035: Will-organization: seven parts, one thesis
 
 *The account of the will-organization line, over the accounts of its five parts ([ADR-083](../decisions.d/ADR-083.md), [ADR-084](../decisions.d/ADR-084.md)). A sixth part, normative judgment about organizations, became the line organizational-normativity at the split of will-organization ([ADR-089](../decisions.d/ADR-089.md)), and its 23 entries left this line. No account of the line was in force: the six syntheses that carry the line are Superseded, their content returned to claims ([ADR-084](../decisions.d/ADR-084.md)), and those claims are integrated here through the parts.*
 
