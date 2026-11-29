@@ -21,7 +21,7 @@ summary: >-
   the executive summary for organizational affect used "behavioural
   addiction" without a term to cite. The phrase is the owner's, at U13 of
   the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28),
-  and CLAIM-tmpoj45s is A's account of it. The definition is the
+  and [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md) is A's account of it. The definition is the
   assistant's, from the clinical usage (impaired control, priority over
   other concerns, continuation despite harm), and names the phenomenon so
   that the account can be argued about separately from it. Adopting it is
@@ -39,20 +39,20 @@ usage it is marked by impaired control over the activity, the priority the
 activity takes over other concerns, and its continuation despite harm.
 
 The job it does: it names the phenomenon apart from any account of it, so
-that CLAIM-tmpoj45s can say what it is (a regime that reproduces the
+that [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md) can say what it is (a regime that reproduces the
 conditions of its own precedence) and be argued with, without the
 definition settling the argument.
 
 ## Distinctions
 
 - **From substance addiction.** No drug acts on the agent from outside its
-  own activity. On CLAIM-tmpoj45s's account this is what makes behavioural
-  addiction a capture (TERM-tmpxp9gg) that the agent's own activity
+  own activity. On [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)'s account this is what makes behavioural
+  addiction a capture ([TERM-tmpxp9gg](TERM-tmpxp9gg.md)) that the agent's own activity
   performs.
 - **From habit.** A habit is a pattern of activity that runs without
   deliberation. It becomes an addiction only when it takes precedence over
   the agent's other concerns against its own control and despite harm.
 - **From a passing state of craving.** The term names a persistent
-  pattern. Whether that pattern is best described as a regime (TERM-019)
-  rather than a state is CLAIM-tmpoj45s's thesis, not part of the
+  pattern. Whether that pattern is best described as a regime ([TERM-019](TERM-019.md))
+  rather than a state is [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)'s thesis, not part of the
   definition.

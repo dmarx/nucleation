@@ -22,7 +22,7 @@ summary: >-
   the executive summary for organizational affect used "level of
   organization" without a term to cite: "we should interpret this as a
   forcing function to create the objects we need to cite". The phrase is
-  CLAIM-tmphxx78's, whose thesis is the owner's and whose five conditions
+  [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)'s, whose thesis is the owner's and whose five conditions
   (concerns, level, action repertoire, horizon, governing relations) are
   A's, in the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28). The definition is the assistant's, assembled from that
@@ -35,18 +35,18 @@ summary: >-
 ## Definition
 
 A level is a grain of description at which a composite system counts as
-one perspective (TERM-072): a person, a team, a company, a market. What
+one perspective ([TERM-072](TERM-072.md)): a person, a team, a company, a market. What
 fixes the grain is the set of concerns, the action repertoire, the horizon
 and the governing relations that belong to the one perspective at that
 grain. The perspectives at one level take part in constituting the
 perspective at the next: employees and their relations constitute a team,
 teams and theirs a company.
 
-The job it does: CLAIM-tmphxx78 says affect is attributable only at a
+The job it does: [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md) says affect is attributable only at a
 declared level, so that one event can be good at one level, bad at another
 and irrelevant at a third. The term names what has to be declared.
-Compositional affect (TERM-tmpu7s9n) and the translation of affect between
-levels (CLAIM-tmptjo0d) are stated relative to it.
+Compositional affect ([TERM-tmpu7s9n](TERM-tmpu7s9n.md)) and the translation of affect between
+levels ([CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md)) are stated relative to it.
 
 ## Distinctions
 
@@ -59,4 +59,4 @@ levels (CLAIM-tmptjo0d) are stated relative to it.
   the claims stated in it say "declared".
 - **Not a rank of authority.** A higher level is the one constituted, not
   the one in charge. Who governs whom is a matter of grants and regimes
-  (TERM-101, TERM-019), and can run from a lower level to a higher one.
+  ([TERM-101](TERM-101.md), [TERM-019](TERM-019.md)), and can run from a lower level to a higher one.

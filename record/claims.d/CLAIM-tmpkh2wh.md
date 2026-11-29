@@ -46,11 +46,11 @@ summary: >-
   record already: "we already have a partial organizational account of
   interoception (which presumably is on already associated with this
   line, right?)". The record held interoception as a channel between
-  levels (CLAIM-tmp3ytl6, CLAIM-tmpa170k, CASE-047) and reflexes that act
-  on signals no one feels (CASE-tmpl7s4k), but not this. The wording and
+  levels ([CLAIM-tmp3ytl6](CLAIM-tmp3ytl6.md), [CLAIM-tmpa170k](CLAIM-tmpa170k.md), [CASE-047](../cases.d/CASE-047.md)) and reflexes that act
+  on signals no one feels ([CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md)), but not this. The wording and
   the three-way split are A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-tmpl7s4k CLAIM-439 CLAIM-tmp3ytl6 CLAIM-tmpa170k CLAIM-tmphxx78 QUESTION-tmpsphvk QUESTION-tmpjemvb — Proposed or Open; the held entries this claim meets, filed with it or from the same exchange -->
+<!-- inactive-ok-file: CASE-tmpl7s4k CLAIM-439 CLAIM-tmp3ytl6 CLAIM-tmpa170k — Proposed or Open; the held entries this claim meets, filed with it or from the same exchange -->
 
 # CLAIM-tmpkh2wh: Organizational self-perception has three kinds of access that come apart
 
@@ -76,25 +76,25 @@ representation of its condition that exercises almost no influence over
 its actual regulation."
 
 The biological side of the first dissociation is on the record:
-CASE-tmpl7s4k's reflexes regulate on signals that are never felt. The
+[CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md)'s reflexes regulate on signals that are never felt. The
 second, a representation that does not govern, is A's point that matters
 most for the record's account of maladaptation: an organization that
 knows its condition and does nothing about it.
 
 ## Where it meets the record
 
-- **Felt in the functional sense.** CLAIM-439 says valence is felt when
+- **Felt in the functional sense.** [CLAIM-439](CLAIM-439.md) says valence is felt when
   the system models it and uses the model elsewhere. That is
   representational access put to use, so this claim's split says what
-  CLAIM-439's felt valence adds to valence that is merely regulatory or
+  [CLAIM-439](CLAIM-439.md)'s felt valence adds to valence that is merely regulatory or
   affective.
-- **Interoception between levels.** CLAIM-tmp3ytl6 holds an affective
+- **Interoception between levels.** [CLAIM-tmp3ytl6](CLAIM-tmp3ytl6.md) holds an affective
   regime in place through interoceptive communication between levels; this
   claim says what kinds of access such communication can give the level
-  that receives it (TERM-tmpumegn).
+  that receives it ([TERM-tmpumegn](../terms.d/TERM-tmpumegn.md)).
 - **Toward phenomenal experience.** Whether any of the three, or some
   organization of them, is what it is for a state to be felt in the
-  phenomenal sense is QUESTION-tmpsphvk, which refines QUESTION-tmpjemvb.
+  phenomenal sense is [QUESTION-tmpsphvk](../questions.d/QUESTION-tmpsphvk.md), which refines [QUESTION-tmpjemvb](../questions.d/QUESTION-tmpjemvb.md).
 
 ## What it does not say
 

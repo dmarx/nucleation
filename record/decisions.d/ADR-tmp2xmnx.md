@@ -99,7 +99,7 @@ And then, deciding against rewriting the syntheses:
   vocabulary's own glosses (Proposed is "offered … on evidence that is
   suggestive rather than settling"), a claim's warrant (demonstrated,
   empirical, interpretive), and status review and load-bearing as
-  ADR-057 uses them; not in words of its own such as "firm". It says
+  [ADR-057](ADR-057.md) uses them; not in words of its own such as "firm". It says
   why the line is Proposed: not yet reviewed, awaiting a review, or
   waiting on evidence.
 - **Load-bearing entries are promotion candidates.** A Proposed entry
