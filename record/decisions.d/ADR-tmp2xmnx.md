@@ -7,12 +7,13 @@ tags:
 - taxonomy
 date: '2026-11-29'
 summary: >-
-  A new scheme, EXEC: an executive summary of a line of inquiry, written
+  A new scheme, EXEC: an executive summary of a line of inquiry or a part
+  of one, one per SYNTHESIS, written
   in the record's voice for a reader outside the record (a new
   collaborator, someone the argument is made to, the reader of a
   manuscript compiled from it). In plain prose it says what the line
   asks, where it has got to, its standing, what is open and what would
-  move it next. It `summarizes` the line's account
+  move it next. It `summarizes` that scope's account
   (SYNTHESIS); where writing it finds a gap in the account, the gap is
   filled on the record, by an entry the summary cites. Syntheses stay the record's working
   maps, unchanged. The owner asked for it on 2026-11-29, as what the
@@ -56,8 +57,7 @@ And then, deciding against rewriting the syntheses:
     read it);
   - `line` and `tags`, from the closed vocabularies, and optional
     `works`;
-  - `summarizes`, required: the line's SYNTHESIS, and the part accounts
-    it leans on;
+  - `summarizes`, required: the one SYNTHESIS it is the summary of;
   - `bears_on`, the questions it reports as answered or open;
   - `superseded_by`, when the line moves and a new summary replaces it.
 
@@ -128,9 +128,20 @@ And then, deciding against rewriting the syntheses:
   make sure those objects are persisted appropriately." This pull request
   is the first application: three TERMs, a claim and a question were
   filed for the first summary.
-- **When.** One per line, written or replaced when a filing moves the
-  line, in that filing's pull request, beside the synthesis revision
-  [ADR-151](ADR-151.md) already requires. It is Proposed until the owner has read it.
+- **One per synthesis.** An executive summary summarizes exactly one
+  SYNTHESIS, and a synthesis has at most one current summary. So it
+  follows the synthesis rules rather than adding its own: there is one
+  per scope, a line or a part of one, as ADR-083 has it for syntheses,
+  and a line's summary may draw on its parts' summaries as the line's
+  account integrates its parts' accounts. A summary is written or
+  replaced when its synthesis is revised, in the same pull request, so
+  the filing that revises a synthesis under ADR-151 revises its summary
+  too. A synthesis with no summary yet is not a finding; summaries are
+  added as they are wanted. It is Proposed until the owner has read it.
+  The owner, on 2026-11-29: "Let's go one per SYNTHESIS instead, or maybe
+  use the same guidance we provide for when to file a SYNTHESIS here."
+  One per synthesis gives both: the synthesis guidance decides where a
+  synthesis exists, and the summary follows it.
 - **[DP-005](../../docs/design-principles.md#dp-5) is widened** in the same change. No private brains also runs
   the other way: the assistant's outputs presume a human audience, and
   read the owner's intent where it is not fully articulated. The

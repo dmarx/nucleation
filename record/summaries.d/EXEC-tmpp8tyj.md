@@ -9,10 +9,6 @@ line:
 - organizational-affect
 summarizes:
 - SYNTHESIS-021
-- SYNTHESIS-tmpix86o
-- SYNTHESIS-tmp4fkt7
-- SYNTHESIS-tmp8lqlr
-- SYNTHESIS-tmpmh2jz
 bears_on:
 - QUESTION-tmpsphvk
 - QUESTION-tmpjemvb
