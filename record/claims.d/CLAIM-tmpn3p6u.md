@@ -43,7 +43,7 @@ summary: >-
   owner's next turn (U7) asked whether the loop is better called gluttony
   ([CLAIM-tmpprff7](CLAIM-tmpprff7.md)).
 ---
-<!-- inactive-ok-file: CASE-tmphfm1y CLAIM-437 CLAIM-438 CLAIM-tmpdfz1y CLAIM-tmpprff7 CLAIM-tmpqmwur THEORY-893 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CASE-tmphfm1y CLAIM-437 CLAIM-tmpdfz1y CLAIM-tmpprff7 CLAIM-tmpqmwur — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpn3p6u: Pleasantness is the pull to pursue again just after consuming
 

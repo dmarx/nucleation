@@ -8,7 +8,21 @@ statement: >-
   action, and whose control precedence shows as persistence until an end
   state, resumption after interruption, capture of attention and priority
   over other actions
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Warrant interpretive: the source states the characterization as
+    theory and argues it from examples (NOTE-433, C1 and C2
+    theoretical). Added under ADR-tmpp4mz4 once dmarx/nucleation#895,
+    which filed the reading, had merged. No other change.
+warrant: interpretive
+defeated_if: >-
+  A reading of LIT-540, or of Frijda's The Emotions once read, in which
+  action readiness is not characterized as preparation for action with
+  control precedence, or in which the four marks of control precedence
+  named here are not the source's.
 tags:
 - emotion-and-affect
 - cognition

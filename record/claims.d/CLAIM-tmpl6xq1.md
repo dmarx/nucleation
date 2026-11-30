@@ -59,7 +59,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu TERM-tmpxp9gg CASE-tmpjq3qb CLAIM-1430 CLAIM-438 LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu TERM-tmpxp9gg CASE-tmpjq3qb CLAIM-1430 LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
 
 # CLAIM-tmpl6xq1: Food and feed capture precedence alike
 

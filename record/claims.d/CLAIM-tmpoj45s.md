@@ -67,7 +67,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-tmpxp9gg CLAIM-tmpsyvwo CLAIM-tmphxx78 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-tmp4l9z2 CLAIM-tmpa4257 CLAIM-tmpojysa CLAIM-tmp29zzn CLAIM-tmphf51l CLAIM-tmpsjgyu DISTINCTION-tmpvs0xa CLAIM-1437 LIT-tmps5ukb LIT-tmpl638m LIT-tmp9h8py — Proposed, Open or Deferred; filed in the filing of 2026-11-28 or held and Proposed -->
-<!-- inactive-ok-file: CLAIM-433 CLAIM-437 CLAIM-438 CLAIM-442 CLAIM-1303 THEORY-893 THEORY-895 — Proposed; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-433 CLAIM-437 CLAIM-442 CLAIM-1303 — Proposed; the held neighbours -->
 
 # CLAIM-tmpoj45s: Behavioral addiction is an affective regime that reproduces the conditions of its own precedence
 

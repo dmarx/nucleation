@@ -36,7 +36,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CASE-tmpjq3qb — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the wanting–liking entries it may bear on -->
 
 # LIT-tmpt30u9: Supra-additive effects of combining fat and carbohydrate on food reward
 
