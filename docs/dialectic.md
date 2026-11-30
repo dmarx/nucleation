@@ -422,7 +422,7 @@
 ## From Emotion communicates affect to the grantor
 
 - [CLAIM-1437](../record/claims.d/CLAIM-1437.md) — Emotion communicates affect to the grantor *(thesis, Proposed)*
-  - [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(counter, Proposed)*
+  - [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(counter, Active)*
 
 ## From Pleasantness is the pull to pursue again just after consuming
 

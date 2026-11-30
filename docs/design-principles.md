@@ -76,13 +76,30 @@ catches, before anyone relies on it. **Provisioned is not working.** Even a
 fail-safe guard needs firing once, or it silently never delivers the benefit it
 exists for. Say so in the record when you fire one.
 
-*v1 · origin: Seeded from Luria. Replace this note with your own first instance*
+**The general form: every acceptance check should fail the shortcut**
+(version 2). Many deliverables have a recognizable shape: a synthesis, a
+derivation, a test, a review, a guard. The shape can be produced without
+the work, and a check that the shape alone passes accepts the counterfeit.
+So a deliverable is accepted only by a check that its counterfeit would
+fail, and each use names its check:
+
+- a guard: sabotage it once, and see it catch;
+- a synthesis: delete a step, and see a later step lose its footing
+  ([CLAIM-1581](../record/claims.d/CLAIM-1581.md), [CLAIM-1582](../record/claims.d/CLAIM-1582.md));
+- a toy model: neutralize the term it stipulates, and see the verdict
+  change, or find it was built in.
+
+**Its corollary for writing rules: state each rule with its counterfeit.**
+A rule in an ADR or a skill names the cheapest artifact that would satisfy
+its wording without its purpose, and the check that excludes it. "An
+integration, not an inventory" was met by inventories written as prose,
+because the rule named no check that prose inventories fail.
+
+*v2 · origin: Seeded from Luria. Widened by the owner's go on 2026-11-30, after the syntheses and toy models of 2026-11-28 to 29 passed checks that their counterfeits would also have passed*
 
 <a id="dp-5"></a>
 
-<!-- inactive-ok-file: ADR-156 — Proposed; a decision this one builds on or is applied in -->
-
-# DP-005: No private brains
+## 5. No private brains
 
 Knowledge is shared across collaborators regardless of species. Agent files are
 legitimate as **bootloaders** — pointers to the shared record — never as

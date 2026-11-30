@@ -5,11 +5,11 @@
 
 `Proposed` and `Deferred` both describe an open question. Neither says *since when*, and that is the signal: a decision proposed last week is pending; the same one a year later was either overdue or settled in code and never written back.
 
-**3417 document(s) awaiting a decision, 42 undated.**
+**3406 document(s) awaiting a decision, 42 undated.**
 
 ## LITs
 
-282 of the 3417.
+282 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -298,7 +298,7 @@
 
 ## THEORYs
 
-1384 of the 3417.
+1384 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1689,7 +1689,7 @@
 
 ## ADRs
 
-26 of the 3417.
+20 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1713,16 +1713,10 @@
 | 2026-11-25 | Proposed | [ADR-146](../../record/decisions.d/ADR-146.md) | 0 | 19 | 13 | The fifteen scopes of the hyperarticle atlas are documented as lines: ten map to lines the record has, and four new lines are added for the organization of perspective, self-correction, governing possibility and scholarly publishing |
 | 2026-11-26 | Proposed | [ADR-152](../../record/decisions.d/ADR-152.md) | 0 | 11 | 11 | A work organizational-origins-of-misalignment is added for the manuscript ChatGPT proposed from the owner's U4 in the exchange Alignment consequences brainstorm: a claim is a member when its outline states the claim's proposition or uses it as a step |
 | 2026-11-26 | Proposed | [ADR-153](../../record/decisions.d/ADR-153.md) | 0 | 5 | 2 | The record keeps distinctions as DISTINCTIONs, which bind two or more TERMs or CLAIMs by what separates them in theory and the observation that tells them apart, and a TERM characterizes one concept |
-| 2026-11-29 | Proposed | [ADR-161](../../record/decisions.d/ADR-161.md) | 0 | 14 | 14 | Readings carry a warrant, and are held by the test claims are held by |
-| 2026-11-29 | Proposed | [ADR-158](../../record/decisions.d/ADR-158.md) | 0 | 7 | 7 | A reading an adopted term takes its sense from is held |
-| 2026-11-29 | Proposed | [ADR-160](../../record/decisions.d/ADR-160.md) | 0 | 7 | 0 | The assistant supplies the outside frame |
-| 2026-11-29 | Proposed | [ADR-159](../../record/decisions.d/ADR-159.md) | 0 | 4 | 0 | No expressed amazement, and no congratulation |
-| 2026-11-29 | Proposed | [ADR-156](../../record/decisions.d/ADR-156.md) | 0 | 2 | 0 | Executive summaries |
-| 2026-11-29 | Proposed | [ADR-157](../../record/decisions.d/ADR-157.md) | 0 | 2 | 1 | A style guide generated from the decisions tagged style |
 
 ## QUESTIONs
 
-6 of the 3417.
+6 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1735,7 +1729,7 @@
 
 ## CLAIMs
 
-1053 of the 3417.
+1048 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1744,7 +1738,7 @@
 | 2026-11-23 | Proposed | [CLAIM-1086](../../record/claims.d/CLAIM-1086.md) | 23 | 19 | 3 | Grounding as reliability under interventions |
 | 2026-11-27 | Proposed | [CLAIM-1406](../../record/claims.d/CLAIM-1406.md) | 22 | 17 | 0 | A shortcut is the earliest-learnable correlate that is reliable over the training family |
 | 2026-11-24 | Proposed | [CLAIM-1287](../../record/claims.d/CLAIM-1287.md) | 21 | 40 | 2 | Narrow optimizers value weakening constraints |
-| 2026-10-23 | Proposed | [CLAIM-440](../../record/claims.d/CLAIM-440.md) | 20 | 249 | 50 | Appraisal is negotiation among perspectives |
+| 2026-10-23 | Proposed | [CLAIM-440](../../record/claims.d/CLAIM-440.md) | 20 | 251 | 50 | Appraisal is negotiation among perspectives |
 | 2026-10-15 | Proposed | [CLAIM-314](../../record/claims.d/CLAIM-314.md) | 19 | 33 | 6 | Reusing a filed argument has a recognition cost |
 | 2026-11-20 | Proposed | [CLAIM-779](../../record/claims.d/CLAIM-779.md) | 19 | 23 | 1 | Only exact copying keeps a feature's start |
 | 2026-11-27 | Proposed | [CLAIM-1374](../../record/claims.d/CLAIM-1374.md) | 19 | 20 | 0 | The felt quality of insight is a rise in inferred precision credited to the content |
@@ -1761,7 +1755,7 @@
 | 2026-11-27 | Proposed | [CLAIM-1387](../../record/claims.d/CLAIM-1387.md) | 13 | 6 | 0 | Sycophancy is imitated in pretraining and selected for in post-training |
 | 2026-10-09 | Proposed | [CLAIM-090](../../record/claims.d/CLAIM-090.md) | 12 | 45 | 2 | Stable endpoints can be far from the ancestor |
 | 2026-10-11 | Proposed | [CLAIM-178](../../record/claims.d/CLAIM-178.md) | 12 | 42 | 11 | A manuscript is a view over the argument |
-| 2026-10-23 | Proposed | [CLAIM-437](../../record/claims.d/CLAIM-437.md) | 12 | 92 | 26 | Wanting and liking are perspective-relative |
+| 2026-10-23 | Proposed | [CLAIM-437](../../record/claims.d/CLAIM-437.md) | 12 | 93 | 26 | Wanting and liking are perspective-relative |
 | 2026-11-27 | Proposed | [CLAIM-1358](../../record/claims.d/CLAIM-1358.md) | 12 | 8 | 0 | Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart |
 | 2026-10-11 | Proposed | [CLAIM-182](../../record/claims.d/CLAIM-182.md) | 11 | 83 | 4 | Addressability, not storage, anchors |
 | 2026-11-27 | Proposed | [CLAIM-1446](../../record/claims.d/CLAIM-1446.md) | 11 | 14 | 0 | Sycophancy is optimization of the feelings by which raters approve |
@@ -1779,7 +1773,7 @@
 | 2026-11-24 | Proposed | [CLAIM-1334](../../record/claims.d/CLAIM-1334.md) | 8 | 32 | 0 | A governing metric allocates two powers |
 | 2026-11-24 | Proposed | [CLAIM-1227](../../record/claims.d/CLAIM-1227.md) | 8 | 26 | 0 | Memes are characteristic values of perspectives |
 | 2026-11-28 | Proposed | [CLAIM-1471](../../record/claims.d/CLAIM-1471.md) | 8 | 27 | 1 | Affect is level-conditional |
-| 2026-11-28 | Proposed | [CLAIM-1512](../../record/claims.d/CLAIM-1512.md) | 8 | 14 | 0 | In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met |
+| 2026-11-28 | Proposed | [CLAIM-1512](../../record/claims.d/CLAIM-1512.md) | 8 | 13 | 0 | In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met |
 | 2026-10-11 | Proposed | [CLAIM-157](../../record/claims.d/CLAIM-157.md) | 7 | 318 | 25 | A combined form is a gap-isolated block |
 | 2026-10-11 | Proposed | [CLAIM-169](../../record/claims.d/CLAIM-169.md) | 7 | 55 | 6 | Desynchronized valuation produces interests |
 | 2026-10-23 | Proposed | [CLAIM-445](../../record/claims.d/CLAIM-445.md) | 7 | 142 | 15 | Protective regimes become self-maintaining |
@@ -1795,7 +1789,6 @@
 | 2026-11-20 | Proposed | [CLAIM-772](../../record/claims.d/CLAIM-772.md) | 6 | 72 | 1 | Forgetting and anchoring are one contraction |
 | 2026-11-21 | Proposed | [CLAIM-811](../../record/claims.d/CLAIM-811.md) | 6 | 20 | 0 | Relaxation rate not fixed by learning coefficient |
 | 2026-11-22 | Proposed | [CLAIM-1104](../../record/claims.d/CLAIM-1104.md) | 6 | 15 | 3 | Revisable constraints matched to demand timescales |
-| 2026-11-23 | Proposed | [CLAIM-1042](../../record/claims.d/CLAIM-1042.md) | 6 | 29 | 0 | Duplicate perspectives add no coverage |
 | 2026-11-23 | Proposed | [CLAIM-1117](../../record/claims.d/CLAIM-1117.md) | 6 | 16 | 0 | Legibility cost steers which questions are pursued |
 | 2026-11-23 | Proposed | [CLAIM-1004](../../record/claims.d/CLAIM-1004.md) | 6 | 12 | 0 | Persisted perspectives as nucleation sites |
 | 2026-11-23 | Proposed | [CLAIM-1119](../../record/claims.d/CLAIM-1119.md) | 6 | 10 | 0 | Alternative perspectives are legibility regimes |
@@ -1829,7 +1822,6 @@
 | 2026-11-27 | Proposed | [CLAIM-1405](../../record/claims.d/CLAIM-1405.md) | 4 | 8 | 1 | Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it |
 | 2026-11-27 | Proposed | [CLAIM-1404](../../record/claims.d/CLAIM-1404.md) | 4 | 5 | 0 | Cognitive load theory prices peaks and resource-rational analysis prices totals; bounded inquiry needs both |
 | 2026-11-28 | Proposed | [CLAIM-1559](../../record/claims.d/CLAIM-1559.md) | 4 | 26 | 0 | Affective consequences of speaking can change what a whole knows with no member changing a belief |
-| 2026-11-29 | Proposed | [CLAIM-1575](../../record/claims.d/CLAIM-1575.md) | 4 | 10 | 0 | A capability's utility is coverage under its own future |
 | 2026-10-09 | Proposed | [CLAIM-082](../../record/claims.d/CLAIM-082.md) | 3 | 90 | 7 | Value is fixed by contrasts within the system |
 | 2026-10-11 | Proposed | [CLAIM-185](../../record/claims.d/CLAIM-185.md) | 3 | 106 | 12 | Nucleation threshold is persistence |
 | 2026-10-11 | Proposed | [CLAIM-162](../../record/claims.d/CLAIM-162.md) | 3 | 79 | 7 | Flow is effortless because valuations coincide |
@@ -1857,7 +1849,7 @@
 | 2026-11-23 | Proposed | [CLAIM-1176](../../record/claims.d/CLAIM-1176.md) | 3 | 7 | 0 | Sheaf contextual implies CbD contextual |
 | 2026-11-24 | Proposed | [CLAIM-1256](../../record/claims.d/CLAIM-1256.md) | 3 | 16 | 0 | Over-reliable providers lower resilience |
 | 2026-11-24 | Proposed | [CLAIM-1296](../../record/claims.d/CLAIM-1296.md) | 3 | 13 | 0 | Legibility cheapens coercion too |
-| 2026-11-26 | Proposed | [CLAIM-1437](../../record/claims.d/CLAIM-1437.md) | 3 | 33 | 1 | Emotion communicates affect to the grantor |
+| 2026-11-26 | Proposed | [CLAIM-1437](../../record/claims.d/CLAIM-1437.md) | 3 | 34 | 1 | Emotion communicates affect to the grantor |
 | 2026-11-26 | Proposed | [CLAIM-1419](../../record/claims.d/CLAIM-1419.md) | 3 | 28 | 1 | A sycophantic dyad makes the user's own frame its attractor |
 | 2026-11-26 | Proposed | [CLAIM-1376](../../record/claims.d/CLAIM-1376.md) | 3 | 11 | 0 | Claimed and granted readiness are one kind at two levels |
 | 2026-11-27 | Proposed | [CLAIM-1438](../../record/claims.d/CLAIM-1438.md) | 3 | 34 | 2 | Sycophancy is reflexive control of the evaluator, and reward tampering is its limit |
@@ -1909,7 +1901,7 @@
 | 2026-11-25 | Proposed | [CLAIM-1247](../../record/claims.d/CLAIM-1247.md) | 2 | 5 | 0 | Luria was extracted from a webapp project |
 | 2026-11-25 | Proposed | [CLAIM-1337](../../record/claims.d/CLAIM-1337.md) | 2 | 4 | 0 | Stable classes are one way inquiry progresses |
 | 2026-11-25 | Proposed | [CLAIM-1335](../../record/claims.d/CLAIM-1335.md) | 2 | 3 | 0 | A luria record is an atlas of charts |
-| 2026-11-26 | Proposed | [CLAIM-1411](../../record/claims.d/CLAIM-1411.md) | 2 | 12 | 6 | Valence unobserved is not valence absent |
+| 2026-11-26 | Proposed | [CLAIM-1411](../../record/claims.d/CLAIM-1411.md) | 2 | 20 | 12 | Valence unobserved is not valence absent |
 | 2026-11-27 | Proposed | [CLAIM-1441](../../record/claims.d/CLAIM-1441.md) | 2 | 24 | 0 | False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator |
 | 2026-11-27 | Proposed | [CLAIM-1392](../../record/claims.d/CLAIM-1392.md) | 2 | 7 | 1 | A ranking legible enough to be fair is legible enough to game |
 | 2026-11-27 | Proposed | [CLAIM-1401](../../record/claims.d/CLAIM-1401.md) | 2 | 4 | 0 | Need frustration is the window in which a conversation nucleates a delusion |
@@ -2053,8 +2045,6 @@
 | 2026-11-28 | Proposed | [CLAIM-1514](../../record/claims.d/CLAIM-1514.md) | 1 | 4 | 0 | Contagion and affective formation differ by route, not kind |
 | 2026-11-28 | Proposed | [CLAIM-1533](../../record/claims.d/CLAIM-1533.md) | 1 | 4 | 0 | A producer charged only for its own verification verifies less than the organization needs |
 | 2026-11-28 | Proposed | [CLAIM-1501](../../record/claims.d/CLAIM-1501.md) | 1 | 2 | 0 | Selective circulation can turn informational absence into evaluative or affective absence |
-| 2026-11-29 | Proposed | [CLAIM-1580](../../record/claims.d/CLAIM-1580.md) | 1 | 7 | 1 | Intelligence is a model of how inquiry moves its questions |
-| 2026-11-29 | Proposed | [CLAIM-1582](../../record/claims.d/CLAIM-1582.md) | 1 | 2 | 0 | Integration is assembly, not co-location |
 | 2026-10-04 | Proposed | [CLAIM-024](../../record/claims.d/CLAIM-024.md) | 0 | 45 | 13 | Nothing here is new but a question |
 | 2026-10-04 | Proposed | [CLAIM-003](../../record/claims.d/CLAIM-003.md) | 0 | 36 | 0 | Global workspace access is compartmented |
 | 2026-10-05 | Deferred | [CLAIM-104](../../record/claims.d/CLAIM-104.md) | 0 | 22 | 0 | Authenticity grounds normativity downward only |
@@ -2141,13 +2131,13 @@
 | 2026-10-22 | Proposed | [CLAIM-425](../../record/claims.d/CLAIM-425.md) | 0 | 38 | 0 | Self-governance: authority from grounds |
 | 2026-10-23 | Proposed | [CLAIM-432](../../record/claims.d/CLAIM-432.md) | 0 | 107 | 8 | A corporation can lack remorse functionally |
 | 2026-10-23 | Proposed | [CLAIM-439](../../record/claims.d/CLAIM-439.md) | 0 | 98 | 17 | Valence is felt when the system models it |
-| 2026-10-23 | Proposed | [CLAIM-441](../../record/claims.d/CLAIM-441.md) | 0 | 65 | 12 | Flow tells against no-contest, no-valence |
+| 2026-10-23 | Proposed | [CLAIM-441](../../record/claims.d/CLAIM-441.md) | 0 | 70 | 14 | Flow tells against no-contest, no-valence |
 | 2026-10-23 | Proposed | [CLAIM-433](../../record/claims.d/CLAIM-433.md) | 0 | 48 | 13 | The potential account is goal-conduciveness |
 | 2026-10-23 | Proposed | [CLAIM-435](../../record/claims.d/CLAIM-435.md) | 0 | 47 | 9 | Common currency and override as two regimes |
 | 2026-10-23 | Proposed | [CLAIM-442](../../record/claims.d/CLAIM-442.md) | 0 | 43 | 4 | Emotion claims precedence; valence is granted |
 | 2026-10-23 | Proposed | [CLAIM-426](../../record/claims.d/CLAIM-426.md) | 0 | 42 | 0 | Self-fulfilling judgements: visibility is evidence |
 | 2026-10-23 | Proposed | [CLAIM-447](../../record/claims.d/CLAIM-447.md) | 0 | 21 | 8 | Model-based wanting ranks predicted futures |
-| 2026-10-27 | Proposed | [CLAIM-468](../../record/claims.d/CLAIM-468.md) | 0 | 29 | 12 | Valence intensity need not be potential strength |
+| 2026-10-27 | Proposed | [CLAIM-468](../../record/claims.d/CLAIM-468.md) | 0 | 34 | 15 | Valence intensity need not be potential strength |
 | 2026-10-27 | Proposed | [CLAIM-484](../../record/claims.d/CLAIM-484.md) | 0 | 29 | 3 | Internal conflict as precedence–authority gap |
 | 2026-10-27 | Proposed | [CLAIM-472](../../record/claims.d/CLAIM-472.md) | 0 | 26 | 3 | Apparatus choice is evaluable, not just verifiable |
 | 2026-10-27 | Proposed | [CLAIM-461](../../record/claims.d/CLAIM-461.md) | 0 | 17 | 3 | Compensation can be the more faithful report |
@@ -2160,8 +2150,8 @@
 | 2026-10-30 | Proposed | [CLAIM-500](../../record/claims.d/CLAIM-500.md) | 0 | 35 | 0 | Governance-induced frustration is not idle |
 | 2026-10-30 | Proposed | [CLAIM-510](../../record/claims.d/CLAIM-510.md) | 0 | 24 | 0 | Measurement can establish correspondence |
 | 2026-10-30 | Proposed | [CLAIM-498](../../record/claims.d/CLAIM-498.md) | 0 | 23 | 3 | Averaging weights in a basin averages features |
+| 2026-10-30 | Proposed | [CLAIM-505](../../record/claims.d/CLAIM-505.md) | 0 | 11 | 4 | Lowered priority need not weaken the ordering |
 | 2026-10-30 | Proposed | [CLAIM-504](../../record/claims.d/CLAIM-504.md) | 0 | 10 | 4 | Strongest rival: rich contextual baseline |
-| 2026-10-30 | Proposed | [CLAIM-505](../../record/claims.d/CLAIM-505.md) | 0 | 10 | 3 | Lowered priority need not weaken the ordering |
 | 2026-10-30 | Proposed | [CLAIM-507](../../record/claims.d/CLAIM-507.md) | 0 | 8 | 2 | xCOMET heads agree with each other, not experts |
 | 2026-10-30 | Proposed | [CLAIM-499](../../record/claims.d/CLAIM-499.md) | 0 | 5 | 0 | Post-alignment linear barrier rises with depth |
 | 2026-10-31 | Proposed | [CLAIM-511](../../record/claims.d/CLAIM-511.md) | 0 | 40 | 3 | Self-maintainers ought to keep corrigibility |
@@ -2338,6 +2328,7 @@
 | 2026-11-22 | Proposed | [CLAIM-854](../../record/claims.d/CLAIM-854.md) | 0 | 16 | 0 | Discrimination peaks in a truncated band |
 | 2026-11-22 | Proposed | [CLAIM-862](../../record/claims.d/CLAIM-862.md) | 0 | 16 | 1 | Protected couplings give scale-free phases |
 | 2026-11-22 | Proposed | [CLAIM-905](../../record/claims.d/CLAIM-905.md) | 0 | 16 | 4 | Postmortems rarely trace causes above the team |
+| 2026-11-22 | Proposed | [CLAIM-924](../../record/claims.d/CLAIM-924.md) | 0 | 16 | 1 | Success-rewarded authority mimics habit |
 | 2026-11-22 | Proposed | [CLAIM-890](../../record/claims.d/CLAIM-890.md) | 0 | 15 | 0 | Existing theories give Northstar's difference |
 | 2026-11-22 | Proposed | [CLAIM-926](../../record/claims.d/CLAIM-926.md) | 0 | 15 | 0 | Lagged block test cannot see common drive |
 | 2026-11-22 | Proposed | [CLAIM-988](../../record/claims.d/CLAIM-988.md) | 0 | 15 | 5 | Organizational account not exposed to choice point |
@@ -2349,7 +2340,6 @@
 | 2026-11-22 | Proposed | [CLAIM-876](../../record/claims.d/CLAIM-876.md) | 0 | 14 | 0 | Answerability duty falls on controllers |
 | 2026-11-22 | Proposed | [CLAIM-886](../../record/claims.d/CLAIM-886.md) | 0 | 14 | 0 | No recovery against re-adapting residents |
 | 2026-11-22 | Proposed | [CLAIM-891](../../record/claims.d/CLAIM-891.md) | 0 | 14 | 0 | One cost model prices bugs, arguments and bins |
-| 2026-11-22 | Proposed | [CLAIM-924](../../record/claims.d/CLAIM-924.md) | 0 | 14 | 1 | Success-rewarded authority mimics habit |
 | 2026-11-22 | Proposed | [CLAIM-954](../../record/claims.d/CLAIM-954.md) | 0 | 14 | 1 | Only randomized exposure separates class roles |
 | 2026-11-22 | Proposed | [CLAIM-877](../../record/claims.d/CLAIM-877.md) | 0 | 13 | 0 | Answerability duty is the institution's own |
 | 2026-11-22 | Proposed | [CLAIM-935](../../record/claims.d/CLAIM-935.md) | 0 | 13 | 0 | XY minimization can report false obstructions |
@@ -2721,7 +2711,6 @@
 | 2026-11-28 | Proposed | [CLAIM-1541](../../record/claims.d/CLAIM-1541.md) | 0 | 7 | 0 | An absence of demand can be an absence of the capacity to demand |
 | 2026-11-28 | Proposed | [CLAIM-1550](../../record/claims.d/CLAIM-1550.md) | 0 | 7 | 0 | Safety to challenge an arrangement is distinct from safety within it |
 | 2026-11-28 | Proposed | [CLAIM-1556](../../record/claims.d/CLAIM-1556.md) | 0 | 7 | 0 | An interpretation's evidential, motivational, governance and reproductive fitness can diverge |
-| 2026-11-28 | Proposed | [CLAIM-1468](../../record/claims.d/CLAIM-1468.md) | 0 | 6 | 0 | Uptake of an affective communication is not a grant |
 | 2026-11-28 | Proposed | [CLAIM-1497](../../record/claims.d/CLAIM-1497.md) | 0 | 6 | 0 | Curatorial favour compounds across scales and generations with no taste changing |
 | 2026-11-28 | Proposed | [CLAIM-1532](../../record/claims.d/CLAIM-1532.md) | 0 | 6 | 0 | Curation is a consumption that drives further consumption of a selection of what is available, and the producer's filtering is quality assurance |
 | 2026-11-28 | Proposed | [CLAIM-1538](../../record/claims.d/CLAIM-1538.md) | 0 | 6 | 0 | The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption |
@@ -2780,10 +2769,10 @@
 | 2026-11-28 | Proposed | [CLAIM-1523](../../record/claims.d/CLAIM-1523.md) | 0 | 0 | 0 | Cheaper production makes scarce the developed capacity to direct attention, not attention as such |
 | 2026-11-29 | Proposed | [CLAIM-1577](../../record/claims.d/CLAIM-1577.md) | 0 | 10 | 0 | Intelligence outruns predictions of its own inquiry |
 | 2026-11-29 | Proposed | [CLAIM-1576](../../record/claims.d/CLAIM-1576.md) | 0 | 8 | 0 | Reachable questions split the two readings of intelligence |
-| 2026-11-29 | Proposed | [CLAIM-1578](../../record/claims.d/CLAIM-1578.md) | 0 | 3 | 0 | Intelligence on this account is relative to a trajectory |
-| 2026-11-29 | Proposed | [CLAIM-1579](../../record/claims.d/CLAIM-1579.md) | 0 | 2 | 0 | Low error should be measured in utility, not distribution |
+| 2026-11-29 | Proposed | [CLAIM-1578](../../record/claims.d/CLAIM-1578.md) | 0 | 4 | 0 | Intelligence on this account is relative to a trajectory |
+| 2026-11-29 | Proposed | [CLAIM-1579](../../record/claims.d/CLAIM-1579.md) | 0 | 3 | 0 | Low error should be measured in utility, not distribution |
+| 2026-11-29 | Proposed | [CLAIM-1581](../../record/claims.d/CLAIM-1581.md) | 0 | 2 | 1 | A deletion test separates assembly from co-location |
 | 2026-11-29 | Proposed | [CLAIM-1583](../../record/claims.d/CLAIM-1583.md) | 0 | 2 | 0 | Organizational self-perception has three kinds of access that come apart |
-| 2026-11-29 | Proposed | [CLAIM-1581](../../record/claims.d/CLAIM-1581.md) | 0 | 1 | 0 | A deletion test separates assembly from co-location |
 | 2026-11-29 | Proposed | [CLAIM-1584](../../record/claims.d/CLAIM-1584.md) | 0 | 1 | 0 | Unsearched claims of novelty or mission counterfeit the need for competence |
 | 2026-11-29 | Proposed | [CLAIM-1585](../../record/claims.d/CLAIM-1585.md) | 0 | 1 | 0 | An assistant that supplies the strongest alternative restores the outside frame |
 | 2026-11-29 | Proposed | [CLAIM-1586](../../record/claims.d/CLAIM-1586.md) | 0 | 1 | 0 | Fit with the conversation is not support for an idea |
@@ -2795,7 +2784,7 @@
 
 ## CASEs
 
-221 of the 3417.
+221 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3023,11 +3012,11 @@
 
 ## TERMs
 
-108 of the 3417.
+108 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
-| 2026-10-23 | Proposed | [TERM-076](../../record/terms.d/TERM-076.md) | 38 | 154 | 30 | goal-conduciveness valence |
+| 2026-10-23 | Proposed | [TERM-076](../../record/terms.d/TERM-076.md) | 38 | 162 | 30 | goal-conduciveness valence |
 | 2026-11-24 | Proposed | [TERM-179](../../record/terms.d/TERM-179.md) | 23 | 14 | 0 | greedy agency |
 | 2026-11-24 | Proposed | [TERM-172](../../record/terms.d/TERM-172.md) | 23 | 10 | 0 | meme |
 | 2026-11-26 | Proposed | [TERM-186](../../record/terms.d/TERM-186.md) | 21 | 18 | 0 | availability |
@@ -3138,7 +3127,7 @@
 
 ## ARGs
 
-203 of the 3417.
+203 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3348,7 +3337,7 @@
 
 ## DISTINCTIONs
 
-11 of the 3417.
+11 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3366,7 +3355,7 @@
 
 ## SYNTHESISs
 
-122 of the 3417.
+122 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3495,11 +3484,11 @@
 
 ## EXECs
 
-1 of the 3417.
+1 of the 3406.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
-| 2026-11-29 | Proposed | [EXEC-001](../../record/summaries.d/EXEC-001.md) | 0 | 1 | 1 | Organizational affect |
+| 2026-11-29 | Proposed | [EXEC-001](../../record/summaries.d/EXEC-001.md) | 0 | 3 | 3 | Organizational affect |
 
 *Relied on* counts the documents that depend on each one, directly or transitively, through `rests_on`, `grounds`, `uses`, `presupposes` — and ranks the table, age breaking ties. An open question many documents rest on is a decision the record has already built on.
 

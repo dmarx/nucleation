@@ -457,7 +457,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 ### From Integration is assembly, not co-location
 
-- [CLAIM-1582](../record/claims.d/CLAIM-1582.md) — Integration is assembly, not co-location *(Proposed)*
+- [CLAIM-1582](../record/claims.d/CLAIM-1582.md) — Integration is assembly, not co-location *(Active)*
   - [CLAIM-1581](../record/claims.d/CLAIM-1581.md) — A deletion test separates assembly from co-location *(Proposed)*
 
 ## records-of-inquiry
@@ -478,7 +478,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 ### From Integration is assembly, not co-location
 
-- [CLAIM-1582](../record/claims.d/CLAIM-1582.md) — Integration is assembly, not co-location *(Proposed)*
+- [CLAIM-1582](../record/claims.d/CLAIM-1582.md) — Integration is assembly, not co-location *(Active)*
   - [CLAIM-1581](../record/claims.d/CLAIM-1581.md) — A deletion test separates assembly from co-location *(Proposed)*
 
 ### From Support topology does not fix revision
@@ -624,7 +624,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-349](../record/claims.d/CLAIM-349.md) — Access, authority and action on a signal separate *(Active)* — also rests on CLAIM-025
       - [CLAIM-1465](../record/claims.d/CLAIM-1465.md) — A stimulus can capture regulatory precedence without falsifying the signals it outweighs *(Proposed)* — also rests on CLAIM-283
         - [CLAIM-1570](../record/claims.d/CLAIM-1570.md) — Food and feed capture precedence alike *(Proposed)*
-      - [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(Proposed)* — also rests on CLAIM-283
+      - [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(Active)* — also rests on CLAIM-283
       - [CLAIM-403](../record/claims.d/CLAIM-403.md) — Five separable stages of epistemic inclusion *(Active)*
         - [CLAIM-1155](../record/claims.d/CLAIM-1155.md) — Suppressing standing wrongs beyond the harm *(Proposed)* — also rests on CLAIM-348, CLAIM-523; also argued from CLAIM-348, CLAIM-523, CLAIM-723
       - [CLAIM-425](../record/claims.d/CLAIM-425.md) — Self-governance: authority from grounds *(Proposed)* — also rests on CLAIM-415
@@ -789,11 +789,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-1014](../record/claims.d/CLAIM-1014.md) — Harmony and singularity are independent *(Proposed)*
   - [CLAIM-1074](../record/claims.d/CLAIM-1074.md) — Integration is a regenerated whole-level variable *(Proposed)* — also rests on CLAIM-327
 - [CLAIM-1029](../record/claims.d/CLAIM-1029.md) — Role-indexed grants avoid factions and capture *(Active)*
-- [CLAIM-1042](../record/claims.d/CLAIM-1042.md) — Duplicate perspectives add no coverage *(Proposed)*
-  - [CLAIM-1575](../record/claims.d/CLAIM-1575.md) — A capability's utility is coverage under its own future *(Proposed)*
+- [CLAIM-1042](../record/claims.d/CLAIM-1042.md) — Duplicate perspectives add no coverage *(Active)*
+  - [CLAIM-1575](../record/claims.d/CLAIM-1575.md) — A capability's utility is coverage under its own future *(Active)*
     - [CLAIM-1576](../record/claims.d/CLAIM-1576.md) — Reachable questions split the two readings of intelligence *(Proposed)*
     - [CLAIM-1579](../record/claims.d/CLAIM-1579.md) — Low error should be measured in utility, not distribution *(Proposed)*
-    - [CLAIM-1580](../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Proposed)*
+    - [CLAIM-1580](../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Active)*
       - [CLAIM-1578](../record/claims.d/CLAIM-1578.md) — Intelligence on this account is relative to a trajectory *(Proposed)*
 - [CLAIM-1043](../record/claims.d/CLAIM-1043.md) — Rescaling changes what fine-tuning learns *(Proposed)*
   - [CLAIM-1013](../record/claims.d/CLAIM-1013.md) — Current function does not fix learnability *(Proposed)*
