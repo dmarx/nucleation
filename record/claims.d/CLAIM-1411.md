@@ -111,7 +111,7 @@ contest, the claim fails.
 ## What it changes
 
 - **The harmonious organization.** It has valence, unobserved, as
-  fixed by its grant structure. On TERM-076 before its version 6, it had none.
+  fixed by its grant structure. On [TERM-076](../terms.d/TERM-076.md) before its version 6, it had none.
 - **[CLAIM-441](CLAIM-441.md)'s flow case.** [CLAIM-441](CLAIM-441.md) objects that flow is positive with
   nothing contested, and its fourth exit is "the condition is wrong". On
   this claim, the absorbed writer ([CASE-051](../cases.d/CASE-051.md)) has a valence that the episode
@@ -168,6 +168,6 @@ into both. Until then it uses a term whose definition it contradicts.
 
 ## Note of 2026-11-30: what holds it back
 
-Its concession is written into TERM-076 and CLAIM-440. What remains is
-its premise: it uses TERM-076, which stays Proposed on CLAIM-441's flow
-case and CLAIM-468's objection to the intensity clause.
+Its concession is written into [TERM-076](../terms.d/TERM-076.md) and [CLAIM-440](CLAIM-440.md). What remains is
+its premise: it uses [TERM-076](../terms.d/TERM-076.md), which stays Proposed on [CLAIM-441](CLAIM-441.md)'s flow
+case and [CLAIM-468](CLAIM-468.md)'s objection to the intensity clause.

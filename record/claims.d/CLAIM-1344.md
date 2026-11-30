@@ -134,8 +134,8 @@ The owner, declining the restatement the note of 2026-11-28 recommended:
 a view, specifically as a dynamic object. the "record" here would be e.g.
 bluesky+github."
 
-So the journal is the feed (TERM-197): a view, computed as a dynamic
-object, on a record (TERM-196) that the journal does not keep, made of the
+So the journal is the feed ([TERM-197](../terms.d/TERM-197.md)): a view, computed as a dynamic
+object, on a record ([TERM-196](../terms.d/TERM-196.md)) that the journal does not keep, made of the
 places the work and the editors' judgements already live, Bluesky's labels
 and GitHub's repositories for example. The persistence and provenance of
 the judgements are that record's; the journal manages what of them reaches

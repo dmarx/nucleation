@@ -41,7 +41,6 @@ summary: >-
   predicts. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1575 CLAIM-1580 — Proposed, Open or new; the premise, the owner's claim this fills, and the question -->
 
 # CLAIM-1579: Low error should be measured in utility, not distribution
 

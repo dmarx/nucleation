@@ -148,7 +148,7 @@ to a collective relation R_t on X_t.
   ranking until it is shown to be one.
 - **Nonvacuity.** A window with no contested pairs has an acyclic,
   empty relation of wins, so every ordering is trivially its potential.
-  The condition has two readings (version 6, conceding CLAIM-1411). Read
+  The condition has two readings (version 6, conceding [CLAIM-1411](../claims.d/CLAIM-1411.md)). Read
   on contests that occur, it is a condition on *observing* valence:
   valence is observed only over a non-empty set of contested pairs on
   which ≿_v and some rival ordering disagree. Read on pairs the
@@ -352,7 +352,7 @@ condition, and [CLAIM-468](../claims.d/CLAIM-468.md)'s objection to the intensit
 
 ## Note of 2026-11-30: what holds it back
 
-The owner's CLAIM-1411 is written into the nonvacuity condition (version
-6). CLAIM-441's flow case, whose fourth exit would change the same
-condition, and CLAIM-468's objection to the intensity clause are
+The owner's [CLAIM-1411](../claims.d/CLAIM-1411.md) is written into the nonvacuity condition (version
+6). [CLAIM-441](../claims.d/CLAIM-441.md)'s flow case, whose fourth exit would change the same
+condition, and [CLAIM-468](../claims.d/CLAIM-468.md)'s objection to the intensity clause are
 unanswered.

@@ -53,7 +53,7 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1575 CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
+<!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
 

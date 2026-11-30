@@ -73,7 +73,7 @@ reading B holds and reading A does not.
 
 ## Note of 2026-11-29: what the owner's sharper reading A leaves of this one
 
-<!-- inactive-ok-file: CLAIM-1580 CLAIM-1578 — Proposed or new; the owner's claim and the assistant's claims that place this one -->
+<!-- inactive-ok-file: CLAIM-1578 — Proposed or new; the owner's claim and the assistant's claims that place this one -->
 
 The owner's next turn sharpened reading A into [CLAIM-1580](CLAIM-1580.md):
 intelligence is a low-error model of how the question distribution moves,

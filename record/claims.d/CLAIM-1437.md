@@ -126,7 +126,7 @@ record should adopt.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U2–A9
 
-<!-- inactive-ok-file: CLAIM-1472 CLAIM-1468 CLAIM-1471 CASE-434 ARG-271 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- inactive-ok-file: CLAIM-1472 CLAIM-1471 CASE-434 ARG-271 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §1 (ChatGPT, 2026-11-28), after the owner's U3 on the reflex, takes hunger as "a relatively tractable biological instance" of this alternative and states its distinctions correctly: affect as "A perspective's concern-relative state and the action readiness it conditions", valence its sign, emotion "the act of communicating affect as a claim to precedence". A cites the claim by the code it has on main, 1437. Three things bear on it:
 

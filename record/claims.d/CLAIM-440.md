@@ -273,7 +273,7 @@ sign.
    valence is unobserved there, not undefined or zero, wherever the
    perspectives' rankings disagree on some pair the window did not
    present, and absent only where they agree on every pair (version 8,
-   conceding CLAIM-1411). A thermostat, one loop with one
+   conceding [CLAIM-1411](CLAIM-1411.md)). A thermostat, one loop with one
    ranking, has no valence on this account. This is the analogue of
    Frijda's "In the absence of concern pertinence, there is no motive"
    ([THEORY-055](../theory.d/THEORY-055.md)), and it does the work of Veit's restriction to animals of
@@ -532,7 +532,7 @@ claim back.
 
 ## Note of 2026-11-30: what holds it back
 
-The owner's CLAIM-1411 is written into consequence 1 (version 8). Two
-objections are unanswered: CLAIM-441's flow case, through exits 1, 2 and
-4, and CLAIM-468 on clause 3, CLAIM-505's reply being Proposed. Its term
-TERM-076 is Proposed on the same two.
+The owner's [CLAIM-1411](CLAIM-1411.md) is written into consequence 1 (version 8). Two
+objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, through exits 1, 2 and
+4, and [CLAIM-468](CLAIM-468.md) on clause 3, [CLAIM-505](CLAIM-505.md)'s reply being Proposed. Its term
+[TERM-076](../terms.d/TERM-076.md) is Proposed on the same two.

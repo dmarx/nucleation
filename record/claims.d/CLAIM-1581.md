@@ -39,7 +39,6 @@ summary: >-
   footing?". The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1582 — Proposed or new; the owner's claim this fills -->
 
 # CLAIM-1581: A deletion test separates assembly from co-location
 
@@ -88,6 +87,6 @@ honest synthesis says the scope is a collection, not an argument.
 
 No held entry argues from it yet, and the pilot it was written for
 (dmarx/nucleation#891) closed unmerged. It is to be the acceptance check
-of the synthesis rework the owner asked for on #889, under DP-004 as
+of the synthesis rework the owner asked for on [#889](https://github.com/dmarx/nucleation/issues/889), under [DP-004](../../docs/design-principles.md#dp-4) as
 widened on 2026-11-30, and is ready for a ruling once that rework applies
 it.

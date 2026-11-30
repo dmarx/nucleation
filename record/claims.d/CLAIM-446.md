@@ -525,10 +525,10 @@ The run is a stipulated model ([ARG-025](../arguments.d/ARG-025.md)'s grades). N
 ## Note of 2026-11-30: only reinforcement correction separates it from habit, in the model
 
 The promotion of 2026-11-29 read the defeat condition as not met by
-CLAIM-924 because that comparison is a stipulated model. A stronger
+[CLAIM-924](CLAIM-924.md) because that comparison is a stipulated model. A stronger
 reason holds on the condition's own wording: it needs a habit model with
 matched memory that reproduces the claim under *every* intervention it
-distinguishes, and CLAIM-924 reports the simulated sentry's habit
+distinguishes, and [CLAIM-924](CLAIM-924.md) reports the simulated sentry's habit
 reproducing belief correction, authority reset and restored evidence
 access, with only interventions on reinforcement telling the two apart.
 So the condition is not met. But it is a concession: in the model, three

@@ -45,7 +45,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1575 CLAIM-1574 CLAIM-1577 CLAIM-1106 — Proposed, Open or new; the premise, the alternatives, the question, and the held entries it meets -->
+<!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1106 — Proposed, Open or new; the premise, the alternatives, the question, and the held entries it meets -->
 
 # CLAIM-1576: Reachable questions split the two readings of intelligence
 

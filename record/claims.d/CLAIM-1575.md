@@ -60,7 +60,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1042 CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
+<!-- inactive-ok-file: CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
 
 # CLAIM-1575: A capability's utility is coverage under its own future
 
@@ -115,7 +115,6 @@ formulation needs.
 
 ## Note of 2026-11-29: the owner, "yeah, exactly"
 
-<!-- inactive-ok-file: CLAIM-1580 — Proposed or new; the owner's claim built on this one and the assistant's gap fill on it -->
 
 The owner quoted this claim's point, that a capability's value has to be
 measured on the distribution it brings about, and answered "yeah,
