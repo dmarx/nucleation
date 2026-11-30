@@ -122,6 +122,6 @@ cut) take a warrant once that pull request has merged.
   review of each line; the worklist's "Proposed readings no source of which
   is read in full" section stays as it is, and a section for read,
   argued-from, Proposed readings would list the next candidates.
-- It takes over the question [#895](https://github.com/dmarx/nucleation/issues/895) left open, whether ADR-tmpxnntk should
+- It takes over the question [#895](https://github.com/dmarx/nucleation/issues/895) left open, whether [ADR-tmpxnntk](ADR-tmpxnntk.md) should
   extend from terms to claims: under this decision a reading a held claim
   grounds on is held by the same test.

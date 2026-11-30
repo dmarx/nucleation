@@ -171,9 +171,9 @@ A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's 
 
 The record argues from this counter ([CLAIM-433](CLAIM-433.md) is its revision and [CLAIM-tmp16lc7](CLAIM-tmp16lc7.md) rests on it), but its evidence is still only the two Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) do.
 
-## Note of 2026-11-29: held under ADR-tmpp4mz4
+## Note of 2026-11-29: held under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md)
 
 The note above, from the status review of this date, said what held this
-back. Under ADR-tmpp4mz4 its grounds, THEORY-893 and THEORY-895, are held
+back. Under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md) its grounds, [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), are held
 on their sources read in full, so it is held with them; the primary studies
-and the replication they asked for are LEAD-tmpn5932.
+and the replication they asked for are [LEAD-tmpn5932](../leads.d/LEAD-tmpn5932.md).
