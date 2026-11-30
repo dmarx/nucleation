@@ -29,7 +29,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1543 CLAIM-1538 DISTINCTION-008 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-437 THEORY-893 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # QUESTION-556: Are supply–demand games the same relation as production–consumption, and can the wanting–liking distinction tell them apart?
 

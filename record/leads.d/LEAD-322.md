@@ -33,7 +33,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1465 LIT-3323 LIT-3322 LIT-3325 LIT-3324 CASE-433 — filed or registered from the same exchange, Proposed or Deferred -->
-<!-- inactive-ok-file: THEORY-893 — Proposed; the wanting–liking reading the measures are to be set against -->
 
 # LEAD-322: Read the hyper-palatability studies for which of five mechanisms their evidence can tell apart
 

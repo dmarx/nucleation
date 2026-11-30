@@ -20,7 +20,7 @@ bears_on:
 - QUESTION-053
 ---
 <!-- inactive-ok-file: CLAIM-439 TERM-082 CLAIM-1583 — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
-<!-- inactive-ok-file: CLAIM-440 CLAIM-438 CLAIM-1471 CLAIM-1474 CLAIM-1489 CLAIM-1482 CLAIM-1492 CLAIM-1518 CLAIM-1566 CLAIM-437 CLAIM-1512 — Proposed; the claims the summary reports, cited where it reports them -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-1471 CLAIM-1474 CLAIM-1489 CLAIM-1482 CLAIM-1492 CLAIM-1518 CLAIM-1566 CLAIM-437 CLAIM-1512 — Proposed; the claims the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: TERM-076 TERM-209 TERM-207 TERM-208 TERM-192 TERM-200 TERM-193 — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-131 SYNTHESIS-129 SYNTHESIS-130 SYNTHESIS-133 SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-132 THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
 
