@@ -48,70 +48,70 @@ apparatus.
 The line begins with a result about acting. An organization that acts on
 what it observes has a policy acceptable in every circumstance exactly
 when, for each observation, the circumstances it cannot tell apart share
-an acceptable action (CLAIM-535). Finer observation never removes such a
+an acceptable action ([CLAIM-535](../claims.d/CLAIM-535.md)). Finer observation never removes such a
 policy. Where acceptable actions overlap, though, several incomparable
 sets of distinctions suffice. So which distinctions must be made visible
 depends on which action the organization commits to.
 
 **What can be told apart depends on resources.**
 - More resource for observing splits categories, and more resource for
-  acting merges them (CLAIM-557).
+  acting merges them ([CLAIM-557](../claims.d/CLAIM-557.md)).
 - Keeping a distinction as a named unit is a separate decision from
   drawing it. It is settled by evidence weighed against the cost of a
-  more complex model (CLAIM-154), and by retrieval under a deadline,
-  which can pull the other way (CLAIM-307).
+  more complex model ([CLAIM-154](../claims.d/CLAIM-154.md)), and by retrieval under a deadline,
+  which can pull the other way ([CLAIM-307](../claims.d/CLAIM-307.md)).
 - A category's predictive success is evidence that it is a real kind only
-  when that evidence does not come from the category's own use (CLAIM-402).
+  when that evidence does not come from the category's own use ([CLAIM-402](../claims.d/CLAIM-402.md)).
 
 **Learning starts from a discrepancy the system cannot resolve.**
 - Such a discrepancy is an occasion for forming a new capacity, not a
-  guarantee of one (CLAIM-532).
+  guarantee of one ([CLAIM-532](../claims.d/CLAIM-532.md)).
 - What may form, through the system's own activity, is a maintained new
   distinction or channel that outlasts the discrepancy and serves a class
-  of later ones. The record calls this self-formation (TERM-099).
+  of later ones. The record calls this self-formation ([TERM-099](../terms.d/TERM-099.md)).
 - More broadly, learning is a change in a system's retained organization
   that alters what it can later do, judged against what would have
-  happened without the experience (TERM-131). On that definition no
+  happened without the experience ([TERM-131](../terms.d/TERM-131.md)). On that definition no
   discrepancy is needed.
 
 **A capacity, once formed, has to be reached and kept.**
 - Building a form, maintaining it, and moving into or out of it are three
-  separate resource requirements, and none fixes another (CLAIM-569).
+  separate resource requirements, and none fixes another ([CLAIM-569](../claims.d/CLAIM-569.md)).
 - Reaching a configuration can cost more at its peak than holding it does
-  (CLAIM-571).
+  ([CLAIM-571](../claims.d/CLAIM-571.md)).
 - A capacity that is seldom used decays unseen, and only a retention test
-  or the contingency itself shows the decay (CLAIM-558).
+  or the contingency itself shows the decay ([CLAIM-558](../claims.d/CLAIM-558.md)).
 - Support that does the work a capacity is learned from can erode the
-  capacity (CLAIM-602).
+  capacity ([CLAIM-602](../claims.d/CLAIM-602.md)).
 
 **Inquiry is a form of specification.**
 - It differs from other specification in one way: an inquiry can revise
-  what an answer could be (CLAIM-470; TERM-095).
+  what an answer could be ([CLAIM-470](../claims.d/CLAIM-470.md); [TERM-095](../terms.d/TERM-095.md)).
 - Specifying is bounded by resources. Work already stored makes some
-  later questions cheaper and can make others harder to ask (CLAIM-475).
+  later questions cheaper and can make others harder to ask ([CLAIM-475](../claims.d/CLAIM-475.md)).
 - Asking and answering are each bounded, but they compete only when a
   shared budget, a shared bottleneck or a dependence couples them
-  (CLAIM-1157).
+  ([CLAIM-1157](../claims.d/CLAIM-1157.md)).
 - What an organization can both ask and answer together, its joint
-  inquiry frontier (TERM-160), is not fixed by what it can ask and what
+  inquiry frontier ([TERM-160](../terms.d/TERM-160.md)), is not fixed by what it can ask and what
   it can answer taken separately. Inquiry can fail at that join, as well
-  as at forming questions and at producing answers (CLAIM-1190). By a
+  as at forming questions and at producing answers ([CLAIM-1190](../claims.d/CLAIM-1190.md)). By a
   deadline, the jointly feasible questions lie between two bounds
-  (CLAIM-1025).
-- The best depth of inquiry depends on the deadline (CLAIM-1008). A
-  longer deadline can make a much shallower inquiry best (CLAIM-1203).
+  ([CLAIM-1025](../claims.d/CLAIM-1025.md)).
+- The best depth of inquiry depends on the deadline ([CLAIM-1008](../claims.d/CLAIM-1008.md)). A
+  longer deadline can make a much shallower inquiry best ([CLAIM-1203](../claims.d/CLAIM-1203.md)).
 
 **Two more parts.** The last two parts are argued rather than proved.
 - What is passed on is not preserved by being passed on: convergence is
-  not preservation (CLAIM-081). What a record can secure is held to be
-  traceability (CLAIM-189).
+  not preservation ([CLAIM-081](../claims.d/CLAIM-081.md)). What a record can secure is held to be
+  traceability ([CLAIM-189](../claims.d/CLAIM-189.md)).
 - A collective corrects itself only through steps that can each succeed
   without the later ones. Having access to a signal, having authority
-  over it and acting on it are separable (CLAIM-349). Legibility,
-  efficacy and correctability are separate achievements (CLAIM-523).
+  over it and acting on it are separable ([CLAIM-349](../claims.d/CLAIM-349.md)). Legibility,
+  efficacy and correctability are separate achievements ([CLAIM-523](../claims.d/CLAIM-523.md)).
 
 **What the formal parts share.** Writing this summary needed one claim
-the record did not hold, so it was filed (CLAIM-tmpeqkfk). It holds that
+the record did not hold, so it was filed ([CLAIM-tmpeqkfk](../claims.d/CLAIM-tmpeqkfk.md)). It holds that
 the line's demonstrated results on distinctions, capacity and inquiry
 each index an achievement by a resource budget, and that they turn on the
 budget's form, not only its size:
@@ -120,8 +120,8 @@ budget's form, not only its size:
 - separate budgets against a shared one.
 
 The newer threads attach to the earlier parts mainly at two such results:
-resource-bounded specification (CLAIM-475) and the transition threshold
-(CLAIM-571). The parts on transmission and collectives are not budget
+resource-bounded specification ([CLAIM-475](../claims.d/CLAIM-475.md)) and the transition threshold
+([CLAIM-571](../claims.d/CLAIM-571.md)). The parts on transmission and collectives are not budget
 results.
 
 **What intelligence is.** The newest thread asks this, in the line's own
@@ -129,21 +129,21 @@ terms.
 - The owner's thesis is that intelligence is having a model that maps,
   to low error, the distribution of questions an inquiry now reaches to
   the distribution it will reach as it goes on and as it acquires new
-  capabilities (CLAIM-1580).
+  capabilities ([CLAIM-1580](../claims.d/CLAIM-1580.md)).
 - It rests on a demonstrated result: a capability is worth the coverage
   it adds under the distribution it brings about. A capability that opens
   new questions can be worth nothing under the present distribution and
-  a great deal under its own (CLAIM-1575).
+  a great deal under its own ([CLAIM-1575](../claims.d/CLAIM-1575.md)).
 
 **Two further extensions.** Both are Proposed.
 - *Bounded cognition.* On the record's reading of cognitive load theory,
   working memory is a peak budget, and intrinsic load is the transition
-  threshold in a mind (CLAIM-1360). Resource-rational analysis prices a
-  total instead, and bounded inquiry needs both (CLAIM-1404).
+  threshold in a mind ([CLAIM-1360](../claims.d/CLAIM-1360.md)). Resource-rational analysis prices a
+  total instead, and bounded inquiry needs both ([CLAIM-1404](../claims.d/CLAIM-1404.md)).
 - *Production and consumption.* Production and consumption, and supply
-  and demand, may be relatives of asking and answering (CLAIM-1520). The
+  and demand, may be relatives of asking and answering ([CLAIM-1520](../claims.d/CLAIM-1520.md)). The
   record also holds the objection that these relations are better
-  composed than reduced to one another (CLAIM-1529).
+  composed than reduced to one another ([CLAIM-1529](../claims.d/CLAIM-1529.md)).
 
 ## Its standing
 
@@ -151,33 +151,33 @@ The line's earlier parts rest mostly on claims the record holds
 (Active):
 - On distinctions and capacity, most of these are demonstrated, by proof
   or construction.
-- The founding claims on acting (CLAIM-535), kinds (CLAIM-402),
-  self-formation (CLAIM-532) and inquiry (CLAIM-470, CLAIM-475) are all
+- The founding claims on acting ([CLAIM-535](../claims.d/CLAIM-535.md)), kinds ([CLAIM-402](../claims.d/CLAIM-402.md)),
+  self-formation ([CLAIM-532](../claims.d/CLAIM-532.md)) and inquiry ([CLAIM-470](../claims.d/CLAIM-470.md), [CLAIM-475](../claims.d/CLAIM-475.md)) are all
   held.
 
 Its accounts are Proposed: "drafted and offered; its mapping not yet
-reviewed". That includes the line's account (SYNTHESIS-118) and its
+reviewed". That includes the line's account ([SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md)) and its
 eight part accounts.
 
 The asking-and-answering results are held and demonstrated. Two claims
 on intelligence were promoted at a status review on 2026-11-30:
-- the owner's thesis (CLAIM-1580), which is interpretive;
-- its premise (CLAIM-1575), which is demonstrated.
+- the owner's thesis ([CLAIM-1580](../claims.d/CLAIM-1580.md)), which is interpretive;
+- its premise ([CLAIM-1575](../claims.d/CLAIM-1575.md)), which is demonstrated.
 
 Most of what the line gained after 2026-11-21 is Proposed: "stated and
 plausible, not yet held". Most of it comes
 from three exploratory dialogues with a language model (ChatGPT), on
 2026-11-22 to 28, and has had no status review. The claims on cognitive load rest on the record's
 recollection of that literature, not on a reading of it. The claim
-filed for this summary (CLAIM-tmpeqkfk) is Proposed and awaits review.
+filed for this summary ([CLAIM-tmpeqkfk](../claims.d/CLAIM-tmpeqkfk.md)) is Proposed and awaits review.
 
 Three Proposed entries are already load-bearing: other entries argue
 from them. They are the first candidates for promotion when the line is
 next reviewed:
-- the definition of learning (TERM-131), which seven entries use;
-- permission to inquire as a question in its own right (CLAIM-996),
+- the definition of learning ([TERM-131](../terms.d/TERM-131.md)), which seven entries use;
+- permission to inquire as a question in its own right ([CLAIM-996](../claims.d/CLAIM-996.md)),
   which five entries rest on;
-- cognitive load as the resource side of legibility (CLAIM-1424), which
+- cognitive load as the resource side of legibility ([CLAIM-1424](../claims.d/CLAIM-1424.md)), which
   five entries rest on.
 
 ## What is open
@@ -186,24 +186,24 @@ next reviewed:
   learning. No entry ties self-formation, or the definition of learning,
   to inquiry as specification. An outside proposal orders inquiry,
   representation, legibility, governance and learning as a loop
-  (CLAIM-1228). It is Proposed and not part of the account.
-- **What intelligence is** (QUESTION-558). The rival reading is held and
+  ([CLAIM-1228](../claims.d/CLAIM-1228.md)). It is Proposed and not part of the account.
+- **What intelligence is** ([QUESTION-558](../questions.d/QUESTION-558.md)). The rival reading is held and
   not withdrawn: intelligence varies inversely with how far an inquiry's
-  direction can be foreseen (CLAIM-1577). The thesis also leaves open
+  direction can be foreseen ([CLAIM-1577](../claims.d/CLAIM-1577.md)). The thesis also leaves open
   two things:
-  - what "low error" measures (CLAIM-1579);
+  - what "low error" measures ([CLAIM-1579](../claims.d/CLAIM-1579.md));
   - whether intelligence belongs to an inquirer on a trajectory rather
-    than to a model (CLAIM-1578).
+    than to a model ([CLAIM-1578](../claims.d/CLAIM-1578.md)).
 
   No entry relates the questions an inquiry "reaches" to the joint
   inquiry frontier.
 - **Which criterion a system meets when it names a category**
-  (QUESTION-113), and when a category is a real kind (QUESTION-028).
+  ([QUESTION-113](../questions.d/QUESTION-113.md)), and when a category is a real kind ([QUESTION-028](../questions.d/QUESTION-028.md)).
 - **What separates a system that is programmed from one that governs its
-  own reconfiguration** (QUESTION-388), and whether a collective can get
-  better at improving its own procedures (QUESTION-457).
+  own reconfiguration** ([QUESTION-388](../questions.d/QUESTION-388.md)), and whether a collective can get
+  better at improving its own procedures ([QUESTION-457](../questions.d/QUESTION-457.md)).
 - **Whether production and consumption are a case of asking and
-  answering** (QUESTION-555).
+  answering** ([QUESTION-555](../questions.d/QUESTION-555.md)).
 
 ## What would move it next
 
@@ -211,35 +211,35 @@ next reviewed:
   load-bearing entries, the integrating claim filed here, and the
   threads filed since 2026-11-21.
 - **Reading.**
-  - Cognitive load theory itself (LEAD-297), which would test the bounded
+  - Cognitive load theory itself ([LEAD-297](../leads.d/LEAD-297.md)), which would test the bounded
     cognition thread.
-  - The arguments that future knowledge cannot be predicted (LEAD-335),
+  - The arguments that future knowledge cannot be predicted ([LEAD-335](../leads.d/LEAD-335.md)),
     which bear on the rival reading of intelligence.
 - **Studies already specified.**
   - Research organizations matched on familiar inquiry and differing in
-    how inquiry is authorized (LEAD-248).
-  - Project proposals under different kinds of review (LEAD-275).
+    how inquiry is authorized ([LEAD-248](../leads.d/LEAD-248.md)).
+  - Project proposals under different kinds of review ([LEAD-275](../leads.d/LEAD-275.md)).
   - Coding the owner's corrections in one exchange, to test whether the
-    ones that mattered stabilized a class (LEAD-255).
-  - A recode of the decision census (CASE-300), which would test the
-    claim that refining a category exposes misfits (CLAIM-794).
+    ones that mattered stabilized a class ([LEAD-255](../leads.d/LEAD-255.md)).
+  - A recode of the decision census ([CASE-300](../cases.d/CASE-300.md)), which would test the
+    claim that refining a category exposes misfits ([CLAIM-794](../claims.d/CLAIM-794.md)).
 - **One link to state or deny.** Whether the distribution of questions
   in the account of intelligence is the joint inquiry frontier's.
 
 ## Where to read more
 
-The line's working account is SYNTHESIS-118. Its parts:
-- SYNTHESIS-109, what can be told apart;
-- SYNTHESIS-110, naming;
-- SYNTHESIS-116, self-formation;
-- SYNTHESIS-112, forming and keeping a capacity;
-- SYNTHESIS-113, capacities kept for rare use;
-- SYNTHESIS-114, inquiry;
-- SYNTHESIS-115, transmission;
-- SYNTHESIS-111, a collective's correction.
+The line's working account is [SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md). Its parts:
+- [SYNTHESIS-109](../syntheses.d/SYNTHESIS-109.md), what can be told apart;
+- [SYNTHESIS-110](../syntheses.d/SYNTHESIS-110.md), naming;
+- [SYNTHESIS-116](../syntheses.d/SYNTHESIS-116.md), self-formation;
+- [SYNTHESIS-112](../syntheses.d/SYNTHESIS-112.md), forming and keeping a capacity;
+- [SYNTHESIS-113](../syntheses.d/SYNTHESIS-113.md), capacities kept for rare use;
+- [SYNTHESIS-114](../syntheses.d/SYNTHESIS-114.md), inquiry;
+- [SYNTHESIS-115](../syntheses.d/SYNTHESIS-115.md), transmission;
+- [SYNTHESIS-111](../syntheses.d/SYNTHESIS-111.md), a collective's correction.
 
-The newer threads are mapped by SYNTHESIS-118's section "Since
-2026-11-21", and in the exchanges they came from by SYNTHESIS-122 and
-SYNTHESIS-125. The open questions are QUESTION-558, QUESTION-555,
-QUESTION-113, QUESTION-028, QUESTION-388 and QUESTION-457. The leads are
-LEAD-297, LEAD-335, LEAD-248, LEAD-275 and LEAD-255.
+The newer threads are mapped by [SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md)'s section "Since
+2026-11-21", and in the exchanges they came from by [SYNTHESIS-122](../syntheses.d/SYNTHESIS-122.md) and
+[SYNTHESIS-125](../syntheses.d/SYNTHESIS-125.md). The open questions are [QUESTION-558](../questions.d/QUESTION-558.md), [QUESTION-555](../questions.d/QUESTION-555.md),
+[QUESTION-113](../questions.d/QUESTION-113.md), [QUESTION-028](../questions.d/QUESTION-028.md), [QUESTION-388](../questions.d/QUESTION-388.md) and [QUESTION-457](../questions.d/QUESTION-457.md). The leads are
+[LEAD-297](../leads.d/LEAD-297.md), [LEAD-335](../leads.d/LEAD-335.md), [LEAD-248](../leads.d/LEAD-248.md), [LEAD-275](../leads.d/LEAD-275.md) and [LEAD-255](../leads.d/LEAD-255.md).

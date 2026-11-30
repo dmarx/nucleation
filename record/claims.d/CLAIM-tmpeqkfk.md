@@ -41,7 +41,7 @@ complements:
 - CLAIM-1404
 summary: >-
   The assistant's, filling a gap found while writing the line's executive
-  summary (ADR-156). SYNTHESIS-118 records as not stated that the line
+  summary ([ADR-156](../decisions.d/ADR-156.md)). [SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md) records as not stated that the line
   answers its question as one account; every relation it holds between
   the parts is pairwise. This states one integration of the line's formal
   parts, which the summary needs to tell them as one story. It reads the
@@ -62,37 +62,37 @@ kind of budget it is.
 - **Telling apart and merging.** More resource for observing splits
   what can be told apart; more resource for acting merges what can be
   turned into one another. Budgeted individuation is indexed by the pair
-  (CLAIM-557).
+  ([CLAIM-557](CLAIM-557.md)).
 - **Reaching and holding.** Reaching a configuration costs the least
   peak over admissible paths, which can exceed what holding either end
-  takes (CLAIM-571). Constructing, maintaining and moving into a form are
-  three requirements, none fixing another (CLAIM-569).
+  takes ([CLAIM-571](CLAIM-571.md)). Constructing, maintaining and moving into a form are
+  three requirements, none fixing another ([CLAIM-569](CLAIM-569.md)).
 - **Specifying, asking and answering.** Specifying is resource-bounded
-  realization (CLAIM-475). Asking and answering are each bounded, and
+  realization ([CLAIM-475](CLAIM-475.md)). Asking and answering are each bounded, and
   they compete only where a common budget, a common bottleneck or a
-  sequential dependence couples them (CLAIM-1157). So what an
+  sequential dependence couples them ([CLAIM-1157](CLAIM-1157.md)). So what an
   organization can both ask and answer by a deadline lies between an
   inner and an outer bound that its separate frontiers do not settle
-  (CLAIM-1025).
+  ([CLAIM-1025](CLAIM-1025.md)).
 
 So, in its formal part, the line's question has a common shape. How a
 system comes to draw a distinction, reach and keep a capacity, or pose
 and answer a question is in each case a question of which budget the
 achievement is indexed by (observing or acting, peak or total, separate
 or shared) and of how those budgets compose. The Proposed reading of
-cognitive load theory (CLAIM-1404), that working memory is a peak budget
+cognitive load theory ([CLAIM-1404](CLAIM-1404.md)), that working memory is a peak budget
 beside resource-rational analysis's total, carries the same form into a
 mind. It complements this claim and is not a premise.
 
 ## What it does not say
 
 - It does not say the line's whole answer is a budget result. The parts
-  on a collective's correction (SYNTHESIS-111) and on transmission
-  (SYNTHESIS-115) are interpretive, and their separable achievements are
+  on a collective's correction ([SYNTHESIS-111](../syntheses.d/SYNTHESIS-111.md)) and on transmission
+  ([SYNTHESIS-115](../syntheses.d/SYNTHESIS-115.md)) are interpretive, and their separable achievements are
   not indexed by budgets on the record.
 - It does not say the budgets are one budget, or that they compose by a
-  single rule. CLAIM-1115 shows that what is left over, once the
+  single rule. [CLAIM-1115](CLAIM-1115.md) shows that what is left over, once the
   frontiers are known, is the composition rule.
-- It does not say that self-formation (CLAIM-532) is a budget result. No
-  entry ties CLAIM-569's three requirements to CLAIM-532's route
-  (SYNTHESIS-118, "Not stated on the record").
+- It does not say that self-formation ([CLAIM-532](CLAIM-532.md)) is a budget result. No
+  entry ties [CLAIM-569](CLAIM-569.md)'s three requirements to [CLAIM-532](CLAIM-532.md)'s route
+  ([SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md), "Not stated on the record").
