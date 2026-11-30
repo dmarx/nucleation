@@ -821,7 +821,7 @@ The map of what was filed on 2026-11-22 and 2026-11-23 from the ChatGPT exchange
 | [CLAIM-1034](../record/claims.d/CLAIM-1034.md) | CLAIM | Proposed | Diversity accurately measures richness |
 | [CLAIM-1038](../record/claims.d/CLAIM-1038.md) | CLAIM | Proposed | Diversity tracks richness via independent routes |
 | [TERM-158](../record/terms.d/TERM-158.md) | TERM | Proposed | richness |
-| [CLAIM-1042](../record/claims.d/CLAIM-1042.md) | CLAIM | Proposed | Duplicate perspectives add no coverage |
+| [CLAIM-1042](../record/claims.d/CLAIM-1042.md) | CLAIM | Active | Duplicate perspectives add no coverage |
 | [ARG-222](../record/arguments.d/ARG-222.md) | ARG | Proposed | Coverage model → diversity tracks richness |
 | [ARG-226](../record/arguments.d/ARG-226.md) | ARG | Proposed | Zollman → diversity tracks richness |
 | [QUESTION-529](../record/questions.d/QUESTION-529.md) | QUESTION | Open | Which observable diversity index, if any, tracks an ecosystem's richness, and under what conditions on how constituents' capacities combine, what they share and how a demand reaches the one that can meet it does diversity remain a generally accurate measure of it? |
@@ -1919,7 +1919,7 @@ affective states as properties of organized systems, read through Frijda — the
 | [CLAIM-1472](../record/claims.d/CLAIM-1472.md) | CLAIM | Proposed | Affective communication can be consequential without phenomenal uptake |
 | [CASE-434](../record/cases.d/CASE-434.md) | CASE | Proposed | The withdrawal reflex and the baroreflex act on signals no one feels |
 | [ARG-271](../record/arguments.d/ARG-271.md) | ARG | Proposed | The reflex, by analogy, shows affective communication needs no experience only with functional affect granted |
-| [CLAIM-1468](../record/claims.d/CLAIM-1468.md) | CLAIM | Proposed | Uptake of an affective communication is not a grant |
+| [CLAIM-1468](../record/claims.d/CLAIM-1468.md) | CLAIM | Active | Uptake of an affective communication is not a grant |
 | [CLAIM-1474](../record/claims.d/CLAIM-1474.md) | CLAIM | Proposed | Inter-level affective communication translates significance between action repertoires |
 | [TERM-192](../record/terms.d/TERM-192.md) | TERM | Proposed | compositional affect |
 | [CLAIM-1467](../record/claims.d/CLAIM-1467.md) | CLAIM | Proposed | Composite affect is not the aggregate of constituent affect |

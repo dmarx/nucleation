@@ -103,7 +103,7 @@
 ## From Intelligence is inferring where an inquiry is going
 
 - [CLAIM-1574](../record/claims.d/CLAIM-1574.md) — Intelligence is inferring where an inquiry is going *(Superseded)*
-  - [CLAIM-1580](../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Proposed)*
+  - [CLAIM-1580](../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Active)*
 
 ## From "If I can't find it, it isn't there"
 

@@ -1,5 +1,8 @@
 ---
+number: 14
 status: Draft
+formerly:
+- RETRO-tmpt3y19
 title: 'The session of 2026-11-28 to 30'
 tags:
 - record
@@ -56,7 +59,7 @@ summary: >-
   same entries.
 ---
 
-# RETRO-tmpt3y19: The session of 2026-11-28 to 30
+# RETRO-014: The session of 2026-11-28 to 30
 
 ## What it covers
 
