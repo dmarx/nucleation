@@ -1,3 +1,0 @@
-### Added
-
-- Gupta, Liu and Zou 2026, "Extraneous Cognitive Load in Large Language Models", read ([LIT-3312](record/literature.d/LIT-3312.md), [NOTE-2425](record/notes.d/NOTE-2425.md), [THEORY-2316](record/theory.d/THEORY-2316.md)). It corroborates [CLAIM-1269](record/claims.d/CLAIM-1269.md), [CLAIM-1086](record/claims.d/CLAIM-1086.md), [CLAIM-1100](record/claims.d/CLAIM-1100.md) and [CLAIM-1403](record/claims.d/CLAIM-1403.md), with dated notes on these and on [CLAIM-029](record/claims.d/CLAIM-029.md), [CLAIM-266](record/claims.d/CLAIM-266.md) and [THEORY-1313](record/theory.d/THEORY-1313.md).

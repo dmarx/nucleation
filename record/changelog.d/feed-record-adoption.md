@@ -1,3 +1,0 @@
-### Changed
-
-- The owner's feed and record terms, demonstrated for adoption on 2026-11-28. [TERM-197](record/terms.d/TERM-197.md) (feed as a cache) supersedes [TERM-177](record/terms.d/TERM-177.md), and [TERM-196](record/terms.d/TERM-196.md) (record) is adopted. [CLAIM-1302](record/claims.d/CLAIM-1302.md) and [CLAIM-1321](record/claims.d/CLAIM-1321.md) are restated in those terms as [CLAIM-1572](record/claims.d/CLAIM-1572.md) and [CLAIM-1573](record/claims.d/CLAIM-1573.md), and [SYNTHESIS-017](record/syntheses.d/SYNTHESIS-017.md) and [SYNTHESIS-126](record/syntheses.d/SYNTHESIS-126.md) follow. The owner's [CLAIM-1344](record/claims.d/CLAIM-1344.md) keeps its words, with a note.
