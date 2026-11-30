@@ -12,7 +12,7 @@ statement: >-
   and restored after interruption; signed by whether the system runs ahead
   of or behind a reference course along that potential, and as intense as
   the negotiation's decisions follow it rather than any rival ordering
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-29'
@@ -49,6 +49,19 @@ history:
     cardinal inconsistency") and THEORY-896 ("exactly that no
     chain of winning moves cycles"). First application of draws_on
     (ADR-095). No other change.
+- version: 6
+  date: '2026-11-30'
+  note: >-
+    The nonvacuity condition concedes the owner's CLAIM-1411 at the
+    owner's go of 2026-11-30 ("otherwise, go"), answering the assistant's
+    recommendations of that day: a window with no contested pair leaves
+    valence unobserved, not undefined, wherever the perspectives' rankings
+    disagree on a pair the window did not present, and absent only where
+    they agree on every pair. The condition now has its two readings, on
+    observing valence and on having it. Old wording of the bullet:
+    "Valence is *undefined* there, not zero or neutral: the term applies
+    only over a non-empty set of contested pairs on which ≿_v and some
+    rival ordering disagree." The "Not frustration" bullet follows.
 tags:
 - emotion-and-affect
 - motivation
@@ -135,9 +148,15 @@ to a collective relation R_t on X_t.
   ranking until it is shown to be one.
 - **Nonvacuity.** A window with no contested pairs has an acyclic,
   empty relation of wins, so every ordering is trivially its potential.
-  Valence is *undefined* there, not zero or neutral: the term applies only
-  over a non-empty set of contested pairs on which ≿_v and some rival
-  ordering disagree. It is the thesis's first consequence ([CLAIM-440](../claims.d/CLAIM-440.md)), now a
+  The condition has two readings (version 6, conceding CLAIM-1411). Read
+  on contests that occur, it is a condition on *observing* valence:
+  valence is observed only over a non-empty set of contested pairs on
+  which ≿_v and some rival ordering disagree. Read on pairs the
+  perspectives' rankings disagree on, presented or not, it is a condition
+  on *having* valence: a window with no contested pair leaves valence
+  unobserved, not undefined or zero, wherever the rankings disagree on
+  some pair the window did not present, and valence is absent only where
+  they agree on every pair. It is the thesis's first consequence ([CLAIM-440](../claims.d/CLAIM-440.md)), now a
   condition of the definition, stated for contest: what it needs is
   contested pairs in the record of wins, not demands that are jointly
   infeasible ([TERM-060](TERM-060.md)). The two come apart both ways ([CLAIM-449](../claims.d/CLAIM-449.md)).
@@ -291,8 +310,9 @@ record is scored on held-out contests (above).
   while every demand is satisfiable, and demands can be jointly
   infeasible before any contest is recorded ([CLAIM-449](../claims.d/CLAIM-449.md)). Where no pair is
   contested, no ranking has anything to prevail over, and the nonvacuity
-  condition leaves valence undefined whether or not the demands are
-  frustrated.
+  condition leaves valence unobserved where the rankings disagree on a
+  pair not presented, and absent where they agree on every pair, whether
+  or not the demands are frustrated.
 - **Not any potential goal.** A ranking of world states, however
   potential, is not valence until it ranks the system's own states by
   their bearing on its maintenance. Whether a firm's potential metric is a
@@ -329,3 +349,10 @@ undefined, wherever the rankings disagree on a pair the window did not
 present; which reading the definition takes is the owner's choice, not yet
 made. [CLAIM-441](../claims.d/CLAIM-441.md)'s flow case, whose fourth exit would change the same
 condition, and [CLAIM-468](../claims.d/CLAIM-468.md)'s objection to the intensity clause are unanswered.
+
+## Note of 2026-11-30: what holds it back
+
+The owner's CLAIM-1411 is written into the nonvacuity condition (version
+6). CLAIM-441's flow case, whose fourth exit would change the same
+condition, and CLAIM-468's objection to the intensity clause are
+unanswered.

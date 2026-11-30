@@ -1,19 +1,36 @@
 ---
 number: 1042
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp7iie0
 title: 'Duplicate perspectives add no coverage'
 statement: >-
-  In the demand-weighted coverage of an ecosystem, the integral over future
-  questions of the best readiness any one perspective offers, a perspective
-  adds the integral of its excess over that best, so a duplicate adds
-  nothing; but the ordering of similar against differentiated ecosystems
-  reverses when perspectives attempt in parallel, share a budget or are
-  chosen by a selector that cannot tell the questions apart, and since
-  coverage is linear in demand, uncertainty about demand over a fixed set of
-  questions adds nothing beyond the mean demand
-version: 1
+  In the demand-weighted coverage of an ecosystem, the integral over
+  future questions of the best readiness any one perspective offers, a
+  perspective adds the integral of its excess over that best, so a
+  duplicate adds nothing; but the ordering of similar against
+  differentiated ecosystems reverses when perspectives attempt in parallel
+  or are chosen by a selector that cannot tell the questions apart, and
+  under a shared budget an added duplicate can lower coverage; and since
+  coverage is linear in demand, uncertainty about demand over a fixed set
+  of questions adds nothing, in expectation, beyond the mean demand
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Narrowed and promoted to Active at the status review the owner's go of
+    2026-11-30 ("otherwise, go"), answering the assistant's
+    recommendations of that day (ADR-057). Its demonstrated warrant was
+    checked by rerunning each derivation and example under python3 -I; all
+    six check. The statement said the ordering of similar against
+    differentiated ecosystems reverses when perspectives "share a budget",
+    which derivation 4 does not show: under its budget model the
+    generalists give 0.4 against the specialists' 0.6. It now says what
+    derivation 4 shows, that under a shared budget an added duplicate can
+    lower coverage, and "in expectation" is added to the clause on
+    uncertain demand. It had stayed Proposed only because no status review
+    had run.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -120,7 +137,7 @@ expectation by Monte Carlo with a fixed seed.
 
 ## Standing
 
-Proposed, the assistant's. It fills the gap A60 §4 leaves between its
+Active since 2026-11-30, the assistant's. It fills the gap A60 §4 leaves between its
 model and its conclusion, and bears on [QUESTION-395](../questions.d/QUESTION-395.md): the marginal-value
 formula is a criterion for telling a warranted reserve from wasteful redundancy
 under single selection, and derivation 3 shows that under parallel

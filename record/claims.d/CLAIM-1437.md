@@ -10,9 +10,19 @@ statement: >-
   and the readiness that ranking conditions, and valence is that state's
   sign; an emotion is the act of communicating affect, as a claim to
   precedence, to the processes that can grant authority, so that a grant is
-  the claim's uptake and an emotion can misreport the affect it
+  one kind of the claim's uptake and an emotion can misreport the affect it
   communicates
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Concedes CLAIM-1468 at the status review the owner's go of 2026-11-30
+    ("otherwise, go"), answering the assistant's recommendations of that
+    day: uptake of an affective communication can change the receiver's
+    affect without granting what it asked for. Old clause: "so that a
+    grant is the claim's uptake"; now "so that a grant is one kind of the
+    claim's uptake". Status unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -16,7 +16,7 @@ statement: >-
   on, a condition on having it; the same holds for any negotiational bias,
   such as a perspective's deference, which can be exhibited only where at
   least two perspectives compete
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -31,6 +31,15 @@ history:
     valence unobserved, not undefined, so the potential account's
     nonvacuity condition is a condition on observing valence, not on
     having it".
+- version: 3
+  date: '2026-11-30'
+  note: >-
+    Adopted at the owner's go of 2026-11-30 ("otherwise,
+    go"), answering the assistant's recommendations of that day: its
+    concession is written into TERM-076 (version 6) and CLAIM-440's
+    consequence 1 (version 8). "What it changes" now says that TERM-076
+    had no valence for the harmonious organization before its version 6.
+    Status unchanged: the term it uses, TERM-076, is still Proposed.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -102,7 +111,7 @@ contest, the claim fails.
 ## What it changes
 
 - **The harmonious organization.** It has valence, unobserved, as
-  fixed by its grant structure. On [TERM-076](../terms.d/TERM-076.md) as written, it has none.
+  fixed by its grant structure. On TERM-076 before its version 6, it had none.
 - **[CLAIM-441](CLAIM-441.md)'s flow case.** [CLAIM-441](CLAIM-441.md) objects that flow is positive with
   nothing contested, and its fourth exit is "the condition is wrong". On
   this claim, the absorbed writer ([CASE-051](../cases.d/CASE-051.md)) has a valence that the episode
@@ -156,3 +165,9 @@ Adopting it is the owner's choice and is not made: it would revise
 [TERM-076](../terms.d/TERM-076.md)'s nonvacuity condition into its two readings, observation and
 existence, and [CLAIM-440](CLAIM-440.md)'s consequence 1 with it, and write the concession
 into both. Until then it uses a term whose definition it contradicts.
+
+## Note of 2026-11-30: what holds it back
+
+Its concession is written into TERM-076 and CLAIM-440. What remains is
+its premise: it uses TERM-076, which stays Proposed on CLAIM-441's flow
+case and CLAIM-468's objection to the intensity clause.
