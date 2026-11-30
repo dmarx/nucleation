@@ -6,8 +6,8 @@
 
 **Learning theory** — why learning generalizes and how it proceeds — compression and description length, Kolmogorov complexity and sufficient statistics, rate–distortion and PAC-style bounds, model selection; and training dynamics: solvable models of learning trajectories, stages, plateaus and phase transitions in training, and the implicit bias of optimisation. A work whose subject is how to train a model better is ML practice and goes to the anthology (ADR-036).
 
-0 of 1 EXEC documents. Back to the [full index](../README.md).
+1 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-002](../../../record/summaries.d/EXEC-002.md) | Learning and inquiry |  | Proposed |

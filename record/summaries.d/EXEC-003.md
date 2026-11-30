@@ -1,5 +1,8 @@
 ---
+number: 3
 status: Proposed
+formerly:
+- EXEC-tmppi4hm
 title: 'Authenticity'
 date: '2026-11-30'
 tags:
@@ -23,7 +26,7 @@ bears_on:
 <!-- inactive-ok-file: CLAIM-362 CLAIM-364 ARG-030 CLAIM-742 CLAIM-358 — Proposed; the claims and the argument the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: TERM-122 TERM-127 THEORY-029 THEORY-040 THEORY-047 THEORY-054 THEORY-074 — Proposed; the terms and readings the summary names beside the line's entries -->
 
-# EXEC-tmppi4hm: Authenticity
+# EXEC-003: Authenticity
 
 ## The question
 

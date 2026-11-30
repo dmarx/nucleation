@@ -6,7 +6,7 @@
 
 **Insight and delusion** — the felt quality of insight and its failures — false insight, apophany, delusion and its formation, self-deception, psychedelic meaningfulness, and delusions arising with chatbots (ADR-155).
 
-0 of 1 EXEC documents. Back to the [full index](../README.md).
+0 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

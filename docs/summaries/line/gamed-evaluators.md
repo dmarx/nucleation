@@ -6,7 +6,7 @@
 
 **Gamed evaluators** — what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence (ADR-155).
 
-0 of 1 EXEC documents. Back to the [full index](../README.md).
+0 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

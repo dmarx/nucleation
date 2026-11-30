@@ -1,5 +1,8 @@
 ---
+number: 1593
 status: Proposed
+formerly:
+- CLAIM-tmpj75l2
 title: 'Securing reach does not secure what a system can become'
 statement: >-
   What a system can still become is not secured by securing its reach:
@@ -52,7 +55,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1350 CLAIM-1432 CLAIM-1356 TERM-185 TERM-189 CLAIM-1416 CLAIM-1370 SYNTHESIS-127 — Proposed; the premises and terms this claim reads together, and the account it fills a gap in -->
 
-# CLAIM-tmpj75l2: Securing reach does not secure what a system can become
+# CLAIM-1593: Securing reach does not secure what a system can become
 
 ## The claim
 

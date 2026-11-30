@@ -6,7 +6,7 @@
 
 **Counter** — put forward on an opponent's behalf, at full strength — a steelman, or an objection anticipated as devil's advocate. A counter that goes Active means the record was persuaded, and the thesis it opposed needs revisiting.
 
-133 of 1591 CLAIM documents. Back to the [full index](../README.md).
+133 of 1593 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -6,8 +6,9 @@
 
 **Agency** — what it is to be an agent — goals, action, control and the capacity to act — in organisms, collectives or machines. An agent is not thereby an individual, a self or a person (ADR-024); how an agent's behaviour is integrated is behavioral-integration, and governing oneself by one's own standards is self-governance (group: philosophy).
 
-0 of 1 EXEC documents. Back to the [full index](../README.md).
+2 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-002](../../../record/summaries.d/EXEC-002.md) | Learning and inquiry |  | Proposed |
+| [EXEC-003](../../../record/summaries.d/EXEC-003.md) | Authenticity |  | Proposed |

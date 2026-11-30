@@ -6,7 +6,7 @@
 
 **Search and ranking** — rankings and the populations optimizing against them — search engine optimization, Goodhart and Campbell effects on indicators, performative prediction, and the incentives of a ranking's owner (ADR-155).
 
-21 of 1591 CLAIM documents. Back to the [full index](../README.md).
+21 of 1593 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

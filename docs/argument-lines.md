@@ -585,6 +585,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
       - [CLAIM-637](../record/claims.d/CLAIM-637.md) — Kernel fit runs in the garbling direction *(Proposed)* — also rests on CLAIM-381
 - [CLAIM-025](../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*
   - [CLAIM-099](../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)* — through [ARG-007](../record/arguments.d/ARG-007.md) — also argued from CLAIM-079
+    - [CLAIM-1593](../record/claims.d/CLAIM-1593.md) — Securing reach does not secure what a system can become *(Proposed)* — also rests on CLAIM-1350, CLAIM-1356, CLAIM-1432
     - [CLAIM-344](../record/claims.d/CLAIM-344.md) — Resolve is maintained organization, not slowness *(Active)* — also rests on CLAIM-277, CLAIM-331
     - [CLAIM-462](../record/claims.d/CLAIM-462.md) — Effectiveness can grow as correctability decays *(Active)* — also rests on CLAIM-422
       - [CLAIM-731](../record/claims.d/CLAIM-731.md) — Friction moves from power to contestation *(Proposed)* — also rests on CLAIM-710
@@ -658,6 +659,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
           - [CLAIM-1121](../record/claims.d/CLAIM-1121.md) — Added hard constraints cannot relieve frustration *(Active)* — also rests on CLAIM-347, CLAIM-582
             - [CLAIM-1084](../record/claims.d/CLAIM-1084.md) — Demands can be compatible statically, not in time *(Active)* — also rests on CLAIM-347
               - [CLAIM-1025](../record/claims.d/CLAIM-1025.md) — Joint frontier lies between two bounds *(Active)* — also rests on CLAIM-1114, CLAIM-1157
+                - [CLAIM-1592](../record/claims.d/CLAIM-1592.md) — The line's formal results are indexed by budgets *(Proposed)* — also rests on CLAIM-1157, CLAIM-475, CLAIM-557, CLAIM-569, CLAIM-571
             - [CLAIM-1173](../record/claims.d/CLAIM-1173.md) — Regulation governs possibility *(Proposed)* — also rests on CLAIM-1193, CLAIM-410
           - [CLAIM-1240](../record/claims.d/CLAIM-1240.md) — Clarifying helps only where situations conflated *(Proposed)* — also rests on CLAIM-1298, CLAIM-347, CLAIM-532
           - [CLAIM-549](../record/claims.d/CLAIM-549.md) — Quiescence is not compatibility *(Active)* — also rests on CLAIM-347
@@ -894,6 +896,8 @@ Grouped by `line`, which every line holds in common — a line about two things 
 - [CLAIM-135](../record/claims.d/CLAIM-135.md) — Recovering structure is three achievements *(Active)*
   - [CLAIM-454](../record/claims.d/CLAIM-454.md) — A recovered mode is not a perspective *(Active)* — also rests on CLAIM-414
     - [CLAIM-543](../record/claims.d/CLAIM-543.md) — Hierarchy is not what sets personas apart *(Active)* — also rests on CLAIM-135, CLAIM-414
+- [CLAIM-1350](../record/claims.d/CLAIM-1350.md) — An unconstituted purpose is not an inaccessible one *(Proposed)*
+- [CLAIM-1356](../record/claims.d/CLAIM-1356.md) — Closing a possibility can foreclose a valuing *(Proposed)*
 - [CLAIM-1359](../record/claims.d/CLAIM-1359.md) — Selection alone can make organizations converge on power *(Proposed)*
 - [CLAIM-1366](../record/claims.d/CLAIM-1366.md) — A would-prevail relation always has a potential over its cycles *(Proposed)*
   - [CLAIM-1353](../record/claims.d/CLAIM-1353.md) — Indecisiveness is a disposition beside valence *(Proposed)*
@@ -926,6 +930,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
     - [CLAIM-874](../record/claims.d/CLAIM-874.md) — Share-dependent advantage counts as independent *(Proposed)* — also rests on CLAIM-330
 - [CLAIM-1411](../record/claims.d/CLAIM-1411.md) — Valence unobserved is not valence absent *(Proposed)*
   - [CLAIM-1415](../record/claims.d/CLAIM-1415.md) — Valence emerges from the will-organization *(Proposed)* — also rests on CLAIM-283
+- [CLAIM-1432](../record/claims.d/CLAIM-1432.md) — Axiological and constitutional frontiers move apart *(Proposed)*
 - [CLAIM-1440](../record/claims.d/CLAIM-1440.md) — Keeping an entry costs its retrieval, not only its storage *(Proposed)*
 - [CLAIM-148](../record/claims.d/CLAIM-148.md) — Factorizations identified only up to gauge *(Active)*
   - [CLAIM-807](../record/claims.d/CLAIM-807.md) — Newly active feature is quiet but consequential *(Proposed)* — also rests on CLAIM-811

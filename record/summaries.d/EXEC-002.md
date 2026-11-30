@@ -1,5 +1,8 @@
 ---
+number: 2
 status: Proposed
+formerly:
+- EXEC-tmpo3pjh
 title: 'Learning and inquiry'
 date: '2026-11-30'
 tags:
@@ -21,10 +24,10 @@ bears_on:
 - QUESTION-488
 ---
 <!-- inactive-ok-file: SYNTHESIS-118 SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 SYNTHESIS-122 SYNTHESIS-125 — Proposed; the account this summarizes, its parts, and the exchange accounts that map the newer threads -->
-<!-- inactive-ok-file: CLAIM-tmpeqkfk CLAIM-996 CLAIM-1424 TERM-131 — Proposed; the claim filed for this summary, and the load-bearing entries it names as candidates for promotion -->
+<!-- inactive-ok-file: CLAIM-1592 CLAIM-996 CLAIM-1424 TERM-131 — Proposed; the claim filed for this summary, and the load-bearing entries it names as candidates for promotion -->
 <!-- inactive-ok-file: CLAIM-1228 CLAIM-1360 CLAIM-1404 CLAIM-1520 CLAIM-1529 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-189 CLAIM-794 — Proposed; the claims the summary reports, cited where it reports them -->
 
-# EXEC-tmpo3pjh: Learning and inquiry
+# EXEC-002: Learning and inquiry
 
 ## The question
 
@@ -111,7 +114,7 @@ depends on which action the organization commits to.
   efficacy and correctability are separate achievements ([CLAIM-523](../claims.d/CLAIM-523.md)).
 
 **What the formal parts share.** Writing this summary needed one claim
-the record did not hold, so it was filed ([CLAIM-tmpeqkfk](../claims.d/CLAIM-tmpeqkfk.md)). It holds that
+the record did not hold, so it was filed ([CLAIM-1592](../claims.d/CLAIM-1592.md)). It holds that
 the line's demonstrated results on distinctions, capacity and inquiry
 each index an achievement by a resource budget, and that they turn on the
 budget's form, not only its size:
@@ -169,7 +172,7 @@ plausible, not yet held". Most of it comes
 from three exploratory dialogues with a language model (ChatGPT), on
 2026-11-22 to 28, and has had no status review. The claims on cognitive load rest on the record's
 recollection of that literature, not on a reading of it. The claim
-filed for this summary ([CLAIM-tmpeqkfk](../claims.d/CLAIM-tmpeqkfk.md)) is Proposed and awaits review.
+filed for this summary ([CLAIM-1592](../claims.d/CLAIM-1592.md)) is Proposed and awaits review.
 
 Three Proposed entries are already load-bearing: other entries argue
 from them. They are the first candidates for promotion when the line is

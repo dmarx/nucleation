@@ -9,7 +9,7 @@ Every reference in the record is a claim — "this is why things are the way the
 
 Only an `Active` document is in force. `Proposed` and `Deferred` mean *not in force yet* — an open question, being cited as if it were settled — while `Superseded` and `Rejected` mean *no longer in force*, which is often a perfectly good thing to cite: history, or a rejection worth pointing at. Either way the citation should be deliberate, and this section lists the ones nobody has vouched for yet.
 
-**1364 documents cited without acknowledgement.** Not listed: 52859 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
+**1365 documents cited without acknowledgement.** Not listed: 53050 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
 
 To vouch for one, put the reason where the citation is — `inactive-ok:` covers its own line and the line below it, `inactive-ok-block:` its paragraph, `inactive-ok-file:` the whole page:
 
@@ -2876,7 +2876,7 @@ Corporations can be responsible agents
 
 Local accommodation amortizes arbitration
 
-19 citations in 11 files await a look; 65 other citations of it are acknowledged.
+19 citations in 11 files await a look; 66 other citations of it are acknowledged.
 
 - [`record/cases.d/CASE-153.md:148`](../../record/cases.d/CASE-153.md)
 - [`record/cases.d/CASE-156.md:81`](../../record/cases.d/CASE-156.md)
@@ -3372,7 +3372,7 @@ Obligation is internalized joint-agent pressure
 
 Silenced and negotiating processes look alike
 
-16 citations in 8 files await a look; 85 other citations of it are acknowledged.
+16 citations in 8 files await a look; 87 other citations of it are acknowledged.
 
 - [`record/cases.d/CASE-310.md:123`](../../record/cases.d/CASE-310.md)
 - [`record/claims.d/CLAIM-016.md:18`](../../record/claims.d/CLAIM-016.md)
@@ -3956,7 +3956,7 @@ Nucleation threshold is persistence
 
 Arguments need traceability, not fidelity
 
-12 citations in 8 files await a look; 31 other citations of it are acknowledged.
+12 citations in 8 files await a look; 32 other citations of it are acknowledged.
 
 - [`docs/syntheses/admission/unadmitted.md:17`](../syntheses/admission/unadmitted.md)
 - [`docs/syntheses/role/thesis.md:28`](../syntheses/role/thesis.md)
@@ -4123,7 +4123,7 @@ Preference reversal is not yet disunity
 
 Non-domination is part of authenticity, not all
 
-11 citations in 9 files await a look; 62 other citations of it are acknowledged.
+11 citations in 9 files await a look; 64 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-016.md:18`](../../record/claims.d/CLAIM-016.md)
 - [`record/claims.d/CLAIM-016.md:120`](../../record/claims.d/CLAIM-016.md)
@@ -4285,7 +4285,7 @@ concept
 
 learning
 
-11 citations in 11 files await a look; 39 other citations of it are acknowledged.
+11 citations in 11 files await a look; 41 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-2139.md:89`](../../record/notes.d/NOTE-2139.md)
 - [`record/notes.d/NOTE-2143.md:77`](../../record/notes.d/NOTE-2143.md)
@@ -4422,7 +4422,7 @@ Networked media collapse kept-apart audiences
 
 Three separately moving learner frontiers
 
-10 citations in 9 files await a look; 71 other citations of it are acknowledged.
+10 citations in 9 files await a look; 72 other citations of it are acknowledged.
 
 - [`record/literature.d/LIT-3295.md:44`](../../record/literature.d/LIT-3295.md)
 - [`record/notes.d/NOTE-2148.md:90`](../../record/notes.d/NOTE-2148.md)
@@ -4960,7 +4960,7 @@ Rung & Madden — Experimental reductions of delay discounting
 
 Autonomy is graded integration, not order
 
-9 citations in 5 files await a look; 70 other citations of it are acknowledged.
+9 citations in 5 files await a look; 72 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-016.md:99`](../../record/claims.d/CLAIM-016.md)
 - [`record/claims.d/CLAIM-016.md:100`](../../record/claims.d/CLAIM-016.md)
@@ -5384,7 +5384,7 @@ Anchoring entrenches; filing pays only on reuse
 
 Manipulation cases have no shown historical escape
 
-8 citations in 4 files await a look; 111 other citations of it are acknowledged.
+8 citations in 4 files await a look; 113 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-016.md:89`](../../record/claims.d/CLAIM-016.md)
 - [`record/questions.d/QUESTION-011.md:44`](../../record/questions.d/QUESTION-011.md)
@@ -7194,7 +7194,7 @@ Can processes that share one update rule and differ only in parameters and histo
 
 Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?
 
-5 citations in 4 files await a look.
+5 citations in 4 files await a look; 1 other citation of it is acknowledged.
 
 - [`record/claims.d/CLAIM-1157.md:37`](../../record/claims.d/CLAIM-1157.md)
 - [`record/claims.d/CLAIM-475.md:400`](../../record/claims.d/CLAIM-475.md)
@@ -7362,7 +7362,7 @@ Self as context is a learned deictic perspective
 
 Controlled internalization yields introjection
 
-5 citations in 3 files await a look; 46 other citations of it are acknowledged.
+5 citations in 3 files await a look; 47 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-689.md:24`](../../record/claims.d/CLAIM-689.md)
 - [`record/claims.d/CLAIM-689.md:41`](../../record/claims.d/CLAIM-689.md)
@@ -7691,7 +7691,7 @@ Some translation differences change the act
 
 Own will is integrated, answerable commitment
 
-4 citations in 3 files await a look; 49 other citations of it are acknowledged.
+4 citations in 3 files await a look; 51 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-354.md:112`](../../record/claims.d/CLAIM-354.md)
 - [`record/claims.d/CLAIM-354.md:208`](../../record/claims.d/CLAIM-354.md)
@@ -8021,7 +8021,7 @@ Log commute time converges to the budget tree
 
 Refining a category exposes misfits
 
-4 citations in 3 files await a look; 11 other citations of it are acknowledged.
+4 citations in 3 files await a look; 12 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:29`](../../record/decisions.d/ADR-130.md)
 - [`record/decisions.d/ADR-130.md:46`](../../record/decisions.d/ADR-130.md)
@@ -8318,7 +8318,7 @@ Fricker — Epistemic Injustice (précis)
 
 What grounds normativity across agents that share an environment and a level of organization?
 
-4 citations in 4 files await a look; 22 other citations of it are acknowledged.
+4 citations in 4 files await a look; 27 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-1484.md:337`](../../record/notes.d/NOTE-1484.md)
 - [`record/notes.d/NOTE-2180.md:109`](../../record/notes.d/NOTE-2180.md)
@@ -10015,7 +10015,7 @@ Bimanual switching is an HKB phase transition
 
 Self-reports miss implicit true-self accessibility
 
-3 citations in 2 files await a look; 4 other citations of it are acknowledged.
+3 citations in 2 files await a look; 5 other citations of it are acknowledged.
 
 - [`record/questions.d/QUESTION-057.md:18`](../../record/questions.d/QUESTION-057.md)
 - [`record/questions.d/QUESTION-057.md:37`](../../record/questions.d/QUESTION-057.md)
@@ -10503,7 +10503,7 @@ Central defeat test → the central theses
 
 Low supervisory cost → non-domination not all
 
-2 citations in 1 file await a look; 16 other citations of it are acknowledged.
+2 citations in 1 file await a look; 18 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-016.md:23`](../../record/claims.d/CLAIM-016.md)
 - [`record/claims.d/CLAIM-016.md:138`](../../record/claims.d/CLAIM-016.md)
@@ -10787,6 +10787,15 @@ Physics is the observable subset of mathematics
 - [`record/arguments.d/ARG-235.md:27`](../../record/arguments.d/ARG-235.md)
 - [`record/claims.d/CLAIM-1151.md:41`](../../record/claims.d/CLAIM-1151.md)
 
+### [CLAIM-1228](../../record/claims.d/CLAIM-1228.md) — Proposed
+
+Inquiry, representation and governance form a loop
+
+2 citations in 1 file await a look; 3 other citations of it are acknowledged.
+
+- [`record/syntheses.d/SYNTHESIS-118.md:404`](../../record/syntheses.d/SYNTHESIS-118.md)
+- [`record/syntheses.d/SYNTHESIS-118.md:505`](../../record/syntheses.d/SYNTHESIS-118.md)
+
 ### [CLAIM-1259](../../record/claims.d/CLAIM-1259.md) — Proposed
 
 Rarer capabilities are lost sooner
@@ -10818,7 +10827,7 @@ Narrow optimizers value weakening constraints
 
 Reliance holds obligation past original reasons
 
-2 citations in 1 file await a look; 7 other citations of it are acknowledged.
+2 citations in 1 file await a look; 8 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-125.md:32`](../../record/syntheses.d/SYNTHESIS-125.md)
 - [`record/syntheses.d/SYNTHESIS-125.md:607`](../../record/syntheses.d/SYNTHESIS-125.md)
@@ -11691,7 +11700,7 @@ When does a pattern of coordination constitute an additional agent?
 
 What makes a will-organization the agent's own, rather than merely effective within it?
 
-2 citations in 2 files await a look; 18 other citations of it are acknowledged.
+2 citations in 2 files await a look; 23 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-1482.md:220`](../../record/notes.d/NOTE-1482.md)
 - [`record/theory.d/THEORY-483.md:106`](../../record/theory.d/THEORY-483.md)
@@ -11700,7 +11709,7 @@ What makes a will-organization the agent's own, rather than merely effective wit
 
 Can the integration that marks a will-organization as the agent's own be detected apart from the agent's own avowal that her commitments are hers?
 
-2 citations in 2 files await a look; 12 other citations of it are acknowledged.
+2 citations in 2 files await a look; 16 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-753.md:60`](../../record/claims.d/CLAIM-753.md)
 - [`record/syntheses.d/SYNTHESIS-117.md:96`](../../record/syntheses.d/SYNTHESIS-117.md)
@@ -11862,7 +11871,7 @@ Probing a kind does not fix what constitutes it
 
 Accountability without blame is proposed
 
-2 citations in 1 file await a look; 36 other citations of it are acknowledged.
+2 citations in 1 file await a look; 37 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-099.md:36`](../../record/syntheses.d/SYNTHESIS-099.md)
 - [`record/syntheses.d/SYNTHESIS-099.md:384`](../../record/syntheses.d/SYNTHESIS-099.md)
@@ -11871,7 +11880,7 @@ Accountability without blame is proposed
 
 Kept capacities decay unseen without tests
 
-2 citations in 2 files await a look; 12 other citations of it are acknowledged.
+2 citations in 2 files await a look; 13 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 - [`record/syntheses.d/SYNTHESIS-041.md:237`](../../record/syntheses.d/SYNTHESIS-041.md)
@@ -11880,7 +11889,7 @@ Kept capacities decay unseen without tests
 
 First Contact RL exchange: the self thesis mapped
 
-2 citations in 2 files await a look; 10 other citations of it are acknowledged.
+2 citations in 2 files await a look; 15 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-111.md:37`](../../record/syntheses.d/SYNTHESIS-111.md)
 - [`record/terms.d/TERM-165.md:35`](../../record/terms.d/TERM-165.md)
@@ -13193,7 +13202,7 @@ Translation reconstructs the situation of saying
 
 Interacting wills are a normative object
 
-1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 18 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-2180.md:109`](../../record/notes.d/NOTE-2180.md)
 
@@ -15273,7 +15282,7 @@ Learning changes what can still be learned
 
 Seeing splits categories, acting merges them
 
-1 citation in 1 file awaits a look; 12 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15281,7 +15290,7 @@ Seeing splits categories, acting merges them
 
 Drawing and naming a distinction are settled apart
 
-1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 8 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15289,7 +15298,7 @@ Drawing and naming a distinction are settled apart
 
 Collective correction is a run of separable steps
 
-1 citation in 1 file awaits a look; 21 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 23 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15297,7 +15306,7 @@ Collective correction is a run of separable steps
 
 Forming, keeping and moving into a capacity differ
 
-1 citation in 1 file awaits a look; 4 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15305,7 +15314,7 @@ Forming, keeping and moving into a capacity differ
 
 Inquiry is specification that can revise answers
 
-1 citation in 1 file awaits a look; 20 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 24 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15313,7 +15322,7 @@ Inquiry is specification that can revise answers
 
 Transmission forgets; records secure traceability
 
-1 citation in 1 file awaits a look; 5 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15321,7 +15330,7 @@ Transmission forgets; records secure traceability
 
 Unresolved frustration occasions self-formation
 
-1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 12 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-130.md:45`](../../record/decisions.d/ADR-130.md)
 
@@ -15337,7 +15346,7 @@ No present measure shows how open lives will go
 
 Memes, Contracts exchange: norms from reliance
 
-1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 10 other citations of it are acknowledged.
 
 - [`record/retrospectives.d/RETRO-011.md:147`](../../record/retrospectives.d/RETRO-011.md)
 
@@ -15361,7 +15370,7 @@ frame (interpretive lens)
 
 organizational authenticity
 
-1 citation in 1 file awaits a look; 14 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
 
 - [`record/terms.d/TERM-086.md:132`](../../record/terms.d/TERM-086.md)
 
@@ -15513,7 +15522,7 @@ Spectral features are E[·|view] eigenfunctions
 
 Higher-order attitudes can't confer ownership
 
-1 citation in 1 file awaits a look; 118 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 119 other citations of it are acknowledged.
 
 - [`record/questions.d/QUESTION-011.md:43`](../../record/questions.d/QUESTION-011.md)
 

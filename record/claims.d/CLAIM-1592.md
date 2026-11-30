@@ -1,5 +1,8 @@
 ---
+number: 1592
 status: Proposed
+formerly:
+- CLAIM-tmpeqkfk
 title: "The line's formal results are indexed by budgets"
 statement: >-
   The demonstrated results of the learning-and-inquiry line on
@@ -51,7 +54,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1404 SYNTHESIS-111 SYNTHESIS-115 SYNTHESIS-118 — Proposed; a reading this claim complements, and the accounts it names -->
 
-# CLAIM-tmpeqkfk: The line's formal results are indexed by budgets
+# CLAIM-1592: The line's formal results are indexed by budgets
 
 ## The claim
 

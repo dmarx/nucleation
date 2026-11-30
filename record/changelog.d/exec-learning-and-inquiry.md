@@ -1,8 +1,8 @@
 ### Added
 
-- [EXEC-tmpo3pjh](record/summaries.d/EXEC-tmpo3pjh.md), the executive summary of the learning-and-inquiry line,
+- [EXEC-002](record/summaries.d/EXEC-002.md), the executive summary of the learning-and-inquiry line,
   over its account [SYNTHESIS-118](record/syntheses.d/SYNTHESIS-118.md).
-- [CLAIM-tmpeqkfk](record/claims.d/CLAIM-tmpeqkfk.md) (Proposed): the line's demonstrated results on
+- [CLAIM-1592](record/claims.d/CLAIM-1592.md) (Proposed): the line's demonstrated results on
   distinctions, capacity and inquiry are indexed by budgets and turn on the
   budget's form. Filed for the summary, which needed it.
 

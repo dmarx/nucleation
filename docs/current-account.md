@@ -2956,15 +2956,58 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 
 ### [SYNTHESIS-118](../record/syntheses.d/SYNTHESIS-118.md): Learning-and-inquiry: eight parts, no sequence
 
-*Proposed · version 1*
+*Proposed · version 2*
 
-The account of the learning-and-inquiry line over the accounts of its parts ([ADR-083](../record/decisions.d/ADR-083.md)'s coverage), due at this synthesis review by [ADR-130](../record/decisions.d/ADR-130.md)'s fourth point. It integrates every entry whose line includes learning-and-inquiry on 2026-11-21: the eight accounts of the manuscript's principles P2 and P4 to P10, and [CLAIM-535](../record/claims.d/CLAIM-535.md) (P1), [CLAIM-402](../record/claims.d/CLAIM-402.md) (P3) and [CLAIM-794](../record/claims.d/CLAIM-794.md) (the narrowed part of the predicted cycle), which [ADR-130](../record/decisions.d/ADR-130.md) gave the line beside their own. [CLAIM-535](../record/claims.d/CLAIM-535.md) is also a component of [SYNTHESIS-110](../record/syntheses.d/SYNTHESIS-110.md) and is integrated here as well because [ADR-130](../record/decisions.d/ADR-130.md) gathers it directly. The relations between the parts given here are those the components store or state in their bodies, each attributed. The account adds nothing of its own; its standing is its components'.
+The account of the learning-and-inquiry line over the accounts of its parts ([ADR-083](../record/decisions.d/ADR-083.md)'s coverage), due at this synthesis review by [ADR-130](../record/decisions.d/ADR-130.md)'s fourth point. It integrates every entry whose line includes learning-and-inquiry on 2026-11-21: the eight accounts of the manuscript's principles P2 and P4 to P10, and [CLAIM-535](../record/claims.d/CLAIM-535.md) (P1), [CLAIM-402](../record/claims.d/CLAIM-402.md) (P3) and [CLAIM-794](../record/claims.d/CLAIM-794.md) (the narrowed part of the predicted cycle), which [ADR-130](../record/decisions.d/ADR-130.md) gave the line beside their own. [CLAIM-535](../record/claims.d/CLAIM-535.md) is also a component of [SYNTHESIS-110](../record/syntheses.d/SYNTHESIS-110.md) and is integrated here as well because [ADR-130](../record/decisions.d/ADR-130.md) gathers it directly. The relations between the parts given here are those the components store or state in their bodies, each attributed. The account adds nothing of its own; its standing is its components'. Version 2 (2026-11-30) integrates, in a section of its own, the line's in-force entries filed since and the Proposed entries argued with them.
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
 | [CLAIM-535](../record/claims.d/CLAIM-535.md) | CLAIM | Active | Policy needs one action per observation class |
 | [CLAIM-402](../record/claims.d/CLAIM-402.md) | CLAIM | Active | Predictive success not via own use warrants kinds |
 | [CLAIM-794](../record/claims.d/CLAIM-794.md) | CLAIM | Proposed | Refining a category exposes misfits |
+| [TERM-160](../record/terms.d/TERM-160.md) | TERM | Active | joint inquiry frontier |
+| [CLAIM-1115](../record/claims.d/CLAIM-1115.md) | CLAIM | Active | Question and answer sets need a composition rule |
+| [CLAIM-1190](../record/claims.d/CLAIM-1190.md) | CLAIM | Active | Joint realizability is a third failure site |
+| [CLAIM-1025](../record/claims.d/CLAIM-1025.md) | CLAIM | Active | Joint frontier lies between two bounds |
+| [CLAIM-1157](../record/claims.d/CLAIM-1157.md) | CLAIM | Active | Bounded asking and answering need not compete |
+| [QUESTION-520](../record/questions.d/QUESTION-520.md) | QUESTION | Answered | Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown? |
+| [CLAIM-1008](../record/claims.d/CLAIM-1008.md) | CLAIM | Active | Optimal inquiry depth depends on deadline |
+| [CLAIM-1203](../record/claims.d/CLAIM-1203.md) | CLAIM | Active | A longer deadline can favour shallower inquiry |
+| [CLAIM-996](../record/claims.d/CLAIM-996.md) | CLAIM | Proposed | Permission to inquire is a second-order query |
+| [CLAIM-1140](../record/claims.d/CLAIM-1140.md) | CLAIM | Proposed | Failing to persuade does not show worthlessness |
+| [CLAIM-1016](../record/claims.d/CLAIM-1016.md) | CLAIM | Proposed | Standing grants change the unit of authorization |
+| [CLAIM-1235](../record/claims.d/CLAIM-1235.md) | CLAIM | Proposed | Neither-permission-nor-evidence state absorbs |
+| [CLAIM-1222](../record/claims.d/CLAIM-1222.md) | CLAIM | Proposed | Four separate achievements of inquiry |
+| [CLAIM-1360](../record/claims.d/CLAIM-1360.md) | CLAIM | Proposed | Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget |
+| [CLAIM-1404](../record/claims.d/CLAIM-1404.md) | CLAIM | Proposed | Cognitive load theory prices peaks and resource-rational analysis prices totals; bounded inquiry needs both |
+| [CLAIM-1450](../record/claims.d/CLAIM-1450.md) | CLAIM | Proposed | Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others |
+| [CLAIM-1408](../record/claims.d/CLAIM-1408.md) | CLAIM | Proposed | Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike |
+| [CLAIM-1424](../record/claims.d/CLAIM-1424.md) | CLAIM | Proposed | Cognitive load theory is the theory of legibility to an observer bounded by working memory |
+| [CLAIM-1417](../record/claims.d/CLAIM-1417.md) | CLAIM | Proposed | The expertise reversal effect is a legibility ordering that holds only per observer |
+| [CLAIM-1337](../record/claims.d/CLAIM-1337.md) | CLAIM | Proposed | Stable classes are one way inquiry progresses |
+| [CLAIM-1277](../record/claims.d/CLAIM-1277.md) | CLAIM | Proposed | Stable classification lets conflations split |
+| [CLAIM-1297](../record/claims.d/CLAIM-1297.md) | CLAIM | Proposed | Inquiry as an atlas of partial representations |
+| [CLAIM-821](../record/claims.d/CLAIM-821.md) | CLAIM | Proposed | No certification without a null |
+| [CLAIM-831](../record/claims.d/CLAIM-831.md) | CLAIM | Proposed | Null scoring is certification by effect model |
+| [CLAIM-851](../record/claims.d/CLAIM-851.md) | CLAIM | Proposed | Scoring against a null certifies categories |
+| [QUESTION-555](../record/questions.d/QUESTION-555.md) | QUESTION | Open | Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes? |
+| [CLAIM-1520](../record/claims.d/CLAIM-1520.md) | CLAIM | Proposed | Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes |
+| [CLAIM-1529](../record/claims.d/CLAIM-1529.md) | CLAIM | Proposed | The coupled relations compose into one ecology; they are not reducible to one fundamental dyad |
+| [CLAIM-1543](../record/claims.d/CLAIM-1543.md) | CLAIM | Proposed | Supply–demand and production–consumption are distinct relations that can be coupled without being one |
+| [CLAIM-1541](../record/claims.d/CLAIM-1541.md) | CLAIM | Proposed | An absence of demand can be an absence of the capacity to demand |
+| [CLAIM-1523](../record/claims.d/CLAIM-1523.md) | CLAIM | Proposed | Cheaper production makes scarce the developed capacity to direct attention, not attention as such |
+| [CLAIM-1102](../record/claims.d/CLAIM-1102.md) | CLAIM | Proposed | Intelligence belongs to an ecology of inquiry |
+| [CLAIM-1134](../record/claims.d/CLAIM-1134.md) | CLAIM | Proposed | Intelligence is epistemic richness |
+| [TERM-157](../record/terms.d/TERM-157.md) | TERM | Proposed | epistemic ecological intelligence |
+| [QUESTION-558](../record/questions.d/QUESTION-558.md) | QUESTION | Open | Is intelligence the capability to infer the momentum of an inquiry |
+| [CLAIM-1575](../record/claims.d/CLAIM-1575.md) | CLAIM | Active | A capability's utility is coverage under its own future |
+| [CLAIM-1580](../record/claims.d/CLAIM-1580.md) | CLAIM | Active | Intelligence is a model of how inquiry moves its questions |
+| [CLAIM-1576](../record/claims.d/CLAIM-1576.md) | CLAIM | Proposed | Reachable questions split the two readings of intelligence |
+| [CLAIM-1577](../record/claims.d/CLAIM-1577.md) | CLAIM | Proposed | Intelligence outruns predictions of its own inquiry |
+| [CLAIM-1578](../record/claims.d/CLAIM-1578.md) | CLAIM | Proposed | Intelligence on this account is relative to a trajectory |
+| [CLAIM-1579](../record/claims.d/CLAIM-1579.md) | CLAIM | Proposed | Low error should be measured in utility, not distribution |
+| [CLAIM-1228](../record/claims.d/CLAIM-1228.md) | CLAIM | Proposed | Inquiry, representation and governance form a loop |
+| [CLAIM-1592](../record/claims.d/CLAIM-1592.md) | CLAIM | Proposed | The line's formal results are indexed by budgets |
 
 **What would show the account unfaithful:** A part account or component misstated or misattributed here, with its standing; an in-force entry whose line includes learning-and-inquiry that neither a part account nor this account integrates; or a link between the parts stated here that no part account and no component states. Its standing is its components': a component retired takes its clause with it.
 

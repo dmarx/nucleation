@@ -6,8 +6,8 @@
 
 **Epistemology** — knowledge, belief and evidence — justification and rational credence, the value of knowledge, testimony, trust and expertise, and social and inductive-risk questions about evidence (group: philosophy).
 
-0 of 1 EXEC documents. Back to the [full index](../README.md).
+1 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-002](../../../record/summaries.d/EXEC-002.md) | Learning and inquiry |  | Proposed |

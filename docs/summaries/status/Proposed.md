@@ -6,8 +6,11 @@
 
 **Offered** — drafted and offered; its mapping not yet reviewed.
 
-1 of 1 EXEC documents. Back to the [full index](../README.md).
+4 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [EXEC-001](../../../record/summaries.d/EXEC-001.md) | Organizational affect |  | Proposed |
+| [EXEC-002](../../../record/summaries.d/EXEC-002.md) | Learning and inquiry |  | Proposed |
+| [EXEC-003](../../../record/summaries.d/EXEC-003.md) | Authenticity |  | Proposed |
+| [EXEC-004](../../../record/summaries.d/EXEC-004.md) | Governing possibility |  | Proposed |

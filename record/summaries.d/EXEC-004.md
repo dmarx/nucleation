@@ -1,5 +1,8 @@
 ---
+number: 4
 status: Proposed
+formerly:
+- EXEC-tmpzjjds
 title: 'Governing possibility'
 date: '2026-11-30'
 tags:
@@ -14,11 +17,11 @@ bears_on:
 - QUESTION-546
 - QUESTION-545
 ---
-<!-- inactive-ok-file: SYNTHESIS-127 SYNTHESIS-122 CLAIM-tmpj75l2 — Proposed; the account this summarizes, the exchange account that maps the framing claim, and the claim filed for this summary -->
+<!-- inactive-ok-file: SYNTHESIS-127 SYNTHESIS-122 CLAIM-1593 — Proposed; the account this summarizes, the exchange account that maps the framing claim, and the claim filed for this summary -->
 <!-- inactive-ok-file: CLAIM-1414 CLAIM-1439 CLAIM-1416 CLAIM-1370 CLAIM-1356 CLAIM-1350 CLAIM-1432 CLAIM-1355 CLAIM-1453 CLAIM-1173 CLAIM-754 CLAIM-1326 — Proposed; the claims the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: TERM-185 TERM-180 TERM-189 TERM-167 — Proposed; the record's terms the summary is stated in, cited at first use -->
 
-# EXEC-tmpzjjds: Governing possibility
+# EXEC-004: Governing possibility
 
 ## The question
 
@@ -121,7 +124,7 @@ while narrowing the other two. And governance can improve and still fall
 behind what it governs, if the two grow at different rates ([CLAIM-1355](../claims.d/CLAIM-1355.md)).
 
 **What ties the parts together.** Writing this summary needed one claim
-the record did not hold, so it was filed ([CLAIM-tmpj75l2](../claims.d/CLAIM-tmpj75l2.md)). It holds that
+the record did not hold, so it was filed ([CLAIM-1593](../claims.d/CLAIM-1593.md)). It holds that
 these are layers of what a system can become, and that securing reach
 does not secure the rest: a regime can keep or widen what a system can
 reach while narrowing what it can come to value and who can take part in
@@ -173,7 +176,7 @@ constitutional capability, developmental freedom, the rate hypothesis
 and the platform. Almost all of it comes from one exploratory dialogue
 with a language model (ChatGPT) on 2026-11-26. It is interpretive, has
 had no status review, and none of it has been tested. The claim filed
-for this summary ([CLAIM-tmpj75l2](../claims.d/CLAIM-tmpj75l2.md)) is Proposed and interpretive, and
+for this summary ([CLAIM-1593](../claims.d/CLAIM-1593.md)) is Proposed and interpretive, and
 awaits review.
 
 No Proposed entry of the line is load-bearing yet: none has five or more

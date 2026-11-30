@@ -6,8 +6,8 @@
 
 **Society and governance** — law, politics, policy, security and institutions — court records, doctrine, democratic theory, information operations.
 
-0 of 1 EXEC documents. Back to the [full index](../README.md).
+1 of 4 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-004](../../../record/summaries.d/EXEC-004.md) | Governing possibility |  | Proposed |

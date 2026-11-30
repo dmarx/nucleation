@@ -101,7 +101,7 @@ integrates:
 - CLAIM-1578
 - CLAIM-1579
 - CLAIM-1228
-- CLAIM-tmpeqkfk
+- CLAIM-1592
 summary: >-
   The account of the learning-and-inquiry line over the accounts of its
   parts ([ADR-083](../decisions.d/ADR-083.md)'s coverage), due at this synthesis review by [ADR-130](../decisions.d/ADR-130.md)'s
@@ -117,7 +117,7 @@ summary: >-
   (2026-11-30) integrates, in a section of its own, the line's in-force
   entries filed since and the Proposed entries argued with them.
 ---
-<!-- inactive-ok-file: CLAIM-996 CLAIM-1140 CLAIM-1016 CLAIM-1235 CLAIM-1222 CLAIM-1360 CLAIM-1404 CLAIM-1450 CLAIM-1408 CLAIM-1424 CLAIM-1417 CLAIM-1337 CLAIM-1277 CLAIM-1297 CLAIM-821 CLAIM-831 CLAIM-851 CLAIM-1520 CLAIM-1529 CLAIM-1543 CLAIM-1541 CLAIM-1523 CLAIM-1102 CLAIM-1134 TERM-157 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-1106 CLAIM-1574 CLAIM-tmpeqkfk SYNTHESIS-122 SYNTHESIS-125 SYNTHESIS-128 CLAIM-1002 CLAIM-1004 CLAIM-1148 CLAIM-1177 CLAIM-1188 CLAIM-1264 CLAIM-1298 CLAIM-1329 QUESTION-520 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
+<!-- inactive-ok-file: CLAIM-996 CLAIM-1140 CLAIM-1016 CLAIM-1235 CLAIM-1222 CLAIM-1360 CLAIM-1404 CLAIM-1450 CLAIM-1408 CLAIM-1424 CLAIM-1417 CLAIM-1337 CLAIM-1277 CLAIM-1297 CLAIM-821 CLAIM-831 CLAIM-851 CLAIM-1520 CLAIM-1529 CLAIM-1543 CLAIM-1541 CLAIM-1523 CLAIM-1102 CLAIM-1134 TERM-157 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-1106 CLAIM-1574 CLAIM-1592 SYNTHESIS-122 SYNTHESIS-125 SYNTHESIS-128 CLAIM-1002 CLAIM-1004 CLAIM-1148 CLAIM-1177 CLAIM-1188 CLAIM-1264 CLAIM-1298 CLAIM-1329 QUESTION-520 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 CLAIM-794 — Proposed; part accounts and a component of this account, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-732 CLAIM-719 CLAIM-762 CLAIM-780 CLAIM-090 CLAIM-182 CLAIM-184 CLAIM-189 CLAIM-191 CLAIM-315 CLAIM-772 CLAIM-789 CLAIM-790 CLAIM-793 ARG-035 ARG-124 TERM-131 — Proposed or Open; the part accounts and components cited, with their standing -->
 <!-- inactive-ok-file: CLAIM-823 CLAIM-802 CLAIM-839 CLAIM-828 CLAIM-807 CLAIM-837 SYNTHESIS-120 TERM-138 SYNTHESIS-119 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
@@ -403,7 +403,7 @@ adaptive organization of that richness.
 
 [CLAIM-1228](../claims.d/CLAIM-1228.md) (Proposed, A's) orders inquiry, representation, legibility,
 governance and learning as a loop (see the note of 2026-11-25).
-[CLAIM-tmpeqkfk](../claims.d/CLAIM-tmpeqkfk.md) (Proposed, interpretive, the assistant's, 2026-11-30) holds that
+[CLAIM-1592](../claims.d/CLAIM-1592.md) (Proposed, interpretive, the assistant's, 2026-11-30) holds that
 the line's demonstrated results on distinctions, capacity and inquiry
 each index an achievement by a budget and turn on its form; it rests on
 [CLAIM-557](../claims.d/CLAIM-557.md), [CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-569](../claims.d/CLAIM-569.md), [CLAIM-475](../claims.d/CLAIM-475.md), [CLAIM-1157](../claims.d/CLAIM-1157.md) and [CLAIM-1025](../claims.d/CLAIM-1025.md),
@@ -503,7 +503,7 @@ the newer entry's `rests_on`:
   [CLAIM-475](../claims.d/CLAIM-475.md) ([SYNTHESIS-114](SYNTHESIS-114.md)); [CLAIM-1417](../claims.d/CLAIM-1417.md) on [CLAIM-455](../claims.d/CLAIM-455.md) ([SYNTHESIS-109](SYNTHESIS-109.md)).
 - [CLAIM-821](../claims.d/CLAIM-821.md), [CLAIM-831](../claims.d/CLAIM-831.md) and [CLAIM-851](../claims.d/CLAIM-851.md) rest on [CLAIM-402](../claims.d/CLAIM-402.md).
 - [CLAIM-1228](../claims.d/CLAIM-1228.md) rests on [CLAIM-470](../claims.d/CLAIM-470.md), [CLAIM-535](../claims.d/CLAIM-535.md), [CLAIM-523](../claims.d/CLAIM-523.md) and [CLAIM-532](../claims.d/CLAIM-532.md).
-- [CLAIM-tmpeqkfk](../claims.d/CLAIM-tmpeqkfk.md) rests on [CLAIM-557](../claims.d/CLAIM-557.md) ([SYNTHESIS-109](SYNTHESIS-109.md)), [CLAIM-571](../claims.d/CLAIM-571.md) and [CLAIM-569](../claims.d/CLAIM-569.md)
+- [CLAIM-1592](../claims.d/CLAIM-1592.md) rests on [CLAIM-557](../claims.d/CLAIM-557.md) ([SYNTHESIS-109](SYNTHESIS-109.md)), [CLAIM-571](../claims.d/CLAIM-571.md) and [CLAIM-569](../claims.d/CLAIM-569.md)
   ([SYNTHESIS-112](SYNTHESIS-112.md)), [CLAIM-475](../claims.d/CLAIM-475.md) ([SYNTHESIS-114](SYNTHESIS-114.md)), [CLAIM-1157](../claims.d/CLAIM-1157.md) and [CLAIM-1025](../claims.d/CLAIM-1025.md).
 
 So the newer threads attach to the earlier parts mostly through two
