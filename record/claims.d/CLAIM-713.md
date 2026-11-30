@@ -77,7 +77,7 @@ history:
     A dated note: A20 §§13-14 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) prices the claim's burden by
     stage of correction and adds a depletion hypothesis, filed as
-    CLAIM-tmp8yofo, which rests on this claim. No other change.
+    CLAIM-1558, which rests on this claim. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -139,7 +139,7 @@ summary: >-
 <!-- inactive-ok-file: TERM-127 CASE-288 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-690 TERM-123 — Proposed; the record's dependence and exploitation entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-tmp8yofo CLAIM-tmp1h9gx — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1558 CLAIM-1554 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-713: Moral commitment is an exploitable resource
 
@@ -323,7 +323,7 @@ into four, primary, epistemic, contestation and corrective, all of which a
 whole can place on one member. §14 adds a hypothesis: the repeated
 displacement "may deplete the capacities upon which the organization relies
 for self-correction", as the most conscientious withdraw, adapt or leave.
-Both are [CLAIM-tmp8yofo](CLAIM-tmp8yofo.md), A's, which rests on this claim. A20 adds no evidence
+Both are [CLAIM-1558](CLAIM-1558.md), A's, which rests on this claim. A20 adds no evidence
 for this claim; it extends its consequence from the member to the
 organization. The cross-level form, a whole fluent because its parts bear
-the cost, is [CLAIM-tmp1h9gx](CLAIM-tmp1h9gx.md).
+the cost, is [CLAIM-1554](CLAIM-1554.md).

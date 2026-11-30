@@ -30,9 +30,9 @@ history:
     Revised to take the exchanges "Hyper Palatable Foods Explained" and
     "Explain Questions Answer Game" (ChatGPT, both 2026-11-28) into
     account, under ADR-151, and rewritten from an inventory into one
-    argument. Four parts are added: SYNTHESIS-tmpix86o (what affect is and
-    at which level), SYNTHESIS-tmp4fkt7 (pleasantness, positive appraisal
-    and taste), SYNTHESIS-tmp8lqlr (curation) and SYNTHESIS-tmpmh2jz
+    argument. Four parts are added: SYNTHESIS-131 (what affect is and
+    at which level), SYNTHESIS-129 (pleasantness, positive appraisal
+    and taste), SYNTHESIS-130 (curation) and SYNTHESIS-133
     (capture and addiction, shared with will-organization); SYNTHESIS-018
     is revised to version 3 with affect toward others. The count of pairs
     within and across parts and the candidate links tested are dropped
@@ -52,14 +52,14 @@ date: '2026-11-10'
 line:
 - organizational-affect
 integrates:
-- SYNTHESIS-tmpix86o
+- SYNTHESIS-131
 - SYNTHESIS-020
-- SYNTHESIS-tmp4fkt7
+- SYNTHESIS-129
 - SYNTHESIS-018
 - SYNTHESIS-022
-- SYNTHESIS-tmp8lqlr
-- SYNTHESIS-tmpmh2jz
-- SYNTHESIS-tmplyx8o
+- SYNTHESIS-130
+- SYNTHESIS-133
+- SYNTHESIS-132
 - CLAIM-039
 - CLAIM-440
 - CLAIM-432
@@ -67,15 +67,15 @@ integrates:
 - CLAIM-439
 - QUESTION-059
 - QUESTION-544
-- CLAIM-tmphxx78
+- CLAIM-1471
 - CLAIM-1386
 bears_on:
 - QUESTION-544
 - QUESTION-053
 - QUESTION-059
 ---
-<!-- inactive-ok-file: ADR-151 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-1437 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
-<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpcyu83 SYNTHESIS-tmplyx8o — not in force; cited at drafting -->
+<!-- inactive-ok-file: ADR-151 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-1494 CLAIM-1496 CLAIM-1548 CLAIM-1502 CLAIM-1471 CLAIM-1511 CLAIM-1566 CLAIM-1512 CLAIM-1490 CLAIM-1491 CLAIM-1437 CLAIM-1514 CLAIM-1473 CLAIM-1492 CLAIM-1518 SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-129 SYNTHESIS-130 SYNTHESIS-131 SYNTHESIS-133 THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: CLAIM-1559 CLAIM-1560 SYNTHESIS-132 — not in force; cited at drafting -->
 
 # SYNTHESIS-021: Organizational affect: seven parts on one root
 
@@ -96,13 +96,13 @@ experience ([CLAIM-039](../claims.d/CLAIM-039.md)). One objection holds it, Veit
 valence with a felt state ([THEORY-101](../theory.d/THEORY-101.md)), and no entry answers it; so every
 part's claims are conditional on a root that is Proposed and contested.
 
-**What affect is, and whose** ([SYNTHESIS-tmpix86o](SYNTHESIS-tmpix86o.md)). What kind affect is
+**What affect is, and whose** ([SYNTHESIS-131](SYNTHESIS-131.md)). What kind affect is
 stays open among five answers ([QUESTION-544](../questions.d/QUESTION-544.md)), two of them the owner's: that
 emotion communicates affect to whatever grants it, and that claimed and
 granted readiness are one kind at two levels, on the owner's reading of
 readiness as subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md)). What the filing
 of 2026-11-28 added is the owner's further thesis that, whichever kind it
-is, an attribution names a level ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)), with A's conditions that
+is, an attribution names a level ([CLAIM-1471](../claims.d/CLAIM-1471.md)), with A's conditions that
 keep the index from being the observer's, and A's development of how
 levels relate: by constituting rather than copying states, so that a
 composite's affect is not its members' aggregate.
@@ -113,16 +113,16 @@ ranks its states by their bearing on its maintenance ([CLAIM-440](../claims.d/CL
 owner's reframing), resting on the root, and with valence relative to a
 perspective ([CLAIM-437](../claims.d/CLAIM-437.md)). The level thesis rests on that relativity, carrying
 it from the parties to one negotiation to the bearer's level
-([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md) rests on [CLAIM-437](../claims.d/CLAIM-437.md)).
+([CLAIM-1471](../claims.d/CLAIM-1471.md) rests on [CLAIM-437](../claims.d/CLAIM-437.md)).
 
-**Pleasantness** ([SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md)). Conceding that the potential tracks
+**Pleasantness** ([SYNTHESIS-129](SYNTHESIS-129.md)). Conceding that the potential tracks
 wanting placed liking at a separate appraisal, and the filing opened an
 account of it: the owner's operational proposal and A's objection that
 pursuit measures net motivation; the owner's asymmetry, with its formal
 core, that only processes able to order encounters within an adequacy
 class can appraise positively; and taste as developed consummatory
 orderings, which are not affect, since an ordering need not potentiate
-activity ([CLAIM-tmp16lc7](../claims.d/CLAIM-tmp16lc7.md), resting on [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-440](../claims.d/CLAIM-440.md) and
+activity ([CLAIM-1494](../claims.d/CLAIM-1494.md), resting on [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-440](../claims.d/CLAIM-440.md) and
 [CLAIM-1386](../claims.d/CLAIM-1386.md), which joins this part to the first two).
 
 **Corporate affect and affect toward others** ([SYNTHESIS-018](SYNTHESIS-018.md)). On the root,
@@ -133,7 +133,7 @@ corporation once sanction lifts. The filing added A's organizational
 empathy and compassion, which come apart from legibility and from
 authority, and A's separation of constitutive, affective and normative
 integration of a part into a whole, which carries the line into what a
-whole owes its parts ([CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md), bearing on [QUESTION-460](../questions.d/QUESTION-460.md)).
+whole owes its parts ([CLAIM-1548](../claims.d/CLAIM-1548.md), bearing on [QUESTION-460](../questions.d/QUESTION-460.md)).
 
 **Feeling** ([SYNTHESIS-022](SYNTHESIS-022.md)). Whether functional affect must be felt is open
 ([QUESTION-059](../questions.d/QUESTION-059.md)). The binding of a distributed response can be real while its
@@ -143,44 +143,44 @@ own potential ([CLAIM-439](../claims.d/CLAIM-439.md), resting on [CLAIM-440](../
 affective communication can be granted with no experience at either end
 leaves that account of feeling standing ([CLAIM-439](../claims.d/CLAIM-439.md), note of 2026-11-28).
 
-**Curation** ([SYNTHESIS-tmp8lqlr](SYNTHESIS-tmp8lqlr.md)). On the owner's account curation is a
+**Curation** ([SYNTHESIS-130](SYNTHESIS-130.md)). On the owner's account curation is a
 consumption that drives further consumption, apart from quality assurance,
 and in a network it is resharing from a feed. Read through the first
 part's alternative D, a recommendation is a claim to preferential
-consumption ([CLAIM-tmptme3r](../claims.d/CLAIM-tmptme3r.md), resting on [CLAIM-1437](../claims.d/CLAIM-1437.md)); through the
+consumption ([CLAIM-1492](../claims.d/CLAIM-1492.md), resting on [CLAIM-1437](../claims.d/CLAIM-1437.md)); through the
 pleasantness part, curation can substitute for its receivers' appraisal or
 develop their evaluative capability; and the network's affect is, on A's
 qualification, an affective environment and not yet affect
-([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md), resting on [CLAIM-1386](../claims.d/CLAIM-1386.md)). A's thesis that curation
+([CLAIM-1518](../claims.d/CLAIM-1518.md), resting on [CLAIM-1386](../claims.d/CLAIM-1386.md)). A's thesis that curation
 individuates cultures rests on two claims of the first part
-([CLAIM-tmpdfttz](../claims.d/CLAIM-tmpdfttz.md) on [CLAIM-tmpod76p](../claims.d/CLAIM-tmpod76p.md) and [CLAIM-tmpsj0eu](../claims.d/CLAIM-tmpsj0eu.md)).
+([CLAIM-1502](../claims.d/CLAIM-1502.md) on [CLAIM-1511](../claims.d/CLAIM-1511.md) and [CLAIM-1514](../claims.d/CLAIM-1514.md)).
 
-**Capture and addiction** ([SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md), shared with
+**Capture and addiction** ([SYNTHESIS-133](SYNTHESIS-133.md), shared with
 will-organization). A stimulus can capture precedence without falsifying
 the signals it outweighs, and addiction is a regime that reproduces the
 conditions of its own precedence by changing the architecture the first
-part distinguishes from configuration ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md) rests on
-[CLAIM-tmpsyvwo](../claims.d/CLAIM-tmpsyvwo.md)); gluttony rests on the pleasantness part's hedonism as a
-regime ([CLAIM-tmpprff7](../claims.d/CLAIM-tmpprff7.md) on [CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md)), and the regime's maintenance can
-run through the curation part's feeds ([CLAIM-tmp6r7lu](../claims.d/CLAIM-tmp6r7lu.md) on [CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)).
+part distinguishes from configuration ([CLAIM-1566](../claims.d/CLAIM-1566.md) rests on
+[CLAIM-1473](../claims.d/CLAIM-1473.md)); gluttony rests on the pleasantness part's hedonism as a
+regime ([CLAIM-1490](../claims.d/CLAIM-1490.md) on [CLAIM-1491](../claims.d/CLAIM-1491.md)), and the regime's maintenance can
+run through the curation part's feeds ([CLAIM-1496](../claims.d/CLAIM-1496.md) on [CLAIM-1512](../claims.d/CLAIM-1512.md)).
 Whether a potential keyed to a proxy for maintenance is valence, the
 valence part's [QUESTION-267](../questions.d/QUESTION-267.md), is where addiction and metric fixation are
 set side by side ([QUESTION-267](../questions.d/QUESTION-267.md), note of 2026-11-28).
 
-**Affective selection of what a whole knows** ([SYNTHESIS-tmplyx8o](SYNTHESIS-tmplyx8o.md), a part
+**Affective selection of what a whole knows** ([SYNTHESIS-132](SYNTHESIS-132.md), a part
 of self-correction that takes two of this line's entries). An
 organization's response to what its members say also changes whether they
 will speak again, so the affective consequences of speaking can change what
-a whole knows with no member changing a belief ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)); and what a
+a whole knows with no member changing a belief ([CLAIM-1559](../claims.d/CLAIM-1559.md)); and what a
 whole counts as friction can be a part's attempt at regulation, the first
-part's level index applied to friction ([CLAIM-tmpcyu83](../claims.d/CLAIM-tmpcyu83.md); [CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)).
+part's level index applied to friction ([CLAIM-1560](../claims.d/CLAIM-1560.md); [CLAIM-1471](../claims.d/CLAIM-1471.md)).
 
 ## Where it stands
 
 The line's formal results are firm in their own terms: what a record of
 wins can show of a potential (in [SYNTHESIS-020](SYNTHESIS-020.md)), the observability result
-for positive appraisal (in [SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md)) and the feed model's
-results (in [SYNTHESIS-tmp8lqlr](SYNTHESIS-tmp8lqlr.md)). Everything that says an organization has
+for positive appraisal (in [SYNTHESIS-129](SYNTHESIS-129.md)) and the feed model's
+results (in [SYNTHESIS-130](SYNTHESIS-130.md)). Everything that says an organization has
 affect, valence, pleasantness, remorse or compassion is Proposed and rests
 on the root. The filing of 2026-11-28 widened the line from valence to
 affect's level, pleasantness, other-oriented affect, curation and

@@ -2,7 +2,7 @@
 
 # How the terms changed
 
-7 lines, walked from `supersedes:` on TERM documents. Each step explains itself; this page is the order they came in.
+8 lines, walked from `supersedes:` on TERM documents. Each step explains itself; this page is the order they came in.
 
 ## From fidelity (preserved constraints)
 
@@ -47,3 +47,8 @@
 - [TERM-053](../record/terms.d/TERM-053.md) — endorsement *(Superseded)*
   - [TERM-101](../record/terms.d/TERM-101.md) — grant *(Active)*
   - [TERM-103](../record/terms.d/TERM-103.md) — conferral *(Active)*
+
+## From feed
+
+- [TERM-177](../record/terms.d/TERM-177.md) — feed *(Superseded)*
+  - [TERM-197](../record/terms.d/TERM-197.md) — feed (cache) *(Active)*

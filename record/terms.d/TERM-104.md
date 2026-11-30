@@ -26,14 +26,14 @@ history:
     summary's "adopting it is the owner's call". The definition is
     unchanged since version 1: no rival term or DISTINCTION disputes it,
     TERM-118 records its sense of "disposition", and CLAIM-1233,
-    CLAIM-1349, CLAIM-549 and CLAIM-tmpfy74l use it in this sense,
-    CLAIM-tmpfy74l stating its conditions in the term's two features and
+    CLAIM-1349, CLAIM-549 and CLAIM-1470 use it in this sense,
+    CLAIM-1470 stating its conditions in the term's two features and
     counterfactual criterion. Individuation stays open (QUESTION-276).
 - version: 4
   date: '2026-11-29'
   note: >-
-    Now also draws on THEORY-tmphwztt, the held reading of Frijda's
-    characterization, under ADR-tmpxnntk. THEORY-055 stays for concern
+    Now also draws on THEORY-2334, the held reading of Frijda's
+    characterization, under ADR-158. THEORY-055 stays for concern
     pertinence's eliciting role, which the term reads as one
     perspective's. No other change.
 tags:
@@ -61,7 +61,7 @@ complements:
 - TERM-118
 draws_on:
 - THEORY-055
-- THEORY-tmphwztt
+- THEORY-2334
 ---
 <!-- inactive-ok-file: ADR-056 CLAIM-430 CLAIM-437 CLAIM-440 CLAIM-442 CLAIM-447 THEORY-055 THEORY-056 THEORY-680 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 

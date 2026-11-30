@@ -12,6 +12,8 @@
 
 **[Migration](tags/migration.md)** (0) — what moves between this record and the Anthology of the SOTA, and why.
 
+**[Style](tags/style.md)** (0) — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
+
 **[process](tags/process.md)** (6):
 [001](../../record/retrospectives.d/RETRO-001.md) · [002](../../record/retrospectives.d/RETRO-002.md) · [003](../../record/retrospectives.d/RETRO-003.md) · [005](../../record/retrospectives.d/RETRO-005.md) · [006](../../record/retrospectives.d/RETRO-006.md) · [007](../../record/retrospectives.d/RETRO-007.md)
 

@@ -121,13 +121,13 @@ case studies, of which only the Introduction is registered here.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: CLAIM-tmpf63mn CLAIM-tmpxxoox — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1530 CLAIM-1542 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An instance, in A's voice, not cited by A. A9 §9: a reviewer who must
 establish elementary adequacy, because the producer displaced it (the
-owner's [CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)), "has little remaining capacity to compare the
+owner's [CLAIM-1530](CLAIM-1530.md)), "has little remaining capacity to compare the
 significance of otherwise adequate contributions"; "QA burden
 displacement crowds out higher-order curatorial activity"
-([CLAIM-tmpxxoox](CLAIM-tmpxxoox.md)). It is this claim's shape, reactive work taking
+([CLAIM-1542](CLAIM-1542.md)). It is this claim's shape, reactive work taking
 precedence on a shared budget, with assurance as the reactive work and
 curation as the capacity consumed.

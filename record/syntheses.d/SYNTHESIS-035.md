@@ -56,8 +56,8 @@ history:
     Revised to take the exchanges "Hyper Palatable Foods Explained" and
     "Explain Questions Answer Game" (ChatGPT, both 2026-11-28) into
     account, under ADR-151. Two part syntheses filed with them carry this
-    line second and are added to `integrates`: SYNTHESIS-tmpmh2jz
-    (capture and addiction) and SYNTHESIS-tmp4fkt7 (pleasantness,
+    line second and are added to `integrates`: SYNTHESIS-133
+    (capture and addiction) and SYNTHESIS-129 (pleasantness,
     positive appraisal and taste). A paragraph, "Capture, addiction and
     pleasantness", says how they meet the line's parts. The rest of the
     body, its counts and its per-part list included, is unchanged and
@@ -82,8 +82,8 @@ integrates:
 - SYNTHESIS-044
 - SYNTHESIS-039
 - SYNTHESIS-041
-- SYNTHESIS-tmpmh2jz
-- SYNTHESIS-tmp4fkt7
+- SYNTHESIS-133
+- SYNTHESIS-129
 - CLAIM-027
 - CLAIM-025
 - CLAIM-079
@@ -113,7 +113,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-010 CLAIM-089 — Rejected; components and citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-015 QUESTION-304 — Answered; components and citations, with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-036 SYNTHESIS-037 SYNTHESIS-044 SYNTHESIS-039 SYNTHESIS-041 SYNTHESIS-038 — placeholders for the codes of this review's part accounts -->
-<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmpsjgyu SYNTHESIS-tmp4fkt7 SYNTHESIS-tmpmh2jz — not in force; cited in version 6 from the exchanges of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1465 CLAIM-1566 CLAIM-1567 CLAIM-1490 CLAIM-1491 CLAIM-1569 SYNTHESIS-129 SYNTHESIS-133 — not in force; cited in version 6 from the exchanges of 2026-11-28 -->
 
 # SYNTHESIS-035: Will-organization: seven parts, one thesis
 
@@ -198,24 +198,24 @@ unless a body is cited.
   [CLAIM-540](../claims.d/CLAIM-540.md) complements [CLAIM-025](../claims.d/CLAIM-025.md).
 **Capture, addiction and pleasantness** (version 6, the exchanges of
 2026-11-28). Two part syntheses shared with organizational-affect join the
-line. [SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md) holds that a stimulus can capture regulatory
+line. [SYNTHESIS-133](SYNTHESIS-133.md) holds that a stimulus can capture regulatory
 precedence without falsifying the signals it outweighs, on the line's split
 of claimed precedence from granted authority and of access, authority and
-action ([CLAIM-tmp4l9z2](../claims.d/CLAIM-tmp4l9z2.md), resting on [CLAIM-283](../claims.d/CLAIM-283.md) and [CLAIM-349](../claims.d/CLAIM-349.md) of
+action ([CLAIM-1465](../claims.d/CLAIM-1465.md), resting on [CLAIM-283](../claims.d/CLAIM-283.md) and [CLAIM-349](../claims.d/CLAIM-349.md) of
 [SYNTHESIS-039](SYNTHESIS-039.md)), and that behavioural addiction is a regime reproducing the
-conditions of its own precedence ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)), whose route of producing
+conditions of its own precedence ([CLAIM-1566](../claims.d/CLAIM-1566.md)), whose route of producing
 the demand it relieves is the pursuit-side counterpart of
-[SYNTHESIS-039](SYNTHESIS-039.md)'s self-maintaining protective regimes ([CLAIM-tmpojysa](../claims.d/CLAIM-tmpojysa.md),
+[SYNTHESIS-039](SYNTHESIS-039.md)'s self-maintaining protective regimes ([CLAIM-1567](../claims.d/CLAIM-1567.md),
 beside [CLAIM-445](../claims.d/CLAIM-445.md) and [CLAIM-446](../claims.d/CLAIM-446.md)); the record's checks find the exchange's
 models stipulate their effects and cannot tell addiction from passion
-([CLAIM-tmpsjgyu](../claims.d/CLAIM-tmpsjgyu.md), [CLAIM-tmprmqsf](../claims.d/CLAIM-tmprmqsf.md), the latter [CLAIM-1310](../claims.d/CLAIM-1310.md)'s fold).
-[SYNTHESIS-tmp4fkt7](SYNTHESIS-tmp4fkt7.md) reads hedonism as a regime granting consummatory
-feedback authority over the motivational ordering ([CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md)), the
+([CLAIM-1569](../claims.d/CLAIM-1569.md), [CLAIM-1513](../claims.d/CLAIM-1513.md), the latter [CLAIM-1310](../claims.d/CLAIM-1310.md)'s fold).
+[SYNTHESIS-129](SYNTHESIS-129.md) reads hedonism as a regime granting consummatory
+feedback authority over the motivational ordering ([CLAIM-1491](../claims.d/CLAIM-1491.md)), the
 hedonic case of [CLAIM-442](../claims.d/CLAIM-442.md)'s claims and grants in [SYNTHESIS-044](SYNTHESIS-044.md), and gluttony
 as that loop outrunning the concerns that should check it
-([CLAIM-tmpprff7](../claims.d/CLAIM-tmpprff7.md)). Whether a pursuit regime that produces its own demand and
+([CLAIM-1490](../claims.d/CLAIM-1490.md)). Whether a pursuit regime that produces its own demand and
 a protective regime that shapes its own evidence are one kind is stated by
-no entry ([SYNTHESIS-tmpmh2jz](SYNTHESIS-tmpmh2jz.md), "Not stated on the record").
+no entry ([SYNTHESIS-133](SYNTHESIS-133.md), "Not stated on the record").
 
 Across to organizational-normativity ([SYNTHESIS-038](SYNTHESIS-038.md)), by dependency:
 

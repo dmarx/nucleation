@@ -17,23 +17,23 @@ that are Superseded or Rejected do not count. They are read off the
 relations when this page is built, so a reading gains or loses a line as
 the argument around it changes.
 
-Of 939 readings in force,
-813 serve at least one line and 126
+Of 941 readings in force,
+815 serve at least one line and 126
 serve none.
 
 | line | readings it uses |
 |---|---|
 | Distributed agency | 392 |
-| Will-organization | 59 |
+| Will-organization | 60 |
 | Normative judgment about organizations | 10 |
 | Wholes, parts and dependence | 2 |
 | Rightful power: restriction, answerability and rights | 2 |
-| Organizational affect | 8 |
+| Organizational affect | 10 |
 | Authenticity and concordance | 3 |
 | Contextual pragmatic information transport | 129 |
 | Nucleating an argument | 17 |
 | What a record of inquiry keeps | 13 |
-| The record as its own apparatus | 12 |
+| The record as its own apparatus | 13 |
 | Learning and inquiry | 0 |
 | Evidence for experience | 12 |
 | How training finds structure | 126 |
@@ -43,9 +43,10 @@ serve none.
 | Resource-bounded realizability and individuation | 53 |
 | Flourishing and meaning in life | 1 |
 | The organization of perspective | 0 |
-| How an organization can know and fail to correct | 0 |
+| How an organization can know and fail to correct | 2 |
 | Governing possibility | 0 |
 | Scholarly publishing over governed records | 0 |
+| Gamed evaluators | 1 |
 
 ## Distributed agency
 
@@ -67,7 +68,7 @@ serve none.
 - [THEORY-136](../record/theory.d/THEORY-136.md): Abrupt change doesn't show alternative states *(used by 7; also nucleating-argument)*
 - [THEORY-138](../record/theory.d/THEORY-138.md): Causation is dependence under intervention *(used by 3; also pragmatic-transport, will-organization)*
 - [THEORY-140](../record/theory.d/THEORY-140.md): Columbia repeated Challenger's causes *(used by 6; also organizational-normativity, will-organization)*
-- [THEORY-146](../record/theory.d/THEORY-146.md): Industry funding skews unbiased researchers *(used by 4)*
+- [THEORY-146](../record/theory.d/THEORY-146.md): Industry funding skews unbiased researchers *(used by 6; also self-correction)*
 - [THEORY-149](../record/theory.d/THEORY-149.md): Commons last under structural design principles *(used by 3; also will-organization)*
 - [THEORY-158](../record/theory.d/THEORY-158.md): Conserved mean alone doesn't give a symmetry *(used by 4; also pragmatic-transport, formal-apparatus)*
 - [THEORY-194](../record/theory.d/THEORY-194.md): Mutual-information coarse-graining recovers RG *(used by 2; also formal-apparatus)*
@@ -80,7 +81,7 @@ serve none.
 - [THEORY-218](../record/theory.d/THEORY-218.md): Mona Lisa on r/place was decided in a forum *(used by 6)*
 - [THEORY-222](../record/theory.d/THEORY-222.md): Macro can beat micro in effective information *(used by 6; also formal-apparatus)*
 - [THEORY-239](../record/theory.d/THEORY-239.md): Top singular functions minimize probe error *(used by 4; also pragmatic-transport)*
-- [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 2)*
+- [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 5; also organizational-affect, self-correction)*
 - [THEORY-247](../record/theory.d/THEORY-247.md): Bisimulation metric is optimal transport *(used by 2; also realizability)*
 - [THEORY-259](../record/theory.d/THEORY-259.md): Ideal MDL and MAP agree when data are random *(used by 1)*
 - [THEORY-265](../record/theory.d/THEORY-265.md): Module-matched synchrony makes modules units *(used by 3)*
@@ -503,6 +504,7 @@ serve none.
 - [THEORY-1341](../record/theory.d/THEORY-1341.md): Attention is prioritizing by one's interests *(used by 1)*
 - [THEORY-1344](../record/theory.d/THEORY-1344.md): Empowerment is action-to-sensor channel capacity *(used by 2)*
 - [THEORY-1348](../record/theory.d/THEORY-1348.md): Irruptions loosen behaviour but don't direct it *(used by 1)*
+- [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also organizational-affect)*
 
 ## Normative judgment about organizations
 
@@ -532,11 +534,13 @@ serve none.
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also distributed-agency, will-organization, formal-apparatus, authenticity)*
 - [THEORY-102](../record/theory.d/THEORY-102.md): Ventral code is sustained; prefrontal is transient *(used by 1)*
 - [THEORY-123](../record/theory.d/THEORY-123.md): Moods spread through groups by contagion *(used by 1)*
+- [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 5; also self-correction, distributed-agency)*
 - [THEORY-245](../record/theory.d/THEORY-245.md): Prefrontal cortex carries category, not identity *(used by 2; also evidence-for-experience)*
 - [THEORY-324](../record/theory.d/THEORY-324.md): Adaptation needs a second, parameter-changing loop *(used by 5; also distributed-agency, will-organization)*
 - [THEORY-894](../record/theory.d/THEORY-894.md): Every finite game is potential plus harmonic *(used by 6; also formal-apparatus, distributed-agency)*
 - [THEORY-896](../record/theory.d/THEORY-896.md): Finite improvement iff ordinal potential exists *(used by 5; also distributed-agency, formal-apparatus)*
 - [THEORY-902](../record/theory.d/THEORY-902.md): Past centrality raises closure to influence *(used by 2; also distributed-agency)*
+- [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also will-organization)*
 
 ## Authenticity and concordance
 
@@ -672,7 +676,7 @@ serve none.
 - [THEORY-1158](../record/theory.d/THEORY-1158.md): Holonomy path synchronization trails spectral *(used by 4; also formal-apparatus, distributed-agency)*
 - [THEORY-1164](../record/theory.d/THEORY-1164.md): Wondertales share 31 functions in one order *(used by 2)*
 - [THEORY-1276](../record/theory.d/THEORY-1276.md): Information is disparity, meaning is transduction *(used by 4; also distributed-agency)*
-- [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 5; also learned-structure)*
+- [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 6; also gamed-evaluators, learned-structure)*
 - [THEORY-1531](../record/theory.d/THEORY-1531.md): Communication as transduction dissolves scaling *(used by 2; also distributed-agency)*
 - [THEORY-1586](../record/theory.d/THEORY-1586.md): Discourse meaning as gluing of sections *(used by 3)*
 
@@ -726,6 +730,7 @@ serve none.
 - [THEORY-1564](../record/theory.d/THEORY-1564.md): Know an entity through its individuation *(used by 1)*
 - [THEORY-1628](../record/theory.d/THEORY-1628.md): Researchers individuate into what they study *(used by 1)*
 - [THEORY-2017](../record/theory.d/THEORY-2017.md): Explications are judged satisfactory, not true *(used by 2)*
+- [THEORY-2333](../record/theory.d/THEORY-2333.md): Barad holds that an intra-action enacts an agential cut within a phenomenon *(used by 1)*
 
 ## Evidence for experience
 
@@ -866,7 +871,7 @@ serve none.
 - [THEORY-1275](../record/theory.d/THEORY-1275.md): SGD transitions only partly match the posterior *(used by 7)*
 - [THEORY-1304](../record/theory.d/THEORY-1304.md): LDA draws a topic per word, a mixture per doc *(used by 2; also distributed-agency)*
 - [THEORY-1330](../record/theory.d/THEORY-1330.md): Role space's main axis ends at the Assistant *(used by 1)*
-- [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 5; also pragmatic-transport)*
+- [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 6; also gamed-evaluators, pragmatic-transport)*
 - [THEORY-1350](../record/theory.d/THEORY-1350.md): Post-training conditions a persona posterior *(used by 2; also distributed-agency)*
 - [THEORY-1357](../record/theory.d/THEORY-1357.md): Stroke programs match humans at one-shot letters *(used by 1)*
 - [THEORY-1894](../record/theory.d/THEORY-1894.md): Repeated sampling raises coverage log-linearly *(used by 11; also realizability, distributed-agency)*
@@ -1132,6 +1137,15 @@ serve none.
 ## Flourishing and meaning in life
 
 - [THEORY-1836](../record/theory.d/THEORY-1836.md): Meaning is loving worthy objects actively *(used by 6)*
+
+## How an organization can know and fail to correct
+
+- [THEORY-146](../record/theory.d/THEORY-146.md): Industry funding skews unbiased researchers *(used by 6; also distributed-agency)*
+- [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 5; also organizational-affect, distributed-agency)*
+
+## Gamed evaluators
+
+- [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 6; also pragmatic-transport, learned-structure)*
 
 ## Readings no line uses
 

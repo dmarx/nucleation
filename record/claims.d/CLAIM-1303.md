@@ -17,7 +17,7 @@ history:
   note: >-
     A dated note: A22 §9 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) reads addiction as governance
-    learning and states what would show it, which LEAD-tmpqpxl5
+    learning and states what would show it, which LEAD-333
     designs. No other change.
 role: thesis
 warrant: interpretive
@@ -56,7 +56,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: LIT-3263 — Deferred; the work A11 cites for the conditions of valid intuition -->
-<!-- inactive-ok-file: CLAIM-tmpoj45s — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1566 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1303: Governance heuristics allocate authority
 
@@ -152,8 +152,8 @@ of control. … In ordinary expertise, such standing allocations can make
 behavior remarkably efficient. In addiction, they may become insufficiently
 responsive to evidence that alternative governance is warranted." That is
 this claim's efficient-where-learned, erroneous-where-changed applied to a
-person, and part of [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md). A22's condition, that governance learning
+person, and part of [CLAIM-1566](CLAIM-1566.md). A22's condition, that governance learning
 needs "evidence that the learned disposition concerns which process
 controls behavior, rather than merely which action is selected", is the test
-this claim has lacked; [LEAD-tmpqpxl5](../leads.d/LEAD-tmpqpxl5.md) (the assistant's) designs it by
+this claim has lacked; [LEAD-333](../leads.d/LEAD-333.md) (the assistant's) designs it by
 transfer of control to untrained actions.

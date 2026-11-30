@@ -6,12 +6,16 @@
 
 **Organizational affect** — affective states as properties of organized systems, read through Frijda — the line the will paper grew out of.
 
-5 of 127 SYNTHESIS documents. Back to the [full index](../README.md).
+9 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md) v2 | Corporations can bear affect without experience |  | Proposed |
+| [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md) v3 | Corporations can bear affect without experience |  | Proposed |
 | [SYNTHESIS-020](../../../record/syntheses.d/SYNTHESIS-020.md) | Organizational valence is a negotiated potential |  | Proposed |
-| [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v2 | Organizational affect: three accounts on valence | The account of the organizational-affect line, over the accounts of its three parts: the potential account of valence and its tests ([SYNTHESIS-020](../../../record/syntheses.d/SYNTHESIS-020.md)), corporate affect and responsibility ([SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md)), and feeling and access ([SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md)). They meet at [CLAIM-440](../../../record/claims.d/CLAIM-440.md), which rests on [CLAIM-039](../../../record/claims.d/CLAIM-039.md) and on which [CLAIM-439](../../../record/claims.d/CLAIM-439.md) rests. No link between the parts that the record does not state passed [ADR-075](../../../record/decisions.d/ADR-075.md)'s test, so the account adds nothing of its own; its standing is its components'. | Proposed |
+| [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v3 | Organizational affect: seven parts on one root |  | Proposed |
 | [SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md) v2 | Being felt is held apart from being functional |  | Proposed |
 | [SYNTHESIS-125](../../../record/syntheses.d/SYNTHESIS-125.md) v5 | Memes, Contracts exchange: norms from reliance | The account of the exchange 'Memes, Contracts, and Systemic Normativity' (the owner with ChatGPT, 2026-11-24, U1 to U30; U31 and its answer A49 are audited separately), with the owner's two sidebars of this session. It maps the entries nine filers filed, by the turns they came from, and attributes each link to the entry that states it. It adds nothing: what A's candidate syntheses asserted and no entry holds is listed under "Not stated on the record". The mapping is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |
+| [SYNTHESIS-129](../../../record/syntheses.d/SYNTHESIS-129.md) | Pleasantness, positive appraisal and taste |  | Proposed |
+| [SYNTHESIS-130](../../../record/syntheses.d/SYNTHESIS-130.md) | Curation is affective communication in feeds |  | Proposed |
+| [SYNTHESIS-131](../../../record/syntheses.d/SYNTHESIS-131.md) | Affect is conditioned on the level that bears it |  | Proposed |
+| [SYNTHESIS-133](../../../record/syntheses.d/SYNTHESIS-133.md) | Capture and addiction as precedence regimes |  | Proposed |

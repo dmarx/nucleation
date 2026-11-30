@@ -85,4 +85,4 @@ At the owner's word ("file the ideas"), four offers from the reading are filed:
 ## Note of 2026-11-27: the SEP entries on delusion, deception and self-deception, read
 
 
-Bortolotti's entry ([NOTE-tmpfar7p](../notes.d/NOTE-tmpfar7p.md)) raises a definitional point. The DSM excludes a belief "ordinarily accepted by other members of the person's culture or subculture", and Coltheart asks whether a belief held by a whole community could still be delusional. A belief shared within a user–model dyad, or a community of users, sits on that line. The entry has nothing on shared or induced delusion.
+Bortolotti's entry ([NOTE-2432](../notes.d/NOTE-2432.md)) raises a definitional point. The DSM excludes a belief "ordinarily accepted by other members of the person's culture or subculture", and Coltheart asks whether a belief held by a whole community could still be delusional. A belief shared within a user–model dyad, or a community of users, sits on that line. The entry has nothing on shared or induced delusion.

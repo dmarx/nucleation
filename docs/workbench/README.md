@@ -6,6 +6,7 @@ Working sessions on the record's own arguments — what was proposed, objected t
 
 ## Currently — [November 2026](2026-11.md)
 
+- [29 Nov 19:48 — Status review of the organizational-affect line, 2026-11-29: ten promotions, the line's core held back by three objections and two readings](2026-11.md#status-review-of-the-organizational-affect-line-2026-11-29-ten-promotions-the-lines-core-held-back-by-three-objections-and-two-readings)
 - [26 Nov 17:06 — Negotiation scenarios among two and three perspectives, read for valence](2026-11.md#negotiation-scenarios-among-two-and-three-perspectives-read-for-valence)
 - [23 Nov 02:50 — Status review of the promotion batch of 2026-11-23](2026-11.md#status-review-of-the-promotion-batch-of-2026-11-23)
 - [21 Nov 06:38 — Adoption review of 2026-11-21: the 48 Proposed decisions on staging, sorted into adopt, adopt after a look, and leave](2026-11.md#adoption-review-of-2026-11-21-the-48-proposed-decisions-on-staging-sorted-into-adopt-adopt-after-a-look-and-leave)
@@ -25,9 +26,9 @@ Working sessions on the record's own arguments — what was proposed, objected t
 
 ## All books
 
-137 entries across 2 books, newest first.
+138 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-11](2026-11.md) | 16 | 2026-11-03 | 2026-11-26 |
+| [2026-11](2026-11.md) | 17 | 2026-11-03 | 2026-11-29 |
 | [2026-10](2026-10.md) | 121 | 2026-10-07 | 2026-10-31 |

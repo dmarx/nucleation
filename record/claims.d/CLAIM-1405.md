@@ -95,11 +95,11 @@ itself.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5
 
-<!-- inactive-ok-file: CLAIM-tmpf63mn — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1530 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 A neighbour, in the owner's voice. The owner's U3 holds that LLM-written
 code "passes the burden of ensuring the problem was actually solved to the
-code reviewer" ([CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)). This claim allocates the cost of making
+code reviewer" ([CLAIM-1530](CLAIM-1530.md)). This claim allocates the cost of making
 work legible between writer and reader; the owner's allocates the cost
 of establishing that it is adequate, which a writer can leave unpaid while
 the work stays legible. The two complement each other: a bounded reader

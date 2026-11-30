@@ -6,8 +6,9 @@
 
 **How an organization can know and fail to correct** — the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 (ADR-146), first named as a candidate line at the synthesis review of 2026-11-23.
 
-1 of 191 TERM documents. Back to the [full index](../README.md).
+2 of 209 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [TERM-064](../../../record/terms.d/TERM-064.md) v8 | legibility | The owner's, U22 of the exchange of 2026-10-20: "a theme we seem to be touching on that I'm not sure is laid out clearly in our current account is the role of legibility". A22 defined it and proposed three TERMs; one is filed, with the regime and the direction in its body. Its formal core is [CLAIM-199](../../../record/claims.d/CLAIM-199.md)'s usable information. [CLAIM-081](../../../record/claims.d/CLAIM-081.md) holds the record's earlier use. Adopted by the owner on 2026-10-21. It recurs through A23 to A27. | Active |
+| [TERM-206](../../../record/terms.d/TERM-206.md) | contestable fluency | A20 §VI of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), on the owner's U12: "I would tentatively call this contestable fluency", the alternative to an organization that "can make itself easier to govern by making its constituents less capable of challenging it". It names the upper-right cell of A20 §18's matrix of fluency against protection of constituent claims ("adaptive cooperation", against "extractive fluency"), and joins flow-regulation ([CLAIM-1075](../../../record/claims.d/CLAIM-1075.md)), which keeps interruptibility, to the record's correctability ([TERM-085](../../../record/terms.d/TERM-085.md)) and answerability ([CLAIM-624](../../../record/claims.d/CLAIM-624.md)), which keep correction feasible. A's limit: "It is not a sufficient criterion for justice." The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it is the owner's call. | Proposed |

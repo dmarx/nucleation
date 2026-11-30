@@ -99,13 +99,13 @@ represent.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §5, A25 §7, A26 §9
 
-<!-- inactive-ok-file: CLAIM-tmp6svtt — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1497 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A's network model reaches the same lesson by another weighting: exposure
 skews, by curatorial reweighting across scales or by recirculation of a
 class reshared more often, while no taste changes. Filed as A's
-[CLAIM-tmp6svtt](CLAIM-tmp6svtt.md) (complements), with the assistant's bound under fresh supply,
-[CLAIM-tmpkgomx](CLAIM-tmpkgomx.md). A parallel: here the population is fixed and the items move;
+[CLAIM-1497](CLAIM-1497.md) (complements), with the assistant's bound under fresh supply,
+[CLAIM-1508](CLAIM-1508.md). A parallel: here the population is fixed and the items move;
 in this claim the items are fixed and who is counted moves.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7

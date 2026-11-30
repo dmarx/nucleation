@@ -57,16 +57,16 @@ history:
     2026-11-28) into account, under ADR-151. The owner's correction at
     U17, that a feed is only a cache and the structure CLAIM-1302
     describes needs the name "record", says what the line's object is; its
-    entries are added (TERM-tmpe1umo, TERM-tmpcxbrk, with
-    DISTINCTION-tmpz91qv in the body, and CLAIM-tmplqqqc), with TERM-177,
+    entries are added (TERM-197, TERM-196, with
+    DISTINCTION-007 in the body, and CLAIM-1536), with TERM-177,
     the owner's earlier definition of a feed, which the new one rivals and
     no synthesis of this line integrated. The title is unchanged.
 - version: 6
   date: '2026-11-28'
   note: >-
-    TERM-177 is superseded by the owner's TERM-tmpe1umo, and CLAIM-1302
-    and CLAIM-1321 are restated in the record term as CLAIM-tmpb476o and
-    CLAIM-tmpwiyyr, at the owner's request of 2026-11-28 to demonstrate
+    TERM-177 is superseded by the owner's TERM-197, and CLAIM-1302
+    and CLAIM-1321 are restated in the record term as CLAIM-1572 and
+    CLAIM-1573, at the owner's request of 2026-11-28 to demonstrate
     the recommendation; TERM-177 leaves the components, and the clauses
     that said the change waited on the owner now say it is made. The title
     is unchanged.
@@ -130,16 +130,16 @@ integrates:
 - CLAIM-1427
 - CLAIM-1380
 - CLAIM-1455
-- TERM-tmpcxbrk
-- TERM-tmpe1umo
-- CLAIM-tmplqqqc
+- TERM-196
+- TERM-197
+- CLAIM-1536
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-1572 CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-178 CLAIM-181 CLAIM-189 CLAIM-250 CLAIM-295 CLAIM-314 CLAIM-301 CLAIM-184 CLAIM-762 CLAIM-763 CLAIM-764 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-288 QUESTION-289 — Answered; components, with their standing -->
 <!-- inactive-ok-file: CLAIM-1440 CLAIM-1365 TERM-186 TERM-182 CLAIM-1361 CLAIM-1403 ARG-262 CLAIM-1394 CLAIM-1369 CLAIM-1412 CLAIM-1389 CLAIM-1448 CLAIM-1395 CLAIM-1368 CLAIM-1427 CLAIM-1380 CLAIM-1455 — Proposed or Open; filed from the exchange "Alignment consequences brainstorm" on 2026-11-26 -->
 <!-- inactive-ok-file: SYNTHESIS-015 ADR-151 — Proposed; the synthesis that holds the pricing of filing, and the decision on how a synthesis is written -->
-<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-tmplqqqc DISTINCTION-tmpz91qv TERM-177 — not in force; cited in version 5 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1302 CLAIM-1321 CLAIM-1344 CLAIM-1536 DISTINCTION-007 TERM-177 — not in force; cited in version 5 from the exchange "Explain Questions Answer Game" -->
 
 # SYNTHESIS-017: Records secure traceability, not correctness
 
@@ -170,7 +170,7 @@ justified its revision ([CLAIM-250](../claims.d/CLAIM-250.md)).
 line's object apart from its nearest neighbour. A feed is just a cache,
 whose main property is its memory: it keeps content made available by an
 ongoing process of encounter, and need not know why anything entered it
-([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), the owner's, in A's wording). That narrows the owner's own
+([TERM-197](../terms.d/TERM-197.md), the owner's, in A's wording). That narrows the owner's own
 earlier definition of a feed as a view with a memory, whose gloss, A's,
 had the memory keep what the view contained and why ([TERM-177](../terms.d/TERM-177.md), which the
 new term supersedes). The structure
@@ -178,16 +178,16 @@ that keeps the why the owner named a record, to match the record's own
 usage: on A's definition, a maintained memory structured to preserve
 distinctions about past objects, events, judgements and relationships,
 with provenance a property it can have to varying degrees, in [TERM-100](../terms.d/TERM-100.md)'s
-senses ([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)). The distinction is the owner's, and its criterion
+senses ([TERM-196](../terms.d/TERM-196.md)). The distinction is the owner's, and its criterion
 A's: a feed lets the past condition the future, a record lets an
 organization interrogate how the past came to condition it; two feeds with
 the same contents, one formed by many independent evaluations and the
 other by recirculating one node's selection, have the same value as feeds
 and are told apart only as records, and respond differently when the
-influential node is withdrawn ([DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)). The same holds at the
+influential node is withdrawn ([DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)). The same holds at the
 level of a collection: artifacts each correct do not make an adequate
 collection, since quality assurance works artifact by artifact and
-curation on the whole ([CLAIM-tmplqqqc](../claims.d/CLAIM-tmplqqqc.md), A's, on the owner's split between
+curation on the whole ([CLAIM-1536](../claims.d/CLAIM-1536.md), A's, on the owner's split between
 the two).
 
 **Neither conclusions nor support topology fix revision, and sufficiency
@@ -293,8 +293,8 @@ to condensing ([CLAIM-1455](../claims.d/CLAIM-1455.md)).
 The feed–record distinction is the owner's, Proposed, with A's definitions.
 Its two terms are adopted, and the feed term supersedes [TERM-177](../terms.d/TERM-177.md). The
 hyperarticle claims stated in [TERM-177](../terms.d/TERM-177.md)'s sense are restated with the
-record term: [CLAIM-1302](../claims.d/CLAIM-1302.md) as [CLAIM-tmpb476o](../claims.d/CLAIM-tmpb476o.md), and [CLAIM-1321](../claims.d/CLAIM-1321.md) as
-[CLAIM-tmpwiyyr](../claims.d/CLAIM-tmpwiyyr.md). The owner's [CLAIM-1344](../claims.d/CLAIM-1344.md) keeps its words, pending the
+record term: [CLAIM-1302](../claims.d/CLAIM-1302.md) as [CLAIM-1572](../claims.d/CLAIM-1572.md), and [CLAIM-1321](../claims.d/CLAIM-1321.md) as
+[CLAIM-1573](../claims.d/CLAIM-1573.md). The owner's [CLAIM-1344](../claims.d/CLAIM-1344.md) keeps its words, pending the
 owner.
 
 The formal core is firm: [CLAIM-293](../claims.d/CLAIM-293.md), [CLAIM-294](../claims.d/CLAIM-294.md), [CLAIM-299](../claims.d/CLAIM-299.md) and [CLAIM-300](../claims.d/CLAIM-300.md) are
@@ -355,10 +355,10 @@ no component cites it. [QUESTION-288](../questions.d/QUESTION-288.md) and [QUEST
   grounds keeps.
 
 - **The feed–record pair and the separations by construction.**
-  [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)'s two feeds with the same contents and different
+  [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)'s two feeds with the same contents and different
   histories have the shape of [CLAIM-294](../claims.d/CLAIM-294.md)'s two histories with the same
   conclusions and different revisions; no entry says the distinction is
-  that result, or that a record in [TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)'s sense is what
+  that result, or that a record in [TERM-196](../terms.d/TERM-196.md)'s sense is what
   [CLAIM-294](../claims.d/CLAIM-294.md) shows a conclusion-only memory lacks.
 
 ## What it does not say

@@ -55,7 +55,7 @@ summary: >-
   distinction content is the assistant's, in the body. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpy0xlu TERM-tmpgrg7u — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1493 TERM-195 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1036 CLAIM-169 CLAIM-680 CLAIM-762 CLAIM-1352 LIT-3279 LIT-3287 LIT-3304 TERM-185 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1423: A new value is a newly consequential distinction
@@ -141,6 +141,6 @@ conventional learning model might assume a fixed state space and learn a
 reward function over it. That can characterize revaluation. But refinement
 and domain expansion involve learning the structure of the evaluative space
 itself." Revaluation is this claim's reweighting, refinement and domain
-expansion its new evaluative distinction. A's [TERM-tmpgrg7u](../terms.d/TERM-tmpgrg7u.md) (taste) and [CLAIM-tmpy0xlu](CLAIM-tmpy0xlu.md) (wants
+expansion its new evaluative distinction. A's [TERM-195](../terms.d/TERM-195.md) (taste) and [CLAIM-1493](CLAIM-1493.md) (wants
 formed by positive appraisal of an unsought encounter) build on it, and
-[LEAD-tmptlfes](../leads.d/LEAD-tmptlfes.md) would test it for taste. A's voice; the claim is unchanged.
+[LEAD-324](../leads.d/LEAD-324.md) would test it for taste. A's voice; the claim is unchanged.

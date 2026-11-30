@@ -6,11 +6,16 @@
 
 **Emotion and affect** — emotions, feelings and affect — what they are, their bodily and neural basis (including the homeostatic and interoceptive states feelings are said to report), their role in decision, memory and behaviour, and whether they ground consciousness (group: philosophy; ADR-014).
 
-4 of 127 SYNTHESIS documents. Back to the [full index](../README.md).
+9 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md) v2 | Corporations can bear affect without experience |  | Proposed |
+| [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md) v3 | Corporations can bear affect without experience |  | Proposed |
 | [SYNTHESIS-020](../../../record/syntheses.d/SYNTHESIS-020.md) | Organizational valence is a negotiated potential |  | Proposed |
-| [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v2 | Organizational affect: three accounts on valence | The account of the organizational-affect line, over the accounts of its three parts: the potential account of valence and its tests ([SYNTHESIS-020](../../../record/syntheses.d/SYNTHESIS-020.md)), corporate affect and responsibility ([SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md)), and feeling and access ([SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md)). They meet at [CLAIM-440](../../../record/claims.d/CLAIM-440.md), which rests on [CLAIM-039](../../../record/claims.d/CLAIM-039.md) and on which [CLAIM-439](../../../record/claims.d/CLAIM-439.md) rests. No link between the parts that the record does not state passed [ADR-075](../../../record/decisions.d/ADR-075.md)'s test, so the account adds nothing of its own; its standing is its components'. | Proposed |
+| [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v3 | Organizational affect: seven parts on one root |  | Proposed |
 | [SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md) v2 | Being felt is held apart from being functional |  | Proposed |
+| [SYNTHESIS-129](../../../record/syntheses.d/SYNTHESIS-129.md) | Pleasantness, positive appraisal and taste |  | Proposed |
+| [SYNTHESIS-130](../../../record/syntheses.d/SYNTHESIS-130.md) | Curation is affective communication in feeds |  | Proposed |
+| [SYNTHESIS-131](../../../record/syntheses.d/SYNTHESIS-131.md) | Affect is conditioned on the level that bears it |  | Proposed |
+| [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md) | Affective selection shapes what a whole knows |  | Proposed |
+| [SYNTHESIS-133](../../../record/syntheses.d/SYNTHESIS-133.md) | Capture and addiction as precedence regimes |  | Proposed |

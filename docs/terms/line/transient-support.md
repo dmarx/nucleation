@@ -6,8 +6,8 @@
 
 **Withdrawing transient support** — when support that establishes or sustains a party can be withdrawn without its decline — supplied upkeep that never becomes optional, supply that does the party's work and lowers the capacity it keeps, a savings buffer as a stock of time, dependency against division of labour by who supplies, and independence from what founded an organization against independence from what feeds it; split from readiness (ADR-087).
 
-0 of 191 TERM documents. Back to the [full index](../README.md).
+1 of 209 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [TERM-198](../../../record/terms.d/TERM-198.md) | affective nucleation | A22 §10 of the exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28), on the owner's U12, which asked for the record's framework applied to a multiscale hub-and-spoke network with influential nodes as curators: "I would provisionally call this affective nucleation." A24 §10, after the owner's U13 doubted the distinctions, kept it as "Potentially useful, but requires evidence of organizational formation beyond persistent affective mobilization", and A28 §2 set it beside memetic reproduction and affective mobilization as three outcomes of circulation. The record holds the memetic form ([CLAIM-1218](../../../record/claims.d/CLAIM-1218.md), [CLAIM-1275](../../../record/claims.d/CLAIM-1275.md), [CLAIM-1310](../../../record/claims.d/CLAIM-1310.md)) and no term for the affective one. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call. | Proposed |

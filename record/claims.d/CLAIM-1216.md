@@ -106,7 +106,7 @@ formation of a reciprocally maintained contract."
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U3–A5
 
-<!-- inactive-ok-file: CLAIM-1237 CLAIM-tmpe8jb6 CLAIM-tmpf63mn — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1237 CLAIM-1528 CLAIM-1530 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Two applications, in A's voice. A3 §7: through repeated exchange each
 side stops maintaining what the other reliably supplies, so "The
@@ -115,5 +115,5 @@ has ceased to maintain", "almost exactly" this claim, with [CLAIM-1237](CLAIM-12
 the bargaining cost. A5 §5: a reviewer's workflow presupposes the
 author's upstream assurance, and "the implicit contract can be violated
 without any formal rule changing" when LLMs change production
-([CLAIM-tmpe8jb6](CLAIM-tmpe8jb6.md), on the owner's [CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)). Both apply the claim as
+([CLAIM-1528](CLAIM-1528.md), on the owner's [CLAIM-1530](CLAIM-1530.md)). Both apply the claim as
 stated.

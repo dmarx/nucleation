@@ -69,7 +69,7 @@ history:
   note: >-
     A dated note: A22 §7 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) gives the pursuit-side form of
-    the claim, filed as CLAIM-tmpojysa. No other change.
+    the claim, filed as CLAIM-1567. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -124,7 +124,7 @@ works:
 <!-- inactive-ok-file: ARG-064 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-tmpojysa CLAIM-tmpoj45s — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1567 CLAIM-1566 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-445: Protective regimes become self-maintaining
 
@@ -307,11 +307,11 @@ claim, "regulatory arrangements whose interventions transform the
 conditions that subsequently justify their continuation", and proposes "a
 related organizational form: A regulatory process can acquire practical
 indispensability partly through its own consequences for the organization
-requiring regulation" ([CLAIM-tmpojysa](CLAIM-tmpojysa.md), A's). It is this claim's "threat
+requiring regulation" ([CLAIM-1567](CLAIM-1567.md), A's). It is this claim's "threat
 environment" clause with pursuit in place of protection: the activity
 raises the demand it relieves. That is an analogy, not evidence for this
 claim; the new claim's defeater includes the objection that it adds nothing
 to this one. A31 of the exchange "Explain Questions Answer Game" (same day)
 makes the family explicit, anxiety beside addiction, as "a productive
 generalization" of this claim; that is filed from the other exchange. The
-account of addiction it belongs to is [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md).
+account of addiction it belongs to is [CLAIM-1566](CLAIM-1566.md).

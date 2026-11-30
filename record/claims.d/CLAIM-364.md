@@ -96,7 +96,7 @@ complements:
 <!-- inactive-ok-file: THEORY-040 THEORY-142 CLAIM-162 CLAIM-362 CLAIM-358 — Proposed; the objection's grounds and the claims it bears on, open -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the set-aside claim whose manipulation defeater this repeats -->
 <!-- inactive-ok-file: ARG-030 — Proposed; the argument this claim's support verdict moved to, which it undercuts -->
-<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpjc252 CLAIM-tmp4hu4p — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1559 CLAIM-1564 CLAIM-1557 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-364: Silenced and negotiating processes look alike
 
@@ -262,11 +262,11 @@ already the substance of CLAIM-364 … What our recent discussion adds is a
 mechanism through which silencing can become learned, self-maintaining and
 eventually constitutive of the organization's epistemic repertoire." That
 is right. The mechanism is the selection of what members say by its
-consequences ([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)) and the transformation of their concerns
-([CLAIM-tmpjc252](CLAIM-tmpjc252.md)). It supports the counter's premise that processes can be
+consequences ([CLAIM-1559](CLAIM-1559.md)) and the transformation of their concerns
+([CLAIM-1564](CLAIM-1564.md)). It supports the counter's premise that processes can be
 conditioned never to object, and says how; the counter's point, that the two
 look alike until intervention, dissent or history, is unchanged. A20 §1's
 "the disappearance of friction is not evidence that the sources of friction
 have been reconciled" is the same point. A20 §7 adds that the visible cost
-of coordination cannot tell them apart either ([CLAIM-tmp4hu4p](CLAIM-tmp4hu4p.md)), and A20
-§19's experiment would separate them by perturbation ([LEAD-tmpnxe59](../leads.d/LEAD-tmpnxe59.md)).
+of coordination cannot tell them apart either ([CLAIM-1557](CLAIM-1557.md)), and A20
+§19's experiment would separate them by perturbation ([LEAD-332](../leads.d/LEAD-332.md)).

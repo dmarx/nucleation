@@ -146,13 +146,13 @@ A21 §5 proposes "A minimal dynamical model of axiological nucleation" ([CASE-43
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §2
 
-<!-- inactive-ok-file: CLAIM-tmphyfuk — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1507 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 proposes making this model's forcing endogenous to a network of feeds,
 m_i(t) = r_i p_i(M, t), so that the feed dynamics fix the forcing and the
 fold the response, and draws the consequence that virality does not measure
-what a seed nucleates. Filed as A's [CLAIM-tmphyfuk](CLAIM-tmphyfuk.md), which rests on this
+what a seed nucleates. Filed as A's [CLAIM-1507](CLAIM-1507.md), which rests on this
 claim and leaves untouched its point that the model "expresses the
 environment's receptivity but not which organization a seed nucleates". The
 same fold is the assistant's reading of A31's reinforcement model of
-addiction ([CLAIM-tmprmqsf](CLAIM-tmprmqsf.md)).
+addiction ([CLAIM-1513](CLAIM-1513.md)).

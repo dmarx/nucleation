@@ -6,7 +6,7 @@
 
 **Specified** — says what would be done and what result would count for and against what it advances, in the lead or in the CASE it is designed in.
 
-78 of 320 LEAD documents. Back to the [full index](../README.md).
+78 of 335 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

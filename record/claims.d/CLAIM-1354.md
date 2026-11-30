@@ -95,4 +95,4 @@ conjectures, held as such. The delusion is the illumination held as proved.
 ## Note of 2026-11-27: the SEP entries on delusion, deception and self-deception, read
 
 
-Bortolotti's entry ([NOTE-tmpfar7p](../notes.d/NOTE-tmpfar7p.md)) supports the "refused" branch by analogy. On Coltheart, Menzies and Sutton's maintenance account, undermining information "does not present itself as disconfirming evidence to the person with the delusion". For the "counterfeited" branch, McKay's bias "towards explanatory adequacy", accepting what fits the data despite a low prior, is what an outside source of apparent fit would feed. That mapping is the assistant's, not the entry's.
+Bortolotti's entry ([NOTE-2432](../notes.d/NOTE-2432.md)) supports the "refused" branch by analogy. On Coltheart, Menzies and Sutton's maintenance account, undermining information "does not present itself as disconfirming evidence to the person with the delusion". For the "counterfeited" branch, McKay's bias "towards explanatory adequacy", accepting what fits the data despite a low prior, is what an outside source of apparent fit would feed. That mapping is the assistant's, not the entry's.
