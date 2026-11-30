@@ -41,11 +41,11 @@ summary: >-
   independent versus dependent assurance", is [CLAIM-342](CLAIM-342.md)'s, evidence that
   does not pass through the interpretation it tests, applied to AI review
   of AI output; the record's gamed-evaluator thread holds the wider
-  structure ([CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  structure ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpf63mn — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-tmpcv6i6 CLAIM-1087 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1393 CLAIM-1087 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmp8cmnk: Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it
 

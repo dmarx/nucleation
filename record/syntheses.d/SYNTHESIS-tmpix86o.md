@@ -43,9 +43,9 @@ integrates:
 - CLAIM-1349
 - CLAIM-1348
 - CLAIM-1347
-- CLAIM-tmpaqezl
-- CLAIM-tmps1h34
-- CLAIM-tmp85bhw
+- CLAIM-1386
+- CLAIM-1437
+- CLAIM-1376
 - CLAIM-tmphxx78
 - CLAIM-tmpfy74l
 - CLAIM-tmpofhrc
@@ -67,7 +67,7 @@ bears_on:
 - QUESTION-053
 - QUESTION-tmpvka10
 ---
-<!-- inactive-ok-file: ARG-tmpbdypt CASE-tmpl7s4k CLAIM-1347 CLAIM-1348 CLAIM-1349 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-tmp3ytl6 CLAIM-tmp4qs11 CLAIM-tmp7i837 CLAIM-tmp85bhw CLAIM-tmpa4257 CLAIM-tmpe8c0w CLAIM-tmpfy74l CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpofhrc CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptjo0d SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-021 SYNTHESIS-022 TERM-tmpu7s9n THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-tmpbdypt CASE-tmpl7s4k CLAIM-1347 CLAIM-1348 CLAIM-1349 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-tmp3ytl6 CLAIM-tmp4qs11 CLAIM-tmp7i837 CLAIM-1376 CLAIM-tmpa4257 CLAIM-tmpe8c0w CLAIM-tmpfy74l CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpofhrc CLAIM-1437 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptjo0d SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-021 SYNTHESIS-022 TERM-tmpu7s9n THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-tmpix86o: Affect is conditioned on the level that bears it
 
@@ -92,9 +92,9 @@ spans claim and grant ([CLAIM-1348](../claims.d/CLAIM-1348.md)); on C it names n
 distinct quantities [CLAIM-527](../claims.d/CLAIM-527.md) separates ([CLAIM-1347](../claims.d/CLAIM-1347.md)). The owner's two
 proposals reorganize these. On D, readiness is affect and the claim to
 precedence is the emotion, which communicates affect to whatever grants or
-withholds it ([CLAIM-tmps1h34](../claims.d/CLAIM-tmps1h34.md)). On E, claimed and granted readiness are one
-kind at two levels ([CLAIM-tmp85bhw](../claims.d/CLAIM-tmp85bhw.md)), on the owner's reading of Frijda's
-action readiness as subthreshold potentiation ([CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)). Nothing in
+withholds it ([CLAIM-1437](../claims.d/CLAIM-1437.md)). On E, claimed and granted readiness are one
+kind at two levels ([CLAIM-1376](../claims.d/CLAIM-1376.md)), on the owner's reading of Frijda's
+action readiness as subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md)). Nothing in
 the filing chooses among them ([QUESTION-544](../questions.d/QUESTION-544.md), note of 2026-11-28).
 
 **Whatever it is, its attribution names a level.** The owner's thesis is
@@ -153,7 +153,7 @@ hungry; inter-level communication translates concern-relative significance
 between repertoires, and its fidelity is what of the originating concern
 becomes consequential, not whether the receiver reproduces it
 ([CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md)). That fits E's recursion, in which what is granted at one
-level becomes a claim at the next ([CLAIM-tmp85bhw](../claims.d/CLAIM-tmp85bhw.md), note of 2026-11-28). A
+level becomes a claim at the next ([CLAIM-1376](../claims.d/CLAIM-1376.md), note of 2026-11-28). A
 names the two ends of the relation constituent and compositional affect,
 one relation seen from either side rather than two kinds of affect
 ([TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)). Three consequences follow in A's development. A composite's

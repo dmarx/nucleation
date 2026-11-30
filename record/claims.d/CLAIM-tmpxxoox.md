@@ -22,7 +22,7 @@ rests_on:
 - CLAIM-tmpf63mn
 complements:
 - CLAIM-1288
-- CLAIM-tmpcv6i6
+- CLAIM-1393
 - CLAIM-tmple6cc
 uses:
 - TERM-tmpvccfp
@@ -46,11 +46,11 @@ summary: >-
   crowding is [CLAIM-1288](CLAIM-1288.md)'s structure, reactive work consuming a shared
   budget's transformative share; generative favouritism is the record's
   gamed-evaluator structure with the producer as optimizer
-  ([CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpf63mn DISTINCTION-tmprzhyk — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1288 CLAIM-tmpcv6i6 CLAIM-tmpzml5c — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1288 CLAIM-1393 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpxxoox: Displaced quality assurance crowds out the higher-order curation the same reviewers were to do
 
@@ -81,11 +81,11 @@ applicable QA requirements."
 - **[CLAIM-1288](CLAIM-1288.md)**: reactive work and transformative engineering on one
   budget, the reactive taking precedence. Here assurance is the reactive
   work and curation the part consumed.
-- **[CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)**: what is selected against a bounded evaluator's
+- **[CLAIM-1393](CLAIM-1393.md)**: what is selected against a bounded evaluator's
   verdicts acquires its cheap signals. Generative favouritism is that,
   with producers optimizing against curators (A9 §8: researchers to
   conference criteria, publishers to recommenders, websites to search
-  engines), which the record holds for search in [CLAIM-tmpzml5c](CLAIM-tmpzml5c.md).
+  engines), which the record holds for search in [CLAIM-1458](CLAIM-1458.md).
 
 ## Note of 2026-11-28: the lead's reconciliation of the filing's sections
 

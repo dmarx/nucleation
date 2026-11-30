@@ -323,7 +323,7 @@ compete, which [CLAIM-468](../claims.d/CLAIM-468.md) presses against it.
 
 ## Note of 2026-11-29: what holds it back
 
-The nonvacuity condition is disputed by the owner's [CLAIM-tmphyvh3](../claims.d/CLAIM-tmphyvh3.md), which
+The nonvacuity condition is disputed by the owner's [CLAIM-1411](../claims.d/CLAIM-1411.md), which
 reads a window with no contested pair as leaving valence unobserved, not
 undefined, wherever the rankings disagree on a pair the window did not
 present; which reading the definition takes is the owner's choice, not yet

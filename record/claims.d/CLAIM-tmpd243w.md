@@ -32,7 +32,7 @@ line:
 - organizational-affect
 - pragmatic-transport
 complements:
-- CLAIM-tmps1h34
+- CLAIM-1437
 grounds:
 - THEORY-1286
 bears_on:
@@ -45,10 +45,10 @@ summary: >-
   salient to the receiver. It develops the receiver's capacity for that
   kind of salience"; "The propagation of taste can increase affective
   differentiation rather than affective convergence." A20 §12 offers it as
-  "productive pressure" on [CLAIM-tmps1h34](CLAIM-tmps1h34.md) (which A cites by its code on main). The wording is A's (ChatGPT, in the exchange "Explain
+  "productive pressure" on [CLAIM-1437](CLAIM-1437.md) (which A cites by its code on main). The wording is A's (ChatGPT, in the exchange "Explain
   Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp8kk5p CLAIM-tmps1h34 THEORY-126 THEORY-1286 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp8kk5p CLAIM-1437 THEORY-126 THEORY-1286 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpd243w: Affective communication can reshape how the receiver appraises, not only what it pursues
 
@@ -87,7 +87,7 @@ an evaluative capability.
 
 ## How it stands to the record
 
-- [CLAIM-tmps1h34](CLAIM-tmps1h34.md) (the owner's, 2026-11-26; Proposed, alternative D of
+- [CLAIM-1437](CLAIM-1437.md) (the owner's, 2026-11-26; Proposed, alternative D of
   [QUESTION-544](../questions.d/QUESTION-544.md)) makes an emotion the communication of affect as a claim
   to precedence. This claim says a claim can seek more than present
   precedence. A20 notes it builds on that alternative "rather than

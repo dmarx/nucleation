@@ -31,7 +31,7 @@ line:
 rests_on:
 - CLAIM-437
 complements:
-- CLAIM-tmp85bhw
+- CLAIM-1376
 - CLAIM-060
 bears_on:
 - QUESTION-544
@@ -45,14 +45,14 @@ summary: >-
   thesis is the owner's; the statement's wording and the five conditions
   are A's (A7 §1, §10; A9 §1). The record held perspective-relative
   valence within a negotiation ([CLAIM-437](CLAIM-437.md)) and claim and grant as two
-  levels of one kind ([CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)), and the non-entailment for success
+  levels of one kind ([CLAIM-1376](CLAIM-1376.md)), and the non-entailment for success
   and well-being ([CLAIM-060](CLAIM-060.md)), but no claim that affect is indexed to a
   level and not inherited across levels. The wording is A's (ChatGPT, in
   the exchange "Hyper Palatable Foods Explained"); adopting it is the
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-tmp85bhw CLAIM-tmps1h34 CLAIM-661 — Proposed; the held entries this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-1376 CLAIM-1437 CLAIM-661 — Proposed; the held entries this claim is set beside -->
 <!-- inactive-ok-file: CLAIM-tmpfy74l TERM-tmpu7s9n CLAIM-tmp7i837 CLAIM-tmptjo0d — filed from the same exchange, Proposed -->
 
 # CLAIM-tmphxx78: Affect is level-conditional
@@ -96,7 +96,7 @@ case for self-governance).
   level part of the index: the composite and its constituents need not
   share concerns, repertoire or horizon, and the composite need not be one
   of the parties to the constituents' negotiation.
-- **To [CLAIM-tmp85bhw](CLAIM-tmp85bhw.md).** Alternative E reads claim and grant as one kind at
+- **To [CLAIM-1376](CLAIM-1376.md).** Alternative E reads claim and grant as one kind at
   two levels. This claim says what the level fixes, and that what is
   granted at one level need not carry the lower level's affect up with it.
 - **To [CLAIM-060](CLAIM-060.md).** That claim is about success and well-being across
@@ -113,7 +113,7 @@ case for self-governance).
   [CLAIM-tmp7i837](CLAIM-tmp7i837.md) (composite affect is not the aggregate), with
   [TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md) for the vocabulary.
 - **Which answer to [QUESTION-544](../questions.d/QUESTION-544.md) is right.** The claim holds on D
-  ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)) and on E; on C, "affect names no single kind", it would
+  ([CLAIM-1437](CLAIM-1437.md)) and on E; on C, "affect names no single kind", it would
   have to be stated for each kind.
 
 ## Note of 2026-11-29: what holds it back
@@ -121,7 +121,7 @@ case for self-governance).
 It is the owner's thesis and six claims rest on it, but it rests on
 [CLAIM-437](CLAIM-437.md), which is held by [CLAIM-440](CLAIM-440.md)'s unanswered objections
 ([CLAIM-441](CLAIM-441.md), [CLAIM-468](CLAIM-468.md)). The sense of affect it indexes to a level is
-that of [QUESTION-544](../questions.d/QUESTION-544.md)'s alternatives D and E ([CLAIM-tmps1h34](CLAIM-tmps1h34.md),
-[CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)), neither held. It goes Active when [CLAIM-437](CLAIM-437.md) does, or
+that of [QUESTION-544](../questions.d/QUESTION-544.md)'s alternatives D and E ([CLAIM-1437](CLAIM-1437.md),
+[CLAIM-1376](CLAIM-1376.md)), neither held. It goes Active when [CLAIM-437](CLAIM-437.md) does, or
 when one of D or E is held and [CLAIM-437](CLAIM-437.md) is shown to be only a
 comparison.

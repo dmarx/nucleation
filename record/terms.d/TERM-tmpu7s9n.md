@@ -24,14 +24,14 @@ summary: >-
   attribution", constituent and compositional affect. The job it does: it
   lets [CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md) and [CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md) say which level a state belongs
   to without implying two kinds of affect, as alternative E
-  ([CLAIM-tmp85bhw](../claims.d/CLAIM-tmp85bhw.md)) reads claim and grant as two levels of one kind. One
+  ([CLAIM-1376](../claims.d/CLAIM-1376.md)) reads claim and grant as two levels of one kind. One
   term, because the two words name one relation seen from either end. The
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmphxx78 CLAIM-tmp7i837 CLAIM-tmptjo0d CLAIM-tmpfy74l — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-tmp85bhw — Proposed; alternative E, set beside this term -->
+<!-- inactive-ok-file: CLAIM-1376 — Proposed; alternative E, set beside this term -->
 
 # TERM-tmpu7s9n: compositional affect
 

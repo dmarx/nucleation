@@ -106,4 +106,4 @@ A5 §7 (ChatGPT, 2026-11-28) cites this claim correctly, burn-rate alerting as "
 
 ## Note of 2026-11-29: what holds it back
 
-Its ground, the SRE workbook's Alerting on SLOs ([LIT-3216](../literature.d/LIT-3216.md)), is Deferred and no NOTE reads it, so how burn-rate alerting ranks discrepancies in practice rests on a table checked but not on a reading. Nothing in the record argues from the claim yet: [CLAIM-tmpy0xlu](CLAIM-tmpy0xlu.md) complements it, and [CLAIM-tmps1h34](CLAIM-tmps1h34.md) and [CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md) cite it as an example.
+Its ground, the SRE workbook's Alerting on SLOs ([LIT-3216](../literature.d/LIT-3216.md)), is Deferred and no NOTE reads it, so how burn-rate alerting ranks discrepancies in practice rests on a table checked but not on a reading. Nothing in the record argues from the claim yet: [CLAIM-tmpy0xlu](CLAIM-tmpy0xlu.md) complements it, and [CLAIM-1437](CLAIM-1437.md) and [CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md) cite it as an example.

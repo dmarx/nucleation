@@ -28,12 +28,12 @@ line:
 - organizational-affect
 - distributed-agency
 rests_on:
-- CLAIM-tmps1h34
+- CLAIM-1437
 bears_on:
 - QUESTION-544
 summary: >-
   A20 §1 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), answering the owner's U11, on [CLAIM-tmps1h34](CLAIM-tmps1h34.md) (which A cites by its code on main): "A recommendation, under this
+  2026-11-28), answering the owner's U11, on [CLAIM-1437](CLAIM-1437.md) (which A cites by its code on main): "A recommendation, under this
   interpretation, is not merely a descriptive proposition about the
   recommended object. It is an attempt to make a perspective-relative
   appraisal consequential beyond the perspective that generated it." The
@@ -42,7 +42,7 @@ summary: >-
 uses:
 - TERM-tmpecif9
 ---
-<!-- inactive-ok-file: CLAIM-442 CLAIM-tmpjc2cq CLAIM-tmps1h34 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-442 CLAIM-tmpjc2cq CLAIM-1437 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmptme3r: A recommendation is a claim to preferential consumption
 
@@ -65,7 +65,7 @@ is emotional under this account, but the overlap is substantial."
 
 ## How it stands to the record
 
-It rests on [CLAIM-tmps1h34](CLAIM-tmps1h34.md), alternative D of the open [QUESTION-544](../questions.d/QUESTION-544.md), and
+It rests on [CLAIM-1437](CLAIM-1437.md), alternative D of the open [QUESTION-544](../questions.d/QUESTION-544.md), and
 falls with it. [CLAIM-442](CLAIM-442.md)'s claim–grant gap is where curatorial influence
 lives: a recommendation claims, and its receivers grant. [CLAIM-tmpjc2cq](CLAIM-tmpjc2cq.md) is the
 pathology where the grant runs one way.
@@ -73,7 +73,7 @@ pathology where the grant runs one way.
 ## Note of 2026-11-29: what holds it back
 
 
-It rests on [CLAIM-tmps1h34](CLAIM-tmps1h34.md), which is alternative D of the Open
+It rests on [CLAIM-1437](CLAIM-1437.md), which is alternative D of the Open
 [QUESTION-544](../questions.d/QUESTION-544.md) and still Proposed, and no entry argues from it. Its defeat
 condition's first horn, a ranking computed from others' behaviour alone
 with the same uptake and effects as an appraisal-bearing recommendation, is

@@ -36,11 +36,11 @@ summary: >-
   effective curation, compound failure, curatorial capture. The capture
   side is the record's account of a governing metric with unbounded
   authority ([CLAIM-1334](CLAIM-1334.md)) and of paperclip-style jurisdiction
-  ([CLAIM-tmpzml5c](CLAIM-tmpzml5c.md)); the saturation side is [CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  ([CLAIM-1458](CLAIM-1458.md)); the saturation side is [CLAIM-tmpkkn1e](CLAIM-tmpkkn1e.md). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd CLAIM-tmpkkn1e — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1334 CLAIM-tmpzml5c — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1334 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpksnxi: Curatorial capacity and the alignment of its objective fail independently
 

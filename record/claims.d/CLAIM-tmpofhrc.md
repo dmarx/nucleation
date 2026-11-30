@@ -14,7 +14,7 @@ role: thesis
 warrant: interpretive
 defeated_if: >-
   An argument that a signal acted on without experience is not a
-  communication in the thin sense CLAIM-tmps1h34 gives the word, a signal
+  communication in the thin sense CLAIM-1437 gives the word, a signal
   whose function is to obtain authority from processes able to grant it,
   but only a causal influence, so that the claim holds of causation and
   says nothing about affective communication; or evidence that the
@@ -32,7 +32,7 @@ line:
 rests_on:
 - CLAIM-039
 complements:
-- CLAIM-tmps1h34
+- CLAIM-1437
 - CLAIM-439
 bears_on:
 - QUESTION-544
@@ -43,18 +43,18 @@ summary: >-
   be consequential without it being conscious. consider automatic reflex
   response". A3 agreed ("physiological signal" for the owner's "anatomical
   message") and A5 §1 carried the point to the record's alternative D for
-  [QUESTION-544](../questions.d/QUESTION-544.md) ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)): "the grantor need not be a conscious
+  [QUESTION-544](../questions.d/QUESTION-544.md) ([CLAIM-1437](CLAIM-1437.md)): "the grantor need not be a conscious
   subject"; A5 §8's first candidate states it. The observation is the
   owner's; its extension to affective communication and the statement are
   A's. The record held affect without experience ([CLAIM-039](CLAIM-039.md)), unfelt
   valence ([CLAIM-439](CLAIM-439.md)) and an internal addressee for emotion
-  ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)), but not that the communication itself, and its grant,
+  ([CLAIM-1437](CLAIM-1437.md)), but not that the communication itself, and its grant,
   need no experience at either end. The wording is A's (ChatGPT, in the
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmps1h34 CLAIM-439 — Proposed; the held entries this claim rests on or is set beside -->
+<!-- inactive-ok-file: CLAIM-1437 CLAIM-439 — Proposed; the held entries this claim rests on or is set beside -->
 <!-- inactive-ok-file: CASE-tmpl7s4k — filed from the same exchange, Proposed -->
 
 # CLAIM-tmpofhrc: Affective communication can be consequential without phenomenal uptake
@@ -85,7 +85,7 @@ its originating perspective or its receiving organization."
 ## Why it is not already held
 
 [CLAIM-039](CLAIM-039.md) says affective states can be had without experience; [CLAIM-439](CLAIM-439.md)
-says when valence is felt; [CLAIM-tmps1h34](CLAIM-tmps1h34.md) says the addressee of an
+says when valence is felt; [CLAIM-1437](CLAIM-1437.md) says the addressee of an
 emotion may be internal. None says that the communicative act and its
 grant, which D makes the emotion, can run with no experience at either
 end. On D that is a consequence worth stating: an unfelt emotion.

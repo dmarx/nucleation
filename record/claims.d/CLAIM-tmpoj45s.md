@@ -66,7 +66,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-tmpxp9gg CLAIM-tmpsyvwo CLAIM-tmphxx78 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-tmp4l9z2 CLAIM-tmpa4257 CLAIM-tmpojysa CLAIM-tmp29zzn CLAIM-tmphf51l CLAIM-tmpsjgyu DISTINCTION-tmpvs0xa CLAIM-tmps1h34 LIT-tmps5ukb LIT-tmpl638m LIT-tmp9h8py — Proposed, Open or Deferred; filed in the filing of 2026-11-28 or held and Proposed -->
+<!-- inactive-ok-file: TERM-tmpxp9gg CLAIM-tmpsyvwo CLAIM-tmphxx78 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-tmp4l9z2 CLAIM-tmpa4257 CLAIM-tmpojysa CLAIM-tmp29zzn CLAIM-tmphf51l CLAIM-tmpsjgyu DISTINCTION-tmpvs0xa CLAIM-1437 LIT-tmps5ukb LIT-tmpl638m LIT-tmp9h8py — Proposed, Open or Deferred; filed in the filing of 2026-11-28 or held and Proposed -->
 <!-- inactive-ok-file: CLAIM-433 CLAIM-437 CLAIM-438 CLAIM-442 CLAIM-1303 THEORY-893 THEORY-895 — Proposed; the held neighbours -->
 
 # CLAIM-tmpoj45s: Behavioral addiction is an affective regime that reproduces the conditions of its own precedence
@@ -122,7 +122,7 @@ outside influence.
   composite-level significance and practical authority". That is
   [CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md) (capture of precedence without falsifying the outweighed
   signals) and [CLAIM-tmpa4257](CLAIM-tmpa4257.md) (uptake is not grant), and it qualifies the
-  reading of [CLAIM-tmps1h34](CLAIM-tmps1h34.md) on which an emotion's fault is to misreport: in
+  reading of [CLAIM-1437](CLAIM-1437.md) on which an emotion's fault is to misreport: in
   this case the report is true and the grant is the fault.
 - **Governance learning** (§9). With [CLAIM-1303](CLAIM-1303.md), "what becomes habitual
   may not merely be an action but an allocation of control", and with

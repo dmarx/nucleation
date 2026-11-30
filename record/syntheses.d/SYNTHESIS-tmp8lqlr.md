@@ -80,7 +80,7 @@ bears_on:
 - QUESTION-053
 - QUESTION-063
 ---
-<!-- inactive-ok-file: ARG-088 CLAIM-1196 CLAIM-1227 CLAIM-1271 CLAIM-1286 CLAIM-437 CLAIM-656 CLAIM-tmp4u58c CLAIM-tmp5s1lk CLAIM-tmp6svtt CLAIM-tmp77yy6 CLAIM-tmp8kk5p CLAIM-tmp9zssv CLAIM-tmpa6dyf CLAIM-tmpcv6i6 CLAIM-tmpd243w CLAIM-tmpdfttz CLAIM-tmpe432a CLAIM-tmpg35rg CLAIM-tmpgcb2f CLAIM-tmphw13u CLAIM-tmpjc2cq CLAIM-tmpkgpxo CLAIM-tmplbobh CLAIM-tmpn31zc CLAIM-tmpnc0v3 CLAIM-tmpo4y10 CLAIM-tmpod76p CLAIM-tmpotbk7 CLAIM-tmppiv05 CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmptkgd9 CLAIM-tmptme3r CLAIM-tmptpeh3 CLAIM-tmpwrata DISTINCTION-tmp6mbx8 DISTINCTION-tmprzhyk DISTINCTION-tmpz91qv SYNTHESIS-017 SYNTHESIS-021 SYNTHESIS-126 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmpix86o TERM-tmp366sr TERM-tmpecif9 TERM-tmpjilth TERM-tmpurpwk THEORY-1286 THEORY-887 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-088 CLAIM-1196 CLAIM-1227 CLAIM-1271 CLAIM-1286 CLAIM-437 CLAIM-656 CLAIM-tmp4u58c CLAIM-tmp5s1lk CLAIM-tmp6svtt CLAIM-tmp77yy6 CLAIM-tmp8kk5p CLAIM-tmp9zssv CLAIM-tmpa6dyf CLAIM-1393 CLAIM-tmpd243w CLAIM-tmpdfttz CLAIM-1398 CLAIM-tmpg35rg CLAIM-tmpgcb2f CLAIM-tmphw13u CLAIM-tmpjc2cq CLAIM-tmpkgpxo CLAIM-1424 CLAIM-tmpn31zc CLAIM-tmpnc0v3 CLAIM-tmpo4y10 CLAIM-tmpod76p CLAIM-1430 CLAIM-tmppiv05 CLAIM-1437 CLAIM-tmpsj0eu CLAIM-tmptkgd9 CLAIM-tmptme3r CLAIM-tmptpeh3 CLAIM-tmpwrata DISTINCTION-tmp6mbx8 DISTINCTION-tmprzhyk DISTINCTION-tmpz91qv SYNTHESIS-017 SYNTHESIS-021 SYNTHESIS-126 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmpix86o TERM-tmp366sr TERM-tmpecif9 TERM-tmpjilth TERM-tmpurpwk THEORY-1286 THEORY-887 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 <!-- inactive-ok-file: CLAIM-tmp9knk2 CLAIM-tmpksnxi CLAIM-tmpohvol CLAIM-tmpv5kyd — not in force; the curator-objective claims added at drafting -->
 
 # SYNTHESIS-tmp8lqlr: Curation is affective communication in feeds
@@ -109,7 +109,7 @@ inside a self a perspective can curate other perspectives' outputs, an
 internal attention economy ([CLAIM-tmp4u58c](../claims.d/CLAIM-tmp4u58c.md), on [CLAIM-1196](../claims.d/CLAIM-1196.md) and [CLAIM-437](../claims.d/CLAIM-437.md)).
 
 **What it communicates.** Read through the owner's alternative D, on which
-emotion is a claim communicating affect ([CLAIM-tmps1h34](../claims.d/CLAIM-tmps1h34.md), in
+emotion is a claim communicating affect ([CLAIM-1437](../claims.d/CLAIM-1437.md), in
 [SYNTHESIS-tmpix86o](SYNTHESIS-tmpix86o.md)), a recommendation is a claim to preferential
 consumption, an attempt to make a perspective-relative appraisal
 consequential beyond the perspective that made it ([CLAIM-tmptme3r](../claims.d/CLAIM-tmptme3r.md)). Its
@@ -131,7 +131,7 @@ festival keeps a curatorial identity through changes of staff
 **What can go wrong.** The asymmetry is the pathology: a curator shapes its
 receivers' evaluation downward while hearing them only through compressed
 behavioural proxies, which then justify its policy ([CLAIM-tmpjc2cq](../claims.d/CLAIM-tmpjc2cq.md)), the
-affective form of the reach [CLAIM-tmpotbk7](../claims.d/CLAIM-tmpotbk7.md) gives a system that shapes the
+affective form of the reach [CLAIM-1430](../claims.d/CLAIM-1430.md) gives a system that shapes the
 demand it measures. Applied to the journalism case the owner brought in, a news organization
 whose product is a curated representation that saves the reader's
 attention can be rewarded for acquiring that attention instead, so the
@@ -158,7 +158,7 @@ content likely to be met ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md); the f
 qualification, that the content likely to be met is an affective
 environment, and affect in the action-readiness sense also depends on how
 encounters potentiate activity, which a first model can hold fixed
-([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md), resting on [CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)). The model's results are these.
+([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md), resting on [CLAIM-1386](../claims.d/CLAIM-1386.md)). The model's results are these.
 A feed's coverage is its sampling rate over its arrival rate, so a
 better-connected position can see less of what reaches it
 ([CLAIM-tmptpeh3](../claims.d/CLAIM-tmptpeh3.md), checked). Curatorial favour compounds across scales and
@@ -190,13 +190,13 @@ keeps content and not how it came to be there, which is the owner's
 distinction from a record ([DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md), in [SYNTHESIS-017](SYNTHESIS-017.md)).
 
 **What governing feeds governs.** Selecting by cheap signals changes the
-encounters evaluators develop in ([CLAIM-tmp77yy6](../claims.d/CLAIM-tmp77yy6.md), on [CLAIM-tmpcv6i6](../claims.d/CLAIM-tmpcv6i6.md) and
-[CLAIM-tmplbobh](../claims.d/CLAIM-tmplbobh.md)), and selective circulation can turn informational absence
+encounters evaluators develop in ([CLAIM-tmp77yy6](../claims.d/CLAIM-tmp77yy6.md), on [CLAIM-1393](../claims.d/CLAIM-1393.md) and
+[CLAIM-1424](../claims.d/CLAIM-1424.md)), and selective circulation can turn informational absence
 into evaluative or affective absence, a community lacking the encounters
 through which a concern would become salient ([CLAIM-tmpa6dyf](../claims.d/CLAIM-tmpa6dyf.md), resting on
 [CLAIM-1286](../claims.d/CLAIM-1286.md) and [CLAIM-1271](../claims.d/CLAIM-1271.md)). So a platform governs affective organization by
 governing feed dynamics, without governing anyone's affect
-([CLAIM-tmphw13u](../claims.d/CLAIM-tmphw13u.md), resting on the owner's [CLAIM-tmpe432a](../claims.d/CLAIM-tmpe432a.md) and on
+([CLAIM-tmphw13u](../claims.d/CLAIM-tmphw13u.md), resting on the owner's [CLAIM-1398](../claims.d/CLAIM-1398.md) and on
 [CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md)), and curation takes part in forming what an organization is
 curious about, since the products of inquiry circulate through the same
 network ([CLAIM-tmp9zssv](../claims.d/CLAIM-tmp9zssv.md)).

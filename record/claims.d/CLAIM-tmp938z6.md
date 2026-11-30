@@ -25,8 +25,8 @@ line:
 - gamed-evaluators
 - transient-support
 rests_on:
-- CLAIM-tmp8wv3e
-- CLAIM-tmpf5onw
+- CLAIM-1382
+- CLAIM-1401
 summary: >-
   The assistant's (Claude, in this session), derived at the owner's
   request of 2026-11-29: "operationalize recommendations from that line

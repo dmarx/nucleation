@@ -37,11 +37,11 @@ summary: >-
   evidence ... curation can be understood as a form of distributed
   indexing." A states [CLAIM-307](CLAIM-307.md)'s search model correctly (m/(c+1)). The
   record held the split for categories ([CLAIM-307](CLAIM-307.md)), retention by observed
-  use ([CLAIM-tmp6tc1j](CLAIM-tmp6tc1j.md)) and [NOTE-1038](../notes.d/NOTE-1038.md)'s selective sharing of genuine
+  use ([CLAIM-1368](CLAIM-1368.md)) and [NOTE-1038](../notes.d/NOTE-1038.md)'s selective sharing of genuine
   evidence; not curation as the indexing that moves retrieval cost apart
   from evidence. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp6tc1j THEORY-887 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1368 THEORY-887 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpt51iu: Recirculation lowers retrieval cost without adding independent evidence
 
@@ -65,5 +65,5 @@ search term still falls. [THEORY-887](../theory.d/THEORY-887.md) is the route to
 (copies concentrated on well-connected nodes look like a majority).
 [NOTE-1038](../notes.d/NOTE-1038.md) (Weatherall, O'Connor and Bruner) shows selective propagation of
 genuine evidence misleading a public, a sharper case where every copy is true.
-[CLAIM-tmp6tc1j](CLAIM-tmp6tc1j.md) is the same loop inside a record: retrieval frequency produced
+[CLAIM-1368](CLAIM-1368.md) is the same loop inside a record: retrieval frequency produced
 by availability.
