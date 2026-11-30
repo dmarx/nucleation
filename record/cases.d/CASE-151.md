@@ -46,7 +46,6 @@ reported_in:
 - LIT-1425
 - NOTE-1095
 ---
-<!-- inactive-ok-file: CASE-405 — new, Proposed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: ARG-071 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-432 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->

@@ -113,3 +113,13 @@ From a record ([TERM-tmpcxbrk](TERM-tmpcxbrk.md)), by what each is responsible f
 [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). A29: "a record can be consumed as a feed, and a feed
 can be augmented with recordkeeping. Neither needs to be identified with the
 other."
+
+## Note of 2026-11-29: what holds it back
+
+
+It rivals [TERM-177](TERM-177.md), which is not Superseded, and [CLAIM-1302](../claims.d/CLAIM-1302.md), [CLAIM-1321](../claims.d/CLAIM-1321.md)
+and [CLAIM-1344](../claims.d/CLAIM-1344.md) still use [TERM-177](TERM-177.md)'s sense, in which a feed keeps why each
+item entered it ("A feed's memory is provenance, not cache"). The owner's
+U17 favours this term; the missing step is the ruling that supersedes
+[TERM-177](TERM-177.md) and restates those three claims in [TERM-tmpcxbrk](TERM-tmpcxbrk.md) where they need
+the why.

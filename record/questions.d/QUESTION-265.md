@@ -22,7 +22,7 @@ summary: >-
   construct and no claim joining them. The question asks which reading of
   the thesis survives.
 ---
-<!-- inactive-ok-file: CASE-405 CLAIM-1169 CLAIM-1136 — new, Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1169 CLAIM-1136 — new, Proposed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: THEORY-2216 CLAIM-431 CLAIM-432 — Proposed; the reading of Mulgan, 2026-11-22, and the claims it is set beside -->
 <!-- inactive-ok-file: CLAIM-271 THEORY-125 THEORY-131 THEORY-139 THEORY-147 THEORY-892 — Proposed; open, and cited as open: nothing here rests on its being settled -->
 <!-- inactive-ok-file: LIT-698 LIT-1429 LIT-1430 LIT-1431 LIT-1432 — Unavailable, no lawful full text; named for what its description or abstract says, not leaned on as read -->

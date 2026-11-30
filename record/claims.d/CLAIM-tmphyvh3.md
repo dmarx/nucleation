@@ -146,3 +146,10 @@ feeling, [QUESTION-059](../questions.d/QUESTION-059.md), then inherits that disp
 That valence can be read without a contest. Nor that every uncontested
 organization has valence: one with no standing structure of authority may
 have none to observe.
+
+## Note of 2026-11-29: what holds it back
+
+Adopting it is the owner's choice and is not made: it would revise
+[TERM-076](../terms.d/TERM-076.md)'s nonvacuity condition into its two readings, observation and
+existence, and [CLAIM-440](CLAIM-440.md)'s consequence 1 with it, and write the concession
+into both. Until then it uses a term whose definition it contradicts.

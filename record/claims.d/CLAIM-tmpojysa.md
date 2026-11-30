@@ -49,7 +49,7 @@ summary: >-
   ([LIT-tmpl638m](../literature.d/LIT-tmpl638m.md), unread). The wording is A's (ChatGPT, in the exchange
   "Hyper Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-445 CLAIM-446 CLAIM-tmpsjgyu LIT-tmpl638m — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-445 CLAIM-tmpsjgyu LIT-tmpl638m — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-tmpojysa: An activity can make itself indispensable by producing the demand it relieves
 

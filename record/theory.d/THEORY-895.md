@@ -184,3 +184,7 @@ dissociation of wanting from liking, which [THEORY-893](THEORY-893.md) holds mor
 Robinson and Berridge's 2025 review, cited in A31 of the exchange "Explain
 Questions Answer Game" for the behavioural case, is registered as
 [LIT-tmpms080](../literature.d/LIT-tmpms080.md) and not read.
+
+## Note of 2026-11-29: what holds it back
+
+Sensitization is still held only through its authors' review ([NOTE-1109](../notes.d/NOTE-1109.md)); no primary study the record reads shows a lasting, context-gated rise in cue-triggered pursuit after intermittent exposure with taste reactivity flat, or PET-measured cue-triggered dopamine release tracking craving with hedonic ratings flat. The 2025 review A31 cites ([LIT-tmpms080](../literature.d/LIT-tmpms080.md)) is registered and unread, and the behavioural extension A22 draws on has no prospective study on the record.

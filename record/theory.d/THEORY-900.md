@@ -40,7 +40,6 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and reading this bears on, named -->
 
 # THEORY-900: Avoidance evidence favours expectancy accounts
 

@@ -44,7 +44,6 @@ summary: >-
   that effective avoidance leaves fewer chances to detect a change, is
   marked "putatively".
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and readings this bears on, named, nothing here rests on them -->
 
 # THEORY-901: Available avoidance blocks extinction
 

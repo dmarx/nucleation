@@ -35,7 +35,7 @@ summary: >-
   Game"), the design's the assistant's (Claude, in this session); adopting
   either is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpdfttz CLAIM-tmpfk3w1 CLAIM-tmpgu4gz CLAIM-tmpkgomx CLAIM-tmpkgpxo CLAIM-tmppiv05 CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpdfttz CLAIM-tmpgu4gz CLAIM-tmpkgpxo CLAIM-tmppiv05 CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # LEAD-tmpu96ro: Build the minimal feed model and probe it by intervention, holding response functions fixed before letting taste develop
 

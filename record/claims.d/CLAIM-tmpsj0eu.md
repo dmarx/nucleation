@@ -41,7 +41,7 @@ summary: >-
 complements:
 - CLAIM-tmpd243w
 ---
-<!-- inactive-ok-file: CLAIM-tmpaqezl CLAIM-tmps1h34 THEORY-1286 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmps1h34 THEORY-1286 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpsj0eu: Contagion and affective formation differ by route, not kind
 

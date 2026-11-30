@@ -34,7 +34,7 @@ summary: >-
   standing lives in [CLAIM-tmpv3frk](../claims.d/CLAIM-tmpv3frk.md) itself, Proposed, and [LEAD-tmpnn40s](../leads.d/LEAD-tmpnn40s.md) is
   the comparison that could ground it. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpv3frk CASE-405 — new or Proposed; the claim concluded, the lead that would ground it, and the case whose Purdue sub-case is used -->
+<!-- inactive-ok-file: CLAIM-tmpv3frk — new or Proposed; the claim concluded, the lead that would ground it, and the case whose Purdue sub-case is used -->
 
 # ARG-tmpfznfa: Six failure cases, by generalization, show that optimization's pathology is eroded evaluation
 

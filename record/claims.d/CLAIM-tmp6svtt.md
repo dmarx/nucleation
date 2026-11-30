@@ -41,7 +41,7 @@ summary: >-
   taste changing); not for curation across scales or recirculation. The
   arithmetic was checked by the assistant (Claude, in this session). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-655 CLAIM-658 CLAIM-tmpkgomx CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-655 CLAIM-658 CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmp6svtt: Curatorial favour compounds across scales and generations with no taste changing
 
@@ -76,3 +76,11 @@ no member changing.
 The geometric law is for a cohort of content followed through t generations
 of resharing. A feed that keeps receiving fresh content settles at a bounded
 ratio unless a class is supercritical ([CLAIM-tmpkgomx](CLAIM-tmpkgomx.md), the assistant's).
+
+## Note of 2026-11-29: filed with its concessions
+
+
+Filed with [CLAIM-tmpkgomx](CLAIM-tmpkgomx.md)'s objection already in its text: the geometric
+growth of the odds is stated for a cohort of content followed through t
+generations, and its defeat condition records that fresh supply bounds the
+stationary odds, which narrows the second clause without defeating it.

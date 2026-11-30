@@ -45,7 +45,7 @@ summary: >-
   levels is the assistant's (Claude, in this session). Adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-tmps1h34 CLAIM-tmpaqezl — new; the question, the two alternatives this merges, alternative D, and the claims it rests on -->
+<!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-tmps1h34 — new; the question, the two alternatives this merges, alternative D, and the claims it rests on -->
 <!-- inactive-ok-file: TERM-076 CLAIM-442 CLAIM-439 — Proposed; cited with their standing -->
 
 # CLAIM-tmp85bhw: Claimed and granted readiness are one kind at two levels

@@ -62,7 +62,7 @@ summary: >-
   can move against valence. It does not say that Massumi's capacitation
   is viable reach, or that more reach is better.
 ---
-<!-- inactive-ok-file: CLAIM-440 CLAIM-442 TERM-076 THEORY-1280 CLAIM-439 CLAIM-446 — Proposed or Open; the potential account this rests on, and the readings and neighbours set beside it -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-442 TERM-076 THEORY-1280 CLAIM-439 — Proposed or Open; the potential account this rests on, and the readings and neighbours set beside it -->
 
 # CLAIM-527: Viable reach, valence and emotion are three
 

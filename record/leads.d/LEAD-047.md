@@ -26,7 +26,6 @@ summary: >-
   [CLAIM-446](../claims.d/CLAIM-446.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: LIT-3078 LIT-3075 LIT-3074 LIT-3073 LIT-3077 — new or Deferred; the works and readings of the search of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-446 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-047: Find a study that measures a defensive process's authority apart from threat belief, intervening on its authority or evidence access while the represented threat stays fixed
 

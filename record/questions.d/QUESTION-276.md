@@ -36,7 +36,6 @@ summary: >-
   candidate methods, not its answer. It does not ask whether perspectives
   exist in firms.
 ---
-<!-- inactive-ok-file: TERM-104 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 <!-- inactive-ok-file: CLAIM-327 CLAIM-427 — Proposed; the claims and terms the question is framed by, cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CASE-166 — Proposed; filed with this question from the same exchange -->
 

@@ -36,7 +36,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpofhrc — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-104 — Proposed; the held entries this case is a boundary for -->
 
 # CASE-tmpl7s4k: The withdrawal reflex and the baroreflex act on signals no one feels
 

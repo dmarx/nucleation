@@ -21,7 +21,7 @@ summary: >-
   [CLAIM-1349](../claims.d/CLAIM-1349.md), [CLAIM-1348](../claims.d/CLAIM-1348.md) and [CLAIM-1347](../claims.d/CLAIM-1347.md) are three alternative
   answers, filed for the owner to choose among.
 ---
-<!-- inactive-ok-file: CLAIM-039 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 CLAIM-446 CLAIM-1233 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 CLAIM-1233 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 CLAIM-tmps1h34 CLAIM-tmp85bhw — Proposed or new; the alternative answers filed with this question -->
 
 # QUESTION-544: What is affect, as the kind the record's affective entries are kinds of: claims to precedence, any concern-relative regime claimed or granted, or no single kind?

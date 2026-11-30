@@ -31,7 +31,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1233 CLAIM-446 LIT-3244 LIT-3211 THEORY-359 — Proposed, Deferred or new; the claims this lead tests, the design it extends and the works it is set against -->
+<!-- inactive-ok-file: CLAIM-1233 LIT-3244 LIT-3211 THEORY-359 — Proposed, Deferred or new; the claims this lead tests, the design it extends and the works it is set against -->
 
 # LEAD-272: Test whether one intervention on an independently measured constraint, the concern-relative significance of a domain or the provenance of selected evidence, moves several named bias measures together with the information held fixed, against noisy-processing and resource-rational accounts of their co-variation
 

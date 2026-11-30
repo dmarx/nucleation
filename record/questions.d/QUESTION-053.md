@@ -29,7 +29,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmpnc0v3 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: THEORY-1286 CLAIM-437 — Proposed; Massumi's differential attunement, and the record's perspective-relative valence set beside it -->
-<!-- inactive-ok-file: CLAIM-039 — Proposed; the claim this question bears on, its line reopened on 2026-10-23 -->
 
 # QUESTION-053: Does organizational affect need a group subject, a state of the group not reducible to its members' states, or only the synchronized convergence of members' affect?
 

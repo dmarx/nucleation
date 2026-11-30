@@ -47,7 +47,6 @@ summary: >-
   That learned values outlast correction of the misbelief is argued in the
   paper, not simulated, and is not part of this title.
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and readings this bears on, named, nothing here rests on them -->
 
 # THEORY-915: Pessimistic planning reproduces anxious avoidance
 

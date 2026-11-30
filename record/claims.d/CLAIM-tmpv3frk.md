@@ -49,7 +49,7 @@ summary: >-
   ([CLAIM-624](CLAIM-624.md)). The six cases illustrate it; [ARG-tmpfznfa](../arguments.d/ARG-tmpfznfa.md) says why they
   cannot ground it, and [LEAD-tmpnn40s](../leads.d/LEAD-tmpnn40s.md) is the comparison that could. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1287 CLAIM-tmpevykb CLAIM-624 ARG-tmpfznfa CASE-tmp0bk10 CASE-tmpts51k CASE-tmptm1pi CASE-tmp824kq CASE-405 CLAIM-tmpe432a CLAIM-652 CLAIM-656 ARG-071 SYNTHESIS-119 — Proposed or new; the claims it rests on and is set beside, the cases it is drawn from, the argument and lead filed with it -->
+<!-- inactive-ok-file: CLAIM-1287 CLAIM-tmpevykb CLAIM-624 ARG-tmpfznfa CASE-tmp0bk10 CASE-tmpts51k CASE-tmptm1pi CASE-tmp824kq CLAIM-tmpe432a CLAIM-652 CLAIM-656 ARG-071 SYNTHESIS-119 — Proposed or new; the claims it rests on and is set beside, the cases it is drawn from, the argument and lead filed with it -->
 
 # CLAIM-tmpv3frk: Optimization turns pathological by eroding its evaluators
 
