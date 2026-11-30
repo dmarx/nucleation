@@ -170,7 +170,9 @@ before you write ([ADR-128](record/decisions.d/ADR-128.md)).
 
 **Each logical unit of work gets its own branch, cut from `staging`, and its
 own pull request** ([ADR-071](record/decisions.d/ADR-071.md), as changed by [ADR-116](record/decisions.d/ADR-116.md)): the filing of one source,
-one decision with what it changes, one tooling bump, one sweep. This holds
+one decision with what it changes, one tooling bump, one sweep. An entry a
+pull request needs in order to cite it is filed in that pull request, not
+split into its own. This holds
 even when a session was started on one designated branch; that decision is
 the standing permission to open others. **A decision goes with a
 demonstration of its effects**: the pull request that proposes an ADR

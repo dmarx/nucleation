@@ -39,7 +39,6 @@ summary: >-
   rests on, and the style rule in [ADR-160](../decisions.d/ADR-160.md) applies it to the
   assistant's own writing.
 ---
-<!-- inactive-ok-file: ADR-160 — Proposed; the mechanism this rests on and the decision that applies it -->
 
 # CLAIM-1588: Restating an idea in held terms breaks the dyad's reconstruction toward the user's frame
 

@@ -5,11 +5,13 @@ formerly:
 - CLAIM-tmpzsuh2
 title: 'A journal can be a feed over editors'
 statement: >-
-  A journal can be a feed over editors, its editors being taggers who attach
-  attributable judgements to work wherever it is published, as Bluesky's
-  labellers attach labels to posts they do not host, so that editorial
-  judgement is separated from publication
-version: 3
+  A journal can be a feed over editors: a view, maintained as a dynamic
+  object, on a record the journal does not keep, such as Bluesky and
+  GitHub together, where its editors, taggers who attach attributable
+  judgements to work wherever it is published, as Bluesky's labellers
+  attach labels to posts they do not host, keep those judgements; so
+  editorial judgement is separated from publication
+version: 4
 history:
 - version: 2
   date: '2026-11-25'
@@ -24,6 +26,19 @@ history:
     Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
     exchange "Hyper article interpretation" states its proposition without
     citing it, in §6. No other change.
+- version: 4
+  date: '2026-11-30'
+  note: >-
+    Restated in TERM-197, at the owner's clarification of 2026-11-30:
+    "'feed' is important here because the proposal is to implement a
+    journal as a view, specifically as a dynamic object. the 'record'
+    here would be e.g. bluesky+github." The claim keeps "feed". It now
+    uses TERM-197 and TERM-196 in place of the superseded TERM-177, and
+    names the record the journal is a view on. Old statement: "A journal
+    can be a feed over editors, its editors being taggers who attach
+    attributable judgements to work wherever it is published, as Bluesky's
+    labellers attach labels to posts they do not host, so that editorial
+    judgement is separated from publication".
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -40,7 +55,8 @@ line:
 - records-of-inquiry
 - scholarly-publishing
 uses:
-- TERM-177
+- TERM-197
+- TERM-196
 complements:
 - CLAIM-1283
 - CLAIM-1304
@@ -110,3 +126,17 @@ it as "a journal can be a record over editors" is the owner's call. The
 assistant's recommendation is to restate it, so that no claim in force is
 stated in a superseded term. It is left as it is here because a
 restatement of the owner's own claim should be the owner's.
+
+## Note of 2026-11-30: a feed over a record kept elsewhere (the owner)
+
+The owner, declining the restatement the note of 2026-11-28 recommended:
+"'feed' is important here because the proposal is to implement a journal as
+a view, specifically as a dynamic object. the "record" here would be e.g.
+bluesky+github."
+
+So the journal is the feed ([TERM-197](../terms.d/TERM-197.md)): a view, computed as a dynamic
+object, on a record ([TERM-196](../terms.d/TERM-196.md)) that the journal does not keep, made of the
+places the work and the editors' judgements already live, Bluesky's labels
+and GitHub's repositories for example. The persistence and provenance of
+the judgements are that record's; the journal manages what of them reaches
+its readers. The statement is restated to say so (version 4).

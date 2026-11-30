@@ -45,7 +45,7 @@ summary: >-
   when "generally" holds, is [QUESTION-529](../questions.d/QUESTION-529.md).
 ---
 
-<!-- inactive-ok-file: CLAIM-1038 CLAIM-1042 TERM-158 ARG-222 — new; filed with this from U31 and A60 -->
+<!-- inactive-ok-file: CLAIM-1038 TERM-158 ARG-222 — new; filed with this from U31 and A60 -->
 
 # CLAIM-1034: Diversity accurately measures richness
 

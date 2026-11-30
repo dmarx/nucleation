@@ -1,6 +1,6 @@
 ---
 number: 1580
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpuhaz6
 title: Intelligence is a model of how inquiry moves its questions
@@ -10,7 +10,19 @@ statement: >-
   distribution that will be brought about, by the inquiry's going on and
   by its acquiring a new capability; the region that distribution can
   occupy is governed by the inquiry's momentum trajectory
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Promoted to Active at the status review the owner's go of 2026-11-30
+    ("otherwise, go"), answering the assistant's recommendations of that
+    day (ADR-057). It is the owner's own thesis (criterion 4); its premise
+    CLAIM-1575 was promoted in the same pass; it has no live objection,
+    and nothing on the record meets its defeated_if. QUESTION-558 moves
+    from answers to bears_on, since the claim leaves open what "low error"
+    and "the region" mean (CLAIM-1579, CLAIM-1578), and so does not settle
+    the question (ADR-060).
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,7 +38,7 @@ date: '2026-11-29'
 line:
 - learning-and-inquiry
 - readiness
-answers:
+bears_on:
 - QUESTION-558
 rests_on:
 - CLAIM-1575
@@ -41,7 +53,7 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1575 CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
+<!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
 

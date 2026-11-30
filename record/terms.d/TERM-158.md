@@ -31,7 +31,7 @@ summary: >-
   Contact RL"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1034 CLAIM-1038 CLAIM-754 CLAIM-1042 — Proposed or new; the thesis, the claim stated in this term, the frontiers its developmental dimension draws on, and the check of its coverage model -->
+<!-- inactive-ok-file: CLAIM-1034 CLAIM-1038 CLAIM-754 — Proposed or new; the thesis, the claim stated in this term, the frontiers its developmental dimension draws on, and the check of its coverage model -->
 
 # TERM-158: richness
 

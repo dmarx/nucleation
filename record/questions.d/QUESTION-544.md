@@ -89,6 +89,6 @@ session); which, if any, the record adopts is the owner's call.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A9
 
-<!-- inactive-ok-file: CLAIM-1472 CLAIM-1471 CLAIM-1468 CLAIM-1470 CLAIM-1474 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- inactive-ok-file: CLAIM-1472 CLAIM-1471 CLAIM-1470 CLAIM-1474 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §8 (ChatGPT, 2026-11-28) says its first two candidates "bear most directly on QUESTION-544 (*Open*), particularly alternatives D and E". Filed from the exchange, each Proposed: the owner's U3 extended by A, that affective communication and its grant need no experience ([CLAIM-1472](../claims.d/CLAIM-1472.md)); the owner's U5, that affect is level-conditional ([CLAIM-1471](../claims.d/CLAIM-1471.md)), which holds on D and E and would have to be stated kind by kind on C; A's objection to D's "a grant is the claim's uptake" ([CLAIM-1468](../claims.d/CLAIM-1468.md)); A's conditions for attributing affect at a level ([CLAIM-1470](../claims.d/CLAIM-1470.md)); and inter-level communication as translation ([CLAIM-1474](../claims.d/CLAIM-1474.md)), which fits E's recursion. None chooses among A to E. The question stays open.

@@ -1,6 +1,6 @@
 ---
 number: 1582
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpt7fwq
 title: Integration is assembly, not co-location
@@ -10,7 +10,17 @@ statement: >-
   second: they are a shortcut reading of "tie it all together", which
   takes putting the components side by side for showing how they hold
   together
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Promoted to Active at the status review the owner's go of 2026-11-30
+    ("otherwise, go"), answering the assistant's recommendations of that
+    day (ADR-057). It is the owner's own thesis (criterion 4); it has no
+    premise and no objection; nothing on the record meets its defeated_if,
+    and the owner acted on it by closing dmarx/nucleation#891 for a
+    broader rework of the syntheses.
 role: thesis
 warrant: interpretive
 defeated_if: >-

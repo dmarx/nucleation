@@ -49,7 +49,7 @@ summary: >-
   predictability, is [CLAIM-1577](CLAIM-1577.md). The owner chooses. Filed in the
   owner's voice.
 ---
-<!-- inactive-ok-file: CLAIM-1577 CLAIM-1575 CLAIM-1042 CLAIM-1106 CLAIM-1134 CLAIM-1012 — Proposed or new; the question, the alternative, the assistant's claims and the held entries this is set against -->
+<!-- inactive-ok-file: CLAIM-1577 CLAIM-1106 CLAIM-1134 CLAIM-1012 — Proposed or new; the question, the alternative, the assistant's claims and the held entries this is set against -->
 
 # CLAIM-1574: Intelligence is inferring where an inquiry is going
 

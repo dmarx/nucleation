@@ -44,7 +44,7 @@ summary: >-
   prevents convergence. The wording is A's (ChatGPT, at A54 of the exchange
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-148 CLAIM-1195 CLAIM-1038 CLAIM-1042 — Proposed; the claim this develops, the gap fill, the reading A cites and the thesis that uses this -->
+<!-- inactive-ok-file: THEORY-148 CLAIM-1195 CLAIM-1038 — Proposed; the claim this develops, the gap fill, the reading A cites and the thesis that uses this -->
 
 # CLAIM-1002: Perspectives help only if failures independent
 

@@ -1,6 +1,6 @@
 ---
 number: 1575
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp9ak24
 title: A capability's utility is coverage under its own future
@@ -9,11 +9,28 @@ statement: >-
   under the distribution of questions the inquiry will reach once it has
   the capability, the sum over those questions of its excess readiness
   over the best already held; this equals the excess under the present
-  distribution only when acquiring the capability leaves the distribution
-  unchanged, and a capability that opens questions the inquiry could not
-  otherwise reach can have zero utility under the present distribution
-  and positive utility under its own
-version: 1
+  distribution whenever acquiring the capability leaves the distribution
+  unchanged, and not in general otherwise, and a capability that opens
+  questions the inquiry could not otherwise reach can have zero utility
+  under the present distribution and positive utility under its own; it is
+  measured on the distribution the capability brings about, and is not the
+  change in total coverage, which also counts the coverage that newly
+  reached questions draw away from the old
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Narrowed and promoted to Active at the status review the owner's go of
+    2026-11-30 ("otherwise, go"), answering the assistant's
+    recommendations of that day (ADR-057), with its premise CLAIM-1042
+    promoted in the same pass. Its demonstrated warrant was checked by
+    rerunning the worked example under python3 -I (0 and 0.27). "Only
+    when" became "whenever ... and not in general otherwise": a capability
+    dominated everywhere adds nothing under either distribution even when
+    it moves the distribution. The statement now says that the utility is
+    not the change in total coverage (0.045 in the worked example). The
+    owner's "yeah, exactly" of 2026-11-29 is the assent.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -43,7 +60,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1042 CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
+<!-- inactive-ok-file: CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
 
 # CLAIM-1575: A capability's utility is coverage under its own future
 
@@ -98,7 +115,6 @@ formulation needs.
 
 ## Note of 2026-11-29: the owner, "yeah, exactly"
 
-<!-- inactive-ok-file: CLAIM-1580 — Proposed or new; the owner's claim built on this one and the assistant's gap fill on it -->
 
 The owner quoted this claim's point, that a capability's value has to be
 measured on the distribution it brings about, and answered "yeah,

@@ -41,7 +41,6 @@ summary: >-
   rests on, and the style rule in [ADR-159](../decisions.d/ADR-159.md) applies it to the
   assistant's own writing.
 ---
-<!-- inactive-ok-file: ADR-159 — Proposed; the mechanism this rests on and the decision that applies it -->
 
 # CLAIM-1589: Performed affect and praise are the cheapest approval signals an assistant can supply
 

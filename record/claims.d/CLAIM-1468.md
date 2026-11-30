@@ -1,6 +1,6 @@
 ---
 number: 1468
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpa4257
 title: 'Uptake of an affective communication is not a grant'
@@ -12,7 +12,18 @@ statement: >-
   separable, so a communication can change the receiver's affect and still
   obtain no authority over what it asked for, and uptake cannot be
   identified with grant
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Promoted to Active at the status review the owner's go of 2026-11-30
+    ("otherwise, go"), answering the assistant's recommendations of that
+    day (ADR-057), as recommended for ruling 3 of dmarx/nucleation#895.
+    Its premises CLAIM-349 and CLAIM-283 are Active; it has no objection;
+    nothing on the record meets its defeated_if. Its concession is written
+    into CLAIM-1437 (version 2): "a grant is the claim's uptake" becomes
+    "a grant is one kind of the claim's uptake".
 role: counter
 warrant: interpretive
 tags:
