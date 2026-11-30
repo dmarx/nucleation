@@ -16,7 +16,7 @@ bears_on:
 - QUESTION-059
 - QUESTION-053
 ---
-<!-- inactive-ok-file: CLAIM-439 TERM-082 CLAIM-tmpkh2wh — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-441 CLAIM-468 CLAIM-tmphyvh3 QUESTION-tmpsphvk CLAIM-439 TERM-082 CLAIM-tmpkh2wh — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-438 CLAIM-tmphxx78 CLAIM-tmptjo0d CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmptme3r CLAIM-tmpwrata CLAIM-tmpoj45s CLAIM-437 CLAIM-tmppiv05 — Proposed; the claims the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: TERM-076 TERM-tmpumegn TERM-tmp06pwe TERM-tmpirhuh TERM-tmpu7s9n TERM-tmpecif9 TERM-tmpxp9gg — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
@@ -33,9 +33,8 @@ if it can.
 
 ## Where it has got to
 
-The record's answer is a chain of ideas. Almost all of it is Proposed:
-offered, on evidence suggestive rather than settling (see "Its
-standing").
+The record's answer is a chain of ideas. Its root is held; much of
+the rest is Proposed (see "Its standing").
 
 The chain starts from one thesis ([CLAIM-039](../claims.d/CLAIM-039.md)): affect can be a
 functional property of an organized system ([TERM-074](../terms.d/TERM-074.md)). On this view,
@@ -88,42 +87,33 @@ Three further parts hang off this chain without feeding it:
 
 ## Its standing
 
-Of the line's 162 components, about 110 claims are Proposed. They are
-Proposed for three reasons, in order of size:
+A status review of the line on 2026-11-29 decided its load-bearing
+entries. The root thesis is now held (CLAIM-039), and so are action
+readiness as subthreshold potentiation (CLAIM-tmpaqezl), cycling winning
+moves as nonintegrability (CLAIM-451), anxiety as governance-maintained
+(CLAIM-446), the motivating perspective (TERM-104), the feed
+(TERM-tmpe1umo), the case of corporate sanctions that ended (CASE-405) and
+four derivations whose steps were checked.
 
-- **Most of it has not been through a status review.** About 110 of the
-  134 undecided entries were filed in the last two weeks of November 2026.
-- **The older core awaits one.** The root thesis and the valence account
-  date from October 2026, and the last status review that reached them
-  was in late October. Most of these claims are interpretive in warrant:
-  what settles them is a judgement about the argument, not a new result.
-- **Some of it waits on evidence.** About 25 claims rest on readings of
-  the literature that are themselves Proposed (Frijda's appraisal account
-  of emotion, Berridge's distinction between wanting and liking, Veit's
-  account of valence), or on works identified but not yet read. The
-  capture and addiction parts lean most on these.
+The valence account is not, although the record argues from it more than
+from anything else in the line. Valence as goal-conduciveness (TERM-076),
+appraisal as negotiation among perspectives (CLAIM-440) and wanting and
+liking as perspective-relative (CLAIM-437) are Proposed on three
+unanswered objections: the case of flow (CLAIM-441), the intensity clause
+(CLAIM-468), and the owner's own correction that where no contest was seen,
+valence is unobserved rather than undefined (CLAIM-tmphyvh3). The level
+account (CLAIM-tmphxx78) rests on CLAIM-437 and waits with it. Most of the
+rest of the line was filed in the last days of November 2026; where
+nothing yet argues from an entry, it stays Proposed until something does.
+Each entry kept Proposed says what holds it back.
 
-Some Proposed entries have become load-bearing: five or more entries
-rest on each. The record already argues from them as if
-it held them, so they are the first candidates for promotion at the next
-status review. In order of how much rests on them:
-- valence, as goal-conduciveness ([TERM-076](../terms.d/TERM-076.md));
-- the root thesis ([CLAIM-039](../claims.d/CLAIM-039.md));
-- appraisal as negotiation among perspectives ([CLAIM-440](../claims.d/CLAIM-440.md));
-- wanting and liking as perspective-relative ([CLAIM-437](../claims.d/CLAIM-437.md));
-- the feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) and the motivating perspective ([TERM-104](../terms.d/TERM-104.md));
-- curation as resharing in a network of feeds ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)), affect
-  as level-conditional ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)), action readiness as
-  subthreshold potentiation ([CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)) and anxiety as
-  governance-maintained ([CLAIM-446](../claims.d/CLAIM-446.md));
-- the case of corporate sanctions that ended ([CASE-405](../cases.d/CASE-405.md)).
-
-However the review goes, one objection holds the whole chain back. The
-root faces an argument no entry answers: that hedonic valence simply is
-a felt state, so an organization that feels nothing cannot have it. One
-answer the record asks for, and does not yet hold, is an organizational
+One objection reaches the root itself. Veit holds that hedonic valence is
+a felt state, so that an organization that feels nothing cannot have it.
+The root answers it for action readiness from Veit's own text, since he
+does not take evaluation as such to be felt. For hedonic valence the
+objection stands, and the answer the record asks for, an organizational
 account of what it is for a state to be felt in the phenomenal sense
-([QUESTION-tmpsphvk](../questions.d/QUESTION-tmpsphvk.md)).
+(QUESTION-tmpsphvk), it does not yet hold.
 
 ## What is open
 
@@ -146,9 +136,10 @@ answered its question.
 
 ## What would move it next
 
-- **A status review of the line.** Deciding the load-bearing entries
-  above, and the readings they rest on, is the largest single step
-  toward settling the chain.
+- **Answers to three objections.** The valence account, and the level
+  account with it, wait on the flow case (CLAIM-441), the intensity clause
+  (CLAIM-468) and the owner's correction (CLAIM-tmphyvh3), the last of
+  which is the owner's to adopt.
 - **Reading.** The works the newest parts rest on have been identified
   but not read: the hyper-palatability studies, a recent review of
   incentive sensitization, and the I-PACE model of behavioural
