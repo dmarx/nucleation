@@ -2954,3 +2954,5 @@ views:
   style-guide:
     template: record/views.d/style-guide.md.j2
     output: docs/style-guide.md
+site:
+  social_cards: false
