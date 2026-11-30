@@ -4,7 +4,7 @@
 
 *Explanation statuses — Whether the record believes the ACCOUNT, which is not what the same word means on a practice. An explanation can be `Rejected` while the thing it explained goes on working exactly as well as it ever did (ADR-031).*
 
-**The current account** — the best explanation the record holds for why this happens.
+**The current account** — the account the record holds and argues in; how it is supported is its warrant, not its status.
 
 0 of 11 DISTINCTION documents. Back to the [full index](../README.md).
 

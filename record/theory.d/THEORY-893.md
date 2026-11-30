@@ -31,14 +31,14 @@ history:
 - version: 4
   date: '2026-11-29'
   note: >-
-    Held at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29 and
+    Held at ADR-161's pilot; the owner asked for it on 2026-11-29 and
     assents by merging. The source is read in full (NOTE-1110), no rival
     reading is on the record, nothing meets the defeat condition, and
     CLAIM-433, CLAIM-437, CLAIM-438, CLAIM-1566 and CLAIM-1480
     argue from it. Warrant empirical: the dissociations the review reports
     are experiments, graded strong in the rat (NOTE-1110, C1). The old
     promote_when, which asked for a primary study and an outside
-    replication, moves to LEAD-tmpn5932; its against-clause becomes
+    replication, moves to LEAD-336; its against-clause becomes
     defeated_if. Status Proposed to Active.
 warrant: empirical
 defeated_if: >-
@@ -138,9 +138,9 @@ would produce addiction, by selectively magnifying cue-triggered
 
 The record still holds the wanting–liking dissociation only through Berridge and Kringelbach's review; [NOTE-1110](../notes.d/NOTE-1110.md) read none of the primary experiments (Berridge and Valenstein 1991, Peciña and Berridge 2005 and others), and no reading since, including the note of 2026-11-28 on [THEORY-895](THEORY-895.md), adds one. No primary study the record reads raises incentive salience while taste reactivity to the same reward stays flat, replicated outside the originating laboratories.
 
-## Note of 2026-11-29: held under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md)
+## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
 
 The note above, from the status review of this date, said what held this
-back. Under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md) that is no longer a condition of holding it: the
+back. Under [ADR-161](../decisions.d/ADR-161.md) that is no longer a condition of holding it: the
 reading is held on its source read in full, and the primary studies and the
-replication it asked for are [LEAD-tmpn5932](../leads.d/LEAD-tmpn5932.md).
+replication it asked for are [LEAD-336](../leads.d/LEAD-336.md).

@@ -30,7 +30,7 @@ history:
 - version: 2
   date: '2026-11-29'
   note: >-
-    Warrant and defeated_if added at ADR-tmpp4mz4's pilot; the owner asked
+    Warrant and defeated_if added at ADR-161's pilot; the owner asked
     for it on 2026-11-29 and assents by merging; the defeat condition is
     the promote_when's own against-clause. Warrant interpretive: the
     source states the theory and argues from examples (NOTE-433, C1 and C2

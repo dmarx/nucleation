@@ -4,7 +4,7 @@
 
 *Explanation statuses — Whether the record believes the ACCOUNT, which is not what the same word means on a practice. An explanation can be `Rejected` while the thing it explained goes on working exactly as well as it ever did (ADR-031).*
 
-**Offered** — stated and plausible, on evidence that is suggestive rather than settling — the document says what would settle it.
+**Offered** — stated and plausible, not yet held — the document says what would make the record hold it.
 
 202 of 277 ARG documents. Back to the [full index](../README.md).
 

@@ -6,7 +6,7 @@
 
 **Style** — a standing rule for how entries are written, applied each time one is; the style guide (docs/style-guide.md) is generated from the decisions carrying this tag.
 
-10 of 160 decisions. Back to the [full index](../README.md).
+10 of 161 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

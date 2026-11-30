@@ -412,7 +412,7 @@
 
 - [CLAIM-440](../record/claims.d/CLAIM-440.md) — Appraisal is negotiation among perspectives *(thesis, Proposed)*
   - [CLAIM-1411](../record/claims.d/CLAIM-1411.md) — Valence unobserved is not valence absent *(thesis, Proposed)*
-  - [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(counter, Proposed)*
+  - [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(counter, Active)*
   - [CLAIM-441](../record/claims.d/CLAIM-441.md) — Flow tells against no-contest, no-valence *(counter, Proposed)*
   - [CLAIM-448](../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(counter, Active)*
   - [CLAIM-449](../record/claims.d/CLAIM-449.md) — No frustration, no valence conflates two *(counter, Active)*

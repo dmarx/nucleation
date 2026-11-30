@@ -1945,7 +1945,7 @@ affective states as properties of organized systems, read through Frijda — the
 | [CLAIM-434](../record/claims.d/CLAIM-434.md) | CLAIM | Active | A potential exists iff winning moves are acyclic |
 | [CLAIM-436](../record/claims.d/CLAIM-436.md) | CLAIM | Active | Orderings need not be a common currency |
 | [CLAIM-435](../record/claims.d/CLAIM-435.md) | CLAIM | Proposed | Common currency and override as two regimes |
-| [CLAIM-438](../record/claims.d/CLAIM-438.md) | CLAIM | Proposed | The potential tracks wanting, not liking |
+| [CLAIM-438](../record/claims.d/CLAIM-438.md) | CLAIM | Active | The potential tracks wanting, not liking |
 | [CLAIM-433](../record/claims.d/CLAIM-433.md) | CLAIM | Proposed | The potential account is goal-conduciveness |
 | [CLAIM-437](../record/claims.d/CLAIM-437.md) | CLAIM | Proposed | Wanting and liking are perspective-relative |
 | [CLAIM-447](../record/claims.d/CLAIM-447.md) | CLAIM | Proposed | Model-based wanting ranks predicted futures |

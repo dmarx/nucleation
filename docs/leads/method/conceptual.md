@@ -6,7 +6,7 @@
 
 **Conceptual** — draw or test a distinction, construct cases or counterexamples.
 
-33 of 335 LEAD documents. Back to the [full index](../README.md).
+33 of 336 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
