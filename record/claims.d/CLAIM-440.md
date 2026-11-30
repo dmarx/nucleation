@@ -15,7 +15,7 @@ statement: >-
   is how far the negotiation's decisions follow that ordering, and
   ambivalence, where no ordering prevails, differs from neutrality, where
   one prevails and the organization keeps to its course
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-27'
@@ -77,6 +77,18 @@ history:
     Veit's thesis that consciousness began as hedonic valence. An
     attribution and a rival take no edge, and the body keeps the
     citation. Status unchanged.
+- version: 8
+  date: '2026-11-30'
+  note: >-
+    Consequence 1 concedes the owner's CLAIM-1411 at the owner's go of
+    2026-11-30 ("otherwise, go"), answering the assistant's
+    recommendations of that day, as TERM-076's version 6 does: where no
+    pair is contested, valence is unobserved, not undefined, wherever the
+    rankings disagree on a pair the window did not present, and absent
+    only where they agree on every pair. Old heading: "No contest, no
+    valence." Old sentence: "TERM-076 makes this a condition of the
+    definition, and valence is undefined there, not zero." The absorbed
+    writer is restated to match. The statement is unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -252,13 +264,16 @@ sign.
 
 ## What follows
 
-1. **No contest, no valence.** Potential needs something to prevail over:
+1. **No contest, no observed valence.** Potential needs something to prevail over:
    contested pairs in the record of wins, where perspectives rank a pair
    differently and one prevails. Where no pair is contested, no ranking
    wins anything, and every ordering is trivially the negotiation's
    potential ([CLAIM-434](CLAIM-434.md), part 8), so valence is not a consequence of
    existence alone. [TERM-076](../terms.d/TERM-076.md) makes this a condition of the definition, and
-   valence is undefined there, not zero. A thermostat, one loop with one
+   valence is unobserved there, not undefined or zero, wherever the
+   perspectives' rankings disagree on some pair the window did not
+   present, and absent only where they agree on every pair (version 8,
+   conceding [CLAIM-1411](CLAIM-1411.md)). A thermostat, one loop with one
    ranking, has no valence on this account. This is the analogue of
    Frijda's "In the absence of concern pertinence, there is no motive"
    ([THEORY-055](../theory.d/THEORY-055.md)), and it does the work of Veit's restriction to animals of
@@ -270,8 +285,8 @@ sign.
    recorded ([CLAIM-449](CLAIM-449.md)). So valence is not a consequence of the record's
    frustration line ([CLAIM-347](CLAIM-347.md), [CLAIM-368](CLAIM-368.md)); the two are about different
    relations. The absorbed writer ([CASE-051](../cases.d/CASE-051.md)), with nothing contested, has
-   no goal-conduciveness valence while absorbed: the account leaves it
-   undefined. Whether the writing is positive during the episode, and if
+   no observed goal-conduciveness valence while absorbed: the episode
+   does not test the valence its rankings fix. Whether the writing is positive during the episode, and if
    so at which level of valence, is [CLAIM-441](CLAIM-441.md)'s case, and open.
 2. **Sign is progress against a reference course, and needs only the
    ordering.** Positive when the system runs ahead of where it was
@@ -514,3 +529,10 @@ Proposed on the same three. The note of 2026-10-30 named the premise
 [CLAIM-039](CLAIM-039.md) as held by [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt
 state; [CLAIM-039](CLAIM-039.md) goes Active at this review, so that no longer holds the
 claim back.
+
+## Note of 2026-11-30: what holds it back
+
+The owner's [CLAIM-1411](CLAIM-1411.md) is written into consequence 1 (version 8). Two
+objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, through exits 1, 2 and
+4, and [CLAIM-468](CLAIM-468.md) on clause 3, [CLAIM-505](CLAIM-505.md)'s reply being Proposed. Its term
+[TERM-076](../terms.d/TERM-076.md) is Proposed on the same two.

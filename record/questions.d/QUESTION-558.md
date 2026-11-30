@@ -27,7 +27,7 @@ summary: >-
   [CLAIM-1577](../claims.d/CLAIM-1577.md). An answer would say which holds, or under what condition
   each does.
 ---
-<!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1575 CLAIM-1576 CLAIM-1042 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
+<!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
 
 # QUESTION-558: Is intelligence the capability to infer the momentum of an inquiry
 
@@ -71,7 +71,7 @@ changes which questions the inquiry can reach.
 
 ## Note of 2026-11-29: the owner's sharper answer
 
-<!-- inactive-ok-file: CLAIM-1580 CLAIM-1579 CLAIM-1578 — Proposed or new; the owner's answer and the assistant's gap fills on it -->
+<!-- inactive-ok-file: CLAIM-1579 CLAIM-1578 — Proposed or new; the owner's answer and the assistant's gap fills on it -->
 
 The owner answered in reading A's direction, sharpened.
 - [CLAIM-1580](../claims.d/CLAIM-1580.md): intelligence is possessing a model that maps, to low

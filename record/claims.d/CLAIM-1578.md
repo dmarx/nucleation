@@ -42,7 +42,7 @@ summary: >-
   unequally intelligent for the demand". The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1580 CLAIM-1106 CLAIM-1577 CLAIM-1576 — Proposed, Open or new; the owner's claim, the held claim it meets, the question, the alternative and the split -->
+<!-- inactive-ok-file: CLAIM-1106 CLAIM-1577 CLAIM-1576 — Proposed, Open or new; the owner's claim, the held claim it meets, the question, the alternative and the split -->
 
 # CLAIM-1578: Intelligence on this account is relative to a trajectory
 
