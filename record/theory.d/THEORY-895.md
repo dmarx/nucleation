@@ -191,3 +191,10 @@ Questions Answer Game" for the behavioural case, is registered as
 ## Note of 2026-11-29: what holds it back
 
 Sensitization is still held only through its authors' review ([NOTE-1109](../notes.d/NOTE-1109.md)); no primary study the record reads shows a lasting, context-gated rise in cue-triggered pursuit after intermittent exposure with taste reactivity flat, or PET-measured cue-triggered dopamine release tracking craving with hedonic ratings flat. The 2025 review A31 cites ([LIT-tmpms080](../literature.d/LIT-tmpms080.md)) is registered and unread, and the behavioural extension A22 draws on has no prospective study on the record.
+
+## Note of 2026-11-29: held under ADR-tmpp4mz4
+
+The note above, from the status review of this date, said what held this
+back. Under ADR-tmpp4mz4 that is no longer a condition of holding it: the
+reading is held on its source read in full, and the primary studies and the
+replication it asked for are LEAD-tmpn5932.

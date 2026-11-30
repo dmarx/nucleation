@@ -9,7 +9,21 @@ statement: >-
   within the phenomenon of its inherent ontological indeterminacy, which
   yields agential separability, exteriority within the phenomenon, rather
   than absolute separation
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Warrant interpretive: an essay, whose physics NOTE-1458 grades weak
+    to moderate; the reading reports what Barad holds. Added under ADR-
+    tmpp4mz4 once dmarx/nucleation#895, which filed the reading, had
+    merged. No other change.
+warrant: interpretive
+defeated_if: >-
+  A reading of Barad's own texts (LIT-1653, LIT-1657) in which the
+  agential cut is not enacted by an intra-action within a phenomenon, or
+  in which agential separability is not the local condition of
+  exteriority within phenomena.
 tags:
 - philosophy-of-science
 - metaphysics

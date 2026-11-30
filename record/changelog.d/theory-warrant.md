@@ -1,3 +1,4 @@
 ### Changed
 
 - Readings (THEORY) now carry a warrant, from the claims' vocabulary, and are held by the test claims are held by ([ADR-tmpp4mz4](record/decisions.d/ADR-tmpp4mz4.md), Proposed): status says whether the record holds a reading, warrant how its source supports it. The shared status glosses no longer speak of how settling the evidence is. Piloted on the organizational-affect line: the Berridge readings ([THEORY-893](record/theory.d/THEORY-893.md), [THEORY-895](record/theory.d/THEORY-895.md)) and [CLAIM-438](record/claims.d/CLAIM-438.md) go Active, Frijda's and Barrett's rival accounts and Veit's stay Proposed, and the replication the Berridge readings asked for becomes a lead ([LEAD-tmpn5932](record/leads.d/LEAD-tmpn5932.md)).
+- The two readings filed in the status review of organizational affect, Frijda's characterization of action readiness (THEORY-tmphwztt) and Barad's agential cut (THEORY-tmp9knln), take a warrant (interpretive) and a defeat condition.
