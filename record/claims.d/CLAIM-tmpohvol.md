@@ -19,7 +19,7 @@ line:
 - organizational-normativity
 - distributed-agency
 complements:
-- CLAIM-tmpn1q3j
+- CLAIM-1425
 - CLAIM-656
 - CLAIM-tmpojysa
 statement: >-
@@ -37,13 +37,13 @@ summary: >-
   ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)). A extends the question–answer game: answering may
   resolve a question, and in an attention economy it may pay to keep the
   question asked. A ties it to the record's claim that governing a
-  purpose includes being able to end it ([CLAIM-tmpn1q3j](CLAIM-tmpn1q3j.md)). A says the table
+  purpose includes being able to end it ([CLAIM-1425](CLAIM-1425.md)). A says the table
   "is not a classification of actual journalists' intentions" but of
   "possible selection pressures". The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-tmpn1q3j — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1425 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpohvol: Resolving a consumer's demand can conflict with reproducing a monetizable demand
 
@@ -72,6 +72,6 @@ body."
 
 ## Its relation to the record
 
-[CLAIM-tmpn1q3j](CLAIM-tmpn1q3j.md): an institution governs its purpose only if it can find
+[CLAIM-1425](CLAIM-1425.md): an institution governs its purpose only if it can find
 that it should not continue. This claim is the market form: a producer
 paid for the demand cannot easily find that the demand should end.

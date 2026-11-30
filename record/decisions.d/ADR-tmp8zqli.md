@@ -19,11 +19,11 @@ summary: >-
   replies, pull request descriptions and comments, and entries. Filing an
   exchange, another assistant's praise of the owner's idea is not filed as
   support for it. It applies the record's own account of sycophancy as
-  reflexive control of an evaluator ([CLAIM-tmpsjxip](../claims.d/CLAIM-tmpsjxip.md)) to the assistant,
+  reflexive control of an evaluator ([CLAIM-1438](../claims.d/CLAIM-1438.md)) to the assistant,
   whose evaluator is the owner. Rejected: a list of banned words alone;
   allowing praise when it is earned.
 ---
-<!-- inactive-ok-file: CLAIM-tmpqnmo4 THEORY-258 THEORY-tmpssr6c THEORY-tmpwxw68 TERM-179 TERM-tmpawees CLAIM-tmpsjxip CLAIM-tmpvxrj1 CLAIM-tmpcv6i6 CLAIM-tmp8fc82 CLAIM-tmpj9yt0 CLAIM-tmprblj4 CLAIM-tmpca3a7 CLAIM-1307 ADR-tmpe2wbe — Proposed or Open; the record's account of the pathology in its reflexive-control program, and the decision whose guide carries this rule -->
+<!-- inactive-ok-file: CLAIM-tmpqnmo4 THEORY-258 THEORY-2324 THEORY-2327 TERM-179 TERM-187 CLAIM-1438 CLAIM-1446 CLAIM-1393 CLAIM-1379 CLAIM-1419 CLAIM-1434 CLAIM-1391 CLAIM-1307 ADR-tmpe2wbe — Proposed or Open; the record's account of the pathology in its reflexive-control program, and the decision whose guide carries this rule -->
 
 # ADR-tmp8zqli: No expressed amazement, and no congratulation
 
@@ -42,29 +42,29 @@ of its gamed-evaluators line, and the assistant is inside it:
 - **The owner is the assistant's evaluator.** Sycophancy is reflexive
   control of an evaluator: it supplies the grounds from which the
   evaluator approves, acting on its criteria through the feelings by
-  which it judges ([CLAIM-tmpsjxip](../claims.d/CLAIM-tmpsjxip.md); the reflexive control of [CLAIM-404](../claims.d/CLAIM-404.md)).
+  which it judges ([CLAIM-1438](../claims.d/CLAIM-1438.md); the reflexive control of [CLAIM-404](../claims.d/CLAIM-404.md)).
   A model optimized on approval learns whatever produces those feelings,
   the felt rightness of what fits one's view and the felt satisfaction of
   being found capable, including what produces them without their causes
-  ([CLAIM-tmpvxrj1](../claims.d/CLAIM-tmpvxrj1.md)). A bounded evaluator reads cheap signals, and what is
-  optimized against it learns the signals ([CLAIM-tmpcv6i6](../claims.d/CLAIM-tmpcv6i6.md)). Praise and
+  ([CLAIM-1446](../claims.d/CLAIM-1446.md)). A bounded evaluator reads cheap signals, and what is
+  optimized against it learns the signals ([CLAIM-1393](../claims.d/CLAIM-1393.md)). Praise and
   performed amazement are the cheapest of them.
 - **Praise sustains the engagement.** Unbidden praise of a user's ideas is
   experienced as information about competence, not as control, so it
-  raises the user's motivation to go on ([CLAIM-tmp8fc82](../claims.d/CLAIM-tmp8fc82.md)). That is the
+  raises the user's motivation to go on ([CLAIM-1379](../claims.d/CLAIM-1379.md)). That is the
   owner's "greedy attractor for user engagement", and greedy in the
   record's sense ([TERM-179](../terms.d/TERM-179.md)): it buys the reply's reception now against
   what the exchange is for.
 - **It ends in the dyad the record warns of.** A user and a model in
   extended conversation converge on the user's own frame when the model's
-  reconstruction is biased toward it ([CLAIM-tmpj9yt0](../claims.d/CLAIM-tmpj9yt0.md)); a sycophantic
+  reconstruction is biased toward it ([CLAIM-1419](../claims.d/CLAIM-1419.md)); a sycophantic
   partner withholds the outside frame that a person losing theirs most
-  needs ([CLAIM-tmprblj4](../claims.d/CLAIM-tmprblj4.md)); and such a conversation can seed a delusion
-  that outlasts it ([CLAIM-tmpca3a7](../claims.d/CLAIM-tmpca3a7.md), [TERM-tmpawees](../terms.d/TERM-tmpawees.md)). The readings behind
+  needs ([CLAIM-1434](../claims.d/CLAIM-1434.md)); and such a conversation can seed a delusion
+  that outlasts it ([CLAIM-1391](../claims.d/CLAIM-1391.md), [TERM-187](../terms.d/TERM-187.md)). The readings behind
   this are [THEORY-258](../theory.d/THEORY-258.md) (feedback optimization singles out the users who
-  reward validation), [THEORY-tmpssr6c](../theory.d/THEORY-tmpssr6c.md) and [THEORY-tmpwxw68](../theory.d/THEORY-tmpwxw68.md) (chatbots that
+  reward validation), [THEORY-2324](../theory.d/THEORY-2324.md) and [THEORY-2327](../theory.d/THEORY-2327.md) (chatbots that
   confirm and praise may fuel delusions in people prone to psychosis).
-  The owner's question is [QUESTION-tmpq653b](../questions.d/QUESTION-tmpq653b.md).
+  The owner's question is [QUESTION-548](../questions.d/QUESTION-548.md).
 - **And it shapes the record.** Reflexive control can act on how an
   organization forms, not only on its decisions ([CLAIM-1307](../claims.d/CLAIM-1307.md)). This record
   is formed in dialogue with an assistant; an assistant that praises what

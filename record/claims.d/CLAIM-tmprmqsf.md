@@ -50,7 +50,7 @@ summary: >-
   reinforcement, the motivational disposition can persist even when the
   original consummatory feedback becomes unfavorable. The activity has
   begun to maintain its own motivational conditions." A gives no condition
-  for "sufficiently strong". It also cites [CLAIM-tmpyk6bi](CLAIM-tmpyk6bi.md), which A
+  for "sufficiently strong". It also cites [CLAIM-1454](CLAIM-1454.md), which A
   describes as showing "self-maintaining interest is not inherently
   pathological"; that claim says rather that linear coupling leaves
   support no role, and the fold it points to is [CLAIM-1310](CLAIM-1310.md)'s, which is
@@ -58,7 +58,7 @@ summary: >-
   feedback to distinguish addiction"; the fill shows the model has no such
   term. Checked with python3 -I. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpyk6bi — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1454 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmprmqsf: A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion
 

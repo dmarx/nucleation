@@ -46,7 +46,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpc0gv3 ARG-tmpp67y9 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1003 CLAIM-1054 CLAIM-tmpotbk7 CLAIM-655 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1003 CLAIM-1054 CLAIM-1430 CLAIM-655 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpxhlez: An absence of demand can be an absence of the capacity to demand
 
@@ -74,7 +74,7 @@ indicate absence of the capacity to demand.**"
   away what only an unasked query needs. Here routine demand rewards the
   producer that dropped what only an unexpressed demand needs.
 - **The record's revealed-demand claims**: demand engineered or governed
-  by the supplier stops being evidence of service ([CLAIM-tmpotbk7](CLAIM-tmpotbk7.md));
+  by the supplier stops being evidence of service ([CLAIM-1430](CLAIM-1430.md));
   measured demand can move with no taste changing ([CLAIM-655](CLAIM-655.md)).
 
 ## What the toy model shows

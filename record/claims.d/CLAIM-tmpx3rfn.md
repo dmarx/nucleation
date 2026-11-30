@@ -27,7 +27,7 @@ line:
 - gamed-evaluators
 - transient-support
 rests_on:
-- CLAIM-tmpca3a7
+- CLAIM-1391
 grounds:
 - THEORY-1339
 summary: >-

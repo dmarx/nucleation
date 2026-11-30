@@ -16,7 +16,7 @@ bears_on:
 - QUESTION-059
 - QUESTION-053
 ---
-<!-- inactive-ok-file: CLAIM-437 CLAIM-441 CLAIM-468 CLAIM-tmphyvh3 CLAIM-439 TERM-082 CLAIM-tmpkh2wh — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-441 CLAIM-468 CLAIM-1411 CLAIM-439 TERM-082 CLAIM-tmpkh2wh — Proposed; the record's sense of felt and its term for consciousness, cited where the summary uses them -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-438 CLAIM-tmphxx78 CLAIM-tmptjo0d CLAIM-tmpndl8b CLAIM-tmpfn2fg CLAIM-tmptme3r CLAIM-tmpwrata CLAIM-tmpoj45s — Proposed; the claims the summary reports, cited where it reports them -->
 <!-- inactive-ok-file: TERM-076 TERM-tmpumegn TERM-tmp06pwe TERM-tmpirhuh TERM-tmpu7s9n TERM-tmpecif9 TERM-tmpxp9gg — Proposed; the record's terms the summary is stated in, cited at first use -->
 <!-- inactive-ok-file: SYNTHESIS-021 SYNTHESIS-tmpix86o SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpmh2jz SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmplyx8o THEORY-101 — Proposed or Open; the accounts this summarizes, the objection that holds the line back, and the leads that would move it -->
@@ -89,7 +89,7 @@ Three further parts hang off this chain without feeding it:
 
 A status review of the line on 2026-11-29 decided its load-bearing
 entries. The root thesis is now held ([CLAIM-039](../claims.d/CLAIM-039.md)), and so are action
-readiness as subthreshold potentiation ([CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)), cycling winning
+readiness as subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md)), cycling winning
 moves as nonintegrability ([CLAIM-451](../claims.d/CLAIM-451.md)), anxiety as governance-maintained
 ([CLAIM-446](../claims.d/CLAIM-446.md)), the motivating perspective ([TERM-104](../terms.d/TERM-104.md)), the feed
 ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)), the case of corporate sanctions that ended ([CASE-405](../cases.d/CASE-405.md)) and
@@ -101,7 +101,7 @@ appraisal as negotiation among perspectives ([CLAIM-440](../claims.d/CLAIM-440.m
 liking as perspective-relative ([CLAIM-437](../claims.d/CLAIM-437.md)) are Proposed on three
 unanswered objections: the case of flow ([CLAIM-441](../claims.d/CLAIM-441.md)), the intensity clause
 ([CLAIM-468](../claims.d/CLAIM-468.md)), and the owner's own correction that where no contest was seen,
-valence is unobserved rather than undefined ([CLAIM-tmphyvh3](../claims.d/CLAIM-tmphyvh3.md)). The level
+valence is unobserved rather than undefined ([CLAIM-1411](../claims.d/CLAIM-1411.md)). The level
 account ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)) rests on [CLAIM-437](../claims.d/CLAIM-437.md) and waits with it. Most of the
 rest of the line was filed in the last days of November 2026; where
 nothing yet argues from an entry, it stays Proposed until something does.
@@ -138,7 +138,7 @@ answered its question.
 
 - **Answers to three objections.** The valence account, and the level
   account with it, wait on the flow case ([CLAIM-441](../claims.d/CLAIM-441.md)), the intensity clause
-  ([CLAIM-468](../claims.d/CLAIM-468.md)) and the owner's correction ([CLAIM-tmphyvh3](../claims.d/CLAIM-tmphyvh3.md)), the last of
+  ([CLAIM-468](../claims.d/CLAIM-468.md)) and the owner's correction ([CLAIM-1411](../claims.d/CLAIM-1411.md)), the last of
   which is the owner's to adopt.
 - **Reading.** The works the newest parts rest on have been identified
   but not read: the hyper-palatability studies, a recent review of

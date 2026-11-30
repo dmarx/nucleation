@@ -110,13 +110,13 @@ in this claim the items are fixed and who is counted moves.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
 
-<!-- inactive-ok-file: CLAIM-tmpotbk7 CLAIM-657 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-657 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A7 §10, "Curation curates its own evaluators":
 readers dissatisfied with a paper leave, those who remain approve, and
 "Nobody's preferences need have changed", cited correctly as this claim.
 A separates three mechanisms, selection of consumers (this claim),
 transformation of consumers (the record's engineered demand,
-[CLAIM-tmpotbk7](CLAIM-tmpotbk7.md)) and selection of questions ([CLAIM-657](CLAIM-657.md)'s costly
+[CLAIM-1430](CLAIM-1430.md)) and selection of questions ([CLAIM-657](CLAIM-657.md)'s costly
 discovery), and says the first and third are the owner's distinction in
 [CLAIM-657](CLAIM-657.md), which is right.

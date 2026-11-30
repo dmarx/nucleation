@@ -2,14 +2,14 @@
 status: Proposed
 title: 'A self-maintaining interest and an addictive regime differ in whether competing concerns can still revise its precedence'
 between:
-- CLAIM-tmp1njmb
+- CLAIM-1352
 - CLAIM-tmpoj45s
 bears_on:
 - QUESTION-267
 rests_on:
 - CLAIM-tmp29zzn
 statement: >-
-  An interest that sustains itself (CLAIM-tmp1njmb) and an addictive regime
+  An interest that sustains itself (CLAIM-1352) and an addictive regime
   (CLAIM-tmpoj45s) can match in intensity, persistence, pleasantness and
   self-reinforcement; they differ in whether the agent's competing
   perspectives keep the capacity to revise the activity's precedence, to
@@ -60,16 +60,16 @@ summary: >-
   "responsiveness to competing concerns", "capacity to suspend pursuit" and
   "developmental consequences". A31 cites the record's self-maintaining
   interest for the point that self-maintenance "is not inherently
-  pathological"; the interest is [CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md). The wording is A's
+  pathological"; the interest is [CLAIM-1352](../claims.d/CLAIM-1352.md). The wording is A's
   (ChatGPT, in both exchanges); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp1njmb CLAIM-tmpoj45s CLAIM-tmp29zzn LIT-tmp9h8py CLAIM-tmpyk6bi CLAIM-286 — Proposed or Deferred; the sides, the claim it rests on, a model that does not separate them, and the criterion it borrows -->
+<!-- inactive-ok-file: CLAIM-1352 CLAIM-tmpoj45s CLAIM-tmp29zzn LIT-tmp9h8py CLAIM-1454 CLAIM-286 — Proposed or Deferred; the sides, the claim it rests on, a model that does not separate them, and the criterion it borrows -->
 
 # DISTINCTION-tmpvs0xa: A self-maintaining interest and an addictive regime differ in whether competing concerns can still revise its precedence
 
 ## The sides
 
-- **A self-maintaining interest** ([CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md)). Discrimination,
+- **A self-maintaining interest** ([CLAIM-1352](../claims.d/CLAIM-1352.md)). Discrimination,
   valuation, action and learning support one another, so an activity begun
   for other reasons comes to be kept up without what began it.
 - **An addictive regime** ([CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md)). The activity's repeated wins
@@ -80,8 +80,8 @@ Both are self-reinforcing. A31 §3 makes the point: the record's account of
 self-maintaining interest "reminds us that self-maintaining interest is not
 inherently pathological. We need something beyond positive feedback to
 distinguish addiction." (A31 cites, by the concrete code it has on the default branch,
-[CLAIM-tmpyk6bi](../claims.d/CLAIM-tmpyk6bi.md), the result on the coupled competence–valuation model; the
-interest itself is [CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md).)
+[CLAIM-1454](../claims.d/CLAIM-1454.md), the result on the coupled competence–valuation model; the
+interest itself is [CLAIM-1352](../claims.d/CLAIM-1352.md).)
 
 ## Telling them apart
 

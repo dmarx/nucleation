@@ -27,8 +27,8 @@ line:
 - pragmatic-transport
 - evidence-for-experience
 rests_on:
-- CLAIM-tmpf5onw
-- CLAIM-tmp93fmg
+- CLAIM-1401
+- CLAIM-1383
 summary: >-
   The assistant's (Claude, in this session), derived at the owner's
   request of 2026-11-29: "operationalize recommendations from that line

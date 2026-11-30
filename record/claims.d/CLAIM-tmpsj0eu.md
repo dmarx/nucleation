@@ -25,9 +25,9 @@ date: '2026-11-28'
 line:
 - organizational-affect
 rests_on:
-- CLAIM-tmpaqezl
-- CLAIM-tmp85bhw
-- CLAIM-tmps1h34
+- CLAIM-1386
+- CLAIM-1376
+- CLAIM-1437
 summary: >-
   A24 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), A's correction of its own A22 §4 after the owner's U13 ("I'm
@@ -41,7 +41,7 @@ summary: >-
 complements:
 - CLAIM-tmpd243w
 ---
-<!-- inactive-ok-file: CLAIM-tmps1h34 THEORY-1286 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1437 THEORY-1286 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpsj0eu: Contagion and affective formation differ by route, not kind
 
@@ -71,8 +71,8 @@ appreciation in three communities).
 
 ## Relation to held entries
 
-It applies [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md) (readiness is subthreshold potentiation) and
-[CLAIM-tmps1h34](CLAIM-tmps1h34.md) (emotion communicates affect as a claim; the communication is
+It applies [CLAIM-1386](CLAIM-1386.md) (readiness is subthreshold potentiation) and
+[CLAIM-1437](CLAIM-1437.md) (emotion communicates affect as a claim; the communication is
 not the affect) to communication between organizations. [THEORY-1286](../theory.d/THEORY-1286.md)'s
 affect "reactivated anew in each event" with bodies "attuned to it
 differentially" is a reading that agrees with it; the claim does not rest on

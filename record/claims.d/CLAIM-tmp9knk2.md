@@ -20,7 +20,7 @@ line:
 - distributed-agency
 complements:
 - CLAIM-656
-- CLAIM-tmpzml5c
+- CLAIM-1458
 statement: >-
   A curator such as a newspaper is instituted to do delegated epistemic
   labour on its readers' behalf, economizing their bounded attention, an
@@ -38,11 +38,11 @@ summary: >-
   which holds that attention revenue selects against investigation, from
   what is produced to what the curator is for; the record's search
   thread holds the same divergence for a ranking's owner, engagement and
-  revenue displacing relevance ([CLAIM-tmpzml5c](CLAIM-tmpzml5c.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+  revenue displacing relevance ([CLAIM-1458](CLAIM-1458.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv5kyd — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-656 CLAIM-tmpzml5c — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-656 CLAIM-1458 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmp9knk2: A curator rewarded for attention can come to extract the resource it was instituted to conserve
 
@@ -65,4 +65,4 @@ objectives are not necessarily opposed ... But they are not equivalent."
 
 [CLAIM-656](CLAIM-656.md) is about what attention revenue selects against. This claim is
 about the curator's objective, which [CLAIM-656](CLAIM-656.md) takes as given. The same
-inversion in search is [CLAIM-tmpzml5c](CLAIM-tmpzml5c.md)'s engine side.
+inversion in search is [CLAIM-1458](CLAIM-1458.md)'s engine side.

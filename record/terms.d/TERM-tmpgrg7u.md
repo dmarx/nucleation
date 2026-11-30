@@ -30,11 +30,11 @@ summary: >-
   function. It may involve the construction of new objects of evaluation."
   A20 §7: "a historically stabilized disposition to generate particular
   kinds of consummatory appraisal". Refinement against revaluation is the
-  distinction [CLAIM-tmpk8knm](../claims.d/CLAIM-tmpk8knm.md) draws for values in general. The wording is
+  distinction [CLAIM-1423](../claims.d/CLAIM-1423.md) draws for values in general. The wording is
   A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-839 CLAIM-tmp8kk5p CLAIM-tmpd243w CLAIM-tmpk8knm CLAIM-tmple6cc CLAIM-tmpnc0v3 TERM-tmpauo0b — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-839 CLAIM-tmp8kk5p CLAIM-tmpd243w CLAIM-1423 CLAIM-tmple6cc CLAIM-tmpnc0v3 TERM-tmpauo0b — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # TERM-tmpgrg7u: taste (consummatory orderings)
 
@@ -61,7 +61,7 @@ may have contracted" ([CLAIM-tmple6cc](../claims.d/CLAIM-tmple6cc.md)).
 
 ## Neighbours
 
-- [CLAIM-tmpk8knm](../claims.d/CLAIM-tmpk8knm.md): a new value is a newly consequential distinction, as
+- [CLAIM-1423](../claims.d/CLAIM-1423.md): a new value is a newly consequential distinction, as
   against a reweighting. Taste's refinement and domain expansion are that
   claim's consummatory case; revaluation is the reweighting it sets apart.
 - [CLAIM-341](../claims.d/CLAIM-341.md): judgements reshape the observer of later observations; A18
