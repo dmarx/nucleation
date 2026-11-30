@@ -18,7 +18,7 @@ prompted:
 - ADR-158
 - ADR-159
 - ADR-160
-- ADR-tmpp4mz4
+- ADR-161
 pull_requests:
 - https://github.com/dmarx/nucleation/pull/888
 - https://github.com/dmarx/nucleation/pull/889
@@ -55,7 +55,7 @@ summary: >-
   of the docs index against the views, and sequencing units that touch the
   same entries.
 ---
-<!-- inactive-ok-file: ADR-tmpp4mz4 ADR-156 ADR-157 ADR-158 ADR-159 ADR-160 — Proposed or new; the decisions this retrospective reviews or that the session prompted -->
+<!-- inactive-ok-file: ADR-161 ADR-156 ADR-157 ADR-158 ADR-159 ADR-160 — Proposed or new; the decisions this retrospective reviews or that the session prompted -->
 
 # RETRO-tmpt3y19: The session of 2026-11-28 to 30
 
@@ -72,7 +72,7 @@ One session under the dialectic regime ([ADR-127](../decisions.d/ADR-127.md)), f
 - **A status review** of organizational affect ([#895](https://github.com/dmarx/nucleation/issues/895)): ten promotions.
 - **Two decisions on readings.** A reading an adopted term draws on is
   held ([ADR-158](../decisions.d/ADR-158.md)), and readings carry a warrant and are held by the claims'
-  test ([ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md), [#896](https://github.com/dmarx/nucleation/issues/896)).
+  test ([ADR-161](../decisions.d/ADR-161.md), [#896](https://github.com/dmarx/nucleation/issues/896)).
 - **The style guide** ([ADR-157](../decisions.d/ADR-157.md)) with two rules on the assistant's own
   writing ([ADR-159](../decisions.d/ADR-159.md), [ADR-160](../decisions.d/ADR-160.md)) and eight claims persisting their reasoning
   ([#893](https://github.com/dmarx/nucleation/issues/893)).
@@ -167,7 +167,7 @@ One session under the dialectic regime ([ADR-127](../decisions.d/ADR-127.md)), f
    entries another open unit edits waits for it, or joins it.
 5. **"Objects a pull request needs are filed in it"** is a candidate
    amendment to [ADR-071](../decisions.d/ADR-071.md), for the owner.
-6. **The warrant sweep.** [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md)'s pilot covered five readings; the
+6. **The warrant sweep.** [ADR-161](../decisions.d/ADR-161.md)'s pilot covered five readings; the
    rest go line by line with each line's status review.
 
 ## The devlog notes it answers
@@ -177,7 +177,7 @@ One session under the dialectic regime ([ADR-127](../decisions.d/ADR-127.md)), f
 - 2026-11-29, 19:05: objects a pull request needs are filed in it.
   Recommendation 5.
 - 2026-11-29, 20:47: readings stayed Proposed because status carried
-  evidential strength. Answered by [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md).
+  evidential strength. Answered by [ADR-161](../decisions.d/ADR-161.md).
 - 2026-11-30, 01:19: a new view needs its docs index entry. Recommendation
   3.
 
