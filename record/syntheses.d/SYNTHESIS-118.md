@@ -5,11 +5,31 @@ formerly:
 - SYNTHESIS-tmpt1te9
 title: 'Learning-and-inquiry: eight parts, no sequence'
 statement: >-
-  The learning-and-inquiry line is eight part accounts and three claims
-  integrated directly, which meet only through relations their components
-  store, most of them at self-formation, and which no entry orders as a
-  sequence
-version: 1
+  The learning-and-inquiry line is eight part accounts and the claims,
+  terms and questions integrated directly, three from its founding and
+  five threads filed since, on asking and answering together, bounded
+  cognition, stable classes and certification, production and
+  consumption, and intelligence; they meet only through relations their
+  components store, most of them at self-formation and at the
+  resource-bounded specification and transition thresholds the newer
+  threads rest on, and no entry orders them as a sequence
+version: 2
+history:
+- version: 2
+  date: '2026-11-30'
+  note: >-
+    Revised for the line's executive summary (ADR-156), which found it out
+    of date: the line held some sixty entries filed since 2026-11-21 that
+    it did not integrate, among them in-force claims (CLAIM-1575,
+    CLAIM-1580, CLAIM-1190, CLAIM-1025, CLAIM-1115, CLAIM-1157,
+    CLAIM-1008, CLAIM-1203, TERM-160), which met its defeated_if. A new
+    section, "Since 2026-11-21", integrates the line's in-force entries
+    and the Proposed ones they are argued with, in five threads; the
+    relations and the links not stated are extended to match. Entries the
+    line holds that are mapped only by exchange accounts of other lines
+    (SYNTHESIS-122, SYNTHESIS-125) and are not argued with these are
+    listed in that section and left to them. One component is new, the
+    assistant's integration of the formal parts, filed for the summary.
 defeated_if: >-
   A part account or component misstated or misattributed here, with its
   standing; an in-force entry whose line includes learning-and-inquiry
@@ -39,6 +59,49 @@ integrates:
 - CLAIM-535
 - CLAIM-402
 - CLAIM-794
+- TERM-160
+- CLAIM-1115
+- CLAIM-1190
+- CLAIM-1025
+- CLAIM-1157
+- QUESTION-520
+- CLAIM-1008
+- CLAIM-1203
+- CLAIM-996
+- CLAIM-1140
+- CLAIM-1016
+- CLAIM-1235
+- CLAIM-1222
+- CLAIM-1360
+- CLAIM-1404
+- CLAIM-1450
+- CLAIM-1408
+- CLAIM-1424
+- CLAIM-1417
+- CLAIM-1337
+- CLAIM-1277
+- CLAIM-1297
+- CLAIM-821
+- CLAIM-831
+- CLAIM-851
+- QUESTION-555
+- CLAIM-1520
+- CLAIM-1529
+- CLAIM-1543
+- CLAIM-1541
+- CLAIM-1523
+- CLAIM-1102
+- CLAIM-1134
+- TERM-157
+- QUESTION-558
+- CLAIM-1575
+- CLAIM-1580
+- CLAIM-1576
+- CLAIM-1577
+- CLAIM-1578
+- CLAIM-1579
+- CLAIM-1228
+- CLAIM-tmpeqkfk
 summary: >-
   The account of the learning-and-inquiry line over the accounts of its
   parts ([ADR-083](../decisions.d/ADR-083.md)'s coverage), due at this synthesis review by [ADR-130](../decisions.d/ADR-130.md)'s
@@ -50,8 +113,11 @@ summary: >-
   [SYNTHESIS-110](SYNTHESIS-110.md) and is integrated here as well because [ADR-130](../decisions.d/ADR-130.md) gathers it
   directly. The relations between the parts given here are those the
   components store or state in their bodies, each attributed. The account
-  adds nothing of its own; its standing is its components'.
+  adds nothing of its own; its standing is its components'. Version 2
+  (2026-11-30) integrates, in a section of its own, the line's in-force
+  entries filed since and the Proposed entries argued with them.
 ---
+<!-- inactive-ok-file: CLAIM-996 CLAIM-1140 CLAIM-1016 CLAIM-1235 CLAIM-1222 CLAIM-1360 CLAIM-1404 CLAIM-1450 CLAIM-1408 CLAIM-1424 CLAIM-1417 CLAIM-1337 CLAIM-1277 CLAIM-1297 CLAIM-821 CLAIM-831 CLAIM-851 CLAIM-1520 CLAIM-1529 CLAIM-1543 CLAIM-1541 CLAIM-1523 CLAIM-1102 CLAIM-1134 TERM-157 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1579 CLAIM-1106 CLAIM-1574 CLAIM-tmpeqkfk SYNTHESIS-122 SYNTHESIS-125 SYNTHESIS-128 CLAIM-1002 CLAIM-1004 CLAIM-1148 CLAIM-1177 CLAIM-1188 CLAIM-1264 CLAIM-1298 CLAIM-1329 QUESTION-520 — Proposed, Superseded or Answered; components integrated in version 2's section "Since 2026-11-21", cited with their standing -->
 <!-- inactive-ok-file: SYNTHESIS-109 SYNTHESIS-110 SYNTHESIS-111 SYNTHESIS-112 SYNTHESIS-113 SYNTHESIS-114 SYNTHESIS-115 SYNTHESIS-116 CLAIM-794 — Proposed; part accounts and a component of this account, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-732 CLAIM-719 CLAIM-762 CLAIM-780 CLAIM-090 CLAIM-182 CLAIM-184 CLAIM-189 CLAIM-191 CLAIM-315 CLAIM-772 CLAIM-789 CLAIM-790 CLAIM-793 ARG-035 ARG-124 TERM-131 — Proposed or Open; the part accounts and components cited, with their standing -->
 <!-- inactive-ok-file: CLAIM-823 CLAIM-802 CLAIM-839 CLAIM-828 CLAIM-807 CLAIM-837 SYNTHESIS-120 TERM-138 SYNTHESIS-119 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" and cited in the note of that date -->
@@ -225,6 +291,133 @@ for revising the mechanism ([CLAIM-719](../claims.d/CLAIM-719.md), Proposed); [C
 account records as not stated that a collective learns only if every link
 holds, up to revision of the standards of uptake.
 
+## Since 2026-11-21
+
+*Version 2. The line has gained some sixty entries since version 1, most
+from three exchanges with ChatGPT ("Explain First Contact RL", 2026-11-23;
+"Hyper article interpretation", 2026-11-22 to 25; "Explain Questions
+Answer Game", 2026-11-28), from the owner's request of 2026-11-27 to
+connect resource-bounded inquiry with cognitive load theory, and from the
+owner's thesis on intelligence of 2026-11-29. This section integrates the
+line's in-force entries and the Proposed ones argued with them, in five
+threads. Where a thread is mapped as well by an exchange account of other
+lines, that account is named.*
+
+### Asking and answering together
+
+**The joint inquiry frontier (TERM-160, Active).** The question–answer pairs
+an agent can bring about together within one budget and horizon; its
+question side is the inquiry frontier's investigable set (TERM-092), its
+answer side the answer frontier. Inquiry can fail at three sites, forming
+queries, producing answers and their joint realizability, and the third
+is not reducible to the first two (CLAIM-1190, Active, demonstrated). At one
+budget the two frontiers do not fix the jointly attainable pairs; their
+budget-indexed families do when costs compose by a declared rule, and
+"what is left over is the rule" (CLAIM-1115, Active, demonstrated). By a
+deadline, what can be posed and answered lies between an inner bound
+(the two run one after the other) and an outer bound (each fits alone)
+(CLAIM-1025, Active, demonstrated). Asking and answering being each bounded
+does not make them compete: a common budget, bottleneck or sequential
+dependence supplies the coupling (CLAIM-1157, Active, demonstrated), which
+answers QUESTION-520. The best depth of inquiry before a deadline is
+interior and depends on the deadline and the target's response dynamics
+(CLAIM-1008, Active, demonstrated), and a longer deadline can make a much
+shallower inquiry best (CLAIM-1203, Active, demonstrated). These are A's, from
+"Explain First Contact RL", and SYNTHESIS-122 maps them in that exchange.
+
+**Permission to inquire (all Proposed, interpretive unless stated).**
+Permission is a second-order query within the proponent's and the
+authority's budgets (CLAIM-996); where the evidence for authorizing needs
+the authorization, failing to persuade does not show worthlessness
+(CLAIM-1140); a standing grant changes the unit of authorization
+(CLAIM-1016); in a two-state model the state with neither permission nor
+evidence is absorbing, and only unconditioned permission or seed evidence
+leaves it (CLAIM-1235, demonstrated, the assistant's). Formulating a question,
+having standing, having resources and making findings consequential are
+four separate achievements (CLAIM-1222). CLAIM-996 is load-bearing: five
+entries rest on it.
+
+### Bounded cognition (all Proposed, interpretive)
+
+Filed at the owner's request of 2026-11-27, from the assistant's reading
+of cognitive load theory, not yet from the works (LEAD-297). Intrinsic
+load is CLAIM-571's transition threshold in a mind, and working memory a peak
+budget (CLAIM-1360); cognitive load theory prices a peak and
+resource-rational analysis a total, so bounded inquiry needs both
+(CLAIM-1404); germane load is CLAIM-475's stored specification in a mind, and
+the expertise reversal effect its rider (CLAIM-1450); extraneous load is
+material no solution needs, the same cost the record prices for its own
+readers (CLAIM-1408); the three loads specify legibility's resources for an
+observer bounded by working memory (CLAIM-1424, load-bearing: five entries
+rest on it); and legibility is ordered relative to the observer's rule
+class as well as the task (CLAIM-1417). SYNTHESIS-128 (gamed-evaluators)
+also integrates CLAIM-1424.
+
+### Stable classes and certification (all Proposed, interpretive)
+
+Noticing a distinction that keeps a class stable is one way an inquiry
+progresses (CLAIM-1337, the owner's): conflated operations can be evaluated
+apart and conclusions carried across contexts, which does not show the
+class correct (CLAIM-1277, A's), and an inquiry can be read as an atlas of
+partial representations whose compatibility is governed (CLAIM-1297,
+A's). Evidence that a system learned a distinction certifies only against
+a null (CLAIM-821); whether the null is a case of CLAIM-402's effect model
+(CLAIM-831) or a fourth route beside it (CLAIM-851) is held as two
+alternatives that object to each other.
+
+### Production and consumption (all Proposed, interpretive)
+
+From "Explain Questions Answer Game", on the owner's QUESTION-555
+(Open): A first joined production–consumption and question–answer as one
+family of coupled, resource-bounded processes (CLAIM-1520, answering it),
+then objected that the relations are better related by composition than
+by reduction (CLAIM-1529, a counter to CLAIM-1520). Supply–demand and
+production–consumption come apart (CLAIM-1543); consumption has a
+capability frontier of its own, so an absence of demand need not be an
+absence of need (CLAIM-1541); cheaper production makes scarce the developed
+capacity to direct attention (CLAIM-1523).
+
+### Intelligence
+
+The owner's thesis (CLAIM-1580, Active since 2026-11-30, interpretive):
+intelligence is possessing a model that maps, to low error, the current
+distribution of questions an inquiry reaches to the distribution that
+will be brought about, by its going on and by its acquiring a capability.
+It rests on CLAIM-1575 (Active, demonstrated, the assistant's): a capability's
+utility is the coverage it adds under the distribution it brings about,
+which can be zero under the present one and positive under its own; that
+rests on CLAIM-1042's coverage. On QUESTION-558 (Open), the rival reading,
+that intelligence varies inversely with how far an inquiry's momentum can
+be inferred (CLAIM-1577), is not withdrawn; CLAIM-1576 holds the two true of
+different capabilities; CLAIM-1579 (demonstrated) that "low error" must be
+error in predicted utility, not in the distribution; CLAIM-1578 that the
+model need be accurate only where the inquiry goes, so intelligence
+belongs to an inquirer on a trajectory. All four are Proposed; CLAIM-1574
+is Superseded by CLAIM-1580. Earlier, the owner proposed intelligence as
+epistemic richness, a property of an ecology of inquiry (CLAIM-1102,
+CLAIM-1134, Proposed), and TERM-157 (Proposed) names epistemic ecological
+intelligence; CLAIM-1580 complements A's CLAIM-1106, intelligence as the
+adaptive organization of that richness.
+
+### Two integrations
+
+CLAIM-1228 (Proposed, A's) orders inquiry, representation, legibility,
+governance and learning as a loop (see the note of 2026-11-25).
+CLAIM-tmpeqkfk (Proposed, interpretive, the assistant's, 2026-11-30) holds that
+the line's demonstrated results on distinctions, capacity and inquiry
+each index an achievement by a budget and turn on its form; it rests on
+CLAIM-557, CLAIM-571, CLAIM-569, CLAIM-475, CLAIM-1157 and CLAIM-1025,
+and excludes the parts on collectives and transmission.
+
+### Left to the exchange accounts
+
+Some Proposed entries the line holds are mapped by SYNTHESIS-122 or
+SYNTHESIS-125 and argued with none of the threads above: on maintained
+perspectives and inquiry ecologies (among them CLAIM-1002 to CLAIM-1004,
+CLAIM-1148, CLAIM-1177, CLAIM-1188), on memes and misunderstanding
+(CLAIM-1264, CLAIM-1298, CLAIM-1329) and others. This account leaves them
+to those accounts and does not restate them.
+
 ## How the parts relate
 
 Every relation here is stored in a component's frontmatter or stated in its
@@ -299,6 +492,25 @@ reliable reaching ([CLAIM-567](../claims.d/CLAIM-567.md)'s body).
   by fast mixing in a chain with separated rates are [CLAIM-581](../claims.d/CLAIM-581.md)'s budgeted
   classes ([SYNTHESIS-109](SYNTHESIS-109.md)), citing [CLAIM-780](../claims.d/CLAIM-780.md) (Proposed).
 
+**The newer threads and the earlier parts.** Each relation is stored in
+the newer entry's `rests_on`:
+
+- CLAIM-1157 and CLAIM-1008 rest on CLAIM-475 (SYNTHESIS-114), and
+  CLAIM-996 does too; CLAIM-1025 rests on CLAIM-1157, and CLAIM-1203 on
+  CLAIM-1008.
+- CLAIM-1360 rests on CLAIM-571 and CLAIM-567 (SYNTHESIS-112);
+  CLAIM-1404 on CLAIM-1360, CLAIM-571 and CLAIM-1157; CLAIM-1450 on
+  CLAIM-475 (SYNTHESIS-114); CLAIM-1417 on CLAIM-455 (SYNTHESIS-109).
+- CLAIM-821, CLAIM-831 and CLAIM-851 rest on CLAIM-402.
+- CLAIM-1228 rests on CLAIM-470, CLAIM-535, CLAIM-523 and CLAIM-532.
+- CLAIM-tmpeqkfk rests on CLAIM-557 (SYNTHESIS-109), CLAIM-571 and CLAIM-569
+  (SYNTHESIS-112), CLAIM-475 (SYNTHESIS-114), CLAIM-1157 and CLAIM-1025.
+
+So the newer threads attach to the earlier parts mostly through two
+entries: CLAIM-475's resource-bounded specification and CLAIM-571's
+transition threshold. The intelligence thread attaches to none of them:
+CLAIM-1575 rests on CLAIM-1042, which is in other lines.
+
 ## Not stated on the record
 
 - **That the parts form a sequence,** from distinctions to learning,
@@ -334,6 +546,20 @@ reliable reaching ([CLAIM-567](../claims.d/CLAIM-567.md)'s body).
   inquires as one account.** [ADR-130](../decisions.d/ADR-130.md) found that the eight accounts
   together answer that question; no entry states the answer as a claim,
   and the relations above are pairwise.
+
+- **That the intelligence thread's distribution of questions is the
+  joint inquiry frontier's.** CLAIM-1575 and CLAIM-1580 speak of the
+  distribution of questions an inquiry reaches; TERM-160 and CLAIM-1025
+  of the question–answer pairs attainable under a budget. No entry ties
+  the two, or says whether a capability's utility is measured on that
+  frontier.
+- **That the intelligence of CLAIM-1580 and the epistemic richness of
+  CLAIM-1134 are one property.** CLAIM-1580 complements CLAIM-1106, and
+  no entry says how a model of where an inquiry goes relates to the
+  richness of an ecology's ways of asking.
+- **That cognitive load theory's loads are the record's budgets in
+  fact.** CLAIM-1360 to CLAIM-1450 are readings from memory of the
+  theory; LEAD-297 would read it.
 
 ## Note of 2026-11-21: the exchange "Rich Get Richer Power Laws" and the links not stated
 
