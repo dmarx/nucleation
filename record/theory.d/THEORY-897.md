@@ -46,7 +46,6 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim this bears on and the companion filed from the same reading, named -->
 
 # THEORY-897: Anxiety alters learning-rate adjustment
 

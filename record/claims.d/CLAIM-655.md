@@ -96,3 +96,27 @@ that specialization on the remaining users is wrong: A37 §8, "A product is
 allowed to specialize", and the normative issue arises only where the
 firm's claims of success concern a broader population than its data now
 represent.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §5, A25 §7, A26 §9
+
+<!-- inactive-ok-file: CLAIM-tmp6svtt — Proposed or new; cited in the note of 2026-11-28 -->
+
+A's network model reaches the same lesson by another weighting: exposure
+skews, by curatorial reweighting across scales or by recirculation of a
+class reshared more often, while no taste changes. Filed as A's
+[CLAIM-tmp6svtt](CLAIM-tmp6svtt.md) (complements), with the assistant's bound under fresh supply,
+[CLAIM-tmpkgomx](CLAIM-tmpkgomx.md). A parallel: here the population is fixed and the items move;
+in this claim the items are fixed and who is counted moves.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
+
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-657 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Applied, in A's voice. A7 §10, "Curation curates its own evaluators":
+readers dissatisfied with a paper leave, those who remain approve, and
+"Nobody's preferences need have changed", cited correctly as this claim.
+A separates three mechanisms, selection of consumers (this claim),
+transformation of consumers (the record's engineered demand,
+[CLAIM-1430](CLAIM-1430.md)) and selection of questions ([CLAIM-657](CLAIM-657.md)'s costly
+discovery), and says the first and third are the owner's distinction in
+[CLAIM-657](CLAIM-657.md), which is right.

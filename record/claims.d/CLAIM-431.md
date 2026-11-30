@@ -11,7 +11,7 @@ statement: >-
   between harm as concern and harm as threat, and with it the line between a
   remorseful and a psychopathic corporation, does not hold, and the clinical
   word adds nothing to a description of its incentives
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-29'
@@ -34,6 +34,10 @@ history:
     corporation "does not hold", which is what QUESTION-265 asks of
     remorse in a corporation. Found when the corporate-affect part
     was checked for a root question (2026-11-10). No other change.
+- version: 5
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 role: counter
 warrant: interpretive
 tags:
@@ -62,10 +66,10 @@ summary: >-
 answers:
 - QUESTION-265
 ---
-<!-- inactive-ok-file: CASE-405 CLAIM-1169 CLAIM-1136 NOTE-2392 — new, Proposed or Skimmed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1169 CLAIM-1136 NOTE-2392 — new, Proposed or Skimmed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 
-<!-- inactive-ok-file: CLAIM-432 CLAIM-039 THEORY-892 — Proposed; the claims and reading this objection argues from or against, cited as open -->
+<!-- inactive-ok-file: CLAIM-432 THEORY-892 — Proposed; the claims and reading this objection argues from or against, cited as open -->
 <!-- inactive-ok-file: LIT-1432 — Unavailable, no lawful full text; its abstract's "as if", not leaned on as read -->
 
 # CLAIM-431: Corporate remorse cannot be told from prudence
@@ -173,3 +177,7 @@ way**: no case holds reputation and benefit fixed.
   of the record, not to the harm.
 
 The status is unchanged.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+A12 §16 (ChatGPT) proposes "a counterfactual test of organizational concern" that is this claim's question without citing it: between two acts equivalent on the organization's "independently identified performance objectives", one improving a constituent's condition, a systematic preference for it "supplies some evidence that the constituent's condition has significance beyond its contribution to those objectives". A concedes this claim's point in its own words: willingness to bear costs "might reflect reputational benefits, expected future reciprocity or constraints not adequately controlled by the experiment". In the assistant's reading (Claude, in this session) the probe separates remorse, or direct concern, from prudence only if what is held equal includes everything this claim says installed concern serves, which is [CLAIM-1169](CLAIM-1169.md)'s condition for the reversion test; [LEAD-tmp4rwtn](../leads.d/LEAD-tmp4rwtn.md) files the probe with that condition. A10 §5's distinction between relieving a complaint's source and silencing the complaint ([DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md)) has the same limit, stated there. No status change.

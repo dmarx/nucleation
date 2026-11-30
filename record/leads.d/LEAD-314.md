@@ -34,7 +34,7 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: CLAIM-1415 CLAIM-1411 CLAIM-1459 — new; the claims this lead would ground -->
-<!-- inactive-ok-file: CLAIM-918 CLAIM-446 SYNTHESIS-050 SYNTHESIS-087 — Proposed; the formal results it would draw on -->
+<!-- inactive-ok-file: CLAIM-918 SYNTHESIS-050 SYNTHESIS-087 — Proposed; the formal results it would draw on -->
 
 # LEAD-314: Formalize the will-organization as the state of the grant scheme
 

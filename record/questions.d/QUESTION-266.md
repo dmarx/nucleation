@@ -23,6 +23,7 @@ summary: >-
   of its own potential (confidence and metacognition paradigms). The
   claims are tested where the layers come apart.
 ---
+<!-- inactive-ok-file: CLAIM-tmpa97fi — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the objection and reading filed with this batch, cited as open -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-439 THEORY-662 — Proposed or Open; the account and candidate this question would test, cited as open -->
 
@@ -123,3 +124,16 @@ three layers must use 268's answer. This question: "an ordering serving as
 the negotiation's potential in the system's conflicts"; [QUESTION-268](QUESTION-268.md):
 "What record of an organization's or an animal's conduct shows that one
 ordering prevails in the negotiation among its perspectives".
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U7–A13 §11, U10–A18 §7
+
+A13 §11 extends this question's three layers to five (consummatory
+appraisal, local accommodation, local reproductive disposition,
+motivational authority, reflexive availability), insisting "we must not
+operationalize all five quantities using the same observed action", and
+A18 §7 adds an intervention profile (removal, continuation, substitution,
+restoration, completion) and a neutral reference by matched encounters
+independently assessed. Both are carried in [LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md) (A's). The
+assistant's [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) shows why the choice-independent hedonic marker is needed
+in A's own model: without it, feedback strength and its authority enter
+choice only as a product.

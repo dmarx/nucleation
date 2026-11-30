@@ -58,7 +58,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: THEORY-091 THEORY-094 THEORY-100 THEORY-023 THEORY-298 — Proposed; the readings that give each kind of evidence its limit, grounds of a Proposed claim -->
-<!-- inactive-ok-file: CLAIM-039 CLAIM-003 — Proposed; the claims QUESTION-048 says need the answer, named, not leaned on -->
+<!-- inactive-ok-file: CLAIM-003 — Proposed; the claims QUESTION-048 says need the answer, named, not leaned on -->
 
 # CLAIM-643: No evidence held separates experience from access
 

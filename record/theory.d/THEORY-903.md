@@ -38,7 +38,7 @@ summary: >-
   the mechanism by which safety behaviours act, and diagnosed anxiety
   disorders are thinly represented.
 ---
-<!-- inactive-ok-file: CLAIM-446 THEORY-058 — Proposed; the claim and account this bears on, named, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-058 — Proposed; the claim and account this bears on, named, nothing here rests on them -->
 
 # THEORY-903: Dropping safety behaviours lowers symptoms
 

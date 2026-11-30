@@ -99,3 +99,9 @@ case's bullets.
 From the reading in [NOTE-1767](../notes.d/NOTE-1767.md) ([LIT-2442](../literature.d/LIT-2442.md)), the reader's assessment as
 checked by the filer: **supports** the case's routes (metabolites, gut
 hormones, nerves).
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A5
+
+<!-- inactive-ok-file: CLAIM-tmptjo0d CLAIM-tmpofhrc — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §3 (ChatGPT, 2026-11-28) reads this case's point correctly ("a lower-level collective can influence higher-level behavior and even phenomenological experience", citing [CLAIM-166](../claims.d/CLAIM-166.md)) and proposes "extending this beyond the microbiome to the interoceptive architecture of the organism generally": "**Interoception may be one biological implementation of inter-level affective communication in a composite agent.**" That phrase is what the owner took up in U5. A's caption keeps the case's caution, "not a claim that each depicted subsystem is independently an agent". The extension is filed as [CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md) and, for its non-conscious side, [CLAIM-tmpofhrc](../claims.d/CLAIM-tmpofhrc.md). The case is unchanged.

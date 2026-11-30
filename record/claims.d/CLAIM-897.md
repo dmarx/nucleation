@@ -74,7 +74,8 @@ summary: >-
   [CASE-330](../cases.d/CASE-330.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-451 — Proposed; the claim whose debt this pays, the term it is stated in and the narrowing it keeps, cited as open -->
+<!-- inactive-ok-file: CLAIM-tmpndl8b — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the claim whose debt this pays, the term it is stated in and the narrowing it keeps, cited as open -->
 <!-- inactive-ok-file: CLAIM-898 CLAIM-899 CASE-330 — new on 2026-11-22; the alternative, the procedure and its application filed with this claim for LEAD-041 -->
 
 # CLAIM-897: Evaluative-space channels are perspectives
@@ -165,3 +166,20 @@ first case, and this claim says nothing against it.
   so far is an organization's ([CASE-330](../cases.d/CASE-330.md)), whose two channels are the
   dual mandate's; no record of an animal's or person's conduct with both
   channels measured has been read.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15
+
+A15 §4, after the owner's U8 ([CLAIM-tmpndl8b](CLAIM-tmpndl8b.md)), proposes two evaluative dimensions,
+v = (D, A), negative and positive appraisal, citing [NOTE-1101](../notes.d/NOTE-1101.md) and [NOTE-1108](../notes.d/NOTE-1108.md)
+but not this claim, and adds: "we should distinguish a zero-valued positive
+appraisal from the absence of a process capable of producing such an
+appraisal... A thermostat does not necessarily find its operating
+conditions hedonically neutral. It may simply lack any relevant
+consummatory perspective." This claim already holds the model's
+both-channels-low point as no contest, where valence is undefined, not
+neutrality. The owner's point adds an architectural reading that this
+claim does not state: an organization can have the apparatus for one
+channel and lack the other's. It supports the claim's reading of the
+channels as perspectives with authorities of their own over
+[CLAIM-898](CLAIM-898.md)'s single-evaluator reading only as an analogy, and is noted,
+not linked.

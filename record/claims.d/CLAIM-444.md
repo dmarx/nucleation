@@ -91,7 +91,6 @@ summary: >-
   states are for.
 ---
 <!-- inactive-ok-file: ARG-025 — Proposed; the argument that holds the grades of evidence CLAIM-427 set out, cited for the grading -->
-<!-- inactive-ok-file: CLAIM-451 — cited as the tools the reduction brings in -->
 
 # CLAIM-444: Replicator dynamics as a special case
 

@@ -13,7 +13,7 @@ statement: >-
   without methodological diversity; at the one setting reported, an
   independent funder that counts industry-funded trials toward its merit
   threshold lowers that share further, and one that excludes them raises it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -25,6 +25,14 @@ history:
     dropped, since the paper compares two funder policies at one
     setting. The promote_when, evidence from real fields, asks for more
     than the title claims and moves to QUESTION-315. The old title: Industry can bias a scientific community toward a worse treatment without corrupting any individual, by selectively funding researchers whose methods already favour its product, provided researchers differ in method and both influence and the training of newcomers follow productivity; an independent funder counteracts this only if it discounts industry-funded work, and one that funds on productivity alone makes it worse. The old promote_when: Evidence from real research fields rather than models. Studies that trace methods through funding and training lineages, showing that researchers' methods were the same before and after industry funding, that funded researchers trained more of the next generation, and that a field's share of industry-favourable methods grew by that route. Also comparisons of funders whose merit assessments do or do not count industry-funded work. The account is in trouble if industry-favourable consensus in such fields arises mainly through funded individuals changing their methods or results. More simulations of the same model family, and further case histories read through the model, cannot settle it.
+- version: 3
+  date: '2026-11-28'
+  note: >-
+    A dated note: A18 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) generalizes the model from
+    funding to the affective consequences of speaking (CLAIM-
+    tmpcf3pz); the note records the condition the generalization
+    inherits. No other change.
 tags:
 - philosophy-of-science
 - epistemology
@@ -49,6 +57,7 @@ bears_on:
 <!-- inactive-ok-file: THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 <!-- inactive-ok-file: THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
+<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmp2bm64 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # THEORY-146: Industry funding skews unbiased researchers
 
@@ -125,3 +134,18 @@ necessity, and no other policy is tested. The "only if" is not kept as a
 proposal ([ADR-047](../decisions.d/ADR-047.md), kind 3). The rest of the old title, which the paper
 asserts, is kept as the Proposed reading [THEORY-1174](THEORY-1174.md), with the funder
 clause restated without the "only if".
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U11 and A18
+
+A18 §4 cites this reading, correctly, as "a formal precedent for collective
+epistemic bias without individual epistemic corruption", and §5 generalizes
+it: "affective relations may produce analogous selection pressures, even
+where material resources remain relatively unchanged", encouragement,
+recognition and anticipated interpersonal risk in the place of funding. That
+generalization is [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md), A's and Proposed; A18 §10's replicator
+model of competing orientations is [CLAIM-tmp2bm64](../claims.d/CLAIM-tmp2bm64.md)'s. A18 leaves out a
+condition this reading states: the funding has "no effect without
+methodological diversity". The affective form carries the same condition,
+members who would say different things, and [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s defeater names
+it. The reading itself is unchanged: A18 adds no evidence from real fields,
+which [QUESTION-315](../questions.d/QUESTION-315.md) asks for.

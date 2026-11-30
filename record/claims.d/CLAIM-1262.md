@@ -97,3 +97,13 @@ for conferring influence, by adding the horizon over which a tolerance is
 spent. That error budgets regulate precedence between competing concerns
 was introduced earlier in the exchange (A16) and is filed by another
 group.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A5
+
+<!-- inactive-ok-file: CLAIM-tmp4l9z2 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §7 (ChatGPT, 2026-11-28) cites this claim correctly, burn-rate alerting as "a service can detect a threat to its maintained performance requirements, recruit resources and initiate corrective action. No human being need be aware of the incident for the response to occur", in a table pairing hunger with an organization's (metabolic deficit with resource shortage, reflex with automated incident response, hyper-palatable stimulus with "External stimulus disproportionately recruiting organizational resources"). It then asks "whether an external actor could learn to produce stimuli that disproportionately recruit the organization's resources by exploiting those same regulatory pathways", filed as [CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md). An analogy; no change.
+
+## Note of 2026-11-29: what holds it back
+
+Its ground, the SRE workbook's Alerting on SLOs ([LIT-3216](../literature.d/LIT-3216.md)), is Deferred and no NOTE reads it, so how burn-rate alerting ranks discrepancies in practice rests on a table checked but not on a reading. Nothing in the record argues from the claim yet: [CLAIM-tmpy0xlu](CLAIM-tmpy0xlu.md) complements it, and [CLAIM-1437](CLAIM-1437.md) and [CLAIM-tmp4l9z2](CLAIM-tmp4l9z2.md) cite it as an example.

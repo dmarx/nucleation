@@ -1,0 +1,106 @@
+---
+status: Proposed
+title: "The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility"
+statement: >-
+  Run as its widget implements it, the recursive voice model of A16 §15
+  shows three things its verbal reading does not: after a long punitive
+  history, reform restores voice within 17 opportunities at learning rate
+  0.25 and 86 at 0.05, against 4 and 48 from a fresh start, a transient
+  lag of which updating in proportion to p, silence starving the evidence,
+  accounts for 2 and 35 opportunities, with the same long-run state from
+  every history and so no hysteresis; under punitive governance the
+  probability of voice falls monotonically to a ceiling of 0.196 set by the
+  clip on discrepancy, so accumulated frustration never breaks through; and
+  safe but ineffectual governance gives the highest voice of the three
+  presets, 0.96 after 24 opportunities, so the model represents silence
+  from fear and not silence from futility
+version: 1
+role: thesis
+warrant: demonstrated
+defeated_if: >-
+  An error in scratch/formal/recursive_voice_model_check.py's transcription
+  of the widget's update rule, parameters or starting state, such that the
+  widget itself, run, shows a lasting effect of history, a rise in voice
+  under punitive governance or lower voice under safe but ineffectual
+  governance than under responsive.
+tags:
+- self-governance
+- complex-systems
+- mathematics
+date: '2026-11-28'
+line:
+- self-correction
+- formal-apparatus
+summary: >-
+  The assistant's check of A16 §15 of the exchange "Hyper Palatable Foods
+  Explained" (ChatGPT, 2026-11-28), [CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md), under [ADR-137](../decisions.d/ADR-137.md)'s rule for
+  a model's reading: are the numbers right and does each parameter mean
+  what the conclusion takes it to mean. Run with python3 -I
+  scratch/formal/recursive_voice_model_check.py. It fills the gap between
+  A's model and three verbal conclusions A draws from it or beside it,
+  slow recovery from silence, sudden dissent, and silence from futility
+  (A14 §6). The wording is the assistant's (Claude, in this session);
+  adopting it is the owner's call.
+---
+
+<!-- inactive-ok-file: ARG-tmpwtl6p CASE-tmpwq77a CLAIM-tmp37qi2 CLAIM-tmpfdw8i — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+
+# CLAIM-tmpq93ug: The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility
+
+## The check
+
+scratch/formal/recursive_voice_model_check.py transcribes the widget's
+update ([CASE-tmpwq77a](../cases.d/CASE-tmpwq77a.md)) and runs it. Its output, 2026-11-28:
+
+1. **Presets after 24 opportunities, learning rate 0.25.** Responsive:
+   r = 0.10, e = 0.85, d = 0.30, p = 0.89. Punitive: r = 0.85, e = 0.15,
+   d = 1.00, p = 0.28. Safe but ineffectual: r = 0.10, e = 0.05, d = 1.00,
+   p = 0.96.
+2. **Recovery after reform.** After 200 punitive opportunities (r ≈ 0.9,
+   e ≈ 0.1, d = 1), switching to responsive governance brings p within 5%
+   of its long-run value, 0.887, for good after 17 opportunities at
+   learning rate 0.25 and 86 at 0.05; from the widget's fresh start, after
+   4 and 48. With expectations updated at every opportunity instead of in
+   proportion to p, the punitive history's lag falls to 15 and 51. So the
+   mechanism A names, "constituents acquire fewer opportunities to
+   discover whether communicating has become safer", is in the model and
+   is small at the widget's default rate (2 of 13 extra opportunities) and
+   larger at a slow one (35 of 38).
+3. **No hysteresis.** Under the same governance (risk = impact = 0.5),
+   three different starting histories all end at r = 0.500, e = 0.500,
+   d = 0.676. The lag is transient; nothing in the model keeps a punitive
+   history's mark once reform has run long enough, consistent with A's own
+   caveat that hysteresis "would need to be established through a more
+   complete model".
+4. **No sudden dissent.** Under punitive governance p falls from 0.585 to
+   0.279 by t = 24 and to 0.196 by t = 100, and its largest one-step rise
+   in 400 opportunities is 0.014. With d clipped at 1, p cannot exceed
+   σ(6(0.6 − 0.9 + 0.65·0.1)) = 0.196. A's "accumulated frustration may
+   sometimes eventually overcome communication thresholds" is not
+   something this model can do: the clip caps the frustration.
+5. **Futility raises voice here.** The safe but ineffectual preset gives
+   the highest p of the three. Low impact leaves problems unresolved, so d
+   climbs to its cap, and in the threshold expected impact enters with
+   weight 0.65 against risk's 1, so low risk keeps the threshold low. In
+   the model's terms, an organization that is safe to speak to and does
+   nothing hears the most.
+
+## What it bears on
+
+- **A16 §7's reading** of the model as slowing recovery is right in sign
+  and transient in kind; whether a lasting loss follows suppression is
+  [CLAIM-tmpfdw8i](CLAIM-tmpfdw8i.md)'s question, which this model does not reach
+  ([ARG-tmpwtl6p](../arguments.d/ARG-tmpwtl6p.md)).
+- **[CLAIM-tmp37qi2](CLAIM-tmp37qi2.md)**, silence from futility as separate from silence from
+  fear: the exchange's own model does not represent the second route, and
+  shows the opposite. That bears on the model as a representation of the
+  claim, not on the claim: a model in which low expected impact raised the
+  threshold more steeply, or in which unresolved discrepancy did not
+  accumulate, would produce futile silence. What it shows is that nothing
+  the exchange computes supports the claim; its support is the literature
+  it cites, not read.
+
+## What it does not say
+
+That the model is wrong about organizations. It is A's illustration,
+uncalibrated, as A says; the check is of what it shows.

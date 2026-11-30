@@ -1,0 +1,71 @@
+---
+status: Proposed
+title: "Curation takes part in forming an organization's curiosity"
+statement: >-
+  Curatorial networks govern the conditions of both the question-answer
+  game and the production-consumption game, since they decide which
+  answers are met, which products consumed, which questions become salient
+  and which concerns gain the precedence needed to recruit further
+  inquiry; so a network's affective organization conditions its inquiry
+  frontier, the products of inquiry circulate back through the network and
+  reorganize its affective dispositions, and curation is one of the
+  mechanisms by which an organization takes part in forming its own
+  curiosity
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that which questions an organization pursues is independent
+  of the curated distribution of what its members encounter, given the
+  questions it can formulate; or that inquiry's products never change what
+  members are disposed to pursue.
+tags:
+- epistemology
+- emotion-and-affect
+- motivation
+date: '2026-11-28'
+line:
+- learning-and-inquiry
+- organizational-affect
+rests_on:
+- CLAIM-tmpa6dyf
+- CLAIM-tmpwrata
+uses:
+- TERM-092
+summary: >-
+  A28 §15 of the exchange "Explain Questions Answer Game" (ChatGPT,
+  2026-11-28), which closes the exchange's arc from the record's
+  question-answer game (s2a's section) to curation: "A network's affective
+  organization can therefore condition its inquiry frontier. But the
+  products of inquiry also circulate through that network and participate
+  in reorganizing its affective dispositions ... **Curation may be one of
+  the mechanisms through which an organization participates in the
+  formation of its own curiosity.**" [TERM-092](../terms.d/TERM-092.md) is the inquiry frontier;
+  the claim is about which formulable questions gain the precedence to be
+  pursued. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-tmpa6dyf CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+
+# CLAIM-tmp9zssv: Curation takes part in forming an organization's curiosity
+
+## The claim
+
+A28 §15 (https://chatgpt.com/share/6b0b4302-d914-83ea-a591-77a10c9f6ff2): "We started with the production–consumption relationship as a
+candidate analogue of the question–answer game. We can now see that curatorial
+networks participate in governing the conditions of both games. They influence
+which answers are encountered, which products are consumed, which questions
+become salient, which distinctions become available, and which concerns
+acquire the precedence necessary to recruit further inquiry." "the
+question–answer game does not merely transform the organization's knowledge
+or practical capabilities. It can also transform the distribution of
+circumstances through which questions themselves become affectively
+significant."
+
+## What it rests on
+
+Selective circulation can remove the encounters through which a concern
+becomes salient ([CLAIM-tmpa6dyf](CLAIM-tmpa6dyf.md)); affect is conditioned by the encounter
+distribution ([CLAIM-tmpwrata](CLAIM-tmpwrata.md)). [TERM-092](../terms.d/TERM-092.md)'s frontier is what can be formulated;
+this claim concerns which of the formulable questions acquire readiness to
+pursue them, a curated and affective selection within the frontier, and,
+through evaluative absence, a narrowing of the frontier itself.

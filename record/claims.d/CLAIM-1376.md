@@ -48,7 +48,7 @@ summary: >-
   levels is the assistant's (Claude, in this session). Adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1437 CLAIM-1386 — new; the question, the two alternatives this merges, alternative D, and the claims it rests on -->
+<!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1437 — new; the question, the two alternatives this merges, alternative D, and the claims it rests on -->
 <!-- inactive-ok-file: TERM-076 CLAIM-442 CLAIM-439 — Proposed; cited with their standing -->
 
 # CLAIM-1376: Claimed and granted readiness are one kind at two levels
@@ -98,3 +98,9 @@ The record supports that.
 
 That the levels are only two. The recursion is the point. Nor that every
 level's readiness is felt; that is [CLAIM-439](CLAIM-439.md)'s question.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A9
+
+<!-- inactive-ok-file: CLAIM-tmphxx78 CLAIM-tmptjo0d TERM-tmpu7s9n — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §3 and A7 (ChatGPT, 2026-11-28) state this claim correctly, "what is granted at one organizational level can become a claim at the next", and A7 says "[this claim] already anticipates some of the level-relative structure, so I would not present the entire account as novel" (A cites it by its code on main). A9 §2 gives "a more precise reading": what is integrated at one level "can become a claim upon another, but its success in constituting higher-level affect is contingent on the organization of the receiving level". That qualifies the recursion: the next level's readiness is not fixed by the claim it receives. The qualification is filed as A's [CLAIM-tmptjo0d](CLAIM-tmptjo0d.md), with the owner's level-conditional affect ([CLAIM-tmphxx78](CLAIM-tmphxx78.md)) and the vocabulary of constituent and compositional affect ([TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)). No status or statement changes.

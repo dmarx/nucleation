@@ -103,3 +103,17 @@ formation of a reciprocally maintained contract."
   supersedes [CLAIM-1219](CLAIM-1219.md).
 - Not that the process is at fault for the loss. Giving up a costly
   capacity that another supplies is favoured ([CLAIM-603](CLAIM-603.md)).
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3, U3–A5
+
+<!-- inactive-ok-file: CLAIM-1237 CLAIM-tmpe8jb6 CLAIM-tmpf63mn — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Two applications, in A's voice. A3 §7: through repeated exchange each
+side stops maintaining what the other reliably supplies, so "The
+expectation of continued supply ... is embodied in what each participant
+has ceased to maintain", "almost exactly" this claim, with [CLAIM-1237](CLAIM-1237.md) for
+the bargaining cost. A5 §5: a reviewer's workflow presupposes the
+author's upstream assurance, and "the implicit contract can be violated
+without any formal rule changing" when LLMs change production
+([CLAIM-tmpe8jb6](CLAIM-tmpe8jb6.md), on the owner's [CLAIM-tmpf63mn](CLAIM-tmpf63mn.md)). Both apply the claim as
+stated.

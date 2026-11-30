@@ -130,7 +130,7 @@ summary: >-
 <!-- inactive-ok-file: ARG-070 — Deferred; a component, set aside -->
 <!-- inactive-ok-file: ARG-071 — Rejected; a component, with its standing -->
 <!-- inactive-ok-file: ARG-114 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, new and Proposed; a component at version 3, and a citation -->
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-1430 CASE-428 CASE-432 CASE-431 CASE-429 ARG-265 CLAIM-1400 CLAIM-1398 TERM-181 CLAIM-1287 CASE-405 CLAIM-954 ADR-151 — Proposed, Open or Rejected; components and citations added at version 5, from the exchange "Alignment consequences brainstorm" of 2026-11-26 and the held entries it used -->
+<!-- inactive-ok-file: CLAIM-1443 CLAIM-1430 CASE-428 CASE-432 CASE-431 CASE-429 ARG-265 CLAIM-1400 CLAIM-1398 TERM-181 CLAIM-1287 CLAIM-954 ADR-151 — Proposed, Open or Rejected; components and citations added at version 5, from the exchange "Alignment consequences brainstorm" of 2026-11-26 and the held entries it used -->
 <!-- inactive-ok-file: THEORY-1946 THEORY-1954 — readings of 2026-11-16 and 2026-11-18, Proposed; cited at version 4 as support for components -->
 
 # SYNTHESIS-094: The wrong beyond harm and losing sight of it

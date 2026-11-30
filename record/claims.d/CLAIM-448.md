@@ -12,7 +12,7 @@ statement: >-
   coherence is not evidence that the organization's perspectives are
   integrated, and an intervention that improves its self-governance may at
   first increase the disagreement observed
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-30'
@@ -48,6 +48,12 @@ history:
     which contests are admitted or recorded, an acyclic record, even a
     persistent potential, can be the product of selective
     contestation". No other change.
+- version: 5
+  date: '2026-11-28'
+  note: >-
+    A dated note: A18 §14 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) restates the claim for consensus
+    and offers it as new; the note maps it here. No other change.
 role: counter
 warrant: interpretive
 tags:
@@ -94,6 +100,7 @@ bears_on:
 <!-- inactive-ok-file: CASE-366 — new on 2026-11-22; the executed-study model of this claim, cited in the note of 2026-11-22 -->
 <!-- ref::uses-file: TERM-064 — the "legibility regime" that selects which contests are admitted or recorded, and "Raising the legibility of a marginalized perspective", are TERM-064's legibility -->
 <!-- ref::uses-file: TERM-078 — "even a persistent potential", the acyclic record that selective contestation can produce, is TERM-078's persistent potential -->
+<!-- inactive-ok-file: CLAIM-tmpcf3pz THEORY-1808 LIT-tmp9ej39 — Proposed or Deferred; filed, registered or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-448: An acyclic record can be legibility's artifact
 
@@ -174,3 +181,20 @@ round could not show. [CASE-366](../cases.d/CASE-366.md) generalizes [CASE-221](
 illustrates this claim. Whether the demonstrated instance warrants moving this
 claim's warrant from interpretive to demonstrated is the owner's call. No
 status changes.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U11 and A18
+
+A18 §14 distinguishes independent, communicative and selective
+convergence, "The resulting distribution of publicly expressed beliefs may
+be identical. But the evidential significance of that distribution is
+different", and puts it in bold: "Agreement produced by the elimination of
+alternatives is not epistemically equivalent to agreement produced by their
+examination." It proposes "Consensus is conditional on its production
+history" as a claim. This claim already holds it, for an acyclic record as
+the product of selective contestation, and with [CLAIM-322](CLAIM-322.md) (probe agreement
+counts only if the probes are independent) and [THEORY-242](../theory.d/THEORY-242.md) (silence inflating
+a minority) the record holds the general point; it is not filed again. What
+A18 adds is the selector, the affective consequences of speaking
+([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)), and the neighbours it names, hidden profiles
+([THEORY-1808](../theory.d/THEORY-1808.md)) and preference falsification ([LIT-tmp9ej39](../literature.d/LIT-tmp9ej39.md), registered, not
+read).

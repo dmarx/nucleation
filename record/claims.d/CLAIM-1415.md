@@ -66,7 +66,7 @@ summary: >-
   [LEAD-314](../leads.d/LEAD-314.md). Adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1411 — new; the claim this one rests on and the formalization lead -->
-<!-- inactive-ok-file: CLAIM-442 CLAIM-432 TERM-076 TERM-104 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-442 CLAIM-432 TERM-076 — Proposed; cited with their standing -->
 
 # CLAIM-1415: Valence emerges from the will-organization
 

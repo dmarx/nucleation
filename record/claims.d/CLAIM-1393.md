@@ -159,3 +159,17 @@ Three readings qualify this claim; none contradicts it.
 - **The inside mechanism is a second standard.** Deflationary self-deception ([NOTE-tmp2juuo](../notes.d/NOTE-tmp2juuo.md)) biases a judgment by what is welcome or costly to get wrong. That is not a process that has learned the evaluator's cheap signal, as in the trained and outside positions.
 - **The inside instance does not hold for every delusion.** Bortolotti ([NOTE-tmpfar7p](../notes.d/NOTE-tmpfar7p.md)) finds "no fundamental role for motivational biases" in misidentification delusions. A false conviction there is a miscalibrated signal, which counts against reading false insight as a gamed evaluator in every case, and for [CLAIM-tmpu6c7h](CLAIM-tmpu6c7h.md)'s conditional one.
 - **The remedies are corroborated in part.** The self-deception entry's remedies, "the cultivation of one's epistemic virtues and the cultivation of one's epistemic community", are two of this claim's three.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
+
+<!-- inactive-ok-file: CLAIM-tmpxxoox — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+An instance, in A's voice, not cited by A. A9 §8: "Producers adapt their
+outputs to attract curatorial favor": researchers to conference
+selection criteria, publishers to recommendation algorithms, musicians to
+playlist placement, websites to search engines, so "The consumer's wants
+need not be what producers are directly optimizing for." A9 §9 calls the
+result "generative favoritism", which "can occur even when every
+individual artifact satisfies the applicable QA requirements"
+([CLAIM-tmpxxoox](CLAIM-tmpxxoox.md)). That is this claim's structure with the optimizer
+outside and a curator as the bounded evaluator.

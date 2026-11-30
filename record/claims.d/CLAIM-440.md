@@ -15,7 +15,7 @@ statement: >-
   is how far the negotiation's decisions follow that ordering, and
   ambivalence, where no ordering prevails, differs from neutrality, where
   one prevails and the organization keeps to its course
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-27'
@@ -65,6 +65,18 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 4 abstract (ADR-147). No change
     of title or status.
+- version: 7
+  date: '2026-11-29'
+  note: >-
+    THEORY-101 removed from grounds at the status review's ruling; the
+    owner asked for this audit on 2026-11-29 and assents by merging
+    (ADR-058). The claim cites Veit for the phrase "common currency" that
+    part 2 reframes, and as the identity of felt valence with the
+    currency that "What it does not say" declines and that THEORY-101's
+    body sets beside this account as a rival regime; it does not stand on
+    Veit's thesis that consciousness began as hedonic valence. An
+    attribution and a rival take no edge, and the body keeps the
+    citation. Status unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -113,7 +125,6 @@ grounds:
 - LIT-1449
 - LIT-1438
 - THEORY-027
-- THEORY-101
 summary: >-
   The owner's, 2026-10-23, in the discussion of [THEORY-101](../theory.d/THEORY-101.md) that followed
   the corporate psychopathy filing: "what if the 'appraisal' is the
@@ -125,13 +136,14 @@ summary: >-
   read through Frijda's marks of control precedence, the kind of ordering
   fixed as one over the system's own states, and five consequences drawn.
 ---
+<!-- inactive-ok-file: CLAIM-tmpfn2fg — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 CASE-330 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
 <!-- inactive-ok-file: CLAIM-433 — Proposed; the reply filed with this batch, cited as open -->
 <!-- inactive-ok-file: LIT-1433 — Unavailable, unread; Moors 2022, named as the book the novelty claim must be checked against -->
 <!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the objection and reading filed with this batch, cited as open -->
 <!-- inactive-ok-file: LIT-1441 LIT-1453 LIT-1456 LIT-1445 — Unavailable or Deferred, unread; the papers that state the accounts read here through later work by the same authors, and the one to read next -->
-<!-- inactive-ok-file: CLAIM-039 THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
+<!-- inactive-ok-file: THEORY-055 THEORY-056 THEORY-101 TERM-076 — Proposed; the claims, readings and term this claim rests on or is stated in, cited as open; it is Proposed with them -->
 <!-- ref::uses-file: TERM-094 — Frijda's appraisal "eliciting action readiness with control precedence", read as a claim to authority over action, is TERM-094's sense -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
 <!-- inactive-ok-file: CASE-366 — new on 2026-11-22; the executed-study agenda model bearing on part 3, cited in the note of 2026-11-22 -->
@@ -474,3 +486,32 @@ held fixed at a Condorcet cycle, changing the admission rule alone changes which
 option the record ranks top; a chair can install any of the three. The run is
 entirely ordinal on the record of wins, so the Hodge direction this claim keeps
 for margins is not exercised. No status changes.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U9–A16 (the assistant's)
+
+A16 §4 holds that an ordering is not yet positive appraisal: "x ≻ y ≻ z...
+is consistent with all three being unpleasant", so positive appraisal needs
+a neutral reference encounter, and "the organizational origin of this
+reference condition becomes an interesting theoretical problem in its own
+right". This claim already has a reference: valence's sign is whether the
+organization runs ahead of or behind a reference course along the
+potential ordering. That answers A16's problem for goal-conduciveness
+valence only. For pleasantness, which [CLAIM-433](CLAIM-433.md) keeps apart, the record
+has no reference yet; A18 §7 proposes matched encounters independently
+assessed as neutral ([LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md)). The assistant's [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows that,
+with a neutral reference inside the acceptable region, any positive
+appraisal of an acceptable encounter already orders that region, as the
+owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the claim is unchanged.
+
+## Note of 2026-11-29: what holds it back
+
+Three objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, which presses
+through exits 1, 2 and 4 now that [CLAIM-872](CLAIM-872.md) has removed exit 3; [CLAIM-468](CLAIM-468.md),
+which holds clause 3 open for both signs, [CLAIM-505](CLAIM-505.md)'s reply being Proposed;
+and the owner's [CLAIM-1411](CLAIM-1411.md), which holds that consequence 1's "undefined"
+should read "unobserved" where the rankings disagree on a pair the window
+did not present, neither conceded nor answered. Its term [TERM-076](../terms.d/TERM-076.md) is
+Proposed on the same three. The note of 2026-10-30 named the premise
+[CLAIM-039](CLAIM-039.md) as held by [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt
+state; [CLAIM-039](CLAIM-039.md) goes Active at this review, so that no longer holds the
+claim back.

@@ -10,7 +10,7 @@ statement: >-
   claims control over behaviour by persisting until an end state, resuming
   after interruption, capturing attention and taking priority over other
   actions
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-12'
@@ -19,6 +19,14 @@ history:
     takes while "Using the term commits a claim to neither half of" the
     account. First application of draws_on (ADR-095). No other
     change.
+- version: 3
+  date: '2026-11-29'
+  note: >-
+    Now also draws on THEORY-tmphwztt, the held reading of what the
+    source says action readiness and control precedence are, split from
+    THEORY-055 under ADR-tmpxnntk: the term takes its sense from that
+    reading. THEORY-055 stays, as the account the term is separated
+    from. No other change.
 tags:
 - emotion-and-affect
 - agency
@@ -41,6 +49,7 @@ summary: >-
   places and its definition is quoted from a source read in full.
 draws_on:
 - THEORY-055
+- THEORY-tmphwztt
 ---
 <!-- inactive-ok-file: THEORY-055 THEORY-057 — Proposed; the account this term is separated from, its neighbour and its rival, and the term that builds on its marks -->
 

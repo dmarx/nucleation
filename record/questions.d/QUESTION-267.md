@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmprsrxs
 title: 'When the ordering that prevails a system''s negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm''s potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    A dated note: A22 §§11-12 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) develops the metric-fixation
+    analogy and offers three candidate answers, the second of which it
+    prefers. The question stays Open. No other change.
 tags:
 - emotion-and-affect
 - motivation
@@ -23,6 +31,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-895 CLAIM-432 CLAIM-433 — Proposed; the readings and claims this note relates, cited as open -->
 <!-- inactive-ok-file: TERM-076 — Proposed; the term whose restriction this tests, cited as open -->
+<!-- inactive-ok-file: CLAIM-tmpoj45s CLAIM-437 CLAIM-442 CLAIM-438 CLAIM-tmpcf3pz — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # QUESTION-267: When the ordering that prevails a system's negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm's potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share?
 
@@ -139,3 +148,38 @@ protective mobilization." Bearing: a restatement of the question's
 hypothesis by analogy, without the test the question asks for; it does not
 answer it. The governance side of A44 is filed as [CLAIM-1334](../claims.d/CLAIM-1334.md). The
 question stays open. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
+
+A22 cites this question by its content, correctly, and sets behavioural
+addiction beside metric fixation in a table of eight correspondences
+(incentive and performance target, cue reactivity and monitoring alerts,
+wanting and mobilization toward the target, competing concerns and safety,
+quality and ethics, alternative capacity loss and eroded independent
+oversight, impaired regulation and difficulty revising the target), adding
+that "both can exhibit affective epistemic selection" ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)) and
+that it is "an organizational analogy, not evidence that a corporation
+literally suffers from a psychiatric disorder". Its account of addiction is
+[CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), which bears on the question.
+
+§12 offers three candidate answers:
+
+| Position | Interpretation |
+|---|---|
+| Mis-keyed valence | Valence exists, but its ordering has become inadequately coupled to the composite's maintenance. |
+| Constituent-relative valence | The ordering genuinely tracks the concerns of a constituent perspective, but has acquired disproportionate composite-level authority. |
+| Non-valenced motivational potential | The ordering governs activity but does not satisfy the record's maintenance-relative criterion for valence. |
+
+It prefers the second, which "allows us to recognize genuine affective
+organization at one level without assuming that the corresponding ordering
+constitutes appropriate affective organization at another", and says it
+"does not completely settle" the question: "We still need independent
+criteria for when a motivating perspective maintains a concern of its own,
+and when its ordering genuinely bears on its maintenance rather than merely
+tracking an incentive." The second answer is [CLAIM-437](../claims.d/CLAIM-437.md) (valence relative to
+a perspective) with [CLAIM-442](../claims.d/CLAIM-442.md) (precedence claimed against authority
+granted), applied; the first and third are the two horns the question
+already states. Nothing is filed as an answer, since A22 names the missing
+criterion and does not supply it; A22 §12 also cites [CLAIM-433](../claims.d/CLAIM-433.md) and [CLAIM-438](../claims.d/CLAIM-438.md)
+correctly for separating goal-conduciveness and motivational valence from
+pleasantness. The question stays Open.

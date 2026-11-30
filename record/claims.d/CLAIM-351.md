@@ -171,3 +171,7 @@ than traded.
 From the reading in [NOTE-1779](../notes.d/NOTE-1779.md) ([LIT-2434](../literature.d/LIT-2434.md)), the reader's assessment as
 checked by the filer: the single-attribute-pass, intersectional-fail result
 is a measured case of an aggregate hiding a failing part.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U6–A9
+
+A9 §8 (ChatGPT, 2026-11-28) applies this claim to composite affect, "precisely analogous": two perspectives with opposing dispositions a₁ = +x and a₂ = −x sum to zero, "Yet this tells us nothing about the magnitude of the constituent dispositions". A composite showing little affective orientation could have satisfied concerns, weakly activated perspectives, strong opposing ones, strong affect with little communication, or strong communication with non-resolving integration. A cites [CLAIM-347](CLAIM-347.md) correctly: "cancellation can conceal conflict, although it does not by itself establish structural frustration in [CLAIM-347](CLAIM-347.md)'s technical sense." Its use for apathy, flatness and institutional inertia A calls "an empirical hypothesis, not an established explanation". An application, not filed separately. No change.
