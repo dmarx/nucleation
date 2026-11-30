@@ -77,14 +77,14 @@ of payoffs and equilibrium in the non-adversarial forms is open
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U2–A3
 
-<!-- inactive-ok-file: CLAIM-tmp0ja6g CLAIM-tmpe8qb2 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1520 CLAIM-1529 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 An extension, in A's voice. The owner asked whether production and
 consumption, "another pair of tightly coupled, resource-bounded
 processes", are "a manifestation of the same game or a member of a
-related family" ([QUESTION-tmproep1](../questions.d/QUESTION-tmproep1.md)). A3 reads a demand as a question put
+related family" ([QUESTION-555](../questions.d/QUESTION-555.md)). A3 reads a demand as a question put
 to a productive ecology and a product as a question put to consumers, and
 proposes a family of "reciprocal specification–realization games" of which
-this game would be one member ([CLAIM-tmp0ja6g](CLAIM-tmp0ja6g.md)); after the owner's
-skepticism in U5, A9 prefers composition to identity ([CLAIM-tmpe8qb2](CLAIM-tmpe8qb2.md)).
+this game would be one member ([CLAIM-1520](CLAIM-1520.md)); after the owner's
+skepticism in U5, A9 prefers composition to identity ([CLAIM-1529](CLAIM-1529.md)).
 Nothing in the exchange changes this claim's own content.

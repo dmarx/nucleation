@@ -36,7 +36,7 @@ summary: >-
   limit. Deferred with its line on filing; Open since 2026-11-11, the
   owner having reopened the line on 2026-10-23.
 presupposes:
-- QUESTION-tmpjemvb
+- QUESTION-559
 ---
 
 # QUESTION-059: Does a state that meets a functional characterization of affect thereby have to be felt, or does feeling need a mechanism, such as a body acting on the neurons that map it, that an organization lacks?

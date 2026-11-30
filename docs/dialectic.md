@@ -2,7 +2,7 @@
 
 # Objections and replies
 
-114 lines, walked from `objects_to:` and `undercuts_support_of` (`(u:CLAIM)-[:undercuts]->(g:ARG)-[:concludes]->(c:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+119 lines, walked from `objects_to:` and `undercuts_support_of` (`(u:CLAIM)-[:undercuts]->(g:ARG)-[:concludes]->(c:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 ## From Changing-cover transport is the open problem
 
@@ -412,12 +412,37 @@
 
 - [CLAIM-440](../record/claims.d/CLAIM-440.md) — Appraisal is negotiation among perspectives *(thesis, Proposed)*
   - [CLAIM-1411](../record/claims.d/CLAIM-1411.md) — Valence unobserved is not valence absent *(thesis, Proposed)*
-  - [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(counter, Proposed)*
+  - [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(counter, Active)*
   - [CLAIM-441](../record/claims.d/CLAIM-441.md) — Flow tells against no-contest, no-valence *(counter, Proposed)*
   - [CLAIM-448](../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(counter, Active)*
   - [CLAIM-449](../record/claims.d/CLAIM-449.md) — No frustration, no valence conflates two *(counter, Active)*
   - [CLAIM-468](../record/claims.d/CLAIM-468.md) — Valence intensity need not be potential strength *(counter, Proposed)*
     - [CLAIM-505](../record/claims.d/CLAIM-505.md) — Lowered priority need not weaken the ordering *(counter, Proposed)*
+
+## From Emotion communicates affect to the grantor
+
+- [CLAIM-1437](../record/claims.d/CLAIM-1437.md) — Emotion communicates affect to the grantor *(thesis, Proposed)*
+  - [CLAIM-1468](../record/claims.d/CLAIM-1468.md) — Uptake of an affective communication is not a grant *(counter, Proposed)*
+
+## From Pleasantness is the pull to pursue again just after consuming
+
+- [CLAIM-1487](../record/claims.d/CLAIM-1487.md) — Pleasantness is the pull to pursue again just after consuming *(thesis, Proposed)*
+  - [CLAIM-1480](../record/claims.d/CLAIM-1480.md) — Pursuit just after consuming measures net motivational change, not pleasantness *(counter, Proposed)*
+
+## From Curatorial favour compounds across scales and generations with no taste changing
+
+- [CLAIM-1497](../record/claims.d/CLAIM-1497.md) — Curatorial favour compounds across scales and generations with no taste changing *(thesis, Proposed)*
+  - [CLAIM-1508](../record/claims.d/CLAIM-1508.md) — Under continuing fresh supply, recirculation bounds the odds unless a class is supercritical *(counter, Active)*
+
+## From In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met
+
+- [CLAIM-1512](../record/claims.d/CLAIM-1512.md) — In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met *(thesis, Proposed)*
+  - [CLAIM-1518](../record/claims.d/CLAIM-1518.md) — A feed's prospective encounters are an affective environment, not yet affect *(counter, Proposed)*
+
+## From Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes
+
+- [CLAIM-1520](../record/claims.d/CLAIM-1520.md) — Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes *(thesis, Proposed)*
+  - [CLAIM-1529](../record/claims.d/CLAIM-1529.md) — The coupled relations compose into one ecology; they are not reducible to one fundamental dyad *(counter, Proposed)*
 
 ## From Reify when effect-to-noise beats Occam cost
 

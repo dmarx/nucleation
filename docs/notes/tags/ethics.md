@@ -4,7 +4,7 @@
 
 **ethics**.
 
-175 of 2430 NOTE documents. Back to the [full index](../README.md).
+177 of 2433 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -183,3 +183,5 @@
 | [NOTE-2403](../../../record/notes.d/NOTE-2403.md) | Knight — Slammed for Bribery, Siemens Continued to Ignore Red Flags | Reporting from FOIA-released monitoring reports and internal documents: during the monitorship a red-flag procedure was exempted for most China reseller models although its authors saw the risk; a bribe offer is reported in the year the monitorship concluded; a dismissed senior manager alleged in 2013 that the practice continued. Coded as data in [CASE-405](../../../record/cases.d/CASE-405.md). | Read |
 | [NOTE-2410](../../../record/notes.d/NOTE-2410.md) | Council on Ethics, Norwegian Government Pension Fund Global — Recommendation to remove Siemens AG from the watch list | An outside body's assessment, in June 2012, that Siemens's rebuilt compliance system left it no riskier than comparable firms. It records a bribe stopped and self-reported at the cost of a tender in 2011, under the monitor, and the compliance leaders' reasons, which are prosecution and exclusion. Coded as data in [CASE-405](../../../record/cases.d/CASE-405.md). | Read |
 | [NOTE-2416](../../../record/notes.d/NOTE-2416.md) | HHS Office of Inspector General — Corporate Integrity Agreement with Purdue Pharma L.P. | The five-year compliance agreement beside Purdue's 2007 settlement. It dates the end of the sanction (2012) and shows what it required, including sales compensation that does not reward improper promotion. Coded as data in [CASE-405](../../../record/cases.d/CASE-405.md). | Skimmed |
+| [NOTE-2431](../../../record/notes.d/NOTE-2431.md) | Self-Deception | Deweese-Boyd's survey of self-deception, divided between intentionalist and revisionist accounts. Deflationary accounts, chief among them Mele's, need no intention, but they need a motive: that is what separates self-deception from innocent error. | Read |
+| [NOTE-2433](../../../record/notes.d/NOTE-2433.md) | The Definition of Lying and Deception | Mahon's survey of definitions of lying, most of the entry, and of interpersonal deception. On deception, most hold it intentional and call the unintended case misleading; a minority, after Chisholm and Feehan, allow unintentional deception. | Read |

@@ -23,7 +23,7 @@ history:
 - version: 3
   date: '2026-11-28'
   note: >-
-    Superseded by CLAIM-tmpwiyyr, the same claim in the owner's terms of
+    Superseded by CLAIM-1573, the same claim in the owner's terms of
     U17 of the exchange "Explain Questions Answer Game" (2026-11-28): a
     feed's memory is a cache, and what must be kept of its history is a
     record. Demonstrated at the owner's request; merging it is the owner's
@@ -60,9 +60,9 @@ summary: >-
   each part. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 superseded_by:
-- CLAIM-tmpwiyyr
+- CLAIM-1573
 ---
-<!-- inactive-ok-file: CLAIM-tmpwiyyr — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
 <!-- inactive-ok-file: CLAIM-1302 until 2027-02-28 — Superseded; a premise this claim depends on (`rests_on`), restated in the owner's terms; this claim is itself superseded -->
 <!-- inactive-ok-file: CLAIM-1344 CLAIM-1304 CLAIM-1242 — Proposed; the owner's feed and journal, A's claims on the memory and the tag, and the assistant's claim on what lives on the host -->
@@ -131,8 +131,8 @@ what the feed holds.
 A28 §1 summarizes this claim as a decomposition of a feed's history into
 "the history of its data, its definition and the editorial judgments",
 leaving out its conclusion that only the judgements need keeping. After the
-owner's U17 split feed from record ([DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)), A29 proposes to
+owner's U17 split feed from record ([DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)), A29 proposes to
 "Retain the decomposition of historical reconstruction into data,
 definitions and judgments, but apply it to recordkeeping": the claim would
-be about what a record ([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)) must keep. No change of status or
+be about what a record ([TERM-196](../terms.d/TERM-196.md)) must keep. No change of status or
 wording; that restatement is the owner's call.

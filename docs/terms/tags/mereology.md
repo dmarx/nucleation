@@ -6,8 +6,8 @@
 
 **Mereology** — parts and wholes — composition, individuation of systems and collectives (group: philosophy).
 
-0 of 191 TERM documents. Back to the [full index](../README.md).
+1 of 209 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [TERM-192](../../../record/terms.d/TERM-192.md) | compositional affect | A9 §2 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), on the owner's U6 and the owner's level-conditional affect ([CLAIM-1471](../../../record/claims.d/CLAIM-1471.md)): "I would introduce a distinction between two types of attribution", constituent and compositional affect. The job it does: it lets [CLAIM-1467](../../../record/claims.d/CLAIM-1467.md) and [CLAIM-1474](../../../record/claims.d/CLAIM-1474.md) say which level a state belongs to without implying two kinds of affect, as alternative E ([CLAIM-1376](../../../record/claims.d/CLAIM-1376.md)) reads claim and grant as two levels of one kind. One term, because the two words name one relation seen from either end. The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it is the owner's call. | Proposed |

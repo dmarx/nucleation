@@ -1,6 +1,6 @@
 ---
 number: 438
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpe0iew
 title: 'The potential tracks wanting, not liking'
@@ -11,7 +11,7 @@ statement: >-
   hedonic impact measured by taste reactivity stays flat or falls, so the
   regime the account calls hedonic valence is motivational valence, and
   hedonic valence, if it is anywhere in the account, is elsewhere
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-27'
@@ -40,6 +40,17 @@ history:
     Active, which the note of 2026-10-27 corrects. Its sentence now
     says it was set Active then and has been Proposed since
     2026-10-27. The claim is unchanged. No other change.
+- version: 6
+  date: '2026-11-29'
+  note: >-
+    Promoted at ADR-161's pilot; the owner asked for it on 2026-11-29
+    and assents by merging: its grounds THEORY-893 and THEORY-895 are held
+    under that decision and LIT-1468 is Active, nothing objects to it, and
+    the owner conceded it on 2026-10-23, with CLAIM-433 as the revision it
+    produced. This reverses the ruling of 2026-10-27 (version 2), whose
+    ground was that THEORY-893 was Proposed pending replication; that
+    demand is now LEAD-336, not a condition of holding. Status
+    Proposed to Active.
 role: counter
 warrant: empirical
 tags:
@@ -68,7 +79,7 @@ complements:
 - CLAIM-437
 - CLAIM-468
 ---
-<!-- inactive-ok-file: CLAIM-440 THEORY-893 TERM-076 CLAIM-439 — Proposed; the claim this objects to, the reading it rests on, and the term and candidate it bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-439 — Proposed; the claim this objects to, the reading it rests on, and the term and candidate it bears on, cited as open -->
 
 
 # CLAIM-438: The potential tracks wanting, not liking
@@ -152,10 +163,17 @@ no premise claim and no objection, so those readings are all that hold it.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U1–A5
 
-<!-- inactive-ok-file: CASE-tmpjq3qb LIT-tmpt30u9 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- inactive-ok-file: CASE-433 LIT-3325 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
-A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's research, it distinguishes incentive motivation from hedonic impact") and extends it with hyper-palatable food ([CASE-tmpjq3qb](../cases.d/CASE-tmpjq3qb.md)) into four quantities, homeostatic, hedonic and motivational value and granted authority, "A fifth quantity would be conscious access": "It is conceivable for a person to continue eating something that they no longer particularly enjoy, do not physiologically need, and would reflectively prefer not to consume." A applies the claim without testing it. The registered DiFeliceantonio et al. ([LIT-tmpt30u9](../literature.d/LIT-tmpt30u9.md)), unread, would bear on it only if its valuation measure is 'wanting'. No change.
+A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's research, it distinguishes incentive motivation from hedonic impact") and extends it with hyper-palatable food ([CASE-433](../cases.d/CASE-433.md)) into four quantities, homeostatic, hedonic and motivational value and granted authority, "A fifth quantity would be conscious access": "It is conceivable for a person to continue eating something that they no longer particularly enjoy, do not physiologically need, and would reflectively prefer not to consume." A applies the claim without testing it. The registered DiFeliceantonio et al. ([LIT-3325](../literature.d/LIT-3325.md)), unread, would bear on it only if its valuation measure is 'wanting'. No change.
 
 ## Note of 2026-11-29: what holds it back
 
-The record argues from this counter ([CLAIM-433](CLAIM-433.md) is its revision and [CLAIM-tmp16lc7](CLAIM-tmp16lc7.md) rests on it), but its evidence is still only the two Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) do.
+The record argues from this counter ([CLAIM-433](CLAIM-433.md) is its revision and [CLAIM-1494](CLAIM-1494.md) rests on it), but its evidence is still only the two Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) do.
+
+## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
+
+The note above, from the status review of this date, said what held this
+back. Under [ADR-161](../decisions.d/ADR-161.md) its grounds, [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), are held
+on their sources read in full, so it is held with them; the primary studies
+and the replication they asked for are [LEAD-336](../leads.d/LEAD-336.md).

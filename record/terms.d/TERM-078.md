@@ -43,10 +43,10 @@ history:
 - version: 5
   date: '2026-11-29'
   note: >-
-    Draws on THEORY-tmphwztt in place of THEORY-055: Frijda's three
+    Draws on THEORY-2334 in place of THEORY-055: Frijda's three
     marks of control precedence, which the term restates as properties
     of an ordinal potential, are the characterization held in THEORY-
-    tmphwztt (ADR-tmpxnntk), not THEORY-055's elicitation thesis. No
+    tmphwztt (ADR-158), not THEORY-055's elicitation thesis. No
     other change.
 tags:
 - emotion-and-affect
@@ -65,7 +65,7 @@ summary: >-
 complements:
 - TERM-094
 draws_on:
-- THEORY-tmphwztt
+- THEORY-2334
 ---
 <!-- inactive-ok-file: THEORY-055 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
 

@@ -48,7 +48,7 @@ summary: >-
   epistemic. The wording is the assistant's, from the owner's proposal;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpd243w CLAIM-tmptme3r — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1479 CLAIM-1492 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 — new; the question, the sibling alternatives and the reading lead -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-439 CLAIM-442 CLAIM-1262 THEORY-055 THEORY-663 — Proposed; cited with their standing -->
 
@@ -116,13 +116,13 @@ record should adopt.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U2–A9
 
-<!-- inactive-ok-file: CLAIM-tmpofhrc CLAIM-tmpa4257 CLAIM-tmphxx78 CASE-tmpl7s4k ARG-tmpbdypt — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- inactive-ok-file: CLAIM-1472 CLAIM-1468 CLAIM-1471 CASE-434 ARG-271 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §1 (ChatGPT, 2026-11-28), after the owner's U3 on the reflex, takes hunger as "a relatively tractable biological instance" of this alternative and states its distinctions correctly: affect as "A perspective's concern-relative state and the action readiness it conditions", valence its sign, emotion "the act of communicating affect as a claim to precedence". A cites the claim by the code it has on main, 1437. Three things bear on it:
 
-- **The grantor need not be conscious.** A5: "**the grantor need not be a conscious subject.**" This alternative already lets the addressee be internal; [CLAIM-tmpofhrc](CLAIM-tmpofhrc.md) (the owner's U3, A's extension) says the communication and its grant can run with no experience at either end, so that on this alternative an unfelt emotion is possible. [ARG-tmpbdypt](../arguments.d/ARG-tmpbdypt.md) narrows how far the owner's reflex example ([CASE-tmpl7s4k](../cases.d/CASE-tmpl7s4k.md)) carries that.
-- **An objection to "a grant is the claim's uptake".** A7 §5: "Imagine that learning about someone's distress changes my own affective state, but I nevertheless decline their request." [CLAIM-tmpa4257](CLAIM-tmpa4257.md) (A's, counter) separates transmission, interpretive uptake, affective uptake, grant and practical efficacy. It leaves the split of affect, valence and emotion standing.
-- **Levels.** A7 makes the alternative's communication run between levels and asks the owner's question of it, the owner's level-conditional affect ([CLAIM-tmphxx78](CLAIM-tmphxx78.md)).
+- **The grantor need not be conscious.** A5: "**the grantor need not be a conscious subject.**" This alternative already lets the addressee be internal; [CLAIM-1472](CLAIM-1472.md) (the owner's U3, A's extension) says the communication and its grant can run with no experience at either end, so that on this alternative an unfelt emotion is possible. [ARG-271](../arguments.d/ARG-271.md) narrows how far the owner's reflex example ([CASE-434](../cases.d/CASE-434.md)) carries that.
+- **An objection to "a grant is the claim's uptake".** A7 §5: "Imagine that learning about someone's distress changes my own affective state, but I nevertheless decline their request." [CLAIM-1468](CLAIM-1468.md) (A's, counter) separates transmission, interpretive uptake, affective uptake, grant and practical efficacy. It leaves the split of affect, valence and emotion standing.
+- **Levels.** A7 makes the alternative's communication run between levels and asks the owner's question of it, the owner's level-conditional affect ([CLAIM-1471](CLAIM-1471.md)).
 
 No status or statement changes.
 
@@ -132,9 +132,9 @@ A20 §1 and §12, answering the owner's request to relate curatorial
 propagation of taste to cross-scale affective communication, cite this
 claim by its code on main and build on it while noting that it is "a
 proposed alternative in the still-open" [QUESTION-544](../questions.d/QUESTION-544.md). Two filings rest on
-or extend it: [CLAIM-tmptme3r](CLAIM-tmptme3r.md) (A's), a recommendation as a claim to preferential
+or extend it: [CLAIM-1492](CLAIM-1492.md) (A's), a recommendation as a claim to preferential
 consumption, the curatorial counterpart of an emotion's claim to
-precedence; and [CLAIM-tmpd243w](CLAIM-tmpd243w.md) (A's), that a communicated claim can seek more than
+precedence; and [CLAIM-1479](CLAIM-1479.md) (A's), that a communicated claim can seek more than
 present precedence, reshaping the receiver's evaluative apparatus
 ("second-order" influence) rather than its current grants. The second
 puts pressure on the claim's definition of emotion as a claim to

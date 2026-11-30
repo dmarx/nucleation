@@ -118,7 +118,7 @@ bears_on:
 <!-- inactive-ok-file: LIT-1311 LIT-1329 — Unavailable; Pohlhaus and Dotson, named as works A24 drew on that no lawful copy reached -->
 <!-- inactive-ok-file: CLAIM-276 THEORY-317 THEORY-326 THEORY-145 THEORY-151 — Proposed; claims and readings this one cites where it bears, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1723 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: CLAIM-tmpmrtjn CLAIM-tmppvumr — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1565 CLAIM-1568 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-406: Pre-emptive testimonial injustice is a trust loop
 
@@ -287,6 +287,6 @@ need not explicitly deny the competence of a constituent. It can maintain
 arrangements under which demonstrating that competence becomes
 prohibitively costly." It keeps this claim's limit, that the loop alone
 "does not distinguish unjustly perpetuated privilege from legitimately
-earned expertise". The added loop is part of [CLAIM-tmpmrtjn](CLAIM-tmpmrtjn.md); A18 §15's
-credibility made contingent on loyalty is [CLAIM-tmppvumr](CLAIM-tmppvumr.md). Neither changes
+earned expertise". The added loop is part of [CLAIM-1565](CLAIM-1565.md); A18 §15's
+credibility made contingent on loyalty is [CLAIM-1568](CLAIM-1568.md). Neither changes
 this claim.

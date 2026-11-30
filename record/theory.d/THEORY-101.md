@@ -27,7 +27,7 @@ statement: >-
   Consciousness began as hedonic valence, which evolved as a common currency
   for trading off competing options in action selection among animals with
   many degrees of freedom
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -37,6 +37,21 @@ history:
     identity of feeling with the currency, which is what would bear on
     the question, is a sketch the origin claim does not need. Status
     and title are unchanged.
+- version: 3
+  date: '2026-11-29'
+  note: >-
+    Warrant and defeated_if added at ADR-161's pilot; the owner asked
+    for it on 2026-11-29 and assents by merging. Warrant interpretive:
+    NOTE-187 grades the identity of feeling with the common currency weak,
+    an assertion with a sketch. It stays Proposed under the new test
+    because its thesis is argued in Veit's book, which is unread; NOTE-187
+    reads only the reply. No other change.
+warrant: interpretive
+defeated_if: >-
+  A comparative result placing motivational trade-offs, the mark Veit
+  takes for felt valence, in organisms with no other mark of
+  consciousness, or marks of felt valence where no common currency of
+  trade-offs operates.
 tags:
 - consciousness
 - emotion-and-affect

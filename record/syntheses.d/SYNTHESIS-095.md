@@ -70,7 +70,7 @@ history:
     (ChatGPT, 2026-11-28) into account, under ADR-151. Its entries on
     fluency and corrective burdens carry this line first and are
     integrated by a cross-line part shared with self-correction,
-    SYNTHESIS-tmplyx8o, added to `integrates`; its entries on care and
+    SYNTHESIS-132, added to `integrates`; its entries on care and
     obligation joined SYNTHESIS-092, now version 3. A section, "A part
     shared with self-correction", says how the new part meets the six.
     The rest of the body, its counts included, is unchanged and waits for
@@ -122,7 +122,7 @@ integrates:
 - QUESTION-485
 - ARG-117
 - CLAIM-760
-- SYNTHESIS-tmplyx8o
+- SYNTHESIS-132
 bears_on:
 - QUESTION-460
 - QUESTION-461
@@ -165,7 +165,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: ARG-103 ARG-110 ARG-113 ARG-115 ARG-116 ARG-117 CASE-256 CASE-257 CASE-261 CASE-264 CASE-279 CASE-281 CASE-282 CASE-285 CASE-286 CASE-287 CASE-288 CASE-289 CASE-290 CLAIM-423 CLAIM-428 CLAIM-445 CLAIM-478 CLAIM-603 CLAIM-619 CLAIM-624 CLAIM-669 CLAIM-670 CLAIM-671 CLAIM-682 CLAIM-684 CLAIM-685 CLAIM-690 CLAIM-700 CLAIM-701 CLAIM-702 CLAIM-707 CLAIM-708 CLAIM-709 CLAIM-710 CLAIM-713 CLAIM-715 CLAIM-720 CLAIM-721 CLAIM-722 CLAIM-723 CLAIM-724 CLAIM-726 CLAIM-728 CLAIM-730 CLAIM-731 CLAIM-732 CLAIM-734 CLAIM-736 CLAIM-737 CLAIM-739 CLAIM-743 CLAIM-744 CLAIM-745 CLAIM-746 CLAIM-747 CLAIM-748 SYNTHESIS-038 SYNTHESIS-091 SYNTHESIS-092 SYNTHESIS-093 SYNTHESIS-098 SYNTHESIS-099 SYNTHESIS-101 SYNTHESIS-102 SYNTHESIS-103 TERM-122 TERM-123 TERM-124 TERM-126 TERM-129 TERM-130 THEORY-1917 THEORY-1947 THEORY-1957 THEORY-1959 THEORY-1972 — Proposed; components, citations and the readings that support them, with their standing -->
 <!-- inactive-ok-file: ARG-099 — Rejected; cited with its standing -->
-<!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-tmp1h9gx CLAIM-tmp4hu4p CLAIM-tmp8yofo CLAIM-tmpddker CLAIM-tmpmrtjn CLAIM-tmpvdk7o SYNTHESIS-104 SYNTHESIS-106 SYNTHESIS-107 SYNTHESIS-tmplyx8o — not in force; cited in version 6 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-436 CLAIM-1554 CLAIM-1557 CLAIM-1558 CLAIM-1548 CLAIM-1565 CLAIM-1552 SYNTHESIS-104 SYNTHESIS-106 SYNTHESIS-107 SYNTHESIS-132 — not in force; cited in version 6 from the exchange "Hyper Palatable Foods Explained" -->
 
 # SYNTHESIS-095: Dependence-and-domination: six parts and a bridge
 
@@ -263,21 +263,21 @@ line's accounts, which the part accounts name.
 
 The filing of 2026-11-28 put the line's entries on fluency and the burdens
 of correction in a part synthesis whose first line is self-correction,
-[SYNTHESIS-tmplyx8o](SYNTHESIS-tmplyx8o.md), since they rest on the same exchange's account of
+[SYNTHESIS-132](SYNTHESIS-132.md), since they rest on the same exchange's account of
 affective selection of voice. They meet this line's parts through held
 entries they apply. A fall in visible coordination cost can be
 displacement among other things, and a whole can be fluent by exporting
-disfluency to its parts ([CLAIM-tmp4hu4p](../claims.d/CLAIM-tmp4hu4p.md), [CLAIM-tmp1h9gx](../claims.d/CLAIM-tmp1h9gx.md)). Affective costs
+disfluency to its parts ([CLAIM-1557](../claims.d/CLAIM-1557.md), [CLAIM-1554](../claims.d/CLAIM-1554.md)). Affective costs
 can put contestation out of a member's reach without changing its merits,
 the owner's litigation as siege ([CLAIM-748](../claims.d/CLAIM-748.md), in [SYNTHESIS-098](SYNTHESIS-098.md)) carried
-inward ([CLAIM-tmpmrtjn](../claims.d/CLAIM-tmpmrtjn.md)). Displaced corrective burdens fall hardest on the
+inward ([CLAIM-1565](../claims.d/CLAIM-1565.md)). Displaced corrective burdens fall hardest on the
 most conscientious, [CLAIM-713](../claims.d/CLAIM-713.md)'s exploitable commitment (in
 [SYNTHESIS-099](SYNTHESIS-099.md)), and may deplete the whole's capacity to correct itself
-([CLAIM-tmp8yofo](../claims.d/CLAIM-tmp8yofo.md)). When control over the consequences of members' epistemic
+([CLAIM-1558](../claims.d/CLAIM-1558.md)). When control over the consequences of members' epistemic
 activity makes an organization responsible for their epistemic capacities
-is open ([QUESTION-tmplss33](../questions.d/QUESTION-tmplss33.md)). The exchange's entries on what a whole owes
-its parts regardless of care are in [SYNTHESIS-092](SYNTHESIS-092.md) ([CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md),
-[CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md), [CLAIM-tmpvdk7o](../claims.d/CLAIM-tmpvdk7o.md)).
+is open ([QUESTION-557](../questions.d/QUESTION-557.md)). The exchange's entries on what a whole owes
+its parts regardless of care are in [SYNTHESIS-092](SYNTHESIS-092.md) ([CLAIM-1548](../claims.d/CLAIM-1548.md),
+[CASE-436](../cases.d/CASE-436.md), [CLAIM-1552](../claims.d/CLAIM-1552.md)).
 
 ## Entries of this line mapped by organizational-normativity's parts
 

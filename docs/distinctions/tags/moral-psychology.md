@@ -6,8 +6,8 @@
 
 **Moral psychology** — morality as a natural phenomenon — moral judgement, emotion and norms, and their evolution, development and variation across cultures; descriptive, where ethics is normative (group: philosophy; ADR-018).
 
-0 of 6 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 11 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-010](../../../record/distinctions.d/DISTINCTION-010.md) | Compassionate regulation relieves the source of a distress signal; self-oriented regulation ends the signal | A10 §5 and A12 §3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), after Singer and Klimecki's split of empathic distress from compassion: "The distinction is not necessarily observable in the immediate behavior", and "The difference becomes apparent when silencing the complaint and alleviating its source can be independently achieved. That provides us with a useful counterfactual criterion for distinguishing organizational compassion from organizational self-protection." It rests on [CLAIM-361](../../../record/claims.d/CLAIM-361.md): a suppressed demand is not a satisfied one. The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting it is the owner's call. | Proposed |

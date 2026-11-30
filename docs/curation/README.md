@@ -6,6 +6,8 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [November 2026](2026-11.md)
 
+- [28 Nov 21:49 — Two exchanges filed together, "Hyper Palatable Foods Explained" and "Explain Questions Answer Game" (ChatGPT, shared 2026-11-28): level-conditional affect, other-oriented affect and what a whole owes its parts, epistemic selection, pleasantness and orderings, curation, feeds and records, and behavioural addiction](2026-11.md#two-exchanges-filed-together-hyper-palatable-foods-explained-and-explain-questions-answer-game-chatgpt-shared-2026-11-28-level-conditional-affect-other-oriented-affect-and-what-a-whole-owes-its-parts-epistemic-selection-pleasantness-and-orderings-curation-feeds-and-records-and-behavioural-addiction)
+- [27 Nov 20:07 — The SEP entries on delusion, lying and deception, and self-deception, read](2026-11.md#the-sep-entries-on-delusion-lying-and-deception-and-self-deception-read)
 - [27 Nov 08:40 — Gupta, Liu and Zou 2026, Extraneous Cognitive Load in Large Language Models, read](2026-11.md#gupta-liu-and-zou-2026-extraneous-cognitive-load-in-large-language-models-read)
 - [27 Nov 06:34 — Denison et al. 2024, Sycophancy to Subterfuge, read for the reflexive-control reading and its counter](2026-11.md#denison-et-al-2024-sycophancy-to-subterfuge-read-for-the-reflexive-control-reading-and-its-counter)
 - [27 Nov 01:51 — Three works on chatbot-associated delusions, for LEAD-308: two read, one unfetched and read through its stand-in](2026-11.md#three-works-on-chatbot-associated-delusions-for-lead-308-two-read-one-unfetched-and-read-through-its-stand-in)
@@ -176,10 +178,10 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-364 entries across 3 books, newest first.
+366 entries across 3 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-11](2026-11.md) | 167 | 2026-11-01 | 2026-11-27 |
+| [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

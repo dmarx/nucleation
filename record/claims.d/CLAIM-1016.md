@@ -55,7 +55,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1140 CASE-388 CLAIM-1119 CASE-386 — Proposed; the premises, the composition this joins and A58's joint relation -->
-<!-- inactive-ok-file: CLAIM-tmpmrtjn — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1565 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1016: Standing grants change the unit of authorization
 
@@ -131,5 +131,5 @@ political costs. Together, they can make previously unaffordable epistemic
 activities realizable. … Encouraging constituents to speak up is not
 equivalent to providing them with the resources necessary to develop
 consequential contributions." It is a remark on how this claim's remedy
-combines with another, the affective cost of [CLAIM-tmpmrtjn](CLAIM-tmpmrtjn.md); it adds no
+combines with another, the affective cost of [CLAIM-1565](CLAIM-1565.md); it adds no
 support and files no entry.

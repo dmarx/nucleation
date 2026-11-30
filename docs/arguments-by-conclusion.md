@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 289 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 297 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 30 matches
 
@@ -171,6 +171,12 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-263](../record/arguments.d/ARG-263.md) — The record's capacity model, extended to two capacities, supports the Luddite objection for capacity and not for dependency *(Proposed, formal-application)*
 - [CLAIM-147](../record/claims.d/CLAIM-147.md) — Trope as transforms around a preserved core *(Proposed, thesis)*
   - [ARG-014](../record/arguments.d/ARG-014.md) — TV Tropes → trope as transforms of a core *(Rejected, evidence)*
+- [CLAIM-1472](../record/claims.d/CLAIM-1472.md) — Affective communication can be consequential without phenomenal uptake *(Proposed, thesis)*
+  - [ARG-271](../record/arguments.d/ARG-271.md) — The reflex, by analogy, shows affective communication needs no experience only with functional affect granted *(Proposed, analogy)*
+- [CLAIM-1485](../record/claims.d/CLAIM-1485.md) — Generative abundance turns evaluation into assurance, and production follows *(Proposed, thesis)*
+  - [ARG-272](../record/arguments.d/ARG-272.md) — The evaluation-budget toy, by formal application, shows assurance crowding out richer appraisal *(Proposed, formal-application)*
+- [CLAIM-1491](../record/claims.d/CLAIM-1491.md) — Hedonism is a regime that grants consummatory feedback authority, not an objective *(Proposed, thesis)*
+  - [ARG-273](../record/arguments.d/ARG-273.md) — The softmax pursuit model, by formal application, separates feedback strength from its authority *(Rejected, formal-application)*
 - [CLAIM-151](../record/claims.d/CLAIM-151.md) — Changing relations can change the act *(Proposed, thesis)*
   - [ARG-012](../record/arguments.d/ARG-012.md) — Speaker factorial → relations change the act *(Rejected, evidence)*
     - [CLAIM-130](../record/claims.d/CLAIM-130.md) — Telling is not changing the situation *(Active, thesis)*
@@ -179,8 +185,18 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-024](../record/arguments.d/ARG-024.md) — Participant roles → relations change the act *(Rejected, evidence)*
   - [ARG-038](../record/arguments.d/ARG-038.md) — Realization-free invariant → relations, act *(Rejected, analogy)*
     - [CLAIM-150](../record/claims.d/CLAIM-150.md) — Identification underdetermines constitution *(Active, disclaimed)*
+- [CLAIM-1541](../record/claims.d/CLAIM-1541.md) — An absence of demand can be an absence of the capacity to demand *(Proposed, thesis)*
+  - [ARG-274](../record/arguments.d/ARG-274.md) — A3's toy model of production and consumption, by formal application, does not show a consumption-induced capability trap *(Rejected, formal-application)*
+- [CLAIM-1555](../record/claims.d/CLAIM-1555.md) — Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them *(Proposed, thesis)*
+  - [ARG-276](../record/arguments.d/ARG-276.md) — The exchange's regulation model, by formal application, shows an activity producing the demand it relieves *(Rejected, formal-application)*
+- [CLAIM-1559](../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Proposed, thesis)*
+  - [ARG-277](../record/arguments.d/ARG-277.md) — Holman and Bruner's funding model, by analogy, shows that the affective consequences of speaking can bias a whole with no member's belief changed *(Proposed, analogy)*
 - [CLAIM-156](../record/claims.d/CLAIM-156.md) — Mindfulness changes which interests may act *(Proposed, thesis)*
   - [ARG-206](../record/arguments.d/ARG-206.md) — Ge's mindfulness trial → which interests act *(Rejected, evidence)*
+- [CLAIM-1561](../record/claims.d/CLAIM-1561.md) — Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore *(Proposed, thesis)*
+  - [ARG-275](../record/arguments.d/ARG-275.md) — The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform *(Rejected, formal-application)*
+- [CLAIM-1567](../record/claims.d/CLAIM-1567.md) — An activity can make itself indispensable by producing the demand it relieves *(Proposed, thesis)*
+  - [ARG-276](../record/arguments.d/ARG-276.md) — The exchange's regulation model, by formal application, shows an activity producing the demand it relieves *(Rejected, formal-application)*
 - [CLAIM-162](../record/claims.d/CLAIM-162.md) — Flow is effortless because valuations coincide *(Proposed, thesis)*
   - [ARG-016](../record/arguments.d/ARG-016.md) — Coordination dynamics → flow as valuations met *(Proposed, analogy)*
 - [CLAIM-185](../record/claims.d/CLAIM-185.md) — Nucleation threshold is persistence *(Proposed, thesis)*

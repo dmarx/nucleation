@@ -57,7 +57,7 @@ bears_on:
 <!-- inactive-ok-file: THEORY-143 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 <!-- inactive-ok-file: THEORY-148 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
-<!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmp2bm64 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1559 CLAIM-1556 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # THEORY-146: Industry funding skews unbiased researchers
 
@@ -142,10 +142,10 @@ epistemic bias without individual epistemic corruption", and §5 generalizes
 it: "affective relations may produce analogous selection pressures, even
 where material resources remain relatively unchanged", encouragement,
 recognition and anticipated interpersonal risk in the place of funding. That
-generalization is [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md), A's and Proposed; A18 §10's replicator
-model of competing orientations is [CLAIM-tmp2bm64](../claims.d/CLAIM-tmp2bm64.md)'s. A18 leaves out a
+generalization is [CLAIM-1559](../claims.d/CLAIM-1559.md), A's and Proposed; A18 §10's replicator
+model of competing orientations is [CLAIM-1556](../claims.d/CLAIM-1556.md)'s. A18 leaves out a
 condition this reading states: the funding has "no effect without
 methodological diversity". The affective form carries the same condition,
-members who would say different things, and [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s defeater names
+members who would say different things, and [CLAIM-1559](../claims.d/CLAIM-1559.md)'s defeater names
 it. The reading itself is unchanged: A18 adds no evidence from real fields,
 which [QUESTION-315](../questions.d/QUESTION-315.md) asks for.

@@ -23,8 +23,7 @@ summary: >-
   of its own potential (confidence and metacognition paradigms). The
   claims are tested where the layers come apart.
 ---
-<!-- inactive-ok-file: CLAIM-tmpa97fi — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the objection and reading filed with this batch, cited as open -->
+<!-- inactive-ok-file: CLAIM-1477 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-439 THEORY-662 — Proposed or Open; the account and candidate this question would test, cited as open -->
 
 # QUESTION-266: Can felt valence be operationalized, for systems that report and systems that cannot, by three layers measured independently, an ordering serving as the negotiation's potential in the system's conflicts, a hedonic marker that does not depend on choice, and the system's own model of its potential, and do the layers dissociate where the potential account and its rivals say they should?
@@ -133,7 +132,7 @@ motivational authority, reflexive availability), insisting "we must not
 operationalize all five quantities using the same observed action", and
 A18 §7 adds an intervention profile (removal, continuation, substitution,
 restoration, completion) and a neutral reference by matched encounters
-independently assessed. Both are carried in [LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md) (A's). The
-assistant's [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) shows why the choice-independent hedonic marker is needed
+independently assessed. Both are carried in [LEAD-323](../leads.d/LEAD-323.md) (A's). The
+assistant's [CLAIM-1477](../claims.d/CLAIM-1477.md) shows why the choice-independent hedonic marker is needed
 in A's own model: without it, feedback strength and its authority enter
 choice only as a product.

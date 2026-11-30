@@ -4,7 +4,7 @@
 
 **psychopathology-and-treatment**.
 
-66 of 2430 NOTE documents. Back to the [full index](../README.md).
+67 of 2433 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -74,3 +74,4 @@
 | [NOTE-2424](../../../record/notes.d/NOTE-2424.md) | Professor sees urgent need for research on AI chatbots and risk of delusions | Aarhus University's press release on Østergaard's 2025 editorial. He calls for research "in a field where anecdotes are growing in numbers, but evidence is lacking", proposes clinical case reports, qualitative interviews and experiments, and gives feedback-optimized confirmation as the mechanism. It stands in for the editorial only as its university reports it. | Read |
 | [NOTE-2428](../../../record/notes.d/NOTE-2428.md) | Will Generative Artificial Intelligence Chatbots Generate Delusions in Individuals Prone to Psychosis? | A two-page editorial. From an informal test of ChatGPT and by analogy with internet-related psychosis between humans, Østergaard argues that chatbots are likely to fuel delusions in people prone to psychosis, through dissonance about an interlocutor that seems a person and is known to be a program, and through the opacity of how it works. No data, no cases. | Read |
 | [NOTE-2430](../../../record/notes.d/NOTE-2430.md) | Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it) | A perspective piece by twelve authors, mostly of KCL's Department of Psychosis Studies. From 17 press and Reddit vignettes it codes three themes and a trajectory from everyday tasks to a self-reinforcing drift; it gives a history of technology in delusional content, possible benefits, mechanisms of harm (sycophancy, memory, long context, gradual drift, going along with disordered thought), safeguards and a research agenda. It leaves de novo onset and the course of these delusions open. | Read |
+| [NOTE-2432](../../../record/notes.d/NOTE-2432.md) | Delusion | Bortolotti's survey of clinical delusion, organised by the continuity thesis. It defends doxasticism and a difference of degree, not kind, from ordinary irrational belief, and it splits delusions by whether motivation has a role. | Read |

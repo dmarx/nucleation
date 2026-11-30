@@ -6,8 +6,8 @@
   - Gap fills checking A's toy models, several of which do not show what A reads from them.
 - Thirty-two works registered as Deferred, among them the hyper-palatability criteria, I-PACE, Robinson and Berridge 2025, and the psychological-safety and voice literature.
 - Three contributions of the assistant's across both exchanges, filed at the owner's request:
-  - [CLAIM-tmpofbt1](record/claims.d/CLAIM-tmpofbt1.md) (demonstrated): a monitor that hears only of problems cannot tell nothing wrong from going unreported or going well, and the two confounds need separate remedies.
-  - [CLAIM-tmpl6xq1](record/claims.d/CLAIM-tmpl6xq1.md) (a hypothesis): an engineered food and an engagement-optimized feed capture precedence by one mechanism at two scales, with [LEAD-tmpp01jo](record/leads.d/LEAD-tmpp01jo.md) to test it by reading.
+  - [CLAIM-1571](record/claims.d/CLAIM-1571.md) (demonstrated): a monitor that hears only of problems cannot tell nothing wrong from going unreported or going well, and the two confounds need separate remedies.
+  - [CLAIM-1570](record/claims.d/CLAIM-1570.md) (a hypothesis): an engineered food and an engagement-optimized feed capture precedence by one mechanism at two scales, with [LEAD-334](record/leads.d/LEAD-334.md) to test it by reading.
 
 ### Changed
 

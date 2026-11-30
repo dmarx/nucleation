@@ -6,8 +6,8 @@
 
 **Scholarly publishing over governed records** — what a research record keeps when publishing separates communication, attribution, preservation, assessment and evaluation — articles as views over a maintained record, editorial assessments as attributable judgements, journals as feeds over editors, and what a host does not supply; atlas scope 15 (ADR-146). What a record of inquiry keeps stays with records-of-inquiry, the record's own machinery with record-as-apparatus.
 
-0 of 270 ARG documents. Back to the [full index](../README.md).
+1 of 277 ARG documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [ARG-272](../../../record/arguments.d/ARG-272.md) | The evaluation-budget toy, by formal application, shows assurance crowding out richer appraisal | A18 §13 of the exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28) offers its toy as revealing "a possible crowding-out mechanism" for [CLAIM-1485](../../../record/claims.d/CLAIM-1485.md). The application holds in a narrowed form: the toy shows crowding-out given assurance's budget priority, which it stipulates, and dilution under any fixed budget ([CLAIM-1483](../../../record/claims.d/CLAIM-1483.md)). Proposed with that scope; [CLAIM-1485](../../../record/claims.d/CLAIM-1485.md)'s crowding-out clause stands on whether institutions in fact give assurance priority, which the toy does not show. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

@@ -95,15 +95,15 @@ which "already uses volunteer taggers to curate scholarly information".
 ## Note of 2026-11-28: [TERM-177](../terms.d/TERM-177.md) superseded (the assistant, at the owner's request)
 
 <!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`): replaced by the owner's feed (cache), so ask again whether the owner restates this claim in the new terms -->
-<!-- inactive-ok-file: CLAIM-tmpwiyyr DISTINCTION-tmpz91qv — Proposed or new; the owner's new terms and the assistant's restatement of the feed-memory claim -->
+<!-- inactive-ok-file: CLAIM-1573 DISTINCTION-007 — Proposed or new; the owner's new terms and the assistant's restatement of the feed-memory claim -->
 
 This claim is stated in [TERM-177](../terms.d/TERM-177.md), "a view (with a memory) over data". The
 owner's U17 in the exchange "Explain Questions Answer Game" narrows feed
-to a cache ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md), which now supersedes [TERM-177](../terms.d/TERM-177.md)) and names the
-structured memory a record ([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md); [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md)). On those
+to a cache ([TERM-197](../terms.d/TERM-197.md), which now supersedes [TERM-177](../terms.d/TERM-177.md)) and names the
+structured memory a record ([TERM-196](../terms.d/TERM-196.md); [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)). On those
 terms, what this claim's journal keeps (attributable judgements, kept as
 events, with a declared rule for combining them) is a record over
-editors, which readers consume as a feed. [CLAIM-tmpwiyyr](CLAIM-tmpwiyyr.md) says so.
+editors, which readers consume as a feed. [CLAIM-1573](CLAIM-1573.md) says so.
 
 This claim is the owner's and keeps the owner's words. Whether to restate
 it as "a journal can be a record over editors" is the owner's call. The

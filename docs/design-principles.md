@@ -80,14 +80,29 @@ exists for. Say so in the record when you fire one.
 
 <a id="dp-5"></a>
 
-## 5. No private brains
+<!-- inactive-ok-file: ADR-156 — Proposed; a decision this one builds on or is applied in -->
+
+# DP-005: No private brains
 
 Knowledge is shared across collaborators regardless of species. Agent files are
 legitimate as **bootloaders** — pointers to the shared record — never as
 knowledge stores. The test: *would a new human hire need this?* Then it belongs
 in the shared docs.
 
-*v1 · origin: Seeded from Luria. Replace this note with your own first instance*
+**It runs both ways.** Externalizing is not only the human's job, making
+their thinking public so the agent can use it. The agent's outputs, too,
+should presume a human audience, in most cases. A record whose every page
+is complete and exact, and which no person can read, is a private brain
+kept in public. That includes reading between the lines. The person will
+sometimes struggle to say precisely what they intend. They need the agent
+to take the intent from what they did say, and offer that reading back
+rather than wait for a precise request.
+
+The test, now two-sided: *would a new human hire need this?* Then it
+belongs in the shared docs. *Could a new human hire read it?* If not, it
+is not yet shared.
+
+*v2 · origin: Seeded from Luria. Widened by the owner on 2026-11-29: "no private brains doesn't just mean the human needs to accommodate their thinking to be external and public. the llm also needs to keep in mind that its outputs should presume a human audience (in most cases, obviously there will be some exceptions). That includes recognizing that sometimes I (the human user) will struggle to precisely articulate my intention, and I need you to read between the lines sometimes." First application: executive summaries ([ADR-156](../record/decisions.d/ADR-156.md))*
 
 <a id="dp-6"></a>
 

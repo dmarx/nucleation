@@ -518,7 +518,7 @@ A part account of the distributed-agency line, the part the community map calls 
 | [CLAIM-196](../record/claims.d/CLAIM-196.md) | CLAIM | Proposed | Roles only respectively available in disjoint contexts cannot conflict |
 | [CLAIM-317](../record/claims.d/CLAIM-317.md) | CLAIM | Proposed | Networked media collapse kept-apart audiences |
 | [CLAIM-440](../record/claims.d/CLAIM-440.md) | CLAIM | Proposed | Appraisal is negotiation among perspectives |
-| [CLAIM-451](../record/claims.d/CLAIM-451.md) | CLAIM | Proposed | Cycling winning moves is nonintegrability |
+| [CLAIM-451](../record/claims.d/CLAIM-451.md) | CLAIM | Active | Cycling winning moves is nonintegrability |
 | [CLAIM-432](../record/claims.d/CLAIM-432.md) | CLAIM | Proposed | A corporation can lack remorse functionally |
 | [CLAIM-431](../record/claims.d/CLAIM-431.md) | CLAIM | Proposed | Corporate remorse cannot be told from prudence |
 | [ARG-061](../record/arguments.d/ARG-061.md) | ARG | Proposed | Sakaguchi–Kuramoto → Arnold tongues compatible |
@@ -962,9 +962,9 @@ The account of the exchange 'Memes, Contracts, and Systemic Normativity' (the ow
 
 what organizes practical efficacy in an agent, and how that organization becomes precarious. Normative judgment about organizations is a line of its own ([ADR-089](../record/decisions.d/ADR-089.md))
 
-### [SYNTHESIS-035](../record/syntheses.d/SYNTHESIS-035.md): Will-organization: five accounts, one thesis
+### [SYNTHESIS-035](../record/syntheses.d/SYNTHESIS-035.md): Will-organization: seven parts, one thesis
 
-*Proposed · version 5*
+*Proposed · version 6*
 
 The account of the will-organization line, over the accounts of its five parts: which regime becomes effective ([SYNTHESIS-036](../record/syntheses.d/SYNTHESIS-036.md)), acting as one ([SYNTHESIS-037](../record/syntheses.d/SYNTHESIS-037.md)), frustration and thresholds ([SYNTHESIS-044](../record/syntheses.d/SYNTHESIS-044.md)), maintaining the capacity to govern ([SYNTHESIS-039](../record/syntheses.d/SYNTHESIS-039.md)), and freedom of will and self-formation ([SYNTHESIS-041](../record/syntheses.d/SYNTHESIS-041.md)). They meet at [CLAIM-027](../record/claims.d/CLAIM-027.md) and [CLAIM-025](../record/claims.d/CLAIM-025.md), on which claims of four parts rest, and at [CLAIM-354](../record/claims.d/CLAIM-354.md), [CLAIM-523](../record/claims.d/CLAIM-523.md) and [CLAIM-445](../record/claims.d/CLAIM-445.md). No link between the parts that the record does not state passed [ADR-075](../record/decisions.d/ADR-075.md)'s test, so the account adds nothing of its own; its standing is its components'. Normative judgment about organizations, version 1's sixth part, is the line organizational-normativity ([ADR-089](../record/decisions.d/ADR-089.md)), with its own account ([SYNTHESIS-038](../record/syntheses.d/SYNTHESIS-038.md)).
 
@@ -1163,7 +1163,7 @@ A part account of the will-organization line: the will paper's main result and w
 | [CASE-128](../record/cases.d/CASE-128.md) | CASE | Active | The voluntary delegation |
 | [CLAIM-359](../record/claims.d/CLAIM-359.md) | CLAIM | Active | Capture robustness lies in authority processes |
 | [CLAIM-443](../record/claims.d/CLAIM-443.md) | CLAIM | Active | A learned prior over who governs |
-| [CLAIM-446](../record/claims.d/CLAIM-446.md) | CLAIM | Proposed | Anxiety may be governance-maintained |
+| [CLAIM-446](../record/claims.d/CLAIM-446.md) | CLAIM | Active | Anxiety may be governance-maintained |
 | [CLAIM-445](../record/claims.d/CLAIM-445.md) | CLAIM | Proposed | Protective regimes become self-maintaining |
 | [QUESTION-045](../record/questions.d/QUESTION-045.md) | QUESTION | Open | Is a mental disorder that outlasts its trigger a protective lock-in at the individual scale, a regime kept stable by behaviour that blocks its own disconfirmation while the capacity to leave it degrades, and does cutting the maintaining link, with the regime's content held fixed, produce lasting change? |
 | [QUESTION-292](../record/questions.d/QUESTION-292.md) | QUESTION | Answered | What evidence would show that a maintaining link, and not a regime's content, keeps a disorder in place: does the efficacy of a treatment that targets the link count, or only change in the link that is specific and comes before the outcome? |
@@ -1223,6 +1223,57 @@ A part account of the will-organization line: freedom of will and whose the will
 | [QUESTION-504](../record/questions.d/QUESTION-504.md) | QUESTION | Open | Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? |
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the part of the will-organization line on freedom of will, self-formation and ownership left out; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it.
+
+#### [SYNTHESIS-133](../record/syntheses.d/SYNTHESIS-133.md): Capture and addiction as precedence regimes
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1465](../record/claims.d/CLAIM-1465.md) | CLAIM | Proposed | A stimulus can capture regulatory precedence without falsifying the signals it outweighs |
+| [CASE-433](../record/cases.d/CASE-433.md) | CASE | Proposed | Eating hyper-palatable food past fullness |
+| [TERM-193](../record/terms.d/TERM-193.md) | TERM | Proposed | affective capture |
+| [CLAIM-1566](../record/claims.d/CLAIM-1566.md) | CLAIM | Proposed | Behavioral addiction is an affective regime that reproduces the conditions of its own precedence |
+| [CLAIM-1567](../record/claims.d/CLAIM-1567.md) | CLAIM | Proposed | An activity can make itself indispensable by producing the demand it relieves |
+| [CLAIM-1569](../record/claims.d/CLAIM-1569.md) | CLAIM | Proposed | In the regulation model of the exchange, rising distress is stipulated drift, and only the burden term makes the activity produce its own demand |
+| [ARG-276](../record/arguments.d/ARG-276.md) | ARG | Rejected | The exchange's regulation model, by formal application, shows an activity producing the demand it relieves |
+| [CLAIM-1555](../record/claims.d/CLAIM-1555.md) | CLAIM | Proposed | Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them |
+| [CLAIM-1562](../record/claims.d/CLAIM-1562.md) | CLAIM | Proposed | An addictive activity may be favoured because it offers cheap local coordination among competing concerns |
+| [CLAIM-1513](../record/claims.d/CLAIM-1513.md) | CLAIM | Active | A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion |
+| [CLAIM-1496](../record/claims.d/CLAIM-1496.md) | CLAIM | Proposed | An addictive regime's maintenance can be distributed across person, feed and institution |
+| [CLAIM-1499](../record/claims.d/CLAIM-1499.md) | CLAIM | Proposed | Relapse can be a dormant regime reinstated by re-encountering an external memory |
+| [CLAIM-1490](../record/claims.d/CLAIM-1490.md) | CLAIM | Proposed | Gluttony is reproductive pursuit that outruns countervailing concerns |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of will-organization or organizational-affect about precedence capture, affective capture, addiction or gluttony left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
+#### [SYNTHESIS-129](../record/syntheses.d/SYNTHESIS-129.md): Pleasantness, positive appraisal and taste
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1487](../record/claims.d/CLAIM-1487.md) | CLAIM | Proposed | Pleasantness is the pull to pursue again just after consuming |
+| [CLAIM-1480](../record/claims.d/CLAIM-1480.md) | CLAIM | Proposed | Pursuit just after consuming measures net motivational change, not pleasantness |
+| [CASE-435](../record/cases.d/CASE-435.md) | CASE | Proposed | Consummatory feedback in a softmax pursuit model |
+| [CLAIM-1491](../record/claims.d/CLAIM-1491.md) | CLAIM | Proposed | Hedonism is a regime that grants consummatory feedback authority, not an objective |
+| [CLAIM-1477](../record/claims.d/CLAIM-1477.md) | CLAIM | Proposed | In the softmax pursuit model, feedback strength and its authority enter only as a product |
+| [ARG-273](../record/arguments.d/ARG-273.md) | ARG | Rejected | The softmax pursuit model, by formal application, separates feedback strength from its authority |
+| [CLAIM-1490](../record/claims.d/CLAIM-1490.md) | CLAIM | Proposed | Gluttony is reproductive pursuit that outruns countervailing concerns |
+| [CLAIM-1531](../record/claims.d/CLAIM-1531.md) | CLAIM | Proposed | Consumption has motivational, hedonic, functional and developmental dimensions, and liking measures only one |
+| [CLAIM-1538](../record/claims.d/CLAIM-1538.md) | CLAIM | Proposed | The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption |
+| [QUESTION-556](../record/questions.d/QUESTION-556.md) | QUESTION | Open | Are supply–demand games the same relation as production–consumption, and can the wanting–liking distinction tell them apart? |
+| [CLAIM-1489](../record/claims.d/CLAIM-1489.md) | CLAIM | Proposed | Any process can signal obstruction, but only some can register pleasantness |
+| [CLAIM-1475](../record/claims.d/CLAIM-1475.md) | CLAIM | Proposed | No function of adequacy verdicts recovers an ordering within an adequacy class |
+| [CLAIM-1482](../record/claims.d/CLAIM-1482.md) | CLAIM | Proposed | Forming a positive appraisal takes the capacity to impose a partial ordering |
+| [CLAIM-1481](../record/claims.d/CLAIM-1481.md) | CLAIM | Active | A positive appraisal of an adequate encounter already orders its adequacy class |
+| [TERM-194](../record/terms.d/TERM-194.md) | TERM | Proposed | evaluative capability |
+| [TERM-195](../record/terms.d/TERM-195.md) | TERM | Proposed | taste (consummatory orderings) |
+| [CLAIM-1478](../record/claims.d/CLAIM-1478.md) | CLAIM | Proposed | Pleasantness belongs to an encounter, not to the object encountered |
+| [CLAIM-1494](../record/claims.d/CLAIM-1494.md) | CLAIM | Proposed | An evaluative ordering need not potentiate activity, so taste and affect are different structures |
+| [CLAIM-1493](../record/claims.d/CLAIM-1493.md) | CLAIM | Proposed | Positive appraisal can form wants that no prior demand specified |
+| [QUESTION-554](../record/questions.d/QUESTION-554.md) | QUESTION | Open | When a consummatory process finds an encounter pleasant, what does it appraise: its own disposition to sustain or reproduce the encounter, the ease with which the encounter enters its activity, or the encounter's facilitating that activity, and what tells a hedonic ordering from the aesthetic, epistemic and instrumental orderings formed over the same encounters? |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of the organizational-affect line about pleasantness, positive appraisal or taste left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
 
 - [SYNTHESIS-121](../record/syntheses.d/SYNTHESIS-121.md), set out under its first line: Correcting a regulator: separate achievements
 - [SYNTHESIS-122](../record/syntheses.d/SYNTHESIS-122.md), set out under its first line: First Contact RL exchange: the self thesis mapped
@@ -1409,9 +1460,9 @@ A part account of the organizational-normativity line: the part on accountabilit
 
 what wholes and their parts owe and can claim of each other, and when a dependence becomes domination or exploitation — control over the terms on which a dependence is met, not the size of the dependence, decides which way it runs and whether a whole's need of a part is the part's hold; exploitation and domination are judged against a standard declared with the judgment; and those who control an arrangement others depend on owe accountability and justification that rise with how indispensable it has become and how durably their choices narrow what is later open. "Organization" here is [TERM-074](../record/terms.d/TERM-074.md)'s sense 1, a relational arrangement, unless an entry says otherwise, and the bearers of obligations, agents or roles, are kept apart from the ground of the obligation; split from organizational-normativity ([ADR-100](../record/decisions.d/ADR-100.md))
 
-### [SYNTHESIS-095](../record/syntheses.d/SYNTHESIS-095.md): Dependence-and-domination: six parts, no more
+### [SYNTHESIS-095](../record/syntheses.d/SYNTHESIS-095.md): Dependence-and-domination: six parts and a bridge
 
-*Proposed · version 5*
+*Proposed · version 6*
 
 The account of the dependence-and-domination line, "Wholes, parts and dependence", over the accounts of its six parts. The first two date from the split of organizational-normativity ([ADR-100](../record/decisions.d/ADR-100.md), 2026-11-15): what wholes and parts owe and claim ([SYNTHESIS-092](../record/syntheses.d/SYNTHESIS-092.md)), with the owner's [QUESTION-460](../record/questions.d/QUESTION-460.md), A's routes into exploitation, control over the terms ([CLAIM-690](../record/claims.d/CLAIM-690.md)) and the domination threshold ([CLAIM-682](../record/claims.d/CLAIM-682.md), with [TERM-124](../record/terms.d/TERM-124.md)); and what those who govern an arrangement others depend on owe ([SYNTHESIS-093](../record/syntheses.d/SYNTHESIS-093.md)), A's claims from "Analyze technological civilization trap". Four were filed on 2026-11-17 from "Assess Depp Heard Abuse": responsibility for another's conditions and moral exploitation ([SYNTHESIS-099](../record/syntheses.d/SYNTHESIS-099.md), all A's claims, with the owner's [QUESTION-477](../record/questions.d/QUESTION-477.md)); restricting capabilities and who controls the terms of waiting and contracting ([SYNTHESIS-101](../record/syntheses.d/SYNTHESIS-101.md), on the owner's [QUESTION-478](../record/questions.d/QUESTION-478.md)); remedies foreclosed before review ([SYNTHESIS-098](../record/syntheses.d/SYNTHESIS-098.md), with the owner's [CLAIM-723](../record/claims.d/CLAIM-723.md), [CLAIM-748](../record/claims.d/CLAIM-748.md) and [CLAIM-710](../record/claims.d/CLAIM-710.md)); and answerability and contestability ([SYNTHESIS-103](../record/syntheses.d/SYNTHESIS-103.md), on the owner's [QUESTION-480](../record/questions.d/QUESTION-480.md)). Version 3 follows the readings of 2026-11-18 and the reconciliation of the exchange's two filings. Of 136 front-matter relations among the parts' 80 components, 93 fall within a part; 25 of the 43 across point into the first part, eight of them uses of [TERM-124](../record/terms.d/TERM-124.md). Eleven entries of this line mapped by organizational-normativity's part accounts, or by none, are integrated directly. The account adds nothing of its own; its standing is its components'.
 
@@ -1429,11 +1480,11 @@ The account of the dependence-and-domination line, "Wholes, parts and dependence
 | [ARG-117](../record/arguments.d/ARG-117.md) | ARG | Proposed | Locke → inalienability limits powers |
 | [CLAIM-760](../record/claims.d/CLAIM-760.md) | CLAIM | Active | Cheaper is not work saved |
 
-**What would show the account unfaithful:** A part account or component misstated or misattributed here, a component's declared sense of "organization" ([TERM-074](../record/terms.d/TERM-074.md)) among what can be misstated, or a component's ground of an obligation told as its bearer; an in-force component of the dependence-and-domination line that neither one of the six part accounts nor this account integrates; or a link stated here that neither a part account nor a component states, the counts of how the parts relate included.
+**What would show the account unfaithful:** A part account or component misstated or misattributed here, a component's declared sense of "organization" ([TERM-074](../record/terms.d/TERM-074.md)) among what can be misstated, or a component's ground of an obligation told as its bearer; an in-force component of the dependence-and-domination line that neither one of the part accounts nor this account integrates; or a link stated here that neither a part account nor a component states, the counts of how the parts relate included.
 
 #### [SYNTHESIS-092](../record/syntheses.d/SYNTHESIS-092.md): Control of terms sorts dependence into domination
 
-*Proposed · version 2*
+*Proposed · version 3*
 
 A part account of the dependence-and-domination line: the part filed from "About Plantation Paradise" (2026-11-12), the owner's review of [#488](https://github.com/dmarx/nucleation/issues/488), the assistant's ideas of [#492](https://github.com/dmarx/nucleation/issues/492) and the domination threshold of "Analyze technological civilization trap" (2026-11-13). The owner asks what a whole owes its parts and keeps two inquiries apart, whether organization grounds a norm concerning them and who bears the obligation ([QUESTION-460](../record/questions.d/QUESTION-460.md)), with a discriminating test ([CASE-256](../record/cases.d/CASE-256.md)). A asks when an organization's dependence on subordinated participants becomes their authority ([QUESTION-461](../record/questions.d/QUESTION-461.md)), with the Saint-Domingue theatres as its case. The record answers in parts: routes into exploitation ([CLAIM-669](../record/claims.d/CLAIM-669.md), [CLAIM-670](../record/claims.d/CLAIM-670.md)), vulnerability to a responsible agent, not integration, as the mechanism of a supposed obligation ([CLAIM-671](../record/claims.d/CLAIM-671.md)), control over the terms as what sorts a dependence ([CLAIM-690](../record/claims.d/CLAIM-690.md)), definitions of exploitation and domination relative to declared standards ([TERM-123](../record/terms.d/TERM-123.md), [TERM-124](../record/terms.d/TERM-124.md)), and a test for domination by an arrangement's controllers ([CLAIM-682](../record/claims.d/CLAIM-682.md)) whose third condition [CLAIM-686](../record/claims.d/CLAIM-686.md) places in the record's terms. Every bearer a component names is an agent or a role. The account adds nothing of its own; its standing is its components'.
 
@@ -1459,6 +1510,9 @@ A part account of the dependence-and-domination line: the part filed from "About
 | [ARG-109](../record/arguments.d/ARG-109.md) | ARG | Proposed | Han, Benjamin, Marcuse → dominating dependence |
 | [CLAIM-686](../record/claims.d/CLAIM-686.md) | CLAIM | Active | Efficacy failures dominate only with failed exit |
 | [CASE-261](../record/cases.d/CASE-261.md) | CASE | Proposed | The stipulated AI hospital network |
+| [CLAIM-1548](../record/claims.d/CLAIM-1548.md) | CLAIM | Proposed | Constitutive, affective and normative integration of a part into a whole come apart |
+| [CASE-436](../record/cases.d/CASE-436.md) | CASE | Proposed | Member and non-member, cared for and not |
+| [CLAIM-1552](../record/claims.d/CLAIM-1552.md) | CLAIM | Proposed | Concern for a constituent and the constituent's authority vary independently |
 
 **What would show the account unfaithful:** A component misstated or misattributed here, its declared sense of "organization" ([TERM-074](../record/terms.d/TERM-074.md)) among what can be misstated, or a component's ground of an obligation told as its bearer, or its vulnerability or control told as integration; an in-force component of the part of the dependence-and-domination line on what wholes and parts owe and claim left out; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it.
 
@@ -1575,6 +1629,37 @@ A part account of the dependence-and-domination line: the part filed from "Asses
 | [TERM-130](../record/terms.d/TERM-130.md) | TERM | Proposed | protected contestability |
 
 **What would show the account unfaithful:** A component misstated or misattributed here, its voice (the owner's or A's), its role or a reading's relation to it among what can be misstated; an in-force component of the part of the dependence-and-domination line on answerability and contestability left out; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it.
+
+#### [SYNTHESIS-132](../record/syntheses.d/SYNTHESIS-132.md): Affective selection shapes what a whole knows
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1559](../record/claims.d/CLAIM-1559.md) | CLAIM | Proposed | Affective consequences of speaking can change what a whole knows with no member changing a belief |
+| [ARG-277](../record/arguments.d/ARG-277.md) | ARG | Proposed | Holman and Bruner's funding model, by analogy, shows that the affective consequences of speaking can bias a whole with no member's belief changed |
+| [CLAIM-1556](../record/claims.d/CLAIM-1556.md) | CLAIM | Proposed | An interpretation's evidential, motivational, governance and reproductive fitness can diverge |
+| [CLAIM-1568](../record/claims.d/CLAIM-1568.md) | CLAIM | Proposed | An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance |
+| [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
+| [CLAIM-1561](../record/claims.d/CLAIM-1561.md) | CLAIM | Proposed | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
+| [CASE-437](../record/cases.d/CASE-437.md) | CASE | Proposed | A recursive voice model with learned risk and impact |
+| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Proposed | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
+| [ARG-275](../record/arguments.d/ARG-275.md) | ARG | Rejected | The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform |
+| [CLAIM-1546](../record/claims.d/CLAIM-1546.md) | CLAIM | Proposed | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
+| [CLAIM-1550](../record/claims.d/CLAIM-1550.md) | CLAIM | Proposed | Safety to challenge an arrangement is distinct from safety within it |
+| [CLAIM-1545](../record/claims.d/CLAIM-1545.md) | CLAIM | Proposed | Silence from fear and silence from futility are separate, and so are actual protection and perceived safety |
+| [CLAIM-1553](../record/claims.d/CLAIM-1553.md) | CLAIM | Proposed | A response's effect on the problem reported and its effect on future reporting are separate |
+| [CLAIM-1544](../record/claims.d/CLAIM-1544.md) | CLAIM | Proposed | A count of reports cannot tell fewer problems from less reporting |
+| [CLAIM-1563](../record/claims.d/CLAIM-1563.md) | CLAIM | Proposed | Rewarding uninterrupted flow can select against the signals that should interrupt it |
+| [CLAIM-1560](../record/claims.d/CLAIM-1560.md) | CLAIM | Proposed | What a whole counts as friction can be a part's attempt at regulation |
+| [CLAIM-1557](../record/claims.d/CLAIM-1557.md) | CLAIM | Proposed | A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which |
+| [CLAIM-1554](../record/claims.d/CLAIM-1554.md) | CLAIM | Proposed | A whole can be fluent by exporting disfluency to its parts |
+| [CLAIM-1565](../record/claims.d/CLAIM-1565.md) | CLAIM | Proposed | Affective costs can put contestation out of a member's reach without changing its merits |
+| [CLAIM-1558](../record/claims.d/CLAIM-1558.md) | CLAIM | Proposed | Displaced corrective burdens can deplete the capacity by which a whole corrects itself |
+| [TERM-206](../record/terms.d/TERM-206.md) | TERM | Proposed | contestable fluency |
+| [QUESTION-557](../record/questions.d/QUESTION-557.md) | QUESTION | Open | When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of self-correction or dependence-and-domination about the affective selection of communication, psychological safety, voice, or burdens of correction and fluency left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
 
 - [SYNTHESIS-100](../record/syntheses.d/SYNTHESIS-100.md), set out under its first line: Depp Heard exchange: rightful power mostly recap
 - [SYNTHESIS-121](../record/syntheses.d/SYNTHESIS-121.md), set out under its first line: Correcting a regulator: separate achievements
@@ -1798,22 +1883,55 @@ A part account of the organizational-normativity line: the part on accountabilit
 
 affective states as properties of organized systems, read through Frijda — the line the will paper grew out of
 
-### [SYNTHESIS-021](../record/syntheses.d/SYNTHESIS-021.md): Organizational affect: three accounts on valence
+### [SYNTHESIS-021](../record/syntheses.d/SYNTHESIS-021.md): Organizational affect: seven parts on one root
 
-*Proposed · version 2*
-
-The account of the organizational-affect line, over the accounts of its three parts: the potential account of valence and its tests ([SYNTHESIS-020](../record/syntheses.d/SYNTHESIS-020.md)), corporate affect and responsibility ([SYNTHESIS-018](../record/syntheses.d/SYNTHESIS-018.md)), and feeling and access ([SYNTHESIS-022](../record/syntheses.d/SYNTHESIS-022.md)). They meet at [CLAIM-440](../record/claims.d/CLAIM-440.md), which rests on [CLAIM-039](../record/claims.d/CLAIM-039.md) and on which [CLAIM-439](../record/claims.d/CLAIM-439.md) rests. No link between the parts that the record does not state passed [ADR-075](../record/decisions.d/ADR-075.md)'s test, so the account adds nothing of its own; its standing is its components'.
+*Proposed · version 3*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
-| [CLAIM-039](../record/claims.d/CLAIM-039.md) | CLAIM | Proposed | Organized systems can have affective states |
+| [CLAIM-039](../record/claims.d/CLAIM-039.md) | CLAIM | Active | Organized systems can have affective states |
 | [CLAIM-440](../record/claims.d/CLAIM-440.md) | CLAIM | Proposed | Appraisal is negotiation among perspectives |
 | [CLAIM-432](../record/claims.d/CLAIM-432.md) | CLAIM | Proposed | A corporation can lack remorse functionally |
 | [CLAIM-355](../record/claims.d/CLAIM-355.md) | CLAIM | Proposed | The single owner of a response is constructed |
 | [CLAIM-439](../record/claims.d/CLAIM-439.md) | CLAIM | Proposed | Valence is felt when the system models it |
 | [QUESTION-059](../record/questions.d/QUESTION-059.md) | QUESTION | Open | Does a state that meets a functional characterization of affect thereby have to be felt, or does feeling need a mechanism, such as a body acting on the neurons that map it, that an organization lacks? |
+| [QUESTION-544](../record/questions.d/QUESTION-544.md) | QUESTION | Open | What is affect, as the kind the record's affective entries are kinds of: claims to precedence, any concern-relative regime claimed or granted, or no single kind? |
+| [CLAIM-1471](../record/claims.d/CLAIM-1471.md) | CLAIM | Proposed | Affect is level-conditional |
+| [CLAIM-1386](../record/claims.d/CLAIM-1386.md) | CLAIM | Active | Action readiness is subthreshold potentiation |
 
-**What would show the account unfaithful:** A part account or component misstated or misattributed here; an in-force component of the organizational-affect line that no part account integrates; or a link stated here that neither a part account nor a component states.
+**What would show the account unfaithful:** A part synthesis or component misstated or misattributed here; an in-force component of the organizational-affect line that no part synthesis integrates; or a link stated here that neither a part synthesis nor a component states.
+
+#### [SYNTHESIS-131](../record/syntheses.d/SYNTHESIS-131.md): Affect is conditioned on the level that bears it
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [QUESTION-544](../record/questions.d/QUESTION-544.md) | QUESTION | Open | What is affect, as the kind the record's affective entries are kinds of: claims to precedence, any concern-relative regime claimed or granted, or no single kind? |
+| [CLAIM-1349](../record/claims.d/CLAIM-1349.md) | CLAIM | Proposed | Affect is the claim side |
+| [CLAIM-1348](../record/claims.d/CLAIM-1348.md) | CLAIM | Proposed | Affect spans claim and grant |
+| [CLAIM-1347](../record/claims.d/CLAIM-1347.md) | CLAIM | Proposed | Affect names no single kind |
+| [CLAIM-1386](../record/claims.d/CLAIM-1386.md) | CLAIM | Active | Action readiness is subthreshold potentiation |
+| [CLAIM-1437](../record/claims.d/CLAIM-1437.md) | CLAIM | Proposed | Emotion communicates affect to the grantor |
+| [CLAIM-1376](../record/claims.d/CLAIM-1376.md) | CLAIM | Proposed | Claimed and granted readiness are one kind at two levels |
+| [CLAIM-1471](../record/claims.d/CLAIM-1471.md) | CLAIM | Proposed | Affect is level-conditional |
+| [CLAIM-1470](../record/claims.d/CLAIM-1470.md) | CLAIM | Proposed | Attributing affect at a level takes three conditions |
+| [CLAIM-1472](../record/claims.d/CLAIM-1472.md) | CLAIM | Proposed | Affective communication can be consequential without phenomenal uptake |
+| [CASE-434](../record/cases.d/CASE-434.md) | CASE | Proposed | The withdrawal reflex and the baroreflex act on signals no one feels |
+| [ARG-271](../record/arguments.d/ARG-271.md) | ARG | Proposed | The reflex, by analogy, shows affective communication needs no experience only with functional affect granted |
+| [CLAIM-1468](../record/claims.d/CLAIM-1468.md) | CLAIM | Proposed | Uptake of an affective communication is not a grant |
+| [CLAIM-1474](../record/claims.d/CLAIM-1474.md) | CLAIM | Proposed | Inter-level affective communication translates significance between action repertoires |
+| [TERM-192](../record/terms.d/TERM-192.md) | TERM | Proposed | compositional affect |
+| [CLAIM-1467](../record/claims.d/CLAIM-1467.md) | CLAIM | Proposed | Composite affect is not the aggregate of constituent affect |
+| [CLAIM-1511](../record/claims.d/CLAIM-1511.md) | CLAIM | Proposed | Collective affect can be constituted by complementary local affects, so alignment and integration come apart |
+| [CLAIM-1514](../record/claims.d/CLAIM-1514.md) | CLAIM | Proposed | Contagion and affective formation differ by route, not kind |
+| [CLAIM-1464](../record/claims.d/CLAIM-1464.md) | CLAIM | Proposed | An affective regime can be held in place between levels |
+| [CLAIM-1473](../record/claims.d/CLAIM-1473.md) | CLAIM | Proposed | Affective architecture is not affective configuration |
+| [CLAIM-1469](../record/claims.d/CLAIM-1469.md) | CLAIM | Proposed | Maladaptation can lie in how perspectives are organized |
+| [CLAIM-1466](../record/claims.d/CLAIM-1466.md) | CLAIM | Proposed | Affective integration may help individuate a composite agent |
+| [QUESTION-553](../record/questions.d/QUESTION-553.md) | QUESTION | Open | When do constituents' affective communications constitute a composite's own affect, rather than only moving its behaviour? |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of the organizational-affect line about what affect is or at which level it is borne left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
 
 #### [SYNTHESIS-020](../record/syntheses.d/SYNTHESIS-020.md): Organizational valence is a negotiated potential
 
@@ -1827,22 +1945,22 @@ The account of the organizational-affect line, over the accounts of its three pa
 | [CLAIM-434](../record/claims.d/CLAIM-434.md) | CLAIM | Active | A potential exists iff winning moves are acyclic |
 | [CLAIM-436](../record/claims.d/CLAIM-436.md) | CLAIM | Active | Orderings need not be a common currency |
 | [CLAIM-435](../record/claims.d/CLAIM-435.md) | CLAIM | Proposed | Common currency and override as two regimes |
-| [CLAIM-438](../record/claims.d/CLAIM-438.md) | CLAIM | Proposed | The potential tracks wanting, not liking |
+| [CLAIM-438](../record/claims.d/CLAIM-438.md) | CLAIM | Active | The potential tracks wanting, not liking |
 | [CLAIM-433](../record/claims.d/CLAIM-433.md) | CLAIM | Proposed | The potential account is goal-conduciveness |
 | [CLAIM-437](../record/claims.d/CLAIM-437.md) | CLAIM | Proposed | Wanting and liking are perspective-relative |
 | [CLAIM-447](../record/claims.d/CLAIM-447.md) | CLAIM | Proposed | Model-based wanting ranks predicted futures |
 | [CLAIM-442](../record/claims.d/CLAIM-442.md) | CLAIM | Proposed | Emotion claims precedence; valence is granted |
 | [CLAIM-527](../record/claims.d/CLAIM-527.md) | CLAIM | Proposed | Viable reach, valence and emotion are three |
 | [CLAIM-548](../record/claims.d/CLAIM-548.md) | CLAIM | Active | A motive can act without expecting success |
-| [TERM-104](../record/terms.d/TERM-104.md) | TERM | Proposed | motivating perspective |
-| [CLAIM-446](../record/claims.d/CLAIM-446.md) | CLAIM | Proposed | Anxiety may be governance-maintained |
+| [TERM-104](../record/terms.d/TERM-104.md) | TERM | Active | motivating perspective |
+| [CLAIM-446](../record/claims.d/CLAIM-446.md) | CLAIM | Active | Anxiety may be governance-maintained |
 | [CLAIM-449](../record/claims.d/CLAIM-449.md) | CLAIM | Active | No frustration, no valence conflates two |
 | [CLAIM-441](../record/claims.d/CLAIM-441.md) | CLAIM | Proposed | Flow tells against no-contest, no-valence |
 | [CLAIM-468](../record/claims.d/CLAIM-468.md) | CLAIM | Proposed | Valence intensity need not be potential strength |
 | [CLAIM-505](../record/claims.d/CLAIM-505.md) | CLAIM | Proposed | Lowered priority need not weaken the ordering |
 | [CLAIM-448](../record/claims.d/CLAIM-448.md) | CLAIM | Active | An acyclic record can be legibility's artifact |
 | [CASE-221](../record/cases.d/CASE-221.md) | CASE | Proposed | Majority cycle and the chair's agenda |
-| [CLAIM-451](../record/claims.d/CLAIM-451.md) | CLAIM | Proposed | Cycling winning moves is nonintegrability |
+| [CLAIM-451](../record/claims.d/CLAIM-451.md) | CLAIM | Active | Cycling winning moves is nonintegrability |
 | [QUESTION-266](../record/questions.d/QUESTION-266.md) | QUESTION | Open | Can felt valence be operationalized, for systems that report and systems that cannot, by three layers measured independently, an ordering serving as the negotiation's potential in the system's conflicts, a hedonic marker that does not depend on choice, and the system's own model of its potential, and do the layers dissociate where the potential account and its rivals say they should? |
 | [QUESTION-267](../record/questions.d/QUESTION-267.md) | QUESTION | Open | When the ordering that prevails a system's negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm's potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share? |
 | [QUESTION-268](../record/questions.d/QUESTION-268.md) | QUESTION | Open | What record of an organization's or an animal's conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption, and does potential measured on conflicts actually won give the same verdicts as potential read as a disposition? |
@@ -1850,23 +1968,63 @@ The account of the organizational-affect line, over the accounts of its three pa
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the potential account of valence in the organizational-affect line left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
 
-#### [SYNTHESIS-018](../record/syntheses.d/SYNTHESIS-018.md): Corporations can bear affect without experience
+#### [SYNTHESIS-129](../record/syntheses.d/SYNTHESIS-129.md): Pleasantness, positive appraisal and taste
 
-*Proposed · version 2*
+*Proposed · version 1*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
-| [CLAIM-039](../record/claims.d/CLAIM-039.md) | CLAIM | Proposed | Organized systems can have affective states |
+| [CLAIM-1487](../record/claims.d/CLAIM-1487.md) | CLAIM | Proposed | Pleasantness is the pull to pursue again just after consuming |
+| [CLAIM-1480](../record/claims.d/CLAIM-1480.md) | CLAIM | Proposed | Pursuit just after consuming measures net motivational change, not pleasantness |
+| [CASE-435](../record/cases.d/CASE-435.md) | CASE | Proposed | Consummatory feedback in a softmax pursuit model |
+| [CLAIM-1491](../record/claims.d/CLAIM-1491.md) | CLAIM | Proposed | Hedonism is a regime that grants consummatory feedback authority, not an objective |
+| [CLAIM-1477](../record/claims.d/CLAIM-1477.md) | CLAIM | Proposed | In the softmax pursuit model, feedback strength and its authority enter only as a product |
+| [ARG-273](../record/arguments.d/ARG-273.md) | ARG | Rejected | The softmax pursuit model, by formal application, separates feedback strength from its authority |
+| [CLAIM-1490](../record/claims.d/CLAIM-1490.md) | CLAIM | Proposed | Gluttony is reproductive pursuit that outruns countervailing concerns |
+| [CLAIM-1531](../record/claims.d/CLAIM-1531.md) | CLAIM | Proposed | Consumption has motivational, hedonic, functional and developmental dimensions, and liking measures only one |
+| [CLAIM-1538](../record/claims.d/CLAIM-1538.md) | CLAIM | Proposed | The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption |
+| [QUESTION-556](../record/questions.d/QUESTION-556.md) | QUESTION | Open | Are supply–demand games the same relation as production–consumption, and can the wanting–liking distinction tell them apart? |
+| [CLAIM-1489](../record/claims.d/CLAIM-1489.md) | CLAIM | Proposed | Any process can signal obstruction, but only some can register pleasantness |
+| [CLAIM-1475](../record/claims.d/CLAIM-1475.md) | CLAIM | Proposed | No function of adequacy verdicts recovers an ordering within an adequacy class |
+| [CLAIM-1482](../record/claims.d/CLAIM-1482.md) | CLAIM | Proposed | Forming a positive appraisal takes the capacity to impose a partial ordering |
+| [CLAIM-1481](../record/claims.d/CLAIM-1481.md) | CLAIM | Active | A positive appraisal of an adequate encounter already orders its adequacy class |
+| [TERM-194](../record/terms.d/TERM-194.md) | TERM | Proposed | evaluative capability |
+| [TERM-195](../record/terms.d/TERM-195.md) | TERM | Proposed | taste (consummatory orderings) |
+| [CLAIM-1478](../record/claims.d/CLAIM-1478.md) | CLAIM | Proposed | Pleasantness belongs to an encounter, not to the object encountered |
+| [CLAIM-1494](../record/claims.d/CLAIM-1494.md) | CLAIM | Proposed | An evaluative ordering need not potentiate activity, so taste and affect are different structures |
+| [CLAIM-1493](../record/claims.d/CLAIM-1493.md) | CLAIM | Proposed | Positive appraisal can form wants that no prior demand specified |
+| [QUESTION-554](../record/questions.d/QUESTION-554.md) | QUESTION | Open | When a consummatory process finds an encounter pleasant, what does it appraise: its own disposition to sustain or reproduce the encounter, the ease with which the encounter enters its activity, or the encounter's facilitating that activity, and what tells a hedonic ordering from the aesthetic, epistemic and instrumental orderings formed over the same encounters? |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of the organizational-affect line about pleasantness, positive appraisal or taste left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
+#### [SYNTHESIS-018](../record/syntheses.d/SYNTHESIS-018.md): Corporations can bear affect without experience
+
+*Proposed · version 3*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-039](../record/claims.d/CLAIM-039.md) | CLAIM | Active | Organized systems can have affective states |
 | [CLAIM-432](../record/claims.d/CLAIM-432.md) | CLAIM | Proposed | A corporation can lack remorse functionally |
 | [CLAIM-431](../record/claims.d/CLAIM-431.md) | CLAIM | Proposed | Corporate remorse cannot be told from prudence |
 | [CASE-151](../record/cases.d/CASE-151.md) | CASE | Active | Wells Fargo's Community Bank, 2002–2016 |
+| [CASE-405](../record/cases.d/CASE-405.md) | CASE | Active | Corporate sanctions that ended |
+| [CLAIM-1136](../record/claims.d/CLAIM-1136.md) | CLAIM | Proposed | Monitor effects do not outlast the monitor |
+| [CLAIM-1169](../record/claims.d/CLAIM-1169.md) | CLAIM | Proposed | Reversion test separates only in redesigned arm |
 | [QUESTION-044](../record/questions.d/QUESTION-044.md) | QUESTION | Open | When an organization is said to be angry or afraid, is the emotion fixed by a mode of action readiness the organization has, or by the attributor's emotion concept grouping variable states? |
 | [QUESTION-053](../record/questions.d/QUESTION-053.md) | QUESTION | Open | Does organizational affect need a group subject, a state of the group not reducible to its members' states, or only the synchronized convergence of members' affect? |
 | [QUESTION-019](../record/questions.d/QUESTION-019.md) | QUESTION | Superseded | What is it like to be Microsoft? |
 | [CASE-014](../record/cases.d/CASE-014.md) | CASE | Deferred | Microsoft, as the philosophical target |
 | [CASE-024](../record/cases.d/CASE-024.md) | CASE | Active | A coral reef |
+| [CLAIM-1551](../record/claims.d/CLAIM-1551.md) | CLAIM | Proposed | Legibility of another perspective, concern for it and mobilization on its behalf come apart |
+| [TERM-204](../record/terms.d/TERM-204.md) | TERM | Proposed | organizational empathy |
+| [TERM-203](../record/terms.d/TERM-203.md) | TERM | Proposed | organizational compassion |
+| [TERM-205](../record/terms.d/TERM-205.md) | TERM | Proposed | self-oriented regulation of another's distress |
+| [CLAIM-1552](../record/claims.d/CLAIM-1552.md) | CLAIM | Proposed | Concern for a constituent and the constituent's authority vary independently |
+| [CLAIM-1548](../record/claims.d/CLAIM-1548.md) | CLAIM | Proposed | Constitutive, affective and normative integration of a part into a whole come apart |
+| [CASE-436](../record/cases.d/CASE-436.md) | CASE | Proposed | Member and non-member, cared for and not |
+| [CLAIM-1547](../record/claims.d/CLAIM-1547.md) | CLAIM | Proposed | Self-compassion can be read as a regime of cross-level regulation |
 
-**What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the corporate-affect part of the organizational-affect line left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the corporate-affect part of the organizational-affect line, its other-oriented affect included, left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
 
 #### [SYNTHESIS-022](../record/syntheses.d/SYNTHESIS-022.md): Being felt is held apart from being functional
 
@@ -1883,6 +2041,100 @@ The account of the organizational-affect line, over the accounts of its three pa
 | [QUESTION-061](../record/questions.d/QUESTION-061.md) | QUESTION | Open | In a brain, is conscious access one exclusive broadcast that reaches every specialised processor at once, or can a content be accessed by some consumers and not others? |
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component of the feeling-and-access part of the organizational-affect line left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
+
+#### [SYNTHESIS-130](../record/syntheses.d/SYNTHESIS-130.md): Curation is affective communication in feeds
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1532](../record/claims.d/CLAIM-1532.md) | CLAIM | Proposed | Curation is a consumption that drives further consumption of a selection of what is available, and the producer's filtering is quality assurance |
+| [TERM-200](../record/terms.d/TERM-200.md) | TERM | Proposed | curation (consumption that redistributes further consumption) |
+| [TERM-199](../record/terms.d/TERM-199.md) | TERM | Proposed | appetitive curation |
+| [TERM-201](../record/terms.d/TERM-201.md) | TERM | Proposed | consummatory curation |
+| [CLAIM-1486](../record/claims.d/CLAIM-1486.md) | CLAIM | Proposed | Hedonic feedback and curation both reweight later selection by what was consumed |
+| [CLAIM-1521](../record/claims.d/CLAIM-1521.md) | CLAIM | Proposed | A perspective can curate other perspectives' outputs, an internal attention economy within a self |
+| [CLAIM-1492](../record/claims.d/CLAIM-1492.md) | CLAIM | Proposed | A recommendation is a claim to preferential consumption |
+| [CLAIM-1479](../record/claims.d/CLAIM-1479.md) | CLAIM | Proposed | Affective communication can reshape how the receiver appraises, not only what it pursues |
+| [CLAIM-1476](../record/claims.d/CLAIM-1476.md) | CLAIM | Proposed | Curation can substitute for its receivers' appraisal or develop it |
+| [CLAIM-1488](../record/claims.d/CLAIM-1488.md) | CLAIM | Proposed | A collective's taste can be its maintained evaluative apparatus, not its members' agreement |
+| [CLAIM-1484](../record/claims.d/CLAIM-1484.md) | CLAIM | Proposed | A curator can shape its receivers' evaluation while hearing them only through compressed proxies |
+| [CLAIM-1522](../record/claims.d/CLAIM-1522.md) | CLAIM | Proposed | Attention-based revenue can favour the appetitive effects of journalism over its consummatory, epistemic and developmental effects |
+| [CLAIM-1525](../record/claims.d/CLAIM-1525.md) | CLAIM | Proposed | A curator rewarded for attention can come to extract the resource it was instituted to conserve |
+| [CLAIM-1537](../record/claims.d/CLAIM-1537.md) | CLAIM | Proposed | Resolving a consumer's demand can conflict with reproducing a monetizable demand |
+| [CLAIM-1535](../record/claims.d/CLAIM-1535.md) | CLAIM | Proposed | Curatorial capacity and the alignment of its objective fail independently |
+| [CLAIM-1512](../record/claims.d/CLAIM-1512.md) | CLAIM | Proposed | In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met |
+| [TERM-197](../record/terms.d/TERM-197.md) | TERM | Active | feed (cache) |
+| [CLAIM-1518](../record/claims.d/CLAIM-1518.md) | CLAIM | Proposed | A feed's prospective encounters are an affective environment, not yet affect |
+| [CLAIM-1517](../record/claims.d/CLAIM-1517.md) | CLAIM | Proposed | A feed's coverage is its sampling rate over its arrival rate, so a better-connected position can see less of what reaches it |
+| [CLAIM-1497](../record/claims.d/CLAIM-1497.md) | CLAIM | Proposed | Curatorial favour compounds across scales and generations with no taste changing |
+| [CLAIM-1508](../record/claims.d/CLAIM-1508.md) | CLAIM | Active | Under continuing fresh supply, recirculation bounds the odds unless a class is supercritical |
+| [CLAIM-1516](../record/claims.d/CLAIM-1516.md) | CLAIM | Proposed | An influential node has several centralities that can come apart |
+| [CLAIM-1504](../record/claims.d/CLAIM-1504.md) | CLAIM | Proposed | A majority illusion can become affective formation |
+| [CLAIM-1503](../record/claims.d/CLAIM-1503.md) | CLAIM | Active | Shared affect can outlast a withdrawn hub past a coupling threshold, and persistence does not show a collective |
+| [TERM-198](../record/terms.d/TERM-198.md) | TERM | Proposed | affective nucleation |
+| [CLAIM-1509](../record/claims.d/CLAIM-1509.md) | CLAIM | Proposed | A resharing policy probed across transformed content samples a perspective's character |
+| [CLAIM-1510](../record/claims.d/CLAIM-1510.md) | CLAIM | Proposed | A curator between evaluative domains transports distinctions partially |
+| [CLAIM-1498](../record/claims.d/CLAIM-1498.md) | CLAIM | Proposed | Selecting by cheap signals reshapes the encounters evaluators develop in |
+| [CLAIM-1501](../record/claims.d/CLAIM-1501.md) | CLAIM | Proposed | Selective circulation can turn informational absence into evaluative or affective absence |
+| [CLAIM-1506](../record/claims.d/CLAIM-1506.md) | CLAIM | Proposed | Governing feed dynamics governs affective organization without governing anyone's affect |
+| [CLAIM-1500](../record/claims.d/CLAIM-1500.md) | CLAIM | Proposed | Curation takes part in forming an organization's curiosity |
+| [CLAIM-1502](../record/claims.d/CLAIM-1502.md) | CLAIM | Proposed | Curation may be a mechanism of cultural individuation |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of the organizational-affect line about curation, feeds or affect in networks left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
+#### [SYNTHESIS-133](../record/syntheses.d/SYNTHESIS-133.md): Capture and addiction as precedence regimes
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1465](../record/claims.d/CLAIM-1465.md) | CLAIM | Proposed | A stimulus can capture regulatory precedence without falsifying the signals it outweighs |
+| [CASE-433](../record/cases.d/CASE-433.md) | CASE | Proposed | Eating hyper-palatable food past fullness |
+| [TERM-193](../record/terms.d/TERM-193.md) | TERM | Proposed | affective capture |
+| [CLAIM-1566](../record/claims.d/CLAIM-1566.md) | CLAIM | Proposed | Behavioral addiction is an affective regime that reproduces the conditions of its own precedence |
+| [CLAIM-1567](../record/claims.d/CLAIM-1567.md) | CLAIM | Proposed | An activity can make itself indispensable by producing the demand it relieves |
+| [CLAIM-1569](../record/claims.d/CLAIM-1569.md) | CLAIM | Proposed | In the regulation model of the exchange, rising distress is stipulated drift, and only the burden term makes the activity produce its own demand |
+| [ARG-276](../record/arguments.d/ARG-276.md) | ARG | Rejected | The exchange's regulation model, by formal application, shows an activity producing the demand it relieves |
+| [CLAIM-1555](../record/claims.d/CLAIM-1555.md) | CLAIM | Proposed | Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them |
+| [CLAIM-1562](../record/claims.d/CLAIM-1562.md) | CLAIM | Proposed | An addictive activity may be favoured because it offers cheap local coordination among competing concerns |
+| [CLAIM-1513](../record/claims.d/CLAIM-1513.md) | CLAIM | Active | A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion |
+| [CLAIM-1496](../record/claims.d/CLAIM-1496.md) | CLAIM | Proposed | An addictive regime's maintenance can be distributed across person, feed and institution |
+| [CLAIM-1499](../record/claims.d/CLAIM-1499.md) | CLAIM | Proposed | Relapse can be a dormant regime reinstated by re-encountering an external memory |
+| [CLAIM-1490](../record/claims.d/CLAIM-1490.md) | CLAIM | Proposed | Gluttony is reproductive pursuit that outruns countervailing concerns |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of will-organization or organizational-affect about precedence capture, affective capture, addiction or gluttony left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
+#### [SYNTHESIS-132](../record/syntheses.d/SYNTHESIS-132.md): Affective selection shapes what a whole knows
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1559](../record/claims.d/CLAIM-1559.md) | CLAIM | Proposed | Affective consequences of speaking can change what a whole knows with no member changing a belief |
+| [ARG-277](../record/arguments.d/ARG-277.md) | ARG | Proposed | Holman and Bruner's funding model, by analogy, shows that the affective consequences of speaking can bias a whole with no member's belief changed |
+| [CLAIM-1556](../record/claims.d/CLAIM-1556.md) | CLAIM | Proposed | An interpretation's evidential, motivational, governance and reproductive fitness can diverge |
+| [CLAIM-1568](../record/claims.d/CLAIM-1568.md) | CLAIM | Proposed | An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance |
+| [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
+| [CLAIM-1561](../record/claims.d/CLAIM-1561.md) | CLAIM | Proposed | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
+| [CASE-437](../record/cases.d/CASE-437.md) | CASE | Proposed | A recursive voice model with learned risk and impact |
+| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Proposed | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
+| [ARG-275](../record/arguments.d/ARG-275.md) | ARG | Rejected | The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform |
+| [CLAIM-1546](../record/claims.d/CLAIM-1546.md) | CLAIM | Proposed | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
+| [CLAIM-1550](../record/claims.d/CLAIM-1550.md) | CLAIM | Proposed | Safety to challenge an arrangement is distinct from safety within it |
+| [CLAIM-1545](../record/claims.d/CLAIM-1545.md) | CLAIM | Proposed | Silence from fear and silence from futility are separate, and so are actual protection and perceived safety |
+| [CLAIM-1553](../record/claims.d/CLAIM-1553.md) | CLAIM | Proposed | A response's effect on the problem reported and its effect on future reporting are separate |
+| [CLAIM-1544](../record/claims.d/CLAIM-1544.md) | CLAIM | Proposed | A count of reports cannot tell fewer problems from less reporting |
+| [CLAIM-1563](../record/claims.d/CLAIM-1563.md) | CLAIM | Proposed | Rewarding uninterrupted flow can select against the signals that should interrupt it |
+| [CLAIM-1560](../record/claims.d/CLAIM-1560.md) | CLAIM | Proposed | What a whole counts as friction can be a part's attempt at regulation |
+| [CLAIM-1557](../record/claims.d/CLAIM-1557.md) | CLAIM | Proposed | A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which |
+| [CLAIM-1554](../record/claims.d/CLAIM-1554.md) | CLAIM | Proposed | A whole can be fluent by exporting disfluency to its parts |
+| [CLAIM-1565](../record/claims.d/CLAIM-1565.md) | CLAIM | Proposed | Affective costs can put contestation out of a member's reach without changing its merits |
+| [CLAIM-1558](../record/claims.d/CLAIM-1558.md) | CLAIM | Proposed | Displaced corrective burdens can deplete the capacity by which a whole corrects itself |
+| [TERM-206](../record/terms.d/TERM-206.md) | TERM | Proposed | contestable fluency |
+| [QUESTION-557](../record/questions.d/QUESTION-557.md) | QUESTION | Open | When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of self-correction or dependence-and-domination about the affective selection of communication, psychological safety, voice, or burdens of correction and fluency left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
 
 - [SYNTHESIS-125](../record/syntheses.d/SYNTHESIS-125.md), set out under its first line: Memes, Contracts exchange: norms from reliance
 ## Authenticity and concordance
@@ -2555,7 +2807,7 @@ what a record of a developing argument or inquiry can secure through revision �
 
 ### [SYNTHESIS-017](../record/syntheses.d/SYNTHESIS-017.md): Records secure traceability, not correctness
 
-*Proposed · version 4*
+*Proposed · version 6*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
@@ -2604,6 +2856,9 @@ what a record of a developing argument or inquiry can secure through revision �
 | [CLAIM-1427](../record/claims.d/CLAIM-1427.md) | CLAIM | Proposed | A condensation is correction-safe only if no correction separates what it merges |
 | [CLAIM-1380](../record/claims.d/CLAIM-1380.md) | CLAIM | Proposed | Consolidation may make arguments units of work |
 | [CLAIM-1455](../record/claims.d/CLAIM-1455.md) | CLAIM | Proposed | Capability-preserving condensation can widen the frontier |
+| [TERM-196](../record/terms.d/TERM-196.md) | TERM | Active | record (structured memory) |
+| [TERM-197](../record/terms.d/TERM-197.md) | TERM | Active | feed (cache) |
+| [CLAIM-1536](../record/claims.d/CLAIM-1536.md) | CLAIM | Proposed | Correct artifacts do not make an adequate collection |
 
 **What would show the account unfaithful:** A component misstated or misattributed here; an in-force component whose line is records-of-inquiry left out without a reason given; or a link this account states that no component states. Its standing is its components': a component retired or demoted takes its clause with it, and nothing here holds the clause up.
 
@@ -4281,6 +4536,10 @@ The first account of the line flourishing-and-meaning ([ADR-099](../record/decis
 
 **What would show the account unfaithful:** A component misstated or misattributed here, its voice, status or warrant included; an in-force entry whose line is flourishing-and-meaning left out; or a link this account states that no component states. Its standing is its components': most of them are Proposed, and a component retired, demoted or narrowed takes its clause with it, and nothing here holds the clause up.
 
+## How an organization can know and fail to correct
+
+the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 ([ADR-146](../record/decisions.d/ADR-146.md)), first named as a candidate line at the synthesis review of 2026-11-23
+
 ## Governing possibility
 
 regulation as the governance of which organizations a system can attain, sustain and revise, not only of conduct within one; readiness under matched present performance, and identity stabilization as filtering indexed to the timescales of demands; atlas scope 14 ([ADR-146](../record/decisions.d/ADR-146.md)). The cost structure of what is realizable stays with realizability, slack with readiness
@@ -4320,7 +4579,7 @@ what a research record keeps when publishing separates communication, attributio
 
 ### [SYNTHESIS-126](../record/syntheses.d/SYNTHESIS-126.md): Publishing over a record unbundles the paper
 
-*Proposed · version 1*
+*Proposed · version 3*
 
 | component | kind | its status | what it holds |
 |---|---|---|---|
@@ -4345,10 +4604,9 @@ what a research record keeps when publishing separates communication, attributio
 | [QUESTION-542](../record/questions.d/QUESTION-542.md) | QUESTION | Open | What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? |
 | [QUESTION-534](../record/questions.d/QUESTION-534.md) | QUESTION | Open | Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research? |
 | [CLAIM-1344](../record/claims.d/CLAIM-1344.md) | CLAIM | Proposed | A journal can be a feed over editors |
-| [TERM-177](../record/terms.d/TERM-177.md) | TERM | Proposed | feed |
 | [CLAIM-1304](../record/claims.d/CLAIM-1304.md) | CLAIM | Proposed | Editorial tags as authored, versioned records |
-| [CLAIM-1302](../record/claims.d/CLAIM-1302.md) | CLAIM | Proposed | A feed's memory is provenance, not cache |
-| [CLAIM-1321](../record/claims.d/CLAIM-1321.md) | CLAIM | Proposed | Only judgements need keeping as feed memory |
+| [CLAIM-1572](../record/claims.d/CLAIM-1572.md) | CLAIM | Proposed | A record keeps the provenance of selection |
+| [CLAIM-1573](../record/claims.d/CLAIM-1573.md) | CLAIM | Proposed | Only judgements need keeping in a feed's record |
 | [CLAIM-1330](../record/claims.d/CLAIM-1330.md) | CLAIM | Proposed | Webhosts can do the publisher's job |
 | [CLAIM-1291](../record/claims.d/CLAIM-1291.md) | CLAIM | Proposed | Publishing is a set of separable guarantees |
 | [CLAIM-1346](../record/claims.d/CLAIM-1346.md) | CLAIM | Proposed | Hosting supplies only access |
@@ -4360,11 +4618,60 @@ what a research record keeps when publishing separates communication, attributio
 | [CLAIM-1299](../record/claims.d/CLAIM-1299.md) | CLAIM | Proposed | Attributions as reliable as the attributing step |
 | [CLAIM-523](../record/claims.d/CLAIM-523.md) | CLAIM | Active | Discrepancy to action needs three achievements |
 | [TERM-064](../record/terms.d/TERM-064.md) | TERM | Active | legibility |
+| [CLAIM-1530](../record/claims.d/CLAIM-1530.md) | CLAIM | Proposed | Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer |
+| [CLAIM-1540](../record/claims.d/CLAIM-1540.md) | CLAIM | Proposed | Overloaded peer review, LLM-written code under review and attention-driven journalism are one curatorial problem |
+| [TERM-202](../record/terms.d/TERM-202.md) | TERM | Proposed | quality assurance (filtering what is made available) |
+| [CLAIM-1534](../record/claims.d/CLAIM-1534.md) | CLAIM | Proposed | Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together |
+| [CLAIM-1533](../record/claims.d/CLAIM-1533.md) | CLAIM | Proposed | A producer charged only for its own verification verifies less than the organization needs |
+| [CLAIM-1528](../record/claims.d/CLAIM-1528.md) | CLAIM | Proposed | Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity |
+| [CLAIM-1539](../record/claims.d/CLAIM-1539.md) | CLAIM | Proposed | Cheaper generation can set a reinforcing loop in which shallower review makes upstream diligence less rewarding |
+| [CLAIM-1524](../record/claims.d/CLAIM-1524.md) | CLAIM | Proposed | Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it |
+| [CLAIM-1542](../record/claims.d/CLAIM-1542.md) | CLAIM | Proposed | Displaced quality assurance crowds out the higher-order curation the same reviewers were to do |
+| [CLAIM-1485](../record/claims.d/CLAIM-1485.md) | CLAIM | Proposed | Generative abundance turns evaluation into assurance, and production follows |
+| [CLAIM-1483](../record/claims.d/CLAIM-1483.md) | CLAIM | Proposed | Under abundance, richer appraisal thins as one over the population, and vanishes only where assurance has budget priority |
+| [ARG-272](../record/arguments.d/ARG-272.md) | ARG | Proposed | The evaluation-budget toy, by formal application, shows assurance crowding out richer appraisal |
+| [TERM-197](../record/terms.d/TERM-197.md) | TERM | Active | feed (cache) |
+| [TERM-196](../record/terms.d/TERM-196.md) | TERM | Active | record (structured memory) |
 
 **What would show the account unfaithful:** A component misstated or misattributed here, its scope conditions included; an in-force entry carrying the line scholarly-publishing left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
+## Gamed evaluators
+
+what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence ([ADR-155](../record/decisions.d/ADR-155.md))
+
+### [SYNTHESIS-128](../record/syntheses.d/SYNTHESIS-128.md): Gamed evaluators: the account
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1393](../record/claims.d/CLAIM-1393.md) | CLAIM | Proposed | A bounded evaluator reads cheap signals, and what is optimized against them learns the signals |
+| [CLAIM-1441](../record/claims.d/CLAIM-1441.md) | CLAIM | Proposed | False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator |
+| [CLAIM-1460](../record/claims.d/CLAIM-1460.md) | CLAIM | Proposed | False insight is a gamed evaluator where a motive selects it, and a miscalibrated cue where none does |
+| [CLAIM-266](../record/claims.d/CLAIM-266.md) | CLAIM | Active | Optimization games the probes that train it |
+| [CLAIM-1424](../record/claims.d/CLAIM-1424.md) | CLAIM | Proposed | Cognitive load theory is the theory of legibility to an observer bounded by working memory |
+| [CLAIM-1374](../record/claims.d/CLAIM-1374.md) | CLAIM | Proposed | The felt quality of insight is a rise in inferred precision credited to the content |
+| [CLAIM-1354](../record/claims.d/CLAIM-1354.md) | CLAIM | Proposed | A mathematical delusion is illumination with verification refused or counterfeited |
+| [CLAIM-1446](../record/claims.d/CLAIM-1446.md) | CLAIM | Proposed | Sycophancy is optimization of the feelings by which raters approve |
+| [CLAIM-1438](../record/claims.d/CLAIM-1438.md) | CLAIM | Proposed | Sycophancy is reflexive control of the evaluator, and reward tampering is its limit |
+| [CLAIM-1406](../record/claims.d/CLAIM-1406.md) | CLAIM | Proposed | A shortcut is the earliest-learnable correlate that is reliable over the training family |
+| [CLAIM-1397](../record/claims.d/CLAIM-1397.md) | CLAIM | Proposed | SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge |
+| [CLAIM-1410](../record/claims.d/CLAIM-1410.md) | CLAIM | Proposed | Performative stability is the Campbell effect with the Goodhart effect retrained away |
+| [CLAIM-1458](../record/claims.d/CLAIM-1458.md) | CLAIM | Proposed | Search is a paperclip problem on both sides of the ranking |
+| [CLAIM-1358](../record/claims.d/CLAIM-1358.md) | CLAIM | Proposed | Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart |
+| [CLAIM-1436](../record/claims.d/CLAIM-1436.md) | CLAIM | Proposed | Pressure tactics spend the target's peak budget, and flooding spends its total budget |
+| [CLAIM-1409](../record/claims.d/CLAIM-1409.md) | CLAIM | Proposed | Defences against manipulation are mostly load interventions |
+| [CLAIM-1405](../record/claims.d/CLAIM-1405.md) | CLAIM | Proposed | Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it |
+| [CLAIM-1443](../record/claims.d/CLAIM-1443.md) | CLAIM | Proposed | Optimization turns pathological by eroding its evaluators |
+| [CLAIM-1434](../record/claims.d/CLAIM-1434.md) | CLAIM | Proposed | A sycophantic chatbot withholds the other's eyes that apophany has lost |
+| [CLAIM-1444](../record/claims.d/CLAIM-1444.md) | CLAIM | Proposed | The model's narrative priors can be the dyad's attractor |
+| [THEORY-2331](../record/theory.d/THEORY-2331.md) | THEORY | Proposed | Most define deception as intended; misleading need not be |
+| [THEORY-2332](../record/theory.d/THEORY-2332.md) | THEORY | Proposed | Self-deception needs a motive, not an intention |
+| [THEORY-2330](../record/theory.d/THEORY-2330.md) | THEORY | Proposed | Delusions are irrational beliefs, in degree not kind |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an entry carrying the line gamed-evaluators left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
 
 
 ## Lines with no account yet
 
 - The organization of perspective
-- How an organization can know and fail to correct

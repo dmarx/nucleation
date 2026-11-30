@@ -29,7 +29,7 @@ history:
     A dated note: A20 §3 and A22 §8 of the exchange 'Hyper Palatable
     Foods Explained' (ChatGPT, 2026-11-28) apply the claim to the
     affective selection of interruptions and to addiction (CLAIM-
-    tmpj8qhk, CLAIM-tmphf51l). No other change.
+    tmpj8qhk, CLAIM-1562). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,7 +73,7 @@ summary: >-
   2026-11-22); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-710 CLAIM-711 CLAIM-162 CLAIM-181 — Proposed; neighbours and the claim filed beside this one -->
-<!-- inactive-ok-file: CLAIM-tmpj8qhk CLAIM-tmphf51l CLAIM-tmpcyu83 TERM-tmpjsjd1 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1563 CLAIM-1562 CLAIM-1560 TERM-206 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1075: Flow-regulation, not flow, is the achievement
 
@@ -143,15 +143,15 @@ Two applications, both A's and Proposed, both citing this claim correctly.
   "may penalize precisely the communications that would reveal when
   interruption is warranted", so that fluency becomes self-immunizing, and
   psychological safety "can protect the organizational interruptibility
-  required for adaptive flow-regulation" ([CLAIM-tmpj8qhk](CLAIM-tmpj8qhk.md), which rests on
+  required for adaptive flow-regulation" ([CLAIM-1563](CLAIM-1563.md), which rests on
   this claim). A20 §4 adds that what the whole counts as an interruption
-  may be a member's attempt at regulation ([CLAIM-tmpcyu83](CLAIM-tmpcyu83.md)). A20's name for
+  may be a member's attempt at regulation ([CLAIM-1560](CLAIM-1560.md)). A20's name for
   flow that keeps its members' capacity to interrupt it is contestable
-  fluency ([TERM-tmpjsjd1](../terms.d/TERM-tmpjsjd1.md)).
+  fluency ([TERM-206](../terms.d/TERM-206.md)).
 - **A22 §8**, on addiction: "The capacity to enter an absorbed state is
   different from the capacity to regulate entry, persistence, interruption
   and recovery. Addiction may involve an impairment of the latter even when
-  the former remains highly developed" ([CLAIM-tmphf51l](CLAIM-tmphf51l.md)).
+  the former remains highly developed" ([CLAIM-1562](CLAIM-1562.md)).
 
 Both carry the claim's distinction beyond inquiry, to organizations and to
 persons; neither is evidence for it.

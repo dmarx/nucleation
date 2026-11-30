@@ -2,7 +2,7 @@
 
 # How the claims changed
 
-16 lines, walked from `supersedes_claim` (`(c:CLAIM)-[:supersedes]->(p:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+19 lines, walked from `supersedes_claim` (`(c:CLAIM)-[:supersedes]->(p:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 ## From Translations differ by delivery frame
 
@@ -84,11 +84,26 @@
 - [CLAIM-1219](../record/claims.d/CLAIM-1219.md) — Implicit contracts can't be read off behaviour *(Superseded)*
   - [CLAIM-1270](../record/claims.d/CLAIM-1270.md) — Process contracts hide in ordinary behaviour *(Proposed)*
 
+## From A feed's memory is provenance, not cache
+
+- [CLAIM-1302](../record/claims.d/CLAIM-1302.md) — A feed's memory is provenance, not cache *(Superseded)*
+  - [CLAIM-1572](../record/claims.d/CLAIM-1572.md) — A record keeps the provenance of selection *(Proposed)*
+
+## From Only judgements need keeping as feed memory
+
+- [CLAIM-1321](../record/claims.d/CLAIM-1321.md) — Only judgements need keeping as feed memory *(Superseded)*
+  - [CLAIM-1573](../record/claims.d/CLAIM-1573.md) — Only judgements need keeping in a feed's record *(Proposed)*
+
 ## From Identity as relational continuity
 
 - [CLAIM-133](../record/claims.d/CLAIM-133.md) — Identity as relational continuity *(Superseded)*
   - [CLAIM-139](../record/claims.d/CLAIM-139.md) — Identity in relations; fidelity as what persists *(Superseded)*
     - [CLAIM-204](../record/claims.d/CLAIM-204.md) — Uptake-grounded kind, receiver-recovered fidelity *(Proposed)*
+
+## From Intelligence is inferring where an inquiry is going
+
+- [CLAIM-1574](../record/claims.d/CLAIM-1574.md) — Intelligence is inferring where an inquiry is going *(Superseded)*
+  - [CLAIM-1580](../record/claims.d/CLAIM-1580.md) — Intelligence is a model of how inquiry moves its questions *(Proposed)*
 
 ## From "If I can't find it, it isn't there"
 

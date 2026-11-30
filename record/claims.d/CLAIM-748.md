@@ -30,7 +30,7 @@ history:
     A dated note: A20 §11 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) carries the siege inside an
     organization, with affective costs among the resources, filed as
-    CLAIM-tmpmrtjn. No other change.
+    CLAIM-1565. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -83,7 +83,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-287 CLAIM-723 CLAIM-722 CLAIM-731 — filed from the same exchange, Proposed or new -->
 <!-- inactive-ok-file: CLAIM-619 CLAIM-657 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-tmpmrtjn — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1565 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-748: Litigation as siege
 
@@ -248,6 +248,6 @@ merits of the claim nor the claimant's preferences need change." It then
 finds "an analogous structure" inside an organization, where repeated
 dismissals, demands for justification, hostility and procedural exhaustion
 spend a member's affective endurance until contesting stops, "resource-
-mediated epistemic exclusion" ([CLAIM-tmpmrtjn](CLAIM-tmpmrtjn.md), A's). That is an analogy: it
+mediated epistemic exclusion" ([CLAIM-1565](CLAIM-1565.md), A's). That is an analogy: it
 supports neither this claim nor the new one, and widens the resources the
 siege can spend from money and time to affect.

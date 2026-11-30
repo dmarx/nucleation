@@ -51,7 +51,7 @@ summary: >-
   [CLAIM-437](../claims.d/CLAIM-437.md)'s wanting and liking, [CLAIM-403](../claims.d/CLAIM-403.md)'s ladder from access to uptake,
   and [CASE-124](../cases.d/CASE-124.md)'s legibility.
 ---
-<!-- inactive-ok-file: CLAIM-tmpa97fi CLAIM-tmpqmwur — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1477 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-364 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
 
 # QUESTION-270: When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation's not being recognized at all?
@@ -313,8 +313,8 @@ A11 §6 sets out the question's case as one corner of a two-by-two of
 hedonic impact and hedonic authority ("Pleasure is experienced but does not
 govern"), and A16 §5 separates forming, communicating, imposing and
 revising an evaluative ordering, any of which can fail while the others
-hold. [CLAIM-tmpqmwur](../claims.d/CLAIM-tmpqmwur.md) (A's) reads hedonism as the regime at the other corner, and
-[LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md) (A's) carries A13 §11's contrast "Vary the registration and
-uptake of appraisal". The assistant's [CLAIM-tmpa97fi](../claims.d/CLAIM-tmpa97fi.md) adds a measurement point: in the
+hold. [CLAIM-1491](../claims.d/CLAIM-1491.md) (A's) reads hedonism as the regime at the other corner, and
+[LEAD-323](../leads.d/LEAD-323.md) (A's) carries A13 §11's contrast "Vary the registration and
+uptake of appraisal". The assistant's [CLAIM-1477](../claims.d/CLAIM-1477.md) adds a measurement point: in the
 softmax model A offers, the authority of a registered appraisal is not
 identified from choices alone. Nothing here answers the question.
