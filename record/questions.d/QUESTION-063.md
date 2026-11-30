@@ -209,7 +209,6 @@ A9 §7 poses an instance, "The inverse problem": when a constituent's communicat
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §9, A24 §12
 
-<!-- inactive-ok-file: CLAIM-tmpfk3w1 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A22 builds the affective instance, three communities under a common hub and
 coupled to one another, and the threshold at which shared affect outlasts

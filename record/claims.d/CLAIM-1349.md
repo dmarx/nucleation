@@ -39,7 +39,7 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1348 CLAIM-1347 — new; the question and the alternatives filed with it -->
-<!-- inactive-ok-file: CLAIM-039 CLAIM-432 CLAIM-440 CLAIM-442 CLAIM-446 TERM-076 TERM-104 THEORY-101 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-432 CLAIM-440 CLAIM-442 TERM-076 THEORY-101 — Proposed; cited with their standing -->
 
 # CLAIM-1349: Affect is the claim side
 

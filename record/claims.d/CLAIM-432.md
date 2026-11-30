@@ -117,9 +117,9 @@ summary: >-
   psychopathic across the construct, not in part. Wells Fargo's sales
   practices ([CASE-151](../cases.d/CASE-151.md)) are its documented case.
 ---
-<!-- inactive-ok-file: CASE-405 THEORY-2304 CLAIM-1136 CLAIM-1169 CLAIM-1178 CLAIM-1113 NOTE-2392 — new, Proposed, Read or Skimmed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: THEORY-2304 CLAIM-1136 CLAIM-1169 CLAIM-1178 CLAIM-1113 NOTE-2392 — new, Proposed, Read or Skimmed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-039 CLAIM-271 CLAIM-355 THEORY-055 THEORY-125 THEORY-131 THEORY-139 THEORY-892 — Proposed; the readings and claims this claim rests on or is grounded in, cited as open; the claim is Proposed with them -->
+<!-- inactive-ok-file: CLAIM-271 CLAIM-355 THEORY-055 THEORY-125 THEORY-131 THEORY-139 THEORY-892 — Proposed; the readings and claims this claim rests on or is grounded in, cited as open; the claim is Proposed with them -->
 <!-- inactive-ok-file: LIT-1426 LIT-1429 LIT-1430 LIT-1431 LIT-1432 — Unavailable, no lawful full text; named for what its description or abstract says, not leaned on as read -->
 <!-- inactive-ok-file: CLAIM-442 — Proposed; a reading of remorse that disagrees with this claim's, and the objection whose condition CLAIM-440 took in, cited in the note of 2026-11-11 -->
 

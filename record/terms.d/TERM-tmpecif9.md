@@ -57,3 +57,15 @@ what is released, which is quality assurance ([TERM-tmpvccfp](TERM-tmpvccfp.md),
 The record's own curation journal, which logs how the record took in its
 sources. That is curation in the archivist's sense, of the record by its
 keepers; this term is about consumers who redirect others' consumption.
+
+## Note of 2026-11-29: what holds it back
+
+<!-- inactive-ok-file: TERM-tmpjilth DISTINCTION-tmp6mbx8 — Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+[TERM-tmpjilth](TERM-tmpjilth.md) refines this term while doing what its clause 3 excludes:
+by [DISTINCTION-tmp6mbx8](../distinctions.d/DISTINCTION-tmp6mbx8.md), consummatory curation changes what consuming an
+output accomplishes without changing which outputs others encounter or
+acquire. Either clause 3 is widened to take in changes to the conditions of
+later consumption, which goes past the owner's U5 ("drives additional
+consumption"), or [TERM-tmpjilth](TERM-tmpjilth.md)'s refines edge is moved; until one is
+ruled, the definition is not settled.

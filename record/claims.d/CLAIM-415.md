@@ -259,7 +259,6 @@ no read result: it rests on Cooley's statement and the constructed
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A12 and A13
 
-<!-- inactive-ok-file: TERM-104 — Proposed; cited as the mechanism A12 proposes, not as settled -->
 
 A12 §12 offers affect as the mechanism of this claim's second clause:
 "External characterization need not acquire authority through belief

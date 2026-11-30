@@ -51,7 +51,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-446 CLAIM-417 CLAIM-437 CLAIM-440 CLAIM-527 TERM-104 LIT-3244 CLAIM-427 CLAIM-924 THEORY-359 ARG-036 CLAIM-278 — Proposed, Superseded, Deferred or new; the components and the test this claim is filed with -->
+<!-- inactive-ok-file: CLAIM-417 CLAIM-437 CLAIM-440 CLAIM-527 LIT-3244 CLAIM-427 CLAIM-924 THEORY-359 ARG-036 CLAIM-278 — Proposed, Superseded, Deferred or new; the components and the test this claim is filed with -->
 
 # CLAIM-1233: Many biases, one organizational constraint
 

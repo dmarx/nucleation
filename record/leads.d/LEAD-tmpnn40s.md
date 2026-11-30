@@ -26,7 +26,7 @@ summary: >-
   own evidence. It would also place cases on A8's ladder of reach over
   demand ([CLAIM-tmpotbk7](../claims.d/CLAIM-tmpotbk7.md)). The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpv3frk CLAIM-tmpotbk7 ARG-tmpfznfa ARG-071 CASE-405 — new or Proposed; the claims it would test, the argument it answers and held entries whose cautions it keeps -->
+<!-- inactive-ok-file: CLAIM-tmpv3frk CLAIM-tmpotbk7 ARG-tmpfznfa ARG-071 — new or Proposed; the claims it would test, the argument it answers and held entries whose cautions it keeps -->
 
 # LEAD-tmpnn40s: Compare optimization regimes that eroded their evaluators with matched regimes that stayed constrained, coding each mechanism's evidence separately
 

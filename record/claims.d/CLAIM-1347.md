@@ -38,7 +38,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 — new; the question and the alternatives filed with it -->
-<!-- inactive-ok-file: CLAIM-039 CLAIM-442 CLAIM-527 TERM-076 THEORY-101 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-442 CLAIM-527 TERM-076 THEORY-101 — Proposed; cited with their standing -->
 
 # CLAIM-1347: Affect names no single kind
 

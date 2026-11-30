@@ -84,3 +84,7 @@ supply–demand" (A11 §8), the exchange's earlier distinction.
 That curation is a kind of pleasure, or that the signal is the same
 quantity in the two cases. Its warrant is the correspondence table; no
 model of both has been built.
+
+## Note of 2026-11-29: what holds it back
+
+Its warrant is A's correspondence table: no model has been built that becomes a model of the other mechanism by changing only whose selection the signal modifies, which is the test its defeater names. Nothing outside the filing of 2026-11-28 argues from it.

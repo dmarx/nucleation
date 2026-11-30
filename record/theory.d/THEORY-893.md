@@ -133,3 +133,7 @@ flat, replicated outside the originating laboratories. The title's
 sensitization clause is the review's proposal ("Incentive-sensitization
 would produce addiction, by selectively magnifying cue-triggered
 'wanting'"), which [THEORY-895](THEORY-895.md) reads and holds to its own unmet promote_when.
+
+## Note of 2026-11-29: what holds it back
+
+The record still holds the wanting–liking dissociation only through Berridge and Kringelbach's review; [NOTE-1110](../notes.d/NOTE-1110.md) read none of the primary experiments (Berridge and Valenstein 1991, Peciña and Berridge 2005 and others), and no reading since, including the note of 2026-11-28 on [THEORY-895](THEORY-895.md), adds one. No primary study the record reads raises incentive salience while taste reactivity to the same reward stays flat, replicated outside the originating laboratories.

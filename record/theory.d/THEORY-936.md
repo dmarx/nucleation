@@ -32,7 +32,6 @@ summary: >-
   agents and the parameters shown; the zero-decay, zero-sum case was first
   reported in Sato, Akiyama and Farmer (PNAS 2002), which is not held.
 ---
-<!-- inactive-ok-file: CLAIM-451 — Proposed or new; the source and the accounts this bears on, named -->
 
 # THEORY-936: Softmax RPS learners show Hamiltonian chaos
 

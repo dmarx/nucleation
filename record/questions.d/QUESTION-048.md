@@ -31,7 +31,6 @@ summary: >-
   body gives each one's limit.
 ---
 <!-- inactive-ok-file: CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
-<!-- inactive-ok-file: CLAIM-039 — Proposed; the organizational-affect claim this question bears on, its line reopened on 2026-10-23 -->
 <!-- inactive-ok-file: THEORY-298 — Proposed; the COGITATE readings, cited for the kind of evidence they are -->
 <!-- inactive-ok-file: THEORY-091 LIT-3097 LIT-3093 LIT-3091 THEORY-2229 THEORY-2227 THEORY-2228 LIT-3090 LIT-3092 LIT-3088 LIT-3095 LIT-3096 — Proposed, Deferred or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
 

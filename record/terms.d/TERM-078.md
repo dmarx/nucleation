@@ -13,7 +13,7 @@ statement: >-
   one-move-at-a-time dynamics, and approximate when some do, and then no
   Lyapunov function, short of a drift condition that needs a cardinal
   potential and further assumptions
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-24'
@@ -40,6 +40,14 @@ history:
     Draws on THEORY-055 ("Frijda's three marks of control
     precedence"). First application of draws_on (ADR-095). No
     other change.
+- version: 5
+  date: '2026-11-29'
+  note: >-
+    Draws on THEORY-tmphwztt in place of THEORY-055: Frijda's three
+    marks of control precedence, which the term restates as properties
+    of an ordinal potential, are the characterization held in THEORY-
+    tmphwztt (ADR-tmpxnntk), not THEORY-055's elicitation thesis. No
+    other change.
 tags:
 - emotion-and-affect
 - game-theory
@@ -57,7 +65,7 @@ summary: >-
 complements:
 - TERM-094
 draws_on:
-- THEORY-055
+- THEORY-tmphwztt
 ---
 <!-- inactive-ok-file: THEORY-055 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
 

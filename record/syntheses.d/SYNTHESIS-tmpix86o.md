@@ -67,7 +67,7 @@ bears_on:
 - QUESTION-053
 - QUESTION-tmpvka10
 ---
-<!-- inactive-ok-file: ARG-tmpbdypt CASE-tmpl7s4k CLAIM-039 CLAIM-1347 CLAIM-1348 CLAIM-1349 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-tmp3ytl6 CLAIM-tmp4qs11 CLAIM-tmp7i837 CLAIM-tmp85bhw CLAIM-tmpa4257 CLAIM-tmpaqezl CLAIM-tmpe8c0w CLAIM-tmpfy74l CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpofhrc CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptjo0d SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-021 SYNTHESIS-022 TERM-104 TERM-tmpu7s9n THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-tmpbdypt CASE-tmpl7s4k CLAIM-1347 CLAIM-1348 CLAIM-1349 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-tmp3ytl6 CLAIM-tmp4qs11 CLAIM-tmp7i837 CLAIM-tmp85bhw CLAIM-tmpa4257 CLAIM-tmpe8c0w CLAIM-tmpfy74l CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpofhrc CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptjo0d SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-021 SYNTHESIS-022 TERM-tmpu7s9n THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-tmpix86o: Affect is conditioned on the level that bears it
 

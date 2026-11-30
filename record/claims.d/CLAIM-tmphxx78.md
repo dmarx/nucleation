@@ -52,7 +52,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-tmp85bhw CLAIM-tmps1h34 CLAIM-661 TERM-104 — Proposed; the held entries this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-tmp85bhw CLAIM-tmps1h34 CLAIM-661 — Proposed; the held entries this claim is set beside -->
 <!-- inactive-ok-file: CLAIM-tmpfy74l TERM-tmpu7s9n CLAIM-tmp7i837 CLAIM-tmptjo0d — filed from the same exchange, Proposed -->
 
 # CLAIM-tmphxx78: Affect is level-conditional
@@ -115,3 +115,13 @@ case for self-governance).
 - **Which answer to [QUESTION-544](../questions.d/QUESTION-544.md) is right.** The claim holds on D
   ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)) and on E; on C, "affect names no single kind", it would
   have to be stated for each kind.
+
+## Note of 2026-11-29: what holds it back
+
+It is the owner's thesis and six claims rest on it, but it rests on
+[CLAIM-437](CLAIM-437.md), which is held by [CLAIM-440](CLAIM-440.md)'s unanswered objections
+([CLAIM-441](CLAIM-441.md), [CLAIM-468](CLAIM-468.md)). The sense of affect it indexes to a level is
+that of [QUESTION-544](../questions.d/QUESTION-544.md)'s alternatives D and E ([CLAIM-tmps1h34](CLAIM-tmps1h34.md),
+[CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)), neither held. It goes Active when [CLAIM-437](CLAIM-437.md) does, or
+when one of D or E is held and [CLAIM-437](CLAIM-437.md) is shown to be only a
+comparison.

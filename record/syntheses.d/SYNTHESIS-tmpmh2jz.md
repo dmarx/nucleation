@@ -63,7 +63,7 @@ bears_on:
 - QUESTION-045
 - QUESTION-270
 ---
-<!-- inactive-ok-file: ARG-tmp8b6cg CASE-tmpjq3qb CLAIM-162 CLAIM-445 CLAIM-446 CLAIM-tmp29zzn CLAIM-tmp4l9z2 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-tmpe432a CLAIM-tmpfdw8i CLAIM-tmphf51l CLAIM-tmpjc2cq CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmprmqsf CLAIM-tmpsjgyu CLAIM-tmpsyvwo DISTINCTION-tmpvs0xa SYNTHESIS-021 SYNTHESIS-035 SYNTHESIS-039 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpxp9gg — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-tmp8b6cg CASE-tmpjq3qb CLAIM-162 CLAIM-445 CLAIM-tmp29zzn CLAIM-tmp4l9z2 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-tmpe432a CLAIM-tmpfdw8i CLAIM-tmphf51l CLAIM-tmpjc2cq CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpsjgyu CLAIM-tmpsyvwo DISTINCTION-tmpvs0xa SYNTHESIS-021 SYNTHESIS-035 SYNTHESIS-039 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpxp9gg — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-tmpmh2jz: Capture and addiction as precedence regimes
 

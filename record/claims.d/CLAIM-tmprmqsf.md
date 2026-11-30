@@ -1,23 +1,36 @@
 ---
-status: Proposed
+status: Active
 title: 'A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion'
 statement: >-
   In A31's model, z = b + αc + βh + g with activity probability P =
   σ(κ(z − θ)) and motivational advantage g' = (1 − δ)g + ηP, a
-  disposition outlasts a turn of the consummatory appraisal h to
-  unfavourable only where the map has two stable states, which needs ηκ >
+  disposition outlasts, at the map's fixed points, a turn of the
+  consummatory appraisal h to unfavourable only where the map has two stable states, which needs ηκ >
   4δ and holds only for a window of the other terms; below that bound
   the advantage tracks h down, and past the window it collapses; and since
   the same fold gives any self-reinforcing interest its hysteresis, the
   model shows how a regime can maintain its own motivational conditions
   but not what makes the regime an addiction rather than a passion
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Set Active at the status review's ruling; the owner asked for this
+    audit on 2026-11-29 and assents by merging. The fixed-point analysis
+    and the computation were re-run and check. Narrowed so that
+    persistence is at the map's fixed points, since g lags h transiently
+    at any parameters. Old statement clause: "a disposition outlasts a
+    turn of the consummatory appraisal h to unfavourable only where the
+    map has two stable states"; old defeated_if clause: "keeps a high
+    motivational advantage after the appraisal turns unfavourable when
+    ηκ ≤ 4δ".
 role: thesis
 warrant: demonstrated
 defeated_if: >-
   An error in the fixed-point analysis or the computation; or a showing
-  that A31's model, as stated, keeps a high motivational advantage after
-  the appraisal turns unfavourable when ηκ ≤ 4δ.
+  that A31's model, as stated, keeps a high motivational advantage at a
+  stable fixed point after the appraisal turns unfavourable when ηκ ≤ 4δ.
 tags:
 - mathematics
 - motivation

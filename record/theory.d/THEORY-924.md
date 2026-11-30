@@ -69,7 +69,6 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
-<!-- inactive-ok-file: CLAIM-451 — Proposed; named in prose, nothing here rests on it -->
 
 # THEORY-924: Elo fits exactly only acyclic log-odds
 

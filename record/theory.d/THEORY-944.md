@@ -57,7 +57,6 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
-<!-- inactive-ok-file: CLAIM-451 — Proposed; named in prose, nothing here rests on it -->
 
 # THEORY-944: Population Nash value is equilibrium-independent
 

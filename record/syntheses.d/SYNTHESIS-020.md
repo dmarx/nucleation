@@ -57,8 +57,8 @@ integrates:
 - QUESTION-268
 - QUESTION-269
 ---
-<!-- inactive-ok-file: CLAIM-440 TERM-076 TERM-104 CLAIM-433 CLAIM-435 CLAIM-437 CLAIM-441 CLAIM-442 CLAIM-446 CLAIM-447 CLAIM-451 CLAIM-468 CLAIM-505 CLAIM-527 CASE-221 — Proposed; components of this part, with their standing -->
-<!-- inactive-ok-file: CLAIM-039 CLAIM-162 — Proposed; premises of components, in sibling parts or lines, cited as open -->
+<!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-433 CLAIM-435 CLAIM-437 CLAIM-438 CLAIM-441 CLAIM-442 CLAIM-447 CLAIM-468 CLAIM-505 CLAIM-527 CASE-221 — Proposed; components of this part, with their standing -->
+<!-- inactive-ok-file: CLAIM-162 — Proposed; premises of components, in sibling parts or lines, cited as open -->
 
 # SYNTHESIS-020: Organizational valence is a negotiated potential
 

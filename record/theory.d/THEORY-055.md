@@ -208,3 +208,7 @@ same person's report. Every situation was unpleasant, so concern
 pertinence may have held throughout. The rival predicts the same result,
 and promote_when sets this kind of evidence aside. [LIT-546](../literature.d/LIT-546.md) and [LIT-550](../literature.d/LIT-550.md)
 remain Unavailable.
+
+## Note of 2026-11-29: what holds it back
+
+The record holds no result that only the order of explanation can account for: no mode of readiness found common to an emotion category's instances across contexts and absent from other categories, and no event held fixed while its pertinence to a concern switches the emotion. Kuppens et al. ([LIT-1872](../literature.d/LIT-1872.md)) weigh against modes but are the kind of evidence the promote_when sets aside, and [LIT-546](../literature.d/LIT-546.md) and [LIT-550](../literature.d/LIT-550.md) remain Unavailable.

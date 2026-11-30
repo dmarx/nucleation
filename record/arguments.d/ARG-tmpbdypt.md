@@ -36,7 +36,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpofhrc CASE-tmpl7s4k — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CLAIM-039 TERM-104 THEORY-101 — Proposed; the premise, the term that excludes the reflex, and the objection that holds the premise back -->
+<!-- inactive-ok-file: THEORY-101 — Proposed; the premise, the term that excludes the reflex, and the objection that holds the premise back -->
 
 # ARG-tmpbdypt: The reflex, by analogy, shows affective communication needs no experience only with functional affect granted
 

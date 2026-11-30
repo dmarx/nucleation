@@ -26,7 +26,7 @@ summary: >-
   Named in [CLAIM-431](../claims.d/CLAIM-431.md) and [SYNTHESIS-018](../syntheses.d/SYNTHESIS-018.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-405 THEORY-2304 CLAIM-1136 CLAIM-1169 CLAIM-1178 CLAIM-1113 — new, Proposed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: THEORY-2304 CLAIM-1136 CLAIM-1169 CLAIM-1178 CLAIM-1113 — new, Proposed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-431 CLAIM-432 SYNTHESIS-018 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-101: Test whether corporations changed only by sanction keep weighing others' harms once the sanction is lifted, with reputation and benefit held fixed

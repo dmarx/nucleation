@@ -1,6 +1,6 @@
 ---
 number: 39
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpbo7rd
 title: 'Organized systems can have affective states'
@@ -8,7 +8,7 @@ statement: >-
   Affective states can be properties of organized systems, characterized
   functionally as Frijda characterizes emotions, without implying subjective
   experience
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-23'
@@ -42,6 +42,16 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 4 abstract, §1 (ADR-147). No
     change of title or status.
+- version: 6
+  date: '2026-11-29'
+  note: >-
+    Status Proposed → Active at the status review's ruling; the owner
+    asked for this audit on 2026-11-29 and assents by merging (ADR-057).
+    THEORY-101, named in the notes as the objection to answer first,
+    carries no objects_to edge and its title is the origin thesis; the
+    identity it reports is answered in the note of this date. Summary
+    sentence was: The objection to answer first is THEORY-101's identity
+    of valence with a felt state.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -59,13 +69,14 @@ summary: >-
   as a system is "happy" in a stable orbit, mapped through Frijda's action
   readiness ([TERM-094](../terms.d/TERM-094.md)). Set aside from the will paper on 2026-10-04 and
   reopened by the owner on 2026-10-23; [CLAIM-432](CLAIM-432.md), [CLAIM-440](CLAIM-440.md) and CLAIM-355 rest on it.
-  Huebner ([THEORY-125](../theory.d/THEORY-125.md)) argues the same possibility independently. The
-  objection to answer first is [THEORY-101](../theory.d/THEORY-101.md)'s identity of valence with a
-  felt state.
+  Huebner ([THEORY-125](../theory.d/THEORY-125.md)) argues the same possibility independently.
+  THEORY-101's identity of valence with a felt state, which earlier notes
+  named as the objection to answer first, is answered in the note of
+  2026-11-29.
 uses:
 - TERM-094
 ---
-<!-- inactive-ok-file: CASE-405 CLAIM-431 CLAIM-432 — new or Proposed; the study filed by the lead run of 2026-11-23 and the claims it tests -->
+<!-- inactive-ok-file: CLAIM-431 CLAIM-432 — new or Proposed; the study filed by the lead run of 2026-11-23 and the claims it tests -->
 <!-- inactive-ok-file: CLAIM-527 — Proposed; Massumi's affect, and the claim that places its quantity -->
 <!-- inactive-ok-file: THEORY-2229 — Proposed; the reading of LEAD-112 cited in the note of 2026-11-22 -->
 
@@ -215,3 +226,16 @@ protective concern's reference course". It keeps "functional organization,
 emotional synchronization and collective phenomenal experience" apart.
 Bearing: illustration; the separation this claim needs is not advanced. No
 relation is written. The claim is unchanged.
+
+## Note of 2026-11-29: Veit's identity does not reach this claim
+
+The note of 2026-10-29 asked for a showing that Veit's identity does not
+extend to action readiness. Veit's own text gives it ([NOTE-187](../notes.d/NOTE-187.md), pp. 10–12):
+"Evaluation need not be of consciously experienced sensory states", and
+gastropods with rich evaluative capacities are withheld consciousness until
+high pathological complexity and motivational trade-offs are shown (C9). On
+his account, then, feeling is identical with a common currency under those
+conditions, not with evaluation or readiness as such, so the
+characterization this claim uses ([TERM-094](../terms.d/TERM-094.md)) does not import it. Whether an
+organization's currency regime would be felt is [CLAIM-440](CLAIM-440.md)'s further step,
+which the record has not taken; it is not this claim's.

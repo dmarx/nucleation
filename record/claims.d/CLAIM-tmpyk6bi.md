@@ -139,7 +139,6 @@ low competence ([LEAD-tmp18reb](../leads.d/LEAD-tmp18reb.md)'s interest-developm
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A31 §3
 
-<!-- inactive-ok-file: CLAIM-tmprmqsf — Proposed or new; cited in the note of 2026-11-28 -->
 
 A31 cites this claim as "more recent analysis of self-maintaining interests"
 that "reminds us that self-maintaining interest is not inherently

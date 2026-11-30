@@ -49,7 +49,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-tmphxx78 CASE-tmpl7s4k — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: TERM-104 CLAIM-039 — Proposed; the held term whose features are the first two conditions, and the line's root -->
 
 # CLAIM-tmpfy74l: Attributing affect at a level takes three conditions
 

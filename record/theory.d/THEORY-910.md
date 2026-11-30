@@ -39,7 +39,6 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and readings this bears on, named, nothing here rests on them -->
 
 # THEORY-910: Avoiding uncertainty perpetuates avoidance
 
