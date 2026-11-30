@@ -1,20 +1,21 @@
 ---
 number: 451
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpuxcp6
 title: 'Cycling winning moves is nonintegrability'
 statement: >-
   When an organization's record of winning moves cycles, the failure is
-  organizational nonintegrability, distinct from a perspective's own
+  organizational nonintegrability, a property of the strongly connected
+  components of its record of wins, distinct from a perspective's own
   preference instability and from switching of the governing regime; it
   becomes organizational tension only when realized as costly reversal
   against demands the organization maintains, and cognitive dissonance only
   when that tension is detected and appraised as aversive; learning can
   relieve it by accommodation, by entrenched precedence or by cheap periodic
-  coordination, which observed coherence does not tell apart, and
-  ambivalence and nonintegrability entail neither one another
-version: 3
+  coordination, the first two of which observed coherence does not tell
+  apart, and ambivalence and nonintegrability entail neither one another
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -30,6 +31,24 @@ history:
     ADR-057, ADR-058): it is Unavailable and no NOTE reads it, so it
     takes no edge, and the body keeps the citation. A dated note says
     what holds it back. The claim is unchanged.
+- version: 4
+  date: '2026-11-29'
+  note: >-
+    Narrowed and adopted at the status review's ruling; the owner asked
+    for this audit on 2026-11-29 and assents by merging (ADR-057). The
+    note of 2026-10-30 named three gaps, each now answered in the text.
+    The statement's "which observed coherence does not tell apart" now
+    reads "the first two of which observed coherence does not tell
+    apart", as the body already said, since periodic coordination keeps
+    the cycle in the record. The statement now places nonintegrability
+    in the strongly connected components of the record of wins, and the
+    body says why (NOTE-1156). The governance-instability diagnostic,
+    which read "does control keep switching so no course is sustained?",
+    now asks whether one stationary rule over the declared state
+    reproduces the switching, so that Sato and Crutchfield's fixed rules
+    (THEORY-936) fall under realized nonintegrability. Premise CLAIM-434
+    is Active, no entry objects, and CLAIM-440 and TERM-076 carry its
+    narrowing of ambivalence. Status Proposed to Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -72,6 +91,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CASE-366 — new on 2026-11-22; the executed-study agenda model, cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-931 THEORY-936 THEORY-938 LIT-1474 — Proposed or Unavailable; learning-in-games readings and the dissonance model, cited with no edge -->
 
 # CLAIM-451: Cycling winning moves is nonintegrability
 
@@ -95,6 +115,13 @@ Its degree, under declared weights, is the minimum weighted feedback-arc
 fraction of the window's wins, zero exactly when an ordinal potential
 exists ([TERM-077](../terms.d/TERM-077.md)). Not the cyclic part of a Hodge decomposition, which can
 be nonzero on an acyclic record ([CLAIM-434](CLAIM-434.md)).
+Every cycle lies within one strongly connected component of the win graph,
+since its options reach one another, and collapsing the components leaves an
+acyclic quotient ([NOTE-1156](../notes.d/NOTE-1156.md)). So nonintegrability is a fact about the
+components, and its degree is theirs: no arc between components needs
+reversing. An ordinal potential over the components always exists one level
+up, but it orders sets of options, not the declared options, and is not a
+potential in [TERM-077](../terms.d/TERM-077.md)'s sense.
 
 **Three instabilities, not one.**
 
@@ -102,7 +129,7 @@ be nonzero on an acyclic record ([CLAIM-434](CLAIM-434.md)).
 |---|---|---|
 | preference instability | one perspective reverses its own ordering | does the same process reverse under matched conditions? |
 | collective nonintegrability | perspectives' rankings combine into cyclic decisions | can all contested wins fit one ordering? |
-| governance instability | the governing regime switches over time | does control keep switching so no course is sustained? |
+| governance instability | the governing regime switches over time | does the rule assigning control change, so that no one stationary rule over the declared state reproduces the switching? |
 
 The Condorcet example has the second and neither of the others. A fixed
 cyclic rule need not oscillate if the sequence of choices that would
@@ -110,6 +137,12 @@ traverse the cycle never arises; conversely, governance can oscillate
 while each moment's decisions admit an ordering. That is a failure of
 persistence in [TERM-078](../terms.d/TERM-078.md)'s sense: each window has a potential, and they are
 different orderings.
+Switching of control alone is not governance instability: Sato and
+Crutchfield's fixed learning rules switch control with no change of rule
+([THEORY-936](../theory.d/THEORY-936.md), the note of 2026-10-24), and on this table that is realized
+collective nonintegrability, a fixed rule traversing a cycle. Where the
+state is not declared, the two rows cannot be told apart, and the claim
+does not apply.
 
 **From structure to tension to dissonance.** Cyclic structure ≠ realized
 cycling ≠ costly tension. A cycle becomes organizational tension when each

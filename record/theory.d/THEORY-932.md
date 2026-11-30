@@ -63,7 +63,7 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
-<!-- inactive-ok-file: LIT-1501 CLAIM-446 — Proposed, Unavailable or new; the sources and the accounts this bears on, named -->
+<!-- inactive-ok-file: LIT-1501 — Proposed, Unavailable or new; the sources and the accounts this bears on, named -->
 
 <!-- inactive-ok-file: THEORY-1234 — Proposed; the wide form this entry was narrowed from, which extends it -->
 

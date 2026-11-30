@@ -60,7 +60,6 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
-<!-- inactive-ok-file: CLAIM-451 — Proposed; named in prose, nothing here rests on it -->
 
 # THEORY-926: n bits realize any antisymmetric win pattern
 

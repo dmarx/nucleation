@@ -56,7 +56,6 @@ summary: >-
 bears_on:
 - QUESTION-271
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; entries this account is compared with, nothing here rests on their being settled -->
 # THEORY-957: Importance weighting estimates unseen signals
 
 ## Source

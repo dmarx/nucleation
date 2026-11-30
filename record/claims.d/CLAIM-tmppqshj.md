@@ -1,7 +1,17 @@
 ---
 status: Proposed
 title: 'The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    CLAIM-437 and CLAIM-tmpya3sx added to rests_on at the status review's
+    ruling; the owner asked for this audit on 2026-11-29 and assents by
+    merging. The body's steps 1 and 2 use them: step 1 takes the
+    separation of the relations from CLAIM-tmpya3sx, step 2 places
+    wanting and liking by CLAIM-437's account. The claim and its status
+    are unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +30,9 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - learning-and-inquiry
+rests_on:
+- CLAIM-437
+- CLAIM-tmpya3sx
 bears_on:
 - QUESTION-tmpwgvc2
 complements:
@@ -92,3 +105,7 @@ relative to the process that incorporates the output. Then a speculative
 buyer is wanting without liking in a structural sense, and biological
 uptake is incorporation without wanting. That reading is open; the
 record's account does not draw it, and it is the defeater above.
+
+## Note of 2026-11-29: what holds it back
+
+Its reading rests on [CLAIM-437](CLAIM-437.md)'s account of wanting and liking as saliences relative to pursuit and consummation, which is Proposed, and on A's [CLAIM-tmpya3sx](CLAIM-tmpya3sx.md). The owner has not said whether U5's lever was meant to separate the two relations or the two curatorial effects, which is the question the claim answers ([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md)).

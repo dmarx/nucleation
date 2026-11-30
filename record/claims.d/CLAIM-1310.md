@@ -146,7 +146,7 @@ A21 §5 proposes "A minimal dynamical model of axiological nucleation" ([CASE-tm
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §2
 
-<!-- inactive-ok-file: CLAIM-tmphyfuk CLAIM-tmprmqsf — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmphyfuk — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 proposes making this model's forcing endogenous to a network of feeds,
 m_i(t) = r_i p_i(M, t), so that the feed dynamics fix the forcing and the

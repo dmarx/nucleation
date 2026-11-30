@@ -50,7 +50,6 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and model this bears on, named, nothing here rests on them -->
 
 # THEORY-912: OCD and PTSD patients over-avoid safety cues
 

@@ -85,7 +85,7 @@ bears_on:
 - QUESTION-265
 - QUESTION-460
 ---
-<!-- inactive-ok-file: ADR-151 CASE-014 CASE-256 CASE-405 CASE-tmpb2jhm CLAIM-039 CLAIM-1136 CLAIM-1169 CLAIM-271 CLAIM-431 CLAIM-432 CLAIM-tmpa170k CLAIM-tmpddker CLAIM-tmpug2kj CLAIM-tmpvdk7o DISTINCTION-tmpjofn1 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpjays1 TERM-tmplg5zc TERM-tmpy7ilr THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ADR-151 CASE-014 CASE-256 CASE-tmpb2jhm CLAIM-1136 CLAIM-1169 CLAIM-271 CLAIM-431 CLAIM-432 CLAIM-tmpa170k CLAIM-tmpddker CLAIM-tmpug2kj CLAIM-tmpvdk7o DISTINCTION-tmpjofn1 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpjays1 TERM-tmplg5zc TERM-tmpy7ilr THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-018: Corporations can bear affect without experience
 

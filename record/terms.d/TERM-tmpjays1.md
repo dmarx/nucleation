@@ -32,7 +32,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-039 CLAIM-431 CLAIM-432 CLAIM-tmpug2kj DISTINCTION-tmpjofn1 LIT-tmp5dwvw LIT-tmp7a7vk LIT-tmpgm84z TERM-tmpy7ilr — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-431 CLAIM-432 CLAIM-tmpug2kj DISTINCTION-tmpjofn1 LIT-tmp5dwvw LIT-tmp7a7vk LIT-tmpgm84z TERM-tmpy7ilr — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # TERM-tmpjays1: organizational compassion
 

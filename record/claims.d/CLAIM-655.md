@@ -99,7 +99,7 @@ represent.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §5, A25 §7, A26 §9
 
-<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmpkgomx — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp6svtt — Proposed or new; cited in the note of 2026-11-28 -->
 
 A's network model reaches the same lesson by another weighting: exposure
 skews, by curatorial reweighting across scales or by recirculation of a

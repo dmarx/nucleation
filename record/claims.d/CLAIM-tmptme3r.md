@@ -69,3 +69,12 @@ It rests on [CLAIM-tmps1h34](CLAIM-tmps1h34.md), alternative D of the open [QUES
 falls with it. [CLAIM-442](CLAIM-442.md)'s claim–grant gap is where curatorial influence
 lives: a recommendation claims, and its receivers grant. [CLAIM-tmpjc2cq](CLAIM-tmpjc2cq.md) is the
 pathology where the grant runs one way.
+
+## Note of 2026-11-29: what holds it back
+
+
+It rests on [CLAIM-tmps1h34](CLAIM-tmps1h34.md), which is alternative D of the Open
+[QUESTION-544](../questions.d/QUESTION-544.md) and still Proposed, and no entry argues from it. Its defeat
+condition's first horn, a ranking computed from others' behaviour alone
+with the same uptake and effects as an appraisal-bearing recommendation, is
+untested on the record.

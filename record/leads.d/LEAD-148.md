@@ -21,7 +21,6 @@ advances:
 summary: >-
   Named in [CLAIM-039](../claims.d/CLAIM-039.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-039 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-148: Show whether action readiness with control precedence can be had without hedonic valence, reading Veit first-hand
 

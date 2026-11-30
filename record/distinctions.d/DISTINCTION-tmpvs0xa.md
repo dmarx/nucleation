@@ -63,7 +63,7 @@ summary: >-
   pathological"; the interest is [CLAIM-tmp1njmb](../claims.d/CLAIM-tmp1njmb.md). The wording is A's
   (ChatGPT, in both exchanges); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp1njmb CLAIM-tmpoj45s CLAIM-tmp29zzn CLAIM-tmprmqsf LIT-tmp9h8py CLAIM-tmpyk6bi CLAIM-286 — Proposed or Deferred; the sides, the claim it rests on, a model that does not separate them, and the criterion it borrows -->
+<!-- inactive-ok-file: CLAIM-tmp1njmb CLAIM-tmpoj45s CLAIM-tmp29zzn LIT-tmp9h8py CLAIM-tmpyk6bi CLAIM-286 — Proposed or Deferred; the sides, the claim it rests on, a model that does not separate them, and the criterion it borrows -->
 
 # DISTINCTION-tmpvs0xa: A self-maintaining interest and an addictive regime differ in whether competing concerns can still revise its precedence
 

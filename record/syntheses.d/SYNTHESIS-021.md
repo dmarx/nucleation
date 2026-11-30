@@ -74,7 +74,7 @@ bears_on:
 - QUESTION-053
 - QUESTION-059
 ---
-<!-- inactive-ok-file: ADR-151 CLAIM-039 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpaqezl CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ADR-151 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-438 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 <!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpcyu83 SYNTHESIS-tmplyx8o — not in force; cited at drafting -->
 
 # SYNTHESIS-021: Organizational affect: parts on one root

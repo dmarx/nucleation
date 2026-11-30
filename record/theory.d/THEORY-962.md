@@ -69,7 +69,6 @@ bounds:
 - CLAIM-452
 ---
 <!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the classification this lemma feeds, filed from the same reading -->
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim whose example is worked here, nothing here rests on it -->
 # THEORY-962: Local observability fixes learnable comparisons
 
 ## Source

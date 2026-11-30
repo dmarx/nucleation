@@ -288,3 +288,12 @@ perspective-relative valence and its ambivalence, illustrated, with the
 level-conditional framing of [CLAIM-tmphxx78](CLAIM-tmphxx78.md). A22 §12 prefers this claim's
 reading, constituent-relative valence, as the answer to [QUESTION-267](../questions.d/QUESTION-267.md) (see
 the note there). An illustration, not evidence; part of [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md).
+
+## Note of 2026-11-29: what holds it back
+
+Its premise [CLAIM-440](CLAIM-440.md) stays Proposed on [CLAIM-441](CLAIM-441.md), [CLAIM-468](CLAIM-468.md) and
+[CLAIM-tmphyvh3](CLAIM-tmphyvh3.md). Its second defeater is unanswered: no entry individuates the
+pursuit and consummatory processes apart from the dissociations they are
+invoked to explain, since [TERM-072](../terms.d/TERM-072.md) and [TERM-104](../terms.d/TERM-104.md) both leave individuation
+open ([QUESTION-276](../questions.d/QUESTION-276.md)). Its overlap clause and its relapsing addict also stand
+on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), which are not held.

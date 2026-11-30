@@ -39,7 +39,6 @@ summary: >-
   associated with fewer violations after the agreement ends. Used in
   [CASE-405](../cases.d/CASE-405.md) for [LEAD-101](../leads.d/LEAD-101.md). Proposed until replicated.
 ---
-<!-- inactive-ok-file: CASE-405 — new; the reading and the study this account is filed from and used in -->
 
 # THEORY-2304: On-site monitors cut corporate violations
 
