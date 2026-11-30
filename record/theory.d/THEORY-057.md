@@ -27,7 +27,23 @@ statement: >-
   Emotion categories are populations of variable instances grouped by the
   perceiver's concepts, not natural kinds with a shared neural or appraisal
   mechanism
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Warrant and defeated_if added at ADR-tmpp4mz4's pilot; the owner asked
+    for it on 2026-11-29 and assents by merging. Warrant empirical: the
+    account's case against natural kinds rests on meta-analyses and
+    classifier studies (NOTE-434, C4 and C5, graded moderate). It stays
+    Proposed under the new test because its rival THEORY-055 is live and
+    the record has not chosen between them. No other change.
+warrant: empirical
+defeated_if: >-
+  A mode of action readiness, or another variable, present across the
+  instances of an emotion category in varied contexts and absent from
+  other categories' instances, the discovery the account counts as
+  fatal.
 tags:
 - emotion-and-affect
 - cognition

@@ -46,7 +46,6 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1465 LIT-3323 LIT-3322 LIT-3325 LIT-3324 — filed or registered from the same exchange, Proposed or Deferred -->
-<!-- inactive-ok-file: CLAIM-438 THEORY-893 — Proposed; the wanting–liking entries the case is set beside -->
 
 # CASE-433: Eating hyper-palatable food past fullness
 

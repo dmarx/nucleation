@@ -55,7 +55,7 @@ summary: >-
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-656 CLAIM-438 CLAIM-1070 — Proposed; the held entries this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-656 CLAIM-1070 — Proposed; the held entries this claim is set beside -->
 <!-- inactive-ok-file: TERM-193 CASE-433 — filed from the same exchange, Proposed -->
 
 # CLAIM-1465: A stimulus can capture regulatory precedence without falsifying the signals it outweighs

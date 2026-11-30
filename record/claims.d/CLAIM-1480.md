@@ -48,7 +48,7 @@ summary: >-
   to prolong it." The wording is A's (ChatGPT, in the exchange "Explain
   Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-437 CLAIM-438 CLAIM-1487 CLAIM-1491 THEORY-893 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-1487 CLAIM-1491 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1480: Pursuit just after consuming measures net motivational change, not pleasantness
 

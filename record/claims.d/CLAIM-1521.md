@@ -51,7 +51,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: TERM-200 CLAIM-1527 TERM-199 — filed from the same exchange, Proposed, Open or Deferred -->
-<!-- inactive-ok-file: CLAIM-1196 CLAIM-437 CLAIM-438 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1196 CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1521: A perspective can curate other perspectives' outputs, an internal attention economy within a self
 

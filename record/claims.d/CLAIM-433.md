@@ -66,8 +66,7 @@ summary: >-
   made that revision.
 ---
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
-<!-- inactive-ok-file: THEORY-895 — Proposed; the sensitization reading filed with this note, cited as open -->
-<!-- inactive-ok-file: CLAIM-438 CLAIM-440 THEORY-893 TERM-076 — Proposed; the objection, the thesis, the reading and the term this reply bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the objection, the thesis, the reading and the term this reply bears on, cited as open -->
 
 # CLAIM-433: The potential account is goal-conduciveness
 
