@@ -22,9 +22,9 @@ history:
 - version: 3
   date: '2026-11-29'
   note: >-
-    Now also draws on THEORY-tmphwztt, the held reading of what the
+    Now also draws on THEORY-2334, the held reading of what the
     source says action readiness and control precedence are, split from
-    THEORY-055 under ADR-tmpxnntk: the term takes its sense from that
+    THEORY-055 under ADR-158: the term takes its sense from that
     reading. THEORY-055 stays, as the account the term is separated
     from. No other change.
 tags:
@@ -49,7 +49,7 @@ summary: >-
   places and its definition is quoted from a source read in full.
 draws_on:
 - THEORY-055
-- THEORY-tmphwztt
+- THEORY-2334
 ---
 <!-- inactive-ok-file: THEORY-055 THEORY-057 — Proposed; the account this term is separated from, its neighbour and its rival, and the term that builds on its marks -->
 

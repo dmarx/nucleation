@@ -27,7 +27,7 @@ summary: >-
   (CLAIM-039, Proposed since the line was reopened on 2026-10-23) needs
   to know which it is claiming.
 ---
-<!-- inactive-ok-file: CLAIM-tmpnc0v3 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1488 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: THEORY-1286 CLAIM-437 — Proposed; Massumi's differential attunement, and the record's perspective-relative valence set beside it -->
 
 # QUESTION-053: Does organizational affect need a group subject, a state of the group not reducible to its members' states, or only the synchronized convergence of members' affect?
@@ -131,33 +131,33 @@ No status, title or warrant changes.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U5–A9
 
-<!-- inactive-ok-file: CLAIM-tmp7i837 CLAIM-tmptjo0d TERM-tmpu7s9n THEORY-125 THEORY-126 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed, and the two readings this question sets against each other -->
+<!-- inactive-ok-file: CLAIM-1467 CLAIM-1474 TERM-192 THEORY-125 THEORY-126 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed, and the two readings this question sets against each other -->
 
 The exchange (ChatGPT, 2026-11-28) bears on this question without citing it. Filed from it, A's, each Proposed or Open:
 
-- **[CLAIM-tmp7i837](../claims.d/CLAIM-tmp7i837.md)**: composite affect is not the aggregate of constituent affect, with four cases (alignment, divergence, emergent organizational distress, disintegration). It is [THEORY-125](../theory.d/THEORY-125.md)'s side for the state, conditional on there being a composite state.
-- **[CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md)**: inter-level communication constitutes rather than transmits, and A9 §4's six outcomes put convergence ([THEORY-126](../theory.d/THEORY-126.md)'s option) as one, "Affective contagion", beside translation, attenuation, amplification, inversion and exclusion; "Collective affective convergence is therefore neither necessary nor sufficient for collective affective responsiveness." That is close to Massumi's "affective difference in the same event" ([THEORY-1286](../theory.d/THEORY-1286.md), note of 2026-10-31) with a perspective-relative state in place of Massumi's event.
-- **[QUESTION-tmpvka10](QUESTION-tmpvka10.md)** refines this question: under what conditions constituents' communications constitute a composite's own affect rather than only moving its behaviour.
-- **[TERM-tmpu7s9n](../terms.d/TERM-tmpu7s9n.md)**: constituent and compositional affect, a relational distinction.
+- **[CLAIM-1467](../claims.d/CLAIM-1467.md)**: composite affect is not the aggregate of constituent affect, with four cases (alignment, divergence, emergent organizational distress, disintegration). It is [THEORY-125](../theory.d/THEORY-125.md)'s side for the state, conditional on there being a composite state.
+- **[CLAIM-1474](../claims.d/CLAIM-1474.md)**: inter-level communication constitutes rather than transmits, and A9 §4's six outcomes put convergence ([THEORY-126](../theory.d/THEORY-126.md)'s option) as one, "Affective contagion", beside translation, attenuation, amplification, inversion and exclusion; "Collective affective convergence is therefore neither necessary nor sufficient for collective affective responsiveness." That is close to Massumi's "affective difference in the same event" ([THEORY-1286](../theory.d/THEORY-1286.md), note of 2026-10-31) with a perspective-relative state in place of Massumi's event.
+- **[QUESTION-553](QUESTION-553.md)** refines this question: under what conditions constituents' communications constitute a composite's own affect rather than only moving its behaviour.
+- **[TERM-192](../terms.d/TERM-192.md)**: constituent and compositional affect, a relational distinction.
 
 The question stays open.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A24 §8, A22 §16
 
-<!-- inactive-ok-file: CLAIM-tmpgcb2f CLAIM-tmpod76p — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1504 CLAIM-1511 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A24 §8, after the owner's U13, offers a third answer to set beside a group
 subject and convergence: collective affect constituted by the organized
 complementarity of differently directed local affects (researchers,
 engineers and methodologists potentiated differently by one paper, making up
-one programme). Filed as A's [CLAIM-tmpod76p](../claims.d/CLAIM-tmpod76p.md), which bears on this question.
+one programme). Filed as A's [CLAIM-1511](../claims.d/CLAIM-1511.md), which bears on this question.
 A22 §16's split between affective alignment and collective integration is
-its measurement form, and [CLAIM-tmpgcb2f](../claims.d/CLAIM-tmpgcb2f.md) a route to convergence by apparent
+its measurement form, and [CLAIM-1504](../claims.d/CLAIM-1504.md) a route to convergence by apparent
 prevalence.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U11–A20 §6
 
-A20 §6 answers the question for taste ([CLAIM-tmpnc0v3](../claims.d/CLAIM-tmpnc0v3.md), A's): besides convergent
+A20 §6 answers the question for taste ([CLAIM-1488](../claims.d/CLAIM-1488.md), A's): besides convergent
 taste (members independently alike) and coordinated taste (complementary
 orderings), a collective can have organizational taste, "a distinctive
 evaluative apparatus through its governance and history", as a film

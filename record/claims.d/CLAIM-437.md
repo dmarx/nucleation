@@ -83,9 +83,9 @@ summary: >-
 bears_on:
 - QUESTION-267
 ---
-<!-- inactive-ok-file: CLAIM-tmpa97fi CLAIM-tmpdfz1y CLAIM-tmpfn2fg CLAIM-tmpn3p6u CLAIM-tmpqmwur — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1477 CLAIM-1480 CLAIM-1482 CLAIM-1487 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-433 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
-<!-- inactive-ok-file: CLAIM-tmpoj45s CLAIM-tmphxx78 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1566 CLAIM-1471 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-437: Wanting and liking are perspective-relative
 
@@ -241,39 +241,39 @@ still takes perspectives as given, so the second defeater is unanswered.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U6–A13, U9–A16
 
-The owner's U6 ([CLAIM-tmpn3p6u](CLAIM-tmpn3p6u.md)) gives liking an operational face in the pursuit
+The owner's U6 ([CLAIM-1487](CLAIM-1487.md)) gives liking an operational face in the pursuit
 process: pleasantness as the propensity to pursue again immediately after
 consuming. A11 §6 cites this claim's note of 2026-10-24 accurately (hedonic
 impact, anticipated pleasure, incentive wanting, hedonic authority) and
-proposes the owner's construction as a measure of the fourth ([CLAIM-tmpqmwur](CLAIM-tmpqmwur.md)); in
+proposes the owner's construction as a measure of the fourth ([CLAIM-1491](CLAIM-1491.md)); in
 A11's own model that measure mixes authority with choice sensitivity and
 cannot separate it from strength without a choice-independent marker
-([CLAIM-tmpa97fi](CLAIM-tmpa97fi.md), the assistant's). A11 §5 and A13 ([CLAIM-tmpdfz1y](CLAIM-tmpdfz1y.md)) object that post-consumption
+([CLAIM-1477](CLAIM-1477.md), the assistant's). A11 §5 and A13 ([CLAIM-1480](CLAIM-1480.md)) object that post-consumption
 pursuit is net motivational change, so it cannot be liking itself, which
 is this claim's own reason for keeping pursuit and consummation apart. A16
-§3 builds on this claim for perspective-relative partial orderings ([CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md)).
+§3 builds on this claim for perspective-relative partial orderings ([CLAIM-1482](CLAIM-1482.md)).
 The exchange supports the claim's separation, adds candidates for what the
-consummatory process appraises ([QUESTION-tmpmqrto](../questions.d/QUESTION-tmpmqrto.md)), and leaves its second defeater,
+consummatory process appraises ([QUESTION-554](../questions.d/QUESTION-554.md)), and leaves its second defeater,
 individuating the two processes, where it was. In A's voice where not
 marked; the claim is unchanged.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U5–A9
 
-<!-- inactive-ok-file: DISTINCTION-tmp6mbx8 CLAIM-tmpfbglx CLAIM-tmppqshj CLAIM-tmp4u58c — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: DISTINCTION-008 CLAIM-1531 CLAIM-1538 CLAIM-1521 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Used by the owner as a lever, and extended by A. The owner's U5
 proposes "the wanting-liking distinction might be a useful lever for
 teasing these processes apart", supply–demand from production–consumption
-([QUESTION-tmpwgvc2](../questions.d/QUESTION-tmpwgvc2.md)). A9 quotes this claim's origin correctly and carries
+([QUESTION-556](../questions.d/QUESTION-556.md)). A9 quotes this claim's origin correctly and carries
 it to curation: appetitive and consummatory curation
-([DISTINCTION-tmp6mbx8](../distinctions.d/DISTINCTION-tmp6mbx8.md)), and two further dimensions of consumption beyond
-wanting and liking, functional and developmental ([CLAIM-tmpfbglx](CLAIM-tmpfbglx.md)). The
+([DISTINCTION-008](../distinctions.d/DISTINCTION-008.md)), and two further dimensions of consumption beyond
+wanting and liking, functional and developmental ([CLAIM-1531](CLAIM-1531.md)). The
 assistant's fill finds that the separation A9 draws between the two
 relations does not use this distinction, which works within consumption
-([CLAIM-tmppqshj](CLAIM-tmppqshj.md)); for the owner's lever to separate the relations, wanting
+([CLAIM-1538](CLAIM-1538.md)); for the owner's lever to separate the relations, wanting
 would have to be read as salience relative to an allocation process,
 which this claim does not do. A9 §11 adds a second-order operation, one
-perspective reweighting another's outputs ([CLAIM-tmp4u58c](CLAIM-tmp4u58c.md)).
+perspective reweighting another's outputs ([CLAIM-1521](CLAIM-1521.md)).
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U13 and A22
 
@@ -285,9 +285,9 @@ resume). "There is no contradiction in these states coexisting. … the agent
 contains differentiated organizations of significance whose claims acquire
 different degrees of practical efficacy." That is this claim's
 perspective-relative valence and its ambivalence, illustrated, with the
-level-conditional framing of [CLAIM-tmphxx78](CLAIM-tmphxx78.md). A22 §12 prefers this claim's
+level-conditional framing of [CLAIM-1471](CLAIM-1471.md). A22 §12 prefers this claim's
 reading, constituent-relative valence, as the answer to [QUESTION-267](../questions.d/QUESTION-267.md) (see
-the note there). An illustration, not evidence; part of [CLAIM-tmpoj45s](CLAIM-tmpoj45s.md).
+the note there). An illustration, not evidence; part of [CLAIM-1566](CLAIM-1566.md).
 
 ## Note of 2026-11-29: what holds it back
 

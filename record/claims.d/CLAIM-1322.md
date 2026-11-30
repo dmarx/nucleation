@@ -166,6 +166,6 @@ it is recorded as A's extension.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U7–A10, U8–A12
 
-<!-- inactive-ok-file: CLAIM-tmpug2kj — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1551 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
-A10 §8's organization that "Accurately measures distress but disregards it", "Legibility without concern", and A12 §8's institution that can "understand their conditions with great precision, and maintain no concern for their well-being beyond preserving their usefulness" ("That is not a failure of organizational intelligence") restate this claim for an institution's own constituents. A (ChatGPT) does not cite it. The exchange sets it in a triad, legibility, concern and mobilization ([CLAIM-tmpug2kj](CLAIM-tmpug2kj.md)), of which this claim's profile is the first without the second. The reading is the assistant's (Claude, in this session). No status change.
+A10 §8's organization that "Accurately measures distress but disregards it", "Legibility without concern", and A12 §8's institution that can "understand their conditions with great precision, and maintain no concern for their well-being beyond preserving their usefulness" ("That is not a failure of organizational intelligence") restate this claim for an institution's own constituents. A (ChatGPT) does not cite it. The exchange sets it in a triad, legibility, concern and mobilization ([CLAIM-1551](CLAIM-1551.md)), of which this claim's profile is the first without the second. The reading is the assistant's (Claude, in this session). No status change.

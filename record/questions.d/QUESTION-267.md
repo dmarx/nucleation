@@ -31,7 +31,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-432 CLAIM-433 — Proposed; the readings and claims this note relates, cited as open -->
 <!-- inactive-ok-file: TERM-076 — Proposed; the term whose restriction this tests, cited as open -->
-<!-- inactive-ok-file: CLAIM-tmpoj45s CLAIM-437 CLAIM-442 CLAIM-tmpcf3pz — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1566 CLAIM-437 CLAIM-442 CLAIM-1559 — Proposed; held claims and claims filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # QUESTION-267: When the ordering that prevails a system's negotiation ranks its states by a proxy for its maintenance rather than by its maintenance, as a firm's potential metric may, is that valence, and is it the form that metric fixation in organizations and addiction in persons share?
 
@@ -157,10 +157,10 @@ addiction beside metric fixation in a table of eight correspondences
 wanting and mobilization toward the target, competing concerns and safety,
 quality and ethics, alternative capacity loss and eroded independent
 oversight, impaired regulation and difficulty revising the target), adding
-that "both can exhibit affective epistemic selection" ([CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)) and
+that "both can exhibit affective epistemic selection" ([CLAIM-1559](../claims.d/CLAIM-1559.md)) and
 that it is "an organizational analogy, not evidence that a corporation
 literally suffers from a psychiatric disorder". Its account of addiction is
-[CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), which bears on the question.
+[CLAIM-1566](../claims.d/CLAIM-1566.md), which bears on the question.
 
 §12 offers three candidate answers:
 

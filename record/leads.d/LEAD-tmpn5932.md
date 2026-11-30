@@ -25,7 +25,7 @@ summary: >-
   Filed by the assistant (Claude, in this session) under the owner's
   go-ahead of 2026-11-29.
 ---
-<!-- inactive-ok-file: LIT-tmpms080 — Deferred; a registered review that points to the primary studies, unread -->
+<!-- inactive-ok-file: LIT-3326 — Deferred; a registered review that points to the primary studies, unread -->
 
 # LEAD-tmpn5932: Read a primary wanting-liking dissociation study and an outside replication
 
@@ -44,7 +44,7 @@ Register and read, as the record's reading procedure says:
   reactivity flat, and one human study of cue-triggered dopamine release
   tracking craving with hedonic ratings flat.
 
-The registered review [LIT-tmpms080](../literature.d/LIT-tmpms080.md), the programme's thirty-year retrospective, is a place to find them; being a review by the programme's authors, it does not itself meet the lead.
+The registered review [LIT-3326](../literature.d/LIT-3326.md), the programme's thirty-year retrospective, is a place to find them; being a review by the programme's authors, it does not itself meet the lead.
 
 ## What it would change
 

@@ -6,7 +6,7 @@
 
 **High** — would move a central entry, one many others rest on, or settle a defeat condition.
 
-63 of 320 LEAD documents. Back to the [full index](../README.md).
+63 of 335 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

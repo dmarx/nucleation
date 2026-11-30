@@ -75,6 +75,6 @@ The positions can stack. Chatbot-associated delusion has all three
 
 
 The positions line up with the literature on deception.
-- **Outside** is deception on every definition Mahon surveys ([NOTE-tmpu79ux](../notes.d/NOTE-tmpu79ux.md)), since an agent intends it.
+- **Outside** is deception on every definition Mahon surveys ([NOTE-2433](../notes.d/NOTE-2433.md)), since an agent intends it.
 - **Trained** is deception only on Chisholm and Feehan's unintentional definition, or a functional one. On the majority view it is misleading.
-- **Inside** is self-deception, which Mahon sets aside. On deflationary accounts ([NOTE-tmp2juuo](../notes.d/NOTE-tmp2juuo.md)) it needs a motive, not an intention, and without a motive it is innocent error. [CLAIM-tmpu6c7h](../claims.d/CLAIM-tmpu6c7h.md), version 2, adopts that line.
+- **Inside** is self-deception, which Mahon sets aside. On deflationary accounts ([NOTE-2431](../notes.d/NOTE-2431.md)) it needs a motive, not an intention, and without a motive it is innocent error. [CLAIM-1460](../claims.d/CLAIM-1460.md), version 2, adopts that line.

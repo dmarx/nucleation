@@ -57,7 +57,7 @@ history:
     A dated note: A20 §§1 and 7 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) cite the claim's accommodation
     and suppression fluencies and list five routes by which visible
-    coordination cost falls (CLAIM-tmp4hu4p). No other change.
+    coordination cost falls (CLAIM-1557). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -118,7 +118,7 @@ bears_on:
 <!-- inactive-ok-file: CLAIM-162 ARG-016 THEORY-070 THEORY-056 THEORY-062 THEORY-077 CLAIM-362 CLAIM-364 — Proposed; the claims and readings this one rests on or is set beside, open -->
 <!-- inactive-ok-file: CLAIM-163 — Superseded; the objection as first filed, now ARG-016 -->
 <!-- inactive-ok-file: CASE-382 CLAIM-981 — new on 2026-11-22; the cost-side fit and its finding, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-tmp4hu4p CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1557 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-358: Local accommodation amortizes arbitration
 
@@ -430,10 +430,10 @@ A20 §1 cites this claim correctly for distinguishing "fluency through
 accommodation" from "fluency through suppression", and supplies "a
 potential mechanism through which these two regimes emerge": the second
 arises when the consequences of speaking make the continued expression of a
-difference costly to its bearer ([CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md)). §7 sets the claim's
+difference costly to its bearer ([CLAIM-1559](CLAIM-1559.md)). §7 sets the claim's
 amortization among five routes by which visible coordination cost falls,
 amortization, specialization, displacement, suppression and deferral, which
-the visible cost cannot tell apart ([CLAIM-tmp4hu4p](CLAIM-tmp4hu4p.md)), and §8 offers
+the visible cost cannot tell apart ([CLAIM-1557](CLAIM-1557.md)), and §8 offers
 psychological safety as "affectively realized stored coordination work",
 with [CLAIM-443](CLAIM-443.md)'s condition that it must be shown to replace later work. The
 claim itself is unchanged.

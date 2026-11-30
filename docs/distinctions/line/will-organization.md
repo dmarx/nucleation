@@ -6,8 +6,8 @@
 
 **Will-organization** — what organizes practical efficacy in an agent, and how that organization becomes precarious. Normative judgment about organizations is a line of its own (ADR-089).
 
-0 of 6 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 11 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-011](../../../record/distinctions.d/DISTINCTION-011.md) | A self-maintaining interest and an addictive regime differ in whether competing concerns can still revise its precedence | A22 §14 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), on the owner's U13, and A31 §8 of the exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28), on the owner's U18, each separate addiction from strong, persistent, rewarding activity: A22 from habit, expertise, passion, flow and akrasia, A31 from passion by "responsiveness to competing concerns", "capacity to suspend pursuit" and "developmental consequences". A31 cites the record's self-maintaining interest for the point that self-maintenance "is not inherently pathological"; the interest is [CLAIM-1352](../../../record/claims.d/CLAIM-1352.md). The wording is A's (ChatGPT, in both exchanges); adopting it is the owner's call. | Proposed |

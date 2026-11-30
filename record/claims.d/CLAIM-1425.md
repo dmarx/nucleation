@@ -84,11 +84,11 @@ independently of that interest.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7
 
-<!-- inactive-ok-file: CLAIM-tmpohvol — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+<!-- inactive-ok-file: CLAIM-1537 — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
 
 Applied, in A's voice. A7 §4 cites this claim for its "demand
 reproduction": a producer paid by continued attention may gain by
-keeping a question asked rather than resolving it ([CLAIM-tmpohvol](CLAIM-tmpohvol.md)), and
+keeping a question asked rather than resolving it ([CLAIM-1537](CLAIM-1537.md)), and
 "A good curator should arguably retain the capacity to discover that
 further consumption is unnecessary. The same criterion applies to an AI
 assistant, a physician, an educational institution or a regulatory

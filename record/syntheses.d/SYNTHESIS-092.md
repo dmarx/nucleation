@@ -20,8 +20,8 @@ history:
     Revised to take the exchange "Hyper Palatable Foods Explained"
     (ChatGPT, 2026-11-28) into account, under ADR-151. The owner's U8
     asked that the exchange's accounts of empathy, sympathy and compassion
-    be related to QUESTION-460; A's answer is added (CLAIM-tmpddker,
-    CASE-tmpb2jhm, CLAIM-tmpvdk7o), with a subsection, "Care is not the
+    be related to QUESTION-460; A's answer is added (CLAIM-1548,
+    CASE-436, CLAIM-1552), with a subsection, "Care is not the
     ground", and one link under "Not stated on the record". The rest of
     the body, its per-component list included, is unchanged and waits for
     the line's rewrite under ADR-151. The title is unchanged.
@@ -74,9 +74,9 @@ integrates:
 - ARG-109
 - CLAIM-686
 - CASE-261
-- CLAIM-tmpddker
-- CASE-tmpb2jhm
-- CLAIM-tmpvdk7o
+- CLAIM-1548
+- CASE-436
+- CLAIM-1552
 bears_on:
 - QUESTION-460
 - QUESTION-461
@@ -106,7 +106,7 @@ summary: >-
 <!-- inactive-ok-file: SYNTHESIS-038 — Proposed; the line's account -->
 <!-- inactive-ok-file: CASE-256 CASE-257 CASE-261 CASE-264 CLAIM-428 CLAIM-545 CLAIM-603 CLAIM-624 CLAIM-669 CLAIM-670 CLAIM-671 CLAIM-682 CLAIM-690 TERM-083 TERM-123 TERM-124 ARG-100 ARG-109 ARG-110 THEORY-1817 THEORY-1818 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: ARG-099 — Rejected; a component, with its standing -->
-<!-- inactive-ok-file: CASE-tmpb2jhm CLAIM-tmpddker CLAIM-tmpvdk7o SYNTHESIS-018 — not in force; cited in version 3 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CASE-436 CLAIM-1548 CLAIM-1552 SYNTHESIS-018 — not in force; cited in version 3 from the exchange "Hyper Palatable Foods Explained" -->
 
 # SYNTHESIS-092: Control of terms sorts dependence into domination
 
@@ -168,16 +168,16 @@ Constitutive, affective and normative integration of a part into a whole
 come apart: a whole can be constituted by parts whose concerns it
 disregards, care for parts while denying them autonomy, and owe
 obligations to parts whose welfare does not figure in its motivational
-organization ([CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md), A's). Its third separation, that what is owed
+organization ([CLAIM-1548](../claims.d/CLAIM-1548.md), A's). Its third separation, that what is owed
 does not depend on whether the whole has come to care, is held by no
 earlier entry, and it was admitted by a separating case that crosses
 [CASE-256](../cases.d/CASE-256.md)'s membership with the whole's maintained concern, so that one can
 ask whether obligations track membership, existing concern, both or
-neither ([CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md), a variant of [CASE-256](../cases.d/CASE-256.md); [CASE-256](../cases.d/CASE-256.md), note of
+neither ([CASE-436](../cases.d/CASE-436.md), a variant of [CASE-256](../cases.d/CASE-256.md); [CASE-256](../cases.d/CASE-256.md), note of
 2026-11-28). Concern for a constituent and the constituent's authority
 vary independently, so care can be paternalistic and rights may protect
 someone from having to elicit the sympathy of those who govern them
-([CLAIM-tmpvdk7o](../claims.d/CLAIM-tmpvdk7o.md), A's). On [CLAIM-671](../claims.d/CLAIM-671.md)'s mechanism A offers one route by
+([CLAIM-1552](../claims.d/CLAIM-1552.md), A's). On [CLAIM-671](../claims.d/CLAIM-671.md)'s mechanism A offers one route by
 which integration raises vulnerability, regulatory capacities moved from
 the constituent to the whole, which is [CLAIM-602](../claims.d/CLAIM-602.md)'s mechanism uncited
 ([CLAIM-671](../claims.d/CLAIM-671.md), note of 2026-11-28). A's third part for the question, through
@@ -380,7 +380,7 @@ an obligation at all, is untouched by every component, as its notes say.
   not an agent ([QUESTION-468](../questions.d/QUESTION-468.md) part 3).
 - Whether [CASE-256](../cases.d/CASE-256.md)'s test has been run on any case.
 
-- **Care and control of terms.** [CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md) says an obligation to a
+- **Care and control of terms.** [CLAIM-1548](../claims.d/CLAIM-1548.md) says an obligation to a
   part survives the whole's lack of concern for it, and [CLAIM-690](../claims.d/CLAIM-690.md) says
   control over the terms fixes on whom a strengthened responsibility
   falls. No entry joins them, to say that the surviving obligation falls on

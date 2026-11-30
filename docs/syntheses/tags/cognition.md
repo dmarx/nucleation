@@ -6,7 +6,7 @@
 
 **Cognition** — the mind as information processing — perception, memory, reasoning and cognitive strategies — as studied by cognitive science and philosophy of mind (group: philosophy).
 
-7 of 127 SYNTHESIS documents. Back to the [full index](../README.md).
+8 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -17,3 +17,4 @@
 | [SYNTHESIS-057](../../../record/syntheses.d/SYNTHESIS-057.md) | Deployable by a deadline is not what is held |  | Proposed |
 | [SYNTHESIS-062](../../../record/syntheses.d/SYNTHESIS-062.md) v2 | Frames act on interpreters, judgements act back | A part account of the pragmatic-transport line: the part on frames as operations on an interpreter's state, on what an intervention on an interpreter can show, and on the loop in which judgement reshapes the observer, with the condition on evidence the record draws from that loop and carries to categories, beside the contested label the record files as its case. The line's account is built over it and its sibling parts. Six of its members are first in distributed-agency, and five are integrated also by accounts of the will-organization and learned-structure lines. The account adds nothing of its own; its standing is its components'. | Proposed |
 | [SYNTHESIS-067](../../../record/syntheses.d/SYNTHESIS-067.md) v2 | Chain bounds give no test of the act's survival |  | Proposed |
+| [SYNTHESIS-128](../../../record/syntheses.d/SYNTHESIS-128.md) | Gamed evaluators: the account |  | Proposed |

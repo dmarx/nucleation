@@ -21,12 +21,12 @@ history:
 - version: 3
   date: '2026-11-28'
   note: >-
-    Superseded by TERM-tmpe1umo, the owner's own narrowing at U17 of the
+    Superseded by TERM-197, the owner's own narrowing at U17 of the
     exchange "Explain Questions Answer Game" (2026-11-28): "a 'feed' is
     just a cache", whose main property is its memory. What this
     definition's gloss added, a history of what the view contained and
     why, was A11's in the exchange "Hyper article interpretation", not the
-    owner's words, and is now TERM-tmpcxbrk (record). Demonstrated at the
+    owner's words, and is now TERM-196 (record). Demonstrated at the
     owner's request; merging it is the owner's adoption.
 tags:
 - databases
@@ -47,7 +47,7 @@ summary: >-
   (ChatGPT's, at A11 of the exchange "Hyper article interpretation"), and
   adopting either is the owner's call.
 superseded_by:
-- TERM-tmpe1umo
+- TERM-197
 ---
 
 <!-- inactive-ok-file: TERM-175 CLAIM-1344 CLAIM-1302 CLAIM-1321 — Proposed; the hyperarticle, the owner's journal, and A's and the assistant's claims on the memory -->
@@ -93,7 +93,7 @@ The owner, at U17: "a "feed" is just a cache ... the main property of a feed
 is just its memory", and the structure [CLAIM-1302](../claims.d/CLAIM-1302.md) describes needs a new
 term, perhaps "record". That keeps this term's memory and drops the gloss's
 "and why", which was A11's in the exchange "Hyper article interpretation",
-not the owner's. Filed as the rival [TERM-tmpe1umo](TERM-tmpe1umo.md) (feed as cache), with
-[TERM-tmpcxbrk](TERM-tmpcxbrk.md) (record) and [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md) between them. A29 proposes
+not the owner's. Filed as the rival [TERM-197](TERM-197.md) (feed as cache), with
+[TERM-196](TERM-196.md) (record) and [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md) between them. A29 proposes
 to "Simplify feed to a content cache". This term's status is unchanged;
 which wins is the owner's call.

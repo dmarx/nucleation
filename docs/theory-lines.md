@@ -2,7 +2,7 @@
 
 # Lines of explanation
 
-240 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
+241 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -22,6 +22,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-054](../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)*
   - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Proposed)*
+
+### From Appraisal elicits emotion as action readiness
+
+- [THEORY-055](../record/theory.d/THEORY-055.md) — Appraisal elicits emotion as action readiness *(Proposed)*
+  - [THEORY-2334](../record/theory.d/THEORY-2334.md) — Frijda characterizes emotion as action readiness with control precedence *(Active)*
 
 ### From Self-control needs no faculty of will
 
@@ -236,6 +241,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
   - [THEORY-824](../record/theory.d/THEORY-824.md) — Design-based identification rose fourfold *(Proposed)*
 
 ## cognition
+
+### From Appraisal elicits emotion as action readiness
+
+- [THEORY-055](../record/theory.d/THEORY-055.md) — Appraisal elicits emotion as action readiness *(Proposed)*
+  - [THEORY-2334](../record/theory.d/THEORY-2334.md) — Frijda characterizes emotion as action readiness with control precedence *(Active)*
 
 ### From Control allocation is a cost-benefit computation
 
@@ -684,6 +694,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-045](../record/theory.d/THEORY-045.md) — Felt affect is experience of the regulatory state *(Proposed)*
   - [THEORY-090](../record/theory.d/THEORY-090.md) — Basic affective consciousness is subcortical *(Proposed)*
   - [THEORY-093](../record/theory.d/THEORY-093.md) — Homeostatic feelings make contents conscious *(Proposed)*
+
+### From Appraisal elicits emotion as action readiness
+
+- [THEORY-055](../record/theory.d/THEORY-055.md) — Appraisal elicits emotion as action readiness *(Proposed)*
+  - [THEORY-2334](../record/theory.d/THEORY-2334.md) — Frijda characterizes emotion as action readiness with control precedence *(Active)*
 
 ### From Anxiety goes with less exploration in foraging
 
@@ -2011,6 +2026,18 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-386](../record/theory.d/THEORY-386.md) — Optimal cached interval width is a cube root *(Active)*
   - [THEORY-377](../record/theory.d/THEORY-377.md) — Adaptive interval widths near the best fixed one *(Active)*
+
+## persuasion-and-influence
+
+### From Manipulation cases have no shown historical escape
+
+- [THEORY-040](../record/theory.d/THEORY-040.md) — Manipulation cases have no shown historical escape *(Proposed)*
+  - [THEORY-1118](../record/theory.d/THEORY-1118.md) — Mesh accounts must accept manipulees or history *(Active)*
+
+### From STIX holds disinformation, losing most detail
+
+- [THEORY-651](../record/theory.d/THEORY-651.md) — STIX holds disinformation, losing most detail *(Active)*
+  - [THEORY-1238](../record/theory.d/THEORY-1238.md) — STIX-mapped disinformation incidents interoperate *(Proposed)*
 
 ## phenomenology
 

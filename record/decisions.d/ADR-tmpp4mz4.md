@@ -90,8 +90,8 @@ On the readings of the organizational-affect line that are on staging:
 
 | Reading | Warrant | Held? | Why |
 |---|---|---|---|
-| [THEORY-893](../theory.d/THEORY-893.md), wanting can rise without liking | empirical | Active | read in full ([NOTE-1110](../notes.d/NOTE-1110.md)); no rival; argued from by [CLAIM-433](../claims.d/CLAIM-433.md), [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md), [CLAIM-tmpdfz1y](../claims.d/CLAIM-tmpdfz1y.md) |
-| [THEORY-895](../theory.d/THEORY-895.md), drugs sensitize wanting, not liking | empirical | Active | read in full ([NOTE-1109](../notes.d/NOTE-1109.md)); no rival; argued from by [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-447](../claims.d/CLAIM-447.md), [CLAIM-tmpoj45s](../claims.d/CLAIM-tmpoj45s.md) |
+| [THEORY-893](../theory.d/THEORY-893.md), wanting can rise without liking | empirical | Active | read in full ([NOTE-1110](../notes.d/NOTE-1110.md)); no rival; argued from by [CLAIM-433](../claims.d/CLAIM-433.md), [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-1566](../claims.d/CLAIM-1566.md), [CLAIM-1480](../claims.d/CLAIM-1480.md) |
+| [THEORY-895](../theory.d/THEORY-895.md), drugs sensitize wanting, not liking | empirical | Active | read in full ([NOTE-1109](../notes.d/NOTE-1109.md)); no rival; argued from by [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-447](../claims.d/CLAIM-447.md), [CLAIM-1566](../claims.d/CLAIM-1566.md) |
 | [THEORY-055](../theory.d/THEORY-055.md), appraisal elicits emotion as action readiness | interpretive | stays Proposed | its rival [THEORY-057](../theory.d/THEORY-057.md) is live and the record has not chosen |
 | [THEORY-057](../theory.d/THEORY-057.md), emotion categories are not natural kinds | empirical | stays Proposed | its rival [THEORY-055](../theory.d/THEORY-055.md) is live |
 | [THEORY-101](../theory.d/THEORY-101.md), consciousness began as hedonic valence | interpretive | stays Proposed | the thesis is argued in Veit's book, unread; [NOTE-187](../notes.d/NOTE-187.md) reads only the reply |
@@ -122,6 +122,6 @@ cut) take a warrant once that pull request has merged.
   review of each line; the worklist's "Proposed readings no source of which
   is read in full" section stays as it is, and a section for read,
   argued-from, Proposed readings would list the next candidates.
-- It takes over the question [#895](https://github.com/dmarx/nucleation/issues/895) left open, whether [ADR-tmpxnntk](ADR-tmpxnntk.md) should
+- It takes over the question [#895](https://github.com/dmarx/nucleation/issues/895) left open, whether [ADR-158](ADR-158.md) should
   extend from terms to claims: under this decision a reading a held claim
   grounds on is held by the same test.

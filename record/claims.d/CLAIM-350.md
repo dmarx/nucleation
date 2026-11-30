@@ -52,7 +52,7 @@ summary: >-
   judgment, never whether the judgment is right. A21's probabilistic and
   causal versions are recorded in the body, not claimed.
 ---
-<!-- inactive-ok-file: CLAIM-tmp3i4vb — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1475 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-127 — Proposed; cited in the note of 2026-10-21, nothing here rests on it -->
 
 # CLAIM-350: Judgment preserved iff constant on fibres
@@ -173,7 +173,7 @@ McDermott and colleagues ([THEORY-2072](../theory.d/THEORY-2072.md), corroborate
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U8–A15, U10–A18
 
-A15 §3 and A18 §3 apply this result twice ([CLAIM-tmp3i4vb](CLAIM-tmp3i4vb.md), A's, demonstrated): an
+A15 §3 and A18 §3 apply this result twice ([CLAIM-1475](CLAIM-1475.md), A's, demonstrated): an
 observation map that records only departures from acceptable operation
 cannot tell a pleasant encounter from a neutral one inside the acceptable
 region, and a comparative appraisal that strictly orders two encounters of

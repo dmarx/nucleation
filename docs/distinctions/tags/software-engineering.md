@@ -6,8 +6,8 @@
 
 **Software engineering** — how software is specified, built, tested and changed — test oracles and metamorphic testing, verification against specifications, reflective and metaobject architectures, self-adaptive systems and models kept at run time, model-driven engineering and the coupled evolution of metamodels and their instances, and version control and change management; read for itself, not as ML practice, which belongs to the anthology (ADR-048); ontology and schema change as data organization stays with databases (ADR-097).
 
-0 of 6 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 11 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-009](../../../record/distinctions.d/DISTINCTION-009.md) | Quality assurance decides what is available; curation favours some of what is available | The owner's distinction, U5 of the exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28): the producer's filtering "I'd just call that QA. They're filtering what outputs are even available to the consumer class. Curation involves currying favor to a selection of the population of outputs that are available to be consumed." A9 §3 gives the formal criterion and the proofreader and critic, and makes it functional. It is the distinction [CLAIM-1532](../../../record/claims.d/CLAIM-1532.md) rests on, and the one A9 §9 uses for peer review, which "combines" the two ([CLAIM-1542](../../../record/claims.d/CLAIM-1542.md)). The wording is the filing's; adopting it is the owner's call. | Proposed |

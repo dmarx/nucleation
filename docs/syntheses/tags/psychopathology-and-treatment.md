@@ -6,8 +6,9 @@
 
 **Psychopathology and treatment** — what a mental disorder is and how psychological treatment changes it — medical models of illness (biomedical, biopsychosocial, network), the philosophy of psychiatry, functional and transdiagnostic accounts of psychopathology such as experiential avoidance and psychological flexibility, and psychotherapies and their mechanisms of change (ADR-021).
 
-1 of 127 SYNTHESIS documents. Back to the [full index](../README.md).
+2 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [SYNTHESIS-039](../../../record/syntheses.d/SYNTHESIS-039.md) | Stability of a regime does not entail viability | A part account of the will-organization line: the will paper's main result and what the record has built on it. [ARG-007](../../../record/arguments.d/ARG-007.md) concludes [CLAIM-099](../../../record/claims.d/CLAIM-099.md) from [CLAIM-079](../../../record/claims.d/CLAIM-079.md) and [CLAIM-025](../../../record/claims.d/CLAIM-025.md): effective action and the capacity to govern among regimes are different achievements, with Canguilhem as an interpretation and not a premise ([CLAIM-018](../../../record/claims.d/CLAIM-018.md)). On that separation rest the separation of access, authority and action ([CLAIM-349](../../../record/claims.d/CLAIM-349.md)), correction against maintained capacity ([CLAIM-422](../../../record/claims.d/CLAIM-422.md)), resolve ([CLAIM-344](../../../record/claims.d/CLAIM-344.md)) and robustness ([CLAIM-359](../../../record/claims.d/CLAIM-359.md)), and the Proposed accounts of release ([CLAIM-465](../../../record/claims.d/CLAIM-465.md)), governance-maintained anxiety ([CLAIM-446](../../../record/claims.d/CLAIM-446.md)) and self-maintaining protection ([CLAIM-445](../../../record/claims.d/CLAIM-445.md)). Seventeen Open questions are promotion conditions moved off its readings. The account adds nothing of its own; its standing is its components'. | Proposed |
+| [SYNTHESIS-133](../../../record/syntheses.d/SYNTHESIS-133.md) | Capture and addiction as precedence regimes |  | Proposed |

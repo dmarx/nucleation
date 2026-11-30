@@ -99,7 +99,7 @@ answers:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
-<!-- inactive-ok-file: CLAIM-tmp2bm64 CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1556 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 # CLAIM-277: Trust as a regularity of earned grants
 
 ## The claim
@@ -310,4 +310,4 @@ this claim's loop with the grant earned by compatibility rather than by
 being right; it is held here and in [CLAIM-404](CLAIM-404.md)'s interpretation–authority
 loop, and not filed again. A18 §10's governance fitness depending on
 prevalence and authority, G_i(x_t, W_t), would model it and is not built
-([CLAIM-tmp2bm64](CLAIM-tmp2bm64.md)). The selection it starts from is [CLAIM-tmpcf3pz](CLAIM-tmpcf3pz.md).
+([CLAIM-1556](CLAIM-1556.md)). The selection it starts from is [CLAIM-1559](CLAIM-1559.md).

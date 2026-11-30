@@ -59,7 +59,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1016 CLAIM-603 CLAIM-670 CLAIM-1221 CLAIM-1265 TERM-116 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
-<!-- inactive-ok-file: CLAIM-tmpmrtjn CLAIM-tmpcf3pz — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1565 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # LEAD-254: Index the resource-bounded constraint system's reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition
 
@@ -318,4 +318,4 @@ four predicates apart and says the affective account "principally
 contributes to affordability, activation and practical accessibility. It
 should not collapse normative permissibility into motivational costs",
 [CLAIM-1265](../claims.d/CLAIM-1265.md)'s safeguard. Affective cost as one of the resources is
-[CLAIM-tmpmrtjn](../claims.d/CLAIM-tmpmrtjn.md); what shrinks Q_i is [CLAIM-tmpcf3pz](../claims.d/CLAIM-tmpcf3pz.md)'s selection.
+[CLAIM-1565](../claims.d/CLAIM-1565.md); what shrinks Q_i is [CLAIM-1559](../claims.d/CLAIM-1559.md)'s selection.

@@ -34,7 +34,7 @@ history:
     Held at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29 and
     assents by merging. The source is read in full (NOTE-1110), no rival
     reading is on the record, nothing meets the defeat condition, and
-    CLAIM-433, CLAIM-437, CLAIM-438, CLAIM-tmpoj45s and CLAIM-tmpdfz1y
+    CLAIM-433, CLAIM-437, CLAIM-438, CLAIM-1566 and CLAIM-1480
     argue from it. Warrant empirical: the dissociations the review reports
     are experiments, graded strong in the rat (NOTE-1110, C1). The old
     promote_when, which asked for a primary study and an outside

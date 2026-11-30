@@ -4,7 +4,7 @@
 
 **Superseded** — no longer in force because something replaced it; the successor is named in the field, not the prose.
 
-11 of 191 TERM documents. Back to the [full index](../README.md).
+12 of 209 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -19,3 +19,4 @@
 | [TERM-032](../../../record/terms.d/TERM-032.md) | levels (latent hierarchy) | A73, answering U27: surface realization, conceptual structure, pragmatic operation and communicative configuration, z(u, c) = (z_lex, z_concept, z_act, z_social), with the relational configuration on top. Replaced at U28 by levels of observables. | Superseded — by [TERM-009](../../../record/terms.d/TERM-009.md) |
 | [TERM-035](../../../record/terms.d/TERM-035.md) | frame (delivery frame) | A12, after the owner's U7 correction: who is saying it, to whom, from what position, in what social context, with what attitude, split into interpretive, enunciative and performative frames. | Superseded — by [TERM-016](../../../record/terms.d/TERM-016.md) |
 | [TERM-053](../../../record/terms.d/TERM-053.md) v2 | endorsement | The owner's "vote" at U2, generalized at A5 §7 to an effective causal relation. Process i endorses process j in region x to the extent that an intervention of i raises j's chance of acquiring influence there. Opposition is negative endorsement. Attending to j's output, keeping it active, passing it resources and suppressing its rivals are all endorsement. The term is about authority among processes. It is not Frankfurt's identification with a desire. | Superseded — by [TERM-103](../../../record/terms.d/TERM-103.md), [TERM-101](../../../record/terms.d/TERM-101.md) |
+| [TERM-177](../../../record/terms.d/TERM-177.md) v3 | feed | The owner's, at U5 of the exchange "Hyper article interpretation" (2026-11-22): "A 'feed' as: "A 'view' (with a memory) over data."". The gloss after the semicolon is A11's: the view "determines what gets included, how it's organized, and how it's presented", and the memory "preserves what the view has seen, selected, rejected, annotated, or changed over time". Filed in the owner's voice; the gloss is A's (ChatGPT's, at A11 of the exchange "Hyper article interpretation"), and adopting either is the owner's call. | Superseded — by [TERM-197](../../../record/terms.d/TERM-197.md) |

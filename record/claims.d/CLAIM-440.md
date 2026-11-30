@@ -136,7 +136,7 @@ summary: >-
   read through Frijda's marks of control precedence, the kind of ordering
   fixed as one over the system's own states, and five consequences drawn.
 ---
-<!-- inactive-ok-file: CLAIM-tmpfn2fg — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1482 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 CASE-330 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
 <!-- inactive-ok-file: CLAIM-433 — Proposed; the reply filed with this batch, cited as open -->
@@ -497,10 +497,10 @@ organization runs ahead of or behind a reference course along the
 potential ordering. That answers A16's problem for goal-conduciveness
 valence only. For pleasantness, which [CLAIM-433](CLAIM-433.md) keeps apart, the record
 has no reference yet; A18 §7 proposes matched encounters independently
-assessed as neutral ([LEAD-tmp206ik](../leads.d/LEAD-tmp206ik.md)). The assistant's [CLAIM-tmpe612x](CLAIM-tmpe612x.md) shows that,
+assessed as neutral ([LEAD-323](../leads.d/LEAD-323.md)). The assistant's [CLAIM-1481](CLAIM-1481.md) shows that,
 with a neutral reference inside the acceptable region, any positive
 appraisal of an acceptable encounter already orders that region, as the
-owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the claim is unchanged.
+owner's [CLAIM-1482](CLAIM-1482.md) requires. A parallel, noted; the claim is unchanged.
 
 ## Note of 2026-11-29: what holds it back
 

@@ -4,7 +4,7 @@
 
 **cognition**.
 
-277 of 2430 NOTE documents. Back to the [full index](../README.md).
+280 of 2433 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -285,3 +285,6 @@
 | [NOTE-2406](../../../record/notes.d/NOTE-2406.md) | Zidda and colleagues 2025, read for whether people with PTSD sample context less than trauma-exposed controls | Twenty people with PTSD and twenty trauma-exposed controls freely viewed pictures in which a cue specific to their own trauma type was set in a neutral background, under EEG and eye tracking. Both groups looked at the cue first and equally fast; the PTSD group took longer to make a first fixation on the background, and later recognised rearranged cue–context pairs worse. The delay to the context, with the earliest visual potential, predicted that memory. Delayed first looks at an uninformative context under a trauma cue, against trauma-exposed controls: the nearest the literature found comes to the first half of [QUESTION-303](../../../record/questions.d/QUESTION-303.md), and it is not that design. The reading is [THEORY-2277](../../../record/theory.d/THEORY-2277.md). | Read |
 | [NOTE-2425](../../../record/notes.d/NOTE-2425.md) | Extraneous Cognitive Load in Large Language Models | A controlled benchmark of presentation effects on reasoning, an activation-based classifier of high against low presentation load, and a small steering result. The finding is robust and large; the cognitive-load interpretation is a label the paper does not test. | Read |
 | [NOTE-2428](../../../record/notes.d/NOTE-2428.md) | Will Generative Artificial Intelligence Chatbots Generate Delusions in Individuals Prone to Psychosis? | A two-page editorial. From an informal test of ChatGPT and by analogy with internet-related psychosis between humans, Østergaard argues that chatbots are likely to fuel delusions in people prone to psychosis, through dissonance about an interlocutor that seems a person and is known to be a program, and through the opacity of how it works. No data, no cases. | Read |
+| [NOTE-2431](../../../record/notes.d/NOTE-2431.md) | Self-Deception | Deweese-Boyd's survey of self-deception, divided between intentionalist and revisionist accounts. Deflationary accounts, chief among them Mele's, need no intention, but they need a motive: that is what separates self-deception from innocent error. | Read |
+| [NOTE-2432](../../../record/notes.d/NOTE-2432.md) | Delusion | Bortolotti's survey of clinical delusion, organised by the continuity thesis. It defends doxasticism and a difference of degree, not kind, from ordinary irrational belief, and it splits delusions by whether motivation has a role. | Read |
+| [NOTE-2433](../../../record/notes.d/NOTE-2433.md) | The Definition of Lying and Deception | Mahon's survey of definitions of lying, most of the entry, and of interpersonal deception. On deception, most hold it intentional and call the unintended case misleading; a minority, after Chisholm and Feehan, allow unintentional deception. | Read |

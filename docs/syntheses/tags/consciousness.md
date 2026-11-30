@@ -6,10 +6,10 @@
 
 **Consciousness** — experience and its theories — phenomenal consciousness, its measures and its attribution to animals or machines (group: philosophy).
 
-3 of 127 SYNTHESIS documents. Back to the [full index](../README.md).
+3 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [SYNTHESIS-019](../../../record/syntheses.d/SYNTHESIS-019.md) | Experience thesis: sufficiency still unstated |  | Proposed |
-| [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v2 | Organizational affect: three accounts on valence | The account of the organizational-affect line, over the accounts of its three parts: the potential account of valence and its tests ([SYNTHESIS-020](../../../record/syntheses.d/SYNTHESIS-020.md)), corporate affect and responsibility ([SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md)), and feeling and access ([SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md)). They meet at [CLAIM-440](../../../record/claims.d/CLAIM-440.md), which rests on [CLAIM-039](../../../record/claims.d/CLAIM-039.md) and on which [CLAIM-439](../../../record/claims.d/CLAIM-439.md) rests. No link between the parts that the record does not state passed [ADR-075](../../../record/decisions.d/ADR-075.md)'s test, so the account adds nothing of its own; its standing is its components'. | Proposed |
+| [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v3 | Organizational affect: seven parts on one root |  | Proposed |
 | [SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md) v2 | Being felt is held apart from being functional |  | Proposed |

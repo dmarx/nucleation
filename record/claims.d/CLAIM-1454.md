@@ -148,7 +148,7 @@ that "reminds us that self-maintaining interest is not inherently
 pathological". The claim says something narrower: under linear coupling
 support changes only timing, and a coupling weak at low competence gives
 [CLAIM-1310](CLAIM-1310.md)'s threshold. Nothing in it is about pathology. A's point stands
-on its own and is held in [CLAIM-tmprmqsf](CLAIM-tmprmqsf.md), the assistant's reading of A31's
+on its own and is held in [CLAIM-1513](CLAIM-1513.md), the assistant's reading of A31's
 reinforcement model: the fold that gives any self-reinforcing interest its
 hysteresis does not tell addiction from passion. A misapplication; no
 change.

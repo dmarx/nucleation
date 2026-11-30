@@ -28,7 +28,7 @@ history:
 - version: 4
   date: '2026-11-28'
   note: >-
-    Superseded by CLAIM-tmpb476o, which restates it in the owner's terms
+    Superseded by CLAIM-1572, which restates it in the owner's terms
     of U17 of the exchange "Explain Questions Answer Game" (2026-11-28): a
     feed is a cache, and what this claim described is a record. The
     content is unchanged; on U17 this wording, "a feed's memory is
@@ -66,9 +66,9 @@ summary: >-
 works:
 - hyperarticles
 superseded_by:
-- CLAIM-tmpb476o
+- CLAIM-1572
 ---
-<!-- inactive-ok-file: CLAIM-tmpb476o — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
+<!-- inactive-ok-file: CLAIM-1572 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
 <!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by the owner's feed (cache); this claim is itself superseded, by its restatement in the new terms -->
 <!-- inactive-ok-file: CLAIM-250 CLAIM-1321 — Proposed or Superseded; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
@@ -114,8 +114,8 @@ claim-1302 is describing. the main property of a feed is just its memory.
 maybe we could use the term "record" here". The owner's U14 had used "feed"
 for a cache of what a position has received, and A28 §1 first read this
 claim as describing a second function of one feed ("Feed as cache | Feed as
-memory"). U17 makes them two things: the feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) and the record
-([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)), bound by [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). On that reading this claim's
+memory"). U17 makes them two things: the feed ([TERM-197](../terms.d/TERM-197.md)) and the record
+([TERM-196](../terms.d/TERM-196.md)), bound by [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md). On that reading this claim's
 content survives as a claim about records, and A29 proposes the retitle
 "Curatorial records preserve the provenance of selection". Neither the title
 nor the status is changed here; restating the claim in the new term, and

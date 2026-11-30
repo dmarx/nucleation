@@ -69,7 +69,7 @@ summary: >-
   exactly what is unchecked. Four exits are named; the objection holds
   until one is shown.
 ---
-<!-- inactive-ok-file: CLAIM-tmpprff7 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1490 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: LIT-914 — Unavailable, unread; the flow literature, cited for the report this objection rests on and named as its weakest footing -->
 <!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 LIT-3072 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
 
@@ -181,7 +181,7 @@ which fits exit 1 without showing it.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U7–A13 §9
 
-A13 §9 sets flow against a gluttonous regime ([CLAIM-tmpprff7](CLAIM-tmpprff7.md), A's): both can be
+A13 §9 sets flow against a gluttonous regime ([CLAIM-1490](CLAIM-1490.md), A's): both can be
 prolonged, focused and pleasant, but in flow several concerns converge on
 one activity and in gluttony one concern dominates despite countervailing
 concerns, and "An adequate account of pleasantness should ideally explain

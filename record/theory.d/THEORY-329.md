@@ -144,7 +144,7 @@ which extends this entry and keeps its old condition.
 
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A28 §11
 
-<!-- inactive-ok-file: CLAIM-tmpwrata — Proposed or new; cited in the note of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-1518 — Proposed or new; cited in the note of 2026-11-28 -->
 
 A28 reads this result correctly ("It does not establish that anger causes
 virality or that falsity itself accounts for the differences") and uses it
@@ -152,5 +152,5 @@ as a candidate resharing function q_i(x) = Q_i(f(x)) for the feed model:
 "The study supplies candidate properties associated with differential
 recirculation, not measurements of readers' affective states." That keeps
 content sentiment, experienced emotion and readiness apart, as
-[CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md) requires. Named in [LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md)'s first stage. Background,
+[CLAIM-1518](../claims.d/CLAIM-1518.md) requires. Named in [LEAD-325](../leads.d/LEAD-325.md)'s first stage. Background,
 no change.

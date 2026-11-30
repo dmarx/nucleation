@@ -37,8 +37,8 @@ history:
     inventory into one argument. The exchange's empathy, sympathy and
     compassion turns (U7 to U10) gave the part organizational other-oriented
     affect and what a whole owes its parts; their entries are added
-    (TERM-tmplg5zc, TERM-tmpjays1, TERM-tmpy7ilr, CLAIM-tmpug2kj,
-    CLAIM-tmpvdk7o, CLAIM-tmpddker, CASE-tmpb2jhm, CLAIM-tmpa170k). The
+    (TERM-204, TERM-203, TERM-205, CLAIM-1551,
+    CLAIM-1552, CLAIM-1548, CASE-436, CLAIM-1547). The
     run of LEAD-101 that the note of 2026-11-25 described is integrated
     (CASE-405, CLAIM-1136, CLAIM-1169), as that note said a revision would
     do. The per-component list and the candidate links tested are dropped
@@ -71,21 +71,21 @@ integrates:
 - QUESTION-019
 - CASE-014
 - CASE-024
-- CLAIM-tmpug2kj
-- TERM-tmplg5zc
-- TERM-tmpjays1
-- TERM-tmpy7ilr
-- CLAIM-tmpvdk7o
-- CLAIM-tmpddker
-- CASE-tmpb2jhm
-- CLAIM-tmpa170k
+- CLAIM-1551
+- TERM-204
+- TERM-203
+- TERM-205
+- CLAIM-1552
+- CLAIM-1548
+- CASE-436
+- CLAIM-1547
 bears_on:
 - QUESTION-044
 - QUESTION-053
 - QUESTION-265
 - QUESTION-460
 ---
-<!-- inactive-ok-file: ADR-151 CASE-014 CASE-256 CASE-tmpb2jhm CLAIM-1136 CLAIM-1169 CLAIM-271 CLAIM-431 CLAIM-432 CLAIM-tmpa170k CLAIM-tmpddker CLAIM-tmpug2kj CLAIM-tmpvdk7o DISTINCTION-tmpjofn1 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpjays1 TERM-tmplg5zc TERM-tmpy7ilr THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ADR-151 CASE-014 CASE-256 CASE-436 CLAIM-1136 CLAIM-1169 CLAIM-271 CLAIM-431 CLAIM-432 CLAIM-1547 CLAIM-1548 CLAIM-1551 CLAIM-1552 DISTINCTION-010 QUESTION-015 QUESTION-019 SYNTHESIS-021 SYNTHESIS-092 SYNTHESIS-130 SYNTHESIS-131 TERM-203 TERM-204 TERM-205 THEORY-055 THEORY-057 THEORY-101 THEORY-125 THEORY-126 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-018: Corporations can bear affect without experience
 
@@ -110,7 +110,7 @@ Veit's identity of hedonic valence with a felt regulatory state
 ([THEORY-101](../theory.d/THEORY-101.md)), which no claim answers ([CLAIM-039](../claims.d/CLAIM-039.md), notes of 2026-10-12 to
 2026-11-06). What affect is, as a kind, is [QUESTION-544](../questions.d/QUESTION-544.md)'s question, and
 whose level an attribution names is the sibling part's
-([SYNTHESIS-tmpix86o](SYNTHESIS-tmpix86o.md)).
+([SYNTHESIS-131](SYNTHESIS-131.md)).
 
 **Remorse and threat.** On that thesis a corporation can be an agent, fit
 to be held responsible and a bearer of functional affect, and a harm it does
@@ -152,7 +152,7 @@ only members' convergence is open too ([QUESTION-053](../questions.d/QUESTION-05
 [THEORY-126](../theory.d/THEORY-126.md)), and the filing of 2026-11-28 gave it more answers than
 either, in the sibling parts: composite affect that is not the aggregate,
 complementary local affects, a collective taste kept by an apparatus
-([SYNTHESIS-tmpix86o](SYNTHESIS-tmpix86o.md), [SYNTHESIS-tmp8lqlr](SYNTHESIS-tmp8lqlr.md); [QUESTION-053](../questions.d/QUESTION-053.md), notes of
+([SYNTHESIS-131](SYNTHESIS-131.md), [SYNTHESIS-130](SYNTHESIS-130.md); [QUESTION-053](../questions.d/QUESTION-053.md), notes of
 2026-11-28).
 
 **Affect toward others.** The owner asked for organizational accounts of
@@ -161,16 +161,16 @@ parts. A's answer separates three relations of one perspective to another:
 legibility of its condition, concern for it, and mobilization on its
 behalf, which come apart, so that an organization can read its
 constituents' distress exactly and not care, or care and be unable to act
-([CLAIM-tmpug2kj](../claims.d/CLAIM-tmpug2kj.md)). Organizational empathy is the first, reconstructing the
+([CLAIM-1551](../claims.d/CLAIM-1551.md)). Organizational empathy is the first, reconstructing the
 significance a circumstance has within another perspective without making
-it one's own ([TERM-tmplg5zc](../terms.d/TERM-tmplg5zc.md)); organizational compassion is readiness toward
-relieving another perspective's suffering ([TERM-tmpjays1](../terms.d/TERM-tmpjays1.md)), and A's
+it one's own ([TERM-204](../terms.d/TERM-204.md)); organizational compassion is readiness toward
+relieving another perspective's suffering ([TERM-203](../terms.d/TERM-203.md)), and A's
 institutionalized care can persist when no member presently feels
 compassion ([CLAIM-432](../claims.d/CLAIM-432.md), note of 2026-11-28). Its counterfeit is self-oriented regulation of
 another's distress, readiness to end the disturbing signal, issuing in
-silencing or withdrawal ([TERM-tmpy7ilr](../terms.d/TERM-tmpy7ilr.md)), and the two are told apart only
+silencing or withdrawal ([TERM-205](../terms.d/TERM-205.md)), and the two are told apart only
 where ending the signal and relieving its source can be achieved
-separately ([DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md)). A's four organizations facing employee
+separately ([DISTINCTION-010](../distinctions.d/DISTINCTION-010.md)). A's four organizations facing employee
 distress, the third addressing it only when productivity falls, carry
 [CLAIM-432](../claims.d/CLAIM-432.md)'s profile from harm to others to constituents' well-being, and
 whether the third can be told from the fourth is [CLAIM-431](../claims.d/CLAIM-431.md)'s challenge
@@ -179,24 +179,24 @@ a preference between acts equal on the organization's performance
 objectives, separates concern from prudence only if what is held equal
 includes everything installed concern serves, which is [CLAIM-1169](../claims.d/CLAIM-1169.md)'s
 condition, and the lead that files it carries that condition
-([LEAD-tmp4rwtn](../leads.d/LEAD-tmp4rwtn.md); [CLAIM-431](../claims.d/CLAIM-431.md), note of 2026-11-28). Within one person, on the
+([LEAD-329](../leads.d/LEAD-329.md); [CLAIM-431](../claims.d/CLAIM-431.md), note of 2026-11-28). Within one person, on the
 composite-self hypothesis the record argues for, self-compassion reads as a
 regime of cross-level regulation, in which a constituent's condition is
 significant without having to justify itself by the composite's objectives
-([CLAIM-tmpa170k](../claims.d/CLAIM-tmpa170k.md), supposed).
+([CLAIM-1547](../claims.d/CLAIM-1547.md), supposed).
 
 **Care, authority and obligation.** Concern for a constituent and the
 constituent's authority vary independently, so an organization can be
 benevolent and paternalistic at once, and compassion cannot substitute for
-justice or self-governance ([CLAIM-tmpvdk7o](../claims.d/CLAIM-tmpvdk7o.md)). A's closing generalizes:
+justice or self-governance ([CLAIM-1552](../claims.d/CLAIM-1552.md)). A's closing generalizes:
 constitutive, affective and normative integration of a part into a whole
 come apart, so a whole can be constituted by parts whose concerns it
 disregards, care for parts while denying them autonomy, and owe
 obligations to parts whose welfare does not figure in its motivational
-organization ([CLAIM-tmpddker](../claims.d/CLAIM-tmpddker.md), bearing on [QUESTION-460](../questions.d/QUESTION-460.md) and [QUESTION-461](../questions.d/QUESTION-461.md)).
+organization ([CLAIM-1548](../claims.d/CLAIM-1548.md), bearing on [QUESTION-460](../questions.d/QUESTION-460.md) and [QUESTION-461](../questions.d/QUESTION-461.md)).
 Its third separation, obligation independent of concern, is stated by no
 held entry and was admitted by a separating case, members and non-members
-cared for and not ([CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md), extending [CASE-256](../cases.d/CASE-256.md)). What a whole owes
+cared for and not ([CASE-436](../cases.d/CASE-436.md), extending [CASE-256](../cases.d/CASE-256.md)). What a whole owes
 its parts is [QUESTION-460](../questions.d/QUESTION-460.md), in the dependence-and-domination line, whose
 part on it is [SYNTHESIS-092](SYNTHESIS-092.md).
 
@@ -213,7 +213,7 @@ The part rests at its root on [CLAIM-039](../claims.d/CLAIM-039.md), Proposed an
 unanswered objection, and so does everything the exchange added, which
 assumes functional affect. The test of remorse against prudence is now
 sharper and still unrun in the form that would separate them. The
-exchange's entries are A's, Proposed and interpretive except [CASE-tmpb2jhm](../cases.d/CASE-tmpb2jhm.md),
+exchange's entries are A's, Proposed and interpretive except [CASE-436](../cases.d/CASE-436.md),
 a stipulated case; the owner's turns asked for them and did not adopt
 them. A did not cite [CLAIM-432](../claims.d/CLAIM-432.md) or [CLAIM-431](../claims.d/CLAIM-431.md), and the record's notes are
 what connect A's compassion to them.
@@ -225,7 +225,7 @@ what connect A's compassion to them.
   condition on A's test of concern as well.
 - **A case where convergence holds and integration fails, or the reverse**
   ([QUESTION-053](../questions.d/QUESTION-053.md)). The filing's cases are designs and stipulations.
-- **Whether [DISTINCTION-tmpjofn1](../distinctions.d/DISTINCTION-tmpjofn1.md) reads [CASE-151](../cases.d/CASE-151.md).** A bank that filtered
+- **Whether [DISTINCTION-010](../distinctions.d/DISTINCTION-010.md) reads [CASE-151](../cases.d/CASE-151.md).** A bank that filtered
   signals of harm before the board ended the signal without relieving its
   source; no entry reads Wells Fargo as self-oriented regulation of
   distress.

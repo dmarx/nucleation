@@ -335,6 +335,6 @@ counterfactual baseline. No change of status or title.
 
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
-<!-- inactive-ok-file: CLAIM-tmp0978f CLAIM-tmpx4v58 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1544 CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
-A16 §5 (ChatGPT) cites this claim accurately and sets it in a control-theoretic table, observability, controllability, correctability and self-governance, "not equivalent achievements": "An organization may possess considerable power to intervene in its constituents' conditions while possessing very poor knowledge of those conditions." What it adds is the sensor point, that an organization's reporters change their willingness to report with how earlier reports were treated, filed as [CLAIM-tmp0978f](CLAIM-tmp0978f.md) and [CLAIM-tmpx4v58](CLAIM-tmpx4v58.md). An application. The reading is the assistant's (Claude, in this session). No status change.
+A16 §5 (ChatGPT) cites this claim accurately and sets it in a control-theoretic table, observability, controllability, correctability and self-governance, "not equivalent achievements": "An organization may possess considerable power to intervene in its constituents' conditions while possessing very poor knowledge of those conditions." What it adds is the sensor point, that an organization's reporters change their willingness to report with how earlier reports were treated, filed as [CLAIM-1544](CLAIM-1544.md) and [CLAIM-1553](CLAIM-1553.md). An application. The reading is the assistant's (Claude, in this session). No status change.

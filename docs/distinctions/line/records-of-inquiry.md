@@ -6,8 +6,8 @@
 
 **What a record of inquiry keeps** — what a record of a developing argument or inquiry can secure through revision — traceable change, accountability structure, decision sufficiency — and what keeping it buys beyond current conclusions; split from nucleating-argument (ADR-082).
 
-0 of 6 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 11 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-007](../../../record/distinctions.d/DISTINCTION-007.md) v2 | A feed manages availability; a record keeps persistence and provenance | The owner's distinction, at U17 of the exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28): a feed "is just a cache" whose main property is its memory, and the structure [CLAIM-1302](../../../record/claims.d/CLAIM-1302.md) describes needs a term of its own, "record". The criterion and the slogan are A29's ("Feeds allow the past to condition the future. Records can allow the organization to interrogate how the past came to condition the future."), and the separating pair is A28 §1's. Filed in the owner's voice; the elaboration is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call. | Proposed |

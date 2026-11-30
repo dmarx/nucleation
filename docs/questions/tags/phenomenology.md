@@ -6,8 +6,8 @@
 
 **Phenomenology** — the first-person description of experience as a method — the philosophical tradition (Husserl, Heidegger, Merleau-Ponty), its use in the sciences of mind, and the theories that take their data from it (group: philosophy; ADR-016).
 
-0 of 552 QUESTION documents. Back to the [full index](../README.md).
+1 of 560 QUESTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [QUESTION-559](../../../record/questions.d/QUESTION-559.md) | What is it for a state to be felt | The owner's, 2026-11-29, in review of the executive summary of the organizational-affect line (dmarx/nucleation#892): "implicit in this question is another question: what even is phenomenal experience? what does it mean for something to be 'felt'? These are QUESTIONs ... we should already have documented on the record and should be citable." The record holds a functional sense of "felt" ([CLAIM-439](../../../record/claims.d/CLAIM-439.md)), a term listing consciousness's senses ([TERM-082](../../../record/terms.d/TERM-082.md)), and questions that use the notion ([QUESTION-059](../../../record/questions.d/QUESTION-059.md), [QUESTION-046](../../../record/questions.d/QUESTION-046.md), [QUESTION-254](../../../record/questions.d/QUESTION-254.md)). It did not hold the question of what being felt is, which those presuppose. Filed in the owner's voice. | Open |

@@ -6,8 +6,8 @@
 
 **Network science** — the structure and dynamics of networks — dimension, curvature and Ricci flow, community detection, consensus and synchronization.
 
-0 of 127 SYNTHESIS documents. Back to the [full index](../README.md).
+1 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [SYNTHESIS-130](../../../record/syntheses.d/SYNTHESIS-130.md) | Curation is affective communication in feeds |  | Proposed |
