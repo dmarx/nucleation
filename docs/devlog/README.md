@@ -6,6 +6,8 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [November 2026](2026-11.md)
 
+- [30 Nov 01:19 — A new view needs its docs/README.md index entry, and only main's lint says so](2026-11.md#a-new-view-needs-its-docsreadmemd-index-entry-and-only-mains-lint-says-so)
+- [29 Nov 20:47 — Readings stayed Proposed because status carried evidential strength, which claims had already split off as warrant](2026-11.md#readings-stayed-proposed-because-status-carried-evidential-strength-which-claims-had-already-split-off-as-warrant)
 - [29 Nov 19:05 — The owner's rule: objects a pull request finds it needs are filed in that pull request](2026-11.md#the-owners-rule-objects-a-pull-request-finds-it-needs-are-filed-in-that-pull-request)
 - [28 Nov 21:53 — Filing exchanges whose assistant read main: its codes are concrete where staging's are still temporary](2026-11.md#filing-exchanges-whose-assistant-read-main-its-codes-are-concrete-where-stagings-are-still-temporary)
 - [28 Nov 01:42 — Turning off social cards cut the site build from 1,709 s to 754 s; what is left is staging and parsing, in thirds](2026-11.md#turning-off-social-cards-cut-the-site-build-from-1709-s-to-754-s-what-is-left-is-staging-and-parsing-in-thirds)
@@ -50,8 +52,8 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-41 entries across 1 book, newest first.
+43 entries across 1 book, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-11](2026-11.md) | 41 | 2026-11-21 | 2026-11-29 |
+| [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

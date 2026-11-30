@@ -5,11 +5,11 @@
 
 `Proposed` and `Deferred` both describe an open question. Neither says *since when*, and that is the signal: a decision proposed last week is pending; the same one a year later was either overdue or settled in code and never written back.
 
-**3419 document(s) awaiting a decision, 42 undated.**
+**3417 document(s) awaiting a decision, 42 undated.**
 
 ## LITs
 
-282 of the 3419.
+282 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -275,9 +275,9 @@
 | 2026-11-27 | Deferred | [LIT-3275](../../record/literature.d/LIT-3275.md) | 0 | 1 | 0 | Internet-related psychosis - a sign of the times |
 | 2026-11-28 | Deferred | [LIT-3322](../../record/literature.d/LIT-3322.md) | 0 | 4 | 0 | Ultra-processed diets cause excess calorie intake and weight gain: an inpatient randomized controlled trial of ad libitum food intake |
 | 2026-11-28 | Deferred | [LIT-3323](../../record/literature.d/LIT-3323.md) | 0 | 4 | 0 | Hyper-palatable foods: development of a quantitative definition and application to the US Food System Database |
+| 2026-11-28 | Deferred | [LIT-3326](../../record/literature.d/LIT-3326.md) | 0 | 4 | 0 | The Incentive-Sensitization Theory of Addiction 30 Years On |
 | 2026-11-28 | Deferred | [LIT-3324](../../record/literature.d/LIT-3324.md) | 0 | 3 | 0 | Ad libitum meal energy intake is positively influenced by energy density, eating rate and hyper-palatable food across four dietary patterns |
 | 2026-11-28 | Deferred | [LIT-3325](../../record/literature.d/LIT-3325.md) | 0 | 3 | 0 | Supra-additive effects of combining fat and carbohydrate on food reward |
-| 2026-11-28 | Deferred | [LIT-3326](../../record/literature.d/LIT-3326.md) | 0 | 3 | 0 | The Incentive-Sensitization Theory of Addiction 30 Years On |
 | 2026-11-28 | Deferred | [LIT-3336](../../record/literature.d/LIT-3336.md) | 0 | 2 | 0 | Voice Echoes: A Critical Review and Future Research Agenda on the Consequences of Employee Voice for Voicers, their Co-workers, and Managers |
 | 2026-11-28 | Deferred | [LIT-3337](../../record/literature.d/LIT-3337.md) | 0 | 2 | 0 | Empathy and compassion |
 | 2026-11-28 | Deferred | [LIT-3349](../../record/literature.d/LIT-3349.md) | 0 | 2 | 0 | Private Truths, Public Lies: The Social Consequences of Preference Falsification |
@@ -298,12 +298,12 @@
 
 ## THEORYs
 
-1386 of the 3419.
+1384 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
 | 2026-10-14 | Proposed | [THEORY-258](../../record/theory.d/THEORY-258.md) | 24 | 18 | 5 | Feedback optimization targets vulnerable users |
-| 2026-10-03 | Proposed | [THEORY-055](../../record/theory.d/THEORY-055.md) | 23 | 93 | 17 | Appraisal elicits emotion as action readiness |
+| 2026-10-03 | Proposed | [THEORY-055](../../record/theory.d/THEORY-055.md) | 23 | 96 | 19 | Appraisal elicits emotion as action readiness |
 | 2026-10-14 | Proposed | [THEORY-279](../../record/theory.d/THEORY-279.md) | 23 | 18 | 5 | Networks learn low-order statistics first |
 | 2026-10-20 | Proposed | [THEORY-759](../../record/theory.d/THEORY-759.md) | 23 | 11 | 1 | Network fits low frequencies first regardless |
 | 2026-10-20 | Proposed | [THEORY-794](../../record/theory.d/THEORY-794.md) | 23 | 5 | 1 | Compositional generalization needs diverse combos |
@@ -311,10 +311,8 @@
 | 2026-10-16 | Proposed | [THEORY-662](../../record/theory.d/THEORY-662.md) | 22 | 30 | 7 | Fluency is inferred processing precision |
 | 2026-10-16 | Proposed | [THEORY-470](../../record/theory.d/THEORY-470.md) | 22 | 20 | 1 | Enshittification follows weakened constraints |
 | 2026-10-03 | Proposed | [THEORY-052](../../record/theory.d/THEORY-052.md) | 17 | 69 | 5 | Need frustration is transdiagnostic |
-| 2026-10-23 | Proposed | [THEORY-893](../../record/theory.d/THEORY-893.md) | 17 | 41 | 4 | Wanting can rise without liking |
 | 2026-11-03 | Proposed | [THEORY-1319](../../record/theory.d/THEORY-1319.md) | 17 | 4 | 0 | Extrinsic attainment adds no well-being |
 | 2026-11-27 | Proposed | [THEORY-2316](../../record/theory.d/THEORY-2316.md) | 17 | 10 | 2 | Presentation alone costs language models accuracy, and activations tell which presentation it was |
-| 2026-10-23 | Proposed | [THEORY-895](../../record/theory.d/THEORY-895.md) | 15 | 28 | 14 | Drugs sensitize wanting, not liking |
 | 2026-10-30 | Proposed | [THEORY-1240](../../record/theory.d/THEORY-1240.md) | 14 | 3 | 1 | Chat models follow narrative, not fixed truth |
 | 2026-10-14 | Proposed | [THEORY-235](../../record/theory.d/THEORY-235.md) | 13 | 31 | 2 | Covert exploitation always harms autonomy |
 | 2026-10-14 | Proposed | [THEORY-225](../../record/theory.d/THEORY-225.md) | 13 | 19 | 1 | No single mechanism defines manipulation |
@@ -459,7 +457,7 @@
 | undated | Proposed | [THEORY-1943](../../record/theory.d/THEORY-1943.md) | 2 | 5 | 0 | Coercive control is unfreedom, not violence |
 | 2026-09-30 | Proposed | [THEORY-023](../../record/theory.d/THEORY-023.md) | 1 | 161 | 4 | Evidence cannot settle AI consciousness |
 | 2026-10-03 | Proposed | [THEORY-056](../../record/theory.d/THEORY-056.md) | 1 | 105 | 7 | Regulation is not separate from emotion generation |
-| 2026-10-03 | Proposed | [THEORY-101](../../record/theory.d/THEORY-101.md) | 1 | 90 | 19 | Consciousness began as hedonic valence |
+| 2026-10-03 | Proposed | [THEORY-101](../../record/theory.d/THEORY-101.md) | 1 | 91 | 20 | Consciousness began as hedonic valence |
 | 2026-10-03 | Proposed | [THEORY-064](../../record/theory.d/THEORY-064.md) | 1 | 61 | 1 | Self is an unrecognised self-model's content |
 | 2026-10-03 | Proposed | [THEORY-090](../../record/theory.d/THEORY-090.md) | 1 | 38 | 2 | Basic affective consciousness is subcortical |
 | 2026-10-03 | Proposed | [THEORY-050](../../record/theory.d/THEORY-050.md) | 1 | 37 | 2 | Psychological inflexibility is transdiagnostic |
@@ -618,8 +616,8 @@
 | 2026-10-03 | Proposed | [THEORY-072](../../record/theory.d/THEORY-072.md) | 0 | 104 | 6 | Organisms differ from flames by differentiation |
 | 2026-10-03 | Proposed | [THEORY-045](../../record/theory.d/THEORY-045.md) | 0 | 92 | 2 | Felt affect is experience of the regulatory state |
 | 2026-10-03 | Proposed | [THEORY-071](../../record/theory.d/THEORY-071.md) | 0 | 83 | 6 | Individuality alone is not agency |
+| 2026-10-03 | Proposed | [THEORY-057](../../record/theory.d/THEORY-057.md) | 0 | 61 | 17 | Emotion categories are not natural kinds |
 | 2026-10-03 | Proposed | [THEORY-107](../../record/theory.d/THEORY-107.md) | 0 | 60 | 2 | Merging loses accuracy through interference |
-| 2026-10-03 | Proposed | [THEORY-057](../../record/theory.d/THEORY-057.md) | 0 | 57 | 15 | Emotion categories are not natural kinds |
 | 2026-10-03 | Proposed | [THEORY-063](../../record/theory.d/THEORY-063.md) | 0 | 54 | 6 | Unity of experience needs no self-model |
 | 2026-10-03 | Proposed | [THEORY-058](../../record/theory.d/THEORY-058.md) | 0 | 47 | 5 | Disorders are causal loops, not latent causes |
 | 2026-10-03 | Proposed | [THEORY-096](../../record/theory.d/THEORY-096.md) | 0 | 36 | 10 | Consciousness is global neuronal ignition |
@@ -1691,7 +1689,7 @@
 
 ## ADRs
 
-25 of the 3419.
+26 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1715,15 +1713,16 @@
 | 2026-11-25 | Proposed | [ADR-146](../../record/decisions.d/ADR-146.md) | 0 | 19 | 13 | The fifteen scopes of the hyperarticle atlas are documented as lines: ten map to lines the record has, and four new lines are added for the organization of perspective, self-correction, governing possibility and scholarly publishing |
 | 2026-11-26 | Proposed | [ADR-152](../../record/decisions.d/ADR-152.md) | 0 | 11 | 11 | A work organizational-origins-of-misalignment is added for the manuscript ChatGPT proposed from the owner's U4 in the exchange Alignment consequences brainstorm: a claim is a member when its outline states the claim's proposition or uses it as a step |
 | 2026-11-26 | Proposed | [ADR-153](../../record/decisions.d/ADR-153.md) | 0 | 5 | 2 | The record keeps distinctions as DISTINCTIONs, which bind two or more TERMs or CLAIMs by what separates them in theory and the observation that tells them apart, and a TERM characterizes one concept |
+| 2026-11-29 | Proposed | [ADR-161](../../record/decisions.d/ADR-161.md) | 0 | 14 | 14 | Readings carry a warrant, and are held by the test claims are held by |
+| 2026-11-29 | Proposed | [ADR-158](../../record/decisions.d/ADR-158.md) | 0 | 7 | 7 | A reading an adopted term takes its sense from is held |
 | 2026-11-29 | Proposed | [ADR-160](../../record/decisions.d/ADR-160.md) | 0 | 7 | 0 | The assistant supplies the outside frame |
-| 2026-11-29 | Proposed | [ADR-158](../../record/decisions.d/ADR-158.md) | 0 | 6 | 6 | A reading an adopted term takes its sense from is held |
 | 2026-11-29 | Proposed | [ADR-159](../../record/decisions.d/ADR-159.md) | 0 | 4 | 0 | No expressed amazement, and no congratulation |
 | 2026-11-29 | Proposed | [ADR-156](../../record/decisions.d/ADR-156.md) | 0 | 2 | 0 | Executive summaries |
-| 2026-11-29 | Proposed | [ADR-157](../../record/decisions.d/ADR-157.md) | 0 | 1 | 0 | A style guide generated from the decisions tagged style |
+| 2026-11-29 | Proposed | [ADR-157](../../record/decisions.d/ADR-157.md) | 0 | 2 | 1 | A style guide generated from the decisions tagged style |
 
 ## QUESTIONs
 
-6 of the 3419.
+6 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1736,7 +1735,7 @@
 
 ## CLAIMs
 
-1054 of the 3419.
+1053 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -1762,7 +1761,7 @@
 | 2026-11-27 | Proposed | [CLAIM-1387](../../record/claims.d/CLAIM-1387.md) | 13 | 6 | 0 | Sycophancy is imitated in pretraining and selected for in post-training |
 | 2026-10-09 | Proposed | [CLAIM-090](../../record/claims.d/CLAIM-090.md) | 12 | 45 | 2 | Stable endpoints can be far from the ancestor |
 | 2026-10-11 | Proposed | [CLAIM-178](../../record/claims.d/CLAIM-178.md) | 12 | 42 | 11 | A manuscript is a view over the argument |
-| 2026-10-23 | Proposed | [CLAIM-437](../../record/claims.d/CLAIM-437.md) | 12 | 87 | 21 | Wanting and liking are perspective-relative |
+| 2026-10-23 | Proposed | [CLAIM-437](../../record/claims.d/CLAIM-437.md) | 12 | 92 | 26 | Wanting and liking are perspective-relative |
 | 2026-11-27 | Proposed | [CLAIM-1358](../../record/claims.d/CLAIM-1358.md) | 12 | 8 | 0 | Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart |
 | 2026-10-11 | Proposed | [CLAIM-182](../../record/claims.d/CLAIM-182.md) | 11 | 83 | 4 | Addressability, not storage, anchors |
 | 2026-11-27 | Proposed | [CLAIM-1446](../../record/claims.d/CLAIM-1446.md) | 11 | 14 | 0 | Sycophancy is optimization of the feelings by which raters approve |
@@ -1939,7 +1938,6 @@
 | 2026-10-22 | Proposed | [CLAIM-415](../../record/claims.d/CLAIM-415.md) | 1 | 83 | 4 | Organized by a judgement no collective holds |
 | 2026-10-22 | Proposed | [CLAIM-423](../../record/claims.d/CLAIM-423.md) | 1 | 62 | 3 | Political timescales are not merely nested |
 | 2026-10-23 | Proposed | [CLAIM-431](../../record/claims.d/CLAIM-431.md) | 1 | 67 | 2 | Corporate remorse cannot be told from prudence |
-| 2026-10-23 | Proposed | [CLAIM-438](../../record/claims.d/CLAIM-438.md) | 1 | 64 | 7 | The potential tracks wanting, not liking |
 | 2026-10-27 | Proposed | [CLAIM-476](../../record/claims.d/CLAIM-476.md) | 1 | 66 | 22 | Luria constitutes its record's objects |
 | 2026-10-28 | Proposed | [CLAIM-486](../../record/claims.d/CLAIM-486.md) | 1 | 40 | 1 | Communicative act survives a changed proposition |
 | 2026-10-31 | Proposed | [CLAIM-527](../../record/claims.d/CLAIM-527.md) | 1 | 23 | 4 | Viable reach, valence and emotion are three |
@@ -2144,11 +2142,11 @@
 | 2026-10-23 | Proposed | [CLAIM-432](../../record/claims.d/CLAIM-432.md) | 0 | 107 | 8 | A corporation can lack remorse functionally |
 | 2026-10-23 | Proposed | [CLAIM-439](../../record/claims.d/CLAIM-439.md) | 0 | 98 | 17 | Valence is felt when the system models it |
 | 2026-10-23 | Proposed | [CLAIM-441](../../record/claims.d/CLAIM-441.md) | 0 | 65 | 12 | Flow tells against no-contest, no-valence |
+| 2026-10-23 | Proposed | [CLAIM-433](../../record/claims.d/CLAIM-433.md) | 0 | 48 | 13 | The potential account is goal-conduciveness |
 | 2026-10-23 | Proposed | [CLAIM-435](../../record/claims.d/CLAIM-435.md) | 0 | 47 | 9 | Common currency and override as two regimes |
-| 2026-10-23 | Proposed | [CLAIM-433](../../record/claims.d/CLAIM-433.md) | 0 | 45 | 10 | The potential account is goal-conduciveness |
 | 2026-10-23 | Proposed | [CLAIM-442](../../record/claims.d/CLAIM-442.md) | 0 | 43 | 4 | Emotion claims precedence; valence is granted |
 | 2026-10-23 | Proposed | [CLAIM-426](../../record/claims.d/CLAIM-426.md) | 0 | 42 | 0 | Self-fulfilling judgements: visibility is evidence |
-| 2026-10-23 | Proposed | [CLAIM-447](../../record/claims.d/CLAIM-447.md) | 0 | 19 | 6 | Model-based wanting ranks predicted futures |
+| 2026-10-23 | Proposed | [CLAIM-447](../../record/claims.d/CLAIM-447.md) | 0 | 21 | 8 | Model-based wanting ranks predicted futures |
 | 2026-10-27 | Proposed | [CLAIM-468](../../record/claims.d/CLAIM-468.md) | 0 | 29 | 12 | Valence intensity need not be potential strength |
 | 2026-10-27 | Proposed | [CLAIM-484](../../record/claims.d/CLAIM-484.md) | 0 | 29 | 3 | Internal conflict as precedence–authority gap |
 | 2026-10-27 | Proposed | [CLAIM-472](../../record/claims.d/CLAIM-472.md) | 0 | 26 | 3 | Apparatus choice is evaluable, not just verifiable |
@@ -2698,19 +2696,19 @@
 | 2026-11-27 | Proposed | [CLAIM-1452](../../record/claims.d/CLAIM-1452.md) | 0 | 1 | 0 | The path from sycophancy to subterfuge is the three-stage pathology of optimization |
 | 2026-11-27 | Proposed | [CLAIM-1457](../../record/claims.d/CLAIM-1457.md) | 0 | 1 | 0 | A shortcut is harmless within its training family and pathological in the jurisdiction it is granted |
 | 2026-11-27 | Proposed | [CLAIM-1417](../../record/claims.d/CLAIM-1417.md) | 0 | 0 | 0 | The expertise reversal effect is a legibility ordering that holds only per observer |
-| 2026-11-28 | Proposed | [CLAIM-1566](../../record/claims.d/CLAIM-1566.md) | 0 | 20 | 0 | Behavioral addiction is an affective regime that reproduces the conditions of its own precedence |
+| 2026-11-28 | Proposed | [CLAIM-1566](../../record/claims.d/CLAIM-1566.md) | 0 | 24 | 3 | Behavioral addiction is an affective regime that reproduces the conditions of its own precedence |
 | 2026-11-28 | Proposed | [CLAIM-1546](../../record/claims.d/CLAIM-1546.md) | 0 | 18 | 0 | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
 | 2026-11-28 | Proposed | [CLAIM-1549](../../record/claims.d/CLAIM-1549.md) | 0 | 15 | 0 | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
 | 2026-11-28 | Proposed | [CLAIM-1553](../../record/claims.d/CLAIM-1553.md) | 0 | 15 | 0 | A response's effect on the problem reported and its effect on future reporting are separate |
 | 2026-11-28 | Proposed | [CLAIM-1561](../../record/claims.d/CLAIM-1561.md) | 0 | 15 | 0 | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
 | 2026-11-28 | Proposed | [CLAIM-1567](../../record/claims.d/CLAIM-1567.md) | 0 | 15 | 0 | An activity can make itself indispensable by producing the demand it relieves |
 | 2026-11-28 | Proposed | [CLAIM-1482](../../record/claims.d/CLAIM-1482.md) | 0 | 12 | 0 | Forming a positive appraisal takes the capacity to impose a partial ordering |
+| 2026-11-28 | Proposed | [CLAIM-1480](../../record/claims.d/CLAIM-1480.md) | 0 | 11 | 2 | Pursuit just after consuming measures net motivational change, not pleasantness |
 | 2026-11-28 | Proposed | [CLAIM-1548](../../record/claims.d/CLAIM-1548.md) | 0 | 11 | 0 | Constitutive, affective and normative integration of a part into a whole come apart |
 | 2026-11-28 | Proposed | [CLAIM-1551](../../record/claims.d/CLAIM-1551.md) | 0 | 11 | 0 | Legibility of another perspective, concern for it and mobilization on its behalf come apart |
 | 2026-11-28 | Proposed | [CLAIM-1485](../../record/claims.d/CLAIM-1485.md) | 0 | 10 | 0 | Generative abundance turns evaluation into assurance, and production follows |
 | 2026-11-28 | Proposed | [CLAIM-1487](../../record/claims.d/CLAIM-1487.md) | 0 | 10 | 0 | Pleasantness is the pull to pursue again just after consuming |
 | 2026-11-28 | Proposed | [CLAIM-1470](../../record/claims.d/CLAIM-1470.md) | 0 | 9 | 2 | Attributing affect at a level takes three conditions |
-| 2026-11-28 | Proposed | [CLAIM-1480](../../record/claims.d/CLAIM-1480.md) | 0 | 9 | 0 | Pursuit just after consuming measures net motivational change, not pleasantness |
 | 2026-11-28 | Proposed | [CLAIM-1558](../../record/claims.d/CLAIM-1558.md) | 0 | 9 | 0 | Displaced corrective burdens can deplete the capacity by which a whole corrects itself |
 | 2026-11-28 | Proposed | [CLAIM-1573](../../record/claims.d/CLAIM-1573.md) | 0 | 9 | 0 | Only judgements need keeping in a feed's record |
 | 2026-11-28 | Proposed | [CLAIM-1467](../../record/claims.d/CLAIM-1467.md) | 0 | 8 | 0 | Composite affect is not the aggregate of constituent affect |
@@ -2797,7 +2795,7 @@
 
 ## CASEs
 
-221 of the 3419.
+221 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3025,7 +3023,7 @@
 
 ## TERMs
 
-108 of the 3419.
+108 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3140,7 +3138,7 @@
 
 ## ARGs
 
-203 of the 3419.
+203 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3350,7 +3348,7 @@
 
 ## DISTINCTIONs
 
-11 of the 3419.
+11 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3368,7 +3366,7 @@
 
 ## SYNTHESISs
 
-122 of the 3419.
+122 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|
@@ -3497,7 +3495,7 @@
 
 ## EXECs
 
-1 of the 3419.
+1 of the 3417.
 
 | Open since | Status | Code | Relied on | Cited | Unack. | Title |
 |---|---|---|--:|--:|--:|---|

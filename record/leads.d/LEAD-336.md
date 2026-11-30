@@ -1,5 +1,8 @@
 ---
+number: 336
 status: Open
+formerly:
+- LEAD-tmpn5932
 title: 'Read a primary wanting-liking dissociation study and an outside replication'
 version: 1
 stage: specified
@@ -18,7 +21,7 @@ advances:
 - THEORY-895
 summary: >-
   The evidential demand that [THEORY-893](../theory.d/THEORY-893.md)'s and [THEORY-895](../theory.d/THEORY-895.md)'s promote_when
-  made, moved here when [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md) held both readings: the record holds
+  made, moved here when [ADR-161](../decisions.d/ADR-161.md) held both readings: the record holds
   the wanting-liking dissociation and incentive sensitization through the
   programme's own reviews, read in full, and has read none of the primary
   experiments or any replication outside the originating laboratories.
@@ -27,7 +30,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-3326 — Deferred; a registered review that points to the primary studies, unread -->
 
-# LEAD-tmpn5932: Read a primary wanting-liking dissociation study and an outside replication
+# LEAD-336: Read a primary wanting-liking dissociation study and an outside replication
 
 ## What it would do
 

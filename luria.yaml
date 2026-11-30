@@ -435,7 +435,7 @@ vocabularies:
     label: Warrants
     blurb: How a CLAIM or a THEORY as stated is supported, apart from whether the record accepts it
       (status) and, for a claim, in whose voice (role). Attached to the entry, never inherited along
-      `rests_on`, `grounds` or `corroborates` (ADR-043; for readings, ADR-tmpp4mz4).
+      `rests_on`, `grounds` or `corroborates` (ADR-043; for readings, ADR-161).
     alert: Closed. A claim whose parts are warranted differently is split, not given two warrants. How
       firmly the record holds it is the status, not the warrant.
     terms:
@@ -1186,7 +1186,7 @@ schemes:
     blurb: >-
       A claim about what is true, attributed to the work it comes from, with the evidence that
       work gives. Its status is whether the record holds the account, and its warrant how the source
-      supports it (ADR-tmpp4mz4). A Proposed one says in promote_when what would make the record hold
+      supports it (ADR-161). A Proposed one says in promote_when what would make the record hold
       it, and asks only for what its title asserts (ADR-065); an Active one may say in defeated_if what
       would make the record give it up.
     dir: record/theory.d
@@ -1361,7 +1361,7 @@ schemes:
       warrant:
         vocabulary: claim-warrants
         blurb: how the source supports the account as stated - by proof or construction, by observation,
-          or by argument - apart from whether the record holds it (ADR-tmpp4mz4). Optional while it is
+          or by argument - apart from whether the record holds it (ADR-161). Optional while it is
           piloted
       defeated_if:
         required_when:
@@ -1371,7 +1371,7 @@ schemes:
           - interpretive
         blurb: what would make the record give the reading up, or decline it - a kind of result or reading,
           stated so that the wrong kind cannot satisfy it; required once the reading carries a warrant
-          (ADR-tmpp4mz4)
+          (ADR-161)
       primary_topic:
         derive: '{tags[0]}'
       published:

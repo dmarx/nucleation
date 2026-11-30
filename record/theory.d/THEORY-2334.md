@@ -18,7 +18,7 @@ history:
   note: >-
     Warrant interpretive: the source states the characterization as
     theory and argues it from examples (NOTE-433, C1 and C2
-    theoretical). Added under ADR-tmpp4mz4 once dmarx/nucleation#895,
+    theoretical). Added under ADR-161 once dmarx/nucleation#895,
     which filed the reading, had merged. No other change.
 warrant: interpretive
 defeated_if: >-

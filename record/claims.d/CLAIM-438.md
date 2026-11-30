@@ -43,13 +43,13 @@ history:
 - version: 6
   date: '2026-11-29'
   note: >-
-    Promoted at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29
+    Promoted at ADR-161's pilot; the owner asked for it on 2026-11-29
     and assents by merging: its grounds THEORY-893 and THEORY-895 are held
     under that decision and LIT-1468 is Active, nothing objects to it, and
     the owner conceded it on 2026-10-23, with CLAIM-433 as the revision it
     produced. This reverses the ruling of 2026-10-27 (version 2), whose
     ground was that THEORY-893 was Proposed pending replication; that
-    demand is now LEAD-tmpn5932, not a condition of holding. Status
+    demand is now LEAD-336, not a condition of holding. Status
     Proposed to Active.
 role: counter
 warrant: empirical
@@ -171,9 +171,9 @@ A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's 
 
 The record argues from this counter ([CLAIM-433](CLAIM-433.md) is its revision and [CLAIM-1494](CLAIM-1494.md) rests on it), but its evidence is still only the two Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) do.
 
-## Note of 2026-11-29: held under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md)
+## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
 
 The note above, from the status review of this date, said what held this
-back. Under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md) its grounds, [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), are held
+back. Under [ADR-161](../decisions.d/ADR-161.md) its grounds, [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), are held
 on their sources read in full, so it is held with them; the primary studies
-and the replication they asked for are [LEAD-tmpn5932](../leads.d/LEAD-tmpn5932.md).
+and the replication they asked for are [LEAD-336](../leads.d/LEAD-336.md).

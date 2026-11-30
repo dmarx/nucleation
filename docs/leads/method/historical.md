@@ -6,7 +6,7 @@
 
 **Historical** — reconstruct a case, or what has already been shown or argued.
 
-28 of 335 LEAD documents. Back to the [full index](../README.md).
+28 of 336 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

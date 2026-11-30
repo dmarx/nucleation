@@ -32,7 +32,7 @@ history:
 - version: 2
   date: '2026-11-29'
   note: >-
-    Warrant and defeated_if added at ADR-tmpp4mz4's pilot; the owner asked
+    Warrant and defeated_if added at ADR-161's pilot; the owner asked
     for it on 2026-11-29 and assents by merging. Warrant empirical: the
     account's case against natural kinds rests on meta-analyses and
     classifier studies (NOTE-434, C4 and C5, graded moderate). It stays

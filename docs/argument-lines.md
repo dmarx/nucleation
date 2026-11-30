@@ -1195,7 +1195,7 @@ Grouped by `line`, which every line holds in common — a line about two things 
   - [CLAIM-482](../record/claims.d/CLAIM-482.md) — Revealed preference is fitted to authority *(Active)*
     - [CLAIM-1396](../record/claims.d/CLAIM-1396.md) — An apparent objective can have four different sources *(Proposed)* — also rests on CLAIM-1359
 - [CLAIM-436](../record/claims.d/CLAIM-436.md) — Orderings need not be a common currency *(Active)*
-- [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(Proposed)*
+- [CLAIM-438](../record/claims.d/CLAIM-438.md) — The potential tracks wanting, not liking *(Active)*
 - [CLAIM-448](../record/claims.d/CLAIM-448.md) — An acyclic record can be legibility's artifact *(Active)*
 - [CLAIM-455](../record/claims.d/CLAIM-455.md) — Legibility regimes ordered only per task *(Active)*
 - [CLAIM-463](../record/claims.d/CLAIM-463.md) — Restoring conditions need not restore capacity *(Active)*

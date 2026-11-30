@@ -2,7 +2,7 @@
 
 # CLAIMs with `warrant` `interpretive`
 
-*Warrants — How a CLAIM as stated is supported, apart from whether the record accepts it (status) and in whose voice (role). Attached to the claim, never inherited along `rests_on` or `corroborates` (ADR-043).*
+*Warrants — How a CLAIM or a THEORY as stated is supported, apart from whether the record accepts it (status) and, for a claim, in whose voice (role). Attached to the entry, never inherited along `rests_on`, `grounds` or `corroborates` (ADR-043; for readings, ADR-161).*
 
 **Interpretive** — supported by conceptual argument, analogy or synthesis, and settled neither way by proof or by data.
 

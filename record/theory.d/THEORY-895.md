@@ -40,14 +40,14 @@ history:
 - version: 4
   date: '2026-11-29'
   note: >-
-    Held at ADR-tmpp4mz4's pilot; the owner asked for it on 2026-11-29 and
+    Held at ADR-161's pilot; the owner asked for it on 2026-11-29 and
     assents by merging. The source is read in full (NOTE-1109), no rival
     reading is on the record, nothing meets the defeat condition, and
     CLAIM-437, CLAIM-438, CLAIM-447 and CLAIM-1566 argue from it.
     Warrant empirical: animal sensitization work and human PET and fMRI
     cue reactivity, graded strong in the rat and moderate in people
     (NOTE-1109, C3). The old promote_when, which asked for primary
-    studies, moves to LEAD-tmpn5932. Status Proposed to Active.
+    studies, moves to LEAD-336. Status Proposed to Active.
 warrant: empirical
 defeated_if: >-
   A primary study the record reads in which repeated intermittent drug
@@ -192,9 +192,9 @@ Questions Answer Game" for the behavioural case, is registered as
 
 Sensitization is still held only through its authors' review ([NOTE-1109](../notes.d/NOTE-1109.md)); no primary study the record reads shows a lasting, context-gated rise in cue-triggered pursuit after intermittent exposure with taste reactivity flat, or PET-measured cue-triggered dopamine release tracking craving with hedonic ratings flat. The 2025 review A31 cites ([LIT-3326](../literature.d/LIT-3326.md)) is registered and unread, and the behavioural extension A22 draws on has no prospective study on the record.
 
-## Note of 2026-11-29: held under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md)
+## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
 
 The note above, from the status review of this date, said what held this
-back. Under [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md) that is no longer a condition of holding it: the
+back. Under [ADR-161](../decisions.d/ADR-161.md) that is no longer a condition of holding it: the
 reading is held on its source read in full, and the primary studies and the
-replication it asked for are [LEAD-tmpn5932](../leads.d/LEAD-tmpn5932.md).
+replication it asked for are [LEAD-336](../leads.d/LEAD-336.md).

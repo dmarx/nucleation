@@ -17,8 +17,8 @@ that are Superseded or Rejected do not count. They are read off the
 relations when this page is built, so a reading gains or loses a line as
 the argument around it changes.
 
-Of 941 readings in force,
-815 serve at least one line and 126
+Of 943 readings in force,
+817 serve at least one line and 126
 serve none.
 
 | line | readings it uses |
@@ -28,7 +28,7 @@ serve none.
 | Normative judgment about organizations | 10 |
 | Wholes, parts and dependence | 2 |
 | Rightful power: restriction, answerability and rights | 2 |
-| Organizational affect | 10 |
+| Organizational affect | 12 |
 | Authenticity and concordance | 3 |
 | Contextual pragmatic information transport | 129 |
 | Nucleating an argument | 17 |
@@ -537,7 +537,9 @@ serve none.
 - [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 5; also self-correction, distributed-agency)*
 - [THEORY-245](../record/theory.d/THEORY-245.md): Prefrontal cortex carries category, not identity *(used by 2; also evidence-for-experience)*
 - [THEORY-324](../record/theory.d/THEORY-324.md): Adaptation needs a second, parameter-changing loop *(used by 5; also distributed-agency, will-organization)*
+- [THEORY-893](../record/theory.d/THEORY-893.md): Wanting can rise without liking *(used by 8)*
 - [THEORY-894](../record/theory.d/THEORY-894.md): Every finite game is potential plus harmonic *(used by 6; also formal-apparatus, distributed-agency)*
+- [THEORY-895](../record/theory.d/THEORY-895.md): Drugs sensitize wanting, not liking *(used by 6)*
 - [THEORY-896](../record/theory.d/THEORY-896.md): Finite improvement iff ordinal potential exists *(used by 5; also distributed-agency, formal-apparatus)*
 - [THEORY-902](../record/theory.d/THEORY-902.md): Past centrality raises closure to influence *(used by 2; also distributed-agency)*
 - [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also will-organization)*
