@@ -114,7 +114,7 @@ status review. In order of how much rests on them:
 - the feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) and the motivating perspective ([TERM-104](../terms.d/TERM-104.md));
 - curation as resharing in a network of feeds ([CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md)), affect
   as level-conditional ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)), action readiness as
-  subthreshold potentiation ([CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)) and anxiety as
+  subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md)) and anxiety as
   governance-maintained ([CLAIM-446](../claims.d/CLAIM-446.md));
 - the case of corporate sanctions that ended ([CASE-405](../cases.d/CASE-405.md)).
 

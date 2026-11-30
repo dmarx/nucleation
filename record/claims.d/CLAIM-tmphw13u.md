@@ -28,25 +28,25 @@ line:
 - dependence-and-domination
 - organizational-affect
 rests_on:
-- CLAIM-tmpe432a
+- CLAIM-1398
 - CLAIM-tmpwrata
-- CLAIM-tmpotbk7
+- CLAIM-1430
 uses:
-- TERM-tmp3rbue
+- TERM-181
 summary: >-
   A28 §12 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U16, reading the owner's [CLAIM-tmpe432a](CLAIM-tmpe432a.md) (the
-  attention economy is paperclip maximizing already) and [TERM-tmp3rbue](../terms.d/TERM-tmp3rbue.md)
+  2026-11-28), on the owner's U16, reading the owner's [CLAIM-1398](CLAIM-1398.md) (the
+  attention economy is paperclip maximizing already) and [TERM-181](../terms.d/TERM-181.md)
   (optimization jurisdiction) onto the feed model: "A platform does not
   need to govern anyone's internal emotional processes explicitly to
   exercise considerable influence over affective organization. It governs
-  the conditions under which those processes operate." [CLAIM-tmpotbk7](CLAIM-tmpotbk7.md)
+  the conditions under which those processes operate." [CLAIM-1430](CLAIM-1430.md)
   holds the widest of its three reaches over demand, "governing the
   conditions in which it forms"; this names the levers in the affective
   case. A cites the owner's claim and the term by their default-branch
   codes. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp6r7lu CLAIM-tmpe432a CLAIM-tmpotbk7 CLAIM-tmpwrata TERM-tmp3rbue — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp6r7lu CLAIM-1398 CLAIM-1430 CLAIM-tmpwrata TERM-181 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmphw13u: Governing feed dynamics governs affective organization without governing anyone's affect
 
@@ -70,10 +70,10 @@ relationships over which that objective is permitted to exert control."
 
 ## What it rests on
 
-The owner's [CLAIM-tmpe432a](CLAIM-tmpe432a.md) asks which objectives may control "significant
+The owner's [CLAIM-1398](CLAIM-1398.md) asks which objectives may control "significant
 levers of behavioural influence"; the table is a list of such levers for
 feeds. [CLAIM-tmpwrata](CLAIM-tmpwrata.md) makes them affective: they act on the encounter
 distribution, which with fixed responses fixes the feed-conditioned profile.
-[CLAIM-tmpotbk7](CLAIM-tmpotbk7.md)'s third reach over demand is the same move for preferences.
+[CLAIM-1430](CLAIM-1430.md)'s third reach over demand is the same move for preferences.
 The interaction rate is the lever that A31 §5 turns on addiction
 ([CLAIM-tmp6r7lu](CLAIM-tmp6r7lu.md)).

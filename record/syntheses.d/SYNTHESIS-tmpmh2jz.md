@@ -63,7 +63,7 @@ bears_on:
 - QUESTION-045
 - QUESTION-270
 ---
-<!-- inactive-ok-file: ARG-tmp8b6cg CASE-tmpjq3qb CLAIM-162 CLAIM-445 CLAIM-tmp29zzn CLAIM-tmp4l9z2 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-tmpe432a CLAIM-tmpfdw8i CLAIM-tmphf51l CLAIM-tmpjc2cq CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpsjgyu CLAIM-tmpsyvwo DISTINCTION-tmpvs0xa SYNTHESIS-021 SYNTHESIS-035 SYNTHESIS-039 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpxp9gg — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ARG-tmp8b6cg CASE-tmpjq3qb CLAIM-162 CLAIM-445 CLAIM-tmp29zzn CLAIM-tmp4l9z2 CLAIM-tmp6r7lu CLAIM-tmp8jh70 CLAIM-1398 CLAIM-tmpfdw8i CLAIM-tmphf51l CLAIM-tmpjc2cq CLAIM-tmpoj45s CLAIM-tmpojysa CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpsjgyu CLAIM-tmpsyvwo DISTINCTION-tmpvs0xa SYNTHESIS-021 SYNTHESIS-035 SYNTHESIS-039 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o TERM-tmpxp9gg — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 
 # SYNTHESIS-tmpmh2jz: Capture and addiction as precedence regimes
 
@@ -149,7 +149,7 @@ loop through the network, and an engagement-oriented institution can come
 to depend on what maintains its consumers' addictive dispositions, so the
 regime's maintenance can be distributed across person, feed and
 institution ([CLAIM-tmp6r7lu](../claims.d/CLAIM-tmp6r7lu.md), resting on [CLAIM-tmppiv05](../claims.d/CLAIM-tmppiv05.md), [CLAIM-445](../claims.d/CLAIM-445.md) and the
-owner's [CLAIM-tmpe432a](../claims.d/CLAIM-tmpe432a.md)). Relapse can then be a dormant regime reinstated by
+owner's [CLAIM-1398](../claims.d/CLAIM-1398.md)). Relapse can then be a dormant regime reinstated by
 re-encountering an external memory, a feed keeping content without any
 record of how the regime formed ([CLAIM-tmp8jh70](../claims.d/CLAIM-tmp8jh70.md), resting on [CLAIM-287](../claims.d/CLAIM-287.md) and
 [CLAIM-421](../claims.d/CLAIM-421.md), with the owner's feed–record distinction). For organizations, A

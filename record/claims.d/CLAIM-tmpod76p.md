@@ -28,8 +28,8 @@ line:
 - organizational-affect
 - distributed-agency
 rests_on:
-- CLAIM-tmp85bhw
-- CLAIM-tmpaqezl
+- CLAIM-1376
+- CLAIM-1386
 bears_on:
 - QUESTION-053
 summary: >-
@@ -42,10 +42,10 @@ summary: >-
   integration", which A24 §10 kept with alignment "relative to
   dispositions toward activity rather than a common scalar emotion". The
   record held collective affect as claim and grant across levels
-  ([CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)) and [QUESTION-053](../questions.d/QUESTION-053.md)'s choice between a group subject and
+  ([CLAIM-1376](CLAIM-1376.md)) and [QUESTION-053](../questions.d/QUESTION-053.md)'s choice between a group subject and
   convergence; not complementarity as a third option. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp85bhw — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1376 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpod76p: Collective affect can be constituted by complementary local affects, so alignment and integration come apart
 
@@ -71,7 +71,7 @@ activity that the program requires."
 [QUESTION-053](../questions.d/QUESTION-053.md) asks whether organizational affect needs a group subject or only
 the synchronized convergence of members' affect. This is a third answer that
 needs neither convergence nor a subject above the members: a division of
-readiness, which is collective readiness in [CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)'s sense only where
+readiness, which is collective readiness in [CLAIM-1376](CLAIM-1376.md)'s sense only where
 the collective's governance grants the parts' claims together. A24 §4's
 condition holds it in check: "Network membership alone does not establish
 organizational containment" ([QUESTION-260](../questions.d/QUESTION-260.md)).

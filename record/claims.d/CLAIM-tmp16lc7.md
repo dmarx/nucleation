@@ -28,7 +28,7 @@ line:
 - organizational-affect
 rests_on:
 - CLAIM-438
-- CLAIM-tmpaqezl
+- CLAIM-1386
 - CLAIM-440
 uses:
 - TERM-104
@@ -73,7 +73,7 @@ affective modulation should not be identified outright."
 
 The negotiational potential is [CLAIM-440](CLAIM-440.md)'s prevailing ordering (an ordinal
 potential, [TERM-077](../terms.d/TERM-077.md), where one exists); the activation field is [CLAIM-550](CLAIM-550.md)'s
-activation as [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md) reads it; the consummatory ordering is the
+activation as [CLAIM-1386](CLAIM-1386.md) reads it; the consummatory ordering is the
 liking side of [CLAIM-438](CLAIM-438.md), which says the potential tracks wanting, not
 liking. What the claim adds is the third consequence: that a curator who
 changes someone's taste has changed an input to their affect, not their

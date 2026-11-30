@@ -169,7 +169,7 @@ of evaluation rather than optimize a fixed utility ([TERM-tmpgrg7u](../terms.d/T
 potentiate activity, and the consummatory ordering, the activation field
 and the negotiation's potential are three structures, so whoever changes
 someone's taste has changed an input to their affect and not their affect
-([CLAIM-tmp16lc7](../claims.d/CLAIM-tmp16lc7.md), resting on [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md) and [CLAIM-440](../claims.d/CLAIM-440.md)). And
+([CLAIM-tmp16lc7](../claims.d/CLAIM-tmp16lc7.md), resting on [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-1386](../claims.d/CLAIM-1386.md) and [CLAIM-440](../claims.d/CLAIM-440.md)). And
 positive appraisal can do what negative cannot: form wants that no prior
 demand specified, since some encounters cannot be wanted until they can be
 appraised ([CLAIM-tmpy0xlu](../claims.d/CLAIM-tmpy0xlu.md)). What a consummatory process appraises when it

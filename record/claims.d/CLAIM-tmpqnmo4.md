@@ -27,9 +27,9 @@ line:
 - gamed-evaluators
 - learned-structure
 rests_on:
-- CLAIM-tmpvxrj1
-- CLAIM-tmp8fc82
-- CLAIM-tmpcv6i6
+- CLAIM-1446
+- CLAIM-1379
+- CLAIM-1393
 summary: >-
   The assistant's (Claude, in this session), derived at the owner's
   request of 2026-11-29: "operationalize recommendations from that line

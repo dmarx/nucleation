@@ -21,7 +21,7 @@ line:
 - scholarly-publishing
 - distributed-agency
 complements:
-- CLAIM-tmpg8c20
+- CLAIM-1405
 - CLAIM-1244
 statement: >-
   Where language models make candidate work cheap to produce, conference
@@ -40,13 +40,13 @@ summary: >-
   problem was actually solved to the code reviewer rather than relying on
   the developer to submit trustworthy code". A5 §2 names the mechanism
   "assurance burden displacement". The record holds that who pays to make
-  work legible is an allocation ([CLAIM-tmpg8c20](CLAIM-tmpg8c20.md)) and that the monitoring a
+  work legible is an allocation ([CLAIM-1405](CLAIM-1405.md)) and that the monitoring a
   reliance makes unnecessary can be divested by one side ([CLAIM-1244](CLAIM-1244.md)); it
   held no claim that cheap generation shifts the work of assurance
   downstream. The claim is the owner's; the filing's wording.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpg8c20 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1405 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpf63mn: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
 
@@ -70,7 +70,7 @@ establishing that the artifact is adequate".
 
 ## Its neighbours
 
-- **Who pays the cost of legibility** ([CLAIM-tmpg8c20](CLAIM-tmpg8c20.md)): writer or reader
+- **Who pays the cost of legibility** ([CLAIM-1405](CLAIM-1405.md)): writer or reader
   carries the load of making work intelligible to an authority. This
   claim is about a different cost, the cost of establishing that the work
   is adequate, which can be unpaid by the writer and still fall on the

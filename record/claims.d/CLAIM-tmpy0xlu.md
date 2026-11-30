@@ -31,7 +31,7 @@ line:
 - organizational-affect
 - flourishing-and-meaning
 complements:
-- CLAIM-tmpk8knm
+- CLAIM-1423
 - CLAIM-1131
 - CLAIM-1262
 summary: >-
@@ -46,7 +46,7 @@ summary: >-
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1262 CLAIM-447 CLAIM-tmpk8knm — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1262 CLAIM-447 CLAIM-1423 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpy0xlu: Positive appraisal can form wants that no prior demand specified
 
@@ -79,7 +79,7 @@ distinction between two particular mobilization mechanisms."
 
 ## How it stands to the record
 
-- [CLAIM-tmpk8knm](CLAIM-tmpk8knm.md): a new value is a newly consequential distinction; this
+- [CLAIM-1423](CLAIM-1423.md): a new value is a newly consequential distinction; this
   claim names one route to it, positive consummatory appraisal of an
   unsought encounter.
 - [CLAIM-447](CLAIM-447.md): model-based wanting ranks predicted futures; A18 §15 notes

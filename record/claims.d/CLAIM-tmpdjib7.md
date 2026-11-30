@@ -26,8 +26,8 @@ line:
 - gamed-evaluators
 - pragmatic-transport
 rests_on:
-- CLAIM-tmpj9yt0
-- CLAIM-tmpv6eti
+- CLAIM-1419
+- CLAIM-1444
 summary: >-
   The assistant's (Claude, in this session), derived at the owner's
   request of 2026-11-29: "operationalize recommendations from that line

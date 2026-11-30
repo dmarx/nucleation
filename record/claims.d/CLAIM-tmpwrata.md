@@ -24,7 +24,7 @@ line:
 objects_to:
 - CLAIM-tmppiv05
 rests_on:
-- CLAIM-tmpaqezl
+- CLAIM-1386
 summary: >-
   A25 §5 and §10 and A26 §8 and §9 of the exchange "Explain Questions
   Answer Game" (ChatGPT, 2026-11-28), A's one qualification of the owner's
@@ -35,7 +35,7 @@ summary: >-
   last clause of [CLAIM-tmppiv05](CLAIM-tmppiv05.md) only, and names the distinction A26 §9
   draws between ecological and developmental affective reorganization. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-tmp85bhw CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-tmp6svtt CLAIM-1376 CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpwrata: A feed's prospective encounters are an affective environment, not yet affect
 
@@ -67,12 +67,12 @@ taste formation, network development.
 ## What the objection leaves to the owner
 
 Whether "affect of this network" in U14 meant the environment (then the two
-agree) or affect in [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md)'s sense (then K is needed). A25 §6 adds
+agree) or affect in [CLAIM-1386](CLAIM-1386.md)'s sense (then K is needed). A25 §6 adds
 that the network's affect is "a field of position-relative affective
 dispositions", weighted by population, consumption, resharing or influence,
 each giving a different statistic, and that "Whether the entire network also
 possesses affect as an integrated collective organization, in the sense of"
-[CLAIM-tmp85bhw](CLAIM-tmp85bhw.md) (A cites it by the code it has on the default branch) "remains
+[CLAIM-1376](CLAIM-1376.md) (A cites it by the code it has on the default branch) "remains
 a separate question".
 
 ## Note of 2026-11-29: what holds it back
@@ -81,5 +81,5 @@ a separate question".
 Whether it objects to [CLAIM-tmppiv05](CLAIM-tmppiv05.md) at all turns on what the owner meant
 by "affect of this network" at U14: if the affective environment, the two
 agree and [CLAIM-tmppiv05](CLAIM-tmppiv05.md)'s last clause can be narrowed to say so; if affect
-in [CLAIM-tmpaqezl](CLAIM-tmpaqezl.md)'s action-readiness sense, the response K is needed. The
+in [CLAIM-1386](CLAIM-1386.md)'s action-readiness sense, the response K is needed. The
 owner has not said which.

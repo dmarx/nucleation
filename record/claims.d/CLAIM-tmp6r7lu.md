@@ -34,7 +34,7 @@ line:
 rests_on:
 - CLAIM-tmppiv05
 - CLAIM-445
-- CLAIM-tmpe432a
+- CLAIM-1398
 uses:
 - TERM-100
 summary: >-
@@ -55,7 +55,7 @@ summary: >-
 complements:
 - CLAIM-tmpoj45s
 ---
-<!-- inactive-ok-file: CLAIM-445 CLAIM-tmp8jh70 CLAIM-tmpe432a CLAIM-tmphw13u CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-445 CLAIM-tmp8jh70 CLAIM-1398 CLAIM-tmphw13u CLAIM-tmppiv05 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmp6r7lu: An addictive regime's maintenance can be distributed across person, feed and institution
 
@@ -82,7 +82,7 @@ addictive dispositions among its consumers."
   authorizes shifts the conditions of its own necessity, in a person, an
   institution or a system of states. This claim is a pursuit regime of the
   same shape whose conditions are partly held by another organization.
-- The owner's [CLAIM-tmpe432a](CLAIM-tmpe432a.md), the attention economy as paperclip
+- The owner's [CLAIM-1398](CLAIM-1398.md), the attention economy as paperclip
   maximizing, of which the institutional half is a case; the interaction
   rate is one of [CLAIM-tmphw13u](CLAIM-tmphw13u.md)'s levers.
 - [TERM-100](../terms.d/TERM-100.md)'s maintenance provenance, the sense in which the maintenance is

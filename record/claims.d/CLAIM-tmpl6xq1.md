@@ -24,7 +24,7 @@ defeated_if: >-
   that no optimizer stands in the loop at the bodily scale; or (c) an
   intervention that makes the selection signal the appraisal and weakens
   the capture at one scale and not the other; or (d) a showing that
-  TERM-tmpxp9gg with CLAIM-tmpotbk7 already says this, so that the
+  TERM-tmpxp9gg with CLAIM-1430 already says this, so that the
   two-scale claim adds only a pairing of examples.
 tags:
 - emotion-and-affect
@@ -59,7 +59,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu TERM-tmpxp9gg CASE-tmpjq3qb CLAIM-tmpotbk7 LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
+<!-- inactive-ok-file: CLAIM-tmp4l9z2 CLAIM-tmpjc2cq CLAIM-tmp6r7lu TERM-tmpxp9gg CASE-tmpjq3qb CLAIM-1430 LIT-tmppiqpu LIT-tmp92gg9 SYNTHESIS-tmpmh2jz — Proposed, Deferred, Open or new; filed or cited in the filing of 2026-11-28 -->
 
 # CLAIM-tmpl6xq1: Food and feed capture precedence alike
 

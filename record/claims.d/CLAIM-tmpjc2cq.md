@@ -32,7 +32,7 @@ line:
 - organizational-affect
 - gamed-evaluators
 complements:
-- CLAIM-tmpotbk7
+- CLAIM-1430
 - CLAIM-442
 - CLAIM-655
 summary: >-
@@ -51,7 +51,7 @@ summary: >-
 uses:
 - TERM-tmpxp9gg
 ---
-<!-- inactive-ok-file: CLAIM-442 CLAIM-655 CLAIM-tmpdfz1y CLAIM-tmpotbk7 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-442 CLAIM-655 CLAIM-tmpdfz1y CLAIM-1430 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmpjc2cq: A curator can shape its receivers' evaluation while hearing them only through compressed proxies
 
@@ -70,7 +70,7 @@ timescales of motivation.
 
 ## How it stands to the record
 
-- [CLAIM-tmpotbk7](CLAIM-tmpotbk7.md): revealed demand fails as evidence of alignment once the
+- [CLAIM-1430](CLAIM-1430.md): revealed demand fails as evidence of alignment once the
   system shapes it, by gaming its measurement, engineering it or governing
   the conditions it forms in; this claim is the third reach in affective
   terms, and adds the receivers' evaluative development as what is

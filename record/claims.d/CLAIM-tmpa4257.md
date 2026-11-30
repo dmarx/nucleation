@@ -21,7 +21,7 @@ line:
 - organizational-affect
 - distributed-agency
 objects_to:
-- CLAIM-tmps1h34
+- CLAIM-1437
 rests_on:
 - CLAIM-349
 - CLAIM-283
@@ -34,7 +34,7 @@ summary: >-
   distress changes my own affective state, but I nevertheless decline their
   request. ... That is a reason not to identify communicative uptake
   entirely with grant, as [alternative D] presently suggests." A cites
-  alternative D for [QUESTION-544](../questions.d/QUESTION-544.md), [CLAIM-tmps1h34](CLAIM-tmps1h34.md), by the code it has on
+  alternative D for [QUESTION-544](../questions.d/QUESTION-544.md), [CLAIM-1437](CLAIM-1437.md), by the code it has on
   main (1437); D says "a grant is the claim's uptake". The objection holds against that clause
   only, not against D's split of affect, valence and emotion. Its five
   relations extend [CLAIM-349](CLAIM-349.md) and run parallel to [CLAIM-403](CLAIM-403.md)'s epistemic
@@ -43,13 +43,13 @@ summary: >-
   Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmps1h34 — Proposed; alternative D, the claim objected to -->
+<!-- inactive-ok-file: CLAIM-1437 — Proposed; alternative D, the claim objected to -->
 
 # CLAIM-tmpa4257: Uptake of an affective communication is not a grant
 
 ## The objection
 
-Alternative D ([CLAIM-tmps1h34](CLAIM-tmps1h34.md)) reads [CLAIM-283](CLAIM-283.md)'s gap as communicative:
+Alternative D ([CLAIM-1437](CLAIM-1437.md)) reads [CLAIM-283](CLAIM-283.md)'s gap as communicative:
 "The claim is the message; the grant ([TERM-101](../terms.d/TERM-101.md)) is its uptake." A7 §5
 separates what that clause joins:
 
@@ -92,6 +92,6 @@ coincide; the claim is only that they need not.
 ## Note of 2026-11-29: what holds it back
 
 Promoting it makes due a concession in the owner's alternative D
-([CLAIM-tmps1h34](CLAIM-tmps1h34.md)): its clause "a grant is the claim's uptake" would
+([CLAIM-1437](CLAIM-1437.md)): its clause "a grant is the claim's uptake" would
 become "one kind of the claim's uptake". That revision of the owner's
 proposal is not yet ruled, and no held entry argues from this claim.

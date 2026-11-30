@@ -68,13 +68,13 @@ integrates:
 - QUESTION-059
 - QUESTION-544
 - CLAIM-tmphxx78
-- CLAIM-tmpaqezl
+- CLAIM-1386
 bears_on:
 - QUESTION-544
 - QUESTION-053
 - QUESTION-059
 ---
-<!-- inactive-ok-file: ADR-151 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-tmps1h34 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
+<!-- inactive-ok-file: ADR-151 CLAIM-355 CLAIM-432 CLAIM-437 CLAIM-439 CLAIM-440 CLAIM-tmp16lc7 CLAIM-tmp6r7lu CLAIM-tmpddker CLAIM-tmpdfttz CLAIM-tmphxx78 CLAIM-tmpod76p CLAIM-tmpoj45s CLAIM-tmppiv05 CLAIM-tmpprff7 CLAIM-tmpqmwur CLAIM-1437 CLAIM-tmpsj0eu CLAIM-tmpsyvwo CLAIM-tmptme3r CLAIM-tmpwrata SYNTHESIS-018 SYNTHESIS-020 SYNTHESIS-022 SYNTHESIS-tmp4fkt7 SYNTHESIS-tmp8lqlr SYNTHESIS-tmpix86o SYNTHESIS-tmpmh2jz THEORY-101 — not in force (Proposed, Open, Deferred, Rejected or Superseded); components and the entries the argument cites -->
 <!-- inactive-ok-file: CLAIM-tmpcf3pz CLAIM-tmpcyu83 SYNTHESIS-tmplyx8o — not in force; cited at drafting -->
 
 # SYNTHESIS-021: Organizational affect: seven parts on one root
@@ -100,7 +100,7 @@ part's claims are conditional on a root that is Proposed and contested.
 stays open among five answers ([QUESTION-544](../questions.d/QUESTION-544.md)), two of them the owner's: that
 emotion communicates affect to whatever grants it, and that claimed and
 granted readiness are one kind at two levels, on the owner's reading of
-readiness as subthreshold potentiation ([CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)). What the filing
+readiness as subthreshold potentiation ([CLAIM-1386](../claims.d/CLAIM-1386.md)). What the filing
 of 2026-11-28 added is the owner's further thesis that, whichever kind it
 is, an attribution names a level ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)), with A's conditions that
 keep the index from being the observer's, and A's development of how
@@ -123,7 +123,7 @@ core, that only processes able to order encounters within an adequacy
 class can appraise positively; and taste as developed consummatory
 orderings, which are not affect, since an ordering need not potentiate
 activity ([CLAIM-tmp16lc7](../claims.d/CLAIM-tmp16lc7.md), resting on [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-440](../claims.d/CLAIM-440.md) and
-[CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md), which joins this part to the first two).
+[CLAIM-1386](../claims.d/CLAIM-1386.md), which joins this part to the first two).
 
 **Corporate affect and affect toward others** ([SYNTHESIS-018](SYNTHESIS-018.md)). On the root,
 a corporation can lack remorse when harms reach it only as threats
@@ -147,11 +147,11 @@ leaves that account of feeling standing ([CLAIM-439](../claims.d/CLAIM-439.md), 
 consumption that drives further consumption, apart from quality assurance,
 and in a network it is resharing from a feed. Read through the first
 part's alternative D, a recommendation is a claim to preferential
-consumption ([CLAIM-tmptme3r](../claims.d/CLAIM-tmptme3r.md), resting on [CLAIM-tmps1h34](../claims.d/CLAIM-tmps1h34.md)); through the
+consumption ([CLAIM-tmptme3r](../claims.d/CLAIM-tmptme3r.md), resting on [CLAIM-1437](../claims.d/CLAIM-1437.md)); through the
 pleasantness part, curation can substitute for its receivers' appraisal or
 develop their evaluative capability; and the network's affect is, on A's
 qualification, an affective environment and not yet affect
-([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md), resting on [CLAIM-tmpaqezl](../claims.d/CLAIM-tmpaqezl.md)). A's thesis that curation
+([CLAIM-tmpwrata](../claims.d/CLAIM-tmpwrata.md), resting on [CLAIM-1386](../claims.d/CLAIM-1386.md)). A's thesis that curation
 individuates cultures rests on two claims of the first part
 ([CLAIM-tmpdfttz](../claims.d/CLAIM-tmpdfttz.md) on [CLAIM-tmpod76p](../claims.d/CLAIM-tmpod76p.md) and [CLAIM-tmpsj0eu](../claims.d/CLAIM-tmpsj0eu.md)).
 

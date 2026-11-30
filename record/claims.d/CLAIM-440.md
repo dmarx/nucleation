@@ -507,7 +507,7 @@ owner's [CLAIM-tmpfn2fg](CLAIM-tmpfn2fg.md) requires. A parallel, noted; the cla
 Three objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, which presses
 through exits 1, 2 and 4 now that [CLAIM-872](CLAIM-872.md) has removed exit 3; [CLAIM-468](CLAIM-468.md),
 which holds clause 3 open for both signs, [CLAIM-505](CLAIM-505.md)'s reply being Proposed;
-and the owner's [CLAIM-tmphyvh3](CLAIM-tmphyvh3.md), which holds that consequence 1's "undefined"
+and the owner's [CLAIM-1411](CLAIM-1411.md), which holds that consequence 1's "undefined"
 should read "unobserved" where the rankings disagree on a pair the window
 did not present, neither conceded nor answered. Its term [TERM-076](../terms.d/TERM-076.md) is
 Proposed on the same three. The note of 2026-10-30 named the premise

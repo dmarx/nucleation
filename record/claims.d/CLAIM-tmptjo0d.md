@@ -33,7 +33,7 @@ line:
 rests_on:
 - CLAIM-tmphxx78
 complements:
-- CLAIM-tmp85bhw
+- CLAIM-1376
 bears_on:
 - QUESTION-053
 - QUESTION-544
@@ -45,7 +45,7 @@ summary: >-
   communication can translate concern-relative significance between
   different repertoires of possible action.**" A9 names "**affective
   scaffolding of agency**" and the six outcomes from contagion to
-  exclusion. The record held claim and grant as levels ([CLAIM-tmp85bhw](CLAIM-tmp85bhw.md)),
+  exclusion. The record held claim and grant as levels ([CLAIM-1376](CLAIM-1376.md)),
   communication as transduction in a reading ([THEORY-1278](../theory.d/THEORY-1278.md)), and Massumi's
   affect as "not a content that can be transported" ([THEORY-1286](../theory.d/THEORY-1286.md), on
   [QUESTION-053](../questions.d/QUESTION-053.md)), but no claim of the record's own that inter-level
@@ -57,7 +57,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp85bhw THEORY-1278 THEORY-1286 THEORY-126 — Proposed; the held entries set beside this claim -->
+<!-- inactive-ok-file: CLAIM-1376 THEORY-1278 THEORY-1286 THEORY-126 — Proposed; the held entries set beside this claim -->
 
 # CLAIM-tmptjo0d: Inter-level affective communication translates significance between action repertoires
 

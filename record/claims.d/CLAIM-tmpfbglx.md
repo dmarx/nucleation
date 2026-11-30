@@ -43,7 +43,7 @@ summary: >-
   next turn takes up. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-tmpotbk7 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-1430 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-tmpfbglx: Consumption has motivational, hedonic, functional and developmental dimensions, and liking measures only one
 
@@ -72,7 +72,7 @@ demand is an insufficient characterization of the value of consumption."
 pursuit and consummation. The developmental dimension is the record's
 capacity models, the programmer case being [CLAIM-602](CLAIM-602.md) and [CLAIM-605](CLAIM-605.md)'s
 substituted capacity. That revealed demand fails as evidence of service
-once shaped is [CLAIM-tmpotbk7](CLAIM-tmpotbk7.md); this claim says it fails even unshaped,
+once shaped is [CLAIM-1430](CLAIM-1430.md); this claim says it fails even unshaped,
 because it measures the first dimension only.
 
 ## Note of 2026-11-29: what holds it back

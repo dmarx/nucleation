@@ -29,14 +29,14 @@ line:
 - gamed-evaluators
 - organizational-affect
 rests_on:
-- CLAIM-tmpcv6i6
-- CLAIM-tmplbobh
+- CLAIM-1393
+- CLAIM-1424
 - CLAIM-tmptpeh3
 summary: >-
   A28 §6 of the exchange "Explain Questions Answer Game" (ChatGPT,
-  2026-11-28), on the owner's U16, reading [CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md) (a bounded
+  2026-11-28), on the owner's U16, reading [CLAIM-1393](CLAIM-1393.md) (a bounded
   evaluator reads cheap signals, and what is optimized against them learns
-  them) and [CLAIM-tmplbobh](CLAIM-tmplbobh.md) (cognitive load as legibility to a bounded
+  them) and [CLAIM-1424](CLAIM-1424.md) (cognitive load as legibility to a bounded
   observer) onto the feed model: "the selection of cheap signals changes
   the distribution of future encounters, thereby changing the
   circumstances in which evaluative and affective processes develop. The
@@ -45,7 +45,7 @@ summary: >-
 complements:
 - CLAIM-tmple6cc
 ---
-<!-- inactive-ok-file: CLAIM-tmpcv6i6 CLAIM-tmplbobh CLAIM-tmptpeh3 CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: CLAIM-1393 CLAIM-1424 CLAIM-tmptpeh3 CLAIM-tmpwrata — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-tmp77yy6: Selecting by cheap signals reshapes the encounters evaluators develop in
 
@@ -63,9 +63,9 @@ significance". "The network could eventually produce participants whose
 evaluative capacities are adapted to the very proxy-rich environment that the
 earlier resource constraints helped create."
 
-## What it adds to [CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md)
+## What it adds to [CLAIM-1393](CLAIM-1393.md)
 
-[CLAIM-tmpcv6i6](CLAIM-tmpcv6i6.md) has the optimizer learn the signal. Here the evaluator is
+[CLAIM-1393](CLAIM-1393.md) has the optimizer learn the signal. Here the evaluator is
 also changed, through the encounters it develops among: a developmental
 reorganization ([CLAIM-tmpwrata](CLAIM-tmpwrata.md)) driven by an ecological one. Small coverage
 ρ = r/λ ([CLAIM-tmptpeh3](CLAIM-tmptpeh3.md)) is the bound that makes signals cheap.
