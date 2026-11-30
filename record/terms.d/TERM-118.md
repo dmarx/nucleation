@@ -76,7 +76,7 @@ draws_on:
 - THEORY-670
 ---
 <!-- inactive-ok-file: CLAIM-619 — filed from the same exchange, Proposed; the case the finking row names -->
-<!-- inactive-ok-file: TERM-086 TERM-104 CLAIM-553 CLAIM-417 THEORY-670 CLAIM-445 TERM-098 — Proposed; the entries whose uses of the word this term sorts, cited as open -->
+<!-- inactive-ok-file: TERM-086 CLAIM-553 CLAIM-417 THEORY-670 CLAIM-445 TERM-098 — Proposed; the entries whose uses of the word this term sorts, cited as open -->
 <!-- inactive-ok-file: CLAIM-052 — new, or Proposed; the dispositional address, the correction and non-commuting framings, cited in the note of 2026-11-22 -->
 
 # TERM-118: disposition

@@ -21,6 +21,7 @@ defeated_if: >-
   model (CLAIM-1444); or themes that track each user's prior concerns
   and not the culture's (CLAIM-1419).
 tags:
+- insight-and-delusion
 - cultural-evolution
 - psychopathology-and-treatment
 date: '2026-11-27'

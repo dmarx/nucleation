@@ -10,7 +10,7 @@ statement: >-
   of the problem it actually has, finds, authorizes, coordinates and carries
   out a plan achieving the objective before the deadline and within its
   resources
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-29'
@@ -42,6 +42,12 @@ history:
     Correction from Shue's Basic Rights, skimmed: Shue's correlative
     duties are avoidance, protection and aid; "respect, protect and
     fulfil" is the UN treaty bodies' later wording.
+- version: 5
+  date: '2026-11-28'
+  note: >-
+    A dated note: A20 §12 of the exchange 'Hyper Palatable Foods
+    Explained' (ChatGPT, 2026-11-28) reads the term's stages as the
+    places affective governance acts. No other change.
 tags:
 - society-and-governance
 - agency
@@ -62,6 +68,7 @@ summary: >-
 
 ---
 
+<!-- inactive-ok-file: CLAIM-tmpcyu83 CLAIM-tmp8yofo — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 # TERM-085: correctability
 
 ## Definition
@@ -195,3 +202,16 @@ Shue, Basic Rights, skimmed ([NOTE-2076](../notes.d/NOTE-2076.md), [THEORY-1990]
 
 <!-- inactive-ok-block: CASE-386 — new; the entries filed from "Explain First Contact RL", U27 to A54 -->
 A52 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this term as "Explicitly established" for the proposition that discovery, verification, coordination and execution can compete for a common deadline, which the definition's "overlap and compete" does. A52 §3 models the term's "further search can have negative value": with p(k) the chance an inquiry of depth k finds a plan, t(k) its time and F the chance of carrying the plan out in the time left, the best depth meets p′/p = t′F′/F ([CLAIM-1008](../claims.d/CLAIM-1008.md)). When that depth rises with the deadline, and when a longer deadline makes a shallower search best, is the assistant's [CLAIM-1203](../claims.d/CLAIM-1203.md). The authorization stage, a proponent justifying an idea to a manager inside the window, is [CASE-386](../cases.d/CASE-386.md). That a shared deadline is not a shared pool of resources is [CLAIM-1157](../claims.d/CLAIM-1157.md). No status change.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U12 and A20
+
+A20 §12 cites the term correctly and lays a member's concern along six
+stages, detection, specification, communication, evaluation, authorization
+and execution, each costly and each able to fail. "A psychologically unsafe
+organization may be poorly correctable even where it possesses excellent
+technical capacities for implementing known solutions. The difficulty lies
+in making the problem available to those capacities in time. … Eventually
+hearing a concern is not necessarily equivalent to hearing it while action
+remains feasible." That is the term's deadline applied to the first
+stages; no change to the definition. The member's side of the first stage
+is [CLAIM-tmpcyu83](../claims.d/CLAIM-tmpcyu83.md), and who bears each stage's cost is [CLAIM-tmp8yofo](../claims.d/CLAIM-tmp8yofo.md).

@@ -44,7 +44,6 @@ summary: >-
 corroborates:
 - CLAIM-446
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim this corroborates, named, nothing here rests on it -->
 
 # THEORY-921: Within-session fear drop doesn't predict return
 

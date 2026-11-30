@@ -389,3 +389,16 @@ model class. The claim is unchanged.
 
 <!-- inactive-ok-block: CLAIM-1087 CLAIM-1050 CLAIM-1053 — Proposed, filed from A50 of the exchange "Explain First Contact RL" on 2026-11-23 -->
 A50 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this claim for a toy model in which a response and the standard that evaluates it adapt toward each other ([CLAIM-1087](CLAIM-1087.md)): they converge to a point fixed by their initial conditions, and only a pull of the standard toward an independent target d makes d the equilibrium. That is this claim's anchoring condition in two linear variables, with the anchor as the evidence that does not pass through the loop. The assistant's gap fill ([CLAIM-1050](CLAIM-1050.md)) measures it: after a transient the gap between response and standard is a fraction of about κ/(α + β) of the response's distance from d, so the share of the standard's movement that comes from the anchor sets how far measured agreement understates inadequacy. A50's reading for regulation is [CLAIM-1053](CLAIM-1053.md). The claim is unchanged.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U3–A5
+
+<!-- inactive-ok-file: CLAIM-1087 CLAIM-tmp8cmnk — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+Applied, in A's voice. A5 §9 cites this claim, with [CLAIM-1087](CLAIM-1087.md), for AI
+review of AI-generated work: "If the production process and the evaluation
+process share the same blind spots, increasing their agreement need not
+increase the adequacy of their outputs", so "The relevant distinction is
+not human versus automated review. It is independent versus dependent
+assurance" ([CLAIM-tmp8cmnk](CLAIM-tmp8cmnk.md)). That is this claim's criterion, evidence
+that does not pass through the interpretation it tests, applied to
+review; it is cited correctly.

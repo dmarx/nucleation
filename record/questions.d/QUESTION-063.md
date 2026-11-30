@@ -198,3 +198,23 @@ Ko ([THEORY-2245](../theory.d/THEORY-2245.md), bears_on; [NOTE-2335](../notes.d/
 <!-- inactive-ok-file: THEORY-2246 — Proposed; filed by LEAD-023 -->
 
 [THEORY-2246](../theory.d/THEORY-2246.md) (bears_on; [NOTE-2336](../notes.d/NOTE-2336.md)): a single common input, designed from the units' phase response curves, imposes in-phase, anti-phase and cluster patterns on oscillators with no coupling among them, in experiment. A whole synchrony pattern, not only global synchrony, can therefore be a shared drive's signature, and units with different phase responses split under one drive. It answers nothing here: the drive is known to the experimenter. The question stays open.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U6–A9
+
+<!-- inactive-ok-file: CLAIM-tmpsyvwo — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A9 §5 (ChatGPT, 2026-11-28) cites this question correctly ("distinguishes genuine coupling from synchrony produced by a common external drive") for its interventionist reading of affective architecture ([CLAIM-tmpsyvwo](../claims.d/CLAIM-tmpsyvwo.md)): "does this relationship persist when we account for shared environmental causes?"
+
+A9 §7 poses an instance, "The inverse problem": when a constituent's communication diminishes, the concern may have been relieved, the communication attenuated, or its authority withheld. Its widget sets originating demand, communicated significance and effective response at 15, 15, 15 (relieved), 90, 15, 15 (attenuated, gain 1/6) and 90, 90, 15 (authority withheld, 1/6). Checked with `python3 -I`: the response is 15 in all three, as A says. **The reading (the assistant):** "Observing the response alone cannot distinguish these organizations" is right, but two further measurements suffice in the model: communicated significance separates withheld authority (90) from the other two, and the originating demand separates relief (15) from attenuation (90). The inverse problem is one of what is observed, not one the architectures leave unsolvable; the hard part is measuring the originating demand at its own level, which is this question's difficulty again. The wording of this reading is the assistant's (Claude, in this session); adopting it is the owner's call. [LEAD-tmpkhlh1](../leads.d/LEAD-tmpkhlh1.md) would test it. The question stays open.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A22 §9, A24 §12
+
+
+A22 builds the affective instance, three communities under a common hub and
+coupled to one another, and the threshold at which shared affect outlasts
+the hub's withdrawal (k > 0.2, checked); A24, after the owner's U13, lists
+what persistence alone cannot tell apart: learned individual dispositions,
+residual exposure, continued authority, a self-maintaining collective. Filed
+as [CLAIM-tmpfk3w1](../claims.d/CLAIM-tmpfk3w1.md), which bears on this question and adds nothing to its
+answer beyond [CASE-333](../cases.d/CASE-333.md)'s lesson in a new domain. A24 §12's probes are in
+[LEAD-tmpu96ro](../leads.d/LEAD-tmpu96ro.md).

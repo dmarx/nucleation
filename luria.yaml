@@ -246,6 +246,21 @@ vocabularies:
       religion:
         label: Religion
         blurb: 'religion as a subject — its relation to science, religious belief and practice, and how religious practitioners are treated'
+      sycophancy:
+        label: Sycophancy
+        blurb: 'a model telling its users what they want to hear — flattery, agreement, feedback sycophancy and its drivers in pretraining, preference data and deployment, and its continuity with reward hacking and tampering (ADR-tmp2n1mu)'
+      shortcut-learning:
+        label: Shortcut learning
+        blurb: 'a learner acquiring a correlate of what its objective rewards instead of the thing, and failing off the training family — spurious features, simplicity bias, and shortcuts against proxy optima (ADR-tmp2n1mu)'
+      search-and-ranking:
+        label: Search and ranking
+        blurb: 'rankings and the populations optimizing against them — search engine optimization, Goodhart and Campbell effects on indicators, performative prediction, and the incentives of a ranking''s owner (ADR-tmp2n1mu)'
+      persuasion-and-influence:
+        label: Persuasion and influence
+        blurb: 'changing what others believe or do — persuasion and its psychology, manipulation, coercion and coercive control, malign influence campaigns, and the definitions of lying, deception and misleading (ADR-tmp2n1mu)'
+      insight-and-delusion:
+        label: Insight and delusion
+        blurb: 'the felt quality of insight and its failures — false insight, apophany, delusion and its formation, self-deception, psychedelic meaningfulness, and delusions arising with chatbots (ADR-tmp2n1mu)'
       anthology-candidate:
         label: Anthology candidate
         blurb: 'a curation flag, not a subject — somebody judged the Anthology of the SOTA may want this work as well; it stays here unless a transfer is decided, and is never a primary topic (ADR-005, ADR-048; group: flags)'
@@ -383,6 +398,10 @@ vocabularies:
       migration:
         label: Migration
         blurb: what moves between this record and the Anthology of the SOTA, and why
+      style:
+        label: Style
+        blurb: a standing rule for how entries are written, applied each time one is; the style guide
+          (docs/style-guide.md) is generated from the decisions carrying this tag
   claim-roles:
     label: Voices
     blurb: "Whose voice a CLAIM is in, within the record's own deliberation. Not whether the record believes
@@ -801,6 +820,12 @@ vocabularies:
           assessments as attributable judgements, journals as feeds over editors, and what a host does not
           supply; atlas scope 15 (ADR-146). What a record of inquiry keeps stays with records-of-inquiry,
           the record's own machinery with record-as-apparatus
+      gamed-evaluators:
+        label: Gamed evaluators
+        blurb: what happens when a bounded evaluator judges by cheap signals of what it values and something
+          is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an
+          agent acting on it from outside — and what restores the evaluator; the integrating argument of
+          the threads on false insight, sycophancy, shortcut learning, search and influence (ADR-tmp2n1mu)
   works:
     label: Works
     blurb: A manuscript the record's claims are marshalled into. Membership says a claim is in the work;
@@ -2531,6 +2556,15 @@ schemes:
         many: true
         converse: integrates
         derived: true
+      summarized_by:
+        label: Summarized in
+        blurb: the executive summary (EXEC) that reads this account for a person, one per account,
+          written by `luria link --fix` from its `summarizes`
+        scheme: EXEC
+        required: false
+        many: true
+        converse: summarizes
+        derived: true
       integrates:
         label: Integrates
         blurb: every entry the account puts together, its part accounts among them; the
@@ -2558,6 +2592,74 @@ schemes:
         label: Superseded by
         blurb: the account that revised this one, or the claim its content returned to (the decision making SYNTHESIS an account)
         scheme: [SYNTHESIS, CLAIM]
+        required: false
+        many: true
+        converse: supersedes
+        required_when:
+          status:
+          - Superseded
+  EXEC:
+    title: Executive summaries
+    blurb: >-
+      A line of inquiry, or a part of one, told in the record's voice to a reader outside it (a new collaborator, someone
+      the argument is made to, a manuscript's reader): what the line asks, where it has got to, its
+      standing, what is open and what would move it next, in plain prose that presumes a reader
+      who has not read the line's entries. It summarizes one SYNTHESIS, the scope's account; a gap
+      that writing it finds is filled on the record, as an entry it cites, never in its prose
+      alone; the synthesis stays the record's working
+      map, and the executive summary is its reading for a person, and the nearest thing the record
+      has to a manuscript's abstract (the decision adding the EXEC scheme).
+    dir: record/summaries.d
+    output: docs/summaries
+    active: Current
+    render: index
+    allocate: merge
+    fields:
+      status:
+        vocabulary: synthesis-statuses
+      tags:
+        vocabulary: topics
+        many: true
+        required: true
+        closed: true
+      line:
+        vocabulary: lines
+        many: true
+        required: true
+      works:
+        vocabulary: works
+        many: true
+        required: false
+    axis: line
+    retires_on: Superseded
+    successor: superseded_by
+    references:
+      summarizes:
+        label: Summarizes
+        blurb: the one SYNTHESIS this summary is the reading of, a line's account or a part's; what
+          the summary needs and it lacks is filed as its own entry and cited
+        scheme: SYNTHESIS
+        required: true
+        many: true
+        converse: summarized_by
+      bears_on:
+        label: Bears on
+        blurb: a question the summary reports as answered or open
+        scheme: QUESTION
+        required: false
+        many: true
+      supersedes:
+        label: Supersedes
+        blurb: the earlier summary of the same line, written by `luria link --fix` from its `superseded_by`
+        scheme: EXEC
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
+      superseded_by:
+        label: Superseded by
+        blurb: the summary that replaced this one when the line moved
+        scheme: EXEC
         required: false
         many: true
         converse: supersedes
@@ -2849,5 +2951,8 @@ views:
   readings-by-line:
     template: record/views.d/readings-by-line.md.j2
     output: docs/readings-by-line.md
+  style-guide:
+    template: record/views.d/style-guide.md.j2
+    output: docs/style-guide.md
 site:
   social_cards: false

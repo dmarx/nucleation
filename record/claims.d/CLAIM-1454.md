@@ -139,3 +139,16 @@ That the sigmoidal coupling is right for interests. It is one coupling
 that gives the property the transient-support reading needs; which
 holds is empirical, the dependence of valuation growth on competence at
 low competence ([LEAD-285](../leads.d/LEAD-285.md)'s interest-development case).
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", A31 §3
+
+
+A31 cites this claim as "more recent analysis of self-maintaining interests"
+that "reminds us that self-maintaining interest is not inherently
+pathological". The claim says something narrower: under linear coupling
+support changes only timing, and a coupling weak at low competence gives
+[CLAIM-1310](CLAIM-1310.md)'s threshold. Nothing in it is about pathology. A's point stands
+on its own and is held in [CLAIM-tmprmqsf](CLAIM-tmprmqsf.md), the assistant's reading of A31's
+reinforcement model: the fold that gives any self-reinforcing interest its
+hysteresis does not tell addiction from passion. A misapplication; no
+change.

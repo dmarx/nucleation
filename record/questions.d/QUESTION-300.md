@@ -4,7 +4,12 @@ status: Open
 formerly:
 - QUESTION-tmprbq0b
 title: "Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 tags:
 - altruism
 - self
@@ -98,3 +103,9 @@ treats identification with future generations as one route to concern but
 cannot say whether the concern is self-interested; efficacy toward future
 generations, a route with no self in it, predicts responsibility as
 strongly (r = .58) as identification does (.54).
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
+
+<!-- inactive-ok-file: CLAIM-tmphxx78 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A12 §4 (ChatGPT) sets Batson's empathy–altruism hypothesis ([CLAIM-494](../claims.d/CLAIM-494.md)), Cialdini's self–other merging ([NOTE-1444](../notes.d/NOTE-1444.md)) and Miyazono and Inarimori's group identification ([THEORY-1570](../theory.d/THEORY-1570.md)) side by side, cited accurately, and draws this question's condition without citing it: "we should not assume that A and B constitute a relevant higher-level self merely because A cares about B. That would make the extended-self account unfalsifiable: every instance of altruism could be redescribed as egoism by expanding the boundary of the self to encompass its beneficiary. We need independent criteria for organizational individuation." That is [CLAIM-492](../claims.d/CLAIM-492.md) and this question's demand for "a criterion of the self's extent that is independent of what the agent cares about". A's first closing question ("Under what conditions does incorporating another perspective's concerns into an organization's motivational structure constitute an extension of the self, rather than an other-oriented relation between distinct perspectives?") is this question restated for organizations and is not filed separately. A's addition is level-conditional: one act can be other-oriented at the level of its agent and self-regulation at the level of the composite, "provided the relevant organization actually exists", which is the exchange's level-conditional affect ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)) applied to helping. The reading is the assistant's (Claude, in this session). No status change.

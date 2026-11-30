@@ -21,7 +21,7 @@ summary: >-
   [CLAIM-1349](../claims.d/CLAIM-1349.md), [CLAIM-1348](../claims.d/CLAIM-1348.md) and [CLAIM-1347](../claims.d/CLAIM-1347.md) are three alternative
   answers, filed for the owner to choose among.
 ---
-<!-- inactive-ok-file: CLAIM-039 CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 CLAIM-446 CLAIM-1233 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-442 CLAIM-527 CLAIM-435 CLAIM-1233 TERM-076 THEORY-101 — Proposed; the entries this question asks about, with their standing -->
 <!-- inactive-ok-file: CLAIM-1349 CLAIM-1348 CLAIM-1347 CLAIM-1437 CLAIM-1376 — Proposed or new; the alternative answers filed with this question -->
 
 # QUESTION-544: What is affect, as the kind the record's affective entries are kinds of: claims to precedence, any concern-relative regime claimed or granted, or no single kind?
@@ -86,3 +86,9 @@ grant side.
 
 The question and the alternatives are the assistant's (Claude, in this
 session); which, if any, the record adopts is the owner's call.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A9
+
+<!-- inactive-ok-file: CLAIM-tmpofhrc CLAIM-tmphxx78 CLAIM-tmpa4257 CLAIM-tmpfy74l CLAIM-tmptjo0d — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §8 (ChatGPT, 2026-11-28) says its first two candidates "bear most directly on QUESTION-544 (*Open*), particularly alternatives D and E". Filed from the exchange, each Proposed: the owner's U3 extended by A, that affective communication and its grant need no experience ([CLAIM-tmpofhrc](../claims.d/CLAIM-tmpofhrc.md)); the owner's U5, that affect is level-conditional ([CLAIM-tmphxx78](../claims.d/CLAIM-tmphxx78.md)), which holds on D and E and would have to be stated kind by kind on C; A's objection to D's "a grant is the claim's uptake" ([CLAIM-tmpa4257](../claims.d/CLAIM-tmpa4257.md)); A's conditions for attributing affect at a level ([CLAIM-tmpfy74l](../claims.d/CLAIM-tmpfy74l.md)); and inter-level communication as translation ([CLAIM-tmptjo0d](../claims.d/CLAIM-tmptjo0d.md)), which fits E's recursion. None chooses among A to E. The question stays open.

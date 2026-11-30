@@ -328,7 +328,18 @@ the ledger found, not only when the owner asks.
     toy model, check both that the numbers are right and that each
     parameter means what the conclusion takes it to mean. In the exchange
     "Memes, Contracts, and Systemic Normativity" three corrections out of
-    three were of the second kind, and one was the checker's own;
+    three were of the second kind, and one was the checker's own.
+    Check a third thing too: which of the conclusions the model builds
+    in. A result that holds by construction is an assumption the model
+    illustrates, not one it shows. That covers a term stipulated to
+    produce the outcome, a parameter that restates the conclusion, and a
+    priority set in the setup. Run the model with the suspect term
+    removed or neutralized, and say what is left. In the exchanges "Hyper
+    Palatable Foods Explained" and "Explain Questions Answer Game", eight
+    of A's models did not show what A read from them. In three the
+    verdict was built in: a default from the one ungoverned input, a
+    stipulated self-production term, and an assurance priority. The
+    other five were misread, by number or by parameter;
   - *a question*: when the gap is open and the record should hold it so;
   - *a lead* (ADR-109): for a test or reading that would settle it.
 - **Say which gap it fills** and which turn or passage it answers. The

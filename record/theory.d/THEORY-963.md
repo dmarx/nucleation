@@ -61,7 +61,6 @@ corroborates:
 - CLAIM-446
 ---
 <!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; the earlier statement this one completes, nothing here rests on it -->
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim whose variants are classified here, nothing here rests on it -->
 # THEORY-963: Partial-monitoring regret has four classes
 
 ## Source

@@ -25,7 +25,6 @@ summary: >-
   each one's limit. Deferred with its line on filing; Open since the owner
   reopened the line on 2026-10-23.
 ---
-<!-- inactive-ok-file: CLAIM-039 — Proposed; the organizational-affect claim this question bears on, its line reopened on 2026-10-23 -->
 
 # QUESTION-044: When an organization is said to be angry or afraid, is the emotion fixed by a mode of action readiness the organization has, or by the attributor's emotion concept grouping variable states?
 

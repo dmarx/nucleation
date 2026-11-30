@@ -295,3 +295,21 @@ Crawford's The World Beyond Your Head ([LIT-2574](../literature.d/LIT-2574.md)) 
 ## Note of 2026-11-13: Crawford's interview, read
 
 Crawford's 2017 interview ([THEORY-1839](../theory.d/THEORY-1839.md)), a stand-in for The World Beyond Your Head, shares this claim's premise, that attention is the resource monetized: "people are a captive audience and that their mental space could be monetized". It says nothing of optimization or clickbait, and puts the problem in "political economy", not technology. No relation; no change.
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U4–A7, U5–A9
+
+<!-- inactive-ok-file: CLAIM-tmpv5kyd CLAIM-tmp9knk2 CLAIM-tmpohvol CLAIM-tmpksnxi CLAIM-tmp5s1lk — Proposed, Deferred or new; the entries this note of 2026-11-28 names -->
+
+A development and a narrowing, in A's voice, on the owner's U4, which
+calls this "a topic which has already been previously explored" and
+places it in "a broader curatorial problem" ([CLAIM-tmpv5kyd](CLAIM-tmpv5kyd.md)). A7 states
+the claim correctly, as Proposed, and its evidence correctly: [NOTE-1794](../notes.d/NOTE-1794.md)
+(12,448 tests; about 2.3% relative per negative word), [NOTE-1745](../notes.d/NOTE-1745.md) (27
+papers, 55,332 articles; original local civic content from a median of
+30 to 13.5 per edition), [NOTE-1761](../notes.d/NOTE-1761.md) (about 5–11 basis points), and [ARG-088](../arguments.d/ARG-088.md)'s
+verdict that the central causal step is not established. A adds the
+curator's objective inversion ([CLAIM-tmp9knk2](CLAIM-tmp9knk2.md)), demand reproduction
+([CLAIM-tmpohvol](CLAIM-tmpohvol.md)) and capture as a dimension apart from saturation
+([CLAIM-tmpksnxi](CLAIM-tmpksnxi.md)). A9 §7 offers a narrower restatement, attention revenue
+favouring appetitive over consummatory effects ([CLAIM-tmp5s1lk](CLAIM-tmp5s1lk.md)), with a
+test ([LEAD-tmpmj9fc](../leads.d/LEAD-tmpmj9fc.md)); it "complements rather than replaces" this claim.

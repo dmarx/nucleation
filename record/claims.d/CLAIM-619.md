@@ -13,7 +13,7 @@ statement: >-
   control, and the test alone does not say whether the response finks the
   disposition to be corrected, masks it, or changes only the challengers'
   access and incentives
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-11-07'
@@ -66,6 +66,10 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 9 §7; Part IV figure (ADR-147).
     No change of title or status.
+- version: 8
+  date: '2026-11-28'
+  note: >-
+    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -254,3 +258,9 @@ and 2 are the next reading. No status change.
 ## Note of 2026-11-18: what holds it back
 
 It is stated in [TERM-118](../terms.d/TERM-118.md), which is not adopted: the term's settle condition, that every use of "disposition" says which bearer and which sense, is unmet in [ARG-069](../arguments.d/ARG-069.md), which leaves its bearer open, in [ARG-059](../arguments.d/ARG-059.md), which still calls this claim a fink of the disposition to be corrected though the term's finking row and this claim's version 2 say the diagnostic does not establish one, and in [CLAIM-697](CLAIM-697.md), which names its bearer but not its sense. Its premises [CLAIM-402](CLAIM-402.md) and [CLAIM-406](CLAIM-406.md) and its grounds are held, and no objection is filed.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
+
+<!-- inactive-ok-file: CLAIM-tmp0978f CLAIM-tmpx4v58 LIT-tmpa0o2o LIT-tmpizdqf LIT-tmpyxe8j — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+
+A16 §2 (ChatGPT) cites this claim accurately, "organizations that respond to credible challenges by diminishing the capacity for future challenge", and offers psychological safety research as "a plausible, empirically investigable mechanism through which such self-immunization can occur", with the self-immunizing organization in whose sequence "The communicator is penalized", "Subsequent failures remain unreported", "Existing governance appears increasingly successful". A16 §8's "The organization can effectively transform a communication *about a problem* into a problem *about the communicator*" is this claim's "classifying the challenge as the problem", which A reads as a cross-level translation of the communication's significance (A16 §8's table of receiving interpretations). The exchange adds two entries beside it: [CLAIM-tmpx4v58](CLAIM-tmpx4v58.md), that a response's effect on the problem and its effect on future reporting are separate, so an organization can act on every report and still be this claim's; and [CLAIM-tmp0978f](CLAIM-tmp0978f.md), the counting identity under "absence reads as success". The mechanism A cites is registered, unread ([LIT-tmpa0o2o](../literature.d/LIT-tmpa0o2o.md), [LIT-tmpizdqf](../literature.d/LIT-tmpizdqf.md), [LIT-tmpyxe8j](../literature.d/LIT-tmpyxe8j.md)). The reading is the assistant's (Claude, in this session). No status change.

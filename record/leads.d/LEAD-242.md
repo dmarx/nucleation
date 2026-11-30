@@ -31,7 +31,7 @@ summary: >-
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1322 CLAIM-1252 ARG-243 CASE-405 — Proposed or Open; the claims advanced, the argument and the held lead and case -->
+<!-- inactive-ok-file: CLAIM-1322 CLAIM-1252 ARG-243 — Proposed or Open; the claims advanced, the argument and the held lead and case -->
 
 # LEAD-242: Test whether an institution's answerability to those it affects survives perturbations that make it unprofitable or unobserved, such as credible alternatives appearing, scrutiny ending, a hidden harm coming to light, costly internal objection and leadership turnover
 

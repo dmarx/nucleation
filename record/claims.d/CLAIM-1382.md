@@ -24,6 +24,7 @@ defeated_if: >-
   signal from what it signals (CLAIM-1373); or that heavy users'
   measured need satisfaction does not rise.
 tags:
+- insight-and-delusion
 - motivation
 - well-being
 - psychopathology-and-treatment

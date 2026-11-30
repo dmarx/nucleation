@@ -46,7 +46,6 @@ summary: >-
   replication and one null. The authors hedge it with "may" and "many
   results could be seen to suggest".
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim and companion reading this bears on, named -->
 
 # THEORY-917: Anxiety types split directed exploration, weakly
 

@@ -29,7 +29,7 @@ summary: >-
   own evidence. It would also place cases on A8's ladder of reach over
   demand ([CLAIM-1430](../claims.d/CLAIM-1430.md)). The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1443 CLAIM-1430 ARG-265 ARG-071 CASE-405 — new or Proposed; the claims it would test, the argument it answers and held entries whose cautions it keeps -->
+<!-- inactive-ok-file: CLAIM-1443 CLAIM-1430 ARG-265 ARG-071 — new or Proposed; the claims it would test, the argument it answers and held entries whose cautions it keeps -->
 
 # LEAD-306: Compare optimization regimes that eroded their evaluators with matched regimes that stayed constrained, coding each mechanism's evidence separately
 

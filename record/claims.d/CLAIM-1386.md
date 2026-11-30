@@ -1,19 +1,32 @@
 ---
 number: 1386
-status: Proposed
 formerly:
 - CLAIM-tmpaqezl
+status: Active
 title: 'Action readiness is subthreshold potentiation'
 statement: >-
   Frijda's action readiness is, in the record's activation model, a
   concern-relative raising of a class of actions' activation toward the
   threshold at which they are taken: a state of readiness is that
-  potentiation while it stays below threshold, felt or not and with no
-  overt action, and control precedence is what the potentiated class shows
-  once it crosses and competes with other actions; valence, read as the
+  potentiation while it stays below threshold, felt or not, and possibly
+  with no overt action, since below threshold it acts with probability
+  under one half, and control precedence is what the potentiated class
+  shows once it crosses and competes with other actions; valence, read as the
   direction of the predisposition, is which actions the potentiation
   favours
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-11-29'
+  note: >-
+    Status Proposed → Active at the status review's ruling; the owner
+    asked for this audit on 2026-11-29 and assents by merging (ADR-057).
+    grounds THEORY-055 dropped: the body uses only LIT-540's description
+    of states of readiness, read in NOTE-433, an attribution, and not the
+    account's elicitation or mode theses (ADR-058). Statement corrected,
+    since under CLAIM-550's σ a subthreshold class still acts with
+    probability below one half; the clause was: felt or not and with no
+    overt action.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -30,8 +43,6 @@ line:
 - organizational-affect
 rests_on:
 - CLAIM-550
-grounds:
-- THEORY-055
 uses:
 - TERM-094
 complements:

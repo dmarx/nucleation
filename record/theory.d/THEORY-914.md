@@ -44,7 +44,6 @@ summary: >-
   therapy in patients works by inhibitory learning alone. The authors
   allow that habituation also plays a part.
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim this bears on, named, nothing here rests on it -->
 
 # THEORY-914: Extinction adds inhibition, does not erase
 

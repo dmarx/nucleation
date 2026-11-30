@@ -301,3 +301,14 @@ On [CLAIM-1418](CLAIM-1418.md), it is that the content is in a format those proc
 read, as the J-space is for report and flexible inference in [THEORY-865](../theory.d/THEORY-865.md).
 Unfelt valence would then be valence used outside that format. This is an
 analogy across systems and gives no edge. No status change.
+
+## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U4–A7
+
+<!-- inactive-ok-file: TERM-161 THEORY-101 CLAIM-tmpofhrc — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+
+A5 §6 (ChatGPT, 2026-11-28) cites this claim and [NOTE-330](../notes.d/NOTE-330.md) correctly, and reads feeling as "an additional mode through which affective information becomes available to other organizational processes", a regulatory function "without making it a prerequisite for affective regulation". That is this claim's account. Two further points, A's:
+
+- **Three kinds of access** (A7 §7): regulatory (automatic compensation; automated allocation), affective (a signal modifies readiness; a report mobilizes processes), representational (conscious recognition of hunger; an explicit assessment of a shortage). "None necessarily entails the others", and an organization "could have a representation of its condition that exercises almost no influence over its actual regulation". The last is the converse of this claim's condition that the model be "used elsewhere in the system": a model unused is not felt valence on this claim.
+- **Four integrations** (A7 §8): physiological, motivational, representational, phenomenal, "A composite agent might exhibit the first three without establishing the fourth", set beside [TERM-161](../terms.d/TERM-161.md)'s organizational and phenomenal singularity and against [THEORY-101](../theory.d/THEORY-101.md): "what Veit characterizes as a common currency of evaluative communication is one particular form of affective integration at a particular level". A says this "does not defeat Veit's identification"; it only asks "*which* integration, *at which* level, is proposed to be phenomenal". It does not answer [THEORY-101](../theory.d/THEORY-101.md)'s objection to [CLAIM-039](CLAIM-039.md).
+
+[CLAIM-tmpofhrc](CLAIM-tmpofhrc.md), filed from the exchange, says the communication of affect can run unfelt; it leaves this claim standing. No change.

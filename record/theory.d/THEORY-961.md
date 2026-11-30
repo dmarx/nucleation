@@ -63,7 +63,6 @@ summary: >-
 bears_on:
 - QUESTION-272
 ---
-<!-- inactive-ok-file: CLAIM-446 — Proposed; the claim whose check variant is the boundary case here, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-964 — Superseded by THEORY-963; its summary of the lower bound repeats the slip corrected here, nothing here rests on it -->
 # THEORY-961: Degenerate actions don't create neighbour pairs
 

@@ -1,6 +1,6 @@
 ---
 number: 1302
-status: Proposed
+status: Superseded
 formerly:
 - CLAIM-tmpmq8lk
 title: 'A feed''s memory is provenance, not cache'
@@ -10,7 +10,7 @@ statement: >-
   was shown and a memory says why, so a feed can be modelled as a versioned
   query with an append-only history of editorial actions, and curation
   becomes part of the record it curates
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-25'
@@ -25,6 +25,15 @@ history:
     Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
     exchange "Hyper article interpretation" states its proposition without
     citing it, in §6. No other change.
+- version: 4
+  date: '2026-11-28'
+  note: >-
+    Superseded by CLAIM-tmpb476o, which restates it in the owner's terms
+    of U17 of the exchange "Explain Questions Answer Game" (2026-11-28): a
+    feed is a cache, and what this claim described is a record. The
+    content is unchanged; on U17 this wording, "a feed's memory is
+    provenance, not cache", is false by definition. Demonstrated at the
+    owner's request; merging it is the owner's adoption.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,9 +65,13 @@ summary: >-
   the owner's call.
 works:
 - hyperarticles
+superseded_by:
+- CLAIM-tmpb476o
 ---
+<!-- inactive-ok-file: CLAIM-tmpb476o — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 
-<!-- inactive-ok-file: TERM-177 CLAIM-250 CLAIM-1321 — Proposed; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
+<!-- inactive-ok-file: TERM-177 until 2027-02-28 — Superseded; a premise this claim depends on (`uses`), replaced by the owner's feed (cache); this claim is itself superseded, by its restatement in the new terms -->
+<!-- inactive-ok-file: CLAIM-250 CLAIM-1321 — Proposed or Superseded; the owner's feed, what a record should preserve through revision, and the assistant's refinement -->
 
 # CLAIM-1302: A feed's memory is provenance, not cache
 
@@ -89,3 +102,22 @@ further and says where a luria record keeps each part.
 Not that the history must be append-only in a luria record, which rewrites
 its entries to stay true and leaves the history of what was written to git
 ([LU-DP-017](https://github.com/dmarx/luria/blob/main/docs/design-principles.md#dp-17)).
+
+## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U14–A29
+
+
+The owner, at U17
+(https://chatgpt.com/share/6b0b4302-d914-83ea-a591-77a10c9f6ff2):
+"CLAIM-1302 is describing a feed with additional specific structure. a
+"feed" is just a cache, we should come up with a new term the structure
+claim-1302 is describing. the main property of a feed is just its memory.
+maybe we could use the term "record" here". The owner's U14 had used "feed"
+for a cache of what a position has received, and A28 §1 first read this
+claim as describing a second function of one feed ("Feed as cache | Feed as
+memory"). U17 makes them two things: the feed ([TERM-tmpe1umo](../terms.d/TERM-tmpe1umo.md)) and the record
+([TERM-tmpcxbrk](../terms.d/TERM-tmpcxbrk.md)), bound by [DISTINCTION-tmpz91qv](../distinctions.d/DISTINCTION-tmpz91qv.md). On that reading this claim's
+content survives as a claim about records, and A29 proposes the retitle
+"Curatorial records preserve the provenance of selection". Neither the title
+nor the status is changed here; restating the claim in the new term, and
+whether "not cache" then still says anything about feeds, is the owner's
+call.

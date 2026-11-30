@@ -7,7 +7,7 @@ title: 'cut'
 statement: >-
   cut, and which sense: a Cartesian cut, Pattee's epistemic cut, or Barad's
   agential cut, enacted by an apparatus
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-29'
@@ -36,6 +36,16 @@ history:
     Now draws on THEORY-1076, Bohr's separation, "fixed and epistemic",
     which "is not the third sense, which is movable and ontological".
     First application of draws_on (ADR-095). No other change.
+- version: 6
+  date: '2026-11-29'
+  note: >-
+    Now draws on THEORY-tmp9knln, the reading of Barad's 2012 essay
+    (LIT-1869, read in full in NOTE-1458), filed under ADR-tmpxnntk: the
+    agential cut, intra-action and agential separability, which the
+    term's third sense takes from her, are now held as her report. The
+    parts the essay does not state (an apparatus in general, a movable
+    cut) still rest on THEORY-1076's quotations from Barad 2007. No
+    other change.
 tags:
 - philosophy-of-science
 - metaphysics
@@ -58,6 +68,7 @@ complements:
 - TERM-089
 draws_on:
 - THEORY-1076
+- THEORY-tmp9knln
 ---
 <!-- inactive-ok-file: LIT-1653 LIT-1657 — Unavailable or Deferred; Barad's texts, unread; the agential sense is the exchange's account of her and the readings' quotations -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim stated in the agential sense -->
