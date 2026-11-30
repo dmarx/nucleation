@@ -55,7 +55,6 @@ summary: >-
   of the docs index against the views, and sequencing units that touch the
   same entries.
 ---
-<!-- inactive-ok-file: ADR-161 ADR-156 ADR-157 ADR-158 ADR-159 ADR-160 — Proposed or new; the decisions this retrospective reviews or that the session prompted -->
 
 # RETRO-tmpt3y19: The session of 2026-11-28 to 30
 
