@@ -55,34 +55,34 @@ summary: >-
   of the docs index against the views, and sequencing units that touch the
   same entries.
 ---
-<!-- inactive-ok-file: ADR-tmpp4mz4 ADR-156 ADR-157 ADR-158 ADR-159 ADR-160 ADR-127 ADR-121 ADR-110 — Proposed or new; the decisions this retrospective reviews or that the session prompted -->
+<!-- inactive-ok-file: ADR-tmpp4mz4 ADR-156 ADR-157 ADR-158 ADR-159 ADR-160 — Proposed or new; the decisions this retrospective reviews or that the session prompted -->
 
 # RETRO-tmpt3y19: The session of 2026-11-28 to 30
 
 ## What it covers
 
-One session under the dialectic regime (ADR-127), from 2026-11-28 to
+One session under the dialectic regime ([ADR-127](../decisions.d/ADR-127.md)), from 2026-11-28 to
 2026-11-30, in this order:
 
 - **Filing.** Two ChatGPT exchanges ("Hyper Palatable Foods Explained",
-  "Explain Questions Answer Game") filed in #888, with the feed and record
-  demonstration in #889 and two dialectic batches (#890, #894).
-- **A reader's layer.** Executive summaries (ADR-156) and the first one,
-  EXEC-001, revised through two rounds of the owner's review in #892.
-- **A status review** of organizational affect (#895): ten promotions.
+  "Explain Questions Answer Game") filed in [#888](https://github.com/dmarx/nucleation/issues/888), with the feed and record
+  demonstration in [#889](https://github.com/dmarx/nucleation/issues/889) and two dialectic batches ([#890](https://github.com/dmarx/nucleation/issues/890), [#894](https://github.com/dmarx/nucleation/issues/894)).
+- **A reader's layer.** Executive summaries ([ADR-156](../decisions.d/ADR-156.md)) and the first one,
+  [EXEC-001](../summaries.d/EXEC-001.md), revised through two rounds of the owner's review in [#892](https://github.com/dmarx/nucleation/issues/892).
+- **A status review** of organizational affect ([#895](https://github.com/dmarx/nucleation/issues/895)): ten promotions.
 - **Two decisions on readings.** A reading an adopted term draws on is
-  held (ADR-158), and readings carry a warrant and are held by the claims'
-  test (ADR-tmpp4mz4, #896).
-- **The style guide** (ADR-157) with two rules on the assistant's own
-  writing (ADR-159, ADR-160) and eight claims persisting their reasoning
-  (#893).
-- **The promotion** of the batch to main, which took #884's back-merge,
-  #898 and #899 to land.
+  held ([ADR-158](../decisions.d/ADR-158.md)), and readings carry a warrant and are held by the claims'
+  test ([ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md), [#896](https://github.com/dmarx/nucleation/issues/896)).
+- **The style guide** ([ADR-157](../decisions.d/ADR-157.md)) with two rules on the assistant's own
+  writing ([ADR-159](../decisions.d/ADR-159.md), [ADR-160](../decisions.d/ADR-160.md)) and eight claims persisting their reasoning
+  ([#893](https://github.com/dmarx/nucleation/issues/893)).
+- **The promotion** of the batch to main, which took [#884](https://github.com/dmarx/nucleation/issues/884)'s back-merge,
+  [#898](https://github.com/dmarx/nucleation/issues/898) and [#899](https://github.com/dmarx/nucleation/issues/899) to land.
 
 ## What went well, and why
 
 - **Corrections became rules where they arose.** The owner's review of
-  #892 produced, inside #892: the record's voice and an external reader;
+  [#892](https://github.com/dmarx/nucleation/issues/892) produced, inside [#892](https://github.com/dmarx/nucleation/issues/892): the record's voice and an external reader;
   standing stated in the status vocabulary rather than in "firm";
   load-bearing Proposed entries listed as promotion candidates; gaps
   filled as entries rather than as prose; one summary per synthesis. Each
@@ -93,10 +93,10 @@ One session under the dialectic regime (ADR-127), from 2026-11-28 to
   cluster each, reported with exact text; the coordinator ruled; each
   reviewer applied its own files. The reviews caught errors that a quick
   pass would have promoted:
-  - CLAIM-tmpkgomx's unbounded case was false when R_Y ≥ R_X;
-  - CLAIM-tmpaqezl's "no overt action" overstated the model;
-  - CASE-405 overread non-significant after-agreement terms;
-  - CLAIM-tmpfk3w1 turned out stronger than stated, since withdrawal
+  - [CLAIM-1508](../claims.d/CLAIM-1508.md)'s unbounded case was false when R_Y ≥ R_X;
+  - [CLAIM-1386](../claims.d/CLAIM-1386.md)'s "no overt action" overstated the model;
+  - [CASE-405](../cases.d/CASE-405.md) overread non-significant after-agreement terms;
+  - [CLAIM-1503](../claims.d/CLAIM-1503.md) turned out stronger than stated, since withdrawal
     cannot tell coupling from individual gain at all.
   Every entry kept Proposed got a note saying what holds it back, and the
   rulings that were the owner's went to checkboxes.
@@ -109,27 +109,27 @@ One session under the dialectic regime (ADR-127), from 2026-11-28 to
 - **The record's own account governed the assistant.** The style rules
   against performed affect and for the outside frame rest on the record's
   claims about sycophancy as reflexive control of an evaluator, and were
-  persisted as claims that can be argued with (#893).
+  persisted as claims that can be argued with ([#893](https://github.com/dmarx/nucleation/issues/893)).
 
 ## What did not go well
 
-- **Back-merge debt.** Promotion #859's back-merge into staging was done
-  on 2026-11-28 but carried inside the session pull request #884, which
+- **Back-merge debt.** Promotion [#859](https://github.com/dmarx/nucleation/issues/859)'s back-merge into staging was done
+  on 2026-11-28 but carried inside the session pull request [#884](https://github.com/dmarx/nucleation/issues/884), which
   waited two days on the owner's approval of its other work. Meanwhile
   staging moved on under temporary codes main had already concretized.
   The cost:
   - Promote failed;
-  - #884 had 18 conflicts, the promotion's own back-merge was skipped
-    when a lint failed, and #899 had 20 conflicts;
+  - [#884](https://github.com/dmarx/nucleation/issues/884) had 18 conflicts, the promotion's own back-merge was skipped
+    when a lint failed, and [#899](https://github.com/dmarx/nucleation/issues/899) had 20 conflicts;
   - each needed temporary codes carried to concrete ones from `formerly:`
     by a script written for the occasion;
   - git's rename detection put one renamed file's frontmatter inside a
     conflict hunk, and taking staging's side dropped its `number:` and
-    `formerly:` (CLAIM-1386). The check caught it before commit.
-  RETRO-012's rule, merge commits only, was kept every time. What it does
+    `formerly:` ([CLAIM-1386](../claims.d/CLAIM-1386.md)). The check caught it before commit.
+  [RETRO-012](RETRO-012.md)'s rule, merge commits only, was kept every time. What it does
   not cover is how long a back-merge may wait.
-- **Too many open pull requests on the same entries.** #889, #891, #892,
-  #893, #895, #896 and #897 were open together, several touching the
+- **Too many open pull requests on the same entries.** [#889](https://github.com/dmarx/nucleation/issues/889), [#891](https://github.com/dmarx/nucleation/issues/891), [#892](https://github.com/dmarx/nucleation/issues/892),
+  [#893](https://github.com/dmarx/nucleation/issues/893), [#895](https://github.com/dmarx/nucleation/issues/895), [#896](https://github.com/dmarx/nucleation/issues/896) and [#897](https://github.com/dmarx/nucleation/issues/897) were open together, several touching the
   organizational-affect entries, and each merge into staging made the
   others re-merge.
 - **The assistant's slips that reached review or main.**
@@ -166,8 +166,8 @@ One session under the dialectic regime (ADR-127), from 2026-11-28 to
 4. **Sequence units that touch the same entries.** A unit that edits
    entries another open unit edits waits for it, or joins it.
 5. **"Objects a pull request needs are filed in it"** is a candidate
-   amendment to ADR-071, for the owner.
-6. **The warrant sweep.** ADR-tmpp4mz4's pilot covered five readings; the
+   amendment to [ADR-071](../decisions.d/ADR-071.md), for the owner.
+6. **The warrant sweep.** [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md)'s pilot covered five readings; the
    rest go line by line with each line's status review.
 
 ## The devlog notes it answers
@@ -177,7 +177,7 @@ One session under the dialectic regime (ADR-127), from 2026-11-28 to
 - 2026-11-29, 19:05: objects a pull request needs are filed in it.
   Recommendation 5.
 - 2026-11-29, 20:47: readings stayed Proposed because status carried
-  evidential strength. Answered by ADR-tmpp4mz4.
+  evidential strength. Answered by [ADR-tmpp4mz4](../decisions.d/ADR-tmpp4mz4.md).
 - 2026-11-30, 01:19: a new view needs its docs index entry. Recommendation
   3.
 
