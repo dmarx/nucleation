@@ -113,3 +113,35 @@ as claims:
 - [CLAIM-301](../claims.d/CLAIM-301.md)'s case for [CLAIM-192](../claims.d/CLAIM-192.md): a scope mismatch, question drift within
   one exchange;
 - [CASE-183](../cases.d/CASE-183.md)'s count as silent on productivity: trivial.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A8 §1
+
+<!-- inactive-ok-file: CLAIM-772 CLAIM-773 CLAIM-779 CLAIM-630 — Proposed; the line's newer contraction and drift claims and the claim the rule note concerns -->
+
+A8 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
+drafts an executive summary of this line and says "The record's current
+filing rule treats recurrence as evidence that an argument should acquire
+an address (ADR-032)". Auditing that draft against this account found two
+places where the account has fallen behind the record.
+
+- **The rule it meets at is no longer the record's rule for arguments.**
+  This account meets at "ADR-032's rule for when to code an argument".
+  ADR-072 (Active, 2026-11-04, three days before this account) confines
+  the second-time rule to ADRs and DPs: "A TERM, CASE, QUESTION, CLAIM or
+  ARG drawn from a source is filed when it has content of its own and the
+  record does not already hold it. That holds even if it turns up only
+  once." CLAIM-176, CLAIM-308 and CLAIM-630 still stand as results about
+  a second-occurrence rule and a cost-weighted one. What lapses is their
+  identification with the rule the record follows for its own arguments.
+  A8's sentence repeats the lapsed reading.
+- **It predates the line's contraction and drift claims.** CLAIM-772,
+  CLAIM-773 and CLAIM-779 (all 2026-11-20, all on this line) give the
+  formal account of what restatement keeps. This account does not
+  integrate them, and A8's draft has to cite them from outside it.
+
+The revision I would propose is one synthesis review: restate where the
+parts meet as the question of when to code an argument, now that ADR-072
+files insights on content rather than recurrence, and integrate CLAIM-772,
+CLAIM-773 and CLAIM-779. That revision waits on the owner. Bearing: a note;
+no change to `integrates`, the title or the status. The wording is the
+assistant's (Claude, in this session).

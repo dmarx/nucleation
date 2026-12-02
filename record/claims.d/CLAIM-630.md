@@ -160,3 +160,27 @@ and [CLAIM-177](CLAIM-177.md) is Active.
 ## Note of 2026-11-18: what holds it back
 
 [CLAIM-308](CLAIM-308.md) went Active at this review, so [CLAIM-176](CLAIM-176.md) is the one premise not held; the derivation's steps 3 and 4 use its statement that coding at the second occurrence catches each failure [CLAIM-177](CLAIM-177.md) lists the first time it can happen. [CLAIM-176](CLAIM-176.md) waits on its own premises [CLAIM-185](CLAIM-185.md) and [CLAIM-483](CLAIM-483.md), under its blocker note of 2026-10-30.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A8 §1
+
+A8 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
+cites this claim for the separation between the drift-based and
+cost-based justifications of filing, and gives as the record's current
+rule that recurrence "should acquire an address (ADR-032)".
+
+The derivation stands as a result about two rules. Its premise that
+ADR-032's second-occurrence rule is the record's rule for coding an
+argument no longer holds. ADR-072 (Active, 2026-11-04) narrowed it: the
+second-time rule "governs these documents only", ADRs and DPs, and a CLAIM
+or ARG is filed "when it has content of its own and the record does not
+already hold it". So the two rules this claim compares part, for the
+record's own arguments, from a third rule that the record now follows and
+that the claim does not price: filing at the first occurrence that has
+content of its own. On that rule there is no unanchored restatement
+between occurrences for the claim's drift clause to count.
+
+What I would propose, for the owner: keep the statement, add a scope
+clause naming ADR-072, and ask in a later step whether first-occurrence
+filing on content beats both rules on drift at the cost CLAIM-308 prices.
+That waits on the owner. The wording is the assistant's (Claude, in this
+session).
