@@ -241,80 +241,112 @@ LEAD-206. The line's chains of support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Every member was gone through. About 85 of the 210 tell other lines'
-stories, most of them in clusters that came with an exchange. Proposals
-only; nothing has been changed.
+Every member was gone through, and every member the first pass proposed
+to move was rechecked under ADR-tmprvith's test: is it about this line's
+subject, an apparatus of record-keeping, what it makes determinate and
+how its grammar is fixed and revised through use, with the record itself
+as the case, judged by the blurb and the line's questions? A member that
+bears on one of the line's questions is about its subject. Most of the
+first pass's 125 calls were narrative calls and are withdrawn: those
+members stay, on this line and on the others they carry. Proposals only;
+nothing has been changed.
 
-- **Inquiry in general: CLAIM-475, TERM-092, TERM-160, TERM-159,
-  CLAIM-1009, CLAIM-1337, CLAIM-1228, LEAD-255.** The blurb gives inquiry
-  as specification in general to learning-and-inquiry, which all carry.
-  *Proposal:* drop record-as-apparatus from each, keeping CLAIM-470 and
-  TERM-095 on both as the bridge (CLAIM-470 complements CLAIM-469). The
-  line then cites CLAIM-475 as a premise from another line, as it does
-  above. Owner's call, since CLAIM-475 and TERM-092 are its most relied-on
-  members.
-- **Type-theoretic correspondences: ARG-208, ARG-209, ARG-211, ARG-212,
-  ARG-213, ARG-214, ARG-244, ARG-245, ARG-247, ARG-249, ARG-253, ARG-255;
-  CLAIM-965, CLAIM-974, CLAIM-975, CLAIM-984, CLAIM-985, CLAIM-1208,
-  CLAIM-1289, CLAIM-1327; LEAD-215.** Twelve arguments and eight claims
-  checking the record's specification account against refinement types,
-  realizability and Martin-Löf type theory. *Proposal:* re-line to
-  formal-apparatus alone (all carry it); keep CLAIM-949, CLAIM-943,
-  CLAIM-995 and the terms here.
-- **Publishing over a record: CLAIM-1215, CLAIM-1223, CLAIM-1224,
-  CLAIM-1226, CLAIM-1229, CLAIM-1242, CLAIM-1258, CLAIM-1283, CLAIM-1292,
-  CLAIM-1306, CLAIM-1323, CLAIM-1325, CLAIM-1213, CLAIM-1299, QUESTION-534,
-  QUESTION-542, LEAD-266; rejected or dissolved, CLAIM-1261, CLAIM-1312,
-  QUESTION-540.** The owner's hyperarticle proposal and its evaluation.
-  *Proposal:* re-line to scholarly-publishing alone. Keep CLAIM-1226
-  (this record implements a governed record, not hyperarticle publishing)
-  and CLAIM-1290, which say what luria does.
-- **Absence as evidence: CLAIM-649, CLAIM-648, ARG-084, ARG-085, CASE-238,
-  CASE-239, CASE-240, CASE-241, CASE-242, CASE-243, CASE-421.** From the
-  owner's debugging case: an expected response that does not come is
-  diagnostic, a smoke detector, a relay, a forager. No member's story
-  needs it. *Proposal:* re-line to pragmatic-transport and distributed
-  agency, which they carry; keep CLAIM-651 (registering an absence needs
-  an apparatus that retains state, TERM-089) as the bridge.
-- **Institutional alignment: CLAIM-1390, CLAIM-1429, CLAIM-1453,
-  QUESTION-545, LEAD-316.** What a platform for an institution's alignment
-  would need. *Proposal:* keep CLAIM-1429 (what luria keeps apart);
-  re-line the rest to governing-possibility and organizational-normativity.
-- **Retention shared with records-of-inquiry: QUESTION-552, CLAIM-1365,
+**Drop this line** (not about record-keeping at all; each keeps another
+line):
+
+- **The answer frontier and inquiry's progress in general: TERM-160,
+  TERM-159, CLAIM-1009, CLAIM-1337, LEAD-255.** Inquiry as specification
+  in general, which the blurb gives to learning-and-inquiry; all carry
+  it. LEAD-255 codes corrections in an exchange, not the record's
+  apparatus.
+- **Refinement-type results: CLAIM-965, CLAIM-974, CLAIM-975,
+  CLAIM-1289.** Statements about type systems (Freeman–Pfenning,
+  Davies–Pfenning, liquid types, Martin-Löf sets). Their `objects_to`
+  CLAIM-949 keeps the thread visible from here; they keep
+  formal-apparatus.
+- **Publishing and evaluation policy: CLAIM-1223, CLAIM-1229, CLAIM-1283,
+  CLAIM-1292, CLAIM-1306, CLAIM-1323, CLAIM-1325, QUESTION-542.** What
+  scholarly evaluation should reward and how a body of work should be
+  published; scholarly-publishing's subject, which all carry. CLAIM-1258
+  still `rests_on` CLAIM-1292 across lines.
+- **Absence as evidence: CLAIM-649, CLAIM-648, CASE-238, CASE-239,
+  CASE-240, CASE-241, CASE-242, CASE-243, CASE-421.** Detectors, relays
+  and foragers: an expected response that does not come is diagnostic.
+  Nothing in them is about a record. Each carries pragmatic-transport,
+  distributed-agency, organizational-normativity or formal-apparatus.
+  CLAIM-651 stays as the bridge (registering an absence needs an
+  apparatus that retains state).
+- **CLAIM-1390, alignment distributed across a governed organization.**
+  Alignment infrastructure in general; keeps distributed-agency.
+- **Argument drift and retention of the originating turn: CLAIM-768,
+  CLAIM-789, CLAIM-793, CLAIM-1422, LEAD-201, LEAD-213, LEAD-214,
+  LEAD-284.** How an inquiry's restatements drift or settle against their
+  source, and developmental regimes of intellectual structures in
+  general; nucleating-argument's subject, which all carry.
+
+**Add a line:**
+
+- **ARG-084, ARG-085** (debugger's test and fire-alarm probes, concluding
+  CLAIM-649) carry only this line and are not about it. Add
+  pragmatic-transport and distributed-agency, their conclusion's lines,
+  then drop record-as-apparatus.
+- **CLAIM-1369, LEAD-289, LEAD-294, LEAD-307** (retention and cooling of
+  a governed record) are about this line and carry only it; their
+  siblings under QUESTION-552 also carry records-of-inquiry. Add it.
+
+**Link:**
+
+- **QUESTION-503** (knowledge of a made thing) has nothing bearing on it.
+  Link CLAIM-786 (the record, built to study an argument, is inquiry by
+  building) `bears_on` QUESTION-503.
+- **CLAIM-1263** (four dimensions of view coverage) is unlinked. Link it
+  `complements` CLAIM-1335 (a luria record is an atlas of charts).
+
+**Leave:**
+
+- **CLAIM-1261, CLAIM-1312 (Rejected), QUESTION-540 (Dissolved).** How
+  the record should file its atlas; retired, and on the subject anyway.
+- **CLAIM-1321 (Superseded by CLAIM-1573).** Retired; its successor stays.
+- **LEAD-235, review Proposed entries the record treats as held.**
+  Housekeeping on the record's own standing machinery, not an argument
+  about the apparatus; it carries no other line, so dropping this one
+  would leave it with none.
+
+**Withdrawn from the first pass, now keep** (about this line's subject;
+many also on another line, which is no conflict):
+
+- *Inquiry as specification where it meets the record:* CLAIM-475 and
+  TERM-092 (`bears_on` QUESTION-366; a stabilized specification is stored
+  past inquiry, and the frontier counts the records an agent has), and
+  CLAIM-1228 (`bears_on` QUESTION-534; representation fixes what can be
+  identified, governance revises standards).
+- *The record's specification account checked against type theory:* the
+  arguments concluding CLAIM-949 (ARG-209, ARG-211, ARG-214, ARG-244,
+  ARG-245, ARG-247, ARG-249, ARG-253, ARG-255; Rejected ARG-208, ARG-212,
+  ARG-213), LEAD-215, and CLAIM-984, CLAIM-985, CLAIM-1208, CLAIM-1327,
+  which are about the record's predicates and findings.
+- *What a publishing apparatus makes determinate:* CLAIM-1215, CLAIM-1224,
+  CLAIM-1226, CLAIM-1242, CLAIM-1258, CLAIM-1290, QUESTION-534, LEAD-266
+  (advances QUESTION-458); and CLAIM-1213, CLAIM-1299 (`bears_on` or
+  resting on what QUESTION-072 asks: what a record attributes).
+- *Institutional alignment through a governed record:* QUESTION-545 (a
+  line question), CLAIM-1453, CLAIM-1429, LEAD-316.
+- *Retention:* QUESTION-552 (a line question) and its members CLAIM-1365,
   CLAIM-1368, CLAIM-1389, CLAIM-1395, CLAIM-1412, CLAIM-1440, CLAIM-1448,
-  CLAIM-1394, CLAIM-1455, CLAIM-1369, TERM-186, TERM-182, LEAD-289,
-  LEAD-293, LEAD-294, LEAD-295, LEAD-307, LEAD-315.** *Proposal:* leave on
-  both, records-of-inquiry first: the question is asked of a governed
-  record, and the luria tooling leads are this line's.
-- **Drift and settling shared with nucleating-argument: CLAIM-772,
-  CLAIM-778, CLAIM-768, CLAIM-785, CLAIM-789, CLAIM-793, CLAIM-863,
-  CLAIM-864, CLAIM-1362, CLAIM-1422, CASE-307, ARG-267, TERM-132,
-  TERM-133, LEAD-199, LEAD-201, LEAD-213, LEAD-214, LEAD-284, LEAD-305.**
-  *Proposal:* leave TERM-134, TERM-132, CLAIM-785 and CLAIM-783 here (the
-  predicate account); drop record-as-apparatus from the rest, whose story
-  is how arguments drift.
-- **Records-of-inquiry's results: CLAIM-294, CLAIM-664, CLAIM-881,
-  CASE-251, CASE-318, CLAIM-1581, CLAIM-1582, CLAIM-1573, CLAIM-1321,
-  TERM-196.** *Proposal:* leave CLAIM-664 (the record computes no
-  withdrawals, a fact about luria) and CLAIM-1581 and CLAIM-1582 (about
-  the record's accounts); drop record-as-apparatus from the rest.
-- **Flow and reward: CLAIM-1200, ARG-237.** A conjecture carried by
-  analogy from an agent's interests. *Proposal:* re-line to
-  will-organization; LEAD-227 keeps the tie.
-- **LEAD-235, review Proposed entries the record treats as held.** A
-  housekeeping lead for the whole record. *Proposal:* leave lineless, or
-  leave here with the reason that it acts on the record's standing
-  machinery.
-- **LEAD-291, the Luria study under rising automation.** *Proposal:* keep;
-  it advances CLAIM-667.
-- **CLAIM-406, pre-emptive testimonial injustice as a trust loop.**
-  Distributed agency's, tied here only by QUESTION-072. *Proposal:* leave,
-  with the reason that it states the mechanism QUESTION-072 asks about.
-- **Unlinked: QUESTION-503, CLAIM-1263, CLAIM-1260, TERM-168, LEAD-281,
-  LEAD-274.** *Proposal:* link CLAIM-786 `bears_on` QUESTION-503; the
-  coverage and route entries (CLAIM-1263, CLAIM-1260, TERM-168, LEAD-281,
-  LEAD-274) belong with the atlas; link CLAIM-1263 `complements`
-  CLAIM-1335.
+  CLAIM-1394, CLAIM-1455, TERM-186, TERM-182, LEAD-293, LEAD-295,
+  LEAD-315.
+- *The predicate account and the record's relations measured on itself:*
+  CLAIM-772, CLAIM-778, CLAIM-785, CLAIM-863, CLAIM-864, CLAIM-1362,
+  CASE-307, ARG-267, TERM-132, TERM-133, LEAD-199, LEAD-305.
+- *The record's own results:* CLAIM-294 (`bears_on` QUESTION-366),
+  CLAIM-664, CLAIM-881, CASE-251, CASE-318, CLAIM-1573, CLAIM-1581,
+  CLAIM-1582, and TERM-196 (the term "record" itself).
+- *What a governed record does to contributors:* CLAIM-1200 and ARG-237
+  (QUESTION-519's subject; LEAD-227 ties them), CLAIM-406 (`bears_on`
+  QUESTION-072, stating the mechanism it asks about of a project memory),
+  LEAD-291 (advances CLAIM-667).
+- *The record's views and routes:* CLAIM-1260, TERM-168, LEAD-281,
+  LEAD-274, with the links above.
 
 ---
 
@@ -323,7 +355,9 @@ only; nothing has been changed.
 **Members gone through:** 210 of 210. Statements read for all claims,
 terms, cases and arguments; titles for all questions and leads; provenance
 openings of about twenty bodies; leads searched for runs their status does
-not show.
+not show. Rechecked on 2026-12-02 under ADR-tmprvith v3: the
+125 members the first pass proposed to move, against the blurb and the
+line's twelve open questions, with statements reread for about seventy.
 
 **Gaps for the record.**
 
@@ -340,10 +374,16 @@ not show.
 
 **For the owner.**
 
-- Whether inquiry as specification (CLAIM-475, TERM-092) leaves the line,
-  as its blurb says it should. If it does, the line's most relied-on
-  members are elsewhere and its spine is CLAIM-469, CLAIM-479 and
-  CLAIM-419.
+- Inquiry as specification (CLAIM-475, TERM-092) stays on both lines at
+  the recheck: they bear on QUESTION-366 and speak of stored
+  specification and of the records an agent has. Only the purely general
+  frontier entries (TERM-160, TERM-159, CLAIM-1009, CLAIM-1337, LEAD-255)
+  are proposed off. Whether the blurb's hand-off to learning-and-inquiry
+  meant more than that is the owner's call.
+- The recheck keeps the publishing entries that say what a publishing
+  apparatus makes determinate and proposes off the eight on evaluation
+  and publishing policy; that boundary is the call most open to a second
+  reader.
 - *Candidate claim, the summary's reading of how the strands relate:* "The
   record's grammar is revised where its predicates fail to describe a
   move: a misfit is a predicate that would have to perform rather than
@@ -378,3 +418,24 @@ ADR-tmprvith allows. Gaps still open, credited to those drafts:
 - *Collective performance against individual judgement:* whether
   collective performance can rise while members' independent judgement
   falls; LEAD-291 measures part of it, and no entry holds it.
+
+**Recheck** (2026-12-02, ADR-tmprvith v3, brief black-sheep-recheck v1).
+
+- Proposals before: 13 groups covering 125 members, nearly all to move
+  or drop. After: 43 members with a change (35 drops, 6 line additions,
+  2 links); the rest withdrawn.
+- Of the 125: keep 77; add a line 6 (ARG-084 and ARG-085, adding
+  pragmatic-transport and distributed-agency in place of this line;
+  CLAIM-1369, LEAD-289, LEAD-294 and LEAD-307, adding
+  records-of-inquiry); link 2 (QUESTION-503, CLAIM-1263); drop 35; merge
+  or retire 0; leave 5 (CLAIM-1261, CLAIM-1312, QUESTION-540, CLAIM-1321,
+  LEAD-235).
+- Drops that remain, each keeping another line: the general frontier
+  entries (5), inquiry in general given to learning-and-inquiry; the
+  refinement-type results (4), about type systems; publishing and
+  evaluation policy (8), scholarly-publishing's; absence as evidence (9),
+  about detectors and foragers; CLAIM-1390, alignment infrastructure in
+  general; argument drift and retention of the originating turn (8),
+  nucleating-argument's.
+- No drop leaves a member lineless. LEAD-235 carries only this line and
+  is left.

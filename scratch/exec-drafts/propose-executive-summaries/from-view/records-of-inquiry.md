@@ -205,52 +205,93 @@ LEAD-014, LEAD-295 and LEAD-315. The line's chains of support are in
 
 ## Black sheep
 
-Every member was gone through. About 35 of the 92 tell other lines'
-stories. Proposals only; nothing has been changed.
+Every member was gone through, and every member the first pass proposed
+to move was rechecked under ADR-tmprvith's test: is it about this line's
+subject, what a record of a developing inquiry can secure through
+revision (traceable change, accountability structure, decision
+sufficiency) and what keeping it buys beyond current conclusions, judged
+by the blurb and the line's ten open questions? Lines hold several
+values, so a member also on scholarly-publishing or nucleating-argument
+is no conflict. Proposals only; nothing has been changed.
 
-- **Publishing over a record: CLAIM-1283, CLAIM-1273, CLAIM-1224,
-  CLAIM-1292, CLAIM-1291, CLAIM-1330, CLAIM-1346, CLAIM-1344, CLAIM-1304,
-  TERM-175, LEAD-282; retired, CLAIM-1302, CLAIM-1321, TERM-177.** The
-  hyperarticle, journals as feeds, webhosts as publishers, credit at the
-  level of contribution: the owner's publishing proposal of 2026-11-25.
-  Every one carries scholarly-publishing, whose story it is. *Proposal:*
-  drop records-of-inquiry from each. Keep CLAIM-1572, CLAIM-1573, TERM-196,
-  TERM-197 and DISTINCTION-007, which state what a record keeps.
-- **Show your work, for educators: CLAIM-1213, CLAIM-1299, CLAIM-1314,
-  LEAD-258.** A collaboration record as the basis for assessing a
-  student. *Proposal:* keep CLAIM-1314, which says what keeping the record
-  buys (a better basis for questioning, not proof), and link it
-  `complements` CLAIM-250; re-line CLAIM-1213, CLAIM-1299 and LEAD-258 to
-  scholarly-publishing first.
-- **Gamed probes: CLAIM-266, CLAIM-1127, LEAD-194.** A probe family that
-  trains a system cannot also certify it, and when it can. *Proposal:* add
-  gamed-evaluators as primary to all three; keep records-of-inquiry second
-  on CLAIM-266 only, because LEAD-014 uses it to score curation against
-  corrections the filer did not train on.
-- **Drift and anchoring: CLAIM-789, CLAIM-790, CLAIM-793.** How copying,
-  anchoring and re-reading keep or lose a source. *Proposal:* drop
-  records-of-inquiry; they are nucleating-argument's.
-- **How the record works on itself: QUESTION-496, CLAIM-763, CLAIM-764
-  (triage of questions by kind of uncertainty); CLAIM-791 and LEAD-206 (an
-  audit of vocabulary change); CLAIM-1342 (checking parameters' readings
-  in toy models); CLAIM-1001 (epistemic niches); CLAIM-1581 and CLAIM-1582
-  (integration as assembly).** Method and self-study of this record, not
-  what a record secures. *Proposal:* re-line to record-as-apparatus
-  (CLAIM-791, CLAIM-1001, CLAIM-1581 and CLAIM-1582 already carry it).
-- **CLAIM-1338, "the record holds most of the series' research".** A
-  statement about a planned article series. *Proposal:* re-line to
-  record-as-apparatus, or tie it to the series' `works` entry and leave it
-  lineless if the owner prefers.
-- **QUESTION-229, delay in Lotka–Volterra communities.** A reading-check
-  question with no relation to any member. *Proposal:* re-line to the line
-  its reading (THEORY-548) serves, likely formal-apparatus.
-- **CLAIM-1536, correct artifacts do not make an adequate collection.** No
-  relation. It belongs with the feed claims. *Proposal:* keep; link it
-  `complements` CLAIM-1572.
-- **CLAIM-1361, most new entries short-lived; CLAIM-1380, consolidation
-  as units of work.** Both bear on QUESTION-552 and belong; CLAIM-1361 is
-  flagged only for its other line. *Proposal:* keep, and drop
-  nucleating-argument from CLAIM-1361.
+**Drop this line** (not about what a record of inquiry keeps; each keeps
+another line):
+
+- **Publishing infrastructure: CLAIM-1291, CLAIM-1330, CLAIM-1346,
+  CLAIM-1344, CLAIM-1304, LEAD-282.** Publishing as separable
+  guarantees, webhosts as publishers, the publisher's functions, journals
+  as feeds over editors, the editorial tag, and the lead testing the
+  owner's split of publisher, journal and editor. Who hosts, certifies
+  and selects, not what a record secures; all carry scholarly-publishing.
+- **CLAIM-1127** (a probe family that trained a system certifies a
+  bounded property). About when probes certify an optimized system, not
+  about records; it keeps formal-apparatus and distributed-agency, and
+  its `objects_to` CLAIM-266 keeps the thread visible. Add
+  gamed-evaluators (below).
+
+**Add a line:**
+
+- **CLAIM-266** (a probe family that trains a system cannot certify what
+  it preserves). Stays here: it bears on QUESTION-258 and LEAD-014 uses
+  it to score curation against corrections. It is also about an
+  evaluator selected against: add gamed-evaluators. Add it to CLAIM-1127
+  too.
+- **QUESTION-496, CLAIM-763, CLAIM-764** (triaging open questions by
+  kind of uncertainty; experiment is not the only advance). QUESTION-496
+  is one of this line's own questions, so they stay; how an inquiry
+  chooses its methods is also learning-and-inquiry's subject, which none
+  carries. Add it.
+- **LEAD-258** (do instructors assess understanding better with the
+  collaboration record?). Carries only this line; it tests what the
+  record buys, and is also about assessment: add scholarly-publishing.
+- **CLAIM-1338** (most of the series' research is already on the
+  record). What keeping the record buys a publishing programme; add
+  scholarly-publishing, keep this line.
+- **CLAIM-1536** (correct artifacts do not make an adequate collection).
+  Collection-level adequacy depends partly on preservation and
+  correction, so it stays; it is also about curated feeds: add
+  scholarly-publishing, and link it `complements` CLAIM-1572.
+- **QUESTION-229** (delay in Lotka–Volterra communities). A
+  reading-check question on THEORY-548, about ecology, not records; it
+  carries only this line. Add formal-apparatus and distributed-agency,
+  the lines of CLAIM-369, which uses the same reading; then drop
+  records-of-inquiry.
+
+**Link:**
+
+- **CLAIM-1314** (a collaboration record is a better basis for
+  questioning, not proof). Link it `complements` CLAIM-250 (preserve
+  accountability, not propositions).
+
+**Leave:**
+
+- **CLAIM-1302, CLAIM-1321, TERM-177 (Superseded** by CLAIM-1572,
+  CLAIM-1573 and TERM-197). The history of the feed strand.
+- **CLAIM-1342** (a toy model's parameters must have their readings
+  checked). A lesson from the record's own filings, like the curation
+  pilot's; no better line holds it, and it carries no other, so it stays.
+
+**Withdrawn from the first pass, now keep:**
+
+- *What a maintained record of contributions buys:* CLAIM-1283 (publish
+  the work as a versioned, attributed body), TERM-175 (hyperarticle),
+  CLAIM-1273 (credit at the level of the contribution, citing the
+  version), CLAIM-1224 (corrections become recognizable once claims have
+  identities apart from manuscripts), CLAIM-1292 (the whole tangle can
+  be offered for evaluation). On this line and scholarly-publishing both.
+- *The collaboration record:* CLAIM-1213 and CLAIM-1299 (which
+  contributions were whose, and how reliable that attribution is).
+- *Anchoring and drift:* CLAIM-789, CLAIM-790, CLAIM-793. What a tie to a
+  kept source secures through revision (continuity, not correctness), on
+  this line and nucleating-argument both.
+- *The record on itself:* CLAIM-791 and LEAD-206 (vocabulary changes
+  carried through by decision: traceable change), CLAIM-1001 (a governed
+  record keeps objections addressable), CLAIM-1581 and CLAIM-1582 (what
+  an account must do to integrate), LEAD-194 (curation as revision
+  against admission). On this line and record-as-apparatus both.
+- *Retention:* CLAIM-1361 and CLAIM-1380 bear on QUESTION-552. The first
+  pass's proposal to drop nucleating-argument from CLAIM-1361 is
+  withdrawn: it is about both.
 
 ---
 
@@ -259,7 +300,9 @@ stories. Proposals only; nothing has been changed.
 **Members gone through:** 92 of 92. Statements or titles read for all 92;
 the opening of eight bodies (CLAIM-177, CLAIM-189, CLAIM-250, CLAIM-299,
 CLAIM-1582, CLAIM-1283, CLAIM-1403 and provenance lines of others);
-statuses of the leads checked for runs not reflected in their status.
+statuses of the leads checked for runs not reflected in their status. Rechecked on 2026-12-02 under ADR-tmprvith v3: the 38
+members the first pass made a proposal on, against the blurb and the
+line's ten open questions, with about thirty statements reread.
 
 **Gaps for the record.**
 
@@ -281,7 +324,16 @@ statuses of the leads checked for runs not reflected in their status.
   of revisions) and what it may let go of (anything no declared correction
   separates) are one condition seen from two sides." The relations do not
   carry it.
-- Whether the publishing cluster, a third of the line, should leave it.
+- The publishing cluster now splits at the recheck: what a maintained
+  record of contributions buys (CLAIM-1283, CLAIM-1273, CLAIM-1224,
+  CLAIM-1292, TERM-175) stays on both lines; publishing infrastructure
+  (CLAIM-1291, CLAIM-1330, CLAIM-1346, CLAIM-1344, CLAIM-1304, LEAD-282)
+  is proposed off. That boundary is the call most open to a second
+  reader.
+- QUESTION-496 (triaging open questions) is the line's most relied-on
+  question but sits loosely under the blurb; the recheck adds
+  learning-and-inquiry and keeps it here. Whether the blurb should name
+  it, or the question move, is the owner's.
 
 **Carried over** (from `polished/records-of-inquiry.md`, "Workshop
 notes", read after drafting). Corrections taken: CLAIM-250 is an outside
@@ -296,3 +348,20 @@ credited to that draft:
   record checked beside one written straight from an exchange. A LEAD in
   the assistant's voice, possibly with the write-manuscript work.
 - *No LEAD advancing QUESTION-105 or QUESTION-098.*
+
+**Recheck** (2026-12-02, ADR-tmprvith v3, brief black-sheep-recheck v1).
+
+- Proposals before: 38 members in 9 groups, nearly all to move or drop.
+  After: 16 members with a change (7 drops, 8 line additions, 1 link);
+  the rest withdrawn.
+- Of the 38: keep 18; add a line 8 (CLAIM-266, QUESTION-496, CLAIM-763,
+  CLAIM-764, LEAD-258, CLAIM-1338, CLAIM-1536, QUESTION-229, the last in
+  place of this line); link 1 (CLAIM-1314); drop 7; merge or retire 0;
+  leave 4 (CLAIM-1302, CLAIM-1321, TERM-177, CLAIM-1342).
+- Drops that remain, each keeping another line: CLAIM-1291, CLAIM-1330,
+  CLAIM-1346, CLAIM-1344, CLAIM-1304 and LEAD-282, publishing
+  infrastructure (scholarly-publishing); CLAIM-1127, probe certification
+  (formal-apparatus, distributed-agency, and gamed-evaluators added);
+  QUESTION-229, ecology, once its two lines are added.
+- No drop leaves a member lineless. CLAIM-1342 carries only this line
+  and is left.

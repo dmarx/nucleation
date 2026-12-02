@@ -211,61 +211,72 @@ are LEAD-266, LEAD-282 and LEAD-327.
 
 ## Black sheep
 
-- **Borrowed premises carried as members: CLAIM-523, TERM-064, CLAIM-469,
-  CASE-131.** CLAIM-523 (normative efficacy needs legibility, volitional
-  efficacy and correctability) and TERM-064 (legibility) relate only to
-  each other, and no other member's body cites them. CLAIM-469 (luria
-  as an apparatus) is a premise of CLAIM-1215, and CASE-131 (the graph
-  that asserted an unmade inference) is linked only as CLAIM-469's
-  ground. All four tell record-as-apparatus's or will-organization's
-  story. Proposal: drop scholarly-publishing from all four; the
-  `rests_on` edge from CLAIM-1215 carries CLAIM-469's part. The one
-  reason to keep CLAIM-523 and TERM-064 is that the atlas outline
-  proposes reading editorial feeds through legibility and correction;
-  if the owner wants the line to make that argument, a question asking
-  it, `bears_on` from both, would make them members in fact. Separately,
-  CLAIM-1323 says a record should "make legible" the distinctions a
-  decision needs, in TERM-064's sense: link it `uses TERM-064`.
-- **CLAIM-299 and CASE-084** (sufficiency, accountability and correctness
-  come apart; the perfectly accountable false theory). records-of-inquiry
-  results. Their only tie here is a citation in QUESTION-534's body, as a
-  caution on what would count as an answer. Proposal: drop
-  scholarly-publishing; the citation stays.
+Rechecked under ADR-tmprvith's test: a member is a black sheep only if it
+is not about this line's subject, what a research record keeps when
+publishing separates communication, attribution, preservation,
+assessment and evaluation, judged by the blurb and the line's two
+questions. Being outside this summary's narrative is no reason; lines
+hold several values. Proposals only; nothing has been changed.
+
+**Drop this line** (each keeps another):
+
+- **CLAIM-523, TERM-064** (discrepancy to action needs legibility,
+  volitional efficacy and correctability; legibility). About how any
+  organization comes to act on a discrepancy, not about publishing; they
+  keep will-organization, distributed-agency and self-correction. No
+  member rests on them. If the owner wants the line to apply legibility
+  and correction to editorial governance, as the atlas outline proposes,
+  a question asking it would make them members in fact. Both are Active,
+  so the drop is the owner's.
+- **CLAIM-469, CASE-131** (luria as an apparatus for a record's objects;
+  the graph that asserted an unmade inference). The record's own
+  machinery, which the blurb gives to record-as-apparatus; both carry it.
+  CLAIM-1215's `rests_on` CLAIM-469 keeps the tie across lines. Both
+  Active: the owner's.
+- **CLAIM-299, CASE-084** (sufficiency, accountability and correctness
+  come apart; the perfectly accountable false theory). What a record of
+  inquiry keeps, which the blurb gives to records-of-inquiry; both carry
+  it. QUESTION-534's body cites them as a caution, and the citation
+  stays. CLAIM-299 is Active: the owner's.
+
+**Link:**
+
+- **CLAIM-1524** (evaluation is a question–answer game; assurance
+  governs where its recursion stops). About assessment and review, this
+  line's subject, but tied to no member. Link it `complements` CLAIM-1530,
+  on which it was filed; keep both lines.
+- **QUESTION-534** has no relation. `CLAIM-1215 bears_on QUESTION-534`:
+  its body names CLAIM-1215 as the claim whose categories it asks about.
+- **CLAIM-1572** is tied to the line only through CLAIM-1573. Link it
+  `complements` CLAIM-1344, the journal as a feed whose memory it
+  describes.
+- **CLAIM-1323** says a record should "make legible" the distinctions a
+  decision needs, in TERM-064's sense: link it `uses` TERM-064, across
+  lines.
+
+**Leave:**
+
+- **QUESTION-540 (Dissolved), CLAIM-1261, CLAIM-1312 (Rejected).**
+  Whether the hyperarticle atlas is an account or a manuscript of
+  manuscripts: about articles as views over a record, so on the subject;
+  retired, so nothing to change.
+- **CLAIM-1302, CLAIM-1321, TERM-177 (Superseded** by CLAIM-1572,
+  CLAIM-1573 and TERM-197). The history of the feed strand.
+
+**Withdrawn from the first pass, now keep:**
+
 - **CLAIM-1213, CLAIM-1314, CLAIM-1299** (a record of a student's
-  collaboration with a language model as a basis for assessment). About
-  educational assessment, not publishing; they bear on QUESTION-072 and
-  rest on CLAIM-668, both outside the line. Proposal: drop
-  scholarly-publishing, keep records-of-inquiry.
-- **QUESTION-540, CLAIM-1261, CLAIM-1312** (whether the atlas of the
-  record should be filed as an account or as a manuscript of
-  manuscripts). Retired: the question was dissolved as one about the
-  record's own procedure and answered by a Proposed decision, ADR-149,
-  and its two answers
-  were rejected. They are record-as-apparatus's. Proposal: drop
-  scholarly-publishing from the three.
-- **CLAIM-1524** (evaluation is itself a question–answer game, and
-  assurance governs where its recursion stops). Its home is
-  learning-and-inquiry and it has no relation to a member, though it was
-  filed on the owner's CLAIM-1530 and its last clause (independent
-  against dependent assurance) bears on review. Proposal: link it
-  `complements CLAIM-1530`; keep both lines.
-- **CLAIM-1540** (overloaded peer review, code review and journalism as
-  one curatorial problem). Wider than the line, but it is the owner's
-  framing of the review strand and complements CLAIM-1530. Proposal:
-  leave.
-- **CLAIM-324** (the drafted manuscript dropped items unargued). A case
-  from nucleating-argument, but it is the evidence CLAIM-178 rests on.
-  Proposal: leave.
-- **Retired restatements: CLAIM-1302, CLAIM-1321, TERM-177.** Superseded
-  by CLAIM-1572, CLAIM-1573 and TERM-197. Proposal: leave; they are the
-  history of the feed strand.
-- **Not black sheep, but loosely linked:**
-  - QUESTION-534 has no relation. Its body names CLAIM-1215 as the claim
-    whose categories it asks about. Proposal: `CLAIM-1215 bears_on
-    QUESTION-534`.
-  - CLAIM-1572 is tied to the line only through CLAIM-1573. Proposal:
-    `complements CLAIM-1344`, the journal as a feed whose memory it
-    describes.
+  collaboration with a language model as a basis for assessment). The
+  blurb names attribution and assessment: CLAIM-1213 carries "show your
+  work" to educators, CLAIM-1299 is about how reliable a record's
+  attributions are, and CLAIM-1314 makes the submission a view over a
+  process. On this line and records-of-inquiry both.
+- **CLAIM-1540** (overloaded review, code review and journalism as one
+  curatorial problem). About assessment under abundance, the review
+  strand's subject.
+- **CLAIM-324** (the drafted manuscript dropped items unargued). An
+  article drawn as a view over the record, and the evidence CLAIM-178
+  rests on; on this line and nucleating-argument both.
 
 ---
 
@@ -275,7 +286,11 @@ are LEAD-266, LEAD-282 and LEAD-327.
 relations) read for every member; bodies read in part for QUESTION-534,
 QUESTION-542 and CLAIM-178 (its two "what holds it back" notes), and the
 status notes of QUESTION-540; a citation grep for each flagged member to
-see whether any other member's body uses it.
+see whether any other member's body uses it. Rechecked on 2026-12-02
+under ADR-tmprvith v3: each of the 21 members the first pass made a
+proposal on, against the blurb and the two open questions, with the
+statements of CLAIM-1314, CLAIM-523, CLAIM-299, CLAIM-324, CLAIM-1524
+and CLAIM-1540 reread.
 
 **Gaps for the record.**
 
@@ -306,10 +321,11 @@ see whether any other member's body uses it.
 
 **For the owner.**
 
-- Adopt the black-sheep proposals, chiefly dropping the line from the
-  borrowed premises (CLAIM-523, TERM-064, CLAIM-469, CASE-131, CLAIM-299,
-  CASE-084) and the education claims. Dropping the line from CLAIM-523 and
-  CLAIM-469, which are Active, is a change to held entries.
+- Adopt the black-sheep proposals: dropping the line from the borrowed
+  premises (CLAIM-523, TERM-064, CLAIM-469, CASE-131, CLAIM-299,
+  CASE-084), and the four links. Dropping it from CLAIM-523, TERM-064,
+  CLAIM-469, CASE-131, CLAIM-299 and CASE-084, which are Active, is a
+  change to held entries. The education claims stay at the recheck.
 - **Candidate claim (the writer's reading):** in the unbundled design,
   quality assurance no longer gates availability and survives only as
   editors' attributable judgements, so the review-budget results apply to
@@ -335,3 +351,18 @@ with their warrants, and CLAIM-178 is not called the owner's (its
 provenance is luria's distinction between sources and views, carried to
 argument). It also flagged that TERM-197 and TERM-196 are held; this
 summary cites neither by code, since neither is a member.
+
+**Recheck** (2026-12-02, ADR-tmprvith v3, brief black-sheep-recheck v1).
+
+- Proposals before: 21 on 21 members (12 drops, 4 links, 5 leaves).
+  After: 10 changes (6 drops, 4 links); 6 leaves and 5 keeps.
+- Of the 21: keep 5 (CLAIM-1213, CLAIM-1314, CLAIM-1299, CLAIM-1540,
+  CLAIM-324); add a line 0; link 4 (CLAIM-1524, QUESTION-534, CLAIM-1572,
+  CLAIM-1323); drop 6; merge or retire 0; leave 6 (QUESTION-540,
+  CLAIM-1261, CLAIM-1312, CLAIM-1302, CLAIM-1321, TERM-177).
+- Drops that remain, each keeping another line: CLAIM-523 and TERM-064,
+  about how any organization acts on a discrepancy; CLAIM-469 and
+  CASE-131, the record's own machinery (record-as-apparatus); CLAIM-299
+  and CASE-084, what a record of inquiry keeps (records-of-inquiry). All
+  six are Active, so each drop waits on the owner.
+- No drop leaves a member lineless.
