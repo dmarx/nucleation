@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - TERM-tmp3rbue
 title: 'optimization jurisdiction'
-version: 2
+version: 1
 tags:
 - society-and-governance
 - agency
@@ -45,11 +45,7 @@ with, in A6's table, J "The objective or evaluative criterion", L "The
 causal levers available to the process", A "Its authority to exercise
 those levers", F "Its evaluation and feedback mechanisms" and G "The
 governance mechanisms that constrain and revise it". Its **optimization jurisdiction** is the
-domain of decisions over which J has been granted authority (A): the
-authorized domain. What the process can in fact influence, through L and
-otherwise, is its effective reach ([TERM-tmpranqq](TERM-tmpranqq.md)), a different quantity
-(version 2; the note of 2026-12-02 below). Version 1 read "the domain of
-decisions over which J has authority through A and L". A6 §3
+domain of decisions over which J has authority through A and L. A6 §3
 gives the contrast case by case:
 
 | Objective | Reasonable jurisdiction | Potential jurisdictional overreach |
@@ -118,18 +114,3 @@ jurisdiction and legitimate jurisdiction. Its "effective jurisdiction" is
 effective reach. The proposed change is to restate this term's definition
 as the authorized domain, "the decisions over which J has been granted
 authority", and to drop "through A and L". That change waits on the owner.
-
-## Note of 2026-12-02: version 2, the authorized domain
-
-The owner, in the workshop of the manuscript
-organizational-origins-of-misalignment: "The word 'jurisdiction' (imho)
-carries the former implication", that is, scope of authority rather than
-scope of influence. That settles the change the note above left waiting:
-the definition now names the authorized domain and drops "through A and
-L". Influence is effective reach ([TERM-tmpranqq](TERM-tmpranqq.md)). [DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md)
-binds the two, and the owner's [CLAIM-tmpufy2l](../claims.d/CLAIM-tmpufy2l.md) says how they bear on harm.
-[CLAIM-1400](../claims.d/CLAIM-1400.md), which used the word in the sense of influence, is restated in
-effective reach in its version 2. A6's table above still reads as
-written: its right-hand column is overreach, a reach beyond the decisions
-for which the criterion is adequate, whether granted or not. The wording
-is the assistant's (Claude, in this session).

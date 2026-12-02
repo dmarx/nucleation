@@ -5,8 +5,8 @@
 
 ### Changed
 
-- "Optimization jurisdiction" now means the authorized domain only (its
-  version 2), at the owner's word that the word carries the sense of
-  authority. The claim that jurisdiction, not the objective, sets what an
-  optimizer can harm is restated in effective reach (its version 2), the
-  sense the owner reads it in, and rests on the owner's claim.
+- The claim that jurisdiction, not the objective, sets what an optimizer
+  can harm is restated in effective reach (its version 2), the sense the
+  owner reads it in, and rests on the owner's claim. What to call
+  jurisdiction and reach is left open for the owner, with its
+  alternatives in a workbench entry.

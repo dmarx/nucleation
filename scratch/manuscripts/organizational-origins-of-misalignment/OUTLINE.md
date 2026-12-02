@@ -53,11 +53,13 @@ cited was opened in the tree at commit 5aef88d0e (staging after #930).
 **v8, after the owner's rulings of 2026-12-02.** Chapter 7a becomes Chapter
 8, and v7's Chapters 8 to 16 become 9 to 17 (table below). "Jurisdiction"
 now means scope of authority, and what CLAIM-1400 is about is effective
-reach, scope of influence. TERM-181 and CLAIM-1400 are revised to say so
-(version 2 of each), and the owner's CLAIM-tmpufy2l is filed in this
+reach, scope of influence. CLAIM-1400 is revised to say so (version 2),
+and the owner's CLAIM-tmpufy2l is filed in this
 outline's pull request (#932): authorization bears on what a process can
 harm only through the reach it governs. Chapter 1 step 2 and Chapter 10
-step 2 change to match. Expected readings for the works the outline cites
+step 2 change to match. What to call the two sides, and whether TERM-181
+is renamed toward "scope of influence", is workshopped on its own (§7,
+question 3). Expected readings for the works the outline cites
 without a reading are filed in their own pull request (§5).
 
 **For the owner to workshop before drafting** (ADR-tmp5zynh;
@@ -364,14 +366,14 @@ the misframing in the problem as framed here (the owner's ruling of
    authorization bears on harm only through the reach it governs:
    CLAIM-tmpufy2l [P, **owner**; #932]. The text keeps the two words apart
    throughout: **jurisdiction** for what a process is granted, **reach**
-   for what it can affect. The term TERM-181 [P, ChatGPT (ACB); version 2
-   the authorized domain; not operationalized, LEAD-318 O].
+   for what it can affect. The term TERM-181 [P, ChatGPT (ACB); its name under
+   workshop, §7 question 3; not operationalized, LEAD-318 O].
    The four domains of a criterion are DISTINCTION-tmpnhzl6 [P, ChatGPT
    (sketch), binding Claude's; #928, F27]: validated domain
    (TERM-tmpiq223), authorized jurisdiction (TERM-181), legitimate
    jurisdiction (TERM-tmpno7px) and effective reach (TERM-tmpranqq) [all
-   P; #928]. TERM-181's version 2 is the authorized domain (W1, applied
-   in v8). Introduced here; Chapter 4 step 7 gives it
+   P; #928]. What TERM-181 should name, and be called, is §7
+   question 3 (W1 reopened). Introduced here; Chapter 4 step 7 gives it
    its developmental origin and Chapters 10 to 12 derive it.
 3. **Non-composition.** A more faithful component can make the whole
    worse. CLAIM-1357 [P, ChatGPT]. Its minimal construction is
@@ -1531,7 +1533,7 @@ selection and authority rather than from anyone's intent.
      Zwart (THEORY-tmp26qcs [P, expected reading]); since v7 it
      complements CLAIM-1357.
 2. **Optimization jurisdiction and effective reach.**
-   - TERM-181 [P, version 2: the authorized domain] and CLAIM-1400 [P,
+   - TERM-181 [P; its name under workshop, §7 question 3] and CLAIM-1400 [P,
      version 2: stated in effective reach], both ChatGPT (ACB), with the
      owner's CLAIM-tmpufy2l [P; #932] ordering them for harm. Neither
      jurisdiction nor reach is operationalized (LEAD-318 [O]). The four domains of a criterion:
@@ -3523,7 +3525,7 @@ adopting each new entry of #928 is the owner's call, as each says.
 
 | | Entry | Proposed change | Note | Bears on |
 |---|---|---|---|---|
-| W1 | TERM-181 | **Applied in v8, at the owner's word.** Restate the definition as the authorized domain ("the decisions over which J has been granted authority") and drop "through A and L" | TERM-181, 2026-12-02 (F27) | Ch 1 s2; Ch 10 s2 |
+| W1 | TERM-181 | **Reopened in v8 as §7 question 3.** Restate the definition as the authorized domain ("the decisions over which J has been granted authority") and drop "through A and L" | TERM-181, 2026-12-02 (F27) | Ch 1 s2; Ch 10 s2 |
 | W2 | CLAIM-1357 | Add CASE-tmprc3o9 to `grounds`; state the monotone-burden premise in "Why the second half follows" | CLAIM-1357 (F5) | Ch 1 s3; Ch 10 s1 |
 | W3 | CLAIM-tmpk2xsa | Keep the two-sided split as the claim and tell the three lists as views; add composition (the mechanism) and development (the time axis) to "What it does not derive" | CLAIM-tmpk2xsa (F31) | Ch 1 s4; Part III |
 | W4 | QUESTION-tmpmv6tk | Check the assistant's ADR-075 assessment that no reply to the rival can be filed from CLAIM-1452, CLAIM-1463, CLAIM-1357 or CLAIM-367 | QUESTION-tmpmv6tk (G1) | Ch 1 s7 |
@@ -3585,6 +3587,14 @@ both discourses, and Chapter 10 split into Chapters 10 to 12.
    to whom), steps 5 and 6 to Chapter 13 step 7, steps 8 to 10 to
    Chapters 6, 11 and 13 where the pointers already are, and step 11 to
    Chapter 14. The pointers are written to serve either reading.
+
+3. **Naming jurisdiction and reach (v8).** The owner: "regarding
+   TERM-181, 'optimization jurisdiction' would probably be better
+   rephrased as 'scope of influence' or something like that. might merit
+   some independent workshopping." The alternatives are in the workbench
+   entry of 2026-12-02 on naming jurisdiction and reach. Lean: (b), TERM-181
+   becomes the influence term under a new name, TERM-tmpranqq folds into
+   it, and the authorized side gets its own term.
 
 Questions 2 and 3 of v5 are ruled in v6 (log): CLAIM-tmpf62fr refines
 TERM-162's harmony, and Chapter 14 takes the memory route first with the
@@ -3733,8 +3743,7 @@ justice-first route as its close.
   - The demarcation was already on the record: DISTINCTION-tmpnhzl6 (#928)
     separates authorized jurisdiction (TERM-181) from effective reach
     (TERM-tmpranqq). The ruling settles which side each entry means.
-    TERM-181 is restated as the authorized domain (version 2; W1 applied),
-    and CLAIM-1400 in effective reach (version 2). The owner's claim is
+    CLAIM-1400 is restated in effective reach (version 2). The owner's claim is
     filed as CLAIM-tmpufy2l, and CLAIM-1400 rests on it. All in #932, with
     a note on DISTINCTION-tmpnhzl6.
   - Chapter 1 step 2 becomes "Reach, not the objective". Chapter 10 is
@@ -3743,4 +3752,11 @@ justice-first route as its close.
   - Question 2 ruled: Chapter 7a becomes Chapter 8, and the later chapters
     are renumbered (table after v3 to v4).
   - W30: the expected readings are delegated to their own pull request.
+  - The owner, the same turn: "regarding TERM-181, 'optimization
+    jurisdiction' would probably be better rephrased as 'scope of
+    influence' or something like that. might merit some independent
+    workshopping." That cuts against restating TERM-181 as the authorized
+    domain, which v8 had first done, so that change is withdrawn before
+    merge. TERM-181 is unchanged, W1 is reopened, and the naming is §7
+    question 3, with its alternatives in a workbench entry.
 
