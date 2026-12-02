@@ -35,7 +35,7 @@ summary: >-
 # THEORY-tmpllkor: A child is owed the best available parent, so no adult has a right to parent a child someone else would rear better
 
 Anca Gheaus, The Best Available Parent, Blog of the APA (2026-02-10),
-LIT-tmpaplqc. The record expects the post to present the view of her article
+[LIT-tmpaplqc](../literature.d/LIT-tmpaplqc.md). The record expects the post to present the view of her article
 of the same title (Ethics, 2021), which it does not hold.
 
 ## The account, as expected
@@ -58,11 +58,11 @@ work, which is unread.
 It bears on the justificatory-stewardship argument filed from the exchange
 "Philosophical Discourse on Care Transfer", on who is fit to inherit a
 charge: it is the strongest form of the view that a charge should go to
-whoever will serve its object best, the parental analogue of CLAIM-1198
+whoever will serve its object best, the parental analogue of [CLAIM-1198](../claims.d/CLAIM-1198.md)
 (conserve capabilities, not current performers).
 
 It rivals the dual-interest account of Brighouse and Swift
-(THEORY-tmprnbjy), which grounds parents' rights partly in adults' interest
+([THEORY-tmprnbjy](THEORY-tmprnbjy.md)), which grounds parents' rights partly in adults' interest
 in parenting; both cannot give the ground of a right to parent.
 
 ## What it does not show

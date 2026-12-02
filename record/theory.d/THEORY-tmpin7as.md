@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmpin7as: The automation of work is desirable and the automation of life beyond it a threat
 
-John Danaher, Automation and Utopia: Human Flourishing in a World without Work (Harvard University Press, 2019), LIT-tmptgc2j.
+John Danaher, Automation and Utopia: Human Flourishing in a World without Work (Harvard University Press, 2019), [LIT-tmptgc2j](../literature.d/LIT-tmptgc2j.md).
 
 ## The account, as expected
 
@@ -57,11 +57,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-551: it welcomes the loss of work while fearing the
+It bears on [QUESTION-551](../questions.d/QUESTION-551.md): it welcomes the loss of work while fearing the
 loss of agency, so it separates the two that the Luddite objection runs
-together, as CLAIM-1364 and CLAIM-1456 do. It is the contemporary defence of
+together, as [CLAIM-1364](../claims.d/CLAIM-1364.md) and [CLAIM-1456](../claims.d/CLAIM-1456.md) do. It is the contemporary defence of
 flourishing beyond employment that A12 §21 lists, beside Weeks
-(THEORY-tmprpl55) and Gorz (THEORY-tmpqrpn5).
+([THEORY-tmprpl55](THEORY-tmprpl55.md)) and Gorz ([THEORY-tmpqrpn5](THEORY-tmpqrpn5.md)).
 
 ## What it does not show
 

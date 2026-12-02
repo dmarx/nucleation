@@ -43,7 +43,7 @@ summary: >-
 
 Sanford C. Goldberg (2018), To the Best of Our Knowledge: Social
 Expectations and Epistemic Normativity, Oxford University Press,
-LIT-tmpcf00v.
+[LIT-tmpcf00v](../literature.d/LIT-tmpcf00v.md).
 
 ## The account, as expected
 
@@ -60,9 +60,9 @@ work, which is unread.
 
 ## Bearing on the record
 
-QUESTION-tmp6ki2l names "the epistemic expectations a social practice
+[QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md) names "the epistemic expectations a social practice
 constitutes" as a candidate ground of the stewardship duty; this is that
-ground's main statement. It corroborates CLAIM-1212: Goldberg's entitlements
+ground's main statement. It corroborates [CLAIM-1212](../claims.d/CLAIM-1212.md): Goldberg's entitlements
 to expect are normative expectations, distinct from predictions of what
 others will do, and they arise from a legitimate practice, which is the
 further principle the claim says reliance needs before it makes anything

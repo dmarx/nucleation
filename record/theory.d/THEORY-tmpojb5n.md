@@ -38,7 +38,7 @@ summary: >-
 # THEORY-tmpojb5n: Care is maintenance, affect and ethico-political commitment, and thinking with care extends it to more-than-human worlds
 
 María Puig de la Bellacasa, Matters of Care: Speculative Ethics in More than
-Human Worlds (University of Minnesota Press, 2017), LIT-tmpnl3vd.
+Human Worlds (University of Minnesota Press, 2017), [LIT-tmpnl3vd](../literature.d/LIT-tmpnl3vd.md).
 
 ## The account, as expected
 
@@ -62,7 +62,7 @@ It bears on the justificatory-stewardship argument filed from the exchange
 and right-to-repair generalizations: care as the maintenance of a world is
 the frame in which documentation counts as care work, the mundane practice
 by which an organization's world is kept going, and in which the conditions
-of repair are a matter of care (CLAIM-tmpwycut).
+of repair are a matter of care ([CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md)).
 
 ## What it does not show
 

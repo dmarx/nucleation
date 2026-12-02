@@ -37,7 +37,7 @@ summary: >-
 # THEORY-tmprnbjy: Familial relationship goods ground parents' rights and license only the partiality those goods require
 
 Harry Brighouse and Adam Swift, Family Values: The Ethics of Parent-Child
-Relationships (Princeton University Press, 2014), LIT-tmpefs9t.
+Relationships (Princeton University Press, 2014), [LIT-tmpefs9t](../literature.d/LIT-tmpefs9t.md).
 
 ## The account, as expected
 
@@ -58,12 +58,12 @@ work, which is unread.
 ## Bearing on the record
 
 It bears on the justificatory-stewardship argument filed from the exchange
-"Philosophical Discourse on Care Transfer" and qualifies CLAIM-1198
+"Philosophical Discourse on Care Transfer" and qualifies [CLAIM-1198](../claims.d/CLAIM-1198.md)
 (conserve capabilities, not current performers): if the goods of a
 relationship belong partly to its history with particular persons, then a
 capability reproduced in a new performer does not carry all of what the
 relationship was worth. The record files that thought as its own claim,
-CLAIM-tmpav9bi, which needs this account.
+[CLAIM-tmpav9bi](../claims.d/CLAIM-tmpav9bi.md), which needs this account.
 
 Its parental rights are fiduciary rather than proprietary, the distinction
 the exchange draws between a charge and a possession.
@@ -71,6 +71,6 @@ the exchange draws between a charge and a possession.
 ## What it does not show
 
 Anything, until the work is read. Its adult-centred interest is the point
-Gheaus's child-centred account contests (THEORY-tmpllkor, filed as its
+Gheaus's child-centred account contests ([THEORY-tmpllkor](THEORY-tmpllkor.md), filed as its
 rival); others contest whether the interest in parenting is weighty enough
 to ground a right to parent a particular child.

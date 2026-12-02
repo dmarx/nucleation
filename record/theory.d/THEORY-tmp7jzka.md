@@ -42,7 +42,7 @@ summary: >-
 
 David Lorge Parnas and Paul C. Clements (1986), "A rational design process:
 How and why to fake it", IEEE Transactions on Software Engineering,
-LIT-tmpb8g2g.
+[LIT-tmpb8g2g](../literature.d/LIT-tmpb8g2g.md).
 
 ## The account, as expected
 
@@ -59,11 +59,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmp3j5li: the paper is known for its list of what
+It corroborates [CLAIM-tmp3j5li](../claims.d/CLAIM-tmp3j5li.md): the paper is known for its list of what
 makes documentation useless, poor organization, boring prose, inconsistent
 terminology and myopia, and for asking that documents be organized for
 lookup by the reader who needs them, which is the claim's usable access
-rather than volume. It is the engineering precedent for CLAIM-tmp8o4hl and
+rather than volume. It is the engineering precedent for [CLAIM-tmp8o4hl](../claims.d/CLAIM-tmp8o4hl.md) and
 stands in tension with half of it. The claim grants that a rational
 reconstruction has value for evaluation and maintenance, which Parnas and
 Clements argue; it holds that a reconstruction presented as the original
@@ -71,7 +71,7 @@ reasoning conceals, and the paper's documentation is a reconstruction whose
 title avows the faking but whose documents, as expected, do not announce it.
 Recording rejected alternatives, which the paper asks for, is a partial
 answer: it keeps some of what the history held. The configuration of
-CASE-tmpuj0wr is the kind of decision whose rationale the paper would have
+[CASE-tmpuj0wr](../cases.d/CASE-tmpuj0wr.md) is the kind of decision whose rationale the paper would have
 recorded.
 
 ## What it does not show
@@ -80,4 +80,4 @@ Anything, until the work is read. The `promote_when` asks only that a
 reading confirm the work states this account. The paper is a prescription
 from practice, not an empirical finding about whether such documentation is
 maintained or used; and its "fake it" is read by some as licensing exactly
-the concealment CLAIM-tmp8o4hl names.
+the concealment [CLAIM-tmp8o4hl](../claims.d/CLAIM-tmp8o4hl.md) names.

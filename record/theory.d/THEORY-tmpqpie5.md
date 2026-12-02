@@ -39,7 +39,7 @@ summary: >-
 
 Felwine Sarr and Bénédicte Savoy, The Restitution of African Cultural
 Heritage: Toward a New Relational Ethics (2018), the report commissioned by
-the French presidency, LIT-tmp0kodx.
+the French presidency, [LIT-tmp0kodx](../literature.d/LIT-tmp0kodx.md).
 
 ## The account, as expected
 
@@ -66,10 +66,10 @@ It bears on the justificatory-stewardship argument filed from the exchange
 Its recommendation that the objects go back with the documentation and
 archives about them is a parallel, in another domain, to the argument's
 thought that a transfer of a charge owes the grounds a successor needs
-(CLAIM-tmpqbucw, CLAIM-tmpr75ah), though the report argues from colonial
+([CLAIM-tmpqbucw](../claims.d/CLAIM-tmpqbucw.md), [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md)), though the report argues from colonial
 wrong, not from stewardship.
 
-Its burden-of-proof rule is a case for CLAIM-tmpdoodk: possession and the
+Its burden-of-proof rule is a case for [CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md): possession and the
 authority to decide an object's conditions come apart, and the report treats
 the second as what restitution must transfer.
 

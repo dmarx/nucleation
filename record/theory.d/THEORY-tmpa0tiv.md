@@ -40,7 +40,7 @@ summary: >-
 
 Dorothy Roberts, Torn Apart: How the Child Welfare System Destroys Black
 Families—and How Abolition Can Build a Safer World (Basic Books, 2022),
-LIT-tmpmerkp.
+[LIT-tmpmerkp](../literature.d/LIT-tmpmerkp.md).
 
 ## The account, as expected
 
@@ -64,14 +64,14 @@ work, which is unread.
 It bears on the justificatory-stewardship argument filed from the exchange
 "Philosophical Discourse on Care Transfer" at its limit, care that makes
 another governable, which the exchange set against care that sustains
-another's agency. It is a documented instance of CLAIM-682's dominating
+another's agency. It is a documented instance of [CLAIM-682](../claims.d/CLAIM-682.md)'s dominating
 dependence: families depend for staying together on an arrangement whose
 controllers hold consequential discretion and against which they have little
-effective challenge, which is also the territory of CLAIM-727 (authority
+effective challenge, which is also the territory of [CLAIM-727](../claims.d/CLAIM-727.md) (authority
 over a decision is not over challenge). The record files the system as
-CASE-tmpenx6a, a case reported in this account.
+[CASE-tmpenx6a](../cases.d/CASE-tmpenx6a.md), a case reported in this account.
 
-It is the kind of service whose continuity CLAIM-tmpseu89 warns a
+It is the kind of service whose continuity [CLAIM-tmpseu89](../claims.d/CLAIM-tmpseu89.md) warns a
 stewardship duty would sustain.
 
 ## What it does not show

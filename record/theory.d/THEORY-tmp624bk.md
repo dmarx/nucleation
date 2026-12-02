@@ -37,7 +37,7 @@ summary: >-
 # THEORY-tmp624bk: Imperial institutions sever people from their worlds, and unlearning imperialism means refusing that severance, not curating its results
 
 Ariella Aïsha Azoulay, Potential History: Unlearning Imperialism (Verso,
-2019), LIT-tmpj4v79.
+2019), [LIT-tmpj4v79](../literature.d/LIT-tmpj4v79.md).
 
 ## The account, as expected
 
@@ -61,7 +61,7 @@ work, which is unread.
 It bears on the justificatory-stewardship argument filed from the exchange
 "Philosophical Discourse on Care Transfer", on who holds authority over the
 meaning of a charge: it denies that a custodian's possession or expertise
-gives it that authority, which is a stronger claim than CLAIM-tmpdoodk's
+gives it that authority, which is a stronger claim than [CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md)'s
 that governance needs a justification the transfer does not supply.
 
 ## What it does not show

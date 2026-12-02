@@ -38,7 +38,7 @@ summary: >-
 
 Hans Jonas, The Imperative of Responsibility: In Search of an Ethics for the
 Technological Age (University of Chicago Press, 1984), translating Das
-Prinzip Verantwortung (1979), LIT-tmpdbsyk.
+Prinzip Verantwortung (1979), [LIT-tmpdbsyk](../literature.d/LIT-tmpdbsyk.md).
 
 ## The account, as expected
 

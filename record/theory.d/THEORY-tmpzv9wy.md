@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmpzv9wy: The EU repair directive pairs an obligation to repair listed goods with a ban on impeding their repair
 
-European Parliament and Council of the European Union, Directive (EU) 2024/1799 of 13 June 2024 on common rules promoting the repair of goods, LIT-tmp72uq6.
+European Parliament and Council of the European Union, Directive (EU) 2024/1799 of 13 June 2024 on common rules promoting the repair of goods, [LIT-tmp72uq6](../literature.d/LIT-tmp72uq6.md).
 
 ## The account, as expected
 
@@ -63,12 +63,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on CLAIM-tmpwycut and CLAIM-tmpdoodk. The directive imposes both
-kinds of obligation that CLAIM-tmpwycut distinguishes, a negative one not to
+It bears on [CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md) and [CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md). The directive imposes both
+kinds of obligation that [CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md) distinguishes, a negative one not to
 impede repair and a positive one to repair and to publish the prices of
 parts, so the distinction is one a legislature has drawn. Its positive
 obligations are to supply a service and parts; they do not reach the grounds
-of a design, which is where CLAIM-tmpwycut and CASE-tmp6j1kv locate what an
+of a design, which is where [CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md) and [CASE-tmp6j1kv](../cases.d/CASE-tmp6j1kv.md) locate what an
 independent repairer lacks. It is the instrument A14 §IV describes as
 stopping short of an unrestricted right to repair.
 

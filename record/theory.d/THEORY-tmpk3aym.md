@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmpk3aym: Because everyone depends on care, consistency grounds a duty to care for others, and just institutions are those that secure care
 
 Daniel Engster, The Heart of Justice: Care Ethics and Political Theory
-(Oxford University Press, 2007), LIT-tmpqad57.
+(Oxford University Press, 2007), [LIT-tmpqad57](../literature.d/LIT-tmpqad57.md).
 
 ## The account, as expected
 
@@ -62,10 +62,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-538 and QUESTION-tmp6ki2l with a dependency ground for
+It bears on [QUESTION-538](../questions.d/QUESTION-538.md) and [QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md) with a dependency ground for
 duties of care, like Collins's but argued from the agent's own dependence
 rather than from being well placed; with Collins it supports the objection
-to CLAIM-tmppwlf2 filed as CLAIM-tmphb1qb.
+to [CLAIM-tmppwlf2](../claims.d/CLAIM-tmppwlf2.md) filed as [CLAIM-tmphb1qb](../claims.d/CLAIM-tmphb1qb.md).
 
 ## What it does not show
 

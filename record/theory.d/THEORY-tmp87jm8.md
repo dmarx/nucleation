@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmp87jm8: Household technology reorganized housework rather than reducing it
 
-Ruth Schwartz Cowan, More Work for Mother: The Ironies of Household Technology from the Open Hearth to the Microwave (Basic Books, 1983), LIT-tmplqrii.
+Ruth Schwartz Cowan, More Work for Mother: The Ironies of Household Technology from the Open Hearth to the Microwave (Basic Books, 1983), [LIT-tmplqrii](../literature.d/LIT-tmplqrii.md).
 
 ## The account, as expected
 
@@ -55,11 +55,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-760, independently and on a large historical scale:
+It corroborates [CLAIM-760](../claims.d/CLAIM-760.md), independently and on a large historical scale:
 technology that made each household task cheaper did not save the
 housewife's work but transferred it, from other household members to her,
-and raised the standard the work was held to. CASE-tmpc5by1 files the
-episode as a documented case. It bears on CLAIM-1456, since the same
+and raised the standard the work was held to. [CASE-tmpc5by1](../cases.d/CASE-tmpc5by1.md) files the
+episode as a documented case. It bears on [CLAIM-1456](../claims.d/CLAIM-1456.md), since the same
 technology freed some people's effort while absorbing another's.
 
 ## What it does not show

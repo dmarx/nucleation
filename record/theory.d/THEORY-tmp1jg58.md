@@ -40,7 +40,7 @@ summary: >-
 # THEORY-tmp1jg58: Responsibility is answerability to demands for justification
 
 Angela M. Smith (2015), "Responsibility as Answerability", Inquiry,
-LIT-tmpvlupl.
+[LIT-tmpvlupl](../literature.d/LIT-tmpvlupl.md).
 
 ## The account, as expected
 
@@ -56,17 +56,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-480, when answerability is owed and to whom: Smith's
+It bears on [QUESTION-480](../questions.d/QUESTION-480.md), when answerability is owed and to whom: Smith's
 answerability is in principle, attaching to the agent's judgment-sensitive
 attitudes, and separates it from an actual interlocutor entitled to an
-answer, which is the question's "to whom". That leaves room for CLAIM-739
+answer, which is the question's "to whom". That leaves room for [CLAIM-739](../claims.d/CLAIM-739.md)
 (answerability is directed and role-specific) as an account of standing, not
 of responsibility itself. A4 sets Smith's retrospective answerability (was
-your act warranted?) against the prospective answerability of TERM-tmp35ca9
+your act warranted?) against the prospective answerability of [TERM-tmp35ca9](../terms.d/TERM-tmp35ca9.md)
 (what warrants my next act?), whose answer serves the asker's decision and
 needs no suspicion of fault; the expected account is retrospective and
-appraisive, and so marks what the term adds. CLAIM-624's second-order duty
-of answerability and CLAIM-tmpbqq0r's enabling form are not expected in the
+appraisive, and so marks what the term adds. [CLAIM-624](../claims.d/CLAIM-624.md)'s second-order duty
+of answerability and [CLAIM-tmpbqq0r](../claims.d/CLAIM-tmpbqq0r.md)'s enabling form are not expected in the
 work.
 
 ## What it does not show

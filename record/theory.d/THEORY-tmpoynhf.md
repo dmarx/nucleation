@@ -35,7 +35,7 @@ summary: >-
 
 # THEORY-tmpoynhf: SRE implements DevOps, and its engineers automate this year's job away
 
-Niall Richard Murphy, Liz Fong-Jones and Betsy Beyer, with Todd Underwood, Laura Nolan and Dave Rensin, "How SRE Relates to DevOps", chapter 1 of Beyer, Murphy, Rensin, Kawahara and Thorne (eds.), The Site Reliability Workbook (O'Reilly, 2018), LIT-tmpsm9cu.
+Niall Richard Murphy, Liz Fong-Jones and Betsy Beyer, with Todd Underwood, Laura Nolan and Dave Rensin, "How SRE Relates to DevOps", chapter 1 of Beyer, Murphy, Rensin, Kawahara and Thorne (eds.), The Site Reliability Workbook (O'Reilly, 2018), [LIT-tmpsm9cu](../literature.d/LIT-tmpsm9cu.md).
 
 ## The account, as expected
 
@@ -54,9 +54,9 @@ work, which is unread.
 It is the source A12 §3 reads for the qualification "this year's", taken
 there to make the aim a change in what the engineer's work consists in
 rather than the engineer's elimination; that reading is the exchange's, and
-a reading of the chapter would test it. It bears on CLAIM-tmpxq83q, whose
+a reading of the chapter would test it. It bears on [CLAIM-tmpxq83q](../claims.d/CLAIM-tmpxq83q.md), whose
 obligation to turn recurring work into durable capabilities is here an
-institutional norm, and on CLAIM-tmpxrinu, since a norm of automating one's
+institutional norm, and on [CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md), since a norm of automating one's
 job away is safe for the engineer only where the institution furnishes
 another basis for their security, which the chapter assumes rather than
 argues.

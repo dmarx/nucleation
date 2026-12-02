@@ -38,7 +38,7 @@ summary: >-
 # THEORY-tmpzte2s: Care is a distinct moral theory's central value, a practice and a value, reaching political and global relations
 
 Virginia Held, The Ethics of Care: Personal, Political, and Global (Oxford
-University Press, 2006; print dated 2005), LIT-tmpkkbki.
+University Press, 2006; print dated 2005), [LIT-tmpkkbki](../literature.d/LIT-tmpkkbki.md).
 
 ## The account, as expected
 

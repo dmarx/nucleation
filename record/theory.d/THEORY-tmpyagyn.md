@@ -41,7 +41,7 @@ summary: >-
 
 Don Gotterbarn, Keith Miller and Simon Rogerson (1999), "Software
 engineering code of ethics is approved", Communications of the ACM,
-LIT-tmpc1t60.
+[LIT-tmpc1t60](../literature.d/LIT-tmpc1t60.md).
 
 ## The account, as expected
 
@@ -62,14 +62,14 @@ work, which is unread.
 
 It is the evidence that documentation is already a recognized professional
 duty of software engineers, which A7 §XIV takes to leave the philosophical
-task of saying what grounds it and to whom it is owed (QUESTION-tmp6ki2l).
-It gives a premise to the reduction objection, CLAIM-tmpzsow8, that existing
+task of saying what grounds it and to whom it is owed ([QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md)).
+It gives a premise to the reduction objection, [CLAIM-tmpzsow8](../claims.d/CLAIM-tmpzsow8.md), that existing
 professional responsibility and documentation standards already require
 adequate handover; it does not give the objection its conclusion, that those
 standards explain every wrong the stewardship duty is said to name. The
 code's ordering, the public first, matches the exchange's footing of the
-duty in the beneficiary served (CLAIM-tmpqbucw, CLAIM-tmpr75ah), and its
-duties to colleagues bear on CLAIM-tmpgfqi6, which asks institutions as well
+duty in the beneficiary served ([CLAIM-tmpqbucw](../claims.d/CLAIM-tmpqbucw.md), [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md)), and its
+duties to colleagues bear on [CLAIM-tmpgfqi6](../claims.d/CLAIM-tmpgfqi6.md), which asks institutions as well
 as producers to support intelligibility.
 
 ## What it does not show

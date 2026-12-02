@@ -36,7 +36,7 @@ summary: >-
 # THEORY-tmp0dvaj: Archival ethics should move from a rights framework to a feminist ethics of care, with radical empathy toward everyone a record binds
 
 Michelle Caswell and Marika Cifor, From Human Rights to Feminist Ethics:
-Radical Empathy in the Archives, Archivaria 81 (2016), LIT-tmpyisnm.
+Radical Empathy in the Archives, Archivaria 81 (2016), [LIT-tmpyisnm](../literature.d/LIT-tmpyisnm.md).
 
 ## The account, as expected
 
@@ -61,7 +61,7 @@ It bears on the justificatory-stewardship argument filed from the exchange
 record rather than the record alone: archival responsibility, on this
 account, is owed to the persons the records bind and not exhausted by
 preservation, a parallel to the argument's claim that a keeper owes
-successors and beneficiaries the means to use what is kept (CLAIM-tmpr75ah).
+successors and beneficiaries the means to use what is kept ([CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md)).
 
 ## What it does not show
 

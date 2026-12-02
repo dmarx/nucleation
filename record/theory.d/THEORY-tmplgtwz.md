@@ -36,7 +36,7 @@ summary: >-
 
 Steven J. Jackson, Rethinking Repair, in Tarleton Gillespie, Pablo J.
 Boczkowski and Kirsten A. Foot (eds.), Media Technologies (MIT Press, 2014),
-LIT-tmpt8p7e.
+[LIT-tmpt8p7e](../literature.d/LIT-tmpt8p7e.md).
 
 ## The account, as expected
 
@@ -58,7 +58,7 @@ work, which is unread.
 
 It bears on the justificatory-stewardship argument filed from the exchange
 "Philosophical Discourse on Care Transfer" in its right-to-repair
-generalization (CLAIM-tmpwycut, TERM-tmph6ia5): repair as knowledge and care
+generalization ([CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md), [TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md)): repair as knowledge and care
 is the frame in which withholding the grounds of repair is a loss of
 capability and not only a commercial choice.
 

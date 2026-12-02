@@ -37,7 +37,7 @@ summary: >-
 # THEORY-tmpnxtl5: The core of care ethics is a dependency principle that grounds duties in being well placed to meet another's important interest
 
 Stephanie Collins, The Core of Care Ethics (Palgrave Macmillan, 2015),
-LIT-tmpho44g.
+[LIT-tmpho44g](../literature.d/LIT-tmpho44g.md).
 
 ## The account, as expected
 
@@ -57,17 +57,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-538, when reliance makes conduct owed: it is the
+It bears on [QUESTION-538](../questions.d/QUESTION-538.md), when reliance makes conduct owed: it is the
 principle the question names, that vulnerability grounds special
-obligations, in a care-ethical form, and it would make CLAIM-1212's further
+obligations, in a care-ethical form, and it would make [CLAIM-1212](../claims.d/CLAIM-1212.md)'s further
 principle unnecessary where the relied-upon party is well placed to meet the
 interest.
 
-It bears on QUESTION-tmp6ki2l and stands against CLAIM-tmppwlf2, which holds
+It bears on [QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md) and stands against [CLAIM-tmppwlf2](../claims.d/CLAIM-tmppwlf2.md), which holds
 that dependence can fix a duty's content without grounding it; on Collins's
 principle the dependence of a co-provider on one's reasons, where one is
 well placed to supply them, grounds the duty itself. That objection is filed
-as CLAIM-tmphb1qb, which needs this account.
+as [CLAIM-tmphb1qb](../claims.d/CLAIM-tmphb1qb.md), which needs this account.
 
 ## What it does not show
 

@@ -39,7 +39,7 @@ summary: >-
 
 Michael E. Bratman (2022), Shared and Institutional Agency: Toward a
 Planning Theory of Human Practical Organization, Oxford University Press,
-LIT-tmpawhkp.
+[LIT-tmpawhkp](../literature.d/LIT-tmpawhkp.md).
 
 ## The account, as expected
 
@@ -55,14 +55,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-QUESTION-tmp6ki2l names "the rational organization of shared plans and the
+[QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md) names "the rational organization of shared plans and the
 expectations it creates" as one candidate ground of the duty to keep grounds
 for those who act on them; this is that ground's fullest statement, extended
 past the small group to the organizations in which handovers happen. A7 §VII
 draws from it that a contribution to a shared activity cannot be judged from
-the contributor's standpoint alone, which is the premise of CLAIM-tmpr75ah.
-Bratman's earlier Shared Agency (2014, LIT-488) is held only as Unavailable,
-and THEORY-076 draws on his planning theory of self-governance over time;
+the contributor's standpoint alone, which is the premise of [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md).
+Bratman's earlier Shared Agency (2014, [LIT-488](../literature.d/LIT-488.md)) is held only as Unavailable,
+and [THEORY-076](THEORY-076.md) draws on his planning theory of self-governance over time;
 this account extends the same apparatus across persons and institutions.
 
 ## What it does not show

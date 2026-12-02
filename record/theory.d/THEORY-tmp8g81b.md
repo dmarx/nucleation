@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmp8g81b: Plans are resources for situated action, not programs that determine it
 
-Lucy A. Suchman, Human-Machine Reconfigurations: Plans and Situated Actions, 2nd edition (Cambridge University Press, 2007), LIT-tmp0ndmv; the argument of its first edition, Plans and Situated Actions (1987), which the second keeps.
+Lucy A. Suchman, Human-Machine Reconfigurations: Plans and Situated Actions, 2nd edition (Cambridge University Press, 2007), [LIT-tmp0ndmv](../literature.d/LIT-tmp0ndmv.md); the argument of its first edition, Plans and Situated Actions (1987), which the second keeps.
 
 ## The account, as expected
 
@@ -54,12 +54,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpekjpm, independently: if a plan never specifies all
+It corroborates [CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md), independently: if a plan never specifies all
 that acting on it requires, an operating procedure can be handed on, or
 automated, while the situated judgment that acting on it needed is not, and
 the gap shows exactly where circumstances depart from those the procedure
-anticipated. It bears on CASE-tmprgul5, whose bare instruction is a plan in
-Suchman's sense, and on CLAIM-tmpf7e1r's newcomer, who inherits plans
+anticipated. It bears on [CASE-tmprgul5](../cases.d/CASE-tmprgul5.md), whose bare instruction is a plan in
+Suchman's sense, and on [CLAIM-tmpf7e1r](../claims.d/CLAIM-tmpf7e1r.md)'s newcomer, who inherits plans
 without the situations they were made for.
 
 ## What it does not show

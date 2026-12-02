@@ -44,7 +44,7 @@ Between about 1900 and 1960 the American household was industrialized:
 running water, gas and electricity, washing machines, vacuum cleaners,
 refrigerators and ranges made each household task cheaper to perform. On
 the time-budget studies Ruth Schwartz Cowan draws on in More Work for Mother
-(LIT-tmplqrii), as the record expects to read it (THEORY-tmp87jm8), the
+([LIT-tmplqrii](../literature.d/LIT-tmplqrii.md)), as the record expects to read it ([THEORY-tmp87jm8](../theory.d/THEORY-tmp87jm8.md)), the
 full-time housewife's weekly hours of housework did not fall. The work that
 men, children and servants had done (hauling water and fuel, beating rugs,
 much of the laundry sent out) left the household or fell to her, standards
@@ -58,7 +58,7 @@ are as the assistant recalls them, unverified until read.
 
 That a technology making each task cheaper need not save the work of the
 one who does it: the work was transferred, among household members and to
-new standards, which is the distinction CLAIM-760 draws between work saved,
+new standards, which is the distinction [CLAIM-760](../claims.d/CLAIM-760.md) draws between work saved,
 work transferred and capability expanded. It illustrates the claim; the
 claim's weight rests elsewhere.
 

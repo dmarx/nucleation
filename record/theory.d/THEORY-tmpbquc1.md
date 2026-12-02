@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmpbquc1: Work's visibility is made by its organization, and making it visible cuts both ways
 
-Susan Leigh Star and Anselm Strauss, "Layers of Silence, Arenas of Voice: The Ecology of Visible and Invisible Work", Computer Supported Cooperative Work 8 (1999), LIT-tmpv059q.
+Susan Leigh Star and Anselm Strauss, "Layers of Silence, Arenas of Voice: The Ecology of Visible and Invisible Work", Computer Supported Cooperative Work 8 (1999), [LIT-tmpv059q](../literature.d/LIT-tmpv059q.md).
 
 ## The account, as expected
 
@@ -57,14 +57,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpvayd6: making work visible in formal
+It corroborates [CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md): making work visible in formal
 representations, as documenting it does, can serve recognition or control,
 and which it serves depends on who uses the representation, as
-CLAIM-tmpvayd6 says of externalized capability. Its abstraction into
-representations that drop the work's articulation bears on CLAIM-tmp3j5li
-and CLAIM-tmpkb1yi, where documentation is abundant and the work behind it
+[CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md) says of externalized capability. Its abstraction into
+representations that drop the work's articulation bears on [CLAIM-tmp3j5li](../claims.d/CLAIM-tmp3j5li.md)
+and [CLAIM-tmpkb1yi](../claims.d/CLAIM-tmpkb1yi.md), where documentation is abundant and the work behind it
 is still unrecorded. It is the account A12 §13 cites beside Suchman
-(THEORY-tmpokw7x) and Cowan (THEORY-tmp87jm8).
+([THEORY-tmpokw7x](THEORY-tmpokw7x.md)) and Cowan ([THEORY-tmp87jm8](THEORY-tmp87jm8.md)).
 
 ## What it does not show
 

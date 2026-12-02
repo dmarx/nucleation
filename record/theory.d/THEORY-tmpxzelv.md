@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmpxzelv: Economic rationality has limits past which commodifying an activity destroys its sense
 
-André Gorz, Métamorphoses du travail: Quête du sens, critique de la raison économique (Galilée, 1988); in English as Critique of Economic Reason (Verso, 1989), LIT-tmptbauu.
+André Gorz, Métamorphoses du travail: Quête du sens, critique de la raison économique (Galilée, 1988); in English as Critique of Economic Reason (Verso, 1989), [LIT-tmptbauu](../literature.d/LIT-tmptbauu.md).
 
 ## The account, as expected
 
@@ -54,10 +54,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on CLAIM-tmpmya0c, a provider growing more valuable by utilization
+It bears on [CLAIM-tmpmya0c](../claims.d/CLAIM-tmpmya0c.md), a provider growing more valuable by utilization
 as it grows less empowering: Gorz's limit marks one reason utilization
 measures the wrong thing, since the activity's sense is not its throughput.
-With the earlier book (THEORY-tmpqrpn5) it is the account A12 §8 names for
+With the earlier book ([THEORY-tmpqrpn5](THEORY-tmpqrpn5.md)) it is the account A12 §8 names for
 liberation from work as against liberation for more work.
 
 ## What it does not show

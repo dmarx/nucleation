@@ -43,7 +43,7 @@ summary: >-
 # THEORY-tmp0cekd: Normative powers serve normative interests, an interest in controlling obligations by declaration, not in their effects
 
 David Owens, Shaping the Normative Landscape (Oxford University Press,
-2012), LIT-tmpl6ptp.
+2012), [LIT-tmpl6ptp](../literature.d/LIT-tmpl6ptp.md).
 
 ## The account, as expected
 
@@ -64,18 +64,18 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1212 (reliance alone does not make something owed):
+It corroborates [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make something owed):
 Owens argues at length that an obligation can be created without reliance
 and that reliance does not explain promissory obligation, independent
 evidence for the claim's separation of being relied on from owing.
 
-It bears on QUESTION-538 and on the justificatory-stewardship argument filed
+It bears on [QUESTION-538](../questions.d/QUESTION-538.md) and on the justificatory-stewardship argument filed
 from the exchange "Philosophical Discourse on Care Transfer", on whether a
 transfer of a charge is the exercise of a normative power. On Owens's
 account a transfer between A and B that bears on a third party C is open to
 the question whose normative interest the power serves, the third party's
 interests not being exhausted by the agreement. It is the theory behind
-CLAIM-743 (valid release needs a normative power).
+[CLAIM-743](../claims.d/CLAIM-743.md) (valid release needs a normative power).
 
 ## What it does not show
 

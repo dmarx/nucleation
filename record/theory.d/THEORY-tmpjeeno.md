@@ -35,7 +35,7 @@ summary: >-
 # THEORY-tmpjeeno: Queer public cultures keep an archive of feelings, in which trauma is held as ordinary and public, not only as pathology
 
 Ann Cvetkovich, An Archive of Feelings: Trauma, Sexuality, and Lesbian
-Public Cultures (Duke University Press, 2003), LIT-tmpi7q8u.
+Public Cultures (Duke University Press, 2003), [LIT-tmpi7q8u](../literature.d/LIT-tmpi7q8u.md).
 
 ## The account, as expected
 

@@ -34,7 +34,7 @@ summary: >-
 
 # THEORY-tmp925hr: Values are enacted and remade in repair, not fixed at design
 
-Lara Houston, Steven J. Jackson, Daniela K. Rosner, Syed Ishtiaque Ahmed, Meg Young and Laewoo Kang, "Values in Repair", Proceedings of CHI 2016, LIT-tmpgwmhe.
+Lara Houston, Steven J. Jackson, Daniela K. Rosner, Syed Ishtiaque Ahmed, Meg Young and Laewoo Kang, "Values in Repair", Proceedings of CHI 2016, [LIT-tmpgwmhe](../literature.d/LIT-tmpgwmhe.md).
 
 ## The account, as expected
 
@@ -49,10 +49,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on CLAIM-tmpdoodk and TERM-tmph6ia5: if a technology's values go on
+It bears on [CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md) and [TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md): if a technology's values go on
 being produced in its repair, who may repair it is partly who may take part
 in what it comes to mean, which is the reading A14 §6 gives it. It gives
-CLAIM-tmpwycut a reason beyond the owner's service, though it does not argue
+[CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md) a reason beyond the owner's service, though it does not argue
 for producer obligations.
 
 ## What it does not show

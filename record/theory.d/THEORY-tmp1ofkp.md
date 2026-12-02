@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmp1ofkp: Scientific management degrades work by separating conception from execution
 
-Harry Braverman, Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century (Monthly Review Press, 1974), LIT-tmppp4kw.
+Harry Braverman, Labor and Monopoly Capital: The Degradation of Work in the Twentieth Century (Monthly Review Press, 1974), [LIT-tmppp4kw](../literature.d/LIT-tmppp4kw.md).
 
 ## The account, as expected
 
@@ -55,13 +55,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpvayd6 on the side of appropriation: externalized
+It corroborates [CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md) on the side of appropriation: externalized
 knowledge of a labour process can become the means of separating judgment
 from execution and of weakening the worker's hold, which is the case
-CLAIM-tmpvayd6 says governance decides. It bears on CLAIM-tmpxrinu and
-ARG-tmphtt3f, where the engineer who externalizes their knowledge gives up
+[CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md) says governance decides. It bears on [CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md) and
+[ARG-tmphtt3f](../arguments.d/ARG-tmphtt3f.md), where the engineer who externalizes their knowledge gives up
 the organization's need of them. The record holds Crawford's later account
-of the same mechanism (THEORY-1844), which takes it to office work.
+of the same mechanism ([THEORY-1844](THEORY-1844.md)), which takes it to office work.
 
 ## What it does not show
 

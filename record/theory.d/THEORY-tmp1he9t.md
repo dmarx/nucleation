@@ -37,7 +37,7 @@ summary: >-
 
 # THEORY-tmp1he9t: Automation is valued for consistency, a platform and faster repair, and tends toward systems that need none
 
-Niall Murphy with John Looney and Michael Kacirek, "The Evolution of Automation at Google", chapter 7 of Beyer, Jones, Petoff and Murphy (eds.), Site Reliability Engineering (O'Reilly, 2016), LIT-tmpc1xxp.
+Niall Murphy with John Looney and Michael Kacirek, "The Evolution of Automation at Google", chapter 7 of Beyer, Jones, Petoff and Murphy (eds.), Site Reliability Engineering (O'Reilly, 2016), [LIT-tmpc1xxp](../literature.d/LIT-tmpc1xxp.md).
 
 ## The account, as expected
 
@@ -55,12 +55,12 @@ work, which is unread.
 ## Bearing on the record
 
 It is the precedent A12 §3 cites for the ethos of automating oneself out of
-a job, the technological sense of TERM-tmp038mh. Its ordering of
-automation's values bears on CLAIM-760: what it prizes is consistency and
+a job, the technological sense of [TERM-tmp038mh](../terms.d/TERM-tmp038mh.md). Its ordering of
+automation's values bears on [CLAIM-760](../claims.d/CLAIM-760.md): what it prizes is consistency and
 repair, not work saved, and it does not claim the engineers' work was saved
 rather than transferred. Its account of failure at scale bears on
-CLAIM-tmpekjpm, though the chapter's remedy is more and better automation
-rather than kept human judgment; Simondon's open machine (THEORY-tmpntqwo)
+[CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md), though the chapter's remedy is more and better automation
+rather than kept human judgment; Simondon's open machine ([THEORY-tmpntqwo](THEORY-tmpntqwo.md))
 is the contrasting ideal.
 
 ## What it does not show

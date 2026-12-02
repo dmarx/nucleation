@@ -36,7 +36,7 @@ summary: >-
 # THEORY-tmpwjmej: Rational belief often rests on reasons the believer does not hold
 
 John Hardwig (1985), "Epistemic Dependence", The Journal of Philosophy,
-LIT-tmp1h3re.
+[LIT-tmp1h3re](../literature.d/LIT-tmp1h3re.md).
 
 ## The account, as expected
 
@@ -53,12 +53,12 @@ work, which is unread.
 ## Bearing on the record
 
 It is the premise the exchange's justificatory-stewardship argument starts
-from: a receiving agent, like the nurse in CASE-tmpoek7v, can and must act
+from: a receiving agent, like the nurse in [CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md), can and must act
 on a predecessor's judgment without reproducing its grounds, and Hardwig
 says this dependence is rational, not a failure. That is why the argument's
 duty is to keep grounds available to those who will need them
-(CLAIM-tmpr75ah, TERM-tmpp0chc), not to make every successor
-self-sufficient. It also bears on CLAIM-tmppwlf2: Hardwig shows dependence
+([CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md), [TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)), not to make every successor
+self-sufficient. It also bears on [CLAIM-tmppwlf2](../claims.d/CLAIM-tmppwlf2.md): Hardwig shows dependence
 is pervasive and legitimate, which is compatible with the claim that
 dependence fixes what a duty requires without grounding the duty. Hardwig's
 dependence is between experts and laypeople, or across specialisms; the

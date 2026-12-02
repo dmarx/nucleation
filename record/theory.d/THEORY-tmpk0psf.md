@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmpk0psf: Confidence in generative AI goes with less critical thinking, which shifts to verification and stewardship
 
-Hao-Ping Lee, Advait Sarkar, Lev Tankelevitch, Ian Drosos, Sean Rintel, Richard Banks and Nicholas Wilson, "The Impact of Generative AI on Critical Thinking", Proceedings of CHI 2025, LIT-tmpokl2x.
+Hao-Ping Lee, Advait Sarkar, Lev Tankelevitch, Ian Drosos, Sean Rintel, Richard Banks and Nicholas Wilson, "The Impact of Generative AI on Critical Thinking", Proceedings of CHI 2025, [LIT-tmpokl2x](../literature.d/LIT-tmpokl2x.md).
 
 ## The account, as expected
 
@@ -55,10 +55,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on CLAIM-602 and CLAIM-tmpekjpm: reduced effort where the tool is
-trusted is the condition under which, on CLAIM-602, a capacity learned by
+It bears on [CLAIM-602](../claims.d/CLAIM-602.md) and [CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md): reduced effort where the tool is
+trusted is the condition under which, on [CLAIM-602](../claims.d/CLAIM-602.md), a capacity learned by
 doing goes unexercised, and the shift toward oversight is the shift
-CLAIM-tmpekjpm says leaves abnormal cases to capacities no longer practised.
+[CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md) says leaves abnormal cases to capacities no longer practised.
 It is the study A12 §14 names without title or authors.
 
 ## What it does not show

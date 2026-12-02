@@ -47,7 +47,7 @@ summary: >-
 # THEORY-tmp26qcs: The problem of many hands is a gap in the distribution of responsibility
 
 Ibo van de Poel, Lambèr Royakkers and Sjoerd D. Zwart (2015), Moral
-Responsibility and the Problem of Many Hands, Routledge, LIT-tmpwfvi1.
+Responsibility and the Problem of Many Hands, Routledge, [LIT-tmpwfvi1](../literature.d/LIT-tmpwfvi1.md).
 
 ## The account, as expected
 
@@ -67,15 +67,15 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-476, whether blameless post-incident practice keeps
+It bears on [QUESTION-476](../questions.d/QUESTION-476.md), whether blameless post-incident practice keeps
 accountability: on this account the forward-looking responsibility a
 blameless review distributes can be kept apart from the backward-looking
 blame it gives up, which is the question's first half. It corroborates
-CLAIM-712: an outcome traced to the agents who caused it is not yet fairly
+[CLAIM-712](../claims.d/CLAIM-712.md): an outcome traced to the agents who caused it is not yet fairly
 attributed, since the further conditions (knowledge, freedom, capacity) can
-fail for each. It is near CLAIM-742, whose split of blame from correction it
+fail for each. It is near [CLAIM-742](../claims.d/CLAIM-742.md), whose split of blame from correction it
 parallels without making the same cut. A7 §XIII draws from it a gap in the
-distribution of justificatory responsibility; CLAIM-tmp59mkr, filed with
+distribution of justificatory responsibility; [CLAIM-tmp59mkr](../claims.d/CLAIM-tmp59mkr.md), filed with
 this reading, states that application and grounds it here.
 
 ## What it does not show

@@ -38,7 +38,7 @@ summary: >-
 # THEORY-tmp572mp: The moral standing of people with severe cognitive disabilities does not rest on their cognitive capacities
 
 Eva Feder Kittay, Learning from My Daughter: The Value and Care of Disabled
-Minds (Oxford University Press, 2019), LIT-tmpy1wc0.
+Minds (Oxford University Press, 2019), [LIT-tmpy1wc0](../literature.d/LIT-tmpy1wc0.md).
 
 ## The account, as expected
 
@@ -61,9 +61,9 @@ work, which is unread.
 It bears on the justificatory-stewardship argument filed from the exchange
 "Philosophical Discourse on Care Transfer" as part of the care-ethics
 tradition the exchange starts from, beside the doulia account the record
-holds from Kittay's interviews (THEORY-1823), with which it is continuous.
+holds from Kittay's interviews ([THEORY-1823](THEORY-1823.md)), with which it is continuous.
 The exchange credits Kittay with the carer's own dependency, which the
-record holds in THEORY-1823 and which is the carer's side of CLAIM-713
+record holds in [THEORY-1823](THEORY-1823.md) and which is the carer's side of [CLAIM-713](../claims.d/CLAIM-713.md)
 (moral commitment is an exploitable resource).
 
 ## What it does not show

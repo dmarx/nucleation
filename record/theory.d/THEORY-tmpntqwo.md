@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmpntqwo: A machine's perfection lies in its openness, not its automatism
 
-Gilbert Simondon, Du mode d'existence des objets techniques (Aubier, 1958); in English as On the Mode of Existence of Technical Objects (Univocal, 2017), LIT-tmpohmy1.
+Gilbert Simondon, Du mode d'existence des objets techniques (Aubier, 1958); in English as On the Mode of Existence of Technical Objects (Univocal, 2017), [LIT-tmpohmy1](../literature.d/LIT-tmpohmy1.md).
 
 ## The account, as expected
 
@@ -54,12 +54,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpekjpm from the side of the machine: a closed
+It corroborates [CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md) from the side of the machine: a closed
 automatism has given up the openness that conditions it was not built for
 would call on, and an open machine keeps a human in the loop as its
-interpreter, the judgment CLAIM-tmpekjpm says automation can fail to
+interpreter, the judgment [CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md) says automation can fail to
 transfer. It is the contrasting ideal to the SRE endpoint of systems that
-need no external automation (THEORY-tmp1he9t), though the two need not be
+need no external automation ([THEORY-tmp1he9t](THEORY-tmp1he9t.md)), though the two need not be
 rivals: one is a claim about technicity, the other about practice.
 
 ## What it does not show

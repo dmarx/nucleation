@@ -25,7 +25,7 @@ illustrates:
 - CLAIM-tmpseu89
 summary: >-
   Known from the literature, unread: the system Roberts's Torn Apart (2022)
-  describes, as the record expects that account (THEORY-tmpa0tiv) to report
+  describes, as the record expects that account ([THEORY-tmpa0tiv](../theory.d/THEORY-tmpa0tiv.md)) to report
   it. The exchange "Philosophical Discourse on Care Transfer" named it as
   the case of care used as a justification for control. The wording is the
   assistant's (Claude, in this session), from its prior knowledge of Torn
@@ -38,7 +38,7 @@ summary: >-
 ## The case
 
 The case is the U.S. child welfare system as Dorothy Roberts describes it
-in Torn Apart (LIT-tmpmerkp), held as the expected account THEORY-tmpa0tiv.
+in Torn Apart ([LIT-tmpmerkp](../literature.d/LIT-tmpmerkp.md)), held as the expected account [THEORY-tmpa0tiv](../theory.d/THEORY-tmpa0tiv.md).
 Its features, as the record expects the book to report them and as they
 are known from the literature it draws on: investigations by child
 protective services reach a large share of Black children before
@@ -54,7 +54,7 @@ are to be taken from it when it is read.
 
 ## What it shows
 
-It illustrates CLAIM-682: participation in an important sphere of life,
+It illustrates [CLAIM-682](../claims.d/CLAIM-682.md): participation in an important sphere of life,
 family life, rests on an arrangement whose controllers hold consequential
 discretion over the dependent, who lack effective means of protection,
 challenge or withdrawal. Its protective mandate is the point: the
@@ -63,7 +63,7 @@ which is the limit the exchange set to the justificatory-stewardship
 argument, care that makes another governable rather than care that
 sustains another's agency.
 
-It also illustrates CLAIM-tmpseu89, the objection that a duty to keep the
+It also illustrates [CLAIM-tmpseu89](../claims.d/CLAIM-tmpseu89.md), the objection that a duty to keep the
 grounds that let co-providers continue a service would oblige them to help
 sustain a service that is itself wrongful: on Roberts's account, smoother
 handover among caseworkers would make the system more effective at what
@@ -71,6 +71,6 @@ she holds is its harm.
 
 ## What it does not show
 
-That the system is as Roberts describes it, which is contested (THEORY-tmpa0tiv
+That the system is as Roberts describes it, which is contested ([THEORY-tmpa0tiv](../theory.d/THEORY-tmpa0tiv.md)
 names the dispute); until the book is read, the record holds the case as
 the expected report of an unread work.

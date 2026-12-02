@@ -36,7 +36,7 @@ summary: >-
 
 # THEORY-tmpyccsl: The newborn is the archetype of a non-reciprocal responsibility grounded in a vulnerable being, not in agreement
 
-Hans Jonas, The Imperative of Responsibility (1984), LIT-tmpdbsyk; the
+Hans Jonas, The Imperative of Responsibility (1984), [LIT-tmpdbsyk](../literature.d/LIT-tmpdbsyk.md); the
 second account the record expects from the book, beside its imperative.
 
 ## The account, as expected
@@ -55,16 +55,16 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmp6ki2l, on what ground a duty to keep the grounds of
+It bears on [QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md), on what ground a duty to keep the grounds of
 one's decisions for others is owed: it is a strong form of the answer that
 names obligations to the beneficiary, grounding them in the beneficiary's
 vulnerability and the agent's power rather than in any shared plan or
 commitment.
 
-It stands against CLAIM-tmppwlf2 on one reading: for Jonas the dependence of
+It stands against [CLAIM-tmppwlf2](../claims.d/CLAIM-tmppwlf2.md) on one reading: for Jonas the dependence of
 a vulnerable being does ground the duty, not only shape its content. The
-objection is filed as CLAIM-tmphb1qb, grounded in the dependency accounts
-of Collins (THEORY-tmpnxtl5) and Engster (THEORY-tmpk3aym).
+objection is filed as [CLAIM-tmphb1qb](../claims.d/CLAIM-tmphb1qb.md), grounded in the dependency accounts
+of Collins ([THEORY-tmpnxtl5](THEORY-tmpnxtl5.md)) and Engster ([THEORY-tmpk3aym](THEORY-tmpk3aym.md)).
 
 ## What it does not show
 

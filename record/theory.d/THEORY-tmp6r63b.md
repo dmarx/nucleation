@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmp6r63b: Manufacturers control repair through law, contract and design, against owners
 
-Aaron Perzanowski, The Right to Repair: Reclaiming the Things We Own (Cambridge University Press, 2022), LIT-tmpvmt12.
+Aaron Perzanowski, The Right to Repair: Reclaiming the Things We Own (Cambridge University Press, 2022), [LIT-tmpvmt12](../literature.d/LIT-tmpvmt12.md).
 
 ## The account, as expected
 
@@ -56,13 +56,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpdoodk: the restrictions it documents are the
+It corroborates [CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md): the restrictions it documents are the
 producer's keeping governance over maintenance and repair after the sale has
 passed possession and ownership. It continues the argument of the record's
-LIT-1297 (Perzanowski and Schultz, The End of Ownership) into repair. Its
-case for repair as learning and autonomy bears on CLAIM-tmpwycut and
-TERM-tmph6ia5, though it argues chiefly against obstruction, the negative
-obligation, rather than for the positive one CLAIM-tmpwycut adds.
+[LIT-1297](../literature.d/LIT-1297.md) (Perzanowski and Schultz, The End of Ownership) into repair. Its
+case for repair as learning and autonomy bears on [CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md) and
+[TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md), though it argues chiefly against obstruction, the negative
+obligation, rather than for the positive one [CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md) adds.
 
 ## What it does not show
 

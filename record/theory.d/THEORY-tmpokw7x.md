@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmpokw7x: The line between human and machine agency is enacted, not given
 
-Lucy A. Suchman, Human-Machine Reconfigurations: Plans and Situated Actions, 2nd edition (Cambridge University Press, 2007), LIT-tmp0ndmv; the thesis of the chapters the second edition adds.
+Lucy A. Suchman, Human-Machine Reconfigurations: Plans and Situated Actions, 2nd edition (Cambridge University Press, 2007), [LIT-tmp0ndmv](../literature.d/LIT-tmp0ndmv.md); the thesis of the chapters the second edition adds.
 
 ## The account, as expected
 
@@ -56,13 +56,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-760: the work that makes an automated system seem to
+It corroborates [CLAIM-760](../claims.d/CLAIM-760.md): the work that makes an automated system seem to
 do a task by itself is work transferred, to configuration, upkeep and
 repair, and when it is invisible it is not counted, so the apparent saving
 depends on where the boundary of what is counted falls. It is the account
 A12 §13 cites the work for, and it sits beside the Star and Strauss account
-of invisible work (THEORY-tmpbquc1) filed with it. It bears on
-CLAIM-tmpvayd6, since how the capability is configured, and by whom, is what
+of invisible work ([THEORY-tmpbquc1](THEORY-tmpbquc1.md)) filed with it. It bears on
+[CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md), since how the capability is configured, and by whom, is what
 decides its character there too.
 
 ## What it does not show

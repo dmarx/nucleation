@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmpqrpn5: Liberation lies in shrinking heteronomous work and enlarging autonomous activity
 
-André Gorz, Adieux au prolétariat: Au-delà du socialisme (Galilée, 1980); in English as Farewell to the Working Class (Pluto Press, 1982), LIT-tmp5gma1.
+André Gorz, Adieux au prolétariat: Au-delà du socialisme (Galilée, 1980); in English as Farewell to the Working Class (Pluto Press, 1982), [LIT-tmp5gma1](../literature.d/LIT-tmp5gma1.md).
 
 ## The account, as expected
 
@@ -57,11 +57,11 @@ work, which is unread.
 ## Bearing on the record
 
 It bears on the record's question whether effort freed by automation must be
-reinvested in more production, which CLAIM-1377 answers for capacity and not
+reinvested in more production, which [CLAIM-1377](../claims.d/CLAIM-1377.md) answers for capacity and not
 for dependency: Gorz's answer is that what freed time becomes is political,
 not technical. Its distinction between activity compelled by external
 requirements and activity chosen for its own sake parallels, at the scale of
-a society, TERM-tmp98vx1 and CLAIM-tmpisu7w, where a relationship becomes
+a society, [TERM-tmp98vx1](../terms.d/TERM-tmp98vx1.md) and [CLAIM-tmpisu7w](../claims.d/CLAIM-tmpisu7w.md), where a relationship becomes
 more valuable as it becomes less compulsory.
 
 ## What it does not show

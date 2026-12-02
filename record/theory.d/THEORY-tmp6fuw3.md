@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmp6fuw3: Alienation from technology is culture's exclusion of technical reality
 
-Gilbert Simondon, Du mode d'existence des objets techniques (Aubier, 1958); in English as On the Mode of Existence of Technical Objects (Univocal, 2017), LIT-tmpohmy1.
+Gilbert Simondon, Du mode d'existence des objets techniques (Aubier, 1958); in English as On the Mode of Existence of Technical Objects (Univocal, 2017), [LIT-tmpohmy1](../literature.d/LIT-tmpohmy1.md).
 
 ## The account, as expected
 
@@ -58,13 +58,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-551: on Simondon's account, what matters in a society's
+It bears on [QUESTION-551](../questions.d/QUESTION-551.md): on Simondon's account, what matters in a society's
 relation to its technology is not whether people perform tasks unaided but
 whether they understand and can take part in the technical objects they live
-among, which is the distinction the record's answer through CLAIM-1364 and
-CLAIM-1456 needs. It gives the right-to-repair argument (CLAIM-tmpdoodk,
-TERM-tmph6ia5) a reason beyond consumer welfare, which A14 §7 draws. The
-record's held readings of Simondon (THEORY-1276, THEORY-1534, THEORY-1564)
+among, which is the distinction the record's answer through [CLAIM-1364](../claims.d/CLAIM-1364.md) and
+[CLAIM-1456](../claims.d/CLAIM-1456.md) needs. It gives the right-to-repair argument ([CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md),
+[TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md)) a reason beyond consumer welfare, which A14 §7 draws. The
+record's held readings of Simondon ([THEORY-1276](THEORY-1276.md), [THEORY-1534](THEORY-1534.md), [THEORY-1564](THEORY-1564.md))
 are of his theory of individuation, through secondary works; this is the
 technical-objects book itself.
 

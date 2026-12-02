@@ -36,7 +36,7 @@ summary: >-
 
 # THEORY-tmprpl55: The work ethic should be contested and postwork demands made
 
-Kathi Weeks, The Problem with Work: Feminism, Marxism, Antiwork Politics, and Postwork Imaginaries (Duke University Press, 2011), LIT-tmptwmty.
+Kathi Weeks, The Problem with Work: Feminism, Marxism, Antiwork Politics, and Postwork Imaginaries (Duke University Press, 2011), [LIT-tmptwmty](../literature.d/LIT-tmptwmty.md).
 
 ## The account, as expected
 
@@ -52,9 +52,9 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on CLAIM-tmpxrinu, whose institution owes the conscientious
+It bears on [CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md), whose institution owes the conscientious
 engineer a basis for security other than being needed: a basic income is
-that basis at the scale of a society. With Gorz (THEORY-tmpqrpn5) it is the
+that basis at the scale of a society. With Gorz ([THEORY-tmpqrpn5](THEORY-tmpqrpn5.md)) it is the
 account A12 §8 names for liberation from work as against liberation for more
 work.
 

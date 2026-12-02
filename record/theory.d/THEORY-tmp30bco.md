@@ -35,7 +35,7 @@ summary: >-
 # THEORY-tmp30bco: Ecological trouble calls for response-ability and multispecies kin-making rather than hope in fixes or despair
 
 Donna J. Haraway, Staying with the Trouble: Making Kin in the Chthulucene
-(Duke University Press, 2016), LIT-tmp68df4.
+(Duke University Press, 2016), [LIT-tmp68df4](../literature.d/LIT-tmp68df4.md).
 
 ## The account, as expected
 
@@ -60,7 +60,7 @@ It bears on the justificatory-stewardship argument filed from the exchange
 custody without ultimate ownership: response-ability makes responsibility a
 relation one keeps up, not a title one holds, which is the argument's
 picture of a successor who holds a charge rather than owns it
-(TERM-tmpp0chc).
+([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)).
 
 ## What it does not show
 

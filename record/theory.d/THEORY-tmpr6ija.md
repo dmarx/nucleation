@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmpr6ija: Morality is a socially embodied practice of distributing responsibilities, not a theory applied to cases
 
 Margaret Urban Walker, Moral Understandings: A Feminist Study in Ethics (2nd
-edn, Oxford University Press, 2007; 1st edn Routledge, 1998), LIT-tmpgpchu.
+edn, Oxford University Press, 2007; 1st edn Routledge, 1998), [LIT-tmpgpchu](../literature.d/LIT-tmpgpchu.md).
 
 ## The account, as expected
 
@@ -59,10 +59,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-480, when justification is owed and to whom: it locates
+It bears on [QUESTION-480](../questions.d/QUESTION-480.md), when justification is owed and to whom: it locates
 answerability inside practices of distributing responsibility, and its
 transparency test asks that a distribution be one its bearers could
-understand and accept. It is congenial to CLAIM-739 (answerability is
+understand and accept. It is congenial to [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is
 directed and role-specific), which it does not argue for in those terms.
 
 It bears on the justificatory-stewardship argument filed from the exchange

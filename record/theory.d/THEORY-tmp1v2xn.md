@@ -37,7 +37,7 @@ summary: >-
 # THEORY-tmp1v2xn: Moral understanding is not transmitted by testimony
 
 Alison Hills (2009), "Moral Testimony and Moral Epistemology", Ethics,
-LIT-tmpwwk11.
+[LIT-tmpwwk11](../literature.d/LIT-tmpwwk11.md).
 
 ## The account, as expected
 
@@ -54,16 +54,16 @@ work, which is unread.
 ## Bearing on the record
 
 A7 §VI carries the distinction from moral to professional judgment, and
-CASE-tmprgul5 already applies it: the instruction and the bare reason
+[CASE-tmprgul5](../cases.d/CASE-tmprgul5.md) already applies it: the instruction and the bare reason
 transmit knowledge that a restriction holds, and only the reconsideration
 condition gives the successor the means to recognize when the inherited
 judgment should be revised, the extending ability Hills counts as
-understanding. It also stands behind CLAIM-tmpekjpm (automation transfers
-execution without the judgment for the unforeseen case) and CLAIM-tmp6kbdt
+understanding. It also stands behind [CLAIM-tmpekjpm](../claims.d/CLAIM-tmpekjpm.md) (automation transfers
+execution without the judgment for the unforeseen case) and [CLAIM-tmp6kbdt](../claims.d/CLAIM-tmp6kbdt.md)
 (not making a judgment needlessly harder to revise). It bears loosely on
-CLAIM-294: Hills's knowledge without understanding, like a current belief
+[CLAIM-294](../claims.d/CLAIM-294.md): Hills's knowledge without understanding, like a current belief
 without its history, is insufficient for reasoning to the next case.
-Hardwig's account (THEORY-tmpwjmej) qualifies the transfer: in professional
+Hardwig's account ([THEORY-tmpwjmej](THEORY-tmpwjmej.md)) qualifies the transfer: in professional
 practice the successor often must act on knowledge without understanding,
 and rationally does.
 
