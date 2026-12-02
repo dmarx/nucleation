@@ -17,9 +17,7 @@
   constraint valuable.
 - **First line accounts for self-correction and
   organization-of-perspective**, from A's drafts, corrected.
-- **Twenty-eight draft executive summaries**, audited and kept verbatim
-  in `scratch/exec-drafts/propose-executive-summaries/`, with what each
-  needs before it can become an EXEC. Also the outline of the manuscript
+- **The outline of the manuscript
   `organizational-origins-of-misalignment` and the owner's rulings on it,
   in `scratch/manuscripts/organizational-origins-of-misalignment/`.
 
