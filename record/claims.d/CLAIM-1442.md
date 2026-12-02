@@ -29,6 +29,7 @@ date: '2026-11-27'
 line:
 - dependence-and-domination
 - will-organization
+- gamed-evaluators
 rests_on:
 - CLAIM-1436
 - CLAIM-545

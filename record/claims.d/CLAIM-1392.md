@@ -29,6 +29,7 @@ date: '2026-11-27'
 line:
 - organizational-normativity
 - dependence-and-domination
+- gamed-evaluators
 answers:
 - QUESTION-549
 rests_on:

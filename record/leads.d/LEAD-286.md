@@ -16,6 +16,7 @@ tags:
 date: '2026-11-27'
 line:
 - learned-structure
+- gamed-evaluators
 advances:
 - CLAIM-1406
 - CLAIM-1372

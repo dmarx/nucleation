@@ -17,6 +17,7 @@ tags:
 date: '2026-11-19'
 line:
 - distributed-agency
+- gamed-evaluators
 advances:
 - CLAIM-404
 - CLAIM-330

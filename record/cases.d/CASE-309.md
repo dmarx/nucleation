@@ -21,6 +21,7 @@ tags:
 date: '2026-11-22'
 line:
 - will-organization
+- gamed-evaluators
 variant_of:
 - CASE-310
 illustrates:

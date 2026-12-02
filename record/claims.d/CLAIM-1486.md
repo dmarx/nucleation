@@ -29,6 +29,7 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - distributed-agency
+- gamed-evaluators
 complements:
 - CLAIM-1491
 summary: >-

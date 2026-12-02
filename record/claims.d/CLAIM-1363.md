@@ -27,6 +27,7 @@ tags:
 date: '2026-11-27'
 line:
 - learned-structure
+- gamed-evaluators
 objects_to:
 - CLAIM-1438
 bears_on:

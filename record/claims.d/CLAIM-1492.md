@@ -30,6 +30,7 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - distributed-agency
+- gamed-evaluators
 rests_on:
 - CLAIM-1437
 bears_on:

@@ -31,6 +31,7 @@ date: '2026-11-27'
 line:
 - dependence-and-domination
 - learning-and-inquiry
+- gamed-evaluators
 rests_on:
 - CLAIM-1424
 - CLAIM-1408

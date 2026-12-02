@@ -56,7 +56,9 @@ tags:
 - ethics
 - agency
 date: '2026-10-12'
-line: 'distributed-agency'
+line:
+- distributed-agency
+- gamed-evaluators
 summary: >-
   Most definitions of manipulation now filed build in a manipulator's
   intent, though Noggle's survey treats that requirement as contested and

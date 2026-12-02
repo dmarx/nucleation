@@ -46,6 +46,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - dependence-and-domination
+- gamed-evaluators
 answers:
 - QUESTION-550
 bears_on:

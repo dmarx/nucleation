@@ -131,6 +131,7 @@ date: '2026-10-21'
 line:
 - distributed-agency
 - will-organization
+- gamed-evaluators
 rests_on:
 - CLAIM-330
 - CLAIM-340

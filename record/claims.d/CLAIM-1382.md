@@ -32,6 +32,7 @@ date: '2026-11-27'
 line:
 - flourishing-and-meaning
 - distributed-agency
+- gamed-evaluators
 bears_on:
 - QUESTION-369
 - QUESTION-548

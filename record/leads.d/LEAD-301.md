@@ -15,6 +15,7 @@ tags:
 date: '2026-11-27'
 line:
 - pragmatic-transport
+- gamed-evaluators
 advances:
 - CLAIM-1374
 - CLAIM-1354

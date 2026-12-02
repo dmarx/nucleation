@@ -13,6 +13,7 @@ tags:
 date: '2026-11-24'
 line:
 - organizational-normativity
+- gamed-evaluators
 title: 'measurement naivety'
 statement: >-
   measurement naivety: governing by a measure without an adequate account of

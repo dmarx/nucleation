@@ -16,6 +16,7 @@ tags:
 date: '2026-11-27'
 line:
 - pragmatic-transport
+- gamed-evaluators
 advances:
 - QUESTION-547
 - QUESTION-548

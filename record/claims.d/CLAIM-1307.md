@@ -35,6 +35,7 @@ line:
 - distributed-agency
 - will-organization
 - dependence-and-domination
+- gamed-evaluators
 works:
 - governance-of-becoming
 rests_on:

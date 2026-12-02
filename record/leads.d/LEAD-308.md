@@ -16,6 +16,7 @@ date: '2026-11-26'
 line:
 - pragmatic-transport
 - transient-support
+- gamed-evaluators
 advances:
 - QUESTION-548
 - CLAIM-1419

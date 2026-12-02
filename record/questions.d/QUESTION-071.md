@@ -64,7 +64,9 @@ tags:
 - agency
 - ethics
 date: '2026-10-12'
-line: 'will-organization'
+line:
+- will-organization
+- gamed-evaluators
 summary: >-
   [CLAIM-022](../claims.d/CLAIM-022.md) says explaining practical efficacy does not settle whose the
   will is. [THEORY-040](../theory.d/THEORY-040.md) says any condition stated in present psychological

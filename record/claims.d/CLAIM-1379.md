@@ -29,6 +29,7 @@ date: '2026-11-27'
 line:
 - flourishing-and-meaning
 - transient-support
+- gamed-evaluators
 bears_on:
 - QUESTION-548
 rests_on:

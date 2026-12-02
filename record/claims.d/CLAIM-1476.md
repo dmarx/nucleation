@@ -34,6 +34,7 @@ line:
 - transient-support
 - organizational-affect
 - dependence-and-domination
+- gamed-evaluators
 complements:
 - CLAIM-600
 uses:

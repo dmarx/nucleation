@@ -13,6 +13,7 @@ tags:
 date: '2026-11-27'
 line:
 - pragmatic-transport
+- gamed-evaluators
 summary: >-
   The owner, 2026-11-27: "find research on the commonalities of the
   described experience of schizophrenic delusions associated with
