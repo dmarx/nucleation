@@ -40,6 +40,15 @@ statement: >-
   strong one with narrow reach, and searching for the correct objective is
   no general solution; the authority granted it over decisions bears on
   the harm only as one of the things that set its reach
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Restated in effective reach (TERM-tmpranqq) at the owner's reading
+    that the claim's "jurisdiction" means scope of influence, not of
+    authority; it now rests on the owner's CLAIM-tmpufy2l. Title and
+    defeater changed to match. Version 1's statement is quoted in the
+    note of 2026-12-02 in the body.
 summary: >-
   A6 §§3–4 of the exchange "Alignment consequences brainstorm" (ChatGPT,
   2026-11-26), on the owner's U4 ([CLAIM-1398](CLAIM-1398.md)), which A6 says it goes
