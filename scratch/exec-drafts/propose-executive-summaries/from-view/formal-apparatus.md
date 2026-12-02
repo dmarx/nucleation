@@ -301,92 +301,133 @@ support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Members that, from the view and the entries, do not belong to this
-line's story. The line is meant to be a second home for other lines'
-general results. So "also on another line" is not the test. The test is
-whether a result holds whatever any substantive line concludes, or is a
-substantive thesis, or holds only inside one line's own model.
-Proposals only; nothing has been changed.
+Rechecked under ADR-tmprvith v3. A member is a black sheep only if it is
+not about the line's subject, judged by the blurb and the line's
+questions. The blurb's subject is results that hold whatever any
+substantive line concludes: gluing and contextuality, comparison of
+experiments and probes, identifiability, conservation, thresholds for
+naming a unit. Its questions run from bounded observers (QUESTION-103)
+through effective descriptions (QUESTION-252), power laws and
+transitions (QUESTION-505 to QUESTION-517) to resource-indexed
+possibility (QUESTION-546). Lines are many-valued, and this line is
+meant to be a second line, so a member's other lines say nothing
+against it. A demonstrated result about one line's model is still a
+formal result, and the blurb's first clause holds it, so the first
+pass's test "holds only inside one line's own model" is withdrawn as a
+reason to drop (see "For the owner"). Proposals only; nothing has been
+changed.
 
-- **Readiness's applied results: CLAIM-878, CLAIM-921, CLAIM-1259,
-  CASE-315, CASE-343, CASE-412, CASE-237, LEAD-080, LEAD-145,
-  QUESTION-434.** These are budget rules applied to capabilities funded
-  by use, the simulations that run them, and a check on a queueing
-  reading. They are readiness's story. *Proposal:* drop formal-apparatus.
-  Keep the threshold algebra (CLAIM-571, CLAIM-580, CLAIM-585,
-  CLAIM-567, CLAIM-572), the general decision results (CLAIM-561,
-  CLAIM-559, CLAIM-632) and CLAIM-577, the bridge from a budget rule to
-  the reachable set.
-- **Inquiry under a deadline and coverage of questions: CLAIM-1575,
-  CLAIM-1579, CLAIM-1025, CLAIM-1203, CLAIM-1032, ARG-230.** They answer
-  learning-and-inquiry's questions; the readiness summary proposed the
-  same. *Proposal:* drop formal-apparatus. Leave CLAIM-1042 and
-  CLAIM-1118 (coverage as a pseudometric on perspectives), which are
-  general, and link CLAIM-1118 `complements` CLAIM-1186.
-- **Co-adapting standards: CLAIM-1087, CLAIM-1050.** *Proposal:* re-line
-  to governing-possibility, as the readiness summary proposed.
-- **Other lines' exchange models checked "by formal application":
-  CLAIM-1477, CLAIM-1483, CLAIM-1526, CLAIM-1549, CLAIM-1569, CASE-437,
-  ARG-272, ARG-273, ARG-274, ARG-275, ARG-276.** Each checks one toy
-  model from an exchange on organizational affect, scholarly publishing,
-  readiness, self-correction or will-organization. The results hold only
-  of that model. *Proposal:* drop formal-apparatus from each; the four
-  Rejected arguments stay retired.
+- **Readiness's budget results and their runs: CLAIM-878, CLAIM-921,
+  CLAIM-1259, CASE-315, CASE-343, CASE-412, CASE-237, LEAD-080,
+  LEAD-145, QUESTION-434.** CLAIM-878 and CLAIM-921 are demonstrated
+  results on budget rules, which hold whatever readiness concludes about
+  rare capabilities; CLAIM-1259 is a stochastic-ordering conjecture
+  resting on CLAIM-921; the three simulator cases are what those results
+  ground; CASE-237 is a probabilistic counterexample (each capacity more
+  reliable, both together less); LEAD-145 reads value-of-information,
+  the blurb's comparison of experiments; QUESTION-434 asks a convergence
+  question. LEAD-080 is the run that produced CASE-315. *Proposal:*
+  keep all ten.
+- **Coverage and inquiry under a deadline: CLAIM-1575, CLAIM-1579,
+  CLAIM-1025, CLAIM-1203, CLAIM-1032, ARG-230.** Each is a demonstrated
+  result (coverage under a moving distribution, inner and outer bounds on
+  a joint frontier, a minimax reduction) that holds whatever
+  learning-and-inquiry concludes, and each already carries that line.
+  *Proposal:* keep all six. Link `CLAIM-1118 complements CLAIM-1186`, as
+  before; CLAIM-1042 and CLAIM-1118 stay.
+- **Co-adapting standards: CLAIM-1087, CLAIM-1050.** A conservation law
+  (a weighted mean of response and standard is conserved) and its
+  anchored form, so about this line's subject. They are also about
+  gamed-evaluators' subject: an evaluator that adapts to what it judges
+  converges to no target, and measured compliance runs ahead of
+  adequacy until an anchor restores it. *Proposal:* keep; add
+  gamed-evaluators. The first pass's re-line to governing-possibility is
+  withdrawn.
+- **Exchange models checked by formal application: CLAIM-1477,
+  CLAIM-1483, CLAIM-1526, CLAIM-1549, CLAIM-1569, CASE-437, ARG-272.**
+  Each is a demonstrated result on one exchange's toy model, and several
+  are this line's subject by name: CLAIM-1477 is an identifiability
+  result (strength and authority enter only as a product), CLAIM-1483
+  shows dilution true of any fixed budget, CLAIM-1526 and CLAIM-1549
+  find no threshold and no hysteresis. *Proposal:* keep all seven.
+  **ARG-273, ARG-274, ARG-275, ARG-276** are Rejected. *Proposal:* leave;
+  they are retired, and their lines change nothing.
 - **Results inside one line's own model: CLAIM-340, CLAIM-400,
-  CLAIM-408, CASE-312 (the meaning–authority model); CLAIM-1305,
-  CLAIM-1333 (the hyperstition model); CLAIM-1281; CLAIM-892.** These are
-  distributed-agency's or transient-support's own model results.
-  *Proposal:* drop formal-apparatus. Keep the delegation results
-  (CLAIM-282, CLAIM-375, CLAIM-502), which hold of any damped recursive
-  delegation.
-- **Feeds and resharing: CLAIM-1505, CLAIM-1515, CLAIM-1519, CLAIM-1508,
-  CLAIM-1517.** Network-feed results from organizational-affect's
-  exchange; three are interpretive. *Proposal:* drop formal-apparatus.
-  Keep CLAIM-1324 and CLAIM-1495 (confirmation feedback), which are
-  general dynamics.
-- **Substantive interpretive theses: CLAIM-1227, CLAIM-1278, CLAIM-1285
-  (memes as characters of perspectives); CLAIM-1319 (invoking a
-  relationship can change it); CLAIM-1112 (a self can be a continuous
-  mess); CLAIM-515, CLAIM-528, CLAIM-530 (what a cognitive property is,
-  and where maintenance is realized); CLAIM-1417 (expertise reversal);
-  CLAIM-1482 (positive appraisal); CLAIM-1071 (effortlessness);
-  CLAIM-698, CLAIM-696 (wave mathematics for learning systems);
-  CLAIM-899 (six verdicts from a record of conduct).** These are theses
-  that use the apparatus, not results of it. *Proposal:* drop
-  formal-apparatus from each; their other lines hold them.
-- **Physics and mathematics: CLAIM-1170, CLAIM-1151.** The owner's
-  thesis that physics is the observable subset of mathematics, and the
-  objection reading it as a quotient. Both are interpretive, and
-  formal-apparatus is their only line. *Proposal:* re-line both to
-  distributed-agency, where the regress of anchors they continue lives
-  (CLAIM-1185, CLAIM-1146).
-- **An empirical claim about one video: CLAIM-1026.** It favours a
-  circulation model of which video a decision-maker adopted. *Proposal:*
-  drop formal-apparatus.
-- **The Reddit study: CASE-297, LEAD-003.** The owner's example of
-  learned abstractions becoming structures, and the study proposed on it.
-  *Proposal:* re-line to realizability. Keep the engagement laboratory
-  (CASE-296, CASE-367, CLAIM-954, CLAIM-955, LEAD-030), which bears on
-  QUESTION-113.
-- **The record's own specification: CLAIM-949, CLAIM-984, CLAIM-995 and
-  the twelve arguments concluding CLAIM-949 (ARG-208 to ARG-255).** These
-  are about the record's checks, not specification in general.
-  *Proposal:* make record-as-apparatus primary on each and keep
-  formal-apparatus second. The general type-theoretic results
-  (CLAIM-965, CLAIM-974, CLAIM-975, CLAIM-1208, CLAIM-1289, CLAIM-1327)
-  and the terms stay.
-- **A leftover lead: LEAD-314** (formalize the will-organization).
-  *Proposal:* drop formal-apparatus.
+  CLAIM-408, CASE-312, CLAIM-1305, CLAIM-1333, CLAIM-1281, CLAIM-892.**
+  Demonstrated stability thresholds, a unique decomposition under
+  reversal, and a cost formula: formal results that hold whatever
+  distributed-agency or transient-support conclude. *Proposal:* keep all
+  eight, beside the delegation results (CLAIM-282, CLAIM-375, CLAIM-502).
+- **Feeds and resharing: CLAIM-1505, CLAIM-1515, CLAIM-1508,
+  CLAIM-1517.** A propagation matrix, a retrieval-cost formula with the
+  point that copies are not independent evidence, a stationary
+  composition and a coverage ratio: formal results. *Proposal:* keep all
+  four. **CLAIM-1519** (curation distributes confirmation feedback) is a
+  substantive thesis about networks with no formal content of its own:
+  it applies CLAIM-1324, which stays. *Proposal:* drop formal-apparatus;
+  it keeps distributed-agency.
+- **Interpretive theses.** Read one by one:
+  - **CLAIM-515, CLAIM-528, CLAIM-530** (what can be recovered from
+    behaviour against mechanism; interventions show production, not
+    constitution; parthood). They are about identifiability. *Proposal:*
+    keep.
+  - **CLAIM-1417** (legibility ordered only per observer) generalizes
+    CLAIM-455's ordering to the observer's rule class. *Proposal:* keep.
+  - **CLAIM-1071** (effortlessness as predictive economy) bears on
+    QUESTION-494, this line's question. *Proposal:* keep.
+  - **CLAIM-696** (explanatory modes must be symmetry-invariant) is an
+    identifiability condition. *Proposal:* keep.
+  - **CLAIM-899** (six verdicts from a record of conduct) is a procedure
+    for telling apart contest, split and ambivalence from observations.
+    *Proposal:* keep.
+  - **CLAIM-1112** (a self can be a continuous mess) draws its first two
+    steps from CLAIM-1186. *Proposal:* keep; link
+    `CLAIM-1112 rests_on CLAIM-1186`.
+  - **CLAIM-1227, CLAIM-1278, CLAIM-1285** (memes as characters of
+    perspectives). Theses about memes that borrow representation-theoretic
+    words; their truth turns on pragmatic-transport's subject, not on any
+    result here. *Proposal:* drop formal-apparatus; each keeps
+    pragmatic-transport and distributed-agency.
+  - **CLAIM-1319** (invoking a relationship can change it). A thesis
+    about contracts. *Proposal:* drop formal-apparatus; it keeps
+    realizability and dependence-and-domination.
+  - **CLAIM-1482** (positive appraisal takes a partial ordering). A thesis
+    about appraisal. *Proposal:* drop formal-apparatus; it keeps
+    organizational-affect.
+  - **CLAIM-698** (wave mathematics applies to learning systems). Its
+    truth turns on what learned networks do, learned-structure's subject.
+    *Proposal:* drop formal-apparatus; it keeps learned-structure.
+    CLAIM-696, which it complements, stays.
+- **Physics and mathematics: CLAIM-1170, CLAIM-1151.** CLAIM-1151 reads
+  physics as mathematics up to what observation cannot tell apart, an
+  identifiability thesis that complements CLAIM-574; CLAIM-1170 is what
+  it objects to. formal-apparatus is their only line. *Proposal:* keep
+  both. The first pass's re-line to distributed-agency is withdrawn.
+- **An empirical claim about one video: CLAIM-1026.** A likelihood bound
+  for one case of distributed-agency's network model; it says nothing
+  general. *Proposal:* drop formal-apparatus; it keeps
+  distributed-agency.
+- **The Reddit study: CASE-297, LEAD-003.** They bear on QUESTION-252,
+  this line's question, and already carry realizability. *Proposal:*
+  keep. The engagement laboratory stays as before.
+- **Specification: CLAIM-949, CLAIM-984, CLAIM-995 and the twelve
+  arguments concluding CLAIM-949 (ARG-208 to ARG-255).** CLAIM-984 is a
+  computability result; CLAIM-949 and its arguments set the record's
+  account of specification against model and type theory; CLAIM-995 is
+  a point about conservative checkers. All already carry
+  record-as-apparatus. *Proposal:* keep. Whether record-as-apparatus
+  comes first is an ordering, not membership, and is left to the owner.
+- **LEAD-314** (formalize the will-organization). A lead by the formal
+  method, drawing on the grant-scheme results this line holds.
+  *Proposal:* keep.
 - **Reading-check questions: QUESTION-136 to QUESTION-232, QUESTION-343,
-  QUESTION-346, QUESTION-354, QUESTION-358, QUESTION-359.**
-  *Proposal:* leave them, since they verify readings the line uses, but
-  an EXEC should not list them as the line's open questions.
-- **Unlinked but in the story: CLAIM-378** (similarity invariant to
-  linear maps sees only column space), the one member with no relation.
-  *Proposal:* link CLAIM-378 `complements` CLAIM-269. Also link CLAIM-267
-  (per-step errors compound), CLAIM-373 and CLAIM-265, which the view
-  flags as having nothing inside the line: CLAIM-267 `complements`
-  CLAIM-783, and CLAIM-265 `complements` CLAIM-197.
+  QUESTION-346, QUESTION-354, QUESTION-358, QUESTION-359.** Formal
+  questions about readings the line uses. *Proposal:* keep; an EXEC
+  need not list them as the line's open questions.
+- **Unlinked but on the line.** *Proposal:* link
+  `CLAIM-378 complements CLAIM-269`, `CLAIM-267 complements CLAIM-783`,
+  `CLAIM-265 complements CLAIM-197` and `CLAIM-373 complements
+  CLAIM-267` (both bound how a defect carries through a composite map).
 
 ---
 
@@ -397,7 +438,9 @@ I read the statements of all 307 members whose primary line is another,
 and of all non-ARG members whose primary line is this one (209). I read
 the opening of about a dozen bodies (CLAIM-011, CLAIM-264, CLAIM-574,
 CLAIM-571, CLAIM-270, CLAIM-154, CLAIM-037, CLAIM-1026, CLAIM-1170,
-CLAIM-893, QUESTION-252, QUESTION-546).
+CLAIM-893, QUESTION-252, QUESTION-546). The recheck reread the statements, lines
+and relations of every member the first pass proposed to move, and the
+body of LEAD-314.
 
 **Gaps for the record.**
 - **No entry states the line's unifying theme**: that equivalence,
@@ -425,9 +468,14 @@ CLAIM-893, QUESTION-252, QUESTION-546).
 - Whether the unifying theme in "The question" should become a claim.
 - The status review of the derived-but-not-adopted members, and of the
   ten load-bearing Proposed entries.
-- Whether model-internal results (the black-sheep groups on other lines'
-  models) belong on a line of general results. That is the membership
-  test this summary applied, and it is a choice about what the line is.
+- Whether model-internal results belong on this line. The recheck keeps
+  them, since the blurb's first clause ("results that hold whatever any
+  substantive line concludes") holds a demonstrated result about one
+  line's model. If the owner reads the blurb's "general results other
+  lines borrow" as excluding them, about thirty members would come off;
+  that would be a change to the blurb, by decision.
+- CLAIM-1087 and CLAIM-1050: add gamed-evaluators, in place of the first
+  pass's re-line to governing-possibility.
 - Which reading of the bulk-and-tail conjecture (CLAIM-840) to keep:
   CLAIM-829 or CLAIM-845 (carried over).
 - QUESTION-252 and QUESTION-507 have offered answers. Whether they
@@ -453,3 +501,22 @@ after drafting).
 - Its finding that no account integrates the drift results (CLAIM-779,
   CLAIM-773, CLAIM-783) or the specification terms (TERM-151, TERM-153,
   TERM-154) agrees with this draft, which tells both from the entries.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02).
+- Proposals before: 83, by member (the reading-check questions counted
+  as one): 56 drops, 6 re-lines, 15 reorders, 5 links, 1 leave. After:
+  83.
+- After: keep 63; add a line 2 (gamed-evaluators on CLAIM-1087 and
+  CLAIM-1050); link 6 (CLAIM-1118, CLAIM-1112, CLAIM-378, CLAIM-267,
+  CLAIM-265, CLAIM-373); drop 8; merge or retire 0; leave 4 (the
+  Rejected ARG-273 to ARG-276).
+- The drops that remain, each because its truth turns on another line's
+  subject and it holds no formal result of its own: CLAIM-1519
+  (curation and confirmation feedback), CLAIM-1227, CLAIM-1278 and
+  CLAIM-1285 (memes), CLAIM-1319 (invoking a relationship), CLAIM-1482
+  (positive appraisal), CLAIM-698 (wave mathematics for learned
+  networks), CLAIM-1026 (one video's likelihood bound). Each keeps at
+  least one other line; none is left with no line.
+- The first pass's main error was a test of its own, "holds only inside
+  one line's model", narrower than the blurb; it also re-lined CLAIM-1170
+  and CLAIM-1151, whose only line this is.

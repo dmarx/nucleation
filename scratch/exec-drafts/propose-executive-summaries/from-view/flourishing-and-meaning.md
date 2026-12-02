@@ -213,49 +213,74 @@ LEAD-127.
 
 ## Black sheep
 
-Of the line's 30 members, 8 tell other lines' stories.
+Rechecked under ADR-tmprvith v3: a member is a black sheep only if it is
+not about the line's subject, judged by the blurb (what makes a life go
+well and meaningful, basic needs against what only raises reported
+well-being, self-realization and its distortions around a proxy, how
+arrangements and technologies widen or narrow the lives open to people)
+and by QUESTION-369, QUESTION-462 and QUESTION-465. Of the line's 30
+members, one is not about its subject. The rest stay, some with a line
+or an edge added.
 
 - **CLAIM-1401** (need frustration is the window in which a conversation
-  nucleates a delusion). It is about how delusions are seeded and
-  maintained, the transient-support line's seed half; its first line is
-  transient-support. Its rests_on CLAIM-1382 already carries the
-  connection. Proposal: drop flourishing-and-meaning.
+  nucleates a delusion). It is about basic needs, and about a technology
+  that meets their frustration with a counterfeit, so it is about this
+  line's subject as well as transient-support's. It is also an
+  insight-and-delusion thread entry. Proposal: keep; add
+  gamed-evaluators.
 - **CLAIM-1379** (sycophantic praise is informational and so sustains
-  the engagement). It explains why such conversations run long, a fact
-  about motivation and engagement, not about how lives go. CLAIM-1589,
-  on the gamed-evaluators line, rests on it. Proposal: re-line it,
-  gamed-evaluators first, and drop flourishing-and-meaning. The
-  transient-support summary proposed dropping transient-support from it
-  and keeping this line, so the two summaries disown it from both sides;
-  see "For the owner".
-- **The formation of values and purposes**: CLAIM-1423 (a new value is a
-  newly consequential distinction), CLAIM-1493 (positive appraisal can
-  form wants no demand specified), CLAIM-1352 with its model CASE-430 (an
-  interest sustained by coupled competence and valuation), and
-  CLAIM-1445 (purposes constituted, not aggregated). All four came from
-  ChatGPT exchanges of 2026-11-26 and 2026-11-28. They say how an
-  organization comes to value something, which is will-organization's
-  question, not whether a life goes well. None relates to a member
-  except CLAIM-1493, which complements CLAIM-1423, and CLAIM-1352 with
-  CASE-430. Proposal: drop flourishing-and-meaning from all five; each
-  keeps will-organization or distributed-agency. If the owner wants this
-  line to hold what a person can come to value, link instead
-  `CLAIM-1423 complements CLAIM-1356` and keep CLAIM-1423 alone.
-- **CLAIM-1432** (axiological and constitutional frontiers move apart).
-  An extension of a learner's three frontiers (CLAIM-754, learned-structure).
-  It has no relation inside this line. CLAIM-1593, on governing-possibility,
-  rests on it. Proposal: drop flourishing-and-meaning; its first line,
-  learned-structure, should itself give way to governing-possibility (see
-  the learned-structure summary).
-- **Not black sheep, but unlinked:**
+  the engagement). It applies cognitive evaluation theory to the
+  counterfeit competence satisfaction of CLAIM-1382: a technology
+  holding a life to a proxy for its good, which is in the blurb. It is a
+  sycophancy thread entry, and CLAIM-1589 on gamed-evaluators rests on
+  it. Proposal: keep; add gamed-evaluators. The first pass proposed
+  dropping this line, and the transient-support summary proposed
+  dropping its own; under the corrected test neither drop follows from
+  the other, and this line keeps it whatever transient-support does.
+- **The formation of values and interests.** CLAIM-1356, already on the
+  line and complementing CLAIM-674, makes a space of possibilities an
+  environment in which valuations form, and so puts coming to value
+  something inside this line's subject. These members say how that
+  happens, and each is about it:
+  - **CLAIM-1423** (a new value is a newly consequential distinction).
+    Proposal: keep; link `CLAIM-1423 complements CLAIM-1356`.
+  - **CLAIM-1493** (positive appraisal can form wants no prior demand
+    specified): demand does not exhaust what would be valued, which is
+    CLAIM-1356's point that delivering present wants can narrow what
+    people could come to want. Proposal: keep; link
+    `CLAIM-1493 complements CLAIM-1356`.
+  - **CLAIM-1352** (competence and valuation can sustain an interest): an
+    interest taken up under outside support coming to maintain itself,
+    the self-realizing counterpart of support that does the work.
+    Proposal: keep; link `CLAIM-1352 complements CLAIM-675`.
+  - **CASE-430** (coupled competence and valuation model of interest), its
+    model. CLAIM-1352 grounds it. Proposal: keep; the link above carries
+    it.
+  - **CLAIM-1432** (axiological and constitutional frontiers move apart):
+    its axiological frontier is what an agent can become capable of
+    appreciating, Wolf's subjective attraction seen as a capacity that
+    can lag knowledge. Proposal: keep; link
+    `CLAIM-1432 complements CLAIM-1356`. Its first line, learned-structure,
+    is that line's summary's matter.
+- **CLAIM-1445** (purposes can be constituted, not aggregated). It is
+  about how a collaboration's purpose comes to be, an end none of the
+  collaborators held; it says nothing about how a life goes for the one
+  living it, or about which lives an arrangement leaves open. Proposal:
+  drop flourishing-and-meaning; it keeps distributed-agency. If the
+  owner reads purpose-formation in general as this line's subject, link
+  instead `CLAIM-1445 complements CLAIM-1356` and keep it.
+- **Not black sheep, but unlinked or missing a line:**
   - QUESTION-462 has no relation at all. It asks for the reverse of
-    CLAIM-677's ratchet, and its own summary says so. Proposal:
-    `CLAIM-677 bears_on QUESTION-462`. The transient-support summary
-    proposed `CLAIM-600 bears_on QUESTION-462`; both can hold.
+    CLAIM-677's ratchet. Proposal: `CLAIM-677 bears_on QUESTION-462`.
+    The transient-support summary proposed `CLAIM-600 bears_on
+    QUESTION-462`; both can hold.
   - CLAIM-1382 is a case of CLAIM-674 by this summary's reading.
     Proposal: `CLAIM-1382 complements CLAIM-674`, if the owner agrees.
+    It is also a thread entry (felt need satisfaction as a signal
+    producible without what it signals). Proposal: add gamed-evaluators.
   - CLAIM-1356 complements CLAIM-674 already and belongs. It is flagged
     only because two of its three relations point off the line.
+    Proposal: keep.
 
 ---
 
@@ -267,7 +292,10 @@ part: the hold notes of CLAIM-680, CLAIM-681 and CLAIM-753; CLAIM-683's
 revision of 2026-11-15; QUESTION-465's summary and first section; the
 rests_on of CLAIM-1382 and CLAIM-675 traced to their dependents
 (CLAIM-1379, CLAIM-1401, CLAIM-1446, CLAIM-1584; CLAIM-754, CLAIM-758,
-CLAIM-1038). No SYNTHESIS opened.
+CLAIM-1038). No SYNTHESIS opened. The recheck reread the statements and
+summaries of the eight members the first pass proposed to move, and of
+CLAIM-674, CLAIM-675, CLAIM-689, CLAIM-753, CLAIM-1356 and CLAIM-1382,
+against the blurb and the three open questions.
 
 **Gaps for the record.**
 - **The standard is held only as a question.** QUESTION-465 quotes the
@@ -295,13 +323,14 @@ CLAIM-1038). No SYNTHESIS opened.
   the scale of one person, satisfaction rising while the life it serves
   is not advanced. No relation carries it. File it, or the
   `complements` edge, or reject it.
-- Whether this line should hold the formation of values (CLAIM-1356,
-  and possibly CLAIM-1423), or only the worth of what a life is given
-  to. The black-sheep proposals assume the second, keeping CLAIM-1356
-  because it extends CLAIM-674 directly.
-- CLAIM-1379: this summary and the transient-support summary each
-  propose dropping their own line from it. Gamed-evaluators is the home
-  proposed here; the owner decides.
+- The formation of values is kept on the line, since CLAIM-1356 already
+  puts it there; four `complements` edges tie CLAIM-1423, CLAIM-1493,
+  CLAIM-1352 and CLAIM-1432 in. CLAIM-1445 alone is proposed off, as
+  being about a collaboration's purpose and not a life; the owner may
+  read it the other way.
+- CLAIM-1379, CLAIM-1401 and CLAIM-1382: add gamed-evaluators, as thread
+  entries (the owner's ruling of 2026-12-02). CLAIM-1379 keeps this line
+  whatever the transient-support recheck decides.
 
 - The line view lists no promotion candidate because it counts only
   direct dependents (four for CLAIM-1382). Luria's pending report, whose
@@ -330,3 +359,17 @@ CLAIM-1038). No SYNTHESIS opened.
 - For the owner, added from the polished draft: ARG-108 leaves to the
   owner whether CLAIM-677's measure narrows to a necessary condition of
   freedom.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02).
+- Proposals before: 11 (8 drops, 2 links, 1 keep). After: 11.
+- After, by first preference: keep 2 (CLAIM-1356, CASE-430); add a line 3
+  (gamed-evaluators on CLAIM-1401, CLAIM-1379, CLAIM-1382, the last also
+  with a link); link 5 (CLAIM-1423, CLAIM-1493, CLAIM-1352, CLAIM-1432,
+  QUESTION-462); drop 1; merge or retire 0; leave 0.
+- The drop that remains: CLAIM-1445, flourishing-and-meaning off, because
+  it is about how a collaboration's purpose is constituted, not about a
+  life or the lives an arrangement leaves open. It keeps
+  distributed-agency. No member is left with no line.
+- The first pass judged the value-formation group by whether it fitted
+  this summary's story, and dropped CLAIM-1379 because another summary
+  might hold it. Both were the errors v3 corrects.
