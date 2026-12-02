@@ -14,3 +14,7 @@
   a test), and dated notes on 30 held entries.
 - 56 works the exchange names, registered Deferred and unread, at the
   owner's instruction that readings be filed Deferred.
+- 44 expected readings (Proposed THEORY) of 39 of those works, filed from
+  the assistant's prior knowledge at the owner's direction, each marked
+  unverified until the work is read, with three claims and two cases
+  they prompt.

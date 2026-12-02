@@ -8,8 +8,11 @@ used:
 - date: '2026-12-02'
   pr: https://github.com/dmarx/nucleation/pull/930
   outcome: >-
-    First use; three workers over the 56 works registered Deferred from the
-    exchange "Philosophical Discourse on Care Transfer".
+    First use; three workers over 56 works registered Deferred from the
+    exchange "Philosophical Discourse on Care Transfer": 44 expected
+    readings of 39 works, 17 works skipped as unknown or too recent, three
+    claims and two cases. Workers scripted the files from a spec and
+    checked tags and headings themselves.
 ---
 
 <!-- .claude/briefs/expected-readings.md -->
