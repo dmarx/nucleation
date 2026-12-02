@@ -21,3 +21,8 @@ To regenerate one, run from the repository root:
   A demonstration, not a record revision.
 - `readiness-before-after.md`: the two side by side, and what moved from
   the account into the view.
+- `readiness-exec-from-view.md`: an executive summary of readiness
+  written from the view and the member entries alone, with no account
+  read: the owner's experiment of 2026-12-02. Members that do not belong
+  to the line's story are listed under "Black sheep", each with a
+  proposal. The file ends with notes on how the view served as a map.
