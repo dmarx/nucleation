@@ -223,25 +223,40 @@ other story. The line's chains of support are in
 
 ## Black sheep
 
-Members that, from the view and the entries, do not belong to this
-line's story. Proposals only; nothing has been changed.
+A member is a black sheep only if it is not about this line's subject,
+judged by the blurb (what makes power over others' capabilities
+rightful: restriction and by whom, legitimacy and adequacy,
+answerability, rights beyond institutions, foreclosed remedies,
+accountability without blame; the argument of the exchange "Assess Depp
+Heard Abuse") and the line's questions (ADR-tmprvith, version 3). Lines
+hold several values, so a member kept here may also gain a line.
+Proposals only; nothing has been changed. Rechecked under that test;
+see "Recheck" in the workshop notes.
 
 - **Alignment and selection: CLAIM-1357, CLAIM-1359.** Alignment that
   does not compose across levels, and organizations converging on power
-  by selection. They concern how power accrues, not what makes it
-  rightful. *Proposal:* drop rightful-power; they stay on
+  by selection. Neither says what makes power rightful, who may restrict
+  it or to whom it answers: one is about composition, the other about
+  how power accrues. *Proposal:* drop rightful-power; they stay on
   distributed-agency.
 - **CLAIM-1457** (a shortcut is pathological in the jurisdiction it is
-  granted). Learned-structure's application of CLAIM-1400, with no
-  relation here. *Proposal:* drop rightful-power and link it
-  `complements` CLAIM-1400.
-- **CLAIM-1340** (shareholder-value belief binds beyond the law). A claim
-  about how a belief gains authority in firms. *Proposal:* drop
-  rightful-power; it stays on organizational-normativity. Keep
-  CLAIM-1257, which CLAIM-1252 complements.
-- **TERM-180** (constitutional capability). Used by governing-possibility
-  and dependence-and-domination; nothing here uses it. *Proposal:* drop
-  rightful-power.
+  granted). It is about restricting a capability: its harm is set by the
+  authority deployment grants it, and limiting that jurisdiction is the
+  remedy, which is QUESTION-478's question for a learned rule.
+  *Proposal:* keep, link it `complements` CLAIM-1400, and add
+  gamed-evaluators (a shortcut-learning thread entry, at the owner's
+  ruling of 2026-12-02).
+- **CLAIM-1340** (shareholder-value belief binds beyond the law). How a
+  belief gains authority in firms through education, pay and investor
+  expectation; it asks nothing of whether that authority is rightful or
+  answerable. *Proposal:* drop rightful-power; it stays on
+  organizational-normativity. Keep CLAIM-1257, which CLAIM-1252
+  complements.
+- **TERM-180** (constitutional capability). A capability that lets
+  constituents determine, contest, evaluate and revise an organization's
+  purposes and arrangements: answerability and contestation, this
+  line's subject, though nothing here uses it yet. *Proposal:* keep; it
+  is also on dependence-and-domination and governing-possibility.
 - **The constitutional part, as a whole: CLAIM-1250, CLAIM-1254,
   CLAIM-1274, CLAIM-1253, CLAIM-1255, CLAIM-1220, CLAIM-1294,
   CLAIM-1295, CLAIM-1315, CLAIM-1301, CLAIM-1313, CLAIM-1266, ARG-258,
@@ -264,20 +279,46 @@ line's story. Proposals only; nothing has been changed.
   `complements` CLAIM-727. CLAIM-1211 (emergency regimes): keep, link
   `complements` CLAIM-1343.
 - **CLAIM-703** (manipulation can create a genuine obligation, held).
-  It bears only on QUESTION-472, a dependence-and-domination question,
-  and tells that line's story of exploited commitment. *Proposal:* drop
-  rightful-power.
+  It is filed from "Assess Depp Heard Abuse", whose argument the blurb
+  names as this line's, and an obligation manufactured by one party is a
+  power over another whose rightfulness is in question; that it bears
+  only on QUESTION-472, a dependence-and-domination question, means it
+  is on both lines, not off this one. *Proposal:* keep. Add
+  gamed-evaluators (a persuasion thread entry); CLAIM-703 is held, so
+  that edit waits on the owner.
 
 ---
 
 ## Workshop notes
 
-**Members gone through:** 97 of 97, from the view's line per member and
+**Members gone through:** 97 of 97 (and, at the recheck, each member
+the first pass proposed to drop, against the blurb and the
+questions), from the view's line per member and
 a statement for each (34 are shared with dependence-and-domination and
 were read for both); about 12 bodies read in part (the questions' notes
 on QUESTION-476 and QUESTION-483, and the voices of CLAIM-723, CLAIM-748,
 CLAIM-750, CLAIM-1252, CLAIM-1254, CLAIM-1266, CLAIM-1301, CLAIM-1315,
 CLAIM-1400, ARG-258 and ARG-259).
+
+**Recheck** (ADR-tmprvith version 3, 2026-12-02). The first pass judged
+some members by whether they told this summary's story, and treated
+CLAIM-703's tie to a dependence-and-domination question as a reason to
+drop this line. Rechecked by one question per member: is it about this
+line's subject?
+- Proposals before: 6 members proposed off the line (CLAIM-1357,
+  CLAIM-1359, CLAIM-1457, CLAIM-1340, TERM-180, CLAIM-703). The
+  constitutional part and the flagged members were already kept and
+  linked; they are unchanged.
+- After: 3 keep (CLAIM-1457, also gaining gamed-evaluators, with its link
+  `complements` CLAIM-1400; TERM-180; CLAIM-703, also gaining
+  gamed-evaluators); 3 drop this line; 0 link only, merge, retire or
+  leave.
+- The drops that remain, each with another line kept: CLAIM-1357
+  (alignment's composition) and CLAIM-1359 (power accruing by selection),
+  both on distributed-agency; CLAIM-1340 (how a belief gains authority),
+  on organizational-normativity.
+- No member would be left with no line. The edit to CLAIM-703, held,
+  waits on the owner.
 
 **Gaps for the record.**
 - Entries in this line's story lack the line: TERM-129 (capability),

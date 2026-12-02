@@ -244,83 +244,139 @@ CLAIM-1287 and CLAIM-1443. The line's chains of support are in
 
 ## Black sheep
 
-Members that, from the view and the entries, do not belong to this
-line's story. Proposals only; nothing has been changed.
+A member is a black sheep only if it is not about this line's subject,
+judged by the blurb (what wholes and parts owe each other, when a
+dependence becomes domination or exploitation, control over the terms of
+a dependence, and the accountability owed by those who control an
+arrangement others depend on) and the line's questions (ADR-tmprvith,
+version 3). Lines hold several values, so a member kept here may also
+gain a line. Proposals only; nothing has been changed. Rechecked under
+that test; see "Recheck" in the workshop notes.
 
-- **The gamed-evaluator cluster: CLAIM-1393, CLAIM-1438, CLAIM-1463,
-  DISTINCTION-001, CLAIM-1358, CLAIM-1436, CLAIM-1409, LEAD-309.** How a
-  bounded evaluator is gamed, from inside, by a learner or by influence
-  under load. They rest on one another and on CLAIM-1287 and CLAIM-1443;
-  none bears on a whole's parts or on control of terms. *Proposal:*
-  re-line to gamed-evaluators (CLAIM-1393, CLAIM-1463 and DISTINCTION-001
-  already carry it) and learning-and-inquiry. This moves a promotion
-  candidate (CLAIM-1393) off the line. Keep CLAIM-1442 and CLAIM-1388,
-  whether coercive control entraps by load or by options, which belong
-  with CLAIM-709; link CLAIM-1442 `complements` CLAIM-709.
+- **The gamed-evaluator cluster.** How a bounded evaluator is gamed,
+  from inside, by a learner or by influence under load.
+  - *Drop this line* from CLAIM-1393, DISTINCTION-001, CLAIM-1358,
+    CLAIM-1436, CLAIM-1409 and CLAIM-1438. Each is about the evaluator
+    and the influence on it: none says anything about what a whole and
+    its parts owe each other, or about control of the terms of a
+    dependence. Each keeps another line (gamed-evaluators,
+    learning-and-inquiry, distributed-agency or learned-structure). *Add*
+    gamed-evaluators to CLAIM-1358, CLAIM-1436, CLAIM-1409 and CLAIM-1438,
+    thread entries on persuasion and sycophancy that lack it (the owner's
+    ruling of 2026-12-02). Dropping takes CLAIM-1393 and DISTINCTION-001,
+    two promotion candidates, and CLAIM-1358, on which twelve rest, off
+    this line; they stay promotion candidates on gamed-evaluators.
+  - *Keep* CLAIM-1463: its second half is the institution eroding what
+    evaluates it, CLAIM-1443's endpoint, which is the line's
+    accountability step.
+  - *Keep* LEAD-309, which advances CLAIM-1442 and CLAIM-1388 and has no
+    other line, and *add* gamed-evaluators.
+  - *Keep* CLAIM-1442 and CLAIM-1388, whether coercive control entraps by
+    load or by options, which belong with CLAIM-709; *add*
+    gamed-evaluators to both (persuasion thread); link CLAIM-1442
+    `complements` CLAIM-709.
 - **Search and metric failure: CLAIM-1367, CLAIM-1458, CLAIM-1392,
-  CLAIM-1375, CASE-428.** Applications of the optimization mechanism to
-  search rankings and metrics. *Proposal:* drop dependence-and-domination
-  from CLAIM-1367, CLAIM-1458, CLAIM-1392 and CLAIM-1375 and leave them on
-  organizational-normativity. Keep CASE-428, where dependence on tobacco
-  was itself managed, and CASE-432 (northern cod), which illustrates
-  CLAIM-1443 through communities' dependence on the regime; readiness's
-  summary proposes the same.
-- **Curation and affect: CLAIM-1476, CLAIM-1484, CLAIM-1496, CLAIM-1506,
-  CLAIM-1570, CLAIM-1560.** Feeds, curators and captured appraisal, from
-  the exchange of 2026-11-28; flagged by the view with almost no relation
-  inside. *Proposal:* drop dependence-and-domination; they stay on
-  organizational-affect. Link CLAIM-1560 (what a whole counts as friction
-  can be a part's regulation) `complements` CLAIM-1565 if it is kept.
-- **Contracts as stored work: CLAIM-1243, CLAIM-1276, CLAIM-1319,
-  QUESTION-531, QUESTION-536, QUESTION-537, LEAD-237, LEAD-254, LEAD-263,
-  LEAD-256.** The lifecycle and invocation of relationships in the cost
-  model. *Proposal:* re-line to pragmatic-transport and realizability.
-  Keep CLAIM-1317 and CLAIM-1280, which say ambiguity resolved by one
-  party is exploitation, and TERM-176, with a link: CLAIM-1210 `uses`
-  TERM-176.
-- **Supplied capacity and the Luddite objection: CLAIM-1377, CLAIM-1456,
-  ARG-263, CLAIM-1449, LEAD-312.** Retained-skill modelling and the
-  record's own upkeep. *Proposal:* drop dependence-and-domination; they
-  stay on transient-support and record-as-apparatus. Keep QUESTION-551
-  and CLAIM-1364, which rests on CLAIM-690.
-- **Readiness entries: CLAIM-1198, QUESTION-527, QUESTION-526, CASE-386,
-  CLAIM-1378, CLAIM-1288, CASE-426, LEAD-265, LEAD-283.** Conserving
-  capabilities, protected engineering time, a collective lacking
-  reorganization readiness. *Proposal:* drop dependence-and-domination,
-  except QUESTION-526 (lock-in against specialization), which asks for
-  the standard CLAIM-684's rising burden lacks: keep it, and link
-  CLAIM-684 `bears_on` QUESTION-526.
-- **Enforcement constructions: CASE-380, CLAIM-978, CLAIM-979.** When an
-  executive that can gate enforcement first shows itself. *Proposal:*
-  re-line to rightful-power and link both claims `bears_on` QUESTION-482.
+  CLAIM-1375.** *Keep*, all four. Enshittification (CLAIM-1367) is a
+  platform turning its users' dependence against them; CLAIM-1458 ends
+  in the engine's dominance compromising users' power to compare and
+  leave; CLAIM-1392 has the ranking's power held without answerability
+  to those it governs; CLAIM-1375's last two failures are a metric
+  governing what it ought not and shaping what fixes its own authority.
+  *Add* gamed-evaluators to all four (search-and-ranking thread). Keep
+  CASE-428, where dependence on tobacco was itself managed, and CASE-432
+  (northern cod), which illustrates CLAIM-1443 through communities'
+  dependence on the regime.
+- **Curation and affect.**
+  - *Keep* CLAIM-1484 (a curator propagating its priorities without
+    becoming responsive to its receivers: control without answerability),
+    CLAIM-1496 (an institution coming to depend on its users' addiction),
+    CLAIM-1506 (which levers a platform's objective may control over a
+    network) and CLAIM-1560 (what a whole counts as friction can be a
+    part's regulation, a whole–part claim outright). Link CLAIM-1560
+    `complements` CLAIM-1565.
+  - *Drop this line* from CLAIM-1476 (whether curation substitutes for
+    appraisal or develops it) and CLAIM-1570 (food and feed capturing
+    an appraisal's precedence): both are about appraisal and its
+    capture, not dependence or domination. They stay on
+    organizational-affect and their other lines.
+- **Contracts as stored work.**
+  - *Drop this line* from CLAIM-1243, CLAIM-1276, CLAIM-1319,
+    QUESTION-531, QUESTION-536, QUESTION-537, LEAD-237, LEAD-263 and
+    LEAD-256: they are about how relationships are invoked, priced,
+    persist and are modelled, not about who controls their terms. Each
+    keeps pragmatic-transport, realizability, organizational-normativity
+    or distributed-agency.
+  - *Keep* LEAD-254, a cooperation that enlarges what the participants
+    reach together while contracting what one reaches alone, the line's
+    dependence-forming case; and CLAIM-1317, CLAIM-1280 and TERM-176,
+    with a link: CLAIM-1210 `uses` TERM-176.
+- **Supplied capacity and the Luddite objection.**
+  - *Keep* CLAIM-1377 and ARG-263, which conclude that reinvestment
+    answers the objection for capacity and not for dependency; CLAIM-1456,
+    on net empowerment, which QUESTION-551 asks of this line; and
+    QUESTION-551 and CLAIM-1364, which rests on CLAIM-690.
+  - *Drop this line* from CLAIM-1449 and LEAD-312, about the record's
+    own upkeep; they stay on record-as-apparatus.
+- **Readiness entries.**
+  - *Keep* CLAIM-1198 and QUESTION-527 (conserve the capability, not its
+    occupant: whether a whole's need of a capability gives the part now
+    holding it a hold), QUESTION-526 (lock-in against specialization,
+    with a link: CLAIM-684 `bears_on` QUESTION-526), CLAIM-1378 (a
+    subordinated population that cannot survive retaliation, QUESTION-461's
+    second branch) and LEAD-283 (populations compared by authority
+    divergence, advancing CLAIM-690).
+  - *Drop this line* from CASE-386, CLAIM-1288 and LEAD-265, about
+    approval latency and reactive work consuming transformative
+    capacity; they stay on readiness.
+  - *Leave* CASE-426 (Google SRE's cap): its subject is operational load,
+    but it is stored as illustrating CLAIM-690 and returns the overflow
+    to those whose activity generates it; whether that illustration
+    holds is the owner's.
+- **Enforcement constructions: CASE-380, CLAIM-978, CLAIM-979.** *Keep*
+  (an executive able to gate enforcement against itself is control
+  escaping accountability), *add* rightful-power, and link both claims
+  `bears_on` QUESTION-482.
 - **Oversight speed: CLAIM-730, CLAIM-879, CASE-285, CASE-316,
-  LEAD-216.** *Proposal:* leave, since they apply TERM-124, but revise
-  CLAIM-730 to name the holder; that is what holds TERM-124 back.
-- **Self-revision and purpose: CLAIM-685, CASE-377, LEAD-129,
-  CLAIM-1425.** Institutions revising their standards, and governing a
-  purpose's end. *Proposal:* drop dependence-and-domination; they stay on
-  organizational-normativity, and re-line to self-correction.
-- **Distributed agency: CLAIM-1117, CLAIM-1307, LEAD-278, CLAIM-1308,
-  CLAIM-1533, CASE-290, TERM-162, LEAD-228, QUESTION-464, CLAIM-1557,
-  TERM-206, LEAD-332.** Legibility costs steering inquiry, influence
-  shaping formation, access as a condition of individuation, verification
-  incentives, harmony and coordination cost. *Proposal:* drop
-  dependence-and-domination; they stay on their other lines. Keep
-  CLAIM-1554 (a whole fluent by exporting disfluency to its parts), which
-  is this line's question in other words, and link it `complements`
-  CLAIM-1558.
-- **Reliance and norms: CLAIM-1284, CLAIM-1318, CLAIM-1326, CLAIM-1245,
-  CASE-422, ARG-254, LEAD-277, CLAIM-1216, CLAIM-1217, CLAIM-1316.**
-  Norms stabilized by reliance and outlasting their reasons. They belong
-  to the reliance step only through CLAIM-1326 and CLAIM-1212.
-  *Proposal:* leave CLAIM-1326, CLAIM-1216 and CLAIM-1316 here; move
-  CLAIM-1284, CLAIM-1318, CLAIM-1245, CASE-422, ARG-254, LEAD-277 and
-  CLAIM-1217 to organizational-normativity, which they carry first.
+  LEAD-216.** *Keep*: they apply TERM-124 to rules that act faster than
+  those affected can contest them. Revise CLAIM-730 to name the holder;
+  that is what holds TERM-124 back.
+- **Self-revision and purpose.**
+  - *Drop this line* from CLAIM-685, CASE-377 and LEAD-129, about
+    institutions revising their standards; they stay on
+    organizational-normativity. *Add* self-correction to each.
+  - *Keep* CLAIM-1425: an institution governing its purpose's end "with
+    its obligations to those who depend on it kept" is this line's
+    question.
+- **Distributed agency.**
+  - *Keep* CLAIM-1117 (an authority steering inquiry by who must pay to
+    be legible), CLAIM-1308 (access restrictions as a part's condition of
+    individuation, told from obstruction by terms and standing),
+    CLAIM-1533 (a producer displacing its verification cost onto the
+    organization), CASE-290 (satisfaction against tolerance, by whether
+    members can change what the institution does), TERM-162 and LEAD-228
+    (integration with accommodation of constituents), QUESTION-464 (a
+    whole's divergence from its constituents' purposes, one of this
+    line's questions), CLAIM-1557, TERM-206 and LEAD-332 (displaced
+    coordination cost and constituents' capacity to contest). Keep
+    CLAIM-1554 (a whole fluent by exporting disfluency to its parts) and
+    link it `complements` CLAIM-1558.
+  - *Drop this line* from CLAIM-1307 and LEAD-278, on influence seeding
+    how a target's organization forms; they stay on distributed-agency.
+- **Reliance and norms.**
+  - *Keep* CLAIM-1326, CLAIM-1216, CLAIM-1316 and CLAIM-1217 (exploitation
+    as the asymmetric use of reliance), and the race-power entries,
+    CLAIM-1245, CASE-422, ARG-254 and LEAD-277: a difference in power
+    outliving its justification, and endurance measuring the capacity of
+    those who maintain it, is domination's persistence.
+  - *Drop this line* from CLAIM-1284 and CLAIM-1318, on norms stabilized
+    by reliance and justification parting from support, which are about
+    norms in general; they stay on organizational-normativity. This takes
+    CLAIM-1284, a promotion candidate, off the line.
 - **Unlinked but in the story.** QUESTION-477 (resource theory of
   commitments): link `refines` QUESTION-472. QUESTION-557 (epistemic
   capacities): link `refines` QUESTION-532. TERM-122 (cross-scale
   concordance): link from QUESTION-460, which it was filed for. TERM-130
-  (protected contestability): re-line to rightful-power with CLAIM-732.
+  (protected contestability): keep, *add* rightful-power with CLAIM-732.
   CLAIM-688 (declining a technology): link `complements` CLAIM-684.
   CLAIM-760 (cheaper is not work saved, held): link `complements`
   CLAIM-1554, both about work moved rather than saved. The view's other
@@ -329,19 +385,56 @@ line's story. Proposals only; nothing has been changed.
 - **Rightful-power's entries** (CLAIM-716, CLAIM-720, CLAIM-721,
   CLAIM-723, CLAIM-724, CLAIM-727, CLAIM-732, CLAIM-734, CLAIM-737,
   CLAIM-739, CLAIM-1343, CASE-286, CASE-364, LEAD-104 and the questions
-  QUESTION-478 to QUESTION-486). *Proposal:* leave; the decision adding
-  that line keeps them on both. Add rightful-power to CLAIM-740,
-  CLAIM-745, CLAIM-748, CASE-287, CASE-289 and TERM-129, which tell its
-  story and lack it.
+  QUESTION-478 to QUESTION-486). *Keep*: they are about answerability
+  and restriction of those who control what others depend on, and the
+  decision adding rightful-power keeps them on both. Add rightful-power
+  to CLAIM-740, CLAIM-745, CLAIM-748, CASE-287, CASE-289 and TERM-129,
+  which tell its story and lack it.
 
 ---
 
 ## Workshop notes
 
-**Members gone through:** 227 of 227, from the view's line per member
+**Members gone through:** 227 of 227 (and, at the recheck, every member
+the first pass proposed to move, drop, re-line or leave, against the
+blurb and the questions), from the view's line per member
 and a statement for each; about 25 bodies read in part (the root
 questions' notes, TERM-124, CLAIM-690, CLAIM-687, CLAIM-749, CLAIM-960,
 CLAIM-876, CLAIM-1287 and the voices of about 40 claims).
+
+**Recheck** (ADR-tmprvith version 3, 2026-12-02). The first pass judged
+membership partly by this summary's narrative and treated `line` as
+single-valued. Rechecked by one question per member: is it about this
+line's subject?
+- Proposals before: 99 members proposed off the line or left (68 to
+  drop, move or re-line; 31 to leave: rightful-power's entries, the
+  oversight group and three reliance claims).
+- After: 69 keep (9 of them also gain a line: gamed-evaluators on
+  LEAD-309 and the four search claims, rightful-power on CASE-380,
+  CLAIM-978, CLAIM-979 and TERM-130); 29 drop this line; 1 leave
+  (CASE-426); 0 merge or retire. Two kept members outside the 99,
+  CLAIM-1442 and CLAIM-1388, also gain gamed-evaluators. The links
+  proposed are unchanged; the recheck adds none.
+- The 29 drops, each with another line kept:
+  - CLAIM-1393, DISTINCTION-001, CLAIM-1358, CLAIM-1436, CLAIM-1409,
+    CLAIM-1438: the evaluator and influence on it, no dependence or
+    terms (the last four also gain gamed-evaluators);
+  - CLAIM-1476, CLAIM-1570: appraisal and its capture;
+  - CLAIM-1243, CLAIM-1276, CLAIM-1319, QUESTION-531, QUESTION-536,
+    QUESTION-537, LEAD-237, LEAD-263, LEAD-256: invoking, pricing and
+    modelling contracts;
+  - CLAIM-1449, LEAD-312: the record's own upkeep;
+  - CASE-386, CLAIM-1288, LEAD-265: approval latency and reactive load;
+  - CLAIM-685, CASE-377, LEAD-129: revising standards (gain
+    self-correction);
+  - CLAIM-1307, LEAD-278: influence on how an organization forms;
+  - CLAIM-1284, CLAIM-1318: norm stability in general.
+- No member would be left with no line. LEAD-309, which has no other,
+  is kept.
+- Line edits on entries in force wait on the owner: of the drops,
+  QUESTION-531, QUESTION-536, QUESTION-537 and the open leads LEAD-237,
+  LEAD-263, LEAD-256, LEAD-312, LEAD-265, LEAD-129 and LEAD-278; of the
+  additions, gamed-evaluators on LEAD-309.
 
 **Gaps for the record.**
 - No claim answers QUESTION-461 in either branch. CLAIM-690 gives the
@@ -362,8 +455,11 @@ CLAIM-876, CLAIM-1287 and the voices of about 40 claims).
 - The reading in "Why constraints erode without bad actors" that
   CLAIM-1287 answers QUESTION-461's second branch: a candidate claim.
 - CLAIM-960 or CLAIM-959; CLAIM-876 or CLAIM-877.
-- Whether the gamed-evaluator cluster leaves the line, taking a promotion
-  candidate with it.
+- Whether six of the gamed-evaluator cluster leave the line, taking two
+  promotion candidates (CLAIM-1393, DISTINCTION-001) and CLAIM-1358 with
+  them, and whether CLAIM-1284, a promotion candidate, leaves with the
+  norm-stability claims (the recheck's drops).
+- Whether CASE-426 illustrates CLAIM-690, as stored (left, not dropped).
 - QUESTION-461's wording is a model's; adopting it is the owner's call.
 
 **Carried over** from the polished draft's notes.
