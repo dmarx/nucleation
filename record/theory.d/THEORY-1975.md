@@ -28,6 +28,8 @@ bears_on:
 - QUESTION-480
 corroborates:
 - CLAIM-738
+bounds:
+- CLAIM-739
 summary: >-
   Stern (2014), [LIT-2767](../literature.d/LIT-2767.md), read in full in [NOTE-2065](../notes.d/NOTE-2065.md), as the read
   neighbour of Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md)). It bears on [QUESTION-480](../questions.d/QUESTION-480.md)
@@ -57,3 +59,7 @@ Darwall must give one up, and Stern thinks it should be (2).
   from the 2013 essays.
 - **That wronging suffices.** Stern offers it as an alternative, not a
   proof.
+
+## Note of 2026-12-02: bounds CLAIM-739
+
+CLAIM-739's "What it does not say" names Darwall among three candidate grounds, unread, for why anyone is owed reasons. This reading holds Darwall's ground at second hand, obligation as what others have legitimate second-personal authority to demand, together with Stern's alternative, wronging. It answers the question the claim leaves open, and now carries `bounds` to the claim (ADR-094). The claim's note of 2026-11-17 wrote no relation because the reading does not support the claim's several grounds; that stands, since `bounds` is neither support nor objection. Added at the provenance repair of 2026-12-02. No status changes.

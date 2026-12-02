@@ -22,7 +22,7 @@ statement: >-
   register claims that arise from how differently people convert resources
   into what they can do and be: equal resources leave unequal capabilities,
   and utility adapts to deprivation
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -34,6 +34,18 @@ history:
     conversion only as a parallel to CLAIM-345 and does not use the
     negative thesis against resource metrics. The account is
     unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Corroborates CLAIM-674 (ADR-058), which A10 §V states with Sen: an
+    arrangement can raise the satisfaction of preferences while
+    narrowing engagement with what is worthwhile. This reading's
+    adaptation argument, that utility adapts to deprivation and so
+    cannot register what people can do and be, is independent evidence
+    that success at satisfying preferences does not show lives going
+    better. The claim's argument runs through Wolf (THEORY-1836),
+    Marcuse and Illich, not through this reading. Added at the
+    provenance repair of 2026-12-02. The account is unchanged.
 tags:
 - ethics
 - society-and-governance
@@ -56,6 +68,7 @@ summary: >-
 corroborates:
 - CLAIM-060
 - CLAIM-352
+- CLAIM-674
 ---
 <!-- inactive-ok-file: THEORY-1845 THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-411 — Proposed; named in Connections as the positive structure, nothing here rests on it -->

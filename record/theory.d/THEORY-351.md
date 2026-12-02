@@ -25,7 +25,7 @@ statement: >-
   so the cockpit system remembers the speeds without either pilot's memory
   being improved; this is argued by task analysis of mandated procedure, not
   measured
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -37,6 +37,17 @@ history:
     cites it as one illustration of its general form and does not use
     its contested thesis. A dated note says what holds it back. The
     status is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Corroborates CLAIM-761 (ADR-058). The speed bugs, set 25 to 30
+    minutes ahead in a low-workload phase, replace recall and scale
+    reading at the moment of use with a judgement of proximity, so
+    work stored in a constraint makes final approach feasible within
+    that moment's budget: an instance of the claim's amortization as
+    capability, which the claim does not rest on. The claim already
+    reaches it through CASE-326, which draws on this reading. Added at
+    the provenance repair of 2026-12-02. The account is unchanged.
 tags:
 - cognition
 - embodied-cognition
@@ -60,6 +71,7 @@ bears_on:
 - QUESTION-101
 corroborates:
 - CLAIM-296
+- CLAIM-761
 ---
 <!-- inactive-ok-file: LIT-1060 — Unavailable; held without a reading, cited as such -->
 

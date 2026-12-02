@@ -26,6 +26,8 @@ source:
 - LIT-2760
 bears_on:
 - QUESTION-482
+bounds:
+- CLAIM-739
 summary: >-
   Pettit, On the People's Terms (2012), [LIT-2760](../literature.d/LIT-2760.md), skimmed in [NOTE-2047](../notes.d/NOTE-2047.md)
   from the publisher's openings of three parts: people control the state
@@ -55,3 +57,7 @@ control" (Conclusion, p. 293).
 - What "unconditioned" requires, or whether it means independence from
   officials' willingness to cooperate, as A83 says: unread.
 - The argument for any of it: only the openings were read.
+
+## Note of 2026-12-02: bounds CLAIM-739
+
+CLAIM-739's "What it does not say" leaves open why anyone is owed reasons at all, and names Darwall, Forst and Pettit as candidate grounds the record has not read. This is the record's reading of Pettit, skimmed: a state imposes its order legitimately only under the people's individualized, unconditioned and efficacious control, so on his account the state owes its citizens that control on the ground of collective rule. It answers, for that ground, the question the claim leaves open, and now carries `bounds` to the claim (ADR-094). It is not support: it does not reach the claim's plurality of grounds or its separation of the party owed from the forum and the remedier, and its argument is unread. Added at the provenance repair of 2026-12-02. No status changes.
