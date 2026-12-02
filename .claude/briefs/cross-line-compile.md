@@ -14,6 +14,14 @@ used:
     rows, 971 members. But the sections themselves were wrong in kind,
     which the table could not show. Its "conflicts between summaries"
     were mostly artefacts of treating `line` as single-valued.
+- date: '2026-12-02'
+  pr: https://github.com/dmarx/nucleation/pull/913
+  outcome: >-
+    v1, twenty rechecked summaries. 240 line additions (50 settled by a
+    ruling), 497 drops, 130 links. It found what per-line rechecks cannot:
+    13 members dropped by every line that held them, and 66 drops of
+    members that relate to the dropped line's own entries (ADR-085). No
+    incompatible relations.
 ---
 
 # Brief: compile the cross-line proposals of a set of summaries

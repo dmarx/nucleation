@@ -1,6 +1,6 @@
 ---
 name: black-sheep-recheck
-version: 2
+version: 3
 status: current
 purpose: >-
   Re-check an existing summary's black-sheep section under the corrected
@@ -64,6 +64,9 @@ questions. Lines are many-valued.
    line's questions. Use no narrower test of your own (for example, "true
    only inside one line's model"). If you think the blurb should be
    narrower, say so under "For the owner" and judge by it as written.
+   **A member related (answers, objects to, bears on, refines, rests on)
+   to an entry whose first line is this line is about this line's
+   subject** (ADR-085). Never drop such a member.
    Read ADR-tmprvith's black-sheep test (at `{DECISION}`, or in
    `record/decisions.d/`), the
    line's blurb in `luria.yaml` under `lines:` → `{LINE}`, and the line's
@@ -112,12 +115,25 @@ Under 30 lines:
 - **Re-proposing a ruling** (v1): a worker proposed the gamed-evaluators
   sweep, which the owner had ruled and was already applied in another
   pull request. Pass rulings as `{RULINGS}`.
+- **Orphans across summaries** (v2's run, found by the compile): each
+  worker checked that a member "keeps another line" against its current
+  lines. Two summaries each dropped their own line, assuming the other
+  kept its line, and 13 members were left with none. A drop is only safe
+  once the other line's summary is known to keep it. The compile catches
+  this, so drops wait for it.
+- **Drops against ADR-085** (found by the compile): 66 drops were of
+  members that answer, object to, bear on or refine an entry whose first
+  line is the dropped line. Such a member is about that line's subject by
+  the record's own rule.
 - **A private test** (v1): one worker kept a first-pass test narrower than
   the blurb; another worker withdrew it. The decision's test is the only
   test.
 
 ## Changes
 
+- v3 (2026-12-02): ADR-085's rule stated as part of the test; drops wait
+  for the cross-line compile, which finds orphans. After the compile of
+  v1's run.
 - v2 (2026-12-02): gap notes are in scope; missing note parts handled;
   `{RULINGS}` parameter; no private tests. After its first run.
 - v1 (2026-12-02): first version.
