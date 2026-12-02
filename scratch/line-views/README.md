@@ -26,3 +26,6 @@ To regenerate one, run from the repository root:
   read: the owner's experiment of 2026-12-02. Members that do not belong
   to the line's story are listed under "Black sheep", each with a
   proposal. The file ends with notes on how the view served as a map.
+- `transient-support-exec-from-view.md`: the same experiment on a sparse
+  line, transient-support, with its black sheep and notes on the view as
+  a map.

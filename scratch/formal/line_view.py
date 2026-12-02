@@ -37,7 +37,7 @@ PREMISES = ("rests_on", "grounds", "uses", "premises")
 RELATIONS = ("rests_on", "grounds", "uses", "answers", "bears_on",
              "complements", "corroborates", "objects_to", "undercuts",
              "illustrates", "counterexample_to", "concludes", "advances",
-             "between", "draws_on")
+             "between", "draws_on", "refines")
 ORDER = ("CLAIM", "QUESTION", "TERM", "CASE", "ARG", "DISTINCTION", "LEAD",
          "THEORY")
 
