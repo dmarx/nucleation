@@ -28,6 +28,8 @@ illustrates:
 - CLAIM-1443
 reported_in:
 - LIT-3289
+draws_on:
+- THEORY-tmpgpjb1
 summary: >-
   A8 §1 of the exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26), on the owner's U5, which asked for "a few real world case
   studies to bring the point home that this is already a thing", the point
@@ -95,3 +97,7 @@ fishery ([CASE-432](CASE-432.md)), "No unitary agent needed to want the destruct
 of the fishery". The case illustrates an
 optimizer shaping its own demand, not optimization without intent. Nor
 does it show how much of smoking's prevalence the levers explain.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `draws_on: THEORY-tmpgpjb1`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The case draws on the court's findings in United States v. Philip Morris. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

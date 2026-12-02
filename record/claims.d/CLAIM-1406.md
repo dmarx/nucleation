@@ -50,6 +50,7 @@ grounds:
 - THEORY-759
 - THEORY-794
 - CASE-416
+- THEORY-tmppnoot
 summary: >-
   Filed when the owner asked, 2026-11-27, "what's our current account of
   shortcut learning? I don't think we use that language". The record held
@@ -147,3 +148,7 @@ cue and on the truthmaker separately) in the claim, keeping [CLAIM-1086](CLAIM-1
 one is filed. A20: "Removing this particular `rests_on` edge would not
 establish CLAIM-1406." The relation change, and any narrowing of the
 statement along A20's proposed wording, wait on the owner.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `grounds: THEORY-tmppnoot`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The claim takes its definition of a shortcut from Geirhos et al., beside THEORY-279. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

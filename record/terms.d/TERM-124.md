@@ -39,6 +39,8 @@ tags:
 date: '2026-11-13'
 line:
 - dependence-and-domination
+draws_on:
+- THEORY-tmp0mir1
 summary: >-
   The assistant's, offered at step 12 of the filing of "About Plantation
   Paradise" ([#488](https://github.com/dmarx/nucleation/issues/488)) and accepted by the owner on 2026-11-13. The record uses
@@ -154,3 +156,7 @@ No status changes.
 ## Note of 2026-11-18: what holds it back
 
 Not adopted: one use departs from the definition. [CLAIM-730](../claims.d/CLAIM-730.md)'s title says "the rule dominates them without anyone actively intervening", making a rule the holder where relatum 2 requires an agent or role, which is this term's first condition under "What would unsettle it". Either [CLAIM-730](../claims.d/CLAIM-730.md) names the holder, whoever controls the slow level's revision, or the term widens relatum 2. Every other user means the term's one sense, and [CLAIM-727](../claims.d/CLAIM-727.md) was found not to be stated in it and no longer lists it.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `draws_on: THEORY-tmp0mir1`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its "after Pettit" names Pettit's non-domination, which no reading held (the outline's E5 proposed the analogous edge to THEORY-1960). Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
