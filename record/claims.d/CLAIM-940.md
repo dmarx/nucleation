@@ -33,6 +33,7 @@ answers:
 grounds:
 - THEORY-753
 - THEORY-757
+- THEORY-tmp20tll
 complements:
 - CLAIM-939
 summary: >-
@@ -130,3 +131,7 @@ product is (λ, λ′)-refinable. ∎
   Tensorization of the bottleneck's information curve for independent
   pairs is of a familiar kind (the argument of step 1 is standard). The
   record holds no reading that states it, or the closure of refinability.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `grounds: THEORY-tmp20tll`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its proof invokes Topkis's monotonicity theorem. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

@@ -35,6 +35,8 @@ rests_on:
 - CLAIM-1430
 bears_on:
 - QUESTION-485
+grounds:
+- THEORY-tmpg9npv
 summary: >-
   A46 §1.8 and A48 §2.5.3 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), from the
@@ -104,3 +106,7 @@ is the interpretive part, and it is where the record already stands:
 - That the extensions published since 2016 (assistance games, the
   off-switch game) all fix the parameter. The claim is about the 2016
   formulation; the extensions are to be checked when registered (F70).
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `grounds: THEORY-tmpg9npv`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first clause is what the reading holds of CIRL: assistance as a cooperative game in which the robot learns a fixed human reward. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

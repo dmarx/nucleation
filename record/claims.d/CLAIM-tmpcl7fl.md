@@ -25,6 +25,9 @@ works:
 - organizational-origins-of-misalignment
 objects_to:
 - CLAIM-tmpadqie
+grounds:
+- THEORY-tmpkxi78
+- THEORY-tmp71j6p
 summary: >-
   A85 §8.1, §10.1, §16 and §17 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), filed as an
@@ -101,3 +104,11 @@ objection narrows the thesis from "myopic" to "insufficiently central".
 - **Standing.** Until the works are read ([LEAD-tmpoobn7](../leads.d/LEAD-tmpoobn7.md)), the record cannot
   say whether they are what A85 says they are. Registering them is the
   owner's call.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `grounds: THEORY-tmpkxi78`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). AI control is one of the programmes the claim names; this is the first reading behind it. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-02: grounded on an expected reading (second)
+
+Added `grounds: THEORY-tmp71j6p`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Gabriel and Keeling's fair treatment of claims is the claim's normative strand. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

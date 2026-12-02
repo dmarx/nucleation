@@ -1,6 +1,6 @@
 ---
 name: expected-readings
-version: 2
+version: 3
 status: current
 purpose: >-
   File, from the assistant's prior knowledge and without reading, the accounts (THEORY) the record expects to draw from registered but unread works, and the few claims, cases or questions those accounts would prompt, marked throughout as expected and unverified.
@@ -13,6 +13,15 @@ used:
     readings of 39 works, 17 works skipped as unknown or too recent, three
     claims and two cases. Workers scripted the files from a spec and
     checked tags and headings themselves.
+- date: '2026-12-02'
+  pr: the pull request filing expected readings for the alignment manuscript's works
+  outcome: >-
+    v2, three workers over 49 works: the 31 registered for the alignment
+    manuscript and 18 held works its outline cites unread. 41 readings of
+    38 works, 11 skipped (too recent, known by title, or already read
+    through another work), one claim and one question. Workers proposed
+    the `grounds` the lead then added on 11 entries. Two workers'
+    helper scripts collided in the shared scratchpad (fixed in v3).
 ---
 
 <!-- .claude/briefs/expected-readings.md -->
@@ -43,6 +52,10 @@ fields.
 Other workers write in the same tree at the same time.
 
 ### Hard rules
+
+- **Keep your helper scripts in a folder of your own** under the
+  scratchpad, named for your works, never at its top level: other workers
+  write there too.
 
 - **Do not commit, push, stage, stash, checkout, reset or pull.** The lead
   commits. Never run `git add -A`.
@@ -123,6 +136,9 @@ of, then `FILES`.
 
 ## Known failure modes
 
+- **Scratch collisions** (v2): two workers wrote helper scripts of the
+  same name at the scratchpad's top level, and one overwrote the other's.
+
 - **Treating an expected reading as inert** (v1, from THEORY-2312's
   wording, "it grounds nothing until then"). The owner corrected it on
   2026-12-02: the point of mining works for ideas is to build on them, and
@@ -130,6 +146,9 @@ of, then `FILES`.
   which works to read first. Proposed status is the disclaimer.
 
 ## Changes
+
+- v3 (2026-12-02): each worker keeps its scripts in its own folder. After
+  the run for the alignment manuscript's works.
 
 - v2 (2026-12-02): expected readings may be built on; the summary and
   limits wording changed, and filers say which new claims rest on each
