@@ -278,3 +278,31 @@ frees its use from recalling why), [CLAIM-tmpun9gw](CLAIM-tmpun9gw.md) (a gramma
 move the inquiry frontier) and [CLAIM-tmp0w4g2](CLAIM-tmp0w4g2.md) (an organization can learn
 while its model stays fixed) rest on this claim. The quotations are A's.
 The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §2
+
+A12 §2, on the owner's U7, applies this claim to automation and names it
+"the most direct theoretical foundation" ("This claim develops your
+observation", which is right: the thesis is the owner's). It gives a
+ladder of where the work is realized: "A person repeatedly performs a task"
+(individual activity at each occasion); "The person writes instructions"
+(activity guided by stored knowledge); "The person trains colleagues"
+(distributed learned competence); "The person writes an automation"
+("Executable constraints maintained in an artifact"); "The organization
+maintains and governs the automation" ("A reproducible sociotechnical
+capability"). "The original agent's labor does not simply disappear. Some
+of it becomes sedimented into an arrangement capable of realizing a
+particular outcome without requiring the original act of judgment on
+every occasion." A reads [DP-003](../../docs/design-principles.md#dp-3)'s ladder (prose, convention, mechanism,
+guarantee) as the same move for norms, and the claim's capability step
+correctly: amortization "can change which activities become possible
+within a finite budget".
+
+Bearing: a worked example, A's. It drops this claim's conditions (the
+costs of constructing, keeping, retrieving, verifying and revising the
+constraint) and its entrenchment clause; the exchange's [CLAIM-tmpekjpm](CLAIM-tmpekjpm.md)
+(execution transferred without judgment) and [CLAIM-tmpvayd6](CLAIM-tmpvayd6.md) (whom the
+externalized capability empowers) are where those return. The ladder's
+order is asserted, not derived. [CLAIM-tmpxq83q](CLAIM-tmpxq83q.md), filed from the same turn,
+rests on this claim. No change to this entry is proposed. The note is the
+assistant's (Claude, in this session), reporting A's (ChatGPT's) text.

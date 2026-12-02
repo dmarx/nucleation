@@ -99,3 +99,19 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Blanchet and Michinov** ([THEORY-1752](../theory.d/THEORY-1752.md)): Leaves open; no memory-format manipulation.
 
 The case is unchanged.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A10 §11
+
+A10 §11 proposes a study of this case's kind, using a fresh LLM session as a collaborator "without project-specific historical memory", to "repeatedly test what a project's externalized epistemic infrastructure actually enables". Its conditions:
+
+| Condition | Available context |
+|---|---|
+| A | Current artifact only |
+| B | Artifact and complete historical transcripts |
+| C | Artifact and conventional documentation |
+| D | Addressable, governed justificatory record |
+| E | Governed record with audience-appropriate summaries |
+
+Its outcomes "would not be limited to successful task completion. They could include rediscovery rates, appropriate preservation of distinctions, recognition of defeated assumptions, ability to revise inherited decisions, and preservation of legitimate disagreement." A's purpose: to learn "whether particular practices of justificatory stewardship fulfill their intended function, rather than merely looking like responsible documentation".
+
+What it adds to this case. This case already controls information and token budget across six memory kinds, with synthetic ground truth, and is not run. A10 adds two arms it lacks: conventional documentation (C) and summaries for a human reader (E, the executive summaries of [ADR-156](../decisions.d/ADR-156.md), which [LEAD-tmp8leli](../leads.d/LEAD-tmp8leli.md) would test as transports). It also adds outcomes beyond revision: rediscovery rate, preserved disagreement, recognized defeated assumptions. A gives no tasks, no scoring and no budget control; this case supplies those. If adopted, condition E would join the arms and the outcomes would join the measures. That waits on the owner. The case is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

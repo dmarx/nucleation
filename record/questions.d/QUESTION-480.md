@@ -40,8 +40,9 @@ summary: >-
   [TERM-126](../terms.d/TERM-126.md); its closing formal problem is carried here as a
   sub-question.
 ---
+<!-- inactive-ok-file: CLAIM-739 — Proposed; A's answer, cited in the note of 2026-12-02 as holding the split the new claim instances -->
 <!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-739 TERM-126 — filed from the same exchange, Proposed -->
+<!-- inactive-ok-file: TERM-126 — filed from the same exchange, Proposed -->
 
 # QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why?
 
@@ -124,3 +125,11 @@ Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.
 **Stern's objection** is the case the answer leaves open: "(1) A person’s suffering does not give a second-personal reason to act (2) Obligations require second-personal reasons (3) The suffering of others can give us obligations" (p. 12). If (3) holds, something can be owed to a party who makes no demand and may have none to make, so wronging, not standing to demand, may ground what is owed. The question's "why" has at least these two candidate answers on the record now, neither read from Darwall himself.
 
 No status changes.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A9 §2
+
+A9 §2 offers a partial answer for a class of cases, filed as [CLAIM-tmpxduwv](../claims.d/CLAIM-tmpxduwv.md): where A and B each owe an independently justified obligation to C, and A's judgment affects B's ability to discharge theirs, "The obligation toward C provides A with a reason to furnish those resources to B", with no authority of A over B. It starts from the owner's EMT case (U2 of the same exchange). It also bears on the "to whom" part: "C can be the beneficiary to whom an obligation is owed, while B is the appropriate recipient of the reasons necessary to fulfill it". [CLAIM-739](../claims.d/CLAIM-739.md) already holds that split; the new claim adds a ground for it.
+
+On this question's note of 2026-11-17, Stern against Darwall, A proposes "a third position". B's standing to demand an account "need not originate exclusively in either: B's independent authority over A; or B's own vulnerability to A's actions. It may arise through B's legitimate responsibilities toward C." A calls this "**beneficiary-mediated normative standing**": "B can legitimately demand something from A, not merely on their own behalf, but because they are charged with fulfilling an obligation toward someone else." A grants that it "does not resolve the general dispute between Darwall and Stern".
+
+What it leaves open. Stern's case is a sufferer owed something with no standing to demand. A's is a third party who gains standing to demand from a duty owed to someone else. So it does not answer Stern's objection; it adds a third route by which standing and obligation can come apart. How a duty to C confers standing on B is A's assertion; [CLAIM-tmpgpcni](../claims.d/CLAIM-tmpgpcni.md) (the assistant's) supplies the premise for the duty, not for the standing. A9 §14 proposes the sub-question "When does a beneficiary's claim give a service provider standing to demand reasons from another provider?" No status change; the question stays Open. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

@@ -88,6 +88,8 @@ summary: >-
   claimants now do the work. The wording is A's; adopting it is the
   owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1425 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1554 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2030 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: LIT-2823 — Unavailable; cited in this filing of 2026-11-19 -->
@@ -156,3 +158,7 @@ scope; the claim is unchanged. The wording of this note is the assistant's
 reports is the owner's call.
 
 <!-- inactive-ok-file: CLAIM-1253 — Proposed; filed from the exchange 'Memes, Contracts, and Systemic Normativity' and cited in its note of 2026-11-24, whatever its standing -->
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §9
+
+A14 §9, "Care ethics and the right not to repair" (exchange l.4371-4400), cites this claim's "distinction between work saved and work transferred" and applies it to repair rights: "It would be problematic if manufacturers invoked consumer autonomy to withdraw legitimate maintenance obligations and transfer responsibility for defective products onto users. The right to repair must not become a duty to repair." Its table sets empowerment ("Expands available choices", "Preserves access to professional assistance") against responsibilization ("Transfers unavoidable burdens", "Requires the recipient to compensate for institutional failures"), and concludes: "The ethical manufacturer should neither monopolize repair nor abandon the consumer to it." This is a work-transferred case at the boundary of this claim's: maintenance counted as saved by the manufacturer and moved to the owner. A draws a limit for the exchange's ethics of making oneself unnecessary from it: "it concerns the reduction of *compulsory dependence*, not the unilateral termination of responsibilities", which [CLAIM-1425](CLAIM-1425.md) (Proposed) also says of dissolution ("would not justify abandoning obligations to people who have become dependent upon it"). No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

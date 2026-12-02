@@ -101,3 +101,7 @@ assimilative.**"
 Which quadrant is right for a constituent: A says that depends on its
 standing, capacities and claims. Nor that concern is idle where authority
 is secured; only that the one does not supply the other.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A2
+
+A2 of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), answering the owner's U1 on transfer of care and custody, separates eight dimensions of a transfer, custody, care, authority, responsibility, stewardship, attachment, knowledge and sovereignty ("Who has the right to determine the terms of care?"), and says: "These can come apart. One can have custody without caring, care without authority, responsibility without control, or an enduring obligation toward something one no longer possesses." This claim's two axes, concern and the constituent's authority over the conditions of care, are two of A's eight, "care" and "sovereignty"; A2 §5's line "between care that sustains another's agency and care that makes another governable" is this claim's autonomy-supporting against paternalistic concern. A2 asserts the wider separability and gives a case for none of the pairs beyond those quoted; it corroborates this claim's independence thesis by restating it, not by new evidence. The wording quoted is A's; the note is the assistant's (Claude, in this session). No status change.

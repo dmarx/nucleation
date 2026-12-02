@@ -45,6 +45,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-189 — Proposed; cited as open positions and readings the interlocutor's reading addresses, not as settled -->
 <!-- inactive-ok-file: THEORY-1756 THEORY-1806 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
+<!-- inactive-ok-file: CLAIM-tmp8o4hl CASE-tmpuj0wr — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
 # CLAIM-250: Preserve accountability, not propositions
 
 ## The claim
@@ -124,3 +125,31 @@ this review.
 ## Note of 2026-11-20: what holds it back
 
 Rechecked after [CLAIM-295](CLAIM-295.md)'s revision of 2026-11-19, which joins the work cost-structure-of-possibility and changes nothing else. [CLAIM-295](CLAIM-295.md) stays Proposed: its computational clause still has no decision that a bounded agent can make with a kept history and not with a state built for the same tasks, so the justification named in the note of 2026-10-15 is not held. No case tests this claim's defeat condition.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §V
+
+A7 §V (ChatGPT, 2026-12-02) carries this claim's object from a developing
+argument to an engineered artifact. Its schema of a decision record names
+six parts and what each makes intelligible: the decision ("What commitment
+was undertaken?"), evidence, constraints, tradeoffs, assumptions ("Under
+what conditions is the commitment warranted?") and reconsideration
+criteria ("What would defeat or undermine its justification?"). "The
+crucial thing being preserved is not merely a proposition but an
+inferential structure. This is why documentation that records only what
+changed may be inadequate." That is this claim's thesis, that what should
+be kept is the justificatory structure and not the propositions, applied
+to a configuration in place of an argument. [CASE-tmpuj0wr](../cases.d/CASE-tmpuj0wr.md) is A7's
+instance.
+
+A7 also gives the record a role it does not claim for itself here: an
+artifact does not "literally make claims or undertake commitments", but
+"artifacts can mediate participation in a discursive practice across
+time. A decision record allows an engineer who has never met the original
+designer to reconstruct, criticize, and potentially extend the reasoning
+that went into a system." The schema's last part, reconsideration
+criteria, adds something this claim's "what justified its revision" does
+not ask for: the conditions under which a decision should be revised,
+written before any revision. [CLAIM-tmp8o4hl](CLAIM-tmp8o4hl.md), filed from the same turn,
+adds that a later reconstruction of the "why" must not be told as the
+original. The wording quoted is A's (ChatGPT, at A7); the mapping is the
+assistant's (Claude, in this session). No status change.

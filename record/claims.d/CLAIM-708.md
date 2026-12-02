@@ -147,6 +147,7 @@ summary: >-
   violation in reproducing what keeps a standard from constraining. The
   wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpeb2tg — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
 <!-- unresolved-ok-file: CLAIM-tmpa2l21 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: THEORY-1914 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: THEORY-1919 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
@@ -442,3 +443,25 @@ No status changes.
 ## Note of 2026-11-18: what holds it back
 
 It is stated in [TERM-127](../terms.d/TERM-127.md), which is not adopted: the term's list of senses has unanswered readings against it, and this claim does not say which sense its "answer for that wrong" means for the structuring party, culpability, remedial or constitutive responsibility, which the term's own rule, that a verdict in one sense does not settle another, makes the claim's content turn on. No objection is filed.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §I
+
+A7 §I (ChatGPT, 2026-12-02) states this claim's distinction in the
+enabling direction: "one way of fulfilling an obligation toward another
+person is to enable someone else to fulfill their obligations toward that
+person. This is a form of second-order responsibility: responsibility for
+the conditions under which responsibility itself can be exercised." This
+claim separates responsibility for one's own conduct from responsibility
+for the conditions under which another acts, and develops the second for
+a party who wrongfully structures those conditions so that a wrong becomes
+likely. A7 applies the same separation to a party who must keep the
+conditions such that another can act well: an engineer whose unrecorded
+grounds leave a colleague unable to serve a customer competently. The
+exchange thus supports the distinction's generality; it adds a positive
+duty over the conditions of another's action, where this claim has a
+wrong of structuring them. Its domination case, [CLAIM-tmpeb2tg](CLAIM-tmpeb2tg.md), is where
+the two directions meet: withholding the reasons for an arrangement
+structures its inheritors' conditions. Whether this claim's statement
+should name both directions is the owner's call; no change is proposed
+here. The wording quoted is A's (ChatGPT, at A7); the mapping is the
+assistant's (Claude, in this session). No status change.

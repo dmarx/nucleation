@@ -24,8 +24,7 @@ summary: >-
   Callard (2018), Oxford University Press. The account the record expects to draw from the work,
   attributed under the owner's direction of 2026-11-26 that even deferred
   works carry the theories expected of them. It is stated from the
-  assistant's prior knowledge, unverified until read, and grounds nothing
-  until then. The wording is the assistant's (Claude, in this session);
+  assistant's prior knowledge, unverified until read, and the record may build on it meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-3287 — Deferred; the unread source -->
@@ -42,4 +41,4 @@ This is the account the record expects to find, not quoted from the work, which 
 
 ## What it does not show
 
-Anything, until the work is read.
+That the work states it, until the work is read; whatever rests on it is as provisional as it is.
