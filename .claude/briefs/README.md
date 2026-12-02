@@ -54,6 +54,7 @@ used:
 | `manuscript-outline.md` | current | drafting a manuscript's outline for the owner to workshop before any prose (write-manuscript step 2a) |
 | `motivating-draft-audit.md` | current | auditing one chunk of a manuscript's motivating draft against the record and the outline (write-manuscript step 2) |
 | `register-works.md` | current | registering the works a source names as Deferred LITs, unread, after checking the record and verifying identifiers |
+| `expected-readings.md` | current | filing, from prior knowledge and unread, the accounts the record expects from registered works, marked as expected |
 | `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
