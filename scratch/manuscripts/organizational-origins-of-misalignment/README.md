@@ -2,12 +2,12 @@
 
 # The Organizational Origins of Misalignment: working directory
 
-**Status: outline only.** No draft from the record has been written yet.
-The motivating outline is ChatGPT's A43 of the exchange "Propose Executive
-Summaries" (2026-11-30), kept verbatim in `motivating/A43-outline.md`. The
-owner's last turn, U23, asks for the full draft ("Flesh out the new draft,
-please.") and was not answered in the exchange. Writing it follows the
-write-manuscript skill (ADR-143) and U23's rulings below.
+**Status: outline v1, for the owner to workshop before drafting**
+(write-manuscript step 2a, ADR-tmp5zynh). `OUTLINE.md` is seeded from
+ChatGPT's A43 of the exchange "Propose Executive Summaries" (2026-11-30),
+kept verbatim in `motivating/A43-outline.md`, as audited in the exchange's
+curation entry, and governed by the owner's rulings below, U23 first. No
+prose is drafted until the owner's go on the outline.
 
 ## Which work this is
 

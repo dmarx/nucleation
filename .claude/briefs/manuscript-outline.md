@@ -7,7 +7,15 @@ purpose: >-
   seeded from its audited motivating draft and the owner's rulings, with
   every step mapped to the entry that holds it, for the owner to workshop
   before any prose.
-used: []
+used:
+- date: '2026-12-02'
+  pr: the pull request adding ADR-tmp5zynh
+  outcome: >-
+    v1, organizational-origins-of-misalignment. Six parts and twelve
+    chapters, thirteen appendices, 262 codes all checked. It fixed the
+    audit's misfits and voices, and marked eleven gaps. A sample
+    provenance walk found the normative core reaches no literature by
+    relations. Six questions for the owner.
 ---
 
 # Brief: draft a manuscript's outline
