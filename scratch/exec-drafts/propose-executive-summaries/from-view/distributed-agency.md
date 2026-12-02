@@ -294,156 +294,243 @@ LEAD-090, LEAD-180, LEAD-086 and LEAD-185.
 
 ## Black sheep
 
-About 370 (368 in the groups below) of the 1,141 members tell other lines' stories. Most carry
-those lines already, so the usual proposal is to drop
-distributed-agency and keep the rest. Groups, largest first:
+Rechecked under ADR-tmprvith v3. The test is whether a member is about the
+line's subject, what an organized whole is and how its operative direction
+relates to its members' (QUESTION-009, QUESTION-035, QUESTION-033,
+QUESTION-032, QUESTION-041). It is not whether the member is in this
+summary's story. Lines are many-valued, so a member that is also about
+this line's subject keeps it. The first pass proposed moving 368 members
+in fifteen groups. After the recheck, 54 keep the line, 20 of them with a
+line added; 63 move to a line they lack (the line added, this one
+dropped); 240 drop this line and keep the lines they already carry; 11 are
+left. None is left with no line. Groups, largest first.
 
-- **Remedies, answerability and blame (75).** CLAIM-511, CLAIM-614,
-  CLAIM-619, CLAIM-624, CLAIM-657, CLAIM-701, CLAIM-704, CLAIM-705,
-  CLAIM-708, CLAIM-710, CLAIM-711, CLAIM-715 to CLAIM-717, CLAIM-722,
-  CLAIM-726, CLAIM-730, CLAIM-731, CLAIM-733, CLAIM-740, CLAIM-742,
-  CLAIM-743, CLAIM-748, CLAIM-876, CLAIM-877, CLAIM-879, CLAIM-978,
-  CLAIM-979, CLAIM-1155, CLAIM-1184, CLAIM-1249, CLAIM-1267, CLAIM-1271,
-  CLAIM-1286, CLAIM-1328, CLAIM-1351, CLAIM-1359, CLAIM-1436; TERM-127,
-  TERM-083, TERM-081, TERM-171; CASE-228, CASE-229, CASE-232, CASE-257,
-  CASE-264, CASE-284, CASE-285, CASE-287, CASE-292, CASE-316, CASE-380;
-  ARG-042, ARG-055, ARG-063, ARG-064, ARG-228; QUESTION-441,
-  QUESTION-456, QUESTION-461, QUESTION-474 to QUESTION-476,
-  QUESTION-482; LEAD-027, LEAD-050, LEAD-068, LEAD-097, LEAD-130,
-  LEAD-131, LEAD-152, LEAD-168, LEAD-216, LEAD-278. Who owes remedy,
-  what blame supplies, oversight against an actor's speed, the wrong of
-  reproducing ignorance. Normative judgment, not what a whole is.
-  Proposal: drop distributed-agency, keep organizational-normativity,
-  dependence-and-domination or rightful-power. TERM-127 and TERM-083 are
-  promotion candidates only because of what rests on them in those
-  lines. Keep CLAIM-462, CLAIM-464 and the cases that ground them
-  (CASE-170, CASE-172, CASE-175, CASE-176, CASE-276, CASE-278), which are
-  the line's correction strand.
+- **Remedies, answerability and blame (75).** Who owes remedy, what blame
+  supplies, oversight against an actor's speed, the wrong of reproducing
+  ignorance: mostly normative judgment, which organizational-normativity's
+  blurb names (a bounded duty of answerability, the routes by which an
+  organization becomes normatively less informed).
+  - *Keep*: CLAIM-619 (an organization answers challenge by reducing the
+    capacity for challenge, so silence reads as success) and CLAIM-624
+    (bears on QUESTION-041), both on correctability; CLAIM-1328
+    (correctives each adequate compose into a trap), CLAIM-1351 (an
+    organization's operative purpose is not its articulated one), CLAIM-1359
+    (selection makes organizations converge on power with no one
+    reasoning to it) and CLAIM-1267 (a system of processes reaches a
+    pathological regime with no member owing a duty). They carry their
+    other lines already.
+  - *Keep, and add dependence-and-domination*: CLAIM-705 (overload leaves
+    the right to challenge without its preventive effect), CLAIM-710 and
+    CLAIM-711 (friction and interruptibility), LEAD-068 (their test),
+    LEAD-168 (named in QUESTION-278, which refines QUESTION-041). *Keep, and
+    add organizational-normativity*: CASE-228 (a harmful outcome and the
+    regime that keeps it unrecorded sustain each other without intent).
+  - *Add the line, drop this one*: CLAIM-704, QUESTION-474 and LEAD-152 to
+    dependence-and-domination; TERM-083, TERM-081, ARG-063, QUESTION-475 and
+    LEAD-027 to organizational-normativity. Each carries no other line.
+  - *Drop this line* (54): CLAIM-511, CLAIM-614, CLAIM-657, CLAIM-701,
+    CLAIM-708, CLAIM-715 to CLAIM-717, CLAIM-722, CLAIM-726, CLAIM-730,
+    CLAIM-731, CLAIM-733, CLAIM-740, CLAIM-742, CLAIM-743, CLAIM-748,
+    CLAIM-876, CLAIM-877, CLAIM-879, CLAIM-978, CLAIM-979, CLAIM-1155,
+    CLAIM-1184, CLAIM-1249, CLAIM-1271, CLAIM-1286, CLAIM-1436; TERM-127,
+    TERM-171; CASE-229, CASE-232, CASE-257, CASE-264, CASE-284, CASE-285,
+    CASE-287, CASE-292, CASE-316, CASE-380; ARG-055, ARG-064, ARG-228;
+    QUESTION-441, QUESTION-456, QUESTION-461, QUESTION-476, QUESTION-482;
+    LEAD-050, LEAD-097, LEAD-130, LEAD-131, LEAD-216, LEAD-278. Duties,
+    blame, standing and agnotology, or oversight by an outside party: about
+    what is owed, not about what a whole is. Each keeps
+    organizational-normativity, dependence-and-domination or rightful-power.
+    CLAIM-708, CLAIM-1155 and CLAIM-1436 bear on QUESTION-070, but on whose
+    responsibility a wrong is, not on how the whole's course arises.
+  - *Leave*: ARG-042, Rejected.
+  - Unchanged: CLAIM-462, CLAIM-464 and their cases (CASE-170, CASE-172,
+    CASE-175, CASE-176, CASE-276, CASE-278) stay as the correction strand.
 - **Curation, attention revenue and displaced verification (51).**
-  TERM-199 to TERM-202, DISTINCTION-008, DISTINCTION-009, CLAIM-1485,
-  CLAIM-1486, CLAIM-1488, CLAIM-1492, CLAIM-1497, CLAIM-1502,
-  CLAIM-1504, CLAIM-1505, CLAIM-1512, CLAIM-1515, CLAIM-1516,
-  CLAIM-1519, CLAIM-1521, CLAIM-1522, CLAIM-1525, CLAIM-1527,
-  CLAIM-1528, CLAIM-1530, CLAIM-1532, CLAIM-1533, CLAIM-1535,
-  CLAIM-1537, CLAIM-1540, CLAIM-652, CLAIM-653, CLAIM-655, CLAIM-656,
-  CLAIM-658, CLAIM-1430, CASE-246 to CASE-248, CASE-296, CASE-367,
-  CASE-429, ARG-088, ARG-089, ARG-091, ARG-095, LEAD-030, LEAD-071,
-  LEAD-132, LEAD-325 to LEAD-327. Filed from late November on feeds,
-  revenue design and review. Proposal: drop distributed-agency, keep
-  organizational-affect, organizational-normativity or
-  scholarly-publishing. CLAIM-658 is derived but not yet adopted; it is
-  so in organizational-normativity's story.
-- **Inquiry, intelligence and richness (49).** CLAIM-996, CLAIM-1002,
-  CLAIM-1004, CLAIM-1016, CLAIM-1034, CLAIM-1038, CLAIM-1064,
-  CLAIM-1065, CLAIM-1073, CLAIM-1102, CLAIM-1106, CLAIM-1117 to
-  CLAIM-1120, CLAIM-1132, CLAIM-1134, CLAIM-1140, CLAIM-1149, CLAIM-1156,
-  CLAIM-1177, CLAIM-1222, CLAIM-1235, CLAIM-1350, CLAIM-1405,
-  CLAIM-1424, CLAIM-1520, CLAIM-1529, CLAIM-1543, CLAIM-997; TERM-157,
-  TERM-158; QUESTION-525, QUESTION-529, QUESTION-530, QUESTION-533,
-  QUESTION-535, QUESTION-555; CASE-388, CASE-395, CASE-396; LEAD-181,
-  LEAD-229, LEAD-232, LEAD-234, LEAD-248, LEAD-275; ARG-226, ARG-231.
-  Permission to inquire, cognitive load, diversity as richness,
-  production and consumption as question and answer. Proposal: drop
-  distributed-agency, keep learning-and-inquiry, realizability or
-  governing-possibility. This removes three of the view's promotion
-  candidates (CLAIM-996, CLAIM-1424, TERM-158), whose dependants are
-  in those lines.
-- **Stored work and availability (34).** CLAIM-296, CLAIM-306,
-  CLAIM-307, CLAIM-311, CLAIM-312, CLAIM-647, CLAIM-891, CLAIM-892,
-  CLAIM-1114; CASE-085, CASE-094, CASE-234, CASE-235, CASE-326; ARG-079,
-  ARG-080; LEAD-108, LEAD-154, LEAD-186; and fifteen questions on
-  caching, indexing and nearest-neighbour search (QUESTION-095,
-  QUESTION-101, QUESTION-114, QUESTION-187, QUESTION-194, QUESTION-224,
-  QUESTION-227, QUESTION-230, QUESTION-235, QUESTION-238, QUESTION-338,
-  QUESTION-340, QUESTION-347, QUESTION-349, QUESTION-352). When stored
-  work pays and what can be deployed by a deadline. A coherent cluster
-  with its own held claims, but about a capacity's availability, not a
-  whole and its members. Proposal: re-line to readiness (CLAIM-296,
-  CLAIM-312, CLAIM-1114) and nucleating-argument (the cost model and
-  its replication questions, where CASE-326 already is), or add a line
-  for stored work if the owner wants it kept whole. Keep TERM-055: it
-  complements legibility and correctability.
-- **Governed records (26).** QUESTION-457, QUESTION-459, QUESTION-519,
-  CLAIM-649, CLAIM-651, CLAIM-668, CLAIM-928, CLAIM-1049, CLAIM-1390,
-  ARG-097, CASE-238 to CASE-240, CASE-242, CASE-243, CASE-252, CASE-254,
-  CASE-255, CASE-348, CASE-421, LEAD-021, LEAD-058, LEAD-140, LEAD-155,
-  LEAD-177, LEAD-316. The record as its own apparatus. Proposal: drop
-  distributed-agency, keep record-as-apparatus. Keep CLAIM-1159 (a
-  record can partly bear a perspective) and LEAD-221 (intervening on
-  members and record apart), which ask what carries a collective.
-- **Perspective, not agency (21).** QUESTION-257, QUESTION-259,
-  QUESTION-262, CLAIM-416, CLAIM-421, CLAIM-430, CLAIM-454, CASE-130,
-  CASE-133, CASE-137, CASE-139, CASE-143, CASE-146 to CASE-148,
-  LEAD-087, LEAD-113, LEAD-120, LEAD-236, TERM-121, ARG-044. How a
-  perspective is held, lost and changed by contact. Proposal: re-line to
-  organization-of-perspective, which has held this scope since ADR-146.
-  Keep CLAIM-418 and QUESTION-260 as the bridge.
-- **Will-organization's internals (18).** QUESTION-088, QUESTION-308,
-  QUESTION-313, QUESTION-314, QUESTION-372, QUESTION-488, QUESTION-504,
-  CLAIM-1122, CLAIM-1191, CLAIM-1396, CASE-250, CASE-419, CASE-427,
-  LEAD-029, LEAD-088, LEAD-217, LEAD-224, ARG-241. Habit, implementation
-  intentions, adaptive interfaces. Proposal: drop distributed-agency,
-  keep will-organization.
-- **Extended self and inherited trauma (16).** QUESTION-297,
-  QUESTION-299 to QUESTION-301, CLAIM-491, CLAIM-492, CLAIM-494,
-  CLAIM-644, CLAIM-1017, CLAIM-1103, CLAIM-1182, CASE-323, ARG-076,
-  ARG-229, LEAD-062, LEAD-156. The owner's thesis that collectivism is
-  self-interest on an extended self, and the routes of trauma across
-  generations. No other line holds them. The earlier polished draft
-  reports that the line's old account integrates CLAIM-491, CLAIM-492
-  and QUESTION-300; this summary reads them as off the line's question,
-  which is about wholes, not about how far a self extends. Proposal:
-  add a line, the extended self, or re-line to flourishing-and-meaning;
-  the owner decides.
-- **Memes (15).** TERM-172, CLAIM-1214, CLAIM-1218, CLAIM-1227,
-  CLAIM-1230, CLAIM-1275, CLAIM-1278, CLAIM-1285, CLAIM-1339,
-  CLAIM-1507, QUESTION-539, LEAD-260, LEAD-264, LEAD-271, ARG-248.
-  Memes as seeds and as expressions of perspectives. Proposal: drop
-  distributed-agency, keep pragmatic-transport and transient-support.
-  This removes two promotion candidates (TERM-172, CLAIM-1218). Keep
-  CLAIM-1307, which uses them for how an organization forms.
-- **Laws and field structures (14).** QUESTION-450, QUESTION-469,
-  QUESTION-490, CLAIM-606, CLAIM-694, CLAIM-1037, CLAIM-1094,
-  CLAIM-1105, CLAIM-1161, CASE-266, CASE-269, ARG-111, LEAD-055,
-  LEAD-195. Whether a symmetry is a constraint maintained by anything;
-  solitons and defects. QUESTION-450 is the view's second open question
-  only because four claims answer it. Proposal: drop distributed-agency,
-  keep pragmatic-transport, transient-support or realizability.
-- **Self-correction (13).** CLAIM-406, CLAIM-1544 to
-  CLAIM-1546, CLAIM-1550, CLAIM-1553, CLAIM-1556, CLAIM-1561,
-  CLAIM-1571, QUESTION-322, CASE-132, LEAD-330, LEAD-331. Psychological
-  safety and testimonial injustice. Proposal: drop distributed-agency,
-  keep self-correction. Keep CLAIM-403 (five stages of epistemic
-  inclusion, Active), which sits beside CLAIM-523, and CLAIM-1559, which says a whole can come to
-  know less with no member changing a belief.
-- **Formal lemmas (13).** CLAIM-164, CLAIM-618, CLAIM-634, CLAIM-935,
-  CLAIM-999, CLAIM-1046, CLAIM-1095, CLAIM-1145, CLAIM-1186, CLAIM-1281,
-  CLAIM-1333, ARG-061, QUESTION-438. Results that hold whatever the line
-  concludes. Proposal: drop distributed-agency, keep formal-apparatus,
-  each after a check that no claim in the line rests on it.
-- **Technology and the good life (10).** CLAIM-674, CLAIM-677,
-  CLAIM-1373, CLAIM-1382, ARG-104, ARG-107, ARG-108, QUESTION-369,
-  QUESTION-451, LEAD-127. Proposal: re-line to flourishing-and-meaning.
-- **Conversation and delusion (7).** QUESTION-548, CLAIM-1383,
-  CLAIM-1391, CLAIM-1402, CLAIM-1419, CLAIM-1434, DISTINCTION-005.
-  QUESTION-548 heads the view's open questions, but it is about what
-  extended conversation with a language model does to a user's belief.
-  Proposal: drop distributed-agency, keep pragmatic-transport and
-  transient-support. If the owner reads the user and model as a combined
-  form, link CLAIM-1419 `bears_on QUESTION-033` instead.
-- **Strays (6).** QUESTION-030 and QUESTION-439 and CASE-222 to
-  pragmatic-transport; QUESTION-497 to learned-structure; CLAIM-1378 to
-  readiness; QUESTION-452 to realizability.
+  - *Keep*: CLAIM-1488 (a collective's taste is its maintained evaluative
+    apparatus, not its members' agreement), CLAIM-1497 and CLAIM-655
+    (aggregate favour and measured demand move with no member's taste
+    changing), CLAIM-653 and CLAIM-658 (the heaviest users or a responsive
+    minority set the whole's course), CLAIM-652 and CASE-246 (exit-driven
+    drift with no act against complaint), CASE-247 (the newsroom that reads
+    its own defunding as evidence), CLAIM-1502 and CLAIM-1527 (curation as a
+    collective's individuation or identity). Each is this line's thesis
+    shown in a new setting; each keeps its other line.
+  - *Keep, and add organizational-normativity*: ARG-089 and ARG-095, which
+    argue for CLAIM-653 and carry no line.
+  - *Add the line, drop this one*: ARG-088 and ARG-091 to
+    organizational-normativity (news and investigation); LEAD-326 to
+    organization-of-perspective.
+  - *Drop this line* (36): TERM-199 to TERM-202, DISTINCTION-008,
+    DISTINCTION-009, CLAIM-1485, CLAIM-1486, CLAIM-1492, CLAIM-1504,
+    CLAIM-1505, CLAIM-1512, CLAIM-1515, CLAIM-1516, CLAIM-1519, CLAIM-1521,
+    CLAIM-1522, CLAIM-1525, CLAIM-1528, CLAIM-1530, CLAIM-1532, CLAIM-1533,
+    CLAIM-1535, CLAIM-1537, CLAIM-1540, CLAIM-656, CLAIM-1430; CASE-248,
+    CASE-296, CASE-367, CASE-429; LEAD-030, LEAD-071, LEAD-132, LEAD-325,
+    LEAD-327. What curation is, feed mechanics, revenue design and
+    displaced review: no whole set against its members. Each keeps
+    organizational-affect, organizational-normativity, scholarly-publishing
+    or formal-apparatus.
+- **Inquiry, intelligence and richness (49).**
+  - *Keep*: QUESTION-533 (a transactive capacity of an organization, usable
+    only through what members know of who can do what).
+  - *Add the line, drop this one*: QUESTION-525 to realizability; CASE-388
+    to learning-and-inquiry.
+  - *Drop this line* (46): CLAIM-996, CLAIM-997, CLAIM-1002, CLAIM-1004,
+    CLAIM-1016, CLAIM-1034, CLAIM-1038, CLAIM-1064, CLAIM-1065, CLAIM-1073,
+    CLAIM-1102, CLAIM-1106, CLAIM-1117 to CLAIM-1120, CLAIM-1132,
+    CLAIM-1134, CLAIM-1140, CLAIM-1149, CLAIM-1156, CLAIM-1177, CLAIM-1222,
+    CLAIM-1235, CLAIM-1350, CLAIM-1405, CLAIM-1424, CLAIM-1520,
+    CLAIM-1529, CLAIM-1543; TERM-157, TERM-158; QUESTION-529, QUESTION-530,
+    QUESTION-535, QUESTION-555; CASE-395, CASE-396; LEAD-181, LEAD-229,
+    LEAD-232, LEAD-234, LEAD-248, LEAD-275; ARG-226, ARG-231. Permission
+    to inquire, cognitive load, diversity as richness, what intelligence
+    is: about inquiry, not about wholes. Each keeps learning-and-inquiry,
+    realizability, readiness, organizational-normativity or
+    formal-apparatus. This removes three promotion candidates (CLAIM-996,
+    CLAIM-1424, TERM-158) from the view; their dependants are in those
+    lines.
+- **Stored work and availability (34).**
+  - *Keep, and add readiness*: CLAIM-296 (deployability is a relation, not
+    a property) and QUESTION-101 (when availability depends on the
+    organization of an agent–environment system rather than on what any one
+    member knows). They ask this line's question of a capacity. TERM-055
+    stays, as before.
+  - *Add the line, drop this one*: CLAIM-311, CLAIM-312 and CASE-085 to
+    readiness; CLAIM-647, CASE-094, CASE-234, CASE-235, ARG-079 and the
+    replication questions QUESTION-114, QUESTION-187, QUESTION-194,
+    QUESTION-224, QUESTION-227, QUESTION-230, QUESTION-235, QUESTION-238,
+    QUESTION-338, QUESTION-340, QUESTION-347, QUESTION-352 to
+    nucleating-argument, where the cost model is (CASE-326, QUESTION-095);
+    QUESTION-349 (mixtures of experts) to learned-structure. None carries
+    another line.
+  - *Drop this line* (9): CLAIM-307, CLAIM-891, CLAIM-892, CLAIM-1114,
+    CASE-326, LEAD-108, LEAD-154, LEAD-186, QUESTION-095. Caching, search
+    and the cost of stored work. Each keeps readiness, nucleating-argument,
+    realizability or formal-apparatus.
+  - *Leave*: CLAIM-306 (Superseded) and ARG-080 (Rejected).
+- **Governed records (26).**
+  - *Keep*: CLAIM-1390 (alignment distributed across a governed
+    organization), CLAIM-668 and ARG-097 (a shared record shows the
+    collective's standing, not what members believe), QUESTION-457 and
+    CASE-348 (a collective improving how it improves itself, the second
+    half of QUESTION-041). CLAIM-1159 and LEAD-221 stay, as before.
+  - *Drop this line* (21): QUESTION-459, QUESTION-519, CLAIM-649,
+    CLAIM-651, CLAIM-928, CLAIM-1049, CASE-238 to CASE-240, CASE-242,
+    CASE-243, CASE-252, CASE-254, CASE-255, CASE-421, LEAD-021, LEAD-058,
+    LEAD-140, LEAD-155, LEAD-177, LEAD-316. Diagnosis by probes, sensors
+    and absent responses, and what the record does for its keepers. Each
+    keeps record-as-apparatus, organizational-normativity or
+    pragmatic-transport.
+- **Perspective, not agency (21).**
+  - *Keep, and add organization-of-perspective*: QUESTION-259 (how
+    populations of processes generate organizational perspectives, the
+    successor to QUESTION-090) and LEAD-087 (perspective without collective
+    agency, which bears on QUESTION-009). CLAIM-418 and QUESTION-260 stay
+    as the bridge.
+  - *Add the line, drop this one* (16): QUESTION-257, QUESTION-262,
+    CLAIM-416, CLAIM-421, CLAIM-430, CLAIM-454, CASE-130, CASE-139,
+    CASE-143, CASE-146 to CASE-148, LEAD-113, LEAD-120, LEAD-236, ARG-044
+    to organization-of-perspective, which has held this scope since
+    ADR-146. How a perspective is held, lost and changed by contact. None
+    carries another line.
+  - *Drop this line*: CASE-133, CASE-137, TERM-121; each keeps
+    organization-of-perspective.
+- **Will-organization's internals (18).**
+  - *Keep*: CLAIM-1396 (an organization's apparent objective has four
+    sources, from specification to what governs allocation): the whole's
+    operative direction.
+  - *Add the line, drop this one*: LEAD-088 to will-organization.
+  - *Drop this line* (16): QUESTION-088, QUESTION-308, QUESTION-313,
+    QUESTION-314, QUESTION-372, QUESTION-488, QUESTION-504, CLAIM-1122,
+    CLAIM-1191, CASE-250, CASE-419, CASE-427, LEAD-029, LEAD-217, LEAD-224,
+    ARG-241. Habit, implementation intentions, adaptive interfaces: what
+    organizes an agent's efficacy. Each keeps will-organization.
+- **Extended self and inherited trauma (16).** None carries another line,
+  so nothing here can be dropped outright.
+  - *Keep, and add flourishing-and-meaning*: QUESTION-300, QUESTION-301,
+    CLAIM-491, CLAIM-492, CLAIM-494, CASE-323, ARG-076, LEAD-062. The
+    owner's thesis that collectivism is self-interest on a self extended to
+    include others and groups is about where a whole's boundary falls
+    relative to a member, and the old account integrated it; it is also
+    about motivation.
+  - *Add the line, drop this one*: QUESTION-299 (what the living owe far
+    future people) to flourishing-and-meaning.
+  - *Leave* (7): QUESTION-297, CLAIM-644, CLAIM-1017, CLAIM-1103,
+    CLAIM-1182, ARG-229, LEAD-156. How trauma reaches descendants is not
+    about organized wholes, but no line in the vocabulary holds it, and
+    dropping this line would leave them with none. A line for it is the
+    owner's decision.
+- **Memes (15).**
+  - *Keep*: QUESTION-539 and CLAIM-1275 (how transmissible structures take
+    part in forming and keeping the organizations that carry them).
+    CLAIM-1307 stays, as before.
+  - *Drop this line* (12): TERM-172, CLAIM-1214, CLAIM-1218, CLAIM-1227,
+    CLAIM-1230, CLAIM-1278, CLAIM-1285, CLAIM-1339, CLAIM-1507, LEAD-260,
+    LEAD-264, LEAD-271. What a meme is and how it spreads. Each keeps
+    pragmatic-transport or transient-support. This removes two promotion
+    candidates (TERM-172, CLAIM-1218).
+  - *Leave*: ARG-248, Rejected.
+- **Laws and field structures (14).**
+  - *Add the line, drop this one*: QUESTION-450 to pragmatic-transport,
+    where its four answers are; QUESTION-469, CLAIM-694, CASE-266 and
+    ARG-111 to transient-support. None carries another line.
+  - *Drop this line* (9): QUESTION-490, CLAIM-606, CLAIM-1037, CLAIM-1094,
+    CLAIM-1105, CLAIM-1161, CASE-269, LEAD-055, LEAD-195. Symmetries,
+    solitons and defects: individuation in physics, not organized wholes.
+    Each keeps transient-support, pragmatic-transport, realizability or
+    formal-apparatus.
+- **Self-correction (13).**
+  - *Keep*: CLAIM-1561 (suppressing what members say can end in the
+    organization losing what it can know) and LEAD-331, its test. CLAIM-403,
+    CLAIM-523 and CLAIM-1559 stay, as before.
+  - *Add the line, drop this one*: QUESTION-322 (Fricker's statement of
+    testimonial injustice) to self-correction.
+  - *Drop this line* (10): CLAIM-406, CLAIM-1544 to CLAIM-1546, CLAIM-1550,
+    CLAIM-1553, CLAIM-1556, CLAIM-1571, CASE-132, LEAD-330. Psychological
+    safety, reporting and testimonial injustice. Each keeps self-correction
+    or record-as-apparatus.
+- **Formal lemmas (13).**
+  - *Keep*: CLAIM-164 (a spectral gap picks out a cluster as an object;
+    CLAIM-157, the line's answer to QUESTION-035, rests on it) and
+    CLAIM-1046 (probe partitions are not the lattice of decompositions):
+    both say where a system's parts fall.
+  - *Drop this line* (11): CLAIM-618, CLAIM-634, CLAIM-935, CLAIM-999,
+    CLAIM-1095, CLAIM-1145, CLAIM-1186, CLAIM-1281, CLAIM-1333, ARG-061,
+    QUESTION-438. Synchronization, compatibility and attribution lemmas.
+    Each keeps formal-apparatus; CLAIM-1058 and CLAIM-1055 still reach
+    CLAIM-1145 and CLAIM-1186 by `rests_on`.
+- **Technology and the good life (10).**
+  - *Add the line, drop this one*: ARG-104, ARG-107, QUESTION-451, LEAD-127
+    to flourishing-and-meaning. None carries another line.
+  - *Drop this line* (6): CLAIM-674, CLAIM-677, CLAIM-1373, CLAIM-1382,
+    ARG-108, QUESTION-369. Needs, preference and compulsory technology. Each
+    keeps flourishing-and-meaning.
+- **Conversation and delusion (7).**
+  - *Keep*: QUESTION-548, CLAIM-1419 (a sycophantic dyad makes the user's
+    frame its attractor), CLAIM-1383 (the culture's narratives as the
+    dyad's attractor) and DISTINCTION-005 (three sources of a co-created
+    delusion's themes). A user and a model in long conversation are a
+    combined form, and where its course comes from is this line's question.
+  - *Link*: `CLAIM-1419 bears_on QUESTION-033`.
+  - *Drop this line*: CLAIM-1391, CLAIM-1402, CLAIM-1434. A delusion
+    outlasting its conversation, a persona as meme, what the user lacks:
+    about the belief, not the dyad. Each keeps pragmatic-transport.
+- **Strays (6).**
+  - *Keep*: CLAIM-1378 (a collective can want a transition and lack the
+    readiness for it).
+  - *Add the line, drop this one*: QUESTION-452 to realizability.
+  - *Drop this line*: QUESTION-030, QUESTION-439 and CASE-222 (keep
+    pragmatic-transport); QUESTION-497 (keeps learned-structure).
 - **Affect at a level: not black sheep.** CLAIM-1467, CLAIM-1471 and
   their neighbours (CLAIM-1464, CLAIM-1466, CLAIM-1470, CLAIM-1473,
   CLAIM-1474, CLAIM-1511, QUESTION-553, TERM-192, TERM-209) ask this
-  line's question of affect. Proposal: keep both lines, organizational-affect
-  first; link `CLAIM-1467 complements CLAIM-030`.
-- **Retired members (17).** CLAIM-110, CLAIM-173, CLAIM-278,
-  CLAIM-306, CLAIM-427, CLAIM-473, CLAIM-1219, TERM-053, CASE-007,
-  CASE-028 and seven Rejected ARGs (ARG-042, ARG-047, ARG-052, ARG-068,
-  ARG-080, ARG-125, ARG-248); four also appear in groups above. Leave:
-  retired by status. The view should list them apart.
+  line's question of affect. Keep both lines; link `CLAIM-1467
+  complements CLAIM-030`.
+- **Retired members (17).** CLAIM-110, CLAIM-173, CLAIM-278, CLAIM-306,
+  CLAIM-427, CLAIM-473, CLAIM-1219, TERM-053, CASE-007, CASE-028 and seven
+  Rejected ARGs (ARG-042, ARG-047, ARG-052, ARG-068, ARG-080, ARG-125,
+  ARG-248); four also appear in groups above. Leave: retired by status.
+  The view should list them apart.
 - **Unlinked, but in the story.** QUESTION-464 (which purposes a
   divergence is measured against): link `CLAIM-030 bears_on
   QUESTION-464`. TERM-080 (collective intention): cite it in CLAIM-030,
@@ -458,7 +545,9 @@ distributed-agency and keep the rest. Groups, largest first:
 (standing, warrant, role, rest count, relations, other lines).
 Statements or definitions read for about 120; hold notes ("what holds
 it back") read for 9; bodies read in part for 3 (CLAIM-030, CLAIM-045,
-CLAIM-474). No SYNTHESIS was opened.
+CLAIM-474). No SYNTHESIS was opened. Recheck of 2026-12-02: every member
+the black-sheep section proposed to move was taken again, each by its line
+in the view, with statements read for about 90 more.
 
 **Gaps for the record.**
 - The link between the authority strand and the correction strand.
@@ -479,12 +568,17 @@ CLAIM-474). No SYNTHESIS was opened.
 **For the owner.**
 - The candidate claim above, which is this summary's reading of how the
   strands meet.
-- Whether to keep the stored-work cluster whole as a new line, or split
-  it between readiness and nucleating-argument.
-- Whether the extended self is a line of its own, against the old
-  account, which integrated part of it.
-- Whether the user and model in QUESTION-548 count as a combined form,
-  which decides whether the delusion cluster stays.
+- The stored-work cluster is no longer put as a new line: under the
+  recheck CLAIM-296 and QUESTION-101 stay here with readiness added, and
+  the cost model and its replication questions move to
+  nucleating-argument.
+- Whether the extended self wants a line of its own; the recheck keeps it
+  here, with flourishing-and-meaning added, as the old account did.
+- A line for inherited trauma (QUESTION-297 and six others): no line in
+  the vocabulary holds it, so it is left here until the owner names one.
+- The recheck reads the user and model in QUESTION-548 as a combined
+  form and keeps the dyad's claims; if the owner does not, they drop to
+  pragmatic-transport.
 - Promotion of CLAIM-157, CLAIM-478 and TERM-166 at the next status
   review, and whether CLAIM-963 lifts CLAIM-170's hold.
 
@@ -503,8 +597,35 @@ drafting).
   Proposed, in the assistant's voice, as that draft leaned: a note on
   QUESTION-093 that QUESTION-460 holds the matter, or a QUESTION
   refining QUESTION-093. Credit: the polished draft's notes.
-- Disagreement: it counted the selflessness group (CLAIM-491, CLAIM-492,
-  QUESTION-300) among the account's components; this summary proposes
-  moving it (see "Extended self" above).
+- Disagreement, withdrawn at the recheck: it counted the selflessness
+  group (CLAIM-491, CLAIM-492, QUESTION-300) among the account's
+  components. The first pass proposed moving it; the recheck keeps it,
+  adding flourishing-and-meaning (see "Extended self" above).
 - Its other gap, the account's lag, no longer applies under
   ADR-tmprvith.
+
+**Recheck** (2026-12-02, ADR-tmprvith v3: is the member about the line's
+subject, by its blurb and questions; lines are many-valued).
+- Proposals before: 368 members in fifteen groups, nearly all "drop
+  distributed-agency" or "re-line"; besides them, 13 further retired
+  members (leave), the affect group (11, keep, one link) and three links
+  for unlinked members. Those three outer items are unchanged.
+- After, for the 368: keep 34; keep and add a line 20; add the line they
+  lack and drop this one 63; drop this line 240; leave 11 (four retired,
+  seven on inherited trauma); merge or retire 0. One link added
+  (`CLAIM-1419 bears_on QUESTION-033`), five in all.
+- The first pass had proposed moving 90 members that carry no other line,
+  most in the stored-work, perspective, extended-self and remedy groups;
+  each now gets a line added, or is kept or left.
+- Drops that remain, by reason: remedies and blame (54), normative
+  judgment on what is owed, kept in organizational-normativity,
+  dependence-and-domination or rightful-power; curation (36), feed
+  mechanics, revenue design and displaced review; inquiry (46), about
+  inquiry, not wholes; stored work (9), caching and its cost model;
+  governed records (21), diagnosis and what the record does for its
+  keepers; perspective (3); will-organization (16), an agent's efficacy;
+  memes (12); field structures (9), individuation in physics; self-correction
+  (10), psychological safety and reporting; formal lemmas (11); technology
+  and the good life (6); the delusion's persistence (3); strays (4). Each
+  keeps a line it already carries.
+- No member would be left with no line.
