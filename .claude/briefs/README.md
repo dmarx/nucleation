@@ -51,6 +51,7 @@ used:
 | `black-sheep-recheck.md` | current | re-checking a summary's black-sheep section under the corrected test |
 | `cross-line-compile.md` | current | compiling a set of summaries' membership and link proposals into one table for the owner |
 | `exec-promote.md` | current | promoting a workshop summary to an EXEC entry, refreshed against the current view |
+| `manuscript-outline.md` | current | drafting a manuscript's outline for the owner to workshop before any prose (write-manuscript step 2a) |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
 The reader's brief for a single work stays in the read-and-file skill,
