@@ -214,3 +214,17 @@ In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07;
 <!-- inactive-ok-block: CLAIM-1038 CLAIM-1034 — Proposed, new; the claim that cites this one and the owner's thesis it develops -->
 
 A60 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this claim for why diversity tracks an ecosystem's richness: "niche differentiation matters because it can relieve structural frustration ... The achievement is not simply more types coexisting. It is a change in the organization of possibilities that permits those types to remain viable together." The use is faithful: differentiation counts as an enlargement of what constituents can jointly realize, not as reduced competition or more coexisting types. [CLAIM-1038](CLAIM-1038.md), which develops the owner's U31 thesis ([CLAIM-1034](CLAIM-1034.md)), rests on this claim. No status changes. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A32 §5
+
+A32 §5 cites this claim, faithfully, for how a producer with a portfolio of
+incompatible demands develops: "Specialization can expand the compatibility
+complex of the original demands by changing the organization through which
+they are realized." It pairs it with CLAIM-1121 against relief by mere
+restriction. The application is new: the constituents whose frustration
+differentiation relieves are a producer's consumers, and the
+differentiated roles are functions inside the producer (scheduling,
+assurance, adjudication), not niches among the constituents.
+CLAIM-tmpyuzfp rests on this claim for that step. The note is the
+assistant's (Claude, in this session), reporting A's (ChatGPT's) text. No
+status change.

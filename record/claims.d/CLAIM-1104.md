@@ -114,3 +114,18 @@ constraint's adequacy is not indexed to the demands' timescales, and the
 claim's central clause has no work to do. What the claim adds is that
 demands differ in timescale, so that one constraint can be adequate to
 one and obstruct another. [CLAIM-1010](CLAIM-1010.md) shows this in a model.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A32 §7
+
+A32 §7 restates this claim without citing it: "The producer's acquired
+governance should not necessarily respond to every demand at the same
+rate", and "The governance problem is partly one of matching the response
+dynamics of constraints to the dynamics of the requirements they govern."
+It cites only CLAIM-1152's temporal filter, which is the model, not the
+thesis. A34 §9.3, the manuscript draft that followed, corrects this: "The
+general account of matching revisable constraints to the timescales of
+demands remains a proposed integration in CLAIM-1104", with CLAIM-1152 as
+"a concrete reason why such matching matters". That citation and its
+standing are right. The note is the
+assistant's (Claude, in this session), reporting A's (ChatGPT's) text. No
+status change.
