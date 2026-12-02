@@ -2,7 +2,7 @@
 ### Added
 
 - **A generated line view as the map of a line**, proposed in
-  ADR-tmprvith. For one line it shows:
+  [ADR-tmprvith](record/decisions.d/ADR-tmprvith.md). For one line it shows:
   - members and their standing;
   - open questions and the answers offered;
   - load-bearing members and promotion candidates;
@@ -20,4 +20,4 @@
   view alone. Both reconstructed the line's argument. On readiness, about
   70 of the line's 155 members turned out to tell other lines' stories.
   On transient-support, most unlinked members belonged and one did not
-  (CLAIM-671).
+  ([CLAIM-671](record/claims.d/CLAIM-671.md)).

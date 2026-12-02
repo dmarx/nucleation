@@ -40,9 +40,9 @@ summary: >-
 ## Context
 
 The record keeps a SYNTHESIS per line, or per part of one, stating the
-scope's argument and adding nothing (ADR-083, ADR-084, ADR-151). An
+scope's argument and adding nothing ([ADR-083](ADR-083.md), [ADR-084](ADR-084.md), [ADR-151](ADR-151.md)). An
 executive summary is the reading of one synthesis for a reader outside
-the record (ADR-156).
+the record ([ADR-156](ADR-156.md)).
 
 Polishing twenty-one summary drafts on 2026-12-02 found most accounts
 lagging their lines, some badly:
@@ -58,7 +58,7 @@ The owner asked how a line's synthesis differs from a query over the
 entries carrying the line. The membership and standing, the line's own
 accounts, coverage, what was filed since, load-bearing members and open
 questions are all derivable from frontmatter, and they are what drifts,
-as DP-002 predicts. The links stated only in prose, the arrangement of
+as [DP-002](../../docs/design-principles.md#dp-2) predicts. The links stated only in prose, the arrangement of
 the chains into an answer, and the absences that matter are not
 derivable.
 
@@ -78,7 +78,7 @@ opened an account, an earlier draft, or the other's work.
   a proposal: re-line it, link it, or leave it. Three gaps for the record
   surfaced:
   - no distinction between slack and reconfiguration slack;
-  - no claim that answers QUESTION-386;
+  - no claim that answers [QUESTION-386](../questions.d/QUESTION-386.md);
   - a finding held only in a note.
 - **Transient-support** (the sparsest line large enough to need a map:
   75% linked, 25 members unlinked). The writer reconstructed the argument
@@ -110,7 +110,7 @@ much of it is misfiled entries.
   - open questions, root questions first, with the answers offered;
   - load-bearing members, with their warrant;
   - promotion candidates: a Proposed entry five or more rest on,
-    ADR-156's threshold;
+    [ADR-156](ADR-156.md)'s threshold;
   - members derived but not yet adopted: Proposed with warrant
     demonstrated;
   - the readings the line argues from: THEORY, LIT and NOTE entries a
@@ -132,7 +132,7 @@ much of it is misfiled entries.
   It also flagged some members that belong. Membership is decided by
   reading.
 - **An executive summary is written from the view and the entries.** It
-  keeps ADR-156's sections and voice, and adds a section, "Black sheep".
+  keeps [ADR-156](ADR-156.md)'s sections and voice, and adds a section, "Black sheep".
   Each member that does not belong to the line's story gets what it is,
   why it does not fit, and a proposal:
   - re-line it, or add a line;
@@ -146,7 +146,7 @@ much of it is misfiled entries.
 - **A line no longer needs a synthesis.** An EXEC need not summarize a
   SYNTHESIS. Where a summary rests on a reading the relations do not
   carry, the reading goes in one of two places:
-  - a CLAIM, when it has content of its own (ADR-072);
+  - a CLAIM, when it has content of its own ([ADR-072](ADR-072.md));
   - a SYNTHESIS of that scope, when it organizes held components and
     needs a reviewable home.
 
@@ -155,10 +155,10 @@ much of it is misfiled entries.
 - **The existing syntheses are kept as they are.** The view lists them.
   Whether to retire, revise or set any Current is a separate decision.
 
-This amends ADR-156: `summarizes` becomes optional, and an EXEC may
-carry its line instead. It also amends ADR-083, ADR-078 and ADR-151 where
+This amends [ADR-156](ADR-156.md): `summarizes` becomes optional, and an EXEC may
+carry its line instead. It also amends [ADR-083](ADR-083.md), [ADR-078](ADR-078.md) and [ADR-151](ADR-151.md) where
 they require an account per line, a periodic coverage sweep, or a
-revision of each line an exchange advanced. ADR-078's two other arms,
+revision of each line an exchange advanced. [ADR-078](ADR-078.md)'s two other arms,
 claims that are accounts and integrations held in parts, are unchanged.
 
 ## Alternatives considered
@@ -170,7 +170,7 @@ claims that are accounts and integrations held in parts, are unchanged.
   revision. And nothing a reader of a summary needs came only from the
   accounts.
 - **Keep syntheses as argument-only accounts, accepted by a delete-a-step
-  check.** This was this decision's first draft, after CLAIM-1581. The
+  check.** This was this decision's first draft, after [CLAIM-1581](../claims.d/CLAIM-1581.md). The
   check does tell assembly from co-location. But the tests showed the
   argument recoverable from the relations and the entries without an
   account, so the check would guard an artifact the record does not
