@@ -93,7 +93,7 @@ for a new human hire). This claim joins them to the exchange's duty.
   two exchanges, "a pattern, not a measurement". Organizations of human
   members are not observed here at all.
 
-## Note, 2026-12-02: the complement CLAIM-tmpw406m
+## Note, 2026-12-02: the complement [CLAIM-tmpw406m](CLAIM-tmpw406m.md)
 
 Added `complements: CLAIM-tmpw406m` in the workshop integrating the
 exchange with the manuscript organizational-origins-of-misalignment. The

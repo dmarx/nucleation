@@ -42,7 +42,7 @@ summary: >-
   with the manuscript organizational-origins-of-misalignment, as the reply
   its Chapter 7a gives the reduction objection. A's own reply (A4 §8, A7
   §XV) concedes irreducibility and defends "a distinctive structure"; this
-  claim says what the structure is, by applying CLAIM-tmppwlf2's
+  claim says what the structure is, by applying [CLAIM-tmppwlf2](CLAIM-tmppwlf2.md)'s
   separation of an obligation's ground from its content to the objection.
   Filed under the dialectic regime; adopting it is the owner's call.
 ---
@@ -51,29 +51,29 @@ summary: >-
 
 ## The claim
 
-CLAIM-tmpzsow8 says the duty to keep grounds for successors is no duty of
+[CLAIM-tmpzsow8](CLAIM-tmpzsow8.md) says the duty to keep grounds for successors is no duty of
 its own: beneficence, nonmaleficence, honesty, diligence and professional
 responsibility already require adequate handover. A's reply concedes the
 conclusion and keeps "a distinctive structure" without saying what it is.
 
-CLAIM-tmppwlf2 separates the ground of an obligation from the
+[CLAIM-tmppwlf2](CLAIM-tmppwlf2.md) separates the ground of an obligation from the
 circumstances that fix its content. Applied here:
 
-- **Ground.** CLAIM-tmpxduwv derives the duty to the co-provider from a
+- **Ground.** [CLAIM-tmpxduwv](CLAIM-tmpxduwv.md) derives the duty to the co-provider from a
   duty to the common beneficiary. If that is the ground, the objection is
   right about it: the duty adds no new source of obligation.
 - **Content.** The familiar duties are stated by the effects of one's own
   conduct on those one serves. They say to do no harm and to be honest.
   They do not say which of one's reasons a later provider will need, or
   in what form. That is fixed by the receiver's position: what they will
-  meet, what success will have hidden from them (CLAIM-tmp90cjn), and what
-  they can attend to (CLAIM-tmp3j5li).
+  meet, what success will have hidden from them ([CLAIM-tmp90cjn](CLAIM-tmp90cjn.md)), and what
+  they can attend to ([CLAIM-tmp3j5li](CLAIM-tmp3j5li.md)).
 
 So the reduction holds for the ground and fails for the content. The
 wrongs that turn on content are not explained by the familiar duties
 alone. Two examples are keeping abundant reasons in a form no successor
-can use (CLAIM-tmp3j5li) and keeping a judgment needlessly hard to revise
-(CLAIM-tmp6kbdt).
+can use ([CLAIM-tmp3j5li](CLAIM-tmp3j5li.md)) and keeping a judgment needlessly hard to revise
+([CLAIM-tmp6kbdt](CLAIM-tmp6kbdt.md)).
 
 Handover standards are the objection's other resource. Where they exist,
 they fix content by what the receiver needs, the structure this claim
@@ -83,7 +83,7 @@ unaided, leave the content open.
 
 ## The test
 
-The variants in CASE-tmpoek7v that CLAIM-tmpzsow8 names as A's test bear
+The variants in [CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md) that [CLAIM-tmpzsow8](CLAIM-tmpzsow8.md) names as A's test bear
 on this claim too. One variant gives the facts without the rationale. An
 EMT who is honest and harms no one at the handover, and still fails the
 nurse there, fails on content.
@@ -91,7 +91,7 @@ nurse there, fails on content.
 ## What it does not say
 
 It does not say the content is fixed by the receiver alone. The agent's
-cost, and what the beneficiary is owed, still bound it (CLAIM-tmpxmp6r).
-It does not settle QUESTION-tmp6ki2l: if the ground is a joint commitment
+cost, and what the beneficiary is owed, still bound it ([CLAIM-tmpxmp6r](CLAIM-tmpxmp6r.md)).
+It does not settle [QUESTION-tmp6ki2l](../questions.d/QUESTION-tmp6ki2l.md): if the ground is a joint commitment
 or a practice rather than the beneficiary, the reduction may fail for the
 ground as well, and this claim would then concede less than it does.

@@ -58,22 +58,22 @@ summary: >-
 
 ## The claim
 
-DISTINCTION-tmpkvut6 separates three questions about a norm: how it
+[DISTINCTION-tmpkvut6](../distinctions.d/DISTINCTION-tmpkvut6.md) separates three questions about a norm: how it
 arose, whether it binds, and whether it is realized. A constraint's
 maintainers can always ask the third question of what is in front of them.
 Whether they can ask the second depends on whether its grounds were kept.
-Justificatory debt (TERM-tmpsff7q) is the state in which they were not.
+Justificatory debt ([TERM-tmpsff7q](../terms.d/TERM-tmpsff7q.md)) is the state in which they were not.
 
 In that state, two held mechanisms each produce an error, in opposite
 directions:
 
 - **Wrongly dropped.** A successful intervention hides the evidence of its
-  own necessity (CLAIM-tmp90cjn). The oxygen normalizes the saturation
-  that warranted it (CASE-tmpoek7v), and the added delay stops the failure
-  it was added for (CASE-tmp85mfw). A successor who sees only a realized
+  own necessity ([CLAIM-tmp90cjn](CLAIM-tmp90cjn.md)). The oxygen normalizes the saturation
+  that warranted it ([CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md)), and the added delay stops the failure
+  it was added for ([CASE-tmp85mfw](../cases.d/CASE-tmp85mfw.md)). A successor who sees only a realized
   constraint and no visible need removes a warranted one.
 - **Wrongly kept.** Reliance can stabilize a norm past the weakening of
-  the reasons that first supported it (CLAIM-1284). A maintainer who
+  the reasons that first supported it ([CLAIM-1284](CLAIM-1284.md)). A maintainer who
   cannot see those reasons cannot tell that they have weakened, and the
   reliance others have built makes keeping it the default.
 
@@ -85,13 +85,13 @@ does not remove the debt; it chooses which error the organization makes.
 
 Neither error needs a bad actor. Each decision can have been sound when
 made, and each maintainer can do their assigned part (the many-hands gap
-of CLAIM-tmp59mkr). This is an instance of the manuscript's thesis,
-CLAIM-tmpw406m: constraints accumulate (Chapter 3 of the outline), and
+of [CLAIM-tmp59mkr](CLAIM-tmp59mkr.md)). This is an instance of the manuscript's thesis,
+[CLAIM-tmpw406m](CLAIM-tmpw406m.md): constraints accumulate (Chapter 3 of the outline), and
 when they accumulate faster than their grounds are kept, the organization
 loses the ability to tell which of its constraints still serve those it
 affects. Nothing in the mechanism involves AI. An AI collaborator that
 keeps no memory across sessions meets the condition at every session
-(CLAIM-tmpp1z8l), which makes it visible, not new.
+([CLAIM-tmpp1z8l](CLAIM-tmpp1z8l.md)), which makes it visible, not new.
 
 ## What it does not say
 
@@ -103,8 +103,8 @@ costly to remove.
 
 It does not say the errors are equally likely. That is an empirical
 question about defaults and about which constraints hide their need;
-LEAD-tmp9c45a and LEAD-tmphp5nw would bear on it.
+[LEAD-tmp9c45a](../leads.d/LEAD-tmp9c45a.md) and [LEAD-tmphp5nw](../leads.d/LEAD-tmphp5nw.md) would bear on it.
 
 It does not say keeping grounds is always worth its cost. That comparison
-is CLAIM-tmpxmp6r's, and it complements this claim: this claim says
+is [CLAIM-tmpxmp6r](CLAIM-tmpxmp6r.md)'s, and it complements this claim: this claim says
 what the debt costs, and that one asks who bears it.

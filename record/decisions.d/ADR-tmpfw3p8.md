@@ -78,8 +78,8 @@ Reading the result, the owner said:
 - Relations to held entries: at the owner's further direction the same
   day ("go ahead and add any relations that are merited. don't remove
   existing relations"), the expected readings now corroborate the held
-  claims they bear on (CLAIM-678, CLAIM-681, CLAIM-682, CLAIM-722,
-  CLAIM-727, CLAIM-739, CLAIM-743, CLAIM-1198), THEORY-1844 extends the
+  claims they bear on ([CLAIM-678](../claims.d/CLAIM-678.md), [CLAIM-681](../claims.d/CLAIM-681.md), [CLAIM-682](../claims.d/CLAIM-682.md), [CLAIM-722](../claims.d/CLAIM-722.md),
+  [CLAIM-727](../claims.d/CLAIM-727.md), [CLAIM-739](../claims.d/CLAIM-739.md), [CLAIM-743](../claims.d/CLAIM-743.md), [CLAIM-1198](../claims.d/CLAIM-1198.md)), [THEORY-1844](../theory.d/THEORY-1844.md) extends the
   Braverman reading, and the exchange's new claims and cases complement or
   illustrate the held entries their prose already named. No relation was
   removed.
