@@ -35,6 +35,7 @@ bears_on:
 - QUESTION-tmp6ki2l
 complements:
 - CLAIM-712
+- CLAIM-1357
 summary: >-
   A7 §XIII of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02) applies the problem of many hands to the
@@ -85,3 +86,12 @@ is not grounded in any one agent's conduct alone, and on [QUESTION-476](../quest
 since a blameless review that redistributes forward-looking responsibility
 is one way the gap is closed. [CLAIM-712](CLAIM-712.md) (traceability does not settle fair
 attribution) is the backward-looking neighbour.
+
+## Note, 2026-12-02: the complement [CLAIM-1357](CLAIM-1357.md)
+
+Added `complements: CLAIM-1357` in the workshop integrating the exchange
+with the manuscript organizational-origins-of-misalignment, where this
+claim joins Chapter 9's non-composition step. [CLAIM-1357](CLAIM-1357.md) says aligning each
+component does not align what they compose; this claim is the same shape
+for responsibility: each agent discharging their part does not discharge
+the whole's. The edge is the assistant's (Claude's).

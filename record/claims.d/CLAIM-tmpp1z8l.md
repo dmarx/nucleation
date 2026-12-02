@@ -36,6 +36,7 @@ bears_on:
 - QUESTION-037
 complements:
 - CLAIM-182
+- CLAIM-tmpw406m
 summary: >-
   The connection is the owner's, at U6 of the exchange "Philosophical
   Discourse on Care Transfer" (ChatGPT, 2026-12-02), and the phrase
@@ -91,3 +92,13 @@ for a new human hire). This claim joins them to the exchange's duty.
 - That latent dependence "becomes observable" is asserted. [CLAIM-177](CLAIM-177.md) is
   two exchanges, "a pattern, not a measurement". Organizations of human
   members are not observed here at all.
+
+## Note, 2026-12-02: the complement [CLAIM-tmpw406m](CLAIM-tmpw406m.md)
+
+Added `complements: CLAIM-tmpw406m` in the workshop integrating the
+exchange with the manuscript organizational-origins-of-misalignment. The
+owner's thesis there says alignment is an organizational problem that
+precedes AI; this claim says a memoryless collaborator surfaces, at every
+session, a dependence that human organizations already have and conceal.
+Each supports the other's reading of AI as a participant that makes an
+older problem visible. The edge is the assistant's (Claude's).

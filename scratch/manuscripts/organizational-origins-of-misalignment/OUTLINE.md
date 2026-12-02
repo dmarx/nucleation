@@ -16,7 +16,7 @@ Inquiry, Justice, and the Organization of Intelligent Systems* (A43's).
   (the assistant's suggestion after the owner's ruling of 2026-12-02, not
   anyone's ruling).
 
-**Version 6, 2026-12-02** (versions 1 to 5 the same day; see the log).
+**Version 7, 2026-12-02** (versions 1 to 6 the same day; see the log).
 Seeded from ChatGPT's A43 of the exchange "Propose Executive Summaries"
 (`motivating/A43-outline.md`, verbatim), as audited in the curation entry
 of 2026-12-02 03:28:15. v3 takes in eleven audits (`audit/`) of ChatGPT's
@@ -42,6 +42,15 @@ Every code of the filing cited below was opened in those trees. §6b is now
 a status table, and §6c collects the proposals the filing's notes leave
 waiting on the owner.
 
+**v7, after PR #930.** The exchange "Philosophical Discourse on Care
+Transfer" (ChatGPT, 2026-12-02) was filed in PR #930: justificatory
+stewardship, with about 45 entries. v7 places them. It adds Chapter 7a,
+numbered so that nothing else moves until the owner rules (§7, question
+2), and pointers in Chapters 1, 3, 5, 6, 7, 9 to 13, 15 and 16. Two
+claims of the assistant's and three edges were filed in this outline's
+pull request (#931) where the placing found gaps (§6b, v7). Every code
+cited was opened in the tree at commit 5aef88d0e (staging after #930).
+
 **For the owner to workshop before drafting** (ADR-tmp5zynh;
 write-manuscript step 2a). No prose is drafted until the owner's go.
 
@@ -56,7 +65,13 @@ write-manuscript step 2a). No prose is drafted until the owner's go.
 - **[D]**, **[U]**, **[Uf]**: a work Deferred, Unavailable or Unfetched
   (registered, not read).
 - **#928**, **#929**: filed or registered on 2026-12-02 in that pull
-  request, under a temporary code (v5). Fn after a code is its item in
+  request, under a temporary code (v5).
+- **#930**: filed from the exchange "Philosophical Discourse on Care
+  Transfer" in that pull request (v7). **#931**: filed in this outline's
+  pull request.
+- **expected reading**: a THEORY filed from prior knowledge of a work the
+  record has not read, Proposed; under ADR-tmpfw3p8 [P] what rests on it
+  carries that standing (v7). Fn after a code is its item in
   §6b's status table.
 - **not filed (Fn)**: an item the filing declined, with the reason (§6b).
 - A role is named where it is not `thesis`: counter, supposed,
@@ -71,6 +86,8 @@ Voices are named where they matter:
   edited U23;
 - **ChatGPT (ACB)**: A of the exchange "Alignment consequences
   brainstorm", 2026-11-26;
+- **ChatGPT (CT)**: A of the exchange "Philosophical Discourse on Care
+  Transfer", 2026-12-02 (v7);
 - **ChatGPT (DH)**, **(HPF)**, **(MCS)**: A of "Assess Depp Heard Abuse",
   "Hyper Palatable Foods Explained" and "Memes, Contracts, and Systemic
   Normativity";
@@ -359,6 +376,13 @@ the misframing in the problem as framed here (the owner's ruling of
      organization consumes: CLAIM-tmphcpw2 [P, ChatGPT (sketch); #928,
      F22], on CLAIM-tmp5k0lc and CLAIM-1390, tied to the owner's
      producer–consumer frame of U14.
+   - Older than AI, and surfaced by it (v7). The oxygen at the ER
+     handover, CASE-tmpoek7v [P, **owner**; #930], with CLAIM-tmpqbucw [P,
+     **owner**], is the problem with no model in it. The perpetual
+     newcomer, CLAIM-tmpp1z8l [P, the phrase the **owner**'s; #930], is
+     the same dependence met at every session by a collaborator that keeps
+     no memory; since v7 it complements CLAIM-tmpw406m. Chapter 7a carries
+     both.
 6. **Where the discourse already reaches the organization.** Told as
    research that meets the organizational problem, not as concessions:
    - THEORY-2322 [P], from LIT-3294 (Denison et al., read in NOTE-2423);
@@ -611,6 +635,10 @@ act.
    - Revisable constraints matched to demand timescales: CLAIM-1104 [P].
    - The operational frontier can grow while the developmental frontier
      shrinks: CLAIM-754's body.
+   - What persists without its grounds (v7): a constraint kept after its
+     reasons are lost can be wrongly dropped or wrongly kept,
+     CLAIM-tmpltweh [P, Claude; #931], the descriptive root of Chapter 7a
+     and of Chapter 13 step 3.
 6. **Composition, time scales and levels** (expanded).
    - Levels have a temporal facet: CLAIM-331 [A, **owner**].
    - Rate differences make structure: CLAIM-478 [P, **owner**, U12], told
@@ -823,6 +851,9 @@ up.
    - Operational standing: TERM-174 [P].
 3. **Implicit contracts and reliance.** CLAIM-1210 [P, **owner**, U16];
    CLAIM-1284 [P].
+   - Undocumented workarounds assign duties without notice:
+     CLAIM-tmpkb1yi [P, ChatGPT (CT); #930], an implicit contract no party
+     agreed to (v7).
 4. **Invoking a relationship can change it.** CLAIM-1319 [P, ChatGPT
    (MCS)]. Three kinds of relational uncertainty: CLAIM-1243 [P, ChatGPT
    (MCS)]. Constitutive indeterminacy: CLAIM-tmp20lmg [P, ChatGPT (sketch);
@@ -842,6 +873,10 @@ up.
    2026-12-02 (#928, F50), for Chapter 13. It leaves open who holds that
    control; a claim that it belongs in part with the user would be a new
    entry, waiting on the owner (§6c, W11).
+   - Transferring an artifact need not transfer its governability:
+     CLAIM-tmpdoodk [P, ChatGPT (CT); #930], on CLAIM-678 and CLAIM-727,
+     grounded on Perzanowski (THEORY-tmp6r63b [P, expected reading]).
+     Residual control survives a sale (v7).
 6. **From operational to normative standing.** CLAIM-tmpd58qg [P-dem,
    ChatGPT (sketch)'s chain, Claude's derivation; #928, F48], on
    CLAIM-1210, CLAIM-1239 and CLAIM-1212, using TERM-174 and
@@ -925,6 +960,14 @@ against end states).
    - CLAIM-1326 [P]; CLAIM-1284 [P] with its note of 2026-11-24 (a norm
      outlasts its justification down to b ≈ −4.33), which answers the
      owner's objection CLAIM-1245 [P, owner, empirical] with CASE-422 [P].
+   - **Ground and content** (v7; #930). Dependence can fix what an
+     independently warranted duty requires without grounding it:
+     CLAIM-tmppwlf2 [P, ChatGPT (CT)], bearing on QUESTION-538. Its
+     counter, CLAIM-tmphb1qb [P, counter], says dependence that one is
+     well placed to meet grounds the duty by itself. This is an option
+     QUESTION-538's list lacks. It lets the text use reliance to shape a
+     duty without settling whether reliance grounds one. CASE-tmpr3enc
+     [P] (two engineers, one automates) bears on it.
 5. **Obligation, exit and exploited commitment** (new).
    - Obligation constrains exit; it is not a cost: CLAIM-1265 [P].
    - Manipulation can create a genuine obligation: CLAIM-703 [A].
@@ -932,6 +975,13 @@ against end states).
      nested-care case is organizational misalignment without AI.
    - Who structures a wrong answers for it too: CLAIM-708 [P].
    - The senses of responsibility: TERM-127 [P].
+   - Conscientious externalization can undermine its maker:
+     CLAIM-tmpxrinu [P, ChatGPT (CT); #930], on CLAIM-713 and CLAIM-690,
+     with Braverman (THEORY-tmp1ofkp [P, expected reading]). Control of
+     terms and exploited commitment carry the step, not CLAIM-1237's
+     erosion of the supplied party's capacity: ARG-tmphtt3f [P, Claude;
+     #930] corrects A's citation, so step 7 does not cite CLAIM-1237 for
+     this case (v7).
 6. **Dependence and capability trajectories** (A43's Result 4).
    - CLAIM-605 [A, dem], all three points: the deadline (threshold 0.2764,
      T* ≈ 3.10), a slow taper of substitutive support is worse than an
@@ -968,6 +1018,15 @@ against end states).
      to CLAIM-686 Claude's; #928, F52], on CLAIM-686, CLAIM-571 and
      CLAIM-560 [A, dem], grounding CASE-423 [P]. An alternative that cannot
      be reached within budget is no exit.
+   - Controlling access to inherited reasons can dominate:
+     CLAIM-tmpeb2tg [P, ChatGPT (CT); the link to TERM-124 Claude's;
+     #930], on Hardwig (THEORY-tmpwjmej [P, expected reading]) (v7).
+   - Repair kept open against repair monopolized, with harm matched:
+     CASE-tmp1hda7 [P; #930]. It illustrates CLAIM-690 and CLAIM-682,
+     and since v7 CLAIM-tmpw479y (step 3): identical records of operation,
+     different terms.
+   - A relationship can become more valuable as it becomes less
+     compulsory: CLAIM-tmpisu7w [P, ChatGPT (CT); #930] (v7).
 8. **Historical justice** (new). CLAIM-703 [A]; a breach can give leverage
    over its resolution, CLAIM-716 [A, on the owner's U25]; options are not
    a neutral baseline, CLAIM-747 [P].
@@ -979,7 +1038,8 @@ against end states).
 - **The chapter's claim** is filed: CLAIM-tmpzkgd2 (#928). It is
   Proposed, so the chapter states it as offered.
 - **Gap: reliance to standing.** Narrowed by Chapter 5 (CLAIM-tmpd58qg)
-  and run on CLAIM-671's conditional; QUESTION-538 stays open.
+  and run on CLAIM-671's conditional; QUESTION-538 stays open. v7: step
+  4's CLAIM-tmppwlf2 gives a route that needs no answer to it.
 - **Filed:** CLAIM-tmpzkgd2, CLAIM-tmpw479y, CLAIM-tmpx2k69,
   CLAIM-tmpap8r1, CLAIM-tmp0aeng, DISTINCTION-tmpkvut6; notes on
   CLAIM-1284, CLAIM-687 and CLAIM-690 (#928).
@@ -1045,6 +1105,14 @@ repair.
    Influence alone
    grounds no duty to answer: CLAIM-749 [A, counter]. Answerability is
    directed: CLAIM-739 [P, a model]; SYNTHESIS-103 [P].
+   - **Answerability to whom** (v7; #930). QUESTION-480 [O] asks when
+     and to whom justification is owed, and it now has a partial answer:
+     a duty to a common beneficiary can ground a duty to a co-provider,
+     CLAIM-tmpxduwv [P, ChatGPT (CT)], on CLAIM-tmpgpcni [P, Claude's
+     derivation]. Answerability can enable conduct as well as correct
+     violations: CLAIM-tmpbqq0r [P, ChatGPT (CT)], on CLAIM-624. Both open
+     Chapter 7a, which takes the horizontal case: answerability between
+     providers, not to an authority's subjects.
 4. **Objection needs six achievements together.** CLAIM-732 [P, ChatGPT
    (DH)] (0.9⁶ ≈ 0.53, the 0.9 the sketch's). Its "a reform that raises
    one stage's success can lower the whole" now has a constructed
@@ -1102,6 +1170,150 @@ CLAIM-705's ceiling with t* = 9.98; CLAIM-464 time-indexed. Appendix Q
 simulation, CLAIM-732, CLAIM-724's two-route example, CASE-287's hazard
 curve (86 → 63%), CLAIM-716's bargaining numbers ($15,000, $75,000;
 100/40/20/25/15/75).
+
+#### Chapter 7a. What co-providers owe one another: justificatory stewardship (new, v7)
+
+**Numbered 7a until the owner rules** (§7, question 2), so that no reference
+elsewhere moves. On the owner's go it becomes Chapter 8, and Chapters 8 to
+16 become 9 to 17.
+
+**Claim.** Service responsibility includes keeping the grounds others will
+need: CLAIM-tmpr75ah [P, ChatGPT (CT), A5 §10, generalizing the **owner**'s
+case; #930], on CLAIM-tmpxduwv, CLAIM-tmp90cjn and CLAIM-tmpgpcni, using
+TERM-tmpp0chc and TERM-tmpsff7q. Chapter 6 treats dependence on a
+provider, and Chapter 7 the answerability of an authority to those subject
+to it. This chapter takes the relation between providers of one service,
+none with authority over another. It argues that what each owes the others
+follows from what all of them owe the beneficiary.
+
+**Why here.** It is Chapter 3's accumulation of constraints seen from the
+normative side. A decision's reasons are stored work (CLAIM-761), and a
+constraint that outlives them can be wrongly dropped or wrongly kept
+(CLAIM-tmpltweh). The chapter needs Chapter 6's dependence and domination
+and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
+15 exhibits a record built to meet it.
+
+**Steps:**
+
+1. **The case** (the owner's). The oxygen at the ER handover:
+   CASE-tmpoek7v [P, **owner**]. Handing on an intervention, even a common
+   low-risk one, owes its justification to the successor and to the
+   patient: CLAIM-tmpqbucw [P, **owner**]. Its engineering analogues are
+   CASE-tmp85mfw [P] (the delay removed as unnecessary), CASE-tmpuj0wr [P]
+   (one timeout, three rationales) and CASE-tmp6j1kv [P] (the redundant
+   compensating component). The problem is organizational and older than
+   AI, and no model is in it.
+2. **Success hides its warrant.** CLAIM-tmp90cjn [P, ChatGPT (CT); the
+   failure it explains is the owner's U2], on CLAIM-518. By changing the
+   world, the acting agent becomes the holder of evidence that others can
+   no longer get. The consequence runs in both directions: CLAIM-tmpltweh
+   [P, Claude; #931], on CLAIM-tmp90cjn and CLAIM-1284. A maintainer who
+   has the constraint's realization and not its validity drops a warranted
+   constraint or keeps an unwarranted one, and which error they make
+   depends on their default.
+3. **From the beneficiary to the co-provider.**
+   - A duty to secure an end passes to the means another must use:
+     CLAIM-tmpgpcni [P, Claude's derivation], with ARG-tmptc1hw [P]. That
+     duty is owed to the beneficiary and discharged through the other.
+   - From it, a duty to the co-provider: CLAIM-tmpxduwv [P, ChatGPT (CT)].
+     It answers QUESTION-480 [O] in part, and it needs no authority,
+     shared intention or reliance as its ground.
+   - Rational belief rests on reasons others hold: Hardwig, THEORY-tmpwjmej
+     [P, expected reading].
+4. **Ground and content.** Dependence fixes what the duty requires, not
+   that it holds: CLAIM-tmppwlf2 [P]. The counter CLAIM-tmphb1qb [P] says
+   dependence that one is well placed to meet grounds the duty by itself.
+   What the duty rests on is QUESTION-tmp6ki2l [O]: shared plans, joint
+   commitment, the expectations a practice constitutes, or the
+   beneficiary. The text takes the beneficiary route as the chapter's own
+   and states the others as open.
+5. **The thesis and its vocabulary.** CLAIM-tmpr75ah. Its terms:
+   - justificatory stewardship, TERM-tmpp0chc;
+   - justificatory debt, TERM-tmpsff7q, with justificatory loss as its
+     limit;
+   - prospective answerability, TERM-tmp35ca9.
+
+   Enabling answerability is Chapter 7's second-order duty in its forward
+   form: CLAIM-tmpbqq0r [P], on CLAIM-624.
+6. **What the duty asks.**
+   - Usability, not volume: CLAIM-tmp3j5li [P].
+   - Do not make a judgment needlessly harder to revise: CLAIM-tmp6kbdt
+     [P], on CLAIM-464.
+   - Reconstruct truthfully: CLAIM-tmp8o4hl [P]. The minimal form is
+     CASE-tmprgul5 [P]: an instruction, its reason and the condition for
+     reconsidering it.
+   - The receiver and the institution are bound too: CLAIM-tmpgfqi6 [P].
+   - An undocumented workaround assigns duties without notice:
+     CLAIM-tmpkb1yi [P] (Chapter 5 step 3).
+7. **Objections.**
+   - **"It reduces to familiar duties"**: CLAIM-tmpzsow8 [P, counter; A's
+     objection to itself]. A's reply concedes that the duty is not
+     irreducible. The text's reply is CLAIM-tmpqxwkj [P, Claude; #931], on
+     CLAIM-tmppwlf2 and CLAIM-tmpxduwv. The reduction holds for the duty's
+     ground and fails for its content. The familiar duties are stated by
+     the effects of one's own conduct. What stewardship asks is fixed by
+     what the receiver will need.
+   - **"Delegated documentation discharges it"**: CLAIM-tmps6klo [P,
+     counter]. CLAIM-tmp59mkr partly concedes it: delegation is one way to
+     assign the responsibility, but delegating each agent's own part
+     leaves the gap open.
+   - **"It would sustain a wrongful service"**: CLAIM-tmpseu89 [P,
+     counter], with CASE-tmpenx6a [P] (family policing under a protective
+     mandate). The duty is defeasible and derives from the duty to the
+     beneficiary, so it fails where that duty fails.
+8. **The collective form.** The many-hands gap: CLAIM-tmp59mkr [P], on van
+   de Poel, Royakkers and Zwart (THEORY-tmp26qcs [P, expected reading]).
+   Since v7 it complements CLAIM-1357 (Chapter 9 step 1). The gap is
+   closed by assigning the responsibility, not by finding whom to blame:
+   QUESTION-476 [O].
+9. **Making oneself unnecessary.** TERM-tmp038mh; TERM-tmp98vx1.
+   - A provider can owe the reduction of its own indispensability:
+     CLAIM-tmpxq83q [P], with the SRE book (THEORY-tmpoynhf [P, expected
+     reading]). The matched pair is CASE-tmpr3enc [P].
+   - The inverse, reproducing one's own necessity: CLAIM-tmpmya0c [P]
+     (Chapter 10 step 3).
+   - The institution's side: CLAIM-tmpxrinu [P], with ARG-tmphtt3f [P,
+     Claude] (Chapter 6 step 5).
+   - Externalizing a capability does not settle whom it empowers:
+     CLAIM-tmpvayd6 [P], with Braverman (THEORY-tmp1ofkp [P, expected
+     reading]) and Cowan's appliances (CASE-tmpc5by1 [P]).
+   - Automation transfers execution, not judgment: CLAIM-tmpekjpm [P]
+     (Chapter 12 step 8).
+   - Value is not compulsion: CLAIM-tmpisu7w [P].
+   - The limit is care that cannot be exchanged: a transfer to a more
+     competent carer can lose a good that the relationship's history
+     constitutes, CLAIM-tmpav9bi [P].
+10. **Repair and enclosure.**
+    - Abstraction is not enclosure: CLAIM-tmp8s1ry [P], on CLAIM-761.
+    - Transferring an artifact need not transfer its governability:
+      CLAIM-tmpdoodk [P] (Chapter 5 step 5).
+    - Repair kept open against repair monopolized, with harm matched:
+      CASE-tmp1hda7 [P]. Since v7 it also illustrates CLAIM-tmpw479y
+      (Chapter 6 step 3).
+    - Positive repair obligations: CLAIM-tmpwycut [P]; TERM-tmph6ia5.
+    - Controlling access to inherited reasons can dominate:
+      CLAIM-tmpeb2tg [P] (Chapter 6 step 7).
+11. **Bridge to Part V.**
+    - The perpetual newcomer: CLAIM-tmpp1z8l [P; the phrase is the
+      **owner**'s] (Chapter 15 step 3).
+    - Accommodation across epistemic capacities: QUESTION-tmpt7u77 [O].
+    - Chapter 13 step 4 prices the duty.
+
+**What it needs:**
+- **The chapter's claim** is filed (#930). It is Proposed and in A's
+  wording, and adopting it is the owner's call.
+- **Its grounds are expected readings**: Hardwig, Braverman, Perzanowski,
+  van de Poel et al. and the SRE book. They are Proposed, and under
+  ADR-tmpfw3p8 [P] what rests on them carries that standing; the text says
+  so. Their works are the first to read for this chapter (§5).
+- **Leads**, left to the future (Chapter 16 step 5):
+  - LEAD-tmp9c45a [O]: do handover failures concentrate on interventions
+    that hide their indications? This would test step 2's mechanism.
+  - LEAD-tmphp5nw [O]: measure justificatory significance in a change
+    history (CLAIM-tmp39xfz, empirical and untested).
+  - LEAD-tmpa44ce [O]: automation that lowers the cost of justified trust.
+
+**Derivations.** None. The chapter's warrant is interpretive throughout.
 
 #### Chapter 8. Justice and the positive conception of alignment
 
@@ -1284,6 +1496,11 @@ selection and authority rather than from anyone's intent.
    Chapter 1 step 3, it needs a burden rising with what is realized (the
    F5 correction). A non-entailment (A58 Prop 7.4) is cited to CLAIM-060
    and CLAIM-760, not CLAIM-347.
+   - The same shape for responsibility (v7): each agent's discharging
+     their part does not discharge the whole's. This is the many-hands gap,
+     CLAIM-tmp59mkr [P, ChatGPT (CT); #930], on van de Poel, Royakkers and
+     Zwart (THEORY-tmp26qcs [P, expected reading]); since v7 it
+     complements CLAIM-1357.
 2. **Optimization jurisdiction.**
    - TERM-181 [P] and CLAIM-1400 [P], both ChatGPT (ACB); not
      operationalized (LEAD-318 [O]). The four domains of a criterion:
@@ -1375,6 +1592,10 @@ assurance is displaced.
      [P]. Curatorial capacity and its objective fail independently:
      CLAIM-1535 [P]. Correct artifacts do not make an adequate collection:
      CLAIM-1536 [P].
+   - Utilization rewards reproduced dependence: CLAIM-tmpmya0c [P,
+     ChatGPT (CT); #930], on CLAIM-445, generalizing CLAIM-1567 [P] from
+     regulation to service. A use measure counts the recurrence that
+     withheld prevention produces (v7).
 4. **Bounded evaluators and displaced assurance.**
    - CLAIM-266 [A, interpretive: "holds", not "establishes"]; CLAIM-1393
      [P, Claude], DISTINCTION-001 [P]. Its counters: false insight has no
@@ -1450,6 +1671,11 @@ with no signal falsified and no component failing its criterion.
       while D stays, so R = pD improves as correction fails, with no one
       suppressing anything. Its "apparent improvement in alignment" bears
       on Chapter 1.
+    - Justificatory debt is a burden displaced across time: leaving it
+      shifts epistemic labour onto successors and beneficiaries,
+      CLAIM-tmpxmp6r [P, ChatGPT (CT); the comparative clause Claude's;
+      #930], with ARG-tmpm2ss9 [P] (Grudin's capture disparity, by
+      analogy) (v7).
     - Overconsolidation: CLAIM-758 [P, **owner**, U22], CASE-294 [P,
       designed, not run].
 3. **Differential development** (new). CLAIM-tmpsegz4 [P, ChatGPT
@@ -1607,6 +1833,15 @@ gap asks for.
    - Support must preserve the capacities constitutive of standing:
      CLAIM-tmpap8r1 [P; #928, F19], effectively available, personally or
      through accountable alternatives.
+   - A provider can owe the reduction of its own indispensability:
+     CLAIM-tmpxq83q [P, ChatGPT (CT); #930], on CLAIM-tmpr75ah, CLAIM-761,
+     CLAIM-1288 and CLAIM-673, with the SRE book (THEORY-tmpoynhf [P,
+     expected reading]). Its bound is the institution's side,
+     CLAIM-tmpxrinu (Chapter 6 step 5), so that stewardship does not
+     undermine the steward (v7).
+   - Externalizing a capability does not settle whom it empowers:
+     CLAIM-tmpvayd6 [P; #930], on CLAIM-678. Stewardship can ground
+     positive repair obligations: CLAIM-tmpwycut [P; #930] (v7).
 6. **Temporal adequacy.**
    - CLAIM-1152 [A, dem]; CLAIM-1070 [P]; CLAIM-422 [A]; CLAIM-740 [A];
      CLAIM-1355 [P].
@@ -1628,6 +1863,11 @@ gap asks for.
    - CLAIM-1008 and CLAIM-1203 [A, dem] for deadlines.
    - Attention revenue selects against investigation: CLAIM-656 [P], R11's
      own entry.
+   - Keep the grounds others will need (v7; Chapter 7a). Justificatory
+     access is usability, not volume: CLAIM-tmp3j5li [P; #930]. Do not
+     make a judgment needlessly harder to revise: CLAIM-tmp6kbdt [P;
+     #930], on CLAIM-464. Whether CLAIM-1453's list gains this as R15
+     waits on the owner (§6c, W29).
 8. **Keep reserves for rare but decisive capacities** (R8, R9).
    - CLAIM-571, CLAIM-569, CLAIM-577, CLAIM-878, CLAIM-921, CLAIM-1099
      [counter], CLAIM-1180 [all A, dem]; CASE-315, CASE-412 [A];
@@ -1639,6 +1879,11 @@ gap asks for.
      matched performance: CASE-397 [A].
    - Holding against reaching uses CLAIM-571's 0.7/1.3, not the sketch's
      1/1/3.
+   - Automation transfers execution, not judgment: CLAIM-tmpekjpm [P,
+     ChatGPT (CT); #930], on CLAIM-558, with THEORY-1551. Making oneself
+     unnecessary in normal operation does not make the service robust to
+     one's absence, so R8's reserves include the judgment that automation
+     stops exercising (v7).
 9. **Selectively accumulate constraints and individuate obstructions.**
    CLAIM-761 [A]; CLAIM-tmpe9pqt [P]; CLAIM-tmp9xli3 [P]. Governance as
    an enabling constraint: CLAIM-tmp2lsj8 [P, ChatGPT (sketch); the
@@ -1651,6 +1896,10 @@ gap asks for.
 10. **Privacy, protected spheres and legitimate opacity** (new; R13).
     Observability is also a surface for domination: CLAIM-1251 [P,
     **owner**]. CLAIM-749 [A, counter]. CLAIM-1268 [P].
+    - Abstraction is not enclosure: CLAIM-tmp8s1ry [P, ChatGPT (CT);
+      #930], on CLAIM-761, bearing on QUESTION-526. Legitimate opacity
+      hides internals from ordinary use. Enclosure leaves no way to
+      recover them except the producer's discretion (v7).
 11. **Preserve reflexive governance** (R12).
     - CLAIM-424 [A]; CLAIM-1371 [P]; CLAIM-tmpv22i3 [P]; CLAIM-727 [A];
       CLAIM-1425 [P] (governed termination, beside CLAIM-1537).
@@ -1729,6 +1978,8 @@ case; the memory route comes first (ruled in v6).
    - NASA's lessons-learned system: a recorded correction is not a
      maintained one, CLAIM-422 [A], CASE-138 [A] (Challenger to Columbia;
      LIT-1378, GAO).
+   - The oxygen at the ER handover: CASE-tmpoek7v [P, **owner**; #930],
+     with CLAIM-tmpqbucw [P, **owner**] (v7; Chapter 7a step 1).
 2. **A theory of distinctions** (from-obstruction-to-reorganization §2,
    reproduced; §3b).
    - The apparatus: TERM-089 [A]. A distinction is relative to a target and
@@ -1748,6 +1999,11 @@ case; the memory route comes first (ruled in v6).
    factorization (CLAIM-350); CLAIM-tmp0eior [P, ChatGPT (PES)]. Judging
    relief needs a retained reference profile and a history of amendment:
    CLAIM-tmpscmr2 [P; #928, F13] (from Chapter 4).
+   - A successful intervention conceals the evidence of its own
+     necessity: CLAIM-tmp90cjn [P, ChatGPT (CT); #930], on CLAIM-518. So
+     lost grounds let a constraint be wrongly dropped or wrongly kept:
+     CLAIM-tmpltweh [P, Claude; #931], on CLAIM-tmp90cjn and CLAIM-1284.
+     This is the cost that step 4's economics prices (v7).
 4. **The economics of retained work** (new; the gap A62-A64 found, filled
    with held entries).
    - The filing rule: CLAIM-303 [A]; its counter CLAIM-308 [A, dem] (ratio
@@ -1782,6 +2038,11 @@ case; the memory route comes first (ruled in v6).
      It is the second route to CLAIM-tmpyignp, ARG-tmp5czyd [P, Claude's
      wording; #928], independent of CLAIM-535, sharing ARG-tmp19ven's
      unheld step 2.
+   - Justificatory debt: TERM-tmpsff7q [P; #930]. Technical and
+     justificatory significance are not correlated: CLAIM-tmp39xfz [P,
+     empirical, untested; #930]. A filing rule keyed to a change's
+     technical size therefore misses what successors will need;
+     LEAD-tmphp5nw [O] would measure it (v7).
 5. **Pragmatic transport, drift and anchoring** (from
    from-obstruction-to-reorganization §5, reproduced).
    - Iterated transmission converges on the transmitters: CLAIM-270 [A,
@@ -1794,6 +2055,9 @@ case; the memory route comes first (ruled in v6).
      personal memory).
    - Correction-safe condensation: CLAIM-1427 [P-dem], with LEAD-tmpbcwxl
      [O]; capability-preserving condensation, CLAIM-1455 [P, empirical].
+   - A later reconstruction told as the original reasoning conceals:
+     CLAIM-tmp8o4hl [P; #930], complementing CLAIM-250; CASE-tmpuj0wr [P]
+     (one timeout, three rationales) (v7).
 6. **Retention versus operationalization.** CLAIM-tmp3vjy0 [P, ChatGPT
    (PES)]. A43 §9.2's five functions and A62's descriptive, procedural and
    operative memory are views.
@@ -1875,6 +2139,15 @@ case; the memory route comes first (ruled in v6).
       CLAIM-tmpysdwx [P; #928, F57], on CLAIM-675 and CLAIM-673. All three
       ChatGPT (sketch)'s. Residual control over the schema: the note on
       CLAIM-728 (#928, F50; W11).
+    - Onboarding (v7; #930, all ChatGPT (CT)'s).
+      - Onboardability is a maintained capability of an organization:
+        CLAIM-tmpt2f8n [P].
+      - A capability an organization can reproduce is distinct from one it
+        realizes: CLAIM-tmptwlnl [P].
+      - Good stewardship reduces a newcomer's epistemic discontinuity and
+        keeps its perspectival one: CLAIM-tmpf7e1r [P].
+      - The duty of intelligibility binds the receiver and the institution
+        too: CLAIM-tmpgfqi6 [P].
 14. **A general framework, not a universal schema.**
     - CLAIM-tmpyignp [P, **owner**, U21], by ARG-tmp19ven [P] and
       ARG-tmp5czyd [P; #928]; incremental formalization, Shipman and
@@ -2078,6 +2351,13 @@ measured, and the apparatus also fails, as organizations do.
      #928, F43], the construction under Luria's rule of separate schemes
      where two kinds of claim must be able to disagree (CLAIM-1429's
      table). Version-relative fidelity: CLAIM-789 [P, counter].
+   - The perpetual newcomer (v7). The record's assistant keeps no memory
+     across sessions. It is the limiting case of a co-provider who must act
+     on others' earlier judgments: CLAIM-tmpp1z8l [P; the phrase the
+     **owner**'s, the wording ChatGPT (CT)'s; #930], on CLAIM-177 and
+     CLAIM-tmpxduwv. The record is justificatory stewardship built for that
+     collaborator. The exhibition shows the dependence at every session
+     rather than after years.
 4. **Four loops** [§9.5, §14]. Decision records (ADR-071, ADR-072 [A]);
    reviewing the argument (ADR-057, ADR-060, ADR-078, ADR-091 [A]);
    compiling norms (ADR-068, ADR-049, ADR-058, ADR-069, ADR-084 [A]);
@@ -2269,6 +2549,9 @@ its script (`delta_history.py`, in CLAIM-1451's note).
    - "the discourse already takes the institutional turn": CLAIM-tmpcl7fl
      [P, counter; #928, F67], against the motivation, its standing waiting
      on LEAD-tmpoobn7.
+   - "keeping grounds for successors is only diligence": CLAIM-tmpzsow8
+     [P, counter; #930], answered in Chapter 7a step 7 by CLAIM-tmpqxwkj
+     [P, Claude; #931] (v7).
 4. **What would defeat the thesis**, from CLAIM-tmpw406m's `defeated_if`,
    with an ablation generated from `rests_on`: which conclusion survives
    the loss of which premise (A73 §12's device, computed, not drawn).
@@ -2619,6 +2902,15 @@ owner's ruling of 2026-12-02 ("don't hesitate to repair missing edges as
 you identify them, especially as regards ensuring we appropriately credit
 claims to prior literature") has the lead repair the edges in §6c, and
 this plan assumes them.
+
+**Expected readings (v7).** Under ADR-tmpfw3p8 [P], a claim may ground on
+an expected reading, and the claim carries its Proposed standing. Chapter
+7a's grounds are five such readings: Hardwig (THEORY-tmpwjmej), Braverman
+(THEORY-tmp1ofkp), Perzanowski (THEORY-tmp6r63b), van de Poel, Royakkers
+and Zwart (THEORY-tmp26qcs) and the SRE book (THEORY-tmpoynhf). The walk
+marks them, and their works are the first to read for that chapter. The 31
+works registered in #929 have no reading of either kind. Filing expected
+readings for them waits on the owner (§6c, W30).
 
 **The walk:**
 1. take the cited claims, including those of the reproduced drafts (§3b);
@@ -3121,6 +3413,22 @@ memory schema belongs in part with the user, which waits on the owner
 (W11), and a DISTINCTION of collective against participant-indexed
 correctability, to be filed only if the draft leans on the split (W14).
 
+### 6b, v7. Filed while placing #930
+
+The placing found two gaps and three missing edges. Each is filed in #931
+under the dialectic regime, and each is Proposed:
+
+| | Entry | What | Where |
+|---|---|---|---|
+| V1 | CLAIM-tmpltweh [P, Claude] | Lost grounds let a constraint be wrongly dropped or wrongly kept. It joins CLAIM-tmp90cjn (wrongful discontinuation) and CLAIM-1284 (wrongful continuation) as two errors of one condition, justificatory debt read against DISTINCTION-tmpkvut6; an explanatory integration (ADR-075) | Ch 3 s5; Ch 7a s2; Ch 13 s3 |
+| V2 | CLAIM-tmpqxwkj [P, Claude] | Stewardship reduces to familiar duties in its ground, not in its content: CLAIM-tmppwlf2 applied to the reduction objection CLAIM-tmpzsow8, which it objects to; A's own reply conceded irreducibility without saying what remains | Ch 7a s7; Ch 16 s3 |
+| V3 | CASE-tmp1hda7 `illustrates` CLAIM-tmpw479y | The stipulation that B never withdraws makes the two records of operation identical | Ch 6 s3, s7 |
+| V4 | CLAIM-tmp59mkr `complements` CLAIM-1357 | Non-composition, for responsibility | Ch 9 s1 |
+| V5 | CLAIM-tmpp1z8l `complements` CLAIM-tmpw406m | The newcomer surfaces a dependence older than AI | Ch 1 s5; Ch 15 s3 |
+
+Membership: the two new claims carry the work. #930's entries do not yet,
+and under ADR-104 they join when the drafted text states or uses them.
+
 ### 6c. Corrections to the record
 
 For the lead to route; the outline edits no entry. Under the owner's
@@ -3211,6 +3519,8 @@ adopting each new entry of #928 is the owner's call, as each says.
 | W27 | LEAD-tmpxrd44 | Add a step between 3 and 4: mark each work reached as provenance or convergence | LEAD-tmpxrd44 (F66) | §5 step 4 |
 | W28 | LEAD-tmpoobn7 | Read the registered works, the central ones in each discourse first; CLAIM-tmpcl7fl's standing waits on the result | LEAD-tmpoobn7 (G3) | Ch 1 gap; Ch 16 s3 |
 
+| W29 | CLAIM-1453 | Add R15, "keep the grounds others will need" (CLAIM-tmpr75ah, CLAIM-tmp3j5li, CLAIM-tmp6kbdt), or fold it into R11; lean R15, since R11 is inquiry and R15 is handover between providers | Ch 7a (v7) | Ch 12 s7 |
+| W30 | the 31 LITs of #929 | File expected readings for them under ADR-tmpfw3p8 (brief `expected-readings` v2), so that the manuscript's claims can credit them now; lean yes, as a delegated pass | ADR-tmpfw3p8 (v7) | §5 |
 **README items** for the lead (the outline may not edit the README beyond
 its status line, Files table and one item): the edited U23 beside the
 verbatim one (A46-A48 8.9); the "Known problems" additions of A56-A71 8.6;
@@ -3232,6 +3542,17 @@ both discourses, and Chapter 9 split into Chapters 9 to 11.
    label change from "organizational-origins-of-misalignment" (a
    `luria.yaml` change, ADR-152's term)? Or one of the alternatives in the
    header?
+2. **Chapter 7a (v7).** Should #930's stewardship argument be its own
+   chapter in Part II, after rightful power, or distributed as steps? Lean:
+   **its own chapter**. It has its own thesis, premises, three objections
+   and cases, and it is the normative side of Chapter 3 and the ground of
+   Chapter 13's economics; distributed, its argument would not be visible
+   as one. On the go it becomes Chapter 8, and 8 to 16 become 9 to 17. The
+   alternative: steps 1 to 4 and 7 go to Chapter 7 step 3 (answerability
+   to whom), steps 5 and 6 to Chapter 12 step 7, steps 8 to 10 to
+   Chapters 6, 10 and 12 where the pointers already are, and step 11 to
+   Chapter 13. The pointers are written to serve either reading.
+
 Questions 2 and 3 of v5 are ruled in v6 (log): CLAIM-tmpf62fr refines
 TERM-162's harmony, and Chapter 13 takes the memory route first with the
 justice-first route as its close.
@@ -3354,3 +3675,16 @@ justice-first route as its close.
   - Question 1 carried no lean, so nothing changes: the working title
     stays A43's and the `works` label stays
     organizational-origins-of-misalignment. It remains open.
+- **v7, 2026-12-02.** The owner: "there's some new stuff on staging from
+  PR#930 that bears on the manuscript. poke around and workshop
+  integration with the manuscript."
+  - Chapter 7a, justificatory stewardship, added in Part II and numbered
+    so that nothing moves (§7, question 2, lean: its own chapter).
+  - Pointers to #930's entries added in Chapters 1, 3, 5, 6, 7, 9 to 13,
+    15 and 16.
+  - Filed in #931: CLAIM-tmpltweh and CLAIM-tmpqxwkj, and three edges
+    (§6b, v7).
+  - §5 marks the expected readings. §6c adds W29 (R15) and W30 (expected
+    readings for #929's works).
+  - ARG-tmphtt3f's correction is applied at Chapter 6 step 5: CLAIM-1237 is
+    not cited for the engineer's loss of bargaining power.
