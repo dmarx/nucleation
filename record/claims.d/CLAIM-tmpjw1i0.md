@@ -1,0 +1,93 @@
+---
+status: Proposed
+title: 'Distributing alignment differentiates the problem into separately governable relations rather than relocating it'
+statement: >-
+  That a governing apparatus can itself fail does not make distributing
+  alignment a relocation of the problem: distribution concedes that no
+  final mechanism needs no further investigation, and differentiates the
+  problem into relations that can be separately represented, investigated
+  and governed, so the absence of an infallible constitutional mechanism is
+  no reason to concentrate every governing function inside one optimizer
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that the differentiated functions cannot fail separately, so
+  that the apparatus has one failure as the single optimizer did (for
+  example, that every distributed check shares one disposition to check, in
+  CLAIM-1241's common mode, under every circumstance that calls for
+  correction); or a showing that concentrating the functions in one
+  optimizer leaves its failures no less detectable and correctable than
+  distributing them.
+tags:
+- society-and-governance
+- design-rationale
+- philosophy-of-technology
+date: '2026-12-02'
+line:
+- distributed-agency
+- rightful-power
+works:
+- organizational-origins-of-misalignment
+objects_to:
+- CLAIM-tmp6bim1
+rests_on:
+- CLAIM-025
+- CLAIM-1220
+summary: >-
+  A's reply, A71 §13.21.8 of the exchange "Branch · Branch · Propose
+  Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), to the
+  objection that distributed alignment only relocates the problem
+  (CLAIM-tmp6bim1). It rests on the record's finding that a regime, the
+  governance among regimes and the capacity to transform it fail
+  separately (CLAIM-025), and that unity of activity does not need unity of
+  authority (CLAIM-1220). CLAIM-1241's common-mode failure is its limit.
+  The wording is A's (ChatGPT, at A71 of the exchange "Branch · Branch ·
+  Propose Executive Summaries"); adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-1220 CLAIM-1241 CLAIM-1390 — Proposed; a premise, the limit, and the claim the objection is against -->
+
+# CLAIM-tmpjw1i0: Distributing alignment differentiates the problem into separately governable relations rather than relocating it
+
+## The claim
+
+A71 §13.21.8, the reply to its own objection (CLAIM-tmp6bim1):
+
+> The proposed account does not attempt to eliminate the problem through
+> relocation.
+>
+> It differentiates the problem into relationships that can become
+> separately represented, investigated and appropriately governed.
+>
+> Its central objective is to maintain the capacity for legitimate
+> correction across the developing organization.
+>
+> The absence of a final, infallible constitutional mechanism is not a
+> reason to concentrate every governing function inside one optimizer.
+
+## Why it holds
+
+- **Separate failure.** CLAIM-025 [A]: an operative regime, the governing
+  organization among regimes and the capacity to transform it persist or
+  fail separately. Where functions fail separately, one can detect or
+  correct another's failure. A single optimizer that holds them all has
+  one failure, and nothing outside it to notice.
+- **No unity of authority needed.** CLAIM-1220 [P]: coordinated activity
+  can be had "through differentiated jurisdictions and maintained
+  interfaces". So differentiating authority does not have to cost the
+  organization its unity.
+- The regress the objection presses is granted and limited. A64 §10.18.3,
+  in the same exchange, says higher-order inquiry "need not establish an
+  infinite regress", since the organization "can maintain differentiated
+  authorities, reciprocal constraints, public standards and appropriate
+  routes to external or collective reconsideration". CLAIM-1220's
+  differentiated jurisdictions are the record's version of that answer.
+
+## What it does not say
+
+It does not say distribution is enough. CLAIM-1241 [P] is its limit:
+formally independent checks fail together where a shared disposition
+governs whether they are used. Differentiation helps only as far as the
+dispositions to check are independent, which is the first clause of
+`defeated_if`. Nor does it say the apparatus is aligned. It says the
+problem has been made governable in parts, not solved.

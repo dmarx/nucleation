@@ -69,3 +69,39 @@ already supplies those steps, which would narrow the thesis from
 "myopic" to a matter of emphasis. Either way the walk gives the
 manuscript the provenance the owner asks for, which can be generated from
 the record rather than written by hand.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A85 §19
+
+A85 §19 (ChatGPT, 2026-12-01) draws a distinction the walk needs and
+does not yet make:
+
+> **Intellectual provenance and intellectual convergence are different
+> relationships.**
+>
+> A historical provenance claim requires evidence that a source actually
+> contributed to the development of the argument.
+>
+> A convergence claim requires evidence that another independently
+> developed argument addresses corresponding questions.
+
+It says of its own provenance table that "Some of the AI-specific papers
+in this table are newly identified interlocutors rather than sources from
+which Nucleation historically derived the relevant propositions."
+
+For this lead, in the assistant's reading (Claude, in this session):
+reaching a LIT by `rests_on`, `grounds` or an inbound `corroborates` does
+not by that show the work contributed. A THEORY that corroborates a claim
+filed earlier than the work was read is convergence. A claim whose summary
+or body names the work as where the idea came from, or that cites it in
+`grounds` at filing, is provenance. The walk would mark each LIT it reaches
+as one or the other, by comparing dates and what the body says. A route
+that reaches the same work both ways would be marked both. The
+alignment-side works A85 names are all convergence until shown otherwise,
+since none was on the record when the claims were filed. The literature
+survey of the alignment discourse is now its own lead, LEAD-tmpoobn7, so
+step 4 here need only sort what the walk reaches.
+
+Proposed change, waiting on the owner: add this as a step between steps 3
+and 4, "mark each work reached as provenance or convergence". The
+manuscript outline (v3, §5, step 4) already assumes it. No change of
+status, stage or steps is made here.
