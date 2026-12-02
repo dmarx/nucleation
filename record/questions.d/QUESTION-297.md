@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp8bttd
 title: "When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self?"
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -24,12 +24,22 @@ history:
     "checked by the filer: , found in recheck": the entry's own code was dropped when the reader's
     bullet was copied in. Found by the status review of 2026-11-18 beside
     the same repair to CLAIM-627. No change of content.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Carries the new line inherited-trauma first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    distributed-agency, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - psychopathology-and-treatment
 - social-identity
 - natural-sciences
 date: '2026-10-29'
-line: distributed-agency
+line:
+- inherited-trauma
+- distributed-agency
 summary: >-
   The owner's question of 2026-10-29, beside the legacy line: the past
   acting on later generations, where legacy is the living acting for them.

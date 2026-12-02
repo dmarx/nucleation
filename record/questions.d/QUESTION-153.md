@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpq3pd7
 title: 'Do the hyperbolic Betti-curve matches in odour space and in CA1 separate a hyperbolic metric from a flat sphere or a flat multiscale code, and do they replicate on other data?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -12,12 +12,22 @@ history:
     A link target had been spliced into the path of the promotion
     audit's decision files; the path is restored and written as code, as
     in QUESTION-156. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries the new line hyperbolic-codes first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    learned-structure, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - neuroscience
 - natural-sciences
 - mathematics
 date: '2026-10-19'
-line: learned-structure
+line:
+- hyperbolic-codes
+- learned-structure
 summary: >-
   The former promote_when clauses of [THEORY-191](../theory.d/THEORY-191.md) and [THEORY-192](../theory.d/THEORY-192.md), moved here
   unchanged when both were narrowed to what was measured and promoted

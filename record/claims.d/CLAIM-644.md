@@ -10,7 +10,7 @@ statement: >-
   designs now in use can: so which route inherited trauma travels by cannot
   now be settled in humans, and that no clean separation is achievable holds
   as a statement about present methods
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -22,11 +22,21 @@ defeated_if: >-
   make that separation with human data now obtainable. Further animal
   results, or further human associations without such a separation, do
   not defeat it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries the new line inherited-trauma first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    distributed-agency, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - psychopathology-and-treatment
 - natural-sciences
 date: '2026-11-11'
 line:
+- inherited-trauma
 - distributed-agency
 grounds:
 - THEORY-1618
