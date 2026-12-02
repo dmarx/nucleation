@@ -293,103 +293,144 @@ CLAIM-532. Northstar: CASE-023, CASE-003, CASE-036, CASE-325.
 
 ## Black sheep
 
-The line has 371 members. About eighty do not tell its story and are
-proposed to leave it, almost all to the line they already carry first;
-a few more are kept with a link. They fall into groups.
+The line has 371 members. The test is ADR-tmprvith's: a member is a black
+sheep only if it is not about the line's subject, what organizes practical
+efficacy in an agent and how that organization becomes precarious, judged
+by the blurb and the line's questions. The blurb hands normative judgment
+about organizations to organizational-normativity (ADR-089). A member that
+is also about another line's subject belongs on both. Twenty-three members
+are proposed to drop this line, each keeping at least one other; one needs
+a line added; eight need a link; four are left.
 
-- **Normative judgment and rights** (CLAIM-741, CASE-283, QUESTION-454,
-  CLAIM-738, CLAIM-733, TERM-179, TERM-174). Whether an arrangement
-  respects a right, who may decide for another's body, what blame
-  supplies, greedy agency. The blurb itself says normative judgment is
-  organizational-normativity's (ADR-089), which is their first line.
-  Proposal: drop will-organization from CLAIM-741, CASE-283,
-  QUESTION-454 and TERM-179. Keep CLAIM-738 (it complements CLAIM-523),
-  CLAIM-733 (it bears on QUESTION-071) and TERM-174 (the contracts
-  thread uses it).
-- **Rightful power and objection** (CLAIM-1220, CLAIM-1295, CLAIM-1313,
-  LEAD-280, CLAIM-732). The unitary-executive debate and the six
-  achievements of a protected objection. First line rightful-power; their
-  tie here is one complement or rests_on edge each. Proposal: drop
-  will-organization.
-- **Dependence** (CLAIM-744 with CASE-281, CLAIM-686, CLAIM-1554,
-  TERM-206). Delivery discretion, efficacy failures that dominate, a
-  whole fluent by exporting disfluency. First line
-  dependence-and-domination. Proposal: drop from CLAIM-744, CLAIM-686,
-  CLAIM-1554 and TERM-206. Keep CASE-281, which illustrates resolve
-  (CLAIM-344), and CLAIM-1442 (coercive control as a load on
-  self-governance), which rests on CLAIM-545.
-- **Records, evaluation and transport** (CLAIM-1323, CLAIM-1325,
-  CLAIM-1139, CLAIM-1200, ARG-237, LEAD-227, CLAIM-620, CLAIM-627,
-  CASE-230, ARG-057, CLAIM-1264, CLAIM-622, LEAD-251). Research
-  evaluation, governed records, concepts individuated by transmission,
-  memes carrying protocols. Their stories are scholarly-publishing,
-  record-as-apparatus and pragmatic-transport. Proposal: drop
-  will-organization; leave CLAIM-336 and CLAIM-888, which claim the
-  transport and will models are one, as the bridge.
-- **First Contact and the scroll interface** (CLAIM-787, CLAIM-1072,
-  CLAIM-1122, CLAIM-1191, CASE-419, ARG-240, LEAD-217, LEAD-224,
-  QUESTION-504). A shared-autonomy game and an adaptive scroll interface,
-  from an exchange the distributed-agency line maps. Proposal: re-line to
-  distributed-agency; keep CLAIM-788 here, which rests on CLAIM-532 (an
-  interface that learns a new channel is self-formation).
-- **Affect and pleasantness** (CLAIM-1487, CLAIM-1480, CLAIM-1489,
-  CLAIM-1493, CLAIM-1423, CLAIM-1547, CLAIM-441, CLAIM-447, CLAIM-872,
-  CLAIM-527, CASE-435, TERM-207, LEAD-054, LEAD-323, CLAIM-1469,
-  CLAIM-1233, LEAD-272). Pleasantness, value formation, self-compassion,
-  flow's affect, biases as one constraint. Organizational-affect's or
-  flourishing-and-meaning's. Proposal: drop will-organization. Keep the
-  members that make valence and capture a matter of authority: CLAIM-442,
-  CLAIM-484, CLAIM-1415, CLAIM-1459, CLAIM-1421, CLAIM-1353, CLAIM-1465,
-  CLAIM-1491, CLAIM-1490 and the addiction thread.
-- **Timescales and identity** (CLAIM-1104, CLAIM-1066, CLAIM-1135,
-  CLAIM-1144, CLAIM-1061, CLAIM-1070, CLAIM-1010, CLAIM-1051,
-  CLAIM-1082, CLAIM-1152, LEAD-219, CLAIM-423, CLAIM-769, LEAD-200).
-  Identity against adaptability, rate bounds, political timescales,
-  hyperbolic discounting from rate hierarchies. Realizability's story,
-  joined here by CLAIM-1104 resting on CLAIM-025. Proposal: leave
-  CLAIM-1104 and CLAIM-1070 here as the bridge (governance of an
-  organization's temporal response); drop will-organization from the
-  rest. CLAIM-769 bears on Ainslie's discounting; link it `complements
-  CLAIM-169` if the record reads it so, else drop.
-- **Distributed systems and contracts beyond the agent** (CLAIM-1345,
-  CLAIM-1267, CASE-427, ARG-241, CLAIM-1270, CLAIM-1396, CLAIM-616,
-  CASE-116, CASE-195, CASE-134, LEAD-276, LEAD-298, LEAD-252).
-  Pathologies of distributed computing, synchronization as a laboratory,
-  slow registers, four organizations crossing leverage and culture, a
-  commander handoff that illustrates the constructed owner. Their stories
-  are distributed-agency's or authenticity's, and LEAD-276, LEAD-298 and
-  LEAD-252 advance no member of this line. Proposal: drop
-  will-organization from these except CLAIM-1270; keep CLAIM-1293,
-  CLAIM-1239 and CLAIM-1270 (contracts between processes govern
-  deviation, and ordinary behaviour does not reveal them), which are the
-  line's precedence and jurisdiction relations at work between
-  processes.
-- **Parasites and origin** (CLAIM-660, CLAIM-661, CASE-244,
-  QUESTION-455, LEAD-138). Whether one organism imposes goals on another.
-  CLAIM-661 (origin does not settle self-governance) belongs to the "whose
-  will" part. Proposal: keep CLAIM-661, link it `bears_on QUESTION-071`;
-  drop will-organization from CLAIM-660, CASE-244, QUESTION-455 and
-  LEAD-138, which keep distributed-agency first.
-- **Strays with no relation**:
-  - CLAIM-1187 (the owner's ruling that the dynamical reading of wu-wei
-    takes precedence over the sinological). A ruling about the record's
-    sources, cited by four wu-wei claims. Proposal: leave; link
-    `complements CLAIM-541`.
-  - TERM-207 and TERM-208 (pleasantness, behavioural addiction), filed
-    2026-11-29 for the organizational-affect summary and cited by no
-    entry. Proposal: TERM-208 cited in CLAIM-1566 (`uses`); TERM-207
-    dropped from this line and cited in CLAIM-1487.
-  - CASE-014 (Microsoft, Deferred), the first framing's touchstone,
-    dropped from the drafts. Proposal: drop will-organization.
-- **Not black sheep, but loose**:
-  - The evidence-layer questions (about twenty, listed under "What is
-    open"), split from the promotion conditions of readings the line's
-    claims argue from. Leave; the view joins them through readings.
-  - QUESTION-467 (how much to observe before committing), which refines
-    CLAIM-535 and belongs with learning-and-inquiry as much as here.
-    Leave.
-  - LEAD-124 (skill decay), on readiness first, which advances CLAIM-422.
-    Leave.
+- **Normative judgment** (CLAIM-741, CASE-283, QUESTION-454). Whether an
+  arrangement respects a right, and what makes authority over another's
+  body legitimate. These judge arrangements; they say nothing about what
+  makes a regime effective, and the blurb excludes them by name.
+  Proposal: drop will-organization from all three. They keep
+  organizational-normativity (and CLAIM-741 rightful-power).
+- **Research evaluation** (CLAIM-1323, CLAIM-1325). What a record used to
+  evaluate research should make legible. Their subject is evaluation, not
+  an agent's efficacy. Proposal: drop will-organization; they keep
+  scholarly-publishing and record-as-apparatus.
+- **Concepts and labels** (CLAIM-620, CASE-230, LEAD-251). Concepts
+  individuated by transmission; a study of the label "anti-vax"; a census
+  of biases by spurious sensitivity and invariance. Their subject is
+  meaning and classification. CLAIM-336 and CLAIM-888, which join the
+  transport and will models, stay as the bridge. Proposal: drop
+  will-organization; all keep pragmatic-transport.
+- **First Contact's method and the scroll interface** (CLAIM-787,
+  CLAIM-1072, CLAIM-1122, CLAIM-1191, CASE-419, LEAD-224). The horizon at
+  which a command-to-outcome score is taken, its bound by empowerment,
+  latency and gain in an adaptive scroll interface. Their subject is a
+  measure and an interface design. Proposal: drop will-organization; all
+  keep distributed-agency. ARG-240 is the same kind (scroll caching) but
+  has no other line: see **Leave**.
+- **What pleasantness is** (CLAIM-1487, CLAIM-1480, CLAIM-1489,
+  CLAIM-1493, TERM-207). A characterization of pleasantness, its
+  objection, which processes can register it, and appraisal forming new
+  wants. Their subject is hedonic appraisal; the authority consummatory
+  feedback holds over pursuit is CLAIM-1491's, which is kept. Proposal:
+  drop will-organization; all keep organizational-affect. TERM-207 is
+  cited by no entry: cite it in CLAIM-1487.
+- **Where flow's positivity lies** (CLAIM-441, CLAIM-872, LEAD-054).
+  Whether flow's positivity is pleasantness or valence, during or after
+  the episode. Their subject is the valence account; CLAIM-162's
+  structural conjecture, which is this line's, is not what they test.
+  Proposal: drop will-organization; they keep organizational-affect.
+- **Record hygiene** (LEAD-252). Recomputing a manuscript's demonstrated
+  claims. It advances no question about the line's subject. Proposal:
+  drop will-organization; it keeps distributed-agency and
+  transient-support.
+
+**Add a line.**
+- QUESTION-504 (does help that maximizes long-horizon influence erode
+  unassisted capacity). It is about the line's subject: support taking
+  over an agent's work makes its capacity precarious. It is also exactly
+  transient-support's subject ("supply that does the party's work and
+  lowers the capacity it keeps"), which it lacks. Proposal: keep, add
+  transient-support.
+
+**Link.**
+- CLAIM-1139 (governed records are not learned coordination). Its three
+  ways arbitration falls away, valuational concordance, learned
+  coordination and externalized governance, are QUESTION-034's options.
+  Proposal: `bears_on QUESTION-034`.
+- CLAIM-769 (rate hierarchies give hyperbolic-like discounting). Ainslie's
+  discounting is what CLAIM-169's population of interests comes from.
+  Proposal: `complements CLAIM-169`.
+- CLAIM-661 (origin does not settle self-governance). Proposal:
+  `bears_on QUESTION-071`.
+- CASE-195 (four organizations crossing leverage and culture). A member's
+  leverage over consequences sets whether flexibility becomes the
+  organization's. Proposal: `bears_on QUESTION-372`.
+- LEAD-276 (formation and maintenance provenance of a maintained object).
+  It tests what history would tell a formed capacity from an imposed one.
+  Proposal: `advances QUESTION-071`.
+- LEAD-298 (a multi-agent test of a maintained collective concern).
+  Proposal: `advances QUESTION-090`.
+- CLAIM-1187 (the owner's ruling that the dynamical reading of wu-wei
+  takes precedence over the sinological). A ruling about sources, on this
+  line only. Proposal: `complements CLAIM-541`.
+- TERM-208 (behavioural addiction), cited by no entry. Proposal: cite it
+  in CLAIM-1566 (`uses`).
+
+**Leave.**
+- ARG-240 (scroll caching as constraints doing work). Not about the
+  line's subject, but it has no other line, so dropping this one would
+  leave it with none; it is Rejected and nothing rests on it.
+- The evidence-layer questions (about twenty, listed under "What is
+  open"), split from the promotion conditions of readings the line's
+  claims argue from. The view joins them through readings.
+- QUESTION-467 (how much to observe before committing), which refines
+  CLAIM-535 and belongs with learning-and-inquiry as much as here.
+- LEAD-124 (skill decay), on readiness too, which advances CLAIM-422.
+
+**Kept: about the line's subject, though outside this summary's
+narrative.** The first pass proposed moving these; the recheck finds each
+about what organizes efficacy or how it becomes precarious, and so on
+this line as well as their others.
+- Authority and its precarity: CLAIM-1220 (unity of activity is not unity
+  of authority), CLAIM-1295 and its objection CLAIM-1313 (authority over
+  the conditions of correction correlates correctives' failures),
+  LEAD-280 (which also advances CLAIM-404), CLAIM-732 (an objection's six
+  achievements), CLAIM-686 (failures of the three achievements in a
+  controlling organization), CLAIM-744 (delivery discretion over whether
+  another's patience is rational), TERM-179 (greedy agency, temporal and
+  jurisdictional).
+- Composite coordination: CLAIM-1554 (fluency exported as disfluency to
+  parts), TERM-206 (contestable fluency), CLAIM-1345 (distributed
+  pathologies), CLAIM-1267, CASE-427 and ARG-241 (pathological regimes,
+  priority inversion), CLAIM-1396 (four sources of an apparent
+  objective), CLAIM-616 (synchronization as a laboratory for where
+  control lies), CASE-116 (slow register; bears on QUESTION-440), CASE-134
+  (a handoff that keeps the response going; on this line only).
+- Records and protocols that settle conflicts: CLAIM-1200, ARG-237 and
+  LEAD-227 (a governed record and the coincidence of interests),
+  CLAIM-627 and ARG-057 (jurisdiction acting on interpretation),
+  CLAIM-1264 (memes carrying precedence protocols), CLAIM-622 (adequate
+  distinctions judged against policy).
+- Valence, wanting and maladaptation as matters of authority: CLAIM-447
+  (wanting and practical efficacy separable), CLAIM-527 (reach can
+  contract as the organization runs ahead), CLAIM-1469 (maladaptation in
+  relations of authority), CLAIM-1547 (self-compassion as cross-level
+  regulation), CLAIM-1423 (an interest forms from a newly consequential
+  distinction), CLAIM-1233 and LEAD-272 (biases as one protective
+  constraint; QUESTION-045), CASE-435 (the authority of consummatory
+  feedback), LEAD-323 (advances QUESTION-270).
+- Timescales of governance: CLAIM-1104, CLAIM-1066, CLAIM-1135,
+  CLAIM-1144, CLAIM-1152, CLAIM-1010, CLAIM-1051, CLAIM-1082, LEAD-219
+  (how fast a governance can be revised against the demands it meets,
+  correctability's deadline), CLAIM-1061 (wu-wei's paradox; on this line
+  only), CLAIM-423 (timescales deciding authority; QUESTION-440),
+  LEAD-200 (ties hyperbolic discounting to Ainslie's will).
+- Whose ends: CLAIM-660, CASE-244, QUESTION-455 (one organism's
+  selection governing another's machinery), LEAD-138 (advances
+  CLAIM-661).
+- First Contact's channel: LEAD-217, which tests unassisted capacity and
+  self-formation (CLAIM-532, QUESTION-504).
+- CASE-014 (Microsoft, Deferred): the first framing asked whether this
+  corporation has a will, which is the line's question. Its standing is
+  the owner's.
 
 ---
 
@@ -400,7 +441,9 @@ the statement or summary of every claim (189), question (44), term (20),
 case (47) and the distinction, plus the targets of every lead. Bodies
 read in part: the hold notes of CLAIM-545, TERM-118, CLAIM-487,
 CLAIM-169, CLAIM-445 and CLAIM-162; provenance of about thirty claims.
-No SYNTHESIS was opened.
+No SYNTHESIS was opened. In the recheck (below), the statement of every
+member the first black-sheep section proposed to move was read again
+against the blurb and the line's questions.
 
 **Gaps for the record.**
 - CLAIM-445's hold note (2026-10-30) names CLAIM-446 as a Proposed
@@ -420,10 +463,32 @@ No SYNTHESIS was opened.
 **For the owner.**
 - CLAIM-866 against CLAIM-867.
 - Whether TERM-086 is adopted, which would free CLAIM-545.
-- Whether to adopt the black-sheep re-linings in bulk: 79 members would
-  drop this line, every one keeping the line it carries first.
+- Whether to adopt the black-sheep proposals in bulk, as rechecked: 23
+  members would drop this line, every one keeping another; QUESTION-504
+  would gain transient-support; eight links would be added.
 - The candidate claim above (the parts as the essay's relations worked
   out).
+
+**Recheck** (2026-12-02, under ADR-tmprvith v3). The first section
+judged membership partly by the summary's narrative and by which line a
+member carries first. Rechecked member by member against the blurb and
+the line's questions:
+- proposals before: 87 (80 drop or re-line, 4 link, 3 leave);
+- after: 36 that change something or are left (23 drop, 1 add a line,
+  8 link, 4 leave); 51 became keep; none merge or retire.
+
+The drops that remain, by reason: normative judgment the blurb excludes
+(CLAIM-741, CASE-283, QUESTION-454); research evaluation (CLAIM-1323,
+CLAIM-1325); concept individuation and labelling (CLAIM-620, CASE-230,
+LEAD-251); First Contact's measure and the scroll interface's design
+(CLAIM-787, CLAIM-1072, CLAIM-1122, CLAIM-1191, CASE-419, LEAD-224); what
+pleasantness is (CLAIM-1487, CLAIM-1480, CLAIM-1489, CLAIM-1493,
+TERM-207); where flow's positivity lies (CLAIM-441, CLAIM-872, LEAD-054);
+record hygiene (LEAD-252). None would be left with no line. ARG-240, the
+one off-subject member with no other line, is left. The largest
+reversal is the timescales group (eleven members kept): how fast a
+governance can be revised against its demands is correctability, one of
+the line's three achievements, and is realizability's subject as well.
 
 **Carried over** (from the polished draft's workshop notes, credited to
 it).

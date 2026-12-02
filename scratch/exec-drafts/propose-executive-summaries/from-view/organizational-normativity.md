@@ -294,107 +294,136 @@ of support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Members that, from the view and the entries, do not belong to this
-line's story. Proposals only; nothing has been changed. Of 262 members,
-about 95 tell other lines' stories, in the groups below, and a dozen more
-belong but lack a relation. Many carry this
-line because they were filed before their own line existed; the lines
-named are those they already carry unless said otherwise.
+Rechecked under ADR-tmprvith v3: a member is a black sheep only if it is
+not about this line's subject, judged by the blurb (whether an
+organization's own dynamics ground norms of function and failure, and what
+judging an organization needs beyond them: fixed relata, viability that
+does not settle what ought to persist, histories, a failure norm set by
+upkeep, a bounded duty of answerability for the wrong beyond harm, and the
+routes by which an organization becomes normatively less informed) and by
+the line's questions. Lines are many-valued. Of the 115 members the first
+pass proposed to move, 77 are kept as they are, 15 keep this line and gain
+another, 8 want a link, 14 would lose this line and one is left. No member
+is left with no line. Proposals only; nothing has been changed.
 
-- **Rights, legitimacy and the contractualism test (about 38 entries).**
-  QUESTION-454, QUESTION-478, QUESTION-481, QUESTION-483, QUESTION-484,
-  QUESTION-485, QUESTION-486; CLAIM-720, CLAIM-722, CLAIM-725, CLAIM-729,
-  CLAIM-735, CLAIM-737, CLAIM-738, CLAIM-741, CLAIM-743, CLAIM-745,
-  CLAIM-746, CLAIM-752, CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912,
-  CLAIM-913; CASE-282, CASE-283, CASE-286, CASE-289, CASE-336; ARG-203;
-  LEAD-033; and the preservation and originalism group CLAIM-1253,
-  CLAIM-1255, CLAIM-1266, CLAIM-1294, CLAIM-1301, CLAIM-1315. They argue
-  rightful power's root questions: restriction, legitimacy, inalienable
-  rights, whether contractualism explains the allocation of powers,
-  whether endurance shows adequacy. ADR-103 added that line "without
-  moving any entry out", so these keep this line by decision. *Proposal:*
-  drop organizational-normativity from them, leaving rightful-power; keep
-  CLAIM-725 and CLAIM-738 (held, and used by this line's judgment
-  claims) and CLAIM-727, CLAIM-739 and QUESTION-480 (answerability, which
-  this line's blurb names). Reversing ADR-103's additivity is the owner's
-  call. CASE-336 is a promotion candidate on that line, not this one.
-- **Wholes and parts (10 entries).** QUESTION-460 (refines QUESTION-128,
-  so may stay), QUESTION-532, CLAIM-1548, CLAIM-1552, CASE-436, TERM-203,
-  DISTINCTION-010, LEAD-110 (Done), LEAD-259, LEAD-329. (LEAD-031 stays:
-  it also advances QUESTION-470.)
-  ADR-100 moved this part to dependence-and-domination; these were filed
-  or kept after. *Proposal:* drop organizational-normativity from all but
-  QUESTION-460.
-- **Contracts between processes (7).** CLAIM-1293, CLAIM-1336,
-  CLAIM-1328, TERM-174, TERM-176, QUESTION-536, LEAD-262. How processes
-  form and keep implicit contracts; relations run to will-organization
-  and distributed-agency; QUESTION-536 has no relation at all.
-  *Proposal:* re-line all seven to will-organization and
-  dependence-and-domination, the lines they carry.
-- **Search engine optimization and shortcut learning (13).**
-  QUESTION-549, CLAIM-1392, CLAIM-1397, CLAIM-1367, CLAIM-1410,
-  CLAIM-1420, DISTINCTION-002, DISTINCTION-003, TERM-183, TERM-190,
-  CLAIM-1428, CLAIM-1452, LEAD-311. Applications of the optimization
-  account to search, Goodhart's law and learning. QUESTION-549 heads the
-  view's open questions only because it has the most answers.
-  *Proposal:* re-line to learned-structure and gamed-evaluators (ADR-155
-  made that line the home of this argument); keep CLAIM-1458 (search as
-  a paperclip problem on both sides) here as the bridge, since it rests
-  on CLAIM-1443 and CLAIM-1400.
-- **Curation and journalism (8).** CLAIM-1485, CLAIM-1522, CLAIM-1525,
-  CLAIM-1535, CLAIM-1536, CLAIM-1537, CLAIM-1540, LEAD-328. The economics
-  of curation and review, filed 2026-11-28; each ties here only by
-  `complements` to CLAIM-656. *Proposal:* re-line to scholarly-publishing
-  (CLAIM-1485, CLAIM-1535, CLAIM-1536, CLAIM-1540) and organizational-affect
-  (CLAIM-1522, CLAIM-1525, CLAIM-1537, LEAD-328); the complements edges
-  stay as the bridge.
-- **Legibility and observability (7).** CLAIM-1225, CLAIM-1251,
-  CLAIM-1320, CLAIM-1322, TERM-169, TERM-170, LEAD-242. Institutional
-  sociopathy and the tension between observability and domination. They
-  bear on whose claims carry weight, which is dependence-and-domination's
-  question. *Proposal:* re-line to dependence-and-domination; keep
-  CLAIM-1296, on which CLAIM-1392 and the metric claims rest.
-- **Purpose and institutional design (8).** CLAIM-1351, CLAIM-1371,
-  CLAIM-1425, TERM-189, CLAIM-1429, CLAIM-1453, QUESTION-545, LEAD-304.
-  What governing a purpose takes, and a platform for institutional
-  alignment. *Proposal:* re-line to governing-possibility (TERM-189,
-  CLAIM-1371, CLAIM-1425, CLAIM-1351) and record-as-apparatus (CLAIM-1429,
-  CLAIM-1453, QUESTION-545, LEAD-304), which they already carry or name.
-- **Shareholder value (3).** CLAIM-1257, CLAIM-1340, ARG-243. The owner's
-  thesis that shareholder-value maximization is willful ignorance of
-  others' standing. It belongs to the story through CLAIM-1252, but only
-  by `complements`. *Proposal:* keep; link CLAIM-1257 `bears_on`
-  QUESTION-441 as an instance of the counter-normativity it asks about.
-- **Epistemic pathology and selection (3).** CLAIM-1568, CLAIM-1501,
-  CLAIM-1214. Selection criteria collapsing into compatibility with
-  governance; absences of concern; memes acting on assessment.
-  *Proposal:* re-line CLAIM-1568 to self-correction (it has no relation
-  here); keep CLAIM-1501 and CLAIM-1214, which complement the agnotology
-  claims, and link CLAIM-1568 `complements` CLAIM-657 if the owner keeps
-  it.
-- **Children's equal sharing (3).** CLAIM-766, ARG-123, LEAD-198. Whether
-  a joint "we" motivates settling a division and the equal split gives its
-  content. No relation to any member or question. *Proposal:* re-line to
-  distributed-agency (joint agency), or link CLAIM-766 `bears_on`
-  QUESTION-128 as a developmental case of a norm's genesis; the owner's.
-- **Readiness overlap (2).** CLAIM-700 (compensation read as adequacy)
-  and CASE-397 (unnamed demand). Readiness's story. *Proposal:* drop this
-  line from CLAIM-700, keeping its `complements` to CLAIM-707; keep
-  CASE-397, which illustrates CLAIM-727.
-- **Single strays.** QUESTION-256 (a person's continuity in governing
-  their own changes): re-line to will-organization, keeping CLAIM-518's
-  `bears_on`. CLAIM-1311 (a perspective's character detects blindness,
-  demonstrated): leave, as the formal basis of TERM-171, but it is
-  formal-apparatus's. CLAIM-1331 and CASE-423 (pathologies from success,
-  retention under switching costs): keep, both rest on CLAIM-1287.
-  TERM-173 (measurement naivety): keep, but it has no user; link from
-  CLAIM-1375. CLAIM-1217 (the reliance account clarifies morality): keep
-  beside CLAIM-1316.
-- **Unlinked questions in the story.** QUESTION-473 and QUESTION-557 fit
-  the "who answers" and wrong-beyond-harm parts, and QUESTION-522 the
-  routes to ignorance. *Proposal:* keep; link QUESTION-473 `refines`
-  QUESTION-470, QUESTION-557 `refines` QUESTION-441, and QUESTION-522
-  `refines` QUESTION-456.
+- **Rights, legitimacy and the contractualism test (40 entries): keep,
+  with two lines added and one link.** The first pass proposed dropping
+  this line from them, but they are about its subject: QUESTION-486 asks
+  for the institution-independent criteria "the record's normative
+  judgments of organizations need"; QUESTION-483 whether the
+  organizational account answers contractualism; QUESTION-485, with
+  CLAIM-746 and CLAIM-725, legitimacy and adequacy against viability;
+  CLAIM-741 and CASE-283 that respecting a right is a property of policy,
+  not of a history; QUESTION-480, CLAIM-727 and CLAIM-739 answerability.
+  Rightful-power's own blurb says its entries keep this line. CLAIM-729 and
+  CLAIM-752, the duties to comply, support and establish, carry only this
+  line. The preservation and originalism group (CLAIM-1253, CLAIM-1255,
+  CLAIM-1266, CLAIM-1294, CLAIM-1301, CLAIM-1315) is the blurb's
+  "viability that does not establish what ought to persist" and "histories
+  a present state does not show". *Proposals:*
+  - keep all 40: QUESTION-478, QUESTION-480, QUESTION-481, QUESTION-483,
+    QUESTION-484, QUESTION-485, QUESTION-486; CLAIM-720, CLAIM-722,
+    CLAIM-725, CLAIM-727, CLAIM-729, CLAIM-735, CLAIM-737, CLAIM-738,
+    CLAIM-739, CLAIM-741, CLAIM-743, CLAIM-745, CLAIM-746, CLAIM-752,
+    CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912, CLAIM-913; CASE-282,
+    CASE-283, CASE-286, CASE-289, CASE-336; ARG-203; LEAD-033; and the six
+    preservation claims, except QUESTION-454 below;
+  - add rightful-power to CLAIM-722 (a remedy made unreachable, the
+    foreclosure of remedies that line's blurb names) and CLAIM-745 (a
+    categorical gate displacing the reasons an authority answers to);
+  - link CLAIM-1253, which has no relation, `complements` CLAIM-075;
+  - QUESTION-454 (whose authority over another's body is legitimate, an
+    infant's or one's later self's) is about rightful power between
+    persons, not about judging an organization: add rightful-power, then
+    drop this line, leaving will-organization and rightful-power. The
+    owner's call.
+- **Wholes and parts (10): keep 2, drop this line from 8.** The blurb
+  gives "what wholes and parts owe each other" to dependence-and-domination
+  (ADR-100). QUESTION-460 also asks whether an organized whole grounds
+  norms at all, QUESTION-128's own question, and LEAD-110 works that
+  through: keep both. The rest are about what parts and wholes owe and how
+  a whole cares for its parts. *Proposal:* drop this line from
+  QUESTION-532, CLAIM-1548, CLAIM-1552, CASE-436 and LEAD-259 (each keeps
+  dependence-and-domination) and from TERM-203, DISTINCTION-010 and
+  LEAD-329 (organizational compassion; each keeps organizational-affect).
+  (LEAD-031 stays.)
+- **Contracts between processes (7): keep 6, leave 1.** Implicit contracts
+  formed from relied-upon regularities are norms grounded in an
+  organization's own dynamics, beside the reliance claims this line keeps
+  (CLAIM-1284). *Proposal:* keep CLAIM-1293 (a promotion candidate),
+  CLAIM-1336 (a tolerance is not a normative constraint), CLAIM-1328,
+  TERM-174, TERM-176 and LEAD-262. Leave QUESTION-536 (what keeps a
+  contract the same through renegotiation): its identity question is
+  neither plainly this line's nor plainly not, and the record has no
+  question-to-term relation to tie it to TERM-176.
+- **Search engine optimization and shortcut learning (14 with
+  CLAIM-1458): add gamed-evaluators to all; keep this line on 11, drop it
+  from 3.** None carries gamed-evaluators, the line ADR-155 made the home
+  of this argument. Governing by an indicator that loses information
+  (TERM-183, TERM-190, DISTINCTION-003, LEAD-311, which carry only this
+  line) and an engine optimizing its ranking against its users are routes
+  by which an organization becomes normatively less informed. *Proposals:*
+  - add gamed-evaluators and keep this line: QUESTION-549, CLAIM-1367,
+    CLAIM-1392, CLAIM-1397, CLAIM-1410, CLAIM-1420, CLAIM-1458,
+    DISTINCTION-003, TERM-183, TERM-190, LEAD-311;
+  - add gamed-evaluators and drop this line: DISTINCTION-002, CLAIM-1428
+    and CLAIM-1452 are about learners in training (a shortcut against a
+    proxy optimum, shortcut learning as greedy agency, sycophancy to
+    reward tampering), not about judging an organization; each keeps
+    learned-structure, and its `rests_on` CLAIM-1287 stays as the bridge.
+- **Curation and journalism (8): keep, one line added.** A curator
+  instituted for delegated epistemic labour and rewarded for attention
+  (CLAIM-1525), capture against the function that justifies it
+  (CLAIM-1535), and an impoverished collection of correct artifacts
+  (CLAIM-1536) are judgments of an organization by its function and
+  failure, continuing CLAIM-656. *Proposal:* keep CLAIM-1485, CLAIM-1522,
+  CLAIM-1525, CLAIM-1535, CLAIM-1536, CLAIM-1537, CLAIM-1540 and LEAD-328;
+  add scholarly-publishing to CLAIM-1535 (overloaded peer review).
+- **Legibility and observability (8 with CLAIM-1296): keep, one line
+  added.** Institutional sociopathy is defined "relative to a declared
+  standard of standing" (TERM-170), a judgment of an organization;
+  CLAIM-1320 and LEAD-242 are about answerability. *Proposal:* keep
+  CLAIM-1225, CLAIM-1251, CLAIM-1296, CLAIM-1320, CLAIM-1322, TERM-169,
+  TERM-170 and LEAD-242; add self-correction to CLAIM-1225 (an
+  organization's capacity to discover and correct its deficiencies).
+- **Purpose and institutional design (8): keep 7, drop 1.** An
+  organization's purpose, its capture of its own reconsideration and the
+  ability to end it bear on function and on what ought to persist.
+  *Proposal:* keep CLAIM-1351, CLAIM-1371, CLAIM-1425, TERM-189,
+  CLAIM-1453, QUESTION-545 and LEAD-304. Drop this line from CLAIM-1429,
+  which is about Luria's mechanisms, not an organization; it keeps
+  record-as-apparatus, and its `rests_on` CLAIM-1334 and CLAIM-1064 stay.
+- **Shareholder value (3): keep, one link.** As the first pass proposed:
+  keep CLAIM-1257, CLAIM-1340 and ARG-243; link CLAIM-1257 `bears_on`
+  QUESTION-441.
+- **Epistemic pathology and selection (3): keep, one link.** CLAIM-1568
+  already carries self-correction, and an organization's selection
+  collapsing into compatibility with its governance is a route to being
+  normatively less informed. *Proposal:* keep CLAIM-1568, CLAIM-1501 and
+  CLAIM-1214; link CLAIM-1568 `complements` CLAIM-657.
+- **Children's equal sharing (3): keep, one link.** CLAIM-766 carries only
+  this line, and is about a norm's genesis in a joint "we", QUESTION-128's
+  question. *Proposal:* keep CLAIM-766, ARG-123 and LEAD-198; link
+  CLAIM-766 `bears_on` QUESTION-128.
+- **Readiness overlap (2): keep.** CLAIM-700 (compensation read as
+  adequacy) is a route by which an organization becomes normatively less
+  informed; CASE-397 illustrates CLAIM-727. Keep both.
+- **Single strays (6).**
+  - QUESTION-256 (a person's continuity in governing their own changes)
+    carries only this line and is about a person's practical
+    organization: add will-organization, then drop this line; CLAIM-518's
+    `bears_on` stays.
+  - CLAIM-1311 (a perspective's character detects blindness): keep; it is
+    the formal basis of TERM-171, and formal-apparatus holds such results
+    as a second line (ADR-040).
+  - CLAIM-1331 and CASE-423: keep; both rest on, or illustrate, this
+    line's claims.
+  - TERM-173 (measurement naivety, this line only): keep; link CLAIM-1375
+    `uses` TERM-173.
+  - CLAIM-1217: keep beside CLAIM-1316.
+- **Unlinked questions in the story (3): keep, link.** Link QUESTION-473
+  `refines` QUESTION-470, QUESTION-557 `refines` QUESTION-441, and
+  QUESTION-522 `refines` QUESTION-456.
 
 ---
 
@@ -405,7 +434,10 @@ all; statements read for about 120 (every claim's on the spine and in
 each cluster judged), and frontmatter for the leads' status and notes.
 Bodies, or their dated notes, read for QUESTION-128 and QUESTION-441,
 which narrate most of the line; ADR-089, ADR-100 and ADR-103's summaries
-read to place the boundaries. No SYNTHESIS opened.
+read to place the boundaries. No SYNTHESIS opened. At the recheck under
+ADR-tmprvith v3, the statement, lines and relations of each of the 115
+members the black-sheep section had proposed to move were read again,
+against the blurb and the line's questions.
 
 **Gaps for the record**
 
@@ -428,7 +460,11 @@ read to place the boundaries. No SYNTHESIS opened.
 
 **For the owner**
 
-- The re-lining of the rights cluster reverses ADR-103's additivity.
+- The black-sheep proposals (rechecked): fourteen drops of this line,
+  among them QUESTION-454 and QUESTION-256 after a line is added, and the
+  three learner entries of the shortcut group; and gamed-evaluators added
+  to fourteen entries. The first pass's re-lining of the rights cluster,
+  which would have reversed ADR-103's additivity, is withdrawn.
 - The four promotion candidates (CLAIM-1287, TERM-127, TERM-181,
   CASE-336) and four derived claims.
 - The filed alternatives listed under "What would move it next".
@@ -452,3 +488,33 @@ already right here. Its gaps about SYNTHESIS-038 and SYNTHESIS-094
 lagging no longer apply under ADR-tmprvith. Its account-lag list matches
 this draft's: the optimization and reliance parts are reported here from
 the entries.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02)
+
+- **Proposals before:** 17, by group and stray, covering 115 members; most
+  proposed dropping this line or re-lining away from it, CLAIM-729 and
+  CLAIM-752, which carry only this line, among them.
+- **After:** 115, one per member. Keep 77; add a line 15 (gamed-evaluators
+  on 11 that keep this line, rightful-power on CLAIM-722 and CLAIM-745,
+  scholarly-publishing on CLAIM-1535, self-correction on CLAIM-1225); link
+  8; drop this line 14; merge or retire 0; leave 1 (QUESTION-536).
+- **Drops that remain:**
+  - QUESTION-532, CLAIM-1548, CLAIM-1552, CASE-436, LEAD-259: what wholes
+    and parts owe, given to dependence-and-domination by the blurb;
+  - TERM-203, DISTINCTION-010, LEAD-329: organizational compassion,
+    organizational-affect's;
+  - DISTINCTION-002, CLAIM-1428, CLAIM-1452: learners in training, not
+    organizations judged; they gain gamed-evaluators and keep
+    learned-structure;
+  - CLAIM-1429: Luria's mechanisms; keeps record-as-apparatus;
+  - QUESTION-454: authority between persons; gains rightful-power, keeps
+    will-organization;
+  - QUESTION-256: a person's continuity; gains will-organization, which it
+    would otherwise lack.
+- **No member is left with no line.** The rechecked members that carry
+  only this line (CLAIM-729, CLAIM-752, CLAIM-766, ARG-123, LEAD-198,
+  TERM-173, TERM-183, TERM-190, DISTINCTION-003, LEAD-311, QUESTION-473)
+  are kept; QUESTION-256, the twelfth, is dropped only after
+  will-organization is added. The five drops that also add a line
+  (QUESTION-454, QUESTION-256 and the three learner entries) are counted
+  as drops.

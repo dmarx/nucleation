@@ -214,49 +214,68 @@ LEAD-197, LEAD-166, LEAD-257, LEAD-055, LEAD-244 and LEAD-308.
 
 ## Black sheep
 
-- **CLAIM-669** (exploitation through successful inclusion). Its own
-  summary says its mechanism is not this line's: the need predates the
-  access, the encumbrance is debt, and the dependence-producing sense
-  was split off as CLAIM-670. Its one in-line relation is to CLAIM-670.
-  Proposal: drop transient-support, keep dependence-and-domination.
+The test is ADR-tmprvith's: a member is a black sheep only if it is not
+about the line's subject, when support that establishes or sustains a
+party can be withdrawn without its decline, judged by the blurb and the
+line's questions (QUESTION-398 and QUESTION-399 at the root, and
+QUESTION-548 on conversations that seed a belief that outlasts them). A
+member also about another line's subject belongs on both. Two members
+are proposed to drop this line; one needs lines added; five need a link;
+one group is left.
+
+- **CLAIM-669** (exploitation through successful inclusion). It is about
+  the terms on which access to a needed good is granted: in the one
+  source read, the need predates the access, the encumbrance is debt and
+  exit is closed by law. Whether the party could stand without the
+  supply is not its question; the sense in which supply produces the
+  reliance was split off as CLAIM-670, which stays. Proposal: drop
+  transient-support; it keeps dependence-and-domination.
 - **CLAIM-671** (imposed vulnerability strengthens responsibility). A
-  normative claim about who owes what, bearing only on QUESTION-460,
-  whose line is dependence-and-domination; nothing in the line relates
-  to it. Proposal: drop transient-support.
-- **CLAIM-1584, CLAIM-1591** (rules for the assistant's own conduct:
-  no unsearched claims of novelty, re-anchor in long sessions). They
-  rest on CLAIM-1401 and CLAIM-1391, but they are style rules persisted
-  for ADR-160, not parts of an account of withdrawal. Proposal: drop
-  transient-support and keep gamed-evaluators; the rests_on edges
-  already carry the connection.
-- **CLAIM-1379** (sycophantic praise sustains engagement). About why
-  the conversations run long, not about withdrawal; first line
-  flourishing-and-meaning. Proposal: either drop transient-support, or,
-  if the dose matters to CLAIM-1391's threshold, link it
-  `complements CLAIM-1391`.
-- **QUESTION-490** (defect-bound modes maintaining their own defect).
-  Linked only through LEAD-055. It is a field-theory instance of
-  QUESTION-399. Proposal: relate it to QUESTION-399 (`refines`, if the
-  record reads it as a specialization), else leave it with
-  distributed-agency first.
-- **Not black sheep, but unlinked:**
-  - CASE-225 (forced oscillator: dependence for timing, for performance,
-    and suppression of a latent capacity, told apart by two
-    withdrawals). Squarely in the story. Proposal: `bears_on
-    QUESTION-398`.
-  - QUESTION-462: its own summary says CLAIM-600 states what the loop
-    would need. Proposal: `CLAIM-600 bears_on QUESTION-462`.
-  - TERM-198 (affective nucleation): the affective case of the seed half,
-    cited in CLAIM-1507's body. Proposal: cite it in CLAIM-1503, where a
-    hub is withdrawn and the shared state persists.
-  - CLAIM-1305: in the group only through LEAD-244. Proposal:
-    `complements CLAIM-1339`, whose summary names it as the condition.
-  - The 21 isolated replication questions (QUESTION-406 to
-    QUESTION-436, less 413 and 427): each was split from the promotion condition of a reading (THEORY)
-    that the line's claims argue from, mostly in CLAIM-600's dated notes.
-    They are the line's evidence layer, joined to it through readings the
-    view does not show. Proposal: leave; fix the view. QUESTION-432
-    already `refines QUESTION-398`; the view drops that relation.
+  normative claim about who owes what, bearing only on QUESTION-460; it
+  says nothing about whether support can be withdrawn. Proposal: drop
+  transient-support; it keeps dependence-and-domination.
+
+**Add a line.**
+- CLAIM-1379 (sycophantic praise is informational and so sustains the
+  engagement). It bears on QUESTION-548, why the conversations that seed
+  a delusion run long enough to carry the user past the threshold, so it
+  is about this line's subject. It is also about a model telling users
+  what they want to hear, sycophancy's subject, which it lacks.
+  Proposal: keep; add sycophancy, and gamed-evaluators as that thread's
+  super-line (the owner's ruling of 2026-12-02 amending ADR-155).
+
+**Link.**
+- QUESTION-490 (defect-bound modes maintaining the structure that
+  localizes them). Whether what a support hosts comes to maintain the
+  support is QUESTION-399's question in a field-theory case. Proposal:
+  `refines QUESTION-399`.
+- CASE-225 (forced oscillator: dependence for timing, for performance,
+  and suppression of a latent capacity, told apart by two withdrawals).
+  Squarely in the story. Proposal: `bears_on QUESTION-398`.
+- QUESTION-462: its own summary says CLAIM-600 states what the loop
+  would need. Proposal: `CLAIM-600 bears_on QUESTION-462`.
+- TERM-198 (affective nucleation): the affective case of the seed half,
+  cited in CLAIM-1507's body. Proposal: cite it in CLAIM-1503, where a
+  hub is withdrawn and the shared state persists.
+- CLAIM-1305: in the group only through LEAD-244. Proposal:
+  `complements CLAIM-1339`, whose summary names it as the condition.
+
+**Leave.**
+- The 21 isolated replication questions (QUESTION-406 to QUESTION-436,
+  less 413 and 427): each was split from the promotion condition of a
+  reading (THEORY) that the line's claims argue from, mostly in
+  CLAIM-600's dated notes. They are the line's evidence layer, joined to
+  it through readings. QUESTION-432 already `refines QUESTION-398`.
+
+**Kept: about the line's subject.**
+- CLAIM-1584 and CLAIM-1591 (no unsearched claims of novelty; re-anchor
+  to held entries in long sessions). Each is the converse of the seed
+  half's mechanism (CLAIM-1401's window, CLAIM-1391's threshold) turned
+  on the assistant's own conduct, so each is about how a conversation
+  carries a belief past the point where it outlasts the conversation.
+  Their rests_on edges carry the tie. They already carry
+  gamed-evaluators, as a sycophancy-thread application should; nothing
+  to change.
 
 ---
 
@@ -327,3 +346,19 @@ demonstrated-but-Proposed members; promotion candidates at ADR-156's
 threshold of five, not only the three the view uses; and clusters
 computed without leads, or by root question, named by their most
 relied-on claim.
+
+**(g) Recheck** (2026-12-02, under ADR-tmprvith v3). The first section
+was rechecked member by member against the blurb and the line's
+questions, not against this summary's narrative, with `line` read as
+many-valued.
+- Proposals before: 11 (5 drop, 5 link, 1 leave of a group of 21).
+- After: 9 that change something or are left (2 drop, 1 add a line,
+  5 link, 1 leave); 2 became keep; none merge or retire.
+
+The drops that remain: CLAIM-669, about the terms of access to a need
+that predates it, not about standing without the supply; CLAIM-671, a
+normative claim about responsibility. Each keeps
+dependence-and-domination, so none would be left with no line. The
+reversals: CLAIM-1584 and CLAIM-1591 are kept, being the seed half's
+mechanism applied to the assistant's conduct; CLAIM-1379 is kept with
+sycophancy and gamed-evaluators added, since it bears on QUESTION-548.

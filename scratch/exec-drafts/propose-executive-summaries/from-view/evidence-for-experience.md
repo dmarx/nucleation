@@ -236,49 +236,64 @@ LEAD-134, LEAD-290 and LEAD-112.
 
 ## Black sheep
 
+Rechecked under ADR-tmprvith v3: a member is a black sheep only if it is
+not about this line's subject, judged by the blurb (what could show that a
+system, organized, non-biological or without a cortex, has experience and
+not only access or function, and what each kind of evidence, report,
+deficit, architecture or behaviour, can and cannot establish) and by the
+line's questions. Lines are many-valued. Of the 11 members the first pass
+named, 2 are kept as they are, 3 keep this line and gain another, 4 want
+a link, 1 would lose this line and 1 is left. No member is left with no
+line. Proposals only; nothing has been changed.
+
 - **CLAIM-1587** (an assistant's reports of its own feeling supply a
   theme co-created delusions converge on). A rule for the assistant's own
-  conduct, persisted for ADR-160; it rests on CLAIM-1401 and CLAIM-1383,
-  on the delusion thread, and has no relation inside this line. It cites
-  the line's open question only to say the assistant should leave it
-  open. Proposal: drop evidence-for-experience; keep gamed-evaluators
-  and pragmatic-transport.
+  conduct in a conversation, persisted for ADR-160, resting on CLAIM-1401
+  and CLAIM-1383 on the delusion thread. It says what such reports do to
+  the dyad, not what they show about whether the assistant has
+  experience, and it cites the line's open question only to leave it
+  open. Not about this line's subject. Proposal: drop
+  evidence-for-experience; it keeps gamed-evaluators and
+  pragmatic-transport.
 - **QUESTION-368** (moral standing of minimal phenomenal experience). A
-  normative question, not one about evidence for experience; it came from
-  a reading of Metzinger and nothing in the line bears on it. No line
-  holds moral status. Proposal: leave it, with a reason: it is the only
-  place the record asks what follows if the line's question is answered
-  yes; re-line it if a moral-status line is added.
+  normative question, not one about evidence for experience; nothing on
+  the line bears on it. It carries only this line and no line holds moral
+  status, so dropping is ruled out. Proposal: leave it, with a reason: it
+  is the only place the record asks what follows if the line's question is
+  answered yes; add a moral-status line to it if one is made.
 - **CLAIM-1583** (organizational self-perception, three kinds of access).
-  Its story is organizational-affect's: interoception carried to an
-  organization. Its distinction of regulatory, affective and
-  representational access is an access distinction and says nothing of
-  experience. Proposal: drop evidence-for-experience, or, if it is meant
-  as a start on QUESTION-560, link it `bears_on QUESTION-560` and say so.
-- **CLAIM-414 and CASE-126** (matched trajectories hide efficacy). They
-  belong to the dialogue the thesis came from, but the entries that rest
-  on CLAIM-414 are on other lines, mostly distributed-agency (CLAIM-454,
-  CLAIM-519) and will-organization (CLAIM-540), and it is about efficacy,
-  not experience. Proposal:
-  add distributed-agency to both; keep this line only if the reading
-  above is filed, as `CLAIM-414 bears_on QUESTION-254` (behaviour does not
-  separate an interpretation that is represented from one maintained).
-- **TERM-072** (perspective). Load-bearing (18), but most entries that
-  use it are on organization-of-perspective, and this line is its only
-  one. Proposal: add organization-of-perspective as its first line; keep
-  this one.
+  The first pass read it as organizational-affect's only. But QUESTION-560,
+  a question of this line, asks whether what it is to be felt can be stated
+  through "the kinds of access [a system] has to its own condition", and
+  this claim separates regulatory, affective and representational access
+  in an organization. It is about the line's subject. Proposal: keep; link
+  `CLAIM-1583 bears_on QUESTION-560`.
+- **CLAIM-414 and CASE-126** (matched trajectories hide efficacy). That
+  systems matched in behaviour can differ in an interpretation's efficacy
+  and maintenance is what behavioural evidence cannot establish, the
+  blurb's fourth kind, and CASE-126's represented, authorized and
+  self-maintained systems are QUESTION-254's distinction between an
+  interpretation that is represented and one that constitutes a
+  perspective. The entries resting on CLAIM-414 are mostly on
+  distributed-agency (CLAIM-454, CLAIM-519), whose subject, how an
+  organized whole's operative direction relates to its members', it also
+  is about. Proposal: keep this line on both; add distributed-agency to
+  both; link `CLAIM-414 bears_on QUESTION-254`.
+- **TERM-072** (perspective). Load-bearing (45), carrying only this line,
+  and used mostly on organization-of-perspective. Its phenomenal sense is
+  this line's. Proposal: keep; add organization-of-perspective.
 - **CLAIM-1472, CASE-434, ARG-271** (affective communication without
-  phenomenal uptake). Organizational-affect's story, but on the line's
-  question they belong: they say what functional evidence cannot show.
-  Not black sheep. Proposal: link `CLAIM-1472 bears_on QUESTION-559`.
-- **Flagged, not black sheep:**
+  phenomenal uptake). They say what functional evidence cannot show:
+  about the line's subject, not black sheep. Proposal: keep all three;
+  link `CLAIM-1472 bears_on QUESTION-559`.
+- **Flagged by the view, not black sheep:**
   - CLAIM-460, flagged for relations mostly off the line. It is the
-    deficit kind's own limit. Proposal: `CLAIM-460 bears_on
-    QUESTION-048`, and CLAIM-643 `rests_on` or cites it as it already
+    deficit kind's own limit. Proposal: keep; link `CLAIM-460 bears_on
+    QUESTION-048`, and CLAIM-643 `rests_on` it or cites it, as it already
     does in prose.
   - QUESTION-255, flagged as loosely linked. It is the unity constraint
-    of QUESTION-254 asked on its own. Proposal: `QUESTION-255 refines
-    QUESTION-254`, or leave it if the record reads it as the self line's.
+    of QUESTION-254 asked on its own. Proposal: keep; link `QUESTION-255
+    refines QUESTION-254`.
 
 ---
 
@@ -289,7 +304,10 @@ frontmatter (14), every question's summary (10), terms, cases, arguments
 and leads (14). Bodies read in part: CLAIM-643 (whole), the hold notes of
 CLAIM-412 and CLAIM-355, CLAIM-439's statement section, ARG-018's verdict,
 the dated notes of LEAD-063, LEAD-134, QUESTION-046 and QUESTION-048. No
-SYNTHESIS was opened.
+SYNTHESIS was opened. At the recheck under ADR-tmprvith v3, the 11
+members the black-sheep section named were read again against the blurb
+and the line's questions, with CLAIM-1587's body and CLAIM-1583's
+statement in full.
 
 **Gaps for the record.**
 - LEAD-112, the search for a case where access and experience come apart,
@@ -316,6 +334,10 @@ SYNTHESIS was opened.
 - The candidate claim above (behavioural evidence inherits the access
   limit), which this summary states as its own reading.
 - Whether QUESTION-368 stays here or waits for a moral-status line.
+- The black-sheep proposals (rechecked): one drop of this line
+  (CLAIM-1587); distributed-agency added to CLAIM-414 and CASE-126 and
+  organization-of-perspective to TERM-072; CLAIM-1583 kept and linked to
+  QUESTION-560 where the first pass proposed dropping it.
 
 **Carried over** (from the polished draft's workshop notes, credited to
 it).
@@ -338,3 +360,19 @@ it).
   refines`, or `presupposes`, QUESTION-059, as the record reads them) or
   add this line to QUESTION-059.
 - Its gap that the account lags the line is moot under ADR-tmprvith.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02)
+
+- **Proposals before:** 8, covering 11 members: two drops (CLAIM-1587;
+  CLAIM-1583, or a link), one leave, two lines added (CLAIM-414 and
+  CASE-126 conditionally keeping this line; TERM-072), three links.
+- **After:** 11, one per member. Keep 2 (CASE-434, ARG-271); add a line 3
+  (CLAIM-414, CASE-126, TERM-072, each keeping this line); link 4
+  (CLAIM-1583, CLAIM-1472, CLAIM-460, QUESTION-255, each kept); drop this
+  line 1; merge or retire 0; leave 1 (QUESTION-368). CLAIM-414 also gets a
+  link, to QUESTION-254, now and not on condition.
+- **Drop that remains:** CLAIM-1587, a conduct rule about what an
+  assistant's reports of feeling do in a conversation, not about what they
+  show; it keeps gamed-evaluators and pragmatic-transport.
+- **No member is left with no line.** QUESTION-368, CASE-126, TERM-072,
+  CLAIM-460 and QUESTION-255 carry only this line and are kept or left.
