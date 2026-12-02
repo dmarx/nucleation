@@ -1,0 +1,109 @@
+---
+status: Proposed
+title: 'Alignment is the maintenance of just cooperation through organizational development'
+statement: >-
+  In the organizational sense, alignment is the realization and maintenance
+  of the normative adequacy of cooperation, the standing of its
+  participants, the warrant of its requirements, the distribution of its
+  benefits and burdens and the organization of its authority, as the
+  capabilities, constraints and dependencies constituting it develop; so
+  intelligence, effective cooperation, justice and alignment are distinct
+  achievements, and an arrangement just at present can develop into one
+  that is not
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that maintaining the normative adequacy of a developing
+  cooperation adds nothing to fidelity to a specification adequate at the
+  outset, because no development of capabilities, constraints or
+  dependencies can change what the participants owe one another or whose
+  claims must be consequential; or a case the record accepts as aligned in
+  which the organization through which the system acts is unjust and
+  becoming more so.
+tags:
+- ethics
+- society-and-governance
+- agency
+date: '2026-12-02'
+line:
+- rightful-power
+- distributed-agency
+works:
+- organizational-origins-of-misalignment
+rests_on:
+- CLAIM-725
+- CLAIM-518
+- CLAIM-075
+summary: >-
+  A37's "resulting central thesis", A39's Section 16.9 and Section 20 and
+  A43's outline §6.7, in the exchange "Propose Executive Summaries"
+  (ChatGPT, 2026-11-30), at the owner's U20 ("our positive account of
+  alignment grounded in a theory of justice"). A says it supplies no theory
+  of which requirements are warranted. It sits beside the record's
+  harmonious integration (TERM-162), proposed as a positive conception of
+  alignment in CLAIM-1453; the body says how. The wording is A's (ChatGPT,
+  at A37, A39 and A43 of the exchange "Propose Executive Summaries");
+  adopting it is the owner's call.
+---
+<!-- inactive-ok-file: TERM-162 SYNTHESIS-121 CLAIM-1453 — Proposed; the record's neighbouring positive conception of alignment -->
+
+# CLAIM-tmpf62fr: Alignment is the maintenance of just cooperation through organizational development
+
+## The claim
+
+A39, Section 16.9: "Justice concerns the normative adequacy of the
+relationships through which that cooperation occurs: the standing of
+participants, the warrant of requirements, the distribution of benefits
+and burdens, and the organization of authority. Alignment, in the
+organizational sense developed here, concerns the realization and
+maintenance of that normative adequacy as productive capabilities,
+constraints and dependencies develop."
+
+The four achievements are kept apart: "Intelligence can be realized
+without cooperation. Cooperation can be effective without being just. A
+presently just arrangement can develop in ways that undermine its
+subsequent normative adequacy." A37 put it as a slogan: "**Alignment
+becomes the maintenance of just cooperation through organizational
+development—not simply the successful realization of whatever requirements
+an organization happens to accumulate.**"
+
+## What it rests on
+
+- **Satisfaction is not warrant** (CLAIM-725): joint satisfiability cannot
+  certify that any demand deserves fulfilment, so effective cooperation is
+  not just cooperation.
+- **Viability does not settle what ought to persist** (CLAIM-075): an
+  organization's persisting is not its adequacy.
+- **Normative judgments can depend on histories** (CLAIM-518): what is
+  owed can change with how the relationship developed, so adequacy at the
+  outset does not settle adequacy later. This is what makes alignment a
+  matter of maintenance.
+
+## What it does not say
+
+A39: "This conception does not supply a complete theory of which
+substantive requirements possess normative warrant. It establishes why such
+warrant cannot be replaced by objective satisfaction, revealed demand,
+successful coordination or organizational persistence." It is an
+organizational sense of the word, not a replacement for model-level
+alignment (A43 §6.7: "not a proposed replacement for every use of the term
+in AI research").
+
+## Beside harmonious integration
+
+The record already proposes a positive conception of alignment: CLAIM-1453
+(A's, Proposed) takes it to be harmony in TERM-162's sense (viability,
+accommodation and correctability, "with constituent demands retaining
+access to consequential roles"), which SYNTHESIS-121 maps. The two are not
+exclusive, so no `rivals` relation is written. In the assistant's reading,
+this claim refines harmony rather than rivalling it: harmony says
+constituents persist, are accommodated and can still intervene
+consequentially, and is silent on whether their demands are warranted,
+how burdens are allocated and who has authority. This claim adds those
+normative conditions, and keeps harmony's correctability as the standing
+of a claim that can still become consequential. Harmony could hold in an
+unjust arrangement (all constituents viable and correctable under an
+unjust allocation); this claim could not. Whether to record the two as
+refinement, as complements, or as one to be revised into the other waits
+on the owner.
