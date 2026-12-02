@@ -12,7 +12,7 @@ statement: >-
   structural form, which is pre-emptive: a speaker's word is never sought
   because of a structural prejudice, such as an un-refreshed list, that is
   no one's fault
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -36,6 +36,19 @@ history:
   date: '2026-11-16'
   note: >-
     A dated note added: Harsey and Freyd (LIT-2710) read on 2026-11-16, NOTE-2020. No change of status or title.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Corroborates and bounds CLAIM-277 (ADR-058, ADR-094), from two
+    passages of its body. It cites Anderson's structural, pre-emptive
+    testimonial injustice, a speaker whose word is never sought, as
+    its loop in people ("Institutional recognition can depend on
+    evidence of prior recognition"): an instance, so corroborates. It
+    also cites this reading's prejudice condition as "the criterion
+    this claim says it lacks", with A26's "The mechanism itself is not
+    inherently unjust": the reading marks where a claim of injustice
+    begins and the claim stops, so bounds. Added at the provenance
+    repair of 2026-12-02. The account is unchanged.
 tags:
 - epistemology
 - ethics
@@ -44,6 +57,10 @@ date: '2026-10-14'
 source:
 - LIT-1048
 - LIT-1049
+corroborates:
+- CLAIM-277
+bounds:
+- CLAIM-277
 summary: >-
   Fricker, in her own words, in two papers read in full: the paper that
   introduced testimonial injustice (2003, [LIT-1049](../literature.d/LIT-1049.md), [NOTE-860](../notes.d/NOTE-860.md)),

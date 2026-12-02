@@ -10,7 +10,7 @@ statement: >-
   early, and a move that fits no CLAIM, TERM, ARG or declared relation is
   forced into one or lost until the misfit is noticed and the grammar
   amended to hold it
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-10-29'
@@ -91,6 +91,19 @@ history:
     and 8 read the claim as the record's own form of the risk the
     exchange discussed, and list four further ways a record could
     optimize its own upkeep. The claim is unchanged.
+- version: 12
+  date: '2026-12-02'
+  note: >-
+    Grounds LIT-756, at the provenance repair of 2026-12-02. The claim
+    is Shipman and Marshall's objection to formal representation
+    turned on this record, as its summary and first paragraph say: its
+    text borrows the idea, so it takes the edge, the weakest kind, a
+    work without a reading, since no THEORY reads LIT-756 (NOTE-1446
+    does). The status reviews of 2026-10-30 left it out, first as an
+    unread attribution and then, once read, as a parallel to the
+    record's own evidence. The evidence for the claim remains the
+    record's own decisions and cases; the edge records where the
+    objection comes from. The text is unchanged.
 role: counter
 warrant: interpretive
 tags:
@@ -105,6 +118,8 @@ works:
 - atlas
 - luria-beyond-software
 - from-obstruction-to-reorganization
+grounds:
+- LIT-756
 objects_to:
 - CLAIM-176
 - CLAIM-178
