@@ -1,0 +1,78 @@
+---
+status: Proposed
+promote_when: >-
+  A reading of the work confirms that Bratman extends the planning theory
+  of shared intention to institutional organization through shared
+  policies of social rule-guidance, without new fundamental elements.
+  Whether the account is right is not asserted.
+title: 'Shared policies of rule-guidance extend the planning theory to institutions'
+statement: >-
+  Bratman proposes that the planning theory of shared intention, built
+  from interlocking intentions, meshing subplans and mutual responsiveness
+  among individual planning agents, extends to institutional agency and
+  organization once participants share policies of being guided by common
+  rules, so that institutions need no fundamentally new elements beyond
+  those of individual and small-scale shared planning agency
+version: 1
+tags:
+- agency
+- social-ontology
+date: '2026-12-02'
+source:
+- LIT-tmpawhkp
+bears_on:
+- QUESTION-tmp6ki2l
+summary: >-
+  Bratman, Shared and Institutional Agency (2022). The account the record
+  expects to draw from the work, attributed at the owner's direction of
+  2026-12-02 ("Thumb through the newly filed LIT items and propose new
+  THEORY/CLAIM/CASE/etc items as you are able. Anticipate what we would
+  likely file if we had done those readings"). It is stated from the
+  assistant's prior knowledge of the work. The work is unread, so the
+  statement is unverified until read, and it grounds nothing until then.
+  The wording is the assistant's (Claude, in this session); adopting it is
+  the owner's call.
+---
+<!-- inactive-ok-file: LIT-tmpawhkp LIT-488 THEORY-076 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
+
+# THEORY-tmpr66to: Shared policies of rule-guidance extend the planning theory to institutions
+
+Michael E. Bratman (2022), Shared and Institutional Agency: Toward a
+Planning Theory of Human Practical Organization, Oxford University Press,
+LIT-tmpawhkp.
+
+## The account, as expected
+
+Bratman proposes that the planning theory of shared intention, built from
+interlocking intentions, meshing subplans and mutual responsiveness among
+individual planning agents, extends to institutional agency and organization
+once participants share policies of being guided by common rules, so that
+institutions need no fundamentally new elements beyond those of individual
+and small-scale shared planning agency.
+
+This is the account the record expects to find. It is not quoted from the
+work, which is unread.
+
+## Bearing on the record
+
+QUESTION-tmp6ki2l names "the rational organization of shared plans and the
+expectations it creates" as one candidate ground of the duty to keep grounds
+for those who act on them; this is that ground's fullest statement, extended
+past the small group to the organizations in which handovers happen. A7 §VII
+draws from it that a contribution to a shared activity cannot be judged from
+the contributor's standpoint alone, which is the premise of CLAIM-tmpr75ah.
+Bratman's earlier Shared Agency (2014, LIT-488) is held only as Unavailable,
+and THEORY-076 draws on his planning theory of self-governance over time;
+this account extends the same apparatus across persons and institutions.
+
+## What it does not show
+
+Anything, until the work is read. The `promote_when` asks only that a
+reading confirm the work states this account. Bratman is known not to derive
+mutual obligations from shared intention itself: in Shared Agency he refers
+obligations among participants to further moral principles about
+expectations intentionally created, which the exchange (A7 §VII) also notes
+against Gilbert's joint commitment. So the account is expected to supply the
+structure the duty would serve, not the duty's ground. Critics also question
+whether the continuity between individual and institutional agency survives
+large, impersonal institutions.
