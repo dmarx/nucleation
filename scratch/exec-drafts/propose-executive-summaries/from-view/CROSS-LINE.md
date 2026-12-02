@@ -1,5 +1,14 @@
 # Cross-line view of the twenty summaries' proposals
 
+> **Unreliable; do not act on this table.** Compiled from the black-sheep
+> sections as first written. The owner found on 2026-12-02 that they judged
+> membership by each writer's own narrative and treated `line` as
+> single-valued: CLAIM-729 and CLAIM-752, two claims on duties, were
+> proposed off organizational-normativity. ADR-tmprvith v3 corrects the test.
+> The sections are being rechecked under it (`.claude/briefs/black-sheep-recheck.md`
+> v1), and this table will be recompiled from the rechecked sections.
+
+
 *Compiled 2026-12-02 from the "Black sheep", "Workshop notes" (or
 "Experiment notes") and "Its standing" sections of the twenty summaries
 in this folder, and from the regenerated views in `../views/`. Every
