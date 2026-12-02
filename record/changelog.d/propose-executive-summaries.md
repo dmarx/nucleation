@@ -17,7 +17,7 @@
   constraint valuable.
 - **First line accounts for self-correction and
   organization-of-perspective**, from A's drafts, corrected.
-- **The outline of the manuscript
+- **The outline of the manuscript**
   `organizational-origins-of-misalignment` and the owner's rulings on it,
   in `scratch/manuscripts/organizational-origins-of-misalignment/`.
 
