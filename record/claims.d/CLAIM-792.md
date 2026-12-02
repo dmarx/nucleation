@@ -11,7 +11,7 @@ statement: >-
   refinements, were noticed or decided mostly by the owner: what was
   delegated was noticing, by procedure and by category of change, not
   judgment about revision
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -21,6 +21,13 @@ history:
     reads the record as a counterexample to the claim that
     externalizing capabilities disempowers; this claim is half of
     what that reading needs. The claim is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-388,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -37,6 +44,7 @@ tags:
 date: '2026-11-20'
 line:
 - record-as-apparatus
+- realizability
 grounds:
 - CASE-300
 bears_on:

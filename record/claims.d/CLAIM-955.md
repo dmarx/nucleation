@@ -10,7 +10,7 @@ statement: >-
   preferences, so neither can warrant an engagement category as a kind; a
   closure test conditioned on exposure and scored on randomized exposure,
   against a control partition built from exposure, can tell them apart
-version: 1
+version: 2
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -22,6 +22,15 @@ defeated_if: >-
   laboratory in which planted genres, unused, fit raw counts better and
   are more stable than exposure-made clusters of the same number and
   size, so that fit and stability would after all rank them correctly.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-276, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - network-science
 - philosophy-of-science
@@ -30,6 +39,7 @@ date: '2026-11-22'
 line:
 - formal-apparatus
 - pragmatic-transport
+- distributed-agency
 grounds:
 - CASE-367
 bears_on:

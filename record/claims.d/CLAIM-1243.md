@@ -12,7 +12,7 @@ statement: >-
   specifications, resolved by negotiation or arbitration; and constitutive
   indeterminacy, no arrangement yet fixing what the relationship requires,
   resolved only by forming one
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   information with no arrangement formed), or a showing that the three
   cannot be told apart by any observation of the parties' conduct under
   perturbation, so that the division is only a label.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-531,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - pragmatics
 - society-and-governance
@@ -31,6 +39,7 @@ date: '2026-11-24'
 line:
 - pragmatic-transport
 - dependence-and-domination
+- realizability
 works:
 - governance-of-becoming
 bears_on:

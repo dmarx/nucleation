@@ -11,7 +11,7 @@ statement: >-
   representative governance does, so legibility without direct authority is
   a condition for institutional sociopathy and not the thing, which is its
   claims carrying no weight by any route, as when representation is captured
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 objects_to:
@@ -23,6 +23,15 @@ defeated_if: >-
   authority treats their claims as inputs to its own objective; or a
   showing that "effective weight" cannot be told apart from direct
   authority by any observation, so that the distinction does no work.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries organizational-affect as well, at ADR-085: it objects to
+    CLAIM-1322, whose first line is organizational-affect, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - society-and-governance
 - ethics
@@ -30,6 +39,7 @@ date: '2026-11-24'
 line:
 - organizational-normativity
 - dependence-and-domination
+- organizational-affect
 uses:
 - TERM-169
 - TERM-170
@@ -47,6 +57,7 @@ summary: >-
   direct authority and answerability together. The term is split into
   [TERM-169](../terms.d/TERM-169.md) (the condition) and [TERM-170](../terms.d/TERM-170.md) (the vice).
 ---
+<!-- inactive-ok-file: CLAIM-1322 — not in force; named in the history note of the ADR-085 sweep as the entries this one relates to -->
 <!-- inactive-ok-file: CLAIM-1322 TERM-169 TERM-170 TERM-124 — Proposed or new; the claim objected to and the terms and claims the owner's distinction uses -->
 
 # CLAIM-1320: Standing without authority

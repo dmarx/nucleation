@@ -11,9 +11,18 @@ statement: >-
   college-football team communities organized by inside jokes and rivalries,
   and joke communities that grew and lapsed; with a proposed longitudinal
   study of whether a community makes its descendants cheaper to form
-version: 1
+version: 2
 standing: documented
 kind: specimen
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-218, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - social-science
 - network-science
@@ -22,6 +31,7 @@ date: '2026-11-19'
 line:
 - formal-apparatus
 - realizability
+- distributed-agency
 illustrates:
 - CLAIM-762
 bears_on:

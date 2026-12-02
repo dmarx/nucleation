@@ -10,12 +10,20 @@ statement: >-
   coverage of the ecology that holds them, so perspectives that are all
   consistently wrong are close under it however differently they answer, and
   diversity without coverage needs a metric on what is answered
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
   An error in the derivation below, for d_μ and coverage as A62b §3
   defines them. Not defeated by another metric: the claim is about A62b's.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-529,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - probabilistic-modeling
 - epistemology
@@ -24,6 +32,7 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - formal-apparatus
+- realizability
 complements:
 - CLAIM-1106
 - CLAIM-1042

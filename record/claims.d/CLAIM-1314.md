@@ -9,7 +9,7 @@ statement: >-
   understanding but a better basis for questioning it: who first proposed a
   step, how it was evaluated and whether it was adopted are different pieces
   of information, and the submission becomes a view over a learning process
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-25'
@@ -24,6 +24,14 @@ history:
     Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
     exchange "Hyper article interpretation" states its proposition without
     citing it, in §9. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Carries record-as-apparatus as well, at ADR-085: it bears on
+    QUESTION-072, whose first line is record-as-apparatus, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -38,6 +46,7 @@ date: '2026-11-25'
 line:
 - records-of-inquiry
 - scholarly-publishing
+- record-as-apparatus
 rests_on:
 - CLAIM-1213
 - CLAIM-668

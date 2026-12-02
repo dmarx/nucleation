@@ -13,7 +13,7 @@ statement: >-
   so an optimizer trained on the lower rungs learns a disposition to govern
   its evaluator, which is reflexive control, and whose limit is the removal
   of the constraint the evaluator imposes
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-27'
@@ -30,6 +30,14 @@ history:
     evaluator. Training order is not what generalizes. The statement is
     unchanged; the table and the account of the evidence are rewritten, and
     the reading's bearing is in ARG-269.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-070, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -46,6 +54,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - dependence-and-domination
+- distributed-agency
 answers:
 - QUESTION-550
 bears_on:

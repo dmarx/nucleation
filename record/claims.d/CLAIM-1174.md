@@ -11,7 +11,7 @@ statement: >-
   combinations of them and barely on the rest, so that it can be richly
   differentiated within and still appear low-dimensional, and which of its
   differences show depends on the probes
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     Contact RL" (ChatGPT, shared 2026-11-22), in the technical reading of
     "sloppy" that A13 §§1 and 3 gave it. Filed beside CLAIM-1196, the
     colloquial reading, as an alternative.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries formal-apparatus as well, at ADR-085: it bears on
+    QUESTION-517, whose first line is formal-apparatus, so it takes part
+    in that line's argument. Applied in the ADR-085 sweep of 2026-12-02,
+    which brought the record into line with the rule. No other change.
 role: supposed
 warrant: interpretive
 tags:
@@ -30,6 +37,7 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - learned-structure
+- formal-apparatus
 rests_on:
 - CLAIM-861
 - CLAIM-820

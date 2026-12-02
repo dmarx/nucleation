@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpya3sx
 title: 'Supply–demand and production–consumption are distinct relations that can be coupled without being one'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -12,6 +12,15 @@ defeated_if: >-
   (consumption without bidding, acquisition without use, production
   without supply) is a degenerate case of a single relation, as an
   account of biological uptake as an implicit market would make it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries organizational-affect as well, at ADR-085: it bears on
+    QUESTION-556, whose first line is organizational-affect, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - economics
 - philosophy-of-biology
@@ -20,6 +29,7 @@ date: '2026-11-28'
 line:
 - learning-and-inquiry
 - distributed-agency
+- organizational-affect
 bears_on:
 - QUESTION-556
 - QUESTION-555

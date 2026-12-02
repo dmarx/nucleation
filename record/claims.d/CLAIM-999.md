@@ -12,7 +12,7 @@ statement: >-
   which it is relative and not false, or when the organization itself
   changes, in which case it was a fact about the earlier organization and is
   not relative to any regime
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,13 @@ history:
     CLAIM-574 (Active); the reduction of cases 2 and 3 to case 1 and case
     4's break of the fixed-configuration hypothesis are checked; nothing
     objects to it.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-393,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: counter
 warrant: demonstrated
 objects_to:
@@ -42,6 +49,7 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - formal-apparatus
+- realizability
 bears_on:
 - QUESTION-393
 uses:

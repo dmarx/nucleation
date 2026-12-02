@@ -13,7 +13,7 @@ statement: >-
   shed the checks that find damage, and with the suite's self-test removed
   an improver that reads its record of past moves kept verification where
   one that does not dropped it in 10 of 12 lineages
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -21,6 +21,13 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-140 as a delegated
     lead worker. The code, its tests and the results are committed under
     scratch/studies/lead-140/.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-388,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 standing: documented
 kind: executed-study
 tags:
@@ -31,6 +38,7 @@ date: '2026-11-22'
 line:
 - record-as-apparatus
 - distributed-agency
+- realizability
 variant_of:
 - CASE-255
 - CASE-332
