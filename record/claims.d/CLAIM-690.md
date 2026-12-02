@@ -249,3 +249,33 @@ which this claim's "What it does not say" named as the rival its defeater
 so the check waits on a reading.
 
 The claim is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.16.1
+
+A54 §5.16.1 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), "Dependence
+of the whole upon the part", applies this claim's control-of-terms
+criterion to a class of parts. "Suppose an institution depends upon a
+class of workers." "However, the institution can possess control over
+recruitment, compensation, alternatives and the terms under which workers
+coordinate. Individual workers may remain readily replaceable even where
+their collective activity is indispensable. The institution's dependence
+upon the class of participants does not independently establish that
+particular members can make their requirements effective." "A collection
+of participants can possess substantial potential influence without
+possessing the mechanisms required to exercise it jointly. The
+organization of those mechanisms can determine whether their collective
+dependence becomes a source of effective standing."
+
+What it adds, in A's voice: the whole's need can fall on a class while
+each member can be replaced, so the "hold on its terms" this claim gives
+a part that can withdraw or renegotiate is, for a class, a hold only if
+its members can withdraw or renegotiate together. Control over the terms
+of joint action (coordination, collective bargaining, a common exit) is
+then one of the terms whose control sorts the dependence, beside exit,
+renegotiation and the conditions of supply. That is a consequence of the
+claim, with the class as the part, and bears on QUESTION-461's first
+direction. It is not a new claim; whether the claim's list of terms
+should name joint action is for the owner. A54's sketch is a stipulation,
+not a case built like CASE-264. No change of status, statement or
+relations. The note is the assistant's (Claude, in this session),
+relaying A's text.

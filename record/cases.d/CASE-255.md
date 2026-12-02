@@ -204,3 +204,36 @@ Not run:
 - a second correction of the improver.
 
 The claim drawn is [CLAIM-928](../claims.d/CLAIM-928.md). The case is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A69 §12.15
+
+A69 §12.15.2 of the exchange "Branch · Branch · Propose Executive
+Summaries" (ChatGPT, 2026-11-30 to 2026-12-01) proposes "A factorial
+inheritance design": inherited subject-level knowledge R crossed with
+inherited organizational work M, giving neither, knowledge only,
+organization only and both. That is this case's inheritance arms, which
+A69 does not cite there (it cites this case for the artifact × improver
+comparison, §12.19.2), and CASE-348 has run them in reduced form. What
+A69 adds are design extensions:
+
+- §12.15.3: "Removing all subject-level knowledge while retaining every
+  organizational feature may not be possible without ambiguity. The
+  experiment must declare which information belongs to each inheritance
+  treatment." CASE-348's arms are clean only because its organization is
+  five settings and its knowledge a log of moves.
+- §12.15.4: "Retaining conclusions is not the same as retaining
+  correctability": change "a previously important premise" and test
+  whether the successor finds the affected commitments, keeps what is
+  independently supported and revises the rest.
+- §12.15.5: test whether the successor understands the inherited
+  constitution's scope, not only holds it: "A successful transfer of files
+  is not independently a successful transfer of governing capability."
+- §12.15.7: "Replace models as well as sessions", reporting failures "of
+  interpretation, procedure execution and constitutional inquiry
+  separately".
+
+The first three fit this case's damage arm, whose "reconstruction" lesion
+(new agents inherit obsolete instructions) is the nearest. The fourth adds a
+factor this case lacks, and it is filed as LEAD-tmpw557e with A81 §12's
+two-by-two of model and organization. Adding the others waits on the owner.
+The note is the assistant's (Claude, in this session), the quotations A's.

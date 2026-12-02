@@ -206,3 +206,36 @@ No status changes.
 <!-- inactive-ok-block: CLAIM-876 CLAIM-877 — new or Proposed; filed or cited for LEAD-131 -->
 
 For [LEAD-131](../leads.d/LEAD-131.md). This claim's bearer, "those who control" a sense-1 arrangement, is the bearer [CLAIM-876](CLAIM-876.md) gives [CLAIM-624](CLAIM-624.md)'s duty of answerability. On that reading the two fall on one set of parties, and this claim says how strongly [CLAIM-624](CLAIM-624.md)'s duty binds them as dependence rises, as its note of 2026-11-17 has indispensability intensify what is owed. On the rival reading, [CLAIM-877](CLAIM-877.md), [CLAIM-624](CLAIM-624.md)'s bearer is an agent-institution and the two coincide only where one controls the arrangement. No status change.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.13.1
+
+<!-- inactive-ok-file: CLAIM-677 — Proposed; the record's measure of what stays open to a non-adopter -->
+
+A54 §5.13 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the
+sketch's Section 5, relays this claim accurately ("the grounds for
+requiring appropriate accountability ordinarily become stronger") and in
+§5.13.1 gives what "What it does not say" found missing, a definition of
+the indispensability it scales with. "Indispensability is therefore
+relational." With G a service arrangement, "R₊ denote the participant's
+viable reachable histories when G remains available" and "R₋ ... under a
+declared withdrawal or exclusion of G", "The possibilities lost under
+withdrawal are represented through R₊ \ R₋." Two riders: "Counting the
+number of lost histories is not sufficient. Losing one essential
+opportunity can matter more than losing many inconsequential
+possibilities", and alternatives "must be assessed under actual resource
+and transition constraints": "A physically possible alternative that
+cannot be acquired within the participant's available resources may
+supply little practical protection against withdrawal."
+
+What it supports, in A's voice: the claim's "indispensable" can be read as
+R₊ \ R₋ weighted by what the lost histories realize, relative to a
+declared participant and a declared withdrawal. That fits the note of
+2026-11-17's reading of "should rise with" as an ordering with other
+features held fixed, and sharpens CLAIM-677's measure, what remains open
+to a non-adopter, into a comparison of two reachable sets. What it leaves
+open: the weighting, which A gives no rule for, so the definition orders
+arrangements only where one's lost set contains the other's. The
+assistant would propose, for the owner, citing it in "What it does not
+say" as the record's candidate measure; low priority, as the audit of A54
+ranks it. No change of status, statement or relations. The note is the
+assistant's (Claude, in this session), relaying A's text.

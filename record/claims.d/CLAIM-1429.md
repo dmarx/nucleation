@@ -51,6 +51,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1334 CLAIM-181 CLAIM-789 CLAIM-1390 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
 <!-- inactive-ok-file: CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1400 — Proposed; cited in the note of 2026-12-02 from the exchange "Branch · Branch · Propose Executive Summaries" -->
 
 # CLAIM-1429: Luria keeps apart what misaligned institutions couple
 
@@ -176,3 +177,55 @@ by row.
 Checking the scorecard's rows the way this table's were checked is left
 open. The wording is the assistant's (Claude, in this session); adopting
 it is the owner's call.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.18, §11.29.4 and "Significance" §1, and A83 §8
+
+**More of Luria's own paperclip problem.** A67's "Significance for the
+broader manuscript" §1 sets seven "general alignment problems" beside
+"Corresponding problem[s] in the developing record". Three are this
+claim's list already: "Contributions forced into unsuitable categories"
+(63 of 71), "The link fixer generating a false dependency" (CASE-131) and
+"The promotion audit accumulating stale decisions"; a fourth, "Exact
+copying of a withdrawn characterization", is CLAIM-789. The others extend
+the list, each with no failure of an AI in it:
+
+- **Jurisdiction (ADR-072).** "Inappropriate jurisdiction | The
+  second-occurrence rule applied to substantive insights". A67 §11.29.4:
+  "A criterion can be useful within one activity and become pathological
+  when granted authority over another whose requirements it does not
+  adequately represent. The problem can concern jurisdiction rather than
+  the criterion's intrinsic content." ADR-072 confined the rule to ADRs and
+  DPs. This is CLAIM-1400's mechanism inside the record, with a filing
+  rule where CLAIM-1400 has an optimizer: its jurisdiction clause holds
+  without the optimization.
+- **Kinds of object (ADR-084).** "Insufficient distinction among
+  normative roles | Conflating new propositions with syntheses". A67
+  §11.18.3: "The problem was not simply inconsistent filing by
+  contributors. The governing classification itself contained a
+  redundancy." ADR-084 withdrew the admitted SYNTHESIS (see the note of
+  today on CLAIM-tmp9vzzs).
+- **Amendment's own risks (CASE-300).** "Constitutional amendment
+  introducing new risks | Migration errors and reversed grammar changes":
+  10 grammar changes followed by a recorded error the change caused, and
+  4 undone within days (CASE-300's tally; A83 §8.1 repeats it).
+- **The census corrected (CASE-300, note of 2026-11-21).** A83 §8.5: the
+  census classed anthology-candidate as a redefinition left unpropagated;
+  the owner ruled it was not, and the finding that entries do not follow a
+  change of meaning was withdrawn. The record's own study of its grammar
+  needed the same correction it studies.
+
+A67's gloss: "Luria is not significant because its designers successfully
+anticipated every problem. It is significant because the organization
+employing it has acquired mechanisms through which at least some of those
+problems can become objects of constitutional inquiry and retained
+correction." That is this claim's quoted "maintaining the capacity to
+discover and correct the pathologies introduced by that apparatus", with
+the instances above. A83 §8.2's "A formally available distinction can
+remain operationally inert" is this claim's `inert-status` row.
+
+For the manuscript this list shows the thesis inside the exhibit: the
+problem arises in an organization where no model failed. Proposed change,
+waiting on the owner: none to the statement; a later version might add
+ADR-072, ADR-084 and CASE-300's errors to "The record's history". The
+wording is the assistant's (Claude, in this session); adopting it is the
+owner's call.

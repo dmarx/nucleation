@@ -1,0 +1,53 @@
+---
+status: Proposed
+title: 'effective reach'
+statement: >-
+  Effective reach: the decisions and circumstances a process can actually
+  influence through pursuing its criterion, directly or through the
+  indirect consequences of its activity, whether or not it is authorized or
+  entitled to; a fact about causal influence, not about authority
+version: 1
+tags:
+- society-and-governance
+- agency
+date: '2026-12-02'
+line:
+- rightful-power
+- organizational-normativity
+works:
+- organizational-origins-of-misalignment
+summary: >-
+  A58 §7.2.2 of the exchange "Branch · Branch · Propose Executive
+  Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "The decisions and
+  circumstances the process can actually influence through its activity";
+  A85 §2.2 calls the same quantity "effective jurisdiction". This entry
+  uses A58's name, since the quantity is causal and the record's
+  jurisdiction (TERM-181) is a matter of authority. DISTINCTION-tmpnhzl6
+  binds it to its neighbours. The wording is A's (ChatGPT, at A58 and A85
+  of the exchange "Branch · Branch · Propose Executive Summaries");
+  adopting it is the owner's call.
+---
+
+<!-- inactive-ok-file: TERM-181 — Proposed; the term whose senses this one separates -->
+
+# TERM-tmpranqq: effective reach
+
+## Definition
+
+A58 §7.2.2: "**Effective reach:** The decisions and circumstances the
+process can actually influence through its activity." It includes indirect
+influence: "a recommendation process can be authorized to rank content
+while possessing considerable indirect influence over the information
+environment in which its consumers develop their beliefs. An assessment of
+its effective reach must include those consequential relationships."
+
+A85 §2.2 names it "Effective jurisdiction | Which circumstances the process
+can influence through pursuing its objective". The name here is A58's. The
+quantity confers no authority, and calling it a jurisdiction invites the
+confusion the distinction exists to prevent.
+
+## Distinctions
+
+From TERM-181 (authorized jurisdiction), the validated domain
+(TERM-tmpiq223) and legitimate jurisdiction (TERM-tmpno7px), by
+DISTINCTION-tmpnhzl6.

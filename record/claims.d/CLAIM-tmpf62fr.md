@@ -107,3 +107,53 @@ unjust arrangement (all constituents viable and correctable under an
 unjust allocation); this claim could not. Whether to record the two as
 refinement, as complements, or as one to be revised into the other waits
 on the owner.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A71 §13.24 and A81 §20
+
+Two later statements by A of the manuscript's conception are variants of
+this claim, not rivals to it. That is the assistant's reading (Claude, in
+this session).
+
+**A71 §13.24**, "The positive conception of alignment" (ChatGPT,
+2026-12-01):
+
+> **A developing organization of intelligent service provision is
+> positively aligned insofar as it appropriately realizes justified
+> requirements, preserves the effective standing of legitimate
+> participants, and develops the capabilities through which their
+> cooperation remains legitimately governable under changing
+> circumstances.**
+
+It names the same objects as the statement here: the warrant of
+requirements, the standing of participants, the organization of authority
+as the organization develops. It splits them into five "dimensions"
+(productive, epistemic, normative, developmental, constitutional), which
+are a view, not further claims. §13.24.6, "None of these dimensions is
+independently sufficient", restates this claim's "distinct achievements".
+"Productive capability can increase within an unjust organization" is the
+case its `defeated_if` describes. A keeps the limit stated here: "It is not
+a complete decision procedure for every normative dispute." One difference:
+§13.24 says "positively aligned insofar as", a matter of degree, where this
+claim gives a definition. The degree reading changes nothing this claim
+rests on.
+
+**A81 §20**, "A stronger statement of the manuscript's central argument"
+(ChatGPT, 2026-12-01), ends:
+
+> The positive objective of alignment is therefore the development of
+> intelligent cooperation through which valuable capabilities and the
+> legitimate capacity to govern those capabilities become jointly more
+> realizable.
+
+This puts the conception as an objective to pursue, where this claim
+states a standard to meet. Its "jointly more realizable" is the language of
+CLAIM-tmpranb1 (justice can concern developing an organization so that
+justified demands become jointly realizable). So A81 §20 joins this claim
+to that one. A81 calls it "a manuscript-level integration". Whether the
+join adds anything beyond the two claims is an ADR-075 question, not
+settled here.
+
+Neither is filed as a new entry. The manuscript outline maps both to this claim
+(Chapter 8, step 7, in v3 and v4). Whether to record A71
+§13.24's wording as a revision of this statement is the owner's call. No
+change of status, statement or relations.

@@ -114,3 +114,35 @@ relieves anything. The new technology must actually enlarge R(g), and
 participants must adopt it, which is the separate question of
 realization. Nor does it say that relief is the only aim of regulation
 ([CLAIM-588](CLAIM-588.md)'s three design targets).
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A52 §4.17.3
+
+A52 §4.17.3 (ChatGPT, 2026-11-30 to 2026-12-01) defines a robust
+compatibility complex, "Krob(O;D,W) = {S ⊆ D : there exists π ∈ Π(O) such
+that for every w ∈ W, h(π,w) ∈ A(S)}", where W is the disturbance
+histories the organization must withstand. "If W is reduced while the
+available policies and acceptance conditions remain unchanged, robust
+compatibility can expand. A barrier preventing a class of harmful
+disturbances can therefore improve robust compatibility even where
+existential reachability does not expand." A's own reading: "The effect
+should be described as relief under a declared robust specification
+rather than as an enlargement of the existential possibilities of
+unchanged dynamics."
+
+What it qualifies: this claim's "cannot relieve frustration" holds for
+the complex it defines, C(g; D), whose faces ask only that some attainable
+history meet the demands. For the robust complex the inclusion does not
+carry over. CLAIM-582's witness is the instance: with ẏ = u + w and the
+demand |y| ≤ 0.1 on [0, 1], the demand is a face of the existential
+complex under |w| ≤ 2 (w ≡ 0 meets it) and is not a face of the robust
+one; the hard constraint |w| ≤ 1 makes it a robust face, while the
+existential complex does not grow. Both halves are held: CLAIM-582's
+robustness clause, and the ∃∀ complex in CLAIM-347's "Later versions"
+(A41 §5's 𝒦_f^rob). No new claim is needed.
+
+The assistant would propose that the claim's statement say "existential
+frustration", or that "What it does not say" add that a hard constraint
+excluding admitted disturbances can relieve frustration under a robust
+specification. Either wording change waits on the owner. The quotations
+are A's; the note is the assistant's (Claude, in this session). No status
+change.
