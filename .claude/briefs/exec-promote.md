@@ -1,6 +1,6 @@
 ---
 name: exec-promote
-version: 1
+version: 2
 status: current
 purpose: >-
   Promote a line's executive summary, written from its line view in a
@@ -8,7 +8,19 @@ purpose: >-
   against the current view, its black-sheep section turned into a
   statement of what was applied and what waits, its workshop notes left
   behind.
-used: []
+used:
+- date: '2026-12-02'
+  pr: the pull request promoting the twenty line summaries
+  outcome: >-
+    v1, twenty lines, seven workers (gamed-evaluators first rewritten with
+    summary-from-view v2 for its grown line). Every entry passed the
+    title, heading, code and directive checks. The refresh found the
+    promotion candidates badly undercounted everywhere (e.g.
+    distributed-agency 13 → 41). Flaws, fixed in v2: the refresh was
+    limited to "Its standing", so stale counts and pointers into the
+    dropped workshop notes stayed elsewhere (several workers bent the
+    rule to fix them); APPLIED was taken on trust where the pull request
+    was not merged.
 ---
 
 # Brief: promote a workshop summary to an EXEC entry
@@ -62,10 +74,15 @@ used: []
    - every count of entries resting on a member;
    - any standing that has since changed.
 
-   Read each code you keep. Change nothing else in the six sections.
+   Read each code you keep. Then, in the other five sections, correct
+   only what the refresh makes false: a count, "the most relied-on", a
+   standing, or a pointer to the workshop notes, which are not carried
+   over. Remove the pointer or reword the sentence. Change nothing else.
 4. **"Membership"**, in place of the black-sheep section, in three short
    parts, in the record's voice:
-   - what was applied: line additions and links, citing `{APPLIED}`;
+   - what was applied: line additions and links, citing `{APPLIED}`. If
+     a pull request in `{APPLIED}` is not merged, read its branch
+     read-only and report only what it carries;
    - what waits on the owner:
      - the drops still proposed, from `{PROPOSALS}`, grouped as the
        summary grouped them, with one line on why each group is not about
@@ -93,8 +110,18 @@ Under 30 lines per entry:
 
 ## Known failure modes
 
-None yet.
+- **Stale text outside "Its standing"** (v1): counts such as "eighteen
+  rest on CLAIM-571", which is now 75, and "see 'For the owner'"
+  pointing into notes that were not carried over.
+- **APPLIED taken on trust** (v1): where the pull request was unmerged,
+  some workers checked its branch and some did not.
+- **Committed mid-run** (v1, the lead's error): the lead staged the
+  whole directory while workers were writing, and committed scaffolds.
+  The lead commits only the files a worker reports.
 
 ## Changes
 
+- v2 (2026-12-02): the refresh may correct what it makes false outside
+  "Its standing"; an unmerged APPLIED is read from its branch. After its
+  first run.
 - v1 (2026-12-02): first version.
