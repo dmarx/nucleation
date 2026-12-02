@@ -39,7 +39,7 @@ On 2026-12-02 one session wrote five briefs:
 
 The fourth carried an error, membership judged by the writer's narrative
 with `line` treated as single-valued. It produced 971 proposed moves,
-most of them wrong (ADR-tmprvith, version 3). The error had first
+most of them wrong ([ADR-tmprvith](ADR-tmprvith.md), version 3). The error had first
 appeared in an earlier experiment's brief, and it was copied forward by
 paraphrase, because nothing kept the version that had been reviewed.
 
@@ -93,7 +93,7 @@ iterated on and the versions that work can be reused.
   - the session's five briefs are persisted with their parameters:
     - `exchange-ledger` (v1);
     - `exchange-filing` (v1);
-    - `summary-from-view` (v2, carrying ADR-tmprvith v3's corrected test);
+    - `summary-from-view` (v2, carrying [ADR-tmprvith](ADR-tmprvith.md) v3's corrected test);
     - `black-sheep-recheck` (v1);
     - `summary-polish` (retired).
   - **The first run from a persisted brief** is the recheck of the twenty
