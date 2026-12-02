@@ -1,0 +1,15 @@
+drop: CLAIM-1587 | a conduct rule about what an assistant's reports do, not what they show
+leave: QUESTION-368 | moral standing; only line it has; add a moral-status line if one is made
+keep: CLAIM-1583 CLAIM-414 CASE-126 TERM-072 CLAIM-1472 CASE-434 ARG-271 CLAIM-460 QUESTION-255
+add distributed-agency: CLAIM-414 CASE-126 | also about a whole's operative direction
+add organization-of-perspective: TERM-072 | used mostly there
+add evidence-for-experience: LEAD-112 | gaps: advances QUESTION-048
+link: CLAIM-1583 bears_on QUESTION-560
+link: CLAIM-414 bears_on QUESTION-254
+link: CLAIM-1472 bears_on QUESTION-559
+link: CLAIM-460 bears_on QUESTION-048
+link: CLAIM-643 rests_on CLAIM-460 | or cites it
+link: QUESTION-255 refines QUESTION-254
+link: CLAIM-1418 bears_on QUESTION-048 | gaps
+link: QUESTION-559 refines QUESTION-059 | gaps; or presupposes, or add this line to QUESTION-059
+newline: moral status: QUESTION-368 | if one is made
