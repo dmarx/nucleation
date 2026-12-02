@@ -130,13 +130,29 @@ def last_revised(fm: dict) -> str:
     return max(dates)
 
 
-def reliance(entries: dict) -> collections.Counter:
-    """How many entries name each code among their stored premises."""
-    count = collections.Counter()
-    for fm in entries.values():
+def reliance(entries: dict, direct: bool = False) -> collections.Counter:
+    """How many entries rest on each code through their stored premises.
+    By default counted through the chain, as luria's pending report counts
+    "relied on" (ADR-156's threshold uses that count); with direct=True,
+    only the entries that name it themselves."""
+    rev = collections.defaultdict(set)
+    for c, fm in entries.items():
         for field in PREMISES:
-            for c in set(as_list(fm.get(field))):
-                count[c] += 1
+            for x in set(as_list(fm.get(field))):
+                if x != c:
+                    rev[x].add(c)
+    count = collections.Counter()
+    for x in list(rev):
+        if direct:
+            count[x] = len(rev[x])
+            continue
+        seen, todo = set(), [x]
+        while todo:
+            for y in rev[todo.pop()] - seen:
+                seen.add(y)
+                todo.append(y)
+        seen.discard(x)
+        count[x] = len(seen)
     return count
 
 
@@ -250,9 +266,13 @@ def render(entries: dict, line: str, generated: str) -> str:
     out.append("")
 
     answered = collections.defaultdict(list)
+    bearing = collections.defaultdict(list)
     for c, fm in entries.items():
         for q in as_list(fm.get("answers")):
             answered[q].append(c)
+        if scheme(c) == "CLAIM":
+            for q in as_list(fm.get("bears_on")):
+                bearing[q].append(c)
     qs = [c for c in mem if scheme(c) == "QUESTION"
           and entries[c].get("status") == "Open"]
     out += ["## Open questions", "",
@@ -260,15 +280,22 @@ def render(entries: dict, line: str, generated: str) -> str:
     for q in sorted(qs, key=lambda c: (-rel[c] - len(answered.get(c, [])),
                                        sort_key(c))):
         a = answered.get(q, [])
-        out.append(f"- {q}: {title(entries, q)}"
-                   + (f" (answers offered: {', '.join(sorted(a, key=sort_key))})"
-                      if a else " (no answer offered)"))
+        b = [c for c in bearing.get(q, []) if c not in a]
+        note = []
+        if a:
+            note.append(f"answers offered: {', '.join(sorted(a, key=sort_key))}")
+        if b:
+            note.append(f"bearing on it: {', '.join(sorted(b, key=sort_key))}")
+        out.append(f"- {q}: {title(entries, q)} ("
+                   + ("; ".join(note) if note else "no answer offered, "
+                      "no claim bearing on it") + ")")
     if not qs:
         out.append("- None.")
     out.append("")
 
     out += ["## Load-bearing members", "",
-            "Members on which three or more entries rest.", ""]
+            "Members on which three or more entries rest, counted through the "
+            "chain as luria's pending report counts.", ""]
     heavy = sorted((c for c in mem if rel[c] >= 3),
                    key=lambda c: (-rel[c], sort_key(c)))
     for c in heavy:

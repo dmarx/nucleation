@@ -59,7 +59,10 @@ def test_last_revised_reads_history():
 
 def test_reliance_counts_stored_premises():
     r = lv.reliance(_entries())
-    assert r["CLAIM-1"] == 2 and r["CLAIM-3"] == 1
+    # through the chain, as luria's pending report counts: CLAIM-2 and
+    # CLAIM-3 rest on CLAIM-1, and CLAIM-5 rests on CLAIM-3
+    assert r["CLAIM-1"] == 3 and r["CLAIM-3"] == 1
+    assert lv.reliance(_entries(), direct=True)["CLAIM-1"] == 2
 
 
 def test_coverage_reports_uncovered_in_force_and_filed_since():
@@ -127,3 +130,10 @@ def test_promotion_candidates_and_derived_members():
     assert "Promotion candidates (Proposed, 5 or more rest on it): CLAIM-2." in out
     assert "## Derived but not yet adopted" in out
     assert "- CLAIM-2 (5 rest on it)" in out
+
+
+def test_open_questions_show_bearing_claims_beside_answers():
+    e = _entries()
+    e["CLAIM-2"]["bears_on"] = ["QUESTION-1"]
+    out = lv.render(e, "l", generated="2026-12-02")
+    assert "QUESTION-1" in out and "bearing on it: CLAIM-2" in out
