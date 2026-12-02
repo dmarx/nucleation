@@ -50,6 +50,7 @@ used:
 | `summary-from-view.md` | current | writing a line's executive summary from its line view |
 | `black-sheep-recheck.md` | current | re-checking a summary's black-sheep section under the corrected test |
 | `cross-line-compile.md` | current | compiling a set of summaries' membership and link proposals into one table for the owner |
+| `exec-promote.md` | current | promoting a workshop summary to an EXEC entry, refreshed against the current view |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
 The reader's brief for a single work stays in the read-and-file skill,
