@@ -34,6 +34,10 @@ IN_FORCE = {"LIT": "Active", "NOTE": "Read", "THEORY": "Active",
 ACCOUNTS = ("SYNTHESIS", "EXEC")
 RETIRED = ("Superseded", "Rejected")
 PREMISES = ("rests_on", "grounds", "uses", "premises")
+RELATIONS = ("rests_on", "grounds", "uses", "answers", "bears_on",
+             "complements", "corroborates", "objects_to", "undercuts",
+             "illustrates", "counterexample_to", "concludes", "advances",
+             "between", "draws_on")
 ORDER = ("CLAIM", "QUESTION", "TERM", "CASE", "ARG", "DISTINCTION", "LEAD",
          "THEORY")
 
@@ -266,7 +270,26 @@ def render(entries: dict, line: str, generated: str) -> str:
                       if a else " (no answer offered)"))
     if not qs:
         out.append("- None.")
-    out += ["", "The line's chains of support are in `docs/argument-lines.md`; "
+    out += ["", "## All members", "",
+            "Every member, by scheme; in force first, most relied on first. "
+            "Each line gives the standing, how many entries rest on it, and "
+            "its stored relations to other members of the line.", ""]
+    for s in sorted({scheme(c) for c in mem}, key=lambda s: sort_key(s + "-0")):
+        out += [f"### {s}", ""]
+        rows = sorted((c for c in mem if scheme(c) == s),
+                      key=lambda c: (not in_force(c, entries[c]), -rel[c],
+                                     sort_key(c)))
+        for c in rows:
+            links = []
+            for field in RELATIONS:
+                inside = [x for x in as_list(entries[c].get(field)) if x in mem]
+                if inside:
+                    links.append(f"{field} {', '.join(inside)}")
+            out.append(f"- {c}, {entries[c].get('status')}, {rel[c]} rest on "
+                       f"it: {title(entries, c)}"
+                       + (f" [{'; '.join(links)}]" if links else ""))
+        out.append("")
+    out += ["The line's chains of support are in `docs/argument-lines.md`; "
             "its parts' relations, by `scratch/formal/line_parts.py`.", ""]
     return "\n".join(out)
 

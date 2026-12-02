@@ -84,3 +84,10 @@ def test_render_names_the_line_and_its_account():
     assert "# Line view: l" in out
     assert "SYNTHESIS-1" in out
     assert "CLAIM-3" in out
+
+
+def test_render_lists_every_member_with_relations_inside_the_line():
+    out = lv.render(_entries(), "l", generated="2026-12-02")
+    assert "## All members" in out
+    assert "- CLAIM-2, Proposed, 0 rest on it:  [rests_on CLAIM-1]" in out
+    assert "CLAIM-5" not in out.split("## All members")[1]
