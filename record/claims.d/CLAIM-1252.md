@@ -174,3 +174,11 @@ the owner's U14 ([CLAIM-1293](CLAIM-1293.md), [TERM-174](../terms.d/TERM-174.md)
 have a claim become consequential under an arrangement. The wording is
 the assistant's (Claude, in this session); adopting it is the owner's
 call.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A37 §5 and A39 Section 16.7
+
+A37 §5 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30) cites this claim ("standing concerns what an agent is entitled to optimize, not merely which interests appear within its objective"), correctly as Proposed, and adds two things.
+
+First, a table of six achievements it takes to be separable: "Legibility", "Productive competence", "Joint realizability", "Operational standing", "Normative warrant" and "Normative efficacy", with "A producer can achieve the first three while failing the latter three." No construction separates the three from the three; the record holds the pieces ([CLAIM-523](CLAIM-523.md), [CLAIM-725](CLAIM-725.md), [TERM-174](../terms.d/TERM-174.md)), not the split.
+
+Second, a separating case, repeated in A39's Section 16.7: two providers, one accommodating consumers "whenever doing so advances its commercial objective", the other "additionally governed by commitments that remain effective when accommodating those requirements ceases to advance its commercial objective". "Their difference may become visible only when the producer's interests and the consumers' justified claims diverge." A's conclusion: "**An aligned relationship is not merely one in which the interests of different participants happen to coincide. It is one in which justified claims can remain consequential when those interests diverge.**" That is this claim's own "discriminating test", "what happens when respecting their justified claims ceases to be profitable", carried from corporations to AI service providers. It adds no new support, since the case is described, not constructed; it is the form in which the organizational-origins-of-misalignment manuscript would use this claim (A43's outline §6.4). No change proposed. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

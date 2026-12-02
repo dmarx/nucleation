@@ -353,3 +353,24 @@ cited.
   conditional), or that [CASE-246](../cases.d/CASE-246.md)'s or [CASE-249](../cases.d/CASE-249.md)'s figures measure anything.
 - Which sense of "organization" its claims mean; none declares one.
 - Anything with standing of its own.
+
+## Note of 2026-12-02: a held component left out
+
+Found by the assistant (Claude, in this session) while auditing A12 §2 of
+the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), whose
+draft executive summary of organizational-normativity states the
+incentive "not to discover" violations against [CLAIM-662](../claims.d/CLAIM-662.md) alone. [CLAIM-1064](../claims.d/CLAIM-1064.md)
+(Active, demonstrated, line organizational-normativity, filed
+2026-11-23), "Penalized discovery makes inquiry never pay", proves the
+strong form for an institution deciding each period how much to inquire:
+where recognized violations are penalized, discovery earns nothing and
+remediation lags, inquiry that only reveals requirements never raises the
+score on any path, so an institution acting on that score makes no
+inquiry. It extends [CLAIM-662](../claims.d/CLAIM-662.md)'s step 4 and belongs in this synthesis's
+"Costly discovery" step. This synthesis does not integrate it, and
+[SYNTHESIS-038](SYNTHESIS-038.md), built over this one, does not either. The same paragraph
+gives [CLAIM-662](../claims.d/CLAIM-662.md) as Proposed; it is now Active.
+
+Proposed change, waiting on the owner: a new version adding [CLAIM-1064](../claims.d/CLAIM-1064.md) to
+`integrates` and to "Costly discovery", and correcting [CLAIM-662](../claims.d/CLAIM-662.md)'s status
+there.

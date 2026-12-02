@@ -65,6 +65,7 @@ summary: >-
   in the note of 2026-11-26 on [TERM-167](../terms.d/TERM-167.md), are the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1252 CLAIM-1334 CLAIM-1287 CLAIM-1251 CLAIM-656 CLAIM-1326 CLAIM-667 SYNTHESIS-121 SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 SYNTHESIS-093 TERM-162 TERM-167 CLAIM-1429 CLAIM-1241 TERM-181 — Proposed, open or new; the claims it rests on, the accounts it cites, the terms its formal criterion uses, and the entries filed with it -->
+<!-- inactive-ok-file: CLAIM-1104 CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1453: A platform for institutional alignment must govern development
 
@@ -164,3 +165,57 @@ Gaps.
    the requirement on which the others' recursion depends.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A35 §16
+
+On the owner's U18 ("we should present the prescriptive recommendations
+that are consequent from our argument independently from our exhibition of
+how luria satisfies those prescriptions"), A35 §16 derives eight
+prescriptions for "the organization of developmental cooperation". It
+does not cite this claim, and it calls the separation "a more distinctive
+prescriptive contribution". Most of the eight are requirements this claim
+already holds:
+
+| A35 | Prescription | Here |
+|---|---|---|
+| §16.1 | Govern the portfolio of requirements, not their individual realization | R2, and the commitment "The institution organizes heterogeneous demands"; its three responses to an incompatibility (transform, legitimately reconsider, exclude) are [CLAIM-361](CLAIM-361.md)'s |
+| §16.2 | Acquire constraints selectively | not held; R9 tells maintenance from waste only for governing capacities |
+| §16.3 | Organize inquiry around persistent obstructions | R11 in part; the obstruction as an object of inquiry is new |
+| §16.4 | Distinguish productive competence from governing authority | R3, R4 |
+| §16.5 | Maintain the conditions of independent assurance | R6 |
+| §16.6 | Maintain the capacity to govern dependence | R10, R9, and R5's contestation |
+| §16.7 | Match the dynamics of governance to the dynamics of production | not held; R8 only in part |
+| §16.8 | Preserve the capacity for reflexive governance | R7, R12 |
+
+R1, R13 and R14 have no counterpart in A35.
+
+**What is new.** Three things:
+
+- §16.2's appraisal of a constraint: "The work embodied in its
+  construction. The subsequent work its maintenance makes unnecessary. The
+  capabilities it makes available within operative resource bounds. The
+  alternatives it makes more difficult or inaccessible. The costs and
+  conditions of its revision or removal." This is [CLAIM-761](CLAIM-761.md) and [CLAIM-1104](CLAIM-1104.md)
+  turned into a test.
+- §16.3, built on the exchange's account of obstructions individuated by
+  rate differences (the owner's U16): "The organization should be capable
+  of learning at the level at which the obstruction is generated."
+- §16.7, rate matching: "Governance must organize a diversity of response
+  rates rather than applying one uniform rate of adaptation to all
+  organizational commitments". Its grounds are [CLAIM-740](CLAIM-740.md), [CLAIM-1152](CLAIM-1152.md) and
+  [CLAIM-730](CLAIM-730.md).
+
+**The gap they share.** Their normativity is stated only negatively: "The
+prescriptions are not derived from organizational persistence alone. An
+arrangement can persist while inadequately serving those who participate
+in or depend upon it. Rather, they follow from considering what an
+organization must maintain if it is to remain capable of accommodating
+independently justified requirements". Neither A35 nor this claim says
+what makes a requirement independently justified. The owner's U19 asks the
+record's accounts of justice and standing to supply that. That is the
+question filed from that turn, which bears on this claim.
+
+A proposed change, waiting on the owner: if this claim is revised, add the
+three new items as requirements and cite the U19 question as its open
+ground. The wording is the assistant's (Claude, in this session); adopting
+it is the owner's call.

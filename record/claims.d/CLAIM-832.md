@@ -116,3 +116,18 @@ Park and colleagues ([LIT-2990](../literature.d/LIT-2990.md), [NOTE-2260](../not
 **background.** Their route to heavy-tailed weight spectra under SGD,
 Σ = H⁻¹FH⁻¹ with a power-law Hessian density near zero, is by their account
 "purely schematic" and "highly heuristic". No relation.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §7
+
+A18 §7 (ChatGPT, 2026-11-30): the claim "states in its front matter that
+for an event-size distribution proportional to s^(−τ), with τ<2, small
+events dominate the count while large events dominate the total. Its body
+gives the correct narrower interval: 1<τ<2." Per logarithmic interval the
+count goes as s^(1−τ) and the total as s^(2−τ), so the two favour opposite
+ends only for 1 < τ < 2; below τ = 1 large sizes dominate both. The
+assistant checked this; it is right, and the defeater already says 1 < τ
+< 2. A's disposition: "A narrow correction to the statement ... Its body
+already contains the necessary condition, so no new claim is needed." The
+assistant would propose the same: the statement and title to read 1 < τ <
+2. The critical branching case, τ = 3/2, is untouched. The change waits on
+the owner.

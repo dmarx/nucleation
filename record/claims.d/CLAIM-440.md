@@ -536,3 +536,25 @@ The owner's [CLAIM-1411](CLAIM-1411.md) is written into consequence 1 (version 8
 objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, through exits 1, 2 and
 4, and [CLAIM-468](CLAIM-468.md) on clause 3, [CLAIM-505](CLAIM-505.md)'s reply being Proposed. Its term
 [TERM-076](../terms.d/TERM-076.md) is Proposed on the same two.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §3
+
+<!-- inactive-ok-block: CLAIM-1411 CLAIM-441 CLAIM-468 CLAIM-505 — Proposed; the conceded objection, the two open ones, the reply and the term -->
+
+A20 §3 (ChatGPT, 2026-11-30) reviewed this claim for standing and agrees
+with the note of 2026-11-30: [CLAIM-441](CLAIM-441.md) and [CLAIM-468](CLAIM-468.md) are unanswered. (A
+does not mention [CLAIM-505](CLAIM-505.md), the Proposed reply to [CLAIM-468](CLAIM-468.md).) It finds one
+thing the version 8 revision left behind: "The claim's defeater concerning
+valenced states in a system with no contested pair in its record of wins
+should be reconciled with the distinction now conceded. Absence of observed
+wins is no longer by itself evidence against the proposed disposition."
+Version 8 conceded the owner's [CLAIM-1411](CLAIM-1411.md) in consequence 1: where no pair
+is contested in the window, valence is unobserved, not absent, unless the
+rankings agree on every pair. The first clause of `defeated_if` still
+counts valenced states "in a system with no contested pair in its record
+of wins" against the claim, which on the conceded reading the claim no
+longer rules out. The assistant would propose that the clause read "in a
+system whose rankings agree on every pair", the case consequence 1 still
+calls absent. The change waits on the owner. A20 also proposes measuring
+experienced valence, goal-conduciveness, control precedence, persistence
+and latent disagreement apart; that is a design, not filed here.

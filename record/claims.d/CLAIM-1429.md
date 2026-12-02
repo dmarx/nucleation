@@ -50,6 +50,7 @@ summary: >-
   Luria as a response to the couplings of [CLAIM-1334](CLAIM-1334.md) and [CLAIM-1064](CLAIM-1064.md). The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1334 CLAIM-181 CLAIM-789 CLAIM-1390 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
+<!-- inactive-ok-file: CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1429: Luria keeps apart what misaligned institutions couple
 
@@ -125,3 +126,53 @@ A13's §4 claim, that acknowledgements are "a concrete partial response" to
 what that incentive needs. [CLAIM-181](CLAIM-181.md) is the standing objection: the
 grammar that keeps these things apart is also the grammar that forces the
 moves it lacks words for.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A21 §7 and A35 §19
+
+**A21 §7 is A's rewrite, not this claim's list.** A21's table "Luria as an
+institutional alignment technology" says "This interpretation is developed
+in CLAIM-1429". It recasts this claim as failure → response pairs:
+- "Evidence becomes illegible" → "Explicit, extensible representational
+  grammar";
+- "Commitments persist after their justification fails" → "Status-aware
+  dependency checks";
+- "Discovery becomes costly because it attracts penalties" → "Separation
+  of findings and enforcement";
+- "Exceptions disappear from consideration" → "Accounted
+  acknowledgements";
+- "Existing standards prevent their own criticism" → "Governed schema
+  revision";
+- "Institutional history is rewritten" → "Persistent identity and revision
+  provenance".
+Several rows map onto this claim's table, but not one to one. Separate
+schemes and the `inert-status` check do not appear in A21. "Revision
+provenance" and "extensible representational grammar" are A21's own. A
+reader should cite the table above, not A21's.
+
+**Realization versus representation (A35).** A35's closing commentary
+names the distinction this claim's last clause draws ("at the level of a
+record's representations and not of what any agent may do"). A35 asks
+that it be insisted on "throughout the paper": "the realization of an
+organizational function" against "the representation of that function".
+Its examples: Luria "can generate review obligations without ensuring that
+the reviewing organization has sufficient resources to discharge them. It
+can make exceptions visible without guaranteeing that the exceptions are
+justified." [CLAIM-1390](CLAIM-1390.md) says the same for enforcement. A35 offers it as a
+manuscript principle and adds no new content to this claim.
+
+**A35 §19.8's scorecard is unchecked.** A35 scores Luria and Nucleation
+against its eight prescriptions (see the note of 2026-12-02 on [CLAIM-1453](CLAIM-1453.md)).
+Each row has a "Realization" and a "What remains outside" column. Its
+realizations include "review responsibilities", "Reproducible checks,
+dependency reports and addressable evidence" and "Automated checks and
+persistent structures for reconsideration". Unlike this claim's table,
+none was checked against Luria's code or documentation. Its line "Some
+capabilities are supplied by Luria's machinery. Others are realized
+through the schemes, standing conventions, procedures and authorities
+maintained by the Nucleation research organization. The full achievement
+belongs to their composition" is a split this claim's table does not draw
+by row.
+
+Checking the scorecard's rows the way this table's were checked is left
+open. The wording is the assistant's (Claude, in this session); adopting
+it is the owner's call.

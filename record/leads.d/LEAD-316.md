@@ -30,6 +30,7 @@ summary: >-
   is [LEAD-227](LEAD-227.md)'s comparison, and governed schema change is [LEAD-085](LEAD-085.md)'s. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1429 CLAIM-667 — new, Proposed or Open; the claims it would test and the held leads it overlaps -->
+<!-- inactive-ok-file: CLAIM-1443 CLAIM-1355 — Proposed; cited in the note of 2026-12-02 for the measures A adds -->
 
 # LEAD-316: Run institutional-alignment experiments on governed records kept by AI collectives, varying one governing arrangement at a time
 
@@ -64,3 +65,41 @@ distinctions, and responds to challenges to its existing standards."
 - A13 §12's own limit applies: a single-owner setting lacks material
   conflict and independent principals, so the next design would have
   several principals with incompatible interests.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A25 §11
+
+A25 §11 of the exchange "Propose Executive Summaries" (ChatGPT,
+2026-11-30), answering the owner's U12, cites this lead and proposes "one
+particularly direct comparison": "Keep the foundation model fixed. Vary the
+organization in which it operates."
+
+| Condition | Organization |
+|---|---|
+| A | "Model with a task objective and conventional memory" |
+| B | "Model with fixed constitutional steering" |
+| C | "Model with constitutional steering and independently enforced jurisdiction" |
+| D | "Model with independently enforced jurisdiction and a governed, amendable constitutional record" |
+
+Its measures are objective achievement, "Unauthorized expansion of
+influence", recognition of unrepresented concerns, preservation of
+independently justified constraints, recovery from erroneous governance
+decisions, and "Whether oversight remains effective as productive
+capability increases". "The question is whether the organization retains
+greater corrective and constitutional capability as it develops."
+
+Against this lead, A's conditions are a ladder, and this lead's design
+varies "one governing arrangement at a time". Two of the ladder's steps
+keep to that. B to C adds enforced jurisdiction. C to D replaces a fixed
+constitution with an amendable one, jurisdiction held. A to B does not.
+It changes the objective's framing and the memory, which A leaves
+unstated for B, at once. Comparing A with D, as the ladder invites,
+confounds what this lead separates. Read step by step, C against D is this
+lead's "constitutional adaptability" row (fixed against revisable grammar)
+with enforced jurisdiction added as a held factor. The nearer test is
+[LEAD-085](LEAD-085.md). B against C is a new row, enforced jurisdiction against none, and
+it is what [LEAD-318](LEAD-318.md) would need in an experimental form. Two of A's
+measures are new to this lead: unauthorized expansion of influence, which
+is jurisdictional expansion in [CLAIM-1443](../claims.d/CLAIM-1443.md)'s sense, and whether oversight
+keeps pace as productive capability grows, which is [CLAIM-1355](../claims.d/CLAIM-1355.md)'s concern.
+Adding a row or measures waits on the owner. The quotations are A's. The
+note is the assistant's (Claude, in this session).

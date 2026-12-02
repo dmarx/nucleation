@@ -146,3 +146,24 @@ stored results needs that repository, which is not in this checkout. The
 concession of [CLAIM-1185](../claims.d/CLAIM-1185.md) on [CLAIM-1024](../claims.d/CLAIM-1024.md) is due and is the owner's. The pass
 is described in the curation entry of that date. The note is the
 assistant's (Claude, in this session).
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A14 §2
+
+A14 §2 of the exchange "Propose Executive Summaries" (ChatGPT,
+2026-11-30), after listing the most relied-on Proposed claims met while
+drafting executive summaries, sorts why such an entry stays Proposed: "The
+corresponding status review should distinguish at least three reasons an
+entry remains Proposed despite substantial reliance: Its result is
+demonstrated, but it has not received an admission decision. Its
+underlying result is established, but its interpretation or scope remains
+contested. Its thesis is genuinely untested, despite subsequent work
+relying on it. These warrant different treatments. A dependency count
+alone should not result in promotion."
+
+The last sentence is this lead's caution already. What the sorting adds is
+a reason for each kept entry, where the first worklist's three groups
+(promotable now, after a stated fix, kept) sort by what to do: A's first
+reason maps to "promotable now", its second to "after a stated fix" (a
+narrowed title or scope), and its third is a reason to keep. A's voice;
+whether the review's worklist records the reason as well as the action is
+the owner's call.

@@ -107,3 +107,35 @@ independent, so that fixing one leaves the other.
   they are reported.
 - Not that positive appraisal is the only thing silence hides.
 - Not which estimate of p is available in a given organization.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A16 §2
+
+A16 §2 of the exchange "Propose Executive Summaries" (ChatGPT,
+2026-11-30), drafting the line's synthesis, qualifies the second remedy.
+A: "The demonstrated non-identifiability of a problem-only monitoring
+channel stands. The remedy concerning an independently estimated
+reporting probability needs narrowing. For exact expected reports R = pD,
+a known p identifies D only where p is strictly positive. At p = 0, every
+D produces the same R, and knowledge of p does not distinguish absent
+problems from completely suppressed reports." And: "For finite observed
+reports, a positive reporting probability does not eliminate sampling
+uncertainty." Its remedy for the suppressed case: "Independent
+observation of the conditions reported, or an intervention restoring a
+positive reporting channel."
+
+The assistant (Claude, in this session) checks it against the derivation
+above. The derivation's states are D = 0 and (p = 0, D > 0); an estimate
+of p tells them apart only in the sense that a positive estimate makes
+silence mean D = 0 and a zero estimate makes silence uninformative. At
+p = 0 it does not tell D = 0 from D > 0, which is what "separates nothing
+wrong from unreported" was read to promise. A is right, and the point
+falls under none of the claim's "What it does not say".
+
+Proposed change, waiting on the owner: a version 2 whose statement ends
+"… and an estimate of the reporting rate that does not come from the
+reports, which, where that rate is positive, separates nothing wrong
+from unreported, and where it is zero shows only that silence carries no
+information about problems", with A's two remedies for complete
+suppression added to the body. The title's result is unchanged. The line
+synthesis of self-correction ([SYNTHESIS-tmp5yrlq](../syntheses.d/SYNTHESIS-tmp5yrlq.md)) names the qualification
+under "Not stated on the record" until then.

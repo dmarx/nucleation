@@ -100,3 +100,46 @@ constitutional capacity:
 - **"Effectively" carries the weight.** Participation that changes nothing
   is not a constitutional capability; what counts as effective is the
   question [CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements answer for correction.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §4 and A25 §10
+
+A23 §4 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30),
+on constitutional steering of AI: "**What happens when the constitution's
+own distinctions are inadequate for characterizing the situations it
+governs?** A system can become increasingly competent at applying a
+constitution without becoming increasingly competent at recognizing
+inadequacies in that constitution. These are different capabilities." A25
+§10, after "Governance itself becomes an ongoing inquiry", splits an AI
+organization's capacities four ways:
+
+| Capacity | Function |
+|---|---|
+| Productive | "Pursue established objectives" |
+| Epistemic | "Recognize discrepancies and inadequacies" |
+| Corrective | "Execute justified revisions" |
+| Constitutional | "Reconsider governing purposes, jurisdictions and arrangements" |
+
+"Improving productive capability does not necessarily improve any of the
+other three. Indeed, the development of productive capability can erode
+them." A does not cite this term.
+
+Against the term. A23's pair is this term's distinction applied to a
+constitution an AI operates under. Applying the constitution is productive
+in this term's functional sense. Recognizing its inadequacy is part of
+what the definition calls constitutional ("determining, contesting,
+evaluating and revising"). A25's four-way split divides this term's
+constitutional capability. Its "epistemic" capacity is the evaluating and
+contesting, its "corrective" is executing revisions, and its
+"constitutional" keeps the reconsidering of purposes. That sits uneasily
+with this term's own exclusion: a constitutional capability "is a
+capability to change the arrangement one is part of, not to inquire into
+it". A's epistemic capacity is inquiry, and the definition both includes
+evaluating and excludes inquiring. A's split suggests the definition would
+read more cleanly with recognition of inadequacy named as a part of its
+own, as [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) (filed from A23 §6) separates constitutional
+inquiry from constitutional authority. A's claim that productive growth
+"can erode" the rest is asserted there. This term's A4 §11 ("AI could
+absorb both productive functions and the meta-functions by which humans
+govern their delegation") gives the mechanism A does not. Any revision of
+the definition waits on the owner. The quotations are A's. The note is
+the assistant's (Claude, in this session). No status change.

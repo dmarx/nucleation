@@ -654,3 +654,61 @@ assume that contractual change is always slow. A breach, emergency,
 objection or successful renegotiation could produce rapid
 reorganization", which is a case outside this claim's window, where the
 rate separation fails. An application; no change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §2
+
+
+A20 §2 (ChatGPT, 2026-11-30) reviewed this claim for standing. Two points.
+
+- **Rates without coupling.** A sets ẋ = −100x, ẏ = −y beside ẋ = −100(x −
+  y), ẏ = −y: "Both systems possess substantial rate differences. Only the
+  second develops the illustrated slaving relation". A itself says this "is
+  not a new objection"; the defeater already holds it ("slowness makes a
+  constraint available, not that it makes one effective"). A's proposed
+  wording adds "where coupled dynamics settle into an attracting relation".
+- **The edge to [CLAIM-477](CLAIM-477.md).** "The mechanism established by fast-slow
+  dynamical models does not require accepting the unrestricted
+  relata–realization analogy." A would recheck `rests_on: CLAIM-477` once
+  the wording is fixed, "not made simply to facilitate promotion".
+
+A's review does not mention [CLAIM-1088](CLAIM-1088.md), this claim's live objection that
+phase mixing closes a law with no rate difference. Coupling bears on
+whether rate differences suffice; [CLAIM-1088](CLAIM-1088.md) on whether they are
+necessary. A narrowing would have to answer both. A also proposes
+reviewing [CLAIM-780](CLAIM-780.md)'s resistance bound on its own; the assistant checked
+its statement of the bound against [CLAIM-780](CLAIM-780.md)'s defeater, and they agree.
+The rewording and the edge wait on the owner.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §7
+
+
+A23 §7 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30),
+headed "Three timescales of steering", sets an agent's organization in
+three tiers. "Fast — deliberation" covers responses, plans and hypotheses.
+"Intermediate — maintained knowledge" covers claims, evidence and
+procedures. "Slow — governing organization" covers grammar,
+constitutional principles and amendment procedures. "The slower
+organization constrains the faster activity. But the faster activity can
+produce evidence motivating revision of the slower organization. This is
+the bidirectional relationship investigated in CLAIM-478." A's design
+rules: "Reasoning can remain flexible without continuously renegotiating
+its foundations. Knowledge can change without every change becoming
+constitutional. Constitutional commitments can remain stable without
+becoming permanently immune to inquiry." A marks the tiers as
+"Illustrative relative persistence, not measured timescales".
+
+This is A's governance reading, and it reaches past what this claim says.
+The claim concerns degrees of freedom that settle at different rates,
+where the relation the fast ones settle into constrains over a window. A's
+tiers are rates of permitted revision set by decision, not rates of
+settling. Its "bidirectional relationship" matches only the claim's
+second clause, that organization can make new rate differences, and only
+by analogy. A cites the claim without giving its standing (Proposed). The
+reading's own risk is [CLAIM-1355](CLAIM-1355.md) (Proposed): governance can improve and
+still fall behind what it governs. A slow tier kept stable on purpose is
+the case where that happens. Whether constitutional stability is a rate
+difference in this claim's sense, or a stipulated one that only borrows the
+form, is open. No edge is proposed. A related claim filed from the same
+turn, [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md), puts amendment authority in a separate function
+rather than in a slower one. The quotations are A's. The note is the
+assistant's (Claude, in this session). No status change.
