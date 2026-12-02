@@ -1,6 +1,6 @@
 ### Added
 
-- **Persisted briefs** (ADR-tmphui0u, at the owner's word). The prompts
+- **Persisted briefs** ([ADR-tmphui0u](record/decisions.d/ADR-tmphui0u.md), at the owner's word). The prompts
   given to delegated workers now live in `.claude/briefs/`, each with:
   - a version and a status;
   - the runs it was used in, with their outcomes;
