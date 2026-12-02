@@ -117,7 +117,7 @@ claim used both: "granted authority" in A6 §3 and "the distribution of
 causal authority" in A6 §4. Version 2 states the claim in effective reach
 ([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). It now rests on the owner's [CLAIM-tmpufy2l](CLAIM-tmpufy2l.md), which
 says authorization bears on harm only through the reach it governs. It
-keeps TERM-181 in `uses` until the naming of the two sides is settled
+keeps [TERM-181](../terms.d/TERM-181.md) in `uses` until the naming of the two sides is settled
 (the workbench entry of 2026-12-02 on naming jurisdiction and reach). The title and defeater change
 to match. The three theses above read with "reach" for "jurisdiction",
 and the third is still the claim's empirical content. The revision is the

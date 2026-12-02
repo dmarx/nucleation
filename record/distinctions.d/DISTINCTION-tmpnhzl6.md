@@ -138,8 +138,8 @@ This distinction already held the two senses apart as authorized
 jurisdiction ([TERM-181](../terms.d/TERM-181.md)) and effective reach ([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). The owner's
 reading settles three things it left open:
 
-- What the two sides are called is open. TERM-181's name says authority,
-  and the owner reads its use in CLAIM-1400 as influence. The same day,
+- What the two sides are called is open. [TERM-181](../terms.d/TERM-181.md)'s name says authority,
+  and the owner reads its use in [CLAIM-1400](../claims.d/CLAIM-1400.md) as influence. The same day,
   the owner suggested renaming "optimization jurisdiction" toward "scope
   of influence" and asked that the naming be workshopped on its own. The
   workbench entry of 2026-12-02 on naming jurisdiction and reach holds the
