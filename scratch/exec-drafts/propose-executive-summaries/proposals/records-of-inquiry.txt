@@ -1,0 +1,14 @@
+drop: CLAIM-1291 CLAIM-1330 CLAIM-1346 CLAIM-1344 CLAIM-1304 LEAD-282 | publishing infrastructure (scholarly-publishing's)
+drop: CLAIM-1127 | when probes certify an optimized system, not records
+add gamed-evaluators: CLAIM-1127 CLAIM-266 | an evaluator selected against
+add learning-and-inquiry: QUESTION-496 CLAIM-763 CLAIM-764 | how an inquiry chooses its methods
+add scholarly-publishing: LEAD-258 CLAIM-1338 CLAIM-1536 | assessment; publishing programme; curated feeds
+add formal-apparatus: QUESTION-229 | lines of CLAIM-369, which uses the same reading
+add distributed-agency: QUESTION-229 | lines of CLAIM-369
+drop: QUESTION-229 | ecology, not records (after adding formal-apparatus, distributed-agency)
+keep: CLAIM-266 QUESTION-496 CLAIM-763 CLAIM-764 LEAD-258 CLAIM-1338 CLAIM-1536 CLAIM-1314 CLAIM-1283 TERM-175 CLAIM-1273 CLAIM-1224 CLAIM-1292 CLAIM-1213 CLAIM-1299 CLAIM-789 CLAIM-790 CLAIM-793 CLAIM-791 LEAD-206 CLAIM-1001 CLAIM-1581 CLAIM-1582 LEAD-194 CLAIM-1361 CLAIM-1380
+leave: CLAIM-1302 CLAIM-1321 TERM-177 | Superseded
+leave: CLAIM-1342 | a lesson from the record's own filings; no other line
+link: CLAIM-1536 complements CLAIM-1572
+link: CLAIM-1314 complements CLAIM-250
+link: CLAIM-1427 complements CLAIM-300 | gaps

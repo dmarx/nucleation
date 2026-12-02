@@ -44,9 +44,16 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - THEORY-418 (Proposed): New individuality needs collaboration and closure ← TERM-071
 - THEORY-465 (Proposed): Being reproduced does not entail reproducing ← TERM-071
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 0.
+- Members missing a line the rule implies: 0.
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-329: 1 relation(s) inside the line, 29 outside; also on distributed-agency: Persistence by transmission, not resemblance
 - CLAIM-418: 0 relation(s) inside the line, 28 outside; also on distributed-agency: A perspective does not make an agent

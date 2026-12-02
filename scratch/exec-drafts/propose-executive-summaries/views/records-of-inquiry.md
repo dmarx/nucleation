@@ -107,9 +107,18 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - THEORY-2267 (Proposed): Mandated digital friction can pass scrutiny ← QUESTION-471
 - THEORY-2322 (Proposed): Trained specification gaming generalizes, rarely, to reward tampering ← CLAIM-266
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 2: CLAIM-1306, CLAIM-1448
+- Members missing a line the rule implies: 2:
+  - CLAIM-1273 lacks record-as-apparatus
+  - CLAIM-1314 lacks record-as-apparatus
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-177: 1 relation(s) inside the line, 10 outside; also on nucleating-argument: Memoryless collaboration loses the argument
 - CLAIM-789: 1 relation(s) inside the line, 3 outside; also on nucleating-argument, record-as-apparatus: Exact copying conserves staleness
@@ -127,18 +136,18 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CLAIM
 
 - CLAIM-177, Active (empirical, thesis), 32 rest on it: Memoryless collaboration loses the argument (also: nucleating-argument)
-- CLAIM-266, Active (interpretive, thesis), 17 rest on it: Optimization games the probes that train it [bears_on QUESTION-258] (also: formal-apparatus)
-- CLAIM-293, Active (demonstrated, granted), 1 rest on it: Support topology does not fix revision [grounds CASE-089; bears_on QUESTION-258; objects_to CLAIM-295] (also: formal-apparatus)
-- CLAIM-294, Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds CASE-093, THEORY-347, THEORY-353; answers QUESTION-289] (also: formal-apparatus, record-as-apparatus)
-- CLAIM-300, Active (demonstrated, thesis), 1 rest on it: Sufficiency voids history until it lapses [grounds CASE-082; answers QUESTION-288] (also: formal-apparatus)
+- CLAIM-266, Active (interpretive, thesis, ADR-085), 17 rest on it: Optimization games the probes that train it [bears_on QUESTION-258] (also: formal-apparatus)
+- CLAIM-293, Active (demonstrated, granted, ADR-085), 1 rest on it: Support topology does not fix revision [grounds CASE-089; bears_on QUESTION-258; objects_to CLAIM-295] (also: formal-apparatus)
+- CLAIM-294, Active (demonstrated, thesis, ADR-085), 1 rest on it: Current belief is not sufficient for updating [grounds CASE-093, THEORY-347, THEORY-353; answers QUESTION-289] (also: formal-apparatus, record-as-apparatus)
+- CLAIM-300, Active (demonstrated, thesis, ADR-085), 1 rest on it: Sufficiency voids history until it lapses [grounds CASE-082; answers QUESTION-288] (also: formal-apparatus)
 - CLAIM-1582, Active (interpretive, thesis), 1 rest on it: Integration is assembly, not co-location (also: record-as-apparatus)
-- CLAIM-299, Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split [grounds CASE-093, CASE-084, CASE-082; bears_on QUESTION-258; complements CLAIM-189, CLAIM-250] (also: scholarly-publishing)
-- CLAIM-664, Active (demonstrated, thesis), 0 rest on it: The record computes no withdrawals [rests_on CLAIM-293; bears_on QUESTION-108] (also: record-as-apparatus)
-- CLAIM-1403, Proposed (interpretive, thesis), 17 rest on it: A tier is priced by retrieval noise and recovery [uses TERM-186; bears_on QUESTION-552] (also: nucleating-argument)
-- CLAIM-1440, Proposed (empirical, thesis), 17 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-299, Active (demonstrated, thesis, ADR-085), 0 rest on it: Sufficiency, accountability, correctness split [grounds CASE-093, CASE-084, CASE-082; bears_on QUESTION-258; complements CLAIM-189, CLAIM-250] (also: scholarly-publishing)
+- CLAIM-664, Active (demonstrated, thesis, ADR-085), 0 rest on it: The record computes no withdrawals [rests_on CLAIM-293; bears_on QUESTION-108] (also: record-as-apparatus)
+- CLAIM-1403, Proposed (interpretive, thesis, ADR-085), 17 rest on it: A tier is priced by retrieval noise and recovery [uses TERM-186; bears_on QUESTION-552] (also: nucleating-argument)
+- CLAIM-1440, Proposed (empirical, thesis, ADR-085), 17 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: record-as-apparatus)
 - CLAIM-1408, Proposed (interpretive, thesis), 16 rest on it: Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike [rests_on CLAIM-1403, CLAIM-1440; grounds THEORY-2316] (also: learning-and-inquiry)
-- CLAIM-178, Proposed (interpretive, thesis), 12 rest on it: A manuscript is a view over the argument [rests_on CLAIM-177; bears_on QUESTION-258] (also: nucleating-argument, scholarly-publishing)
-- CLAIM-181, Proposed (interpretive, counter), 8 rest on it: Record fixes the grammar, not the shape [objects_to CLAIM-178] (also: record-as-apparatus, nucleating-argument)
+- CLAIM-178, Proposed (interpretive, thesis, ADR-085), 12 rest on it: A manuscript is a view over the argument [rests_on CLAIM-177; bears_on QUESTION-258] (also: nucleating-argument, scholarly-publishing)
+- CLAIM-181, Proposed (interpretive, counter, ADR-085), 8 rest on it: Record fixes the grammar, not the shape [objects_to CLAIM-178] (also: record-as-apparatus, nucleating-argument)
 - CLAIM-1292, Proposed (interpretive, thesis), 7 rest on it: One tangle need not be a flood of papers [rests_on CLAIM-178; complements CLAIM-1283] (also: record-as-apparatus, scholarly-publishing)
 - CLAIM-250, Proposed (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements CLAIM-189, CLAIM-295, CLAIM-299]
 - CLAIM-1213, Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators (also: record-as-apparatus, scholarly-publishing)
@@ -147,15 +156,15 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1344, Proposed (interpretive, thesis), 1 rest on it: A journal can be a feed over editors [uses TERM-197, TERM-196; complements CLAIM-1283, CLAIM-1304] (also: scholarly-publishing)
 - CLAIM-1572, Proposed (interpretive, thesis), 1 rest on it: A record keeps the provenance of selection [rests_on CLAIM-250; uses TERM-196, TERM-197] (also: scholarly-publishing)
 - CLAIM-189, Proposed (interpretive, counter), 0 rest on it: Arguments need traceability, not fidelity [rests_on CLAIM-178; complements CLAIM-250, CLAIM-299] (also: nucleating-argument)
-- CLAIM-295, Proposed (interpretive, thesis), 0 rest on it: Records of justification widen sufficiency [rests_on CLAIM-294, CLAIM-300; bears_on QUESTION-108, QUESTION-112; complements CLAIM-250]
+- CLAIM-295, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Records of justification widen sufficiency [rests_on CLAIM-294, CLAIM-300; bears_on QUESTION-108, QUESTION-112; complements CLAIM-250]
 - CLAIM-666, Proposed (interpretive, thesis), 0 rest on it: Faithful migration preserves accountability [rests_on CLAIM-250] (also: record-as-apparatus)
-- CLAIM-763, Proposed (interpretive, thesis), 0 rest on it: Triage questions by kind of uncertainty [answers QUESTION-496]
-- CLAIM-764, Proposed (interpretive, thesis), 0 rest on it: Experiment is not the only way to advance [bears_on QUESTION-496]
+- CLAIM-763, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Triage questions by kind of uncertainty [answers QUESTION-496]
+- CLAIM-764, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Experiment is not the only way to advance [bears_on QUESTION-496]
 - CLAIM-789, Proposed (empirical, counter), 0 rest on it: Exact copying conserves staleness [grounds THEORY-332] (also: nucleating-argument, record-as-apparatus)
 - CLAIM-790, Proposed (interpretive, thesis), 0 rest on it: Anchoring secures what its reference is tied to [grounds THEORY-337, THEORY-1161, THEORY-2096, THEORY-487] (also: pragmatic-transport, nucleating-argument)
 - CLAIM-791, Proposed (empirical, thesis), 0 rest on it: No vocabulary term changed meaning in place (also: record-as-apparatus)
 - CLAIM-793, Proposed (interpretive, counter), 0 rest on it: Re-reading settles at a fixed offset [grounds THEORY-1161, THEORY-960] (also: pragmatic-transport, nucleating-argument, record-as-apparatus)
-- CLAIM-881, Proposed (empirical, thesis), 0 rest on it: Corrections read beyond the source [grounds CASE-318; bears_on QUESTION-108] (also: record-as-apparatus)
+- CLAIM-881, Proposed (empirical, thesis, ADR-085), 0 rest on it: Corrections read beyond the source [grounds CASE-318; bears_on QUESTION-108] (also: record-as-apparatus)
 - CLAIM-1001, Proposed (interpretive, thesis), 0 rest on it: A governed record can build epistemic niches [complements CLAIM-181] (also: record-as-apparatus)
 - CLAIM-1127, Proposed (demonstrated, thesis), 0 rest on it: Training probes certify a property they bound [objects_to CLAIM-266] (also: formal-apparatus, distributed-agency)
 - CLAIM-1224, Proposed (interpretive, thesis), 0 rest on it: Contribution is not the unit of publication [complements CLAIM-1292, CLAIM-1273] (also: record-as-apparatus, scholarly-publishing)
@@ -169,14 +178,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1338, Proposed (interpretive, thesis), 0 rest on it: The record holds most of the series' research
 - CLAIM-1342, Proposed (interpretive, thesis), 0 rest on it: Check each parameter's reading in toy models
 - CLAIM-1346, Proposed (interpretive, thesis), 0 rest on it: Hosting supplies only access [rests_on CLAIM-1344; complements CLAIM-1330, CLAIM-1291] (also: scholarly-publishing)
-- CLAIM-1361, Proposed (empirical, thesis), 0 rest on it: Most new entries are short-lived, by hypothesis [bears_on QUESTION-552] (also: nucleating-argument)
-- CLAIM-1365, Proposed (interpretive, thesis), 0 rest on it: Standing, availability and fidelity are separate [uses TERM-186, TERM-182; bears_on QUESTION-552] (also: record-as-apparatus)
-- CLAIM-1368, Proposed (interpretive, thesis), 0 rest on it: Retention by observed use confirms itself [bears_on QUESTION-552] (also: record-as-apparatus)
-- CLAIM-1380, Proposed (interpretive, supposed), 0 rest on it: Consolidation may make arguments units of work [uses TERM-182; bears_on QUESTION-552] (also: learning-and-inquiry)
-- CLAIM-1389, Proposed (interpretive, thesis), 0 rest on it: Retention requirements join over an entry's uses [uses TERM-186; bears_on QUESTION-552] (also: record-as-apparatus)
-- CLAIM-1395, Proposed (interpretive, thesis), 0 rest on it: Cooling must leave dependencies visible [uses TERM-186; bears_on QUESTION-552] (also: record-as-apparatus)
-- CLAIM-1412, Proposed (interpretive, thesis), 0 rest on it: Liveness is relative to roots, and partly developmental [bears_on QUESTION-552] (also: record-as-apparatus)
-- CLAIM-1427, Proposed (demonstrated, thesis), 0 rest on it: A condensation is correction-safe only if no correction separates what it merges [bears_on QUESTION-105, QUESTION-552] (also: formal-apparatus)
+- CLAIM-1361, Proposed (empirical, thesis, ADR-085), 0 rest on it: Most new entries are short-lived, by hypothesis [bears_on QUESTION-552] (also: nucleating-argument)
+- CLAIM-1365, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Standing, availability and fidelity are separate [uses TERM-186, TERM-182; bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-1368, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Retention by observed use confirms itself [bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-1380, Proposed (interpretive, supposed, ADR-085), 0 rest on it: Consolidation may make arguments units of work [uses TERM-182; bears_on QUESTION-552] (also: learning-and-inquiry)
+- CLAIM-1389, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Retention requirements join over an entry's uses [uses TERM-186; bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-1395, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Cooling must leave dependencies visible [uses TERM-186; bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-1412, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Liveness is relative to roots, and partly developmental [bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-1427, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: A condensation is correction-safe only if no correction separates what it merges [bears_on QUESTION-105, QUESTION-552] (also: formal-apparatus)
 - CLAIM-1536, Proposed (interpretive, thesis), 0 rest on it: Correct artifacts do not make an adequate collection (also: organizational-normativity)
 - CLAIM-1573, Proposed (demonstrated, thesis), 0 rest on it: Only judgements need keeping in a feed's record [rests_on CLAIM-1572; grounds THEORY-367; uses TERM-196, TERM-197; complements CLAIM-1344] (also: record-as-apparatus, scholarly-publishing)
 - CLAIM-1581, Proposed (interpretive, thesis), 0 rest on it: A deletion test separates assembly from co-location [rests_on CLAIM-1582] (also: record-as-apparatus)
@@ -186,15 +195,15 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-105, Open, 0 rest on it: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else? (also: pragmatic-transport)
 - QUESTION-108, Open, 0 rest on it: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it? (also: nucleating-argument)
 - QUESTION-112, Open, 0 rest on it: How should the sufficiency of a retained state be judged when the family of future decisions can itself change in response to what the inquiry finds?
-- QUESTION-188, Open, 0 rest on it: Is delete-and-rederive correct for recursive Datalog views with stratified negation and aggregation, and how large is its overestimate of deletions against the deletions actually needed? [refines QUESTION-105]
-- QUESTION-225, Open, 0 rest on it: Are why-provenance and, for traceable queries, where-provenance preserved by Buneman, Khanna and Tan's rewrite system, and is traceability necessary for where-provenance to be preserved? [refines QUESTION-105]
+- QUESTION-188, Open (ADR-085), 0 rest on it: Is delete-and-rederive correct for recursive Datalog views with stratified negation and aggregation, and how large is its overestimate of deletions against the deletions actually needed? [refines QUESTION-105]
+- QUESTION-225, Open (ADR-085), 0 rest on it: Are why-provenance and, for traceable queries, where-provenance preserved by Buneman, Khanna and Tan's rewrite system, and is traceability necessary for where-provenance to be preserved? [refines QUESTION-105]
 - QUESTION-229, Open, 0 rest on it: Does the critical delay of a delayed random Lotka–Volterra community still fall with diversity when self-regulation is weak and interactions set the leading eigenvalue, is its Hopf bifurcation supercritical, and is the divergent phase reported past it real under a stiff delay-equation solver?
 - QUESTION-258, Open, 0 rest on it: Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve?
 - QUESTION-471, Open, 0 rest on it: How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect?
 - QUESTION-496, Open, 0 rest on it: How should the record triage its open questions, so that the questions it hopes to answer choose the method, given that experiment is not the only way to advance them?
 - QUESTION-552, Open, 0 rest on it: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? (also: record-as-apparatus)
-- QUESTION-288, Answered, 0 rest on it: Can preserving an inquiry's justificatory history improve decisions beyond a current state that is sufficient for those decisions, and can such a state stop being sufficient when a source, the model or the decision family changes? [refines QUESTION-112]
-- QUESTION-289, Answered, 0 rest on it: Is an inquiry's current set of conclusions, or its logically closed belief set, enough to retain to fix its future revisions, and if not, what must a single AGM change of a closed theory have besides the theory? [refines QUESTION-105]
+- QUESTION-288, Answered (ADR-085), 0 rest on it: Can preserving an inquiry's justificatory history improve decisions beyond a current state that is sufficient for those decisions, and can such a state stop being sufficient when a source, the model or the decision family changes? [refines QUESTION-112]
+- QUESTION-289, Answered (ADR-085), 0 rest on it: Is an inquiry's current set of conclusions, or its logically closed belief set, enough to retain to fix its future revisions, and if not, what must a single AGM change of a closed theory have besides the theory? [refines QUESTION-105]
 
 ### TERM
 
@@ -214,8 +223,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-086, Active, 0 rest on it: The retracted finding and its descendants [illustrates CLAIM-295, CLAIM-250]
 - CASE-090, Active, 0 rest on it: The rehabilitated hypothesis [illustrates CLAIM-295, CLAIM-250]
 - CASE-091, Active, 0 rest on it: A memory ablation for revision [draws_on THEORY-1748, THEORY-1736, THEORY-1737, THEORY-1780]
-- CASE-318, Proposed, 1 rest on it: Curation-completeness pilot [bears_on QUESTION-108] (also: record-as-apparatus)
-- CASE-251, Proposed, 0 rest on it: Curation completeness study [bears_on QUESTION-108] (also: record-as-apparatus)
+- CASE-318, Proposed (ADR-085), 1 rest on it: Curation-completeness pilot [bears_on QUESTION-108] (also: record-as-apparatus)
+- CASE-251, Proposed (ADR-085), 0 rest on it: Curation completeness study [bears_on QUESTION-108] (also: record-as-apparatus)
 
 ### ARG
 

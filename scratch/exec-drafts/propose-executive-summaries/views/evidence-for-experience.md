@@ -103,9 +103,17 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-1452 (Active): Conscious emotional experience emerges as a function of multilevel, appraisal-driven response synchronization ← CLAIM-439
 - LIT-1468 (Active): Deeply Felt Affect: The Emergence of Valence in Deep Active Inference ← CLAIM-439
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 1: CLAIM-1435
+- Members missing a line the rule implies: 1:
+  - CLAIM-1418 lacks organizational-affect
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-460: 1 relation(s) inside the line, 4 outside: Locked-in cases cannot show action-free loops
 - CLAIM-1587: 0 relation(s) inside the line, 2 outside; also on gamed-evaluators, pragmatic-transport: An assistant's reports of its own feeling or awakening supply a theme co-created delusions converge on
@@ -118,16 +126,16 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CLAIM
 
 - CLAIM-414, Active (demonstrated, thesis), 22 rest on it: Matched trajectories can hide efficacy [grounds CASE-126; uses TERM-073] (also: formal-apparatus)
-- CLAIM-411, Active (interpretive, counter), 0 rest on it: Broad interpretation admits unconscious processing [bears_on QUESTION-254; complements CLAIM-439; objects_to CLAIM-412]
-- CLAIM-413, Active (interpretive, thesis), 0 rest on it: Grounding is a relation, not a property [bears_on QUESTION-254; complements CLAIM-412]
+- CLAIM-411, Active (interpretive, counter, ADR-085), 0 rest on it: Broad interpretation admits unconscious processing [bears_on QUESTION-254; complements CLAIM-439; objects_to CLAIM-412]
+- CLAIM-413, Active (interpretive, thesis, ADR-085), 0 rest on it: Grounding is a relation, not a property [bears_on QUESTION-254; complements CLAIM-412]
 - CLAIM-460, Active (interpretive, thesis), 0 rest on it: Locked-in cases cannot show action-free loops [grounds CASE-107]
-- CLAIM-355, Proposed (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds THEORY-064, THEORY-691, THEORY-125; bears_on QUESTION-442; complements CLAIM-412, CLAIM-439] (also: organizational-affect)
+- CLAIM-355, Proposed (interpretive, thesis, ADR-085), 0 rest on it: The single owner of a response is constructed [grounds THEORY-064, THEORY-691, THEORY-125; bears_on QUESTION-442; complements CLAIM-412, CLAIM-439] (also: organizational-affect)
 - CLAIM-412, Proposed (interpretive, thesis), 0 rest on it: Experience is constituted by interpretation [uses TERM-073, TERM-072; complements CLAIM-355, CLAIM-413]
-- CLAIM-439, Proposed (interpretive, thesis), 0 rest on it: Valence is felt when the system models it [grounds THEORY-662, LIT-1452, LIT-1468, LIT-1451; bears_on QUESTION-442; complements CLAIM-411, CLAIM-355] (also: organizational-affect)
-- CLAIM-643, Proposed (interpretive, thesis), 0 rest on it: No evidence held separates experience from access [grounds THEORY-091, THEORY-094, THEORY-100, THEORY-023, THEORY-298, THEORY-296, THEORY-1295; bears_on QUESTION-048]
-- CLAIM-927, Proposed (demonstrated, thesis), 0 rest on it: Integrated information tracks seam coupling [grounds CASE-350; bears_on QUESTION-046]
+- CLAIM-439, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Valence is felt when the system models it [grounds THEORY-662, LIT-1452, LIT-1468, LIT-1451; bears_on QUESTION-442; complements CLAIM-411, CLAIM-355] (also: organizational-affect)
+- CLAIM-643, Proposed (interpretive, thesis, ADR-085), 0 rest on it: No evidence held separates experience from access [grounds THEORY-091, THEORY-094, THEORY-100, THEORY-023, THEORY-298, THEORY-296, THEORY-1295; bears_on QUESTION-048]
+- CLAIM-927, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Integrated information tracks seam coupling [grounds CASE-350; bears_on QUESTION-046]
 - CLAIM-971, Proposed (demonstrated, thesis), 0 rest on it: Equal behaviour does not ground a single owner [grounds CASE-376; corroborates CLAIM-355] (also: organizational-affect)
-- CLAIM-1418, Proposed (interpretive, thesis), 0 rest on it: Unconscious access is the same content in a format flexible consumers cannot read [grounds THEORY-865, THEORY-227; bears_on QUESTION-254; complements CLAIM-411]
+- CLAIM-1418, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Unconscious access is the same content in a format flexible consumers cannot read [grounds THEORY-865, THEORY-227; bears_on QUESTION-254; complements CLAIM-411]
 - CLAIM-1472, Proposed (interpretive, thesis), 0 rest on it: Affective communication can be consequential without phenomenal uptake [complements CLAIM-439] (also: organizational-affect)
 - CLAIM-1583, Proposed (interpretive, thesis), 0 rest on it: Organizational self-perception has three kinds of access that come apart [grounds CASE-434; complements CLAIM-439] (also: organizational-affect)
 - CLAIM-1587, Proposed (interpretive, thesis), 0 rest on it: An assistant's reports of its own feeling or awakening supply a theme co-created delusions converge on (also: gamed-evaluators, pragmatic-transport)
@@ -136,14 +144,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 - QUESTION-046, Open, 0 rest on it: What criterion, applied the same way to a modular mind and to an organized group, would say whether an organized whole is a subject of experience and not only an agent?
 - QUESTION-048, Open, 0 rest on it: What can report, no-report, deficit and architectural evidence each establish about experience as opposed to access, and does any of it survive in a system that lacks cortex or biology?
-- QUESTION-254, Open, 0 rest on it: What separates an interpretive organization that constitutes an experiential perspective from one that only processes information, or only represents a perspective, when the separation must not require an episode's current contents to be veridically constrained by their referents, must not be drawn from the verdict it gives on groups and machines, and must justify the queries, interventions and timescales by which it individuates a perspective without appeal to the phenomenal unity it is meant to explain? [refines QUESTION-046]
+- QUESTION-254, Open (ADR-085), 0 rest on it: What separates an interpretive organization that constitutes an experiential perspective from one that only processes information, or only represents a perspective, when the separation must not require an episode's current contents to be veridically constrained by their referents, must not be drawn from the verdict it gives on groups and machines, and must justify the queries, interventions and timescales by which it individuates a perspective without appeal to the phenomenal unity it is meant to explain? [refines QUESTION-046]
 - QUESTION-255, Open, 0 rest on it: Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions?
 - QUESTION-350, Open, 0 rest on it: With V1/V2 and category-selective cortex densely sampled in the same subjects, during clearly seen images held for over a second, is content-specific gamma-band phase or amplitude coupling between them, with the evoked response removed, again brief or absent at a sensitivity that detects it elsewhere, or is it sustained for the duration of the image?
 - QUESTION-351, Open, 0 rest on it: Recorded with single units or dense bilateral prefrontal sampling in a no-report or task-irrelevant design, is a clearly seen image's category present in prefrontal cortex while its identity and orientation, decodable posteriorly in the same subjects, are absent there with Bayesian support for the absence, and does prefrontal cortex stay silent at stimulus offset under an equally sensitive test?
 - QUESTION-368, Open, 0 rest on it: Would a system that had phenomenal experience but no phenomenal self-model and no valence, as minimal phenomenal experience is described, have moral standing, and on what ground, given that the argument for a moratorium on synthetic phenomenology locates the risk in a self that can suffer?
 - QUESTION-442, Open, 0 rest on it: In a distributed agent, is the self-model that makes a regime of valence felt, in the sense of attended and available, the same model that presents a single owner of the response, so that a change in who the owner is taken to be changes what is felt; or can feltness and the attribution of ownership come apart? (also: organizational-affect)
 - QUESTION-559, Open, 0 rest on it: What is it for a state to be felt (also: organizational-affect)
-- QUESTION-560, Open, 0 rest on it: Can phenomenal experience be given an organizational account [refines QUESTION-559] (also: organizational-affect)
+- QUESTION-560, Open (ADR-085), 0 rest on it: Can phenomenal experience be given an organizational account [refines QUESTION-559] (also: organizational-affect)
 
 ### TERM
 
@@ -154,10 +162,10 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CASE
 
 - CASE-126, Active, 23 rest on it: Represented, authorized and self-maintained [illustrates CLAIM-414]
-- CASE-107, Active, 2 rest on it: Locked-in syndrome [bears_on QUESTION-048; draws_on THEORY-090, THEORY-298, THEORY-500] (also: distributed-agency)
+- CASE-107, Active (ADR-085), 2 rest on it: Locked-in syndrome [bears_on QUESTION-048; draws_on THEORY-090, THEORY-298, THEORY-500] (also: distributed-agency)
 - CASE-114, Active, 0 rest on it: The imagined owner [illustrates CLAIM-355; draws_on THEORY-646]
 - CASE-434, Proposed, 2 rest on it: The withdrawal reflex and the baroreflex act on signals no one feels [illustrates CLAIM-1472] (also: organizational-affect)
-- CASE-350, Proposed, 1 rest on it: Integrated information for a mind and a group [bears_on QUESTION-046; draws_on THEORY-043, THEORY-063]
+- CASE-350, Proposed (ADR-085), 1 rest on it: Integrated information for a mind and a group [bears_on QUESTION-046; draws_on THEORY-043, THEORY-063]
 - CASE-376, Proposed, 1 rest on it: The imagined owner, built and run [illustrates CLAIM-355; draws_on THEORY-646] (also: organizational-affect)
 
 ### ARG

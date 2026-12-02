@@ -36,9 +36,16 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 
 - THEORY-1339 (Active): Assistant-axis drift follows latest user message ← CLAIM-1591
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 0.
+- Members missing a line the rule implies: 0.
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-1484: 0 relation(s) inside the line, 5 outside; also on dependence-and-domination, organizational-affect: A curator can shape its receivers' evaluation while hearing them only through compressed proxies
 - CLAIM-1463: 1 relation(s) inside the line, 3 outside; also on dependence-and-domination: Removing the evaluator is the top rung of the sycophancy ladder and the last stage of the pathology

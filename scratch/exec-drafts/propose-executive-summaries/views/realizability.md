@@ -297,9 +297,22 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-905 (Active): The Architecture of Complexity ← CLAIM-478
 - LIT-1292 (Active): A contraction based, singular perturbation approach to near-decomposability in complex systems ← CLAIM-478
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 22: CLAIM-757, CLAIM-758, CLAIM-788, CLAIM-792, CLAIM-928, CLAIM-999, CLAIM-1013, CLAIM-1043, CLAIM-1044, CLAIM-1046, CLAIM-1089, CLAIM-1095, CLAIM-1118, CLAIM-1175, CLAIM-1196, CLAIM-1218, CLAIM-1243, CLAIM-1317, CASE-294, CASE-300, CASE-348, CASE-407
+- Members missing a line the rule implies: 6:
+  - CLAIM-761 lacks distributed-agency
+  - CLAIM-909 lacks dependence-and-domination
+  - CLAIM-966 lacks pragmatic-transport
+  - CLAIM-1036 lacks will-organization
+  - CLAIM-1038 lacks readiness
+  - CASE-297 lacks distributed-agency
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-1132: 0 relation(s) inside the line, 8 outside; also on distributed-agency: Possibility is shaped by affordable legibility
 - CLAIM-1557: 1 relation(s) inside the line, 7 outside; also on will-organization, dependence-and-domination: A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which
@@ -318,7 +331,6 @@ Signals for reading, not verdicts. Relations are counted both ways; links to the
 - LEAD-285: 1 relation(s) inside the line, 3 outside; also on learned-structure, governing-possibility: Run separating cases for potential consequentiality: presently equivalent states that diverge after capability building, equally predictive compressions that differ in later learning cost, jointly but not separately consequential capacities, and a recognized distinction that loses efficacy under a change of authority without becoming less legible
 - CLAIM-966: 1 relation(s) inside the line, 2 outside; also on learned-structure: Fine-tuned forgetting is mostly readdressing
 - CLAIM-1084: 1 relation(s) inside the line, 2 outside: Demands can be compatible statically, not in time
-- CASE-308: 1 relation(s) inside the line, 2 outside; also on transient-support: Scaffold withdrawn from a small assembly model
 - LEAD-003: 0 relation(s) inside the line, 2 outside; also on formal-apparatus: Study community formation on Reddit as it happens: monthly user and link graphs around the creation of new subreddits, tracking where founders come from, whether the community individuates and lasts, and whether it makes further communities cheaper to form
 - LEAD-082: 1 relation(s) inside the line, 2 outside; also on learned-structure, distributed-agency: Run the suppressed-against-removed capability study with a benign sleeper-agent stand-in
 - CLAIM-1246: 0 relation(s) inside the line, 1 outside; also on readiness: Irreversibility gives waiting an option value
@@ -332,54 +344,54 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CLAIM
 
 - CLAIM-571, Active (demonstrated, thesis), 75 rest on it: Reaching a target can cost more than holding it [grounds CASE-233; complements CLAIM-563, CLAIM-575, CLAIM-591] (also: readiness, formal-apparatus)
-- CLAIM-025, Active (interpretive, thesis), 73 rest on it: Regime, governance and capacity fail separately [bears_on QUESTION-388; complements CLAIM-566] (also: will-organization)
-- CLAIM-567, Active (demonstrated, thesis), 26 rest on it: Feasible, reachable and reliable are three [rests_on CLAIM-571; bears_on QUESTION-380; complements CLAIM-560, CLAIM-562, CLAIM-568, CLAIM-578, CLAIM-582, CLAIM-583, CLAIM-589] (also: readiness, formal-apparatus)
+- CLAIM-025, Active (interpretive, thesis, ADR-085), 73 rest on it: Regime, governance and capacity fail separately [bears_on QUESTION-388; complements CLAIM-566] (also: will-organization)
+- CLAIM-567, Active (demonstrated, thesis, ADR-085), 26 rest on it: Feasible, reachable and reliable are three [rests_on CLAIM-571; bears_on QUESTION-380; complements CLAIM-560, CLAIM-562, CLAIM-568, CLAIM-578, CLAIM-582, CLAIM-583, CLAIM-589] (also: readiness, formal-apparatus)
 - CLAIM-563, Active (demonstrated, thesis), 16 rest on it: Budget b closes under composition iff b∘b ≤ b [uses TERM-105, TERM-114; complements CLAIM-571] (also: formal-apparatus)
 - CLAIM-569, Active (demonstrated, thesis), 16 rest on it: Cheap to keep is not cheap to acquire [rests_on CLAIM-571; uses TERM-105; complements CLAIM-594] (also: readiness)
-- CLAIM-574, Active (demonstrated, thesis), 16 rest on it: Yoneda distinctions grow with the probes [grounds THEORY-032; bears_on QUESTION-393, QUESTION-384; complements CLAIM-564, CLAIM-590] (also: formal-apparatus, pragmatic-transport, distributed-agency)
+- CLAIM-574, Active (demonstrated, thesis, ADR-085), 16 rest on it: Yoneda distinctions grow with the probes [grounds THEORY-032; bears_on QUESTION-393, QUESTION-384; complements CLAIM-564, CLAIM-590] (also: formal-apparatus, pragmatic-transport, distributed-agency)
 - CLAIM-581, Active (demonstrated, thesis), 14 rest on it: Transition threshold is a pseudo-ultrametric [rests_on CLAIM-571, CLAIM-563; complements CLAIM-590, CLAIM-594] (also: formal-apparatus)
-- CLAIM-582, Active (demonstrated, thesis), 13 rest on it: Hard constraints cannot enlarge reach [bears_on QUESTION-378; complements CLAIM-567, CLAIM-576, CLAIM-589] (also: formal-apparatus, governing-possibility)
-- CLAIM-566, Active (interpretive, thesis), 9 rest on it: Assembly, persistence, regeneration differ [bears_on QUESTION-396; complements CLAIM-025] (also: distributed-agency)
+- CLAIM-582, Active (demonstrated, thesis, ADR-085), 13 rest on it: Hard constraints cannot enlarge reach [bears_on QUESTION-378; complements CLAIM-567, CLAIM-576, CLAIM-589] (also: formal-apparatus, governing-possibility)
+- CLAIM-566, Active (interpretive, thesis, ADR-085), 9 rest on it: Assembly, persistence, regeneration differ [bears_on QUESTION-396; complements CLAIM-025] (also: distributed-agency)
 - CLAIM-583, Active (demonstrated, thesis), 7 rest on it: Compatibility equivalence isn't reach equivalence [uses TERM-114; complements CLAIM-567, CLAIM-560, CLAIM-607, CLAIM-565, CLAIM-590] (also: formal-apparatus)
-- CLAIM-761, Active (interpretive, thesis), 7 rest on it: Stabilized constraints as stored work [rests_on CLAIM-582; bears_on QUESTION-392; complements CLAIM-478, CLAIM-576, CLAIM-755] (also: learned-structure)
+- CLAIM-761, Active (interpretive, thesis, ADR-085), 7 rest on it: Stabilized constraints as stored work [rests_on CLAIM-582; bears_on QUESTION-392; complements CLAIM-478, CLAIM-576, CLAIM-755] (also: learned-structure)
 - CLAIM-586, Active (demonstrated, thesis), 6 rest on it: Unbudgeted frustration persists at every budget [complements CLAIM-568, CLAIM-564, CLAIM-576] (also: formal-apparatus, distributed-agency)
 - CLAIM-625, Active (demonstrated, thesis), 6 rest on it: Gluing and continuation differ for histories [grounds THEORY-134] (also: formal-apparatus)
-- CLAIM-1042, Active (demonstrated, thesis), 6 rest on it: Duplicate perspectives add no coverage [bears_on QUESTION-529] (also: readiness, formal-apparatus)
-- CLAIM-593, Active (demonstrated, thesis), 5 rest on it: Isomorphism is not persistence [grounds THEORY-032, CASE-199; bears_on QUESTION-393] (also: formal-apparatus, distributed-agency, pragmatic-transport)
+- CLAIM-1042, Active (demonstrated, thesis, ADR-085), 6 rest on it: Duplicate perspectives add no coverage [bears_on QUESTION-529] (also: readiness, formal-apparatus)
+- CLAIM-593, Active (demonstrated, thesis, ADR-085), 5 rest on it: Isomorphism is not persistence [grounds THEORY-032, CASE-199; bears_on QUESTION-393] (also: formal-apparatus, distributed-agency, pragmatic-transport)
 - CLAIM-1192, Active (demonstrated, thesis), 5 rest on it: Slowness is persistence, not hardness to redirect [complements CLAIM-589] (also: formal-apparatus)
-- CLAIM-570, Active (demonstrated, thesis), 4 rest on it: Budgets where indistinct is reachable: an up-set [rests_on CLAIM-574, CLAIM-581; grounds CASE-199; bears_on QUESTION-374; complements CLAIM-557, CLAIM-594] (also: formal-apparatus)
-- CLAIM-577, Active (demonstrated, thesis), 4 rest on it: Last-peak budgeting shrinks what is reachable [rests_on CLAIM-571; bears_on QUESTION-373; complements CLAIM-557] (also: readiness, formal-apparatus, governing-possibility)
+- CLAIM-570, Active (demonstrated, thesis, ADR-085), 4 rest on it: Budgets where indistinct is reachable: an up-set [rests_on CLAIM-574, CLAIM-581; grounds CASE-199; bears_on QUESTION-374; complements CLAIM-557, CLAIM-594] (also: formal-apparatus)
+- CLAIM-577, Active (demonstrated, thesis, ADR-085), 4 rest on it: Last-peak budgeting shrinks what is reachable [rests_on CLAIM-571; bears_on QUESTION-373; complements CLAIM-557] (also: readiness, formal-apparatus, governing-possibility)
 - CLAIM-1121, Active (demonstrated, thesis), 4 rest on it: Added hard constraints cannot relieve frustration [rests_on CLAIM-582] (also: distributed-agency)
 - CLAIM-560, Active (demonstrated, thesis), 3 rest on it: Budget filtrations: neither fixes the other [rests_on CLAIM-586, CLAIM-571; uses TERM-114; complements CLAIM-567, CLAIM-591, CLAIM-583] (also: formal-apparatus)
-- CLAIM-568, Active (interpretive, thesis), 2 rest on it: Four ways a transition can fail [rests_on CLAIM-571; bears_on QUESTION-392, QUESTION-404; complements CLAIM-567, CLAIM-586, CLAIM-575, CLAIM-591] (also: readiness)
-- CLAIM-591, Active (demonstrated, thesis), 2 rest on it: Affordable connectivity does not settle reach [uses TERM-114; bears_on QUESTION-375; complements CLAIM-560, CLAIM-571, CLAIM-568] (also: formal-apparatus)
+- CLAIM-568, Active (interpretive, thesis, ADR-085), 2 rest on it: Four ways a transition can fail [rests_on CLAIM-571; bears_on QUESTION-392, QUESTION-404; complements CLAIM-567, CLAIM-586, CLAIM-575, CLAIM-591] (also: readiness)
+- CLAIM-591, Active (demonstrated, thesis, ADR-085), 2 rest on it: Affordable connectivity does not settle reach [uses TERM-114; bears_on QUESTION-375; complements CLAIM-560, CLAIM-571, CLAIM-568] (also: formal-apparatus)
 - CLAIM-1084, Active (demonstrated, thesis), 2 rest on it: Demands can be compatible statically, not in time [rests_on CLAIM-1121]
 - CLAIM-1193, Active (demonstrated, thesis), 2 rest on it: Possibility and realization are separate [complements CLAIM-1121] (also: distributed-agency)
-- CLAIM-556, Active (interpretive, thesis), 1 rest on it: Compatibility precedes, regeneration follows [rests_on CLAIM-568, CLAIM-566, CLAIM-586; bears_on QUESTION-392; complements CLAIM-575] (also: readiness)
-- CLAIM-557, Active (demonstrated, thesis), 1 rest on it: Observing splits, acting merges [rests_on CLAIM-574, CLAIM-581; bears_on QUESTION-393; complements CLAIM-577, CLAIM-570] (also: formal-apparatus)
+- CLAIM-556, Active (interpretive, thesis, ADR-085), 1 rest on it: Compatibility precedes, regeneration follows [rests_on CLAIM-568, CLAIM-566, CLAIM-586; bears_on QUESTION-392; complements CLAIM-575] (also: readiness)
+- CLAIM-557, Active (demonstrated, thesis, ADR-085), 1 rest on it: Observing splits, acting merges [rests_on CLAIM-574, CLAIM-581; bears_on QUESTION-393; complements CLAIM-577, CLAIM-570] (also: formal-apparatus)
 - CLAIM-562, Active (empirical, thesis), 1 rest on it: Where intervention acts beats how much [grounds THEORY-1418; complements CLAIM-567]
 - CLAIM-564, Active (demonstrated, thesis), 1 rest on it: Budgeted demand implications are antitone [grounds CASE-212; complements CLAIM-586, CLAIM-574] (also: formal-apparatus)
-- CLAIM-578, Active (demonstrated, thesis), 1 rest on it: Complexity belongs to problems, not spaces [grounds THEORY-1375; bears_on QUESTION-376; complements CLAIM-567, CLAIM-565] (also: formal-apparatus)
+- CLAIM-578, Active (demonstrated, thesis, ADR-085), 1 rest on it: Complexity belongs to problems, not spaces [grounds THEORY-1375; bears_on QUESTION-376; complements CLAIM-567, CLAIM-565] (also: formal-apparatus)
 - CLAIM-589, Active (demonstrated, thesis), 1 rest on it: Permitted, actuated and affordable motions differ [grounds THEORY-1432; complements CLAIM-567, CLAIM-582] (also: formal-apparatus)
-- CLAIM-592, Active (demonstrated, thesis), 1 rest on it: Probe-cost order decides partition agreement [rests_on CLAIM-570, CLAIM-581, CLAIM-574; bears_on QUESTION-374; complements CLAIM-572] (also: formal-apparatus)
+- CLAIM-592, Active (demonstrated, thesis, ADR-085), 1 rest on it: Probe-cost order decides partition agreement [rests_on CLAIM-570, CLAIM-581, CLAIM-574; bears_on QUESTION-374; complements CLAIM-572] (also: formal-apparatus)
 - CLAIM-760, Active (interpretive, thesis), 1 rest on it: Cheaper is not work saved [complements CLAIM-761] (also: dependence-and-domination)
 - CLAIM-1051, Active (demonstrated, thesis), 1 rest on it: Governance change rate bounds tracking error [complements CLAIM-1010] (also: will-organization)
 - CLAIM-1099, Active (demonstrated, counter), 1 rest on it: Redesign lowers the reserve, rarely replaces it [rests_on CLAIM-577, CLAIM-571; objects_to CLAIM-1093] (also: readiness)
 - CLAIM-1115, Active (demonstrated, thesis), 1 rest on it: Question and answer sets need a composition rule (also: learning-and-inquiry)
 - CLAIM-1152, Active (demonstrated, thesis), 1 rest on it: Identity stabilization as temporal filtering [complements CLAIM-1104, CLAIM-1192] (also: will-organization)
 - CLAIM-1246, Active (demonstrated, thesis), 1 rest on it: Irreversibility gives waiting an option value (also: readiness)
-- CLAIM-565, Active (demonstrated, thesis), 0 rest on it: Reconfiguration complexity cuts across clones [grounds THEORY-1407, THEORY-1413; bears_on QUESTION-376; complements CLAIM-578, CLAIM-583] (also: formal-apparatus)
-- CLAIM-572, Active (demonstrated, thesis), 0 rest on it: Shared budgets give disconnected splits [rests_on CLAIM-570, CLAIM-574; bears_on QUESTION-374; complements CLAIM-592] (also: readiness, formal-apparatus)
+- CLAIM-565, Active (demonstrated, thesis, ADR-085), 0 rest on it: Reconfiguration complexity cuts across clones [grounds THEORY-1407, THEORY-1413; bears_on QUESTION-376; complements CLAIM-578, CLAIM-583] (also: formal-apparatus)
+- CLAIM-572, Active (demonstrated, thesis, ADR-085), 0 rest on it: Shared budgets give disconnected splits [rests_on CLAIM-570, CLAIM-574; bears_on QUESTION-374; complements CLAIM-592] (also: readiness, formal-apparatus)
 - CLAIM-575, Active (demonstrated, thesis), 0 rest on it: Diagnosing an obstruction can be PSPACE-hard [rests_on CLAIM-578; grounds THEORY-1372, THEORY-1375; complements CLAIM-568, CLAIM-556, CLAIM-571] (also: formal-apparatus)
-- CLAIM-588, Active (interpretive, thesis), 0 rest on it: Relieve, redistribute, exploit: three targets [grounds THEORY-1417; bears_on QUESTION-387, QUESTION-389]
-- CLAIM-590, Active (demonstrated, thesis), 0 rest on it: Choice of category decides what is the same [rests_on CLAIM-571, CLAIM-563; grounds CASE-206, THEORY-032; uses TERM-114; bears_on QUESTION-385, QUESTION-393; complements CLAIM-574, CLAIM-583, CLAIM-581] (also: formal-apparatus, pragmatic-transport)
-- CLAIM-594, Active (demonstrated, thesis), 0 rest on it: Reach can be non-monotone in the resource [grounds CASE-216; bears_on QUESTION-374; complements CLAIM-581, CLAIM-570, CLAIM-569, CLAIM-598] (also: formal-apparatus)
-- CLAIM-595, Active (demonstrated, thesis), 0 rest on it: Residence and committor vary independently [uses TERM-117; bears_on QUESTION-380; complements CLAIM-596, CLAIM-599] (also: nucleating-argument, formal-apparatus)
-- CLAIM-596, Active (demonstrated, thesis), 0 rest on it: Yields can't tell a nucleus from a head start [uses TERM-117; bears_on QUESTION-397, QUESTION-380; complements CLAIM-595] (also: formal-apparatus)
-- CLAIM-598, Active (demonstrated, thesis), 0 rest on it: More resource can raise or lower assembly odds [grounds CASE-217; bears_on QUESTION-400, QUESTION-380; complements CLAIM-594] (also: readiness, formal-apparatus)
-- CLAIM-599, Active (demonstrated, thesis), 0 rest on it: Productive nuclei need not be upward closed [rests_on CLAIM-562; uses TERM-117; bears_on QUESTION-380; complements CLAIM-595] (also: formal-apparatus)
+- CLAIM-588, Active (interpretive, thesis, ADR-085), 0 rest on it: Relieve, redistribute, exploit: three targets [grounds THEORY-1417; bears_on QUESTION-387, QUESTION-389]
+- CLAIM-590, Active (demonstrated, thesis, ADR-085), 0 rest on it: Choice of category decides what is the same [rests_on CLAIM-571, CLAIM-563; grounds CASE-206, THEORY-032; uses TERM-114; bears_on QUESTION-385, QUESTION-393; complements CLAIM-574, CLAIM-583, CLAIM-581] (also: formal-apparatus, pragmatic-transport)
+- CLAIM-594, Active (demonstrated, thesis, ADR-085), 0 rest on it: Reach can be non-monotone in the resource [grounds CASE-216; bears_on QUESTION-374; complements CLAIM-581, CLAIM-570, CLAIM-569, CLAIM-598] (also: formal-apparatus)
+- CLAIM-595, Active (demonstrated, thesis, ADR-085), 0 rest on it: Residence and committor vary independently [uses TERM-117; bears_on QUESTION-380; complements CLAIM-596, CLAIM-599] (also: nucleating-argument, formal-apparatus)
+- CLAIM-596, Active (demonstrated, thesis, ADR-085), 0 rest on it: Yields can't tell a nucleus from a head start [uses TERM-117; bears_on QUESTION-397, QUESTION-380; complements CLAIM-595] (also: formal-apparatus)
+- CLAIM-598, Active (demonstrated, thesis, ADR-085), 0 rest on it: More resource can raise or lower assembly odds [grounds CASE-217; bears_on QUESTION-400, QUESTION-380; complements CLAIM-594] (also: readiness, formal-apparatus)
+- CLAIM-599, Active (demonstrated, thesis, ADR-085), 0 rest on it: Productive nuclei need not be upward closed [rests_on CLAIM-562; uses TERM-117; bears_on QUESTION-380; complements CLAIM-595] (also: formal-apparatus)
 - CLAIM-607, Active (demonstrated, thesis), 0 rest on it: Same NP hardness, different navigation [grounds THEORY-1407, THEORY-1413; complements CLAIM-583] (also: formal-apparatus)
-- CLAIM-609, Active (demonstrated, thesis), 0 rest on it: Bond stiffness never redirects zero-mode force [bears_on QUESTION-423]
+- CLAIM-609, Active (demonstrated, thesis, ADR-085), 0 rest on it: Bond stiffness never redirects zero-mode force [bears_on QUESTION-423]
 - CLAIM-639, Active (demonstrated, thesis), 0 rest on it: ε-accurate requirements can reorder near merges [rests_on CLAIM-592, CLAIM-581] (also: formal-apparatus)
 - CLAIM-1010, Active (demonstrated, thesis), 0 rest on it: Slow revision fails short-horizon demands (also: will-organization)
 - CLAIM-1040, Active (interpretive, thesis), 0 rest on it: What counts as noise must be governed (also: distributed-agency)
@@ -387,69 +399,69 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1131, Active (interpretive, thesis), 0 rest on it: A demand specification is not a regulation (also: distributed-agency)
 - CLAIM-1180, Active (demonstrated, thesis), 0 rest on it: Shrunk reserve loses transitions in (θ′, θ] [rests_on CLAIM-571, CLAIM-577, CLAIM-1099] (also: readiness)
 - CLAIM-1190, Active (demonstrated, thesis), 0 rest on it: Joint realizability is a third failure site [complements CLAIM-754] (also: learning-and-inquiry)
-- CLAIM-478, Proposed (interpretive, thesis), 23 rest on it: Rate differences make structure [grounds LIT-1292, LIT-905, LIT-582; bears_on QUESTION-391] (also: distributed-agency)
+- CLAIM-478, Proposed (interpretive, thesis, ADR-085), 23 rest on it: Rate differences make structure [grounds LIT-1292, LIT-905, LIT-582; bears_on QUESTION-391] (also: distributed-agency)
 - CLAIM-697, Proposed (demonstrated, thesis), 8 rest on it: Resource-bound success; coverage is not delivery [grounds CASE-357; complements CLAIM-576, CLAIM-567] (also: learned-structure)
-- CLAIM-576, Proposed (interpretive, thesis), 6 rest on it: A system is its process repertoire [rests_on CLAIM-583; uses TERM-114; bears_on QUESTION-385, QUESTION-392; complements CLAIM-586, CLAIM-582]
+- CLAIM-576, Proposed (interpretive, thesis, ADR-085), 6 rest on it: A system is its process repertoire [rests_on CLAIM-583; uses TERM-114; bears_on QUESTION-385, QUESTION-392; complements CLAIM-586, CLAIM-582]
 - CLAIM-1104, Proposed (interpretive, thesis), 6 rest on it: Revisable constraints matched to demand timescales [rests_on CLAIM-478, CLAIM-025; complements CLAIM-1144] (also: will-organization)
-- CLAIM-611, Proposed (interpretive, thesis), 5 rest on it: The organization persists, not its repertoire [rests_on CLAIM-576, CLAIM-025, CLAIM-567, CLAIM-566, CLAIM-478, CLAIM-625; bears_on QUESTION-379, QUESTION-437; complements CLAIM-616] (also: distributed-agency)
+- CLAIM-611, Proposed (interpretive, thesis, ADR-085), 5 rest on it: The organization persists, not its repertoire [rests_on CLAIM-576, CLAIM-025, CLAIM-567, CLAIM-566, CLAIM-478, CLAIM-625; bears_on QUESTION-379, QUESTION-437; complements CLAIM-616] (also: distributed-agency)
 - CLAIM-1132, Proposed (interpretive, thesis), 5 rest on it: Possibility is shaped by affordable legibility (also: distributed-agency)
-- CLAIM-615, Proposed (interpretive, thesis), 3 rest on it: Identity is carried by causal transmission [rests_on CLAIM-611, CLAIM-593; bears_on QUESTION-393] (also: distributed-agency)
-- CLAIM-754, Proposed (interpretive, thesis), 3 rest on it: Three separately moving learner frontiers [rests_on CLAIM-697, CLAIM-569; uses TERM-131; bears_on QUESTION-495; complements CLAIM-576] (also: learned-structure)
+- CLAIM-615, Proposed (interpretive, thesis, ADR-085), 3 rest on it: Identity is carried by causal transmission [rests_on CLAIM-611, CLAIM-593; bears_on QUESTION-393] (also: distributed-agency)
+- CLAIM-754, Proposed (interpretive, thesis, ADR-085), 3 rest on it: Three separately moving learner frontiers [rests_on CLAIM-697, CLAIM-569; uses TERM-131; bears_on QUESTION-495; complements CLAIM-576] (also: learned-structure)
 - CLAIM-1066, Proposed (interpretive, thesis), 3 rest on it: Slow modes carry identity, must stay controllable [rests_on CLAIM-1104, CLAIM-1192] (also: will-organization)
 - CLAIM-695, Proposed (empirical, thesis), 1 rest on it: RLVR can sharpen without expanding [rests_on CLAIM-697; grounds THEORY-1880, THEORY-1899, THEORY-1896; complements CLAIM-576] (also: learned-structure)
 - CLAIM-781, Proposed (interpretive, thesis), 1 rest on it: Rate ratios close levels and space the tree [rests_on CLAIM-478, CLAIM-581; grounds THEORY-1558, THEORY-1306, THEORY-1429] (also: distributed-agency, formal-apparatus)
-- CLAIM-1038, Proposed (interpretive, thesis), 1 rest on it: Diversity tracks richness via independent routes [rests_on CLAIM-754; uses TERM-158; bears_on QUESTION-529; complements CLAIM-1034] (also: distributed-agency)
+- CLAIM-1038, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Diversity tracks richness via independent routes [rests_on CLAIM-754; uses TERM-158; bears_on QUESTION-529; complements CLAIM-1034] (also: distributed-agency)
 - CLAIM-1135, Proposed (interpretive, thesis), 1 rest on it: Identity and adaptability are two achievements [rests_on CLAIM-1104; complements CLAIM-1070] (also: will-organization)
-- CLAIM-1197, Proposed (demonstrated, thesis), 1 rest on it: Four conditions for an optimal learning policy [uses TERM-131; bears_on QUESTION-495; complements CLAIM-754, CLAIM-756] (also: learned-structure, formal-apparatus)
-- CLAIM-1204, Proposed (empirical, thesis), 1 rest on it: Counting states at binding predicts assembly [grounds CASE-389; bears_on QUESTION-380; complements CLAIM-969] (also: formal-apparatus)
-- CLAIM-1205, Proposed (empirical, thesis), 1 rest on it: Non-monotone island coverage does not transfer [grounds CASE-389; bears_on QUESTION-380] (also: formal-apparatus)
-- CLAIM-1439, Proposed (demonstrated, thesis), 1 rest on it: Resource composition fixes the modal logic of reach [rests_on CLAIM-563, CLAIM-581, CLAIM-571, CLAIM-591; bears_on QUESTION-546] (also: formal-apparatus)
+- CLAIM-1197, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: Four conditions for an optimal learning policy [uses TERM-131; bears_on QUESTION-495; complements CLAIM-754, CLAIM-756] (also: learned-structure, formal-apparatus)
+- CLAIM-1204, Proposed (empirical, thesis, ADR-085), 1 rest on it: Counting states at binding predicts assembly [grounds CASE-389; bears_on QUESTION-380; complements CLAIM-969] (also: formal-apparatus)
+- CLAIM-1205, Proposed (empirical, thesis, ADR-085), 1 rest on it: Non-monotone island coverage does not transfer [grounds CASE-389; bears_on QUESTION-380] (also: formal-apparatus)
+- CLAIM-1439, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: Resource composition fixes the modal logic of reach [rests_on CLAIM-563, CLAIM-581, CLAIM-571, CLAIM-591; bears_on QUESTION-546] (also: formal-apparatus)
 - CLAIM-1555, Proposed (interpretive, thesis), 1 rest on it: Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them [complements CLAIM-025] (also: will-organization)
-- CLAIM-573, Proposed (interpretive, thesis), 0 rest on it: Substrates can share process structures [uses TERM-111, TERM-114; bears_on QUESTION-385]
+- CLAIM-573, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Substrates can share process structures [uses TERM-111, TERM-114; bears_on QUESTION-385]
 - CLAIM-616, Proposed (interpretive, thesis), 0 rest on it: Synchronization as organizational laboratory [grounds THEORY-1082, THEORY-265, THEORY-1227; complements CLAIM-611] (also: distributed-agency, will-organization)
-- CLAIM-623, Proposed (demonstrated, thesis), 0 rest on it: Forgetting a mechanism can break gluing [bears_on QUESTION-379] (also: formal-apparatus)
+- CLAIM-623, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Forgetting a mechanism can break gluing [bears_on QUESTION-379] (also: formal-apparatus)
 - CLAIM-646, Proposed (demonstrated, thesis), 0 rest on it: Peak thresholds do not fix cumulative costs [grounds CASE-236] (also: formal-apparatus)
 - CLAIM-654, Proposed (demonstrated, thesis), 0 rest on it: Only budget-blind reach is monotone in budget [grounds CASE-245; complements CLAIM-560, CLAIM-567] (also: formal-apparatus, distributed-agency)
 - CLAIM-663, Proposed (interpretive, thesis), 0 rest on it: PASS@(k,T) is resource-bounded realization [grounds THEORY-1703; complements CLAIM-567, CLAIM-560] (also: formal-apparatus, distributed-agency)
-- CLAIM-699, Proposed (empirical, thesis), 0 rest on it: Recognition cost fixes the training–search trade [rests_on CLAIM-697, CLAIM-695; bears_on QUESTION-392] (also: learned-structure)
+- CLAIM-699, Proposed (empirical, thesis, ADR-085), 0 rest on it: Recognition cost fixes the training–search trade [rests_on CLAIM-697, CLAIM-695; bears_on QUESTION-392] (also: learned-structure)
 - CLAIM-724, Proposed (interpretive, thesis), 0 rest on it: Correctability is robust against opposition [complements CLAIM-568] (also: dependence-and-domination)
 - CLAIM-746, Proposed (interpretive, thesis), 0 rest on it: Four distinct judgments about an authority [rests_on CLAIM-560] (also: organizational-normativity, rightful-power)
 - CLAIM-755, Proposed (demonstrated, thesis), 0 rest on it: Dynamical and economic separation differ [complements CLAIM-478] (also: distributed-agency)
-- CLAIM-756, Proposed (demonstrated, thesis), 0 rest on it: Acquisitions valued by effects on later ones [grounds CASE-295; uses TERM-117, TERM-131; bears_on QUESTION-495; complements CLAIM-761, CLAIM-754] (also: learned-structure)
+- CLAIM-756, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Acquisitions valued by effects on later ones [grounds CASE-295; uses TERM-117, TERM-131; bears_on QUESTION-495; complements CLAIM-761, CLAIM-754] (also: learned-structure)
 - CLAIM-891, Proposed (interpretive, thesis), 0 rest on it: One cost model prices bugs, arguments and bins [rests_on CLAIM-761, CLAIM-760; grounds CASE-326, THEORY-351] (also: distributed-agency, nucleating-argument)
 - CLAIM-909, Proposed (interpretive, thesis), 0 rest on it: Discrimination needs the holder's use fixed [bears_on QUESTION-484] (also: rightful-power, organizational-normativity)
-- CLAIM-922, Proposed (demonstrated, thesis), 0 rest on it: Staging creates reachability only if disconnected [rests_on CLAIM-571; grounds CASE-345; bears_on QUESTION-392; complements CLAIM-568, CLAIM-586] (also: readiness)
+- CLAIM-922, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Staging creates reachability only if disconnected [rests_on CLAIM-571; grounds CASE-345; bears_on QUESTION-392; complements CLAIM-568, CLAIM-586] (also: readiness)
 - CLAIM-936, Proposed (empirical, thesis), 0 rest on it: Suppression vs removal is elicitation-relative [grounds CASE-357; complements CLAIM-697] (also: learned-structure)
 - CLAIM-966, Proposed (empirical, thesis), 0 rest on it: Fine-tuned forgetting is mostly readdressing [grounds CASE-371] (also: learned-structure)
-- CLAIM-968, Proposed (demonstrated, thesis), 0 rest on it: Distinguishing budget is a measurable threshold [grounds CASE-373; uses TERM-114; bears_on QUESTION-382; corroborates CLAIM-583, CLAIM-574] (also: formal-apparatus)
-- CLAIM-969, Proposed (demonstrated, thesis), 0 rest on it: Committor can rank a nucleus above a trap [grounds CASE-374; uses TERM-117; bears_on QUESTION-400; corroborates CLAIM-567, CLAIM-599] (also: formal-apparatus)
+- CLAIM-968, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Distinguishing budget is a measurable threshold [grounds CASE-373; uses TERM-114; bears_on QUESTION-382; corroborates CLAIM-583, CLAIM-574] (also: formal-apparatus)
+- CLAIM-969, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Committor can rank a nucleus above a trap [grounds CASE-374; uses TERM-117; bears_on QUESTION-400; corroborates CLAIM-567, CLAIM-599] (also: formal-apparatus)
 - CLAIM-983, Proposed (interpretive, thesis), 0 rest on it: Maintainer is channel, not content transmitted [complements CLAIM-615; objects_to CLAIM-986] (also: distributed-agency)
 - CLAIM-986, Proposed (interpretive, thesis), 0 rest on it: Outside maintainer counts only if irreplaceable [rests_on CLAIM-611; complements CLAIM-615; objects_to CLAIM-983] (also: distributed-agency)
 - CLAIM-998, Proposed (demonstrated, thesis), 0 rest on it: Effortless action has a direction [complements CLAIM-1192] (also: will-organization)
-- CLAIM-1034, Proposed (interpretive, thesis), 0 rest on it: Diversity accurately measures richness [uses TERM-158; bears_on QUESTION-529; complements CLAIM-1038] (also: distributed-agency)
-- CLAIM-1036, Proposed (demonstrated, thesis), 0 rest on it: Self-changing values fix no scalar optimum [bears_on QUESTION-495; complements CLAIM-754] (also: learned-structure)
-- CLAIM-1058, Proposed (interpretive, thesis), 0 rest on it: Ott–Antonsen does not meet the first defeater [grounds THEORY-2295, THEORY-2276; bears_on QUESTION-391; objects_to CLAIM-1088] (also: distributed-agency)
+- CLAIM-1034, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Diversity accurately measures richness [uses TERM-158; bears_on QUESTION-529; complements CLAIM-1038] (also: distributed-agency)
+- CLAIM-1036, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Self-changing values fix no scalar optimum [bears_on QUESTION-495; complements CLAIM-754] (also: learned-structure)
+- CLAIM-1058, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Ott–Antonsen does not meet the first defeater [grounds THEORY-2295, THEORY-2276; bears_on QUESTION-391; objects_to CLAIM-1088] (also: distributed-agency)
 - CLAIM-1060, Proposed (interpretive, thesis), 0 rest on it: Governance allocates resources across time [rests_on CLAIM-761; complements CLAIM-1070] (also: readiness)
-- CLAIM-1063, Proposed (empirical, disclaimed), 0 rest on it: No evidence larger intervention sets do worse [grounds CASE-406, THEORY-2282; bears_on QUESTION-380]
+- CLAIM-1063, Proposed (empirical, disclaimed, ADR-085), 0 rest on it: No evidence larger intervention sets do worse [grounds CASE-406, THEORY-2282; bears_on QUESTION-380]
 - CLAIM-1070, Proposed (interpretive, thesis), 0 rest on it: Governance includes temporal response structure [rests_on CLAIM-1066; complements CLAIM-1152] (also: will-organization)
-- CLAIM-1078, Proposed (interpretive, counter), 0 rest on it: Race reading's failure does not reach its home [bears_on QUESTION-380; objects_to CLAIM-1090] (also: formal-apparatus)
+- CLAIM-1078, Proposed (interpretive, counter, ADR-085), 0 rest on it: Race reading's failure does not reach its home [bears_on QUESTION-380; objects_to CLAIM-1090] (also: formal-apparatus)
 - CLAIM-1079, Proposed (demonstrated, thesis), 0 rest on it: Strong stabilization bounds tangential adaptation [rests_on CLAIM-589] (also: formal-apparatus)
 - CLAIM-1082, Proposed (demonstrated, thesis), 0 rest on it: Slowed operation: easier pushed, slower governed [rests_on CLAIM-1192, CLAIM-1051] (also: will-organization)
-- CLAIM-1085, Proposed (empirical, thesis), 0 rest on it: Seed findings reappear out of sample [grounds CASE-389; uses TERM-117; bears_on QUESTION-380; corroborates CLAIM-562, CLAIM-599] (also: formal-apparatus)
-- CLAIM-1088, Proposed (interpretive, counter), 0 rest on it: Phase mixing closes without rate differences [grounds THEORY-2295, THEORY-2276; bears_on QUESTION-391; objects_to CLAIM-478] (also: distributed-agency)
-- CLAIM-1090, Proposed (interpretive, thesis), 0 rest on it: Seeds are decided by what is forced at binding [rests_on CLAIM-1205, CLAIM-1204; bears_on QUESTION-380] (also: formal-apparatus)
+- CLAIM-1085, Proposed (empirical, thesis, ADR-085), 0 rest on it: Seed findings reappear out of sample [grounds CASE-389; uses TERM-117; bears_on QUESTION-380; corroborates CLAIM-562, CLAIM-599] (also: formal-apparatus)
+- CLAIM-1088, Proposed (interpretive, counter, ADR-085), 0 rest on it: Phase mixing closes without rate differences [grounds THEORY-2295, THEORY-2276; bears_on QUESTION-391; objects_to CLAIM-478] (also: distributed-agency)
+- CLAIM-1090, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Seeds are decided by what is forced at binding [rests_on CLAIM-1205, CLAIM-1204; bears_on QUESTION-380] (also: formal-apparatus)
 - CLAIM-1097, Proposed (demonstrated, thesis), 0 rest on it: History complex is the reachable configurations [rests_on CLAIM-560] (also: formal-apparatus)
-- CLAIM-1107, Proposed (interpretive, counter), 0 rest on it: School case is an example, not a test [grounds THEORY-2296; bears_on QUESTION-380; objects_to CLAIM-1160]
+- CLAIM-1107, Proposed (interpretive, counter, ADR-085), 0 rest on it: School case is an example, not a test [grounds THEORY-2296; bears_on QUESTION-380; objects_to CLAIM-1160]
 - CLAIM-1108, Proposed (interpretive, counter), 0 rest on it: No optimum until commitments are declared [rests_on CLAIM-1193; objects_to CLAIM-1201] (also: distributed-agency)
-- CLAIM-1130, Proposed (demonstrated, thesis), 0 rest on it: Unbounded learnability leaves no optimal policy [bears_on QUESTION-495; complements CLAIM-754, CLAIM-756] (also: learned-structure)
+- CLAIM-1130, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Unbounded learnability leaves no optimal policy [bears_on QUESTION-495; complements CLAIM-754, CLAIM-756] (also: learned-structure)
 - CLAIM-1137, Proposed (demonstrated, thesis), 0 rest on it: Adaptation speed times passed noise is constant [rests_on CLAIM-1152; complements CLAIM-1010] (also: readiness)
 - CLAIM-1144, Proposed (interpretive, thesis), 0 rest on it: Identity stability and adaptability are in tension (also: will-organization)
-- CLAIM-1160, Proposed (empirical, thesis), 0 rest on it: Where a budget enters matters more than its size [grounds THEORY-2296, CASE-406; bears_on QUESTION-380; corroborates CLAIM-562]
+- CLAIM-1160, Proposed (empirical, thesis, ADR-085), 0 rest on it: Where a budget enters matters more than its size [grounds THEORY-2296, CASE-406; bears_on QUESTION-380; corroborates CLAIM-562]
 - CLAIM-1171, Proposed (demonstrated, thesis), 0 rest on it: New queries cannot change existing implications [rests_on CLAIM-564] (also: formal-apparatus)
 - CLAIM-1173, Proposed (interpretive, thesis), 0 rest on it: Regulation governs possibility [rests_on CLAIM-1121, CLAIM-1193; complements CLAIM-025] (also: distributed-agency)
 - CLAIM-1201, Proposed (interpretive, thesis), 0 rest on it: Regulations operationalize demand specifications (also: distributed-agency)
 - CLAIM-1265, Proposed (interpretive, thesis), 0 rest on it: Obligation constrains exit, it is not a cost (also: dependence-and-domination)
-- CLAIM-1319, Proposed (interpretive, thesis), 0 rest on it: Invoking a relationship can change it [rests_on CLAIM-761, CLAIM-569; uses TERM-114; bears_on QUESTION-531] (also: dependence-and-domination, formal-apparatus)
+- CLAIM-1319, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Invoking a relationship can change it [rests_on CLAIM-761, CLAIM-569; uses TERM-114; bears_on QUESTION-531] (also: dependence-and-domination, formal-apparatus)
 - CLAIM-1370, Proposed (interpretive, thesis), 0 rest on it: Consequentiality can need jointly acquired capacities [uses TERM-185] (also: governing-possibility)
 - CLAIM-1414, Proposed (demonstrated, thesis), 0 rest on it: Entrenchment needs one-way moves or a lower budget [rests_on CLAIM-1439, CLAIM-581; uses TERM-185] (also: formal-apparatus, governing-possibility)
 - CLAIM-1416, Proposed (demonstrated, thesis), 0 rest on it: Making a difference matter costs a separating budget [rests_on CLAIM-570, CLAIM-574; uses TERM-185; complements CLAIM-968] (also: formal-apparatus)
@@ -467,9 +479,9 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-379, Open, 0 rest on it: When does a coherent family of local observations and constrained interactions correspond to an object the system can construct or sustain, that is, when is such a presheaf representable in a category of realizable systems, and when it is, is the object constructible within the available resources? (also: formal-apparatus)
 - QUESTION-380, Open, 0 rest on it: When does establishing a small, internally compatible subsystem make global organization more likely, and how can its effectiveness be predicted from the constraint architecture? (also: distributed-agency)
 - QUESTION-381, Open, 0 rest on it: Under what conditions can organizational constraint architectures be synthesized from a specified family of desired, jointly realizable capabilities?
-- QUESTION-382, Open, 0 rest on it: At what interface, and under which interactions, is a system individuated as one component rather than another, when black-boxing erases internal distinctions that composition preserves and creates relations the parts lacked, and when does equivalence at an interface fail once implementation cost, maintenance or internal control is counted? [refines QUESTION-393]
+- QUESTION-382, Open (ADR-085), 0 rest on it: At what interface, and under which interactions, is a system individuated as one component rather than another, when black-boxing erases internal distinctions that composition preserves and creates relations the parts lacked, and when does equivalence at an interface fail once implementation cost, maintenance or internal control is counted? [refines QUESTION-393]
 - QUESTION-383, Open, 0 rest on it: Which aspects of FACT's freedom–constraint duality survive in nonlinear, stochastic, hybrid systems with endogenous constraints? (also: formal-apparatus)
-- QUESTION-384, Open, 0 rest on it: For finite resource-graded transition systems, when do the distinctions drawn by enriched Yoneda profiles, restricted to declared probes, agree with those drawn by behavioural equivalence and bisimulation pseudometrics, and what does each remember that the other forgets? [refines QUESTION-393] (also: formal-apparatus)
+- QUESTION-384, Open (ADR-085), 0 rest on it: For finite resource-graded transition systems, when do the distinctions drawn by enriched Yoneda profiles, restricted to declared probes, agree with those drawn by behavioural equivalence and bisimulation pseudometrics, and what does each remember that the other forgets? [refines QUESTION-393] (also: formal-apparatus)
 - QUESTION-385, Open, 0 rest on it: Under what conditions do systems on different substrates implement the same algebra of constrained realizability, up to a stated resource overhead and level of observation, and which of its properties depend on a substrate's geometry rather than on the pattern of constrained interaction?
 - QUESTION-387, Open, 0 rest on it: Can the stresses generated by jointly incompatible local preferences themselves become functional resources for an organization?
 - QUESTION-388, Open, 0 rest on it: What distinguishes a programmable system from one that governs its own reconfiguration? (also: distributed-agency, learning-and-inquiry)
@@ -488,8 +500,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-419, Open, 0 rest on it: Have the DNA-origami design, quality and device results that the record holds from single groups been reproduced independently: the defects that TEM and gels miss, slow multilayer folding and its cation dependence, yield gains from optimized staple breakpoints, the logic-gated barrel's AND gate and lock-length dependence, repair from supplied staples, the folding loss from off-target-prone scaffold sequences, and the yields of scaffolded origami?
 - QUESTION-423, Open, 0 rest on it: Does an independent derivation or computation, on a network other than Rocks and Mehta's two examples, confirm their generalized index theorem with prestress and heterogeneous stiffness, the identity of zero-displacement tensions with states of self-stress, the joint-symmetry rule for the forces that excite linear zero modes, and the redirection and localization of those forces by symmetry-breaking prestress?
 - QUESTION-428, Open, 0 rest on it: Have the DNA-origami self-replication and tile proofreading results that the record holds from single groups been reproduced independently: the melting shift and replication rates of templated cross-tile replication, mutant takeover in a fed dimer replicator, and the speed-error gain of proofreading tile sets?
-- QUESTION-437, Open, 0 rest on it: When locally realizable histories of a reduced variable have no common realization in the full system, does the failure identify a capacity or constraint the reduction omitted, and can it be told apart from modelling error or from observations of different systems? [refines QUESTION-379] (also: formal-apparatus)
-- QUESTION-445, Open, 0 rest on it: Does an experiment on a 2D DNA origami, resolving domains or staples during annealing, show that most staples bind fully soon after their first domain binds and that assembly proceeds without a measurable nucleation barrier? [refines QUESTION-410]
+- QUESTION-437, Open (ADR-085), 0 rest on it: When locally realizable histories of a reduced variable have no common realization in the full system, does the failure identify a capacity or constraint the reduction omitted, and can it be told apart from modelling error or from observations of different systems? [refines QUESTION-379] (also: formal-apparatus)
+- QUESTION-445, Open (ADR-085), 0 rest on it: Does an experiment on a 2D DNA origami, resolving domains or staples during annealing, show that most staples bind fully soon after their first domain binds and that assembly proceeds without a measurable nucleation barrier? [refines QUESTION-410]
 - QUESTION-447, Open, 0 rest on it: Does an independent experiment or calculation on finite Miura-ori sheets find soft deformations decaying from the boundaries with the predicted wavenumber-dependent decay length, and a count of degrees of freedom that scales with the perimeter rather than the area?
 - QUESTION-484, Open, 0 rest on it: How does evidence of what an arrangement can feasibly realize bear on which principles governing it can reasonably be rejected: can expanding what it can realize change which principles are justifiable, and do mistaken beliefs about feasibility distort that judgment? (also: organizational-normativity, rightful-power)
 - QUESTION-495, Open, 0 rest on it: What would make a learning process optimal, when some of the most valuable consequences of learning are changes in what the learner can later learn, ask and afford, which cannot be specified in advance; and when is investing in future learnability better than improving present competence? (also: learned-structure, readiness)
@@ -520,28 +532,28 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-199, Active, 11 rest on it: Three configurations with one-way costs [illustrates CLAIM-590, CLAIM-581]
 - CASE-326, Active, 3 rest on it: One cost model for stored work [illustrates CLAIM-891; draws_on THEORY-351, THEORY-348] (also: distributed-agency, nucleating-argument)
 - CASE-212, Active, 2 rest on it: Three demands and four configurations [illustrates CLAIM-586]
-- CASE-206, Active, 1 rest on it: A degree-4 vertex under a footprint budget [bears_on QUESTION-390; illustrates CLAIM-571, CLAIM-567, CLAIM-572, CLAIM-592] (also: readiness)
+- CASE-206, Active (ADR-085), 1 rest on it: A degree-4 vertex under a footprint budget [bears_on QUESTION-390; illustrates CLAIM-571, CLAIM-567, CLAIM-572, CLAIM-592] (also: readiness)
 - CASE-216, Active, 1 rest on it: Four-state annealing toy with a misfold trap [illustrates CLAIM-569, CLAIM-571]
 - CASE-217, Active, 1 rest on it: Four-state branching model of assembly [illustrates CLAIM-567]
 - CASE-315, Active, 1 rest on it: Readiness simulator: spend-matching, carry-over [illustrates CLAIM-577] (also: readiness, formal-apparatus, governing-possibility)
 - CASE-412, Active, 0 rest on it: Regulation model under six budget regimes [illustrates CLAIM-577, CLAIM-1099, CLAIM-1180] (also: readiness, formal-apparatus, governing-possibility)
 - CASE-357, Proposed, 10 rest on it: Trigger residue after suppressive fine-tuning [draws_on THEORY-1900, THEORY-1902] (also: learned-structure, distributed-agency)
-- CASE-389, Proposed, 4 rest on it: Seed sets in kinetic constraint growth [bears_on QUESTION-380; illustrates CLAIM-599, CLAIM-562; draws_on THEORY-1418, THEORY-1451] (also: formal-apparatus)
-- CASE-295, Proposed, 3 rest on it: A stipulated two-step acquisition [bears_on QUESTION-495] (also: learned-structure)
+- CASE-389, Proposed (ADR-085), 4 rest on it: Seed sets in kinetic constraint growth [bears_on QUESTION-380; illustrates CLAIM-599, CLAIM-562; draws_on THEORY-1418, THEORY-1451] (also: formal-apparatus)
+- CASE-295, Proposed (ADR-085), 3 rest on it: A stipulated two-step acquisition [bears_on QUESTION-495] (also: learned-structure)
 - CASE-236, Proposed, 2 rest on it: Chain and complete graph on n + 1 configurations [illustrates CLAIM-581] (also: formal-apparatus)
 - CASE-245, Proposed, 2 rest on it: Start state with a target and a trap edge [illustrates CLAIM-560] (also: formal-apparatus)
 - CASE-371, Proposed, 2 rest on it: Toy transformer forgetting study [draws_on THEORY-281, THEORY-1888, THEORY-1870] (also: learned-structure, pragmatic-transport)
-- CASE-406, Proposed, 2 rest on it: Equal-budget interventions at different places [bears_on QUESTION-380; illustrates CLAIM-562]
+- CASE-406, Proposed (ADR-085), 2 rest on it: Equal-budget interventions at different places [bears_on QUESTION-380; illustrates CLAIM-562]
 - CASE-225, Proposed, 1 rest on it: Forced Stuart–Landau oscillator [illustrates CLAIM-616] (also: distributed-agency, transient-support)
-- CASE-308, Proposed, 1 rest on it: Scaffold withdrawn from a small assembly model [bears_on QUESTION-397] (also: transient-support)
-- CASE-345, Proposed, 1 rest on it: Staging experiment: home and staging spaces [bears_on QUESTION-392] (also: readiness)
-- CASE-373, Proposed, 1 rest on it: Compatibility-equivalent mechanisms by budget [bears_on QUESTION-382; illustrates CLAIM-583] (also: formal-apparatus)
-- CASE-374, Proposed, 1 rest on it: Assembly chain with two alternative seams [bears_on QUESTION-400; illustrates CLAIM-567, CLAIM-566, CLAIM-599; draws_on THEORY-1398] (also: formal-apparatus)
+- CASE-308, Proposed (ADR-085), 1 rest on it: Scaffold withdrawn from a small assembly model [bears_on QUESTION-397] (also: transient-support)
+- CASE-345, Proposed (ADR-085), 1 rest on it: Staging experiment: home and staging spaces [bears_on QUESTION-392] (also: readiness)
+- CASE-373, Proposed (ADR-085), 1 rest on it: Compatibility-equivalent mechanisms by budget [bears_on QUESTION-382; illustrates CLAIM-583] (also: formal-apparatus)
+- CASE-374, Proposed (ADR-085), 1 rest on it: Assembly chain with two alternative seams [bears_on QUESTION-400; illustrates CLAIM-567, CLAIM-566, CLAIM-599; draws_on THEORY-1398] (also: formal-apparatus)
 - CASE-198, Proposed, 0 rest on it: An architecture-mediated transition [illustrates CLAIM-571] (also: readiness)
-- CASE-202, Proposed, 0 rest on it: Two mechanisms alike under restricted probes [bears_on QUESTION-382]
+- CASE-202, Proposed (ADR-085), 0 rest on it: Two mechanisms alike under restricted probes [bears_on QUESTION-382]
 - CASE-204, Proposed, 0 rest on it: A positively curved origami vertex [illustrates CLAIM-571, CLAIM-567]
 - CASE-205, Proposed, 0 rest on it: Twenty folding cells and three actuators [illustrates CLAIM-562] (also: readiness)
-- CASE-207, Proposed, 0 rest on it: The square twist [bears_on QUESTION-391; illustrates CLAIM-571, CLAIM-478]
+- CASE-207, Proposed (ADR-085), 0 rest on it: The square twist [bears_on QUESTION-391; illustrates CLAIM-571, CLAIM-478]
 - CASE-208, Proposed, 0 rest on it: A prestressed Kresling stack [illustrates CLAIM-571]
 - CASE-214, Proposed, 0 rest on it: One-degree-of-freedom precision stage [draws_on THEORY-1406, THEORY-1390]
 - CASE-215, Proposed, 0 rest on it: Supply placement in a branching assembly model [illustrates CLAIM-562, CLAIM-598] (also: readiness)
@@ -549,7 +561,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-219, Proposed, 0 rest on it: Stochastic assembly at fixed expenditure [illustrates CLAIM-567, CLAIM-566]
 - CASE-220, Proposed, 0 rest on it: Factorial assembly: routing and stabilization [illustrates CLAIM-567; draws_on THEORY-1398]
 - CASE-249, Proposed, 0 rest on it: Tolerance-indexed pass rate for demands [illustrates CLAIM-663; draws_on THEORY-1703] (also: organizational-normativity, distributed-agency)
-- CASE-269, Proposed, 0 rest on it: Field testbed: kink, vortices and mediator [bears_on QUESTION-397; draws_on THEORY-1507, THEORY-1869] (also: distributed-agency, transient-support, formal-apparatus)
+- CASE-269, Proposed (ADR-085), 0 rest on it: Field testbed: kink, vortices and mediator [bears_on QUESTION-397; draws_on THEORY-1507, THEORY-1869] (also: distributed-agency, transient-support, formal-apparatus)
 - CASE-274, Proposed, 0 rest on it: Forgetting of synthetic facts in transformers [draws_on THEORY-281, THEORY-1888, THEORY-1870, THEORY-1894, THEORY-1880] (also: learned-structure, pragmatic-transport)
 - CASE-275, Proposed, 0 rest on it: Suppressing one of two learned transformations [draws_on THEORY-1900, THEORY-1902] (also: learned-structure, distributed-agency)
 - CASE-282, Proposed, 0 rest on it: The aquifer with private recycling [bears_on QUESTION-484; illustrates CLAIM-586, CLAIM-560] (also: dependence-and-domination, organizational-normativity)

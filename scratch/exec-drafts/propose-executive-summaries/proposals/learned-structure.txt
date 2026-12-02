@@ -1,0 +1,15 @@
+keep: QUESTION-549 CLAIM-1381 CLAIM-1397 CLAIM-1410 CLAIM-1420 CLAIM-1431 CLAIM-1384 CLAIM-1399 CLAIM-1407 QUESTION-550 CLAIM-1438 CLAIM-1446 CLAIM-1452 CLAIM-1363 ARG-269 LEAD-288 CLAIM-1387 CLAIM-1372 CLAIM-1393 CLAIM-1589 DISTINCTION-001 CLAIM-620 CLAIM-621 CASE-226 CLAIM-536 CLAIM-543 QUESTION-370 QUESTION-443 QUESTION-122 CLAIM-367 CLAIM-1030 CLAIM-1138 CLAIM-1199 CASE-113 CASE-404 LEAD-105 QUESTION-466 CLAIM-761 CLAIM-697 CLAIM-695 CLAIM-699 CLAIM-756 CASE-295 CASE-193 CLAIM-1163
+add gamed-evaluators: QUESTION-549 CLAIM-1381 CLAIM-1397 CLAIM-1410 CLAIM-1420 CLAIM-1431 CLAIM-1384 CLAIM-1399 CLAIM-1407 QUESTION-550 CLAIM-1438 CLAIM-1446 CLAIM-1452 CLAIM-1363 ARG-269 LEAD-288 CLAIM-1387 CLAIM-1372 | search-and-ranking and sycophancy threads
+add distributed-agency: QUESTION-370 QUESTION-443 QUESTION-122 CASE-113 | persona/workspace; which unit a condition belongs to
+add will-organization: QUESTION-466 | what objective a trained model maintains
+drop: CLAIM-1423 CLAIM-1432 TERM-185 TERM-194 TERM-195 CLAIM-1341 | agents' values and evaluation, not trained networks
+drop: CLAIM-1232 QUESTION-439 | circulation among people
+drop: CLAIM-1035 CLAIM-1174 | a self as an organization of perspectives
+leave: LEAD-285 | one of its cases is about this line; decide when run
+leave: QUESTION-153 | about brains; no other line
+link: CASE-226 bears_on QUESTION-360
+link: CASE-226 bears_on QUESTION-439
+link: CASE-193 illustrates CLAIM-555
+link: CLAIM-1406 bears_on QUESTION-039 | carried-over gap
+link: CLAIM-1162 answers QUESTION-363 | gaps; or a note
+newline: neural codes: QUESTION-153 QUESTION-150 QUESTION-162 | until such a line exists (not proposed)

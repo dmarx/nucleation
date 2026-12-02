@@ -158,9 +158,18 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-1648 (Unavailable): Individuation in Light of Notions of Form and Information ← ARG-045
 - LIT-1848 (Active): Sparse Distributed Memory: Principles and Operation ← CLAIM-180
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 1: CLAIM-1369
+- Members missing a line the rule implies: 2:
+  - CLAIM-1394 lacks distributed-agency
+  - CLAIM-1455 lacks distributed-agency
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-1239: 0 relation(s) inside the line, 11 outside; also on will-organization, distributed-agency: Contract-like relations govern deviation
 - TERM-117: 1 relation(s) inside the line, 8 outside; also on realizability: productive nucleus
@@ -178,80 +187,80 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-177, Active (empirical, thesis), 32 rest on it: Memoryless collaboration loses the argument [bears_on QUESTION-037] (also: records-of-inquiry)
-- CLAIM-303, Active (interpretive, thesis), 29 rest on it: Filing is worth it only when reuse covers cost [grounds THEORY-386, THEORY-389; answers QUESTION-489; bears_on QUESTION-098; complements CLAIM-185, CLAIM-182]
-- CLAIM-324, Active (empirical, thesis), 13 rest on it: The drafted manuscript dropped items unargued [uses TERM-052; bears_on QUESTION-037] (also: scholarly-publishing)
+- CLAIM-177, Active (empirical, thesis, ADR-085), 32 rest on it: Memoryless collaboration loses the argument [bears_on QUESTION-037] (also: records-of-inquiry)
+- CLAIM-303, Active (interpretive, thesis, ADR-085), 29 rest on it: Filing is worth it only when reuse covers cost [grounds THEORY-386, THEORY-389; answers QUESTION-489; bears_on QUESTION-098; complements CLAIM-185, CLAIM-182]
+- CLAIM-324, Active (empirical, thesis, ADR-085), 13 rest on it: The drafted manuscript dropped items unargued [uses TERM-052; bears_on QUESTION-037] (also: scholarly-publishing)
 - CLAIM-195, Active (interpretive, thesis), 6 rest on it: Sameness of a claim is stipulated, not found [grounds THEORY-134, THEORY-132; complements CLAIM-185]
-- CLAIM-304, Active (demonstrated, thesis), 1 rest on it: Recoverable in principle, infeasible in practice [grounds THEORY-352; bears_on QUESTION-099] (also: formal-apparatus, pragmatic-transport)
-- CLAIM-308, Active (demonstrated, counter), 1 rest on it: Cost-weighted recurrence is the filing rule [grounds THEORY-348; answers QUESTION-489; bears_on QUESTION-098; objects_to CLAIM-303]
-- CLAIM-292, Active (demonstrated, granted), 0 rest on it: Belief-dependent retrieval is not itself bias [bears_on QUESTION-109; objects_to CLAIM-301]
-- CLAIM-595, Active (demonstrated, thesis), 0 rest on it: Residence and committor vary independently [uses TERM-117; bears_on QUESTION-038] (also: realizability, formal-apparatus)
-- CLAIM-1056, Active (empirical, thesis), 0 rest on it: Reconstructions cannot test code protection [grounds CASE-393; bears_on QUESTION-038]
-- CLAIM-314, Proposed (interpretive, counter), 19 rest on it: Reusing a filed argument has a recognition cost [grounds THEORY-389, THEORY-371, THEORY-374; bears_on QUESTION-098; objects_to CLAIM-308]
+- CLAIM-304, Active (demonstrated, thesis, ADR-085), 1 rest on it: Recoverable in principle, infeasible in practice [grounds THEORY-352; bears_on QUESTION-099] (also: formal-apparatus, pragmatic-transport)
+- CLAIM-308, Active (demonstrated, counter, ADR-085), 1 rest on it: Cost-weighted recurrence is the filing rule [grounds THEORY-348; answers QUESTION-489; bears_on QUESTION-098; objects_to CLAIM-303]
+- CLAIM-292, Active (demonstrated, granted, ADR-085), 0 rest on it: Belief-dependent retrieval is not itself bias [bears_on QUESTION-109; objects_to CLAIM-301]
+- CLAIM-595, Active (demonstrated, thesis, ADR-085), 0 rest on it: Residence and committor vary independently [uses TERM-117; bears_on QUESTION-038] (also: realizability, formal-apparatus)
+- CLAIM-1056, Active (empirical, thesis, ADR-085), 0 rest on it: Reconstructions cannot test code protection [grounds CASE-393; bears_on QUESTION-038]
+- CLAIM-314, Proposed (interpretive, counter, ADR-085), 19 rest on it: Reusing a filed argument has a recognition cost [grounds THEORY-389, THEORY-371, THEORY-374; bears_on QUESTION-098; objects_to CLAIM-308]
 - CLAIM-779, Proposed (demonstrated, thesis), 19 rest on it: Only exact copying keeps a feature's start (also: formal-apparatus)
 - CLAIM-1403, Proposed (interpretive, thesis), 17 rest on it: A tier is priced by retrieval noise and recovery [rests_on CLAIM-303, CLAIM-314] (also: records-of-inquiry)
 - CLAIM-773, Proposed (demonstrated, thesis), 14 rest on it: Drift splits by how each feature is copied [rests_on CLAIM-779; uses TERM-132] (also: formal-apparatus)
-- CLAIM-178, Proposed (interpretive, thesis), 12 rest on it: A manuscript is a view over the argument [rests_on CLAIM-177, CLAIM-324; uses TERM-052; answers QUESTION-037] (also: records-of-inquiry, scholarly-publishing)
-- CLAIM-182, Proposed (empirical, thesis), 11 rest on it: Addressability, not storage, anchors [rests_on CLAIM-177; answers QUESTION-038; complements CLAIM-303, CLAIM-185]
+- CLAIM-178, Proposed (interpretive, thesis, ADR-085), 12 rest on it: A manuscript is a view over the argument [rests_on CLAIM-177, CLAIM-324; uses TERM-052; answers QUESTION-037] (also: records-of-inquiry, scholarly-publishing)
+- CLAIM-182, Proposed (empirical, thesis, ADR-085), 11 rest on it: Addressability, not storage, anchors [rests_on CLAIM-177; answers QUESTION-038; complements CLAIM-303, CLAIM-185]
 - CLAIM-191, Proposed (interpretive, thesis), 9 rest on it: Restatements drift toward collaborators' framings [rests_on CLAIM-177, CLAIM-182; grounds THEORY-155; complements CLAIM-301]
-- CLAIM-181, Proposed (interpretive, counter), 8 rest on it: Record fixes the grammar, not the shape [objects_to CLAIM-176, CLAIM-178] (also: record-as-apparatus, records-of-inquiry)
+- CLAIM-181, Proposed (interpretive, counter, ADR-085), 8 rest on it: Record fixes the grammar, not the shape [objects_to CLAIM-176, CLAIM-178] (also: record-as-apparatus, records-of-inquiry)
 - CLAIM-772, Proposed (interpretive, thesis), 6 rest on it: Forgetting and anchoring are one contraction [rests_on CLAIM-779, CLAIM-191, CLAIM-181; grounds THEORY-960, THEORY-2044, THEORY-2143, THEORY-2142; uses TERM-132] (also: pragmatic-transport, record-as-apparatus)
 - CLAIM-1272, Proposed (interpretive, thesis), 6 rest on it: Anchoring by nucleation outlasts the anchor [complements CLAIM-315] (also: pragmatic-transport)
 - CLAIM-1239, Proposed (interpretive, thesis), 4 rest on it: Contract-like relations govern deviation (also: will-organization, distributed-agency)
-- CLAIM-185, Proposed (interpretive, thesis), 3 rest on it: Nucleation threshold is persistence [rests_on CLAIM-177; grounds THEORY-134, LIT-919, LIT-920; answers QUESTION-037; complements CLAIM-303, CLAIM-195, CLAIM-182]
+- CLAIM-185, Proposed (interpretive, thesis, ADR-085), 3 rest on it: Nucleation threshold is persistence [rests_on CLAIM-177; grounds THEORY-134, LIT-919, LIT-920; answers QUESTION-037; complements CLAIM-303, CLAIM-195, CLAIM-182]
 - CLAIM-778, Proposed (interpretive, thesis), 3 rest on it: An entry's local freedoms narrow like a prior [rests_on CLAIM-772, CLAIM-779, CLAIM-195; grounds THEORY-1335; uses TERM-132] (also: record-as-apparatus)
-- CLAIM-315, Proposed (empirical, thesis), 2 rest on it: Anchoring shifts estimates without evidence [grounds THEORY-337, THEORY-335; bears_on QUESTION-109, QUESTION-323] (also: pragmatic-transport)
-- CLAIM-483, Proposed (empirical, thesis), 2 rest on it: Memoryless collaboration fails at identity [rests_on CLAIM-177; answers QUESTION-037]
+- CLAIM-315, Proposed (empirical, thesis, ADR-085), 2 rest on it: Anchoring shifts estimates without evidence [grounds THEORY-337, THEORY-335; bears_on QUESTION-109, QUESTION-323] (also: pragmatic-transport)
+- CLAIM-483, Proposed (empirical, thesis, ADR-085), 2 rest on it: Memoryless collaboration fails at identity [rests_on CLAIM-177; answers QUESTION-037]
 - CLAIM-785, Proposed (interpretive, thesis), 2 rest on it: Each predicate constrains later revisions [rests_on CLAIM-778, CLAIM-772; grounds THEORY-1335; uses TERM-134, TERM-133, TERM-132] (also: record-as-apparatus)
-- CLAIM-176, Proposed (interpretive, thesis), 1 rest on it: Recurrence triggers persistence [rests_on CLAIM-185, CLAIM-177, CLAIM-483; answers QUESTION-037; complements CLAIM-179, CLAIM-186]
-- CLAIM-180, Proposed (interpretive, thesis), 1 rest on it: Drift is retrieval failure beyond a distance [rests_on CLAIM-177, CLAIM-182; grounds LIT-269, LIT-918, LIT-921, LIT-1848; bears_on QUESTION-038]
-- CLAIM-184, Proposed (interpretive, counter), 1 rest on it: Anchors entrench early framings [grounds THEORY-136, THEORY-178, THEORY-132, LIT-920; bears_on QUESTION-109; complements CLAIM-301]
-- CLAIM-186, Proposed (interpretive, thesis), 1 rest on it: Drift tracks arrival rate over anchoring rate [rests_on CLAIM-177; uses TERM-052; answers QUESTION-037; complements CLAIM-176]
+- CLAIM-176, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Recurrence triggers persistence [rests_on CLAIM-185, CLAIM-177, CLAIM-483; answers QUESTION-037; complements CLAIM-179, CLAIM-186]
+- CLAIM-180, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Drift is retrieval failure beyond a distance [rests_on CLAIM-177, CLAIM-182; grounds LIT-269, LIT-918, LIT-921, LIT-1848; bears_on QUESTION-038]
+- CLAIM-184, Proposed (interpretive, counter, ADR-085), 1 rest on it: Anchors entrench early framings [grounds THEORY-136, THEORY-178, THEORY-132, LIT-920; bears_on QUESTION-109; complements CLAIM-301]
+- CLAIM-186, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Drift tracks arrival rate over anchoring rate [rests_on CLAIM-177; uses TERM-052; answers QUESTION-037; complements CLAIM-176]
 - CLAIM-767, Proposed (interpretive, thesis), 1 rest on it: Residual depth is a restatement chain [rests_on CLAIM-773; grounds THEORY-2041, THEORY-2134, THEORY-2146] (also: learned-structure)
 - CLAIM-777, Proposed (demonstrated, thesis), 1 rest on it: Drift grows hyperbolically with arrival/anchoring [rests_on CLAIM-773; uses TERM-132] (also: formal-apparatus)
-- CLAIM-179, Proposed (interpretive, thesis), 0 rest on it: Agent filing removes the cost disparity [grounds THEORY-311; answers QUESTION-037; complements CLAIM-176]
-- CLAIM-183, Proposed (empirical, thesis), 0 rest on it: Generated views become argument instruments [rests_on CLAIM-178; answers QUESTION-037] (also: record-as-apparatus)
-- CLAIM-189, Proposed (interpretive, counter), 0 rest on it: Arguments need traceability, not fidelity [rests_on CLAIM-178; uses TERM-052; objects_to CLAIM-191] (also: records-of-inquiry)
+- CLAIM-179, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Agent filing removes the cost disparity [grounds THEORY-311; answers QUESTION-037; complements CLAIM-176]
+- CLAIM-183, Proposed (empirical, thesis, ADR-085), 0 rest on it: Generated views become argument instruments [rests_on CLAIM-178; answers QUESTION-037] (also: record-as-apparatus)
+- CLAIM-189, Proposed (interpretive, counter, ADR-085), 0 rest on it: Arguments need traceability, not fidelity [rests_on CLAIM-178; uses TERM-052; objects_to CLAIM-191] (also: records-of-inquiry)
 - CLAIM-190, Superseded (interpretive, counter), 0 rest on it: Anchoring measures cannot certify drift fell [rests_on CLAIM-181]
 - CLAIM-192, Proposed (interpretive, thesis), 0 rest on it: Thesis moves with no one arguing it [rests_on CLAIM-177; grounds THEORY-725]
-- CLAIM-301, Proposed (interpretive, thesis), 0 rest on it: Retrieval can turn framings into premises [uses TERM-056; bears_on QUESTION-107; complements CLAIM-184, CLAIM-191]
-- CLAIM-630, Proposed (demonstrated, thesis), 0 rest on it: Costly filing waits past the second occurrence [rests_on CLAIM-176, CLAIM-308, CLAIM-177; bears_on QUESTION-098]
+- CLAIM-301, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Retrieval can turn framings into premises [uses TERM-056; bears_on QUESTION-107; complements CLAIM-184, CLAIM-191]
+- CLAIM-630, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Costly filing waits past the second occurrence [rests_on CLAIM-176, CLAIM-308, CLAIM-177; bears_on QUESTION-098]
 - CLAIM-768, Proposed (interpretive, thesis), 0 rest on it: Settling does not show what stopped an entry [rests_on CLAIM-772] (also: record-as-apparatus)
 - CLAIM-776, Proposed (interpretive, thesis), 0 rest on it: Most original ideas are most fragile until coded [rests_on CLAIM-773, CLAIM-180, CLAIM-191, CLAIM-772; uses TERM-132]
 - CLAIM-782, Proposed (interpretive, thesis), 0 rest on it: Slowing vs anchoring turns on drift's clock [rests_on CLAIM-777, CLAIM-773, CLAIM-186]
-- CLAIM-789, Proposed (empirical, counter), 0 rest on it: Exact copying conserves staleness [grounds THEORY-332; objects_to CLAIM-772] (also: records-of-inquiry, record-as-apparatus)
+- CLAIM-789, Proposed (empirical, counter, ADR-085), 0 rest on it: Exact copying conserves staleness [grounds THEORY-332; objects_to CLAIM-772] (also: records-of-inquiry, record-as-apparatus)
 - CLAIM-790, Proposed (interpretive, thesis), 0 rest on it: Anchoring secures what its reference is tied to [rests_on CLAIM-315, CLAIM-191, CLAIM-184, CLAIM-185; grounds THEORY-337, THEORY-1161, THEORY-2096, THEORY-487; complements CLAIM-772] (also: records-of-inquiry, pragmatic-transport)
-- CLAIM-793, Proposed (interpretive, counter), 0 rest on it: Re-reading settles at a fixed offset [rests_on CLAIM-182, CLAIM-191; grounds THEORY-1161, THEORY-960; objects_to CLAIM-772] (also: records-of-inquiry, pragmatic-transport, record-as-apparatus)
+- CLAIM-793, Proposed (interpretive, counter, ADR-085), 0 rest on it: Re-reading settles at a fixed offset [rests_on CLAIM-182, CLAIM-191; grounds THEORY-1161, THEORY-960; objects_to CLAIM-772] (also: records-of-inquiry, pragmatic-transport, record-as-apparatus)
 - CLAIM-863, Proposed (interpretive, thesis), 0 rest on it: Inbound edges lower revision chance per audit (also: record-as-apparatus)
-- CLAIM-864, Proposed (empirical, counter), 0 rest on it: Cited claims are revised more, not less [grounds CASE-307; objects_to CLAIM-778] (also: record-as-apparatus)
+- CLAIM-864, Proposed (empirical, counter, ADR-085), 0 rest on it: Cited claims are revised more, not less [grounds CASE-307; objects_to CLAIM-778] (also: record-as-apparatus)
 - CLAIM-891, Proposed (interpretive, thesis), 0 rest on it: One cost model prices bugs, arguments and bins [rests_on CLAIM-303; grounds CASE-326, CASE-088, THEORY-351; bears_on QUESTION-095; complements CLAIM-308] (also: distributed-agency, realizability)
-- CLAIM-1023, Proposed (empirical, granted), 0 rest on it: Re-derivation shows undiscovered codes [grounds CASE-393; bears_on QUESTION-038; complements CLAIM-180]
-- CLAIM-1068, Proposed (empirical, counter), 0 rest on it: Codes did not bypass retrieval by content [grounds CASE-393; bears_on QUESTION-038; objects_to CLAIM-180]
+- CLAIM-1023, Proposed (empirical, granted, ADR-085), 0 rest on it: Re-derivation shows undiscovered codes [grounds CASE-393; bears_on QUESTION-038; complements CLAIM-180]
+- CLAIM-1068, Proposed (empirical, counter, ADR-085), 0 rest on it: Codes did not bypass retrieval by content [grounds CASE-393; bears_on QUESTION-038; objects_to CLAIM-180]
 - CLAIM-1269, Proposed (interpretive, thesis), 0 rest on it: Biases as spurious sensitivity or invariance (also: pragmatic-transport)
 - CLAIM-1361, Proposed (empirical, thesis), 0 rest on it: Most new entries are short-lived, by hypothesis (also: records-of-inquiry)
-- CLAIM-1362, Proposed (empirical, thesis), 0 rest on it: Reliance and revision arrive together here [grounds CASE-307; bears_on QUESTION-038] (also: record-as-apparatus)
-- CLAIM-1394, Proposed (empirical, thesis), 0 rest on it: Accessible corpus growth can raise realization cost [bears_on QUESTION-095, QUESTION-109] (also: record-as-apparatus)
-- CLAIM-1422, Proposed (empirical, thesis), 0 rest on it: Stability and generativity separate regimes [bears_on QUESTION-038] (also: record-as-apparatus)
+- CLAIM-1362, Proposed (empirical, thesis, ADR-085), 0 rest on it: Reliance and revision arrive together here [grounds CASE-307; bears_on QUESTION-038] (also: record-as-apparatus)
+- CLAIM-1394, Proposed (empirical, thesis, ADR-085), 0 rest on it: Accessible corpus growth can raise realization cost [bears_on QUESTION-095, QUESTION-109] (also: record-as-apparatus)
+- CLAIM-1422, Proposed (empirical, thesis, ADR-085), 0 rest on it: Stability and generativity separate regimes [bears_on QUESTION-038] (also: record-as-apparatus)
 - CLAIM-1455, Proposed (empirical, thesis), 0 rest on it: Capability-preserving condensation can widen the frontier [bears_on QUESTION-095] (also: record-as-apparatus)
 
 ### QUESTION
 
 - QUESTION-037, Open, 0 rest on it: When an argument is developed across sessions with collaborators who keep no memory, what makes it settle into a stable structure, and what can a project memory contribute?
-- QUESTION-038, Open, 0 rest on it: What turns a structure that persists into an anchor that later structure can be built on? [refines QUESTION-037]
-- QUESTION-064, Open, 0 rest on it: Does an anchor need endorsement as well as addressability, stable identity and discoverability: are entries the record has not accepted built on less than entries it has? [refines QUESTION-038]
-- QUESTION-095, Open, 0 rest on it: Is leaving the result of a computation where it can be cheaply retrieved the same trade as amortizing the computation, and does one account of when it pays cover a crew's speed bugs, a record's filed arguments and a reasoner's reused inferences? [refines QUESTION-098] (also: distributed-agency)
-- QUESTION-098, Open, 0 rest on it: How do the cost of keeping a filed inferential structure current and the risk of reusing it after it has gone stale change when it is worth filing, and when does the second-occurrence rule fail in each direction? [refines QUESTION-038]
+- QUESTION-038, Open (ADR-085), 0 rest on it: What turns a structure that persists into an anchor that later structure can be built on? [refines QUESTION-037]
+- QUESTION-064, Open (ADR-085), 0 rest on it: Does an anchor need endorsement as well as addressability, stable identity and discoverability: are entries the record has not accepted built on less than entries it has? [refines QUESTION-038]
+- QUESTION-095, Open (ADR-085), 0 rest on it: Is leaving the result of a computation where it can be cheaply retrieved the same trade as amortizing the computation, and does one account of when it pays cover a crew's speed bugs, a record's filed arguments and a reasoner's reused inferences? [refines QUESTION-098] (also: distributed-agency)
+- QUESTION-098, Open (ADR-085), 0 rest on it: How do the cost of keeping a filed inferential structure current and the risk of reusing it after it has gone stale change when it is worth filing, and when does the second-occurrence rule fail in each direction? [refines QUESTION-038]
 - QUESTION-099, Open, 0 rest on it: Can a sequence of restatements keep an argument's history recoverable in principle while making it infeasible to reconstruct?
-- QUESTION-107, Open, 0 rest on it: When does iterative query reformulation improve access to relevant evidence, and when does it entrench an initial interpretation by narrowing what is encountered next? [refines QUESTION-109]
-- QUESTION-108, Open, 0 rest on it: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it? [refines QUESTION-038] (also: records-of-inquiry)
+- QUESTION-107, Open (ADR-085), 0 rest on it: When does iterative query reformulation improve access to relevant evidence, and when does it entrench an initial interpretation by narrowing what is encountered next? [refines QUESTION-109]
+- QUESTION-108, Open (ADR-085), 0 rest on it: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it? [refines QUESTION-038] (also: records-of-inquiry)
 - QUESTION-109, Open, 0 rest on it: When does cue-dependent retrieval make bounded reasoning better, and when does it produce anchoring, path dependence or entrenchment?
 - QUESTION-172, Open, 0 rest on it: Does a transient change to one regulator, released with the environment held fixed, leave a bacterium's other genes in a changed expression state for many generations once slow return is excluded?
 - QUESTION-201, Open, 0 rest on it: Do random patterns stored by the Hebbian outer-product rule stay attractors with basins of nonzero width up to a load near 0.14N at large N, does recall then collapse for every pattern at once, and at what overlap do two stored patterns fuse?
 - QUESTION-237, Open, 0 rest on it: Does semantic caching keep its ordering against page caching once probe and remainder computation and region upkeep are charged, or in an implemented client-server system?
-- QUESTION-323, Open, 0 rest on it: After an anchoring comparison, is anchor-consistent knowledge more accessible on a measure first shown sensitive to direct priming, and does the difference go with the size of the estimate shift? [refines QUESTION-109] (also: pragmatic-transport)
+- QUESTION-323, Open (ADR-085), 0 rest on it: After an anchoring comparison, is anchor-consistent knowledge more accessible on a measure first shown sensitive to direct priming, and does the difference go with the size of the estimate shift? [refines QUESTION-109] (also: pragmatic-transport)
 - QUESTION-397, Open, 0 rest on it: Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state? (also: realizability)
 - QUESTION-541, Open, 0 rest on it: What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? (also: record-as-apparatus)
-- QUESTION-489, Answered, 0 rest on it: Setting staleness aside, under fixed known costs, when is an inferential structure worth filing? [refines QUESTION-098]
+- QUESTION-489, Answered (ADR-085), 0 rest on it: Setting staleness aside, under fixed known costs, when is an inferential structure worth filing? [refines QUESTION-098]
 
 ### TERM
 
@@ -265,7 +274,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CASE
 
 - CASE-326, Active, 3 rest on it: One cost model for stored work [bears_on QUESTION-095; illustrates CLAIM-891; draws_on THEORY-351, THEORY-348] (also: distributed-agency, realizability)
-- CASE-393, Active, 3 rest on it: Coding restatements in workbench reconstructions [bears_on QUESTION-038]
+- CASE-393, Active (ADR-085), 3 rest on it: Coding restatements in workbench reconstructions [bears_on QUESTION-038]
 - CASE-088, Active, 1 rest on it: The repeated objection and the unreused argument [illustrates CLAIM-303]
 - CASE-183, Active, 1 rest on it: The anchoring measures
 - CASE-307, Proposed, 3 rest on it: Revision rates of claims with inbound edges (also: record-as-apparatus)

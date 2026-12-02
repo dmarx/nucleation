@@ -1,0 +1,31 @@
+add gamed-evaluators: CLAIM-1374 CLAIM-1385 CLAIM-1354 CLAIM-1426 CLAIM-1433 QUESTION-547 LEAD-296 LEAD-299 LEAD-301 | insight-and-delusion thread
+drop: CLAIM-1374 CLAIM-1385 CLAIM-1354 CLAIM-1426 CLAIM-1433 QUESTION-547 LEAD-299 LEAD-301 | felt certainty is not about what survives a rendering (after gamed-evaluators is on them)
+keep: LEAD-296 CLAIM-1588 CLAIM-1587 CLAIM-336 CLAIM-342 CLAIM-888 CASE-324 CLAIM-477 CLAIM-187 QUESTION-025 CLAIM-902 CLAIM-967 CASE-274 CASE-371 QUESTION-141 QUESTION-182 QUESTION-183 QUESTION-189 QUESTION-190 QUESTION-211 QUESTION-216 CLAIM-645 CLAIM-691 LEAD-310 CLAIM-793 CLAIM-790 CLAIM-772 CLAIM-1479 CLAIM-1509 CLAIM-1510 CLAIM-1329 CLAIM-1298 CLAIM-1276 CLAIM-1240 LEAD-239 CLAIM-1243 QUESTION-537 QUESTION-106 QUESTION-513 QUESTION-509 CLAIM-007 CASE-049 CASE-226 CLAIM-955 TERM-037
+add gamed-evaluators: CLAIM-1446 QUESTION-550 | sycophancy thread
+drop: QUESTION-550 CLAIM-1446 CLAIM-1393 CLAIM-1441 CLAIM-1460 DISTINCTION-001 | the gamed-evaluators argument, not transport
+drop: CLAIM-1585 CLAIM-1586 CLAIM-1590 | restoring an evaluator, not transport
+drop: CLAIM-337 CLAIM-338 CLAIM-339 CLAIM-341 CLAIM-873 CLAIM-874 TERM-147 LEAD-121 | an agent's contact with what it models; authority among operators
+drop: CLAIM-1037 CLAIM-1094 CLAIM-1105 CLAIM-1161 LEAD-195 | physics, not communicative identity
+add learned-structure: CLAIM-187 QUESTION-025 CLAIM-902 | factor out symmetries; concept lattice
+drop: CASE-385 LEAD-157 CLAIM-994 QUESTION-160 QUESTION-162 | about training
+move learned-structure: QUESTION-178 CASE-344 LEAD-147 | PMI additivity in word embeddings
+drop: CLAIM-1272 QUESTION-105 | anchoring; what an inquiry must retain
+drop: CASE-243 CLAIM-650 CLAIM-649 ARG-082 ARG-204 | alarms and absent responses
+drop: CLAIM-1478 CLAIM-1475 | affect of an encounter
+drop: QUESTION-361 CLAIM-957 LEAD-093 | succession
+drop: CLAIM-1317 CLAIM-1280 QUESTION-531 LEAD-247 | dependence and demands
+move learning-and-inquiry: CLAIM-622 | which distinctions an adequate organization draws
+leave: CLAIM-1269 LEAD-251 | biases; keep with a link
+leave: CASE-064 LEAD-271 ARG-057 CLAIM-120 CLAIM-200 TERM-005 TERM-022 TERM-035 CASE-008 | flagged but in the story, or retired
+link: CLAIM-119 bears_on QUESTION-025
+link: CLAIM-1510 bears_on QUESTION-130
+link: QUESTION-537 refines QUESTION-029
+link: QUESTION-106 refines QUESTION-002
+link: QUESTION-513 refines QUESTION-021
+link: CLAIM-937 bears_on QUESTION-509
+link: CLAIM-007 complements CLAIM-031
+link: CASE-049 illustrates CLAIM-171
+link: CASE-226 bears_on QUESTION-439
+link: CLAIM-955 corroborates CLAIM-402
+link: CLAIM-1269 complements CLAIM-113
+link: CLAIM-046 uses TERM-037

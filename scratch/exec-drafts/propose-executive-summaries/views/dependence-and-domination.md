@@ -179,9 +179,28 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-3236 (Deferred): Constitutional Hardball ← CLAIM-1343
 - LIT-3262 (Deferred): How Democracies Die ← CLAIM-1343
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 5: CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912, CASE-336
+- Members missing a line the rule implies: 12:
+  - CLAIM-1198 lacks distributed-agency
+  - CLAIM-1243 lacks realizability
+  - CLAIM-1276 lacks learning-and-inquiry
+  - CLAIM-1317 lacks realizability
+  - CLAIM-1320 lacks organizational-affect
+  - CLAIM-1358 lacks distributed-agency
+  - CLAIM-1367 lacks learned-structure
+  - CLAIM-1392 lacks learned-structure
+  - CLAIM-1438 lacks distributed-agency
+  - CLAIM-1449 lacks transient-support
+  - CLAIM-1458 lacks learned-structure
+  - QUESTION-527 lacks distributed-agency
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-1476: 0 relation(s) inside the line, 4 outside; also on transient-support, organizational-affect: Curation can substitute for its receivers' appraisal or develop it
 - CLAIM-1484: 1 relation(s) inside the line, 4 outside; also on organizational-affect, gamed-evaluators: A curator can shape its receivers' evaluation while hearing them only through compressed proxies
@@ -191,7 +210,6 @@ Signals for reading, not verdicts. Relations are counted both ways; links to the
 - CLAIM-688: 0 relation(s) inside the line, 3 outside: Declining a technology may need coordination
 - CLAIM-1198: 0 relation(s) inside the line, 3 outside; also on readiness: Conserve capabilities, not current performers
 - CLAIM-1533: 0 relation(s) inside the line, 3 outside; also on distributed-agency: A producer charged only for its own verification verifies less than the organization needs
-- CASE-257: 1 relation(s) inside the line, 3 outside; also on distributed-agency: Public theatres of colonial Saint-Domingue
 - CASE-428: 1 relation(s) inside the line, 3 outside; also on organizational-normativity: The tobacco industry's management of demand and doubt
 - CLAIM-747: 1 relation(s) inside the line, 2 outside; also on rightful-power: Options are not a neutral baseline
 - CLAIM-1425: 0 relation(s) inside the line, 2 outside; also on organizational-normativity: Governing a purpose includes being able to end it
@@ -212,18 +230,18 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-703, Active (interpretive, thesis), 5 rest on it: Manipulation can create a genuine obligation [bears_on QUESTION-472] (also: organizational-normativity, will-organization, rightful-power)
-- CLAIM-727, Active (interpretive, thesis), 2 rest on it: Authority over decision is not over challenge [bears_on QUESTION-479, QUESTION-482, QUESTION-480; complements CLAIM-739, CLAIM-724] (also: organizational-normativity, rightful-power)
+- CLAIM-703, Active (interpretive, thesis, ADR-085), 5 rest on it: Manipulation can create a genuine obligation [bears_on QUESTION-472] (also: organizational-normativity, will-organization, rightful-power)
+- CLAIM-727, Active (interpretive, thesis, ADR-085), 2 rest on it: Authority over decision is not over challenge [bears_on QUESTION-479, QUESTION-482, QUESTION-480; complements CLAIM-739, CLAIM-724] (also: organizational-normativity, rightful-power)
 - CLAIM-760, Active (interpretive, thesis), 1 rest on it: Cheaper is not work saved [complements CLAIM-731] (also: realizability)
 - CLAIM-673, Active (interpretive, thesis), 0 rest on it: An arrangement can erode the capacity to govern it (also: transient-support)
 - CLAIM-678, Active (interpretive, thesis), 0 rest on it: Three separable dimensions of technological power
-- CLAIM-686, Active (demonstrated, thesis), 0 rest on it: Efficacy failures dominate only with failed exit [bears_on QUESTION-461; complements CLAIM-682] (also: will-organization)
+- CLAIM-686, Active (demonstrated, thesis, ADR-085), 0 rest on it: Efficacy failures dominate only with failed exit [bears_on QUESTION-461; complements CLAIM-682] (also: will-organization)
 - CLAIM-687, Active (interpretive, thesis), 0 rest on it: Accountability rises with indispensability [bears_on QUESTION-480; complements CLAIM-682, CLAIM-684] (also: rightful-power)
 - CLAIM-688, Active (interpretive, thesis), 0 rest on it: Declining a technology may need coordination
 - CLAIM-716, Active (interpretive, thesis), 0 rest on it: A breach can give leverage over its resolution [bears_on QUESTION-478; complements CLAIM-734, CLAIM-728] (also: distributed-agency, rightful-power)
-- CLAIM-718, Active (interpretive, thesis), 0 rest on it: Verdicts as premises find organizational marks [bears_on QUESTION-468] (also: organizational-normativity)
+- CLAIM-718, Active (interpretive, thesis, ADR-085), 0 rest on it: Verdicts as premises find organizational marks [bears_on QUESTION-468] (also: organizational-normativity)
 - CLAIM-740, Active (interpretive, thesis), 0 rest on it: Explanation, contestation, interruption differ (also: distributed-agency)
-- CLAIM-749, Active (interpretive, counter), 0 rest on it: Influence alone grounds no duty to answer [bears_on QUESTION-480; objects_to CLAIM-687] (also: rightful-power)
+- CLAIM-749, Active (interpretive, counter, ADR-085), 0 rest on it: Influence alone grounds no duty to answer [bears_on QUESTION-480; objects_to CLAIM-687] (also: rightful-power)
 - CLAIM-1287, Proposed (interpretive, thesis), 21 rest on it: Narrow optimizers value weakening constraints [grounds THEORY-470, THEORY-150; complements CLAIM-670] (also: organizational-normativity)
 - CLAIM-1358, Proposed (interpretive, thesis), 12 rest on it: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart [grounds THEORY-404, THEORY-225, THEORY-235] (also: learning-and-inquiry)
 - CLAIM-1443, Proposed (interpretive, thesis), 9 rest on it: Optimization turns pathological by eroding its evaluators [rests_on CLAIM-1287; uses TERM-181] (also: organizational-normativity)
@@ -233,25 +251,25 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1284, Proposed (interpretive, thesis), 5 rest on it: Reliance can stabilize a norm (also: organizational-normativity)
 - CLAIM-1216, Proposed (interpretive, thesis), 4 rest on it: Expectations can be structural, not represented [complements CLAIM-1210] (also: transient-support)
 - CLAIM-1398, Proposed (interpretive, thesis), 4 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1287] (also: organizational-normativity, rightful-power)
-- CLAIM-713, Proposed (interpretive, thesis), 3 rest on it: Moral commitment is an exploitable resource [rests_on CLAIM-703; uses TERM-123; bears_on QUESTION-468, QUESTION-461, QUESTION-472; complements CLAIM-690, CLAIM-669]
+- CLAIM-713, Proposed (interpretive, thesis, ADR-085), 3 rest on it: Moral commitment is an exploitable resource [rests_on CLAIM-703; uses TERM-123; bears_on QUESTION-468, QUESTION-461, QUESTION-472; complements CLAIM-690, CLAIM-669]
 - CLAIM-1256, Proposed (interpretive, thesis), 3 rest on it: Over-reliable providers lower resilience [rests_on CLAIM-1216; grounds CASE-424, LIT-3234] (also: readiness)
 - CLAIM-1296, Proposed (interpretive, thesis), 3 rest on it: Legibility cheapens coercion too [grounds THEORY-857; complements CLAIM-1251, CLAIM-682, CLAIM-678, CLAIM-736] (also: organizational-normativity)
 - CLAIM-1436, Proposed (interpretive, thesis), 3 rest on it: Pressure tactics spend the target's peak budget, and flooding spends its total budget [rests_on CLAIM-1358] (also: distributed-agency)
 - CLAIM-1438, Proposed (interpretive, thesis), 3 rest on it: Sycophancy is reflexive control of the evaluator, and reward tampering is its limit [rests_on CLAIM-1287] (also: learned-structure)
-- CLAIM-670, Proposed (interpretive, thesis), 2 rest on it: An arrangement can produce exploitable dependence [bears_on QUESTION-461; complements CLAIM-669] (also: transient-support)
-- CLAIM-702, Proposed (interpretive, thesis), 2 rest on it: Hidden compensation splits credit from blame [bears_on QUESTION-461; complements CLAIM-707, CLAIM-713]
-- CLAIM-1212, Proposed (interpretive, thesis), 2 rest on it: Reliance alone does not make something owed [bears_on QUESTION-538, QUESTION-472; complements CLAIM-1210, CLAIM-713, CLAIM-671] (also: organizational-normativity)
+- CLAIM-670, Proposed (interpretive, thesis, ADR-085), 2 rest on it: An arrangement can produce exploitable dependence [bears_on QUESTION-461; complements CLAIM-669] (also: transient-support)
+- CLAIM-702, Proposed (interpretive, thesis, ADR-085), 2 rest on it: Hidden compensation splits credit from blame [bears_on QUESTION-461; complements CLAIM-707, CLAIM-713]
+- CLAIM-1212, Proposed (interpretive, thesis, ADR-085), 2 rest on it: Reliance alone does not make something owed [bears_on QUESTION-538, QUESTION-472; complements CLAIM-1210, CLAIM-713, CLAIM-671] (also: organizational-normativity)
 - CLAIM-1243, Proposed (interpretive, thesis), 2 rest on it: Three kinds of relational uncertainty [bears_on QUESTION-531] (also: pragmatic-transport)
 - CLAIM-1268, Proposed (interpretive, thesis), 2 rest on it: Monitoring can produce the conformity it records [complements CLAIM-1251] (also: learning-and-inquiry)
 - CLAIM-1392, Proposed (interpretive, thesis), 2 rest on it: A ranking legible enough to be fair is legible enough to game [rests_on CLAIM-1296, CLAIM-1334] (also: organizational-normativity)
-- CLAIM-671, Proposed (interpretive, supposed), 1 rest on it: Imposed vulnerability strengthens responsibility [bears_on QUESTION-460] (also: transient-support)
-- CLAIM-690, Proposed (interpretive, thesis), 1 rest on it: Control of terms sorts dependence, not magnitude [grounds CASE-264; uses TERM-124; bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
-- CLAIM-707, Proposed (interpretive, thesis), 1 rest on it: Blame can fall where control is least [grounds THEORY-1928; bears_on QUESTION-461, QUESTION-468, QUESTION-487; complements CLAIM-713, CLAIM-702, CLAIM-678] (also: organizational-normativity)
+- CLAIM-671, Proposed (interpretive, supposed, ADR-085), 1 rest on it: Imposed vulnerability strengthens responsibility [bears_on QUESTION-460] (also: transient-support)
+- CLAIM-690, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Control of terms sorts dependence, not magnitude [grounds CASE-264; uses TERM-124; bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
+- CLAIM-707, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Blame can fall where control is least [grounds THEORY-1928; bears_on QUESTION-461, QUESTION-468, QUESTION-487; complements CLAIM-713, CLAIM-702, CLAIM-678] (also: organizational-normativity)
 - CLAIM-723, Proposed (interpretive, thesis), 1 rest on it: Preempting intervention is a wrong of its own [grounds THEORY-1972; complements CLAIM-748, CLAIM-734, CLAIM-716] (also: rightful-power)
 - CLAIM-737, Proposed (interpretive, thesis), 1 rest on it: Limiting rightly and who may limit are separate [uses TERM-129; answers QUESTION-478; bears_on QUESTION-485; complements CLAIM-682, CLAIM-727] (also: organizational-normativity, rightful-power)
-- CLAIM-1244, Proposed (interpretive, thesis), 1 rest on it: Regulatory surplus can be captured asymmetrically [uses TERM-123; bears_on QUESTION-468, QUESTION-472; complements CLAIM-713, CLAIM-744, CLAIM-1212]
+- CLAIM-1244, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Regulatory surplus can be captured asymmetrically [uses TERM-123; bears_on QUESTION-468, QUESTION-472; complements CLAIM-713, CLAIM-744, CLAIM-1212]
 - CLAIM-1251, Proposed (interpretive, thesis), 1 rest on it: Observability is also a surface for domination [grounds THEORY-857, THEORY-1842; complements CLAIM-682] (also: organizational-normativity)
-- CLAIM-1317, Proposed (interpretive, thesis), 1 rest on it: Who resolves ambiguity matters more than how much [rests_on CLAIM-1243; bears_on QUESTION-468, QUESTION-531; complements CLAIM-728, CLAIM-731, CLAIM-713, CLAIM-1231, CLAIM-1244] (also: pragmatic-transport)
+- CLAIM-1317, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Who resolves ambiguity matters more than how much [rests_on CLAIM-1243; bears_on QUESTION-468, QUESTION-531; complements CLAIM-728, CLAIM-731, CLAIM-713, CLAIM-1231, CLAIM-1244] (also: pragmatic-transport)
 - CLAIM-1318, Proposed (interpretive, thesis), 1 rest on it: Justification and support of a norm come apart [rests_on CLAIM-1284; complements CLAIM-1245, CLAIM-1231] (also: organizational-normativity)
 - CLAIM-1326, Proposed (interpretive, thesis), 1 rest on it: Reliance holds obligation past original reasons [rests_on CLAIM-1212, CLAIM-1284] (also: organizational-normativity)
 - CLAIM-1375, Proposed (interpretive, thesis), 1 rest on it: A governing metric can fail in four distinct ways [rests_on CLAIM-1334, CLAIM-1287] (also: organizational-normativity)
@@ -259,52 +277,52 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1442, Proposed (interpretive, thesis), 1 rest on it: Coercive control works partly as a standing load on the target's capacity to govern itself [rests_on CLAIM-1436; grounds THEORY-1943, THEORY-300] (also: will-organization)
 - CLAIM-1496, Proposed (interpretive, thesis), 1 rest on it: An addictive regime's maintenance can be distributed across person, feed and institution [rests_on CLAIM-1398] (also: organizational-affect, will-organization)
 - CLAIM-1533, Proposed (interpretive, thesis), 1 rest on it: A producer charged only for its own verification verifies less than the organization needs (also: distributed-agency)
-- CLAIM-669, Proposed (interpretive, thesis), 0 rest on it: Exploitation through successful inclusion [bears_on QUESTION-461; complements CLAIM-670] (also: transient-support)
-- CLAIM-682, Proposed (interpretive, thesis), 0 rest on it: Three-condition test for dominating dependence [bears_on QUESTION-461; complements CLAIM-669]
+- CLAIM-669, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Exploitation through successful inclusion [bears_on QUESTION-461; complements CLAIM-670] (also: transient-support)
+- CLAIM-682, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Three-condition test for dominating dependence [bears_on QUESTION-461; complements CLAIM-669]
 - CLAIM-684, Proposed (interpretive, thesis), 0 rest on it: Burden rises with durable narrowing
 - CLAIM-685, Proposed (empirical, thesis), 0 rest on it: Self-revision beats monitoring when standards fail (also: organizational-normativity)
 - CLAIM-709, Proposed (interpretive, thesis), 0 rest on it: Equal wrongdoing is not equal power [grounds CASE-279; uses TERM-124; complements CLAIM-690]
 - CLAIM-715, Proposed (interpretive, thesis), 0 rest on it: Thinking-friction is not answerability [rests_on CLAIM-707; grounds LIT-2283] (also: distributed-agency)
-- CLAIM-720, Proposed (interpretive, thesis), 0 rest on it: Inalienability limits powers, not exercise [bears_on QUESTION-486, QUESTION-481; complements CLAIM-727] (also: organizational-normativity, rightful-power)
+- CLAIM-720, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Inalienability limits powers, not exercise [bears_on QUESTION-486, QUESTION-481; complements CLAIM-727] (also: organizational-normativity, rightful-power)
 - CLAIM-721, Proposed (interpretive, thesis), 0 rest on it: Competence restrictions confirm themselves [uses TERM-129; bears_on QUESTION-478; complements CLAIM-673] (also: transient-support, rightful-power)
-- CLAIM-724, Proposed (interpretive, thesis), 0 rest on it: Correctability is robust against opposition [bears_on QUESTION-479; complements CLAIM-748] (also: realizability)
+- CLAIM-724, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Correctability is robust against opposition [bears_on QUESTION-479; complements CLAIM-748] (also: realizability)
 - CLAIM-726, Proposed (interpretive, thesis), 0 rest on it: Arranged wrongs: true accusation vindicates none [uses TERM-124] (also: distributed-agency)
 - CLAIM-728, Proposed (interpretive, thesis), 0 rest on it: Residual control leaves terms at discretion [uses TERM-124; complements CLAIM-690, CLAIM-744, CLAIM-716]
 - CLAIM-730, Proposed (interpretive, supposed), 0 rest on it: Slow rules can dominate fast processes [uses TERM-124] (also: distributed-agency)
 - CLAIM-731, Proposed (interpretive, thesis), 0 rest on it: Friction moves from power to contestation [uses TERM-124] (also: distributed-agency)
 - CLAIM-732, Proposed (interpretive, thesis), 0 rest on it: Objection needs six achievements together [bears_on QUESTION-480; complements CLAIM-724] (also: will-organization, rightful-power)
 - CLAIM-734, Proposed (interpretive, thesis), 0 rest on it: Irreversible acts turn consent into liability [grounds THEORY-1962; bears_on QUESTION-478; complements CLAIM-716, CLAIM-723] (also: rightful-power)
-- CLAIM-736, Proposed (interpretive, thesis), 0 rest on it: Controlled incapacity marks contained opposition [uses TERM-124; bears_on QUESTION-479; complements CLAIM-686]
+- CLAIM-736, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Controlled incapacity marks contained opposition [uses TERM-124; bears_on QUESTION-479; complements CLAIM-686]
 - CLAIM-739, Proposed (interpretive, thesis), 0 rest on it: Answerability is directed and role-specific [uses TERM-126; answers QUESTION-480; complements CLAIM-687, CLAIM-727, CLAIM-749] (also: organizational-normativity, rightful-power)
 - CLAIM-744, Proposed (interpretive, thesis), 0 rest on it: Delivery discretion controls others' patience [grounds CASE-281, THEORY-1963; uses TERM-124; complements CLAIM-728] (also: will-organization)
 - CLAIM-745, Proposed (interpretive, thesis), 0 rest on it: Categorical gates displace required reasons [grounds CASE-289, THEORY-1952] (also: organizational-normativity)
 - CLAIM-747, Proposed (interpretive, thesis), 0 rest on it: Options are not a neutral baseline [rests_on CLAIM-670] (also: rightful-power)
-- CLAIM-748, Proposed (demonstrated, thesis), 0 rest on it: Litigation as siege [grounds CASE-287; bears_on QUESTION-479; complements CLAIM-723, CLAIM-716, CLAIM-731] (also: distributed-agency)
-- CLAIM-876, Proposed (interpretive, thesis), 0 rest on it: Answerability duty falls on controllers [rests_on CLAIM-727; uses TERM-124, TERM-129; bears_on QUESTION-460; complements CLAIM-687, CLAIM-682, CLAIM-673; objects_to CLAIM-877] (also: organizational-normativity, distributed-agency)
-- CLAIM-877, Proposed (interpretive, thesis), 0 rest on it: Answerability duty is the institution's own [bears_on QUESTION-460; objects_to CLAIM-876] (also: organizational-normativity, distributed-agency)
+- CLAIM-748, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Litigation as siege [grounds CASE-287; bears_on QUESTION-479; complements CLAIM-723, CLAIM-716, CLAIM-731] (also: distributed-agency)
+- CLAIM-876, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Answerability duty falls on controllers [rests_on CLAIM-727; uses TERM-124, TERM-129; bears_on QUESTION-460; complements CLAIM-687, CLAIM-682, CLAIM-673; objects_to CLAIM-877] (also: organizational-normativity, distributed-agency)
+- CLAIM-877, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Answerability duty is the institution's own [bears_on QUESTION-460; objects_to CLAIM-876] (also: organizational-normativity, distributed-agency)
 - CLAIM-879, Proposed (demonstrated, thesis), 0 rest on it: Earlier irreversibility erodes oversight gradually [grounds CASE-316] (also: distributed-agency)
 - CLAIM-950, Proposed (demonstrated, thesis), 0 rest on it: The competence-restriction loop is demonstrable [grounds CASE-364; uses TERM-129; bears_on QUESTION-478; corroborates CLAIM-721] (also: transient-support, rightful-power)
-- CLAIM-959, Proposed (interpretive, supposed), 0 rest on it: Thick membership can ground associative duties [grounds CASE-256; bears_on QUESTION-460; objects_to CLAIM-960]
-- CLAIM-960, Proposed (interpretive, thesis), 0 rest on it: Bare arrangements add no constituent duties [grounds CASE-256; bears_on QUESTION-460; complements CLAIM-690, CLAIM-671, CLAIM-876]
+- CLAIM-959, Proposed (interpretive, supposed, ADR-085), 0 rest on it: Thick membership can ground associative duties [grounds CASE-256; bears_on QUESTION-460; objects_to CLAIM-960]
+- CLAIM-960, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Bare arrangements add no constituent duties [grounds CASE-256; bears_on QUESTION-460; complements CLAIM-690, CLAIM-671, CLAIM-876]
 - CLAIM-978, Proposed (demonstrated, thesis), 0 rest on it: Fixed policies part only at a withheld order [grounds CASE-380; complements CLAIM-979] (also: distributed-agency)
 - CLAIM-979, Proposed (demonstrated, thesis), 0 rest on it: Anticipating agents part before execution [grounds CASE-380; complements CLAIM-978] (also: distributed-agency)
 - CLAIM-1198, Proposed (interpretive, thesis), 0 rest on it: Conserve capabilities, not current performers (also: readiness)
-- CLAIM-1209, Proposed (interpretive, thesis), 0 rest on it: Reliance exposes the party who relies [bears_on QUESTION-468; complements CLAIM-669, CLAIM-670, CLAIM-713, CLAIM-1309]
+- CLAIM-1209, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Reliance exposes the party who relies [bears_on QUESTION-468; complements CLAIM-669, CLAIM-670, CLAIM-713, CLAIM-1309]
 - CLAIM-1210, Proposed (interpretive, thesis), 0 rest on it: Implicit contracts form without agreement [complements CLAIM-1216, CLAIM-1212] (also: distributed-agency)
 - CLAIM-1217, Proposed (interpretive, thesis), 0 rest on it: Reliance account clarifies morality [complements CLAIM-1316] (also: organizational-normativity)
-- CLAIM-1219, Superseded (interpretive, thesis), 0 rest on it: Implicit contracts can't be read off behaviour [bears_on QUESTION-468; complements CLAIM-1210, CLAIM-1309, CLAIM-718] (also: distributed-agency)
+- CLAIM-1219, Superseded (interpretive, thesis, ADR-085), 0 rest on it: Implicit contracts can't be read off behaviour [bears_on QUESTION-468; complements CLAIM-1210, CLAIM-1309, CLAIM-718] (also: distributed-agency)
 - CLAIM-1221, Proposed (interpretive, thesis), 0 rest on it: Unused fallbacks change the terms offered [uses TERM-124; complements CLAIM-690, CLAIM-682, CLAIM-670] (also: readiness)
 - CLAIM-1225, Proposed (interpretive, thesis), 0 rest on it: Separate authority to observe from to act [complements CLAIM-1308, CLAIM-1251] (also: organizational-normativity)
 - CLAIM-1231, Proposed (interpretive, thesis), 0 rest on it: Normative capture is self-sealing [complements CLAIM-1212] (also: rightful-power)
 - CLAIM-1237, Proposed (demonstrated, thesis), 0 rest on it: Supply doing one's work lowers one's terms [grounds CASE-264; complements CLAIM-1221, CLAIM-670] (also: transient-support)
 - CLAIM-1245, Proposed (empirical, thesis), 0 rest on it: Norms can outlast their justification [grounds CASE-422; objects_to CLAIM-1284] (also: organizational-normativity)
-- CLAIM-1265, Proposed (interpretive, thesis), 0 rest on it: Obligation constrains exit, it is not a cost [bears_on QUESTION-472; complements CLAIM-703, CLAIM-713, CLAIM-690, CLAIM-1212] (also: realizability)
+- CLAIM-1265, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Obligation constrains exit, it is not a cost [bears_on QUESTION-472; complements CLAIM-703, CLAIM-713, CLAIM-690, CLAIM-1212] (also: realizability)
 - CLAIM-1276, Proposed (interpretive, counter), 0 rest on it: Unresolved misunderstanding can be productive [complements CLAIM-1317] (also: pragmatic-transport)
 - CLAIM-1280, Proposed (interpretive, thesis), 0 rest on it: Resolving ambiguity forms a contract [rests_on CLAIM-1243, CLAIM-1317; complements CLAIM-1209, CLAIM-1276] (also: pragmatic-transport)
 - CLAIM-1288, Proposed (interpretive, thesis), 0 rest on it: Reactive work can consume transformative capacity [grounds LIT-3222, LIT-3202] (also: readiness)
 - CLAIM-1307, Proposed (interpretive, thesis), 0 rest on it: Reflexive control can shape organization formation [grounds THEORY-855; complements CLAIM-703] (also: distributed-agency, will-organization)
 - CLAIM-1308, Proposed (interpretive, thesis), 0 rest on it: Access restrictions can condition individuation [grounds THEORY-1119; complements CLAIM-1251, CLAIM-1225] (also: distributed-agency)
-- CLAIM-1309, Proposed (interpretive, thesis), 0 rest on it: Exploitation can reveal tacit expectations [bears_on QUESTION-468; complements CLAIM-1209, CLAIM-1219]
+- CLAIM-1309, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Exploitation can reveal tacit expectations [bears_on QUESTION-468; complements CLAIM-1209, CLAIM-1219]
 - CLAIM-1316, Proposed (interpretive, thesis), 0 rest on it: Morality is not cooperation [grounds THEORY-2110; complements CLAIM-1217, CLAIM-669, CLAIM-713] (also: organizational-normativity)
 - CLAIM-1319, Proposed (interpretive, thesis), 0 rest on it: Invoking a relationship can change it [bears_on QUESTION-531] (also: realizability, formal-apparatus)
 - CLAIM-1320, Proposed (interpretive, thesis), 0 rest on it: Standing without authority [uses TERM-169, TERM-170] (also: organizational-normativity)
@@ -323,7 +341,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1476, Proposed (interpretive, thesis), 0 rest on it: Curation can substitute for its receivers' appraisal or develop it (also: transient-support, organizational-affect)
 - CLAIM-1484, Proposed (interpretive, thesis), 0 rest on it: A curator can shape its receivers' evaluation while hearing them only through compressed proxies (also: organizational-affect, gamed-evaluators)
 - CLAIM-1506, Proposed (interpretive, thesis), 0 rest on it: Governing feed dynamics governs affective organization without governing anyone's affect [rests_on CLAIM-1398; uses TERM-181] (also: organizational-affect)
-- CLAIM-1548, Proposed (interpretive, thesis), 0 rest on it: Constitutive, affective and normative integration of a part into a whole come apart [bears_on QUESTION-460, QUESTION-461; complements CLAIM-960, CLAIM-959, CLAIM-1552] (also: organizational-normativity, organizational-affect)
+- CLAIM-1548, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Constitutive, affective and normative integration of a part into a whole come apart [bears_on QUESTION-460, QUESTION-461; complements CLAIM-960, CLAIM-959, CLAIM-1552] (also: organizational-normativity, organizational-affect)
 - CLAIM-1552, Proposed (interpretive, thesis), 0 rest on it: Concern for a constituent and the constituent's authority vary independently [complements CLAIM-1320] (also: organizational-normativity, organizational-affect)
 - CLAIM-1554, Proposed (interpretive, thesis), 0 rest on it: A whole can be fluent by exporting disfluency to its parts [complements CLAIM-1557, CLAIM-1244, CLAIM-713] (also: will-organization)
 - CLAIM-1557, Proposed (interpretive, thesis), 0 rest on it: A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which [complements CLAIM-1244, CLAIM-1554] (also: will-organization, realizability)
@@ -336,7 +354,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 - QUESTION-460, Open, 0 rest on it: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? (also: organizational-normativity)
 - QUESTION-461, Open, 0 rest on it: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? (also: distributed-agency)
-- QUESTION-463, Open, 0 rest on it: What makes the terms on which an organization's sustaining activities are organized unjust, so that an organization reproducing them exploits the participants it depends on and does not only subordinate them? [refines QUESTION-461]
+- QUESTION-463, Open (ADR-085), 0 rest on it: What makes the terms on which an organization's sustaining activities are organized unjust, so that an organization reproducing them exploits the participants it depends on and does not only subordinate them? [refines QUESTION-461]
 - QUESTION-464, Open, 0 rest on it: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted? (also: distributed-agency)
 - QUESTION-468, Open, 0 rest on it: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? (also: organizational-normativity)
 - QUESTION-472, Open, 0 rest on it: Can a party's ability to activate another's genuine moral obligations constitute control over the terms of that other's dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone's conscientiousness?
@@ -348,11 +366,11 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-482, Open, 0 rest on it: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? [refines QUESTION-485] (also: distributed-agency, rightful-power)
 - QUESTION-485, Open, 0 rest on it: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (also: rightful-power, organizational-normativity)
 - QUESTION-486, Open, 0 rest on it: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (also: rightful-power, organizational-normativity)
-- QUESTION-487, Open, 0 rest on it: What lets those who act for an organization hold the principals who direct them accountable for the conditions under which they are required to act, and does any principal–agent account carry accountability in that reverse direction? [refines QUESTION-461]
+- QUESTION-487, Open (ADR-085), 0 rest on it: What lets those who act for an organization hold the principals who direct them accountable for the conditions under which they are required to act, and does any principal–agent account carry accountability in that reverse direction? [refines QUESTION-461]
 - QUESTION-526, Open, 0 rest on it: What standard makes the loss of a pathway to alternatives justified by the benefits of consolidation, so that destructive lock-in can be told from productive specialization? (also: readiness)
 - QUESTION-527, Open, 0 rest on it: How is a capability identified apart from the organizations that now hold it, so that conserving the capability can be told from conserving its occupant? (also: readiness)
 - QUESTION-531, Open, 0 rest on it: Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them? (also: realizability, pragmatic-transport)
-- QUESTION-532, Open, 0 rest on it: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground? [refines QUESTION-460] (also: organizational-normativity)
+- QUESTION-532, Open (ADR-085), 0 rest on it: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground? [refines QUESTION-460] (also: organizational-normativity)
 - QUESTION-536, Open, 0 rest on it: What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced? (also: organizational-normativity)
 - QUESTION-537, Open, 0 rest on it: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can? (also: pragmatic-transport)
 - QUESTION-538, Open, 0 rest on it: When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations?
@@ -378,30 +396,30 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CASE
 
 - CASE-424, Proposed, 5 rest on it: The Chubby planned outage (also: readiness)
-- CASE-264, Proposed, 4 rest on it: Two workshops: withdrawal versus discretion [bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
-- CASE-256, Proposed, 3 rest on it: Member and non-member, same harm [bears_on QUESTION-460]
+- CASE-264, Proposed (ADR-085), 4 rest on it: Two workshops: withdrawal versus discretion [bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
+- CASE-256, Proposed (ADR-085), 3 rest on it: Member and non-member, same harm [bears_on QUESTION-460]
 - CASE-422, Proposed, 3 rest on it: US race-based power after abolition [illustrates CLAIM-1245, CLAIM-1284, CLAIM-1318] (also: organizational-normativity)
 - CASE-279, Proposed, 2 rest on it: Two couples, stipulated [draws_on THEORY-1961]
 - CASE-380, Proposed, 2 rest on it: Executive, reviewer and enforcer arrangements (also: distributed-agency)
 - CASE-281, Proposed, 1 rest on it: Marshmallow task, reliable and unreliable adult (also: will-organization)
-- CASE-287, Proposed, 1 rest on it: Same claim, two procedural paths [bears_on QUESTION-479] (also: distributed-agency)
+- CASE-287, Proposed (ADR-085), 1 rest on it: Same claim, two procedural paths [bears_on QUESTION-479] (also: distributed-agency)
 - CASE-289, Proposed, 1 rest on it: The 2026 immigrant-visa pause and vacatur (also: organizational-normativity)
 - CASE-316, Proposed, 1 rest on it: Oversight against acting speed, queueing run [illustrates CLAIM-730] (also: distributed-agency)
 - CASE-364, Proposed, 1 rest on it: The competence-restriction loop [bears_on QUESTION-478; illustrates CLAIM-721] (also: transient-support, rightful-power)
 - CASE-423, Proposed, 1 rest on it: Retention under switching costs [illustrates CLAIM-670] (also: organizational-normativity)
 - CASE-428, Proposed, 1 rest on it: The tobacco industry's management of demand and doubt [illustrates CLAIM-1443] (also: organizational-normativity)
 - CASE-432, Proposed, 1 rest on it: The collapse of the northern cod fishery [illustrates CLAIM-1443] (also: readiness)
-- CASE-257, Proposed, 0 rest on it: Public theatres of colonial Saint-Domingue [bears_on QUESTION-461] (also: distributed-agency)
-- CASE-261, Proposed, 0 rest on it: The stipulated AI hospital network [bears_on QUESTION-461; illustrates CLAIM-686]
+- CASE-257, Proposed (ADR-085), 0 rest on it: Public theatres of colonial Saint-Domingue [bears_on QUESTION-461] (also: distributed-agency)
+- CASE-261, Proposed (ADR-085), 0 rest on it: The stipulated AI hospital network [bears_on QUESTION-461; illustrates CLAIM-686]
 - CASE-282, Proposed, 0 rest on it: The aquifer with private recycling [illustrates CLAIM-690] (also: realizability, organizational-normativity)
 - CASE-285, Proposed, 0 rest on it: Oversight against speed of irreversibility [illustrates CLAIM-731, CLAIM-730] (also: distributed-agency)
 - CASE-286, Proposed, 0 rest on it: Voluntary submission against alienation [bears_on QUESTION-486; illustrates CLAIM-720] (also: organizational-normativity, rightful-power)
-- CASE-288, Proposed, 0 rest on it: Three hospitals obtaining extra work [bears_on QUESTION-463, QUESTION-468; illustrates CLAIM-713, CLAIM-703; draws_on THEORY-1917]
+- CASE-288, Proposed (ADR-085), 0 rest on it: Three hospitals obtaining extra work [bears_on QUESTION-463, QUESTION-468; illustrates CLAIM-713, CLAIM-703; draws_on THEORY-1917]
 - CASE-290, Proposed, 0 rest on it: Decomposing a fall in complaints (also: will-organization, distributed-agency)
 - CASE-377, Proposed, 0 rest on it: Standards bodies with and without revision [illustrates CLAIM-685] (also: organizational-normativity)
 - CASE-386, Proposed, 0 rest on it: The employee's idea and the ten-day window (also: readiness)
 - CASE-426, Proposed, 0 rest on it: Google SRE's cap on operational work [illustrates CLAIM-1288, CLAIM-690, CLAIM-760] (also: readiness)
-- CASE-436, Proposed, 0 rest on it: Member and non-member, cared for and not [bears_on QUESTION-460; illustrates CLAIM-1548] (also: organizational-normativity)
+- CASE-436, Proposed (ADR-085), 0 rest on it: Member and non-member, cared for and not [bears_on QUESTION-460; illustrates CLAIM-1548] (also: organizational-normativity)
 
 ### ARG
 

@@ -200,9 +200,26 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - THEORY-2333 (Active): Barad holds that an intra-action enacts an agential cut within a phenomenon ← TERM-087
 - LIT-988 (Active): Scientific discovery in a model-centric framework: Reproducibility, innovation, and epistemic diversity ← CLAIM-470
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 2: CLAIM-1273, CLAIM-1314
+- Members missing a line the rule implies: 10:
+  - CLAIM-792 lacks realizability
+  - CLAIM-928 lacks realizability
+  - CLAIM-1306 lacks records-of-inquiry
+  - CLAIM-1369 lacks nucleating-argument
+  - CLAIM-1394 lacks distributed-agency
+  - CLAIM-1448 lacks records-of-inquiry
+  - CLAIM-1449 lacks transient-support
+  - CLAIM-1455 lacks distributed-agency
+  - CASE-300 lacks realizability
+  - CASE-348 lacks realizability
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - LEAD-235: 0 relation(s) inside the line, 14 outside: Review for promotion the Proposed entries the record functionally treats as held, found from executed studies that reproduce, demonstrated claims whose premises are held, terms in settled use and entries that Active entries and manuscripts rely on, with reliance as a reason to review and never as warrant
 - CASE-243: 0 relation(s) inside the line, 5 outside; also on pragmatic-transport, distributed-agency, organizational-normativity: Smoke detector in an empty building
@@ -226,16 +243,16 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CLAIM
 
 - CLAIM-470, Active (interpretive, thesis), 60 rest on it: Inquiry is a form of specification [grounds LIT-988; uses TERM-095; complements CLAIM-476, CLAIM-469] (also: learning-and-inquiry)
-- CLAIM-475, Active (interpretive, thesis), 49 rest on it: Specifying is resource-bounded realization [rests_on CLAIM-470; uses TERM-092, TERM-095; bears_on QUESTION-366] (also: learning-and-inquiry)
-- CLAIM-419, Active (empirical, counter), 10 rest on it: Ungrammatical moves amend the grammar [grounds CASE-131; objects_to CLAIM-181]
+- CLAIM-475, Active (interpretive, thesis, ADR-085), 49 rest on it: Specifying is resource-bounded realization [rests_on CLAIM-470; uses TERM-092, TERM-095; bears_on QUESTION-366] (also: learning-and-inquiry)
+- CLAIM-419, Active (empirical, counter, ADR-085), 10 rest on it: Ungrammatical moves amend the grammar [grounds CASE-131; objects_to CLAIM-181]
 - CLAIM-479, Active (demonstrated, thesis), 8 rest on it: Typed relations are more constrained than relata [grounds CASE-131; complements CLAIM-181]
 - CLAIM-469, Active (demonstrated, thesis), 7 rest on it: Luria is an apparatus for a record's objects [rests_on CLAIM-479, CLAIM-419; grounds CASE-131, CASE-178; uses TERM-089; complements CLAIM-470] (also: scholarly-publishing)
-- CLAIM-294, Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds THEORY-347, THEORY-353; bears_on QUESTION-366] (also: records-of-inquiry, formal-apparatus)
-- CLAIM-406, Active (interpretive, thesis), 1 rest on it: Pre-emptive testimonial injustice is a trust loop [grounds THEORY-327; bears_on QUESTION-072] (also: distributed-agency)
+- CLAIM-294, Active (demonstrated, thesis, ADR-085), 1 rest on it: Current belief is not sufficient for updating [grounds THEORY-347, THEORY-353; bears_on QUESTION-366] (also: records-of-inquiry, formal-apparatus)
+- CLAIM-406, Active (interpretive, thesis, ADR-085), 1 rest on it: Pre-emptive testimonial injustice is a trust loop [grounds THEORY-327; bears_on QUESTION-072] (also: distributed-agency)
 - CLAIM-1075, Active (interpretive, thesis), 1 rest on it: Flow-regulation, not flow, is the achievement [complements CLAIM-1139] (also: will-organization)
 - CLAIM-1582, Active (interpretive, thesis), 1 rest on it: Integration is assembly, not co-location (also: records-of-inquiry)
-- CLAIM-664, Active (demonstrated, thesis), 0 rest on it: The record computes no withdrawals [bears_on QUESTION-458] (also: records-of-inquiry)
-- CLAIM-1139, Active (interpretive, thesis), 0 rest on it: Governed records are not learned coordination [bears_on QUESTION-519] (also: will-organization)
+- CLAIM-664, Active (demonstrated, thesis, ADR-085), 0 rest on it: The record computes no withdrawals [bears_on QUESTION-458] (also: records-of-inquiry)
+- CLAIM-1139, Active (interpretive, thesis, ADR-085), 0 rest on it: Governed records are not learned coordination [bears_on QUESTION-519] (also: will-organization)
 - CLAIM-1440, Proposed (empirical, thesis), 17 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: records-of-inquiry)
 - CLAIM-181, Proposed (interpretive, counter), 8 rest on it: Record fixes the grammar, not the shape [complements CLAIM-476, CLAIM-479] (also: nucleating-argument, records-of-inquiry)
 - CLAIM-783, Proposed (demonstrated, thesis), 8 rest on it: Projected predicates bound drift by intersection [uses TERM-134, TERM-132] (also: formal-apparatus)
@@ -248,33 +265,33 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-778, Proposed (interpretive, thesis), 3 rest on it: An entry's local freedoms narrow like a prior [rests_on CLAIM-772; grounds THEORY-1335; uses TERM-132] (also: nucleating-argument)
 - CLAIM-785, Proposed (interpretive, thesis), 2 rest on it: Each predicate constrains later revisions [rests_on CLAIM-783, CLAIM-778, CLAIM-772; grounds THEORY-1335; uses TERM-134, TERM-133, TERM-132] (also: nucleating-argument)
 - CLAIM-943, Proposed (demonstrated, thesis), 2 rest on it: Descriptors inform, impositions perform [rests_on CLAIM-783; grounds THEORY-162; uses TERM-134; complements CLAIM-942] (also: formal-apparatus)
-- CLAIM-1213, Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators [rests_on CLAIM-668; bears_on QUESTION-072] (also: records-of-inquiry, scholarly-publishing)
+- CLAIM-1213, Proposed (interpretive, thesis, ADR-085), 2 rest on it: Show your work, for educators [rests_on CLAIM-668; bears_on QUESTION-072] (also: records-of-inquiry, scholarly-publishing)
 - CLAIM-1247, Proposed (interpretive, thesis), 2 rest on it: Luria was extracted from a webapp project [complements CLAIM-469]
 - CLAIM-1335, Proposed (interpretive, thesis), 2 rest on it: A luria record is an atlas of charts
 - CLAIM-1337, Proposed (interpretive, thesis), 2 rest on it: Stable classes are one way inquiry progresses (also: learning-and-inquiry)
 - CLAIM-476, Proposed (interpretive, thesis), 1 rest on it: Luria constitutes its record's objects [rests_on CLAIM-469, CLAIM-419, CLAIM-479; grounds CASE-131; uses TERM-087; complements CLAIM-183, CLAIM-181, CLAIM-470]
-- CLAIM-667, Proposed (empirical, thesis), 1 rest on it: Governed schema change helps where categories fail [bears_on QUESTION-458]
+- CLAIM-667, Proposed (empirical, thesis, ADR-085), 1 rest on it: Governed schema change helps where categories fail [bears_on QUESTION-458]
 - CLAIM-784, Proposed (interpretive, thesis), 1 rest on it: Engineering is a form of inquiry [rests_on CLAIM-470; grounds THEORY-1084, THEORY-1374, CASE-299; uses TERM-095; complements CLAIM-786]
-- CLAIM-1223, Proposed (interpretive, thesis), 1 rest on it: Record-based counts reproduce the proxy problem [bears_on QUESTION-542] (also: scholarly-publishing)
+- CLAIM-1223, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Record-based counts reproduce the proxy problem [bears_on QUESTION-542] (also: scholarly-publishing)
 - CLAIM-1300, Proposed (interpretive, thesis), 1 rest on it: Nucleation is a transfer test of luria [rests_on CLAIM-1247; complements CLAIM-470, CLAIM-419]
-- CLAIM-1323, Proposed (interpretive, thesis), 1 rest on it: Evaluation needs decision-relevant distinctions [bears_on QUESTION-542; complements CLAIM-1325] (also: scholarly-publishing, will-organization)
+- CLAIM-1323, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Evaluation needs decision-relevant distinctions [bears_on QUESTION-542; complements CLAIM-1325] (also: scholarly-publishing, will-organization)
 - CLAIM-1429, Proposed (interpretive, thesis), 1 rest on it: Luria keeps apart what misaligned institutions couple [rests_on CLAIM-469, CLAIM-479, CLAIM-419] (also: organizational-normativity)
 - CLAIM-183, Proposed (empirical, thesis), 0 rest on it: Generated views become argument instruments [complements CLAIM-476] (also: nucleating-argument)
-- CLAIM-472, Proposed (interpretive, thesis), 0 rest on it: Apparatus choice is evaluable, not just verifiable [rests_on CLAIM-476; bears_on QUESTION-072]
+- CLAIM-472, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Apparatus choice is evaluable, not just verifiable [rests_on CLAIM-476; bears_on QUESTION-072]
 - CLAIM-648, Proposed (interpretive, thesis), 0 rest on it: Bickhard gives debugging an endogenous norm [rests_on CLAIM-649; grounds THEORY-220, CASE-241] (also: organizational-normativity)
-- CLAIM-665, Proposed (empirical, thesis), 0 rest on it: On routine tasks governance only adds cost [bears_on QUESTION-458]
-- CLAIM-666, Proposed (interpretive, thesis), 0 rest on it: Faithful migration preserves accountability [grounds CASE-131; bears_on QUESTION-458] (also: records-of-inquiry)
+- CLAIM-665, Proposed (empirical, thesis, ADR-085), 0 rest on it: On routine tasks governance only adds cost [bears_on QUESTION-458]
+- CLAIM-666, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Faithful migration preserves accountability [grounds CASE-131; bears_on QUESTION-458] (also: records-of-inquiry)
 - CLAIM-768, Proposed (interpretive, thesis), 0 rest on it: Settling does not show what stopped an entry [rests_on CLAIM-772] (also: nucleating-argument)
 - CLAIM-786, Proposed (interpretive, thesis), 0 rest on it: Building is a method of inquiry [rests_on CLAIM-470; grounds THEORY-1797, CASE-299; uses TERM-095; complements CLAIM-784]
 - CLAIM-789, Proposed (empirical, counter), 0 rest on it: Exact copying conserves staleness [grounds THEORY-332; objects_to CLAIM-772] (also: records-of-inquiry, nucleating-argument)
 - CLAIM-791, Proposed (empirical, thesis), 0 rest on it: No vocabulary term changed meaning in place [grounds CASE-300] (also: records-of-inquiry)
-- CLAIM-792, Proposed (empirical, thesis), 0 rest on it: Noticing misfits delegated, not revision [grounds CASE-300; bears_on QUESTION-457]
+- CLAIM-792, Proposed (empirical, thesis, ADR-085), 0 rest on it: Noticing misfits delegated, not revision [grounds CASE-300; bears_on QUESTION-457]
 - CLAIM-793, Proposed (interpretive, counter), 0 rest on it: Re-reading settles at a fixed offset [grounds THEORY-1161, THEORY-960; objects_to CLAIM-772] (also: records-of-inquiry, pragmatic-transport, nucleating-argument)
 - CLAIM-794, Proposed (empirical, thesis), 0 rest on it: Refining a category exposes misfits [rests_on CLAIM-419, CLAIM-475, CLAIM-470; grounds THEORY-2096] (also: learning-and-inquiry)
 - CLAIM-863, Proposed (interpretive, thesis), 0 rest on it: Inbound edges lower revision chance per audit (also: nucleating-argument)
 - CLAIM-864, Proposed (empirical, counter), 0 rest on it: Cited claims are revised more, not less [grounds CASE-307; objects_to CLAIM-778] (also: nucleating-argument)
 - CLAIM-881, Proposed (empirical, thesis), 0 rest on it: Corrections read beyond the source [grounds CASE-318] (also: records-of-inquiry)
-- CLAIM-928, Proposed (demonstrated, thesis), 0 rest on it: Better improvers consult the record [grounds CASE-348; uses TERM-089; bears_on QUESTION-457] (also: distributed-agency)
+- CLAIM-928, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Better improvers consult the record [grounds CASE-348; uses TERM-089; bears_on QUESTION-457] (also: distributed-agency)
 - CLAIM-942, Proposed (interpretive, thesis), 0 rest on it: Inquiry and engineering differ by direction of fit [rests_on CLAIM-943, CLAIM-470, CLAIM-784, CLAIM-785; grounds THEORY-162; complements CLAIM-943]
 - CLAIM-949, Proposed (interpretive, thesis), 0 rest on it: Specification, model-theoretic and typed [rests_on CLAIM-470, CLAIM-783, CLAIM-943; grounds THEORY-1142; uses TERM-152, TERM-151] (also: formal-apparatus)
 - CLAIM-965, Proposed (interpretive, counter), 0 rest on it: Freeman–Pfenning annotations move nothing [grounds THEORY-2259; uses TERM-151, TERM-134; objects_to CLAIM-949] (also: formal-apparatus)
@@ -285,15 +302,15 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-995, Proposed (interpretive, thesis), 0 rest on it: The record's checks are conservative [grounds THEORY-2262; uses TERM-153, TERM-151; complements CLAIM-975, CLAIM-984] (also: formal-apparatus)
 - CLAIM-1001, Proposed (interpretive, thesis), 0 rest on it: A governed record can build epistemic niches [uses TERM-119; complements CLAIM-181] (also: records-of-inquiry)
 - CLAIM-1009, Proposed (interpretive, thesis), 0 rest on it: The inquiry frontier needs an answer frontier [uses TERM-092, TERM-095] (also: learning-and-inquiry)
-- CLAIM-1049, Proposed (interpretive, thesis), 0 rest on it: A governed record syncs without converging [rests_on CLAIM-668, CLAIM-785; uses TERM-119; answers QUESTION-519] (also: distributed-agency)
-- CLAIM-1159, Proposed (interpretive, supposed), 0 rest on it: A governed record can partly bear a perspective [rests_on CLAIM-469; uses TERM-119; bears_on QUESTION-519] (also: distributed-agency)
+- CLAIM-1049, Proposed (interpretive, thesis, ADR-085), 0 rest on it: A governed record syncs without converging [rests_on CLAIM-668, CLAIM-785; uses TERM-119; answers QUESTION-519] (also: distributed-agency)
+- CLAIM-1159, Proposed (interpretive, supposed, ADR-085), 0 rest on it: A governed record can partly bear a perspective [rests_on CLAIM-469; uses TERM-119; bears_on QUESTION-519] (also: distributed-agency)
 - CLAIM-1200, Proposed (interpretive, supposed), 0 rest on it: A governed record can align reward with value (also: will-organization)
 - CLAIM-1208, Proposed (interpretive, thesis), 0 rest on it: Proof relevance turns on later use of evidence [grounds THEORY-2307; uses TERM-153, TERM-154; complements CLAIM-949] (also: formal-apparatus)
 - CLAIM-1215, Proposed (interpretive, thesis), 0 rest on it: Publishing systems fix what counts as work [rests_on CLAIM-469, CLAIM-419] (also: scholarly-publishing)
-- CLAIM-1224, Proposed (interpretive, thesis), 0 rest on it: Contribution is not the unit of publication [bears_on QUESTION-542; complements CLAIM-1292] (also: records-of-inquiry, scholarly-publishing)
+- CLAIM-1224, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Contribution is not the unit of publication [bears_on QUESTION-542; complements CLAIM-1292] (also: records-of-inquiry, scholarly-publishing)
 - CLAIM-1226, Proposed (interpretive, thesis), 0 rest on it: Nucleation implements a record, not hyperarticles [complements CLAIM-469, CLAIM-1283] (also: scholarly-publishing)
-- CLAIM-1228, Proposed (interpretive, thesis), 0 rest on it: Inquiry, representation and governance form a loop [rests_on CLAIM-470, CLAIM-469; uses TERM-095; bears_on QUESTION-534] (also: learning-and-inquiry)
-- CLAIM-1229, Proposed (interpretive, thesis), 0 rest on it: Reward capacity for inquiry, not accumulation [rests_on CLAIM-475, CLAIM-1223; bears_on QUESTION-542] (also: scholarly-publishing, learning-and-inquiry)
+- CLAIM-1228, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Inquiry, representation and governance form a loop [rests_on CLAIM-470, CLAIM-469; uses TERM-095; bears_on QUESTION-534] (also: learning-and-inquiry)
+- CLAIM-1229, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Reward capacity for inquiry, not accumulation [rests_on CLAIM-475, CLAIM-1223; bears_on QUESTION-542] (also: scholarly-publishing, learning-and-inquiry)
 - CLAIM-1234, Proposed (interpretive, thesis), 0 rest on it: Nucleation's misfits were answered by generalizing [rests_on CLAIM-1247, CLAIM-1300; complements CLAIM-419]
 - CLAIM-1238, Proposed (demonstrated, thesis), 0 rest on it: Pairwise views can fail around a cycle [complements CLAIM-1297] (also: formal-apparatus)
 - CLAIM-1242, Proposed (empirical, thesis), 0 rest on it: Git passes migration for sources, not host data [complements CLAIM-1226] (also: scholarly-publishing)
@@ -320,7 +337,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1395, Proposed (interpretive, thesis), 0 rest on it: Cooling must leave dependencies visible [uses TERM-186; bears_on QUESTION-552] (also: records-of-inquiry)
 - CLAIM-1412, Proposed (interpretive, thesis), 0 rest on it: Liveness is relative to roots, and partly developmental [bears_on QUESTION-552] (also: records-of-inquiry)
 - CLAIM-1422, Proposed (empirical, thesis), 0 rest on it: Stability and generativity separate regimes (also: nucleating-argument)
-- CLAIM-1448, Proposed (demonstrated, counter), 0 rest on it: Alternative support has no least retention requirement [bears_on QUESTION-552; objects_to CLAIM-1389] (also: formal-apparatus)
+- CLAIM-1448, Proposed (demonstrated, counter, ADR-085), 0 rest on it: Alternative support has no least retention requirement [bears_on QUESTION-552; objects_to CLAIM-1389] (also: formal-apparatus)
 - CLAIM-1449, Proposed (empirical, thesis), 0 rest on it: Delegating a record's upkeep can widen its governance [complements CLAIM-792] (also: dependence-and-domination)
 - CLAIM-1451, Proposed (empirical, thesis), 0 rest on it: A grammar revision can make an inert distinction consequential [grounds CASE-131]
 - CLAIM-1453, Proposed (interpretive, thesis), 0 rest on it: A platform for institutional alignment must govern development [rests_on CLAIM-419, CLAIM-667; answers QUESTION-545] (also: governing-possibility, organizational-normativity)
@@ -371,7 +388,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-131, Active, 18 rest on it: The graph that asserted an unmade inference [illustrates CLAIM-181] (also: scholarly-publishing)
 - CASE-178, Active, 8 rest on it: How the record's grammar grows [illustrates CLAIM-476, CLAIM-470; draws_on THEORY-1279]
 - CASE-299, Active, 3 rest on it: The staging branch's unstated requirement [illustrates CLAIM-784, CLAIM-786]
-- CASE-300, Active, 3 rest on it: Who changes the record's grammar [bears_on QUESTION-458, QUESTION-457; illustrates CLAIM-419, CLAIM-181]
+- CASE-300, Active (ADR-085), 3 rest on it: Who changes the record's grammar [bears_on QUESTION-458, QUESTION-457; illustrates CLAIM-419, CLAIM-181]
 - CASE-421, Active, 3 rest on it: Sensor-channel ladder and a learning forager [illustrates CLAIM-651; draws_on THEORY-220, THEORY-1646] (also: distributed-agency, organizational-normativity)
 - CASE-180, Active, 0 rest on it: The record's own rates [illustrates CLAIM-479]
 - CASE-240, Proposed, 9 rest on it: The debugger's test with test smoke (also: formal-apparatus, distributed-agency)
@@ -380,15 +397,15 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-241, Proposed, 2 rest on it: Upkeep-set forager against stored-yield forager [draws_on THEORY-220] (also: organizational-normativity)
 - CASE-242, Proposed, 1 rest on it: Fire-alarm chain probed at four points (also: formal-apparatus, distributed-agency)
 - CASE-318, Proposed, 1 rest on it: Curation-completeness pilot (also: records-of-inquiry)
-- CASE-348, Proposed, 1 rest on it: A collective improving its own improver [bears_on QUESTION-457; draws_on THEORY-1784, THEORY-1799, THEORY-1754] (also: distributed-agency)
+- CASE-348, Proposed (ADR-085), 1 rest on it: A collective improving its own improver [bears_on QUESTION-457; draws_on THEORY-1784, THEORY-1799, THEORY-1754] (also: distributed-agency)
 - CASE-238, Proposed, 0 rest on it: The fail-safe relay (also: distributed-agency)
 - CASE-239, Proposed, 0 rest on it: Forager learning its own failure criteria [draws_on THEORY-220, THEORY-1646] (also: organizational-normativity, distributed-agency)
 - CASE-251, Proposed, 0 rest on it: Curation completeness study (also: records-of-inquiry)
 - CASE-252, Proposed, 0 rest on it: Evidence integration on HiddenBench [bears_on QUESTION-459; draws_on THEORY-1747, THEORY-1790, THEORY-1735, THEORY-1808] (also: distributed-agency)
-- CASE-253, Proposed, 0 rest on it: Governed schema adaptation [bears_on QUESTION-458; draws_on THEORY-1790, THEORY-1755, THEORY-1728, THEORY-1792, THEORY-1786, THEORY-1733, THEORY-1756, THEORY-1762, THEORY-1807]
+- CASE-253, Proposed (ADR-085), 0 rest on it: Governed schema adaptation [bears_on QUESTION-458; draws_on THEORY-1790, THEORY-1755, THEORY-1728, THEORY-1792, THEORY-1786, THEORY-1733, THEORY-1756, THEORY-1762, THEORY-1807]
 - CASE-254, Proposed, 0 rest on it: One surface failure, several hidden causes [bears_on QUESTION-459; draws_on THEORY-1741, THEORY-1724, THEORY-1761, THEORY-1778] (also: distributed-agency)
-- CASE-255, Proposed, 0 rest on it: Procedure improvement across generations [bears_on QUESTION-457; draws_on THEORY-1784, THEORY-1738, THEORY-1802, THEORY-1803, THEORY-1801, THEORY-1731, THEORY-1793, THEORY-1799, THEORY-1743, THEORY-1776] (also: distributed-agency)
-- CASE-372, Proposed, 0 rest on it: Census of filing dispositions in the workbench [bears_on QUESTION-072]
+- CASE-255, Proposed (ADR-085), 0 rest on it: Procedure improvement across generations [bears_on QUESTION-457; draws_on THEORY-1784, THEORY-1738, THEORY-1802, THEORY-1803, THEORY-1801, THEORY-1731, THEORY-1793, THEORY-1799, THEORY-1743, THEORY-1776] (also: distributed-agency)
+- CASE-372, Proposed (ADR-085), 0 rest on it: Census of filing dispositions in the workbench [bears_on QUESTION-072]
 
 ### ARG
 

@@ -680,9 +680,29 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-3007 (Active): From gene families and genera to incomes and internet file sizes: Why power laws are so common in nature ← CLAIM-830
 - LIT-3059 (Deferred): The critical properties of the two-dimensional xy model ← CLAIM-841
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 2: CLAIM-692, CLAIM-1174
+- Members missing a line the rule implies: 13:
+  - CLAIM-954 lacks pragmatic-transport
+  - CLAIM-955 lacks distributed-agency
+  - CLAIM-999 lacks realizability
+  - CLAIM-1046 lacks realizability
+  - CLAIM-1071 lacks learned-structure
+  - CLAIM-1095 lacks realizability
+  - CLAIM-1118 lacks realizability
+  - CLAIM-1310 lacks distributed-agency
+  - CLAIM-1448 lacks records-of-inquiry
+  - CLAIM-1526 lacks learning-and-inquiry
+  - CASE-296 lacks pragmatic-transport
+  - CASE-297 lacks distributed-agency
+  - CASE-367 lacks pragmatic-transport
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-593: 1 relation(s) inside the line, 14 outside; also on realizability, distributed-agency, pragmatic-transport: Isomorphism is not persistence
 - CLAIM-1025: 0 relation(s) inside the line, 11 outside; also on learning-and-inquiry, readiness: Joint frontier lies between two bounds
@@ -808,7 +828,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1167, Active (demonstrated, thesis), 4 rest on it: Perspectives overlap by degrees, not partition (also: distributed-agency)
 - CLAIM-1575, Active (demonstrated, thesis), 4 rest on it: A capability's utility is coverage under its own future [rests_on CLAIM-1042] (also: learning-and-inquiry, readiness)
 - CLAIM-148, Active (demonstrated, granted), 3 rest on it: Factorizations identified only up to gauge [grounds THEORY-004, THEORY-721, THEORY-726, LIT-304; complements CLAIM-132, CLAIM-209] (also: pragmatic-transport)
-- CLAIM-199, Active (interpretive, thesis), 3 rest on it: Blackwell bounds what any receiver can use [grounds THEORY-1096, THEORY-176, THEORY-846; bears_on QUESTION-110; complements CLAIM-304, CLAIM-455] (also: pragmatic-transport)
+- CLAIM-199, Active (interpretive, thesis, ADR-085), 3 rest on it: Blackwell bounds what any receiver can use [grounds THEORY-1096, THEORY-176, THEORY-846; bears_on QUESTION-110; complements CLAIM-304, CLAIM-455] (also: pragmatic-transport)
 - CLAIM-290, Active (demonstrated, thesis), 3 rest on it: Kernel realizations are unique up to unitary [grounds LIT-259, LIT-250] (also: learned-structure)
 - CLAIM-380, Active (demonstrated, thesis), 3 rest on it: Bayes-risk increase on finite states and outcomes [grounds THEORY-717] (also: pragmatic-transport)
 - CLAIM-386, Active (demonstrated, thesis), 3 rest on it: Simon–Ando closure defect is exact [grounds LIT-1241, THEORY-755] (also: distributed-agency)
@@ -818,7 +838,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1324, Active (demonstrated, thesis), 3 rest on it: Confirmation feedback: unbiased state unstable (also: distributed-agency)
 - CLAIM-265, Active (demonstrated, thesis), 2 rest on it: Ad hoc correspondences decide nothing
 - CLAIM-302, Active (demonstrated, thesis), 2 rest on it: Feasible tests are far coarser than statistics [grounds CASE-083, THEORY-357, THEORY-352; complements CLAIM-264, CLAIM-574]
-- CLAIM-307, Active (demonstrated, thesis), 2 rest on it: Retrieval pressure and evidence pull apart [bears_on QUESTION-113; complements CLAIM-154, CLAIM-309] (also: distributed-agency)
+- CLAIM-307, Active (demonstrated, thesis, ADR-085), 2 rest on it: Retrieval pressure and evidence pull apart [bears_on QUESTION-113; complements CLAIM-154, CLAIM-309] (also: distributed-agency)
 - CLAIM-373, Active (demonstrated, thesis), 2 rest on it: Approximate intertwiners carry commutators
 - CLAIM-375, Active (demonstrated, thesis), 2 rest on it: Granting influence to allies pays [rests_on CLAIM-282; complements CLAIM-502] (also: distributed-agency)
 - CLAIM-379, Active (demonstrated, thesis), 2 rest on it: Ridge readouts see representations up to rotation [rests_on CLAIM-290; grounds THEORY-008, THEORY-004, THEORY-723]
@@ -834,7 +854,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-293, Active (demonstrated, granted), 1 rest on it: Support topology does not fix revision (also: records-of-inquiry)
 - CLAIM-294, Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds THEORY-347, THEORY-353] (also: records-of-inquiry, record-as-apparatus)
 - CLAIM-300, Active (demonstrated, thesis), 1 rest on it: Sufficiency voids history until it lapses [grounds CASE-087; complements CLAIM-152] (also: records-of-inquiry)
-- CLAIM-304, Active (demonstrated, thesis), 1 rest on it: Recoverable in principle, infeasible in practice [rests_on CLAIM-302; grounds CASE-083, THEORY-352; bears_on QUESTION-110; complements CLAIM-199] (also: pragmatic-transport, nucleating-argument)
+- CLAIM-304, Active (demonstrated, thesis, ADR-085), 1 rest on it: Recoverable in principle, infeasible in practice [rests_on CLAIM-302; grounds CASE-083, THEORY-352; bears_on QUESTION-110; complements CLAIM-199] (also: pragmatic-transport, nucleating-argument)
 - CLAIM-319, Active (demonstrated, thesis), 1 rest on it: One context flips an odd cycle's contextuality [grounds THEORY-165; complements CLAIM-372] (also: pragmatic-transport)
 - CLAIM-333, Active (demonstrated, thesis), 1 rest on it: Measuring everything is not enough for Granger [grounds THEORY-704; uses TERM-058; complements CLAIM-335]
 - CLAIM-366, Active (demonstrated, thesis), 1 rest on it: Shared descent survives reparameterization [grounds THEORY-082; complements CLAIM-305] (also: learned-structure)
@@ -861,7 +881,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-921, Active (demonstrated, thesis), 1 rest on it: Use-following budgets can lose a capability [grounds CASE-343; complements CLAIM-577, CLAIM-878] (also: readiness)
 - CLAIM-1025, Active (demonstrated, thesis), 1 rest on it: Joint frontier lies between two bounds (also: learning-and-inquiry, readiness)
 - CLAIM-1101, Active (demonstrated, thesis), 1 rest on it: Linear tests are not closed under min and max [rests_on CLAIM-1096; grounds THEORY-698] (also: learned-structure)
-- CLAIM-1145, Active (demonstrated, thesis), 1 rest on it: Ott–Antonsen invariance needs first harmonic only [bears_on QUESTION-252] (also: distributed-agency)
+- CLAIM-1145, Active (demonstrated, thesis, ADR-085), 1 rest on it: Ott–Antonsen invariance needs first harmonic only [bears_on QUESTION-252] (also: distributed-agency)
 - CLAIM-1163, Active (demonstrated, thesis), 1 rest on it: Linear tests see only the mean representation [rests_on CLAIM-1186; complements CLAIM-269] (also: learned-structure)
 - CLAIM-1281, Active (demonstrated, thesis), 1 rest on it: Responses split under attribution reversal (also: distributed-agency)
 - CLAIM-1333, Active (demonstrated, thesis), 1 rest on it: Circulation amplifies realization if gains win (also: distributed-agency)
@@ -877,10 +897,10 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-289, Active (demonstrated, thesis), 0 rest on it: Non-stochasticity survives recursive models [grounds LIT-239]
 - CLAIM-309, Active (demonstrated, thesis), 0 rest on it: Mixture quality is not discriminability [grounds CASE-096; complements CLAIM-307]
 - CLAIM-310, Active (demonstrated, thesis), 0 rest on it: Sortings conflict as arrangements, not facts [grounds CASE-095, THEORY-358, THEORY-370, THEORY-384, THEORY-361, THEORY-372, THEORY-366; complements CLAIM-131, CLAIM-037] (also: distributed-agency)
-- CLAIM-313, Active (demonstrated, counter), 0 rest on it: With copies, overlapping partitions coexist [grounds THEORY-388, THEORY-372; objects_to CLAIM-310] (also: distributed-agency)
+- CLAIM-313, Active (demonstrated, counter, ADR-085), 0 rest on it: With copies, overlapping partitions coexist [grounds THEORY-388, THEORY-372; objects_to CLAIM-310] (also: distributed-agency)
 - CLAIM-334, Active (demonstrated, disclaimed), 0 rest on it: Downward Granger causation is not intervention [rests_on CLAIM-333; grounds LIT-1170, THEORY-704; uses TERM-058]
 - CLAIM-335, Active (demonstrated, thesis), 0 rest on it: Transfer entropy is not information flow [grounds THEORY-707, THEORY-712, THEORY-702, THEORY-705; uses TERM-057, TERM-058; complements CLAIM-333, CLAIM-343]
-- CLAIM-343, Active (demonstrated, thesis), 0 rest on it: No ΦID for three or more parts [grounds THEORY-713, THEORY-714; bears_on QUESTION-223; complements CLAIM-335]
+- CLAIM-343, Active (demonstrated, thesis, ADR-085), 0 rest on it: No ΦID for three or more parts [grounds THEORY-713, THEORY-714; bears_on QUESTION-223; complements CLAIM-335]
 - CLAIM-351, Active (demonstrated, thesis), 0 rest on it: Zero aggregate gradient is not reconciliation [complements CLAIM-366] (also: distributed-agency)
 - CLAIM-372, Active (demonstrated, thesis), 0 rest on it: Contextual fraction is Lipschitz in the table [grounds LIT-265]
 - CLAIM-376, Active (demonstrated, thesis), 0 rest on it: Instantaneously stable yet positive Lyapunov
@@ -895,7 +915,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-395, Active (demonstrated, thesis), 0 rest on it: Closure needs one slow and one fast dependence [grounds LIT-582; complements CLAIM-516] (also: distributed-agency)
 - CLAIM-398, Active (demonstrated, thesis), 0 rest on it: A scalar coarse variable is ARMA(n, n − 1) [rests_on CLAIM-389; grounds LIT-1304, THEORY-733] (also: distributed-agency)
 - CLAIM-399, Active (demonstrated, thesis), 0 rest on it: Causal abstraction misses governance response [rests_on CLAIM-407; grounds THEORY-848, THEORY-849, THEORY-843] (also: will-organization)
-- CLAIM-401, Active (interpretive, thesis), 0 rest on it: Effective-description conditions differ in kind [rests_on CLAIM-152, CLAIM-397, CLAIM-304; grounds THEORY-752, THEORY-820, THEORY-733; uses TERM-065; answers QUESTION-324; bears_on QUESTION-252] (also: distributed-agency)
+- CLAIM-401, Active (interpretive, thesis, ADR-085), 0 rest on it: Effective-description conditions differ in kind [rests_on CLAIM-152, CLAIM-397, CLAIM-304; grounds THEORY-752, THEORY-820, THEORY-733; uses TERM-065; answers QUESTION-324; bears_on QUESTION-252] (also: distributed-agency)
 - CLAIM-408, Active (demonstrated, thesis), 0 rest on it: Shared constraint stabilizes equal authority (also: distributed-agency)
 - CLAIM-409, Active (demonstrated, thesis), 0 rest on it: Sufficiency deficiency is monotone, closure isn't [rests_on CLAIM-407; grounds THEORY-820, THEORY-717, THEORY-822; uses TERM-068] (also: distributed-agency)
 - CLAIM-452, Active (demonstrated, thesis), 0 rest on it: Authority shares identifiable from contexts [grounds THEORY-956, THEORY-954] (also: distributed-agency, pragmatic-transport)
@@ -951,7 +971,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1176, Proposed (demonstrated, thesis), 3 rest on it: Sheaf contextual implies CbD contextual [grounds CASE-417, THEORY-623, THEORY-722; complements CLAIM-374] (also: pragmatic-transport)
 - CLAIM-770, Proposed (demonstrated, thesis), 2 rest on it: Budget tree changes only at barrier crossings [rests_on CLAIM-581, CLAIM-780] (also: distributed-agency)
 - CLAIM-813, Proposed (demonstrated, thesis), 2 rest on it: Sloppiness is not singularity [rests_on CLAIM-305; grounds THEORY-087, THEORY-082, THEORY-774, CASE-302, THEORY-2156, THEORY-2155; uses TERM-135] (also: learned-structure)
-- CLAIM-814, Proposed (demonstrated, thesis), 2 rest on it: Reservoir gain does not trade memory for noise [grounds THEORY-2158; bears_on QUESTION-507]
+- CLAIM-814, Proposed (demonstrated, thesis, ADR-085), 2 rest on it: Reservoir gain does not trade memory for noise [grounds THEORY-2158; bears_on QUESTION-507]
 - CLAIM-838, Proposed (demonstrated, thesis), 2 rest on it: Directional bias acts at three scales [grounds THEORY-189; uses TERM-136] (also: learned-structure)
 - CLAIM-847, Proposed (demonstrated, thesis), 2 rest on it: Concentration set by participation ratio [grounds THEORY-2174; uses TERM-136] (also: learned-structure)
 - CLAIM-943, Proposed (demonstrated, thesis), 2 rest on it: Descriptors inform, impositions perform [rests_on CLAIM-783; grounds THEORY-162] (also: record-as-apparatus)
@@ -963,17 +983,17 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-762, Proposed (interpretive, thesis), 1 rest on it: Collapsed equivalences become new distinctions [rests_on CLAIM-154; complements CLAIM-408, CLAIM-481] (also: learned-structure)
 - CLAIM-777, Proposed (demonstrated, thesis), 1 rest on it: Drift grows hyperbolically with arrival/anchoring [rests_on CLAIM-773] (also: nucleating-argument)
 - CLAIM-781, Proposed (interpretive, thesis), 1 rest on it: Rate ratios close levels and space the tree [rests_on CLAIM-780, CLAIM-770, CLAIM-386, CLAIM-581; grounds THEORY-1558, THEORY-1306, THEORY-1429] (also: distributed-agency, realizability)
-- CLAIM-795, Proposed (demonstrated, thesis), 1 rest on it: Power laws without positive feedback [grounds THEORY-2175, THEORY-2177, THEORY-2176, LIT-2992, THEORY-2131, CASE-303, THEORY-2169; bears_on QUESTION-505]
+- CLAIM-795, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: Power laws without positive feedback [grounds THEORY-2175, THEORY-2177, THEORY-2176, LIT-2992, THEORY-2131, CASE-303, THEORY-2169; bears_on QUESTION-505]
 - CLAIM-812, Proposed (demonstrated, thesis), 1 rest on it: Sloppiness and strata meet twice, part once [rests_on CLAIM-813; grounds THEORY-1253, THEORY-087, CASE-302; complements CLAIM-825] (also: learned-structure)
 - CLAIM-817, Proposed (demonstrated, thesis), 1 rest on it: Power law needs linear attachment plus entry [grounds THEORY-2181, THEORY-2180, THEORY-2184; uses TERM-145]
 - CLAIM-818, Proposed (demonstrated, thesis), 1 rest on it: Shared-kernel coupling does not make flow active [grounds THEORY-209, THEORY-779] (also: learned-structure)
 - CLAIM-820, Proposed (interpretive, thesis), 1 rest on it: Parameter and behavioural complexity come apart [grounds THEORY-774, THEORY-777, THEORY-742, THEORY-2165, THEORY-2154, THEORY-2167, LIT-1299; uses TERM-135] (also: learned-structure)
-- CLAIM-825, Proposed (demonstrated, thesis), 1 rest on it: Effective dimension grows with the data [grounds THEORY-774, THEORY-777; uses TERM-135; bears_on QUESTION-517] (also: learned-structure)
-- CLAIM-830, Proposed (demonstrated, thesis), 1 rest on it: New entry, not proportionality, makes BA's law [grounds THEORY-2180, LIT-3007; bears_on QUESTION-505]
+- CLAIM-825, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: Effective dimension grows with the data [grounds THEORY-774, THEORY-777; uses TERM-135; bears_on QUESTION-517] (also: learned-structure)
+- CLAIM-830, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: New entry, not proportionality, makes BA's law [grounds THEORY-2180, LIT-3007; bears_on QUESTION-505]
 - CLAIM-846, Proposed (demonstrated, thesis), 1 rest on it: Scale-free correlations without heavy tails [uses TERM-142]
-- CLAIM-857, Proposed (demonstrated, thesis), 1 rest on it: Power-law mixtures need weight at zero rate [grounds THEORY-2176, THEORY-2131; bears_on QUESTION-505; complements CLAIM-769]
-- CLAIM-858, Proposed (demonstrated, thesis), 1 rest on it: BTW sandpile avalanches follow a power law [grounds LIT-2992; bears_on QUESTION-508; corroborates CLAIM-841]
-- CLAIM-861, Proposed (interpretive, thesis), 1 rest on it: Coarse descriptions are relative to observables [grounds THEORY-2167, THEORY-2205; uses TERM-140, TERM-135, TERM-062, TERM-146; bears_on QUESTION-517; complements CLAIM-820]
+- CLAIM-857, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: Power-law mixtures need weight at zero rate [grounds THEORY-2176, THEORY-2131; bears_on QUESTION-505; complements CLAIM-769]
+- CLAIM-858, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: BTW sandpile avalanches follow a power law [grounds LIT-2992; bears_on QUESTION-508; corroborates CLAIM-841]
+- CLAIM-861, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Coarse descriptions are relative to observables [grounds THEORY-2167, THEORY-2205; uses TERM-140, TERM-135, TERM-062, TERM-146; bears_on QUESTION-517; complements CLAIM-820]
 - CLAIM-885, Proposed (demonstrated, thesis), 1 rest on it: Differentiated niche equilibria are stable [rests_on CLAIM-369] (also: distributed-agency)
 - CLAIM-1011, Proposed (demonstrated, thesis), 1 rest on it: ReLU rescaling equals step-size change (also: learned-structure)
 - CLAIM-1020, Proposed (demonstrated, thesis), 1 rest on it: Final-layer-norm bias fixes a common component (also: learned-structure)
@@ -989,14 +1009,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-037, Proposed (interpretive, thesis), 0 rest on it: Contextuality is failure of global extension [rests_on CLAIM-374; grounds THEORY-012, LIT-016, LIT-777, LIT-831, LIT-842, LIT-844, THEORY-014, THEORY-020; complements CLAIM-041, CLAIM-044, CLAIM-131, CLAIM-141, CLAIM-310] (also: pragmatic-transport)
 - CLAIM-069, Superseded (interpretive, granted), 0 rest on it: Multimaximal couplings replaced 2016 CbD [grounds LIT-777, THEORY-168] (also: pragmatic-transport)
 - CLAIM-209, Proposed (interpretive, thesis), 0 rest on it: Signature identifiable when factors are not [complements CLAIM-148] (also: pragmatic-transport)
-- CLAIM-618, Proposed (demonstrated, thesis), 0 rest on it: Arnold tongues are compatibility regions [grounds THEORY-1082, THEORY-1087; bears_on QUESTION-438; complements CLAIM-567] (also: distributed-agency)
+- CLAIM-618, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Arnold tongues are compatibility regions [grounds THEORY-1082, THEORY-1087; bears_on QUESTION-438; complements CLAIM-567] (also: distributed-agency)
 - CLAIM-623, Proposed (demonstrated, thesis), 0 rest on it: Forgetting a mechanism can break gluing [grounds CASE-224; bears_on QUESTION-379; complements CLAIM-131, CLAIM-197] (also: realizability)
 - CLAIM-628, Proposed (demonstrated, thesis), 0 rest on it: One configuration serves an indistinct class [rests_on CLAIM-537, CLAIM-538; complements CLAIM-535] (also: will-organization)
 - CLAIM-631, Proposed (demonstrated, thesis), 0 rest on it: When frustration forces operative thwarting [rests_on CLAIM-549] (also: distributed-agency, will-organization)
 - CLAIM-634, Proposed (demonstrated, thesis), 0 rest on it: Minimal incompatibilities are excess cycles [rests_on CLAIM-538; complements CLAIM-365] (also: distributed-agency)
 - CLAIM-640, Proposed (demonstrated, thesis), 0 rest on it: Survivors settle at the viable-exchange gap [rests_on CLAIM-612, CLAIM-481] (also: distributed-agency)
 - CLAIM-641, Proposed (demonstrated, thesis), 0 rest on it: Contrastive kernel is L² iff χ² is finite [rests_on CLAIM-291, CLAIM-370; grounds LIT-249] (also: learned-structure)
-- CLAIM-642, Proposed (interpretive, thesis), 0 rest on it: Observer efficiency is not indistinguishability [grounds THEORY-336, THEORY-357, THEORY-031, THEORY-349; answers QUESTION-103]
+- CLAIM-642, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Observer efficiency is not indistinguishability [grounds THEORY-336, THEORY-357, THEORY-031, THEORY-349; answers QUESTION-103]
 - CLAIM-646, Proposed (demonstrated, thesis), 0 rest on it: Peak thresholds do not fix cumulative costs [grounds CASE-236] (also: realizability)
 - CLAIM-654, Proposed (demonstrated, thesis), 0 rest on it: Only budget-blind reach is monotone in budget [grounds CASE-245; complements CLAIM-560, CLAIM-567] (also: realizability, distributed-agency)
 - CLAIM-663, Proposed (interpretive, thesis), 0 rest on it: PASS@(k,T) is resource-bounded realization [grounds THEORY-1703; complements CLAIM-567, CLAIM-560] (also: realizability, distributed-agency)
@@ -1007,26 +1027,26 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-796, Proposed (interpretive, thesis), 0 rest on it: Rich-get-richer and criticality: opposite routes
 - CLAIM-803, Proposed (interpretive, thesis), 0 rest on it: A power law does not identify its mechanism [rests_on CLAIM-795; grounds LIT-2992, THEORY-2150, THEORY-2173, THEORY-2172]
 - CLAIM-805, Proposed (interpretive, thesis), 0 rest on it: Criticality is not maximal complexity [grounds THEORY-262; uses TERM-141]
-- CLAIM-806, Proposed (demonstrated, thesis), 0 rest on it: Linear attachment is balanced at a boundary [rests_on CLAIM-817, CLAIM-830; grounds THEORY-2181, CASE-303; bears_on QUESTION-505; objects_to CLAIM-796]
+- CLAIM-806, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Linear attachment is balanced at a boundary [rests_on CLAIM-817, CLAIM-830; grounds THEORY-2181, CASE-303; bears_on QUESTION-505; objects_to CLAIM-796]
 - CLAIM-808, Proposed (interpretive, thesis), 0 rest on it: Watanabe strata connect to hyperribbons [grounds CASE-302, THEORY-087, THEORY-774, THEORY-2156, THEORY-2155] (also: learned-structure)
-- CLAIM-809, Proposed (interpretive, thesis), 0 rest on it: Criticality reshapes, not raises, computation [rests_on CLAIM-814; grounds THEORY-2168, THEORY-2204, LIT-3056, LIT-2991, THEORY-2041, THEORY-1431, THEORY-2158; answers QUESTION-507; bears_on QUESTION-507] (also: learned-structure)
+- CLAIM-809, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Criticality reshapes, not raises, computation [rests_on CLAIM-814; grounds THEORY-2168, THEORY-2204, LIT-3056, LIT-2991, THEORY-2041, THEORY-1431, THEORY-2158; answers QUESTION-507; bears_on QUESTION-507] (also: learned-structure)
 - CLAIM-810, Proposed (demonstrated, thesis), 0 rest on it: Hierarchy of structure is not of causation [rests_on CLAIM-846; grounds THEORY-748, THEORY-754; uses TERM-142; complements CLAIM-850]
-- CLAIM-815, Proposed (demonstrated, thesis), 0 rest on it: Exponent 3/2 from the hitting-time theorem [grounds CASE-303; bears_on QUESTION-505]
+- CLAIM-815, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Exponent 3/2 from the hitting-time theorem [grounds CASE-303; bears_on QUESTION-505]
 - CLAIM-819, Proposed (demonstrated, thesis), 0 rest on it: Short correlation is not near-decomposability [grounds THEORY-661; complements CLAIM-626]
-- CLAIM-824, Proposed (demonstrated, thesis), 0 rest on it: Growth with a floor gives a power-law tail [grounds THEORY-2183, THEORY-696; bears_on QUESTION-505]
+- CLAIM-824, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Growth with a floor gives a power-law tail [grounds THEORY-2183, THEORY-696; bears_on QUESTION-505]
 - CLAIM-826, Proposed (interpretive, thesis), 0 rest on it: Criticality: no level separation, few classes [grounds THEORY-777; uses TERM-139]
 - CLAIM-829, Proposed (demonstrated, thesis), 0 rest on it: Bulk-and-tail as vanishing separating scale [grounds CASE-303, THEORY-1315; complements CLAIM-832]
 - CLAIM-832, Proposed (demonstrated, thesis), 0 rest on it: With τ < 2 the typical event misleads [grounds CASE-303]
 - CLAIM-836, Proposed (demonstrated, thesis), 0 rest on it: Critical Fisher sensitivity lies along the field [grounds THEORY-777, THEORY-742, LIT-1299; uses TERM-139]
 - CLAIM-840, Proposed (empirical, thesis), 0 rest on it: Criticality shows a bulk separated from a tail [grounds CASE-303, CASE-305]
-- CLAIM-841, Proposed (demonstrated, thesis), 0 rest on it: A power law alone does not indicate criticality [grounds THEORY-543, THEORY-1085, LIT-2978, LIT-2982, LIT-2969, LIT-2985, LIT-2970, THEORY-2202, THEORY-2201, THEORY-2198, THEORY-2199, THEORY-2206, THEORY-2197, THEORY-2194, LIT-3059; uses TERM-142, TERM-139; bears_on QUESTION-508; complements CLAIM-862]
+- CLAIM-841, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: A power law alone does not indicate criticality [grounds THEORY-543, THEORY-1085, LIT-2978, LIT-2982, LIT-2969, LIT-2985, LIT-2970, THEORY-2202, THEORY-2201, THEORY-2198, THEORY-2199, THEORY-2206, THEORY-2197, THEORY-2194, LIT-3059; uses TERM-142, TERM-139; bears_on QUESTION-508; complements CLAIM-862]
 - CLAIM-845, Proposed (demonstrated, thesis), 0 rest on it: Bulk-and-tail as support gap is not criticality [grounds CASE-303, CASE-305]
-- CLAIM-849, Proposed (demonstrated, thesis), 0 rest on it: Fisher spectrum sets predictive information [rests_on CLAIM-825; grounds THEORY-087, THEORY-2151; uses TERM-141, TERM-135; bears_on QUESTION-517] (also: learned-structure)
-- CLAIM-850, Proposed (demonstrated, thesis), 0 rest on it: Chaos, criticality and cascades are distinct [grounds THEORY-1332, THEORY-754; uses TERM-142, TERM-139; answers QUESTION-516; complements CLAIM-810]
-- CLAIM-859, Proposed (interpretive, supposed), 0 rest on it: Survival exponent is one over the structured share [grounds THEORY-2150, THEORY-2175; bears_on QUESTION-505]
-- CLAIM-862, Proposed (interpretive, thesis), 0 rest on it: Protected couplings give scale-free phases [grounds THEORY-2202, THEORY-2198, THEORY-2199, THEORY-2206, THEORY-2197; bears_on QUESTION-508; complements CLAIM-841]
-- CLAIM-893, Proposed (demonstrated, thesis), 0 rest on it: Three entailments among five conditions [rests_on CLAIM-389; grounds CASE-327; uses TERM-065; answers QUESTION-252; complements CLAIM-894]
-- CLAIM-894, Proposed (demonstrated, thesis), 0 rest on it: Own-future target leaves three conditions [grounds CASE-327; uses TERM-065; bears_on QUESTION-252; complements CLAIM-893]
+- CLAIM-849, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Fisher spectrum sets predictive information [rests_on CLAIM-825; grounds THEORY-087, THEORY-2151; uses TERM-141, TERM-135; bears_on QUESTION-517] (also: learned-structure)
+- CLAIM-850, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Chaos, criticality and cascades are distinct [grounds THEORY-1332, THEORY-754; uses TERM-142, TERM-139; answers QUESTION-516; complements CLAIM-810]
+- CLAIM-859, Proposed (interpretive, supposed, ADR-085), 0 rest on it: Survival exponent is one over the structured share [grounds THEORY-2150, THEORY-2175; bears_on QUESTION-505]
+- CLAIM-862, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Protected couplings give scale-free phases [grounds THEORY-2202, THEORY-2198, THEORY-2199, THEORY-2206, THEORY-2197; bears_on QUESTION-508; complements CLAIM-841]
+- CLAIM-893, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Three entailments among five conditions [rests_on CLAIM-389; grounds CASE-327; uses TERM-065; answers QUESTION-252; complements CLAIM-894]
+- CLAIM-894, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Own-future target leaves three conditions [grounds CASE-327; uses TERM-065; bears_on QUESTION-252; complements CLAIM-893]
 - CLAIM-895, Proposed (demonstrated, thesis), 0 rest on it: Pooling noncontextual systems can be contextual [grounds LIT-777, THEORY-177; complements CLAIM-245] (also: pragmatic-transport)
 - CLAIM-896, Proposed (empirical, thesis), 0 rest on it: Signalling bias costs power, not validity [grounds THEORY-177; complements CLAIM-895, CLAIM-245] (also: pragmatic-transport)
 - CLAIM-899, Proposed (interpretive, thesis), 0 rest on it: Six verdicts from a record of conduct [rests_on CLAIM-434; grounds LIT-1438; uses TERM-077] (also: organizational-affect)
@@ -1039,18 +1059,18 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-939, Proposed (demonstrated, thesis), 0 rest on it: Two-valued p(Y|x) gives nested IB optima [grounds THEORY-757, THEORY-753, THEORY-743; complements CLAIM-940] (also: learned-structure)
 - CLAIM-940, Proposed (demonstrated, thesis), 0 rest on it: IB refinability is closed under products [grounds THEORY-753, THEORY-757; complements CLAIM-939] (also: learned-structure)
 - CLAIM-941, Proposed (demonstrated, thesis), 0 rest on it: Nesting costs at most the concavity gap [grounds THEORY-753] (also: learned-structure)
-- CLAIM-944, Proposed (demonstrated, thesis), 0 rest on it: Receiver-restricted order stands without Blackwell [grounds THEORY-1096; uses TERM-150; bears_on QUESTION-110; complements CLAIM-199, CLAIM-455] (also: pragmatic-transport)
+- CLAIM-944, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Receiver-restricted order stands without Blackwell [grounds THEORY-1096; uses TERM-150; bears_on QUESTION-110; complements CLAIM-199, CLAIM-455] (also: pragmatic-transport)
 - CLAIM-949, Proposed (interpretive, thesis), 0 rest on it: Specification, model-theoretic and typed [rests_on CLAIM-783, CLAIM-943; grounds THEORY-1142; uses TERM-151] (also: record-as-apparatus)
 - CLAIM-954, Proposed (empirical, thesis), 0 rest on it: Only randomized exposure separates class roles [grounds CASE-367] (also: distributed-agency)
-- CLAIM-955, Proposed (empirical, thesis), 0 rest on it: Fit and stability favour exposure-made clusters [grounds CASE-367; bears_on QUESTION-113] (also: pragmatic-transport)
+- CLAIM-955, Proposed (empirical, thesis, ADR-085), 0 rest on it: Fit and stability favour exposure-made clusters [grounds CASE-367; bears_on QUESTION-113] (also: pragmatic-transport)
 - CLAIM-961, Proposed (interpretive, thesis), 0 rest on it: The determinacy cover is not a sheaf cover [grounds CASE-368; complements CLAIM-962] (also: pragmatic-transport)
 - CLAIM-962, Proposed (interpretive, thesis), 0 rest on it: Operational cover is a genuine sub-cover [grounds CASE-368; complements CLAIM-961] (also: pragmatic-transport)
 - CLAIM-963, Proposed (demonstrated, thesis), 0 rest on it: Agent factorizations differ only in grain [grounds CASE-369] (also: distributed-agency)
-- CLAIM-965, Proposed (interpretive, counter), 0 rest on it: Freeman–Pfenning annotations move nothing [grounds THEORY-2259; uses TERM-151; objects_to CLAIM-949] (also: record-as-apparatus)
+- CLAIM-965, Proposed (interpretive, counter, ADR-085), 0 rest on it: Freeman–Pfenning annotations move nothing [grounds THEORY-2259; uses TERM-151; objects_to CLAIM-949] (also: record-as-apparatus)
 - CLAIM-968, Proposed (demonstrated, thesis), 0 rest on it: Distinguishing budget is a measurable threshold [grounds CASE-373; corroborates CLAIM-583, CLAIM-574] (also: realizability)
 - CLAIM-969, Proposed (demonstrated, thesis), 0 rest on it: Committor can rank a nucleus above a trap [grounds CASE-374; corroborates CLAIM-567, CLAIM-599] (also: realizability)
-- CLAIM-974, Proposed (interpretive, counter), 0 rest on it: Davies–Pfenning checking leaves update outside [grounds THEORY-2260; uses TERM-151; complements CLAIM-965; objects_to CLAIM-949] (also: record-as-apparatus)
-- CLAIM-975, Proposed (interpretive, counter), 0 rest on it: Failed refinement check doesn't convict program [grounds THEORY-2262; uses TERM-151; complements CLAIM-965; objects_to CLAIM-949] (also: record-as-apparatus)
+- CLAIM-974, Proposed (interpretive, counter, ADR-085), 0 rest on it: Davies–Pfenning checking leaves update outside [grounds THEORY-2260; uses TERM-151; complements CLAIM-965; objects_to CLAIM-949] (also: record-as-apparatus)
+- CLAIM-975, Proposed (interpretive, counter, ADR-085), 0 rest on it: Failed refinement check doesn't convict program [grounds THEORY-2262; uses TERM-151; complements CLAIM-965; objects_to CLAIM-949] (also: record-as-apparatus)
 - CLAIM-976, Proposed (demonstrated, thesis), 0 rest on it: Directedness adds no obstruction for input tasks [grounds CASE-379, THEORY-239] (also: pragmatic-transport)
 - CLAIM-977, Proposed (demonstrated, thesis), 0 rest on it: No single span is decision-sufficient [grounds CASE-379; complements CLAIM-164, CLAIM-209] (also: pragmatic-transport)
 - CLAIM-980, Proposed (demonstrated, thesis), 0 rest on it: VAR(1) aggregate dependence of order ε² [grounds THEORY-733, CASE-381; complements CLAIM-386; corroborates CLAIM-390] (also: distributed-agency)
@@ -1069,8 +1089,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1118, Proposed (demonstrated, thesis), 0 rest on it: Diversity without coverage needs another metric [complements CLAIM-1042] (also: distributed-agency)
 - CLAIM-1123, Proposed (demonstrated, thesis), 0 rest on it: With feedback, nostalgia can be negative [grounds CASE-391, THEORY-026; bears_on QUESTION-494] (also: learned-structure)
 - CLAIM-1124, Proposed (demonstrated, thesis), 0 rest on it: Cheapest memory keeps the interventional partition [grounds CASE-391, THEORY-1125; bears_on QUESTION-494] (also: learned-structure)
-- CLAIM-1127, Proposed (demonstrated, thesis), 0 rest on it: Training probes certify a property they bound [rests_on CLAIM-517; objects_to CLAIM-266] (also: records-of-inquiry, distributed-agency)
-- CLAIM-1151, Proposed (interpretive, counter), 0 rest on it: Physics as a quotient of mathematics [rests_on CLAIM-1125, CLAIM-1143; complements CLAIM-148, CLAIM-574; objects_to CLAIM-1170]
+- CLAIM-1127, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Training probes certify a property they bound [rests_on CLAIM-517; objects_to CLAIM-266] (also: records-of-inquiry, distributed-agency)
+- CLAIM-1151, Proposed (interpretive, counter, ADR-085), 0 rest on it: Physics as a quotient of mathematics [rests_on CLAIM-1125, CLAIM-1143; complements CLAIM-148, CLAIM-574; objects_to CLAIM-1170]
 - CLAIM-1164, Proposed (interpretive, thesis), 0 rest on it: BERT anaphora data cannot settle the verdicts [rests_on CLAIM-1176; grounds CASE-417, THEORY-623] (also: pragmatic-transport)
 - CLAIM-1166, Proposed (interpretive, thesis), 0 rest on it: BERT anaphora: only CbD 2.0 gives one verdict [rests_on CLAIM-1176; grounds CASE-417; corroborates CLAIM-037] (also: pragmatic-transport)
 - CLAIM-1170, Proposed (interpretive, thesis), 0 rest on it: Physics is the observable subset of mathematics
@@ -1081,9 +1101,9 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1238, Proposed (demonstrated, thesis), 0 rest on it: Pairwise views can fail around a cycle [rests_on CLAIM-538] (also: record-as-apparatus)
 - CLAIM-1259, Proposed (interpretive, thesis), 0 rest on it: Rarer capabilities are lost sooner [rests_on CLAIM-921; grounds CASE-343] (also: readiness)
 - CLAIM-1278, Proposed (interpretive, thesis), 0 rest on it: Memes are characters of perspectives (also: pragmatic-transport, distributed-agency)
-- CLAIM-1289, Proposed (interpretive, counter), 0 rest on it: Specs made of tests are not sets in type theory [grounds THEORY-2307; complements CLAIM-984; objects_to CLAIM-949] (also: record-as-apparatus)
+- CLAIM-1289, Proposed (interpretive, counter, ADR-085), 0 rest on it: Specs made of tests are not sets in type theory [grounds THEORY-2307; complements CLAIM-984; objects_to CLAIM-949] (also: record-as-apparatus)
 - CLAIM-1319, Proposed (interpretive, thesis), 0 rest on it: Invoking a relationship can change it (also: realizability, dependence-and-domination)
-- CLAIM-1327, Proposed (interpretive, counter), 0 rest on it: A requirement can already be met [grounds THEORY-2310; uses TERM-151; objects_to CLAIM-943] (also: record-as-apparatus)
+- CLAIM-1327, Proposed (interpretive, counter, ADR-085), 0 rest on it: A requirement can already be met [grounds THEORY-2310; uses TERM-151; objects_to CLAIM-943] (also: record-as-apparatus)
 - CLAIM-1414, Proposed (demonstrated, thesis), 0 rest on it: Entrenchment needs one-way moves or a lower budget [rests_on CLAIM-1439, CLAIM-581] (also: realizability, governing-possibility)
 - CLAIM-1416, Proposed (demonstrated, thesis), 0 rest on it: Making a difference matter costs a separating budget [rests_on CLAIM-570, CLAIM-574; complements CLAIM-968] (also: realizability)
 - CLAIM-1417, Proposed (interpretive, thesis), 0 rest on it: The expertise reversal effect is a legibility ordering that holds only per observer [rests_on CLAIM-455] (also: learning-and-inquiry)
@@ -1113,7 +1133,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-146, Open, 0 rest on it: Is there a map from an empirical model's signed global sections to a quasiprobability or frame representation of the corresponding GPT fragment, and if so does it preserve positivity both ways?
 - QUESTION-148, Open, 0 rest on it: Do bilinear knowledge-graph scores (RESCAL, ComplEx, HolE, the Neural Tensor Network, QuatE) admit a representation as a coboundary of a sheaf of vector spaces, or is there a proof that they do not?
 - QUESTION-156, Open, 0 rest on it: Which published models of concept combination reproduce overextension by dropping conjunction-as-meet, and which by dropping an order-preserving membership weight?
-- QUESTION-168, Open, 0 rest on it: Does the ℓ₁ recovery transition of some non-Gaussian measurement ensemble provably converge to the Gaussian curve ρ(δ) as N → ∞, or do simulations an order of magnitude beyond N = 1600 keep the gap shrinking as N^(−1/2) for an ensemble not used to choose that exponent? [refines QUESTION-120]
+- QUESTION-168, Open (ADR-085), 0 rest on it: Does the ℓ₁ recovery transition of some non-Gaussian measurement ensemble provably converge to the Gaussian curve ρ(δ) as N → ∞, or do simulations an order of magnitude beyond N = 1600 keep the gap shrinking as N^(−1/2) for an ensemble not used to choose that exponent? [refines QUESTION-120]
 - QUESTION-185, Open, 0 rest on it: When does the information bottleneck's first global transition between a lattice block and its far environment coincide with the point where the uninformative encoder loses stability, and is the first feature the leading excited transfer-matrix mode beyond the Ising check?
 - QUESTION-191, Open, 0 rest on it: Does the per-step nostalgia of a driven system without feedback fail to bound its dissipation when the drive is not Markov or the kernel does not keep each equilibrium stationary, and does any physical system show dissipation tracking nonpredictive information?
 - QUESTION-197, Open, 0 rest on it: Is there a variant of the Döring–Isham rules, or of the context category, under which tensor-product composites of quantum systems satisfy the translation condition?
@@ -1141,7 +1161,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-434, Open, 0 rest on it: Does the conditional probability update for the spatial hypercube queueing model with server-specific service rates converge geometrically to the exact stationary distribution, and is a bound on how far the rates differ needed for it? (also: readiness)
 - QUESTION-437, Open, 0 rest on it: When locally realizable histories of a reduced variable have no common realization in the full system, does the failure identify a capacity or constraint the reduction omitted, and can it be told apart from modelling error or from observations of different systems? [refines QUESTION-379] (also: realizability)
 - QUESTION-438, Open, 0 rest on it: As a coupled oscillator system's parameters vary, when do changes in the compatibility complex of its synchronization demands coincide with bifurcations of its locked states, and which ways of their coming apart occur? (also: distributed-agency)
-- QUESTION-494, Open, 0 rest on it: In a percept–action loop with feedback, does the memory that minimizes dissipation retain the interventional partition of histories (the causal information bottleneck), the predictive partition, or neither, once the costs of building, maintaining, operating and revising it are counted? [refines QUESTION-191] (also: learned-structure)
+- QUESTION-494, Open (ADR-085), 0 rest on it: In a percept–action loop with feedback, does the memory that minimizes dissipation retain the interventional partition of histories (the causal information bottleneck), the predictive partition, or neither, once the costs of building, maintaining, operating and revising it are counted? [refines QUESTION-191] (also: learned-structure)
 - QUESTION-500, Open, 0 rest on it: What rate ratio between the levels of a hierarchy, set against the spread of rates within a level and the size of the state space, is enough for a level to show in a chain's time geometry and keep its place in the tree: the proven sufficient factor, the square of the larger of the edge count and one less than the state count, is far above the ratios at which simulated hierarchies show (also: distributed-agency)
 - QUESTION-501, Open, 0 rest on it: Do well-separated levels in a chain's time geometry require separated rates: must a chain whose log commute-time metric has levels spaced well beyond its defect from an ultrametric have rates that differ by large factors between levels, or can the shape and entropy of the state space alone space them? (also: distributed-agency)
 - QUESTION-505, Open, 0 rest on it: What fixes the exponent a given mechanism for a power law produces: geometry, dimension, a balance of growth against loss, or the distribution of an underlying parameter?
@@ -1151,8 +1171,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-516, Open, 0 rest on it: Is the scale-free behaviour found at transitions related to chaos, and is it self-similarity?
 - QUESTION-517, Open, 0 rest on it: Do the effective dimensions of one system, the number of its stiff Fisher directions at a given resolution, the dimension of its predictive states, the number of its relevant renormalization-group directions and its fractal dimension, agree, and when do they come apart? (also: learned-structure)
 - QUESTION-546, Open, 0 rest on it: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself? (also: realizability, governing-possibility)
-- QUESTION-251, Answered, 0 rest on it: Do the Johnson–Lindenstrauss threshold for distances and the k log(N/k) threshold for sparse recovery rest on one concentration-of-measure argument, a tail bound for each fixed vector's norm with a union bound over a family, both for sufficiency and for necessity? [refines QUESTION-120]
-- QUESTION-324, Answered, 0 rest on it: Are the conditions an effective description is asked to meet (predictive sufficiency, dynamical independence, memory closure, approximation fidelity, tractability) of one logical kind, or are some of them parameters of the regime under which the others are assessed rather than conditions in their own right? [refines QUESTION-252]
+- QUESTION-251, Answered (ADR-085), 0 rest on it: Do the Johnson–Lindenstrauss threshold for distances and the k log(N/k) threshold for sparse recovery rest on one concentration-of-measure argument, a tail bound for each fixed vector's norm with a union bound over a family, both for sufficiency and for necessity? [refines QUESTION-120]
+- QUESTION-324, Answered (ADR-085), 0 rest on it: Are the conditions an effective description is asked to meet (predictive sufficiency, dynamical independence, memory closure, approximation fidelity, tractability) of one logical kind, or are some of them parameters of the regime under which the others are assessed rather than conditions in their own right? [refines QUESTION-252]
 
 ### TERM
 
@@ -1192,7 +1212,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-095, Active, 1 rest on it: Two builders sorting one LEGO collection [illustrates CLAIM-037, CLAIM-131]
 - CASE-096, Active, 1 rest on it: The smoothie [illustrates CLAIM-309]
 - CASE-315, Active, 1 rest on it: Readiness simulator: spend-matching, carry-over [illustrates CLAIM-577] (also: readiness, realizability, governing-possibility)
-- CASE-097, Active, 0 rest on it: The castle topic across eigenmodes [bears_on QUESTION-113; illustrates CLAIM-148]
+- CASE-097, Active (ADR-085), 0 rest on it: The castle topic across eigenmodes [bears_on QUESTION-113; illustrates CLAIM-148]
 - CASE-412, Active, 0 rest on it: Regulation model under six budget regimes [illustrates CLAIM-577, CLAIM-878] (also: readiness, realizability, governing-possibility)
 - CASE-231, Proposed, 9 rest on it: Two viable regimes with an absorbing failure [illustrates CLAIM-612, CLAIM-079] (also: distributed-agency)
 - CASE-240, Proposed, 9 rest on it: The debugger's test with test smoke [illustrates CLAIM-414] (also: record-as-apparatus, distributed-agency)
@@ -1205,8 +1225,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-224, Proposed, 2 rest on it: One hidden mode over three periods [illustrates CLAIM-623]
 - CASE-236, Proposed, 2 rest on it: Chain and complete graph on n + 1 configurations [illustrates CLAIM-581] (also: realizability)
 - CASE-245, Proposed, 2 rest on it: Start state with a target and a trap edge [illustrates CLAIM-560] (also: realizability)
-- CASE-327, Proposed, 2 rest on it: Effective-description conditions in linear VAR [bears_on QUESTION-252]
-- CASE-367, Proposed, 2 rest on it: Simulated engagement laboratory [bears_on QUESTION-113; draws_on THEORY-2054] (also: distributed-agency)
+- CASE-327, Proposed (ADR-085), 2 rest on it: Effective-description conditions in linear VAR [bears_on QUESTION-252]
+- CASE-367, Proposed (ADR-085), 2 rest on it: Simulated engagement laboratory [bears_on QUESTION-113; draws_on THEORY-2054] (also: distributed-agency)
 - CASE-368, Proposed, 2 rest on it: Operational cover as determinacy sub-cover [draws_on THEORY-012] (also: pragmatic-transport)
 - CASE-379, Proposed, 2 rest on it: Directed decision signature reduction [illustrates CLAIM-209; draws_on THEORY-239] (also: pragmatic-transport)
 - CASE-164, Proposed, 1 rest on it: A 192-state organization's closure verdicts [illustrates CLAIM-407, CLAIM-409]
@@ -1222,11 +1242,11 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-381, Proposed, 1 rest on it: Block aggregates in nearly decomposable VAR [illustrates CLAIM-980] (also: distributed-agency)
 - CASE-437, Proposed, 1 rest on it: A recursive voice model with learned risk and impact [illustrates CLAIM-1549] (also: self-correction)
 - CASE-237, Proposed, 0 rest on it: Complementary capacities that decorrelate [illustrates CLAIM-632] (also: readiness)
-- CASE-267, Proposed, 0 rest on it: The pinned kink under Allen–Cahn relaxation [bears_on QUESTION-438; illustrates CLAIM-618]
-- CASE-269, Proposed, 0 rest on it: Field testbed: kink, vortices and mediator [bears_on QUESTION-438; draws_on THEORY-1507, THEORY-1869] (also: distributed-agency, transient-support, realizability)
+- CASE-267, Proposed (ADR-085), 0 rest on it: The pinned kink under Allen–Cahn relaxation [bears_on QUESTION-438; illustrates CLAIM-618]
+- CASE-269, Proposed (ADR-085), 0 rest on it: Field testbed: kink, vortices and mediator [bears_on QUESTION-438; draws_on THEORY-1507, THEORY-1869] (also: distributed-agency, transient-support, realizability)
 - CASE-271, Proposed, 0 rest on it: Reconstruction channels in associative memory [illustrates CLAIM-407; draws_on THEORY-1876, THEORY-1871, THEORY-1877] (also: learned-structure)
 - CASE-296, Proposed, 0 rest on it: Genres and audiences found by engagement [illustrates CLAIM-762; draws_on THEORY-993] (also: distributed-agency)
-- CASE-297, Proposed, 0 rest on it: Subcommunities forming on Reddit [bears_on QUESTION-252; illustrates CLAIM-762; draws_on THEORY-2061] (also: realizability)
+- CASE-297, Proposed (ADR-085), 0 rest on it: Subcommunities forming on Reddit [bears_on QUESTION-252; illustrates CLAIM-762; draws_on THEORY-2061] (also: realizability)
 - CASE-304, Proposed, 0 rest on it: HKB coordination mode near a capacity fold [illustrates CLAIM-521] (also: distributed-agency)
 - CASE-339, Proposed, 0 rest on it: Holonomy across three evaluative contexts [illustrates CLAIM-907] (also: pragmatic-transport)
 - CASE-349, Proposed, 0 rest on it: Finite Markovian augmentation in linear VAR [illustrates CLAIM-925] (also: distributed-agency)

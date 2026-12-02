@@ -1,0 +1,17 @@
+keep: CLAIM-878 CLAIM-921 CLAIM-1259 CASE-315 CASE-343 CASE-412 CASE-237 LEAD-080 LEAD-145 QUESTION-434 CLAIM-1575 CLAIM-1579 CLAIM-1025 CLAIM-1203 CLAIM-1032 ARG-230 CLAIM-1118 CLAIM-1042 CLAIM-1087 CLAIM-1050 CLAIM-1477 CLAIM-1483 CLAIM-1526 CLAIM-1549 CLAIM-1569 CASE-437 ARG-272 CLAIM-340 CLAIM-400 CLAIM-408 CASE-312 CLAIM-1305 CLAIM-1333 CLAIM-1281 CLAIM-892 CLAIM-1505 CLAIM-1515 CLAIM-1508 CLAIM-1517 CLAIM-515 CLAIM-528 CLAIM-530 CLAIM-1417 CLAIM-1071 CLAIM-696 CLAIM-899 CLAIM-1112 CLAIM-1170 CLAIM-1151 CASE-297 LEAD-003 CLAIM-949 CLAIM-984 CLAIM-995 LEAD-314 CLAIM-378 CLAIM-267 CLAIM-265 CLAIM-373
+add gamed-evaluators: CLAIM-1087 CLAIM-1050 | co-adapting standards: an evaluator adapting to what it judges (first pass's re-line to governing-possibility withdrawn)
+drop: CLAIM-1519 | substantive network thesis, no formal content
+drop: CLAIM-1227 CLAIM-1278 CLAIM-1285 | memes; truth turns on pragmatic-transport's subject
+drop: CLAIM-1319 | a thesis about contracts
+drop: CLAIM-1482 | a thesis about appraisal
+drop: CLAIM-698 | turns on what learned networks do
+drop: CLAIM-1026 | empirical claim about one video
+leave: ARG-273 ARG-274 ARG-275 ARG-276 | Rejected
+link: CLAIM-1118 complements CLAIM-1186
+link: CLAIM-1112 rests_on CLAIM-1186
+link: CLAIM-378 complements CLAIM-269
+link: CLAIM-267 complements CLAIM-783
+link: CLAIM-265 complements CLAIM-197
+link: CLAIM-373 complements CLAIM-267
+link: CLAIM-841 complements CLAIM-803 | gaps
+link: CLAIM-813 complements CLAIM-188 | gaps

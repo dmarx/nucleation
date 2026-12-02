@@ -73,9 +73,17 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-3348 (Deferred): Organizational Silence: A Barrier to Change and Development in a Pluralistic World ← CLAIM-1559
 - LIT-3351 (Deferred): The case for motivated reasoning ← CLAIM-1556
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 0.
+- Members missing a line the rule implies: 1:
+  - CLAIM-1561 lacks will-organization
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-466: 0 relation(s) inside the line, 6 outside; also on distributed-agency: Selection and self-scoring lock-in need two cures
 - LEAD-291: 0 relation(s) inside the line, 6 outside; also on record-as-apparatus, readiness: Run the Luria study under rising automation: periodically make the inherited ontology or evaluation criteria inadequate, and measure whether the human–AI collective still recognizes the inadequacy, authorizes, implements and stays ready for the next revision

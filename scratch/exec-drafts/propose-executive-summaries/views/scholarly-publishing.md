@@ -60,9 +60,19 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - THEORY-1918 (Proposed): Platforms cheapen exit, lack effective voice ← CLAIM-523
 - THEORY-1968 (Proposed): Participation is meaningful as it shifts power ← CLAIM-523
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 0.
+- Members missing a line the rule implies: 3:
+  - CLAIM-1273 lacks record-as-apparatus
+  - CLAIM-1306 lacks records-of-inquiry
+  - CLAIM-1314 lacks record-as-apparatus
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CASE-131: 1 relation(s) inside the line, 10 outside; also on record-as-apparatus: The graph that asserted an unmade inference
 - CLAIM-299: 1 relation(s) inside the line, 7 outside; also on records-of-inquiry: Sufficiency, accountability, correctness split
@@ -105,14 +115,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1226, Proposed (interpretive, thesis), 0 rest on it: Nucleation implements a record, not hyperarticles [complements CLAIM-178, CLAIM-469, CLAIM-1283] (also: record-as-apparatus)
 - CLAIM-1229, Proposed (interpretive, thesis), 0 rest on it: Reward capacity for inquiry, not accumulation [rests_on CLAIM-1223; bears_on QUESTION-542] (also: record-as-apparatus, learning-and-inquiry)
 - CLAIM-1242, Proposed (empirical, thesis), 0 rest on it: Git passes migration for sources, not host data [rests_on CLAIM-1291; complements CLAIM-1226] (also: record-as-apparatus)
-- CLAIM-1261, Rejected (interpretive, thesis), 0 rest on it: The atlas as a manuscript of manuscripts [bears_on QUESTION-540] (also: record-as-apparatus)
+- CLAIM-1261, Rejected (interpretive, thesis, ADR-085), 0 rest on it: The atlas as a manuscript of manuscripts [bears_on QUESTION-540] (also: record-as-apparatus)
 - CLAIM-1273, Proposed (interpretive, thesis), 0 rest on it: Credit attaches where the contribution occurred [grounds THEORY-1758; complements CLAIM-1283] (also: records-of-inquiry)
 - CLAIM-1283, Proposed (interpretive, thesis), 0 rest on it: Publish the work, not the paper [rests_on CLAIM-178; uses TERM-175] (also: records-of-inquiry, record-as-apparatus)
 - CLAIM-1290, Proposed (demonstrated, thesis), 0 rest on it: Code citations resolve to the current version [complements CLAIM-1226] (also: record-as-apparatus)
 - CLAIM-1299, Proposed (interpretive, thesis), 0 rest on it: Attributions as reliable as the attributing step [rests_on CLAIM-1213] (also: records-of-inquiry, record-as-apparatus)
 - CLAIM-1304, Proposed (interpretive, thesis), 0 rest on it: Editorial tags as authored, versioned records [complements CLAIM-1344] (also: records-of-inquiry)
 - CLAIM-1306, Proposed (interpretive, thesis), 0 rest on it: Separate contributions need separate claims [rests_on CLAIM-1292; complements CLAIM-1224] (also: record-as-apparatus)
-- CLAIM-1312, Rejected (interpretive, thesis), 0 rest on it: The atlas as an account over accounts [bears_on QUESTION-540] (also: record-as-apparatus)
+- CLAIM-1312, Rejected (interpretive, thesis, ADR-085), 0 rest on it: The atlas as an account over accounts [bears_on QUESTION-540] (also: record-as-apparatus)
 - CLAIM-1314, Proposed (interpretive, thesis), 0 rest on it: Collaboration record grounds questioning [rests_on CLAIM-1213] (also: records-of-inquiry)
 - CLAIM-1321, Superseded (demonstrated, thesis), 0 rest on it: Only judgements need keeping as feed memory [rests_on CLAIM-1302; grounds THEORY-367; uses TERM-177; complements CLAIM-1344] (also: records-of-inquiry, record-as-apparatus)
 - CLAIM-1325, Proposed (interpretive, thesis), 0 rest on it: Sufficient views can be incomparable [rests_on CLAIM-1323; complements CLAIM-1292] (also: record-as-apparatus, will-organization)

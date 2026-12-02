@@ -1,0 +1,11 @@
+keep: CLAIM-1401 CLAIM-1379 CLAIM-1423 CLAIM-1493 CLAIM-1352 CASE-430 CLAIM-1432 CLAIM-1356 CLAIM-1382 QUESTION-462
+add gamed-evaluators: CLAIM-1401 CLAIM-1379 CLAIM-1382 | insight-and-delusion and sycophancy thread entries
+drop: CLAIM-1445 | a collaboration's purpose, not a life; alternative: keep and link complements CLAIM-1356
+link: CLAIM-1423 complements CLAIM-1356
+link: CLAIM-1493 complements CLAIM-1356
+link: CLAIM-1352 complements CLAIM-675
+link: CLAIM-1432 complements CLAIM-1356
+link: CLAIM-677 bears_on QUESTION-462
+link: CLAIM-1382 complements CLAIM-674 | if the owner agrees
+link: CLAIM-1445 complements CLAIM-1356 | alternative to its drop
+link: CLAIM-680 rests_on CLAIM-737 | gaps: once CLAIM-737 is held

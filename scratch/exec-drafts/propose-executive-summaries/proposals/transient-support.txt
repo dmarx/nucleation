@@ -1,0 +1,11 @@
+drop: CLAIM-669 | terms of access to a need that predates it
+drop: CLAIM-671 | normative claim about responsibility
+keep: CLAIM-1379 QUESTION-490 CASE-225 QUESTION-462 TERM-198 CLAIM-1305 CLAIM-1584 CLAIM-1591 CLAIM-670
+add gamed-evaluators: CLAIM-1379 | sycophancy thread's super-line
+topic sycophancy: CLAIM-1379 | a topic, not a line
+leave: QUESTION-406..436 | 21 replication questions (less 413 and 427): the line's evidence layer
+link: QUESTION-490 refines QUESTION-399
+link: CASE-225 bears_on QUESTION-398
+link: CLAIM-600 bears_on QUESTION-462
+link: CLAIM-1503 uses TERM-198 | cite it
+link: CLAIM-1305 complements CLAIM-1339
