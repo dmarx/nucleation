@@ -129,8 +129,8 @@ much of it is misfiled entries.
   members with none. On the tests it caught the loose members and those
   missing an edge. It missed off-topic members linked to the core, and
   coherent off-line clusters such as readiness's intelligence entries.
-  It also flagged some members that belong. Membership is decided by
-  reading.
+  It also flagged some members that belong. Membership is decided by the
+  summary's writer, who reads, as the next point says.
 - **An executive summary is written from the view and the entries.** It
   keeps [ADR-156](ADR-156.md)'s sections and voice, and adds a section, "Black sheep".
   Each member that does not belong to the line's story gets what it is,
@@ -140,9 +140,23 @@ much of it is misfiled entries.
   - merge or retire it;
   - leave it, with a reason.
 
-  The proposals are filed as changes in the summary's pull request:
-  `line` edits and relations on Proposed entries. Changes to held
-  entries wait on the owner.
+  **The writer goes through every member the view lists, not only the
+  flagged ones.** That is what the flags cannot do, since they miss
+  off-topic members linked to the core and coherent off-line clusters.
+  The view gives one line per member, with standing, relations and other
+  lines, and the writer reads a statement or body where that line is not
+  enough. On readiness's 155 members, a full pass took about forty
+  statements and a dozen bodies. The summary's experiment notes, or its
+  pull request, say that every member was gone through. A black-sheep
+  section built from the flags alone is the counterfeit this rule
+  excludes (DP-004).
+
+  **The calls are proposals, reviewed in the summary's pull request.** Two
+  writers could judge a member's place differently, so each call is made
+  visible before it changes anything. The proposals are filed as changes
+  in that pull request: `line` edits and relations on Proposed entries.
+  The owner sees each one there, and changes to held entries wait on the
+  owner.
 - **A line no longer needs a synthesis.** An EXEC need not summarize a
   SYNTHESIS. Where a summary rests on a reading the relations do not
   carry, the reading goes in one of two places:
