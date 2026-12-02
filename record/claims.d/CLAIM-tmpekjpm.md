@@ -1,0 +1,99 @@
+---
+status: Proposed
+title: 'Automation can transfer execution without transferring judgment'
+statement: >-
+  An agent who automates a task can transfer its execution without
+  transferring the judgment needed to intervene when the automation meets
+  conditions it was not built for, since the operating procedure can be
+  kept while the understanding behind it is not, and since routine
+  operation, now automated, no longer exercises the capacities kept for
+  the rare case; so the organization becomes less dependent on people in
+  normal operation and can become more vulnerable in abnormal operation,
+  and making oneself unnecessary under ordinary conditions is not making
+  the service robust to one's absence
+version: 1
+role: thesis
+warrant: interpretive
+defeated_if: >-
+  A showing that the judgment needed for abnormal conditions is fully
+  carried by the operating procedure, or is kept up by the routine
+  supervision of an automated process, so that transferring execution
+  transfers it; or evidence that automated operations are no more
+  vulnerable in abnormal conditions than the manual operations they
+  replaced, other things matched.
+tags:
+- philosophy-of-technology
+- learning-and-conditioning
+- software-engineering
+date: '2026-12-02'
+line:
+- readiness
+- transient-support
+rests_on:
+- CLAIM-558
+grounds:
+- THEORY-1551
+uses:
+- TERM-tmpp0chc
+- TERM-tmp038mh
+summary: >-
+  A12 §12 of the exchange "Philosophical Discourse on Care Transfer"
+  (ChatGPT, 2026-12-02), "Lisanne Bainbridge: the ironies of automation",
+  on the owner's U7, and A's candidate "Automation can transfer execution
+  without transferring judgment" (A12 §20). A says the record "already
+  registers" Bainbridge's paper, LIT-2225; it is Unfetched, never read
+  here, and the ironies reach the record through Ahn's secondary reading,
+  THEORY-1551, which this grounds on. The wording is A's (ChatGPT, at A12
+  of the exchange "Philosophical Discourse on Care Transfer"); adopting it
+  is the owner's call.
+---
+<!-- inactive-ok-file: THEORY-1551 LIT-2225 SYNTHESIS-010 — Proposed reading, Unfetched work and Superseded synthesis cited for provenance -->
+
+# CLAIM-tmpekjpm: Automation can transfer execution without transferring judgment
+
+## The claim (A12 §12)
+
+Bainbridge's observation as A gives it: automating ordinary operation "can
+leave human operators responsible for exceptional circumstances, even
+though automation has reduced the opportunities through which they
+maintain the skills necessary to manage those circumstances. The human is
+removed from routine operation but retained as a fallback for difficult
+situations."
+
+A's application: "When an engineer automates a task, they might preserve
+the operating procedure while failing to preserve the understanding needed
+to intervene when the automation encounters novel conditions. In that
+case, they have successfully transferred execution but inadequately
+transferred judgment. The organization becomes less dependent on human
+intervention during normal operation while potentially becoming more
+vulnerable during abnormal operation." In bold: "**Making oneself
+unnecessary under ordinary conditions is not equivalent to making the
+service robust to one's absence.**"
+
+A12 §10 lists what an automation embodies, "a history of judgments" about
+relevance, equivalence, exceptions, priorities, acceptable failure and
+"When the established procedure should be interrupted"; "If those
+judgments become inaccessible, the technical artifact can continue
+functioning while its human collaborators become alienated from its
+genesis and rationale."
+
+## Premises
+
+- CLAIM-558 (Active): a capability that operation seldom calls on is kept
+  by practice outside operation, not by operation. Once routine operation
+  is automated, operation calls on the operator's judgment only at
+  failures, so the capability decays unless practised.
+- THEORY-1551 (Proposed): automation "takes the routine work and leaves the
+  operator the atypical cases, recalls the operator at its failure, when
+  the system is least predictable". It is a reading of LIT-2222, not of
+  Bainbridge's own text: LIT-2225 is Unfetched, and SYNTHESIS-010 notes
+  that "Bainbridge's own text ... was not reached".
+
+## What it adds, and its gap
+
+The record holds the operator's skill decay. What this adds is the
+transfer framing: what an agent hands on in automating is two things,
+execution and judgment, and the first can go without the second. The step
+from an operator's skill to "transferred judgment", the rationale of
+A12 §10 that a successor would need, is A's and is not derived; it is
+where justificatory stewardship (TERM-tmpp0chc) meets the ironies.

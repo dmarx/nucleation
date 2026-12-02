@@ -25,6 +25,8 @@ summary: >-
   model cannot weigh net empowerment ([CLAIM-1456](../claims.d/CLAIM-1456.md)), and reinvestment
   answers for capacity, not dependency ([CLAIM-1377](../claims.d/CLAIM-1377.md)).
 ---
+<!-- inactive-ok-file: CLAIM-tmpap8r1 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1364 CLAIM-1456 TERM-180 QUESTION-526 — Proposed or Open; cited in the note of 2026-12-02 -->
 
 <!-- inactive-ok-file: CLAIM-603 CLAIM-690 CLAIM-684 — Proposed; the held claims the question tests -->
 <!-- inactive-ok-file: CLAIM-1364 CLAIM-1456 CLAIM-1377 TERM-180 — filed from the same exchange, Proposed -->
@@ -80,3 +82,42 @@ cases, not the model.
 productive specialization, and [CLAIM-684](../claims.d/CLAIM-684.md)'s rising burden is one partial
 candidate. An answer here would be a case of that standard applied to
 capabilities.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §11, A14 §V and A15 §VIII
+
+This is the owner's question. A12 §11, on the owner's U7, quotes it in
+full and calls it "One of the most directly relevant findings from my
+review", without saying it is the owner's, and says it "remains Open". It
+does not mention CLAIM-1364, which answers it in part.
+
+A12 §11 and A15 §VIII give a partial answer, A's, which sharpens
+CLAIM-1364 and CLAIM-1456 by asking which capacities are lost. A12: "The
+loss of a particular unaided capacity may be a constitutive part of a
+higher-order capability", so the account "cannot be an ethics of
+preserving all existing human labor or competence"; "The critical
+question is which skills are important for exercising meaningful control
+over the new arrangement", with TERM-180's productive and constitutional
+capabilities. A15 §VIII: "It is not necessarily problematic for a person
+to lose the unaided ability to perform a task that a reliable
+technological infrastructure now performs. It becomes particularly
+concerning when the lost capabilities are those upon which their ability
+to evaluate, contest, redirect, or leave that infrastructure depends." So
+the line between technological history and the pathology is drawn by
+whether governing capabilities are lost, beside CLAIM-1364's reciprocity
+and control of terms; the governing-capacity premise is CLAIM-673 and
+CLAIM-tmpap8r1. The historical part of the question, whether past
+technologies in fact kept those capabilities, is not addressed.
+
+A14 §V misapplies the question: it offers "Matched operational
+performance, different repairability" (two manufacturers, one keeping
+independent repair pathways, one monopolizing them while repairing
+equally well) as "a separating case for QUESTION-526 and QUESTION-551". The
+case holds the users' unaided competence and realized service equal and
+varies only who controls the alternatives; it bears on QUESTION-526 and
+on non-domination, but separates nothing this question asks, which is
+whether a fall in unaided competence alongside a rise in what people can
+do is disempowerment.
+
+No change to this question's status is proposed; whether these move it
+toward Answered is the owner's call. The note is the assistant's (Claude,
+in this session), reporting A's (ChatGPT's) text.

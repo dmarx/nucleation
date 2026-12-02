@@ -120,3 +120,29 @@ use it. The two futures illustrate; they do not argue.
 ## Note of 2026-11-18: what holds it back
 
 The body carries the limit that time under necessity puts on what a person can viably reach, by [CLAIM-352](CLAIM-352.md), and that productivity gains taken wholly as output leave it unchanged; it gives no mechanism for the title's "or smaller", which is A's assertion. A mechanism, such as intensified or less predictable hours, or a narrowing of the clause to "unchanged", is what is missing.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §8
+
+A12 §8, on the owner's U7, makes this claim's point through Gorz and Weeks
+without citing it: "The question of how the gains should be allocated
+cannot be answered by the fact of increased productivity itself." It lists
+the destinations of "the automation dividend": "Additional organizational
+output", "Developing new worker capabilities", "Reduced working hours",
+"Increased compensation", "Improved service affordability", "Greater
+reserves and resilience", "All are possible uses of the same underlying
+productive gain." And: "If automation continuously reduces the labor
+necessary for an undertaking, but the people performing that labor are
+continuously assigned additional obligations, their freedom from labor has
+not necessarily increased. They may simply have become capable of
+satisfying more demanding production requirements."
+
+Bearing: corroborates the claim's "unchanged" clause, A's voice, from an
+automation setting the claim did not name (SRE's "automate this year's job
+away", A12 §3). It does not supply the mechanism for "or smaller" that the
+note of 2026-11-18 asks for: reassigned obligations leave freedom
+"not necessarily increased", which is the unchanged case. The list of
+destinations is the alternatives to taking the gain "wholly as output".
+A's candidate "Labor-saving is not emancipation unless its benefits
+become available to those affected" (A12 §20) is held here and was not
+filed. No change proposed. The note is the assistant's (Claude, in this
+session), reporting A's (ChatGPT's) text.

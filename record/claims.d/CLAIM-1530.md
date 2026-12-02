@@ -48,6 +48,7 @@ summary: >-
   held no claim that cheap generation shifts the work of assurance
   downstream. The claim is the owner's; the filing's wording.
 ---
+<!-- inactive-ok-file: CLAIM-1528 — Proposed; cited in the note of 2026-12-02 -->
 
 <!-- inactive-ok-file: CLAIM-1405 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
 <!-- inactive-ok-file: CLAIM-1539 CLAIM-1542 CLAIM-730 CLAIM-1524 — Proposed; cited in the note of 2026-12-02 -->
@@ -127,3 +128,29 @@ The generalization is A's (ChatGPT, at A34 of the exchange "Propose
 Executive Summaries") and is not filed as a claim. It would rest on this
 claim and on [CLAIM-730](CLAIM-730.md). Filing it is the owner's call. The note's wording
 is the assistant's (Claude, in this session).
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §14
+
+A12 §14, on the owner's U7, cites this claim ("your observation", rightly:
+it is the owner's) with CLAIM-1528, and states the displacement in terms
+of the exchange's duty of justification: "The producer has potentially
+made their own investigative labor unnecessary without making the
+investigation itself unnecessary." Submitting a contribution "often
+presupposes that the producer has investigated the problem, understood the
+proposed solution, checked it against relevant conditions, and acquired
+some ability to answer questions about it", and "When production is
+automated, those expectations may remain institutionally operative even
+though the process that previously fulfilled them has changed." Hence
+automation "must also be evaluated through whether it preserves the
+assurance relationships upon which subsequent collaborators depend."
+
+Bearing: an extension, A's. It ties this claim to justificatory
+stewardship (TERM-tmpp0chc): the producer's assurance is the justification
+owed to the successor, here the reviewer, as in CLAIM-tmpqbucw's handover.
+A also cites a 2025 CHI study of knowledge workers shifting toward
+verification, and says rightly that "Its evidence is self-reported rather
+than proof of long-term skill decay"; the work is registered separately.
+A's conjecture that the best automation targets "reducing the burden of
+establishing justified trust" is LEAD-tmpa44ce, which advances this claim.
+No change proposed. The note is the assistant's (Claude, in this session),
+reporting A's (ChatGPT's) text.
