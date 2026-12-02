@@ -39,12 +39,12 @@ bears_on:
 summary: >-
   A83 §18 of the exchange "Branch · Branch · Propose Executive Summaries"
   (ChatGPT, 2026-11-30 to 2026-12-01), which A calls "the strongest new
-  synthesis: alignment beyond the lifetime of a model". CLAIM-tmp0w4g2
+  synthesis: alignment beyond the lifetime of a model". [CLAIM-tmp0w4g2](CLAIM-tmp0w4g2.md)
   holds that model and record can learn with the model fixed, and
-  CLAIM-1390 that alignment's functions can be distributed so that a model
+  [CLAIM-1390](CLAIM-1390.md) that alignment's functions can be distributed so that a model
   is not their sole locus; neither says that what is retained survives the
-  model's replacement, which LEAD-227 and LEAD-316 only design tests for.
-  CASE-348's finding that a record carried nothing to an improver that does
+  model's replacement, which [LEAD-227](../leads.d/LEAD-227.md) and [LEAD-316](../leads.d/LEAD-316.md) only design tests for.
+  [CASE-348](../cases.d/CASE-348.md)'s finding that a record carried nothing to an improver that does
   not read it narrows the claim's last clause. The wording is A's (ChatGPT,
   at A83 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
@@ -77,8 +77,8 @@ reconstruction from the beginning."
 
 ## What it adds to its premises
 
-ADR-075's test for a claim whose premises are claims. CLAIM-tmp0w4g2
-holds the model fixed and varies the record; CLAIM-1390 distributes the
+[ADR-075](../decisions.d/ADR-075.md)'s test for a claim whose premises are claims. [CLAIM-tmp0w4g2](CLAIM-tmp0w4g2.md)
+holds the model fixed and varies the record; [CLAIM-1390](CLAIM-1390.md) distributes the
 functions but says nothing about time. This claim varies the model and
 holds the organization, and says some of what was acquired survives the
 swap. That is a further empirical possibility, not a consequence: a
@@ -86,10 +86,10 @@ record could store work that only the model that wrote it can use.
 
 ## The condition the record already holds
 
-CASE-348, the improver run, found that a later improver's gain "lay in its
+[CASE-348](../cases.d/CASE-348.md), the improver run, found that a later improver's gain "lay in its
 settings (more candidates, reading its record); the record alone, handed
 to an improver that does not read it, carried nothing" (its summary;
-CLAIM-928 states the finding). So
+[CLAIM-928](CLAIM-928.md) states the finding). So
 inheritance is not a property of the record alone: a successor inherits
 only through procedures that take the retained work up. The claim's last
 clause says so, and its defeater counts a successor given the record but
@@ -105,4 +105,4 @@ no way of using it as a test of the record, not of the claim.
   transfer".
 - That the retained work is governed legitimately. A asks that it remain
   "subject to their legitimate governance"; who governs it is
-  CLAIM-1390's limit, not settled here.
+  [CLAIM-1390](CLAIM-1390.md)'s limit, not settled here.

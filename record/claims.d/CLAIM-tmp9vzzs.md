@@ -117,13 +117,13 @@ question–answer game.
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.18.6
 
-**Accumulation is not monotone.** A67 §11.18.6, on ADR-084's withdrawal
+**Accumulation is not monotone.** A67 §11.18.6, on [ADR-084](../decisions.d/ADR-084.md)'s withdrawal
 of the admitted SYNTHESIS: "Development need not consist in continually
 adding representational categories. An acquired abstraction can prove
 unnecessary or misleading. The organization can improve its grammar by
 withdrawing it. … A monotonic increase in the number of schemes is not an
-independently adequate measure of intellectual development." CASE-300
-codes ADR-084 as a revision among the record's grammar changes, and its
+independently adequate measure of intellectual development." [CASE-300](../cases.d/CASE-300.md)
+codes [ADR-084](../decisions.d/ADR-084.md) as a revision among the record's grammar changes, and its
 tally includes four changes undone within days; no claim had said that
 development includes withdrawal.
 
@@ -131,9 +131,9 @@ This bears on the owner's "development is the accumulation of
 constraints": what accumulates need not grow in count. A constraint can
 be removed, or two merged, while the organization keeps what they were
 for, and A67 §11.18.7 says the work filed under the withdrawn form
-"remains available". CLAIM-778 already says, for one entry, "Not that
+"remains available". [CLAIM-778](CLAIM-778.md) already says, for one entry, "Not that
 narrowing is monotone. Correction and supersession reopen the degrees of
-freedom, but on a new entry"; ADR-084 is the same at the level of the
+freedom, but on a new entry"; [ADR-084](../decisions.d/ADR-084.md) is the same at the level of the
 grammar, and so of the organization this claim describes. Read this claim's "accumulation" as the history of
 constraints taken on and given up, not as their number.
 

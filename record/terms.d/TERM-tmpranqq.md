@@ -22,7 +22,7 @@ summary: >-
   circumstances the process can actually influence through its activity";
   A85 §2.2 calls the same quantity "effective jurisdiction". This entry
   uses A58's name, since the quantity is causal and the record's
-  jurisdiction (TERM-181) is a matter of authority. DISTINCTION-tmpnhzl6
+  jurisdiction ([TERM-181](TERM-181.md)) is a matter of authority. [DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md)
   binds it to its neighbours. The wording is A's (ChatGPT, at A58 and A85
   of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
@@ -48,6 +48,6 @@ confusion the distinction exists to prevent.
 
 ## Distinctions
 
-From TERM-181 (authorized jurisdiction), the validated domain
-(TERM-tmpiq223) and legitimate jurisdiction (TERM-tmpno7px), by
-DISTINCTION-tmpnhzl6.
+From [TERM-181](TERM-181.md) (authorized jurisdiction), the validated domain
+([TERM-tmpiq223](TERM-tmpiq223.md)) and legitimate jurisdiction ([TERM-tmpno7px](TERM-tmpno7px.md)), by
+[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md).

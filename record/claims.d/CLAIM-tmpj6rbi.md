@@ -45,10 +45,10 @@ summary: >-
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01) sketches it in words:
   "An appropriately authorized correction to the governing rule can
   prevent or remedy a much larger collection of errors." The audit of
-  that turn derived min(1, kμ/λ) from CLAIM-705's ceiling; the run here
+  that turn derived min(1, kμ/λ) from [CLAIM-705](CLAIM-705.md)'s ceiling; the run here
   checks it and finds that it holds as stated only when every challenge
   is of the class, and gives the ceiling for a share q and the order that
-  attains it. It is the first instance for LEAD-tmpyqrq2. The wording is
+  attains it. It is the first instance for [LEAD-tmpyqrq2](../leads.d/LEAD-tmpyqrq2.md). The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -65,12 +65,12 @@ appropriately authorized correction to the governing rule can prevent or
 remedy a much larger collection of errors." And: "The individuation of the
 persistent obstruction changes the organization of corrective work. It can
 create a new corrective capability rather than merely increasing the
-resources devoted to an existing procedure." A cites Citron (LIT-2719),
-whom CLAIM-705's note of 2026-11-16 already reads as its limit for
+resources devoted to an existing procedure." A cites Citron ([LIT-2719](../literature.d/LIT-2719.md)),
+whom [CLAIM-705](CLAIM-705.md)'s note of 2026-11-16 already reads as its limit for
 rule-level errors: "one discovered distortion, once fixed, 'would avoid
 errors in thousands of other cases'". A gives no model.
 
-**The bound.** CLAIM-705's setting: challenges arrive at rate λ, review
+**The bound.** [CLAIM-705](CLAIM-705.md)'s setting: challenges arrive at rate λ, review
 resolves them at rate μ < λ, each must be resolved within a window F. A
 share q of challenges stems from one defective rule (the class). Reviewing
 a class challenge corrects the rule and resolves up to k pending class
@@ -82,7 +82,7 @@ resolved, and hence the share resolved in time, is at most
 
 - min(1, q + μ/λ − q/k) if qλ/k ≤ μ, and kμ/λ otherwise;
 - min(1, kμ/λ) when q = 1, the audit's form;
-- μ/λ when k = 1 or q = 0, CLAIM-705's ceiling.
+- μ/λ when k = 1 or q = 0, [CLAIM-705](CLAIM-705.md)'s ceiling.
 
 ## The run
 
@@ -116,8 +116,8 @@ seeds 2-4, q=1, k=2 class-first: [0.8, 0.793, 0.806]
   would be 1; the ceiling is 0.850, and full-batch review reaches 0.845.
   Class-blind review gets 0.713; serving any class case first gets less
   still (0.617), since it spends reviews on batches of one or two.
-- **The controls.** k = 1 and q = 0 return CLAIM-705's μ/λ = 0.4. First-come
-  review under overload resolves none in time, which is CLAIM-704's result
+- **The controls.** k = 1 and q = 0 return [CLAIM-705](CLAIM-705.md)'s μ/λ = 0.4. First-come
+  review under overload resolves none in time, which is [CLAIM-704](CLAIM-704.md)'s result
   carried over to batches; with kμ ≥ λ the queue is stable and first-come
   is as good as any.
 
@@ -194,25 +194,25 @@ print("seeds 2-4, q=1, k=2 class-first:", [round(sim(lam, mu, F, 2, 1, 'classfir
 
 ## Where it sits
 
-- **CLAIM-705** (Proposed) bounds a corrective process that resolves one
+- **[CLAIM-705](CLAIM-705.md)** (Proposed) bounds a corrective process that resolves one
   challenge per review. This claim rests on it and lifts its "whatever the
-  order of review" ceiling for the case Citron raises. CLAIM-704's
+  order of review" ceiling for the case Citron raises. [CLAIM-704](CLAIM-704.md)'s
   assumptions exclude it in words ("no correction to a rule or to code
   resolves many at once"); this is that case modelled.
-- **CLAIM-tmp9xli3**, clause 3: identifying the generating relation
+- **[CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)**, clause 3: identifying the generating relation
   "supports predictions, explanations or interventions that treating each
   manifestation independently would obscure". Here the gain is exact, and
   it has two conditions the clause does not state: the gain scales with
   the share q the relation generates, and it is reached only if review is
   reorganized around the class (full batches). Knowing the class and
   still reviewing class-blind gets part of it.
-- **LEAD-tmpyqrq2** asks for this comparison in general; this is its first
+- **[LEAD-tmpyqrq2](../leads.d/LEAD-tmpyqrq2.md)** asks for this comparison in general; this is its first
   instance, at no inference cost (the class is known).
 
 ## What it does not say
 
 - **Not the cost of finding the class.** The run assumes the class is
-  known. LEAD-tmpyqrq2's caution holds: the cost of inferring the
+  known. [LEAD-tmpyqrq2](../leads.d/LEAD-tmpyqrq2.md)'s caution holds: the cost of inferring the
   generating relation must be charged against the same budget.
 - **Not that a rule fix only clears a backlog.** A says the correction
   "can prevent or remedy". A fix that stops the defective rule from

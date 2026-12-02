@@ -213,13 +213,13 @@ inheritance design": inherited subject-level knowledge R crossed with
 inherited organizational work M, giving neither, knowledge only,
 organization only and both. That is this case's inheritance arms, which
 A69 does not cite there (it cites this case for the artifact × improver
-comparison, §12.19.2), and CASE-348 has run them in reduced form. What
+comparison, §12.19.2), and [CASE-348](CASE-348.md) has run them in reduced form. What
 A69 adds are design extensions:
 
 - §12.15.3: "Removing all subject-level knowledge while retaining every
   organizational feature may not be possible without ambiguity. The
   experiment must declare which information belongs to each inheritance
-  treatment." CASE-348's arms are clean only because its organization is
+  treatment." [CASE-348](CASE-348.md)'s arms are clean only because its organization is
   five settings and its knowledge a log of moves.
 - §12.15.4: "Retaining conclusions is not the same as retaining
   correctability": change "a previously important premise" and test
@@ -234,6 +234,6 @@ A69 adds are design extensions:
 
 The first three fit this case's damage arm, whose "reconstruction" lesion
 (new agents inherit obsolete instructions) is the nearest. The fourth adds a
-factor this case lacks, and it is filed as LEAD-tmpw557e with A81 §12's
+factor this case lacks, and it is filed as [LEAD-tmpw557e](../leads.d/LEAD-tmpw557e.md) with A81 §12's
 two-by-two of model and organization. Adding the others waits on the owner.
 The note is the assistant's (Claude, in this session), the quotations A's.

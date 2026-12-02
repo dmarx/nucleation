@@ -47,23 +47,22 @@ uses:
 - TERM-085
 summary: >-
   A75 §1.3 of the exchange "Branch · Branch · Propose Executive
-  Summaries" (ChatGPT, 2026-11-30 to 2026-12-01): from CLAIM-557's two
+  Summaries" (ChatGPT, 2026-11-30 to 2026-12-01): from [CLAIM-557](CLAIM-557.md)'s two
   budgets, "An intelligent service can become increasingly legible to its
   consumer while becoming less correctable", calling the result "a formal
   precursor to the later distinction between legibility and
-  correctability in CLAIM-523". A does not say how the two meet; the
-  reading of CLAIM-523's terms into the model and the derivation are the
+  correctability in [CLAIM-523](CLAIM-523.md)". A does not say how the two meet; the
+  reading of [CLAIM-523](CLAIM-523.md)'s terms into the model and the derivation are the
   assistant's, scoped to the model. The wording is A's (ChatGPT, at A75 of
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1225 — Proposed; the held neighbour on separating authority to observe from authority to act -->
 
 # CLAIM-tmp3m05m: A service can become more legible while becoming less correctable
 
 ## The claim
 
-A75 §1.3, after CLAIM-557 ("Increasing the observing budget can refine the
+A75 §1.3, after [CLAIM-557](CLAIM-557.md) ("Increasing the observing budget can refine the
 first equivalence. Increasing the acting budget can coarsen the second
 equivalence"): "An intelligent service can become increasingly legible to
 its consumer while becoming less correctable. Its memory can preserve
@@ -76,7 +75,7 @@ obstructions."
 
 ## The derivation
 
-Fix CLAIM-557's configurations, observing budget o with indistinguishability
+Fix [CLAIM-557](CLAIM-557.md)'s configurations, observing budget o with indistinguishability
 ~_o, acting budget a with mutual reachability ≈_a. Let F be the
 configurations that meet a norm and x a present configuration outside F.
 
@@ -85,12 +84,12 @@ configurations that meet a norm and x a present configuration outside F.
 - **Correctable at a**: some fitting configuration is reachable from x,
   [x]_a ∩ F ≠ ∅.
 
-As o grows, [x]_o only shrinks (CLAIM-574, under nested probes), so
+As o grows, [x]_o only shrinks ([CLAIM-574](CLAIM-574.md), under nested probes), so
 legibility is gained and never lost. As a grows, [x]_a only grows
-(CLAIM-581, under peak costs and reversible moves), so correctability is
+([CLAIM-581](CLAIM-581.md), under peak costs and reversible moves), so correctability is
 gained and never lost. Hence the set of discrepancies legible and not
 correctable is monotone up in o and down in a. Moving o up and a down at
-once, as CLAIM-557 notes CLAIM-577's spend-matching rule does to a while o
+once, as [CLAIM-557](CLAIM-557.md) notes [CLAIM-577](CLAIM-577.md)'s spend-matching rule does to a while o
 is untouched, moves the organization from correctable-and-illegible
 toward legible-and-uncorrectable.
 
@@ -122,21 +121,21 @@ across the grid.
 
 ## What it adds
 
-CLAIM-523 holds that legibility and correctability can fail separately.
-CLAIM-557 holds that the two budgets can move separately. Neither says
+[CLAIM-523](CLAIM-523.md) holds that legibility and correctability can fail separately.
+[CLAIM-557](CLAIM-557.md) holds that the two budgets can move separately. Neither says
 that the budgets index those two achievements, so that one can rise while
-the other falls with nothing in the first to warn of the second. CLAIM-462
+the other falls with nothing in the first to warn of the second. [CLAIM-462](CLAIM-462.md)
 says effectiveness is no evidence of correctability; this says legibility
 is not either.
 
 ## What it does not say
 
 - Not that it holds of a service's governance outside the model. Reading
-  TERM-064's legibility as distinguishability and TERM-085's
-  correctability as reachability drops what TERM-085 includes besides
+  [TERM-064](../terms.d/TERM-064.md)'s legibility as distinguishability and [TERM-085](../terms.d/TERM-085.md)'s
+  correctability as reachability drops what [TERM-085](../terms.d/TERM-085.md) includes besides
   reaching: finding, authorizing and coordinating a plan, and the deadline.
   Carrying the result to an organization's governance is an analogy, and
   the claim is scoped to the model.
 - Not that a recognized discrepancy is a normatively relevant one:
-  CLAIM-523 says none of the three achievements establishes that the
+  [CLAIM-523](CLAIM-523.md) says none of the three achievements establishes that the
   demand is justified.

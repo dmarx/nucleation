@@ -35,16 +35,16 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30):
   "A previously appropriate grammar Gₜ can become inadequate for Dₜ₊₁."
   The construction, the run, the controls and the migration bottleneck
-  (CLAIM-571's B*) are the assistant's (Claude, in this session);
+  ([CLAIM-571](../claims.d/CLAIM-571.md)'s B*) are the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpyignp ARG-tmp19ven — Proposed; the thesis this illustrates and the route whose critical question 2 it answers in part -->
+<!-- inactive-ok-file: ARG-tmp19ven — Proposed; the thesis this illustrates and the route whose critical question 2 it answers in part -->
 
 # CASE-tmp0z8c6: A schema adequate for a user's requirements fails when they change, and keeping service while migrating needs a class of slack
 
 ## The case
 
-CASE-tmplu4io's two users, read as one user at two times. At t₁ the user
+[CASE-tmplu4io](CASE-tmplu4io.md)'s two users, read as one user at two times. At t₁ the user
 accepts x at A and B and y at C and D; at t₂, x at A and C and y at B and
 D. A62 §9.21.5: "The resulting relationship can develop new demands:
 Dₜ₊₁ = Ψ(Dₜ,Oₜ₊₁). The requirements of the memory grammar can consequently
@@ -54,7 +54,7 @@ Dₜ₊₁." A62 stipulates Ψ; so does this case.
 A migration moves one history at a time to another class or a class of
 its own. Keeping service means every intermediate schema is adequate for
 the t₁ or the t₂ profile. Its cost is the peak class count along the
-path, minimized over paths: CLAIM-571's bottleneck B*, with classes as the
+path, minimized over paths: [CLAIM-571](../claims.d/CLAIM-571.md)'s bottleneck B*, with classes as the
 held resource.
 
 ## The run
@@ -73,7 +73,7 @@ partitions of {A, B, C, D}, the bottleneck by a minimax Dijkstra search.
 
 ## What it can show
 
-- **ARG-tmp19ven's critical question 2, as a construction.** "A schema
+- **[ARG-tmp19ven](../arguments.d/ARG-tmp19ven.md)'s critical question 2, as a construction.** "A schema
   adequate at time t can fail at t′ ... only when the acceptable sets change
   in ways that split a class the schema merges." The case shows both
   sides: the change to t₂ splits AB and breaks S₁; the control's change
@@ -81,13 +81,13 @@ partitions of {A, B, C, D}, the bottleneck by a minimax Dijkstra search.
 - **Repair is regrouping, not refining.** Under the two-class budget,
   whenever S₁ fails, every two-class schema that works crosses it. A
   schema that can only add distinctions cannot follow the change within
-  its budget. This is the memory-side counterpart of CLAIM-387's crossing
+  its budget. This is the memory-side counterpart of [CLAIM-387](../claims.d/CLAIM-387.md)'s crossing
   optima, reached by changed requirements rather than a changed
   trade-off.
 - **Migration needs slack.** Keeping service while regrouping takes a
-  third class at the peak: reconfiguration slack (TERM-106) of one class
+  third class at the peak: reconfiguration slack ([TERM-106](../terms.d/TERM-106.md)) of one class
   above what either schema needs. An organization cut to two classes
-  (CLAIM-679) can hold either schema and cannot move between them without
+  ([CLAIM-679](../claims.d/CLAIM-679.md)) can hold either schema and cannot move between them without
   a period of inadequate service.
 
 Given its standing it cannot show that requirements change this way, or

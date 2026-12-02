@@ -39,9 +39,9 @@ bears_on:
 summary: >-
   A48 §2.5.2 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), with A46 §1.3, from the
-  manuscript sketch. CLAIM-1520 holds that a product is also a question put
+  manuscript sketch. [CLAIM-1520](CLAIM-1520.md) holds that a product is also a question put
   to its consumers; this is the other direction, the producer's
-  contribution to the consumer's specification. CLAIM-tmpsh027 holds the
+  contribution to the consumer's specification. [CLAIM-tmpsh027](CLAIM-tmpsh027.md) holds the
   adverse twin, specification capture. Outline item F1 of the work
   organizational-origins-of-misalignment. The wording is A's (ChatGPT, at
   A48 of the exchange "Branch · Branch · Propose Executive Summaries");
@@ -73,10 +73,10 @@ indispensable to its adequacy."
 
 ## What it rests on
 
-- CLAIM-470: inquiry is a form of specification, and an inquiry can revise
+- [CLAIM-470](CLAIM-470.md): inquiry is a form of specification, and an inquiry can revise
   what an answer could be. A request is a specification, so helping to
   revise it is taking part in the consumer's inquiry.
-- CLAIM-1520: production and consumption specify each other. That entry
+- [CLAIM-1520](CLAIM-1520.md): production and consumption specify each other. That entry
   has the product as a question put to the consumer; this one has the
   producer's work on the consumer's specification.
 
@@ -84,7 +84,7 @@ indispensable to its adequacy."
 
 - A48 §2.5.2: "The distinction does not confer unrestricted authority upon
   the producer to determine what the consumer ought to want." Whose
-  authority governs the producer's part in specifying is CLAIM-tmpsh027's
+  authority governs the producer's part in specifying is [CLAIM-tmpsh027](CLAIM-tmpsh027.md)'s
   question: capture and developmental assistance "differ not in whether
   influence occurs but in the warrant and governance of the producer's
   influence".

@@ -46,8 +46,8 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30 to
   2026-12-01): "Governance itself can become an enabling constraint", with
   A64's Proposition 10.4. A64's construction assumes the costs add; the
-  composition rule is declared here as CLAIM-1115 requires, and that
-  clause and the limit from CLAIM-582 are the assistant's. The wording is
+  composition rule is declared here as [CLAIM-1115](CLAIM-1115.md) requires, and that
+  clause and the limit from [CLAIM-582](CLAIM-582.md) are the assistant's. The wording is
   A's (ChatGPT, at A71 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -89,7 +89,7 @@ assurance or bypassing legitimate authority does not establish this form of
 improvement."
 
 The construction assumes that the two costs add against one budget. That is
-a composition rule, and CLAIM-1115 shows that without a declared one the
+a composition rule, and [CLAIM-1115](CLAIM-1115.md) shows that without a declared one the
 separate costs do not fix what can be done together. The claim is stated
 relative to a declared rule. Under addition the arithmetic is immediate.
 Under another rule (governance run in parallel on a separate budget, or a
@@ -105,21 +105,21 @@ the organization of oversight. It has not necessarily removed oversight."
 
 ## How it sits with the record
 
-- CLAIM-761 (Active): a stabilized constraint is stored work that changes
+- [CLAIM-761](CLAIM-761.md) (Active): a stabilized constraint is stored work that changes
   what is realizable within a fixed per-task budget. This claim is
-  CLAIM-761 applied to the work of governing, and it adds the normative
+  [CLAIM-761](CLAIM-761.md) applied to the work of governing, and it adds the normative
   step: what becomes realizable is a delegation that was inappropriate,
   and is now appropriate because its requirements are still met. A64
-  §10.24.5 carries CLAIM-761's conditions over: the mechanism costs work
+  §10.24.5 carries [CLAIM-761](CLAIM-761.md)'s conditions over: the mechanism costs work
   to acquire and keep, can become obsolete, and can create dependencies.
-- CLAIM-1524: evaluation is itself costly. That is why g is not zero, and
+- [CLAIM-1524](CLAIM-1524.md): evaluation is itself costly. That is why g is not zero, and
   why assurance can be what blocks delegation.
-- CLAIM-711: standing constraints set slowly and enforced fast keep a
+- [CLAIM-711](CLAIM-711.md): standing constraints set slowly and enforced fast keep a
   process interruptible without friction; A56 §6.13.3's enforced boundary
   is one.
-- CLAIM-1449 is the record's own empirical instance, as a hypothesis:
+- [CLAIM-1449](CLAIM-1449.md) is the record's own empirical instance, as a hypothesis:
   delegating a record's upkeep can widen its owner's governance.
-- CLAIM-582 (Active) is the limit. Under a fixed dynamical model an added
+- [CLAIM-582](CLAIM-582.md) (Active) is the limit. Under a fixed dynamical model an added
   hard constraint cannot enlarge what is reachable. This claim does not
   contradict it: the delegation becomes available because the mechanism
   lowers a cost, which changes the dynamics, not because a constraint was

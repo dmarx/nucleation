@@ -43,8 +43,8 @@ summary: >-
   A79 §13.3 of the exchange "Branch · Branch · Propose Executive Summaries"
   (ChatGPT, 2026-11-30 to 2026-12-01), "The feedback problem": displaced
   corrective work erodes reporting, ordinary evaluation improves, and
-  governance worsens. It joins CLAIM-1558 (displaced burdens deplete
-  self-correction) to CLAIM-1544 (a count of reports cannot tell fewer
+  governance worsens. It joins [CLAIM-1558](CLAIM-1558.md) (displaced burdens deplete
+  self-correction) to [CLAIM-1544](CLAIM-1544.md) (a count of reports cannot tell fewer
   problems from less reporting). Neither cites the other. The join, and the
   closure of the loop, are stated here. The wording is A's (ChatGPT, at A79
   of the exchange "Branch · Branch · Propose Executive Summaries");
@@ -77,27 +77,27 @@ can accompany deterioration in the conditions of alignment."
 
 | Link | Held by | Standing |
 |---|---|---|
-| Displaced corrective work depletes the capacity of those who bear it | CLAIM-1558 | Proposed, interpretive |
-| Reports are R = pD, and R alone cannot separate a fall in p from a fall in D | CLAIM-1544 | Proposed, demonstrated |
-| Silence is evidence of none of nothing wrong, unreported and going well | CLAIM-1571 | Proposed, demonstrated |
+| Displaced corrective work depletes the capacity of those who bear it | [CLAIM-1558](CLAIM-1558.md) | Proposed, interpretive |
+| Reports are R = pD, and R alone cannot separate a fall in p from a fall in D | [CLAIM-1544](CLAIM-1544.md) | Proposed, demonstrated |
+| Silence is evidence of none of nothing wrong, unreported and going well | [CLAIM-1571](CLAIM-1571.md) | Proposed, demonstrated |
 | An organization that judges itself by R reads a fall in p as success, and the regime persists | this claim | asserted |
 
-The first link supplies the cause of a fall in p that CLAIM-1544 leaves
-open. CLAIM-1544 explains why the fall is misread. Neither entry has the
+The first link supplies the cause of a fall in p that [CLAIM-1544](CLAIM-1544.md) leaves
+open. [CLAIM-1544](CLAIM-1544.md) explains why the fall is misread. Neither entry has the
 other half.
 
 The last link closes the loop. The misreading takes away the reason to
 change the regime that displaces the burden.
 
-## How it differs from CLAIM-619
+## How it differs from [CLAIM-619](CLAIM-619.md)
 
-CLAIM-619 ("Suppressed challenge reads as success") has an organization
+[CLAIM-619](CLAIM-619.md) ("Suppressed challenge reads as success") has an organization
 disposed to answer a credible challenge by restricting the challenger. Here
 no one restricts anyone. The reporters are worn down by the work the
 arrangement gives them. The two have the same signature, a falling count
-read as success. CLAIM-619's test, whether a challenge causally lowers later
+read as success. [CLAIM-619](CLAIM-619.md)'s test, whether a challenge causally lowers later
 challenge against a control, would not separate them. An estimate of p that
-does not come from the reports, CLAIM-1571's second remedy, finds the fall
+does not come from the reports, [CLAIM-1571](CLAIM-1571.md)'s second remedy, finds the fall
 in p in both, and the burden each reporter bears tells them apart.
 
 ## What it does not say

@@ -143,12 +143,12 @@ word:
 - **Specification** is fidelity one level up: the criterion's fidelity to a
   purpose taken as given. It falls on the first side.
 - **Compositional misalignment** is not a question about one component. It
-  is CLAIM-1357's non-composition, which this claim rests on. A58 makes it a
+  is [CLAIM-1357](CLAIM-1357.md)'s non-composition, which this claim rests on. A58 makes it a
   kind; this claim treats it as the reason the first three questions do not
   settle the rest.
 - **Developmental misalignment, or alignment,** is a different axis. A58
   says it "cuts across the others", and A71 makes it a trajectory. It says
-  when a relation that held can cease to hold, which is CLAIM-1355's
+  when a relation that held can cease to hold, which is [CLAIM-1355](CLAIM-1355.md)'s
   uneven development. It is not a further question beside the six.
 
 Two gaps noted above are partly answered:

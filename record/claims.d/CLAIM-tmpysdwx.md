@@ -40,12 +40,11 @@ summary: >-
   contributing to the development of the user's agency": a memory's
   "success should be evaluated partly through whether you become more
   capable of governing the organization upon which you increasingly rely."
-  It is CLAIM-675 applied to memory, with CLAIM-673's governing capacity as
+  It is [CLAIM-675](CLAIM-675.md) applied to memory, with [CLAIM-673](CLAIM-673.md)'s governing capacity as
   the capability that counts. The wording is A's (ChatGPT, at A77 of the
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpyignp — Proposed; the owner's thesis it is set beside -->
 
 # CLAIM-tmpysdwx: A memory is judged by the capability trajectory it leaves its user, governing capability included
 
@@ -65,19 +64,19 @@ increasingly rely."
 
 ## Its parts and what it adds
 
-- **CLAIM-675** (Active, demonstrated): support that gives the same
+- **[CLAIM-675](CLAIM-675.md)** (Active, demonstrated): support that gives the same
   capabilities now can leave different ones later, so support, "or a
   technology", has to be assessed by the capability trajectory it
   produces.
-- **CLAIM-673** (Active): an arrangement that does the work through which
+- **[CLAIM-673](CLAIM-673.md)** (Active): an arrangement that does the work through which
   a collective exercises its governing capacities can erode them.
 - **The addition** is reflexive: the capability whose trajectory counts is
   the user's capacity to govern the memory itself, and the memory is both
-  the support and the arrangement whose governance can erode. CLAIM-675
-  counts any capability and CLAIM-673 speaks of a collective and an
+  the support and the arrangement whose governance can erode. [CLAIM-675](CLAIM-675.md)
+  counts any capability and [CLAIM-673](CLAIM-673.md) speaks of a collective and an
   arrangement; neither names the user's hold on their own memory as the
-  criterion. That is narrow, and by ADR-075 it is close to an instance of
-  CLAIM-675. It is filed because the manuscript uses it as the test of the
+  criterion. That is narrow, and by [ADR-075](../decisions.d/ADR-075.md) it is close to an instance of
+  [CLAIM-675](CLAIM-675.md). It is filed because the manuscript uses it as the test of the
   individual-user case, and the narrower wording is what passes.
 
 ## What it does not say

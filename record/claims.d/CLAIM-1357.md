@@ -106,7 +106,7 @@ The manuscript sketch states "Why the second half follows" in symbols,
 twice. A46 §1.2: with y = fx, R = ry and H = hy, "∂R/∂f = rx > 0, ∂H/∂f =
 hx > 0", so "No defect of fidelity is needed to explain the latter result";
 A58 §7.10.3: E[H] = ph, so dE[H]/dp = h > 0. Both are filed as
-CASE-tmprc3o9, with A58 §7.10.1's verbal construction and its general
+[CASE-tmprc3o9](../cases.d/CASE-tmprc3o9.md), with A58 §7.10.1's verbal construction and its general
 form, Proposition 7.4. The assistant ran them with `python3 -I`: every
 derivative reproduces, and the controls show the sign comes from the
 organization's direction, not from fidelity (h = 0, a justified purpose,
@@ -120,7 +120,7 @@ at y = 3/4. The construction's "linear" is that premise; the claim's text
 leaves it implicit. What it leaves open: how common such directions are;
 the case is fictional.
 
-The change the assistant would propose: add CASE-tmprc3o9 to this claim's
+The change the assistant would propose: add [CASE-tmprc3o9](../cases.d/CASE-tmprc3o9.md) to this claim's
 `grounds`, and state the monotone-burden premise in "Why the second half
 follows". Both wait on the owner. The note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) constructions; adopting either is

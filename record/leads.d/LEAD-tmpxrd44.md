@@ -98,7 +98,7 @@ as one or the other, by comparing dates and what the body says. A route
 that reaches the same work both ways would be marked both. The
 alignment-side works A85 names are all convergence until shown otherwise,
 since none was on the record when the claims were filed. The literature
-survey of the alignment discourse is now its own lead, LEAD-tmpoobn7, so
+survey of the alignment discourse is now its own lead, [LEAD-tmpoobn7](LEAD-tmpoobn7.md), so
 step 4 here need only sort what the walk reaches.
 
 Proposed change, waiting on the owner: add this as a step between steps 3

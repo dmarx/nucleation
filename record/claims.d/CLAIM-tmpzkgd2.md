@@ -44,9 +44,9 @@ summary: >-
   A54 §5.1, §5.4.3 (Proposition 5.2) and §5.24, in the exchange "Branch ·
   Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30 to
   2026-12-01), the sketch's Section 5. The register founds Proposition 5.2
-  on CLAIM-518 and CLAIM-738; CLAIM-518 is about histories against end
+  on [CLAIM-518](CLAIM-518.md) and [CLAIM-738](CLAIM-738.md); [CLAIM-518](CLAIM-518.md) is about histories against end
   states, not relations changing under a fixed standard, so this rests on
-  CLAIM-738 and CLAIM-703 and uses TERM-tmpsh18v, which hold its parts. It
+  [CLAIM-738](CLAIM-738.md) and [CLAIM-703](CLAIM-703.md) and uses [TERM-tmpsh18v](../terms.d/TERM-tmpsh18v.md), which hold its parts. It
   is the outline's Chapter 5 claim. The wording is A's (ChatGPT, at A54 of
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
@@ -86,15 +86,15 @@ substantially unchanged."
 
 ## What it rests on, and what it adds
 
-- **CLAIM-738** (Active): each passage between rights, demands and
+- **[CLAIM-738](CLAIM-738.md)** (Active): each passage between rights, demands and
   commitments, "a valid undertaking generating a right" among them, "needs
   its own warrant". The first relation is that passage.
-- **CLAIM-703** (Active): a manipulation "changes the situation the
+- **[CLAIM-703](CLAIM-703.md)** (Active): a manipulation "changes the situation the
   target's sound values respond to, without deceiving it or changing its
   criteria", and so creates a genuine obligation. That is the second
   relation, a change in the circumstances an obligation responds to, in
   its wrongful form.
-- **TERM-tmpsh18v** (Proposed): relational standing "can arise or change
+- **[TERM-tmpsh18v](../terms.d/TERM-tmpsh18v.md)** (Proposed): relational standing "can arise or change
   through commitments, entrusted authority, induced reliance or other
   normatively relevant developments of a relationship", distinct from
   moral standing, "which it presupposes no change in".
@@ -103,7 +103,7 @@ What none of them says, and this does, is the general reading: every
 route by which the record has development change what is owed is a change
 in relations under a fixed standard, so "requirements develop" needs no
 claim that values or principles develop. That is the use the outline puts
-it to (Chapter 5), and it is an independent hypothesis under ADR-075's
+it to (Chapter 5), and it is an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md)'s
 first route: a record in which each component held, and some developing
 requirement arose only from a revision of the standard, would leave the
 components standing and this reading false. That case is the core of
@@ -118,11 +118,11 @@ different positions. The statement therefore names A54's three. Which
 relations a defensible standard is sensitive to is not settled here:
 
 - reliance and vulnerability count only under a further principle
-  (CLAIM-1212's "reliance makes something owed only under a further
-  principle"; CLAIM-671, a supposition, for vulnerability; QUESTION-538
+  ([CLAIM-1212](CLAIM-1212.md)'s "reliance makes something owed only under a further
+  principle"; [CLAIM-671](CLAIM-671.md), a supposition, for vulnerability; [QUESTION-538](../questions.d/QUESTION-538.md)
   asks which), so they fall under the third relation only where control
   over the conditions of another's protected interests is acquired;
-- CLAIM-1210 (the owner's U16) is a route by which the circumstances
+- [CLAIM-1210](CLAIM-1210.md) (the owner's U16) is a route by which the circumstances
   change without any agreement.
 
 ## What it does not say

@@ -36,10 +36,10 @@ rests_on:
 summary: >-
   A56 §6.6.5, in the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), after §6.6.3 and §6.6.4
-  on residual control. It limits CLAIM-728: residual rights of control
+  on residual control. It limits [CLAIM-728](CLAIM-728.md): residual rights of control
   decide the contingencies a contract leaves open, but incompleteness does
   not fix who holds them or how widely, since a procedure can be specified
-  where outcomes cannot. CLAIM-tmpv22i3's separation of inquiry from
+  where outcomes cannot. [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md)'s separation of inquiry from
   authority gives its last device. The wording is A's (ChatGPT, at A56 of
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
@@ -68,7 +68,7 @@ while allowing substantial developmental flexibility."
 
 ## What it refines
 
-- **CLAIM-728** (Proposed): in an incomplete contract "the party holding
+- **[CLAIM-728](CLAIM-728.md)** (Proposed): in an incomplete contract "the party holding
   residual rights of control decides the contingencies the contract did
   not cover", so a relationship fair in every specified term "can still
   leave one party's terms at the other's discretion". A56 §6.6.4 adds that
@@ -76,14 +76,14 @@ while allowing substantial developmental flexibility."
   argument often made for producer discretion, that the contingencies
   cannot be specified, does not reach that conclusion: what cannot be
   specified is the outcome, and the procedure can be.
-- **CLAIM-tmpv22i3** (Proposed): execution, inquiry and authority over
+- **[CLAIM-tmpv22i3](CLAIM-tmpv22i3.md)** (Proposed): execution, inquiry and authority over
   amendment are separable, and "an inadequacy the agent finds then becomes
   reviewable rather than removing the constraint". The last device,
   proposing without adopting, is that separation applied to a contingency.
 
-Under ADR-075 it is an independent hypothesis: in a domain where every
-contingency must be met faster than any procedure can act, CLAIM-728 and
-CLAIM-tmpv22i3 still hold and this claim fails, which is its defeater.
+Under [ADR-075](../decisions.d/ADR-075.md) it is an independent hypothesis: in a domain where every
+contingency must be met faster than any procedure can act, [CLAIM-728](CLAIM-728.md) and
+[CLAIM-tmpv22i3](CLAIM-tmpv22i3.md) still hold and this claim fails, which is its defeater.
 A56's provisional decisions are its answer to that domain, and whether
 they suffice is what the defeater asks.
 
@@ -93,6 +93,6 @@ they suffice is what the defeater asks.
   discretion, bounded in time and reviewable.
 - Not that a procedural specification is always cheaper. A56: "relatively
   compact", not always.
-- Not who should hold residual control. CLAIM-1317's point, that who
+- Not who should hold residual control. [CLAIM-1317](CLAIM-1317.md)'s point, that who
   resolves an ambiguity can matter more than how ambiguous it is, is the
   reason the allocation needs its own justification.

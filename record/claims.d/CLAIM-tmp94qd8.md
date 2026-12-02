@@ -71,11 +71,11 @@ the stages are independent." §12.5.5:
 > The organization can improve one component of efficacy while worsening
 > another.
 
-The overload step is asserted. It is CLAIM-705's: if valid challenges
+The overload step is asserted. It is [CLAIM-705](CLAIM-705.md)'s: if valid challenges
 arrive at rate λ and are resolved at rate μ < λ, at most μ/λ can be resolved
 in time, and under first-come review none filed after a finite time is.
 Raising Pr(L) raises λ; Pr(C | L, V) falls. Whether the product falls
-depends on how fast, and CLAIM-704 says that turns on the order of review.
+depends on how fast, and [CLAIM-704](CLAIM-704.md) says that turns on the order of review.
 
 ## The run
 
@@ -125,7 +125,7 @@ for p in [0.2, 0.3, 0.4, 0.45, 0.5, 0.55, 0.6, 0.8, 1.0]:
 
 Under first-come review at p = 0.8, the share falls with the horizon:
 0.0217 at T = 200, 0.0029 at T = 2,000, 0.0002 at T = 20,000, as
-CLAIM-705's "none filed after a finite time" requires.
+[CLAIM-705](CLAIM-705.md)'s "none filed after a finite time" requires.
 
 What it shows:
 - **Under first-come review, raising recognition lowers timely
@@ -137,7 +137,7 @@ What it shows:
   So the number corrected falls, not only the share of findings.
 - **Under review that passes over findings it can no longer finish,
   raising recognition does not lower it** in this run: 0.194 to 0.486,
-  rising toward μ/D = 0.5. That is CLAIM-704's order. The share of
+  rising toward μ/D = 0.5. That is [CLAIM-704](CLAIM-704.md)'s order. The share of
   *findings* corrected still falls, as μ/λ, but no discrepancy that would
   have been corrected is lost by recognizing more.
 
@@ -149,13 +149,13 @@ cap.
 
 ## How it sits with the record
 
-- CLAIM-523 (Active): legibility, volitional efficacy and correctability are
+- [CLAIM-523](CLAIM-523.md) (Active): legibility, volitional efficacy and correctability are
   separate achievements; this is the first raising load on the third.
-- CLAIM-732 says the six stages of an objection compose by the chain rule
+- [CLAIM-732](CLAIM-732.md) says the six stages of an objection compose by the chain rule
   and "a reform that raises one stage's success can lower the whole". Its
   note of 2026-11-18 says the record holds no instance. This run is a
   constructed one, with a mechanism, not an observed reform.
-- CASE-316 is the neighbour: oversight held, the acting institution's speed
+- [CASE-316](../cases.d/CASE-316.md) is the neighbour: oversight held, the acting institution's speed
   raised, the share stopped in time fell from 0.99 to 0.40. There the
   volume to review rose with speed; here it rises with recognition.
 
@@ -163,4 +163,4 @@ cap.
 
 That recognition should be held down. The remedy the run points to is the
 order of review, or capacity, or class repair (a rule fix that resolves
-several findings at once, which raises the cap; CLAIM-tmpj6rbi).
+several findings at once, which raises the cap; [CLAIM-tmpj6rbi](CLAIM-tmpj6rbi.md)).

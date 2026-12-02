@@ -38,10 +38,10 @@ summary: >-
   A's reply, A71 §13.21.2 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), to the
   objection that an adequately specified objective could include all the
-  organizational requirements (CLAIM-tmprbusu). It rests on the record's
+  organizational requirements ([CLAIM-tmprbusu](CLAIM-tmprbusu.md)). It rests on the record's
   separation of a discrepancy's recognition from the achievements that
-  make it act (CLAIM-523) and on the six achievements a protected
-  objection needs (CLAIM-732). It is not CLAIM-1252's point, which is
+  make it act ([CLAIM-523](CLAIM-523.md)) and on the six achievements a protected
+  objection needs ([CLAIM-732](CLAIM-732.md)). It is not [CLAIM-1252](CLAIM-1252.md)'s point, which is
   about standing, not realization. The wording is A's (ChatGPT, at A71 of
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
@@ -52,7 +52,7 @@ summary: >-
 
 ## The claim
 
-A71 §13.21.2, the reply to its own objection (CLAIM-tmprbusu):
+A71 §13.21.2, the reply to its own objection ([CLAIM-tmprbusu](CLAIM-tmprbusu.md)):
 
 > The difficulty concerns the acquisition, warrant, interpretation and
 > development of the specification.
@@ -70,10 +70,10 @@ A71 §13.21.2, the reply to its own objection (CLAIM-tmprbusu):
 ## Why it holds
 
 - A requirement that an objective encodes is a representation. Whether it
-  moves what the organization does is a separate matter. CLAIM-523 [A]
+  moves what the organization does is a separate matter. [CLAIM-523](CLAIM-523.md) [A]
   holds that legibility, volitional efficacy and correctability are three
   achievements, any of which can fail while the others hold.
-- For contestation, CLAIM-732 [P] names six achievements a protected
+- For contestation, [CLAIM-732](CLAIM-732.md) [P] names six achievements a protected
   objection needs together: formulable, legible, taken up by an authorized
   channel, sustainable by the objector, corrected and maintained. An
   objective that rewards contestation supplies none of the channel, the
@@ -89,9 +89,9 @@ It does not say that formal objectives are useless for these requirements.
 A46 §1.12: "An appropriately structured formal mechanism can realize
 important organizational properties." It says that encoding is not
 realizing. It is told apart from two neighbours:
-- CLAIM-1252 [P] says standing constrains what an agent may optimize, and
+- [CLAIM-1252](CLAIM-1252.md) [P] says standing constrains what an agent may optimize, and
   is not just a term in the objective. That is about whose claims bind.
   This claim is about whether the binding requirement is realized.
-- CLAIM-1390 [P] says distributed alignment "needs enforcement a record of
+- [CLAIM-1390](CLAIM-1390.md) [P] says distributed alignment "needs enforcement a record of
   representations does not supply". That is the same gap seen from the
   apparatus side.

@@ -28,9 +28,9 @@ objects_to:
 summary: >-
   An objection A raises against its own manuscript, A71 §13.21.2 of the
   exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT,
-  2026-11-30 to 2026-12-01), filed as a counter to CLAIM-1400's "searching
+  2026-11-30 to 2026-12-01), filed as a counter to [CLAIM-1400](CLAIM-1400.md)'s "searching
   for the correct objective is no general solution". A's reply is
-  CLAIM-tmp7cpsy. The wording is A's (ChatGPT, at A71 of the exchange
+  [CLAIM-tmp7cpsy](CLAIM-tmp7cpsy.md). The wording is A's (ChatGPT, at A71 of the exchange
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
@@ -51,7 +51,7 @@ account says an aligned organization must have (independent
 authorization, protected contestation, amendment, correction within its
 resources) is one more term or constraint in the objective. If so, the
 search for the right objective is not one remedy among others but the
-general one, and CLAIM-1400's thesis, that jurisdiction rather than the
+general one, and [CLAIM-1400](CLAIM-1400.md)'s thesis, that jurisdiction rather than the
 objective sets what an optimizer can harm and that "searching for the
 correct objective is no general solution", fails.
 
@@ -61,6 +61,6 @@ It does not say any actual objective includes these requirements, only
 that one could. A concedes the premise: "The argument does not establish a
 general impossibility of formal representation" (A71 §13.21.2), and A46
 §1.12 says the same ("The account is similarly not premised upon the
-inadequacy of all formal objective functions"). The reply, CLAIM-tmp7cpsy,
+inadequacy of all formal objective functions"). The reply, [CLAIM-tmp7cpsy](CLAIM-tmp7cpsy.md),
 therefore grants that an objective can represent the requirements. It
 denies that representing them is having them.

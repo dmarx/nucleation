@@ -40,9 +40,9 @@ bears_on:
 summary: >-
   A48 §2.7.2, last paragraphs, of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), from the
-  manuscript sketch: a join of CLAIM-1032's condition for a genuine
+  manuscript sketch: a join of [CLAIM-1032](CLAIM-1032.md)'s condition for a genuine
   interrogation game with the owner's portfolio of U16 of "Propose
-  Executive Summaries" (CLAIM-tmp9vzzs). The narrowing in its last clause,
+  Executive Summaries" ([CLAIM-tmp9vzzs](CLAIM-tmp9vzzs.md)). The narrowing in its last clause,
   and the controls of the run, are the assistant's (Claude, in this
   session), after the audit of A46–A48 (item 5.3); outline item F3 of the
   work organizational-origins-of-misalignment. The wording is A's
@@ -69,11 +69,11 @@ acquires commitments across a range of consumers must often maintain
 capacities whose organization cannot be separately optimized for every
 possible demand."
 
-## The join (ADR-075)
+## The join ([ADR-075](../decisions.d/ADR-075.md))
 
-CLAIM-1032 (with ARG-230): the interrogation game is a game, with a mixed
+[CLAIM-1032](CLAIM-1032.md) (with [ARG-230](../arguments.d/ARG-230.md)): the interrogation game is a game, with a mixed
 query strategy at equilibrium, only when one prepared policy must serve
-several queries through shared state or resources. CLAIM-tmp9vzzs, the
+several queries through shared state or resources. [CLAIM-tmp9vzzs](CLAIM-tmp9vzzs.md), the
 owner's: a service becomes complex through the portfolio of heterogeneous
 consumers it must keep over its horizon. Neither says that the second is
 the first's condition. The join does, and it settles a comparison they
@@ -111,7 +111,7 @@ print("control, separate pools under one budget = shared: V =", V)
 | shared unit, fixed before the query (A's case) | 0.5, at x₁ = 1/2 |
 | uniform query distribution, any allocation | 0.5 (the producer is indifferent; with x₁ = 1/2 an equilibrium, as A says) |
 | control: preparation chosen after the query | 0 |
-| control: a separate unit for each requirement | 0 (decomposes; CLAIM-1032's single worst query) |
+| control: a separate unit for each requirement | 0 (decomposes; [CLAIM-1032](CLAIM-1032.md)'s single worst query) |
 | control: separate pools under one total budget | 0.5 (shared again) |
 
 Every value of A's reproduces; the controls show the game appears with the
@@ -126,4 +126,4 @@ The construction shows only that preparation must be governed across the
 portfolio. A48 itself warns: "The conclusion should not be generalized into
 a claim that every coupled response problem requires a genuinely mixed
 equilibrium." And the payoffs of the diagnostic and developmental forms of
-the game remain QUESTION-524's.
+the game remain [QUESTION-524](../questions.d/QUESTION-524.md)'s.

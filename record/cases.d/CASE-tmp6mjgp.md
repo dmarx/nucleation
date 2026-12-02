@@ -31,12 +31,12 @@ summary: >-
   assistant: all sixteen one-bit encoders enumerated, with two controls.
   The run confirms A's numbers and adds that the optimum is not unique at
   p = 1/2, where encoders that keep neither bit tie with those that keep
-  one. It is an instance of ARG-tmp19ven's first step that needs no
-  observation-class criterion and so none of CLAIM-535's scope. The
+  one. It is an instance of [ARG-tmp19ven](../arguments.d/ARG-tmp19ven.md)'s first step that needs no
+  observation-class criterion and so none of [CLAIM-535](../claims.d/CLAIM-535.md)'s scope. The
   construction is A's; the run and the tie are the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpyignp ARG-tmp19ven — Proposed; the thesis this illustrates and the route it instances -->
+<!-- inactive-ok-file: ARG-tmp19ven — Proposed; the thesis this illustrates and the route it instances -->
 
 # CASE-tmp6mjgp: One retained bit of two fair bits: the best memory reverses with the workload
 
@@ -107,5 +107,5 @@ to reverse.
 Given its standing, it cannot show that real workloads bind a budget this
 way, or that a memory's budget is a fixed number of bits; the budget is
 stipulated, which is the gap the audit names. It needs no observation-class
-criterion, so it instances ARG-tmp19ven's first step without the stretch
-of CLAIM-535 that its critical question 1 records.
+criterion, so it instances [ARG-tmp19ven](../arguments.d/ARG-tmp19ven.md)'s first step without the stretch
+of [CLAIM-535](../claims.d/CLAIM-535.md) that its critical question 1 records.

@@ -25,9 +25,9 @@ objects_to:
 summary: >-
   An objection A raises against its own manuscript, A71 §13.21.8 of the
   exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT,
-  2026-11-30 to 2026-12-01), filed as a counter to CLAIM-1390's
+  2026-11-30 to 2026-12-01), filed as a counter to [CLAIM-1390](CLAIM-1390.md)'s
   distribution of alignment across a governed organization. A's reply is
-  CLAIM-tmpjw1i0. The wording is A's (ChatGPT, at A71 of the exchange
+  [CLAIM-tmpjw1i0](CLAIM-tmpjw1i0.md). The wording is A's (ChatGPT, at A71 of the exchange
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
@@ -48,7 +48,7 @@ problem":
 >
 > Its authority can become unjustified.
 
-If every function CLAIM-1390 distributes (bounded objectives, independently
+If every function [CLAIM-1390](CLAIM-1390.md) distributes (bounded objectives, independently
 kept constraints, authorization, oversight, correction, governed revision)
 can fail in the ways the record says a model's objective can, then
 distribution moves the problem from the model to the apparatus. The regress
@@ -59,5 +59,5 @@ is the objection's force: whatever aligns the apparatus needs aligning too.
 It does not say the apparatus is worse than the model alone, only that it is
 no solution. A grants the premise: "The objection is correct insofar as the
 architecture cannot provide a final mechanism whose adequacy needs no
-further investigation." The reply, CLAIM-tmpjw1i0, denies the conclusion,
+further investigation." The reply, [CLAIM-tmpjw1i0](CLAIM-tmpjw1i0.md), denies the conclusion,
 not the premise.

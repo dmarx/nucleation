@@ -23,8 +23,8 @@ summary: >-
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "The decisions over
   which that authorization is normatively justified", and A85 §2.2's
   "Which circumstances it is entitled to determine through that
-  objective". DISTINCTION-tmpnhzl6 binds it to TERM-181 and its other
-  neighbours. Who declares what is justified is QUESTION-485's question,
+  objective". [DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) binds it to [TERM-181](TERM-181.md) and its other
+  neighbours. Who declares what is justified is [QUESTION-485](../questions.d/QUESTION-485.md)'s question,
   which the term does not answer. The wording is A's (ChatGPT, at A58 and
   A85 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
@@ -41,19 +41,19 @@ authorization is normatively justified." A85 §2.2, in a table of three
 quantities: "Legitimate jurisdiction | Which circumstances it is entitled to
 determine through that objective."
 
-Its job is to name the standard against which overreach is judged. TERM-181
+Its job is to name the standard against which overreach is judged. [TERM-181](TERM-181.md)
 defines overreach against "decisions for which it is not an adequate
 normative criterion", and its own limits say that this "needs a standard";
 this term names the domain that standard would fix, without supplying it.
-QUESTION-485 asks who declares it.
+[QUESTION-485](../questions.d/QUESTION-485.md) asks who declares it.
 
-A85 §2.2 states the owner's paperclip thesis (CLAIM-1398) in these terms:
+A85 §2.2 states the owner's paperclip thesis ([CLAIM-1398](../claims.d/CLAIM-1398.md)) in these terms:
 "The paperclip problem arises when effective jurisdiction extends beyond
 legitimate jurisdiction, and the process's productive competence makes that
 extension consequential."
 
 ## Distinctions
 
-From TERM-181 (authorized jurisdiction), the validated domain
-(TERM-tmpiq223) and effective reach (TERM-tmpranqq), by
-DISTINCTION-tmpnhzl6.
+From [TERM-181](TERM-181.md) (authorized jurisdiction), the validated domain
+([TERM-tmpiq223](TERM-tmpiq223.md)) and effective reach ([TERM-tmpranqq](TERM-tmpranqq.md)), by
+[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md).

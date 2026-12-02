@@ -35,10 +35,10 @@ summary: >-
   with A83 §2.2's generalization to satisfaction and welfare, preference
   and authorization, confidence and authority. A states it of Luria's
   modeling rule (separate schemes where two kinds of claim must be able to
-  disagree), which CLAIM-1429's table holds as a mechanism; the record held
+  disagree), which [CLAIM-1429](CLAIM-1429.md)'s table holds as a mechanism; the record held
   the rule, not the construction under it. A calls it "an elementary
   construction": its use is as the demonstrated premise of
-  CLAIM-tmpjy3cm's conflations, such as a temporary request against a
+  [CLAIM-tmpjy3cm](CLAIM-tmpjy3cm.md)'s conflations, such as a temporary request against a
   standing authorization. The wording is A's (ChatGPT, at A67 and A83 of
   the exchange "Branch · Branch · Propose Executive Summaries"); adopting
   it is the owner's call.
@@ -79,7 +79,7 @@ satisfaction and welfare, preference and authorization, confidence and
 authority, detection and culpability, or productive success and
 legitimate governance."
 
-Each of CLAIM-tmpjy3cm's merges is of this form at the scale of one user's
+Each of [CLAIM-tmpjy3cm](CLAIM-tmpjy3cm.md)'s merges is of this form at the scale of one user's
 memory: a "prior instruction" recorded with one standing cannot say that
 the user meant it as a temporary request and not a standing
 authorization. The construction is the formal step under that claim's
@@ -92,7 +92,7 @@ organizational one.
   note-statuses blurb: "The two disagree in every direction: a
   foundational paper can carry a `Skimmed` note, and a paper in the attic
   can carry a `Read` one".
-- **ADR-069** is the second half of the construction, the declared
+- **[ADR-069](../decisions.d/ADR-069.md)** is the second half of the construction, the declared
   constraint. Of the off-diagonal pairs the split makes expressible, it
   rules three out (a Read note on a LIT marked Unavailable, Unfetched or
   Deferred) and leaves the rest, Skimmed on any LIT included. What it may
@@ -102,11 +102,11 @@ organizational one.
 
 - **Which standings must be kept apart.** The proposition is conditional
   on two standings that can rightly differ; whether a given pair can is
-  the substantive question. CLAIM-181 is the standing caution: a grammar
+  the substantive question. [CLAIM-181](CLAIM-181.md) is the standing caution: a grammar
   fixed early forces a move that fits none of its categories into one, so
   a split drawn too soon has its own cost.
 - **That splitting suffices.** A split makes disagreement expressible. It
-  does not make it consequential, which is CLAIM-1451's further step, nor
-  legible to anyone, which is CLAIM-523's first achievement.
+  does not make it consequential, which is [CLAIM-1451](CLAIM-1451.md)'s further step, nor
+  legible to anyone, which is [CLAIM-523](CLAIM-523.md)'s first achievement.
 - **That a shared status is always a defect.** Where two standings cannot
   rightly differ, sharing one value states a true constraint.

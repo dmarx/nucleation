@@ -40,13 +40,13 @@ summary: >-
   A67 §11.32 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-12-01), "The distinction between a model of
   the user and a memory governed with the user". It is where the owner's
-  U21 (CLAIM-tmpyignp) meets standing (CLAIM-tmpjy3cm): an inadequate
+  U21 ([CLAIM-tmpyignp](CLAIM-tmpyignp.md)) meets standing ([CLAIM-tmpjy3cm](CLAIM-tmpjy3cm.md)): an inadequate
   grammar obstructs standing, and here accuracy about the user does not
   remove the obstruction. The wording is A's (ChatGPT, at A67 of the
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpjy3cm CLAIM-tmpyignp CLAIM-tmpsh027 — Proposed; the premise and the neighbours it is set beside -->
+<!-- inactive-ok-file: CLAIM-tmpjy3cm CLAIM-tmpyignp — Proposed; the premise and the neighbours it is set beside -->
 
 # CLAIM-tmpus27d: A model of the user is not a memory governed with the user
 
@@ -73,11 +73,11 @@ governing standing."
 
 ## What it adds
 
-CLAIM-tmpjy3cm says a grammar that cannot draw a consequential
+[CLAIM-tmpjy3cm](CLAIM-tmpjy3cm.md) says a grammar that cannot draw a consequential
 distinction can obstruct standing however competently the organization
 reasons in its categories. This adds that the obstruction survives
 accuracy about the person: getting the user right is not giving the user
-a say over how they are represented. By ADR-075 it is an independent
+a say over how they are represented. By [ADR-075](../decisions.d/ADR-075.md) it is an independent
 hypothesis: the premise holds in a world where accurate prediction is
 reachable only through the user's correction of their categories, and
 there this claim fails.

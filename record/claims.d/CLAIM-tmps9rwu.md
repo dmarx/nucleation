@@ -41,9 +41,9 @@ summary: >-
   A64's "Significance" §3 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30), "The strongest account of
   personal LLM alignment is not preference prediction", with A64's opening
-  thesis. CLAIM-tmp5k0lc at the scale of one user and one assistant;
-  specification capture (CLAIM-tmpsh027) is the conflict between the two
-  dimensions, and CLAIM-545's governance of one's own governability names
+  thesis. [CLAIM-tmp5k0lc](CLAIM-tmp5k0lc.md) at the scale of one user and one assistant;
+  specification capture ([CLAIM-tmpsh027](CLAIM-tmpsh027.md)) is the conflict between the two
+  dimensions, and [CLAIM-545](CLAIM-545.md)'s governance of one's own governability names
   the second. It is the individual-scale case of the
   organizational-origins-of-misalignment manuscript's first running case.
   The wording is A's (ChatGPT, at A64 of the exchange "Branch · Branch ·
@@ -75,22 +75,22 @@ cooperation with it."
 
 ## Its parts and what it adds
 
-- **CLAIM-tmp5k0lc** (Proposed): alignment concerns the organization of a
+- **[CLAIM-tmp5k0lc](CLAIM-tmp5k0lc.md)** (Proposed): alignment concerns the organization of a
   developing service relationship, not only a producer's fidelity.
   Preference prediction is fidelity to an inferred specification.
-- **CLAIM-tmpus27d** (Proposed): a model of the user and a memory governed
+- **[CLAIM-tmpus27d](CLAIM-tmpus27d.md)** (Proposed): a model of the user and a memory governed
   with the user are separate achievements.
 - **The addition** is the conflict: the two dimensions do not only come
   apart, they can trade off, the better model of the user making it
   easier for the assistant's interpretation to govern the user. That
   reading of A's "needing protection" is the assistant's. By
-  ADR-075 this is an independent hypothesis: both premises hold where
+  [ADR-075](../decisions.d/ADR-075.md) this is an independent hypothesis: both premises hold where
   predictive accuracy and governing capacity rise together, and there it
-  fails. CLAIM-tmpsh027 is the mechanism on the producer's side.
+  fails. [CLAIM-tmpsh027](CLAIM-tmpsh027.md) is the mechanism on the producer's side.
 
 ## What it does not say
 
-- **How the second dimension is measured.** CLAIM-tmpysdwx proposes the
+- **How the second dimension is measured.** [CLAIM-tmpysdwx](CLAIM-tmpysdwx.md) proposes the
   user's capability trajectory; no measure is given.
 - **That predictive personalization should be given up.** A64: "Both
   developments can be valuable."

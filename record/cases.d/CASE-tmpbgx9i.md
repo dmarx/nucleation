@@ -22,8 +22,6 @@ line:
 - formal-apparatus
 works:
 - organizational-origins-of-misalignment
-supports:
-- CLAIM-1393
 summary: >-
   A79 §3.3–3.4 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "A separating
@@ -32,7 +30,7 @@ summary: >-
   derivation, not an empirical estimate", assuming "fixed production
   costs, no false rejection of adequate work and a risk-neutral producer".
   The assistant reran it and varied those assumptions (below). What it
-  shows about CLAIM-1393's first remedy is ARG-tmp4kqo6. The construction
+  shows about [CLAIM-1393](../claims.d/CLAIM-1393.md)'s first remedy is [ARG-tmp4kqo6](../arguments.d/ARG-tmp4kqo6.md). The construction
   is A's (ChatGPT, at A79 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -78,7 +76,7 @@ pstar = lambda f=0: Fraction(cq - cs, R) + f
   with probability f, p* = (c_q − c_s)/R + f, which is 0.767 at f = 0.1.
 - **Forging cost lowers it.** If the signal costs as much as the thing
   (c_s = c_q), p* = 0. This is the second remedy, reading signals costly to
-  forge (CLAIM-1397), in the same formula.
+  forge ([CLAIM-1397](../claims.d/CLAIM-1397.md)), in the same formula.
 - **Risk aversion lowers it.** A producer with constant absolute risk
   aversion 0.5, facing the signal-only lottery, prefers substantive work
   from p = 0.133. So A79's risk-neutral threshold is the conservative case.
@@ -90,10 +88,10 @@ alone, with the reward and the costs fixed, can reverse which realization
 pays. It does not show:
 - that detection at p > 2/3 can be had, or at what cost;
 - who pays for it (A79 sends this to "Nucleation's economics of stored
-  work"; CLAIM-1405 asks the same);
+  work"; [CLAIM-1405](../claims.d/CLAIM-1405.md) asks the same);
 - that any producer faces these numbers.
 
-CLAIM-1534 holds the reviewer's side: with a fixed review budget, more
+[CLAIM-1534](../claims.d/CLAIM-1534.md) holds the reviewer's side: with a fixed review budget, more
 production lets more inadequate work escape. There, the share of adequate
 work q is fixed. In this construction q responds to detection, so the two
-together would make CLAIM-1534's q depend on its review budget.
+together would make [CLAIM-1534](../claims.d/CLAIM-1534.md)'s q depend on its review budget.

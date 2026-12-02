@@ -717,7 +717,7 @@ assistant's (Claude, in this session). No status change.
 
 A50 (ChatGPT, 2026-11-30 to 2026-12-01) gives both halves of this claim an
 elementary derivation at finite rates, now filed with a run as
-CLAIM-tmpft7sl. For ẋ = −a(x − h(y)), ẏ = g(x, y) with ‖Dh·g‖ ≤ M, the
+[CLAIM-tmpft7sl](CLAIM-tmpft7sl.md). For ẋ = −a(x − h(y)), ẏ = g(x, y) with ‖Dh·g‖ ≤ M, the
 departure from the relation obeys ‖e(t)‖ ≤ e^(−at)‖e(0)‖ + M/a, and for
 ż = μz − z³ the relaxation time is 1/|μ| below the transition and 1/(2μ)
 above it. A's Proposition 3.1: "A sufficiently rapid relaxation toward a
@@ -725,8 +725,8 @@ moving relation can make that relation an approximately maintained
 constraint upon slower activity."
 
 What it supports: the first half ("separation makes a constraint") no
-longer depends on Tikhonov and Fenichel (LIT-1638, unread) or on the
-flagged proof in LIT-1292, and needs no limit, which is what version 5's
+longer depends on Tikhonov and Fenichel ([LIT-1638](../literature.d/LIT-1638.md), unread) or on the
+flagged proof in [LIT-1292](../literature.d/LIT-1292.md), and needs no limit, which is what version 5's
 "rate differences" wording asked for. The second half gets its simplest
 witness, a slow mode made by a change in the dynamics. What it qualifies:
 A says the bound is on instantaneous departure only ("Small local error
@@ -736,9 +736,9 @@ relax toward a relation that y moves; the run's control, which relaxes as
 fast toward a fixed point, makes no constraint. That is A20 §2's
 coupling condition above, now with a construction. What it leaves open:
 whether a slow mode so made comes to constrain the faster variables
-(defeater (b)), and CLAIM-1088.
+(defeater (b)), and [CLAIM-1088](CLAIM-1088.md).
 
-The assistant would propose that this claim rest on CLAIM-tmpft7sl, or
+The assistant would propose that this claim rest on [CLAIM-tmpft7sl](CLAIM-tmpft7sl.md), or
 that the new entry stay as `corroborates`; the change of relations waits
 on the owner. The quotations are A's; the note is the assistant's (Claude,
 in this session). No status change.
