@@ -27,7 +27,7 @@ summary: >-
   Orseau and Armstrong (2016), Proceedings of UAI 2016. In the audit
   A79-A85.md §9 (A85, ChatGPT, of that manuscript's motivating draft), row
   12 (A85 §9.1), with the corrigibility literature, interlocutor of the
-  outline's F64; it bears on CLAIM-511 and CLAIM-523. Unverified until read.
+  outline's F64; it bears on [CLAIM-511](../claims.d/CLAIM-511.md) and [CLAIM-523](../claims.d/CLAIM-523.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-511 — Proposed; the entries this registration bears on -->
@@ -45,4 +45,4 @@ Orseau and Armstrong (2016), Proceedings of UAI 2016.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 12 (A85 §9.1), with the
 corrigibility literature, interlocutor of the outline's F64; it bears on
-CLAIM-511 and CLAIM-523.
+[CLAIM-511](../claims.d/CLAIM-511.md) and [CLAIM-523](../claims.d/CLAIM-523.md).

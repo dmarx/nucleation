@@ -147,10 +147,10 @@ rests on.
 
 This puts the conception as an objective to pursue, where this claim
 states a standard to meet. Its "jointly more realizable" is the language of
-CLAIM-tmpranb1 (justice can concern developing an organization so that
+[CLAIM-tmpranb1](CLAIM-tmpranb1.md) (justice can concern developing an organization so that
 justified demands become jointly realizable). So A81 §20 joins this claim
 to that one. A81 calls it "a manuscript-level integration". Whether the
-join adds anything beyond the two claims is an ADR-075 question, not
+join adds anything beyond the two claims is an [ADR-075](../decisions.d/ADR-075.md) question, not
 settled here.
 
 Neither is filed as a new entry. The manuscript outline maps both to this claim

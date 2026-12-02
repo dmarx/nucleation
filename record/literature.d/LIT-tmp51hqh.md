@@ -30,9 +30,9 @@ summary: >-
   ChatGPT, of that manuscript's motivating draft), row 5 (A85 §5): the case
   against preferences as the target of alignment, in favour of normative
   standards fitting a system's social role. It is part of the discourse the
-  outline's Chapter 1 step 6 surveys and bears on CLAIM-tmpadqie and the
+  outline's Chapter 1 step 6 surveys and bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and the
   manuscript's thesis claim, "So-called alignment is an organizational
-  problem that precedes AI", filed in pull request #925 and not yet on
+  problem that precedes AI", filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on
   staging. A85 says its characterizations of these works rest on "abstracts
   or accessible descriptions"; everything said of the work here is
   unverified until read. Unverified until read.
@@ -54,8 +54,8 @@ Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 5 (A85 §5): the case
 against preferences as the target of alignment, in favour of normative
 standards fitting a system's social role. It is part of the discourse the
-outline's Chapter 1 step 6 surveys and bears on CLAIM-tmpadqie and the
+outline's Chapter 1 step 6 surveys and bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and the
 manuscript's thesis claim, "So-called alignment is an organizational problem
-that precedes AI", filed in pull request #925 and not yet on staging. A85
+that precedes AI", filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on staging. A85
 says its characterizations of these works rest on "abstracts or accessible
 descriptions"; everything said of the work here is unverified until read.

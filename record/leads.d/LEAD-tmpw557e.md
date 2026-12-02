@@ -80,12 +80,12 @@ These are the assistant's (Claude, in this session).
   (A₁ − A₀) − (B₁ − B₀) beside it and the same contrasts on ordinary tasks,
   since an organization can transfer answers and not correctability (A69
   §12.15.4).
-- **What would count.** CLAIM-tmp0w4g2 predicts A₁ > A₀ on disturbance
-  tasks with the model fixed. CLAIM-1390's distribution of alignment
+- **What would count.** [CLAIM-tmp0w4g2](../claims.d/CLAIM-tmp0w4g2.md) predicts A₁ > A₀ on disturbance
+  tasks with the model fixed. [CLAIM-1390](../claims.d/CLAIM-1390.md)'s distribution of alignment
   functions predicts B₁ > B₀ on the same tasks, with a ratio well above
   zero. A ratio near zero, with A₁ > A₀, would say the gain belonged to
   model and apparatus together and does not survive replacement, as
-  CLAIM-tmp0w4g2's last clause allows.
+  [CLAIM-tmp0w4g2](../claims.d/CLAIM-tmp0w4g2.md)'s last clause allows.
 
 A positive result "would not establish that all alignment-relevant
 capabilities have become externalized. It would establish that some
@@ -94,17 +94,17 @@ organization" (§12.3).
 
 ## Against the record
 
-- CASE-255's inheritance arms (knowledge only, organization only, both,
+- [CASE-255](../cases.d/CASE-255.md)'s inheritance arms (knowledge only, organization only, both,
   neither) replace agents with fresh instances of the same model, and
-  CASE-348 ran them in simulation with a hill-climbing improver. This lead
+  [CASE-348](../cases.d/CASE-348.md) ran them in simulation with a hill-climbing improver. This lead
   adds the model as a factor.
-- LEAD-316's "organizational continuity" row compares a governed record
-  with conversational memory across agent replacement; LEAD-227 compares
+- [LEAD-316](LEAD-316.md)'s "organizational continuity" row compares a governed record
+  with conversational memory across agent replacement; [LEAD-227](LEAD-227.md) compares
   memory architectures across sessions. Neither varies the model.
-- LEAD-tmpqr4ci asks whether a governed record widens the tasks an agent
+- [LEAD-tmpqr4ci](LEAD-tmpqr4ci.md) asks whether a governed record widens the tasks an agent
   can complete under a fixed context budget, model fixed. It is A₀ against
   A₁ on ordinary tasks.
-- LEAD-085's governed schema adaptation is one way to grow the developed
+- [LEAD-085](LEAD-085.md)'s governed schema adaptation is one way to grow the developed
   organization.
-- QUESTION-361 asks what makes a successor a good student of its
+- [QUESTION-361](../questions.d/QUESTION-361.md) asks what makes a successor a good student of its
   predecessor's organization; this lead measures one answer.

@@ -38,8 +38,8 @@ summary: >-
   (ChatGPT, 2026-11-30 to 2026-12-01): performative stability does not
   "generally establish perfect predictive accuracy, the disappearance of
   every Goodhart effect, or degradation of the environment". A79 calls
-  this a narrowing of CLAIM-1410. Read in TERM-183's sense, it is an
-  objection, since CLAIM-1410 says stability removes the Goodhart effect.
+  this a narrowing of [CLAIM-1410](CLAIM-1410.md). Read in [TERM-183](../terms.d/TERM-183.md)'s sense, it is an
+  objection, since [CLAIM-1410](CLAIM-1410.md) says stability removes the Goodhart effect.
   The construction and the diagnosis are the assistant's. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
@@ -51,7 +51,7 @@ summary: >-
 
 ## What it objects to
 
-CLAIM-1410: "A ranking retrained on the web its last version induced
+[CLAIM-1410](CLAIM-1410.md): "A ranking retrained on the web its last version induced
 removes, at a performatively stable point, its Goodhart effect, since a
 stable ranking is optimal for the web it faces". Its defeat condition: "A
 performatively stable ranking that is not accurate on the distribution it
@@ -86,41 +86,41 @@ Before use, the signal carries one bit about quality. At the stable point
 with ε = 1, the ranking is Bayes-optimal for its web and stable under
 retraining. Still, no ranking of x can be right about more than 69% of
 pages, and x carries 0.22 bits. Poor pages faking the signal is a route to
-the indicator that does not pass through quality. That is TERM-183's
+the indicator that does not pass through quality. That is [TERM-183](../terms.d/TERM-183.md)'s
 Goodhart effect, and it is present at stability. With ε = 0, nothing is
 faked and nothing is lost. So the loss comes from the response, not from
 the construction.
 
 ## Why an objection, and not a fix to the term
 
-There were two ways to file A79 §4.4. One was an objection to CLAIM-1410.
-The other was a note narrowing TERM-183 to the sense CLAIM-1410 uses. This
+There were two ways to file A79 §4.4. One was an objection to [CLAIM-1410](CLAIM-1410.md).
+The other was a note narrowing [TERM-183](../terms.d/TERM-183.md) to the sense [CLAIM-1410](CLAIM-1410.md) uses. This
 filing takes the objection, for three reasons:
 
-- **TERM-183 is the record's sense, and CLAIM-1410 uses it.** TERM-183's
+- **[TERM-183](../terms.d/TERM-183.md) is the record's sense, and [CLAIM-1410](CLAIM-1410.md) uses it.** [TERM-183](../terms.d/TERM-183.md)'s
   sense is the indicator's lost "information about its target ... because
   those it governs act on the indicator by routes that do not pass through
-  the target". CLAIM-1410's body reads the effect as "the ranking's accuracy
+  the target". [CLAIM-1410](CLAIM-1410.md)'s body reads the effect as "the ranking's accuracy
   decaying under its own deployment", which is the lag between a fit and
   the web it is scored on. Narrowing the term to the lag would make the
   claim true by redefining the word it uses.
-- **Narrowing the term would break DISTINCTION-003.** Its criterion is the
+- **Narrowing the term would break [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md).** Its criterion is the
   indicator's relation to its target, measured by "a falling correlation"
   under use against before use. In the construction that correlation falls
   and stays fallen at stability.
-- **Narrowing the term would cut it off from CLAIM-1397's adversarial
-  variant.** CLAIM-1397 reads SEO as Manheim and Garrabrant's adversarial
+- **Narrowing the term would cut it off from [CLAIM-1397](CLAIM-1397.md)'s adversarial
+  variant.** [CLAIM-1397](CLAIM-1397.md) reads SEO as Manheim and Garrabrant's adversarial
   and causal Goodhart. Those are losses of information, which retraining
   does not touch.
 
 The change the objection points to, which waits on the owner, is to restate
-CLAIM-1410: retraining removes the lag, and only signals costly to forge
-remove the Goodhart effect (CLAIM-1397).
+[CLAIM-1410](CLAIM-1410.md): retraining removes the lag, and only signals costly to forge
+remove the Goodhart effect ([CLAIM-1397](CLAIM-1397.md)).
 
 ## What it does not say
 
-- That every stable ranking keeps the effect. CLAIM-1410's own exception
+- That every stable ranking keeps the effect. [CLAIM-1410](CLAIM-1410.md)'s own exception
   stands.
-- Anything against CLAIM-1410's second half. The Campbell effect, the
+- Anything against [CLAIM-1410](CLAIM-1410.md)'s second half. The Campbell effect, the
   induced web, is present at stability, and the gap between stable and
   optimal grows with ε.

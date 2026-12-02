@@ -25,9 +25,9 @@ implementations: []
 summary: >-
   Greenblatt, Shlegeris, Sachan and Roger (2024), ICML 2024; arXiv
   2312.06942. In the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
-  motivating draft), row 14 (A85 §10), named in NOTE-138 and NOTE-1195, and
+  motivating draft), row 14 (A85 §10), named in [NOTE-138](../notes.d/NOTE-138.md) and [NOTE-1195](../notes.d/NOTE-1195.md), and
   one of the three works of the "institutional turn" the outline's F67 files
-  as an objection to CLAIM-tmpadqie. It bears also on CLAIM-1390 (alignment
+  as an objection to [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). It bears also on [CLAIM-1390](../claims.d/CLAIM-1390.md) (alignment
   distributed across a governed organization). Unverified until read.
 ---
 
@@ -45,6 +45,6 @@ Greenblatt, Shlegeris, Sachan and Roger (2024), ICML 2024; arXiv 2312.06942.
 
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 14 (A85 §10), named in
-NOTE-138 and NOTE-1195, and one of the three works of the "institutional
-turn" the outline's F67 files as an objection to CLAIM-tmpadqie. It bears
-also on CLAIM-1390 (alignment distributed across a governed organization).
+[NOTE-138](../notes.d/NOTE-138.md) and [NOTE-1195](../notes.d/NOTE-1195.md), and one of the three works of the "institutional
+turn" the outline's F67 files as an objection to [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). It bears
+also on [CLAIM-1390](../claims.d/CLAIM-1390.md) (alignment distributed across a governed organization).

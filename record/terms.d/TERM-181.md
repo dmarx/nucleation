@@ -99,15 +99,15 @@ into four: validated domain, authorized jurisdiction, legitimate jurisdiction
 and effective reach. It then says that "optimization jurisdiction" means the
 authorized one: "We use optimization jurisdiction principally to concern the
 domain of decisions over which a criterion is made authoritative."
-DISTINCTION-tmpnhzl6 binds the four, with TERM-tmpiq223, TERM-tmpno7px and
-TERM-tmpranqq as the other sides.
+[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) binds the four, with [TERM-tmpiq223](TERM-tmpiq223.md), [TERM-tmpno7px](TERM-tmpno7px.md) and
+[TERM-tmpranqq](TERM-tmpranqq.md) as the other sides.
 
 This addresses two of the limits above:
 - **"A and L are not independent."** A sets the authorized domain and L the
   effective reach. A lever used without authority is reach beyond the grant.
 - **"Adequate normative criterion" needs a standard.** Legitimate
   jurisdiction names the domain that standard would fix. It still does not
-  supply the standard (QUESTION-485).
+  supply the standard ([QUESTION-485](../questions.d/QUESTION-485.md)).
 
 A85 §2.2 makes a three-way cut: productive competence, effective
 jurisdiction and legitimate jurisdiction. Its "effective jurisdiction" is

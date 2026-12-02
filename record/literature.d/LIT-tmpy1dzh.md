@@ -24,7 +24,7 @@ implementations: []
 summary: >-
   Prunkl (2024), Minds and Machines. In the audit A79-A85.md §9 (A85,
   ChatGPT, of that manuscript's motivating draft), row 29 (A85 §16): threats
-  to human autonomy from AI. It bears on CLAIM-tmpadqie. A85 says its
+  to human autonomy from AI. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its
   characterizations of these works rest on "abstracts or accessible
   descriptions"; everything said of the work here is unverified until read.
   Unverified until read.
@@ -44,6 +44,6 @@ Prunkl (2024), Minds and Machines.
 
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 29 (A85 §16): threats
-to human autonomy from AI. It bears on CLAIM-tmpadqie. A85 says its
+to human autonomy from AI. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its
 characterizations of these works rest on "abstracts or accessible
 descriptions"; everything said of the work here is unverified until read.

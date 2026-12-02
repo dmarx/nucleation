@@ -33,10 +33,10 @@ summary: >-
   motivating draft), row 7 (A85 §7). The outline's F68 is a dated note that
   it grounds AI's incompleteness in human institutions, outside support for
   the first clause of the manuscript's thesis claim, "So-called alignment is
-  an organizational problem that precedes AI", filed in pull request #925
-  and not yet on staging. It bears also on CLAIM-728 (residual control) and
-  CLAIM-1210 (implicit contracts), the record's incomplete-contracting line,
-  read from Grossman and Hart (LIT-2745) and Hart (LIT-2776). Unverified
+  an organizational problem that precedes AI", filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925)
+  and not yet on staging. It bears also on [CLAIM-728](../claims.d/CLAIM-728.md) (residual control) and
+  [CLAIM-1210](../claims.d/CLAIM-1210.md) (implicit contracts), the record's incomplete-contracting line,
+  read from Grossman and Hart ([LIT-2745](LIT-2745.md)) and Hart ([LIT-2776](LIT-2776.md)). Unverified
   until read.
 ---
 
@@ -59,7 +59,7 @@ and in the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
 motivating draft), row 7 (A85 §7). The outline's F68 is a dated note that it
 grounds AI's incompleteness in human institutions, outside support for the
 first clause of the manuscript's thesis claim, "So-called alignment is an
-organizational problem that precedes AI", filed in pull request #925 and not
-yet on staging. It bears also on CLAIM-728 (residual control) and CLAIM-1210
+organizational problem that precedes AI", filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and not
+yet on staging. It bears also on [CLAIM-728](../claims.d/CLAIM-728.md) (residual control) and [CLAIM-1210](../claims.d/CLAIM-1210.md)
 (implicit contracts), the record's incomplete-contracting line, read from
-Grossman and Hart (LIT-2745) and Hart (LIT-2776).
+Grossman and Hart ([LIT-2745](LIT-2745.md)) and Hart ([LIT-2776](LIT-2776.md)).

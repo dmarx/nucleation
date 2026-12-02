@@ -120,7 +120,7 @@ failure; that turn is filed by another group.
 A60 §8.12.2 of the exchange "Branch · Branch · Propose Executive Summaries"
 (ChatGPT, 2026-11-30 to 2026-12-01), "Assurance requires access to relevant
 distinctions": "Suppose a productive process is evaluated through an
-observation map h." By CLAIM-535 a policy can meet a set of acceptable-action
+observation map h." By [CLAIM-535](CLAIM-535.md) a policy can meet a set of acceptable-action
 conditions only if every observation class admits a common acceptable
 action; "An assurance mechanism can face the same informational
 limitation." "Adding further evaluators using the same representation need
@@ -133,10 +133,10 @@ the checks share a disposition to use their powers; in A60 they share the
 observation map through which they see what they check. The second needs no
 motive: evaluators who merge the same circumstances fail together on the
 cases that circumstance-merging hides, however independent their offices
-and incentives. CLAIM-1002 holds the general form, that parallel routes help
+and incentives. [CLAIM-1002](CLAIM-1002.md) holds the general form, that parallel routes help
 only insofar as their failures are independent. A60 names the shared cause
-for assurance, and CLAIM-535 makes it exact: adding an evaluator that reads
-through h cannot separate circumstances h merges. It is within CLAIM-535's
+for assurance, and [CLAIM-535](CLAIM-535.md) makes it exact: adding an evaluator that reads
+through h cannot separate circumstances h merges. It is within [CLAIM-535](CLAIM-535.md)'s
 scope, an evaluator being an organization that acts (concludes) on what it
 observes. The claim's statement names "dispositions to check", so a
 revision to cover both routes, independence of the dispositions and of the

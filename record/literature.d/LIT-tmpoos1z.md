@@ -26,11 +26,11 @@ summary: >-
   organizational-origins-of-misalignment, outline item F70
   (scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md,
   §6b), and in the audit A79-A85.md item 3.10 as a provenance route that
-  reaches nothing: CLAIM-1397 ("SEO is adversarial and causal Goodhart")
-  names its categories with no LIT behind them. LEAD-311 plans its reading.
-  It bears on CLAIM-1397, TERM-183 (Goodhart effect), DISTINCTION-003,
-  CLAIM-1410 and the outline's F59 (which Goodhart sense performative
-  stability removes), and on SYNTHESIS-128. Unverified until read.
+  reaches nothing: [CLAIM-1397](../claims.d/CLAIM-1397.md) ("SEO is adversarial and causal Goodhart")
+  names its categories with no LIT behind them. [LEAD-311](../leads.d/LEAD-311.md) plans its reading.
+  It bears on [CLAIM-1397](../claims.d/CLAIM-1397.md), [TERM-183](../terms.d/TERM-183.md) (Goodhart effect), [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md),
+  [CLAIM-1410](../claims.d/CLAIM-1410.md) and the outline's F59 (which Goodhart sense performative
+  stability removes), and on [SYNTHESIS-128](../syntheses.d/SYNTHESIS-128.md). Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-1397 TERM-183 DISTINCTION-003 CLAIM-1410 SYNTHESIS-128 — Proposed; the entries this registration bears on -->
@@ -49,8 +49,8 @@ Deferred. Unread, it grounds nothing. Named in the manuscript
 organizational-origins-of-misalignment, outline item F70
 (scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md,
 §6b), and in the audit A79-A85.md item 3.10 as a provenance route that
-reaches nothing: CLAIM-1397 ("SEO is adversarial and causal Goodhart") names
-its categories with no LIT behind them. LEAD-311 plans its reading. It bears
-on CLAIM-1397, TERM-183 (Goodhart effect), DISTINCTION-003, CLAIM-1410 and
+reaches nothing: [CLAIM-1397](../claims.d/CLAIM-1397.md) ("SEO is adversarial and causal Goodhart") names
+its categories with no LIT behind them. [LEAD-311](../leads.d/LEAD-311.md) plans its reading. It bears
+on [CLAIM-1397](../claims.d/CLAIM-1397.md), [TERM-183](../terms.d/TERM-183.md) (Goodhart effect), [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md), [CLAIM-1410](../claims.d/CLAIM-1410.md) and
 the outline's F59 (which Goodhart sense performative stability removes), and
-on SYNTHESIS-128.
+on [SYNTHESIS-128](../syntheses.d/SYNTHESIS-128.md).

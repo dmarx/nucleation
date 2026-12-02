@@ -28,7 +28,7 @@ summary: >-
   2686-2708; arXiv 2204.11966. In the audit A79-A85.md §9 (A85, ChatGPT, of
   that manuscript's motivating draft), row 4 (A85 §4.1), as Carroll's
   earlier recommender work on induced preference shifts; A85 names no title
-  and the audit identifies this as probable. It bears on CLAIM-tmpadqie. A85
+  and the audit identifies this as probable. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85
   says its characterizations of these works rest on "abstracts or accessible
   descriptions"; everything said of the work here is unverified until read.
   Unverified until read.
@@ -50,6 +50,6 @@ Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 4 (A85 §4.1), as
 Carroll's earlier recommender work on induced preference shifts; A85 names
 no title and the audit identifies this as probable. It bears on
-CLAIM-tmpadqie. A85 says its characterizations of these works rest on
+[CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works rest on
 "abstracts or accessible descriptions"; everything said of the work here is
 unverified until read.

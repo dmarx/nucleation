@@ -31,9 +31,9 @@ summary: >-
   motivating draft), row 13 (A85 §9.1), with Soares et al. (2015) and Orseau
   and Armstrong (2016), as the corrigibility literature: the interlocutor of
   the outline's F64, "a corrigible model does not make a correctable
-  organization", to be filed as a claim resting on CLAIM-523 within the
-  limit of CLAIM-511. CIRL and the off-switch game were left unfiled as "ML
-  practice" in the curation entry of 2026-10-18 (005957); ADR-048 files any
+  organization", to be filed as a claim resting on [CLAIM-523](../claims.d/CLAIM-523.md) within the
+  limit of [CLAIM-511](../claims.d/CLAIM-511.md). CIRL and the off-switch game were left unfiled as "ML
+  practice" in the curation entry of 2026-10-18 (005957); [ADR-048](../decisions.d/ADR-048.md) files any
   work the owner wants, and the owner said on 2026-12-02 "file the
   outstanding works". Unverified until read.
 ---
@@ -57,8 +57,8 @@ and in the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
 motivating draft), row 13 (A85 §9.1), with Soares et al. (2015) and Orseau
 and Armstrong (2016), as the corrigibility literature: the interlocutor of
 the outline's F64, "a corrigible model does not make a correctable
-organization", to be filed as a claim resting on CLAIM-523 within the limit
-of CLAIM-511. CIRL and the off-switch game were left unfiled as "ML
-practice" in the curation entry of 2026-10-18 (005957); ADR-048 files any
+organization", to be filed as a claim resting on [CLAIM-523](../claims.d/CLAIM-523.md) within the limit
+of [CLAIM-511](../claims.d/CLAIM-511.md). CIRL and the off-switch game were left unfiled as "ML
+practice" in the curation entry of 2026-10-18 (005957); [ADR-048](../decisions.d/ADR-048.md) files any
 work the owner wants, and the owner said on 2026-12-02 "file the outstanding
 works".

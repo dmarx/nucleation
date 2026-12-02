@@ -93,7 +93,7 @@ A4's table of questions and measures, kept as A's:
 - inadequacies injected without the participants' knowledge of when, so
   that recognition is measured, not only response.
 
-## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A83 §10.3, §10.4 and §15.6, and the overlap with CASE-364
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A83 §10.3, §10.4 and §15.6, and the overlap with [CASE-364](../cases.d/CASE-364.md)
 
 **What to measure (A83 §10.4).** A gives seven governing capabilities of
 the owner, each with "Possible measurement": "Recognition | Detect
@@ -107,7 +107,7 @@ appropriate intellectual activity after a failure or participant
 replacement"; "Migration | Move the acquired organization to an
 alternative environment without losing specified capabilities".
 Recognition and Authorization are this lead's "recognizes" and
-"authorizes"; the other five break TERM-180's constitutional capability
+"authorizes"; the other five break [TERM-180](../terms.d/TERM-180.md)'s constitutional capability
 into tasks this lead did not list.
 
 **The unaided condition is a diagnostic, not the baseline.** A83 §10.4:
@@ -119,9 +119,9 @@ capacity can coexist with an increase in appropriately governed
 distributed capability." §10.3: "The correct comparator is not unaided
 human performance". This qualifies the item above, "a measure of the
 humans' unassisted ability … taken with the automation withdrawn": keep
-it, as QUESTION-504 says a joint score cannot show it, but read it beside
-the supported measure, by CLAIM-675's trajectory and not as the standard.
-It also answers ARG-266's second critical question, that the census
+it, as [QUESTION-504](../questions.d/QUESTION-504.md) says a joint score cannot show it, but read it beside
+the supported measure, by [CLAIM-675](../claims.d/CLAIM-675.md)'s trajectory and not as the standard.
+It also answers [ARG-266](../arguments.d/ARG-266.md)'s second critical question, that the census
 "records decisions, not the owner's capacity to notice or revise
 unaided": this lead, with A's seven measures in both conditions, is the
 study that would measure it. A83 §15.6 adds the condition that matters
@@ -130,20 +130,20 @@ it cannot establish that the user's standing remains effective when they
 disagree", so the injected inadequacies should include some where the
 assistant's reading is the inadequate one.
 
-**Overlap with CASE-364 (from the audit of A60 to A69, §7).** CASE-364
+**Overlap with [CASE-364](../cases.d/CASE-364.md) (from the audit of A60 to A69, §7).** [CASE-364](../cases.d/CASE-364.md)
 has run, in a model, the mechanism this lead would look for in people:
-capacity learned by doing and lost with disuse (CLAIM-605's dynamics),
+capacity learned by doing and lost with disuse ([CLAIM-605](../claims.d/CLAIM-605.md)'s dynamics),
 with a restriction that removes the doing and lifts only on capacity
 shown, giving a self-confirming loop, a recoverability deadline (1.98
 time units at its parameters) and a split between a practice route that
-cannot ignite and a training route that can. CLAIM-673 (Active) states
+cannot ignite and a training route that can. [CLAIM-673](../claims.d/CLAIM-673.md) (Active) states
 the conditional governance trap the same dynamics give when the
 arrangement does the governing work. So the model is done; what remains
 for this lead is the human study: whether governing capacities in a Luria
-collective have the exercise-dependent, threshold dynamics CASE-364
+collective have the exercise-dependent, threshold dynamics [CASE-364](../cases.d/CASE-364.md)
 assumes, at what automation share, and whether a training route (a
-capacity added directly) keeps them. The design should cite CASE-364 and
-CLAIM-673 as the mechanism under test and not propose it anew; its
+capacity added directly) keeps them. The design should cite [CASE-364](../cases.d/CASE-364.md) and
+[CLAIM-673](../claims.d/CLAIM-673.md) as the mechanism under test and not propose it anew; its
 outcome can also count against them, if capacity holds under rising
 automation with no route to practice.
 

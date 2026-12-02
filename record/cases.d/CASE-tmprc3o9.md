@@ -27,10 +27,10 @@ illustrates:
 summary: >-
   A's constructions, from A46 §1.2 and A58 §§7.10.1 to 7.10.3 of the
   exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT,
-  2026-11-30 to 2026-12-01), from the manuscript sketch: CLAIM-1357's "Why
+  2026-11-30 to 2026-12-01), from the manuscript sketch: [CLAIM-1357](../claims.d/CLAIM-1357.md)'s "Why
   the second half follows" in symbols, with the burden stipulated linear.
   A46's closing note calls it "a direct separating argument supporting
-  CLAIM-1357, not an empirical result". The run, its controls and its limit
+  [CLAIM-1357](../claims.d/CLAIM-1357.md), not an empirical result". The run, its controls and its limit
   (a non-monotone burden) are the assistant's (Claude, in this session).
   Outline item F5 of the work organizational-origins-of-misalignment. The
   constructions are A's (ChatGPT, at A46 and A58 of the exchange "Branch ·
@@ -133,7 +133,7 @@ A non-implication, as A says: "It establishes a non-implication rather than
 a general empirical account of the relationship between component
 performance and organizational adequacy." Raising a component's fidelity
 to a fixed direction can raise an unjustified burden, so fidelity at one
-level does not entail adequacy at the level above (CLAIM-1357's second
+level does not entail adequacy at the level above ([CLAIM-1357](../claims.d/CLAIM-1357.md)'s second
 half). The controls show the sign comes from the direction, not from
 fidelity: with h = 0 the same rise adds nothing, and with h < 0 it helps.
 

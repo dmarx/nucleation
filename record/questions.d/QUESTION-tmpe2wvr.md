@@ -20,8 +20,8 @@ summary: >-
   principles, operating rules and delegated working procedures, in the
   exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT,
   2026-11-30 to 2026-12-01). The record holds that precedence,
-  jurisdiction and suspension vary apart (CLAIM-057) and that a constraint
-  may not govern its own authority (CLAIM-086). Neither orders the layers,
+  jurisdiction and suspension vary apart ([CLAIM-057](../claims.d/CLAIM-057.md)) and that a constraint
+  may not govern its own authority ([CLAIM-086](../claims.d/CLAIM-086.md)). Neither orders the layers,
   so no claim is filed. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -57,27 +57,27 @@ agree:
 
 ## What the record holds, and why it does not settle it
 
-- **CLAIM-057** [A], by ARG-001 [A]: precedence, jurisdiction and
+- **[CLAIM-057](../claims.d/CLAIM-057.md)** [A], by [ARG-001](../arguments.d/ARG-001.md) [A]: precedence, jurisdiction and
   suspension can vary independently. "An organization can therefore
   possess a formally absolute safety rule whose practical significance is
   weak because another process controls entry into the domain in which the
   rule applies." So an order by precedence is not an order by effect. It
   does not say whether amendment authority follows precedence.
-- **CLAIM-086** [A]: a constraint may govern conduct without governing the
+- **[CLAIM-086](../claims.d/CLAIM-086.md)** [A]: a constraint may govern conduct without governing the
   conditions under which it remains authoritative. So no layer orders
   itself, and the order must be fixed from outside each layer. It does not
   say from where.
-- **CLAIM-720** [P]: no delegation confers authority over a person's
+- **[CLAIM-720](../claims.d/CLAIM-720.md)** [P]: no delegation confers authority over a person's
   standing to make claims against the arrangement. That fixes a top,
   beyond every delegated layer, but not the order beneath it.
-- **CLAIM-1220** [P]: unity of activity does not need unity of authority.
+- **[CLAIM-1220](../claims.d/CLAIM-1220.md)** [P]: unity of activity does not need unity of authority.
   It allows differentiated layers, but does not order them.
-- **QUESTION-481** [O] asks who may authorize changes to an arrangement's
+- **[QUESTION-481](QUESTION-481.md)** [O] asks who may authorize changes to an arrangement's
   governing structure, and which protections lie beyond revision. An answer
   to its boundary clause would supply the top layer. This question asks
   for the order beneath that boundary, and whether amendment and
   precedence agree.
-- **THEORY-1957** [P] (Schlager and Ostrom's bundle of rights, operational
+- **[THEORY-1957](../theory.d/THEORY-1957.md)** [P] (Schlager and Ostrom's bundle of rights, operational
   against collective-choice) is outside material. It distinguishes rights
   to act from rights to set the rules of acting, and does not order
   constitutional layers.
@@ -90,12 +90,12 @@ agree:
   The second would be a case in which a layer that may amend another is
   subordinate to it in conflict, as a legislature is to a constitution it
   may amend by a special procedure.
-- Where jurisdiction over classification sits in that order. CLAIM-057
+- Where jurisdiction over classification sits in that order. [CLAIM-057](../claims.d/CLAIM-057.md)
   says it can sit apart, and the manuscript's case of a rule in a model's
-  context needs it placed: CLAIM-tmptkuii, filed in the same batch, holds
+  context needs it placed: [CLAIM-tmptkuii](../claims.d/CLAIM-tmptkuii.md), filed in the same batch, holds
   that precedence does not settle effect where the model classifies
   applicability.
-- Whether the order is formal or effective. CLAIM-tmp226pa, filed in the
+- Whether the order is formal or effective. [CLAIM-tmp226pa](../claims.d/CLAIM-tmp226pa.md), filed in the
   same batch, holds that the same formal authority to amend can give
   different participants different reach. An order of formal amendment
   authority may therefore not be the order in which the layers can

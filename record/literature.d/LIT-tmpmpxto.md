@@ -28,7 +28,7 @@ summary: >-
   Sciences Communications; arXiv 2502.02528. In the audit A79-A85.md §9
   (A85, ChatGPT, of that manuscript's motivating draft), row 22 (A85 §14):
   alignment as a relationship that shapes the person, part of the discourse
-  the outline's Chapter 1 step 6 surveys. It bears on CLAIM-tmpadqie. A85
+  the outline's Chapter 1 step 6 surveys. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85
   says its characterizations of these works rest on "abstracts or accessible
   descriptions"; everything said of the work here is unverified until read.
   Unverified until read.
@@ -49,6 +49,6 @@ Kirk, Gabriel, Summerfield, Vidgen and Hale (2025), Humanities and Social Scienc
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 22 (A85 §14): alignment
 as a relationship that shapes the person, part of the discourse the
-outline's Chapter 1 step 6 surveys. It bears on CLAIM-tmpadqie. A85 says its
+outline's Chapter 1 step 6 surveys. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its
 characterizations of these works rest on "abstracts or accessible
 descriptions"; everything said of the work here is unverified until read.

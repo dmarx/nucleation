@@ -25,7 +25,7 @@ implementations: []
 summary: >-
   Zhu, Lu, Ding and Lee (2026), AI and Ethics. In the audit A79-A85.md §9
   (A85, ChatGPT, of that manuscript's motivating draft), row 26 (A85 §16),
-  among recent work on oversight. It bears on CLAIM-tmpadqie and the
+  among recent work on oversight. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and the
   outline's F64. A85 says its characterizations of these works rest on
   "abstracts or accessible descriptions"; everything said of the work here
   is unverified until read. Unverified until read.
@@ -45,7 +45,7 @@ Zhu, Lu, Ding and Lee (2026), AI and Ethics.
 
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 26 (A85 §16), among
-recent work on oversight. It bears on CLAIM-tmpadqie and the outline's F64.
+recent work on oversight. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and the outline's F64.
 A85 says its characterizations of these works rest on "abstracts or
 accessible descriptions"; everything said of the work here is unverified
 until read.

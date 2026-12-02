@@ -47,9 +47,9 @@ summary: >-
   not raise the same normative concerns"), and A60 §8.10.5, in the
   exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT,
   2026-11-30 to 2026-12-01). It gives the deskilling worry a
-  discriminator: CLAIM-673's erosion matters where the eroded capacities
-  are TERM-180's constitutional ones, and CLAIM-624's duty to keep means of
-  correction is what binds. Tested against CLAIM-1456, it keeps access
+  discriminator: [CLAIM-673](CLAIM-673.md)'s erosion matters where the eroded capacities
+  are [TERM-180](../terms.d/TERM-180.md)'s constitutional ones, and [CLAIM-624](CLAIM-624.md)'s duty to keep means of
+  correction is what binds. Tested against [CLAIM-1456](CLAIM-1456.md), it keeps access
   rather than retained individual competence. The wording is A's
   (ChatGPT, at A54 and A60 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
@@ -92,23 +92,23 @@ standing and governability."
 
 ## The join, tested
 
-- **CLAIM-673** (Active) says an arrangement that does the work by which
+- **[CLAIM-673](CLAIM-673.md)** (Active) says an arrangement that does the work by which
   governing capacities are kept can erode the capacity to govern it. It
   does not say that these are the losses that matter more than others.
-- **CLAIM-676** (Active) assesses assistance by the participation it
+- **[CLAIM-676](CLAIM-676.md)** (Active) assesses assistance by the participation it
   enables or displaces. It sorts losses by the worth of the activity, not
   by its role in governing the arrangement.
-- **CLAIM-624** (Proposed) makes the duty to "maintain feasible means for
+- **[CLAIM-624](CLAIM-624.md)** (Proposed) makes the duty to "maintain feasible means for
   relevant violations to become knowable, contestable and correctable" a
   second-order duty of answerability. It supplies the "must".
-- **TERM-180** (Proposed) individuates the capacities: constitutional
+- **[TERM-180](../terms.d/TERM-180.md)** (Proposed) individuates the capacities: constitutional
   capabilities let constituents take part "in determining, contesting,
   evaluating and revising" purposes and arrangements, "functional and
   context-dependent, not an intrinsic classification of skills", and
   "can be distributed". Its body has A's sentence that "The more delicate
   question concerns externalization of constitutional capacity", as a
   motivation for a term, not as a claim.
-- **CLAIM-1456** (Proposed) bars reading the claim as a demand on retained
+- **[CLAIM-1456](CLAIM-1456.md)** (Proposed) bars reading the claim as a demand on retained
   individual competence: a single retained-capacity model "cannot carry
   conclusions about net empowerment". The statement therefore says
   "effectively available, personally or through accountable alternatives",
@@ -117,25 +117,25 @@ standing and governability."
   representations, independent assurance or effective means of
   intervention").
 
-Under ADR-075 the join passes as an explanatory integration: it settles a
+Under [ADR-075](../decisions.d/ADR-075.md) the join passes as an explanatory integration: it settles a
 comparison the components leave open, between two supports equal in
 capacity lost and participation displaced, one productive and one
-governing, which this sorts and CLAIM-673 and CLAIM-676 do not.
+governing, which this sorts and [CLAIM-673](CLAIM-673.md) and [CLAIM-676](CLAIM-676.md) do not.
 
 ## The gap, and the slot fixed
 
-The audit's gap: "'governing' capacities are not individuated". TERM-180
+The audit's gap: "'governing' capacities are not individuated". [TERM-180](../terms.d/TERM-180.md)
 individuates them relative to an arrangement, which is a slot that could
-absorb any case (ADR-075's free parameter). The claim fixes it: the
+absorb any case ([ADR-075](../decisions.d/ADR-075.md)'s free parameter). The claim fixes it: the
 capacities are governing relative to the arrangement whose support is in
 question, and the five A54 lists are their content for an assistant that
-keeps a body of work. It is the user-scale form of CLAIM-tmpyignp's
-evolving schema and of CLAIM-1449's question whether delegation to an
-assistant grows the capacity to govern; CLAIM-1355 is the population form.
+keeps a body of work. It is the user-scale form of [CLAIM-tmpyignp](CLAIM-tmpyignp.md)'s
+evolving schema and of [CLAIM-1449](CLAIM-1449.md)'s question whether delegation to an
+assistant grows the capacity to govern; [CLAIM-1355](CLAIM-1355.md) is the population form.
 
 ## What it does not say
 
-- Not that productive deskilling never matters; CLAIM-676's participation
+- Not that productive deskilling never matters; [CLAIM-676](CLAIM-676.md)'s participation
   can make it matter on other grounds.
-- Not that governing capacities have the threshold dynamics of CLAIM-605;
-  whether they do is LEAD-291's.
+- Not that governing capacities have the threshold dynamics of [CLAIM-605](CLAIM-605.md);
+  whether they do is [LEAD-291](../leads.d/LEAD-291.md)'s.

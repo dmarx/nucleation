@@ -25,7 +25,7 @@ summary: >-
   §9 (A85, ChatGPT, of that manuscript's motivating draft), row 28 (A85
   §16): that controlling AI requires the humans in the loop to keep
   learning, close to the outline's point that correctability can fall with
-  the model unchanged (F64). It bears on CLAIM-tmpadqie. A85 says its
+  the model unchanged (F64). It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its
   characterizations of these works rest on "abstracts or accessible
   descriptions"; everything said of the work here is unverified until read.
   Unverified until read.
@@ -47,6 +47,6 @@ Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 28 (A85 §16): that
 controlling AI requires the humans in the loop to keep learning, close to
 the outline's point that correctability can fall with the model unchanged
-(F64). It bears on CLAIM-tmpadqie. A85 says its characterizations of these
+(F64). It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these
 works rest on "abstracts or accessible descriptions"; everything said of the
 work here is unverified until read.

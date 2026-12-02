@@ -18,10 +18,10 @@ summary: >-
   A62 §9.25.5 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30), "Historical preservation has
   legitimate limits", against A62 §§9.25.3 and 9.25.4 on historical
-  continuity and supersession. It sharpens QUESTION-552's third part
+  continuity and supersession. It sharpens [QUESTION-552](QUESTION-552.md)'s third part
   ("What to erase"), which asks it for retrieval economy, into a normative
   conflict: a person's authority to withdraw information against
-  CLAIM-tmp0eior's fourth ground for keeping an entry, historical
+  [CLAIM-tmp0eior](../claims.d/CLAIM-tmp0eior.md)'s fourth ground for keeping an entry, historical
   accountability, and against the record's own rule of retirement by
   status, never deletion. The question's wording is the assistant's
   (Claude, in this session), from A's (ChatGPT, at A62 of the exchange
@@ -48,7 +48,7 @@ obligations to avoid maintaining unnecessary personal information." And:
 does not independently override every competing requirement."
 
 A gives no rule for the conflict. The record has one side of it.
-CLAIM-tmp0eior counts historical accountability as a ground for keeping
+[CLAIM-tmp0eior](../claims.d/CLAIM-tmp0eior.md) counts historical accountability as a ground for keeping
 an entry that frequency does not price, and the record retires by status
 and never deletes. Nothing it holds says when withdrawal should win, or
 what a removal must keep so that what depended on the removed entry is
@@ -63,5 +63,5 @@ memory keeps in each case, with a showing that it keeps past action
 accountable to the degree the governing purpose requires (§9.25.3) while
 honouring the withdrawal. A partial answer would separate the cases where
 restricted access meets both demands from those where only deletion meets
-the withdrawal. QUESTION-552's third part asks the economic version; an
+the withdrawal. [QUESTION-552](QUESTION-552.md)'s third part asks the economic version; an
 answer to this one has to be checked against it.

@@ -40,7 +40,7 @@ complements:
 summary: >-
   A52 §4.19.4 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "an additional reason
-  for maintaining organizational history". CLAIM-361 holds that relief is
+  for maintaining organizational history". [CLAIM-361](CLAIM-361.md) holds that relief is
   judged against a fixed reference profile, and its A38 keeps that
   profile as a record; this claim turns the requirement on the
   organization's own memory, which is the bridge from frustration and
@@ -72,7 +72,7 @@ different judgement:
 previous outcomes. It concerns preserving the conditions under which
 developmental transformations remain intelligible and assessable."
 
-**Why the first holds.** Under CLAIM-361, relief is a strict enlargement
+**Why the first holds.** Under [CLAIM-361](CLAIM-361.md), relief is a strict enlargement
 of the compatibility complex over a fixed reference set D₀, and a demand
 excised from evaluation "has changed the comparison and has not been
 satisfied". A demand satisfied and a demand dropped both leave the
@@ -80,10 +80,10 @@ current profile with no violation of it. So any judgement computed from
 the present profile alone gives the same verdict on both. Telling them
 apart needs D₀, which only a record of the earlier profile supplies.
 
-**Why the second holds.** CLAIM-518: normative judgements about an
+**Why the second holds.** [CLAIM-518](CLAIM-518.md): normative judgements about an
 organization's reform can depend on diachronic relations that present
 states do not show. Whether a revision was an amendment by a valid
-procedure or an excision (CLAIM-361's A38 case, where "The observable loss
+procedure or an excision ([CLAIM-361](CLAIM-361.md)'s A38 case, where "The observable loss
 of B could be identical. Yet the causal histories differ") is such a
 relation. Requirements before and after do not fix it.
 
@@ -99,12 +99,12 @@ keeper for the judgement, which is a dependence and not an incapacity.
 
 ## Where it sits
 
-- **CLAIM-361** (Active) requires the reference profile for judging
+- **[CLAIM-361](CLAIM-361.md)** (Active) requires the reference profile for judging
   relief; A38's "The second lets us assess transformation without
   confusing it with satisfaction" is close to the first loss. What is new
   here is the turn to the organization's own memory and the other two
   losses.
-- **CLAIM-tmpe9pqt** (Proposed, from the same exchange) says a memory should
+- **[CLAIM-tmpe9pqt](CLAIM-tmpe9pqt.md)** (Proposed, from the same exchange) says a memory should
   keep unresolved obstructions as objects. This claim says why a memory
   must keep the demands and their amendments as well: without them the
   organization cannot tell whether an obstruction was relieved.
@@ -116,8 +116,8 @@ keeper for the judgement, which is a dependence and not an incapacity.
 
 - **Not that every record of outcomes is wasted.** A says memory is "not
   merely" outcomes.
-- **Not that keeping the profile suffices.** CLAIM-361's other conditions
+- **Not that keeping the profile suffices.** [CLAIM-361](CLAIM-361.md)'s other conditions
   (an identified organization at both times, an explicit correspondence)
   are still needed.
-- **Not that the memory pays.** CLAIM-tmpe9pqt's limit applies: retention
+- **Not that the memory pays.** [CLAIM-tmpe9pqt](CLAIM-tmpe9pqt.md)'s limit applies: retention
   pays where expected use covers its cost.

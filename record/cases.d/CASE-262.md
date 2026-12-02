@@ -130,7 +130,7 @@ These extend the design; they do not change what it tests. This case
 measures unassisted performance during and after withdrawal, which is A69's
 fourth condition only. The second and third would separate capability left
 in the learner from capability left in a portable apparatus and from
-capability tied to one provider, which is CLAIM-675's question (judge
+capability tied to one provider, which is [CLAIM-675](../claims.d/CLAIM-675.md)'s question (judge
 support by the capabilities it leaves) asked of an apparatus as well as a
 person. The extra arms change the object from one practised skill to a
 service relationship, so they would make a different, larger study. The

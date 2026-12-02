@@ -39,10 +39,10 @@ complements:
 summary: >-
   A56 §6.5.2 and §6.5.4, in the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01). The first half,
-  harm where jurisdiction exceeds the validated family, is CLAIM-1457's;
+  harm where jurisdiction exceeds the validated family, is [CLAIM-1457](CLAIM-1457.md)'s;
   the converse, that wider validation does not authorize, and the point
   that gaining influence is no valid amendment, are new. The second applies
-  CLAIM-743's rule, that a normative position changes only by the exercise
+  [CLAIM-743](CLAIM-743.md)'s rule, that a normative position changes only by the exercise
   of a valid power, to a grant of jurisdiction. The wording is A's
   (ChatGPT, at A56 of the exchange "Branch · Branch · Propose Executive
   Summaries"); adopting it is the owner's call.
@@ -75,25 +75,25 @@ of the conditions under which it operates."
 
 ## What it rests on, and what it adds
 
-- **CLAIM-1457** (Proposed; the owner's pointer, the assistant's wording): a
+- **[CLAIM-1457](CLAIM-1457.md)** (Proposed; the owner's pointer, the assistant's wording): a
   shortcut "does harm exactly where deployment extends its authority over
   cases where the correlate and the truthmaker come apart", and limiting
   its jurisdiction to its family prevents it. That is the direction
   jurisdiction beyond competence.
-- **CLAIM-743** (Proposed): a normative position changes legitimately only
+- **[CLAIM-743](CLAIM-743.md)** (Proposed): a normative position changes legitimately only
   "by the exercise of a valid normative power over it". Read of a grant of
   jurisdiction, it is why influence acquired is not authority acquired.
-- **TERM-181** (Proposed): optimization jurisdiction, "the domain of
+- **[TERM-181](../terms.d/TERM-181.md)** (Proposed): optimization jurisdiction, "the domain of
   decisions over which the criterion has authority".
 
 New: the converse direction (competence beyond jurisdiction, where
-validation does not authorize), and the amendment point. CLAIM-722 and
-CLAIM-720 make the same move for a wrongdoer's success and for an imposed
-arrangement; CLAIM-1443's "jurisdictional expansion", "where the
+validation does not authorize), and the amendment point. [CLAIM-722](CLAIM-722.md) and
+[CLAIM-720](CLAIM-720.md) make the same move for a wrongdoer's success and for an imposed
+arrangement; [CLAIM-1443](CLAIM-1443.md)'s "jurisdictional expansion", "where the
 criterion gains influence over further domains", is the pathology the
-amendment point names as unauthorized. Under ADR-075 it is an independent
+amendment point names as unauthorized. Under [ADR-075](../decisions.d/ADR-075.md) it is an independent
 hypothesis: a view on which validated competence is a sufficient ground
-of authority keeps CLAIM-1457 and CLAIM-743 and denies the converse.
+of authority keeps [CLAIM-1457](CLAIM-1457.md) and [CLAIM-743](CLAIM-743.md) and denies the converse.
 
 ## What it does not say
 

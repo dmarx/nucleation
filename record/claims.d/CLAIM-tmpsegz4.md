@@ -42,7 +42,7 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30 to
   2026-12-01): "Misalignment can concern the development of the wrong
   organizational functions". Filed after a search of the gamed-evaluators
-  line and the record (below). CLAIM-1355 holds the governing pair, and
+  line and the record (below). [CLAIM-1355](CLAIM-1355.md) holds the governing pair, and
   this claim generalizes it to the others. The wording is A's (ChatGPT, at
   A50 and A52 of the exchange "Branch · Branch · Propose Executive
   Summaries"); adopting it is the owner's call.
@@ -86,17 +86,17 @@ The outline asked for the gamed-evaluators line to be searched before
 filing. The search covered that line's 75 claims and the record's claims on
 rates outrunning one another.
 
-- **CLAIM-1355 (Proposed)** holds the governing pair: "organizations ...
+- **[CLAIM-1355](CLAIM-1355.md) (Proposed)** holds the governing pair: "organizations ...
   develop faster than the human capacities required to govern them, so
   that a governance system can be improving and still be becoming
   inadequate". It is the fourth row, and its note says the arithmetic is
   trivial once a required level grows.
-- **CLAIM-705 (Proposed, demonstrated)** holds the first row's arithmetic
+- **[CLAIM-705](CLAIM-705.md) (Proposed, demonstrated)** holds the first row's arithmetic
   for challenges: at most μ/λ resolved in time.
-- **CLAIM-1530 (Proposed)** holds the first row for review.
-- **CLAIM-462 (Active)** holds that effectiveness can grow while
+- **[CLAIM-1530](CLAIM-1530.md) (Proposed)** holds the first row for review.
+- **[CLAIM-462](CLAIM-462.md) (Active)** holds that effectiveness can grow while
   correctability decays. That is the fourth row, by different relations.
-- **QUESTION-471** asks the first row of this record itself.
+- **[QUESTION-471](../questions.d/QUESTION-471.md)** asks the first row of this record itself.
 
 No entry holds the general form: that relative rates across functions are a
 source of misalignment that needs no defective function.
@@ -104,11 +104,11 @@ source of misalignment that needs no defective function.
 ## What it needs, and does not have
 
 - **Each pair is asserted.** A52's only model, the fluid backlog Ḃ = λ − μ,
-  shows the first row and is CLAIM-705's arithmetic.
+  shows the first row and is [CLAIM-705](CLAIM-705.md)'s arithmetic.
 - **A rate for each function** would be needed to test the claim. The record
   has none outside the first and fourth rows.
 - **A52 expects "differentiated characteristic rates"** from the timescale
-  argument of CLAIM-478 (Proposed). This claim needs only that the rates can
+  argument of [CLAIM-478](CLAIM-478.md) (Proposed). This claim needs only that the rates can
   differ, not that they must.
 
 ## What it does not say

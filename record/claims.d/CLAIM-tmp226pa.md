@@ -49,7 +49,7 @@ summary: >-
   reachability set R_P(c₀; B, H) and the split of physical, authorized and
   normatively appropriate reachability. Its parts are held and the join is
   not. It bears on the owner's U21 of the exchange "Propose Executive
-  Summaries" (CLAIM-tmpyignp): a schema that should evolve with its user
+  Summaries" ([CLAIM-tmpyignp](CLAIM-tmpyignp.md)): a schema that should evolve with its user
   evolves only as far as the user can reach a revision. The wording is A's (ChatGPT, at A64 of the exchange "Branch ·
   Branch · Propose Executive Summaries"); adopting it is the owner's call.
 ---
@@ -92,33 +92,33 @@ required for restoration."
 
 ## What it rests on
 
-- CLAIM-571 (Active, demonstrated): the threshold for reaching a
+- [CLAIM-571](CLAIM-571.md) (Active, demonstrated): the threshold for reaching a
   configuration is the least, over admissible paths, of the peak
   requirement along the path, and can exceed what holding it costs. R_P is
   that threshold indexed by who is moving and by which paths are
   authorized; recovery after disruption is a reaching problem.
-- CLAIM-523 (Active): correctability, that a fitting revision can be carried
+- [CLAIM-523](CLAIM-523.md) (Active): correctability, that a fitting revision can be carried
   out within deadline and resources, is a separate achievement from the
   standing to demand it. Amendment authority is standing; reach is
   correctability for the configuration itself.
 
 ## How it sits with the record
 
-- CLAIM-727 (Active): authority over a decision is not authority over the
+- [CLAIM-727](CLAIM-727.md) (Active): authority over a decision is not authority over the
   conditions of challenging it. This claim is the amendment-side twin: the
   right to amend is not the means to.
-- CLAIM-1378: a collective can hold formal rights and lack the readiness
+- [CLAIM-1378](CLAIM-1378.md): a collective can hold formal rights and lack the readiness
   for a transition. That is the collective case; this one compares two
   holders of the same right.
-- CLAIM-731: friction can move from the exercise of power to its
+- [CLAIM-731](CLAIM-731.md): friction can move from the exercise of power to its
   contestation with formal authority unchanged. Raising the cost of
   amendment for some holders is one way it moves.
-- CLAIM-686 (Active): where claims fail of legibility, volitional efficacy
+- [CLAIM-686](CLAIM-686.md) (Active): where claims fail of legibility, volitional efficacy
   or correctability, the dependent lacks effective means of influence.
   A consumer like A64's Consumer B, whose reach is empty, is in that
   position over the configuration that governs their service.
 
-- CLAIM-tmpyignp (the owner's): no memory schema is right for every user,
+- [CLAIM-tmpyignp](CLAIM-tmpyignp.md) (the owner's): no memory schema is right for every user,
   and the right one evolves with the user's demands. A64's example is that
   claim's schema revision with its cost counted: two users entitled to
   revise their schemas can differ in whether the revision is within reach.

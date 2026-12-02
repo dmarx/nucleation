@@ -74,7 +74,7 @@ condition with the others held fixed:
   realization?
 
 An obstruction is individuated, relative to the declared criterion, by
-which of these arms moves its failures. This is LEAD-081's design
+which of these arms moves its failures. This is [LEAD-081](LEAD-081.md)'s design
 (intervene on one condition while the others stay fixed) carried over from
 testing governance-induced frustration to individuating an obstruction.
 
@@ -98,10 +98,10 @@ its generating conditions. A common symptom is not sufficient." And: "The
 relationship is individuated relative to a declared explanatory criterion
 and a collection of relevant perturbations."
 
-A first instance is now filed and run, CLAIM-tmpj6rbi, from A56 §6.12.6's
+A first instance is now filed and run, [CLAIM-tmpj6rbi](../claims.d/CLAIM-tmpj6rbi.md), from A56 §6.12.6's
 eligibility system with "one defective rule". Under overload a class
 repair that resolves k pending challenges per review lifts the share
-resolved in time from μ/λ (CLAIM-705) to min(1, kμ/λ) when every challenge
+resolved in time from μ/λ ([CLAIM-705](../claims.d/CLAIM-705.md)) to min(1, kμ/λ) when every challenge
 is of the class. When only a share q is, the ceiling is
 min(1, q + μ/λ − q/k), and it is reached only by holding class reviews to
 full batches. That bears on this lead's design in two ways. The class-level
@@ -110,9 +110,9 @@ so the null arm should vary that share as well as persistence. And knowing
 the class is not enough: review must be reorganized around it, so the
 comparison should include a responder that knows the class and still
 reviews class-blind. The instance charges nothing for inferring the class,
-so this lead's first caution still stands. CLAIM-tmpalgym is the formal
+so this lead's first caution still stands. [CLAIM-tmpalgym](../claims.d/CLAIM-tmpalgym.md) is the formal
 instance of the individuation criterion this lead tests (the cycle class).
 The stage stays `idea`; whether to advance it to `specified`, and to add
-CLAIM-tmpalgym to `advances`, waits on the owner. The
+[CLAIM-tmpalgym](../claims.d/CLAIM-tmpalgym.md) to `advances`, waits on the owner. The
 quotations are A's; the revision and the note are the assistant's (Claude,
 in this session).

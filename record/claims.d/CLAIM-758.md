@@ -346,10 +346,10 @@ expressive." §9.15.4 restates this claim's version 2 correctly, with
 collateral forgetting counted.
 
 What the record now holds for the memory side is a comparison of designs,
-not a time course. CLAIM-tmpjdp78 (Proposed, filed 2026-12-02) constructs
+not a time course. [CLAIM-tmpjdp78](CLAIM-tmpjdp78.md) (Proposed, filed 2026-12-02) constructs
 two schemas both adequate for the present demands, the one cheaper to run
 costing more to amend, under a stated condition on the upkeep of compiled
-operations. That is this claim's signature in CLAIM-754's frontier terms
+operations. That is this claim's signature in [CLAIM-754](CLAIM-754.md)'s frontier terms
 for a schema, without its time course: nothing in the construction is
 continued stabilization of one memory. So it corroborates neither this
 claim nor its analogue's dynamics; it shows the end states can differ as

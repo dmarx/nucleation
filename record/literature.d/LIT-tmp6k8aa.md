@@ -33,8 +33,8 @@ summary: >-
   §6b) and in A46-A48.md item 8.4 ("Register both, and Bostrom (2014)") for
   the outline's Chapter 1 step 6, beside Gabriel (2020) and CIRL, as the
   source of the agent-centred framing the manuscript sets itself against. It
-  bears on CLAIM-1359 (selectional convergence, which the outline sets
-  beside Bostrom), CLAIM-tmpadqie, and LIT-3309, the 2012 paper. Unverified
+  bears on [CLAIM-1359](../claims.d/CLAIM-1359.md) (selectional convergence, which the outline sets
+  beside Bostrom), [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), and [LIT-3309](LIT-3309.md), the 2012 paper. Unverified
   until read.
 ---
 
@@ -56,5 +56,5 @@ organizational-origins-of-misalignment, outline item F70
 and in A46-A48.md item 8.4 ("Register both, and Bostrom (2014)") for the
 outline's Chapter 1 step 6, beside Gabriel (2020) and CIRL, as the source of
 the agent-centred framing the manuscript sets itself against. It bears on
-CLAIM-1359 (selectional convergence, which the outline sets beside Bostrom),
-CLAIM-tmpadqie, and LIT-3309, the 2012 paper.
+[CLAIM-1359](../claims.d/CLAIM-1359.md) (selectional convergence, which the outline sets beside Bostrom),
+[CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), and [LIT-3309](LIT-3309.md), the 2012 paper.

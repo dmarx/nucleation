@@ -10,9 +10,9 @@
   non-composition construction, the fast-slow bound, class repair, the
   erosion model, the signal threshold, recognition against correction,
   the one-bit and two-user schema cases, developmental inadequacy of a
-  schema, and ADR-069's effect on findings. About 40 dated notes on held
+  schema, and [ADR-069](record/decisions.d/ADR-069.md)'s effect on findings. About 40 dated notes on held
   entries record what the sketch supports or qualifies; changes they
-  propose wait on the owner. F36 and F65 failed ADR-075 and were not
+  propose wait on the owner. F36 and F65 failed [ADR-075](record/decisions.d/ADR-075.md) and were not
   filed.
 
 ### Changed

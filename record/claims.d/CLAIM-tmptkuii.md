@@ -39,10 +39,10 @@ summary: >-
   A64 §§10.5.2 to 10.5.4 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), Proposition
   10.1, applied to "the steering of an individual LLM". It specializes
-  CLAIM-057 and CLAIM-086, with ARG-001's Northstar construction, to a rule
+  [CLAIM-057](CLAIM-057.md) and [CLAIM-086](CLAIM-086.md), with [ARG-001](../arguments.d/ARG-001.md)'s Northstar construction, to a rule
   carried in a model's context where the governed model holds the
   jurisdictional classification. Filed as a claim rather than a note on
-  CLAIM-086 so that the manuscript's answer to constitution-carried
+  [CLAIM-086](CLAIM-086.md) so that the manuscript's answer to constitution-carried
   steering has its own entry. The wording is A's (ChatGPT, at A64 of the
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
@@ -97,11 +97,11 @@ pathways".
 
 ## What it adds to the record
 
-CLAIM-057 holds that precedence, jurisdiction and suspension vary apart, in
+[CLAIM-057](CLAIM-057.md) holds that precedence, jurisdiction and suspension vary apart, in
 its own words "a formally absolute safety rule whose practical significance
-is weak because another process controls entry into the domain". ARG-001
+is weak because another process controls entry into the domain". [ARG-001](../arguments.d/ARG-001.md)
 shows it on Northstar, where moving severity classification changes
-outcomes. CLAIM-086 holds that a constraint may govern conduct without
+outcomes. [CLAIM-086](CLAIM-086.md) holds that a constraint may govern conduct without
 governing the conditions of its own authority. What this claim adds is the
 case in which the process that controls entry is the one the rule governs.
 The model is the classifier of J and E, so its precedence-ranked rules

@@ -60,8 +60,8 @@ summary: >-
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "Distinguishing four
   domains", with A85 §2.2's three quantities (productive competence,
   effective and legitimate jurisdiction). It separates the senses that
-  TERM-181's "domain of decisions over which J has authority" runs
-  together, and answers TERM-181's limit that "A and L are not
+  [TERM-181](../terms.d/TERM-181.md)'s "domain of decisions over which J has authority" runs
+  together, and answers [TERM-181](../terms.d/TERM-181.md)'s limit that "A and L are not
   independent": A is the authorized domain, L sets the effective reach.
   The binding and the tests are the assistant's (Claude, in this session).
   The wording is A's (ChatGPT, at A58 of the exchange "Branch · Branch ·
@@ -80,14 +80,14 @@ criterion J, distinguish:"
 
 | Side | A58 §7.2.2 | Entry |
 |---|---|---|
-| Validated domain | "The circumstances in which the associated decision procedure has been adequately shown to perform its declared function." | TERM-tmpiq223 |
-| Authorized jurisdiction | "The decisions the process has been granted permission to determine through pursuit of J." | TERM-181 |
-| Legitimate jurisdiction | "The decisions over which that authorization is normatively justified." | TERM-tmpno7px |
-| Effective reach | "The decisions and circumstances the process can actually influence through its activity." | TERM-tmpranqq |
+| Validated domain | "The circumstances in which the associated decision procedure has been adequately shown to perform its declared function." | [TERM-tmpiq223](../terms.d/TERM-tmpiq223.md) |
+| Authorized jurisdiction | "The decisions the process has been granted permission to determine through pursuit of J." | [TERM-181](../terms.d/TERM-181.md) |
+| Legitimate jurisdiction | "The decisions over which that authorization is normatively justified." | [TERM-tmpno7px](../terms.d/TERM-tmpno7px.md) |
+| Effective reach | "The decisions and circumstances the process can actually influence through its activity." | [TERM-tmpranqq](../terms.d/TERM-tmpranqq.md) |
 
-TERM-181 is the authorized side. A58 says so: "We use optimization
+[TERM-181](../terms.d/TERM-181.md) is the authorized side. A58 says so: "We use optimization
 jurisdiction principally to concern the domain of decisions over which a
-criterion is made authoritative." TERM-181's own wording, the domain over
+criterion is made authoritative." [TERM-181](../terms.d/TERM-181.md)'s own wording, the domain over
 which J has authority "through A and L", joins authority (A) and levers
 (L). This distinction splits that phrase: A gives the authorized
 jurisdiction, and L gives the effective reach.
@@ -96,7 +96,7 @@ A85 §2.2 makes a three-way cut: productive competence, effective
 jurisdiction and legitimate jurisdiction. "The paperclip problem arises
 when effective jurisdiction extends beyond legitimate jurisdiction, and the
 process's productive competence makes that extension consequential." That is
-the owner's thesis, CLAIM-1398, restated with these sides. A85 has no
+the owner's thesis, [CLAIM-1398](../claims.d/CLAIM-1398.md), restated with these sides. A85 has no
 authorized side, so it cannot tell a usurpation (reach beyond the grant)
 from an unjustified grant. A58 can.
 
@@ -111,14 +111,14 @@ Each pair is told apart by setting one kind of fact beside another:
   the process's activity makes a measurable difference.
 
 The first and third are observations. The second is a normative judgement,
-and its standard is QUESTION-485's open question.
+and its standard is [QUESTION-485](../questions.d/QUESTION-485.md)'s open question.
 
 ## What it does not say
 
 - That the four are exhaustive. A58 adds that a criterion "can also produce
   indirect consequences outside the domain in which its direct use is
   authorized", and counts these under effective reach.
-- That overreach is always one of the mismatches. CLAIM-1400 holds that
+- That overreach is always one of the mismatches. [CLAIM-1400](../claims.d/CLAIM-1400.md) holds that
   jurisdiction, not the objective, sets what an optimizer can harm. Its
   "jurisdiction" is sometimes the grant ("granted authority") and sometimes
   the reach ("the distribution of causal authority"). Read with this

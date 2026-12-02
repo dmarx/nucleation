@@ -26,8 +26,8 @@ illustrates:
 - CLAIM-535
 summary: >-
   A41's figure (one user needs {A, B} | {C, D}, another {A, C} | {B, D}),
-  cited by ARG-tmp19ven step 1 and CLAIM-tmpyignp as "a construction of
-  the kind CLAIM-535 licenses, not a result the record holds", given
+  cited by [ARG-tmp19ven](../arguments.d/ARG-tmp19ven.md) step 1 and [CLAIM-tmpyignp](../claims.d/CLAIM-tmpyignp.md) as "a construction of
+  the kind [CLAIM-535](../claims.d/CLAIM-535.md) licenses, not a result the record holds", given
   acceptable sets and run by the assistant: the fifteen partitions of four
   histories enumerated, with a control. The outline of the
   organizational-origins-of-misalignment manuscript lists it as a model to
@@ -43,7 +43,7 @@ summary: >-
 ## The case
 
 Histories H = {A, B, C, D}, actions {x, y}. A schema is a partition of H.
-By CLAIM-535 a schema admits a policy acceptable at every history exactly
+By [CLAIM-535](../claims.d/CLAIM-535.md) a schema admits a policy acceptable at every history exactly
 when, in each class, the acceptable sets of the histories it merges
 intersect.
 
@@ -68,7 +68,7 @@ of H, each tested by the criterion.
 | control, user 2 := user 1: two-class schemas adequate for both | 1 |
 | one user with overlapping sets, A(w₁) = {a}, A(w₂) = {a, b}, A(w₃) = {b} | two coarsest: w₁\|w₂w₃ and w₁w₂\|w₃ |
 
-The last row is CLAIM-535's policy-relativity bullet re-run, the
+The last row is [CLAIM-535](../claims.d/CLAIM-535.md)'s policy-relativity bullet re-run, the
 outline's w₁/w₂/w₃ case: even one user's coarsest adequate schemas can be
 several and incomparable.
 
@@ -83,5 +83,5 @@ several and incomparable.
   from one of them.
 
 Given its standing it cannot show that real users' demands differ this
-way, or how often. It is the instance ARG-tmp19ven's critical question 2
+way, or how often. It is the instance [ARG-tmp19ven](../arguments.d/ARG-tmp19ven.md)'s critical question 2
 names, now run; it adds no result about real users.

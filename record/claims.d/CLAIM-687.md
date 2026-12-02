@@ -209,7 +209,6 @@ For [LEAD-131](../leads.d/LEAD-131.md). This claim's bearer, "those who control"
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.13.1
 
-<!-- inactive-ok-file: CLAIM-677 — Proposed; the record's measure of what stays open to a non-adopter -->
 
 A54 §5.13 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the
 sketch's Section 5, relays this claim accurately ("the grounds for
@@ -231,7 +230,7 @@ What it supports, in A's voice: the claim's "indispensable" can be read as
 R₊ \ R₋ weighted by what the lost histories realize, relative to a
 declared participant and a declared withdrawal. That fits the note of
 2026-11-17's reading of "should rise with" as an ordering with other
-features held fixed, and sharpens CLAIM-677's measure, what remains open
+features held fixed, and sharpens [CLAIM-677](CLAIM-677.md)'s measure, what remains open
 to a non-adopter, into a comparison of two reachable sets. What it leaves
 open: the weighting, which A gives no rule for, so the definition orders
 arrangements only where one's lost set contains the other's. The

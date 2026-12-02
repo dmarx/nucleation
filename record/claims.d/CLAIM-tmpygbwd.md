@@ -48,9 +48,9 @@ summary: >-
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01): "Extend the
   compatibility framework from histories to policies", a policy-relative
   complex 𝒦_π(O) over the policies Π(O; B, H), "a manuscript-level
-  extension of CLAIM-347 using the distinction supplied by CLAIM-741". It
-  is well formed; CLAIM-347's body already holds the robust ∃∀ form, and
-  CLAIM-741 says the configuration complex cannot hold rights. The join,
+  extension of [CLAIM-347](CLAIM-347.md) using the distinction supplied by [CLAIM-741](CLAIM-741.md)". It
+  is well formed; [CLAIM-347](CLAIM-347.md)'s body already holds the robust ∃∀ form, and
+  [CLAIM-741](CLAIM-741.md) says the configuration complex cannot hold rights. The join,
   and the construction showing the complexes differ in faces and relief,
   are the assistant's (run with python3 -I). The wording is A's (ChatGPT,
   at A77 of the exchange "Branch · Branch · Propose Executive
@@ -79,15 +79,15 @@ independently establish the second."
 
 ## The join
 
-- CLAIM-347's body indexes the complex by organization, horizon and budget,
+- [CLAIM-347](CLAIM-347.md)'s body indexes the complex by organization, horizon and budget,
   and holds a robust form, 𝒦_f^rob, "the sets S for which one admissible
   policy meets every demand in S against every allowed insider behaviour.
   It is the same complex with a ∃∀ condition in place of ∃."
-- CLAIM-741: respecting a right that protects a choice is a property of a
+- [CLAIM-741](CLAIM-741.md): respecting a right that protects a choice is a property of a
   policy over the protected choices; A's test is
   ∀ e ∈ E_r(s): Outcome(s, e, π) ∈ Resp_N(r, e).
 
-Put the holder's protected exercises where CLAIM-347's robust form has
+Put the holder's protected exercises where [CLAIM-347](CLAIM-347.md)'s robust form has
 insiders' behaviour, and A77's 𝒦_π is that form: ∃ an admissible policy,
 ∀ protected exercises, the responses are permitted. So the object A calls
 a manuscript-level extension is already constructible on the record; what
@@ -96,7 +96,7 @@ from the history complex.
 
 ## The construction
 
-CLAIM-741's patient (CASE-283): c = 1 consent, c = 0 refusal; a = 1 treat,
+[CLAIM-741](CLAIM-741.md)'s patient ([CASE-283](../cases.d/CASE-283.md)): c = 1 consent, c = 0 refusal; a = 1 treat,
 a = 0 refrain. Demands: d1, treatment when the patient consents
 (π(1) = 1); d2, the right of refusal (π(0) = 0, any response to consent
 permitted). Policies: π_A(c) = c, π_B(c) = 1, π_0(c) = 0. At a low budget
@@ -124,7 +124,7 @@ Both singletons are faces of both complexes at both budgets. So:
   treats on consent and respects refusal, though the realized history
   shows no refusal overridden.
 - **Relief differs.** Adding π_A strictly enlarges the policy complex,
-  relief in CLAIM-347's sense for the same demands (CLAIM-361), and leaves
+  relief in [CLAIM-347](CLAIM-347.md)'s sense for the same demands ([CLAIM-361](CLAIM-361.md)), and leaves
   the history complex unchanged. A reorganization that secures the right
   is invisible to the history complex.
 

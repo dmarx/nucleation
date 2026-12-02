@@ -482,22 +482,22 @@ finding", whether "the relevant participants attend to the finding",
 whether "it changes an appropriate decision" and whether "it changes
 subsequent operative activity". "The first can often be investigated
 mechanically. The remaining components require evidence concerning actual
-organizational behavior." The same profile is in CLAIM-1451's body, from
+organizational behavior." The same profile is in [CLAIM-1451](CLAIM-1451.md)'s body, from
 A25 §11 of an earlier exchange, as A's programme.
 
 Against this claim: C_f and C_a split legibility into a finding produced
 and a finding seen; C_d is volitional efficacy; C_o is correctability
-carried through, which CLAIM-422 separates again from a capacity kept.
+carried through, which [CLAIM-422](CLAIM-422.md) separates again from a capacity kept.
 A67 §11.11.2 is this claim's "any can fail while the others hold" told of
 a validator: a finding "repeatedly reported" that "No participant has the
 resources to investigate" is "mechanically consequential while failing to
 become practically corrective". §11.11.3 adds a caution the claim leaves
 implicit: "The number of findings is not independently an appropriate
-optimization criterion", which is CLAIM-662's incentive seen from the
+optimization criterion", which is [CLAIM-662](CLAIM-662.md)'s incentive seen from the
 apparatus's side.
 
 Gap: none of the four components is measured for any finding of the
-record. The run in CLAIM-1451's note of today measures C_f for ADR-069's
+record. The run in [CLAIM-1451](CLAIM-1451.md)'s note of today measures C_f for [ADR-069](../decisions.d/ADR-069.md)'s
 rule (on the record itself it never fired), and nothing measures the
 other three. An application; the claim is unchanged. The wording is the
 assistant's (Claude, in this session); adopting it is the owner's call.

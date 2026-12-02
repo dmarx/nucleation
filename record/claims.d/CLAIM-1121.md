@@ -132,12 +132,12 @@ unchanged dynamics."
 What it qualifies: this claim's "cannot relieve frustration" holds for
 the complex it defines, C(g; D), whose faces ask only that some attainable
 history meet the demands. For the robust complex the inclusion does not
-carry over. CLAIM-582's witness is the instance: with ẏ = u + w and the
+carry over. [CLAIM-582](CLAIM-582.md)'s witness is the instance: with ẏ = u + w and the
 demand |y| ≤ 0.1 on [0, 1], the demand is a face of the existential
 complex under |w| ≤ 2 (w ≡ 0 meets it) and is not a face of the robust
 one; the hard constraint |w| ≤ 1 makes it a robust face, while the
-existential complex does not grow. Both halves are held: CLAIM-582's
-robustness clause, and the ∃∀ complex in CLAIM-347's "Later versions"
+existential complex does not grow. Both halves are held: [CLAIM-582](CLAIM-582.md)'s
+robustness clause, and the ∃∀ complex in [CLAIM-347](CLAIM-347.md)'s "Later versions"
 (A41 §5's 𝒦_f^rob). No new claim is needed.
 
 The assistant would propose that the claim's statement say "existential

@@ -42,10 +42,10 @@ complements:
 - CLAIM-361
 summary: >-
   A75 §2.4 of the exchange "Branch · Branch · Propose Executive
-  Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), on CLAIM-564: "This
+  Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), on [CLAIM-564](CLAIM-564.md): "This
   result gives us a formal account of how an existing organization can make
   contingent trade-offs appear necessary", with a privacy example that is
-  A's. CLAIM-564's body already separates structural from scarcity
+  A's. [CLAIM-564](CLAIM-564.md)'s body already separates structural from scarcity
   implications; the step from an implication to its appearing necessary to
   someone, which A leaves unstated, is filled by the assistant as an
   indistinguishability on the options in view. The wording is A's
@@ -58,7 +58,7 @@ summary: >-
 
 ## The claim
 
-A75 §2.4, after deriving CLAIM-564's antitone implications: "As resources
+A75 §2.4, after deriving [CLAIM-564](CLAIM-564.md)'s antitone implications: "As resources
 become more restricted, additional implications can arise." Its example:
 
 | Available arrangement | Convenient | Shares personal data |
@@ -78,15 +78,15 @@ aside the vacuous case, as this claim does.
 
 ## The derivation
 
-CLAIM-564 holds the formal part. With Q(b) the configurations affordable at
+[CLAIM-564](CLAIM-564.md) holds the formal part. With Q(b) the configurations affordable at
 b and Ψ_b(S) those in Q(b) meeting every demand in S, an implication S → T
 is valid at b when Ψ_b(S) ⊆ Ψ_b(T); it is then valid at every lower budget,
 and one valid at b and not without a budget "holds only because the
 affordable configurations bundle the demands" (its corollary 3, the
-counterpart of CLAIM-586's split between being short of resources and
+counterpart of [CLAIM-586](CLAIM-586.md)'s split between being short of resources and
 being structurally frustrated).
 
-What A's "appear necessary" needs, and CLAIM-564 does not state, is why
+What A's "appear necessary" needs, and [CLAIM-564](CLAIM-564.md) does not state, is why
 the bundling looks like necessity. The assistant's step: whether S → T
 holds at b is fixed by the incidence on Q(b); whether it holds without a
 budget depends on configurations outside Q(b) as well. Two architectures
@@ -94,7 +94,7 @@ that agree on Q(b), one with an unbundling configuration above b and one
 without, give the same incidence on everything affordable and differ in
 whether the implication is structural. So no evidence drawn from the
 affordable options tells a scarcity implication from a structural one.
-In CASE-212, at 1 ≤ b < 2 the implications 2 → 3 and 3 → 2 hold over both
+In [CASE-212](../cases.d/CASE-212.md), at 1 ≤ b < 2 the implications 2 → 3 and 3 → 2 hold over both
 affordable configurations; the configurations that break them, q₁₂ and
 q₁₃, cost 2 and 3 and are invisible at that budget.
 
@@ -107,19 +107,19 @@ organization."
 
 ## Where it meets the record
 
-- CLAIM-747: the options in view may have been narrowed by the
+- [CLAIM-747](CLAIM-747.md): the options in view may have been narrowed by the
   relationship that offers them, so the necessity they display can be
   produced as well as found. This claim says why the narrowing passes for
-  necessity; CLAIM-747 says what follows for justification.
-- CLAIM-361: unbundling meets the original demands together and is relief;
+  necessity; [CLAIM-747](CLAIM-747.md) says what follows for justification.
+- [CLAIM-361](CLAIM-361.md): unbundling meets the original demands together and is relief;
   resolving the trade-off by giving up the privacy demand is not.
 
 ## What it does not say
 
 - Not that every trade-off is contingent: implications valid without a
-  budget hold at every budget (CLAIM-564).
+  budget hold at every budget ([CLAIM-564](CLAIM-564.md)).
 - Not that the unbundling configuration is reachable, or affordable to
-  build: that is CLAIM-560's and CLAIM-571's separate question.
+  build: that is [CLAIM-560](CLAIM-560.md)'s and [CLAIM-571](CLAIM-571.md)'s separate question.
 - Not that people do in fact take such trade-offs for necessities; it
   says the options in view give them no ground to do otherwise. The
   privacy example is A's illustration, not evidence.

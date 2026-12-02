@@ -45,7 +45,7 @@ summary: >-
   2026-11-30 to 2026-12-01): "Our strongest argument is not that
   organizational alignment is an alternative to model alignment". It ties
   the thesis to the owner's producer–consumer frame of U14
-  (QUESTION-555). The gap in the body is the assistant's. The wording is
+  ([QUESTION-555](../questions.d/QUESTION-555.md)). The gap in the body is the assistant's. The wording is
   A's (ChatGPT, at A71 of the exchange "Branch · Branch · Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -79,26 +79,26 @@ appeal for more attention to institutional governance."
 
 ## How it sits with the record
 
-- CLAIM-tmp5k0lc: alignment concerns the organization of a developing
+- [CLAIM-tmp5k0lc](CLAIM-tmp5k0lc.md): alignment concerns the organization of a developing
   service relationship, not only a producer's fidelity. This claim puts
   model alignment inside that relationship as one of its services, with
   the organization as its consumer.
-- CLAIM-1390: the functions of alignment can be distributed across a
+- [CLAIM-1390](CLAIM-1390.md): the functions of alignment can be distributed across a
   governed organization, which "complements alignment of the model". This
   claim is sharper: the model's alignment is not a complement placed
   beside the organization's but a service the organization consumes, so
   its adequacy is judged by the consumer's requirements.
-- CLAIM-tmpilo6f (the apparatus moves the joint frontier with the model
+- [CLAIM-tmpilo6f](CLAIM-tmpilo6f.md) (the apparatus moves the joint frontier with the model
   fixed) is the converse direction: the organization changes what the same
   model can do.
-- QUESTION-555 asks whether alignment can be derived from inquiry and
+- [QUESTION-555](../questions.d/QUESTION-555.md) asks whether alignment can be derived from inquiry and
   service provision; this is one step of that derivation.
 
 ## The gap
 
 That "the relevant demands upon model alignment develop partly through the
 development of that organization" is asserted, not derived. It would follow
-from CLAIM-tmp5k0lc's developmental clause (operation changes the
+from [CLAIM-tmp5k0lc](CLAIM-tmp5k0lc.md)'s developmental clause (operation changes the
 participants' requirements) if the organization's requirements of its
 model are among the requirements that change. Nothing in A71 shows they
 are; an organization could develop while asking the same of its model. The
