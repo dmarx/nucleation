@@ -1,0 +1,7 @@
+keep: CASE-138 ARG-025 TERM-121 CLAIM-1527
+add organization-of-perspective: CLAIM-417 | ARG-025 concludes it; about how perspectives are organized
+add organization-of-perspective: LEAD-113 LEAD-087 LEAD-099 LEAD-185 | gaps: advance this line's members
+add organization-of-perspective: QUESTION-264 QUESTION-118 | gaps: or file a root question instead
+link: TERM-121 complements CLAIM-424
+link: CLAIM-1527 complements CLAIM-329
+link: LEAD-331 advances CLAIM-1527 | carried-over gap, optional

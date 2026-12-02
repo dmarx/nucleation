@@ -9,7 +9,7 @@ statement: >-
   take up and exchange, not two fixed players, so the question–answer game a
   collective plays is not a two-player game between a questioner and a
   respondent
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -17,6 +17,14 @@ defeated_if: >-
   are fixed to distinct parts of it and never exchanged, so that the
   two-player picture fits it; or a showing that the exchange of roles
   changes nothing about what the game can produce.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries readiness as well, at ADR-085: it bears on QUESTION-524,
+    whose first line is readiness, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - game-theory
 - social-ontology
@@ -24,6 +32,7 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - learning-and-inquiry
+- readiness
 complements:
 - CLAIM-1031
 - CLAIM-1165

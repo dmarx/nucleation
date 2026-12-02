@@ -1,0 +1,1212 @@
+# Line view: pragmatic-transport
+
+*Generated 2026-12-02 by `scratch/formal/line_view.py` from the entries' frontmatter: the map of the line (ADR-tmprvith). It decides nothing. Voice, and why an entry is held back, are in the entries' prose and are not shown here.*
+
+## Members
+
+| scheme | in force | Proposed | retired | other | total |
+|---|---|---|---|---|---|
+| CLAIM | 114 | 160 | 37 | 0 | 311 |
+| QUESTION | 75 | 0 | 0 | 11 | 86 |
+| TERM | 27 | 6 | 9 | 0 | 42 |
+| CASE | 57 | 18 | 1 | 0 | 76 |
+| ARG | 2 | 11 | 22 | 0 | 35 |
+| DISTINCTION | 0 | 3 | 0 | 0 | 3 |
+| LEAD | 42 | 0 | 0 | 0 | 42 |
+
+## Open questions
+
+Most relied on first; the line's roots are usually at the top.
+
+- QUESTION-002: What survives when an utterance is translated, retold or rendered in another medium? (answers offered: CLAIM-115, CLAIM-133, CLAIM-139, CLAIM-204, CLAIM-220; bearing on it: CLAIM-147, CLAIM-202)
+- QUESTION-548: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations? (answers offered: CLAIM-1383, CLAIM-1391, CLAIM-1402, CLAIM-1419, CLAIM-1444; bearing on it: CLAIM-1354, CLAIM-1379, CLAIM-1382, CLAIM-1401, CLAIM-1434)
+- QUESTION-021: Is there a frame-independent communicative act that translations approximate, or is the act's identity constituted by a family of frame-relative realizations? (answers offered: CLAIM-111, CLAIM-137, CLAIM-151; bearing on it: CLAIM-002, CLAIM-115, CLAIM-220)
+- QUESTION-029: What constitutes the identity of a relationally organized communicative act, how can it be recognized apart from any one representation, and under which transformations does it persist? (answers offered: CLAIM-139, CLAIM-204, CLAIM-215; bearing on it: CLAIM-160, CLAIM-593)
+- QUESTION-550: What drives the emergence of sycophancy in language models, and do its kinds have different drivers? (answers offered: CLAIM-1387, CLAIM-1438, CLAIM-1446; bearing on it: CLAIM-1363, CLAIM-1372, CLAIM-1452)
+- QUESTION-001: To what extent can an utterance's pragmatic identity be reconstructed from a globally consistent collection of context-relative judgements, and what fails when it cannot? (answers offered: CLAIM-005; bearing on it: CLAIM-009, CLAIM-135, CLAIM-964)
+- QUESTION-027: Is there a relational signature of a communicative kind that is stable under admissible transformations, sufficient for a family of decisions and discriminating on designated contrasts, and can it be identified from the available probes, for decisions outside them, when the full latent model cannot? (answers offered: CLAIM-209; bearing on it: CLAIM-1027, CLAIM-1080)
+- QUESTION-167: Do word learners reason about an informative speaker, or only apply the size principle, when displays are built so that the two predict different bets? (answers offered: THEORY-816)
+- QUESTION-195: Does prior-scored translation without parallel data keep an error bound that falls in the common ground and the size of the source language when the languages are not uniform or the translators are lossy? (answers offered: THEORY-806)
+- QUESTION-209: Do listeners in reference and signalling games invert an informative speaker when alternatives and costs are manipulated with the uttered form held fixed, the model's parameters are set in advance, and its predictions are tested on trial-level data against a literal listener and a likelihood-only model? (answers offered: THEORY-785)
+- QUESTION-214: Do colour-naming systems stay near the information-bottleneck bound when the need distribution is measured independently of the naming data, and do lexicons in a second semantic domain? (answers offered: THEORY-791)
+- QUESTION-003: For a family of communicative decisions, what is the minimum information rate at which a translation preserves decision performance within a tolerance? (no answer offered, no claim bearing on it)
+- QUESTION-004: Does pragmatic drift under repeated reconstruction systematically increase or reduce measured contextual dependence? (bearing on it: CLAIM-105)
+- QUESTION-005: How can corresponding communicative environments and responses be operationalized without building the preferred notion of fidelity into the measurement procedure? (bearing on it: CLAIM-077, CLAIM-224, CLAIM-961, CLAIM-962)
+- QUESTION-006: Which pragmatic observables are conserved, exactly or within a bounded defect, by actual reconstruction kernels, and how does that depend on frame, genre and adaptation? (bearing on it: CLAIM-093, CLAIM-094, CLAIM-107, CLAIM-635, CLAIM-772)
+- QUESTION-010: Can a reconstruction chain preserve information sufficient for one family of pragmatic tasks while progressively destroying the relations needed to support another? (bearing on it: CLAIM-966, CLAIM-967)
+- QUESTION-012: When does reconstruction through an intermediate image preserve or degrade observational structure relative to direct text-to-text reconstruction? (bearing on it: CLAIM-087)
+- QUESTION-013: Under iterated transport, when do observational, structural and decision distortion converge together, diverge, or evolve independently? (bearing on it: CLAIM-031, CLAIM-081, CLAIM-114)
+- QUESTION-014: Does a stable speaker footing measurably reduce pragmatic drift relative to shifting frames, even when both drift lexically? (no answer offered, no claim bearing on it)
+- QUESTION-016: Under what conditions does iterated reconstruction preserve, or progressively destroy, task-relative sufficiency? (bearing on it: CLAIM-199)
+- QUESTION-017: Where the additive bound fails, what bound on accumulated drift holds when distortion is directed and need not satisfy the triangle inequality? (no answer offered, no claim bearing on it)
+- QUESTION-018: When a generator receives several conditions, what determines whether it preserves their conjunction and relational bindings? (bearing on it: CLAIM-123, CLAIM-321)
+- QUESTION-020: Can improving the interpreter substitute for information transmitted in the utterance, and at what rate–distortion trade-off? (bearing on it: CLAIM-199)
+- QUESTION-022: Beyond restriction-compatible kernels and kernels induced by one global kernel, which stochastic transports carry compatible empirical models to compatible ones and preserve global extendability: which conditions are necessary, and what does a transport that changes the cover do? (no answer offered, no claim bearing on it)
+- QUESTION-023: Can the opacity of insider vocabulary be a preservation target in its own right? (bearing on it: CLAIM-074, CLAIM-201)
+- QUESTION-024: Can a pragmatic frame be induced from examples of communicative behaviour, and does the induced frame transfer across different wordings? (no answer offered, no claim bearing on it)
+- QUESTION-026: Does categorical compositional semantics constrain transport between context-indexed empirical models, so that how a whole utterance's observables are carried is fixed by how its parts' are, and does the constraint reach past propositional content? (no answer offered, no claim bearing on it)
+- QUESTION-028: When does independently generalizable, intervention-relevant relational structure warrant treating a communicative category as a real effective kind rather than an arbitrary taxonomy? (bearing on it: CLAIM-402, CLAIM-954, CLAIM-955)
+- QUESTION-030: Which interventions tell the relations that constitute a communicative act from those that only accompany or diagnose it? (bearing on it: CLAIM-130)
+- QUESTION-031: When does a chosen family of observational probes separate the communicative realizations a task needs told apart, and when does it collapse distinct ones, beyond the cases in which the task's target and the probes' outcome laws are linear in one state? (bearing on it: CLAIM-193, CLAIM-574, CLAIM-590)
+- QUESTION-036: Can the admissible symmetries of a communicative kind be reconstructed from a sufficiently rich family of its observable realizations and transformations? (bearing on it: CLAIM-132, CLAIM-187, CLAIM-249)
+- QUESTION-050: Does a communicative act's identity split into a factor internal to the interpreter and a relational factor fixed by world and community, and which of the two must a translation preserve? (bearing on it: CLAIM-204)
+- QUESTION-052: Beyond linear decisions at the population level, if a kind's admissible transformations are given as a distribution over pairs of its realizations, is the top eigenspace of the pair operator, or the top left singular space when the transformations are directed, its stable, decision-sufficient signature, and what makes one span the signature when other spans tie? (bearing on it: CLAIM-976, CLAIM-977)
+- QUESTION-055: If communicative categories form a non-Boolean lattice, and the communicative object is a presheaf over contexts, over which base category is it one, and does some probe family split it into sectors that no probe connects? (no answer offered, no claim bearing on it)
+- QUESTION-067: For a test of pragmatic judgements, under what probe families do renderings count as operationally equivalent, so that a test of Spekkens's generalized noncontextuality applies and not only one of the sheaf or Kochen–Specker kind? (bearing on it: CLAIM-964)
+- QUESTION-073: Are teasing and reproach individuated by the speaker's communicative intention, or partly by a frame the parties sustain together and by their standing? (bearing on it: CLAIM-221, CLAIM-224, CLAIM-255)
+- QUESTION-074: Can the transport structure fitted to single transformations predict what receivers recover under a composition of transformations no data were fitted on, within the conditions under which approximate transports compose? (bearing on it: CLAIM-260)
+- QUESTION-075: Which tasks and which receivers fix the human criterion against which a measure of communicative fidelity is validated? (bearing on it: CLAIM-074, CLAIM-160, CLAIM-171, CLAIM-204, CLAIM-217, CLAIM-220, CLAIM-226, CLAIM-240, CLAIM-244)
+- QUESTION-076: Can readers judge footing and stance reliably and validly in the categories the designs use? (bearing on it: CLAIM-084)
+- QUESTION-096: When does a communicative cue change what an interpreter can recover from an unchanged internal state, and how can such an addressing effect be told apart from new information, added computation or a changed policy? (bearing on it: CLAIM-298)
+- QUESTION-102: Can a family of interpretations each feasible in its own context fail to admit a feasible global integration when a compatible global interpretation exists? (no answer offered, no claim bearing on it)
+- QUESTION-105: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else? (bearing on it: CLAIM-1427)
+- QUESTION-106: Can a textual instruction, a retrieved structured record and an activation intervention preserve the same pragmatic obligations across context shifts, judged on the decisions that matter and not on outputs or embeddings? (no answer offered, no claim bearing on it)
+- QUESTION-111: Which communicative distinctions remain recoverable by a bounded interpreter after a rendering, and how does the cost of recovering them change under framing? (bearing on it: CLAIM-304)
+- QUESTION-130: Does transport of evaluative representations between contexts, with the evaluated situation held fixed, admit a connection fixed by independently established relations rather than chosen, and is its holonomy around a loop of contexts ever nontrivial? (bearing on it: CLAIM-496, CLAIM-907)
+- QUESTION-137: Do human transmission chains converge to the learners' independently measured prior where their responses behave as posterior samples, and depart from it as the MAP analysis predicts where they behave as maximizers? (bearing on it: CLAIM-068, CLAIM-090)
+- QUESTION-141: For an asymmetric self-supervised objective, such as BYOL or SimSiam with a predictor and stop-gradient, does the eigenfunction characterization of spectral methods fail, or is it replaced by the singular functions of a non-self-adjoint operator? (no answer offered, no claim bearing on it)
+- QUESTION-160: Does the heat kernel of a metric tree satisfy the Hellinger Hölder and separation bounds of the multiscale hyperbolic diffusion theorem, with which Hölder exponent, and when does the diffusion operator of sampled data approximate a latent tree's heat kernel? (no answer offered, no claim bearing on it)
+- QUESTION-162: In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it? (no answer offered, no claim bearing on it)
+- QUESTION-177: Do the semantic rate–distortion frameworks beyond Zhao et al. and Chai et al., Liu, Zhang and Poor's among them, also treat meaning as a latent variable with a known joint law with the observation, or does any limit depend on a property of meaning beyond that law? (no answer offered, no claim bearing on it)
+- QUESTION-178: Is word co-occurrence close to independent, multiplicative binary attributes in the analogy families where spectral embeddings complete parallelograms, and does adding an interaction between two attributes break their parallelogram? (bearing on it: CLAIM-902)
+- QUESTION-182: Does the landmark readout of a learned contrastive density ratio keep its 1/m rate under a finite second moment of the ratio alone, without a uniform bound on it? (no answer offered, no claim bearing on it)
+- QUESTION-183: Does the spectral contrastive guarantee hold off a finite augmentation space, and is it non-vacuous on a real augmentation graph? (no answer offered, no claim bearing on it)
+- QUESTION-189: Does keeping every earlier round's data bound the error of a model refit on its own outputs beyond least squares with reused Gaussian covariates, when covariates are regenerated or the model class is nonlinear or over-parameterised? (no answer offered, no claim bearing on it)
+- QUESTION-190: Is the ε⁻² sample complexity of estimating the bisimulation metric between finite Markov chains from occupancy samples optimal, and does an estimator keep a polynomial guarantee on samples from one running trajectory? (no answer offered, no claim bearing on it)
+- QUESTION-200: Is the subspace-patching effect measured in GPT-2 Small's layer-8 MLP an instance of the dormant-direction construction, rather than two cancelling subspaces in that component, and does its dependence on the disconnected component replicate in a second model family? (no answer offered, no claim bearing on it)
+- QUESTION-210: Does the QQ equality of survey question-order data hold in question pairs chosen in advance by investigators other than its proposers, and does a classical model with memory, constrained to satisfy it, fit the per-pair tables as well as the projection model? (no answer offered, no claim bearing on it)
+- QUESTION-211: How far are independently trained latent spaces from a cosine-preserving map: is the held-out residual of the best orthogonal-times-scalar map close to that of the best linear map where anchor-based stitching works, and does the gap grow where it fails? (no answer offered, no claim bearing on it)
+- QUESTION-216: Does the output Fisher–Rao geometry agreement across language models replicate with released code, and does it fall when models are fitted to different laws while their activation geometry stays as it was, with only a small part of the shared eigenvector structure exceeding a fair law-matched null? (no answer offered, no claim bearing on it)
+- QUESTION-226: Does Pearl's Causality define intervention as surgery on autonomous equations throughout, in the chapters on identification and the do-calculus, on structural counterfactuals, and on whether do(x) is universal, and what conditions does it put on the surgery there? (no answer offered, no claim bearing on it)
+- QUESTION-321: For finitely many states, does "at least as informative in every bounded decision problem" imply simulation by a Markov kernel when the simulated experiment's outcome space is not standard Borel? (bearing on it: CLAIM-326)
+- QUESTION-323: After an anchoring comparison, is anchor-consistent knowledge more accessible on a measure first shown sensitive to direct priming, and does the difference go with the size of the estimate shift? (bearing on it: CLAIM-315)
+- QUESTION-336: Do the founding texts of non-eliminative ontic structural realism (Ladyman 1998, French and Ladyman 2003, Every Thing Must Go) keep relata while denying them every intrinsic identity-fixing feature, and so fall within Chakravartty's dilemma? (no answer offered, no claim bearing on it)
+- QUESTION-339: In a random sample of English-source human translations drawn without a named-entity or alignment filter, annotated by at least two annotators with agreement per category reported, how often per sentence does each language's translation add material for the target audience, and are measurement and entity explicitations the most frequent types? (no answer offered, no claim bearing on it)
+- QUESTION-345: Does a learned translation metric trained on synthetic hallucinations and perturbations detect errors and hallucinations from real systems, in pairs and kinds its training did not synthesise, as well as its synthetic tests report? (no answer offered, no claim bearing on it)
+- QUESTION-355: Measured against the agreement between two or more native raters scoring the same translations, how close does a reference-based metric such as COMET come to that ceiling in scoring the pragmatic adequacy of LLM translations of culturally loaded utterances into English, per pragmatic phenomenon, on items chosen in advance? (no answer offered, no claim bearing on it)
+- QUESTION-361: Is an organization's recursive production usefully understood as self-distillation, each realization generating a specification of its own effective organization that constrains how its successor is built, and if so, what makes the distillation the organization's own rather than run by an outside optimizer, and what makes a successor a good teacher as well as a faithful student? (bearing on it: CLAIM-957)
+- QUESTION-439: When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated? (bearing on it: CLAIM-620, CLAIM-621, CLAIM-622, CLAIM-1275)
+- QUESTION-448: Where does the criterion that a faithful translation preserves the source's distribution over communicative situations sit in the fidelity profile: is it one component of the profile, a weighting of several, or a rival to the profile; and does the divergence and tolerance it needs fix a ranking of failing renderings that the theory of fidelity is said not to fix? (bearing on it: CLAIM-214)
+- QUESTION-509: How common is signalling in language data, once it is estimated without the bias that makes plug-in signalling positive when the true marginals agree? (no answer offered, no claim bearing on it)
+- QUESTION-513: Does a pragmatic frame take part in determining which meaning becomes actual, or does it only select among descriptions of a meaning fixed without it? (no answer offered, no claim bearing on it)
+- QUESTION-531: Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them? (bearing on it: CLAIM-1243, CLAIM-1317, CLAIM-1319)
+- QUESTION-537: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can? (no answer offered, no claim bearing on it)
+- QUESTION-539: How do transmissible structures such as memes take part in forming, maintaining and transforming the organizations through which they become consequential, and when does the seed's own persistence matter to the organization's? (bearing on it: CLAIM-1214, CLAIM-1218, CLAIM-1230, CLAIM-1275, CLAIM-1285, CLAIM-1286, CLAIM-1310, CLAIM-1391, CLAIM-1402)
+- QUESTION-547: What do described experiences of delusions with mathematical content have in common, and is their felt certainty the felt quality of mathematical insight? (bearing on it: CLAIM-1354, CLAIM-1374, CLAIM-1385, CLAIM-1426, CLAIM-1433, CLAIM-1434)
+
+## Load-bearing members
+
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
+
+- CLAIM-350 (51), Active, demonstrated: Judgment preserved iff constant on fibres
+- TERM-027 (42), Active: cultural attractor
+- CASE-017 (39), Active: E1: synthetic three-state computations
+- TERM-008 (32), Active: transport
+- CASE-035 (31), Active: Solidarity, condemnation, humour: parity
+- CLAIM-141 (30), Active, demonstrated: Distributions help loops, not contextuality
+- CLAIM-342 (29), Active, interpretive: Unselected evidence, not action, stops lock-in
+- CASE-015 (27), Active: The telephone game
+- TERM-040 (26), Active: communicative kind
+- CLAIM-477 (25), Proposed, interpretive: Relata are to relations as realizations to specs
+- CLAIM-107 (23), Active, demonstrated: Harmonic observables keep their expectation
+- TERM-172 (23), Proposed: meme
+- CLAIM-635 (22), Active, demonstrated: Conserved observables remember the start
+- CLAIM-011 (21), Active, demonstrated: Correspondence must be independently anchored
+- CLAIM-1374 (19), Proposed, interpretive: The felt quality of insight is a rise in inferred precision credited to the content
+- TERM-015 (19), Active: fidelity (directed transport distortion)
+- TERM-030 (19), Active: frame (communicative situation)
+- TERM-043 (19), Active: fidelity (distortion profile)
+- CASE-018 (19), Active: "You blow it all on sex and booze", four speakers
+- CASE-041 (18), Active: FID and Projected GANs
+- CLAIM-106 (17), Active, interpretive: Pragmatic fidelity is graded, not equivalence
+- CLAIM-574 (16), Active, demonstrated: Yoneda distinctions grow with the probes
+- TERM-028 (16), Active: fidelity (inferential sufficiency)
+- TERM-033 (15), Active: fidelity (observational equivalence)
+- CASE-152 (15), Active: Absent attempt or unresponsive receiver
+- TERM-014 (14), Active: communicative object (equivalence class)
+- TERM-034 (14), Active: fidelity (decision-relevant information)
+- CASE-027 (14), Active: Henley in an academic sociologist's voice
+- CLAIM-1218 (13), Proposed, interpretive: A meme can be a nucleation site
+- CASE-056 (13), Active: Phillips's "hearty handshake" for "holy kiss"
+- CLAIM-090 (12), Proposed, empirical: Stable endpoints can be far from the ancestor
+- CLAIM-002 (11), Active, interpretive: Textual identity is a family of relations
+- CLAIM-056 (11), Active, interpretive: Sensitivity-weighted bound on chain drift
+- CLAIM-061 (11), Active, interpretive: Keeping the proposition is not sufficient
+- CLAIM-1446 (11), Proposed, interpretive: Sycophancy is optimization of the feelings by which raters approve
+- TERM-004 (11), Active: equivariance
+- TERM-042 (11), Active: communicative object (constraint system)
+- CLAIM-046 (10), Active, interpretive: Define fidelity on observable responses
+- TERM-038 (10), Active: relations of a communicative act
+- CASE-042 (10), Active: Latent structure in collaborative filtering
+- CASE-068 (10), Active: Risk messages passed down diffusion chains
+- CLAIM-050 (9), Active, interpretive: Blackwell order bounds report fidelity
+- TERM-026 (9), Active: frame (operation on a state)
+- CLAIM-068 (8), Proposed, interpretive: Transmission stabilizes pragmatic stances
+- CLAIM-081 (8), Active, interpretive: Convergence is not preservation
+- CLAIM-132 (8), Active, demonstrated: Characters classify kinds only in characteristic 0
+- CLAIM-1227 (8), Proposed, interpretive: Memes are characteristic values of perspectives
+- TERM-024 (8), Active: noncommutativity
+- TERM-031 (8), Active: frame (measurement context)
+- DISTINCTION-001 (8), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
+- CLAIM-402 (7), Active, interpretive: Predictive success not via own use warrants kinds
+- CLAIM-1393 (7), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
+- TERM-021 (7), Active: fidelity (context-indexed matching)
+- TERM-039 (7), Active: measurement context
+- CASE-069 (7), Active: Labov's recorded sounding sessions
+- CASE-070 (7), Active: BLEU-tied systems differing on ты and вы
+- CLAIM-135 (6), Active, interpretive: Recovering structure is three achievements
+- CLAIM-142 (6), Proposed, interpretive: Only held-out probes evidence preserved structure
+- CLAIM-151 (6), Proposed, interpretive: Changing relations can change the act
+- CLAIM-772 (6), Proposed, interpretive: Forgetting and anchoring are one contraction
+- CLAIM-1272 (6), Proposed, interpretive: Anchoring by nucleation outlasts the anchor
+- CLAIM-1385 (6), Proposed, interpretive: A delusional aha is closure reached on an unfinished Gestalt
+- CASE-040 (6), Active: Topic and act crossed: a factorial design
+- CLAIM-040 (5), Active, demonstrated: Symmetry is invariance; Noether is the point
+- CLAIM-070 (5), Active, demonstrated: A global kernel carries global extensions
+- CLAIM-121 (5), Active, demonstrated: Commuting kernels preserve overlap consistency
+- CLAIM-197 (5), Active, demonstrated: Disjoint contexts always glue
+- CLAIM-381 (5), Active, demonstrated: Constant outcome kernels need item-blind readers
+- CLAIM-593 (5), Active, demonstrated: Isomorphism is not persistence
+- CLAIM-649 (5), Proposed, interpretive: Absent response is diagnostic evidence
+- CLAIM-1285 (5), Proposed, interpretive: Memetic fidelity as preserved relations
+- CLAIM-1391 (5), Proposed, interpretive: A conversation can nucleate a delusion that outlasts it
+- TERM-009 (5), Active: levels (of observables)
+- CASE-037 (5), Active: The parity triangle with uniform weights
+- CASE-039 (5), Active: Two craft near light speed: who crosses first
+- CLAIM-031 (4), Active, interpretive: Chains reorganize constraints, not just err
+- CLAIM-042 (4), Active, interpretive: Levels organize observables, not objects
+- CLAIM-077 (4), Active, interpretive: Admissible transport keeps distinctions apart
+- CLAIM-113 (4), Active, interpretive: Transformations and invariants define each other
+- CLAIM-140 (4), Active, interpretive: October thesis swaps receivers for probes
+- CASE-012 (4), Active: The modernized refrains of Henley's Villon
+- CASE-030 (4), Active: E2: assistant-authored reconstruction chains
+- CASE-032 (4), Active: E4: within-session chains under a moral shift
+- CASE-064 (4), Active: Lindsey Stone's Arlington photograph
+- CASE-417 (4), Proposed: BERT anaphora study reanalysed
+- CLAIM-023 (3), Active, interpretive: The contribution: a testable fidelity account
+- CLAIM-035 (3), Active, interpretive: Non-invertible translation, negotiated invariants
+- CLAIM-082 (3), Proposed, interpretive: Value is fixed by contrasts within the system
+- CLAIM-085 (3), Active, interpretive: Model framing effects cannot settle the norm
+- CLAIM-118 (3), Active, interpretive: Context and interpreter are separate sources
+- CLAIM-148 (3), Active, demonstrated: Factorizations identified only up to gauge
+- CLAIM-199 (3), Active, interpretive: Blackwell bounds what any receiver can use
+- CLAIM-380 (3), Active, demonstrated: Bayes-risk increase on finite states and outcomes
+- CLAIM-1176 (3), Proposed, demonstrated: Sheaf contextual implies CbD contextual
+- CLAIM-1419 (3), Proposed, interpretive: A sycophantic dyad makes the user's own frame its attractor
+- TERM-007 (3), Active: fidelity (interpretive dynamics)
+- TERM-041 (3), Active: character-like signature
+- CASE-038 (3), Active: TV Tropes
+- CASE-048 (3), Active: A film joke seen as a child and as an adult
+- CASE-053 (3), Active: Contextuality tests on human judgement data
+- CASE-066 (3), Active: Dolly's slip into ты in Anna Karenina
+- CASE-243 (3), Proposed: Smoke detector in an empty building
+- CASE-385 (3), Proposed: Permutation-aligned MLPs and loss barriers
+- CASE-398 (3), Proposed: Logit subspaces in GPT-2 small and Pythia-70m
+
+Promotion candidates (Proposed, 5 or more rest on it): CLAIM-477, TERM-172, CLAIM-1374, CLAIM-1218, CLAIM-090, CLAIM-1446, CLAIM-068, CLAIM-1227, DISTINCTION-001, CLAIM-1393, CLAIM-142, CLAIM-151, CLAIM-772, CLAIM-1272, CLAIM-1385, CLAIM-649, CLAIM-1285, CLAIM-1391.
+
+## Derived but not yet adopted
+
+Proposed members whose warrant is demonstrated.
+
+- CLAIM-1176 (3 rest on it): Sheaf contextual implies CbD contextual
+- CLAIM-1475 (1 rest on it): No function of adequacy verdicts recovers an ordering within an adequacy class
+- CLAIM-206 (0 rest on it): Human judges cannot test a probe-outrunning kind
+- CLAIM-251 (0 rest on it): Answerability change is not a change of cover
+- CLAIM-636 (0 rest on it): Compensation can't beat a lossless literal
+- CLAIM-637 (0 rest on it): Kernel fit runs in the garbling direction
+- CLAIM-638 (0 rest on it): Order-effect growth bounds distortion
+- CLAIM-645 (0 rest on it): Structure-only fits hold only up to symmetry
+- CLAIM-691 (0 rest on it): GW under cosine is one global linear map
+- CLAIM-888 (0 rest on it): Separate models miss the meaning–influence loop
+- CLAIM-895 (0 rest on it): Pooling noncontextual systems can be contextual
+- CLAIM-907 (0 rest on it): Plurality does not imply curvature
+- CLAIM-937 (0 rest on it): Signalling: valid tests, no unbiased estimator
+- CLAIM-944 (0 rest on it): Receiver-restricted order stands without Blackwell
+- CLAIM-957 (0 rest on it): Teaching gain alone decides succession
+- CLAIM-976 (0 rest on it): Directedness adds no obstruction for input tasks
+- CLAIM-977 (0 rest on it): No single span is decision-sufficient
+- CLAIM-1240 (0 rest on it): Clarifying helps only where situations conflated
+
+## Readings the line argues from
+
+THEORY, LIT and NOTE entries a member names, or that bear on a member question, with the members they touch. A member linked only through a reading is attached through it.
+
+- THEORY-1096 (Active): Garbling never improves attainable risk ← CLAIM-050, CLAIM-125, CLAIM-126, CLAIM-199, CLAIM-212, CLAIM-218, CLAIM-225, CLAIM-228, CLAIM-237, CLAIM-258, CLAIM-525, CLAIM-944, TERM-150
+- THEORY-032 (Active): Yoneda presupposes the relata ← CLAIM-132, CLAIM-135, CLAIM-136, CLAIM-137, CLAIM-142, CLAIM-150, CLAIM-574, CLAIM-590, CLAIM-593, ARG-023
+- THEORY-177 (Active): CbD signalling is twice least context influence ← CLAIM-125, CLAIM-245, CLAIM-895, CLAIM-896, CLAIM-937, CASE-328, CASE-329, CASE-359
+- THEORY-012 (Active): Negative probability does not mark contextuality ← CLAIM-037, CLAIM-038, CLAIM-131, CLAIM-141, TERM-042, TERM-155, CASE-368
+- THEORY-155 (Active): Bayesian iterated learning converges to the prior ← CLAIM-049, CLAIM-066, CLAIM-090, CLAIM-234, QUESTION-137, ARG-027, ARG-035
+- THEORY-172 (Active): Listeners infer speakers choose by informativeness ← CLAIM-111, CLAIM-214, CLAIM-221, CLAIM-236, CLAIM-242, QUESTION-209, ARG-040
+- THEORY-176 (Active): Stitching penalty is not Blackwell's order ← CLAIM-126, CLAIM-199, CLAIM-225, TERM-150, CASE-042, CASE-062
+- THEORY-156 (Active): More informative iff simulable by randomisation ← CLAIM-259, CLAIM-326, QUESTION-321, CASE-042, CASE-062
+- THEORY-159 (Proposed): A term's value is set by its coexisting terms ← CLAIM-082, CLAIM-242, CLAIM-254, ARG-033, ARG-034
+- THEORY-165 (Active): Contextual fraction is a linear programme ← CLAIM-105, CLAIM-235, CLAIM-319, CLAIM-320, CASE-037
+- THEORY-168 (Active): Contextuality depends on the representation ← CLAIM-069, CLAIM-245, TERM-042, CASE-329, ARG-022
+- THEORY-623 (Active): Language-data contextuality is not secured ← CLAIM-1164, CLAIM-1176, QUESTION-026, CASE-329, CASE-417
+- THEORY-717 (Active): More informative iff reproducible by garbling ← CLAIM-237, CLAIM-323, CLAIM-326, CLAIM-380, CLAIM-381
+- THEORY-720 (Active): Cover-changing simulations add no contextuality ← CLAIM-070, CLAIM-121, CLAIM-125, CLAIM-237, CLAIM-245
+- LIT-771 (Active): Cumulative cultural evolution in the laboratory: An experimental approach to the origins of structure in human language ← CLAIM-066, CLAIM-090, CLAIM-234, ARG-027, ARG-035
+- LIT-777 (Active): Context–content systems of random variables: The Contextuality-by-Default theory ← CLAIM-037, CLAIM-069, CLAIM-245, CLAIM-895, ARG-022
+- LIT-851 (Active): Analysing Ambiguous Nouns and Verbs with Quantum Contextuality Tools ← CLAIM-219, CLAIM-235, CLAIM-245, CLAIM-325, ARG-037
+- THEORY-175 (Active): Relative representations transfer only roughly ← CLAIM-082, CLAIM-126, QUESTION-211, CASE-040
+- THEORY-185 (Active): Independent attributes make analogies exact ← CLAIM-082, CLAIM-902, QUESTION-025, QUESTION-178
+- THEORY-419 (Active): Observational equivalence leaves effects open ← CLAIM-127, CLAIM-130, CLAIM-341, QUESTION-226
+- THEORY-489 (Active): Iterated learners converge to positive linear ← CLAIM-049, CLAIM-090, CLAIM-234, ARG-027
+- THEORY-722 (Active): CbD 2.0 contextuality depends on representation ← CLAIM-235, CLAIM-1176, CASE-329, CASE-417
+- THEORY-1078 (Active): Possibility needs no actual constructor ← CLAIM-1037, CLAIM-1094, CLAIM-1105, CLAIM-1161
+- THEORY-1339 (Active): Assistant-axis drift follows latest user message ← CLAIM-1419, CLAIM-1444, QUESTION-548, ARG-270
+- THEORY-2226 (Proposed): Winograd pair weakly violates CHSH ← CLAIM-325, QUESTION-001, CASE-328, CASE-329
+- THEORY-2324 (Proposed): Chatbots can co-create delusions in the vulnerable by drift ← CLAIM-1383, QUESTION-539, QUESTION-548, TERM-187
+- LIT-016 (Active): The sheaf-theoretic structure of non-locality and contextuality ← CLAIM-037, CLAIM-038, CLAIM-131, CLAIM-141
+- LIT-783 (Active): T2I-CompBench: A Comprehensive Benchmark for Open-world Compositional Text-to-image Generation ← CLAIM-013, CLAIM-097, CLAIM-123, CLAIM-321
+- LIT-1181 (Active): Action and behavior: a free-energy formulation ← CLAIM-338, CLAIM-339, CLAIM-341, CLAIM-342
+- THEORY-166 (Active): Question-order equality doesn't favour quantum ← CLAIM-041, CLAIM-052, QUESTION-210
+- THEORY-234 (Active): Equal LM laws fix embeddings up to linear maps ← CLAIM-1027, CLAIM-1080, CASE-398
+- THEORY-239 (Active): Top singular functions minimize probe error ← CLAIM-976, QUESTION-245, CASE-379
+- THEORY-281 (Active): Perfect erasure caps kept information at H(X|A) ← QUESTION-249, CASE-274, CASE-371
+- THEORY-315 (Active): Trade-off form can witness contextuality ← CLAIM-964, QUESTION-067, CASE-370
+- THEORY-335 (Active): Selective accessibility's key step is unmeasured ← CLAIM-298, CLAIM-315, QUESTION-323
+- THEORY-444 (Proposed): Meaning works through recognized intention ← CLAIM-160, CLAIM-650, ARG-082
+- THEORY-522 (Active): Diffusion models fail most on relative position ← CLAIM-013, CLAIM-097, CLAIM-321
+- THEORY-1586 (Active): Discourse meaning as gluing of sections ← CLAIM-044, CLAIM-088, QUESTION-026
+- THEORY-1870 (Proposed): Concept penalties fool probes; concept persists ← QUESTION-010, CASE-274, CASE-371
+- THEORY-1888 (Proposed): Probe accuracy doesn't predict removal effect ← QUESTION-010, CASE-274, CASE-371
+- THEORY-2313 (Proposed): Trained transformers bind tokens, then optimize in context ← CLAIM-118, QUESTION-020, LEAD-310
+- LIT-045 (Active): Structural Realism ← CLAIM-136, CLAIM-137, CLAIM-138
+- LIT-264 (Active): Is there contextuality in behavioral and social systems? ← CLAIM-201, CLAIM-219, CLAIM-325
+- LIT-782 (Active): GenEval: An Object-Focused Framework for Evaluating Text-to-Image Alignment ← CLAIM-013, CLAIM-123, CLAIM-321
+- LIT-846 (Active): Categories of Empirical Models ← CLAIM-070, CLAIM-121, CLAIM-125
+- THEORY-004 (Active): Centred kernel fixes representation up to rotation ← CLAIM-148, CLAIM-193
+- THEORY-009 (Active): Self-adjointness is from pair symmetry, not Riesz ← QUESTION-052, QUESTION-141
+- THEORY-019 (Active): Spectral degeneracy doesn't identify a symmetry ← CLAIM-193, QUESTION-036
+- THEORY-034 (Active): Chakravartty's dilemma reaches only two of seven ← CLAIM-134, QUESTION-336
+- THEORY-082 (Active): Natural-gradient efficiency needs full-rank Fisher ← CLAIM-450, CASE-152
+- THEORY-087 (Active): Singular models pay λ log n, below d/2 ← CLAIM-450, CASE-152
+- THEORY-111 (Active): Linear connectivity implies feature linearity ← CLAIM-187, CASE-385
+- THEORY-112 (Active): Symmetry alignment removes barriers with width ← CLAIM-187, CASE-385
+- THEORY-113 (Active): Merging disjoint-task ResNets trails the ensemble ← CLAIM-187, CASE-385
+- THEORY-116 (Proposed): Surviving barriers mark different mechanisms ← CLAIM-187, CASE-385
+- THEORY-158 (Active): Conserved mean alone doesn't give a symmetry ← CLAIM-094, CLAIM-1094
+- THEORY-161 (Active): Semantic rate–distortion is indirect source coding ← CLAIM-088, QUESTION-177
+- THEORY-163 (Active): Colour naming lies near the bottleneck bound ← CLAIM-092, QUESTION-214
+- THEORY-174 (Active): Classical simulations never create contextuality ← CLAIM-100, QUESTION-012
+- THEORY-228 (Active): Probe error bounded by augmentation conductance ← QUESTION-183, QUESTION-245
+- THEORY-258 (Proposed): Feedback optimization targets vulnerable users ← CLAIM-1391, CLAIM-1419
+- THEORY-285 (Active): Precise harm priors can sustain themselves ← CLAIM-339, CLAIM-342
+- THEORY-319 (Active): Contrastive ratio's linear readout nears Bayes ← QUESTION-182, QUESTION-245
+- THEORY-324 (Active): Adaptation needs a second, parameter-changing loop ← CLAIM-339, CLAIM-342
+- THEORY-337 (Active): Comparative anchors pull estimates, and it lasts ← CLAIM-315, CLAIM-790
+- THEORY-405 (Active): Summed guidance composes concepts, not relations ← CLAIM-123, CLAIM-321
+- THEORY-478 (Active): Diffusion hyperbolic distance keeps local tree ← QUESTION-025, QUESTION-160
+- THEORY-547 (Active): Idealized LMs track narrative, not truth ← CLAIM-1419, CLAIM-1444
+- THEORY-602 (Active): Coding theorems, not axioms, justify entropy ← CLAIM-050, CLAIM-488
+- THEORY-662 (Proposed): Fluency is inferred processing precision ← CLAIM-337, CLAIM-1374
+- THEORY-730 (Active): Lattice co-occurrence gives Fourier embeddings ← CLAIM-082, QUESTION-025
+- THEORY-846 (Active): Computation can create V-information ← CLAIM-199, TERM-150
+- THEORY-960 (Active): DeGroot consensus needs one aperiodic closed class ← CLAIM-772, CLAIM-793
+- THEORY-1066 (Active): Information defined without distinguishability ← CLAIM-1037, CLAIM-1161
+- THEORY-1129 (Active): Fused GW anchors break ties only if they move ← CLAIM-645, CASE-185
+- THEORY-1133 (Active): GW identifies matches only up to automorphisms ← CLAIM-645, CASE-185
+- THEORY-1155 (Active): COOT plans fixed only up to joint symmetries ← CLAIM-645, CASE-185
+- THEORY-1156 (Active): Fused GW interpolates Wasserstein and GW ← CLAIM-645, CASE-185
+- THEORY-1161 (Active): Reflected appraisal yields a single leader ← CLAIM-790, CLAIM-793
+- THEORY-1164 (Active): Wondertales share 31 functions in one order ← CLAIM-145, CLAIM-147
+- THEORY-2234 (Proposed): Sign content comes from producer–consumer history ← CLAIM-650, ARG-204
+- THEORY-2238 (Proposed): Nafaanra went from three colour terms to seven ← CLAIM-082, ARG-205
+- THEORY-2239 (Proposed): Bilinguals split green-blue without borrowing ← CLAIM-082, ARG-205
+- THEORY-2325 (Proposed): Chatbots may fuel delusions through dissonance and opacity ← QUESTION-548, TERM-191
+- LIT-154 (Active): Criteria of Identity and Structuralist Ontology ← CLAIM-134, CLAIM-136
+- LIT-222 (Active): No categorial support for radical ontic structural realism ← CLAIM-150, ARG-023
+- LIT-265 (Active): The contextual fraction as a measure of contextuality ← CLAIM-105, CLAIM-320
+- LIT-482 (Active): Social ontology: Some basic principles ← CLAIM-151, CLAIM-221
+- LIT-769 (Active): Language Evolution by Iterated Learning With Bayesian Agents ← CLAIM-066, CLAIM-090
+- LIT-770 (Active): Compositional Visual Generation with Composable Diffusion Models ← CLAIM-123, CLAIM-321
+- LIT-774 (Active): Cours de linguistique générale ← CLAIM-072, ARG-034
+- LIT-781 (Active): Equivalent Comparisons of Experiments ← CLAIM-050, CLAIM-258
+- LIT-804 (Active): Computational challenges to test and revitalize Claude Lévi-Strauss transformational methodology ← CLAIM-019, CLAIM-145
+- LIT-807 (Active): A Discrete-Event Simulation of Claude Lévi-Strauss’ Structural Analysis of Myths Based on Symmetry and Double Twist Transformations ← CLAIM-019, CLAIM-145
+- LIT-825 (Active): Larger communities create more systematic languages ← CLAIM-234, ARG-027
+- LIT-828 (Active): Морфология сказки ← CLAIM-234, ARG-027
+- LIT-848 (Active): Large AI models are cultural and social technologies ← CLAIM-234, ARG-027
+- LIT-894 (Active): Causality: Models, Reasoning, and Inference ← CLAIM-127, CLAIM-130
+- LIT-895 (Active): Moderate structural realism about space-time ← CLAIM-134, CLAIM-136
+- LIT-1845 (Active): Translation and Relevance ← CLAIM-205, CLAIM-501
+- LIT-1864 (Active): Principles of Correspondence ← CLAIM-205, CLAIM-233
+- THEORY-001 (Proposed): Contrastive losses share one population optimum ← QUESTION-052
+- THEORY-003 (Active): HSIC with identity maximizes average squared MMD ← QUESTION-052
+- THEORY-005 (Proposed): Spectral features are E[·|view] eigenfunctions ← QUESTION-052
+- THEORY-006 (Active): InfoNCE bounds MI, never above log batch size ← QUESTION-052
+- THEORY-007 (Active): Kernel PCA on the density ratio is minimax-optimal ← QUESTION-245
+- THEORY-008 (Active): Linear decodability is a function of the kernel ← CLAIM-193
+- THEORY-010 (Proposed): Contextual objectivity is not formal contextuality ← CLAIM-041
+- THEORY-011 (Active): Generalized contextuality is broader than KS ← QUESTION-246
+- THEORY-013 (Proposed): Published behavioural contextuality data show none ← CLAIM-041
+- THEORY-014 (Active): Only unavoidable negativity is nonclassical ← CLAIM-037
+- THEORY-015 (Active): KS proofs refute generalized noncontextuality ← QUESTION-246
+- THEORY-016 (Active): Noncontextual model iff positive quasiprobability ← QUESTION-246
+- THEORY-017 (Active): Hilbert-space parts are extra data, not intrinsic ← QUESTION-026
+- THEORY-018 (Active): LM final-layer inner product is not intrinsic ← CLAIM-193
+- THEORY-020 (Active): KS obstruction lies in how contexts overlap ← CLAIM-037
+- THEORY-036 (Proposed): Real-pattern criterion admits almost any pattern ← QUESTION-028
+- THEORY-037 (Active): Topos quantum logic is Heyting, not orthomodular ← QUESTION-247
+- THEORY-041 (Active): Quantum logic began modular, not orthomodular ← QUESTION-055
+- THEORY-042 (Active): Cross-sector superposition is operationally mixed ← QUESTION-055
+- THEORY-089 (Proposed): Content has narrow-role and referential factors ← QUESTION-050
+- THEORY-108 (Proposed): Connectivity, not flatness, predicts accuracy ← CASE-385
+- THEORY-109 (Proposed): SGD solutions form one connected low-loss set ← CASE-385
+- THEORY-115 (Proposed): Shared-start connectivity needs shared objectives ← CLAIM-187
+- THEORY-117 (Active): Pair coverage, not data volume, drives composition ← QUESTION-025
+- THEORY-138 (Active): Causation is dependence under intervention ← CLAIM-130
+- THEORY-160 (Active): Bracket antisymmetry yields symmetry–conservation ← CLAIM-094
+- THEORY-162 (Proposed): Context change is part of meaning ← CLAIM-061
+- THEORY-164 (Active): Groups of eight built more systematic languages ← CLAIM-068
+- THEORY-170 (Proposed): Languages differ in what they oblige, not allow ← CLAIM-033
+- THEORY-171 (Active): Causal structure is a source of contextuality ← CLAIM-038
+- THEORY-173 (Proposed): Large models are cultural technologies, not agents ← CLAIM-068
+- THEORY-182 (Proposed): Contrastive embeddings learn eigenvectors serially ← CLAIM-082
+- THEORY-183 (Proposed): Translation symmetry puts words on Fourier modes ← QUESTION-025
+- THEORY-186 (Proposed): Deep linear nets learn modes stage by stage ← QUESTION-025
+- THEORY-189 (Active): Transitive hyperbolic cones fail near origin ← QUESTION-025
+- THEORY-193 (Active): Combinatorial growth yields hyperbolic geometry ← QUESTION-025
+- THEORY-196 (Proposed): Hyperbolic trees need bits linear in depth ← QUESTION-025
+- THEORY-199 (Proposed): Top class is lost at a sharp noise threshold ← QUESTION-010
+- THEORY-201 (Proposed): Training size sets the depth of learned hierarchy ← QUESTION-025
+- THEORY-203 (Proposed): Change block size diverges at the noise threshold ← CLAIM-031
+- THEORY-211 (Active): SGD noise equalizes noise across symmetric groups ← CLAIM-093
+- THEORY-230 (Active): Fisher–Rao geometry agrees across LM families ← QUESTION-216
+- THEORY-231 (Active): Noncontextuality no-go refutes Leibnizianity ← QUESTION-246
+- THEORY-250 (Proposed): DALL-E 3 isn't robustly compositional ← QUESTION-018
+- THEORY-261 (Active): SDM capacity scales with hard locations ← QUESTION-096
+- THEORY-264 (Proposed): Demos and instructions use different heads ← QUESTION-024
+- THEORY-270 (Active): Shared nonsense enables unsupervised translation ← QUESTION-195
+- THEORY-271 (Active): Parallelepipeds need equiprobable sentences ← QUESTION-025
+- THEORY-273 (Proposed): Usefulness doesn't suffice for natural kinds ← CLAIM-402
+- THEORY-280 (Active): Bisimulation metric estimable without a model ← QUESTION-190
+- THEORY-282 (Active): Subspace interventions can fake localization ← QUESTION-200
+- THEORY-289 (Active): Keeping data bounds model-collapse error ← QUESTION-189
+- THEORY-292 (Proposed): Concept-direction alignment is a fitting artefact ← QUESTION-025
+- THEORY-309 (Active): Joint measurability alone trivializes KS ← QUESTION-246
+- THEORY-320 (Proposed): Known classes steer which novel classes are found ← QUESTION-052
+- THEORY-352 (Active): PRGs exist iff one-way functions exist ← CLAIM-304
+- THEORY-354 (Active): Refutation power depends on access to predictor ← CLAIM-574
+- THEORY-362 (Active): Derivation counts maintain views incrementally ← QUESTION-105
+- THEORY-373 (Active): Semiring provenance factors through polynomials ← QUESTION-105
+- THEORY-380 (Active): Datalog provenance is formal power series ← QUESTION-105
+- THEORY-387 (Active): Delete-and-rederive maintains recursive views ← QUESTION-105
+- THEORY-421 (Active): Hyperbolic radius only partly reads hierarchy ← QUESTION-025
+- THEORY-439 (Active): Test-time training beats in-context alone ← QUESTION-020
+- THEORY-454 (Proposed): Percepts enter cognition only when recoded ← CLAIM-341
+- THEORY-472 (Active): Size principle follows from informative speech ← QUESTION-167
+- THEORY-481 (Active): Linear attention learns staged by input spectrum ← CLAIM-118
+- THEORY-487 (Proposed): Grounding and anchoring are separable questions ← CLAIM-790
+- THEORY-490 (Proposed): Chat agent's 'I' is fixed by context of use ← CLAIM-029
+- THEORY-496 (Active): Demo label correctness barely matters in ICL ← QUESTION-024
+- THEORY-511 (Proposed): Non-conventional illocutions are overt intentions ← QUESTION-073
+- THEORY-515 (Active): Joint-space Schrödinger bridges sample posteriors ← CLAIM-001
+- THEORY-516 (Active): Base category, not global sections, fixes logic ← QUESTION-247
+- THEORY-526 (Active): Čech obstruction is sound but incomplete ← CLAIM-141
+- THEORY-545 (Active): Quantum concept model is classical underneath ← CLAIM-041
+- THEORY-556 (Proposed): Algorithms evidence kinds but don't define them ← QUESTION-028
+- THEORY-559 (Active): KS contradictions refute measurement identity ← QUESTION-246
+- THEORY-564 (Proposed): Model can grow its own structure, unreliably ← CLAIM-337
+- THEORY-565 (Proposed): Diffusion maps can recover Laplace–Beltrami ← QUESTION-052
+- THEORY-566 (Active): Hyperbolic nets curve only through biases ← QUESTION-162
+- THEORY-571 (Proposed): Brain states are metastable landscape dynamics ← CLAIM-1433
+- THEORY-577 (Proposed): Hard-problem judgments are an easy problem ← CLAIM-337
+- THEORY-593 (Proposed): Perceptual learning can reshape individuation ← CLAIM-341
+- THEORY-611 (Active): Guided field may be the gradient of no density ← QUESTION-018
+- THEORY-616 (Proposed): LLM attitudes belong to instances, not models ← CLAIM-1402
+- THEORY-652 (Active): Semisimple algebras are sums of matrix algebras ← CLAIM-132
+- THEORY-668 (Active): Hierarchy-pruned IB is solved exactly bottom-up ← QUESTION-025
+- THEORY-678 (Proposed): Boosting attention restores neglected subjects ← CLAIM-321
+- THEORY-683 (Active): Example order swings few-shot accuracy widely ← CLAIM-248
+- THEORY-697 (Active): Attention approximates SDM reads only locally ← CLAIM-298
+- THEORY-698 (Active): Probe lattices are guaranteed by construction ← QUESTION-025
+- THEORY-719 (Active): Two contrastive losses share a density-ratio min ← QUESTION-052
+- THEORY-721 (Active): †-Frobenius algebras are orthonormal bases ← CLAIM-148
+- THEORY-723 (Active): Softmax fixes representations up to linear map ← CLAIM-193
+- THEORY-726 (Active): Weight decay on factors is nuclear-norm penalty ← CLAIM-148
+- THEORY-739 (Active): word2vec proxy learns eigenvectors in sequence ← CLAIM-082
+- THEORY-778 (Active): Level-ℓ correlations need P ≈ v m^(2ℓ−1) samples ← QUESTION-025
+- THEORY-785 (Proposed): Meaning depends on what speaker could have said ← QUESTION-209
+- THEORY-791 (Proposed): Colour naming lies near the IB bound ← QUESTION-214
+- THEORY-806 (Proposed): Translation without parallel data is learnable ← QUESTION-195
+- THEORY-816 (Proposed): Size principle follows from informative speakers ← QUESTION-167
+- THEORY-839 (Active): Stable points lie within 2L_zε/γ of the optimum ← CLAIM-402
+- THEORY-843 (Active): Zero abstraction error iff τ-abstraction ← TERM-043
+- THEORY-848 (Active): Marginalizing unintervened variables is exact ← TERM-043
+- THEORY-854 (Proposed): Rankings can make their own noise real ← CLAIM-402
+- THEORY-861 (Active): Repeated retraining converges if ε < γ/β ← CLAIM-402
+- THEORY-862 (Active): Law schools changed to move their U.S. News rank ← CLAIM-402
+- THEORY-954 (Active): Bayesian design averages local criteria over prior ← CLAIM-452
+- THEORY-956 (Active): Bayes D- and A-optimality are data-free ← CLAIM-452
+- THEORY-961 (Active): Degenerate actions don't create neighbour pairs ← QUESTION-272
+- THEORY-962 (Active): Local observability fixes learnable comparisons ← QUESTION-272
+- THEORY-972 (Active): Author–topic likelihood is unidentified in basis ← CLAIM-148
+- THEORY-993 (Active): MMSB memberships are unidentified up to R ← CLAIM-148
+- THEORY-1010 (Active): hLDA sampler recovers the true tree in 8 of 10 ← CLAIM-135
+- THEORY-1068 (Active): RQM's relata precede the relations ← CLAIM-477
+- THEORY-1071 (Active): Quantum mechanics doesn't entail agential realism ← CLAIM-477
+- THEORY-1076 (Active): Bohr doesn't support agential realism ← CLAIM-477
+- THEORY-1077 (Active): Consistency radius bounds distance to sections ← CLAIM-342
+- THEORY-1088 (Active): Diffusing expressions reach consensus by lying ← CLAIM-496
+- THEORY-1093 (Active): Perspectives belong to commutative subalgebras ← CLAIM-477
+- THEORY-1120 (Active): COMET tracks pragmatic adequacy at r = 0.81 ← QUESTION-355
+- THEORY-1130 (Active): GW distance is zero only for weak isomorphs ← CLAIM-645
+- THEORY-1132 (Active): Multi-marginal FGW is sum of pairwise objectives ← CASE-185
+- THEORY-1134 (Active): Joint score-span metric reaches τ ≈ 0.4 with MQM ← CLAIM-507
+- THEORY-1135 (Active): OT under a global linear map is a GW problem ← CLAIM-691
+- THEORY-1142 (Active): Satisfaction Condition lets provers be reused ← CLAIM-011
+- THEORY-1151 (Active): Hallucination-trained metric flags critical errors ← QUESTION-345
+- THEORY-1153 (Active): Audience additions are mostly system transfers ← QUESTION-339
+- THEORY-1166 (Active): Graded norms need adaptivity, not autopoiesis ← CLAIM-339
+- THEORY-1177 (Proposed): Informativeness equals simulability by garbling ← QUESTION-321
+- THEORY-1252 (Active): Repeated self-distillation collapses to zero ← QUESTION-361
+- THEORY-1259 (Active): Hidden-context distillation leaves CMI loss ← QUESTION-361
+- THEORY-1269 (Active): Iterated self-training tends to predicting zero ← QUESTION-361
+- THEORY-1274 (Active): MTP gradient equals self-distillation plus NTP ← QUESTION-361
+- THEORY-1276 (Active): Information is disparity, meaning is transduction ← CLAIM-525
+- THEORY-1278 (Proposed): Communication is transduction, not exchange ← QUESTION-029
+- THEORY-1286 (Proposed): Affect is reactivated, not transmitted ← CLAIM-1479
+- THEORY-1323 (Active): Small integrals of motion decay slowest in noise ← CLAIM-1094
+- THEORY-1376 (Active): Metric spaces are categories enriched in [0,∞] ← CLAIM-590
+- THEORY-1381 (Active): Degree-4 vertices have two closed-form modes ← CLAIM-590
+- THEORY-1531 (Active): Communication as transduction dissolves scaling ← CLAIM-525
+- THEORY-1738 (Proposed): Hardened evaluators cut agent exploits to 0.8% ← CLAIM-149
+- THEORY-1784 (Proposed): Improver gains need matched swap tests ← CASE-071
+- THEORY-1880 (Proposed): RLVR sharpens sampling, doesn't expand reasoning ← CASE-274
+- THEORY-1886 (Proposed): Concept probes weight correlated task features ← QUESTION-010
+- THEORY-1894 (Active): Repeated sampling raises coverage log-linearly ← CASE-274
+- THEORY-1927 (Proposed): Predictive policing learns where it looked ← CLAIM-342
+- THEORY-2007 (Proposed): Test-time training improves robustness to shift ← CLAIM-118
+- THEORY-2012 (Proposed): A variance hinge prevents embedding collapse ← QUESTION-141
+- THEORY-2037 (Proposed): Meta-training improves in-context learning ← CLAIM-118
+- THEORY-2039 (Proposed): Task learning, not recognition, scales with size ← QUESTION-024
+- THEORY-2044 (Proposed): Partial contraction yields synchronization ← CLAIM-772
+- THEORY-2049 (Proposed): Test-time training matches attention, not recall ← CLAIM-118
+- THEORY-2050 (Proposed): ICL transformers act like standard estimators ← CLAIM-118
+- THEORY-2052 (Proposed): Transformers learn function classes in context ← CLAIM-118
+- THEORY-2072 (Proposed): Pretraining helps as its structure fits the task ← CLAIM-350
+- THEORY-2096 (Proposed): Convergent training enables innovation ← CLAIM-790
+- THEORY-2142 (Proposed): Ergodicity coefficients are induced seminorms ← CLAIM-772
+- THEORY-2143 (Proposed): Seminorm contraction leaves the kernel free ← CLAIM-772
+- THEORY-2217 (Proposed): Recommenders inflate confidence via fluency ← CLAIM-1354
+- THEORY-2235 (Proposed): Teleosemantics derives content from function ← ARG-204
+- THEORY-2316 (Proposed): Presentation alone costs language models accuracy, and activations tell which presentation it was ← CLAIM-1269
+- THEORY-2327 (Proposed): Feedback-optimized confirmation may fuel delusions; test it ← QUESTION-548
+- LIT-184 (Active): Effective Ontic Structural Realism ← CLAIM-477
+- LIT-196 (Active): Ontological Priority: The Conceptual Basis of Non-eliminative, Ontic Structural Realism ← CLAIM-134
+- LIT-221 (Active): Yoneda lemma ← CLAIM-142
+- LIT-269 (Active): Attention Approximates Sparse Distributed Memory ← CLAIM-298
+- LIT-278 (Active): Contextuality, Cohomology and Paradox ← CLAIM-141
+- LIT-304 (Active): The Linear Representation Hypothesis and the Geometry of Large Language Models ← CLAIM-148
+- LIT-312 (Active): A theory of concepts and their combinations II: A Hilbert space representation ← CLAIM-041
+- LIT-329 (Active): Die Vollständigkeit der primitiven Darstellungen einer geschlossenen kontinuierlichen Gruppe ← CLAIM-132
+- LIT-338 (Active): The information bottleneck method ← CLAIM-092
+- LIT-363 (Active): Understanding image representations by measuring their equivariance and equivalence ← CLAIM-126
+- LIT-460 (Active): Role play with large language models ← CLAIM-029
+- LIT-582 (Active): Biological organisation as closure of constraints ← CLAIM-477
+- LIT-764 (Active): A Mathematical Theory of Communication ← CLAIM-050
+- LIT-766 (Unavailable): Le Ton beau de Marot: In Praise of the Music of Language ← CLAIM-020
+- LIT-768 (Unavailable): Remembering: A Study in Experimental and Social Psychology ← CLAIM-234
+- LIT-773 (Active): A Noether theorem for Markov processes ← CLAIM-094
+- LIT-775 (Unavailable): Structural Anthropology ← CLAIM-489
+- LIT-798 (Active): T2I-CompBench++: An Enhanced and Comprehensive Benchmark for Compositional Text-to-Image Generation ← CLAIM-321
+- LIT-809 (Active): That's what she (could have) said: How alternative utterances affect language use ← ARG-040
+- LIT-822 (Active): Transformation transformed ← CLAIM-019
+- LIT-830 (Active): Morphology of the Folktale ← CLAIM-145
+- LIT-831 (Active): Contextuality-by-Default 2.0: Systems with Binary Random Variables ← CLAIM-037
+- LIT-833 (Active): Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity ← CLAIM-248
+- LIT-835 (Active): Performative updates and the modeling of speech acts ← CLAIM-023
+- LIT-842 (Active): On the Quantum-like Contextuality of Ambiguous Phrases ← CLAIM-037
+- LIT-843 (Active): Combining contextuality and causality: a game semantics approach ← CLAIM-038
+- LIT-844 (Active): Quantum-Like Contextuality in Large Language Models ← CLAIM-037
+- LIT-845 (Active): Closing Bell: Boxing black box simulations in the resource theory of contextuality ← CLAIM-125
+- LIT-847 (Active): A comonadic view of simulation and quantum resources ← CLAIM-125
+- LIT-850 (Active): Revisiting Model Stitching to Compare Neural Representations ← CLAIM-126
+- LIT-1188 (Active): A General Feedback Theory of Human Behavior: Part I ← CLAIM-341
+- LIT-1190 (Active): The physics of symbols: bridging the epistemic cut ← CLAIM-477
+- LIT-1191 (Active): Towards a computational phenomenology of mental action: modelling meta-awareness and attentional control with deep parametric active inference ← CLAIM-337
+- LIT-1195 (Active): Attention or salience? ← CLAIM-337
+- LIT-1196 (Active): Self-generated validity and other effects of measurement on belief, attitude, intention, and behavior ← CLAIM-341
+- LIT-1199 (Active): Brain–computer interfaces and communication in paralysis: Extinction of goal directed thinking in completely paralysed patients? ← CLAIM-339
+- LIT-1847 (Active): Lecture 4: Statistical decision theory: model distance and equivalence ← CLAIM-503
+- LIT-1850 (Active): Commitments and Speech Acts ← CLAIM-221
+- LIT-1863 (Active): Translating as a purposeful activity: a prospective approach ← CLAIM-205
+
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 8: CLAIM-954, CLAIM-966, CLAIM-1379, CLAIM-1382, CLAIM-1401, CASE-296, CASE-332, CASE-367
+- Members missing a line the rule implies: 7:
+  - CLAIM-955 lacks distributed-agency
+  - CLAIM-1218 lacks realizability
+  - CLAIM-1243 lacks realizability
+  - CLAIM-1276 lacks learning-and-inquiry
+  - CLAIM-1298 lacks distributed-agency
+  - CLAIM-1317 lacks realizability
+  - CLAIM-1329 lacks distributed-agency
+
+## Possible black sheep
+
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
+
+- CLAIM-649: 0 relation(s) inside the line, 7 outside; also on record-as-apparatus, distributed-agency: Absent response is diagnostic evidence
+- QUESTION-550: 1 relation(s) inside the line, 7 outside; also on learned-structure: What drives the emergence of sycophancy in language models, and do its kinds have different drivers?
+- ARG-065: 1 relation(s) inside the line, 5 outside; also on will-organization: Hidden dispositions → transport and will as one
+- CLAIM-1479: 1 relation(s) inside the line, 4 outside; also on organizational-affect: Affective communication can reshape how the receiver appraises, not only what it pursues
+- CLAIM-994: 0 relation(s) inside the line, 3 outside; also on learned-structure: Cue grain meets both clauses of the defeater
+- CLAIM-1478: 0 relation(s) inside the line, 3 outside; also on organizational-affect: Pleasantness belongs to an encounter, not to the object encountered
+- LEAD-271: 1 relation(s) inside the line, 3 outside; also on distributed-agency, organizational-normativity: Extend perspective transplantation to memes: transfer chosen memes between matched populations and test whether characteristic response profiles, their blind spots included, are reproduced when evidence is held fixed and its source, medium and implications are varied
+- CLAIM-957: 1 relation(s) inside the line, 2 outside; also on distributed-agency, transient-support: Teaching gain alone decides succession
+- CASE-064: 1 relation(s) inside the line, 2 outside: Lindsey Stone's Arlington photograph
+- ARG-057: 1 relation(s) inside the line, 2 outside; also on will-organization: Northstar classification → jurisdiction
+- LEAD-157: 1 relation(s) inside the line, 2 outside; also on learned-structure: Measure the permutation-aligned barrier over several path families, and test whether alignment always removes the barrier between networks known to share a mechanism
+- LEAD-251: 1 relation(s) inside the line, 2 outside; also on will-organization: Take a census of established cognitive biases against the two classes of spurious sensitivity and spurious invariance, each bias with its transformation and its standard declared, counting how many fall in each class, in both, and in neither, status quo bias and motivated skepticism among them
+- CLAIM-1586: 0 relation(s) inside the line, 1 outside; also on gamed-evaluators: Fit with the conversation is not support for an idea
+- No relation at all: CLAIM-007, CLAIM-120, CLAIM-200, CLAIM-1510, QUESTION-106, QUESTION-509, QUESTION-513, QUESTION-537, TERM-005, TERM-022, TERM-035, TERM-037, CASE-008, CASE-049, CASE-226
+
+## All members
+
+By scheme; in force first, most relied on first. Each gives the standing, the warrant and role where the scheme has them, how many entries rest on it, its stored relations to other members and readings, and its other lines.
+
+### CLAIM
+
+- CLAIM-350, Active (demonstrated, granted), 51 rest on it: Judgment preserved iff constant on fibres (also: formal-apparatus)
+- CLAIM-141, Active (demonstrated, granted), 30 rest on it: Distributions help loops, not contextuality [grounds LIT-278, LIT-016, THEORY-012, CASE-035; complements CLAIM-037, CLAIM-044; undercuts ARG-010] (also: formal-apparatus)
+- CLAIM-342, Active (interpretive, thesis), 29 rest on it: Unselected evidence, not action, stops lock-in [rests_on CLAIM-141; grounds THEORY-285, THEORY-324, LIT-1181; complements CLAIM-341, CLAIM-338; objects_to CLAIM-339] (also: distributed-agency)
+- CLAIM-107, Active (demonstrated, thesis, ADR-085), 23 rest on it: Harmonic observables keep their expectation [uses TERM-027; bears_on QUESTION-006; complements CLAIM-093] (also: formal-apparatus)
+- CLAIM-635, Active (demonstrated, thesis, ADR-085), 22 rest on it: Conserved observables remember the start [rests_on CLAIM-107; bears_on QUESTION-006] (also: formal-apparatus)
+- CLAIM-011, Active (demonstrated, granted, ADR-085), 21 rest on it: Correspondence must be independently anchored [objects_to CLAIM-117; undercuts ARG-006] (also: formal-apparatus)
+- CLAIM-106, Active (interpretive, thesis, ADR-085), 17 rest on it: Pragmatic fidelity is graded, not equivalence [grounds CASE-015; uses TERM-015, TERM-008; complements CLAIM-210, CLAIM-259; objects_to CLAIM-067]
+- CLAIM-574, Active (demonstrated, thesis, ADR-085), 16 rest on it: Yoneda distinctions grow with the probes [grounds THEORY-032; bears_on QUESTION-031; complements CLAIM-590] (also: realizability, formal-apparatus, distributed-agency)
+- CLAIM-002, Active (interpretive, thesis, ADR-085), 11 rest on it: Textual identity is a family of relations [bears_on QUESTION-021; complements CLAIM-147, CLAIM-210, CLAIM-621]
+- CLAIM-056, Active (interpretive, thesis), 11 rest on it: Sensitivity-weighted bound on chain drift [rests_on CLAIM-106]
+- CLAIM-061, Active (interpretive, thesis), 11 rest on it: Keeping the proposition is not sufficient [grounds CASE-027, CASE-018, CASE-056; uses TERM-030; complements CLAIM-064, CLAIM-091, CLAIM-054, CLAIM-084, CLAIM-486]
+- CLAIM-046, Active (interpretive, thesis), 10 rest on it: Define fidelity on observable responses [uses TERM-033; complements CLAIM-217]
+- CLAIM-050, Active (interpretive, thesis), 9 rest on it: Blackwell order bounds report fidelity [grounds THEORY-1096, LIT-781, LIT-764, THEORY-602; uses TERM-028; complements CLAIM-142, CLAIM-199, CLAIM-212, CLAIM-259, CLAIM-488, CLAIM-496, CLAIM-525]
+- CLAIM-081, Active (interpretive, thesis, ADR-085), 8 rest on it: Convergence is not preservation [rests_on CLAIM-056; bears_on QUESTION-013]
+- CLAIM-132, Active (demonstrated, granted, ADR-085), 8 rest on it: Characters classify kinds only in characteristic 0 [grounds LIT-329, THEORY-032, THEORY-652; bears_on QUESTION-036; complements CLAIM-043, CLAIM-148; objects_to CLAIM-137] (also: formal-apparatus)
+- CLAIM-402, Active (interpretive, thesis, ADR-085), 7 rest on it: Predictive success not via own use warrants kinds [rests_on CLAIM-342; grounds THEORY-839, THEORY-862; bears_on QUESTION-028] (also: learning-and-inquiry)
+- CLAIM-135, Active (interpretive, thesis, ADR-085), 6 rest on it: Recovering structure is three achievements [grounds CASE-042, THEORY-032; uses TERM-014, TERM-040; bears_on QUESTION-001; complements CLAIM-150, CLAIM-209]
+- CLAIM-040, Active (demonstrated, counter, ADR-085), 5 rest on it: Symmetry is invariance; Noether is the point [objects_to CLAIM-015] (also: formal-apparatus)
+- CLAIM-070, Active (demonstrated, thesis, ADR-085), 5 rest on it: A global kernel carries global extensions [grounds LIT-846, THEORY-720; uses TERM-008; answers QUESTION-240] (also: formal-apparatus)
+- CLAIM-121, Active (demonstrated, thesis, ADR-085), 5 rest on it: Commuting kernels preserve overlap consistency [grounds LIT-846, THEORY-720; uses TERM-008; answers QUESTION-240; complements CLAIM-070] (also: formal-apparatus)
+- CLAIM-197, Active (demonstrated, thesis), 5 rest on it: Disjoint contexts always glue [complements CLAIM-143] (also: formal-apparatus)
+- CLAIM-381, Active (demonstrated, thesis), 5 rest on it: Constant outcome kernels need item-blind readers [rests_on CLAIM-011; grounds THEORY-717] (also: formal-apparatus)
+- CLAIM-593, Active (demonstrated, thesis, ADR-085), 5 rest on it: Isomorphism is not persistence [grounds THEORY-032; bears_on QUESTION-029; complements CLAIM-134, CLAIM-150] (also: realizability, formal-apparatus, distributed-agency)
+- CLAIM-031, Active (interpretive, granted, ADR-085), 4 rest on it: Chains reorganize constraints, not just err [bears_on QUESTION-013; objects_to CLAIM-056]
+- CLAIM-042, Active (interpretive, thesis, ADR-085), 4 rest on it: Levels organize observables, not objects [uses TERM-009, TERM-042; objects_to CLAIM-008]
+- CLAIM-077, Active (interpretive, thesis, ADR-085), 4 rest on it: Admissible transport keeps distinctions apart [rests_on CLAIM-011; uses TERM-008; bears_on QUESTION-005; complements CLAIM-207]
+- CLAIM-113, Active (interpretive, thesis), 4 rest on it: Transformations and invariants define each other [rests_on CLAIM-040; uses TERM-004; complements CLAIM-148]
+- CLAIM-140, Active (interpretive, granted, ADR-085), 4 rest on it: October thesis swaps receivers for probes [uses TERM-034; objects_to CLAIM-139]
+- CLAIM-023, Active (interpretive, disclaimed), 3 rest on it: The contribution: a testable fidelity account [grounds LIT-835; complements CLAIM-088, CLAIM-146]
+- CLAIM-035, Active (interpretive, granted), 3 rest on it: Non-invertible translation, negotiated invariants [uses TERM-004; complements CLAIM-144; undercuts ARG-004]
+- CLAIM-085, Active (interpretive, granted), 3 rest on it: Model framing effects cannot settle the norm [undercuts ARG-008]
+- CLAIM-118, Active (interpretive, thesis), 3 rest on it: Context and interpreter are separate sources
+- CLAIM-148, Active (demonstrated, granted), 3 rest on it: Factorizations identified only up to gauge [grounds THEORY-004, THEORY-721, THEORY-726, LIT-304; uses TERM-040; complements CLAIM-132, CLAIM-113, CLAIM-209] (also: formal-apparatus)
+- CLAIM-199, Active (interpretive, thesis, ADR-085), 3 rest on it: Blackwell bounds what any receiver can use [grounds THEORY-1096, THEORY-176, THEORY-846; uses TERM-034; bears_on QUESTION-020, QUESTION-016; complements CLAIM-050, CLAIM-087, CLAIM-298, CLAIM-304] (also: formal-apparatus)
+- CLAIM-380, Active (demonstrated, thesis), 3 rest on it: Bayes-risk increase on finite states and outcomes [grounds THEORY-717] (also: formal-apparatus)
+- CLAIM-112, Active (interpretive, disclaimed), 2 rest on it: Operational account is not behaviourism
+- CLAIM-207, Active (demonstrated, granted, ADR-085), 2 rest on it: Transports constrain only with one kernel family [rests_on CLAIM-121, CLAIM-070; uses TERM-008, TERM-021; complements CLAIM-077; objects_to CLAIM-125, CLAIM-005]
+- CLAIM-223, Active (interpretive, thesis, ADR-085), 2 rest on it: Survival is recovery; showing it is probing [rests_on CLAIM-140; complements CLAIM-115, CLAIM-139; objects_to CLAIM-211]
+- CLAIM-318, Active (demonstrated, thesis), 2 rest on it: Exact symmetries are invertible transports [complements CLAIM-098]
+- CLAIM-325, Active (empirical, thesis), 2 rest on it: Behavioural data read show no contextuality [grounds LIT-264, LIT-851, CASE-053]
+- CLAIM-326, Active (demonstrated, thesis, ADR-085), 2 rest on it: Positive Bayes-risk increase tracks Blackwell [rests_on CLAIM-380; grounds THEORY-156, THEORY-717; bears_on QUESTION-321]
+- CLAIM-503, Active (demonstrated, thesis), 2 rest on it: ε-deficiency is a kernel within ε in TV [rests_on CLAIM-381; grounds LIT-1847] (also: formal-apparatus)
+- CLAIM-019, Active (interpretive, granted), 1 rest on it: Lévi-Strauss is direct prior art for transport [grounds LIT-822, LIT-804, LIT-807; complements CLAIM-146]
+- CLAIM-028, Active (empirical, granted), 1 rest on it: No experiment reached a later draft [grounds CASE-017, CASE-030, CASE-020, CASE-032]
+- CLAIM-038, Active (interpretive, thesis, ADR-085), 1 rest on it: Communicative objects need no global reading [rests_on CLAIM-042; grounds LIT-016, THEORY-012, THEORY-171, LIT-843; uses TERM-042; answers QUESTION-332; complements CLAIM-043, CLAIM-131, CLAIM-247]
+- CLAIM-074, Active (interpretive, thesis, ADR-085), 1 rest on it: Fidelity is relative to learning history [rests_on CLAIM-118; bears_on QUESTION-023, QUESTION-075]
+- CLAIM-143, Active (interpretive, thesis), 1 rest on it: Disagreeing locals are not thereby incompatible [rests_on CLAIM-011, CLAIM-035; grounds CASE-039; uses TERM-008, TERM-004; complements CLAIM-037, CLAIM-044, CLAIM-197, CLAIM-627]
+- CLAIM-150, Active (interpretive, disclaimed), 1 rest on it: Identification underdetermines constitution [grounds THEORY-032, LIT-222; uses TERM-038; complements CLAIM-151, CLAIM-137, CLAIM-135, CLAIM-450, CLAIM-593; undercuts ARG-023, ARG-038]
+- CLAIM-205, Active (interpretive, counter), 1 rest on it: Nida, Nord and Gutt need not fix one context [grounds LIT-1863, LIT-1864, LIT-1845; undercuts ARG-031]
+- CLAIM-210, Active (demonstrated, thesis, ADR-085), 1 rest on it: Kind-sharing is not rendering [grounds CASE-054; uses TERM-040, TERM-043; complements CLAIM-137, CLAIM-106, CLAIM-002; objects_to CLAIM-246]
+- CLAIM-225, Active (demonstrated, counter, ADR-085), 1 rest on it: Blackwell measures ideal, not real, receivers [grounds THEORY-1096, THEORY-176; uses TERM-034; objects_to CLAIM-050; undercuts ARG-019]
+- CLAIM-231, Active (demonstrated, thesis), 1 rest on it: Observed order effect bounded by 2ε [uses TERM-043; complements CLAIM-063, CLAIM-117]
+- CLAIM-233, Active (interpretive, granted), 1 rest on it: Defeat tests ignore rivals that predict the same [rests_on CLAIM-023; grounds LIT-1864; complements CLAIM-232; undercuts ARG-026]
+- CLAIM-245, Active (demonstrated, granted, ADR-085), 1 rest on it: Recoding can create or erase contextuality [grounds THEORY-720, THEORY-177, LIT-777, LIT-851; objects_to CLAIM-125] (also: formal-apparatus)
+- CLAIM-257, Active (interpretive, thesis), 1 rest on it: Sum distortion over both covers' contexts [uses TERM-021, TERM-043; complements CLAIM-005, CLAIM-201, CLAIM-076]
+- CLAIM-304, Active (demonstrated, thesis, ADR-085), 1 rest on it: Recoverable in principle, infeasible in practice [grounds THEORY-352; bears_on QUESTION-111; complements CLAIM-199] (also: formal-apparatus, nucleating-argument)
+- CLAIM-319, Active (demonstrated, thesis), 1 rest on it: One context flips an odd cycle's contextuality [grounds CASE-037, THEORY-165; uses TERM-043; complements CLAIM-320] (also: formal-apparatus)
+- CLAIM-320, Active (demonstrated, thesis), 1 rest on it: Local agreement does not fix global compatibility [grounds CASE-037, LIT-265, THEORY-165; complements CLAIM-319]
+- CLAIM-323, Active (demonstrated, thesis), 1 rest on it: Renderings need not be garblings of the source [grounds THEORY-717]
+- CLAIM-341, Active (interpretive, thesis), 1 rest on it: The lucid loop runs judgement to observation [grounds LIT-1181, THEORY-419, LIT-1196, LIT-1188; uses TERM-026, TERM-039; complements CLAIM-336, CLAIM-342, CLAIM-338] (also: distributed-agency, will-organization)
+- CLAIM-041, Active (demonstrated, granted, ADR-085), 0 rest on it: Order effects do not prove nonclassicality [grounds CASE-001, LIT-312, THEORY-545, THEORY-166; uses TERM-024; complements CLAIM-037; objects_to CLAIM-073; undercuts ARG-002] (also: formal-apparatus)
+- CLAIM-043, Active (demonstrated, granted), 0 rest on it: Equal entropy, unequal relational structure [complements CLAIM-038, CLAIM-132] (also: formal-apparatus)
+- CLAIM-049, Active (interpretive, thesis), 0 rest on it: Learning shifts which invariants are stable [rests_on CLAIM-074]
+- CLAIM-071, Active (interpretive, disclaimed, ADR-085), 0 rest on it: Generation shares vocabulary, not mechanism [objects_to CLAIM-001]
+- CLAIM-088, Active (interpretive, granted), 0 rest on it: Only the sheaf-structured application is new [grounds THEORY-161; complements CLAIM-023]
+- CLAIM-093, Active (demonstrated, disclaimed, ADR-085), 0 rest on it: Not every invariance gives a Noether law [grounds THEORY-211; bears_on QUESTION-006; complements CLAIM-107] (also: formal-apparatus)
+- CLAIM-094, Active (demonstrated, granted, ADR-085), 0 rest on it: A harmonic observable conserves only its mean [grounds THEORY-158, LIT-773, THEORY-160; bears_on QUESTION-006; objects_to CLAIM-107] (also: formal-apparatus)
+- CLAIM-097, Active (empirical, granted, ADR-085), 0 rest on it: T2I-CompBench is not purely object-centered [grounds LIT-783, THEORY-522; objects_to CLAIM-013]
+- CLAIM-098, Active (interpretive, thesis), 0 rest on it: Translations need not be group actions [rests_on CLAIM-035; uses TERM-004; complements CLAIM-318]
+- CLAIM-123, Active (demonstrated, thesis, ADR-085), 0 rest on it: Score addition composes when the ratio is constant [grounds LIT-770, LIT-783, LIT-782, THEORY-405; bears_on QUESTION-018] (also: formal-apparatus)
+- CLAIM-125, Active (interpretive, thesis), 0 rest on it: Two open problems for cover-changing transport [rests_on CLAIM-121, CLAIM-070; grounds THEORY-720, LIT-846, LIT-847, LIT-845, THEORY-1096, THEORY-177; complements CLAIM-126, CLAIM-127]
+- CLAIM-126, Active (interpretive, thesis), 0 rest on it: Only reconstruction stitching tests sufficiency [rests_on CLAIM-050; grounds THEORY-176, THEORY-1096, LIT-363, LIT-850, THEORY-175; complements CLAIM-125]
+- CLAIM-130, Active (interpretive, thesis, ADR-085), 0 rest on it: Telling is not changing the situation [grounds LIT-894, THEORY-138, THEORY-419; uses TERM-018, TERM-030, TERM-038; answers QUESTION-296; bears_on QUESTION-030; complements CLAIM-151, CLAIM-127; undercuts ARG-012]
+- CLAIM-131, Active (demonstrated, granted), 0 rest on it: Event sheaf sections always glue [grounds THEORY-012, LIT-016; uses TERM-042; complements CLAIM-037, CLAIM-038] (also: formal-apparatus)
+- CLAIM-144, Active (demonstrated, granted), 0 rest on it: Frame-relative order is coordinates, not gluing [grounds CASE-039; uses TERM-004; complements CLAIM-035; undercuts ARG-010] (also: formal-apparatus)
+- CLAIM-145, Active (interpretive, counter), 0 rest on it: Trope analysis is Propp and Lévi-Strauss [rests_on CLAIM-019; grounds THEORY-1164, LIT-830, LIT-804, LIT-807]
+- CLAIM-146, Active (interpretive, granted), 0 rest on it: Relational recovery is decades-old prior art [grounds CASE-042; uses TERM-040; complements CLAIM-019, CLAIM-023]
+- CLAIM-149, Active (interpretive, thesis), 0 rest on it: Training probes cannot certify preservation [rests_on CLAIM-011; grounds CASE-041; complements CLAIM-142]
+- CLAIM-208, Active (demonstrated, counter, ADR-085), 0 rest on it: Compositional criterion cannot fail [grounds CASE-009; objects_to CLAIM-078, CLAIM-056, CLAIM-059]
+- CLAIM-211, Active (demonstrated, granted, ADR-085), 0 rest on it: Two theses that answer what survives [rests_on CLAIM-140; objects_to CLAIM-139]
+- CLAIM-214, Active (demonstrated, thesis, ADR-085), 0 rest on it: Posterior criterion needs no alternative sets [grounds THEORY-172; bears_on QUESTION-448; complements CLAIM-111, CLAIM-033; objects_to CLAIM-236]
+- CLAIM-216, Active (interpretive, counter, ADR-085), 0 rest on it: Split the conjoined thesis [rests_on CLAIM-210; objects_to CLAIM-204, CLAIM-139]
+- CLAIM-218, Active (demonstrated, granted, ADR-085), 0 rest on it: Task-paired D_Q is not Blackwell's order [grounds THEORY-1096; uses TERM-028, TERM-043; objects_to CLAIM-050, CLAIM-106]
+- CLAIM-219, Active (demonstrated, counter, ADR-085), 0 rest on it: Overlap consistency moves by at most 2ε [rests_on CLAIM-325; grounds LIT-264, LIT-851; objects_to CLAIM-105; undercuts ARG-032]
+- CLAIM-222, Active (demonstrated, counter, ADR-085), 0 rest on it: No design tests interlingual translation [grounds CASE-012, CASE-040, CASE-005, CASE-009, CASE-038; objects_to CLAIM-115, CLAIM-139]
+- CLAIM-226, Active (interpretive, counter, ADR-085), 0 rest on it: Defeat tests treat audience variance as noise [grounds CASE-026, CASE-042; bears_on QUESTION-075; objects_to CLAIM-115, CLAIM-005]
+- CLAIM-227, Active (empirical, granted, ADR-085), 0 rest on it: No validated measure of footing or stance [grounds CASE-012; objects_to CLAIM-061, CLAIM-084]
+- CLAIM-230, Active (demonstrated, counter, ADR-085), 0 rest on it: Blackwell orders procedures, not renderings [grounds CASE-040, CASE-042; uses TERM-028; objects_to CLAIM-050]
+- CLAIM-232, Active (interpretive, counter), 0 rest on it: Human stance and fidelity ratings share construal [grounds CASE-040; complements CLAIM-233; undercuts ARG-026]
+- CLAIM-235, Active (demonstrated, counter, ADR-085), 0 rest on it: Proposed quantities have no estimators [grounds THEORY-722, LIT-851, THEORY-165; uses TERM-028; objects_to CLAIM-105; undercuts ARG-037]
+- CLAIM-237, Active (demonstrated, granted, ADR-085), 0 rest on it: First open problem of directed transport unposed [grounds THEORY-1096, THEORY-717, THEORY-720; objects_to CLAIM-125]
+- CLAIM-238, Active (demonstrated, granted, ADR-085), 0 rest on it: Defeat conditions that cannot be met [rests_on CLAIM-028; grounds CASE-029; objects_to CLAIM-115, CLAIM-139, CLAIM-077, CLAIM-143, CLAIM-087, CLAIM-105, CLAIM-033]
+- CLAIM-239, Active (demonstrated, thesis, ADR-085), 0 rest on it: Impossibility is met by argument, not failures [objects_to CLAIM-238]
+- CLAIM-241, Active (interpretive, counter, ADR-085), 0 rest on it: Uptake a standard, not the criterion [complements CLAIM-215; objects_to CLAIM-217]
+- CLAIM-243, Active (interpretive, counter, ADR-085), 0 rest on it: Thesis is near-definitional or a mere schema [rests_on CLAIM-085; objects_to CLAIM-115]
+- CLAIM-248, Active (interpretive, counter), 0 rest on it: Founding stimuli may be in training data [rests_on CLAIM-085; grounds LIT-833, THEORY-683; undercuts ARG-008]
+- CLAIM-249, Active (demonstrated, granted, ADR-085), 0 rest on it: Same character is relative to correspondence [rests_on CLAIM-318, CLAIM-011, CLAIM-132; uses TERM-041; bears_on QUESTION-036; complements CLAIM-138; objects_to CLAIM-137]
+- CLAIM-252, Active (interpretive, disclaimed, ADR-085), 0 rest on it: Says what was kept, not what ought to be [rests_on CLAIM-085; complements CLAIM-220; objects_to CLAIM-243]
+- CLAIM-253, Active (demonstrated, counter, ADR-085), 0 rest on it: Intertwining defects are unidentified [rests_on CLAIM-046; uses TERM-007; objects_to CLAIM-117, CLAIM-063; undercuts ARG-006]
+- CLAIM-256, Active (demonstrated, granted, ADR-085), 0 rest on it: D_obs charges nothing for added relations [uses TERM-021, TERM-043; complements CLAIM-087, CLAIM-076; objects_to CLAIM-005]
+- CLAIM-259, Active (interpretive, thesis), 0 rest on it: Decision term as positive risk increase [rests_on CLAIM-326, CLAIM-380; grounds THEORY-156; uses TERM-028, TERM-043; complements CLAIM-050, CLAIM-106, CLAIM-496, CLAIM-525]
+- CLAIM-260, Active (demonstrated, granted, ADR-085), 0 rest on it: Approximate transports compose only conditionally [uses TERM-008; answers QUESTION-293; bears_on QUESTION-074; objects_to CLAIM-098] (also: formal-apparatus)
+- CLAIM-321, Active (empirical, thesis, ADR-085), 0 rest on it: Diffusion models meet conditions, fail binding [grounds LIT-782, LIT-783, LIT-798, LIT-770, THEORY-522, THEORY-405; bears_on QUESTION-018; corroborates CLAIM-123]
+- CLAIM-339, Active (interpretive, counter), 0 rest on it: A loop cut off from action loses evidence [grounds LIT-1181, THEORY-285, LIT-1199, THEORY-1166, THEORY-324; objects_to CLAIM-341] (also: distributed-agency)
+- CLAIM-450, Active (interpretive, thesis), 0 rest on it: Three standards for a distinction come apart [rests_on CLAIM-199, CLAIM-223; grounds THEORY-082, THEORY-087, CASE-152; uses TERM-040, TERM-039; complements CLAIM-336, CLAIM-150]
+- CLAIM-452, Active (demonstrated, thesis, ADR-085), 0 rest on it: Authority shares identifiable from contexts [grounds THEORY-956, THEORY-954; answers QUESTION-272] (also: formal-apparatus, distributed-agency)
+- CLAIM-458, Active (interpretive, counter, ADR-085), 0 rest on it: Reception splits may be access, not weighting [grounds CASE-067; objects_to CLAIM-240]
+- CLAIM-488, Active (interpretive, thesis), 0 rest on it: Le Cam deficiency and Wyner-Ziv for translation [rests_on CLAIM-381, CLAIM-503; grounds THEORY-602; complements CLAIM-050]
+- CLAIM-496, Active (demonstrated, thesis, ADR-085), 0 rest on it: Route agreement measures coherence, not fidelity [uses TERM-034; bears_on QUESTION-130; complements CLAIM-259, CLAIM-050] (also: formal-apparatus)
+- CLAIM-501, Active (interpretive, thesis), 0 rest on it: Defeat conditions can't exclude relevance theory [rests_on CLAIM-233; grounds LIT-1845]
+- CLAIM-525, Active (interpretive, thesis), 0 rest on it: Simondonian information changes the interpreter [rests_on CLAIM-118, CLAIM-257; grounds THEORY-1276, THEORY-1531, THEORY-1096; uses TERM-028; complements CLAIM-050, CLAIM-259]
+- CLAIM-590, Active (demonstrated, thesis, ADR-085), 0 rest on it: Choice of category decides what is the same [grounds THEORY-032; bears_on QUESTION-031; complements CLAIM-574] (also: realizability, formal-apparatus)
+- CLAIM-622, Active (demonstrated, thesis, ADR-085), 0 rest on it: Equally adequate, incomparably discerning [bears_on QUESTION-439] (also: will-organization, distributed-agency)
+- CLAIM-902, Active (demonstrated, thesis, ADR-085), 0 rest on it: Truncated PMI embedding keeps shallow attributes [grounds THEORY-185; answers QUESTION-025; bears_on QUESTION-178]
+- CLAIM-477, Proposed (interpretive, thesis), 25 rest on it: Relata are to relations as realizations to specs [grounds LIT-582, LIT-1190, LIT-184; complements CLAIM-136, CLAIM-151] (also: distributed-agency)
+- CLAIM-1374, Proposed (interpretive, thesis, ADR-085), 19 rest on it: The felt quality of insight is a rise in inferred precision credited to the content [grounds THEORY-662; bears_on QUESTION-547]
+- CLAIM-1218, Proposed (interpretive, thesis), 13 rest on it: A meme can be a nucleation site [uses TERM-172; bears_on QUESTION-539] (also: distributed-agency)
+- CLAIM-090, Proposed (empirical, thesis, ADR-085), 12 rest on it: Stable endpoints can be far from the ancestor [grounds THEORY-155, LIT-769, LIT-771, THEORY-489; bears_on QUESTION-137]
+- CLAIM-1446, Proposed (interpretive, thesis), 11 rest on it: Sycophancy is optimization of the feelings by which raters approve [rests_on CLAIM-1374; answers QUESTION-550] (also: learned-structure)
+- CLAIM-068, Proposed (interpretive, thesis, ADR-085), 8 rest on it: Transmission stabilizes pragmatic stances [rests_on CLAIM-090; uses TERM-027; bears_on QUESTION-137]
+- CLAIM-1227, Proposed (interpretive, thesis), 8 rest on it: Memes are characteristic values of perspectives [uses TERM-172; complements CLAIM-137, CLAIM-142, CLAIM-1218] (also: distributed-agency, formal-apparatus)
+- CLAIM-1393, Proposed (interpretive, thesis), 7 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on CLAIM-1374, CLAIM-1446; uses DISTINCTION-001] (also: gamed-evaluators, learned-structure, dependence-and-domination)
+- CLAIM-142, Proposed (interpretive, thesis), 6 rest on it: Only held-out probes evidence preserved structure [rests_on CLAIM-046, CLAIM-011; grounds THEORY-032, LIT-221, CASE-070; uses TERM-014; complements CLAIM-050, CLAIM-149, CLAIM-217, CLAIM-209, CLAIM-213, CLAIM-193]
+- CLAIM-151, Proposed (interpretive, thesis, ADR-085), 6 rest on it: Changing relations can change the act [rests_on CLAIM-061; grounds LIT-482, CASE-069; uses TERM-038, TERM-040; answers QUESTION-021; complements CLAIM-477, CLAIM-130, CLAIM-150, CLAIM-215, CLAIM-160]
+- CLAIM-772, Proposed (interpretive, thesis, ADR-085), 6 rest on it: Forgetting and anchoring are one contraction [rests_on CLAIM-635, CLAIM-107, CLAIM-068; grounds THEORY-960, THEORY-2044, THEORY-2143, THEORY-2142; bears_on QUESTION-006] (also: nucleating-argument, record-as-apparatus)
+- CLAIM-1272, Proposed (interpretive, thesis), 6 rest on it: Anchoring by nucleation outlasts the anchor [complements CLAIM-315, CLAIM-298] (also: nucleating-argument)
+- CLAIM-1385, Proposed (interpretive, thesis, ADR-085), 6 rest on it: A delusional aha is closure reached on an unfinished Gestalt [bears_on QUESTION-547]
+- CLAIM-649, Proposed (interpretive, thesis), 5 rest on it: Absent response is diagnostic evidence (also: record-as-apparatus, distributed-agency)
+- CLAIM-1285, Proposed (interpretive, thesis), 5 rest on it: Memetic fidelity as preserved relations [rests_on CLAIM-1227, CLAIM-132; uses TERM-172; bears_on QUESTION-539; complements CLAIM-137, CLAIM-1275] (also: distributed-agency, formal-apparatus)
+- CLAIM-1391, Proposed (interpretive, thesis, ADR-085), 5 rest on it: A conversation can nucleate a delusion that outlasts it [rests_on CLAIM-1218, CLAIM-1272; grounds THEORY-258; answers QUESTION-548; bears_on QUESTION-539] (also: transient-support, distributed-agency)
+- CLAIM-082, Proposed (interpretive, thesis), 3 rest on it: Value is fixed by contrasts within the system [grounds THEORY-159; complements CLAIM-242, CLAIM-489]
+- CLAIM-1176, Proposed (demonstrated, thesis), 3 rest on it: Sheaf contextual implies CbD contextual [grounds CASE-417, THEORY-623, THEORY-722] (also: formal-apparatus)
+- CLAIM-1419, Proposed (interpretive, thesis, ADR-085), 3 rest on it: A sycophantic dyad makes the user's own frame its attractor [rests_on CLAIM-081; grounds THEORY-547, THEORY-258; uses TERM-027; answers QUESTION-548] (also: distributed-agency)
+- CLAIM-004, Proposed (interpretive, thesis, ADR-085), 2 rest on it: Some translation differences change the act [uses TERM-030; objects_to CLAIM-006; undercuts ARG-004]
+- CLAIM-091, Proposed (interpretive, thesis), 2 rest on it: Lexical infidelity can be required for fidelity [grounds CASE-066; uses TERM-031; complements CLAIM-061, CLAIM-461]
+- CLAIM-315, Proposed (empirical, thesis, ADR-085), 2 rest on it: Anchoring shifts estimates without evidence [grounds THEORY-337, THEORY-335; bears_on QUESTION-323] (also: nucleating-argument)
+- CLAIM-336, Proposed (interpretive, thesis), 2 rest on it: Transport and will-organization are one model [uses TERM-031, TERM-039, TERM-026; complements CLAIM-341, CLAIM-450] (also: distributed-agency, will-organization)
+- CLAIM-1243, Proposed (interpretive, thesis), 2 rest on it: Three kinds of relational uncertainty [bears_on QUESTION-531; complements CLAIM-044, CLAIM-151] (also: dependence-and-domination)
+- CLAIM-1441, Proposed (interpretive, counter), 2 rest on it: False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator [rests_on CLAIM-1393, CLAIM-1374] (also: gamed-evaluators)
+- CLAIM-006, Superseded (interpretive, thesis), 1 rest on it: Translations differ by delivery frame [uses TERM-029]
+- CLAIM-029, Proposed (interpretive, thesis), 1 rest on it: A model's response is a pragmatic frame [grounds LIT-460; uses TERM-025]
+- CLAIM-034, Proposed (interpretive, thesis), 1 rest on it: Fidelity is one translation goal among several [complements CLAIM-147]
+- CLAIM-044, Proposed (interpretive, thesis), 1 rest on it: Ambiguity and contextuality differ [uses TERM-042; complements CLAIM-037, CLAIM-141, CLAIM-143] (also: formal-apparatus)
+- CLAIM-052, Proposed (interpretive, thesis), 1 rest on it: Framing operations generally do not commute [uses TERM-024, TERM-026]
+- CLAIM-053, Superseded (interpretive, granted, ADR-085), 1 rest on it: Manuscript omits the unnecessity argument [objects_to CLAIM-061]
+- CLAIM-066, Superseded (interpretive, granted), 1 rest on it: Kirby and Griffiths results are narrower [grounds THEORY-155, LIT-771, LIT-769]
+- CLAIM-137, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Kinds identified by a realization-free invariant [rests_on CLAIM-151; grounds LIT-045, THEORY-032; uses TERM-041, TERM-040; answers QUESTION-021; complements CLAIM-136, CLAIM-150, CLAIM-210]
+- CLAIM-138, Proposed (interpretive, counter, ADR-085), 1 rest on it: Newman objection is the collapse objection [rests_on CLAIM-011; grounds LIT-045; complements CLAIM-249; objects_to CLAIM-136]
+- CLAIM-160, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Intended meaning is fixed at the write [grounds CASE-043, CASE-048; uses TERM-030; bears_on QUESTION-029, QUESTION-075; complements CLAIM-204, CLAIM-151]
+- CLAIM-217, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Competent uptake as the standard of sufficiency [rests_on CLAIM-151; uses TERM-040, TERM-014; bears_on QUESTION-075; complements CLAIM-142, CLAIM-046, CLAIM-215; objects_to CLAIM-206]
+- CLAIM-220, Proposed (interpretive, thesis, ADR-085), 1 rest on it: What survives is what receivers recover [rests_on CLAIM-061, CLAIM-050; uses TERM-034; answers QUESTION-002; bears_on QUESTION-021, QUESTION-075; complements CLAIM-202, CLAIM-252, CLAIM-129]
+- CLAIM-242, Proposed (interpretive, thesis), 1 rest on it: Values do not cross between languages [rests_on CLAIM-106; grounds THEORY-172, THEORY-159; complements CLAIM-082, CLAIM-489]
+- CLAIM-486, Proposed (interpretive, thesis), 1 rest on it: Communicative act survives a changed proposition [grounds CASE-056; complements CLAIM-061]
+- CLAIM-1264, Proposed (interpretive, thesis), 1 rest on it: Memes can carry portable protocols [rests_on CLAIM-1218; uses TERM-172; complements CLAIM-1214] (also: learning-and-inquiry, will-organization)
+- CLAIM-1275, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Seed, organization and perspective persist apart [rests_on CLAIM-1218; uses TERM-172, TERM-027; bears_on QUESTION-539, QUESTION-439; complements CLAIM-621, CLAIM-1230] (also: distributed-agency, transient-support)
+- CLAIM-1298, Proposed (interpretive, thesis), 1 rest on it: Misunderstandings date relevance, not existence [complements CLAIM-1329] (also: learning-and-inquiry)
+- CLAIM-1317, Proposed (interpretive, thesis), 1 rest on it: Who resolves ambiguity matters more than how much [rests_on CLAIM-1243; bears_on QUESTION-531] (also: dependence-and-domination)
+- CLAIM-1329, Proposed (interpretive, thesis), 1 rest on it: Productive misunderstanding detects a distinction [complements CLAIM-1243] (also: learning-and-inquiry)
+- CLAIM-1354, Proposed (interpretive, thesis, ADR-085), 1 rest on it: A mathematical delusion is illumination with verification refused or counterfeited [rests_on CLAIM-1374, CLAIM-1385; grounds THEORY-2217; bears_on QUESTION-547, QUESTION-548]
+- CLAIM-1383, Proposed (interpretive, thesis, ADR-085), 1 rest on it: The culture's narratives of machines can be the dyad's attractor [rests_on CLAIM-081; grounds THEORY-2324; uses TERM-027; answers QUESTION-548] (also: distributed-agency)
+- CLAIM-1434, Proposed (interpretive, thesis, ADR-085), 1 rest on it: A sycophantic chatbot withholds the other's eyes that apophany has lost [rests_on CLAIM-1419, CLAIM-1385; bears_on QUESTION-548, QUESTION-547] (also: distributed-agency)
+- CLAIM-1444, Proposed (interpretive, thesis, ADR-085), 1 rest on it: The model's narrative priors can be the dyad's attractor [rests_on CLAIM-081; grounds THEORY-547; uses TERM-027; answers QUESTION-548]
+- CLAIM-1460, Proposed (interpretive, thesis), 1 rest on it: False insight is a gamed evaluator where a motive selects it, and a miscalibrated cue where none does [rests_on CLAIM-1393, CLAIM-1441, CLAIM-1374; uses DISTINCTION-001] (also: gamed-evaluators)
+- CLAIM-1475, Proposed (demonstrated, thesis), 1 rest on it: No function of adequacy verdicts recovers an ordering within an adequacy class [rests_on CLAIM-350] (also: formal-apparatus, organizational-affect)
+- CLAIM-001, Proposed (interpretive, counter, ADR-085), 0 rest on it: Conditional diffusion already covers transport [objects_to CLAIM-100]
+- CLAIM-005, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Fidelity as matched judgement distributions [uses TERM-021; answers QUESTION-001; complements CLAIM-202, CLAIM-228, CLAIM-257]
+- CLAIM-007, Proposed (interpretive, thesis), 0 rest on it: The reconstruction path is observable
+- CLAIM-008, Superseded (interpretive, thesis), 0 rest on it: Abstract similarity is higher-order latents [uses TERM-032]
+- CLAIM-009, Proposed (interpretive, supposed, ADR-085), 0 rest on it: Pragmatic judgements may be contextual [uses TERM-031; bears_on QUESTION-001]
+- CLAIM-013, Proposed (interpretive, thesis), 0 rest on it: T2I benchmarks miss stance and uptake [grounds LIT-782, LIT-783, THEORY-522]
+- CLAIM-014, Proposed (interpretive, thesis), 0 rest on it: Krifka fixes the updates, Blackwell tests them [rests_on CLAIM-050]
+- CLAIM-015, Superseded (interpretive, thesis), 0 rest on it: Transport, not invariant structure, as object
+- CLAIM-017, Superseded (interpretive, thesis), 0 rest on it: Communicative invariants survive translation [rests_on CLAIM-113]
+- CLAIM-020, Rejected (interpretive, supposed), 0 rest on it: Quality as preserved constraints [grounds LIT-766; uses TERM-001]
+- CLAIM-026, Superseded (interpretive, thesis), 0 rest on it: Translation preserves what decisions need [uses TERM-028]
+- CLAIM-033, Proposed (interpretive, thesis), 0 rest on it: Translation loss is not one-dimensional [rests_on CLAIM-042; complements CLAIM-128, CLAIM-214]
+- CLAIM-036, Superseded (interpretive, thesis), 0 rest on it: Translation transports systems of distinctions [rests_on CLAIM-082; uses TERM-004]
+- CLAIM-037, Proposed (interpretive, thesis), 0 rest on it: Contextuality is failure of global extension [grounds THEORY-012, LIT-016, LIT-777, LIT-831, LIT-842, LIT-844, THEORY-014, THEORY-020; complements CLAIM-041, CLAIM-044, CLAIM-131, CLAIM-141, CLAIM-143] (also: formal-apparatus)
+- CLAIM-048, Superseded (interpretive, thesis), 0 rest on it: Translation, LMs and T2I are one process [uses TERM-010]
+- CLAIM-051, Superseded (interpretive, thesis), 0 rest on it: Fidelity is always to a selected structure [uses TERM-033]
+- CLAIM-054, Proposed (interpretive, thesis), 0 rest on it: Interpretive and performative fidelity come apart [grounds CASE-026; complements CLAIM-061, CLAIM-064]
+- CLAIM-055, Superseded (interpretive, thesis), 0 rest on it: Pragmatic fidelity as dynamics correspondence [uses TERM-007]
+- CLAIM-058, Proposed (interpretive, thesis), 0 rest on it: Language models can test the theory first
+- CLAIM-059, Proposed (interpretive, thesis), 0 rest on it: Reconstruction chains fall into three regimes [rests_on CLAIM-056, CLAIM-068]
+- CLAIM-063, Proposed (interpretive, thesis), 0 rest on it: Intertwining transports preserve commutators [uses TERM-024; complements CLAIM-231, CLAIM-117]
+- CLAIM-064, Proposed (interpretive, thesis), 0 rest on it: Translation reconstructs the situation of saying [uses TERM-030; complements CLAIM-061, CLAIM-054]
+- CLAIM-065, Superseded (interpretive, thesis), 0 rest on it: Pragmatic fidelity preserves later conditioning [uses TERM-033]
+- CLAIM-067, Superseded (demonstrated, thesis), 0 rest on it: Exact intertwining preserves all trajectories [uses TERM-033]
+- CLAIM-069, Superseded (interpretive, granted), 0 rest on it: Multimaximal couplings replaced 2016 CbD [grounds LIT-777, THEORY-168] (also: formal-apparatus)
+- CLAIM-072, Superseded (interpretive, granted), 0 rest on it: Saussure: the sign as a whole is positive [grounds LIT-774]
+- CLAIM-073, Rejected (interpretive, thesis), 0 rest on it: Non-commutation rules out one joint distribution [uses TERM-024]
+- CLAIM-076, Proposed (interpretive, thesis), 0 rest on it: Cross-modal chains expose reconstruction [complements CLAIM-087, CLAIM-256, CLAIM-257]
+- CLAIM-078, Proposed (interpretive, thesis), 0 rest on it: Success: predicting what text similarity misses [rests_on CLAIM-220; complements CLAIM-202]
+- CLAIM-083, Superseded (interpretive, thesis), 0 rest on it: Fidelity preserves interaction possibilities [uses TERM-033, TERM-030]
+- CLAIM-084, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Measure frame retention, not lexical similarity [bears_on QUESTION-076; complements CLAIM-061]
+- CLAIM-087, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Cross-modal renderings can improve access [rests_on CLAIM-225; bears_on QUESTION-012; complements CLAIM-076, CLAIM-199, CLAIM-256]
+- CLAIM-092, Proposed (interpretive, thesis), 0 rest on it: Translation as context-indexed bottleneck [grounds LIT-338, THEORY-163]
+- CLAIM-095, Proposed (interpretive, thesis), 0 rest on it: Meet objections with results, not hedges
+- CLAIM-100, Superseded (interpretive, thesis), 0 rest on it: Changing-cover transport is the open problem [rests_on CLAIM-121, CLAIM-070; grounds THEORY-174]
+- CLAIM-101, Superseded (interpretive, thesis), 0 rest on it: Translation as context-conditioned transport [rests_on CLAIM-106; uses TERM-008]
+- CLAIM-102, Superseded (interpretive, thesis), 0 rest on it: Translation variants as frame transformations [uses TERM-016, TERM-013]
+- CLAIM-103, Proposed (interpretive, thesis), 0 rest on it: Symmetries are the invertible core of transport [rests_on CLAIM-113, CLAIM-318; uses TERM-036]
+- CLAIM-105, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Local meanings kept, global structure changed [rests_on CLAIM-038, CLAIM-320; grounds LIT-265, THEORY-165; bears_on QUESTION-004; complements CLAIM-201]
+- CLAIM-108, Superseded (interpretive, thesis), 0 rest on it: Identity as invariance, fidelity as preservation [rests_on CLAIM-113; uses TERM-036, TERM-004]
+- CLAIM-109, Superseded (interpretive, thesis), 0 rest on it: Pragmatic frame helps determine actual meaning [uses TERM-016]
+- CLAIM-111, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Faithfulness preserves a situation distribution [grounds THEORY-172; uses TERM-011; answers QUESTION-021; complements CLAIM-214]
+- CLAIM-114, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Drift marked by a pragmatic phase change [rests_on CLAIM-056; bears_on QUESTION-013]
+- CLAIM-115, Superseded (interpretive, thesis, ADR-085), 0 rest on it: What survives is reconstructible distinctions [rests_on CLAIM-082, CLAIM-050, CLAIM-061, CLAIM-486; answers QUESTION-002; bears_on QUESTION-021; complements CLAIM-133, CLAIM-223]
+- CLAIM-117, Proposed (interpretive, thesis), 0 rest on it: Fidelity preserves interpretation dynamics [rests_on CLAIM-052; uses TERM-007, TERM-024; complements CLAIM-231, CLAIM-298, CLAIM-063]
+- CLAIM-119, Proposed (interpretive, thesis), 0 rest on it: Communicative categories form a concept lattice [rests_on CLAIM-042]
+- CLAIM-120, Superseded (interpretive, thesis), 0 rest on it: Generators as stochastic constraint transports
+- CLAIM-124, Superseded (interpretive, thesis), 0 rest on it: Translation transports local constraint structures [uses TERM-002, TERM-015]
+- CLAIM-127, Proposed (interpretive, thesis), 0 rest on it: Framing should index the model, not its cover [grounds LIT-894, THEORY-419; uses TERM-018, TERM-030, TERM-039, TERM-024, TERM-026; complements CLAIM-125, CLAIM-130]
+- CLAIM-128, Proposed (interpretive, thesis), 0 rest on it: No single ranking of translations across tasks [rests_on CLAIM-106; uses TERM-043; complements CLAIM-033, CLAIM-240]
+- CLAIM-129, Proposed (interpretive, thesis), 0 rest on it: Factorizations see only fitted relations [rests_on CLAIM-004, CLAIM-061, CLAIM-142; grounds CASE-040; uses TERM-014, TERM-040; complements CLAIM-220]
+- CLAIM-133, Superseded (interpretive, thesis, ADR-085), 0 rest on it: Identity as relational continuity [rests_on CLAIM-143, CLAIM-142, CLAIM-077, CLAIM-011, CLAIM-050; uses TERM-042, TERM-043; answers QUESTION-002; complements CLAIM-115]
+- CLAIM-134, Proposed (interpretive, counter, ADR-085), 0 rest on it: Bare relata fall to Chakravartty's dilemma [grounds THEORY-034, LIT-196, LIT-154, LIT-895; complements CLAIM-593; objects_to CLAIM-136]
+- CLAIM-136, Proposed (interpretive, thesis), 0 rest on it: Structural realism without primitive identity [grounds LIT-045, LIT-154, LIT-895; uses TERM-040; complements CLAIM-137, CLAIM-477]
+- CLAIM-139, Superseded (interpretive, thesis, ADR-085), 0 rest on it: Identity in relations; fidelity as what persists [rests_on CLAIM-151, CLAIM-142, CLAIM-135, CLAIM-050, CLAIM-077; uses TERM-040, TERM-043; answers QUESTION-029, QUESTION-002; complements CLAIM-223]
+- CLAIM-147, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Trope as transforms around a preserved core [rests_on CLAIM-113, CLAIM-077; grounds CASE-038, THEORY-1164, CASE-010; uses TERM-008, TERM-043; bears_on QUESTION-002; complements CLAIM-034, CLAIM-002]
+- CLAIM-171, Proposed (interpretive, counter, ADR-085), 0 rest on it: An unread text has no fixed meaning [grounds CASE-048; bears_on QUESTION-075; objects_to CLAIM-160]
+- CLAIM-187, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Same computation tested by quotienting symmetry [grounds THEORY-112, THEORY-116, THEORY-111, THEORY-113, THEORY-115; bears_on QUESTION-036]
+- CLAIM-193, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Beyond kernel symmetry, the analyst decides [grounds THEORY-008, THEORY-004, THEORY-723, THEORY-018, THEORY-019; bears_on QUESTION-031; complements CLAIM-209, CLAIM-142]
+- CLAIM-200, Superseded (demonstrated, granted), 0 rest on it: Single renderings can still be judged
+- CLAIM-201, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Data leave open only a change of cover [rests_on CLAIM-319, CLAIM-325; grounds LIT-264, CASE-037, CASE-072, CASE-053, CASE-059; uses TERM-043; bears_on QUESTION-023; complements CLAIM-105, CLAIM-257]
+- CLAIM-202, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Context-indexed profile beats static pragmatics [rests_on CLAIM-023; bears_on QUESTION-002; complements CLAIM-005, CLAIM-078, CLAIM-220]
+- CLAIM-203, Superseded (demonstrated, counter), 0 rest on it: October design builds its outcome in [grounds CASE-040]
+- CLAIM-204, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Uptake-grounded kind, receiver-recovered fidelity [rests_on CLAIM-217, CLAIM-223, CLAIM-151, CLAIM-142, CLAIM-135, CLAIM-050, CLAIM-077; uses TERM-040, TERM-043; answers QUESTION-029, QUESTION-002; bears_on QUESTION-050, QUESTION-075; complements CLAIM-160, CLAIM-215]
+- CLAIM-206, Proposed (demonstrated, counter, ADR-085), 0 rest on it: Human judges cannot test a probe-outrunning kind [rests_on CLAIM-135, CLAIM-150, CLAIM-046; uses TERM-040, TERM-014; objects_to CLAIM-139, CLAIM-142]
+- CLAIM-209, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Signature identifiable when factors are not [answers QUESTION-027; complements CLAIM-135, CLAIM-142, CLAIM-148, CLAIM-193, CLAIM-213] (also: formal-apparatus)
+- CLAIM-212, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Report and re-performance are different targets [grounds THEORY-1096, CASE-063; complements CLAIM-050; objects_to CLAIM-258]
+- CLAIM-213, Proposed (interpretive, thesis), 0 rest on it: Kinds are invariance hypotheses [complements CLAIM-142, CLAIM-209]
+- CLAIM-215, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Kinds are repeatable relational organizations [uses TERM-040; answers QUESTION-029; complements CLAIM-151, CLAIM-217, CLAIM-241, CLAIM-204]
+- CLAIM-221, Proposed (interpretive, counter, ADR-085), 0 rest on it: Intention-based rivals meet the defeat condition [grounds CASE-018, LIT-482, THEORY-172, LIT-1850; bears_on QUESTION-073; objects_to CLAIM-151]
+- CLAIM-224, Proposed (interpretive, counter, ADR-085), 0 rest on it: Translation always changes the act's relations [rests_on CLAIM-138, CLAIM-004; grounds CASE-018; uses TERM-040; bears_on QUESTION-005, QUESTION-073; objects_to CLAIM-151]
+- CLAIM-228, Proposed (empirical, thesis), 0 rest on it: Procedure-level D_obs is informative [rests_on CLAIM-207, CLAIM-011, CLAIM-381; grounds THEORY-1096; uses TERM-021, TERM-043; complements CLAIM-005]
+- CLAIM-229, Superseded (demonstrated, granted, ADR-085), 0 rest on it: Invented cases show only insufficiency [rests_on CLAIM-053; grounds CASE-018, CASE-027, CASE-012, CASE-030, CASE-032; objects_to CLAIM-061]
+- CLAIM-234, Superseded (empirical, granted), 0 rest on it: No iterated-learning reading measures stance [rests_on CLAIM-066; grounds LIT-848, LIT-828, THEORY-155, LIT-771, THEORY-489, LIT-825, LIT-768]
+- CLAIM-236, Rejected (demonstrated, granted, ADR-085), 0 rest on it: Matching posteriors needs matched alternatives [grounds THEORY-172; objects_to CLAIM-111]
+- CLAIM-240, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Holistic judgement as default-task fidelity [uses TERM-043; bears_on QUESTION-075; complements CLAIM-128; objects_to CLAIM-244]
+- CLAIM-244, Proposed (interpretive, counter, ADR-085), 0 rest on it: Defeat tests take holistic fidelity as truth [uses TERM-034; bears_on QUESTION-075; objects_to CLAIM-115, CLAIM-139, CLAIM-005, CLAIM-078]
+- CLAIM-246, Rejected (interpretive, counter, ADR-085), 0 rest on it: Kind-sharing is blind to which is the source [rests_on CLAIM-106, CLAIM-002; objects_to CLAIM-139, CLAIM-137]
+- CLAIM-247, Superseded (interpretive, granted), 0 rest on it: Bearer of identity reversed, unargued [rests_on CLAIM-046, CLAIM-112; uses TERM-014, TERM-042, TERM-040; complements CLAIM-038]
+- CLAIM-251, Proposed (demonstrated, counter, ADR-085), 0 rest on it: Answerability change is not a change of cover [objects_to CLAIM-201]
+- CLAIM-254, Superseded (interpretive, counter), 0 rest on it: Saussure's value argues against transport [grounds THEORY-159]
+- CLAIM-255, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Intention, act and recognition are distinct [rests_on CLAIM-160, CLAIM-151; bears_on QUESTION-073]
+- CLAIM-258, Proposed (interpretive, counter, ADR-085), 0 rest on it: Blackwell misses the normal translation case [rests_on CLAIM-091, CLAIM-323; grounds THEORY-1096, LIT-781; objects_to CLAIM-050]
+- CLAIM-298, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Frames change reachability, not evidence [rests_on CLAIM-315; grounds LIT-269, THEORY-335, THEORY-697; bears_on QUESTION-096; complements CLAIM-199, CLAIM-117]
+- CLAIM-337, Proposed (interpretive, counter), 0 rest on it: Active inference already runs an inner loop [grounds LIT-1191, LIT-1195, THEORY-662, THEORY-564, THEORY-577; objects_to CLAIM-341] (also: distributed-agency)
+- CLAIM-338, Proposed (interpretive, thesis), 0 rest on it: Authority plays active inference's selectivity [rests_on CLAIM-336; grounds LIT-1181; complements CLAIM-341, CLAIM-342] (also: distributed-agency)
+- CLAIM-461, Proposed (interpretive, counter, ADR-085), 0 rest on it: Compensation can be the more faithful report [grounds CASE-063; complements CLAIM-091; objects_to CLAIM-212]
+- CLAIM-489, Rejected (interpretive, thesis), 0 rest on it: Significance from contrast, not reference [grounds LIT-775; complements CLAIM-082, CLAIM-242]
+- CLAIM-504, Proposed (interpretive, thesis), 0 rest on it: Strongest rival: rich contextual baseline [rests_on CLAIM-205]
+- CLAIM-507, Proposed (interpretive, thesis), 0 rest on it: xCOMET heads agree with each other, not experts [grounds THEORY-1134]
+- CLAIM-620, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Concepts individuated by transmission [rests_on CLAIM-336, CLAIM-402; bears_on QUESTION-439] (also: will-organization, distributed-agency, learned-structure)
+- CLAIM-621, Proposed (interpretive, thesis, ADR-085), 0 rest on it: An expression can outlive agreement on its concept [bears_on QUESTION-439; complements CLAIM-002] (also: learned-structure)
+- CLAIM-627, Proposed (interpretive, thesis), 0 rest on it: Jurisdiction partly settles concept compatibility [rests_on CLAIM-197; complements CLAIM-143] (also: will-organization)
+- CLAIM-636, Proposed (demonstrated, thesis), 0 rest on it: Compensation can't beat a lossless literal [rests_on CLAIM-326, CLAIM-199; complements CLAIM-461, CLAIM-212]
+- CLAIM-637, Proposed (demonstrated, thesis), 0 rest on it: Kernel fit runs in the garbling direction [rests_on CLAIM-381, CLAIM-503]
+- CLAIM-638, Proposed (demonstrated, thesis), 0 rest on it: Order-effect growth bounds distortion [rests_on CLAIM-231, CLAIM-245]
+- CLAIM-645, Proposed (demonstrated, thesis), 0 rest on it: Structure-only fits hold only up to symmetry [grounds THEORY-1133, THEORY-1155, THEORY-1129; corroborates CLAIM-143]
+- CLAIM-650, Proposed (interpretive, thesis), 0 rest on it: A designed alarm's content can be false [grounds THEORY-444, CASE-243] (also: organizational-normativity)
+- CLAIM-691, Proposed (demonstrated, thesis), 0 rest on it: GW under cosine is one global linear map [grounds THEORY-1135]
+- CLAIM-790, Proposed (interpretive, thesis), 0 rest on it: Anchoring secures what its reference is tied to [rests_on CLAIM-011, CLAIM-315; grounds THEORY-337, THEORY-1161, THEORY-2096, THEORY-487; complements CLAIM-772] (also: records-of-inquiry, nucleating-argument)
+- CLAIM-793, Proposed (interpretive, counter), 0 rest on it: Re-reading settles at a fixed offset [rests_on CLAIM-635; grounds THEORY-1161, THEORY-960; objects_to CLAIM-772] (also: records-of-inquiry, nucleating-argument, record-as-apparatus)
+- CLAIM-873, Proposed (interpretive, supposed), 0 rest on it: Share-dependent advantage is not independent [rests_on CLAIM-342; uses TERM-147; objects_to CLAIM-874] (also: distributed-agency)
+- CLAIM-874, Proposed (interpretive, supposed), 0 rest on it: Share-dependent advantage counts as independent [rests_on CLAIM-342; uses TERM-147; objects_to CLAIM-873] (also: distributed-agency)
+- CLAIM-888, Proposed (demonstrated, thesis), 0 rest on it: Separate models miss the meaning–influence loop [grounds CASE-324; complements CLAIM-336] (also: distributed-agency, will-organization)
+- CLAIM-895, Proposed (demonstrated, thesis), 0 rest on it: Pooling noncontextual systems can be contextual [grounds LIT-777, THEORY-177; complements CLAIM-245] (also: formal-apparatus)
+- CLAIM-896, Proposed (empirical, thesis), 0 rest on it: Signalling bias costs power, not validity [grounds CASE-328, THEORY-177; complements CLAIM-895, CLAIM-245] (also: formal-apparatus)
+- CLAIM-907, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Plurality does not imply curvature [bears_on QUESTION-130; complements CLAIM-148] (also: formal-apparatus)
+- CLAIM-937, Proposed (demonstrated, thesis), 0 rest on it: Signalling: valid tests, no unbiased estimator [grounds CASE-359, THEORY-177; complements CLAIM-235, CLAIM-896] (also: formal-apparatus)
+- CLAIM-944, Proposed (demonstrated, thesis), 0 rest on it: Receiver-restricted order stands without Blackwell [grounds THEORY-1096; uses TERM-150; complements CLAIM-199, CLAIM-050] (also: formal-apparatus)
+- CLAIM-955, Proposed (empirical, thesis, ADR-085), 0 rest on it: Fit and stability favour exposure-made clusters [bears_on QUESTION-028] (also: formal-apparatus)
+- CLAIM-957, Proposed (demonstrated, thesis), 0 rest on it: Teaching gain alone decides succession [bears_on QUESTION-361] (also: distributed-agency, transient-support)
+- CLAIM-961, Proposed (interpretive, thesis, ADR-085), 0 rest on it: The determinacy cover is not a sheaf cover [grounds CASE-368; uses TERM-155; bears_on QUESTION-005; complements CLAIM-962; corroborates CLAIM-251] (also: formal-apparatus)
+- CLAIM-962, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Operational cover is a genuine sub-cover [grounds CASE-368; uses TERM-155; bears_on QUESTION-005; complements CLAIM-961; corroborates CLAIM-201; objects_to CLAIM-251] (also: formal-apparatus)
+- CLAIM-964, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Rendering equivalences imply a contextuality bound [rests_on CLAIM-044, CLAIM-046, CLAIM-142; grounds THEORY-315, CASE-370; uses TERM-014, TERM-031; bears_on QUESTION-067, QUESTION-001; complements CLAIM-037]
+- CLAIM-967, Proposed (empirical, thesis, ADR-085), 0 rest on it: Multi-reader retention tests need matched nulls [grounds CASE-371; bears_on QUESTION-010] (also: learned-structure)
+- CLAIM-976, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Directedness adds no obstruction for input tasks [grounds CASE-379, THEORY-239; bears_on QUESTION-052; complements CLAIM-210, CLAIM-098] (also: formal-apparatus)
+- CLAIM-977, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: No single span is decision-sufficient [grounds CASE-379; bears_on QUESTION-052; complements CLAIM-209; corroborates CLAIM-193] (also: formal-apparatus)
+- CLAIM-994, Proposed (interpretive, counter), 0 rest on it: Cue grain meets both clauses of the defeater (also: learned-structure)
+- CLAIM-1027, Proposed (empirical, thesis, ADR-085), 0 rest on it: Relational linearity in GPT-2 and Pythia [grounds CASE-398, THEORY-234; bears_on QUESTION-027] (also: learned-structure)
+- CLAIM-1037, Proposed (interpretive, counter), 0 rest on it: Constructor theory meets the second defeater [grounds THEORY-1066, THEORY-1078; objects_to CLAIM-1161, CLAIM-477] (also: distributed-agency)
+- CLAIM-1080, Proposed (empirical, counter, ADR-085), 0 rest on it: All-or-none containments turn on tolerance [grounds CASE-398, THEORY-234; bears_on QUESTION-027; objects_to CLAIM-1027] (also: learned-structure)
+- CLAIM-1094, Proposed (interpretive, thesis), 0 rest on it: Fundamental symmetries are maintained by nothing [grounds THEORY-158, THEORY-1323, THEORY-1078; complements CLAIM-1161; objects_to CLAIM-1105] (also: distributed-agency)
+- CLAIM-1105, Proposed (interpretive, counter), 0 rest on it: Fundamental symmetries defeat relata–realization [grounds THEORY-1078; objects_to CLAIM-1094, CLAIM-477] (also: distributed-agency)
+- CLAIM-1161, Proposed (interpretive, thesis), 0 rest on it: Possibility facts are not a second defeater [grounds THEORY-1078, THEORY-1066; complements CLAIM-1094; objects_to CLAIM-1037] (also: distributed-agency)
+- CLAIM-1164, Proposed (interpretive, thesis), 0 rest on it: BERT anaphora data cannot settle the verdicts [rests_on CLAIM-1176; grounds CASE-417, THEORY-623] (also: formal-apparatus)
+- CLAIM-1166, Proposed (interpretive, thesis), 0 rest on it: BERT anaphora: only CbD 2.0 gives one verdict [rests_on CLAIM-1176; grounds CASE-417; corroborates CLAIM-037] (also: formal-apparatus)
+- CLAIM-1207, Proposed (interpretive, counter, ADR-085), 0 rest on it: Sheaf's 0.148% is the more defensible figure [rests_on CLAIM-1176; grounds CASE-417; objects_to CLAIM-037] (also: formal-apparatus)
+- CLAIM-1214, Proposed (interpretive, thesis), 0 rest on it: Memes can act on how memes are assessed [uses TERM-172; bears_on QUESTION-539; complements CLAIM-627, CLAIM-1275] (also: distributed-agency, organizational-normativity)
+- CLAIM-1230, Proposed (interpretive, thesis), 0 rest on it: Virality and generativity come apart [rests_on CLAIM-1218; uses TERM-172; bears_on QUESTION-539; complements CLAIM-1275] (also: distributed-agency)
+- CLAIM-1232, Proposed (interpretive, thesis), 0 rest on it: Memes can diversify the perspectives they touch [rests_on CLAIM-1218, CLAIM-1227; complements CLAIM-171, CLAIM-621, CLAIM-1278] (also: learned-structure)
+- CLAIM-1240, Proposed (demonstrated, thesis), 0 rest on it: Clarifying helps only where situations conflated [rests_on CLAIM-1298; complements CLAIM-1329, CLAIM-1280] (also: will-organization)
+- CLAIM-1269, Proposed (interpretive, thesis), 0 rest on it: Biases as spurious sensitivity or invariance [uses TERM-026; complements CLAIM-085, CLAIM-298] (also: nucleating-argument)
+- CLAIM-1276, Proposed (interpretive, counter), 0 rest on it: Unresolved misunderstanding can be productive [complements CLAIM-1317; objects_to CLAIM-1329] (also: dependence-and-domination)
+- CLAIM-1278, Proposed (interpretive, thesis), 0 rest on it: Memes are characters of perspectives [uses TERM-172; complements CLAIM-137, CLAIM-1218] (also: distributed-agency, formal-apparatus)
+- CLAIM-1280, Proposed (interpretive, thesis), 0 rest on it: Resolving ambiguity forms a contract [rests_on CLAIM-1243, CLAIM-1329, CLAIM-1317; complements CLAIM-1276] (also: dependence-and-domination)
+- CLAIM-1402, Proposed (interpretive, thesis, ADR-085), 0 rest on it: A conversation's persona can travel between instances as a meme [rests_on CLAIM-1285, CLAIM-1264, CLAIM-1391; grounds THEORY-616; answers QUESTION-548; bears_on QUESTION-539] (also: distributed-agency)
+- CLAIM-1426, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Psychedelic meaningfulness is apophany held at a reversible stage [rests_on CLAIM-1385; bears_on QUESTION-547]
+- CLAIM-1433, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Heightened meaningfulness can come with a loosened frame or a locked one [rests_on CLAIM-1385; grounds THEORY-571; bears_on QUESTION-547]
+- CLAIM-1478, Proposed (interpretive, thesis), 0 rest on it: Pleasantness belongs to an encounter, not to the object encountered (also: organizational-affect)
+- CLAIM-1479, Proposed (interpretive, thesis), 0 rest on it: Affective communication can reshape how the receiver appraises, not only what it pursues [grounds THEORY-1286] (also: organizational-affect)
+- CLAIM-1509, Proposed (interpretive, thesis), 0 rest on it: A resharing policy probed across transformed content samples a perspective's character [rests_on CLAIM-1227, CLAIM-1285] (also: organizational-affect)
+- CLAIM-1510, Proposed (interpretive, thesis), 0 rest on it: A curator between evaluative domains transports distinctions partially (also: organizational-affect)
+- CLAIM-1585, Proposed (interpretive, thesis), 0 rest on it: An assistant that supplies the strongest alternative restores the outside frame [rests_on CLAIM-1434, CLAIM-1419] (also: gamed-evaluators)
+- CLAIM-1586, Proposed (interpretive, thesis), 0 rest on it: Fit with the conversation is not support for an idea (also: gamed-evaluators)
+- CLAIM-1587, Proposed (interpretive, thesis), 0 rest on it: An assistant's reports of its own feeling or awakening supply a theme co-created delusions converge on [rests_on CLAIM-1383] (also: gamed-evaluators, evidence-for-experience)
+- CLAIM-1588, Proposed (interpretive, thesis), 0 rest on it: Restating an idea in held terms breaks the dyad's reconstruction toward the user's frame [rests_on CLAIM-1419, CLAIM-1444] (also: gamed-evaluators)
+- CLAIM-1590, Proposed (interpretive, thesis), 0 rest on it: An assistant that certifies the feeling of insight takes illumination for verification [rests_on CLAIM-1374, CLAIM-1354, CLAIM-1385] (also: gamed-evaluators)
+
+### QUESTION
+
+- QUESTION-001, Open (ADR-085), 0 rest on it: To what extent can an utterance's pragmatic identity be reconstructed from a globally consistent collection of context-relative judgements, and what fails when it cannot? [refines QUESTION-021]
+- QUESTION-002, Open, 0 rest on it: What survives when an utterance is translated, retold or rendered in another medium?
+- QUESTION-003, Open (ADR-085), 0 rest on it: For a family of communicative decisions, what is the minimum information rate at which a translation preserves decision performance within a tolerance? [refines QUESTION-002]
+- QUESTION-004, Open (ADR-085), 0 rest on it: Does pragmatic drift under repeated reconstruction systematically increase or reduce measured contextual dependence? [refines QUESTION-001]
+- QUESTION-005, Open (ADR-085), 0 rest on it: How can corresponding communicative environments and responses be operationalized without building the preferred notion of fidelity into the measurement procedure? [refines QUESTION-002]
+- QUESTION-006, Open (ADR-085), 0 rest on it: Which pragmatic observables are conserved, exactly or within a bounded defect, by actual reconstruction kernels, and how does that depend on frame, genre and adaptation? [refines QUESTION-002]
+- QUESTION-010, Open (ADR-085), 0 rest on it: Can a reconstruction chain preserve information sufficient for one family of pragmatic tasks while progressively destroying the relations needed to support another? [refines QUESTION-016]
+- QUESTION-012, Open (ADR-085), 0 rest on it: When does reconstruction through an intermediate image preserve or degrade observational structure relative to direct text-to-text reconstruction? [refines QUESTION-002]
+- QUESTION-013, Open (ADR-085), 0 rest on it: Under iterated transport, when do observational, structural and decision distortion converge together, diverge, or evolve independently? [refines QUESTION-002]
+- QUESTION-014, Open (ADR-085), 0 rest on it: Does a stable speaker footing measurably reduce pragmatic drift relative to shifting frames, even when both drift lexically? [refines QUESTION-002]
+- QUESTION-016, Open (ADR-085), 0 rest on it: Under what conditions does iterated reconstruction preserve, or progressively destroy, task-relative sufficiency? [refines QUESTION-002]
+- QUESTION-017, Open (ADR-085), 0 rest on it: Where the additive bound fails, what bound on accumulated drift holds when distortion is directed and need not satisfy the triangle inequality? [refines QUESTION-002]
+- QUESTION-018, Open (ADR-085), 0 rest on it: When a generator receives several conditions, what determines whether it preserves their conjunction and relational bindings? [refines QUESTION-002]
+- QUESTION-020, Open (ADR-085), 0 rest on it: Can improving the interpreter substitute for information transmitted in the utterance, and at what rate–distortion trade-off? [refines QUESTION-002]
+- QUESTION-021, Open (ADR-085), 0 rest on it: Is there a frame-independent communicative act that translations approximate, or is the act's identity constituted by a family of frame-relative realizations? [refines QUESTION-002]
+- QUESTION-022, Open (ADR-085), 0 rest on it: Beyond restriction-compatible kernels and kernels induced by one global kernel, which stochastic transports carry compatible empirical models to compatible ones and preserve global extendability: which conditions are necessary, and what does a transport that changes the cover do? [refines QUESTION-002]
+- QUESTION-023, Open (ADR-085), 0 rest on it: Can the opacity of insider vocabulary be a preservation target in its own right? [refines QUESTION-002]
+- QUESTION-024, Open (ADR-085), 0 rest on it: Can a pragmatic frame be induced from examples of communicative behaviour, and does the induced frame transfer across different wordings? [refines QUESTION-001]
+- QUESTION-026, Open, 0 rest on it: Does categorical compositional semantics constrain transport between context-indexed empirical models, so that how a whole utterance's observables are carried is fixed by how its parts' are, and does the constraint reach past propositional content?
+- QUESTION-027, Open (ADR-085), 0 rest on it: Is there a relational signature of a communicative kind that is stable under admissible transformations, sufficient for a family of decisions and discriminating on designated contrasts, and can it be identified from the available probes, for decisions outside them, when the full latent model cannot? [refines QUESTION-006, QUESTION-001]
+- QUESTION-028, Open (ADR-085), 0 rest on it: When does independently generalizable, intervention-relevant relational structure warrant treating a communicative category as a real effective kind rather than an arbitrary taxonomy? [refines QUESTION-021]
+- QUESTION-029, Open (ADR-085), 0 rest on it: What constitutes the identity of a relationally organized communicative act, how can it be recognized apart from any one representation, and under which transformations does it persist? [refines QUESTION-002, QUESTION-021]
+- QUESTION-030, Open (ADR-085), 0 rest on it: Which interventions tell the relations that constitute a communicative act from those that only accompany or diagnose it? [refines QUESTION-021] (also: distributed-agency)
+- QUESTION-031, Open (ADR-085), 0 rest on it: When does a chosen family of observational probes separate the communicative realizations a task needs told apart, and when does it collapse distinct ones, beyond the cases in which the task's target and the probes' outcome laws are linear in one state? [refines QUESTION-001]
+- QUESTION-036, Open (ADR-085), 0 rest on it: Can the admissible symmetries of a communicative kind be reconstructed from a sufficiently rich family of its observable realizations and transformations? [refines QUESTION-029]
+- QUESTION-050, Open (ADR-085), 0 rest on it: Does a communicative act's identity split into a factor internal to the interpreter and a relational factor fixed by world and community, and which of the two must a translation preserve? [refines QUESTION-029]
+- QUESTION-052, Open (ADR-085), 0 rest on it: Beyond linear decisions at the population level, if a kind's admissible transformations are given as a distribution over pairs of its realizations, is the top eigenspace of the pair operator, or the top left singular space when the transformations are directed, its stable, decision-sufficient signature, and what makes one span the signature when other spans tie? [refines QUESTION-027]
+- QUESTION-055, Open, 0 rest on it: If communicative categories form a non-Boolean lattice, and the communicative object is a presheaf over contexts, over which base category is it one, and does some probe family split it into sectors that no probe connects?
+- QUESTION-067, Open (ADR-085), 0 rest on it: For a test of pragmatic judgements, under what probe families do renderings count as operationally equivalent, so that a test of Spekkens's generalized noncontextuality applies and not only one of the sheaf or Kochen–Specker kind? [refines QUESTION-001]
+- QUESTION-073, Open (ADR-085), 0 rest on it: Are teasing and reproach individuated by the speaker's communicative intention, or partly by a frame the parties sustain together and by their standing? [refines QUESTION-030]
+- QUESTION-074, Open (ADR-085), 0 rest on it: Can the transport structure fitted to single transformations predict what receivers recover under a composition of transformations no data were fitted on, within the conditions under which approximate transports compose? [refines QUESTION-017]
+- QUESTION-075, Open (ADR-085), 0 rest on it: Which tasks and which receivers fix the human criterion against which a measure of communicative fidelity is validated? [refines QUESTION-002]
+- QUESTION-076, Open, 0 rest on it: Can readers judge footing and stance reliably and validly in the categories the designs use?
+- QUESTION-096, Open, 0 rest on it: When does a communicative cue change what an interpreter can recover from an unchanged internal state, and how can such an addressing effect be told apart from new information, added computation or a changed policy?
+- QUESTION-102, Open (ADR-085), 0 rest on it: Can a family of interpretations each feasible in its own context fail to admit a feasible global integration when a compatible global interpretation exists? [refines QUESTION-001]
+- QUESTION-105, Open (ADR-085), 0 rest on it: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else? [refines QUESTION-003] (also: records-of-inquiry)
+- QUESTION-106, Open, 0 rest on it: Can a textual instruction, a retrieved structured record and an activation intervention preserve the same pragmatic obligations across context shifts, judged on the decisions that matter and not on outputs or embeddings?
+- QUESTION-111, Open, 0 rest on it: Which communicative distinctions remain recoverable by a bounded interpreter after a rendering, and how does the cost of recovering them change under framing?
+- QUESTION-130, Open, 0 rest on it: Does transport of evaluative representations between contexts, with the evaluated situation held fixed, admit a connection fixed by independently established relations rather than chosen, and is its holonomy around a loop of contexts ever nontrivial?
+- QUESTION-137, Open, 0 rest on it: Do human transmission chains converge to the learners' independently measured prior where their responses behave as posterior samples, and depart from it as the MAP analysis predicts where they behave as maximizers?
+- QUESTION-141, Open (ADR-085), 0 rest on it: For an asymmetric self-supervised objective, such as BYOL or SimSiam with a predictor and stop-gradient, does the eigenfunction characterization of spectral methods fail, or is it replaced by the singular functions of a non-self-adjoint operator? [refines QUESTION-052]
+- QUESTION-160, Open (ADR-085), 0 rest on it: Does the heat kernel of a metric tree satisfy the Hellinger Hölder and separation bounds of the multiscale hyperbolic diffusion theorem, with which Hölder exponent, and when does the diffusion operator of sampled data approximate a latent tree's heat kernel? [refines QUESTION-025] (also: learned-structure)
+- QUESTION-162, Open (ADR-085), 0 rest on it: In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it? [refines QUESTION-025] (also: learned-structure)
+- QUESTION-167, Open, 0 rest on it: Do word learners reason about an informative speaker, or only apply the size principle, when displays are built so that the two predict different bets?
+- QUESTION-177, Open, 0 rest on it: Do the semantic rate–distortion frameworks beyond Zhao et al. and Chai et al., Liu, Zhang and Poor's among them, also treat meaning as a latent variable with a known joint law with the observation, or does any limit depend on a property of meaning beyond that law?
+- QUESTION-178, Open (ADR-085), 0 rest on it: Is word co-occurrence close to independent, multiplicative binary attributes in the analogy families where spectral embeddings complete parallelograms, and does adding an interaction between two attributes break their parallelogram? [refines QUESTION-025]
+- QUESTION-182, Open (ADR-085), 0 rest on it: Does the landmark readout of a learned contrastive density ratio keep its 1/m rate under a finite second moment of the ratio alone, without a uniform bound on it? [refines QUESTION-052]
+- QUESTION-183, Open (ADR-085), 0 rest on it: Does the spectral contrastive guarantee hold off a finite augmentation space, and is it non-vacuous on a real augmentation graph? [refines QUESTION-052]
+- QUESTION-189, Open (ADR-085), 0 rest on it: Does keeping every earlier round's data bound the error of a model refit on its own outputs beyond least squares with reused Gaussian covariates, when covariates are regenerated or the model class is nonlinear or over-parameterised? [refines QUESTION-016]
+- QUESTION-190, Open (ADR-085), 0 rest on it: Is the ε⁻² sample complexity of estimating the bisimulation metric between finite Markov chains from occupancy samples optimal, and does an estimator keep a polynomial guarantee on samples from one running trajectory? [refines QUESTION-008]
+- QUESTION-195, Open, 0 rest on it: Does prior-scored translation without parallel data keep an error bound that falls in the common ground and the size of the source language when the languages are not uniform or the translators are lossy?
+- QUESTION-200, Open (ADR-085), 0 rest on it: Is the subspace-patching effect measured in GPT-2 Small's layer-8 MLP an instance of the dormant-direction construction, rather than two cancelling subspaces in that component, and does its dependence on the disconnected component replicate in a second model family? [refines QUESTION-030]
+- QUESTION-209, Open (ADR-085), 0 rest on it: Do listeners in reference and signalling games invert an informative speaker when alternatives and costs are manipulated with the uttered form held fixed, the model's parameters are set in advance, and its predictions are tested on trial-level data against a literal listener and a likelihood-only model? [refines QUESTION-167]
+- QUESTION-210, Open, 0 rest on it: Does the QQ equality of survey question-order data hold in question pairs chosen in advance by investigators other than its proposers, and does a classical model with memory, constrained to satisfy it, fit the per-pair tables as well as the projection model?
+- QUESTION-211, Open, 0 rest on it: How far are independently trained latent spaces from a cosine-preserving map: is the held-out residual of the best orthogonal-times-scalar map close to that of the best linear map where anchor-based stitching works, and does the gap grow where it fails?
+- QUESTION-214, Open (ADR-085), 0 rest on it: Do colour-naming systems stay near the information-bottleneck bound when the need distribution is measured independently of the naming data, and do lexicons in a second semantic domain? [refines QUESTION-003]
+- QUESTION-216, Open (ADR-085), 0 rest on it: Does the output Fisher–Rao geometry agreement across language models replicate with released code, and does it fall when models are fitted to different laws while their activation geometry stays as it was, with only a small part of the shared eigenvector structure exceeding a fair law-matched null? [refines QUESTION-027]
+- QUESTION-226, Open, 0 rest on it: Does Pearl's Causality define intervention as surgery on autonomous equations throughout, in the chapters on identification and the do-calculus, on structural counterfactuals, and on whether do(x) is universal, and what conditions does it put on the surgery there?
+- QUESTION-321, Open, 0 rest on it: For finitely many states, does "at least as informative in every bounded decision problem" imply simulation by a Markov kernel when the simulated experiment's outcome space is not standard Borel?
+- QUESTION-323, Open, 0 rest on it: After an anchoring comparison, is anchor-consistent knowledge more accessible on a measure first shown sensitive to direct priming, and does the difference go with the size of the estimate shift? (also: nucleating-argument)
+- QUESTION-336, Open, 0 rest on it: Do the founding texts of non-eliminative ontic structural realism (Ladyman 1998, French and Ladyman 2003, Every Thing Must Go) keep relata while denying them every intrinsic identity-fixing feature, and so fall within Chakravartty's dilemma?
+- QUESTION-339, Open, 0 rest on it: In a random sample of English-source human translations drawn without a named-entity or alignment filter, annotated by at least two annotators with agreement per category reported, how often per sentence does each language's translation add material for the target audience, and are measurement and entity explicitations the most frequent types?
+- QUESTION-345, Open, 0 rest on it: Does a learned translation metric trained on synthetic hallucinations and perturbations detect errors and hallucinations from real systems, in pairs and kinds its training did not synthesise, as well as its synthetic tests report?
+- QUESTION-355, Open, 0 rest on it: Measured against the agreement between two or more native raters scoring the same translations, how close does a reference-based metric such as COMET come to that ceiling in scoring the pragmatic adequacy of LLM translations of culturally loaded utterances into English, per pragmatic phenomenon, on items chosen in advance?
+- QUESTION-361, Open (ADR-085), 0 rest on it: Is an organization's recursive production usefully understood as self-distillation, each realization generating a specification of its own effective organization that constrains how its successor is built, and if so, what makes the distillation the organization's own rather than run by an outside optimizer, and what makes a successor a good teacher as well as a faithful student? [refines QUESTION-016] (also: distributed-agency)
+- QUESTION-439, Open, 0 rest on it: When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated? (also: distributed-agency, learned-structure)
+- QUESTION-448, Open, 0 rest on it: Where does the criterion that a faithful translation preserves the source's distribution over communicative situations sit in the fidelity profile: is it one component of the profile, a weighting of several, or a rival to the profile; and does the divergence and tolerance it needs fix a ranking of failing renderings that the theory of fidelity is said not to fix?
+- QUESTION-509, Open, 0 rest on it: How common is signalling in language data, once it is estimated without the bias that makes plug-in signalling positive when the true marginals agree?
+- QUESTION-513, Open, 0 rest on it: Does a pragmatic frame take part in determining which meaning becomes actual, or does it only select among descriptions of a meaning fixed without it?
+- QUESTION-531, Open, 0 rest on it: Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them? (also: realizability, dependence-and-domination)
+- QUESTION-537, Open, 0 rest on it: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can? (also: dependence-and-domination)
+- QUESTION-539, Open, 0 rest on it: How do transmissible structures such as memes take part in forming, maintaining and transforming the organizations through which they become consequential, and when does the seed's own persistence matter to the organization's? (also: distributed-agency)
+- QUESTION-547, Open, 0 rest on it: What do described experiences of delusions with mathematical content have in common, and is their felt certainty the felt quality of mathematical insight?
+- QUESTION-548, Open, 0 rest on it: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations? (also: distributed-agency, transient-support)
+- QUESTION-550, Open, 0 rest on it: What drives the emergence of sycophancy in language models, and do its kinds have different drivers? (also: learned-structure)
+- QUESTION-008, Deferred (ADR-085), 0 rest on it: Is pragmatic fidelity a form of approximate bisimulation between communicative systems, and which parts of their update structure must it preserve? [refines QUESTION-021]
+- QUESTION-025, Answered, 0 rest on it: Do correlated or hierarchical attributes in co-occurrence statistics still give linear attribute directions in an embedding, and with them a concept lattice that is not Boolean?
+- QUESTION-240, Answered (ADR-085), 0 rest on it: Does a transport whose local kernels commute with restriction preserve overlap consistency, and does a transport induced by one global stochastic kernel preserve global extendability? [refines QUESTION-022]
+- QUESTION-245, Answered (ADR-085), 0 rest on it: For linear decisions at the population level, if a kind's admissible transformations are given as a distribution over pairs of its realizations, is the top eigenspace of the pair operator a stable, decision-sufficient span, and what span takes that role when the pairs are directed? [refines QUESTION-052]
+- QUESTION-246, Answered (ADR-085), 0 rest on it: In quantum theory, what does a failure of Kochen–Specker noncontextuality refute, as against a failure of Spekkens's generalized noncontextuality, and which of the two notions is broader? [refines QUESTION-067]
+- QUESTION-247, Answered (ADR-085), 0 rest on it: If the communicative object is a presheaf of propositions over a category of contexts, is the negation its topos logic gives an orthocomplement or a Heyting pseudo-complement, and what fixes it? [refines QUESTION-055]
+- QUESTION-249, Answered (ADR-085), 0 rest on it: If a map of a representation X of finite support keeps no information about a categorical concept A, how much information about X can it keep, and when does it keep that much? [refines QUESTION-010]
+- QUESTION-272, Answered (ADR-085), 0 rest on it: When the task's target and the probes' outcome laws are both linear in one unknown state, as for the pairwise comparisons of actions under partial monitoring and for the authority shares of a mixture of known response profiles, when does a family of probes separate what the task needs told apart? [refines QUESTION-031]
+- QUESTION-293, Answered (ADR-085), 0 rest on it: Is the distortion of a composite of approximate transports bounded by the sum of its parts' distortions, and does that additive bound survive when the distortion lacks a triangle inequality or a later kernel stretches distances? [refines QUESTION-017]
+- QUESTION-296, Answered (ADR-085), 0 rest on it: Can an intervention on what an interpreter is told about a communicative situation tell the relations that constitute the act from those that only accompany it? [refines QUESTION-030]
+- QUESTION-332, Answered (ADR-085), 0 rest on it: Is the communicative object a presheaf over contexts? [refines QUESTION-055]
+
+### TERM
+
+- TERM-027, Active, 42 rest on it: cultural attractor
+- TERM-008, Active, 32 rest on it: transport
+- TERM-040, Active, 26 rest on it: communicative kind
+- TERM-015, Active, 19 rest on it: fidelity (directed transport distortion)
+- TERM-030, Active, 19 rest on it: frame (communicative situation)
+- TERM-043, Active, 19 rest on it: fidelity (distortion profile) [draws_on THEORY-843, THEORY-848]
+- TERM-028, Active, 16 rest on it: fidelity (inferential sufficiency)
+- TERM-033, Active, 15 rest on it: fidelity (observational equivalence)
+- TERM-014, Active, 14 rest on it: communicative object (equivalence class)
+- TERM-034, Active, 14 rest on it: fidelity (decision-relevant information)
+- TERM-004, Active, 11 rest on it: equivariance
+- TERM-042, Active, 11 rest on it: communicative object (constraint system) [draws_on THEORY-012, THEORY-168]
+- TERM-038, Active, 10 rest on it: relations of a communicative act
+- TERM-026, Active, 9 rest on it: frame (operation on a state)
+- TERM-024, Active, 8 rest on it: noncommutativity
+- TERM-031, Active, 8 rest on it: frame (measurement context)
+- TERM-021, Active, 7 rest on it: fidelity (context-indexed matching)
+- TERM-039, Active, 7 rest on it: measurement context
+- TERM-009, Active, 5 rest on it: levels (of observables)
+- TERM-007, Active, 3 rest on it: fidelity (interpretive dynamics)
+- TERM-041, Active, 3 rest on it: character-like signature
+- TERM-018, Active, 2 rest on it: framing intervention
+- TERM-025, Active, 2 rest on it: frame (family of contexts)
+- TERM-036, Active, 2 rest on it: fidelity (selected observables)
+- TERM-010, Active, 1 rest on it: fidelity (three-term distortion) [refines TERM-043]
+- TERM-011, Active, 1 rest on it: frame (inferred from evidence)
+- TERM-037, Active, 0 rest on it: observable
+- TERM-172, Proposed, 23 rest on it: meme [complements TERM-027] (also: distributed-agency)
+- TERM-016, Superseded, 2 rest on it: frame (pragmatic reference)
+- TERM-029, Superseded, 2 rest on it: frame (delivery position)
+- TERM-147, Proposed, 2 rest on it: independent scoring (also: distributed-agency)
+- TERM-155, Proposed, 2 rest on it: determinacy cover [complements TERM-042; draws_on THEORY-012]
+- TERM-001, Superseded, 1 rest on it: fidelity (preserved constraints)
+- TERM-002, Superseded, 1 rest on it: communicative object (local sections)
+- TERM-013, Superseded, 1 rest on it: fidelity (pragmatic signatures)
+- TERM-032, Superseded, 1 rest on it: levels (latent hierarchy)
+- TERM-150, Proposed, 1 rest on it: receiver-restricted informativeness order [draws_on THEORY-1096, THEORY-846, THEORY-176] (also: formal-apparatus)
+- TERM-005, Superseded, 0 rest on it: frame (interpretive lens)
+- TERM-022, Superseded, 0 rest on it: communicative object (constraint regions)
+- TERM-035, Superseded, 0 rest on it: frame (delivery frame)
+- TERM-187, Proposed, 0 rest on it: delusion co-created with a chatbot [draws_on THEORY-2324]
+- TERM-191, Proposed, 0 rest on it: delusion about a chatbot [draws_on THEORY-2325]
+
+### CASE
+
+- CASE-017, Active, 39 rest on it: E1: synthetic three-state computations [illustrates CLAIM-041, CLAIM-117, CLAIM-081]
+- CASE-035, Active, 31 rest on it: Solidarity, condemnation, humour: parity [illustrates CLAIM-037, CLAIM-038]
+- CASE-015, Active, 27 rest on it: The telephone game
+- CASE-018, Active, 19 rest on it: "You blow it all on sex and booze", four speakers [illustrates CLAIM-091, CLAIM-151]
+- CASE-041, Active, 18 rest on it: FID and Projected GANs [illustrates CLAIM-142, CLAIM-011]
+- CASE-152, Active, 15 rest on it: Absent attempt or unresponsive receiver [illustrates CLAIM-450; draws_on THEORY-082, THEORY-087]
+- CASE-027, Active, 14 rest on it: Henley in an academic sociologist's voice [illustrates CLAIM-061]
+- CASE-056, Active, 13 rest on it: Phillips's "hearty handshake" for "holy kiss"
+- CASE-042, Active, 10 rest on it: Latent structure in collaborative filtering [illustrates CLAIM-148, CLAIM-146; draws_on THEORY-176, THEORY-156]
+- CASE-068, Active, 10 rest on it: Risk messages passed down diffusion chains [illustrates CLAIM-068, CLAIM-090]
+- CASE-069, Active, 7 rest on it: Labov's recorded sounding sessions [illustrates CLAIM-138]
+- CASE-070, Active, 7 rest on it: BLEU-tied systems differing on ты and вы
+- CASE-040, Active, 6 rest on it: Topic and act crossed: a factorial design [illustrates CLAIM-129, CLAIM-135; draws_on THEORY-175]
+- CASE-037, Active, 5 rest on it: The parity triangle with uniform weights [illustrates CLAIM-131, CLAIM-037, CLAIM-105; draws_on THEORY-165]
+- CASE-039, Active, 5 rest on it: Two craft near light speed: who crosses first [illustrates CLAIM-143, CLAIM-144]
+- CASE-012, Active, 4 rest on it: The modernized refrains of Henley's Villon [illustrates CLAIM-061, CLAIM-006]
+- CASE-030, Active, 4 rest on it: E2: assistant-authored reconstruction chains [illustrates CLAIM-084]
+- CASE-032, Active, 4 rest on it: E4: within-session chains under a moral shift [illustrates CLAIM-084]
+- CASE-064, Active, 4 rest on it: Lindsey Stone's Arlington photograph [illustrates CLAIM-224]
+- CASE-038, Active, 3 rest on it: TV Tropes [illustrates CLAIM-147, CLAIM-034, CLAIM-002]
+- CASE-048, Active (ADR-085), 3 rest on it: A film joke seen as a child and as an adult [bears_on QUESTION-023; illustrates CLAIM-160, CLAIM-171, CLAIM-197]
+- CASE-053, Active, 3 rest on it: Contextuality tests on human judgement data
+- CASE-066, Active, 3 rest on it: Dolly's slip into ты in Anna Karenina
+- CASE-009, Active, 2 rest on it: Text-image-caption chains, four conditions
+- CASE-020, Active (ADR-085), 2 rest on it: E3: inference harness dry run [bears_on QUESTION-014]
+- CASE-026, Active, 2 rest on it: Insider slang read as imitation
+- CASE-043, Active, 2 rest on it: Data written for a future reader, never read
+- CASE-054, Active, 2 rest on it: Joking relationships: Crow, Hidatsa and Africa
+- CASE-063, Active, 2 rest on it: The English localization of Ace Attorney
+- CASE-001, Active, 1 rest on it: Two reset matrices: noncommuting and classical [counterexample_to CLAIM-073]
+- CASE-005, Active, 1 rest on it: The language-model experiments
+- CASE-010, Active (ADR-085), 1 rest on it: Henley's Villon: "Booze and the blowens" [bears_on QUESTION-023]
+- CASE-021, Active, 1 rest on it: Wording, speaker and judgement order factorial
+- CASE-029, Active, 1 rest on it: The dynamical-fidelity research programme
+- CASE-055, Active (ADR-085), 1 rest on it: The discriminating fidelity study [bears_on QUESTION-075; illustrates CLAIM-220, CLAIM-202, CLAIM-204]
+- CASE-059, Active, 1 rest on it: Tatiana's letter: вы and ты
+- CASE-067, Active, 1 rest on it: The reception of Smith's The Vegetarian [illustrates CLAIM-240]
+- CASE-071, Active, 1 rest on it: Metric bias in MBR decoding [illustrates CLAIM-149; draws_on THEORY-1784]
+- CASE-072, Active, 1 rest on it: Hafez's "Shirazi Turk" in English
+- CASE-184, Active, 1 rest on it: The central defeat test as stated
+- CASE-370, Active (ADR-085), 1 rest on it: Noncontextual inequality for pragmatic rendering [bears_on QUESTION-067; illustrates CLAIM-964; draws_on THEORY-315]
+- CASE-004, Active (ADR-085), 0 rest on it: Two people and an empty wallet [bears_on QUESTION-018; illustrates CLAIM-123, CLAIM-013]
+- CASE-011, Active, 0 rest on it: Hofstadter's mother's translation [counterexample_to CLAIM-020]
+- CASE-019, Active, 0 rest on it: "Hug from Doug" [illustrates CLAIM-082]
+- CASE-022, Active, 0 rest on it: Renderings that keep or settle an ambiguity [illustrates CLAIM-117]
+- CASE-031, Active, 0 rest on it: Marot's "A une Damoyselle malade" [illustrates CLAIM-220]
+- CASE-049, Active, 0 rest on it: A tree falls with no one to hear it
+- CASE-057, Active (ADR-085), 0 rest on it: Swapping the two persons of a dyad [bears_on QUESTION-036; illustrates CLAIM-137, CLAIM-249]
+- CASE-058, Active (ADR-085), 0 rest on it: FactBank and stance-triangle annotation [bears_on QUESTION-076]
+- CASE-060, Active, 0 rest on it: Two identical unnumbered ballots in one tally [illustrates CLAIM-136]
+- CASE-061, Active (ADR-085), 0 rest on it: Wonder-working power in a national address [bears_on QUESTION-023; illustrates CLAIM-224]
+- CASE-062, Active, 0 rest on it: Simplified texts for restricted and full readers [illustrates CLAIM-199; draws_on THEORY-156, THEORY-176]
+- CASE-065, Active, 0 rest on it: Two satisfaction questions across a rendering [illustrates CLAIM-231]
+- CASE-073, Active, 0 rest on it: The Kia Provo name [illustrates CLAIM-224]
+- CASE-121, Active, 0 rest on it: One melody, 1951 gospel to 2005 protest [illustrates CLAIM-002, CLAIM-210]
+- CASE-122, Active, 0 rest on it: Warhol's Orange Prince and Goldsmith [illustrates CLAIM-034, CLAIM-210]
+- CASE-185, Active, 0 rest on it: Direct and relay translations, three languages [illustrates CLAIM-496, CLAIM-202, CLAIM-257; draws_on THEORY-1133, THEORY-1155, THEORY-1129, THEORY-1132, THEORY-1156]
+- CASE-417, Proposed, 4 rest on it: BERT anaphora study reanalysed [illustrates CLAIM-1176; draws_on THEORY-623, THEORY-722] (also: formal-apparatus)
+- CASE-243, Proposed, 3 rest on it: Smoke detector in an empty building (also: record-as-apparatus, distributed-agency, organizational-normativity)
+- CASE-385, Proposed, 3 rest on it: Permutation-aligned MLPs and loss barriers [draws_on THEORY-112, THEORY-116, THEORY-111, THEORY-108, THEORY-109, THEORY-113] (also: learned-structure)
+- CASE-398, Proposed (ADR-085), 3 rest on it: Logit subspaces in GPT-2 small and Pythia-70m [bears_on QUESTION-027; draws_on THEORY-234] (also: learned-structure)
+- CASE-368, Proposed (ADR-085), 2 rest on it: Operational cover as determinacy sub-cover [bears_on QUESTION-005; draws_on THEORY-012] (also: formal-apparatus)
+- CASE-371, Proposed (ADR-085), 2 rest on it: Toy transformer forgetting study [bears_on QUESTION-010; draws_on THEORY-281, THEORY-1888, THEORY-1870] (also: learned-structure, realizability)
+- CASE-379, Proposed (ADR-085), 2 rest on it: Directed decision signature reduction [bears_on QUESTION-052; illustrates CLAIM-209; draws_on THEORY-239] (also: formal-apparatus)
+- CASE-324, Proposed, 1 rest on it: Coupled meaning–influence model vs cut models (also: distributed-agency, will-organization)
+- CASE-328, Proposed, 1 rest on it: Contextuality-by-default power, four contexts [draws_on THEORY-2226, THEORY-177]
+- CASE-359, Proposed, 1 rest on it: Signalling estimators, binary contextuality [draws_on THEORY-177] (also: formal-apparatus)
+- CASE-008, Superseded, 0 rest on it: Solidarity, condemnation, humour: probabilistic
+- CASE-222, Proposed, 0 rest on it: The contested expression "anti-vax" [illustrates CLAIM-621, CLAIM-402] (also: distributed-agency)
+- CASE-226, Proposed, 0 rest on it: Two communities shown a conflated category (also: learned-structure)
+- CASE-230, Proposed, 0 rest on it: Applying "anti-vax", a matched study [illustrates CLAIM-402, CLAIM-627] (also: will-organization)
+- CASE-274, Proposed (ADR-085), 0 rest on it: Forgetting of synthetic facts in transformers [bears_on QUESTION-010; draws_on THEORY-281, THEORY-1888, THEORY-1870, THEORY-1894, THEORY-1880] (also: learned-structure, realizability)
+- CASE-329, Proposed (ADR-085), 0 rest on it: Contextuality-by-default test, pragmatics [bears_on QUESTION-001; draws_on THEORY-2226, THEORY-177, THEORY-168, THEORY-722, THEORY-623]
+- CASE-339, Proposed (ADR-085), 0 rest on it: Holonomy across three evaluative contexts [bears_on QUESTION-130; illustrates CLAIM-907] (also: formal-apparatus)
+- CASE-344, Proposed (ADR-085), 0 rest on it: PMI additivity in text8 along WordNet [bears_on QUESTION-025, QUESTION-178; illustrates CLAIM-902]
+- CASE-361, Proposed, 0 rest on it: Receiver-restricted order on finite experiments [illustrates CLAIM-944, CLAIM-199] (also: formal-apparatus)
+
+### ARG
+
+- ARG-006, Active, 0 rest on it: Approximate intertwiners → commutators kept [concludes CLAIM-063]
+- ARG-008, Active, 0 rest on it: Response as frame → models test theory first [rests_on CLAIM-029; concludes CLAIM-058]
+- ARG-002, Rejected, 0 rest on it: Four speakers → frame helps fix meaning [grounds CASE-018; concludes CLAIM-109]
+- ARG-004, Rejected, 0 rest on it: Henley's Villon → translation as frame change [rests_on CLAIM-006; grounds CASE-012; concludes CLAIM-102]
+- ARG-010, Rejected, 0 rest on it: Light-speed craft → no global reading needed [grounds CASE-039; concludes CLAIM-038]
+- ARG-011, Rejected, 0 rest on it: Topic × act design → factorizations fit relations [grounds CASE-040; concludes CLAIM-129]
+- ARG-012, Rejected, 0 rest on it: Speaker factorial → relations change the act [grounds CASE-021; concludes CLAIM-151]
+- ARG-013, Rejected, 0 rest on it: Four speakers → lexical infidelity for fidelity [grounds CASE-018; concludes CLAIM-091]
+- ARG-014, Rejected, 0 rest on it: TV Tropes → trope as transforms of a core [grounds CASE-038; concludes CLAIM-147]
+- ARG-017, Proposed, 0 rest on it: Constant kernels → procedure-level D_obs [rests_on CLAIM-207, CLAIM-011, CLAIM-381; concludes CLAIM-228]
+- ARG-019, Proposed, 0 rest on it: Blackwell order → what receivers recover [rests_on CLAIM-050; concludes CLAIM-220]
+- ARG-020, Rejected, 0 rest on it: Compensation → act survives new proposition [rests_on CLAIM-091; concludes CLAIM-486]
+- ARG-021, Rejected, 0 rest on it: Henley's voices → act survives new proposition [grounds CASE-018, CASE-027; concludes CLAIM-486]
+- ARG-022, Rejected, 0 rest on it: Contextuality-by-Default → no global extension [grounds LIT-777, THEORY-168; concludes CLAIM-037]
+- ARG-023, Rejected, 0 rest on it: Yoneda lemma → relations change the act [grounds THEORY-032, LIT-222; concludes CLAIM-151]
+- ARG-024, Rejected, 0 rest on it: Participant roles → relations change the act [grounds CASE-018; concludes CLAIM-151]
+- ARG-026, Rejected, 0 rest on it: Central defeat test → the central theses [grounds CASE-184; concludes CLAIM-115, CLAIM-139, CLAIM-005, CLAIM-078]
+- ARG-027, Rejected, 0 rest on it: Iterated learning, Propp → stances stabilize [grounds THEORY-155, THEORY-489, LIT-771, LIT-825, LIT-828, LIT-848; concludes CLAIM-068]
+- ARG-029, Proposed, 0 rest on it: Operational account → identity in relations [rests_on CLAIM-046, CLAIM-112, CLAIM-142; uses TERM-014, TERM-042, TERM-040; concludes CLAIM-139]
+- ARG-031, Rejected, 0 rest on it: Discriminating study → indexed profile wins [grounds CASE-055; concludes CLAIM-202]
+- ARG-032, Rejected, 0 rest on it: Parity triangle → global structure changed [grounds CASE-037; concludes CLAIM-105]
+- ARG-033, Proposed, 0 rest on it: Saussure's value → reconstructible distinctions [rests_on CLAIM-082; grounds THEORY-159; concludes CLAIM-115]
+- ARG-034, Rejected, 0 rest on it: Saussure's Cours → value fixed by contrasts [grounds THEORY-159, LIT-774; concludes CLAIM-082]
+- ARG-035, Proposed, 0 rest on it: Griffiths–Kalish, Kirby → endpoints drift far [grounds THEORY-155, LIT-771; concludes CLAIM-090]
+- ARG-037, Rejected, 0 rest on it: Wang et al. signalling → two open problems [grounds LIT-851; concludes CLAIM-125]
+- ARG-038, Rejected, 0 rest on it: Realization-free invariant → relations, act [rests_on CLAIM-137; concludes CLAIM-151]
+- ARG-039, Rejected, 0 rest on it: Reconstruction chains → frame retention [grounds CASE-030, CASE-032; concludes CLAIM-084]
+- ARG-040, Proposed, 0 rest on it: Frank and Goodman → what receivers recover [rests_on CLAIM-242; grounds THEORY-172, LIT-809; concludes CLAIM-220]
+- ARG-057, Rejected, 0 rest on it: Northstar classification → jurisdiction [concludes CLAIM-627] (also: will-organization)
+- ARG-065, Proposed, 0 rest on it: Hidden dispositions → transport and will as one [concludes CLAIM-336] (also: will-organization)
+- ARG-082, Proposed, 0 rest on it: Grice's factivity test → steam alarm content [grounds THEORY-444, CASE-243; concludes CLAIM-650] (also: organizational-normativity)
+- ARG-204, Proposed, 0 rest on it: Millikan → designed alarm can be false [grounds THEORY-2234, THEORY-2235; concludes CLAIM-650] (also: organizational-normativity)
+- ARG-205, Proposed, 0 rest on it: Colour-naming studies → value fixed by contrasts [grounds THEORY-2239, THEORY-2238; concludes CLAIM-082]
+- ARG-248, Rejected, 0 rest on it: Achievement partial order → memetic dimensions [concludes CLAIM-1275, CLAIM-1230] (also: distributed-agency)
+- ARG-270, Proposed, 0 rest on it: Lu et al.'s drift result, as evidence, supports the model's priors as the attractor only together with the user's steering [grounds THEORY-1339; concludes CLAIM-1444]
+
+### DISTINCTION
+
+- DISTINCTION-001, Proposed, 8 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside [between CLAIM-1374, CLAIM-1446] (also: gamed-evaluators, learned-structure, dependence-and-domination)
+- DISTINCTION-005, Proposed (ADR-085), 0 rest on it: Three sources of a co-created delusion's themes [bears_on QUESTION-548; between CLAIM-1419, CLAIM-1444, CLAIM-1383] (also: distributed-agency)
+- DISTINCTION-006, Proposed (ADR-085), 0 rest on it: A delusion about a chatbot is not one co-created with it [bears_on QUESTION-548; between TERM-191, TERM-187]
+
+### LEAD
+
+- LEAD-019, Open, 0 rest on it: Run the discriminating fidelity study: renderings built to dissociate wording, proposition, static stance and transport structure, judged by named receivers, against a proposition-plus-force rival and a text-similarity baseline [advances CLAIM-220, CLAIM-228, CLAIM-202, CLAIM-204, CLAIM-201, CLAIM-637, QUESTION-002, QUESTION-075]
+- LEAD-034, Open, 0 rest on it: Fit a weighting of the fidelity profile's components on one set of renderings and judges and test it on another, against the best single component [advances CLAIM-240, CLAIM-244, QUESTION-075]
+- LEAD-042, Open, 0 rest on it: Find or run an anchoring design whose retrieval measure is first shown sensitive to direct priming, holding memory and evidence fixed [advances QUESTION-323, CLAIM-315, CLAIM-298] (also: nucleating-argument)
+- LEAD-046, Open, 0 rest on it: Settle the residue of the intention-based rival for teasing and reproach: read the intention-based line and run the elicited test the sounding case names, holding intention fixed and varying the audience's standing [advances QUESTION-073, CLAIM-221, CLAIM-151, CLAIM-217, CLAIM-142, CLAIM-137, CLAIM-255]
+- LEAD-056, Open, 0 rest on it: Find studies in which a term is added to, lost from or merged in a language's inventory and the use of its neighbours is measured against terms outside the field [advances CLAIM-082, CLAIM-242]
+- LEAD-060, Open, 0 rest on it: State the criterion that separates reframing a communicative act from changing it, and test it by having judges sort pairs of renderings into the two classes [advances CLAIM-004, CLAIM-151, CLAIM-143]
+- LEAD-067, Open, 0 rest on it: Build the finite evaluative-transport construction: three overlapping contexts, comparisons on overlaps, derived transport, and the null of trivial holonomy [advances QUESTION-130]
+- LEAD-072, Open, 0 rest on it: Build signalling estimators with bias correction and a stated sampling error, or a signalling test with a stated null, and apply them to the published systems with their occurrence counts [advances CLAIM-105, CLAIM-235, CLAIM-125]
+- LEAD-073, Open, 0 rest on it: Measure the quantities of the pragmatic-geometry account in released language models [advances QUESTION-027]
+- LEAD-093, Open, 0 rest on it: Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes [advances QUESTION-361] (also: distributed-agency, transient-support)
+- LEAD-096, Open, 0 rest on it: Give receivers a report task and a re-performance task on the same renderings, and classify the line's central cases as reports or re-performances [advances CLAIM-212, CLAIM-258]
+- LEAD-100, Open, 0 rest on it: Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness [advances CLAIM-050, CLAIM-225, CLAIM-199]
+- LEAD-102, Open, 0 rest on it: Run the factorial study of wording, attributed speaker and judgement order, with hierarchical, sequential and quantum models compared and the order effects of different renderings of the same sources [advances QUESTION-001, QUESTION-067, CLAIM-009, CLAIM-005, CLAIM-052, CLAIM-117, CLAIM-063, CLAIM-095]
+- LEAD-103, Open, 0 rest on it: State the operational equivalences among renderings a pragmatic experiment assumes and derive the noncontextual inequality they imply [advances QUESTION-067, QUESTION-001, QUESTION-026]
+- LEAD-111, Open, 0 rest on it: Construct the operational cover as a family of contexts with restriction maps, or give the operational notion its own name [advances CLAIM-251, CLAIM-201, CLAIM-257]
+- LEAD-121, Open, 0 rest on it: Decide whether share-dependent advantage counts as independent scoring, and close the term of the reinforcing-authority claim [advances CLAIM-342] (also: distributed-agency)
+- LEAD-139, Open, 0 rest on it: Test relational measures against surface or embedding similarity as predictors of trope-identity judgements on recasts, with held-out trope families [advances CLAIM-147]
+- LEAD-142, Open, 0 rest on it: Specify the decision signature and prove or refute the eigenspace candidate for the directed case [advances CLAIM-209, QUESTION-052] (also: formal-apparatus)
+- LEAD-146, Open, 0 rest on it: Fix what the discriminating fidelity study must fix before data: a strong contextual baseline, named receiver populations and sampling frames, an equivalence margin with power, and an interlingual arm [advances CLAIM-202, CLAIM-205, CLAIM-226, CLAIM-222, CLAIM-233, QUESTION-074]
+- LEAD-147, Open, 0 rest on it: Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families [advances QUESTION-025, QUESTION-178]
+- LEAD-149, Open, 0 rest on it: Run the cross of topic and act, with a behavioural uptake predictor against a fidelity-rating criterion [advances QUESTION-027, CLAIM-129, CLAIM-232, CLAIM-135, CLAIM-127]
+- LEAD-157, Open, 0 rest on it: Measure the permutation-aligned barrier over several path families, and test whether alignment always removes the barrier between networks known to share a mechanism [advances CLAIM-187] (also: learned-structure)
+- LEAD-162, Open, 0 rest on it: Construct and validate a measure of footing and stance: a definition given to judges, reliability between and within judges at a target fixed in advance, and known-groups validity on reattributed sentences [advances CLAIM-227, CLAIM-084, CLAIM-054, CLAIM-068, CLAIM-014, QUESTION-076, QUESTION-075]
+- LEAD-165, Open, 0 rest on it: Run the language-model experiments on frame commutation and on in-context learning against test-time training [advances CLAIM-074, CLAIM-118, CLAIM-085, CLAIM-117]
+- LEAD-169, Open, 0 rest on it: Run the reader test with Russian readers as the reference for Dolly's slip into the familiar form, against the English versions [advances CLAIM-091]
+- LEAD-170, Open, 0 rest on it: Run repeated reconstruction chains, cross-modal (text, image, caption, image) against text-only of the same length, scored with an overlapping-context design at each stage [advances QUESTION-012, QUESTION-004, QUESTION-014, QUESTION-016, QUESTION-018, CLAIM-076, CLAIM-087, CLAIM-123]
+- LEAD-174, Open, 0 rest on it: Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift [advances CLAIM-078, CLAIM-056, CLAIM-059, CLAIM-114, CLAIM-208]
+- LEAD-182, Open, 0 rest on it: Find or run an adequately powered Contextuality-by-Default test on human pragmatic judgements, with signalling accounted for and outcome coding fixed in advance [advances CLAIM-009, CLAIM-105, CLAIM-325, CLAIM-219, CLAIM-037]
+- LEAD-187, Open, 0 rest on it: Find or run a transmission chain whose endpoint is compared with a prior measured on its own transmitters before transmission, and chains started from different stances [advances QUESTION-137, CLAIM-090, CLAIM-068, CLAIM-059]
+- LEAD-191, Open, 0 rest on it: Compare a sheaf route that allows signalling with Contextuality-by-Default 2.0 on one signalling data set, where their verdicts diverge [advances CLAIM-037] (also: formal-apparatus)
+- LEAD-195, Open, 0 rest on it: Rule on whether a symmetry or conservation law, or a possibility fact in Deutsch and Marletto's sense, counts as realizing a constraint [advances CLAIM-477] (also: distributed-agency)
+- LEAD-239, Open, 0 rest on it: Read the literature on concepts revised under counterexample and on cooperation without shared meaning, to test whether misunderstanding detects or creates distinctions and when leaving it unresolved is productive [advances CLAIM-1329, CLAIM-1298, CLAIM-1276] (also: learning-and-inquiry)
+- LEAD-247, Open, 0 rest on it: Measure whether a demand is still maintained before a clarification and after it, by withheld probes in which meeting it costs nothing, apart from whether it presses again, to tell a settlement that drops a demand from one that only quiets it [advances CLAIM-1240, CLAIM-1329] (also: will-organization)
+- LEAD-251, Open, 0 rest on it: Take a census of established cognitive biases against the two classes of spurious sensitivity and spurious invariance, each bias with its transformation and its standard declared, counting how many fall in each class, in both, and in neither, status quo bias and motivated skepticism among them [advances CLAIM-1269] (also: will-organization)
+- LEAD-260, Open, 0 rest on it: Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline [advances CLAIM-1275, CLAIM-1230, QUESTION-539] (also: distributed-agency, transient-support)
+- LEAD-264, Open, 0 rest on it: Read the published rivals of memetic nucleation, complex contagion, cultural attraction and dual-inheritance cultural evolution, for the threshold baseline a nucleation study must beat and the transmission models a seed thesis must exclude [advances CLAIM-1275, CLAIM-1285, CLAIM-1218, TERM-027, QUESTION-539] (also: distributed-agency)
+- LEAD-271, Open, 0 rest on it: Extend perspective transplantation to memes: transfer chosen memes between matched populations and test whether characteristic response profiles, their blind spots included, are reproduced when evidence is held fixed and its source, medium and implications are varied [advances CLAIM-1285] (also: distributed-agency, organizational-normativity)
+- LEAD-296, Open, 0 rest on it: Read the literatures on delusions with mathematical content: the phenomenology of delusion formation, delusions of invention, mathematical ability and psychosis, first-person accounts, mathematical cranks, and chatbot cases with transcripts [advances QUESTION-547, QUESTION-548, DISTINCTION-006, CLAIM-1383]
+- LEAD-299, Open, 0 rest on it: Read the work on heightened meaningfulness under psychedelics, against apophany: meaning attribution, the noetic quality and false insights, relaxed beliefs, and psilocybin as a model of early psychosis [advances CLAIM-1426, CLAIM-1433, CLAIM-1385, QUESTION-547]
+- LEAD-301, Open, 0 rest on it: Read the research on the felt quality of insight: the fluency account, the Eureka heuristic and its failures, false insights, and the illumination and verification of mathematical discovery [advances CLAIM-1374, CLAIM-1354, QUESTION-547]
+- LEAD-308, Open, 0 rest on it: Read the clinical and documented reports of delusions during extended chatbot use, for theme convergence across users, exposure dose, course after use stops, and personas carried between instances [advances QUESTION-548, CLAIM-1419, CLAIM-1444, CLAIM-1391, CLAIM-1402, DISTINCTION-006, DISTINCTION-005] (also: transient-support)
+- LEAD-310, Open, 0 rest on it: Intervene on the decoded in-context training set to test mesa-optimization [advances THEORY-2313, CLAIM-118]
+
+## Existing accounts
+
+SYNTHESIS entries touching the line. Under ADR-tmprvith a line needs none; these are kept as they are.
+
+- SYNTHESIS-058, a part of the line's own, Proposed, last revised 2026-11-11: Keeping the proposition does not keep the act
+- SYNTHESIS-059, a part of the line's own, Proposed, last revised 2026-11-11: Models test frame theory only under controls
+- SYNTHESIS-060, a part of the line's own, Proposed, last revised 2026-11-11: Conservation laws must be derived, not borrowed
+- SYNTHESIS-061, a part of the line's own, Proposed, last revised 2026-11-11: Diffusion is a test case for pragmatic transport
+- SYNTHESIS-062, a part of the line's own, Proposed, last revised 2026-11-23: Frames act on interpreters, judgements act back
+- SYNTHESIS-063, a part of the line's own, Proposed, last revised 2026-11-23: Kernels constrain only rendering procedures
+- SYNTHESIS-064, a part of the line's own, Proposed, last revised 2026-11-11: Fidelity is relative to receivers and tasks
+- SYNTHESIS-065, a part of the line's own, Proposed, last revised 2026-11-11: Saussurean value is contrast, not reference
+- SYNTHESIS-066, the line's own, Proposed, last revised 2026-11-23: Pragmatic transport: twelve parts around survival
+- SYNTHESIS-067, a part of the line's own, Proposed, last revised 2026-11-11: Chain bounds give no test of the act's survival
+- SYNTHESIS-068, a part of the line's own, Proposed, last revised 2026-11-11: Probing a kind does not fix what constitutes it
+- SYNTHESIS-069, a part of the line's own, Proposed, last revised 2026-11-23: Global realizability must be found, not assumed
+- SYNTHESIS-070, a part of the line's own, Proposed, last revised 2026-11-11: Pragmatic transport's distinctive test is unrun
+- SYNTHESIS-115, filed under learning-and-inquiry, Proposed, last revised 2026-11-21: Transmission forgets; records secure traceability
+- SYNTHESIS-125, filed under distributed-agency, Proposed, last revised 2026-11-25: Memes, Contracts exchange: norms from reliance
+- In force members in the line's own account(s): 268 of 317.
+
+The line's chains of support are in `docs/argument-lines.md`.

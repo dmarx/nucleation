@@ -133,3 +133,19 @@ near the overlap singularity, not milder and stronger degeneracy.
   the model parameter reaches R∗2", where an output weight is zero, as an
   off-balance flow on a²b² ends at b = 0. Different models; an analogy,
   and no edge.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §7
+
+A18 §7 (ChatGPT, 2026-11-30): "Its statement begins with a stronger
+generalization: gradient flow into a degenerate minimum relaxes
+algebraically rather than exponentially", while the body requires a
+balanced approach. Mostly held already: version 2's statement confines the
+decay law to "the balanced line of a k-fold product loss", and the
+defeater says "The restriction to the balanced line is part of the claim".
+What remains is the statement's first clause, which reads as general. A's
+proposed wording: "A degenerate loss can support algebraically slow
+relaxation, but degeneracy alone does not establish the relaxation law of
+every admissible trajectory." The assistant would propose only that the
+first clause carry the restriction the rest already has; the separation of
+the learning coefficient from the relaxation rate stands. The change waits
+on the owner.

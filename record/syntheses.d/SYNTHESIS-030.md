@@ -343,3 +343,32 @@ Four links version 1 listed here have since been stated, by notes of
 - That the unlinked entries belong elsewhere. Their `line` fields place
   them here; whether they should stay is the split's question.
 - Anything with standing of its own.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §6
+
+<!-- inactive-ok-block: SYNTHESIS-120 SYNTHESIS-128 CLAIM-797 CLAIM-799 CLAIM-837 CLAIM-1086 CLAIM-1028 CLAIM-1406 CASE-416 CASE-399 — Proposed; the components the draft adds -->
+
+A18 §6 (ChatGPT, 2026-11-30) drafts a section for this account, "The
+acquisition, detection and grounding of distinctions", integrating
+[SYNTHESIS-120](SYNTHESIS-120.md) (not yet among `integrates`) with [CLAIM-797](../claims.d/CLAIM-797.md), [CLAIM-799](../claims.d/CLAIM-799.md),
+[CLAIM-837](../claims.d/CLAIM-837.md), [QUESTION-514](../questions.d/QUESTION-514.md), [QUESTION-493](../questions.d/QUESTION-493.md), [CASE-416](../cases.d/CASE-416.md), [CASE-399](../cases.d/CASE-399.md), [CLAIM-1086](../claims.d/CLAIM-1086.md),
+[CLAIM-1028](../claims.d/CLAIM-1028.md), [CLAIM-1406](../claims.d/CLAIM-1406.md) and [SYNTHESIS-128](SYNTHESIS-128.md). Its organizing point: when a
+distinction forms, when it becomes detectable, and whether it is grounded
+are separate inquiries, "They interact, but none establishes the next."
+The assistant checked its account of [CLAIM-837](../claims.d/CLAIM-837.md) (the feature switches on at
+s = λ and is detected only once s − λ exceeds σ²√(D/N)); it is faithful.
+Caveats for a synthesis review that uses it:
+
+- **Standing.** The draft states [CLAIM-797](../claims.d/CLAIM-797.md), [CLAIM-799](../claims.d/CLAIM-799.md) and [CLAIM-837](../claims.d/CLAIM-837.md) as
+  findings ("supplies", "are distinct achievements"). All three are
+  Proposed, warrant demonstrated; [CLAIM-1086](../claims.d/CLAIM-1086.md), [CLAIM-1028](../claims.d/CLAIM-1028.md) and [CLAIM-1406](../claims.d/CLAIM-1406.md) are
+  Proposed, interpretive; [CASE-416](../cases.d/CASE-416.md) and [CASE-399](../cases.d/CASE-399.md) Proposed. The account
+  should give that.
+- **Integration.** Its closing sentence, that formation, accessibility,
+  detection and grounding "concern different properties of acquired
+  organization", is A's and no component states it. It is a claim, not
+  part of the map, unless it is filed and cited.
+- **[CLAIM-1406](../claims.d/CLAIM-1406.md).** The draft says the mechanism "requires qualifications";
+  they are in that claim's note of 2026-12-02.
+
+No change to the account.

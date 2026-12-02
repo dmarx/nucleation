@@ -12,7 +12,7 @@ statement: >-
   gap stays put when preferences are fixed, grows when the classes steer
   exposure while users and creators adapt, and shrinks under the same
   adaptation without them
-version: 1
+version: 2
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -26,6 +26,15 @@ defeated_if: >-
   order as the randomized-exposure gap. Not defeated by a real platform
   whose users do not adapt in this way: the claim is about what the
   measures can tell apart, not about any platform.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-028, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - network-science
 - social-science
@@ -34,6 +43,7 @@ date: '2026-11-22'
 line:
 - formal-apparatus
 - distributed-agency
+- pragmatic-transport
 grounds:
 - CASE-367
 bears_on:

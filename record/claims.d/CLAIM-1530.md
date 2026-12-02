@@ -50,6 +50,7 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1405 CLAIM-1244 CLAIM-705 THEORY-1651 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1539 CLAIM-1542 CLAIM-730 CLAIM-1524 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1530: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
 
@@ -95,3 +96,34 @@ not identified here, that found no fall in effort and more testing after
 adoption; the claim is of a mechanism whose conditions are open
 ([LEAD-327](../leads.d/LEAD-327.md)). Nor that the conference case is caused by LLMs: A5 §2
 says its submission figures "do not establish" that.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A34 §§8.4, 11.3 and 11.4
+
+**Uncredited use.** A34's manuscript draft uses this claim at §11.3 ("Local
+productivity and organizational cost"). Its table has illustrative hours:
+conventional development 8 + review 2 + repair 1 = 11; "Automated
+generation with displaced assurance" 2 + 6 + 5 = 13; "Automated generation
+with retained assurance" 4 + 1.5 + 0.5 = 6. Its reading: "the producer's
+measured productivity improves while total organizational effort
+increases. Work required to establish adequacy has moved downstream." The
+body cites only [CLAIM-760](CLAIM-760.md), and the source notes list this claim among the
+"Proposed integrations" as "Displaced assurance work". The idea is the
+owner's (U3 of "Explain Questions Answer Game"); A34 does not say so.
+
+**A's generalization**, at §8.4 and §11.4. Governing a service is itself a
+service with resource requirements: "An organization can increase its
+productive throughput faster than it increases its ability to evaluate,
+coordinate or correct that production." And: "If the rate at which
+candidate realizations are produced exceeds the organization's maintained
+capacity to establish their adequacy, increased production can create an
+assurance obstruction." A's conclusion: "The development of productive
+capability and the development of governing capability are distinct
+achievements". That makes this claim one case of a rate difference between
+production and governance. [CLAIM-730](CLAIM-730.md) (a fast process outruns a slow rule)
+and [CLAIM-1524](CLAIM-1524.md) (evaluation as a recursive game) are the held neighbours;
+[CLAIM-1539](CLAIM-1539.md) and [CLAIM-1542](CLAIM-1542.md) are its held consequences.
+
+The generalization is A's (ChatGPT, at A34 of the exchange "Propose
+Executive Summaries") and is not filed as a claim. It would rest on this
+claim and on [CLAIM-730](CLAIM-730.md). Filing it is the owner's call. The note's wording
+is the assistant's (Claude, in this session).

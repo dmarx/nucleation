@@ -13,7 +13,7 @@ statement: >-
   rejection admits, and the protective explanation of the stated
   constructions makes their verdicts depend on how reliable the holder can
   feasibly be made
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -28,6 +28,15 @@ defeated_if: >-
   Not defeated by disagreement over which verdict C2* and C4* deserve,
   which the alternatives CLAIM-913, CLAIM-911 and CLAIM-912
   set out.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries dependence-and-domination as well, at ADR-085: it bears on
+    QUESTION-481, whose first line is dependence-and-domination, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - ethics
 - society-and-governance
@@ -36,6 +45,7 @@ line:
 - rightful-power
 - organizational-normativity
 - realizability
+- dependence-and-domination
 rests_on:
 - CLAIM-908
 grounds:

@@ -8,7 +8,7 @@ statement: >-
   A misunderstanding is productive when identifying and clarifying the
   ambiguity it exposes is the detection of, and a reorganization around, a
   novel distinction that has become consequential
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,15 @@ defeated_if: >-
   that the claim is self-formation relabelled for the dyad.
 complements:
 - CLAIM-1243
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-281, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - epistemology
 - individuation
@@ -27,6 +36,7 @@ date: '2026-11-24'
 line:
 - learning-and-inquiry
 - pragmatic-transport
+- distributed-agency
 bears_on:
 - QUESTION-281
 uses:

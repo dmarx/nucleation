@@ -28,10 +28,10 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
-    readiness as well, as proposed in the black-sheep section of the
-    realizability executive summary, rechecked and checked against
-    ADR-085. No other change.
+    Carries readiness as well, at ADR-085: it bears on QUESTION-395,
+    whose first line is readiness, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - ecology
 - complex-systems

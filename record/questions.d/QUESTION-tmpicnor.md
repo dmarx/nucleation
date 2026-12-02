@@ -1,0 +1,69 @@
+---
+status: Open
+title: "Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations?"
+version: 1
+tags:
+- design-rationale
+- operations-research
+date: '2026-12-02'
+line:
+- record-as-apparatus
+- realizability
+summary: >-
+  A10 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
+  maps "Holding versus transition costs" onto Luria as "Maintaining a schema
+  versus migrating to a different one", and lists "Grammar migration as a
+  resource-bounded transition" ([CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-569](../claims.d/CLAIM-569.md), [CASE-253](../cases.d/CASE-253.md)) for "QUESTION
+  or experimental LEAD". No entry states it: [CLAIM-666](../claims.d/CLAIM-666.md) and [CASE-253](../cases.d/CASE-253.md) judge a
+  migration by what it preserves, not by what crossing it costs. The
+  wording of the mapping is A's (ChatGPT, at A10 of the exchange "Propose
+  Executive Summaries"); the question's form, applying [CLAIM-577](../claims.d/CLAIM-577.md) to the
+  grammar, is the assistant's (Claude, in this session); adopting it is the
+  owner's call.
+---
+
+<!-- inactive-ok-file: CLAIM-666 CASE-253 SYNTHESIS-012 — Proposed; the migration claim and study, and the apparatus account, cited for what each says -->
+
+# QUESTION-tmpicnor: Is migrating a record's grammar a transition whose least peak cost exceeds what holding the grammar costs, so that an effort budget set by use loses migrations?
+
+## Why it is a question
+
+A10's table, "What this batch adds to the Luria inquiry": "Holding versus
+transition costs | Maintaining a schema versus migrating to a different
+one". Its candidate filings: "Grammar migration as a resource-bounded
+transition | [CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-569](../claims.d/CLAIM-569.md), [CASE-253](../cases.d/CASE-253.md) | QUESTION or experimental
+LEAD".
+
+The realizability line holds the pieces in general. [CLAIM-569](../claims.d/CLAIM-569.md): cheap to
+keep is not cheap to acquire. [CLAIM-571](../claims.d/CLAIM-571.md): reaching a target can cost more
+at its peak than holding either end. [CLAIM-577](../claims.d/CLAIM-577.md): a budget set each period
+to the last period's peak spending never rises, so "any transition whose
+threshold exceeds the cost of holding the current configuration is lost
+after one period spent holding it, unless the budget is raised from
+outside". Applied to a record: if the effort the record spends on its
+grammar is set by what upkeep has lately cost, a migration whose peak
+(rewriting every entry that carries a type, while both forms are live)
+exceeds that upkeep is never affordable from inside.
+
+Nothing on the record says whether this holds. [CLAIM-666](../claims.d/CLAIM-666.md) and [CASE-253](../cases.d/CASE-253.md)
+judge a migration by what it must preserve. [SYNTHESIS-012](../syntheses.d/SYNTHESIS-012.md) leaves open
+whether the grammar's falling rate of change ([CASE-178](../cases.d/CASE-178.md)) is settling or
+entrenchment, and notes that counted "in the documents that carry a type"
+a revision's cost "grows with the record". This question asks whether that
+growth is a peak, a threshold above holding, and whether the record's own
+way of budgeting effort would then freeze its grammar ([CLAIM-679](../claims.d/CLAIM-679.md): cutting
+slack to need freezes the configuration).
+
+## What would answer it
+
+- From [CASE-300](../cases.d/CASE-300.md)'s census and the git history, the peak effort of each
+  grammar revision (entries touched in its pull request, CI time, the
+  span during which both forms were live) against the steady cost of
+  holding the grammar between revisions.
+- Whether revisions were paid from outside the ordinary budget (a sweep
+  the owner asked for, a delegated worker): [CLAIM-577](../claims.d/CLAIM-577.md)'s "raised from
+  outside".
+- An answer of yes would make reconfiguration slack ([TERM-106](../terms.d/TERM-106.md)) a
+  requirement on how a governed record is run, and a candidate
+  explanation for [CASE-178](../cases.d/CASE-178.md) beside settling; no, if migrations cost no
+  more at peak than upkeep, or if luria's tooling flattens the peak.

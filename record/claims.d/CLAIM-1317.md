@@ -10,7 +10,7 @@ statement: >-
   that may treat the same accommodation as discretionary when asked to
   compensate it and as owed when it is withheld takes advantage through the
   ambiguity without changing any term
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   cases in which the controlling party's inconsistent invocation is
   equally available to the other party at the same cost, so that control
   over resolution is not asymmetric.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-531,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - society-and-governance
 - ethics
@@ -28,6 +36,7 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - pragmatic-transport
+- realizability
 works:
 - governance-of-becoming
 rests_on:

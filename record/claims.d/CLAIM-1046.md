@@ -12,7 +12,7 @@ statement: >-
   strictly coarser than the finest common coarsening, so its image is closed
   under meets and not under joins, and with m probes it has at most 2^m
   members against the Bell number of partitions of the configurations
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,13 @@ history:
     image is not join-closed, which the title asserts and the proof had
     not shown; a demonstrated claim resting on CLAIM-264 (Active); nothing
     objects to it.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-393,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -45,6 +52,7 @@ date: '2026-11-22'
 line:
 - formal-apparatus
 - distributed-agency
+- realizability
 rests_on:
 - CLAIM-264
 complements:

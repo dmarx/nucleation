@@ -14,7 +14,7 @@ statement: >-
   dispositions, residual exposure or continued authority, so telling a
   self-maintaining collective from these needs interventions on the
   relations among members, not withdrawal alone
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-29'
@@ -25,6 +25,14 @@ history:
     symmetric gain a+k held fixed, the coupled model and uncoupled members
     with a learned individual gain give identical trajectories, so
     withdrawal alone separates nothing. The claim is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-063, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -40,6 +48,7 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - transient-support
+- distributed-agency
 rests_on:
 - CLAIM-1310
 grounds:

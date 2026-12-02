@@ -12,7 +12,7 @@ statement: >-
   informational independence does not prevent it while a resource channel
   runs, and what does is a return channel too weak to close the loop, the
   evaluator's reading not moving the party's standing or evidence
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-11-22'
@@ -38,6 +38,14 @@ history:
     timings), no objection targets it, and nothing meets its
     defeated_if, which asks only for a rerun of CASE-401's code that
     contradicts the four cases. No change of title.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Carries will-organization as well, at ADR-085: it bears on
+    QUESTION-071, whose first line is will-organization, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -56,6 +64,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- will-organization
 rests_on:
 - CLAIM-1000
 grounds:

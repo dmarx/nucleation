@@ -98,3 +98,42 @@ filed in a unit not yet merged here).
 
 Which of [CLAIM-1086](CLAIM-1086.md) and [CLAIM-1028](CLAIM-1028.md) is right about knowledge. This claim needs
 only the diagnosis they share.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §6 and A20 §5
+
+
+Two qualifications, A's (ChatGPT, A18 and A20 of the exchange "Propose
+Executive Summaries", 2026-11-30). Neither changes the claim here.
+
+**The error is not gone.** The statement says that once the correlate makes
+the training answers reliable, "the error that would have driven the
+learner toward the truthmaker is gone". A18 §6: "a binary classifier can
+achieve 100% classification accuracy while continuing to receive gradients
+from cross-entropy loss. Correct classification does not mean the model has
+reached a stationary point of its objective." A20 §5 gives the
+calculation: for a positive example with logit z the loss is log(1 + e^−z)
+and its derivative −1/(1 + e^z), nonzero at every finite z. The assistant
+checked the derivative; it is right. A20 adds the limit: "It does not
+establish that continued optimization will discover the more robust
+feature. The available pressure may continue strengthening the shortcut
+instead." So the step holds where the operative objective is satisfied by
+the correlate (zero-one loss, or a margin loss at its margin), not for
+cross-entropy, regularization or auxiliary losses. A20 §5 separates four
+propositions the statement joins: that a reliable correlate can stand in
+for the truthmaker; that learners acquire cheaper features earlier; that
+early acquisition removes the pressure toward other features; and that
+breaking the correlation prevents the shortcut. "The second and third
+propositions are particularly important because they need not coincide."
+The second defeater (later acquisition of the truthmaker with the family
+unchanged) already tests the third.
+
+**The edge to [CLAIM-1086](CLAIM-1086.md).** The claim rests on [CLAIM-1086](CLAIM-1086.md), yet "What it
+does not say" ends: "This claim needs only the diagnosis they share." A20
+§5: "The recorded dependency is stronger than the dependency its argument
+acknowledges." The change the assistant would propose: drop
+`rests_on: CLAIM-1086` and state the shared diagnosis (intervene on the
+cue and on the truthmaker separately) in the claim, keeping [CLAIM-1086](CLAIM-1086.md) and
+[CLAIM-1028](CLAIM-1028.md) as neighbours, or rest on an entry stating the diagnosis, if
+one is filed. A20: "Removing this particular `rests_on` edge would not
+establish CLAIM-1406." The relation change, and any narrowing of the
+statement along A20's proposed wording, wait on the owner.

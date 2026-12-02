@@ -14,7 +14,7 @@ statement: >-
   until the engine's dominance compromises the users' power to compare and
   leave, which is constitutional capture of the mechanism that could
   discipline it
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -22,6 +22,15 @@ defeated_if: >-
   to users while it dominates, with no displacement toward engagement or
   revenue; or one in which the ranking selects among pages without
   changing what is written.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries learned-structure as well, at ADR-085: it answers
+    QUESTION-549, whose first line is learned-structure, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - search-and-ranking
 - economics
@@ -30,6 +39,7 @@ date: '2026-11-27'
 line:
 - organizational-normativity
 - dependence-and-domination
+- learned-structure
 answers:
 - QUESTION-549
 rests_on:

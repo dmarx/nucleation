@@ -1,0 +1,21 @@
+drop: QUESTION-558 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1580 LEAD-335 | what intelligence is
+drop: QUESTION-524 | the query-target game's form
+move governing-possibility: CLAIM-1087 CLAIM-1053 CLAIM-1050 CLAIM-1188 | co-adapting standards; nothing on reserves
+drop: CLAIM-1534 CLAIM-1523 | throughput and attention
+drop: CLAIM-1355 | a race of rates, not a reserve
+drop: CASE-205 | actuation dimension
+drop: CASE-432 | a fishery's overcapacity and dependence
+keep: CLAIM-1177 LEAD-256 LEAD-267 CLAIM-1060 ARG-238 CLAIM-1137 QUESTION-528 CASE-201 CLAIM-1114 CLAIM-1195 CLAIM-1541 CLAIM-1561 LEAD-279 CASE-203 CASE-211 CLAIM-1246 CLAIM-1378 CLAIM-1575 CLAIM-1579 CLAIM-1157 CLAIM-1008 CLAIM-1203 CLAIM-1025 QUESTION-520 CASE-386 CLAIM-1032 ARG-230 CLAIM-1054 CLAIM-1003 CLAIM-1148 CLAIM-1360 CLAIM-1404 CLAIM-1450 CLAIM-1539 CLAIM-1542 CLAIM-1526 CLAIM-1253 TERM-178 LEAD-291 LEAD-166 LEAD-171 CLAIM-598 CASE-215 QUESTION-400 CLAIM-757 QUESTION-495 CLAIM-758 ARG-222 QUESTION-434 QUESTION-435 QUESTION-444 QUESTION-543
+add governing-possibility: CLAIM-1177 LEAD-256 LEAD-267 CLAIM-1060 ARG-238 CLAIM-1137 QUESTION-528 | readiness under matched present performance; governance across time
+add realizability: CASE-201 | fixed material, variable usable capacity
+leave: CLAIM-1574 ARG-274 | retired
+link: CLAIM-1114 complements CLAIM-922
+link: CLAIM-1195 complements CLAIM-921
+link: CLAIM-1541 bears_on QUESTION-386
+link: CLAIM-1561 complements CLAIM-569
+link: LEAD-279 advances QUESTION-523
+link: CASE-203 bears_on QUESTION-395
+link: CASE-211 illustrates CLAIM-571
+link: CLAIM-1246 complements CLAIM-679
+link: CLAIM-1378 complements CLAIM-577
+keep: CLAIM-1031 CLAIM-1012 CLAIM-1004 | withdrawn drop: ADR-085 keeps this line

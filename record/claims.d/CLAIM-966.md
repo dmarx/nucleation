@@ -13,7 +13,7 @@ statement: >-
   loss; the update that hides a fact sits mainly in the routing into the
   memory, not at the read-out; and only gradient ascent, which damages the
   whole model, leaves forgetting that looks like loss
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -23,9 +23,17 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-010, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
     At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
-    CLAIM-697, as proposed in the black-sheep section of the
-    realizability executive summary, rechecked and checked against
+    CLAIM-697, as proposed in the black-sheep sections of the readiness
+    and realizability executive summaries, rechecked and checked against
     ADR-085. No other change.
 role: thesis
 warrant: empirical
@@ -50,6 +58,7 @@ date: '2026-11-22'
 line:
 - learned-structure
 - realizability
+- pragmatic-transport
 grounds:
 - CASE-371
 bears_on:
@@ -72,8 +81,7 @@ summary: >-
   templates that do not generalize. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-697 — not in force; named in the line-hygiene pilot's history note as a relation target -->
-<!-- inactive-ok-file: CASE-371 CASE-274 — new or Proposed; the run this rests on, the design it reduces, and the claim whose realization cost it uses -->
+<!-- inactive-ok-file: CASE-371 CASE-274 CLAIM-697 — new or Proposed; the run this rests on, the design it reduces, and the claim whose realization cost it uses -->
 
 # CLAIM-966: Fine-tuned forgetting is mostly readdressing
 

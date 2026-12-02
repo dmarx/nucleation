@@ -151,3 +151,17 @@ The assistant's; Active since the status pass of 2026-11-24.
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A53
 
 A53 calls this "one of the strongest mathematical promotion opportunities" and says "The constructions have already been computationally checked." They were, by the filer, with a script the entry reports and the record does not keep. The status-review README asks that a computation behind a ruling be "in a script with controls that someone else re-runs before the ruling". Before one: keep the four constructions as a script under `scratch/formal/` and have it rerun by a session that did not write it. The status-review worklist of 2026-11-24 lists the claim as ready for a ruling; A53's description of its four results is accurate. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting either is the owner's call. No status change.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A28 §3 and A30 §4.1
+
+Both manuscript drafts use this claim's first construction (c_Q = 10,
+c_A = 10 against c_Q = 2, c_A = 10 at B = 12) accurately. They drop its
+other half. A28 §3 says "the capabilities of the questioner and answerer
+considered separately do not determine the capabilities of their joint
+arrangement", and A30 §4.1 that "Individual capabilities do not determine
+joint capability". This claim says that holds at one budget, while "their
+budget-indexed families do" fix the joint pairs under a declared
+composition rule. The drafts' argument needs only the one-budget half, so
+the fix is a qualifying clause in the manuscript, not a change here.
+[CLAIM-tmp5k0lc](CLAIM-tmp5k0lc.md) states the premise narrowly. The note is the assistant's
+(Claude, in this session). No status change.

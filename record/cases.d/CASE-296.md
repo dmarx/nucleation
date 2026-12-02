@@ -10,9 +10,18 @@ statement: >-
   become distinctions a platform acts on and then feed back on the data they
   were found in: the owner's example, with a laboratory that separates
   classes inferred, classes used, and classes that reshape preferences
-version: 1
+version: 2
 standing: stipulated
 kind: proposed-study
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-028, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - network-science
 - social-science
@@ -21,6 +30,7 @@ date: '2026-11-19'
 line:
 - formal-apparatus
 - distributed-agency
+- pragmatic-transport
 illustrates:
 - CLAIM-762
 draws_on:

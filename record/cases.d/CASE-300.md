@@ -12,7 +12,7 @@ statement: >-
   through every entry using the term while a change of meaning in place
   reached none; and the noticing moved from filing agents to review
   procedures while judgment about revisions stayed with the owner
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-21'
@@ -23,6 +23,13 @@ history:
     to widening or restatement, and the finding that entries do not
     follow a change of meaning alone is withdrawn. See the note of
     2026-11-21.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-388,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 standing: documented
 kind: executed-study
 tags:
@@ -40,6 +47,7 @@ bears_on:
 - QUESTION-457
 line:
 - record-as-apparatus
+- realizability
 summary: >-
   Run on 2026-11-20 for the owner's manuscript on the record (scratch/
   manuscripts/from-obstruction-to-reorganization/ on its own branch), and

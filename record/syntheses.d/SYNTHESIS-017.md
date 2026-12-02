@@ -369,3 +369,31 @@ that a counterexample to conclusion-only memory is evidence for one; that
 [CLAIM-294](../claims.d/CLAIM-294.md) is a case for provenance, since its body rules that reading
 out; that an accountable record is correct ([CASE-084](../cases.d/CASE-084.md)); or that any
 forgetting policy would help the record. None has been tried.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A6 §4
+
+A6 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
+drafted an executive summary of records-of-inquiry over this account. It
+repeats the framing of this account's statement ("where a feed keeps
+only the contents") and of its section on what distinguishes a record:
+"The owner introduces a further distinction through two kinds of
+maintained memory. A feed ([TERM-197](../terms.d/TERM-197.md)) retains content made available
+through an ongoing process of encounter. It need not retain the reasons
+that content was selected."
+
+That framing is out of date. At version 2 of [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)
+(2026-11-29) the owner ruled that "the 'cache' is a *view* on a
+*record*": a feed and a record are not two kinds of memory but a view
+and what it is a view on, distinguished by responsibility. The record
+is responsible for persistence and provenance, the feed for
+availability to its consumers. [TERM-197](../terms.d/TERM-197.md) now defines a feed that way.
+This account's statement and the paragraph "A record keeps how its
+contents came to be there" were written before the restatement and
+still describe a feed as a memory that keeps contents. The A6 draft
+shows how that lag reaches a reader.
+
+Proposed, in the assistant's voice (Claude, in this session): restate
+that clause of the statement and that paragraph at the next synthesis
+review, so that they follow [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md) version 2. The two-feeds
+example stays as the observation that tells them apart. This note
+changes nothing, and the change waits on the owner.

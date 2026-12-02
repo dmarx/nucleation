@@ -13,7 +13,7 @@ statement: >-
   of a power is a reason only for one already owed that share, so an account
   that fixes who holds powers over review and revision does work the test
   cannot
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -25,6 +25,15 @@ defeated_if: >-
   contractualist derivation, from reasons that do not mention the
   allocation, of which party should hold the power to revise the rules
   when what each would do with it is the same.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries dependence-and-domination as well, at ADR-085: it bears on
+    QUESTION-481, whose first line is dependence-and-domination, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - ethics
 - society-and-governance
@@ -32,6 +41,7 @@ date: '2026-11-22'
 line:
 - rightful-power
 - organizational-normativity
+- dependence-and-domination
 grounds:
 - CASE-336
 - THEORY-1988

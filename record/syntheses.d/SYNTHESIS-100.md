@@ -180,6 +180,7 @@ summary: >-
   the thesis as a whole. The account adds nothing and earns no standing;
   its standing is its components'.
 ---
+<!-- inactive-ok-file: TERM-181 CLAIM-1400 CLAIM-1211 CLAIM-1220 CLAIM-1252 CASE-418 — Proposed; members of rightful-power filed after this account's last version, which it does not integrate -->
 <!-- inactive-ok-file: SYNTHESIS-038 SYNTHESIS-091 SYNTHESIS-092 SYNTHESIS-094 SYNTHESIS-095 SYNTHESIS-098 SYNTHESIS-099 SYNTHESIS-101 SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-104 — Proposed; the part accounts this account is built over, and the line accounts and older parts it cites -->
 <!-- inactive-ok-file: ARG-114 CASE-282 CASE-284 CASE-285 CASE-289 CASE-290 CASE-291 CLAIM-700 CLAIM-714 CLAIM-710 CLAIM-715 CLAIM-717 CLAIM-719 CLAIM-720 CLAIM-721 CLAIM-722 CLAIM-708 CLAIM-723 CLAIM-707 CLAIM-724 CLAIM-726 CLAIM-728 CLAIM-713 CLAIM-729 CLAIM-730 CLAIM-731 CLAIM-732 CLAIM-733 CLAIM-734 CLAIM-735 CLAIM-736 CLAIM-737 CLAIM-739 CLAIM-741 CLAIM-742 CLAIM-743 CLAIM-744 CLAIM-745 CLAIM-746 CLAIM-747 CLAIM-748 TERM-126 TERM-127 TERM-128 TERM-129 TERM-130 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-701 CLAIM-702 CLAIM-704 CLAIM-705 CLAIM-706 CLAIM-709 CLAIM-711 CLAIM-712 CASE-277 CASE-279 CASE-280 ARG-112 ARG-113 TERM-125 CASE-281 CASE-288 — filed from the first share of the exchange on 2026-11-15 or 2026-11-16, Proposed; components and citations at version 2 -->
@@ -922,3 +923,39 @@ the relation that states it; this account adds none.
 - Anything about Depp and Heard: the record files no case or claim about
   them (the curation entry).
 - Anything with standing of its own.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A3 and A12
+
+The exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30) took
+this account as the source of an executive summary of rightful-power
+twice. A3's table "Readiness for filing" lists it as the line's source
+account. A12, on a later pass, says "The line's principal synthesis
+(SYNTHESIS-100) is an account of the exchange from which its original
+argument developed", and "SYNTHESIS-100 is an exchange account, not a
+comprehensive synthesis of the expanded line. The draft should be
+treated as provisional until a new line-level account integrates the
+subsequent developments."
+
+What the record holds: since 2026-11-18 this is the account of the line
+rightful-power, by the decision of that date (version 3's history and the
+section "As the account of the line rightful-power"). So A3's mapping is
+right, and the line does have an account. A12's concern is also
+right, for two reasons:
+- This account's title and statement still describe the exchange "Assess
+  Depp Heard Abuse".
+- About fifty entries filed on the line since 2026-11-19 are named
+  neither here nor in its part accounts. Examples are [TERM-181](../terms.d/TERM-181.md)
+  (optimization jurisdiction), [CLAIM-1400](../claims.d/CLAIM-1400.md), [CLAIM-1211](../claims.d/CLAIM-1211.md), [CLAIM-1220](../claims.d/CLAIM-1220.md),
+  [CLAIM-1252](../claims.d/CLAIM-1252.md), [CASE-418](../cases.d/CASE-418.md), and the threads on conservatism, unitarism and
+  originalism ([CLAIM-1250](../claims.d/CLAIM-1250.md) to [CLAIM-1343](../claims.d/CLAIM-1343.md)) and on the paperclip maximizer
+  ([CLAIM-1398](../claims.d/CLAIM-1398.md), [CLAIM-1357](../claims.d/CLAIM-1357.md), [CLAIM-1359](../claims.d/CLAIM-1359.md)).
+
+An executive summary written over this account now would leave all of
+that out.
+
+Proposed, in the assistant's voice (Claude, in this session): a synthesis
+review of rightful-power. It would either revise this account into a
+line account, with a title and statement for the line, or file a new
+line-level account over this one and the newer threads. The executive
+summary of the line waits on that. This note changes nothing, and the
+choice waits on the owner.

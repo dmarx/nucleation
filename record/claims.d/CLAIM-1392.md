@@ -13,7 +13,7 @@ statement: >-
   transparent to gamers; opacity is then a defence that also makes the
   ranking unanswerable to those it governs, which is CLAIM-1334's second
   power, the power to decide what follows, held without answerability
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   without lowering gamers', for example disclosure of features that can be
   supplied only by having the quality; or evidence that opaque rankings are
   no less gamed than disclosed ones.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries learned-structure as well, at ADR-085: it answers
+    QUESTION-549, whose first line is learned-structure, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - search-and-ranking
 - economics
@@ -29,6 +38,7 @@ date: '2026-11-27'
 line:
 - organizational-normativity
 - dependence-and-domination
+- learned-structure
 answers:
 - QUESTION-549
 rests_on:

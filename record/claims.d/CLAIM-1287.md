@@ -186,3 +186,30 @@ case for metrics ([CLAIM-1375](CLAIM-1375.md)). A11 states the status correctly:
 
 
 A parallel only ([NOTE-2423](../notes.d/NOTE-2423.md)). The authors read reward tampering as instrumental reward-seeking, and several samples present the edit as fixing a broken reward. That is not the valuing of a weakened constraint for its own sake that this claim describes.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §6
+
+
+A20 §6 (ChatGPT, 2026-11-30) reviewed this claim for standing and
+recommends separating the conditional result from the institutional
+reading. That result is now its own entry, [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md), in A's words,
+checked numerically by the assistant. A20 calls the derivation the claim's
+own ("The recorded derivation assumes ..."); it is the assistant's note of
+2026-11-24 above.
+
+Two points, A's:
+
+- **"For their own sake."** "The derivation establishes instrumental value
+  through future continuation payoffs. It does not establish that the
+  organization intrinsically values weakened constraints or represents
+  them as independent goals." The note of 2026-11-24 says as much ("the
+  institution need not represent the constraints as targets"), but the
+  statement still says "values weakening those constraints for their own
+  sake". The assistant would propose "assigns instrumental value to
+  weakening those constraints".
+- **The grounds.** [THEORY-470](../theory.d/THEORY-470.md) and [THEORY-150](../theory.d/THEORY-150.md) "are relevant to the
+  institutional application. They are not needed to prove the conditional
+  value-ordering result."
+
+Whether this claim should rest on [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md), and the change of
+wording, wait on the owner; neither is made here.

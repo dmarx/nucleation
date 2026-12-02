@@ -11,7 +11,7 @@ statement: >-
   supply and not for their number, and making every perspective conform to
   the dominant interpretation before it is resourced correlates their
   answers and spends that value
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -19,6 +19,14 @@ defeated_if: >-
   still raise the chance that some route answers, beyond the best of them
   alone; or a showing that a conformity requirement on resourcing leaves
   the correlation of their answers unchanged.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries readiness as well, at ADR-085: it bears on QUESTION-520,
+    whose first line is readiness, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - epistemology
 - social-science
@@ -27,6 +35,7 @@ date: '2026-11-23'
 line:
 - learning-and-inquiry
 - distributed-agency
+- readiness
 rests_on:
 - CLAIM-1148
 - CLAIM-416
@@ -44,6 +53,7 @@ summary: >-
   prevents convergence. The wording is A's (ChatGPT, at A54 of the exchange
   "Explain First Contact RL"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: QUESTION-520 — not in force; named in the history note of the ADR-085 sweep as the entries this one relates to -->
 <!-- inactive-ok-file: THEORY-148 CLAIM-1195 CLAIM-1038 — Proposed; the claim this develops, the gap fill, the reading A cites and the thesis that uses this -->
 
 # CLAIM-1002: Perspectives help only if failures independent

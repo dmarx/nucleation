@@ -26,8 +26,9 @@ summary: >-
   game is the same thing ([QUESTION-556](QUESTION-556.md)), and A9 retreats to
   composition ([CLAIM-1529](../claims.d/CLAIM-1529.md)).
 ---
+<!-- inactive-ok-file: CLAIM-1529 — Proposed; the compositional reading the manuscript draft adopts, cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-1520 CLAIM-1529 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1520 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1031 CLAIM-1012 CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes?
@@ -70,3 +71,21 @@ favours the family; absent, the analogy is only a family resemblance.
 And a case in which specification and realization play different causal
 roles in the two domains, which would tell against the first two
 answers.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", U14, A28 and A30
+
+The owner, at U14 of the exchange "Propose Executive Summaries" (ChatGPT,
+2026-11-30), asked whether "it would strengthen the argument to first
+clarify the connection between Nucleation's notion of "inquiry" and service
+provision (i.e. the producer-consumer game)". The move is the owner's:
+begin from inquiry and service provision, and derive alignment from them
+rather than open with a dangerous optimizer. A28 took it up and leaves this
+question open: "we don't need to settle the proposed reduction of
+production–consumption to question–answer activity to make the manuscript's
+argument". A30 rebuilt the draft of organizational-origins-of-misalignment
+on the compositional reading ([CLAIM-1529](../claims.d/CLAIM-1529.md)). What the exchange adds bears on
+the question without answering it. [CLAIM-tmp5k0lc](../claims.d/CLAIM-tmp5k0lc.md) puts the alignment
+consequence in A's voice, and [CLAIM-tmp9vzzs](../claims.d/CLAIM-tmp9vzzs.md), the owner's U16, puts how a
+service becomes complex. Both hold whichever answer this question gets, so
+the manuscript does not wait on it. The note is the assistant's (Claude, in
+this session). No status change.
