@@ -1,185 +1,221 @@
 ---
 status: Proposed
-title: "A generated line view derives what a line's account need not hold, and a synthesis keeps only the argument"
+title: "A generated line view is the map of a line, an executive summary is written from it with a black-sheep section, and a line no longer needs a synthesis"
 version: 1
 tags:
 - record
 - mechanism
 date: '2026-12-02'
 summary: >-
-  The owner asked, on 2026-12-02, how a line's SYNTHESIS differs from what
-  a query over the entries carrying that line would derive. Much of it is
-  derivable: the line's members and their standing, its own accounts and
-  its neighbours', coverage, what was filed since the account's last
-  revision, integrated components since retired, load-bearing members,
-  and open questions with the answers offered. Those parts are also what
-  drifts, as [DP-002](../../docs/design-principles.md#dp-2) predicts of a hand-maintained projection. A generated
-  line view now derives them (scratch/formal/line_view.py, first run on
-  readiness). A synthesis keeps only what the view cannot give:
-  - the links its components state in prose and not in a field;
-  - how the line's separate chains answer its question;
-  - the absences that matter.
-  A review that finds a link stated only in prose turns it into a
-  relation where a scheme has one. A synthesis is accepted by [DP-004](../../docs/design-principles.md#dp-4)'s
-  check, which a view would fail. Reviews are made when an executive
-  summary, a manuscript or a filing needs a line, or when the view flags
-  one, not as a sweep of every line. Rejected: a periodic review of every
-  line; generating syntheses outright; a lint rule failing stale accounts.
+  The owner asked on 2026-12-02 how a line's SYNTHESIS differs from what a
+  query over the entries carrying that line would give. Then, unconvinced
+  that the synthesis layer earns its keep, they asked for an executive
+  summary written with the view as its only map, the accounts set aside,
+  and with the members that did not belong moved to a "black sheep"
+  section with proposals. Two writers who read no account each
+  reconstructed a line's argument from the view and the entries. That
+  held both on a dense line (readiness) and on the sparsest line large
+  enough to need a map (transient-support). On readiness the structure
+  matched the one a synthesis-based rewrite had reached. The judgement
+  that remained was not what a synthesis supplies. It was membership
+  (about 70 of readiness's 155 members tell other lines' stories), how a
+  line's halves relate, and the order of the story. The accounts had made
+  the membership judgement silently, by leaving members out. So a
+  generated line view (scratch/formal/line_view.py) becomes the map of a
+  line. An executive summary is written from the view and the entries,
+  and carries a black-sheep section whose proposals become line and
+  relation fixes. A SYNTHESIS is no longer required per line. It is
+  written only where a reading the relations do not carry needs a
+  reviewable home of its own; a reading with content of its own is a
+  CLAIM. Rejected: periodic review of every line's account; keeping
+  syntheses as argument-only accounts with a delete-a-step acceptance
+  check; generating syntheses outright; a lint rule failing stale
+  accounts. The 135 existing syntheses are kept as they are; retiring
+  any is a separate decision.
 ---
-<!-- inactive-ok-file: ADR-151 CASE-424 CLAIM-1148 CLAIM-1256 CLAIM-1360 SYNTHESIS-009 SYNTHESIS-010 SYNTHESIS-031 SYNTHESIS-122 SYNTHESIS-124 SYNTHESIS-125 — not in force (Proposed or Superseded); the decision this one builds on, and the accounts, claims and case the first application reports -->
+<!-- inactive-ok-file: ADR-151 CLAIM-1581 — Proposed; the decision this one amends, and the claim the rejected check came from -->
 
-# ADR-tmprvith: A generated line view derives what a line's account need not hold, and a synthesis keeps only the argument
+# ADR-tmprvith: A generated line view is the map of a line, an executive summary is written from it with a black-sheep section, and a line no longer needs a synthesis
 
 ## Context
 
-The record's 135 SYNTHESIS entries are its accounts of lines and their
-parts. A synthesis states its scope's argument as one argument and adds
-nothing of its own ([ADR-084](ADR-084.md), [ADR-151](ADR-151.md)). An executive summary is the
-reading of one account for a reader outside the record ([ADR-156](ADR-156.md)).
+The record keeps a SYNTHESIS per line, or per part of one, stating the
+scope's argument and adding nothing (ADR-083, ADR-084, ADR-151). An
+executive summary is the reading of one synthesis for a reader outside
+the record (ADR-156).
 
-Polishing twenty-one draft summaries from the exchange "Propose Executive
-Summaries" (2026-12-02) found that most accounts lag their lines:
+Polishing twenty-one summary drafts on 2026-12-02 found most accounts
+lagging their lines, some badly:
 
-- learned-structure's account reaches about 50 of about 300 in-force
-  entries;
-- formal-apparatus's leaves about 300 of about 490 outside it;
-- rightful-power's maps one dialogue and leaves out about 50 later
-  members;
-- readiness's lists [CLAIM-632](../claims.d/CLAIM-632.md) as Proposed, though it is Active.
+- readiness's account held 41 of its line's 79 in-force members;
+- learned-structure's reaches about 50 of about 300;
+- formal-apparatus's leaves about 300 of about 490 outside it.
 
-A summary can be faithful to such an account and still not to its line.
-None of the 135 accounts is Current, so the owner has not reviewed the
+None of the 135 accounts is Current. The owner has not reviewed the
 mapping of any.
 
-The owner asked how a line's synthesis differs from what a query over
-the entries carrying that `line` would derive. The answer has two halves.
+The owner asked how a line's synthesis differs from a query over the
+entries carrying the line. The membership and standing, the line's own
+accounts, coverage, what was filed since, load-bearing members and open
+questions are all derivable from frontmatter, and they are what drifts,
+as DP-002 predicts. The links stated only in prose, the arrangement of
+the chains into an answer, and the absences that matter are not
+derivable.
 
-**What a query derives:**
-- the members and their standing, warrant and voice;
-- the line's accounts, and which account integrates which;
-- which in-force members an account integrates, and which none does;
-- what was filed after the account was last revised;
-- integrated components that have since been retired;
-- how many entries rest on each member;
-- the open questions, and the answers offered to them.
+A first draft of this decision kept syntheses as argument-only accounts,
+accepted by a delete-a-step check. The owner was not convinced, and
+asked for a test: write an executive summary with the view as the only
+map, the accounts set aside, and move the members that do not belong to
+a "black sheep" section with proposals. Two writers ran it. Neither
+opened an account, an earlier draft, or the other's work.
 
-`docs/argument-lines.md` already derives the chains of support, and
-`docs/current-account.md` already reads each component's status live.
+- **Readiness** (dense: 86% of members linked to another member). The
+  writer reconstructed the argument from the view and about forty
+  statements and a dozen bodies. Its five steps match the structure a
+  synthesis-based rewrite had reached. About 70 of the 155 members told
+  other lines' stories: intelligence, asking under a deadline, the
+  query–target game, co-adapting standards, review saturation. Each got
+  a proposal: re-line it, link it, or leave it. Three gaps for the record
+  surfaced:
+  - no distinction between slack and reconfiguration slack;
+  - no claim that answers QUESTION-386;
+  - a finding held only in a note.
+- **Transient-support** (the sparsest line large enough to need a map:
+  75% linked, 25 members unlinked). The writer reconstructed the argument
+  from the view, about 110 frontmatter reads and parts of seven bodies.
+  The unlinked members were mostly not black sheep:
+  - 21 are replication questions on readings the line's claims argue
+    from;
+  - three belong to the story and lack only an edge;
+  - one is off-topic.
 
-**What a query cannot derive:**
-- the links components state only in their bodies' prose;
-- how the line's separate chains, often dozens, together answer its
-  question;
-- which absent links matter.
+  Four off-topic members sat inside the connected group. So
+  connectedness fails as a membership test in both directions. The one
+  step an account would have settled was how the line's two halves relate.
+  The writer's reading of it is flagged as the summary's likeliest
+  error. No factual error was found that an account would have
+  prevented.
 
-The derivable half is what drifts. [DP-002](../../docs/design-principles.md#dp-2) says a hand-maintained
-projection of a source of truth drifts, and these accounts did. The
-underivable half changes only when the argument does.
+In both tests the judgement left over was membership, the relation
+between halves, and the order of the story. A synthesis does not supply
+these. The existing accounts made the membership judgement silently, by
+leaving members out, and their coverage figures read as staleness where
+much of it is misfiled entries.
 
 ## Decision
 
-- **A generated line view.** `scratch/formal/line_view.py <line>` derives
-  the following for one line, from frontmatter alone:
-  - **The line's own accounts:** those filed first under the line that
-    no other account on the line integrates. When there is more than one,
-    it says that none unites them.
-  - **The line's neighbours:** cross-line and exchange accounts that
-    touch the line.
-  - **Retired accounts.**
-  - **Members**, by scheme and standing.
-  - **Coverage by the line's own account:** which in-force members it
-    leaves out, most relied on first. It also marks which of those a
-    neighbouring account holds, and which were filed after the account's
-    last revision.
-  - **Integrated components since retired.**
-  - **Load-bearing members**, with whether the account integrates them.
-  - **Open questions**, with the answers offered to them.
+- **The line view is the map of a line.** `scratch/formal/line_view.py
+  <line>` derives, from frontmatter:
+  - members by scheme and standing;
+  - open questions, root questions first, with the answers offered;
+  - load-bearing members, with their warrant;
+  - promotion candidates: a Proposed entry five or more rest on,
+    ADR-156's threshold;
+  - members derived but not yet adopted: Proposed with warrant
+    demonstrated;
+  - the readings the line argues from: THEORY, LIT and NOTE entries a
+    member names or that bear on a member question, each with the
+    members it touches;
+  - possible black sheep;
+  - every member with its standing, warrant and role, how many rest on
+    it, its relations to other members and readings, and its other
+    lines;
+  - the existing accounts touching the line.
 
-  It decides nothing and writes no entry. Its tests are in
-  `scratch/formal/test_line_view.py`. They were fired once by sabotage:
-  with coverage counted over every account touching the line, the
-  coverage test fails.
-- **A synthesis keeps only the argument.** It states:
-  - the links its components make in prose;
-  - how the line's chains answer the scope's question, in the order its
-    steps depend on each other;
-  - what is not stated on the record that a reader would expect.
+  It does not show voice, or why an entry is held back. Those are in the
+  entries' prose and are read there.
+- **Possible black sheep are a reading list, not a verdict.** The view
+  flags members whose stored relations mostly point off the line, and
+  members with none. On the tests it caught the loose members and those
+  missing an edge. It missed off-topic members linked to the core, and
+  coherent off-line clusters such as readiness's intelligence entries.
+  It also flagged some members that belong. Membership is decided by
+  reading.
+- **An executive summary is written from the view and the entries.** It
+  keeps ADR-156's sections and voice, and adds a section, "Black sheep".
+  Each member that does not belong to the line's story gets what it is,
+  why it does not fit, and a proposal:
+  - re-line it, or add a line;
+  - link it, with which relation to which member;
+  - merge or retire it;
+  - leave it, with a reason.
 
-  It does not restate membership, standing or coverage, which the view
-  gives. This sharpens [ADR-151](ADR-151.md)'s integration rule: what is not argument
-  is the view's.
-- **A review turns prose links into relations.** When a review finds a
-  link stated only in a component's prose, it writes the relation where
-  a scheme has one: `answers`, `bears_on`, `complements`,
-  `corroborates`, or an ARG for support. The next view then shows it, and
-  the hand-kept part shrinks. Changing an entry's relations follows the
-  usual rules: a held entry's change waits on the owner.
-- **Acceptance by a check a view would fail.** A synthesis is accepted
-  by [DP-004](../../docs/design-principles.md#dp-4)'s check for syntheses: delete a step, and a later step loses
-  its footing. A list of components passes "names every member" but
-  fails this. A synthesis whose content the view already gives is a view
-  and is not hand-kept.
-- **Reviews on demand.** A line's account is reviewed when:
-  - an executive summary of it is written, in the same pull request, as
-    [ADR-156](ADR-156.md) implies;
-  - a manuscript chapter needs it;
-  - a filing advances it ([ADR-151](ADR-151.md));
-  - or the view flags it: more than one account of the line, or under
-    half of its in-force members in its account.
+  The proposals are filed as changes in the summary's pull request:
+  `line` edits and relations on Proposed entries. Changes to held
+  entries wait on the owner.
+- **A line no longer needs a synthesis.** An EXEC need not summarize a
+  SYNTHESIS. Where a summary rests on a reading the relations do not
+  carry, the reading goes in one of two places:
+  - a CLAIM, when it has content of its own (ADR-072);
+  - a SYNTHESIS of that scope, when it organizes held components and
+    needs a reviewable home.
 
-  The periodic sweep of [ADR-078](ADR-078.md) continues for its two arms, claims that
-  are accounts and integrations held in parts. Its coverage question is
-  answered by the view.
+  Transient-support's "the question turned round", which joins its seed
+  half to its withdrawal half, is the kind of reading meant.
+- **The existing syntheses are kept as they are.** The view lists them.
+  Whether to retire, revise or set any Current is a separate decision.
+
+This amends ADR-156: `summarizes` becomes optional, and an EXEC may
+carry its line instead. It also amends ADR-083, ADR-078 and ADR-151 where
+they require an account per line, a periodic coverage sweep, or a
+revision of each line an exchange advanced. ADR-078's two other arms,
+claims that are accounts and integrations held in parts, are unchanged.
 
 ## Alternatives considered
 
-- **Review every line periodically, by hand.** This is the status quo
-  for coverage. It costs a full reading of each line per round, and the
-  next filings make the account partial again within days: readiness
-  had 12 in-force members filed since its account's last revision, nine
-  days earlier. It also puts the owner's review on 24 moving targets, so
-  none has become Current.
-- **Generate the synthesis outright.** This would end the drift, but it
-  loses what the view cannot give: the prose links, the arrangement and
-  the absences. That is what a reader of a summary or a manuscript
-  needs. A generated synthesis would be the counterfeit [DP-004](../../docs/design-principles.md#dp-4) warns of:
-  the shape of an account without the argument.
-- **A lint rule that fails a stale account.** This would walk the norm
-  up a rung ([DP-003](../../docs/design-principles.md#dp-3)). But staleness is the normal state between filings
-  and reviews, and a red check on every unrelated pull request would
-  block work to protect a narrative artifact. A warning in the generated
-  view does the job until a rule earns its place.
+- **Review every line's account periodically, by hand.** This is the
+  status quo. Each round costs a full reading of each line. The next
+  filings make the account partial again within days: readiness had 12
+  in-force members filed in the nine days since its account's last
+  revision. And nothing a reader of a summary needs came only from the
+  accounts.
+- **Keep syntheses as argument-only accounts, accepted by a delete-a-step
+  check.** This was this decision's first draft, after CLAIM-1581. The
+  check does tell assembly from co-location. But the tests showed the
+  argument recoverable from the relations and the entries without an
+  account, so the check would guard an artifact the record does not
+  need per line.
+- **Generate syntheses outright.** That would end the drift. It would
+  also produce the shape of an account with none of the judgement, and
+  the judgement is the part that matters.
+- **Clusters as the membership signal.** Tried. Connected components
+  over in-line relations found one giant group plus isolates on both
+  lines. Off-topic members join the core by one edge. The view counts
+  each member's relations inside and outside the line instead, and still
+  leaves the verdict to reading.
+- **A lint rule failing stale accounts.** With no account required,
+  there is nothing to keep fresh.
 
 ## Consequences
 
-- **The first application is in this decision's pull request:** the
-  view of readiness, at `scratch/line-views/readiness.md`. It shows:
-  - **Two accounts of the line, and none unites them:** [SYNTHESIS-031](../syntheses.d/SYNTHESIS-031.md),
-    the line's account, and [SYNTHESIS-124](../syntheses.d/SYNTHESIS-124.md), the drills and use-based
-    budgets account. The polisher of readiness's summary found this by
-    reading.
-  - **Retired accounts:** [SYNTHESIS-009](../syntheses.d/SYNTHESIS-009.md) and [SYNTHESIS-010](../syntheses.d/SYNTHESIS-010.md).
-  - **Neighbouring accounts:** four, among them two exchange accounts
-    ([SYNTHESIS-122](../syntheses.d/SYNTHESIS-122.md), [SYNTHESIS-125](../syntheses.d/SYNTHESIS-125.md)).
-  - **Coverage:** 155 members and 79 in force. 41 are in the line's
-    account. 38 are not, of which 7 are in a neighbouring account and
-    12 were filed since 2026-11-23. The most relied on of the 38 is
-    [CLAIM-1157](../claims.d/CLAIM-1157.md) (4 rest on it).
-  - **Load-bearing members outside the account:** [CLAIM-1360](../claims.d/CLAIM-1360.md), [CASE-424](../cases.d/CASE-424.md),
-    [CLAIM-1148](../claims.d/CLAIM-1148.md), [CLAIM-1256](../claims.d/CLAIM-1256.md) and [CLAIM-1575](../claims.d/CLAIM-1575.md).
+- **The demonstration is in this decision's pull request**, in
+  `scratch/line-views/`:
+  - **the views** of readiness and transient-support;
+  - **the two executive summaries** written from the views, with their
+    black-sheep sections and experiment notes;
+  - **the history**: the readiness account before and after an
+    argument-only rewrite, kept to show the alternative this decision
+    rejects.
 
-  A review of readiness would start from this list.
-- **Follow-up tooling.** The view is a script for now. Making it a
-  generated page per line (`docs/lines/<line>.md`) is a `luria index`
-  template or a luria feature, and a separate unit. A run reads every
-  entry's frontmatter, about 13 seconds on this record. A page per line
-  would load once and render all lines.
-- **The synthesis-review skill changes when this is adopted.** Its first
-  stage starts from the line view. Its fourth stage adds the conversion
-  of prose links into relations and the [DP-004](../../docs/design-principles.md#dp-4) acceptance check.
+  `scratch/formal/test_line_view.py` holds 14 tests. They were fired by
+  sabotage twice: coverage counted over every account, and readings
+  counted as off the line. Each sabotage failed a test.
+- **`luria.yaml` changes on adoption.** EXEC's `summarizes` becomes
+  optional. That is a configuration change, for the owner.
 - **The twenty-one polished summaries** in the workshop pull request are
-  made EXECs line by line, each with its line's review, starting from
-  its view.
-- **What it costs:** one more tool to keep working, and a habit, which
-  reviews must keep: writing relations where they used to write only
-  prose.
+  rewritten from their lines' views, each with a black-sheep section.
+  The polishing already done (standing corrected, open items coded)
+  carries over.
+- **Each summary's black sheep become line hygiene.** Re-lining and
+  linking members as summaries are written keeps the lines honest, and
+  makes each view a better map for the next summary.
+- **Follow-up tooling.** Render the view as a generated page per line
+  (`docs/lines/<line>.md`), a `luria index` template or a luria feature.
+  A run takes about 13 seconds on this record. A page per line would
+  load once and render all lines.
+- **What is harder.** A reader has no single prose statement of where a
+  line stands except its executive summary. The summary carries more
+  weight, and its "Its standing" section must be as careful as an
+  account's fidelity check was. How a line's halves relate is the step
+  most likely to be wrong, and the summary must say when it is the
+  writer's reading.

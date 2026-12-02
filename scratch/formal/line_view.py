@@ -1,20 +1,23 @@
 # scratch/formal/line_view.py
-"""A generated view of one line of inquiry: what can be derived, so that a
-SYNTHESIS need hold only its argument (ADR-tmprvith).
+"""A generated view of one line of inquiry, the map of a line (ADR-tmprvith):
+what can be derived from the entries, so that a summary can be written from it.
 
 Derives, from the entries' frontmatter alone:
 
-- the line's accounts (SYNTHESIS on the line) and which is the line account
-  (the one no other account on the line integrates), when each was last
-  revised, and the EXEC that summarizes it;
-- the line's members by scheme and status;
-- coverage: in-force members an account integrates, and those none does;
-- staleness: in-force members filed after the line account's last revision
-  that no account integrates, and integrated components since retired;
-- load-bearing members: how many entries rest on each (stored premises);
-- open questions, and whether any entry answers them.
+- the line's members by scheme and standing;
+- open questions, with the answers offered;
+- load-bearing members, promotion candidates (ADR-156's threshold), and
+  members derived but not yet adopted;
+- the readings the line argues from, with the members they touch;
+- possible black sheep: members whose relations mostly point off the line,
+  or that have none (a reading list, not a verdict);
+- every member with its standing, warrant, role, reliance, relations inside
+  the line and other lines;
+- the existing accounts (SYNTHESIS) touching the line, kept as they are.
 
-It decides nothing and writes no entry. Usage, from the repository root:
+Voice, and why an entry is held back, are in the entries' prose and are not
+shown. It decides nothing and writes no entry. Usage, from the repository
+root:
 
     python3 -I scratch/formal/line_view.py <line> [--generated YYYY-MM-DD]
 """
@@ -37,7 +40,7 @@ PREMISES = ("rests_on", "grounds", "uses", "premises")
 RELATIONS = ("rests_on", "grounds", "uses", "answers", "bears_on",
              "complements", "corroborates", "objects_to", "undercuts",
              "illustrates", "counterexample_to", "concludes", "advances",
-             "between", "draws_on", "refines")
+             "between", "draws_on", "refines", "source", "paper")
 ORDER = ("CLAIM", "QUESTION", "TERM", "CASE", "ARG", "DISTINCTION", "LEAD",
          "THEORY")
 
@@ -164,32 +167,55 @@ def coverage(entries: dict, line: str) -> dict:
     }
 
 
-def clusters(entries: dict, line: str) -> list[list[str]]:
-    """Connected groups of the line's members, joined by stored relations
-    between members (either direction); largest first, then isolates."""
-    mem = members(entries, line)
-    ms = set(mem)
-    adj = {c: set() for c in mem}
+PROMOTE_AT = 5      # ADR-156: a Proposed entry this many rest on is load-bearing
+READING = ("THEORY", "LIT", "NOTE")
+
+
+def readings(entries: dict, line: str) -> dict[str, list[str]]:
+    """Readings the line argues from or asks about: THEORY, LIT and NOTE
+    entries that a member names in a relation, or that bear on or answer a
+    member question. Maps each reading to the members it touches."""
+    mem = set(members(entries, line))
+    out = collections.defaultdict(set)
     for c in mem:
         for field in RELATIONS:
             for x in as_list(entries[c].get(field)):
-                if x in ms and x != c:
-                    adj[c].add(x)
-                    adj[x].add(c)
-    seen, groups = set(), []
-    for c in mem:
-        if c in seen:
-            continue
-        group, todo = [], [c]
-        seen.add(c)
-        while todo:
-            x = todo.pop()
-            group.append(x)
-            for y in adj[x] - seen:
-                seen.add(y)
-                todo.append(y)
-        groups.append(sorted(group, key=sort_key))
-    return sorted(groups, key=lambda g: (-len(g), sort_key(g[0])))
+                if scheme(x) in READING:
+                    out[x].add(c)
+    for c, fm in entries.items():
+        if scheme(c) in READING:
+            for field in RELATIONS:
+                for x in as_list(fm.get(field)):
+                    if x in mem:
+                        out[c].add(x)
+    return {k: sorted(v, key=sort_key) for k, v in out.items()}
+
+
+def attachment(entries: dict, line: str) -> dict[str, tuple[int, int]]:
+    """For each member: its stored relations to other members or to the
+    line's readings (inside), and to entries off the line (outside), counted
+    both ways. A member with few inside and many outside may belong to
+    another line; one with none at all needs reading."""
+    mem = set(members(entries, line))
+    reads = set(readings(entries, line))
+    inside, outside = collections.Counter(), collections.Counter()
+
+    def count(a, b):
+        if b in mem or b in reads:
+            inside[a] += 1
+        elif scheme(b) not in ACCOUNTS:
+            outside[a] += 1
+
+    for c, fm in entries.items():
+        for field in RELATIONS:
+            for x in as_list(fm.get(field)):
+                if x == c:
+                    continue
+                if c in mem:
+                    count(c, x)
+                if x in mem:
+                    count(x, c)
+    return {c: (inside[c], outside[c]) for c in mem}
 
 
 def title(entries: dict, code: str) -> str:
@@ -198,40 +224,14 @@ def title(entries: dict, code: str) -> str:
 
 def render(entries: dict, line: str, generated: str) -> str:
     mem = members(entries, line)
-    cov = coverage(entries, line)
     rel = reliance(entries)
-    heads = line_accounts(entries, line)
-    covered = integrated(entries, heads)
+    att = attachment(entries, line)
+    reads = readings(entries, line)
     out = [f"# Line view: {line}", "",
            f"*Generated {generated} by `scratch/formal/line_view.py` from the "
-           "entries' frontmatter. It decides nothing; the line's argument is "
-           "its account's.*", ""]
-
-    out += ["## Accounts", ""]
-    for a in accounts(entries, line):
-        fm = entries[a]
-        role = ("line account" if a in heads else
-                "part account" if a in integrated(entries, heads) else
-                "neighbouring account, filed under "
-                + as_list(fm.get("line"))[0] if as_list(fm.get("line"))[:1] != [line]
-                else "account no line account integrates")
-        execs = [c for c, e in entries.items() if scheme(c) == "EXEC"
-                 and a in as_list(e.get("summarizes"))]
-        n = len(integrated(entries, [a]))
-        out.append(f"- {a}, {role}, {fm.get('status')}, version "
-                   f"{fm.get('version', 1)}, last revised {last_revised(fm)}: "
-                   f"{title(entries, a)} ({n} components"
-                   + (f"; summarized by {', '.join(execs)}" if execs else "")
-                   + ")")
-    if not heads:
-        out.append("- The line has no account of its own.")
-    elif len(heads) > 1:
-        out.append(f"- **{len(heads)} accounts of the line, and none unites "
-                   f"them**: {', '.join(heads)}.")
-    gone = accounts(entries, line, retired=True)
-    if gone:
-        out.append(f"- Retired: {', '.join(gone)}.")
-    out.append("")
+           "entries' frontmatter: the map of the line (ADR-tmprvith). It "
+           "decides nothing. Voice, and why an entry is held back, are in the "
+           "entries' prose and are not shown here.*", ""]
 
     out += ["## Members", "", "| scheme | " + " | ".join(
         ["in force", "Proposed", "retired", "other", "total"]) + " |",
@@ -249,98 +249,122 @@ def render(entries: dict, line: str, generated: str) -> str:
                    f"{k['retired']} | {k['other']} | {sum(k.values())} |")
     out.append("")
 
-    out += ["## Coverage", "",
-            "Coverage is by the line's own account(s) and their parts.", "",
-            f"- Members: {cov['members']}; in force: {cov['in_force']}; "
-            f"in force and integrated by the line's account: "
-            f"{cov['in_force_covered']}.",
-            f"- In force and not integrated by the line's account: "
-            f"{len(cov['uncovered_in_force'])}, of which "
-            f"{len(cov['elsewhere'])} are integrated by a neighbouring account "
-            f"and "
-            f"{len(cov['filed_since'])} were filed after the line account's "
-            f"last revision ({cov['since'] or 'none'}).",
-            f"- Integrated components since retired: "
-            f"{', '.join(cov['retired_integrated']) or 'none'}.", ""]
-    if cov["uncovered_in_force"]:
-        out += ["### In force, not integrated by the line's account", "",
-                "Most relied on first.", ""]
-        for c in cov["uncovered_in_force"]:
-            mark = (" (filed since)" if c in cov["filed_since"] else "") + (
-                " (in a neighbouring account)" if c in cov["elsewhere"] else "")
-            out.append(f"- {c} ({rel[c]} rest on it){mark}: {title(entries, c)}")
-        out.append("")
-
-    out += ["## Load-bearing members", "",
-            "Members on which three or more entries rest, with their standing.",
-            ""]
-    heavy = sorted((c for c in mem if rel[c] >= 3),
-                   key=lambda c: (-rel[c], sort_key(c)))
-    for c in heavy:
-        flag = "" if c in covered else ", not in the line's account"
-        out.append(f"- {c} ({rel[c]}), {entries[c].get('status')}{flag}: "
-                   f"{title(entries, c)}")
-    if not heavy:
-        out.append("- None.")
-    out.append("")
-
     answered = collections.defaultdict(list)
     for c, fm in entries.items():
         for q in as_list(fm.get("answers")):
             answered[q].append(c)
     qs = [c for c in mem if scheme(c) == "QUESTION"
           and entries[c].get("status") == "Open"]
-    out += ["## Open questions", ""]
-    for q in qs:
+    out += ["## Open questions", "",
+            "Most relied on first; the line's roots are usually at the top.", ""]
+    for q in sorted(qs, key=lambda c: (-rel[c] - len(answered.get(c, [])),
+                                       sort_key(c))):
         a = answered.get(q, [])
         out.append(f"- {q}: {title(entries, q)}"
                    + (f" (answers offered: {', '.join(sorted(a, key=sort_key))})"
                       if a else " (no answer offered)"))
     if not qs:
         out.append("- None.")
-    groups = clusters(entries, line)
-    big = [g for g in groups if len(g) > 1]
-    alone = [g[0] for g in groups if len(g) == 1]
-    out += ["", "## Clusters", "",
-            f"Members joined by stored relations inside the line: {len(big)} "
-            f"connected group(s) and {len(alone)} member(s) linked to no other "
-            "member. Each group is named by its most relied-on member, and its "
-            "members' other lines are counted: a group whose members mostly "
-            "carry another line may belong to it.", ""]
-    for i, g in enumerate(big, 1):
-        head = max(g, key=lambda c: (rel[c], -sort_key(c)[2]))
-        others = collections.Counter(
-            x for c in g for x in as_list(entries[c].get("line")) if x != line)
-        tops = ", ".join(f"{k} {v}" for k, v in others.most_common(3))
-        out.append(f"- Group {i}, {len(g)} members, around {head} "
-                   f"({title(entries, head)})"
-                   + (f"; other lines: {tops}" if tops else "")
-                   + f": {', '.join(g)}")
-    if alone:
-        out.append(f"- Linked to no other member: {', '.join(alone)}")
-    out += ["", "## All members", "",
-            "Every member, by scheme; in force first, most relied on first. "
-            "Each line gives the standing, how many entries rest on it, and "
-            "its stored relations to other members of the line.", ""]
+    out.append("")
+
+    out += ["## Load-bearing members", "",
+            "Members on which three or more entries rest.", ""]
+    heavy = sorted((c for c in mem if rel[c] >= 3),
+                   key=lambda c: (-rel[c], sort_key(c)))
+    for c in heavy:
+        fm = entries[c]
+        out.append(f"- {c} ({rel[c]}), {fm.get('status')}"
+                   + (f", {fm.get('warrant')}" if fm.get("warrant") else "")
+                   + f": {title(entries, c)}")
+    if not heavy:
+        out.append("- None.")
+    cands = [c for c in heavy if entries[c].get("status") == "Proposed"
+             and rel[c] >= PROMOTE_AT]
+    out += ["", f"Promotion candidates (Proposed, {PROMOTE_AT} or more rest on "
+            f"it): {', '.join(cands) or 'none'}.", ""]
+
+    derived = [c for c in mem if entries[c].get("status") == "Proposed"
+               and entries[c].get("warrant") == "demonstrated"]
+    out += ["## Derived but not yet adopted", "",
+            "Proposed members whose warrant is demonstrated.", ""]
+    out += [f"- {c} ({rel[c]} rest on it): {title(entries, c)}"
+            for c in sorted(derived, key=lambda c: (-rel[c], sort_key(c)))] or [
+        "- None."]
+    out.append("")
+
+    out += ["## Readings the line argues from", "",
+            "THEORY, LIT and NOTE entries a member names, or that bear on a "
+            "member question, with the members they touch. A member linked "
+            "only through a reading is attached through it.", ""]
+    for r in sorted(reads, key=lambda r: (-len(reads[r]), sort_key(r))):
+        out.append(f"- {r} ({entries.get(r, {}).get('status', '?')}): "
+                   f"{title(entries, r)} ← {', '.join(reads[r])}")
+    if not reads:
+        out.append("- None.")
+    out.append("")
+
+    loose = sorted((c for c in mem if att[c][0] <= 1 and att[c][1] > att[c][0]),
+                   key=lambda c: (-att[c][1], sort_key(c)))
+    bare = sorted((c for c in mem if att[c] == (0, 0)), key=sort_key)
+    out += ["## Possible black sheep", "",
+            "Signals for reading, not verdicts. Relations are counted both "
+            "ways; links to the line's readings count as inside.", ""]
+    for c in loose:
+        other = [x for x in as_list(entries[c].get("line")) if x != line]
+        out.append(f"- {c}: {att[c][0]} relation(s) inside the line, "
+                   f"{att[c][1]} outside"
+                   + (f"; also on {', '.join(other)}" if other else "")
+                   + f": {title(entries, c)}")
+    if bare:
+        out.append(f"- No relation at all: {', '.join(bare)}")
+    if not loose and not bare:
+        out.append("- None.")
+    out.append("")
+
+    out += ["## All members", "",
+            "By scheme; in force first, most relied on first. Each gives the "
+            "standing, the warrant and role where the scheme has them, how "
+            "many entries rest on it, its stored relations to other members "
+            "and readings, and its other lines.", ""]
     for s in sorted({scheme(c) for c in mem}, key=lambda s: sort_key(s + "-0")):
         out += [f"### {s}", ""]
         rows = sorted((c for c in mem if scheme(c) == s),
                       key=lambda c: (not in_force(c, entries[c]), -rel[c],
                                      sort_key(c)))
         for c in rows:
+            fm = entries[c]
             links = []
             for field in RELATIONS:
-                inside = [x for x in as_list(entries[c].get(field)) if x in mem]
+                inside = [x for x in as_list(fm.get(field))
+                          if x in mem or x in reads]
                 if inside:
                     links.append(f"{field} {', '.join(inside)}")
-            other = [x for x in as_list(entries[c].get("line")) if x != line]
-            out.append(f"- {c}, {entries[c].get('status')}, {rel[c]} rest on "
-                       f"it: {title(entries, c)}"
+            other = [x for x in as_list(fm.get("line")) if x != line]
+            kind = ", ".join(str(fm[k]) for k in ("warrant", "role") if fm.get(k))
+            out.append(f"- {c}, {fm.get('status')}"
+                       + (f" ({kind})" if kind else "")
+                       + f", {rel[c]} rest on it: {title(entries, c)}"
                        + (f" [{'; '.join(links)}]" if links else "")
                        + (f" (also: {', '.join(other)})" if other else ""))
         out.append("")
-    out += ["The line's chains of support are in `docs/argument-lines.md`; "
-            "its parts' relations, by `scratch/formal/line_parts.py`.", ""]
+
+    cov = coverage(entries, line)
+    heads = line_accounts(entries, line)
+    out += ["## Existing accounts", "",
+            "SYNTHESIS entries touching the line. Under ADR-tmprvith a line "
+            "needs none; these are kept as they are.", ""]
+    for a in accounts(entries, line):
+        fm = entries[a]
+        kind = ("the line's own" if a in heads else
+                "a part of the line's own" if a in integrated(entries, heads)
+                else "filed under " + as_list(fm.get("line"))[0])
+        out.append(f"- {a}, {kind}, {fm.get('status')}, last revised "
+                   f"{last_revised(fm)}: {title(entries, a)}")
+    if heads:
+        out.append(f"- In force members in the line's own account(s): "
+                   f"{cov['in_force_covered']} of {cov['in_force']}.")
+    out += ["", "The line's chains of support are in `docs/argument-lines.md`.",
+            ""]
     return "\n".join(out)
 
 

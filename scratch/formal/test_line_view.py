@@ -84,6 +84,7 @@ def test_render_names_the_line_and_its_account():
     assert "# Line view: l" in out
     assert "SYNTHESIS-1" in out
     assert "CLAIM-3" in out
+    assert "## Clusters" not in out
 
 
 def test_render_lists_every_member_with_relations_inside_the_line():
@@ -93,14 +94,36 @@ def test_render_lists_every_member_with_relations_inside_the_line():
     assert "CLAIM-5" not in out.split("## All members")[1]
 
 
-def test_clusters_join_members_by_relations_inside_the_line():
-    groups = lv.clusters(_entries(), "l")
-    assert groups[0] == ["CLAIM-1", "CLAIM-2", "CLAIM-3"]
-    assert ["QUESTION-1"] in groups and ["CLAIM-4"] in groups
-
-
 def test_render_shows_a_members_other_lines():
     e = _entries()
     e["CLAIM-2"]["line"] = ["l", "other"]
     out = lv.render(e, "l", generated="2026-12-02")
     assert "(also: other)" in out
+
+
+def test_readings_attach_members_and_questions():
+    e = _entries()
+    e["THEORY-1"] = {"status": "Active", "bears_on": ["QUESTION-1"]}
+    e["CLAIM-3"]["grounds"] = ["THEORY-1"]
+    r = lv.readings(e, "l")
+    assert r["THEORY-1"] == ["CLAIM-3", "QUESTION-1"]
+    assert lv.attachment(e, "l")["QUESTION-1"] == (1, 0)
+
+
+def test_attachment_flags_members_pointing_off_the_line():
+    att = lv.attachment(_entries(), "l")
+    assert att["CLAIM-3"] == (1, 1)      # rests on CLAIM-1; CLAIM-5 rests on it
+    assert att["QUESTION-1"] == (0, 0)
+    assert att["CLAIM-1"] == (2, 0)      # CLAIM-2 and CLAIM-3 rest on it
+
+
+def test_promotion_candidates_and_derived_members():
+    e = _entries()
+    e["CLAIM-2"]["warrant"] = "demonstrated"
+    for i in range(10, 15):
+        e[f"CLAIM-{i}"] = {"status": "Active", "line": ["x"],
+                           "rests_on": ["CLAIM-2"]}
+    out = lv.render(e, "l", generated="2026-12-02")
+    assert "Promotion candidates (Proposed, 5 or more rest on it): CLAIM-2." in out
+    assert "## Derived but not yet adopted" in out
+    assert "- CLAIM-2 (5 rest on it)" in out
