@@ -55,7 +55,7 @@ cited was opened in the tree at commit 5aef88d0e (staging after #930).
 now means scope of authority, and what CLAIM-1400 is about is effective
 reach, scope of influence. TERM-181 and CLAIM-1400 are revised to say so
 (version 2 of each), and the owner's CLAIM-tmpufy2l is filed in this
-outline's pull request (#V8): authorization bears on what a process can
+outline's pull request (#932): authorization bears on what a process can
 harm only through the reach it governs. Chapter 1 step 2 and Chapter 10
 step 2 change to match. Expected readings for the works the outline cites
 without a reading are filed in their own pull request (§5).
@@ -362,7 +362,7 @@ the misframing in the problem as framed here (the owner's ruling of
    sense of scope of authority, and CLAIM-1400's sense is scope of
    influence. So the variable is effective reach (TERM-tmpranqq), and
    authorization bears on harm only through the reach it governs:
-   CLAIM-tmpufy2l [P, **owner**; #V8]. The text keeps the two words apart
+   CLAIM-tmpufy2l [P, **owner**; #932]. The text keeps the two words apart
    throughout: **jurisdiction** for what a process is granted, **reach**
    for what it can affect. The term TERM-181 [P, ChatGPT (ACB); version 2
    the authorized domain; not operationalized, LEAD-318 O].
@@ -1533,7 +1533,7 @@ selection and authority rather than from anyone's intent.
 2. **Optimization jurisdiction and effective reach.**
    - TERM-181 [P, version 2: the authorized domain] and CLAIM-1400 [P,
      version 2: stated in effective reach], both ChatGPT (ACB), with the
-     owner's CLAIM-tmpufy2l [P; #V8] ordering them for harm. Neither
+     owner's CLAIM-tmpufy2l [P; #932] ordering them for harm. Neither
      jurisdiction nor reach is operationalized (LEAD-318 [O]). The four domains of a criterion:
      DISTINCTION-tmpnhzl6 [P; #928, F27], with TERM-tmpiq223,
      TERM-tmpno7px and TERM-tmpranqq (Chapter 1 step 2). Overreach can be
@@ -3735,7 +3735,7 @@ justice-first route as its close.
     (TERM-tmpranqq). The ruling settles which side each entry means.
     TERM-181 is restated as the authorized domain (version 2; W1 applied),
     and CLAIM-1400 in effective reach (version 2). The owner's claim is
-    filed as CLAIM-tmpufy2l, and CLAIM-1400 rests on it. All in #V8, with
+    filed as CLAIM-tmpufy2l, and CLAIM-1400 rests on it. All in #932, with
     a note on DISTINCTION-tmpnhzl6.
   - Chapter 1 step 2 becomes "Reach, not the objective". Chapter 10 is
     retitled "Composition, jurisdiction and reach", and its step 2 names
