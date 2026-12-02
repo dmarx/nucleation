@@ -51,7 +51,7 @@ Evidence on individual skill decay; the argument is historical.
 
 ## Note of 2026-12-02: Braverman's account
 
-This reading now `extends` THEORY-tmp1ofkp, the account the record
+This reading now `extends` [THEORY-tmp1ofkp](THEORY-tmp1ofkp.md), the account the record
 expects from Braverman's Labor and Monopoly Capital (registered Deferred,
 unread): the degradation of work by separating conception from execution,
 of which removing judgment from the worker is the later statement. Added
