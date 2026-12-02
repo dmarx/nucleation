@@ -110,3 +110,39 @@ keep a class stable ([CLAIM-1337](../claims.d/CLAIM-1337.md)), and A61 makes it 
 its first blog series, "The Knowledge Graph That Lied" ([LEAD-281](../leads.d/LEAD-281.md)
 checks that route against the record's edges). The note is the
 assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: read as an individuated representational obstruction, from "Propose Executive Summaries"
+
+A34 §17.5 and A35 §19.5 of the exchange "Propose Executive Summaries"
+(ChatGPT, 2026-11-30) use this case as the manuscript's instance of a
+developmental mechanism. That mechanism is the owner's at U16: obstructions
+are individuated by rate differences, and stabilized responses accumulate
+as constraints. A35: "This was not merely a defect in the wording of a
+particular entry. It was an inadequacy in the representational arrangement
+through which that entry became consequential." It sets out the local
+responses that would have left the cause in place: "Participants could
+avoid filing certain evidence, explain its intended significance in prose
+or manually correct inappropriate consequences. Such responses would leave
+the generating relation intact." Then: "An obstruction was recognized at
+the level of the organization producing it, rather than exclusively at the
+level of its particular manifestation. The response acquired a persistence
+exceeding that of the episode motivating it."
+
+The facts A tells agree with the case: a supports relation whose converse
+said rests_on, answered by `corroborates` under ADR-044. The reading adds
+one point and is short of another:
+
+- **It adds** that the misfit was a class, not an incident. A35 calls
+  it "the generating relation", which is the case's "What it shows" put in
+  developmental terms.
+- **It is short of** the individuation the exchange's own account asks
+  for. A34 §7.3 asks for a relation that "persists across changes in
+  particular manifestations". The case records one manifestation, caught
+  before merge. The class was inferred from the grammar's shape, not from
+  recurrences. So the case shows an obstruction anticipated from one
+  instance, not individuated across turnover. Rate differences, which A
+  puts at the centre, play no part in it.
+
+Its use as the manuscript's instance of constitutional learning, filed
+from the same exchange, is subject to that limit. The wording is the
+assistant's (Claude, in this session); adopting it is the owner's call.
