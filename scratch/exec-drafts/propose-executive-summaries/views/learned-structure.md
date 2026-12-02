@@ -19,10 +19,10 @@
 Most relied on first; the line's roots are usually at the top.
 
 - QUESTION-549: What kind of game is search engine optimization, and has it a stable point, or is its arms race permanent? (answers offered: CLAIM-1367, CLAIM-1381, CLAIM-1384, CLAIM-1392, CLAIM-1397, CLAIM-1399, CLAIM-1407, CLAIM-1410, CLAIM-1420, CLAIM-1431, CLAIM-1458)
-- QUESTION-550: What drives the emergence of sycophancy in language models, and do its kinds have different drivers? (answers offered: CLAIM-1387, CLAIM-1438, CLAIM-1446)
-- QUESTION-220: Given that information-bottleneck optima at two budgets need not be nested, what condition on P(X, Y), beyond Y a function of X or X and Y both binary, guarantees that the coarser optimum is a (possibly noisy) function of the finer, X → Z₂ → Z₁, and how much is lost by forcing nesting when it fails? (answers offered: CLAIM-939, CLAIM-940)
-- QUESTION-058: When a trained network's representation carries a group's structure, how much of it comes from the task, the architecture, the training set's relations and the symmetry of the update, and how much can be read off the network without supplying the group? (answers offered: CLAIM-972)
-- QUESTION-149: In released language models, do the relational linear properties reported so far lie in the subspaces that enter the logits, with Γ ⊆ N and Γ_q ⊆ M, so that they are properties of the distribution and not of one fitted model? (answers offered: CLAIM-1027)
+- QUESTION-550: What drives the emergence of sycophancy in language models, and do its kinds have different drivers? (answers offered: CLAIM-1387, CLAIM-1438, CLAIM-1446; bearing on it: CLAIM-1363, CLAIM-1372, CLAIM-1452)
+- QUESTION-220: Given that information-bottleneck optima at two budgets need not be nested, what condition on P(X, Y), beyond Y a function of X or X and Y both binary, guarantees that the coarser optimum is a (possibly noisy) function of the finer, X → Z₂ → Z₁, and how much is lost by forcing nesting when it fails? (answers offered: CLAIM-939, CLAIM-940; bearing on it: CLAIM-941)
+- QUESTION-058: When a trained network's representation carries a group's structure, how much of it comes from the task, the architecture, the training set's relations and the symmetry of the update, and how much can be read off the network without supplying the group? (answers offered: CLAIM-972; bearing on it: CLAIM-382, CLAIM-973)
+- QUESTION-149: In released language models, do the relational linear properties reported so far lie in the subspaces that enter the logits, with Γ ⊆ N and Γ_q ⊆ M, so that they are properties of the distribution and not of one fitted model? (answers offered: CLAIM-1027; bearing on it: CLAIM-1020, CLAIM-1080)
 - QUESTION-157: Do networks trained on factored sequence processes other than Mess3 and Bloch Walk factors, or under an objective other than next-token prediction, also settle near the factored dimension in per-factor subspaces, and what loss gap does the factored representation pay when noise makes it lossy? (answers offered: THEORY-808)
 - QUESTION-164: Does the law of balance hold in a deep network trained on real data during its limiting dynamics: for parameter groups related by a rescaling symmetry, does the difference of squared norms move toward the value where the groups' gradient-noise traces are equal, at a rate that scales with learning rate over batch size? (answers offered: THEORY-790)
 - QUESTION-165: On the Random Hierarchy Model, is the number of examples a deep network needs set by when patch-label correlations become detectable, or by the size of the grammar, once the two are separated by moving the correlations with n_c, m and L fixed? (answers offered: THEORY-786)
@@ -30,124 +30,135 @@ Most relied on first; the line's roots are usually at the top.
 - QUESTION-171: Do volume-maximizing joint-embedding objectives prefer equal-sized clusters as they are actually trained, and does the preference cost semantic transfer on naturally long-tailed data? (answers offered: THEORY-805)
 - QUESTION-175: From generic small initialization, does gradient flow on a symmetrized Barlow Twins loss with a linear or fixed-kernel model follow the aligned trajectory, learning the top eigenvectors one at a time in order of eigenvalue? (answers offered: THEORY-793)
 - QUESTION-176: Do networks trained by gradient descent on a mixture of random facts and a second domain reach the capacity-optimal allocation, so that their threshold size and mixing ratio are the optimal learner's? (answers offered: THEORY-809)
-- QUESTION-181: Do trained networks follow the continually renormalized gradient flow toward neural collapse under MSE loss, and does the classifier stay near the least-squares classifier of its features outside Han, Papyan and Donoho's settings? (answers offered: THEORY-797)
+- QUESTION-181: Do trained networks follow the continually renormalized gradient flow toward neural collapse under MSE loss, and does the classifier stay near the least-squares classifier of its features outside Han, Papyan and Donoho's settings? (answers offered: THEORY-797; bearing on it: CLAIM-933)
 - QUESTION-192: Does lazy-regime training leave the within-class variability of a network's features at its initial value beyond one-dimensional, zero-bias, two-class data, where the tangent and initialization kernels are not proportional? (answers offered: THEORY-813)
-- QUESTION-193: Does sign descent provably delay each weaker skill until the stronger one is learned when a loss's eigendirections are misaligned with the coordinates, and does changing only the optimizer turn a trained network's simultaneous skill onsets into a sequence? (answers offered: THEORY-783)
+- QUESTION-193: Does sign descent provably delay each weaker skill until the stronger one is learned when a loss's eigendirections are misaligned with the coordinates, and does changing only the optimizer turn a trained network's simultaneous skill onsets into a sequence? (answers offered: THEORY-783; bearing on it: CLAIM-882, CLAIM-883)
 - QUESTION-199: Does the training fraction at which networks summing two learned embeddings generalise follow the fraction at which the training set's same-answer equations leave only translation and scale free, across group sizes? (answers offered: THEORY-782)
 - QUESTION-202: Does neural collapse hold outside its first protocol, under augmentation, label noise, class imbalance and several seeds per setting, and does gradient descent on cross-entropy provably reach it? (answers offered: THEORY-788)
 - QUESTION-206: Does stochastic gradient noise drive training into a mirror-symmetric subspace where it is a saddle, beyond the second-order, diagonal-Hessian argument, and does a trained network's distance to that subspace fall to zero past a threshold set by noise and curvature? (answers offered: THEORY-781)
 - QUESTION-207: Without choosing checkpoints on the unseen pairs, does coverage of combinations still beat volume for compositional generalization, in a second architecture or with more than two concepts? (answers offered: THEORY-794)
 - QUESTION-233: Do language models show the data-limited exponent γ/(2β) because data limits the usable horizon: does the exponent track γ/(2β) when one corpus statistic is moved and the other held, and does the match survive at horizons of thousands of tokens with γ estimated outside the model class? (answers offered: THEORY-784)
 - QUESTION-234: Do interchange interventions leave the mediating direction underdetermined in trained networks: do two basis-related alignments in a trained model tie on every interchange drawn from the data, and for which networks are alignments that agree on all such interventions unique up to a stated symmetry? (answers offered: THEORY-802)
-- QUESTION-507: Do systems near a dynamical transition, or with scale-free dynamics, have a distinctive computational capacity, or does nearness to the transition only redistribute a bounded capacity among kinds of computation, by task? (answers offered: CLAIM-809)
-- QUESTION-512: Can entailment cones help reason about progressive learning dynamics, the order in which a network comes to draw finer distinctions? (answers offered: CLAIM-839)
-- QUESTION-039: What sets the order and the moment, in training time or in examples, at which a network acquires a structure, and is acquisition one kind of event or several? (no answer offered)
-- QUESTION-051: What structure does training for one classification task leave in a network's last layers, and what does that structure cost for decisions and distributions the network was not trained on? (no answer offered)
-- QUESTION-060: When a network is trained on data from a structured system, are the variables it comes to represent fixed by its training objective or by what its architecture can represent cheaply, and since an architecture that can represent the system's coarse-graining need not learn it, when do they coincide with the system's own relevant variables? (no answer offered)
-- QUESTION-069: Is the connectedness of trained solutions a property of the solutions, or of the path family searched, the shared history that produced them and the regime they were trained in? (no answer offered)
-- QUESTION-080: When a trained network's parameters keep moving after its loss has converged, what about the network stays fixed, and is the last-layer geometry of neural collapse among the things that do? (no answer offered)
-- QUESTION-081: When the relative scale of a network's layers sets its learning regime under gradient flow, does that regime survive SGD, whose minibatch noise drives the relative scale toward balance, and on what timescale compared with learning? (no answer offered)
-- QUESTION-122: Can a deep network during training have meaningful affect-like states, such as frustration of its demands, and to which unit, the network, the network–optimizer pair or the training process, would they belong? (no answer offered)
-- QUESTION-127: Beyond the common-descent verdict and a Euclidean-budgeted residual on the orbits of symmetries that are diffeomorphisms of the parameters, which diagnoses of frustration among a learner's demands survive quotienting by function-preserving symmetries, which belong only to an update geometry, and which only to a particular training organization with its optimizer? (no answer offered)
-- QUESTION-145: In trained models, do the features' dimensionality-weighted projectors sum to the identity on their span, as they do in the exact polytope and tegum configurations of uniform superposition? (no answer offered)
-- QUESTION-150: In the Poincaré ball H^r for r > 2, does embedding a tree with worst-case distortion 1 + ε need Ω((ℓ/(εr)) log deg_max) bits per coordinate for r up to about log deg_max, and Ω(ℓ/ε) beyond, matching the code-based upper bound? (no answer offered)
-- QUESTION-153: Do the hyperbolic Betti-curve matches in odour space and in CA1 separate a hyperbolic metric from a flat sphere or a flat multiscale code, and do they replicate on other data? (no answer offered)
-- QUESTION-155: Does a lossy-compression bound on generalisation error give a non-trivial value for an algorithm whose output carries infinite information about its sample, such as deterministic training of a network with continuous weights? (no answer offered)
-- QUESTION-158: Does gradient descent on a two-layer network, without a spectral initialization or a data split, recover direction k of a scale-free hierarchical multi-index target at n = Θ(a_k^(−2) d) samples and attain the optimal weighted error, and do the same thresholds hold for an input law that is not isotropic Gaussian? (no answer offered)
-- QUESTION-159: Does an exact train-then-predict identity, of the kind proved for unnormalized linear attention and for softmax attention, hold for further sequence-layer classes such as delta-rule or mini-batch inner updates, and is there a standard attention layer whose dependence on its context admits no description as any learner's train-then-predict step? (no answer offered)
-- QUESTION-160: Does the heat kernel of a metric tree satisfy the Hellinger Hölder and separation bounds of the multiscale hyperbolic diffusion theorem, with which Hölder exponent, and when does the diffusion operator of sampled data approximate a latent tree's heat kernel? (no answer offered)
-- QUESTION-161: Do trained language models learn in context by implicit Bayesian inference over a latent concept: do their in-context predictions track the posterior predictive of a latent-concept mixture fitted to their pretraining data, or carry a readable posterior that concentrates as the theorems say? (no answer offered)
-- QUESTION-162: In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it? (no answer offered)
-- QUESTION-163: Do Blackwell-equivalent representations of trained networks carry different stitching penalties under the paper's own protocol, by more than the spread across stitching seeds and top networks, or does an independent treatment relate stitching to the comparison of experiments? (no answer offered)
-- QUESTION-174: Outside finite alphabets, is a variable-rate covering argument, rather than a change of measure alone, what yields data-dependent PAC-Bayes bounds? (no answer offered)
-- QUESTION-179: Is the latent-variable MDL bound of Theorem 4 in Sefidgaran et al. non-vacuous for a trained encoder, with a type-III symmetric prior that does not use the ghost data? (no answer offered)
-- QUESTION-180: Does the rate-distortion function of an optimisation trajectory given its sample, with the coupling coefficient M bounded or estimated and the 4Lε term kept, account for the generalisation of trained networks? (no answer offered)
-- QUESTION-217: When a learning system is said to go from coarse to fine, do the order in which its representations refine one another, the order of their relevance to a task and the order in which training acquires them admit one common chain, and under what conditions on the learning operator? (no answer offered)
-- QUESTION-236: Does fixed-feature transfer to new classes fall as penultimate class separation rises outside ImageNet-trained ResNet-50s, and does it move with within-class spread when the loss is held fixed? (no answer offered)
-- QUESTION-274: Do two dictionaries of equal fidelity, trained on the same model with different seeds or widths, give the same validated circuit for the same prompt and behaviour, or is a feature circuit fixed only relative to the dictionary that supplies its units? (no answer offered)
-- QUESTION-275: Can the development of a transformer's circuits in training be described as organizational regimes forming over shared, overlapping latent features, so that a model coupling feature allocation to circuit interaction, fitted to early checkpoints, predicts the effects of held-out training interventions that feature-only and circuit-only descriptions fitted to the same checkpoints miss? (no answer offered)
-- QUESTION-305: From small random weights not aligned with the data's eigenbasis, does a linear-attention layer trained on in-context regression come into alignment with that basis before or while its modes are learned, so that its learning is staged by the input spectrum without the alignment being assumed? (no answer offered)
-- QUESTION-312: Does linear mode connectivity emerge during training rather than at initialization outside image classification and beyond MLPs: in a language model or transformer, for copies spawned from a shared state and for independent runs aligned under the architecture's symmetry group, and for standard-width convnets or ResNets after alignment? (no answer offered)
-- QUESTION-316: Is it the difference in task, and not depth and initialisation alone, that leaves features with no counterpart in the other model and makes merging fail: at matched width, do models trained from different initialisations on disjoint tasks lose cross-model feature correlation faster with depth than models trained on the same task, with merging failing at that depth? (no answer offered)
-- QUESTION-317: Does aligning independently trained networks over the architecture's full symmetry group remove most of the linear barrier at standard width, on ImageNet or a language corpus, with an alignment computed without data; is the barrier that remains a difference in what the endpoints compute; and does it rise with depth? (no answer offered)
-- QUESTION-318: Does layerwise linear feature connectivity hold outside image classification, in transformers and language models connected by spawning, shared pretraining or alignment, and does it carry from pairs to the many-model averages practice uses, model soups and SWA? (no answer offered)
-- QUESTION-344: Does raising or holding below threshold one relation's subject–object co-occurrences in pretraining, with the rest of the corpus unchanged, make its LRE causality cross 0.9 or fail to, and is the threshold, with its spread, recovered across more model sizes and families? (no answer offered)
-- QUESTION-357: Outside MNIST and CIFAR-10, or under a second probe family such as a regularized nonlinear readout, do encoders constrained to preserve their input's information exactly still span a range of downstream quality that includes worse than the raw input? (no answer offered)
-- QUESTION-360: When does a learned distinction become a concept rather than a discriminator or a habit (by being reused systematically, transferring to counterfactual cases, integrating with other capacities, or being correctable), is the transition graded or categorical, and how is a concept told apart from the organization that realizes it and from the thing it is about? (no answer offered)
-- QUESTION-363: When does the order in which stochastic gradient descent comes to occupy a network's organizations over training time follow the order in which they come to dominate the Bayesian posterior as the sample grows, and what fixes the correspondence where it holds: an effective temperature set by learning rate and batch size, the accessibility of regions and the barriers between them, or the time allowed to equilibrate? (no answer offered)
-- QUESTION-370: Do the concepts a language model's workspace makes reportable across an Assistant episode share an episode-level mixture, so that an LDA-style admixture over J-lens readouts predicts their co-occurrence better than one persona selected per conversation and better than independent draws per position; does intervening on the inferred mixture change which concepts reach report while leaving the consumers that bypass the workspace unchanged; and if two models matched on persona distribution and mixture differ under such interventions, whose will-organization is that difference: the simulated Assistant's, the network's or the deployed system's? (no answer offered)
-- QUESTION-439: When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated? (no answer offered)
-- QUESTION-443: Does a chat model's position along a persona axis follow the latest user message in conversations with human users not chosen by domain, and does its previous position add to the prediction once the message is known, so that a sequential model of persona position predicts held-out trajectories better than both an episode-fixed persona and independent per-turn draws? (no answer offered)
-- QUESTION-446: Does an independent replication on the Omniglot one-shot task, or on a comparable held-out set of characters, confirm that a program-induction model of handwritten characters reaches human one-shot classification accuracy and produces exemplars and new characters that judges cannot tell from people's, and that removing compositionality or its learned priors makes it worse? (no answer offered)
-- QUESTION-466: In a language model trained to act on some of the reward-model preferences it read about, is the objective the trained system maintains the behaviours it was trained on or "what reward models prefer": does a goal-directed description with that objective beat a device description of the trained behaviours on held-out and newly described preferences, and does the network restore it when it is perturbed? (no answer offered)
-- QUESTION-491: In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart? (no answer offered)
-- QUESTION-492: In networks trained on relational-rule tasks under varied data diversity, does the emergence of role abstraction (a quotient of inputs by token relabelling) coincide with balanced-partition (fibration) structure among the network's units, or can either occur without the other? (no answer offered)
-- QUESTION-493: What does it take for a learning system to know something, as distinct from storing the information, believing it, or producing the right answer, and where in a system that samples, adapts at test time, uses a verifier or calls a tool does the knowing sit? (no answer offered)
-- QUESTION-494: In a percept–action loop with feedback, does the memory that minimizes dissipation retain the interventional partition of histories (the causal information bottleneck), the predictive partition, or neither, once the costs of building, maintaining, operating and revising it are counted? (no answer offered)
-- QUESTION-495: What would make a learning process optimal, when some of the most valuable consequences of learning are changes in what the learner can later learn, ask and afford, which cannot be specified in advance; and when is investing in future learnability better than improving present competence? (no answer offered)
-- QUESTION-497: When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history? (no answer offered)
-- QUESTION-502: Do networks trained with orthogonalized updates, steepest descent in the spectral norm, learn the structure of their data in a different order from networks trained by gradient descent: is the coarse-to-fine progressive differentiation that gradient descent shows on hierarchically structured data weaker, absent or reversed? (no answer offered)
-- QUESTION-510: What replaces singular learning theory's fixed-dimension asymptotics, n → ∞ with the parameter count held fixed, when width or parameter count grows in proportion to the data, and does a learning coefficient estimated in that regime still measure the singular geometry? (no answer offered)
-- QUESTION-511: Does recent work on the informativeness of small-eigenvalue subspaces during learning bear on the signature of a transition the exchange proposed, in which a previously weak direction becomes informative, a local degeneracy changes and a new distinction becomes independently decodable? (no answer offered)
-- QUESTION-514: Does the incidence order of a network's singular strata, which stratum lies in the closure of which, map onto the order in which its representations refine one another, and how far from one-to-one is the map? (no answer offered)
-- QUESTION-515: What follows if the representational manifold a deep network learns, a high-dimensional system, is modelled as an active-matter system? (no answer offered)
-- QUESTION-517: Do the effective dimensions of one system, the number of its stiff Fisher directions at a given resolution, the dimension of its predictive states, the number of its relevant renormalization-group directions and its fractal dimension, agree, and when do they come apart? (no answer offered)
-- QUESTION-518: What do decreases of the local learning coefficient during training correspond to, in the model's structure and in the singular-learning account of stages? (no answer offered)
+- QUESTION-507: Do systems near a dynamical transition, or with scale-free dynamics, have a distinctive computational capacity, or does nearness to the transition only redistribute a bounded capacity among kinds of computation, by task? (answers offered: CLAIM-809; bearing on it: CLAIM-692, CLAIM-814)
+- QUESTION-512: Can entailment cones help reason about progressive learning dynamics, the order in which a network comes to draw finer distinctions? (answers offered: CLAIM-839; bearing on it: CLAIM-800, CLAIM-816, CLAIM-827, CLAIM-838, CLAIM-860)
+- QUESTION-039: What sets the order and the moment, in training time or in examples, at which a network acquires a structure, and is acquisition one kind of event or several? (bearing on it: CLAIM-360, CLAIM-882, CLAIM-883, CLAIM-929, CLAIM-930)
+- QUESTION-051: What structure does training for one classification task leave in a network's last layers, and what does that structure cost for decisions and distributions the network was not trained on? (bearing on it: CLAIM-933)
+- QUESTION-060: When a network is trained on data from a structured system, are the variables it comes to represent fixed by its training objective or by what its architecture can represent cheaply, and since an architecture that can represent the system's coarse-graining need not learn it, when do they coincide with the system's own relevant variables? (no answer offered, no claim bearing on it)
+- QUESTION-069: Is the connectedness of trained solutions a property of the solutions, or of the path family searched, the shared history that produced them and the regime they were trained in? (bearing on it: CLAIM-263, CLAIM-524, CLAIM-633, CLAIM-992, CLAIM-993, CLAIM-994)
+- QUESTION-080: When a trained network's parameters keep moving after its loss has converged, what about the network stays fixed, and is the last-layer geometry of neural collapse among the things that do? (no answer offered, no claim bearing on it)
+- QUESTION-081: When the relative scale of a network's layers sets its learning regime under gradient flow, does that regime survive SGD, whose minibatch noise drives the relative scale toward balance, and on what timescale compared with learning? (no answer offered, no claim bearing on it)
+- QUESTION-122: Can a deep network during training have meaningful affect-like states, such as frustration of its demands, and to which unit, the network, the network–optimizer pair or the training process, would they belong? (bearing on it: CLAIM-555, CLAIM-1011, CLAIM-1030, CLAIM-1138, CLAIM-1199)
+- QUESTION-127: Beyond the common-descent verdict and a Euclidean-budgeted residual on the orbits of symmetries that are diffeomorphisms of the parameters, which diagnoses of frustration among a learner's demands survive quotienting by function-preserving symmetries, which belong only to an update geometry, and which only to a particular training organization with its optimizer? (bearing on it: CLAIM-555)
+- QUESTION-145: In trained models, do the features' dimensionality-weighted projectors sum to the identity on their span, as they do in the exact polytope and tegum configurations of uniform superposition? (no answer offered, no claim bearing on it)
+- QUESTION-150: In the Poincaré ball H^r for r > 2, does embedding a tree with worst-case distortion 1 + ε need Ω((ℓ/(εr)) log deg_max) bits per coordinate for r up to about log deg_max, and Ω(ℓ/ε) beyond, matching the code-based upper bound? (no answer offered, no claim bearing on it)
+- QUESTION-153: Do the hyperbolic Betti-curve matches in odour space and in CA1 separate a hyperbolic metric from a flat sphere or a flat multiscale code, and do they replicate on other data? (no answer offered, no claim bearing on it)
+- QUESTION-155: Does a lossy-compression bound on generalisation error give a non-trivial value for an algorithm whose output carries infinite information about its sample, such as deterministic training of a network with continuous weights? (no answer offered, no claim bearing on it)
+- QUESTION-158: Does gradient descent on a two-layer network, without a spectral initialization or a data split, recover direction k of a scale-free hierarchical multi-index target at n = Θ(a_k^(−2) d) samples and attain the optimal weighted error, and do the same thresholds hold for an input law that is not isotropic Gaussian? (no answer offered, no claim bearing on it)
+- QUESTION-159: Does an exact train-then-predict identity, of the kind proved for unnormalized linear attention and for softmax attention, hold for further sequence-layer classes such as delta-rule or mini-batch inner updates, and is there a standard attention layer whose dependence on its context admits no description as any learner's train-then-predict step? (no answer offered, no claim bearing on it)
+- QUESTION-160: Does the heat kernel of a metric tree satisfy the Hellinger Hölder and separation bounds of the multiscale hyperbolic diffusion theorem, with which Hölder exponent, and when does the diffusion operator of sampled data approximate a latent tree's heat kernel? (no answer offered, no claim bearing on it)
+- QUESTION-161: Do trained language models learn in context by implicit Bayesian inference over a latent concept: do their in-context predictions track the posterior predictive of a latent-concept mixture fitted to their pretraining data, or carry a readable posterior that concentrates as the theorems say? (no answer offered, no claim bearing on it)
+- QUESTION-162: In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it? (no answer offered, no claim bearing on it)
+- QUESTION-163: Do Blackwell-equivalent representations of trained networks carry different stitching penalties under the paper's own protocol, by more than the spread across stitching seeds and top networks, or does an independent treatment relate stitching to the comparison of experiments? (no answer offered, no claim bearing on it)
+- QUESTION-174: Outside finite alphabets, is a variable-rate covering argument, rather than a change of measure alone, what yields data-dependent PAC-Bayes bounds? (no answer offered, no claim bearing on it)
+- QUESTION-179: Is the latent-variable MDL bound of Theorem 4 in Sefidgaran et al. non-vacuous for a trained encoder, with a type-III symmetric prior that does not use the ghost data? (no answer offered, no claim bearing on it)
+- QUESTION-180: Does the rate-distortion function of an optimisation trajectory given its sample, with the coupling coefficient M bounded or estimated and the 4Lε term kept, account for the generalisation of trained networks? (no answer offered, no claim bearing on it)
+- QUESTION-217: When a learning system is said to go from coarse to fine, do the order in which its representations refine one another, the order of their relevance to a task and the order in which training acquires them admit one common chain, and under what conditions on the learning operator? (bearing on it: CLAIM-394, CLAIM-698, CLAIM-800, CLAIM-807, CLAIM-823, CLAIM-828, CLAIM-834, CLAIM-839, CLAIM-929, CLAIM-930, CLAIM-938)
+- QUESTION-236: Does fixed-feature transfer to new classes fall as penultimate class separation rises outside ImageNet-trained ResNet-50s, and does it move with within-class spread when the loss is held fixed? (no answer offered, no claim bearing on it)
+- QUESTION-274: Do two dictionaries of equal fidelity, trained on the same model with different seeds or widths, give the same validated circuit for the same prompt and behaviour, or is a feature circuit fixed only relative to the dictionary that supplies its units? (no answer offered, no claim bearing on it)
+- QUESTION-275: Can the development of a transformer's circuits in training be described as organizational regimes forming over shared, overlapping latent features, so that a model coupling feature allocation to circuit interaction, fitted to early checkpoints, predicts the effects of held-out training interventions that feature-only and circuit-only descriptions fitted to the same checkpoints miss? (bearing on it: CLAIM-543, CLAIM-555, CLAIM-698, CLAIM-900, CLAIM-966)
+- QUESTION-305: From small random weights not aligned with the data's eigenbasis, does a linear-attention layer trained on in-context regression come into alignment with that basis before or while its modes are learned, so that its learning is staged by the input spectrum without the alignment being assumed? (no answer offered, no claim bearing on it)
+- QUESTION-312: Does linear mode connectivity emerge during training rather than at initialization outside image classification and beyond MLPs: in a language model or transformer, for copies spawned from a shared state and for independent runs aligned under the architecture's symmetry group, and for standard-width convnets or ResNets after alignment? (no answer offered, no claim bearing on it)
+- QUESTION-316: Is it the difference in task, and not depth and initialisation alone, that leaves features with no counterpart in the other model and makes merging fail: at matched width, do models trained from different initialisations on disjoint tasks lose cross-model feature correlation faster with depth than models trained on the same task, with merging failing at that depth? (no answer offered, no claim bearing on it)
+- QUESTION-317: Does aligning independently trained networks over the architecture's full symmetry group remove most of the linear barrier at standard width, on ImageNet or a language corpus, with an alignment computed without data; is the barrier that remains a difference in what the endpoints compute; and does it rise with depth? (bearing on it: CLAIM-499)
+- QUESTION-318: Does layerwise linear feature connectivity hold outside image classification, in transformers and language models connected by spawning, shared pretraining or alignment, and does it carry from pairs to the many-model averages practice uses, model soups and SWA? (bearing on it: CLAIM-498)
+- QUESTION-344: Does raising or holding below threshold one relation's subject–object co-occurrences in pretraining, with the rest of the corpus unchanged, make its LRE causality cross 0.9 or fail to, and is the threshold, with its spread, recovered across more model sizes and families? (no answer offered, no claim bearing on it)
+- QUESTION-357: Outside MNIST and CIFAR-10, or under a second probe family such as a regularized nonlinear readout, do encoders constrained to preserve their input's information exactly still span a range of downstream quality that includes worse than the raw input? (no answer offered, no claim bearing on it)
+- QUESTION-360: When does a learned distinction become a concept rather than a discriminator or a habit (by being reused systematically, transferring to counterfactual cases, integrating with other capacities, or being correctable), is the transition graded or categorical, and how is a concept told apart from the organization that realizes it and from the thing it is about? (bearing on it: CLAIM-620, CLAIM-621, CLAIM-1059, CLAIM-1092)
+- QUESTION-363: When does the order in which stochastic gradient descent comes to occupy a network's organizations over training time follow the order in which they come to dominate the Bayesian posterior as the sample grows, and what fixes the correspondence where it holds: an effective temperature set by learning rate and batch size, the accessibility of regions and the barriers between them, or the time allowed to equilibrate? (bearing on it: CLAIM-555, CLAIM-802, CLAIM-823, CLAIM-828, CLAIM-834, CLAIM-1057, CLAIM-1098, CLAIM-1162)
+- QUESTION-370: Do the concepts a language model's workspace makes reportable across an Assistant episode share an episode-level mixture, so that an LDA-style admixture over J-lens readouts predicts their co-occurrence better than one persona selected per conversation and better than independent draws per position; does intervening on the inferred mixture change which concepts reach report while leaving the consumers that bypass the workspace unchanged; and if two models matched on persona distribution and mixture differ under such interventions, whose will-organization is that difference: the simulated Assistant's, the network's or the deployed system's? (bearing on it: CLAIM-536, CLAIM-543)
+- QUESTION-439: When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated? (bearing on it: CLAIM-620, CLAIM-621, CLAIM-622, CLAIM-1275)
+- QUESTION-443: Does a chat model's position along a persona axis follow the latest user message in conversations with human users not chosen by domain, and does its previous position add to the prediction once the message is known, so that a sequential model of persona position predicts held-out trajectories better than both an episode-fixed persona and independent per-turn draws? (no answer offered, no claim bearing on it)
+- QUESTION-446: Does an independent replication on the Omniglot one-shot task, or on a comparable held-out set of characters, confirm that a program-induction model of handwritten characters reaches human one-shot classification accuracy and produces exemplars and new characters that judges cannot tell from people's, and that removing compositionality or its learned priors makes it worse? (no answer offered, no claim bearing on it)
+- QUESTION-466: In a language model trained to act on some of the reward-model preferences it read about, is the objective the trained system maintains the behaviours it was trained on or "what reward models prefer": does a goal-directed description with that objective beat a device description of the trained behaviours on held-out and newly described preferences, and does the network restore it when it is perturbed? (no answer offered, no claim bearing on it)
+- QUESTION-491: In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart? (bearing on it: CLAIM-932)
+- QUESTION-492: In networks trained on relational-rule tasks under varied data diversity, does the emergence of role abstraction (a quotient of inputs by token relabelling) coincide with balanced-partition (fibration) structure among the network's units, or can either occur without the other? (bearing on it: CLAIM-759)
+- QUESTION-493: What does it take for a learning system to know something, as distinct from storing the information, believing it, or producing the right answer, and where in a system that samples, adapts at test time, uses a verifier or calls a tool does the knowing sit? (bearing on it: CLAIM-1028, CLAIM-1059, CLAIM-1086, CLAIM-1092, CLAIM-1100, CLAIM-1109, CLAIM-1142, CLAIM-1372, CLAIM-1406, CLAIM-1428, CLAIM-1457)
+- QUESTION-494: In a percept–action loop with feedback, does the memory that minimizes dissipation retain the interventional partition of histories (the causal information bottleneck), the predictive partition, or neither, once the costs of building, maintaining, operating and revising it are counted? (bearing on it: CLAIM-1071, CLAIM-1116, CLAIM-1123, CLAIM-1124, CLAIM-1189)
+- QUESTION-495: What would make a learning process optimal, when some of the most valuable consequences of learning are changes in what the learner can later learn, ask and afford, which cannot be specified in advance; and when is investing in future learnability better than improving present competence? (bearing on it: CLAIM-754, CLAIM-756, CLAIM-757, CLAIM-758, CLAIM-1013, CLAIM-1036, CLAIM-1043, CLAIM-1089, CLAIM-1130, CLAIM-1197)
+- QUESTION-497: When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history? (bearing on it: CLAIM-765)
+- QUESTION-502: Do networks trained with orthogonalized updates, steepest descent in the spectral norm, learn the structure of their data in a different order from networks trained by gradient descent: is the coarse-to-fine progressive differentiation that gradient descent shows on hierarchically structured data weaker, absent or reversed? (no answer offered, no claim bearing on it)
+- QUESTION-510: What replaces singular learning theory's fixed-dimension asymptotics, n → ∞ with the parameter count held fixed, when width or parameter count grows in proportion to the data, and does a learning coefficient estimated in that regime still measure the singular geometry? (no answer offered, no claim bearing on it)
+- QUESTION-511: Does recent work on the informativeness of small-eigenvalue subspaces during learning bear on the signature of a transition the exchange proposed, in which a previously weak direction becomes informative, a local degeneracy changes and a new distinction becomes independently decodable? (bearing on it: CLAIM-807, CLAIM-812, CLAIM-828, CLAIM-835, CLAIM-837)
+- QUESTION-514: Does the incidence order of a network's singular strata, which stratum lies in the closure of which, map onto the order in which its representations refine one another, and how far from one-to-one is the map? (bearing on it: CLAIM-808, CLAIM-823, CLAIM-828, CLAIM-834)
+- QUESTION-515: What follows if the representational manifold a deep network learns, a high-dimensional system, is modelled as an active-matter system? (bearing on it: CLAIM-797, CLAIM-798, CLAIM-799, CLAIM-804, CLAIM-818, CLAIM-822, CLAIM-827, CLAIM-838, CLAIM-842, CLAIM-847, CLAIM-848)
+- QUESTION-517: Do the effective dimensions of one system, the number of its stiff Fisher directions at a given resolution, the dimension of its predictive states, the number of its relevant renormalization-group directions and its fractal dimension, agree, and when do they come apart? (bearing on it: CLAIM-825, CLAIM-849, CLAIM-861, CLAIM-1174)
+- QUESTION-518: What do decreases of the local learning coefficient during training correspond to, in the model's structure and in the singular-learning account of stages? (bearing on it: CLAIM-823)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-135 (12), Proposed: hyperribbon
+- CASE-399 (26), Proposed: The reappointed chief executive
+- CASE-416 (26), Proposed: The watermark-reading classifier
+- CLAIM-1086 (23), Proposed, interpretive: Grounding as reliability under interventions
+- CLAIM-1406 (22), Proposed, interpretive: A shortcut is the earliest-learnable correlate that is reliable over the training family
+- TERM-131 (18), Proposed: learning
+- CLAIM-1381 (16), Proposed, interpretive: Search engine optimization is a population breaking the correlates a ranking reads
+- TERM-135 (15), Proposed: hyperribbon
+- CLAIM-1387 (13), Proposed, empirical: Sycophancy is imitated in pretraining and selected for in post-training
+- TERM-136 (12), Proposed: dimension (of a representation)
+- CLAIM-1446 (11), Proposed, interpretive: Sycophancy is optimization of the feelings by which raters approve
+- CASE-357 (10), Proposed: Trigger residue after suppressive fine-tuning
+- CLAIM-1397 (9), Proposed, interpretive: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge
+- CLAIM-697 (8), Proposed, demonstrated: Resource-bound success; coverage is not delivery
+- CLAIM-758 (8), Proposed, interpretive: Overconsolidation, a generalization of overfitting
+- DISTINCTION-001 (8), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
 - CLAIM-761 (7), Active, interpretive: Stabilized constraints as stored work
-- TERM-131 (7), Proposed: learning
-- TERM-136 (7), Proposed: dimension (of a representation)
-- CLAIM-1381 (6), Proposed, interpretive: Search engine optimization is a population breaking the correlates a ranking reads
-- CLAIM-1393 (6), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
-- CLAIM-1406 (6), Proposed, interpretive: A shortcut is the earliest-learnable correlate that is reliable over the training family
+- CLAIM-1393 (7), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
+- CLAIM-811 (6), Proposed, demonstrated: Relaxation rate not fixed by learning coefficient
+- TERM-098 (6), Proposed: concept
 - TERM-140 (6), Proposed: sloppy
-- CLAIM-697 (5), Proposed, demonstrated: Resource-bound success; coverage is not delivery
 - TERM-185 (5), Proposed: potential consequentiality
-- CLAIM-1397 (4), Proposed, interpretive: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge
-- TERM-098 (4), Proposed: concept
+- CASE-404 (5), Proposed: Crossed intervention on a small network
+- CASE-301 (4), Proposed: Two-class Gaussian mixture, hidden direction
 - CASE-302 (4), Proposed: Two mechanisms that merge
 - CASE-391 (4), Proposed: Thermodynamics of prediction reproduced
-- CASE-416 (4), Proposed: The watermark-reading classifier
+- CASE-407 (4), Proposed: Function-preserving rescaling before fine-tuning
+- CLAIM-290 (3), Active, demonstrated: Kernel realizations are unique up to unitary
 - CLAIM-754 (3), Proposed, interpretive: Three separately moving learner frontiers
+- CLAIM-797 (3), Proposed, demonstrated: High-dimensional geometry is a null baseline
 - CLAIM-799 (3), Proposed, demonstrated: Separation, decodability, detectability differ
-- CLAIM-811 (3), Proposed, demonstrated: Relaxation rate not fixed by learning coefficient
+- CLAIM-800 (3), Proposed, demonstrated: Cone occupancy is not a measure of learning
 - CLAIM-1043 (3), Proposed, demonstrated: Rescaling changes what fine-tuning learns
 - CLAIM-1438 (3), Proposed, interpretive: Sycophancy is reflexive control of the evaluator, and reward tampering is its limit
-- CLAIM-1446 (3), Proposed, interpretive: Sycophancy is optimization of the feelings by which raters approve
 - TERM-143 (3), Proposed: bulk
 - TERM-195 (3), Proposed: taste (consummatory orderings)
 - CASE-295 (3), Proposed: A stipulated two-step acquisition
+- CASE-385 (3), Proposed: Permutation-aligned MLPs and loss barriers
 - CASE-398 (3), Proposed: Logit subspaces in GPT-2 small and Pythia-70m
-- CASE-399 (3), Proposed: The reappointed chief executive
 - CASE-402 (3), Active: SGD vs the 6-gon in the toy superposition model
 - CASE-409 (3), Proposed: Memorized table versus found x²
-- DISTINCTION-001 (3), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
 
-Promotion candidates (Proposed, 5 or more rest on it): TERM-135, TERM-131, TERM-136, CLAIM-1381, CLAIM-1393, CLAIM-1406, TERM-140, CLAIM-697, TERM-185.
+Promotion candidates (Proposed, 5 or more rest on it): CASE-399, CASE-416, CLAIM-1086, CLAIM-1406, TERM-131, CLAIM-1381, TERM-135, CLAIM-1387, TERM-136, CLAIM-1446, CASE-357, CLAIM-1397, CLAIM-697, CLAIM-758, DISTINCTION-001, CLAIM-1393, CLAIM-811, TERM-098, TERM-140, TERM-185, CASE-404.
 
 ## Derived but not yet adopted
 
 Proposed members whose warrant is demonstrated.
 
-- CLAIM-697 (5 rest on it): Resource-bound success; coverage is not delivery
+- CLAIM-697 (8 rest on it): Resource-bound success; coverage is not delivery
+- CLAIM-811 (6 rest on it): Relaxation rate not fixed by learning coefficient
+- CLAIM-797 (3 rest on it): High-dimensional geometry is a null baseline
 - CLAIM-799 (3 rest on it): Separation, decodability, detectability differ
-- CLAIM-811 (3 rest on it): Relaxation rate not fixed by learning coefficient
+- CLAIM-800 (3 rest on it): Cone occupancy is not a measure of learning
 - CLAIM-1043 (3 rest on it): Rescaling changes what fine-tuning learns
 - CLAIM-807 (2 rest on it): Newly active feature is quiet but consequential
 - CLAIM-813 (2 rest on it): Sloppiness is not singularity
 - CLAIM-838 (2 rest on it): Directional bias acts at three scales
-- CLAIM-797 (1 rest on it): High-dimensional geometry is a null baseline
-- CLAIM-800 (1 rest on it): Cone occupancy is not a measure of learning
+- CLAIM-847 (2 rest on it): Concentration set by participation ratio
 - CLAIM-812 (1 rest on it): Sloppiness and strata meet twice, part once
 - CLAIM-818 (1 rest on it): Shared-kernel coupling does not make flow active
 - CLAIM-825 (1 rest on it): Effective dimension grows with the data
 - CLAIM-843 (1 rest on it): Power-law relaxation of factored modes
-- CLAIM-847 (1 rest on it): Concentration set by participation ratio
 - CLAIM-848 (1 rest on it): Participation ratio misses intrinsic dimension
 - CLAIM-853 (1 rest on it): Inverse covariance moves energy to the tail
 - CLAIM-860 (1 rest on it): Lorentz cones force norm growth
@@ -532,8 +543,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CLAIM
 
 - CLAIM-761, Active (interpretive, thesis), 7 rest on it: Stabilized constraints as stored work (also: realizability)
+- CLAIM-290, Active (demonstrated, thesis), 3 rest on it: Kernel realizations are unique up to unitary [grounds LIT-259, LIT-250] (also: formal-apparatus)
 - CLAIM-1096, Active (demonstrated, thesis), 2 rest on it: Graded predicates against concept lattices (also: formal-apparatus)
-- CLAIM-290, Active (demonstrated, thesis), 1 rest on it: Kernel realizations are unique up to unitary [grounds LIT-259, LIT-250] (also: formal-apparatus)
 - CLAIM-291, Active (demonstrated, thesis), 1 rest on it: Adjoint kernel is the conjugate transpose [grounds LIT-230] (also: formal-apparatus)
 - CLAIM-366, Active (demonstrated, thesis), 1 rest on it: Shared descent survives reparameterization [grounds THEORY-082; answers QUESTION-286; complements CLAIM-263, CLAIM-555] (also: formal-apparatus)
 - CLAIM-387, Active (demonstrated, thesis), 1 rest on it: Deterministic IB optima need not nest [grounds LIT-1238; answers QUESTION-244] (also: formal-apparatus)
@@ -553,38 +564,38 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1057, Active (empirical, thesis), 0 rest on it: SGD does not reach the 5 → 6 transition [grounds CASE-402, THEORY-1275; bears_on QUESTION-363; complements CLAIM-1098]
 - CLAIM-1098, Active (demonstrated, thesis), 0 rest on it: Silenced features get exactly zero gradient [grounds CASE-402; bears_on QUESTION-363; complements CLAIM-1057]
 - CLAIM-1162, Active (empirical, thesis), 0 rest on it: Sampled posterior misses predicted critical sizes [grounds CASE-402, THEORY-1275; bears_on QUESTION-363]
-- CLAIM-1381, Proposed (interpretive, thesis), 6 rest on it: Search engine optimization is a population breaking the correlates a ranking reads [rests_on CLAIM-1406; grounds THEORY-861, THEORY-839; answers QUESTION-549]
-- CLAIM-1393, Proposed (interpretive, thesis), 6 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on CLAIM-1446, CLAIM-1406, CLAIM-1397; uses DISTINCTION-001] (also: gamed-evaluators, dependence-and-domination, pragmatic-transport)
-- CLAIM-1406, Proposed (interpretive, thesis), 6 rest on it: A shortcut is the earliest-learnable correlate that is reliable over the training family [rests_on CLAIM-1086; grounds THEORY-279, THEORY-759, THEORY-794, CASE-416; bears_on QUESTION-493]
-- CLAIM-697, Proposed (demonstrated, thesis), 5 rest on it: Resource-bound success; coverage is not delivery [grounds CASE-357] (also: realizability)
-- CLAIM-1397, Proposed (interpretive, thesis), 4 rest on it: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge [rests_on CLAIM-1381, CLAIM-1086; answers QUESTION-549] (also: organizational-normativity)
+- CLAIM-1086, Proposed (interpretive, thesis), 23 rest on it: Grounding as reliability under interventions [grounds CASE-416, CASE-399; bears_on QUESTION-493]
+- CLAIM-1406, Proposed (interpretive, thesis), 22 rest on it: A shortcut is the earliest-learnable correlate that is reliable over the training family [rests_on CLAIM-1086; grounds THEORY-279, THEORY-759, THEORY-794, CASE-416; bears_on QUESTION-493]
+- CLAIM-1381, Proposed (interpretive, thesis), 16 rest on it: Search engine optimization is a population breaking the correlates a ranking reads [rests_on CLAIM-1406; grounds THEORY-861, THEORY-839; answers QUESTION-549]
+- CLAIM-1387, Proposed (empirical, thesis), 13 rest on it: Sycophancy is imitated in pretraining and selected for in post-training [grounds THEORY-1240, THEORY-258; answers QUESTION-550]
+- CLAIM-1446, Proposed (interpretive, thesis), 11 rest on it: Sycophancy is optimization of the feelings by which raters approve [rests_on CLAIM-1387; answers QUESTION-550] (also: pragmatic-transport)
+- CLAIM-1397, Proposed (interpretive, thesis), 9 rest on it: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge [rests_on CLAIM-1381, CLAIM-1086; answers QUESTION-549] (also: organizational-normativity)
+- CLAIM-697, Proposed (demonstrated, thesis), 8 rest on it: Resource-bound success; coverage is not delivery [grounds CASE-357] (also: realizability)
+- CLAIM-758, Proposed (interpretive, thesis), 8 rest on it: Overconsolidation, a generalization of overfitting [uses TERM-131; bears_on QUESTION-495; complements CLAIM-695, CLAIM-754] (also: readiness)
+- CLAIM-1393, Proposed (interpretive, thesis), 7 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on CLAIM-1446, CLAIM-1406, CLAIM-1397; uses DISTINCTION-001] (also: gamed-evaluators, dependence-and-domination, pragmatic-transport)
+- CLAIM-811, Proposed (demonstrated, thesis), 6 rest on it: Relaxation rate not fixed by learning coefficient [grounds THEORY-087, THEORY-1253, THEORY-740] (also: formal-apparatus)
 - CLAIM-754, Proposed (interpretive, thesis), 3 rest on it: Three separately moving learner frontiers [rests_on CLAIM-697; uses TERM-131; bears_on QUESTION-495; complements CLAIM-758] (also: realizability)
+- CLAIM-797, Proposed (demonstrated, thesis), 3 rest on it: High-dimensional geometry is a null baseline [grounds THEORY-366, THEORY-369; uses TERM-136; bears_on QUESTION-515]
 - CLAIM-799, Proposed (demonstrated, thesis), 3 rest on it: Separation, decodability, detectability differ [grounds CASE-301, THEORY-2186, THEORY-2170, THEORY-2171, THEORY-2149, THEORY-2153; bears_on QUESTION-515]
-- CLAIM-811, Proposed (demonstrated, thesis), 3 rest on it: Relaxation rate not fixed by learning coefficient [grounds THEORY-087, THEORY-1253, THEORY-740] (also: formal-apparatus)
+- CLAIM-800, Proposed (demonstrated, thesis), 3 rest on it: Cone occupancy is not a measure of learning [grounds THEORY-2185, THEORY-846; bears_on QUESTION-512, QUESTION-217]
 - CLAIM-1043, Proposed (demonstrated, thesis), 3 rest on it: Rescaling changes what fine-tuning learns [grounds THEORY-2305, CASE-407; bears_on QUESTION-495]
 - CLAIM-1438, Proposed (interpretive, thesis), 3 rest on it: Sycophancy is reflexive control of the evaluator, and reward tampering is its limit [rests_on CLAIM-1446; answers QUESTION-550] (also: dependence-and-domination)
-- CLAIM-1446, Proposed (interpretive, thesis), 3 rest on it: Sycophancy is optimization of the feelings by which raters approve [rests_on CLAIM-1387; answers QUESTION-550] (also: pragmatic-transport)
-- CLAIM-758, Proposed (interpretive, thesis), 2 rest on it: Overconsolidation, a generalization of overfitting [uses TERM-131; bears_on QUESTION-495; complements CLAIM-695, CLAIM-754] (also: readiness)
 - CLAIM-807, Proposed (demonstrated, thesis), 2 rest on it: Newly active feature is quiet but consequential [rests_on CLAIM-811; grounds THEORY-180, THEORY-740, THEORY-087; bears_on QUESTION-511, QUESTION-217]
 - CLAIM-813, Proposed (demonstrated, thesis), 2 rest on it: Sloppiness is not singularity [grounds THEORY-087, THEORY-082, THEORY-774, CASE-302, THEORY-2156, THEORY-2155; uses TERM-135] (also: formal-apparatus)
 - CLAIM-821, Proposed (interpretive, thesis), 2 rest on it: No certification without a null [rests_on CLAIM-797, CLAIM-800] (also: learning-and-inquiry)
 - CLAIM-838, Proposed (demonstrated, thesis), 2 rest on it: Directional bias acts at three scales [grounds THEORY-189; uses TERM-136; bears_on QUESTION-515, QUESTION-512] (also: formal-apparatus)
+- CLAIM-847, Proposed (demonstrated, thesis), 2 rest on it: Concentration set by participation ratio [grounds THEORY-2174; uses TERM-136; bears_on QUESTION-515] (also: formal-apparatus)
 - CLAIM-993, Proposed (empirical, thesis), 2 rest on it: Barrier set by width, group and path family [grounds CASE-385; bears_on QUESTION-069]
 - CLAIM-1030, Proposed (empirical, thesis), 2 rest on it: Both crossed interventions move relearning [grounds CASE-404; bears_on QUESTION-122] (also: distributed-agency)
-- CLAIM-1086, Proposed (interpretive, thesis), 2 rest on it: Grounding as reliability under interventions [grounds CASE-416, CASE-399; bears_on QUESTION-493]
-- CLAIM-1387, Proposed (empirical, thesis), 2 rest on it: Sycophancy is imitated in pretraining and selected for in post-training [grounds THEORY-1240, THEORY-258; answers QUESTION-550]
 - CLAIM-263, Proposed (interpretive, thesis), 1 rest on it: Barrier after alignment marks another mechanism [grounds THEORY-111, THEORY-112, THEORY-113, THEORY-115, THEORY-116; bears_on QUESTION-069; complements CLAIM-366]
 - CLAIM-695, Proposed (empirical, thesis), 1 rest on it: RLVR can sharpen without expanding [rests_on CLAIM-697; grounds THEORY-1880, THEORY-1899, THEORY-1896] (also: realizability)
 - CLAIM-762, Proposed (interpretive, thesis), 1 rest on it: Collapsed equivalences become new distinctions [uses TERM-098] (also: formal-apparatus)
 - CLAIM-767, Proposed (interpretive, thesis), 1 rest on it: Residual depth is a restatement chain [grounds THEORY-2041, THEORY-2134, THEORY-2146] (also: nucleating-argument)
-- CLAIM-797, Proposed (demonstrated, thesis), 1 rest on it: High-dimensional geometry is a null baseline [grounds THEORY-366, THEORY-369; uses TERM-136; bears_on QUESTION-515]
-- CLAIM-800, Proposed (demonstrated, thesis), 1 rest on it: Cone occupancy is not a measure of learning [grounds THEORY-2185, THEORY-846; bears_on QUESTION-512, QUESTION-217]
 - CLAIM-812, Proposed (demonstrated, thesis), 1 rest on it: Sloppiness and strata meet twice, part once [rests_on CLAIM-813; grounds THEORY-1253, THEORY-087, CASE-302; bears_on QUESTION-511; complements CLAIM-825] (also: formal-apparatus)
 - CLAIM-818, Proposed (demonstrated, thesis), 1 rest on it: Shared-kernel coupling does not make flow active [grounds THEORY-209, THEORY-779; bears_on QUESTION-515; complements CLAIM-798] (also: formal-apparatus)
 - CLAIM-820, Proposed (interpretive, thesis), 1 rest on it: Parameter and behavioural complexity come apart [grounds THEORY-774, THEORY-777, THEORY-742, THEORY-2165, THEORY-2154, THEORY-2167, LIT-1299; uses TERM-135] (also: formal-apparatus)
 - CLAIM-825, Proposed (demonstrated, thesis), 1 rest on it: Effective dimension grows with the data [grounds THEORY-774, THEORY-777; uses TERM-135; bears_on QUESTION-517] (also: formal-apparatus)
 - CLAIM-843, Proposed (demonstrated, thesis), 1 rest on it: Power-law relaxation of factored modes [rests_on CLAIM-811]
-- CLAIM-847, Proposed (demonstrated, thesis), 1 rest on it: Concentration set by participation ratio [grounds THEORY-2174; uses TERM-136; bears_on QUESTION-515] (also: formal-apparatus)
 - CLAIM-848, Proposed (demonstrated, thesis), 1 rest on it: Participation ratio misses intrinsic dimension [rests_on CLAIM-847; grounds THEORY-2174; uses TERM-136; bears_on QUESTION-515]
 - CLAIM-853, Proposed (demonstrated, thesis), 1 rest on it: Inverse covariance moves energy to the tail
 - CLAIM-860, Proposed (demonstrated, thesis), 1 rest on it: Lorentz cones force norm growth [grounds THEORY-189, THEORY-2190; bears_on QUESTION-512]
@@ -770,12 +781,12 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-135, Proposed, 12 rest on it: hyperribbon [draws_on THEORY-2155, THEORY-2156, THEORY-2154, THEORY-774, THEORY-777, THEORY-742, THEORY-2166, THEORY-2167] (also: formal-apparatus)
-- TERM-131, Proposed, 7 rest on it: learning (also: realizability)
-- TERM-136, Proposed, 7 rest on it: dimension (of a representation) [draws_on THEORY-1272, THEORY-301, THEORY-2189, THEORY-2194] (also: formal-apparatus)
+- TERM-131, Proposed, 18 rest on it: learning (also: realizability)
+- TERM-135, Proposed, 15 rest on it: hyperribbon [draws_on THEORY-2155, THEORY-2156, THEORY-2154, THEORY-774, THEORY-777, THEORY-742, THEORY-2166, THEORY-2167] (also: formal-apparatus)
+- TERM-136, Proposed, 12 rest on it: dimension (of a representation) [draws_on THEORY-1272, THEORY-301, THEORY-2189, THEORY-2194] (also: formal-apparatus)
+- TERM-098, Proposed, 6 rest on it: concept [draws_on THEORY-965, THEORY-1746]
 - TERM-140, Proposed, 6 rest on it: sloppy [draws_on THEORY-2155, THEORY-2154, THEORY-2156, THEORY-774, THEORY-777, THEORY-742, THEORY-2165, THEORY-2163, THEORY-2167] (also: formal-apparatus)
 - TERM-185, Proposed, 5 rest on it: potential consequentiality (also: realizability, governing-possibility)
-- TERM-098, Proposed, 4 rest on it: concept [draws_on THEORY-965, THEORY-1746]
 - TERM-143, Proposed, 3 rest on it: bulk (also: formal-apparatus)
 - TERM-195, Proposed, 3 rest on it: taste (consummatory orderings) [refines TERM-194] (also: organizational-affect)
 - TERM-137, Proposed, 2 rest on it: weak direction [draws_on THEORY-087, THEORY-420, THEORY-186, THEORY-2161] (also: formal-apparatus)
@@ -788,23 +799,24 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-402, Active, 3 rest on it: SGD vs the 6-gon in the toy superposition model [bears_on QUESTION-363; draws_on THEORY-1353]
 - CASE-113, Active, 1 rest on it: A deep network under conventional training [draws_on THEORY-253]
 - CASE-197, Active, 1 rest on it: Toy model of superposition, six features [illustrates CLAIM-555; draws_on THEORY-1275]
+- CASE-399, Proposed, 26 rest on it: The reappointed chief executive [bears_on QUESTION-493; draws_on THEORY-1737]
+- CASE-416, Proposed, 26 rest on it: The watermark-reading classifier [bears_on QUESTION-493]
+- CASE-357, Proposed, 10 rest on it: Trigger residue after suppressive fine-tuning [bears_on QUESTION-275; draws_on THEORY-1900, THEORY-1902] (also: realizability, distributed-agency)
+- CASE-404, Proposed, 5 rest on it: Crossed intervention on a small network [bears_on QUESTION-122; illustrates CLAIM-1030, CLAIM-1011; draws_on THEORY-253] (also: distributed-agency)
+- CASE-301, Proposed, 4 rest on it: Two-class Gaussian mixture, hidden direction [bears_on QUESTION-515; illustrates CLAIM-799; draws_on THEORY-2152, THEORY-2153]
 - CASE-302, Proposed, 4 rest on it: Two mechanisms that merge [draws_on THEORY-087, THEORY-1253, THEORY-2155] (also: formal-apparatus)
 - CASE-391, Proposed, 4 rest on it: Thermodynamics of prediction reproduced [bears_on QUESTION-494; draws_on THEORY-026, THEORY-1125] (also: formal-apparatus)
-- CASE-416, Proposed, 4 rest on it: The watermark-reading classifier [bears_on QUESTION-493]
+- CASE-407, Proposed, 4 rest on it: Function-preserving rescaling before fine-tuning [bears_on QUESTION-495; illustrates CLAIM-1013; draws_on THEORY-2305]
 - CASE-295, Proposed, 3 rest on it: A stipulated two-step acquisition [bears_on QUESTION-495] (also: realizability)
+- CASE-385, Proposed, 3 rest on it: Permutation-aligned MLPs and loss barriers [bears_on QUESTION-069; draws_on THEORY-112, THEORY-116, THEORY-111, THEORY-108, THEORY-109, THEORY-113] (also: pragmatic-transport)
 - CASE-398, Proposed, 3 rest on it: Logit subspaces in GPT-2 small and Pythia-70m [bears_on QUESTION-149; draws_on THEORY-234] (also: pragmatic-transport)
-- CASE-399, Proposed, 3 rest on it: The reappointed chief executive [bears_on QUESTION-493; draws_on THEORY-1737]
 - CASE-409, Proposed, 3 rest on it: Memorized table versus found x² [bears_on QUESTION-493, QUESTION-360; draws_on THEORY-438]
-- CASE-301, Proposed, 2 rest on it: Two-class Gaussian mixture, hidden direction [bears_on QUESTION-515; illustrates CLAIM-799; draws_on THEORY-2152, THEORY-2153]
 - CASE-351, Proposed, 2 rest on it: Acquisition order on a known tree [bears_on QUESTION-217, QUESTION-039; draws_on THEORY-186, THEORY-086, THEORY-187]
-- CASE-357, Proposed, 2 rest on it: Trigger residue after suppressive fine-tuning [bears_on QUESTION-275; draws_on THEORY-1900, THEORY-1902] (also: realizability, distributed-agency)
 - CASE-371, Proposed, 2 rest on it: Toy transformer forgetting study [bears_on QUESTION-275; draws_on THEORY-281, THEORY-1888, THEORY-1870] (also: realizability, pragmatic-transport)
 - CASE-378, Proposed, 2 rest on it: Blind irreducible recovery on S3 and S4 [bears_on QUESTION-058]
 - CASE-394, Proposed, 2 rest on it: Right function, noisy multiplier [bears_on QUESTION-493, QUESTION-360; draws_on THEORY-438]
 - CASE-400, Proposed, 2 rest on it: Correct once in two hundred samples [bears_on QUESTION-493; draws_on THEORY-1894]
 - CASE-403, Proposed, 2 rest on it: Frozen circuit computing x² [bears_on QUESTION-493, QUESTION-360; draws_on THEORY-438]
-- CASE-404, Proposed, 2 rest on it: Crossed intervention on a small network [bears_on QUESTION-122; illustrates CLAIM-1030, CLAIM-1011; draws_on THEORY-253] (also: distributed-agency)
-- CASE-407, Proposed, 2 rest on it: Function-preserving rescaling before fine-tuning [bears_on QUESTION-495; illustrates CLAIM-1013; draws_on THEORY-2305]
 - CASE-408, Proposed, 2 rest on it: Probe-decodable fact the model contradicts [bears_on QUESTION-493; draws_on THEORY-1024]
 - CASE-413, Proposed, 2 rest on it: Fact accessible under one cue only [bears_on QUESTION-493]
 - CASE-414, Proposed, 2 rest on it: Weak generator paired with a verifier [bears_on QUESTION-493; draws_on THEORY-1894] (also: distributed-agency)
@@ -814,7 +826,6 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-352, Proposed, 1 rest on it: Class-separation growth without re-whitening [bears_on QUESTION-051, QUESTION-181; draws_on THEORY-278]
 - CASE-354, Proposed, 1 rest on it: Walls in Z2-symmetric lattices [bears_on QUESTION-491; draws_on THEORY-2003, THEORY-2028, THEORY-702, THEORY-1002] (also: distributed-agency)
 - CASE-358, Proposed, 1 rest on it: Commutator bound on level-wise acquisition [bears_on QUESTION-217; draws_on THEORY-086]
-- CASE-385, Proposed, 1 rest on it: Permutation-aligned MLPs and loss barriers [bears_on QUESTION-069; draws_on THEORY-112, THEORY-116, THEORY-111, THEORY-108, THEORY-109, THEORY-113] (also: pragmatic-transport)
 - CASE-193, Proposed, 0 rest on it: Four model classes on a two-context task
 - CASE-226, Proposed, 0 rest on it: Two communities shown a conflated category (also: pragmatic-transport)
 - CASE-271, Proposed, 0 rest on it: Reconstruction channels in associative memory [bears_on QUESTION-274; draws_on THEORY-1876, THEORY-1871, THEORY-1877] (also: formal-apparatus)
@@ -880,7 +891,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### DISTINCTION
 
-- DISTINCTION-001, Proposed, 3 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside [between CLAIM-1446] (also: gamed-evaluators, dependence-and-domination, pragmatic-transport)
+- DISTINCTION-001, Proposed, 8 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside [between CLAIM-1446] (also: gamed-evaluators, dependence-and-domination, pragmatic-transport)
 - DISTINCTION-002, Proposed, 0 rest on it: A shortcut fails its objective off the family; a proxy optimum satisfies it [rests_on CLAIM-1428; bears_on QUESTION-493, QUESTION-550; between TERM-184] (also: organizational-normativity)
 
 ### LEAD

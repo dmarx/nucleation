@@ -18,54 +18,62 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it? (answers offered: CLAIM-737)
-- QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (answers offered: CLAIM-739)
-- QUESTION-551: Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose? (answers offered: CLAIM-1364)
-- QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? (no answer offered)
-- QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? (no answer offered)
-- QUESTION-463: What makes the terms on which an organization's sustaining activities are organized unjust, so that an organization reproducing them exploits the participants it depends on and does not only subordinate them? (no answer offered)
-- QUESTION-464: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted? (no answer offered)
-- QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? (no answer offered)
-- QUESTION-472: Can a party's ability to activate another's genuine moral obligations constitute control over the terms of that other's dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone's conscientiousness? (no answer offered)
-- QUESTION-477: Is there a resource theory of moral commitments, in the formal sense: what are the free transformations among parties who hold commitments, which quantities are monotone under them, and is the leverage one party gains from another's commitment a conversion that is free for the one and costly for the other? (no answer offered)
-- QUESTION-479: May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which? (no answer offered)
-- QUESTION-481: Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? (no answer offered)
-- QUESTION-482: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? (no answer offered)
-- QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (no answer offered)
-- QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (no answer offered)
-- QUESTION-487: What lets those who act for an organization hold the principals who direct them accountable for the conditions under which they are required to act, and does any principal–agent account carry accountability in that reverse direction? (no answer offered)
-- QUESTION-526: What standard makes the loss of a pathway to alternatives justified by the benefits of consolidation, so that destructive lock-in can be told from productive specialization? (no answer offered)
-- QUESTION-527: How is a capability identified apart from the organizations that now hold it, so that conserving the capability can be told from conserving its occupant? (no answer offered)
-- QUESTION-531: Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them? (no answer offered)
-- QUESTION-532: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground? (no answer offered)
-- QUESTION-536: What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced? (no answer offered)
-- QUESTION-537: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can? (no answer offered)
-- QUESTION-538: When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations? (no answer offered)
-- QUESTION-557: When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? (no answer offered)
+- QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it? (answers offered: CLAIM-737; bearing on it: CLAIM-716, CLAIM-721, CLAIM-734, CLAIM-950)
+- QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (answers offered: CLAIM-739; bearing on it: CLAIM-687, CLAIM-727, CLAIM-732, CLAIM-749)
+- QUESTION-551: Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose? (answers offered: CLAIM-1364; bearing on it: CLAIM-1377, CLAIM-1449, CLAIM-1456)
+- QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? (bearing on it: CLAIM-671, CLAIM-690, CLAIM-876, CLAIM-877, CLAIM-959, CLAIM-960, CLAIM-1548)
+- QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? (bearing on it: CLAIM-669, CLAIM-670, CLAIM-682, CLAIM-686, CLAIM-690, CLAIM-702, CLAIM-707, CLAIM-713, CLAIM-1548)
+- QUESTION-463: What makes the terms on which an organization's sustaining activities are organized unjust, so that an organization reproducing them exploits the participants it depends on and does not only subordinate them? (no answer offered, no claim bearing on it)
+- QUESTION-464: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted? (no answer offered, no claim bearing on it)
+- QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? (bearing on it: CLAIM-690, CLAIM-707, CLAIM-713, CLAIM-718, CLAIM-1209, CLAIM-1219, CLAIM-1244, CLAIM-1309, CLAIM-1317)
+- QUESTION-472: Can a party's ability to activate another's genuine moral obligations constitute control over the terms of that other's dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone's conscientiousness? (bearing on it: CLAIM-703, CLAIM-713, CLAIM-1212, CLAIM-1244, CLAIM-1265)
+- QUESTION-477: Is there a resource theory of moral commitments, in the formal sense: what are the free transformations among parties who hold commitments, which quantities are monotone under them, and is the leverage one party gains from another's commitment a conversion that is free for the one and costly for the other? (no answer offered, no claim bearing on it)
+- QUESTION-479: May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which? (bearing on it: CLAIM-724, CLAIM-727, CLAIM-736, CLAIM-748)
+- QUESTION-481: Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? (bearing on it: CLAIM-720, CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912)
+- QUESTION-482: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? (bearing on it: CLAIM-727)
+- QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (bearing on it: CLAIM-725, CLAIM-737, CLAIM-746)
+- QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (bearing on it: CLAIM-720, CLAIM-741)
+- QUESTION-487: What lets those who act for an organization hold the principals who direct them accountable for the conditions under which they are required to act, and does any principal–agent account carry accountability in that reverse direction? (bearing on it: CLAIM-707)
+- QUESTION-526: What standard makes the loss of a pathway to alternatives justified by the benefits of consolidation, so that destructive lock-in can be told from productive specialization? (no answer offered, no claim bearing on it)
+- QUESTION-527: How is a capability identified apart from the organizations that now hold it, so that conserving the capability can be told from conserving its occupant? (no answer offered, no claim bearing on it)
+- QUESTION-531: Do contract formation, persistence and modification need terms of their own in the record's cost model of stored work, or are they already there under other names, ambiguous invocation of a relationship among them? (bearing on it: CLAIM-1243, CLAIM-1317, CLAIM-1319)
+- QUESTION-532: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground? (no answer offered, no claim bearing on it)
+- QUESTION-536: What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced? (no answer offered, no claim bearing on it)
+- QUESTION-537: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can? (no answer offered, no claim bearing on it)
+- QUESTION-538: When does one party's having come to rely on another's regular conduct make that conduct owed: only when the reliance was knowingly induced, when it was reasonable, when the relied-upon party controls what the reliance now needs, or only under a principle that vulnerability grounds special obligations? (bearing on it: CLAIM-1212)
+- QUESTION-557: When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? (no answer offered, no claim bearing on it)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-124 (11), Proposed: domination
-- CLAIM-1287 (10), Proposed, interpretive: Narrow optimizers value weakening constraints
-- CLAIM-1393 (6), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
-- TERM-181 (6), Proposed: optimization jurisdiction
-- CLAIM-1334 (4), Proposed, interpretive: A governing metric allocates two powers
-- TERM-129 (4), Proposed: capability
-- CASE-424 (4), Proposed: The Chubby planned outage
+- CLAIM-1287 (21), Proposed, interpretive: Narrow optimizers value weakening constraints
+- TERM-181 (16), Proposed: optimization jurisdiction
+- CLAIM-1358 (12), Proposed, interpretive: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart
+- TERM-124 (12), Proposed: domination
+- CLAIM-1443 (9), Proposed, interpretive: Optimization turns pathological by eroding its evaluators
+- CLAIM-1334 (8), Proposed, interpretive: A governing metric allocates two powers
+- DISTINCTION-001 (8), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
+- CLAIM-1393 (7), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
+- CLAIM-1117 (6), Proposed, interpretive: Legibility cost steers which questions are pursued
+- CLAIM-703 (5), Active, interpretive: Manipulation can create a genuine obligation
+- CLAIM-1284 (5), Proposed, interpretive: Reliance can stabilize a norm
+- TERM-123 (5), Proposed: exploitation
+- TERM-129 (5), Proposed: capability
+- CASE-424 (5), Proposed: The Chubby planned outage
+- CLAIM-1216 (4), Proposed, interpretive: Expectations can be structural, not represented
+- CLAIM-1398 (4), Proposed, interpretive: Paperclip maximizing is already here, in which objectives may steer behaviour
+- CASE-264 (4), Proposed: Two workshops: withdrawal versus discretion
+- CLAIM-713 (3), Proposed, interpretive: Moral commitment is an exploitable resource
 - CLAIM-1256 (3), Proposed, interpretive: Over-reliable providers lower resilience
-- CLAIM-1284 (3), Proposed, interpretive: Reliance can stabilize a norm
-- CLAIM-1358 (3), Proposed, interpretive: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart
-- CLAIM-1398 (3), Proposed, interpretive: Paperclip maximizing is already here, in which objectives may steer behaviour
+- CLAIM-1296 (3), Proposed, interpretive: Legibility cheapens coercion too
+- CLAIM-1436 (3), Proposed, interpretive: Pressure tactics spend the target's peak budget, and flooding spends its total budget
 - CLAIM-1438 (3), Proposed, interpretive: Sycophancy is reflexive control of the evaluator, and reward tampering is its limit
-- CLAIM-1443 (3), Proposed, interpretive: Optimization turns pathological by eroding its evaluators
+- TERM-162 (3), Proposed: harmonious integration
 - CASE-256 (3), Proposed: Member and non-member, same harm
-- CASE-264 (3), Proposed: Two workshops: withdrawal versus discretion
 - CASE-422 (3), Proposed: US race-based power after abolition
-- DISTINCTION-001 (3), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
 
-Promotion candidates (Proposed, 5 or more rest on it): TERM-124, CLAIM-1287, CLAIM-1393, TERM-181.
+Promotion candidates (Proposed, 5 or more rest on it): CLAIM-1287, TERM-181, CLAIM-1358, TERM-124, CLAIM-1443, CLAIM-1334, DISTINCTION-001, CLAIM-1393, CLAIM-1117, CLAIM-1284, TERM-123, TERM-129, CASE-424.
 
 ## Derived but not yet adopted
 
@@ -204,7 +212,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-703, Active (interpretive, thesis), 2 rest on it: Manipulation can create a genuine obligation [bears_on QUESTION-472] (also: organizational-normativity, will-organization, rightful-power)
+- CLAIM-703, Active (interpretive, thesis), 5 rest on it: Manipulation can create a genuine obligation [bears_on QUESTION-472] (also: organizational-normativity, will-organization, rightful-power)
 - CLAIM-727, Active (interpretive, thesis), 2 rest on it: Authority over decision is not over challenge [bears_on QUESTION-479, QUESTION-482, QUESTION-480; complements CLAIM-739, CLAIM-724] (also: organizational-normativity, rightful-power)
 - CLAIM-760, Active (interpretive, thesis), 1 rest on it: Cheaper is not work saved [complements CLAIM-731] (also: realizability)
 - CLAIM-673, Active (interpretive, thesis), 0 rest on it: An arrangement can erode the capacity to govern it (also: transient-support)
@@ -216,33 +224,33 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-718, Active (interpretive, thesis), 0 rest on it: Verdicts as premises find organizational marks [bears_on QUESTION-468] (also: organizational-normativity)
 - CLAIM-740, Active (interpretive, thesis), 0 rest on it: Explanation, contestation, interruption differ (also: distributed-agency)
 - CLAIM-749, Active (interpretive, counter), 0 rest on it: Influence alone grounds no duty to answer [bears_on QUESTION-480; objects_to CLAIM-687] (also: rightful-power)
-- CLAIM-1287, Proposed (interpretive, thesis), 10 rest on it: Narrow optimizers value weakening constraints [grounds THEORY-470, THEORY-150; complements CLAIM-670] (also: organizational-normativity)
-- CLAIM-1393, Proposed (interpretive, thesis), 6 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on CLAIM-1358, CLAIM-1443; uses DISTINCTION-001] (also: gamed-evaluators, learned-structure, pragmatic-transport)
-- CLAIM-1334, Proposed (interpretive, thesis), 4 rest on it: A governing metric allocates two powers [complements CLAIM-1296, CLAIM-682] (also: organizational-normativity)
+- CLAIM-1287, Proposed (interpretive, thesis), 21 rest on it: Narrow optimizers value weakening constraints [grounds THEORY-470, THEORY-150; complements CLAIM-670] (also: organizational-normativity)
+- CLAIM-1358, Proposed (interpretive, thesis), 12 rest on it: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart [grounds THEORY-404, THEORY-225, THEORY-235] (also: learning-and-inquiry)
+- CLAIM-1443, Proposed (interpretive, thesis), 9 rest on it: Optimization turns pathological by eroding its evaluators [rests_on CLAIM-1287; uses TERM-181] (also: organizational-normativity)
+- CLAIM-1334, Proposed (interpretive, thesis), 8 rest on it: A governing metric allocates two powers [complements CLAIM-1296, CLAIM-682] (also: organizational-normativity)
+- CLAIM-1393, Proposed (interpretive, thesis), 7 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [rests_on CLAIM-1358, CLAIM-1443; uses DISTINCTION-001] (also: gamed-evaluators, learned-structure, pragmatic-transport)
+- CLAIM-1117, Proposed (interpretive, thesis), 6 rest on it: Legibility cost steers which questions are pursued [complements CLAIM-731] (also: distributed-agency)
+- CLAIM-1284, Proposed (interpretive, thesis), 5 rest on it: Reliance can stabilize a norm (also: organizational-normativity)
+- CLAIM-1216, Proposed (interpretive, thesis), 4 rest on it: Expectations can be structural, not represented [complements CLAIM-1210] (also: transient-support)
+- CLAIM-1398, Proposed (interpretive, thesis), 4 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1287] (also: organizational-normativity, rightful-power)
+- CLAIM-713, Proposed (interpretive, thesis), 3 rest on it: Moral commitment is an exploitable resource [rests_on CLAIM-703; uses TERM-123; bears_on QUESTION-468, QUESTION-461, QUESTION-472; complements CLAIM-690, CLAIM-669]
 - CLAIM-1256, Proposed (interpretive, thesis), 3 rest on it: Over-reliable providers lower resilience [rests_on CLAIM-1216; grounds CASE-424, LIT-3234] (also: readiness)
-- CLAIM-1284, Proposed (interpretive, thesis), 3 rest on it: Reliance can stabilize a norm (also: organizational-normativity)
-- CLAIM-1358, Proposed (interpretive, thesis), 3 rest on it: Influence that depends on the target's load bypasses evaluation, and restoring capacity tells it apart [grounds THEORY-404, THEORY-225, THEORY-235] (also: learning-and-inquiry)
-- CLAIM-1398, Proposed (interpretive, thesis), 3 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1287] (also: organizational-normativity, rightful-power)
+- CLAIM-1296, Proposed (interpretive, thesis), 3 rest on it: Legibility cheapens coercion too [grounds THEORY-857; complements CLAIM-1251, CLAIM-682, CLAIM-678, CLAIM-736] (also: organizational-normativity)
+- CLAIM-1436, Proposed (interpretive, thesis), 3 rest on it: Pressure tactics spend the target's peak budget, and flooding spends its total budget [rests_on CLAIM-1358] (also: distributed-agency)
 - CLAIM-1438, Proposed (interpretive, thesis), 3 rest on it: Sycophancy is reflexive control of the evaluator, and reward tampering is its limit [rests_on CLAIM-1287] (also: learned-structure)
-- CLAIM-1443, Proposed (interpretive, thesis), 3 rest on it: Optimization turns pathological by eroding its evaluators [rests_on CLAIM-1287; uses TERM-181] (also: organizational-normativity)
 - CLAIM-670, Proposed (interpretive, thesis), 2 rest on it: An arrangement can produce exploitable dependence [bears_on QUESTION-461; complements CLAIM-669] (also: transient-support)
-- CLAIM-713, Proposed (interpretive, thesis), 2 rest on it: Moral commitment is an exploitable resource [rests_on CLAIM-703; uses TERM-123; bears_on QUESTION-468, QUESTION-461, QUESTION-472; complements CLAIM-690, CLAIM-669]
-- CLAIM-1117, Proposed (interpretive, thesis), 2 rest on it: Legibility cost steers which questions are pursued [complements CLAIM-731] (also: distributed-agency)
+- CLAIM-702, Proposed (interpretive, thesis), 2 rest on it: Hidden compensation splits credit from blame [bears_on QUESTION-461; complements CLAIM-707, CLAIM-713]
+- CLAIM-1212, Proposed (interpretive, thesis), 2 rest on it: Reliance alone does not make something owed [bears_on QUESTION-538, QUESTION-472; complements CLAIM-1210, CLAIM-713, CLAIM-671] (also: organizational-normativity)
 - CLAIM-1243, Proposed (interpretive, thesis), 2 rest on it: Three kinds of relational uncertainty [bears_on QUESTION-531] (also: pragmatic-transport)
 - CLAIM-1268, Proposed (interpretive, thesis), 2 rest on it: Monitoring can produce the conformity it records [complements CLAIM-1251] (also: learning-and-inquiry)
 - CLAIM-1392, Proposed (interpretive, thesis), 2 rest on it: A ranking legible enough to be fair is legible enough to game [rests_on CLAIM-1296, CLAIM-1334] (also: organizational-normativity)
-- CLAIM-1436, Proposed (interpretive, thesis), 2 rest on it: Pressure tactics spend the target's peak budget, and flooding spends its total budget [rests_on CLAIM-1358] (also: distributed-agency)
 - CLAIM-671, Proposed (interpretive, supposed), 1 rest on it: Imposed vulnerability strengthens responsibility [bears_on QUESTION-460] (also: transient-support)
 - CLAIM-690, Proposed (interpretive, thesis), 1 rest on it: Control of terms sorts dependence, not magnitude [grounds CASE-264; uses TERM-124; bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
-- CLAIM-702, Proposed (interpretive, thesis), 1 rest on it: Hidden compensation splits credit from blame [bears_on QUESTION-461; complements CLAIM-707, CLAIM-713]
 - CLAIM-707, Proposed (interpretive, thesis), 1 rest on it: Blame can fall where control is least [grounds THEORY-1928; bears_on QUESTION-461, QUESTION-468, QUESTION-487; complements CLAIM-713, CLAIM-702, CLAIM-678] (also: organizational-normativity)
 - CLAIM-723, Proposed (interpretive, thesis), 1 rest on it: Preempting intervention is a wrong of its own [grounds THEORY-1972; complements CLAIM-748, CLAIM-734, CLAIM-716] (also: rightful-power)
 - CLAIM-737, Proposed (interpretive, thesis), 1 rest on it: Limiting rightly and who may limit are separate [uses TERM-129; answers QUESTION-478; bears_on QUESTION-485; complements CLAIM-682, CLAIM-727] (also: organizational-normativity, rightful-power)
-- CLAIM-1212, Proposed (interpretive, thesis), 1 rest on it: Reliance alone does not make something owed [bears_on QUESTION-538, QUESTION-472; complements CLAIM-1210, CLAIM-713, CLAIM-671] (also: organizational-normativity)
-- CLAIM-1216, Proposed (interpretive, thesis), 1 rest on it: Expectations can be structural, not represented [complements CLAIM-1210] (also: transient-support)
 - CLAIM-1244, Proposed (interpretive, thesis), 1 rest on it: Regulatory surplus can be captured asymmetrically [uses TERM-123; bears_on QUESTION-468, QUESTION-472; complements CLAIM-713, CLAIM-744, CLAIM-1212]
 - CLAIM-1251, Proposed (interpretive, thesis), 1 rest on it: Observability is also a surface for domination [grounds THEORY-857, THEORY-1842; complements CLAIM-682] (also: organizational-normativity)
-- CLAIM-1296, Proposed (interpretive, thesis), 1 rest on it: Legibility cheapens coercion too [grounds THEORY-857; complements CLAIM-1251, CLAIM-682, CLAIM-678, CLAIM-736] (also: organizational-normativity)
 - CLAIM-1317, Proposed (interpretive, thesis), 1 rest on it: Who resolves ambiguity matters more than how much [rests_on CLAIM-1243; bears_on QUESTION-468, QUESTION-531; complements CLAIM-728, CLAIM-731, CLAIM-713, CLAIM-1231, CLAIM-1244] (also: pragmatic-transport)
 - CLAIM-1318, Proposed (interpretive, thesis), 1 rest on it: Justification and support of a norm come apart [rests_on CLAIM-1284; complements CLAIM-1245, CLAIM-1231] (also: organizational-normativity)
 - CLAIM-1326, Proposed (interpretive, thesis), 1 rest on it: Reliance holds obligation past original reasons [rests_on CLAIM-1212, CLAIM-1284] (also: organizational-normativity)
@@ -353,11 +361,11 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-124, Proposed, 11 rest on it: domination
-- TERM-181, Proposed, 6 rest on it: optimization jurisdiction (also: rightful-power, organizational-normativity)
-- TERM-129, Proposed, 4 rest on it: capability
-- TERM-123, Proposed, 2 rest on it: exploitation
-- TERM-162, Proposed, 2 rest on it: harmonious integration (also: distributed-agency)
+- TERM-181, Proposed, 16 rest on it: optimization jurisdiction (also: rightful-power, organizational-normativity)
+- TERM-124, Proposed, 12 rest on it: domination
+- TERM-123, Proposed, 5 rest on it: exploitation
+- TERM-129, Proposed, 5 rest on it: capability
+- TERM-162, Proposed, 3 rest on it: harmonious integration (also: distributed-agency)
 - TERM-180, Proposed, 2 rest on it: constitutional capability (also: rightful-power, governing-possibility)
 - TERM-126, Proposed, 1 rest on it: answerability (also: rightful-power)
 - TERM-169, Proposed, 1 rest on it: asymmetric legibility (also: organizational-normativity)
@@ -369,9 +377,9 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CASE
 
-- CASE-424, Proposed, 4 rest on it: The Chubby planned outage (also: readiness)
+- CASE-424, Proposed, 5 rest on it: The Chubby planned outage (also: readiness)
+- CASE-264, Proposed, 4 rest on it: Two workshops: withdrawal versus discretion [bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
 - CASE-256, Proposed, 3 rest on it: Member and non-member, same harm [bears_on QUESTION-460]
-- CASE-264, Proposed, 3 rest on it: Two workshops: withdrawal versus discretion [bears_on QUESTION-461, QUESTION-460, QUESTION-468] (also: distributed-agency)
 - CASE-422, Proposed, 3 rest on it: US race-based power after abolition [illustrates CLAIM-1245, CLAIM-1284, CLAIM-1318] (also: organizational-normativity)
 - CASE-279, Proposed, 2 rest on it: Two couples, stipulated [draws_on THEORY-1961]
 - CASE-380, Proposed, 2 rest on it: Executive, reviewer and enforcer arrangements (also: distributed-agency)
@@ -416,7 +424,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### DISTINCTION
 
-- DISTINCTION-001, Proposed, 3 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside [between CLAIM-1358] (also: gamed-evaluators, learned-structure, pragmatic-transport)
+- DISTINCTION-001, Proposed, 8 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside [between CLAIM-1358] (also: gamed-evaluators, learned-structure, pragmatic-transport)
 
 ### LEAD
 

@@ -19,12 +19,13 @@ Most relied on first; the line's roots are usually at the top.
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- CLAIM-418 (10), Active, interpretive: A perspective does not make an agent
-- CLAIM-329 (7), Active, interpretive: Persistence by transmission, not resemblance
-- TERM-071 (4), Active: persistence
-- CASE-138 (3), Active: Challenger to Columbia
+- CLAIM-329 (16), Active, interpretive: Persistence by transmission, not resemblance
+- TERM-071 (13), Active: persistence
+- CLAIM-418 (11), Active, interpretive: A perspective does not make an agent
+- CASE-138 (11), Active: Challenger to Columbia
+- CLAIM-424 (7), Active, interpretive: Reflexive governance is a capacity some have
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -63,20 +64,20 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-418, Active (interpretive, thesis), 10 rest on it: A perspective does not make an agent (also: distributed-agency)
-- CLAIM-329, Active (interpretive, thesis), 7 rest on it: Persistence by transmission, not resemblance (also: distributed-agency)
-- CLAIM-424, Active (interpretive, thesis), 2 rest on it: Reflexive governance is a capacity some have (also: distributed-agency)
+- CLAIM-329, Active (interpretive, thesis), 16 rest on it: Persistence by transmission, not resemblance (also: distributed-agency)
+- CLAIM-418, Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent (also: distributed-agency)
+- CLAIM-424, Active (interpretive, thesis), 7 rest on it: Reflexive governance is a capacity some have (also: distributed-agency)
 - CLAIM-1527, Proposed (interpretive, thesis), 0 rest on it: Curation may be constitutive of a collective's identity, not a service to it (also: distributed-agency)
 - CLAIM-1564, Proposed (interpretive, thesis), 0 rest on it: Affective governance can transform its members' concerns, not only select among them (also: will-organization, self-correction)
 
 ### TERM
 
-- TERM-071, Active, 4 rest on it: persistence [draws_on THEORY-134, THEORY-418, THEORY-465] (also: distributed-agency)
+- TERM-071, Active, 13 rest on it: persistence [draws_on THEORY-134, THEORY-418, THEORY-465] (also: distributed-agency)
 - TERM-121, Proposed, 0 rest on it: cultural reflexivity (also: distributed-agency)
 
 ### CASE
 
-- CASE-138, Active, 3 rest on it: Challenger to Columbia (also: will-organization, distributed-agency, self-correction)
+- CASE-138, Active, 11 rest on it: Challenger to Columbia (also: will-organization, distributed-agency, self-correction)
 - CASE-133, Active, 0 rest on it: American party realignment [illustrates CLAIM-329] (also: distributed-agency)
 - CASE-137, Active, 0 rest on it: Clive Wearing [draws_on THEORY-060] (also: distributed-agency)
 

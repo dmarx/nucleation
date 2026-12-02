@@ -18,21 +18,24 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-534: Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research? (no answer offered)
-- QUESTION-542: What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? (no answer offered)
+- QUESTION-534: Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research? (bearing on it: CLAIM-1228)
+- QUESTION-542: What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? (bearing on it: CLAIM-1223, CLAIM-1224, CLAIM-1229, CLAIM-1323)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-064 (29), Active: legibility
-- CLAIM-523 (12), Active, interpretive: Discrepancy to action needs three achievements
-- CASE-131 (10), Active: The graph that asserted an unmade inference
-- CLAIM-178 (6), Proposed, interpretive: A manuscript is a view over the argument
-- CLAIM-469 (5), Active, demonstrated: Luria is an apparatus for a record's objects
-- CLAIM-1530 (4), Proposed, interpretive: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
+- TERM-064 (113), Active: legibility
+- CLAIM-523 (24), Active, interpretive: Discrepancy to action needs three achievements
+- CASE-131 (18), Active: The graph that asserted an unmade inference
+- CLAIM-324 (13), Active, empirical: The drafted manuscript dropped items unargued
+- CLAIM-178 (12), Proposed, interpretive: A manuscript is a view over the argument
+- CLAIM-469 (7), Active, demonstrated: Luria is an apparatus for a record's objects
+- CLAIM-1292 (7), Proposed, interpretive: One tangle need not be a flood of papers
+- CLAIM-1258 (5), Proposed, interpretive: Legible form is split from productive form
+- CLAIM-1530 (5), Proposed, interpretive: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
 
-Promotion candidates (Proposed, 5 or more rest on it): CLAIM-178.
+Promotion candidates (Proposed, 5 or more rest on it): CLAIM-178, CLAIM-1292, CLAIM-1258, CLAIM-1530.
 
 ## Derived but not yet adopted
 
@@ -79,16 +82,16 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-523, Active (interpretive, thesis), 12 rest on it: Discrepancy to action needs three achievements [uses TERM-064] (also: will-organization, distributed-agency, self-correction)
-- CLAIM-469, Active (demonstrated, thesis), 5 rest on it: Luria is an apparatus for a record's objects [grounds CASE-131] (also: record-as-apparatus)
-- CLAIM-324, Active (empirical, thesis), 1 rest on it: The drafted manuscript dropped items unargued (also: nucleating-argument)
+- CLAIM-523, Active (interpretive, thesis), 24 rest on it: Discrepancy to action needs three achievements [uses TERM-064] (also: will-organization, distributed-agency, self-correction)
+- CLAIM-324, Active (empirical, thesis), 13 rest on it: The drafted manuscript dropped items unargued (also: nucleating-argument)
+- CLAIM-469, Active (demonstrated, thesis), 7 rest on it: Luria is an apparatus for a record's objects [grounds CASE-131] (also: record-as-apparatus)
 - CLAIM-299, Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split [grounds CASE-084] (also: records-of-inquiry)
-- CLAIM-178, Proposed (interpretive, thesis), 6 rest on it: A manuscript is a view over the argument [rests_on CLAIM-324] (also: records-of-inquiry, nucleating-argument)
-- CLAIM-1530, Proposed (interpretive, thesis), 4 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer (also: distributed-agency)
+- CLAIM-178, Proposed (interpretive, thesis), 12 rest on it: A manuscript is a view over the argument [rests_on CLAIM-324] (also: records-of-inquiry, nucleating-argument)
+- CLAIM-1292, Proposed (interpretive, thesis), 7 rest on it: One tangle need not be a flood of papers [rests_on CLAIM-178; complements CLAIM-1325, CLAIM-1283, CLAIM-1306] (also: record-as-apparatus, records-of-inquiry)
+- CLAIM-1258, Proposed (interpretive, thesis), 5 rest on it: Legible form is split from productive form [rests_on CLAIM-178, CLAIM-1292] (also: record-as-apparatus)
+- CLAIM-1530, Proposed (interpretive, thesis), 5 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer (also: distributed-agency)
 - CLAIM-1213, Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators (also: records-of-inquiry, record-as-apparatus)
-- CLAIM-1292, Proposed (interpretive, thesis), 2 rest on it: One tangle need not be a flood of papers [rests_on CLAIM-178; complements CLAIM-1325, CLAIM-1283, CLAIM-1306] (also: record-as-apparatus, records-of-inquiry)
 - CLAIM-1223, Proposed (interpretive, thesis), 1 rest on it: Record-based counts reproduce the proxy problem [bears_on QUESTION-542] (also: record-as-apparatus)
-- CLAIM-1258, Proposed (interpretive, thesis), 1 rest on it: Legible form is split from productive form [rests_on CLAIM-178, CLAIM-1292] (also: record-as-apparatus)
 - CLAIM-1291, Proposed (interpretive, thesis), 1 rest on it: Publishing is a set of separable guarantees [complements CLAIM-1330] (also: records-of-inquiry)
 - CLAIM-1302, Superseded (interpretive, thesis), 1 rest on it: A feed's memory is provenance, not cache [uses TERM-177] (also: records-of-inquiry)
 - CLAIM-1323, Proposed (interpretive, thesis), 1 rest on it: Evaluation needs decision-relevant distinctions [bears_on QUESTION-542; complements CLAIM-1325] (also: record-as-apparatus, will-organization)
@@ -130,14 +133,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-064, Active, 29 rest on it: legibility [draws_on THEORY-836, THEORY-840, THEORY-842, THEORY-846, THEORY-1342] (also: distributed-agency, self-correction)
+- TERM-064, Active, 113 rest on it: legibility [draws_on THEORY-836, THEORY-840, THEORY-842, THEORY-846, THEORY-1342] (also: distributed-agency, self-correction)
 - TERM-177, Superseded, 2 rest on it: feed [complements TERM-175] (also: records-of-inquiry)
 - TERM-202, Proposed, 2 rest on it: quality assurance (filtering what is made available) (also: distributed-agency)
 - TERM-175, Proposed, 1 rest on it: hyperarticle (also: records-of-inquiry)
 
 ### CASE
 
-- CASE-131, Active, 10 rest on it: The graph that asserted an unmade inference (also: record-as-apparatus)
+- CASE-131, Active, 18 rest on it: The graph that asserted an unmade inference (also: record-as-apparatus)
 - CASE-084, Active, 1 rest on it: The perfectly accountable false theory (also: records-of-inquiry)
 
 ### ARG

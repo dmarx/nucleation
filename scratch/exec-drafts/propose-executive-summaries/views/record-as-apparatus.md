@@ -17,58 +17,68 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-519: What does a governed record such as Luria do to the perspectives of the collaborators who keep it: stabilize how they evolve, synchronize them, or make them converge, and can it do one without the others? (answers offered: CLAIM-1049)
+- QUESTION-519: What does a governed record such as Luria do to the perspectives of the collaborators who keep it: stabilize how they evolve, synchronize them, or make them converge, and can it do one without the others? (answers offered: CLAIM-1049; bearing on it: CLAIM-1139, CLAIM-1159)
 - QUESTION-545: What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model? (answers offered: CLAIM-1453)
-- QUESTION-072: Does a project memory distribute credibility among an argument's contributors, by making some contributors' moves addressable and leaving others' as unfiled turns, so that what gets a code gets cited and what does not is re-derived or lost? (no answer offered)
-- QUESTION-366: Does an inquiry need the record of its own development to know its object, as Simondon's method and its organization-studies readers hold, or only to revise its conclusions, which is what the record has shown? (no answer offered)
-- QUESTION-457: Can a collective that keeps its inquiry in a governed record become better at improving its own procedures, a later improver doing better than an earlier one from the same starting state at the same budget, without losing the capacity to detect failures in that apparatus? (no answer offered)
-- QUESTION-458: Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not? (no answer offered)
-- QUESTION-459: Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake? (no answer offered)
-- QUESTION-503: Is knowledge of a made thing a different kind from knowledge of a given one, or the same inquiry with its answer space among realizations: does making an object give access to it, such as knowing which degrees of freedom were set and which left free, that observing it cannot? (no answer offered)
-- QUESTION-534: Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research? (no answer offered)
-- QUESTION-541: What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? (no answer offered)
-- QUESTION-542: What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? (no answer offered)
-- QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? (no answer offered)
+- QUESTION-072: Does a project memory distribute credibility among an argument's contributors, by making some contributors' moves addressable and leaving others' as unfiled turns, so that what gets a code gets cited and what does not is re-derived or lost? (bearing on it: CLAIM-406, CLAIM-472, CLAIM-1213, CLAIM-1273, CLAIM-1314)
+- QUESTION-366: Does an inquiry need the record of its own development to know its object, as Simondon's method and its organization-studies readers hold, or only to revise its conclusions, which is what the record has shown? (bearing on it: CLAIM-294, CLAIM-475)
+- QUESTION-457: Can a collective that keeps its inquiry in a governed record become better at improving its own procedures, a later improver doing better than an earlier one from the same starting state at the same budget, without losing the capacity to detect failures in that apparatus? (bearing on it: CLAIM-792, CLAIM-928)
+- QUESTION-458: Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not? (bearing on it: CLAIM-664, CLAIM-665, CLAIM-666, CLAIM-667)
+- QUESTION-459: Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake? (bearing on it: CLAIM-668)
+- QUESTION-503: Is knowledge of a made thing a different kind from knowledge of a given one, or the same inquiry with its answer space among realizations: does making an object give access to it, such as knowing which degrees of freedom were set and which left free, that observing it cannot? (no answer offered, no claim bearing on it)
+- QUESTION-534: Can a publishing system itself learn: recognize failures in its representational and editorial categories, revise them by accountable governance, and show an improved capacity to identify and support valuable research? (bearing on it: CLAIM-1228)
+- QUESTION-541: What must stay invariant across a developing inquiry's representations, its views, presentations and revisions of its grammar, for its intellectual objects to keep their identity? (no answer offered, no claim bearing on it)
+- QUESTION-542: What would follow if the academic incentive were to maintain a valuable body of knowledge rather than to maximize the number of times it can be repackaged? (bearing on it: CLAIM-1223, CLAIM-1224, CLAIM-1229, CLAIM-1323)
+- QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? (bearing on it: CLAIM-1361, CLAIM-1365, CLAIM-1368, CLAIM-1380, CLAIM-1389, CLAIM-1395, CLAIM-1403, CLAIM-1412, CLAIM-1427, CLAIM-1440, CLAIM-1448)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-092 (15), Active: inquiry frontier (formulable questions)
-- CLAIM-475 (14), Active, interpretive: Specifying is resource-bounded realization
-- TERM-151 (14), Proposed: direction of fit
-- TERM-095 (11), Active: inquiry
-- TERM-134 (11), Proposed: predicate
-- CLAIM-470 (10), Active, interpretive: Inquiry is a form of specification
-- CASE-131 (10), Active: The graph that asserted an unmade inference
-- TERM-132 (8), Proposed: local degrees of freedom
-- CLAIM-419 (6), Active, empirical: Ungrammatical moves amend the grammar
-- CLAIM-783 (6), Proposed, demonstrated: Projected predicates bound drift by intersection
-- CLAIM-469 (5), Active, demonstrated: Luria is an apparatus for a record's objects
+- TERM-095 (67), Active: inquiry
+- CLAIM-470 (60), Active, interpretive: Inquiry is a form of specification
+- TERM-092 (59), Active: inquiry frontier (formulable questions)
+- CLAIM-475 (49), Active, interpretive: Specifying is resource-bounded realization
+- TERM-186 (21), Proposed: availability
+- TERM-132 (19), Proposed: local degrees of freedom
+- CASE-131 (18), Active: The graph that asserted an unmade inference
+- CLAIM-1440 (17), Proposed, empirical: Keeping an entry costs its retrieval, not only its storage
+- TERM-134 (16), Proposed: predicate
+- TERM-151 (16), Proposed: direction of fit
+- TERM-089 (13), Active: apparatus
+- CLAIM-419 (10), Active, empirical: Ungrammatical moves amend the grammar
+- CASE-240 (9), Proposed: The debugger's test with test smoke
+- CLAIM-181 (8), Proposed, interpretive: Record fixes the grammar, not the shape
+- CLAIM-479 (8), Active, demonstrated: Typed relations are more constrained than relata
+- CLAIM-783 (8), Proposed, demonstrated: Projected predicates bound drift by intersection
+- TERM-091 (8), Active: relational vocabulary
+- CASE-178 (8), Active: How the record's grammar grows
+- CLAIM-469 (7), Active, demonstrated: Luria is an apparatus for a record's objects
+- CLAIM-1292 (7), Proposed, interpretive: One tangle need not be a flood of papers
+- TERM-119 (7), Proposed: shared epistemic state
+- CLAIM-772 (6), Proposed, interpretive: Forgetting and anchoring are one contraction
+- CLAIM-649 (5), Proposed, interpretive: Absent response is diagnostic evidence
+- CLAIM-1258 (5), Proposed, interpretive: Legible form is split from productive form
 - TERM-153 (5), Proposed: certificate
 - TERM-154 (5), Proposed: witness
 - CLAIM-668 (4), Proposed, interpretive: A shared record shows standing, not belief
-- CLAIM-772 (4), Proposed, interpretive: Forgetting and anchoring are one contraction
-- TERM-119 (4), Proposed: shared epistemic state
+- TERM-133 (4), Proposed: stabilization
 - TERM-152 (4), Proposed: specification
-- TERM-186 (4), Proposed: availability
-- CASE-240 (4), Proposed: The debugger's test with test smoke
-- CLAIM-479 (3), Active, demonstrated: Typed relations are more constrained than relata
-- CLAIM-649 (3), Proposed, interpretive: Absent response is diagnostic evidence
-- TERM-089 (3), Active: apparatus
-- TERM-196 (3), Active: record (structured memory)
+- TERM-196 (4), Active: record (structured memory)
+- CLAIM-651 (3), Proposed, interpretive: Registering absence needs no sentience
+- CLAIM-778 (3), Proposed, interpretive: An entry's local freedoms narrow like a prior
 - CASE-243 (3), Proposed: Smoke detector in an empty building
+- CASE-299 (3), Active: The staging branch's unstated requirement
 - CASE-300 (3), Active: Who changes the record's grammar
 - CASE-307 (3), Proposed: Revision rates of claims with inbound edges
 - CASE-421 (3), Active: Sensor-channel ladder and a learning forager
 
-Promotion candidates (Proposed, 5 or more rest on it): TERM-151, TERM-134, TERM-132, CLAIM-783, TERM-153, TERM-154.
+Promotion candidates (Proposed, 5 or more rest on it): TERM-186, TERM-132, CLAIM-1440, TERM-134, TERM-151, CASE-240, CLAIM-181, CLAIM-783, CLAIM-1292, TERM-119, CLAIM-772, CLAIM-649, CLAIM-1258, TERM-153, TERM-154.
 
 ## Derived but not yet adopted
 
 Proposed members whose warrant is demonstrated.
 
-- CLAIM-783 (6 rest on it): Projected predicates bound drift by intersection
+- CLAIM-783 (8 rest on it): Projected predicates bound drift by intersection
 - CLAIM-943 (2 rest on it): Descriptors inform, impositions perform
 - CLAIM-928 (0 rest on it): Better improvers consult the record
 - CLAIM-1238 (0 rest on it): Pairwise views can fail around a cycle
@@ -215,40 +225,40 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-475, Active (interpretive, thesis), 14 rest on it: Specifying is resource-bounded realization [rests_on CLAIM-470; uses TERM-092, TERM-095; bears_on QUESTION-366] (also: learning-and-inquiry)
-- CLAIM-470, Active (interpretive, thesis), 10 rest on it: Inquiry is a form of specification [grounds LIT-988; uses TERM-095; complements CLAIM-476, CLAIM-469] (also: learning-and-inquiry)
-- CLAIM-419, Active (empirical, counter), 6 rest on it: Ungrammatical moves amend the grammar [grounds CASE-131; objects_to CLAIM-181]
-- CLAIM-469, Active (demonstrated, thesis), 5 rest on it: Luria is an apparatus for a record's objects [rests_on CLAIM-479, CLAIM-419; grounds CASE-131, CASE-178; uses TERM-089; complements CLAIM-470] (also: scholarly-publishing)
-- CLAIM-479, Active (demonstrated, thesis), 3 rest on it: Typed relations are more constrained than relata [grounds CASE-131; complements CLAIM-181]
+- CLAIM-470, Active (interpretive, thesis), 60 rest on it: Inquiry is a form of specification [grounds LIT-988; uses TERM-095; complements CLAIM-476, CLAIM-469] (also: learning-and-inquiry)
+- CLAIM-475, Active (interpretive, thesis), 49 rest on it: Specifying is resource-bounded realization [rests_on CLAIM-470; uses TERM-092, TERM-095; bears_on QUESTION-366] (also: learning-and-inquiry)
+- CLAIM-419, Active (empirical, counter), 10 rest on it: Ungrammatical moves amend the grammar [grounds CASE-131; objects_to CLAIM-181]
+- CLAIM-479, Active (demonstrated, thesis), 8 rest on it: Typed relations are more constrained than relata [grounds CASE-131; complements CLAIM-181]
+- CLAIM-469, Active (demonstrated, thesis), 7 rest on it: Luria is an apparatus for a record's objects [rests_on CLAIM-479, CLAIM-419; grounds CASE-131, CASE-178; uses TERM-089; complements CLAIM-470] (also: scholarly-publishing)
 - CLAIM-294, Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds THEORY-347, THEORY-353; bears_on QUESTION-366] (also: records-of-inquiry, formal-apparatus)
 - CLAIM-406, Active (interpretive, thesis), 1 rest on it: Pre-emptive testimonial injustice is a trust loop [grounds THEORY-327; bears_on QUESTION-072] (also: distributed-agency)
 - CLAIM-1075, Active (interpretive, thesis), 1 rest on it: Flow-regulation, not flow, is the achievement [complements CLAIM-1139] (also: will-organization)
 - CLAIM-1582, Active (interpretive, thesis), 1 rest on it: Integration is assembly, not co-location (also: records-of-inquiry)
 - CLAIM-664, Active (demonstrated, thesis), 0 rest on it: The record computes no withdrawals [bears_on QUESTION-458] (also: records-of-inquiry)
 - CLAIM-1139, Active (interpretive, thesis), 0 rest on it: Governed records are not learned coordination [bears_on QUESTION-519] (also: will-organization)
-- CLAIM-783, Proposed (demonstrated, thesis), 6 rest on it: Projected predicates bound drift by intersection [uses TERM-134, TERM-132] (also: formal-apparatus)
+- CLAIM-1440, Proposed (empirical, thesis), 17 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: records-of-inquiry)
+- CLAIM-181, Proposed (interpretive, counter), 8 rest on it: Record fixes the grammar, not the shape [complements CLAIM-476, CLAIM-479] (also: nucleating-argument, records-of-inquiry)
+- CLAIM-783, Proposed (demonstrated, thesis), 8 rest on it: Projected predicates bound drift by intersection [uses TERM-134, TERM-132] (also: formal-apparatus)
+- CLAIM-1292, Proposed (interpretive, thesis), 7 rest on it: One tangle need not be a flood of papers [complements CLAIM-1325, CLAIM-1283, CLAIM-1306] (also: records-of-inquiry, scholarly-publishing)
+- CLAIM-772, Proposed (interpretive, thesis), 6 rest on it: Forgetting and anchoring are one contraction [rests_on CLAIM-181; grounds THEORY-960, THEORY-2044, THEORY-2143, THEORY-2142; uses TERM-132] (also: nucleating-argument, pragmatic-transport)
+- CLAIM-649, Proposed (interpretive, thesis), 5 rest on it: Absent response is diagnostic evidence [grounds CASE-240] (also: pragmatic-transport, distributed-agency)
+- CLAIM-1258, Proposed (interpretive, thesis), 5 rest on it: Legible form is split from productive form [rests_on CLAIM-1292; complements CLAIM-1200] (also: scholarly-publishing)
 - CLAIM-668, Proposed (interpretive, thesis), 4 rest on it: A shared record shows standing, not belief [grounds THEORY-1732; uses TERM-119; bears_on QUESTION-459] (also: distributed-agency)
-- CLAIM-772, Proposed (interpretive, thesis), 4 rest on it: Forgetting and anchoring are one contraction [rests_on CLAIM-181; grounds THEORY-960, THEORY-2044, THEORY-2143, THEORY-2142; uses TERM-132] (also: nucleating-argument, pragmatic-transport)
-- CLAIM-649, Proposed (interpretive, thesis), 3 rest on it: Absent response is diagnostic evidence [grounds CASE-240] (also: pragmatic-transport, distributed-agency)
-- CLAIM-181, Proposed (interpretive, counter), 2 rest on it: Record fixes the grammar, not the shape [complements CLAIM-476, CLAIM-479] (also: nucleating-argument, records-of-inquiry)
+- CLAIM-651, Proposed (interpretive, thesis), 3 rest on it: Registering absence needs no sentience [grounds CASE-240; uses TERM-089] (also: distributed-agency)
+- CLAIM-778, Proposed (interpretive, thesis), 3 rest on it: An entry's local freedoms narrow like a prior [rests_on CLAIM-772; grounds THEORY-1335; uses TERM-132] (also: nucleating-argument)
 - CLAIM-785, Proposed (interpretive, thesis), 2 rest on it: Each predicate constrains later revisions [rests_on CLAIM-783, CLAIM-778, CLAIM-772; grounds THEORY-1335; uses TERM-134, TERM-133, TERM-132] (also: nucleating-argument)
 - CLAIM-943, Proposed (demonstrated, thesis), 2 rest on it: Descriptors inform, impositions perform [rests_on CLAIM-783; grounds THEORY-162; uses TERM-134; complements CLAIM-942] (also: formal-apparatus)
 - CLAIM-1213, Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators [rests_on CLAIM-668; bears_on QUESTION-072] (also: records-of-inquiry, scholarly-publishing)
 - CLAIM-1247, Proposed (interpretive, thesis), 2 rest on it: Luria was extracted from a webapp project [complements CLAIM-469]
-- CLAIM-1292, Proposed (interpretive, thesis), 2 rest on it: One tangle need not be a flood of papers [complements CLAIM-1325, CLAIM-1283, CLAIM-1306] (also: records-of-inquiry, scholarly-publishing)
 - CLAIM-1335, Proposed (interpretive, thesis), 2 rest on it: A luria record is an atlas of charts
+- CLAIM-1337, Proposed (interpretive, thesis), 2 rest on it: Stable classes are one way inquiry progresses (also: learning-and-inquiry)
 - CLAIM-476, Proposed (interpretive, thesis), 1 rest on it: Luria constitutes its record's objects [rests_on CLAIM-469, CLAIM-419, CLAIM-479; grounds CASE-131; uses TERM-087; complements CLAIM-183, CLAIM-181, CLAIM-470]
-- CLAIM-651, Proposed (interpretive, thesis), 1 rest on it: Registering absence needs no sentience [grounds CASE-240; uses TERM-089] (also: distributed-agency)
 - CLAIM-667, Proposed (empirical, thesis), 1 rest on it: Governed schema change helps where categories fail [bears_on QUESTION-458]
-- CLAIM-778, Proposed (interpretive, thesis), 1 rest on it: An entry's local freedoms narrow like a prior [rests_on CLAIM-772; grounds THEORY-1335; uses TERM-132] (also: nucleating-argument)
 - CLAIM-784, Proposed (interpretive, thesis), 1 rest on it: Engineering is a form of inquiry [rests_on CLAIM-470; grounds THEORY-1084, THEORY-1374, CASE-299; uses TERM-095; complements CLAIM-786]
 - CLAIM-1223, Proposed (interpretive, thesis), 1 rest on it: Record-based counts reproduce the proxy problem [bears_on QUESTION-542] (also: scholarly-publishing)
-- CLAIM-1258, Proposed (interpretive, thesis), 1 rest on it: Legible form is split from productive form [rests_on CLAIM-1292; complements CLAIM-1200] (also: scholarly-publishing)
 - CLAIM-1300, Proposed (interpretive, thesis), 1 rest on it: Nucleation is a transfer test of luria [rests_on CLAIM-1247; complements CLAIM-470, CLAIM-419]
 - CLAIM-1323, Proposed (interpretive, thesis), 1 rest on it: Evaluation needs decision-relevant distinctions [bears_on QUESTION-542; complements CLAIM-1325] (also: scholarly-publishing, will-organization)
-- CLAIM-1337, Proposed (interpretive, thesis), 1 rest on it: Stable classes are one way inquiry progresses (also: learning-and-inquiry)
 - CLAIM-1429, Proposed (interpretive, thesis), 1 rest on it: Luria keeps apart what misaligned institutions couple [rests_on CLAIM-469, CLAIM-479, CLAIM-419] (also: organizational-normativity)
-- CLAIM-1440, Proposed (empirical, thesis), 1 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: records-of-inquiry)
 - CLAIM-183, Proposed (empirical, thesis), 0 rest on it: Generated views become argument instruments [complements CLAIM-476] (also: nucleating-argument)
 - CLAIM-472, Proposed (interpretive, thesis), 0 rest on it: Apparatus choice is evaluable, not just verifiable [rests_on CLAIM-476; bears_on QUESTION-072]
 - CLAIM-648, Proposed (interpretive, thesis), 0 rest on it: Bickhard gives debugging an endogenous norm [rests_on CLAIM-649; grounds THEORY-220, CASE-241] (also: organizational-normativity)
@@ -336,35 +346,35 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-092, Active, 15 rest on it: inquiry frontier (formulable questions) [complements TERM-095] (also: learning-and-inquiry)
-- TERM-095, Active, 11 rest on it: inquiry [complements TERM-092] (also: learning-and-inquiry)
-- TERM-089, Active, 3 rest on it: apparatus [complements TERM-087; draws_on THEORY-1074]
-- TERM-196, Active, 3 rest on it: record (structured memory) (also: records-of-inquiry)
-- TERM-091, Active, 1 rest on it: relational vocabulary [draws_on THEORY-1090]
+- TERM-095, Active, 67 rest on it: inquiry [complements TERM-092] (also: learning-and-inquiry)
+- TERM-092, Active, 59 rest on it: inquiry frontier (formulable questions) [complements TERM-095] (also: learning-and-inquiry)
+- TERM-089, Active, 13 rest on it: apparatus [complements TERM-087; draws_on THEORY-1074]
+- TERM-091, Active, 8 rest on it: relational vocabulary [draws_on THEORY-1090]
+- TERM-196, Active, 4 rest on it: record (structured memory) (also: records-of-inquiry)
 - TERM-160, Active, 0 rest on it: joint inquiry frontier [complements TERM-092, TERM-095] (also: learning-and-inquiry)
-- TERM-151, Proposed, 14 rest on it: direction of fit [complements TERM-152, TERM-134; draws_on THEORY-162] (also: formal-apparatus)
-- TERM-134, Proposed, 11 rest on it: predicate [complements TERM-132] (also: nucleating-argument)
-- TERM-132, Proposed, 8 rest on it: local degrees of freedom [draws_on THEORY-960, THEORY-2044, THEORY-2143, THEORY-2142] (also: nucleating-argument)
+- TERM-186, Proposed, 21 rest on it: availability (also: records-of-inquiry)
+- TERM-132, Proposed, 19 rest on it: local degrees of freedom [draws_on THEORY-960, THEORY-2044, THEORY-2143, THEORY-2142] (also: nucleating-argument)
+- TERM-134, Proposed, 16 rest on it: predicate [complements TERM-132] (also: nucleating-argument)
+- TERM-151, Proposed, 16 rest on it: direction of fit [complements TERM-152, TERM-134; draws_on THEORY-162] (also: formal-apparatus)
+- TERM-119, Proposed, 7 rest on it: shared epistemic state [draws_on THEORY-1779, THEORY-1749, THEORY-1739, THEORY-1800]
 - TERM-153, Proposed, 5 rest on it: certificate [complements TERM-154, TERM-152] (also: formal-apparatus)
 - TERM-154, Proposed, 5 rest on it: witness [complements TERM-153, TERM-152, TERM-134; draws_on THEORY-2309, THEORY-2308] (also: formal-apparatus)
-- TERM-119, Proposed, 4 rest on it: shared epistemic state [draws_on THEORY-1779, THEORY-1749, THEORY-1739, THEORY-1800]
+- TERM-133, Proposed, 4 rest on it: stabilization [complements TERM-134, TERM-132; draws_on THEORY-2043] (also: nucleating-argument, formal-apparatus)
 - TERM-152, Proposed, 4 rest on it: specification [complements TERM-151, TERM-134, TERM-095; draws_on THEORY-162]
-- TERM-186, Proposed, 4 rest on it: availability (also: records-of-inquiry)
-- TERM-133, Proposed, 2 rest on it: stabilization [complements TERM-134, TERM-132; draws_on THEORY-2043] (also: nucleating-argument, formal-apparatus)
+- TERM-087, Proposed, 2 rest on it: cut [complements TERM-089; draws_on THEORY-1076, THEORY-2333]
 - TERM-182, Proposed, 2 rest on it: consolidation (also: records-of-inquiry)
-- TERM-087, Proposed, 1 rest on it: cut [complements TERM-089; draws_on THEORY-1076, THEORY-2333]
 - TERM-168, Proposed, 1 rest on it: geodesic and orbit
 - TERM-159, Deferred, 0 rest on it: inquiry frontier (question–answer) [complements TERM-095] (also: learning-and-inquiry)
 
 ### CASE
 
-- CASE-131, Active, 10 rest on it: The graph that asserted an unmade inference [illustrates CLAIM-181] (also: scholarly-publishing)
+- CASE-131, Active, 18 rest on it: The graph that asserted an unmade inference [illustrates CLAIM-181] (also: scholarly-publishing)
+- CASE-178, Active, 8 rest on it: How the record's grammar grows [illustrates CLAIM-476, CLAIM-470; draws_on THEORY-1279]
+- CASE-299, Active, 3 rest on it: The staging branch's unstated requirement [illustrates CLAIM-784, CLAIM-786]
 - CASE-300, Active, 3 rest on it: Who changes the record's grammar [bears_on QUESTION-458, QUESTION-457; illustrates CLAIM-419, CLAIM-181]
 - CASE-421, Active, 3 rest on it: Sensor-channel ladder and a learning forager [illustrates CLAIM-651; draws_on THEORY-220, THEORY-1646] (also: distributed-agency, organizational-normativity)
-- CASE-299, Active, 2 rest on it: The staging branch's unstated requirement [illustrates CLAIM-784, CLAIM-786]
-- CASE-178, Active, 1 rest on it: How the record's grammar grows [illustrates CLAIM-476, CLAIM-470; draws_on THEORY-1279]
 - CASE-180, Active, 0 rest on it: The record's own rates [illustrates CLAIM-479]
-- CASE-240, Proposed, 4 rest on it: The debugger's test with test smoke (also: formal-apparatus, distributed-agency)
+- CASE-240, Proposed, 9 rest on it: The debugger's test with test smoke (also: formal-apparatus, distributed-agency)
 - CASE-243, Proposed, 3 rest on it: Smoke detector in an empty building (also: pragmatic-transport, distributed-agency, organizational-normativity)
 - CASE-307, Proposed, 3 rest on it: Revision rates of claims with inbound edges (also: nucleating-argument)
 - CASE-241, Proposed, 2 rest on it: Upkeep-set forager against stored-yield forager [draws_on THEORY-220] (also: organizational-normativity)

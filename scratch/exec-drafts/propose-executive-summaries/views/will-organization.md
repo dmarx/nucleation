@@ -18,97 +18,127 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-071: Can a will-organization be manipulated without anything in its present structure showing it, and if so, what in its history would have to be recorded to tell a manipulated will from one that is merely effective? (answers offered: CLAIM-866, CLAIM-867, CLAIM-868)
-- QUESTION-034: If an agent is a population of interests, what makes it act as one: bargaining among the interests, a change in which of them may act, or agreement among them? (answers offered: CLAIM-156, CLAIM-162)
+- QUESTION-071: Can a will-organization be manipulated without anything in its present structure showing it, and if so, what in its history would have to be recorded to tell a manipulated will from one that is merely effective? (answers offered: CLAIM-866, CLAIM-867, CLAIM-868; bearing on it: CLAIM-404, CLAIM-533, CLAIM-539, CLAIM-545, CLAIM-553, CLAIM-703, CLAIM-733, CLAIM-1202, CLAIM-1236, CLAIM-1307)
+- QUESTION-034: If an agent is a population of interests, what makes it act as one: bargaining among the interests, a change in which of them may act, or agreement among them? (answers offered: CLAIM-156, CLAIM-162; bearing on it: CLAIM-169, CLAIM-198)
 - QUESTION-079: Is the coordination among an agent's regimes better described by discrete switches between metastable states or by continuous reorganization, and does the answer change what would count as a transition in the test of the synchronization objection? (answers offered: CLAIM-262)
 - QUESTION-455: Can one organism impose its goals on another: do parasites that redirect their hosts' behaviour, such as Toxoplasma gondii and the ant-manipulating fungi, show an organism setting the ends that another's own machinery pursues, and in what sense of goal? (answers offered: CLAIM-660)
-- QUESTION-045: Is a mental disorder that outlasts its trigger a protective lock-in at the individual scale, a regime kept stable by behaviour that blocks its own disconfirmation while the capacity to leave it degrades, and does cutting the maintaining link, with the regime's content held fixed, produce lasting change? (no answer offered)
-- QUESTION-054: Is there a governing level among an agent's regimes, a system that specifies control apart from the systems that carry it out, or is governance the interaction of the regimes themselves? (no answer offered)
-- QUESTION-056: When the mechanisms composing a will-organization are described by control theory and executive-control research, does that description implement the will-organization account or replace it, and what result would show the agent-level description had become idle? (no answer offered)
-- QUESTION-062: Within a single decision, does a goal govern which response becomes effective by setting the terms of the competition among responses (threshold, starting point, inhibition) rather than by selecting one? (no answer offered)
-- QUESTION-066: Does the way a course of action is held, under felt external control or for the agent's own reasons, set how long it persists once outside support is removed, with the agent's valuation of the activity held fixed? (no answer offered)
-- QUESTION-077: Is agreement among an agent's interests produced by coupling, as when each sees and follows the current majority, a different kind of integration from agreement because their valuations coincide? (no answer offered)
-- QUESTION-078: If an agent's interests need not synchronize to act as one, can differentiated interests keep distinct roles, boundaries and pathways of influence within a stable or metastable pattern of coordination, and what collective variable would show it? (no answer offered)
-- QUESTION-088: Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive? (no answer offered)
-- QUESTION-090: Under what conditions does a population of heterogeneous processes develop a self-maintaining, internally differentiated governance structure that acts coherently without suppressing the plurality of processes it emerges from? (no answer offered)
-- QUESTION-270: When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation's not being recognized at all? (no answer offered)
-- QUESTION-303: After cued traumatic recall, do people with persistent PTSD sample disambiguating peripheral context less than matched trauma-exposed controls, and does restoring that sampling during the same exposure produce lasting change that the exposure alone does not? (no answer offered)
-- QUESTION-307: In dialectical behaviour therapy, do skills-homework completion and phone coaching predict falling urges and less frequent target behaviour once baseline functioning and motivation are controlled and patients with missing diary data are kept, and does skill use between sessions mediate the change? (no answer offered)
-- QUESTION-308: Do the process effects of implementation intentions, the immediacy, efficiency under load and running without conscious intent of the planned response and the better detection of its cue, survive correction for publication bias or preregistered replication, and do they mediate goal attainment rather than merely accompany it? (no answer offered)
-- QUESTION-309: Within one design, do contingent if-then plans outperform schedule plans for the same goal, sample and outcome, does recording the plan weaken it, and does rehearsal work through the accessibility of the cue or the strength of the cue–response link? (no answer offered)
-- QUESTION-310: Does the effect of forming implementation intentions stay reliably above zero, and of the same small order, once tests published after September 2019 are added or preregistered multi-site replications are run with correction for publication bias, and does it hold outside the lab and online? (no answer offered)
-- QUESTION-311: Do synaptic eligibility traces on the scale of seconds carry learning from delayed outcomes in behaving animals, so that interfering with the trace between action and outcome abolishes learning from the delayed outcome but not from immediate ones? (no answer offered)
-- QUESTION-313: When a habit is modelled as a prior over policies that grows by counting, do the counts fitted to an animal's or a person's own choice history predict when behaviour becomes insensitive to devaluation, and when it still switches at once? (no answer offered)
-- QUESTION-314: Is the response an implementation intention specifies gated by the goal intention it serves, so that with the goal deactivated or weak the cue alone does not produce it, and does the gate survive the plan's being acted on many times? (no answer offered)
-- QUESTION-325: Is persistent avoidance in anxiety maintained by an inflated uncertainty estimate about the avoided states, as Brown, Price and Dombrovski propose, or by a pessimistic evaluation of one's own future avoidance, as Zorowitz, Momennejad and Daw propose, rather than by an inflated threat value? (no answer offered)
-- QUESTION-326: Does reducing safety behaviours lower symptoms, and instructed increases raise them, in diagnosed anxiety disorders, in pre-registered trials with active controls and masked rationale or a larger meta-analysis, once publication bias and expectancy are accounted for? (no answer offered)
-- QUESTION-327: Does available avoidance leave threat expectancy uncorrected in proportion to how few unavoided disconfirming trials it allows, in people with anxiety disorders as in healthy controls, and does performing and then losing an unsignalled avoidance response raise threat expectancy for a stimulus never paired with harm, scaling with how much the person avoided? (no answer offered)
-- QUESTION-328: Does an implemented model-based or latent-cause model of human avoidance, compared on the same data with the model-free two-factor implementations, reproduce the phenomena Mancinelli and Bach rate A or B, including residual avoidance after signalled outcome omission, and does a model without an inferential component fail them? (no answer offered)
-- QUESTION-329: In people with fear-based anxiety disorders against controls, does a systematic search with meta-analysis, or a large preregistered study, find that what differs is the adjustment of learning rate to the kind of uncertainty, noise against volatility, mainly for aversive outcomes, while overall learning rate, choice consistency and outcome valuation do not? (no answer offered)
-- QUESTION-330: How does anxiety change exploration across tasks and facets: does it reduce foraging exploration once stress and effort cost are controlled, does somatic anxiety reduce checking for threat through aversion to detecting it rather than a lower value placed on the information, and, in the same participants across more than one bandit task, does directed exploration rise with trait or cognitive anxiety and fall with state or somatic anxiety? (no answer offered)
-- QUESTION-331: In a second, preferably pre-registered sample with a cost attached to avoiding, do anxiety-disorder patients again avoid a safety cue more than controls but danger cues no more, keep a higher threat expectancy after effective avoidance, and report more relief at omissions, with rated aversiveness matched or controlled? (no answer offered)
-- QUESTION-333: Does how far fear falls within or across exposure or extinction sessions predict fear at follow-up once initial fear is controlled, in the studies Craske et al. 2014 cite or a later meta-analysis, and in well-powered clinical samples? (no answer offered)
-- QUESTION-334: Outside NASA, does an organization's first acceptance of a deviation, traced prospectively, predict widening acceptance and later failure more often than in comparable organizations that eliminate deviations, and does an independent safety function interrupt the pattern? (no answer offered)
-- QUESTION-364: When an agent's own processes revise its will-organization, what makes the result the continuation of that agent's will rather than a replacement authored by something else, and how can a history of authorization count when the standards for reading authorization are themselves revised? (no answer offered)
-- QUESTION-365: When a conflict among an agent's processes is settled neither by local accommodation nor by escalation, can it be settled by another organization taking up the demand the agent's arbitration leaves ungranted, and what would tell that apart from suppression of the demand or a change in the agent's own arbitration? (no answer offered)
-- QUESTION-367: Is an agent's representation of its own capacity to control a process a condition of that capacity's efficacy, and so one of the relations a will-organization maintains, or only its accompaniment, and what intervention would tell the two apart? (no answer offered)
-- QUESTION-372: Does a perspective's motivational threshold induce its tolerances, do those tolerances induce the organization's motivational compatibility, and does that compatibility, kept across changing contexts, give psychological flexibility or organizational effectiveness; and are those last two one property named at two scales, or two properties? (no answer offered)
-- QUESTION-407: What share of conscious time is unintentional mind-wandering, once sampling across the waking day and sleep separates it from deliberate task-unrelated thought? (no answer offered)
-- QUESTION-440: Can a relation of dynamical slaving realize the precedence, jurisdiction or suspension one process has over others in an organization, and does the authority it realizes go with the slower variable, the faster one, or neither? (no answer offered)
-- QUESTION-454: What makes one agent's authority to decide about another's body legitimate when the other has standing but cannot decide: the other's welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent's consent for an infant and an advance directive for one's own later self? (no answer offered)
-- QUESTION-467: When an organization that must act acceptably in every circumstance it cannot yet exclude learns which circumstance holds only from what its own committing actions reveal, how much must it observe before it commits, and is what only commitment would reveal lost to it? (no answer offered)
-- QUESTION-488: When an agent's own activity on a recurring conflict leaves it with a uniform change of priority among its regimes, one regime now always prevailing where another did, which outlasts the conflict and governs later conflicts of its kind but refines no distinction in its policy and enlarges no set of outcomes it can reach, is that another route to self-formation, or the will-organization's precedence settling a conflict without being transformed? (no answer offered)
-- QUESTION-504: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? (no answer offered)
+- QUESTION-045: Is a mental disorder that outlasts its trigger a protective lock-in at the individual scale, a regime kept stable by behaviour that blocks its own disconfirmation while the capacity to leave it degrades, and does cutting the maintaining link, with the regime's content held fixed, produce lasting change? (bearing on it: CLAIM-446, CLAIM-1561, CLAIM-1567, CLAIM-1569)
+- QUESTION-054: Is there a governing level among an agent's regimes, a system that specifies control apart from the systems that carry it out, or is governance the interaction of the regimes themselves? (bearing on it: CLAIM-358, CLAIM-981)
+- QUESTION-056: When the mechanisms composing a will-organization are described by control theory and executive-control research, does that description implement the will-organization account or replace it, and what result would show the agent-level description had become idle? (bearing on it: CLAIM-487, CLAIM-889, CLAIM-890)
+- QUESTION-062: Within a single decision, does a goal govern which response becomes effective by setting the terms of the competition among responses (threshold, starting point, inhibition) rather than by selecting one? (no answer offered, no claim bearing on it)
+- QUESTION-066: Does the way a course of action is held, under felt external control or for the agent's own reasons, set how long it persists once outside support is removed, with the agent's valuation of the activity held fixed? (no answer offered, no claim bearing on it)
+- QUESTION-077: Is agreement among an agent's interests produced by coupling, as when each sees and follows the current majority, a different kind of integration from agreement because their valuations coincide? (no answer offered, no claim bearing on it)
+- QUESTION-078: If an agent's interests need not synchronize to act as one, can differentiated interests keep distinct roles, boundaries and pathways of influence within a stable or metastable pattern of coordination, and what collective variable would show it? (bearing on it: CLAIM-261)
+- QUESTION-088: Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive? (bearing on it: CLAIM-286, CLAIM-336, CLAIM-888)
+- QUESTION-090: Under what conditions does a population of heterogeneous processes develop a self-maintaining, internally differentiated governance structure that acts coherently without suppressing the plurality of processes it emerges from? (bearing on it: CLAIM-285, CLAIM-286, CLAIM-597, CLAIM-1007, CLAIM-1018, CLAIM-1077, CLAIM-1081, CLAIM-1091, CLAIM-1147, CLAIM-1194)
+- QUESTION-270: When can an organization hold an evaluation that is accurate, a consummatory process registering that an outcome no longer pleases or a process whose belief keeps predicting well, and still deny it the authority to revise pursuit or the collective judgement, and how is that told apart from the evaluation's not being recognized at all? (bearing on it: CLAIM-552, CLAIM-553, CLAIM-934, CLAIM-1468, CLAIM-1490, CLAIM-1491)
+- QUESTION-303: After cued traumatic recall, do people with persistent PTSD sample disambiguating peripheral context less than matched trauma-exposed controls, and does restoring that sampling during the same exposure produce lasting change that the exposure alone does not? (bearing on it: CLAIM-1069, CLAIM-1076)
+- QUESTION-307: In dialectical behaviour therapy, do skills-homework completion and phone coaching predict falling urges and less frequent target behaviour once baseline functioning and motivation are controlled and patients with missing diary data are kept, and does skill use between sessions mediate the change? (no answer offered, no claim bearing on it)
+- QUESTION-308: Do the process effects of implementation intentions, the immediacy, efficiency under load and running without conscious intent of the planned response and the better detection of its cue, survive correction for publication bias or preregistered replication, and do they mediate goal attainment rather than merely accompany it? (no answer offered, no claim bearing on it)
+- QUESTION-309: Within one design, do contingent if-then plans outperform schedule plans for the same goal, sample and outcome, does recording the plan weaken it, and does rehearsal work through the accessibility of the cue or the strength of the cue–response link? (no answer offered, no claim bearing on it)
+- QUESTION-310: Does the effect of forming implementation intentions stay reliably above zero, and of the same small order, once tests published after September 2019 are added or preregistered multi-site replications are run with correction for publication bias, and does it hold outside the lab and online? (no answer offered, no claim bearing on it)
+- QUESTION-311: Do synaptic eligibility traces on the scale of seconds carry learning from delayed outcomes in behaving animals, so that interfering with the trace between action and outcome abolishes learning from the delayed outcome but not from immediate ones? (no answer offered, no claim bearing on it)
+- QUESTION-313: When a habit is modelled as a prior over policies that grows by counting, do the counts fitted to an animal's or a person's own choice history predict when behaviour becomes insensitive to devaluation, and when it still switches at once? (no answer offered, no claim bearing on it)
+- QUESTION-314: Is the response an implementation intention specifies gated by the goal intention it serves, so that with the goal deactivated or weak the cue alone does not produce it, and does the gate survive the plan's being acted on many times? (no answer offered, no claim bearing on it)
+- QUESTION-325: Is persistent avoidance in anxiety maintained by an inflated uncertainty estimate about the avoided states, as Brown, Price and Dombrovski propose, or by a pessimistic evaluation of one's own future avoidance, as Zorowitz, Momennejad and Daw propose, rather than by an inflated threat value? (bearing on it: CLAIM-446)
+- QUESTION-326: Does reducing safety behaviours lower symptoms, and instructed increases raise them, in diagnosed anxiety disorders, in pre-registered trials with active controls and masked rationale or a larger meta-analysis, once publication bias and expectancy are accounted for? (no answer offered, no claim bearing on it)
+- QUESTION-327: Does available avoidance leave threat expectancy uncorrected in proportion to how few unavoided disconfirming trials it allows, in people with anxiety disorders as in healthy controls, and does performing and then losing an unsignalled avoidance response raise threat expectancy for a stimulus never paired with harm, scaling with how much the person avoided? (no answer offered, no claim bearing on it)
+- QUESTION-328: Does an implemented model-based or latent-cause model of human avoidance, compared on the same data with the model-free two-factor implementations, reproduce the phenomena Mancinelli and Bach rate A or B, including residual avoidance after signalled outcome omission, and does a model without an inferential component fail them? (no answer offered, no claim bearing on it)
+- QUESTION-329: In people with fear-based anxiety disorders against controls, does a systematic search with meta-analysis, or a large preregistered study, find that what differs is the adjustment of learning rate to the kind of uncertainty, noise against volatility, mainly for aversive outcomes, while overall learning rate, choice consistency and outcome valuation do not? (no answer offered, no claim bearing on it)
+- QUESTION-330: How does anxiety change exploration across tasks and facets: does it reduce foraging exploration once stress and effort cost are controlled, does somatic anxiety reduce checking for threat through aversion to detecting it rather than a lower value placed on the information, and, in the same participants across more than one bandit task, does directed exploration rise with trait or cognitive anxiety and fall with state or somatic anxiety? (no answer offered, no claim bearing on it)
+- QUESTION-331: In a second, preferably pre-registered sample with a cost attached to avoiding, do anxiety-disorder patients again avoid a safety cue more than controls but danger cues no more, keep a higher threat expectancy after effective avoidance, and report more relief at omissions, with rated aversiveness matched or controlled? (no answer offered, no claim bearing on it)
+- QUESTION-333: Does how far fear falls within or across exposure or extinction sessions predict fear at follow-up once initial fear is controlled, in the studies Craske et al. 2014 cite or a later meta-analysis, and in well-powered clinical samples? (no answer offered, no claim bearing on it)
+- QUESTION-334: Outside NASA, does an organization's first acceptance of a deviation, traced prospectively, predict widening acceptance and later failure more often than in comparable organizations that eliminate deviations, and does an independent safety function interrupt the pattern? (no answer offered, no claim bearing on it)
+- QUESTION-364: When an agent's own processes revise its will-organization, what makes the result the continuation of that agent's will rather than a replacement authored by something else, and how can a history of authorization count when the standards for reading authorization are themselves revised? (bearing on it: CLAIM-523, CLAIM-532, CLAIM-544, CLAIM-545, CLAIM-1036)
+- QUESTION-365: When a conflict among an agent's processes is settled neither by local accommodation nor by escalation, can it be settled by another organization taking up the demand the agent's arbitration leaves ungranted, and what would tell that apart from suppression of the demand or a change in the agent's own arbitration? (bearing on it: CLAIM-358, CLAIM-484)
+- QUESTION-367: Is an agent's representation of its own capacity to control a process a condition of that capacity's efficacy, and so one of the relations a will-organization maintains, or only its accompaniment, and what intervention would tell the two apart? (bearing on it: CLAIM-047)
+- QUESTION-372: Does a perspective's motivational threshold induce its tolerances, do those tolerances induce the organization's motivational compatibility, and does that compatibility, kept across changing contexts, give psychological flexibility or organizational effectiveness; and are those last two one property named at two scales, or two properties? (bearing on it: CLAIM-548, CLAIM-550)
+- QUESTION-407: What share of conscious time is unintentional mind-wandering, once sampling across the waking day and sleep separates it from deliberate task-unrelated thought? (no answer offered, no claim bearing on it)
+- QUESTION-440: Can a relation of dynamical slaving realize the precedence, jurisdiction or suspension one process has over others in an organization, and does the authority it realizes go with the slower variable, the faster one, or neither? (bearing on it: CLAIM-344, CLAIM-423, CLAIM-982)
+- QUESTION-454: What makes one agent's authority to decide about another's body legitimate when the other has standing but cannot decide: the other's welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent's consent for an infant and an advance directive for one's own later self? (bearing on it: CLAIM-720)
+- QUESTION-467: When an organization that must act acceptably in every circumstance it cannot yet exclude learns which circumstance holds only from what its own committing actions reveal, how much must it observe before it commits, and is what only commitment would reveal lost to it? (no answer offered, no claim bearing on it)
+- QUESTION-488: When an agent's own activity on a recurring conflict leaves it with a uniform change of priority among its regimes, one regime now always prevailing where another did, which outlasts the conflict and governs later conflicts of its kind but refines no distinction in its policy and enlarges no set of outcomes it can reach, is that another route to self-formation, or the will-organization's precedence settling a conflict without being transformed? (bearing on it: CLAIM-532)
+- QUESTION-504: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? (no answer offered, no claim bearing on it)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-023 (26), Active: will-organization
-- CLAIM-347 (25), Active, interpretive: Frustration is ordinal before quantitative
-- TERM-100 (19), Active: provenance
-- TERM-094 (15), Active: action readiness
-- CLAIM-025 (13), Active, interpretive: Regime, governance and capacity fail separately
-- TERM-017 (13), Active: precedence, jurisdiction and suspension
-- CLAIM-027 (12), Active, interpretive: Effective regime set by maintained relations
-- CLAIM-523 (12), Active, interpretive: Discrepancy to action needs three achievements
-- TERM-050 (11), Active: intrapersonal synchronization
-- CLAIM-535 (9), Active, demonstrated: Policy needs one action per observation class
-- TERM-020 (9), Active: protective lock-in
-- CLAIM-079 (7), Active, demonstrated: Stability does not entail viability
-- CLAIM-345 (7), Active, demonstrated: Equal controllability rank, unequal cost
-- CLAIM-349 (7), Active, interpretive: Access, authority and action on a signal separate
-- CLAIM-099 (6), Active, interpretive: Acting and governing among regimes differ
-- CLAIM-532 (6), Active, interpretive: A discrepancy occasions self-formation
-- TERM-118 (6), Proposed: disposition
-- CLAIM-545 (5), Proposed, interpretive: Free will as governance of one's governability
-- CASE-191 (5), Active: A construction of self-formation
-- CLAIM-169 (4), Proposed, interpretive: Desynchronized valuation produces interests
-- CLAIM-404 (4), Active, interpretive: Governing an organization through its evidence
-- CLAIM-445 (4), Proposed, interpretive: Protective regimes become self-maintaining
-- TERM-061 (4), Active: practical synchronization
-- TERM-099 (4), Active: self-formation
+- TERM-023 (177), Active: will-organization
+- TERM-017 (136), Active: precedence, jurisdiction and suspension
+- TERM-019 (135), Active: action-generating regime
+- CASE-181 (133), Active: Frankfurt's unwilling addict
+- CLAIM-047 (132), Active, interpretive: Possessing a regime is not its being effective
+- CLAIM-080 (132), Active, interpretive: The agent is independently warranted
+- CLAIM-027 (130), Active, interpretive: Effective regime set by maintained relations
+- TERM-094 (124), Active: action readiness
+- CLAIM-368 (87), Active, interpretive: Frustration, not distress, is the primitive
+- CLAIM-347 (84), Active, interpretive: Frustration is ordinal before quantitative
+- TERM-020 (81), Active: protective lock-in
+- CASE-112 (76), Active: Bistable authority with a tilt
+- CASE-036 (74), Active: Self-sustaining Northstar emergency governance
+- CLAIM-025 (73), Active, interpretive: Regime, governance and capacity fail separately
+- TERM-100 (65), Active: provenance
+- CLAIM-079 (42), Active, demonstrated: Stability does not entail viability
+- CASE-116 (34), Active: Slow register, regeneration, archive
+- CLAIM-523 (24), Active, interpretive: Discrepancy to action needs three achievements
+- TERM-179 (23), Proposed: greedy agency
+- CLAIM-345 (19), Active, demonstrated: Equal controllability rank, unequal cost
+- CLAIM-535 (18), Active, demonstrated: Policy needs one action per observation class
+- CLAIM-057 (17), Active, demonstrated: Precedence, jurisdiction, suspension vary apart
+- CLAIM-349 (17), Active, interpretive: Access, authority and action on a signal separate
+- CLAIM-086 (16), Active, interpretive: Constraints may not govern their own authority
+- CLAIM-352 (15), Active, interpretive: Sen's two freedoms map reach and organization
+- CLAIM-410 (15), Active, interpretive: Removing a constraint reshapes governance profile
+- TERM-099 (15), Active: self-formation
+- TERM-050 (14), Active: intrapersonal synchronization
+- TERM-118 (14), Proposed: disposition
+- CLAIM-404 (13), Active, interpretive: Governing an organization through its evidence
+- CLAIM-675 (13), Active, demonstrated: Assess support by capability trajectory
+- CLAIM-099 (12), Active, interpretive: Acting and governing among regimes differ
+- CLAIM-443 (11), Active, interpretive: A learned prior over who governs
+- CLAIM-540 (11), Active, demonstrated: Dirichlet persistence is observer learning
+- CASE-138 (11), Active: Challenger to Columbia
+- CLAIM-532 (10), Active, interpretive: A discrepancy occasions self-formation
+- CLAIM-542 (10), Active, demonstrated: Sensitivity does not fix control's allocation
+- CLAIM-550 (10), Active, demonstrated: Tolerance derives from activation threshold
+- CLAIM-354 (8), Active, interpretive: Free will and autonomy come in degrees
+- CLAIM-446 (8), Active, interpretive: Anxiety may be governance-maintained
+- CLAIM-169 (7), Proposed, interpretive: Desynchronized valuation produces interests
+- CLAIM-445 (7), Proposed, interpretive: Protective regimes become self-maintaining
+- CLAIM-533 (7), Active, interpretive: Chaotic sensitivity is not control
+- TERM-061 (7), Active: practical synchronization
+- CASE-135 (7), Active: The Brookhollow Apartments fire, Wichita
+- CASE-191 (7), Active: A construction of self-formation
+- CLAIM-545 (6), Proposed, interpretive: Free will as governance of one's governability
+- CLAIM-1104 (6), Proposed, interpretive: Revisable constraints matched to demand timescales
+- CASE-109 (6), Active: Override versus accommodation of inner conflict
+- CASE-129 (6), Active: The alarm that learned and the one disabled
+- CLAIM-422 (5), Active, interpretive: A recorded correction is not a maintained one
+- CLAIM-703 (5), Active, interpretive: Manipulation can create a genuine obligation
+- CLAIM-1293 (5), Proposed, interpretive: Contracts can form between processes
+- TERM-067 (5), Active: governance-response profile
+- CASE-003 (5), Active: Northstar-A and Northstar-B
+- CASE-342 (5), Proposed: The dependence rule on the record's cases
+- CLAIM-357 (4), Active, interpretive: Frustration residual and regret are not thwarting
+- CLAIM-549 (4), Active, demonstrated: Quiescence is not compatibility
+- CLAIM-916 (4), Proposed, interpretive: What realizes a capacity fixes its constraints
+- CLAIM-1239 (4), Proposed, interpretive: Contract-like relations govern deviation
 - TERM-193 (4), Proposed: affective capture
-- CASE-116 (4), Active: Slow register, regeneration, archive
+- CASE-125 (4), Active: A hidden governance bit
 - CLAIM-162 (3), Proposed, interpretive: Flow is effortless because valuations coincide
+- CLAIM-261 (3), Active, interpretive: Acting as one needs no synchronization
 - CLAIM-407 (3), Active, demonstrated: Informational closure need not keep interventions
-- CLAIM-542 (3), Active, demonstrated: Sensitivity does not fix control's allocation
-- CLAIM-549 (3), Active, demonstrated: Quiescence is not compatibility
-- CLAIM-675 (3), Active, demonstrated: Assess support by capability trajectory
-- CLAIM-916 (3), Proposed, interpretive: What realizes a capacity fixes its constraints
-- CLAIM-1239 (3), Proposed, interpretive: Contract-like relations govern deviation
-- TERM-019 (3), Active: action-generating regime
-- TERM-067 (3), Active: governance-response profile
-- TERM-179 (3), Proposed: greedy agency
-- CASE-003 (3), Active: Northstar-A and Northstar-B
-- CASE-112 (3), Active: Bistable authority with a tilt
-- CASE-138 (3), Active: Challenger to Columbia
+- CLAIM-738 (3), Active, interpretive: Rights, demands and commitments are distinct
+- CLAIM-1066 (3), Proposed, interpretive: Slow modes carry identity, must stay controllable
+- CASE-013 (3), Active: The reluctant writer
+- CASE-074 (3), Active: Twitch Plays Pokémon: democracy mode
 - CASE-244 (3), Proposed: Toxoplasma gondii and ant-manipulating fungi
+- CASE-309 (3), Proposed: The manipulated will's unmanipulated twin
 - CASE-310 (3), Proposed: A manipulated will
-- CASE-342 (3), Proposed: The dependence rule on the record's cases
 - CASE-430 (3), Proposed: Coupled competence and valuation model of interest
 
-Promotion candidates (Proposed, 5 or more rest on it): TERM-118, CLAIM-545.
+Promotion candidates (Proposed, 5 or more rest on it): TERM-179, TERM-118, CLAIM-169, CLAIM-445, CLAIM-545, CLAIM-1104, CLAIM-1293, CASE-342.
 
 ## Derived but not yet adopted
 
@@ -417,46 +447,46 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-347, Active (interpretive, thesis), 25 rest on it: Frustration is ordinal before quantitative [rests_on CLAIM-368] (also: distributed-agency)
-- CLAIM-025, Active (interpretive, thesis), 13 rest on it: Regime, governance and capacity fail separately [grounds CASE-036, CASE-112; uses TERM-020; complements CLAIM-445, CLAIM-540] (also: realizability)
-- CLAIM-027, Active (interpretive, thesis), 12 rest on it: Effective regime set by maintained relations [rests_on CLAIM-047, CLAIM-080; uses TERM-023, TERM-019; answers QUESTION-015; complements CLAIM-159, CLAIM-354, CLAIM-465, CLAIM-539]
-- CLAIM-523, Active (interpretive, thesis), 12 rest on it: Discrepancy to action needs three achievements [uses TERM-023; bears_on QUESTION-364; complements CLAIM-349, CLAIM-344, CLAIM-535] (also: distributed-agency, self-correction, scholarly-publishing)
-- CLAIM-535, Active (demonstrated, thesis), 9 rest on it: Policy needs one action per observation class [grounds THEORY-1096; complements CLAIM-523, CLAIM-354, CLAIM-537] (also: formal-apparatus, distributed-agency, learning-and-inquiry, self-correction)
-- CLAIM-079, Active (demonstrated, thesis), 7 rest on it: Stability does not entail viability [grounds THEORY-134, THEORY-132] (also: formal-apparatus)
-- CLAIM-345, Active (demonstrated, thesis), 7 rest on it: Equal controllability rank, unequal cost (also: formal-apparatus)
-- CLAIM-349, Active (interpretive, thesis), 7 rest on it: Access, authority and action on a signal separate [rests_on CLAIM-025, CLAIM-027; uses TERM-020; complements CLAIM-443, CLAIM-523]
-- CLAIM-099, Active (interpretive, thesis), 6 rest on it: Acting and governing among regimes differ [uses TERM-023, TERM-020] (also: governing-possibility)
-- CLAIM-532, Active (interpretive, thesis), 6 rest on it: A discrepancy occasions self-formation [rests_on CLAIM-025, CLAIM-347, CLAIM-540, CLAIM-535; uses TERM-100, TERM-099, TERM-023; bears_on QUESTION-364, QUESTION-488; complements CLAIM-545, CLAIM-544] (also: distributed-agency)
-- CLAIM-404, Active (interpretive, thesis), 4 rest on it: Governing an organization through its evidence [rests_on CLAIM-410; grounds THEORY-404, THEORY-146, THEORY-844, THEORY-855, THEORY-837, THEORY-851, THEORY-850, THEORY-833, THEORY-856; uses TERM-100; bears_on QUESTION-071; complements CLAIM-359, CLAIM-533, CLAIM-627] (also: distributed-agency)
+- CLAIM-047, Active (interpretive, thesis), 132 rest on it: Possessing a regime is not its being effective [grounds CASE-181; uses TERM-019; bears_on QUESTION-367; complements CLAIM-459]
+- CLAIM-080, Active (interpretive, supposed), 132 rest on it: The agent is independently warranted
+- CLAIM-027, Active (interpretive, thesis), 130 rest on it: Effective regime set by maintained relations [rests_on CLAIM-047, CLAIM-080; uses TERM-023, TERM-019; answers QUESTION-015; complements CLAIM-159, CLAIM-354, CLAIM-465, CLAIM-539]
+- CLAIM-368, Active (interpretive, thesis), 87 rest on it: Frustration, not distress, is the primitive [rests_on CLAIM-027] (also: distributed-agency)
+- CLAIM-347, Active (interpretive, thesis), 84 rest on it: Frustration is ordinal before quantitative [rests_on CLAIM-368] (also: distributed-agency)
+- CLAIM-025, Active (interpretive, thesis), 73 rest on it: Regime, governance and capacity fail separately [grounds CASE-036, CASE-112; uses TERM-020; complements CLAIM-445, CLAIM-540] (also: realizability)
+- CLAIM-079, Active (demonstrated, thesis), 42 rest on it: Stability does not entail viability [grounds THEORY-134, THEORY-132] (also: formal-apparatus)
+- CLAIM-523, Active (interpretive, thesis), 24 rest on it: Discrepancy to action needs three achievements [uses TERM-023; bears_on QUESTION-364; complements CLAIM-349, CLAIM-344, CLAIM-535] (also: distributed-agency, self-correction, scholarly-publishing)
+- CLAIM-345, Active (demonstrated, thesis), 19 rest on it: Equal controllability rank, unequal cost (also: formal-apparatus)
+- CLAIM-535, Active (demonstrated, thesis), 18 rest on it: Policy needs one action per observation class [grounds THEORY-1096; complements CLAIM-523, CLAIM-354, CLAIM-537] (also: formal-apparatus, distributed-agency, learning-and-inquiry, self-correction)
+- CLAIM-057, Active (demonstrated, thesis), 17 rest on it: Precedence, jurisdiction, suspension vary apart [uses TERM-017]
+- CLAIM-349, Active (interpretive, thesis), 17 rest on it: Access, authority and action on a signal separate [rests_on CLAIM-025, CLAIM-027; uses TERM-020; complements CLAIM-443, CLAIM-523]
+- CLAIM-086, Active (interpretive, thesis), 16 rest on it: Constraints may not govern their own authority [uses TERM-017]
+- CLAIM-352, Active (interpretive, thesis), 15 rest on it: Sen's two freedoms map reach and organization [rests_on CLAIM-079, CLAIM-027; complements CLAIM-354, CLAIM-410, CLAIM-545] (also: flourishing-and-meaning)
+- CLAIM-410, Active (interpretive, thesis), 15 rest on it: Removing a constraint reshapes governance profile [rests_on CLAIM-086, CLAIM-057; grounds THEORY-149; uses TERM-017, TERM-023; complements CLAIM-352, CLAIM-354, CLAIM-359] (also: distributed-agency)
+- CLAIM-404, Active (interpretive, thesis), 13 rest on it: Governing an organization through its evidence [rests_on CLAIM-410; grounds THEORY-404, THEORY-146, THEORY-844, THEORY-855, THEORY-837, THEORY-851, THEORY-850, THEORY-833, THEORY-856; uses TERM-100; bears_on QUESTION-071; complements CLAIM-359, CLAIM-533, CLAIM-627] (also: distributed-agency)
+- CLAIM-675, Active (demonstrated, thesis), 13 rest on it: Assess support by capability trajectory [rests_on CLAIM-352] (also: transient-support, flourishing-and-meaning)
+- CLAIM-099, Active (interpretive, thesis), 12 rest on it: Acting and governing among regimes differ [uses TERM-023, TERM-020] (also: governing-possibility)
+- CLAIM-443, Active (interpretive, thesis), 11 rest on it: A learned prior over who governs [complements CLAIM-349, CLAIM-344, CLAIM-364, CLAIM-358] (also: distributed-agency)
+- CLAIM-540, Active (demonstrated, disclaimed), 11 rest on it: Dirichlet persistence is observer learning [uses TERM-099, TERM-023; complements CLAIM-025] (also: formal-apparatus)
+- CLAIM-532, Active (interpretive, thesis), 10 rest on it: A discrepancy occasions self-formation [rests_on CLAIM-025, CLAIM-347, CLAIM-540, CLAIM-535; uses TERM-100, TERM-099, TERM-023; bears_on QUESTION-364, QUESTION-488; complements CLAIM-545, CLAIM-544] (also: distributed-agency)
+- CLAIM-542, Active (demonstrated, thesis), 10 rest on it: Sensitivity does not fix control's allocation [rests_on CLAIM-345; complements CLAIM-354] (also: formal-apparatus)
+- CLAIM-550, Active (demonstrated, thesis), 10 rest on it: Tolerance derives from activation threshold [rests_on CLAIM-347; bears_on QUESTION-372; complements CLAIM-534, CLAIM-548, CLAIM-549, CLAIM-553] (also: formal-apparatus)
+- CLAIM-354, Active (interpretive, thesis), 8 rest on it: Free will and autonomy come in degrees [rests_on CLAIM-079, CLAIM-025, CLAIM-345; grounds THEORY-134, THEORY-654; complements CLAIM-122, CLAIM-027, CLAIM-352, CLAIM-410, CLAIM-527, CLAIM-535, CLAIM-537, CLAIM-542]
+- CLAIM-446, Active (interpretive, thesis), 8 rest on it: Anxiety may be governance-maintained [rests_on CLAIM-443, CLAIM-349; grounds THEORY-285, THEORY-901, THEORY-920, THEORY-903; uses TERM-020; bears_on QUESTION-325, QUESTION-045; complements CLAIM-551] (also: organizational-affect)
+- CLAIM-533, Active (interpretive, thesis), 7 rest on it: Chaotic sensitivity is not control [rests_on CLAIM-354, CLAIM-345, CLAIM-542; grounds LIT-1961, LIT-1958, THEORY-121, THEORY-1323; bears_on QUESTION-071; complements CLAIM-404]
+- CLAIM-422, Active (interpretive, thesis), 5 rest on it: A recorded correction is not a maintained one [rests_on CLAIM-025; grounds CASE-138, CASE-135; complements CLAIM-465]
+- CLAIM-703, Active (interpretive, thesis), 5 rest on it: Manipulation can create a genuine obligation [bears_on QUESTION-071; complements CLAIM-404] (also: organizational-normativity, dependence-and-domination, rightful-power)
+- CLAIM-357, Active (interpretive, thesis), 4 rest on it: Frustration residual and regret are not thwarting [rests_on CLAIM-368] (also: distributed-agency)
+- CLAIM-549, Active (demonstrated, thesis), 4 rest on it: Quiescence is not compatibility [rests_on CLAIM-347; grounds CASE-129, CASE-109; uses TERM-094; complements CLAIM-534, CLAIM-459, CLAIM-550, CLAIM-553] (also: formal-apparatus, distributed-agency)
+- CLAIM-261, Active (interpretive, thesis), 3 rest on it: Acting as one needs no synchronization [uses TERM-050; answers QUESTION-304; bears_on QUESTION-078; complements CLAIM-162, CLAIM-198]
 - CLAIM-407, Active (demonstrated, thesis), 3 rest on it: Informational closure need not keep interventions [grounds THEORY-820, THEORY-424, CASE-125, THEORY-848; uses TERM-067, TERM-023; corroborates CLAIM-122] (also: formal-apparatus)
-- CLAIM-542, Active (demonstrated, thesis), 3 rest on it: Sensitivity does not fix control's allocation [rests_on CLAIM-345; complements CLAIM-354] (also: formal-apparatus)
-- CLAIM-549, Active (demonstrated, thesis), 3 rest on it: Quiescence is not compatibility [rests_on CLAIM-347; grounds CASE-129, CASE-109; uses TERM-094; complements CLAIM-534, CLAIM-459, CLAIM-550, CLAIM-553] (also: formal-apparatus, distributed-agency)
-- CLAIM-675, Active (demonstrated, thesis), 3 rest on it: Assess support by capability trajectory [rests_on CLAIM-352] (also: transient-support, flourishing-and-meaning)
-- CLAIM-047, Active (interpretive, thesis), 2 rest on it: Possessing a regime is not its being effective [grounds CASE-181; uses TERM-019; bears_on QUESTION-367; complements CLAIM-459]
-- CLAIM-057, Active (demonstrated, thesis), 2 rest on it: Precedence, jurisdiction, suspension vary apart [uses TERM-017]
-- CLAIM-080, Active (interpretive, supposed), 2 rest on it: The agent is independently warranted
-- CLAIM-352, Active (interpretive, thesis), 2 rest on it: Sen's two freedoms map reach and organization [rests_on CLAIM-079, CLAIM-027; complements CLAIM-354, CLAIM-410, CLAIM-545] (also: flourishing-and-meaning)
-- CLAIM-354, Active (interpretive, thesis), 2 rest on it: Free will and autonomy come in degrees [rests_on CLAIM-079, CLAIM-025, CLAIM-345; grounds THEORY-134, THEORY-654; complements CLAIM-122, CLAIM-027, CLAIM-352, CLAIM-410, CLAIM-527, CLAIM-535, CLAIM-537, CLAIM-542]
-- CLAIM-357, Active (interpretive, thesis), 2 rest on it: Frustration residual and regret are not thwarting [rests_on CLAIM-368] (also: distributed-agency)
-- CLAIM-368, Active (interpretive, thesis), 2 rest on it: Frustration, not distress, is the primitive [rests_on CLAIM-027] (also: distributed-agency)
-- CLAIM-410, Active (interpretive, thesis), 2 rest on it: Removing a constraint reshapes governance profile [rests_on CLAIM-086, CLAIM-057; grounds THEORY-149; uses TERM-017, TERM-023; complements CLAIM-352, CLAIM-354, CLAIM-359] (also: distributed-agency)
-- CLAIM-443, Active (interpretive, thesis), 2 rest on it: A learned prior over who governs [complements CLAIM-349, CLAIM-344, CLAIM-364, CLAIM-358] (also: distributed-agency)
+- CLAIM-738, Active (interpretive, thesis), 3 rest on it: Rights, demands and commitments are distinct [complements CLAIM-523] (also: organizational-normativity)
 - CLAIM-534, Active (interpretive, thesis), 2 rest on it: Motivational integration as demands jointly met [rests_on CLAIM-347, CLAIM-357, CLAIM-079; grounds THEORY-134; complements CLAIM-545, CLAIM-549, CLAIM-550, CLAIM-554]
-- CLAIM-550, Active (demonstrated, thesis), 2 rest on it: Tolerance derives from activation threshold [rests_on CLAIM-347; bears_on QUESTION-372; complements CLAIM-534, CLAIM-548, CLAIM-549, CLAIM-553] (also: formal-apparatus)
-- CLAIM-703, Active (interpretive, thesis), 2 rest on it: Manipulation can create a genuine obligation [bears_on QUESTION-071; complements CLAIM-404] (also: organizational-normativity, dependence-and-domination, rightful-power)
+- CLAIM-554, Active (interpretive, thesis), 2 rest on it: Niche differentiation relieves frustration [rests_on CLAIM-347; complements CLAIM-534] (also: distributed-agency)
 - CLAIM-022, Active (interpretive, disclaimed), 1 rest on it: Efficacy does not settle whose the will is [grounds LIT-292; uses TERM-100]
-- CLAIM-086, Active (interpretive, thesis), 1 rest on it: Constraints may not govern their own authority [uses TERM-017]
 - CLAIM-122, Active (interpretive, thesis), 1 rest on it: Will-organization is no higher-order preference [grounds CASE-013, CASE-003; uses TERM-023; complements CLAIM-354, CLAIM-459, CLAIM-482; objects_to CLAIM-089]
-- CLAIM-261, Active (interpretive, thesis), 1 rest on it: Acting as one needs no synchronization [uses TERM-050; answers QUESTION-304; bears_on QUESTION-078; complements CLAIM-162, CLAIM-198]
 - CLAIM-341, Active (interpretive, thesis), 1 rest on it: The lucid loop runs judgement to observation [grounds LIT-1181, THEORY-419, LIT-1196, LIT-1188; complements CLAIM-336, CLAIM-447] (also: distributed-agency, pragmatic-transport)
-- CLAIM-422, Active (interpretive, thesis), 1 rest on it: A recorded correction is not a maintained one [rests_on CLAIM-025; grounds CASE-138, CASE-135; complements CLAIM-465]
-- CLAIM-446, Active (interpretive, thesis), 1 rest on it: Anxiety may be governance-maintained [rests_on CLAIM-443, CLAIM-349; grounds THEORY-285, THEORY-901, THEORY-920, THEORY-903; uses TERM-020; bears_on QUESTION-325, QUESTION-045; complements CLAIM-551] (also: organizational-affect)
 - CLAIM-482, Active (interpretive, counter), 1 rest on it: Revealed preference is fitted to authority [grounds CASE-003; complements CLAIM-122; objects_to CLAIM-089]
-- CLAIM-533, Active (interpretive, thesis), 1 rest on it: Chaotic sensitivity is not control [rests_on CLAIM-354, CLAIM-345, CLAIM-542; grounds LIT-1961, LIT-1958, THEORY-121, THEORY-1323; bears_on QUESTION-071; complements CLAIM-404]
 - CLAIM-537, Active (demonstrated, thesis), 1 rest on it: Robust compatibility as a cycle inequality [grounds LIT-1975; complements CLAIM-354, CLAIM-535, CLAIM-551] (also: formal-apparatus, distributed-agency)
-- CLAIM-540, Active (demonstrated, disclaimed), 1 rest on it: Dirichlet persistence is observer learning [uses TERM-099, TERM-023; complements CLAIM-025] (also: formal-apparatus)
-- CLAIM-554, Active (interpretive, thesis), 1 rest on it: Niche differentiation relieves frustration [rests_on CLAIM-347; complements CLAIM-534] (also: distributed-agency)
-- CLAIM-738, Active (interpretive, thesis), 1 rest on it: Rights, demands and commitments are distinct [complements CLAIM-523] (also: organizational-normativity)
 - CLAIM-1051, Active (demonstrated, thesis), 1 rest on it: Governance change rate bounds tracking error [complements CLAIM-1010] (also: realizability)
 - CLAIM-1075, Active (interpretive, thesis), 1 rest on it: Flow-regulation, not flow, is the achievement [uses TERM-061; complements CLAIM-1139] (also: record-as-apparatus)
 - CLAIM-1152, Active (demonstrated, thesis), 1 rest on it: Identity stabilization as temporal filtering [complements CLAIM-1104] (also: realizability)
@@ -482,21 +512,21 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1010, Active (demonstrated, thesis), 0 rest on it: Slow revision fails short-horizon demands (also: realizability)
 - CLAIM-1139, Active (interpretive, thesis), 0 rest on it: Governed records are not learned coordination [uses TERM-050, TERM-061; complements CLAIM-358] (also: record-as-apparatus)
 - CLAIM-1187, Active (interpretive, thesis), 0 rest on it: Wu-wei: dynamics perspectives over sinology
-- CLAIM-545, Proposed (interpretive, thesis), 5 rest on it: Free will as governance of one's governability [rests_on CLAIM-354, CLAIM-523, CLAIM-025, CLAIM-027, CLAIM-404, CLAIM-533; bears_on QUESTION-364, QUESTION-071; complements CLAIM-352, CLAIM-532, CLAIM-534]
-- CLAIM-169, Proposed (interpretive, thesis), 4 rest on it: Desynchronized valuation produces interests [grounds THEORY-067; uses TERM-050; bears_on QUESTION-034]
-- CLAIM-445, Proposed (interpretive, thesis), 4 rest on it: Protective regimes become self-maintaining [rests_on CLAIM-446; grounds THEORY-885, THEORY-911, THEORY-898, LIT-1473, LIT-1478, LIT-1487, LIT-1489; uses TERM-020; complements CLAIM-025, CLAIM-359, CLAIM-423] (also: distributed-agency)
+- CLAIM-169, Proposed (interpretive, thesis), 7 rest on it: Desynchronized valuation produces interests [grounds THEORY-067; uses TERM-050; bears_on QUESTION-034]
+- CLAIM-445, Proposed (interpretive, thesis), 7 rest on it: Protective regimes become self-maintaining [rests_on CLAIM-446; grounds THEORY-885, THEORY-911, THEORY-898, LIT-1473, LIT-1478, LIT-1487, LIT-1489; uses TERM-020; complements CLAIM-025, CLAIM-359, CLAIM-423] (also: distributed-agency)
+- CLAIM-545, Proposed (interpretive, thesis), 6 rest on it: Free will as governance of one's governability [rests_on CLAIM-354, CLAIM-523, CLAIM-025, CLAIM-027, CLAIM-404, CLAIM-533; bears_on QUESTION-364, QUESTION-071; complements CLAIM-352, CLAIM-532, CLAIM-534]
+- CLAIM-1104, Proposed (interpretive, thesis), 6 rest on it: Revisable constraints matched to demand timescales [rests_on CLAIM-025; complements CLAIM-1144] (also: realizability)
+- CLAIM-1293, Proposed (interpretive, thesis), 5 rest on it: Contracts can form between processes [uses TERM-017] (also: organizational-normativity, distributed-agency)
+- CLAIM-916, Proposed (interpretive, thesis), 4 rest on it: What realizes a capacity fixes its constraints [grounds THEORY-134, CASE-342]
+- CLAIM-1239, Proposed (interpretive, thesis), 4 rest on it: Contract-like relations govern deviation [rests_on CLAIM-1293; complements CLAIM-358, CLAIM-364] (also: distributed-agency, nucleating-argument)
 - CLAIM-162, Proposed (interpretive, thesis), 3 rest on it: Flow is effortless because valuations coincide [rests_on CLAIM-169; grounds THEORY-070; uses TERM-050; answers QUESTION-034; complements CLAIM-156, CLAIM-261, CLAIM-358, CLAIM-541]
-- CLAIM-916, Proposed (interpretive, thesis), 3 rest on it: What realizes a capacity fixes its constraints [grounds THEORY-134, CASE-342]
-- CLAIM-1239, Proposed (interpretive, thesis), 3 rest on it: Contract-like relations govern deviation [rests_on CLAIM-1293; complements CLAIM-358, CLAIM-364] (also: distributed-agency, nucleating-argument)
+- CLAIM-1066, Proposed (interpretive, thesis), 3 rest on it: Slow modes carry identity, must stay controllable [rests_on CLAIM-1104] (also: realizability)
 - CLAIM-336, Proposed (interpretive, thesis), 2 rest on it: Transport and will-organization are one model [uses TERM-019, TERM-023; bears_on QUESTION-088; complements CLAIM-341] (also: distributed-agency, pragmatic-transport)
 - CLAIM-358, Proposed (interpretive, thesis), 2 rest on it: Local accommodation amortizes arbitration [rests_on CLAIM-261; grounds THEORY-070; uses TERM-061; bears_on QUESTION-054, QUESTION-365; complements CLAIM-162, CLAIM-362, CLAIM-443, CLAIM-541]
 - CLAIM-364, Proposed (interpretive, counter), 2 rest on it: Silenced and negotiating processes look alike [grounds THEORY-1118; complements CLAIM-443, CLAIM-553] (also: authenticity)
 - CLAIM-541, Proposed (interpretive, thesis), 2 rest on it: Wu-wei as well-placed control [complements CLAIM-162, CLAIM-358]
 - CLAIM-868, Proposed (interpretive, thesis), 2 rest on it: Only a formation record reveals manipulation [rests_on CLAIM-027; grounds CASE-310, CASE-309, CASE-191, THEORY-1118; uses TERM-023, TERM-100; answers QUESTION-071; corroborates CLAIM-022]
-- CLAIM-1066, Proposed (interpretive, thesis), 2 rest on it: Slow modes carry identity, must stay controllable [rests_on CLAIM-1104] (also: realizability)
-- CLAIM-1104, Proposed (interpretive, thesis), 2 rest on it: Revisable constraints matched to demand timescales [rests_on CLAIM-025; complements CLAIM-1144] (also: realizability)
 - CLAIM-1220, Proposed (interpretive, thesis), 2 rest on it: Unity of activity is not unity of authority [grounds LIT-3252] (also: rightful-power)
-- CLAIM-1293, Proposed (interpretive, thesis), 2 rest on it: Contracts can form between processes [uses TERM-017] (also: organizational-normativity, distributed-agency)
 - CLAIM-1489, Proposed (interpretive, thesis), 2 rest on it: Any process can signal obstruction, but only some can register pleasantness (also: organizational-affect, distributed-agency)
 - CLAIM-423, Proposed (interpretive, thesis), 1 rest on it: Political timescales are not merely nested [bears_on QUESTION-440; complements CLAIM-445] (also: distributed-agency)
 - CLAIM-527, Proposed (interpretive, thesis), 1 rest on it: Viable reach, valence and emotion are three [rests_on CLAIM-079; uses TERM-094; complements CLAIM-442, CLAIM-354] (also: organizational-affect)
@@ -656,20 +686,20 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-023, Active, 26 rest on it: will-organization [complements TERM-100]
-- TERM-100, Active, 19 rest on it: provenance [complements TERM-023, TERM-099]
-- TERM-094, Active, 15 rest on it: action readiness [complements TERM-017; draws_on THEORY-055, THEORY-2334]
-- TERM-017, Active, 13 rest on it: precedence, jurisdiction and suspension [complements TERM-094]
-- TERM-050, Active, 11 rest on it: intrapersonal synchronization [complements TERM-061; draws_on THEORY-062, THEORY-067, THEORY-070]
-- TERM-020, Active, 9 rest on it: protective lock-in
-- TERM-061, Active, 4 rest on it: practical synchronization [complements TERM-050]
-- TERM-099, Active, 4 rest on it: self-formation [complements TERM-100; draws_on THEORY-1746; refines TERM-023]
-- TERM-019, Active, 3 rest on it: action-generating regime [complements TERM-118]
-- TERM-067, Active, 3 rest on it: governance-response profile [draws_on THEORY-843, THEORY-848, THEORY-849]
+- TERM-023, Active, 177 rest on it: will-organization [complements TERM-100]
+- TERM-017, Active, 136 rest on it: precedence, jurisdiction and suspension [complements TERM-094]
+- TERM-019, Active, 135 rest on it: action-generating regime [complements TERM-118]
+- TERM-094, Active, 124 rest on it: action readiness [complements TERM-017; draws_on THEORY-055, THEORY-2334]
+- TERM-020, Active, 81 rest on it: protective lock-in
+- TERM-100, Active, 65 rest on it: provenance [complements TERM-023, TERM-099]
+- TERM-099, Active, 15 rest on it: self-formation [complements TERM-100; draws_on THEORY-1746; refines TERM-023]
+- TERM-050, Active, 14 rest on it: intrapersonal synchronization [complements TERM-061; draws_on THEORY-062, THEORY-067, THEORY-070]
+- TERM-061, Active, 7 rest on it: practical synchronization [complements TERM-050]
+- TERM-067, Active, 5 rest on it: governance-response profile [draws_on THEORY-843, THEORY-848, THEORY-849]
 - TERM-102, Active, 1 rest on it: higher-order volition [draws_on THEORY-120]
-- TERM-118, Proposed, 6 rest on it: disposition [complements TERM-019; draws_on THEORY-670]
+- TERM-179, Proposed, 23 rest on it: greedy agency (also: organizational-normativity)
+- TERM-118, Proposed, 14 rest on it: disposition [complements TERM-019; draws_on THEORY-670]
 - TERM-193, Proposed, 4 rest on it: affective capture (also: organizational-affect)
-- TERM-179, Proposed, 3 rest on it: greedy agency (also: organizational-normativity)
 - TERM-174, Proposed, 2 rest on it: operational standing [complements TERM-017] (also: organizational-normativity)
 - TERM-003, Superseded, 1 rest on it: will (higher-order attractor)
 - TERM-079, Proposed, 0 rest on it: belief [draws_on THEORY-127, THEORY-536, THEORY-538]
@@ -679,23 +709,23 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CASE
 
-- CASE-191, Active, 5 rest on it: A construction of self-formation [illustrates CLAIM-532; draws_on THEORY-040, THEORY-1118, THEORY-328, THEORY-047, THEORY-054]
-- CASE-116, Active, 4 rest on it: Slow register, regeneration, archive [bears_on QUESTION-440] (also: distributed-agency)
-- CASE-003, Active, 3 rest on it: Northstar-A and Northstar-B
-- CASE-112, Active, 3 rest on it: Bistable authority with a tilt [illustrates CLAIM-122; draws_on THEORY-029]
-- CASE-138, Active, 3 rest on it: Challenger to Columbia (also: distributed-agency, organization-of-perspective, self-correction)
+- CASE-181, Active, 133 rest on it: Frankfurt's unwilling addict
+- CASE-112, Active, 76 rest on it: Bistable authority with a tilt [illustrates CLAIM-122; draws_on THEORY-029]
+- CASE-036, Active, 74 rest on it: Self-sustaining Northstar emergency governance [illustrates CLAIM-025]
+- CASE-116, Active, 34 rest on it: Slow register, regeneration, archive [bears_on QUESTION-440] (also: distributed-agency)
+- CASE-138, Active, 11 rest on it: Challenger to Columbia (also: distributed-agency, organization-of-perspective, self-correction)
+- CASE-135, Active, 7 rest on it: The Brookhollow Apartments fire, Wichita [illustrates CLAIM-027]
+- CASE-191, Active, 7 rest on it: A construction of self-formation [illustrates CLAIM-532; draws_on THEORY-040, THEORY-1118, THEORY-328, THEORY-047, THEORY-054]
+- CASE-109, Active, 6 rest on it: Override versus accommodation of inner conflict [bears_on QUESTION-077; illustrates CLAIM-358]
+- CASE-129, Active, 6 rest on it: The alarm that learned and the one disabled [illustrates CLAIM-349, CLAIM-364] (also: authenticity)
+- CASE-003, Active, 5 rest on it: Northstar-A and Northstar-B
+- CASE-125, Active, 4 rest on it: A hidden governance bit [illustrates CLAIM-122, CLAIM-407; draws_on THEORY-848, THEORY-849, THEORY-843, THEORY-820]
+- CASE-013, Active, 3 rest on it: The reluctant writer [illustrates CLAIM-261]
+- CASE-074, Active, 3 rest on it: Twitch Plays Pokémon: democracy mode [bears_on QUESTION-077; illustrates CLAIM-262, CLAIM-122, CLAIM-261; draws_on THEORY-068]
 - CASE-002, Active, 2 rest on it: Northstar classification
-- CASE-013, Active, 2 rest on it: The reluctant writer [illustrates CLAIM-261]
-- CASE-036, Active, 2 rest on it: Self-sustaining Northstar emergency governance [illustrates CLAIM-025]
-- CASE-109, Active, 2 rest on it: Override versus accommodation of inner conflict [bears_on QUESTION-077; illustrates CLAIM-358]
-- CASE-125, Active, 2 rest on it: A hidden governance bit [illustrates CLAIM-122, CLAIM-407; draws_on THEORY-848, THEORY-849, THEORY-843, THEORY-820]
-- CASE-129, Active, 2 rest on it: The alarm that learned and the one disabled [illustrates CLAIM-349, CLAIM-364] (also: authenticity)
-- CASE-135, Active, 2 rest on it: The Brookhollow Apartments fire, Wichita [illustrates CLAIM-027]
+- CASE-325, Active, 2 rest on it: Northstar as a will-organization, simulated [bears_on QUESTION-056] (also: distributed-agency)
 - CASE-016, Active, 1 rest on it: The Dual State
 - CASE-051, Active, 1 rest on it: The absorbed writer [illustrates CLAIM-162, CLAIM-261]
-- CASE-074, Active, 1 rest on it: Twitch Plays Pokémon: democracy mode [bears_on QUESTION-077; illustrates CLAIM-262, CLAIM-122, CLAIM-261; draws_on THEORY-068]
-- CASE-181, Active, 1 rest on it: Frankfurt's unwilling addict
-- CASE-325, Active, 1 rest on it: Northstar as a will-organization, simulated [bears_on QUESTION-056] (also: distributed-agency)
 - CASE-346, Active, 1 rest on it: The self-protecting sentry, run [illustrates CLAIM-446, CLAIM-443, CLAIM-445] (also: distributed-agency)
 - CASE-023, Active, 0 rest on it: Northstar [illustrates CLAIM-027]
 - CASE-034, Active, 0 rest on it: The thermostat and the adaptive controller [illustrates CLAIM-116; counterexample_to CLAIM-062]
@@ -704,15 +734,15 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-128, Active, 0 rest on it: The voluntary delegation [illustrates CLAIM-344; draws_on THEORY-067, THEORY-1285] (also: authenticity)
 - CASE-134, Active, 0 rest on it: Northstar's commander handoff
 - CASE-188, Active, 0 rest on it: Corrigible resolve versus entrenchment [illustrates CLAIM-344; draws_on THEORY-1777, THEORY-1763, THEORY-1795, THEORY-1765, THEORY-1791, THEORY-1751]
+- CASE-342, Proposed, 5 rest on it: The dependence rule on the record's cases
 - CASE-244, Proposed, 3 rest on it: Toxoplasma gondii and ant-manipulating fungi [bears_on QUESTION-455; illustrates CLAIM-404] (also: distributed-agency)
+- CASE-309, Proposed, 3 rest on it: The manipulated will's unmanipulated twin [bears_on QUESTION-071; illustrates CLAIM-868, CLAIM-532; draws_on THEORY-328]
 - CASE-310, Proposed, 3 rest on it: A manipulated will [bears_on QUESTION-071; illustrates CLAIM-868; draws_on THEORY-328, THEORY-1118, THEORY-047]
-- CASE-342, Proposed, 3 rest on it: The dependence rule on the record's cases
 - CASE-430, Proposed, 3 rest on it: Coupled competence and valuation model of interest (also: transient-support, flourishing-and-meaning)
 - CASE-427, Proposed, 2 rest on it: Priority inversion on one processor [illustrates CLAIM-1293, CLAIM-1267, CLAIM-357] (also: distributed-agency)
 - CASE-435, Proposed, 2 rest on it: Consummatory feedback in a softmax pursuit model [illustrates CLAIM-1491] (also: organizational-affect)
 - CASE-281, Proposed, 1 rest on it: Marshmallow task, reliable and unreliable adult [illustrates CLAIM-344] (also: dependence-and-domination)
 - CASE-283, Proposed, 1 rest on it: Two patient arrangements under refusal [bears_on QUESTION-454] (also: organizational-normativity)
-- CASE-309, Proposed, 1 rest on it: The manipulated will's unmanipulated twin [bears_on QUESTION-071; illustrates CLAIM-868, CLAIM-532; draws_on THEORY-328]
 - CASE-317, Proposed, 1 rest on it: Coupled meaning–influence model run (also: distributed-agency)
 - CASE-324, Proposed, 1 rest on it: Coupled meaning–influence model vs cut models [bears_on QUESTION-088] (also: distributed-agency, pragmatic-transport)
 - CASE-355, Proposed, 1 rest on it: Registered evaluation in synthetic organizations [bears_on QUESTION-270]

@@ -16,19 +16,20 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-369: What would show that an experience is a basic psychological need, something an organism's functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction? (no answer offered)
-- QUESTION-462: Can arrangements make gains in people's capabilities self-reinforcing, so that security, credible refusal, wider participation and more accountable institutions each raise the next and the dependency ratchet runs the other way, and if so past what threshold and on what continuing supply? (no answer offered)
-- QUESTION-465: Can the standard that an arrangement, a technology among them, succeeds insofar as it widens people's substantive freedom to pursue worthwhile lives without domination be stated so that some outcome would count against it, and how are its parts weighed when capability, worth and non-domination conflict? (no answer offered)
+- QUESTION-369: What would show that an experience is a basic psychological need, something an organism's functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction? (bearing on it: CLAIM-674, CLAIM-1373, CLAIM-1382)
+- QUESTION-462: Can arrangements make gains in people's capabilities self-reinforcing, so that security, credible refusal, wider participation and more accountable institutions each raise the next and the dependency ratchet runs the other way, and if so past what threshold and on what continuing supply? (no answer offered, no claim bearing on it)
+- QUESTION-465: Can the standard that an arrangement, a technology among them, succeeds insofar as it widens people's substantive freedom to pursue worthwhile lives without domination be stated so that some outcome would count against it, and how are its parts weighed when capability, worth and non-domination conflict? (bearing on it: CLAIM-674, CLAIM-676, CLAIM-680, CLAIM-681, CLAIM-683)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- CLAIM-1382 (4), Proposed, interpretive: A sycophantic chatbot can counterfeit all three basic needs
-- CLAIM-675 (3), Active, demonstrated: Assess support by capability trajectory
+- CLAIM-1382 (16), Proposed, interpretive: A sycophantic chatbot can counterfeit all three basic needs
+- CLAIM-352 (15), Active, interpretive: Sen's two freedoms map reach and organization
+- CLAIM-675 (13), Active, demonstrated: Assess support by capability trajectory
 - CASE-430 (3), Proposed: Coupled competence and valuation model of interest
 
-Promotion candidates (Proposed, 5 or more rest on it): none.
+Promotion candidates (Proposed, 5 or more rest on it): CLAIM-1382.
 
 ## Derived but not yet adopted
 
@@ -100,12 +101,12 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-675, Active (demonstrated, thesis), 3 rest on it: Assess support by capability trajectory [rests_on CLAIM-352] (also: transient-support, will-organization)
-- CLAIM-352, Active (interpretive, thesis), 2 rest on it: Sen's two freedoms map reach and organization (also: will-organization)
+- CLAIM-352, Active (interpretive, thesis), 15 rest on it: Sen's two freedoms map reach and organization (also: will-organization)
+- CLAIM-675, Active (demonstrated, thesis), 13 rest on it: Assess support by capability trajectory [rests_on CLAIM-352] (also: transient-support, will-organization)
 - CLAIM-689, Active (interpretive, thesis), 1 rest on it: Social origin does not discredit a want [grounds THEORY-1836]
 - CLAIM-674, Active (interpretive, thesis), 0 rest on it: Satisfied preferences do not show better lives [grounds THEORY-1836; bears_on QUESTION-465, QUESTION-369; complements CLAIM-677] (also: distributed-agency)
 - CLAIM-676, Active (interpretive, thesis), 0 rest on it: Same outcome, different participation [bears_on QUESTION-465; complements CLAIM-675]
-- CLAIM-1382, Proposed (interpretive, thesis), 4 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds THEORY-052, THEORY-1319; bears_on QUESTION-369] (also: distributed-agency)
+- CLAIM-1382, Proposed (interpretive, thesis), 16 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds THEORY-052, THEORY-1319; bears_on QUESTION-369] (also: distributed-agency)
 - CLAIM-1401, Proposed (interpretive, thesis), 2 rest on it: Need frustration is the window in which a conversation nucleates a delusion [rests_on CLAIM-1382; grounds THEORY-052, THEORY-2324] (also: transient-support)
 - CLAIM-1356, Proposed (interpretive, thesis), 1 rest on it: Closing a possibility can foreclose a valuing [complements CLAIM-674] (also: governing-possibility)
 - CLAIM-1379, Proposed (interpretive, thesis), 1 rest on it: Sycophantic praise is informational and so sustains the engagement [rests_on CLAIM-1382; grounds THEORY-049] (also: transient-support)

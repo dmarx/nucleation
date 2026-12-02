@@ -19,68 +19,79 @@
 Most relied on first; the line's roots are usually at the top.
 
 - QUESTION-549: What kind of game is search engine optimization, and has it a stable point, or is its arms race permanent? (answers offered: CLAIM-1367, CLAIM-1381, CLAIM-1384, CLAIM-1392, CLAIM-1397, CLAIM-1399, CLAIM-1407, CLAIM-1410, CLAIM-1420, CLAIM-1431, CLAIM-1458)
-- QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it? (answers offered: CLAIM-737)
-- QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (answers offered: CLAIM-739)
+- QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it? (answers offered: CLAIM-737; bearing on it: CLAIM-716, CLAIM-721, CLAIM-734, CLAIM-950)
+- QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (answers offered: CLAIM-739; bearing on it: CLAIM-687, CLAIM-727, CLAIM-732, CLAIM-749)
 - QUESTION-545: What would a platform for governing an institution's alignment and ongoing development have to do, on the record's account, if it were designed without Luria as a model? (answers offered: CLAIM-1453)
-- QUESTION-128: Does the record's organizational account give a path to normativity from first principles: can norms of function and failure be defined from an organization's own dynamics, and what more do practical and moral authority need? (no answer offered)
-- QUESTION-129: Can relationally indexed normative judgments be objective about the standards and perspectives themselves, so that some conflicts between standpoints have objectively better resolutions, without presupposing the normativity they were meant to explain? (no answer offered)
-- QUESTION-256: What forms of continuity must a person keep to remain capable of governing changes in their own practical organization, and which of those forms can other processes, other people or the environment supply? (no answer offered)
-- QUESTION-441: What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'? (no answer offered)
-- QUESTION-449: When an organization reproduces a mechanism that keeps its harm non-legible, does it matter to whether the counter-normativity is the organization's own that another installed the mechanism, or does only whose process now maintains it decide? (no answer offered)
-- QUESTION-454: What makes one agent's authority to decide about another's body legitimate when the other has standing but cannot decide: the other's welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent's consent for an infant and an advance directive for one's own later self? (no answer offered)
-- QUESTION-456: How can the set of demands an organization's compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization's own governance? (no answer offered)
-- QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? (no answer offered)
-- QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? (no answer offered)
-- QUESTION-470: Under what conditions does an organization's responsibility to repair a harm survive the absence, uncertainty or dispersion of blameworthiness among the agents who contributed to it, so that causal responsibility, culpability, accountability and remedial responsibility come apart? (no answer offered)
-- QUESTION-473: When an organization has substantially contributed to the conditions that produced an agent's wrongdoing, what remains of its moral standing to blame that agent, as distinct from its authority to investigate, correct or sanction the wrongdoing? (no answer offered)
-- QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies? (no answer offered)
-- QUESTION-481: Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? (no answer offered)
-- QUESTION-483: Does the record's organizational account only supplement contractualism, or does it show an allocation or transformation of normative powers that reasonable rejection cannot explain without importing principles of standing or authority? (no answer offered)
-- QUESTION-484: How does evidence of what an arrangement can feasibly realize bear on which principles governing it can reasonably be rejected: can expanding what it can realize change which principles are justifiable, and do mistaken beliefs about feasibility distort that judgment? (no answer offered)
-- QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (no answer offered)
-- QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (no answer offered)
-- QUESTION-522: By what mechanism is an organization's classification of signal against noise revised, and what observation would measure its responsiveness to reasons for revising that classification, apart from its responsiveness within it? (no answer offered)
-- QUESTION-532: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground? (no answer offered)
-- QUESTION-536: What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced? (no answer offered)
-- QUESTION-557: When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? (no answer offered)
+- QUESTION-128: Does the record's organizational account give a path to normativity from first principles: can norms of function and failure be defined from an organization's own dynamics, and what more do practical and moral authority need? (bearing on it: CLAIM-511, CLAIM-518, CLAIM-648, CLAIM-650, CLAIM-685, CLAIM-916, CLAIM-920, CLAIM-987, CLAIM-988, CLAIM-1110, CLAIM-1141, CLAIM-1149, CLAIM-1217, CLAIM-1279, CLAIM-1284, CLAIM-1316)
+- QUESTION-129: Can relationally indexed normative judgments be objective about the standards and perspectives themselves, so that some conflicts between standpoints have objectively better resolutions, without presupposing the normativity they were meant to explain? (bearing on it: CLAIM-511, CLAIM-614, CLAIM-624, CLAIM-653, CLAIM-658, CLAIM-746, CLAIM-987, CLAIM-989)
+- QUESTION-256: What forms of continuity must a person keep to remain capable of governing changes in their own practical organization, and which of those forms can other processes, other people or the environment supply? (bearing on it: CLAIM-518)
+- QUESTION-441: What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'? (bearing on it: CLAIM-614, CLAIM-619, CLAIM-624, CLAIM-652, CLAIM-655, CLAIM-656, CLAIM-657, CLAIM-662, CLAIM-727, CLAIM-876, CLAIM-877, CLAIM-1155, CLAIM-1184)
+- QUESTION-449: When an organization reproduces a mechanism that keeps its harm non-legible, does it matter to whether the counter-normativity is the organization's own that another installed the mechanism, or does only whose process now maintains it decide? (bearing on it: CLAIM-708, CLAIM-714, CLAIM-733)
+- QUESTION-454: What makes one agent's authority to decide about another's body legitimate when the other has standing but cannot decide: the other's welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent's consent for an infant and an advance directive for one's own later self? (bearing on it: CLAIM-720)
+- QUESTION-456: How can the set of demands an organization's compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization's own governance? (bearing on it: CLAIM-662, CLAIM-743, CLAIM-997, CLAIM-1064, CLAIM-1120)
+- QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them? (bearing on it: CLAIM-671, CLAIM-690, CLAIM-876, CLAIM-877, CLAIM-959, CLAIM-960, CLAIM-1548)
+- QUESTION-468: How does the record identify exploitation in an organization: what separates it from dependence and from domination, which declared standard supplies the verdict, and who, if anyone, answers for it when the arrangement is not an agent? (bearing on it: CLAIM-690, CLAIM-707, CLAIM-713, CLAIM-718, CLAIM-1209, CLAIM-1219, CLAIM-1244, CLAIM-1309, CLAIM-1317)
+- QUESTION-470: Under what conditions does an organization's responsibility to repair a harm survive the absence, uncertainty or dispersion of blameworthiness among the agents who contributed to it, so that causal responsibility, culpability, accountability and remedial responsibility come apart? (bearing on it: CLAIM-717, CLAIM-733, CLAIM-742, CLAIM-751, CLAIM-1005)
+- QUESTION-473: When an organization has substantially contributed to the conditions that produced an agent's wrongdoing, what remains of its moral standing to blame that agent, as distinct from its authority to investigate, correct or sanction the wrongdoing? (no answer offered, no claim bearing on it)
+- QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies? (bearing on it: CLAIM-717, CLAIM-750, CLAIM-751, CLAIM-905, CLAIM-1005, CLAIM-1033, CLAIM-1062)
+- QUESTION-481: Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? (bearing on it: CLAIM-720, CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912)
+- QUESTION-483: Does the record's organizational account only supplement contractualism, or does it show an allocation or transformation of normative powers that reasonable rejection cannot explain without importing principles of standing or authority? (bearing on it: CLAIM-735, CLAIM-747, CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912, CLAIM-913)
+- QUESTION-484: How does evidence of what an arrangement can feasibly realize bear on which principles governing it can reasonably be rejected: can expanding what it can realize change which principles are justifiable, and do mistaken beliefs about feasibility distort that judgment? (bearing on it: CLAIM-909, CLAIM-913)
+- QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (bearing on it: CLAIM-725, CLAIM-737, CLAIM-746)
+- QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (bearing on it: CLAIM-720, CLAIM-741)
+- QUESTION-522: By what mechanism is an organization's classification of signal against noise revised, and what observation would measure its responsiveness to reasons for revising that classification, apart from its responsiveness within it? (no answer offered, no claim bearing on it)
+- QUESTION-532: Do entrusted authority, or control over the essential conditions of another's participation, ground obligations to those affected in their own right, beyond those their vulnerability, interests and rights ground? (no answer offered, no claim bearing on it)
+- QUESTION-536: What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced? (no answer offered, no claim bearing on it)
+- QUESTION-557: When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? (no answer offered, no claim bearing on it)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- CLAIM-1287 (10), Proposed, interpretive: Narrow optimizers value weakening constraints
-- TERM-127 (10), Proposed: responsibility
+- TERM-179 (23), Proposed: greedy agency
+- CLAIM-1287 (21), Proposed, interpretive: Narrow optimizers value weakening constraints
+- TERM-127 (16), Proposed: responsibility
+- TERM-181 (16), Proposed: optimization jurisdiction
+- CLAIM-1400 (10), Proposed, interpretive: Jurisdiction, not the objective, sets what an optimizer can harm
+- TERM-171 (10), Proposed: agnotological character
+- CLAIM-1397 (9), Proposed, interpretive: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge
+- CLAIM-1443 (9), Proposed, interpretive: Optimization turns pathological by eroding its evaluators
+- CLAIM-075 (8), Active, interpretive: Viability does not settle what ought to persist
+- CLAIM-1334 (8), Proposed, interpretive: A governing metric allocates two powers
 - TERM-074 (8), Active: organization
-- TERM-181 (6), Proposed: optimization jurisdiction
+- CLAIM-658 (6), Proposed, demonstrated: A responsive minority can set a revenue design
 - CASE-336 (6), Proposed: Courier platform matched constructions
-- CLAIM-075 (4), Active, interpretive: Viability does not settle what ought to persist
+- CASE-396 (6), Active: Inquiry under five governance regimes
+- CLAIM-703 (5), Active, interpretive: Manipulation can create a genuine obligation
+- CLAIM-1284 (5), Proposed, interpretive: Reliance can stabilize a norm
+- CLAIM-1293 (5), Proposed, interpretive: Contracts can form between processes
+- TERM-059 (5), Active: relational normative realism
 - CLAIM-363 (4), Active, interpretive: Fixed relata make judgments definite, not relative
-- CLAIM-658 (4), Proposed, demonstrated: A responsive minority can set a revenue design
-- CLAIM-1334 (4), Proposed, interpretive: A governing metric allocates two powers
-- CLAIM-1397 (4), Proposed, interpretive: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge
-- TERM-171 (4), Proposed: agnotological character
+- CLAIM-708 (4), Proposed, interpretive: Who structures a wrong answers for it too
+- CLAIM-1249 (4), Proposed, interpretive: Manufactured doubt raises the action threshold
+- CLAIM-1252 (4), Proposed, interpretive: Standing constrains what an agent may optimize
+- CLAIM-1398 (4), Proposed, interpretive: Paperclip maximizing is already here, in which objectives may steer behaviour
+- CASE-247 (4), Proposed: The newsroom that defunds investigations
 - CASE-292 (4), Proposed: Uber automated-vehicle crash, Tempe 2018
-- CLAIM-708 (3), Proposed, interpretive: Who structures a wrong answers for it too
-- CLAIM-1252 (3), Proposed, interpretive: Standing constrains what an agent may optimize
-- CLAIM-1284 (3), Proposed, interpretive: Reliance can stabilize a norm
-- CLAIM-1398 (3), Proposed, interpretive: Paperclip maximizing is already here, in which objectives may steer behaviour
-- CLAIM-1443 (3), Proposed, interpretive: Optimization turns pathological by eroding its evaluators
-- TERM-179 (3), Proposed: greedy agency
+- CLAIM-614 (3), Proposed, interpretive: Reproducing non-legibility is a further wrong
+- CLAIM-738 (3), Active, interpretive: Rights, demands and commitments are distinct
+- CLAIM-742 (3), Proposed, interpretive: Blame and accountability are not the same
+- CLAIM-1064 (3), Active, demonstrated: Penalized discovery makes inquiry never pay
+- CLAIM-1296 (3), Proposed, interpretive: Legibility cheapens coercion too
 - CASE-243 (3), Proposed: Smoke detector in an empty building
-- CASE-247 (3), Proposed: The newsroom that defunds investigations
-- CASE-396 (3), Active: Inquiry under five governance regimes
+- CASE-246 (3), Proposed: Exit-driven drift toy
 - CASE-421 (3), Active: Sensor-channel ladder and a learning forager
 - CASE-422 (3), Proposed: US race-based power after abolition
 
-Promotion candidates (Proposed, 5 or more rest on it): CLAIM-1287, TERM-127, TERM-181, CASE-336.
+Promotion candidates (Proposed, 5 or more rest on it): TERM-179, CLAIM-1287, TERM-127, TERM-181, CLAIM-1400, TERM-171, CLAIM-1397, CLAIM-1443, CLAIM-1334, CLAIM-658, CASE-336, CLAIM-1284, CLAIM-1293.
 
 ## Derived but not yet adopted
 
 Proposed members whose warrant is demonstrated.
 
-- CLAIM-658 (4 rest on it): A responsive minority can set a revenue design
+- CLAIM-658 (6 rest on it): A responsive minority can set a revenue design
+- CLAIM-655 (2 rest on it): Measured demand can move with no taste changing
 - CLAIM-652 (1 rest on it): Scoring by present users' reports expands harm
-- CLAIM-655 (1 rest on it): Measured demand can move with no taste changing
 - CLAIM-741 (0 rest on it): Respecting a right is a property of policy
 
 ## Readings the line argues from
@@ -248,53 +259,53 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-075, Active (interpretive, disclaimed), 4 rest on it: Viability does not settle what ought to persist [complements CLAIM-518]
+- CLAIM-075, Active (interpretive, disclaimed), 8 rest on it: Viability does not settle what ought to persist [complements CLAIM-518]
+- CLAIM-703, Active (interpretive, thesis), 5 rest on it: Manipulation can create a genuine obligation [complements CLAIM-708] (also: dependence-and-domination, will-organization, rightful-power)
 - CLAIM-363, Active (interpretive, thesis), 4 rest on it: Fixed relata make judgments definite, not relative [rests_on CLAIM-075; uses TERM-059]
-- CLAIM-703, Active (interpretive, thesis), 2 rest on it: Manipulation can create a genuine obligation [complements CLAIM-708] (also: dependence-and-domination, will-organization, rightful-power)
+- CLAIM-738, Active (interpretive, thesis), 3 rest on it: Rights, demands and commitments are distinct [complements CLAIM-725, CLAIM-743] (also: will-organization)
+- CLAIM-1064, Active (demonstrated, thesis), 3 rest on it: Penalized discovery makes inquiry never pay [grounds CASE-396; bears_on QUESTION-456; corroborates CLAIM-662] (also: distributed-agency)
 - CLAIM-727, Active (interpretive, thesis), 2 rest on it: Authority over decision is not over challenge [bears_on QUESTION-441, QUESTION-480; complements CLAIM-624, CLAIM-619, CLAIM-739] (also: dependence-and-domination, rightful-power)
-- CLAIM-1064, Active (demonstrated, thesis), 2 rest on it: Penalized discovery makes inquiry never pay [grounds CASE-396; bears_on QUESTION-456; corroborates CLAIM-662] (also: distributed-agency)
 - CLAIM-518, Active (interpretive, thesis), 1 rest on it: Normative judgments can depend on histories [rests_on CLAIM-363; bears_on QUESTION-128, QUESTION-256; complements CLAIM-075]
 - CLAIM-662, Active (demonstrated, thesis), 1 rest on it: Recognizing more demands can only add violations [bears_on QUESTION-441, QUESTION-456; complements CLAIM-619] (also: distributed-agency)
 - CLAIM-725, Active (interpretive, thesis), 1 rest on it: Satisfaction conditions do not carry warrant [bears_on QUESTION-485] (also: rightful-power)
-- CLAIM-738, Active (interpretive, thesis), 1 rest on it: Rights, demands and commitments are distinct [complements CLAIM-725, CLAIM-743] (also: will-organization)
 - CLAIM-512, Active (interpretive, counter), 0 rest on it: Dilemma against the diachronic thesis [objects_to CLAIM-518, CLAIM-608]
 - CLAIM-718, Active (interpretive, thesis), 0 rest on it: Verdicts as premises find organizational marks [rests_on CLAIM-363; bears_on QUESTION-468] (also: dependence-and-domination)
 - CLAIM-1033, Active (interpretive, counter), 0 rest on it: Tempe contrast is criminal law vs investigation [grounds THEORY-2289; bears_on QUESTION-476; objects_to CLAIM-1005] (also: rightful-power)
 - CLAIM-1149, Active (demonstrated, thesis), 0 rest on it: Revising criteria pays only on unattended features [grounds CASE-421; bears_on QUESTION-128] (also: distributed-agency)
 - CLAIM-1311, Active (demonstrated, thesis), 0 rest on it: Character detects blindness, not merged states [uses TERM-171; complements CLAIM-1286] (also: formal-apparatus)
-- CLAIM-1287, Proposed (interpretive, thesis), 10 rest on it: Narrow optimizers value weakening constraints [grounds THEORY-470, THEORY-150; uses TERM-179; complements CLAIM-619, CLAIM-624] (also: dependence-and-domination)
-- CLAIM-658, Proposed (demonstrated, thesis), 4 rest on it: A responsive minority can set a revenue design [bears_on QUESTION-129] (also: distributed-agency)
-- CLAIM-1334, Proposed (interpretive, thesis), 4 rest on it: A governing metric allocates two powers [complements CLAIM-1296] (also: dependence-and-domination)
-- CLAIM-1397, Proposed (interpretive, thesis), 4 rest on it: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge [answers QUESTION-549] (also: learned-structure)
-- CLAIM-708, Proposed (interpretive, thesis), 3 rest on it: Who structures a wrong answers for it too [uses TERM-127; bears_on QUESTION-449; complements CLAIM-624] (also: distributed-agency)
-- CLAIM-1252, Proposed (interpretive, thesis), 3 rest on it: Standing constrains what an agent may optimize [uses TERM-179; complements CLAIM-1257, CLAIM-738, CLAIM-739, CLAIM-1322, CLAIM-1287, CLAIM-1286, CLAIM-1249] (also: rightful-power)
-- CLAIM-1284, Proposed (interpretive, thesis), 3 rest on it: Reliance can stabilize a norm [bears_on QUESTION-128; complements CLAIM-1279] (also: dependence-and-domination)
-- CLAIM-1398, Proposed (interpretive, thesis), 3 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1257, CLAIM-656, CLAIM-1287, CLAIM-1252] (also: dependence-and-domination, rightful-power)
-- CLAIM-1443, Proposed (interpretive, thesis), 3 rest on it: Optimization turns pathological by eroding its evaluators [rests_on CLAIM-1287, CLAIM-1400; uses TERM-181; complements CLAIM-624] (also: dependence-and-domination)
+- CLAIM-1287, Proposed (interpretive, thesis), 21 rest on it: Narrow optimizers value weakening constraints [grounds THEORY-470, THEORY-150; uses TERM-179; complements CLAIM-619, CLAIM-624] (also: dependence-and-domination)
+- CLAIM-1400, Proposed (interpretive, thesis), 10 rest on it: Jurisdiction, not the objective, sets what an optimizer can harm [uses TERM-181; complements CLAIM-1398, CLAIM-1287] (also: rightful-power)
+- CLAIM-1397, Proposed (interpretive, thesis), 9 rest on it: SEO is adversarial and causal Goodhart, and a ranking escapes only by reading effects costly to forge [answers QUESTION-549] (also: learned-structure)
+- CLAIM-1443, Proposed (interpretive, thesis), 9 rest on it: Optimization turns pathological by eroding its evaluators [rests_on CLAIM-1287, CLAIM-1400; uses TERM-181; complements CLAIM-624] (also: dependence-and-domination)
+- CLAIM-1334, Proposed (interpretive, thesis), 8 rest on it: A governing metric allocates two powers [complements CLAIM-1296] (also: dependence-and-domination)
+- CLAIM-658, Proposed (demonstrated, thesis), 6 rest on it: A responsive minority can set a revenue design [bears_on QUESTION-129] (also: distributed-agency)
+- CLAIM-1284, Proposed (interpretive, thesis), 5 rest on it: Reliance can stabilize a norm [bears_on QUESTION-128; complements CLAIM-1279] (also: dependence-and-domination)
+- CLAIM-1293, Proposed (interpretive, thesis), 5 rest on it: Contracts can form between processes (also: will-organization, distributed-agency)
+- CLAIM-708, Proposed (interpretive, thesis), 4 rest on it: Who structures a wrong answers for it too [uses TERM-127; bears_on QUESTION-449; complements CLAIM-624] (also: distributed-agency)
+- CLAIM-1249, Proposed (interpretive, thesis), 4 rest on it: Manufactured doubt raises the action threshold [uses TERM-171; complements CLAIM-1286] (also: distributed-agency)
+- CLAIM-1252, Proposed (interpretive, thesis), 4 rest on it: Standing constrains what an agent may optimize [uses TERM-179; complements CLAIM-1257, CLAIM-738, CLAIM-739, CLAIM-1322, CLAIM-1287, CLAIM-1286, CLAIM-1249] (also: rightful-power)
+- CLAIM-1398, Proposed (interpretive, thesis), 4 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1257, CLAIM-656, CLAIM-1287, CLAIM-1252] (also: dependence-and-domination, rightful-power)
+- CLAIM-614, Proposed (interpretive, thesis), 3 rest on it: Reproducing non-legibility is a further wrong [bears_on QUESTION-441, QUESTION-129] (also: distributed-agency)
+- CLAIM-742, Proposed (interpretive, thesis), 3 rest on it: Blame and accountability are not the same [uses TERM-127; bears_on QUESTION-470] (also: distributed-agency, authenticity)
+- CLAIM-1296, Proposed (interpretive, thesis), 3 rest on it: Legibility cheapens coercion too [grounds THEORY-857; complements CLAIM-1251] (also: dependence-and-domination)
 - CLAIM-624, Proposed (interpretive, thesis), 2 rest on it: A second-order duty of answerability [rests_on CLAIM-614; bears_on QUESTION-441, QUESTION-129; complements CLAIM-619] (also: distributed-agency)
-- CLAIM-742, Proposed (interpretive, thesis), 2 rest on it: Blame and accountability are not the same [uses TERM-127; bears_on QUESTION-470] (also: distributed-agency, authenticity)
+- CLAIM-655, Proposed (demonstrated, thesis), 2 rest on it: Measured demand can move with no taste changing [bears_on QUESTION-441] (also: distributed-agency)
+- CLAIM-1212, Proposed (interpretive, thesis), 2 rest on it: Reliance alone does not make something owed [rests_on CLAIM-738; complements CLAIM-700] (also: dependence-and-domination)
 - CLAIM-1253, Proposed (interpretive, thesis), 2 rest on it: Preserving structure does not preserve capacities (also: rightful-power, readiness)
 - CLAIM-1255, Proposed (interpretive, thesis), 2 rest on it: Specification fidelity can coexist with drift (also: rightful-power)
-- CLAIM-1293, Proposed (interpretive, thesis), 2 rest on it: Contracts can form between processes (also: will-organization, distributed-agency)
+- CLAIM-1271, Proposed (interpretive, thesis), 2 rest on it: Agnotology is set by position, not content [uses TERM-171; complements CLAIM-1286, CLAIM-1214] (also: distributed-agency)
+- CLAIM-1279, Proposed (interpretive, thesis), 2 rest on it: Norm, not prediction, when deviation is corrected [bears_on QUESTION-128; complements CLAIM-1284]
+- CLAIM-1286, Proposed (interpretive, thesis), 2 rest on it: Perspectives transmit ignorance without falsehood [uses TERM-171; complements CLAIM-614, CLAIM-619, CLAIM-624, CLAIM-657, CLAIM-1271, CLAIM-1214] (also: distributed-agency)
 - CLAIM-1392, Proposed (interpretive, thesis), 2 rest on it: A ranking legible enough to be fair is legible enough to game [rests_on CLAIM-1296, CLAIM-1334; answers QUESTION-549] (also: dependence-and-domination)
-- CLAIM-1400, Proposed (interpretive, thesis), 2 rest on it: Jurisdiction, not the objective, sets what an optimizer can harm [uses TERM-181; complements CLAIM-1398, CLAIM-1287] (also: rightful-power)
-- CLAIM-614, Proposed (interpretive, thesis), 1 rest on it: Reproducing non-legibility is a further wrong [bears_on QUESTION-441, QUESTION-129] (also: distributed-agency)
 - CLAIM-652, Proposed (demonstrated, thesis), 1 rest on it: Scoring by present users' reports expands harm [rests_on CLAIM-655; grounds CASE-246; bears_on QUESTION-441; complements CLAIM-662, CLAIM-619] (also: distributed-agency)
-- CLAIM-655, Proposed (demonstrated, thesis), 1 rest on it: Measured demand can move with no taste changing [bears_on QUESTION-441] (also: distributed-agency)
 - CLAIM-656, Proposed (interpretive, thesis), 1 rest on it: Attention revenue selects against investigation [rests_on CLAIM-658; grounds CASE-247; bears_on QUESTION-441] (also: distributed-agency)
 - CLAIM-700, Proposed (interpretive, thesis), 1 rest on it: Compensation read as adequacy locks in shortfall [complements CLAIM-707] (also: readiness)
 - CLAIM-707, Proposed (interpretive, thesis), 1 rest on it: Blame can fall where control is least [rests_on CLAIM-708; grounds THEORY-1928; uses TERM-127; bears_on QUESTION-468; complements CLAIM-614] (also: dependence-and-domination)
 - CLAIM-733, Proposed (interpretive, thesis), 1 rest on it: Blame supplies provenance [rests_on CLAIM-742; uses TERM-127; bears_on QUESTION-449, QUESTION-470] (also: distributed-agency, will-organization)
 - CLAIM-737, Proposed (interpretive, thesis), 1 rest on it: Limiting rightly and who may limit are separate [answers QUESTION-478; bears_on QUESTION-485; complements CLAIM-746, CLAIM-727] (also: dependence-and-domination, rightful-power)
 - CLAIM-908, Proposed (interpretive, thesis), 1 rest on it: Matched constructions fit reasonable rejection [grounds CASE-336, THEORY-1971; bears_on QUESTION-483, QUESTION-481] (also: rightful-power)
-- CLAIM-1212, Proposed (interpretive, thesis), 1 rest on it: Reliance alone does not make something owed [rests_on CLAIM-738; complements CLAIM-700] (also: dependence-and-domination)
-- CLAIM-1249, Proposed (interpretive, thesis), 1 rest on it: Manufactured doubt raises the action threshold [uses TERM-171; complements CLAIM-1286] (also: distributed-agency)
 - CLAIM-1251, Proposed (interpretive, thesis), 1 rest on it: Observability is also a surface for domination [grounds THEORY-857, THEORY-1842] (also: dependence-and-domination)
 - CLAIM-1267, Proposed (interpretive, thesis), 1 rest on it: Pathological regimes need no moral duties [complements CLAIM-075, CLAIM-725] (also: will-organization, distributed-agency)
-- CLAIM-1271, Proposed (interpretive, thesis), 1 rest on it: Agnotology is set by position, not content [uses TERM-171; complements CLAIM-1286, CLAIM-1214] (also: distributed-agency)
-- CLAIM-1279, Proposed (interpretive, thesis), 1 rest on it: Norm, not prediction, when deviation is corrected [bears_on QUESTION-128; complements CLAIM-1284]
-- CLAIM-1286, Proposed (interpretive, thesis), 1 rest on it: Perspectives transmit ignorance without falsehood [uses TERM-171; complements CLAIM-614, CLAIM-619, CLAIM-624, CLAIM-657, CLAIM-1271, CLAIM-1214] (also: distributed-agency)
-- CLAIM-1296, Proposed (interpretive, thesis), 1 rest on it: Legibility cheapens coercion too [grounds THEORY-857; complements CLAIM-1251] (also: dependence-and-domination)
 - CLAIM-1318, Proposed (interpretive, thesis), 1 rest on it: Justification and support of a norm come apart [rests_on CLAIM-1284; complements CLAIM-1245] (also: dependence-and-domination)
 - CLAIM-1326, Proposed (interpretive, thesis), 1 rest on it: Reliance holds obligation past original reasons [rests_on CLAIM-1212, CLAIM-1284, CLAIM-1279] (also: dependence-and-domination)
 - CLAIM-1375, Proposed (interpretive, thesis), 1 rest on it: A governing metric can fail in four distinct ways [rests_on CLAIM-1334, CLAIM-1287] (also: dependence-and-domination)
@@ -413,35 +424,35 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### TERM
 
 - TERM-074, Active, 8 rest on it: organization (also: distributed-agency)
-- TERM-059, Active, 1 rest on it: relational normative realism
-- TERM-127, Proposed, 10 rest on it: responsibility [draws_on THEORY-147, THEORY-207, THEORY-1915] (also: distributed-agency)
-- TERM-181, Proposed, 6 rest on it: optimization jurisdiction (also: rightful-power, dependence-and-domination)
-- TERM-171, Proposed, 4 rest on it: agnotological character (also: distributed-agency)
-- TERM-179, Proposed, 3 rest on it: greedy agency (also: will-organization)
+- TERM-059, Active, 5 rest on it: relational normative realism
+- TERM-179, Proposed, 23 rest on it: greedy agency (also: will-organization)
+- TERM-127, Proposed, 16 rest on it: responsibility [draws_on THEORY-147, THEORY-207, THEORY-1915] (also: distributed-agency)
+- TERM-181, Proposed, 16 rest on it: optimization jurisdiction (also: rightful-power, dependence-and-domination)
+- TERM-171, Proposed, 10 rest on it: agnotological character (also: distributed-agency)
 - TERM-174, Proposed, 2 rest on it: operational standing (also: will-organization)
+- TERM-183, Proposed, 2 rest on it: Goodhart effect
+- TERM-190, Proposed, 2 rest on it: Campbell effect
 - TERM-128, Proposed, 1 rest on it: normative governability [draws_on THEORY-121, THEORY-122]
 - TERM-169, Proposed, 1 rest on it: asymmetric legibility (also: dependence-and-domination)
 - TERM-170, Proposed, 1 rest on it: institutional sociopathy [complements TERM-169] (also: dependence-and-domination)
-- TERM-183, Proposed, 1 rest on it: Goodhart effect
 - TERM-189, Proposed, 1 rest on it: institutional developmental freedom (also: governing-possibility)
-- TERM-190, Proposed, 1 rest on it: Campbell effect
 - TERM-203, Proposed, 1 rest on it: organizational compassion (also: organizational-affect)
 - TERM-173, Proposed, 0 rest on it: measurement naivety
 - TERM-176, Proposed, 0 rest on it: organizational contract (also: dependence-and-domination)
 
 ### CASE
 
-- CASE-396, Active, 3 rest on it: Inquiry under five governance regimes [bears_on QUESTION-456; illustrates CLAIM-662] (also: distributed-agency)
+- CASE-396, Active, 6 rest on it: Inquiry under five governance regimes [bears_on QUESTION-456; illustrates CLAIM-662] (also: distributed-agency)
 - CASE-421, Active, 3 rest on it: Sensor-channel ladder and a learning forager [bears_on QUESTION-128; draws_on THEORY-220, THEORY-1646] (also: distributed-agency, record-as-apparatus)
 - CASE-232, Active, 0 rest on it: The self-reproducing compiler Trojan horse [bears_on QUESTION-449] (also: distributed-agency)
 - CASE-397, Active, 0 rest on it: Unnamed demand in the matched-performance model [illustrates CLAIM-727] (also: distributed-agency, readiness)
 - CASE-336, Proposed, 6 rest on it: Courier platform matched constructions [bears_on QUESTION-483, QUESTION-481, QUESTION-484; draws_on THEORY-1971] (also: rightful-power)
+- CASE-247, Proposed, 4 rest on it: The newsroom that defunds investigations [bears_on QUESTION-441; illustrates CLAIM-656] (also: distributed-agency)
 - CASE-292, Proposed, 4 rest on it: Uber automated-vehicle crash, Tempe 2018 [bears_on QUESTION-476; illustrates CLAIM-707] (also: distributed-agency, rightful-power)
 - CASE-243, Proposed, 3 rest on it: Smoke detector in an empty building [bears_on QUESTION-128] (also: pragmatic-transport, record-as-apparatus, distributed-agency)
-- CASE-247, Proposed, 3 rest on it: The newsroom that defunds investigations [bears_on QUESTION-441; illustrates CLAIM-656] (also: distributed-agency)
+- CASE-246, Proposed, 3 rest on it: Exit-driven drift toy [bears_on QUESTION-441; illustrates CLAIM-655] (also: distributed-agency)
 - CASE-422, Proposed, 3 rest on it: US race-based power after abolition [illustrates CLAIM-1245, CLAIM-1284, CLAIM-1318] (also: dependence-and-domination)
 - CASE-241, Proposed, 2 rest on it: Upkeep-set forager against stored-yield forager [bears_on QUESTION-128; draws_on THEORY-220] (also: record-as-apparatus)
-- CASE-246, Proposed, 2 rest on it: Exit-driven drift toy [bears_on QUESTION-441; illustrates CLAIM-655] (also: distributed-agency)
 - CASE-277, Proposed, 2 rest on it: Two hospitals, same AI and audit trail
 - CASE-229, Proposed, 1 rest on it: Institutions A and B under a review duty (also: distributed-agency)
 - CASE-283, Proposed, 1 rest on it: Two patient arrangements under refusal [bears_on QUESTION-454] (also: will-organization)

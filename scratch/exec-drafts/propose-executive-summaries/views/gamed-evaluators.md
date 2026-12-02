@@ -17,12 +17,12 @@ Most relied on first; the line's roots are usually at the top.
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- CLAIM-1393 (6), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
-- DISTINCTION-001 (3), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
+- DISTINCTION-001 (8), Proposed: An evaluator can be gamed from inside, by a learner trained on it, or from outside
+- CLAIM-1393 (7), Proposed, interpretive: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals
 
-Promotion candidates (Proposed, 5 or more rest on it): CLAIM-1393.
+Promotion candidates (Proposed, 5 or more rest on it): DISTINCTION-001, CLAIM-1393.
 
 ## Derived but not yet adopted
 
@@ -57,7 +57,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-1393, Proposed (interpretive, thesis), 6 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [uses DISTINCTION-001] (also: learned-structure, dependence-and-domination, pragmatic-transport)
+- CLAIM-1393, Proposed (interpretive, thesis), 7 rest on it: A bounded evaluator reads cheap signals, and what is optimized against them learns the signals [uses DISTINCTION-001] (also: learned-structure, dependence-and-domination, pragmatic-transport)
 - CLAIM-1441, Proposed (interpretive, counter), 2 rest on it: False insight has no optimizer, so it is a miscalibrated cue, not a gamed evaluator [rests_on CLAIM-1393] (also: pragmatic-transport)
 - CLAIM-1460, Proposed (interpretive, thesis), 1 rest on it: False insight is a gamed evaluator where a motive selects it, and a miscalibrated cue where none does [rests_on CLAIM-1393, CLAIM-1441; uses DISTINCTION-001] (also: pragmatic-transport)
 - CLAIM-1461, Proposed (interpretive, thesis), 0 rest on it: Each position of a gamed evaluator yields to a different remedy [rests_on CLAIM-1393; uses DISTINCTION-001]
@@ -76,7 +76,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### DISTINCTION
 
-- DISTINCTION-001, Proposed, 3 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside (also: learned-structure, dependence-and-domination, pragmatic-transport)
+- DISTINCTION-001, Proposed, 8 rest on it: An evaluator can be gamed from inside, by a learner trained on it, or from outside (also: learned-structure, dependence-and-domination, pragmatic-transport)
 
 ## Existing accounts
 

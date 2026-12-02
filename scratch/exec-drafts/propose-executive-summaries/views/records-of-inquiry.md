@@ -18,30 +18,37 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-496: How should the record triage its open questions, so that the questions it hopes to answer choose the method, given that experiment is not the only way to advance them? (answers offered: CLAIM-763)
-- QUESTION-105: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else? (no answer offered)
-- QUESTION-108: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it? (no answer offered)
-- QUESTION-112: How should the sufficiency of a retained state be judged when the family of future decisions can itself change in response to what the inquiry finds? (no answer offered)
-- QUESTION-188: Is delete-and-rederive correct for recursive Datalog views with stratified negation and aggregation, and how large is its overestimate of deletions against the deletions actually needed? (no answer offered)
-- QUESTION-225: Are why-provenance and, for traceable queries, where-provenance preserved by Buneman, Khanna and Tan's rewrite system, and is traceability necessary for where-provenance to be preserved? (no answer offered)
-- QUESTION-229: Does the critical delay of a delayed random Lotka–Volterra community still fall with diversity when self-regulation is weak and interactions set the leading eigenvalue, is its Hopf bifurcation supercritical, and is the divergent phase reported past it real under a stiff delay-equation solver? (no answer offered)
-- QUESTION-258: Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve? (no answer offered)
-- QUESTION-471: How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect? (no answer offered)
-- QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? (no answer offered)
+- QUESTION-496: How should the record triage its open questions, so that the questions it hopes to answer choose the method, given that experiment is not the only way to advance them? (answers offered: CLAIM-763; bearing on it: CLAIM-764)
+- QUESTION-105: What is the least an evolving inquiry must retain, beyond its current conclusions and a closed belief set, which do not fix its revisions, to support a stated family of future revisions, and does the optimal retained state look like provenance, dependencies and defeated alternatives, or like something else? (bearing on it: CLAIM-1427)
+- QUESTION-108: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it? (bearing on it: CLAIM-295, CLAIM-664, CLAIM-881)
+- QUESTION-112: How should the sufficiency of a retained state be judged when the family of future decisions can itself change in response to what the inquiry finds? (bearing on it: CLAIM-295)
+- QUESTION-188: Is delete-and-rederive correct for recursive Datalog views with stratified negation and aggregation, and how large is its overestimate of deletions against the deletions actually needed? (no answer offered, no claim bearing on it)
+- QUESTION-225: Are why-provenance and, for traceable queries, where-provenance preserved by Buneman, Khanna and Tan's rewrite system, and is traceability necessary for where-provenance to be preserved? (no answer offered, no claim bearing on it)
+- QUESTION-229: Does the critical delay of a delayed random Lotka–Volterra community still fall with diversity when self-regulation is weak and interactions set the leading eigenvalue, is its Hopf bifurcation supercritical, and is the divergent phase reported past it real under a stiff delay-equation solver? (no answer offered, no claim bearing on it)
+- QUESTION-258: Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve? (bearing on it: CLAIM-178, CLAIM-266, CLAIM-293, CLAIM-299, CLAIM-1306)
+- QUESTION-471: How can a record of inquiry that automates the incorporation of new material keep the speed of incorporation from outrunning its capacity to evaluate what it incorporates, and which of its checks are points at which an incorporation can still be stopped rather than reviewed after it has taken effect? (no answer offered, no claim bearing on it)
+- QUESTION-552: What should a governed record cool, condense or erase, and how can what it keeps within easy reach be governed apart from what it endorses? (bearing on it: CLAIM-1361, CLAIM-1365, CLAIM-1368, CLAIM-1380, CLAIM-1389, CLAIM-1395, CLAIM-1403, CLAIM-1412, CLAIM-1427, CLAIM-1440, CLAIM-1448)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- CLAIM-177 (10), Active, empirical: Memoryless collaboration loses the argument
-- CLAIM-178 (6), Proposed, interpretive: A manuscript is a view over the argument
-- CLAIM-266 (6), Active, interpretive: Optimization games the probes that train it
-- TERM-197 (5), Active: feed (cache)
-- TERM-186 (4), Proposed: availability
-- CLAIM-250 (3), Proposed, interpretive: Preserve accountability, not propositions
-- TERM-196 (3), Active: record (structured memory)
+- CLAIM-177 (32), Active, empirical: Memoryless collaboration loses the argument
+- TERM-186 (21), Proposed: availability
+- CLAIM-266 (17), Active, interpretive: Optimization games the probes that train it
+- CLAIM-1403 (17), Proposed, interpretive: A tier is priced by retrieval noise and recovery
+- CLAIM-1440 (17), Proposed, empirical: Keeping an entry costs its retrieval, not only its storage
+- CLAIM-1408 (16), Proposed, interpretive: Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike
+- TERM-197 (13), Active: feed (cache)
+- CLAIM-178 (12), Proposed, interpretive: A manuscript is a view over the argument
+- CLAIM-181 (8), Proposed, interpretive: Record fixes the grammar, not the shape
+- CLAIM-1292 (7), Proposed, interpretive: One tangle need not be a flood of papers
+- CLAIM-250 (5), Proposed, interpretive: Preserve accountability, not propositions
+- TERM-196 (4), Active: record (structured memory)
+- CASE-082 (3), Active: The sufficient posterior without its history
+- CASE-093 (3), Active: Same marginal, different updates
 
-Promotion candidates (Proposed, 5 or more rest on it): CLAIM-178.
+Promotion candidates (Proposed, 5 or more rest on it): TERM-186, CLAIM-1403, CLAIM-1440, CLAIM-1408, CLAIM-178, CLAIM-181, CLAIM-1292, CLAIM-250.
 
 ## Derived but not yet adopted
 
@@ -119,25 +126,25 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-177, Active (empirical, thesis), 10 rest on it: Memoryless collaboration loses the argument (also: nucleating-argument)
-- CLAIM-266, Active (interpretive, thesis), 6 rest on it: Optimization games the probes that train it [bears_on QUESTION-258] (also: formal-apparatus)
+- CLAIM-177, Active (empirical, thesis), 32 rest on it: Memoryless collaboration loses the argument (also: nucleating-argument)
+- CLAIM-266, Active (interpretive, thesis), 17 rest on it: Optimization games the probes that train it [bears_on QUESTION-258] (also: formal-apparatus)
 - CLAIM-293, Active (demonstrated, granted), 1 rest on it: Support topology does not fix revision [grounds CASE-089; bears_on QUESTION-258; objects_to CLAIM-295] (also: formal-apparatus)
 - CLAIM-294, Active (demonstrated, thesis), 1 rest on it: Current belief is not sufficient for updating [grounds CASE-093, THEORY-347, THEORY-353; answers QUESTION-289] (also: formal-apparatus, record-as-apparatus)
 - CLAIM-300, Active (demonstrated, thesis), 1 rest on it: Sufficiency voids history until it lapses [grounds CASE-082; answers QUESTION-288] (also: formal-apparatus)
 - CLAIM-1582, Active (interpretive, thesis), 1 rest on it: Integration is assembly, not co-location (also: record-as-apparatus)
 - CLAIM-299, Active (demonstrated, thesis), 0 rest on it: Sufficiency, accountability, correctness split [grounds CASE-093, CASE-084, CASE-082; bears_on QUESTION-258; complements CLAIM-189, CLAIM-250] (also: scholarly-publishing)
 - CLAIM-664, Active (demonstrated, thesis), 0 rest on it: The record computes no withdrawals [rests_on CLAIM-293; bears_on QUESTION-108] (also: record-as-apparatus)
-- CLAIM-178, Proposed (interpretive, thesis), 6 rest on it: A manuscript is a view over the argument [rests_on CLAIM-177; bears_on QUESTION-258] (also: nucleating-argument, scholarly-publishing)
-- CLAIM-250, Proposed (interpretive, thesis), 3 rest on it: Preserve accountability, not propositions [complements CLAIM-189, CLAIM-295, CLAIM-299]
-- CLAIM-181, Proposed (interpretive, counter), 2 rest on it: Record fixes the grammar, not the shape [objects_to CLAIM-178] (also: record-as-apparatus, nucleating-argument)
+- CLAIM-1403, Proposed (interpretive, thesis), 17 rest on it: A tier is priced by retrieval noise and recovery [uses TERM-186; bears_on QUESTION-552] (also: nucleating-argument)
+- CLAIM-1440, Proposed (empirical, thesis), 17 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: record-as-apparatus)
+- CLAIM-1408, Proposed (interpretive, thesis), 16 rest on it: Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike [rests_on CLAIM-1403, CLAIM-1440; grounds THEORY-2316] (also: learning-and-inquiry)
+- CLAIM-178, Proposed (interpretive, thesis), 12 rest on it: A manuscript is a view over the argument [rests_on CLAIM-177; bears_on QUESTION-258] (also: nucleating-argument, scholarly-publishing)
+- CLAIM-181, Proposed (interpretive, counter), 8 rest on it: Record fixes the grammar, not the shape [objects_to CLAIM-178] (also: record-as-apparatus, nucleating-argument)
+- CLAIM-1292, Proposed (interpretive, thesis), 7 rest on it: One tangle need not be a flood of papers [rests_on CLAIM-178; complements CLAIM-1283] (also: record-as-apparatus, scholarly-publishing)
+- CLAIM-250, Proposed (interpretive, thesis), 5 rest on it: Preserve accountability, not propositions [complements CLAIM-189, CLAIM-295, CLAIM-299]
 - CLAIM-1213, Proposed (interpretive, thesis), 2 rest on it: Show your work, for educators (also: record-as-apparatus, scholarly-publishing)
-- CLAIM-1292, Proposed (interpretive, thesis), 2 rest on it: One tangle need not be a flood of papers [rests_on CLAIM-178; complements CLAIM-1283] (also: record-as-apparatus, scholarly-publishing)
-- CLAIM-1408, Proposed (interpretive, thesis), 2 rest on it: Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike [rests_on CLAIM-1403, CLAIM-1440; grounds THEORY-2316] (also: learning-and-inquiry)
 - CLAIM-1291, Proposed (interpretive, thesis), 1 rest on it: Publishing is a set of separable guarantees [complements CLAIM-1330] (also: scholarly-publishing)
 - CLAIM-1302, Superseded (interpretive, thesis), 1 rest on it: A feed's memory is provenance, not cache [rests_on CLAIM-250; uses TERM-177] (also: scholarly-publishing)
 - CLAIM-1344, Proposed (interpretive, thesis), 1 rest on it: A journal can be a feed over editors [uses TERM-197, TERM-196; complements CLAIM-1283, CLAIM-1304] (also: scholarly-publishing)
-- CLAIM-1403, Proposed (interpretive, thesis), 1 rest on it: A tier is priced by retrieval noise and recovery [uses TERM-186; bears_on QUESTION-552] (also: nucleating-argument)
-- CLAIM-1440, Proposed (empirical, thesis), 1 rest on it: Keeping an entry costs its retrieval, not only its storage [bears_on QUESTION-552] (also: record-as-apparatus)
 - CLAIM-1572, Proposed (interpretive, thesis), 1 rest on it: A record keeps the provenance of selection [rests_on CLAIM-250; uses TERM-196, TERM-197] (also: scholarly-publishing)
 - CLAIM-189, Proposed (interpretive, counter), 0 rest on it: Arguments need traceability, not fidelity [rests_on CLAIM-178; complements CLAIM-250, CLAIM-299] (also: nucleating-argument)
 - CLAIM-295, Proposed (interpretive, thesis), 0 rest on it: Records of justification widen sufficiency [rests_on CLAIM-294, CLAIM-300; bears_on QUESTION-108, QUESTION-112; complements CLAIM-250]
@@ -191,19 +198,19 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-197, Active, 5 rest on it: feed (cache) (also: organizational-affect)
-- TERM-196, Active, 3 rest on it: record (structured memory) (also: record-as-apparatus)
-- TERM-186, Proposed, 4 rest on it: availability (also: record-as-apparatus)
+- TERM-197, Active, 13 rest on it: feed (cache) (also: organizational-affect)
+- TERM-196, Active, 4 rest on it: record (structured memory) (also: record-as-apparatus)
+- TERM-186, Proposed, 21 rest on it: availability (also: record-as-apparatus)
 - TERM-177, Superseded, 2 rest on it: feed [complements TERM-175] (also: scholarly-publishing)
 - TERM-182, Proposed, 2 rest on it: consolidation (also: record-as-apparatus)
 - TERM-175, Proposed, 1 rest on it: hyperarticle (also: scholarly-publishing)
 
 ### CASE
 
-- CASE-082, Active, 2 rest on it: The sufficient posterior without its history
-- CASE-093, Active, 2 rest on it: Same marginal, different updates
+- CASE-082, Active, 3 rest on it: The sufficient posterior without its history
+- CASE-093, Active, 3 rest on it: Same marginal, different updates
+- CASE-089, Active, 2 rest on it: The compensating evidence problem
 - CASE-084, Active, 1 rest on it: The perfectly accountable false theory [illustrates CLAIM-181] (also: scholarly-publishing)
-- CASE-089, Active, 1 rest on it: The compensating evidence problem
 - CASE-086, Active, 0 rest on it: The retracted finding and its descendants [illustrates CLAIM-295, CLAIM-250]
 - CASE-090, Active, 0 rest on it: The rehabilitated hypothesis [illustrates CLAIM-295, CLAIM-250]
 - CASE-091, Active, 0 rest on it: A memory ablation for revision [draws_on THEORY-1748, THEORY-1736, THEORY-1737, THEORY-1780]

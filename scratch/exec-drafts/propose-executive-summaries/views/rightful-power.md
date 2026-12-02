@@ -17,28 +17,30 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it? (answers offered: CLAIM-737)
-- QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (answers offered: CLAIM-739)
-- QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies? (no answer offered)
-- QUESTION-479: May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which? (no answer offered)
-- QUESTION-481: Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? (no answer offered)
-- QUESTION-482: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? (no answer offered)
-- QUESTION-483: Does the record's organizational account only supplement contractualism, or does it show an allocation or transformation of normative powers that reasonable rejection cannot explain without importing principles of standing or authority? (no answer offered)
-- QUESTION-484: How does evidence of what an arrangement can feasibly realize bear on which principles governing it can reasonably be rejected: can expanding what it can realize change which principles are justifiable, and do mistaken beliefs about feasibility distort that judgment? (no answer offered)
-- QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (no answer offered)
-- QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (no answer offered)
+- QUESTION-478: Under what conditions should a capability be restricted, and who may restrict it? (answers offered: CLAIM-737; bearing on it: CLAIM-716, CLAIM-721, CLAIM-734, CLAIM-950)
+- QUESTION-480: When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why? (answers offered: CLAIM-739; bearing on it: CLAIM-687, CLAIM-727, CLAIM-732, CLAIM-749)
+- QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies? (bearing on it: CLAIM-717, CLAIM-750, CLAIM-751, CLAIM-905, CLAIM-1005, CLAIM-1033, CLAIM-1062)
+- QUESTION-479: May a party subject to a justified constraint determine, or strategically raise, the cost another party must bear to make that constraint effective, and if only within limits, which? (bearing on it: CLAIM-724, CLAIM-727, CLAIM-736, CLAIM-748)
+- QUESTION-481: Who has standing to authorize changes to an arrangement's governing structure, by which procedures, and which protections lie beyond any ordinary delegation or revision of it? (bearing on it: CLAIM-720, CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912)
+- QUESTION-482: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? (bearing on it: CLAIM-727)
+- QUESTION-483: Does the record's organizational account only supplement contractualism, or does it show an allocation or transformation of normative powers that reasonable rejection cannot explain without importing principles of standing or authority? (bearing on it: CLAIM-735, CLAIM-747, CLAIM-908, CLAIM-909, CLAIM-911, CLAIM-912, CLAIM-913)
+- QUESTION-484: How does evidence of what an arrangement can feasibly realize bear on which principles governing it can reasonably be rejected: can expanding what it can realize change which principles are justifiable, and do mistaken beliefs about feasibility distort that judgment? (bearing on it: CLAIM-909, CLAIM-913)
+- QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy? (bearing on it: CLAIM-725, CLAIM-737, CLAIM-746)
+- QUESTION-486: Can rights that no institution creates or can extinguish, the Founders' "unalienable rights", serve as the institution-independent criteria the record's normative judgments of organizations need, and what would such rights have to be to do so? (bearing on it: CLAIM-720, CLAIM-741)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-181 (6), Proposed: optimization jurisdiction
+- TERM-181 (16), Proposed: optimization jurisdiction
+- CLAIM-1400 (10), Proposed, interpretive: Jurisdiction, not the objective, sets what an optimizer can harm
 - CASE-336 (6), Proposed: Courier platform matched constructions
+- CLAIM-703 (5), Active, interpretive: Manipulation can create a genuine obligation
+- CLAIM-1252 (4), Proposed, interpretive: Standing constrains what an agent may optimize
+- CLAIM-1398 (4), Proposed, interpretive: Paperclip maximizing is already here, in which objectives may steer behaviour
 - CASE-292 (4), Proposed: Uber automated-vehicle crash, Tempe 2018
-- CLAIM-1252 (3), Proposed, interpretive: Standing constrains what an agent may optimize
-- CLAIM-1398 (3), Proposed, interpretive: Paperclip maximizing is already here, in which objectives may steer behaviour
 
-Promotion candidates (Proposed, 5 or more rest on it): TERM-181, CASE-336.
+Promotion candidates (Proposed, 5 or more rest on it): TERM-181, CLAIM-1400, CASE-336.
 
 ## Derived but not yet adopted
 
@@ -117,19 +119,19 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-703, Active (interpretive, thesis), 2 rest on it: Manipulation can create a genuine obligation (also: organizational-normativity, dependence-and-domination, will-organization)
+- CLAIM-703, Active (interpretive, thesis), 5 rest on it: Manipulation can create a genuine obligation (also: organizational-normativity, dependence-and-domination, will-organization)
 - CLAIM-727, Active (interpretive, thesis), 2 rest on it: Authority over decision is not over challenge [bears_on QUESTION-479, QUESTION-482, QUESTION-480; complements CLAIM-739] (also: dependence-and-domination, organizational-normativity)
 - CLAIM-725, Active (interpretive, thesis), 1 rest on it: Satisfaction conditions do not carry warrant [bears_on QUESTION-485] (also: organizational-normativity)
 - CLAIM-687, Active (interpretive, thesis), 0 rest on it: Accountability rises with indispensability [bears_on QUESTION-480] (also: dependence-and-domination)
 - CLAIM-716, Active (interpretive, thesis), 0 rest on it: A breach can give leverage over its resolution [bears_on QUESTION-478; complements CLAIM-734] (also: dependence-and-domination, distributed-agency)
 - CLAIM-749, Active (interpretive, counter), 0 rest on it: Influence alone grounds no duty to answer [bears_on QUESTION-480; objects_to CLAIM-687] (also: dependence-and-domination)
 - CLAIM-1033, Active (interpretive, counter), 0 rest on it: Tempe contrast is criminal law vs investigation [grounds THEORY-2289; bears_on QUESTION-476; objects_to CLAIM-1005] (also: organizational-normativity)
-- CLAIM-1252, Proposed (interpretive, thesis), 3 rest on it: Standing constrains what an agent may optimize [complements CLAIM-1257, CLAIM-739] (also: organizational-normativity)
-- CLAIM-1398, Proposed (interpretive, thesis), 3 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1257, CLAIM-1252] (also: dependence-and-domination, organizational-normativity)
+- CLAIM-1400, Proposed (interpretive, thesis), 10 rest on it: Jurisdiction, not the objective, sets what an optimizer can harm [uses TERM-181; complements CLAIM-1398] (also: organizational-normativity)
+- CLAIM-1252, Proposed (interpretive, thesis), 4 rest on it: Standing constrains what an agent may optimize [complements CLAIM-1257, CLAIM-739] (also: organizational-normativity)
+- CLAIM-1398, Proposed (interpretive, thesis), 4 rest on it: Paperclip maximizing is already here, in which objectives may steer behaviour [uses TERM-181; complements CLAIM-1257, CLAIM-1252] (also: dependence-and-domination, organizational-normativity)
 - CLAIM-1220, Proposed (interpretive, thesis), 2 rest on it: Unity of activity is not unity of authority [grounds LIT-3252; complements CLAIM-1241] (also: will-organization)
 - CLAIM-1253, Proposed (interpretive, thesis), 2 rest on it: Preserving structure does not preserve capacities (also: organizational-normativity, readiness)
 - CLAIM-1255, Proposed (interpretive, thesis), 2 rest on it: Specification fidelity can coexist with drift (also: organizational-normativity)
-- CLAIM-1400, Proposed (interpretive, thesis), 2 rest on it: Jurisdiction, not the objective, sets what an optimizer can harm [uses TERM-181; complements CLAIM-1398] (also: organizational-normativity)
 - CLAIM-723, Proposed (interpretive, thesis), 1 rest on it: Preempting intervention is a wrong of its own [grounds THEORY-1972; complements CLAIM-734, CLAIM-716] (also: dependence-and-domination)
 - CLAIM-737, Proposed (interpretive, thesis), 1 rest on it: Limiting rightly and who may limit are separate [answers QUESTION-478; bears_on QUESTION-485; complements CLAIM-746, CLAIM-727] (also: dependence-and-domination, organizational-normativity)
 - CLAIM-908, Proposed (interpretive, thesis), 1 rest on it: Matched constructions fit reasonable rejection [grounds CASE-336, THEORY-1971; bears_on QUESTION-483, QUESTION-481] (also: organizational-normativity)
@@ -189,7 +191,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-181, Proposed, 6 rest on it: optimization jurisdiction (also: dependence-and-domination, organizational-normativity)
+- TERM-181, Proposed, 16 rest on it: optimization jurisdiction (also: dependence-and-domination, organizational-normativity)
 - TERM-180, Proposed, 2 rest on it: constitutional capability (also: dependence-and-domination, governing-possibility)
 - TERM-126, Proposed, 1 rest on it: answerability (also: dependence-and-domination)
 - TERM-178, Proposed, 0 rest on it: constitutional regeneration (also: readiness)

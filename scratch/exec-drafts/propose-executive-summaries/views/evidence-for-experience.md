@@ -17,23 +17,25 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-046: What criterion, applied the same way to a modular mind and to an organized group, would say whether an organized whole is a subject of experience and not only an agent? (no answer offered)
-- QUESTION-048: What can report, no-report, deficit and architectural evidence each establish about experience as opposed to access, and does any of it survive in a system that lacks cortex or biology? (no answer offered)
-- QUESTION-254: What separates an interpretive organization that constitutes an experiential perspective from one that only processes information, or only represents a perspective, when the separation must not require an episode's current contents to be veridically constrained by their referents, must not be drawn from the verdict it gives on groups and machines, and must justify the queries, interventions and timescales by which it individuates a perspective without appeal to the phenomenal unity it is meant to explain? (no answer offered)
-- QUESTION-255: Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions? (no answer offered)
-- QUESTION-350: With V1/V2 and category-selective cortex densely sampled in the same subjects, during clearly seen images held for over a second, is content-specific gamma-band phase or amplitude coupling between them, with the evoked response removed, again brief or absent at a sensitivity that detects it elsewhere, or is it sustained for the duration of the image? (no answer offered)
-- QUESTION-351: Recorded with single units or dense bilateral prefrontal sampling in a no-report or task-irrelevant design, is a clearly seen image's category present in prefrontal cortex while its identity and orientation, decodable posteriorly in the same subjects, are absent there with Bayesian support for the absence, and does prefrontal cortex stay silent at stimulus offset under an equally sensitive test? (no answer offered)
-- QUESTION-368: Would a system that had phenomenal experience but no phenomenal self-model and no valence, as minimal phenomenal experience is described, have moral standing, and on what ground, given that the argument for a moratorium on synthetic phenomenology locates the risk in a self that can suffer? (no answer offered)
-- QUESTION-442: In a distributed agent, is the self-model that makes a regime of valence felt, in the sense of attended and available, the same model that presents a single owner of the response, so that a change in who the owner is taken to be changes what is felt; or can feltness and the attribution of ownership come apart? (no answer offered)
-- QUESTION-559: What is it for a state to be felt (no answer offered)
-- QUESTION-560: Can phenomenal experience be given an organizational account (no answer offered)
+- QUESTION-046: What criterion, applied the same way to a modular mind and to an organized group, would say whether an organized whole is a subject of experience and not only an agent? (bearing on it: CLAIM-927)
+- QUESTION-048: What can report, no-report, deficit and architectural evidence each establish about experience as opposed to access, and does any of it survive in a system that lacks cortex or biology? (bearing on it: CLAIM-643)
+- QUESTION-254: What separates an interpretive organization that constitutes an experiential perspective from one that only processes information, or only represents a perspective, when the separation must not require an episode's current contents to be veridically constrained by their referents, must not be drawn from the verdict it gives on groups and machines, and must justify the queries, interventions and timescales by which it individuates a perspective without appeal to the phenomenal unity it is meant to explain? (bearing on it: CLAIM-411, CLAIM-413, CLAIM-1418)
+- QUESTION-255: Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions? (bearing on it: CLAIM-534, CLAIM-1435)
+- QUESTION-350: With V1/V2 and category-selective cortex densely sampled in the same subjects, during clearly seen images held for over a second, is content-specific gamma-band phase or amplitude coupling between them, with the evoked response removed, again brief or absent at a sensitivity that detects it elsewhere, or is it sustained for the duration of the image? (no answer offered, no claim bearing on it)
+- QUESTION-351: Recorded with single units or dense bilateral prefrontal sampling in a no-report or task-irrelevant design, is a clearly seen image's category present in prefrontal cortex while its identity and orientation, decodable posteriorly in the same subjects, are absent there with Bayesian support for the absence, and does prefrontal cortex stay silent at stimulus offset under an equally sensitive test? (no answer offered, no claim bearing on it)
+- QUESTION-368: Would a system that had phenomenal experience but no phenomenal self-model and no valence, as minimal phenomenal experience is described, have moral standing, and on what ground, given that the argument for a moratorium on synthetic phenomenology locates the risk in a self that can suffer? (no answer offered, no claim bearing on it)
+- QUESTION-442: In a distributed agent, is the self-model that makes a regime of valence felt, in the sense of attended and available, the same model that presents a single owner of the response, so that a change in who the owner is taken to be changes what is felt; or can feltness and the attribution of ownership come apart? (bearing on it: CLAIM-355, CLAIM-439)
+- QUESTION-559: What is it for a state to be felt (no answer offered, no claim bearing on it)
+- QUESTION-560: Can phenomenal experience be given an organizational account (no answer offered, no claim bearing on it)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-072 (18), Active: perspective
-- CLAIM-414 (8), Active, demonstrated: Matched trajectories can hide efficacy
+- TERM-072 (45), Active: perspective
+- TERM-073 (24), Active: interpretation
+- CASE-126 (23), Active: Represented, authorized and self-maintained
+- CLAIM-414 (22), Active, demonstrated: Matched trajectories can hide efficacy
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -115,7 +117,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-414, Active (demonstrated, thesis), 8 rest on it: Matched trajectories can hide efficacy [grounds CASE-126; uses TERM-073] (also: formal-apparatus)
+- CLAIM-414, Active (demonstrated, thesis), 22 rest on it: Matched trajectories can hide efficacy [grounds CASE-126; uses TERM-073] (also: formal-apparatus)
 - CLAIM-411, Active (interpretive, counter), 0 rest on it: Broad interpretation admits unconscious processing [bears_on QUESTION-254; complements CLAIM-439; objects_to CLAIM-412]
 - CLAIM-413, Active (interpretive, thesis), 0 rest on it: Grounding is a relation, not a property [bears_on QUESTION-254; complements CLAIM-412]
 - CLAIM-460, Active (interpretive, thesis), 0 rest on it: Locked-in cases cannot show action-free loops [grounds CASE-107]
@@ -145,14 +147,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-072, Active, 18 rest on it: perspective [complements TERM-073, TERM-082]
-- TERM-073, Active, 2 rest on it: interpretation [complements TERM-072]
+- TERM-072, Active, 45 rest on it: perspective [complements TERM-073, TERM-082]
+- TERM-073, Active, 24 rest on it: interpretation [complements TERM-072]
 - TERM-082, Proposed, 0 rest on it: consciousness [complements TERM-072; draws_on THEORY-091, THEORY-103]
 
 ### CASE
 
+- CASE-126, Active, 23 rest on it: Represented, authorized and self-maintained [illustrates CLAIM-414]
 - CASE-107, Active, 2 rest on it: Locked-in syndrome [bears_on QUESTION-048; draws_on THEORY-090, THEORY-298, THEORY-500] (also: distributed-agency)
-- CASE-126, Active, 1 rest on it: Represented, authorized and self-maintained [illustrates CLAIM-414]
 - CASE-114, Active, 0 rest on it: The imagined owner [illustrates CLAIM-355; draws_on THEORY-646]
 - CASE-434, Proposed, 2 rest on it: The withdrawal reflex and the baroreflex act on signals no one feels [illustrates CLAIM-1472] (also: organizational-affect)
 - CASE-350, Proposed, 1 rest on it: Integrated information for a mind and a group [bears_on QUESTION-046; draws_on THEORY-043, THEORY-063]

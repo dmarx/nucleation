@@ -18,317 +18,397 @@
 
 Most relied on first; the line's roots are usually at the top.
 
-- QUESTION-548: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations? (answers offered: CLAIM-1383, CLAIM-1391, CLAIM-1402, CLAIM-1419, CLAIM-1444)
+- QUESTION-548: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations? (answers offered: CLAIM-1383, CLAIM-1391, CLAIM-1402, CLAIM-1419, CLAIM-1444; bearing on it: CLAIM-1354, CLAIM-1379, CLAIM-1382, CLAIM-1401, CLAIM-1434)
 - QUESTION-450: Does a law that constrains without being produced by what it constrains, such as a symmetry, a conservation law or constructor theory's laws of possibility, count as a constraint realized and maintained by something, or does it individuate kinds while realized by nothing? (answers offered: CLAIM-1037, CLAIM-1094, CLAIM-1105, CLAIM-1161)
-- QUESTION-119: When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, when is the credit due to the population as organized, and when is it a biased sample of what some members said or did? (answers offered: CLAIM-332, CLAIM-490, CLAIM-493)
-- QUESTION-032: Relative to a level of description and a target, what makes a factor of a system an agent, and what further makes it a willed agent? (answers offered: CLAIM-170, CLAIM-174)
-- QUESTION-265: Is "psychopathic" a category error when said of a corporation, or can the construct, its affective features included, be assigned to a corporation functionally, and if so, what in a corporation would remorse, or its absence, be? (answers offered: CLAIM-431, CLAIM-432)
-- QUESTION-300: Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups? (answers offered: CLAIM-491, CLAIM-494)
-- QUESTION-033: In a system described at more than one level, does "who drives?" have an answer at a given level, and what kinds of answer are there? (answers offered: CLAIM-158)
-- QUESTION-035: Relative to a stated target, when is a combined form one system, where does its boundary lie, and how long does it last? (answers offered: CLAIM-157)
-- QUESTION-065: Can the target that a sufficiency-based boundary is relative to be supplied by the system's own locality, as informativeness about its far environment across a buffer, so that the coarse variables kept no longer depend on the analyst, and is the partition that wins for a given target unique? (answers offered: CLAIM-970)
-- QUESTION-085: Does a maintained r/place artwork feed back into the flow of repair that keeps it, so that it is self-maintaining like a candle flame, or is its defence supplied from outside like the heat under a convection cell, and does the answer change when its coalition starts switching strategies? (answers offered: CLAIM-274)
+- QUESTION-119: When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, when is the credit due to the population as organized, and when is it a biased sample of what some members said or did? (answers offered: CLAIM-332, CLAIM-490, CLAIM-493; bearing on it: CLAIM-415, CLAIM-1006, CLAIM-1022, CLAIM-1026, CLAIM-1052)
+- QUESTION-032: Relative to a level of description and a target, what makes a factor of a system an agent, and what further makes it a willed agent? (answers offered: CLAIM-170, CLAIM-174; bearing on it: CLAIM-155, CLAIM-963)
+- QUESTION-265: Is "psychopathic" a category error when said of a corporation, or can the construct, its affective features included, be assigned to a corporation functionally, and if so, what in a corporation would remorse, or its absence, be? (answers offered: CLAIM-431, CLAIM-432; bearing on it: CLAIM-1113, CLAIM-1136, CLAIM-1169, CLAIM-1178, CLAIM-1322)
+- QUESTION-300: Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups? (answers offered: CLAIM-491, CLAIM-494; bearing on it: CLAIM-492)
+- QUESTION-033: In a system described at more than one level, does "who drives?" have an answer at a given level, and what kinds of answer are there? (answers offered: CLAIM-158; bearing on it: CLAIM-159, CLAIM-166, CLAIM-316)
+- QUESTION-035: Relative to a stated target, when is a combined form one system, where does its boundary lie, and how long does it last? (answers offered: CLAIM-157; bearing on it: CLAIM-659, CLAIM-765, CLAIM-869, CLAIM-870, CLAIM-903, CLAIM-904, CLAIM-963)
+- QUESTION-065: Can the target that a sufficiency-based boundary is relative to be supplied by the system's own locality, as informativeness about its far environment across a buffer, so that the coarse variables kept no longer depend on the analyst, and is the partition that wins for a given target unique? (answers offered: CLAIM-970; bearing on it: CLAIM-405)
+- QUESTION-085: Does a maintained r/place artwork feed back into the flow of repair that keeps it, so that it is self-maintaining like a candle flame, or is its defence supplied from outside like the heat under a convection cell, and does the answer change when its coalition starts switching strategies? (answers offered: CLAIM-274; bearing on it: CLAIM-604, CLAIM-606)
 - QUESTION-114: Is sorting a collection amortized search, and does physical database design, where a table is stored in one order and every further index is paid for in space and upkeep, give the joint cost model that the question on amortized retrieval lacks? (answers offered: CLAIM-891)
 - QUESTION-151: Does the decoupling of reproducibility from convergence survive a consensus with memory, where a challenger must win repeatedly or evidence accumulates, and scientists can learn? (answers offered: THEORY-814)
 - QUESTION-184: Do real groups whose members update by averaging reach a settled estimate that moves away from the truth as the largest influence weight grows, as DeGroot's model predicts? (answers offered: CLAIM-914)
 - QUESTION-187: Does greedy layered search on the graph HNSW actually builds take expected O(log N) distance computations to a stated recall, under a stated condition on the data such as bounded doubling dimension? (answers offered: THEORY-815)
-- QUESTION-204: Does a macro description's effective-information advantage survive when the same intervention distribution over micro states is used at both levels, and does the EI-optimal level agree with an independent interventionist test of which level the effects track? (answers offered: THEORY-787)
+- QUESTION-204: Does a macro description's effective-information advantage survive when the same intervention distribution over micro states is used at both levels, and does the EI-optimal level agree with an independent interventionist test of which level the effects track? (answers offered: THEORY-787; bearing on it: CLAIM-497)
 - QUESTION-212: Does a one-off random shock to a prediction-market price persist for weeks on other platforms and at real-money stakes, and do the traders come to believe the shocked price? (answers offered: THEORY-810)
-- QUESTION-228: Run on real systems, does Kenton et al.'s interventional procedure give the verdicts its definition of agency predicts, for a thermostat with and without its design process, an RL policy with and without its training loop, and a human, and does it separate an accidentally optimal input-output system from an agent where a compression test does not, under a principled choice of variables? (answers offered: THEORY-801)
-- QUESTION-284: In any domain, when do the constraints on an entity's relations only characterize an entity individuated without them, and when do they partly constitute its identity, its boundary or what it can do; and are a boundary a process detects, one it maintains and one it constitutes three different things? (answers offered: CLAIM-477)
+- QUESTION-228: Run on real systems, does Kenton et al.'s interventional procedure give the verdicts its definition of agency predicts, for a thermostat with and without its design process, an RL policy with and without its training loop, and a human, and does it separate an accidentally optimal input-output system from an agent where a compression test does not, under a principled choice of variables? (answers offered: THEORY-801; bearing on it: CLAIM-174)
+- QUESTION-284: In any domain, when do the constraints on an entity's relations only characterize an entity individuated without them, and when do they partly constitute its identity, its boundary or what it can do; and are a boundary a process detects, one it maintains and one it constitutes three different things? (answers offered: CLAIM-477; bearing on it: CLAIM-528, CLAIM-529, CLAIM-531, CLAIM-593, CLAIM-610, CLAIM-611, CLAIM-615, CLAIM-659, CLAIM-887, CLAIM-1037, CLAIM-1094, CLAIM-1105, CLAIM-1161)
 - QUESTION-455: Can one organism impose its goals on another: do parasites that redirect their hosts' behaviour, such as Toxoplasma gondii and the ant-manipulating fungi, show an organism setting the ends that another's own machinery pursues, and in what sense of goal? (answers offered: CLAIM-660)
-- QUESTION-519: What does a governed record such as Luria do to the perspectives of the collaborators who keep it: stabilize how they evolve, synchronize them, or make them converge, and can it do one without the others? (answers offered: CLAIM-1049)
-- QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes? (answers offered: CLAIM-1520)
-- QUESTION-030: Which interventions tell the relations that constitute a communicative act from those that only accompany or diagnose it? (no answer offered)
-- QUESTION-040: When the reification rule prices a candidate found in the same data, among many directions the data only partly determine, what must its Occam term count, and how far does the search inflate the candidate's d'? (no answer offered)
-- QUESTION-041: When an organized whole's operative course moves apart from what its members intend, what channels from the members keep that course correctable, and is losing them the loss of the whole's capacity to transform its own organization? (no answer offered)
-- QUESTION-042: In a recorded brain, where anatomy fixes the candidate units independently, do the blocks that clear an Occam-priced test fall at the anatomical boundaries, at which scale, and how long do short-range and long-range blocks last? (no answer offered)
-- QUESTION-043: For a person, what coherence measure is conserved along the trajectory when the person persists as the same self, and is a life story, whose content is known to change, a candidate for it? (no answer offered)
-- QUESTION-047: Can a community of individually sound inquirers settle on a belief none of them reasoned their way to, as an organized whole can settle on a course none of its members intends, and which community-level mechanisms set it? (no answer offered)
-- QUESTION-049: When a corporation is said to know or intend something no member does, is the attribution tracking a mind the corporation has, or shaping the corporation to meet it? (no answer offered)
-- QUESTION-063: When a collective outcome such as synchrony, or the fall of a regulated quantity, can come from a shared external drive, from coupling among the members or from different internal routes, what measurement or intervention tells which architecture produced it, given that directional information measures under a recorded one-sided drive need not follow the coupling? (no answer offered)
-- QUESTION-070: When an organized whole manipulates, as a learning system exploiting documented biases or a network of state channels does, is it the same wrong when no member intends to manipulate, and whose agency does the wrong run through? (no answer offered)
-- QUESTION-082: When a polity is steered by polling, whose reasons do its decisions carry: its members', its own, or none? (no answer offered)
-- QUESTION-083: Beyond stable, differentiated authority, which one update rule can produce, can processes that share it come to hold mutually regulated authority with specialized niches, without any governance role being coded in, when some competences show only in rare contexts? (no answer offered)
-- QUESTION-084: Can a grant between processes be inferred from their behaviour, or does telling authorization from incidental coupling and common cause need a record of the coordination itself? (no answer offered)
-- QUESTION-086: Can two systems with matching behaviour and persistence be told apart by whether their own processes generate and revise the constraints that keep them going, and by what intervention? (no answer offered)
-- QUESTION-087: Can an authority structure that reproduces itself be pathological by a standard grounded in the organization's own organization, and not in goals assigned to it from outside? (no answer offered)
-- QUESTION-088: Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive? (no answer offered)
-- QUESTION-089: When does a process that destabilizes a whole's prevailing pattern improve the organization rather than only disrupt it, and does that depend on others able to build on what it opens and on authority that can move to them? (no answer offered)
-- QUESTION-090: Under what conditions does a population of heterogeneous processes develop a self-maintaining, internally differentiated governance structure that acts coherently without suppressing the plurality of processes it emerges from? (no answer offered)
-- QUESTION-091: Does the allocation of influence among an organization's processes regulate how far cascades of activity propagate, holding different subsystems at different distances from criticality, as a branching ratio would show? (no answer offered)
-- QUESTION-093: Which of predictive autonomy, interventional autonomy, organizational closure and self-individuation must a coalition of processes have before it is a higher-level agent and not a convenient aggregate, and, beyond an effective-information advantage without closure or self-individuation, which of them can it have without the others? (no answer offered)
-- QUESTION-094: When an organization allocates authority over related propositions to different processes by grant, what keeps its collective judgments consistent, and must that be a separate integration step as in judgment aggregation? (no answer offered)
-- QUESTION-095: Is leaving the result of a computation where it can be cheaply retrieved the same trade as amortizing the computation, and does one account of when it pays cover a crew's speed bugs, a record's filed arguments and a reasoner's reused inferences? (no answer offered)
-- QUESTION-097: When does a distinction an organized agent can observe correspond to an intervention it can perform, and when do the two come apart? (no answer offered)
-- QUESTION-100: Beyond the linearization at symmetry, when does coupling interpretation-dependent retrieval to performance-dependent grants produce stable expertise, and when does it produce self-reinforcing interpretive capture? (no answer offered)
-- QUESTION-101: When does whether a resource is available for an action depend on the organization of an agent–environment system rather than on what any one member knows or can do? (no answer offered)
-- QUESTION-104: Which partitions of a system remain sufficient, exactly or approximately, when prediction is restricted to a computational budget, and does the budget change which units are worth naming? (no answer offered)
-- QUESTION-115: Beyond what retention, dynamical independence and Ψ are known to track, can a collective's boundary, its temporal resolution and its macrostate be found together, by temporal information retention, dynamical independence, effective information and an Occam price on the candidate, and where these criteria disagree on one system, which level does each pick? (no answer offered)
-- QUESTION-116: What is the time-lagged form of the block criterion, for a collective whose members are weakly coupled at every instant but strongly connected through time-respecting paths of transmission, across generations and through stored artifacts? (no answer offered)
-- QUESTION-117: Does coupling the construction of meaning to the allocation of interpretive authority produce modes, attractors or transitions that established models of opinion dynamics with evolving influence (reflected appraisal, adaptive networks, persuasion bias) cannot reproduce as economically? (no answer offered)
-- QUESTION-118: When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? (no answer offered)
-- QUESTION-121: Within a single mind, what plays the part of the operator model's independent scoring: what evidence reaches a judgement–observation loop, or what scores it, without passing through the interpretation it tests, and does any of it survive the loss of all action? (no answer offered)
-- QUESTION-123: How should an organization's demands be tracked across differentiation, branching, merging and changes of organizational identity, when no one-to-one correspondence between earlier and later demands exists? (no answer offered)
-- QUESTION-124: When do conferral dynamics turn a transient conflict among an organization's demands into a persistent regime of frustration, and can the condition be stated in an architecture-sensitive update geometry such as modular duality's? (no answer offered)
-- QUESTION-125: When a candidate block gains or loses the gap that isolates it as a parameter varies, does the change in its identifiable boundary coincide with a bifurcation of its dynamics, and what does each way of their coming apart show? (no answer offered)
-- QUESTION-126: Does an organization's actual allocation of authority track the demands that bind its feasible adaptation, or does it systematically privilege something else? (no answer offered)
-- QUESTION-131: How does structural frustration among jointly incompatible demands relate to operative thwarting of a constituent's demands, and under what conditions can one occur without the other? (no answer offered)
-- QUESTION-132: Under what conditions do initially equivalent adaptive operators differentiate into functionally complementary specialists that each have positive recovery growth when rare, rather than into roles kept in place by external load balancing or by persistent authority asymmetries? (no answer offered)
-- QUESTION-133: Can a population of operators whose demands are jointly infeasible under one functional organization develop a differentiated or compositional repertoire that makes them jointly feasible, without suppressing, weakening or deleting any of those demands? (no answer offered)
-- QUESTION-134: When influence decides access to learning opportunities, does the resulting feedback make a marginalized specialist lose its competence, so that it cannot recover influence even when its former niche becomes relevant again? (no answer offered)
-- QUESTION-135: When does spectral differentiation among learned features correspond to stabilizing coexistence among the processes that implement them, and what besides the feature geometry decides it? (no answer offered)
-- QUESTION-147: In a second system of near-identical units on a known graph, are the synchronized clusters the symmetry orbits computed in advance, and does each cluster desynchronize in isolation where its own transverse block predicts? (no answer offered)
-- QUESTION-152: Does the impossibility of robustly rational proposition-wise aggregation extend from categorical judgments to corporate attitudes in general: degrees of belief, desires, intentions or emotions? (no answer offered)
-- QUESTION-154: Does a block coarse-graining that maximizes the information its coarse variables keep about the far environment, but falls short of full capture with their number and type fixed, keep the renormalized Hamiltonian's longer-range couplings bounded by the information lost, in two or more dimensions? (no answer offered)
-- QUESTION-169: On a contested shared canvas, do lasting artworks as a population receive sustained overwrites and repairs, and does adding interaction features make coalition survival predictable early? (no answer offered)
-- QUESTION-170: When no single setting of a regulator is stable in every environment it may meet, must any system that comes to keep its essential variables within limits carry a channel from those variables to the parameters of its regulation, whether or not it adapts by trial and error? (no answer offered)
-- QUESTION-173: Does the free-riding structure of truth-and-obstinacy debate survive with more than two debaters or with strategies richer than fixed, memoryless premise and conclusion rules? (no answer offered)
-- QUESTION-186: In a second system with a known reciprocal coupling and one unit driven at graded strengths, does the measured transfer-entropy asymmetry grow to one-way flow under strong drive while the coupling stays symmetric? (no answer offered)
-- QUESTION-194: How far is a periodic greedy that switches a capped number of page fragments between caching and materializing, to keep the share of fresh fragments served above a threshold, from the best plan that meets the same threshold? (no answer offered)
-- QUESTION-196: Does Thresholdout keep every one of m adaptively chosen statistical queries within τ of its true mean, with probability 1 − β, on a holdout whose size grows only logarithmically in m, as Dwork and co-authors' Theorem 11 states? (no answer offered)
-- QUESTION-213: In which causal systems would the effect still occur had a higher-level property been realized differently, and how would an intervention show it? (no answer offered)
-- QUESTION-218: Can a collective mode that is dynamically closed, but is not a weakly coupled block of the units carrying it, be one system, and if so what should a boundary test take as the unit: a subset of members or a function of the whole state? (no answer offered)
-- QUESTION-219: Can a persistent pattern of transfer through a system, kept while its constituents are replaced, pick out a unit that neither a block test nor a closed collective mode finds, and what separates such organized throughput from mere transport? (no answer offered)
-- QUESTION-221: Does near-decomposability bound dynamical dependence: when the coupling into a block from the rest of the system is at most ε, is the dynamical dependence of the block's aggregate small to a stated order in ε? (no answer offered)
-- QUESTION-222: Beyond the scalar linear Gaussian case and the deterministic case of a fast, contracting eliminated variable, when a coarse variable's reduced dynamics carry memory of the eliminated variables, does it admit a finite-dimensional Markovian augmentation whose prediction error is bounded in terms of the eliminated dynamics, and is a level whose history, not its present state, does the predicting still a level? (no answer offered)
-- QUESTION-224: Is Bruno and Chaudhuri's single-index online tuner within some constant, such as 3 + 2f, of the offline optimum on every workload whose per-statement savings and losses are at most a fraction f of the build cost? (no answer offered)
-- QUESTION-227: Does the widen-on-push, narrow-on-fetch rule for a cached interval's width converge to within a stated factor of the best fixed width, and does it hold its cost against the best fixed width and an adaptive cache-or-not rule on data other than its authors' traces? (no answer offered)
-- QUESTION-230: Do the released HNSW, NSG and fast-preprocessing DiskANN builds, run independently on Indyk and Xu's published hard instances at the stated parameters, need a search queue of about a tenth of the points before recall@5 rises above zero, and does the same trap appear on natural data with adversarially chosen queries? (no answer offered)
-- QUESTION-235: When looking and holding are priced independently and timed per person, do people still prefer re-fetching information that stays in view where it costs more total time? (no answer offered)
-- QUESTION-238: Does database cracking keep its measured costs against a scan and an upfront sort in another implementation, measured over a long sequence of random range queries? (no answer offered)
-- QUESTION-257: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not? (no answer offered)
-- QUESTION-259: How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance? (no answer offered)
-- QUESTION-260: Under what conditions is an organizational perspective constitutive of an agent's practical organization, rather than one of the perspectives that influence the agent, and can a perspective be agentic in its own right under the record's competing criteria of agency? (no answer offered)
-- QUESTION-261: When most members of a group privately reject a norm that a vocal minority and widespread silence make look overwhelmingly supported, does correcting information about the actual distribution of opinion dissolve the apparent consensus, or has the public norm by then acquired an institutional force that no longer depends on anyone believing it is supported? (no answer offered)
-- QUESTION-262: When cooperation across a relation's prevailing perspective changes how one party takes the other, does it change only the state of that party's interpretive organization or also its coupling, how far outcomes may revise the governing interpretation, and can taking part be told experimentally from receiving information of equal favourable content? (no answer offered)
-- QUESTION-264: Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? (no answer offered)
-- QUESTION-271: How can an organization evaluate its own processes so that the evaluation decides authority without being captured by it: when wins among the processes cycle, when no common scale scores them all, when the processes in charge can add, filter or duplicate the tests, and when only the processes heeded are evaluated? (no answer offered)
-- QUESTION-273: With one population of perspectives, do the three ways of giving them influence that the owner proposed (neighbourhoods in a space whose radii others can change, a shared channel into which they emit at rates, and a budget of passes or locations at which each may act on a common representation) produce different collective decision regimes, and how far does each mechanism's nominal resource predict the counterfactual influence a perspective actually has? (no answer offered)
-- QUESTION-276: How can overlapping higher-level perspectives be identified from the activity of the members who realize them, without being inserted into the model and without their number being fixed in advance, and told apart from coactivity that a common cause produces; and does a structure so inferred, such as a feature allocation under an Indian buffet prior or a nested topic hierarchy, predict an organization's responses to interventions on its records, membership and authority better than its communication and authorization relations alone? (no answer offered)
-- QUESTION-277: When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host's regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual? (no answer offered)
-- QUESTION-278: When several institutions can together produce an outcome, what relations among them must hold for a challenge to it to produce authorized, timely and effective correction, without their forming one collective agent? (no answer offered)
-- QUESTION-279: What would certify that no remedy is available to an institutional arrangement, rather than that its present procedures failed to find, authorize or carry one out before the deadline? (no answer offered)
-- QUESTION-280: Can the independence of individuals be approximately true of a world in which individuals are relationally constituted, as Newtonian mechanics is approximately true of a quantum world, or do some ontological features resist approximation however well a system is decoupled? (no answer offered)
-- QUESTION-281: By which dynamical transitions do the distinctions individuation needs come into being and pass away (instability that amplifies small differences, nucleation across a finite barrier from a locally stable state, bifurcation of the set of attractors, noise- or rate-induced tipping), and are a form's creation, its stabilization and its coming to have a constitutive role three separate achievements? (no answer offered)
-- QUESTION-282: Under what conditions do interactions change the physically operative correspondence structure among systems (the compatibility operator itself, not only the states it relates), rather than merely reveal it to a measurement or redescribe it in a model? (no answer offered)
-- QUESTION-283: Can composing systems create an effective structure whose adequate specification needs a richer relational vocabulary than the parts needed separately (relations of higher arity, history, or a new kind) and, if so, under what conditions, and is the new vocabulary forced by the composite or only by the restricted class of descriptions in use? (no answer offered)
-- QUESTION-285: What organization turns an interaction into a measurement, a measurement into a record that something uses, and observation into inquiry, without a conscious investigator; and what keeps an apparatus that revises its own discriminations answerable to what it did not produce? (no answer offered)
-- QUESTION-297: When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self? (no answer offered)
-- QUESTION-298: When fans of one club perceive their rivalry with another as reciprocated, do the rival's fans in fact return it, and do the identity benefits of rivalry depend on the perception or on the fact? (no answer offered)
-- QUESTION-299: What, if anything, do the living owe people who will live in the far future, and does that obligation rest on the good of those people, on an impersonal good, or on what the living themselves value? (no answer offered)
-- QUESTION-301: Is acting for one's legacy, for how one is remembered or for people who will live after one's death, self-interest on a self extended in time, as collectivism on the owner's thesis is self-interest on a self extended across people? (no answer offered)
-- QUESTION-302: When a memory survives the rebuilding of the nervous system that formed it, as through insect metamorphosis or planarian head regeneration, what carries it across, and what does that show about whether the animal after is the one that learned? (no answer offered)
-- QUESTION-306: Across many artworks of one crowd-built canvas, do placements follow revisions of each artwork's design made or approved by a small identifiable set of accounts, rather than the designs recording what placers had already done, and does the coordination record assign to other groups placements that a behaviour-only method gives to one? (no answer offered)
-- QUESTION-308: Do the process effects of implementation intentions, the immediacy, efficiency under load and running without conscious intent of the planned response and the better detection of its cue, survive correction for publication bias or preregistered replication, and do they mediate goal attainment rather than merely accompany it? (no answer offered)
-- QUESTION-313: When a habit is modelled as a prior over policies that grows by counting, do the counts fitted to an animal's or a person's own choice history predict when behaviour becomes insensitive to devaluation, and when it still switches at once? (no answer offered)
-- QUESTION-314: Is the response an implementation intention specifies gated by the goal intention it serves, so that with the goal deactivated or weak the cue alone does not produce it, and does the gate survive the plan's being acted on many times? (no answer offered)
-- QUESTION-315: Does industrial selection, industry funding of researchers whose methods already favour its product, produce industry-favourable consensus in real research fields through those researchers' productivity and their training of newcomers, rather than through funded researchers changing their methods or results, and does an independent funder that discounts industry-funded work counteract it? (no answer offered)
-- QUESTION-319: Where an organization's parts are related by transports established independently of the analysis, and those transports have nontrivial holonomy, is the holonomy an error the organization tends to remove, or a persistent feature it maintains, and does its pattern predict the organization's response to intervention beyond what its pairwise relations and its dynamics predict? (no answer offered)
-- QUESTION-320: Do the precursors of abrupt overthrow found for crowd-maintained images on r/place (plural, partly the defenders' restoring, accepting and coordinating, and absent for many overthrows) hold in a second collectively maintained system with its own record of attacks and repairs? (no answer offered)
-- QUESTION-322: Does Fricker's book state testimonial injustice as her 2003 paper and 2017 retrospective do, as a prejudiced misjudgement that is not deliberate with a pre-emptive form when a speaker's word is never sought, and is there a wrong to a speaker as a knower, of the testimonial kind, that is deliberate or non-prejudiced and no different in its wrong from the ingenuous one? (no answer offered)
-- QUESTION-335: Does causal emergence of effective information in Hoel, Albantakis and Tononi's temporal and spatio-temporal macros survive a common intervention distribution, or does it come from comparing a macro step that spans several micro steps with a single micro step? (no answer offered)
-- QUESTION-337: Does payoff-driven phase synchronisation still form along the strong couplings, and still turn those groups into units that switch as one, when modules overlap or constraints are frustrated, or when entrainment runs through the units' outputs rather than a payoff gradient on phase? (no answer offered)
-- QUESTION-338: Measured on another game, or on Hex with a standard AlphaZero implementation or larger networks, is the iso-strength trade between training compute and tree-search compute again a straight line in log–log space ending at a one-node search, and is its slope, reported with its uncertainty and with test-time compute in a stated unit, within error of Jones's −1.2? (no answer offered)
-- QUESTION-340: When does a cache replacement value based on distance from the current query beat recency-based eviction: does a competitive analysis, or an analysis under a stated distribution of query paths, say so, and do experiments in another system that vary cycle length relative to cache size recover the crossover with MRU? (no answer offered)
-- QUESTION-341: On two-scale Lorenz 96 at ε = 0.5, K = 18, J = 20, F = 10, h_x = −1, h_y = 1, does a NARMAX discrepancy closure whose structure is chosen by a rule fixed before scoring still match the full system's x₁ statistics (Kolmogorov–Smirnov distance) and beat a polynomial-plus-AR(1) closure on lead time at anomaly correlation 0.6, at δ = 0.05? (no answer offered)
-- QUESTION-342: In an independent replication of the 2 × 2 removal of shared music and of visual contact in dancing dyads, or a reanalysis of the public data under another movement decomposition, do the music-driven and partner-driven components stay distinct with an equivalence test bounding their interaction near zero, and does a temporal measure other than periodicity (phase lags, directional measures) still fail to tell them apart while a spatial one succeeds? (no answer offered)
-- QUESTION-347: On another database and web stack with native materialized views and queries of graded cost, does a stored query result kept current on every update lose to recomputation exactly when reading it costs about as much as recomputing it and its refresh runs on the resource that serves requests, and win otherwise? (no answer offered)
-- QUESTION-348: In groups that discuss a sequence of issues under a stable network of relative influence, measured independently of the members' self-weights, does each member's influence over outcomes come to order as the network's eigenvector centralities and concentrate above them, as the DeGroot–Friedkin model proves for its own dynamics? (no answer offered)
-- QUESTION-349: On tasks other than Jacobs and colleagues' four-class vowel discrimination, do mixtures of experts trained on the error of a single expert chosen stochastically by the gate, or on the mixture's negative log-likelihood, leave most experts with near-zero mixing proportions while matching the accuracy of a dense network of equal size? (no answer offered)
-- QUESTION-352: Once Qualified Competitors have used the index snapshot, the Glue and RankEmbed data and the syndication licence ordered in United States v. Google, do their results close the gap on long-tail queries, and does their search share move, compared with rivals or periods without the data? (no answer offered)
-- QUESTION-353: Across real symbioses, does the partner with the larger and faster-growing population become obligate first more often than chance, and does the other partner's dependence follow the balance of births and deaths inside the collective, as Athreya, Czuppon and Gokhale's model predicts? (no answer offered)
-- QUESTION-356: In a real community whose members' private opinions are measured independently of what they express, does a small, persistently vocal minority go with a large silent share of the majority, and does that silence, rather than conversion or network geometry alone, account for most of the gap between expressed and private opinion? (no answer offered)
-- QUESTION-361: Is an organization's recursive production usefully understood as self-distillation, each realization generating a specification of its own effective organization that constrains how its successor is built, and if so, what makes the distillation the organization's own rather than run by an outside optimizer, and what makes a successor a good teacher as well as a faithful student? (no answer offered)
-- QUESTION-362: Which predictive and causal query capabilities are implied by competence across specified goal families, which are available to the agent under its actual resource constraints, and which require distinct internal modeling mechanisms; and under what conditions can those mechanisms and capabilities be maintained, revised or reconstructed endogenously? (no answer offered)
-- QUESTION-365: When a conflict among an agent's processes is settled neither by local accommodation nor by escalation, can it be settled by another organization taking up the demand the agent's arbitration leaves ungranted, and what would tell that apart from suppression of the demand or a change in the agent's own arbitration? (no answer offered)
-- QUESTION-369: What would show that an experience is a basic psychological need, something an organism's functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction? (no answer offered)
-- QUESTION-371: Can a moral norm work among cooperating groups as a stabilizing mechanism does in coexistence theory, limiting a dominant group more than it limits its rivals so that a group reduced to rarity can increase again; and is that what separates norms that keep several groups in being from norms that serve only one group's internal cooperation? (no answer offered)
-- QUESTION-372: Does a perspective's motivational threshold induce its tolerances, do those tolerances induce the organization's motivational compatibility, and does that compatibility, kept across changing contexts, give psychological flexibility or organizational effectiveness; and are those last two one property named at two scales, or two properties? (no answer offered)
-- QUESTION-373: Who supplies the resource that carries a system across a transition's bottleneck, the environment, a designer, or the system itself from reserves it accumulates while operating, and under what conditions does that capacity move inside the system? (no answer offered)
-- QUESTION-380: When does establishing a small, internally compatible subsystem make global organization more likely, and how can its effectiveness be predicted from the constraint architecture? (no answer offered)
-- QUESTION-388: What distinguishes a programmable system from one that governs its own reconfiguration? (no answer offered)
-- QUESTION-390: When origami modules are joined along shared boundaries, which constraint structures does the coupling generate, and does eliminating the interior creases leave a relation among boundary fold angles that the modules' own crease constraints can express, or one that needs higher arity, inequalities or history, and at what cost of representation and elimination? (no answer offered)
-- QUESTION-399: Under what conditions does a productive partial organization become a self-maintaining nucleus, one whose continued operation contributes to regenerating the very constraints that make its productive influence possible? (no answer offered)
-- QUESTION-438: As a coupled oscillator system's parameters vary, when do changes in the compatibility complex of its synchronization demands coincide with bifurcations of its locked states, and which ways of their coming apart occur? (no answer offered)
-- QUESTION-439: When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated? (no answer offered)
-- QUESTION-440: Can a relation of dynamical slaving realize the precedence, jurisdiction or suspension one process has over others in an organization, and does the authority it realizes go with the slower variable, the faster one, or neither? (no answer offered)
-- QUESTION-441: What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'? (no answer offered)
-- QUESTION-451: Is need frustration, as self-determination theory measures it, a process distinct from low need satisfaction, or does the evidence for the distinction rest on item keying and correlations that a single dimension would also produce? (no answer offered)
-- QUESTION-452: Does keeping a maintained organization precise cost dissipation in proportion to the precision, so that how exactly a self-maintaining structure holds its state is bounded by what it spends, and does that bound separate organizations that persist from structures that merely last? (no answer offered)
-- QUESTION-453: When partners in an organization cooperate at a cost to themselves, which of the evolutionary routes to cooperation, relatedness, repeated meeting or conventions backed by retaliation, does its structure realize, and does any of them need the extended self the owner's thesis posits? (no answer offered)
-- QUESTION-456: How can the set of demands an organization's compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization's own governance? (no answer offered)
-- QUESTION-457: Can a collective that keeps its inquiry in a governed record become better at improving its own procedures, a later improver doing better than an earlier one from the same starting state at the same budget, without losing the capacity to detect failures in that apparatus? (no answer offered)
-- QUESTION-459: Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake? (no answer offered)
-- QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? (no answer offered)
-- QUESTION-464: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted? (no answer offered)
-- QUESTION-469: When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern's identity then depend on the carrier's? (no answer offered)
-- QUESTION-474: When automation changes a consequential action from proceeding only on affirmative approval to proceeding unless someone vetoes it, with the reviewer, information, authority and capacity held fixed, what changes in the capacity to prevent harm, in who bears the burden of preventing it, and in whether nonintervention may be read as authorization? (no answer offered)
-- QUESTION-475: Can a party's capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve? (no answer offered)
-- QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies? (no answer offered)
-- QUESTION-482: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? (no answer offered)
-- QUESTION-488: When an agent's own activity on a recurring conflict leaves it with a uniform change of priority among its regimes, one regime now always prevailing where another did, which outlasts the conflict and governs later conflicts of its kind but refines no distinction in its policy and enlarges no set of outcomes it can reach, is that another route to self-formation, or the will-organization's precedence settling a conflict without being transformed? (no answer offered)
-- QUESTION-490: Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts? (no answer offered)
-- QUESTION-491: In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart? (no answer offered)
-- QUESTION-497: When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history? (no answer offered)
-- QUESTION-500: What rate ratio between the levels of a hierarchy, set against the spread of rates within a level and the size of the state space, is enough for a level to show in a chain's time geometry and keep its place in the tree: the proven sufficient factor, the square of the larger of the edge count and one less than the state count, is far above the ratios at which simulated hierarchies show (no answer offered)
-- QUESTION-501: Do well-separated levels in a chain's time geometry require separated rates: must a chain whose log commute-time metric has levels spaced well beyond its defect from an ultrametric have rates that differ by large factors between levels, or can the shape and entropy of the state space alone space them? (no answer offered)
-- QUESTION-504: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? (no answer offered)
-- QUESTION-521: Is there a principled distinction between a collective that is a pseudo-self and an ecosystem of such collectives that is not one, or is the difference a function of the order or scale from which the system is analyzed? (no answer offered)
-- QUESTION-523: Against which reference set is an organization scored for a demand that was never in its specification, when neither the original specification nor its own current one names it? (no answer offered)
-- QUESTION-525: Can a regulation work in an industrial ecosystem as a stabilizing mechanism does in coexistence theory, so that a capability reduced to rarity recovers when demand for it returns without continuing support, and what separates that from regulation that holds visible diversity in place or that protects incumbent firms? (no answer offered)
-- QUESTION-529: Which observable diversity index, if any, tracks an ecosystem's richness, and under what conditions on how constituents' capacities combine, what they share and how a demand reaches the one that can meet it does diversity remain a generally accurate measure of it? (no answer offered)
-- QUESTION-530: Is obtaining a grant of authority itself a costed transition, with a path, a peak and failure modes of its own, so that authorization is at once a cost on the budget an inquiry shares and a condition on which transitions count as reachable, and the two readings are one? (no answer offered)
-- QUESTION-533: What is a transactive capacity of an organization, a competence usable only through what its members know of who can do what, of what is legible to whom and of who may authorize its use, and can the same competences be differently usable under different governance arrangements while the members' own capabilities are unchanged? (no answer offered)
-- QUESTION-535: How is the joint inquiry frontier indexed by the contractual ecology among an organization's processes to be defined, and can changing the contracts alone, with every process's own capabilities held fixed, change which question–answer pairs the organization can bring about? (no answer offered)
-- QUESTION-539: How do transmissible structures such as memes take part in forming, maintaining and transforming the organizations through which they become consequential, and when does the seed's own persistence matter to the organization's? (no answer offered)
-- QUESTION-553: When do constituents' affective communications constitute a composite's own affect, rather than only moving its behaviour? (no answer offered)
+- QUESTION-519: What does a governed record such as Luria do to the perspectives of the collaborators who keep it: stabilize how they evolve, synchronize them, or make them converge, and can it do one without the others? (answers offered: CLAIM-1049; bearing on it: CLAIM-1139, CLAIM-1159)
+- QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes? (answers offered: CLAIM-1520; bearing on it: CLAIM-1526, CLAIM-1529, CLAIM-1541, CLAIM-1543)
+- QUESTION-030: Which interventions tell the relations that constitute a communicative act from those that only accompany or diagnose it? (bearing on it: CLAIM-130)
+- QUESTION-040: When the reification rule prices a candidate found in the same data, among many directions the data only partly determine, what must its Occam term count, and how far does the search inflate the candidate's d'? (no answer offered, no claim bearing on it)
+- QUESTION-041: When an organized whole's operative course moves apart from what its members intend, what channels from the members keep that course correctable, and is losing them the loss of the whole's capacity to transform its own organization? (bearing on it: CLAIM-553, CLAIM-613, CLAIM-624)
+- QUESTION-042: In a recorded brain, where anatomy fixes the candidate units independently, do the blocks that clear an Occam-priced test fall at the anatomical boundaries, at which scale, and how long do short-range and long-range blocks last? (bearing on it: CLAIM-157)
+- QUESTION-043: For a person, what coherence measure is conserved along the trajectory when the person persists as the same self, and is a life story, whose content is known to change, a candidate for it? (bearing on it: CLAIM-287)
+- QUESTION-047: Can a community of individually sound inquirers settle on a belief none of them reasoned their way to, as an organized whole can settle on a course none of its members intends, and which community-level mechanisms set it? (no answer offered, no claim bearing on it)
+- QUESTION-049: When a corporation is said to know or intend something no member does, is the attribution tracking a mind the corporation has, or shaping the corporation to meet it? (no answer offered, no claim bearing on it)
+- QUESTION-063: When a collective outcome such as synchrony, or the fall of a regulated quantity, can come from a shared external drive, from coupling among the members or from different internal routes, what measurement or intervention tells which architecture produced it, given that directional information measures under a recorded one-sided drive need not follow the coupling? (bearing on it: CLAIM-616, CLAIM-903, CLAIM-1473, CLAIM-1502, CLAIM-1503)
+- QUESTION-070: When an organized whole manipulates, as a learning system exploiting documented biases or a network of state channels does, is it the same wrong when no member intends to manipulate, and whose agency does the wrong run through? (bearing on it: CLAIM-404, CLAIM-708, CLAIM-1155, CLAIM-1358, CLAIM-1436, CLAIM-1438, CLAIM-1452)
+- QUESTION-082: When a polity is steered by polling, whose reasons do its decisions carry: its members', its own, or none? (bearing on it: CLAIM-271)
+- QUESTION-083: Beyond stable, differentiated authority, which one update rule can produce, can processes that share it come to hold mutually regulated authority with specialized niches, without any governance role being coded in, when some competences show only in rare contexts? (bearing on it: CLAIM-279, CLAIM-547, CLAIM-918, CLAIM-919, CLAIM-1181)
+- QUESTION-084: Can a grant between processes be inferred from their behaviour, or does telling authorization from incidental coupling and common cause need a record of the coordination itself? (no answer offered, no claim bearing on it)
+- QUESTION-086: Can two systems with matching behaviour and persistence be told apart by whether their own processes generate and revise the constraints that keep them going, and by what intervention? (bearing on it: CLAIM-519, CLAIM-530, CLAIM-901)
+- QUESTION-087: Can an authority structure that reproduces itself be pathological by a standard grounded in the organization's own organization, and not in goals assigned to it from outside? (bearing on it: CLAIM-511, CLAIM-1018, CLAIM-1077, CLAIM-1194)
+- QUESTION-088: Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive? (bearing on it: CLAIM-286, CLAIM-336, CLAIM-888)
+- QUESTION-089: When does a process that destabilizes a whole's prevailing pattern improve the organization rather than only disrupt it, and does that depend on others able to build on what it opens and on authority that can move to them? (bearing on it: CLAIM-281, CLAIM-1007, CLAIM-1029, CLAIM-1091, CLAIM-1150)
+- QUESTION-090: Under what conditions does a population of heterogeneous processes develop a self-maintaining, internally differentiated governance structure that acts coherently without suppressing the plurality of processes it emerges from? (bearing on it: CLAIM-285, CLAIM-286, CLAIM-597, CLAIM-1007, CLAIM-1018, CLAIM-1077, CLAIM-1081, CLAIM-1091, CLAIM-1147, CLAIM-1194)
+- QUESTION-091: Does the allocation of influence among an organization's processes regulate how far cascades of activity propagate, holding different subsystems at different distances from criticality, as a branching ratio would show? (no answer offered, no claim bearing on it)
+- QUESTION-093: Which of predictive autonomy, interventional autonomy, organizational closure and self-individuation must a coalition of processes have before it is a higher-level agent and not a convenient aggregate, and, beyond an effective-information advantage without closure or self-individuation, which of them can it have without the others? (bearing on it: CLAIM-522, CLAIM-530, CLAIM-531)
+- QUESTION-094: When an organization allocates authority over related propositions to different processes by grant, what keeps its collective judgments consistent, and must that be a separate integration step as in judgment aggregation? (bearing on it: CLAIM-353)
+- QUESTION-095: Is leaving the result of a computation where it can be cheaply retrieved the same trade as amortizing the computation, and does one account of when it pays cover a crew's speed bugs, a record's filed arguments and a reasoner's reused inferences? (bearing on it: CLAIM-647, CLAIM-761, CLAIM-891, CLAIM-892, CLAIM-1394, CLAIM-1455)
+- QUESTION-097: When does a distinction an organized agent can observe correspond to an intervention it can perform, and when do the two come apart? (bearing on it: CLAIM-296, CLAIM-535)
+- QUESTION-100: Beyond the linearization at symmetry, when does coupling interpretation-dependent retrieval to performance-dependent grants produce stable expertise, and when does it produce self-reinforcing interpretive capture? (bearing on it: CLAIM-297, CLAIM-404, CLAIM-947, CLAIM-948, CLAIM-1000, CLAIM-1021, CLAIM-1150, CLAIM-1202)
+- QUESTION-101: When does whether a resource is available for an action depend on the organization of an agent–environment system rather than on what any one member knows or can do? (bearing on it: CLAIM-296)
+- QUESTION-104: Which partitions of a system remain sufficient, exactly or approximately, when prediction is restricted to a computational budget, and does the budget change which units are worth naming? (bearing on it: CLAIM-574)
+- QUESTION-115: Beyond what retention, dynamical independence and Ψ are known to track, can a collective's boundary, its temporal resolution and its macrostate be found together, by temporal information retention, dynamical independence, effective information and an Occam price on the candidate, and where these criteria disagree on one system, which level does each pick? (bearing on it: CLAIM-474, CLAIM-884, CLAIM-926)
+- QUESTION-116: What is the time-lagged form of the block criterion, for a collective whose members are weakly coupled at every instant but strongly connected through time-respecting paths of transmission, across generations and through stored artifacts? (bearing on it: CLAIM-926)
+- QUESTION-117: Does coupling the construction of meaning to the allocation of interpretive authority produce modes, attractors or transitions that established models of opinion dynamics with evolving influence (reflected appraisal, adaptive networks, persuasion bias) cannot reproduce as economically? (bearing on it: CLAIM-948)
+- QUESTION-118: When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence? (bearing on it: CLAIM-420, CLAIM-544, CLAIM-615, CLAIM-617, CLAIM-983, CLAIM-986, CLAIM-1041, CLAIM-1047, CLAIM-1067, CLAIM-1128, CLAIM-1129, CLAIM-1154, CLAIM-1158, CLAIM-1159, CLAIM-1206)
+- QUESTION-121: Within a single mind, what plays the part of the operator model's independent scoring: what evidence reaches a judgement–observation loop, or what scores it, without passing through the interpretation it tests, and does any of it survive the loss of all action? (bearing on it: CLAIM-931)
+- QUESTION-123: How should an organization's demands be tracked across differentiation, branching, merging and changes of organizational identity, when no one-to-one correspondence between earlier and later demands exists? (bearing on it: CLAIM-287)
+- QUESTION-124: When do conferral dynamics turn a transient conflict among an organization's demands into a persistent regime of frustration, and can the condition be stated in an architecture-sensitive update geometry such as modular duality's? (bearing on it: CLAIM-330, CLAIM-880)
+- QUESTION-125: When a candidate block gains or loses the gap that isolates it as a parameter varies, does the change in its identifiable boundary coincide with a bifurcation of its dynamics, and what does each way of their coming apart show? (bearing on it: CLAIM-521, CLAIM-626)
+- QUESTION-126: Does an organization's actual allocation of authority track the demands that bind its feasible adaptation, or does it systematically privilege something else? (bearing on it: CLAIM-297, CLAIM-357)
+- QUESTION-131: How does structural frustration among jointly incompatible demands relate to operative thwarting of a constituent's demands, and under what conditions can one occur without the other? (bearing on it: CLAIM-368, CLAIM-549, CLAIM-554, CLAIM-586, CLAIM-631, CLAIM-923, CLAIM-924)
+- QUESTION-132: Under what conditions do initially equivalent adaptive operators differentiate into functionally complementary specialists that each have positive recovery growth when rare, rather than into roles kept in place by external load balancing or by persistent authority asymmetries? (bearing on it: CLAIM-546, CLAIM-554, CLAIM-875, CLAIM-885, CLAIM-886, CLAIM-918, CLAIM-919, CLAIM-1181)
+- QUESTION-133: Can a population of operators whose demands are jointly infeasible under one functional organization develop a differentiated or compositional repertoire that makes them jointly feasible, without suppressing, weakening or deleting any of those demands? (bearing on it: CLAIM-532, CLAIM-535, CLAIM-538, CLAIM-554, CLAIM-885)
+- QUESTION-134: When influence decides access to learning opportunities, does the resulting feedback make a marginalized specialist lose its competence, so that it cannot recover influence even when its former niche becomes relevant again? (bearing on it: CLAIM-554, CLAIM-919)
+- QUESTION-135: When does spectral differentiation among learned features correspond to stabilizing coexistence among the processes that implement them, and what besides the feature geometry decides it? (bearing on it: CLAIM-554, CLAIM-885)
+- QUESTION-147: In a second system of near-identical units on a known graph, are the synchronized clusters the symmetry orbits computed in advance, and does each cluster desynchronize in isolation where its own transverse block predicts? (no answer offered, no claim bearing on it)
+- QUESTION-152: Does the impossibility of robustly rational proposition-wise aggregation extend from categorical judgments to corporate attitudes in general: degrees of belief, desires, intentions or emotions? (no answer offered, no claim bearing on it)
+- QUESTION-154: Does a block coarse-graining that maximizes the information its coarse variables keep about the far environment, but falls short of full capture with their number and type fixed, keep the renormalized Hamiltonian's longer-range couplings bounded by the information lost, in two or more dimensions? (no answer offered, no claim bearing on it)
+- QUESTION-169: On a contested shared canvas, do lasting artworks as a population receive sustained overwrites and repairs, and does adding interaction features make coalition survival predictable early? (no answer offered, no claim bearing on it)
+- QUESTION-170: When no single setting of a regulator is stable in every environment it may meet, must any system that comes to keep its essential variables within limits carry a channel from those variables to the parameters of its regulation, whether or not it adapts by trial and error? (no answer offered, no claim bearing on it)
+- QUESTION-173: Does the free-riding structure of truth-and-obstinacy debate survive with more than two debaters or with strategies richer than fixed, memoryless premise and conclusion rules? (no answer offered, no claim bearing on it)
+- QUESTION-186: In a second system with a known reciprocal coupling and one unit driven at graded strengths, does the measured transfer-entropy asymmetry grow to one-way flow under strong drive while the coupling stays symmetric? (no answer offered, no claim bearing on it)
+- QUESTION-194: How far is a periodic greedy that switches a capped number of page fragments between caching and materializing, to keep the share of fresh fragments served above a threshold, from the best plan that meets the same threshold? (no answer offered, no claim bearing on it)
+- QUESTION-196: Does Thresholdout keep every one of m adaptively chosen statistical queries within τ of its true mean, with probability 1 − β, on a holdout whose size grows only logarithmically in m, as Dwork and co-authors' Theorem 11 states? (no answer offered, no claim bearing on it)
+- QUESTION-213: In which causal systems would the effect still occur had a higher-level property been realized differently, and how would an intervention show it? (no answer offered, no claim bearing on it)
+- QUESTION-218: Can a collective mode that is dynamically closed, but is not a weakly coupled block of the units carrying it, be one system, and if so what should a boundary test take as the unit: a subset of members or a function of the whole state? (bearing on it: CLAIM-157, CLAIM-388, CLAIM-409, CLAIM-904, CLAIM-1083)
+- QUESTION-219: Can a persistent pattern of transfer through a system, kept while its constituents are replaced, pick out a unit that neither a block test nor a closed collective mode finds, and what separates such organized throughput from mere transport? (bearing on it: CLAIM-157)
+- QUESTION-221: Does near-decomposability bound dynamical dependence: when the coupling into a block from the rest of the system is at most ε, is the dynamical dependence of the block's aggregate small to a stated order in ε? (bearing on it: CLAIM-386, CLAIM-390, CLAIM-980)
+- QUESTION-222: Beyond the scalar linear Gaussian case and the deterministic case of a fast, contracting eliminated variable, when a coarse variable's reduced dynamics carry memory of the eliminated variables, does it admit a finite-dimensional Markovian augmentation whose prediction error is bounded in terms of the eliminated dynamics, and is a level whose history, not its present state, does the predicting still a level? (bearing on it: CLAIM-389, CLAIM-397, CLAIM-925, CLAIM-1083)
+- QUESTION-224: Is Bruno and Chaudhuri's single-index online tuner within some constant, such as 3 + 2f, of the offline optimum on every workload whose per-statement savings and losses are at most a fraction f of the build cost? (no answer offered, no claim bearing on it)
+- QUESTION-227: Does the widen-on-push, narrow-on-fetch rule for a cached interval's width converge to within a stated factor of the best fixed width, and does it hold its cost against the best fixed width and an adaptive cache-or-not rule on data other than its authors' traces? (no answer offered, no claim bearing on it)
+- QUESTION-230: Do the released HNSW, NSG and fast-preprocessing DiskANN builds, run independently on Indyk and Xu's published hard instances at the stated parameters, need a search queue of about a tenth of the points before recall@5 rises above zero, and does the same trap appear on natural data with adversarially chosen queries? (no answer offered, no claim bearing on it)
+- QUESTION-235: When looking and holding are priced independently and timed per person, do people still prefer re-fetching information that stays in view where it costs more total time? (no answer offered, no claim bearing on it)
+- QUESTION-238: Does database cracking keep its measured costs against a scan and an upfront sort in another implementation, measured over a long sequence of random range queries? (no answer offered, no claim bearing on it)
+- QUESTION-257: When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not? (bearing on it: CLAIM-421)
+- QUESTION-259: How do populations of heterogeneous processes generate, reproduce and transform organizational perspectives, and what further conditions let such a perspective become the object of its own effective governance? (bearing on it: CLAIM-430, CLAIM-1044, CLAIM-1175)
+- QUESTION-260: Under what conditions is an organizational perspective constitutive of an agent's practical organization, rather than one of the perspectives that influence the agent, and can a perspective be agentic in its own right under the record's competing criteria of agency? (bearing on it: CLAIM-945)
+- QUESTION-261: When most members of a group privately reject a norm that a vocal minority and widespread silence make look overwhelmingly supported, does correcting information about the actual distribution of opinion dissolve the apparent consensus, or has the public norm by then acquired an institutional force that no longer depends on anyone believing it is supported? (bearing on it: CLAIM-1561)
+- QUESTION-262: When cooperation across a relation's prevailing perspective changes how one party takes the other, does it change only the state of that party's interpretive organization or also its coupling, how far outcomes may revise the governing interpretation, and can taking part be told experimentally from receiving information of equal favourable content? (no answer offered, no claim bearing on it)
+- QUESTION-264: Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another? (bearing on it: CLAIM-418)
+- QUESTION-271: How can an organization evaluate its own processes so that the evaluation decides authority without being captured by it: when wins among the processes cycle, when no common scale scores them all, when the processes in charge can add, filter or duplicate the tests, and when only the processes heeded are evaluated? (bearing on it: CLAIM-467, CLAIM-906)
+- QUESTION-273: With one population of perspectives, do the three ways of giving them influence that the owner proposed (neighbourhoods in a space whose radii others can change, a shared channel into which they emit at rates, and a budget of passes or locations at which each may act on a common representation) produce different collective decision regimes, and how far does each mechanism's nominal resource predict the counterfactual influence a perspective actually has? (no answer offered, no claim bearing on it)
+- QUESTION-276: How can overlapping higher-level perspectives be identified from the activity of the members who realize them, without being inserted into the model and without their number being fixed in advance, and told apart from coactivity that a common cause produces; and does a structure so inferred, such as a feature allocation under an Indian buffet prior or a nested topic hierarchy, predict an organization's responses to interventions on its records, membership and authority better than its communication and authorization relations alone? (bearing on it: CLAIM-454, CLAIM-536, CLAIM-543, CLAIM-945, CLAIM-946, CLAIM-954, CLAIM-955, CLAIM-1044, CLAIM-1128, CLAIM-1174, CLAIM-1175, CLAIM-1196)
+- QUESTION-277: When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host's regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual? (bearing on it: CLAIM-506, CLAIM-508, CLAIM-509, CLAIM-603)
+- QUESTION-278: When several institutions can together produce an outcome, what relations among them must hold for a challenge to it to produce authorized, timely and effective correction, without their forming one collective agent? (bearing on it: CLAIM-457, CLAIM-462, CLAIM-464, CLAIM-701, CLAIM-876, CLAIM-879, CLAIM-978, CLAIM-979)
+- QUESTION-279: What would certify that no remedy is available to an institutional arrangement, rather than that its present procedures failed to find, authorize or carry one out before the deadline? (bearing on it: CLAIM-312, CLAIM-654, CLAIM-663, CLAIM-704, CLAIM-705, CLAIM-978)
+- QUESTION-280: Can the independence of individuals be approximately true of a world in which individuals are relationally constituted, as Newtonian mechanics is approximately true of a quantum world, or do some ontological features resist approximation however well a system is decoupled? (no answer offered, no claim bearing on it)
+- QUESTION-281: By which dynamical transitions do the distinctions individuation needs come into being and pass away (instability that amplifies small differences, nucleation across a finite barrier from a locally stable state, bifurcation of the set of attractors, noise- or rate-induced tipping), and are a form's creation, its stabilization and its coming to have a constitutive role three separate achievements? (bearing on it: CLAIM-474, CLAIM-606, CLAIM-616, CLAIM-672, CLAIM-770, CLAIM-781, CLAIM-869, CLAIM-870, CLAIM-871, CLAIM-1298, CLAIM-1329)
+- QUESTION-282: Under what conditions do interactions change the physically operative correspondence structure among systems (the compatibility operator itself, not only the states it relates), rather than merely reveal it to a measurement or redescribe it in a model? (bearing on it: CLAIM-474, CLAIM-532, CLAIM-537, CLAIM-1183)
+- QUESTION-283: Can composing systems create an effective structure whose adequate specification needs a richer relational vocabulary than the parts needed separately (relations of higher arity, history, or a new kind) and, if so, under what conditions, and is the new vocabulary forced by the composite or only by the restricted class of descriptions in use? (bearing on it: CLAIM-474)
+- QUESTION-285: What organization turns an interaction into a measurement, a measurement into a record that something uses, and observation into inquiry, without a conscious investigator; and what keeps an apparatus that revises its own discriminations answerable to what it did not produce? (bearing on it: CLAIM-474, CLAIM-535, CLAIM-649, CLAIM-651, CLAIM-901, CLAIM-1149, CLAIM-1183)
+- QUESTION-297: When the effects of trauma reach descendants who did not live through it, by which route do they travel: germline epigenetics, the womb, parenting, or a group's narrative and identity; and on the identity route, does an ancestor's injury become part of the descendant's self? (bearing on it: CLAIM-644, CLAIM-1017, CLAIM-1103, CLAIM-1182)
+- QUESTION-298: When fans of one club perceive their rivalry with another as reciprocated, do the rival's fans in fact return it, and do the identity benefits of rivalry depend on the perception or on the fact? (no answer offered, no claim bearing on it)
+- QUESTION-299: What, if anything, do the living owe people who will live in the far future, and does that obligation rest on the good of those people, on an impersonal good, or on what the living themselves value? (no answer offered, no claim bearing on it)
+- QUESTION-301: Is acting for one's legacy, for how one is remembered or for people who will live after one's death, self-interest on a self extended in time, as collectivism on the owner's thesis is self-interest on a self extended across people? (no answer offered, no claim bearing on it)
+- QUESTION-302: When a memory survives the rebuilding of the nervous system that formed it, as through insect metamorphosis or planarian head regeneration, what carries it across, and what does that show about whether the animal after is the one that learned? (no answer offered, no claim bearing on it)
+- QUESTION-306: Across many artworks of one crowd-built canvas, do placements follow revisions of each artwork's design made or approved by a small identifiable set of accounts, rather than the designs recording what placers had already done, and does the coordination record assign to other groups placements that a behaviour-only method gives to one? (bearing on it: CLAIM-272)
+- QUESTION-308: Do the process effects of implementation intentions, the immediacy, efficiency under load and running without conscious intent of the planned response and the better detection of its cue, survive correction for publication bias or preregistered replication, and do they mediate goal attainment rather than merely accompany it? (no answer offered, no claim bearing on it)
+- QUESTION-313: When a habit is modelled as a prior over policies that grows by counting, do the counts fitted to an animal's or a person's own choice history predict when behaviour becomes insensitive to devaluation, and when it still switches at once? (no answer offered, no claim bearing on it)
+- QUESTION-314: Is the response an implementation intention specifies gated by the goal intention it serves, so that with the goal deactivated or weak the cue alone does not produce it, and does the gate survive the plan's being acted on many times? (no answer offered, no claim bearing on it)
+- QUESTION-315: Does industrial selection, industry funding of researchers whose methods already favour its product, produce industry-favourable consensus in real research fields through those researchers' productivity and their training of newcomers, rather than through funded researchers changing their methods or results, and does an independent funder that discounts industry-funded work counteract it? (no answer offered, no claim bearing on it)
+- QUESTION-319: Where an organization's parts are related by transports established independently of the analysis, and those transports have nontrivial holonomy, is the holonomy an error the organization tends to remove, or a persistent feature it maintains, and does its pattern predict the organization's response to intervention beyond what its pairwise relations and its dynamics predict? (no answer offered, no claim bearing on it)
+- QUESTION-320: Do the precursors of abrupt overthrow found for crowd-maintained images on r/place (plural, partly the defenders' restoring, accepting and coordinating, and absent for many overthrows) hold in a second collectively maintained system with its own record of attacks and repairs? (no answer offered, no claim bearing on it)
+- QUESTION-322: Does Fricker's book state testimonial injustice as her 2003 paper and 2017 retrospective do, as a prejudiced misjudgement that is not deliberate with a pre-emptive form when a speaker's word is never sought, and is there a wrong to a speaker as a knower, of the testimonial kind, that is deliberate or non-prejudiced and no different in its wrong from the ingenuous one? (no answer offered, no claim bearing on it)
+- QUESTION-335: Does causal emergence of effective information in Hoel, Albantakis and Tononi's temporal and spatio-temporal macros survive a common intervention distribution, or does it come from comparing a macro step that spans several micro steps with a single micro step? (no answer offered, no claim bearing on it)
+- QUESTION-337: Does payoff-driven phase synchronisation still form along the strong couplings, and still turn those groups into units that switch as one, when modules overlap or constraints are frustrated, or when entrainment runs through the units' outputs rather than a payoff gradient on phase? (no answer offered, no claim bearing on it)
+- QUESTION-338: Measured on another game, or on Hex with a standard AlphaZero implementation or larger networks, is the iso-strength trade between training compute and tree-search compute again a straight line in log–log space ending at a one-node search, and is its slope, reported with its uncertainty and with test-time compute in a stated unit, within error of Jones's −1.2? (no answer offered, no claim bearing on it)
+- QUESTION-340: When does a cache replacement value based on distance from the current query beat recency-based eviction: does a competitive analysis, or an analysis under a stated distribution of query paths, say so, and do experiments in another system that vary cycle length relative to cache size recover the crossover with MRU? (no answer offered, no claim bearing on it)
+- QUESTION-341: On two-scale Lorenz 96 at ε = 0.5, K = 18, J = 20, F = 10, h_x = −1, h_y = 1, does a NARMAX discrepancy closure whose structure is chosen by a rule fixed before scoring still match the full system's x₁ statistics (Kolmogorov–Smirnov distance) and beat a polynomial-plus-AR(1) closure on lead time at anomaly correlation 0.6, at δ = 0.05? (no answer offered, no claim bearing on it)
+- QUESTION-342: In an independent replication of the 2 × 2 removal of shared music and of visual contact in dancing dyads, or a reanalysis of the public data under another movement decomposition, do the music-driven and partner-driven components stay distinct with an equivalence test bounding their interaction near zero, and does a temporal measure other than periodicity (phase lags, directional measures) still fail to tell them apart while a spatial one succeeds? (no answer offered, no claim bearing on it)
+- QUESTION-347: On another database and web stack with native materialized views and queries of graded cost, does a stored query result kept current on every update lose to recomputation exactly when reading it costs about as much as recomputing it and its refresh runs on the resource that serves requests, and win otherwise? (no answer offered, no claim bearing on it)
+- QUESTION-348: In groups that discuss a sequence of issues under a stable network of relative influence, measured independently of the members' self-weights, does each member's influence over outcomes come to order as the network's eigenvector centralities and concentrate above them, as the DeGroot–Friedkin model proves for its own dynamics? (no answer offered, no claim bearing on it)
+- QUESTION-349: On tasks other than Jacobs and colleagues' four-class vowel discrimination, do mixtures of experts trained on the error of a single expert chosen stochastically by the gate, or on the mixture's negative log-likelihood, leave most experts with near-zero mixing proportions while matching the accuracy of a dense network of equal size? (no answer offered, no claim bearing on it)
+- QUESTION-352: Once Qualified Competitors have used the index snapshot, the Glue and RankEmbed data and the syndication licence ordered in United States v. Google, do their results close the gap on long-tail queries, and does their search share move, compared with rivals or periods without the data? (no answer offered, no claim bearing on it)
+- QUESTION-353: Across real symbioses, does the partner with the larger and faster-growing population become obligate first more often than chance, and does the other partner's dependence follow the balance of births and deaths inside the collective, as Athreya, Czuppon and Gokhale's model predicts? (no answer offered, no claim bearing on it)
+- QUESTION-356: In a real community whose members' private opinions are measured independently of what they express, does a small, persistently vocal minority go with a large silent share of the majority, and does that silence, rather than conversion or network geometry alone, account for most of the gap between expressed and private opinion? (no answer offered, no claim bearing on it)
+- QUESTION-361: Is an organization's recursive production usefully understood as self-distillation, each realization generating a specification of its own effective organization that constrains how its successor is built, and if so, what makes the distillation the organization's own rather than run by an outside optimizer, and what makes a successor a good teacher as well as a faithful student? (bearing on it: CLAIM-957)
+- QUESTION-362: Which predictive and causal query capabilities are implied by competence across specified goal families, which are available to the agent under its actual resource constraints, and which require distinct internal modeling mechanisms; and under what conditions can those mechanisms and capabilities be maintained, revised or reconstructed endogenously? (bearing on it: CLAIM-514, CLAIM-515, CLAIM-990, CLAIM-991)
+- QUESTION-365: When a conflict among an agent's processes is settled neither by local accommodation nor by escalation, can it be settled by another organization taking up the demand the agent's arbitration leaves ungranted, and what would tell that apart from suppression of the demand or a change in the agent's own arbitration? (bearing on it: CLAIM-358, CLAIM-484)
+- QUESTION-369: What would show that an experience is a basic psychological need, something an organism's functioning requires, rather than something that reliably raises reported well-being, when self-determination theory identifies needs by their effects on well-being and treats well-being as the presence of need satisfaction? (bearing on it: CLAIM-674, CLAIM-1373, CLAIM-1382)
+- QUESTION-371: Can a moral norm work among cooperating groups as a stabilizing mechanism does in coexistence theory, limiting a dominant group more than it limits its rivals so that a group reduced to rarity can increase again; and is that what separates norms that keep several groups in being from norms that serve only one group's internal cooperation? (bearing on it: CLAIM-547)
+- QUESTION-372: Does a perspective's motivational threshold induce its tolerances, do those tolerances induce the organization's motivational compatibility, and does that compatibility, kept across changing contexts, give psychological flexibility or organizational effectiveness; and are those last two one property named at two scales, or two properties? (bearing on it: CLAIM-548, CLAIM-550)
+- QUESTION-373: Who supplies the resource that carries a system across a transition's bottleneck, the environment, a designer, or the system itself from reserves it accumulates while operating, and under what conditions does that capacity move inside the system? (bearing on it: CLAIM-577)
+- QUESTION-380: When does establishing a small, internally compatible subsystem make global organization more likely, and how can its effectiveness be predicted from the constraint architecture? (bearing on it: CLAIM-567, CLAIM-595, CLAIM-596, CLAIM-598, CLAIM-599, CLAIM-1063, CLAIM-1078, CLAIM-1085, CLAIM-1090, CLAIM-1107, CLAIM-1160, CLAIM-1204, CLAIM-1205, CLAIM-1218)
+- QUESTION-388: What distinguishes a programmable system from one that governs its own reconfiguration? (bearing on it: CLAIM-025, CLAIM-792, CLAIM-928)
+- QUESTION-390: When origami modules are joined along shared boundaries, which constraint structures does the coupling generate, and does eliminating the interior creases leave a relation among boundary fold angles that the modules' own crease constraints can express, or one that needs higher arity, inequalities or history, and at what cost of representation and elimination? (no answer offered, no claim bearing on it)
+- QUESTION-399: Under what conditions does a productive partial organization become a self-maintaining nucleus, one whose continued operation contributes to regenerating the very constraints that make its productive influence possible? (bearing on it: CLAIM-597, CLAIM-600, CLAIM-604, CLAIM-606, CLAIM-951, CLAIM-952, CLAIM-953, CLAIM-956, CLAIM-957, CLAIM-958)
+- QUESTION-438: As a coupled oscillator system's parameters vary, when do changes in the compatibility complex of its synchronization demands coincide with bifurcations of its locked states, and which ways of their coming apart occur? (bearing on it: CLAIM-618)
+- QUESTION-439: When rival communities use one expression with different application rules, inferences, practical responses and conditions of revision, is there one concept with context-dependent extension, several historically related concepts sharing an expression, or an organization of the rivalry among the uses; what observations tell these apart; and in which sense of individuation, if any, is the concept or the symbol individuated? (bearing on it: CLAIM-620, CLAIM-621, CLAIM-622, CLAIM-1275)
+- QUESTION-440: Can a relation of dynamical slaving realize the precedence, jurisdiction or suspension one process has over others in an organization, and does the authority it realizes go with the slower variable, the faster one, or neither? (bearing on it: CLAIM-344, CLAIM-423, CLAIM-982)
+- QUESTION-441: What exactly is the counter-normativity committed by a self-maintaining organization that harms and reproduces the representational projections that make the harm non-legible, what makes it reproductive, and when is it the organization's own rather than its participants'? (bearing on it: CLAIM-614, CLAIM-619, CLAIM-624, CLAIM-652, CLAIM-655, CLAIM-656, CLAIM-657, CLAIM-662, CLAIM-727, CLAIM-876, CLAIM-877, CLAIM-1155, CLAIM-1184)
+- QUESTION-451: Is need frustration, as self-determination theory measures it, a process distinct from low need satisfaction, or does the evidence for the distinction rest on item keying and correlations that a single dimension would also produce? (no answer offered, no claim bearing on it)
+- QUESTION-452: Does keeping a maintained organization precise cost dissipation in proportion to the precision, so that how exactly a self-maintaining structure holds its state is bounded by what it spends, and does that bound separate organizations that persist from structures that merely last? (no answer offered, no claim bearing on it)
+- QUESTION-453: When partners in an organization cooperate at a cost to themselves, which of the evolutionary routes to cooperation, relatedness, repeated meeting or conventions backed by retaliation, does its structure realize, and does any of them need the extended self the owner's thesis posits? (no answer offered, no claim bearing on it)
+- QUESTION-456: How can the set of demands an organization's compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization's own governance? (bearing on it: CLAIM-662, CLAIM-743, CLAIM-997, CLAIM-1064, CLAIM-1120)
+- QUESTION-457: Can a collective that keeps its inquiry in a governed record become better at improving its own procedures, a later improver doing better than an earlier one from the same starting state at the same budget, without losing the capacity to detect failures in that apparatus? (bearing on it: CLAIM-792, CLAIM-928)
+- QUESTION-459: Does a shared, typed and governed record help agents who hold different parts of the evidence integrate it and act on it, beyond what a structured communication protocol does, and at which stage does it help: admission, recognition, credibility or uptake? (bearing on it: CLAIM-668)
+- QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it? (bearing on it: CLAIM-669, CLAIM-670, CLAIM-682, CLAIM-686, CLAIM-690, CLAIM-702, CLAIM-707, CLAIM-713, CLAIM-1548)
+- QUESTION-464: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted? (no answer offered, no claim bearing on it)
+- QUESTION-469: When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern's identity then depend on the carrier's? (no answer offered, no claim bearing on it)
+- QUESTION-474: When automation changes a consequential action from proceeding only on affirmative approval to proceeding unless someone vetoes it, with the reviewer, information, authority and capacity held fixed, what changes in the capacity to prevent harm, in who bears the burden of preventing it, and in whether nonintervention may be read as authorization? (no answer offered, no claim bearing on it)
+- QUESTION-475: Can a party's capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve? (no answer offered, no claim bearing on it)
+- QUESTION-476: Does blameless post-incident practice in engineering keep accountability while giving up blame, and if it does, does it keep or lose the upstream provenance of an incapacity that blame supplies? (bearing on it: CLAIM-717, CLAIM-750, CLAIM-751, CLAIM-905, CLAIM-1005, CLAIM-1033, CLAIM-1062)
+- QUESTION-482: Under what conditions is the allocation of authority to evaluate and constrain an actor sufficiently independent of that actor's capacity to influence the allocation? (bearing on it: CLAIM-727)
+- QUESTION-488: When an agent's own activity on a recurring conflict leaves it with a uniform change of priority among its regimes, one regime now always prevailing where another did, which outlasts the conflict and governs later conflicts of its kind but refines no distinction in its policy and enlarges no set of outcomes it can reach, is that another route to self-formation, or the will-organization's precedence settling a conflict without being transformed? (bearing on it: CLAIM-532)
+- QUESTION-490: Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts? (no answer offered, no claim bearing on it)
+- QUESTION-491: In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart? (bearing on it: CLAIM-932)
+- QUESTION-497: When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history? (bearing on it: CLAIM-765)
+- QUESTION-500: What rate ratio between the levels of a hierarchy, set against the spread of rates within a level and the size of the state space, is enough for a level to show in a chain's time geometry and keep its place in the tree: the proven sufficient factor, the square of the larger of the edge count and one less than the state count, is far above the ratios at which simulated hierarchies show (no answer offered, no claim bearing on it)
+- QUESTION-501: Do well-separated levels in a chain's time geometry require separated rates: must a chain whose log commute-time metric has levels spaced well beyond its defect from an ultrametric have rates that differ by large factors between levels, or can the shape and entropy of the state space alone space them? (no answer offered, no claim bearing on it)
+- QUESTION-504: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? (no answer offered, no claim bearing on it)
+- QUESTION-521: Is there a principled distinction between a collective that is a pseudo-self and an ecosystem of such collectives that is not one, or is the difference a function of the order or scale from which the system is analyzed? (bearing on it: CLAIM-1045, CLAIM-1048, CLAIM-1074, CLAIM-1126, CLAIM-1153, CLAIM-1165, CLAIM-1168, CLAIM-1172, CLAIM-1179)
+- QUESTION-523: Against which reference set is an organization scored for a demand that was never in its specification, when neither the original specification nor its own current one names it? (no answer offered, no claim bearing on it)
+- QUESTION-525: Can a regulation work in an industrial ecosystem as a stabilizing mechanism does in coexistence theory, so that a capability reduced to rarity recovers when demand for it returns without continuing support, and what separates that from regulation that holds visible diversity in place or that protects incumbent firms? (bearing on it: CLAIM-1131, CLAIM-1198)
+- QUESTION-529: Which observable diversity index, if any, tracks an ecosystem's richness, and under what conditions on how constituents' capacities combine, what they share and how a demand reaches the one that can meet it does diversity remain a generally accurate measure of it? (bearing on it: CLAIM-1034, CLAIM-1038, CLAIM-1042, CLAIM-1118)
+- QUESTION-530: Is obtaining a grant of authority itself a costed transition, with a path, a peak and failure modes of its own, so that authorization is at once a cost on the budget an inquiry shares and a condition on which transitions count as reachable, and the two readings are one? (no answer offered, no claim bearing on it)
+- QUESTION-533: What is a transactive capacity of an organization, a competence usable only through what its members know of who can do what, of what is legible to whom and of who may authorize its use, and can the same competences be differently usable under different governance arrangements while the members' own capabilities are unchanged? (no answer offered, no claim bearing on it)
+- QUESTION-535: How is the joint inquiry frontier indexed by the contractual ecology among an organization's processes to be defined, and can changing the contracts alone, with every process's own capabilities held fixed, change which question–answer pairs the organization can bring about? (no answer offered, no claim bearing on it)
+- QUESTION-539: How do transmissible structures such as memes take part in forming, maintaining and transforming the organizations through which they become consequential, and when does the seed's own persistence matter to the organization's? (bearing on it: CLAIM-1214, CLAIM-1218, CLAIM-1230, CLAIM-1275, CLAIM-1285, CLAIM-1286, CLAIM-1310, CLAIM-1391, CLAIM-1402)
+- QUESTION-553: When do constituents' affective communications constitute a composite's own affect, rather than only moving its behaviour? (bearing on it: CLAIM-1570)
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-064 (29), Active: legibility
-- CLAIM-347 (25), Active, interpretive: Frustration is ordinal before quantitative
-- TERM-060 (25), Active: frustration
-- TERM-085 (16), Active: correctability
-- CLAIM-283 (14), Active, interpretive: Claimed precedence is not granted authority
-- TERM-070 (13), Active: organizational closure
-- CLAIM-523 (12), Active, interpretive: Discrepancy to action needs three achievements
-- CLAIM-418 (10), Active, interpretive: A perspective does not make an agent
-- CLAIM-478 (10), Proposed, interpretive: Rate differences make structure
-- CLAIM-574 (10), Active, demonstrated: Yoneda distinctions grow with the probes
-- TERM-049 (10), Active: combined form
-- TERM-127 (10), Proposed: responsibility
-- CASE-189 (10), Active: Two constructions of a maintained organization
-- CLAIM-330 (9), Active, demonstrated: Only the meaning–influence loop breaks symmetry
-- CLAIM-342 (9), Active, interpretive: Unselected evidence, not action, stops lock-in
-- CLAIM-535 (9), Active, demonstrated: Policy needs one action per observation class
-- TERM-084 (9), Active: descent
-- TERM-172 (9), Proposed: meme
-- CLAIM-361 (8), Active, interpretive: Judge relief against fixed original demands
-- TERM-044 (8), Active: agent (level of description)
+- TERM-060 (113), Active: frustration
+- TERM-064 (113), Active: legibility
+- CLAIM-283 (106), Active, interpretive: Claimed precedence is not granted authority
+- CASE-111 (93), Active: A fold in boundary maintenance
+- CLAIM-368 (87), Active, interpretive: Frustration, not distress, is the primitive
+- CLAIM-347 (84), Active, interpretive: Frustration is ordinal before quantitative
+- TERM-049 (75), Active: combined form
+- TERM-070 (66), Active: organizational closure
+- CLAIM-152 (64), Active, demonstrated: Sufficiency-based boundaries are target-relative
+- TERM-084 (63), Active: descent
+- CASE-110 (53), Active: Two members, one total
+- CLAIM-282 (52), Active, demonstrated: Self-grant bans do not stop self-amplification
+- CASE-102 (44), Active: A college program's lasting strength or weakness
+- TERM-085 (43), Active: correctability
+- CASE-098 (40), Active: A rivalry that outlives its carriers
+- CASE-099 (38), Active: Coupled model linearized at its symmetric state
+- CLAIM-330 (36), Active, demonstrated: Only the meaning–influence loop breaks symmetry
+- CASE-115 (36), Active: Two quadratic demands on one parameter
+- CASE-116 (34), Active: Slow register, regeneration, archive
+- CASE-182 (33), Active: Two operators under one grant rule
+- CLAIM-277 (32), Active, interpretive: Trust as a regularity of earned grants
+- CLAIM-287 (31), Active, interpretive: Persistence is capacity to reinstate
+- CLAIM-342 (29), Active, interpretive: Unselected evidence, not action, stops lock-in
+- CLAIM-405 (29), Active, interpretive: Fixed criteria make individuation non-arbitrary
+- CASE-189 (29), Active: Two constructions of a maintained organization
+- CLAIM-331 (26), Active, interpretive: Levels have a temporal facet
+- TERM-044 (26), Active: agent (level of description)
+- CASE-172 (26), Active: US federal science cuts, 2025–2026
+- CLAIM-060 (25), Active, interpretive: Whole's success does not establish parts' good
+- CLAIM-477 (25), Proposed, interpretive: Relata are to relations as realizations to specs
+- CLAIM-284 (24), Active, interpretive: A self governs the conditions of its persistence
+- CLAIM-523 (24), Active, interpretive: Discrepancy to action needs three achievements
+- CLAIM-348 (23), Active, interpretive: No coarse-graining is normatively adequate per se
+- CLAIM-478 (23), Proposed, interpretive: Rate differences make structure
+- TERM-172 (23), Proposed: meme
+- CLAIM-440 (20), Proposed, interpretive: Appraisal is negotiation among perspectives
+- CLAIM-604 (20), Active, demonstrated: Flux-repaired structures have an ignition point
+- CLAIM-522 (19), Active, demonstrated: State recovery can't locate maintenance
+- CLAIM-361 (18), Active, interpretive: Judge relief against fixed original demands
+- CLAIM-535 (18), Active, demonstrated: Policy needs one action per observation class
+- TERM-101 (18), Active: grant
+- CASE-079 (18), Active: r/place
+- CASE-105 (18), Active: The Washington Senators and their successors
+- CASE-106 (17), Active: Linearization with score-conferred authority
+- CLAIM-329 (16), Active, interpretive: Persistence by transmission, not resemblance
+- CLAIM-340 (16), Active, demonstrated: Commitment alone is not Regime B
+- CLAIM-463 (16), Active, demonstrated: Restoring conditions need not restore capacity
+- CLAIM-574 (16), Active, demonstrated: Yoneda distinctions grow with the probes
+- CLAIM-1382 (16), Proposed, interpretive: A sycophantic chatbot can counterfeit all three basic needs
+- TERM-127 (16), Proposed: responsibility
+- CLAIM-410 (15), Active, interpretive: Removing a constraint reshapes governance profile
+- CLAIM-1424 (15), Proposed, interpretive: Cognitive load theory is the theory of legibility to an observer bounded by working memory
+- TERM-093 (14), Active: correspondence structure
+- CLAIM-404 (13), Active, interpretive: Governing an organization through its evidence
+- CLAIM-1218 (13), Proposed, interpretive: A meme can be a nucleation site
+- TERM-071 (13), Active: persistence
+- TERM-088 (13), Active: individuation
+- CASE-103 (13), Active: A fanbase's reputation outlasting its behaviour
+- CASE-151 (12), Active: Wells Fargo's Community Bank, 2002–2016
+- CLAIM-154 (11), Active, demonstrated: Reify when effect-to-noise beats Occam cost
+- CLAIM-418 (11), Active, interpretive: A perspective does not make an agent
+- CLAIM-443 (11), Active, interpretive: A learned prior over who governs
+- TERM-083 (11), Proposed: moral standing
+- CASE-138 (11), Active: Challenger to Columbia
+- CASE-175 (11), Active: CECOT removals, 2025
+- CLAIM-153 (10), Active, demonstrated: Self-incoherence as monodromy over three contexts
+- CLAIM-275 (10), Active, interpretive: Intervention can precede interpretation
+- CLAIM-276 (10), Proposed, interpretive: Stable interpretation is no evidence of truth
+- CLAIM-532 (10), Active, interpretive: A discrepancy occasions self-formation
+- CLAIM-996 (10), Proposed, interpretive: Permission to inquire is a second-order query
+- CLAIM-1114 (10), Active, demonstrated: Response time is a property of the route
+- TERM-103 (10), Active: conferral
+- TERM-166 (10), Proposed: pseudo-self
+- TERM-171 (10), Proposed: agnotological character
+- CASE-006 (10), Active: Open Horizon
+- CASE-357 (10), Proposed: Trigger residue after suppressive fine-tuning
+- CLAIM-280 (9), Active, interpretive: Product and producer persist separately
+- CLAIM-566 (9), Active, interpretive: Assembly, persistence, regeneration differ
+- CASE-118 (9), Active: Two competing components with overlap ρ
+- CASE-154 (9), Active: One representation, two tasks, one observer
+- CASE-170 (9), Active: The East Wing of the White House, 2025–2026
+- CASE-176 (9), Active: The US Institute of Peace, 2025–2026
+- CASE-231 (9), Proposed: Two viable regimes with an absorbing failure
+- CASE-240 (9), Proposed: The debugger's test with test smoke
+- CLAIM-164 (8), Active, demonstrated: A spectral gap fixes a subspace, not a vector
+- CLAIM-297 (8), Active, interpretive: Authority feedback amplifies early advantage
+- CLAIM-455 (8), Active, demonstrated: Legibility regimes ordered only per task
+- CLAIM-538 (8), Active, demonstrated: Compatible iff no holonomy exceeds tolerance
+- CLAIM-1227 (8), Proposed, interpretive: Memes are characteristic values of perspectives
+- CLAIM-1471 (8), Proposed, interpretive: Affect is level-conditional
+- CLAIM-1512 (8), Proposed, interpretive: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met
+- TERM-055 (8), Active: operational availability
 - TERM-074 (8), Active: organization
-- TERM-088 (8), Active: individuation
-- TERM-101 (8), Active: grant
-- TERM-166 (8), Proposed: pseudo-self
-- CLAIM-329 (7), Active, interpretive: Persistence by transmission, not resemblance
-- CLAIM-348 (7), Active, interpretive: No coarse-graining is normatively adequate per se
-- CLAIM-440 (7), Proposed, interpretive: Appraisal is negotiation among perspectives
-- CLAIM-1218 (7), Proposed, interpretive: A meme can be a nucleation site
-- TERM-083 (7), Proposed: moral standing
-- TERM-103 (7), Active: conferral
+- TERM-090 (8), Active: effective boundary constraint
+- CASE-119 (8), Active: Three coordinate demands and a composite policy
+- CASE-124 (8), Active: Legibility lean as a third model state
+- CLAIM-157 (7), Proposed, interpretive: A combined form is a gap-isolated block
+- CLAIM-369 (7), Active, demonstrated: Lotka–Volterra is gradient flow on selection
+- CLAIM-424 (7), Active, interpretive: Reflexive governance is a capacity some have
+- CLAIM-445 (7), Proposed, interpretive: Protective regimes become self-maintaining
+- CLAIM-480 (7), Active, demonstrated: Composition turns an interior into a constraint
+- CLAIM-485 (7), Active, interpretive: Endogenous governance adds self-revision
+- CLAIM-612 (7), Proposed, demonstrated: Survivor statistics settle while failure is sure
+- CLAIM-1140 (7), Proposed, interpretive: Failing to persuade does not show worthlessness
 - TERM-158 (7), Proposed: richness
-- CLAIM-152 (6), Active, demonstrated: Sufficiency-based boundaries are target-relative
-- CLAIM-282 (6), Active, demonstrated: Self-grant bans do not stop self-amplification
-- CLAIM-297 (6), Active, interpretive: Authority feedback amplifies early advantage
-- CLAIM-532 (6), Active, interpretive: A discrepancy occasions self-formation
-- CLAIM-538 (6), Active, demonstrated: Compatible iff no holonomy exceeds tolerance
-- CLAIM-1471 (6), Proposed, interpretive: Affect is level-conditional
-- CASE-111 (6), Active: A fold in boundary maintenance
-- CASE-115 (6), Active: Two quadratic demands on one parameter
+- CASE-405 (7), Active: Corporate sanctions that ended
+- CLAIM-365 (6), Active, demonstrated: Frustration residual has a simplex dual
+- CLAIM-586 (6), Active, demonstrated: Unbudgeted frustration persists at every budget
+- CLAIM-658 (6), Proposed, demonstrated: A responsive minority can set a revenue design
+- CLAIM-1004 (6), Proposed, interpretive: Persisted perspectives as nucleation sites
+- CLAIM-1117 (6), Proposed, interpretive: Legibility cost steers which questions are pursued
+- CLAIM-1119 (6), Proposed, interpretive: Alternative perspectives are legibility regimes
+- CLAIM-1339 (6), Proposed, interpretive: Hyperstition success is not memetic fitness
+- TERM-048 (6), Active: willed agent
+- CASE-094 (6), Active: The LEGO bin
+- CASE-363 (6), Active: Meaning–influence model in mean field
 - CASE-365 (6), Proposed: Nuclei that make their own teachers
-- CASE-405 (6), Active: Corporate sanctions that ended
-- CLAIM-154 (5), Active, demonstrated: Reify when effect-to-noise beats Occam cost
-- CLAIM-157 (5), Proposed, interpretive: A combined form is a gap-isolated block
-- CLAIM-277 (5), Active, interpretive: Trust as a regularity of earned grants
-- CLAIM-280 (5), Active, interpretive: Product and producer persist separately
-- CLAIM-287 (5), Active, interpretive: Persistence is capacity to reinstate
-- CLAIM-463 (5), Active, demonstrated: Restoring conditions need not restore capacity
-- CLAIM-996 (5), Proposed, interpretive: Permission to inquire is a second-order query
+- CASE-390 (6), Active: Sensor network with drifting correspondences
+- CASE-396 (6), Active: Inquiry under five governance regimes
+- CASE-415 (6), Active: Four governance architectures, federated
+- CLAIM-328 (5), Active, interpretive: Unbundled continuities allow many successors
+- CLAIM-346 (5), Active, demonstrated: Three independent obstructions to demands
+- CLAIM-448 (5), Active, interpretive: An acyclic record can be legibility's artifact
+- CLAIM-593 (5), Active, demonstrated: Isomorphism is not persistence
+- CLAIM-611 (5), Proposed, interpretive: The organization persists, not its repertoire
+- CLAIM-649 (5), Proposed, interpretive: Absent response is diagnostic evidence
 - CLAIM-1125 (5), Active, demonstrated: Beacon miscalibration unidentifiable from inside
-- CLAIM-1424 (5), Proposed, interpretive: Cognitive load theory is the theory of legibility to an observer bounded by working memory
+- CLAIM-1132 (5), Proposed, interpretive: Possibility is shaped by affordable legibility
+- CLAIM-1148 (5), Proposed, interpretive: Maintained nuclei shorten time to response
+- CLAIM-1285 (5), Proposed, interpretive: Memetic fidelity as preserved relations
+- CLAIM-1293 (5), Proposed, interpretive: Contracts can form between processes
+- CLAIM-1391 (5), Proposed, interpretive: A conversation can nucleate a delusion that outlasts it
+- CLAIM-1530 (5), Proposed, interpretive: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
 - TERM-051 (5), Active: drive profile
-- TERM-055 (5), Active: operational availability
-- CASE-079 (5), Active: r/place
-- CASE-094 (5), Active: The LEGO bin
-- CASE-099 (5), Active: Coupled model linearized at its symmetric state
-- CASE-415 (5), Active: Four governance architectures, federated
+- TERM-066 (5), Proposed: interpretive capture
+- CASE-130 (5), Active: Gracie jiu-jitsu against luta livre
+- CASE-404 (5), Proposed: Crossed intervention on a small network
+- CASE-420 (5), Active: Role-indexed vs scalar grants
 - CLAIM-327 (4), Proposed, interpretive: Collective variables are dynamics when read
-- CLAIM-331 (4), Active, interpretive: Levels have a temporal facet
-- CLAIM-369 (4), Active, demonstrated: Lotka–Volterra is gradient flow on selection
-- CLAIM-404 (4), Active, interpretive: Governing an organization through its evidence
-- CLAIM-405 (4), Active, interpretive: Fixed criteria make individuation non-arbitrary
-- CLAIM-445 (4), Proposed, interpretive: Protective regimes become self-maintaining
-- CLAIM-480 (4), Active, demonstrated: Composition turns an interior into a constraint
-- CLAIM-522 (4), Active, demonstrated: State recovery can't locate maintenance
-- CLAIM-658 (4), Proposed, demonstrated: A responsive minority can set a revenue design
+- CLAIM-357 (4), Active, interpretive: Frustration residual and regret are not thwarting
+- CLAIM-416 (4), Active, interpretive: Perspectives compete over their tests
+- CLAIM-462 (4), Active, interpretive: Effectiveness can grow as correctability decays
+- CLAIM-471 (4), Active, interpretive: Gluing alone yields no physical relations
+- CLAIM-481 (4), Active, demonstrated: Coupling alone does not separate time scales
+- CLAIM-549 (4), Active, demonstrated: Quiescence is not compatibility
+- CLAIM-603 (4), Proposed, interpretive: The supply, not the loss, decides dependency
 - CLAIM-668 (4), Proposed, interpretive: A shared record shows standing, not belief
-- CLAIM-1227 (4), Proposed, interpretive: Memes are characteristic values of perspectives
-- CLAIM-1382 (4), Proposed, interpretive: A sycophantic chatbot can counterfeit all three basic needs
-- CLAIM-1512 (4), Proposed, interpretive: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met
-- CLAIM-1530 (4), Proposed, interpretive: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer
+- CLAIM-708 (4), Proposed, interpretive: Who structures a wrong answers for it too
+- CLAIM-780 (4), Proposed, demonstrated: Log commute time converges to the budget tree
+- CLAIM-947 (4), Active, demonstrated: Conferral rates set capture speed, not outcome
+- CLAIM-1121 (4), Active, demonstrated: Added hard constraints cannot relieve frustration
+- CLAIM-1167 (4), Active, demonstrated: Perspectives overlap by degrees, not partition
+- CLAIM-1239 (4), Proposed, interpretive: Contract-like relations govern deviation
+- CLAIM-1249 (4), Proposed, interpretive: Manufactured doubt raises the action threshold
+- CLAIM-1405 (4), Proposed, interpretive: Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it
 - CLAIM-1559 (4), Proposed, interpretive: Affective consequences of speaking can change what a whole knows with no member changing a belief
-- TERM-048 (4), Active: willed agent
-- TERM-071 (4), Active: persistence
-- TERM-171 (4), Proposed: agnotological character
+- TERM-047 (4), Active: jurisdiction
+- TERM-165 (4), Active: dispositional address
 - TERM-200 (4), Proposed: curation (consumption that redistributes further consumption)
-- CASE-116 (4), Active: Slow register, regeneration, archive
-- CASE-119 (4), Active: Three coordinate demands and a composite policy
-- CASE-151 (4), Active: Wells Fargo's Community Bank, 2002–2016
+- CASE-150 (4), Active: Economic and political alignment
 - CASE-161 (4), Active: Reciprocal, reset and feedback-only rules
-- CASE-240 (4), Proposed: The debugger's test with test smoke
+- CASE-247 (4), Proposed: The newsroom that defunds investigations
+- CASE-264 (4), Proposed: Two workshops: withdrawal versus discretion
 - CASE-292 (4), Proposed: Uber automated-vehicle crash, Tempe 2018
+- CASE-401 (4), Active: Evaluator and evaluated party, coupled
+- CASE-410 (4), Proposed: The Juggernaut line's route to the reshoot
 - CASE-411 (4), Proposed: Eleven open-source successions
-- CASE-420 (4), Active: Role-indexed vs scalar grants
-- CLAIM-153 (3), Active, demonstrated: Self-incoherence as monodromy over three contexts
-- CLAIM-275 (3), Active, interpretive: Intervention can precede interpretation
-- CLAIM-276 (3), Proposed, interpretive: Stable interpretation is no evidence of truth
-- CLAIM-284 (3), Active, interpretive: A self governs the conditions of its persistence
+- CLAIM-030 (3), Active, interpretive: Whole's intention is not members' expectation
+- CLAIM-165 (3), Proposed, interpretive: Entrained dancers are still two subjects
+- CLAIM-279 (3), Active, interpretive: Denoiser, critic, re-noiser are regimes
+- CLAIM-286 (3), Proposed, interpretive: Habit to insight as regimes of one organization
+- CLAIM-317 (3), Proposed, empirical: Networked media collapse kept-apart audiences
+- CLAIM-386 (3), Active, demonstrated: Simon–Ando closure defect is exact
+- CLAIM-428 (3), Proposed, interpretive: Interdependence does not fix its organization
 - CLAIM-464 (3), Active, interpretive: Interventions can raise the cost of correction
 - CLAIM-519 (3), Proposed, interpretive: Competence does not establish a world model
-- CLAIM-549 (3), Active, demonstrated: Quiescence is not compatibility
-- CLAIM-566 (3), Active, interpretive: Assembly, persistence, regeneration differ
-- CLAIM-649 (3), Proposed, interpretive: Absent response is diagnostic evidence
-- CLAIM-708 (3), Proposed, interpretive: Who structures a wrong answers for it too
-- CLAIM-780 (3), Proposed, demonstrated: Log commute time converges to the budget tree
-- CLAIM-1148 (3), Proposed, interpretive: Maintained nuclei shorten time to response
-- CLAIM-1239 (3), Proposed, interpretive: Contract-like relations govern deviation
-- CLAIM-1285 (3), Proposed, interpretive: Memetic fidelity as preserved relations
+- CLAIM-614 (3), Proposed, interpretive: Reproducing non-legibility is a further wrong
+- CLAIM-615 (3), Proposed, interpretive: Identity is carried by causal transmission
+- CLAIM-651 (3), Proposed, interpretive: Registering absence needs no sentience
+- CLAIM-742 (3), Proposed, interpretive: Blame and accountability are not the same
+- CLAIM-1000 (3), Active, demonstrated: Round-trip gain above one breaks symmetry
+- CLAIM-1002 (3), Proposed, interpretive: Perspectives help only if failures independent
+- CLAIM-1064 (3), Active, demonstrated: Penalized discovery makes inquiry never pay
+- CLAIM-1172 (3), Proposed, interpretive: Ecosystems have slow variables too
+- CLAIM-1175 (3), Proposed, interpretive: A self's unity is established causally
+- CLAIM-1186 (3), Active, demonstrated: Declared tests give a pseudometric on measures
 - CLAIM-1324 (3), Active, demonstrated: Confirmation feedback: unbiased state unstable
-- CLAIM-1391 (3), Proposed, interpretive: A conversation can nucleate a delusion that outlasts it
 - CLAIM-1419 (3), Proposed, interpretive: A sycophantic dyad makes the user's own frame its attractor
+- CLAIM-1436 (3), Proposed, interpretive: Pressure tactics spend the target's peak budget, and flooding spends its total budget
 - TERM-075 (3), Active: attributed self
-- TERM-093 (3), Active: correspondence structure
-- TERM-165 (3), Active: dispositional address
-- CASE-098 (3), Active: A rivalry that outlives its carriers
-- CASE-102 (3), Active: A college program's lasting strength or weakness
-- CASE-110 (3), Active: Two members, one total
-- CASE-118 (3), Active: Two competing components with overlap ρ
-- CASE-124 (3), Active: Legibility lean as a third model state
-- CASE-138 (3), Active: Challenger to Columbia
+- TERM-162 (3), Proposed: harmonious integration
+- CASE-139 (3), Active: Chinese martial arts and the Cultural Revolution
 - CASE-155 (3), Active: Authority as a replicator population
 - CASE-162 (3), Active: Capture and selectively admitted evidence
-- CASE-175 (3), Active: CECOT removals, 2025
+- CASE-179 (3), Active: Coupling, correspondence maps and revision
 - CASE-223 (3), Proposed: Contested and accepted open-source successions
 - CASE-243 (3), Proposed: Smoke detector in an empty building
 - CASE-244 (3), Proposed: Toxoplasma gondii and ant-manipulating fungi
-- CASE-247 (3), Proposed: The newsroom that defunds investigations
+- CASE-246 (3), Proposed: Exit-driven drift toy
 - CASE-259 (3), Proposed: The eater in Conway's Game of Life
 - CASE-260 (3), Proposed: The block in Conway's Game of Life
-- CASE-264 (3), Proposed: Two workshops: withdrawal versus discretion
 - CASE-311 (3), Proposed: Block and eater against individuation criteria
 - CASE-326 (3), Active: One cost model for stored work
-- CASE-390 (3), Active: Sensor network with drifting correspondences
-- CASE-396 (3), Active: Inquiry under five governance regimes
-- CASE-401 (3), Active: Evaluator and evaluated party, coupled
+- CASE-392 (3), Proposed: The 2005 Washington Nationals' lineage
 - CASE-421 (3), Active: Sensor-channel ladder and a learning forager
 
-Promotion candidates (Proposed, 5 or more rest on it): CLAIM-478, TERM-127, TERM-172, TERM-166, CLAIM-440, CLAIM-1218, TERM-083, TERM-158, CLAIM-1471, CASE-365, CLAIM-157, CLAIM-996, CLAIM-1424.
+Promotion candidates (Proposed, 5 or more rest on it): CLAIM-477, CLAIM-478, TERM-172, CLAIM-440, CLAIM-1382, TERM-127, CLAIM-1424, CLAIM-1218, TERM-083, CLAIM-276, CLAIM-996, TERM-166, TERM-171, CASE-357, CASE-231, CASE-240, CLAIM-1227, CLAIM-1471, CLAIM-1512, CLAIM-157, CLAIM-445, CLAIM-612, CLAIM-1140, TERM-158, CLAIM-658, CLAIM-1004, CLAIM-1117, CLAIM-1119, CLAIM-1339, CASE-365, CLAIM-611, CLAIM-649, CLAIM-1132, CLAIM-1148, CLAIM-1285, CLAIM-1293, CLAIM-1391, CLAIM-1530, TERM-066, CASE-404.
 
 ## Derived but not yet adopted
 
 Proposed members whose warrant is demonstrated.
 
-- CLAIM-658 (4 rest on it): A responsive minority can set a revenue design
-- CLAIM-780 (3 rest on it): Log commute time converges to the budget tree
-- CLAIM-612 (2 rest on it): Survivor statistics settle while failure is sure
+- CLAIM-612 (7 rest on it): Survivor statistics settle while failure is sure
+- CLAIM-658 (6 rest on it): A responsive minority can set a revenue design
+- CLAIM-780 (4 rest on it): Log commute time converges to the budget tree
+- CLAIM-655 (2 rest on it): Measured demand can move with no taste changing
+- CLAIM-770 (2 rest on it): Budget tree changes only at barrier crossings
 - CLAIM-1026 (2 rest on it): One adopted line cannot settle the defeater
 - CLAIM-1143 (2 rest on it): A witness never certifies the common mode
 - CLAIM-652 (1 rest on it): Scoring by present users' reports expands harm
-- CLAIM-655 (1 rest on it): Measured demand can move with no taste changing
 - CLAIM-705 (1 rest on it): Overload caps timely challenges at μ/λ
-- CLAIM-770 (1 rest on it): Budget tree changes only at barrier crossings
 - CLAIM-869 (1 rest on it): Block test misses the Life block
 - CLAIM-885 (1 rest on it): Differentiated niche equilibria are stable
 - CLAIM-889 (1 rest on it): Will-organization beats control on Northstar
@@ -1376,101 +1456,101 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-347, Active (interpretive, thesis), 25 rest on it: Frustration is ordinal before quantitative [rests_on CLAIM-368; uses TERM-060; complements CLAIM-153, CLAIM-365, CLAIM-538] (also: will-organization)
-- CLAIM-283, Active (interpretive, thesis), 14 rest on it: Claimed precedence is not granted authority [complements CLAIM-432, CLAIM-552]
-- CLAIM-523, Active (interpretive, thesis), 12 rest on it: Discrepancy to action needs three achievements [uses TERM-064, TERM-085; complements CLAIM-344, CLAIM-464, CLAIM-515, CLAIM-535] (also: will-organization, self-correction, scholarly-publishing)
-- CLAIM-418, Active (interpretive, thesis), 10 rest on it: A perspective does not make an agent [uses TERM-044; bears_on QUESTION-264; complements CLAIM-417, CLAIM-430, CLAIM-432, CLAIM-457] (also: organization-of-perspective)
-- CLAIM-574, Active (demonstrated, thesis), 10 rest on it: Yoneda distinctions grow with the probes [grounds THEORY-032; bears_on QUESTION-104; complements CLAIM-455] (also: realizability, formal-apparatus, pragmatic-transport)
-- CLAIM-330, Active (demonstrated, thesis), 9 rest on it: Only the meaning–influence loop breaks symmetry [grounds CASE-099; answers QUESTION-241; bears_on QUESTION-124; complements CLAIM-297, CLAIM-357, CLAIM-408, CLAIM-500]
-- CLAIM-342, Active (interpretive, thesis), 9 rest on it: Unselected evidence, not action, stops lock-in [rests_on CLAIM-330; grounds THEORY-285, THEORY-324, LIT-1181; complements CLAIM-341, CLAIM-338, CLAIM-357, CLAIM-359, CLAIM-500; objects_to CLAIM-339] (also: pragmatic-transport)
-- CLAIM-535, Active (demonstrated, thesis), 9 rest on it: Policy needs one action per observation class [grounds THEORY-1096; uses TERM-064; bears_on QUESTION-285, QUESTION-133, QUESTION-097; complements CLAIM-523, CLAIM-152, CLAIM-537] (also: will-organization, formal-apparatus, learning-and-inquiry, self-correction)
-- CLAIM-361, Active (interpretive, thesis), 8 rest on it: Judge relief against fixed original demands [rests_on CLAIM-347, CLAIM-284, CLAIM-287; grounds CASE-115; complements CLAIM-448, CLAIM-538]
-- CLAIM-329, Active (interpretive, thesis), 7 rest on it: Persistence by transmission, not resemblance [grounds CASE-102, CASE-098, CASE-105; uses TERM-084; complements CLAIM-161, CLAIM-280, CLAIM-328, CLAIM-420, CLAIM-544] (also: organization-of-perspective)
-- CLAIM-348, Active (interpretive, thesis), 7 rest on it: No coarse-graining is normatively adequate per se [rests_on CLAIM-152, CLAIM-060; grounds CASE-110]
-- CLAIM-152, Active (demonstrated, thesis), 6 rest on it: Sufficiency-based boundaries are target-relative [grounds THEORY-194, THEORY-202, THEORY-066, THEORY-073; uses TERM-049; complements CLAIM-279, CLAIM-535] (also: formal-apparatus)
-- CLAIM-282, Active (demonstrated, granted), 6 rest on it: Self-grant bans do not stop self-amplification [complements CLAIM-277] (also: formal-apparatus)
-- CLAIM-297, Active (interpretive, thesis), 6 rest on it: Authority feedback amplifies early advantage [rests_on CLAIM-277, CLAIM-275; bears_on QUESTION-100, QUESTION-126; complements CLAIM-276, CLAIM-281, CLAIM-330, CLAIM-357, CLAIM-466, CLAIM-500]
-- CLAIM-532, Active (interpretive, thesis), 6 rest on it: A discrepancy occasions self-formation [rests_on CLAIM-347, CLAIM-522, CLAIM-535; grounds CASE-115, CASE-189; uses TERM-064; bears_on QUESTION-133, QUESTION-282, QUESTION-488; complements CLAIM-485, CLAIM-544] (also: will-organization)
-- CLAIM-538, Active (demonstrated, thesis), 6 rest on it: Compatible iff no holonomy exceeds tolerance [rests_on CLAIM-153; grounds THEORY-1082, THEORY-894, LIT-1659, LIT-1439; uses TERM-060, TERM-093; bears_on QUESTION-133; complements CLAIM-347, CLAIM-365, CLAIM-361, CLAIM-495] (also: formal-apparatus)
-- CLAIM-154, Active (demonstrated, thesis), 5 rest on it: Reify when effect-to-noise beats Occam cost [grounds THEORY-081, THEORY-087; complements CLAIM-164, CLAIM-307] (also: formal-apparatus)
-- CLAIM-277, Active (interpretive, thesis), 5 rest on it: Trust as a regularity of earned grants [rests_on CLAIM-282; grounds CASE-182; answers QUESTION-295; complements CLAIM-282, CLAIM-274, CLAIM-327]
-- CLAIM-280, Active (interpretive, thesis), 5 rest on it: Product and producer persist separately [grounds CASE-079, CASE-006, THEORY-214, THEORY-216; complements CLAIM-287, CLAIM-273, CLAIM-329]
-- CLAIM-287, Active (interpretive, thesis), 5 rest on it: Persistence is capacity to reinstate [uses TERM-084; bears_on QUESTION-043, QUESTION-123; complements CLAIM-161, CLAIM-280, CLAIM-421]
-- CLAIM-463, Active (demonstrated, thesis), 5 rest on it: Restoring conditions need not restore capacity [grounds CASE-111; complements CLAIM-464] (also: formal-apparatus)
+- CLAIM-283, Active (interpretive, thesis), 106 rest on it: Claimed precedence is not granted authority [complements CLAIM-432, CLAIM-552]
+- CLAIM-368, Active (interpretive, thesis), 87 rest on it: Frustration, not distress, is the primitive [rests_on CLAIM-283; uses TERM-060; bears_on QUESTION-131; complements CLAIM-153, CLAIM-346, CLAIM-440, CLAIM-451] (also: will-organization)
+- CLAIM-347, Active (interpretive, thesis), 84 rest on it: Frustration is ordinal before quantitative [rests_on CLAIM-368; uses TERM-060; complements CLAIM-153, CLAIM-365, CLAIM-538] (also: will-organization)
+- CLAIM-152, Active (demonstrated, thesis), 64 rest on it: Sufficiency-based boundaries are target-relative [grounds THEORY-194, THEORY-202, THEORY-066, THEORY-073; uses TERM-049; complements CLAIM-279, CLAIM-535] (also: formal-apparatus)
+- CLAIM-282, Active (demonstrated, granted), 52 rest on it: Self-grant bans do not stop self-amplification [complements CLAIM-277] (also: formal-apparatus)
+- CLAIM-330, Active (demonstrated, thesis), 36 rest on it: Only the meaning–influence loop breaks symmetry [grounds CASE-099; answers QUESTION-241; bears_on QUESTION-124; complements CLAIM-297, CLAIM-357, CLAIM-408, CLAIM-500]
+- CLAIM-277, Active (interpretive, thesis), 32 rest on it: Trust as a regularity of earned grants [rests_on CLAIM-282; grounds CASE-182; answers QUESTION-295; complements CLAIM-282, CLAIM-274, CLAIM-327]
+- CLAIM-287, Active (interpretive, thesis), 31 rest on it: Persistence is capacity to reinstate [uses TERM-084; bears_on QUESTION-043, QUESTION-123; complements CLAIM-161, CLAIM-280, CLAIM-421]
+- CLAIM-342, Active (interpretive, thesis), 29 rest on it: Unselected evidence, not action, stops lock-in [rests_on CLAIM-330; grounds THEORY-285, THEORY-324, LIT-1181; complements CLAIM-341, CLAIM-338, CLAIM-357, CLAIM-359, CLAIM-500; objects_to CLAIM-339] (also: pragmatic-transport)
+- CLAIM-405, Active (interpretive, thesis), 29 rest on it: Fixed criteria make individuation non-arbitrary [rests_on CLAIM-152; grounds THEORY-820, CASE-110; bears_on QUESTION-065; complements CLAIM-526]
+- CLAIM-331, Active (interpretive, thesis), 26 rest on it: Levels have a temporal facet [grounds LIT-905, THEORY-661, CASE-102, CASE-098, CASE-116; complements CLAIM-327]
+- CLAIM-060, Active (interpretive, thesis), 25 rest on it: Whole's success does not establish parts' good [grounds CASE-172; complements CLAIM-351]
+- CLAIM-284, Active (interpretive, thesis), 24 rest on it: A self governs the conditions of its persistence [grounds THEORY-1119; answers QUESTION-092; complements CLAIM-485, CLAIM-286, CLAIM-424, CLAIM-544]
+- CLAIM-523, Active (interpretive, thesis), 24 rest on it: Discrepancy to action needs three achievements [uses TERM-064, TERM-085; complements CLAIM-344, CLAIM-464, CLAIM-515, CLAIM-535] (also: will-organization, self-correction, scholarly-publishing)
+- CLAIM-348, Active (interpretive, thesis), 23 rest on it: No coarse-graining is normatively adequate per se [rests_on CLAIM-152, CLAIM-060; grounds CASE-110]
+- CLAIM-604, Active (demonstrated, thesis), 20 rest on it: Flux-repaired structures have an ignition point [grounds THEORY-1270; bears_on QUESTION-085, QUESTION-399; complements CLAIM-597, CLAIM-273, CLAIM-516, CLAIM-606] (also: transient-support)
+- CLAIM-522, Active (demonstrated, thesis), 19 rest on it: State recovery can't locate maintenance [grounds CASE-189; bears_on QUESTION-093; complements CLAIM-194, CLAIM-515, CLAIM-528, CLAIM-531] (also: formal-apparatus)
+- CLAIM-361, Active (interpretive, thesis), 18 rest on it: Judge relief against fixed original demands [rests_on CLAIM-347, CLAIM-284, CLAIM-287; grounds CASE-115; complements CLAIM-448, CLAIM-538]
+- CLAIM-535, Active (demonstrated, thesis), 18 rest on it: Policy needs one action per observation class [grounds THEORY-1096; uses TERM-064; bears_on QUESTION-285, QUESTION-133, QUESTION-097; complements CLAIM-523, CLAIM-152, CLAIM-537] (also: will-organization, formal-apparatus, learning-and-inquiry, self-correction)
+- CLAIM-329, Active (interpretive, thesis), 16 rest on it: Persistence by transmission, not resemblance [grounds CASE-102, CASE-098, CASE-105; uses TERM-084; complements CLAIM-161, CLAIM-280, CLAIM-328, CLAIM-420, CLAIM-544] (also: organization-of-perspective)
+- CLAIM-340, Active (demonstrated, thesis), 16 rest on it: Commitment alone is not Regime B [rests_on CLAIM-330; grounds CASE-106; answers QUESTION-239] (also: formal-apparatus)
+- CLAIM-463, Active (demonstrated, thesis), 16 rest on it: Restoring conditions need not restore capacity [grounds CASE-111; complements CLAIM-464] (also: formal-apparatus)
+- CLAIM-574, Active (demonstrated, thesis), 16 rest on it: Yoneda distinctions grow with the probes [grounds THEORY-032; bears_on QUESTION-104; complements CLAIM-455] (also: realizability, formal-apparatus, pragmatic-transport)
+- CLAIM-410, Active (interpretive, thesis), 15 rest on it: Removing a constraint reshapes governance profile [rests_on CLAIM-282; grounds THEORY-149; complements CLAIM-359] (also: will-organization)
+- CLAIM-404, Active (interpretive, thesis), 13 rest on it: Governing an organization through its evidence [rests_on CLAIM-330, CLAIM-340, CLAIM-342, CLAIM-348, CLAIM-410; grounds THEORY-404, THEORY-146, THEORY-844, THEORY-855, THEORY-837, THEORY-851, THEORY-850, THEORY-833, THEORY-856; uses TERM-064; bears_on QUESTION-070, QUESTION-100; complements CLAIM-359, CLAIM-428, CLAIM-466] (also: will-organization)
+- CLAIM-154, Active (demonstrated, thesis), 11 rest on it: Reify when effect-to-noise beats Occam cost [grounds THEORY-081, THEORY-087; complements CLAIM-164, CLAIM-307] (also: formal-apparatus)
+- CLAIM-418, Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [uses TERM-044; bears_on QUESTION-264; complements CLAIM-417, CLAIM-430, CLAIM-432, CLAIM-457] (also: organization-of-perspective)
+- CLAIM-443, Active (interpretive, thesis), 11 rest on it: A learned prior over who governs [rests_on CLAIM-277; complements CLAIM-344, CLAIM-444] (also: will-organization)
+- CLAIM-153, Active (demonstrated, thesis), 10 rest on it: Self-incoherence as monodromy over three contexts [complements CLAIM-196, CLAIM-347, CLAIM-368, CLAIM-618]
+- CLAIM-275, Active (interpretive, thesis), 10 rest on it: Intervention can precede interpretation
+- CLAIM-532, Active (interpretive, thesis), 10 rest on it: A discrepancy occasions self-formation [rests_on CLAIM-347, CLAIM-522, CLAIM-535; grounds CASE-115, CASE-189; uses TERM-064; bears_on QUESTION-133, QUESTION-282, QUESTION-488; complements CLAIM-485, CLAIM-544] (also: will-organization)
+- CLAIM-1114, Active (demonstrated, thesis), 10 rest on it: Response time is a property of the route [uses TERM-085] (also: readiness)
+- CLAIM-280, Active (interpretive, thesis), 9 rest on it: Product and producer persist separately [grounds CASE-079, CASE-006, THEORY-214, THEORY-216; complements CLAIM-287, CLAIM-273, CLAIM-329]
+- CLAIM-566, Active (interpretive, thesis), 9 rest on it: Assembly, persistence, regeneration differ [uses TERM-070; complements CLAIM-516, CLAIM-597, CLAIM-612] (also: realizability)
+- CLAIM-164, Active (demonstrated, thesis), 8 rest on it: A spectral gap fixes a subspace, not a vector [complements CLAIM-154] (also: formal-apparatus)
+- CLAIM-297, Active (interpretive, thesis), 8 rest on it: Authority feedback amplifies early advantage [rests_on CLAIM-277, CLAIM-275; bears_on QUESTION-100, QUESTION-126; complements CLAIM-276, CLAIM-281, CLAIM-330, CLAIM-357, CLAIM-466, CLAIM-500]
+- CLAIM-455, Active (demonstrated, thesis), 8 rest on it: Legibility regimes ordered only per task [grounds CASE-154; uses TERM-064; complements CLAIM-622] (also: formal-apparatus)
+- CLAIM-538, Active (demonstrated, thesis), 8 rest on it: Compatible iff no holonomy exceeds tolerance [rests_on CLAIM-153; grounds THEORY-1082, THEORY-894, LIT-1659, LIT-1439; uses TERM-060, TERM-093; bears_on QUESTION-133; complements CLAIM-347, CLAIM-365, CLAIM-361, CLAIM-495] (also: formal-apparatus)
+- CLAIM-369, Active (demonstrated, thesis), 7 rest on it: Lotka–Volterra is gradient flow on selection [grounds CASE-118; complements CLAIM-279, CLAIM-444] (also: formal-apparatus)
+- CLAIM-424, Active (interpretive, thesis), 7 rest on it: Reflexive governance is a capacity some have [complements CLAIM-284, CLAIM-425] (also: organization-of-perspective)
+- CLAIM-480, Active (demonstrated, thesis), 7 rest on it: Composition turns an interior into a constraint [grounds LIT-1644, LIT-1245, THEORY-1090, THEORY-1089; uses TERM-090; complements CLAIM-478, CLAIM-471; corroborates CLAIM-477] (also: formal-apparatus)
+- CLAIM-485, Active (interpretive, thesis), 7 rest on it: Endogenous governance adds self-revision [grounds THEORY-1165; answers QUESTION-092; complements CLAIM-284, CLAIM-532]
+- CLAIM-365, Active (demonstrated, thesis), 6 rest on it: Frustration residual has a simplex dual [grounds CASE-115; uses TERM-060; complements CLAIM-347, CLAIM-538] (also: formal-apparatus)
+- CLAIM-586, Active (demonstrated, thesis), 6 rest on it: Unbudgeted frustration persists at every budget [rests_on CLAIM-347; uses TERM-060; bears_on QUESTION-131] (also: realizability, formal-apparatus)
+- CLAIM-328, Active (interpretive, thesis), 5 rest on it: Unbundled continuities allow many successors [grounds CASE-105; answers QUESTION-290; complements CLAIM-329, CLAIM-613, CLAIM-617]
+- CLAIM-346, Active (demonstrated, thesis), 5 rest on it: Three independent obstructions to demands [grounds THEORY-027; uses TERM-060; complements CLAIM-368, CLAIM-353] (also: formal-apparatus)
+- CLAIM-448, Active (interpretive, counter), 5 rest on it: An acyclic record can be legibility's artifact [grounds CASE-124, THEORY-902, LIT-1482; uses TERM-064; complements CLAIM-451, CLAIM-403, CLAIM-361, CLAIM-444; objects_to CLAIM-440] (also: organizational-affect)
+- CLAIM-593, Active (demonstrated, thesis), 5 rest on it: Isomorphism is not persistence [grounds THEORY-032; bears_on QUESTION-284; complements CLAIM-544] (also: realizability, formal-apparatus, pragmatic-transport)
 - CLAIM-1125, Active (demonstrated, thesis), 5 rest on it: Beacon miscalibration unidentifiable from inside [complements CLAIM-1194] (also: formal-apparatus)
-- CLAIM-331, Active (interpretive, thesis), 4 rest on it: Levels have a temporal facet [grounds LIT-905, THEORY-661, CASE-102, CASE-098, CASE-116; complements CLAIM-327]
-- CLAIM-369, Active (demonstrated, thesis), 4 rest on it: Lotka–Volterra is gradient flow on selection [grounds CASE-118; complements CLAIM-279, CLAIM-444] (also: formal-apparatus)
-- CLAIM-404, Active (interpretive, thesis), 4 rest on it: Governing an organization through its evidence [rests_on CLAIM-330, CLAIM-340, CLAIM-342, CLAIM-348, CLAIM-410; grounds THEORY-404, THEORY-146, THEORY-844, THEORY-855, THEORY-837, THEORY-851, THEORY-850, THEORY-833, THEORY-856; uses TERM-064; bears_on QUESTION-070, QUESTION-100; complements CLAIM-359, CLAIM-428, CLAIM-466] (also: will-organization)
-- CLAIM-405, Active (interpretive, thesis), 4 rest on it: Fixed criteria make individuation non-arbitrary [rests_on CLAIM-152; grounds THEORY-820, CASE-110; bears_on QUESTION-065; complements CLAIM-526]
-- CLAIM-480, Active (demonstrated, thesis), 4 rest on it: Composition turns an interior into a constraint [grounds LIT-1644, LIT-1245, THEORY-1090, THEORY-1089; uses TERM-090; complements CLAIM-478, CLAIM-471; corroborates CLAIM-477] (also: formal-apparatus)
-- CLAIM-522, Active (demonstrated, thesis), 4 rest on it: State recovery can't locate maintenance [grounds CASE-189; bears_on QUESTION-093; complements CLAIM-194, CLAIM-515, CLAIM-528, CLAIM-531] (also: formal-apparatus)
-- CLAIM-153, Active (demonstrated, thesis), 3 rest on it: Self-incoherence as monodromy over three contexts [complements CLAIM-196, CLAIM-347, CLAIM-368, CLAIM-618]
-- CLAIM-275, Active (interpretive, thesis), 3 rest on it: Intervention can precede interpretation
-- CLAIM-284, Active (interpretive, thesis), 3 rest on it: A self governs the conditions of its persistence [grounds THEORY-1119; answers QUESTION-092; complements CLAIM-485, CLAIM-286, CLAIM-424, CLAIM-544]
+- CLAIM-357, Active (interpretive, thesis), 4 rest on it: Frustration residual and regret are not thwarting [rests_on CLAIM-365, CLAIM-368; uses TERM-060; bears_on QUESTION-126; complements CLAIM-297, CLAIM-342, CLAIM-330] (also: will-organization)
+- CLAIM-416, Active (interpretive, thesis), 4 rest on it: Perspectives compete over their tests [grounds CASE-130]
+- CLAIM-462, Active (interpretive, thesis), 4 rest on it: Effectiveness can grow as correctability decays [grounds CASE-176, CASE-175, CASE-170; uses TERM-085; bears_on QUESTION-278; complements CLAIM-464, CLAIM-511, CLAIM-520]
+- CLAIM-471, Active (interpretive, thesis), 4 rest on it: Gluing alone yields no physical relations [rests_on CLAIM-480; grounds LIT-1659, LIT-016, THEORY-299; uses TERM-093; complements CLAIM-480, CLAIM-495, CLAIM-510]
+- CLAIM-481, Active (demonstrated, counter), 4 rest on it: Coupling alone does not separate time scales [complements CLAIM-478, CLAIM-521, CLAIM-626; objects_to CLAIM-473] (also: formal-apparatus)
+- CLAIM-549, Active (demonstrated, thesis), 4 rest on it: Quiescence is not compatibility [rests_on CLAIM-347, CLAIM-361; uses TERM-060; bears_on QUESTION-131; complements CLAIM-553] (also: will-organization, formal-apparatus)
+- CLAIM-947, Active (demonstrated, thesis), 4 rest on it: Conferral rates set capture speed, not outcome [grounds CASE-363; bears_on QUESTION-100]
+- CLAIM-1121, Active (demonstrated, thesis), 4 rest on it: Added hard constraints cannot relieve frustration [rests_on CLAIM-347, CLAIM-361] (also: realizability)
+- CLAIM-1167, Active (demonstrated, thesis), 4 rest on it: Perspectives overlap by degrees, not partition (also: formal-apparatus)
+- CLAIM-030, Active (interpretive, thesis), 3 rest on it: Whole's intention is not members' expectation [grounds CASE-138, THEORY-725, THEORY-127; complements CLAIM-332]
+- CLAIM-279, Active (interpretive, thesis), 3 rest on it: Denoiser, critic, re-noiser are regimes [grounds CASE-079; bears_on QUESTION-083; complements CLAIM-152, CLAIM-369]
+- CLAIM-386, Active (demonstrated, thesis), 3 rest on it: Simon–Ando closure defect is exact [grounds LIT-1241, THEORY-755; bears_on QUESTION-221] (also: formal-apparatus)
 - CLAIM-464, Active (interpretive, thesis), 3 rest on it: Interventions can raise the cost of correction [grounds CASE-176, CASE-175, CASE-170, CASE-111; bears_on QUESTION-278; complements CLAIM-462, CLAIM-463, CLAIM-523, CLAIM-619]
-- CLAIM-549, Active (demonstrated, thesis), 3 rest on it: Quiescence is not compatibility [rests_on CLAIM-347, CLAIM-361; uses TERM-060; bears_on QUESTION-131; complements CLAIM-553] (also: will-organization, formal-apparatus)
-- CLAIM-566, Active (interpretive, thesis), 3 rest on it: Assembly, persistence, regeneration differ [uses TERM-070; complements CLAIM-516, CLAIM-597, CLAIM-612] (also: realizability)
+- CLAIM-1000, Active (demonstrated, thesis), 3 rest on it: Round-trip gain above one breaks symmetry [rests_on CLAIM-947; grounds CASE-401; bears_on QUESTION-100; complements CLAIM-330]
+- CLAIM-1064, Active (demonstrated, thesis), 3 rest on it: Penalized discovery makes inquiry never pay [grounds CASE-396; bears_on QUESTION-456; corroborates CLAIM-662] (also: organizational-normativity)
+- CLAIM-1186, Active (demonstrated, thesis), 3 rest on it: Declared tests give a pseudometric on measures [complements CLAIM-574] (also: formal-apparatus)
 - CLAIM-1324, Active (demonstrated, thesis), 3 rest on it: Confirmation feedback: unbiased state unstable [complements CLAIM-330] (also: formal-apparatus)
-- CLAIM-030, Active (interpretive, thesis), 2 rest on it: Whole's intention is not members' expectation [grounds CASE-138, THEORY-725, THEORY-127; complements CLAIM-332]
-- CLAIM-060, Active (interpretive, thesis), 2 rest on it: Whole's success does not establish parts' good [grounds CASE-172; complements CLAIM-351]
 - CLAIM-272, Active (empirical, thesis), 2 rest on it: Equal action budgets do not equalize influence [grounds CASE-079, THEORY-218; bears_on QUESTION-306; complements CLAIM-285]
 - CLAIM-307, Active (demonstrated, thesis), 2 rest on it: Retrieval pressure and evidence pull apart [grounds CASE-094; complements CLAIM-154] (also: formal-apparatus)
-- CLAIM-328, Active (interpretive, thesis), 2 rest on it: Unbundled continuities allow many successors [grounds CASE-105; answers QUESTION-290; complements CLAIM-329, CLAIM-613, CLAIM-617]
-- CLAIM-340, Active (demonstrated, thesis), 2 rest on it: Commitment alone is not Regime B [rests_on CLAIM-330; grounds CASE-106; answers QUESTION-239] (also: formal-apparatus)
-- CLAIM-357, Active (interpretive, thesis), 2 rest on it: Frustration residual and regret are not thwarting [rests_on CLAIM-365, CLAIM-368; uses TERM-060; bears_on QUESTION-126; complements CLAIM-297, CLAIM-342, CLAIM-330] (also: will-organization)
-- CLAIM-365, Active (demonstrated, thesis), 2 rest on it: Frustration residual has a simplex dual [grounds CASE-115; uses TERM-060; complements CLAIM-347, CLAIM-538] (also: formal-apparatus)
-- CLAIM-368, Active (interpretive, thesis), 2 rest on it: Frustration, not distress, is the primitive [rests_on CLAIM-283; uses TERM-060; bears_on QUESTION-131; complements CLAIM-153, CLAIM-346, CLAIM-440, CLAIM-451] (also: will-organization)
 - CLAIM-375, Active (demonstrated, thesis), 2 rest on it: Granting influence to allies pays [rests_on CLAIM-282; uses TERM-103, TERM-101; complements CLAIM-502] (also: formal-apparatus)
-- CLAIM-386, Active (demonstrated, thesis), 2 rest on it: Simon–Ando closure defect is exact [grounds LIT-1241, THEORY-755; bears_on QUESTION-221] (also: formal-apparatus)
 - CLAIM-389, Active (demonstrated, thesis), 2 rest on it: Dynamical independence implies zero memory [grounds THEORY-733, LIT-1245; bears_on QUESTION-222] (also: formal-apparatus)
-- CLAIM-410, Active (interpretive, thesis), 2 rest on it: Removing a constraint reshapes governance profile [rests_on CLAIM-282; grounds THEORY-149; complements CLAIM-359] (also: will-organization)
+- CLAIM-420, Active (interpretive, thesis), 2 rest on it: Influence persists in three separable ways [uses TERM-084; bears_on QUESTION-118; complements CLAIM-329]
 - CLAIM-421, Active (interpretive, thesis), 2 rest on it: Ceased enactment need not lose a perspective [grounds CASE-139; uses TERM-055, TERM-071; bears_on QUESTION-257; complements CLAIM-287]
-- CLAIM-424, Active (interpretive, thesis), 2 rest on it: Reflexive governance is a capacity some have [complements CLAIM-284, CLAIM-425] (also: organization-of-perspective)
-- CLAIM-443, Active (interpretive, thesis), 2 rest on it: A learned prior over who governs [rests_on CLAIM-277; complements CLAIM-344, CLAIM-444] (also: will-organization)
-- CLAIM-455, Active (demonstrated, thesis), 2 rest on it: Legibility regimes ordered only per task [grounds CASE-154; uses TERM-064; complements CLAIM-622] (also: formal-apparatus)
-- CLAIM-462, Active (interpretive, thesis), 2 rest on it: Effectiveness can grow as correctability decays [grounds CASE-176, CASE-175, CASE-170; uses TERM-085; bears_on QUESTION-278; complements CLAIM-464, CLAIM-511, CLAIM-520]
-- CLAIM-471, Active (interpretive, thesis), 2 rest on it: Gluing alone yields no physical relations [rests_on CLAIM-480; grounds LIT-1659, LIT-016, THEORY-299; uses TERM-093; complements CLAIM-480, CLAIM-495, CLAIM-510]
 - CLAIM-474, Active (interpretive, thesis), 2 rest on it: Organizational achievements form a partial order [rests_on CLAIM-471, CLAIM-480, CLAIM-481; grounds THEORY-1065, THEORY-1087, THEORY-1088, THEORY-1090, CASE-179; uses TERM-088, TERM-093, TERM-090; bears_on QUESTION-282, QUESTION-283, QUESTION-285, QUESTION-281, QUESTION-115; complements CLAIM-477, CLAIM-478, CLAIM-515, CLAIM-526, CLAIM-616]
-- CLAIM-481, Active (demonstrated, counter), 2 rest on it: Coupling alone does not separate time scales [complements CLAIM-478, CLAIM-521, CLAIM-626; objects_to CLAIM-473] (also: formal-apparatus)
 - CLAIM-520, Active (demonstrated, thesis), 2 rest on it: Corrective capacity's value is conditional [complements CLAIM-462; undercuts ARG-042]
-- CLAIM-586, Active (demonstrated, thesis), 2 rest on it: Unbudgeted frustration persists at every budget [rests_on CLAIM-347; uses TERM-060; bears_on QUESTION-131] (also: realizability, formal-apparatus)
-- CLAIM-593, Active (demonstrated, thesis), 2 rest on it: Isomorphism is not persistence [grounds THEORY-032; bears_on QUESTION-284; complements CLAIM-544] (also: realizability, formal-apparatus, pragmatic-transport)
-- CLAIM-604, Active (demonstrated, thesis), 2 rest on it: Flux-repaired structures have an ignition point [grounds THEORY-1270; bears_on QUESTION-085, QUESTION-399; complements CLAIM-597, CLAIM-273, CLAIM-516, CLAIM-606] (also: transient-support)
-- CLAIM-1000, Active (demonstrated, thesis), 2 rest on it: Round-trip gain above one breaks symmetry [rests_on CLAIM-947; grounds CASE-401; bears_on QUESTION-100; complements CLAIM-330]
-- CLAIM-1064, Active (demonstrated, thesis), 2 rest on it: Penalized discovery makes inquiry never pay [grounds CASE-396; bears_on QUESTION-456; corroborates CLAIM-662] (also: organizational-normativity)
-- CLAIM-1114, Active (demonstrated, thesis), 2 rest on it: Response time is a property of the route [uses TERM-085] (also: readiness)
-- CLAIM-1121, Active (demonstrated, thesis), 2 rest on it: Added hard constraints cannot relieve frustration [rests_on CLAIM-347, CLAIM-361] (also: realizability)
-- CLAIM-1167, Active (demonstrated, thesis), 2 rest on it: Perspectives overlap by degrees, not partition (also: formal-apparatus)
+- CLAIM-554, Active (interpretive, thesis), 2 rest on it: Niche differentiation relieves frustration [rests_on CLAIM-347, CLAIM-361, CLAIM-369; grounds CASE-118, CASE-115, CASE-119; uses TERM-060; bears_on QUESTION-131, QUESTION-133, QUESTION-135, QUESTION-132, QUESTION-134; complements CLAIM-546, CLAIM-603] (also: will-organization)
 - CLAIM-1185, Active (demonstrated, counter), 2 rest on it: A miscalibrated protected beacon bounds correction [grounds CASE-390; complements CLAIM-1183; corroborates CLAIM-1125; objects_to CLAIM-1024]
-- CLAIM-1186, Active (demonstrated, thesis), 2 rest on it: Declared tests give a pseudometric on measures [complements CLAIM-574] (also: formal-apparatus)
 - CLAIM-1193, Active (demonstrated, thesis), 2 rest on it: Possibility and realization are separate [rests_on CLAIM-347; complements CLAIM-357, CLAIM-1121] (also: realizability)
-- CLAIM-164, Active (demonstrated, thesis), 1 rest on it: A spectral gap fixes a subspace, not a vector [complements CLAIM-154] (also: formal-apparatus)
-- CLAIM-279, Active (interpretive, thesis), 1 rest on it: Denoiser, critic, re-noiser are regimes [grounds CASE-079; bears_on QUESTION-083; complements CLAIM-152, CLAIM-369]
 - CLAIM-288, Active (interpretive, counter), 1 rest on it: Modeller-fixed objectives set the norms [grounds THEORY-1119, LIT-1017, THEORY-1166; complements CLAIM-367; undercuts ARG-015]
 - CLAIM-296, Active (interpretive, thesis), 1 rest on it: Deployability is a relation, not a property [grounds THEORY-346; uses TERM-055; bears_on QUESTION-101, QUESTION-097; complements CLAIM-306, CLAIM-312]
 - CLAIM-311, Active (demonstrated, counter), 1 rest on it: A cut-off search can establish absence [grounds THEORY-340, THEORY-363, THEORY-366, THEORY-369; objects_to CLAIM-306]
 - CLAIM-341, Active (interpretive, thesis), 1 rest on it: The lucid loop runs judgement to observation [rests_on CLAIM-297, CLAIM-275; grounds LIT-1181, THEORY-419, LIT-1196, LIT-1188; complements CLAIM-336, CLAIM-342, CLAIM-338] (also: pragmatic-transport, will-organization)
-- CLAIM-346, Active (demonstrated, thesis), 1 rest on it: Three independent obstructions to demands [grounds THEORY-027; uses TERM-060; complements CLAIM-368, CLAIM-353] (also: formal-apparatus)
 - CLAIM-388, Active (demonstrated, thesis), 1 rest on it: Closure needs no nearly decomposable block [grounds THEORY-733, CASE-120; answers QUESTION-242; bears_on QUESTION-218] (also: formal-apparatus)
 - CLAIM-397, Active (demonstrated, thesis), 1 rest on it: Scalar memory kernels fixed by autocovariance [grounds LIT-1307, THEORY-819; bears_on QUESTION-222] (also: formal-apparatus)
 - CLAIM-400, Active (demonstrated, thesis), 1 rest on it: A legibility state adds a mode to the loop [rests_on CLAIM-330, CLAIM-340; grounds CASE-124, CASE-099; uses TERM-064; answers QUESTION-253] (also: formal-apparatus)
 - CLAIM-403, Active (interpretive, thesis), 1 rest on it: Five separable stages of epistemic inclusion [grounds THEORY-327; complements CLAIM-448] (also: self-correction)
 - CLAIM-406, Active (interpretive, thesis), 1 rest on it: Pre-emptive testimonial injustice is a trust loop [rests_on CLAIM-277, CLAIM-330; grounds THEORY-327] (also: record-as-apparatus)
-- CLAIM-416, Active (interpretive, thesis), 1 rest on it: Perspectives compete over their tests [grounds CASE-130]
-- CLAIM-420, Active (interpretive, thesis), 1 rest on it: Influence persists in three separable ways [uses TERM-084; bears_on QUESTION-118; complements CLAIM-329]
-- CLAIM-448, Active (interpretive, counter), 1 rest on it: An acyclic record can be legibility's artifact [grounds CASE-124, THEORY-902, LIT-1482; uses TERM-064; complements CLAIM-451, CLAIM-403, CLAIM-361, CLAIM-444; objects_to CLAIM-440] (also: organizational-affect)
 - CLAIM-454, Active (interpretive, thesis), 1 rest on it: A recovered mode is not a perspective [grounds CASE-101; uses TERM-074; bears_on QUESTION-276]
 - CLAIM-457, Active (demonstrated, thesis), 1 rest on it: Unilateral inability is not joint inability [grounds CASE-175; bears_on QUESTION-278; complements CLAIM-418]
-- CLAIM-485, Active (interpretive, thesis), 1 rest on it: Endogenous governance adds self-revision [grounds THEORY-1165; answers QUESTION-092; complements CLAIM-284, CLAIM-532]
 - CLAIM-502, Active (demonstrated, thesis), 1 rest on it: Leave-one-out delegation ignores own grants [uses TERM-103, TERM-101; complements CLAIM-375; objects_to CLAIM-282] (also: formal-apparatus)
 - CLAIM-513, Active (demonstrated, counter), 1 rest on it: Competence across goals requires a world model [grounds THEORY-1249, THEORY-1260; objects_to CLAIM-519]
 - CLAIM-516, Active (demonstrated, thesis), 1 rest on it: Persistent capacities need a production cycle [grounds CASE-189; uses TERM-070; complements CLAIM-395, CLAIM-566, CLAIM-597, CLAIM-604] (also: formal-apparatus)
 - CLAIM-517, Active (demonstrated, thesis), 1 rest on it: Close-enough successors keep the viable set [grounds THEORY-134] (also: formal-apparatus)
 - CLAIM-537, Active (demonstrated, thesis), 1 rest on it: Robust compatibility as a cycle inequality [rests_on CLAIM-538; grounds LIT-1975; uses TERM-064, TERM-060; bears_on QUESTION-282; complements CLAIM-535] (also: will-organization, formal-apparatus)
-- CLAIM-554, Active (interpretive, thesis), 1 rest on it: Niche differentiation relieves frustration [rests_on CLAIM-347, CLAIM-361, CLAIM-369; grounds CASE-118, CASE-115, CASE-119; uses TERM-060; bears_on QUESTION-131, QUESTION-133, QUESTION-135, QUESTION-132, QUESTION-134; complements CLAIM-546, CLAIM-603] (also: will-organization)
 - CLAIM-597, Active (demonstrated, thesis), 1 rest on it: Independent of founders, never of feeders [bears_on QUESTION-399, QUESTION-090; complements CLAIM-566, CLAIM-516, CLAIM-603, CLAIM-604, CLAIM-606] (also: transient-support)
 - CLAIM-662, Active (demonstrated, thesis), 1 rest on it: Recognizing more demands can only add violations [rests_on CLAIM-347; bears_on QUESTION-441, QUESTION-456; complements CLAIM-619] (also: organizational-normativity)
-- CLAIM-947, Active (demonstrated, thesis), 1 rest on it: Conferral rates set capture speed, not outcome [grounds CASE-363; bears_on QUESTION-100]
 - CLAIM-1029, Active (demonstrated, thesis), 1 rest on it: Role-indexed grants avoid factions and capture [grounds CASE-420; bears_on QUESTION-089; complements CLAIM-1150; corroborates CLAIM-281]
 - CLAIM-1145, Active (demonstrated, thesis), 1 rest on it: Ott–Antonsen invariance needs first harmonic only (also: formal-apparatus)
 - CLAIM-1183, Active (demonstrated, thesis), 1 rest on it: Only unrewritable beacons improve accuracy [grounds CASE-390; bears_on QUESTION-285, QUESTION-282; complements CLAIM-471; corroborates CLAIM-342]
@@ -1553,77 +1633,87 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1181, Active (demonstrated, thesis), 0 rest on it: Chesson's overlap is a cosine of niche vectors [rests_on CLAIM-369; grounds THEORY-2287; bears_on QUESTION-132, QUESTION-083] (also: formal-apparatus)
 - CLAIM-1332, Active (demonstrated, thesis), 0 rest on it: Maintained connector shows ignition and collapse [grounds CASE-189; complements CLAIM-521; corroborates CLAIM-604]
 - CLAIM-1468, Active (interpretive, counter), 0 rest on it: Uptake of an affective communication is not a grant [rests_on CLAIM-283] (also: organizational-affect)
-- CLAIM-478, Proposed (interpretive, thesis), 10 rest on it: Rate differences make structure [rests_on CLAIM-477, CLAIM-331; grounds LIT-1292, LIT-905, LIT-582; uses TERM-070; complements CLAIM-327, CLAIM-395, CLAIM-394, CLAIM-474, CLAIM-480, CLAIM-481, CLAIM-626] (also: realizability)
-- CLAIM-440, Proposed (interpretive, thesis), 7 rest on it: Appraisal is negotiation among perspectives [rests_on CLAIM-347, CLAIM-283; grounds THEORY-055, LIT-1434, LIT-1447, LIT-1455, LIT-1451, LIT-1449, LIT-1438, THEORY-027; uses TERM-060; complements CLAIM-368, CLAIM-432, CLAIM-451] (also: organizational-affect)
-- CLAIM-1218, Proposed (interpretive, thesis), 7 rest on it: A meme can be a nucleation site [uses TERM-172; bears_on QUESTION-539, QUESTION-380; complements CLAIM-1004] (also: pragmatic-transport)
-- CLAIM-1471, Proposed (interpretive, thesis), 6 rest on it: Affect is level-conditional [complements CLAIM-060] (also: organizational-affect)
-- CLAIM-157, Proposed (interpretive, thesis), 5 rest on it: A combined form is a gap-isolated block [rests_on CLAIM-154, CLAIM-164, CLAIM-152; grounds LIT-905, THEORY-661; uses TERM-049, TERM-044; answers QUESTION-035; bears_on QUESTION-042, QUESTION-218, QUESTION-219; complements CLAIM-172, CLAIM-167]
-- CLAIM-996, Proposed (interpretive, thesis), 5 rest on it: Permission to inquire is a second-order query [uses TERM-064; complements CLAIM-523] (also: learning-and-inquiry)
-- CLAIM-1424, Proposed (interpretive, thesis), 5 rest on it: Cognitive load theory is the theory of legibility to an observer bounded by working memory [grounds THEORY-2316; uses TERM-064] (also: learning-and-inquiry)
+- CLAIM-477, Proposed (interpretive, thesis), 25 rest on it: Relata are to relations as realizations to specs [rests_on CLAIM-405; grounds LIT-582, LIT-1190, LIT-184; uses TERM-070; answers QUESTION-284; complements CLAIM-474] (also: pragmatic-transport)
+- CLAIM-478, Proposed (interpretive, thesis), 23 rest on it: Rate differences make structure [rests_on CLAIM-477, CLAIM-331; grounds LIT-1292, LIT-905, LIT-582; uses TERM-070; complements CLAIM-327, CLAIM-395, CLAIM-394, CLAIM-474, CLAIM-480, CLAIM-481, CLAIM-626] (also: realizability)
+- CLAIM-440, Proposed (interpretive, thesis), 20 rest on it: Appraisal is negotiation among perspectives [rests_on CLAIM-347, CLAIM-283; grounds THEORY-055, LIT-1434, LIT-1447, LIT-1455, LIT-1451, LIT-1449, LIT-1438, THEORY-027; uses TERM-060; complements CLAIM-368, CLAIM-432, CLAIM-451] (also: organizational-affect)
+- CLAIM-1382, Proposed (interpretive, thesis), 16 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds THEORY-052, THEORY-1319; bears_on QUESTION-369, QUESTION-548] (also: flourishing-and-meaning)
+- CLAIM-1424, Proposed (interpretive, thesis), 15 rest on it: Cognitive load theory is the theory of legibility to an observer bounded by working memory [grounds THEORY-2316; uses TERM-064] (also: learning-and-inquiry)
+- CLAIM-1218, Proposed (interpretive, thesis), 13 rest on it: A meme can be a nucleation site [uses TERM-172; bears_on QUESTION-539, QUESTION-380; complements CLAIM-1004] (also: pragmatic-transport)
+- CLAIM-276, Proposed (interpretive, thesis), 10 rest on it: Stable interpretation is no evidence of truth [grounds THEORY-146; complements CLAIM-297, CLAIM-351, CLAIM-359]
+- CLAIM-996, Proposed (interpretive, thesis), 10 rest on it: Permission to inquire is a second-order query [uses TERM-064; complements CLAIM-523] (also: learning-and-inquiry)
+- CLAIM-1227, Proposed (interpretive, thesis), 8 rest on it: Memes are characteristic values of perspectives [uses TERM-172; complements CLAIM-1218] (also: pragmatic-transport, formal-apparatus)
+- CLAIM-1471, Proposed (interpretive, thesis), 8 rest on it: Affect is level-conditional [complements CLAIM-060] (also: organizational-affect)
+- CLAIM-1512, Proposed (interpretive, thesis), 8 rest on it: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met [complements CLAIM-1532] (also: organizational-affect)
+- CLAIM-157, Proposed (interpretive, thesis), 7 rest on it: A combined form is a gap-isolated block [rests_on CLAIM-154, CLAIM-164, CLAIM-152; grounds LIT-905, THEORY-661; uses TERM-049, TERM-044; answers QUESTION-035; bears_on QUESTION-042, QUESTION-218, QUESTION-219; complements CLAIM-172, CLAIM-167]
+- CLAIM-445, Proposed (interpretive, thesis), 7 rest on it: Protective regimes become self-maintaining [grounds THEORY-885, THEORY-911, THEORY-898, LIT-1473, LIT-1478, LIT-1487, LIT-1489; complements CLAIM-359, CLAIM-423, CLAIM-614, CLAIM-619] (also: will-organization)
+- CLAIM-612, Proposed (demonstrated, thesis), 7 rest on it: Survivor statistics settle while failure is sure [grounds CASE-231; uses TERM-071; complements CLAIM-566] (also: formal-apparatus)
+- CLAIM-1140, Proposed (interpretive, thesis), 7 rest on it: Failing to persuade does not show worthlessness [rests_on CLAIM-996, CLAIM-277; complements CLAIM-406] (also: learning-and-inquiry)
+- CLAIM-658, Proposed (demonstrated, thesis), 6 rest on it: A responsive minority can set a revenue design (also: organizational-normativity)
+- CLAIM-1004, Proposed (interpretive, thesis), 6 rest on it: Persisted perspectives as nucleation sites (also: learning-and-inquiry, readiness)
+- CLAIM-1117, Proposed (interpretive, thesis), 6 rest on it: Legibility cost steers which questions are pursued [rests_on CLAIM-996; uses TERM-064; complements CLAIM-731] (also: dependence-and-domination)
+- CLAIM-1119, Proposed (interpretive, thesis), 6 rest on it: Alternative perspectives are legibility regimes [rests_on CLAIM-996, CLAIM-455; uses TERM-064; complements CLAIM-1148] (also: learning-and-inquiry)
+- CLAIM-1339, Proposed (interpretive, thesis), 6 rest on it: Hyperstition success is not memetic fitness [complements CLAIM-1230] (also: transient-support)
+- CLAIM-611, Proposed (interpretive, thesis), 5 rest on it: The organization persists, not its repertoire [rests_on CLAIM-566, CLAIM-522, CLAIM-478, CLAIM-612; bears_on QUESTION-284; complements CLAIM-616] (also: realizability)
+- CLAIM-649, Proposed (interpretive, thesis), 5 rest on it: Absent response is diagnostic evidence [grounds CASE-240; bears_on QUESTION-285] (also: record-as-apparatus, pragmatic-transport)
+- CLAIM-1132, Proposed (interpretive, thesis), 5 rest on it: Possibility is shaped by affordable legibility [rests_on CLAIM-996, CLAIM-1117, CLAIM-1140, CLAIM-1119] (also: realizability)
+- CLAIM-1148, Proposed (interpretive, thesis), 5 rest on it: Maintained nuclei shorten time to response [rests_on CLAIM-1004, CLAIM-287] (also: learning-and-inquiry, readiness)
+- CLAIM-1285, Proposed (interpretive, thesis), 5 rest on it: Memetic fidelity as preserved relations [rests_on CLAIM-1227, CLAIM-329; uses TERM-172; bears_on QUESTION-539; complements CLAIM-417, CLAIM-1275] (also: pragmatic-transport, formal-apparatus)
+- CLAIM-1293, Proposed (interpretive, thesis), 5 rest on it: Contracts can form between processes [uses TERM-101; complements CLAIM-283, CLAIM-277] (also: will-organization, organizational-normativity)
+- CLAIM-1391, Proposed (interpretive, thesis), 5 rest on it: A conversation can nucleate a delusion that outlasts it [rests_on CLAIM-1218, CLAIM-1339; grounds THEORY-258; answers QUESTION-548; bears_on QUESTION-539] (also: transient-support, pragmatic-transport)
+- CLAIM-1530, Proposed (interpretive, thesis), 5 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer [complements CLAIM-1405] (also: scholarly-publishing)
 - CLAIM-327, Proposed (interpretive, thesis), 4 rest on it: Collective variables are dynamics when read [grounds CASE-103, CASE-102, CASE-116; complements CLAIM-277, CLAIM-331, CLAIM-478]
-- CLAIM-445, Proposed (interpretive, thesis), 4 rest on it: Protective regimes become self-maintaining [grounds THEORY-885, THEORY-911, THEORY-898, LIT-1473, LIT-1478, LIT-1487, LIT-1489; complements CLAIM-359, CLAIM-423, CLAIM-614, CLAIM-619] (also: will-organization)
-- CLAIM-658, Proposed (demonstrated, thesis), 4 rest on it: A responsive minority can set a revenue design (also: organizational-normativity)
+- CLAIM-603, Proposed (interpretive, thesis), 4 rest on it: The supply, not the loss, decides dependency [grounds THEORY-1048, THEORY-1103, THEORY-1480, THEORY-1483, THEORY-1459; bears_on QUESTION-277; complements CLAIM-554, CLAIM-597] (also: transient-support)
 - CLAIM-668, Proposed (interpretive, thesis), 4 rest on it: A shared record shows standing, not belief [rests_on CLAIM-346; grounds THEORY-1732; bears_on QUESTION-459] (also: record-as-apparatus)
-- CLAIM-1227, Proposed (interpretive, thesis), 4 rest on it: Memes are characteristic values of perspectives [uses TERM-172; complements CLAIM-1218] (also: pragmatic-transport, formal-apparatus)
-- CLAIM-1382, Proposed (interpretive, thesis), 4 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds THEORY-052, THEORY-1319; bears_on QUESTION-369, QUESTION-548] (also: flourishing-and-meaning)
-- CLAIM-1512, Proposed (interpretive, thesis), 4 rest on it: In a network of feeds, curation is resharing, a curator is a node with more influence, and affect follows the content likely to be met [complements CLAIM-1532] (also: organizational-affect)
-- CLAIM-1530, Proposed (interpretive, thesis), 4 rest on it: Cheap generation moves the work of showing that a problem was solved from the producer to the reviewer [complements CLAIM-1405] (also: scholarly-publishing)
+- CLAIM-708, Proposed (interpretive, thesis), 4 rest on it: Who structures a wrong answers for it too [uses TERM-127; bears_on QUESTION-070; complements CLAIM-624] (also: organizational-normativity)
+- CLAIM-780, Proposed (demonstrated, thesis), 4 rest on it: Log commute time converges to the budget tree [grounds THEORY-2137] (also: formal-apparatus)
+- CLAIM-1239, Proposed (interpretive, thesis), 4 rest on it: Contract-like relations govern deviation [rests_on CLAIM-1293; complements CLAIM-277] (also: will-organization, nucleating-argument)
+- CLAIM-1249, Proposed (interpretive, thesis), 4 rest on it: Manufactured doubt raises the action threshold [rests_on CLAIM-523; uses TERM-171; complements CLAIM-1286, CLAIM-1275] (also: organizational-normativity)
+- CLAIM-1405, Proposed (interpretive, thesis), 4 rest on it: Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it [rests_on CLAIM-1117, CLAIM-1132, CLAIM-448, CLAIM-1424] (also: learning-and-inquiry)
 - CLAIM-1559, Proposed (interpretive, thesis), 4 rest on it: Affective consequences of speaking can change what a whole knows with no member changing a belief [grounds THEORY-146, THEORY-242, THEORY-1808, LIT-3348, LIT-3342, LIT-3331; complements CLAIM-448, CLAIM-342, CLAIM-404, CLAIM-276] (also: self-correction, organizational-affect)
-- CLAIM-276, Proposed (interpretive, thesis), 3 rest on it: Stable interpretation is no evidence of truth [grounds THEORY-146; complements CLAIM-297, CLAIM-351, CLAIM-359]
+- CLAIM-165, Proposed (interpretive, counter), 3 rest on it: Entrained dancers are still two subjects [grounds LIT-571; uses TERM-049; objects_to CLAIM-172]
+- CLAIM-286, Proposed (interpretive, thesis), 3 rest on it: Habit to insight as regimes of one organization [bears_on QUESTION-088, QUESTION-090; complements CLAIM-284]
+- CLAIM-317, Proposed (empirical, thesis), 3 rest on it: Networked media collapse kept-apart audiences [grounds LIT-1001, THEORY-406]
+- CLAIM-428, Proposed (interpretive, thesis), 3 rest on it: Interdependence does not fix its organization [grounds CASE-150; complements CLAIM-429, CLAIM-404]
 - CLAIM-519, Proposed (interpretive, thesis), 3 rest on it: Competence does not establish a world model [grounds THEORY-092, THEORY-689, THEORY-624; bears_on QUESTION-086]
-- CLAIM-649, Proposed (interpretive, thesis), 3 rest on it: Absent response is diagnostic evidence [grounds CASE-240; bears_on QUESTION-285] (also: record-as-apparatus, pragmatic-transport)
-- CLAIM-708, Proposed (interpretive, thesis), 3 rest on it: Who structures a wrong answers for it too [uses TERM-127; bears_on QUESTION-070; complements CLAIM-624] (also: organizational-normativity)
-- CLAIM-780, Proposed (demonstrated, thesis), 3 rest on it: Log commute time converges to the budget tree [grounds THEORY-2137] (also: formal-apparatus)
-- CLAIM-1148, Proposed (interpretive, thesis), 3 rest on it: Maintained nuclei shorten time to response [rests_on CLAIM-1004, CLAIM-287] (also: learning-and-inquiry, readiness)
-- CLAIM-1239, Proposed (interpretive, thesis), 3 rest on it: Contract-like relations govern deviation [rests_on CLAIM-1293; complements CLAIM-277] (also: will-organization, nucleating-argument)
-- CLAIM-1285, Proposed (interpretive, thesis), 3 rest on it: Memetic fidelity as preserved relations [rests_on CLAIM-1227, CLAIM-329; uses TERM-172; bears_on QUESTION-539; complements CLAIM-417, CLAIM-1275] (also: pragmatic-transport, formal-apparatus)
-- CLAIM-1391, Proposed (interpretive, thesis), 3 rest on it: A conversation can nucleate a delusion that outlasts it [rests_on CLAIM-1218, CLAIM-1339; grounds THEORY-258; answers QUESTION-548; bears_on QUESTION-539] (also: transient-support, pragmatic-transport)
+- CLAIM-614, Proposed (interpretive, thesis), 3 rest on it: Reproducing non-legibility is a further wrong [rests_on CLAIM-348, CLAIM-523; grounds CASE-110; uses TERM-064, TERM-070; bears_on QUESTION-441; complements CLAIM-445, CLAIM-620] (also: organizational-normativity)
+- CLAIM-615, Proposed (interpretive, thesis), 3 rest on it: Identity is carried by causal transmission [rests_on CLAIM-611, CLAIM-329, CLAIM-593, CLAIM-328, CLAIM-287, CLAIM-280; bears_on QUESTION-118, QUESTION-284] (also: realizability)
+- CLAIM-651, Proposed (interpretive, thesis), 3 rest on it: Registering absence needs no sentience [grounds CASE-240; bears_on QUESTION-285] (also: record-as-apparatus)
+- CLAIM-742, Proposed (interpretive, thesis), 3 rest on it: Blame and accountability are not the same [uses TERM-127] (also: organizational-normativity, authenticity)
+- CLAIM-1002, Proposed (interpretive, thesis), 3 rest on it: Perspectives help only if failures independent [rests_on CLAIM-1148, CLAIM-416; complements CLAIM-1038] (also: learning-and-inquiry)
+- CLAIM-1172, Proposed (interpretive, counter), 3 rest on it: Ecosystems have slow variables too [bears_on QUESTION-521; objects_to CLAIM-1074]
+- CLAIM-1175, Proposed (interpretive, thesis), 3 rest on it: A self's unity is established causally [rests_on CLAIM-284, CLAIM-532, CLAIM-574; uses TERM-088; bears_on QUESTION-259, QUESTION-276]
 - CLAIM-1419, Proposed (interpretive, thesis), 3 rest on it: A sycophantic dyad makes the user's own frame its attractor [rests_on CLAIM-276; grounds THEORY-547, THEORY-258; answers QUESTION-548] (also: pragmatic-transport)
+- CLAIM-1436, Proposed (interpretive, thesis), 3 rest on it: Pressure tactics spend the target's peak budget, and flooding spends its total budget [rests_on CLAIM-1249, CLAIM-1405; bears_on QUESTION-070] (also: dependence-and-domination)
 - CLAIM-170, Proposed (interpretive, thesis), 2 rest on it: Agents are factorizations relative to a target [uses TERM-047, TERM-049, TERM-044, TERM-048; answers QUESTION-032, QUESTION-009; complements CLAIM-174, CLAIM-155]
-- CLAIM-317, Proposed (empirical, thesis), 2 rest on it: Networked media collapse kept-apart audiences [grounds LIT-1001, THEORY-406]
 - CLAIM-336, Proposed (interpretive, thesis), 2 rest on it: Transport and will-organization are one model [rests_on CLAIM-297, CLAIM-286, CLAIM-279; uses TERM-103, TERM-101; bears_on QUESTION-088; complements CLAIM-341] (also: pragmatic-transport, will-organization)
-- CLAIM-428, Proposed (interpretive, thesis), 2 rest on it: Interdependence does not fix its organization [grounds CASE-150; complements CLAIM-429, CLAIM-404]
-- CLAIM-477, Proposed (interpretive, thesis), 2 rest on it: Relata are to relations as realizations to specs [rests_on CLAIM-405; grounds LIT-582, LIT-1190, LIT-184; uses TERM-070; answers QUESTION-284; complements CLAIM-474] (also: pragmatic-transport)
-- CLAIM-603, Proposed (interpretive, thesis), 2 rest on it: The supply, not the loss, decides dependency [grounds THEORY-1048, THEORY-1103, THEORY-1480, THEORY-1483, THEORY-1459; bears_on QUESTION-277; complements CLAIM-554, CLAIM-597] (also: transient-support)
-- CLAIM-611, Proposed (interpretive, thesis), 2 rest on it: The organization persists, not its repertoire [rests_on CLAIM-566, CLAIM-522, CLAIM-478, CLAIM-612; bears_on QUESTION-284; complements CLAIM-616] (also: realizability)
-- CLAIM-612, Proposed (demonstrated, thesis), 2 rest on it: Survivor statistics settle while failure is sure [grounds CASE-231; uses TERM-071; complements CLAIM-566] (also: formal-apparatus)
-- CLAIM-615, Proposed (interpretive, thesis), 2 rest on it: Identity is carried by causal transmission [rests_on CLAIM-611, CLAIM-329, CLAIM-593, CLAIM-328, CLAIM-287, CLAIM-280; bears_on QUESTION-118, QUESTION-284] (also: realizability)
 - CLAIM-624, Proposed (interpretive, thesis), 2 rest on it: A second-order duty of answerability [rests_on CLAIM-614, CLAIM-348, CLAIM-523, CLAIM-445, CLAIM-462; bears_on QUESTION-441, QUESTION-041; complements CLAIM-620, CLAIM-619] (also: organizational-normativity)
-- CLAIM-742, Proposed (interpretive, thesis), 2 rest on it: Blame and accountability are not the same [uses TERM-127] (also: organizational-normativity, authenticity)
-- CLAIM-1002, Proposed (interpretive, thesis), 2 rest on it: Perspectives help only if failures independent [rests_on CLAIM-1148, CLAIM-416; complements CLAIM-1038] (also: learning-and-inquiry)
-- CLAIM-1004, Proposed (interpretive, thesis), 2 rest on it: Persisted perspectives as nucleation sites (also: learning-and-inquiry, readiness)
+- CLAIM-655, Proposed (demonstrated, thesis), 2 rest on it: Measured demand can move with no taste changing [bears_on QUESTION-441] (also: organizational-normativity)
+- CLAIM-770, Proposed (demonstrated, thesis), 2 rest on it: Budget tree changes only at barrier crossings [rests_on CLAIM-780; bears_on QUESTION-281] (also: formal-apparatus)
 - CLAIM-1006, Proposed (empirical, thesis), 2 rest on it: Only the actor testifies on the Juggernaut line [grounds CASE-410; bears_on QUESTION-119]
 - CLAIM-1015, Proposed (interpretive, thesis), 2 rest on it: Ecological unity of a self-like organization [grounds CASE-119; uses TERM-162]
 - CLAIM-1026, Proposed (demonstrated, thesis), 2 rest on it: One adopted line cannot settle the defeater [grounds CASE-410; bears_on QUESTION-119] (also: formal-apparatus)
 - CLAIM-1030, Proposed (empirical, thesis), 2 rest on it: Both crossed interventions move relearning [grounds CASE-404] (also: learned-structure)
 - CLAIM-1047, Proposed (empirical, thesis), 2 rest on it: Nationals are not counted as the old Senators [grounds CASE-392; bears_on QUESTION-118; corroborates CLAIM-328]
-- CLAIM-1117, Proposed (interpretive, thesis), 2 rest on it: Legibility cost steers which questions are pursued [rests_on CLAIM-996; uses TERM-064; complements CLAIM-731] (also: dependence-and-domination)
-- CLAIM-1140, Proposed (interpretive, thesis), 2 rest on it: Failing to persuade does not show worthlessness [rests_on CLAIM-996, CLAIM-277; complements CLAIM-406] (also: learning-and-inquiry)
+- CLAIM-1112, Proposed (interpretive, thesis), 2 rest on it: A self can be a continuous mess (also: formal-apparatus)
 - CLAIM-1143, Proposed (demonstrated, counter), 2 rest on it: A witness never certifies the common mode [rests_on CLAIM-1125; complements CLAIM-510; objects_to CLAIM-1146] (also: formal-apparatus)
-- CLAIM-1172, Proposed (interpretive, counter), 2 rest on it: Ecosystems have slow variables too [bears_on QUESTION-521; objects_to CLAIM-1074]
-- CLAIM-1293, Proposed (interpretive, thesis), 2 rest on it: Contracts can form between processes [uses TERM-101; complements CLAIM-283, CLAIM-277] (also: will-organization, organizational-normativity)
-- CLAIM-1436, Proposed (interpretive, thesis), 2 rest on it: Pressure tactics spend the target's peak budget, and flooding spends its total budget [rests_on CLAIM-1249, CLAIM-1405; bears_on QUESTION-070] (also: dependence-and-domination)
+- CLAIM-1168, Proposed (interpretive, thesis), 2 rest on it: Regenerated variables defeat the structural answer [rests_on CLAIM-327, CLAIM-1175, CLAIM-165, CLAIM-1172; bears_on QUESTION-521; objects_to CLAIM-1074]
+- CLAIM-1271, Proposed (interpretive, thesis), 2 rest on it: Agnotology is set by position, not content [rests_on CLAIM-1227; uses TERM-171, TERM-172; complements CLAIM-1286, CLAIM-1214] (also: organizational-normativity)
+- CLAIM-1286, Proposed (interpretive, thesis), 2 rest on it: Perspectives transmit ignorance without falsehood [rests_on CLAIM-1285, CLAIM-523; uses TERM-171; bears_on QUESTION-539; complements CLAIM-614, CLAIM-619, CLAIM-624, CLAIM-657, CLAIM-1140, CLAIM-1271, CLAIM-1214] (also: organizational-normativity)
 - CLAIM-1489, Proposed (interpretive, thesis), 2 rest on it: Any process can signal obstruction, but only some can register pleasantness [rests_on CLAIM-649, CLAIM-651; complements CLAIM-897] (also: organizational-affect, will-organization)
-- CLAIM-165, Proposed (interpretive, counter), 1 rest on it: Entrained dancers are still two subjects [grounds LIT-571; uses TERM-049; objects_to CLAIM-172]
 - CLAIM-174, Proposed (interpretive, thesis), 1 rest on it: Three tests for agency, a fourth for will [rests_on CLAIM-157, CLAIM-154; grounds LIT-911, LIT-909, LIT-398; uses TERM-047, TERM-049, TERM-044, TERM-048; answers QUESTION-032; bears_on QUESTION-228; complements CLAIM-170, CLAIM-356; objects_to CLAIM-168]
 - CLAIM-196, Proposed (interpretive, thesis), 1 rest on it: Roles only respectively available in disjoint contexts cannot conflict [rests_on CLAIM-317; grounds LIT-1001; complements CLAIM-153]
 - CLAIM-271, Proposed (interpretive, thesis), 1 rest on it: Polling can contradict the collective's reasons [rests_on CLAIM-030; grounds THEORY-725, THEORY-131, THEORY-139; bears_on QUESTION-082]
-- CLAIM-286, Proposed (interpretive, thesis), 1 rest on it: Habit to insight as regimes of one organization [bears_on QUESTION-088, QUESTION-090; complements CLAIM-284]
 - CLAIM-415, Proposed (interpretive, thesis), 1 rest on it: Organized by a judgement no collective holds [grounds LIT-939, LIT-1379, LIT-1390, LIT-1857; uses TERM-075; bears_on QUESTION-119]
 - CLAIM-417, Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [uses TERM-084; complements CLAIM-418, CLAIM-430, CLAIM-620]
 - CLAIM-423, Proposed (interpretive, thesis), 1 rest on it: Political timescales are not merely nested [rests_on CLAIM-331; bears_on QUESTION-440; complements CLAIM-445] (also: will-organization)
 - CLAIM-431, Proposed (interpretive, counter), 1 rest on it: Corporate remorse cannot be told from prudence [rests_on CLAIM-418; answers QUESTION-265; objects_to CLAIM-432] (also: organizational-affect)
-- CLAIM-614, Proposed (interpretive, thesis), 1 rest on it: Reproducing non-legibility is a further wrong [rests_on CLAIM-348, CLAIM-523; grounds CASE-110; uses TERM-064, TERM-070; bears_on QUESTION-441; complements CLAIM-445, CLAIM-620] (also: organizational-normativity)
-- CLAIM-651, Proposed (interpretive, thesis), 1 rest on it: Registering absence needs no sentience [grounds CASE-240; bears_on QUESTION-285] (also: record-as-apparatus)
 - CLAIM-652, Proposed (demonstrated, thesis), 1 rest on it: Scoring by present users' reports expands harm [rests_on CLAIM-655; grounds CASE-246; bears_on QUESTION-441; complements CLAIM-662, CLAIM-619] (also: organizational-normativity)
-- CLAIM-655, Proposed (demonstrated, thesis), 1 rest on it: Measured demand can move with no taste changing [bears_on QUESTION-441] (also: organizational-normativity)
 - CLAIM-656, Proposed (interpretive, thesis), 1 rest on it: Attention revenue selects against investigation [rests_on CLAIM-658; grounds CASE-247; bears_on QUESTION-441] (also: organizational-normativity)
 - CLAIM-690, Proposed (interpretive, thesis), 1 rest on it: Control of terms sorts dependence, not magnitude [rests_on CLAIM-428; grounds CASE-264; bears_on QUESTION-461] (also: dependence-and-domination)
 - CLAIM-705, Proposed (demonstrated, thesis), 1 rest on it: Overload caps timely challenges at μ/λ [uses TERM-085; bears_on QUESTION-279; complements CLAIM-462, CLAIM-464, CLAIM-740]
 - CLAIM-710, Proposed (interpretive, thesis), 1 rest on it: Removing friction can remove interruptibility [complements CLAIM-523, CLAIM-462, CLAIM-464]
 - CLAIM-711, Proposed (interpretive, counter), 1 rest on it: Frictionless processes can be interruptible [complements CLAIM-478, CLAIM-730; objects_to CLAIM-710]
 - CLAIM-733, Proposed (interpretive, thesis), 1 rest on it: Blame supplies provenance [rests_on CLAIM-742; uses TERM-127] (also: organizational-normativity, will-organization)
-- CLAIM-770, Proposed (demonstrated, thesis), 1 rest on it: Budget tree changes only at barrier crossings [rests_on CLAIM-780; bears_on QUESTION-281] (also: formal-apparatus)
 - CLAIM-781, Proposed (interpretive, thesis), 1 rest on it: Rate ratios close levels and space the tree [rests_on CLAIM-780, CLAIM-770, CLAIM-478, CLAIM-157, CLAIM-386; grounds THEORY-1558, THEORY-1306, THEORY-1429; bears_on QUESTION-281] (also: realizability, formal-apparatus)
 - CLAIM-788, Proposed (interpretive, thesis), 1 rest on it: First Contact forms a channel, not information [rests_on CLAIM-532, CLAIM-361; grounds THEORY-2147; complements CLAIM-787] (also: will-organization)
 - CLAIM-869, Proposed (demonstrated, thesis), 1 rest on it: Block test misses the Life block [grounds CASE-311; bears_on QUESTION-035, QUESTION-281]
@@ -1631,27 +1721,17 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-889, Proposed (demonstrated, thesis), 1 rest on it: Will-organization beats control on Northstar [grounds CASE-325] (also: will-organization)
 - CLAIM-1038, Proposed (interpretive, thesis), 1 rest on it: Diversity tracks richness via independent routes [rests_on CLAIM-554, CLAIM-463; uses TERM-158; bears_on QUESTION-529; complements CLAIM-1034, CLAIM-1002, CLAIM-1177] (also: realizability)
 - CLAIM-1055, Proposed (interpretive, thesis), 1 rest on it: A self is better modelled as measure-valued [rests_on CLAIM-1112, CLAIM-1186, CLAIM-1167]
-- CLAIM-1112, Proposed (interpretive, thesis), 1 rest on it: A self can be a continuous mess (also: formal-apparatus)
-- CLAIM-1119, Proposed (interpretive, thesis), 1 rest on it: Alternative perspectives are legibility regimes [rests_on CLAIM-996, CLAIM-455; uses TERM-064; complements CLAIM-1148] (also: learning-and-inquiry)
 - CLAIM-1126, Proposed (interpretive, thesis), 1 rest on it: Integration is a variable addressed as the whole's [rests_on CLAIM-327, CLAIM-1168; uses TERM-166; bears_on QUESTION-521]
-- CLAIM-1132, Proposed (interpretive, thesis), 1 rest on it: Possibility is shaped by affordable legibility [rests_on CLAIM-996, CLAIM-1117, CLAIM-1140, CLAIM-1119] (also: realizability)
 - CLAIM-1156, Proposed (interpretive, thesis), 1 rest on it: Same answers, different effects of answering [uses TERM-165; complements CLAIM-1165] (also: learning-and-inquiry)
 - CLAIM-1165, Proposed (interpretive, thesis), 1 rest on it: Collective identity as a slow mode of the game [rests_on CLAIM-615; uses TERM-166; bears_on QUESTION-521; complements CLAIM-1179]
-- CLAIM-1168, Proposed (interpretive, thesis), 1 rest on it: Regenerated variables defeat the structural answer [rests_on CLAIM-327, CLAIM-1175, CLAIM-165, CLAIM-1172; bears_on QUESTION-521; objects_to CLAIM-1074]
 - CLAIM-1169, Proposed (demonstrated, thesis), 1 rest on it: Reversion test separates only in redesigned arm [grounds CASE-405; bears_on QUESTION-265] (also: organizational-affect)
-- CLAIM-1175, Proposed (interpretive, thesis), 1 rest on it: A self's unity is established causally [rests_on CLAIM-284, CLAIM-532, CLAIM-574; uses TERM-088; bears_on QUESTION-259, QUESTION-276]
 - CLAIM-1182, Proposed (demonstrated, thesis), 1 rest on it: Kinship designs cannot split DNA from marks [grounds THEORY-2297, THEORY-2280, THEORY-1618; bears_on QUESTION-297]
 - CLAIM-1196, Proposed (interpretive, supposed), 1 rest on it: A self as a sloppy mess of perspectives [rests_on CLAIM-574; bears_on QUESTION-276]
-- CLAIM-1249, Proposed (interpretive, thesis), 1 rest on it: Manufactured doubt raises the action threshold [rests_on CLAIM-523; uses TERM-171; complements CLAIM-1286, CLAIM-1275] (also: organizational-normativity)
 - CLAIM-1267, Proposed (interpretive, thesis), 1 rest on it: Pathological regimes need no moral duties [uses TERM-060] (also: will-organization, organizational-normativity)
-- CLAIM-1271, Proposed (interpretive, thesis), 1 rest on it: Agnotology is set by position, not content [rests_on CLAIM-1227; uses TERM-171, TERM-172; complements CLAIM-1286, CLAIM-1214] (also: organizational-normativity)
 - CLAIM-1275, Proposed (interpretive, thesis), 1 rest on it: Seed, organization and perspective persist apart [rests_on CLAIM-1218, CLAIM-463, CLAIM-280, CLAIM-329, CLAIM-420; grounds CASE-111, CASE-189; uses TERM-172; bears_on QUESTION-539, QUESTION-439; complements CLAIM-1230] (also: pragmatic-transport, transient-support)
-- CLAIM-1286, Proposed (interpretive, thesis), 1 rest on it: Perspectives transmit ignorance without falsehood [rests_on CLAIM-1285, CLAIM-523; uses TERM-171; bears_on QUESTION-539; complements CLAIM-614, CLAIM-619, CLAIM-624, CLAIM-657, CLAIM-1140, CLAIM-1271, CLAIM-1214] (also: organizational-normativity)
-- CLAIM-1339, Proposed (interpretive, thesis), 1 rest on it: Hyperstition success is not memetic fitness [complements CLAIM-1230] (also: transient-support)
 - CLAIM-1350, Proposed (interpretive, thesis), 1 rest on it: An unconstituted purpose is not an inaccessible one [complements CLAIM-1445] (also: learning-and-inquiry, governing-possibility)
 - CLAIM-1359, Proposed (interpretive, thesis), 1 rest on it: Selection alone can make organizations converge on power (also: rightful-power)
 - CLAIM-1383, Proposed (interpretive, thesis), 1 rest on it: The culture's narratives of machines can be the dyad's attractor [grounds THEORY-2324; answers QUESTION-548] (also: pragmatic-transport)
-- CLAIM-1405, Proposed (interpretive, thesis), 1 rest on it: Who pays the cognitive load of making something legible is an allocation, and an institution steers inquiry by it [rests_on CLAIM-1117, CLAIM-1132, CLAIM-448, CLAIM-1424] (also: learning-and-inquiry)
 - CLAIM-1430, Proposed (interpretive, thesis), 1 rest on it: Revealed demand fails as alignment evidence once shaped [rests_on CLAIM-658; complements CLAIM-954] (also: organizational-normativity)
 - CLAIM-1434, Proposed (interpretive, thesis), 1 rest on it: A sycophantic chatbot withholds the other's eyes that apophany has lost [rests_on CLAIM-1419; bears_on QUESTION-548] (also: pragmatic-transport)
 - CLAIM-1447, Proposed (interpretive, thesis), 1 rest on it: A presented self's coherence is relative to a cover the person partly controls [rests_on CLAIM-317; grounds THEORY-406; complements CLAIM-196]
@@ -2091,39 +2171,39 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-064, Active, 29 rest on it: legibility [complements TERM-055; draws_on THEORY-836, THEORY-840, THEORY-842, THEORY-846, THEORY-1342] (also: self-correction, scholarly-publishing)
-- TERM-060, Active, 25 rest on it: frustration [draws_on THEORY-052, THEORY-232]
-- TERM-085, Active, 16 rest on it: correctability [complements TERM-055]
-- TERM-070, Active, 13 rest on it: organizational closure [complements TERM-088; draws_on THEORY-071, THEORY-072]
-- TERM-049, Active, 10 rest on it: combined form
-- TERM-084, Active, 9 rest on it: descent [complements TERM-071]
-- TERM-044, Active, 8 rest on it: agent (level of description) [draws_on THEORY-801]
+- TERM-060, Active, 113 rest on it: frustration [draws_on THEORY-052, THEORY-232]
+- TERM-064, Active, 113 rest on it: legibility [complements TERM-055; draws_on THEORY-836, THEORY-840, THEORY-842, THEORY-846, THEORY-1342] (also: self-correction, scholarly-publishing)
+- TERM-049, Active, 75 rest on it: combined form
+- TERM-070, Active, 66 rest on it: organizational closure [complements TERM-088; draws_on THEORY-071, THEORY-072]
+- TERM-084, Active, 63 rest on it: descent [complements TERM-071]
+- TERM-085, Active, 43 rest on it: correctability [complements TERM-055]
+- TERM-044, Active, 26 rest on it: agent (level of description) [draws_on THEORY-801]
+- TERM-101, Active, 18 rest on it: grant [refines TERM-103]
+- TERM-093, Active, 14 rest on it: correspondence structure [complements TERM-090; draws_on THEORY-1088]
+- TERM-071, Active, 13 rest on it: persistence [complements TERM-074, TERM-084, TERM-088; draws_on THEORY-134, THEORY-418, THEORY-465] (also: organization-of-perspective)
+- TERM-088, Active, 13 rest on it: individuation [complements TERM-070, TERM-071, TERM-074; draws_on THEORY-1276, THEORY-1288]
+- TERM-103, Active, 10 rest on it: conferral
+- TERM-055, Active, 8 rest on it: operational availability [complements TERM-064, TERM-085]
 - TERM-074, Active, 8 rest on it: organization [complements TERM-071, TERM-086, TERM-088] (also: organizational-normativity)
-- TERM-088, Active, 8 rest on it: individuation [complements TERM-070, TERM-071, TERM-074; draws_on THEORY-1276, THEORY-1288]
-- TERM-101, Active, 8 rest on it: grant [refines TERM-103]
-- TERM-103, Active, 7 rest on it: conferral
+- TERM-090, Active, 8 rest on it: effective boundary constraint [complements TERM-093; draws_on THEORY-1090]
+- TERM-048, Active, 6 rest on it: willed agent
 - TERM-051, Active, 5 rest on it: drive profile [draws_on THEORY-069, THEORY-133, THEORY-138]
-- TERM-055, Active, 5 rest on it: operational availability [complements TERM-064, TERM-085]
-- TERM-048, Active, 4 rest on it: willed agent
-- TERM-071, Active, 4 rest on it: persistence [complements TERM-074, TERM-084, TERM-088; draws_on THEORY-134, THEORY-418, THEORY-465] (also: organization-of-perspective)
+- TERM-047, Active, 4 rest on it: jurisdiction
+- TERM-165, Active, 4 rest on it: dispositional address (also: formal-apparatus)
 - TERM-075, Active, 3 rest on it: attributed self
-- TERM-093, Active, 3 rest on it: correspondence structure [complements TERM-090; draws_on THEORY-1088]
-- TERM-165, Active, 3 rest on it: dispositional address (also: formal-apparatus)
-- TERM-047, Active, 2 rest on it: jurisdiction
 - TERM-054, Active, 2 rest on it: canvas temperature [draws_on THEORY-214]
-- TERM-090, Active, 2 rest on it: effective boundary constraint [complements TERM-093; draws_on THEORY-1090]
-- TERM-127, Proposed, 10 rest on it: responsibility [draws_on THEORY-147, THEORY-207, THEORY-1915] (also: organizational-normativity)
-- TERM-172, Proposed, 9 rest on it: meme (also: pragmatic-transport)
-- TERM-166, Proposed, 8 rest on it: pseudo-self [complements TERM-161]
-- TERM-083, Proposed, 7 rest on it: moral standing [complements TERM-081; draws_on THEORY-449, THEORY-554, THEORY-699]
+- TERM-172, Proposed, 23 rest on it: meme (also: pragmatic-transport)
+- TERM-127, Proposed, 16 rest on it: responsibility [draws_on THEORY-147, THEORY-207, THEORY-1915] (also: organizational-normativity)
+- TERM-083, Proposed, 11 rest on it: moral standing [complements TERM-081; draws_on THEORY-449, THEORY-554, THEORY-699]
+- TERM-166, Proposed, 10 rest on it: pseudo-self [complements TERM-161]
+- TERM-171, Proposed, 10 rest on it: agnotological character [complements TERM-172] (also: organizational-normativity)
 - TERM-158, Proposed, 7 rest on it: richness (also: realizability)
-- TERM-171, Proposed, 4 rest on it: agnotological character [complements TERM-172] (also: organizational-normativity)
+- TERM-066, Proposed, 5 rest on it: interpretive capture [draws_on THEORY-833, THEORY-836, THEORY-837, THEORY-851, THEORY-859, THEORY-860]
 - TERM-200, Proposed, 4 rest on it: curation (consumption that redistributes further consumption) (also: organizational-affect)
-- TERM-066, Proposed, 2 rest on it: interpretive capture [draws_on THEORY-833, THEORY-836, THEORY-837, THEORY-851, THEORY-859, THEORY-860]
+- TERM-162, Proposed, 3 rest on it: harmonious integration (also: dependence-and-domination)
 - TERM-147, Proposed, 2 rest on it: independent scoring (also: pragmatic-transport)
 - TERM-157, Proposed, 2 rest on it: epistemic ecological intelligence (also: learning-and-inquiry)
 - TERM-161, Proposed, 2 rest on it: singularity [complements TERM-166]
-- TERM-162, Proposed, 2 rest on it: harmonious integration (also: dependence-and-domination)
 - TERM-202, Proposed, 2 rest on it: quality assurance (filtering what is made available) (also: scholarly-publishing)
 - TERM-086, Proposed, 1 rest on it: organizational achievement [complements TERM-074; draws_on THEORY-1280]
 - TERM-125, Proposed, 1 rest on it: independent execution gate
@@ -2144,70 +2224,70 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CASE
 
-- CASE-189, Active, 10 rest on it: Two constructions of a maintained organization [illustrates CLAIM-463, CLAIM-456; draws_on THEORY-1250, THEORY-1273, THEORY-1264, THEORY-1266, THEORY-1290, THEORY-1289, THEORY-134, THEORY-1265]
-- CASE-111, Active, 6 rest on it: A fold in boundary maintenance [draws_on THEORY-136, THEORY-214]
-- CASE-115, Active, 6 rest on it: Two quadratic demands on one parameter [illustrates CLAIM-347, CLAIM-357]
-- CASE-405, Active, 6 rest on it: Corporate sanctions that ended [bears_on QUESTION-265; draws_on THEORY-2304] (also: organizational-affect)
-- CASE-079, Active, 5 rest on it: r/place [illustrates CLAIM-285; draws_on THEORY-224]
-- CASE-094, Active, 5 rest on it: The LEGO bin [illustrates CLAIM-296, CLAIM-307, CLAIM-310]
-- CASE-099, Active, 5 rest on it: Coupled model linearized at its symmetric state [bears_on QUESTION-124]
-- CASE-415, Active, 5 rest on it: Four governance architectures, federated [bears_on QUESTION-090, QUESTION-087, QUESTION-089; illustrates CLAIM-359, CLAIM-342]
-- CASE-116, Active, 4 rest on it: Slow register, regeneration, archive [bears_on QUESTION-440; illustrates CLAIM-287, CLAIM-329] (also: will-organization)
-- CASE-119, Active, 4 rest on it: Three coordinate demands and a composite policy [illustrates CLAIM-347; draws_on THEORY-598]
-- CASE-151, Active, 4 rest on it: Wells Fargo's Community Bank, 2002–2016 [illustrates CLAIM-1430] (also: organizational-affect)
+- CASE-111, Active, 93 rest on it: A fold in boundary maintenance [draws_on THEORY-136, THEORY-214]
+- CASE-110, Active, 53 rest on it: Two members, one total
+- CASE-102, Active, 44 rest on it: A college program's lasting strength or weakness
+- CASE-098, Active, 40 rest on it: A rivalry that outlives its carriers [bears_on QUESTION-116, QUESTION-298; illustrates CLAIM-327; draws_on THEORY-1113, THEORY-1584]
+- CASE-099, Active, 38 rest on it: Coupled model linearized at its symmetric state [bears_on QUESTION-124]
+- CASE-115, Active, 36 rest on it: Two quadratic demands on one parameter [illustrates CLAIM-347, CLAIM-357]
+- CASE-116, Active, 34 rest on it: Slow register, regeneration, archive [bears_on QUESTION-440; illustrates CLAIM-287, CLAIM-329] (also: will-organization)
+- CASE-182, Active, 33 rest on it: Two operators under one grant rule
+- CASE-189, Active, 29 rest on it: Two constructions of a maintained organization [illustrates CLAIM-463, CLAIM-456; draws_on THEORY-1250, THEORY-1273, THEORY-1264, THEORY-1266, THEORY-1290, THEORY-1289, THEORY-134, THEORY-1265]
+- CASE-172, Active, 26 rest on it: US federal science cuts, 2025–2026 [illustrates CLAIM-421, CLAIM-060, CLAIM-463; draws_on THEORY-136, THEORY-151]
+- CASE-079, Active, 18 rest on it: r/place [illustrates CLAIM-285; draws_on THEORY-224]
+- CASE-105, Active, 18 rest on it: The Washington Senators and their successors
+- CASE-106, Active, 17 rest on it: Linearization with score-conferred authority
+- CASE-103, Active, 13 rest on it: A fanbase's reputation outlasting its behaviour [draws_on THEORY-137]
+- CASE-151, Active, 12 rest on it: Wells Fargo's Community Bank, 2002–2016 [illustrates CLAIM-1430] (also: organizational-affect)
+- CASE-138, Active, 11 rest on it: Challenger to Columbia [bears_on QUESTION-264; illustrates CLAIM-403] (also: will-organization, organization-of-perspective, self-correction)
+- CASE-175, Active, 11 rest on it: CECOT removals, 2025 [bears_on QUESTION-279; illustrates CLAIM-418, CLAIM-405]
+- CASE-006, Active, 10 rest on it: Open Horizon [illustrates CLAIM-030]
+- CASE-118, Active, 9 rest on it: Two competing components with overlap ρ [draws_on THEORY-004, THEORY-2287]
+- CASE-154, Active, 9 rest on it: One representation, two tasks, one observer [illustrates CLAIM-448]
+- CASE-170, Active, 9 rest on it: The East Wing of the White House, 2025–2026 [bears_on QUESTION-279]
+- CASE-176, Active, 9 rest on it: The US Institute of Peace, 2025–2026 [illustrates CLAIM-328, CLAIM-410, CLAIM-405, CLAIM-463]
+- CASE-119, Active, 8 rest on it: Three coordinate demands and a composite policy [illustrates CLAIM-347; draws_on THEORY-598]
+- CASE-124, Active, 8 rest on it: Legibility lean as a third model state [illustrates CLAIM-400; draws_on THEORY-846, THEORY-142]
+- CASE-405, Active, 7 rest on it: Corporate sanctions that ended [bears_on QUESTION-265; draws_on THEORY-2304] (also: organizational-affect)
+- CASE-094, Active, 6 rest on it: The LEGO bin [illustrates CLAIM-296, CLAIM-307, CLAIM-310]
+- CASE-363, Active, 6 rest on it: Meaning–influence model in mean field [bears_on QUESTION-117, QUESTION-100; draws_on THEORY-1161]
+- CASE-390, Active, 6 rest on it: Sensor network with drifting correspondences [bears_on QUESTION-285, QUESTION-282; illustrates CLAIM-342; draws_on THEORY-1077, THEORY-1088]
+- CASE-396, Active, 6 rest on it: Inquiry under five governance regimes [bears_on QUESTION-456, QUESTION-279; illustrates CLAIM-662] (also: organizational-normativity)
+- CASE-415, Active, 6 rest on it: Four governance architectures, federated [bears_on QUESTION-090, QUESTION-087, QUESTION-089; illustrates CLAIM-359, CLAIM-342]
+- CASE-130, Active, 5 rest on it: Gracie jiu-jitsu against luta livre [illustrates CLAIM-417]
+- CASE-420, Active, 5 rest on it: Role-indexed vs scalar grants [bears_on QUESTION-089, QUESTION-090, QUESTION-100]
+- CASE-150, Active, 4 rest on it: Economic and political alignment
 - CASE-161, Active, 4 rest on it: Reciprocal, reset and feedback-only rules [bears_on QUESTION-361]
-- CASE-420, Active, 4 rest on it: Role-indexed vs scalar grants [bears_on QUESTION-089, QUESTION-090, QUESTION-100]
-- CASE-098, Active, 3 rest on it: A rivalry that outlives its carriers [bears_on QUESTION-116, QUESTION-298; illustrates CLAIM-327; draws_on THEORY-1113, THEORY-1584]
-- CASE-102, Active, 3 rest on it: A college program's lasting strength or weakness
-- CASE-110, Active, 3 rest on it: Two members, one total
-- CASE-118, Active, 3 rest on it: Two competing components with overlap ρ [draws_on THEORY-004, THEORY-2287]
-- CASE-124, Active, 3 rest on it: Legibility lean as a third model state [illustrates CLAIM-400; draws_on THEORY-846, THEORY-142]
-- CASE-138, Active, 3 rest on it: Challenger to Columbia [bears_on QUESTION-264; illustrates CLAIM-403] (also: will-organization, organization-of-perspective, self-correction)
+- CASE-401, Active, 4 rest on it: Evaluator and evaluated party, coupled [bears_on QUESTION-100]
+- CASE-139, Active, 3 rest on it: Chinese martial arts and the Cultural Revolution [bears_on QUESTION-257; illustrates CLAIM-417]
 - CASE-155, Active, 3 rest on it: Authority as a replicator population [illustrates CLAIM-444, CLAIM-443; draws_on THEORY-899, THEORY-938, THEORY-932, THEORY-928, THEORY-952, THEORY-068, THEORY-951]
 - CASE-162, Active, 3 rest on it: Capture and selectively admitted evidence [illustrates CLAIM-297, CLAIM-277]
-- CASE-175, Active, 3 rest on it: CECOT removals, 2025 [bears_on QUESTION-279; illustrates CLAIM-418, CLAIM-405]
+- CASE-179, Active, 3 rest on it: Coupling, correspondence maps and revision [bears_on QUESTION-319; illustrates CLAIM-474, CLAIM-471; draws_on THEORY-1088, THEORY-1090]
 - CASE-326, Active, 3 rest on it: One cost model for stored work [bears_on QUESTION-095, QUESTION-114; illustrates CLAIM-891, CLAIM-892; draws_on THEORY-351, THEORY-348] (also: nucleating-argument, realizability)
-- CASE-390, Active, 3 rest on it: Sensor network with drifting correspondences [bears_on QUESTION-285, QUESTION-282; illustrates CLAIM-342; draws_on THEORY-1077, THEORY-1088]
-- CASE-396, Active, 3 rest on it: Inquiry under five governance regimes [bears_on QUESTION-456, QUESTION-279; illustrates CLAIM-662] (also: organizational-normativity)
-- CASE-401, Active, 3 rest on it: Evaluator and evaluated party, coupled [bears_on QUESTION-100]
 - CASE-421, Active, 3 rest on it: Sensor-channel ladder and a learning forager [bears_on QUESTION-285; illustrates CLAIM-651; draws_on THEORY-220, THEORY-1646] (also: organizational-normativity, record-as-apparatus)
 - CASE-047, Active, 2 rest on it: Gut microbes and the host's hunger and mood [illustrates CLAIM-166]
 - CASE-085, Active, 2 rest on it: The medication in the ambulance [bears_on QUESTION-097; illustrates CLAIM-296]
-- CASE-103, Active, 2 rest on it: A fanbase's reputation outlasting its behaviour [draws_on THEORY-137]
+- CASE-101, Active, 2 rest on it: Three populations, same turnover [draws_on THEORY-257, THEORY-222, THEORY-424]
 - CASE-104, Active, 2 rest on it: A fanbase said to hate its owner or GM [bears_on QUESTION-119; draws_on THEORY-126, THEORY-127]
-- CASE-105, Active, 2 rest on it: The Washington Senators and their successors
 - CASE-107, Active, 2 rest on it: Locked-in syndrome [draws_on THEORY-090, THEORY-298, THEORY-500] (also: evidence-for-experience)
 - CASE-120, Active, 2 rest on it: Six uniformly coupled units [bears_on QUESTION-218; illustrates CLAIM-388; draws_on THEORY-733]
 - CASE-123, Active, 2 rest on it: The regulator and two accounts [illustrates CLAIM-404, CLAIM-330, CLAIM-340; draws_on THEORY-851, THEORY-850, THEORY-837]
 - CASE-141, Active, 2 rest on it: The label that confirms itself [illustrates CLAIM-415]
 - CASE-142, Active, 2 rest on it: The label confirmed by resistance [illustrates CLAIM-415]
 - CASE-146, Active, 2 rest on it: Two friendships across a group line [bears_on QUESTION-262; draws_on THEORY-044]
-- CASE-170, Active, 2 rest on it: The East Wing of the White House, 2025–2026 [bears_on QUESTION-279]
-- CASE-176, Active, 2 rest on it: The US Institute of Peace, 2025–2026 [illustrates CLAIM-328, CLAIM-410, CLAIM-405, CLAIM-463]
+- CASE-325, Active, 2 rest on it: Northstar as a will-organization, simulated (also: will-organization)
 - CASE-333, Active, 2 rest on it: Eight coupled oscillators with displaced drive [bears_on QUESTION-063, QUESTION-035, QUESTION-319, QUESTION-282, QUESTION-283; illustrates CLAIM-474, CLAIM-471, CLAIM-616; draws_on THEORY-1088, THEORY-1090]
 - CASE-362, Active, 2 rest on it: Shared perspective in five trained populations [bears_on QUESTION-260, QUESTION-276; draws_on THEORY-1800]
-- CASE-363, Active, 2 rest on it: Meaning–influence model in mean field [bears_on QUESTION-117, QUESTION-100; draws_on THEORY-1161]
-- CASE-006, Active, 1 rest on it: Open Horizon [illustrates CLAIM-030]
 - CASE-046, Active, 1 rest on it: A partner-dancing couple
 - CASE-081, Active, 1 rest on it: Self-maintenance learned for a designer's reward [draws_on THEORY-071]
 - CASE-100, Active, 1 rest on it: The "I'm the Juggernaut, bitch!" fan redub
-- CASE-101, Active, 1 rest on it: Three populations, same turnover [draws_on THEORY-257, THEORY-222, THEORY-424]
-- CASE-106, Active, 1 rest on it: Linearization with score-conferred authority
-- CASE-130, Active, 1 rest on it: Gracie jiu-jitsu against luta livre [illustrates CLAIM-417]
-- CASE-139, Active, 1 rest on it: Chinese martial arts and the Cultural Revolution [bears_on QUESTION-257; illustrates CLAIM-417]
 - CASE-143, Active, 1 rest on it: Franklin's borrowed book [illustrates CLAIM-275]
 - CASE-147, Active, 1 rest on it: Conversation against argument in canvassing [bears_on QUESTION-262]
-- CASE-150, Active, 1 rest on it: Economic and political alignment
-- CASE-154, Active, 1 rest on it: One representation, two tasks, one observer [illustrates CLAIM-448]
 - CASE-158, Active, 1 rest on it: Audited governance against a router [draws_on THEORY-937, THEORY-927, THEORY-958, THEORY-955]
 - CASE-159, Active, 1 rest on it: Authority geometry and response geometry [illustrates CLAIM-444; draws_on THEORY-954, THEORY-956, THEORY-962]
 - CASE-160, Active, 1 rest on it: Interacting accumulators on an influence network [draws_on THEORY-733, THEORY-068, THEORY-321, THEORY-960]
-- CASE-172, Active, 1 rest on it: US federal science cuts, 2025–2026 [illustrates CLAIM-421, CLAIM-060, CLAIM-463; draws_on THEORY-136, THEORY-151]
-- CASE-179, Active, 1 rest on it: Coupling, correspondence maps and revision [bears_on QUESTION-319; illustrates CLAIM-474, CLAIM-471; draws_on THEORY-1088, THEORY-1090]
-- CASE-182, Active, 1 rest on it: Two operators under one grant rule
 - CASE-186, Active, 1 rest on it: Diagnostic machinery under regime reversal [illustrates CLAIM-342; draws_on THEORY-1750, THEORY-1755, THEORY-1766]
 - CASE-190, Active, 1 rest on it: Kinetic self-maintaining reconstruction [bears_on QUESTION-361; draws_on THEORY-134, THEORY-1267, THEORY-1290]
-- CASE-325, Active, 1 rest on it: Northstar as a will-organization, simulated (also: will-organization)
 - CASE-332, Active, 1 rest on it: Maintained inquiry under lesioned operations [bears_on QUESTION-086, QUESTION-285, QUESTION-271, QUESTION-279]
 - CASE-346, Active, 1 rest on it: The self-protecting sentry, run [bears_on QUESTION-131; illustrates CLAIM-443, CLAIM-445] (also: will-organization)
 - CASE-375, Active, 1 rest on it: Informative-across-buffer variable vs block [bears_on QUESTION-065; illustrates CLAIM-970]
@@ -2243,31 +2323,32 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-276, Active, 0 rest on it: Third-country removals, 2025–2026 [bears_on QUESTION-279; illustrates CLAIM-464]
 - CASE-278, Active, 0 rest on it: East Potomac Golf Links tree cutting, 2026 [bears_on QUESTION-279; illustrates CLAIM-464, CLAIM-462]
 - CASE-397, Active, 0 rest on it: Unnamed demand in the matched-performance model [bears_on QUESTION-523; illustrates CLAIM-361] (also: organizational-normativity, readiness)
+- CASE-357, Proposed, 10 rest on it: Trigger residue after suppressive fine-tuning [bears_on QUESTION-271; draws_on THEORY-1900, THEORY-1902] (also: learned-structure, realizability)
+- CASE-231, Proposed, 9 rest on it: Two viable regimes with an absorbing failure [illustrates CLAIM-612] (also: formal-apparatus)
+- CASE-240, Proposed, 9 rest on it: The debugger's test with test smoke [bears_on QUESTION-285] (also: record-as-apparatus, formal-apparatus)
 - CASE-365, Proposed, 6 rest on it: Nuclei that make their own teachers [bears_on QUESTION-399, QUESTION-361; illustrates CLAIM-597, CLAIM-604, CLAIM-516] (also: transient-support)
-- CASE-240, Proposed, 4 rest on it: The debugger's test with test smoke [bears_on QUESTION-285] (also: record-as-apparatus, formal-apparatus)
+- CASE-404, Proposed, 5 rest on it: Crossed intervention on a small network [illustrates CLAIM-1030; draws_on THEORY-253] (also: learned-structure)
+- CASE-247, Proposed, 4 rest on it: The newsroom that defunds investigations [bears_on QUESTION-441; illustrates CLAIM-342, CLAIM-463, CLAIM-656] (also: organizational-normativity)
+- CASE-264, Proposed, 4 rest on it: Two workshops: withdrawal versus discretion [bears_on QUESTION-461] (also: dependence-and-domination)
 - CASE-292, Proposed, 4 rest on it: Uber automated-vehicle crash, Tempe 2018 [bears_on QUESTION-476] (also: organizational-normativity, rightful-power)
+- CASE-410, Proposed, 4 rest on it: The Juggernaut line's route to the reshoot [bears_on QUESTION-119]
 - CASE-411, Proposed, 4 rest on it: Eleven open-source successions [bears_on QUESTION-118; illustrates CLAIM-328]
 - CASE-223, Proposed, 3 rest on it: Contested and accepted open-source successions [illustrates CLAIM-328, CLAIM-617]
 - CASE-243, Proposed, 3 rest on it: Smoke detector in an empty building [bears_on QUESTION-285] (also: pragmatic-transport, record-as-apparatus, organizational-normativity)
 - CASE-244, Proposed, 3 rest on it: Toxoplasma gondii and ant-manipulating fungi [bears_on QUESTION-455, QUESTION-033; illustrates CLAIM-404] (also: will-organization)
-- CASE-247, Proposed, 3 rest on it: The newsroom that defunds investigations [bears_on QUESTION-441; illustrates CLAIM-342, CLAIM-463, CLAIM-656] (also: organizational-normativity)
+- CASE-246, Proposed, 3 rest on it: Exit-driven drift toy [bears_on QUESTION-441; illustrates CLAIM-655] (also: organizational-normativity)
 - CASE-259, Proposed, 3 rest on it: The eater in Conway's Game of Life [bears_on QUESTION-281]
 - CASE-260, Proposed, 3 rest on it: The block in Conway's Game of Life [bears_on QUESTION-281]
-- CASE-264, Proposed, 3 rest on it: Two workshops: withdrawal versus discretion [bears_on QUESTION-461] (also: dependence-and-domination)
 - CASE-311, Proposed, 3 rest on it: Block and eater against individuation criteria [bears_on QUESTION-281, QUESTION-035]
+- CASE-392, Proposed, 3 rest on it: The 2005 Washington Nationals' lineage [bears_on QUESTION-118; illustrates CLAIM-328]
 - CASE-163, Proposed, 2 rest on it: Identifying rule maintenance from probes
-- CASE-231, Proposed, 2 rest on it: Two viable regimes with an absorbing failure [illustrates CLAIM-612] (also: formal-apparatus)
-- CASE-246, Proposed, 2 rest on it: Exit-driven drift toy [bears_on QUESTION-441; illustrates CLAIM-655] (also: organizational-normativity)
 - CASE-266, Proposed, 2 rest on it: Equal charge, different tokens [illustrates CLAIM-593; draws_on THEORY-1507, THEORY-1869]
 - CASE-322, Proposed, 2 rest on it: Recoverable-specialists theorem checked [bears_on QUESTION-132, QUESTION-135; illustrates CLAIM-885, CLAIM-886]
 - CASE-330, Proposed, 2 rest on it: Fed rate decisions as two perspectives [illustrates CLAIM-897] (also: organizational-affect)
 - CASE-341, Proposed, 2 rest on it: Identical operators under four influence rules [bears_on QUESTION-132, QUESTION-134, QUESTION-083, QUESTION-135, QUESTION-133; draws_on THEORY-134]
-- CASE-357, Proposed, 2 rest on it: Trigger residue after suppressive fine-tuning [bears_on QUESTION-271; draws_on THEORY-1900, THEORY-1902] (also: learned-structure, realizability)
 - CASE-367, Proposed, 2 rest on it: Simulated engagement laboratory [bears_on QUESTION-276; draws_on THEORY-2054] (also: formal-apparatus)
 - CASE-380, Proposed, 2 rest on it: Executive, reviewer and enforcer arrangements [bears_on QUESTION-278, QUESTION-279; illustrates CLAIM-462] (also: dependence-and-domination)
 - CASE-384, Proposed, 2 rest on it: Planner, value learner and demons in mazes [bears_on QUESTION-362; illustrates CLAIM-514, CLAIM-519, CLAIM-513]
-- CASE-404, Proposed, 2 rest on it: Crossed intervention on a small network [illustrates CLAIM-1030; draws_on THEORY-253] (also: learned-structure)
-- CASE-410, Proposed, 2 rest on it: The Juggernaut line's route to the reshoot [bears_on QUESTION-119]
 - CASE-414, Proposed, 2 rest on it: Weak generator paired with a verifier [draws_on THEORY-1894] (also: learned-structure)
 - CASE-427, Proposed, 2 rest on it: Priority inversion on one processor [illustrates CLAIM-1293, CLAIM-1267, CLAIM-283, CLAIM-357] (also: will-organization)
 - CASE-166, Proposed, 1 rest on it: Northstar as a multilevel simulation [illustrates CLAIM-418; draws_on THEORY-142]
@@ -2298,7 +2379,6 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-354, Proposed, 1 rest on it: Walls in Z2-symmetric lattices [bears_on QUESTION-491; draws_on THEORY-2003, THEORY-2028, THEORY-702, THEORY-1002] (also: learned-structure)
 - CASE-369, Proposed, 1 rest on it: Self-consistent factorizations, enumerated [bears_on QUESTION-032, QUESTION-035; illustrates CLAIM-174, CLAIM-170] (also: formal-apparatus)
 - CASE-381, Proposed, 1 rest on it: Block aggregates in nearly decomposable VAR [bears_on QUESTION-221; illustrates CLAIM-980] (also: formal-apparatus)
-- CASE-392, Proposed, 1 rest on it: The 2005 Washington Nationals' lineage [bears_on QUESTION-118; illustrates CLAIM-328]
 - CASE-419, Proposed, 1 rest on it: Smart touch-scroll interface [bears_on QUESTION-504; illustrates CLAIM-788, CLAIM-535; draws_on THEORY-2147] (also: will-organization)
 - CASE-429, Proposed, 1 rest on it: Facebook's meaningful-interactions ranking, 2018 [illustrates CLAIM-1430] (also: organizational-normativity)
 - CASE-007, Superseded, 0 rest on it: CoreWeave's climate-concerned workforce

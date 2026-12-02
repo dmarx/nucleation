@@ -20,13 +20,13 @@ Most relied on first; the line's roots are usually at the top.
 
 ## Load-bearing members
 
-Members on which three or more entries rest.
+Members on which three or more entries rest, counted through the chain as luria's pending report counts.
 
-- TERM-064 (29), Active: legibility
-- CLAIM-523 (12), Active, interpretive: Discrepancy to action needs three achievements
-- CLAIM-535 (9), Active, demonstrated: Policy needs one action per observation class
+- TERM-064 (113), Active: legibility
+- CLAIM-523 (24), Active, interpretive: Discrepancy to action needs three achievements
+- CLAIM-535 (18), Active, demonstrated: Policy needs one action per observation class
+- CASE-138 (11), Active: Challenger to Columbia
 - CLAIM-1559 (4), Proposed, interpretive: Affective consequences of speaking can change what a whole knows with no member changing a belief
-- CASE-138 (3), Active: Challenger to Columbia
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -89,8 +89,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-523, Active (interpretive, thesis), 12 rest on it: Discrepancy to action needs three achievements [uses TERM-064; complements CLAIM-535] (also: will-organization, distributed-agency, scholarly-publishing)
-- CLAIM-535, Active (demonstrated, thesis), 9 rest on it: Policy needs one action per observation class [grounds THEORY-1096; uses TERM-064; complements CLAIM-523] (also: will-organization, formal-apparatus, distributed-agency, learning-and-inquiry)
+- CLAIM-523, Active (interpretive, thesis), 24 rest on it: Discrepancy to action needs three achievements [uses TERM-064; complements CLAIM-535] (also: will-organization, distributed-agency, scholarly-publishing)
+- CLAIM-535, Active (demonstrated, thesis), 18 rest on it: Policy needs one action per observation class [grounds THEORY-1096; uses TERM-064; complements CLAIM-523] (also: will-organization, formal-apparatus, distributed-agency, learning-and-inquiry)
 - CLAIM-403, Active (interpretive, thesis), 1 rest on it: Five separable stages of epistemic inclusion [grounds THEORY-327] (also: distributed-agency)
 - CLAIM-466, Active (demonstrated, thesis), 0 rest on it: Selection and self-scoring lock-in need two cures (also: distributed-agency)
 - CLAIM-1559, Proposed (interpretive, thesis), 4 rest on it: Affective consequences of speaking can change what a whole knows with no member changing a belief [grounds THEORY-146, THEORY-242, THEORY-1808, LIT-3348, LIT-3342, LIT-3331] (also: organizational-affect, distributed-agency)
@@ -111,12 +111,12 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### TERM
 
-- TERM-064, Active, 29 rest on it: legibility [draws_on THEORY-836, THEORY-840, THEORY-842, THEORY-846, THEORY-1342] (also: distributed-agency, scholarly-publishing)
+- TERM-064, Active, 113 rest on it: legibility [draws_on THEORY-836, THEORY-840, THEORY-842, THEORY-846, THEORY-1342] (also: distributed-agency, scholarly-publishing)
 - TERM-206, Proposed, 0 rest on it: contestable fluency (also: dependence-and-domination, will-organization)
 
 ### CASE
 
-- CASE-138, Active, 3 rest on it: Challenger to Columbia [illustrates CLAIM-403] (also: will-organization, distributed-agency, organization-of-perspective)
+- CASE-138, Active, 11 rest on it: Challenger to Columbia [illustrates CLAIM-403] (also: will-organization, distributed-agency, organization-of-perspective)
 - CASE-132, Active, 0 rest on it: One complaint, two taxonomies [illustrates CLAIM-403] (also: distributed-agency)
 - CASE-431, Proposed, 1 rest on it: Volkswagen's emissions defeat device (also: organizational-normativity)
 - CASE-437, Proposed, 1 rest on it: A recursive voice model with learned risk and impact [illustrates CLAIM-1549] (also: formal-apparatus)
