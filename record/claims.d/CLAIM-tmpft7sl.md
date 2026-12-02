@@ -43,8 +43,8 @@ summary: >-
   A50 §§3.3.1–3.3.2 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), its Proposition 3.1 and
   the normal form that follows it: an elementary, checked derivation of
-  what CLAIM-478 asserts qualitatively, at finite rates and without
-  LIT-1638 (unread) or the flagged proof in LIT-1292. The run (python3 -I,
+  what [CLAIM-478](CLAIM-478.md) asserts qualitatively, at finite rates and without
+  [LIT-1638](../literature.d/LIT-1638.md) (unread) or the flagged proof in [LIT-1292](../literature.d/LIT-1292.md). The run (python3 -I,
   with a control that does not couple to the relation) is the
   assistant's. The wording is A's (ChatGPT, at A50 of the exchange
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
@@ -180,22 +180,22 @@ for mu in (-1.0, -0.1, -0.01, 0.01, 0.1, 1.0):
 
 ## Where it sits
 
-- **CLAIM-478** (Proposed) asserts both halves qualitatively and grounds
-  the first on Tikhonov and Fenichel (LIT-1638, unread) and on Bousquet et
-  al. (LIT-1292). This entry gives each half a held, checked witness at
+- **[CLAIM-478](CLAIM-478.md)** (Proposed) asserts both halves qualitatively and grounds
+  the first on Tikhonov and Fenichel ([LIT-1638](../literature.d/LIT-1638.md), unread) and on Bousquet et
+  al. ([LIT-1292](../literature.d/LIT-1292.md)). This entry gives each half a held, checked witness at
   finite rates. It does not give the claim's interpretation, that these
   results are a way structure is made; it gives that interpretation its
-  mathematics. The relation is `corroborates`: whether CLAIM-478 should
+  mathematics. The relation is `corroborates`: whether [CLAIM-478](CLAIM-478.md) should
   instead rest on this entry is the owner's call (the dated note of
-  2026-12-02 on CLAIM-478 proposes it).
+  2026-12-02 on [CLAIM-478](CLAIM-478.md) proposes it).
 - **The coupling condition.** The bound needs x to relax toward a relation
   h(y) that the slow variable moves. That is the wording A20 §2 of the
-  exchange "Propose Executive Summaries" proposed adding to CLAIM-478 ("where coupled dynamics
+  exchange "Propose Executive Summaries" proposed adding to [CLAIM-478](CLAIM-478.md) ("where coupled dynamics
   settle into an attracting relation"), and the control shows why.
-- **CLAIM-1088** (Proposed), phase mixing closing a law with no rate
+- **[CLAIM-1088](CLAIM-1088.md)** (Proposed), phase mixing closing a law with no rate
   difference, is untouched: this entry shows rate differences can suffice,
   not that they are needed.
-- **CLAIM-331** says slowness marks a level; the normal form shows a slow
+- **[CLAIM-331](CLAIM-331.md)** says slowness marks a level; the normal form shows a slow
   mode made by a change of the dynamics' organization rather than given.
 
 ## What it does not say
@@ -204,7 +204,7 @@ for mu in (-1.0, -0.1, -0.01, 0.01, 0.1, 1.0):
   establish small accumulated trajectory error." The slow trajectory of
   the reduced model can drift from the true one over a long horizon; a
   uniform bound needs further conditions (contraction of the slow
-  dynamics, as in LIT-1292).
+  dynamics, as in [LIT-1292](../literature.d/LIT-1292.md)).
 - **Not that every rate difference makes a constraint.** A: "The result
   does not establish that every rate difference produces an effective
   constraint. The existence, stability and regularity of the relevant
@@ -214,4 +214,4 @@ for mu in (-1.0, -0.1, -0.01, 0.01, 0.1, 1.0):
   independently discovered". So it is here.
 - **Not that slowing near a transition makes new organization.** The
   normal form shows a slow mode appears; whether it comes to constrain
-  the faster variables is CLAIM-478's further claim (its defeater (b)).
+  the faster variables is [CLAIM-478](CLAIM-478.md)'s further claim (its defeater (b)).

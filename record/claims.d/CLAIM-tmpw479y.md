@@ -42,10 +42,10 @@ uses:
 summary: >-
   A54 §5.11.2, §5.17.4 and §5.23.1, in the exchange "Branch · Branch ·
   Propose Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01). It
-  joins TERM-124's domination, a capacity "used or not", to CLAIM-741's
+  joins [TERM-124](../terms.d/TERM-124.md)'s domination, a capacity "used or not", to [CLAIM-741](CLAIM-741.md)'s
   second separation, and draws the observational consequence for assessing
   a service: ordinary satisfaction cannot certify that the relationship
-  stays governable. CLAIM-741's body says of rights that histories "can
+  stays governable. [CLAIM-741](CLAIM-741.md)'s body says of rights that histories "can
   refute respect but cannot certify it"; this says it of domination and
   names what can; the second of the two routes it names, evidence of the
   constraints on the controller, is the assistant's addition. The wording
@@ -53,7 +53,7 @@ summary: >-
   Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-124 CLAIM-741 CASE-283 CLAIM-545 CLAIM-682 CLAIM-909 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
+<!-- inactive-ok-file: TERM-124 CLAIM-741 CASE-283 CLAIM-682 CLAIM-909 — Proposed; the record's dispositional reading of domination and its policy-level construction, cited with their standing -->
 
 # CLAIM-tmpw479y: Benign operation cannot show the absence of domination
 
@@ -83,16 +83,16 @@ the relationship."
 
 ## The derivation
 
-TERM-124 makes domination "an agent's or role's capacity, used or not, to
+[TERM-124](../terms.d/TERM-124.md) makes domination "an agent's or role's capacity, used or not, to
 set or change the terms on which the party can act, exit, contest or
 renegotiate", unanswerable to the party. Take two controllers. A₁ is bound
 (by a constraint answerable to B) not to alter B's terms; A₂ is not bound
 and, on every occasion recorded, does not alter them. On any record in
 which B never refuses, contests or seeks revision, each controller's
 conduct is the same at every step, so every function of that record gives
-A₁ and A₂ the same verdict, while TERM-124 counts A₂'s unanswerable
+A₁ and A₂ the same verdict, while [TERM-124](../terms.d/TERM-124.md) counts A₂'s unanswerable
 capacity as domination and A₁'s constrained position not. This is
-CLAIM-741's second separation, which CASE-283 constructs for a right of
+[CLAIM-741](CLAIM-741.md)'s second separation, which [CASE-283](../cases.d/CASE-283.md) constructs for a right of
 refusal, with "respects the right" replaced by "is not dominated": what
 separates the two is the controller's response to exercises the record
 does not contain.
@@ -105,8 +105,8 @@ which A54's first arrangement has, bears on the capacity directly. The
 second route is the assistant's addition: A54 names only changed
 circumstances and attempted exercises.
 
-Under ADR-075 it is a derived result, by substitution in CLAIM-741's
-construction; what it adds that CLAIM-741 does not hold as a claim is the
+Under [ADR-075](../decisions.d/ADR-075.md) it is a derived result, by substitution in [CLAIM-741](CLAIM-741.md)'s
+construction; what it adds that [CLAIM-741](CLAIM-741.md) does not hold as a claim is the
 transfer to domination and the consequence for evaluating a service by its
 ordinary operation.
 
@@ -114,7 +114,7 @@ ordinary operation.
 
 - Not that a satisfied consumer is dominated, only that satisfaction
   cannot show that they are not.
-- Not that domination is wrong whatever its use: that is CLAIM-682's
-  threshold and the alternatives on CLAIM-909's variants, not this.
+- Not that domination is wrong whatever its use: that is [CLAIM-682](CLAIM-682.md)'s
+  threshold and the alternatives on [CLAIM-909](CLAIM-909.md)'s variants, not this.
 - Not how to test a deployed assistant. It says what a test must contain,
   off-path exercises or evidence of constraint, not how to stage them.

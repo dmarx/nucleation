@@ -257,11 +257,11 @@ to the declared capability."
 What it supports: this claim's last clause. At the level of the scheduled
 activities the model is fixed and the apparatus only removes histories, so
 the inclusion holds. At the level of the organization, the apparatus is a
-new mechanism, and its gain is CLAIM-761's stored work. A reaches the
+new mechanism, and its gain is [CLAIM-761](CLAIM-761.md)'s stored work. A reaches the
 claim's "changed the mechanism" by a change of boundary: widening the
 boundary to take in the apparatus is what makes the model not fixed. The
 two readings are one move seen from two levels, and they reconcile this
-claim with CLAIM-761 without a new entry.
+claim with [CLAIM-761](CLAIM-761.md) without a new entry.
 
 What it leaves open: A gives no criterion for which level a capability
 claim is to be assessed at, beyond "the level relevant to the declared

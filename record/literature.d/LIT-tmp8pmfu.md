@@ -33,11 +33,11 @@ summary: >-
   Chapter 1 step 6. The outline's narrow point, to be filed (F2), is that
   published CIRL takes the reward parameter as fixed, so extending it
   supplies no account of which changes to that parameter are warranted; that
-  reading of the paper is unverified until read. It bears on CLAIM-tmpadqie
+  reading of the paper is unverified until read. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)
   and on the manuscript's thesis claim, "So-called alignment is an
-  organizational problem that precedes AI", filed in pull request #925 and
+  organizational problem that precedes AI", filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and
   not yet on staging. CIRL and the off-switch game were left unfiled as "ML
-  practice" in the curation entry of 2026-10-18 (005957); ADR-048 files any
+  practice" in the curation entry of 2026-10-18 (005957); [ADR-048](../decisions.d/ADR-048.md) files any
   work the owner wants, and the owner said on 2026-12-02 "file the
   outstanding works". Unverified until read.
 ---
@@ -62,9 +62,9 @@ position on assistance under uncertainty, for the outline's Chapter 1 step
 6. The outline's narrow point, to be filed (F2), is that published CIRL
 takes the reward parameter as fixed, so extending it supplies no account of
 which changes to that parameter are warranted; that reading of the paper is
-unverified until read. It bears on CLAIM-tmpadqie and on the manuscript's
+unverified until read. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and on the manuscript's
 thesis claim, "So-called alignment is an organizational problem that
-precedes AI", filed in pull request #925 and not yet on staging. CIRL and
+precedes AI", filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on staging. CIRL and
 the off-switch game were left unfiled as "ML practice" in the curation entry
-of 2026-10-18 (005957); ADR-048 files any work the owner wants, and the
+of 2026-10-18 (005957); [ADR-048](../decisions.d/ADR-048.md) files any work the owner wants, and the
 owner said on 2026-12-02 "file the outstanding works".

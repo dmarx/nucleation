@@ -40,16 +40,16 @@ bears_on:
 summary: >-
   A54 §5.15.4, "Unavoidable moral failure", in the exchange "Branch ·
   Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30 to
-  2026-12-01), after Tessman (THEORY-1914). CLAIM-725 gives one direction:
+  2026-12-01), after Tessman ([THEORY-1914](../theory.d/THEORY-1914.md)). [CLAIM-725](CLAIM-725.md) gives one direction:
   joint satisfiability cannot certify warrant. This is the converse, which
-  CLAIM-725 does not entail, and the step from a compromise's necessity to
-  the question of the organization. It is a premise CLAIM-tmpranb1 needs,
+  [CLAIM-725](CLAIM-725.md) does not entail, and the step from a compromise's necessity to
+  the question of the organization. It is a premise [CLAIM-tmpranb1](CLAIM-tmpranb1.md) needs,
   since that claim speaks of an incompatibility among justified demands.
   The wording is A's (ChatGPT, at A54 of the exchange "Branch · Branch ·
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-1914 CLAIM-tmpranb1 CLAIM-703 CLAIM-708 — Proposed or new; Tessman's reading, the justice claim this supplies a premise to, and the claims Tessman corroborates -->
+<!-- inactive-ok-file: THEORY-1914 CLAIM-tmpranb1 — Proposed or new; Tessman's reading, the justice claim this supplies a premise to, and the claims Tessman corroborates -->
 
 # CLAIM-tmpxq1nm: Joint infeasibility does not defeat a demand's warrant
 
@@ -71,23 +71,23 @@ whether their generating conditions can be transformed." "The present
 necessity of a compromise does not independently establish that the
 organizational conditions making it necessary should be maintained."
 
-## What it rests on, and why it is not CLAIM-725's
+## What it rests on, and why it is not [CLAIM-725](CLAIM-725.md)'s
 
-- **CLAIM-725** (Active): a satisfaction condition "does not carry its
+- **[CLAIM-725](CLAIM-725.md)** (Active): a satisfaction condition "does not carry its
   warrant", so "the joint satisfiability of demands cannot certify that
   any deserves fulfilment". That is sufficiency: being a face does not
   show warrant.
-- **CLAIM-347** (Active): the compatibility complex, whose minimal
+- **[CLAIM-347](CLAIM-347.md)** (Active): the compatibility complex, whose minimal
   non-faces are the minimal conflicts, and in which dropping a demand is
   not relief.
-- **THEORY-1914** (Proposed): Tessman's "Nonnegotiable moral requirements
+- **[THEORY-1914](../theory.d/THEORY-1914.md)** (Proposed): Tessman's "Nonnegotiable moral requirements
   remain binding even when they become impossible to fulfill".
 
-The converse does not follow from CLAIM-725. A view on which joint
+The converse does not follow from [CLAIM-725](CLAIM-725.md). A view on which joint
 feasibility is necessary for warrant, a collective "ought implies can"
 on which a minimal conflict shows that one of its demands was not
-warranted after all, is consistent with CLAIM-725's sufficiency clause
-and with CLAIM-347. So under ADR-075 this passes as an independent
+warranted after all, is consistent with [CLAIM-725](CLAIM-725.md)'s sufficiency clause
+and with [CLAIM-347](CLAIM-347.md). So under [ADR-075](../decisions.d/ADR-075.md) this passes as an independent
 hypothesis, and that view is its defeater. Tessman's thesis is the
 stronger one, that the requirements still bind; this claim needs only
 that they keep their warrant, and Tessman is its ground for that.
@@ -99,12 +99,12 @@ second.
 
 ## Where it is used
 
-CLAIM-tmpranb1 speaks of "an incompatibility among justified demands" and
+[CLAIM-tmpranb1](CLAIM-tmpranb1.md) speaks of "an incompatibility among justified demands" and
 of developing the organization "so that the same demands become jointly
 realizable". If infeasibility defeated warrant, there would be no such
 incompatibility to relieve: one demand would simply drop out, which
-CLAIM-347 says is not relief. This claim keeps the demands warranted
-through the conflict, and with them the question QUESTION-tmpx3yeq asks.
+[CLAIM-347](CLAIM-347.md) says is not relief. This claim keeps the demands warranted
+through the conflict, and with them the question [QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.md) asks.
 
 ## What it does not say
 
@@ -113,4 +113,4 @@ through the conflict, and with them the question QUESTION-tmpx3yeq asks.
   it only as a Proposed reading.
 - Not that an organization producing a conflict must be changed: whether
   a less burdensome one is available, permissible and proportionate is
-  CLAIM-tmpranb1's condition, and why it bears is QUESTION-tmpx3yeq.
+  [CLAIM-tmpranb1](CLAIM-tmpranb1.md)'s condition, and why it bears is [QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.md).

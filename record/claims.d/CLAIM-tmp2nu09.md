@@ -48,7 +48,7 @@ summary: >-
   (ChatGPT, 2026-11-30 to 2026-12-01): "It also prevents treating
   governance as free", and "Contestation is itself resource-bounded
   service provision". Filed as a claim rather than a note on
-  CLAIM-tmpyuzfp, which says governing functions arise and not that they
+  [CLAIM-tmpyuzfp](CLAIM-tmpyuzfp.md), which says governing functions arise and not that they
   compete with production for what it needs. The wording is A's (ChatGPT,
   at A60 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
@@ -95,27 +95,27 @@ theory as a whole.
 
 ## What it rests on
 
-- CLAIM-tmpyuzfp: governing functions arise from keeping a portfolio of
+- [CLAIM-tmpyuzfp](CLAIM-tmpyuzfp.md): governing functions arise from keeping a portfolio of
   commitments. This claim takes the next step: once they exist they are
   demands like the others.
-- CLAIM-347 (Active): the jointly satisfiable sets of demands form a
+- [CLAIM-347](CLAIM-347.md) (Active): the jointly satisfiable sets of demands form a
   downward-closed complex. A governing demand is one more vertex; adding it
   cannot enlarge the complex for the old demands, and a set that was a face
   can stop being one with it.
-- CLAIM-586 (Active): indexed by a budget, the complex grows with the
+- [CLAIM-586](CLAIM-586.md) (Active): indexed by a budget, the complex grows with the
   budget. A governing function that shares the budget can leave a set of
   productive demands frustrated relative to the budget, not structurally.
-- CASE-397 (Active) is the instance: under the peak rule a review that
+- [CASE-397](../cases.d/CASE-397.md) (Active) is the instance: under the peak rule a review that
   needs capacity can never start, because production holds the capacity.
 
 ## How it sits with the record
 
-CLAIM-1524 says evaluation is costly and its recursion has to be stopped by
+[CLAIM-1524](CLAIM-1524.md) says evaluation is costly and its recursion has to be stopped by
 someone who pays. This claim says the same of every governing function and
-puts their costs in the same complex as production's. CLAIM-732's six stages
+puts their costs in the same complex as production's. [CLAIM-732](CLAIM-732.md)'s six stages
 of an objection are the internal structure of one such service. The
 positive side, that a governing mechanism can lower its own cost and so
-enlarge what may be delegated, is CLAIM-tmp2lsj8.
+enlarge what may be delegated, is [CLAIM-tmp2lsj8](CLAIM-tmp2lsj8.md).
 
 ## What it does not say
 

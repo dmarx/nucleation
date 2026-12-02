@@ -29,11 +29,11 @@ summary: >-
   A85 §8.1, §10.1, §16 and §17 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), filed as an
   objection to the owner's thesis that the alignment discourse is myopic
-  (CLAIM-tmpadqie). It would meet part of that thesis's first
+  ([CLAIM-tmpadqie](CLAIM-tmpadqie.md)). It would meet part of that thesis's first
   `defeated_if`. Its sources are unread and unregistered: A85 says it read
   some only "through their abstracts or accessible descriptions". So it has
   no `grounds`, and its standing waits on the survey
-  (LEAD-tmpoobn7). The wording is A's (ChatGPT, at A85 of the exchange
+  ([LEAD-tmpoobn7](../leads.d/LEAD-tmpoobn7.md)). The wording is A's (ChatGPT, at A85 of the exchange
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
@@ -79,7 +79,7 @@ research."
 
 ## What it bears on
 
-CLAIM-tmpadqie's first `defeated_if` is "A showing that the alignment
+[CLAIM-tmpadqie](CLAIM-tmpadqie.md)'s first `defeated_if` is "A showing that the alignment
 literature already treats as central the organization in which a model's
 capabilities are exercised (the jurisdiction of objectives, the composition
 of aligned components, and the maintenance of just cooperation as that
@@ -88,16 +88,16 @@ organization treated as an object. It does not show the three named
 elements are treated as central. A85 §17.1 places the remaining gap in "a
 restricted conception of development". So, read at its strongest, the
 objection narrows the thesis from "myopic" to "insufficiently central".
-CLAIM-tmpadqie's own body anticipates that narrowing.
+[CLAIM-tmpadqie](CLAIM-tmpadqie.md)'s own body anticipates that narrowing.
 
 ## What it does not have
 
 - **Readings.** None of the works is registered. The audit of A79 to A85
-  (§9) found one of A85's 29 alignment-side works on the record (LIT-3309,
+  (§9) found one of A85's 29 alignment-side works on the record ([LIT-3309](../literature.d/LIT-3309.md),
   Bostrom, Deferred and unread), and none of these three. A85 says of its
   own inspection: "Some sources were inspected only through their abstracts
   or accessible descriptions." Every characterization above is A's, from
   that inspection.
-- **Standing.** Until the works are read (LEAD-tmpoobn7), the record cannot
+- **Standing.** Until the works are read ([LEAD-tmpoobn7](../leads.d/LEAD-tmpoobn7.md)), the record cannot
   say whether they are what A85 says they are. Registering them is the
   owner's call.

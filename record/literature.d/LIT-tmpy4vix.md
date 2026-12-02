@@ -25,8 +25,8 @@ summary: >-
   Irving, Christiano and Amodei (2018); arXiv 1805.00899. In the audit
   A79-A85.md §9 (A85, ChatGPT, of that manuscript's motivating draft), row
   15 (A85 §11.1), with iterated amplification, as scalable oversight: a
-  bounded judge supervising a stronger system. It bears on CLAIM-1393 (a
-  bounded evaluator reads cheap signals) and CLAIM-tmpadqie. A85 says its
+  bounded judge supervising a stronger system. It bears on [CLAIM-1393](../claims.d/CLAIM-1393.md) (a
+  bounded evaluator reads cheap signals) and [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its
   characterizations of these works rest on "abstracts or accessible
   descriptions"; everything said of the work here is unverified until read.
   Unverified until read.
@@ -47,7 +47,7 @@ Irving, Christiano and Amodei (2018); arXiv 1805.00899.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 15 (A85 §11.1), with
 iterated amplification, as scalable oversight: a bounded judge supervising a
-stronger system. It bears on CLAIM-1393 (a bounded evaluator reads cheap
-signals) and CLAIM-tmpadqie. A85 says its characterizations of these works
+stronger system. It bears on [CLAIM-1393](../claims.d/CLAIM-1393.md) (a bounded evaluator reads cheap
+signals) and [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works
 rest on "abstracts or accessible descriptions"; everything said of the work
 here is unverified until read.

@@ -111,32 +111,32 @@ expressible, and supplies an instance of the stronger thing from [ADR-069](../de
   configuration "makes some activities easier, some distinctions more
   visible", which is [CLAIM-181](CLAIM-181.md) and [CLAIM-472](CLAIM-472.md)'s point.
 
-## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.9.3 to §11.11, with the Δ for ADR-069 run
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.9.3 to §11.11, with the Δ for [ADR-069](../decisions.d/ADR-069.md) run
 
 **Expressible is not consequential.** A67 §11.9.3: "The corroboration case
 establishes that a missing relationship became appropriately expressible
 … However, establishing a particular change in validation sensitivity
 requires specifying and comparing the relevant outputs. … We must
 distinguish expressive, computational and governing consequences." It
-then offers ADR-069 as "a more direct example of mechanically
+then offers [ADR-069](../decisions.d/ADR-069.md) as "a more direct example of mechanically
 consequential differentiation", with a truth table (A67 §11.10.5) that
-matches ADR-069, and its Proposition 11.2: "An existing substantive
+matches [ADR-069](../decisions.d/ADR-069.md), and its Proposition 11.2: "An existing substantive
 distinction can become newly consequential to a record's implemented
 governance when the organization acquires an executable condition
-relating that distinction to detectable findings." This is ARG-268's
+relating that distinction to detectable findings." This is [ARG-268](../arguments.d/ARG-268.md)'s
 narrowing, reached independently; A adds nothing to it but the table. No
 one had computed the Δ, so it was run here.
 
 ### The run
 
-M′ is luria.yaml as it stands; M is the same file without ADR-069's three
+M′ is luria.yaml as it stands; M is the same file without [ADR-069](../decisions.d/ADR-069.md)'s three
 patterns and their `fail_on` lines (the clone's history starts at
-2026-11-19, so the file of 2026-11-01 is not in it; ADR-069 says those
+2026-11-19, so the file of 2026-11-01 is not in it; [ADR-069](../decisions.d/ADR-069.md) says those
 lines are the whole decision). Because M′ = M plus three patterns,
 F_M′(X) = F_M(X) ∪ P(X) for any record X, where P is the patterns'
 matches, so Δ_M′(R, δ) − Δ_M(R, δ) = |P(R ⊕ δ) △ P(R)| for every δ.
 The rest of M is the same on both sides and cancels; Δ_M itself was not
-computed (a full lint is minutes a run, ADR-054).
+computed (a full lint is minutes a run, [ADR-054](../decisions.d/ADR-054.md)).
 
 Two checks. With luria's own engine (`pattern_rules.reported()`, luria
 1.13.0) on copies of the tree at the filing branch's head:
@@ -144,20 +144,20 @@ Two checks. With luria's own engine (`pattern_rules.reported()`, luria
 | Record | Under M′ | Under M |
 |---|---|---|
 | R | no match of any `report: true` pattern | none |
-| R with NOTE-1437 and NOTE-832 set Skimmed → Read | (NOTE-1437, LIT-536) `read_but_unfetched`; (NOTE-832, LIT-1004) `read_but_unreached` | none |
-| R with LIT-022 set Active → Deferred | (NOTE-001, LIT-022) `read_but_unreviewed` | none |
+| R with [NOTE-1437](../notes.d/NOTE-1437.md) and [NOTE-832](../notes.d/NOTE-832.md) set Skimmed → Read | ([NOTE-1437](../notes.d/NOTE-1437.md), [LIT-536](../literature.d/LIT-536.md)) `read_but_unfetched`; ([NOTE-832](../notes.d/NOTE-832.md), [LIT-1004](../literature.d/LIT-1004.md)) `read_but_unreached` | none |
+| R with [LIT-022](../literature.d/LIT-022.md) set Active → Deferred | ([NOTE-001](../notes.d/NOTE-001.md), [LIT-022](../literature.d/LIT-022.md)) `read_but_unreviewed` | none |
 
 And over the history this clone holds (`delta_history.py`, below: the
 newest first-parent commit of each day, read from git without a
 checkout), for the 13 days from 2026-11-19 to 2026-12-02:
 
 - **On R, Δ = 0 every day.** |P(R)| = 0 at every sampled commit: the rule
-  has never fired on the record, as ADR-069 said of 2026-11-01. Its whole
+  has never fired on the record, as [ADR-069](../decisions.d/ADR-069.md) said of 2026-11-01. Its whole
   effect is on perturbations, so no history of findings would show it.
 - **NOTE-side perturbations: 11, every day.** The notes not Read whose
   work is Unavailable (4), Unfetched (4) or Deferred (3), each set to
-  Read: Δ_M′ − Δ_M = 1 each. They are the same eleven skims ADR-069
-  counted on 2026-11-01 (NOTE-147, -179, -335, -457, -734, -823, -832,
+  Read: Δ_M′ − Δ_M = 1 each. They are the same eleven skims [ADR-069](../decisions.d/ADR-069.md)
+  counted on 2026-11-01 ([NOTE-147](../notes.d/NOTE-147.md), -179, -335, -457, -734, -823, -832,
   -1355, -1375, -1382, -1437); none carries `superseded_by`, which a Read
   note may not.
 - **LIT-side perturbations: 1,993 on 2026-11-19, 2,210 at head.** Each work
@@ -180,17 +180,17 @@ Proposed 32, Rejected 15, Superseded 4; Skimmed with Active 172, Deferred
   for the controls the two agree. Δ_M is not shown to be 0 for these
   perturbations: the eleven notes are each cited by 1 to 10 other files,
   and a note moving into force can change reference findings, equally
-  under M and M′. This is the domain-fixed kind of revision ARG-268
-  separates from CASE-131's domain-enlarging kind, and the two should be
+  under M and M′. This is the domain-fixed kind of revision [ARG-268](../arguments.d/ARG-268.md)
+  separates from [CASE-131](../cases.d/CASE-131.md)'s domain-enlarging kind, and the two should be
   reported apart.
 - The rule is a negative control for "more findings": on R it produced
   none, so its value is invisible to a count of findings over time.
   That is A67 §11.11.3's point, "The number of findings is not
   independently an appropriate optimization criterion", in the record's
   own case.
-- Only C_f of A's profile (CLAIM-523's note of today) is measured. Whether
+- Only C_f of A's profile ([CLAIM-523](CLAIM-523.md)'s note of today) is measured. Whether
   a finding would be attended to, decided on and acted on is not.
-- It is step 4 of LEAD-300 for one rule. LEAD-300 is left Open: other
+- It is step 4 of [LEAD-300](../leads.d/LEAD-300.md) for one rule. [LEAD-300](../leads.d/LEAD-300.md) is left Open: other
   rules and the full lint are not run.
 
 ### Script

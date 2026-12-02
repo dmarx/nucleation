@@ -46,10 +46,10 @@ complements:
 - CLAIM-687
 - CLAIM-560
 summary: >-
-  An answer candidate for QUESTION-tmpx3yeq, from A77 §12 of the exchange
+  An answer candidate for [QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.md), from A77 §12 of the exchange
   "Branch · Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30 to
-  2026-12-01), where A takes CLAIM-729's three duties and Scanlon's account
-  (THEORY-1977) to say that "the acquisition of those capabilities can
+  2026-12-01), where A takes [CLAIM-729](CLAIM-729.md)'s three duties and Scanlon's account
+  ([THEORY-1977](../theory.d/THEORY-1977.md)) to say that "the acquisition of those capabilities can
   itself become a normative responsibility" and that an intelligent
   capability can "help identify a new mechanism that relieves the
   incompatibility". A does not connect this to the open question; the
@@ -66,15 +66,15 @@ summary: >-
 
 ## The question and the answer
 
-QUESTION-tmpx3yeq asks why the availability of proportionate relief bears
+[QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.md) asks why the availability of proportionate relief bears
 on whether the burdens of a present incompatibility are justified, which
-CLAIM-tmpranb1 asserts and does not argue.
+[CLAIM-tmpranb1](CLAIM-tmpranb1.md) asserts and does not argue.
 
-A77 §12.1 takes CLAIM-729: "Compliance: Respect an existing justified rule.
+A77 §12.1 takes [CLAIM-729](CLAIM-729.md): "Compliance: Respect an existing justified rule.
 Support: Contribute appropriately to maintaining a justified governing
 institution. Establishment: Contribute appropriately to developing a
 needed governing institution that does not yet exist." "The three do not
-follow automatically from one another." §12.2 cites THEORY-1977, Scanlon's
+follow automatically from one another." §12.2 cites [THEORY-1977](../theory.d/THEORY-1977.md), Scanlon's
 "failing to comply with an established justified practice versus failing
 to contribute appropriately to establishing a needed practice", and adds
 that "This does not establish precisely which institutional reforms a
@@ -84,12 +84,12 @@ available resources. An intelligent capability can help identify a new
 mechanism that relieves the incompatibility."
 
 The answer: availability bears on present burdens because it is the
-condition of the third duty. CLAIM-729 bounds that duty by whether the
+condition of the third duty. [CLAIM-729](CLAIM-729.md) bounds that duty by whether the
 needed arrangement "can be reached from the present one by permissible,
 resource-bounded transitions and by whose part it is to contribute".
 Scanlon says what is wrong where a needed norm is missing is "not, or not
 just, failing to do what a norm would require but also failing to do one's
-part in getting such a norm established" (THEORY-1977, p. 22), and the
+part in getting such a norm established" ([THEORY-1977](../theory.d/THEORY-1977.md), p. 22), and the
 Rawlsian duty he cites holds "at least when this can be done without too
 much cost to ourselves" (n. 41). While no relieving arrangement is
 reachable, a party imposing the burdens can owe only compliance and
@@ -98,8 +98,8 @@ too, and imposing the burdens while doing nothing toward relief is then a
 failure of establishment. The burdens are no heavier; what has changed is
 what their imposer owes.
 
-"Proportionate" gets two bounds: the reachability bound (CLAIM-729, on
-CLAIM-560's separation of feasible from reachable), and the cost bound on
+"Proportionate" gets two bounds: the reachability bound ([CLAIM-729](CLAIM-729.md), on
+[CLAIM-560](CLAIM-560.md)'s separation of feasible from reachable), and the cost bound on
 the contributor (Rawls's "without too much cost").
 
 ## How it differs from the question's candidates
@@ -115,18 +115,18 @@ the contributor (Rawls's "without too much cost").
   accommodation. The establishment duty is general, bounded by part and
   cost instead.
 - **Answerability for generated incompatibility** (candidate 3, through
-  CLAIM-687) can be a way of fixing "whose part it is": the party that
+  [CLAIM-687](CLAIM-687.md)) can be a way of fixing "whose part it is": the party that
   controls an indispensable arrangement has a larger part. The two
   combine.
 
 ## What it does not settle
 
-- How parts are assigned. CLAIM-729 leaves "whose responsibilities include
+- How parts are assigned. [CLAIM-729](CLAIM-729.md) leaves "whose responsibilities include
   contributing" open, and Scanlon's duty "does not specify what needs to
-  be done or at what cost" (THEORY-1977, n. 41).
-- The comply–support split, which CLAIM-752 objects to; the answer uses
-  only the separation of establishing from complying, which THEORY-1977
+  be done or at what cost" ([THEORY-1977](../theory.d/THEORY-1977.md), n. 41).
+- The comply–support split, which [CLAIM-752](CLAIM-752.md) objects to; the answer uses
+  only the separation of establishing from complying, which [THEORY-1977](../theory.d/THEORY-1977.md)
   corroborates.
-- Whether relief should be pursued: CLAIM-tmpranb1 keeps that an enlarged
+- Whether relief should be pursued: [CLAIM-tmpranb1](CLAIM-tmpranb1.md) keeps that an enlarged
   complex "is not itself a gain in justice", and the answer adds no duty
   to enlarge it beyond one's part.

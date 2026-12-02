@@ -273,9 +273,9 @@ its members can withdraw or renegotiate together. Control over the terms
 of joint action (coordination, collective bargaining, a common exit) is
 then one of the terms whose control sorts the dependence, beside exit,
 renegotiation and the conditions of supply. That is a consequence of the
-claim, with the class as the part, and bears on QUESTION-461's first
+claim, with the class as the part, and bears on [QUESTION-461](../questions.d/QUESTION-461.md)'s first
 direction. It is not a new claim; whether the claim's list of terms
 should name joint action is for the owner. A54's sketch is a stipulation,
-not a case built like CASE-264. No change of status, statement or
+not a case built like [CASE-264](../cases.d/CASE-264.md). No change of status, statement or
 relations. The note is the assistant's (Claude, in this session),
 relaying A's text.

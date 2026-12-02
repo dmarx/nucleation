@@ -50,20 +50,20 @@ summary: >-
   alternative's existence does not independently establish an effective
   freedom to select it", and of a person dependent on service A with
   service B viable but migration beyond their resources, "The existence of
-  B does not establish an effective exit opportunity." CLAIM-686 puts
+  B does not establish an effective exit opportunity." [CLAIM-686](CLAIM-686.md) puts
   withdrawal outside the three achievements and does not say what makes it
-  effective; this supplies the condition from CLAIM-571. The join to
-  CLAIM-686 is the assistant's. The wording is A's (ChatGPT, at A75 and
+  effective; this supplies the condition from [CLAIM-571](CLAIM-571.md). The join to
+  [CLAIM-686](CLAIM-686.md) is the assistant's. The wording is A's (ChatGPT, at A75 and
   A77 of the exchange "Branch · Branch · Propose Executive Summaries");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-423 CASE-264 CLAIM-677 CLAIM-682 CLAIM-747 CLAIM-1221 CLAIM-670 — Proposed; the case of retention under switching costs, the case checked first, and the held claims on exit and dependence -->
+<!-- inactive-ok-file: CASE-423 CASE-264 CLAIM-682 CLAIM-747 CLAIM-670 — Proposed; the case of retention under switching costs, the case checked first, and the held claims on exit and dependence -->
 
 # CLAIM-tmp0aeng: An alternative that cannot be reached within budget is no exit
 
 ## The claim
 
-A75 §2.2, on CLAIM-560's three configurations (A and B each cost one unit
+A75 §2.2, on [CLAIM-560](CLAIM-560.md)'s three configurations (A and B each cost one unit
 to hold, the intermediate M costs three): "a budget of one permits either
 endpoint to be maintained but does not permit transformation between
 them." Then: "A person can possess a theoretically viable alternative to an
@@ -85,30 +85,30 @@ remains outside the available resource budget."
 
 ## The derivation
 
-1. CLAIM-686: the third condition of CLAIM-682's test (no effective
+1. [CLAIM-686](CLAIM-686.md): the third condition of [CLAIM-682](CLAIM-682.md)'s test (no effective
    protection, influence, challenge or justified withdrawal) is met by
    failures of voice "only together with a failure of exit", and
    withdrawal "needs an alternative the dependent can take".
 2. Taking an alternative is moving from the present configuration to it.
-   CLAIM-571: the resource threshold for reaching a target is the least,
+   [CLAIM-571](CLAIM-571.md): the resource threshold for reaching a target is the least,
    over admissible paths, of the peak requirement along the path, which
    need not equal the target's own requirement, and is infinite when no
    path joins them.
-3. CLAIM-560: feasibility and reachability are separate filtrations of the
+3. [CLAIM-560](CLAIM-560.md): feasibility and reachability are separate filtrations of the
    budget; a configuration can be feasible where it is unreachable.
 
 So an alternative feasible at the dependent's budget may be unreachable at
-it, and then it cannot be taken: exit fails, and CLAIM-682's third
-condition can be met though a viable alternative exists. What CLAIM-686
+it, and then it cannot be taken: exit fails, and [CLAIM-682](CLAIM-682.md)'s third
+condition can be met though a viable alternative exists. What [CLAIM-686](CLAIM-686.md)
 left open, what makes withdrawal effective, has a necessary condition: the
 alternative's reach, priced as a peak, not its holding cost.
 
 ## Evidence that the gap matters
 
-CASE-423 (stipulated): a service of quality 80 that costs nothing to leave
+[CASE-423](../cases.d/CASE-423.md) (stipulated): a service of quality 80 that costs nothing to leave
 and one of quality 20 that costs 60 to leave keep the same 63.5 percent of
 their customers. Retention cannot tell an exit that is open from one that
-is priced out. CASE-264 was checked first: it varies who controls the terms
+is priced out. [CASE-264](../cases.d/CASE-264.md) was checked first: it varies who controls the terms
 with the ability to withdraw stipulated, and does not price reaching the
 alternative, so it does not hold this claim.
 
@@ -118,8 +118,8 @@ alternative, so it does not hold this claim.
   authorization, reliability and preservation of relevant commitments,
   still require evaluation."
 - Not that every high transition cost is imposed. Whether the provider
-  produced it is CLAIM-747's and CLAIM-670's question; this claim holds
+  produced it is [CLAIM-747](CLAIM-747.md)'s and [CLAIM-670](CLAIM-670.md)'s question; this claim holds
   whoever set the cost.
-- The peak model needs a resource held at each moment (CLAIM-571); a
+- The peak model needs a resource held at each moment ([CLAIM-571](CLAIM-571.md)); a
   cumulative migration cost is the additive case, where the threshold is a
   sum and the same conclusion holds with a different price.

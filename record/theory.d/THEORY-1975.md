@@ -60,6 +60,6 @@ Darwall must give one up, and Stern thinks it should be (2).
 - **That wronging suffices.** Stern offers it as an alternative, not a
   proof.
 
-## Note of 2026-12-02: bounds CLAIM-739
+## Note of 2026-12-02: bounds [CLAIM-739](../claims.d/CLAIM-739.md)
 
-CLAIM-739's "What it does not say" names Darwall among three candidate grounds, unread, for why anyone is owed reasons. This reading holds Darwall's ground at second hand, obligation as what others have legitimate second-personal authority to demand, together with Stern's alternative, wronging. It answers the question the claim leaves open, and now carries `bounds` to the claim (ADR-094). The claim's note of 2026-11-17 wrote no relation because the reading does not support the claim's several grounds; that stands, since `bounds` is neither support nor objection. Added at the provenance repair of 2026-12-02. No status changes.
+[CLAIM-739](../claims.d/CLAIM-739.md)'s "What it does not say" names Darwall among three candidate grounds, unread, for why anyone is owed reasons. This reading holds Darwall's ground at second hand, obligation as what others have legitimate second-personal authority to demand, together with Stern's alternative, wronging. It answers the question the claim leaves open, and now carries `bounds` to the claim ([ADR-094](../decisions.d/ADR-094.md)). The claim's note of 2026-11-17 wrote no relation because the reading does not support the claim's several grounds; that stands, since `bounds` is neither support nor objection. Added at the provenance repair of 2026-12-02. No status changes.

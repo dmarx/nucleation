@@ -41,11 +41,11 @@ complements:
 - CLAIM-403
 summary: >-
   A62 §§9.10.3 and 9.20.5 of the exchange "Branch · Branch · Propose
-  Executive Summaries" (ChatGPT, 2026-11-30). CLAIM-760 holds that cheaper
+  Executive Summaries" (ChatGPT, 2026-11-30). [CLAIM-760](CLAIM-760.md) holds that cheaper
   work can be work transferred, and disclaims the normative reading;
-  CLAIM-523 holds that a discrepancy must be legible to move action. A
+  [CLAIM-523](CLAIM-523.md) holds that a discrepancy must be legible to move action. A
   joins them: the transfer can make a justified claim illegible to the
-  institution for those who cannot pay for its translation. CLAIM-1117
+  institution for those who cannot pay for its translation. [CLAIM-1117](CLAIM-1117.md)
   holds the same distribution of interpretive labour steering which
   proposals are pursued; this is its counterpart for claims of standing.
   The wording is A's (ChatGPT, at A62 of the exchange "Branch · Branch ·
@@ -77,29 +77,29 @@ difficult to express."
 
 ## Its parts and what it adds
 
-- **CLAIM-760** (Active): cheaper is not work saved. A62 §9.10.1 restates
+- **[CLAIM-760](CLAIM-760.md)** (Active): cheaper is not work saved. A62 §9.10.1 restates
   its separating construction (consumer 1 → 4, producer 3 → 1, total
-  4 → 5). CLAIM-760 keeps the transfer descriptive.
-- **CLAIM-523** (Active): legibility is the first of three achievements a
+  4 → 5). [CLAIM-760](CLAIM-760.md) keeps the transfer descriptive.
+- **[CLAIM-523](CLAIM-523.md)** (Active): legibility is the first of three achievements a
   discrepancy needs to change action.
 - **The join.** Transferred translation work is paid out of the claimant's
   resources, and where they fall short the claim fails at legibility,
   however justified it is. So the transfer is not only a matter of who
   pays: it decides whose claims become consequential.
 
-By ADR-075 it is an independent hypothesis: both parts hold in a case
+By [ADR-075](../decisions.d/ADR-075.md) it is an independent hypothesis: both parts hold in a case
 where every claimant can afford the translation, and there the transfer
 disables nothing.
 
 ## Neighbours
 
-- **CLAIM-1117** (Proposed): the cost of legibility steers which
+- **[CLAIM-1117](CLAIM-1117.md)** (Proposed): the cost of legibility steers which
   proposals are pursued. This claim is about justified claims and
   standing, not proposals and resources.
-- **CLAIM-tmpjy3cm** (Proposed): a grammar that cannot draw a distinction
+- **[CLAIM-tmpjy3cm](CLAIM-tmpjy3cm.md)** (Proposed): a grammar that cannot draw a distinction
   can obstruct standing. Here the grammar can draw it; the claimant must
   pay to reach it.
-- **CLAIM-403** (Active): admission and recognition are separate stages.
+- **[CLAIM-403](CLAIM-403.md)** (Active): admission and recognition are separate stages.
   This is a cost that can stop a claim at recognition.
 
 ## What it does not say
@@ -107,6 +107,6 @@ disables nothing.
 - **When the transfer is wrongful.** "That transfer can be appropriate.
   The consumer may possess the distinctions needed to classify the material
   accurately" (§9.10.2). A standard for when the burden is unjust is not
-  given (CLAIM-363: the relata must be fixed first).
+  given ([CLAIM-363](CLAIM-363.md): the relata must be fixed first).
 - **How often it happens.** It is stated from a schematic case, not
   observed.

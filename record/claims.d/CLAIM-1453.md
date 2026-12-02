@@ -239,11 +239,11 @@ In this claim's numbering:
 |---|---|---|
 | R1 | Develop specifications | R7 in part: R7 amends the grammar, A81's test asks for a better specification of a task |
 | R2 | Support purpose formation | **new**: a newly possible activity's value investigated "without treating the new capability as automatically authorized" |
-| R3 | Maintain inquiry standing | R11 in part; **new** is the standing: "a promising question lacking preliminary evidence" given a bounded pathway, the absorbing state of CLAIM-1235 |
+| R3 | Maintain inquiry standing | R11 in part; **new** is the standing: "a promising question lacking preliminary evidence" given a bounded pathway, the absorbing state of [CLAIM-1235](CLAIM-1235.md) |
 | R4 | Develop representations | R7 |
 | R5 | Preserve pragmatic significance | no requirement; A15's data model ("should not all share the same lifecycle") in part |
 | R6 | Preserve intellectual identity | no requirement; the record's own practice of retiring by status |
-| R7 | Maintain reconsideration pathways | no requirement; CLAIM-1390's "dependency-aware correction" |
+| R7 | Maintain reconsideration pathways | no requirement; [CLAIM-1390](CLAIM-1390.md)'s "dependency-aware correction" |
 | R8 | Manage memory economically | no requirement |
 | R9 | Preserve legitimate authority | R3 and R4 in part; A81's test, an exact prediction of a choice executed without authorization, is not theirs |
 | R10 | Maintain independent assurance | R6 |
@@ -264,7 +264,7 @@ independent standing of heterogeneous demands) have no row in A81.
 So A81 adds five requirements with no counterpart here: R2, R3's standing,
 R15, R16 and R18. R5 to R8 have no counterpart as requirements either. The
 record holds their substance elsewhere (the data model, its own practice,
-CLAIM-1390), so whether they belong in the register is a separate question.
+[CLAIM-1390](CLAIM-1390.md)), so whether they belong in the register is a separate question.
 A81 §15.1 adds a point this claim's tests lack: "Several requirements can be
 individually satisfied while their joint realization remains inadequate",
 so the register needs "both separating tests and composed scenarios".

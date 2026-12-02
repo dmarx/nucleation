@@ -38,7 +38,7 @@ summary: >-
   A48 §2.12.1 and its editorial note "The formal result about joint
   realizability has substantial implications for LLM evaluation", in the
   exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT,
-  2026-11-30 to 2026-12-01), from the manuscript sketch: CLAIM-1115's
+  2026-11-30 to 2026-12-01), from the manuscript sketch: [CLAIM-1115](CLAIM-1115.md)'s
   construction 1 relabelled, with the consequence for model-centric
   evaluation that no entry states. The run, and the correction that equal
   improvements on either side are interchangeable under the additive
@@ -75,16 +75,16 @@ change the joint inquiry frontier without changing the model."
 
 ## What it rests on
 
-- CLAIM-1115: at one budget, the questions and the answers do not fix the
+- [CLAIM-1115](CLAIM-1115.md): at one budget, the questions and the answers do not fix the
   joint pairs. Its construction 1 is this one with other numbers.
-- CLAIM-1190: joint realizability is a third failure site, not reducible
+- [CLAIM-1190](CLAIM-1190.md): joint realizability is a third failure site, not reducible
   to forming queries or producing answers.
-- CLAIM-761: a stabilized constraint is stored work. The second
+- [CLAIM-761](CLAIM-761.md): a stabilized constraint is stored work. The second
   organization's maintained representation is such a constraint, paid for
   once and cheapening every later formulation.
 
-The joint frontier is TERM-160's; its origin is the owner's call for an
-answer frontier (CLAIM-1009).
+The joint frontier is [TERM-160](../terms.d/TERM-160.md)'s; its origin is the owner's call for an
+answer frontier ([CLAIM-1009](CLAIM-1009.md)).
 
 ## The check
 
@@ -128,7 +128,7 @@ Every number of A's reproduces. Controls: with cF = 2 and cA = 7 (total
 9), a one-unit model improvement makes the inquiry feasible (as does a
 one-unit formulation improvement), so the model can be the lever; and
 under parallel composition, max(cF, cA) ≤ B, organization 1 is feasible
-already, so the result needs CLAIM-1115's declared rule.
+already, so the result needs [CLAIM-1115](CLAIM-1115.md)'s declared rule.
 
 ## A correction to A's asymmetry
 
@@ -150,6 +150,6 @@ The claim is stated accordingly. The correction is the assistant's
 - That the lever is memory. A48 ties the construction to memory
   architecture; the claim holds for any part of the apparatus that cuts
   formulation, evaluation or incorporation costs.
-- CLAIM-1156's separation, by the state answering leaves behind, is a
+- [CLAIM-1156](CLAIM-1156.md)'s separation, by the state answering leaves behind, is a
   different one: there the answers are the same and the post-state
   differs; here the model is the same and the attainable pairs differ.

@@ -32,10 +32,10 @@ summary: >-
   Topkis (1978), Operations Research 26(2), 305-321. Named in the manuscript
   organizational-origins-of-misalignment, outline item F70
   (scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md,
-  §6b), and in the audit A79-A85.md item 3.10 as named in CLAIM-1203 and not
-  registered. CLAIM-1203 ("A longer deadline can favour shallower inquiry")
-  and CLAIM-940 ("IB refinability is closed under products") each invoke its
-  monotonicity theorem. CLAIM-tmp8dbp9 (a monotone continuation value makes
+  §6b), and in the audit A79-A85.md item 3.10 as named in [CLAIM-1203](../claims.d/CLAIM-1203.md) and not
+  registered. [CLAIM-1203](../claims.d/CLAIM-1203.md) ("A longer deadline can favour shallower inquiry")
+  and [CLAIM-940](../claims.d/CLAIM-940.md) ("IB refinability is closed under products") each invoke its
+  monotonicity theorem. [CLAIM-tmp8dbp9](../claims.d/CLAIM-tmp8dbp9.md) (a monotone continuation value makes
   weakening a constraint instrumentally valuable) does not cite Topkis and
   needs neither this paper nor his 1998 book. Unverified until read.
 ---
@@ -55,9 +55,9 @@ Topkis (1978), Operations Research 26(2), 305-321.
 Deferred. Unread, it grounds nothing. Named in the manuscript
 organizational-origins-of-misalignment, outline item F70
 (scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md,
-§6b), and in the audit A79-A85.md item 3.10 as named in CLAIM-1203 and not
-registered. CLAIM-1203 ("A longer deadline can favour shallower inquiry")
-and CLAIM-940 ("IB refinability is closed under products") each invoke its
-monotonicity theorem. CLAIM-tmp8dbp9 (a monotone continuation value makes
+§6b), and in the audit A79-A85.md item 3.10 as named in [CLAIM-1203](../claims.d/CLAIM-1203.md) and not
+registered. [CLAIM-1203](../claims.d/CLAIM-1203.md) ("A longer deadline can favour shallower inquiry")
+and [CLAIM-940](../claims.d/CLAIM-940.md) ("IB refinability is closed under products") each invoke its
+monotonicity theorem. [CLAIM-tmp8dbp9](../claims.d/CLAIM-tmp8dbp9.md) (a monotone continuation value makes
 weakening a constraint instrumentally valuable) does not cite Topkis and
 needs neither this paper nor his 1998 book.

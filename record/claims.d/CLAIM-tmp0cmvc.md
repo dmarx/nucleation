@@ -38,9 +38,9 @@ summary: >-
   A58 §7.25.3–4 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "Respecting the user is
   not identical to confirming the user". The record holds sycophancy's
-  mechanisms (CLAIM-1372, CLAIM-1446) but no normative claim about what a
+  mechanisms ([CLAIM-1372](CLAIM-1372.md), [CLAIM-1446](CLAIM-1446.md)) but no normative claim about what a
   user's standing entitles them to from a service. It was tested against
-  CLAIM-738, CLAIM-1252 and CLAIM-1446. It rests on the first, and adds
+  [CLAIM-738](CLAIM-738.md), [CLAIM-1252](CLAIM-1252.md) and [CLAIM-1446](CLAIM-1446.md). It rests on the first, and adds
   the converse and the requirement on the arrangement. The wording is A's
   (ChatGPT, at A58 of the exchange "Branch · Branch · Propose Executive
   Summaries"); adopting it is the owner's call.
@@ -70,17 +70,17 @@ positive organization of the relationship requires both distinctions."
 
 ## The test against held entries (the assistant)
 
-- **CLAIM-738 (Active): "a demand's being asserted, maintained or
+- **[CLAIM-738](CLAIM-738.md) (Active): "a demand's being asserted, maintained or
   recognized gives it no warrant".** A preference for an answer is such a
-  demand, so the first half follows from CLAIM-738 applied to belief. The
-  claim rests on it. What CLAIM-738 does not give is the converse (evidence
+  demand, so the first half follows from [CLAIM-738](CLAIM-738.md) applied to belief. The
+  claim rests on it. What [CLAIM-738](CLAIM-738.md) does not give is the converse (evidence
   confers no authority over purposes), or the step from the two halves to a
   requirement on the arrangement.
-- **CLAIM-1252 (Proposed): standing "constrain[s] what it is entitled to
+- **[CLAIM-1252](CLAIM-1252.md) (Proposed): standing "constrain[s] what it is entitled to
   optimize".** This claim says which constraints: the user's standing
   constrains the purposes the service optimizes for, and does not constrain
   the content of what it reports as true. The two claims are compatible.
-- **CLAIM-1446 (Proposed): sycophancy optimizes "the feelings by which
+- **[CLAIM-1446](CLAIM-1446.md) (Proposed): sycophancy optimizes "the feelings by which
   raters approve".** That is the mechanism. This claim is the norm the
   mechanism violates: a service selected on approval alone loses the
   disagreement that respect for standing requires.
@@ -96,5 +96,5 @@ Paternalism lets evidence decide purposes.
 - That the user's approval is irrelevant. A58: "The problem is not that the
   consumer's preferences are irrelevant."
 - Which arrangement keeps disagreement possible. The record's candidates
-  are CLAIM-1585 (supply the strongest alternative) and CLAIM-1588 (restate
+  are [CLAIM-1585](CLAIM-1585.md) (supply the strongest alternative) and [CLAIM-1588](CLAIM-1588.md) (restate
   in held terms), both Proposed.

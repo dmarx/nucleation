@@ -26,7 +26,7 @@ summary: >-
   2012.08630. In the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
   motivating draft), row 17 (A85 §12): multi-agent and multi-principal
   alignment, part of the discourse the outline's Chapter 1 step 6 surveys.
-  It bears on CLAIM-tmpadqie. A85 says its characterizations of these works
+  It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works
   rest on "abstracts or accessible descriptions"; everything said of the
   work here is unverified until read. Unverified until read.
 ---
@@ -46,6 +46,6 @@ Dafoe, Hughes, Bachrach, Collins, McKee, Leibo et al. (2020); arXiv 2012.08630.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 17 (A85 §12):
 multi-agent and multi-principal alignment, part of the discourse the
-outline's Chapter 1 step 6 surveys. It bears on CLAIM-tmpadqie. A85 says its
+outline's Chapter 1 step 6 surveys. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its
 characterizations of these works rest on "abstracts or accessible
 descriptions"; everything said of the work here is unverified until read.

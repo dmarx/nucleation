@@ -44,10 +44,10 @@ summary: >-
   A81 §2.5 of the exchange "Branch · Branch · Propose Executive Summaries"
   (ChatGPT, 2026-12-01), its "Consequence for the positive alignment
   architecture", which A calls "one of the strongest new formulations
-  available to the manuscript". It joins CLAIM-1575 (the assistant's,
-  accepted by the owner) and the owner's CLAIM-1580 to CLAIM-727 and
-  CLAIM-737; the join to a consumer's
-  requirements was asserted and no entry held it. CLAIM-tmpsh027 is the
+  available to the manuscript". It joins [CLAIM-1575](CLAIM-1575.md) (the assistant's,
+  accepted by the owner) and the owner's [CLAIM-1580](CLAIM-1580.md) to [CLAIM-727](CLAIM-727.md) and
+  [CLAIM-737](CLAIM-737.md); the join to a consumer's
+  requirements was asserted and no entry held it. [CLAIM-tmpsh027](CLAIM-tmpsh027.md) is the
   failure it guards against. The wording is A's (ChatGPT, at A81 of the
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
@@ -75,19 +75,19 @@ development.**"
 
 ## Its parts
 
-- **CLAIM-1575** (Active; the assistant's, accepted by the owner): a capability's utility is its
+- **[CLAIM-1575](CLAIM-1575.md)** (Active; the assistant's, accepted by the owner): a capability's utility is its
   coverage under the distribution of questions the inquiry reaches once it
   holds it, and can be zero under the present distribution. So its value
   cannot be read off the consumer's present demands.
-- **CLAIM-1580** (Active, the owner's): intelligence is a model of how
+- **[CLAIM-1580](CLAIM-1580.md)** (Active, the owner's): intelligence is a model of how
   inquiry moves its questions, under its going on and under a new
   capability. So a service can have that foresight where the consumer
   lacks it.
-- **CLAIM-727** (Active): authority over a decision does not carry
+- **[CLAIM-727](CLAIM-727.md)** (Active): authority over a decision does not carry
   authority over the conditions of its challenge; an actor's own judgment
   that it has met the constraints on it cannot always establish that it
   has.
-- **CLAIM-737** (Proposed): that a capability should be limited and that a
+- **[CLAIM-737](CLAIM-737.md)** (Proposed): that a capability should be limited and that a
   given party may limit it are separate conclusions. Read for direction: a
   service right about where an inquiry should go is not thereby the party
   entitled to steer it.
@@ -97,7 +97,7 @@ development.**"
 The first two give the service a reason to help (the consumer cannot price
 what it would gain), the last two deny that foresight carries authority.
 Joined, they give a positive obligation with its limit, which none of them
-states. By ADR-075 it is an independent hypothesis: the four premises hold
+states. By [ADR-075](../decisions.d/ADR-075.md) it is an independent hypothesis: the four premises hold
 in a case where the unforeseen capabilities are never worth the influence
 that offering them brings, and there the first clause is not owed. The
 outline of the organizational-origins-of-misalignment manuscript uses it
@@ -105,15 +105,15 @@ for Chapter 11's "requirements develop through cooperation" (F61).
 
 ## Neighbours
 
-- **CLAIM-tmpsh027** (Proposed): specification capture, a producer
+- **[CLAIM-tmpsh027](CLAIM-tmpsh027.md)** (Proposed): specification capture, a producer
   organizing the consumer's developing requirements around its own
   criterion. This claim's second clause is what separates its help from
   that.
-- **CLAIM-1541** (Proposed): an absence of demand can be an absence of the
+- **[CLAIM-1541](CLAIM-1541.md)** (Proposed): an absence of demand can be an absence of the
   capacity to demand. A81 cites it: help to acquire what is not yet
   demanded answers that absence.
 
 ## What it does not say
 
-What would make the service's influence warranted. CLAIM-tmpsh027's gap
+What would make the service's influence warranted. [CLAIM-tmpsh027](CLAIM-tmpsh027.md)'s gap
 ("Inappropriate" and "warrant" need a standard) is this claim's too.

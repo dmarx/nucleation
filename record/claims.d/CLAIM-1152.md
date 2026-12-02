@@ -139,13 +139,13 @@ stabilization invites the slide A69 warns against: what the filter passes
 is what persists, and what persists is not thereby what is owed. The body
 holds two pieces of it. A44's "Fourier spectra cannot fully characterize
 event-triggered obligations, irreversible harms, or response deadlines"
-covers the rare decisive event, which needs TERM-115's readiness rather
-than a gain. CLAIM-1040, on who sets S_n, covers what counts as noise. A69
+covers the rare decisive event, which needs [TERM-115](../terms.d/TERM-115.md)'s readiness rather
+than a gain. [CLAIM-1040](CLAIM-1040.md), on who sets S_n, covers what counts as noise. A69
 joins them: a fast or rare demand's warrant is fixed by the norm, not by its
 spectrum, so the choice of k is answerable to a classification the filter
 cannot make. A proposed addition to "What it shows, and its limits", waiting
 on the owner: "Frequency does not fix normative importance. The filter
 separates signals by timescale; which of them carry justified requirements
-is settled elsewhere (CLAIM-1040), and a rare or fast one may call for
-readiness the filter cannot give (TERM-115)." The quotations are A's; the
+is settled elsewhere ([CLAIM-1040](CLAIM-1040.md)), and a rare or fast one may call for
+readiness the filter cannot give ([TERM-115](../terms.d/TERM-115.md))." The quotations are A's; the
 note is the assistant's (Claude, in this session).

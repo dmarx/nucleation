@@ -81,6 +81,6 @@ owner's capacity unchanged. A proposed change, waiting on the owner: add a
 step 4, seeded probes (a misfit planted in the record at intervals, of
 matched difficulty, that procedures are kept from flagging first), with the
 owner's detection rate and time to detection as the outcome; and read the
-observational counts only beside them. CASE-262's withdrawal condition
+observational counts only beside them. [CASE-262](../cases.d/CASE-262.md)'s withdrawal condition
 does the same work for learners. The quotations are A's; the note is the
 assistant's (Claude, in this session).

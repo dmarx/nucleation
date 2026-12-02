@@ -40,11 +40,11 @@ rests_on:
 summary: >-
   A85 §9.2 to §9.5 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01). It joins the record's
-  stages of correction (CLAIM-523, CLAIM-732) and its erosion of the
-  capacity to govern (CLAIM-673, CLAIM-577) to the corrigibility
+  stages of correction ([CLAIM-523](CLAIM-523.md), [CLAIM-732](CLAIM-732.md)) and its erosion of the
+  capacity to govern ([CLAIM-673](CLAIM-673.md), [CLAIM-577](CLAIM-577.md)) to the corrigibility
   literature A85 names, none of it registered. It stays within the
-  record's limit on corrigibility as a duty (CLAIM-511 disclaimed, ARG-042
-  Rejected, CLAIM-520). The wording is A's (ChatGPT, at A85 of the
+  record's limit on corrigibility as a duty ([CLAIM-511](CLAIM-511.md) disclaimed, [ARG-042](../arguments.d/ARG-042.md)
+  Rejected, [CLAIM-520](CLAIM-520.md)). The wording is A's (ChatGPT, at A85 of the
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
@@ -77,7 +77,7 @@ A85 §9.4 adds the developmental point: with the model's disposition
 unchanged "over several years", the organization "progressively dismantles
 independent evaluative capabilities because they rarely appear necessary",
 loses the resources for exceptional intervention "under the spend-matching
-mechanism established in CLAIM-577", and becomes dependent on the service.
+mechanism established in [CLAIM-577](CLAIM-577.md)", and becomes dependent on the service.
 "The organization's correctability deteriorates. The model's corrigibility
 has not necessarily changed."
 
@@ -86,28 +86,28 @@ correctability**, not unrestricted susceptibility to alteration."
 
 ## What it rests on
 
-- **Correction is several achievements.** CLAIM-523 [A]: legibility,
+- **Correction is several achievements.** [CLAIM-523](CLAIM-523.md) [A]: legibility,
   volitional efficacy and correctability, each able to fail while the
-  others hold. CLAIM-732 [P]: an objection's success is no greater than
+  others hold. [CLAIM-732](CLAIM-732.md) [P]: an objection's success is no greater than
   that of its weakest stage. A model's cooperation is one stage. A85 §9.3
   writes the chain P(D)P(A|D)P(I|D,A)P(M|D,A,I)P(R|D,A,I,M) and sets
   P(M|·) = 1, and says itself "This is simply a chain-rule decomposition,
   not a universal empirical model of corrigibility." It shows the logical
   separation and nothing more.
-- **Correctability can decline with the model unchanged.** CLAIM-673 [A]:
+- **Correctability can decline with the model unchanged.** [CLAIM-673](CLAIM-673.md) [A]:
   an arrangement that does the work through which a collective's governing
-  capacities are exercised can erode them. CLAIM-577 [A, demonstrated]:
+  capacities are exercised can erode them. [CLAIM-577](CLAIM-577.md) [A, demonstrated]:
   budgets set to the last period's peak spend never rise, so transitions
   above the holding cost are lost. Neither mentions a model. Holding the
   model's disposition fixed while either runs is A85 §9.4's case.
-- **Correctability is conditional.** CLAIM-520 [A, demonstrated]: the value
+- **Correctability is conditional.** [CLAIM-520](CLAIM-520.md) [A, demonstrated]: the value
   of keeping a corrective capacity depends on objectives, uncertainty and
   cost.
 
-## How it earns an entry (ADR-075)
+## How it earns an entry ([ADR-075](../decisions.d/ADR-075.md))
 
 As an explanatory integration: it states a comparison the components
-leave open. None of CLAIM-523, CLAIM-732, CLAIM-673 or CLAIM-577 says
+leave open. None of [CLAIM-523](CLAIM-523.md), [CLAIM-732](CLAIM-732.md), [CLAIM-673](CLAIM-673.md) or [CLAIM-577](CLAIM-577.md) says
 anything about a participant's disposition toward correction. This claim
 predicts that an intervention on the model's corrigibility alone does not
 restore an organization's correctability where recognition, authorization,
@@ -118,7 +118,7 @@ held fixed. Its `defeated_if` is that comparison going the other way.
 ## What it does not say
 
 - It does not say an organization ought to keep its corrigibility. That is
-  CLAIM-511, which the record holds as disclaimed. ARG-042, from correction
+  [CLAIM-511](CLAIM-511.md), which the record holds as disclaimed. [ARG-042](../arguments.d/ARG-042.md), from correction
   studies to that duty, is Rejected. A85 §9.5 cites both and keeps within
   them: "An organization need not remain responsive to every person seeking
   to modify it."

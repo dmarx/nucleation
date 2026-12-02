@@ -96,7 +96,7 @@ stability does not "generally establish perfect predictive accuracy, the
 disappearance of every Goodhart effect, or degradation of the environment",
 and presents this as a narrowing of the claim.
 
-Read in TERM-183's sense, it is an objection, CLAIM-tmpvz8qw. In a
+Read in [TERM-183](../terms.d/TERM-183.md)'s sense, it is an objection, [CLAIM-tmpvz8qw](CLAIM-tmpvz8qw.md). In a
 construction the assistant ran, a Bayes-optimal ranking at its stable point
 is right about at most 69% of pages, and its signal keeps 0.22 of the one
 bit it carried before use. That meets this claim's own defeat condition, a
@@ -111,4 +111,4 @@ The second half, the Campbell effect at stability and the gap to the
 performative optimum, is untouched. Proposed change, which waits on the
 owner: restate the first half as "removes the lag between the ranking and
 the web it faces", and leave the removal of the Goodhart effect to signals
-costly to forge (CLAIM-1397). No status change.
+costly to forge ([CLAIM-1397](CLAIM-1397.md)). No status change.

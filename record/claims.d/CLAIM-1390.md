@@ -165,13 +165,13 @@ it adds two things the earlier drafts did not.
   declared policy. The loss of one corroborating result can weaken the
   evidence without independently determining the same consequence. A
   dependency-aware architecture should preserve the distinction." That is
-  the record's own split between `rests_on` and `corroborates` (ADR-044),
-  carried from claims to permissions, and A cites CLAIM-293 and CLAIM-664
+  the record's own split between `rests_on` and `corroborates` ([ADR-044](../decisions.d/ADR-044.md)),
+  carried from claims to permissions, and A cites [CLAIM-293](CLAIM-293.md) and [CLAIM-664](CLAIM-664.md)
   for it: the topology of support does not fix revision, and the record
   computes no withdrawals.
 - **Flagging is not deciding.** §10.15.4: "The architecture must
   distinguish the identification of an affected permission from the
-  authoritative determination of its current status." CLAIM-664's rule,
+  authoritative determination of its current status." [CLAIM-664](CLAIM-664.md)'s rule,
   that retiring an entry reports its dependants and leaves their fate to
   a judgment, is the claim-side form. §10.15.6 adds that targeted
   reconsideration is "a form of stored constitutional work" that "does not

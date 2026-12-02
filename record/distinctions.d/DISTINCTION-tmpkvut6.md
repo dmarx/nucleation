@@ -58,10 +58,10 @@ summary: >-
   A77 §3.1 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01): "Distinguish the
   genesis, validity and realization of a norm", three questions that "can
-  receive different answers", with the correction that CLAIM-1326
+  receive different answers", with the correction that [CLAIM-1326](../claims.d/CLAIM-1326.md)
   "concerns the persistence of an operative obligation" and "does not
   independently establish that a morally valid obligation persists". The
-  three sides are held as CLAIM-1284, CLAIM-725 and CLAIM-523; no entry
+  three sides are held as [CLAIM-1284](../claims.d/CLAIM-1284.md), [CLAIM-725](../claims.d/CLAIM-725.md) and [CLAIM-523](../claims.d/CLAIM-523.md); no entry
   named them together. The binding of each question to its claim is the
   assistant's. The wording is A's (ChatGPT, at A77 of the exchange "Branch
   · Branch · Propose Executive Summaries"); adopting it is the owner's
@@ -69,7 +69,7 @@ summary: >-
 works:
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 CLAIM-1212 CLAIM-671 SYNTHESIS-125 — Proposed; the genesis side, the operative obligation A77 corrects, the held claim on reliance, the owner's supposed bridge, and the account A cites -->
+<!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 CLAIM-1212 CLAIM-671 — Proposed; the genesis side, the operative obligation A77 corrects, the held claim on reliance, the owner's supposed bridge, and the account A cites -->
 
 # DISTINCTION-tmpkvut6: How a norm arose, whether it binds and whether it is effective are three questions
 
@@ -92,32 +92,32 @@ continue reproducing a norm whose justification has disappeared."
 
 On the record:
 
-- **Genesis**, CLAIM-1284 (Proposed, A's): reliance can stabilize a norm,
+- **Genesis**, [CLAIM-1284](../claims.d/CLAIM-1284.md) (Proposed, A's): reliance can stabilize a norm,
   which can then "outlast a weakening of the reasons that first supported
-  it". CLAIM-1212's normalization ladder is the same route ending in an
+  it". [CLAIM-1212](../claims.d/CLAIM-1212.md)'s normalization ladder is the same route ending in an
   operative obligation.
-- **Validity**, CLAIM-725 (Active): a demand's satisfaction condition "does
+- **Validity**, [CLAIM-725](../claims.d/CLAIM-725.md) (Active): a demand's satisfaction condition "does
   not carry its warrant", and "an institution's maintained requirements
   cannot certify their own authority".
-- **Realization**, CLAIM-523 (Active): legibility, volitional efficacy and
+- **Realization**, [CLAIM-523](../claims.d/CLAIM-523.md) (Active): legibility, volitional efficacy and
   correctability, any of which can fail, and none of which "establishes
   that the demand or the revision is justified".
 
 ## Why it matters
 
-A77 §3.1 uses it to correct a reading: CLAIM-1326 "concerns the
+A77 §3.1 uses it to correct a reading: [CLAIM-1326](../claims.d/CLAIM-1326.md) "concerns the
 persistence of an **operative obligation**. It does not independently
 establish that a morally valid obligation persists after its original
 justification disappears." Run together, genesis passes for validity (a
 norm that reliance keeps going looks justified by having lasted), and
 realization passes for validity (a norm that is effective looks binding).
-CLAIM-671's bridge from development to responsibility is a claim about
+[CLAIM-671](../claims.d/CLAIM-671.md)'s bridge from development to responsibility is a claim about
 validity that needs a principle; A77 keeps it apart from the mechanisms of
-CLAIM-1284 and CLAIM-1326: "These should not become conflated."
+[CLAIM-1284](../claims.d/CLAIM-1284.md) and [CLAIM-1326](../claims.d/CLAIM-1326.md): "These should not become conflated."
 
 ## What it does not say
 
 Not that genesis is irrelevant to validity: how a norm arose (knowingly
 induced reliance, say) can bear on whether it binds, which is
-QUESTION-538's question. The distinction says only that answering one
+[QUESTION-538](../questions.d/QUESTION-538.md)'s question. The distinction says only that answering one
 question does not answer the other.

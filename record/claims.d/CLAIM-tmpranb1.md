@@ -127,14 +127,14 @@ appropriately authorized procedures of revision."
 What it adds, in A's voice: the first two are this claim's two responses;
 the third is not a relief of incompatibility at all, since the complex can
 stay the same while the participants' claims become more or less
-consequential. It is held in substance by CLAIM-tmpf62fr ("the standing of
+consequential. It is held in substance by [CLAIM-tmpf62fr](CLAIM-tmpf62fr.md) ("the standing of
 its participants ... and the organization of its authority" among what
-alignment realizes) and, as a duty, by CLAIM-624; and the capacities it
-names are those CLAIM-tmpap8r1 says support must preserve. So it is noted
+alignment realizes) and, as a duty, by [CLAIM-624](CLAIM-624.md); and the capacities it
+names are those [CLAIM-tmpap8r1](CLAIM-tmpap8r1.md) says support must preserve. So it is noted
 here rather than filed: it widens the list this claim's first sentence
 begins ("Besides allocating ...") and leaves its thesis unchanged.
 
-A premise this claim needs is now filed: CLAIM-tmpxq1nm, that joint
+A premise this claim needs is now filed: [CLAIM-tmpxq1nm](CLAIM-tmpxq1nm.md), that joint
 infeasibility does not defeat a demand's warrant (A54 §5.15.4), without
 which "an incompatibility among justified demands" would lose a demand
 instead of posing a conflict to relieve. The assistant would propose

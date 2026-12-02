@@ -30,7 +30,7 @@ summary: >-
   constitutional steering (Chapter 14), whose F40, "a rule in a model's
   context: precedence does not settle effect where the model classifies
   applicability", is to be filed as the record's answer to it. It bears on
-  CLAIM-tmpv22i3 (executing and questioning a constitution without authority
+  [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) (executing and questioning a constitution without authority
   to amend it). The outline had left its registration as the owner's call;
   the owner said on 2026-12-02 "file the outstanding works". Unverified
   until read.
@@ -56,6 +56,6 @@ motivating draft), row 20 (A85 §13), for the outline's chapter on
 constitutional steering (Chapter 14), whose F40, "a rule in a model's
 context: precedence does not settle effect where the model classifies
 applicability", is to be filed as the record's answer to it. It bears on
-CLAIM-tmpv22i3 (executing and questioning a constitution without authority
+[CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) (executing and questioning a constitution without authority
 to amend it). The outline had left its registration as the owner's call; the
 owner said on 2026-12-02 "file the outstanding works".

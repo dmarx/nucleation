@@ -103,9 +103,9 @@ manifestations does not independently identify the mechanism. The memory
 architecture should preserve the original resolution conditions. It
 should distinguish solving the obstruction from making its manifestations
 less visible." A says it "extends the fixed-reference principle of
-CLAIM-361 to the organization of developmental memory".
+[CLAIM-361](CLAIM-361.md) to the organization of developmental memory".
 
-That is right, and it sharpens this claim's list. CLAIM-361 (Active) says
+That is right, and it sharpens this claim's list. [CLAIM-361](CLAIM-361.md) (Active) says
 relief must be judged against a fixed reference set of the original
 demands, and that a demand excised or suppressed has changed the
 comparison, not been satisfied. Three of A's four reasons are of that
@@ -115,6 +115,6 @@ could not tell them from the first, a transformed generating relation. So
 of what this claim says to keep, the "circumstances under which a
 resolution would be established" (A35 §17.3, quoted above) is the item
 that lets the memory judge relief at all, and it bears weight beyond
-rediscovery. It adds no new claim: it is CLAIM-361 carried to this one.
+rediscovery. It adds no new claim: it is [CLAIM-361](CLAIM-361.md) carried to this one.
 The note is the assistant's (Claude, in this session); the quotations are
 A's. No status change.

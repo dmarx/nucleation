@@ -25,7 +25,7 @@ summary: >-
   Wagner (2026), AI and Ethics. In the audit A79-A85.md §9 (A85, ChatGPT, of
   that manuscript's motivating draft), row 24 (A85 §16): corrigibility made
   a matter of role-separated governance, close to the outline's F64 and to
-  CLAIM-511. A85 says its characterizations of these works rest on
+  [CLAIM-511](../claims.d/CLAIM-511.md). A85 says its characterizations of these works rest on
   "abstracts or accessible descriptions"; everything said of the work here
   is unverified until read. Unverified until read.
 ---
@@ -45,6 +45,6 @@ Wagner (2026), AI and Ethics.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 24 (A85 §16):
 corrigibility made a matter of role-separated governance, close to the
-outline's F64 and to CLAIM-511. A85 says its characterizations of these
+outline's F64 and to [CLAIM-511](../claims.d/CLAIM-511.md). A85 says its characterizations of these
 works rest on "abstracts or accessible descriptions"; everything said of the
 work here is unverified until read.

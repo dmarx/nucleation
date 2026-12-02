@@ -45,7 +45,7 @@ summary: >-
   Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30): "It can be
   operationally adequate but developmentally inadequate", which A calls "a
   stronger objection to fixed memory ontologies than the observation that
-  different users have different preferences". CLAIM-754 states the
+  different users have different preferences". [CLAIM-754](CLAIM-754.md) states the
   possibility for a learner and has no witness for a schema; the assistant
   supplies one, run, with the condition it needs and three controls, as
   the outline of the organizational-origins-of-misalignment manuscript
@@ -53,7 +53,7 @@ summary: >-
   Branch · Propose Executive Summaries"); the construction is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-754 CLAIM-758 CLAIM-tmpyignp ARG-tmp19ven — Proposed; the frontiers it instances, the learner-side neighbour, and the thesis and route it bears on -->
+<!-- inactive-ok-file: CLAIM-754 CLAIM-758 CLAIM-tmpyignp — Proposed; the frontiers it instances, the learner-side neighbour, and the thesis and route it bears on -->
 
 # CLAIM-tmpjdp78: A memory schema can be operationally adequate and developmentally inadequate
 
@@ -77,7 +77,7 @@ increasingly populated while remaining insufficiently expressive."
 
 ## The construction (the assistant's)
 
-CASE-tmp0z8c6's setting: histories {A, B, C, D}; present demands the t₁
+[CASE-tmp0z8c6](../cases.d/CASE-tmp0z8c6.md)'s setting: histories {A, B, C, D}; present demands the t₁
 profile (coarsest adequate schema AB|CD), later demands the t₂ profile
 (AC|BD). A schema is a partition p with k compiled operations, indexes or
 cached views, materialized per class. Each period it must hold
@@ -90,7 +90,7 @@ work each saves.
 
 - **Operational threshold**: r(AB|CD, k), the least budget that serves the
   present demands.
-- **Developmental threshold**: B*(k), CLAIM-571's bottleneck from AB|CD to
+- **Developmental threshold**: B*(k), [CLAIM-571](CLAIM-571.md)'s bottleneck from AB|CD to
   AC|BD by single-history moves, every intermediate schema adequate for t₁
   or t₂, each move rebuilding the compiled operations of each new class
   while the old ones still serve (a transient m·k per new class).
@@ -140,13 +140,13 @@ condition in all 20,000.
   shows it suffices, not that memories have it.
 - **Present adequacy does not rank schemas.** Both schemas are adequate
   now; which is better depends on the later demands and the budget, which
-  is CLAIM-754's "no scalar measure ... ranks learners ... independently of
+  is [CLAIM-754](CLAIM-754.md)'s "no scalar measure ... ranks learners ... independently of
   context" for a schema.
-- **Not overconsolidation in CLAIM-758's sense.** Nothing here is learned
-  over time; the comparison is between two designs. CLAIM-758's signature
+- **Not overconsolidation in [CLAIM-758](CLAIM-758.md)'s sense.** Nothing here is learned
+  over time; the comparison is between two designs. [CLAIM-758](CLAIM-758.md)'s signature
   is a time course of one learner. A62 §9.15.5 calls the memory case "an
   architectural analogue" that "supplies a research question rather than
   a demonstration"; this construction answers its possibility half only.
 - **Nothing about which schema a user should have.** That needs the later
-  demands, which the user "may not yet know" (A41 §4, in CLAIM-tmpyignp).
-  The route from this claim to CLAIM-tmpyignp is ARG-tmp5czyd.
+  demands, which the user "may not yet know" (A41 §4, in [CLAIM-tmpyignp](CLAIM-tmpyignp.md)).
+  The route from this claim to [CLAIM-tmpyignp](CLAIM-tmpyignp.md) is [ARG-tmp5czyd](../arguments.d/ARG-tmp5czyd.md).

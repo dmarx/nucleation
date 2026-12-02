@@ -111,22 +111,22 @@ A69 of the exchange "Branch · Branch · Propose Executive Summaries"
 (ChatGPT, 2026-11-30 to 2026-12-01) sets out Research Programs IX,
 "Organizational continuity across contributor replacement" (§12.15), and
 XIII, recursive improvement (§12.19), as programmes. Part of what they and
-this lead propose has been run, in simulation, as CASE-348 (LEAD-140's run
-of CASE-255), which this lead does not cite. Row by row:
+this lead propose has been run, in simulation, as [CASE-348](../cases.d/CASE-348.md) ([LEAD-140](LEAD-140.md)'s run
+of [CASE-255](../cases.d/CASE-255.md)), which this lead does not cite. Row by row:
 
-| This lead's row | CASE-348 | How far |
+| This lead's row | [CASE-348](../cases.d/CASE-348.md) | How far |
 |---|---|---|
 | Epistemic capture (self-evaluation against independently governed findings) | the *own*, *external* and *layered* arms, and the score lesion | run: an outside test of products did not catch an improver shedding its own checks; only an outside veto on weakened verification (*layered*) held, 0 of 12 lineages against 4 of 36, Fisher p = 0.56 |
 | Metric capture (compliance counts against discovery-sensitive evaluation) | the *public* arm, judged on ordinary tasks only | in part: public scores matched while single lineages could no longer recover from damage, reported against actual in miniature |
 | Organizational continuity (governed record against conversational memory, across agent replacement) | the transplant (knowledge only, organization only) and the obsolete successor | in part: a record improved a successor only through a procedure that read it |
-| Readiness (maintained against neglected corrective infrastructure) | the damage arms, after CASE-332 | in part: recovery from lesions, not the cost and time of recovery |
+| Readiness (maintained against neglected corrective infrastructure) | the damage arms, after [CASE-332](../cases.d/CASE-332.md) | in part: recovery from lesions, not the cost and time of recovery |
 | Normative displacement; constitutional adaptability; dependence formation | not run | the model cannot add a distinction, and has no principals or human |
 
-The overlap is in mechanism only. CASE-348's collective is a hill-climbing
+The overlap is in mechanism only. [CASE-348](../cases.d/CASE-348.md)'s collective is a hill-climbing
 improver over five settings and a log of moves, not AI agents keeping a
 governed record in prose, and it has one owner's metric, which A13 §12's
 limit (several principals) already flags. So the lead is not done in any
-row; CASE-348 is its pilot for three rows, and its findings (CLAIM-928)
+row; [CASE-348](../cases.d/CASE-348.md) is its pilot for three rows, and its findings ([CLAIM-928](../claims.d/CLAIM-928.md))
 are hypotheses the full study would test. A proposed change, waiting on
-the owner: add CASE-348 to the lead's "Against the record". The note is the
+the owner: add [CASE-348](../cases.d/CASE-348.md) to the lead's "Against the record". The note is the
 assistant's (Claude, in this session).

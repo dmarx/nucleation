@@ -41,10 +41,10 @@ bears_on:
 summary: >-
   A52 §4.10.4 and Proposition 4.11 of the exchange "Branch · Branch ·
   Propose Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01): the
-  invariance of the cycle obstruction under recentering, which CLAIM-538
+  invariance of the cycle obstruction under recentering, which [CLAIM-538](CLAIM-538.md)
   holds, read as "a particularly transparent example of a distinction
   between a persistent obstruction and its local manifestations". It
-  gives CLAIM-tmp9xli3 its first formal instance; neither entry cites the
+  gives [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md) its first formal instance; neither entry cites the
   other. The condition that the offsets persist while assignments turn
   over is the assistant's, since A's invariance is under recentering and
   not over time. The wording is A's (ChatGPT, at A52 of the exchange
@@ -56,7 +56,7 @@ summary: >-
 
 ## The claim
 
-CLAIM-538's setting: a finite oriented graph G of contexts, each with a
+[CLAIM-538](CLAIM-538.md)'s setting: a finite oriented graph G of contexts, each with a
 value x_v, whose overlaps carry preferred offsets a and tolerances δ, with
 D the incidence (coboundary) map. A52 §4.10.4 recenters the local
 descriptions by a vertex assignment h, so that "a′ = a + Dh" and
@@ -75,7 +75,7 @@ with the edge currently displaying the largest mismatch. It is identified
 through a relation that survives changes in the location of that
 mismatch."
 
-Against CLAIM-tmp9xli3's three conditions:
+Against [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s three conditions:
 
 1. **A distinguishable generating relation.** The class [a] generates every
    residual: for any assignment x, the residual Dx − a lies in −a + im D,
@@ -89,22 +89,22 @@ Against CLAIM-tmp9xli3's three conditions:
    class predicts that before any repair is tried, and names the moves
    that can relieve: change the offsets by something outside im D (a
    change of requirements), or widen the tolerances until no cycle ratio
-   exceeds one (CLAIM-538's criterion). That is CLAIM-588's split between
+   exceeds one ([CLAIM-538](CLAIM-538.md)'s criterion). That is [CLAIM-588](CLAIM-588.md)'s split between
    relieving and redistributing, made exact on one construction.
 
 ## The gap filled
 
 A's invariance is under recentering, a change of description at one
-time, while CLAIM-tmp9xli3 asks for a relation that "persists across
+time, while [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md) asks for a relation that "persists across
 changes in particular manifestations". The assistant reads the turnover as
 the assignments x changing (successive local repairs, each a recentering)
 while the offsets a, the requirements on the overlaps, are held. Under
 that condition the class persists by the algebra above. If the offsets
 change as fast as the assignments, nothing persists and the cycle is no
-individuated object by CLAIM-tmp9xli3's criterion. So the claim is
+individuated object by [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s criterion. So the claim is
 conditional, and the condition is a rate difference between requirements
 and repairs, which is the owner's U16 reading of how obstructions come to
-be individuated (CLAIM-tmp9xli3's summary).
+be individuated ([CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s summary).
 
 ## What it does not say
 
@@ -112,11 +112,11 @@ be individuated (CLAIM-tmp9xli3's summary).
   compatibility complex supplies the additional correspondence maps
   required for a sheaf or cohomological interpretation", and "An
   arbitrary minimal non-face should not be described as a topological
-  obstruction without establishing the relevant structure." CLAIM-153
+  obstruction without establishing the relevant structure." [CLAIM-153](CLAIM-153.md)
   holds the same caution.
 - **Not that the class is an agent or self-maintaining.** It is
-  individuated descriptively and dynamically in TERM-088's senses, as
-  CLAIM-tmp9xli3 says; A52 §4.11.4: "We do not imply that the obstruction
+  individuated descriptively and dynamically in [TERM-088](../terms.d/TERM-088.md)'s senses, as
+  [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md) says; A52 §4.11.4: "We do not imply that the obstruction
   thereby becomes an autonomous agent."
 - **Not that redistribution is worthless.** A52 §4.18.2: redistributing
   "can be fairer, less costly or more compatible with other

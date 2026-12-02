@@ -39,7 +39,7 @@ summary: >-
   A50 §3.16.3 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), from the manuscript
   sketch: the step that links the owner's portfolio account
-  (CLAIM-tmp9vzzs) to frustration (CLAIM-347), and the bridge from the
+  ([CLAIM-tmp9vzzs](CLAIM-tmp9vzzs.md)) to frustration ([CLAIM-347](CLAIM-347.md)), and the bridge from the
   sketch's Section 3 to its Section 4. The construction in the body, which
   the audit of A50 (item 5.7) found missing, is the assistant's (Claude, in
   this session). Outline item F8 of the work
@@ -68,22 +68,22 @@ to the timescale of its individual realizations."
 
 ## What it rests on
 
-- CLAIM-tmp9vzzs, the owner's (U16 of "Propose Executive Summaries"): a
+- [CLAIM-tmp9vzzs](CLAIM-tmp9vzzs.md), the owner's (U16 of "Propose Executive Summaries"): a
   service becomes complex through the portfolio it keeps over its horizon.
   A34 §5.4's conditions on it, "persistence, heterogeneity and coupling",
   name persistence without the mechanism; this claim supplies it.
-- CLAIM-347: frustration is the downward-closed complex of jointly
+- [CLAIM-347](CLAIM-347.md): frustration is the downward-closed complex of jointly
   satisfiable demands, with the minimal conflicts as its minimal non-faces.
   Two transactions each satisfiable alone and not together are such a
   minimal non-face, created by the commitment and absent without it.
-- The timescale clause is CLAIM-331's temporal facet of levels (Active):
+- The timescale clause is [CLAIM-331](CLAIM-331.md)'s temporal facet of levels (Active):
   the commitment is slower than the transactions it conditions. That
   recurring interference is then individuated by the rate difference is
-  CLAIM-478's (Proposed) and is not claimed here.
+  [CLAIM-478](CLAIM-478.md)'s (Proposed) and is not claimed here.
 
 ## A construction (the assistant's)
 
-CASE-212's complex with a time index, at its smallest. Capacity 1 per
+[CASE-212](../cases.d/CASE-212.md)'s complex with a time index, at its smallest. Capacity 1 per
 period; each transaction needs 1 unit in its own period; a commitment
 reserves k units for L periods after the transaction that made it. Run with
 `python3 -I` on 2026-12-02:
@@ -127,8 +127,8 @@ the timescale of its individual realizations".
   show persistence without it.
 - That the interference is frustration rather than scarcity. In the
   construction a capacity of 1.5 relieves it, so it is scarcity in
-  CASE-212's terms. It becomes frustration when what the commitment holds
+  [CASE-212](../cases.d/CASE-212.md)'s terms. It becomes frustration when what the commitment holds
   is not more of the same resource but a configuration the later demand
-  cannot share, as CASE-212's triple is met by no configuration at any
+  cannot share, as [CASE-212](../cases.d/CASE-212.md)'s triple is met by no configuration at any
   budget. The claim's last clause is conditioned accordingly; the audit's
   lead did not draw the line, and the construction is what showed it.

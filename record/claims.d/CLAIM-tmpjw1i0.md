@@ -38,20 +38,20 @@ summary: >-
   A's reply, A71 §13.21.8 of the exchange "Branch · Branch · Propose
   Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), to the
   objection that distributed alignment only relocates the problem
-  (CLAIM-tmp6bim1). It rests on the record's finding that a regime, the
+  ([CLAIM-tmp6bim1](CLAIM-tmp6bim1.md)). It rests on the record's finding that a regime, the
   governance among regimes and the capacity to transform it fail
-  separately (CLAIM-025), and that unity of activity does not need unity of
-  authority (CLAIM-1220). CLAIM-1241's common-mode failure is its limit.
+  separately ([CLAIM-025](CLAIM-025.md)), and that unity of activity does not need unity of
+  authority ([CLAIM-1220](CLAIM-1220.md)). [CLAIM-1241](CLAIM-1241.md)'s common-mode failure is its limit.
   The wording is A's (ChatGPT, at A71 of the exchange "Branch · Branch ·
   Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1220 CLAIM-1241 CLAIM-1390 — Proposed; a premise, the limit, and the claim the objection is against -->
+<!-- inactive-ok-file: CLAIM-1220 CLAIM-1241 — Proposed; a premise, the limit, and the claim the objection is against -->
 
 # CLAIM-tmpjw1i0: Distributing alignment differentiates the problem into separately governable relations rather than relocating it
 
 ## The claim
 
-A71 §13.21.8, the reply to its own objection (CLAIM-tmp6bim1):
+A71 §13.21.8, the reply to its own objection ([CLAIM-tmp6bim1](CLAIM-tmp6bim1.md)):
 
 > The proposed account does not attempt to eliminate the problem through
 > relocation.
@@ -67,12 +67,12 @@ A71 §13.21.8, the reply to its own objection (CLAIM-tmp6bim1):
 
 ## Why it holds
 
-- **Separate failure.** CLAIM-025 [A]: an operative regime, the governing
+- **Separate failure.** [CLAIM-025](CLAIM-025.md) [A]: an operative regime, the governing
   organization among regimes and the capacity to transform it persist or
   fail separately. Where functions fail separately, one can detect or
   correct another's failure. A single optimizer that holds them all has
   one failure, and nothing outside it to notice.
-- **No unity of authority needed.** CLAIM-1220 [P]: coordinated activity
+- **No unity of authority needed.** [CLAIM-1220](CLAIM-1220.md) [P]: coordinated activity
   can be had "through differentiated jurisdictions and maintained
   interfaces". So differentiating authority does not have to cost the
   organization its unity.
@@ -80,12 +80,12 @@ A71 §13.21.8, the reply to its own objection (CLAIM-tmp6bim1):
   in the same exchange, says higher-order inquiry "need not establish an
   infinite regress", since the organization "can maintain differentiated
   authorities, reciprocal constraints, public standards and appropriate
-  routes to external or collective reconsideration". CLAIM-1220's
+  routes to external or collective reconsideration". [CLAIM-1220](CLAIM-1220.md)'s
   differentiated jurisdictions are the record's version of that answer.
 
 ## What it does not say
 
-It does not say distribution is enough. CLAIM-1241 [P] is its limit:
+It does not say distribution is enough. [CLAIM-1241](CLAIM-1241.md) [P] is its limit:
 formally independent checks fail together where a shared disposition
 governs whether they are used. Differentiation helps only as far as the
 dispositions to check are independent, which is the first clause of

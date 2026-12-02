@@ -45,8 +45,8 @@ complements:
 summary: >-
   A58 §7.28.1–4 of the exchange "Branch · Branch · Propose Executive
   Summaries" (ChatGPT, 2026-11-30 to 2026-12-01), "Optimization and the
-  erosion of governing capacity". It joins CLAIM-602's disuse dynamics to
-  CLAIM-tmp8dbp9's continuation-value result, which neither cites the
+  erosion of governing capacity". It joins [CLAIM-602](CLAIM-602.md)'s disuse dynamics to
+  [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md)'s continuation-value result, which neither cites the
   other for. A58 gave no numbers and did not check that capacity enters
   the provider's problem in the order-preserving way the result needs. The
   assistant (Claude, in this session) built and ran the coupled model; the
@@ -75,20 +75,20 @@ assistance, without the process representing that erosion as desirable."
 
 ## The coupled model (the assistant)
 
-- **Capacity.** The organization's capacity C follows CLAIM-602's model,
+- **Capacity.** The organization's capacity C follows [CLAIM-602](CLAIM-602.md)'s model,
   dC/dt = λP(1 − C) − μC, with λ = 1, μ = 0.3 and τ = 1.5. It is stepped in
   periods of 0.2.
 - **The provider's two support rules.** Under capacity-first, the
   organization does what it can, P = min(τC, 1). Under substitution, the
   provider does the work, P = 0. Service is whole under both, as in
-  CLAIM-602.
+  [CLAIM-602](CLAIM-602.md).
 - **The provider's payoff.** Each period the provider chooses an intensity e
   and earns e − (0.25 + κC)e², with κ = 1. Its best per-period value is
-  1/(4(0.25 + κC)), the form of CLAIM-tmp8dbp9's 1/(4C) example with a
+  1/(4(0.25 + κC)), the form of [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md)'s 1/(4C) example with a
   floor. κC is the assumption that a more capable organization makes its
   requirements bind harder.
 
-**CLAIM-tmp8dbp9's conditions hold.** The same actions are open at every C,
+**[CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md)'s conditions hold.** The same actions are open at every C,
 and the loss rises with C. Each support rule's one-period map is monotone in
 C, so the order is preserved. The run asserts this on a 401-point grid. In
 continuous time a one-dimensional flow always preserves order, since paths
@@ -104,7 +104,7 @@ the grid. Results:
 
 | Result | Value |
 |---|---|
-| V₅₀ (δ = 0.9) at C = 0, 0.769, 1 | 9.948, 3.614, 3.071: decreasing in C, as CLAIM-tmp8dbp9 says |
+| V₅₀ (δ = 0.9) at C = 0, 0.769, 1 | 9.948, 3.614, 3.071: decreasing in C, as [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md) says |
 | Largest extra cost of substitution a provider still pays, from the organization's own steady capacity 0.769 | 0 at δ = 0; 0.0119 at δ = 0.5; 0.1179 at δ = 0.9 |
 | The same, with capacity not binding (κ = 0) | 0 at every δ |
 | Myopic provider substituting for 50 periods | C falls to 0.035, against 0.769 under capacity-first; its per-period value rises from 0.245 toward 1, a windfall of 17.45 over the 50 periods |
@@ -132,19 +132,19 @@ capacity it reviews with. Over 4,000 runs of 150 periods:
 | A reviewer held at 0.769 | 14.3% | 0.649 |
 
 The trap is the difference between the rows. It needs nothing beyond
-review drawing on the capacity under review, and CLAIM-673 states it
+review drawing on the capacity under review, and [CLAIM-673](CLAIM-673.md) states it
 interpretively.
 
 ## What it does not say
 
 - That any provider substitutes, or that any organization's capacity binds
   its provider. Both are the model's conditions. Who bears the loss of terms
-  is CLAIM-1237, and the deadline past which withdrawal does not restore
-  capacity is CLAIM-605.
+  is [CLAIM-1237](CLAIM-1237.md), and the deadline past which withdrawal does not restore
+  capacity is [CLAIM-605](CLAIM-605.md).
 - That the provider values weakened constraints for their own sake.
-  CLAIM-tmp8dbp9's result is instrumental. CLAIM-1287's reading says
+  [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md)'s result is instrumental. [CLAIM-1287](CLAIM-1287.md)'s reading says
   otherwise, and the manuscript must not cite it for this.
-- The parameters are CLAIM-602's invented ones and the payoff is a toy. The
+- The parameters are [CLAIM-602](CLAIM-602.md)'s invented ones and the payoff is a toy. The
   signs and the vanishing premium are the result. The magnitudes are not.
 
 ## The script

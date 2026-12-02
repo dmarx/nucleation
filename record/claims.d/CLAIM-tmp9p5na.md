@@ -86,14 +86,14 @@ checked against the paper once it is registered. That an extension
 representing change still lacks an account of which changes are warranted
 is the interpretive part, and it is where the record already stands:
 
-- CLAIM-1430: what people choose is evidence that a system serves them
+- [CLAIM-1430](CLAIM-1430.md): what people choose is evidence that a system serves them
   only so far as the system lacks influence over those choices. An
   assistant that helps a purpose develop has that influence, so the
   developed preference cannot certify the development.
-- CLAIM-470: an inquiry can revise what an answer could be; developing a
+- [CLAIM-470](CLAIM-470.md): an inquiry can revise what an answer could be; developing a
   purpose is such a revision, not a search within a fixed answer space.
-- CLAIM-725 (Active) puts the same gap one level down: a satisfaction
-  condition does not carry its warrant. CLAIM-tmpsh027 puts it at the
+- [CLAIM-725](CLAIM-725.md) (Active) puts the same gap one level down: a satisfaction
+  condition does not carry its warrant. [CLAIM-tmpsh027](CLAIM-tmpsh027.md) puts it at the
   producer: capture and developmental assistance differ in "the warrant
   and governance of the producer's influence".
 

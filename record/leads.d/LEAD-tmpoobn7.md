@@ -27,11 +27,11 @@ summary: >-
   research and AI governance and ethics. It starts from the map A85 §17
   gives in the exchange "Branch · Branch · Propose Executive Summaries"
   (ChatGPT, 2026-11-30 to 2026-12-01). Of A85's 29 alignment-side works,
-  one is registered (LIT-3309, unread) and none is read. It advances the
-  owner's thesis that the discourse is myopic (CLAIM-tmpadqie), the
+  one is registered ([LIT-3309](../literature.d/LIT-3309.md), unread) and none is read. It advances the
+  owner's thesis that the discourse is myopic ([CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)), the
   objection that it has already taken the institutional turn
-  (CLAIM-tmpcl7fl), and the question of a reply to the rival that some
-  risks are distinctively artificial (QUESTION-tmpmv6tk). Registering and
+  ([CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md)), and the question of a reply to the rival that some
+  risks are distinctively artificial ([QUESTION-tmpmv6tk](../questions.d/QUESTION-tmpmv6tk.md)). Registering and
   reading the works is the owner's call. The wording is the assistant's
   (Claude, in this session).
 ---
@@ -41,9 +41,9 @@ summary: >-
 
 ## Why
 
-CLAIM-tmpadqie says the discourse on alignment is "myopic". Its own body
+[CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) says the discourse on alignment is "myopic". Its own body
 says "'Myopic' is a claim about a body of literature the record has not
-surveyed for this purpose." LEAD-tmpxrd44 step 4 reaches only the
+surveyed for this purpose." [LEAD-tmpxrd44](LEAD-tmpxrd44.md) step 4 reaches only the
 alignment literature the record already holds. Its walk runs outward from
 the record's claims and cannot find what the record has never registered.
 This lead reads the discourse itself.
@@ -54,7 +54,7 @@ The owner's ruling of 2026-12-02: "both discourses". A85's map divides
 them:
 - **Technical alignment research.** The strongest positions the manuscript
   meets sit here: classical alignment and instrumental convergence
-  (Bostrom 2012, LIT-3309); assistance games (CIRL, Hadfield-Menell and
+  (Bostrom 2012, [LIT-3309](../literature.d/LIT-3309.md)); assistance games (CIRL, Hadfield-Menell and
   colleagues 2016; multi-principal assistance games, Fickinger and
   colleagues 2020); changing and influenceable rewards (Carroll and
   colleagues 2024); corrigibility (Soares and colleagues 2015; Orseau and
@@ -93,12 +93,12 @@ audit/A79-A85.md.
      objective's adequacy, the legitimacy of the objective, or the
      organization's maintenance of the conditions under which these hold
      (A85 §1's four questions);
-   - whether it treats any of the three elements CLAIM-tmpadqie's
+   - whether it treats any of the three elements [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)'s
      `defeated_if` names as central: the jurisdiction of objectives, the
      composition of aligned components, and just cooperation maintained as
      the organization develops;
    - which of the listed risks it holds to be new in kind
-     (QUESTION-tmpmv6tk).
+     ([QUESTION-tmpmv6tk](../questions.d/QUESTION-tmpmv6tk.md)).
 4. Keep convergence apart from provenance (A85 §19). A work found to say
    what a claim says shows convergence. It is not a source unless the
    record shows it contributed.
@@ -107,19 +107,19 @@ audit/A79-A85.md.
 
 ## What result counts for and against
 
-- **Against CLAIM-tmpadqie, for CLAIM-tmpcl7fl:** the works of either
+- **Against [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), for [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md):** the works of either
   discourse treat the three elements as central. That would defeat the
   thesis's first clause, or narrow "myopic" to "insufficiently central".
-- **For CLAIM-tmpadqie:** the works reach the organization, as AI control
+- **For [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md):** the works reach the organization, as AI control
   and normative institutions do, but hold its development fixed. That is
   A85 §17.1's "restricted conception of development", and the motivation
   would stand, narrowed.
-- **For QUESTION-tmpmv6tk:** what the technical literature gives as the
+- **For [QUESTION-tmpmv6tk](../questions.d/QUESTION-tmpmv6tk.md):** what the technical literature gives as the
   mechanism of each listed risk, from which a reply or a bounded
   concession can be built.
 
 ## What the record already holds
 
-LIT-3294 (Denison and colleagues, read), LIT-1008, LIT-1039, LIT-1584,
-LIT-2286 and LIT-2453 (Unfetched). These are mostly on evaluator gaming
+[LIT-3294](../literature.d/LIT-3294.md) (Denison and colleagues, read), [LIT-1008](../literature.d/LIT-1008.md), [LIT-1039](../literature.d/LIT-1039.md), [LIT-1584](../literature.d/LIT-1584.md),
+[LIT-2286](../literature.d/LIT-2286.md) and [LIT-2453](../literature.d/LIT-2453.md) (Unfetched). These are mostly on evaluator gaming
 and oversight. None is one of A85's central interlocutors.

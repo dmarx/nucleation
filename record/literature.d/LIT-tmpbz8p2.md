@@ -29,7 +29,7 @@ summary: >-
   A79-A85.md §9 (A85, ChatGPT, of that manuscript's motivating draft), row
   11 (A85 §9.1): the corrigibility literature, interlocutor of the outline's
   F64, "a corrigible model does not make a correctable organization", to be
-  filed as a claim resting on CLAIM-523 within the limit of CLAIM-511.
+  filed as a claim resting on [CLAIM-523](../claims.d/CLAIM-523.md) within the limit of [CLAIM-511](../claims.d/CLAIM-511.md).
   Unverified until read.
 ---
 
@@ -49,4 +49,4 @@ Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 11 (A85 §9.1): the
 corrigibility literature, interlocutor of the outline's F64, "a corrigible
 model does not make a correctable organization", to be filed as a claim
-resting on CLAIM-523 within the limit of CLAIM-511.
+resting on [CLAIM-523](../claims.d/CLAIM-523.md) within the limit of [CLAIM-511](../claims.d/CLAIM-511.md).
