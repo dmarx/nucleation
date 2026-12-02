@@ -22,6 +22,15 @@ used:
     v2 was the lead's own revision on the owner's thesis ruling, not a
     run of this brief. The brief gained a revision mode (v2) for v3, from
     eleven audits of a second motivating draft.
+- date: '2026-12-02'
+  pr: the pull request adding ADR-tmp5zynh
+  outcome: >-
+    v2 in revise mode, OUTLINE v3 from eleven audits and three owner
+    rulings sent mid-run. Fourteen chapters, twenty appendices, 923 codes
+    checked by script; 70 items to file, eight edges and five
+    corrections routed in 6c. It caught what the audits missed: three
+    "missing" grounds were already corroborates edges, invisible because
+    the tree lacks the CI-written converses.
 ---
 
 # Brief: draft a manuscript's outline
