@@ -130,20 +130,20 @@ The owner, in the workshop of the manuscript
 organizational-origins-of-misalignment: "we should probably demarcate a
 clear distinction between jurisdiction as scope of authority, and
 jurisdiction as scope of *influence*. The word 'jurisdiction' (imho)
-carries the former implication, but I believe CLAIM-1400's sense is the
+carries the former implication, but I believe [CLAIM-1400](../claims.d/CLAIM-1400.md)'s sense is the
 latter. I'd propose that what an agent is authorized to affect is only
 relevant insofar as that governs the reach of their effect."
 
 This distinction already held the two senses apart as authorized
-jurisdiction (TERM-181) and effective reach (TERM-tmpranqq). The owner's
+jurisdiction ([TERM-181](../terms.d/TERM-181.md)) and effective reach ([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). The owner's
 reading settles three things it left open:
 
-- TERM-181 is the authorized domain, in its version 2 (W1 of the outline).
-- CLAIM-1400 is about effective reach, in its version 2. The last bullet
+- [TERM-181](../terms.d/TERM-181.md) is the authorized domain, in its version 2 (W1 of the outline).
+- [CLAIM-1400](../claims.d/CLAIM-1400.md) is about effective reach, in its version 2. The last bullet
   above ("sometimes the grant and sometimes the reach") is resolved in
   favour of reach.
 - For the question of harm, the sides are ordered: authorization matters
-  only through the reach it governs (CLAIM-tmpufy2l, the owner's).
+  only through the reach it governs ([CLAIM-tmpufy2l](../claims.d/CLAIM-tmpufy2l.md), the owner's).
 
 The other sides keep their roles for the questions of competence and
 justification. The wording is the assistant's (Claude, in this session).

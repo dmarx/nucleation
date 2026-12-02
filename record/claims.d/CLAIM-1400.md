@@ -112,12 +112,12 @@ carries the former implication, but I believe CLAIM-1400's sense is the
 latter. I'd propose that what an agent is authorized to affect is only
 relevant insofar as that governs the reach of their effect."
 
-DISTINCTION-tmpnhzl6 already separated the two senses and noted that this
+[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) already separated the two senses and noted that this
 claim used both: "granted authority" in A6 §3 and "the distribution of
 causal authority" in A6 §4. Version 2 states the claim in effective reach
-(TERM-tmpranqq). It now rests on the owner's CLAIM-tmpufy2l, which
+([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). It now rests on the owner's [CLAIM-tmpufy2l](CLAIM-tmpufy2l.md), which
 says authorization bears on harm only through the reach it governs, and
-it keeps TERM-181 as the authorized side. The title and defeater change
+it keeps [TERM-181](../terms.d/TERM-181.md) as the authorized side. The title and defeater change
 to match. The three theses above read with "reach" for "jurisdiction",
 and the third is still the claim's empirical content. The revision is the
 owner's reading; the wording is the assistant's (Claude, in this
