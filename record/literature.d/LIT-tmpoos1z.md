@@ -35,7 +35,7 @@ summary: >-
 
 <!-- inactive-ok-file: CLAIM-1397 TERM-183 DISTINCTION-003 CLAIM-1410 SYNTHESIS-128 — Proposed; the entries this registration bears on -->
 
-# LIT-tmpoos1z: "Categorizing Variants of Goodhart's Law"
+# LIT-tmpoos1z: Categorizing Variants of Goodhart's Law
 
 Manheim and Garrabrant (2018); arXiv 1803.04585.
 
