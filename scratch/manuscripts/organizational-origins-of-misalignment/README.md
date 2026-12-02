@@ -2,12 +2,12 @@
 
 # The Organizational Origins of Misalignment: working directory
 
-**Status: outline only.** No draft from the record has been written yet.
-The motivating outline is ChatGPT's A43 of the exchange "Propose Executive
-Summaries" (2026-11-30), kept verbatim in `motivating/A43-outline.md`. The
-owner's last turn, U23, asks for the full draft ("Flesh out the new draft,
-please.") and was not answered in the exchange. Writing it follows the
-write-manuscript skill (ADR-143) and U23's rulings below.
+**Status: outline v6, for the owner to workshop before drafting**
+(write-manuscript step 2a, ADR-tmp5zynh). `OUTLINE.md` is seeded from
+ChatGPT's A43 of the exchange "Propose Executive Summaries" (2026-11-30),
+kept verbatim in `motivating/A43-outline.md`, as audited in the exchange's
+curation entry, and governed by the owner's rulings below, U23 first. No
+prose is drafted until the owner's go on the outline.
 
 ## Which work this is
 
@@ -111,7 +111,10 @@ owner's; what A did with it is in the exchange.
    "Established foundations" against "New ... synthesis" is replaced by
    provenance walked back through `rests_on` and `grounds` to the
    literature the borrowed ideas come from (LEAD-tmpxrd44).
-4. **A different centre.** The purpose is "communicating why the broader
+4. **Superseded by the thesis ruling of 2026-12-02** (see the OUTLINE
+   log, v2): the course correction is the motivation, left implicit, and
+   the thesis is that so-called alignment is an organizational problem that
+   precedes AI. As first written: **A different centre.** The purpose is "communicating why the broader
    discourse around "alignment" is myopic and overdue for a course
    correction" (CLAIM-tmpadqie). In A43's outline the critique of the
    discourse is one subsection, §1.1 "The limitations of model-centric
@@ -164,3 +167,8 @@ owner's; what A did with it is in the exchange.
 |---|---|
 | `README.md` | This file |
 | `motivating/A43-outline.md` | A43 verbatim (transcript lines 18495 to 19835), the outline U23 rules on |
+| `OUTLINE.md` | The outline, v3, with its log |
+| `motivating/sketch/A46.md` to `A85.md` | ChatGPT's manuscript sketch and its phase-II installments, verbatim (A46 to A85 of the branch exchange "Branch · Branch · Propose Executive Summaries"), written after the owner's edited U23 |
+| `motivating/sketch/turns-short.md` | The branch exchange's short turns, verbatim, including the owner's edited U23 ("Flesh out the new manuscript sketch, please. Generate one section at a time ...") |
+| `audit/A46-A48.md`, `A50.md`, `A52.md`, `A54.md`, `A56-A71.md`, `A58.md`, `A60-A69.md`, `A62-A64.md`, `A67-A83.md`, `A73-A77.md`, `A79-A85.md` | The eleven audits of the sketch against outline v2 (brief `motivating-draft-audit` v1); v3 takes or declines each recommendation (OUTLINE §6a) |
+| `analysis/audit_a46_a48_checks.py`, `analysis/audit_a50_checks.py` | The audits' numerical checks |

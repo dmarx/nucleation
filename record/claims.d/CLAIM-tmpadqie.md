@@ -9,7 +9,7 @@ statement: >-
   consequential, which objectives may govern which levers, whether aligned
   components compose into an aligned whole, and whether that organization
   stays just as it develops
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,17 @@ defeated_if: >-
   that the argument corrects nothing; or a showing that the organizational
   problems the argument names reduce to model-level alignment, so that
   solving the latter solves them.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Rests on CLAIM-tmpw406m as well. The owner ruled on 2026-12-02 that
+    this claim is the alignment manuscript's motivation, not its thesis
+    ("the manuscript's motivation, not its thesis"), and that the thesis is
+    closer to "so called 'alignment' is an organizational problem that
+    precedes AI", filed as CLAIM-tmpw406m. The course correction follows
+    from that thesis and is left implicit in the argument. The statement
+    is unchanged.
 tags:
 - society-and-governance
 - ethics
@@ -31,6 +42,7 @@ line:
 works:
 - organizational-origins-of-misalignment
 rests_on:
+- CLAIM-tmpw406m
 - CLAIM-1398
 - CLAIM-1357
 - CLAIM-1390
@@ -45,6 +57,7 @@ summary: >-
   all Proposed. The record has not surveyed the discourse it diagnoses;
   [LEAD-tmpxrd44](../leads.d/LEAD-tmpxrd44.md) starts on the provenance the owner asks for.
 ---
+<!-- inactive-ok-file: CLAIM-tmpw406m — Proposed; the thesis this motivation follows from, named in the version-2 history -->
 <!-- inactive-ok-file: CLAIM-1398 CLAIM-1357 CLAIM-1390 — Proposed; the owner's and A's claims this one rests on -->
 
 # CLAIM-tmpadqie: The discourse on alignment is myopic and overdue for a course correction
