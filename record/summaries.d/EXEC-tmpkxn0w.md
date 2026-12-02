@@ -1,7 +1,15 @@
 ---
-status: Proposed
+status: Current
 title: 'Contextual pragmatic information transport'
+version: 2
 date: '2026-12-02'
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Set Current at the owner's word of 2026-12-02: "set the execs
+    current". Promoted the same day from the line's workshop summary,
+    written from its line view (ADR-tmprvith). The text is unchanged.
 tags:
 - pragmatics
 - philosophy-of-language
