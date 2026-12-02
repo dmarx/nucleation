@@ -196,6 +196,8 @@ summary: >-
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md), and returned to
   CLAIM under its own code on 2026-11-08 (ADR-084).
 ---
+
+<!-- inactive-ok-file: CLAIM-722 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-685 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: THEORY-1818 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: CASE-247 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
@@ -538,3 +540,7 @@ violations to become knowable are not only channels but members able to use
 them. A18 does not argue the extension and says its "normative grounds and
 limits … require independent argument"; it is filed as A's question,
 [QUESTION-557](../questions.d/QUESTION-557.md), not as a revision here. The claim is unchanged.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §10
+
+A14 §10 (exchange l.4404-4433) sets material repair beside institutional correction (diagnostic tools beside "Independent observation and investigation", service manuals beside "Records of policies, decisions, and their grounds", repair authorization beside "Standing to challenge and revise") and calls the right to repair "structurally analogous" to this claim, which it reads, faithfully, as concerning "the maintenance of feasible means through which justified standards can constrain an organization". Its institutional principle: "Those who are legitimately entitled to the functioning of an arrangement may also have claims concerning the preservation of the means through which its failures can be identified and corrected." Its qualification: "Merely being affected by an arrangement does not establish unrestricted authority to change it." What the exchange adds is the bearer's side: this claim states a duty of the organization; A states a claim of those entitled to its functioning. It leaves "legitimately entitled" undefined, and a valid claim without the means to make it effective is CLAIM-722's gap. Nothing is filed for the principle; no change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

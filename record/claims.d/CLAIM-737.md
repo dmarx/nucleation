@@ -157,3 +157,7 @@ depends entirely on unchecked discretion."
   answerability (the note of 2026-11-17 on [TERM-124](../terms.d/TERM-124.md)).
 - Not that polycentric or divided authority is legitimate. A49 §12, after
   Ostrom: "no organizational form guarantees legitimacy."
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §13
+
+A14 §13 (exchange l.4598-4618) draws this claim's split for repair restrictions without citing it: "There is an important difference between requiring that a repair meet an independently warranted standard and requiring that a repair be performed exclusively by the original manufacturer. The former need not entail the latter." The grounds of a restriction (safety, validation: "A complex medical device, aircraft control system, or critical infrastructure component may require specialized training, validation, or controlled access") do not settle who may restrict or perform the work. A bounds access too: information for a repair "does not necessarily entail entitlement to every trade secret", and cites CLAIM-749 (Active) correctly: "The ethics of repairability cannot be derived from dependence alone." A specimen of this claim, unfiled as a case; CLAIM-tmpdoodk files the residual governance it limits. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

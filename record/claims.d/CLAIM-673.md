@@ -90,6 +90,8 @@ summary: >-
   condition. Filed on 2026-11-13 from the items the first filing left. The
   wording is A's; adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1561 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's account of dependency against division of labour, cited with its standing -->
 <!-- inactive-ok-file: CASE-262 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 
@@ -159,3 +161,7 @@ not for a collective's judgment.
 <!-- inactive-ok-block: CLAIM-876 CLAIM-877 CLAIM-624 — new or Proposed; filed or cited for LEAD-131 -->
 
 For [LEAD-131](../leads.d/LEAD-131.md). "Arrangement" here declares no sense; [TERM-074](../terms.d/TERM-074.md)'s default, sense 1, fits its use, and the "collective" is the party whose governing capacity erodes, not the arrangement. Whether the erosion breaches [CLAIM-624](CLAIM-624.md)'s duty waited on that duty's bearer. On [CLAIM-876](CLAIM-876.md), where the duty falls on the arrangement's controllers, the integration passes [ADR-075](../decisions.d/ADR-075.md)'s test once narrowed to the capacities a justified standard's violations need, and adds a deadline to the duty: after [CLAIM-605](CLAIM-605.md)'s point of no recovery the breach is complete before any violation is recorded. On [CLAIM-877](CLAIM-877.md), it holds only where an agent-institution governs the arrangement. The integration itself is not filed. No status change.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §4
+
+A14 §4 (exchange l.4181-4212) applies this claim to repair: "When users are systematically excluded from maintaining and understanding their technological environment, the corresponding competencies and communities of practice may deteriorate. Eventually, removing the restrictions may no longer suffice to restore effective independence. The legal right can be restored faster than the capability necessary to exercise it." The last sentence is this claim with CLAIM-605's deadline (Active) read for a legal remedy: lifting a restriction restores the permission at once and the capability only by relearning, and not at all past the deadline. CLAIM-1561 (Proposed) states the same for suppressed knowledge in an organization. A cites the claim correctly, as Active. TERM-tmph6ia5 names the capability whose loss is meant. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
