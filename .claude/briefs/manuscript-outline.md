@@ -1,6 +1,6 @@
 ---
 name: manuscript-outline
-version: 1
+version: 2
 status: current
 purpose: >-
   Draft a manuscript's outline (write-manuscript step 2a, ADR-tmp5zynh),
@@ -16,6 +16,12 @@ used:
     audit's misfits and voices, and marked eleven gaps. A sample
     provenance walk found the normative core reaches no literature by
     relations. Six questions for the owner.
+- date: '2026-12-02'
+  pr: the pull request adding ADR-tmp5zynh
+  outcome: >-
+    v2 was the lead's own revision on the owner's thesis ruling, not a
+    run of this brief. The brief gained a revision mode (v2) for v3, from
+    eleven audits of a second motivating draft.
 ---
 
 # Brief: draft a manuscript's outline
@@ -32,6 +38,10 @@ used:
   use, and where they are listed.
 - `{LINES}`: the lines the manuscript draws on.
 - `{OUT}`: `{WORK}/OUTLINE.md`.
+- `{MODE}`: `draft` (a first version) or `revise` (a new version of an
+  existing outline, from new audits or the owner's comments).
+- `{INPUTS}`: in `revise` mode, what the new version takes in: audit
+  files, the owner's comments, a draft and its review.
 
 ## Rules
 
@@ -85,6 +95,27 @@ used:
    drafting.
 9. **Log**: v1, the date, and "drafted for the first workshop".
 
+## In `revise` mode
+
+- Start from the current `{OUT}` and keep its shape, its sections 1 to 8
+  above. Bump the version in the header and the log.
+- **Every ruling in the log still governs**, the latest first. An input
+  that cuts against one is declined, and the log says so.
+- **Take each input's recommendation or decline it, and say which.** In
+  a section 6a, "What v<N> took from its inputs", list each
+  recommendation by input file: taken (where), declined (why), or left
+  for the owner (moved to the questions).
+- **Open every code you add**, as in a draft. An audit's citation is a
+  lead, not a check.
+- New ideas an input proposes to file are not outline steps until filed.
+  Mark such a step "to be filed (ChatGPT's voice)" and list it in a
+  section 6b, "To file before drafting", with the input that proposed it.
+- Corrections an input finds in held entries (a wrong proof step, a
+  miscount, a missing `grounds`) go in a section 6c, "Corrections to the
+  record", for the lead to route. Do not edit the record.
+- Keep the outline a plan. Growth is expected where the record holds
+  steps the last version lacked; do not pad.
+
 ## Your reply
 
 Under 40 lines:
@@ -96,8 +127,13 @@ Under 40 lines:
 
 ## Known failure modes
 
-None yet.
+- **The motivating draft's frame leaking in** (v1 audit): drafts argued
+  against the alignment discourse outright, against the owner's ruling
+  that the correction stay implicit. Check each step's wording against
+  the thesis ruling.
 
 ## Changes
 
+- v2 (2026-12-02): a `revise` mode, with sections 6a to 6c. Before its
+  first revision run.
 - v1 (2026-12-02): first version.
