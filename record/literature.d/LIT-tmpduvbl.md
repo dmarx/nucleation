@@ -33,11 +33,11 @@ summary: >-
   objects of alignment (instructions, intentions, preferences, interests,
   values) and of principles that could be fairly endorsed. The outline
   engages it as research that meets the organizational problem, not as a
-  concession. It bears on CLAIM-tmpadqie, as evidence that the discourse is
+  concession. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), as evidence that the discourse is
   less myopic than that claim says, and on the manuscript's thesis claim,
   "So-called alignment is an organizational problem that precedes AI", filed
-  in pull request #925 and not yet on staging; and it is input to
-  LEAD-tmpxrd44's step 4. Unverified until read.
+  in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on staging; and it is input to
+  [LEAD-tmpxrd44](../leads.d/LEAD-tmpxrd44.md)'s step 4. Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpadqie — Proposed; the entries this registration bears on -->
@@ -60,8 +60,8 @@ alignment discourse for the outline's Chapter 1 step 6: its account of the
 objects of alignment (instructions, intentions, preferences, interests,
 values) and of principles that could be fairly endorsed. The outline engages
 it as research that meets the organizational problem, not as a concession.
-It bears on CLAIM-tmpadqie, as evidence that the discourse is less myopic
+It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), as evidence that the discourse is less myopic
 than that claim says, and on the manuscript's thesis claim, "So-called
 alignment is an organizational problem that precedes AI", filed in pull
-request #925 and not yet on staging; and it is input to LEAD-tmpxrd44's step
+request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on staging; and it is input to [LEAD-tmpxrd44](../leads.d/LEAD-tmpxrd44.md)'s step
 4.

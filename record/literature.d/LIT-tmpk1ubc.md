@@ -24,8 +24,8 @@ implementations: []
 summary: >-
   Christiano, Shlegeris and Amodei (2018); arXiv 1810.08575. In the audit
   A79-A85.md §9 (A85, ChatGPT, of that manuscript's motivating draft), row
-  16 (A85 §11.1), with debate, as scalable oversight. It bears on CLAIM-1393
-  and CLAIM-tmpadqie. A85 says its characterizations of these works rest on
+  16 (A85 §11.1), with debate, as scalable oversight. It bears on [CLAIM-1393](../claims.d/CLAIM-1393.md)
+  and [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works rest on
   "abstracts or accessible descriptions"; everything said of the work here
   is unverified until read. Unverified until read.
 ---
@@ -44,7 +44,7 @@ Christiano, Shlegeris and Amodei (2018); arXiv 1810.08575.
 
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 16 (A85 §11.1), with
-debate, as scalable oversight. It bears on CLAIM-1393 and CLAIM-tmpadqie.
+debate, as scalable oversight. It bears on [CLAIM-1393](../claims.d/CLAIM-1393.md) and [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md).
 A85 says its characterizations of these works rest on "abstracts or
 accessible descriptions"; everything said of the work here is unverified
 until read.

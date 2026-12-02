@@ -26,7 +26,7 @@ summary: >-
   audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's motivating draft),
   row 25 (A85 §16), among recent work on oversight and control, which A85
   offers as the discourse already reaching governance. It bears on
-  CLAIM-tmpadqie and the outline's F64. A85 says its characterizations of
+  [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and the outline's F64. A85 says its characterizations of
   these works rest on "abstracts or accessible descriptions"; everything
   said of the work here is unverified until read. Unverified until read.
 ---
@@ -46,7 +46,7 @@ Nguyen, Nguyen, O'Sullivan and Nguyen (2026), Minds and Machines.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 25 (A85 §16), among
 recent work on oversight and control, which A85 offers as the discourse
-already reaching governance. It bears on CLAIM-tmpadqie and the outline's
+already reaching governance. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) and the outline's
 F64. A85 says its characterizations of these works rest on "abstracts or
 accessible descriptions"; everything said of the work here is unverified
 until read.

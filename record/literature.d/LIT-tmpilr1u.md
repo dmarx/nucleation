@@ -26,7 +26,7 @@ summary: >-
   2012.14536. In the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
   motivating draft), row 19 (A85 §12.2): CIRL extended to several
   principals, part of the discourse the outline's Chapter 1 step 6 surveys.
-  It bears on CLAIM-tmpadqie. A85 says its characterizations of these works
+  It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works
   rest on "abstracts or accessible descriptions"; everything said of the
   work here is unverified until read. Unverified until read.
 ---
@@ -46,6 +46,6 @@ Fickinger, Zhuang, Critch, Hadfield-Menell and Russell (2020); arXiv 2012.14536.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 19 (A85 §12.2): CIRL
 extended to several principals, part of the discourse the outline's Chapter
-1 step 6 surveys. It bears on CLAIM-tmpadqie. A85 says its characterizations
+1 step 6 surveys. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations
 of these works rest on "abstracts or accessible descriptions"; everything
 said of the work here is unverified until read.

@@ -25,7 +25,7 @@ summary: >-
   Gabriel and Keeling (2025), Philosophical Studies. In the audit A79-A85.md
   §9 (A85, ChatGPT, of that manuscript's motivating draft), row 6 (A85 §6),
   and one of the three works of the "institutional turn" the outline's F67
-  files as an objection to CLAIM-tmpadqie, evidence toward its first
+  files as an objection to [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), evidence toward its first
   defeater. A85 says its characterizations of these works rest on "abstracts
   or accessible descriptions"; everything said of the work here is
   unverified until read. Unverified until read.
@@ -46,6 +46,6 @@ Gabriel and Keeling (2025), Philosophical Studies.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 6 (A85 §6), and one of
 the three works of the "institutional turn" the outline's F67 files as an
-objection to CLAIM-tmpadqie, evidence toward its first defeater. A85 says
+objection to [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), evidence toward its first defeater. A85 says
 its characterizations of these works rest on "abstracts or accessible
 descriptions"; everything said of the work here is unverified until read.

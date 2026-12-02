@@ -32,7 +32,7 @@ summary: >-
   §6b) and in the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
   motivating draft), row 21 (A85 §13), beside Constitutional AI, for the
   outline's Chapter 14: who writes and amends a model's constitution. It
-  bears on CLAIM-tmpv22i3 and on the outline's F40. Unverified until read.
+  bears on [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) and on the outline's F40. Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-tmpv22i3 — Proposed; the entries this registration bears on -->
@@ -53,4 +53,4 @@ organizational-origins-of-misalignment, outline item F70
 and in the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
 motivating draft), row 21 (A85 §13), beside Constitutional AI, for the
 outline's Chapter 14: who writes and amends a model's constitution. It bears
-on CLAIM-tmpv22i3 and on the outline's F40.
+on [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) and on the outline's F40.

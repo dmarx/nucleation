@@ -25,13 +25,13 @@ implementations: []
 summary: >-
   Selbst, boyd, Friedler, Venkatasubramanian and Vertesi (2019), FAT* 2019,
   59-68. In the audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's
-  motivating draft), row 23 (A85 §15), and named in NOTE-1760, NOTE-1289 and
-  NOTE-2031: abstraction traps, the error of aligning a component while
+  motivating draft), row 23 (A85 §15), and named in [NOTE-1760](../notes.d/NOTE-1760.md), [NOTE-1289](../notes.d/NOTE-1289.md) and
+  [NOTE-2031](../notes.d/NOTE-2031.md): abstraction traps, the error of aligning a component while
   abstracting away the system it serves, which is the outline's point that
   an aligned model and an aligned organization are distinct achievements
-  (CLAIM-1390). It bears on the manuscript's thesis claim, "So-called
+  ([CLAIM-1390](../claims.d/CLAIM-1390.md)). It bears on the manuscript's thesis claim, "So-called
   alignment is an organizational problem that precedes AI", filed in pull
-  request #925 and not yet on staging. Unverified until read.
+  request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on staging. Unverified until read.
 ---
 
 <!-- inactive-ok-file: CLAIM-1390 — Proposed; the entries this registration bears on -->
@@ -48,9 +48,9 @@ Selbst, boyd, Friedler, Venkatasubramanian and Vertesi (2019), FAT* 2019, 59-68.
 
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 23 (A85 §15), and named
-in NOTE-1760, NOTE-1289 and NOTE-2031: abstraction traps, the error of
+in [NOTE-1760](../notes.d/NOTE-1760.md), [NOTE-1289](../notes.d/NOTE-1289.md) and [NOTE-2031](../notes.d/NOTE-2031.md): abstraction traps, the error of
 aligning a component while abstracting away the system it serves, which is
 the outline's point that an aligned model and an aligned organization are
-distinct achievements (CLAIM-1390). It bears on the manuscript's thesis
+distinct achievements ([CLAIM-1390](../claims.d/CLAIM-1390.md)). It bears on the manuscript's thesis
 claim, "So-called alignment is an organizational problem that precedes AI",
-filed in pull request #925 and not yet on staging.
+filed in pull request [#925](https://github.com/dmarx/nucleation/issues/925) and not yet on staging.

@@ -29,7 +29,7 @@ summary: >-
   Institute, Essays & Scholarship (26-2 Knight First Amend. Inst.). In the
   audit A79-A85.md §9 (A85, ChatGPT, of that manuscript's motivating draft),
   row 9 (A85 §8), and one of the three works of the "institutional turn" the
-  outline's F67 files as an objection to CLAIM-tmpadqie. Its page says it
+  outline's F67 files as an objection to [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). Its page says it
   draws on Hadfield and Weingast's account of normative social order, the
   source A85 row 10 names without a work. A85 says its characterizations of
   these works rest on "abstracts or accessible descriptions"; everything
@@ -51,7 +51,7 @@ Hadfield, Trivedi and Hadfield-Menell (2026), Knight First Amendment Institute, 
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 9 (A85 §8), and one of
 the three works of the "institutional turn" the outline's F67 files as an
-objection to CLAIM-tmpadqie. Its page says it draws on Hadfield and
+objection to [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). Its page says it draws on Hadfield and
 Weingast's account of normative social order, the source A85 row 10 names
 without a work. A85 says its characterizations of these works rest on
 "abstracts or accessible descriptions"; everything said of the work here is

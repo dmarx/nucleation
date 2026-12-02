@@ -9,4 +9,4 @@
   learning; Topkis 1978; Bostrom's Superintelligence; and the alignment
   and governance works of A85's map of the literature. CIRL and the
   off-switch game, left unfiled as ML practice on 2026-10-18, are filed
-  under ADR-048.
+  under [ADR-048](record/decisions.d/ADR-048.md).

@@ -25,7 +25,7 @@ summary: >-
   Critch and Krueger (2020); arXiv 2006.04948. In the audit A79-A85.md §9
   (A85, ChatGPT, of that manuscript's motivating draft), row 18 (A85 §12),
   with Dafoe et al., on delegation between many humans and many systems. It
-  bears on CLAIM-tmpadqie. A85 says its characterizations of these works
+  bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works
   rest on "abstracts or accessible descriptions"; everything said of the
   work here is unverified until read. Unverified until read.
 ---
@@ -45,6 +45,6 @@ Critch and Krueger (2020); arXiv 2006.04948.
 Deferred. Unread, it grounds nothing. In the audit A79-A85.md §9 (A85,
 ChatGPT, of that manuscript's motivating draft), row 18 (A85 §12), with
 Dafoe et al., on delegation between many humans and many systems. It bears
-on CLAIM-tmpadqie. A85 says its characterizations of these works rest on
+on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md). A85 says its characterizations of these works rest on
 "abstracts or accessible descriptions"; everything said of the work here is
 unverified until read.

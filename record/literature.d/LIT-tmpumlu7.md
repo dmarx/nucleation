@@ -30,9 +30,9 @@ summary: >-
   manuscript organizational-origins-of-misalignment, outline item F70
   (scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md,
   §6b), and in the audits A79-A85.md item 3.10 and A58.md item 3.7 as cited
-  and unregistered. CLAIM-1406 defines a shortcut from it and LEAD-286 plans
-  its reading. It bears on CLAIM-1406, CLAIM-1457, CLAIM-1428, TERM-184 and
-  DISTINCTION-002, the outline's Chapter 9 step 5 (shortcut learning as
+  and unregistered. [CLAIM-1406](../claims.d/CLAIM-1406.md) defines a shortcut from it and [LEAD-286](../leads.d/LEAD-286.md) plans
+  its reading. It bears on [CLAIM-1406](../claims.d/CLAIM-1406.md), [CLAIM-1457](../claims.d/CLAIM-1457.md), [CLAIM-1428](../claims.d/CLAIM-1428.md), [TERM-184](../terms.d/TERM-184.md) and
+  [DISTINCTION-002](../distinctions.d/DISTINCTION-002.md), the outline's Chapter 9 step 5 (shortcut learning as
   jurisdiction). Unverified until read.
 ---
 
@@ -52,7 +52,7 @@ Deferred. Unread, it grounds nothing. Named in the manuscript
 organizational-origins-of-misalignment, outline item F70
 (scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md,
 §6b), and in the audits A79-A85.md item 3.10 and A58.md item 3.7 as cited
-and unregistered. CLAIM-1406 defines a shortcut from it and LEAD-286 plans
-its reading. It bears on CLAIM-1406, CLAIM-1457, CLAIM-1428, TERM-184 and
-DISTINCTION-002, the outline's Chapter 9 step 5 (shortcut learning as
+and unregistered. [CLAIM-1406](../claims.d/CLAIM-1406.md) defines a shortcut from it and [LEAD-286](../leads.d/LEAD-286.md) plans
+its reading. It bears on [CLAIM-1406](../claims.d/CLAIM-1406.md), [CLAIM-1457](../claims.d/CLAIM-1457.md), [CLAIM-1428](../claims.d/CLAIM-1428.md), [TERM-184](../terms.d/TERM-184.md) and
+[DISTINCTION-002](../distinctions.d/DISTINCTION-002.md), the outline's Chapter 9 step 5 (shortcut learning as
 jurisdiction).
