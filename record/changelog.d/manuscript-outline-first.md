@@ -1,6 +1,6 @@
 ### Added
 
-- **Manuscripts are outline-first** (ADR-tmp5zynh, at the owner's word).
+- **Manuscripts are outline-first** ([ADR-tmp5zynh](record/decisions.d/ADR-tmp5zynh.md), at the owner's word).
   The write-manuscript skill gains two steps:
   - an outline, seeded from the motivating draft and workshopped with the
     owner before any prose;

@@ -12,7 +12,7 @@ summary: >-
   we can use that to seed the outline. workshop the outline before
   drafting the manuscript, and then after realizing the manuscript use
   that to motivate revising the outline to guide subsequent modifications
-  to the draft." A manuscript under ADR-143 now has an outline,
+  to the draft." A manuscript under [ADR-143](ADR-143.md) now has an outline,
   `OUTLINE.md` in its directory. The motivating draft seeds it, and each
   of its steps names the entry that holds it. It is workshopped with the
   owner before any prose is drafted. After a draft and its review, the
@@ -28,7 +28,7 @@ summary: >-
 
 ## Context
 
-ADR-143 sets out how a manuscript is written from the record:
+[ADR-143](ADR-143.md) sets out how a manuscript is written from the record:
 - the work and its membership;
 - the motivating draft's audit;
 - digests and analysis;
@@ -62,8 +62,8 @@ draft from there").
   - what it needs that the record lacks;
   - which of the owner's rulings bear on it.
 - **The motivating draft seeds the outline**, after its audit
-  (ADR-143's fifth invariant). With no motivating draft, the work's
-  blurb and its lines' views (ADR-tmprvith) seed it.
+  ([ADR-143](ADR-143.md)'s fifth invariant). With no motivating draft, the work's
+  blurb and its lines' views ([ADR-tmprvith](ADR-tmprvith.md)) seed it.
 - **The outline is workshopped before drafting.** It is put to the owner
   in its pull request, revised on the owner's comments, and each ruling
   is logged. Drafting starts at the owner's go. Digests and analysis may
@@ -78,7 +78,7 @@ draft from there").
   It goes to the owner. The revisions to the draft follow it.
 - **Structure changes in the outline first.** A refresh begins there.
 
-These are steps 2a and 8a of the write-manuscript skill. ADR-143's
+These are steps 2a and 8a of the write-manuscript skill. [ADR-143](ADR-143.md)'s
 invariants are unchanged; this adds to its protocol.
 
 ## Alternatives considered
@@ -98,4 +98,4 @@ invariants are unchanged; this adds to its protocol.
 - **The write-manuscript skill gains steps 2a and 8a.** Its drafting step
   drafts from the outline.
 - **A brief for the outliner** is persisted in
-  `.claude/briefs/manuscript-outline.md` (ADR-tmphui0u).
+  `.claude/briefs/manuscript-outline.md` ([ADR-tmphui0u](ADR-tmphui0u.md)).
