@@ -123,3 +123,32 @@ and its standard is [QUESTION-485](../questions.d/QUESTION-485.md)'s open questi
   "jurisdiction" is sometimes the grant ("granted authority") and sometimes
   the reach ("the distribution of causal authority"). Read with this
   distinction, its third thesis is about effective reach.
+
+## Note of 2026-12-02: the owner's reading of the two senses
+
+The owner, in the workshop of the manuscript
+organizational-origins-of-misalignment: "we should probably demarcate a
+clear distinction between jurisdiction as scope of authority, and
+jurisdiction as scope of *influence*. The word 'jurisdiction' (imho)
+carries the former implication, but I believe [CLAIM-1400](../claims.d/CLAIM-1400.md)'s sense is the
+latter. I'd propose that what an agent is authorized to affect is only
+relevant insofar as that governs the reach of their effect."
+
+This distinction already held the two senses apart as authorized
+jurisdiction ([TERM-181](../terms.d/TERM-181.md)) and effective reach ([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). The owner's
+reading settles three things it left open:
+
+- What the two sides are called is open. [TERM-181](../terms.d/TERM-181.md)'s name says authority,
+  and the owner reads its use in [CLAIM-1400](../claims.d/CLAIM-1400.md) as influence. The same day,
+  the owner suggested renaming "optimization jurisdiction" toward "scope
+  of influence" and asked that the naming be workshopped on its own. The
+  workbench entry of 2026-12-02 on naming jurisdiction and reach holds the
+  alternatives.
+- [CLAIM-1400](../claims.d/CLAIM-1400.md) is about effective reach, in its version 2. The last bullet
+  above ("sometimes the grant and sometimes the reach") is resolved in
+  favour of reach.
+- For the question of harm, the sides are ordered: authorization matters
+  only through the reach it governs ([CLAIM-tmpufy2l](../claims.d/CLAIM-tmpufy2l.md), the owner's).
+
+The other sides keep their roles for the questions of competence and
+justification. The wording is the assistant's (Claude, in this session).

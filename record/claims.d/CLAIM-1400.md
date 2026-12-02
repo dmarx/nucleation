@@ -3,17 +3,16 @@ number: 1400
 status: Proposed
 formerly:
 - CLAIM-tmpevykb
-title: 'Jurisdiction, not the objective, sets what an optimizer can harm'
-version: 1
+title: 'Effective reach, not the objective, sets what an optimizer can harm'
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
   Cases in which the harm an optimization process does is better predicted
   by the content of its objective or by the optimizer's capability than by
-  the extent of the domain the objective governs, with the jurisdiction
-  measured independently of the harm (LEAD-318); or an argument that
-  every criterion adequate within some domain is adequate in every domain,
-  so that overreach never occurs.
+  its effective reach, with the reach measured independently of the harm
+  (LEAD-318); or an argument that every criterion adequate within some
+  domain is adequate in every domain, so that overreach never occurs.
 tags:
 - society-and-governance
 - agency
@@ -23,19 +22,33 @@ date: '2026-11-26'
 line:
 - rightful-power
 - organizational-normativity
+rests_on:
+- CLAIM-tmpufy2l
 uses:
+- TERM-tmpranqq
 - TERM-181
 complements:
 - CLAIM-1398
 - CLAIM-1287
 statement: >-
   What an optimization process can harm is set less by its objective or
-  its intelligence than by the jurisdiction its objective holds: an
-  objective harmless within its domain becomes pathological when granted
-  authority over decisions for which it is not an adequate criterion, even
-  a benevolent one such as safety, so that a weak optimizer with wide
-  jurisdiction can matter more than a strong one with narrow jurisdiction,
-  and searching for the correct objective is no general solution
+  its intelligence than by its effective reach, the decisions and
+  circumstances it can in fact influence: an objective harmless within its
+  reach becomes pathological when that reach extends over decisions for
+  which it is not an adequate criterion, even a benevolent one such as
+  safety, so that a weak optimizer with wide reach can matter more than a
+  strong one with narrow reach, and searching for the correct objective is
+  no general solution; the authority granted it over decisions bears on
+  the harm only as one of the things that set its reach
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Restated in effective reach (TERM-tmpranqq) at the owner's reading
+    that the claim's "jurisdiction" means scope of influence, not of
+    authority; it now rests on the owner's CLAIM-tmpufy2l. Title and
+    defeater changed to match. Version 1's statement is quoted in the
+    note of 2026-12-02 in the body.
 summary: >-
   A6 §§3–4 of the exchange "Alignment consequences brainstorm" (ChatGPT,
   2026-11-26), on the owner's U4 ([CLAIM-1398](CLAIM-1398.md)), which A6 says it goes
@@ -50,7 +63,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1398 TERM-181 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-1287 TERM-108 — Proposed; the held neighbours -->
 
-# CLAIM-1400: Jurisdiction, not the objective, sets what an optimizer can harm
+# CLAIM-1400: Effective reach, not the objective, sets what an optimizer can harm
 
 ## The claim
 
@@ -97,3 +110,36 @@ third is the claim's empirical content.
 Interpretive. Its third thesis needs jurisdiction measured apart from the
 harm it is meant to explain, or it is true by construction. That is
 [LEAD-318](../leads.d/LEAD-318.md).
+
+## Note of 2026-12-02: version 2, stated in effective reach
+
+The owner, in the workshop of the manuscript
+organizational-origins-of-misalignment: "we should probably demarcate a
+clear distinction between jurisdiction as scope of authority, and
+jurisdiction as scope of *influence*. The word 'jurisdiction' (imho)
+carries the former implication, but I believe CLAIM-1400's sense is the
+latter. I'd propose that what an agent is authorized to affect is only
+relevant insofar as that governs the reach of their effect."
+
+[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) already separated the two senses and noted that this
+claim used both: "granted authority" in A6 §3 and "the distribution of
+causal authority" in A6 §4. Version 2 states the claim in effective reach
+([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). It now rests on the owner's [CLAIM-tmpufy2l](CLAIM-tmpufy2l.md), which
+says authorization bears on harm only through the reach it governs. It
+keeps [TERM-181](../terms.d/TERM-181.md) in `uses` until the naming of the two sides is settled
+(the workbench entry of 2026-12-02 on naming jurisdiction and reach). The title and defeater change
+to match. The three theses above read with "reach" for "jurisdiction",
+and the third is still the claim's empirical content. The revision is the
+owner's reading; the wording is the assistant's (Claude, in this
+session).
+
+Version 1's statement:
+
+> What an optimization process can harm is set less by its objective or
+> its intelligence than by the jurisdiction its objective holds: an
+> objective harmless within its domain becomes pathological when granted
+> authority over decisions for which it is not an adequate criterion, even
+> a benevolent one such as safety, so that a weak optimizer with wide
+> jurisdiction can matter more than a strong one with narrow jurisdiction,
+> and searching for the correct objective is no general solution
+

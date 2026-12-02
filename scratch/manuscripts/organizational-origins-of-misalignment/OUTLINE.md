@@ -16,7 +16,7 @@ Inquiry, Justice, and the Organization of Intelligent Systems* (A43's).
   (the assistant's suggestion after the owner's ruling of 2026-12-02, not
   anyone's ruling).
 
-**Version 7, 2026-12-02** (versions 1 to 6 the same day; see the log).
+**Version 8, 2026-12-02** (versions 1 to 7 the same day; see the log).
 Seeded from ChatGPT's A43 of the exchange "Propose Executive Summaries"
 (`motivating/A43-outline.md`, verbatim), as audited in the curation entry
 of 2026-12-02 03:28:15. v3 takes in eleven audits (`audit/`) of ChatGPT's
@@ -44,12 +44,23 @@ waiting on the owner.
 
 **v7, after PR #930.** The exchange "Philosophical Discourse on Care
 Transfer" (ChatGPT, 2026-12-02) was filed in PR #930: justificatory
-stewardship, with about 45 entries. v7 places them. It adds Chapter 7a,
-numbered so that nothing else moves until the owner rules (§7, question
-2), and pointers in Chapters 1, 3, 5, 6, 7, 9 to 13, 15 and 16. Two
+stewardship, with about 45 entries. v7 places them. It adds a chapter on
+them, numbered 7a in v7 and Chapter 8 since v8, and pointers in Chapters 1, 3, 5, 6, 7, 10 to 14, 16 and 17. Two
 claims of the assistant's and three edges were filed in this outline's
 pull request (#931) where the placing found gaps (§6b, v7). Every code
 cited was opened in the tree at commit 5aef88d0e (staging after #930).
+
+**v8, after the owner's rulings of 2026-12-02.** Chapter 7a becomes Chapter
+8, and v7's Chapters 8 to 16 become 9 to 17 (table below). "Jurisdiction"
+now means scope of authority, and what CLAIM-1400 is about is effective
+reach, scope of influence. CLAIM-1400 is revised to say so (version 2),
+and the owner's CLAIM-tmpufy2l is filed in this
+outline's pull request (#932): authorization bears on what a process can
+harm only through the reach it governs. Chapter 1 step 2 and Chapter 10
+step 2 change to match. What to call the two sides, and whether TERM-181
+is renamed toward "scope of influence", is workshopped on its own (§7,
+question 3). Expected readings for the works the outline cites
+without a reading are filed in their own pull request (§5).
 
 **For the owner to workshop before drafting** (ADR-tmp5zynh;
 write-manuscript step 2a). No prose is drafted until the owner's go.
@@ -140,6 +151,18 @@ are renumbered. §6a and the filings of 2026-12-02 cite v3's numbers.
 | Ch 13 | Ch 15 |
 | Ch 14 | Ch 16 |
 
+### Chapter numbers, v6 and v7 to v8
+
+v8 places v7's Chapter 7a as Chapter 8, so v7's Chapters 8 to 16 move up
+one. The filings of 2026-12-02 (#928 to #931) and their dated notes cite
+v6's or v7's numbers.
+
+| v6 / v7 | v8 |
+|---|---|
+| Ch 1 to Ch 7 | Ch 1 to Ch 7 |
+| (v7) Ch 7a | **Ch 8**, What co-providers owe one another |
+| Ch 8 to Ch 16 | Ch 9 to Ch 17 |
+
 ---
 
 ## 1. Thesis
@@ -159,8 +182,10 @@ enters it as one participant. The thesis rests on:
 - CLAIM-1398 [P, owner]: the paperclip problem is already here, "with no
   AI required", beside the owner's thread CLAIM-060 [A]: a whole's success
   does not establish its parts' good;
-- CLAIM-1400 [P, ChatGPT (ACB)]: jurisdiction, not the objective, sets what
-  an optimizer can harm;
+- CLAIM-1400 [P, ChatGPT (ACB); version 2 the owner's reading]: effective
+  reach, not the objective, sets what an optimizer can harm, and
+  authorization bears on harm only through the reach it governs
+  (CLAIM-tmpufy2l [P, owner]);
 - CLAIM-1357 [P, ChatGPT]: aligning each component does not align what
   they compose;
 - CLAIM-1390 [P, ChatGPT]: the model is a participant, not the sole locus.
@@ -231,7 +256,7 @@ How the outline serves this:
   critique sections (A46 §1.14, A58 §7.32, A60's "preventative against
   developmental" table, A62's apparatus §4, A69's and A71's "course
   correction") are not taken.
-- **The conclusion (Chapter 16)** returns to the thesis and to what would
+- **The conclusion (Chapter 17)** returns to the thesis and to what would
   defeat it. It states the motivation once, as what follows.
 
 **The positive account.** U13 asks for the positive account "we're
@@ -259,7 +284,7 @@ and AI governance and ethics (the owner's ruling of 2026-12-02, log v4).
   is placed in the text or an appendix (§4).
 - **It has no empirical part** (U13). The record's executed studies are
   cited in the chapters whose mechanisms they show. The designs not run
-  are listed once, in Chapter 16 step 5 and Appendix T. The sketch's
+  are listed once, in Chapter 17 step 5 and Appendix T. The sketch's
   research programme (A69) and its empirical Parts (A73 §10, A83 §17) are
   not taken.
 - **It does not replace model-level alignment.** CLAIM-1390 "complements
@@ -333,17 +358,23 @@ the misframing in the problem as framed here (the owner's ruling of
    analogues" are not taken. The analogy carries a narrow criterion
    steering behaviour, not unboundedness or a single fixed objective:
    ARG-264 [P]. Whether a corporation has an objective at all is
-   CLAIM-1396 (Chapter 9, step 3).
-2. **Jurisdiction, not the objective.** CLAIM-1400 [P, ChatGPT (ACB)]; the
-   term is TERM-181 [P, ChatGPT (ACB); not operationalized, LEAD-318 O].
+   CLAIM-1396 (Chapter 10, step 3).
+2. **Reach, not the objective** (v8). CLAIM-1400 [P, ChatGPT (ACB);
+   version 2 the owner's reading]. The owner: "jurisdiction" carries the
+   sense of scope of authority, and CLAIM-1400's sense is scope of
+   influence. So the variable is effective reach (TERM-tmpranqq), and
+   authorization bears on harm only through the reach it governs:
+   CLAIM-tmpufy2l [P, **owner**; #932]. The text keeps the two words apart
+   throughout: **jurisdiction** for what a process is granted, **reach**
+   for what it can affect. The term TERM-181 [P, ChatGPT (ACB); its name under
+   workshop, §7 question 3; not operationalized, LEAD-318 O].
    The four domains of a criterion are DISTINCTION-tmpnhzl6 [P, ChatGPT
    (sketch), binding Claude's; #928, F27]: validated domain
    (TERM-tmpiq223), authorized jurisdiction (TERM-181), legitimate
    jurisdiction (TERM-tmpno7px) and effective reach (TERM-tmpranqq) [all
-   P; #928]. TERM-181's note of 2026-12-02 reads "optimization
-   jurisdiction" as the authorized domain; restating its definition so
-   waits on the owner (§6c, W1). Introduced here; Chapter 4 step 7 gives it
-   its developmental origin and Chapters 9 to 11 derive it.
+   P; #928]. What TERM-181 should name, and be called, is §7
+   question 3 (W1 reopened). Introduced here; Chapter 4 step 7 gives it
+   its developmental origin and Chapters 10 to 12 derive it.
 3. **Non-composition.** A more faithful component can make the whole
    worse. CLAIM-1357 [P, ChatGPT]. Its minimal construction is
    CASE-tmprc3o9 [P, ChatGPT (sketch)'s construction, Claude's run; #928,
@@ -381,7 +412,7 @@ the misframing in the problem as framed here (the owner's ruling of
      **owner**], is the problem with no model in it. The perpetual
      newcomer, CLAIM-tmpp1z8l [P, the phrase the **owner**'s; #930], is
      the same dependence met at every session by a collaborator that keeps
-     no memory; since v7 it complements CLAIM-tmpw406m. Chapter 7a carries
+     no memory; since v7 it complements CLAIM-tmpw406m. Chapter 8 carries
      both.
 6. **Where the discourse already reaches the organization.** Told as
    research that meets the organizational problem, not as concessions:
@@ -426,7 +457,7 @@ the misframing in the problem as framed here (the owner's ruling of
   A85 §17's map and the 31 works registered in PR #929 [all D, unread],
   with LIT-3309 [D] (Bostrom 2012) already on the record. Of the 31,
   Topkis (LIT-tmphm730), Manheim and Garrabrant (LIT-tmpoos1z) and Geirhos
-  et al. (LIT-tmpumlu7) serve Chapters 2, 9 and 10, not the survey.
+  et al. (LIT-tmpumlu7) serve Chapters 2, 10 and 11, not the survey.
   LEAD-tmpxrd44 step 4 now need only sort what the provenance walk
   reaches (its note of 2026-12-02). The record's own holdings: LIT-3294
   (read), LIT-1008, LIT-1039, LIT-1584, LIT-2286, LIT-2453 [Uf]. Reading
@@ -500,12 +531,12 @@ with the model fixed.
    ChatGPT (sketch); #928, F1], on CLAIM-470 and CLAIM-1520: help in
    specifying can be part of the service, and confers no authority to
    settle what the consumer ought to want. Its adverse twin is
-   CLAIM-tmpsh027 [P, ChatGPT (PES)] (Chapters 9 to 11).
+   CLAIM-tmpsh027 [P, ChatGPT (PES)] (Chapters 10 to 12).
 5. **Evaluation as inquiry.** Evaluation is itself a question–answer game,
    and quality assurance governs where its recursion stops: CLAIM-1524 [P].
    Unselected evidence, not action, stops lock-in: CLAIM-342 [A]. Cheap
    production moves the work downstream: CLAIM-1530 [P, **owner**, U3]
-   (Chapter 10 step 4).
+   (Chapter 11 step 4).
 6. **Interrogation.** Hardest queries are not good governance: CLAIM-1012
    [P]. Interrogation is a game only with shared state: CLAIM-1032 [P-dem],
    by ARG-230 [P]; QUESTION-524 [O] on its payoffs. The join to U16's
@@ -615,7 +646,7 @@ act.
    CLAIM-1121 of 2026-12-02, #928, F14). The text says "existential";
    rewording the claim waits on the owner (§6c, W6).
 4. **Acquisition, maintenance and reconfiguration** (new; descriptive
-   here, prescriptive at Chapter 12 step 8).
+   here, prescriptive at Chapter 13 step 8).
    - Cheap to keep is not cheap to acquire: CLAIM-569 [A, dem].
    - Reaching costs more than holding: CLAIM-571 [A, dem], with CASE-233.
    - Reconfiguration slack: TERM-106 [A]; cutting slack to need freezes
@@ -637,8 +668,8 @@ act.
      shrinks: CLAIM-754's body.
    - What persists without its grounds (v7): a constraint kept after its
      reasons are lost can be wrongly dropped or wrongly kept,
-     CLAIM-tmpltweh [P, Claude; #931], the descriptive root of Chapter 7a
-     and of Chapter 13 step 3.
+     CLAIM-tmpltweh [P, Claude; #931], the descriptive root of Chapter 8
+     and of Chapter 14 step 3.
 6. **Composition, time scales and levels** (expanded).
    - Levels have a temporal facet: CLAIM-331 [A, **owner**].
    - Rate differences make structure: CLAIM-478 [P, **owner**, U12], told
@@ -666,7 +697,7 @@ act.
      what is owed. Adding that line to the claim waits on the owner (§6c,
      W8).
    - What counts as noise must be governed: CLAIM-1040 [A], cited here and
-     at Chapter 12 step 6 (A50 promised it as future work).
+     at Chapter 13 step 6 (A50 promised it as future work).
 7. **Complexity is relative to horizon and portfolio.** CLAIM-tmp9vzzs [P,
    **owner**, U16], on CLAIM-761 and CLAIM-331.
    - A34's three conditions, A50's transactional, portfolio and
@@ -678,7 +709,7 @@ act.
      on and given up, not their number; the text cites it wherever a count
      might be read as development.
    - The individual user's portfolio (A50 §3.17.1). The memory consequences
-     (A50 §3.17.2 to 3.17.4) go to Chapter 13.
+     (A50 §3.17.2 to 3.17.4) go to Chapter 14.
 8. **Bridge to Chapter 4: persistent commitments interfere.**
    CLAIM-tmpf9yhl [P, ChatGPT (sketch); Claude's construction; #928, F8],
    on CLAIM-tmp9vzzs and CLAIM-347: commitments that outlast transactions
@@ -787,7 +818,7 @@ it. Their arising does not make them legitimate.
    - Relieve, redistribute, exploit: CLAIM-588 [A]. A52 §4.18's six-way
      taxonomy is ChatGPT's view, as a table.
    - Tracking demands across branching: QUESTION-123 [O].
-   - Penalized inquiry is shown, not proposed: pointer to Chapter 12 step 1
+   - Penalized inquiry is shown, not proposed: pointer to Chapter 13 step 1
      (CLAIM-1064, CASE-396).
 7. **The emergence of governance.**
    - CLAIM-tmpyuzfp [P, ChatGPT (PES), on U16]. Governing functions compete
@@ -803,7 +834,7 @@ it. Their arising does not make them legitimate.
    - Plural direction without one objective: CLAIM-027 [A], CLAIM-283 [A],
      CLAIM-261 [A], told as analogies from the will line.
    - CLAIM-075 [A, disclaimed]; CLAIM-725 [A] as the hinge into Part II.
-8. **Bridge to Chapter 13: judging relief needs memory.** CLAIM-tmpscmr2
+8. **Bridge to Chapter 14: judging relief needs memory.** CLAIM-tmpscmr2
    [P, ChatGPT (sketch); #928, F13], on CLAIM-361 and CLAIM-518: a memory
    that loses the reference profile cannot tell a demand satisfied from
    one abandoned, and one that loses the history of amendment cannot judge
@@ -817,7 +848,7 @@ it. Their arising does not make them legitimate.
 - **Test (step 4).** LEAD-tmpyqrq2's class-repair instance is run
   (CLAIM-tmpj6rbi; §4, analysis plan, item 4). The lead itself, the
   equal-rate arm and the intervention arms, is not run: it stays `idea`,
-  and Chapter 16 step 5 lists it.
+  and Chapter 17 step 5 lists it.
 
 **Rulings.** U16; U13.
 
@@ -870,7 +901,7 @@ up.
    CLAIM-tmp4fyzv [P, ChatGPT (sketch); #928, F24], on CLAIM-728 and
    CLAIM-tmpv22i3. A procedure can be specified where outcomes cannot.
    Residual control over a memory schema: the note on CLAIM-728 of
-   2026-12-02 (#928, F50), for Chapter 13. It leaves open who holds that
+   2026-12-02 (#928, F50), for Chapter 14. It leaves open who holds that
    control; a claim that it belongs in part with the user would be a new
    entry, waiting on the owner (§6c, W11).
    - Transferring an artifact need not transfer its governability:
@@ -1086,7 +1117,7 @@ repair.
    predicts its exercise exactly; CLAIM-tmpu5ncy supplies that.
    Whether allocating the power to such a predictor would be legitimate is
    open, CLAIM-909's matched construction with its three readings,
-   CLAIM-911, CLAIM-912 and CLAIM-913 [all P] (Chapter 8 step 1). The
+   CLAIM-911, CLAIM-912 and CLAIM-913 [all P] (Chapter 9 step 1). The
    text keeps the three steps apart: the arrangement fails CLAIM-741's
    test given the right; prediction does not transfer the right; the
    legitimacy of a grant is open.
@@ -1111,12 +1142,12 @@ repair.
      CLAIM-tmpxduwv [P, ChatGPT (CT)], on CLAIM-tmpgpcni [P, Claude's
      derivation]. Answerability can enable conduct as well as correct
      violations: CLAIM-tmpbqq0r [P, ChatGPT (CT)], on CLAIM-624. Both open
-     Chapter 7a, which takes the horizontal case: answerability between
+     Chapter 8, which takes the horizontal case: answerability between
      providers, not to an authority's subjects.
 4. **Objection needs six achievements together.** CLAIM-732 [P, ChatGPT
    (DH)] (0.9⁶ ≈ 0.53, the 0.9 the sketch's). Its "a reform that raises
    one stage's success can lower the whole" now has a constructed
-   instance, CLAIM-tmp94qd8 (Chapter 12 step 4), which `corroborates` it
+   instance, CLAIM-tmp94qd8 (Chapter 13 step 4), which `corroborates` it
    (note on CLAIM-732 of 2026-12-02, #928). Whether such reforms occur
    stays open.
 5. **Time.**
@@ -1171,11 +1202,10 @@ simulation, CLAIM-732, CLAIM-724's two-route example, CASE-287's hazard
 curve (86 → 63%), CLAIM-716's bargaining numbers ($15,000, $75,000;
 100/40/20/25/15/75).
 
-#### Chapter 7a. What co-providers owe one another: justificatory stewardship (new, v7)
+#### Chapter 8. What co-providers owe one another: justificatory stewardship (new, v7)
 
-**Numbered 7a until the owner rules** (§7, question 2), so that no reference
-elsewhere moves. On the owner's go it becomes Chapter 8, and Chapters 8 to
-16 become 9 to 17.
+**Placed as Chapter 8 in v8**, at the owner's word ("I trust your judgement
+regarding how to structure and organize the argument").
 
 **Claim.** Service responsibility includes keeping the grounds others will
 need: CLAIM-tmpr75ah [P, ChatGPT (CT), A5 §10, generalizing the **owner**'s
@@ -1190,8 +1220,8 @@ follows from what all of them owe the beneficiary.
 normative side. A decision's reasons are stored work (CLAIM-761), and a
 constraint that outlives them can be wrongly dropped or wrongly kept
 (CLAIM-tmpltweh). The chapter needs Chapter 6's dependence and domination
-and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
-15 exhibits a record built to meet it.
+and Chapter 7's answerability. Chapter 14 prices what it asks, and Chapter
+16 exhibits a record built to meet it.
 
 **Steps:**
 
@@ -1263,7 +1293,7 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
      beneficiary, so it fails where that duty fails.
 8. **The collective form.** The many-hands gap: CLAIM-tmp59mkr [P], on van
    de Poel, Royakkers and Zwart (THEORY-tmp26qcs [P, expected reading]).
-   Since v7 it complements CLAIM-1357 (Chapter 9 step 1). The gap is
+   Since v7 it complements CLAIM-1357 (Chapter 10 step 1). The gap is
    closed by assigning the responsibility, not by finding whom to blame:
    QUESTION-476 [O].
 9. **Making oneself unnecessary.** TERM-tmp038mh; TERM-tmp98vx1.
@@ -1271,14 +1301,14 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
      CLAIM-tmpxq83q [P], with the SRE book (THEORY-tmpoynhf [P, expected
      reading]). The matched pair is CASE-tmpr3enc [P].
    - The inverse, reproducing one's own necessity: CLAIM-tmpmya0c [P]
-     (Chapter 10 step 3).
+     (Chapter 11 step 3).
    - The institution's side: CLAIM-tmpxrinu [P], with ARG-tmphtt3f [P,
      Claude] (Chapter 6 step 5).
    - Externalizing a capability does not settle whom it empowers:
      CLAIM-tmpvayd6 [P], with Braverman (THEORY-tmp1ofkp [P, expected
      reading]) and Cowan's appliances (CASE-tmpc5by1 [P]).
    - Automation transfers execution, not judgment: CLAIM-tmpekjpm [P]
-     (Chapter 12 step 8).
+     (Chapter 13 step 8).
    - Value is not compulsion: CLAIM-tmpisu7w [P].
    - The limit is care that cannot be exchanged: a transfer to a more
      competent carer can lose a good that the relationship's history
@@ -1295,9 +1325,9 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
       CLAIM-tmpeb2tg [P] (Chapter 6 step 7).
 11. **Bridge to Part V.**
     - The perpetual newcomer: CLAIM-tmpp1z8l [P; the phrase is the
-      **owner**'s] (Chapter 15 step 3).
+      **owner**'s] (Chapter 16 step 3).
     - Accommodation across epistemic capacities: QUESTION-tmpt7u77 [O].
-    - Chapter 13 step 4 prices the duty.
+    - Chapter 14 step 4 prices the duty.
 
 **What it needs:**
 - **The chapter's claim** is filed (#930). It is Proposed and in A's
@@ -1306,7 +1336,7 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
   van de Poel et al. and the SRE book. They are Proposed, and under
   ADR-tmpfw3p8 [P] what rests on them carries that standing; the text says
   so. Their works are the first to read for this chapter (§5).
-- **Leads**, left to the future (Chapter 16 step 5):
+- **Leads**, left to the future (Chapter 17 step 5):
   - LEAD-tmp9c45a [O]: do handover failures concentrate on interventions
     that hide their indications? This would test step 2's mechanism.
   - LEAD-tmphp5nw [O]: measure justificatory significance in a change
@@ -1315,7 +1345,7 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
 
 **Derivations.** None. The chapter's warrant is interpretive throughout.
 
-#### Chapter 8. Justice and the positive conception of alignment
+#### Chapter 9. Justice and the positive conception of alignment
 
 **Claim.** Joint realizability, allocation, warrant and effective
 governance are distinguishable. Justice concerns both what participants
@@ -1454,12 +1484,12 @@ policy-relative complex with its construction).
 **What this shows about the problem:** misalignment is an organizational
 failure, derived here from the positive account. It arises while every
 component is competent and faithful to its criterion, and corporations,
-markets and the record's own apparatus show it without AI (Chapter 15
+markets and the record's own apparatus show it without AI (Chapter 16
 step 7). A43 §7's purpose is kept.
 
-**Chapters 9 to 11 together.** Organizational misalignment arises in
+**Chapters 10 to 12 together.** Organizational misalignment arises in
 several ways, none of which needs a mismeasured objective or a defective
-optimizer. v3's single Chapter 9 is split into three at the owner's ruling
+optimizer. v3's single Chapter 10 is split into three at the owner's ruling
 of 2026-12-02 (log, v4), one for each of its sections.
 
 The three routes:
@@ -1480,11 +1510,12 @@ Composition is CLAIM-1357's mechanism and development a time axis
 (CLAIM-1355), not further questions. The three routes are a fourth view,
 also not shown exhaustive.
 
-#### Chapter 9. Composition and jurisdiction
+#### Chapter 10. Composition, jurisdiction and reach
 
 **Claim.** Components that are each competent and faithful compose into
 an organization that is not: local alignment does not compose, criteria
-hold jurisdiction they are inadequate to, and objectives arise from
+reach over decisions they are inadequate to, whether or not they were
+granted it, and objectives arise from
 selection and authority rather than from anyone's intent.
 
 1. **The non-composition of local alignment.** CLAIM-1357 [P, ChatGPT];
@@ -1501,9 +1532,11 @@ selection and authority rather than from anyone's intent.
      CLAIM-tmp59mkr [P, ChatGPT (CT); #930], on van de Poel, Royakkers and
      Zwart (THEORY-tmp26qcs [P, expected reading]); since v7 it
      complements CLAIM-1357.
-2. **Optimization jurisdiction.**
-   - TERM-181 [P] and CLAIM-1400 [P], both ChatGPT (ACB); not
-     operationalized (LEAD-318 [O]). The four domains of a criterion:
+2. **Optimization jurisdiction and effective reach.**
+   - TERM-181 [P; its name under workshop, §7 question 3] and CLAIM-1400 [P,
+     version 2: stated in effective reach], both ChatGPT (ACB), with the
+     owner's CLAIM-tmpufy2l [P; #932] ordering them for harm. Neither
+     jurisdiction nor reach is operationalized (LEAD-318 [O]). The four domains of a criterion:
      DISTINCTION-tmpnhzl6 [P; #928, F27], with TERM-tmpiq223,
      TERM-tmpno7px and TERM-tmpranqq (Chapter 1 step 2). Overreach can be
      a grant beyond competence, a grant beyond warrant, or influence beyond
@@ -1543,7 +1576,7 @@ selection and authority rather than from anyone's intent.
      jurisdiction, which answers a myopia reading of the paperclip problem.
    - Geirhos et al. (2020), LIT-tmpumlu7 [D, unread; #929, F70].
 
-#### Chapter 10. Measurement and evaluation
+#### Chapter 11. Measurement and evaluation
 
 **Claim.** What an organization measures and evaluates comes to govern
 what it ought not: a metric's failures, feedback that reshapes what it
@@ -1628,7 +1661,7 @@ assurance is displaced.
      (sketch); #928, F29], on CLAIM-738, tested against CLAIM-1252 and
      CLAIM-1446.
 
-#### Chapter 11. Erosion and capture
+#### Chapter 12. Erosion and capture
 
 **Claim.** An organization's governing capacities erode, its corrective
 burdens are displaced, and its precedence and constitution are captured,
@@ -1707,12 +1740,12 @@ with no signal falsified and no component failing its criterion.
       CLAIM-1363 [P, counter], which ARG-269 [P] says the evidence weakly
       favours; CLAIM-1452 fits the order-independence finding better than
       CLAIM-1438. The discriminating experiment is not run.
-    - Selectional convergence (CLAIM-1359, Chapter 9 step 3) beside
+    - Selectional convergence (CLAIM-1359, Chapter 10 step 3) beside
       Bostrom: his 2012 paper, LIT-3309 [D], and *Superintelligence* (2014),
       LIT-tmp6k8aa [D, unread; #929, F70]. v4 cited only LIT-3309, which is
       the 2012 paper.
 
-**What Chapters 9 to 11 need:**
+**What Chapters 10 to 12 need:**
 - **Filed:** CASE-tmprc3o9, CLAIM-tmpsegz4, CLAIM-tmpml1q6,
   DISTINCTION-tmpnhzl6 with its three terms, CLAIM-tmpomjnt,
   CLAIM-tmp0cmvc, CLAIM-tmpwtzvu, CASE-tmpbgx9i with ARG-tmp4kqo6,
@@ -1721,10 +1754,10 @@ with no signal falsified and no component failing its criterion.
   LIT-tmp6k8aa (#929).
 - **Models run** (§4): CASE-tmprc3o9 with its controls; CLAIM-tmpwtzvu's
   coupled erosion model, with κ = 0 as its control.
-- **Tension (Chapter 11 step 5).** Whether CLAIM-1287 should rest on CLAIM-tmp8dbp9
+- **Tension (Chapter 12 step 5).** Whether CLAIM-1287 should rest on CLAIM-tmp8dbp9
   waits on the owner (§6c, C4).
-- **Gap (Chapter 10 step 3).** "Inappropriate" capture has no standard.
-- **Delegation stays in Chapter 12.** Only CLAIM-282's negative half is
+- **Gap (Chapter 11 step 3).** "Inappropriate" capture has no standard.
+- **Delegation stays in Chapter 13.** Only CLAIM-282's negative half is
   cited here.
 
 **Rulings.** U12 (the owner's link from "too much of the alignment problem
@@ -1752,7 +1785,7 @@ acts on the organization, whatever its participants are. The prescriptions
 are implementation-independent (U18). Each is anchored positively in Part
 II, as U19 asks (QUESTION-tmp7g8vv), not only negatively in Part III.
 
-#### Chapter 12. Implementation-independent prescriptions
+#### Chapter 13. Implementation-independent prescriptions
 
 **Claim.** Alignment in the organizational sense requires a functional
 organization of standing, authority, assurance, reserves, inquiry, memory
@@ -1863,7 +1896,7 @@ gap asks for.
    - CLAIM-1008 and CLAIM-1203 [A, dem] for deadlines.
    - Attention revenue selects against investigation: CLAIM-656 [P], R11's
      own entry.
-   - Keep the grounds others will need (v7; Chapter 7a). Justificatory
+   - Keep the grounds others will need (v7; Chapter 8). Justificatory
      access is usability, not volume: CLAIM-tmp3j5li [P; #930]. Do not
      make a judgment needlessly harder to revise: CLAIM-tmp6kbdt [P;
      #930], on CLAIM-464. Whether CLAIM-1453's list gains this as R15
@@ -1927,7 +1960,7 @@ gap asks for.
 - **Filed:** CLAIM-tmpx2k69, CLAIM-tmpap8r1, CLAIM-tmp2lsj8,
   CLAIM-tmp94qd8, CLAIM-tmp2nu09; notes on CLAIM-1453, CLAIM-1241 and
   CLAIM-1152 (#928).
-- **Placement (step 12):** kept here, as prescription; Chapter 8 step 6
+- **Placement (step 12):** kept here, as prescription; Chapter 9 step 6
   states its normative half.
 
 **Rulings.** U18 (prescriptions apart from Luria); U19, U20.
@@ -1950,7 +1983,7 @@ maintained specifications of cooperation, governed like any other
 organization's: a cockpit's, a claims office's, a space agency's. They are
 not personalization or a fixed specification a model applies.
 
-#### Chapter 13. Memory as the developmental organization of retained work
+#### Chapter 14. Memory as the developmental organization of retained work
 
 **Claim.** No memory schema is right for every user. The right one follows
 the user's demands and develops with them, because:
@@ -1979,7 +2012,7 @@ case; the memory route comes first (ruled in v6).
      maintained one, CLAIM-422 [A], CASE-138 [A] (Challenger to Columbia;
      LIT-1378, GAO).
    - The oxygen at the ER handover: CASE-tmpoek7v [P, **owner**; #930],
-     with CLAIM-tmpqbucw [P, **owner**] (v7; Chapter 7a step 1).
+     with CLAIM-tmpqbucw [P, **owner**] (v7; Chapter 8 step 1).
 2. **A theory of distinctions** (from-obstruction-to-reorganization §2,
    reproduced; §3b).
    - The apparatus: TERM-089 [A]. A distinction is relative to a target and
@@ -2119,7 +2152,7 @@ case; the memory route comes first (ruled in v6).
       ChatGPT (sketch); #928, F37], on CLAIM-760 and CLAIM-523, beside
       CLAIM-1117.
     - Formal amendment authority and constitutional reach diverge:
-      CLAIM-tmp226pa [P; #928, F38] (Chapter 14 step 7). A schema evolves
+      CLAIM-tmp226pa [P; #928, F38] (Chapter 15 step 7). A schema evolves
       with its user only as far as the user can reach a revision.
 12. **Keep unresolved obstructions.** CLAIM-tmpe9pqt [P]. The
     disappearance of manifestations is not resolution: its note of
@@ -2187,7 +2220,7 @@ CLAIM-455, CLAIM-1427 and the constructions, run: CASE-tmp6mjgp,
 CASE-tmplu4io, CASE-tmp0z8c6); Appendix S (the economics of retained
 work, with CLAIM-tmpjdp78's sweep and controls).
 
-#### Chapter 14. Constitutional steering and organizational learning
+#### Chapter 15. Constitutional steering and organizational learning
 
 **Claim.** A constitution is a maintained specification of cooperation.
 Its distinctions must be represented to become operational, and a rule's
@@ -2267,7 +2300,7 @@ to be maintained.
     Inheritance across model replacement: LEAD-tmpw557e [O, ChatGPT
     (sketch)'s design, Claude's estimand; #928, F62], a two-by-two of model
     and developed organization under disturbance.
-    - Distribution as relocation, and its reply: Chapter 16 step 3
+    - Distribution as relocation, and its reply: Chapter 17 step 3
       (CLAIM-tmp6bim1, CLAIM-tmpjw1i0).
 11. **Harmony.** The sketch's §10.27 goes to TERM-162 and SYNTHESIS-121,
     with governance-of-possibility §12 ("Harmony as conserved capability")
@@ -2309,7 +2342,7 @@ mappings, the census, the stage labels and readings of §§13.8, 14.7, 15.2
 and 16.5) are marked as joins, as any other (ADR-143, invariant 3). Its
 review (REVIEW-2026-11-20) and its refreshes apply.
 
-#### Chapter 15. A governed research organization
+#### Chapter 16. A governed research organization
 
 **Claim.** Luria operationalizes acquired representational distinctions
 in a maintained apparatus that can be amended under governance. Nucleation
@@ -2482,7 +2515,7 @@ measured, and the apparatus also fails, as organizations do.
     seeded probes (capacity against opportunity), and LEAD-316's overlap
     with CASE-348, its pilot for three rows. LEAD-291's overlap with
     CASE-364: the model is run, the human study is not. Listed once, in
-    Chapter 16 step 5.
+    Chapter 17 step 5.
 
 **What it needs:**
 - **Analysis.** The assessment table (step 13) under ADR-143's sixth
@@ -2508,7 +2541,7 @@ its script (`delta_history.py`, in CLAIM-1451's note).
 
 ---
 
-### Chapter 16. Conclusion: alignment before and after AI
+### Chapter 17. Conclusion: alignment before and after AI
 
 **Claim.** The return to the thesis (CLAIM-tmpw406m):
 - the problem as framed here, and what each Part showed about it;
@@ -2550,7 +2583,7 @@ its script (`delta_history.py`, in CLAIM-1451's note).
      [P, counter; #928, F67], against the motivation, its standing waiting
      on LEAD-tmpoobn7.
    - "keeping grounds for successors is only diligence": CLAIM-tmpzsow8
-     [P, counter; #930], answered in Chapter 7a step 7 by CLAIM-tmpqxwkj
+     [P, counter; #930], answered in Chapter 8 step 7 by CLAIM-tmpqxwkj
      [P, Claude; #931] (v7).
 4. **What would defeat the thesis**, from CLAIM-tmpw406m's `defeated_if`,
    with an ablation generated from `rests_on`: which conclusion survives
@@ -2645,102 +2678,102 @@ entries.
 
 | Draft section | Reproduced in | Entries it cites most (standing) |
 |---|---|---|
-| Abstract | Ch 15 (opening) | ADR-130 [A] |
-| 1.2 Where the theory came from | Ch 15 s1 | QUESTION-037 [O]; CLAIM-177 [A]; CLAIM-182 [P]; CLAIM-185 [P]; CLAIM-181 [P, counter]; ADR-130 [A] |
+| Abstract | Ch 16 (opening) | ADR-130 [A] |
+| 1.2 Where the theory came from | Ch 16 s1 | QUESTION-037 [O]; CLAIM-177 [A]; CLAIM-182 [P]; CLAIM-185 [P]; CLAIM-181 [P, counter]; ADR-130 [A] |
 | 1.5 Terms | Front matter | TERM-089 [A]; TERM-065 [A]; ADR-130 [A]; TERM-138 [P]; CLAIM-470 [A]; ADR-042 [A] |
-| 2.1 The apparatus | Ch 13 s2 | TERM-089 [A] |
-| 2.2 A distinction is relative to a target and a regime | Ch 13 s2, s8 | CLAIM-152 [A, dem]; CLAIM-350 [A, dem, granted]; CLAIM-535 [A, dem]; CLAIM-622 [A, dem]; CLAIM-348 [A]; TERM-065 [A] |
-| 2.3 Observing splits, acting merges, and optimal categories  | Ch 13 s2, s8 | CLAIM-770 [P-dem]; CLAIM-574 [A, dem]; CLAIM-387 [A, dem]; TERM-138 [P]; CLAIM-455 [A, dem]; CLAIM-799 [P-dem] |
-| 2.4 What a system can see, and what it can certify about its | Ch 13 s2; Ch 10 s4 | CLAIM-414 [A, dem]; CLAIM-797 [P-dem]; CLAIM-821 [P]; CLAIM-851 [P, supposed]; CLAIM-831 [P, supposed]; TERM-064 [A] |
-| 2.5 When a distinction earns a name | Ch 13 s2 | CLAIM-812 [P-dem]; CLAIM-154 [A, dem]; CLAIM-188 [A, dem, counter]; TERM-140 [P]; CLAIM-813 [P-dem]; CLAIM-307 [A, dem] |
+| 2.1 The apparatus | Ch 14 s2 | TERM-089 [A] |
+| 2.2 A distinction is relative to a target and a regime | Ch 14 s2, s8 | CLAIM-152 [A, dem]; CLAIM-350 [A, dem, granted]; CLAIM-535 [A, dem]; CLAIM-622 [A, dem]; CLAIM-348 [A]; TERM-065 [A] |
+| 2.3 Observing splits, acting merges, and optimal categories  | Ch 14 s2, s8 | CLAIM-770 [P-dem]; CLAIM-574 [A, dem]; CLAIM-387 [A, dem]; TERM-138 [P]; CLAIM-455 [A, dem]; CLAIM-799 [P-dem] |
+| 2.4 What a system can see, and what it can certify about its | Ch 14 s2; Ch 11 s4 | CLAIM-414 [A, dem]; CLAIM-797 [P-dem]; CLAIM-821 [P]; CLAIM-851 [P, supposed]; CLAIM-831 [P, supposed]; TERM-064 [A] |
+| 2.5 When a distinction earns a name | Ch 14 s2 | CLAIM-812 [P-dem]; CLAIM-154 [A, dem]; CLAIM-188 [A, dem, counter]; TERM-140 [P]; CLAIM-813 [P-dem]; CLAIM-307 [A, dem] |
 | 3.1 What learning is a response to | Ch 4 s1 | CLAIM-368 [A]; CLAIM-347 [A] |
 | 3.2 Self-formation: a new distinction or a new channel | Ch 4 s5 | CLAIM-532 [A]; CASE-191 [A]; CLAIM-347 [A]; CLAIM-837 [P-dem]; SYNTHESIS-120 [P]; CLAIM-807 [P-dem] |
 | 3.3 What does not count | Ch 4 s5 | CLAIM-540 [A, dem, disclaimed]; TERM-099 [A]; CLAIM-532 [A]; QUESTION-488 [O]; CLAIM-797 [P-dem]; CLAIM-818 [P-dem] |
-| 3.4 Provenance: whose learning is it? | Ch 4 s5; Ch 10 s1 | TERM-100 [A]; CLAIM-522 [A, dem]; CASE-191 [A]; CLAIM-828 [P-dem] |
+| 3.4 Provenance: whose learning is it? | Ch 4 s5; Ch 11 s1 | TERM-100 [A]; CLAIM-522 [A, dem]; CASE-191 [A]; CLAIM-828 [P-dem] |
 | 3.5 Three ledgers: building, keeping, moving | Ch 3 s4 | CLAIM-569 [A, dem]; CLAIM-571 [A, dem]; TERM-106 [A]; CLAIM-577 [A, dem]; CLAIM-567 [A, dem] |
 | 3.6 What learning buys: reliability or reach | Ch 3 s2–3 | CLAIM-582 [A, dem]; CLAIM-761 [A]; CLAIM-576 [P] |
-| 3.7 How capacities are lost | Ch 6 s6; Ch 11 s1 | CLAIM-558 [A]; CLAIM-422 [A]; CLAIM-602 [A, dem]; CLAIM-605 [A, dem]; CLAIM-675 [A, dem]; CLAIM-673 [A] |
+| 3.7 How capacities are lost | Ch 6 s6; Ch 12 s1 | CLAIM-558 [A]; CLAIM-422 [A]; CLAIM-602 [A, dem]; CLAIM-605 [A, dem]; CLAIM-675 [A, dem]; CLAIM-673 [A] |
 | 3.8 Stable, persistent, productive | Ch 3 s5 | CLAIM-079 [A, dem]; CLAIM-566 [A]; CLAIM-595 [A, dem]; TERM-117 [A]; CLAIM-754 [P]; CLAIM-758 [P] |
 | 4.1 Inquiry is a form of specification | Ch 2 s1 | CLAIM-470 [A]; TERM-095 [A]; CLAIM-419 [A, counter]; ADR-137 [A]; CLAIM-784 [P]; CLAIM-786 [P] |
-| 4.2 Specifying costs, and stored specifications move the fro | Ch 2 s2; Ch 13 s7 | CLAIM-475 [A]; TERM-092 [A]; CLAIM-785 [P]; CLAIM-783 [P-dem]; TERM-133 [P] |
-| 4.3 What a language cannot say | Ch 13 s2 | TERM-091 [A]; CLAIM-480 [A, dem]; QUESTION-283 [O] |
+| 4.2 Specifying costs, and stored specifications move the fro | Ch 2 s2; Ch 14 s7 | CLAIM-475 [A]; TERM-092 [A]; CLAIM-785 [P]; CLAIM-783 [P-dem]; TERM-133 [P] |
+| 4.3 What a language cannot say | Ch 14 s2 | TERM-091 [A]; CLAIM-480 [A, dem]; QUESTION-283 [O] |
 | 4.4 Inquiry as a distinct achievement | Ch 2 s1 | CLAIM-474 [A] |
-| 4.5 Programmable, or self-governing? | Ch 14 s8 | QUESTION-388 [O]; CLAIM-485 [A]; CLAIM-424 [A]; CLAIM-025 [A]; QUESTION-457 [O] |
-| 5.1 Iterated transmission converges on the transmitters | Ch 13 s5 | CLAIM-270 [A, dem]; CLAIM-081 [A]; TERM-027 [A]; CLAIM-090 [P]; ARG-035 [P]; CLAIM-056 [A] |
-| 5.2 Arguments drift in identity | Ch 13 s5 | CLAIM-191 [P]; CLAIM-182 [P]; CLAIM-177 [A]; CLAIM-324 [A]; CLAIM-180 [P]; CLAIM-772 [P] |
-| 5.3 What anchors | Ch 13 s5 | CLAIM-772 [P]; CLAIM-635 [A, dem]; CLAIM-011 [A, dem, granted]; CLAIM-315 [P]; CLAIM-793 [P, counter]; CLAIM-191 [P] |
-| 5.4 Anchoring has costs | Ch 13 s5 | CLAIM-184 [P, counter]; CLAIM-179 [P]; CLAIM-303 [A]; CLAIM-308 [A, dem, counter]; CLAIM-630 [P-dem]; CLAIM-777 [P-dem] |
-| 5.5 What a record of inquiry can secure | Ch 13 s5; Ch 15 s3 | CLAIM-189 [P, counter]; CLAIM-250 [P]; CLAIM-294 [A, dem]; CLAIM-293 [A, dem, granted]; CLAIM-300 [A, dem]; CLAIM-299 [A, dem] |
-| 5.6 Identity across change | Ch 14 s9 | CLAIM-329 [A]; CLAIM-615 [P]; CLAIM-328 [A]; CLAIM-421 [A]; CLAIM-617 [P] |
-| 6.1 A whole's direction is not its members' | Ch 9 s1 | CLAIM-030 [A]; CLAIM-060 [A]; CLAIM-348 [A]; CLAIM-418 [A] |
-| 6.2 Correction is a chain of separable achievements | Ch 7 s4; Ch 8 s5 | CLAIM-296 [A]; CLAIM-349 [A]; CLAIM-403 [A]; CLAIM-523 [A]; CLAIM-732 [P] |
-| 6.3 Self-confirming evaluation | Ch 10 s4 | CLAIM-466 [A, dem]; CLAIM-404 [A]; CLAIM-416 [A]; CLAIM-330 [A, dem]; CLAIM-342 [A] |
-| 6.4 Correctability is a maintained state | Ch 8 s6; Ch 12 s6 | CLAIM-462 [A]; CLAIM-099 [A]; CLAIM-464 [A]; CLAIM-463 [A, dem]; CLAIM-719 [P]; CLAIM-619 [P] |
-| 7.1 Ten principles | Ch 15 s1 | CLAIM-799 [P-dem]; CLAIM-011 [A, dem, granted]; CLAIM-154 [A, dem]; CLAIM-191 [P]; CLAIM-772 [P]; CLAIM-800 [P-dem] |
-| 7.2 The flywheel the theory predicts | Ch 15 s1 | CLAIM-474 [A]; CLAIM-532 [A]; CLAIM-837 [P-dem]; CLAIM-827 [P-dem]; CASE-301 [P]; CLAIM-828 [P-dem] |
-| 7.3 What would count against the theory here | Ch 15 s1 | CLAIM-837 [P-dem]; CLAIM-823 [P]; CLAIM-802 [P]; ARG-132 [P]; CLAIM-800 [P-dem]; CLAIM-797 [P-dem] |
-| 7.4 How the record received these principles | Ch 15 s1 | CLAIM-535 [A, dem]; CLAIM-794 [P]; ADR-131 [A]; CLAIM-402 [A]; CLAIM-772 [P]; CLAIM-532 [A] |
-| 8.1 Luria | Ch 15 s2 | CLAIM-532 [A]; ADR-079 [A] |
-| 8.2 Nucleation | Ch 15 s2 | ADR-032 [A]; ADR-115 [P]; ADR-116 [P]; ADR-121 [A]; ADR-125 [A]; ADR-130 [A] |
-| 9.1 The record as an apparatus | Ch 15 s3 | TERM-089 [A]; CLAIM-469 [A, dem]; ADR-071 [A]; ADR-115 [P]; CLAIM-479 [A, dem]; CLAIM-419 [A, counter] |
-| 9.2 The inquiry tuple, realized | Ch 15 s3 | ADR-115 [P]; TERM-095 [A]; TERM-091 [A]; CASE-178 [A]; ADR-084 [A]; ADR-131 [A] |
-| 9.3 The principles, mechanized | Ch 15 s3 | ADR-115 [P]; ADR-127 [A]; ADR-072 [A]; ADR-126 [A]; CASE-178 [A]; ADR-042 [A] |
-| 9.4 The predecessor's concepts, realized | Ch 15 s3 | CLAIM-182 [P]; CLAIM-185 [P]; CLAIM-195 [A]; CLAIM-176 [P]; CLAIM-630 [P-dem]; CLAIM-250 [P] |
-| 9.5 Four loops | Ch 15 s4 | ADR-087 [A]; ADR-100 [A]; ADR-079 [A]; ADR-082 [A]; ADR-084 [A]; ADR-089 [A] |
-| 10. What operationalization does and does not establish | Ch 15 s5 | ADR-001 [A]; ADR-130 [A]; CLAIM-602 [A, dem]; CLAIM-293 [A, dem, granted]; CLAIM-664 [A, dem]; CLAIM-668 [P] |
-| 11. Related work | Ch 15 s6 | CLAIM-470 [A]; CLAIM-181 [P, counter]; CLAIM-419 [A, counter]; QUESTION-458 [O]; THEORY-145 [P]; THEORY-142 [P] |
-| 12.1 Evidence and observation points | Ch 15 s7 | CASE-178 [A]; CASE-180 [A] |
-| 12.2 Units | Ch 15 s7 | ADR-001 [A]; ADR-114 [A]; ADR-115 [P]; ADR-135 [A]; ADR-137 [A] |
-| 12.3 The census, and agreement between coders | Ch 15 s7; App M | ADR-115 [P]; ADR-135 [A]; ADR-137 [A] |
-| 12.6 Grammar change as part of ordinary work | Ch 15 s9 | CASE-178 [A]; ADR-001 [A] |
-| 12.7 Different rates of revision | Ch 15 s9 | CASE-180 [A] |
-| 13.1 The census | Ch 15 s7; App M | ADR-127 [A]; ADR-128 [A]; ADR-034 [A]; ADR-015 [A]; ADR-076 [S]; ADR-077 [S] |
-| 13.2 Refinement: CASE kind against standing (ADR-042) | Ch 15 s7 | ADR-042 [A] |
-| 13.3 Refinement of criteria: CLAIM warrant against status (A | Ch 15 s7 | ADR-043 [A] |
-| 13.4 Revision of an answer space, done twice: Deferred, Unav | Ch 15 s7 | ADR-041 [A]; ADR-053 [A] |
-| 13.5 Revision of a boundary: CLAIM and ARG (ADR-032, ADR-061 | Ch 15 s7 | ADR-032 [A]; ADR-061 [A] |
-| 13.6 Revision by withdrawal: SYNTHESIS (ADR-075, ADR-076, AD | Ch 15 s7 | ADR-076 [S]; ADR-075 [A]; ADR-084 [A]; ADR-077 [S]; ADR-080 [S] |
-| 13.7 Revision of the unit of inquiry: splitting lines (ADR-0 | Ch 15 s7 | ADR-089 [A]; ADR-083 [A]; ADR-087 [A]; ADR-082 [A]; ADR-100 [A]; CLAIM-388 [A, dem] |
-| 13.8 Restraint | Ch 15 s7 | ADR-126 [A]; ADR-056 [R]; ADR-050 [D]; ADR-036 [A]; ADR-042 [A]; ADR-041 [A] |
-| 13.9 When grammar changes went wrong | Ch 15 s7, s12 | POSTMORTEM-002 [S]; RETRO-004 [Draft]; ADR-015 [A]; ADR-024 [A]; ADR-043 [A]; ADR-047 [S] |
-| 14.1 Decision records | Ch 15 s4 | ADR-137 [A]; ADR-071 [A]; ADR-072 [A]; ADR-124 [P]; ADR-130 [A] |
-| 14.2 Reviewing the argument, from October | Ch 15 s4 | ADR-057 [A]; ADR-047 [S]; ADR-060 [A]; ADR-078 [A]; ADR-091 [A]; ADR-093 [A] |
-| 14.3 Compiling norms | Ch 15 s4 | ADR-068 [A]; ADR-078 [A]; ADR-091 [A]; ADR-049 [A]; ADR-057 [A]; ADR-058 [A] |
-| 14.4 Reviewing the record's changes, and one complete cycle | Ch 15 s4 | RETRO-004 [Draft]; ADR-115 [P]; ADR-112 [P]; ADR-110 [P]; RETRO-002 [Draft]; ADR-126 [A] |
-| 14.5 A correction that did not propagate | Ch 15 s4, s12 | RETRO-004 [Draft]; POSTMORTEM-002 [S]; CLAIM-789 [P, counter]; RETRO-006 [Draft]; RETRO-002 [Draft] |
-| 14.6 The fourth loop: changing the tool | Ch 15 s4 | ADR-032 [A]; ADR-061 [A]; ADR-057 [A] |
-| 14.7 The owner's review point (added 2026-11-21) | Ch 15 s4 | ADR-116 [P]; ADR-121 [A]; ADR-119 [R]; ADR-125 [A]; ADR-117 [R]; ADR-128 [A] |
-| 15.1 E1 and E2: misfits absorbed before they are noticed, an | Ch 15 s10 | CLAIM-181 [P, counter]; ADR-115 [P]; ADR-130 [A]; ADR-049 [A]; CLAIM-419 [A, counter]; ADR-032 [A] |
-| 15.2 E3: grammar changes made traceable | Ch 15 s9–10 | ADR-130 [A]; ADR-048 [A]; ADR-036 [A]; CLAIM-791 [P]; ADR-135 [A] |
-| 15.3 E4: costs, and errors caused by grammar changes | Ch 15 s10 | ADR-065 [A]; ADR-085 [A]; CASE-178 [A]; SYNTHESIS-012 [P]; CLAIM-768 [P]; LEAD-201 [O] |
-| 15.4 E5 and E6: who notices, and who judges | Ch 15 s10 | ADR-089 [A]; ADR-115 [P]; ADR-130 [A]; ADR-129 [A]; QUESTION-388 [O] |
-| 15.5 E7: the bound on all of the above | Ch 15 s10 | CLAIM-402 [A]; ARG-028 [P]; CLAIM-266 [A]; CLAIM-342 [A]; CLAIM-448 [A, counter]; CASE-221 [P] |
-| 16.1 Stage by stage | Ch 15 s11 | ADR-115 [P]; ADR-061 [A]; ADR-053 [A]; ADR-130 [A]; ADR-041 [A]; ADR-024 [A] |
-| 16.2 The cycle acting on the theory itself | Ch 15 s8, s11 | CLAIM-532 [A]; ADR-085 [A]; QUESTION-488 [O]; CASE-191 [A]; ADR-043 [A]; ADR-076 [S] |
-| 16.3 What echoes, and how strongly | Ch 15 s11 | ADR-042 [A]; ADR-053 [A]; ADR-036 [A]; ADR-043 [A]; ADR-056 [R]; ADR-131 [A] |
-| 16.4 A turn in one night (added 2026-11-21) | Ch 15 s11 | ADR-120 [P]; ADR-126 [A]; ADR-121 [A]; ADR-125 [A]; ADR-124 [P]; CLAIM-792 [P] |
-| 16.5 A turn of the cycle the next day: lapses the owner caug | Ch 15 s11 | ADR-127 [A]; RETRO-007 [Draft]; ADR-137 [A]; ADR-132 [A]; ADR-128 [A] |
-| 17.1 What was delegated, and what it risks | Ch 15 s13 | ADR-127 [A]; ADR-089 [A]; CLAIM-602 [A, dem]; CLAIM-605 [A, dem]; CLAIM-675 [A, dem]; QUESTION-471 [O] |
-| 17.2 When a distinction is worth drawing | Ch 15 s13 | CLAIM-350 [A, dem, granted]; CLAIM-535 [A, dem]; ADR-041 [A]; ADR-053 [A]; CLAIM-497 [A]; ADR-056 [R] |
-| 17.3 Correction is not maintained capacity | Ch 15 s13 | CLAIM-422 [A]; CASE-138 [A]; THEORY-145 [P]; CASE-166 [P] |
-| 17.4 Signatures of misfit, and their limits | Ch 15 s13 | ADR-024 [A]; ADR-036 [A]; ADR-041 [A]; ADR-061 [A]; ADR-084 [A]; ADR-111 [A] |
-| 17.5 Memorylessness is not only a cost | Ch 15 s13 | THEORY-142 [P]; CLAIM-184 [P, counter] |
-| 17.6 This paper's own drafts | Ch 15 s14 | CLAIM-178 [P]; RETRO-006 [Draft]; CLAIM-793 [P, counter]; CLAIM-789 [P, counter] |
-| 18. Threats to validity, and limitations | Ch 15 s15 | ARG-028 [P]; CLAIM-266 [A]; ADR-001 [A]; ADR-085 [A]; ADR-088 [A]; ADR-079 [A] |
-| 19.1 Historical replay, with the census as ground truth | Ch 15 s16; Ch 16 s5 | ADR-036 [A]; ADR-050 [D]; ADR-056 [R] |
-| 19.2 Counting the misfits nobody noticed | Ch 15 s16 | CLAIM-419 [A, counter] |
-| 19.3 Governed and ungoverned schema change | Ch 15 s16 | CLAIM-667 [P]; CASE-253 [P]; CLAIM-665 [P]; ARG-098 [R]; CASE-254 [P]; CASE-255 [P] |
-| 19.4 Fixed, refinable and revisable regimes | Ch 15 s16 | CLAIM-470 [A] |
-| 19.5 Delegation and the capacity it leaves | Ch 15 s16 | CLAIM-675 [A, dem]; CASE-262 [P] |
-| 19.6 Drift, measured on the record's own history | Ch 15 s16 | LEAD-204 [O]; CLAIM-776 [P]; LEAD-199 [O]; LEAD-201 [O]; CLAIM-768 [P]; CLAIM-793 [P, counter] |
-| 19.8 Checks the record can run now (added 2026-11-21) | Ch 15 s16 | ADR-130 [A]; LEAD-206 [O] |
-| 19.7 Knowledge and action | Ch 15 s16 | CASE-166 [P]; LEAD-155 [O]; LEAD-079 [O] |
+| 4.5 Programmable, or self-governing? | Ch 15 s8 | QUESTION-388 [O]; CLAIM-485 [A]; CLAIM-424 [A]; CLAIM-025 [A]; QUESTION-457 [O] |
+| 5.1 Iterated transmission converges on the transmitters | Ch 14 s5 | CLAIM-270 [A, dem]; CLAIM-081 [A]; TERM-027 [A]; CLAIM-090 [P]; ARG-035 [P]; CLAIM-056 [A] |
+| 5.2 Arguments drift in identity | Ch 14 s5 | CLAIM-191 [P]; CLAIM-182 [P]; CLAIM-177 [A]; CLAIM-324 [A]; CLAIM-180 [P]; CLAIM-772 [P] |
+| 5.3 What anchors | Ch 14 s5 | CLAIM-772 [P]; CLAIM-635 [A, dem]; CLAIM-011 [A, dem, granted]; CLAIM-315 [P]; CLAIM-793 [P, counter]; CLAIM-191 [P] |
+| 5.4 Anchoring has costs | Ch 14 s5 | CLAIM-184 [P, counter]; CLAIM-179 [P]; CLAIM-303 [A]; CLAIM-308 [A, dem, counter]; CLAIM-630 [P-dem]; CLAIM-777 [P-dem] |
+| 5.5 What a record of inquiry can secure | Ch 14 s5; Ch 16 s3 | CLAIM-189 [P, counter]; CLAIM-250 [P]; CLAIM-294 [A, dem]; CLAIM-293 [A, dem, granted]; CLAIM-300 [A, dem]; CLAIM-299 [A, dem] |
+| 5.6 Identity across change | Ch 15 s9 | CLAIM-329 [A]; CLAIM-615 [P]; CLAIM-328 [A]; CLAIM-421 [A]; CLAIM-617 [P] |
+| 6.1 A whole's direction is not its members' | Ch 10 s1 | CLAIM-030 [A]; CLAIM-060 [A]; CLAIM-348 [A]; CLAIM-418 [A] |
+| 6.2 Correction is a chain of separable achievements | Ch 7 s4; Ch 9 s5 | CLAIM-296 [A]; CLAIM-349 [A]; CLAIM-403 [A]; CLAIM-523 [A]; CLAIM-732 [P] |
+| 6.3 Self-confirming evaluation | Ch 11 s4 | CLAIM-466 [A, dem]; CLAIM-404 [A]; CLAIM-416 [A]; CLAIM-330 [A, dem]; CLAIM-342 [A] |
+| 6.4 Correctability is a maintained state | Ch 9 s6; Ch 13 s6 | CLAIM-462 [A]; CLAIM-099 [A]; CLAIM-464 [A]; CLAIM-463 [A, dem]; CLAIM-719 [P]; CLAIM-619 [P] |
+| 7.1 Ten principles | Ch 16 s1 | CLAIM-799 [P-dem]; CLAIM-011 [A, dem, granted]; CLAIM-154 [A, dem]; CLAIM-191 [P]; CLAIM-772 [P]; CLAIM-800 [P-dem] |
+| 7.2 The flywheel the theory predicts | Ch 16 s1 | CLAIM-474 [A]; CLAIM-532 [A]; CLAIM-837 [P-dem]; CLAIM-827 [P-dem]; CASE-301 [P]; CLAIM-828 [P-dem] |
+| 7.3 What would count against the theory here | Ch 16 s1 | CLAIM-837 [P-dem]; CLAIM-823 [P]; CLAIM-802 [P]; ARG-132 [P]; CLAIM-800 [P-dem]; CLAIM-797 [P-dem] |
+| 7.4 How the record received these principles | Ch 16 s1 | CLAIM-535 [A, dem]; CLAIM-794 [P]; ADR-131 [A]; CLAIM-402 [A]; CLAIM-772 [P]; CLAIM-532 [A] |
+| 8.1 Luria | Ch 16 s2 | CLAIM-532 [A]; ADR-079 [A] |
+| 8.2 Nucleation | Ch 16 s2 | ADR-032 [A]; ADR-115 [P]; ADR-116 [P]; ADR-121 [A]; ADR-125 [A]; ADR-130 [A] |
+| 9.1 The record as an apparatus | Ch 16 s3 | TERM-089 [A]; CLAIM-469 [A, dem]; ADR-071 [A]; ADR-115 [P]; CLAIM-479 [A, dem]; CLAIM-419 [A, counter] |
+| 9.2 The inquiry tuple, realized | Ch 16 s3 | ADR-115 [P]; TERM-095 [A]; TERM-091 [A]; CASE-178 [A]; ADR-084 [A]; ADR-131 [A] |
+| 9.3 The principles, mechanized | Ch 16 s3 | ADR-115 [P]; ADR-127 [A]; ADR-072 [A]; ADR-126 [A]; CASE-178 [A]; ADR-042 [A] |
+| 9.4 The predecessor's concepts, realized | Ch 16 s3 | CLAIM-182 [P]; CLAIM-185 [P]; CLAIM-195 [A]; CLAIM-176 [P]; CLAIM-630 [P-dem]; CLAIM-250 [P] |
+| 9.5 Four loops | Ch 16 s4 | ADR-087 [A]; ADR-100 [A]; ADR-079 [A]; ADR-082 [A]; ADR-084 [A]; ADR-089 [A] |
+| 10. What operationalization does and does not establish | Ch 16 s5 | ADR-001 [A]; ADR-130 [A]; CLAIM-602 [A, dem]; CLAIM-293 [A, dem, granted]; CLAIM-664 [A, dem]; CLAIM-668 [P] |
+| 11. Related work | Ch 16 s6 | CLAIM-470 [A]; CLAIM-181 [P, counter]; CLAIM-419 [A, counter]; QUESTION-458 [O]; THEORY-145 [P]; THEORY-142 [P] |
+| 12.1 Evidence and observation points | Ch 16 s7 | CASE-178 [A]; CASE-180 [A] |
+| 12.2 Units | Ch 16 s7 | ADR-001 [A]; ADR-114 [A]; ADR-115 [P]; ADR-135 [A]; ADR-137 [A] |
+| 12.3 The census, and agreement between coders | Ch 16 s7; App M | ADR-115 [P]; ADR-135 [A]; ADR-137 [A] |
+| 12.6 Grammar change as part of ordinary work | Ch 16 s9 | CASE-178 [A]; ADR-001 [A] |
+| 12.7 Different rates of revision | Ch 16 s9 | CASE-180 [A] |
+| 13.1 The census | Ch 16 s7; App M | ADR-127 [A]; ADR-128 [A]; ADR-034 [A]; ADR-015 [A]; ADR-076 [S]; ADR-077 [S] |
+| 13.2 Refinement: CASE kind against standing (ADR-042) | Ch 16 s7 | ADR-042 [A] |
+| 13.3 Refinement of criteria: CLAIM warrant against status (A | Ch 16 s7 | ADR-043 [A] |
+| 13.4 Revision of an answer space, done twice: Deferred, Unav | Ch 16 s7 | ADR-041 [A]; ADR-053 [A] |
+| 13.5 Revision of a boundary: CLAIM and ARG (ADR-032, ADR-061 | Ch 16 s7 | ADR-032 [A]; ADR-061 [A] |
+| 13.6 Revision by withdrawal: SYNTHESIS (ADR-075, ADR-076, AD | Ch 16 s7 | ADR-076 [S]; ADR-075 [A]; ADR-084 [A]; ADR-077 [S]; ADR-080 [S] |
+| 13.7 Revision of the unit of inquiry: splitting lines (ADR-0 | Ch 16 s7 | ADR-089 [A]; ADR-083 [A]; ADR-087 [A]; ADR-082 [A]; ADR-100 [A]; CLAIM-388 [A, dem] |
+| 13.8 Restraint | Ch 16 s7 | ADR-126 [A]; ADR-056 [R]; ADR-050 [D]; ADR-036 [A]; ADR-042 [A]; ADR-041 [A] |
+| 13.9 When grammar changes went wrong | Ch 16 s7, s12 | POSTMORTEM-002 [S]; RETRO-004 [Draft]; ADR-015 [A]; ADR-024 [A]; ADR-043 [A]; ADR-047 [S] |
+| 14.1 Decision records | Ch 16 s4 | ADR-137 [A]; ADR-071 [A]; ADR-072 [A]; ADR-124 [P]; ADR-130 [A] |
+| 14.2 Reviewing the argument, from October | Ch 16 s4 | ADR-057 [A]; ADR-047 [S]; ADR-060 [A]; ADR-078 [A]; ADR-091 [A]; ADR-093 [A] |
+| 14.3 Compiling norms | Ch 16 s4 | ADR-068 [A]; ADR-078 [A]; ADR-091 [A]; ADR-049 [A]; ADR-057 [A]; ADR-058 [A] |
+| 14.4 Reviewing the record's changes, and one complete cycle | Ch 16 s4 | RETRO-004 [Draft]; ADR-115 [P]; ADR-112 [P]; ADR-110 [P]; RETRO-002 [Draft]; ADR-126 [A] |
+| 14.5 A correction that did not propagate | Ch 16 s4, s12 | RETRO-004 [Draft]; POSTMORTEM-002 [S]; CLAIM-789 [P, counter]; RETRO-006 [Draft]; RETRO-002 [Draft] |
+| 14.6 The fourth loop: changing the tool | Ch 16 s4 | ADR-032 [A]; ADR-061 [A]; ADR-057 [A] |
+| 14.7 The owner's review point (added 2026-11-21) | Ch 16 s4 | ADR-116 [P]; ADR-121 [A]; ADR-119 [R]; ADR-125 [A]; ADR-117 [R]; ADR-128 [A] |
+| 15.1 E1 and E2: misfits absorbed before they are noticed, an | Ch 16 s10 | CLAIM-181 [P, counter]; ADR-115 [P]; ADR-130 [A]; ADR-049 [A]; CLAIM-419 [A, counter]; ADR-032 [A] |
+| 15.2 E3: grammar changes made traceable | Ch 16 s9–10 | ADR-130 [A]; ADR-048 [A]; ADR-036 [A]; CLAIM-791 [P]; ADR-135 [A] |
+| 15.3 E4: costs, and errors caused by grammar changes | Ch 16 s10 | ADR-065 [A]; ADR-085 [A]; CASE-178 [A]; SYNTHESIS-012 [P]; CLAIM-768 [P]; LEAD-201 [O] |
+| 15.4 E5 and E6: who notices, and who judges | Ch 16 s10 | ADR-089 [A]; ADR-115 [P]; ADR-130 [A]; ADR-129 [A]; QUESTION-388 [O] |
+| 15.5 E7: the bound on all of the above | Ch 16 s10 | CLAIM-402 [A]; ARG-028 [P]; CLAIM-266 [A]; CLAIM-342 [A]; CLAIM-448 [A, counter]; CASE-221 [P] |
+| 16.1 Stage by stage | Ch 16 s11 | ADR-115 [P]; ADR-061 [A]; ADR-053 [A]; ADR-130 [A]; ADR-041 [A]; ADR-024 [A] |
+| 16.2 The cycle acting on the theory itself | Ch 16 s8, s11 | CLAIM-532 [A]; ADR-085 [A]; QUESTION-488 [O]; CASE-191 [A]; ADR-043 [A]; ADR-076 [S] |
+| 16.3 What echoes, and how strongly | Ch 16 s11 | ADR-042 [A]; ADR-053 [A]; ADR-036 [A]; ADR-043 [A]; ADR-056 [R]; ADR-131 [A] |
+| 16.4 A turn in one night (added 2026-11-21) | Ch 16 s11 | ADR-120 [P]; ADR-126 [A]; ADR-121 [A]; ADR-125 [A]; ADR-124 [P]; CLAIM-792 [P] |
+| 16.5 A turn of the cycle the next day: lapses the owner caug | Ch 16 s11 | ADR-127 [A]; RETRO-007 [Draft]; ADR-137 [A]; ADR-132 [A]; ADR-128 [A] |
+| 17.1 What was delegated, and what it risks | Ch 16 s13 | ADR-127 [A]; ADR-089 [A]; CLAIM-602 [A, dem]; CLAIM-605 [A, dem]; CLAIM-675 [A, dem]; QUESTION-471 [O] |
+| 17.2 When a distinction is worth drawing | Ch 16 s13 | CLAIM-350 [A, dem, granted]; CLAIM-535 [A, dem]; ADR-041 [A]; ADR-053 [A]; CLAIM-497 [A]; ADR-056 [R] |
+| 17.3 Correction is not maintained capacity | Ch 16 s13 | CLAIM-422 [A]; CASE-138 [A]; THEORY-145 [P]; CASE-166 [P] |
+| 17.4 Signatures of misfit, and their limits | Ch 16 s13 | ADR-024 [A]; ADR-036 [A]; ADR-041 [A]; ADR-061 [A]; ADR-084 [A]; ADR-111 [A] |
+| 17.5 Memorylessness is not only a cost | Ch 16 s13 | THEORY-142 [P]; CLAIM-184 [P, counter] |
+| 17.6 This paper's own drafts | Ch 16 s14 | CLAIM-178 [P]; RETRO-006 [Draft]; CLAIM-793 [P, counter]; CLAIM-789 [P, counter] |
+| 18. Threats to validity, and limitations | Ch 16 s15 | ARG-028 [P]; CLAIM-266 [A]; ADR-001 [A]; ADR-085 [A]; ADR-088 [A]; ADR-079 [A] |
+| 19.1 Historical replay, with the census as ground truth | Ch 16 s16; Ch 17 s5 | ADR-036 [A]; ADR-050 [D]; ADR-056 [R] |
+| 19.2 Counting the misfits nobody noticed | Ch 16 s16 | CLAIM-419 [A, counter] |
+| 19.3 Governed and ungoverned schema change | Ch 16 s16 | CLAIM-667 [P]; CASE-253 [P]; CLAIM-665 [P]; ARG-098 [R]; CASE-254 [P]; CASE-255 [P] |
+| 19.4 Fixed, refinable and revisable regimes | Ch 16 s16 | CLAIM-470 [A] |
+| 19.5 Delegation and the capacity it leaves | Ch 16 s16 | CLAIM-675 [A, dem]; CASE-262 [P] |
+| 19.6 Drift, measured on the record's own history | Ch 16 s16 | LEAD-204 [O]; CLAIM-776 [P]; LEAD-199 [O]; LEAD-201 [O]; CLAIM-768 [P]; CLAIM-793 [P, counter] |
+| 19.8 Checks the record can run now (added 2026-11-21) | Ch 16 s16 | ADR-130 [A]; LEAD-206 [O] |
+| 19.7 Knowledge and action | Ch 16 s16 | CASE-166 [P]; LEAD-155 [O]; LEAD-079 [O] |
 
 **governance-of-becoming**
 
 | Draft section | Reproduced in | Entries it cites most (standing) |
 |---|---|---|
-| Art. 1, Individuation, maintenance provenance, and the limits of beh | Ch 4 s5; Ch 10 s1 | CLAIM-522 [A, dem]; CLAIM-474 [A]; TERM-088 [A]; CASE-191 [A]; CLAIM-417 [P]; CASE-161 [A] |
+| Art. 1, Individuation, maintenance provenance, and the limits of beh | Ch 4 s5; Ch 11 s1 | CLAIM-522 [A, dem]; CLAIM-474 [A]; TERM-088 [A]; CASE-191 [A]; CLAIM-417 [P]; CASE-161 [A] |
 | 3.1 Introduction: beyond explicit agreement | Ch 5 | CLAIM-1267 [P]; TERM-176 [P]; CLAIM-1293 [P]; QUESTION-483 [O]; CLAIM-1210 [P]; THEORY-1979 [P] |
 | 3.2 What makes a relation contract-like | Ch 5 s1 | CLAIM-1239 [P]; TERM-176 [P]; CLAIM-716 [A]; LEAD-250 [O] |
 | 3.3 From regularity to dependence | Ch 5 s3; Ch 6 s4 | CLAIM-1216 [P]; CLAIM-1212 [P]; CLAIM-603 [P]; CLAIM-1210 [P]; CLAIM-1239 [P]; QUESTION-538 [O] |
@@ -2752,70 +2785,70 @@ entries.
 | 3.9 Lock-in and exit | Ch 3 s4; Ch 6 s7 | CLAIM-571 [A, dem]; CLAIM-646 [P-dem]; TERM-105 [A]; CLAIM-569 [A, dem]; TERM-116 [P]; CLAIM-1265 [P] |
 | 3.10 Stateful invocation | Ch 5 s4 | CLAIM-1319 [P]; ARG-246 [P]; CLAIM-1156 [P]; CLAIM-1095 [A, dem, counter]; LEAD-237 [O]; CASE-326 [A] |
 | 3.11 Contractual identity | Ch 5 | QUESTION-536 [O] |
-| 3.12 What would test the account | Ch 5; Ch 16 s5 | LEAD-262 [O]; CASE-161 [A]; CASE-325 [A]; CASE-163 [P]; CLAIM-1338 [P]; TERM-017 [A] |
+| 3.12 What would test the account | Ch 5; Ch 17 s5 | LEAD-262 [O]; CASE-161 [A]; CASE-325 [A]; CASE-163 [P]; CLAIM-1338 [P]; TERM-017 [A] |
 | 3.13 Discussion: what the argument does not establish | Ch 5 | CLAIM-1319 [P] |
 | 3.14 Conclusion | Ch 5 | THEORY-345 [A]; THEORY-1979 [P]; THEORY-863 [A]; THEORY-1050 [A]; THEORY-1518 [A]; THEORY-1474 [A] |
 | 4.1 Introduction | Ch 4 s7 | QUESTION-056 [O] |
 | 4.2 Differentiated authority | Ch 4 s7 | CLAIM-283 [A]; CLAIM-548 [A]; TERM-023 [A]; TERM-017 [A]; CLAIM-057 [A, dem]; CLAIM-027 [A] |
-| 4.3 A test against control-only models | Ch 4 s7; Ch 9 s3 | CASE-325 [A]; LEAD-089 [Done]; QUESTION-056 [O]; CLAIM-487 [P]; CLAIM-024 [P, counter]; CLAIM-889 [P-dem] |
+| 4.3 A test against control-only models | Ch 4 s7; Ch 10 s3 | CASE-325 [A]; LEAD-089 [Done]; QUESTION-056 [O]; CLAIM-487 [P]; CLAIM-024 [P, counter]; CLAIM-889 [P-dem] |
 | 4.4 Implemented, not replaced; and not new | Ch 4 s7 | CLAIM-890 [P]; LEAD-141 [O]; CLAIM-021 [A, granted]; CLAIM-027 [A]; QUESTION-015 [Ans]; THEORY-1809 [P] |
-| 4.5 Recursive grants | Ch 12 s3 | CLAIM-375 [A, dem]; CLAIM-502 [A, dem]; SYNTHESIS-087 [P]; CASE-420 [A]; CLAIM-282 [A, dem, granted] |
+| 4.5 Recursive grants | Ch 13 s3 | CLAIM-375 [A, dem]; CLAIM-502 [A, dem]; SYNTHESIS-087 [P]; CASE-420 [A]; CLAIM-282 [A, dem, granted] |
 | 4.6 Tolerances as endorsement criteria | Ch 4 s1, s4 | CLAIM-552 [A]; CLAIM-538 [A, dem]; TERM-103 [A]; TERM-101 [A]; CLAIM-550 [A, dem]; SYNTHESIS-044 [P] |
 | 4.7 Frustration among demands | Ch 4 s1 | CLAIM-368 [A]; SYNTHESIS-044 [P]; CLAIM-1267 [P]; TERM-060 [A]; CLAIM-347 [A]; CLAIM-361 [A] |
 | 4.8 Affect at the junction of claim and grant | Ch 6 s5 | CLAIM-440 [P]; CLAIM-437 [P]; CLAIM-039 [A]; TERM-094 [A]; CLAIM-442 [P]; SYNTHESIS-020 [P] |
-| 4.9 Corporate affect and the remorse of institutions | Ch 9 s4 | CLAIM-432 [P]; CASE-151 [A]; CASE-405 [A]; CLAIM-039 [A]; CLAIM-431 [P, counter]; CLAIM-442 [P] |
-| 4.10 Learned accommodation and what quiet does not show | Ch 11 s2 | CLAIM-358 [P]; CASE-382 [P]; CASE-109 [A]; CLAIM-443 [A]; CLAIM-1139 [A]; SYNTHESIS-037 [P] |
-| 4.11 Regimes that outlast their reasons | Ch 11 s5; Ch 6 s4 | CLAIM-446 [A]; CASE-346 [A]; CLAIM-1303 [P]; CLAIM-1233 [P]; CLAIM-924 [P]; CASE-153 [A] |
-| 4.12 Flow, cycles, and the limits of "scalar" | Ch 10 s1 | CLAIM-451 [A]; SYNTHESIS-020 [P]; CLAIM-434 [A, dem]; CLAIM-162 [P]; CLAIM-441 [P, counter]; CLAIM-449 [A, counter] |
+| 4.9 Corporate affect and the remorse of institutions | Ch 10 s4 | CLAIM-432 [P]; CASE-151 [A]; CASE-405 [A]; CLAIM-039 [A]; CLAIM-431 [P, counter]; CLAIM-442 [P] |
+| 4.10 Learned accommodation and what quiet does not show | Ch 12 s2 | CLAIM-358 [P]; CASE-382 [P]; CASE-109 [A]; CLAIM-443 [A]; CLAIM-1139 [A]; SYNTHESIS-037 [P] |
+| 4.11 Regimes that outlast their reasons | Ch 12 s5; Ch 6 s4 | CLAIM-446 [A]; CASE-346 [A]; CLAIM-1303 [P]; CLAIM-1233 [P]; CLAIM-924 [P]; CASE-153 [A] |
+| 4.12 Flow, cycles, and the limits of "scalar" | Ch 11 s1 | CLAIM-451 [A]; SYNTHESIS-020 [P]; CLAIM-434 [A, dem]; CLAIM-162 [P]; CLAIM-441 [P, counter]; CLAIM-449 [A, counter] |
 | 4.13 Misunderstanding as an occasion of relief | Ch 4 s5 | CLAIM-1329 [P]; CLAIM-532 [A]; CASE-191 [A]; CLAIM-1240 [P-dem]; CLAIM-1280 [P]; TERM-099 [A] |
-| 4.14 Discussion | Ch 4, Chs 9–11 | CLAIM-890 [P]; CASE-405 [A]; THEORY-101 [P]; CLAIM-442 [P]; CASE-151 [A]; CASE-330 [P] |
+| 4.14 Discussion | Ch 4, Chs 10–12 | CLAIM-890 [P]; CASE-405 [A]; THEORY-101 [P]; CLAIM-442 [P]; CASE-151 [A]; CASE-330 [P] |
 | 5.1 Introduction | Ch 2 | CLAIM-1003 [P] |
 | 5.2 Inquiry as specification | Ch 2 s1 | CLAIM-470 [A]; CLAIM-474 [A]; TERM-095 [A]; QUESTION-388 [O] |
-| 5.3 The cost of asking, and what stored specification does | Ch 2 s2; Ch 13 s4 | CLAIM-475 [A]; CLAIM-761 [A]; TERM-092 [A]; CLAIM-1060 [P]; ARG-238 [P]; CLAIM-755 [P-dem] |
+| 5.3 The cost of asking, and what stored specification does | Ch 2 s2; Ch 14 s4 | CLAIM-475 [A]; CLAIM-761 [A]; TERM-092 [A]; CLAIM-1060 [P]; ARG-238 [P]; CLAIM-755 [P-dem] |
 | 5.4 A learner's three frontiers | Ch 3 s4 | CLAIM-754 [P]; TERM-131 [P]; CLAIM-697 [P-dem]; SYNTHESIS-096 [P]; CLAIM-695 [P]; CLAIM-675 [A, dem] |
 | 5.5 Three senses of the title | Ch 2 | TERM-131 [P]; CLAIM-475 [A]; SYNTHESIS-125 [P]; TERM-095 [A]; CLAIM-470 [A]; SYNTHESIS-118 [P] |
 | 5.6 The joint question–answer frontier | Ch 2 s7 | CLAIM-1115 [A, dem]; CLAIM-1114 [A, dem]; CLAIM-1190 [A, dem]; CLAIM-1016 [P]; CLAIM-1009 [P]; TERM-160 [A] |
 | 5.7 Same answers, different development | Ch 2 s8 | CLAIM-1156 [P]; TERM-131 [P]; CLAIM-1095 [A, dem, counter]; THEORY-247 [A]; CLAIM-294 [A, dem] |
-| 5.8 Authorization and legibility | Ch 2 s10; Ch 12 s7 | CLAIM-1016 [P]; CLAIM-1235 [P-dem]; CLAIM-523 [A]; TERM-114 [A]; CLAIM-1065 [P]; CASE-386 [P] |
+| 5.8 Authorization and legibility | Ch 2 s10; Ch 13 s7 | CLAIM-1016 [P]; CLAIM-1235 [P-dem]; CLAIM-523 [A]; TERM-114 [A]; CLAIM-1065 [P]; CASE-386 [P] |
 | 5.9 Reach by actor and by authority | Ch 6 s7 | LEAD-254 [O]; TERM-114 [A]; CLAIM-1265 [P]; CLAIM-675 [A, dem]; CLAIM-602 [A, dem]; CLAIM-605 [A, dem] |
-| 5.10 Governance that changes whether an organization inquire | Ch 12 s1, s7 | CASE-396 [A]; CLAIM-662 [A, dem]; CASE-397 [A]; LEAD-181 [Done]; CLAIM-1064 [A, dem]; LEAD-226 [O] |
-| 5.11 Overconsolidation | Ch 13 s4 | CLAIM-758 [P]; CLAIM-675 [A, dem]; THEORY-2056 [P]; THEORY-2053 [P]; THEORY-2006 [P]; THEORY-2015 [P] |
-| 5.12 Adaptive inquiry readiness | Ch 12 s8 | CASE-395 [P]; TERM-163 [P]; CLAIM-1148 [P]; TERM-115 [A]; CLAIM-1004 [P]; CLAIM-1177 [P] |
+| 5.10 Governance that changes whether an organization inquire | Ch 13 s1, s7 | CASE-396 [A]; CLAIM-662 [A, dem]; CASE-397 [A]; LEAD-181 [Done]; CLAIM-1064 [A, dem]; LEAD-226 [O] |
+| 5.11 Overconsolidation | Ch 14 s4 | CLAIM-758 [P]; CLAIM-675 [A, dem]; THEORY-2056 [P]; THEORY-2053 [P]; THEORY-2006 [P]; THEORY-2015 [P] |
+| 5.12 Adaptive inquiry readiness | Ch 13 s8 | CASE-395 [P]; TERM-163 [P]; CLAIM-1148 [P]; TERM-115 [A]; CLAIM-1004 [P]; CLAIM-1177 [P] |
 | 5.13 Discussion | Ch 2 | QUESTION-530 [O]; QUESTION-535 [O]; TERM-095 [A]; QUESTION-388 [O]; CLAIM-1016 [P]; CASE-300 [A] |
 | 5.14 Conclusion | Ch 2 | CLAIM-475 [A]; CLAIM-761 [A]; CLAIM-470 [A]; TERM-095 [A]; CLAIM-1115 [A, dem]; CLAIM-1190 [A, dem] |
-| Art. 6, Heuristics, reflexive control, self-confirming governance, a | Ch 10 s4; Ch 11 s5; Ch 12 s4 | CASE-346 [A]; CLAIM-404 [A]; CLAIM-1307 [P]; CASE-162 [A]; CLAIM-466 [A, dem]; CASE-396 [A] |
-| Art. 7, Pragmatic transport, cultural nucleation, hyperstition, and  | Ch 10 s2; Ch 13 s5 | CLAIM-426 [P, counter]; CLAIM-1305 [A, dem]; CLAIM-1275 [P]; CLAIM-415 [P]; CLAIM-402 [A]; CASE-367 [P] |
+| Art. 6, Heuristics, reflexive control, self-confirming governance, a | Ch 11 s4; Ch 12 s5; Ch 13 s4 | CASE-346 [A]; CLAIM-404 [A]; CLAIM-1307 [P]; CASE-162 [A]; CLAIM-466 [A, dem]; CASE-396 [A] |
+| Art. 7, Pragmatic transport, cultural nucleation, hyperstition, and  | Ch 11 s2; Ch 14 s5 | CLAIM-426 [P, counter]; CLAIM-1305 [A, dem]; CLAIM-1275 [P]; CLAIM-415 [P]; CLAIM-402 [A]; CASE-367 [P] |
 | 8.2 Rights, demands and commitments | Ch 7 s1 | CLAIM-738 [A]; CLAIM-743 [P]; CLAIM-722 [P]; CLAIM-464 [A]; CLAIM-720 [P]; QUESTION-486 [O] |
 | 8.3 What an evaluation of outcomes cannot see | Ch 6 s3 | CLAIM-741 [P-dem]; CASE-283 [P]; ARG-043 [P]; CLAIM-608 [P] |
 | 8.4 Defeated standing | Ch 7 s5 | CLAIM-723 [P]; CLAIM-1155 [P]; CLAIM-741 [P-dem]; CASE-316 [P]; CLAIM-464 [A]; THEORY-1972 [P] |
-| 8.5 The instrumentalist objection | Ch 8 s1 | CLAIM-1184 [P, counter]; CLAIM-909 [P]; CLAIM-913 [P]; ARG-228 [P]; CLAIM-723 [P]; THEORY-1972 [P] |
+| 8.5 The instrumentalist objection | Ch 9 s1 | CLAIM-1184 [P, counter]; CLAIM-909 [P]; CLAIM-913 [P]; ARG-228 [P]; CLAIM-723 [P]; THEORY-1972 [P] |
 | 8.6 Standing and answerability as directed relations | Ch 7 s3 | CLAIM-1320 [P]; CLAIM-523 [A]; CLAIM-686 [A, dem]; CLAIM-682 [P]; CLAIM-740 [A]; CLAIM-732 [P] |
 | 8.7 The grounds of special obligation | Ch 6 s9 | CLAIM-690 [P]; CLAIM-959 [P, supposed]; QUESTION-460 [O]; CASE-256 [P]; CLAIM-960 [P]; CLAIM-671 [P, supposed] |
 | 8.8 Repair without blame | Ch 7 s8 | CLAIM-742 [P]; CLAIM-717 [P]; CLAIM-750 [P]; LEAD-119 [O]; TERM-127 [P]; CLAIM-733 [P] |
-| 8.9 Morality and cooperation | Ch 8 s1 | THEORY-468 [P]; THEORY-2110 [P]; CLAIM-1316 [P]; ARG-252 [R]; CLAIM-547 [A]; CLAIM-1217 [P] |
-| 8.10 Discussion: what the argument does not establish | Ch 6, Ch 8 | CLAIM-741 [P-dem]; ARG-228 [P]; CASE-283 [P]; CLAIM-738 [A]; CLAIM-725 [A]; CLAIM-075 [A, disclaimed] |
+| 8.9 Morality and cooperation | Ch 9 s1 | THEORY-468 [P]; THEORY-2110 [P]; CLAIM-1316 [P]; ARG-252 [R]; CLAIM-547 [A]; CLAIM-1217 [P] |
+| 8.10 Discussion: what the argument does not establish | Ch 6, Ch 9 | CLAIM-741 [P-dem]; ARG-228 [P]; CASE-283 [P]; CLAIM-738 [A]; CLAIM-725 [A]; CLAIM-075 [A, disclaimed] |
 | Art. 9, Cooperation, exploitation, domination, and the governance of | Ch 6 s6–7 | CLAIM-605 [A, dem]; CLAIM-670 [P]; CASE-264 [P]; CLAIM-1237 [P-dem]; CLAIM-700 [P]; TERM-124 [P] |
 
 **governance-of-possibility**
 
 | Draft section | Reproduced in | Entries it cites most (standing) |
 |---|---|---|
-| 1. Introduction: the possibility space is not given | Ch 12 s12 | CLAIM-577 [A, dem]; TERM-167 [P]; CLAIM-1070 [P]; CLAIM-1121 [A, dem]; CLAIM-099 [A]; CLAIM-079 [A, dem] |
-| 2. From regulating conduct to governing possibility | Ch 12 s12; Ch 3 s3 | CLAIM-1121 [A, dem]; CLAIM-560 [A, dem]; CLAIM-567 [A, dem]; CLAIM-589 [A, dem]; CLAIM-1193 [A, dem]; CLAIM-1131 [A] |
+| 1. Introduction: the possibility space is not given | Ch 13 s12 | CLAIM-577 [A, dem]; TERM-167 [P]; CLAIM-1070 [P]; CLAIM-1121 [A, dem]; CLAIM-099 [A]; CLAIM-079 [A, dem] |
+| 2. From regulating conduct to governing possibility | Ch 13 s12; Ch 3 s3 | CLAIM-1121 [A, dem]; CLAIM-560 [A, dem]; CLAIM-567 [A, dem]; CLAIM-589 [A, dem]; CLAIM-1193 [A, dem]; CLAIM-1131 [A] |
 | 3. Why identity stabilization is necessary | Ch 3 s6 | CLAIM-478 [P]; CLAIM-327 [P]; CLAIM-361 [A]; TERM-071 [A]; CASE-116 [A]; CLAIM-287 [A] |
-| 4. Identity stabilization as temporal filtering | Ch 3 s6; Ch 12 s6; App H | CLAIM-1152 [A, dem]; CLAIM-1137 [P-dem]; CLAIM-719 [P]; CLAIM-1040 [A]; CLAIM-1010 [A, dem]; SYNTHESIS-123 [P] |
+| 4. Identity stabilization as temporal filtering | Ch 3 s6; Ch 13 s6; App H | CLAIM-1152 [A, dem]; CLAIM-1137 [P-dem]; CLAIM-719 [P]; CLAIM-1040 [A]; CLAIM-1010 [A, dem]; SYNTHESIS-123 [P] |
 | 5. Which modes must be stabilized | Ch 3 s6 | CLAIM-1192 [A, dem]; CLAIM-626 [A, dem]; CLAIM-345 [A, dem]; CLAIM-589 [A, dem]; SYNTHESIS-123 [P]; CLAIM-1070 [P] |
-| 6. Demands have temporal structure | Ch 12 s6 | TERM-115 [A]; CLAIM-1108 [P, counter]; CLAIM-1084 [A, dem]; CLAIM-1193 [A, dem]; TERM-167 [P]; TERM-055 [A] |
-| 7. The temporal architecture of governance | Ch 7 s5; Ch 12 s6 | CLAIM-711 [P, counter]; CLAIM-1051 [A, dem]; CLAIM-1010 [A, dem]; CASE-316 [P]; CLAIM-099 [A]; CLAIM-025 [A] |
-| 8. The viability of adaptive readiness | Ch 12 s8 | TERM-167 [P]; CLAIM-099 [A]; CLAIM-025 [A]; CLAIM-079 [A, dem]; THEORY-134 [A]; TERM-115 [A] |
-| 9. A model of matched performance and divergent readiness | Ch 12 s8; App I | CLAIM-1099 [A, dem, counter]; CLAIM-878 [A, dem]; CLAIM-577 [A, dem]; QUESTION-395 [O]; CLAIM-921 [A, dem]; CLAIM-361 [A] |
-| 10. From modes to diagnosis | Ch 12 s8; Ch 4 s2 | CLAIM-556 [A]; CLAIM-523 [A]; CLAIM-568 [A]; CLAIM-422 [A]; CLAIM-423 [P]; TERM-085 [A] |
-| 11. Overconsolidation and lock-in | Ch 3 s5; Ch 13 s4 | CLAIM-577 [A, dem]; CLAIM-758 [P]; CLAIM-679 [A, dem]; CLAIM-569 [A, dem]; TERM-164 [P]; QUESTION-526 [O] |
-| 12. Harmony as conserved capability | Ch 8 s7; Ch 14 s11 | TERM-162 [P]; QUESTION-525 [O]; CLAIM-075 [A, disclaimed]; CLAIM-1015 [P]; CLAIM-1198 [P]; QUESTION-371 [O] |
-| 13. The governance of governance | Ch 7; Ch 14 s7 | CLAIM-746 [P]; CLAIM-727 [A]; TERM-126 [P]; CLAIM-1024 [P]; CLAIM-1185 [A, dem, counter]; SYNTHESIS-111 [P] |
-| Joins and gaps of §§12–13 | Ch 8 s7; Ch 14 s11 | SYNTHESIS-121 [P]; TERM-162 [P]; TERM-126 [P]; QUESTION-525 [O]; TERM-085 [A]; SYNTHESIS-122 [P] |
-| 14. Limits of the account | Ch 16 s4 | CLAIM-1201 [P]; CLAIM-1185 [A, dem, counter]; CASE-315 [A]; CLAIM-075 [A, disclaimed]; CLAIM-1131 [A]; CLAIM-1108 [P, counter] |
-| 15. The paper's joins, its gaps, and conclusion | Ch 16 s4; §6b | SYNTHESIS-123 [P]; SYNTHESIS-121 [P]; TERM-167 [P]; SYNTHESIS-124 [P]; CLAIM-878 [A, dem]; CLAIM-1099 [A, dem, counter] |
+| 6. Demands have temporal structure | Ch 13 s6 | TERM-115 [A]; CLAIM-1108 [P, counter]; CLAIM-1084 [A, dem]; CLAIM-1193 [A, dem]; TERM-167 [P]; TERM-055 [A] |
+| 7. The temporal architecture of governance | Ch 7 s5; Ch 13 s6 | CLAIM-711 [P, counter]; CLAIM-1051 [A, dem]; CLAIM-1010 [A, dem]; CASE-316 [P]; CLAIM-099 [A]; CLAIM-025 [A] |
+| 8. The viability of adaptive readiness | Ch 13 s8 | TERM-167 [P]; CLAIM-099 [A]; CLAIM-025 [A]; CLAIM-079 [A, dem]; THEORY-134 [A]; TERM-115 [A] |
+| 9. A model of matched performance and divergent readiness | Ch 13 s8; App I | CLAIM-1099 [A, dem, counter]; CLAIM-878 [A, dem]; CLAIM-577 [A, dem]; QUESTION-395 [O]; CLAIM-921 [A, dem]; CLAIM-361 [A] |
+| 10. From modes to diagnosis | Ch 13 s8; Ch 4 s2 | CLAIM-556 [A]; CLAIM-523 [A]; CLAIM-568 [A]; CLAIM-422 [A]; CLAIM-423 [P]; TERM-085 [A] |
+| 11. Overconsolidation and lock-in | Ch 3 s5; Ch 14 s4 | CLAIM-577 [A, dem]; CLAIM-758 [P]; CLAIM-679 [A, dem]; CLAIM-569 [A, dem]; TERM-164 [P]; QUESTION-526 [O] |
+| 12. Harmony as conserved capability | Ch 9 s7; Ch 15 s11 | TERM-162 [P]; QUESTION-525 [O]; CLAIM-075 [A, disclaimed]; CLAIM-1015 [P]; CLAIM-1198 [P]; QUESTION-371 [O] |
+| 13. The governance of governance | Ch 7; Ch 15 s7 | CLAIM-746 [P]; CLAIM-727 [A]; TERM-126 [P]; CLAIM-1024 [P]; CLAIM-1185 [A, dem, counter]; SYNTHESIS-111 [P] |
+| Joins and gaps of §§12–13 | Ch 9 s7; Ch 15 s11 | SYNTHESIS-121 [P]; TERM-162 [P]; TERM-126 [P]; QUESTION-525 [O]; TERM-085 [A]; SYNTHESIS-122 [P] |
+| 14. Limits of the account | Ch 17 s4 | CLAIM-1201 [P]; CLAIM-1185 [A, dem, counter]; CASE-315 [A]; CLAIM-075 [A, disclaimed]; CLAIM-1131 [A]; CLAIM-1108 [P, counter] |
+| 15. The paper's joins, its gaps, and conclusion | Ch 17 s4; §6b | SYNTHESIS-123 [P]; SYNTHESIS-121 [P]; TERM-167 [P]; SYNTHESIS-124 [P]; CLAIM-878 [A, dem]; CLAIM-1099 [A, dem, counter] |
 
 ---
 
@@ -2847,7 +2880,7 @@ Q, R, S and T.
 | Q | Corrective capacity: throughput and scheduling with the event-level simulation, class repair, recognition against timely correction under both orders of review, the six achievements, robust correctability, the siege, bargaining after breach | CLAIM-705, CLAIM-704, CLAIM-732, CLAIM-724, CLAIM-748, CASE-287, CLAIM-716, CLAIM-464, CASE-316; CLAIM-tmpj6rbi, CLAIM-tmp94qd8 (#928) | P-dem; P; A |
 | R | Organizational objectives: potentials and acyclicity, orderings without a common currency, the replicator step, the finite-penalty limit | CLAIM-434, CLAIM-436; CLAIM-1359 (replicator step to be derived and filed) | A dem; P |
 | S | The economics of retained work: the competitive filing rule, the erosion weight, the one cost model, acquisition order, overconsolidation's toy model, operational against developmental adequacy (the condition 2m < s < 5m, the sweep and the controls) | CLAIM-308, CLAIM-892, CASE-326, CLAIM-891, CLAIM-756, CASE-295, CLAIM-758; CLAIM-tmpjdp78 (#928) | A dem; P-dem; P |
-| T | Studies run and designed: Appendix T sorts every mechanism the manuscript cites into executed (simulation or construction), designed and not run, and not designed, from A60-A69's step-3a sort, with the runs of the filing of 2026-12-02 (§4, analysis plan) as executed constructions | CASE-194, CASE-332, CASE-348, CASE-316, CASE-397, CASE-401, CASE-364, CASE-326, CASE-162, CASE-396, CASE-415, CASE-346, CASE-343; the filing's runs (CASE-tmprc3o9, CASE-tmp6mjgp, CASE-tmplu4io, CASE-tmp0z8c6, CASE-tmpbgx9i and the demonstrated claims of #928); CASE-252 to CASE-255, CASE-262; the leads of Ch 16 s5 | mixed |
+| T | Studies run and designed: Appendix T sorts every mechanism the manuscript cites into executed (simulation or construction), designed and not run, and not designed, from A60-A69's step-3a sort, with the runs of the filing of 2026-12-02 (§4, analysis plan) as executed constructions | CASE-194, CASE-332, CASE-348, CASE-316, CASE-397, CASE-401, CASE-364, CASE-326, CASE-162, CASE-396, CASE-415, CASE-346, CASE-343; the filing's runs (CASE-tmprc3o9, CASE-tmp6mjgp, CASE-tmplu4io, CASE-tmp0z8c6, CASE-tmpbgx9i and the demonstrated claims of #928); CASE-252 to CASE-255, CASE-262; the leads of Ch 17 s5 | mixed |
 
 The other demonstrated results the chapters cite get a derivation in the
 text, or a pointer to their case, and the draft lists any left in that
@@ -2905,12 +2938,14 @@ this plan assumes them.
 
 **Expected readings (v7).** Under ADR-tmpfw3p8 [P], a claim may ground on
 an expected reading, and the claim carries its Proposed standing. Chapter
-7a's grounds are five such readings: Hardwig (THEORY-tmpwjmej), Braverman
+8's grounds are five such readings: Hardwig (THEORY-tmpwjmej), Braverman
 (THEORY-tmp1ofkp), Perzanowski (THEORY-tmp6r63b), van de Poel, Royakkers
 and Zwart (THEORY-tmp26qcs) and the SRE book (THEORY-tmpoynhf). The walk
 marks them, and their works are the first to read for that chapter. The 31
-works registered in #929 have no reading of either kind. Filing expected
-readings for them waits on the owner (§6c, W30).
+works registered in #929, and 18 held works the outline cites that the
+record has never read, had no reading of either kind. Their expected
+readings are filed in their own pull request, at the owner's word ("go
+ahead and write expected readings where they're still needed"; W30).
 
 **The walk:**
 1. take the cited claims, including those of the reproduced drafts (§3b);
@@ -2963,9 +2998,9 @@ LIT-1060 [U]); A71's twelve traditions; A56's provenance table, corrected
 **Where the walk reaches read literature in full:** Chapter 3 walks to
 Simon, Montévil and Mossio, Pattee, Bousquet and Slotine, Baez and Fong,
 Chorin et al., Karlin et al. and Holling, each NOTE "read in full"; A50's
-provenance table, with its corrections, is a ready input. Chapters 9 to 11 walk
+provenance table, with its corrections, is a ready input. Chapters 10 to 12 walk
 to Perdomo et al. (LIT-1336), Denison et al. (LIT-3294), Doctorow (LIT-033,
-LIT-731), Holman and Bruner (LIT-744). Chapter 14 to Doyle's TMS only as
+LIT-731), Holman and Bruner (LIT-744). Chapter 15 to Doyle's TMS only as
 LIT-2291 [Uf].
 
 **Registered in PR #929, all Deferred and unread (F70):** Manheim and
@@ -3018,23 +3053,23 @@ the record, a note on method, the non-equivalences).
 1. **Chapter 5, organizational contracts**, between Chapters 4 and 6
    (A73-A77).
 2. **Chapter 7, rightful power**, its own chapter in Part II (A56-A71).
-3. **Chapter 9 in three sections** (v3; three chapters, 9 to 11, in v4), adding apparent objectives, shortcut
+3. **Chapter 10 in three sections** (v3; three chapters, 9 to 11, in v4), adding apparent objectives, shortcut
    learning, Goodhart and performative feedback, precedence without
    falsification and differential development (A58, A79-A85, A52).
-4. **Chapter 12** gains an epistemic constitution (R11), privacy (R13),
+4. **Chapter 13** gains an epistemic constitution (R11), privacy (R13),
    the apparatus's answerability (R14) and the "additional condition"
    device (A79-A85, A60-A69, A73-A77).
-5. **Chapter 13** opens on organizational memory without AI and gains the
+5. **Chapter 14** opens on organizational memory without AI and gains the
    theory of distinctions, memory economics and pragmatic transport
    (A62-A64, A79-A85, A73-A77; from-obstruction-to-reorganization §§2, 5).
-6. **Chapter 14** gains precedence and jurisdiction, protected references,
+6. **Chapter 15** gains precedence and jurisdiction, protected references,
    and maintained constitutional capacity (A62-A64, A73-A77).
 7. **Part VI reproduces from-obstruction-to-reorganization's Parts II and
    III** and gains the apparatus's own failures (A67-A83; the owner's
    ruling).
 8. **§3b** places every section of the three prior drafts (the owner's
    ruling).
-9. **Chapter 16** gains objections and replies and a computed ablation
+9. **Chapter 17** gains objections and replies and a computed ablation
    (A56-A71, A73-A77).
 10. **Seven appendices added (N to T)**, several widened (§4).
 11. **No empirical part**; the executed studies are cited in their
@@ -3086,26 +3121,26 @@ numbering is v4's. Every "to file" step now cites its entry. Ten
 corrections the filing found change what steps may say:
 - F4 (Ch 2 s8): formulation is a lever outside the model, not the
   stronger lever;
-- F5 (Ch 1 s3; Ch 9 s1): non-composition needs a burden rising with what
+- F5 (Ch 1 s3; Ch 10 s1): non-composition needs a burden rising with what
   is realized;
 - F8 (Ch 3 s8): the minimal construction shows scarcity; frustration needs
   a commitment no budget can share;
-- F9 (Ch 13 s4): the operational–developmental separation is produced by
+- F9 (Ch 14 s4): the operational–developmental separation is produced by
   the upkeep term m and holds exactly when 2m < s < 5m;
 - F12 (Ch 4 s4; §4): min(1, kμ/λ) only when every challenge is of the
   class;
-- F17 (Ch 8 s3): an independent hypothesis, not derived from CLAIM-725;
-- F21 (Ch 7 s1; Ch 8 s1): CLAIM-741 does catch the predictor's
+- F17 (Ch 9 s3): an independent hypothesis, not derived from CLAIM-725;
+- F21 (Ch 7 s1; Ch 9 s1): CLAIM-741 does catch the predictor's
   arrangement, reversing v3's and v4's "cannot carry it"; CLAIM-tmpu5ncy
   supplies what it cannot settle;
-- F30 (Ch 11 s1): the premium comes from the stipulated κ; magnitudes are
+- F30 (Ch 12 s1): the premium comes from the stipulated κ; magnitudes are
   a toy's;
-- F32 (Ch 12 s4): only under first-come review;
-- F44 (Ch 15 s8; §4): the rule never fired on the record; its effect is
+- F32 (Ch 13 s4): only under first-come review;
+- F44 (Ch 16 s8; §4): the rule never fired on the record; its effect is
   on perturbations only.
 
 Two citation fixes: A71 §13.2.4, not A56 (Ch 1 s4; Part III); Bostrom
-2014 is LIT-tmp6k8aa, LIT-3309 his 2012 paper (Ch 11 s5).
+2014 is LIT-tmp6k8aa, LIT-3309 his 2012 paper (Ch 12 s5).
 
 ### 6a. What v5 took from its inputs
 
@@ -3123,7 +3158,7 @@ registrations (PR #929).
    QUESTION-tmpmv6tk); the survey is LEAD-tmpoobn7 with the 31 registered
    works; the constitutional layers are QUESTION-tmpe2wvr.
 5. **F36 and F65 not filed (ADR-075):** **taken**; the held entries they
-   restate are cited directly (Ch 13 s8; Ch 5).
+   restate are cited directly (Ch 14 s8; Ch 5).
 6. **The proposals the filing's notes leave waiting on the owner:**
    **collected** in §6c (W1 to W28), and each is marked at its step. None
    is assumed adopted; where a step leans on one, the text says so.
@@ -3148,7 +3183,7 @@ audits that made the same recommendation.
    plan). Also A58.
 6. Provenance fixes: **taken** (§5).
 7. What the outline does better: **kept**.
-8. Gaps: **taken** (Ch 1 rival gap; Ch 8 s1 now filled by CASE-336, so
+8. Gaps: **taken** (Ch 1 rival gap; Ch 9 s1 now filled by CASE-336, so
    that gap is closed).
 9. README: **taken in part**: `motivating/sketch/` is in the README's Files
    table, with `turns-short.md` holding the edited U23. Recording the
@@ -3174,8 +3209,8 @@ audits that made the same recommendation.
 2. Appendix C expanded; Appendix for differentiation: **taken** (C; P).
    CLAIM-395 placed in O.
 3. Owner voices: **taken**.
-4. The Ch 4 → Chs 9–11 bridge: **taken** (Ch 4 s8; Ch 13 s3; F13).
-5. Differential development: **taken** (Ch 11 s3; F10). Also A50 5.9.
+4. The Ch 4 → Chs 10–12 bridge: **taken** (Ch 4 s8; Ch 14 s3; F13).
+5. Differential development: **taken** (Ch 12 s3; F10). Also A50 5.9.
 6. Research already run: **taken** (CASE-396, CASE-197, LEAD-081,
    LEAD-tmpyqrq2; CLAIM-347's horizon note).
 7. Citation fixes: **taken**.
@@ -3186,12 +3221,12 @@ audits that made the same recommendation.
 **A54.**
 1. CLAIM-671: **taken** (Ch 6 s4). Also A56-A71 5, A73-A77 6.
 2. Obligation, exit and exploited commitment: **taken** (Ch 6 s5).
-3. Ch 6 s1 (now Ch 8 s1) re-cited, construction dropped: **taken**. Also
+3. Ch 6 s1 (now Ch 9 s1) re-cited, construction dropped: **taken**. Also
    A73-A77 3.
 4. CLAIM-1237, CLAIM-1221: **taken** (Ch 6 s7).
-5. CLAIM-1552: **taken** (Ch 8 s4, placed at step 4 as A56-A71 asked; A54
+5. CLAIM-1552: **taken** (Ch 9 s4, placed at step 4 as A56-A71 asked; A54
    asked step 7, and step 7 points to it).
-6. CLAIM-624, CLAIM-876: **taken** (Ch 12 s5).
+6. CLAIM-624, CLAIM-876: **taken** (Ch 13 s5).
 7. CLAIM-1210, CLAIM-1326, CLAIM-1284 with its note: **taken** (Ch 6 s4).
 8. Appendices: **taken** (D).
 9. Text derivations: **taken** (Ch 6 s3, s4).
@@ -3204,28 +3239,28 @@ audits that made the same recommendation.
    opens Part II.
 2. Corrective-capacity appendix: **taken** (Q).
 3. §13.23 and §13.1 not taken; the shifts as positive lines: **taken**.
-4. An objections section: **taken** (Ch 16 s3; F25); the rival's gap note
+4. An objections section: **taken** (Ch 17 s3; F25); the rival's gap note
    updated.
 5. Citations (CLAIM-1552, CLAIM-1425, CLAIM-676, TERM-180, CLAIM-671,
    CLAIM-1457, CLAIM-747, CLAIM-723, CLAIM-711, TERM-125, CLAIM-730):
    **taken**.
 6. README "Known problems": **left to the lead** (README scope); the
    items are in §6 above.
-7. Question 2 evidence (v3: question 4): **taken** (Ch 8 s7).
+7. Question 2 evidence (v3: question 4): **taken** (Ch 9 s7).
 8. Provenance lists: **taken** (§5).
 9. LEAD-tmpyqrq2 run: **taken** (analysis plan, item 4), under the owner's
    ruling on gaps.
 
 **A58.**
-1. Apparent objectives: **taken** (Ch 9 s3).
-2. Shortcuts and jurisdiction: **taken** (Ch 9 s5). Also A79-A85 3.
-3. Performative feedback: **taken** (Ch 10 s2). Also A79-A85 3.
-4. Evaluation-aware behaviour: **taken** (Ch 10 s4; F28).
-5. Measurement and scalarization: **taken** (Ch 10 s1).
-6. Step 7 re-cites, the coupled join: **taken** (Ch 11 s1, s2; F30).
-7. Step 8 re-cites (CLAIM-1425, CLAIM-1363, ARG-269): **taken** (Chs 9–11
+1. Apparent objectives: **taken** (Ch 10 s3).
+2. Shortcuts and jurisdiction: **taken** (Ch 10 s5). Also A79-A85 3.
+3. Performative feedback: **taken** (Ch 11 s2). Also A79-A85 3.
+4. Evaluation-aware behaviour: **taken** (Ch 11 s4; F28).
+5. Measurement and scalarization: **taken** (Ch 11 s1).
+6. Step 7 re-cites, the coupled join: **taken** (Ch 12 s1, s2; F30).
+7. Step 8 re-cites (CLAIM-1425, CLAIM-1363, ARG-269): **taken** (Chs 10–12
    s14). Also A79-A85 4.
-8. Cases (CASE-428, CASE-431, ARG-071): **taken** (Ch 9 s4).
+8. Cases (CASE-428, CASE-431, ARG-071): **taken** (Ch 10 s4).
 - Step 1's gap: **taken** (F5; question dropped).
 - Appendix "Organizational objectives": **taken** (R); Appendix D gains
   CLAIM-602's model.
@@ -3236,21 +3271,21 @@ audits that made the same recommendation.
    executed studies are **taken** into their chapters and Appendix T.
    Also A67-A83 11, A73-A77 (no empirical part).
 2. No empirical chapter; Appendix "Studies run and designed": **taken**
-   (T; Ch 16 s5).
-3. Chapter 8 (v2; now Ch 12) against the R-list (R8, R13, restraint, step 4, step
-   3, step 5): **taken** (Ch 12 s3, s4, s5, s8, s10, s12).
+   (T; Ch 17 s5).
+3. Chapter 9 (v2; now Ch 13) against the R-list (R8, R13, restraint, step 4, step
+   3, step 5): **taken** (Ch 13 s3, s4, s5, s8, s10, s12).
 4. CLAIM-741, CLAIM-1293, CLAIM-1270: **taken** (Ch 6 s3; Ch 5 s2).
-5. Chapter 9 (v2; now Ch 13) order: **left for the owner** (question 3). Also
+5. Chapter 10 (v2; now Ch 14) order: **left for the owner** (question 3). Also
    A62-A64 4.
 6. Fixes: **taken**.
 
 **A62-A64.**
-1. Memory economics in Chapter 9 (v2; now Ch 13): **taken** (Ch 13 s4; App S).
+1. Memory economics in Chapter 10 (v2; now Ch 14): **taken** (Ch 14 s4; App S).
    Also A79-A85 9.
 2. Steps 5 and 10 strengthened (CLAIM-455, CLAIM-387, the one-bit case,
-   CLAIM-tmpun9gw, QUESTION-tmpicnor): **taken** (Ch 13 s7, s8, s10).
-3. Chapter 10 (v2; now Ch 14) mechanisms: **taken** (Ch 14 s3, s4, s7, s9).
-4. Thesis-first order: **taken** for the opening (Ch 13 s1); the order of
+   CLAIM-tmpun9gw, QUESTION-tmpicnor): **taken** (Ch 14 s7, s8, s10).
+3. Chapter 11 (v2; now Ch 15) mechanisms: **taken** (Ch 15 s3, s4, s7, s9).
+4. Thesis-first order: **taken** for the opening (Ch 14 s1); the order of
    the two routes is question 3.
 5. Re-cites: **taken**.
 6. Gaps to mark: **taken** as filings (F37, F38, F23, F41, F47).
@@ -3259,33 +3294,33 @@ audits that made the same recommendation.
 **A67-A83.**
 1. Cite from-obstruction-to-reorganization; summarize or reproduce:
    **decided by the owner's ruling**: reproduced wholesale (Part VI; §3b).
-2. The apparatus's own failures: **taken** (Ch 15 s12; note F45).
-3. ADR-069 at step 5: **taken** (Ch 15 s8; F44).
-4. The revisions named: **taken** (Ch 15 s9).
+2. The apparatus's own failures: **taken** (Ch 16 s12; note F45).
+3. ADR-069 at step 5: **taken** (Ch 16 s8; F44).
+4. The revisions named: **taken** (Ch 16 s9).
 5. Voices: **taken**.
-6. CLAIM-1453's R1 to R14: **taken** (Ch 12, Ch 15 s13). Also A79-A85 12.
-7. The single-owner limit: **taken** (Ch 15 s15).
-8. Precedents: **taken** (Ch 15 s6; edge E4).
-9. LU- codes, DP-003, luria claims out until read: **taken** (Ch 15 s2).
-10. Chapter 9 (v2; now Ch 13) gains: **taken** (F46, F43, CLAIM-789).
+6. CLAIM-1453's R1 to R14: **taken** (Ch 13, Ch 16 s13). Also A79-A85 12.
+7. The single-owner limit: **taken** (Ch 16 s15).
+8. Precedents: **taken** (Ch 16 s6; edge E4).
+9. LU- codes, DP-003, luria claims out until read: **taken** (Ch 16 s2).
+10. Chapter 10 (v2; now Ch 14) gains: **taken** (F46, F43, CLAIM-789).
 11. No empirical Parts: **taken**.
 
 **A73-A77.**
 1. Organizational contracts: **taken** as a chapter (Ch 5).
-2. Chapter 9 (v2; now Ch 13) held premises: **taken** (Ch 13 s8, s11).
-3. CASE-336 for Chapter 6 (v2; now Ch 8): **taken** (Ch 8 s1). Also A54 3.
-4. A bridge candidate for QUESTION-tmpx3yeq: **taken** (Ch 8 s3; F56).
+2. Chapter 10 (v2; now Ch 14) held premises: **taken** (Ch 14 s8, s11).
+3. CASE-336 for Chapter 6 (v2; now Ch 9): **taken** (Ch 9 s1). Also A54 3.
+4. A bridge candidate for QUESTION-tmpx3yeq: **taken** (Ch 9 s3; F56).
 5. Chapter 1.5: **taken** (Ch 1 s5).
 6. Chapter 5 (v2; now Ch 6) grounds: **taken** (Ch 6 s3, s4, s7, s8; F52).
-7. CLAIM-1548, CLAIM-1552, CLAIM-027, CLAIM-047, CLAIM-557: **taken** (Ch 8
+7. CLAIM-1548, CLAIM-1552, CLAIM-027, CLAIM-047, CLAIM-557: **taken** (Ch 9
    s4, s5).
-8. Chapter 7 (v2; now Chs 9–11) re-cites: **taken** (Ch 11 s2, s5).
-9. Chapters 3, 4, 8 and appendices: **taken** (CLAIM-1192 in Ch 3 s6 and
-   H; CLAIM-780, CLAIM-386 in O; CLAIM-563 in A; CLAIM-564 in Ch 8 s2;
+8. Chapter 7 (v2; now Chs 10–12) re-cites: **taken** (Ch 12 s2, s5).
+9. Chapters 3, 4, 9 and appendices: **taken** (CLAIM-1192 in Ch 3 s6 and
+   H; CLAIM-780, CLAIM-386 in O; CLAIM-563 in A; CLAIM-564 in Ch 9 s2;
    CLAIM-369 in **P rather than C**, A52's grouping; CLAIM-755, CLAIM-756
-   in Ch 3 s4 and S; CLAIM-1370 in Ch 12 s12; CLAIM-1093 in Ch 12 s8).
-10. The "additional condition" column: **taken** (Ch 12).
-11. The ablation from `rests_on`: **taken** (Ch 16 s4).
+   in Ch 3 s4 and S; CLAIM-1370 in Ch 13 s12; CLAIM-1093 in Ch 13 s8).
+10. The "additional condition" column: **taken** (Ch 13).
+11. The ablation from `rests_on`: **taken** (Ch 17 s4).
 12. Provenance corrections: **taken** (§5; edges §6c).
 13. The sister work: **taken**, and under the owner's ruling reproduced,
     not cited (§3b).
@@ -3293,29 +3328,29 @@ audits that made the same recommendation.
 
 **A79-A85.**
 1. A85's map for the survey gap, not its frame: **taken** (Ch 1 gap).
-2. The motivation's live defeater: **taken** (Ch 1 s6, Ch 16 s3; F67,
+2. The motivation's live defeater: **taken** (Ch 1 s6, Ch 17 s3; F67,
    F68).
-3. Four Chapter 7 (v2; now Chs 9–11) mechanisms: **taken** (Ch 9 s3, s5; Ch 10 s2; Ch 11 s4).
-4. Counters: **taken** (Ch 10 s4; Ch 11 s5).
+3. Four Chapter 7 (v2; now Chs 10–12) mechanisms: **taken** (Ch 10 s3, s5; Ch 11 s2; Ch 12 s4).
+4. Counters: **taken** (Ch 11 s4; Ch 12 s5).
 5. Self-correction re-cites (CLAIM-463, CLAIM-1558, CLAIM-025, CLAIM-079,
-   CLAIM-465): **taken** (Ch 11 s1, s2; Ch 8 s6; Ch 12 s6).
+   CLAIM-465): **taken** (Ch 12 s1, s2; Ch 9 s6; Ch 13 s6).
 6. CLAIM-1532, CLAIM-1540; CLAIM-1531, CLAIM-1535, CLAIM-1536: **taken** (Ch
-   2 s3; Ch 10 s3).
-7. An epistemic constitution: **taken** (Ch 12 s7; App N).
-8. CLAIM-1185: **taken** (Ch 12 s4; Ch 14 s4).
-9. Pragmatic transport: **taken** (Ch 13 s4, s5; LEAD-293, LEAD-294,
+   2 s3; Ch 11 s3).
+7. An epistemic constitution: **taken** (Ch 13 s7; App N).
+8. CLAIM-1185: **taken** (Ch 13 s4; Ch 15 s4).
+9. Pragmatic transport: **taken** (Ch 14 s4, s5; LEAD-293, LEAD-294,
    LEAD-307).
-10. M1 for the "requirements develop" gap: **taken** (Ch 13 s9; F61).
+10. M1 for the "requirements develop" gap: **taken** (Ch 14 s9; F61).
 11. SYNTHESIS-127, CLAIM-1173, CLAIM-581, CLAIM-1439, TERM-185: **taken**
-    (Ch 12 s12).
-12. No imported numbering; splitting Chapter 9: **taken** for the numbering;
-    the split was left for the owner and ruled in v4 (Chapters 9 to 11).
+    (Ch 13 s12).
+12. No imported numbering; splitting Chapter 10: **taken** for the numbering;
+    the split was left for the owner and ruled in v4 (Chapters 10 to 12).
 13. Provenance: **taken** (§5; edges §6c).
 14. What the outline does better: **kept**.
 
 **The owner's rulings of 2026-12-02 (log, v3)** are inputs too: prior
 drafts reproduced (§3b, Part VI); edges listed for repair (§6c); gaps
-filled with held entries (Chapters 3, 9, 12, 13, 14), and v2's questions
+filled with held entries (Chapters 3, 10, 13, 14, 15), and v2's questions
 5 and 6 dropped as not the owner's choices.
 
 ### 6b. Filed before drafting: status after the filing of 2026-12-02
@@ -3337,74 +3372,74 @@ sketch's version of the item; it is applied at the step named.
 | F2 | Published CIRL fixes the reward parameter | CLAIM-tmp9p5na | P; sketch | #928 | Ch 1 s6 |
 | F3 | The portfolio makes interrogation strategic | CLAIM-tmp8haei | P; sketch, narrowed and run by Claude | #928 | Ch 2 s6 |
 | F4 | The apparatus moves the frontier with the model fixed | CLAIM-tmpilo6f. **Correction:** a lever outside the model that answer benchmarks do not see, not the stronger lever (A's asymmetry was step size) | P-dem; sketch, Claude's run | #928 | Ch 2 s8 |
-| F5 | Non-composition construction, with its control | CASE-tmprc3o9; note on CLAIM-1357. **Correction:** needs a burden rising with what is realized | P; sketch's construction, Claude's run | #928 | Ch 1 s3; Ch 9 s1 |
+| F5 | Non-composition construction, with its control | CASE-tmprc3o9; note on CLAIM-1357. **Correction:** needs a burden rising with what is realized | P; sketch's construction, Claude's run | #928 | Ch 1 s3; Ch 10 s1 |
 | F6 | Fast–slow bound and normal-form timescale | CLAIM-tmpft7sl (`corroborates` CLAIM-478; `rests_on` proposed, W7); note on CLAIM-478 | P-dem; sketch, Claude's run | #928 | Ch 3 s6; App O |
 | F7 | A restriction at one level is capability at another | note on CLAIM-582 | Claude, quoting sketch | #928 | Ch 3 s2 |
 | F8 | Persistent commitments make transactions interfere | CLAIM-tmpf9yhl. **Correction:** the minimal construction shows scarcity; frustration needs a commitment no budget can share | P; sketch, Claude's construction | #928 | Ch 3 s8 |
-| F9 | Operationally adequate, developmentally inadequate schema: a second route | CLAIM-tmpjdp78, ARG-tmp5czyd. **Correction:** the separation holds exactly when 2m < s < 5m, produced by the upkeep term m | P-dem (claim; sketch's wording, Claude's construction); P (argument; Claude) | #928 | Thesis; Ch 13 s4, s14 |
-| F10 | Differential development | CLAIM-tmpsegz4 | P; sketch | #928 | Ch 11 s3 |
+| F9 | Operationally adequate, developmentally inadequate schema: a second route | CLAIM-tmpjdp78, ARG-tmp5czyd. **Correction:** the separation holds exactly when 2m < s < 5m, produced by the upkeep term m | P-dem (claim; sketch's wording, Claude's construction); P (argument; Claude) | #928 | Thesis; Ch 14 s4, s14 |
+| F10 | Differential development | CLAIM-tmpsegz4 | P; sketch | #928 | Ch 12 s3 |
 | F11 | The cycle class as an individuated obstruction | CLAIM-tmpalgym | P; sketch, Claude's persistence condition | #928 | Ch 4 s4 |
 | F12 | LEAD-tmpyqrq2 revised; class repair | LEAD-tmpyqrq2 revised; CLAIM-tmpj6rbi. **Correction:** min(1, kμ/λ) only if every challenge is in the class; general min(1, q + μ/λ − q/k), or kμ/λ when qλ/k > μ; reached only with full batches | O (lead); P-dem, Claude (claim) | #928 | Ch 4 s4; §4 item 4 |
-| F13 | Judging relief needs memory | CLAIM-tmpscmr2 | P; sketch | #928 | Ch 4 s8; Ch 13 s3 |
-| F14 | Robust compatibility; level-relative obstruction types | notes on CLAIM-1121, CLAIM-346 | Claude, quoting sketch | #928 | Ch 3 s3; Ch 4 s2; Ch 8 s1 |
+| F13 | Judging relief needs memory | CLAIM-tmpscmr2 | P; sketch | #928 | Ch 4 s8; Ch 14 s3 |
+| F14 | Robust compatibility; level-relative obstruction types | notes on CLAIM-1121, CLAIM-346 | Claude, quoting sketch | #928 | Ch 3 s3; Ch 4 s2; Ch 9 s1 |
 | F15 | Fixed standard, changed relations | CLAIM-tmpzkgd2 | P; sketch | #928 | Ch 6 (claim) |
 | F16 | Benign operation cannot show non-domination | CLAIM-tmpw479y | P-dem; sketch | #928 | Ch 6 s3 |
-| F17 | Joint infeasibility does not defeat warrant | CLAIM-tmpxq1nm. **Correction:** an independent hypothesis, not derived from CLAIM-725 | P; sketch | #928 | Ch 8 s3 |
-| F18 | The recursive evaluation dependence | CLAIM-tmpx2k69 | P; sketch | #928 | Ch 6 s6; Ch 12 s4 |
-| F19 | The capacities support must preserve are the governing ones | CLAIM-tmpap8r1 | P; sketch | #928 | Ch 6 s6; Ch 12 s5 |
-| F20 | Notes: developing effective standing; λ > 27/8 and p(0); indispensability; collective indispensability | notes on CLAIM-tmpranb1, CLAIM-1284 (λ > 27/8 necessary and sufficient; the middle equilibrium always a saddle), CLAIM-687, CLAIM-690 | Claude, relaying sketch | #928 | Ch 6, 7, 8; App D |
-| F21 | Exact prediction does not confer the power | CLAIM-tmpu5ncy; note on CLAIM-741. **Correction:** CLAIM-741 does catch the predictor's arrangement, its test covering unmade choices; it cannot settle whether B keeps the right under exact prediction, which CLAIM-tmpu5ncy supplies; legitimacy open among CLAIM-911, CLAIM-912, CLAIM-913 | P; sketch (claim); Claude (note and check) | #928 | Ch 7 s1; Ch 8 s1 |
+| F17 | Joint infeasibility does not defeat warrant | CLAIM-tmpxq1nm. **Correction:** an independent hypothesis, not derived from CLAIM-725 | P; sketch | #928 | Ch 9 s3 |
+| F18 | The recursive evaluation dependence | CLAIM-tmpx2k69 | P; sketch | #928 | Ch 6 s6; Ch 13 s4 |
+| F19 | The capacities support must preserve are the governing ones | CLAIM-tmpap8r1 | P; sketch | #928 | Ch 6 s6; Ch 13 s5 |
+| F20 | Notes: developing effective standing; λ > 27/8 and p(0); indispensability; collective indispensability | notes on CLAIM-tmpranb1, CLAIM-1284 (λ > 27/8 necessary and sufficient; the middle equilibrium always a saddle), CLAIM-687, CLAIM-690 | Claude, relaying sketch | #928 | Ch 6, 7, 9; App D |
+| F21 | Exact prediction does not confer the power | CLAIM-tmpu5ncy; note on CLAIM-741. **Correction:** CLAIM-741 does catch the predictor's arrangement, its test covering unmade choices; it cannot settle whether B keeps the right under exact prediction, which CLAIM-tmpu5ncy supplies; legitimacy open among CLAIM-911, CLAIM-912, CLAIM-913 | P; sketch (claim); Claude (note and check) | #928 | Ch 7 s1; Ch 9 s1 |
 | F22 | Model alignment as one service the organization consumes | CLAIM-tmphcpw2 | P; sketch | #928 | Ch 1 s5 |
-| F23 | Governance as an enabling constraint | CLAIM-tmp2lsj8 | P; sketch, Claude's composition clause | #928 | Ch 12 s9; Ch 16 s3 |
+| F23 | Governance as an enabling constraint | CLAIM-tmp2lsj8 | P; sketch, Claude's composition clause | #928 | Ch 13 s9; Ch 17 s3 |
 | F24 | Incomplete specification is no argument for unrestricted discretion | CLAIM-tmp4fyzv | P; sketch | #928 | Ch 5 s5 |
-| F25 | Two objections with replies | CLAIM-tmprbusu (counter to CLAIM-1400) with reply CLAIM-tmp7cpsy; CLAIM-tmp6bim1 (counter to CLAIM-1390) with reply CLAIM-tmpjw1i0 | P; sketch, all four | #928 | Ch 16 s3 |
-| F26 | Competence and jurisdiction extend separately | CLAIM-tmpml1q6 | P; sketch | #928 | Ch 7 s1; Ch 9 s2 |
-| F27 | Four domains of a criterion | DISTINCTION-tmpnhzl6 with TERM-tmpiq223, TERM-tmpno7px, TERM-tmpranqq; note on TERM-181 | P; sketch, binding Claude's | #928 | Ch 1 s2; Ch 9 s2 |
-| F28 | Evaluation-aware separating construction | CLAIM-tmpomjnt | P-dem for the construction; sketch, Claude's enumeration | #928 | Ch 10 s4 |
-| F29 | Respect for standing is not confirmation | CLAIM-tmp0cmvc | P; sketch | #928 | Ch 10 s4; front matter |
-| F30 | Capacity erosion makes weakening pay | CLAIM-tmpwtzvu. **Correction:** the premium comes from the stipulated binding term κ; the magnitudes are a toy's | P-dem; sketch, Claude's model and run | #928 | Ch 11 s1; App E |
+| F25 | Two objections with replies | CLAIM-tmprbusu (counter to CLAIM-1400) with reply CLAIM-tmp7cpsy; CLAIM-tmp6bim1 (counter to CLAIM-1390) with reply CLAIM-tmpjw1i0 | P; sketch, all four | #928 | Ch 17 s3 |
+| F26 | Competence and jurisdiction extend separately | CLAIM-tmpml1q6 | P; sketch | #928 | Ch 7 s1; Ch 10 s2 |
+| F27 | Four domains of a criterion | DISTINCTION-tmpnhzl6 with TERM-tmpiq223, TERM-tmpno7px, TERM-tmpranqq; note on TERM-181 | P; sketch, binding Claude's | #928 | Ch 1 s2; Ch 10 s2 |
+| F28 | Evaluation-aware separating construction | CLAIM-tmpomjnt | P-dem for the construction; sketch, Claude's enumeration | #928 | Ch 11 s4 |
+| F29 | Respect for standing is not confirmation | CLAIM-tmp0cmvc | P; sketch | #928 | Ch 11 s4; front matter |
+| F30 | Capacity erosion makes weakening pay | CLAIM-tmpwtzvu. **Correction:** the premium comes from the stipulated binding term κ; the magnitudes are a toy's | P-dem; sketch, Claude's model and run | #928 | Ch 12 s1; App E |
 | F31 | Six kinds and four levels against the six questions | note on CLAIM-tmpk2xsa (the four levels are A71 §13.2.4, not A56) | Claude | #928 | Ch 1 s4; Part III |
-| F32 | Raising recognition can lower timely correction | CLAIM-tmp94qd8; note on CLAIM-732. **Correction:** holds under first-come review only; under CLAIM-704's order recognition keeps raising correction | P-dem; thesis sketch's, run Claude's | #928 | Ch 12 s4; Ch 7 s4 |
-| F33 | Governing functions compete with production | CLAIM-tmp2nu09 (a claim, not a note on CLAIM-tmpyuzfp) | P; sketch | #928 | Ch 4 s7; Ch 12 s2 |
-| F34 | Notes: participant-indexed correctability; capacity against opportunity; a second common-mode route; justice-first ordering and held answers; design extensions; frequency is not importance; overlaps | notes on TERM-085, LEAD-312, CLAIM-1241, ARG-tmp19ven, CASE-262, CASE-255, CLAIM-1152, LEAD-316, LEAD-291 | Claude, quoting sketch | #928 | Ch 3, 7, 12, 13, 15 |
-| F35 | One-bit retention and the workload reversal | CASE-tmp6mjgp; also the two-user case CASE-tmplu4io and the time-varying case CASE-tmp0z8c6 | P; sketch's construction (CASE-tmp6mjgp), Claude's runs; Claude (the other two) | #928 | Ch 13 s8; App J |
-| F36 | Schemas restructure, not refine, as budgets move | **not filed**: fails ADR-075 (CLAIM-387 and CLAIM-392 through a trivial mapping). The note on ARG-tmp19ven proposes CLAIM-387 and CLAIM-392 as its premises (W20) | — | #928 (note) | Ch 13 s8 |
-| F37 | The cost of formalization falls on the claimant | CLAIM-tmpc0iug | P; sketch | #928 | Ch 13 s11 |
-| F38 | Formal amendment authority and reach diverge | CLAIM-tmp226pa | P; sketch | #928 | Ch 13 s11; Ch 14 s7 |
-| F39 | Personal LLM alignment is not preference prediction | CLAIM-tmps9rwu | P; sketch | #928 | front matter; Ch 13 s13 |
-| F40 | Precedence in context does not settle effect | CLAIM-tmptkuii (a claim, not a note on CLAIM-086) | P-dem; sketch | #928 | Ch 14 s3 |
-| F41 | Deletion against historical accountability | QUESTION-tmpelcox | O; Claude's wording from sketch's | #928 | Ch 13 s12 |
-| F42 | Dependency-aware authorization; grammar overconsolidation; disappearance is not resolution | notes on CLAIM-1390, CLAIM-758, CLAIM-tmpe9pqt | Claude, quoting sketch | #928 | Ch 13 s4, s12; Ch 14 s5 |
-| F43 | Shared standing cannot express disagreement | CLAIM-tmpyogvn; note on CLAIM-tmpjy3cm (`rests_on` proposed, W21) | P-dem; sketch | #928 | Ch 13 s11; Ch 15 s3 |
-| F44 | The Δ for ADR-069 | note on CLAIM-1451, with the run and its script. **Correction:** the rule never fired on the record; its whole effect is on perturbations, so a count of findings over history cannot show it | Claude | #928 | Ch 15 s8; §4 item 5; App M |
-| F45 | Consequentiality profile; more of Luria's pathologies; development can withdraw; measuring constitutional capability | notes on CLAIM-523, CLAIM-1429, CLAIM-tmp9vzzs, LEAD-291 | Claude, quoting sketch | #928 | Ch 3 s7; Ch 15 s8, s12, s13 |
-| F46 | A model of the user is not a memory governed with the user | CLAIM-tmpus27d | P; sketch | #928 | Ch 13 s13 |
-| F47 | Alignment capacity can outlast the model | CLAIM-tmpra2ym | P; sketch | #928 | Ch 14 s10; Ch 15 s16 |
+| F32 | Raising recognition can lower timely correction | CLAIM-tmp94qd8; note on CLAIM-732. **Correction:** holds under first-come review only; under CLAIM-704's order recognition keeps raising correction | P-dem; thesis sketch's, run Claude's | #928 | Ch 13 s4; Ch 7 s4 |
+| F33 | Governing functions compete with production | CLAIM-tmp2nu09 (a claim, not a note on CLAIM-tmpyuzfp) | P; sketch | #928 | Ch 4 s7; Ch 13 s2 |
+| F34 | Notes: participant-indexed correctability; capacity against opportunity; a second common-mode route; justice-first ordering and held answers; design extensions; frequency is not importance; overlaps | notes on TERM-085, LEAD-312, CLAIM-1241, ARG-tmp19ven, CASE-262, CASE-255, CLAIM-1152, LEAD-316, LEAD-291 | Claude, quoting sketch | #928 | Ch 3, 7, 13, 14, 16 |
+| F35 | One-bit retention and the workload reversal | CASE-tmp6mjgp; also the two-user case CASE-tmplu4io and the time-varying case CASE-tmp0z8c6 | P; sketch's construction (CASE-tmp6mjgp), Claude's runs; Claude (the other two) | #928 | Ch 14 s8; App J |
+| F36 | Schemas restructure, not refine, as budgets move | **not filed**: fails ADR-075 (CLAIM-387 and CLAIM-392 through a trivial mapping). The note on ARG-tmp19ven proposes CLAIM-387 and CLAIM-392 as its premises (W20) | — | #928 (note) | Ch 14 s8 |
+| F37 | The cost of formalization falls on the claimant | CLAIM-tmpc0iug | P; sketch | #928 | Ch 14 s11 |
+| F38 | Formal amendment authority and reach diverge | CLAIM-tmp226pa | P; sketch | #928 | Ch 14 s11; Ch 15 s7 |
+| F39 | Personal LLM alignment is not preference prediction | CLAIM-tmps9rwu | P; sketch | #928 | front matter; Ch 14 s13 |
+| F40 | Precedence in context does not settle effect | CLAIM-tmptkuii (a claim, not a note on CLAIM-086) | P-dem; sketch | #928 | Ch 15 s3 |
+| F41 | Deletion against historical accountability | QUESTION-tmpelcox | O; Claude's wording from sketch's | #928 | Ch 14 s12 |
+| F42 | Dependency-aware authorization; grammar overconsolidation; disappearance is not resolution | notes on CLAIM-1390, CLAIM-758, CLAIM-tmpe9pqt | Claude, quoting sketch | #928 | Ch 14 s4, s12; Ch 15 s5 |
+| F43 | Shared standing cannot express disagreement | CLAIM-tmpyogvn; note on CLAIM-tmpjy3cm (`rests_on` proposed, W21) | P-dem; sketch | #928 | Ch 14 s11; Ch 16 s3 |
+| F44 | The Δ for ADR-069 | note on CLAIM-1451, with the run and its script. **Correction:** the rule never fired on the record; its whole effect is on perturbations, so a count of findings over history cannot show it | Claude | #928 | Ch 16 s8; §4 item 5; App M |
+| F45 | Consequentiality profile; more of Luria's pathologies; development can withdraw; measuring constitutional capability | notes on CLAIM-523, CLAIM-1429, CLAIM-tmp9vzzs, LEAD-291 | Claude, quoting sketch | #928 | Ch 3 s7; Ch 16 s8, s12, s13 |
+| F46 | A model of the user is not a memory governed with the user | CLAIM-tmpus27d | P; sketch | #928 | Ch 14 s13 |
+| F47 | Alignment capacity can outlast the model | CLAIM-tmpra2ym | P; sketch | #928 | Ch 15 s10; Ch 16 s16 |
 | F48 | Repetition to operational standing, normative apart | CLAIM-tmpd58qg | P-dem; chain sketch's, derivation Claude's | #928 | Ch 5 s6 |
 | F49 | Constitutive indeterminacy defeats preference inference | CLAIM-tmp20lmg | P; sketch, Claude's premise | #928 | Ch 5 s4; Ch 1 s7 |
-| F50 | Residual control over a memory schema | note on CLAIM-728 | Claude, relaying sketch | #928 | Ch 5 s5; Ch 13 s13 |
-| F51 | Legibility without correctability | CLAIM-tmp3m05m | P-dem; sketch, Claude's derivation | #928 | Ch 8 s5 |
+| F50 | Residual control over a memory schema | note on CLAIM-728 | Claude, relaying sketch | #928 | Ch 5 s5; Ch 14 s13 |
+| F51 | Legibility without correctability | CLAIM-tmp3m05m | P-dem; sketch, Claude's derivation | #928 | Ch 9 s5 |
 | F52 | Exit needs reach | CLAIM-tmp0aeng | P-dem; sketch, Claude's join | #928 | Ch 6 s7 |
-| F53 | Scarcity makes trade-offs look necessary | CLAIM-tmpq8c9r | P-dem; sketch, Claude's step | #928 | Ch 8 s2 |
+| F53 | Scarcity makes trade-offs look necessary | CLAIM-tmpq8c9r | P-dem; sketch, Claude's step | #928 | Ch 9 s2 |
 | F54 | Genesis, validity and realization of a norm | DISTINCTION-tmpkvut6 | P; sketch | #928 | Ch 6 s1 |
-| F55 | A policy-relative compatibility complex | CLAIM-tmpygbwd | P-dem; sketch, Claude's construction | #928 | Ch 8 s1 |
-| F56 | Establishment duties as the bridge | CLAIM-tmpmshc5, `answers` QUESTION-tmpx3yeq | P; content sketch's, answer Claude's | #928 | Ch 8 s3 |
-| F57 | A memory is judged by the trajectory it leaves | CLAIM-tmpysdwx | P; sketch | #928 | Ch 13 s13 |
-| F58 | Signal-only against substantive realization | CASE-tmpbgx9i, ARG-tmp4kqo6 | P; sketch's construction, Claude's rerun (case); Claude (argument) | #928 | Ch 10 s4 |
-| F59 | Which Goodhart sense stability removes | CLAIM-tmpvz8qw (counter, `objects_to` CLAIM-1410); note on CLAIM-1410 | P-dem; Claude | #928 | Ch 10 s2 |
-| F60 | The burden–reporting loop | CLAIM-tmpg32vy | P; sketch | #928 | Ch 11 s2 |
-| F61 | Help consumers acquire capabilities they could not specify | CLAIM-tmp997s9 | P; sketch | #928 | Ch 13 s9 |
-| F62 | Inheritance across model replacement | LEAD-tmpw557e | O; sketch's design, Claude's estimand | #928 | Ch 14 s10 |
-| F63 | A81's additions in CLAIM-1453's numbering | note on CLAIM-1453 | Claude | #928 | Ch 12; Ch 15 s13 |
-| F64 | A corrigible model does not make a correctable organization | CLAIM-tmpl5inv | P; sketch | #928 | Ch 16 s2 |
+| F55 | A policy-relative compatibility complex | CLAIM-tmpygbwd | P-dem; sketch, Claude's construction | #928 | Ch 9 s1 |
+| F56 | Establishment duties as the bridge | CLAIM-tmpmshc5, `answers` QUESTION-tmpx3yeq | P; content sketch's, answer Claude's | #928 | Ch 9 s3 |
+| F57 | A memory is judged by the trajectory it leaves | CLAIM-tmpysdwx | P; sketch | #928 | Ch 14 s13 |
+| F58 | Signal-only against substantive realization | CASE-tmpbgx9i, ARG-tmp4kqo6 | P; sketch's construction, Claude's rerun (case); Claude (argument) | #928 | Ch 11 s4 |
+| F59 | Which Goodhart sense stability removes | CLAIM-tmpvz8qw (counter, `objects_to` CLAIM-1410); note on CLAIM-1410 | P-dem; Claude | #928 | Ch 11 s2 |
+| F60 | The burden–reporting loop | CLAIM-tmpg32vy | P; sketch | #928 | Ch 12 s2 |
+| F61 | Help consumers acquire capabilities they could not specify | CLAIM-tmp997s9 | P; sketch | #928 | Ch 14 s9 |
+| F62 | Inheritance across model replacement | LEAD-tmpw557e | O; sketch's design, Claude's estimand | #928 | Ch 15 s10 |
+| F63 | A81's additions in CLAIM-1453's numbering | note on CLAIM-1453 | Claude | #928 | Ch 13; Ch 16 s13 |
+| F64 | A corrigible model does not make a correctable organization | CLAIM-tmpl5inv | P; sketch | #928 | Ch 17 s2 |
 | F65 | Completing a contract against developing a relationship | **not filed**: fails ADR-075; it restates CLAIM-1210, CLAIM-1255, CLAIM-671 and CLAIM-728 | — | — | Ch 5 |
 | F66 | Provenance against convergence | note on LEAD-tmpxrd44 | Claude, quoting sketch | #928 | §5 |
-| F67 | The institutional turn | CLAIM-tmpcl7fl (counter, `objects_to` CLAIM-tmpadqie); no `grounds`, sources unread | P; sketch | #928 | Thesis; Ch 1 s6; Ch 16 s3 |
+| F67 | The institutional turn | CLAIM-tmpcl7fl (counter, `objects_to` CLAIM-tmpadqie); no `grounds`, sources unread | P; sketch | #928 | Thesis; Ch 1 s6; Ch 17 s3 |
 | F68 | Hadfield-Menell and Hadfield | note on CLAIM-tmpw406m | Claude | #925 (the outline's PR) | Ch 1 s6 |
-| F69 | A71 §13.24 and A81 §20 as variants | note on CLAIM-tmpf62fr | Claude | #928 | Ch 8 s7 |
-| F70 | Registrations | 31 LITs, all Deferred and unread: among them Gabriel 2020 LIT-tmpduvbl; CIRL LIT-tmp8pmfu; the off-switch game LIT-tmppxvey; incomplete contracting LIT-tmpnydzw; Constitutional AI LIT-tmpbl74e; Collective CAI LIT-tmps6v3b; Manheim and Garrabrant LIT-tmpoos1z; Geirhos LIT-tmpumlu7; Topkis 1978 LIT-tmphm730; Bostrom 2014 LIT-tmp6k8aa; the institutional turn LIT-tmpzx8kp, LIT-tmp48e9n, LIT-tmphxskp | D | #929 | Ch 1, 2, 9, 10, 11, 14, 16; §5 |
-| G1 | Chapter 1's rival, and a reply | CLAIM-tmph0dv3 (counter, `objects_to` CLAIM-1398) and QUESTION-tmpmv6tk. **No answer candidate**: none passes ADR-075 (CLAIM-1452 and CLAIM-1463 fail) | P; list sketch's, sharpening Claude's (claim). O; Claude (question) | #928 | Ch 1 s7; Ch 16 s3 |
-| G2 | What orders the constitutional layers | QUESTION-tmpe2wvr; no claim, since no held entry orders them | O; Claude | #928 | Ch 14 s3 |
+| F69 | A71 §13.24 and A81 §20 as variants | note on CLAIM-tmpf62fr | Claude | #928 | Ch 9 s7 |
+| F70 | Registrations | 31 LITs, all Deferred and unread: among them Gabriel 2020 LIT-tmpduvbl; CIRL LIT-tmp8pmfu; the off-switch game LIT-tmppxvey; incomplete contracting LIT-tmpnydzw; Constitutional AI LIT-tmpbl74e; Collective CAI LIT-tmps6v3b; Manheim and Garrabrant LIT-tmpoos1z; Geirhos LIT-tmpumlu7; Topkis 1978 LIT-tmphm730; Bostrom 2014 LIT-tmp6k8aa; the institutional turn LIT-tmpzx8kp, LIT-tmp48e9n, LIT-tmphxskp | D | #929 | Ch 1, 2, 10, 11, 12, 15, 17; §5 |
+| G1 | Chapter 1's rival, and a reply | CLAIM-tmph0dv3 (counter, `objects_to` CLAIM-1398) and QUESTION-tmpmv6tk. **No answer candidate**: none passes ADR-075 (CLAIM-1452 and CLAIM-1463 fail) | P; list sketch's, sharpening Claude's (claim). O; Claude (question) | #928 | Ch 1 s7; Ch 17 s3 |
+| G2 | What orders the constitutional layers | QUESTION-tmpe2wvr; no claim, since no held entry orders them | O; Claude | #928 | Ch 15 s3 |
 | G3 | The discourse survey, both discourses | LEAD-tmpoobn7, from A85 §17's map and the 31 works of #929 | O; Claude | #928 | Ch 1 gap |
 
 What is still to file before drafting: nothing from this list. Two
@@ -3420,11 +3455,11 @@ under the dialectic regime, and each is Proposed:
 
 | | Entry | What | Where |
 |---|---|---|---|
-| V1 | CLAIM-tmpltweh [P, Claude] | Lost grounds let a constraint be wrongly dropped or wrongly kept. It joins CLAIM-tmp90cjn (wrongful discontinuation) and CLAIM-1284 (wrongful continuation) as two errors of one condition, justificatory debt read against DISTINCTION-tmpkvut6; an explanatory integration (ADR-075) | Ch 3 s5; Ch 7a s2; Ch 13 s3 |
-| V2 | CLAIM-tmpqxwkj [P, Claude] | Stewardship reduces to familiar duties in its ground, not in its content: CLAIM-tmppwlf2 applied to the reduction objection CLAIM-tmpzsow8, which it objects to; A's own reply conceded irreducibility without saying what remains | Ch 7a s7; Ch 16 s3 |
+| V1 | CLAIM-tmpltweh [P, Claude] | Lost grounds let a constraint be wrongly dropped or wrongly kept. It joins CLAIM-tmp90cjn (wrongful discontinuation) and CLAIM-1284 (wrongful continuation) as two errors of one condition, justificatory debt read against DISTINCTION-tmpkvut6; an explanatory integration (ADR-075) | Ch 3 s5; Ch 8 s2; Ch 14 s3 |
+| V2 | CLAIM-tmpqxwkj [P, Claude] | Stewardship reduces to familiar duties in its ground, not in its content: CLAIM-tmppwlf2 applied to the reduction objection CLAIM-tmpzsow8, which it objects to; A's own reply conceded irreducibility without saying what remains | Ch 8 s7; Ch 17 s3 |
 | V3 | CASE-tmp1hda7 `illustrates` CLAIM-tmpw479y | The stipulation that B never withdraws makes the two records of operation identical | Ch 6 s3, s7 |
-| V4 | CLAIM-tmp59mkr `complements` CLAIM-1357 | Non-composition, for responsibility | Ch 9 s1 |
-| V5 | CLAIM-tmpp1z8l `complements` CLAIM-tmpw406m | The newcomer surfaces a dependence older than AI | Ch 1 s5; Ch 15 s3 |
+| V4 | CLAIM-tmp59mkr `complements` CLAIM-1357 | Non-composition, for responsibility | Ch 10 s1 |
+| V5 | CLAIM-tmpp1z8l `complements` CLAIM-tmpw406m | The newcomer surfaces a dependence older than AI | Ch 1 s5; Ch 16 s3 |
 
 Membership: the two new claims carry the work. #930's entries do not yet,
 and under ADR-104 they join when the drafted text states or uses them.
@@ -3490,36 +3525,36 @@ adopting each new entry of #928 is the owner's call, as each says.
 
 | | Entry | Proposed change | Note | Bears on |
 |---|---|---|---|---|
-| W1 | TERM-181 | Restate the definition as the authorized domain ("the decisions over which J has been granted authority") and drop "through A and L" | TERM-181, 2026-12-02 (F27) | Ch 1 s2; Ch 9 s2 |
-| W2 | CLAIM-1357 | Add CASE-tmprc3o9 to `grounds`; state the monotone-burden premise in "Why the second half follows" | CLAIM-1357 (F5) | Ch 1 s3; Ch 9 s1 |
+| W1 | TERM-181 | **Reopened in v8 as §7 question 3.** Restate the definition as the authorized domain ("the decisions over which J has been granted authority") and drop "through A and L" | TERM-181, 2026-12-02 (F27) | Ch 1 s2; Ch 10 s2 |
+| W2 | CLAIM-1357 | Add CASE-tmprc3o9 to `grounds`; state the monotone-burden premise in "Why the second half follows" | CLAIM-1357 (F5) | Ch 1 s3; Ch 10 s1 |
 | W3 | CLAIM-tmpk2xsa | Keep the two-sided split as the claim and tell the three lists as views; add composition (the mechanism) and development (the time axis) to "What it does not derive" | CLAIM-tmpk2xsa (F31) | Ch 1 s4; Part III |
 | W4 | QUESTION-tmpmv6tk | Check the assistant's ADR-075 assessment that no reply to the rival can be filed from CLAIM-1452, CLAIM-1463, CLAIM-1357 or CLAIM-367 | QUESTION-tmpmv6tk (G1) | Ch 1 s7 |
 | W5 | CLAIM-582 | Add to "What it does not say": it fixes what holds at a fixed level, not which level a capability claim belongs to | CLAIM-582 (F7) | Ch 3 s2 |
-| W6 | CLAIM-1121 | Say "existential frustration", or add that a hard constraint excluding admitted disturbances can relieve frustration under a robust specification | CLAIM-1121 (F14) | Ch 3 s3; Ch 8 s1 |
+| W6 | CLAIM-1121 | Say "existential frustration", or add that a hard constraint excluding admitted disturbances can relieve frustration under a robust specification | CLAIM-1121 (F14) | Ch 3 s3; Ch 9 s1 |
 | W7 | CLAIM-478 | Rest on CLAIM-tmpft7sl, or keep it as `corroborates` | CLAIM-478 (F6) | Ch 3 s6 |
-| W8 | CLAIM-1152 | Add: frequency does not fix normative importance (CLAIM-1040; TERM-115) | CLAIM-1152 (F34) | Ch 3 s6; Ch 12 s6 |
+| W8 | CLAIM-1152 | Add: frequency does not fix normative importance (CLAIM-1040; TERM-115) | CLAIM-1152 (F34) | Ch 3 s6; Ch 13 s6 |
 | W9 | CLAIM-346 | Add the epistemic case's recoding to "What it does not say" | CLAIM-346 (F14) | Ch 4 s2 |
 | W10 | LEAD-tmpyqrq2 | Advance to `specified`; add CLAIM-tmpalgym to `advances` | LEAD-tmpyqrq2 (F12) | Ch 4 s4 |
-| W11 | CLAIM-728 | File a claim that residual control over a user's memory schema belongs, in part, with the user | CLAIM-728 (F50) | Ch 5 s5; Ch 13 s13 |
+| W11 | CLAIM-728 | File a claim that residual control over a user's memory schema belongs, in part, with the user | CLAIM-728 (F50) | Ch 5 s5; Ch 14 s13 |
 | W12 | CLAIM-690 | Name control of joint action among the terms that sort dependence | CLAIM-690 (F20) | Ch 6 s7 |
 | W13 | CLAIM-687 | Cite R₊ \ R₋ in "What it does not say" as the candidate measure of indispensability (low priority) | CLAIM-687 (F20) | Ch 7 s3 |
 | W14 | TERM-085 | A DISTINCTION of collective against participant-indexed correctability, only if the draft leans on the split (the note's condition; the lead's call at drafting) | TERM-085 (F34) | Ch 7 s7 |
-| W15 | CLAIM-tmpranb1 | Add CLAIM-tmpxq1nm to `rests_on` | CLAIM-tmpranb1 (F20, F17) | Ch 8 s3 |
-| W16 | CLAIM-tmpf62fr | Record A71 §13.24's wording as a revision of the statement | CLAIM-tmpf62fr (F69) | Ch 8 s7; question 2 |
-| W17 | CLAIM-1410 | Restate the first half as "removes the lag between the ranking and the web it faces"; leave removing the Goodhart effect to signals costly to forge (CLAIM-1397) | CLAIM-1410; CLAIM-tmpvz8qw (F59) | Ch 10 s2 |
-| W18 | CLAIM-1453 | If revised, add A81's R2, R3's standing, R15, R16 and R18 as R15 to R19, and A81 §15.1's composed scenarios to the tests | CLAIM-1453 (F63) | Ch 12; Ch 15 s13 |
-| W19 | CLAIM-1241 | Revise to cover both common-mode routes: dispositions, and the representations through which checks observe | CLAIM-1241 (F34) | Ch 12 s4; Ch 14 s10 |
-| W20 | ARG-tmp19ven | Add CLAIM-387 and CLAIM-392 to `rests_on` as premises of step 1 (in place of the unfiled F36) | ARG-tmp19ven (F34, F36) | Ch 13 s8 |
-| W21 | CLAIM-tmpjy3cm | Add CLAIM-tmpyogvn to `rests_on` | CLAIM-tmpjy3cm (F43) | Ch 13 s11 |
-| W22 | CLAIM-1429 | In a later version, add ADR-072, ADR-084 and CASE-300's errors to "The record's history" | CLAIM-1429 (F45) | Ch 15 s12 |
-| W23 | CASE-255 | Add A69 §12.15's design extensions (declared inheritance treatments; correctability after a changed premise; understanding of scope) to the damage arm | CASE-255 (F34) | Ch 15 s16 |
-| W24 | CASE-262 | Add A69 §12.14's arms (retained infrastructure; an alternative provider); nothing filed as a lead, under U13 | CASE-262 (F34) | Ch 15 s16 |
-| W25 | LEAD-312 | Add a step 4, seeded probes of matched difficulty, and read the observational counts only beside them | LEAD-312 (F34) | Ch 15 s16 |
-| W26 | LEAD-316 | Add CASE-348 to "Against the record", as the lead's pilot for three rows | LEAD-316 (F34) | Ch 15 s16 |
+| W15 | CLAIM-tmpranb1 | Add CLAIM-tmpxq1nm to `rests_on` | CLAIM-tmpranb1 (F20, F17) | Ch 9 s3 |
+| W16 | CLAIM-tmpf62fr | Record A71 §13.24's wording as a revision of the statement | CLAIM-tmpf62fr (F69) | Ch 9 s7; question 2 |
+| W17 | CLAIM-1410 | Restate the first half as "removes the lag between the ranking and the web it faces"; leave removing the Goodhart effect to signals costly to forge (CLAIM-1397) | CLAIM-1410; CLAIM-tmpvz8qw (F59) | Ch 11 s2 |
+| W18 | CLAIM-1453 | If revised, add A81's R2, R3's standing, R15, R16 and R18 as R15 to R19, and A81 §15.1's composed scenarios to the tests | CLAIM-1453 (F63) | Ch 13; Ch 16 s13 |
+| W19 | CLAIM-1241 | Revise to cover both common-mode routes: dispositions, and the representations through which checks observe | CLAIM-1241 (F34) | Ch 13 s4; Ch 15 s10 |
+| W20 | ARG-tmp19ven | Add CLAIM-387 and CLAIM-392 to `rests_on` as premises of step 1 (in place of the unfiled F36) | ARG-tmp19ven (F34, F36) | Ch 14 s8 |
+| W21 | CLAIM-tmpjy3cm | Add CLAIM-tmpyogvn to `rests_on` | CLAIM-tmpjy3cm (F43) | Ch 14 s11 |
+| W22 | CLAIM-1429 | In a later version, add ADR-072, ADR-084 and CASE-300's errors to "The record's history" | CLAIM-1429 (F45) | Ch 16 s12 |
+| W23 | CASE-255 | Add A69 §12.15's design extensions (declared inheritance treatments; correctability after a changed premise; understanding of scope) to the damage arm | CASE-255 (F34) | Ch 16 s16 |
+| W24 | CASE-262 | Add A69 §12.14's arms (retained infrastructure; an alternative provider); nothing filed as a lead, under U13 | CASE-262 (F34) | Ch 16 s16 |
+| W25 | LEAD-312 | Add a step 4, seeded probes of matched difficulty, and read the observational counts only beside them | LEAD-312 (F34) | Ch 16 s16 |
+| W26 | LEAD-316 | Add CASE-348 to "Against the record", as the lead's pilot for three rows | LEAD-316 (F34) | Ch 16 s16 |
 | W27 | LEAD-tmpxrd44 | Add a step between 3 and 4: mark each work reached as provenance or convergence | LEAD-tmpxrd44 (F66) | §5 step 4 |
-| W28 | LEAD-tmpoobn7 | Read the registered works, the central ones in each discourse first; CLAIM-tmpcl7fl's standing waits on the result | LEAD-tmpoobn7 (G3) | Ch 1 gap; Ch 16 s3 |
+| W28 | LEAD-tmpoobn7 | Read the registered works, the central ones in each discourse first; CLAIM-tmpcl7fl's standing waits on the result | LEAD-tmpoobn7 (G3) | Ch 1 gap; Ch 17 s3 |
 
-| W29 | CLAIM-1453 | Add R15, "keep the grounds others will need" (CLAIM-tmpr75ah, CLAIM-tmp3j5li, CLAIM-tmp6kbdt), or fold it into R11; lean R15, since R11 is inquiry and R15 is handover between providers | Ch 7a (v7) | Ch 12 s7 |
+| W29 | CLAIM-1453 | Add R15, "keep the grounds others will need" (CLAIM-tmpr75ah, CLAIM-tmp3j5li, CLAIM-tmp6kbdt), or fold it into R11; lean R15, since R11 is inquiry and R15 is handover between providers | Ch 8 (v7) | Ch 13 s7 |
 | W30 | the 31 LITs of #929 | File expected readings for them under ADR-tmpfw3p8 (brief `expected-readings` v2), so that the manuscript's claims can credit them now; lean yes, as a delegated pass | ADR-tmpfw3p8 (v7) | §5 |
 **README items** for the lead (the outline may not edit the README beyond
 its status line, Files table and one item): the edited U23 beside the
@@ -3535,26 +3570,34 @@ Only real choices. v2's questions 5 (scope of the added sections) and 6
 the held material goes in as steps, and the analyses run (§4). The
 question of summarizing or reproducing from-obstruction-to-reorganization
 is settled by the owner's ruling on prior drafts. v3's questions 2 (order),
-3 (whose discourse) and 6 (Chapter 9's size) are ruled in v4: A43's order,
-both discourses, and Chapter 9 split into Chapters 9 to 11.
+3 (whose discourse) and 6 (Chapter 10's size) are ruled in v4: A43's order,
+both discourses, and Chapter 10 split into Chapters 10 to 12.
 
 1. **Title and label.** Is A43's title the work's title? Does the `works`
    label change from "organizational-origins-of-misalignment" (a
    `luria.yaml` change, ADR-152's term)? Or one of the alternatives in the
    header?
-2. **Chapter 7a (v7).** Should #930's stewardship argument be its own
+2. **Chapter 8 (v7), ruled in v8: its own chapter.** Should #930's stewardship argument be its own
    chapter in Part II, after rightful power, or distributed as steps? Lean:
    **its own chapter**. It has its own thesis, premises, three objections
    and cases, and it is the normative side of Chapter 3 and the ground of
-   Chapter 13's economics; distributed, its argument would not be visible
-   as one. On the go it becomes Chapter 8, and 8 to 16 become 9 to 17. The
+   Chapter 14's economics; distributed, its argument would not be visible
+   as one. On the go it becomes Chapter 9, and 8 to 16 become 9 to 17. The
    alternative: steps 1 to 4 and 7 go to Chapter 7 step 3 (answerability
-   to whom), steps 5 and 6 to Chapter 12 step 7, steps 8 to 10 to
-   Chapters 6, 10 and 12 where the pointers already are, and step 11 to
-   Chapter 13. The pointers are written to serve either reading.
+   to whom), steps 5 and 6 to Chapter 13 step 7, steps 8 to 10 to
+   Chapters 6, 11 and 13 where the pointers already are, and step 11 to
+   Chapter 14. The pointers are written to serve either reading.
+
+3. **Naming jurisdiction and reach (v8).** The owner: "regarding
+   TERM-181, 'optimization jurisdiction' would probably be better
+   rephrased as 'scope of influence' or something like that. might merit
+   some independent workshopping." The alternatives are in the workbench
+   entry of 2026-12-02 on naming jurisdiction and reach. Lean: (b), TERM-181
+   becomes the influence term under a new name, TERM-tmpranqq folds into
+   it, and the authorized side gets its own term.
 
 Questions 2 and 3 of v5 are ruled in v6 (log): CLAIM-tmpf62fr refines
-TERM-162's harmony, and Chapter 13 takes the memory route first with the
+TERM-162's harmony, and Chapter 14 takes the memory route first with the
 justice-first route as its close.
 
 ---
@@ -3688,3 +3731,32 @@ justice-first route as its close.
     readings for #929's works).
   - ARG-tmphtt3f's correction is applied at Chapter 6 step 5: CLAIM-1237 is
     not cited for the engineer's loss of bargaining power.
+- **v8, 2026-12-02.** The owner: "we should probably demarcate a clear
+  distinction between jurisdiction as scope of authority, and jurisdiction
+  as scope of *influence*. The word 'jurisdiction' (imho) carries the
+  former implication, but I believe CLAIM-1400's sense is the latter. I'd
+  propose that what an agent is authorized to affect is only relevant
+  insofar as that governs the reach of their effect." And: "I trust your
+  judgement regarding how to structure and organize the argument. move
+  things around as you see fit. and yes, go ahead and write expected
+  readings where they're still needed".
+  - The demarcation was already on the record: DISTINCTION-tmpnhzl6 (#928)
+    separates authorized jurisdiction (TERM-181) from effective reach
+    (TERM-tmpranqq). The ruling settles which side each entry means.
+    CLAIM-1400 is restated in effective reach (version 2). The owner's claim is
+    filed as CLAIM-tmpufy2l, and CLAIM-1400 rests on it. All in #932, with
+    a note on DISTINCTION-tmpnhzl6.
+  - Chapter 1 step 2 becomes "Reach, not the objective". Chapter 10 is
+    retitled "Composition, jurisdiction and reach", and its step 2 names
+    both.
+  - Question 2 ruled: Chapter 7a becomes Chapter 8, and the later chapters
+    are renumbered (table after v3 to v4).
+  - W30: the expected readings are delegated to their own pull request.
+  - The owner, the same turn: "regarding TERM-181, 'optimization
+    jurisdiction' would probably be better rephrased as 'scope of
+    influence' or something like that. might merit some independent
+    workshopping." That cuts against restating TERM-181 as the authorized
+    domain, which v8 had first done, so that change is withdrawn before
+    merge. TERM-181 is unchanged, W1 is reopened, and the naming is §7
+    question 3, with its alternatives in a workbench entry.
+
