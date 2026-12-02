@@ -12,7 +12,7 @@ statement: >-
   and on how fast it can be revised, and adaptive governance maintains a
   hierarchy of revisable constraints whose response times suit their
   demands, conserving selectively what enables later transformation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -27,6 +27,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 14 formal centre (ADR-147). No
     change of title or status.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An organization in which every identity-conserving constraint
@@ -44,6 +51,7 @@ date: '2026-11-22'
 line:
 - will-organization
 - realizability
+- governing-possibility
 rests_on:
 - CLAIM-478
 - CLAIM-758

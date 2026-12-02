@@ -12,7 +12,7 @@ statement: >-
   capabilities through disturbance, and reflexive when its own
   specifications stay correctable, and there is no choice between governed
   and ungoverned possibility, only between organizations of it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -27,6 +27,13 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition without citing it, in scope 14. No other
     change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An industrial ecosystem whose attainable futures are fixed by
@@ -43,6 +50,7 @@ date: '2026-11-22'
 line:
 - realizability
 - distributed-agency
+- governing-possibility
 rests_on:
 - CLAIM-1121
 - CLAIM-1193

@@ -4,12 +4,20 @@ status: Open
 formerly:
 - LEAD-tmpy0jkr
 title: 'Build a model industrial ecosystem with heterogeneous producers, a shared infrastructure bottleneck, an externality and a few declared public demands, and compare an unregulated baseline, a uniform conduct constraint and a regime that also changes infrastructure access, measuring the compatibility complex, realized violations and the recovery of rare capabilities'
-version: 1
+version: 2
 stage: idea
 priority: medium
 method:
 - formal
 - operationalization
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - complex-systems
@@ -18,6 +26,7 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - realizability
+- governing-possibility
 advances:
 - QUESTION-525
 - CLAIM-1193

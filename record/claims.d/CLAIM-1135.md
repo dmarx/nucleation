@@ -13,7 +13,7 @@ statement: >-
   the generative continuity by which it revises its configurations, and some
   of its most important identity-bearing structures may be those that keep
   its other identity-bearing structures revisable
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -22,6 +22,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §3, §5
     and §15 state it, the last sentence of §15 nearly word for word. No
     other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An organization in which every relation that keeps its other
@@ -39,6 +46,7 @@ date: '2026-11-23'
 line:
 - will-organization
 - realizability
+- governing-possibility
 rests_on:
 - CLAIM-1104
 - CLAIM-099

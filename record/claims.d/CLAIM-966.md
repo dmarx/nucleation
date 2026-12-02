@@ -13,7 +13,7 @@ statement: >-
   loss; the update that hides a fact sits mainly in the routing into the
   memory, not at the read-out; and only gradient ascent, which damages the
   whole model, leaves forgetting that looks like loss
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
+    CLAIM-697, as proposed in the black-sheep sections of the readiness
+    and realizability executive summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -57,6 +64,8 @@ grounds:
 bears_on:
 - QUESTION-275
 - QUESTION-010
+complements:
+- CLAIM-697
 summary: >-
   What the toy-scale run of [CASE-371](../cases.d/CASE-371.md) finds, stated so that it can fail. In a
   two-layer numpy transformer (4 seeds, a matched twin for each), 87 to

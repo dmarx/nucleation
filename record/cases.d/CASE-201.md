@@ -10,9 +10,17 @@ statement: >-
   4, supplies the required functional area of 6 only when unfolded, and
   carries the required load only when k is at most 8, so packing, deployment
   and load capacity select different designs from the same inventory
-version: 1
+version: 2
 standing: fictional
 kind: construction
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    realizability as well, as proposed in the black-sheep section of the
+    readiness executive summary, rechecked and checked against ADR-085.
+    No other change.
 tags:
 - operations-research
 - mathematics
@@ -20,6 +28,7 @@ tags:
 date: '2026-11-05'
 line:
 - readiness
+- realizability
 illustrates:
 - CLAIM-296
 summary: >-

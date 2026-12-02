@@ -11,7 +11,7 @@ statement: >-
   amortizing inquiry and coordination costs, and adaptive governance must
   keep the capacity to reallocate between answering existing questions and
   learning to ask and answer new ones
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-28'
@@ -20,6 +20,13 @@ history:
     Explained' (ChatGPT, 2026-11-28) divides the claim's allocation
     five ways and says affective governance can favour the first two.
     No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility, governing-possibility as well, as proposed in
+    the black-sheep section of the readiness and realizability executive
+    summary, rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -36,6 +43,8 @@ date: '2026-11-23'
 line:
 - readiness
 - realizability
+- governing-possibility
+- governing-possibility
 works:
 - governance-of-becoming
 rests_on:

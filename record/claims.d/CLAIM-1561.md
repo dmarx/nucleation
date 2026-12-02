@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfdw8i
 title: 'Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore'
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
+    CLAIM-569, as proposed in the black-sheep sections of the readiness
+    and realizability executive summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - epistemology
 - society-and-governance
@@ -41,6 +48,7 @@ complements:
 - CLAIM-025
 - CLAIM-1555
 - CLAIM-1558
+- CLAIM-569
 bears_on:
 - QUESTION-261
 - QUESTION-045

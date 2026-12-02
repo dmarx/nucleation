@@ -7,7 +7,15 @@ title: What object secures readiness again after each retuning, a family of dema
   specifications closed under the move from D to each alternative with readiness
   for the family required again from there, or a viability kernel defined recursively
   over sequences of changes, and do the two coincide?
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility, governing-possibility as well, as proposed in
+    the black-sheep section of the readiness and realizability executive
+    summary, rechecked and checked against ADR-085. No other change.
 tags:
 - control-theory
 - mathematics
@@ -16,6 +24,8 @@ date: '2026-11-23'
 line:
 - realizability
 - readiness
+- governing-possibility
+- governing-possibility
 summary: 'A gap of the manuscript governance-of-possibility, §8.6 (GA3): the second-order
   kernel of [TERM-167](../terms.d/TERM-167.md)''s note of 2026-11-23 "secures one retuning", and the
   manuscript names two stronger objects that the record holds neither of. The wording

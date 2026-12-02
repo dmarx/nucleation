@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpxhlez
 title: 'An absence of demand can be an absence of the capacity to demand'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -13,6 +13,14 @@ defeated_if: >-
   declines, so that a market's absent demand for an alternative always
   reflects an absent need; or that where it is lost, it returns as soon
   as the alternative is supplied again, so that nothing is concealed.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): bears on
+    QUESTION-386, as proposed in the black-sheep section of the
+    readiness executive summary, rechecked and checked against ADR-085.
+    No other change.
 tags:
 - economics
 - social-science
@@ -26,6 +34,7 @@ complements:
 - CLAIM-1054
 bears_on:
 - QUESTION-555
+- QUESTION-386
 statement: >-
   Consumption has a capability frontier of its own, what an organization
   can meaningfully incorporate and use, apart from what can be produced;

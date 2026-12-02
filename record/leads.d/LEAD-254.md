@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeo8wq
 title: 'Index the resource-bounded constraint system''s reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition'
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-26'
@@ -26,6 +26,13 @@ history:
     A dated note: A20 §16 of the exchange 'Hyper Palatable Foods
     Explained' (ChatGPT, 2026-11-28) adds a constituent's inquiry
     repertoire to the reach the lead would index. No other change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): advances
+    QUESTION-530, as proposed in the black-sheep section of the
+    realizability executive summary, rechecked and checked against
+    ADR-085. No other change.
 stage: idea
 priority: medium
 method:
@@ -44,6 +51,7 @@ advances:
 - CLAIM-670
 - CLAIM-1265
 - CLAIM-1221
+- QUESTION-530
 summary: >-
   From A49's Article 3, "The Cost of Becoming", in the exchange "Memes,
   Contracts, and Systemic Normativity" (ChatGPT, 2026-11-24): "Extend the

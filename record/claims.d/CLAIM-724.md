@@ -13,7 +13,7 @@ statement: >-
   responds to it; judged against the opposition the procedural rules permit,
   failure shows the institution inadequate, and failure owed to opposition
   outside them shows a wrong by the opponent as well
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -22,6 +22,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.4. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    self-correction as well, as proposed in the black-sheep section of
+    the realizability executive summary, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -41,6 +48,7 @@ date: '2026-11-17'
 line:
 - realizability
 - dependence-and-domination
+- self-correction
 uses:
 - TERM-085
 complements:

@@ -13,7 +13,7 @@ statement: >-
   within ε of it throughout needs H ≥ (D/ε − 2)/γ, so an organization whose
   operation has slowed is easier to redirect by intervention and slower to
   govern by changing its rules
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   whose operation slows, with the input channel b fixed, and whose
   tolerance-keeping rule changes then become faster, or whose direct
   interventions through that channel become costlier.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - control-theory
 - mathematics
@@ -31,6 +39,7 @@ date: '2026-11-23'
 line:
 - realizability
 - will-organization
+- governing-possibility
 rests_on:
 - CLAIM-1192
 - CLAIM-1051
