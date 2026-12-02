@@ -603,3 +603,15 @@ version 4, through the parts: [CLAIM-662](../claims.d/CLAIM-662.md), [CLAIM-656]
 and [QUESTION-460](../questions.d/QUESTION-460.md), [QUESTION-461](../questions.d/QUESTION-461.md), [CLAIM-669](../claims.d/CLAIM-669.md), [CLAIM-671](../claims.d/CLAIM-671.md) and [CASE-257](../cases.d/CASE-257.md) by
 [SYNTHESIS-092](SYNTHESIS-092.md). Since the owner's review of [#488](https://github.com/dmarx/nucleation/issues/488) on 2026-11-13,
 [CLAIM-671](../claims.d/CLAIM-671.md) states the owner's proposition, not A's.
+
+## Note of 2026-12-02: a held component left out
+
+Found by the assistant (Claude, in this session) while auditing A12 §2 of
+the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30). The
+line's in-force CLAIM-1064, "Penalized discovery makes inquiry never pay"
+(Active, demonstrated), is integrated neither here nor by the part
+synthesis that holds its neighbour CLAIM-662 (SYNTHESIS-094; see the note
+of 2026-12-02 there). A12's draft executive summary of this line states
+the incentive against discovery without it. Proposed change, waiting on
+the owner: revise SYNTHESIS-094 to integrate CLAIM-1064, and this account
+with it as a new version.
