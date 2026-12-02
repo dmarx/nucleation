@@ -1,5 +1,8 @@
 # Executive summaries written from the line views
 
+> **Partly stale.** The black-sheep counts below are the first pass's. The rechecked counts are in each summary's "Recheck" subsection and in CROSS-LINE.md, which was recompiled on 2026-12-02 from `.claude/briefs/cross-line-compile.md` v1.
+
+
 Twenty executive summaries, one per line, each written from its line view
 (`../views/<line>.md`) and the entries, with a "Black sheep" section. They
 are proposals for the owner to review; nothing on the record has been
