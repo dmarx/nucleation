@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmpgpjb1: A federal court found the cigarette makers ran a decades-long fraud
 
 United States v. Philip Morris USA, Inc., et al., Civil Action No. 99-2496
-(GK), Amended Final Opinion (D.D.C., Kessler, J., 2006), LIT-3289.
+(GK), Amended Final Opinion (D.D.C., Kessler, J., 2006), [LIT-3289](../literature.d/LIT-3289.md).
 
 ## The account, as expected
 
@@ -63,10 +63,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-CASE-428 is ChatGPT's account of this opinion, reported in LIT-3289. This
+[CASE-428](../cases.d/CASE-428.md) is ChatGPT's account of this opinion, reported in [LIT-3289](../literature.d/LIT-3289.md). This
 reading is the account the case would draw on, the lead's call.
 
-CLAIM-1249 holds that manufactured doubt can work on the threshold of
+[CLAIM-1249](../claims.d/CLAIM-1249.md) holds that manufactured doubt can work on the threshold of
 evidence for action. The court's findings show that the doubt was
 manufactured, by public denial of what the defendants' own research held;
 they do not show the mechanism the claim proposes, so no relation is

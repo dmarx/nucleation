@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmpgkdfq: A robot uncertain of the human's objective has an incentive to allow being switched off, which certainty removes
 
 Dylan Hadfield-Menell, Anca Dragan, Pieter Abbeel and Stuart Russell, "The
-Off-Switch Game", IJCAI 2017, arXiv 1611.08219, LIT-tmppxvey.
+Off-Switch Game", IJCAI 2017, arXiv 1611.08219, [LIT-tmppxvey](../literature.d/LIT-tmppxvey.md).
 
 ## The account, as expected
 
@@ -61,12 +61,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the interlocutor of CLAIM-tmpl5inv (a corrigible model does not make a
+It is the interlocutor of [CLAIM-tmpl5inv](../claims.d/CLAIM-tmpl5inv.md) (a corrigible model does not make a
 correctable organization), at the outline's Chapter 16 step 2: the off-
 switch game gives a model a reason to cooperate with correction, and CLAIM-
 tmpl5inv grants that and argues that correction also needs the inadequacy
 recognized, the change authorized and the intervention available,
-CLAIM-523's three achievements, none of which the game models. The game
+[CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements, none of which the game models. The game
 takes the human with the switch as given; it has no account of who holds the
 switch or how the holder's authority is maintained. That is a contrast the
 manuscript draws, not support, so no relation is written.
@@ -74,7 +74,7 @@ manuscript draws, not support, so no relation is written.
 Its own condition, a human rational enough that deferring is informative, is
 a place where the organization enters the model: how far the robot should
 defer depends on how good the humans' decisions are, which is a property of
-the organization deciding. CLAIM-511 (self-maintainers ought to keep
+the organization deciding. [CLAIM-511](../claims.d/CLAIM-511.md) (self-maintainers ought to keep
 corrigibility) is disclaimed and is not relied on.
 
 ## What it does not show

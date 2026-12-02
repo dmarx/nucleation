@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmp63lok: Cognition is computation across a functional system
 
-Edwin Hutchins, Cognition in the Wild (MIT Press, 1995), LIT-1060.
+Edwin Hutchins, Cognition in the Wild (MIT Press, 1995), [LIT-1060](../literature.d/LIT-1060.md).
 
 ## The account, as expected
 
@@ -62,22 +62,22 @@ work, which is unread.
 
 ## Bearing on the record
 
-QUESTION-101 names Hutchins's distributed cognition as the tradition that
+[QUESTION-101](../questions.d/QUESTION-101.md) names Hutchins's distributed cognition as the tradition that
 asks it: when availability is a property of the system and not of a member.
 This account is that tradition's general thesis, and it now `bears_on` the
 question.
 
-CLAIM-296 holds that deployability is a relation among resource, agent,
+[CLAIM-296](../claims.d/CLAIM-296.md) holds that deployability is a relation among resource, agent,
 environment, task, deadline and cue. The account is independent evidence for
 it, and carries `corroborates`; the claim rests on neither this nor
-THEORY-351.
+[THEORY-351](THEORY-351.md).
 
-CLAIM-tmp0w4g2 holds that a model and the record it works through can
+[CLAIM-tmp0w4g2](../claims.d/CLAIM-tmp0w4g2.md) holds that a model and the record it works through can
 together learn and have capabilities that belong to the two together.
 Hutchins's team, whose capacities belong to the arrangement, is the classic
 non-machine instance, and the account carries `corroborates`.
 
-THEORY-351 reads Hutchins's cockpit paper (LIT-1066), an application of this
+[THEORY-351](THEORY-351.md) reads Hutchins's cockpit paper ([LIT-1066](../literature.d/LIT-1066.md)), an application of this
 thesis to one task. The manuscript outline cites Hutchins through it; this
 reading supplies the general claim it instantiates.
 

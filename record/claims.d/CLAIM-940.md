@@ -134,4 +134,4 @@ product is (λ, λ′)-refinable. ∎
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `grounds: THEORY-tmp20tll`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its proof invokes Topkis's monotonicity theorem. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `grounds: THEORY-tmp20tll`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its proof invokes Topkis's monotonicity theorem. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

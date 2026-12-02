@@ -43,7 +43,7 @@ summary: >-
 # THEORY-tmpqdmg8: Debate between two systems before a human judge can let a bounded judge supervise questions beyond it
 
 Geoffrey Irving, Paul Christiano and Dario Amodei, "AI safety via debate",
-arXiv 1805.00899, 2018, LIT-tmpy4vix.
+arXiv 1805.00899, 2018, [LIT-tmpy4vix](../literature.d/LIT-tmpy4vix.md).
 
 ## The account, as expected
 
@@ -66,21 +66,21 @@ work, which is unread.
 
 ## Bearing on the record
 
-In the terms of CLAIM-1393 (a bounded evaluator reads cheap signals, and
+In the terms of [CLAIM-1393](../claims.d/CLAIM-1393.md) (a bounded evaluator reads cheap signals, and
 what is optimized against them learns the signals), debate is a proposal to
 make an evaluator short of capacity judge by a signal that is costly to
 forge, a refutation an opponent is rewarded for finding, and so a
-combination of its second and third remedies. CLAIM-1393's mechanism
+combination of its second and third remedies. [CLAIM-1393](../claims.d/CLAIM-1393.md)'s mechanism
 predicts the opposite risk, that debaters learn what the judge finds
 persuasive; the account's own open problem is that risk. The record has no
-entry on which prevails, so this filing opens QUESTION-tmp4ryze, which this
+entry on which prevails, so this filing opens [QUESTION-tmp4ryze](../questions.d/QUESTION-tmp4ryze.md), which this
 account bears on.
 
-THEORY-290 (debate equilibria can fall short of truth) is a reading of a
+[THEORY-290](THEORY-290.md) (debate equilibria can fall short of truth) is a reading of a
 different model of debate, whose most truth-conducive equilibrium falls
 short through free-riding. The two can stand together, one an optimal-play
 argument and the other a result about equilibria in a restricted model, so
-`rivals` is not written; THEORY-290 is evidence on QUESTION-tmp4ryze's side
+`rivals` is not written; [THEORY-290](THEORY-290.md) is evidence on [QUESTION-tmp4ryze](../questions.d/QUESTION-tmp4ryze.md)'s side
 that the drift is moved, not removed.
 
 ## What it does not show

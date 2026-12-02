@@ -43,7 +43,7 @@ summary: >-
 # THEORY-tmpdoq3b: Existential safety research is organized by delegation between humans and AI systems, and multi-multi delegation is most neglected
 
 Andrew Critch and David Krueger, "AI Research Considerations for Human
-Existential Safety (ARCHES)", arXiv 2006.04948, 2020, LIT-tmpzhxrt.
+Existential Safety (ARCHES)", arXiv 2006.04948, 2020, [LIT-tmpzhxrt](../literature.d/LIT-tmpzhxrt.md).
 
 ## The account, as expected
 
@@ -66,16 +66,16 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpcl7fl (the institutional turn is already under way
+It corroborates [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) (the institutional turn is already under way
 in alignment research): independently of the three works that claim names,
 and in 2020, it puts the many-party delegation, the setting of institutions
 rather than of one model and one user, at the centre of safety research. It
-is evidence toward CLAIM-tmpadqie's first defeater, to be weighed in LEAD-
+is evidence toward [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)'s first defeater, to be weighed in LEAD-
 tmpoobn7's survey: if the survey finds that multi-multi work stayed a
 direction rather than a body of results, the charge of myopia narrows as
-CLAIM-tmpcl7fl says, to integration.
+[CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) says, to integration.
 
-It meets the manuscript's thesis CLAIM-tmpw406m in placing alignment's hard
+It meets the manuscript's thesis [CLAIM-tmpw406m](../claims.d/CLAIM-tmpw406m.md) in placing alignment's hard
 case among many principals; it still frames the problem as delegation to AI
 systems rather than as one AI enters, which is the thesis's point of
 difference.

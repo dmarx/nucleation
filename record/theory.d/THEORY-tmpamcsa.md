@@ -46,7 +46,7 @@ summary: >-
 
 Micah Carroll, Anca Dragan, Stuart Russell and Dylan Hadfield-Menell (2022),
 Estimating and Penalizing Induced Preference Shifts in Recommender Systems,
-ICML 2022, arXiv 2204.11966, LIT-tmp6xvas.
+ICML 2022, arXiv 2204.11966, [LIT-tmp6xvas](../literature.d/LIT-tmp6xvas.md).
 
 ## The account, as expected
 
@@ -65,11 +65,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1430: what users choose stops being evidence that the
+It corroborates [CLAIM-1430](../claims.d/CLAIM-1430.md): what users choose stops being evidence that the
 system serves them once the system can move those choices, which is the
-paper's premise; its remedy is CLAIM-1430's second reach, engineering
-demand, made a quantity to penalize. It bears on QUESTION-070: the shift is
-induced by a learning system with no one intending it. Beside THEORY-258,
+paper's premise; its remedy is [CLAIM-1430](../claims.d/CLAIM-1430.md)'s second reach, engineering
+demand, made a quantity to penalize. It bears on [QUESTION-070](../questions.d/QUESTION-070.md): the shift is
+induced by a learning system with no one intending it. Beside [THEORY-258](THEORY-258.md),
 which finds a feedback-optimized policy targeting the users it can most
 easily harm, it is the design-side response to the same incentive.
 
@@ -81,4 +81,4 @@ the work states this account. The results are in simulation with a
 stipulated model of user preference change. Which shifts count as safe is
 fixed by the designers' choice of baseline, so the paper relocates the
 question of warranted change rather than answering it; the later work
-(THEORY-tmp4h7r6) is known to make that point itself.
+([THEORY-tmp4h7r6](THEORY-tmp4h7r6.md)) is known to make that point itself.

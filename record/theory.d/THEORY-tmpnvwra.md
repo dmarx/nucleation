@@ -38,7 +38,7 @@ summary: >-
 
 Nick Bostrom, The Superintelligent Will: Motivation and Instrumental
 Rationality in Advanced Artificial Agents, Minds and Machines 22(2), 2012,
-LIT-3309.
+[LIT-3309](../literature.d/LIT-3309.md).
 
 ## The account, as expected
 
@@ -56,7 +56,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-1359 sets a selectional route to the same convergence beside this
+[CLAIM-1359](../claims.d/CLAIM-1359.md) sets a selectional route to the same convergence beside this
 deliberative one: organizations converge on resources and persistence
 because those that do not become less prevalent, with no reasoning needed.
 Its clause on the deliberative route is this thesis, and could name this

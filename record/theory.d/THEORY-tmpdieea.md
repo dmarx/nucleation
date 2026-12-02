@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmpdieea: Amplifying a human with copies of the model builds a training signal for tasks the human cannot evaluate
 
 Paul Christiano, Buck Shlegeris and Dario Amodei, "Supervising strong
-learners by amplifying weak experts", arXiv 1810.08575, 2018, LIT-tmpk1ubc.
+learners by amplifying weak experts", arXiv 1810.08575, 2018, [LIT-tmpk1ubc](../literature.d/LIT-tmpk1ubc.md).
 
 ## The account, as expected
 
@@ -62,17 +62,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-In the terms of CLAIM-1393 (a bounded evaluator reads cheap signals, and
+In the terms of [CLAIM-1393](../claims.d/CLAIM-1393.md) (a bounded evaluator reads cheap signals, and
 what is optimized against them learns the signals), amplification is a
 proposal for its first remedy, raising the evaluator's capacity to check,
 built so that the evaluator's capacity grows with the optimizer's.
-CLAIM-1393 says the gap widens as the optimizer's capacity grows against the
+[CLAIM-1393](../claims.d/CLAIM-1393.md) says the gap widens as the optimizer's capacity grows against the
 evaluator's; amplification is designed to keep the two in step. The record
-has no entry on whether it does, so this filing opens QUESTION-tmp4ryze,
+has no entry on whether it does, so this filing opens [QUESTION-tmp4ryze](../questions.d/QUESTION-tmp4ryze.md),
 which this account bears on.
 
 It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
-tmpoobn7) and of scalable oversight beside debate (THEORY-tmpqdmg8).
+tmpoobn7) and of scalable oversight beside debate ([THEORY-tmpqdmg8](THEORY-tmpqdmg8.md)).
 
 ## What it does not show
 

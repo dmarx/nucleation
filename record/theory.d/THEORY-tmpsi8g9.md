@@ -44,7 +44,7 @@ summary: >-
 # THEORY-tmpsi8g9: Authority over people derives from control of assets
 
 Oliver Hart and John Moore, Property Rights and the Nature of the Firm,
-Journal of Political Economy 98(6), 1990, LIT-2742.
+Journal of Political Economy 98(6), 1990, [LIT-2742](../literature.d/LIT-2742.md).
 
 ## The account, as expected
 
@@ -65,25 +65,25 @@ work, which is unread.
 
 ## Bearing on the record
 
-THEORY-1979 reads residual control from Hart's lecture (LIT-2776) and names
+[THEORY-1979](THEORY-1979.md) reads residual control from Hart's lecture ([LIT-2776](../literature.d/LIT-2776.md)) and names
 this paper in its `promote_when`; it notes the lecture gives no authority
 over people apart from assets. This account widens the same mechanism to
 authority over people, and carries `extends`.
 
-CLAIM-728 holds that residual control leaves a party's terms at the holder's
+[CLAIM-728](../claims.d/CLAIM-728.md) holds that residual control leaves a party's terms at the holder's
 discretion, exercised only when an uncovered contingency arises. On this
 account that discretion reaches the worker's own terms, through the assets
 the worker needs; it carries `corroborates`. The outline's missing edge E3
-proposes that CLAIM-728 name THEORY-1979 in `grounds`; this reading is the
+proposes that [CLAIM-728](../claims.d/CLAIM-728.md) name [THEORY-1979](THEORY-1979.md) in `grounds`; this reading is the
 paper both stand in for.
 
-CLAIM-690 holds that who controls the terms of a dependence, not its
+[CLAIM-690](../claims.d/CLAIM-690.md) holds that who controls the terms of a dependence, not its
 magnitude, sorts it. Hart and Moore's worker, whose need of the asset is the
 owner's hold on him, is that case in a model; it carries `corroborates`.
 
 ## What it does not show
 
-- That the paper states it, until read; THEORY-1979's `promote_when` asks
+- That the paper states it, until read; [THEORY-1979](THEORY-1979.md)'s `promote_when` asks
   the same of it.
 - It is a model with renegotiation by a bargaining solution and investments
   no contract can specify; its efficiency results hold under those

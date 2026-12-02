@@ -38,7 +38,7 @@ summary: >-
 
 Neil Fenichel, Geometric singular perturbation theory for ordinary
 differential equations, Journal of Differential Equations 31(1), 1979,
-LIT-1638.
+[LIT-1638](../literature.d/LIT-1638.md).
 
 ## The account, as expected
 
@@ -57,22 +57,22 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-478's first step, that separation of rates makes the settled relation
+[CLAIM-478](../claims.d/CLAIM-478.md)'s first step, that separation of rates makes the settled relation
 a constraint, names Tikhonov's and Fenichel's theorems as giving the
 conditions, normal hyperbolicity among them, unread. This account is that
 condition, and carries `corroborates`. The claim's step could name it in
 `grounds` instead, the lead's call.
 
-CLAIM-781 says the normal-hyperbolicity side is not proved on the record,
-and THEORY-1429 (Kuehn) takes this theory as its frame: critical transitions
-are where normal hyperbolicity fails. CLAIM-tmpft7sl gets its fast-slow
+[CLAIM-781](../claims.d/CLAIM-781.md) says the normal-hyperbolicity side is not proved on the record,
+and [THEORY-1429](THEORY-1429.md) (Kuehn) takes this theory as its frame: critical transitions
+are where normal hyperbolicity fails. [CLAIM-tmpft7sl](../claims.d/CLAIM-tmpft7sl.md) gets its fast-slow
 bound without this work.
 
 ## What it does not show
 
 - That the paper states it in this form, until read.
 - It is an existence result for small enough ratio, with no explicit bound
-  such as LIT-1292's critical separation, and the slow manifold is in
+  such as [LIT-1292](../literature.d/LIT-1292.md)'s critical separation, and the slow manifold is in
   general not unique.
 - It says nothing where normal hyperbolicity fails, at folds and other
   bifurcations of the critical manifold, which is where critical transitions
@@ -80,7 +80,7 @@ bound without this work.
 
 ## Note of 2026-12-02: grounds, not corroborates
 
-The lead moved the relation: CLAIM-478 now names this reading in its
+The lead moved the relation: [CLAIM-478](../claims.d/CLAIM-478.md) now names this reading in its
 `grounds`, since its first step borrows Fenichel's theorem, and this
 reading no longer `corroborates` it. The paragraph above predates the
 move. The edit is the assistant's (Claude's).

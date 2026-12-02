@@ -37,7 +37,7 @@ summary: >-
 # THEORY-tmputr2q: Some learners can be made indifferent to being interrupted
 
 Laurent Orseau and Stuart Armstrong (2016), Safely Interruptible Agents,
-Proceedings of UAI 2016, LIT-tmpa498v.
+Proceedings of UAI 2016, [LIT-tmpa498v](../literature.d/LIT-tmpa498v.md).
 
 ## The account, as expected
 
@@ -54,11 +54,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is a model-side property of the kind CLAIM-tmpl5inv says does not make an
+It is a model-side property of the kind [CLAIM-tmpl5inv](../claims.d/CLAIM-tmpl5inv.md) says does not make an
 organization correctable (Chapter 16 step 2): an agent indifferent to
 interruption leaves open whether anyone recognizes the need to interrupt, is
-authorized to, and can restore what was lost, the achievements CLAIM-523
-lists. CLAIM-710 is its organizational counterpart: interruptibility can be
+authorized to, and can restore what was lost, the achievements [CLAIM-523](../claims.d/CLAIM-523.md)
+lists. [CLAIM-710](../claims.d/CLAIM-710.md) is its organizational counterpart: interruptibility can be
 lost from the process while the agent's indifference is intact.
 
 ## What it does not show
@@ -68,4 +68,4 @@ provisional as it is. The `promote_when` asks only that a reading confirm
 the work states this account. The result concerns the learning dynamics of
 tabular-style agents under stated conditions on the interruption policy; it
 says nothing of agents that model their overseers, which is the case the
-corrigibility literature (THEORY-tmpp3j2i) treats.
+corrigibility literature ([THEORY-tmpp3j2i](THEORY-tmpp3j2i.md)) treats.

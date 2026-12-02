@@ -38,7 +38,7 @@ summary: >-
 # THEORY-tmp0mir1: Freedom is non-domination, not non-interference
 
 Philip Pettit, Republicanism: A Theory of Freedom and Government (Oxford
-University Press, 1997), LIT-1614.
+University Press, 1997), [LIT-1614](../literature.d/LIT-1614.md).
 
 ## The account, as expected
 
@@ -57,23 +57,23 @@ work, which is unread.
 
 ## Bearing on the record
 
-TERM-124 defines domination as a capacity, used or not, unanswerable to the
-party, and its summary says it follows Pettit by way of CLAIM-545's last
+[TERM-124](../terms.d/TERM-124.md) defines domination as a capacity, used or not, unanswerable to the
+party, and its summary says it follows Pettit by way of [CLAIM-545](../claims.d/CLAIM-545.md)'s last
 clause. This is the account it follows; the outline's missing edge E5 asks
 for a `draws_on` from the term, which this reading could carry, the lead's
 call.
 
-CLAIM-545's clause that domination is another's capacity to govern one's
-relations, used or not, and CLAIM-354's unaccountable channel never used,
+[CLAIM-545](../claims.d/CLAIM-545.md)'s clause that domination is another's capacity to govern one's
+relations, used or not, and [CLAIM-354](../claims.d/CLAIM-354.md)'s unaccountable channel never used,
 both state the capacity condition this account is known for.
 
-THEORY-1960 reads Pettit's later account of legitimacy (LIT-2760), which
+[THEORY-1960](THEORY-1960.md) reads Pettit's later account of legitimacy ([LIT-2760](../literature.d/LIT-2760.md)), which
 presupposes this ideal of freedom.
 
 ## What it does not show
 
 - That the book states it in this form, until read.
-- TERM-124 makes the standard of answerability declared with the judgment;
+- [TERM-124](../terms.d/TERM-124.md) makes the standard of answerability declared with the judgment;
   whether Pettit's arbitrariness condition can be put that way without loss
   is its stated open point, and this reading does not settle it. Pettit
   later restated arbitrariness as uncontrolled interference.

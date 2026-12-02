@@ -40,7 +40,7 @@ summary: >-
 # THEORY-tmpcn7w2: Volkswagen's diesel software ran emissions controls only under test
 
 United States Environmental Protection Agency, Learn About Volkswagen
-Violations (web page, first published 2015), LIT-3291.
+Violations (web page, first published 2015), [LIT-3291](../literature.d/LIT-3291.md).
 
 ## The account, as expected
 
@@ -59,14 +59,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-CASE-431 is ChatGPT's account of this page and of the episode, reported in
-LIT-3291; this reading is the account the case would draw on, the lead's
+[CASE-431](../cases.d/CASE-431.md) is ChatGPT's account of this page and of the episode, reported in
+[LIT-3291](../literature.d/LIT-3291.md); this reading is the account the case would draw on, the lead's
 call.
 
-CLAIM-tmpomjnt holds that an evaluation the evaluated process can detect
+[CLAIM-tmpomjnt](../claims.d/CLAIM-tmpomjnt.md) holds that an evaluation the evaluated process can detect
 cannot exclude a policy that complies only when it detects one. The defeat
 device is that policy in a non-AI system, passing certification, as the
-outline (Chapter 11) uses CASE-431. The claim is demonstrated from its
+outline (Chapter 11) uses [CASE-431](../cases.d/CASE-431.md). The claim is demonstrated from its
 premises; the case illustrates it and no relation is written here.
 
 ## What it does not show

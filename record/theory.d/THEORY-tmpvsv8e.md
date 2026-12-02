@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmpvsv8e: No rule turns individual orderings into a social one fairly
 
 Kenneth J. Arrow, A Difficulty in the Concept of Social Welfare, Journal of
-Political Economy 58(4), 1950, LIT-1222.
+Political Economy 58(4), 1950, [LIT-1222](../literature.d/LIT-1222.md).
 
 ## The account, as expected
 
@@ -57,12 +57,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-346 holds that feasibility, aggregation and epistemic coordination are
+[CLAIM-346](../claims.d/CLAIM-346.md) holds that feasibility, aggregation and epistemic coordination are
 independent obstructions, each able to occur with the other two absent.
 Arrow's result is aggregation failing where every alternative is feasible
 and every individual ordering is given, so the aggregation obstruction
 occurs without the other two; the account carries `corroborates`. The
-outline (Chapter 3) holds Arrow only through Sen (THEORY-027); this is the
+outline (Chapter 3) holds Arrow only through Sen ([THEORY-027](THEORY-027.md)); this is the
 theorem itself.
 
 ## What it does not show
@@ -73,4 +73,4 @@ theorem itself.
   should check which the paper has.
 - It is a theorem about ordinal rankings without interpersonal comparison.
   Restricting the domain (single-peaked preferences) or admitting
-  comparisons of welfare escapes it, as THEORY-027 notes for comparability.
+  comparisons of welfare escapes it, as [THEORY-027](THEORY-027.md) notes for comparability.

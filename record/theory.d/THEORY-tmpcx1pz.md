@@ -43,7 +43,7 @@ summary: >-
 # THEORY-tmpcx1pz: A language model can page its own context like virtual memory
 
 Charles Packer et al., MemGPT: Towards LLMs as Operating Systems (2023),
-arXiv 2310.08560, LIT-3269.
+arXiv 2310.08560, [LIT-3269](../literature.d/LIT-3269.md).
 
 ## The account, as expected
 
@@ -62,14 +62,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmp0w4g2 holds that a model working through a record can have
+[CLAIM-tmp0w4g2](../claims.d/CLAIM-tmp0w4g2.md) holds that a model working through a record can have
 capabilities that belong to the two together, with the model's parameters
 fixed. MemGPT changes no weights and gains capability from the memory
 arrangement alone; it carries `corroborates`. The outline (Chapter 14) cites
-it beside THEORY-1771 as outside corroboration.
+it beside [THEORY-1771](THEORY-1771.md) as outside corroboration.
 
-TERM-186 grades availability by tiers and names MemGPT as prior work on
-tiers an agent manages; QUESTION-108 asks when a structured record does
+[TERM-186](../terms.d/TERM-186.md) grades availability by tiers and names MemGPT as prior work on
+tiers an agent manages; [QUESTION-108](../questions.d/QUESTION-108.md) asks when a structured record does
 better than a summary or a transcript, and MemGPT's hierarchy combines both
 with searchable stores; it carries `bears_on`.
 
@@ -79,4 +79,4 @@ with searchable stores; it carries `bears_on`.
 - As expected, the gains depend on the underlying model's skill at function
   calling, and the benchmarks are few. The tiers are managed by the model's
   own calls, with no review of what is retained or dropped, which is the
-  governance TERM-186 adds.
+  governance [TERM-186](../terms.d/TERM-186.md) adds.

@@ -65,21 +65,21 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-1406 (a shortcut is the earliest-learnable correlate that is reliable
+[CLAIM-1406](../claims.d/CLAIM-1406.md) (a shortcut is the earliest-learnable correlate that is reliable
 over the training family) defines a shortcut from this work, and its first
 sentence, that the cheaper cue is learned first, is the account's "simpler
 cues are easier to learn" sharpened. It rests on the account, so the lead
-should add this THEORY to CLAIM-1406's `grounds`, beside THEORY-279;
-LEAD-286, which plans the reading and a test, should then come early.
+should add this THEORY to [CLAIM-1406](../claims.d/CLAIM-1406.md)'s `grounds`, beside [THEORY-279](THEORY-279.md);
+[LEAD-286](../leads.d/LEAD-286.md), which plans the reading and a test, should then come early.
 
-It corroborates CLAIM-1457 (a shortcut is harmless within its training
+It corroborates [CLAIM-1457](../claims.d/CLAIM-1457.md) (a shortcut is harmless within its training
 family and pathological in the jurisdiction it is granted): the account
 independently finds that shortcut rules are as good as the intended solution
 on i.i.d. tests and fail exactly off the training distribution, which is the
 claim's first half. The claim's second half, that limiting jurisdiction
 rather than fixing the objective prevents the harm, is the record's and not
-the account's. It bears also on TERM-184, DISTINCTION-002, CLAIM-1428 and
-CASE-416, at the outline's Chapter 9 step 5.
+the account's. It bears also on [TERM-184](../terms.d/TERM-184.md), [DISTINCTION-002](../distinctions.d/DISTINCTION-002.md), [CLAIM-1428](../claims.d/CLAIM-1428.md) and
+[CASE-416](../cases.d/CASE-416.md), at the outline's Chapter 9 step 5.
 
 ## What it does not show
 

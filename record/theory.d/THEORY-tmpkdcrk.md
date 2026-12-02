@@ -43,7 +43,7 @@ summary: >-
 
 Dylan Hadfield-Menell and Gillian K. Hadfield, "Incomplete Contracting and
 AI Alignment", Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics,
-and Society, LIT-tmpnydzw.
+and Society, [LIT-tmpnydzw](../literature.d/LIT-tmpnydzw.md).
 
 ## The account, as expected
 
@@ -64,20 +64,20 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates the first clause of CLAIM-tmpw406m (so-called alignment is
+It corroborates the first clause of [CLAIM-tmpw406m](../claims.d/CLAIM-tmpw406m.md) (so-called alignment is
 an organizational problem that precedes AI): the account independently
 places AI misalignment within a problem human institutions already pose and
 already partly solve. This is the relation the outline's F68 note on CLAIM-
 tmpw406m named as a candidate once the work is read; the owner's direction
-of 2026-12-02 and ADR-tmpfw3p8 let it be written now, at the account's
+of 2026-12-02 and [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) let it be written now, at the account's
 Proposed standing. It does not reach the thesis's second clause, that a
 discourse locating alignment in a model's fidelity has misframed the
 problem: the account keeps the model as the agent to be completed.
 
-It bears on the record's incomplete-contracting line, CLAIM-728 (residual
-control leaves terms at discretion) and CLAIM-1210 (implicit contracts form
-without agreement), read from Grossman and Hart (LIT-2745) and Hart
-(LIT-2776). The assistant does not know the paper to argue either claim, so
+It bears on the record's incomplete-contracting line, [CLAIM-728](../claims.d/CLAIM-728.md) (residual
+control leaves terms at discretion) and [CLAIM-1210](../claims.d/CLAIM-1210.md) (implicit contracts form
+without agreement), read from Grossman and Hart ([LIT-2745](../literature.d/LIT-2745.md)) and Hart
+([LIT-2776](../literature.d/LIT-2776.md)). The assistant does not know the paper to argue either claim, so
 no relation is written.
 
 ## What it does not show

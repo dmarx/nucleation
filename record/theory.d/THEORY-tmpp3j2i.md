@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmpp3j2i: Corrigibility is open, and indifference to the shutdown button does not solve it
 
 Nate Soares, Benja Fallenstein, Eliezer Yudkowsky and Stuart Armstrong
-(2015), Corrigibility, AAAI-15 Workshop on AI and Ethics, LIT-tmpbz8p2.
+(2015), Corrigibility, AAAI-15 Workshop on AI and Ethics, [LIT-tmpbz8p2](../literature.d/LIT-tmpbz8p2.md).
 
 ## The account, as expected
 
@@ -58,12 +58,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the corrigibility literature CLAIM-tmpl5inv meets (Chapter 16 step 2):
+It is the corrigibility literature [CLAIM-tmpl5inv](../claims.d/CLAIM-tmpl5inv.md) meets (Chapter 16 step 2):
 corrigibility is defined there as a disposition of the agent, which the
-claim says does not make the organization it serves correctable. CLAIM-511
+claim says does not make the organization it serves correctable. [CLAIM-511](../claims.d/CLAIM-511.md)
 (disclaimed) asks the same of a self-maintaining organization, and
-CLAIM-523's three achievements are what a corrigible agent leaves open. The
-resistance it starts from is THEORY-tmpzzzxf's instrumental convergence.
+[CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements are what a corrigible agent leaves open. The
+resistance it starts from is [THEORY-tmpzzzxf](THEORY-tmpzzzxf.md)'s instrumental convergence.
 
 ## What it does not show
 

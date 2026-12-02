@@ -43,7 +43,7 @@ summary: >-
 
 Arnaud Fickinger, Simon Zhuang, Andrew Critch, Dylan Hadfield-Menell and
 Stuart Russell, "Multi-Principal Assistance Games: Definition and Collegial
-Mechanisms", arXiv 2012.14536, 2020, LIT-tmpilr1u.
+Mechanisms", arXiv 2012.14536, 2020, [LIT-tmpilr1u](../literature.d/LIT-tmpilr1u.md).
 
 ## The account, as expected
 
@@ -65,15 +65,15 @@ work, which is unread.
 ## Bearing on the record
 
 It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
-tmpoobn7). It meets the manuscript's thesis CLAIM-tmpw406m at one point:
+tmpoobn7). It meets the manuscript's thesis [CLAIM-tmpw406m](../claims.d/CLAIM-tmpw406m.md) at one point:
 once there are several principals the assistance problem inherits the
 social-choice problem, which predates AI. That is a reading of the account,
 not something the account claims, so no `corroborates` is written.
 
-It does not touch CLAIM-tmp9p5na's narrow point (published CIRL fixes the
+It does not touch [CLAIM-tmp9p5na](../claims.d/CLAIM-tmp9p5na.md)'s narrow point (published CIRL fixes the
 reward parameter): on the account each principal's reward is still a fixed
 parameter to infer. Nor does it say who the principals are, which
-QUESTION-456 asks; it takes the set as given.
+[QUESTION-456](../questions.d/QUESTION-456.md) asks; it takes the set as given.
 
 ## What it does not show
 

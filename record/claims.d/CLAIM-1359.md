@@ -96,4 +96,4 @@ assistant's (Claude, in this session).
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `grounds: THEORY-tmpnvwra`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its clause on the route beside deliberation is Bostrom's instrumental convergence. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `grounds: THEORY-tmpnvwra`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its clause on the route beside deliberation is Bostrom's instrumental convergence. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

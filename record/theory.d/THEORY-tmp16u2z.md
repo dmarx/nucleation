@@ -35,7 +35,7 @@ summary: >-
 
 Nick Bostrom, The Superintelligent Will: Motivation and Instrumental
 Rationality in Advanced Artificial Agents, Minds and Machines 22(2), 2012,
-LIT-3309.
+[LIT-3309](../literature.d/LIT-3309.md).
 
 ## The account, as expected
 
@@ -52,7 +52,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-1398 takes the paperclip maximizer, this thesis's emblem, and moves
+[CLAIM-1398](../claims.d/CLAIM-1398.md) takes the paperclip maximizer, this thesis's emblem, and moves
 the problem it names to which objectives may steer significant levers of
 behaviour, already afflicting society through corporations. The thesis is
 the premise that a capable optimizer can carry an arbitrary objective; the

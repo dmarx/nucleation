@@ -109,4 +109,4 @@ is the interpretive part, and it is where the record already stands:
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `grounds: THEORY-tmpg9npv`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first clause is what the reading holds of CIRL: assistance as a cooperative game in which the robot learns a fixed human reward. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `grounds: THEORY-tmpg9npv`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first clause is what the reading holds of CIRL: assistance as a cooperative game in which the robot learns a fixed human reward. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

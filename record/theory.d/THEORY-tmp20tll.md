@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmp20tll: Optimal solutions rise with a parameter that complements the decision
 
 Donald M. Topkis, "Minimizing a Submodular Function on a Lattice",
-Operations Research 26(2), 1978, LIT-tmphm730.
+Operations Research 26(2), 1978, [LIT-tmphm730](../literature.d/LIT-tmphm730.md).
 
 ## The account, as expected
 
@@ -60,11 +60,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-Two held claims use the theorem as a step of their proofs. CLAIM-1203 (a
+Two held claims use the theorem as a step of their proofs. [CLAIM-1203](../claims.d/CLAIM-1203.md) (a
 longer deadline can favour shallower inquiry) shows its objective
 supermodular in depth and deadline under log-concave readiness and concludes
 by Topkis's theorem that the best depth never falls as the deadline
-lengthens; its counterexample is where that hypothesis fails. CLAIM-940
+lengthens; its counterexample is where that hypothesis fails. [CLAIM-940](../claims.d/CLAIM-940.md)
 (information-bottleneck refinability is closed under products) uses the
 theorem to show that the split of the budget can be chosen nondecreasing.
 Both rest on the account rather than being independently corroborated by it,
@@ -73,7 +73,7 @@ that this filing leaves to the lead and the owner. The theorem is standard
 mathematics, so the dependence adds little risk; what the expected reading
 adds is the provenance the audit A79-A85 item 3.10 found missing.
 
-CLAIM-tmp8dbp9 does not need it: its result is proved by induction on the
+[CLAIM-tmp8dbp9](../claims.d/CLAIM-tmp8dbp9.md) does not need it: its result is proved by induction on the
 horizon and uses no lattice structure. The outline places the account at
 Chapter 2 step 9.
 

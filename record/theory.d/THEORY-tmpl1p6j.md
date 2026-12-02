@@ -41,7 +41,7 @@ summary: >-
 
 Andrew D. Selbst, danah boyd, Sorelle A. Friedler, Suresh Venkatasubramanian
 and Janet Vertesi (2019), Fairness and Abstraction in Sociotechnical
-Systems, Proceedings of FAT* 2019, LIT-tmp2drue.
+Systems, Proceedings of FAT* 2019, [LIT-tmp2drue](../literature.d/LIT-tmp2drue.md).
 
 ## The account, as expected
 
@@ -57,14 +57,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpw406m's last clause, by the same error found in a
+It corroborates [CLAIM-tmpw406m](../claims.d/CLAIM-tmpw406m.md)'s last clause, by the same error found in a
 neighbouring field: a discourse that defines its target over a model's
 inputs and outputs has framed away the system in which the target is met or
 missed. The framing and ripple-effect traps are the outline's point that an
 aligned model and an aligned organization are distinct achievements
-(CLAIM-1390, Chapter 16 step 2), and the portability trap is kin to CLAIM-
+([CLAIM-1390](../claims.d/CLAIM-1390.md), Chapter 16 step 2), and the portability trap is kin to CLAIM-
 tmphcpw2's model alignment as a service whose use depends on the
-organization consuming it. It is not evidence for CLAIM-tmpw406m's first
+organization consuming it. It is not evidence for [CLAIM-tmpw406m](../claims.d/CLAIM-tmpw406m.md)'s first
 clause, that the problem precedes AI.
 
 ## What it does not show

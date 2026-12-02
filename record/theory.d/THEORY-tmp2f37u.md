@@ -40,7 +40,7 @@ summary: >-
 # THEORY-tmp2f37u: Production and consumption produce each other
 
 Karl Marx, Grundrisse: Foundations of the Critique of Political Economy
-(Rough Draft), written 1857-58, first published 1939, LIT-3327.
+(Rough Draft), written 1857-58, first published 1939, [LIT-3327](../literature.d/LIT-3327.md).
 
 ## The account, as expected
 
@@ -60,17 +60,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-1520 proposes that production-consumption and question-answer are
+[CLAIM-1520](../claims.d/CLAIM-1520.md) proposes that production-consumption and question-answer are
 members of one family of reciprocally specifying and realizing processes,
 and names this work as a precedent. The account is independent evidence for
-the production-consumption member and carries `corroborates`, as THEORY-2234
+the production-consumption member and carries `corroborates`, as [THEORY-2234](THEORY-2234.md)
 (Millikan) does for another member.
 
-QUESTION-555 asks whether production-consumption is a manifestation of the
+[QUESTION-555](../questions.d/QUESTION-555.md) asks whether production-consumption is a manifestation of the
 question-answer game or a member of a wider family. The account bears on it,
 and carries `bears_on`, without settling it.
 
-CLAIM-1532 (curation as a consumption that drives further consumption) fits
+[CLAIM-1532](../claims.d/CLAIM-1532.md) (curation as a consumption that drives further consumption) fits
 the account's consumption creating the need for new production; the outline
 uses Marx only for A3's checked passage, so no relation is written.
 
@@ -79,4 +79,4 @@ uses Marx only for A3's checked passage, so no relation is written.
 - That the Introduction states it in this form, until read; only the passage
   A3 quotes was checked.
 - The account makes production dominant, so the reciprocity is not
-  symmetric; CLAIM-1520's family, read symmetrically, goes beyond it.
+  symmetric; [CLAIM-1520](../claims.d/CLAIM-1520.md)'s family, read symmetrically, goes beyond it.

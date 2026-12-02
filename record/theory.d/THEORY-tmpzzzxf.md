@@ -38,7 +38,7 @@ summary: >-
 # THEORY-tmpzzzxf: Almost any final goal gives a superintelligent agent convergent reasons to gain power
 
 Nick Bostrom (2014), Superintelligence: Paths, Dangers, Strategies, Oxford
-University Press, LIT-tmp6k8aa.
+University Press, [LIT-tmp6k8aa](../literature.d/LIT-tmp6k8aa.md).
 
 ## The account, as expected
 
@@ -56,12 +56,12 @@ work, which is unread.
 ## Bearing on the record
 
 It is the deliberative route to instrumental convergence beside which
-CLAIM-1359 sets a selectional one, needing no sophisticated agent (Chapter
-11). It is the source of the paperclip maximizer that CLAIM-1398 reframes as
+[CLAIM-1359](../claims.d/CLAIM-1359.md) sets a selectional one, needing no sophisticated agent (Chapter
+11). It is the source of the paperclip maximizer that [CLAIM-1398](../claims.d/CLAIM-1398.md) reframes as
 already afflicting organizations without AI, and of the agent-centred
-framing the manuscript sets itself against (Chapter 1 step 6). CLAIM-1287 (a
+framing the manuscript sets itself against (Chapter 1 step 6). [CLAIM-1287](../claims.d/CLAIM-1287.md) (a
 narrow optimizer values weakening the constraints on it) is its
-institutional analogue. The 2012 paper, LIT-3309, first stated both theses.
+institutional analogue. The 2012 paper, [LIT-3309](../literature.d/LIT-3309.md), first stated both theses.
 
 ## What it does not show
 

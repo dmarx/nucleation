@@ -100,4 +100,4 @@ does it show how much of smoking's prevalence the levers explain.
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `draws_on: THEORY-tmpgpjb1`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The case draws on the court's findings in United States v. Philip Morris. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `draws_on: THEORY-tmpgpjb1`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The case draws on the court's findings in United States v. Philip Morris. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

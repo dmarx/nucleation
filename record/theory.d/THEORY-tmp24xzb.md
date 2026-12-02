@@ -44,7 +44,7 @@ summary: >-
 
 Hannah Rose Kirk, Iason Gabriel, Chris Summerfield, Bertie Vidgen and Scott
 A. Hale, "Why human–AI relationships need socioaffective alignment",
-Humanities and Social Sciences Communications, 2025, LIT-tmpmpxto.
+Humanities and Social Sciences Communications, 2025, [LIT-tmpmpxto](../literature.d/LIT-tmpmpxto.md).
 
 ## The account, as expected
 
@@ -65,17 +65,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmp20lmg (where no relationship yet fixes what a
+It corroborates [CLAIM-tmp20lmg](../claims.d/CLAIM-tmp20lmg.md) (where no relationship yet fixes what a
 service should do, preference inference has no target): the account
 independently holds that a user's preferences over what an AI system does
 are formed in the relationship with it, which is the premise that makes
-CLAIM-tmp20lmg's target move. CLAIM-tmp20lmg does not rest on it; it stands
+[CLAIM-tmp20lmg](../claims.d/CLAIM-tmp20lmg.md)'s target move. [CLAIM-tmp20lmg](../claims.d/CLAIM-tmp20lmg.md) does not rest on it; it stands
 on its own argument from the outline's Chapter 1 step 7.
 
 It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
 tmpoobn7): a strand that already treats alignment as a relationship rather
 than a fixed target, though between a system and one person rather than
-within an organization. It bears so on CLAIM-tmpadqie, without a written
+within an organization. It bears so on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md), without a written
 relation.
 
 ## What it does not show

@@ -151,4 +151,4 @@ statement along A20's proposed wording, wait on the owner.
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `grounds: THEORY-tmppnoot`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The claim takes its definition of a shortcut from Geirhos et al., beside THEORY-279. Under ADR-tmpfw3p8 the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `grounds: THEORY-tmppnoot`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The claim takes its definition of a shortcut from Geirhos et al., beside [THEORY-279](../theory.d/THEORY-279.md). Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

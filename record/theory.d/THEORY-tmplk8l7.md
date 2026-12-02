@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmplk8l7: Special responsibilities rest on others' vulnerability to us
 
 Robert E. Goodin, Protecting the Vulnerable: A Re-Analysis of Our Social
-Responsibilities (University of Chicago Press, 1985), LIT-2531.
+Responsibilities (University of Chicago Press, 1985), [LIT-2531](../literature.d/LIT-2531.md).
 
 ## The account, as expected
 
@@ -62,28 +62,28 @@ work, which is unread.
 
 ## Bearing on the record
 
-QUESTION-538 asks when reliance on another's regular conduct makes that
+[QUESTION-538](../questions.d/QUESTION-538.md) asks when reliance on another's regular conduct makes that
 conduct owed, and its last option is a principle that vulnerability grounds
 special obligations. This account gives that answer, with reliance as one
 form of vulnerability, and carries `answers`.
 
-CLAIM-671 holds that a transformation which increases a constituent's
+[CLAIM-671](../claims.d/CLAIM-671.md) holds that a transformation which increases a constituent's
 vulnerability to an agent's discretion can strengthen that agent's
 responsibility, under an independently justified principle. Its supposition
 is Goodin's principle; on the account the strengthening follows, and the
 reading carries `corroborates`. The claim stays conditional and does not
-rest on it. CLAIM-690's last clause is conditional on the same principle.
+rest on it. [CLAIM-690](../claims.d/CLAIM-690.md)'s last clause is conditional on the same principle.
 
-The outline's conditional bridge (Chapter 5, reliance) runs on CLAIM-671
+The outline's conditional bridge (Chapter 5, reliance) runs on [CLAIM-671](../claims.d/CLAIM-671.md)
 with Goodin Unavailable; this reading is what that bridge would cite.
 
 ## What it does not show
 
-- That the book states it, until read. CLAIM-671's note records that the
+- That the book states it, until read. [CLAIM-671](../claims.d/CLAIM-671.md)'s note records that the
   sources reached show the supposition is Goodin's and not that the
   consequent, about imposed vulnerability, is his.
 - The account does not distinguish vulnerability an agent imposed from
-  vulnerability it found, which CLAIM-671 turns on.
+  vulnerability it found, which [CLAIM-671](../claims.d/CLAIM-671.md) turns on.
 - Known objections, named as such: that reducing promissory and contractual
   obligation to vulnerability loses what is distinctive of voluntary
   obligation, and that the principle is very demanding.

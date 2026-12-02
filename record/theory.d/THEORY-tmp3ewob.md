@@ -39,7 +39,7 @@ summary: >-
 
 Jeff Conklin and Michael L. Begeman, gIBIS: a hypertext tool for exploratory
 policy discussion, ACM Transactions on Office Information Systems 6(4),
-1988, LIT-762.
+1988, [LIT-762](../literature.d/LIT-762.md).
 
 ## The account, as expected
 
@@ -58,18 +58,18 @@ work, which is unread.
 
 ## Bearing on the record
 
-QUESTION-458 asks whether what distinguishes luria from ontology and
+[QUESTION-458](../questions.d/QUESTION-458.md) asks whether what distinguishes luria from ontology and
 metamodel evolution is the coupling of schema change to recorded decision,
 migration and checks, against argumentation-governed evolution. gIBIS
 records argument with no coupling to a schema, migration or check, so it is
 a precedent for the recorded-decision side without the coupling; it carries
 `bears_on`. The outline (Chapter 14, related work) names it beside IBIS
-(LIT-758) and THEORY-1726.
+([LIT-758](../literature.d/LIT-758.md)) and [THEORY-1726](THEORY-1726.md).
 
 ## What it does not show
 
 - That the paper reports these findings, until read; they are from early,
   informal use, not a controlled comparison.
-- The wider design-rationale literature, Grudin (LIT-757) among it, explains
+- The wider design-rationale literature, Grudin ([LIT-757](../literature.d/LIT-757.md)) among it, explains
   why such tools are little used: the people who must do the recording are
   not those who benefit. That is beyond this paper's evidence.

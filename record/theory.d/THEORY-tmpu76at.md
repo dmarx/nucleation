@@ -44,7 +44,7 @@ summary: >-
 
 Saffron Huang, Divya Siddarth, Liane Lovitt, Thomas I. Liao, Esin Durmus and
 colleagues, "Collective Constitutional AI: Aligning a Language Model with
-Public Input", FAccT 2024, LIT-tmps6v3b.
+Public Input", FAccT 2024, [LIT-tmps6v3b](../literature.d/LIT-tmps6v3b.md).
 
 ## The account, as expected
 
@@ -66,20 +66,20 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpcl7fl (the institutional turn is already under way
+It corroborates [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) (the institutional turn is already under way
 in alignment research): independently of the three works that claim names,
 it makes who authors a model's governing principles, and by what procedure,
 an object of alignment research and of an experiment. It is evidence toward
-CLAIM-tmpadqie's first defeater, with that claim's survey LEAD-tmpoobn7.
+[CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)'s first defeater, with that claim's survey [LEAD-tmpoobn7](../leads.d/LEAD-tmpoobn7.md).
 
-It bears on QUESTION-481 (who has standing to authorize changes to an
+It bears on [QUESTION-481](../questions.d/QUESTION-481.md) (who has standing to authorize changes to an
 arrangement's governing structure, by which procedures): it is one
 procedure, public deliberation and voting, for authorizing a model's
 constitution, and it is silent on amendment and on protections beyond
 revision. At the outline's Chapter 14 step 3 it is, with Constitutional AI,
-what CLAIM-tmptkuii answers: a constitution written by the public still
+what [CLAIM-tmptkuii](../claims.d/CLAIM-tmptkuii.md) answers: a constitution written by the public still
 takes effect through the model's own classification of when a principle
-applies, which public authorship does not touch. It meets CLAIM-tmpv22i3 (an
+applies, which public authorship does not touch. It meets [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) (an
 agent can execute and question a constitution without authority to amend it)
 in that the authority to write sits outside the model, though the study
 gives the model no role in questioning it.

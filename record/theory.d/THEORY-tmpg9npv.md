@@ -43,7 +43,7 @@ summary: >-
 
 Dylan Hadfield-Menell, Anca Dragan, Pieter Abbeel and Stuart Russell (2016),
 Cooperative Inverse Reinforcement Learning, NeurIPS 2016, arXiv 1606.03137,
-LIT-tmp8pmfu.
+[LIT-tmp8pmfu](../literature.d/LIT-tmp8pmfu.md).
 
 ## The account, as expected
 
@@ -61,13 +61,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmp9p5na rests on what this account holds: its first clause is that
+[CLAIM-tmp9p5na](../claims.d/CLAIM-tmp9p5na.md) rests on what this account holds: its first clause is that
 published CIRL treats assistance as reducing uncertainty about a fixed
 reward parameter. The lead may add this reading to that claim's `grounds`,
 where it would carry its Proposed standing (the outline tells the point from
-the sketch until LIT-tmp8pmfu is read). It is one of the strongest positions
+the sketch until [LIT-tmp8pmfu](../literature.d/LIT-tmp8pmfu.md) is read). It is one of the strongest positions
 Chapter 1 step 6 engages, as research that meets the problem of assistance
-under uncertainty; THEORY-tmp4h7r6 is the same group's later treatment of
+under uncertainty; [THEORY-tmp4h7r6](THEORY-tmp4h7r6.md) is the same group's later treatment of
 rewards that change.
 
 ## What it does not show
@@ -77,5 +77,5 @@ provisional as it is. The `promote_when` asks only that a reading confirm
 the work states this account. The fixed parameter is a modelling choice the
 authors could relax; the paper is known to present CIRL as a framework, and
 later work by the same group extends it to changing and influenceable
-rewards. That does not touch CLAIM-tmp9p5na's second clause, which is about
+rewards. That does not touch [CLAIM-tmp9p5na](../claims.d/CLAIM-tmp9p5na.md)'s second clause, which is about
 warrant, not representation.

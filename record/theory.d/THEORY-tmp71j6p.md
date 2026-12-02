@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmp71j6p: Alignment is the fair treatment of the claims of those a system affects, not fidelity to one party
 
 Iason Gabriel and Geoff Keeling, "A matter of principle? AI alignment as the
-fair treatment of claims", Philosophical Studies, 2025, LIT-tmphxskp.
+fair treatment of claims", Philosophical Studies, 2025, [LIT-tmphxskp](../literature.d/LIT-tmphxskp.md).
 
 ## The account, as expected
 
@@ -63,15 +63,15 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is one of the three works on which CLAIM-tmpcl7fl (the institutional turn
+It is one of the three works on which [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) (the institutional turn
 is already under way in alignment research) states its "fair treatment of
-claims" strand. CLAIM-tmpcl7fl has no `grounds`, and its standing waits on
-the survey LEAD-tmpoobn7. Its third strand rests on this account, so the
-lead should add this THEORY to CLAIM-tmpcl7fl's `grounds`; the objection to
-CLAIM-tmpadqie then carries this reading's Proposed standing, and this work
+claims" strand. [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) has no `grounds`, and its standing waits on
+the survey [LEAD-tmpoobn7](../leads.d/LEAD-tmpoobn7.md). Its third strand rests on this account, so the
+lead should add this THEORY to [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md)'s `grounds`; the objection to
+[CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) then carries this reading's Proposed standing, and this work
 is among the first the survey should read (§6c W28).
 
-It bears on QUESTION-456, which asks how the set of demands an organization
+It bears on [QUESTION-456](../questions.d/QUESTION-456.md), which asks how the set of demands an organization
 is judged against can be established defensibly when who counts as a
 claimant is shaped by its governance: the account proposes a procedure for
 exactly that, at the level of a model's principles. Whether it reaches the

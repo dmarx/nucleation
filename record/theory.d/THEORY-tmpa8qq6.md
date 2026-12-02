@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmpa8qq6: Moral obligation is accountability to others with standing to demand
 
 Stephen Darwall, The Second-Person Standpoint: Morality, Respect, and
-Accountability (Harvard University Press, 2006), LIT-2756.
+Accountability (Harvard University Press, 2006), [LIT-2756](../literature.d/LIT-2756.md).
 
 ## The account, as expected
 
@@ -62,24 +62,24 @@ work, which is unread.
 
 ## Bearing on the record
 
-QUESTION-480 asks when answerability is owed, to whom and why. Its note of
+[QUESTION-480](../questions.d/QUESTION-480.md) asks when answerability is owed, to whom and why. Its note of
 2026-11-17 gives Darwall's answer through Stern: to those with second-
 personal standing to demand it. This reading carries `bears_on` the
 question.
 
-THEORY-1975 is Stern's argument that obligation needs no second-personal
+[THEORY-1975](THEORY-1975.md) is Stern's argument that obligation needs no second-personal
 authority, read in Darwall's place so far. The two accounts of what
 obligation is cannot both hold, and this reading carries `rivals`.
 
-TERM-126 takes Darwall's directed sense of answerability as its own;
-CLAIM-739 names Darwall as one of three unread candidate grounds for why
-anyone is owed reasons; CLAIM-738's note records where Darwall's account
+[TERM-126](../terms.d/TERM-126.md) takes Darwall's directed sense of answerability as its own;
+[CLAIM-739](../claims.d/CLAIM-739.md) names Darwall as one of three unread candidate grounds for why
+anyone is owed reasons; [CLAIM-738](../claims.d/CLAIM-738.md)'s note records where Darwall's account
 parts from it, for which this reading is the primary source.
 
 ## What it does not show
 
 - That the book states it, until read.
-- Known objections, named as such: Stern's (THEORY-1975), that obligations
+- Known objections, named as such: Stern's ([THEORY-1975](THEORY-1975.md)), that obligations
   to aid a sufferer who makes no demand need no second-personal authority;
   and that the circle Darwall admits leaves the authority to demand without
   a footing outside the concepts it is meant to ground.

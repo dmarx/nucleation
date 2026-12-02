@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmp22sef: An explanation answers a why-question fixed by its context
 
 Bas C. van Fraassen, The Scientific Image (Oxford University Press, 1980),
-LIT-1637.
+[LIT-1637](../literature.d/LIT-1637.md).
 
 ## The account, as expected
 
@@ -57,7 +57,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-470's first part, that a question is a partial specification, cites
+[CLAIM-470](../claims.d/CLAIM-470.md)'s first part, that a question is a partial specification, cites
 the book's contrast classes as making the point formally, unread. This
 account gives independent evidence for that part and carries `corroborates`;
 the claim rests on its own argument.

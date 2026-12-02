@@ -35,7 +35,7 @@ summary: >-
 # THEORY-tmpamp3q: Science aims at empirical adequacy, not truth
 
 Bas C. van Fraassen, The Scientific Image (Oxford University Press, 1980),
-LIT-1637.
+[LIT-1637](../literature.d/LIT-1637.md).
 
 ## The account, as expected
 
@@ -54,7 +54,7 @@ work, which is unread.
 ## Bearing on the record
 
 The outline names van Fraassen in prose (Part III, beside Rheinberger,
-Collingwood and Dewey) and CLAIM-470 cites the book for its contrast
+Collingwood and Dewey) and [CLAIM-470](../claims.d/CLAIM-470.md) cites the book for its contrast
 classes, which a companion reading of the same book takes up. This thesis is
 the book's central one and is filed so that the record holds it; no entry
 the outline cites rests on it.

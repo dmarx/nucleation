@@ -59,12 +59,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpcl7fl: the target of alignment becomes a standard
+It corroborates [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md): the target of alignment becomes a standard
 tied to a role and agreed among parties, which is part of the organization,
-not a property of one principal's mind. It is kin to CLAIM-tmp20lmg (where
+not a property of one principal's mind. It is kin to [CLAIM-tmp20lmg](../claims.d/CLAIM-tmp20lmg.md) (where
 no relationship yet fixes the act, preference inference has no target): a
 role is one kind of relationship that fixes what the act should be. It is
-part of the discourse Chapter 1 step 6 surveys and bears on CLAIM-tmpadqie
+part of the discourse Chapter 1 step 6 surveys and bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)
 as evidence that the discourse is less myopic than that claim says.
 
 ## What it does not show

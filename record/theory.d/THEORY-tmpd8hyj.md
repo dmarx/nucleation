@@ -42,7 +42,7 @@ summary: >-
 
 Allan Dafoe, Edward Hughes, Yoram Bachrach, Tantum Collins, Kevin R. McKee,
 Joel Z. Leibo, Kate Larson and Thore Graepel (2020), Open Problems in
-Cooperative AI, arXiv 2012.08630, LIT-tmp66fxu.
+Cooperative AI, arXiv 2012.08630, [LIT-tmp66fxu](../literature.d/LIT-tmp66fxu.md).
 
 ## The account, as expected
 
@@ -58,11 +58,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpcl7fl: institutions are one of its four named
+It corroborates [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md): institutions are one of its four named
 capabilities, so the surrounding organization is an object of research the
-discourse already names. It bears on CLAIM-tmpadqie as a part of the
+discourse already names. It bears on [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) as a part of the
 discourse that does not locate the problem at one model. Its separation of
-cooperation from alignment is the point CLAIM-tmpw406m contests: the thesis
+cooperation from alignment is the point [CLAIM-tmpw406m](../claims.d/CLAIM-tmpw406m.md) contests: the thesis
 says the multi-party problem is what alignment names, not a neighbour of it.
 
 ## What it does not show

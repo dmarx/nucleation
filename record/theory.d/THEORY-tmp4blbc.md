@@ -39,7 +39,7 @@ summary: >-
 # THEORY-tmp4blbc: A written list of principles can stand in for human labels of harmlessness
 
 Yuntao Bai et al. (2022), Constitutional AI: Harmlessness from AI Feedback,
-Anthropic, arXiv 2212.08073, LIT-tmpbl74e.
+Anthropic, arXiv 2212.08073, [LIT-tmpbl74e](../literature.d/LIT-tmpbl74e.md).
 
 ## The account, as expected
 
@@ -57,11 +57,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is what CLAIM-tmptkuii answers (Chapter 14 step 3): in Constitutional AI
+It is what [CLAIM-tmptkuii](../claims.d/CLAIM-tmptkuii.md) answers (Chapter 14 step 3): in Constitutional AI
 the model being governed is also what judges whether a response falls under
 a principle, the condition under which the claim says a rule's presence,
 however high its precedence, cannot show that it governs conduct. It bears
-on CLAIM-tmpv22i3: the constitution is written and amended by the developer,
+on [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md): the constitution is written and amended by the developer,
 so the model executes it, and inquiry and amending authority lie outside it.
 
 ## What it does not show
@@ -72,4 +72,4 @@ the work states this account. The harmlessness results rest on the
 developer's evaluations by crowdworkers and models; the principles'
 authorship and amendment are outside what the paper studies, and the point
 most often criticized is who writes the constitution, which Collective
-Constitutional AI (LIT-tmps6v3b) addresses.
+Constitutional AI ([LIT-tmps6v3b](../literature.d/LIT-tmps6v3b.md)) addresses.

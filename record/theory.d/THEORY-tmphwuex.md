@@ -40,7 +40,7 @@ summary: >-
 # THEORY-tmphwuex: Goodhart's law divides into regressional, extremal, causal and adversarial variants
 
 David Manheim and Scott Garrabrant, "Categorizing Variants of Goodhart's
-Law", arXiv 1803.04585, 2018, LIT-tmpoos1z.
+Law", arXiv 1803.04585, 2018, [LIT-tmpoos1z](../literature.d/LIT-tmpoos1z.md).
 
 ## The account, as expected
 
@@ -63,23 +63,23 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-1397 (SEO is adversarial and causal Goodhart, and a ranking escapes
+[CLAIM-1397](../claims.d/CLAIM-1397.md) (SEO is adversarial and causal Goodhart, and a ranking escapes
 only by reading effects costly to forge) classifies search engine
 optimization in these categories and names them with no reading behind them,
 the gap the audit A79-A85 item 3.10 found. It rests on the account, so the
-lead should add this THEORY to CLAIM-1397's `grounds`; the claim then
-carries the reading's Proposed standing, and LEAD-311, which plans the
+lead should add this THEORY to [CLAIM-1397](../claims.d/CLAIM-1397.md)'s `grounds`; the claim then
+carries the reading's Proposed standing, and [LEAD-311](../leads.d/LEAD-311.md), which plans the
 reading, should be done first among the Goodhart readings.
 
-It bears on TERM-183 (Goodhart effect) and DISTINCTION-003 (the Goodhart
+It bears on [TERM-183](../terms.d/TERM-183.md) (Goodhart effect) and [DISTINCTION-003](../distinctions.d/DISTINCTION-003.md) (the Goodhart
 effect corrupts the measure, the Campbell effect the measured), on
-CLAIM-1410 and its objection CLAIM-tmpvz8qw, and on the outline's F59 (which
+[CLAIM-1410](../claims.d/CLAIM-1410.md) and its objection [CLAIM-tmpvz8qw](../claims.d/CLAIM-tmpvz8qw.md), and on the outline's F59 (which
 Goodhart sense performative stability removes). On the account, the
 information a ranking loses to publishers' response is causal and
 adversarial Goodhart, and the over-representation of noisy winners at the
-top is regressional, which arises without any response; CLAIM-tmpvz8qw's
+top is regressional, which arises without any response; [CLAIM-tmpvz8qw](../claims.d/CLAIM-tmpvz8qw.md)'s
 sense, lost information that retraining cannot restore, is the first two,
-and the lag CLAIM-1410 removes is neither. That sorting is the assistant's,
+and the lag [CLAIM-1410](../claims.d/CLAIM-1410.md) removes is neither. That sorting is the assistant's,
 not the paper's, so no relation is written.
 
 ## What it does not show

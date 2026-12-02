@@ -45,7 +45,7 @@ summary: >-
 
 Micah Carroll, Davis Foote, Anand Siththaranjan, Stuart Russell and Anca
 Dragan (2024), AI Alignment with Changing and Influenceable Reward
-Functions, ICML 2024, arXiv 2405.17713, LIT-tmpbcbxl.
+Functions, ICML 2024, arXiv 2405.17713, [LIT-tmpbcbxl](../literature.d/LIT-tmpbcbxl.md).
 
 ## The account, as expected
 
@@ -64,14 +64,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmp9p5na's second clause from inside the technical
+It corroborates [CLAIM-tmp9p5na](../claims.d/CLAIM-tmp9p5na.md)'s second clause from inside the technical
 literature: once a change of reward is represented, which changes are
 warranted is still open, and the authors leave it to a choice among notions.
 That is the residue the claim says the organizational account adds, the
-warrant and governance of the change. It corroborates CLAIM-1430: a system
+warrant and governance of the change. It corroborates [CLAIM-1430](../claims.d/CLAIM-1430.md): a system
 that can influence the reward it is measured by defeats choice as evidence
-of service. It bears on CLAIM-tmp20lmg's family, learned objectives, and is
-the update to CIRL (THEORY-tmpg9npv) that the outline's CLAIM-tmp9p5na
+of service. It bears on [CLAIM-tmp20lmg](../claims.d/CLAIM-tmp20lmg.md)'s family, learned objectives, and is
+the update to CIRL ([THEORY-tmpg9npv](THEORY-tmpg9npv.md)) that the outline's [CLAIM-tmp9p5na](../claims.d/CLAIM-tmp9p5na.md)
 anticipates.
 
 ## What it does not show

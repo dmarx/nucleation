@@ -45,7 +45,7 @@ summary: >-
 
 Ryan Greenblatt, Buck Shlegeris, Kshitij Sachan and Fabien Roger (2024), AI
 Control: Improving Safety Despite Intentional Subversion, ICML 2024, arXiv
-2312.06942, LIT-tmp48e9n.
+2312.06942, [LIT-tmp48e9n](../literature.d/LIT-tmp48e9n.md).
 
 ## The account, as expected
 
@@ -63,15 +63,15 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is one of the three works CLAIM-tmpcl7fl names for the institutional turn
+It is one of the three works [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) names for the institutional turn
 ("the allocation of trusted oversight"), and corroborates it: the protocol,
-not the model, is the object of the safety case. It corroborates CLAIM-1390
+not the model, is the object of the safety case. It corroborates [CLAIM-1390](../claims.d/CLAIM-1390.md)
 for one of the functions that claim distributes, oversight kept outside the
-model. It bears on QUESTION-tmpmv6tk: it meets strategic behaviour, one of
-the families CLAIM-tmph0dv3 calls new in kind, with an organizational
-remedy, which CLAIM-tmp9rkb9, filed beside it, rests on. CLAIM-tmpcl7fl has
+model. It bears on [QUESTION-tmpmv6tk](../questions.d/QUESTION-tmpmv6tk.md): it meets strategic behaviour, one of
+the families [CLAIM-tmph0dv3](../claims.d/CLAIM-tmph0dv3.md) calls new in kind, with an organizational
+remedy, which [CLAIM-tmp9rkb9](../claims.d/CLAIM-tmp9rkb9.md), filed beside it, rests on. [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md) has
 no `grounds`; this reading is a candidate for them, with its Proposed
-standing (lead's call, at LEAD-tmpoobn7).
+standing (lead's call, at [LEAD-tmpoobn7](../leads.d/LEAD-tmpoobn7.md)).
 
 ## What it does not show
 

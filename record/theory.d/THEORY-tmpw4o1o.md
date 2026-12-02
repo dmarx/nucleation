@@ -40,7 +40,7 @@ summary: >-
 # THEORY-tmpw4o1o: Alignment's target is a question of fair principles, not only of technique
 
 Iason Gabriel (2020), Artificial Intelligence, Values, and Alignment, Minds
-and Machines 30(3), arXiv 2001.09768, LIT-tmpduvbl.
+and Machines 30(3), arXiv 2001.09768, [LIT-tmpduvbl](../literature.d/LIT-tmpduvbl.md).
 
 ## The account, as expected
 
@@ -58,14 +58,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpcl7fl's "justification owed to affected parties":
+It corroborates [CLAIM-tmpcl7fl](../claims.d/CLAIM-tmpcl7fl.md)'s "justification owed to affected parties":
 the target of alignment is made a question of legitimacy among people, not
 of one principal's wishes. It is one of the strongest positions Chapter 1
 step 6 engages, as research that meets the organizational problem, and
-evidence that the discourse is less myopic than CLAIM-tmpadqie says. It
+evidence that the discourse is less myopic than [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md) says. It
 leaves open, as the manuscript does not, which organization holds and
 revises the principles once chosen; that is the gap the outline puts to it,
-and an input to LEAD-tmpxrd44's step 4.
+and an input to [LEAD-tmpxrd44](../leads.d/LEAD-tmpxrd44.md)'s step 4.
 
 ## What it does not show
 

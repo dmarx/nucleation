@@ -44,7 +44,7 @@ summary: >-
 # THEORY-tmpg3cxc: The control problem must be solved in advance, and its lasting part is loading values
 
 Nick Bostrom (2014), Superintelligence: Paths, Dangers, Strategies, Oxford
-University Press, LIT-tmp6k8aa.
+University Press, [LIT-tmp6k8aa](../literature.d/LIT-tmp6k8aa.md).
 
 ## The account, as expected
 
@@ -62,13 +62,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmph0dv3, the rival of Chapter 1 step 7: unfamiliar
+It corroborates [CLAIM-tmph0dv3](../claims.d/CLAIM-tmph0dv3.md), the rival of Chapter 1 step 7: unfamiliar
 capabilities and strategic behaviour make the problem new in kind, and its
-hard part is the model's motivation. It bears on QUESTION-tmpmv6tk as the
+hard part is the model's motivation. It bears on [QUESTION-tmpmv6tk](../questions.d/QUESTION-tmpmv6tk.md) as the
 rival's best-known statement, which a reply must meet. Its capability-
 control methods are organizational means, which it holds to be temporary;
-CLAIM-tmp9rkb9 disputes that step for one family on AI control's showing
-(THEORY-tmpkxi78).
+[CLAIM-tmp9rkb9](../claims.d/CLAIM-tmp9rkb9.md) disputes that step for one family on AI control's showing
+([THEORY-tmpkxi78](THEORY-tmpkxi78.md)).
 
 ## What it does not show
 
