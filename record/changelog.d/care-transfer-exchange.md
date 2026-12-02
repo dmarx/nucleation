@@ -18,3 +18,10 @@
   the assistant's prior knowledge at the owner's direction, each marked
   unverified until the work is read, with three claims and two cases
   they prompt.
+
+### Changed
+
+- Expected readings may be built on (ADR-tmpfw3p8, at the owner's
+  direction): the "grounds nothing until read" clause is gone from all 55,
+  and seven claims of this filing now rest on one, carrying its Proposed
+  standing.
