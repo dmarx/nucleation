@@ -234,3 +234,33 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Patriarca, Chatzimichailidou, Karanikas and Di Gravio** ([THEORY-1798](../theory.d/THEORY-1798.md)): STAMP's control-structure view loosely resembles CLAIM-346's feasibility arm and its coordination arm (inadequate feedback and process models), but the review does not separate them. **[CLAIM-523](CLAIM-523.md)** (legibility, volitional efficacy and correctability as separable achievements). **Leaves open, with a faint parallel.**.
 
 The claim is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A52 §4.9.5
+
+A52 §4.9.5 (ChatGPT, 2026-11-30 to 2026-12-01) restates the three
+constructions as a table and adds that "The distinctions depend upon the
+level at which feasibility is assessed. If the available information and
+communication constraints are included in the complete admissible policy
+model, the epistemic obstruction also appears as infeasibility of the
+joint policy. The analytical purpose of the separation is to identify the
+mechanism generating that infeasibility." Likewise "an aggregation
+procedure that cannot select an alternative can be represented as a
+constraint upon the organization's attainable behavior. That does not make
+the appropriate response identical to increasing productive capacity." A's
+Proposition 4.9: the three "constitute distinguishable organizational
+problems, even when each can be incorporated into a sufficiently
+comprehensive description of joint realizability."
+
+What it qualifies: "independent" is relative to a level. Construction 3
+places the demand on the joint action, which is admissible; placed on the
+participants' policies under the lossy channel, no admissible policy meets
+it, and the obstruction is infeasibility. This claim's "What it does not
+say" already grants the same recoding for aggregation (a demand on the
+procedure); A52 extends it to the epistemic obstruction. So the separation
+identifies the mechanism that generates an infeasibility, not a difference
+in kind, and it is held at the level where the demands are the
+constituents' own acceptance conditions on outcomes. That does not defeat
+the claim, whose defeater excludes recoding by changing the demands. The
+assistant would propose adding the epistemic case to "What it does not
+say"; that wording change waits on the owner. The quotations are A's; the
+note is the assistant's (Claude, in this session). No status change.
