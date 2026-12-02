@@ -159,7 +159,7 @@ much of it is misfiled entries.
   statements and a dozen bodies. The summary's experiment notes, or its
   pull request, say that every member was gone through. A black-sheep
   section built from the flags alone is the counterfeit this rule
-  excludes (DP-004).
+  excludes ([DP-004](../../docs/design-principles.md#dp-4)).
 
   **The calls are proposals, reviewed in the summary's pull request.** Two
   writers could judge a member's place differently, so each call is made

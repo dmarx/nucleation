@@ -24,7 +24,7 @@
 
 ### Changed
 
-- **ADR-tmprvith adopted** (the owner, 2026-12-02). EXEC's `summarizes`
-  is now optional. ADR-156, ADR-083, ADR-078 and ADR-151 carry history
+- **[ADR-tmprvith](record/decisions.d/ADR-tmprvith.md) adopted** (the owner, 2026-12-02). EXEC's `summarizes`
+  is now optional. [ADR-156](record/decisions.d/ADR-156.md), [ADR-083](record/decisions.d/ADR-083.md), [ADR-078](record/decisions.d/ADR-078.md) and [ADR-151](record/decisions.d/ADR-151.md) carry history
   notes saying where it amends them. The read-and-file and
   synthesis-review skills no longer ask for a line account.
