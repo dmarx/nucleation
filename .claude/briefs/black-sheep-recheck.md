@@ -17,6 +17,7 @@ used: []
 - `{SUMMARY}`: the summary file whose "Black sheep" section is rechecked.
 - `{VIEW}`: the line's view.
 - `{LINE}`: the line.
+- `{DECISION}`: the path of ADR-tmprvith, if it is not yet in `{TREE}`.
 
 ## Why
 
@@ -43,7 +44,8 @@ questions. Lines are many-valued.
 
 ## What to do
 
-1. Read ADR-tmprvith's black-sheep test (in `record/decisions.d/`), the
+1. Read ADR-tmprvith's black-sheep test (at `{DECISION}`, or in
+   `record/decisions.d/`), the
    line's blurb in `luria.yaml` under `lines:` → `{LINE}`, and the line's
    open questions in `{VIEW}`.
 2. For **each** member or group the current section proposes to move,
@@ -62,9 +64,9 @@ questions. Lines are many-valued.
 4. For `gamed-evaluators` specifically: the line is the super-line over
    five topic threads (`sycophancy`, `shortcut-learning`,
    `search-and-ranking`, `persuasion-and-influence`,
-   `insight-and-delusion`). A thread entry belongs on it as an
-   additional line (ADR-155 as amended). Propose adding the line; never
-   moving the entry off its own.
+   `insight-and-delusion`), at the owner's ruling of 2026-12-02, which
+   amends ADR-155. A thread entry belongs on it as an additional line.
+   Propose adding the line; never moving the entry off its own.
 5. Under "Recheck", give the counts:
    - proposals before, and after;
    - how many became keep, add a line, link, drop, merge or retire, and
