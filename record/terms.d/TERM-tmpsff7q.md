@@ -22,7 +22,7 @@ summary: >-
   Transfer" (ChatGPT, 2026-12-02), by analogy with technical debt; A7 §XII
   develops it into six burdens and splits off justificatory loss. Its
   growth over time is A's conjecture, drawn as a curve A labels
-  "Conceptual illustration, not empirical data"; LEAD-tmphp5nw would
+  "Conceptual illustration, not empirical data"; [LEAD-tmphp5nw](../leads.d/LEAD-tmphp5nw.md) would
   measure it. The wording is A's (ChatGPT, at A5 of the exchange
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
   call.
@@ -69,8 +69,8 @@ epistemic labor across persons and time**".
 
 ## Neighbours
 
-CLAIM-303 prices the same transfer from the payer's side: filing "moves
+[CLAIM-303](../claims.d/CLAIM-303.md) prices the same transfer from the payer's side: filing "moves
 work across time" and is worth it "only when expected reuse covers it".
 Justificatory debt is that reconstruction cost when it falls on someone
-else. CLAIM-1405 holds that who pays the cost of making a thing legible is
+else. [CLAIM-1405](../claims.d/CLAIM-1405.md) holds that who pays the cost of making a thing legible is
 an allocation; the debt is one such allocation, made by default.

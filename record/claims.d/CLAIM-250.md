@@ -138,7 +138,7 @@ crucial thing being preserved is not merely a proposition but an
 inferential structure. This is why documentation that records only what
 changed may be inadequate." That is this claim's thesis, that what should
 be kept is the justificatory structure and not the propositions, applied
-to a configuration in place of an argument. CASE-tmpuj0wr is A7's
+to a configuration in place of an argument. [CASE-tmpuj0wr](../cases.d/CASE-tmpuj0wr.md) is A7's
 instance.
 
 A7 also gives the record a role it does not claim for itself here: an
@@ -149,7 +149,7 @@ designer to reconstruct, criticize, and potentially extend the reasoning
 that went into a system." The schema's last part, reconsideration
 criteria, adds something this claim's "what justified its revision" does
 not ask for: the conditions under which a decision should be revised,
-written before any revision. CLAIM-tmp8o4hl, filed from the same turn,
+written before any revision. [CLAIM-tmp8o4hl](CLAIM-tmp8o4hl.md), filed from the same turn,
 adds that a later reconstruction of the "why" must not be told as the
 original. The wording quoted is A's (ChatGPT, at A7); the mapping is the
 assistant's (Claude, in this session). No status change.

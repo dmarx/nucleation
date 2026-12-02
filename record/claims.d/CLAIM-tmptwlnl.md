@@ -34,7 +34,7 @@ bears_on:
 summary: >-
   A10 §11 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02): the owner's perpetual newcomer (U6) used as "a
-  design test for organizational legibility". The owner's DP-005 already
+  design test for organizational legibility". The owner's [DP-005](../../docs/design-principles.md#dp-5) already
   carries the practical form of the test ("would a new human hire need
   this?" and "Could a new human hire read it?"). The wording is A's
   (ChatGPT, at A10 of the exchange "Philosophical Discourse on Care
@@ -68,23 +68,23 @@ Two senses in which a capability belongs to an organization:
 
 ## Where the record stands
 
-- CLAIM-986 already uses a counterfactual replacement for an individual's
+- [CLAIM-986](CLAIM-986.md) already uses a counterfactual replacement for an individual's
   identity: an outside maintainer's organization is part of what is
   transmitted "just insofar as it holds organization the repertoire
   depends on that the individual does not carry and that a competent
   unrelated replacement, working from the individual, would not supply".
   This claim applies the same test to capabilities and members. It rests
   on that criterion.
-- CLAIM-329 holds that a collective persists through member replacement
+- [CLAIM-329](CLAIM-329.md) holds that a collective persists through member replacement
   by transmission. This claim moves the question, as A says, "from the
   continuity of organizational identity to the continuity of particular
   capabilities".
-- DP-005's test is the owner's, and earlier: "*would a new human hire need
+- [DP-005](../../docs/design-principles.md#dp-5)'s test is the owner's, and earlier: "*would a new human hire need
   this?*" and "*Could a new human hire read it?*" A's counterfactual
   generalizes it from a document to a capability.
 
 ## Gaps
 
-"Equally competent" is unspecified. CLAIM-tmpt2f8n's general/situated
+"Equally competent" is unspecified. [CLAIM-tmpt2f8n](CLAIM-tmpt2f8n.md)'s general/situated
 split suggests it must mean general competence only. No measure of
-"recovered" is given; CASE-091's study is the nearest design.
+"recovered" is given; [CASE-091](../cases.d/CASE-091.md)'s study is the nearest design.

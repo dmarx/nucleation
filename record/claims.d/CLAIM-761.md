@@ -293,16 +293,16 @@ maintains and governs the automation" ("A reproducible sociotechnical
 capability"). "The original agent's labor does not simply disappear. Some
 of it becomes sedimented into an arrangement capable of realizing a
 particular outcome without requiring the original act of judgment on
-every occasion." A reads DP-003's ladder (prose, convention, mechanism,
+every occasion." A reads [DP-003](../../docs/design-principles.md#dp-3)'s ladder (prose, convention, mechanism,
 guarantee) as the same move for norms, and the claim's capability step
 correctly: amortization "can change which activities become possible
 within a finite budget".
 
 Bearing: a worked example, A's. It drops this claim's conditions (the
 costs of constructing, keeping, retrieving, verifying and revising the
-constraint) and its entrenchment clause; the exchange's CLAIM-tmpekjpm
-(execution transferred without judgment) and CLAIM-tmpvayd6 (whom the
+constraint) and its entrenchment clause; the exchange's [CLAIM-tmpekjpm](CLAIM-tmpekjpm.md)
+(execution transferred without judgment) and [CLAIM-tmpvayd6](CLAIM-tmpvayd6.md) (whom the
 externalized capability empowers) are where those return. The ladder's
-order is asserted, not derived. CLAIM-tmpxq83q, filed from the same turn,
+order is asserted, not derived. [CLAIM-tmpxq83q](CLAIM-tmpxq83q.md), filed from the same turn,
 rests on this claim. No change to this entry is proposed. The note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text.

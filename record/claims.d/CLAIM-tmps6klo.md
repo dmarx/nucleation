@@ -47,6 +47,6 @@ secured, not an invariant method of securing it."
 
 The reply concedes the objection for everything but what the agent alone
 holds: where the documenter can recover the grounds without the agent,
-the delegation does discharge it. So the reply narrows CLAIM-tmpr75ah to
+the delegation does discharge it. So the reply narrows [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md) to
 grounds exclusive to the agent, which matches A's "Exclusivity" factor in
 §XV.4.

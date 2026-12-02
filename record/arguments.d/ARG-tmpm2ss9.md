@@ -22,7 +22,7 @@ date: '2026-12-02'
 line:
 - records-of-inquiry
 summary: >-
-  The support judgement CLAIM-tmpxmp6r's tension with CLAIM-179 calls for,
+  The support judgement [CLAIM-tmpxmp6r](../claims.d/CLAIM-tmpxmp6r.md)'s tension with [CLAIM-179](../claims.d/CLAIM-179.md) calls for,
   filed in the filing of the exchange "Philosophical Discourse on Care
   Transfer" (ChatGPT, 2026-12-02). It narrows A7 §XII's fairness claim. The
   wording is the assistant's (Claude, in this session); adopting it is the
@@ -34,7 +34,7 @@ summary: >-
 
 ## The inference
 
-CLAIM-179 takes from the design-rationale literature that capture systems
+[CLAIM-179](../claims.d/CLAIM-179.md) takes from the design-rationale literature that capture systems
 went unused because "the work of capture falls on one person and the
 benefit goes to another". A7 §XII has the engineer who neglects
 documentation "enjoy the immediate benefits of accelerated delivery while
@@ -52,7 +52,7 @@ the two.
   for a record and who benefits from it differ.
 - Is there a relevant difference? One: the recorder holds the grounds
   cheaply at the moment of decision and successors pay to reconstruct
-  them, which CLAIM-179 also states ("Filed with context loaded it costs
+  them, which [CLAIM-179](../claims.d/CLAIM-179.md) also states ("Filed with context loaded it costs
   a paragraph; re-derived cold it costs a session"). That asymmetry is why
   the comparison will often go against the omission, and why it remains a
   comparison.

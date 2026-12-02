@@ -31,7 +31,7 @@ summary: >-
   (ChatGPT, 2026-12-02), "A particularly useful matched case", offered as a
   test of "whether a right to repair has value beyond realized service
   performance". A says a stronger case would match expected harm too; the
-  stipulation that does so, on the model of CASE-229, and the observation
+  stipulation that does so, on the model of [CASE-229](CASE-229.md), and the observation
   that an enforceable obligation on B would change the case into a
   different arrangement, are the assistant's (Claude, in this session). The
   wording is A's (ChatGPT, at A14 of the exchange "Philosophical Discourse
@@ -71,7 +71,7 @@ harm as well".
 ## What is held fixed (the assistant's stipulation)
 
 As A stated it, expected harm is not matched: B can withdraw, raise prices or
-refuse, and an owner of B's device bears that risk. Following CASE-229, which
+refuse, and an owner of B's device bears that risk. Following [CASE-229](CASE-229.md), which
 holds its harm fixed by stipulating that no further harm occurs over the
 period the case covers, this case stipulates: over the devices' lives, B in
 fact never withdraws, reprices or refuses, and no owner of either device
@@ -84,21 +84,21 @@ The stipulation must not be made by binding B. If B were under an
 enforceable obligation to repair on fixed terms, the case would become A14
 §8's middle arrangement, "Manufacturer-maintained under enforceable
 obligations", where "Dependence persists but its terms may be adequately
-governed" (l.4354), and by CLAIM-690 the difference from A could vanish.
+governed" (l.4354), and by [CLAIM-690](../claims.d/CLAIM-690.md) the difference from A could vanish.
 The case separates only while B's provision is at B's discretion.
 
 ## What it can show
 
 If A's arrangement is still better for the owner, the difference is not
 harm, realized or expected, but the owner's standing: whether continued use
-depends on another's discretion. That is the difference CLAIM-682's second
-and third conditions and CLAIM-690 locate, and the one CASE-229 isolates for
-institutions under a review duty. It bears on QUESTION-526 (what justifies
+depends on another's discretion. That is the difference [CLAIM-682](../claims.d/CLAIM-682.md)'s second
+and third conditions and [CLAIM-690](../claims.d/CLAIM-690.md) locate, and the one [CASE-229](CASE-229.md) isolates for
+institutions under a review duty. It bears on [QUESTION-526](../questions.d/QUESTION-526.md) (what justifies
 losing a pathway to alternatives: here the pathway is lost with no gain in
-performance) and on QUESTION-480 (whether reasons are owed to those whose
+performance) and on [QUESTION-480](../questions.d/QUESTION-480.md) (whether reasons are owed to those whose
 dependence a party controls, apart from outcomes).
 
-A also named QUESTION-551 as a question this case separates. It does not
+A also named [QUESTION-551](../questions.d/QUESTION-551.md) as a question this case separates. It does not
 bear on that question, which asks whether a falling unaided competence is a
 loss when what people can do rises; nothing in this case varies anyone's
 competence.

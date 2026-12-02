@@ -459,7 +459,7 @@ conditions such that another can act well: an engineer whose unrecorded
 grounds leave a colleague unable to serve a customer competently. The
 exchange thus supports the distinction's generality; it adds a positive
 duty over the conditions of another's action, where this claim has a
-wrong of structuring them. Its domination case, CLAIM-tmpeb2tg, is where
+wrong of structuring them. Its domination case, [CLAIM-tmpeb2tg](CLAIM-tmpeb2tg.md), is where
 the two directions meet: withholding the reasons for an arrangement
 structures its inheritors' conditions. Whether this claim's statement
 should name both directions is the owner's call; no change is proposed

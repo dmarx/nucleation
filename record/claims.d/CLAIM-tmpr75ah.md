@@ -41,7 +41,7 @@ uses:
 summary: >-
   A's central thesis, A5 §10 of the exchange "Philosophical Discourse on
   Care Transfer" (ChatGPT, 2026-12-02), generalizing the owner's case
-  (CLAIM-tmpqbucw) at the owner's U3, which asked to characterize "how a
+  ([CLAIM-tmpqbucw](CLAIM-tmpqbucw.md)) at the owner's U3, which asked to characterize "how a
   member of an engineering organization has a duty to document their
   changes and decisions to maintain service to their customers and
   facilitate the work of their peers in service of those customers". The
@@ -84,18 +84,18 @@ activate the duty" (A5 §3).
 Three premises carry it:
 
 - A duty owed to the common beneficiary grounds one owed to a co-provider
-  (CLAIM-tmpxduwv, A5 §1).
+  ([CLAIM-tmpxduwv](CLAIM-tmpxduwv.md), A5 §1).
 - A successful intervention can conceal the evidence of its own necessity,
   so the acting agent is often the only one who can keep its grounds
-  (CLAIM-tmp90cjn, A5 §2).
+  ([CLAIM-tmp90cjn](CLAIM-tmp90cjn.md), A5 §2).
 - A duty to secure an end passes to the means another must use, the step
   A leaves unstated between the first premise and the conclusion
-  (CLAIM-tmpgpcni, the assistant's fill).
+  ([CLAIM-tmpgpcni](CLAIM-tmpgpcni.md), the assistant's fill).
 
 A bounds the duty by proportionality (A5 §8): "the foreseeability of
 subsequent reliance, the consequences of misunderstanding, the difficulty
 of reconstructing the rationale, and the cost of preserving it".
-CLAIM-tmp39xfz is A's further claim that the duty does not scale with a
+[CLAIM-tmp39xfz](CLAIM-tmp39xfz.md) is A's further claim that the duty does not scale with a
 change's technical size.
 
 ## Restatements
@@ -106,7 +106,7 @@ that agent acquires a defeasible obligation to preserve and render
 accessible the grounds of their judgment, insofar as those grounds are
 reasonably necessary for other agents to discharge their responsibilities
 toward the beneficiaries of that service." A names it "the **principle of
-justificatory stewardship**" (TERM-tmpp0chc).
+justificatory stewardship**" ([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)).
 
 A10 §14 widens it to "a legitimate, temporally extended practice":
 "preserving the identities, grounds, dependencies, and revisability of
@@ -116,10 +116,10 @@ development", the owner's perpetual newcomer.
 
 ## Where the record stands
 
-CLAIM-708 holds that one answers for the conditions under which another
+[CLAIM-708](CLAIM-708.md) holds that one answers for the conditions under which another
 acts, but only where one structured them wrongfully. This claim extends
 responsibility for conditions to the epistemic conditions left by sound
-action. The reducibility objection is CLAIM-tmpzsow8.
+action. The reducibility objection is [CLAIM-tmpzsow8](CLAIM-tmpzsow8.md).
 
 ## What it does not say
 

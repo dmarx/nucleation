@@ -31,12 +31,11 @@ summary: >-
   racialized surveillance and separation, the case of care used as a
   justification for control. Unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange as its
-  limit, care that makes another governable, on CLAIM-727 (authority over
-  decision is not over challenge) and on CLAIM-682 (the three-condition
+  limit, care that makes another governable, on [CLAIM-727](../claims.d/CLAIM-727.md) (authority over
+  decision is not over challenge) and on [CLAIM-682](../claims.d/CLAIM-682.md) (the three-condition
   test for dominating dependence).
 ---
 
-<!-- inactive-ok-file: CLAIM-727 — Proposed; an entry this registration bears on -->
 <!-- inactive-ok-file: CLAIM-682 — Proposed; an entry this registration bears on -->
 
 # LIT-tmpmerkp: Torn Apart: How the Child Welfare System Destroys Black Families—and How Abolition Can Build a Safer World
@@ -54,6 +53,6 @@ relevant: it examines state intervention in families as a practice that
 claims protective authority while producing coercion, racialized
 surveillance and separation, the case of care used as a justification for
 control. It bears on the justificatory-stewardship argument filed from this
-exchange as its limit, care that makes another governable, on CLAIM-727
-(authority over decision is not over challenge) and on CLAIM-682 (the
+exchange as its limit, care that makes another governable, on [CLAIM-727](../claims.d/CLAIM-727.md)
+(authority over decision is not over challenge) and on [CLAIM-682](../claims.d/CLAIM-682.md) (the
 three-condition test for dominating dependence).

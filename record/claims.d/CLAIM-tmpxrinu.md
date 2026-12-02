@@ -43,13 +43,13 @@ summary: >-
   (ChatGPT, 2026-12-02), "The contradiction in asking workers to automate
   themselves away", on the owner's U7, and A's candidate "Conscientious
   capability externalization can be institutionally self-undermining" (A12
-  §20). A cites CLAIM-713 and CLAIM-1237. The support judgement, that
-  CLAIM-690 and not CLAIM-1237 carries the loss of bargaining power, is
-  ARG-tmphtt3f, the assistant's. The wording is A's (ChatGPT, at A12 of
+  §20). A cites [CLAIM-713](CLAIM-713.md) and [CLAIM-1237](CLAIM-1237.md). The support judgement, that
+  [CLAIM-690](CLAIM-690.md) and not [CLAIM-1237](CLAIM-1237.md) carries the loss of bargaining power, is
+  [ARG-tmphtt3f](../arguments.d/ARG-tmphtt3f.md), the assistant's. The wording is A's (ChatGPT, at A12 of
   the exchange "Philosophical Discourse on Care Transfer"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-713 CLAIM-690 CLAIM-1237 CLAIM-687 — Proposed; the premises, the claim A cited and a neighbour -->
+<!-- inactive-ok-file: CLAIM-713 CLAIM-690 CLAIM-1237 — Proposed; the premises, the claim A cited and a neighbour -->
 
 # CLAIM-tmpxrinu: Conscientious externalization of a capability can undermine the one who makes it
 
@@ -81,23 +81,23 @@ redundancy is wrongful."
 
 ## Premises
 
-- CLAIM-713: a committed party reliably acts on its commitment, so whoever
+- [CLAIM-713](CLAIM-713.md): a committed party reliably acts on its commitment, so whoever
   controls the circumstances can capture what it yields and leave its
   costs with that party, "with the burden falling hardest on its most
   conscientious members". The engineer's commitment to service is the
   commitment.
-- CLAIM-690: "with the part able to withdraw or renegotiate, the whole's
+- [CLAIM-690](CLAIM-690.md): "with the part able to withdraw or renegotiate, the whole's
   need of it becomes the part's hold on its terms". Making oneself
   unnecessary removes that need, so it removes the hold.
-- A also cites CLAIM-1237 for the bargaining step. It does not carry it:
-  ARG-tmphtt3f.
+- A also cites [CLAIM-1237](CLAIM-1237.md) for the bargaining step. It does not carry it:
+  [ARG-tmphtt3f](../arguments.d/ARG-tmphtt3f.md).
 
 ## Gaps
 
-The reciprocal obligation is asserted. Its ground is not given: CLAIM-713
+The reciprocal obligation is asserted. Its ground is not given: [CLAIM-713](CLAIM-713.md)
 says the burden can be shifted, not that the institution then owes
-anything. QUESTION-538 (when reliance makes conduct owed) and CLAIM-687
+anything. [QUESTION-538](../questions.d/QUESTION-538.md) (when reliance makes conduct owed) and [CLAIM-687](CLAIM-687.md)
 (accountability rising with indispensability) are where a ground would come
-from; this claim bears on QUESTION-538 by asking the converse, what an
-institution owes for the reliance it has dissolved. CASE-tmpr3enc
+from; this claim bears on [QUESTION-538](../questions.d/QUESTION-538.md) by asking the converse, what an
+institution owes for the reliance it has dissolved. [CASE-tmpr3enc](../cases.d/CASE-tmpr3enc.md)
 separates the duty from these institutional conditions.

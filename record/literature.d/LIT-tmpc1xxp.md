@@ -35,7 +35,7 @@ summary: >-
   Betsy Beyer. A12 §3 names it as Google's precedent for the ethos of
   automating oneself out of a job, quoting the aspiration to "automate
   ourselves out of a job"; unverified until read. It bears on automation
-  as the amortization of work (CLAIM-761) and the
+  as the amortization of work ([CLAIM-761](../claims.d/CLAIM-761.md)) and the
   justificatory-stewardship argument filed from this exchange, in its part
   on automation and making oneself unnecessary.
 ---
@@ -55,6 +55,6 @@ Chapter 7 of Beyer, Jones, Petoff and Murphy (eds.), Site Reliability Engineerin
 Deferred. Unread, it grounds nothing. A12 §3 names it as Google's precedent
 for the ethos of automating oneself out of a job, quoting the aspiration to
 "automate ourselves out of a job". It bears on automation as the
-amortization of work (CLAIM-761) and the justificatory-stewardship argument
+amortization of work ([CLAIM-761](../claims.d/CLAIM-761.md)) and the justificatory-stewardship argument
 filed from this exchange, in its part on automation and making oneself
 unnecessary.

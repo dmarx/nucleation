@@ -37,7 +37,7 @@ summary: >-
   integrating and overseeing AI outputs, noting that its evidence is
   self-reported and not proof of long-term skill decay; unverified until
   read. It bears on the claim that supplied work erodes learned capacity
-  (CLAIM-602), and the justificatory-stewardship argument filed from this
+  ([CLAIM-602](../claims.d/CLAIM-602.md)), and the justificatory-stewardship argument filed from this
   exchange, in its concern with the assurance relationships later
   collaborators depend on.
 ---
@@ -57,6 +57,6 @@ generative AI and critical thinking", without title or authors, for how
 knowledge workers' activity shifts toward verifying, integrating and
 overseeing AI outputs, noting that its evidence is self-reported and not
 proof of long-term skill decay. It bears on the claim that supplied work
-erodes learned capacity (CLAIM-602), and the justificatory-stewardship
+erodes learned capacity ([CLAIM-602](../claims.d/CLAIM-602.md)), and the justificatory-stewardship
 argument filed from this exchange, in its concern with the assurance
 relationships later collaborators depend on.

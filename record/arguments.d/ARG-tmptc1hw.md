@@ -36,16 +36,16 @@ summary: >-
 ## The inference
 
 1. The EMT owes the patient that the care the EMT judged merited be kept
-   (the owner, U2; CLAIM-tmpqbucw).
+   (the owner, U2; [CLAIM-tmpqbucw](../claims.d/CLAIM-tmpqbucw.md)).
 2. After handover, that care is kept only through the nurse's competent
    action, which needs the reason only the EMT holds, at the cost of a
    sentence (the case).
 3. Whoever owes a beneficiary an end owes the means in reach, including
-   what a successor must have to secure it (CLAIM-tmpgpcni).
+   what a successor must have to secure it ([CLAIM-tmpgpcni](../claims.d/CLAIM-tmpgpcni.md)).
 4. So the EMT's duty to the patient requires giving the nurse the reason.
 
 Generalized to any co-provider in a service (A5 l.621-632; A9
-l.1752-1805), this is the vertical-to-horizontal step CLAIM-tmpxduwv
+l.1752-1805), this is the vertical-to-horizontal step [CLAIM-tmpxduwv](../claims.d/CLAIM-tmpxduwv.md)
 states. A asserts it at A7 l.1195 and l.1354 and, in A15's argument, at
 P5, which restates the conclusion. The schema here does not.
 
@@ -67,6 +67,6 @@ P5, which restates the conclusion. The schema here does not.
   oxygen continue, only that whether it continues be decided on the reasons.
 - **What does not transfer.** The conclusion that the co-provider is
   *wronged* (A4 l.404-408; the owner's "towards the receiving nurse"). This
-  inference does not reach it; see CLAIM-tmpgpcni's "What it does not say".
+  inference does not reach it; see [CLAIM-tmpgpcni](../claims.d/CLAIM-tmpgpcni.md)'s "What it does not say".
   So the inference is Proposed as support for the channel part of
-  CLAIM-tmpxduwv only.
+  [CLAIM-tmpxduwv](../claims.d/CLAIM-tmpxduwv.md) only.

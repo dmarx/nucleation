@@ -113,8 +113,8 @@ is not sufficient evidence."
 Bearing: an extension in A's voice, from appraisal to assistance in
 general, with one added row the claim lacks: where context is kept, in the
 assistant or in shared resources. The record holds the governing-capacity
-form of the substitutive side in CLAIM-tmpwtzvu, and the persistence of
-what the shared record keeps across model replacement in CLAIM-tmpra2ym,
+form of the substitutive side in [CLAIM-tmpwtzvu](CLAIM-tmpwtzvu.md), and the persistence of
+what the shared record keeps across model replacement in [CLAIM-tmpra2ym](CLAIM-tmpra2ym.md),
 which A12 §18's "Luria as an alternative to assistant-centered
 dependence" restates. A relation from this claim to those is not proposed
 here; it would be the owner's call. The note is the assistant's (Claude,

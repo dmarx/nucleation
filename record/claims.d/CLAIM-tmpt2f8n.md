@@ -63,18 +63,18 @@ order to participate competently in its present development."
 
 ## Where the record stands
 
-Not held. The one record entry on onboarding, CASE-127 (crew resource
-management), is unrelated. DP-005's test, "*would a new human hire need
+Not held. The one record entry on onboarding, [CASE-127](../cases.d/CASE-127.md) (crew resource
+management), is unrelated. [DP-005](../../docs/design-principles.md#dp-5)'s test, "*would a new human hire need
 this?*" and "*Could a new human hire read it?*", is the owner's practical
 form of the same concern. A10 §7 adds that a record raises a
 collaborator's situated competence (competence in this practice) without
-changing its general competence. That bears on QUESTION-533's
+changing its general competence. That bears on [QUESTION-533](../questions.d/QUESTION-533.md)'s
 transactive capacities.
 
 ## Gaps
 
 No criterion says when an organization is adequately onboardable, or how
-the capability would be measured. CLAIM-tmptwlnl's counterfactual test is
+the capability would be measured. [CLAIM-tmptwlnl](CLAIM-tmptwlnl.md)'s counterfactual test is
 the nearest. The illustration in A10 §3 is, in A's caption, a "Conceptual
 illustration of accessible context across sessions, not measured learning
 curves".

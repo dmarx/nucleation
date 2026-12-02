@@ -26,7 +26,7 @@ summary: >-
   Discourse on Care Transfer" (2026-12-02): A2 §1 lists it among the
   care-ethics works (l.38) without saying what it does. Unverified until
   read. It bears on the justificatory-stewardship argument filed from this
-  exchange, on what grounds a duty of care, and on CLAIM-1212 (reliance
+  exchange, on what grounds a duty of care, and on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance
   alone does not make something owed).
 ---
 
@@ -45,5 +45,5 @@ Collins (2015), Palgrave Macmillan.
 Deferred. Unread, it grounds nothing. A2 §1 lists it among the care-ethics
 works (l.38) without saying what it does. It bears on the
 justificatory-stewardship argument filed from this exchange, on what grounds
-a duty of care, and on CLAIM-1212 (reliance alone does not make something
+a duty of care, and on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make something
 owed).

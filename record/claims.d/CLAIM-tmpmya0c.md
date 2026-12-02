@@ -37,8 +37,8 @@ summary: >-
   A12 §4 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "The inverse: making oneself indispensable by
   reproducing one's necessity", on the owner's U7. A generalizes
-  CLAIM-1567 ("cautiously") from regulation to service; the nearer held
-  mechanism is CLAIM-445, a protective regime whose interventions shift
+  [CLAIM-1567](CLAIM-1567.md) ("cautiously") from regulation to service; the nearer held
+  mechanism is [CLAIM-445](CLAIM-445.md), a protective regime whose interventions shift
   the capacities of its constituents in ways that favour its continuation,
   on which this rests. The wording is A's (ChatGPT, at A12 of the exchange
   "Philosophical Discourse on Care Transfer"); adopting it is the owner's
@@ -74,7 +74,7 @@ A adds four orientations, remedial ("Satisfies the present need"),
 generative ("Develops capabilities for addressing future needs"),
 sustaining ("Maintains capabilities through continuing support") and
 extractive ("Captures value from dependence, potentially reproducing it"),
-and says the ethics of making oneself unnecessary (TERM-tmp038mh) "is
+and says the ethics of making oneself unnecessary ([TERM-tmp038mh](../terms.d/TERM-tmp038mh.md)) "is
 principally concerned with distinguishing generative service from
 extractive service, while recognizing the legitimacy of continuing
 sustaining relationships." The orientations are kept in this body, not as
@@ -82,15 +82,15 @@ a term.
 
 ## Where the record stands
 
-- CLAIM-1567 (A's citation) is the regulatory form: an activity relieves a
+- [CLAIM-1567](CLAIM-1567.md) (A's citation) is the regulatory form: an activity relieves a
   state it helps produce. A's generalization to providers is asserted, not
   derived.
-- CLAIM-445 is the nearer premise: a regime becomes self-maintaining when
+- [CLAIM-445](CLAIM-445.md) is the nearer premise: a regime becomes self-maintaining when
   its interventions shift "the capacities of its constituents" in its
   favour, and is a failure "only where the regime has become less
   responsive to evidence that it is no longer needed". This claim is that
   mechanism for a provider, with utilization as the measure that rewards it.
-- CLAIM-603: whether lost capacity is dependence is decided by the supply;
+- [CLAIM-603](CLAIM-603.md): whether lost capacity is dependence is decided by the supply;
   "unnecessarily" here needs that standard.
 
 ## Gaps

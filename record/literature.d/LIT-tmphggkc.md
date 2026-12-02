@@ -31,7 +31,7 @@ summary: >-
   responsibility and the appropriateness of demanding reasons, drawing on the
   philosophy of action, and useful for developing A4's split between
   retrospective and prospective answerability. Unverified until read. It bears
-  on QUESTION-480 and CLAIM-739, and on the justificatory-stewardship argument
+  on [QUESTION-480](../questions.d/QUESTION-480.md) and [CLAIM-739](../claims.d/CLAIM-739.md), and on the justificatory-stewardship argument
   filed from this exchange (a duty, owed to a successor who inherits one's
   interventions and to the beneficiary both serve, to preserve and communicate
   their grounds).
@@ -53,7 +53,7 @@ Deferred. Unread, it grounds nothing. Named in A4 §2, unattributed, as a
 recent paper that revisits the relation between responsibility and the
 appropriateness of demanding reasons, drawing on the philosophy of action,
 and useful for developing A4's split between retrospective and prospective
-answerability. It bears on QUESTION-480 and CLAIM-739, and on the
+answerability. It bears on [QUESTION-480](../questions.d/QUESTION-480.md) and [CLAIM-739](../claims.d/CLAIM-739.md), and on the
 justificatory-stewardship argument filed from this exchange (a duty, owed to
 a successor who inherits one's interventions and to the beneficiary both
 serve, to preserve and communicate their grounds).

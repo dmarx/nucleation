@@ -61,7 +61,7 @@ and schematic supply the first two; the case turns on the missing fourth.
 
 ## What it illustrates
 
-CLAIM-tmp90cjn: the component's success removes the intermittent failure, so
+[CLAIM-tmp90cjn](../claims.d/CLAIM-tmp90cjn.md): the component's success removes the intermittent failure, so
 the artifact the repairer meets shows no sign that the component is needed.
 It is the owner's EMT case (U2, l.274: the nurse asking why a low-risk
 nasal cannula is being given) moved from a handover of care to a handover of

@@ -32,7 +32,7 @@ summary: >-
 
 ## The conjecture (A12 §14)
 
-On the owner's CLAIM-1530 and A's CLAIM-1528: "The producer has
+On the owner's [CLAIM-1530](../claims.d/CLAIM-1530.md) and A's [CLAIM-1528](../claims.d/CLAIM-1528.md): "The producer has
 potentially made their own investigative labor unnecessary without making
 the investigation itself unnecessary." "The scarcity of candidate
 artifacts may decline while the scarcity of competent evaluators
@@ -44,15 +44,15 @@ trust, rather than merely increasing the rate of production."
 
 - **Conceptual**: say what "the burden of establishing justified trust"
   is for a submission (a pull request, a paper): the reviewer's cost to
-  reach a verdict at a stated reliability, which CLAIM-1528's "upstream
+  reach a verdict at a stated reliability, which [CLAIM-1528](../claims.d/CLAIM-1528.md)'s "upstream
   assurance" lowers.
 - **Empirical**: compare, on matched submissions, review cost and the rate
   of accepted defects under generation-only tooling and under tooling that
   produces assurance artifacts with the work (tests that fail before the
   fix, a statement of what was checked, a trace a reviewer can rerun).
-  CLAIM-1530 predicts review cost rises under the first; the conjecture
+  [CLAIM-1530](../claims.d/CLAIM-1530.md) predicts review cost rises under the first; the conjecture
   predicts the second lowers it more than it lowers production cost.
 
-What would move: CLAIM-1530 (whether the burden moves, and whether
-tooling can move it back) and CLAIM-1528 (whether assurance is capital
+What would move: [CLAIM-1530](../claims.d/CLAIM-1530.md) (whether the burden moves, and whether
+tooling can move it back) and [CLAIM-1528](../claims.d/CLAIM-1528.md) (whether assurance is capital
 that tooling can rebuild).

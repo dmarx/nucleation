@@ -34,7 +34,7 @@ summary: >-
   leisure, and would guard the account against treating emancipatory
   automation as automatic; unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange, in its part
-  on automation and labour, and the Luddite objection (QUESTION-551).
+  on automation and labour, and the Luddite objection ([QUESTION-551](../questions.d/QUESTION-551.md)).
 ---
 
 # LIT-tmpzfg48: The Future Is Rosie?: Disempowering Arguments About Automation and What to Do About It
@@ -52,4 +52,4 @@ that examines claims that automation necessarily eliminates undesirable
 jobs, produces better employment or increases leisure, and would guard the
 account against treating emancipatory automation as automatic. It bears on
 the justificatory-stewardship argument filed from this exchange, in its part
-on automation and labour, and the Luddite objection (QUESTION-551).
+on automation and labour, and the Luddite objection ([QUESTION-551](../questions.d/QUESTION-551.md)).

@@ -25,10 +25,10 @@ implementations: []
 summary: >-
   Catarina Dutilh Novaes and Çağlar Dede (2025), Topoi. Named in A7 §XIII,
   unattributed, as developing Longino's critical contextual empiricism (The
-  Fate of Knowledge, LIT-732) by addressing the costs of critical interaction,
+  Fate of Knowledge, [LIT-732](LIT-732.md)) by addressing the costs of critical interaction,
   collective workload and the need for curation and filtering, from which A7
   draws that the obligation is usable justificatory access, not documentary
-  volume. Unverified until read. It bears on CLAIM-1405 (who pays the
+  volume. Unverified until read. It bears on [CLAIM-1405](../claims.d/CLAIM-1405.md) (who pays the
   cognitive load of making something legible is an allocation) and on the
   justificatory-stewardship argument filed from this exchange (a duty, owed to
   a successor who inherits one's interventions and to the beneficiary both
@@ -50,10 +50,10 @@ Catarina Dutilh Novaes and Çağlar Dede (2025), Topoi.
 
 Deferred. Unread, it grounds nothing. Named in A7 §XIII, unattributed, as
 developing Longino's critical contextual empiricism (The Fate of Knowledge,
-LIT-732) by addressing the costs of critical interaction, collective
+[LIT-732](LIT-732.md)) by addressing the costs of critical interaction, collective
 workload and the need for curation and filtering, from which A7 draws that
 the obligation is usable justificatory access, not documentary volume. It
-bears on CLAIM-1405 (who pays the cognitive load of making something legible
+bears on [CLAIM-1405](../claims.d/CLAIM-1405.md) (who pays the cognitive load of making something legible
 is an allocation) and on the justificatory-stewardship argument filed from
 this exchange (a duty, owed to a successor who inherits one's interventions
 and to the beneficiary both serve, to preserve and communicate their

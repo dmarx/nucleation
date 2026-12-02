@@ -22,7 +22,7 @@ summary: >-
   finds in the answerability literature (Smith); restated in A7 §III. A
   marks it "proposed analytical terms here rather than names of
   established philosophical doctrines". It is the forward sense of the
-  answerability TERM-tmpp0chc's taxonomy sets beside stewardship. The
+  answerability [TERM-tmpp0chc](TERM-tmpp0chc.md)'s taxonomy sets beside stewardship. The
   wording is A's (ChatGPT, at A4 of the exchange "Philosophical Discourse
   on Care Transfer"); adopting it is the owner's call.
 ---
@@ -57,17 +57,17 @@ why even when nobody has done anything wrong."
 ## Distinctions
 
 No DISTINCTION is filed. The retrospective side has no entry of its own:
-TERM-126, the record's answerability, is the general relation (owed,
+[TERM-126](TERM-126.md), the record's answerability, is the general relation (owed,
 institutional, effective, maintained) and is not drawn as backward-looking,
 so binding it as the retrospective side would misstate it. The criterion
 and observation are ready for when a retrospective term is filed: the
 criterion is whose responsibility the answer serves; what tells them apart
 is whether the answer is used to choose the asker's next action or to
-appraise the answerer. CLAIM-742's separation of blame from accountability
+appraise the answerer. [CLAIM-742](../claims.d/CLAIM-742.md)'s separation of blame from accountability
 is the nearest held neighbour of the retrospective side.
 
 ## Where the record stands
 
-CLAIM-739 lists five grounds on which an answer is owed; "those tasked
+[CLAIM-739](../claims.d/CLAIM-739.md) lists five grounds on which an answer is owed; "those tasked
 with administering their consequences" (A4 §2) is not among them, and the
-note on CLAIM-739 of 2026-12-02 records it as a candidate sixth.
+note on [CLAIM-739](../claims.d/CLAIM-739.md) of 2026-12-02 records it as a candidate sixth.

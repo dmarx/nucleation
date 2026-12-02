@@ -37,7 +37,7 @@ summary: >-
   control, and reads documentation as either solidarity or managerial
   appropriation; unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange and the
-  exploitation of moral commitment (CLAIM-713), which A12 §7 takes up
+  exploitation of moral commitment ([CLAIM-713](../claims.d/CLAIM-713.md)), which A12 §7 takes up
   next.
 ---
 
@@ -59,4 +59,4 @@ practical knowledge is extracted, formalized and reorganized under
 managerial control, and reads documentation as either solidarity or
 managerial appropriation. It bears on the justificatory-stewardship argument
 filed from this exchange and the exploitation of moral commitment
-(CLAIM-713), which A12 §7 takes up next.
+([CLAIM-713](../claims.d/CLAIM-713.md)), which A12 §7 takes up next.

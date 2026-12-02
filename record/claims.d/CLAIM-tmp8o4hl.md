@@ -57,12 +57,12 @@ decision could conceal important historical facts." Hence "Its concern is
 not the exhaustive preservation of intellectual autobiography. It is the
 truthful preservation of relevant grounds."
 
-## How it sits with CLAIM-250
+## How it sits with [CLAIM-250](CLAIM-250.md)
 
-CLAIM-250 has a developing argument preserve its accountability
+[CLAIM-250](CLAIM-250.md) has a developing argument preserve its accountability
 structure, "what was asserted, why, how it was challenged and what
 justified its revision". A reconstruction told as the original reasoning
-rewrites the "why" at the time of assertion, which is the part CLAIM-250
+rewrites the "why" at the time of assertion, which is the part [CLAIM-250](CLAIM-250.md)
 says to keep. The two answer different parts of one question: what a
 record of a decision must not lose.
 

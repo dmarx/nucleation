@@ -36,11 +36,11 @@ summary: >-
   (ChatGPT, 2026-12-02), extending a distinction A4 drew (l.321-327) into
   a "right to justificatory access", which A marks as its own extension of
   Forst, "not a distinction explicitly drawn by Forst". The link to
-  TERM-124's domination is the assistant's (Claude, in this session). The
+  [TERM-124](../terms.d/TERM-124.md)'s domination is the assistant's (Claude, in this session). The
   wording is A's (ChatGPT, at A7 of the exchange "Philosophical Discourse
   on Care Transfer"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: TERM-124 QUESTION-480 CLAIM-739 — Proposed or Open; the term the claim is stated in, the question it bears on, and a neighbour -->
+<!-- inactive-ok-file: TERM-124 CLAIM-739 — Proposed or Open; the term the claim is stated in, the question it bears on, and a neighbour -->
 
 # CLAIM-tmpeb2tg: Controlling access to inherited reasons can dominate
 
@@ -70,7 +70,7 @@ morally significant."
 ## The step A leaves out
 
 A says "a connection to non-domination" and does not show that controlling
-reasons is domination. Under TERM-124, domination is a capacity "to set or
+reasons is domination. Under [TERM-124](../terms.d/TERM-124.md), domination is a capacity "to set or
 change the terms on which the party can act, exit, contest or
 renegotiate", not answerable to the party. A's third bullet supplies the
 step: where the inheritors can evaluate, contest or revise the procedure
@@ -85,6 +85,6 @@ this session).
   unanswerable control is the condition; the line between it and the
   dependence specialization brings is not drawn, by A or here.
 - It does not say Forst holds this. A marks the second column as its own.
-- CLAIM-739 already counts "consequential dependence" among the grounds on
+- [CLAIM-739](CLAIM-739.md) already counts "consequential dependence" among the grounds on
   which answerability is owed; this claim adds that the dependence can be
   manufactured by the control of reasons.

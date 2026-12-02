@@ -34,7 +34,7 @@ summary: >-
   independently constituted human and technical actors, the relations that
   realize their agency being materially and socially organized; unverified
   until read. It bears on the distinction between work saved and work
-  transferred (CLAIM-760), and the justificatory-stewardship argument
+  transferred ([CLAIM-760](../claims.d/CLAIM-760.md)), and the justificatory-stewardship argument
   filed from this exchange, in its point that achievement is not to be
   credited to the automated artifact alone.
 ---
@@ -53,6 +53,6 @@ Deferred. Unread, it grounds nothing. A12 §13 names it for the challenge to
 treating agency as divided between independently constituted human and
 technical actors, the relations that realize their agency being materially
 and socially organized. It bears on the distinction between work saved and
-work transferred (CLAIM-760), and the justificatory-stewardship argument
+work transferred ([CLAIM-760](../claims.d/CLAIM-760.md)), and the justificatory-stewardship argument
 filed from this exchange, in its point that achievement is not to be
 credited to the automated artifact alone.

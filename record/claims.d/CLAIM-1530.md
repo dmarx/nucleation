@@ -132,7 +132,7 @@ is the assistant's (Claude, in this session).
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §14
 
 A12 §14, on the owner's U7, cites this claim ("your observation", rightly:
-it is the owner's) with CLAIM-1528, and states the displacement in terms
+it is the owner's) with [CLAIM-1528](CLAIM-1528.md), and states the displacement in terms
 of the exchange's duty of justification: "The producer has potentially
 made their own investigative labor unnecessary without making the
 investigation itself unnecessary." Submitting a contribution "often
@@ -145,12 +145,12 @@ automation "must also be evaluated through whether it preserves the
 assurance relationships upon which subsequent collaborators depend."
 
 Bearing: an extension, A's. It ties this claim to justificatory
-stewardship (TERM-tmpp0chc): the producer's assurance is the justification
-owed to the successor, here the reviewer, as in CLAIM-tmpqbucw's handover.
+stewardship ([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)): the producer's assurance is the justification
+owed to the successor, here the reviewer, as in [CLAIM-tmpqbucw](CLAIM-tmpqbucw.md)'s handover.
 A also cites a 2025 CHI study of knowledge workers shifting toward
 verification, and says rightly that "Its evidence is self-reported rather
 than proof of long-term skill decay"; the work is registered separately.
 A's conjecture that the best automation targets "reducing the burden of
-establishing justified trust" is LEAD-tmpa44ce, which advances this claim.
+establishing justified trust" is [LEAD-tmpa44ce](../leads.d/LEAD-tmpa44ce.md), which advances this claim.
 No change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text.

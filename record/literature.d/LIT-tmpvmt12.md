@@ -30,13 +30,13 @@ implementations: []
 summary: >-
   Aaron Perzanowski, The Right to Repair: Reclaiming the Things We Own
   (Cambridge University Press, 2022). A14 §2 names it as Perzanowski's
-  sequel to The End of Ownership (LIT-1297), extending that inquiry to
+  sequel to The End of Ownership ([LIT-1297](LIT-1297.md)), extending that inquiry to
   repair, which it treats as significant for autonomy, learning and
   community as well as economics and the environment; unverified until
   read. It bears on the justificatory-stewardship argument filed from this
   exchange, in its extension to the right to repair, and the claim that
   control of the terms of dependence, not its magnitude, sorts it
-  (CLAIM-690).
+  ([CLAIM-690](../claims.d/CLAIM-690.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-690 — Proposed; an entry this registration bears on -->
@@ -52,9 +52,9 @@ Aaron Perzanowski, The Right to Repair: Reclaiming the Things We Own (Cambridge 
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. A14 §2 names it as Perzanowski's
-sequel to The End of Ownership (LIT-1297), extending that inquiry to repair,
+sequel to The End of Ownership ([LIT-1297](LIT-1297.md)), extending that inquiry to repair,
 which it treats as significant for autonomy, learning and community as well
 as economics and the environment. It bears on the justificatory-stewardship
 argument filed from this exchange, in its extension to the right to repair,
 and the claim that control of the terms of dependence, not its magnitude,
-sorts it (CLAIM-690).
+sorts it ([CLAIM-690](../claims.d/CLAIM-690.md)).

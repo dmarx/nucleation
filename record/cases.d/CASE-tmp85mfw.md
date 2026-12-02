@@ -21,7 +21,7 @@ illustrates:
 summary: >-
   A's case, A5 §2 of the exchange "Philosophical Discourse on Care
   Transfer" (ChatGPT, 2026-12-02), the engineering counterpart of the
-  owner's oxygen case (CASE-tmpoek7v), offered at the owner's U3. A calls
+  owner's oxygen case ([CASE-tmpoek7v](CASE-tmpoek7v.md)), offered at the owner's U3. A calls
   it "structurally identical to the oxygen example". Stipulated, though it
   is a familiar kind of incident. The construction is A's (ChatGPT, at A5
   of the exchange); adopting it is the owner's call.
@@ -40,16 +40,16 @@ regarding it as unnecessary, removes it. The original failure returns."
 
 Held fixed: the first change was sound, and the second engineer acted
 reasonably on what the system showed. What varies from a case of plain
-error is that the first change's success removed the evidence for it (CLAIM-tmp90cjn). "The first engineer has
+error is that the first change's success removed the evidence for it ([CLAIM-tmp90cjn](../claims.d/CLAIM-tmp90cjn.md)). "The first engineer has
 altered not only the technical environment but also the epistemic
 environment of their colleagues."
 
-It is a Chesterton's fence seen from the builder's side: CLAIM-1266 asks
+It is a Chesterton's fence seen from the builder's side: [CLAIM-1266](../claims.d/CLAIM-1266.md) asks
 the remover to find out why the fence is there; this case asks who should
 have made that findable.
 
 ## What it can show
 
 Stipulated: it shows the structure, not how often such removals happen or
-what they cost. CLAIM-tmp39xfz's lead (LEAD-tmphp5nw) would look for real
+what they cost. [CLAIM-tmp39xfz](../claims.d/CLAIM-tmp39xfz.md)'s lead ([LEAD-tmphp5nw](../leads.d/LEAD-tmphp5nw.md)) would look for real
 instances in a change history.

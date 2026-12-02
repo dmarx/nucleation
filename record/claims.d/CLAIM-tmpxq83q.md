@@ -45,7 +45,7 @@ summary: >-
   owner's U7: the "normative connection" A draws over ten record claims,
   and its first candidate entry, "A service provider can owe the reduction
   of its own indispensability", which A calls "probably" the strongest. It
-  rests on the exchange's spine, CLAIM-tmpr75ah, and on the three of A's
+  rests on the exchange's spine, [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md), and on the three of A's
   ten codes that bear its weight. The wording is A's (ChatGPT, at A12 of
   the exchange "Philosophical Discourse on Care Transfer"); adopting it is
   the owner's call.
@@ -75,30 +75,30 @@ currently provided, rather than simply continuing to perform it well."
 A's §19 table names ten codes, five of them Proposed, as "theoretical
 apparatus" the record "already contains". Four premises bear the weight:
 
-- CLAIM-tmpr75ah, the exchange's spine: service responsibility includes
+- [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md), the exchange's spine: service responsibility includes
   keeping the grounds others will need. This claim widens what is kept
   from grounds to capabilities.
-- CLAIM-761 (Active): stored work can replace later work and so expand
+- [CLAIM-761](CLAIM-761.md) (Active): stored work can replace later work and so expand
   what is realizable; this is what makes the transformation possible and
   what "improves the conditions" means.
-- CLAIM-1288 (Proposed): reactive work consumes the capacity to transform;
+- [CLAIM-1288](CLAIM-1288.md) (Proposed): reactive work consumes the capacity to transform;
   it is why the obligation can be defeated by the organization's own
   allocation, and why it is a provider's and an institution's together.
-- CLAIM-673 (Active): an arrangement can erode the capacity to govern it;
-  it is the first constraint, keeping governing capabilities (TERM-180).
+- [CLAIM-673](CLAIM-673.md) (Active): an arrangement can erode the capacity to govern it;
+  it is the first constraint, keeping governing capabilities ([TERM-180](../terms.d/TERM-180.md)).
 
-The second and third constraints are CLAIM-tmpxrinu, which this
+The second and third constraints are [CLAIM-tmpxrinu](CLAIM-tmpxrinu.md), which this
 complements: the provider is among the "affected parties", and an
 institution that captures the transformation owes them. The rest of A's
-ten (CLAIM-760, CLAIM-602, CLAIM-1456, CLAIM-690, CLAIM-713, CLAIM-1528,
-CLAIM-1567) bound or illustrate it without carrying it.
+ten ([CLAIM-760](CLAIM-760.md), [CLAIM-602](CLAIM-602.md), [CLAIM-1456](CLAIM-1456.md), [CLAIM-690](CLAIM-690.md), [CLAIM-713](CLAIM-713.md), [CLAIM-1528](CLAIM-1528.md),
+[CLAIM-1567](CLAIM-1567.md)) bound or illustrate it without carrying it.
 
 ## Gaps
 
 The ground is not stated. That service obligations reach the conditions
 of future service, not only its present performance, is the step from
-CLAIM-tmpr75ah to this claim, and A gives none beyond the separating case
-(CASE-tmpr3enc), which tests it by intuition. "Proportionate cost" and
+[CLAIM-tmpr75ah](CLAIM-tmpr75ah.md) to this claim, and A gives none beyond the separating case
+([CASE-tmpr3enc](../cases.d/CASE-tmpr3enc.md)), which tests it by intuition. "Proportionate cost" and
 "improves" are undefined. A's own scope note: "I have not established that
 the proposed normative principle is original or irreducible to existing
 duties."

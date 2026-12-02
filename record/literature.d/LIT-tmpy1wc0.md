@@ -24,14 +24,14 @@ implementations: []
 summary: >-
   Kittay (2019), Oxford University Press. Named in the exchange
   "Philosophical Discourse on Care Transfer" (2026-12-02): A2 §1 names it
-  among the care ethicists (l.36), beside Love's Labor (held as LIT-2519),
+  among the care ethicists (l.36), beside Love's Labor (held as [LIT-2519](LIT-2519.md)),
   and credits Kittay with the dependency of the caregiver: one who assumes
   responsibility for another's vulnerability becomes dependent on social,
   material and institutional support, so a transfer of care produces new
   dependencies rather than resolving old ones. Unverified until read. It
   bears on the justificatory-stewardship argument filed from this
   exchange, on what a successor inherits beside the charge, and on
-  CLAIM-713 (moral commitment is an exploitable resource), whose implicit
+  [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable resource), whose implicit
   moral subsidy is the carer's dependency seen from the institution's
   side.
 ---
@@ -50,12 +50,12 @@ Kittay (2019), Oxford University Press.
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. A2 §1 names it among the care
-ethicists (l.36), beside Love's Labor (held as LIT-2519), and credits Kittay
+ethicists (l.36), beside Love's Labor (held as [LIT-2519](LIT-2519.md)), and credits Kittay
 with the dependency of the caregiver: one who assumes responsibility for
 another's vulnerability becomes dependent on social, material and
 institutional support, so a transfer of care produces new dependencies
 rather than resolving old ones. It bears on the justificatory-stewardship
 argument filed from this exchange, on what a successor inherits beside the
-charge, and on CLAIM-713 (moral commitment is an exploitable resource),
+charge, and on [CLAIM-713](../claims.d/CLAIM-713.md) (moral commitment is an exploitable resource),
 whose implicit moral subsidy is the carer's dependency seen from the
 institution's side.

@@ -33,20 +33,20 @@ bears_on:
 - QUESTION-tmpt7u77
 summary: >-
   A9 §5 of the exchange "Philosophical Discourse on Care Transfer"
-  (ChatGPT, 2026-12-02), reading CLAIM-1405's allocation of the cost of
+  (ChatGPT, 2026-12-02), reading [CLAIM-1405](CLAIM-1405.md)'s allocation of the cost of
   legibility into the duty to document; with A5 §7 of the same exchange,
   that an organization which expects stewardship owes its conditions. The
   wording is A's (ChatGPT, at A5 and A9 of the exchange "Philosophical
   Discourse on Care Transfer"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1405 CLAIM-1117 CLAIM-179 TERM-123 — Proposed; the allocation this claim rests on, its source, the claim on who pays for capture, and the term for exploitation -->
+<!-- inactive-ok-file: CLAIM-1405 CLAIM-179 TERM-123 — Proposed; the allocation this claim rests on, its source, the claim on who pays for capture, and the term for exploitation -->
 
 # CLAIM-tmpgfqi6: The duty of intelligibility binds the receiver and the institution as well as the producer
 
 ## The claim
 
-CLAIM-1405 holds that the cognitive load of making something legible is
+[CLAIM-1405](CLAIM-1405.md) holds that the cognitive load of making something legible is
 paid by the writer or by the reader, and that an institution steers
 inquiry by where it puts that load. A9 §5 draws the consequence for a
 duty to document: "requiring documentation is itself a way of allocating
@@ -73,22 +73,22 @@ engineer who ignores accessible documentation and unnecessarily demands
 that a colleague reconstruct their reasoning may fail a corresponding
 obligation of epistemic cooperation."
 
-## A tension with CLAIM-179
+## A tension with [CLAIM-179](CLAIM-179.md)
 
-CLAIM-179 holds that when a memoryless agent does the filing, the
+[CLAIM-179](CLAIM-179.md) holds that when a memoryless agent does the filing, the
 disparity design-rationale systems foundered on, capture by one party and
 benefit to another, "does not disappear. It moves. The owner now pays for
 reading and correcting the record, rather than for writing it." That is
 this claim's allocation seen from the record's own practice. On this
 claim's terms, it is not settled by moving the cost to whoever pays less.
 The record's own allocation, the agent writing and the owner reading, is
-then answerable to the reciprocal duty here, and to DP-005's two-sided
+then answerable to the reciprocal duty here, and to [DP-005](../../docs/design-principles.md#dp-5)'s two-sided
 test. The record holds no standard for when such an allocation is just.
 
 ## Gaps
 
 - "Reasonable efforts" on either side is unspecified. No standard is given
-  for when a documentation demand becomes exploitative; TERM-123 makes
+  for when a documentation demand becomes exploitative; [TERM-123](../terms.d/TERM-123.md) makes
   exploitation relative to a declared standard, and none is declared.
-- QUESTION-tmpt7u77 asks how this labour should be divided between
+- [QUESTION-tmpt7u77](../questions.d/QUESTION-tmpt7u77.md) asks how this labour should be divided between
   collaborators with different capacities.

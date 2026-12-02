@@ -31,8 +31,8 @@ complements:
 - CLAIM-1212
 summary: >-
   A9 §6 of the exchange "Philosophical Discourse on Care Transfer"
-  (ChatGPT, 2026-12-02): an "intermediate position" between QUESTION-538's
-  question when reliance grounds what is owed and QUESTION-532's question
+  (ChatGPT, 2026-12-02): an "intermediate position" between [QUESTION-538](../questions.d/QUESTION-538.md)'s
+  question when reliance grounds what is owed and [QUESTION-532](../questions.d/QUESTION-532.md)'s question
   whether control over another's conditions grounds obligations. It
   illustrates with the owner's EMT case (U2). The wording is A's (ChatGPT,
   at A9 of the exchange "Philosophical Discourse on Care Transfer");
@@ -45,8 +45,8 @@ summary: >-
 
 ## The claim
 
-A9 §6, after CLAIM-1212 (reliance alone does not make something owed),
-QUESTION-538 and QUESTION-532:
+A9 §6, after [CLAIM-1212](CLAIM-1212.md) (reliance alone does not make something owed),
+[QUESTION-538](../questions.d/QUESTION-538.md) and [QUESTION-532](../questions.d/QUESTION-532.md):
 
 > Dependence need not generate an obligation independently. It can instead determine what is required to fulfill an obligation that is independently warranted.
 
@@ -67,12 +67,12 @@ content**." A's table assigns roles:
 
 ## Where it sits
 
-- It is consistent with CLAIM-1212 and sharpens it: reliance may make
+- It is consistent with [CLAIM-1212](CLAIM-1212.md) and sharpens it: reliance may make
   nothing owed by itself and still shape what an owed thing requires.
-- It does not answer QUESTION-538 or QUESTION-532. It sidesteps them, as
+- It does not answer [QUESTION-538](../questions.d/QUESTION-538.md) or [QUESTION-532](../questions.d/QUESTION-532.md). It sidesteps them, as
   A says: "This may allow us to make progress without prematurely
-  resolving QUESTION-532's stronger question".
-- It is the premise that lets CLAIM-tmpxduwv avoid resting its duty on B's
+  resolving [QUESTION-532](../questions.d/QUESTION-532.md)'s stronger question".
+- It is the premise that lets [CLAIM-tmpxduwv](CLAIM-tmpxduwv.md) avoid resting its duty on B's
   dependence.
 
 ## Gaps

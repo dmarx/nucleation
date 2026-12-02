@@ -46,9 +46,9 @@ exposing the reasons why a service ought to be discontinued."
 ## Where the reply leaves it
 
 The reply works only if the duty's object is the grounds' openness to
-scrutiny and not the service's continuation. CLAIM-tmpr75ah, as A7 words it
+scrutiny and not the service's continuation. [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md), as A7 words it
 at l.839, grounds the duty in what other providers need "to discharge
 their responsibilities toward the beneficiaries", which is continuation.
 Accepting the reply therefore revises the thesis toward the
-preservation of scrutiny that CLAIM-tmp6kbdt states; that revision waits
+preservation of scrutiny that [CLAIM-tmp6kbdt](CLAIM-tmp6kbdt.md) states; that revision waits
 on the owner.

@@ -38,7 +38,7 @@ summary: >-
   distributed sociotechnical capability; unverified until read. It bears
   on the justificatory-stewardship argument filed from this exchange, in
   its extension to the right to repair, and the claim that what is to be
-  conserved is capabilities, not current performers (CLAIM-1198).
+  conserved is capabilities, not current performers ([CLAIM-1198](../claims.d/CLAIM-1198.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1198 — Proposed; an entry this registration bears on -->
@@ -59,4 +59,4 @@ architecture, economic arrangements and social capabilities together; A14
 §14 lists it for repair as a distributed sociotechnical capability. It bears
 on the justificatory-stewardship argument filed from this exchange, in its
 extension to the right to repair, and the claim that what is to be conserved
-is capabilities, not current performers (CLAIM-1198).
+is capabilities, not current performers ([CLAIM-1198](../claims.d/CLAIM-1198.md)).

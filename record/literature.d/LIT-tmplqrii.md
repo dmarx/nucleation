@@ -34,7 +34,7 @@ summary: >-
   reduce household labour reorganize it rather than eliminate it, through
   changes in standards, expectations and who does which task; unverified
   until read. It bears on the distinction between work saved, work
-  transferred and capability expanded (CLAIM-760), and the
+  transferred and capability expanded ([CLAIM-760](../claims.d/CLAIM-760.md)), and the
   justificatory-stewardship argument filed from this exchange.
 ---
 
@@ -52,5 +52,5 @@ Deferred. Unread, it grounds nothing. A12 §13 names it for the finding that
 technologies meant to reduce household labour reorganize it rather than
 eliminate it, through changes in standards, expectations and who does which
 task. It bears on the distinction between work saved, work transferred and
-capability expanded (CLAIM-760), and the justificatory-stewardship argument
+capability expanded ([CLAIM-760](../claims.d/CLAIM-760.md)), and the justificatory-stewardship argument
 filed from this exchange.

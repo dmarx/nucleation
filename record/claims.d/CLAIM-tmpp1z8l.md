@@ -38,7 +38,7 @@ summary: >-
   The connection is the owner's, at U6 of the exchange "Philosophical
   Discourse on Care Transfer" (ChatGPT, 2026-12-02), and the phrase
   "perpetual newcomer" is the owner's; A10 §1 develops it, with
-  CLAIM-177's failures as the evidence. The wording of the claim is A's
+  [CLAIM-177](CLAIM-177.md)'s failures as the evidence. The wording of the claim is A's
   (ChatGPT, at A10 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
 ---
@@ -56,11 +56,11 @@ onto the record:
 > it also connects with nucleation's account of how to effectively collaborate with a collaborator who is a perpetual newcomer (e.g. an LLM agent)
 
 A10 §1 takes it as the limiting case of the service triad
-(CLAIM-tmpxduwv): "**The perpetual newcomer is a limiting case of the
+([CLAIM-tmpxduwv](CLAIM-tmpxduwv.md)): "**The perpetual newcomer is a limiting case of the
 distributed service relationship we have been examining.** It makes
 explicit a dependence that ordinarily remains partially concealed by the
 accumulated experience, personal relationships, and tacit knowledge of
-established collaborators." The evidence is CLAIM-177: with memoryless
+established collaborators." The evidence is [CLAIM-177](CLAIM-177.md): with memoryless
 collaborators the record's argument repeatedly lost identity, concepts
 redefined, objections and readings returning as new, the thesis changing
 unargued. "Both agents", the engineer meeting an undocumented workaround
@@ -74,18 +74,18 @@ perpetual newcomer, it can become apparent in every session."
 ## Where the record stands
 
 The record holds no account under the owner's name for it. What it holds
-is scattered: CLAIM-177 (the failures), CLAIM-182 (addressability, not
-storage, stops re-derivation), QUESTION-037 (what a project memory
-contributes; Luria was built against the rediscovery tax), CLAIM-179 (who
-pays for capture), and DP-005 (no private brains, with its two-sided test
+is scattered: [CLAIM-177](CLAIM-177.md) (the failures), [CLAIM-182](CLAIM-182.md) (addressability, not
+storage, stops re-derivation), [QUESTION-037](../questions.d/QUESTION-037.md) (what a project memory
+contributes; Luria was built against the rediscovery tax), [CLAIM-179](CLAIM-179.md) (who
+pays for capture), and [DP-005](../../docs/design-principles.md#dp-5) (no private brains, with its two-sided test
 for a new human hire). This claim joins them to the exchange's duty.
 
 ## Gaps
 
-- CLAIM-177 notes that the owner also reintroduced a rejected analogy
-  (ARG-004). Its failures are of the collaboration, not only of the
+- [CLAIM-177](CLAIM-177.md) notes that the owner also reintroduced a rejected analogy
+  ([ARG-004](../arguments.d/ARG-004.md)). Its failures are of the collaboration, not only of the
   newcomer. "Limiting case" fits that reading too: the condition is the
   relation's, made acute.
-- That latent dependence "becomes observable" is asserted. CLAIM-177 is
+- That latent dependence "becomes observable" is asserted. [CLAIM-177](CLAIM-177.md) is
   two exchanges, "a pattern, not a measurement". Organizations of human
   members are not observed here at all.

@@ -53,11 +53,11 @@ rather than the permanence of particular professional conclusions."
 
 ## What it rests on
 
-CLAIM-464 (Active) is the descriptive fact the norm needs: "An
+[CLAIM-464](CLAIM-464.md) (Active) is the descriptive fact the norm needs: "An
 intervention can change what it would take to correct it", making a
 corrective outcome "costlier or unreachable while the standards that
 govern that outcome stay the same." The duty here is not to do that
-needlessly to those who will have to judge the intervention. CLAIM-464 is
+needlessly to those who will have to judge the intervention. [CLAIM-464](CLAIM-464.md) is
 about control, access, resources and enforcement; this claim adds the
 epistemic route, removing what successors would need to evaluate the
 decision.

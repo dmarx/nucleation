@@ -41,9 +41,9 @@ summary: >-
   (ChatGPT, 2026-12-02), "Lisanne Bainbridge: the ironies of automation",
   on the owner's U7, and A's candidate "Automation can transfer execution
   without transferring judgment" (A12 §20). A says the record "already
-  registers" Bainbridge's paper, LIT-2225; it is Unfetched, never read
+  registers" Bainbridge's paper, [LIT-2225](../literature.d/LIT-2225.md); it is Unfetched, never read
   here, and the ironies reach the record through Ahn's secondary reading,
-  THEORY-1551, which this grounds on. The wording is A's (ChatGPT, at A12
+  [THEORY-1551](../theory.d/THEORY-1551.md), which this grounds on. The wording is A's (ChatGPT, at A12
   of the exchange "Philosophical Discourse on Care Transfer"); adopting it
   is the owner's call.
 ---
@@ -79,14 +79,14 @@ genesis and rationale."
 
 ## Premises
 
-- CLAIM-558 (Active): a capability that operation seldom calls on is kept
+- [CLAIM-558](CLAIM-558.md) (Active): a capability that operation seldom calls on is kept
   by practice outside operation, not by operation. Once routine operation
   is automated, operation calls on the operator's judgment only at
   failures, so the capability decays unless practised.
-- THEORY-1551 (Proposed): automation "takes the routine work and leaves the
+- [THEORY-1551](../theory.d/THEORY-1551.md) (Proposed): automation "takes the routine work and leaves the
   operator the atypical cases, recalls the operator at its failure, when
-  the system is least predictable". It is a reading of LIT-2222, not of
-  Bainbridge's own text: LIT-2225 is Unfetched, and SYNTHESIS-010 notes
+  the system is least predictable". It is a reading of [LIT-2222](../literature.d/LIT-2222.md), not of
+  Bainbridge's own text: [LIT-2225](../literature.d/LIT-2225.md) is Unfetched, and [SYNTHESIS-010](../syntheses.d/SYNTHESIS-010.md) notes
   that "Bainbridge's own text ... was not reached".
 
 ## What it adds, and its gap
@@ -96,4 +96,4 @@ transfer framing: what an agent hands on in automating is two things,
 execution and judgment, and the first can go without the second. The step
 from an operator's skill to "transferred judgment", the rationale of
 A12 §10 that a successor would need, is A's and is not derived; it is
-where justificatory stewardship (TERM-tmpp0chc) meets the ironies.
+where justificatory stewardship ([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)) meets the ironies.

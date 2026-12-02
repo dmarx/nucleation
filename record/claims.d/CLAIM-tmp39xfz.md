@@ -29,10 +29,10 @@ complements:
 - CLAIM-tmp90cjn
 summary: >-
   A's, A5 §8 of the exchange "Philosophical Discourse on Care Transfer"
-  (ChatGPT, 2026-12-02), bounding the proportionality of CLAIM-tmpr75ah's
+  (ChatGPT, 2026-12-02), bounding the proportionality of [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md)'s
   duty. A asserts it from one example; it is filed empirical because it is
   a claim about how two measurable quantities co-vary, and it is untested.
-  LEAD-tmphp5nw would test it. The wording is A's (ChatGPT, at A5 of the
+  [LEAD-tmphp5nw](../leads.d/LEAD-tmphp5nw.md) would test it. The wording is A's (ChatGPT, at A5 of the
   exchange "Philosophical Discourse on Care Transfer"); adopting it is the
   owner's call.
 ---
@@ -51,8 +51,8 @@ necessarily correlated.** A one-line configuration change may warrant more
 explanation than an entire new component. The relevant measure is not the
 magnitude of the action but the epistemic dependence it creates."
 
-CASE-tmp85mfw is the kind of change it has in mind: a small delay whose
-warrant its success hid (CLAIM-tmp90cjn).
+[CASE-tmp85mfw](../cases.d/CASE-tmp85mfw.md) is the kind of change it has in mind: a small delay whose
+warrant its success hid ([CLAIM-tmp90cjn](CLAIM-tmp90cjn.md)).
 
 ## What it does not say
 
@@ -60,4 +60,4 @@ A writes "not necessarily correlated", a possibility; the statement is the
 stronger empirical form, that in practice they are not correlated, since
 only that form is testable and makes size a poor guide to what to
 document. If the owner prefers the modal form, it is interpretive and
-follows from CLAIM-tmp90cjn without a study.
+follows from [CLAIM-tmp90cjn](CLAIM-tmp90cjn.md) without a study.

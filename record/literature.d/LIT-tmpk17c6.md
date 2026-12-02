@@ -34,8 +34,8 @@ summary: >-
   the distinction between care that sustains another's agency and care
   that makes another governable. Unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange, on
-  CLAIM-690 (control of terms sorts dependence, not magnitude) and on
-  CLAIM-682 (the three-condition test for dominating dependence).
+  [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not magnitude) and on
+  [CLAIM-682](../claims.d/CLAIM-682.md) (the three-condition test for dominating dependence).
 ---
 
 <!-- inactive-ok-file: CLAIM-690 — Proposed; an entry this registration bears on -->
@@ -55,6 +55,6 @@ Deferred. Unread, it grounds nothing. A2 §5 (l.142) offers it as an entry
 into the meeting of care ethics, racial capitalism, colonialism and
 abolition, and closes on the distinction between care that sustains
 another's agency and care that makes another governable. It bears on the
-justificatory-stewardship argument filed from this exchange, on CLAIM-690
-(control of terms sorts dependence, not magnitude) and on CLAIM-682 (the
+justificatory-stewardship argument filed from this exchange, on [CLAIM-690](../claims.d/CLAIM-690.md)
+(control of terms sorts dependence, not magnitude) and on [CLAIM-682](../claims.d/CLAIM-682.md) (the
 three-condition test for dominating dependence).

@@ -29,7 +29,7 @@ summary: >-
   epistemic responsibilities arise from what others are entitled to expect of
   us as participants in legitimate social practices, so one can decide
   responsibly and still be epistemically irresponsible toward a colleague.
-  Unverified until read. It bears on CLAIM-1212 (reliance alone does not make
+  Unverified until read. It bears on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make
   something owed), since an entitlement to expect is the step between reliance
   and a duty, and on the justificatory-stewardship argument filed from this
   exchange (a duty, owed to a successor who inherits one's interventions and
@@ -54,7 +54,7 @@ Entitlements to Expect and Social Epistemic Responsibility": substantive
 epistemic responsibilities arise from what others are entitled to expect of
 us as participants in legitimate social practices, so one can decide
 responsibly and still be epistemically irresponsible toward a colleague. It
-bears on CLAIM-1212 (reliance alone does not make something owed), since an
+bears on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make something owed), since an
 entitlement to expect is the step between reliance and a duty, and on the
 justificatory-stewardship argument filed from this exchange (a duty, owed to
 a successor who inherits one's interventions and to the beneficiary both

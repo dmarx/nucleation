@@ -24,7 +24,7 @@ summary: >-
   "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), "the
   central philosophical challenge", restated as "the reduction objection"
   in A7 §XV. A's reply concedes the reduction may hold and moves the
-  contribution to structure; the three variants of CASE-tmpoek7v are the
+  contribution to structure; the three variants of [CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md) are the
   test A proposes and does not run. The wording is A's (ChatGPT, at A4 of
   the exchange "Philosophical Discourse on Care Transfer"); adopting it is
   the owner's call.
@@ -59,13 +59,13 @@ identifying a distinctive structure through which those commitments
 operate in distributed professional practices."
 
 The reply grants the objection's conclusion and defends a weaker thesis
-than CLAIM-tmpr75ah's: not a duty of its own, but a structure. If the
+than [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md)'s: not a duty of its own, but a structure. If the
 reply stands, the counter is conceded on irreducibility and the thesis
 survives as an account of where familiar duties bite.
 
 ## The test
 
-The three variants in CASE-tmpoek7v are A's test: the nurse reconstructs
+The three variants in [CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md) are A's test: the nurse reconstructs
 the reasons and no harm follows; the facts are given without the
 rationale; a persuasive rationale hides uncertainty. If the EMT fails in
 each, harm prevention, information transfer and honesty-as-persuasion do

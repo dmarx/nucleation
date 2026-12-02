@@ -43,7 +43,7 @@ summary: >-
   the failure it explains, "risk of inadvertently discontinuing a
   justified intervention"; the mechanism is A's. A7 §IV names the
   dependence it creates "action-generated epistemic dependence". It is the
-  converse of CLAIM-1266's premise that an inherited arrangement's
+  converse of [CLAIM-1266](CLAIM-1266.md)'s premise that an inherited arrangement's
   dependencies are only partly legible. The wording is A's (ChatGPT, at A5
   of the exchange "Philosophical Discourse on Care Transfer"); adopting it
   is the owner's call.
@@ -54,7 +54,7 @@ summary: >-
 
 ## The claim
 
-A4 §1, on the owner's EMT case (CASE-tmpoek7v): "The intervention has
+A4 §1, on the owner's EMT case ([CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md)): "The intervention has
 potentially obscured the very evidence that originally warranted it. The
 nurse encounters a clinical state partly produced by the EMT's actions,
 rather than the clinical state to which those actions were a response.
@@ -62,7 +62,7 @@ There is a sense in which the intervention creates an **epistemic
 externality**: it changes what subsequent agents can directly know about
 the situation."
 
-A5 §2 carries it to engineering (CASE-tmp85mfw): "This is structurally
+A5 §2 carries it to engineering ([CASE-tmp85mfw](../cases.d/CASE-tmp85mfw.md)): "This is structurally
 identical to the oxygen example. **The successful intervention suppresses
 the evidence of its own necessity.** The system as encountered by the
 second engineer does not transparently disclose the conditions that
@@ -83,16 +83,16 @@ becomes necessary."
 
 ## Where the record stands
 
-- CLAIM-518 holds that normative judgments can depend on histories that
+- [CLAIM-518](CLAIM-518.md) holds that normative judgments can depend on histories that
   present states do not show. This claim names one way that happens: the
   intervention itself is what makes the present state silent.
-- CLAIM-702 holds that compensating effort which prevents failures leaves
+- [CLAIM-702](CLAIM-702.md) holds that compensating effort which prevents failures leaves
   little trace while its lapse is visible. The same invisibility of
   prevention, there splitting credit from blame, here hiding a warrant.
-- CLAIM-464 holds that an intervention can raise the cost of its own
+- [CLAIM-464](CLAIM-464.md) holds that an intervention can raise the cost of its own
   correction. This one can raise the cost of seeing that it is needed, the
   reverse error: its wrongful removal.
-- CLAIM-1266 grants, with Chesterton's fence, that an inherited
+- [CLAIM-1266](CLAIM-1266.md) grants, with Chesterton's fence, that an inherited
   arrangement's dependencies are only partly legible, and puts the burden
   on whoever would remove it. This claim is the converse: it explains why
   the fence's reasons are illegible, and puts a burden on whoever put it
@@ -102,4 +102,4 @@ becomes necessary."
 
 Not every intervention conceals its warrant; one whose evidence persists
 or is cheap to regather does not. It does not say the concealment is a
-wrong; the duty it grounds is CLAIM-tmpr75ah's.
+wrong; the duty it grounds is [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md)'s.

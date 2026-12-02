@@ -30,7 +30,7 @@ summary: >-
   care: an existing relationship's history can be a good that a transfer
   to a more competent caregiver loses. Unverified until read. It bears on
   the justificatory-stewardship argument filed from this exchange and on
-  CLAIM-1198 (conserve capabilities, not current performers), which
+  [CLAIM-1198](../claims.d/CLAIM-1198.md) (conserve capabilities, not current performers), which
   non-fungibility qualifies.
 ---
 
@@ -51,5 +51,5 @@ account of the distinctive goods constituted by familial relationships, from
 which A2 draws the non-fungibility of care: an existing relationship's
 history can be a good that a transfer to a more competent caregiver loses.
 It bears on the justificatory-stewardship argument filed from this exchange
-and on CLAIM-1198 (conserve capabilities, not current performers), which
+and on [CLAIM-1198](../claims.d/CLAIM-1198.md) (conserve capabilities, not current performers), which
 non-fungibility qualifies.

@@ -33,7 +33,7 @@ summary: >-
   visible as work and which disappear from institutional attention; A12
   §21 lists it for the redistribution and invisibility of work; unverified
   until read. It bears on the distinction between work saved and work
-  transferred (CLAIM-760), and the justificatory-stewardship argument
+  transferred ([CLAIM-760](../claims.d/CLAIM-760.md)), and the justificatory-stewardship argument
   filed from this exchange.
 ---
 
@@ -51,5 +51,5 @@ Deferred. Unread, it grounds nothing. A12 §13 names it for how the
 organization and representation of work determine which activities are
 visible as work and which disappear from institutional attention; A12 §21
 lists it for the redistribution and invisibility of work. It bears on the
-distinction between work saved and work transferred (CLAIM-760), and the
+distinction between work saved and work transferred ([CLAIM-760](../claims.d/CLAIM-760.md)), and the
 justificatory-stewardship argument filed from this exchange.

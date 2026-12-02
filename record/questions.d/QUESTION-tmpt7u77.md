@@ -14,7 +14,7 @@ summary: >-
   A10 §13 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02) proposes it: "When is accommodation owed across
   heterogeneous collaborators?". It builds on the owner's reciprocity in
-  DP-005 and ADR-156: the human externalizes for the agent, and the
+  [DP-005](../../docs/design-principles.md#dp-5) and [ADR-156](../decisions.d/ADR-156.md): the human externalizes for the agent, and the
   agent's outputs presume a human audience. The question's wording is the
   assistant's (Claude, in this session), from A's; adopting it is the
   owner's call.
@@ -26,10 +26,10 @@ summary: >-
 
 ## Why it is a question
 
-The owner widened DP-005 on 2026-11-29 to run both ways: "no private
+The owner widened [DP-005](../../docs/design-principles.md#dp-5) on 2026-11-29 to run both ways: "no private
 brains doesn't just mean the human needs to accommodate their thinking to
 be external and public. the llm also needs to keep in mind that its
-outputs should presume a human audience". ADR-156 applied it as executive
+outputs should presume a human audience". [ADR-156](../decisions.d/ADR-156.md) applied it as executive
 summaries, kept beside the syntheses the agent finds useful. That
 reciprocity is the owner's.
 
@@ -48,8 +48,8 @@ across heterogeneous collaborators?", one that "Investigates the
 justifiable distribution of interpretive labor between participants with
 different epistemic capacities."
 
-The record holds the practice (DP-005, ADR-156) and a two-way duty in the
-abstract (CLAIM-tmpgfqi6). It holds no account of when accommodation is
+The record holds the practice ([DP-005](../../docs/design-principles.md#dp-5), [ADR-156](../decisions.d/ADR-156.md)) and a two-way duty in the
+abstract ([CLAIM-tmpgfqi6](../claims.d/CLAIM-tmpgfqi6.md)). It holds no account of when accommodation is
 owed rather than generous, or how much each side carries. A's table of
 human and LLM differences is, in its own words, "tendencies rather than
 essential properties".
@@ -59,8 +59,8 @@ essential properties".
 - A condition under which one collaborator owes another a representation
   fitted to the other's capacities, with cases on both sides.
 - A rule for dividing the labour, cost by cost (writing, reading,
-  correcting) in the sense of CLAIM-1405 and CLAIM-179, that says when an
+  correcting) in the sense of [CLAIM-1405](../claims.d/CLAIM-1405.md) and [CLAIM-179](../claims.d/CLAIM-179.md), that says when an
   allocation is unjust and not just cheap.
 - Or a dissolution: an argument that accommodation is owed only when a
-  beneficiary-mediated duty (CLAIM-tmpxduwv) requires it, so that the
+  beneficiary-mediated duty ([CLAIM-tmpxduwv](../claims.d/CLAIM-tmpxduwv.md)) requires it, so that the
   question reduces to that claim's.

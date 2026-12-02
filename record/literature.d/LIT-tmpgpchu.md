@@ -33,8 +33,8 @@ summary: >-
   for morality as a socially embodied practice through which
   responsibilities are distributed, understood and negotiated. Unverified
   until read. It bears on the justificatory-stewardship argument filed
-  from this exchange, on QUESTION-480 (when answerability is owed) and on
-  CLAIM-739 (answerability is directed and role-specific).
+  from this exchange, on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is owed) and on
+  [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is directed and role-specific).
 ---
 
 <!-- inactive-ok-file: CLAIM-739 — Proposed; an entry this registration bears on -->
@@ -54,6 +54,6 @@ companion, treating the distribution of responsibilities as part of the
 social practice through which moral life is constituted; A7 (l.1247) uses it
 for morality as a socially embodied practice through which responsibilities
 are distributed, understood and negotiated. It bears on the
-justificatory-stewardship argument filed from this exchange, on QUESTION-480
-(when answerability is owed) and on CLAIM-739 (answerability is directed and
+justificatory-stewardship argument filed from this exchange, on [QUESTION-480](../questions.d/QUESTION-480.md)
+(when answerability is owed) and on [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is directed and
 role-specific).

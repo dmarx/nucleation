@@ -63,12 +63,12 @@ maintainable?"
 
 ## How it sits with its neighbours
 
-CLAIM-707 has blame fall where failure becomes visible, away from those
+[CLAIM-707](CLAIM-707.md) has blame fall where failure becomes visible, away from those
 who control the conditions; an unannounced duty is one way such a
 placement happens, since whoever inherits the workaround is where its
-failure shows. CLAIM-713 has an institution run on what conscientious
+failure shows. [CLAIM-713](CLAIM-713.md) has an institution run on what conscientious
 members supply without being paid; the engineer who repairs others'
-omissions is A's instance. CLAIM-702's hidden compensation is the same
+omissions is A's instance. [CLAIM-702](CLAIM-702.md)'s hidden compensation is the same
 invisibility seen from the side of credit.
 
 ## What it does not say

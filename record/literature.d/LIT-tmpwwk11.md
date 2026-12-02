@@ -29,8 +29,8 @@ summary: >-
   understanding its grounds well enough to reason about related cases, and A7
   carries the distinction from moral to professional judgment, where a
   successor who inherits only a conclusion cannot revise it. Unverified until
-  read. It bears on CLAIM-294 (current belief is not sufficient for updating)
-  and CLAIM-250, and on the justificatory-stewardship argument filed from this
+  read. It bears on [CLAIM-294](../claims.d/CLAIM-294.md) (current belief is not sufficient for updating)
+  and [CLAIM-250](../claims.d/CLAIM-250.md), and on the justificatory-stewardship argument filed from this
   exchange (a duty, owed to a successor who inherits one's interventions and
   to the beneficiary both serve, to preserve and communicate their grounds).
 ---
@@ -52,7 +52,7 @@ DOI) and A7 §VI: knowing that a judgment is correct differs from
 understanding its grounds well enough to reason about related cases, and A7
 carries the distinction from moral to professional judgment, where a
 successor who inherits only a conclusion cannot revise it. It bears on
-CLAIM-294 (current belief is not sufficient for updating) and CLAIM-250, and
+[CLAIM-294](../claims.d/CLAIM-294.md) (current belief is not sufficient for updating) and [CLAIM-250](../claims.d/CLAIM-250.md), and
 on the justificatory-stewardship argument filed from this exchange (a duty,
 owed to a successor who inherits one's interventions and to the beneficiary
 both serve, to preserve and communicate their grounds).

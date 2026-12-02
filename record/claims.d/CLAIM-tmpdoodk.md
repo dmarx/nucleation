@@ -34,12 +34,12 @@ grounds:
 summary: >-
   A14 §2 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), after Perzanowski and Schultz's The End of
-  Ownership (LIT-1297, read as NOTE-1026): "the transfer of a product and the
+  Ownership ([LIT-1297](../literature.d/LIT-1297.md), read as [NOTE-1026](../notes.d/NOTE-1026.md)): "the transfer of a product and the
   transfer of authority over its continued existence are distinct
   achievements", and "That residual governance requires its own
   justification." The record held the separability of ownership from
-  operation (CLAIM-678) and of decision authority from authority over
-  challenge (CLAIM-727), not this transfer case. The wording is A's
+  operation ([CLAIM-678](CLAIM-678.md)) and of decision authority from authority over
+  challenge ([CLAIM-727](CLAIM-727.md)), not this transfer case. The wording is A's
   (ChatGPT, at A14 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
 ---
@@ -48,7 +48,7 @@ summary: >-
 
 ## The claim
 
-A14 §2 (exchange l.4066-4112), on The End of Ownership (LIT-1297): licensing,
+A14 §2 (exchange l.4066-4112), on The End of Ownership ([LIT-1297](../literature.d/LIT-1297.md)): licensing,
 digital rights management and similar arrangements "can transform apparent
 ownership into conditional access". A: "A purchaser might possess an
 artifact without possessing effective authority over the conditions of its
@@ -69,11 +69,11 @@ not entail a corresponding transfer of practical control." Then:
 
 ## How it rests
 
-- CLAIM-678 (Active): power over a technological arrangement has
+- [CLAIM-678](CLAIM-678.md) (Active): power over a technological arrangement has
   operational, economic and epistemic dimensions that "can be held and
   distributed separately". Ownership passing to the buyer is the economic
   dimension moving while the operational and epistemic ones stay.
-- CLAIM-727 (Active): authority over a decision does not confer authority
+- [CLAIM-727](CLAIM-727.md) (Active): authority over a decision does not confer authority
   over the conditions under which it may be challenged. A asserts the last
   sentence ("requires its own justification") without arguing it; it
   follows by the same pattern: the producer's justified authority over the

@@ -92,7 +92,6 @@ summary: >-
 <!-- inactive-ok-file: LIT-2246 — Deferred; Young, cited by A12 as registered and unread -->
 <!-- inactive-ok-file: LIT-2523 LIT-2538 — Deferred; filed from the same exchange, unread -->
 <!-- inactive-ok-file: THEORY-1853 — filed from the readings of 2026-11-13, Proposed; Marcuse, read in full -->
-<!-- inactive-ok-file: CLAIM-624 — Proposed; cited in the note of 2026-12-02 -->
 
 # QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them?
 
@@ -438,7 +437,7 @@ whole can owe, or which roles that maintain, control or benefit from the
 arrangement bear what it owes, which is what this question asks. The
 second form of the gap is the sharper one for the question: the reasons
 are all kept by their authors, and what no one keeps is their relations,
-a good that only exists at the level of the whole. CLAIM-624's
+a good that only exists at the level of the whole. [CLAIM-624](../claims.d/CLAIM-624.md)'s
 second-order duty to keep violations knowable is the nearest held answer
 of the same shape. The wording quoted is A's (ChatGPT, at A7); the
 mapping is the assistant's (Claude, in this session). No status change.

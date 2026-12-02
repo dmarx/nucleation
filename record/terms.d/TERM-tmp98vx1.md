@@ -24,7 +24,7 @@ summary: >-
   (ChatGPT, 2026-12-02), "The deeper thesis: an ethics of relinquishing
   necessity", on the owner's U7; A15 opens with it as its title and §XVI
   restates it after the owner's U9. A's reformulation of its own "making
-  oneself unnecessary" (TERM-tmp038mh). The wording is A's (ChatGPT, at
+  oneself unnecessary" ([TERM-tmp038mh](TERM-tmp038mh.md)). The wording is A's (ChatGPT, at
   A12 of the exchange "Philosophical Discourse on Care Transfer");
   adopting it is the owner's call.
 ---
@@ -59,7 +59,7 @@ relationships."
 
 ## Use
 
-The thesis stated in it is CLAIM-tmpisu7w. Neighbours: TERM-tmp038mh,
+The thesis stated in it is [CLAIM-tmpisu7w](../claims.d/CLAIM-tmpisu7w.md). Neighbours: [TERM-tmp038mh](TERM-tmp038mh.md),
 which it reformulates and keeps beside it (`complements`), and the record's
-governed ending of a purpose (CLAIM-1425), which concerns an institution
+governed ending of a purpose ([CLAIM-1425](../claims.d/CLAIM-1425.md)), which concerns an institution
 relinquishing a purpose, not a dependence.

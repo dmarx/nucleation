@@ -50,7 +50,7 @@ Look for the comparison in two places:
 ## What it would change
 
 A concentration on self-concealing interventions would corroborate
-CLAIM-tmp90cjn and the proportionality clause of CLAIM-tmpr75ah (the duty
+[CLAIM-tmp90cjn](../claims.d/CLAIM-tmp90cjn.md) and the proportionality clause of [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md) (the duty
 scales with how far the intervention hides its warrant, not with its
 risk). No difference, at adequate power, would leave the moral claim
 standing but take away its empirical point: the duty would be no more

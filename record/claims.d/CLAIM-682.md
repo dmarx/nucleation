@@ -100,7 +100,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1861 CLAIM-603 CLAIM-690 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: THEORY-1839 THEORY-1863 THEORY-1859 THEORY-1848 THEORY-1856 — filed from the stand-ins of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: ARG-109 THEORY-1837 THEORY-1842 THEORY-1843 THEORY-1849 THEORY-1851 THEORY-1854 THEORY-1862 THEORY-1853 THEORY-1861 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-109 THEORY-1837 THEORY-1842 THEORY-1843 THEORY-1849 THEORY-1851 THEORY-1854 THEORY-1862 THEORY-1853 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1928 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; the duty of answerability A23 tied accountability to, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-545 CLAIM-428 CLAIM-669 CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
@@ -265,7 +265,7 @@ which the conditions come to hold, filed with the owner's U27 in
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §9
 
 A12 §9, on the owner's U7, reads Illich's radical monopoly (held through
-THEORY-1861) and cites CLAIM-603 and CLAIM-690, not this claim. Its point:
+[THEORY-1861](../theory.d/THEORY-1861.md)) and cites [CLAIM-603](CLAIM-603.md) and [CLAIM-690](CLAIM-690.md), not this claim. Its point:
 automation "can eliminate one dependency by establishing another".
 "Personal dependence may be replaced by infrastructural dependence.
 Whether this expands autonomy depends partly on the governance of the
@@ -274,7 +274,7 @@ dependence into an arrangement that is more opaque, less contestable, or
 more vulnerable to arbitrary control."
 
 Bearing: a route by which this claim's three conditions can come to hold,
-A's. Making oneself unnecessary to a user (TERM-tmp038mh) can move the
+A's. Making oneself unnecessary to a user ([TERM-tmp038mh](../terms.d/TERM-tmp038mh.md)) can move the
 user's participation onto an infrastructure whose controllers hold
 discretion; the condition A draws is this claim's third condition (means
 of protection, challenge or withdrawal) kept through the move. A's

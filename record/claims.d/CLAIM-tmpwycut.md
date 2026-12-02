@@ -77,19 +77,19 @@ been designed, documented, or provisioned in a manner that makes independent
 maintenance practically impossible." And: "**The absence of an explicit
 prohibition does not establish the presence of an effective right.**"
 
-The claim rests on CLAIM-tmpr75ah (service responsibility includes keeping
-the grounds others will need) and on CLAIM-tmpxduwv (a duty to a common
+The claim rests on [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md) (service responsibility includes keeping
+the grounds others will need) and on [CLAIM-tmpxduwv](CLAIM-tmpxduwv.md) (a duty to a common
 beneficiary can ground a duty to a co-provider), which carry the EMT case.
 
 ## The gap: the triad and the dyad
 
 The EMT case has three parties: the EMT and the nurse both owe care to the
 patient, and the EMT's duty to the patient is what makes the reasons owed to
-the nurse (the owner's U2, l.274; CLAIM-tmpqbucw). A sale has two: the
+the nurse (the owner's U2, l.274; [CLAIM-tmpqbucw](CLAIM-tmpqbucw.md)). A sale has two: the
 manufacturer and the owner. The analogy carries over cleanly only where a
 third party maintains the artifact for its owner, an independent repairer,
 so that the manufacturer's antecedent duty to the owner passes, through
-CLAIM-tmpxduwv, to the repairer as a co-provider. For an owner who repairs
+[CLAIM-tmpxduwv](CLAIM-tmpxduwv.md), to the repairer as a co-provider. For an owner who repairs
 their own artifact the triad collapses, and the positive duty needs a
 different ground: what the manufacturer owes the owner directly after the
 sale. A does not name that antecedent duty, and the exchange does not supply
@@ -98,10 +98,10 @@ assistant's (Claude, in this session).
 
 ## Where the record stands
 
-- CLAIM-722 (Proposed): a right can stay valid while the capability to
+- [CLAIM-722](CLAIM-722.md) (Proposed): a right can stay valid while the capability to
   obtain its protection falls to near zero. A's closing sentence is its
-  repair instance; the note of 2026-12-02 on CLAIM-722 says so.
-- CLAIM-738 (Active): a right is not the services that happen to be
+  repair instance; the note of 2026-12-02 on [CLAIM-722](CLAIM-722.md) says so.
+- [CLAIM-738](CLAIM-738.md) (Active): a right is not the services that happen to be
   provided.
 
 ## What it does not say

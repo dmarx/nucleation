@@ -34,7 +34,7 @@ summary: >-
   achievement and the possibility of flourishing beyond work; unverified
   until read. It bears on the justificatory-stewardship argument filed
   from this exchange, in its part on automation and labour, and the
-  Luddite objection (QUESTION-551).
+  Luddite objection ([QUESTION-551](../questions.d/QUESTION-551.md)).
 ---
 
 # LIT-tmpisglu: The Desirability of Automizing Labor: An Overview
@@ -51,4 +51,4 @@ Deferred. Unread, it grounds nothing. A12 §21 names it as a recent overview
 of disputes about automation, meaningful work, achievement and the
 possibility of flourishing beyond work. It bears on the
 justificatory-stewardship argument filed from this exchange, in its part on
-automation and labour, and the Luddite objection (QUESTION-551).
+automation and labour, and the Luddite objection ([QUESTION-551](../questions.d/QUESTION-551.md)).

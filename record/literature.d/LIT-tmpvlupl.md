@@ -31,8 +31,8 @@ summary: >-
   entitled to an answer. A4 uses it to set retrospective answerability (was
   your act warranted?) against the prospective answerability the exchange
   proposes (what warrants my next act?). Unverified until read. It bears on
-  QUESTION-480 (when answerability is owed), on CLAIM-739 (answerability is
-  directed and role-specific) and CLAIM-624 (a second-order duty of
+  [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is owed), on [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is
+  directed and role-specific) and [CLAIM-624](../claims.d/CLAIM-624.md) (a second-order duty of
   answerability), and on the justificatory-stewardship argument filed from
   this exchange (a duty, owed to a successor who inherits one's interventions
   and to the beneficiary both serve, to preserve and communicate their
@@ -58,9 +58,9 @@ responsible is to be an apt subject of requests for justification, and A7
 says it separates answerability in principle from an actual interlocutor
 entitled to an answer. A4 uses it to set retrospective answerability (was
 your act warranted?) against the prospective answerability the exchange
-proposes (what warrants my next act?). It bears on QUESTION-480 (when
-answerability is owed), on CLAIM-739 (answerability is directed and
-role-specific) and CLAIM-624 (a second-order duty of answerability), and on
+proposes (what warrants my next act?). It bears on [QUESTION-480](../questions.d/QUESTION-480.md) (when
+answerability is owed), on [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is directed and
+role-specific) and [CLAIM-624](../claims.d/CLAIM-624.md) (a second-order duty of answerability), and on
 the justificatory-stewardship argument filed from this exchange (a duty,
 owed to a successor who inherits one's interventions and to the beneficiary
 both serve, to preserve and communicate their grounds).

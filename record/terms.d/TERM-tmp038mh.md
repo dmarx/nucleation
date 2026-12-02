@@ -25,7 +25,7 @@ summary: >-
   A12 §1 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), on the owner's U7. The phrase is A's, coined at
   A10 §12 ("In this limited sense, it is an ethics of making oneself
-  unnecessary") as a reading of justificatory stewardship (TERM-tmpp0chc);
+  unnecessary") as a reading of justificatory stewardship ([TERM-tmpp0chc](TERM-tmpp0chc.md));
   the owner's U7 took it up and asked for it to be related to automation
   and labour. A12 §1 separates its four senses and its contrast with being
   made disposable. The record held no term for it. The wording is A's
@@ -82,11 +82,11 @@ exclusive descriptions of an event": "The same act of automation can be
 emancipatory at one scale of organization and disempowering at another."
 No criterion is given that would tell the sides apart in a given event;
 A12's own answer is that the difference "lies in the governance of the
-externalized capability" (CLAIM-tmpvayd6).
+externalized capability" ([CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md)).
 
 ## Gaps
 
 "Avoidable" and "legitimate claims" are undefined. The economic sense is
 the one the other three can bring about without implying, and is the one
-CLAIM-tmpxrinu concerns. A later revision, "relinquishing necessity"
-(TERM-tmp98vx1), is A's own reformulation of this term.
+[CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md) concerns. A later revision, "relinquishing necessity"
+([TERM-tmp98vx1](TERM-tmp98vx1.md)), is A's own reformulation of this term.

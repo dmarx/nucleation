@@ -27,11 +27,10 @@ summary: >-
   A7 §V of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), with A9's "matched-state construction" from the
   same exchange (l.1851-1891), which A9 offers as "an instance of
-  CLAIM-294's more general result". The wording is A's (ChatGPT, at A7
+  [CLAIM-294](../claims.d/CLAIM-294.md)'s more general result". The wording is A's (ChatGPT, at A7
   and A9 of the exchange "Philosophical Discourse on Care Transfer");
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-250 — Proposed; a neighbour -->
 
 # CASE-tmpuj0wr: The timeout with three rationales
 
@@ -58,11 +57,11 @@ whether the inherited restriction ought to remain."
 ## What it shows
 
 Held fixed: the artifact, and so everything a successor can read from it.
-Varied: the grounds. The variant is CLAIM-294's result in an engineering
+Varied: the grounds. The variant is [CLAIM-294](../claims.d/CLAIM-294.md)'s result in an engineering
 setting: two histories agree on the current state and call for different
 revisions of it. The first version adds that a successor reading the
 artifact cannot even tell which revision problem it faces. With
-CLAIM-tmpr75ah it gives the duty its object: what the successor lacks is
+[CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md) it gives the duty its object: what the successor lacks is
 what only the author's record could supply.
 
 ## What it cannot show

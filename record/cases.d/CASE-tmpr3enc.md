@@ -33,7 +33,7 @@ bears_on:
 summary: >-
   A12 §20, "A separating case", of the exchange "Philosophical Discourse on
   Care Transfer" (ChatGPT, 2026-12-02), on the owner's U7. A says it
-  "supplies a possible connection" to QUESTION-538 and CLAIM-713. The
+  "supplies a possible connection" to [QUESTION-538](../questions.d/QUESTION-538.md) and [CLAIM-713](../claims.d/CLAIM-713.md). The
   verdicts are posed as questions, not given. The construction is A's
   (ChatGPT, at A12 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
@@ -68,8 +68,8 @@ which it can reasonably be demanded."
 ## What it can show, and what it cannot
 
 Stipulated and a thought experiment: it tests an intuition, not a
-practice. The first form bears on CLAIM-tmpxq83q, whose defeat condition
-it supplies; the variant on CLAIM-tmpxrinu. On QUESTION-538 it bears from
+practice. The first form bears on [CLAIM-tmpxq83q](../claims.d/CLAIM-tmpxq83q.md), whose defeat condition
+it supplies; the variant on [CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md). On [QUESTION-538](../questions.d/QUESTION-538.md) it bears from
 the other side: there, reliance makes conduct owed; here, the question is
 what removing the reliance costs the one relied on, and who owes for it.
 

@@ -58,14 +58,14 @@ from whether repair can in fact be done by someone other than the producer.
 ## Neighbours
 
 - **Formal repair liberty.** A right or permission to repair is one of the
-  six conditions (authorization), not the capability. CLAIM-722 (Proposed)
+  six conditions (authorization), not the capability. [CLAIM-722](../claims.d/CLAIM-722.md) (Proposed)
   holds the general form: a right can remain while the capability to secure
   it falls to near zero.
-- **TERM-180, constitutional capability** (Proposed). Repair capability is
+- **[TERM-180](TERM-180.md), constitutional capability** (Proposed). Repair capability is
   constitutional in its role where it lets owners govern the terms of their
   dependence on a supplier (A14 §4, l.4181-4212); it can also be merely
   productive (restoring operation).
-- **CLAIM-1198** (Proposed): what is conserved is the capability and what
+- **[CLAIM-1198](../claims.d/CLAIM-1198.md)** (Proposed): what is conserved is the capability and what
   reproduces it, not the current performer. Effective repair capability is
   one such capability, held by an ecosystem of repairers, suppliers,
   schools and documentation (A14 §5, l.4247-4265).

@@ -35,7 +35,7 @@ summary: >-
   A9 §1 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02). The case is the owner's (U2): an EMT handing on a
   low-risk, appropriate intervention. A reads it as isolating a
-  second-order duty with no first-order violation, beside CLAIM-624's duty
+  second-order duty with no first-order violation, beside [CLAIM-624](CLAIM-624.md)'s duty
   to keep violations knowable, contestable and correctable. The wording is
   A's (ChatGPT, at A9 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
@@ -47,7 +47,7 @@ summary: >-
 
 ## The claim
 
-CLAIM-624 holds a second-order duty to maintain feasible means for
+[CLAIM-624](CLAIM-624.md) holds a second-order duty to maintain feasible means for
 violations of an independently justified standard "to become knowable,
 contestable and correctable". That duty is corrective: it answers to
 violations.
@@ -64,7 +64,7 @@ forms:
 > - *Corrective answerability:* maintaining the conditions under which violations can be identified and remedied.
 > - *Enabling answerability:* maintaining the conditions under which other agents can competently discharge their responsibilities.
 
-"The former is already substantially articulated in CLAIM-624. The latter
+"The former is already substantially articulated in [CLAIM-624](CLAIM-624.md). The latter
 is the potential contribution of our discussion." What they share: "both
 concern obligations to maintain the conditions under which normative
 considerations can remain practically effective."
@@ -74,11 +74,11 @@ considerations can remain practically effective."
 - A gives no case in which the enabling duty is owed and nobody else's
   responsibility is at stake. As stated, the enabling form is always
   owed for the sake of another agent's responsibility, which is the
-  structure of CLAIM-tmpxduwv. It may be that claim's duty under another
+  structure of [CLAIM-tmpxduwv](CLAIM-tmpxduwv.md). It may be that claim's duty under another
   name, not a separate kind.
-- Whether the enabling form is a species of CLAIM-624's duty, widened, or
+- Whether the enabling form is a species of [CLAIM-624](CLAIM-624.md)'s duty, widened, or
   a second duty with its own ground is not argued. The `rests_on`
-  CLAIM-624 records that A builds it as a counterpart to that duty.
+  [CLAIM-624](CLAIM-624.md) records that A builds it as a counterpart to that duty.
 
 ## What it does not say
 

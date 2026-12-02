@@ -28,13 +28,13 @@ summary: >-
   Fiduciaries and Trust, Cambridge University Press, 17-34. Named in the
   exchange "Philosophical Discourse on Care Transfer" (2026-12-02): A2 §2
   (l.69) names it, with Goodin's Protecting the Vulnerable (held as
-  LIT-2531) and Paul B. Miller's work, as the fiduciary literature on
+  [LIT-2531](LIT-2531.md)) and Paul B. Miller's work, as the fiduciary literature on
   entrustment, useful for the possession of powers without unrestricted
   entitlement to exercise them, and draws from it a table of proprietary
   against fiduciary transfer. Unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange, whose
   successor holds the charge as a fiduciary rather than an owner, and on
-  CLAIM-739 (answerability is directed and role-specific).
+  [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is directed and role-specific).
 ---
 
 <!-- inactive-ok-file: LIT-2531 — Unavailable; the held edition or companion the source names beside this work -->
@@ -51,10 +51,10 @@ Faulkner (2020), in Paul B. Miller and Matthew Harding (eds.), Fiduciaries and T
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. A2 §2 (l.69) names it, with Goodin's
-Protecting the Vulnerable (held as LIT-2531) and Paul B. Miller's work, as
+Protecting the Vulnerable (held as [LIT-2531](LIT-2531.md)) and Paul B. Miller's work, as
 the fiduciary literature on entrustment, useful for the possession of powers
 without unrestricted entitlement to exercise them, and draws from it a table
 of proprietary against fiduciary transfer. It bears on the
 justificatory-stewardship argument filed from this exchange, whose successor
-holds the charge as a fiduciary rather than an owner, and on CLAIM-739
+holds the charge as a fiduciary rather than an owner, and on [CLAIM-739](../claims.d/CLAIM-739.md)
 (answerability is directed and role-specific).

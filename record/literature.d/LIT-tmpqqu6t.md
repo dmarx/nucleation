@@ -29,7 +29,7 @@ summary: >-
   authority from patients to clinicians. Unverified until read. It bears
   on the justificatory-stewardship argument filed from this exchange,
   whose founding case is a clinical handover (U2, an EMT handing a patient
-  on oxygen to an ER nurse), and on QUESTION-480 (when answerability is
+  on oxygen to an ER nurse), and on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is
   owed).
 ---
 
@@ -48,4 +48,4 @@ ethics of handover: it examines the voluntary transfer of decision-making
 authority from patients to clinicians. It bears on the
 justificatory-stewardship argument filed from this exchange, whose founding
 case is a clinical handover (U2, an EMT handing a patient on oxygen to an ER
-nurse), and on QUESTION-480 (when answerability is owed).
+nurse), and on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is owed).

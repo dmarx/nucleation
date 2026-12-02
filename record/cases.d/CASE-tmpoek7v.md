@@ -42,7 +42,7 @@ A4 §1 adds the detail that makes it bite: "Imagine that the EMT
 administered oxygen in response to observed hypoxemia. By the time the
 patient arrives at the emergency department, their oxygen saturation has
 normalized. The intervention has potentially obscured the very evidence
-that originally warranted it." That is CLAIM-tmp90cjn's mechanism.
+that originally warranted it." That is [CLAIM-tmp90cjn](../claims.d/CLAIM-tmp90cjn.md)'s mechanism.
 
 ## Three variants (A's)
 
@@ -61,7 +61,7 @@ have some reason to recognize a more specific normative phenomenon than
 simply preventing harm or transmitting information." A gives no verdicts.
 The first variant tests the duty against harm prevention, the second
 against information transfer, the third against honesty read as
-persuasion; they are the test the counter CLAIM-tmpzsow8 needs.
+persuasion; they are the test the counter [CLAIM-tmpzsow8](../claims.d/CLAIM-tmpzsow8.md) needs.
 
 ## What it can show
 

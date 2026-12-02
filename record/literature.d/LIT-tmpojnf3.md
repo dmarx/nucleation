@@ -31,7 +31,7 @@ summary: >-
   separates epistemic, normative and interpersonal justification, and argues
   that information about a decision, or technical transparency, does not by
   itself let another understand why the decision is warranted. Unverified
-  until read. It bears on CLAIM-250 (preserve justificatory relations, not
+  until read. It bears on [CLAIM-250](../claims.d/CLAIM-250.md) (preserve justificatory relations, not
   propositions) and on the justificatory-stewardship argument filed from this
   exchange (a duty, owed to a successor who inherits one's interventions and
   to the beneficiary both serve, to preserve and communicate their grounds).
@@ -54,7 +54,7 @@ and in A7's closing list as one of two papers closest to the exchange: it
 separates epistemic, normative and interpersonal justification, and argues
 that information about a decision, or technical transparency, does not by
 itself let another understand why the decision is warranted. It bears on
-CLAIM-250 (preserve justificatory relations, not propositions) and on the
+[CLAIM-250](../claims.d/CLAIM-250.md) (preserve justificatory relations, not propositions) and on the
 justificatory-stewardship argument filed from this exchange (a duty, owed to
 a successor who inherits one's interventions and to the beneficiary both
 serve, to preserve and communicate their grounds).

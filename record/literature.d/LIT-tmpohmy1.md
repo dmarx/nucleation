@@ -41,7 +41,7 @@ summary: >-
   to human life; unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange, and the
   Luddite objection to the record's account of supplied work eroding
-  capacity (QUESTION-551), which A12 §11 takes up next.
+  capacity ([QUESTION-551](../questions.d/QUESTION-551.md)), which A12 §11 takes up next.
 ---
 
 <!-- inactive-ok-file: LIT-1900 — Unavailable; cited for the convention of registering Simondon in the original -->
@@ -62,4 +62,4 @@ exclusion of technical reality from culture, rejecting both the celebration
 of machines and their treatment as alien to human life. It bears on the
 justificatory-stewardship argument filed from this exchange, and the Luddite
 objection to the record's account of supplied work eroding capacity
-(QUESTION-551), which A12 §11 takes up next.
+([QUESTION-551](../questions.d/QUESTION-551.md)), which A12 §11 takes up next.

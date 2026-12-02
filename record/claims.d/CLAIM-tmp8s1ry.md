@@ -37,7 +37,7 @@ summary: >-
   are not the same thing." A reopenable abstraction hides complexity in
   ordinary use and keeps it recoverable; an enclosed one makes exceptional
   investigation depend on an external authority. A offers the right-to-repair
-  controversy as an empirical domain for QUESTION-526. The criterion and the
+  controversy as an empirical domain for [QUESTION-526](../questions.d/QUESTION-526.md). The criterion and the
   observation that tells the two apart are the assistant's (Claude, in this
   session), since A's own criterion ("cannot legitimately inspect") is
   normative. The wording is A's (ChatGPT, at A14 of the exchange
@@ -88,10 +88,10 @@ CLAIM for each side to bind.
 
 ## How it rests and what it bears on
 
-- CLAIM-761 (Active): a stabilized constraint stores work and so changes
+- [CLAIM-761](CLAIM-761.md) (Active): a stabilized constraint stores work and so changes
   what is realizable within a budget. Abstraction is that saving; the claim
   says the saving and the closing of recovery paths are separable.
-- QUESTION-526 (Open) asks what standard justifies losing a pathway to
+- [QUESTION-526](../questions.d/QUESTION-526.md) (Open) asks what standard justifies losing a pathway to
   alternatives. The claim does not answer it. It locates one place the
   question bites: the work saved by abstraction cannot be cited as the
   benefit that justifies enclosure, since abstraction can have it without
@@ -100,11 +100,11 @@ CLAIM for each side to bind.
   Nixing the Fix inquiry as finding "little evidence supporting many
   manufacturer justifications for repair restrictions" (A's report; the
   inquiry is not read here).
-- Nearest held entries: CLAIM-1455 (Proposed; condensation that preserves
+- Nearest held entries: [CLAIM-1455](CLAIM-1455.md) (Proposed; condensation that preserves
   "challenging its grounds, and revising" can widen the frontier),
-  CLAIM-684 (Proposed; the burden of justifying a narrowing rises with its
-  size and irreversibility), CLAIM-710 (Proposed; the owner's: removing
-  friction can remove interruptibility), TERM-164 (Proposed; destructive
+  [CLAIM-684](CLAIM-684.md) (Proposed; the burden of justifying a narrowing rises with its
+  size and irreversibility), [CLAIM-710](CLAIM-710.md) (Proposed; the owner's: removing
+  friction can remove interruptibility), [TERM-164](../terms.d/TERM-164.md) (Proposed; destructive
   lock-in).
 
 ## What it does not say

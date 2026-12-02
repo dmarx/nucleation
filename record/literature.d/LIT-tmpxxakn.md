@@ -39,9 +39,9 @@ summary: >-
   preservation and responsible transfer, and preliminary rather than
   canonical. Unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange most
-  directly of the works A2 names, on QUESTION-480 (when answerability is
-  owed), on CLAIM-739 (answerability is directed and role-specific) and on
-  CLAIM-1212 (reliance alone does not make something owed).
+  directly of the works A2 names, on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is
+  owed), on [CLAIM-739](../claims.d/CLAIM-739.md) (answerability is directed and role-specific) and on
+  [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make something owed).
 ---
 
 <!-- inactive-ok-file: CLAIM-739 — Proposed; an entry this registration bears on -->
@@ -63,6 +63,6 @@ territory as a general problem, connecting vulnerability, special
 obligations, delegation, abandonment, preservation and responsible transfer,
 and preliminary rather than canonical. It bears on the
 justificatory-stewardship argument filed from this exchange most directly of
-the works A2 names, on QUESTION-480 (when answerability is owed), on
-CLAIM-739 (answerability is directed and role-specific) and on CLAIM-1212
+the works A2 names, on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is owed), on
+[CLAIM-739](../claims.d/CLAIM-739.md) (answerability is directed and role-specific) and on [CLAIM-1212](../claims.d/CLAIM-1212.md)
 (reliance alone does not make something owed).

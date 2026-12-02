@@ -36,7 +36,7 @@ summary: >-
   reads the qualification "this year's" as making the aim a transformation
   of what the engineer's work consists in, not the engineer's elimination;
   unverified until read. It bears on automation as the amortization of
-  work (CLAIM-761) and the justificatory-stewardship argument filed from
+  work ([CLAIM-761](../claims.d/CLAIM-761.md)) and the justificatory-stewardship argument filed from
   this exchange, in its part on automation and making oneself unnecessary.
 ---
 
@@ -57,5 +57,5 @@ Deferred. Unread, it grounds nothing. A12 §3 names its section "Automate
 This Year's Job Away" and reads the qualification "this year's" as making
 the aim a transformation of what the engineer's work consists in, not the
 engineer's elimination. It bears on automation as the amortization of work
-(CLAIM-761) and the justificatory-stewardship argument filed from this
+([CLAIM-761](../claims.d/CLAIM-761.md)) and the justificatory-stewardship argument filed from this
 exchange, in its part on automation and making oneself unnecessary.

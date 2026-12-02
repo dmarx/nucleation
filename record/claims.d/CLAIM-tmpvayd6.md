@@ -39,8 +39,8 @@ summary: >-
   A12 §§5-6 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), on the owner's U7: Marx's objectification and
   alienation, and Braverman's separation of conception from execution, set
-  against justificatory stewardship (TERM-tmpp0chc). A names "asymmetric
-  legibility" and calls it a qualification of DP-005. CLAIM-678 holds that
+  against justificatory stewardship ([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)). A names "asymmetric
+  legibility" and calls it a qualification of [DP-005](../../docs/design-principles.md#dp-5). [CLAIM-678](CLAIM-678.md) holds that
   operational, economic and epistemic power over an arrangement are
   separable, which this applies to the externalized capability. The
   wording is A's (ChatGPT, at A12 of the exchange "Philosophical Discourse
@@ -81,18 +81,18 @@ intelligible or answerable to them."
 
 ## Where the record stands
 
-- CLAIM-678 (Active): operational, economic and epistemic power over a
+- [CLAIM-678](CLAIM-678.md) (Active): operational, economic and epistemic power over a
   technological arrangement can be held and distributed separately. An
   externalized capability widens epistemic access to the work while
   leaving operational and economic power where they were, which is the
   room this claim needs.
-- CLAIM-060 (Active): a whole's success does not establish its parts'
+- [CLAIM-060](CLAIM-060.md) (Active): a whole's success does not establish its parts'
   good; A12 §5 invokes it uncited.
-- DP-005 ("No private brains", Active) asks for knowledge to be shared
+- [DP-005](../../docs/design-principles.md#dp-5) ("No private brains", Active) asks for knowledge to be shared
   across collaborators. A calls this "an important qualification" of it:
   "A demand to externalize knowledge is not unconditionally emancipatory."
-  DP-005 concerns the record's own collaborators, not employment, so this
-  is A's extension of its reach rather than a defect in it. Whether DP-005
+  [DP-005](../../docs/design-principles.md#dp-5) concerns the record's own collaborators, not employment, so this
+  is A's extension of its reach rather than a defect in it. Whether [DP-005](../../docs/design-principles.md#dp-5)
   should say so is a decision for the owner, not made here.
 
 ## Gaps

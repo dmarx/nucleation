@@ -34,7 +34,7 @@ summary: >-
   backward-looking responsibility distinguished, from which A7 draws a gap in
   the distribution of justificatory responsibility, where everyone maintains a
   service and no one maintains the knowledge that lets them. Unverified until
-  read. It bears on QUESTION-476 (whether blameless engineering practice keeps
+  read. It bears on [QUESTION-476](../questions.d/QUESTION-476.md) (whether blameless engineering practice keeps
   accountability) and on the justificatory-stewardship argument filed from
   this exchange (a duty, owed to a successor who inherits one's interventions
   and to the beneficiary both serve, to preserve and communicate their
@@ -56,7 +56,7 @@ hands as a morally problematic gap in the distribution of responsibility in
 collective practice, with forward- and backward-looking responsibility
 distinguished, from which A7 draws a gap in the distribution of
 justificatory responsibility, where everyone maintains a service and no one
-maintains the knowledge that lets them. It bears on QUESTION-476 (whether
+maintains the knowledge that lets them. It bears on [QUESTION-476](../questions.d/QUESTION-476.md) (whether
 blameless engineering practice keeps accountability) and on the
 justificatory-stewardship argument filed from this exchange (a duty, owed to
 a successor who inherits one's interventions and to the beneficiary both

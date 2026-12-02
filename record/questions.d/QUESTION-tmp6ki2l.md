@@ -28,7 +28,6 @@ summary: >-
   ground, or show which ground carries the duty in the cases the others
   do not reach.
 ---
-<!-- inactive-ok-file: CLAIM-708 — Proposed; a neighbour -->
 
 # QUESTION-tmp6ki2l: On what ground is justificatory stewardship owed
 
@@ -50,8 +49,8 @@ where they part. A7's own case parts them: an engineer and a contractor
 from another organization who "do not share intentions in any
 psychologically robust sense" but serve the same customer. There the
 shared-plan and joint-commitment routes fail and only the beneficiary
-route is left, which is CLAIM-tmpxduwv's thesis and needs
-CLAIM-tmpgpcni's premise. Conversely, where colleagues owe each other the
+route is left, which is [CLAIM-tmpxduwv](../claims.d/CLAIM-tmpxduwv.md)'s thesis and needs
+[CLAIM-tmpgpcni](../claims.d/CLAIM-tmpgpcni.md)'s premise. Conversely, where colleagues owe each other the
 saving of labour and no beneficiary is affected (A4's nurse who
 reconstructs the reasoning at no risk), only the collegial routes are
 left.

@@ -35,7 +35,7 @@ summary: >-
   (ChatGPT, 2026-12-02), on the owner's U7, in bold: "A relationship can
   become more valuable as it becomes less compulsory." A15 §XVI, after
   the owner's U9, restates it with four routes to indispensability and
-  adds the solidarity sentence; the origin is A12. CLAIM-603 holds the
+  adds the solidarity sentence; the origin is A12. [CLAIM-603](CLAIM-603.md) holds the
   neighbouring reframing of self-sufficiency as reciprocity. The wording is
   A's (ChatGPT, at A12 and A15 of the exchange "Philosophical Discourse on
   Care Transfer"); adopting it is the owner's call.
@@ -72,9 +72,9 @@ not remain dependent upon one's solidarity.**"
 ## Where the record stands
 
 A15's four routes are held: withholding knowledge is what justificatory
-stewardship opposes (TERM-tmpp0chc); eliminating alternatives, CLAIM-677;
-eroding governing capabilities, CLAIM-673; reproducing demand, CLAIM-1567,
-CLAIM-445 and CLAIM-tmpmya0c. CLAIM-603 holds that the aim framed as
+stewardship opposes ([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)); eliminating alternatives, [CLAIM-677](CLAIM-677.md);
+eroding governing capabilities, [CLAIM-673](CLAIM-673.md); reproducing demand, [CLAIM-1567](CLAIM-1567.md),
+[CLAIM-445](CLAIM-445.md) and [CLAIM-tmpmya0c](CLAIM-tmpmya0c.md). [CLAIM-603](CLAIM-603.md) holds that the aim framed as
 self-sufficiency is better framed as reciprocity. What is new is the
 separation of value from deprivation cost, and the claim that the first
 can rise as the second falls.

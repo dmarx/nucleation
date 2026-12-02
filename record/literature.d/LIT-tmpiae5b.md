@@ -31,8 +31,8 @@ summary: >-
   among potential caregivers, and discusses the transfer of parental care
   to third parties or the state. Unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange, on whether
-  a duty survives its transfer, on CLAIM-1212 (reliance alone does not
-  make something owed) and on QUESTION-480 (when answerability is owed).
+  a duty survives its transfer, on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not
+  make something owed) and on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is owed).
 ---
 
 <!-- inactive-ok-file: CLAIM-1212 — Proposed; an entry this registration bears on -->
@@ -52,5 +52,5 @@ relevant: it examines how particular relationships activate duties of care
 and how social and legal practices allocate them among potential caregivers,
 and discusses the transfer of parental care to third parties or the state.
 It bears on the justificatory-stewardship argument filed from this exchange,
-on whether a duty survives its transfer, on CLAIM-1212 (reliance alone does
-not make something owed) and on QUESTION-480 (when answerability is owed).
+on whether a duty survives its transfer, on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does
+not make something owed) and on [QUESTION-480](../questions.d/QUESTION-480.md) (when answerability is owed).

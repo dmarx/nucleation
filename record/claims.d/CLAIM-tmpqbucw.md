@@ -32,9 +32,9 @@ summary: >-
   The owner's, U2 of the exchange "Philosophical Discourse on Care
   Transfer" (ChatGPT, 2026-12-02): "something like a duty towards
   justifiability", motivated by an EMT handing a patient on oxygen to an ER
-  nurse (CASE-tmpoek7v). The owner names both directions of the duty, to
+  nurse ([CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md)). The owner names both directions of the duty, to
   the receiving nurse and to the patient. A's generalization of it to
-  service provision is CLAIM-tmpr75ah. Adopting it is the owner's call.
+  service provision is [CLAIM-tmpr75ah](CLAIM-tmpr75ah.md). Adopting it is the owner's call.
 ---
 
 # CLAIM-tmpqbucw: Handing on an intervention owes its justification to the successor and the beneficiary
@@ -57,13 +57,13 @@ The owner, U2 of the exchange "Philosophical Discourse on Care Transfer"
 > maintained.
 
 Three things are the owner's here: the object of inquiry, a duty toward
-justifiability; the case (CASE-tmpoek7v), chosen low-risk so that the
+justifiability; the case ([CASE-tmpoek7v](../cases.d/CASE-tmpoek7v.md)), chosen low-risk so that the
 usual grounds of risk and consent do not carry the duty; and its two
 directions, to the successor and to the beneficiary. The owner's "risk of
 inadvertently discontinuing a justified intervention" names the failure that A4 §1 and
-A5 §2 develop into CLAIM-tmp90cjn.
+A5 §2 develop into [CLAIM-tmp90cjn](CLAIM-tmp90cjn.md).
 
-The owner writes from experience: CASE-085 is the owner's own case as an
+The owner writes from experience: [CASE-085](../cases.d/CASE-085.md) is the owner's own case as an
 EMT-B on an ALS unit, a different episode, filed in another line.
 
 ## What it does not say
@@ -72,6 +72,6 @@ It does not say the intervention must be kept. A4 §6 revises the owner's
 last clause: "I would resist describing the EMT's duty as an obligation to
 ensure that the intervention itself is maintained. Rather, it is a duty to
 ensure that the intervention's fate remains appropriately responsive to
-reasons." That revision is A's, and TERM-tmpp0chc carries it; the owner
+reasons." That revision is A's, and [TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md) carries it; the owner
 has not adopted it. Nor does the claim say the duty reduces, or does not
-reduce, to familiar duties: CLAIM-tmpzsow8 is that question.
+reduce, to familiar duties: [CLAIM-tmpzsow8](CLAIM-tmpzsow8.md) is that question.

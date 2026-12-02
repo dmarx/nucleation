@@ -71,7 +71,7 @@ it is still in the agent's.
   premise does not deliver that. A second premise would: that someone who
   shares a scheme of provision with another, and by an avoidable omission
   imposes on the other the cost of discharging the other's own duty, wrongs
-  the other. That premise is not on the record, and CLAIM-749 (influence
+  the other. That premise is not on the record, and [CLAIM-749](CLAIM-749.md) (influence
   alone grounds no duty to answer) limits it to a justified structure of
   relationship, which co-provision may be.
 - That every handover carries the duty: only the reasonable-cost and

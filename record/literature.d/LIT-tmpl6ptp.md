@@ -29,7 +29,7 @@ summary: >-
   party's interests are not exhausted by the agreement. Unverified until
   read. It bears on the justificatory-stewardship argument filed from this
   exchange, on whether an obligation can be transferred or only created
-  anew, and on CLAIM-1212 (reliance alone does not make something owed).
+  anew, and on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make something owed).
 ---
 
 <!-- inactive-ok-file: CLAIM-1212 — Proposed; an entry this registration bears on -->
@@ -50,5 +50,5 @@ practices let us reshape moral relationships, and A2 asks whether a transfer
 of custody is such an act when a third party's interests are not exhausted
 by the agreement. It bears on the justificatory-stewardship argument filed
 from this exchange, on whether an obligation can be transferred or only
-created anew, and on CLAIM-1212 (reliance alone does not make something
+created anew, and on [CLAIM-1212](../claims.d/CLAIM-1212.md) (reliance alone does not make something
 owed).

@@ -33,7 +33,7 @@ summary: >-
   (ChatGPT, 2026-12-02), developing "the earlier notion of justificatory
   debt" (A's own, at A5). The comparative clause, which makes the claim
   two-sided, is the assistant's (Claude, in this session), from
-  CLAIM-179's account of the design-rationale disparity. The wording is
+  [CLAIM-179](CLAIM-179.md)'s account of the design-rationale disparity. The wording is
   A's (ChatGPT, at A7 of the exchange "Philosophical Discourse on Care
   Transfer"); adopting it is the owner's call.
 ---
@@ -59,9 +59,9 @@ of epistemic labor across persons and time."
 "Your framework" is a voice slip: justificatory debt is A's coinage (A5),
 and the fairness framing is A7's.
 
-## The tension with CLAIM-179
+## The tension with [CLAIM-179](CLAIM-179.md)
 
-CLAIM-179 records the design-rationale literature's finding that capture
+[CLAIM-179](CLAIM-179.md) records the design-rationale literature's finding that capture
 systems went unused because "the work of capture falls on one person and
 the benefit goes to another". That is the same transfer seen from the
 other side: a demand to record shifts labour onto the recorder for the
@@ -70,7 +70,7 @@ fairness framing counts only the second direction. As A states it, the
 claim would make every omission an unfair transfer; with the disparity
 counted, fairness is a comparison of what recording costs the agent with
 what the omission costs others. The statement carries that comparison;
-ARG-tmpm2ss9 files the support judgement.
+[ARG-tmpm2ss9](../arguments.d/ARG-tmpm2ss9.md) files the support judgement.
 
 ## What it does not say
 
@@ -78,5 +78,5 @@ ARG-tmpm2ss9 files the support judgement.
   factors (exclusivity, recoverability, duration, preservation cost) are
   where the comparison is made.
 - A7's further split of debt from loss ("Some losses of justificatory
-  knowledge cannot" be repaid) belongs to the term TERM-tmpsff7q, not to
+  knowledge cannot" be repaid) belongs to the term [TERM-tmpsff7q](../terms.d/TERM-tmpsff7q.md), not to
   this claim.

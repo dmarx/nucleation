@@ -35,7 +35,7 @@ summary: >-
   contemporary philosophical defence of flourishing beyond employment;
   unverified until read. It bears on the justificatory-stewardship
   argument filed from this exchange, in its part on automation and labour,
-  and the Luddite objection (QUESTION-551).
+  and the Luddite objection ([QUESTION-551](../questions.d/QUESTION-551.md)).
 ---
 
 # LIT-tmptgc2j: Automation and Utopia: Human Flourishing in a World without Work
@@ -51,4 +51,4 @@ John Danaher, Automation and Utopia: Human Flourishing in a World without Work (
 Deferred. Unread, it grounds nothing. A12 §21 lists it as a contemporary
 philosophical defence of flourishing beyond employment. It bears on the
 justificatory-stewardship argument filed from this exchange, in its part on
-automation and labour, and the Luddite objection (QUESTION-551).
+automation and labour, and the Luddite objection ([QUESTION-551](../questions.d/QUESTION-551.md)).

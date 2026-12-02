@@ -28,7 +28,7 @@ summary: >-
   questioning the grounds on which adults acquire rights to parent
   particular children. Unverified until read. It bears on the
   justificatory-stewardship argument filed from this exchange, on who is
-  fit to inherit a charge, and on CLAIM-1198 (conserve capabilities, not
+  fit to inherit a charge, and on [CLAIM-1198](../claims.d/CLAIM-1198.md) (conserve capabilities, not
   current performers).
 ---
 
@@ -48,5 +48,5 @@ Deferred. Unread, it grounds nothing. A2 §4 (l.112) says it directly
 addresses the allocation of parental authority, questioning the grounds on
 which adults acquire rights to parent particular children. It bears on the
 justificatory-stewardship argument filed from this exchange, on who is fit
-to inherit a charge, and on CLAIM-1198 (conserve capabilities, not current
+to inherit a charge, and on [CLAIM-1198](../claims.d/CLAIM-1198.md) (conserve capabilities, not current
 performers).

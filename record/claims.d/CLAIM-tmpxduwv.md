@@ -39,14 +39,14 @@ complements:
 - CLAIM-739
 summary: >-
   A9 §2 of the exchange "Philosophical Discourse on Care Transfer"
-  (ChatGPT, 2026-12-02), offered as a partial answer to QUESTION-480,
+  (ChatGPT, 2026-12-02), offered as a partial answer to [QUESTION-480](../questions.d/QUESTION-480.md),
   restating A5 §1's "beneficiary-mediated obligation" and A7's contractor
   case. It generalizes the owner's EMT case (U2) and the owner's
-  generalization to engineering service (U3). CLAIM-739 holds the general
+  generalization to engineering service (U3). [CLAIM-739](CLAIM-739.md) holds the general
   split between the party owed and the recipient of reasons; this is an
   instance of it with a ground. The step from a duty owed to the
   beneficiary to a duty owed to the co-provider is asserted in A's text
-  and supplied by CLAIM-tmpgpcni. The wording is A's (ChatGPT, at A9 of the
+  and supplied by [CLAIM-tmpgpcni](CLAIM-tmpgpcni.md). The wording is A's (ChatGPT, at A9 of the
   exchange "Philosophical Discourse on Care Transfer"); adopting it is the
   owner's call.
 ---
@@ -63,10 +63,10 @@ take over care without unnecessary duplicated effort or risk of
 inadvertently discontinuing a justified intervention, as well as to the
 patient". The owner generalized it (U3) to an engineer's duty to document
 "to maintain service to their customers and facilitate the work of their
-peers in service of those customers". CLAIM-tmpqbucw holds the owner's
+peers in service of those customers". [CLAIM-tmpqbucw](CLAIM-tmpqbucw.md) holds the owner's
 claim.
 
-A's construction, A9 §2, offered as a partial answer to QUESTION-480:
+A's construction, A9 §2, offered as a partial answer to [QUESTION-480](../questions.d/QUESTION-480.md):
 
 > Suppose:
 > - A has an independently justified obligation toward C.
@@ -100,15 +100,15 @@ already in the repository." The defeat condition is A's, from A9 §14.
 
 ## Where the record stands
 
-- CLAIM-739 already holds that "the party owed, the recipient of reasons,
+- [CLAIM-739](CLAIM-739.md) already holds that "the party owed, the recipient of reasons,
   the forum that judges and the party that remedies can differ", and lists
   "consequential dependence" among the grounds of answerability. A9 says
   the triad "sharpens" that split. It does not. The split is already held;
   what this claim adds is an instance of it, with a ground for it: a duty
   to a third party.
-- CLAIM-1212 holds that reliance alone makes nothing owed. This claim does
+- [CLAIM-1212](CLAIM-1212.md) holds that reliance alone makes nothing owed. This claim does
   not rest the duty on B's reliance on A, so it is consistent with that.
-- QUESTION-480's note of 2026-12-02 takes up A's "beneficiary-mediated
+- [QUESTION-480](../questions.d/QUESTION-480.md)'s note of 2026-12-02 takes up A's "beneficiary-mediated
   normative standing" against Stern's objection.
 
 ## The gap
@@ -117,7 +117,7 @@ A asserts the step from "A owes C" to "A owes B". The construction says
 the obligation to C gives A "a reason" to furnish resources to B. It does
 not say why that reason is a duty directed at B rather than a way of
 discharging a duty to C, nor why B gains standing to demand. That premise
-is CLAIM-tmpgpcni (the assistant's): a duty to secure an end passes to the
+is [CLAIM-tmpgpcni](CLAIM-tmpgpcni.md) (the assistant's): a duty to secure an end passes to the
 means another must use. This claim rests on it. A7 also says the
 colleague can be wronged with "no interruption of service whatsoever". If
 so, the directed duty to B has a second ground as well, the direct

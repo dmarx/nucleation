@@ -30,7 +30,7 @@ summary: >-
   knowledge to reimagine repatriation through continuing relationships and
   community authority over the conditions of custody. Unverified until
   read. It bears on the justificatory-stewardship argument filed from this
-  exchange and on CLAIM-690 (control of terms sorts dependence, not
+  exchange and on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
   magnitude).
 ---
 
@@ -50,5 +50,5 @@ Deferred. Unread, it grounds nothing. A2 §6 (l.188) calls it particularly
 pertinent: it draws on Tłı̨chǫ knowledge to reimagine repatriation through
 continuing relationships and community authority over the conditions of
 custody. It bears on the justificatory-stewardship argument filed from this
-exchange and on CLAIM-690 (control of terms sorts dependence, not
+exchange and on [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms sorts dependence, not
 magnitude).

@@ -24,7 +24,7 @@ summary: >-
   practical manifestation **justificatory stewardship**." A7 makes it the
   principle's name, with justificatory continuity "the condition that the
   principle seeks to sustain", and sets it beside justified action,
-  answerability and actual justification. CLAIM-tmpr75ah is stated in it.
+  answerability and actual justification. [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md) is stated in it.
   The wording is A's (ChatGPT, at A5 of the exchange "Philosophical
   Discourse on Care Transfer"); adopting it is the owner's call.
 ---
@@ -72,8 +72,8 @@ could access its justification."
 
 "The fourth does not follow automatically from the first three." A4 §1
 had drawn the same four as duties, the fourth "Duty to sustain
-justifiability". Answerability is TERM-126 in the record; the forward
-sense of it this term leans on is TERM-tmp35ca9. No DISTINCTION binds them
+justifiability". Answerability is [TERM-126](TERM-126.md) in the record; the forward
+sense of it this term leans on is [TERM-tmp35ca9](TERM-tmp35ca9.md). No DISTINCTION binds them
 yet.
 
 ## What would settle it
@@ -81,4 +81,4 @@ yet.
 Adopting it needs the owner's ruling that the record states its service
 argument in this word. The engineer case above is the observation that
 tells stewardship from answerability; whether stewardship is more than
-beneficence applied to records is CLAIM-tmpzsow8.
+beneficence applied to records is [CLAIM-tmpzsow8](../claims.d/CLAIM-tmpzsow8.md).

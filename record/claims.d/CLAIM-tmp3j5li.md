@@ -34,7 +34,7 @@ summary: >-
   exchange "Philosophical Discourse on Care Transfer"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1365 CLAIM-1291 — Proposed; the claim this one complements, and a neighbour -->
+<!-- inactive-ok-file: CLAIM-1365 — Proposed; the claim this one complements, and a neighbour -->
 
 # CLAIM-tmp3j5li: Justificatory access is usability, not volume
 
@@ -61,9 +61,9 @@ be less useful than one containing five hundred appropriately curated
 records. The obligation is to maintain usable justificatory access, not to
 maximize documentary volume."
 
-## How it sits with CLAIM-1365
+## How it sits with [CLAIM-1365](CLAIM-1365.md)
 
-CLAIM-1365 separates an entry's standing, availability and fidelity, each
+[CLAIM-1365](CLAIM-1365.md) separates an entry's standing, availability and fidelity, each
 calling for its own governance. The five properties fall across them:
 discoverability is availability, durability is retention, contestability
 and revisability concern standing and its revision. This claim adds the
