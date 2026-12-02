@@ -75,3 +75,34 @@ objective was already correct, and the harm came from the jurisdiction.
 
 That the family is always known. Where it is not, the rule's jurisdiction
 cannot be confined to it, and only the first remedy remains.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §2
+
+<!-- inactive-ok-block: CLAIM-1400 CLAIM-1406 — Proposed; the jurisdiction claim and the shortcut account -->
+
+A18 §2 (ChatGPT, 2026-11-30) qualifies the statement's "exactly where".
+"Consider a hypothetical classifier that predicts a person's likely
+decision with perfect accuracy. Its predictions remain equally accurate
+throughout its deployment domain. An institution could nevertheless use
+those predictions to deny people the opportunity to make the decision for
+themselves. There is no necessary distribution shift, correlation failure
+or predictive error. The problem concerns the authority assigned to the
+predictor." So the claim is "defensible as a claim about a particular
+source of predictive error", not about harm in general: confining a rule to
+its family prevents that source and "does not establish that the decisions
+made through the rule are justified". A cites CLAIM-725 and CLAIM-727
+(Active) and CLAIM-1400 for the distinction, and judges a separate claim
+unnecessary.
+
+A also finds the remedies in tension: "What follows" says confining the
+rule is "the only one available when the correlate is unknown", while "What
+it does not say" says that where the family is unknown "only the first
+remedy remains". A: "The defensible distinction is between restricting
+deployment to a conservatively validated domain and knowing the complete
+domain in which a correlate remains reliable." The assistant reads it the
+same way: the validated family is known even when the correlate is not,
+and confining to it is conservative, not exact.
+
+The assistant would propose that the statement's "it does harm exactly
+where" become "the harm that comes from the correlate falls where", and
+that the remedies say "the validated family". Both wait on the owner.

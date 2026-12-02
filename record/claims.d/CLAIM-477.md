@@ -502,3 +502,19 @@ held domain case. [CLAIM-1105](CLAIM-1105.md) and [CLAIM-1037](CLAIM-1037.md) ar
 answered only by the Proposed [CLAIM-1094](CLAIM-1094.md) and [CLAIM-1161](CLAIM-1161.md); which
 reading of defeater (b) the claim intends, and whether to adopt the
 Reframing of 2026-11-22, are the owner's.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §1
+
+A20 §1 (ChatGPT, 2026-11-30) reviewed this claim for standing and
+recommends keeping it Proposed. Its premise CLAIM-405 is Active and "does
+not establish that every criterion of individuation identifies relations
+constitutive of its object", and the claim's own note calls it "an
+unrestricted template" settled domain by domain. A20 proposes that later
+uses "identify which domain warrant is needed rather than treating the
+template itself as establishing that warrant". On the owner's scope: "I
+would not abandon the owner's unrestricted research ambition. I would
+preserve it as the scope of the question while declining to treat
+universality as an established conclusion." Its three relations of a
+specification to an entity (classifying, constituting, producing) are
+filed as DISTINCTION-tmpz3oe3, with this claim as the constitutive side.
+No change to the claim.

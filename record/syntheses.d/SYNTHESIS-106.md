@@ -161,3 +161,29 @@ synthesis-review skill's stage 4, and is not done here. Whether the
 account is Current is also before the owner in the manuscript's standing
 review. Bearing: a note; no change to `integrates`, the title or the
 status. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §4
+
+<!-- inactive-ok-block: CLAIM-891 CLAIM-1319 ARG-246 CLAIM-755 CLAIM-756 — Proposed; the components a revision adds or must give standing to -->
+
+A18 §4 (ChatGPT, 2026-11-30) drafts a version 3 of this account, the
+revision the note above says is due. It is input to that synthesis review,
+not the revision. It adds CASE-326, CLAIM-891, CLAIM-892, CLAIM-1319 and
+ARG-246 to `integrates`, and gives CLAIM-761 and CLAIM-760 as Active. The
+assistant checked its figures against CASE-326 and CLAIM-892 (the erosion
+term εc[(1 − π) + π(σδ + φ)], and the cockpit and filing pairs 11.8/18,
+9.3/6, 34/45, 46/45, 45/45); they match. Three things a revision built
+from the draft must fix:
+
+- **CLAIM-605.** The draft's prose drops CLAIM-605 (Active, the withdrawal
+  deadline), which this account cites and integrates. Keep it.
+- **Standing.** The draft says CLAIM-755 "demonstrates" the separation of
+  economic from dynamical timescales and gives CLAIM-756 as "the proposed
+  account". Both are Proposed with warrant demonstrated. The revision
+  should say so, as it does for CLAIM-891.
+- **Voice.** The draft's wording is A's. Its one sentence beyond its
+  components, that the fixed-parameter erosion result need not hold where
+  erosion impairs verification, is held by ARG-246 and CLAIM-1319, and
+  should cite them.
+
+No change to `integrates`, the title or the status.
