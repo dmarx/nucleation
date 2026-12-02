@@ -104,3 +104,40 @@ undefined in all of them. [QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.m
 - That justice is only developmental: allocation remains, since "Additional
   infrastructure may itself require resources whose allocation raises
   questions of justice" (A37 §4).
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.22.3 and "Significance" §2
+
+<!-- inactive-ok-file: CLAIM-tmpf62fr CLAIM-tmpxq1nm CLAIM-624 CLAIM-tmpap8r1 — Proposed or new; the organizational conception of alignment and the entries filed from A54 this note names -->
+
+A54 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the sketch's
+Section 5, restates this claim and adds a third contribution beside it.
+"Significance" §2 lists "**Allocative justice** Appropriately adjudicate
+competing justified requirements under the existing organization.",
+"**Development of joint possibilities** Transform the organization so that
+previously incompatible justified requirements become jointly realizable
+through permissible means." and "**Development of effective standing**
+Develop the representational, governing and corrective capacities through
+which justified claims remain consequential." §5.22.3: "An organization can
+expand the possibilities available to its members while preserving an
+inadequate allocation of authority over those possibilities", so justice
+"can require developing representational distinctions, reliable
+information, independently maintained corrective mechanisms and
+appropriately authorized procedures of revision."
+
+What it adds, in A's voice: the first two are this claim's two responses;
+the third is not a relief of incompatibility at all, since the complex can
+stay the same while the participants' claims become more or less
+consequential. It is held in substance by CLAIM-tmpf62fr ("the standing of
+its participants ... and the organization of its authority" among what
+alignment realizes) and, as a duty, by CLAIM-624; and the capacities it
+names are those CLAIM-tmpap8r1 says support must preserve. So it is noted
+here rather than filed: it widens the list this claim's first sentence
+begins ("Besides allocating ...") and leaves its thesis unchanged.
+
+A premise this claim needs is now filed: CLAIM-tmpxq1nm, that joint
+infeasibility does not defeat a demand's warrant (A54 §5.15.4), without
+which "an incompatibility among justified demands" would lose a demand
+instead of posing a conflict to relieve. The assistant would propose
+adding it to this claim's `rests_on`; that waits on the owner. No change
+of status, statement or relations. The note is the assistant's (Claude,
+in this session), relaying A's text.
