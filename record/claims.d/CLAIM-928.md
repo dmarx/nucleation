@@ -11,13 +11,20 @@ statement: >-
   the record alone; a test of the improver's products does not see it shed
   its own checks; and when those checks are damaged, a record of what past
   moves cost keeps verification that an improver blind to it loses
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-140 as a delegated
     lead worker, from the run filed as CASE-348.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-388,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -39,6 +46,7 @@ date: '2026-11-22'
 line:
 - record-as-apparatus
 - distributed-agency
+- realizability
 grounds:
 - CASE-348
 bears_on:

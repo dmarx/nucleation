@@ -14,7 +14,7 @@ statement: >-
   the target is given time, quiet and a simpler presentation is a test that
   sorts a familiar class of manipulative tactics, though not a definition of
   manipulation, which no single mechanism yet gives (THEORY-225)
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -22,6 +22,15 @@ defeated_if: >-
   when the target has ample time and attention and the case is presented
   simply; or a load manipulation that leaves the effect of cue-based appeals
   unchanged when the argument quality is held fixed.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-070, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - persuasion-and-influence
 - cognition
@@ -31,6 +40,7 @@ date: '2026-11-27'
 line:
 - dependence-and-domination
 - learning-and-inquiry
+- distributed-agency
 - gamed-evaluators
 rests_on:
 - CLAIM-1424

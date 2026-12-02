@@ -13,7 +13,7 @@ statement: >-
   and 0 of 64 without production, and in no arrangement without the
   self-test; only destroying both capacities separates reciprocal from
   external maintenance
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -36,6 +36,14 @@ history:
     byte the stored one, and the 7 tests pass; every count quoted in
     the body was compared and matches. An executed study, with no
     premise of its own; nothing targets it.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-016, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 standing: documented
 kind: executed-study
 tags:
@@ -45,6 +53,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- pragmatic-transport
 variant_of:
 - CASE-186
 bears_on:

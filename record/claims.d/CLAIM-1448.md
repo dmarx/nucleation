@@ -12,11 +12,20 @@ statement: >-
   retention requirements as joins either keeps both grounds, which
   over-retains, or must state requirements on sets of entries, as
   alternative support sets or hyperedges
-version: 1
+version: 2
 role: counter
 warrant: demonstrated
 objects_to:
 - CLAIM-1389
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries records-of-inquiry as well, at ADR-085: it bears on
+    QUESTION-552, whose first line is records-of-inquiry, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - logic
 - databases
@@ -25,6 +34,7 @@ date: '2026-11-26'
 line:
 - record-as-apparatus
 - formal-apparatus
+- records-of-inquiry
 bears_on:
 - QUESTION-552
 summary: >-

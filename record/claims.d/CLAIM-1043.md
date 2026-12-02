@@ -12,7 +12,7 @@ statement: >-
   minimizes, so the rescaled and unrescaled networks learn different
   solutions, and which is better reverses between a main task using a sparse
   subset of the pretrained features and one using all of them
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -20,6 +20,13 @@ history:
     Filed by the lead run of 2026-11-23: the derivation that run draws
     from Lippl and Lindsey's Corollary 2 and their network's symmetry,
     with the run that checks it.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-495,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -36,6 +43,7 @@ tags:
 date: '2026-11-23'
 line:
 - learned-structure
+- realizability
 grounds:
 - THEORY-2305
 - CASE-407

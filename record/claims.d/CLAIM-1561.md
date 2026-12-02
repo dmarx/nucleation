@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpfdw8i
 title: 'Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -15,6 +15,15 @@ defeated_if: >-
   length of the suppression, with no recruitment, retraining or rebuilt
   relationships (LEAD-331); the lag after reform would then be the
   transient of learned expectations (CLAIM-1549) and nothing more.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries will-organization as well, at ADR-085: it bears on
+    QUESTION-045, whose first line is will-organization, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - epistemology
 - society-and-governance
@@ -24,6 +33,7 @@ line:
 - self-correction
 - readiness
 - distributed-agency
+- will-organization
 rests_on:
 - CLAIM-1559
 complements:

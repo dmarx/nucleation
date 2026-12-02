@@ -13,7 +13,7 @@ statement: >-
   important part of one's life, as it explains a promisee's power of
   release, so contractualism explains the allocation of powers at the price
   of taking that reason as an input it does not derive
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,6 +26,15 @@ defeated_if: >-
   less legitimate (reading (a), CLAIM-913). Not defeated by showing
   that the reason is substantive and not itself derived by the test,
   which this reading grants.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries dependence-and-domination as well, at ADR-085: it bears on
+    QUESTION-481, whose first line is dependence-and-domination, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - ethics
 - society-and-governance
@@ -33,6 +42,7 @@ date: '2026-11-22'
 line:
 - rightful-power
 - organizational-normativity
+- dependence-and-domination
 grounds:
 - CASE-336
 - THEORY-1967

@@ -10,7 +10,7 @@ statement: >-
   stipulated K sees nothing; on the fold, the tilt and the decaying capacity
   K comes from what the capacity maintains and its kernel from the
   capacity's own dynamics
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -18,6 +18,14 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-053 as a
     delegated lead worker. Script, tests and results under
     scratch/studies/lead-053/.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries organizational-normativity as well, at ADR-085: it bears on
+    QUESTION-128, whose first line is organizational-normativity, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 standing: documented
 kind: executed-study
 tags:
@@ -27,6 +35,7 @@ tags:
 date: '2026-11-22'
 line:
 - will-organization
+- organizational-normativity
 bears_on:
 - QUESTION-128
 summary: >-

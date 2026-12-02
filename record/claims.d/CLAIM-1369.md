@@ -11,7 +11,7 @@ statement: >-
   projections is not ten independent pieces of evidence, so which surfaces
   a search covers is a retrieval policy to be governed apart from what the
   record holds
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -21,6 +21,14 @@ history:
     assistant's, made on the working tree of 2026-11-26 with python3 -I
     (25 claims drawn with seed 1, each code searched in the 1,088 markdown
     pages under docs/).
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries nucleating-argument as well, at ADR-085: it bears on
+    QUESTION-109, whose first line is nucleating-argument, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -38,6 +46,7 @@ tags:
 date: '2026-11-26'
 line:
 - record-as-apparatus
+- nucleating-argument
 bears_on:
 - QUESTION-109
 summary: >-

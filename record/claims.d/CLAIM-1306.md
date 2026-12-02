@@ -11,7 +11,7 @@ statement: >-
   not different contributions, so an atlas of the record is organized around
   a few primary arguments with focused, cross-cutting and frontier views
   beside them rather than as a list of paper titles
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-25'
@@ -25,6 +25,14 @@ history:
     Gains the line scholarly-publishing: it is about evaluating and
     publishing research over a record, and the line's first synthesis
     (SYNTHESIS-126) integrates it. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Carries records-of-inquiry as well, at ADR-085: it bears on
+    QUESTION-258, whose first line is records-of-inquiry, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -39,6 +47,7 @@ date: '2026-11-25'
 line:
 - scholarly-publishing
 - record-as-apparatus
+- records-of-inquiry
 rests_on:
 - CLAIM-1292
 complements:

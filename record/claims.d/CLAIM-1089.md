@@ -11,13 +11,20 @@ statement: >-
   changed step sizes; so Lippl and Lindsey's case shows one learner whose
   developmental frontier depends on the procedure admitted, not two learners
   of equal present capability whose developmental frontiers differ
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
   note: >-
     Filed by the lead run of 2026-11-23, as the objection to the verdict
     that run leans to, and the alternative reading of the same check.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-495,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -32,6 +39,7 @@ tags:
 date: '2026-11-23'
 line:
 - learned-structure
+- realizability
 objects_to:
 - CLAIM-1013
 rests_on:

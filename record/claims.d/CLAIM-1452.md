@@ -15,7 +15,7 @@ statement: >-
   the consequences; and since that account holds that the stages need not
   come in order, it fits Denison and colleagues' finding that training order
   does not matter better than the ladder CLAIM-1438 first proposed
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,15 @@ defeated_if: >-
   stages describes, or a stage of the three that has no counterpart in it;
   or evidence that the stages occur in a fixed order in training on
   approval, so that the account's "need not come in order" does not fit.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-070, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - sycophancy
 - learning-theory
@@ -31,6 +40,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - organizational-normativity
+- distributed-agency
 - gamed-evaluators
 bears_on:
 - QUESTION-550

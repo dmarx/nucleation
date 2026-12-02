@@ -12,15 +12,27 @@ statement: >-
   later checkpoints are better now but cost more to teach new tasks
   (overconsolidation), and what exchange rates hold among these ways of
   spending work
-version: 1
+version: 2
 standing: stipulated
 kind: proposed-study
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency, realizability as well, at ADR-085: it
+    bears on QUESTION-338, whose first line is distributed-agency; it
+    bears on QUESTION-495, whose first line is realizability, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - learning-theory
 - representation-learning
 date: '2026-11-19'
 line:
 - learned-structure
+- distributed-agency
+- realizability
 draws_on:
 - THEORY-1353
 - THEORY-439

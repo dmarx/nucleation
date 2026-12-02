@@ -13,13 +13,21 @@ statement: >-
   loss; the update that hides a fact sits mainly in the routing into the
   memory, not at the read-out; and only gradient ascent, which damages the
   whole model, leaves forgetting that looks like loss
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant from the run of LEAD-043
     (CASE-371), as a delegated worker.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-010, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -43,6 +51,7 @@ date: '2026-11-22'
 line:
 - learned-structure
 - realizability
+- pragmatic-transport
 grounds:
 - CASE-371
 bears_on:

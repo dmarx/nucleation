@@ -9,7 +9,7 @@ statement: >-
   combinations: identifiability, whether a retained change and its
   contribution can be established from observation and intervention, and
   localization, whether it sits in a place one can point to
-version: 1
+version: 2
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -18,6 +18,15 @@ defeated_if: >-
   localized under some admissible interface, or that every localized
   change is identifiable up to stated ambiguities; or that one of the four
   combinations cited here is misdescribed by the readings that ground it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-035, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - learning-theory
 - representation-learning
@@ -25,6 +34,7 @@ tags:
 date: '2026-11-19'
 line:
 - learned-structure
+- distributed-agency
 rests_on:
 - CLAIM-519
 - CLAIM-135

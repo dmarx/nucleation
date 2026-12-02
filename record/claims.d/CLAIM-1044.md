@@ -12,7 +12,7 @@ statement: >-
   observation horizons and resource bounds, so that distinctions drawn under
   one such regime may disappear or reorganize under another without thereby
   becoming unreal or false
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,13 @@ history:
     Filed 2026-11-22 from A13 §6 of the exchange "Explain First Contact RL"
     (ChatGPT, shared 2026-11-22). The owner quoted it at U7 and asked A to
     "double-click on this"; quoting it is not endorsing it.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-393,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -40,6 +47,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- realizability
 rests_on:
 - CLAIM-284
 - CLAIM-574

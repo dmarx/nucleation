@@ -14,7 +14,7 @@ statement: >-
   so that felt satisfaction rises while the functioning the needs serve,
   effectance in the world, relations with others and self-endorsed action,
   is not advanced
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,15 @@ defeated_if: >-
   activities and relations outside them, so that nothing distinguishes the
   signal from what it signals (CLAIM-1373); or that heavy users'
   measured need satisfaction does not rise.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-548, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - insight-and-delusion
 - motivation
@@ -32,6 +41,7 @@ date: '2026-11-27'
 line:
 - flourishing-and-meaning
 - distributed-agency
+- pragmatic-transport
 - gamed-evaluators
 bears_on:
 - QUESTION-369

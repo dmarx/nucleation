@@ -10,7 +10,7 @@ statement: >-
   boundaries between them and no single executive over them, and since what
   can separate one perspective from another is relative to the tests that
   can be afforded, so is the self's apparent division into them
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -19,6 +19,13 @@ history:
     Contact RL" (ChatGPT, shared 2026-11-22), in the colloquial reading of
     "sloppy". Filed beside CLAIM-1174, the technical reading, as an
     alternative.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-393,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: supposed
 warrant: interpretive
 tags:
@@ -28,6 +35,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- realizability
 rests_on:
 - CLAIM-574
 bears_on:

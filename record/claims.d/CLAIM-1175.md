@@ -14,7 +14,7 @@ statement: >-
   factorizations, and the self can acquire new distinctions and channels
   through their interaction, changing the structure in which later
   perspectives become possible
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -22,6 +22,13 @@ history:
     Filed 2026-11-22 from A15 of the exchange "Explain First Contact RL"
     (ChatGPT, shared 2026-11-22), A's answer to the owner's U7 ("double-click
     on this"), as its revision of CLAIM-1044.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-393,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -42,6 +49,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- realizability
 rests_on:
 - CLAIM-284
 - CLAIM-532

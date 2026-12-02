@@ -38,7 +38,16 @@ defeated_if: >-
   indicator's loss of information about what was really wanted; or cases in
   which no comparison can separate a change in the process from a change in
   the indicator's relation to it.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries learned-structure as well, at ADR-085: it bears on
+    QUESTION-549, whose first line is learned-structure, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - search-and-ranking
 - society-and-governance
@@ -46,6 +55,7 @@ tags:
 date: '2026-11-27'
 line:
 - organizational-normativity
+- learned-structure
 - gamed-evaluators
 summary: >-
   The owner, 2026-11-27: "relate SEO to Goodhart's law and Campbell's law".
