@@ -46,7 +46,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1250 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: ARG-258 ARG-259 ARG-260 CLAIM-1220 CLAIM-1250 CLAIM-1253 CLAIM-1254 CLAIM-1255 CLAIM-1266 CLAIM-1294 CLAIM-1295 CLAIM-1301 CLAIM-1313 CLAIM-1315 TERM-178 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
+<!-- inactive-ok-file: ARG-258 ARG-259 ARG-260 CLAIM-1220 CLAIM-1253 CLAIM-1254 CLAIM-1255 CLAIM-1266 CLAIM-1294 CLAIM-1295 CLAIM-1301 CLAIM-1313 CLAIM-1315 TERM-178 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
 # CLAIM-1274: Framework can diagnose conservative theories
 

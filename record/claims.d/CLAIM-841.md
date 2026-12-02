@@ -114,7 +114,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2202 THEORY-2201 THEORY-2198 THEORY-2199 THEORY-2206 THEORY-2197 THEORY-2203 THEORY-2194 THEORY-2195 NOTE-2285 NOTE-2295 ARG-195 ARG-197 ARG-198 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22, their arguments, and the claim filed beside this one -->
 <!-- inactive-ok-file: THEORY-2179 ARG-178 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld, the argument on this claim and the record's sandpile reproduction -->
 <!-- inactive-ok-file: CLAIM-769 — Proposed; power-law relaxation from a spread of rates -->
-<!-- inactive-ok-file: CLAIM-803 CLAIM-795 — filed from the same exchange on 2026-11-21, Proposed -->
+<!-- inactive-ok-file: CLAIM-795 — filed from the same exchange on 2026-11-21, Proposed -->
 
 # CLAIM-841: A power law alone does not indicate criticality
 

@@ -90,7 +90,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-684 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: CLAIM-677 CLAIM-685 CLAIM-684 TERM-120 ARG-104 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: CLAIM-677 CLAIM-685 TERM-120 ARG-104 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-545 — Proposed; the record's account of self-direction, cited with its standing -->
 
 # CLAIM-688: Declining a technology may need coordination

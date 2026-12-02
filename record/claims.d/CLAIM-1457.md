@@ -90,7 +90,6 @@ cannot be confined to it, and only the first remedy remains.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §2
 
-<!-- inactive-ok-block: CLAIM-1400 — Proposed; the jurisdiction claim and the shortcut account -->
 
 A18 §2 (ChatGPT, 2026-11-30) qualifies the statement's "exactly where".
 "Consider a hypothetical classifier that predicts a person's likely

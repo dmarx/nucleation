@@ -57,7 +57,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1530 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1393 CLAIM-1087 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1524: Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it

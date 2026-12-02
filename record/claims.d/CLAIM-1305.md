@@ -62,7 +62,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1339 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1339 — Proposed; A's claims filed with this fill from the exchange of 2026-11-24 -->
 
 # CLAIM-1305: Coupling alone cannot outlast representation
 
