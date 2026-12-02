@@ -43,6 +43,7 @@ date: '2026-11-27'
 line:
 - pragmatic-transport
 - distributed-agency
+- gamed-evaluators
 summary: >-
   Offered after the reading of 2026-11-27 and filed at the owner's word
   ("file the ideas"). It binds [QUESTION-548](../questions.d/QUESTION-548.md)'s three alternatives on

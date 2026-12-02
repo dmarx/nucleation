@@ -17,6 +17,7 @@ tags:
 date: '2026-11-27'
 line:
 - organizational-normativity
+- gamed-evaluators
 summary: >-
   Named for Campbell's law (Campbell 1979, [LIT-3284](../literature.d/LIT-3284.md), registered and
   unread), in the wording the assistant recalls: "the more any quantitative

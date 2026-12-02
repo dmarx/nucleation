@@ -40,6 +40,7 @@ tags:
 date: '2026-11-27'
 line:
 - pragmatic-transport
+- gamed-evaluators
 summary: >-
   Morrin and colleagues' contrast, "we are likely past the point where
   delusions happen to be about machines, and already entering an era when

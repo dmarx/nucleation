@@ -56,6 +56,7 @@ date: '2026-11-27'
 line:
 - organizational-normativity
 - learned-structure
+- gamed-evaluators
 summary: >-
   The owner, 2026-11-27: "relate SEO to Goodhart's law and Campbell's law".
   The record held both names in passing, [CLAIM-1375](../claims.d/CLAIM-1375.md)'s table of four

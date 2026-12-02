@@ -39,6 +39,7 @@ line:
 - transient-support
 - flourishing-and-meaning
 - pragmatic-transport
+- gamed-evaluators
 bears_on:
 - QUESTION-548
 rests_on:

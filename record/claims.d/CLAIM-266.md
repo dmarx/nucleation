@@ -54,6 +54,7 @@ date: '2026-10-13'
 line:
 - formal-apparatus
 - records-of-inquiry
+- gamed-evaluators
 grounds:
 - CASE-041
 summary: 'The general content of [CLAIM-149](CLAIM-149.md), filed alone under [ADR-040](../decisions.d/ADR-040.md) so that

@@ -40,6 +40,7 @@ date: '2026-11-25'
 line:
 - record-as-apparatus
 - scholarly-publishing
+- gamed-evaluators
 rests_on:
 - CLAIM-402
 - CLAIM-266

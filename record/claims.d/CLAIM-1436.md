@@ -30,6 +30,7 @@ date: '2026-11-27'
 line:
 - dependence-and-domination
 - distributed-agency
+- gamed-evaluators
 rests_on:
 - CLAIM-1404
 - CLAIM-1358

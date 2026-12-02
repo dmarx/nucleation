@@ -31,6 +31,7 @@ tags:
 date: '2026-11-27'
 line:
 - learned-structure
+- gamed-evaluators
 bears_on:
 - QUESTION-493
 rests_on:

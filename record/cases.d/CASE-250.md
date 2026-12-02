@@ -21,6 +21,7 @@ date: '2026-11-12'
 line:
 - will-organization
 - distributed-agency
+- gamed-evaluators
 illustrates:
 - CLAIM-523
 - CLAIM-404

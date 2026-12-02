@@ -14,6 +14,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - organizational-normativity
+- gamed-evaluators
 summary: >-
   The owner, 2026-11-27: "SEO as a strategic game". The record holds the
   pieces apart: performative prediction ([THEORY-839](../theory.d/THEORY-839.md), [THEORY-861](../theory.d/THEORY-861.md)),

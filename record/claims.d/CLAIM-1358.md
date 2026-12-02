@@ -41,6 +41,7 @@ line:
 - dependence-and-domination
 - learning-and-inquiry
 - distributed-agency
+- gamed-evaluators
 rests_on:
 - CLAIM-1424
 - CLAIM-1408

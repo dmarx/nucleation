@@ -16,6 +16,7 @@ tags:
 date: '2026-11-19'
 line:
 - will-organization
+- gamed-evaluators
 advances:
 - QUESTION-071
 - CLAIM-022

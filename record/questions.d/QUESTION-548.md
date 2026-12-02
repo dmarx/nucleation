@@ -15,6 +15,7 @@ line:
 - pragmatic-transport
 - distributed-agency
 - transient-support
+- gamed-evaluators
 summary: >-
   The owner, 2026-11-26: "does nucleation investigate the llm psychosis
   phenomenon?", and, told it does not, "relate to cultural attractors and

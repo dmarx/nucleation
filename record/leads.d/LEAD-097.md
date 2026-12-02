@@ -18,6 +18,7 @@ date: '2026-11-19'
 line:
 - organizational-normativity
 - distributed-agency
+- gamed-evaluators
 advances:
 - CLAIM-614
 - CLAIM-624

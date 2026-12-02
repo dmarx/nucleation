@@ -47,6 +47,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - organizational-normativity
+- gamed-evaluators
 summary: >-
   Filed when the owner connected shortcut learning to the record's account
   of paperclip maximization (2026-11-27). The connection holds

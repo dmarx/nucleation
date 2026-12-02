@@ -121,6 +121,7 @@ line:
 - dependence-and-domination
 - will-organization
 - rightful-power
+- gamed-evaluators
 works:
 - capability-restraint-relational-freedom
 - governance-of-becoming

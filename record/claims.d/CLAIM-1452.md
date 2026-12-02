@@ -41,6 +41,7 @@ line:
 - learned-structure
 - organizational-normativity
 - distributed-agency
+- gamed-evaluators
 bears_on:
 - QUESTION-550
 - QUESTION-070

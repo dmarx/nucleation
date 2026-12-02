@@ -29,6 +29,7 @@ date: '2026-11-26'
 line:
 - dependence-and-domination
 - organizational-normativity
+- gamed-evaluators
 rests_on:
 - CLAIM-1334
 - CLAIM-348

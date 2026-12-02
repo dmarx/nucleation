@@ -24,6 +24,7 @@ date: '2026-11-26'
 line:
 - distributed-agency
 - organizational-normativity
+- gamed-evaluators
 illustrates:
 - CLAIM-1430
 reported_in:
