@@ -13,14 +13,14 @@ summary: >-
   its neighbours', coverage, what was filed since the account's last
   revision, integrated components since retired, load-bearing members,
   and open questions with the answers offered. Those parts are also what
-  drifts, as DP-002 predicts of a hand-maintained projection. A generated
+  drifts, as [DP-002](../../docs/design-principles.md#dp-2) predicts of a hand-maintained projection. A generated
   line view now derives them (scratch/formal/line_view.py, first run on
   readiness). A synthesis keeps only what the view cannot give:
   - the links its components state in prose and not in a field;
   - how the line's separate chains answer its question;
   - the absences that matter.
   A review that finds a link stated only in prose turns it into a
-  relation where a scheme has one. A synthesis is accepted by DP-004's
+  relation where a scheme has one. A synthesis is accepted by [DP-004](../../docs/design-principles.md#dp-4)'s
   check, which a view would fail. Reviews are made when an executive
   summary, a manuscript or a filing needs a line, or when the view flags
   one, not as a sweep of every line. Rejected: a periodic review of every
@@ -34,8 +34,8 @@ summary: >-
 
 The record's 135 SYNTHESIS entries are its accounts of lines and their
 parts. A synthesis states its scope's argument as one argument and adds
-nothing of its own (ADR-084, ADR-151). An executive summary is the
-reading of one account for a reader outside the record (ADR-156).
+nothing of its own ([ADR-084](ADR-084.md), [ADR-151](ADR-151.md)). An executive summary is the
+reading of one account for a reader outside the record ([ADR-156](ADR-156.md)).
 
 Polishing twenty-one draft summaries from the exchange "Propose Executive
 Summaries" (2026-12-02) found that most accounts lag their lines:
@@ -45,7 +45,7 @@ Summaries" (2026-12-02) found that most accounts lag their lines:
 - formal-apparatus's leaves about 300 of about 490 outside it;
 - rightful-power's maps one dialogue and leaves out about 50 later
   members;
-- readiness's lists CLAIM-632 as Proposed, though it is Active.
+- readiness's lists [CLAIM-632](../claims.d/CLAIM-632.md) as Proposed, though it is Active.
 
 A summary can be faithful to such an account and still not to its line.
 None of the 135 accounts is Current, so the owner has not reviewed the
@@ -72,7 +72,7 @@ the entries carrying that `line` would derive. The answer has two halves.
   question;
 - which absent links matter.
 
-The derivable half is what drifts. DP-002 says a hand-maintained
+The derivable half is what drifts. [DP-002](../../docs/design-principles.md#dp-2) says a hand-maintained
 projection of a source of truth drifts, and these accounts did. The
 underivable half changes only when the argument does.
 
@@ -106,7 +106,7 @@ underivable half changes only when the argument does.
   - what is not stated on the record that a reader would expect.
 
   It does not restate membership, standing or coverage, which the view
-  gives. This sharpens ADR-151's integration rule: what is not argument
+  gives. This sharpens [ADR-151](ADR-151.md)'s integration rule: what is not argument
   is the view's.
 - **A review turns prose links into relations.** When a review finds a
   link stated only in a component's prose, it writes the relation where
@@ -115,19 +115,19 @@ underivable half changes only when the argument does.
   the hand-kept part shrinks. Changing an entry's relations follows the
   usual rules: a held entry's change waits on the owner.
 - **Acceptance by a check a view would fail.** A synthesis is accepted
-  by DP-004's check for syntheses: delete a step, and a later step loses
+  by [DP-004](../../docs/design-principles.md#dp-4)'s check for syntheses: delete a step, and a later step loses
   its footing. A list of components passes "names every member" but
   fails this. A synthesis whose content the view already gives is a view
   and is not hand-kept.
 - **Reviews on demand.** A line's account is reviewed when:
   - an executive summary of it is written, in the same pull request, as
-    ADR-156 implies;
+    [ADR-156](ADR-156.md) implies;
   - a manuscript chapter needs it;
-  - a filing advances it (ADR-151);
+  - a filing advances it ([ADR-151](ADR-151.md));
   - or the view flags it: more than one account of the line, or under
     half of its in-force members in its account.
 
-  The periodic sweep of ADR-078 continues for its two arms, claims that
+  The periodic sweep of [ADR-078](ADR-078.md) continues for its two arms, claims that
   are accounts and integrations held in parts. Its coverage question is
   answered by the view.
 
@@ -142,10 +142,10 @@ underivable half changes only when the argument does.
 - **Generate the synthesis outright.** This would end the drift, but it
   loses what the view cannot give: the prose links, the arrangement and
   the absences. That is what a reader of a summary or a manuscript
-  needs. A generated synthesis would be the counterfeit DP-004 warns of:
+  needs. A generated synthesis would be the counterfeit [DP-004](../../docs/design-principles.md#dp-4) warns of:
   the shape of an account without the argument.
 - **A lint rule that fails a stale account.** This would walk the norm
-  up a rung (DP-003). But staleness is the normal state between filings
+  up a rung ([DP-003](../../docs/design-principles.md#dp-3)). But staleness is the normal state between filings
   and reviews, and a red check on every unrelated pull request would
   block work to protect a narrative artifact. A warning in the generated
   view does the job until a rule earns its place.
@@ -154,19 +154,19 @@ underivable half changes only when the argument does.
 
 - **The first application is in this decision's pull request:** the
   view of readiness, at `scratch/line-views/readiness.md`. It shows:
-  - **Two accounts of the line, and none unites them:** SYNTHESIS-031,
-    the line's account, and SYNTHESIS-124, the drills and use-based
+  - **Two accounts of the line, and none unites them:** [SYNTHESIS-031](../syntheses.d/SYNTHESIS-031.md),
+    the line's account, and [SYNTHESIS-124](../syntheses.d/SYNTHESIS-124.md), the drills and use-based
     budgets account. The polisher of readiness's summary found this by
     reading.
-  - **Retired accounts:** SYNTHESIS-009 and SYNTHESIS-010.
+  - **Retired accounts:** [SYNTHESIS-009](../syntheses.d/SYNTHESIS-009.md) and [SYNTHESIS-010](../syntheses.d/SYNTHESIS-010.md).
   - **Neighbouring accounts:** four, among them two exchange accounts
-    (SYNTHESIS-122, SYNTHESIS-125).
+    ([SYNTHESIS-122](../syntheses.d/SYNTHESIS-122.md), [SYNTHESIS-125](../syntheses.d/SYNTHESIS-125.md)).
   - **Coverage:** 155 members and 79 in force. 41 are in the line's
     account. 38 are not, of which 7 are in a neighbouring account and
     12 were filed since 2026-11-23. The most relied on of the 38 is
-    CLAIM-1157 (4 rest on it).
-  - **Load-bearing members outside the account:** CLAIM-1360, CASE-424,
-    CLAIM-1148, CLAIM-1256 and CLAIM-1575.
+    [CLAIM-1157](../claims.d/CLAIM-1157.md) (4 rest on it).
+  - **Load-bearing members outside the account:** [CLAIM-1360](../claims.d/CLAIM-1360.md), [CASE-424](../cases.d/CASE-424.md),
+    [CLAIM-1148](../claims.d/CLAIM-1148.md), [CLAIM-1256](../claims.d/CLAIM-1256.md) and [CLAIM-1575](../claims.d/CLAIM-1575.md).
 
   A review of readiness would start from this list.
 - **Follow-up tooling.** The view is a script for now. Making it a
@@ -176,7 +176,7 @@ underivable half changes only when the argument does.
   would load once and render all lines.
 - **The synthesis-review skill changes when this is adopted.** Its first
   stage starts from the line view. Its fourth stage adds the conversion
-  of prose links into relations and the DP-004 acceptance check.
+  of prose links into relations and the [DP-004](../../docs/design-principles.md#dp-4) acceptance check.
 - **The twenty-one polished summaries** in the workshop pull request are
   made EXECs line by line, each with its line's review, starting from
   its view.
