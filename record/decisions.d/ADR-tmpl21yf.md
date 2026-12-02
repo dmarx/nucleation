@@ -76,7 +76,7 @@ integration. Its topics are unchanged.
   threads a handle without five more lines.
 - **Move the thread entries off their own lines.** This is what the first
   black-sheep sections proposed. It treats `line` as single-valued, which
-  it is not (ADR-tmprvith, version 3).
+  it is not ([ADR-tmprvith](ADR-tmprvith.md), version 3).
 
 ## Consequences
 
