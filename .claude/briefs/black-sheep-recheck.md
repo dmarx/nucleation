@@ -1,12 +1,22 @@
 ---
 name: black-sheep-recheck
-version: 1
+version: 2
 status: current
 purpose: >-
   Re-check an existing summary's black-sheep section under the corrected
   test (ADR-tmprvith v3), rewriting the section in place without touching
   the summary's other sections.
-used: []
+used:
+- date: '2026-12-02'
+  pr: https://github.com/dmarx/nucleation/pull/913
+  outcome: >-
+    v1, all twenty lines, nine workers. Most first-pass moves were
+    reversed into keeps or added lines; no member was left without a line.
+    Flaws found, fixed in v2: workers could not update "Gaps for the
+    record", which kept describing the old moves; two summaries had no
+    "Members gone through" or "For the owner" part; a worker proposed a
+    line-wide sweep the owner had already ruled and applied; one worker
+    applied a test of its own narrower than the blurb.
 ---
 
 # Brief: re-check a summary's black-sheep section
@@ -18,6 +28,9 @@ used: []
 - `{VIEW}`: the line's view.
 - `{LINE}`: the line.
 - `{DECISION}`: the path of ADR-tmprvith, if it is not yet in `{TREE}`.
+- `{RULINGS}` (optional): owner rulings already applied that bear on
+  membership, such as a line-wide sweep, so the worker does not propose
+  them again.
 
 ## Why
 
@@ -36,15 +49,22 @@ questions. Lines are many-valued.
   commands. You need no network.
 - Edit only `{SUMMARY}`, and in it only these parts:
   - the "Black sheep" section;
-  - the "Members gone through" and "For the owner" parts of its workshop
-    notes, where the recheck changes them;
+  - the "Members gone through", "For the owner" and "Gaps for the
+    record" parts of its workshop notes, where the recheck changes them.
+    If the summary lacks one of these parts (an experiment's notes are
+    shaped differently), put what it would hold in "Recheck", and mark
+    any older note the recheck supersedes as superseded;
   - a new workshop-notes subsection, "Recheck".
 
   Leave the six sections of the summary as they are.
 
 ## What to do
 
-1. Read ADR-tmprvith's black-sheep test (at `{DECISION}`, or in
+1. Apply the test as the decision states it, judged by the blurb and the
+   line's questions. Use no narrower test of your own (for example, "true
+   only inside one line's model"). If you think the blurb should be
+   narrower, say so under "For the owner" and judge by it as written.
+   Read ADR-tmprvith's black-sheep test (at `{DECISION}`, or in
    `record/decisions.d/`), the
    line's blurb in `luria.yaml` under `lines:` → `{LINE}`, and the line's
    open questions in `{VIEW}`.
@@ -84,8 +104,20 @@ Under 30 lines:
 
 ## Known failure modes
 
-None yet.
+- **Stale gap notes** (v1): the black-sheep section was rewritten, but
+  "Gaps for the record" still described the first pass's moves.
+- **Missing note parts** (v1): experiment summaries had no "Members gone
+  through" or "For the owner", and an older note still named the old
+  black sheep.
+- **Re-proposing a ruling** (v1): a worker proposed the gamed-evaluators
+  sweep, which the owner had ruled and was already applied in another
+  pull request. Pass rulings as `{RULINGS}`.
+- **A private test** (v1): one worker kept a first-pass test narrower than
+  the blurb; another worker withdrew it. The decision's test is the only
+  test.
 
 ## Changes
 
+- v2 (2026-12-02): gap notes are in scope; missing note parts handled;
+  `{RULINGS}` parameter; no private tests. After its first run.
 - v1 (2026-12-02): first version.
