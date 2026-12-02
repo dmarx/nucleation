@@ -66,7 +66,7 @@ iterated on and the versions that work can be reused.
   paraphrase the brief. A paraphrase is an unreviewed version.
 - **A brief is fixed where its flaw shows.** The pull request of the run
   that exposed the flaw bumps the version, records the failure mode and
-  the change, and adds the run to `used`. That is DP-003 applied to the
+  the change, and adds the run to `used`. That is [DP-003](../../docs/design-principles.md#dp-3) applied to the
   record's own delegation: a correction made twice becomes part of the
   brief.
 - **Retire by status, never by deletion.** A retired brief keeps its text
