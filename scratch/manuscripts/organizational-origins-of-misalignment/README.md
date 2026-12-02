@@ -2,7 +2,7 @@
 
 # The Organizational Origins of Misalignment: working directory
 
-**Status: outline v3, for the owner to workshop before drafting**
+**Status: outline v4, for the owner to workshop before drafting**
 (write-manuscript step 2a, ADR-tmp5zynh). `OUTLINE.md` is seeded from
 ChatGPT's A43 of the exchange "Propose Executive Summaries" (2026-11-30),
 kept verbatim in `motivating/A43-outline.md`, as audited in the exchange's
