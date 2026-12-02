@@ -133,7 +133,7 @@ originality" (A5 §9).
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-This claim now names THEORY-tmpwjmej in `grounds`: the account the record
+This claim now names [THEORY-tmpwjmej](../theory.d/THEORY-tmpwjmej.md) in `grounds`: the account the record
 expects from Hardwig, filed from the assistant's prior knowledge and not yet
 read. The owner directed (2026-12-02) that expected readings may be built
 on; the claim carries the reading's Proposed standing, and the dependence is

@@ -26,7 +26,7 @@ summary: >-
 
 On 2026-11-26 the owner directed that works registered Deferred could
 still carry "the theories we expect to draw from them". The first such
-THEORYs (THEORY-2312 and its batch) said each "grounds nothing until"
+THEORYs ([THEORY-2312](../theory.d/THEORY-2312.md) and its batch) said each "grounds nothing until"
 the work is read. That clause was the assistant's, not the owner's, and
 the brief `expected-readings` v1 copied it into 44 more on 2026-12-02.
 Reading the result, the owner said:
@@ -70,8 +70,8 @@ Reading the result, the owner said:
   clause is replaced in all 55 expected readings (the 44 of 2026-12-02 and
   the 11 of 2026-11-26); seven claims filed from the exchange
   "Philosophical Discourse on Care Transfer" name expected readings in
-  `grounds` (CLAIM-tmpvayd6, CLAIM-tmpxrinu, CLAIM-tmpdoodk, CLAIM-tmpkb1yi,
-  CLAIM-tmpeb2tg, CLAIM-tmpr75ah, CLAIM-tmpxq83q), and CASE-tmprgul5 draws
+  `grounds` ([CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md), [CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md), [CLAIM-tmpdoodk](../claims.d/CLAIM-tmpdoodk.md), [CLAIM-tmpkb1yi](../claims.d/CLAIM-tmpkb1yi.md),
+  [CLAIM-tmpeb2tg](../claims.d/CLAIM-tmpeb2tg.md), [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md), [CLAIM-tmpxq83q](../claims.d/CLAIM-tmpxq83q.md)), and [CASE-tmprgul5](../cases.d/CASE-tmprgul5.md) draws
   on one; the brief `expected-readings` is v2.
 - A reading review can rank Deferred works by how much rests on their
   expected readings.

@@ -106,7 +106,7 @@ separates the duty from these institutional conditions.
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-This claim now names THEORY-tmp1ofkp in `grounds`: the account the record
+This claim now names [THEORY-tmp1ofkp](../theory.d/THEORY-tmp1ofkp.md) in `grounds`: the account the record
 expects from Braverman, filed from the assistant's prior knowledge and not yet
 read. The owner directed (2026-12-02) that expected readings may be built
 on; the claim carries the reading's Proposed standing, and the dependence is
