@@ -202,7 +202,7 @@ decision census to it is rejected (ARG-266).
 
 - **Whether the grammar has settled or entrenched.** Its rate of change
   has fallen (CASE-178); whether that shows a grammar that fits or one
-  that now costs more to revise is asked by no entry (see the gaps).
+  that now costs more to revise is asked by no entry.
 
 - **What the coupling of schema change to decision does** (QUESTION-458),
   against argumentation-governed and performance-gated evolution.
@@ -230,7 +230,7 @@ decision census to it is rejected (ARG-266).
   census was coded by an instance of the same model that files.
 - **Reading the type-theoretic sources** the specification account states
   from memory (LEAD-215).
-- **A status review** of the six promotion candidates and seven derived
+- **A status review** of the fifteen promotion candidates and seven derived
   claims, and the owner's ruling on leads carried out but still Open
   (LEAD-122, LEAD-140, LEAD-199).
 

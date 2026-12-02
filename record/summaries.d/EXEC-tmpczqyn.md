@@ -13,7 +13,7 @@ bears_on:
 - QUESTION-542
 - QUESTION-534
 ---
-<!-- inactive-ok-file: ADR-143 ARG-272 CLAIM-1215 CLAIM-1223 CLAIM-1224 CLAIM-1226 CLAIM-1229 CLAIM-1242 CLAIM-1258 CLAIM-1273 CLAIM-1283 CLAIM-1290 CLAIM-1291 CLAIM-1292 CLAIM-1304 CLAIM-1306 CLAIM-1323 CLAIM-1325 CLAIM-1330 CLAIM-1344 CLAIM-1346 CLAIM-1483 CLAIM-1485 CLAIM-1524 CLAIM-1528 CLAIM-1530 CLAIM-1534 CLAIM-1539 CLAIM-1540 CLAIM-1542 CLAIM-1572 CLAIM-1573 CLAIM-178 DISTINCTION-009 TERM-175 TERM-202 — Proposed; cited where the summary reports it or proposes a change to it -->
+<!-- inactive-ok-file: CLAIM-1228 ADR-143 ARG-272 CLAIM-1215 CLAIM-1223 CLAIM-1224 CLAIM-1226 CLAIM-1229 CLAIM-1242 CLAIM-1258 CLAIM-1273 CLAIM-1283 CLAIM-1290 CLAIM-1291 CLAIM-1292 CLAIM-1304 CLAIM-1306 CLAIM-1323 CLAIM-1325 CLAIM-1330 CLAIM-1344 CLAIM-1346 CLAIM-1483 CLAIM-1485 CLAIM-1524 CLAIM-1528 CLAIM-1530 CLAIM-1534 CLAIM-1539 CLAIM-1540 CLAIM-1542 CLAIM-1572 CLAIM-1573 CLAIM-178 DISTINCTION-009 TERM-175 TERM-202 — Proposed; cited where the summary reports it or proposes a change to it -->
 
 # EXEC-tmpczqyn: Scholarly publishing over governed records
 
@@ -173,7 +173,7 @@ are the owner's and are argued, not tested.
 
 - **Both root questions.** QUESTION-542 has the Proposed claims of the
   third step bearing on it and no answer offered. QUESTION-534 has
-  nothing related to it at all.
+  only CLAIM-1228 bearing on it, and no answer offered.
 - **Whether the owner's split of publisher, journal and editor is new.**
   It rebuilds a decoupling with prior art: the four-function account of
   scholarly communication, overlay journals, and research records such as

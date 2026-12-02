@@ -190,7 +190,7 @@ This summary reads these strands as partial answers to QUESTION-373:
 each is a way the capacity to cross a barrier moves inside the system,
 by storing work, by learning or by building the capacities a difference
 needs to matter. No relation on the record says so; the reading is the
-writer's (see "For the owner").
+writer's, offered to the owner as a candidate claim.
 
 ## Its standing
 
@@ -246,7 +246,7 @@ interpretive.
 
 ## What is open
 
-- **No question is answered.** The line holds 42 open questions and none
+- **No question is answered.** The line holds 44 open questions and none
   has an answer offered, though several have claims bearing on them.
 - **Who supplies the resource** (QUESTION-373), and **creating against
   cheapening** (QUESTION-392).
@@ -277,8 +277,8 @@ interpretive.
 
 ## What would move it next
 
-- **A status review** of the five load-bearing Proposed entries and the
-  21 derived ones, with the owner's choices between CLAIM-1058 and
+- **A status review** of the twelve promotion candidates and the 25
+  derived ones, with the owner's choices between CLAIM-1058 and
   CLAIM-1088, CLAIM-1090 and CLAIM-1078, and CLAIM-983 and CLAIM-986.
 - **The comparison CLAIM-576 waits on**, and LEAD-246: profiles of two
   organizations matched on their ordinary behaviour, probed at rising
@@ -293,7 +293,7 @@ interpretive.
   (LEAD-263), and extending that model to a store its own use updates
   (LEAD-237).
 - **Closing what was done.** Eleven of the line's leads were carried out
-  in November 2026 and are still marked Open (see the notes).
+  in November 2026 and are still marked Open.
 
 ## Where to read more
 

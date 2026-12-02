@@ -61,7 +61,7 @@ cannot identify waste (CLAIM-561); and dispatching and then cancelling can
 each be optimal on what was known when each was done (CLAIM-559).
 
 **Reaching costs more than holding.** The line's root, and the entry most
-of the rest rests on (eighteen entries), is a result about transitions
+of the rest rests on (seventy-five entries, counted through the chain), is a result about transitions
 (CLAIM-571). For one resource that must be held at every moment, the
 threshold for reaching a configuration is the least, over the admissible
 paths to it, of the peak requirement along the path, and it is infinite
