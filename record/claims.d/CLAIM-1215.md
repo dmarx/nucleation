@@ -11,7 +11,7 @@ statement: >-
   counts, and a system that is to stay adequate must govern revisions of its
   own rules of representation and evaluation as well as of the claims it
   holds
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -20,6 +20,13 @@ history:
     tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
     atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
     documented as a line. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-534, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -37,6 +44,8 @@ line:
 rests_on:
 - CLAIM-469
 - CLAIM-419
+bears_on:
+- QUESTION-534
 summary: >-
   A24 of the exchange "Hyper article interpretation" (2026-11-22),
   answering the owner's U12: "a publishing system determines which

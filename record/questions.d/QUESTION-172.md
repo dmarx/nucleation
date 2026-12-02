@@ -4,13 +4,23 @@ status: Open
 formerly:
 - QUESTION-tmpq0kil
 title: "Does a transient change to one regulator, released with the environment held fixed, leave a bacterium's other genes in a changed expression state for many generations once slow return is excluded?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries transient-support as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - complex-systems
 - network-science
 - natural-sciences
 date: '2026-10-19'
-line: nucleating-argument
+line:
+- nucleating-argument
+- transient-support
 summary: >-
   The promotion condition formerly on [THEORY-178](../theory.d/THEORY-178.md), moved here when [THEORY-178](../theory.d/THEORY-178.md)
   was narrowed to the Boolean model ensemble it was shown in and promoted on

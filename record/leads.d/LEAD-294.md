@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpe579v
 title: "Replay forgetting policies over the record's history: at past dates, cool by age, standing, recent activity, structural reachability or a combination, using only what was known then, and measure which later-used entries each would have cooled and at what recovery cost"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -13,6 +13,13 @@ history:
     "Alignment consequences brainstorm" (ChatGPT, 2026-11-26). The
     equal-budget comparison, the outcome definitions and the criteria are
     the assistant's (Claude, in this session).
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries records-of-inquiry as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 stage: costed
 method:
 - empirical
@@ -24,6 +31,7 @@ tags:
 date: '2026-11-26'
 line:
 - record-as-apparatus
+- records-of-inquiry
 advances:
 - CLAIM-1394
 - QUESTION-552

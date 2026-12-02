@@ -14,7 +14,7 @@ statement: >-
   constitute any coherent composite orientation at all, so that a
   collection of affectively organized processes need not be an affectively
   unified organization
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -25,6 +25,14 @@ defeated_if: >-
   only in the aggregation rule; or a case of the third kind, composite
   frustration with every constituent satisfied, shown to involve some
   constituent whose own concerns are frustrated after all.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-030, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - emotion-and-affect
 - social-ontology
@@ -38,6 +46,7 @@ rests_on:
 complements:
 - CLAIM-060
 - CLAIM-368
+- CLAIM-030
 uses:
 - TERM-192
 bears_on:

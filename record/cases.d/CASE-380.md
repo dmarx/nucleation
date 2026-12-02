@@ -13,13 +13,20 @@ statement: >-
   withheld, timing parts first and the outcome only past the deadline; with
   anticipation the first difference moves to the ruling and then to the
   executive's own act
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-168. The model,
     tests, results and a README are under scratch/studies/lead-168/.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 standing: documented
 kind: executed-study
 tags:
@@ -30,6 +37,7 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - dependence-and-domination
+- rightful-power
 illustrates:
 - CLAIM-462
 - CLAIM-414

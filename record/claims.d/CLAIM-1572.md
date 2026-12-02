@@ -11,7 +11,7 @@ statement: >-
   (TERM-196) retains how the content came to be there, so a curated
   collection can be kept as a versioned query with an append-only history
   of editorial actions, and curation becomes part of the record it curates
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   considered important, which recommendations were revised, who
   identified a result first, and why each was included), so that
   provenance adds nothing a cache of outputs lacks.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1344, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - databases
 - design-rationale
@@ -34,6 +42,8 @@ rests_on:
 uses:
 - TERM-196
 - TERM-197
+complements:
+- CLAIM-1344
 summary: >-
   [CLAIM-1302](CLAIM-1302.md) restated in the owner's terms of U17 of the exchange "Explain
   Questions Answer Game" (2026-11-28): a feed is just a cache, and what
@@ -45,6 +55,7 @@ summary: >-
   wording is A's (ChatGPT's, at A11 and A29); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CLAIM-1344 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1321 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-1302 CLAIM-250 CLAIM-1573 DISTINCTION-007 — Proposed or Superseded; the claim this restates, its premise and successor, and the owner's terms -->
 

@@ -4,12 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmpmecwn
 title: 'Does Fricker''s book state testimonial injustice as her 2003 paper and 2017 retrospective do, as a prejudiced misjudgement that is not deliberate with a pre-emptive form when a speaker''s word is never sought, and is there a wrong to a speaker as a knower, of the testimonial kind, that is deliberate or non-prejudiced and no different in its wrong from the ingenuous one?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries self-correction as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - epistemology
 - ethics
 date: '2026-10-29'
-line: distributed-agency
+line:
+- distributed-agency
+- self-correction
 summary: >-
   The promotion condition formerly on [THEORY-327](../theory.d/THEORY-327.md), moved here when the
   twelfth status review narrowed it to Fricker's two papers read in full

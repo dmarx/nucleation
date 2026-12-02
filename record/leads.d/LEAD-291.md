@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmp9snzi
 title: 'Run the Luria study under rising automation: periodically make the inherited ontology or evaluation criteria inadequate, and measure whether the human–AI collective still recognizes the inadequacy, authorizes, implements and stays ready for the next revision'
-version: 1
+version: 2
 stage: idea
 method:
 - empirical
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): advances CLAIM-523, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - society-and-governance
 - software-engineering
@@ -24,6 +32,7 @@ advances:
 - TERM-180
 - CLAIM-1355
 - QUESTION-551
+- CLAIM-523
 summary: >-
   A4 §15 of the exchange "Alignment consequences brainstorm" (ChatGPT,
   2026-11-26): "I would particularly want an experiment in which a

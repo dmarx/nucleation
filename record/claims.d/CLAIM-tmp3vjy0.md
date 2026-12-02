@@ -10,7 +10,7 @@ statement: >-
   retrieving and re-deriving its rationale, though the choice of which side
   an entry falls on still needs the distinction understood at the moment of
   filing
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,13 @@ defeated_if: >-
   the same distinction as a note or a procedure; or a showing that
   applying an operationalized distinction needs its rationale retrieved as
   often as applying a noted one.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries records-of-inquiry as well, at ADR-085: it bears on
+    QUESTION-108, so it takes part in that line's argument. Found by the
+    line view's ADR-085 check of 2026-12-02. No other change.
 tags:
 - design-rationale
 - epistemology
@@ -28,6 +35,7 @@ date: '2026-12-02'
 line:
 - record-as-apparatus
 - learning-and-inquiry
+- records-of-inquiry
 rests_on:
 - CLAIM-761
 complements:

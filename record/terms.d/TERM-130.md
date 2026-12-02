@@ -10,13 +10,23 @@ statement: >-
   parties to formulate and present objections and obtain an appropriately
   consequential assessment of them, robust to a declared class of
   opposition; not a guarantee of success, a veto or costless adjudication
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - control-theory
 - ethics
 date: '2026-11-17'
-line: dependence-and-domination
+line:
+- dependence-and-domination
+- rightful-power
 complements:
 - TERM-085
 summary: >-

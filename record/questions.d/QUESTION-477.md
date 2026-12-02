@@ -4,7 +4,15 @@ formerly:
 - QUESTION-tmp6kgwm
 status: Open
 title: 'Is there a resource theory of moral commitments, in the formal sense: what are the free transformations among parties who hold commitments, which quantities are monotone under them, and is the leverage one party gains from another''s commitment a conversion that is free for the one and costly for the other?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-472, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - ethics
 - mathematics
@@ -12,6 +20,8 @@ tags:
 date: '2026-11-17'
 line:
 - dependence-and-domination
+refines:
+- QUESTION-472
 summary: >-
   The owner's, from U8 of the exchange "Assess Depp Heard Abuse"
   (2026-11-15): "elaborate on the resource theoretical perspective on

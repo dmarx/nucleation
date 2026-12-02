@@ -6,13 +6,23 @@ formerly:
 title: When does whether a resource is available for an action depend on the organization
   of an agent–environment system rather than on what any one member knows or can
   do?
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries readiness as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - agency
 - cognition
 - social-ontology
 date: '2026-10-15'
-line: distributed-agency
+line:
+- distributed-agency
+- readiness
 summary: >-
   A17 §9, from the owner's EMT case ([CASE-085](../cases.d/CASE-085.md)). The team knew the drug was
   stocked, the box encoded where, and neither got it to the medic in time. Hutchins's

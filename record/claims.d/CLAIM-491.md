@@ -9,7 +9,7 @@ statement: >-
   what is called selflessness, collectivist or altruistic, is concern for
   the good of a self extended to include others or a group, so collectivism
   is self-interest on a larger self-identity
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-29'
@@ -67,6 +67,13 @@ history:
     corroborated_by is derived, so the edges belong on THEORY-1581 and
     THEORY-1590 as corroborates: CLAIM-491, which this change
     writes. The body keeps both citations. The claim is unchanged.
+- version: 7
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -88,6 +95,7 @@ tags:
 date: '2026-10-29'
 line:
 - distributed-agency
+- flourishing-and-meaning
 answers:
 - QUESTION-300
 grounds:

@@ -9,7 +9,7 @@ statement: >-
   criticality: symmetry, flux, growth, coarsening, geometry and broad
   relaxation spectra each remove a characteristic scale without a tuned
   transition
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-22'
@@ -42,6 +42,13 @@ history:
     row rests on LIT-2969 with Kosterlitz (1974), not on Mermin–Wagner,
     and its phase is "critical" only in another sense (ARG-198). The
     readings join `grounds`. The thesis and status are unchanged.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-803, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -83,6 +90,7 @@ grounds:
 - LIT-3059
 complements:
 - CLAIM-862
+- CLAIM-803
 summary: >-
   A's, stated at A10 §6 ("Scale invariance is a mathematical property that
   can be produced by many different mechanisms. Criticality is one
@@ -96,6 +104,7 @@ summary: >-
   wording is A's (the other assistant in the exchange "Rich Get Richer
   Power Laws", A10, A23, A24, A26, A27); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-803 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 ARG-167 — Proposed; the readings of 2026-11-22 and the argument on this claim's network bullet -->
 <!-- inactive-ok-file: LIT-3041 — Deferred; the reply disputing Broido and Clauset, registered and unread -->
 <!-- inactive-ok-file: TERM-139 CLAIM-846 — filed with this claim on 2026-11-21 -->

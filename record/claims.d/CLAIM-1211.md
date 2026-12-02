@@ -9,7 +9,7 @@ statement: >-
   separable capacities, and an organization that can enter exceptional
   authority more cheaply than it can leave it has an asymmetric transition
   structure in which the regime can outlast its justification
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -19,6 +19,14 @@ defeated_if: >-
   has passed than those with symmetric or automatic exit; or a showing
   that the three capacities cannot fail separately, every organization
   that recruits quickly also dissolving quickly.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1343, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - emotion-and-affect
@@ -30,6 +38,7 @@ works:
 - governance-of-becoming
 complements:
 - CLAIM-731
+- CLAIM-1343
 grounds:
 - LIT-3218
 summary: >-
@@ -41,6 +50,7 @@ summary: >-
   in the exchange "Memes, Contracts, and Systemic Normativity"); adopting
   it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1343 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-731 LIT-3218 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 

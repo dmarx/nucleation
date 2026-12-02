@@ -12,7 +12,7 @@ statement: >-
   that an arrangement has been reproducible, not what makes it reproducible
   or whether its reproduction is justified, and the status quo is not a
   zero-cost baseline
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   that endurance is good evidence of justified value; or that keeping an
   arrangement unchanged leaves its participants' capacities and costs
   unchanged while the environment moves.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-075, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - ethics
@@ -33,6 +41,8 @@ line:
 - readiness
 works:
 - governance-of-becoming
+complements:
+- CLAIM-075
 summary: >-
   A40 §10's third candidate claim ("Structural conservation does not entail
   capacity conservation") in the exchange "Memes, Contracts, and Systemic

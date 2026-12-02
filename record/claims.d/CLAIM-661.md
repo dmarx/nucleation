@@ -12,7 +12,7 @@ statement: >-
   authorized external regulation, parasitic capture, cancer arising from the
   host's own cells and foreign-origin cells serving the host realize the
   combinations
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,14 @@ defeated_if: >-
   contribution if it adds nothing to TERM-100's senses of provenance,
   CLAIM-060 and CLAIM-404 taken together, that is, if no case separates
   the three questions that those entries do not already separate.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-071, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - agency
 - individuation
@@ -39,6 +47,8 @@ grounds:
 - THEORY-1658
 - LIT-2364
 - LIT-2412
+bears_on:
+- QUESTION-071
 summary: >-
   A's (ChatGPT's), A21 "The overarching research opportunity", of the
   exchange "Medical Ethics and Media Enshitification" (2026-11-11), after

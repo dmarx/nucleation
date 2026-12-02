@@ -10,7 +10,15 @@ statement: >-
   system's other processes; and does the answer give the record's
   questions about felt affect, in a person or an organization, a sense of
   "felt" they can share?
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-059, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - consciousness
 - phenomenology
@@ -19,6 +27,8 @@ date: '2026-11-29'
 line:
 - evidence-for-experience
 - organizational-affect
+refines:
+- QUESTION-059
 summary: >-
   The owner's, 2026-11-29, in review of the executive summary of the
   organizational-affect line (dmarx/nucleation#892): "implicit in this

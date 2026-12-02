@@ -11,7 +11,7 @@ statement: >-
   leverage in a rewarding culture spreads it, low leverage there keeps it in
   the trained member alone, and a penalizing culture extinguishes it, so
   organizational flexibility is not the mean of members' flexibility
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -21,6 +21,13 @@ history:
     names the question: "leverage measured before spread, is the one
     QUESTION-117". Under ADR-085 it takes the question's first line,
     distributed-agency. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-372, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 standing: fictional
 kind: construction
 tags:
@@ -44,6 +51,7 @@ summary: >-
   scratch/formal/r3_flexibility_propagation.py.
 bears_on:
 - QUESTION-117
+- QUESTION-372
 ---
 
 # CASE-195: Four organizations crossing leverage and culture

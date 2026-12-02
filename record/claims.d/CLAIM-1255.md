@@ -11,7 +11,7 @@ statement: >-
   meaning can coexist with drift in what the organization does, and cannot
   by itself establish the present organization's adequacy or the legitimate
   scope of the specification's continuing authority
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   intertemporal authority that derives a specification's present adequacy
   and the scope of its continuing authority from fidelity to its historical
   meaning alone, with no further premise.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-481; and carries dependence-and-domination
+    as ADR-085 then requires, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - society-and-governance
 - law
@@ -29,10 +38,13 @@ date: '2026-11-24'
 line:
 - rightful-power
 - organizational-normativity
+- dependence-and-domination
 works:
 - governance-of-becoming
 uses:
 - TERM-100
+bears_on:
+- QUESTION-481
 summary: >-
   A40 §10's first candidate claim ("Formative specification does not exhaust
   continuing constitution") in the exchange "Memes, Contracts, and Systemic

@@ -8,7 +8,7 @@ statement: >-
   Empathic concern for another produces motivation whose ultimate goal is
   the other's welfare, and it does so when perceived self–other merging is
   controlled, so not all helping is concern for an extended self
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-30'
@@ -23,6 +23,13 @@ history:
     Wilson are named in the summary only, and their argument as Stich
     reads it (NOTE-1282) leaves egoism open, so nothing here rests on
     them. The body keeps both citations. The text is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 role: counter
 warrant: empirical
 tags:
@@ -31,6 +38,7 @@ tags:
 date: '2026-10-29'
 line:
 - distributed-agency
+- flourishing-and-meaning
 objects_to:
 - CLAIM-491
 answers:

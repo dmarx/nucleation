@@ -9,7 +9,7 @@ statement: >-
   substantive revision falls as inbound rests_on and grounds edges accrue,
   because each edge adds a downstream recheck; a count of revisions over
   time cannot test this, since citation also draws the audits
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -18,6 +18,13 @@ history:
     LEAD-199 (CASE-307), run at the owner's "triage leads relevant to
     the manuscript that you could feasibly handle on your own and get
     started". Alternative (ii) of two readings of the result; the sentence is the one CLAIM-778's admission of 2026-11-21 offered as surviving the scrutiny confound. Alternative (i) is CLAIM-864.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-778, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -33,6 +40,8 @@ date: '2026-11-22'
 line:
 - nucleating-argument
 - record-as-apparatus
+complements:
+- CLAIM-778
 summary: >-
   Alternative (ii). [CASE-307](../cases.d/CASE-307.md) found cited claims revised more often per
   unit of time; the admission to [CLAIM-778](CLAIM-778.md) offered the sentence that would
@@ -45,6 +54,7 @@ summary: >-
   coded. The wording is the admission's, filed as a claim by the assistant
   (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-778 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CASE-307 CLAIM-778 CLAIM-864 — Proposed, Rejected, Deferred or new; the entries this filing made or touched -->
 
 # CLAIM-863: Inbound edges lower revision chance per audit

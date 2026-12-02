@@ -10,7 +10,7 @@ statement: >-
   present center of direction and established practice, which can conflict,
   so they cannot be treated as expressions of one coherent philosophy of
   conservation and their commitments must be examined separately
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -19,6 +19,14 @@ defeated_if: >-
   arrangements against a concern for inherited institutional knowledge; an
   originalist reading departing from a long convention); or a principle the
   three share that decides those conflicts.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1250, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - law
@@ -27,6 +35,8 @@ line:
 - rightful-power
 works:
 - governance-of-becoming
+complements:
+- CLAIM-1250
 summary: >-
   A38 §4 and A40 §5 of the exchange "Memes, Contracts, and Systemic
   Normativity" (2026-11-24), at the owner's U25 and U26: "They therefore
@@ -37,6 +47,7 @@ summary: >-
   "Memes, Contracts, and Systemic Normativity"); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CLAIM-1250 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-614 CLAIM-624 CLAIM-1274 CLAIM-1313 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 

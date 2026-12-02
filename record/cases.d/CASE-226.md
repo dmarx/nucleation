@@ -11,7 +11,7 @@ statement: >-
   irrelevant, with their understanding of the evidence and their incentives
   controlled, to tell agreement in a concept from similarity in the
   organization that maintains and revises it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-07'
@@ -32,6 +32,13 @@ history:
     names it as the two-community study for its reciprocal arrows.
     learned-structure stays first: the case bears on QUESTION-360 and
     tests TERM-098's split. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-360; bears on QUESTION-439, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 standing: stipulated
 kind: proposed-study
 tags:
@@ -41,6 +48,9 @@ date: '2026-11-07'
 line:
 - learned-structure
 - pragmatic-transport
+bears_on:
+- QUESTION-360
+- QUESTION-439
 summary: >-
   A's design, A50 §7 of the exchange "Individuation, Possibility, and
   Disposition" (2026-11-06 to 07), answering the owner's U23 ("flesh this

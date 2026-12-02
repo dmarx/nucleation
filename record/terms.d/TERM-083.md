@@ -7,7 +7,7 @@ title: 'moral standing'
 statement: >-
   moral standing: being owed moral consideration directly, for one's own
   sake, and not only for one's effects on others
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-01'
@@ -27,11 +27,20 @@ history:
     humanity", and "adaptive self-maintenance as enough, without
     sentience, for a good of one's own". First application of draws_on
     (ADR-095). No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organizational-normativity as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - ethics
 - personhood
 date: '2026-10-27'
-line: distributed-agency
+line:
+- distributed-agency
+- organizational-normativity
 complements:
 - TERM-081
 summary: >-

@@ -11,7 +11,7 @@ statement: >-
   sum of the adaptation rates, and that distance closes only at about the
   response's rate times that fraction, so a weakly anchored standard shows
   near-perfect measured compliance long before the response is adequate
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -19,6 +19,14 @@ defeated_if: >-
   which, once the fast mode has decayed, |a − q| / |d − a| differs from
   |λ_s|/α, or the slow eigenvalue λ_s is not
   (−(α + β + κ) + √((α + β + κ)² − 4ακ))/2.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries gamed-evaluators as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - control-theory
 - society-and-governance
@@ -27,6 +35,7 @@ date: '2026-11-23'
 line:
 - readiness
 - formal-apparatus
+- gamed-evaluators
 rests_on:
 - CLAIM-1087
 complements:

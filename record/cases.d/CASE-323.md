@@ -10,9 +10,17 @@ statement: >-
   extent toward the group is varied by salience and measured apart from
   concern for the group's welfare, and a legacy prime is crossed with
   whether the gift is credited or known to no one
-version: 1
+version: 2
 standing: stipulated
 kind: proposed-study
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - altruism
 - self
@@ -21,6 +29,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- flourishing-and-meaning
 reported_in:
 - NOTE-1280
 draws_on:

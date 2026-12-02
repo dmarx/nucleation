@@ -13,7 +13,7 @@ statement: >-
   a format and a set of consumers, not an amount or kind of information
   content, and a measure of information content that is invariant under
   recoding cannot tell access-conscious from unconscious use
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-26'
@@ -32,6 +32,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-048, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -60,6 +67,7 @@ complements:
 bears_on:
 - QUESTION-061
 - QUESTION-254
+- QUESTION-048
 summary: >-
   The owner, 2026-11-26: "relate unconscious access to information content
   and j-space". It joins [NOTE-1069](../notes.d/NOTE-1069.md)'s reading of Gurnee, Sofroniew et al.

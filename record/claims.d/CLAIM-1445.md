@@ -12,7 +12,7 @@ statement: >-
   comes to organize their activity; the resulting purpose is constituted,
   not aggregated from what the members wanted, and capability can precede
   the desire it makes possible
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   infrastructure for inquiry becoming a concern in its own right, and a
   discipline whose questions did not exist before its concepts and
   instruments.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1356, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - social-ontology
 - agency
@@ -34,6 +42,7 @@ line:
 complements:
 - CLAIM-030
 - CLAIM-1351
+- CLAIM-1356
 summary: >-
   A17 of the exchange "Alignment consequences brainstorm" (ChatGPT,
   2026-11-26), on the owner's U10 ("elaborate on the emergence of
@@ -47,6 +56,7 @@ summary: >-
   before the capability emerged." The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1218 CLAIM-1326 LIT-3279 SYNTHESIS-114 SYNTHESIS-116 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1445: Purposes can be constituted, not aggregated

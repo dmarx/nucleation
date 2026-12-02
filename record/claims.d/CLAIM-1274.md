@@ -8,7 +8,7 @@ statement: >-
   The record's framework positions it to characterize precisely what is
   wrong or deficient in originalist, unitary-executive and, more broadly,
   conservative theories, each in its own respect
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -17,6 +17,14 @@ defeated_if: >-
   precisely is a position nobody holds; or that each deficiency it names is
   already stated, as precisely, by the theories' critics in law and political
   theory, so that the framework adds a vocabulary and not precision.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1250, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - law
@@ -24,6 +32,8 @@ tags:
 date: '2026-11-24'
 line:
 - rightful-power
+complements:
+- CLAIM-1250
 summary: >-
   The owner's, U25 of the exchange "Memes, Contracts, and Systemic
   Normativity" (2026-11-24): "I think this positions us to characterize
@@ -34,6 +44,7 @@ summary: >-
   which purport to be these things fall short of what they purport. The owner
   chooses. A38 and A40 develop it. Filed in the owner's voice.
 ---
+<!-- inactive-ok-file: CLAIM-1250 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: ARG-258 ARG-259 ARG-260 CLAIM-1220 CLAIM-1250 CLAIM-1253 CLAIM-1254 CLAIM-1255 CLAIM-1266 CLAIM-1294 CLAIM-1295 CLAIM-1301 CLAIM-1313 CLAIM-1315 TERM-178 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 

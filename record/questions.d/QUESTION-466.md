@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmpa2ta5
 title: 'In a language model trained to act on some of the reward-model preferences it read about, is the objective the trained system maintains the behaviours it was trained on or "what reward models prefer": does a goal-directed description with that objective beat a device description of the trained behaviours on held-out and newly described preferences, and does the network restore it when it is perturbed?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries will-organization as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - representation-learning
 - agency
@@ -12,6 +20,7 @@ tags:
 date: '2026-11-14'
 line:
 - learned-structure
+- will-organization
 summary: >-
   Raised by the reading review of 2026-11-14 (by topic, part B,
   representation-learning). [CLAIM-356](../claims.d/CLAIM-356.md) holds goal provenance, realization

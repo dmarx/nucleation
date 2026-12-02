@@ -12,7 +12,7 @@ statement: >-
   neighbours and says where it departs from them, reconstructs toward a
   third reference instead, which neither the user's bias nor its own
   narrative priors set
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   the user's framing as reliably as echoing did; or an argument that the
   record's terms are themselves set by the same conversations, so that
   they are no independent reference.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1461, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - sycophancy
 - cultural-evolution
@@ -31,6 +39,8 @@ line:
 rests_on:
 - CLAIM-1419
 - CLAIM-1444
+complements:
+- CLAIM-1461
 summary: >-
   The assistant's (Claude, in this session), derived at the owner's
   request of 2026-11-29: "operationalize recommendations from that line
@@ -39,6 +49,7 @@ summary: >-
   rests on, and the style rule in [ADR-160](../decisions.d/ADR-160.md) applies it to the
   assistant's own writing.
 ---
+<!-- inactive-ok-file: CLAIM-1461 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CLAIM-1588: Restating an idea in held terms breaks the dyad's reconstruction toward the user's frame
 

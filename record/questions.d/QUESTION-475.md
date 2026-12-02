@@ -4,7 +4,7 @@ formerly:
 - QUESTION-tmp14i7s
 status: Open
 title: 'Can a party''s capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
@@ -12,12 +12,20 @@ history:
     Galanter (1974) read; it gives a route by which capacity to
     litigate shapes the stock of rules, through which cases reach
     judgment.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organizational-normativity as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - ethics
 date: '2026-11-17'
 line:
 - distributed-agency
+- organizational-normativity
 summary: >-
   A's, A68 §4 and its "most important new insight" in the exchange "Assess
   Depp Heard Abuse" (2026-11-16), at the owner's U30 ("look for additional

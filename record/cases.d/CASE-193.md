@@ -12,7 +12,7 @@ statement: >-
   singular and compatible (λ = 1 against d/2 = 3/2), so singularity and
   compatibility vary independently, while λ here is ½ in both frustrated
   arms and 1 in both compatible ones
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -29,6 +29,13 @@ history:
     body also called CLAIM-305 "now superseded"; it is Active and has
     never been superseded, and the clause is removed. The table, arms
     and checks are unchanged. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): illustrates CLAIM-555, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 standing: fictional
 kind: construction
 tags:
@@ -43,6 +50,7 @@ variant_of:
 - CASE-152
 illustrates:
 - CLAIM-347
+- CLAIM-555
 summary: >-
   A8's Proposal B, from the exchange "Organizational Nucleation and SLT"
   (2026-11-04). A's three arms are compared under one set of demands:
@@ -55,6 +63,7 @@ summary: >-
   frustrated arms and 1 in both compatible ones. The wording is A's, sharpened by the
   reader; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-555 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CASE-193: Four model classes on a two-context task
 

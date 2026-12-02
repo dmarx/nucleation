@@ -10,7 +10,7 @@ statement: >-
   consumption, so that hedonic pursuit is a feedback process that
   overrides background motivational priors in favour of reproducing the
   results of recent consumption
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   leaves immediate pursuit of what reproduces it unchanged or lowers it;
   or an encounter the same marker reads as unpleasant that raises that
   pursuit, the rise not being relief, learning or habit.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): uses TERM-207, as proposed in the black-sheep sections of the
+    line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - motivation
 - emotion-and-affect
@@ -32,6 +40,8 @@ complements:
 - CLAIM-437
 bears_on:
 - QUESTION-266
+uses:
+- TERM-207
 summary: >-
   The owner's, at U6 of the exchange "Explain Questions Answer Game"
   (ChatGPT, 2026-11-28), quoting A's row "Hedonic: How pleasant is its
@@ -46,6 +56,7 @@ summary: >-
   owner's next turn (U7) asked whether the loop is better called gluttony
   ([CLAIM-1490](CLAIM-1490.md)).
 ---
+<!-- inactive-ok-file: TERM-207 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CASE-435 CLAIM-437 CLAIM-1480 CLAIM-1490 CLAIM-1491 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1487: Pleasantness is the pull to pursue again just after consuming

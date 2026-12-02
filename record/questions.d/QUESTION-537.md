@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmpp8ue3
 title: "Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-029, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - pragmatics
 - social-ontology
@@ -13,6 +21,8 @@ date: '2026-11-25'
 line:
 - pragmatic-transport
 - dependence-and-domination
+refines:
+- QUESTION-029
 summary: >-
   From the manuscript governance-of-becoming, Article 3 (gap G3.4, filed
   under write-manuscript step 6; the audit of what was left out,

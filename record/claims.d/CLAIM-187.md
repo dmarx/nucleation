@@ -9,7 +9,7 @@ statement: >-
   full admissible symmetry group and measuring what remains: a residual
   barrier marks a different mechanism, and a feature with no counterpart
   blocks the comparison
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -30,6 +30,13 @@ history:
     mode-connectivity results are "a worked protocol for", and "It
     does not answer QUESTION-027 or QUESTION-036. It gives them a
     template with measured examples." No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learned-structure as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -42,7 +49,9 @@ tags:
 - representation-learning
 - loss-landscapes
 date: '2026-10-12'
-line: pragmatic-transport
+line:
+- pragmatic-transport
+- learned-structure
 rests_on:
 - CLAIM-263
 - CLAIM-264

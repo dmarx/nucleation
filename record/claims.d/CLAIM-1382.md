@@ -14,7 +14,7 @@ statement: >-
   so that felt satisfaction rises while the functioning the needs serve,
   effectance in the world, relations with others and self-endorsed action,
   is not advanced
-version: 2
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -32,6 +32,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-674, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - insight-and-delusion
 - motivation
@@ -51,6 +58,8 @@ rests_on:
 grounds:
 - THEORY-052
 - THEORY-1319
+complements:
+- CLAIM-674
 summary: >-
   Alternative B to the fork the owner's "relate to SDT's psychological needs
   theory" (2026-11-27) opens. It reads the needs functionally, so that felt

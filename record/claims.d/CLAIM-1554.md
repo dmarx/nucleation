@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp1h9gx
 title: 'A whole can be fluent by exporting disfluency to its parts'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -14,6 +14,14 @@ defeated_if: >-
   than in comparable organizations with costlier coordination at the top;
   or a showing that a member's compensatory work is always counted in the
   whole's coordination cost, so that nothing is exported.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1558, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - ethics
@@ -28,6 +36,7 @@ complements:
 - CLAIM-1244
 - CLAIM-713
 - CLAIM-1075
+- CLAIM-1558
 statement: >-
   Flow is level-conditional, as affect is: a higher-level organization can
   achieve fluent coordination by exporting disfluency to its constituents,
@@ -47,6 +56,7 @@ summary: >-
   flow. The wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1558 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1557 CLAIM-1471 CLAIM-1244 CLAIM-713 CLAIM-1558 TERM-206 — Proposed; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1554: A whole can be fluent by exporting disfluency to its parts

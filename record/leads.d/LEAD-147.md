@@ -4,18 +4,27 @@ status: Open
 formerly:
 - LEAD-tmpqgjya
 title: 'Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families'
-version: 1
+version: 2
 stage: idea
 priority: high
 method:
 - formal
 - empirical
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learned-structure as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - representation-learning
 - mathematics
 date: '2026-11-19'
 line:
 - pragmatic-transport
+- learned-structure
 advances:
 - QUESTION-025
 - QUESTION-178

@@ -10,7 +10,7 @@ statement: >-
   play in the account is largely filled by studies, constructions and
   derivations the record already holds, so the series is a program of
   consolidating and publishing results more than one of new research
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,12 +24,21 @@ defeated_if: >-
   articles could not state their central results without new studies. Not
   defeated by experiments that would extend a held result to a new domain
   or to real institutions, which the claim leaves to new research.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries scholarly-publishing as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - philosophy-of-science
 - epistemology
 date: '2026-11-24'
 line:
 - records-of-inquiry
+- scholarly-publishing
 summary: >-
   The owner's thesis at U32 of the exchange "Memes, Contracts, and
   Systemic Normativity" (2026-11-24), on A49's fourteen-article series:

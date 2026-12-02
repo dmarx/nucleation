@@ -12,14 +12,24 @@ formerly:
 # The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: 'Do random patterns stored by the Hebbian outer-product rule stay attractors with basins of nonzero width up to a load near 0.14N at large N, does recall then collapse for every pattern at once, and at what overlap do two stored patterns fuse?'
 
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learned-structure as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - complex-systems
 - neuroscience
 date: '2026-10-20'
 
 # REQUIRED: the line of inquiry, from `lines` in luria.yaml.
-line: 'nucleating-argument'
+line:
+- nucleating-argument
+- learned-structure
 summary: >-
   The promotion condition formerly on [THEORY-272](../theory.d/THEORY-272.md). [THEORY-272](../theory.d/THEORY-272.md) was narrowed
   to Hopfield's 1982 simulations at N = 30 and 100 and promoted on

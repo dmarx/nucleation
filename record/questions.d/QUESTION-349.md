@@ -4,12 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmpxiomw
 title: 'On tasks other than Jacobs and colleagues'' four-class vowel discrimination, do mixtures of experts trained on the error of a single expert chosen stochastically by the gate, or on the mixture''s negative log-likelihood, leave most experts with near-zero mixing proportions while matching the accuracy of a dense network of equal size?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learned-structure as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - learning-theory
 - probabilistic-modeling
 date: '2026-10-30'
-line: distributed-agency
+line:
+- distributed-agency
+- learned-structure
 summary: >-
   The replication [THEORY-937](../theory.d/THEORY-937.md)'s promotion condition asked for, moved here
   when the twenty-third status review promoted that reading of one study

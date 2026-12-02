@@ -11,7 +11,7 @@ statement: >-
   while their legal independence stays intact, so an architecture of checks
   needs independence of the dispositions to check under the circumstances
   that call for correction, not only separate offices
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   correction; or a showing that what fails under shared alignment is not
   the disposition to check but the occasion, fewer abuses arising, so that
   less checking is not failed checking.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-482; and carries dependence-and-domination
+    as ADR-085 then requires, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - society-and-governance
 - social-science
@@ -28,12 +37,15 @@ date: '2026-11-24'
 line:
 - rightful-power
 - distributed-agency
+- dependence-and-domination
 works:
 - governance-of-becoming
 complements:
 - CLAIM-1002
 grounds:
 - LIT-3239
+bears_on:
+- QUESTION-482
 summary: >-
   A36 §6 of the exchange "Memes, Contracts, and Systemic Normativity"
   (ChatGPT, 2026-11-24): "A central principle of reliability engineering

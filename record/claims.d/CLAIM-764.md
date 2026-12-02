@@ -10,7 +10,7 @@ statement: >-
   critical result advances an open question without an experiment, so the
   questions the inquiry hopes to answer should choose its methods, and
   experiments among them
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -19,12 +19,21 @@ defeated_if: >-
   answer and left every live alternative where it was; or a case where
   choosing the method before the question produced the better inquiry,
   by the record's own measure of progress.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learning-and-inquiry as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - epistemology
 - philosophy-of-science
 date: '2026-11-19'
 line:
 - records-of-inquiry
+- learning-and-inquiry
 bears_on:
 - QUESTION-496
 summary: >-

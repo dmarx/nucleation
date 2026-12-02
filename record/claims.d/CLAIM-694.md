@@ -11,7 +11,7 @@ statement: >-
   many cores carry the charge; so on the topological route to persistence
   what the charge protects is the sector, and the identity of a particular
   structure needs a further, declared criterion
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -21,6 +21,14 @@ defeated_if: >-
   reading of CLAIM-606's identity column, or of TERM-088's dynamical
   sense, under which "identity" already meant only the sector, so that
   the claim restates them.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries transient-support as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - individuation
 - mathematics
@@ -28,6 +36,7 @@ tags:
 date: '2026-11-15'
 line:
 - distributed-agency
+- transient-support
 uses:
 - TERM-088
 complements:

@@ -12,7 +12,7 @@ statement: >-
   output die, withdrawing drive and control restores the limit cycle of
   radius √μ, so dependence for timing, dependence for performance and
   suppression of a latent capacity are three things
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-10'
@@ -20,6 +20,13 @@ history:
     Moves from readiness to transient-support, at the split of
     readiness (ADR-087, 2026-11-10): the entry is in that
     part's account. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-398, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 standing: fictional
 kind: construction
 tags:
@@ -35,6 +42,8 @@ illustrates:
 - CLAIM-414
 - CLAIM-522
 - CLAIM-616
+bears_on:
+- QUESTION-398
 summary: >-
   A's, from A9 §2 and A12 §4–4.1 of the exchange "Individuation,
   Possibility, and Disposition" (2026-11-06 to 07). The forced
