@@ -34,12 +34,12 @@ line:
 summary: >-
   A20 §6 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), its "Candidate formal CLAIM", separating the conditional
-  result from the institutional reading of CLAIM-1287. The derivation was
+  result from the institutional reading of [CLAIM-1287](CLAIM-1287.md). The derivation was
   already on the record, in the assistant's note of 2026-11-24 on
-  CLAIM-1287 (Claude), which A20 calls the claim's own; A20 states its
+  [CLAIM-1287](CLAIM-1287.md) (Claude), which A20 calls the claim's own; A20 states its
   conditions as a claim of its own and notes the result is instrumental,
   not valuing "for their own sake". The assistant checked it numerically
-  (below). Whether CLAIM-1287 should rest on it is the owner's call and is
+  (below). Whether [CLAIM-1287](CLAIM-1287.md) should rest on it is the owner's call and is
   not written here. The wording is A's (ChatGPT, at A20 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
@@ -64,7 +64,7 @@ the policy."
 
 ## The derivation
 
-Its prior form is the assistant's note of 2026-11-24 on CLAIM-1287: write
+Its prior form is the assistant's note of 2026-11-24 on [CLAIM-1287](CLAIM-1287.md): write
 V(C) = max over (e, a) of [G(e) − L(e, C) − k(a) + δ V(Φ(C, e, a))].
 Suppose (i) L(e, C′) ≤ L(e, C) for every e when C′ is weaker than C, with
 the same action set in both, and (ii) Φ(C′, e, a) is weaker than or equal
@@ -97,6 +97,6 @@ gives one-period optima 0.25 at C = 1 and 0.5 at C = 0.5, that is 1/(4C).
 - That the optimizer values weakened constraints for their own sake. A20:
   "It does not establish that the organization intrinsically values
   weakened constraints or represents them as independent goals."
-- That any institution's constraints eroded this way. That is CLAIM-1287's
-  interpretive application, grounded on THEORY-470 and THEORY-150, which
+- That any institution's constraints eroded this way. That is [CLAIM-1287](CLAIM-1287.md)'s
+  interpretive application, grounded on [THEORY-470](../theory.d/THEORY-470.md) and [THEORY-150](../theory.d/THEORY-150.md), which
   this result does not need.

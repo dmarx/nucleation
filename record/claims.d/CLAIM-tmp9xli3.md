@@ -71,15 +71,15 @@ generating the problem, not merely the collection of its symptoms."
 
 ## What it rests on
 
-- CLAIM-405 (Active): an individuation is well defined once its criterion
+- [CLAIM-405](CLAIM-405.md) (Active): an individuation is well defined once its criterion
   is fixed, and is not arbitrary for that. A34's "The criterion is relative
   to the inquiry being conducted" is this claim's dependence on a declared
-  criterion. In TERM-088's senses, the individuation is descriptive and
+  criterion. In [TERM-088](../terms.d/TERM-088.md)'s senses, the individuation is descriptive and
   dynamical, not autonomy.
-- CLAIM-331 (Active): levels have a temporal facet. The generating relation
+- [CLAIM-331](CLAIM-331.md) (Active): levels have a temporal facet. The generating relation
   is slower than its manifestations, which is how it becomes available as
   an object at all.
-- Rate differences are the mechanism the owner named at U16, and CLAIM-478
+- Rate differences are the mechanism the owner named at U16, and [CLAIM-478](CLAIM-478.md)
   (Proposed) is the record's account of them. This claim does not need it
   to hold generally. It needs only that the relation outlasts its
   manifestations in the case at hand.
@@ -87,7 +87,7 @@ generating the problem, not merely the collection of its symptoms."
 ## What it does not say
 
 A34 §7.3: "It does not establish that an obstruction is an autonomous
-individual or independently self-maintaining system", and CLAIM-474 keeps
-persistence, individuation, autonomy and inquiry apart. LEAD-tmpyqrq2 proposes a
+individual or independently self-maintaining system", and [CLAIM-474](CLAIM-474.md) keeps
+persistence, individuation, autonomy and inquiry apart. [LEAD-tmpyqrq2](../leads.d/LEAD-tmpyqrq2.md) proposes a
 test that would separate an individuated obstruction from a run of
 failures. Clause 3, interventions gained, is the observable part.

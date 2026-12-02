@@ -944,11 +944,11 @@ right, for two reasons:
 - This account's title and statement still describe the exchange "Assess
   Depp Heard Abuse".
 - About fifty entries filed on the line since 2026-11-19 are named
-  neither here nor in its part accounts. Examples are TERM-181
-  (optimization jurisdiction), CLAIM-1400, CLAIM-1211, CLAIM-1220,
-  CLAIM-1252, CASE-418, and the threads on conservatism, unitarism and
-  originalism (CLAIM-1250 to CLAIM-1343) and on the paperclip maximizer
-  (CLAIM-1398, CLAIM-1357, CLAIM-1359).
+  neither here nor in its part accounts. Examples are [TERM-181](../terms.d/TERM-181.md)
+  (optimization jurisdiction), [CLAIM-1400](../claims.d/CLAIM-1400.md), [CLAIM-1211](../claims.d/CLAIM-1211.md), [CLAIM-1220](../claims.d/CLAIM-1220.md),
+  [CLAIM-1252](../claims.d/CLAIM-1252.md), [CASE-418](../cases.d/CASE-418.md), and the threads on conservatism, unitarism and
+  originalism ([CLAIM-1250](../claims.d/CLAIM-1250.md) to [CLAIM-1343](../claims.d/CLAIM-1343.md)) and on the paperclip maximizer
+  ([CLAIM-1398](../claims.d/CLAIM-1398.md), [CLAIM-1357](../claims.d/CLAIM-1357.md), [CLAIM-1359](../claims.d/CLAIM-1359.md)).
 
 An executive summary written over this account now would leave all of
 that out.

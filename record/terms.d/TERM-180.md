@@ -136,7 +136,7 @@ capability to change the arrangement one is part of, not to inquire into
 it". A's epistemic capacity is inquiry, and the definition both includes
 evaluating and excludes inquiring. A's split suggests the definition would
 read more cleanly with recognition of inadequacy named as a part of its
-own, as CLAIM-tmpv22i3 (filed from A23 §6) separates constitutional
+own, as [CLAIM-tmpv22i3](../claims.d/CLAIM-tmpv22i3.md) (filed from A23 §6) separates constitutional
 inquiry from constitutional authority. A's claim that productive growth
 "can erode" the rest is asserted there. This term's A4 §11 ("AI could
 absorb both productive functions and the meta-functions by which humans

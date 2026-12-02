@@ -129,7 +129,7 @@ level of its particular manifestation. The response acquired a persistence
 exceeding that of the episode motivating it."
 
 The facts A tells agree with the case: a supports relation whose converse
-said rests_on, answered by `corroborates` under ADR-044. The reading adds
+said rests_on, answered by `corroborates` under [ADR-044](../decisions.d/ADR-044.md). The reading adds
 one point and is short of another:
 
 - **It adds** that the misfit was a class, not an incident. A35 calls

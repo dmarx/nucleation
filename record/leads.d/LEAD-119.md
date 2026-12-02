@@ -63,7 +63,7 @@ No status or stage changed.
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A16 §3B
 
 A16 §3B of the exchange "Propose Executive Summaries" (ChatGPT,
-2026-11-30), reviewing rightful-power, reads CLAIM-1062 against this
+2026-11-30), reviewing rightful-power, reads [CLAIM-1062](../claims.d/CLAIM-1062.md) against this
 lead's design: "A single incident report may stop at the engineering
 team's authority while a higher-level review investigates patterns of
 failure across many reports. Coding only individual reports could then
@@ -76,8 +76,8 @@ that a record keeping "links among investigations across time" could make
 patterns identifiable "that would remain obscure in individually
 sufficient documents".
 
-CLAIM-1062 was filed for LEAD-189, and this lead's design has not been
+[CLAIM-1062](../claims.d/CLAIM-1062.md) was filed for [LEAD-189](LEAD-189.md), and this lead's design has not been
 revised since. Proposed change, A's, waiting on the owner: the unit of
 coding becomes an organization's review system for an incident (the
 postmortem, any review of repeated incidents, and any review above the
-team), with the pilot (CASE-335) kept as the motivation.
+team), with the pilot ([CASE-335](../cases.d/CASE-335.md)) kept as the motivation.

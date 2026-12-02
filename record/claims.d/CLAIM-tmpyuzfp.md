@@ -39,7 +39,7 @@ bears_on:
 summary: >-
   A32 §§5-6 and A34 §§7.4 and 8.3 of the exchange "Propose Executive
   Summaries" (ChatGPT, 2026-11-30), developing the owner's U16
-  (CLAIM-tmp9vzzs). The wording is A's (ChatGPT, at A34 of the exchange
+  ([CLAIM-tmp9vzzs](CLAIM-tmp9vzzs.md)). The wording is A's (ChatGPT, at A34 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
 
@@ -74,16 +74,16 @@ realization of it is legitimate."
 
 ## What it rests on
 
-- CLAIM-346 (Active): feasibility, aggregation and epistemic coordination
+- [CLAIM-346](CLAIM-346.md) (Active): feasibility, aggregation and epistemic coordination
   are independent obstructions. A32 §6 reads them as calling for different
   governing functions. Improving production meets only some feasibility
   obstructions.
-- CLAIM-554 (Active): niche differentiation relieves frustration. A
+- [CLAIM-554](CLAIM-554.md) (Active): niche differentiation relieves frustration. A
   specialized function is a differentiation that changes how demands are
-  realized. CLAIM-1121 shows that adding constraints alone could not.
-- CLAIM-tmp9xli3: the obstruction a function is organized around has to be
+  realized. [CLAIM-1121](CLAIM-1121.md) shows that adding constraints alone could not.
+- [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md): the obstruction a function is organized around has to be
   individuated first.
-- CLAIM-075 (Active): viability does not establish what ought to persist.
+- [CLAIM-075](CLAIM-075.md) (Active): viability does not establish what ought to persist.
   The second clause is that claim applied to governing functions.
 
 ## What it does not say

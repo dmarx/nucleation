@@ -22,7 +22,7 @@ summary: >-
   to identify the literature that borrowed ideas are sourced from", in
   place of A43 §9's table of what is inherited and what is new. It
   advances the owner's thesis that the discourse on alignment is myopic
-  (CLAIM-tmpadqie), whose defence needs to know which of the argument's
+  ([CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md)), whose defence needs to know which of the argument's
   steps come from which literature and which literature the alignment
   discourse already holds. Stage specified.
 ---
@@ -61,7 +61,7 @@ what it contributes as a new integration":
 
 ## What result counts for and against
 
-For CLAIM-tmpadqie: the steps central to the argument (jurisdiction of
+For [CLAIM-tmpadqie](../claims.d/CLAIM-tmpadqie.md): the steps central to the argument (jurisdiction of
 objectives, non-composition, maintenance of just cooperation) trace to
 literature outside the alignment discourse, and the alignment literature
 reached supplies few of them. Against it: the alignment literature

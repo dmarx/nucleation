@@ -202,24 +202,24 @@ A10 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 drafts an executive summary of this line. The draft makes two standing
 errors that come from this account, and one that is its own.
 
-- **SYNTHESIS-124 is outside this account.** SYNTHESIS-124 (2026-11-23,
+- **[SYNTHESIS-124](SYNTHESIS-124.md) is outside this account.** [SYNTHESIS-124](SYNTHESIS-124.md) (2026-11-23,
   lines readiness, realizability and learned-structure) integrates four
   Active readiness claims from after this account's date (2026-11-10):
-  CLAIM-878 (peak budgets favour provisional dispatch), CLAIM-1093
-  (reserve and redesign are complementary), CLAIM-1099 (redesign lowers
-  the reserve, rarely replaces it) and CLAIM-1180 (a shrunk reserve loses
+  [CLAIM-878](../claims.d/CLAIM-878.md) (peak budgets favour provisional dispatch), [CLAIM-1093](../claims.d/CLAIM-1093.md)
+  (reserve and redesign are complementary), [CLAIM-1099](../claims.d/CLAIM-1099.md) (redesign lowers
+  the reserve, rarely replaces it) and [CLAIM-1180](../claims.d/CLAIM-1180.md) (a shrunk reserve loses
   transitions in (θ′, θ]). Neither this account nor its parts integrate
-  SYNTHESIS-124. So this account's defeater ("an in-force component of
+  [SYNTHESIS-124](SYNTHESIS-124.md). So this account's defeater ("an in-force component of
   the readiness line that neither a part account nor this account
-  integrates") now reaches it four times. A10 had to draw on SYNTHESIS-124
+  integrates") now reaches it four times. A10 had to draw on [SYNTHESIS-124](SYNTHESIS-124.md)
   from outside the account, and then called these "partly demonstrated
   but Proposed". The error is A's, since all four are Active.
-- **CLAIM-632 is given as Proposed.** The part list above says CLAIM-632
+- **[CLAIM-632](../claims.d/CLAIM-632.md) is given as Proposed.** The part list above says [CLAIM-632](../claims.d/CLAIM-632.md)
   is Proposed. It is Active. A10's draft repeats this ("remains Proposed
-  (CLAIM-632)"), so the error appears to have been carried over from this
+  ([CLAIM-632](../claims.d/CLAIM-632.md))"), so the error appears to have been carried over from this
   account.
 
 The revision I would propose is a synthesis review that integrates
-SYNTHESIS-124 as a third part and corrects CLAIM-632's standing. It waits
+[SYNTHESIS-124](SYNTHESIS-124.md) as a third part and corrects [CLAIM-632](../claims.d/CLAIM-632.md)'s standing. It waits
 on the owner. Bearing: a note; no change to `integrates`, the title or the
 status. The wording is the assistant's (Claude, in this session).

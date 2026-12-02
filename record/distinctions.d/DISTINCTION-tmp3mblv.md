@@ -56,7 +56,7 @@ line:
 summary: >-
   A37 §2 and A39's Section 16.3 of the exchange "Propose Executive
   Summaries" (ChatGPT, 2026-11-30): "We distinguish three senses of
-  standing relevant to this process." TERM-174 already set operational
+  standing relevant to this process." [TERM-174](../terms.d/TERM-174.md) already set operational
   apart from moral standing; A adds the relational sense between them. The
   observation that tells them apart is the assistant's, from A39's paired
   service arrangements. The wording is A's (ChatGPT, at A37 and A39 of the
@@ -94,6 +94,6 @@ new obligation created by a relationship look like a change in who counts.
 
 ## What it leaves open
 
-What grounds relational standing: reliance alone does not (CLAIM-1212);
+What grounds relational standing: reliance alone does not ([CLAIM-1212](../claims.d/CLAIM-1212.md));
 whether knowingly induced reliance, entrusted authority or control over
-another's essential conditions does is QUESTION-538 and QUESTION-532.
+another's essential conditions does is [QUESTION-538](../questions.d/QUESTION-538.md) and [QUESTION-532](../questions.d/QUESTION-532.md).

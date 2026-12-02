@@ -166,11 +166,11 @@ and [CLAIM-177](CLAIM-177.md) is Active.
 A8 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 cites this claim for the separation between the drift-based and
 cost-based justifications of filing, and gives as the record's current
-rule that recurrence "should acquire an address (ADR-032)".
+rule that recurrence "should acquire an address ([ADR-032](../decisions.d/ADR-032.md))".
 
 The derivation stands as a result about two rules. Its premise that
-ADR-032's second-occurrence rule is the record's rule for coding an
-argument no longer holds. ADR-072 (Active, 2026-11-04) narrowed it: the
+[ADR-032](../decisions.d/ADR-032.md)'s second-occurrence rule is the record's rule for coding an
+argument no longer holds. [ADR-072](../decisions.d/ADR-072.md) (Active, 2026-11-04) narrowed it: the
 second-time rule "governs these documents only", ADRs and DPs, and a CLAIM
 or ARG is filed "when it has content of its own and the record does not
 already hold it". So the two rules this claim compares part, for the
@@ -180,7 +180,7 @@ content of its own. On that rule there is no unanchored restatement
 between occurrences for the claim's drift clause to count.
 
 What I would propose, for the owner: keep the statement, add a scope
-clause naming ADR-072, and ask in a later step whether first-occurrence
-filing on content beats both rules on drift at the cost CLAIM-308 prices.
+clause naming [ADR-072](../decisions.d/ADR-072.md), and ask in a later step whether first-occurrence
+filing on content beats both rules on drift at the cost [CLAIM-308](CLAIM-308.md) prices.
 That waits on the owner. The wording is the assistant's (Claude, in this
 session).

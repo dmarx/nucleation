@@ -38,7 +38,7 @@ summary: >-
   A23 §2 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), answering the owner's U11 on the amendable grammar and LLM
   memory: three ways a discovered distinction can persist, and what the
-  third changes. It is CLAIM-761's stored work applied to a distinction.
+  third changes. It is [CLAIM-761](CLAIM-761.md)'s stored work applied to a distinction.
   The last clause of the statement, that classification still needs the
   distinction understood when an entry is filed, is the assistant's. The
   wording is A's (ChatGPT, at A23 of the exchange "Propose Executive
@@ -67,15 +67,15 @@ the distinction was introduced, but the record can still expose a
 potential misclassification. The rationale remains available if the agent
 needs to interrogate the distinction itself." And: "**We have changed the
 cost structure of reasoning.** This is the application of the stored-work
-argument to the organization of inquiry", that is, CLAIM-761 (Active).
+argument to the organization of inquiry", that is, [CLAIM-761](CLAIM-761.md) (Active).
 
-The example is the record's own. ADR-044 added `corroborates` beside
-`rests_on`. CLAIM-419 (Active) lists it first among the grammar's
-amendments, and ARG-268 (Proposed) takes it as an existence case of a
-revision making a distinction consequential. CLAIM-1451 (Proposed) gives
+The example is the record's own. [ADR-044](../decisions.d/ADR-044.md) added `corroborates` beside
+`rests_on`. [CLAIM-419](CLAIM-419.md) (Active) lists it first among the grammar's
+amendments, and [ARG-268](../arguments.d/ARG-268.md) (Proposed) takes it as an existence case of a
+revision making a distinction consequential. [CLAIM-1451](CLAIM-1451.md) (Proposed) gives
 the measure: a distinction is consequential to the machinery when
 perturbing it changes the findings the governing rules produce. This claim
-complements that one. CLAIM-1451 says the revision makes the distinction
+complements that one. [CLAIM-1451](CLAIM-1451.md) says the revision makes the distinction
 matter to the machinery. This claim says what that saves the agents who
 come after.
 
@@ -83,7 +83,7 @@ come after.
 
 A correction to A's sentence. The record cannot "expose a potential
 misclassification" by itself. Whether a given support is necessary or
-corroborating is a judgment about the argument, and CLAIM-664 (Active)
+corroborating is a judgment about the argument, and [CLAIM-664](CLAIM-664.md) (Active)
 shows a support graph does not settle such judgments. What the record does
 expose is the consequence of the classification once made. When a target
 is retired, a `rests_on` dependant is listed as needing another route and a
@@ -103,5 +103,5 @@ also entrench it (A23 §1: "the apparatus that makes inquiry possible can
 also become the apparatus that limits it"). No entry measures the three
 forms against one another. A three-arm comparison (note, procedure, typed
 relation) on a task where the distinction decides what follows a
-retirement would test it. It belongs beside CLAIM-667's governed schema
-change and LEAD-085.
+retirement would test it. It belongs beside [CLAIM-667](CLAIM-667.md)'s governed schema
+change and [LEAD-085](../leads.d/LEAD-085.md).

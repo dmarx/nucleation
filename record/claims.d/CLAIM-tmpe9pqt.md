@@ -37,7 +37,7 @@ summary: >-
   2026-11-30), with A35's commentary "Something worth elevating: the
   retention of obstructions", on the owner's U18. A: "Our developmental
   account supplies a reason to retain unresolved obstructions as
-  organizational objects." The cost condition is CLAIM-303's, which A does
+  organizational objects." The cost condition is [CLAIM-303](CLAIM-303.md)'s, which A does
   not state. The wording is A's (ChatGPT, at A35 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -73,14 +73,14 @@ history.
 
 ## Where the record stands
 
-- CLAIM-303 makes the "should" conditional: filing pays only where
+- [CLAIM-303](CLAIM-303.md) makes the "should" conditional: filing pays only where
   expected reuse covers its cost. A recurring obstruction is the case where
   reuse is likely; a one-off failure need not be kept. A does not state
   this condition; it is added here.
-- CLAIM-177 (Active, empirical) is the record's own evidence of the
+- [CLAIM-177](CLAIM-177.md) (Active, empirical) is the record's own evidence of the
   failure the claim names: without memory, "objections and readings come
   back as though new".
-- CLAIM-250 says what a revised argument should preserve is its
+- [CLAIM-250](CLAIM-250.md) says what a revised argument should preserve is its
   accountability structure; this claim adds what is unresolved to what is
   preserved.
 

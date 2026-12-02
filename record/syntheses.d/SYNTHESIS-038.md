@@ -608,10 +608,10 @@ and [QUESTION-460](../questions.d/QUESTION-460.md), [QUESTION-461](../questions.
 
 Found by the assistant (Claude, in this session) while auditing A12 §2 of
 the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30). The
-line's in-force CLAIM-1064, "Penalized discovery makes inquiry never pay"
+line's in-force [CLAIM-1064](../claims.d/CLAIM-1064.md), "Penalized discovery makes inquiry never pay"
 (Active, demonstrated), is integrated neither here nor by the part
-synthesis that holds its neighbour CLAIM-662 (SYNTHESIS-094; see the note
+synthesis that holds its neighbour [CLAIM-662](../claims.d/CLAIM-662.md) ([SYNTHESIS-094](SYNTHESIS-094.md); see the note
 of 2026-12-02 there). A12's draft executive summary of this line states
 the incentive against discovery without it. Proposed change, waiting on
-the owner: revise SYNTHESIS-094 to integrate CLAIM-1064, and this account
+the owner: revise [SYNTHESIS-094](SYNTHESIS-094.md) to integrate [CLAIM-1064](../claims.d/CLAIM-1064.md), and this account
 with it as a new version.

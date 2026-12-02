@@ -657,7 +657,6 @@ rate separation fails. An application; no change. The wording of this note is th
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §2
 
-<!-- inactive-ok-block: CLAIM-477 CLAIM-1088 CLAIM-780 — Proposed; the premise, the live objection and the bound -->
 
 A20 §2 (ChatGPT, 2026-11-30) reviewed this claim for standing. Two points.
 
@@ -667,22 +666,21 @@ A20 §2 (ChatGPT, 2026-11-30) reviewed this claim for standing. Two points.
   not a new objection"; the defeater already holds it ("slowness makes a
   constraint available, not that it makes one effective"). A's proposed
   wording adds "where coupled dynamics settle into an attracting relation".
-- **The edge to CLAIM-477.** "The mechanism established by fast-slow
+- **The edge to [CLAIM-477](CLAIM-477.md).** "The mechanism established by fast-slow
   dynamical models does not require accepting the unrestricted
   relata–realization analogy." A would recheck `rests_on: CLAIM-477` once
   the wording is fixed, "not made simply to facilitate promotion".
 
-A's review does not mention CLAIM-1088, this claim's live objection that
+A's review does not mention [CLAIM-1088](CLAIM-1088.md), this claim's live objection that
 phase mixing closes a law with no rate difference. Coupling bears on
-whether rate differences suffice; CLAIM-1088 on whether they are
+whether rate differences suffice; [CLAIM-1088](CLAIM-1088.md) on whether they are
 necessary. A narrowing would have to answer both. A also proposes
-reviewing CLAIM-780's resistance bound on its own; the assistant checked
-its statement of the bound against CLAIM-780's defeater, and they agree.
+reviewing [CLAIM-780](CLAIM-780.md)'s resistance bound on its own; the assistant checked
+its statement of the bound against [CLAIM-780](CLAIM-780.md)'s defeater, and they agree.
 The rewording and the edge wait on the owner.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §7
 
-<!-- inactive-ok-block: CLAIM-1355 — Proposed; the neighbour that bounds A's reading -->
 
 A23 §7 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30),
 headed "Three timescales of steering", sets an agent's organization in
@@ -706,11 +704,11 @@ tiers are rates of permitted revision set by decision, not rates of
 settling. Its "bidirectional relationship" matches only the claim's
 second clause, that organization can make new rate differences, and only
 by analogy. A cites the claim without giving its standing (Proposed). The
-reading's own risk is CLAIM-1355 (Proposed): governance can improve and
+reading's own risk is [CLAIM-1355](CLAIM-1355.md) (Proposed): governance can improve and
 still fall behind what it governs. A slow tier kept stable on purpose is
 the case where that happens. Whether constitutional stability is a rate
 difference in this claim's sense, or a stipulated one that only borrows the
 form, is open. No edge is proposed. A related claim filed from the same
-turn, CLAIM-tmpv22i3, puts amendment authority in a separate function
+turn, [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md), puts amendment authority in a separate function
 rather than in a slower one. The quotations are A's. The note is the
 assistant's (Claude, in this session). No status change.

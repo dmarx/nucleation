@@ -284,30 +284,30 @@ A8 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 drafts an executive summary of this account. Auditing that draft found
 three things about the account itself.
 
-- **Entries on its line that it does not integrate.** CLAIM-664 (Active,
+- **Entries on its line that it does not integrate.** [CLAIM-664](../claims.d/CLAIM-664.md) (Active,
   demonstrated, 2026-11-12: "The record computes no withdrawals"),
-  CLAIM-783 (2026-11-21: projected predicates bound drift by
-  intersection), CLAIM-1440 (2026-11-26: keeping an entry costs its
-  retrieval) and TERM-186 (2026-11-26: availability) all carry
+  [CLAIM-783](../claims.d/CLAIM-783.md) (2026-11-21: projected predicates bound drift by
+  intersection), [CLAIM-1440](../claims.d/CLAIM-1440.md) (2026-11-26: keeping an entry costs its
+  retrieval) and [TERM-186](../terms.d/TERM-186.md) (2026-11-26: availability) all carry
   record-as-apparatus. A8's draft rests a whole section, "Luria exposes
-  obligations for judgment rather than computing judgments", on CLAIM-664
-  and CLAIM-293, which it has to cite from outside this account. CLAIM-664
+  obligations for judgment rather than computing judgments", on [CLAIM-664](../claims.d/CLAIM-664.md)
+  and [CLAIM-293](../claims.d/CLAIM-293.md), which it has to cite from outside this account. [CLAIM-664](../claims.d/CLAIM-664.md)
   is in force, so this account's defeater ("an in-force component whose
   line is record-as-apparatus left out without a reason given") reaches
   it.
 - **The line has no account that unites its two syntheses.** This account
-  and SYNTHESIS-090 both carry record-as-apparatus alone, and neither
+  and [SYNTHESIS-090](SYNTHESIS-090.md) both carry record-as-apparatus alone, and neither
   integrates the other. A8 writes two executive summaries for the one line
-  for that reason. ADR-156 takes one per synthesis, but the line still has
+  for that reason. [ADR-156](../decisions.d/ADR-156.md) takes one per synthesis, but the line still has
   no account of its own.
-- **Not a gap here.** The draft leaves out CASE-178 and CASE-180, the
+- **Not a gap here.** The draft leaves out [CASE-178](../cases.d/CASE-178.md) and [CASE-180](../cases.d/CASE-180.md), the
   grammar's growth rates, while it discusses the falling rate of
   amendment. This account does integrate them, under "Settling or
   entrenchment", so the omission is the draft's alone.
 
 The revisions I would propose are a synthesis review that integrates
-CLAIM-664, CLAIM-783, CLAIM-1440 and TERM-186, and a decision on whether
-record-as-apparatus gets a line account over this one and SYNTHESIS-090.
+[CLAIM-664](../claims.d/CLAIM-664.md), [CLAIM-783](../claims.d/CLAIM-783.md), [CLAIM-1440](../claims.d/CLAIM-1440.md) and [TERM-186](../terms.d/TERM-186.md), and a decision on whether
+record-as-apparatus gets a line account over this one and [SYNTHESIS-090](SYNTHESIS-090.md).
 Both wait on the owner. Bearing: a note; no change to `integrates`, the
 title or the status. The wording is the assistant's (Claude, in this
 session).

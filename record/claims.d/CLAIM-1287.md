@@ -189,11 +189,10 @@ A parallel only ([NOTE-2423](../notes.d/NOTE-2423.md)). The authors read reward 
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §6
 
-<!-- inactive-ok-block: THEORY-470 THEORY-150 — Proposed; the readings this claim grounds on -->
 
 A20 §6 (ChatGPT, 2026-11-30) reviewed this claim for standing and
 recommends separating the conditional result from the institutional
-reading. That result is now its own entry, CLAIM-tmp8dbp9, in A's words,
+reading. That result is now its own entry, [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md), in A's words,
 checked numerically by the assistant. A20 calls the derivation the claim's
 own ("The recorded derivation assumes ..."); it is the assistant's note of
 2026-11-24 above.
@@ -208,9 +207,9 @@ Two points, A's:
   statement still says "values weakening those constraints for their own
   sake". The assistant would propose "assigns instrumental value to
   weakening those constraints".
-- **The grounds.** THEORY-470 and THEORY-150 "are relevant to the
+- **The grounds.** [THEORY-470](../theory.d/THEORY-470.md) and [THEORY-150](../theory.d/THEORY-150.md) "are relevant to the
   institutional application. They are not needed to prove the conditional
   value-ordering result."
 
-Whether this claim should rest on CLAIM-tmp8dbp9, and the change of
+Whether this claim should rest on [CLAIM-tmp8dbp9](CLAIM-tmp8dbp9.md), and the change of
 wording, wait on the owner; neither is made here.

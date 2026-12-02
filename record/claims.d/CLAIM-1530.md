@@ -106,7 +106,7 @@ generation with displaced assurance" 2 + 6 + 5 = 13; "Automated generation
 with retained assurance" 4 + 1.5 + 0.5 = 6. Its reading: "the producer's
 measured productivity improves while total organizational effort
 increases. Work required to establish adequacy has moved downstream." The
-body cites only CLAIM-760, and the source notes list this claim among the
+body cites only [CLAIM-760](CLAIM-760.md), and the source notes list this claim among the
 "Proposed integrations" as "Displaced assurance work". The idea is the
 owner's (U3 of "Explain Questions Answer Game"); A34 does not say so.
 
@@ -119,11 +119,11 @@ capacity to establish their adequacy, increased production can create an
 assurance obstruction." A's conclusion: "The development of productive
 capability and the development of governing capability are distinct
 achievements". That makes this claim one case of a rate difference between
-production and governance. CLAIM-730 (a fast process outruns a slow rule)
-and CLAIM-1524 (evaluation as a recursive game) are the held neighbours;
-CLAIM-1539 and CLAIM-1542 are its held consequences.
+production and governance. [CLAIM-730](CLAIM-730.md) (a fast process outruns a slow rule)
+and [CLAIM-1524](CLAIM-1524.md) (evaluation as a recursive game) are the held neighbours;
+[CLAIM-1539](CLAIM-1539.md) and [CLAIM-1542](CLAIM-1542.md) are its held consequences.
 
 The generalization is A's (ChatGPT, at A34 of the exchange "Propose
 Executive Summaries") and is not filed as a claim. It would rest on this
-claim and on CLAIM-730. Filing it is the owner's call. The note's wording
+claim and on [CLAIM-730](CLAIM-730.md). Filing it is the owner's call. The note's wording
 is the assistant's (Claude, in this session).

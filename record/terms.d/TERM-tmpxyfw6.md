@@ -25,8 +25,8 @@ summary: >-
   (ChatGPT, 2026-11-30), sharpened at A39 §18.10 ("Constitutional learning
   as developmental relief"): "The developmental mechanism introduced
   earlier can now be applied to the organization of governance itself."
-  The record held the capacity for reflexive governance (CLAIM-424) and its
-  own grammar's amendments (CLAIM-419), not a name for the cycle. The
+  The record held the capacity for reflexive governance ([CLAIM-424](../claims.d/CLAIM-424.md)) and its
+  own grammar's amendments ([CLAIM-419](../claims.d/CLAIM-419.md)), not a name for the cycle. The
   wording is A's (ChatGPT, at A34, A35 and A39 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -58,29 +58,29 @@ neither a permanently fixed constitution nor unrestricted
 self-modification."
 
 The job it does: it names the case where the stored-work mechanism
-(CLAIM-761) acts on governance, so that what the organization keeps is a
+([CLAIM-761](../claims.d/CLAIM-761.md)) acts on governance, so that what the organization keeps is a
 way of governing and not only a product.
 
 ## What it must not be confused with
 
-- **Reflexive governance** (CLAIM-424), the capacity to examine and revise
+- **Reflexive governance** ([CLAIM-424](../claims.d/CLAIM-424.md)), the capacity to examine and revise
   one's governing standards. Constitutional learning is that capacity
-  exercised with a result that persists. CLAIM-424's caution carries over:
+  exercised with a result that persists. [CLAIM-424](../claims.d/CLAIM-424.md)'s caution carries over:
   "the capacity to revise those standards is not the capacity to revise
   them well". A39 says the same: "An organization can possess amendment
   procedures while enacting unjustified amendments."
-- **Learning** (TERM-131), of a declared system. Constitutional learning is
+- **Learning** ([TERM-131](TERM-131.md)), of a declared system. Constitutional learning is
   learning where the declared system is the organization and the retained
   organization that changes is its governing apparatus.
-- **Constitutional regeneration** (TERM-178), keeping constitutive
+- **Constitutional regeneration** ([TERM-178](TERM-178.md)), keeping constitutive
   relationships through a change in the processes that realize them;
-  **constitutional capability** (TERM-180), constituents' capacity to take
+  **constitutional capability** ([TERM-180](TERM-180.md)), constituents' capacity to take
   part in setting and revising purposes. Neither names the cycle.
 
 ## Limits
 
 The definition does not settle legitimacy. A39: "The legitimacy of
 constitutional development remains an independent normative question."
-The record's one instance is its own grammar (CLAIM-419, CASE-131), which
+The record's one instance is its own grammar ([CLAIM-419](../claims.d/CLAIM-419.md), [CASE-131](../cases.d/CASE-131.md)), which
 is representational. Whether the cycle runs in the governance of practical
 authority is not shown here.

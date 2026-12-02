@@ -41,7 +41,7 @@ summary: >-
   A25 §3 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), after the owner's U12 asked A to develop "we have been
   placing too much of the alignment problem inside the model". It splits
-  the alignment question by CLAIM-1357's non-composition. The argument for
+  the alignment question by [CLAIM-1357](CLAIM-1357.md)'s non-composition. The argument for
   the split, and the gap note, are the assistant's. The wording is A's
   (ChatGPT, at A25 of the exchange "Propose Executive Summaries"); adopting
   it is the owner's call.
@@ -75,8 +75,8 @@ of the problem. Its obedience may amplify the problem." It then separates
 particular, success on the first three cannot establish success on the
 latter three."
 
-It rests on CLAIM-1357 (Proposed): aligning each component does not align
-what they compose. Jurisdiction is TERM-181's sense (Proposed). CLAIM-1375
+It rests on [CLAIM-1357](CLAIM-1357.md) (Proposed): aligning each component does not align
+what they compose. Jurisdiction is [TERM-181](../terms.d/TERM-181.md)'s sense (Proposed). [CLAIM-1375](CLAIM-1375.md)
 (Proposed) makes the same cut for a governing metric. Its first two
 failures are failures of the measure, and its last two (jurisdictional and
 constitutional) are failures of the measure's standing.
@@ -113,6 +113,6 @@ taxonomy the record holds.
 ## What it does not say
 
 That model-level alignment is unimportant. The first three questions
-remain real requirements. The owner's paperclip claim, CLAIM-1398, is the
+remain real requirements. The owner's paperclip claim, [CLAIM-1398](CLAIM-1398.md), is the
 motivating instance: the danger lies in which objectives may act on
 significant levers, not in the optimizer's infidelity.

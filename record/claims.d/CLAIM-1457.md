@@ -78,7 +78,7 @@ cannot be confined to it, and only the first remedy remains.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §2
 
-<!-- inactive-ok-block: CLAIM-1400 CLAIM-1406 — Proposed; the jurisdiction claim and the shortcut account -->
+<!-- inactive-ok-block: CLAIM-1400 — Proposed; the jurisdiction claim and the shortcut account -->
 
 A18 §2 (ChatGPT, 2026-11-30) qualifies the statement's "exactly where".
 "Consider a hypothetical classifier that predicts a person's likely
@@ -90,8 +90,8 @@ or predictive error. The problem concerns the authority assigned to the
 predictor." So the claim is "defensible as a claim about a particular
 source of predictive error", not about harm in general: confining a rule to
 its family prevents that source and "does not establish that the decisions
-made through the rule are justified". A cites CLAIM-725 and CLAIM-727
-(Active) and CLAIM-1400 for the distinction, and judges a separate claim
+made through the rule are justified". A cites [CLAIM-725](CLAIM-725.md) and [CLAIM-727](CLAIM-727.md)
+(Active) and [CLAIM-1400](CLAIM-1400.md) for the distinction, and judges a separate claim
 unnecessary.
 
 A also finds the remedies in tension: "What follows" says confining the

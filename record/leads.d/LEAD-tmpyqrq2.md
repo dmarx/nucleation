@@ -30,7 +30,7 @@ summary: >-
 Build a small simulation of a producer serving a turning-over population of
 consumers whose demands are drawn from a few persistent classes, with a
 fixed allocation rule that makes some class combinations jointly infeasible
-(a minimal obstruction in the compatibility complex of CLAIM-347, as in
+(a minimal obstruction in the compatibility complex of [CLAIM-347](../claims.d/CLAIM-347.md), as in
 A32 §4's three consumers each needing two of four units). Compare two
 responders at equal budget:
 
@@ -41,7 +41,7 @@ responders at equal budget:
 
 ## What would count
 
-CLAIM-tmp9xli3 predicts that the class-level responder does better
+[CLAIM-tmp9xli3](../claims.d/CLAIM-tmp9xli3.md) predicts that the class-level responder does better
 exactly when a generating relation persists across turnover, and no better
 when conflicts are drawn independently with the same marginal rate. That
 null arm is what separates an individuated obstruction from a run of
@@ -49,7 +49,7 @@ failures of equal frequency and duration. A further arm, a short-lived
 but strongly organized conflict, tests A34's claim that duration is not
 necessary.
 
-For QUESTION-124, record how persistence of the generating relation (its
+For [QUESTION-124](../questions.d/QUESTION-124.md), record how persistence of the generating relation (its
 rate relative to consumer turnover) sets the crossover point. That is the
 condition under which a transient conflict becomes a persistent regime.
 
@@ -57,7 +57,7 @@ condition under which a transient conflict becomes a persistent regime.
 
 The gain from class-level intervention depends on what inferring the
 relation costs. The comparison must charge that cost against the same
-budget, or it builds in the conclusion. CLAIM-1121 bounds the class-level
+budget, or it builds in the conclusion. [CLAIM-1121](../claims.d/CLAIM-1121.md) bounds the class-level
 responder: if its only move is to add hard constraints to a fixed model, it
 cannot relieve the frustration. Its move must change the realizability
 structure.

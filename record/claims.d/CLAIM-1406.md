@@ -101,7 +101,6 @@ only the diagnosis they share.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §6 and A20 §5
 
-<!-- inactive-ok-block: CLAIM-1086 CLAIM-1028 THEORY-279 THEORY-759 THEORY-794 — Proposed; the grounding alternatives and the readings this claim grounds on -->
 
 Two qualifications, A's (ChatGPT, A18 and A20 of the exchange "Propose
 Executive Summaries", 2026-11-30). Neither changes the claim here.
@@ -128,13 +127,13 @@ propositions are particularly important because they need not coincide."
 The second defeater (later acquisition of the truthmaker with the family
 unchanged) already tests the third.
 
-**The edge to CLAIM-1086.** The claim rests on CLAIM-1086, yet "What it
+**The edge to [CLAIM-1086](CLAIM-1086.md).** The claim rests on [CLAIM-1086](CLAIM-1086.md), yet "What it
 does not say" ends: "This claim needs only the diagnosis they share." A20
 §5: "The recorded dependency is stronger than the dependency its argument
 acknowledges." The change the assistant would propose: drop
 `rests_on: CLAIM-1086` and state the shared diagnosis (intervene on the
-cue and on the truthmaker separately) in the claim, keeping CLAIM-1086 and
-CLAIM-1028 as neighbours, or rest on an entry stating the diagnosis, if
+cue and on the truthmaker separately) in the claim, keeping [CLAIM-1086](CLAIM-1086.md) and
+[CLAIM-1028](CLAIM-1028.md) as neighbours, or rest on an entry stating the diagnosis, if
 one is filed. A20: "Removing this particular `rests_on` edge would not
 establish CLAIM-1406." The relation change, and any narrowing of the
 statement along A20's proposed wording, wait on the owner.

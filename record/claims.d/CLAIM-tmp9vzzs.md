@@ -65,18 +65,18 @@ the horizon and portfolio over which it is kept.
 
 ## What it rests on
 
-- CLAIM-761 (Active): a stabilized constraint can be stored work. The
+- [CLAIM-761](CLAIM-761.md) (Active): a stabilized constraint can be stored work. The
   commitments, infrastructure and standards earlier provision leaves behind
   are such constraints, and they condition later provision.
-- CLAIM-331 (Active, the owner's): a level of organization has a temporal
+- [CLAIM-331](CLAIM-331.md) (Active, the owner's): a level of organization has a temporal
   facet; higher-level variables are slower than the activity producing
   them. The portfolio's commitments outlast the transactions that serve
   them.
 - The individuation of obstructions by rate difference is the record's
-  CLAIM-478 (Proposed: rate differences make structure) applied to
+  [CLAIM-478](CLAIM-478.md) (Proposed: rate differences make structure) applied to
   incompatibilities among demands; this claim inherits its standing. The
   owner's framing of development as narrowing by added constraints is held
-  for record entries in CLAIM-778 (Proposed).
+  for record entries in [CLAIM-778](CLAIM-778.md) (Proposed).
 
 ## A's adoption and refinement
 
@@ -111,6 +111,6 @@ idea is the owner's, from U16.
 
 It does not say every long-lived service is complex, which A34's three
 conditions deny. It does not say that the governance such complexity calls
-for is legitimate (CLAIM-075). And it does not settle QUESTION-555. It
+for is legitimate ([CLAIM-075](CLAIM-075.md)). And it does not settle [QUESTION-555](../questions.d/QUESTION-555.md). It
 holds for production and consumption whether or not they are a form of the
 question–answer game.

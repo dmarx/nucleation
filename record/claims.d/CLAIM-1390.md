@@ -115,7 +115,7 @@ does not eliminate the need for model alignment. It changes what we demand
 that model alignment accomplish on its own." Its sentence "perhaps we have
 been placing too much of the alignment problem inside the model" is A's.
 The owner quoted it back at U12 and asked A to develop it, pointing to the
-paperclip material (CLAIM-1398).
+paperclip material ([CLAIM-1398](CLAIM-1398.md)).
 
 A25 adds two things.
 
@@ -123,11 +123,11 @@ A25 adds two things.
   not merely be additional prompts issued to the same model"; "five
   oversight agents driven by the same objective, reading the same
   model-generated reports and depending on the same organization for their
-  continuation may have little effective independence" (CLAIM-1241).
+  continuation may have little effective independence" ([CLAIM-1241](CLAIM-1241.md)).
   "Formal separation is not enough." This agrees with the note of
   2026-11-26 above. A does not take up that note's sharper point, a model
   that conditions its conduct on which function is observing it
-  (CASE-431).
+  ([CASE-431](../cases.d/CASE-431.md)).
 - **Permissions depending on evaluations (§9).** A permission justified by
   an evaluation and a safeguard: if new evidence undermines the evaluation,
   "Permission-017 becomes a candidate for reconsideration, even though the
@@ -146,8 +146,8 @@ grants of practical authority." The repetition adds no support. It is one
 proposal, drafted four times. What is missing is unchanged. No entry shows
 a record carrying a permission's dependency on an evaluation, and none
 shows the reconsideration it would trigger. Filed from the same turns are
-CLAIM-tmpk2xsa (alignment names six questions, and fidelity does not
-settle the rest) and CLAIM-tmpv22i3 (an agent can execute and question a
+[CLAIM-tmpk2xsa](CLAIM-tmpk2xsa.md) (alignment names six questions, and fidelity does not
+settle the rest) and [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md) (an agent can execute and question a
 constitution without authority to amend it). Both are set beside this
 claim. The quotations are A's. The note is the assistant's (Claude, in this
 session). No status change.

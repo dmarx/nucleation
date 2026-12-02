@@ -259,13 +259,13 @@ The second comes closer than A25's "stored consequentiality" (the note of
 2026-11-26) to the instance this claim needs. It names a per-task budget,
 enough to reconsider five claims and too little to find them, rather than
 only a lower cost. It is still a construction, not a case. No inquiry is
-recorded whose budget was set and which failed without the record. CASE-086
+recorded whose budget was set and which failed without the record. [CASE-086](../cases.d/CASE-086.md)
 remains the nearest held case. The first application states a premise A
 does not supply, that rebuilding governance per session costs more than
-keeping the record. This claim's guards (CLAIM-443, and the retrieval and
+keeping the record. This claim's guards ([CLAIM-443](CLAIM-443.md), and the retrieval and
 verification costs in its conditions) say that premise needs showing.
-Filed from the same exchange, CLAIM-tmp3vjy0 (operationalizing a distinction
-frees its use from recalling why), CLAIM-tmpun9gw (a grammar amendment can
-move the inquiry frontier) and CLAIM-tmp0w4g2 (an organization can learn
+Filed from the same exchange, [CLAIM-tmp3vjy0](CLAIM-tmp3vjy0.md) (operationalizing a distinction
+frees its use from recalling why), [CLAIM-tmpun9gw](CLAIM-tmpun9gw.md) (a grammar amendment can
+move the inquiry frontier) and [CLAIM-tmp0w4g2](CLAIM-tmp0w4g2.md) (an organization can learn
 while its model stays fixed) rest on this claim. The quotations are A's.
 The note is the assistant's (Claude, in this session). No status change.

@@ -163,5 +163,5 @@ joint capability". This claim says that holds at one budget, while "their
 budget-indexed families do" fix the joint pairs under a declared
 composition rule. The drafts' argument needs only the one-budget half, so
 the fix is a qualifying clause in the manuscript, not a change here.
-CLAIM-tmp5k0lc states the premise narrowly. The note is the assistant's
+[CLAIM-tmp5k0lc](CLAIM-tmp5k0lc.md) states the premise narrowly. The note is the assistant's
 (Claude, in this session). No status change.

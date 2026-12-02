@@ -32,7 +32,7 @@ The owner's turn, U19 of the exchange "Propose Executive Summaries"
 (ChatGPT, 2026-11-30), quoting A35's §16.6, which reads in part: "Where an
 arrangement substitutes for capacities required to evaluate, contest or
 correct it, those capacities may deteriorate under the conditions
-established in CLAIM-605 and CLAIM-673." The owner:
+established in [CLAIM-605](../claims.d/CLAIM-605.md) and [CLAIM-673](../claims.d/CLAIM-673.md)." The owner:
 
 > This is probably a good opportunity to draw connections to Nucleation's
 > accounts of justice and emergence of standing, and then use that to
@@ -55,27 +55,27 @@ demands, the owner's U16) to normative claims about alignment.
 entry joins it to service provision:
 
 - standing as a constraint on what an agent may optimize, not a term in its
-  objective (CLAIM-1252); operational standing, a process's maintained
-  eligibility to have its claims become consequential (TERM-174); standing
-  without direct authority (CLAIM-1320); suppressing standing as a wrong
-  beyond the harm (CLAIM-1155);
-- accountability that rises with indispensability (CLAIM-687, Active) and
-  the duties of governing what others depend on (SYNTHESIS-093);
+  objective ([CLAIM-1252](../claims.d/CLAIM-1252.md)); operational standing, a process's maintained
+  eligibility to have its claims become consequential ([TERM-174](../terms.d/TERM-174.md)); standing
+  without direct authority ([CLAIM-1320](../claims.d/CLAIM-1320.md)); suppressing standing as a wrong
+  beyond the harm ([CLAIM-1155](../claims.d/CLAIM-1155.md));
+- accountability that rises with indispensability ([CLAIM-687](../claims.d/CLAIM-687.md), Active) and
+  the duties of governing what others depend on ([SYNTHESIS-093](../syntheses.d/SYNTHESIS-093.md));
 - the emergence of norms and claims from reliance: implicit contracts
-  (CLAIM-1210), norms stabilized by reliance (CLAIM-1284), obligations held
-  by reliance (CLAIM-1326), regulatory surplus captured asymmetrically
-  (CLAIM-1244), mapped together in SYNTHESIS-125;
+  ([CLAIM-1210](../claims.d/CLAIM-1210.md)), norms stabilized by reliance ([CLAIM-1284](../claims.d/CLAIM-1284.md)), obligations held
+  by reliance ([CLAIM-1326](../claims.d/CLAIM-1326.md)), regulatory surplus captured asymmetrically
+  ([CLAIM-1244](../claims.d/CLAIM-1244.md)), mapped together in [SYNTHESIS-125](../syntheses.d/SYNTHESIS-125.md);
 - the open question when dependence raises a subordinate party's effective
-  authority (QUESTION-461), and the platform requirements already derived
-  from the record without Luria (CLAIM-1453, answering QUESTION-545).
+  authority ([QUESTION-461](QUESTION-461.md)), and the platform requirements already derived
+  from the record without Luria ([CLAIM-1453](../claims.d/CLAIM-1453.md), answering [QUESTION-545](QUESTION-545.md)).
 
-**The gap.** CLAIM-1212 holds that reliance makes something owed "only
+**The gap.** [CLAIM-1212](../claims.d/CLAIM-1212.md) holds that reliance makes something owed "only
 under a further principle, such as one about reliance knowingly induced".
 An argument that dependence on a service generates standing, and so binds
 the prescriptions, has to name that principle. Without one it collapses
 into what the record disclaims: viability does not settle what ought to
-persist (CLAIM-075), and satisfaction conditions do not carry warrant
-(CLAIM-725).
+persist ([CLAIM-075](../claims.d/CLAIM-075.md)), and satisfaction conditions do not carry warrant
+([CLAIM-725](../claims.d/CLAIM-725.md)).
 
 ## What would count as an answer
 

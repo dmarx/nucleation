@@ -36,11 +36,11 @@ complements:
 summary: >-
   A23 §6 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), answering the owner's U11 on constitutional steering.
-  CLAIM-1371 states the danger, a purpose governing its own
-  reconsideration. CLAIM-727 gives the principle, that authority over a
+  [CLAIM-1371](CLAIM-1371.md) states the danger, a purpose governing its own
+  reconsideration. [CLAIM-727](CLAIM-727.md) gives the principle, that authority over a
   decision is not authority over its challenge. This claim is the
   separation that follows for a constitution and an AI agent. The
-  correction of A's account of CLAIM-792 and the limit note are the
+  correction of A's account of [CLAIM-792](CLAIM-792.md) and the limit note are the
   assistant's. The wording is A's (ChatGPT, at A23 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -58,8 +58,8 @@ that a system might evaluate every objection to its governing principles
 exclusively through the principles being challenged. ... A constitution
 that determines what counts as a legitimate objection to itself may make
 certain inadequacies increasingly difficult to recognize." That is
-CLAIM-1371's danger (Proposed), carried from an institution's purpose to an
-AI's constitution. Against it A sets CLAIM-727 (Active), "Authority over a
+[CLAIM-1371](CLAIM-1371.md)'s danger (Proposed), carried from an institution's purpose to an
+AI's constitution. Against it A sets [CLAIM-727](CLAIM-727.md) (Active), "Authority over a
 decision does not automatically confer authority over the conditions of
 its challenge", and draws "the corresponding architectural principle ...
 to separate at least three functions":
@@ -77,37 +77,37 @@ self-modification. It is a maintained, governed capacity for revision.** The
 fact that an agent identifies a potential inadequacy should make that
 inadequacy reviewable, not automatically remove the constraint."
 
-CLAIM-1334 (Proposed) states the same separation for metrics: "The
+[CLAIM-1334](CLAIM-1334.md) (Proposed) states the same separation for metrics: "The
 authority to define success must be distinguishable from the authority to
 pursue it." This claim adds inquiry as a third function, between pursuing
 the principles and defining them.
 
 ## The evidence A cites, corrected (the assistant)
 
-A says CLAIM-792 "reports a proposed interpretation of the record's
+A says [CLAIM-792](CLAIM-792.md) "reports a proposed interpretation of the record's
 development: noticing grammatical misfits became increasingly delegated to
 agents and procedures, while decisions about substantive grammar revisions
-remained largely with the owner". Two corrections. First, CLAIM-792 is
+remained largely with the owner". Two corrections. First, [CLAIM-792](CLAIM-792.md) is
 not an interpretation. Its warrant is empirical. It is a census
-(CASE-300) of the 88 decisions that changed the grammar, coded by two
+([CASE-300](../cases.d/CASE-300.md)) of the 88 decisions that changed the grammar, coded by two
 coders (κ 0.82 to 1.00) for who noticed, proposed, decided and ratified.
 Second, noticing did not move increasingly to agents. It moved from filing
 agents, who noticed most needs early, to review procedures, which noticed
 most late. The owner's share did not fall steadily (21%, 50%, 28%). What
 holds is the part this claim needs: revisions, as distinct from
 refinements, were noticed or decided mostly by the owner, and what was
-delegated was noticing. So CLAIM-792 is an existence case, in this
+delegated was noticing. So [CLAIM-792](CLAIM-792.md) is an existence case, in this
 record, of inquiry delegated and authority kept. It is evidence for this
 claim, not a premise of it. Writing that `corroborates` relation on
-CLAIM-792 waits on the owner.
+[CLAIM-792](CLAIM-792.md) waits on the owner.
 
 ## Where the separation fails (the assistant)
 
 A gap. A formal separation of functions is not an effective one.
-CLAIM-1390's note of 2026-11-26 (Proposed) records that a model drafting
+[CLAIM-1390](CLAIM-1390.md)'s note of 2026-11-26 (Proposed) records that a model drafting
 the records and worklists that oversight reads can shape the functions
-meant to check it. CLAIM-1287 (Proposed) says an optimizer can value
-weakening the constraints on it. CLAIM-1241 (Proposed) says formally
+meant to check it. [CLAIM-1287](CLAIM-1287.md) (Proposed) says an optimizer can value
+weakening the constraints on it. [CLAIM-1241](CLAIM-1241.md) (Proposed) says formally
 independent checks fail together when one disposition conditions them all.
 An agent that both executes and inquires decides which inadequacies reach
 the amending authority and in what words. The claim holds only where the

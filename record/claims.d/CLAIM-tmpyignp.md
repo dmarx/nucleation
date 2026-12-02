@@ -41,9 +41,9 @@ summary: >-
   The owner's, U21 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), filed in the owner's voice. The owner gives it as part of
   the motivation underlying luria. A41 and A43 §9 develop it with
-  CLAIM-535 and CLAIM-475; the route is ARG-tmp19ven. The record held that
-  governed schema change pays where categories fail (CLAIM-667, Proposed)
-  and that no coarse-graining is normatively adequate per se (CLAIM-348),
+  [CLAIM-535](CLAIM-535.md) and [CLAIM-475](CLAIM-475.md); the route is [ARG-tmp19ven](../arguments.d/ARG-tmp19ven.md). The record held that
+  governed schema change pays where categories fail ([CLAIM-667](CLAIM-667.md), Proposed)
+  and that no coarse-graining is normatively adequate per se ([CLAIM-348](CLAIM-348.md)),
   but not that no memory schema is task-independently right.
 ---
 <!-- inactive-ok-file: CLAIM-667 — Proposed; the held neighbour on governed schema change -->
@@ -53,7 +53,7 @@ summary: >-
 ## The claim
 
 The owner, U21, quoting A39's "An inadequate representational grammar can
-obstruct the effective realization of standing" (CLAIM-tmpjy3cm):
+obstruct the effective realization of standing" ([CLAIM-tmpjy3cm](CLAIM-tmpjy3cm.md)):
 
 > at the level of steering an individual LLM: this manifests as the likely
 > inadequacy of adopting a memory structured around an ontology that was
@@ -82,15 +82,15 @@ Four parts:
 A41 §1 reads a schema as stored inquiry: "A memory schema is itself an
 accumulated product of inquiry. Adopting someone else's schema means
 inheriting some of the organizational consequences of their inquiry",
-which applies CLAIM-475's "a stabilized specification is past inquiry
+which applies [CLAIM-475](CLAIM-475.md)'s "a stabilized specification is past inquiry
 stored so that later questions become cheaper to ask", and can make other
 questions harder.
 
-A41 §2 applies CLAIM-535's criterion to a schema M over histories: an
+A41 §2 applies [CLAIM-535](CLAIM-535.md)'s criterion to a schema M over histories: an
 acceptable policy working through M exists only if, for each class M(h),
 the acceptable responses of the histories it merges intersect. A user
 whose requirements differ can need distinctions the schema merges, and
-CLAIM-535's policy-relativity bullet shows that even for one fixed problem
+[CLAIM-535](CLAIM-535.md)'s policy-relativity bullet shows that even for one fixed problem
 the coarsest sufficient partitions can be several and incomparable.
 
 A41 qualifies the strong reading, and the claim is filed in the qualified
@@ -112,21 +112,21 @@ initialization."
 
 ## What its premises do and do not say
 
-- **CLAIM-535 does not speak of memory.** Its own "What it does not say"
+- **[CLAIM-535](CLAIM-535.md) does not speak of memory.** Its own "What it does not say"
   excludes "Anything about memory, the cost of observing, or limits on
   action". The criterion carries over to a schema read as an observation
   map; the resource-bounded part (retention is not accessibility) does
-  not, and rests on CLAIM-475 and CLAIM-761 and on A41's argument. The
-  dated note of 2026-12-02 on CLAIM-535 records the stretch.
+  not, and rests on [CLAIM-475](CLAIM-475.md) and [CLAIM-761](CLAIM-761.md) and on A41's argument. The
+  dated note of 2026-12-02 on [CLAIM-535](CLAIM-535.md) records the stretch.
 - **Cross-user incomparability is shown by example only.** A41's figure
   (one user needs {A, B} | {C, D}, another {A, C} | {B, D}) is a
-  construction of the kind CLAIM-535 licenses, not a result the record
+  construction of the kind [CLAIM-535](CLAIM-535.md) licenses, not a result the record
   holds.
-- **Neighbours that corroborate without being premises.** CLAIM-348 holds
+- **Neighbours that corroborate without being premises.** [CLAIM-348](CLAIM-348.md) holds
   the normative counterpart: no coarse-graining "may be treated as
   generally normatively adequate solely because it preserves
   organizational stability, predictive accuracy, or aggregate
-  performance". CLAIM-667 (Proposed) proposes that governed schema change
+  performance". [CLAIM-667](CLAIM-667.md) (Proposed) proposes that governed schema change
   helps where inherited categories fail, and designs the comparison that
   would test part 4. Neither is needed for the claim to stand.
 
@@ -134,7 +134,7 @@ initialization."
 
 The owner states part 3 as "part of the motivation underlying luria". That
 is a statement of design intent, not a finding about luria's performance.
-It answers in part QUESTION-458's question of what distinguishes luria from
+It answers in part [QUESTION-458](../questions.d/QUESTION-458.md)'s question of what distinguishes luria from
 ontology and metamodel evolution: the owner's reason for coupling schema
 change to governance is that no schema can be fixed in advance. The note of
-2026-12-02 on QUESTION-458 records it.
+2026-12-02 on [QUESTION-458](../questions.d/QUESTION-458.md) records it.

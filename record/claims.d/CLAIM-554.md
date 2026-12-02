@@ -220,11 +220,11 @@ A60 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) cites this 
 A32 §5 cites this claim, faithfully, for how a producer with a portfolio of
 incompatible demands develops: "Specialization can expand the compatibility
 complex of the original demands by changing the organization through which
-they are realized." It pairs it with CLAIM-1121 against relief by mere
+they are realized." It pairs it with [CLAIM-1121](CLAIM-1121.md) against relief by mere
 restriction. The application is new: the constituents whose frustration
 differentiation relieves are a producer's consumers, and the
 differentiated roles are functions inside the producer (scheduling,
 assurance, adjudication), not niches among the constituents.
-CLAIM-tmpyuzfp rests on this claim for that step. The note is the
+[CLAIM-tmpyuzfp](CLAIM-tmpyuzfp.md) rests on this claim for that step. The note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text. No
 status change.

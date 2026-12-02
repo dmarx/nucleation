@@ -43,7 +43,7 @@ summary: >-
   2026-11-30), at the owner's U19 and U20; A39 calls it "the most important
   new contribution". The formal part, relief as strict enlargement for the
   same demands, is held; the normative step is new and its bridging
-  principle is unstated, which is QUESTION-tmpx3yeq. The wording is A's
+  principle is unstated, which is [QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.md). The wording is A's
   (ChatGPT, at A37 and A39 of the exchange "Propose Executive Summaries");
   adopting it is the owner's call.
 ---
@@ -74,13 +74,13 @@ organization generating their incompatibility as fixed."
 
 ## What it rests on
 
-- **The compatibility complex** (CLAIM-347): which subsets of demands can
+- **The compatibility complex** ([CLAIM-347](CLAIM-347.md)): which subsets of demands can
   be met together.
-- **Relief judged against the same demands** (CLAIM-361), so relief is not
+- **Relief judged against the same demands** ([CLAIM-361](CLAIM-361.md)), so relief is not
   the disappearance of conflict by excluding demands.
-- **Differentiation relieves frustration** (CLAIM-554): development can
+- **Differentiation relieves frustration** ([CLAIM-554](CLAIM-554.md)): development can
   make formerly incompatible demands jointly realizable.
-- **Added hard constraints cannot relieve it** (CLAIM-1121): relief needs
+- **Added hard constraints cannot relieve it** ([CLAIM-1121](CLAIM-1121.md)): relief needs
   changed mechanisms, not more restrictions on fixed dynamics.
 
 Those are descriptive. The step to justice is A's.
@@ -92,9 +92,9 @@ justified is not argued. Candidates: a duty of reasonable accommodation;
 the principle that a burden is unjustified if a less burdensome
 permissible arrangement is available; or the claim that whoever controls
 the organization is answerable for the incompatibilities its form
-generates (CLAIM-687 gives one such route for indispensable
+generates ([CLAIM-687](CLAIM-687.md) gives one such route for indispensable
 arrangements). Each would ground a different scope, and "proportionate" is
-undefined in all of them. QUESTION-tmpx3yeq asks which.
+undefined in all of them. [QUESTION-tmpx3yeq](../questions.d/QUESTION-tmpx3yeq.md) asks which.
 
 ## What it does not say
 

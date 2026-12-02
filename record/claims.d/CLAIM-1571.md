@@ -137,5 +137,5 @@ reports, which, where that rate is positive, separates nothing wrong
 from unreported, and where it is zero shows only that silence carries no
 information about problems", with A's two remedies for complete
 suppression added to the body. The title's result is unchanged. The line
-synthesis of self-correction (SYNTHESIS-tmp5yrlq) names the qualification
+synthesis of self-correction ([SYNTHESIS-tmp5yrlq](../syntheses.d/SYNTHESIS-tmp5yrlq.md)) names the qualification
 under "Not stated on the record" until then.

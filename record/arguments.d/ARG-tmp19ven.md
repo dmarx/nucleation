@@ -37,9 +37,9 @@ summary: >-
   2026-11-30), concluding the owner's U21. A43 gives four steps,
   "Requirement-relative adequacy", "Endogenous development of
   requirements", "Operationalized organizational learning" and
-  "Normatively governed revision". The mapping of CLAIM-535 holds for its
+  "Normatively governed revision". The mapping of [CLAIM-535](../claims.d/CLAIM-535.md) holds for its
   criterion and not for its silence on memory and cost, and the second
-  step rests on the owner's assertion and CLAIM-470 more than on a held
+  step rests on the owner's assertion and [CLAIM-470](../claims.d/CLAIM-470.md) more than on a held
   result. Proposed. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -52,30 +52,30 @@ summary: >-
 A43 §8: "The argument we have developed is stronger than the observation
 that different users benefit from different schemas. It has four steps."
 
-1. **Requirement-relative adequacy** (CLAIM-535). "Which distinctions
+1. **Requirement-relative adequacy** ([CLAIM-535](../claims.d/CLAIM-535.md)). "Which distinctions
    matter depends upon the requirements and operations the representation
    must support." A41 §2 writes a schema as M: H → S_M over histories; an
    acceptable policy through M exists only if, for every class m, the
    acceptable responses of the histories M merges intersect. Two users with
    different acceptable sets can need incomparable partitions, and even one
-   user's minimal sufficient partitions need not be unique (CLAIM-535's
+   user's minimal sufficient partitions need not be unique ([CLAIM-535](../claims.d/CLAIM-535.md)'s
    policy-relativity bullet).
 2. **Endogenous development of requirements.** "The requirements of
    intelligent cooperation can change through its own operation." The
-   held premise is CLAIM-470's last clause, that "an inquiry can revise
+   held premise is [CLAIM-470](../claims.d/CLAIM-470.md)'s last clause, that "an inquiry can revise
    what an answer could be"; the rest is the owner's U21 ("it should be
    expected to evolve with the needs of the person as they engage with the
    system") and A41 §4.
-3. **Operationalized organizational learning** (CLAIM-761). "Acquired
+3. **Operationalized organizational learning** ([CLAIM-761](../claims.d/CLAIM-761.md)). "Acquired
    distinctions can embody work and expand subsequent effective
    capabilities." This is what blocks the reply "keep everything and
    reconstruct on demand": reconstruction is work, and a stored
    distinction changes what fits the budget.
-4. **Normatively governed revision** (CLAIM-tmpjy3cm). "Changes to the
+4. **Normatively governed revision** ([CLAIM-tmpjy3cm](../claims.d/CLAIM-tmpjy3cm.md)). "Changes to the
    representation can affect standing, commitments and authority, so
    amendment itself requires governance."
 
-Conclusion (CLAIM-tmpyignp): no schema is right independently of its
+Conclusion ([CLAIM-tmpyignp](../claims.d/CLAIM-tmpyignp.md)): no schema is right independently of its
 user's demands, and since those develop, the schema must be able to
 develop with them; A41 §10: "We should engineer the capacity for the
 system and its users to develop the organization of remembering
@@ -84,13 +84,13 @@ together."
 ## Critical questions
 
 1. **Does the mapping premise hold?** In part. A schema is an observation
-   map in CLAIM-535's sense when the policy acts only through what the
+   map in [CLAIM-535](../claims.d/CLAIM-535.md)'s sense when the policy acts only through what the
    schema represents. A model reading memory also has its context and its
    weights, so the map is a coarsening of what the policy sees, not all of
    it. The criterion applies to whatever the schema alone must
-   distinguish. CLAIM-535 says explicitly that it does not cover "memory,
+   distinguish. [CLAIM-535](../claims.d/CLAIM-535.md) says explicitly that it does not cover "memory,
    the cost of observing, or limits on action"; the cost part of the
-   conclusion comes from step 3, not from CLAIM-535.
+   conclusion comes from step 3, not from [CLAIM-535](../claims.d/CLAIM-535.md).
 2. **Are the model's assumptions met in the new domain?** The criterion
    takes acceptable sets A(w) as given and fixed. Step 2 says they change
    over time, which the criterion does not model: it is applied afresh at
@@ -109,4 +109,4 @@ together."
   available to subsequent inquiry". The conclusion concerns operational
   organization under resource bounds.
 - **That governed development beats a fixed schema in practice.** That
-  is CLAIM-667's comparison (Proposed), a design not yet run.
+  is [CLAIM-667](../claims.d/CLAIM-667.md)'s comparison (Proposed), a design not yet run.

@@ -19,7 +19,7 @@ summary: >-
   lists "Version-resolvable scholarly references" among the development
   opportunities its Luria batch exposed: "Distinguish references intended
   to follow a maintained identity from citations intended to identify a
-  historical version." CLAIM-1290 shows a code citation resolves to the
+  historical version." [CLAIM-1290](../claims.d/CLAIM-1290.md) shows a code citation resolves to the
   current version and that reaching a cited version takes a commit; this
   lead would add the citation form that claim's defeated_if names. Stage
   idea: the two kinds of tie are named; the syntax, what the repair
@@ -43,7 +43,7 @@ puts it among "the missing guarantees in the record's own implementation":
 registration and preservation of host-dependent artifacts should be
 treated as distinct requirements."
 
-CLAIM-1290 holds the gap: a code "resolves to the entry's current version
+[CLAIM-1290](../claims.d/CLAIM-1290.md) holds the gap: a code "resolves to the entry's current version
 and not to the version cited", a content pin detects change "without
 making the vouched version reachable", so "a citation that must reach the
 version it relied on has to name a commit". Its defeated_if names the fix:
@@ -54,11 +54,11 @@ a code to a stated version of the entry".
 
 - Specify a second citation form beside the bare code: one that names the
   entry's `version` or a commit, and that the link repair spells as a link
-  to the file at that commit (CLAIM-1290: "The entry's `version` number is
+  to the file at that commit ([CLAIM-1290](../claims.d/CLAIM-1290.md): "The entry's `version` number is
   not enough", so the form must resolve to a commit).
 - Say which tie each use wants: inside the record, the following tie stays
   the default; a citation that vouches for what an entry said then
-  (CLAIM-1273's "the version they used", CLAIM-1304's versioned
+  ([CLAIM-1273](../claims.d/CLAIM-1273.md)'s "the version they used", [CLAIM-1304](../claims.d/CLAIM-1304.md)'s versioned
   scholarly object) takes the pinned one.
 - Check it lints: a pinned citation whose version does not exist, or whose
   entry has since been revised, is reported, not silently followed.

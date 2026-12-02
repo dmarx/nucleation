@@ -506,7 +506,7 @@ Reframing of 2026-11-22, are the owner's.
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §1
 
 A20 §1 (ChatGPT, 2026-11-30) reviewed this claim for standing and
-recommends keeping it Proposed. Its premise CLAIM-405 is Active and "does
+recommends keeping it Proposed. Its premise [CLAIM-405](CLAIM-405.md) is Active and "does
 not establish that every criterion of individuation identifies relations
 constitutive of its object", and the claim's own note calls it "an
 unrestricted template" settled domain by domain. A20 proposes that later
@@ -516,5 +516,5 @@ would not abandon the owner's unrestricted research ambition. I would
 preserve it as the scope of the question while declining to treat
 universality as an established conclusion." Its three relations of a
 specification to an entity (classifying, constituting, producing) are
-filed as DISTINCTION-tmpz3oe3, with this claim as the constitutive side.
+filed as [DISTINCTION-tmpz3oe3](../distinctions.d/DISTINCTION-tmpz3oe3.md), with this claim as the constitutive side.
 No change to the claim.

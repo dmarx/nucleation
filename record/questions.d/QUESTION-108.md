@@ -40,7 +40,7 @@ summary: >-
 <!-- inactive-ok-file: SYNTHESIS-015 — Deferred, Proposed; cited in the note of 2026-11-12 for what each holds, not as settled -->
 <!-- inactive-ok-file: CASE-251 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1736 THEORY-1737 THEORY-1748 THEORY-1752 THEORY-1767 THEORY-1771 THEORY-1773 THEORY-1780 THEORY-1781 THEORY-1802 THEORY-1803 THEORY-1811 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: LIT-3269 THEORY-1771 — Deferred or Proposed; MemGPT unread and the reading of A-MEM, cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: LIT-3269 — Deferred or Proposed; MemGPT unread and the reading of A-MEM, cited in the note of 2026-12-02 -->
 
 # QUESTION-108: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it?
 
@@ -157,17 +157,17 @@ memory architectures by what each adapts:
 "A memory system can remember that a proposition was rejected. A governed
 memory system can maintain the distinction between rejected and
 superseded, expose their different consequences, and make revisions to
-those categories themselves reviewable." A names MemGPT (LIT-3269,
-Deferred and unread) and A-MEM (LIT-2502, read as THEORY-1771) as the
+those categories themselves reviewable." A names MemGPT ([LIT-3269](../literature.d/LIT-3269.md),
+Deferred and unread) and A-MEM ([LIT-2502](../literature.d/LIT-2502.md), read as [THEORY-1771](../theory.d/THEORY-1771.md)) as the
 hierarchical and agentic cases. Its account of A-MEM, notes revised in
-place as new information arrives, agrees with THEORY-1771.
+place as new information arrives, agrees with [THEORY-1771](../theory.d/THEORY-1771.md).
 
 What this does to the question. A's axis does not add a fourth mechanism
 to A4 §4's three. Its Luria row is a claim that the third, operations easier
 to perform, is what a governed record supplies. It sharpens one version of
 that answer. For some operations the reviser does not perform them at all,
 because the record carries a distinction's consequences whether or not the
-reviser recalls it. That version is filed as CLAIM-tmp3vjy0, which bears
+reviser recalls it. That version is filed as [CLAIM-tmp3vjy0](../claims.d/CLAIM-tmp3vjy0.md), which bears
 on this question and names the three-arm design (note, procedure, typed
 relation) that would separate it. A gives no comparison, so the table is
 a taxonomy, not evidence. The quotations are A's. The note is the

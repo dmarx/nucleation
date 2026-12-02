@@ -32,7 +32,7 @@ summary: >-
   2026-11-30), on the owner's U18: "A system that faithfully applies an
   inadequate representation of a principle may require a new
   representation rather than a different underlying principle." The record
-  holds the move for its own grammar (CLAIM-419), not for constitutions in
+  holds the move for its own grammar ([CLAIM-419](CLAIM-419.md)), not for constitutions in
   general. The wording is A's (ChatGPT, at A35 of the exchange "Propose
   Executive Summaries"); adopting it is the owner's call.
 ---
@@ -56,16 +56,16 @@ and realization from changes to constitutional commitments themselves."
 
 ## Where the record stands
 
-- CLAIM-419 (Active, empirical) is the record's own instance: a move the
+- [CLAIM-419](CLAIM-419.md) (Active, empirical) is the record's own instance: a move the
   grammar could not hold was answered by amending the grammar, the
   representation, while what the record is committed to stayed put.
-  CASE-131 is the episode. This claim states the same split for a
+  [CASE-131](../cases.d/CASE-131.md) is the episode. This claim states the same split for a
   constitution's principles.
-- CLAIM-1432 sets a constitutional frontier, what can acquire legitimate
+- [CLAIM-1432](CLAIM-1432.md) sets a constitutional frontier, what can acquire legitimate
   authority over an organization's organization. That is about which
   commitments can be authoritative; this claim is about the difference
   between changing a commitment and changing how one is represented.
-- CLAIM-535 gives the reason the split matters: a policy that cannot draw
+- [CLAIM-535](CLAIM-535.md) gives the reason the split matters: a policy that cannot draw
   a needed distinction fails however faithfully it is applied, and the
   remedy is a finer representation.
 

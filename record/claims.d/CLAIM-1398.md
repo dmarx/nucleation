@@ -130,7 +130,7 @@ attention-economy loop.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", U12 and A25, with A27, A30 and A32
 
-<!-- inactive-ok-block: CLAIM-1390 CLAIM-1357 TERM-181 CLAIM-1400 CLAIM-1443 — Proposed; the claims and term A25 builds this claim out with -->
+<!-- inactive-ok-block: CLAIM-1390 — Proposed; the claims and term A25 builds this claim out with -->
 
 **The owner's linking move.** At U12 of the exchange "Propose Executive
 Summaries" (ChatGPT, 2026-11-30), the owner quoted A23 §8's sentence, "The
@@ -138,7 +138,7 @@ larger implication is that perhaps we have been placing too much of the
 alignment problem inside the model.", and wrote: "double click on this (I
 think there's also relevant material onthe recordin the neighborhood of the
 paperclip maximization example)". The quoted sentence is A's, and its
-content is CLAIM-1390's. The link to this claim is the owner's: the thesis
+content is [CLAIM-1390](CLAIM-1390.md)'s. The link to this claim is the owner's: the thesis
 that alignment is not all inside the model is joined to the owner's own
 U4, that paperclip maximizing is already here without AI.
 
@@ -147,9 +147,9 @@ owner's argument: "paperclip maximization is not fundamentally a problem
 originating with artificial intelligence." From it A draws: "**Alignment is
 not exclusively a property of an optimizer. It is also a property of the
 organization through which optimization becomes consequential.**" A25 then
-runs through the entries filed with this claim (TERM-181, CLAIM-1400,
-CLAIM-1357, CLAIM-1443) and cites each correctly with its standing. The
-one thing A25 adds against this claim is CLAIM-tmpk2xsa (alignment names
+runs through the entries filed with this claim ([TERM-181](../terms.d/TERM-181.md), [CLAIM-1400](CLAIM-1400.md),
+[CLAIM-1357](CLAIM-1357.md), [CLAIM-1443](CLAIM-1443.md)) and cites each correctly with its standing. The
+one thing A25 adds against this claim is [CLAIM-tmpk2xsa](CLAIM-tmpk2xsa.md) (alignment names
 six questions, and the first three do not settle the rest), which takes
 the owner's "which optimization objectives you permit" as the questions of
 jurisdiction and normative adequacy, separate from fidelity.
@@ -175,7 +175,7 @@ capability is not accompanied by an adequate development of the
 organization governing the resulting portfolio of constraints. Or worse,
 the productive criterion comes to govern the development of that
 organization itself. This is a more developmental reading of optimization
-jurisdiction." Its last clause is CLAIM-1443's third stage. What it adds is
+jurisdiction." Its last clause is [CLAIM-1443](CLAIM-1443.md)'s third stage. What it adds is
 the time axis, jurisdiction as something that grows or fails to grow with
 capability rather than a fixed grant. A keeps the normative caveat: "A
 constraint's emergence, persistence or contribution to the producer's

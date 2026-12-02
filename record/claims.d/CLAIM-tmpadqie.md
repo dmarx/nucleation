@@ -39,11 +39,11 @@ summary: >-
   The owner's, U23 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), filed in the owner's voice: the purpose the owner gives the
   manuscript, in place of claiming novelty. It rests on the owner's earlier
-  paperclip thesis (CLAIM-1398) and on A's claims that alignment does not
-  compose (CLAIM-1357), can be distributed across a governed organization
-  (CLAIM-1390) and is the maintenance of just cooperation (CLAIM-tmpf62fr),
+  paperclip thesis ([CLAIM-1398](CLAIM-1398.md)) and on A's claims that alignment does not
+  compose ([CLAIM-1357](CLAIM-1357.md)), can be distributed across a governed organization
+  ([CLAIM-1390](CLAIM-1390.md)) and is the maintenance of just cooperation ([CLAIM-tmpf62fr](CLAIM-tmpf62fr.md)),
   all Proposed. The record has not surveyed the discourse it diagnoses;
-  LEAD-tmpxrd44 starts on the provenance the owner asks for.
+  [LEAD-tmpxrd44](../leads.d/LEAD-tmpxrd44.md) starts on the provenance the owner asks for.
 ---
 <!-- inactive-ok-file: CLAIM-1398 CLAIM-1357 CLAIM-1390 — Proposed; the owner's and A's claims this one rests on -->
 
@@ -64,7 +64,7 @@ contributes as a new integration":
 
 The claim is the second sentence's thesis: the discourse is myopic, and
 the manuscript's argument is the correction. The first sentence is a
-request, filed as LEAD-tmpxrd44.
+request, filed as [LEAD-tmpxrd44](../leads.d/LEAD-tmpxrd44.md).
 
 ## What "the argument we are providing" is
 
@@ -73,13 +73,13 @@ The statement names the parts the record holds, each Proposed:
 - **The variable is jurisdiction, not the objective.** The owner's own
   earlier thesis: the paperclip problem "was orthogonal to AI alignment"
   and is "which optimization objectives you permit to influence
-  significant levers of behavioral influence" (CLAIM-1398).
-- **Aligned parts need not make an aligned whole** (CLAIM-1357, A's).
+  significant levers of behavioral influence" ([CLAIM-1398](CLAIM-1398.md)).
+- **Aligned parts need not make an aligned whole** ([CLAIM-1357](CLAIM-1357.md), A's).
 - **Alignment's functions can be distributed** across a governed
   organization in which a model takes part without being "the sole locus
-  of normative competence" (CLAIM-1390, A's).
+  of normative competence" ([CLAIM-1390](CLAIM-1390.md), A's).
 - **The positive account**: alignment as the maintenance of just
-  cooperation through organizational development (CLAIM-tmpf62fr, A's).
+  cooperation through organizational development ([CLAIM-tmpf62fr](CLAIM-tmpf62fr.md), A's).
 
 The exchange reached this framing from a sentence of A's that the owner
 quoted at U12 and asked A to "double click on": "The larger implication is
@@ -99,6 +99,6 @@ pointer to the paperclip material.
   can be no stronger than they are.
 - **A rival to answer.** That model-level alignment is the hard,
   AI-specific part and the organizational problems are ordinary
-  governance. CLAIM-1398's own "What it does not say" keeps the
+  governance. [CLAIM-1398](CLAIM-1398.md)'s own "What it does not say" keeps the
   AI-specific failures inside the larger problem; this claim does not deny
   them.

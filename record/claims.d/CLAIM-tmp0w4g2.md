@@ -35,9 +35,9 @@ summary: >-
   A23 §3 and §10 of the exchange "Propose Executive Summaries" (ChatGPT,
   2026-11-30), answering the owner's U11, which asked how the amendable
   grammar relates to how inquiry operates and to LLM memory systems.
-  TERM-131 makes learning relative to a declared system. This claim
+  [TERM-131](../terms.d/TERM-131.md) makes learning relative to a declared system. This claim
   declares the system as model plus record and says that system can learn
-  while the model does not. CLAIM-1139 and CLAIM-1449 are set beside it.
+  while the model does not. [CLAIM-1139](CLAIM-1139.md) and [CLAIM-1449](CLAIM-1449.md) are set beside it.
   The wording is A's (ChatGPT, at A23 of the exchange "Propose Executive
   Summaries"); adopting it is the owner's call.
 ---
@@ -62,30 +62,30 @@ enables continual learning at the organizational level, without requiring
 every acquired capability or normative commitment to be incorporated into
 the parameters of a single learning system."
 
-The step it rests on is CLAIM-761 (Active). A stabilized constraint can be
+The step it rests on is [CLAIM-761](CLAIM-761.md) (Active). A stabilized constraint can be
 stored work, so it changes which activities fit within a fixed per-task
 budget. A record that keeps an amended grammar, typed dependencies and
 their standing is such a constraint for the model that works through it.
 
 ## How it differs from what the record holds
 
-- **TERM-131** (Proposed) defines learning for a declared system and
+- **[TERM-131](../terms.d/TERM-131.md)** (Proposed) defines learning for a declared system and
   excludes "a fixed controller's response". Declare the model alone, and a
   fixed model reading a changed record does not learn: it responds to new
   input. Declare the model with its record, and the retained organization,
   the record, has changed in response to experience. This claim takes the
-  second declaration. That does not empty the claim: TERM-131 says which
+  second declaration. That does not empty the claim: [TERM-131](../terms.d/TERM-131.md) says which
   learning is in question, and this claim says such learning happens and
   that it changes capability.
-- **CLAIM-1139** (Active) says a governed record is externalized
+- **[CLAIM-1139](CLAIM-1139.md)** (Active) says a governed record is externalized
   governance, not evidence that its collaborators have learned to
   coordinate. This claim agrees. It does not credit the model with what the
-  record holds. Crediting the model would be CLAIM-1139's error made about
+  record holds. Crediting the model would be [CLAIM-1139](CLAIM-1139.md)'s error made about
   a model instead of a collaboration.
-- **CLAIM-1449** (Proposed) is about the human side: delegating upkeep can
+- **[CLAIM-1449](CLAIM-1449.md)** (Proposed) is about the human side: delegating upkeep can
   widen the owner's capacity to govern. This claim is about the system's
   effective capability, whoever governs it.
-- **CLAIM-754** (Proposed) gives the frontiers that a retained organization
+- **[CLAIM-754](CLAIM-754.md)** (Proposed) gives the frontiers that a retained organization
   M fixes. This claim places part of M outside the model.
 
 ## What it needs and does not have (the assistant)
@@ -93,11 +93,11 @@ their standing is such a constraint for the model that works through it.
 A gap. The claim's substance is the comparison. Hold the model fixed and
 vary the record's development, not its content, and see whether what the
 model can reliably do within a budget differs. No entry runs that
-comparison. LEAD-227, comparing shared transcripts, searchable documents and
-a governed record, and LEAD-316's organizational-continuity arm come
-nearest. CLAIM-761's own guards also apply. The gain is net of the cost of
+comparison. [LEAD-227](../leads.d/LEAD-227.md), comparing shared transcripts, searchable documents and
+a governed record, and [LEAD-316](../leads.d/LEAD-316.md)'s organizational-continuity arm come
+nearest. [CLAIM-761](CLAIM-761.md)'s own guards also apply. The gain is net of the cost of
 reading, retrieving and verifying the record, and persistence alone is not
-amortization (CLAIM-443).
+amortization ([CLAIM-443](CLAIM-443.md)).
 
 ## What it does not say
 

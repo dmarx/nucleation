@@ -359,18 +359,18 @@ cited.
 Found by the assistant (Claude, in this session) while auditing A12 §2 of
 the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), whose
 draft executive summary of organizational-normativity states the
-incentive "not to discover" violations against CLAIM-662 alone. CLAIM-1064
+incentive "not to discover" violations against [CLAIM-662](../claims.d/CLAIM-662.md) alone. [CLAIM-1064](../claims.d/CLAIM-1064.md)
 (Active, demonstrated, line organizational-normativity, filed
 2026-11-23), "Penalized discovery makes inquiry never pay", proves the
 strong form for an institution deciding each period how much to inquire:
 where recognized violations are penalized, discovery earns nothing and
 remediation lags, inquiry that only reveals requirements never raises the
 score on any path, so an institution acting on that score makes no
-inquiry. It extends CLAIM-662's step 4 and belongs in this synthesis's
+inquiry. It extends [CLAIM-662](../claims.d/CLAIM-662.md)'s step 4 and belongs in this synthesis's
 "Costly discovery" step. This synthesis does not integrate it, and
-SYNTHESIS-038, built over this one, does not either. The same paragraph
-gives CLAIM-662 as Proposed; it is now Active.
+[SYNTHESIS-038](SYNTHESIS-038.md), built over this one, does not either. The same paragraph
+gives [CLAIM-662](../claims.d/CLAIM-662.md) as Proposed; it is now Active.
 
-Proposed change, waiting on the owner: a new version adding CLAIM-1064 to
-`integrates` and to "Costly discovery", and correcting CLAIM-662's status
+Proposed change, waiting on the owner: a new version adding [CLAIM-1064](../claims.d/CLAIM-1064.md) to
+`integrates` and to "Costly discovery", and correcting [CLAIM-662](../claims.d/CLAIM-662.md)'s status
 there.

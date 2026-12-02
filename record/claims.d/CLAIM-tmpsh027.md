@@ -68,25 +68,25 @@ organize those requirements around its own productive criterion."
 
 ## Where the record stands
 
-- CLAIM-725 (Active): satisfaction conditions do not carry warrant. That
+- [CLAIM-725](CLAIM-725.md) (Active): satisfaction conditions do not carry warrant. That
   is why satisfied interactions cannot tell the two cases apart.
-- CLAIM-1537 (Proposed) is the outcome on the demand side: resolving a
+- [CLAIM-1537](CLAIM-1537.md) (Proposed) is the outcome on the demand side: resolving a
   consumer's demand against reproducing a monetizable one. This claim is
   the mechanism on the specification side, by which a producer comes to
   shape what is demanded.
-- CLAIM-1371 (Proposed): a purpose can govern its own reconsideration.
+- [CLAIM-1371](CLAIM-1371.md) (Proposed): a purpose can govern its own reconsideration.
   Capture is the producer's criterion coming to govern the development of
   its consumers' purposes rather than its own.
-- CLAIM-1476 (Proposed) draws the same split for curation, substituting
+- [CLAIM-1476](CLAIM-1476.md) (Proposed) draws the same split for curation, substituting
   for a receiver's appraisal against developing it.
 
 ## The gap
 
 "Inappropriate" and "warrant" need a standard, and neither A28 nor A34
 supplies one. The assistant's note: two candidates the record already
-holds would make it testable. One is CLAIM-1476's transfer test, whether
+holds would make it testable. One is [CLAIM-1476](CLAIM-1476.md)'s transfer test, whether
 exposure enlarges the consumer's capacity to evaluate outside the service.
-The other is CLAIM-727's question of who has authority over the
+The other is [CLAIM-727](CLAIM-727.md)'s question of who has authority over the
 challenge. Neither is adopted here, and choosing one is the owner's call.
 Without a standard, the claim separates the cases in principle and cannot
 yet classify an instance.

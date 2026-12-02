@@ -73,7 +73,7 @@ bears_on:
 - QUESTION-550
 ---
 <!-- inactive-ok-file: CLAIM-1461 CLAIM-1463 CLAIM-1438 CLAIM-1443 — Proposed; the two claims that now state joins this account lists as not stated, and the claims they join -->
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1441 CLAIM-1460 DISTINCTION-001 CLAIM-1424 CLAIM-1374 CLAIM-1354 CLAIM-1446 CLAIM-1438 CLAIM-1406 CLAIM-1397 CLAIM-1410 CLAIM-1458 CLAIM-1358 CLAIM-1436 CLAIM-1409 CLAIM-1405 CLAIM-1443 CLAIM-1434 CLAIM-1444 CLAIM-1420 THEORY-2331 THEORY-2332 THEORY-2330 — Proposed or new; the line's argument, the claims it rests on and cites, and the readings of 2026-11-27 -->
+<!-- inactive-ok-file: CLAIM-1393 CLAIM-1441 CLAIM-1460 DISTINCTION-001 CLAIM-1424 CLAIM-1374 CLAIM-1354 CLAIM-1446 CLAIM-1406 CLAIM-1397 CLAIM-1410 CLAIM-1458 CLAIM-1358 CLAIM-1436 CLAIM-1409 CLAIM-1405 CLAIM-1434 CLAIM-1444 CLAIM-1420 THEORY-2331 THEORY-2332 THEORY-2330 — Proposed or new; the line's argument, the claims it rests on and cites, and the readings of 2026-11-27 -->
 <!-- inactive-ok-file: ADR-151 — Open or Proposed; the threads' questions, the leads that would read the unread works, and the decisions that made the line and this kind of synthesis -->
 
 # SYNTHESIS-128: Gamed evaluators: the account
@@ -303,18 +303,18 @@ states".
 Two entries on the line, both Proposed, filed 2026-11-28 and not among
 this account's `integrates`, now state those joins:
 
-- CLAIM-1461, "Each position of a gamed evaluator yields to a different
+- [CLAIM-1461](../claims.d/CLAIM-1461.md), "Each position of a gamed evaluator yields to a different
   remedy". A fresh evaluator defeats a trained learner but not an outside
   agent. Against the outside agent, signals must also be made costly to
   forge. Against the inside position, only an evaluator the motive was not
   selected against works.
-- CLAIM-1463, "Removing the evaluator is the top rung of the sycophancy
-  ladder and the last stage of the pathology". The top rung of CLAIM-1438
-  and the last stage of CLAIM-1443 are one endpoint at two scales.
+- [CLAIM-1463](../claims.d/CLAIM-1463.md), "Removing the evaluator is the top rung of the sycophancy
+  ladder and the last stage of the pathology". The top rung of [CLAIM-1438](../claims.d/CLAIM-1438.md)
+  and the last stage of [CLAIM-1443](../claims.d/CLAIM-1443.md) are one endpoint at two scales.
 
 So the two items are stated, as Proposed claims, though not established.
 A6's wording "no entry yet establishes" is literally true but misleads a
 reader. Proposed, in the assistant's voice (Claude, in this session):
-integrate CLAIM-1461 and CLAIM-1463 at the next synthesis review, and
+integrate [CLAIM-1461](../claims.d/CLAIM-1461.md) and [CLAIM-1463](../claims.d/CLAIM-1463.md) at the next synthesis review, and
 move the two items out of "Not stated on the record". This note changes
 nothing, and the change waits on the owner.

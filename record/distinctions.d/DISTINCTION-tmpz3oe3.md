@@ -44,10 +44,10 @@ line:
 - pragmatic-transport
 summary: >-
   A20 §1 of the exchange "Propose Executive Summaries" (ChatGPT,
-  2026-11-30), in its review of CLAIM-477: "There are at least three senses
+  2026-11-30), in its review of [CLAIM-477](../claims.d/CLAIM-477.md): "There are at least three senses
   in which a specification can relate to an entity". The record held two of
-  the separations: CLAIM-150 (Active) that identification underdetermines
-  constitution, and CLAIM-477's own summary that "satisfying a
+  the separations: [CLAIM-150](../claims.d/CLAIM-150.md) (Active) that identification underdetermines
+  constitution, and [CLAIM-477](../claims.d/CLAIM-477.md)'s own summary that "satisfying a
   specification is not being produced by it". It held no entry naming the
   three together. The wording is A's (ChatGPT, at A20 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
@@ -69,13 +69,13 @@ A20 §1:
 
 "The existence of one such relationship does not establish the others."
 
-On the record, CLAIM-405 (Active) is the classifying side: an
+On the record, [CLAIM-405](../claims.d/CLAIM-405.md) (Active) is the classifying side: an
 individuation is well defined once its criterion is fixed, and a verdict
-under it can be false. CLAIM-477 (Proposed, the owner's) is the
+under it can be false. [CLAIM-477](../claims.d/CLAIM-477.md) (Proposed, the owner's) is the
 constitutive side: "what an entity is, is partly fixed by the constraints"
-on what it can enter. A20's point, which CLAIM-477's body concedes, is that
-the first does not deliver the second: CLAIM-477 rests on CLAIM-405, and
-criterion-relative individuation is classification. CLAIM-150 (Active)
+on what it can enter. A20's point, which [CLAIM-477](../claims.d/CLAIM-477.md)'s body concedes, is that
+the first does not deliver the second: [CLAIM-477](../claims.d/CLAIM-477.md) rests on [CLAIM-405](../claims.d/CLAIM-405.md), and
+criterion-relative individuation is classification. [CLAIM-150](../claims.d/CLAIM-150.md) (Active)
 holds the step between them: identification underdetermines constitution.
 
 ## Telling them apart
@@ -88,6 +88,6 @@ into an intervention on the specification.
 
 ## What it does not say
 
-- That CLAIM-477 is false. It says which warrant CLAIM-477 needs in each
-  domain: a constitutive one, which CLAIM-405 does not supply.
+- That [CLAIM-477](../claims.d/CLAIM-477.md) is false. It says which warrant [CLAIM-477](../claims.d/CLAIM-477.md) needs in each
+  domain: a constitutive one, which [CLAIM-405](../claims.d/CLAIM-405.md) does not supply.
 - That the three are exhaustive. A says "at least three".

@@ -73,8 +73,8 @@ filing gave in other words: the separation "gives us standards against
 which Luria itself can be criticized". Its §19.8 table scores Luria
 against each prescription and names what it leaves undone.
 
-A35 cites neither this question nor its answer, CLAIM-1453. Most of its
-prescriptions are CLAIM-1453's requirements; the note of 2026-12-02 on
-CLAIM-1453 maps them. Nothing here changes the question's status: A35's
+A35 cites neither this question nor its answer, [CLAIM-1453](../claims.d/CLAIM-1453.md). Most of its
+prescriptions are [CLAIM-1453](../claims.d/CLAIM-1453.md)'s requirements; the note of 2026-12-02 on
+[CLAIM-1453](../claims.d/CLAIM-1453.md) maps them. Nothing here changes the question's status: A35's
 derivation stays as Proposed as A15's. The wording is the assistant's
 (Claude, in this session); adopting it is the owner's call.

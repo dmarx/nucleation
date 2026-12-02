@@ -26,8 +26,8 @@ summary: >-
   documents and from the governed record, scored by blind readers on
   standing, premises, objections and propagation after a premise changes,
   with an ablation of identifiers, typed relations, standing and history.
-  Scoped here as an arm of LEAD-227 (transcript, documents, governed
-  record) and LEAD-091 (memory ablation for revision), with ADR-156's
+  Scoped here as an arm of [LEAD-227](LEAD-227.md) (transcript, documents, governed
+  record) and [LEAD-091](LEAD-091.md) (memory ablation for revision), with [ADR-156](../decisions.d/ADR-156.md)'s
   summaries as the rendering. The wording is A's (ChatGPT, at A10 and A16
   of the exchange "Propose Executive Summaries"); adopting it is the
   owner's call.
@@ -38,10 +38,10 @@ summary: >-
 
 ## The idea
 
-An executive summary (ADR-156) is a rendering of a line's synthesis for a
+An executive summary ([ADR-156](../decisions.d/ADR-156.md)) is a rendering of a line's synthesis for a
 receiver with a smaller budget. What it makes possible for that receiver
-is bounded by what the synthesis makes possible (CLAIM-199), and its
-fidelity is a profile of directed distortions, not one score (TERM-043).
+is bounded by what the synthesis makes possible ([CLAIM-199](../claims.d/CLAIM-199.md)), and its
+fidelity is a profile of directed distortions, not one score ([TERM-043](../terms.d/TERM-043.md)).
 A10: "Its adequacy could be evaluated not simply by whether its
 statements are accurate, but by whether a reader retains the ability to
 distinguish what the underlying inquiry establishes, what it proposes,
@@ -50,13 +50,13 @@ what it rejects and what remains open."
 ## Why it matters here
 
 The exchange's own drafts are the evidence that the distortion is real
-and runs one way. A10's readiness draft says CLAIM-632 "remains Proposed"
+and runs one way. A10's readiness draft says [CLAIM-632](../claims.d/CLAIM-632.md) "remains Proposed"
 and calls the accounts of drills and redesign "partly demonstrated but
-Proposed" (CLAIM-878, CLAIM-1093, CLAIM-1099, CLAIM-1180); all five are
+Proposed" ([CLAIM-878](../claims.d/CLAIM-878.md), [CLAIM-1093](../claims.d/CLAIM-1093.md), [CLAIM-1099](../claims.d/CLAIM-1099.md), [CLAIM-1180](../claims.d/CLAIM-1180.md)); all five are
 Active. Its transient-support draft says "The record explicitly accepts
-this limitation on the substitution model (CLAIM-1456)", which is
+this limitation on the substitution model ([CLAIM-1456](../claims.d/CLAIM-1456.md))", which is
 Proposed. A12's distributed-agency draft says the record "demonstrates"
-CLAIM-297, whose warrant is interpretive. The drafts were written by a
+[CLAIM-297](../claims.d/CLAIM-297.md), whose warrant is interpretive. The drafts were written by a
 reader with the record open; standing is what they lost.
 
 ## A design
@@ -76,7 +76,7 @@ record:
   remain.")
 
 Score each answer against the record, so the outcome is a profile per
-question kind (TERM-043), not an overall grade. A16 §4's discriminating
+question kind ([TERM-043](../terms.d/TERM-043.md)), not an overall grade. A16 §4's discriminating
 prediction: a governed record's advantage "should be particularly visible
 in tasks concerning dependencies, disputed standing and revision, rather
 than only in ordinary factual recall", and no advantage over equally
@@ -84,12 +84,12 @@ resourced conventional documents counts against it.
 
 ## How it sits with the leads already held
 
-It is an arm of LEAD-227, which compares collaborators working from a
+It is an arm of [LEAD-227](LEAD-227.md), which compares collaborators working from a
 shared transcript, shared documents and a governed record, with the
-summary as the object read. Its propagation questions are LEAD-091's
+summary as the object read. Its propagation questions are [LEAD-091](LEAD-091.md)'s
 revision tasks put to a human reader of a summary. A16 §4's ablation
 (identifiers, typed relations, standing, revision history) belongs to
-LEAD-091. A16 names the confound: "An advantage may arise from additional
+[LEAD-091](LEAD-091.md). A16 names the confound: "An advantage may arise from additional
 editorial work embodied in the governed record rather than from its
 particular schema or validation machinery." The test bears on whether
 the summaries keep the argument's organization, not whether the argument

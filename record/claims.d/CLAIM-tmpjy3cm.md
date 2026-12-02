@@ -39,7 +39,7 @@ summary: >-
   connection to justice makes amendable grammar more important"), with the
   conflations of A41 §5 as examples, in the exchange "Propose Executive
   Summaries" (ChatGPT, 2026-11-30). The owner's U21 builds on it at the
-  scale of one LLM's memory (CLAIM-tmpyignp). The record held each premise
+  scale of one LLM's memory ([CLAIM-tmpyignp](CLAIM-tmpyignp.md)). The record held each premise
   but not their join. The wording is A's (ChatGPT, at A39 and A41 of the
   exchange "Propose Executive Summaries"); adopting it is the owner's call.
 ---
@@ -65,12 +65,12 @@ certain normatively consequential differences."
 
 A39 joins three held results, each supplying one limitation:
 
-- **Formal** (CLAIM-535): "where indistinguishable circumstances require
+- **Formal** ([CLAIM-535](CLAIM-535.md)): "where indistinguishable circumstances require
   incompatible responses, no policy confined to those observations can
   realize both."
-- **Organizational** (CLAIM-523): "recognition, efficacy and
+- **Organizational** ([CLAIM-523](CLAIM-523.md)): "recognition, efficacy and
   correctability are separable."
-- **Participatory** (CLAIM-403): "admission of a contribution does not
+- **Participatory** ([CLAIM-403](CLAIM-403.md)): "admission of a contribution does not
   establish its recognition, credibility, uptake or ability to alter
   governing standards."
 
@@ -106,15 +106,15 @@ and developmental significance."
   shared safety requirements, other parties' rights or independently
   justified obligations should be individually customizable."
 - **That a richer grammar realizes standing.** Legibility is one of
-  CLAIM-523's three achievements; a grammar that draws the distinction
+  [CLAIM-523](CLAIM-523.md)'s three achievements; a grammar that draws the distinction
   leaves volitional efficacy and correctability to be achieved.
 - **Which distinctions are owed.** That a claim is justified is assumed,
   not shown; the claim concerns what blocks a justified claim, given one.
 
 ## The step the premises do not take
 
-CLAIM-535 shows that a merging representation can leave no acceptable
-policy; it says nothing about standing. CLAIM-523 and CLAIM-403 say that
+[CLAIM-535](CLAIM-535.md) shows that a merging representation can leave no acceptable
+policy; it says nothing about standing. [CLAIM-523](CLAIM-523.md) and [CLAIM-403](CLAIM-403.md) say that
 legibility and recognition can fail; they do not say the failure can lie
 in the grammar rather than in the people using it. The join is that some
 failures of legibility are failures of the categories available to

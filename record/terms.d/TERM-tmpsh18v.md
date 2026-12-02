@@ -26,7 +26,7 @@ summary: >-
   Summaries" (ChatGPT, 2026-11-30), at the owner's U19, which asked to tie
   the manuscript to the record's "accounts of justice and emergence of
   standing". It names the middle of three senses of standing; the other
-  two are held (TERM-083, TERM-174), and DISTINCTION-tmp3mblv sets the three
+  two are held ([TERM-083](TERM-083.md), [TERM-174](TERM-174.md)), and [DISTINCTION-tmp3mblv](../distinctions.d/DISTINCTION-tmp3mblv.md) sets the three
   apart. The wording is A's (ChatGPT, at A37 and A39 of the exchange
   "Propose Executive Summaries"); adopting it is the owner's call.
 ---
@@ -49,19 +49,19 @@ not what the arrangement lets it press.
 
 ## What it is not
 
-- **Moral standing** (TERM-083). A39: "A person may possess moral standing
+- **Moral standing** ([TERM-083](TERM-083.md)). A39: "A person may possess moral standing
   throughout a relationship while acquiring new claims against particular
   participants through commitments, entrusted authority or other
   normatively significant developments." Relational standing can emerge
   without moral standing newly emerging.
-- **Operational standing** (TERM-174). A39: "A consumer may acquire
+- **Operational standing** ([TERM-174](TERM-174.md)). A39: "A consumer may acquire
   considerable influence because of its commercial importance. Another
   consumer may possess a justified entitlement while lacking effective
   means of securing its realization." Operational standing is eligibility
   under an arrangement; it carries no warrant.
 - **A right or an obligation as such.** Which developments ground directed
-  claims, and when, is open: reliance alone does not (CLAIM-1212), and
-  QUESTION-538 and QUESTION-532 ask what does. The term names the position;
+  claims, and when, is open: reliance alone does not ([CLAIM-1212](../claims.d/CLAIM-1212.md)), and
+  [QUESTION-538](../questions.d/QUESTION-538.md) and [QUESTION-532](../questions.d/QUESTION-532.md) ask what does. The term names the position;
   it does not settle what puts a participant in it.
 
 ## Why the record needs it
@@ -70,5 +70,5 @@ The record had moral standing and operational standing, and the space
 between them, where cooperation creates claims that are justified and
 directed but not owed to everyone, had no name. A uses it to say that
 development can change "what the participants owe one another" without
-changing who counts morally. Hohfeld's directed relations (THEORY-1984)
+changing who counts morally. Hohfeld's directed relations ([THEORY-1984](../theory.d/THEORY-1984.md))
 are one way to spell its content; A did not draw on them.

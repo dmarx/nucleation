@@ -96,10 +96,10 @@ unstated for B, at once. Comparing A with D, as the ladder invites,
 confounds what this lead separates. Read step by step, C against D is this
 lead's "constitutional adaptability" row (fixed against revisable grammar)
 with enforced jurisdiction added as a held factor. The nearer test is
-LEAD-085. B against C is a new row, enforced jurisdiction against none, and
-it is what LEAD-318 would need in an experimental form. Two of A's
+[LEAD-085](LEAD-085.md). B against C is a new row, enforced jurisdiction against none, and
+it is what [LEAD-318](LEAD-318.md) would need in an experimental form. Two of A's
 measures are new to this lead: unauthorized expansion of influence, which
-is jurisdictional expansion in CLAIM-1443's sense, and whether oversight
-keeps pace as productive capability grows, which is CLAIM-1355's concern.
+is jurisdictional expansion in [CLAIM-1443](../claims.d/CLAIM-1443.md)'s sense, and whether oversight
+keeps pace as productive capability grows, which is [CLAIM-1355](../claims.d/CLAIM-1355.md)'s concern.
 Adding a row or measures waits on the owner. The quotations are A's. The
 note is the assistant's (Claude, in this session).

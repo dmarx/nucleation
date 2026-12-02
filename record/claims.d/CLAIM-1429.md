@@ -50,7 +50,7 @@ summary: >-
   Luria as a response to the couplings of [CLAIM-1334](CLAIM-1334.md) and [CLAIM-1064](CLAIM-1064.md). The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1334 CLAIM-181 CLAIM-789 CLAIM-1390 CLAIM-1449 — Proposed or new; claims it rests on or is set beside, and the claims filed with it -->
-<!-- inactive-ok-file: CLAIM-1390 CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1453 — Proposed; cited in the note of 2026-12-02 -->
 
 # CLAIM-1429: Luria keeps apart what misaligned institutions couple
 
@@ -157,11 +157,11 @@ organizational function" against "the representation of that function".
 Its examples: Luria "can generate review obligations without ensuring that
 the reviewing organization has sufficient resources to discharge them. It
 can make exceptions visible without guaranteeing that the exceptions are
-justified." CLAIM-1390 says the same for enforcement. A35 offers it as a
+justified." [CLAIM-1390](CLAIM-1390.md) says the same for enforcement. A35 offers it as a
 manuscript principle and adds no new content to this claim.
 
 **A35 §19.8's scorecard is unchecked.** A35 scores Luria and Nucleation
-against its eight prescriptions (see the note of 2026-12-02 on CLAIM-1453).
+against its eight prescriptions (see the note of 2026-12-02 on [CLAIM-1453](CLAIM-1453.md)).
 Each row has a "Realization" and a "What remains outside" column. Its
 realizations include "review responsibilities", "Reproducible checks,
 dependency reports and addressable evidence" and "Automated checks and

@@ -25,10 +25,10 @@
 
 - **Dated notes on forty-five entries** say what the exchange supports,
   qualifies or finds stale. Among them:
-  - accounts that lag their lines (SYNTHESIS-012, 016, 017, 031, 038,
+  - accounts that lag their lines ([SYNTHESIS-012](record/syntheses.d/SYNTHESIS-012.md), 016, 017, 031, 038,
     094, 100, 106, 128);
-  - CLAIM-1406's premise, which its own text says it does not need;
-  - CLAIM-832's statement, wider than its body;
-  - CLAIM-1571's remedy at p = 0.
+  - [CLAIM-1406](record/claims.d/CLAIM-1406.md)'s premise, which its own text says it does not need;
+  - [CLAIM-832](record/claims.d/CLAIM-832.md)'s statement, wider than its body;
+  - [CLAIM-1571](record/claims.d/CLAIM-1571.md)'s remedy at p = 0.
 
   The changes these notes propose wait on the owner.

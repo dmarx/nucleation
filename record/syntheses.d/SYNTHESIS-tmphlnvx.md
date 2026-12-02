@@ -57,10 +57,10 @@ bears_on:
 summary: >-
   The line's first synthesis. Its argument follows the draft A wrote at
   A16 §1 of the exchange "Propose Executive Summaries" (ChatGPT,
-  2026-11-30), corrected against the components: A's draft said ARG-025
-  draws on CLAIM-427, which is Superseded by ARG-025 itself; ARG-025 rests
-  on CLAIM-414 and concludes CLAIM-417. A's draft also spoke of three
-  senses of persistence, where TERM-071 holds five. The wording is A's
+  2026-11-30), corrected against the components: A's draft said [ARG-025](../arguments.d/ARG-025.md)
+  draws on [CLAIM-427](../claims.d/CLAIM-427.md), which is Superseded by [ARG-025](../arguments.d/ARG-025.md) itself; [ARG-025](../arguments.d/ARG-025.md) rests
+  on [CLAIM-414](../claims.d/CLAIM-414.md) and concludes [CLAIM-417](../claims.d/CLAIM-417.md). A's draft also spoke of three
+  senses of persistence, where [TERM-071](../terms.d/TERM-071.md) holds five. The wording is A's
   (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as
   corrected by the assistant (Claude, in this session); adopting it is the
   owner's call.
@@ -85,20 +85,20 @@ being shaped by one does not establish an independent agent: several
 agents can share a perspective, one agent can act through several, and a
 perspective can be reproduced with no agent governing it. Where it
 contributes to an agent's activity it enables and constrains it, and that
-activity can reproduce or transform it (CLAIM-418). Whether agency always
-requires such a perspective is left open (CLAIM-418; QUESTION-260).
+activity can reproduce or transform it ([CLAIM-418](../claims.d/CLAIM-418.md)). Whether agency always
+requires such a perspective is left open ([CLAIM-418](../claims.d/CLAIM-418.md); [QUESTION-260](../questions.d/QUESTION-260.md)).
 
 **Persistence comes in senses.** An organization can persist as a state,
 as a dynamics, historically, as viable or as reinstatable, and a claim
-about persistence should say which (TERM-071). Historical persistence of
+about persistence should say which ([TERM-071](../terms.d/TERM-071.md)). Historical persistence of
 a collective that replaces all its members is causal transmission of the
 organization that produces it, not resemblance: an independently arising
-organization of the same kind is not its continuation (CLAIM-329). The
+organization of the same kind is not its continuation ([CLAIM-329](../claims.d/CLAIM-329.md)). The
 senses come apart in cases. A party can keep its name and organizational
-continuity while its coalition and its stance change (CASE-133). A person
+continuity while its coalition and its stance change ([CASE-133](../cases.d/CASE-133.md)). A person
 can keep skilled and short-horizon organization, and an attachment, while
-autobiographical continuity fails (CASE-137). The record uses both cases
-for its account of organizational perspectives (CLAIM-417), and neither
+autobiographical continuity fails ([CASE-137](../cases.d/CASE-137.md)). The record uses both cases
+for its account of organizational perspectives ([CLAIM-417](../claims.d/CLAIM-417.md)), and neither
 settles which relations constitute a perspective's identity.
 
 **Governing one's own perspective is a further capacity.** Making the
@@ -106,36 +106,36 @@ conditions of one's own interpretation, evaluation and action available
 for effective examination and revision is a capacity some organizations
 of perspective have and others lack, not what makes something a
 perspective; and the capacity to revise those standards is not the
-capacity to revise them well (CLAIM-424). Where a perspective is shared
+capacity to revise them well ([CLAIM-424](../claims.d/CLAIM-424.md)). Where a perspective is shared
 by many organizations, the proposed capacity to recognize, contest and
-revise its frameworks is held by none of them singly (TERM-121). A
+revise its frameworks is held by none of them singly ([TERM-121](../terms.d/TERM-121.md)). A
 revision made is not a revision kept: NASA corrected its launch decisions
 and safety organization after Challenger, and related organizational
-failure mechanisms recurred at Columbia (CASE-138), which CLAIM-424 uses
+failure mechanisms recurred at Columbia ([CASE-138](../cases.d/CASE-138.md)), which [CLAIM-424](../claims.d/CLAIM-424.md) uses
 to separate a revision from the sustained capacity for one.
 
 **What the evidence shows so far.** The argument offered for explaining
 by organizational perspectives what the record had explained by self
 rests on organizations with the same ordinary behaviour that respond
-differently to specified interventions (ARG-025, from CLAIM-414). That
+differently to specified interventions ([ARG-025](../arguments.d/ARG-025.md), from [CLAIM-414](../claims.d/CLAIM-414.md)). That
 shows ordinary behaviour does not identify the organization and that the
 distinctions matter under intervention. It does not show that the
 perspective account predicts those responses better than established
-accounts at matched complexity, which is CLAIM-417's defeater, and no
-premise bears on that yet (ARG-025).
+accounts at matched complexity, which is [CLAIM-417](../claims.d/CLAIM-417.md)'s defeater, and no
+premise bears on that yet ([ARG-025](../arguments.d/ARG-025.md)).
 
 **Curation and transformation, proposed.** On the proposed account of a
 collective's identity as the maintained organization of a question–answer
-game (CLAIM-1165), what selects which questions are pursued and which
+game ([CLAIM-1165](../claims.d/CLAIM-1165.md)), what selects which questions are pursued and which
 contributions are incorporated is part of that organization, and so may
 be constitutive of the collective's identity, not a service to a
-collective already there (CLAIM-1527). Separately, the consequences an
+collective already there ([CLAIM-1527](../claims.d/CLAIM-1527.md)). Separately, the consequences an
 organization attaches to its members' epistemic activity can change not
-only which perspectives survive (CLAIM-1559) but the members' concerns,
+only which perspectives survive ([CLAIM-1559](../claims.d/CLAIM-1559.md)) but the members' concerns,
 through compliance, self-censorship, motivational adaptation,
 perspectival transformation and reproductive transformation; selection
 and transformation can occur together and must be told apart
-(CLAIM-1564).
+([CLAIM-1564](../claims.d/CLAIM-1564.md)).
 
 The firm part of the line is the first three steps: perspective is not
 agency, persistence has senses, and reflexive governance is a further and
@@ -145,11 +145,11 @@ proposals are open.
 ## Not stated on the record
 
 - A criterion for the historical identity of a perspective, as distinct
-  from a collective: CLAIM-329 concerns collectives that replace their
+  from a collective: [CLAIM-329](../claims.d/CLAIM-329.md) concerns collectives that replace their
   members, and no entry carries it to perspectives.
-- That curatorial selection (CLAIM-1527) and affective transformation
-  (CLAIM-1564) are one mechanism of perspectival reproduction, or when the
-  first becomes the second; QUESTION-tmp2q47q asks it.
+- That curatorial selection ([CLAIM-1527](../claims.d/CLAIM-1527.md)) and affective transformation
+  ([CLAIM-1564](../claims.d/CLAIM-1564.md)) are one mechanism of perspectival reproduction, or when the
+  first becomes the second; [QUESTION-tmp2q47q](../questions.d/QUESTION-tmp2q47q.md) asks it.
 - That keeping an organization's curatorial procedures keeps its
   perspective the same.
 - That cultural reflexivity, where it exists, makes collective inquiry

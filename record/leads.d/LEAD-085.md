@@ -56,7 +56,7 @@ governance.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §9
 
-<!-- inactive-ok-block: THEORY-1771 SYNTHESIS-090 — Proposed; the reading of A-MEM and the account A names -->
+<!-- inactive-ok-block: SYNTHESIS-090 — Proposed; the reading of A-MEM and the account A names -->
 
 A23 §9 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
 proposes "The interesting experimental comparison" with four systems:
@@ -70,24 +70,24 @@ inadequacy rather than forcing observations into existing categories",
 previously justified commitments through the change", "Avoids introducing
 unauthorized changes" and "Becomes better able to recognize its own future
 inadequacies". A counts the last as "especially important" and calls the
-whole "substantially the research program in SYNTHESIS-090".
+whole "substantially the research program in [SYNTHESIS-090](../syntheses.d/SYNTHESIS-090.md)".
 
 Against this lead, two arms are new. One is adaptive agentic memory, which
-rewrites its own notes (A-MEM, read as THEORY-1771). The other is fixed
+rewrites its own notes (A-MEM, read as [THEORY-1771](../theory.d/THEORY-1771.md)). The other is fixed
 constitutional steering, which revises principles but not the grammar. The
 first separates evolving content from evolving grammar. The second
 separates governed revision of principles from governed revision of
-categories. Neither is in CASE-253 as designed, and both fit its
+categories. Neither is in [CASE-253](../cases.d/CASE-253.md) as designed, and both fit its
 variation of modifiability and governance apart. The fifth criterion is
-already LEAD-291's outcome: "whether it retains the ability to recognize
+already [LEAD-291](LEAD-291.md)'s outcome: "whether it retains the ability to recognize
 the inadequacy of those standards, authorize revisions, implement them,
 and remain ready for further revisions". A's design does not say how to
 measure it apart from the second. A system that acquired a reusable
 distinction will also recognize the next misfit of that kind, so
 recognizing future inadequacies needs misfits of a kind not seen before.
 A's four systems differ in more than one factor at once. As arms of this
-lead they would be read through CASE-253's independent variation, not as a
-ranking of architectures. CLAIM-tmp3vjy0, filed from the same turn, names
+lead they would be read through [CASE-253](../cases.d/CASE-253.md)'s independent variation, not as a
+ranking of architectures. [CLAIM-tmp3vjy0](../claims.d/CLAIM-tmp3vjy0.md), filed from the same turn, names
 a smaller test that could share this lead's tasks: one distinction kept
 as a note, a procedure or a typed relation. Adding the arms to the lead's
 plan waits on the owner. The quotations are A's. The note is the

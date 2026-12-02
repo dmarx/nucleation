@@ -171,7 +171,6 @@ The case is unchanged.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §8 and A20
 
-<!-- inactive-ok-block: CLAIM-667 CLAIM-1406 CLAIM-1287 SYNTHESIS-090 — Proposed; the prediction, the pilot clusters and the account of the tests -->
 
 Two designs from the exchange (ChatGPT, 2026-11-30), both A's, both
 offered as refinements of this case rather than new leads.
@@ -194,8 +193,8 @@ offered as refinements of this case rather than new leads.
   premise of a result that requires only a shared weaker proposition", "An
   application represented as part of the warrant of an independently
   demonstrated formal result") and compare reviews over plain documents,
-  untyped links and a typed record. This case's seed, CASE-131, is already
-  one such error. A names CLAIM-1406 and CLAIM-1287 as pilot clusters, and
+  untyped links and a typed record. This case's seed, [CASE-131](CASE-131.md), is already
+  one such error. A names [CLAIM-1406](../claims.d/CLAIM-1406.md) and [CLAIM-1287](../claims.d/CLAIM-1287.md) as pilot clusters, and
   a limit: the test "must distinguish the effect of representing relations
   from the effect of the prior editorial work that established them".
 

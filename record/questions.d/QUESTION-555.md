@@ -28,7 +28,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1529 — Proposed; the compositional reading the manuscript draft adopts, cited in the note of 2026-12-02 -->
 
-<!-- inactive-ok-file: CLAIM-1520 CLAIM-1529 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1520 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1031 CLAIM-1012 CLAIM-1073 CLAIM-1165 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # QUESTION-555: Is the production–consumption relation a manifestation of the question–answer game, or a member of a wider family of coupled, resource-bounded processes?
@@ -83,9 +83,9 @@ rather than open with a dangerous optimizer. A28 took it up and leaves this
 question open: "we don't need to settle the proposed reduction of
 production–consumption to question–answer activity to make the manuscript's
 argument". A30 rebuilt the draft of organizational-origins-of-misalignment
-on the compositional reading (CLAIM-1529). What the exchange adds bears on
-the question without answering it. CLAIM-tmp5k0lc puts the alignment
-consequence in A's voice, and CLAIM-tmp9vzzs, the owner's U16, puts how a
+on the compositional reading ([CLAIM-1529](../claims.d/CLAIM-1529.md)). What the exchange adds bears on
+the question without answering it. [CLAIM-tmp5k0lc](../claims.d/CLAIM-tmp5k0lc.md) puts the alignment
+consequence in A's voice, and [CLAIM-tmp9vzzs](../claims.d/CLAIM-tmp9vzzs.md), the owner's U16, puts how a
 service becomes complex. Both hold whichever answer this question gets, so
 the manuscript does not wait on it. The note is the assistant's (Claude, in
 this session). No status change.

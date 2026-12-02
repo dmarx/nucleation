@@ -134,7 +134,6 @@ integrates:
 - TERM-197
 - CLAIM-1536
 ---
-<!-- inactive-ok-file: DISTINCTION-007 SYNTHESIS-017 — Proposed; the restated distinction this account's statement lags, and this account -->
 <!-- inactive-ok-file: CLAIM-1572 CLAIM-1573 — Proposed or Superseded; the restatements of two hyperarticle claims in the owner's terms of 2026-11-28, and what they replace -->
 <!-- inactive-ok-file: CLAIM-178 CLAIM-181 CLAIM-189 CLAIM-250 CLAIM-295 CLAIM-314 CLAIM-301 CLAIM-184 CLAIM-762 CLAIM-763 CLAIM-764 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: QUESTION-288 QUESTION-289 — Answered; components, with their standing -->
@@ -378,16 +377,16 @@ drafted an executive summary of records-of-inquiry over this account. It
 repeats the framing of this account's statement ("where a feed keeps
 only the contents") and of its section on what distinguishes a record:
 "The owner introduces a further distinction through two kinds of
-maintained memory. A feed (TERM-197) retains content made available
+maintained memory. A feed ([TERM-197](../terms.d/TERM-197.md)) retains content made available
 through an ongoing process of encounter. It need not retain the reasons
 that content was selected."
 
-That framing is out of date. At version 2 of DISTINCTION-007
+That framing is out of date. At version 2 of [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md)
 (2026-11-29) the owner ruled that "the 'cache' is a *view* on a
 *record*": a feed and a record are not two kinds of memory but a view
 and what it is a view on, distinguished by responsibility. The record
 is responsible for persistence and provenance, the feed for
-availability to its consumers. TERM-197 now defines a feed that way.
+availability to its consumers. [TERM-197](../terms.d/TERM-197.md) now defines a feed that way.
 This account's statement and the paragraph "A record keeps how its
 contents came to be there" were written before the restatement and
 still describe a feed as a memory that keeps contents. The A6 draft
@@ -395,6 +394,6 @@ shows how that lag reaches a reader.
 
 Proposed, in the assistant's voice (Claude, in this session): restate
 that clause of the statement and that paragraph at the next synthesis
-review, so that they follow DISTINCTION-007 version 2. The two-feeds
+review, so that they follow [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md) version 2. The two-feeds
 example stays as the observation that tells them apart. This note
 changes nothing, and the change waits on the owner.

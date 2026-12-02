@@ -41,8 +41,8 @@ summary: >-
   (ChatGPT, 2026-11-30), at the owner's U20 ("our positive account of
   alignment grounded in a theory of justice"). A says it supplies no theory
   of which requirements are warranted. It sits beside the record's
-  harmonious integration (TERM-162), proposed as a positive conception of
-  alignment in CLAIM-1453; the body says how. The wording is A's (ChatGPT,
+  harmonious integration ([TERM-162](../terms.d/TERM-162.md)), proposed as a positive conception of
+  alignment in [CLAIM-1453](CLAIM-1453.md); the body says how. The wording is A's (ChatGPT,
   at A37, A39 and A43 of the exchange "Propose Executive Summaries");
   adopting it is the owner's call.
 ---
@@ -70,12 +70,12 @@ an organization happens to accumulate.**"
 
 ## What it rests on
 
-- **Satisfaction is not warrant** (CLAIM-725): joint satisfiability cannot
+- **Satisfaction is not warrant** ([CLAIM-725](CLAIM-725.md)): joint satisfiability cannot
   certify that any demand deserves fulfilment, so effective cooperation is
   not just cooperation.
-- **Viability does not settle what ought to persist** (CLAIM-075): an
+- **Viability does not settle what ought to persist** ([CLAIM-075](CLAIM-075.md)): an
   organization's persisting is not its adequacy.
-- **Normative judgments can depend on histories** (CLAIM-518): what is
+- **Normative judgments can depend on histories** ([CLAIM-518](CLAIM-518.md)): what is
   owed can change with how the relationship developed, so adequacy at the
   outset does not settle adequacy later. This is what makes alignment a
   matter of maintenance.
@@ -92,10 +92,10 @@ in AI research").
 
 ## Beside harmonious integration
 
-The record already proposes a positive conception of alignment: CLAIM-1453
-(A's, Proposed) takes it to be harmony in TERM-162's sense (viability,
+The record already proposes a positive conception of alignment: [CLAIM-1453](CLAIM-1453.md)
+(A's, Proposed) takes it to be harmony in [TERM-162](../terms.d/TERM-162.md)'s sense (viability,
 accommodation and correctability, "with constituent demands retaining
-access to consequential roles"), which SYNTHESIS-121 maps. The two are not
+access to consequential roles"), which [SYNTHESIS-121](../syntheses.d/SYNTHESIS-121.md) maps. The two are not
 exclusive, so no `rivals` relation is written. In the assistant's reading,
 this claim refines harmony rather than rivalling it: harmony says
 constituents persist, are accommodated and can still intervene
