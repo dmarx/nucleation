@@ -512,3 +512,10 @@ it).
   moot under ADR-tmprvith. Its "eight load-bearing Proposed entries"
   counted at three; at ADR-156's threshold of five there are two
   (CLAIM-545, TERM-118).
+
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (1): CASE-419;
+- because every summary that held it dropped it, and this is its first line (3): CLAIM-1122, CLAIM-1191, LEAD-224.

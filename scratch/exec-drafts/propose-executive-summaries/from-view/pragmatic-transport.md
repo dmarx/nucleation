@@ -606,3 +606,9 @@ CLAIM-119.
   off the line are about the line's subject and stay. The first pass
   judged them by this summary's narrative (§1, §3, §6, §7, §9, §11), and
   proposed "re-lining" where the line it named should be added first.
+
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (12): CLAIM-622, CLAIM-1354, CLAIM-1374, CLAIM-1385, CLAIM-1426, CLAIM-1433, QUESTION-105, QUESTION-160, QUESTION-162, QUESTION-178, QUESTION-361, CASE-344;

@@ -629,3 +629,10 @@ subject, by its blurb and questions; lines are many-valued).
   and the good life (6); the delusion's persistence (3); strays (4). Each
   keeps a line it already carries.
 - No member would be left with no line.
+
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (74): CLAIM-311, CLAIM-312, CLAIM-421, CLAIM-430, CLAIM-454, CLAIM-511, CLAIM-606, CLAIM-647, CLAIM-649, CLAIM-651, CLAIM-674, CLAIM-701, CLAIM-704, CLAIM-708, CLAIM-876, CLAIM-879, CLAIM-891, CLAIM-892, CLAIM-978, CLAIM-979, CLAIM-999, CLAIM-1037, CLAIM-1094, CLAIM-1095, CLAIM-1105, CLAIM-1106, CLAIM-1149, CLAIM-1155, CLAIM-1161, CLAIM-1214, CLAIM-1218, CLAIM-1230, CLAIM-1285, CLAIM-1286, CLAIM-1373, CLAIM-1382, CLAIM-1391, CLAIM-1402, CLAIM-1436, QUESTION-030, QUESTION-114, QUESTION-194, QUESTION-224, QUESTION-227, QUESTION-230, QUESTION-235, QUESTION-238, QUESTION-262, QUESTION-308, QUESTION-313, QUESTION-314, QUESTION-372, QUESTION-497, CASE-085, CASE-139, CASE-146, CASE-147, CASE-148, CASE-234, CASE-235, CASE-238, CASE-242, CASE-243, CASE-252, CASE-254, CASE-269, CASE-285, CASE-296, CASE-316, CASE-326, CASE-367, CASE-380, CASE-396, CASE-421;
+- because every summary that held it dropped it, and this is its first line (3): CLAIM-1519, LEAD-195, LEAD-278.

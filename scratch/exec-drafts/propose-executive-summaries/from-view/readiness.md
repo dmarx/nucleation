@@ -396,3 +396,9 @@ a member the recheck drops.
   response capability, budgets and transition thresholds, and stay. The
   intelligence cluster splits: the two claims that price a capability by
   excess readiness stay; those on what intelligence is go.
+
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (3): CLAIM-1004, CLAIM-1012, CLAIM-1031;

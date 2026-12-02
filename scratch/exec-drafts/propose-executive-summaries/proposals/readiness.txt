@@ -1,7 +1,6 @@
 drop: QUESTION-558 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1580 LEAD-335 | what intelligence is
-drop: CLAIM-1031 CLAIM-1012 QUESTION-524 | the query-target game's form
+drop: QUESTION-524 | the query-target game's form
 move governing-possibility: CLAIM-1087 CLAIM-1053 CLAIM-1050 CLAIM-1188 | co-adapting standards; nothing on reserves
-drop: CLAIM-1004 | perspectives as nucleation sites
 drop: CLAIM-1534 CLAIM-1523 | throughput and attention
 drop: CLAIM-1355 | a race of rates, not a reserve
 drop: CASE-205 | actuation dimension
@@ -19,3 +18,4 @@ link: CASE-203 bears_on QUESTION-395
 link: CASE-211 illustrates CLAIM-571
 link: CLAIM-1246 complements CLAIM-679
 link: CLAIM-1378 complements CLAIM-577
+keep: CLAIM-1031 CLAIM-1012 CLAIM-1004 | withdrawn drop: ADR-085 keeps this line

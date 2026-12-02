@@ -503,3 +503,8 @@ named members, it did not widen the pass.
   entries and joint inquiry are this line's subject; the regulation
   group needs governing-possibility added, not realizability removed.
 
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (1): CLAIM-1036;

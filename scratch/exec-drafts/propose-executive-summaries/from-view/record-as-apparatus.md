@@ -439,3 +439,9 @@ ADR-tmprvith allows. Gaps still open, credited to those drafts:
   nucleating-argument's.
 - No drop leaves a member lineless. LEAD-235 carries only this line and
   is left.
+
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (3): CLAIM-1223, CLAIM-1229, CLAIM-1323;

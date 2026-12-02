@@ -1,7 +1,7 @@
 drop: CLAIM-741 CASE-283 QUESTION-454 | normative judgment the blurb excludes
 drop: CLAIM-1323 CLAIM-1325 | research evaluation
 drop: CLAIM-620 CASE-230 LEAD-251 | meaning and classification
-drop: CLAIM-787 CLAIM-1072 CLAIM-1122 CLAIM-1191 CASE-419 LEAD-224 | a measure and an interface design
+drop: CLAIM-787 CLAIM-1072 | a measure and an interface design
 drop: CLAIM-1487 CLAIM-1480 CLAIM-1489 CLAIM-1493 TERM-207 | what pleasantness is
 drop: CLAIM-441 CLAIM-872 LEAD-054 | where flow's positivity lies
 drop: LEAD-252 | record hygiene
@@ -18,3 +18,5 @@ link: LEAD-298 advances QUESTION-090
 link: CLAIM-1187 complements CLAIM-541
 link: CLAIM-1566 uses TERM-208
 link: CLAIM-1487 uses TERM-207
+keep: CASE-419 | withdrawn drop: ADR-085 keeps this line
+keep: CLAIM-1122 CLAIM-1191 LEAD-224 | withdrawn drop: every line that held it dropped it; its first line keeps it

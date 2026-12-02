@@ -497,3 +497,9 @@ its questions (see "Recheck").
   CLAIM-1035, CLAIM-1174 (a self as an organization of perspectives).
 - Left with no line by a drop: none. QUESTION-153 is off the subject
   and has no other line, so it is left.
+
+### ADR-085 check (2026-12-02)
+
+Checked by `scratch/formal/check_proposals.py` against ADR-085 and across all twenty summaries. These drops in the "Black sheep" section above are **withdrawn**, and the members keep this line:
+
+- by ADR-085, since each answers, objects to, bears on or refines an entry whose first line is this one (1): QUESTION-439;

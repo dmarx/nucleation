@@ -1,6 +1,6 @@
 drop: TERM-160 TERM-159 CLAIM-1009 CLAIM-1337 LEAD-255 | inquiry as specification in general (learning-and-inquiry's)
 drop: CLAIM-965 CLAIM-974 CLAIM-975 CLAIM-1289 | statements about type systems
-drop: CLAIM-1223 CLAIM-1229 CLAIM-1283 CLAIM-1292 CLAIM-1306 CLAIM-1323 CLAIM-1325 QUESTION-542 | publishing and evaluation policy (scholarly-publishing's)
+drop: CLAIM-1283 CLAIM-1292 CLAIM-1306 CLAIM-1325 QUESTION-542 | publishing and evaluation policy (scholarly-publishing's)
 drop: CLAIM-649 CLAIM-648 CASE-238 CASE-239 CASE-240 CASE-241 CASE-242 CASE-243 CASE-421 | absence as evidence: detectors, relays, foragers
 drop: CLAIM-1390 | alignment infrastructure in general
 drop: CLAIM-768 CLAIM-789 CLAIM-793 CLAIM-1422 LEAD-201 LEAD-213 LEAD-214 LEAD-284 | argument drift (nucleating-argument's)
@@ -13,3 +13,4 @@ leave: CLAIM-1261 CLAIM-1312 QUESTION-540 CLAIM-1321 | retired
 leave: LEAD-235 | housekeeping; no other line
 link: CLAIM-786 bears_on QUESTION-503
 link: CLAIM-1263 complements CLAIM-1335
+keep: CLAIM-1223 CLAIM-1229 CLAIM-1323 | withdrawn drop: ADR-085 keeps this line
