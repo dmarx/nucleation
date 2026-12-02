@@ -14,6 +14,6 @@
   `.claude/briefs/manuscript-outline.md`.
 - **The alignment manuscript's thesis**, at the owner's word: so-called
   alignment is an organizational problem that precedes AI
-  (CLAIM-tmpw406m, in the owner's voice). The owner's earlier claim, that
+  ([CLAIM-tmpw406m](record/claims.d/CLAIM-tmpw406m.md), in the owner's voice). The owner's earlier claim, that
   the alignment discourse is overdue for a course correction, is now its
   motivation, left implicit in the argument. The outline is at version 2.

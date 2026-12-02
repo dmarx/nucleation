@@ -45,8 +45,8 @@ summary: >-
   (i.e. the alignment community hasn't even correctly framed the problem
   they are purporting to be working towards solving)". Filed in the
   owner's voice as the manuscript's thesis. It generalizes the owner's
-  paperclip claim (CLAIM-1398) from one objective to the problem as a
-  whole. The owner's U23 claim (CLAIM-tmpadqie) is its motivation and
+  paperclip claim ([CLAIM-1398](CLAIM-1398.md)) from one objective to the problem as a
+  whole. The owner's U23 claim ([CLAIM-tmpadqie](CLAIM-tmpadqie.md)) is its motivation and
   follows from it.
 ---
 <!-- inactive-ok-file: CLAIM-1398 CLAIM-1357 CLAIM-1390 CLAIM-1400 CLAIM-tmpadqie — Proposed; the premises this generalizes, and the motivation that follows from it -->
@@ -69,28 +69,28 @@ enters as one participant.
 
 ## What it rests on
 
-- **CLAIM-1398**, the owner's: the paperclip problem "is orthogonal to AI
+- **[CLAIM-1398](CLAIM-1398.md)**, the owner's: the paperclip problem "is orthogonal to AI
   alignment" and "already afflicts society, and has since at least the
   1980s, through corporations with no AI required". This claim widens that
   from one objective's jurisdiction to the problem as a whole.
-- **CLAIM-1400**: what an optimizer can harm is set by the jurisdiction its
+- **[CLAIM-1400](CLAIM-1400.md)**: what an optimizer can harm is set by the jurisdiction its
   objective holds, more than by the objective or its intelligence.
-- **CLAIM-1357**: alignment at one level does not compose into alignment
+- **[CLAIM-1357](CLAIM-1357.md)**: alignment at one level does not compose into alignment
   at the level above. A more faithful component can make the whole worse.
-- **CLAIM-1390**: the model is a participant, not the sole locus of the
+- **[CLAIM-1390](CLAIM-1390.md)**: the model is a participant, not the sole locus of the
   organization's normative competence.
 
 ## What follows
 
-The course correction the owner's U23 named (CLAIM-tmpadqie) follows from
+The course correction the owner's U23 named ([CLAIM-tmpadqie](CLAIM-tmpadqie.md)) follows from
 this claim and is left implicit in the argument. A framing that puts the
 problem at the model has not framed the problem at all. The manuscript
 shows this by the argument, and does not argue it against the community.
 
 ## What it does not say
 
-- That model-level alignment is unimportant. CLAIM-1390 complements it,
-  and CLAIM-1398's own limits keep the AI-specific failures inside the
+- That model-level alignment is unimportant. [CLAIM-1390](CLAIM-1390.md) complements it,
+  and [CLAIM-1398](CLAIM-1398.md)'s own limits keep the AI-specific failures inside the
   larger problem.
 - That AI changes nothing. AI may change the problem's scale, speed and
   reach; the claim is that it does not change the problem's kind. That is
