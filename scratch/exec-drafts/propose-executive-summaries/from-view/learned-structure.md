@@ -318,73 +318,89 @@ LEAD-157.
 
 ## Black sheep
 
-About 40 of the 375 members tell other lines' stories. The largest group
-came in on 2026-11-27 and still carries this line first.
+Rechecked under ADR-tmprvith v3: a member is a black sheep only if it is
+not about why trained networks come to have the structure they have, or
+about one of the line's questions (QUESTION-360, on when a learned
+distinction becomes a concept, among them). Lines are many-valued. Of
+the 57 members the first pass proposed to move or settle, 10 are not
+about the line's subject; most of the rest are about it and also about
+another line's.
 
-- **Search engine optimization** (9): QUESTION-549 and its answers
-  CLAIM-1381, CLAIM-1397, CLAIM-1410, CLAIM-1420, CLAIM-1431,
-  CLAIM-1384, CLAIM-1399, CLAIM-1407. They are about publishers gaming a
-  ranking and how the ranking escapes, the gamed-evaluators line's
-  question (an evaluator judging by cheap signals, gamed from outside).
-  They reach this line only through CLAIM-1406, the shortcut account, on
-  which CLAIM-1381 rests. Proposal: re-line each with gamed-evaluators
-  first, keeping organizational-normativity where carried, and drop
-  learned-structure. The rests_on CLAIM-1406 keeps the link.
+- **Search engine optimization** (9): QUESTION-549, CLAIM-1381,
+  CLAIM-1397, CLAIM-1410, CLAIM-1420, CLAIM-1431, CLAIM-1384,
+  CLAIM-1399, CLAIM-1407. The search-and-ranking thread of
+  gamed-evaluators. Proposal: **add gamed-evaluators** to each, keeping
+  learned-structure (the owner's ruling of 2026-12-02: a thread entry
+  takes the super-line as an additional line). CLAIM-1381, CLAIM-1410
+  and CLAIM-1431 are about this line too: what a ranking trained on the
+  web, or on clicks under itself, comes to read. The other six are about
+  the game, not about training; see "For the owner".
 - **Sycophancy** (9): QUESTION-550, CLAIM-1438, CLAIM-1446, CLAIM-1452,
-  CLAIM-1363, ARG-269, LEAD-288, and CLAIM-1387 and CLAIM-1372. They are
-  about a learner trained on raters' approval, gamed-evaluators' second
-  place. Proposal: gamed-evaluators first for all. Keep learned-structure
-  second on CLAIM-1387 (imitation in pretraining and selection in
-  post-training are training mechanisms) and on CLAIM-1372 (sycophancy
-  as a shortcut, CLAIM-1406 applied); drop it from the other seven.
-- **Already gamed-evaluators first** (3): CLAIM-1393, CLAIM-1589,
-  DISTINCTION-001. Proposal: drop learned-structure; CLAIM-1393's
-  rests_on CLAIM-1406 carries the link.
-- **Valuing and taste** (7): CLAIM-1423, CLAIM-1432, TERM-185, TERM-194,
-  TERM-195, CLAIM-1341, LEAD-285. These say how an agent comes to value
-  or appreciate something, or how a heuristic settles a conflict among
-  processes. That is will-organization's, governing-possibility's or
-  organizational-affect's question, not what structure training finds.
-  Proposal: drop learned-structure from each; CLAIM-1432 should take
-  governing-possibility first. It keeps `complements CLAIM-754`, which
-  is its real tie here.
-- **Concepts among communities** (5): CLAIM-620, CLAIM-621, CLAIM-1232,
-  CASE-226, QUESTION-439. These concern expressions and memes
-  circulating among people. Proposal: drop learned-structure; they keep
-  pragmatic-transport. TERM-098, CLAIM-762 and QUESTION-360, on a
-  concept as realized by a learned organization, stay.
-- **Personas and selves** (6): CLAIM-536, CLAIM-543, QUESTION-370,
-  QUESTION-443, CLAIM-1035, CLAIM-1174. They are about a language
-  model's distribution over personas, or a self as an organization of
-  perspectives, which is distributed-agency's question; they are not
-  about training. Proposal: distributed-agency first for all six; drop
-  learned-structure from CLAIM-1035 and CLAIM-1174, whose only tie is a
-  rests_on edge into the line.
-- **Borderline, leave**:
-  - QUESTION-122 and its thread (CLAIM-367, CLAIM-1030, CLAIM-1138,
-    CLAIM-1199, CASE-113, CASE-404, LEAD-105) ask whose regulation
-    training is. It is nearer distributed-agency, but CLAIM-1011 shows
-    the answer turns on how a network's weights are parameterized, which
-    is this line's subject. Proposal: add distributed-agency second
-    where absent.
-  - QUESTION-466 (what objective a model trained on reward-model
-    preferences maintains). Proposal: add will-organization.
-  - QUESTION-153 (hyperbolic codes in odour space and the hippocampus)
-    is about brains, not trained networks. Proposal: leave it with the
-    hyperbolic-geometry questions (QUESTION-150, QUESTION-162) until a
-    neuroscience line exists.
-  - CLAIM-761, CLAIM-697, CLAIM-695, CLAIM-699, CLAIM-756 and CASE-295
-    carry realizability first and belong to this line's account of what
-    learning changes. Leave.
-- **Not black sheep, but unlinked:**
+  CLAIM-1363, ARG-269, LEAD-288, CLAIM-1387, CLAIM-1372. All are about
+  what a model trained on approval comes to do and what generalizes from
+  it, which is this line's subject. Proposal: **keep, and add
+  gamed-evaluators** to each.
+- **Already on gamed-evaluators** (3): CLAIM-1393, CLAIM-1589,
+  DISTINCTION-001. Each is about what a learner optimized against an
+  evaluator learns (DISTINCTION-001's second place). Proposal: **keep**.
+- **Valuing and taste** (7):
+  - CLAIM-1423 (a new value is a newly consequential distinction),
+    CLAIM-1432 (axiological and constitutional frontiers), TERM-185
+    (potential consequentiality), TERM-194 (evaluative capability),
+    TERM-195 (taste) and CLAIM-1341 (a heuristic as a compiled
+    contract) are about agents' values and evaluation, not trained
+    networks. Proposal: **drop learned-structure**; each keeps two or
+    three other lines. CLAIM-1432 keeps `complements CLAIM-754`, and
+    CLAIM-1423 `complements CLAIM-762`.
+  - LEAD-285 (separating cases for potential consequentiality).
+    Proposal: **leave**: one of its cases, equally predictive
+    compressions that differ in later learning cost, is about this line;
+    decide when the lead is run.
+- **Concepts among communities** (5):
+  - CLAIM-620 and CLAIM-621 bear on QUESTION-360, a question of this
+    line. Proposal: **keep**.
+  - CASE-226 tells agreement in a concept from similarity in the
+    organization that maintains it, QUESTION-360's last clause.
+    Proposal: **link**, `CASE-226 bears_on QUESTION-360` and `bears_on
+    QUESTION-439`; it has no relation at all.
+  - CLAIM-1232 (memes diversify perspectives) and QUESTION-439 (rival
+    communities sharing an expression) are about circulation among
+    people, not learning. Proposal: **drop learned-structure**; they keep
+    pragmatic-transport, and QUESTION-439 distributed-agency.
+- **Personas and selves** (6):
+  - CLAIM-536, CLAIM-543, QUESTION-370 and QUESTION-443 are about the
+    structure of a trained language model's persona distribution and
+    workspace. Proposal: **keep**; **add distributed-agency** to
+    QUESTION-370 and QUESTION-443, which carry this line only.
+  - CLAIM-1035 and CLAIM-1174 are about a self as an organization of
+    perspectives, not about trained networks; their only tie is a
+    rests_on edge into the line. Proposal: **drop learned-structure**;
+    they keep distributed-agency.
+- **Whose regulation training is** (8): QUESTION-122, CLAIM-367,
+  CLAIM-1030, CLAIM-1138, CLAIM-1199, CASE-113, CASE-404, LEAD-105. About
+  a deep network during training, so about this line; also about
+  distributed-agency's question of which unit a condition belongs to.
+  Proposal: **keep**; **add distributed-agency** to QUESTION-122 and
+  CASE-113, the two that lack it.
+- **QUESTION-466** (what objective a model trained on reward-model
+  preferences maintains). About this line. Proposal: **keep, and add
+  will-organization**.
+- **QUESTION-153** (hyperbolic codes in odour space and the hippocampus)
+  is about brains, not trained networks. Proposal: **leave**: it carries
+  no other line, so dropping this one would leave it with none. It sits
+  with the hyperbolic-geometry questions (QUESTION-150, QUESTION-162)
+  until a line for neural codes exists.
+- **Realizability first** (6): CLAIM-761, CLAIM-697, CLAIM-695,
+  CLAIM-699, CLAIM-756, CASE-295. About what learning changes. Proposal:
+  **keep**.
+- **Belong, but lack a relation**:
   - CASE-193 (four model classes, singular or regular, frustrated or
-    compatible) is the case behind CLAIM-555's point that singularity
-    does not decide compatibility. Proposal: `CASE-193 illustrates
-    CLAIM-555`.
-  - CASE-226 has no relation at all. Proposal: `bears_on QUESTION-439`,
-    with the re-line above.
+    compatible) illustrates CLAIM-347 only. Proposal: **link**,
+    `CASE-193 illustrates CLAIM-555`, whose point that singularity does
+    not decide compatibility it is the case for.
+  - CASE-226: the link above.
   - CLAIM-1163 is flagged as mostly off the line, but it is one of the
-    measure-relativity results. Leave.
+    measure-relativity results. Proposal: **keep**.
 
 ---
 
@@ -396,7 +412,10 @@ from its one-line entry in the view, with summaries read for 22
 questions and claims. Bodies read in part: the hold notes of TERM-131,
 CLAIM-697 and CLAIM-263, and CLAIM-754's "Why it holds". First lines
 checked for every member, which found the gamed-evaluators material
-filed with this line first. No SYNTHESIS opened.
+filed with this line first. No SYNTHESIS opened. Rechecked under
+ADR-tmprvith v3: the statements of the 57 members the first pass
+proposed to move or settle were read again against the line's blurb and
+its questions (see "Recheck").
 
 **Gaps for the record.**
 - **The line's thesis is not filed.** That the structure training finds
@@ -425,16 +444,21 @@ filed with this line first. No SYNTHESIS opened.
   goes.
 - The six pairs of alternative readings listed under "What is open".
 - TERM-131's version 3.
-- Whether the sycophancy and SEO material leaves this line wholesale, as
-  proposed, with only CLAIM-1387 and CLAIM-1372 keeping it second.
+- The SEO and sycophancy material now keeps this line and adds
+  gamed-evaluators, at the ruling of 2026-12-02. Six SEO entries are
+  about the game, not about training: QUESTION-549, CLAIM-1384,
+  CLAIM-1397, CLAIM-1399, CLAIM-1407 and CLAIM-1420. Under the
+  black-sheep test alone they would drop this line once they carry
+  gamed-evaluators; the ruling keeps them on it. Whether they should
+  drop it is the owner's call.
 - The view counts direct dependents only, so it lists 9 promotion
   candidates. Luria's pending report, whose `load_bearing` count
   ADR-156 uses, counts all that rest on an entry and gives more
   (CASE-416, CASE-399, CLAIM-1086 and others). This summary follows
   luria. The view should too.
 
-- Whether to split the line. The black-sheep proposals remove most of
-  what made it look like two lines; what remains is still broad (order
+- Whether to split the line. The rechecked proposals drop only ten
+  members, so the line stays broad (order
   of acquisition, measures of representations, what learning changes,
   what a learner knows), and the knowing-and-shortcut part touches
   gamed-evaluators through CLAIM-1406.
@@ -458,3 +482,18 @@ filed with this line first. No SYNTHESIS opened.
   the summary until a synthesis review, both retired by ADR-tmprvith;
   CLAIM-759 and CLAIM-761 are told here without one (CLAIM-761 only in
   the standing).
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02).
+- Proposals before: 57 members, of which 39 were to move, re-line or
+  drop, 9 to add a line, 1 to link and 8 to leave.
+- Proposals after: 57. Keep 20; add a line 23 (gamed-evaluators on 18,
+  distributed-agency on 4, will-organization on 1); link 2 (CASE-193,
+  CASE-226); drop this line 10; merge or retire 0; leave 2 (LEAD-285,
+  QUESTION-153).
+- Drops that remain, each about agents, communities or selves and not
+  about trained networks, and each keeping another line: CLAIM-1423,
+  CLAIM-1432, TERM-185, TERM-194, TERM-195, CLAIM-1341 (values and
+  evaluation); CLAIM-1232, QUESTION-439 (circulation among people);
+  CLAIM-1035, CLAIM-1174 (a self as an organization of perspectives).
+- Left with no line by a drop: none. QUESTION-153 is off the subject
+  and has no other line, so it is left.

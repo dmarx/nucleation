@@ -191,26 +191,34 @@ CLAIM-417. The line's chains of support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Every member was gone through. The line is small and coherent; none is
-off-topic. Two members tell their story on other lines, and two lack an
-edge. Proposals only; nothing has been changed.
+Every member was gone through, and the section was rechecked under
+ADR-tmprvith v3: a member is a black sheep only if it is not about how a
+perspective is organized, held and changed, or how an organization of
+perspectives keeps or loses its identity. The line has no questions, so
+the blurb is the test. All eleven members pass it, and every member is
+also on distributed-agency, which is no conflict. Four lack an edge or
+hang from an entry missing the line. Proposals only; nothing has been
+changed.
 
-- **CASE-138, Challenger to Columbia.** Its relations run to self-correction
-  (CLAIM-403) and will-organization (CLAIM-422, ARG-062); no member here
-  relates to it. It belongs to the manuscript's second essay, whose thesis
-  is not on the record. *Proposal:* leave it, and file the essay's thesis
-  as a claim on this line (see gaps), which the case then `grounds`.
-- **ARG-025.** It concludes CLAIM-417, which is not on this line, so the
-  argument hangs from nothing here. *Proposal:* add
-  organization-of-perspective to CLAIM-417 (second, after
-  distributed-agency), rather than drop the argument.
-- **TERM-121, cultural reflexivity.** No relation at all. *Proposal:* link
-  TERM-121 `complements` CLAIM-424, which it extends from one organization
-  to many.
-- **CLAIM-1527.** Its only relations run to the question–answer game on
-  distributed agency (CLAIM-1165, CLAIM-1179). It belongs to the story of
-  identity kept or lost. *Proposal:* keep; link CLAIM-1527 `complements`
-  CLAIM-329, both conditions on what a collective's identity consists in.
+- **CASE-138, Challenger to Columbia.** An organization that held
+  accurate information and could not act on it, the manuscript's second
+  essay's case. It is about how an organization's operative perspective
+  is held, this line's subject, though no member here relates to it.
+  *Proposal:* **keep**, and file the essay's thesis as a claim on this
+  line (see gaps), which the case then `grounds`.
+- **ARG-025.** It concludes CLAIM-417 (organizational perspectives
+  explain what the record explained by "self"), which is about this
+  line's subject but carries only distributed-agency, so the argument
+  hangs from nothing here. *Proposal:* **add organization-of-perspective
+  to CLAIM-417**, keeping distributed-agency; keep the argument.
+- **TERM-121, cultural reflexivity.** No relation at all. *Proposal:*
+  **keep, and link** TERM-121 `complements` CLAIM-424, which it extends
+  from one organization to many.
+- **CLAIM-1527.** Curation as constitutive of a collective's identity:
+  identity kept or lost. Its only relations run to the question–answer
+  game on distributed agency (CLAIM-1165, CLAIM-1179). *Proposal:*
+  **keep, and link** CLAIM-1527 `complements` CLAIM-329, both conditions
+  on what a collective's identity consists in.
 
 ---
 
@@ -220,7 +228,9 @@ edge. Proposals only; nothing has been changed.
 openings of the bodies read for nine (provenance), and the statements of
 fifteen neighbouring entries off the line (CLAIM-417, CLAIM-414,
 CLAIM-403, CLAIM-422, CLAIM-1559, CLAIM-1165, QUESTION-264, QUESTION-259,
-QUESTION-118 and others).
+QUESTION-118 and others). Rechecked under ADR-tmprvith v3: the four
+members the first pass proposed on, and CLAIM-417, were read again
+against the blurb (see "Recheck").
 
 **Gaps for the record.**
 
@@ -253,8 +263,10 @@ QUESTION-118 and others).
   reproductive regime) and persistence by transmission (CLAIM-329) are
   one process seen from its two ends." File it, or say the two halves are
   meant to stay separate.
-- Whether CLAIM-417 belongs on this line. The manuscript's first essay
-  argues it; the line's own claims presuppose it.
+- CLAIM-417 on this line. The recheck finds it about the line's subject
+  (the manuscript's first essay argues it; the line's own claims
+  presuppose it), so the add is proposed outright; the line edit on it
+  waits on the owner only if it is held.
 - Whether a line of eleven members, all also on distributed agency, earns
   a separate line or would be better as a part of distributed agency with
   its works entry as the view.
@@ -280,3 +292,12 @@ which this draft had missed. Gaps still open, credited to that draft:
 
 The polished draft's account (filed in pull request #912) was not read,
 by the brief's rule.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02).
+- Proposals before: 4 members: leave 1 (CASE-138), add a line 1
+  (CLAIM-417, for ARG-025), link 2 (TERM-121, CLAIM-1527).
+- Proposals after: 4. Keep 1 (CASE-138, now judged about the line's
+  subject rather than left); add a line 1 (organization-of-perspective
+  on CLAIM-417); link 2; drop 0; merge or retire 0; leave 0.
+- Drops that remain: none. The first pass had none either.
+- Left with no line: none.

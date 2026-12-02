@@ -214,49 +214,71 @@ CASE-306, CASE-307 and CASE-393. The line's chains of support are in
 
 ## Black sheep
 
-Every member was gone through. About 25 of the 109 tell other lines'
-stories. Proposals only; nothing has been changed.
+Every member was gone through, and the section was rechecked under
+ADR-tmprvith v3: a member is a black sheep only if it is not about how an
+argument settles into stable, addressable structure (what drifts, what
+anchors it, what anchoring costs) or about one of the line's questions.
+Of the 26 members the first pass proposed to move or settle, 5 are not
+about the line's subject. Proposals only; nothing has been changed.
 
-- **Physical nucleation: TERM-117, CLAIM-595, QUESTION-397, LEAD-095.** The
-  productive nucleus of an assembly, the physical sense the line's name
-  borrows; realizability's story. *Proposal:* drop nucleating-argument
-  from TERM-117, QUESTION-397 and LEAD-095. Keep CLAIM-595 and link it
-  `objects_to` CLAIM-185: it shows persistence and nucleating productivity
-  varying independently, which is what CLAIM-185 equates (this reading is
-  the summary's; see For the owner).
-- **Anchoring as a cognitive bias: CLAIM-315, CLAIM-1272, QUESTION-323,
-  LEAD-042, LEAD-240, CLAIM-1269.** Estimates pulled by an anchor without
-  evidence, and biases as spurious sensitivity. A different sense of
-  "anchor" from the line's addressable reference. *Proposal:* re-line to
-  pragmatic-transport (all but LEAD-240 already carry it); keep CLAIM-315
-  here only if the owner files the distinction below.
-- **Reading-check questions: QUESTION-172 (gene expression after a
-  transient change), QUESTION-201 (Hopfield capacity), QUESTION-237
-  (semantic against page caching).** Promotion conditions moved off
-  readings when they were narrowed; no relation to a member. *Proposal:*
-  re-line QUESTION-172 and QUESTION-201 to the lines their readings
-  serve; link QUESTION-237 `refines` QUESTION-095, whose stored-work trade
-  it tests, or re-line it likewise.
-- **CLAIM-1239, contract-like relations.** Its relations run to will
-  organization and distributed agency. *Proposal:* drop
-  nucleating-argument.
-- **Retention: CLAIM-1394, CLAIM-1455, LEAD-293, CLAIM-1361.** What a
-  record should keep within reach. *Proposal:* re-line to
-  records-of-inquiry (CLAIM-1361 already carries it) and
-  record-as-apparatus. Keep CLAIM-1403 and ARG-262 on both lines: they
-  generalize the filing rule.
-- **Image-model adapters: LEAD-154, LEAD-186.** When training a character
-  adapter beats conditioning on references. *Proposal:* drop
-  nucleating-argument; they test QUESTION-095 on distributed agency's
-  side.
-- **CLAIM-767, residual depth as a restatement chain.** An application of
-  the drift model to neural networks. *Proposal:* leave, with
-  learned-structure first, since it rests on CLAIM-773 and tests its
-  reach.
-- **QUESTION-541, what stays invariant across representations.** No
-  relation; it is the record's atlas question. *Proposal:* drop
-  nucleating-argument, keep record-as-apparatus.
-- **Unlinked but in the story: CASE-306, CLAIM-863.** *Proposal:* link
+- **Physical nucleation: TERM-117, CLAIM-595, QUESTION-397, LEAD-095.**
+  The productive nucleus, and when a partial organization raises the
+  chance of later organization. That is QUESTION-038's question (what
+  turns a persisting structure into an anchor) asked in general, and
+  CLAIM-595 already bears on QUESTION-038. *Proposal:* **keep** TERM-117,
+  QUESTION-397 and LEAD-095, which tests QUESTION-397. **Link** CLAIM-595
+  `objects_to` CLAIM-185: it shows persistence and nucleating
+  productivity varying independently, which is what CLAIM-185 equates
+  (this reading is the summary's; see For the owner).
+- **Anchoring: CLAIM-315, CLAIM-1272, QUESTION-323, LEAD-042, LEAD-240,
+  CLAIM-1269.**
+  - CLAIM-315 and QUESTION-323 bear on, or refine, QUESTION-109 (when
+    cue-dependent retrieval produces anchoring), a question of this line;
+    CLAIM-1272 is anchoring by nucleation; LEAD-042 and LEAD-240 test
+    CLAIM-315 and CLAIM-1272. *Proposal:* **keep** all five. Their sense
+    of "anchor" differs from the line's; the distinction under Gaps would
+    say how.
+  - CLAIM-1269 (biases as spurious sensitivity or invariance) is about
+    biases against a standard, not about an argument's anchors.
+    *Proposal:* **drop nucleating-argument**; it keeps
+    pragmatic-transport.
+- **Reading-check questions.**
+  - QUESTION-172 (a bacterium's gene expression after a transient
+    change) and QUESTION-201 (Hopfield capacity) are about neither
+    arguments nor anchoring, and carry this line only. *Proposal:* **add**
+    the line each is about first: transient-support for QUESTION-172 (a
+    state kept after the support is released), learned-structure for
+    QUESTION-201 (what the Hebbian rule leaves stored); then **drop
+    nucleating-argument**.
+  - QUESTION-237 (semantic against page caching) tests when stored work
+    pays, QUESTION-095's trade. *Proposal:* **keep, and link**
+    `QUESTION-237 refines QUESTION-095`.
+- **CLAIM-1239, contract-like relations.** About relations between
+  processes; "nucleates" is used in passing. *Proposal:* **drop
+  nucleating-argument**; it keeps will-organization and
+  distributed-agency.
+- **Retention: CLAIM-1394, CLAIM-1455, CLAIM-1361, LEAD-293; and
+  CLAIM-1403, ARG-262.**
+  - CLAIM-1394 and CLAIM-1455 bear on QUESTION-095 (and CLAIM-1394 on
+    QUESTION-109): what holding more costs, and what condensing frees.
+    CLAIM-1361 says which entries become reusable, that is, which
+    structures become anchors. CLAIM-1403 and ARG-262 generalize the
+    filing rule. *Proposal:* **keep** all five.
+  - LEAD-293 pilots compaction of the record's own clusters, the
+    record's machinery, which the blurb sends to record-as-apparatus.
+    *Proposal:* **drop nucleating-argument**; it keeps
+    record-as-apparatus.
+- **Image-model adapters: LEAD-154, LEAD-186.** Each measures when
+  stored work (a trained adapter) pays against recomputing it, which is
+  QUESTION-095, a question of this line. *Proposal:* **keep**.
+- **CLAIM-767, residual depth as a restatement chain.** The drift model
+  applied to networks; it rests on CLAIM-773 and tests its reach.
+  *Proposal:* **keep**.
+- **QUESTION-541, what stays invariant across representations.** What
+  must hold for an inquiry's objects to keep their identity is what
+  drifts and what anchors, this line's subject. *Proposal:* **keep**; it
+  also keeps record-as-apparatus.
+- **Belong, but unlinked: CASE-306, CLAIM-863.** *Proposal:* **link**
   CASE-306 `grounds` CLAIM-483, and CLAIM-863 `complements` CLAIM-778.
 
 ---
@@ -266,7 +288,9 @@ stories. Proposals only; nothing has been changed.
 **Members gone through:** 109 of 109. Statements read for all claims,
 terms, cases and arguments, titles for all questions and leads; provenance
 openings of fourteen bodies; leads searched for runs their status does not
-show.
+show. Rechecked under ADR-tmprvith v3: the 26 members the first pass
+proposed to move or settle were read again against the line's blurb and
+questions (see "Recheck").
 
 **Gaps for the record.**
 
@@ -292,6 +316,9 @@ show.
   persistence": that what makes a structure an anchor is its committor,
   the chance later structure forms on it, which CLAIM-595 shows persistence
   does not fix. A rival to CLAIM-185, offered for the owner's choice.
+- *Where QUESTION-172 and QUESTION-201 go.* The recheck proposes
+  transient-support and learned-structure; the readings they check may
+  serve other lines better, and the owner may know which.
 
 **Carried over** (from `polished/nucleating-argument.md`, "Workshop
 notes", read after drafting). Corrections taken: the second-occurrence
@@ -310,3 +337,18 @@ draft:
   adds content, in the assistant's voice; whether the rule's
   justifications still bear on the record's filing is the owner's
   reading, since ADR-072 was the owner's direction.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02).
+- Proposals before: 26 members, of which 19 were to drop or re-line, 4
+  to link, 2 to keep and 1 to leave.
+- Proposals after: 26. Keep 17; add a line 0 on its own (two adds come
+  with drops, below); link 4 (CLAIM-595, QUESTION-237, CASE-306,
+  CLAIM-863); drop this line 5; merge or retire 0; leave 0.
+- Drops that remain: CLAIM-1269 (biases against a standard, not an
+  argument's anchors); CLAIM-1239 (contract-like relations between
+  processes); LEAD-293 (compaction of the record's machinery,
+  record-as-apparatus's); QUESTION-172 and QUESTION-201 (gene expression
+  and Hopfield capacity, about neither arguments nor anchoring), each
+  after adding the line it is about.
+- Left with no line by a drop: none, provided QUESTION-172 and
+  QUESTION-201 take their new lines first.

@@ -205,35 +205,41 @@ chains of support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Every member was gone through. Proposals only; nothing has been changed.
+Every member was gone through, and the section was rechecked under
+ADR-tmprvith v3: a member is a black sheep only if it is not about
+recognizing, making legible, acting on and correcting an error, or about
+how the coupling of evidence, evaluation and authority decides whether a
+system can correct itself. The line has no questions, so the blurb is
+the test. None of the six members below fails it. Proposals only;
+nothing has been changed.
 
-- **CASE-431, Volkswagen's defeat device.** It illustrates CLAIM-416
-  (perspectives compete over their tests) and CLAIM-1443 (optimization
-  eroding its evaluators). Software that recognized a test and passed it is
-  a gamed evaluator, not an organization failing to hear its members.
-  *Proposal:* re-line to gamed-evaluators, keeping
-  organizational-normativity; drop self-correction.
-- **ARG-062, Challenger to Columbia → answerability duty.** It concludes
-  CLAIM-624, a second-order duty on organizational normativity.
-  *Proposal:* drop self-correction; CASE-138, which it argues from, stays
-  here.
-- **LEAD-291, the Luria study under rising automation.** It advances the
-  record's own claims about governed schema change (CLAIM-667) on
-  record-as-apparatus; nothing it advances is on this line, though what it
-  measures (recognizing an inadequacy, authorizing and carrying out a
-  revision) is CLAIM-523's three achievements. *Proposal:* keep, and add
-  CLAIM-523 to what it `advances`; or drop self-correction if the owner
-  reads it as the record's study only.
+- **CASE-431, Volkswagen's defeat device.** Software that recognized a
+  test and passed it is a gamed evaluator; the violation came to light
+  only when researchers independent of certification measured emissions
+  on the road. That is evidence held apart from the evaluation it
+  checked, this line's subject. *Proposal:* **keep, and add
+  gamed-evaluators**; it keeps organizational-normativity.
+- **ARG-062, Challenger to Columbia → answerability duty.** Its
+  conclusion is that an organization can reproduce the conditions that
+  keep a known hazard from constraining it, reforms undone included:
+  knowing and failing to correct. *Proposal:* **keep**, beside CASE-138.
+- **LEAD-291, the Luria study under rising automation.** It measures
+  whether a collective recognizes an inadequacy, authorizes and carries
+  out a revision, CLAIM-523's three achievements. *Proposal:* **keep, and
+  link**: add CLAIM-523 to what it `advances`.
 - **CLAIM-466, selection and self-scoring lock-in.** Held, demonstrated,
-  and with no relation to a member, though it states the second remedy of
-  CLAIM-1571. *Proposal:* keep; link CLAIM-466 `complements` CLAIM-1544.
-- **CLAIM-1371, a purpose governing its own reconsideration.** No relation
-  to a member. *Proposal:* keep; link CLAIM-1371 `complements` CLAIM-1550,
-  both on challenge to an arrangement needing authority held apart from
-  it.
-- **TERM-206, contestable fluency.** Only a lead points to it.
-  *Proposal:* link TERM-206 `complements` CLAIM-1563, which states the
-  failure it names the remedy for.
+  on what correcting a lock-in needs, and with no relation to a member,
+  though it states the second remedy of CLAIM-1571. *Proposal:* **keep,
+  and link** CLAIM-466 `complements` CLAIM-1544.
+- **CLAIM-1371, a purpose governing its own reconsideration.** On why
+  the authority to pursue a purpose and to reconsider it must be held
+  apart. No relation to a member. *Proposal:* **keep, and link**
+  CLAIM-1371 `complements` CLAIM-1550, both on challenge to an
+  arrangement needing authority held apart from it.
+- **TERM-206, contestable fluency.** Coordination kept together with the
+  capacity to contest and correct it. Only a lead points to it.
+  *Proposal:* **keep, and link** TERM-206 `complements` CLAIM-1563,
+  which states the failure it names the remedy for.
 
 ---
 
@@ -243,7 +249,9 @@ Every member was gone through. Proposals only; nothing has been changed.
 of CLAIM-1559 and of CLAIM-1549 in part; provenance openings for six
 claims; statements of about twenty neighbouring entries off the line
 (CLAIM-349, CLAIM-404, CLAIM-624, CLAIM-1443, CLAIM-416, QUESTION-041,
-QUESTION-278, QUESTION-441 and others); statuses of five cited works.
+QUESTION-278, QUESTION-441 and others); statuses of five cited works. Rechecked under ADR-tmprvith v3: the six members the first pass
+proposed to move or link were read again against the blurb (see
+"Recheck").
 
 **Gaps for the record.**
 
@@ -287,3 +295,14 @@ credited to that draft:
 - *Recourse without dependence:* which arrangements keep a challenge
   consequential without making the challenger depend on the authority
   challenged; near CLAIM-1550's recourse clause, asked by no QUESTION.
+
+**Recheck** (ADR-tmprvith v3, 2026-12-02).
+- Proposals before: 6 members, of which 2 were to drop or re-line
+  (CASE-431, ARG-062) and 4 to link (LEAD-291, with dropping as an
+  alternative; CLAIM-466; CLAIM-1371; TERM-206).
+- Proposals after: 6. Keep 1 (ARG-062); add a line 1 (gamed-evaluators
+  on CASE-431); link 4; drop 0; merge or retire 0; leave 0.
+- Drops that remain: none. The first pass judged CASE-431 and ARG-062 by
+  whether they fitted this summary's story; both are about knowing and
+  failing to correct.
+- Left with no line: none.
