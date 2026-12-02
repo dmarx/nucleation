@@ -1,7 +1,17 @@
 ---
-status: Proposed
+status: Active
 title: "A generated line view is the map of a line, an executive summary is written from it with a black-sheep section, and a line no longer needs a synthesis"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Adopted by the owner on 2026-12-02: "adopt the ADR and rewrite the
+    summaries from the views". Applied in the same pull request: EXEC's
+    `summarizes` is optional in luria.yaml, and the decisions it amends
+    (ADR-156, ADR-083, ADR-078, ADR-151) carry history notes pointing here.
+    The summaries are rewritten from their lines' views in the workshop
+    pull request.
 tags:
 - record
 - mechanism

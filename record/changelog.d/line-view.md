@@ -21,3 +21,10 @@
   70 of the line's 155 members turned out to tell other lines' stories.
   On transient-support, most unlinked members belonged and one did not
   ([CLAIM-671](record/claims.d/CLAIM-671.md)).
+
+### Changed
+
+- **ADR-tmprvith adopted** (the owner, 2026-12-02). EXEC's `summarizes`
+  is now optional. ADR-156, ADR-083, ADR-078 and ADR-151 carry history
+  notes saying where it amends them. The read-and-file and
+  synthesis-review skills no longer ask for a line account.

@@ -421,14 +421,15 @@ synthesis as well.
   - nothing added;
   - `defeated_if` is fidelity: a component misstated, an in-force
     component left out, or a link no component states.
-- **An exchange gets no synthesis of its own** (ADR-151). Its filing
-  ends by revising the syntheses of the lines it advanced, as new
-  versions, so that they take its progress into account: what it
-  established, revised, conceded or left open in each line. The map of
-  turns to codes stays in the curation entry, and nowhere else.
-
-  The account is Proposed. The owner sets it Current once its mapping is
-  reviewed.
+- **An exchange gets no synthesis of its own** (ADR-151). The map of
+  turns to codes stays in the curation entry, and nowhere else. A line
+  needs no synthesis (ADR-tmprvith), so the filing does not revise the
+  syntheses of the lines it advanced. Its new entries carry their lines,
+  and each line's generated view
+  (`python3 -I scratch/formal/line_view.py <line>`) shows them. Where the
+  exchange gives a reading of a line that its relations do not carry,
+  file it as a claim, or as a synthesis of that scope if it needs a home
+  of its own.
 - **Account for it.** The curation entry gets a section, "Syntheses
   audited": each synthesis, its classification, what was filed or why
   not, and the findings by check.
