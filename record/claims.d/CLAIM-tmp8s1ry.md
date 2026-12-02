@@ -31,6 +31,10 @@ rests_on:
 - CLAIM-761
 bears_on:
 - QUESTION-526
+complements:
+- CLAIM-1455
+- CLAIM-684
+- CLAIM-710
 summary: >-
   A14 §11 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), restated at A15 §VII: "Abstraction and enclosure

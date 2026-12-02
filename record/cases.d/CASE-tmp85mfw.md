@@ -18,6 +18,7 @@ line:
 illustrates:
 - CLAIM-tmp90cjn
 - CLAIM-tmpr75ah
+- CLAIM-1266
 summary: >-
   A's case, A5 §2 of the exchange "Philosophical Discourse on Care
   Transfer" (ChatGPT, 2026-12-02), the engineering counterpart of the

@@ -34,6 +34,9 @@ rests_on:
 - CLAIM-tmpxduwv
 uses:
 - TERM-tmpp0chc
+complements:
+- CLAIM-722
+- CLAIM-738
 summary: >-
   A14 §1 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), answering the owner's U8 ("relate our discussion

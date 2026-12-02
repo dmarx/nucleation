@@ -25,6 +25,9 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmpmerkp
+corroborates:
+- CLAIM-682
+- CLAIM-727
 summary: >-
   Roberts, Torn Apart (2022). The account the record expects to draw from
   the work, attributed at the owner's direction of 2026-12-02 ("Anticipate

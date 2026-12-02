@@ -27,6 +27,8 @@ line:
 - flourishing-and-meaning
 grounds:
 - THEORY-tmprnbjy
+complements:
+- CLAIM-1198
 summary: >-
   The non-fungibility of care, which the exchange "Philosophical Discourse
   on Care Transfer" drew from Brighouse and Swift's Family Values (A2 §4),

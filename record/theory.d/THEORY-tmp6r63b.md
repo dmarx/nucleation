@@ -22,6 +22,10 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmpvmt12
+corroborates:
+- CLAIM-722
+bears_on:
+- QUESTION-526
 summary: >-
   Perzanowski, The Right to Repair (2022). The account the record expects
   to draw from the work, attributed at the owner's direction of 2026-12-02

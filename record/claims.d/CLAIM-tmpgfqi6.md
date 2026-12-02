@@ -31,6 +31,8 @@ rests_on:
 - CLAIM-1405
 bears_on:
 - QUESTION-tmpt7u77
+uses:
+- TERM-123
 summary: >-
   A9 §5 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), reading [CLAIM-1405](CLAIM-1405.md)'s allocation of the cost of

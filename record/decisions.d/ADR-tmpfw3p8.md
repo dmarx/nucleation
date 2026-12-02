@@ -75,5 +75,11 @@ Reading the result, the owner said:
   on one; the brief `expected-readings` is v2.
 - A reading review can rank Deferred works by how much rests on their
   expected readings.
-- Held claims that an expected reading bears on are not re-grounded here:
-  that is a relation change on held entries, and waits on the owner.
+- Relations to held entries: at the owner's further direction the same
+  day ("go ahead and add any relations that are merited. don't remove
+  existing relations"), the expected readings now corroborate the held
+  claims they bear on (CLAIM-678, CLAIM-681, CLAIM-682, CLAIM-722,
+  CLAIM-727, CLAIM-739, CLAIM-743, CLAIM-1198), THEORY-1844 extends the
+  Braverman reading, and the exchange's new claims and cases complement or
+  illustrate the held entries their prose already named. No relation was
+  removed.

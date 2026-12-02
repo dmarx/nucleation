@@ -26,6 +26,9 @@ variant_of:
 bears_on:
 - QUESTION-526
 - QUESTION-480
+illustrates:
+- CLAIM-690
+- CLAIM-682
 summary: >-
   A14 §V of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "A particularly useful matched case", offered as a

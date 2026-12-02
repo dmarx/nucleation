@@ -33,6 +33,7 @@ rests_on:
 complements:
 - CLAIM-702
 - CLAIM-464
+- CLAIM-1266
 grounds:
 - CASE-tmpoek7v
 - CASE-tmp85mfw

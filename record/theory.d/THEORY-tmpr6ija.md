@@ -25,6 +25,8 @@ source:
 - LIT-tmpgpchu
 bears_on:
 - QUESTION-480
+corroborates:
+- CLAIM-739
 summary: >-
   Walker, Moral Understandings (2nd edn 2007; 1st edn 1998). The account the
   record expects to draw from the work, attributed at the owner's direction

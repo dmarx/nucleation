@@ -37,6 +37,7 @@ rests_on:
 - CLAIM-tmpgpcni
 complements:
 - CLAIM-739
+- CLAIM-1212
 summary: >-
   A9 §2 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), offered as a partial answer to [QUESTION-480](../questions.d/QUESTION-480.md),

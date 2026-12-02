@@ -30,6 +30,11 @@ line:
 - flourishing-and-meaning
 uses:
 - TERM-tmp98vx1
+complements:
+- CLAIM-603
+- CLAIM-673
+- CLAIM-677
+- CLAIM-1567
 summary: >-
   A12 §VIII of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), on the owner's U7, in bold: "A relationship can

@@ -21,6 +21,9 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmpwwk11
+corroborates:
+- CLAIM-tmpekjpm
+- CLAIM-tmp6kbdt
 summary: >-
   Hills, Moral Testimony and Moral Epistemology (2009). The account the
   record expects to draw from the work, attributed at the owner's

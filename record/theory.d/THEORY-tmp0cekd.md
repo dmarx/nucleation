@@ -27,6 +27,7 @@ source:
 - LIT-tmpl6ptp
 corroborates:
 - CLAIM-1212
+- CLAIM-743
 bears_on:
 - QUESTION-538
 summary: >-

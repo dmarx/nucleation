@@ -22,6 +22,8 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmppp4kw
+corroborates:
+- CLAIM-678
 summary: >-
   Braverman, Labor and Monopoly Capital (1974). The account the record
   expects to draw from the work, attributed at the owner's direction of

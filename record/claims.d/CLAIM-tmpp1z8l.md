@@ -34,6 +34,8 @@ rests_on:
 - CLAIM-tmpxduwv
 bears_on:
 - QUESTION-037
+complements:
+- CLAIM-182
 summary: >-
   The connection is the owner's, at U6 of the exchange "Philosophical
   Discourse on Care Transfer" (ChatGPT, 2026-12-02), and the phrase

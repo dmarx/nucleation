@@ -24,6 +24,8 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmp5gma1
+corroborates:
+- CLAIM-681
 summary: >-
   Gorz, Farewell to the Working Class (1980). The account the record
   expects to draw from the work, attributed at the owner's direction of

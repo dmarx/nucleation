@@ -37,6 +37,8 @@ uses:
 - TERM-tmpp0chc
 grounds:
 - THEORY-tmp1ofkp
+complements:
+- CLAIM-060
 summary: >-
   A12 §§5-6 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), on the owner's U7: Marx's objectification and

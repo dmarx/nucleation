@@ -33,6 +33,8 @@ rests_on:
 - CLAIM-445
 uses:
 - TERM-tmp038mh
+complements:
+- CLAIM-1567
 summary: >-
   A12 §4 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "The inverse: making oneself indispensable by

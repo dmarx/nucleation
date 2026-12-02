@@ -33,6 +33,8 @@ uses:
 - TERM-124
 grounds:
 - THEORY-tmpwjmej
+complements:
+- CLAIM-739
 summary: >-
   A7 §II of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), extending a distinction A4 drew (l.321-327) into

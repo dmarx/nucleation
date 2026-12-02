@@ -19,6 +19,8 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmpgwmhe
+corroborates:
+- CLAIM-1198
 summary: >-
   Houston, Jackson, Rosner, Ahmed, Young and Kang, "Values in Repair"
   (2016). The account the record expects to draw from the work, attributed

@@ -33,6 +33,8 @@ grounds:
 bears_on:
 - QUESTION-476
 - QUESTION-tmp6ki2l
+complements:
+- CLAIM-712
 summary: >-
   A7 §XIII of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02) applies the problem of many hands to the

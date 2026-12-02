@@ -21,6 +21,8 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmptwmty
+corroborates:
+- CLAIM-681
 summary: >-
   Weeks, The Problem with Work (2011). The account the record expects to
   draw from the work, attributed at the owner's direction of 2026-12-02

@@ -21,6 +21,8 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmpt8p7e
+corroborates:
+- CLAIM-1198
 summary: >-
   Jackson, Rethinking Repair (2014). The account the record expects to draw
   from the work, attributed at the owner's direction of 2026-12-02
