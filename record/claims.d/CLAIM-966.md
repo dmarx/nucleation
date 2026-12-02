@@ -13,13 +13,20 @@ statement: >-
   loss; the update that hides a fact sits mainly in the routing into the
   memory, not at the read-out; and only gradient ascent, which damages the
   whole model, leaves forgetting that looks like loss
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant from the run of LEAD-043
     (CASE-371), as a delegated worker.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
+    CLAIM-697, as proposed in the black-sheep section of the
+    realizability executive summary, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -48,6 +55,8 @@ grounds:
 bears_on:
 - QUESTION-275
 - QUESTION-010
+complements:
+- CLAIM-697
 summary: >-
   What the toy-scale run of [CASE-371](../cases.d/CASE-371.md) finds, stated so that it can fail. In a
   two-layer numpy transformer (4 seeds, a matched twin for each), 87 to
@@ -63,6 +72,7 @@ summary: >-
   templates that do not generalize. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-697 — not in force; named in the line-hygiene pilot's history note as a relation target -->
 <!-- inactive-ok-file: CASE-371 CASE-274 CLAIM-697 — new or Proposed; the run this rests on, the design it reduces, and the claim whose realization cost it uses -->
 
 # CLAIM-966: Fine-tuned forgetting is mostly readdressing

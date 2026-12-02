@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpv3s18
 title: 'Join learned excision to self-certification: let the institution that learns to stop inquiring choose whether to excise or to revise a demand the specification does not name, and score each run against the original specification, its own and the true demands'
-version: 1
+version: 2
 stage: specified
 method:
 - formal
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): advances
+    QUESTION-523, as proposed in the black-sheep section of the
+    readiness executive summary, rechecked and checked against ADR-085.
+    No other change.
 tags:
 - society-and-governance
 - operations-research
@@ -22,6 +30,7 @@ advances:
 - CLAIM-662
 - CLAIM-1120
 - CLAIM-997
+- QUESTION-523
 summary: >-
   From the manuscript governance-of-becoming, Article 6's G6.1 (§6.10; the
   audit of what was left out, 2026-11-25, B12). [CASE-397](../cases.d/CASE-397.md), [LEAD-226](LEAD-226.md)'s third

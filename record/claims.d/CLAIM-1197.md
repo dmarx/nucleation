@@ -14,7 +14,7 @@ statement: >-
   the best value is attained. That learning changes which tasks the learner
   will meet is not among the conditions that fail, since a declared
   dependence makes what has been learned part of the state
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   what has been learned to a decision process over the learner's histories;
   not a showing that some declared valuation is the wrong one, which the
   claim does not deny.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    learning-and-inquiry as well, as proposed in the black-sheep section
+    of the realizability executive summary, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - learning-theory
 - epistemology
@@ -31,6 +39,7 @@ line:
 - learned-structure
 - realizability
 - formal-apparatus
+- learning-and-inquiry
 complements:
 - CLAIM-754
 - CLAIM-756

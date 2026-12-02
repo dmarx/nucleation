@@ -4,10 +4,18 @@ status: Open
 formerly:
 - LEAD-tmpnvrld
 title: 'Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions'
-version: 1
+version: 2
 stage: idea
 method:
 - formal
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the readiness executive summary, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - society-and-governance
 - law
@@ -16,6 +24,7 @@ date: '2026-11-24'
 line:
 - rightful-power
 - readiness
+- governing-possibility
 advances:
 - CLAIM-1255
 - CLAIM-1220

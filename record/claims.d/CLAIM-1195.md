@@ -11,13 +11,21 @@ statement: >-
   held ready and restored funding always restores a nucleus; a threshold
   below which a funded nucleus is still lost appears only when building
   capability needs capability already present
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
   An error in the averaging bound or in the equilibria of the sigmoidal
   model; or a recomputation in which a nucleus cut below the lower
   equilibrium recovers when its funding is restored.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
+    CLAIM-921, as proposed in the black-sheep section of the readiness
+    executive summary, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - complex-systems
 - operations-research
@@ -31,6 +39,8 @@ rests_on:
 - CLAIM-1148
 - CLAIM-605
 - CLAIM-463
+complements:
+- CLAIM-921
 summary: >-
   A gap in A54 §4 of the exchange "Explain First Contact RL" (ChatGPT,
   2026-11-23), filled. A54 models maintained nuclei as ċ = αu − δc under a

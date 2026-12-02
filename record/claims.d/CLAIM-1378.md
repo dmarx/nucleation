@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp887rf
 title: 'A collective can want a transition and lack the readiness for it'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -14,6 +14,14 @@ defeated_if: >-
   infrastructure they hold before it, once grievance and opportunity are
   controlled for; or that such infrastructure only expresses a collective
   will that existed before it, so that nothing is constructed.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
+    CLAIM-577, as proposed in the black-sheep section of the readiness
+    executive summary, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - society-and-governance
 - social-science
@@ -32,6 +40,8 @@ statement: >-
   such as a strike fund supplies it, so a movement constructs a collective
   agent rather than expressing one, and small gains in coordination can
   make an inaccessible transition feasible at a threshold
+complements:
+- CLAIM-577
 summary: >-
   A5 §2 of the exchange "Alignment consequences brainstorm" (ChatGPT,
   2026-11-26), "Social movements, strikes and revolutions", at the owner's

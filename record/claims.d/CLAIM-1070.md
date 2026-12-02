@@ -13,7 +13,7 @@ statement: >-
   control over those relations, including their persistence and coupling,
   and an appropriate architecture preserves the capacity to reshape that
   spectrum without losing the conditions for viable organization
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -22,6 +22,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §1 and
     §15 state it: the spectrum and the capacity to transform it as objects
     of governance. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An organization that meets every declared demand across timescales
@@ -39,6 +46,7 @@ date: '2026-11-23'
 line:
 - will-organization
 - realizability
+- governing-possibility
 rests_on:
 - CLAIM-1066
 - CLAIM-099

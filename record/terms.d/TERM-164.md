@@ -10,7 +10,15 @@ statement: >-
   pathways to alternatives those demands need while current operation stays
   successful, and whose loss the benefits of consolidation do not justify;
   its opposite is productive specialization
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - operations-research
@@ -18,6 +26,7 @@ date: '2026-11-23'
 line:
 - readiness
 - realizability
+- governing-possibility
 summary: 'A48 §11 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23),
   the manuscript governance-of-possibility, carrying overconsolidation ([CLAIM-758](../claims.d/CLAIM-758.md))
   to industrial ecosystems. Proposed: the standard by which consolidation''s benefits
