@@ -235,3 +235,37 @@ it on one cluster. No status change.
 <!-- inactive-ok-file: CLAIM-1451 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A25 §1 calls the governed record "a concrete realization of Nucleation's account of stored work" in this claim: a rejected hypothesis whose standing changes in the record makes "dependent uses become reviewable", so "some of that significance becomes recoverable at lower cost", which A names "stored consequentiality". As an instance of this claim's thesis it shows the first half only, as [ARG-240](../arguments.d/ARG-240.md) found for another of A's instances: the record lowers the cost of finding what a rejection affects, and names no per-task budget within which the finding was infeasible before. A case where an inquiry could not have traced a retraction's dependants within a fixed budget without the record would be the instance this claim needs; [CASE-086](../cases.d/CASE-086.md) (the retracted finding and its descendants) is the nearest held case. The claim A25 does add is about the rules, not stored work ([CLAIM-1451](CLAIM-1451.md)). An analogy; no edge. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A21 §2–3
+
+A21 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30),
+answering the owner's U10 on why Luria is worth operationalizing, applies
+this claim to the record. It cites the claim as Active and gives its 12/3/5
+example correctly. Two applications are new.
+
+- **Agent sessions (A21 §2).** Understanding a norm of inquiry "does not
+  establish a maintained capacity to satisfy them over thousands of
+  entries, hundreds of sessions and changing contexts. Without an
+  apparatus, every reasoning session must reconstruct some portion of that
+  governance for itself. Luria moves part of this work from transient
+  reasoning into persistent organizational structure."
+- **Finding what a correction must touch (A21 §3).** "A researcher might
+  have enough resources to reconsider five identified downstream claims,
+  but not enough resources to reread the entire corpus to discover which
+  five claims matter." "It externalizes not just memory, but part of the
+  work of reasoning about memory."
+
+The second comes closer than A25's "stored consequentiality" (the note of
+2026-11-26) to the instance this claim needs. It names a per-task budget,
+enough to reconsider five claims and too little to find them, rather than
+only a lower cost. It is still a construction, not a case. No inquiry is
+recorded whose budget was set and which failed without the record. CASE-086
+remains the nearest held case. The first application states a premise A
+does not supply, that rebuilding governance per session costs more than
+keeping the record. This claim's guards (CLAIM-443, and the retrieval and
+verification costs in its conditions) say that premise needs showing.
+Filed from the same exchange, CLAIM-tmp3vjy0 (operationalizing a distinction
+frees its use from recalling why), CLAIM-tmpun9gw (a grammar amendment can
+move the inquiry frontier) and CLAIM-tmp0w4g2 (an organization can learn
+while its model stays fixed) rest on this claim. The quotations are A's.
+The note is the assistant's (Claude, in this session). No status change.
