@@ -48,7 +48,7 @@ stewardship, with about 45 entries. v7 places them. It adds Chapter 7a,
 numbered so that nothing else moves until the owner rules (§7, question
 2), and pointers in Chapters 1, 3, 5, 6, 7, 9 to 13, 15 and 16. Two
 claims of the assistant's and three edges were filed in this outline's
-pull request (#V7) where the placing found gaps (§6b, v7). Every code
+pull request (#931) where the placing found gaps (§6b, v7). Every code
 cited was opened in the tree at commit 5aef88d0e (staging after #930).
 
 **For the owner to workshop before drafting** (ADR-tmp5zynh;
@@ -67,7 +67,7 @@ write-manuscript step 2a). No prose is drafted until the owner's go.
 - **#928**, **#929**: filed or registered on 2026-12-02 in that pull
   request, under a temporary code (v5).
 - **#930**: filed from the exchange "Philosophical Discourse on Care
-  Transfer" in that pull request (v7). **#V7**: filed in this outline's
+  Transfer" in that pull request (v7). **#931**: filed in this outline's
   pull request.
 - **expected reading**: a THEORY filed from prior knowledge of a work the
   record has not read, Proposed; under ADR-tmpfw3p8 [P] what rests on it
@@ -637,7 +637,7 @@ act.
      shrinks: CLAIM-754's body.
    - What persists without its grounds (v7): a constraint kept after its
      reasons are lost can be wrongly dropped or wrongly kept,
-     CLAIM-tmpltweh [P, Claude; #V7], the descriptive root of Chapter 7a
+     CLAIM-tmpltweh [P, Claude; #931], the descriptive root of Chapter 7a
      and of Chapter 13 step 3.
 6. **Composition, time scales and levels** (expanded).
    - Levels have a temporal facet: CLAIM-331 [A, **owner**].
@@ -1207,7 +1207,7 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
    failure it explains is the owner's U2], on CLAIM-518. By changing the
    world, the acting agent becomes the holder of evidence that others can
    no longer get. The consequence runs in both directions: CLAIM-tmpltweh
-   [P, Claude; #V7], on CLAIM-tmp90cjn and CLAIM-1284. A maintainer who
+   [P, Claude; #931], on CLAIM-tmp90cjn and CLAIM-1284. A maintainer who
    has the constraint's realization and not its validity drops a warranted
    constraint or keeps an unwarranted one, and which error they make
    depends on their default.
@@ -1248,7 +1248,7 @@ and Chapter 7's answerability. Chapter 13 prices what it asks, and Chapter
 7. **Objections.**
    - **"It reduces to familiar duties"**: CLAIM-tmpzsow8 [P, counter; A's
      objection to itself]. A's reply concedes that the duty is not
-     irreducible. The text's reply is CLAIM-tmpqxwkj [P, Claude; #V7], on
+     irreducible. The text's reply is CLAIM-tmpqxwkj [P, Claude; #931], on
      CLAIM-tmppwlf2 and CLAIM-tmpxduwv. The reduction holds for the duty's
      ground and fails for its content. The familiar duties are stated by
      the effects of one's own conduct. What stewardship asks is fixed by
@@ -2002,7 +2002,7 @@ case; the memory route comes first (ruled in v6).
    - A successful intervention conceals the evidence of its own
      necessity: CLAIM-tmp90cjn [P, ChatGPT (CT); #930], on CLAIM-518. So
      lost grounds let a constraint be wrongly dropped or wrongly kept:
-     CLAIM-tmpltweh [P, Claude; #V7], on CLAIM-tmp90cjn and CLAIM-1284.
+     CLAIM-tmpltweh [P, Claude; #931], on CLAIM-tmp90cjn and CLAIM-1284.
      This is the cost that step 4's economics prices (v7).
 4. **The economics of retained work** (new; the gap A62-A64 found, filled
    with held entries).
@@ -2551,7 +2551,7 @@ its script (`delta_history.py`, in CLAIM-1451's note).
      on LEAD-tmpoobn7.
    - "keeping grounds for successors is only diligence": CLAIM-tmpzsow8
      [P, counter; #930], answered in Chapter 7a step 7 by CLAIM-tmpqxwkj
-     [P, Claude; #V7] (v7).
+     [P, Claude; #931] (v7).
 4. **What would defeat the thesis**, from CLAIM-tmpw406m's `defeated_if`,
    with an ablation generated from `rests_on`: which conclusion survives
    the loss of which premise (A73 §12's device, computed, not drawn).
@@ -3415,7 +3415,7 @@ correctability, to be filed only if the draft leans on the split (W14).
 
 ### 6b, v7. Filed while placing #930
 
-The placing found two gaps and three missing edges. Each is filed in #V7
+The placing found two gaps and three missing edges. Each is filed in #931
 under the dialectic regime, and each is Proposed:
 
 | | Entry | What | Where |
@@ -3682,7 +3682,7 @@ justice-first route as its close.
     so that nothing moves (§7, question 2, lean: its own chapter).
   - Pointers to #930's entries added in Chapters 1, 3, 5, 6, 7, 9 to 13,
     15 and 16.
-  - Filed in #V7: CLAIM-tmpltweh and CLAIM-tmpqxwkj, and three edges
+  - Filed in #931: CLAIM-tmpltweh and CLAIM-tmpqxwkj, and three edges
     (§6b, v7).
   - §5 marks the expected readings. §6c adds W29 (R15) and W30 (expected
     readings for #929's works).
