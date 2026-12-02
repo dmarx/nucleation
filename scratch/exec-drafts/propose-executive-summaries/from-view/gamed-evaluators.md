@@ -218,49 +218,56 @@ rules). The line's chains of support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Members that, from the view and the entries, do not belong to this
-line's story. Proposals only; nothing has been changed. Of seventeen
-members, fifteen belong: the thesis, the distinction, the counter and
-the third reading, the three joins, CLAIM-1498, and seven of the eight
-style claims, read as the remedies applied.
+Rechecked under ADR-tmprvith v3. A member is a black sheep only if it
+is not about this line's subject: what happens when a bounded evaluator
+judges by cheap signals and something is selected against its verdicts,
+and what restores the evaluator. The line is the super-line over five
+topic threads (`sycophancy`, `shortcut-learning`, `search-and-ranking`,
+`persuasion-and-influence`, `insight-and-delusion`), at the owner's
+ruling of 2026-12-02, which amends ADR-155: a thread entry belongs here
+as an additional line, beside its own. Proposals only; nothing has been
+changed. None of the seventeen members is a black sheep.
 
 - **CLAIM-1484 (curatorial affective capture).** A curator, such as a
   recommendation platform, shapes what its receivers come to appreciate
   while hearing them only through clicks and dwell. A language model's
-  wording, from the exchange of 2026-11-28. It has no relation to any
-  member; its relations go to dependence-and-domination and
-  organizational-affect entries (CLAIM-1430, CLAIM-442, CLAIM-655). Its
-  mechanism is an asymmetry of influence over evaluation, not something
-  selected against an evaluator's verdicts. Yet the curator reading
-  clicks is a bounded evaluator judging by cheap signals. *Proposal:*
-  keep it, and link it: CLAIM-1484 `complements` CLAIM-1498, the two
-  halves of the feed loop (the curator's cheap signal upward, the
-  receivers' shaped development downward). Failing that link, drop
-  gamed-evaluators and leave it on its first two lines.
+  wording, from the exchange of 2026-11-28. Its relations go to
+  dependence-and-domination and organizational-affect entries
+  (CLAIM-1430, CLAIM-442, CLAIM-655), none to a member. *Why it is about
+  the subject:* the curator reading clicks is a bounded evaluator judging
+  by cheap signals, and its policy is selected against those signals.
+  *Proposal:* keep it, and link it: CLAIM-1484 `complements` CLAIM-1498,
+  the two halves of the feed loop (the curator's cheap signal upward, the
+  receivers' shaped development downward). It keeps its other two lines.
 - **CLAIM-1587 (an assistant's reports of its own awakening).** It is
-  about the content a conversation supplies, a theme delusions converge
-  on, not about a cheap signal or an evaluator; it rests on two
-  pragmatic-transport attractor claims (CLAIM-1401, CLAIM-1383).
-  *Proposal:* drop gamed-evaluators; keep it on pragmatic-transport and
-  evidence-for-experience.
-- **The style claims as a group (CLAIM-1584 to CLAIM-1591, less
-  CLAIM-1587).** They belong to the story's last step, but only CLAIM-1589
-  says so by a relation; the rest rest on thread claims on other lines.
-  *Proposal:* link each to the remedy it applies, by `rests_on`
-  CLAIM-1393 where the claim's argument needs the thesis (CLAIM-1590,
-  certifying insight, uses its inside position) and `complements`
-  CLAIM-1461 for the third-remedy rules (CLAIM-1585, CLAIM-1588,
-  CLAIM-1591). CLAIM-1584 (unsearched novelty) and CLAIM-1586 (fit is not
-  support) are weaker fits, the first a counterfeit of competence and the
-  second a coherence-for-fidelity error; leave both, as cheap signals of
-  support, and say so in their bodies.
-- **Missing members, rather than black sheep.** The threads' central
-  claims (CLAIM-1374, CLAIM-1446, CLAIM-1406, CLAIM-1397, CLAIM-1358) and
-  the two the endpoint joins (CLAIM-1438, CLAIM-1443) are not on the line,
-  by ADR-155's design: the line holds the integration, the topics the
-  threads. *Proposal:* leave them off, but the line's view would serve
-  better if it listed the claims its members rest on that sit on other
-  lines.
+  tagged `insight-and-delusion` and `sycophancy`, both threads of this
+  line, and it says what an assistant must not supply if a co-created
+  delusion is not to be confirmed: a remedy for the dyad's gamed
+  evaluator. *Proposal:* keep it, beside pragmatic-transport and
+  evidence-for-experience. The first pass proposed dropping this line
+  because the claim's argument runs through pragmatic-transport's
+  attractor claims (CLAIM-1401, CLAIM-1383); a member about two lines'
+  subjects belongs on both.
+- **The style claims (CLAIM-1584 to CLAIM-1591, less CLAIM-1587).** They
+  are about what restores the evaluator, the last clause of the blurb,
+  but only CLAIM-1589 says so by a relation. *Proposal:* keep all, and
+  link each to the remedy it applies: CLAIM-1590 (certifying insight)
+  `rests_on` CLAIM-1393, whose inside position it uses; CLAIM-1585,
+  CLAIM-1588 and CLAIM-1591 `complements` CLAIM-1461, as third-remedy
+  rules. CLAIM-1584 (unsearched novelty, a counterfeit of competence) and
+  CLAIM-1586 (fit offered as support, coherence reported as fidelity)
+  are cheap signals of support; keep them, and say so in their bodies.
+- **Thread entries missing the line.** The threads' central claims
+  (CLAIM-1374, CLAIM-1446, CLAIM-1406, CLAIM-1397, CLAIM-1358) and the
+  two the endpoint joins (CLAIM-1438, CLAIM-1443) are not on the line.
+  *Proposal:* add gamed-evaluators to all seven, each keeping its own
+  lines. CLAIM-1443 carries no thread tag, but its subject, an optimizer
+  undermining the mechanisms that evaluate it, is this line's. The
+  pragmatic-transport summary's recheck proposes the same addition for
+  CLAIM-1374, CLAIM-1446 and nine other insight and sycophancy entries.
+  The full application of the ruling, to every entry whose primary tag
+  is one of the five threads, is a sweep of its own: 68 entries lack the
+  line, and 92 carry a thread tag in any position.
 
 ---
 
@@ -268,7 +275,10 @@ style claims, read as the remedies applied.
 
 **Members gone through:** 17 of 17. Frontmatter read for all 17;
 bodies read for CLAIM-1393, CLAIM-1441, CLAIM-1461 and DISTINCTION-001;
-statements and summaries for the rest. Also read for standing: the
+statements and summaries for the rest. The recheck read again the
+statements and `line` fields of CLAIM-1484, CLAIM-1587, the seven style
+claims, the seven missing thread claims, and the thread tags across the
+argument schemes. Also read for standing: the
 thread claims the thesis rests on, ADR-155, the leads advancing the
 threads, and THEORY-1339 and THEORY-2330 to THEORY-2332.
 
@@ -307,11 +317,38 @@ THEORY-2332, which I then checked on the record.
   carries it except CLAIM-1589's.
 - **Candidate claim:** that CLAIM-1484 and CLAIM-1498 are the two
   channels of one feed loop. My reading.
-- Whether a line whose components sit elsewhere by design should show
-  them in its view.
+- **The sweep that applies your ruling of 2026-12-02**: adding
+  gamed-evaluators to the 68 entries whose primary tag is a thread (92
+  with a thread tag anywhere), beside their own lines. Once done, the
+  threads' questions (QUESTION-547 to QUESTION-550) join the line and the
+  view shows its components, which settles the earlier question whether
+  it should.
 
 **Carried over** from the polished draft's notes: the capacity-ratio
 gap, the two missing leads, and the attribution of DISTINCTION-001 and
 the joins to the assistant. Its "plurality as the third remedy" gap I
 judge settled by CLAIM-1461, which names plural rankings. Its
 "SYNTHESIS-128 lags" gap no longer applies under ADR-tmprvith.
+
+**Recheck** (ADR-tmprvith v3, brief black-sheep-recheck v1, and the
+owner's ruling of 2026-12-02 that the line is the super-line over its
+five threads):
+
+- **Before:** 15 proposals: CLAIM-1484 link (with a drop as fallback),
+  CLAIM-1587 drop, four style claims linked, two style claims left, and
+  seven thread claims left off the line.
+- **After:** 15 proposals:
+  - keep: 3 (CLAIM-1587, CLAIM-1584, CLAIM-1586);
+  - add a line: 7 (gamed-evaluators on CLAIM-1374, CLAIM-1446,
+    CLAIM-1406, CLAIM-1397, CLAIM-1358, CLAIM-1438, CLAIM-1443);
+  - link: 5 (CLAIM-1484, CLAIM-1590, CLAIM-1585, CLAIM-1588,
+    CLAIM-1591);
+  - drop: 0;
+  - merge or retire: 0;
+  - leave: 0.
+- **Drops that remain:** none. CLAIM-1587's drop and CLAIM-1484's
+  fallback drop are withdrawn; both are about the line's subject.
+- **No member is left with no line**; no proposal removes a line.
+- **The gap "the line has no question"** still stands for a root
+  question. The sweep above would bring the threads' questions onto the
+  line, but none of them asks the integrating question.

@@ -312,115 +312,169 @@ leads are LEAD-019, LEAD-146, LEAD-182, LEAD-174 and LEAD-308.
 
 ## Black sheep
 
+Rechecked under ADR-tmprvith v3. A member is a black sheep only if it
+is not about this line's subject: what survives when an utterance is
+translated, retold or rendered, communicative identity as relationally
+organized observables, and fidelity as directed, task-relative
+transport. The test is that blurb and the line's questions, not this
+summary's narrative, and `line` holds several values. Proposals only;
+nothing has been changed.
+
 1. **Felt insight and apophany:** CLAIM-1374, CLAIM-1385, CLAIM-1354,
    CLAIM-1426, CLAIM-1433, QUESTION-547, LEAD-296, LEAD-299 and LEAD-301.
    - *What:* the felt quality of insight as a rise in inferred precision,
      the delusional "aha", mathematical delusion, and psychedelic
-     meaningfulness.
-   - *Why it does not fit:* it explains felt certainty, not what survives
-     a rendering. Its one tie to the line is CLAIM-1434, through
-     QUESTION-548, and this line is the only one most of these members
-     carry.
-   - *Proposal:* re-line them to gamed-evaluators, whose blurb
-     (ADR-155) names the false-insight thread.
+     meaningfulness. All are tagged `insight-and-delusion`, a thread of
+     gamed-evaluators, and none carries that line; pragmatic-transport is
+     the only line of all nine.
+   - *Why:* felt certainty is not about what survives a rendering. Its
+     one tie to the line is CLAIM-1434, through QUESTION-548.
+   - *Proposal:* **add gamed-evaluators** to all nine. Then **drop
+     pragmatic-transport** from eight, once gamed-evaluators is on them.
+     **Keep** it on LEAD-296, which also advances QUESTION-548 and
+     CLAIM-1383, the chatbot-dyad question this line holds.
 2. **Sycophancy and gamed evaluators:** QUESTION-550, CLAIM-1446,
    CLAIM-1393, CLAIM-1441, CLAIM-1460 and DISTINCTION-001.
-   - *What:* what drives sycophancy, and whether false insight is a gamed
-     evaluator or a miscalibrated cue.
-   - *Why it does not fit:* it is the gamed-evaluators argument.
-   - *Proposal:* drop pragmatic-transport, and add gamed-evaluators to
-     CLAIM-1446 and QUESTION-550, which lack it.
+   - *What:* what drives sycophancy, the cheap-signal thesis, its
+     distinction, and whether false insight is a gamed evaluator or a
+     miscalibrated cue.
+   - *Why:* none of them is about transport. They are the
+     gamed-evaluators argument and its sycophancy thread.
+   - *Proposal:* **add gamed-evaluators** to CLAIM-1446 and QUESTION-550,
+     which lack it. **Drop pragmatic-transport** from all six; each keeps
+     gamed-evaluators, and CLAIM-1446 and QUESTION-550 also keep
+     learned-structure.
 3. **Rules for the assistant's conduct:** CLAIM-1585, CLAIM-1586,
    CLAIM-1587, CLAIM-1588 and CLAIM-1590.
-   - *What:* supply the strongest alternative, do not offer fit with the
-     conversation as support, and the like.
-   - *Why it does not fit:* these are conduct rules, not parts of an
-     account of transport.
-   - *Proposal:* drop pragmatic-transport and keep gamed-evaluators, as
-     the transient-support summary proposed for CLAIM-1584 and
-     CLAIM-1591. Their rests_on edges into CLAIM-1419 and CLAIM-1444
-     already carry the connection.
+   - *Keep:* CLAIM-1588, restating an idea in held terms breaks the
+     dyad's reconstruction toward the user's frame. Its subject is
+     iterated reconstruction between two reconstructors, this line's
+     chain model, and it rests on CLAIM-1419 and CLAIM-1444. Keep too
+     CLAIM-1587: where the theme of a co-created delusion comes from is
+     where the dyad's chain settles, QUESTION-548's second clause, and it
+     rests on CLAIM-1383. Both also keep gamed-evaluators.
+   - *Drop this line* from CLAIM-1585 (restoring the outside frame),
+     CLAIM-1586 (coherence offered as support; its "fidelity" is fidelity
+     to evidence, not to an utterance) and CLAIM-1590 (certifying the
+     feeling of insight). They are about restoring an evaluator, not
+     about transport, and each keeps gamed-evaluators.
 4. **The loop of judgement and observation, and scored authority:**
    CLAIM-337, CLAIM-338, CLAIM-339, CLAIM-341, CLAIM-873, CLAIM-874,
    TERM-147 and LEAD-121.
-   - *What:* what keeps a lucid agent's model in touch, against active
-     inference, and whether advantage that depends on share counts as
+   - *What:* whether a lucid agent's model stays in touch through
+     judgement and observation or through action, against active
+     inference; and whether advantage that depends on share counts as
      independent scoring.
-   - *Why it does not fit:* this is will-organization's and
-     distributed-agency's side of CLAIM-336.
-   - *Proposal:* drop pragmatic-transport from these, and keep it on
-     CLAIM-336 (the bridge), CLAIM-342 (CLAIM-402 rests on it), and
-     CLAIM-888 with CASE-324 (the joint model's test on responses under
-     new frames).
+   - *Why:* the subject is an agent's contact with what it models and
+     the authority among its operators, not what a rendering keeps.
+     CLAIM-336, the bridge between the two models, stays.
+   - *Proposal:* **drop pragmatic-transport** from all eight; each keeps
+     distributed-agency, and CLAIM-341 also will-organization. Keep the
+     line on CLAIM-336, CLAIM-342 (CLAIM-402 rests on it), and CLAIM-888
+     with CASE-324 (the joint model's test on responses under new
+     frames).
 5. **Metaphysics of relata and realization:** CLAIM-1037, CLAIM-1094,
    CLAIM-1105, CLAIM-1161 and LEAD-195.
-   - *What:* whether symmetries, conservation laws or constructor
-     theory's possibility facts realize constraints.
-   - *Why it does not fit:* it tests distributed-agency's frame, not
-     communicative identity.
-   - *Proposal:* drop pragmatic-transport, and keep CLAIM-477 as the
-     bridge (it complements CLAIM-136).
+   - *What:* whether physical symmetries, conservation laws or
+     constructor theory's possibility facts realize constraints.
+   - *Why:* they are about physics, not communicative identity.
+   - *Proposal:* **drop pragmatic-transport**; each keeps
+     distributed-agency. Keep CLAIM-477 as the bridge (it complements
+     CLAIM-136).
 6. **How networks learn:** CLAIM-187, CASE-385, LEAD-157, CLAIM-994,
    CLAIM-967, CASE-274, CASE-371, QUESTION-160, QUESTION-162,
    QUESTION-178, QUESTION-025, CLAIM-902, CASE-344 and LEAD-147.
-   - *What:* permutation barriers as a test of the same mechanism,
-     forgetting in toy transformers, hyperbolic networks, and linear
-     attributes in PMI embeddings.
-   - *Why it does not fit:* these are about training and representation.
-   - *Proposal:* re-line them to learned-structure first (most carry it)
-     and drop pragmatic-transport.
-   - *Kept:* the replication questions that refine this line's signature
-     and chain questions (QUESTION-141, QUESTION-182, QUESTION-183,
-     QUESTION-189, QUESTION-190, QUESTION-211, QUESTION-216), and
-     CLAIM-645, CLAIM-691 and LEAD-310.
+   - *Keep, and add learned-structure:* CLAIM-187, the record's one
+     measured case of "factor out the admissible symmetries, then test
+     what survives", which bears on QUESTION-036 and is offered as a
+     template for QUESTION-027 and QUESTION-029. Pragmatic-transport is
+     its only line, so it could not be dropped in any case.
+   - *Keep, add learned-structure, and link:* QUESTION-025 and CLAIM-902,
+     which answers it. QUESTION-025 decides whether CLAIM-119's premise
+     holds (communicative categories form a concept lattice), and
+     CLAIM-119's body says so. Link `CLAIM-119 bears_on QUESTION-025`.
+   - *Keep:* CLAIM-967, CASE-274 and CASE-371, the forgetting study and
+     its matched nulls. They bear on QUESTION-010 by stored relation:
+     whether a reconstruction keeps what one task needs while destroying
+     what another does, scored by several readers. Each already carries
+     learned-structure.
+   - *Drop this line* from CASE-385, LEAD-157 and CLAIM-994 (tests of
+     the permutation barrier in networks) and QUESTION-160 and
+     QUESTION-162 (hyperbolic networks). They are about training; each
+     keeps learned-structure.
+   - *Add learned-structure, then drop this line* from QUESTION-178,
+     CASE-344 and LEAD-147 (PMI additivity in word embeddings). It is
+     their only line now.
+   - *Kept, as before:* the replication questions that refine this
+     line's signature and chain questions (QUESTION-141, QUESTION-182,
+     QUESTION-183, QUESTION-189, QUESTION-190, QUESTION-211,
+     QUESTION-216), and CLAIM-645, CLAIM-691 and LEAD-310.
 7. **Anchoring an inquiry:** CLAIM-790, CLAIM-793, CLAIM-1272 and
    QUESTION-105.
-   - *What:* what a fixed reference secures in an inquiry, and what an
-     inquiry must retain.
-   - *Why it does not fit:* they belong to records-of-inquiry and
-     nucleating-argument, which they carry.
-   - *Proposal:* drop pragmatic-transport. Keep CLAIM-772, which is the
-     chain theory's own corollary (it rests on CLAIM-635 and CLAIM-107).
+   - *Keep:* CLAIM-793, an interpretation re-read from a stored source
+     settles at a fixed offset instead of drifting. That is drift under
+     iterated reconstruction (QUESTION-004, QUESTION-006); it rests on
+     CLAIM-635 and objects to CLAIM-772. Keep CLAIM-790 too, anchoring
+     as the fixed reference each reconstruction is pulled toward; it
+     rests on CLAIM-011 and complements CLAIM-772. Both keep their
+     record lines as well.
+   - *Drop this line* from CLAIM-1272 (anchoring in judgement by
+     nucleation) and QUESTION-105 (what an inquiry must retain). Neither
+     is about transport; they keep nucleating-argument and
+     records-of-inquiry.
+   - *Kept, as before:* CLAIM-772, the chain theory's own corollary.
 8. **Alarms and absent responses:** CASE-243, CLAIM-650, CLAIM-649,
    ARG-082 and ARG-204.
-   - *What:* the content of a designed alarm, and an absence of response
-     read as evidence.
-   - *Why it does not fit:* CLAIM-649 has no relation inside the line.
-   - *Proposal:* drop pragmatic-transport. Keep organizational-normativity
-     and record-as-apparatus.
+   - *Why:* what a designed alarm means, and what an absent response
+     shows about a mechanism, are not about what a rendering keeps.
+   - *Proposal:* **drop pragmatic-transport**. Each keeps
+     organizational-normativity or record-as-apparatus.
 9. **Affect:** CLAIM-1478, CLAIM-1479 and CLAIM-1475.
-   - *What:* pleasantness belongs to an encounter, affective
-     communication reshapes appraisal, and no adequacy verdict orders
-     acceptable encounters.
-   - *Proposal:* drop pragmatic-transport; keep organizational-affect.
-   - *Kept:* CLAIM-1509 (it rests on CLAIM-1227 and CLAIM-1285), and
-     CLAIM-1510, a curator transporting distinctions only partly. Link
-     CLAIM-1510 `bears_on QUESTION-130`, the transport of evaluations
-     between contexts.
+   - *Keep:* CLAIM-1479, what an affective communication propagates (an
+     appraisal, salience, an ordering or a capability). That is what a
+     communication carries to its receiver, this line's subject. It also
+     keeps organizational-affect.
+   - *Drop this line* from CLAIM-1478 (pleasantness belongs to an
+     encounter) and CLAIM-1475 (adequacy verdicts cannot order
+     acceptable encounters). They keep organizational-affect, and
+     CLAIM-1475 formal-apparatus.
+   - *Kept, as before:* CLAIM-1509 (it rests on CLAIM-1227 and
+     CLAIM-1285), and CLAIM-1510, a curator transporting distinctions
+     only partly. Link CLAIM-1510 `bears_on QUESTION-130`, the transport
+     of evaluations between contexts.
 10. **Succession:** QUESTION-361, CLAIM-957 and LEAD-093.
-    - *What:* self-distillation, and whether teaching gain decides
-      succession.
-    - *Why it does not fit:* it is transient-support's nucleus question.
-      QUESTION-361 refines QUESTION-016 only nominally.
-    - *Proposal:* drop pragmatic-transport.
+    - *Why:* self-distillation and teaching gain are about how an
+      organization makes its successor, not about utterances.
+    - *Proposal:* **drop pragmatic-transport**. Each keeps
+      distributed-agency, and the last two transient-support.
 11. **Ambiguity, misunderstanding and contracts:** CLAIM-1317,
     CLAIM-1329, CLAIM-1298, CLAIM-1276, CLAIM-1280, CLAIM-1240,
     QUESTION-531, LEAD-239 and LEAD-247.
-    - *What:* who resolves an ambiguous relationship, and when a
-      misunderstanding is productive.
-    - *Why it does not fit:* their story is dependence and the cost of
-      stored work, which is dependence-and-domination and
-      learning-and-inquiry.
-    - *Proposal:* drop pragmatic-transport. Keep CLAIM-1243, which
-      complements CLAIM-151, and QUESTION-537, which asks whether an
-      invoked relationship is a communicative kind. QUESTION-537 also
-      needs a link: `refines QUESTION-029`.
-12. **One member with a weak link:** CLAIM-622.
-    - *What:* two organizations can be equally adequate and
-      incomparably discerning.
-    - *Why it does not fit:* it belongs to learning-and-inquiry's
-      argument on which distinctions an organization must draw.
-    - *Proposal:* drop pragmatic-transport and add learning-and-inquiry.
+    - *Keep:* the misunderstanding claims, CLAIM-1329, CLAIM-1298,
+      CLAIM-1276 and CLAIM-1240, with LEAD-239. A misunderstanding is
+      two parties' readings of one expression coming apart, and these
+      claims say when the difference matters: when a case gives the
+      readings different consequences (CLAIM-1298), which is this line's
+      task-relative fidelity. They are joined to CLAIM-1243, which the
+      line keeps, by complements and objects_to. Each also keeps its
+      other line.
+    - *Drop this line* from CLAIM-1317 (who resolves an ambiguity),
+      CLAIM-1280 (resolving one forms a contract), QUESTION-531 (contract
+      terms in the cost model) and LEAD-247 (whether a demand survives a
+      clarification). Their subject is dependence and demands, not what
+      an expression carries. They keep dependence-and-domination,
+      realizability or will-organization.
+    - *Kept, as before:* CLAIM-1243, which complements CLAIM-151, and
+      QUESTION-537, which asks whether an invoked relationship is a
+      communicative kind. QUESTION-537 also needs a link: `refines
+      QUESTION-029`.
+12. **One member with a weak link:** CLAIM-622, two organizations
+    equally adequate and incomparably discerning.
+    - *Why:* it is about which distinctions an adequate organization
+      draws, not about transport.
+    - *Proposal:* **add learning-and-inquiry**, whose subject it is, and
+      drop pragmatic-transport. It keeps will-organization and
+      distributed-agency.
 13. **Members that belong but lack an edge:**
     - QUESTION-106 and QUESTION-513: `refines QUESTION-002` and
       `refines QUESTION-021`.
@@ -451,7 +505,10 @@ leads are LEAD-019, LEAD-146, LEAD-182, LEAD-174 and LEAD-308.
 250, and the summaries of 33 questions to place the evidence layer. I
 read parts of six bodies: QUESTION-002, CLAIM-023, CLAIM-011 (head), and
 the "what holds it back" notes of CLAIM-151, CLAIM-142, CLAIM-220,
-CLAIM-137 and CLAIM-005. I opened no synthesis.
+CLAIM-137 and CLAIM-005. I opened no synthesis. The recheck (below) read again
+the statements and `line` fields of the 72 members §1–12 proposed off
+the line, and parts of the bodies of CLAIM-187, QUESTION-025 and
+CLAIM-119.
 
 **Gaps for the record:**
 
@@ -479,11 +536,14 @@ CLAIM-137 and CLAIM-005. I opened no synthesis.
   threads (will-organization, memes, chatbot delusions) apply the line's
   results on chains and kinds; they are not new questions of the line.
   CLAIM-1419 → CLAIM-081 and CLAIM-1285 → CLAIM-1227 → CLAIM-132 carry
-  part of it, and no entry says it. If adopted, it decides which of
-  Black sheep §1–4 stay.
-- **Whether the felt-insight and sycophancy threads** leave the line for
-  gamed-evaluators (§1–3). This is the largest re-lining proposed, about
-  25 members.
+  part of it, and no entry says it. Under ADR-tmprvith v3 it no longer
+  decides which members stay: membership is by subject, and Black sheep
+  keeps CLAIM-1587 and CLAIM-1588 on that test.
+- **Whether the felt-insight and sycophancy threads** leave this line
+  (§1–3). Gamed-evaluators is added first to the eleven that lack it,
+  then pragmatic-transport is dropped from seventeen. LEAD-296,
+  CLAIM-1587 and CLAIM-1588 keep both lines. This is the largest change
+  proposed.
 - **The alternatives:** CLAIM-961 or CLAIM-962, CLAIM-1166 or
   CLAIM-1207, CLAIM-873 or CLAIM-874, and DISTINCTION-005's three
   sources.
@@ -509,3 +569,40 @@ CLAIM-137 and CLAIM-005. I opened no synthesis.
   CLAIM-205 is Active: the record grants that Nida, Nord and Gutt need
   not fix one context. This summary does not deny it, and cites the rival
   baseline (CLAIM-504) under "What would move it next".
+
+**Recheck** (ADR-tmprvith v3, brief black-sheep-recheck v1):
+
+- **Before:** 90 member proposals: 72 members proposed off the line in
+  §1–12, 9 links in §13, 9 leaves in §14.
+- **After:** 90 member proposals, 55 of which take pragmatic-transport
+  off a member:
+  - keep, unchanged: 13 (CLAIM-967, CASE-274, CASE-371, CLAIM-790,
+    CLAIM-793, CLAIM-1587, CLAIM-1588, CLAIM-1479, CLAIM-1329,
+    CLAIM-1298, CLAIM-1276, CLAIM-1240, LEAD-239);
+  - keep and add a line: 4 (CLAIM-187, QUESTION-025 and CLAIM-902 add
+    learned-structure; LEAD-296 adds gamed-evaluators);
+  - add a line, then drop this one: 14 (eight in §1 and two in §2 add
+    gamed-evaluators; QUESTION-178, CASE-344 and LEAD-147 add
+    learned-structure; CLAIM-622 adds learning-and-inquiry);
+  - drop this line, other lines held: 41;
+  - link: 9 in §13, plus CLAIM-1510, QUESTION-537 and the new
+    `CLAIM-119 bears_on QUESTION-025`;
+  - merge or retire: 0;
+  - leave: 9 (§14).
+- **Drops that remain**, each because the member is not about what a
+  rendering keeps and holds another line: the four thesis-side
+  gamed-evaluators members of §2 and the two sycophancy members once
+  gamed-evaluators is on them; three conduct rules about restoring an
+  evaluator (§3); the eight judgement–observation and scoring members
+  (§4); the five on physical realization (§5); eight on training and
+  embeddings (§6); CLAIM-1272 and QUESTION-105 (§7); the five on alarms
+  (§8); CLAIM-1478 and CLAIM-1475 (§9); the three on succession (§10);
+  the four on dependence and demands (§11); CLAIM-622 (§12); and the
+  eight felt-insight members of §1.
+- **No member is left with no line.** The fifteen whose only line is
+  this one either keep it (CLAIM-187, QUESTION-025, CLAIM-902, LEAD-296
+  among them) or gain a line before this one is dropped.
+- **What changed from the first pass:** seventeen members it proposed
+  off the line are about the line's subject and stay. The first pass
+  judged them by this summary's narrative (§1, §3, §6, §7, §9, §11), and
+  proposed "re-lining" where the line it named should be added first.
