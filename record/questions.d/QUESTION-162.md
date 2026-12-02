@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpa5vf9
 title: "In hyperbolic neural networks on tree-like data, does the advantage over Euclidean networks go with the Möbius bias translations and the distance-based output layer, the only operations through which curvature acts, or do networks without them keep it?"
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-10'
@@ -14,10 +14,19 @@ history:
     through the first line of an entry it names:
     pragmatic-transport, since it refines QUESTION-025. No other
     change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries the new line hyperbolic-codes first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    learned-structure, pragmatic-transport, stays second: the executive
+    summary of that line proposed dropping it, and that drop is still
+    the owner's to decide. No other change.
 tags:
 - representation-learning
 date: '2026-10-19'
 line:
+- hyperbolic-codes
 - learned-structure
 - pragmatic-transport
 refines:

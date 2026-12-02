@@ -10,7 +10,7 @@ statement: >-
   gamete carries but cannot by itself divide it between DNA and a germline
   epigenetic mark, since both travel with the same parent; dividing them
   needs one person's gametes formed before and after the exposure
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -23,11 +23,21 @@ defeated_if: >-
   claim, which is about the comparison alone; nor would a result from a
   design that does vary one person's exposure, which the claim names as
   the way out.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries the new line inherited-trauma first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    distributed-agency, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - natural-sciences
 - psychopathology-and-treatment
 date: '2026-11-23'
 line:
+- inherited-trauma
 - distributed-agency
 grounds:
 - THEORY-2297

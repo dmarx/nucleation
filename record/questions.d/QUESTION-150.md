@@ -4,12 +4,23 @@ status: Open
 formerly:
 - QUESTION-tmpr1c4g
 title: 'In the Poincaré ball H^r for r > 2, does embedding a tree with worst-case distortion 1 + ε need Ω((ℓ/(εr)) log deg_max) bits per coordinate for r up to about log deg_max, and Ω(ℓ/ε) beyond, matching the code-based upper bound?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries the new line hyperbolic-codes first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    learned-structure, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - representation-learning
 - mathematics
 date: '2026-10-19'
-line: 'learned-structure'
+line:
+- hyperbolic-codes
+- learned-structure
 summary: >-
   The higher-dimensional half of the promotion condition formerly on
   [THEORY-196](../theory.d/THEORY-196.md), moved here when [THEORY-196](../theory.d/THEORY-196.md)'s planar lower bound was split off
