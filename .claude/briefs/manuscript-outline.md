@@ -31,6 +31,14 @@ used:
     corrections routed in 6c. It caught what the audits missed: three
     "missing" grounds were already corroborates edges, invisible because
     the tree lacks the CI-written converses.
+- date: '2026-12-02'
+  pr: the pull request adding ADR-tmp5zynh
+  outcome: >-
+    v2 in revise mode, OUTLINE v5 after the filing of 2026-12-02 (PRs
+    928 and 929): every to-file step replaced by its filed code (116
+    temporary codes checked across three trees), ten corrections the
+    runs found applied at their steps, the analysis plan marked executed,
+    and 28 proposals waiting on the owner gathered. Worked as written.
 ---
 
 # Brief: draft a manuscript's outline

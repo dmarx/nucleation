@@ -16,7 +16,7 @@ Inquiry, Justice, and the Organization of Intelligent Systems* (A43's).
   (the assistant's suggestion after the owner's ruling of 2026-12-02, not
   anyone's ruling).
 
-**Version 4, 2026-12-02** (versions 1 to 3 the same day; see the log).
+**Version 5, 2026-12-02** (versions 1 to 4 the same day; see the log).
 Seeded from ChatGPT's A43 of the exchange "Propose Executive Summaries"
 (`motivating/A43-outline.md`, verbatim), as audited in the curation entry
 of 2026-12-02 03:28:15. v3 takes in eleven audits (`audit/`) of ChatGPT's
@@ -26,7 +26,21 @@ kept verbatim in `motivating/sketch/`. Each recommendation is taken,
 declined or left for the owner in §6a. It is governed by the owner's
 rulings U13 to U23 (README, verbatim) and the thesis ruling of 2026-12-02
 (log, v2), which governs everything here. Every code below was opened in
-the tree at commit 212a4728c.
+the tree at commit 212a4728c, except the codes of the filing of
+2026-12-02 (v5).
+
+**v5, after the filing of 2026-12-02.** Each "to file" step of v4 now
+names the entry filed for it, with its standing and voice. The filing is
+in two pull requests, and its codes are temporary and not in this tree:
+- **PR #928** (branch `claude/sketch-filing`, head 48403d62e): 51 claims,
+  5 cases, 3 terms, 2 distinctions, 3 questions, 2 leads, 2 arguments, all
+  Proposed or Open, and about 40 dated notes on held entries;
+- **PR #929** (head 40943837e): 31 works registered as LIT, all Deferred
+  and unread (F70).
+
+Every code of the filing cited below was opened in those trees. §6b is now
+a status table, and §6c collects the proposals the filing's notes leave
+waiting on the owner.
 
 **For the owner to workshop before drafting** (ADR-tmp5zynh;
 write-manuscript step 2a). No prose is drafted until the owner's go.
@@ -41,8 +55,10 @@ write-manuscript step 2a). No prose is drafted until the owner's go.
 - **[R]**: Rejected, cited only as rejected.
 - **[D]**, **[U]**, **[Uf]**: a work Deferred, Unavailable or Unfetched
   (registered, not read).
-- **[to file, Fn]**: an idea an input proposes that no entry holds. It is
-  not an outline step until filed; Fn is its number in §6b.
+- **#928**, **#929**: filed or registered on 2026-12-02 in that pull
+  request, under a temporary code (v5). Fn after a code is its item in
+  §6b's status table.
+- **not filed (Fn)**: an item the filing declined, with the reason (§6b).
 - A role is named where it is not `thesis`: counter, supposed,
   disclaimed, granted.
 
@@ -61,6 +77,10 @@ Voices are named where they matter:
 - **a model**: another language model's wording, where the entry does not
   say which;
 - **Claude**: the record's assistant.
+
+Nearly every entry of the filing of 2026-12-02 is worded in **ChatGPT
+(sketch)**'s voice, with the run, a condition or a correction Claude's;
+the step says which. Entries in Claude's wording are marked **Claude**.
 
 The record's warrants (demonstrated, empirical, interpretive) are given
 where the step's firmness matters.
@@ -144,9 +164,11 @@ enters it as one participant. The thesis rests on:
    schema can be fixed in advance. What can be engineered is the capacity
    to discover, keep and legitimately revise the conditions of adequacy.
    The memory case is the owner's CLAIM-tmpyignp [P, U21], by ARG-tmp19ven
-   [P, ChatGPT (PES) with Claude's wording], with a second route to be
-   filed (F9). This is where AI enters, as a participant whose memory and
-   constitution are organized like any other.
+   [P, ChatGPT (PES) with Claude's wording], and by a second route,
+   ARG-tmp5czyd [P, Claude's wording; #928, F9] from CLAIM-tmpjdp78
+   [P-dem; #928], which shares the first route's unheld premise that
+   requirements develop. This is where AI enters, as a participant whose
+   memory and constitution are organized like any other.
 
 **The motivation, not the thesis.** The owner's U23 claim, that the
 discourse on alignment is "overdue for a course correction"
@@ -156,8 +178,11 @@ from the thesis: a discourse that locates alignment in a model's fidelity
 manuscript leaves the correction implicit. It shows the problem's
 organizational nature, and does not argue against the alignment community.
 The motivation has a live defeater: alignment research that already takes
-an institutional turn (A85; to file as an objection, F67). Chapter 1
-names it.
+an institutional turn, CLAIM-tmpcl7fl [P, counter, ChatGPT (sketch); #928,
+F67], whose sources are unread and whose standing waits on the survey
+(LEAD-tmpoobn7). The thesis has one too: the rival that some risks are
+distinctively artificial, CLAIM-tmph0dv3 [P, counter; #928], unanswered
+(QUESTION-tmpmv6tk [O]). Chapter 1 names both.
 
 Every load-bearing premise of the thesis is Proposed. The draft says so in
 its own words, and the conclusion states what would defeat it
@@ -251,8 +276,11 @@ States early, in the manuscript's own words (write-manuscript step 5):
 Two recurring cases, A43 §4's device (ChatGPT's, a view not a claim), run
 through every Part:
 - **the individual user and an LLM assistant**. Its organizational point,
-  that personal alignment is more than predicting preferences, is to be
-  filed (F39; also F29, F46);
+  that personal alignment is more than predicting preferences, is
+  CLAIM-tmps9rwu [P, ChatGPT (sketch); #928, F39], with CLAIM-tmp0cmvc
+  (respect is not confirmation; F29) and CLAIM-tmpus27d (a model of the
+  user is not a memory governed with the user; F46) [both P, ChatGPT
+  (sketch); #928];
 - **an elementary service with many consumers**.
 
 The note says they illustrate one set of mechanisms at two scales. It also
@@ -291,21 +319,35 @@ the misframing in the problem as framed here (the owner's ruling of
    CLAIM-1396 (Chapter 9, step 3).
 2. **Jurisdiction, not the objective.** CLAIM-1400 [P, ChatGPT (ACB)]; the
    term is TERM-181 [P, ChatGPT (ACB); not operationalized, LEAD-318 O].
-   A distinction of productive competence, authorized, legitimate and
-   effective jurisdiction is to be filed (F27). Introduced here; Chapter 4
-   step 7 gives it its developmental origin and Chapters 9 to 11 derive it.
+   The four domains of a criterion are DISTINCTION-tmpnhzl6 [P, ChatGPT
+   (sketch), binding Claude's; #928, F27]: validated domain
+   (TERM-tmpiq223), authorized jurisdiction (TERM-181), legitimate
+   jurisdiction (TERM-tmpno7px) and effective reach (TERM-tmpranqq) [all
+   P; #928]. TERM-181's note of 2026-12-02 reads "optimization
+   jurisdiction" as the authorized domain; restating its definition so
+   waits on the owner (§6c, W1). Introduced here; Chapter 4 step 7 gives it
+   its developmental origin and Chapters 9 to 11 derive it.
 3. **Non-composition.** A more faithful component can make the whole
-   worse. CLAIM-1357 [P, ChatGPT]. Its minimal construction (∂H/∂f = hx,
-   with the control h = 0) is in the sketch (A46 §1.2, A58 §7.10) and is
-   to be filed as a case and run (F5). Equal performance does not locate a
-   failure: CASE-194 [P, construction], three organizations failing at 50%
-   from actuation, observation and authority, each repaired by one remedy
-   only.
+   worse. CLAIM-1357 [P, ChatGPT]. Its minimal construction is
+   CASE-tmprc3o9 [P, ChatGPT (sketch)'s construction, Claude's run; #928,
+   F5]: y = fx, ∂H/∂f = hx, and the control h = 0 (a justified purpose)
+   adds no burden. **Correction (F5):** the result needs the burden to
+   rise with what is realized. With a non-monotone burden, H = hy(1 − y),
+   raising fidelity lowers it at y = 3/4 (note on CLAIM-1357 of
+   2026-12-02). The text states the monotone-burden premise. Adding the
+   case to CLAIM-1357's `grounds`, and the premise to its text, wait on the
+   owner (§6c, W2). Equal performance does not locate a failure: CASE-194
+   [P, construction], three organizations failing at 50% from actuation,
+   observation and authority, each repaired by one remedy only.
 4. **The bundle.** What is called alignment bundles six questions; the
    first three do not settle the last three. CLAIM-tmpk2xsa [P, ChatGPT
    (PES)]. Its body notes the six are not shown exhaustive; A27 names five,
-   A56 §13.2.4 four levels and A58 §7.31 six kinds. They are reconciled in
-   a note on CLAIM-tmpk2xsa (F31), and the text keeps the entry.
+   A71 §13.2.4 (not A56, as v4 had it) four levels and A58 §7.31 six kinds.
+   Its note of 2026-12-02 (#928, F31) reconciles them: every item sorts to
+   fidelity to a reference or the standing of that reference, except
+   composition (CLAIM-1357's mechanism) and development (a time axis,
+   CLAIM-1355). The text keeps the entry and tells the lists as views
+   (§6c, W3).
 5. **The change of unit.**
    - CLAIM-1390 [P, ChatGPT]; CLAIM-tmp5k0lc [P, ChatGPT (PES), on the
      owner's U14].
@@ -313,53 +355,80 @@ the misframing in the problem as framed here (the owner's ruling of
      **owner**, U31 of 2026-10-17], with CLAIM-356 [A] (exogenous
      objectives can become own goals).
    - Individuation is not autonomy: CLAIM-474 [A] (also Chapter 4).
-   - Model alignment as one specialized service the organization consumes:
-     to file (F22, ChatGPT (sketch)).
+   - Model alignment is one specialized service the encompassing
+     organization consumes: CLAIM-tmphcpw2 [P, ChatGPT (sketch); #928,
+     F22], on CLAIM-tmp5k0lc and CLAIM-1390, tied to the owner's
+     producer–consumer frame of U14.
 6. **Where the discourse already reaches the organization.** Told as
    research that meets the organizational problem, not as concessions:
    - THEORY-2322 [P], from LIT-3294 (Denison et al., read in NOTE-2423);
    - THEORY-258 [P], from LIT-1008, read in NOTE-798;
    - LIT-1039 [Active LIT], with THEORY-223;
    - the strongest positions the sketch engages: Gabriel (2020) on the
-     objects of alignment and CIRL (Hadfield-Menell et al., 2016). Both are
-     unregistered (F70). The narrow point, that published CIRL takes the
-     reward parameter as fixed and extending it supplies no account of
-     which changes are warranted, is to be filed (F2);
-   - Hadfield-Menell and Hadfield on incomplete contracting, outside
-     support for the thesis's first clause (unregistered; note F68);
-   - the institutional turn (Hadfield et al. 2026, AI control, Gabriel and
-     Keeling 2025): evidence toward CLAIM-tmpadqie's first `defeated_if`,
-     known only from abstracts (A85 §8, §17). To file as an objection to
-     the motivation (F67).
-7. **The thesis** (CLAIM-tmpw406m [P, owner]), and its rival: model-level
-   alignment is the hard, AI-specific part, new in kind, and the
-   organizational problems are ordinary governance. The thesis's first
-   defeater is this rival. CLAIM-tmpadqie names it and does not answer it.
-   Constitutive indeterminacy (to file, F49) bears on it: where no
-   relationship yet fixes the act, there is nothing for a model to infer.
+     objects of alignment, LIT-tmpduvbl, and CIRL (Hadfield-Menell et al.,
+     2016), LIT-tmp8pmfu [both D, unread; #929, F70]. The narrow point is
+     CLAIM-tmp9p5na [P, ChatGPT (sketch); #928, F2]: published CIRL fixes
+     the reward parameter, and representing a change supplies no account
+     of which changes are warranted. It is told from the sketch until
+     LIT-tmp8pmfu is read;
+   - Hadfield-Menell and Hadfield on incomplete contracting, LIT-tmpnydzw
+     [D, unread; #929], outside support for the thesis's first clause only:
+     the note on CLAIM-tmpw406m of 2026-12-02 (F68; PR #925, the outline's
+     own pull request) makes it a candidate `corroborates` once read;
+   - the institutional turn: CLAIM-tmpcl7fl [P, counter, ChatGPT (sketch);
+     #928, F67], objecting to CLAIM-tmpadqie. Its works are Hadfield,
+     Trivedi and Hadfield-Menell 2026 (LIT-tmpzx8kp), AI control
+     (Greenblatt et al., LIT-tmp48e9n) and Gabriel and Keeling 2025
+     (LIT-tmphxskp) [all D, unread; #929], known only from A85's abstracts.
+     It has no `grounds`, and its standing waits on LEAD-tmpoobn7.
+7. **The thesis** (CLAIM-tmpw406m [P, owner]), and its rival,
+   CLAIM-tmph0dv3 [P, counter; #928, G1]: some alignment risks
+   (generalization, learned objectives, strategic behaviour, unfamiliar
+   capabilities, rapid scalable execution) are distinctively artificial,
+   new in kind and separable, so model-level alignment is the hard part.
+   The list is ChatGPT (sketch)'s (A71 §13.21.7), the sharpening to "new in
+   kind" Claude's, from CLAIM-tmpadqie's body. It objects to CLAIM-1398.
+   QUESTION-tmpmv6tk [O, Claude; #928] asks what reply the record can
+   give. The step states the rival and leaves it open.
+   - Constitutive indeterminacy bears on one family, learned objectives:
+     CLAIM-tmp20lmg [P, ChatGPT (sketch); #928, F49], where no relationship
+     yet fixes the act, preference inference has no target. It does not
+     reach the other four families (QUESTION-tmpmv6tk).
 
 **What it needs:**
 
-- **Gap: the discourse is unsurveyed.** LEAD-tmpxrd44 [O] step 4 covers
-  only the alignment literature the record already reaches. Of A85's 29
-  alignment-side works one is registered (LIT-3309 [D], unread) and none
-  is read. A85 §17's table (criticism, interlocutor, extension; 25 works)
-  is the starting map for the reading lead, which surveys both the
-  technical and the governance literature (ruling of v4). The
-  record's own holdings: LIT-3294 (read), LIT-1008, LIT-1039, LIT-1584,
-  LIT-2286, LIT-2453 [Uf].
-- **Gap: no entry answers the rival.** Step 7 needs a claim, or an
-  argument, that the AI-specific and the organizational failures are not
-  separable in the way the rival supposes. Material: CLAIM-1452 [P],
-  CLAIM-1463 [P], CLAIM-1357 [P]. Checked and not filling it: A46 §1.12
-  (distinct, not inseparable), A71 §13.21.7 (concedes complementarity) and
-  A73 F6 (refutes sufficiency only). The join goes to ADR-075 before it is
-  drafted as held.
+- **Gap: the discourse is unsurveyed.** The survey is LEAD-tmpoobn7 [O,
+  Claude; #928, G3], for both discourses (ruling of v4). It starts from
+  A85 §17's map and the 31 works registered in PR #929 [all D, unread],
+  with LIT-3309 [D] (Bostrom 2012) already on the record. Of the 31,
+  Topkis (LIT-tmphm730), Manheim and Garrabrant (LIT-tmpoos1z) and Geirhos
+  et al. (LIT-tmpumlu7) serve Chapters 2, 9 and 10, not the survey.
+  LEAD-tmpxrd44 step 4 now need only sort what the provenance walk
+  reaches (its note of 2026-12-02). The record's own holdings: LIT-3294
+  (read), LIT-1008, LIT-1039, LIT-1584, LIT-2286, LIT-2453 [Uf]. Reading
+  the works is the owner's call.
+- **Gap: no entry answers the rival (kept open).** CLAIM-tmph0dv3 and
+  QUESTION-tmpmv6tk hold it. No answer candidate passes ADR-075
+  (QUESTION-tmpmv6tk's assessment, for the owner to check, §6c W4):
+  - CLAIM-1452 and CLAIM-1463, narrowed to the evaluator-gaming family,
+    recap CLAIM-1463; widened to "inseparable", they do not follow, since
+    a shared mechanism leaves a model-level remedy open. CLAIM-1363 [P,
+    counter] contests the reading.
+  - CLAIM-1357 shows the organizational problem is not solved at the
+    model, not that the model's problem is not.
+  - CLAIM-367 with CLAIM-1452 suggests inseparability by origin (the
+    training signal as a jurisdiction decision), but turns on a
+    definition and needs a discriminating case first.
+
+  What would count: inseparability by origin, by mechanism with a shared
+  remedy, or a bounded concession narrowing the thesis. LEAD-tmpoobn7's
+  survey bears on the concession.
 
 **Rulings.** U23 (frame and purpose); the ruling of 2026-12-02; U13; U22.
 
-**Derivations.** In the text: the non-composition construction, once
-filed and run (F5). Otherwise none; the chapter points forward.
+**Derivations.** In the text: the non-composition construction,
+CASE-tmprc3o9, with its control and its monotone-burden premise.
+Otherwise none; the chapter points forward.
 
 ---
 
@@ -403,8 +472,10 @@ with the model fixed.
 4. **Reciprocal specification, and specification as a service.**
    Consumers' requirements organize the producer, and the producer's help
    in specifying can be part of the service. CLAIM-1520 [P] holds the
-   offering-as-question half. The value half is to be filed in ChatGPT's
-   voice (F1), not Claude's as v2 planned. Its adverse twin is
+   offering-as-question half. The value half is CLAIM-tmpl6kgr [P,
+   ChatGPT (sketch); #928, F1], on CLAIM-470 and CLAIM-1520: help in
+   specifying can be part of the service, and confers no authority to
+   settle what the consumer ought to want. Its adverse twin is
    CLAIM-tmpsh027 [P, ChatGPT (PES)] (Chapters 9 to 11).
 5. **Evaluation as inquiry.** Evaluation is itself a question–answer game,
    and quality assurance governs where its recursion stops: CLAIM-1524 [P].
@@ -414,7 +485,10 @@ with the model fixed.
 6. **Interrogation.** Hardest queries are not good governance: CLAIM-1012
    [P]. Interrogation is a game only with shared state: CLAIM-1032 [P-dem],
    by ARG-230 [P]; QUESTION-524 [O] on its payoffs. The join to U16's
-   portfolio is to be filed (F3).
+   portfolio is CLAIM-tmp8haei [P, ChatGPT (sketch), narrowed by Claude;
+   #928, F3]: a portfolio served from one preparation is what makes
+   interrogation strategic. Its last clause keeps it from claiming that
+   the portfolio's frustration arises from the game.
 7. **Joint realizability.** A43's Result 1:
    - the origin is the owner's CLAIM-1009 [P, owner, U30]: the inquiry
      frontier needs an answer frontier. TERM-160 [A] is its alternative (b);
@@ -427,17 +501,25 @@ with the model fixed.
    - CLAIM-1190 [A, dem]; CLAIM-1157 [A, dem]; CLAIM-1025 [A, dem], with
      its compatible-route qualification; CLAIM-1114 [A, dem] (critical
      path).
-8. **The apparatus moves the frontier with the model fixed.** Formulation
-   cost 6 against 2, answering 4, budget 8: improving the model from 4 to
-   3 does not make the inquiry feasible, improving the formulation from 6
-   to 4 does (A48 §2.12.1, checked). So per-model benchmarks at one budget
-   do not fix what an organization can do. CLAIM-1115's construction,
-   relabelled; to file (F4). Separate, and held: same answers, different
-   effects of answering, CLAIM-1156 [P]; three learner frontiers,
-   CLAIM-754 [P].
+8. **The apparatus moves the frontier with the model fixed.**
+   CLAIM-tmpilo6f [P-dem, ChatGPT (sketch); Claude's run and correction;
+   #928, F4], on CLAIM-1115, CLAIM-1190 and CLAIM-761. Formulation cost 6
+   against 2, answering 4, budget 8: the second organization can complete
+   the inquiry and the first cannot, though a per-model answer test at
+   B = 8 cannot tell them apart. **Correction (F4):** A48's "improving the
+   model from 4 to 3 does not, improving the formulation from 6 to 4 does"
+   compares a one-unit step with a two-unit step. Under the additive rule
+   equal steps are interchangeable. So the formulation is not the stronger
+   lever. It is a lever outside the model that answer benchmarks do not
+   see. The run's controls: with cF = 2, cA = 7, a model improvement is
+   enough; under max(cF, cA) ≤ B the first organization is feasible
+   already, so the result needs CLAIM-1115's declared rule. Separate, and
+   held: same answers, different effects of answering, CLAIM-1156 [P];
+   three learner frontiers, CLAIM-754 [P].
 9. **Inquiry depth under a deadline.** CLAIM-1008 [A, dem]; CLAIM-1203
    [A, dem]: a longer deadline can favour shallower inquiry (rerun
-   2026-11-25 with a control).
+   2026-11-25 with a control). Its monotonicity theorem is Topkis (1978),
+   LIT-tmphm730 [D, unread; #929].
 10. **The unit of authorization.** Permission to inquire is a second-order
     query: CLAIM-996 [P]. Standing grants change the unit of authorization:
     CLAIM-1016 [P, Claude]. Asking permission is resource bounded:
@@ -445,14 +527,15 @@ with the model fixed.
     legibility regimes.)
 
 **What it needs:**
-- **To file (steps 4, 6, 8):** F1, F3, F4.
+- **Filed (steps 4, 6, 8):** CLAIM-tmpl6kgr, CLAIM-tmp8haei,
+  CLAIM-tmpilo6f (#928). All Proposed; the text says so.
 - **Recomputation:** CLAIM-1032 has no kept script (LEAD-252's model).
 
 **Rulings.** U14 (inquiry and service provision first); U13.
 
 **Derivations.** In the text: step 7 in summary (Props 2.3 to 2.6, 12 vs
-20 at B = 12), the X/Y/Z days (4, 6, 6), step 8's numbers and the 8/4/1
-depth table. In full: Appendix A (step 7, with CLAIM-563) and Appendix N
+20 at B = 12), the X/Y/Z days (4, 6, 6), step 8's table as CLAIM-tmpilo6f
+gives it, with its correction, and the 8/4/1 depth table. In full: Appendix A (step 7, with CLAIM-563) and Appendix N
 (steps 6, 9 and 10).
 
 #### Chapter 3. Development as the accumulation of constraints
@@ -481,7 +564,8 @@ act.
    - Implicit contracts form without agreement: CLAIM-1210 [P, **owner**,
      U16].
    - The join "the history of cooperation becomes a condition of later
-     cooperation" is now carried by Chapter 5 (F48).
+     cooperation" is now carried by Chapter 5, CLAIM-tmpd58qg [P-dem;
+     #928, F48].
 2. **Stored work.**
    - CLAIM-761 [A, interpretive, the owner's thesis in another model's
      wording]: 12/3/5, conditional on building, keeping, retrieving,
@@ -494,10 +578,18 @@ act.
      CASE-326 [A]. The sketch's saved × feasible table (A50 §3.8.1) is
      exposition of these.
    - Cheaper is not work saved: CLAIM-760 [A].
-   - A restriction at one level can be capability at another: to file as a
-     note on CLAIM-582 (F7).
+   - A restriction at one level can be capability at another: the note on
+     CLAIM-582 of 2026-12-02 (#928, F7). Widening the boundary to take in
+     the apparatus is what makes the model not fixed, which reconciles
+     CLAIM-582 with CLAIM-761 with no new entry. It leaves open which level
+     a capability claim belongs to; a line saying so waits on the owner
+     (§6c, W5).
 3. **Constraint versus restriction.** CLAIM-582 [A, dem]; CLAIM-1121 [A,
-   dem]. A43's Result 2.
+   dem]. A43's Result 2. CLAIM-1121's "cannot relieve frustration" holds
+   for the existential complex; under a robust specification a hard
+   constraint excluding admitted disturbances can relieve it (note on
+   CLAIM-1121 of 2026-12-02, #928, F14). The text says "existential";
+   rewording the claim waits on the owner (§6c, W6).
 4. **Acquisition, maintenance and reconfiguration** (new; descriptive
    here, prescriptive at Chapter 12 step 8).
    - Cheap to keep is not cheap to acquire: CLAIM-569 [A, dem].
@@ -522,8 +614,14 @@ act.
 6. **Composition, time scales and levels** (expanded).
    - Levels have a temporal facet: CLAIM-331 [A, **owner**].
    - Rate differences make structure: CLAIM-478 [P, **owner**, U12], told
-     as Proposed. The sketch's explicit fast–slow bound and normal-form
-     timescale are correct and unheld; to file (F6).
+     as Proposed. The fast–slow bound and the normal-form timescale are
+     CLAIM-tmpft7sl [P-dem, ChatGPT (sketch); Claude's run; #928, F6]:
+     ‖e(t)‖ ≤ e^(−at)‖e(0)‖ + (M/a)(1 − e^(−at)), and relaxation time 1/|μ|
+     against 1/(2μ) for ż = μz − z³. It `corroborates` CLAIM-478 and grounds
+     LIT-1292, needing neither LIT-1638 nor LIT-1292's flagged proof. Its
+     limits (note on CLAIM-478): the bound is on instantaneous departure,
+     and needs x to relax toward a relation y moves (the run's control).
+     Whether CLAIM-478 should rest on it waits on the owner (§6c, W7).
    - Composition turns an interior into a constraint, with a memory kernel
      if the interior is slow: CLAIM-480 [A, dem].
    - Weak coupling does not give closure: CLAIM-386 [A, dem], the exact
@@ -535,6 +633,10 @@ act.
    - Slowness is persistence, not hardness to redirect: CLAIM-1192 [A,
      dem], a guard on every use of CLAIM-478.
    - Identity stabilization as temporal filtering: CLAIM-1152 [A, dem].
+     Frequency does not fix normative importance (note on CLAIM-1152 of
+     2026-12-02, #928, F34): what the filter passes is what persists, not
+     what is owed. Adding that line to the claim waits on the owner (§6c,
+     W8).
    - What counts as noise must be governed: CLAIM-1040 [A], cited here and
      at Chapter 12 step 6 (A50 promised it as future work).
 7. **Complexity is relative to horizon and portfolio.** CLAIM-tmp9vzzs [P,
@@ -543,16 +645,30 @@ act.
      developmental complexity, and the electricity example are ChatGPT's
      narrowings, marked as such.
    - "Accumulation" is not monotone: development can withdraw an
-     abstraction (ADR-084's case; note F45).
+     abstraction (ADR-084's case). The note on CLAIM-tmp9vzzs of 2026-12-02
+     (#928, F45) reads "accumulation" as the history of constraints taken
+     on and given up, not their number; the text cites it wherever a count
+     might be read as development.
    - The individual user's portfolio (A50 §3.17.1). The memory consequences
      (A50 §3.17.2 to 3.17.4) go to Chapter 13.
-8. **Bridge to Chapter 4: persistent commitments interfere.** Commitments
-   that outlast transactions make independently realizable transactions
-   mutually constraining. To file (F8), with CASE-212 time-indexed as its
-   construction.
+8. **Bridge to Chapter 4: persistent commitments interfere.**
+   CLAIM-tmpf9yhl [P, ChatGPT (sketch); Claude's construction; #928, F8],
+   on CLAIM-tmp9vzzs and CLAIM-347: commitments that outlast transactions
+   make independently realizable transactions jointly unrealizable,
+   depending on the commitment's timescale against theirs. Its
+   construction is CASE-212 time-indexed at its smallest (capacity 1, a
+   commitment reserving 0.5 for one period). **Correction (F8):** the
+   minimal construction shows scarcity, not frustration, since a capacity
+   of 1.5 relieves it. Interference is frustration only where the
+   commitment holds a configuration the later demand cannot share at any
+   budget, as CASE-212's triple does. The claim's last clause is
+   conditioned so, and the bridge is told so: the construction reaches
+   Chapter 4's scarcity half (CLAIM-586's contrast), and frustration needs
+   the further condition.
 
 **What it needs:**
-- **To file:** F6, F7, F8.
+- **Filed:** CLAIM-tmpft7sl, CLAIM-tmpf9yhl, and the notes on CLAIM-582,
+  CLAIM-478, CLAIM-1121, CLAIM-1152 and CLAIM-tmp9vzzs (#928).
 - **Standing (step 6).** Whatever rests on CLAIM-478 inherits its Proposed
   standing.
 - **Candidate join, Claude's (v2).** U16 and U21 share one form. Unfiled;
@@ -561,8 +677,9 @@ act.
 **Rulings.** U16 (the owner's voice); U23.
 
 **Derivations.** In the text: 12/3/5; the claims office (3+1 → 1+4);
-CLAIM-582's one-line argument; the break-even. In full: Appendix B (stored
-work, hard constraints), Appendix O (time scales, composition and levels),
+CLAIM-582's one-line argument; the break-even; CLAIM-tmpf9yhl's four-row
+construction. In full: Appendix B (stored work, hard constraints),
+Appendix O (time scales, composition and levels, with CLAIM-tmpft7sl),
 Appendix S (acquisition economics), Appendix I (reach and reserves).
 
 #### Chapter 4. Frustration, individuation and the emergence of governance
@@ -588,7 +705,11 @@ it. Their arising does not make them legitimate.
    - CLAIM-346 [A, dem], on the owner's U36; its "improving one does not
      resolve the others" is argued from the independence, not shown. Arrow
      is LIT-1222 [U], held through Sen (THEORY-027 [A]). Obstruction types
-     are relative to a level: note F14.
+     are relative to a level (note on CLAIM-346 of 2026-12-02, #928, F14):
+     with the lossy channel in the policy model the epistemic obstruction
+     is infeasibility, so the separation identifies a mechanism, not a
+     difference in kind. Adding the case to CLAIM-346 waits on the owner
+     (§6c, W9).
    - Structural frustration persists at every budget: CLAIM-586 [A, dem];
      CASE-115 [A], an obstruction no budget relieves.
    - Equal symptoms, different causes: CASE-194 [P] (Chapter 1).
@@ -602,12 +723,27 @@ it. Their arising does not make them legitimate.
      A52 cites); CLAIM-474 [A]; the rate reading on CLAIM-478 [P].
    - Its first formal instance: compatible iff no holonomy exceeds
      tolerance, CLAIM-538 [A, dem, on the owner's sheaf prompts], whose
-     cycle class survives local recentering. The join is to be filed (F11).
-     A minimal non-face is not a topological obstruction without more
-     structure: CLAIM-153 [A, dem].
-   - The test: LEAD-tmpyqrq2 [O], to be revised (F12). A class repair under
-     overload raises timely coverage from μ/λ to min(1, kμ/λ) (A56
-     §6.12.6, derived by the audit); run (§4, analysis plan).
+     cycle class survives local recentering. The join is CLAIM-tmpalgym [P,
+     ChatGPT (sketch); #928, F11]: the cycle class is an individuated
+     obstruction while its offsets persist and local assignments turn over
+     (that condition Claude's). A minimal non-face is not a topological
+     obstruction without more structure: CLAIM-153 [A, dem].
+   - The test: LEAD-tmpyqrq2 [O], revised in #928 (F12) with an
+     equal-rate, different-mechanism arm and three intervention arms (add
+     capacity; change coordination; add a distinction). Its first
+     instance, run, is CLAIM-tmpj6rbi [P-dem, Claude; #928], on CLAIM-705,
+     grounding LIT-2719 and corroborating CLAIM-tmp9xli3. **Correction
+     (F12):** a class repair lifts timely coverage from μ/λ to
+     min(1, kμ/λ) only if every challenge is of the class. If a share q
+     is, the ceiling is min(1, q + μ/λ − q/k), or kμ/λ when qλ/k > μ, and
+     it is reached only if class reviews wait for full batches (at q = 0.5,
+     k = 10: 0.850, not 1; full-batch review 0.845, class-blind 0.713,
+     class-first 0.617).
+     So the gain scales with the share the relation generates, and knowing
+     the class is not enough: review must be reorganized around it. The
+     run charges nothing for inferring the class. The text states the
+     general ceiling. Advancing the lead to `specified`, and adding
+     CLAIM-tmpalgym to its `advances`, wait on the owner (§6c, W10).
 5. **Differentiation as a response.**
    - CLAIM-532 [A]; CLAIM-554 [A], the owner's correction (U7) of a
      competition-first account. The text tells it as the owner's, not as
@@ -627,30 +763,43 @@ it. Their arising does not make them legitimate.
      (CLAIM-1064, CASE-396).
 7. **The emergence of governance.**
    - CLAIM-tmpyuzfp [P, ChatGPT (PES), on U16]. Governing functions compete
-     with production in the same complex: to file (F33), with CASE-397 [A]
-     ("a review that needs capacity can never start").
+     with production in the same complex: CLAIM-tmp2nu09 [P, ChatGPT
+     (sketch); #928, F33], on CLAIM-tmpyuzfp, CLAIM-347 and CLAIM-586,
+     grounding CASE-397 [A] ("a review that needs capacity can never
+     start"). Contestation is itself provision. Filed as a claim, not a
+     note, since CLAIM-tmpyuzfp says governing functions arise, not that
+     they compete.
    - The direction of production is distinguishable from production
      (A52 §4.22.4): the place where TERM-181 and CLAIM-1400 first have
      something to attach to.
    - Plural direction without one objective: CLAIM-027 [A], CLAIM-283 [A],
      CLAIM-261 [A], told as analogies from the will line.
    - CLAIM-075 [A, disclaimed]; CLAIM-725 [A] as the hinge into Part II.
-8. **Bridge to Chapter 13: judging relief needs memory.** A lost reference
-   profile cannot tell satisfaction from abandonment. To file (F13).
+8. **Bridge to Chapter 13: judging relief needs memory.** CLAIM-tmpscmr2
+   [P, ChatGPT (sketch); #928, F13], on CLAIM-361 and CLAIM-518: a memory
+   that loses the reference profile cannot tell a demand satisfied from
+   one abandoned, and one that loses the history of amendment cannot judge
+   a transformation's legitimacy. The condition that no other party keeps
+   them is Claude's.
 
 **What it needs:**
-- **To file:** F8 (from Chapter 3), F11, F12, F13, F33; notes F14.
-- **Test (step 4).** LEAD-tmpyqrq2 now has a one-line construction.
-  It is run before drafting (§4, analysis plan; the owner's ruling on
-  gaps).
+- **Filed:** CLAIM-tmpalgym, CLAIM-tmpj6rbi, CLAIM-tmp2nu09,
+  CLAIM-tmpscmr2, LEAD-tmpyqrq2 revised, notes on CLAIM-346 and CLAIM-1121
+  (#928); CLAIM-tmpf9yhl (Chapter 3).
+- **Test (step 4).** LEAD-tmpyqrq2's class-repair instance is run
+  (CLAIM-tmpj6rbi; §4, analysis plan, item 4). The lead itself, the
+  equal-rate arm and the intervention arms, is not run: it stays `idea`,
+  and Chapter 16 step 5 lists it.
 
 **Rulings.** U16; U13.
 
 **Derivations.** In the text: Props 4.1, 4.2, 4.6, 4.8, 4.12, 4.15 and
 4.17 of A52 (higher-order conflict, scarcity vs structure, possibility vs
 realization, differentiation as relief, coexistence ≠ cooperation,
-recognition only adds violations). In full: Appendix C, expanded to A52's
-other propositions; Appendix P (differentiation and coexistence).
+recognition only adds violations); CLAIM-tmpj6rbi's ceiling for a share
+q. In full: Appendix C, expanded to A52's other propositions, with
+CLAIM-tmpalgym; Appendix P (differentiation and coexistence); Appendix Q
+(CLAIM-tmpj6rbi's run, beside CLAIM-705).
 
 #### Chapter 5. Organizational contracts and operational standing (new)
 
@@ -676,21 +825,37 @@ up.
    CLAIM-1284 [P].
 4. **Invoking a relationship can change it.** CLAIM-1319 [P, ChatGPT
    (MCS)]. Three kinds of relational uncertainty: CLAIM-1243 [P, ChatGPT
-   (MCS)]. Constitutive indeterminacy defeats preference inference: to
-   file (F49).
+   (MCS)]. Constitutive indeterminacy: CLAIM-tmp20lmg [P, ChatGPT (sketch);
+   #928, F49], on CLAIM-1243, CLAIM-470 and CLAIM-1280. Where no
+   relationship yet fixes the act, preference inference has no target,
+   and a service acting on its prediction forms the relationship alone.
+   The premise that the preference depends on the relationship enacted is
+   Claude's.
 5. **Residual control.** Residual control leaves terms at discretion:
    CLAIM-728 [P, ChatGPT (DH); the link to contract theory the owner's].
    Grossman and Hart (LIT-2745), Hart (LIT-2776) and Hart and Moore
    (LIT-2742 [Uf]) are registered and unlinked (§6c). Incomplete
-   specification is no argument for unrestricted discretion: to file
-   (F24). Residual control over a memory schema: note F50, for Chapter 13.
-6. **From operational to normative standing.** The join (repeated activity
-   → maintained coordination → operational standing, normative standing
-   apart) is to be filed (F48). It carries Chapter 3 step 1's missing join
-   and narrows Chapter 6's reliance-to-standing gap to its normative step.
+   specification is no argument for unrestricted discretion:
+   CLAIM-tmp4fyzv [P, ChatGPT (sketch); #928, F24], on CLAIM-728 and
+   CLAIM-tmpv22i3. A procedure can be specified where outcomes cannot.
+   Residual control over a memory schema: the note on CLAIM-728 of
+   2026-12-02 (#928, F50), for Chapter 13. It leaves open who holds that
+   control; a claim that it belongs in part with the user would be a new
+   entry, waiting on the owner (§6c, W11).
+6. **From operational to normative standing.** CLAIM-tmpd58qg [P-dem,
+   ChatGPT (sketch)'s chain, Claude's derivation; #928, F48], on
+   CLAIM-1210, CLAIM-1239 and CLAIM-1212, using TERM-174 and
+   DISTINCTION-tmp3mblv: operational standing can be acquired by
+   repetition alone, and settles nothing about normative standing. It
+   carries Chapter 3 step 1's missing join and narrows Chapter 6's
+   reliance-to-standing gap to its normative step.
 
 **What it needs:**
-- **To file:** F48, F49, F24; note F50.
+- **Filed:** CLAIM-tmp20lmg, CLAIM-tmp4fyzv, CLAIM-tmpd58qg, the note on
+  CLAIM-728 (#928).
+- **Not filed:** "completing a contract against developing a
+  relationship" (F65) failed ADR-075: it restates CLAIM-1210, CLAIM-1255,
+  CLAIM-671 and CLAIM-728, which the chapter cites directly.
 - Every entry here is Proposed. The text says so.
 - The sister work governance-of-becoming, Article 3 ("The Contracts We
   Become", `scratch/`), drafts this; its fact-checks apply. It is a view,
@@ -708,7 +873,7 @@ up.
 objective does not settle its warrant, and a right can lose its force with
 no change to the right. A right of appeal stops preventing harm once
 challenges arrive faster than they can be reviewed: a rate difference
-alone does it (CLAIM-705, Chapter 7 step 4), with no AI involved. What
+alone does it (CLAIM-705, Chapter 7 step 5), with no AI involved. What
 makes the asking, and the arrangement that gives it force, warranted is a
 question of justice and of the standing that emerges in cooperation, the
 same for any organization (U19, U20). A52 §4.28's last paragraph ("The
@@ -721,23 +886,32 @@ draft's.
 **Claim.** Development changes particular obligations under an unchanged
 standard, because it changes the relations the standard applies to:
 reliance, dependence, standing, control over terms. None of these changes
-is itself a warrant. The general form is to be filed (F15); until then the
-chapter states it through its held instances.
+is itself a warrant. The general form is CLAIM-tmpzkgd2 [P, ChatGPT
+(sketch); #928, F15], on CLAIM-738 and CLAIM-703, using TERM-tmpsh18v
+(not on CLAIM-518, which the sketch cited and which is about histories
+against end states).
 
 **Steps:**
 
 1. **Significance is not warrant.** CLAIM-075 [A, disclaimed: "the record
    disclaims", never "established"]; CLAIM-725 [A]; CLAIM-738 [A, on the
    owner's U41]. Genesis, validity and realization of a norm are three
-   questions: to file as a distinction (F54).
+   questions: DISTINCTION-tmpkvut6 [P, ChatGPT (sketch); #928, F54], on
+   CLAIM-738 and CLAIM-1212, with CLAIM-1284, CLAIM-725 and CLAIM-523 as
+   its three sides. A rule can arise with no warrant, a warranted
+   requirement go unrealized, and a norm stay realized after its warrant
+   has gone.
 2. **Three senses of standing.** TERM-083 [P]; TERM-tmpsh18v [P, ChatGPT
    (PES)]; TERM-174 [P] (Chapter 5); DISTINCTION-tmp3mblv [P]; CLAIM-1320
    [P, owner].
 3. **Respecting a right is a property of policy.** CLAIM-741 [P-dem,
    ChatGPT (DH)], with CASE-283 [P] (π_A(c) = c against π_B(c) = 1). So an
    outcome record cannot certify it. Non-domination likewise is a property
-   of the controller's policy, which benign operation cannot show: to file
-   (F16).
+   of the controller's policy, which benign operation cannot show:
+   CLAIM-tmpw479y [P-dem, ChatGPT (sketch); #928, F16], on CLAIM-741,
+   grounding CASE-283 and using TERM-124. Its second route to showing
+   non-domination, evidence of the constraints on the controller, is
+   Claude's.
 4. **Reliance.**
    - CLAIM-518 [A, the owner's U26 observation, narrowed]; its exact form
      is CLAIM-350 [A, dem] applied to histories (the endpoint
@@ -769,20 +943,31 @@ chapter states it through its held instances.
    - Deskilling: CLAIM-676 [A]; Vallor's THEORY-1847 is about military
      virtue and stands in only by CLAIM-675's note.
    - Governing capacities are the ones whose loss matters, and support
-     must preserve them: to file (F19). The recursive evaluation
-     dependence: to file (F18).
+     must preserve them: CLAIM-tmpap8r1 [P, ChatGPT (sketch); #928, F19],
+     on CLAIM-673, CLAIM-624 and CLAIM-676, using TERM-180. Tested against
+     CLAIM-1456, it keeps access, not retained individual competence (a
+     calculator need not raise the concern). The recursive evaluation
+     dependence: CLAIM-tmpx2k69 [P, ChatGPT (sketch); #928, F18], on
+     CLAIM-673 and CLAIM-727, with Claude's condition for when
+     self-supplied evaluation suffices.
 7. **Dependence versus domination.**
    - CLAIM-690 [P, Claude], with CASE-264 [P] (two workshops; the sketch's
-     A/B is its own construction, not CASE-264); collective
-     indispensability, note F20.
+     A/B is its own construction, not CASE-264). Collective
+     indispensability: the note on CLAIM-690 of 2026-12-02 (#928, F20). A
+     class can be indispensable while each member is replaceable, so
+     control over the terms of joint action sorts the dependence too.
+     Whether the claim's list of terms should name joint action waits on
+     the owner (§6c, W12).
    - TERM-124 [P], held back because CLAIM-730 calls a rule the holder.
    - CLAIM-682 [P, a model]; CLAIM-686 [A, dem].
    - Exploitation: CLAIM-670 [P]; supply that does one's work lowers one's
      terms, CLAIM-1237 [P-dem]; unused fallbacks change the terms offered,
      CLAIM-1221 [P] (14.75 → 11.25); THEORY-1483 [P] (aid and tax
      capacity) as the empirical reading.
-   - Exit needs reach: to file (F52), on CLAIM-686, CLAIM-571, CLAIM-560
-     [A, dem] and CASE-423 [P].
+   - Exit needs reach: CLAIM-tmp0aeng [P-dem, ChatGPT (sketch), the join
+     to CLAIM-686 Claude's; #928, F52], on CLAIM-686, CLAIM-571 and
+     CLAIM-560 [A, dem], grounding CASE-423 [P]. An alternative that cannot
+     be reached within budget is no exit.
 8. **Historical justice** (new). CLAIM-703 [A]; a breach can give leverage
    over its resolution, CLAIM-716 [A, on the owner's U25]; options are not
    a neutral baseline, CLAIM-747 [P].
@@ -791,11 +976,13 @@ chapter states it through its held instances.
    QUESTION-460 [O]. The text states both.
 
 **What it needs:**
-- **Gap: the chapter's claim.** No entry states "fixed standard, changed
-  relations" (F15).
-- **Gap: reliance to standing.** Narrowed by Chapter 5 and run on
-  CLAIM-671's conditional; QUESTION-538 stays open.
-- **To file:** F15, F16, F18, F19, F52, F54; notes F20.
+- **The chapter's claim** is filed: CLAIM-tmpzkgd2 (#928). It is
+  Proposed, so the chapter states it as offered.
+- **Gap: reliance to standing.** Narrowed by Chapter 5 (CLAIM-tmpd58qg)
+  and run on CLAIM-671's conditional; QUESTION-538 stays open.
+- **Filed:** CLAIM-tmpzkgd2, CLAIM-tmpw479y, CLAIM-tmpx2k69,
+  CLAIM-tmpap8r1, CLAIM-tmp0aeng, DISTINCTION-tmpkvut6; notes on
+  CLAIM-1284, CLAIM-687 and CLAIM-690 (#928).
 - **Owner's choice (step 9):** pending on two lines; the text gives both.
 
 **Rulings.** U19 ("emergence of standing"); U20.
@@ -805,8 +992,11 @@ chapter states it through its held instances.
 C_sub(5) ≈ 0.156 against C_cap(5) = 0.7 comparison. Appendix D: the
 trajectories, the taper (9.13), CASE-364's loop, CLAIM-1237 (replacing the
 sketch's stipulated 8/4/20/7), and the reliance model (CLAIM-1284: the
-equilibria 0.048, 0.689, 0.993 and the sketch's λ > 27/8 and p(0)
-criterion, both checked, once noted, F20).
+equilibria 0.048, 0.689, 0.993, and the note on CLAIM-1284 of 2026-12-02,
+#928, F20: λ > 27/8 is necessary and sufficient for some baseline to give
+three equilibria, and since p(0) has the sign of f′, the middle
+equilibrium is always a saddle). Also CLAIM-tmpw479y's two controllers
+and CLAIM-tmp0aeng's peak-cost exit, in the text.
 
 #### Chapter 7. Rightful power (new chapter)
 
@@ -823,20 +1013,44 @@ repair.
 1. **Four judgments about an authority.** CLAIM-746 [P, ChatGPT (DH)].
    Limiting rightly and who may limit are separate: CLAIM-737 [P, a model].
    Grounds for a restriction are not authority: SYNTHESIS-101 [P].
-   Exact prediction of a choice does not confer the power to make it: to
-   file (F21), resting on valid release needs a normative power,
-   CLAIM-743 [P], and CLAIM-720 [P], with Hohfeld (THEORY-1984 [P],
-   LIT-2762) as grounds. CLAIM-741 cannot carry it (A56 §3 item 4).
-   Competence and jurisdiction extend separately: to file (F26).
+   Exact prediction of a choice does not confer the power to make it:
+   CLAIM-tmpu5ncy [P, ChatGPT (sketch); #928, F21], on CLAIM-743 [P]
+   (valid release needs a normative power) and CLAIM-720 [P], with Hohfeld
+   (THEORY-1984 [P], LIT-2762) as `grounds`. **Correction (F21), to v3's
+   and v4's "CLAIM-741 cannot carry it":** CLAIM-741 does catch the
+   predictor's arrangement. Its test ranges over every protected exercise,
+   unmade choices included, so an arrangement that enacts the prediction
+   without taking the holder's exercise as input fails it as π_B does
+   (note on CLAIM-741 of 2026-12-02, Claude's check). What CLAIM-741
+   cannot settle is whether the holder keeps the power once another
+   predicts its exercise exactly; CLAIM-tmpu5ncy supplies that.
+   Whether allocating the power to such a predictor would be legitimate is
+   open, CLAIM-909's matched construction with its three readings,
+   CLAIM-911, CLAIM-912 and CLAIM-913 [all P] (Chapter 8 step 1). The
+   text keeps the three steps apart: the arrangement fails CLAIM-741's
+   test given the right; prediction does not transfer the right; the
+   legitimacy of a grant is open.
+   Competence and jurisdiction extend separately: CLAIM-tmpml1q6 [P,
+   ChatGPT (sketch); #928, F26], on CLAIM-1457 and CLAIM-743, using
+   TERM-181. Gaining influence is no valid amendment.
 2. **Decision versus challenge.** CLAIM-727 [A], the centre of
    rightful-power, with Schlager and Ostrom (THEORY-1957 [P], LIT-2761)
    corroborating.
 3. **Answerability.** Accountability rises with indispensability:
-   CLAIM-687 [A] (indispensability defined, note F20). Influence alone
+   CLAIM-687 [A]. Indispensability is defined relationally in its note of
+   2026-12-02 (#928, F20), as R₊ \ R₋, the reachable histories lost under
+   a declared withdrawal, weighted by what they realize; A gives no rule
+   for the weight, so it orders arrangements only by inclusion. Citing it
+   in the claim as the candidate measure waits on the owner (§6c, W13).
+   Influence alone
    grounds no duty to answer: CLAIM-749 [A, counter]. Answerability is
    directed: CLAIM-739 [P, a model]; SYNTHESIS-103 [P].
 4. **Objection needs six achievements together.** CLAIM-732 [P, ChatGPT
-   (DH)] (0.9⁶ ≈ 0.53, the 0.9 the sketch's).
+   (DH)] (0.9⁶ ≈ 0.53, the 0.9 the sketch's). Its "a reform that raises
+   one stage's success can lower the whole" now has a constructed
+   instance, CLAIM-tmp94qd8 (Chapter 12 step 4), which `corroborates` it
+   (note on CLAIM-732 of 2026-12-02, #928). Whether such reforms occur
+   stays open.
 5. **Time.**
    - Preempting intervention is a wrong of its own: CLAIM-723 [P];
      SYNTHESIS-098 [P] (faits accomplis).
@@ -857,7 +1071,12 @@ repair.
    normative power: CLAIM-722 [P].
 7. **Robust correctability.** Correctability is robust against
    opposition: CLAIM-724 [P] (sup inf ≤ inf sup; 0, ½, 1). Correctability:
-   TERM-085 [A]. Protected contestability: TERM-130 [P].
+   TERM-085 [A]. Collective and participant-indexed correctability come
+   apart: a correction the organization could make and no affected
+   participant can set going (note on TERM-085 of 2026-12-02, #928, F34;
+   α_J with Π restricted to one participant's policies). If the text leans
+   on the split, a DISTINCTION would hold it (§6c, W14). Protected
+   contestability: TERM-130 [P].
 8. **Blame against repair.** CLAIM-742, CLAIM-733, CLAIM-717, CLAIM-714
    [all P]; SYNTHESIS-104 [P]. Who harmed whom is not who dominated whom:
    SYNTHESIS-099 [P].
@@ -865,7 +1084,8 @@ repair.
    authorized to decide, may be challenged on), quoted as the draft's.
 
 **What it needs:**
-- **To file:** F21, F26 (with F27).
+- **Filed:** CLAIM-tmpu5ncy, CLAIM-tmpml1q6 (with DISTINCTION-tmpnhzl6);
+  notes on CLAIM-741, CLAIM-687 and TERM-085 (#928).
 - **Voices.** Six of the sketch's nine Propositions 6.1 to 6.9 are entries
   filed from ChatGPT (DH); SYNTHESIS-100 maps that thread as "mostly a
   recap of six part accounts", each grown at an owner's turn. The text
@@ -902,26 +1122,57 @@ that normative adequacy as the organization develops.
      difference, CLAIM-911, CLAIM-912 and CLAIM-913 [P]. Also CASE-264 [P]
      and CASE-283 with CLAIM-741 [P-dem]. Application: does a perfectly
      predictive assistant make the person's authority redundant (A77
-     §5.3)? F21 answers.
+     §5.3)? Answered in three parts, as corrected in v5 (F21): CLAIM-741
+     catches the arrangement that enacts the prediction, since its test
+     covers the choices the holder never makes; CLAIM-tmpu5ncy [P; #928]
+     holds that the holder keeps the power under exact prediction; whether
+     granting the power to the predictor would be legitimate is CLAIM-909's
+     open question, with CLAIM-913's reading (a) saying it would be. So
+     the text does not say the predictor's authority is ruled out, only
+     that it needs a grant prediction cannot supply.
    - Normative admissibility can only shrink the complex at fixed
      dynamics: CLAIM-1121 [A, dem] on CLAIM-582 (the sketch's Prop 5.8,
-     correctly founded).
-   - A policy-relative compatibility complex: to file (F55).
+     correctly founded), for the existential complex (the note on CLAIM-1121
+     of 2026-12-02, #928, F14; Chapter 3 step 3).
+   - A policy-relative compatibility complex: CLAIM-tmpygbwd [P-dem,
+     ChatGPT (sketch); the join and construction Claude's; #928, F55], on
+     CLAIM-347 and CLAIM-741, grounding CASE-283. Where demands include
+     rights over choices, joint realizability is a question about
+     policies, and the history complex can differ in both faces and
+     relief.
 2. **Opportunity and process.** CLAIM-352 [A], with its limit; Sen through
    THEORY-025 [P] and LIT-282 (Sen's lecture, read). Budgeted demand
    implications are antitone: CLAIM-564 [A, dem]. Scarcity makes
-   contingent trade-offs look necessary: to file (F53).
+   contingent trade-offs look necessary: CLAIM-tmpq8c9r [P-dem, ChatGPT
+   (sketch); the indistinguishability step Claude's; #928, F53], on
+   CLAIM-564 and CLAIM-586. A trade-off holding over every affordable
+   option can be an artefact of scarcity, and only a configuration beyond
+   the budget tells.
 3. **Developmental justice.**
    - CLAIM-tmpranb1 [P, ChatGPT (PES)]; the formal part is held (CLAIM-347,
      CLAIM-361). Developing effective standing as a third contribution:
-     note F20.
+     the note on CLAIM-tmpranb1 of 2026-12-02 (#928, F20), held in
+     substance by CLAIM-tmpf62fr and, as a duty, by CLAIM-624; noted, not
+     filed.
    - Joint infeasibility of justified demands does not defeat their
-     warrant, after Tessman (THEORY-1914 [P]): to file (F17). It is a
-     premise CLAIM-tmpranb1 needs.
-   - **A bridge candidate for QUESTION-tmpx3yeq [O, Claude]:** comply,
-     support, establish, CLAIM-729 [P, ChatGPT (DH)], with Scanlon's
-     establishment duty, THEORY-1977 [P] from LIT-2741 (read in NOTE-2051).
-     As an answer candidate, to file (F56).
+     warrant: CLAIM-tmpxq1nm [P, ChatGPT (sketch); #928, F17], on
+     CLAIM-725 and CLAIM-347, grounding Tessman (THEORY-1914 [P]).
+     **Correction (F17):** it is an independent hypothesis under ADR-075,
+     not derived from CLAIM-725. CLAIM-725 gives only sufficiency (joint
+     satisfiability cannot certify warrant); a collective "ought implies
+     can" is consistent with it and is this claim's defeater. The text
+     does not present it as following from CLAIM-725. It is a premise
+     CLAIM-tmpranb1 needs; adding it to that claim's `rests_on` waits on
+     the owner (§6c, W15).
+   - **A bridge candidate for QUESTION-tmpx3yeq [O, Claude]:**
+     CLAIM-tmpmshc5 [P; #928, F56], an answer candidate (`answers`
+     QUESTION-tmpx3yeq), on CLAIM-729 [P, ChatGPT (DH)] and CLAIM-tmpranb1,
+     grounding Scanlon's establishment duty, THEORY-1977 [P] from LIT-2741
+     (read in NOTE-2051). The establishment duty's content is ChatGPT
+     (sketch)'s, the answer's wording Claude's. It makes "proportionate"
+     the reachability of the relieving arrangement by permissible,
+     resource-bounded transitions, bounded by the cost to the
+     contributor.
 4. **Standing as a constraint on optimization.**
    - CLAIM-1252 [P, a model], ARG-243 [P]. Its own triple (epistemic,
      instrumental, normative recognition) is the sketch's A54 §5.3.4,
@@ -940,7 +1191,10 @@ that normative adequacy as the organization develops.
    - Holding a requirement is not being governed by it: CLAIM-027 [A],
      CLAIM-047 [A] (Frankfurt, LIT-692, by its body only).
    - Observing splits, acting merges: CLAIM-557 [A, dem]. Legibility
-     without correctability: to file (F51).
+     without correctability: CLAIM-tmp3m05m [P-dem, ChatGPT (sketch); the
+     reading into CLAIM-557's model and the derivation Claude's; #928, F51],
+     on CLAIM-557 and CLAIM-523, scoped to that model: a service can become
+     more legible while becoming less correctable.
    - Correctability's α_J: TERM-085 [A].
 6. **Justice across trajectories.**
    - CLAIM-099 [A], with CLAIM-025 [A] and CLAIM-079 [A, dem]
@@ -959,18 +1213,27 @@ that normative adequacy as the organization develops.
      capability's utility is coverage under its own future: CLAIM-1575 [A,
      dem, Claude].
    - A71 §13.24's conception and A81 §20's thesis are variants of
-     CLAIM-tmpf62fr: mapped to it (note F69), not new entries.
+     CLAIM-tmpf62fr: mapped to it in its note of 2026-12-02 (#928, F69),
+     not new entries. A71 §13.24 says "insofar as", a matter of degree;
+     A81 §20 states an objective and joins CLAIM-tmpf62fr to
+     CLAIM-tmpranb1, whether adding anything is an ADR-075 question.
+     Recording A71's wording as a revision waits on the owner (§6c, W16).
 
 **What it needs:**
-- **To file:** F17, F51, F53, F55, F56; notes F20, F69.
-- **Gap (step 3).** QUESTION-tmpx3yeq is open; F56 is a candidate. Until
-  then the text keeps CLAIM-tmpranb1's conditional form and says
-  "proportionate" is undefined.
+- **Filed:** CLAIM-tmpygbwd, CLAIM-tmpq8c9r, CLAIM-tmpxq1nm,
+  CLAIM-tmpmshc5, CLAIM-tmp3m05m; notes on CLAIM-tmpranb1 and
+  CLAIM-tmpf62fr (#928).
+- **Gap (step 3).** QUESTION-tmpx3yeq is open; CLAIM-tmpmshc5 is a
+  Proposed answer candidate. Until the owner takes it, the text keeps
+  CLAIM-tmpranb1's conditional form and offers CLAIM-tmpmshc5's reading of
+  "proportionate" as a candidate, not as held.
 
 **Rulings.** U19, U20; U13.
 
-**Derivations.** In the text: CLAIM-1121 as admissibility; CLAIM-564.
-Appendix C (relief, CLAIM-560's filtrations).
+**Derivations.** In the text: CLAIM-1121 as admissibility; CLAIM-564;
+CLAIM-tmpq8c9r's indistinguishability; CLAIM-tmp3m05m's two budgets.
+Appendix C (relief, CLAIM-560's filtrations, and CLAIM-tmpygbwd's
+policy-relative complex with its construction).
 
 ---
 
@@ -999,8 +1262,11 @@ The three routes:
   constitutional capture.
 
 The list is reconciled with CLAIM-tmpk2xsa's six questions, A58 §7.31's
-six kinds and A56 §13.2.4's four levels: the entry is the anchor and the
-others are views (note F31).
+six kinds and A71 §13.2.4's four levels in the note on CLAIM-tmpk2xsa of
+2026-12-02 (#928, F31): the entry is the anchor and the others are views.
+Composition is CLAIM-1357's mechanism and development a time axis
+(CLAIM-1355), not further questions. The three routes are a fourth view,
+also not shown exhaustive.
 
 #### Chapter 9. Composition and jurisdiction
 
@@ -1011,20 +1277,27 @@ selection and authority rather than from anyone's intent.
 
 1. **The non-composition of local alignment.** CLAIM-1357 [P, ChatGPT];
    CLAIM-tmpk2xsa [P]; CLAIM-060 [A, owner's thread]. The minimal
-   separating construction, two processes improving locally while
-   maintenance moves outside the accounting boundary and E[H] = ph with the
-   control "where the purpose is justified, reliability contributes", is
-   to be filed as a case and run (F5). A non-entailment (A58 Prop 7.4) is
-   cited to CLAIM-060 and CLAIM-760, not CLAIM-347.
+   separating construction is CASE-tmprc3o9 [P, ChatGPT (sketch)'s
+   constructions from A46 §1.2 and A58 §§7.10.1 to 7.10.3, Claude's run;
+   #928, F5]: E[H] = ph rises at rate h, and the control h = 0 ("where the
+   purpose is justified, reliability contributes") adds nothing. As in
+   Chapter 1 step 3, it needs a burden rising with what is realized (the
+   F5 correction). A non-entailment (A58 Prop 7.4) is cited to CLAIM-060
+   and CLAIM-760, not CLAIM-347.
 2. **Optimization jurisdiction.**
    - TERM-181 [P] and CLAIM-1400 [P], both ChatGPT (ACB); not
-     operationalized (LEAD-318 [O]). The four domains of a criterion: to
-     file as a distinction (F27).
+     operationalized (LEAD-318 [O]). The four domains of a criterion:
+     DISTINCTION-tmpnhzl6 [P; #928, F27], with TERM-tmpiq223,
+     TERM-tmpno7px and TERM-tmpranqq (Chapter 1 step 2). Overreach can be
+     a grant beyond competence, a grant beyond warrant, or influence beyond
+     the grant. TERM-181's two limits ("A and L are not independent"; an
+     adequate criterion needs a standard) are partly answered by its note;
+     QUESTION-485 still holds the standard.
    - The paperclip maximizer as a limiting instance: CLAIM-1398 [P, owner]
      through ARG-264 [P]. A43's CLAIM-261 misfit stays fixed.
    - A shortcut is harmless within its training family and pathological in
      the jurisdiction beyond it: CLAIM-1457 [P]. Competence and
-     jurisdiction extend separately: F26.
+     jurisdiction extend separately: CLAIM-tmpml1q6 [P; #928, F26].
 3. **Apparent objectives** (new; the largest held material v2 lacked).
    - An apparent objective can have four sources (explicit, institutional,
      selectional, descriptive): CLAIM-1396 [P, ChatGPT], with Claude's
@@ -1051,7 +1324,7 @@ selection and authority rather than from anyone's intent.
    - Greedy agency: TERM-179 [P, the owner's phrase, U29 of MCS; its two
      senses ChatGPT's]. Increasing patience does not correct inappropriate
      jurisdiction, which answers a myopia reading of the paperclip problem.
-   - Geirhos et al. (2020) is unregistered (F70).
+   - Geirhos et al. (2020), LIT-tmpumlu7 [D, unread; #929, F70].
 
 #### Chapter 10. Measurement and evaluation
 
@@ -1075,11 +1348,20 @@ assurance is displaced.
    - The Goodhart effect corrupts the measure, the Campbell effect the
      measured: DISTINCTION-003 [P]; TERM-183 [P], TERM-190 [P].
    - SEO is adversarial and causal Goodhart: CLAIM-1397 [P] (Manheim and
-     Garrabrant unregistered, F70).
+     Garrabrant, LIT-tmpoos1z [D, unread; #929, F70]).
    - Performative stability is the Campbell effect with the Goodhart
-     effect removed: CLAIM-1410 [P]. A79 objects that stability does not
-     remove every Goodhart sense; to file as an objection, or a note fixing
-     TERM-183's sense (F59). Kept distinct from CLAIM-1375's four failures.
+     effect removed: CLAIM-1410 [P]. Its objection, filed: CLAIM-tmpvz8qw
+     [P-dem, counter, Claude; #928, F59], objecting to CLAIM-1410 in
+     TERM-183's sense. A Bayes-optimal ranking at its stable point is right
+     about at most 69% of pages, and its signal keeps 0.22 of the one bit it
+     carried before use. What retraining removes is the lag, not the lost
+     information, which meets CLAIM-1410's own defeat condition. Its
+     second half (the Campbell effect at stability, the gap to the
+     performative optimum) is untouched. The text tells CLAIM-1410's first
+     half with the objection beside it. Restating it ("removes the lag"),
+     with Goodhart removal left to signals costly to forge (CLAIM-1397),
+     waits on the owner (§6c, W17). Kept distinct from CLAIM-1375's four
+     failures.
    - Perdomo et al. (LIT-1336, read in NOTE-1044): THEORY-861 [A],
      THEORY-839 [A], the literature U23's walk wants on the page.
    - Self-confirming kinds: CLAIM-402 [A] (two fixed points, 0.1 and 0.9).
@@ -1106,12 +1388,24 @@ assurance is displaced.
    - Perspectives help only if failures are independent: CLAIM-1002 [P],
      with Claude's check (0.84 − 0.24ρ).
    - An evaluator captured by the evaluated, run: CASE-401 [A].
-   - The evaluation-aware construction: to file (F28), with CASE-431 [P] as
-     its case and LIT-2656 (*Simple probes can catch sleeper agents*) as a
-     registered neighbour. Signal-only against substantive realization
-     (reward 12, costs 10 and 2, detection p > 2/3): to file as a case
-     (F58), grounding CLAIM-1393's first remedy.
-   - Respect for standing is not confirmation: to file (F29).
+   - The evaluation-aware construction: CLAIM-tmpomjnt [P-dem for the
+     construction, its remedies interpretive; ChatGPT (sketch), Claude's
+     enumeration of the four policies; #928, F28]. An evaluation the
+     process always detects passes a policy that complies only when it
+     detects one exactly when it passes one that complies throughout; only
+     evidence from indistinguishable operation, or not routed through the
+     process, can exclude it. CASE-431 [P] (Volkswagen) is its non-AI
+     precedent, and LIT-2656 (*Simple probes can catch sleeper agents*) a
+     registered neighbour.
+   - Signal-only against substantive realization: CASE-tmpbgx9i [P,
+     ChatGPT (sketch)'s construction, Claude's rerun with varied
+     assumptions; #928, F58] (reward 12, costs 10 and 2, detection
+     p > 2/3), with ARG-tmp4kqo6 [P, Claude; #928]: by existence, raising
+     detection can make substantive work pay, the first of CLAIM-1393's
+     remedies, and nothing about whether detection is affordable.
+   - Respect for standing is not confirmation: CLAIM-tmp0cmvc [P, ChatGPT
+     (sketch); #928, F29], on CLAIM-738, tested against CLAIM-1252 and
+     CLAIM-1446.
 
 #### Chapter 11. Erosion and capture
 
@@ -1123,9 +1417,20 @@ with no signal falsified and no component failing its criterion.
     - CLAIM-673 [A]; CLAIM-464 [A]; CLAIM-1331 [P]; CLAIM-1256 [P].
     - Beside CLAIM-673, its dynamics: CLAIM-602, CLAIM-605 [A, dem];
       CLAIM-1237 [P-dem].
-    - Capacity erosion makes weakening pay: the provider gains continuation
-      value without intending it. To file (F30), with its coupled model
-      run before it is told as derived.
+    - Capacity erosion makes weakening pay: CLAIM-tmpwtzvu [P-dem, ChatGPT
+      (sketch); the coupled model and run Claude's; #928, F30], on
+      CLAIM-602 and CLAIM-tmp8dbp9. Substituting raises the provider's
+      continuation value; a forward-looking provider pays a premium to
+      substitute (0.118 at δ = 0.9), and a myopic one reaps the gain
+      unsought (C falls to 0.035 against 0.769). **Correction (F30):** the
+      premium comes from the stipulated binding term κ (a more capable
+      organization's requirements bind harder): with κ = 0 it vanishes at
+      every δ. The parameters are CLAIM-602's invented ones and the payoff a
+      toy, so the text gives the signs and the vanishing premium as the
+      result, not the magnitudes. The reflexive trap (review drawing on the
+      eroding capacity: 76.8% of runs end below 0.1, against 14.3% with an
+      outside reviewer) is the run's, CLAIM-673's interpretively. The text
+      never cites CLAIM-1287 for it.
     - Restoring conditions need not restore capacity: CLAIM-463 [A, dem],
       the held ground under CLAIM-1561 [P], whose model argument is
       Rejected (ARG-275 [R]); CLAIM-1561 rests on CLAIM-1559, not
@@ -1140,15 +1445,20 @@ with no signal falsified and no component failing its criterion.
       corrects: CLAIM-1558 [P, ChatGPT (HPF)]. Affective costs: CLAIM-1559,
       CLAIM-1565 [P, ChatGPT (HPF)]. A fall in visible coordination cost can
       be several things: CLAIM-1557 [P].
-    - The burden–reporting loop joining CLAIM-1558 to CLAIM-1544 and
-      CLAIM-1571: to file (F60). Its "apparent alignment improvement"
-      bears on Chapter 1.
+    - The burden–reporting loop: CLAIM-tmpg32vy [P, ChatGPT (sketch);
+      #928, F60], on CLAIM-1558 and CLAIM-1544. Displaced burdens lower p
+      while D stays, so R = pD improves as correction fails, with no one
+      suppressing anything. Its "apparent improvement in alignment" bears
+      on Chapter 1.
     - Overconsolidation: CLAIM-758 [P, **owner**, U22], CASE-294 [P,
       designed, not run].
-3. **Differential development** (new). Production outrunning assurance,
-    retention outrunning representational revision: a route with no
-    defective optimizer. To file (F10), on QUESTION-471 [O], beside
-    CLAIM-1528 and CLAIM-673.
+3. **Differential development** (new). CLAIM-tmpsegz4 [P, ChatGPT
+    (sketch); #928, F10], filed after a search of the gamed-evaluators
+    line: misalignment can be the uneven development of an organization's
+    functions, none defective (production outrunning assurance, retention
+    outrunning representational revision, enforcement outrunning inquiry).
+    It generalizes CLAIM-1355 [P], which holds the governing pair, and
+    bears on QUESTION-471 [O], beside CLAIM-1528 and CLAIM-673.
 4. **Precedence without falsification** (new). Capture and addiction as
     precedence regimes: SYNTHESIS-133 [P]. A stimulus can capture
     regulatory precedence without falsifying the signal: CLAIM-1465 [P].
@@ -1171,13 +1481,20 @@ with no signal falsified and no component failing its criterion.
       CLAIM-1363 [P, counter], which ARG-269 [P] says the evidence weakly
       favours; CLAIM-1452 fits the order-independence finding better than
       CLAIM-1438. The discriminating experiment is not run.
-    - Selectional convergence (CLAIM-1359, Chapter 9 step 3) beside Bostrom
-      (LIT-3309 [D]) in Chapter 1.
+    - Selectional convergence (CLAIM-1359, Chapter 9 step 3) beside
+      Bostrom: his 2012 paper, LIT-3309 [D], and *Superintelligence* (2014),
+      LIT-tmp6k8aa [D, unread; #929, F70]. v4 cited only LIT-3309, which is
+      the 2012 paper.
 
 **What Chapters 9 to 11 need:**
-- **To file:** F5, F10, F26, F27, F28, F29, F30, F58, F59, F60; note F31.
-- **Model to run:** F5's construction with its control; F30's coupled
-  erosion model.
+- **Filed:** CASE-tmprc3o9, CLAIM-tmpsegz4, CLAIM-tmpml1q6,
+  DISTINCTION-tmpnhzl6 with its three terms, CLAIM-tmpomjnt,
+  CLAIM-tmp0cmvc, CLAIM-tmpwtzvu, CASE-tmpbgx9i with ARG-tmp4kqo6,
+  CLAIM-tmpvz8qw, CLAIM-tmpg32vy; notes on CLAIM-tmpk2xsa, CLAIM-1357,
+  CLAIM-1410 and TERM-181 (#928). Registered: LIT-tmpumlu7, LIT-tmpoos1z,
+  LIT-tmp6k8aa (#929).
+- **Models run** (§4): CASE-tmprc3o9 with its controls; CLAIM-tmpwtzvu's
+  coupled erosion model, with κ = 0 as its control.
 - **Tension (Chapter 11 step 5).** Whether CLAIM-1287 should rest on CLAIM-tmp8dbp9
   waits on the owner (§6c, C4).
 - **Gap (Chapter 10 step 3).** "Inappropriate" capture has no standard.
@@ -1188,14 +1505,17 @@ with no signal falsified and no component failing its criterion.
 inside the model" to the paperclip material); U23.
 
 **Derivations.** In the text: the four failures; Prop 7.1; the watermark
-(CASE-416); the fibre lemma; the non-composition construction; 1/(4C)
-(V₁ = 0.25 at C = 1); the performative contraction, as a reading; F58's
-threshold. Appendix E: CLAIM-tmp8dbp9 and its check. Appendix K: reporting,
-silence, the two lock-ins and CLAIM-340. Appendix R (organizational
-objectives): CLAIM-434 with its longest-path construction, CLAIM-436, the
-replicator step behind CLAIM-1359 (not held; filed or derived first), and
-Prop 7.3 with its converse. Appendix D: CLAIM-602's disuse model as used in
-F30.
+(CASE-416); the fibre lemma; the non-composition construction
+(CASE-tmprc3o9); 1/(4C) (V₁ = 0.25 at C = 1); the performative
+contraction, as a reading, with CLAIM-tmpvz8qw's 69% and 0.22 bit;
+CLAIM-tmpomjnt's four policies; CASE-tmpbgx9i's p > 2/3. Appendix E:
+CLAIM-tmp8dbp9 and its check, and CLAIM-tmpwtzvu's coupled model, its
+κ = 0 control and the reflexive trap. Appendix K: reporting, silence, the
+two lock-ins, CLAIM-340 and CLAIM-tmpg32vy's loop. Appendix R
+(organizational objectives): CLAIM-434 with its longest-path
+construction, CLAIM-436, the replicator step behind CLAIM-1359 (not held;
+filed or derived first), and Prop 7.3 with its converse. Appendix D:
+CLAIM-602's disuse model as CLAIM-tmpwtzvu uses it.
 
 ---
 
@@ -1218,8 +1538,12 @@ budget, and it can enable what it governs.
 QUESTION-545]: a design objective and fourteen requirements, R1 to R14,
 each tied to an entry. The sketch's and the audits' other numberings (A81's
 R1 to R18, A83's R1 to R20) are not imported; A83's R19 is R13 and its R20
-is R14, and A81's additions go in a note in CLAIM-1453's own numbering
-(F63).
+is R14. CLAIM-1453's note of 2026-12-02 (#928, F63) maps A81's eighteen
+into its numbering: five have no counterpart (A81's R2, R3's standing,
+R15, R16, R18), and R5 to R8 none as requirements. Adding the five as R15
+to R19, with A81 §15.1's composed scenarios among the tests, waits on the
+owner (§6c, W18). Until then the text cites R1 to R14 only, and names the
+five as A81's.
 
 **Device.** Each step names, beside its requirement, the "additional
 condition" it needs (A73 §9's column): what must hold for the prescription
@@ -1234,7 +1558,8 @@ gap asks for.
    in every setting"].
 2. **Mechanisms for relieving justified incompatibility.**
    CLAIM-tmpranb1 [P]; CLAIM-1121 [A]; CLAIM-361 [A]. Governing functions
-   compete with production in the same complex (F33).
+   compete with production in the same complex: CLAIM-tmp2nu09 [P; #928,
+   F33] (Chapter 4 step 7).
 3. **Bound the authority of productive optimization** (R3; A43's Result 5).
    - CLAIM-1252 [P]; TERM-181 [P]; CLAIM-1334 [P].
    - CLAIM-282 [A, dem, role granted] is the negative result; CLAIM-502
@@ -1246,7 +1571,21 @@ gap asks for.
      CLAIM-1393's three remedies [P].
    - Overload caps timely challenges: CLAIM-705 [P-dem], CASE-316 [P,
      executed]. Raising recognition can lower end-to-end correction at
-     fixed review capacity: to file (F32).
+     fixed review capacity: CLAIM-tmp94qd8 [P-dem, the thesis ChatGPT
+     (sketch)'s, the queueing run and its condition Claude's; #928, F32],
+     on CLAIM-523, CLAIM-705 and CLAIM-704. **Correction (F32):** it holds
+     under first-come review only. There timely correction peaks near
+     p = 0.3 (0.247), falls before capacity (0.143 at p = 0.45) and
+     collapses past it. Under CLAIM-704's order, which passes over findings
+     it can no longer finish, raising recognition keeps raising timely
+     correction toward μ/D = 0.5. So the prescription is the order of
+     review, capacity or class repair (CLAIM-tmpj6rbi), never less
+     recognition.
+   - Assurance can fail in common mode through a shared observation map,
+     not only shared dispositions (note on CLAIM-1241 of 2026-12-02, #928,
+     F34, by CLAIM-535): evaluators who merge the same circumstances fail
+     together. Revising CLAIM-1241 to cover both routes waits on the owner
+     (§6c, W19).
    - Silence from fear and from futility are separate: CLAIM-1545 [P,
      ChatGPT (HPF), empirical]. Safety to challenge is not safety within:
      CLAIM-1550 [P, ChatGPT (HPF)].
@@ -1255,7 +1594,7 @@ gap asks for.
      "independent evaluation".
    - Four governance architectures, federated: CASE-415 [A]. The
      self-protecting sentry, run: CASE-346 [A].
-   - The recursive evaluation dependence (F18).
+   - The recursive evaluation dependence: CLAIM-tmpx2k69 [P; #928, F18].
    - Detection, judgment, authorization and enforcement are kept apart.
 5. **Govern dependence** (R10).
    - CLAIM-687 [A]; CLAIM-673 [A]; CLAIM-605's three points [A, dem];
@@ -1265,11 +1604,15 @@ gap asks for.
    - Constitutional capability: TERM-180 [P].
    - A second-order duty of answerability, borne by controllers:
      CLAIM-624 [P], CLAIM-876 [P].
-   - Support must preserve the capacities constitutive of standing (F19).
+   - Support must preserve the capacities constitutive of standing:
+     CLAIM-tmpap8r1 [P; #928, F19], effectively available, personally or
+     through accountable alternatives.
 6. **Temporal adequacy.**
    - CLAIM-1152 [A, dem]; CLAIM-1070 [P]; CLAIM-422 [A]; CLAIM-740 [A];
      CLAIM-1355 [P].
-   - What counts as noise must be governed: CLAIM-1040 [A].
+   - What counts as noise must be governed: CLAIM-1040 [A]. Frequency does
+     not fix normative importance: a rare or fast demand may need TERM-115's
+     readiness, which no filter gain gives (note on CLAIM-1152, W8).
    - Preempting intervention: CLAIM-723 [P]. The friction dispute,
      CLAIM-710 against CLAIM-711 [counter], with TERM-125, kept open.
      CLAIM-730 [P, supposed].
@@ -1298,9 +1641,13 @@ gap asks for.
      1/1/3.
 9. **Selectively accumulate constraints and individuate obstructions.**
    CLAIM-761 [A]; CLAIM-tmpe9pqt [P]; CLAIM-tmp9xli3 [P]. Governance as
-   an enabling constraint, which lowers the per-task cost of governing and
-   so makes new delegation realizable with its requirements kept: to file
-   (F23), with its composition rule declared (CLAIM-1115).
+   an enabling constraint: CLAIM-tmp2lsj8 [P, ChatGPT (sketch); the
+   composition-rule clause and the limit from CLAIM-582 Claude's; #928,
+   F23], on CLAIM-761, CLAIM-1115 and CLAIM-1524. Acquired governance that
+   lowers the per-task cost of governing can make delegation realizable at
+   the same budget with its requirements kept, relative to a declared
+   composition rule, net of the mechanism's own cost, and never by
+   dropping a requirement.
 10. **Privacy, protected spheres and legitimate opacity** (new; R13).
     Observability is also a surface for domination: CLAIM-1251 [P,
     **owner**]. CLAIM-749 [A, counter]. CLAIM-1268 [P].
@@ -1328,14 +1675,17 @@ gap asks for.
 - **Gap: positive grounding.** Met by the "additional condition" column;
   where a prescription's only ground is a Part III failure, the draft says
   so.
-- **To file:** F18, F19, F23, F32, F33; note F63.
+- **Filed:** CLAIM-tmpx2k69, CLAIM-tmpap8r1, CLAIM-tmp2lsj8,
+  CLAIM-tmp94qd8, CLAIM-tmp2nu09; notes on CLAIM-1453, CLAIM-1241 and
+  CLAIM-1152 (#928).
 - **Placement (step 12):** kept here, as prescription; Chapter 8 step 6
   states its normative half.
 
 **Rulings.** U18 (prescriptions apart from Luria); U19, U20.
 
 **Derivations.** In the text: CLAIM-732's chain (Chapter 7); CLAIM-662;
-TERM-085's α_J; the 0.7/1.3 reach threshold. Appendix G (delegation
+TERM-085's α_J; the 0.7/1.3 reach threshold; CLAIM-tmp94qd8's table, both
+orders of review. Appendix Q: CLAIM-tmp94qd8's queueing run. Appendix G (delegation
 invariants, with A79's three-operator instance: g_A = 1/(1+η) against
 1/(1+η+η²)); Appendix H (temporal filtering); Appendix I (reach and
 reserves, with CLAIM-581 and CLAIM-1439); Appendix F (penalized discovery);
@@ -1397,7 +1747,7 @@ case; the order of the two routes to the thesis is question 3.
 3. **Memory keeps normative history.** CLAIM-518 [A] with its
    factorization (CLAIM-350); CLAIM-tmp0eior [P, ChatGPT (PES)]. Judging
    relief needs a retained reference profile and a history of amendment:
-   F13 (from Chapter 4).
+   CLAIM-tmpscmr2 [P; #928, F13] (from Chapter 4).
 4. **The economics of retained work** (new; the gap A62-A64 found, filled
    with held entries).
    - The filing rule: CLAIM-303 [A]; its counter CLAIM-308 [A, dem] (ratio
@@ -1415,10 +1765,23 @@ case; the order of the two routes to the thesis is question 3.
    - Acquisitions valued by their effects on later ones: CLAIM-756 [P-dem],
      CASE-295 [P]; three learner frontiers, CLAIM-754 [P]; overconsolidation,
      CLAIM-758 [P, **owner**, U22 of "Topological protection explained"].
-   - The developmental objection to fixed schemas: a schema can be
-     operationally adequate and developmentally inadequate (A50). A second
-     route to CLAIM-tmpyignp, independent of CLAIM-535; to file (F9), with a
-     model to run.
+     A62's grammar analogue of overconsolidation stays the research
+     question A62 calls it: CLAIM-tmpjdp78 compares designs, not a time
+     course, so it corroborates neither CLAIM-758 nor the analogue (note on
+     CLAIM-758 of 2026-12-02, #928, F42).
+   - The developmental objection to fixed schemas: CLAIM-tmpjdp78 [P-dem,
+     ChatGPT (sketch)'s wording, Claude's construction; #928, F9], on
+     CLAIM-754 and CLAIM-571, grounding CASE-tmp0z8c6. A schema can be
+     operationally adequate and developmentally inadequate: with c = 1,
+     m = ½, W = 6, s = 6/5, the consolidated schema (k = 4) serves now at
+     7.2 against 8, and needs 14.2 against 9 to be amended with service
+     kept. **Correction (F9):** the separation is produced by one term, the
+     upkeep m of compiled operations per class, and holds exactly when
+     2m < s < 5m (20,000 random draws agree). With m = 0 it vanishes. So
+     the construction shows the possibility, not that memories have it.
+     It is the second route to CLAIM-tmpyignp, ARG-tmp5czyd [P, Claude's
+     wording; #928], independent of CLAIM-535, sharing ARG-tmp19ven's
+     unheld step 2.
 5. **Pragmatic transport, drift and anchoring** (from
    from-obstruction-to-reorganization §5, reproduced).
    - Iterated transmission converges on the transmitters: CLAIM-270 [A,
@@ -1441,22 +1804,42 @@ case; the order of the two routes to the thesis is question 3.
      ARG-tmp19ven step 1 (critical question 1). The held premises without a
      memory exclusion carry most of it: CLAIM-350 and CLAIM-152 [A, dem].
      The w₁/w₂/w₃ case: {12}{3} and {1}{23} adequate, incomparable.
-   - The one-bit construction: two fair bits and a one-bit budget,
-     expected errors (1 − p)/2 and p/2 swapping at p = 1/2. To file as a
-     case and run (F35); simpler than A41's two-user case and free of
-     CLAIM-535's scope problem.
+   - The one-bit construction: CASE-tmp6mjgp [P, ChatGPT (sketch)'s
+     construction, Claude's run; #928, F35]. Two fair bits and a one-bit
+     budget: expected errors (1 − p)/2 and p/2 swap at p = 1/2, where every
+     encoder splitting one state from three ties, those keeping neither bit
+     included (Claude's addition). With two bits, or X₂ = X₁, no reversal.
+     It instances ARG-tmp19ven step 1 without CLAIM-535's scope problem.
+   - The two-user case, run: CASE-tmplu4io [P, A41's partitions, Claude's
+     acceptable sets and run; #928]. Each user's coarsest adequate schema
+     is unique (AB|CD, AC|BD), they are incomparable, and no two-class
+     schema serves both; an instance, not a result about real users.
+   - Its time-varying case, run: CASE-tmp0z8c6 [P, Claude; #928]. A change
+     that splits a merged class breaks the schema, and one that splits none
+     does not; keeping service while migrating needs a third class at the
+     peak (CLAIM-571's B* = 3). The count of 32 breaking profiles of 81 is
+     under a uniform choice, not the typicality critical question 2 asks
+     about.
    - Classes regroup when the resource trade-off moves: CLAIM-387 and
-     CLAIM-392 [A, dem] (β ≈ 6.91, 9.26, 16.06). Scoped claim or note
-     (F36).
+     CLAIM-392 [A, dem] (β ≈ 6.91, 9.26, 16.06), cited directly. "Schemas
+     restructure, not refine, as budgets move" was **not filed (F36)**: it
+     fails ADR-075, being CLAIM-387 and CLAIM-392 read through critical
+     question 1's mapping. The note on ARG-tmp19ven of 2026-12-02 (#928)
+     proposes adding CLAIM-387 and CLAIM-392 to ARG-tmp19ven's `rests_on` as
+     premises of step 1; that waits on the owner (§6c, W20).
    - A lossless archive does not defeat the thesis: CLAIM-455 [A, dem] (the
-     parity case) and CLAIM-304 [A, dem].
+     parity case) and CLAIM-304 [A, dem], now told as the held answer to
+     the argument's "what it does not show" (note on ARG-tmp19ven).
 9. **Requirements develop through cooperation.**
    - ARG-tmp19ven step 2; CLAIM-470's last clause.
    - The owner's CLAIM-1580 [A] and CLAIM-1575 [A, dem] (coverage 0, 0.27,
-     0.045). The join to a consumer's requirements is to be filed (F61,
-     A81's M1): a service should help consumers acquire capabilities whose
-     value they could not specify beforehand, without treating that as a
-     warrant for sovereignty (CLAIM-727, CLAIM-737).
+     0.045). The join to a consumer's requirements is CLAIM-tmp997s9 [P,
+     ChatGPT (sketch); #928, F61, A81's M1], on CLAIM-1575, CLAIM-1580,
+     CLAIM-727 and CLAIM-737: a service should help consumers acquire
+     capabilities whose value they could not specify beforehand, without
+     treating that as a warrant for sovereignty. It is a normative join,
+     not the held premise step 2 lacks: no held result says requirements
+     develop through use.
 10. **Representational friction individuates an obstruction.**
     CLAIM-tmp9xli3 [P]; CLAIM-419 [A, counter, empirical, **owner**]. The
     peak cost of migrating a grammar: QUESTION-tmpicnor [O].
@@ -1464,42 +1847,72 @@ case; the order of the two routes to the thesis is question 3.
     - CLAIM-tmpjy3cm [P, ChatGPT (PES)], on CLAIM-535, CLAIM-403 and
       CLAIM-523. Its held example: two members, one total, CASE-110 [A].
     - Its demonstrated premise: one status for two objects expresses only
-      the diagonal (to file, F43).
-    - The cost of formalization falls on the claimant: to file (F37).
-    - Formal amendment authority and constitutional reach diverge: F38
-      (Chapter 14).
-12. **Keep unresolved obstructions.** CLAIM-tmpe9pqt [P]. Deletion against
-    historical accountability: to file as a question (F41).
+      the diagonal, CLAIM-tmpyogvn [P-dem, ChatGPT (sketch); #928, F43].
+      Adding it to CLAIM-tmpjy3cm's `rests_on` waits on the owner (§6c,
+      W21); its note says CLAIM-tmpyogvn is the representation-side floor,
+      CLAIM-535 the observation side.
+    - The cost of formalization falls on the claimant: CLAIM-tmpc0iug [P,
+      ChatGPT (sketch); #928, F37], on CLAIM-760 and CLAIM-523, beside
+      CLAIM-1117.
+    - Formal amendment authority and constitutional reach diverge:
+      CLAIM-tmp226pa [P; #928, F38] (Chapter 14 step 7). A schema evolves
+      with its user only as far as the user can reach a revision.
+12. **Keep unresolved obstructions.** CLAIM-tmpe9pqt [P]. The
+    disappearance of manifestations is not resolution: its note of
+    2026-12-02 (#928, F42) carries CLAIM-361's fixed reference to memory,
+    so the resolution conditions are what let a memory judge relief.
+    Deletion against historical accountability: QUESTION-tmpelcox [O,
+    Claude's wording from ChatGPT (sketch)'s; #928, F41], sharpening
+    QUESTION-552's third part into a normative conflict with
+    CLAIM-tmp0eior's historical accountability and the record's
+    retirement by status.
 13. **The individual user** (the first running case).
-    - Personal alignment is not preference prediction: F39. A model of the
-      user is not a memory governed with the user: F46. A memory is judged
-      by the capability trajectory it leaves its user (CLAIM-675 applied):
-      F57. Residual control over the schema: note F50 on CLAIM-728.
+    - Personal alignment is not preference prediction: CLAIM-tmps9rwu [P;
+      #928, F39], on CLAIM-tmp5k0lc and CLAIM-tmpus27d. A model of the user
+      is not a memory governed with the user: CLAIM-tmpus27d [P; #928,
+      F46], on CLAIM-tmpjy3cm. A memory is judged by the capability
+      trajectory it leaves its user, governing capability included:
+      CLAIM-tmpysdwx [P; #928, F57], on CLAIM-675 and CLAIM-673. All three
+      ChatGPT (sketch)'s. Residual control over the schema: the note on
+      CLAIM-728 (#928, F50; W11).
 14. **A general framework, not a universal schema.**
-    - CLAIM-tmpyignp [P, **owner**, U21], by ARG-tmp19ven [P] and F9's
-      route; incremental formalization, Shipman and Marshall (LIT-756),
-      reached through CLAIM-181 [P, counter] (edge §6c).
+    - CLAIM-tmpyignp [P, **owner**, U21], by ARG-tmp19ven [P] and
+      ARG-tmp5czyd [P; #928]; incremental formalization, Shipman and
+      Marshall (LIT-756), reached through CLAIM-181 [P, counter] (edge
+      §6c). Both routes share the unheld step that requirements develop
+      through use (ARG-tmp19ven's step 2).
     - CLAIM-tmp0w4g2 [P]. Outside corroboration: THEORY-1771 [P]; MemGPT
       LIT-3269 [D].
     - Designed, not run: CLAIM-667, CLAIM-665 [P, empirical], LEAD-085,
       LEAD-tmpqr4ci, LEAD-293, LEAD-294, LEAD-307, LEAD-289 [O].
 
 **What it needs:**
-- **To file:** F9, F13, F35, F36, F37, F39, F41, F43, F46, F57, F61; note
-  F50.
-- **Models to run** (§4, analysis plan): the one-bit case, the two-user
-  case and its time-varying case, and F9's schema with a better
-  operational and a worse developmental frontier.
-- **Order:** question 3.
+- **Filed:** CLAIM-tmpjdp78 with ARG-tmp5czyd, CLAIM-tmpscmr2,
+  CASE-tmp6mjgp, CASE-tmplu4io, CASE-tmp0z8c6, CLAIM-tmpc0iug,
+  CLAIM-tmps9rwu, QUESTION-tmpelcox, CLAIM-tmpyogvn, CLAIM-tmpus27d,
+  CLAIM-tmpysdwx, CLAIM-tmp997s9; notes on ARG-tmp19ven, CLAIM-728,
+  CLAIM-758, CLAIM-tmpe9pqt and CLAIM-tmpjy3cm (#928). Not filed: F36
+  (ADR-075; step 8).
+- **Models run** (§4, analysis plan, item 2): the one-bit case, the
+  two-user case and its time-varying case, and CLAIM-tmpjdp78's schema
+  with a better operational and a worse developmental frontier.
+- **Gap kept: requirements develop through use.** Both routes to
+  CLAIM-tmpyignp need it, and no held result states it (ARG-tmp19ven step
+  2). CLAIM-tmp997s9 does not supply it.
+- **Order:** question 3. The note on ARG-tmp19ven reads the justice-first
+  route (A60) as an alternative ordering of the same premises, not a
+  second route; it inherits the same gap.
 
 **Rulings.** U21 (the owner's, at the scale of one LLM); U23; the owner's
 rulings of 2026-12-02 on prior drafts and gaps (log, v3).
 
 **Derivations.** In the text: the cockpit; CLAIM-535's criterion; the
-one-bit case; the parity case; CLAIM-387's thresholds. Appendix J (observation
-classes and schemas, with CLAIM-350, CLAIM-387, CLAIM-392, CLAIM-455,
-CLAIM-1427 and the constructions, run); Appendix S (the economics of
-retained work).
+one-bit case (CASE-tmp6mjgp); the parity case; CLAIM-387's thresholds;
+CLAIM-tmpjdp78's table and its condition 2m < s < 5m. Appendix J
+(observation classes and schemas, with CLAIM-350, CLAIM-387, CLAIM-392,
+CLAIM-455, CLAIM-1427 and the constructions, run: CASE-tmp6mjgp,
+CASE-tmplu4io, CASE-tmp0z8c6); Appendix S (the economics of retained
+work, with CLAIM-tmpjdp78's sweep and controls).
 
 #### Chapter 14. Constitutional steering and organizational learning
 
@@ -1525,14 +1938,31 @@ to be maintained.
    - CLAIM-720 [P]; CLAIM-1220 [P]; QUESTION-481 [O].
    - Ostrom's operational against collective-choice rights (THEORY-1957)
      as outside material; it does not order the layers.
-   - A rule in a model's context: precedence does not settle effect where
-     the model classifies applicability. To file (F40), the record's
-     answer to Constitutional AI.
+   - What orders the layers is open: QUESTION-tmpe2wvr [O, Claude; #928,
+     G2]. Amendment, precedence and jurisdiction over classification could
+     each order them and need not agree. CLAIM-057, CLAIM-086, CLAIM-720,
+     CLAIM-1220, QUESTION-481 and THEORY-1957 bear on it and do not settle
+     it, so no claim is filed.
+   - A rule in a model's context: CLAIM-tmptkuii [P-dem, ChatGPT (sketch);
+     #928, F40], on CLAIM-057 and CLAIM-086, with ARG-001's construction.
+     Where the governed model classifies whether a circumstance falls
+     under a rule, the rule's precedence does not settle its effect: a
+     change of classification widens what is permitted with the rule and
+     its precedence intact. Filed as a claim, not a note on CLAIM-086, so
+     that the manuscript's answer to constitution-carried steering has its
+     own entry. Constitutional AI (Bai et al. 2022), LIT-tmpbl74e, and
+     Collective Constitutional AI, LIT-tmps6v3b [both D, unread; #929],
+     are what it answers; the text cites them as unread.
 4. **Protection is not immunity to inquiry** (new). A miscalibrated
    protected beacon bounds correction: CLAIM-1185 [A, dem, counter], with
    CASE-390 [A] (0.044, 0.360, 0.122; radius 0.114; 40 seeds).
-5. **Constitutional provenance.** Dependency-aware authorization: note
-   F42 on CLAIM-1390. CLAIM-664 [A, dem]; CLAIM-293 [A, dem, granted].
+5. **Constitutional provenance.** Dependency-aware authorization: the note
+   on CLAIM-1390 of 2026-12-02 (#928, F42) adds necessary grounds against
+   corroboration (the record's `rests_on` against `corroborates`, carried
+   to permissions) and flagging against deciding (CLAIM-664's rule). A64's
+   P₁ to P₃ table is stipulated, so the gap that no record carries a
+   permission's dependency stands. CLAIM-664 [A, dem]; CLAIM-293 [A, dem,
+   granted].
 6. **Constitutional inquiry.** CLAIM-tmpee999 [P]; CLAIM-419 [A, counter].
 7. **Authority over amendment.**
    - CLAIM-tmpv22i3 [P]; its held base: regime, governance and capacity
@@ -1540,7 +1970,11 @@ to be maintained.
      adds self-revision, CLAIM-485 [A]; capture through evidence, CLAIM-404
      [A].
    - CLAIM-727 [A]; CLAIM-1371 [P]; CLAIM-624 [P].
-   - Formal amendment authority and reach diverge: F38.
+   - Formal amendment authority and reach diverge: CLAIM-tmp226pa [P,
+     ChatGPT (sketch); #928, F38], on CLAIM-571 and CLAIM-523. Physically
+     reachable, reachable by authorized transitions and normatively
+     appropriate to reach are three sets, so enlarging reach is not by
+     itself an improvement in justice.
    - LIT-1039, with THEORY-223.
 8. **Constitutional learning.** TERM-tmpxyfw6 [P]; CLAIM-424 [A].
    Programmable or self-governing (from-obstruction-to-reorganization
@@ -1551,25 +1985,33 @@ to be maintained.
    TERM-180 [P]. Identity across change: CLAIM-329, CLAIM-328, CLAIM-421
    [A] (from-obstruction-to-reorganization §5.6).
 10. **A distributed alignment architecture.** CLAIM-1390 [P]; CLAIM-1429
-    [P]. Its limits: CLAIM-1241 [P]; CLAIM-1139 [A]; representation is
-    not enforcement. An organization's alignment capacity can outlast its
-    model: to file (F47), defeated if LEAD-227's comparison shows no
-    transfer. Inheritance across model replacement: lead to file (F62).
+    [P]. Its limits: CLAIM-1241 [P] (with its second, representational
+    common-mode route, W19); CLAIM-1139 [A]; representation is not
+    enforcement. An organization's alignment capacity can outlast its
+    model: CLAIM-tmpra2ym [P, ChatGPT (sketch); #928, F47], on
+    CLAIM-tmp0w4g2 and CLAIM-1390; CASE-348's finding (a record carried
+    nothing to an improver that did not read it) narrows its last clause.
+    Inheritance across model replacement: LEAD-tmpw557e [O, ChatGPT
+    (sketch)'s design, Claude's estimand; #928, F62], a two-by-two of model
+    and developed organization under disturbance.
+    - Distribution as relocation, and its reply: Chapter 16 step 3
+      (CLAIM-tmp6bim1, CLAIM-tmpjw1i0).
 11. **Harmony.** The sketch's §10.27 goes to TERM-162 and SYNTHESIS-121,
     with governance-of-possibility §12 ("Harmony as conserved capability")
     reproduced (§3b); refines or rivals is question 2.
 
 **What it needs:**
-- **To file:** F38, F40, F47, F62; note F42.
-- **Gap (step 3).** No entry orders the layers. Filed as a gap entry
-  (ADR-143, invariant 7).
-- **Unregistered sources:** Constitutional AI (Bai et al. 2022) and
-  Collective Constitutional AI, to register (F70).
+- **Filed:** CLAIM-tmp226pa, CLAIM-tmptkuii, CLAIM-tmpra2ym,
+  LEAD-tmpw557e; the note on CLAIM-1390 (#928).
+- **Gap (step 3), kept open.** No entry orders the layers: the gap entry
+  is QUESTION-tmpe2wvr (#928; ADR-143, invariant 7).
+- **Sources registered, unread:** Constitutional AI, LIT-tmpbl74e, and
+  Collective Constitutional AI, LIT-tmps6v3b (#929).
 
 **Rulings.** U18; U21.
 
-**Derivations.** In the text: CASE-390's table; F40's J/K/E model once
-filed. Appendix L: support topology, withdrawal (CASE-089: 200:1 and 11:1,
+**Derivations.** In the text: CASE-390's table; CLAIM-tmptkuii's
+construction. Appendix L: support topology, withdrawal (CASE-089: 200:1 and 11:1,
 then 20:1 and 1.1:1), and the protected reference with the scalar anchored
 consensus (‖xₜ − b1‖∞ ≤ (1−α)ᵗ‖x₀ − b1‖∞, not held; filed or derived
 first).
@@ -1632,8 +2074,10 @@ measured, and the apparatus also fails, as organizations do.
      [A]); the predecessor's concepts realized (CLAIM-182, CLAIM-185 [P];
      CLAIM-195 [A]; CLAIM-630 [P-dem]; CLAIM-293, CLAIM-664 [A, dem];
      CLAIM-666 [P]).
-   - Shared standing cannot express disagreement (F43). Version-relative
-     fidelity: CLAIM-789 [P, counter].
+   - Shared standing cannot express disagreement: CLAIM-tmpyogvn [P-dem;
+     #928, F43], the construction under Luria's rule of separate schemes
+     where two kinds of claim must be able to disagree (CLAIM-1429's
+     table). Version-relative fidelity: CLAIM-789 [P, counter].
 4. **Four loops** [§9.5, §14]. Decision records (ADR-071, ADR-072 [A]);
    reviewing the argument (ADR-057, ADR-060, ADR-078, ADR-091 [A]);
    compiling norms (ADR-068, ADR-049, ADR-058, ADR-069, ADR-084 [A]);
@@ -1667,9 +2111,20 @@ measured, and the apparatus also fails, as organizations do.
    ADR-057). A census of the record's own changes, not hand-picked.
 8. **The individuated representational obstruction** [§13, §16.2].
    CASE-131 [A] and ADR-044 [A] show a distinction becoming expressible;
-   ADR-069 [A] shows one becoming mechanically consequential (note F44,
-   with the Δ for ADR-069 run). CLAIM-1451 [P]; CLAIM-666 [P];
-   CLAIM-tmp3vjy0 [P]; CLAIM-tmpun9gw [P].
+   ADR-069 [A] shows one becoming mechanically consequential. CLAIM-1451
+   [P]; CLAIM-666 [P]; CLAIM-tmp3vjy0 [P]; CLAIM-tmpun9gw [P].
+   - **The Δ for ADR-069, run** (the note on CLAIM-1451 of 2026-12-02,
+     Claude's; #928, F44). On 2,221 single-entry perturbations (11
+     note-side every day, 2,210 LIT-side at head), Δ_M′ exceeds Δ_M by
+     exactly one finding; on the controls (212 and 174) the two agree.
+     **Correction (F44):** on the record itself Δ = 0 every day from
+     2026-11-19 to 2026-12-02. The rule never fired on the record; its
+     whole effect is on perturbations, so a count of findings over history
+     cannot show it. The text tells ADR-069 as consequential under
+     perturbation, and as a negative control for "more findings". Δ_M is
+     not shown to be 0, and only C_f of the consequentiality profile
+     (note on CLAIM-523 of 2026-12-02, F45) is measured. LEAD-300 stays
+     Open.
 9. **Governed grammar development, named** [§§12.5 to 12.7, 15.2].
    CASE-300 [A]; CLAIM-791 [P, empirical]; CLAIM-792 [P, empirical; coded by
    the same model family; LEAD-206 O]; CASE-178 [A] (rates; its 158 per day
@@ -1692,7 +2147,10 @@ measured, and the apparatus also fails, as organizations do.
     ADR-128, ADR-132, ADR-137; RETRO-007).
 12. **The apparatus's own organizational failures** (new; the thesis shown
     in the exhibit). CLAIM-1429 [P, ChatGPT (ACB)] is the anchor ("Luria
-    also has its own paperclip problem"), extended by note F45:
+    also has its own paperclip problem"), extended by its note of
+    2026-12-02 (#928, F45), each instance with no failure of an AI in it.
+    Adding ADR-072, ADR-084 and CASE-300's errors to the claim's history
+    waits on the owner (§6c, W22):
     - the link fixer faithfully writing a false dependency (CASE-131);
     - the stale summary carried from POSTMORTEM-002 into RETRO-004
       (CLAIM-789);
@@ -1709,8 +2167,13 @@ measured, and the apparatus also fails, as organizations do.
     not A83's R1 to R20 (its R19 is R13, its R20 is R14). Under R13, the
     owner's CLAIM-1251. A83's three levels and A67 §11.34's columns seed
     the codebook, fixed before coding, with a second reader (ADR-143,
-    invariant 6). What was delegated and what it risks (CLAIM-602,
-    CLAIM-605, CLAIM-675; QUESTION-471, QUESTION-504 [O]); when a
+    invariant 6). Requirements are cited by CLAIM-1453's numbers, with
+    A81's five unmatched requirements named as A81's (its note, F63; W18).
+    What was delegated and what it risks (CLAIM-602, CLAIM-605,
+    CLAIM-675; QUESTION-471, QUESTION-504 [O]; LEAD-291's note of
+    2026-12-02, #928, F45, with A83's seven measurable governing
+    capabilities and the unaided condition as a diagnostic, not the
+    baseline); when a
     distinction is worth drawing (CLAIM-497 [A]; CLAIM-313 [A, dem,
     counter]); correction is not maintained capacity (CLAIM-422, CASE-138,
     THEORY-145, CASE-166 [P]); signatures of misfit; memorylessness is not
@@ -1725,33 +2188,43 @@ measured, and the apparatus also fails, as organizations do.
     hypotheses can be unjust when transferred to others' claims (A67
     §11.36.4), which is CLAIM-1400's jurisdiction.
 16. **What the exhibition establishes, and future evaluation** [§§19, 20].
-    CLAIM-tmp0w4g2 [P]; CLAIM-928 [P-dem], from CASE-348 [P, executed];
-    CASE-332 [A]. Designed and not run: historical replay; counting unseen
-    misfits (CLAIM-419); governed and ungoverned schema change (CASE-253,
-    CASE-254, CASE-255 [P]; ARG-098 [R]); delegation (CASE-262 [P]); drift
-    on the record's history (LEAD-199, LEAD-201, LEAD-204 [O]; CLAIM-776,
-    CLAIM-768 [P]); knowledge and action (LEAD-079, LEAD-155 [O]); and
-    CASE-252 [P], LEAD-085, LEAD-227, LEAD-291, LEAD-316, LEAD-tmpqr4ci,
-    LEAD-tmptd2xm (on CLAIM-1290 [P-dem]) [O]. Listed once, in Chapter 16
-    step 5.
+    CLAIM-tmp0w4g2 [P]; CLAIM-tmpra2ym [P; #928]; CLAIM-928 [P-dem], from
+    CASE-348 [P, executed]; CASE-332 [A]. Designed and not run: historical
+    replay; counting unseen misfits (CLAIM-419); governed and ungoverned
+    schema change (CASE-253, CASE-254, CASE-255 [P]; ARG-098 [R]);
+    delegation (CASE-262 [P]); drift on the record's history (LEAD-199,
+    LEAD-201, LEAD-204 [O]; CLAIM-776, CLAIM-768 [P]); knowledge and action
+    (LEAD-079, LEAD-155 [O]); and CASE-252 [P], LEAD-085, LEAD-227,
+    LEAD-291, LEAD-312, LEAD-316, LEAD-tmpqr4ci, LEAD-tmpw557e,
+    LEAD-tmptd2xm (on CLAIM-1290 [P-dem]) [O]. The filing's notes (#928,
+    F34) add design extensions, each waiting on the owner (§6c, W23 to
+    W26): CASE-255's (A69 §12.15), CASE-262's extra arms, LEAD-312's
+    seeded probes (capacity against opportunity), and LEAD-316's overlap
+    with CASE-348, its pilot for three rows. LEAD-291's overlap with
+    CASE-364: the model is run, the human study is not. Listed once, in
+    Chapter 16 step 5.
 
 **What it needs:**
 - **Analysis.** The assessment table (step 13) under ADR-143's sixth
-  invariant. The Δ for ADR-069 (F44). Appendix M states the census's
+  invariant, not run. The Δ for ADR-069 is run (CLAIM-1451's note, step
+  8). Appendix M states the census's
   dates: the first 114 decisions to 2026-11-20, and the rerun of
   2026-11-21 (136 decisions, 91 changes, 63/27/1, 61 migrations of 2,701
   entries).
 - **Refresh.** from-obstruction-to-reorganization was last refreshed on
   2026-11-21; its census, rates and loops are brought up to the tree before
   they are reproduced.
-- **To file:** F43, F44, F45.
+- **Filed:** CLAIM-tmpyogvn, CLAIM-tmpra2ym, LEAD-tmpw557e; notes on
+  CLAIM-1451, CLAIM-523, CLAIM-1429, CLAIM-tmp9vzzs, CLAIM-1453, LEAD-291,
+  LEAD-312, LEAD-316, CASE-255 and CASE-262 (#928).
 
 **Rulings.** U18; U10 to U12, as the audit maps them; the owner's ruling
 of 2026-12-02 on prior drafts.
 
 **Derivations.** Appendix M: the census and its codebook, the rates
 (CASE-178, recomputed), the term-change audit, the analytics of
-2026-11-21, and CLAIM-666's migration condition.
+2026-11-21, CLAIM-666's migration condition, and the Δ for ADR-069 with
+its script (`delta_history.py`, in CLAIM-1451's note).
 
 ---
 
@@ -1770,17 +2243,32 @@ of 2026-12-02 on prior drafts.
 1. **The synthesis**, as A43 §12 lists it, re-cited to its chapters.
 2. **An aligned model and an aligned organization** are distinct
    achievements (CLAIM-1390's complementarity). A corrigible model does not
-   make a correctable organization: to file (F64), within CLAIM-511 [P,
-   disclaimed] and ARG-042 [R].
+   make a correctable organization: CLAIM-tmpl5inv [P, ChatGPT (sketch);
+   #928, F64], on CLAIM-523, CLAIM-732, CLAIM-673, CLAIM-577 and CLAIM-520,
+   within CLAIM-511 [P, disclaimed] and ARG-042 [R]. The corrigibility
+   literature it meets is registered and unread: Soares et al., LIT-tmpbz8p2;
+   Orseau and Armstrong, LIT-tmpa498v; the off-switch game, LIT-tmppxvey
+   [all D; #929].
 3. **Objections and replies** (new; A71 §13.21, each mapped):
    - "an adequately specified objective could include all these
-     requirements" and "the architecture merely relocates the problem":
-     counters to file, with replies (F25);
+     requirements": CLAIM-tmprbusu [P, counter; #928, F25], objecting to
+     CLAIM-1400; reply CLAIM-tmp7cpsy [P; #928], on CLAIM-523 and
+     CLAIM-732 (writing a requirement into an objective does not give the
+     organization what it requires);
+   - "the architecture merely relocates the problem": CLAIM-tmp6bim1 [P,
+     counter; #928, F25], objecting to CLAIM-1390; reply CLAIM-tmpjw1i0
+     [P; #928], on CLAIM-025 and CLAIM-1220, with CLAIM-1241's common mode
+     as its limit. All four are ChatGPT (sketch)'s, objections A raised
+     against its own manuscript;
    - "governance is overhead": CLAIM-tmpv22i3 and CLAIM-727; CLAIM-761,
-     CLAIM-711 [counter]; CLAIM-720; CLAIM-363 [A];
+     CLAIM-711 [counter]; CLAIM-720; CLAIM-363 [A]; and CLAIM-tmp2nu09 and
+     CLAIM-tmp2lsj8 (#928): governance is not free, and can enable;
    - "the account underestimates distinctively artificial risks": the
-     rival of Chapter 1 step 7, unanswered;
-   - "the discourse already takes the institutional turn": F67.
+     rival of Chapter 1 step 7, CLAIM-tmph0dv3 with QUESTION-tmpmv6tk
+     (#928), unanswered;
+   - "the discourse already takes the institutional turn": CLAIM-tmpcl7fl
+     [P, counter; #928, F67], against the motivation, its standing waiting
+     on LEAD-tmpoobn7.
 4. **What would defeat the thesis**, from CLAIM-tmpw406m's `defeated_if`,
    with an ablation generated from `rests_on`: which conclusion survives
    the loss of which premise (A73 §12's device, computed, not drawn).
@@ -1790,16 +2278,17 @@ of 2026-12-02 on prior drafts.
    (CASE-252, CASE-253, CASE-254, CASE-262; LEAD-081, LEAD-085, LEAD-206,
    LEAD-227, LEAD-291, LEAD-300, LEAD-306, LEAD-312, LEAD-316, LEAD-318,
    LEAD-tmpyqrq2, LEAD-010, LEAD-229, LEAD-237, LEAD-243, LEAD-254,
-   LEAD-256, LEAD-257, LEAD-265, LEAD-270, LEAD-285, LEAD-331, LEAD-332;
-   ARG-269's experiment; CLAIM-619's test), with Appendix T's sort of what
-   is done.
+   LEAD-256, LEAD-257, LEAD-265, LEAD-270, LEAD-285, LEAD-331, LEAD-332,
+   LEAD-tmpw557e, LEAD-tmpoobn7; ARG-269's experiment; CLAIM-619's test;
+   the discriminating case QUESTION-tmpmv6tk asks for), with Appendix T's
+   sort of what is done.
 
 ---
 
 ### Distinctions kept throughout
 
 A43 §7's fifteen non-equivalences, each kept only where an entry holds it,
-with the ones v3 adds:
+with the ones v3 adds and the ones the filing of 2026-12-02 holds (v5):
 
 | Do not conflate | Entry |
 |---|---|
@@ -1827,7 +2316,13 @@ with the ones v3 adds:
 | a shortcut and a proxy optimum | DISTINCTION-002 [P] |
 | precedence, jurisdiction and suspension | CLAIM-057 [A, dem] |
 | TERM-047's jurisdiction and TERM-181's | no entry; a distinction if the text uses both |
-| genesis, validity and realization of a norm | to file (F54) |
+| genesis, validity and realization of a norm | DISTINCTION-tmpkvut6 [P; #928] |
+| validated domain, authorized and legitimate jurisdiction, effective reach | DISTINCTION-tmpnhzl6 [P; #928] |
+| legibility and correctability | CLAIM-tmp3m05m [P-dem; #928], in CLAIM-557's model |
+| operational and developmental adequacy of a schema | CLAIM-tmpjdp78 [P-dem; #928] |
+| corrigibility of a model and correctability of an organization | CLAIM-tmpl5inv [P; #928] |
+| a model of the user and a memory governed with the user | CLAIM-tmpus27d [P; #928] |
+| scarcity-made and necessary trade-offs | CLAIM-tmpq8c9r [P-dem; #928] |
 
 ---
 
@@ -2050,26 +2545,26 @@ Q, R, S and T.
 
 | | Appendix | Entries | Standing |
 |---|---|---|---|
-| A | Joint realizability: both halves of CLAIM-1115, the third failure site, the two bounds, coupling, the critical path, closure under composition | CLAIM-1115, CLAIM-1190, CLAIM-1025, CLAIM-1157, CLAIM-1114, CLAIM-1084, CLAIM-563 | A, dem |
+| A | Joint realizability: both halves of CLAIM-1115, the third failure site, the two bounds, coupling, the critical path, closure under composition; the apparatus frontier with its correction and controls | CLAIM-1115, CLAIM-1190, CLAIM-1025, CLAIM-1157, CLAIM-1114, CLAIM-1084, CLAIM-563; CLAIM-tmpilo6f (#928) | A, dem; P-dem |
 | B | Stored work, and why added hard constraints cannot enlarge reach or relieve frustration; the two witnesses of CLAIM-582 | CLAIM-761 (12/3/5), CLAIM-303, CLAIM-582, CLAIM-1121 | A (761, 303 interpretive) |
-| C | The compatibility complex, the budgeted complex, relief, and A52's propositions: higher-order conflict, the simplex dual, shared descent, governance regret, possibility and realization, holonomy, filtrations, antitone implications | CLAIM-347, CLAIM-586, CASE-212, CLAIM-361, CLAIM-346, CLAIM-365, CLAIM-366, CLAIM-357, CLAIM-1193, CLAIM-538, CLAIM-153, CLAIM-560, CLAIM-564, CLAIM-588, CASE-115 | A (dem where marked) |
-| D | Capability trajectories and terms: the deadline, the taper (9.13), capacity-first support, the competence-restriction loop, the reliance model and its criteria, CLAIM-602's disuse model | CLAIM-605, CLAIM-602, CLAIM-675, CLAIM-1237, CLAIM-1221, CASE-364, CLAIM-950, CLAIM-1284 (and its note, F20) | A dem; P-dem; P |
-| E | The constraint-weakening incentive, its check and the counterexamples | CLAIM-tmp8dbp9; CLAIM-1287 as its institutional reading | P-dem; P |
+| C | The compatibility complex, the budgeted complex, relief, and A52's propositions: higher-order conflict, the simplex dual, shared descent, governance regret, possibility and realization, holonomy and the cycle class, filtrations, antitone implications, the policy-relative complex, the scarcity-made trade-off, interfering commitments | CLAIM-347, CLAIM-586, CASE-212, CLAIM-361, CLAIM-346, CLAIM-365, CLAIM-366, CLAIM-357, CLAIM-1193, CLAIM-538, CLAIM-153, CLAIM-560, CLAIM-564, CLAIM-588, CASE-115; CLAIM-tmpalgym, CLAIM-tmpygbwd, CLAIM-tmpq8c9r, CLAIM-tmpf9yhl (#928) | A (dem where marked); P, P-dem |
+| D | Capability trajectories and terms: the deadline, the taper (9.13), capacity-first support, the competence-restriction loop, the reliance model and its criteria (λ > 27/8 necessary and sufficient; the middle equilibrium a saddle), CLAIM-602's disuse model, the peak-cost exit | CLAIM-605, CLAIM-602, CLAIM-675, CLAIM-1237, CLAIM-1221, CASE-364, CLAIM-950, CLAIM-1284 (and its note of 2026-12-02, #928); CLAIM-tmp0aeng, CLAIM-tmpw479y (#928) | A dem; P-dem; P |
+| E | The constraint-weakening incentive, its check and the counterexamples; the coupled erosion model, its κ = 0 control and the reflexive trap | CLAIM-tmp8dbp9; CLAIM-tmpwtzvu (#928); CLAIM-1287 as its institutional reading, never cited for either result | P-dem; P |
 | F | Penalized discovery, and the five-regime simulation | CLAIM-662, CLAIM-1064, CASE-396 | A dem |
 | G | Delegation invariants, with the three-operator instance | CLAIM-282, CLAIM-502, CLAIM-1029, CASE-420, CLAIM-375 | A dem |
 | H | Temporal filtering; slowness is not hardness; the Gramian bound | CLAIM-1152, CLAIM-1192, CLAIM-1010 | A dem |
 | I | Reach and reserves, with peak-cost accessibility and the modal logic of reach | CLAIM-571, CASE-233, ARG-077, CLAIM-569, CLAIM-577, CLAIM-878, CLAIM-921, CLAIM-1099, CLAIM-1180, CASE-315, CASE-412, CLAIM-581, CLAIM-1439 | A dem; 1439 P-dem |
-| J | Observation classes and schemas: the criterion, factorization, sufficiency, non-nesting optima, legibility per task, correction-safe condensation; the two-user, one-bit and time-varying constructions, run | CLAIM-535, CLAIM-350, CLAIM-152, CLAIM-387, CLAIM-392, CLAIM-455, CASE-154, CLAIM-304, CLAIM-1427; ARG-tmp19ven; F35 | A dem; P-dem; P; new |
-| K | Reporting, silence, the two lock-ins, commitment and Regime B | CLAIM-1544, CLAIM-1571, CLAIM-466, CASE-162, CLAIM-340 | P-dem; A dem |
+| J | Observation classes and schemas: the criterion, factorization, sufficiency, non-nesting optima, legibility per task, correction-safe condensation; the two-user, one-bit and time-varying constructions, run | CLAIM-535, CLAIM-350, CLAIM-152, CLAIM-387, CLAIM-392, CLAIM-455, CASE-154, CLAIM-304, CLAIM-1427; ARG-tmp19ven (and its note of 2026-12-02); CASE-tmplu4io, CASE-tmp6mjgp, CASE-tmp0z8c6 (#928) | A dem; P-dem; P |
+| K | Reporting, silence, the two lock-ins, commitment and Regime B; the burden–reporting loop | CLAIM-1544, CLAIM-1571, CLAIM-466, CASE-162, CLAIM-340; CLAIM-tmpg32vy (#928) | P-dem; A dem; P |
 | L | Support topology, withdrawal, and the protected reference | CLAIM-293, CLAIM-664, CASE-089, CLAIM-1185, CASE-390 | A dem |
-| M | The census, its codebook and dates, the record's rates, the term-change audit, the migration condition (reproduced from from-obstruction-to-reorganization) | CASE-300, CASE-178, CASE-180, CLAIM-791, CLAIM-792, CLAIM-666 | A cases; P |
+| M | The census, its codebook and dates, the record's rates, the term-change audit, the migration condition (reproduced from from-obstruction-to-reorganization); the Δ for ADR-069, run, with its script | CASE-300, CASE-178, CASE-180, CLAIM-791, CLAIM-792, CLAIM-666; CLAIM-1451's note of 2026-12-02 (#928) | A cases; P |
 | N | Inquiry under bounds: interrogation, depth under a deadline, the unit of authorization, the absorbing state (corrected) | CLAIM-1012, CLAIM-1032, ARG-230, CLAIM-1008, CLAIM-1203, CLAIM-1016, CLAIM-1235 | P; P-dem; A dem |
-| O | Time scales, composition and levels: the boundary kernel, the closure defect, commute time and the budget tree, slow registers, the fast–slow bound once filed (F6) | CLAIM-480, CLAIM-386, CLAIM-780, CLAIM-770, CLAIM-781, CASE-116, CLAIM-755, CLAIM-395 | A dem; P-dem |
+| O | Time scales, composition and levels: the boundary kernel, the closure defect, commute time and the budget tree, slow registers, the fast–slow bound and the normal-form timescale | CLAIM-480, CLAIM-386, CLAIM-780, CLAIM-770, CLAIM-781, CASE-116, CLAIM-755, CLAIM-395; CLAIM-tmpft7sl (#928) | A dem; P-dem |
 | P | Differentiation and coexistence | CLAIM-369, CASE-118, CLAIM-546, CLAIM-554, CLAIM-555, CASE-197 | A dem; P |
-| Q | Corrective capacity: throughput and scheduling with the event-level simulation, the six achievements, robust correctability, the siege, bargaining after breach | CLAIM-705, CLAIM-704, CLAIM-732, CLAIM-724, CLAIM-748, CASE-287, CLAIM-716, CLAIM-464, CASE-316 | P-dem; P; A |
+| Q | Corrective capacity: throughput and scheduling with the event-level simulation, class repair, recognition against timely correction under both orders of review, the six achievements, robust correctability, the siege, bargaining after breach | CLAIM-705, CLAIM-704, CLAIM-732, CLAIM-724, CLAIM-748, CASE-287, CLAIM-716, CLAIM-464, CASE-316; CLAIM-tmpj6rbi, CLAIM-tmp94qd8 (#928) | P-dem; P; A |
 | R | Organizational objectives: potentials and acyclicity, orderings without a common currency, the replicator step, the finite-penalty limit | CLAIM-434, CLAIM-436; CLAIM-1359 (replicator step to be derived and filed) | A dem; P |
-| S | The economics of retained work: the competitive filing rule, the erosion weight, the one cost model, acquisition order, overconsolidation's toy model | CLAIM-308, CLAIM-892, CASE-326, CLAIM-891, CLAIM-756, CASE-295, CLAIM-758 | A dem; P-dem; P |
-| T | Studies run and designed: Appendix T sorts every mechanism the manuscript cites into executed (simulation or construction), designed and not run, and not designed, from A60-A69's step-3a sort | CASE-194, CASE-332, CASE-348, CASE-316, CASE-397, CASE-401, CASE-364, CASE-326, CASE-162, CASE-396, CASE-415, CASE-346, CASE-343; CASE-252 to CASE-255, CASE-262; the leads of Ch 16 s5 | mixed |
+| S | The economics of retained work: the competitive filing rule, the erosion weight, the one cost model, acquisition order, overconsolidation's toy model, operational against developmental adequacy (the condition 2m < s < 5m, the sweep and the controls) | CLAIM-308, CLAIM-892, CASE-326, CLAIM-891, CLAIM-756, CASE-295, CLAIM-758; CLAIM-tmpjdp78 (#928) | A dem; P-dem; P |
+| T | Studies run and designed: Appendix T sorts every mechanism the manuscript cites into executed (simulation or construction), designed and not run, and not designed, from A60-A69's step-3a sort, with the runs of the filing of 2026-12-02 (§4, analysis plan) as executed constructions | CASE-194, CASE-332, CASE-348, CASE-316, CASE-397, CASE-401, CASE-364, CASE-326, CASE-162, CASE-396, CASE-415, CASE-346, CASE-343; the filing's runs (CASE-tmprc3o9, CASE-tmp6mjgp, CASE-tmplu4io, CASE-tmp0z8c6, CASE-tmpbgx9i and the demonstrated claims of #928); CASE-252 to CASE-255, CASE-262; the leads of Ch 16 s5 | mixed |
 
 The other demonstrated results the chapters cite get a derivation in the
 text, or a pointer to their case, and the draft lists any left in that
@@ -2078,18 +2573,41 @@ form, with the reason.
 **Recomputation.** Each derivation is recomputed in a session other than
 the filer's, on the model of LEAD-252 [O]: CLAIM-1032 (no kept script),
 CLAIM-1235 (step 3, §6c C1), CASE-178's daily rate (C2), and the rest.
+The filing's runs (below) were made by the filer, so they are among "the
+rest": each is recomputed from the script its entry gives. One held
+derivation was rechecked in the filing: CLAIM-1284's λ > 27/8 and p(0)
+criterion (its note of 2026-12-02).
 
 **Analysis plan** (ADR-143, invariant 6; run before the chapters that use
-them, each with a negative control, outputs dated in `analysis/`):
-1. the non-composition construction with h = 0 (F5);
-2. the one-bit, two-user and time-varying schema constructions, and F9's
-   schema with a better operational and worse developmental frontier;
-3. F30's coupled erosion and continuation-value model;
-4. LEAD-tmpyqrq2's class-repair construction (min(1, kμ/λ));
-5. the Δ for ADR-069 (F44);
-6. the provenance script (§5);
-7. the Part VI assessment, with its codebook and a second reader;
-8. the recomputations above.
+them, each with a negative control). v5 marks what the filing of
+2026-12-02 executed. Each run was made with `python3 -I` by Claude in the
+filing session; its script, or its core, and its output are in the entry
+named, in PR #928, not in `analysis/`. Copying them there, dated, is a
+step of the drafting.
+
+| | Run | Status (v5) | Entry that holds it | Control |
+|---|---|---|---|---|
+| 1 | The non-composition construction with h = 0 (F5) | **executed** | CASE-tmprc3o9; note on CLAIM-1357 | h = 0 and h < 0; non-monotone burden hy(1 − y) |
+| 2a | The one-bit schema construction (F35) | **executed** | CASE-tmp6mjgp | two bits; X₂ = X₁ |
+| 2b | The two-user construction | **executed** | CASE-tmplu4io | second user's demands equal to the first's |
+| 2c | The time-varying construction | **executed** | CASE-tmp0z8c6 | a change that splits no merged class |
+| 2d | A schema with a better operational and worse developmental frontier (F9) | **executed** | CLAIM-tmpjdp78 (with ARG-tmp5czyd) | m = 0; no transient rebuild; s < 2m |
+| 3 | The coupled erosion and continuation-value model (F30) | **executed** | CLAIM-tmpwtzvu | κ = 0 (capacity not binding); δ = 0 |
+| 4 | LEAD-tmpyqrq2's class-repair construction | **executed, corrected** (min(1, kμ/λ) only at q = 1) | CLAIM-tmpj6rbi; LEAD-tmpyqrq2's note | k = 1 and q = 0 give μ/λ |
+| 5 | The Δ for ADR-069 (F44) | **executed, corrected** (Δ = 0 on the record every day) | note on CLAIM-1451 of 2026-12-02 | 212 reached notes and 174 reached works perturbed |
+| 6 | The provenance script (§5) | not run | LEAD-tmpxrd44 [O] | — |
+| 7 | The Part VI assessment, with its codebook and a second reader | not run | — | — |
+| 8 | The recomputations above | not run, except CLAIM-1284's check | — | — |
+
+Runs the filing added beyond the plan, each in its entry: the apparatus
+frontier (CLAIM-tmpilo6f, F4); the fast–slow bound (CLAIM-tmpft7sl, F6);
+interfering commitments (CLAIM-tmpf9yhl, F8); the evaluation-aware
+policies (CLAIM-tmpomjnt, F28); the signal-only threshold (CASE-tmpbgx9i,
+F58); recognition against timely correction (CLAIM-tmp94qd8, F32); the
+performatively stable ranking (CLAIM-tmpvz8qw, F59); the policy-relative
+complex (CLAIM-tmpygbwd, F55); the exact predictor against CLAIM-741's
+test (CLAIM-tmpu5ncy, F21); the portfolio join's controls (CLAIM-tmp8haei,
+F3); the two-budget model (CLAIM-tmp3m05m, F51).
 
 ---
 
@@ -2111,7 +2629,13 @@ this plan assumes them.
 3. mark the steps that reach no literature;
 4. mark **provenance apart from convergence**: a work the walk reaches
    only shows that a source contributed if the record says it did (A85
-   §19; note F66);
+   §19). The note on LEAD-tmpxrd44 of 2026-12-02 (#928, F66) gives the
+   test: a THEORY that corroborates a claim filed before the work was read
+   is convergence; a claim whose body names the work as its source, or
+   cites it in `grounds` at filing, is provenance; compare dates and
+   bodies. The alignment-side works are convergence until shown
+   otherwise. Adding this as a step of the lead waits on the owner (§6c,
+   W27); the plan assumes it;
 5. sort what is reached by field, including the alignment literature.
 
 **What v2's first pass got wrong, corrected:**
@@ -2152,10 +2676,24 @@ to Perdomo et al. (LIT-1336), Denison et al. (LIT-3294), Doctorow (LIT-033,
 LIT-731), Holman and Bruner (LIT-744). Chapter 14 to Doyle's TMS only as
 LIT-2291 [Uf].
 
-**Unregistered and named:** Manheim and Garrabrant (CLAIM-1397), Geirhos
-et al. 2020 (CLAIM-1406), Topkis (CLAIM-1203), Gabriel 2020, CIRL, the
-off-switch game, Constitutional AI, and A85's 29 alignment works; to
-register (F70).
+**Registered in PR #929, all Deferred and unread (F70):** Manheim and
+Garrabrant, LIT-tmpoos1z (CLAIM-1397); Geirhos et al. 2020, LIT-tmpumlu7
+(CLAIM-1406); Topkis 1978, LIT-tmphm730 (CLAIM-1203 and CLAIM-940;
+CLAIM-tmp8dbp9 does not need it); Gabriel 2020, LIT-tmpduvbl; CIRL,
+LIT-tmp8pmfu; the off-switch game, LIT-tmppxvey; Constitutional AI,
+LIT-tmpbl74e, and Collective Constitutional AI, LIT-tmps6v3b; incomplete
+contracting, LIT-tmpnydzw; Bostrom 2014, LIT-tmp6k8aa (LIT-3309 is his
+2012 paper); and the rest of A85's map, 31 works in all. Being unread,
+none reaches a claim by `grounds` or `corroborates` yet: each is a
+convergence candidate, and the walk reports it as unread.
+
+**New routes to literature from the filing (#928):** CLAIM-tmpft7sl
+grounds LIT-1292 (Bousquet and Slotine's contraction approach, without its
+flagged proof); CLAIM-tmpj6rbi grounds LIT-2719 (*Technological Due
+Process*); CLAIM-tmpu5ncy grounds THEORY-1984 (Hohfeld); CLAIM-tmpxq1nm
+grounds THEORY-1914 (Tessman); CLAIM-tmpmshc5 grounds THEORY-1977
+(Scanlon). Each was cited in `grounds` at filing, so each counts as
+provenance under the test of step 4.
 
 **The plan:**
 1. Run LEAD-tmpxrd44 as a script in `analysis/provenance/`, dated, after
@@ -2214,7 +2752,9 @@ the record, a note on method, the non-equivalences).
 CLAIM-1287 never credited with CLAIM-tmp8dbp9's result; CLAIM-529 →
 CLAIM-405; CLAIM-1119 → CLAIM-1016; CLAIM-416 not for evaluation-aware
 policies; CLAIM-347 not for composition; CLAIM-741 cannot carry
-"prediction is not power"; CLAIM-518 not for Prop 5.2; CLAIM-725 and
+"prediction is not power" (reversed in v5, F21: CLAIM-741 catches the
+arrangement; CLAIM-tmpu5ncy holds that the right survives exact
+prediction); CLAIM-518 not for Prop 5.2; CLAIM-725 and
 CLAIM-523 not for K_N ⊆ K_phys (CLAIM-1121); CASE-264 not the sketch's
 A/B; t* = 9.98, not 10; CLAIM-577 not the 1/1/3 example; CLAIM-1548 has
 three forms; R = pD is CLAIM-1544's; CLAIM-1561 not an extension of
@@ -2249,7 +2789,56 @@ the normative argument (A77 §11.4, §20).
 
 **Cut:** none of A43's sections, and none of the prior drafts'.
 
-### 6a. What v3 took from its inputs
+**v5, from the filing of 2026-12-02:** no structural change; the chapter
+numbering is v4's. Every "to file" step now cites its entry. Ten
+corrections the filing found change what steps may say:
+- F4 (Ch 2 s8): formulation is a lever outside the model, not the
+  stronger lever;
+- F5 (Ch 1 s3; Ch 9 s1): non-composition needs a burden rising with what
+  is realized;
+- F8 (Ch 3 s8): the minimal construction shows scarcity; frustration needs
+  a commitment no budget can share;
+- F9 (Ch 13 s4): the operational–developmental separation is produced by
+  the upkeep term m and holds exactly when 2m < s < 5m;
+- F12 (Ch 4 s4; §4): min(1, kμ/λ) only when every challenge is of the
+  class;
+- F17 (Ch 8 s3): an independent hypothesis, not derived from CLAIM-725;
+- F21 (Ch 7 s1; Ch 8 s1): CLAIM-741 does catch the predictor's
+  arrangement, reversing v3's and v4's "cannot carry it"; CLAIM-tmpu5ncy
+  supplies what it cannot settle;
+- F30 (Ch 11 s1): the premium comes from the stipulated κ; magnitudes are
+  a toy's;
+- F32 (Ch 12 s4): only under first-come review;
+- F44 (Ch 15 s8; §4): the rule never fired on the record; its effect is
+  on perturbations only.
+
+Two citation fixes: A71 §13.2.4, not A56 (Ch 1 s4; Part III); Bostrom
+2014 is LIT-tmp6k8aa, LIT-3309 his 2012 paper (Ch 11 s5).
+
+### 6a. What v5 took from its inputs
+
+v5's inputs are the filing of 2026-12-02 (`filed-map.md`, PR #928) and the
+registrations (PR #929).
+
+1. **Each filed code replaces its "to file" step:** **taken**, in every
+   chapter, with standing and voice opened in PR #928's tree; §6b is the
+   status table.
+2. **The ten corrections:** **taken**, each at the steps it bears on
+   (list above).
+3. **The analysis plan's runs:** **taken** (§4): items 1 to 5 executed,
+   6 to 8 not.
+4. **The gaps:** **taken**. Chapter 1's rival stays open (CLAIM-tmph0dv3,
+   QUESTION-tmpmv6tk); the survey is LEAD-tmpoobn7 with the 31 registered
+   works; the constitutional layers are QUESTION-tmpe2wvr.
+5. **F36 and F65 not filed (ADR-075):** **taken**; the held entries they
+   restate are cited directly (Ch 13 s8; Ch 5).
+6. **The proposals the filing's notes leave waiting on the owner:**
+   **collected** in §6c (W1 to W28), and each is marked at its step. None
+   is assumed adopted; where a step leans on one, the text says so.
+7. **The filing's own question 5** (in the note on ARG-tmp19ven, the
+   order of the two routes): it is this outline's question 3, unchanged.
+
+### 6a (v3). What v3 took from its inputs
 
 By input file, each §8 recommendation by its number. "Also" names other
 audits that made the same recommendation.
@@ -2437,86 +3026,100 @@ drafts reproduced (§3b, Part VI); edges listed for repair (§6c); gaps
 filled with held entries (Chapters 3, 9, 12, 13, 14), and v2's questions
 5 and 6 dropped as not the owner's choices.
 
-### 6b. To file before drafting
+### 6b. Filed before drafting: status after the filing of 2026-12-02
 
-Ideas the inputs propose that no entry holds. Each is in ChatGPT's voice
-(the sketch, A46 to A85) unless marked, goes to ADR-075's test first, and
-is filed in the work's pull request before a chapter relies on it
-(ADR-143, invariants 3 and 7). Where two audits proposed the same thing,
-they are merged and both named.
+v3 and v4 listed here, as F1 to F70, the ideas the inputs proposed that no
+entry held. The filing of 2026-12-02 tested each against ADR-075 and filed
+it, or declined it. This table gives each item's status. Codes are
+temporary: PR #928 (branch `claude/sketch-filing`) holds the entries and
+notes, PR #929 the registrations. Every entry is Proposed (claims, cases,
+terms, distinctions, arguments) or Open (questions, leads). "dem" marks a
+demonstrated warrant (so P-dem). Voice: "sketch" is ChatGPT (sketch)'s
+wording; Claude's runs, conditions and corrections are named where they
+matter. A **correction** is one the filing found in the outline's or the
+sketch's version of the item; it is applied at the step named.
 
-| | What | Kind; rests on | Input | Used at |
-|---|---|---|---|---|
-| F1 | Specification as a service: help in specifying can be part of the service | claim; CLAIM-470, CLAIM-1520 | A46-A48 5.1 | Ch 2 s4 |
-| F2 | Published CIRL fixes the reward parameter; extending it supplies no account of which changes are warranted | claim; CLAIM-470, CLAIM-1430 | A46-A48 5.2 | Ch 1 s6 |
-| F3 | The portfolio is what makes interrogation strategic | claim (join); CLAIM-1032, CLAIM-tmp9vzzs | A46-A48 5.3 | Ch 2 s6 |
-| F4 | The apparatus moves the joint frontier with the model fixed | claim; CLAIM-1115, CLAIM-1190, CLAIM-761 | A46-A48 5.4 | Ch 2 s8; Ch 13 |
-| F5 | Non-composition construction, with its control; dated note on CLAIM-1357 | case, run; for CLAIM-1357 | A46-A48 5.5; A58 row 2 | Ch 1 s3; Ch 9 s1 |
-| F6 | The fast–slow bound and normal-form timescale | dated note on CLAIM-478, or a P-dem claim it rests on | A50 5.1 | Ch 3 s6; App O |
-| F7 | A restriction at one level can be capability at another | dated note on CLAIM-582 | A50 5.2 | Ch 3 s2 |
-| F8 | Persistent commitments make independently realizable transactions interfere | claim; CLAIM-tmp9vzzs, CLAIM-347 | A50 5.7 | Ch 3 s8 |
-| F9 | A schema can be operationally adequate and developmentally inadequate: a second route to CLAIM-tmpyignp | claim or ARG; CLAIM-754, CLAIM-571, CLAIM-679, CLAIM-475; model to run | A50 5.10 | Ch 13 s4, s14 |
-| F10 | Differential development makes governing requirements; misalignment as the wrong functions developing | claim, interpretive; bears on QUESTION-471; after a search of gamed-evaluators | A50 5.9; A52 5.4 | Ch 11 s3 |
-| F11 | The cycle class as an individuated obstruction | claim; CLAIM-538, CLAIM-tmp9xli3 | A52 5.1 | Ch 4 s4 |
-| F12 | LEAD-tmpyqrq2 revised: equal-rate, different-mechanism arm and intervention arms; class repair under overload, min(1, kμ/λ) | lead revision; dated note in Claude's voice | A52 5.2; A56-A71 5.7 | Ch 4 s4 |
-| F13 | Judging relief needs memory | claim; CLAIM-361, CLAIM-518, CLAIM-tmpe9pqt | A52 5.3 | Ch 4 s8; Ch 13 s3 |
-| F14 | Robust compatibility qualifies "cannot relieve"; obstruction types are level-relative | dated notes on CLAIM-1121 and CLAIM-346 | A52 5.5, 5.6 | Ch 4 s2 |
-| F15 | Fixed standard, changed relations | claim; CLAIM-738, CLAIM-703, TERM-tmpsh18v | A54 5.1 | Ch 6 |
-| F16 | Non-domination is a property of the controller's policy; benign operation cannot show it | claim; TERM-124, CLAIM-741 | A54 5.2 | Ch 6 s3 |
-| F17 | Joint infeasibility of justified demands does not defeat their warrant | claim; CLAIM-725, CLAIM-347, grounds THEORY-1914 | A54 5.3 | Ch 8 s3 |
-| F18 | The recursive evaluation dependence | claim; CLAIM-673, CLAIM-727 | A54 5.4 | Ch 6 s6; Ch 12 s4 |
-| F19 | Governing capacities are the ones whose loss matters, and support must preserve them | claim; CLAIM-673, CLAIM-624, CLAIM-676, tested with CLAIM-1456 and TERM-180 | A54 5.5; A60-A69 5.3 | Ch 6 s6; Ch 12 s5 |
-| F20 | Notes: developing effective standing (CLAIM-tmpranb1); λ > 27/8 and p(0) (CLAIM-1284, ChatGPT's derivation, Claude's check); indispensability (CLAIM-687); collective indispensability (CLAIM-690) | dated notes | A54 5.6 to 5.9 | Ch 6, 7, 8 |
-| F21 | Exact prediction of a choice does not confer the power to make it; and CLAIM-741 does not reach an exact predictor | claim; CLAIM-743, CLAIM-720, grounds THEORY-1984; note on CLAIM-741 | A56-A71 5.1 | Ch 7 s1; Ch 8 s1 |
-| F22 | Model alignment is one specialized service the organization consumes | claim; CLAIM-tmp5k0lc, CLAIM-1390 | A56-A71 5.2 | Ch 1 s5 |
-| F23 | Governance as an enabling constraint, with its composition rule declared | claim; CLAIM-761, CLAIM-711, CLAIM-1449, CLAIM-1524, CLAIM-1115 | A56-A71 5.3; A62-A64 5.5 | Ch 12 s9 |
-| F24 | Incomplete specification is no argument for unrestricted discretion | claim refining CLAIM-728; CLAIM-tmpv22i3 | A56-A71 5.4 | Ch 5 s5 |
-| F25 | "An adequately specified objective could include all these requirements"; "the architecture merely relocates the problem" | two counter claims, with replies | A56-A71 5.5 | Ch 16 s3 |
-| F26 | Competence and jurisdiction extend separately; gaining influence is no valid amendment | claim; CLAIM-1457, CLAIM-743 | A56-A71 5.6 | Ch 7 s1; Ch 9 s2 |
-| F27 | Validated domain, authorized, legitimate and effective jurisdiction | distinction on TERM-181; dated note on TERM-181 | A58 row 1; A79-A85 K1 | Ch 1 s2; Ch 9 s2 |
-| F28 | Evaluation-aware separating construction | claim, demonstrated for the construction; CASE-431 | A58 row 3 | Ch 10 s4 |
-| F29 | Respect for standing is not confirmation | claim, after a test against CLAIM-738, CLAIM-1252, CLAIM-1446 | A58 row 4 | Ch 10 s4; front matter |
-| F30 | Capacity erosion makes weakening pay | claim; CLAIM-602, CLAIM-605, CLAIM-tmp8dbp9; model run first | A58 row 5 | Ch 11 s1 |
-| F31 | A58 §7.31's six kinds and A56 §13.2.4's four levels against the six questions | dated note on CLAIM-tmpk2xsa | A58 row 12; A56-A71 3.11 | Ch 1 s4; Chs 9–11 |
-| F32 | Raising recognition can lower end-to-end correction at fixed review capacity | claim; CLAIM-523, CLAIM-705, CASE-316 | A60-A69 5.1 | Ch 12 s4 |
-| F33 | Governing functions compete with production in the same complex; contestation is itself provision | claim, or note on CLAIM-tmpyuzfp; CLAIM-347, CASE-397, CLAIM-732 | A60-A69 5.2; A73-A77 5.12 | Ch 4 s7; Ch 12 s2 |
-| F34 | Notes: participant-indexed correctability (TERM-085); capacity against opportunity (LEAD-312); common-mode route (CLAIM-1241); justice-first ordering and the held answers to its points (ARG-tmp19ven, with CLAIM-455 and CLAIM-387/392); design extensions (CASE-262, CASE-255); frequency is not importance (CLAIM-1152); overlaps (LEAD-316 with CASE-348, LEAD-291 with CASE-364) | dated notes | A60-A69 5.4 to 5.14 and §7; A62-A64 5.2 | Ch 8, 12, 13 |
-| F35 | One-bit retention and the workload reversal | case, demonstrated; run | A62-A64 5.1 | Ch 13 s8 |
-| F36 | Schemas restructure, not refine, as budgets move | scoped claim as a premise of ARG-tmp19ven (A73-A77 5.7), or a dated note (A62-A64 5.2): ADR-075's test chooses | A62-A64 5.2; A73-A77 5.7 | Ch 13 s8 |
-| F37 | The cost of formalization falls on the claimant and can disable standing | claim, interpretive; CLAIM-760, CLAIM-403, CLAIM-523 | A62-A64 5.3 | Ch 13 s11 |
-| F38 | Formal amendment authority and constitutional reach diverge | claim; CLAIM-571, CLAIM-523, CLAIM-727, CLAIM-686 | A62-A64 5.4 | Ch 14 s7 |
-| F39 | Personal LLM alignment is not preference prediction | claim; CLAIM-tmpsh027, CLAIM-tmp5k0lc, CLAIM-545 | A62-A64 5.6 | front matter; Ch 13 s13 |
-| F40 | A rule's precedence in context does not settle its effect where the model classifies its applicability | claim, or note on CLAIM-086; CLAIM-057, ARG-001 | A62-A64 5.7 | Ch 14 s3 |
-| F41 | Deletion against historical accountability | question | A62-A64 5.8 | Ch 13 s12 |
-| F42 | Dependency-aware authorization; overconsolidation of a grammar; disappearance is not resolution | dated notes on CLAIM-1390, CLAIM-758, CLAIM-tmpe9pqt | A62-A64 5.9, 5.10 | Ch 13, 14 |
-| F43 | Shared standing cannot express disagreement | claim, demonstrated; ADR-069 as instance; note on CLAIM-tmpjy3cm | A67-A83 5.1 | Ch 13 s11; Ch 15 s3 |
-| F44 | CASE-131 shows expressibility, ADR-069 sensitivity; Δ run | dated note on CLAIM-1451; analysis | A67-A83 5.2 | Ch 15 s8 |
-| F45 | Consequentiality profile; more of Luria's own pathologies; development can withdraw; measuring constitutional capability | dated notes on CLAIM-523, CLAIM-1429, CLAIM-tmp9vzzs, LEAD-291 | A67-A83 5.3 to 5.5, 5.8 | Ch 3 s7; Ch 15 |
-| F46 | A model of the user is not a memory governed with the user | claim, interpretive; CLAIM-tmpjy3cm, CLAIM-tmpyignp | A67-A83 5.6 | Ch 13 s13 |
-| F47 | An organization's alignment capacity can outlast its model | claim, interpretive; CLAIM-tmp0w4g2, CLAIM-1390; defeated if LEAD-227 shows no transfer | A67-A83 5.7 | Ch 14 s10 |
-| F48 | Repeated activity → maintained coordination → operational standing, normative standing apart | claim; CLAIM-1319, CLAIM-1239, CLAIM-1293, CLAIM-1284, uses TERM-174 | A73-A77 5.1 | Ch 5 s6 |
-| F49 | Constitutive indeterminacy defeats preference inference | claim; CLAIM-1243, CLAIM-470 | A73-A77 5.2 | Ch 5 s4; Ch 1 s7 |
-| F50 | Residual control over a memory schema | dated note on CLAIM-728 | A73-A77 5.3 | Ch 5 s5; Ch 13 s13 |
-| F51 | Legibility without correctability | claim, scoped; CLAIM-557, CLAIM-523 | A73-A77 5.4 | Ch 8 s5 |
-| F52 | Exit needs reach | claim; CLAIM-686, CLAIM-571, CLAIM-560, CASE-423 (CASE-264 checked first) | A73-A77 5.5 | Ch 6 s7 |
-| F53 | Scarcity makes contingent trade-offs look necessary | claim; CLAIM-564, CLAIM-361, CLAIM-747 | A73-A77 5.6 | Ch 8 s2 |
-| F54 | Genesis, validity and realization of a norm | distinction; CLAIM-1284, CLAIM-725, CLAIM-523 | A73-A77 5.8 | Ch 6 s1 |
-| F55 | Rights-respecting joint realizability is a question over policies | claim; CLAIM-347, CLAIM-741 | A73-A77 5.9 | Ch 8 s1 |
-| F56 | Establishment duties as the bridge for developmental justice | answer candidate on QUESTION-tmpx3yeq; CLAIM-729, CLAIM-tmpranb1, THEORY-1977 | A73-A77 5.10 | Ch 8 s3 |
-| F57 | A memory is judged by the capability trajectory it leaves its user | claim; CLAIM-675, CLAIM-tmpyignp | A73-A77 5.11 | Ch 13 s13 |
-| F58 | Signal-only against substantive realization (p > 2/3) | case; grounds CLAIM-1393's first remedy | A79-A85 N2 | Ch 10 s4 |
-| F59 | Which Goodhart sense performative stability removes | objection to CLAIM-1410, or note fixing TERM-183 | A79-A85 N4 | Ch 10 s2 |
-| F60 | The burden–reporting loop | claim (join); CLAIM-1558, CLAIM-1544, CLAIM-1571 | A79-A85 N6 | Ch 11 s2 |
-| F61 | Help consumers acquire capabilities they could not specify, without sovereignty | claim (join); CLAIM-1575, CLAIM-1580, CLAIM-727, CLAIM-737 | A79-A85 M1 | Ch 13 s9 |
-| F62 | Inheritance across model replacement, a 2×2 under disturbance | lead; tests CLAIM-tmp0w4g2, CLAIM-1390 | A79-A85 M10 | Ch 14 s10 |
-| F63 | A81's additions in CLAIM-1453's numbering; A83's R19, R20 = R13, R14 | dated note on CLAIM-1453 | A79-A85 M11; A67-A83 3.5 | Ch 12 |
-| F64 | A corrigible model does not make a correctable organization | claim; CLAIM-523, CLAIM-732, CLAIM-673, CLAIM-577, CLAIM-520, within CLAIM-511 and ARG-042 | A79-A85 K3 | Ch 16 s2 |
-| F65 | Completing a contract against developing a relationship | claim only if it passes ADR-075 against CLAIM-1210 | A79-A85 K6 | Ch 5 |
-| F66 | Provenance against convergence | dated note on LEAD-tmpxrd44 | A79-A85 K10 | §5 |
-| F67 | The institutional turn is already in the discourse | objection to CLAIM-tmpadqie (sources unread) | A79-A85 K11 | Ch 1 s6; Ch 16 s3 |
-| F68 | Hadfield-Menell and Hadfield ground AI's incompleteness in human institutions | dated note on CLAIM-tmpw406m | A79-A85 K12 | Ch 1 s6 |
-| F69 | A71 §13.24 and A81 §20 as variants of CLAIM-tmpf62fr | dated note on CLAIM-tmpf62fr | A79-A85; A56-A71 8.7 | Ch 8 s7 |
-| F70 | **To register as LIT:** Gabriel 2020 (doi 10.1007/s11023-020-09539-2); Hadfield-Menell et al. 2016, CIRL (arXiv 1606.03137); Bostrom 2014; the off-switch game; Constitutional AI and Collective Constitutional AI; Manheim and Garrabrant; Geirhos et al. 2020; Topkis; A85 §9's other alignment works. CIRL and the off-switch game were left unfiled as "ML practice" on 2026-10-18 (curation 005957); ADR-048 lifts that boundary | registrations | A46-A48 8.4; A58 3.7; A79-A85 §9, 3.10 | Ch 1, 9, 14 |
+| | What | Status: filed as | Standing; voice | PR | Used at |
+|---|---|---|---|---|---|
+| F1 | Specification as a service | CLAIM-tmpl6kgr | P; sketch | #928 | Ch 2 s4 |
+| F2 | Published CIRL fixes the reward parameter | CLAIM-tmp9p5na | P; sketch | #928 | Ch 1 s6 |
+| F3 | The portfolio makes interrogation strategic | CLAIM-tmp8haei | P; sketch, narrowed and run by Claude | #928 | Ch 2 s6 |
+| F4 | The apparatus moves the frontier with the model fixed | CLAIM-tmpilo6f. **Correction:** a lever outside the model that answer benchmarks do not see, not the stronger lever (A's asymmetry was step size) | P-dem; sketch, Claude's run | #928 | Ch 2 s8 |
+| F5 | Non-composition construction, with its control | CASE-tmprc3o9; note on CLAIM-1357. **Correction:** needs a burden rising with what is realized | P; sketch's construction, Claude's run | #928 | Ch 1 s3; Ch 9 s1 |
+| F6 | Fast–slow bound and normal-form timescale | CLAIM-tmpft7sl (`corroborates` CLAIM-478; `rests_on` proposed, W7); note on CLAIM-478 | P-dem; sketch, Claude's run | #928 | Ch 3 s6; App O |
+| F7 | A restriction at one level is capability at another | note on CLAIM-582 | Claude, quoting sketch | #928 | Ch 3 s2 |
+| F8 | Persistent commitments make transactions interfere | CLAIM-tmpf9yhl. **Correction:** the minimal construction shows scarcity; frustration needs a commitment no budget can share | P; sketch, Claude's construction | #928 | Ch 3 s8 |
+| F9 | Operationally adequate, developmentally inadequate schema: a second route | CLAIM-tmpjdp78, ARG-tmp5czyd. **Correction:** the separation holds exactly when 2m < s < 5m, produced by the upkeep term m | P-dem (claim; sketch's wording, Claude's construction); P (argument; Claude) | #928 | Thesis; Ch 13 s4, s14 |
+| F10 | Differential development | CLAIM-tmpsegz4 | P; sketch | #928 | Ch 11 s3 |
+| F11 | The cycle class as an individuated obstruction | CLAIM-tmpalgym | P; sketch, Claude's persistence condition | #928 | Ch 4 s4 |
+| F12 | LEAD-tmpyqrq2 revised; class repair | LEAD-tmpyqrq2 revised; CLAIM-tmpj6rbi. **Correction:** min(1, kμ/λ) only if every challenge is in the class; general min(1, q + μ/λ − q/k), or kμ/λ when qλ/k > μ; reached only with full batches | O (lead); P-dem, Claude (claim) | #928 | Ch 4 s4; §4 item 4 |
+| F13 | Judging relief needs memory | CLAIM-tmpscmr2 | P; sketch | #928 | Ch 4 s8; Ch 13 s3 |
+| F14 | Robust compatibility; level-relative obstruction types | notes on CLAIM-1121, CLAIM-346 | Claude, quoting sketch | #928 | Ch 3 s3; Ch 4 s2; Ch 8 s1 |
+| F15 | Fixed standard, changed relations | CLAIM-tmpzkgd2 | P; sketch | #928 | Ch 6 (claim) |
+| F16 | Benign operation cannot show non-domination | CLAIM-tmpw479y | P-dem; sketch | #928 | Ch 6 s3 |
+| F17 | Joint infeasibility does not defeat warrant | CLAIM-tmpxq1nm. **Correction:** an independent hypothesis, not derived from CLAIM-725 | P; sketch | #928 | Ch 8 s3 |
+| F18 | The recursive evaluation dependence | CLAIM-tmpx2k69 | P; sketch | #928 | Ch 6 s6; Ch 12 s4 |
+| F19 | The capacities support must preserve are the governing ones | CLAIM-tmpap8r1 | P; sketch | #928 | Ch 6 s6; Ch 12 s5 |
+| F20 | Notes: developing effective standing; λ > 27/8 and p(0); indispensability; collective indispensability | notes on CLAIM-tmpranb1, CLAIM-1284 (λ > 27/8 necessary and sufficient; the middle equilibrium always a saddle), CLAIM-687, CLAIM-690 | Claude, relaying sketch | #928 | Ch 6, 7, 8; App D |
+| F21 | Exact prediction does not confer the power | CLAIM-tmpu5ncy; note on CLAIM-741. **Correction:** CLAIM-741 does catch the predictor's arrangement, its test covering unmade choices; it cannot settle whether B keeps the right under exact prediction, which CLAIM-tmpu5ncy supplies; legitimacy open among CLAIM-911, CLAIM-912, CLAIM-913 | P; sketch (claim); Claude (note and check) | #928 | Ch 7 s1; Ch 8 s1 |
+| F22 | Model alignment as one service the organization consumes | CLAIM-tmphcpw2 | P; sketch | #928 | Ch 1 s5 |
+| F23 | Governance as an enabling constraint | CLAIM-tmp2lsj8 | P; sketch, Claude's composition clause | #928 | Ch 12 s9; Ch 16 s3 |
+| F24 | Incomplete specification is no argument for unrestricted discretion | CLAIM-tmp4fyzv | P; sketch | #928 | Ch 5 s5 |
+| F25 | Two objections with replies | CLAIM-tmprbusu (counter to CLAIM-1400) with reply CLAIM-tmp7cpsy; CLAIM-tmp6bim1 (counter to CLAIM-1390) with reply CLAIM-tmpjw1i0 | P; sketch, all four | #928 | Ch 16 s3 |
+| F26 | Competence and jurisdiction extend separately | CLAIM-tmpml1q6 | P; sketch | #928 | Ch 7 s1; Ch 9 s2 |
+| F27 | Four domains of a criterion | DISTINCTION-tmpnhzl6 with TERM-tmpiq223, TERM-tmpno7px, TERM-tmpranqq; note on TERM-181 | P; sketch, binding Claude's | #928 | Ch 1 s2; Ch 9 s2 |
+| F28 | Evaluation-aware separating construction | CLAIM-tmpomjnt | P-dem for the construction; sketch, Claude's enumeration | #928 | Ch 10 s4 |
+| F29 | Respect for standing is not confirmation | CLAIM-tmp0cmvc | P; sketch | #928 | Ch 10 s4; front matter |
+| F30 | Capacity erosion makes weakening pay | CLAIM-tmpwtzvu. **Correction:** the premium comes from the stipulated binding term κ; the magnitudes are a toy's | P-dem; sketch, Claude's model and run | #928 | Ch 11 s1; App E |
+| F31 | Six kinds and four levels against the six questions | note on CLAIM-tmpk2xsa (the four levels are A71 §13.2.4, not A56) | Claude | #928 | Ch 1 s4; Part III |
+| F32 | Raising recognition can lower timely correction | CLAIM-tmp94qd8; note on CLAIM-732. **Correction:** holds under first-come review only; under CLAIM-704's order recognition keeps raising correction | P-dem; thesis sketch's, run Claude's | #928 | Ch 12 s4; Ch 7 s4 |
+| F33 | Governing functions compete with production | CLAIM-tmp2nu09 (a claim, not a note on CLAIM-tmpyuzfp) | P; sketch | #928 | Ch 4 s7; Ch 12 s2 |
+| F34 | Notes: participant-indexed correctability; capacity against opportunity; a second common-mode route; justice-first ordering and held answers; design extensions; frequency is not importance; overlaps | notes on TERM-085, LEAD-312, CLAIM-1241, ARG-tmp19ven, CASE-262, CASE-255, CLAIM-1152, LEAD-316, LEAD-291 | Claude, quoting sketch | #928 | Ch 3, 7, 12, 13, 15 |
+| F35 | One-bit retention and the workload reversal | CASE-tmp6mjgp; also the two-user case CASE-tmplu4io and the time-varying case CASE-tmp0z8c6 | P; sketch's construction (CASE-tmp6mjgp), Claude's runs; Claude (the other two) | #928 | Ch 13 s8; App J |
+| F36 | Schemas restructure, not refine, as budgets move | **not filed**: fails ADR-075 (CLAIM-387 and CLAIM-392 through a trivial mapping). The note on ARG-tmp19ven proposes CLAIM-387 and CLAIM-392 as its premises (W20) | — | #928 (note) | Ch 13 s8 |
+| F37 | The cost of formalization falls on the claimant | CLAIM-tmpc0iug | P; sketch | #928 | Ch 13 s11 |
+| F38 | Formal amendment authority and reach diverge | CLAIM-tmp226pa | P; sketch | #928 | Ch 13 s11; Ch 14 s7 |
+| F39 | Personal LLM alignment is not preference prediction | CLAIM-tmps9rwu | P; sketch | #928 | front matter; Ch 13 s13 |
+| F40 | Precedence in context does not settle effect | CLAIM-tmptkuii (a claim, not a note on CLAIM-086) | P-dem; sketch | #928 | Ch 14 s3 |
+| F41 | Deletion against historical accountability | QUESTION-tmpelcox | O; Claude's wording from sketch's | #928 | Ch 13 s12 |
+| F42 | Dependency-aware authorization; grammar overconsolidation; disappearance is not resolution | notes on CLAIM-1390, CLAIM-758, CLAIM-tmpe9pqt | Claude, quoting sketch | #928 | Ch 13 s4, s12; Ch 14 s5 |
+| F43 | Shared standing cannot express disagreement | CLAIM-tmpyogvn; note on CLAIM-tmpjy3cm (`rests_on` proposed, W21) | P-dem; sketch | #928 | Ch 13 s11; Ch 15 s3 |
+| F44 | The Δ for ADR-069 | note on CLAIM-1451, with the run and its script. **Correction:** the rule never fired on the record; its whole effect is on perturbations, so a count of findings over history cannot show it | Claude | #928 | Ch 15 s8; §4 item 5; App M |
+| F45 | Consequentiality profile; more of Luria's pathologies; development can withdraw; measuring constitutional capability | notes on CLAIM-523, CLAIM-1429, CLAIM-tmp9vzzs, LEAD-291 | Claude, quoting sketch | #928 | Ch 3 s7; Ch 15 s8, s12, s13 |
+| F46 | A model of the user is not a memory governed with the user | CLAIM-tmpus27d | P; sketch | #928 | Ch 13 s13 |
+| F47 | Alignment capacity can outlast the model | CLAIM-tmpra2ym | P; sketch | #928 | Ch 14 s10; Ch 15 s16 |
+| F48 | Repetition to operational standing, normative apart | CLAIM-tmpd58qg | P-dem; chain sketch's, derivation Claude's | #928 | Ch 5 s6 |
+| F49 | Constitutive indeterminacy defeats preference inference | CLAIM-tmp20lmg | P; sketch, Claude's premise | #928 | Ch 5 s4; Ch 1 s7 |
+| F50 | Residual control over a memory schema | note on CLAIM-728 | Claude, relaying sketch | #928 | Ch 5 s5; Ch 13 s13 |
+| F51 | Legibility without correctability | CLAIM-tmp3m05m | P-dem; sketch, Claude's derivation | #928 | Ch 8 s5 |
+| F52 | Exit needs reach | CLAIM-tmp0aeng | P-dem; sketch, Claude's join | #928 | Ch 6 s7 |
+| F53 | Scarcity makes trade-offs look necessary | CLAIM-tmpq8c9r | P-dem; sketch, Claude's step | #928 | Ch 8 s2 |
+| F54 | Genesis, validity and realization of a norm | DISTINCTION-tmpkvut6 | P; sketch | #928 | Ch 6 s1 |
+| F55 | A policy-relative compatibility complex | CLAIM-tmpygbwd | P-dem; sketch, Claude's construction | #928 | Ch 8 s1 |
+| F56 | Establishment duties as the bridge | CLAIM-tmpmshc5, `answers` QUESTION-tmpx3yeq | P; content sketch's, answer Claude's | #928 | Ch 8 s3 |
+| F57 | A memory is judged by the trajectory it leaves | CLAIM-tmpysdwx | P; sketch | #928 | Ch 13 s13 |
+| F58 | Signal-only against substantive realization | CASE-tmpbgx9i, ARG-tmp4kqo6 | P; sketch's construction, Claude's rerun (case); Claude (argument) | #928 | Ch 10 s4 |
+| F59 | Which Goodhart sense stability removes | CLAIM-tmpvz8qw (counter, `objects_to` CLAIM-1410); note on CLAIM-1410 | P-dem; Claude | #928 | Ch 10 s2 |
+| F60 | The burden–reporting loop | CLAIM-tmpg32vy | P; sketch | #928 | Ch 11 s2 |
+| F61 | Help consumers acquire capabilities they could not specify | CLAIM-tmp997s9 | P; sketch | #928 | Ch 13 s9 |
+| F62 | Inheritance across model replacement | LEAD-tmpw557e | O; sketch's design, Claude's estimand | #928 | Ch 14 s10 |
+| F63 | A81's additions in CLAIM-1453's numbering | note on CLAIM-1453 | Claude | #928 | Ch 12; Ch 15 s13 |
+| F64 | A corrigible model does not make a correctable organization | CLAIM-tmpl5inv | P; sketch | #928 | Ch 16 s2 |
+| F65 | Completing a contract against developing a relationship | **not filed**: fails ADR-075; it restates CLAIM-1210, CLAIM-1255, CLAIM-671 and CLAIM-728 | — | — | Ch 5 |
+| F66 | Provenance against convergence | note on LEAD-tmpxrd44 | Claude, quoting sketch | #928 | §5 |
+| F67 | The institutional turn | CLAIM-tmpcl7fl (counter, `objects_to` CLAIM-tmpadqie); no `grounds`, sources unread | P; sketch | #928 | Thesis; Ch 1 s6; Ch 16 s3 |
+| F68 | Hadfield-Menell and Hadfield | note on CLAIM-tmpw406m | Claude | #925 (the outline's PR) | Ch 1 s6 |
+| F69 | A71 §13.24 and A81 §20 as variants | note on CLAIM-tmpf62fr | Claude | #928 | Ch 8 s7 |
+| F70 | Registrations | 31 LITs, all Deferred and unread: among them Gabriel 2020 LIT-tmpduvbl; CIRL LIT-tmp8pmfu; the off-switch game LIT-tmppxvey; incomplete contracting LIT-tmpnydzw; Constitutional AI LIT-tmpbl74e; Collective CAI LIT-tmps6v3b; Manheim and Garrabrant LIT-tmpoos1z; Geirhos LIT-tmpumlu7; Topkis 1978 LIT-tmphm730; Bostrom 2014 LIT-tmp6k8aa; the institutional turn LIT-tmpzx8kp, LIT-tmp48e9n, LIT-tmphxskp | D | #929 | Ch 1, 2, 9, 10, 11, 14, 16; §5 |
+| G1 | Chapter 1's rival, and a reply | CLAIM-tmph0dv3 (counter, `objects_to` CLAIM-1398) and QUESTION-tmpmv6tk. **No answer candidate**: none passes ADR-075 (CLAIM-1452 and CLAIM-1463 fail) | P; list sketch's, sharpening Claude's (claim). O; Claude (question) | #928 | Ch 1 s7; Ch 16 s3 |
+| G2 | What orders the constitutional layers | QUESTION-tmpe2wvr; no claim, since no held entry orders them | O; Claude | #928 | Ch 14 s3 |
+| G3 | The discourse survey, both discourses | LEAD-tmpoobn7, from A85 §17's map and the 31 works of #929 | O; Claude | #928 | Ch 1 gap |
+
+What is still to file before drafting: nothing from this list. Two
+conditional filings remain: a claim that residual control over a user's
+memory schema belongs in part with the user, which waits on the owner
+(W11), and a DISTINCTION of collective against participant-indexed
+correctability, to be filed only if the draft leans on the split (W14).
 
 ### 6c. Corrections to the record
 
@@ -2566,6 +3169,48 @@ lead decides each by that rule.
 - **C6. CLAIM-721's "no one has written"** the model is already answered by
   its note of 2026-11-22 (CASE-364); no change. (A56-A71 3.5.)
 
+The filing of 2026-12-02 changed no held entry's status, statement or
+relations (checked on PR #928's diff), so E1 to E8 and C1 to C6 stand as
+v4 left them.
+
+**Waiting on the owner: the proposals of the filing's notes (v5).** The
+filing's dated notes on held entries record what the sketch supports or
+qualifies, and leave every change they propose to the owner. Collected
+here, each with the step it bears on. None is assumed in the outline:
+where a step leans on one, it says so and cites the note. Beyond these,
+adopting each new entry of #928 is the owner's call, as each says.
+
+| | Entry | Proposed change | Note | Bears on |
+|---|---|---|---|---|
+| W1 | TERM-181 | Restate the definition as the authorized domain ("the decisions over which J has been granted authority") and drop "through A and L" | TERM-181, 2026-12-02 (F27) | Ch 1 s2; Ch 9 s2 |
+| W2 | CLAIM-1357 | Add CASE-tmprc3o9 to `grounds`; state the monotone-burden premise in "Why the second half follows" | CLAIM-1357 (F5) | Ch 1 s3; Ch 9 s1 |
+| W3 | CLAIM-tmpk2xsa | Keep the two-sided split as the claim and tell the three lists as views; add composition (the mechanism) and development (the time axis) to "What it does not derive" | CLAIM-tmpk2xsa (F31) | Ch 1 s4; Part III |
+| W4 | QUESTION-tmpmv6tk | Check the assistant's ADR-075 assessment that no reply to the rival can be filed from CLAIM-1452, CLAIM-1463, CLAIM-1357 or CLAIM-367 | QUESTION-tmpmv6tk (G1) | Ch 1 s7 |
+| W5 | CLAIM-582 | Add to "What it does not say": it fixes what holds at a fixed level, not which level a capability claim belongs to | CLAIM-582 (F7) | Ch 3 s2 |
+| W6 | CLAIM-1121 | Say "existential frustration", or add that a hard constraint excluding admitted disturbances can relieve frustration under a robust specification | CLAIM-1121 (F14) | Ch 3 s3; Ch 8 s1 |
+| W7 | CLAIM-478 | Rest on CLAIM-tmpft7sl, or keep it as `corroborates` | CLAIM-478 (F6) | Ch 3 s6 |
+| W8 | CLAIM-1152 | Add: frequency does not fix normative importance (CLAIM-1040; TERM-115) | CLAIM-1152 (F34) | Ch 3 s6; Ch 12 s6 |
+| W9 | CLAIM-346 | Add the epistemic case's recoding to "What it does not say" | CLAIM-346 (F14) | Ch 4 s2 |
+| W10 | LEAD-tmpyqrq2 | Advance to `specified`; add CLAIM-tmpalgym to `advances` | LEAD-tmpyqrq2 (F12) | Ch 4 s4 |
+| W11 | CLAIM-728 | File a claim that residual control over a user's memory schema belongs, in part, with the user | CLAIM-728 (F50) | Ch 5 s5; Ch 13 s13 |
+| W12 | CLAIM-690 | Name control of joint action among the terms that sort dependence | CLAIM-690 (F20) | Ch 6 s7 |
+| W13 | CLAIM-687 | Cite R₊ \ R₋ in "What it does not say" as the candidate measure of indispensability (low priority) | CLAIM-687 (F20) | Ch 7 s3 |
+| W14 | TERM-085 | A DISTINCTION of collective against participant-indexed correctability, only if the draft leans on the split (the note's condition; the lead's call at drafting) | TERM-085 (F34) | Ch 7 s7 |
+| W15 | CLAIM-tmpranb1 | Add CLAIM-tmpxq1nm to `rests_on` | CLAIM-tmpranb1 (F20, F17) | Ch 8 s3 |
+| W16 | CLAIM-tmpf62fr | Record A71 §13.24's wording as a revision of the statement | CLAIM-tmpf62fr (F69) | Ch 8 s7; question 2 |
+| W17 | CLAIM-1410 | Restate the first half as "removes the lag between the ranking and the web it faces"; leave removing the Goodhart effect to signals costly to forge (CLAIM-1397) | CLAIM-1410; CLAIM-tmpvz8qw (F59) | Ch 10 s2 |
+| W18 | CLAIM-1453 | If revised, add A81's R2, R3's standing, R15, R16 and R18 as R15 to R19, and A81 §15.1's composed scenarios to the tests | CLAIM-1453 (F63) | Ch 12; Ch 15 s13 |
+| W19 | CLAIM-1241 | Revise to cover both common-mode routes: dispositions, and the representations through which checks observe | CLAIM-1241 (F34) | Ch 12 s4; Ch 14 s10 |
+| W20 | ARG-tmp19ven | Add CLAIM-387 and CLAIM-392 to `rests_on` as premises of step 1 (in place of the unfiled F36) | ARG-tmp19ven (F34, F36) | Ch 13 s8 |
+| W21 | CLAIM-tmpjy3cm | Add CLAIM-tmpyogvn to `rests_on` | CLAIM-tmpjy3cm (F43) | Ch 13 s11 |
+| W22 | CLAIM-1429 | In a later version, add ADR-072, ADR-084 and CASE-300's errors to "The record's history" | CLAIM-1429 (F45) | Ch 15 s12 |
+| W23 | CASE-255 | Add A69 §12.15's design extensions (declared inheritance treatments; correctability after a changed premise; understanding of scope) to the damage arm | CASE-255 (F34) | Ch 15 s16 |
+| W24 | CASE-262 | Add A69 §12.14's arms (retained infrastructure; an alternative provider); nothing filed as a lead, under U13 | CASE-262 (F34) | Ch 15 s16 |
+| W25 | LEAD-312 | Add a step 4, seeded probes of matched difficulty, and read the observational counts only beside them | LEAD-312 (F34) | Ch 15 s16 |
+| W26 | LEAD-316 | Add CASE-348 to "Against the record", as the lead's pilot for three rows | LEAD-316 (F34) | Ch 15 s16 |
+| W27 | LEAD-tmpxrd44 | Add a step between 3 and 4: mark each work reached as provenance or convergence | LEAD-tmpxrd44 (F66) | §5 step 4 |
+| W28 | LEAD-tmpoobn7 | Read the registered works, the central ones in each discourse first; CLAIM-tmpcl7fl's standing waits on the result | LEAD-tmpoobn7 (G3) | Ch 1 gap; Ch 16 s3 |
+
 **README items** for the lead (the outline may not edit the README beyond
 its status line, Files table and one item): the edited U23 beside the
 verbatim one (A46-A48 8.9); the "Known problems" additions of A56-A71 8.6;
@@ -2591,15 +3236,21 @@ both discourses, and Chapter 9 split into Chapters 9 to 11.
    TERM-162's harmony? New material: ChatGPT's "Harmony is not sufficient
    for justice" (A71 §13.17.5), and governance-of-possibility §12 on
    harmony as conserved capability, now reproduced at Chapter 8 step 7.
+   The note on CLAIM-tmpf62fr of 2026-12-02 (#928) adds that A71 §13.24 is
+   a degree reading of the same claim and A81 §20 an objective joining it
+   to CLAIM-tmpranb1; whether to record A71's wording as a revision is W16.
    **Lean: refines.**
 3. **The order of Chapter 13's routes.** After the opening on
    organizational memory without AI: the memory route first (ARG-tmp19ven,
-   then F9's developmental route), or the justice-first route (A60: standing
-   → legibility → non-unique adequacy → development → governed amendment),
-   which follows the owner's U21 ruling on "an inadequate grammar can
-   obstruct the effective realization of standing"? **Lean: memory route
-   first, justice-first route as the chapter's close**, since the second
-   inherits the first's "requirements develop" gap.
+   then ARG-tmp5czyd, the developmental route filed for F9), or the
+   justice-first route (A60: standing → legibility → non-unique adequacy →
+   development → governed amendment), which follows the owner's U21 ruling
+   on "an inadequate grammar can obstruct the effective realization of
+   standing"? The note on ARG-tmp19ven of 2026-12-02 (#928) reads the
+   justice-first route as an alternative ordering of the same premises, not
+   a second route, and calls this its "question 5 for the owner". **Lean:
+   memory route first, justice-first route as the chapter's close**, since
+   all three inherit the "requirements develop" gap.
 ---
 
 ## 8. Log
@@ -2677,3 +3328,32 @@ both discourses, and Chapter 9 split into Chapters 9 to 11.
     governance and ethics; the survey lead reads both.
   - §7 keeps three questions, renumbered: the title, the positive
     conception, and the order of Chapter 13's routes.
+- **v5, 2026-12-02, after the filing of 2026-12-02.** A run of the brief
+  `manuscript-outline` v2 in revise mode. Its inputs are the filing of
+  2026-12-02 (PR #928, branch `claude/sketch-filing`) and its
+  registrations (PR #929). Every ruling above still governs, the thesis
+  ruling of v2 and the v4 rulings first; the chapter numbering is v4's.
+  - Each "to file" step names its filed code, with standing and voice,
+    and says it is in #928 or #929. Every code of the filing was opened in
+    those trees. F36 and F65 failed ADR-075 and are not filed; the held
+    entries they restate are cited. G1 has no answer candidate.
+  - The ten corrections the filing found (F4, F5, F8, F9, F12, F17, F21,
+    F30, F32, F44) are applied at their steps (§6, v5). F21 reverses v3's
+    and v4's "CLAIM-741 cannot carry it", at Chapter 7 step 1 and Chapter
+    8 step 1. F12 corrects Chapter 4 step 4 and the analysis plan.
+  - §4's analysis plan marks runs 1 to 5 executed, each with the entry
+    that holds it, and 6 to 8 not run; it lists the filing's further
+    runs. The appendix table takes in the filed constructions.
+  - The gaps: Chapter 1's rival stays open (CLAIM-tmph0dv3,
+    QUESTION-tmpmv6tk); the survey is LEAD-tmpoobn7, from the 31 works
+    registered in #929; the constitutional layers are QUESTION-tmpe2wvr;
+    "requirements develop through use" stays open for both memory routes.
+  - §5 lists the registered works and the filing's new routes to
+    literature.
+  - §6b is a status table; §6c gains W1 to W28, the proposals the filing's
+    notes leave waiting on the owner, each marked at its step.
+  - Three citation fixes: A71 §13.2.4 (not A56); Bostrom 2014 is
+    LIT-tmp6k8aa, and LIT-3309 his 2012 paper; Part II's opener points to
+    Chapter 7 step 5 for CLAIM-705 (not step 4).
+  - Nothing is declined against a ruling. §7 keeps its three questions,
+    with the filing's material added to questions 2 and 3.
