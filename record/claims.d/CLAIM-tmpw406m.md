@@ -95,3 +95,9 @@ shows this by the argument, and does not argue it against the community.
 - That AI changes nothing. AI may change the problem's scale, speed and
   reach; the claim is that it does not change the problem's kind. That is
   what its first defeater would test.
+
+## Note of 2026-12-02: Hadfield-Menell and Hadfield, from the sketch's A85 §7
+
+ChatGPT, at A85 §7 of "Branch · Branch · Propose Executive Summaries" (2026-12-01), relays Hadfield-Menell and Hadfield, "Incomplete Contracting and AI Alignment" (arXiv 1804.04268; AIES 2019): "The authors connect incomplete specifications in AI to incomplete contracts in economics. They emphasize the institutional structure that helps human participants address contingencies not explicitly anticipated in contractual terms." A85 §7.1 draws the lesson: "The impossibility of specifying every contingency is not peculiar to AI."
+
+If the paper says this, it is outside support for this claim's first clause: one source of misalignment, an objective that cannot be completely specified, is a problem human organizations already have and already govern. It is not support for the second clause, that the discourse has framed the problem wrongly. That paper is in the discourse, and is evidence of what CLAIM-tmpadqie's first defeater asks about. The paper is unread: A85 relays it from an abstract-level search, and the record is registering it in a pull request of its own. Once it is read, it is a candidate `corroborates` for this claim. Nothing here changes the claim. The wording is the assistant's (Claude, in this session).
