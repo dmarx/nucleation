@@ -47,7 +47,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1329 — not in force; named in the history note of the ADR-085 sweep as the entries this one relates to -->
-<!-- inactive-ok-file: CLAIM-1329 CLAIM-1298 CLAIM-1317 CLAIM-621 LIT-2243 — Proposed, Deferred or new; the thesis objected to and the entries the objection draws on -->
+<!-- inactive-ok-file: CLAIM-1298 CLAIM-1317 CLAIM-621 LIT-2243 — Proposed, Deferred or new; the thesis objected to and the entries the objection draws on -->
 
 # CLAIM-1276: Unresolved misunderstanding can be productive
 
