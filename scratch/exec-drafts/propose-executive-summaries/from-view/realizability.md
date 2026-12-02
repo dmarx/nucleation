@@ -293,82 +293,108 @@ QUESTION-392, QUESTION-393, QUESTION-380 and QUESTION-546.
 
 ## Black sheep
 
-About 65 of the 255 members tell other lines' stories. Most come from
-later exchanges that used the line's machinery on another subject.
+Rechecked under ADR-tmprvith v3: a member is a black sheep only if it is
+not about the line's subject, judged by the blurb (what a constrained
+system can realize, reach, tell apart and become under bounds;
+compatibility against reachability; budgeted composition; isomorphism
+against persistence) and the line's questions. Lines hold several
+values, so a member that later exchanges filed for another subject stays
+here if it is also about this one. Six of the 77 members the first
+section named are black sheep. Proposals only; nothing has been changed.
 
-- **Regulation and the identity–adaptability tension (25 members):**
-  CLAIM-1131, CLAIM-1201, CLAIM-1108, CLAIM-1173 (regulation as the
-  governance of possibility); CLAIM-1144, CLAIM-1104, CLAIM-1066,
-  CLAIM-1135, CLAIM-1070, CLAIM-1152, CLAIM-1051, CLAIM-1010, CLAIM-1137,
-  CLAIM-1082, CLAIM-1079, CLAIM-1192 (identity stabilization as
-  filtering, slow modes and their control); CLAIM-1060 and ARG-238
-  (governance as allocation across time); CLAIM-1040 and QUESTION-522
-  (who decides what counts as noise); QUESTION-528, TERM-167, TERM-164
-  (readiness kernels, destructive lock-in); LEAD-219, LEAD-234. All from
-  the exchange "Explain First Contact RL" (2026-11-22 to 23) and the
-  manuscript governance-of-possibility. The governing-possibility line's
-  blurb names exactly this ("regulation as the governance of which
-  organizations a system can attain", "identity stabilization as
-  filtering indexed to the timescales of demands"), yet none of the 25
-  carries it. Proposal: re-line to governing-possibility; drop
-  realizability. Keep realizability on CLAIM-1121, CLAIM-1193, CLAIM-1084
-  and CLAIM-1097, which are realizability results stated for regulation.
-- **Learned-system studies (10):** CLAIM-695, CLAIM-699, CLAIM-936,
-  CLAIM-966, CASE-274, CASE-275, CASE-357, CASE-371, LEAD-082, LEAD-117.
-  About what fine-tuning and reinforcement learning do to a network; all
-  already carry learned-structure. Proposal: drop realizability; CLAIM-697
-  stays as the bridge, and its `rests_on` edges from CLAIM-695 and
-  CLAIM-699 carry the rest.
-- **Richness and diversity (8):** TERM-158, CLAIM-1034, CLAIM-1038,
-  CLAIM-1042, ARG-222, ARG-226, QUESTION-529, LEAD-232. Whether diversity
-  measures an ecosystem's richness. TERM-158's seven dependants are this
-  group's members and three claims on other lines (CLAIM-1102,
-  CLAIM-1106, CLAIM-1134); no other member of this line uses it. Proposal: re-line to
-  distributed-agency (most carry it already), CLAIM-1042 and ARG-222
-  keeping readiness.
-- **Optimal learning (4):** CLAIM-1197, CLAIM-1036, CLAIM-1130, ARG-227.
-  When a scalar optimum of learning exists. Proposal: add
-  learning-and-inquiry and drop realizability; keep CLAIM-754, CLAIM-756
-  and TERM-131, which state learning as moving resource-indexed
-  frontiers. A closer call than the others.
-- **Joint inquiry (4):** CLAIM-1115, CLAIM-1190, ARG-221, CLAIM-1171.
-  Questions and answers as jointly realizable pairs. Proposal:
-  re-line to learning-and-inquiry.
-- **Normative judgement (3):** CLAIM-724 (correctability against
-  opposition), CLAIM-746 (four judgements about an authority), CLAIM-909
-  (contractualism against rightful power). Proposal: drop realizability.
-  QUESTION-484, how feasibility bears on which principles can be
-  rejected, and its construction CASE-282 stay as the line's one normative
-  bridge.
-- **Will, affect and dependence (4):** CLAIM-1555 (addiction wearing away
-  alternatives), CLAIM-998 (effortless action has a direction),
-  CLAIM-1565 (affective costs put contestation out of reach), CLAIM-1265
-  (an obligation constrains exit rather than pricing it). Proposal:
-  drop realizability; the first two keep will-organization, the last two
-  dependence-and-domination.
-- **Other loose members (7):** CLAIM-1132 (possibility shaped by
-  affordable legibility; no relation inside the line) to
-  distributed-agency; CLAIM-1246 (option value of waiting) to readiness;
-  CASE-297 and LEAD-003 (subcommunities forming on Reddit) to
-  distributed-agency; CLAIM-616, ARG-072 and CASE-225 (synchronization as
-  a laboratory for compatibility, dependence and suppression) to
-  distributed-agency and transient-support. Proposal: drop realizability
-  from each.
-- **Left, with a reason:**
-  - CLAIM-478, CLAIM-781, CLAIM-755, CLAIM-1058, CLAIM-1088, ARG-220,
-    ARG-121 (rate differences making structure) are distributed-agency's
-    first, but CLAIM-611, CLAIM-781 and CLAIM-1104 rest on CLAIM-478 and the
-    alternatives bear on QUESTION-391, an in-line question. If the
-    identity–adaptability group moves, CLAIM-1104 goes with it, and
-    CLAIM-478 is then here only for CLAIM-611.
-  - CASE-308, LEAD-095 and CASE-269 are transient-support's first but bear
-    on QUESTION-397.
-  - CLAIM-1557 (five ways a visible coordination cost can fall) came from
-    an exchange on palatable food but extends CLAIM-760's movements of
-    work with deferral. Proposal: link it `bears_on QUESTION-543`, which
-    asks exactly whether deferral is a movement of its own.
-  - QUESTION-530 has no relation. Proposal: `LEAD-254 advances
-    QUESTION-530`, since indexing reach by authority is what it asks for.
+**Drop realizability** (not about the line's subject; each keeps another
+line):
+
+- **CLAIM-1131, CLAIM-1201, CLAIM-1108.** What a regulation is (a
+  constraint on conduct, not a demand specification), and that no
+  optimal regulation exists before commitments are declared. About
+  regulation, not about what a bounded system can realize. *Proposal:*
+  add governing-possibility, drop realizability; they keep
+  distributed-agency. CLAIM-1131 is Active.
+- **QUESTION-522.** How an organization's classification of signal
+  against noise is revised, and its responsiveness to reasons. About
+  revising a classification, not a bound on telling apart. *Proposal:*
+  add governing-possibility, drop realizability; it keeps
+  organizational-normativity.
+- **CLAIM-1036.** Self-changing values fix no scalar optimum of learning:
+  about valuation across the selves a learner becomes, with no bound in
+  it. *Proposal:* add learning-and-inquiry, drop realizability; it keeps
+  learned-structure.
+- **CLAIM-909.** Matched constructions discriminating contractualism from
+  rightful power. Keeps rightful-power and organizational-normativity.
+  QUESTION-484 and CASE-282 stay as the line's normative bridge.
+
+**Keep, and add governing-possibility.** The regulation and
+identity–adaptability entries from "Explain First Contact RL" are about
+what a system can reach, redirect, tell apart and stay while changing,
+under rates, deadlines and effort budgets: this line's subject. They are
+also about governing-possibility's ("identity stabilization as filtering
+indexed to the timescales of demands"), which none carries.
+
+- **Reach and redirection under rates and deadlines:** CLAIM-1152,
+  CLAIM-1051, CLAIM-1010, CLAIM-1137, CLAIM-1082.
+- **Identity kept through change** (persistence, the blurb's last pair):
+  CLAIM-1144, CLAIM-1104, CLAIM-1066, CLAIM-1135, CLAIM-1070, and
+  LEAD-219, which tests CLAIM-1066.
+- **What regulation makes attainable:** CLAIM-1173; LEAD-234, which
+  measures the compatibility complex.
+- **Governance as allocation of stored work across time:** CLAIM-1060,
+  ARG-238, resting on CLAIM-761.
+- **Telling demand from noise:** CLAIM-1040.
+- **Routes to alternatives kept affordable:** QUESTION-528, TERM-164,
+  and TERM-167, which also wants readiness (it defines reorganization
+  readiness).
+- **CLAIM-1132** (possibility shaped by affordable legibility).
+
+**Keep, and add another line:**
+
+- **CLAIM-1197, CLAIM-1130, ARG-227**: whether an optimum of learning
+  exists turns on how fast what learning makes attainable grows. Add
+  learning-and-inquiry.
+- **CLAIM-1038**: add readiness; it `bears_on` QUESTION-395, readiness's
+  question.
+- **CLAIM-724** (correctability against opposition, a robust
+  reachability): add self-correction.
+
+**Keep, and link:**
+
+- **CLAIM-966** `complements` CLAIM-697: forgetting as readdressing is
+  coverage without delivery.
+- **CLAIM-1265** `bears_on` QUESTION-530: an obligation as a condition on
+  which transitions count, not a cost, is the question's second reading.
+- **CLAIM-1557** `bears_on` QUESTION-543, which asks whether deferral is
+  a movement of work of its own.
+- **QUESTION-530**: `LEAD-254 advances QUESTION-530`.
+
+**Keep** (about the line's subject; no change):
+
+- **CLAIM-1079, CLAIM-1192**: affordable tangential adaptation, and
+  slowness as persistence rather than hardness to redirect.
+- **Learned-system studies: CLAIM-695, CLAIM-699, CLAIM-936, CASE-274,
+  CASE-275, CASE-357, CASE-371, LEAD-082, LEAD-117.** What a network can
+  still realize under budgeted elicitation, and whether training created
+  or cheapened a capability (QUESTION-392).
+- **Richness and diversity: TERM-158, CLAIM-1034, CLAIM-1042, ARG-222,
+  ARG-226, QUESTION-529, LEAD-232.** Richness as the independent routes
+  through a possibility space that a coverage model counts.
+- **Joint inquiry: CLAIM-1115, CLAIM-1190, ARG-221, CLAIM-1171.** Jointly
+  realizable question–answer pairs under a composition rule, the blurb's
+  budgeted composition.
+- **CLAIM-746**: two of its four judgements are compatibility and
+  reachability.
+- **CLAIM-998** (effort along a controllability Gramian), **CLAIM-1565**
+  (an act made practically unrealizable by its costs), **CLAIM-1555**
+  (an agent's effective possibility space narrowing; a close call).
+- **CLAIM-1246** (an irreversible transition cost gives waiting an option
+  value).
+- **CASE-297, LEAD-003**: whether a community individuates and makes the
+  next cheaper to form.
+- **CLAIM-616, ARG-072, CASE-225**: synchronization as a laboratory for
+  compatibility and individuation transitions.
+- **Rate differences: CLAIM-478, CLAIM-781, CLAIM-755, CLAIM-1058,
+  CLAIM-1088, ARG-220, ARG-121.** When an effective constraint holds,
+  QUESTION-391.
+- **CASE-308, LEAD-095, CASE-269**: they bear on QUESTION-397.
 
 ---
 
@@ -403,7 +429,8 @@ LEAD-075, LEAD-108 and LEAD-183, with the note headings of all 22 leads.
   voice, `bears_on QUESTION-373`, `rests_on CLAIM-761` and `CLAIM-754`,
   would hold it.
 - **Missing edges:** `CLAIM-1557 bears_on QUESTION-543`; `LEAD-254
-  advances QUESTION-530`.
+  advances QUESTION-530`; from the recheck, `CLAIM-966 complements
+  CLAIM-697` and `CLAIM-1265 bears_on QUESTION-530`.
 - **Separating cases for historical individuation.** Cases in which
   relational resemblance and causal continuation vary independently, as
   the model that proposed CLAIM-611 asked; no lead holds it. A LEAD
@@ -419,12 +446,15 @@ LEAD-075, LEAD-108 and LEAD-183, with the note headings of all 22 leads.
 
 **For the owner.**
 
-- Re-line the regulation and identity–adaptability group (25 members) to
-  governing-possibility. That moves Active entries (CLAIM-1192,
-  CLAIM-1051, CLAIM-1010, CLAIM-1152, CLAIM-1131, CLAIM-1040), so it is
-  the owner's.
-- The other black-sheep proposals, of which the optimal-learning group is
-  the closest call.
+- Add governing-possibility to 19 of the regulation and
+  identity–adaptability group, keeping realizability on them, and drop
+  realizability from four (CLAIM-1131, CLAIM-1201, CLAIM-1108,
+  QUESTION-522); see "Recheck". The line edits on Active entries
+  (CLAIM-1152, CLAIM-1051, CLAIM-1010, CLAIM-1040, CLAIM-1131) are the
+  owner's.
+- The other black-sheep proposals. The closest calls are CLAIM-1036
+  (dropped) against CLAIM-1197, CLAIM-1130 and ARG-227 (kept), and
+  CLAIM-1555 (kept).
 - **Candidate claim (the writer's reading):** the stored-work, learning
   and consequentiality strands are partial answers to QUESTION-373.
 - The three pairs of alternatives (CLAIM-1058 or CLAIM-1088; CLAIM-1090
@@ -443,3 +473,33 @@ Active and demonstrated; CLAIM-761 as the owner's thesis in another
 model's wording; CLAIM-585, which is not on this line, is not cited; and
 CASE-269 is not offered as an intervention that would settle
 QUESTION-397.
+
+### Recheck
+
+Rechecked on 2026-12-02 under ADR-tmprvith v3 (black-sheep-recheck,
+brief v1). Each of the 77 members the first section named, the "left"
+ones included, was asked whether it is about this line's subject, by its
+statement and, where needed, its relations. The six sections above are
+unchanged, and "Members gone through" stands: the recheck re-read the
+named members, it did not widen the pass.
+
+- **Proposals: 77 before, 77 after.** Before: 65 re-line or drop, 2
+  link, 10 leave. After: 42 keep, 25 add a line (keeping realizability),
+  4 link, 6 drop, 0 merge or retire, 0 leave.
+- **The drops that remain:** CLAIM-1131, CLAIM-1201, CLAIM-1108 (what a
+  regulation is and when one is optimal, not what a bounded system can
+  realize); QUESTION-522 (revising a classification, not a bound on
+  telling apart); CLAIM-1036 (valuation across selves, no bound in it);
+  CLAIM-909 (contractualism against rightful power).
+- **No member is left with no line.** Each dropped member keeps
+  distributed-agency, organizational-normativity, learned-structure or
+  rightful-power, and four also gain governing-possibility or
+  learning-and-inquiry.
+- **What changed from the first section.** It had treated `line` as
+  single-valued and moved whole groups whose first line was elsewhere.
+  Read against the blurb, the formal results on reach and redirection
+  under rates, the identity–persistence claims, the learned-system
+  studies (sharpening against expanding is QUESTION-392), the richness
+  entries and joint inquiry are this line's subject; the regulation
+  group needs governing-possibility added, not realizability removed.
+

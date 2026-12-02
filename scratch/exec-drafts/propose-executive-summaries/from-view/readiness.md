@@ -210,88 +210,118 @@ support are in `docs/argument-lines.md`.
 
 ## Black sheep
 
-Members that, from the view and the entries, do not belong to this
-line's story. Proposals only; nothing has been changed.
+Rechecked under ADR-tmprvith v3: a member is a black sheep only if it is
+not about the line's subject, judged by the blurb (keeping, reaching and
+paying for capacities whose value lies in rare circumstances; readiness
+as response capability; slack and reconfiguration slack; the resource
+threshold of a transition; budget rules that remove options) and the
+line's questions. Lines hold several values, so a member also on another
+line is no conflict. Proposals only; nothing has been changed.
 
-- **The intelligence cluster: QUESTION-558, CLAIM-1574 (Superseded),
-  CLAIM-1575, CLAIM-1576, CLAIM-1577, CLAIM-1578, CLAIM-1579, CLAIM-1580,
-  LEAD-335.** What intelligence is, from the owner's turn of 2026-11-29.
-  All relations run among themselves and to CLAIM-1042; each lists
-  learning-and-inquiry first. *Proposal:* re-line to learning-and-inquiry
-  alone; keep CLAIM-1575 on both, since it states a capability's utility
-  as excess readiness, and say so by citing TERM-115 in its body.
-- **Asking and answering under a deadline: CLAIM-1157, CLAIM-1008,
-  CLAIM-1203, CLAIM-1025, QUESTION-520 (Answered), CASE-386.** They answer
-  a learning-and-inquiry question (QUESTION-520) and none relates to the
-  line's spine; CLAIM-1157's dependants are this cluster, the cognitive
-  load claim CLAIM-1404 and one entry off the line.
-  *Proposal:* re-line to learning-and-inquiry. Keep CLAIM-1114 (response
-  time is a property of the route), which belongs here, and link it:
-  CLAIM-1114 `complements` CLAIM-922, whose least time at budget it
-  explains.
-- **The query–target game: CLAIM-1031, CLAIM-1012, CLAIM-1032, ARG-230,
-  QUESTION-524.** A game-theoretic reframing whose only tie to the line is
-  CLAIM-1012's use of TERM-115. *Proposal:* add learning-and-inquiry as
-  primary (CLAIM-1031 and CLAIM-1012 already carry it) and keep readiness
-  second; leave CLAIM-1054 and CLAIM-1003 on this line, since LEAD-218
-  ties CLAIM-1054 to QUESTION-395.
+**Drop readiness** (not about the line's subject; each keeps another line):
+
+- **What intelligence is: QUESTION-558, CLAIM-1576, CLAIM-1577,
+  CLAIM-1578, CLAIM-1580, LEAD-335.** Whether intelligence is inferring
+  an inquiry's momentum. None is about keeping or paying for a capacity;
+  all keep learning-and-inquiry.
+- **The query–target game's form: CLAIM-1031, CLAIM-1012,
+  QUESTION-524.** The game as a frame for the organization of
+  possibility, the questioner's payoff, and hardest queries as poor
+  governance. They keep learning-and-inquiry.
 - **Co-adapting standards: CLAIM-1087, CLAIM-1053, CLAIM-1050,
-  CLAIM-1188.** Compliance and a standard converging to each other; no
-  relation to readiness, slack or budgets. *Proposal:* re-line to
+  CLAIM-1188.** A response and its standard converging to each other;
+  nothing on reserves, budgets or rare demands. *Proposal:* add
+  governing-possibility, whose blurb names identity stabilization and
+  regulation, then drop readiness. CLAIM-1053 carries readiness alone, so
+  the addition comes first.
+- **CLAIM-1004.** Persisted perspectives as nucleation sites for parallel
+  inquiry. Keeps learning-and-inquiry and distributed-agency.
+- **CLAIM-1534, CLAIM-1523.** Escape rate of inadequate work under a
+  fixed review budget, and the scarcity of curation. Throughput and
+  attention, not capacities kept for rare cases. Keep scholarly-publishing
+  and learning-and-inquiry respectively.
+- **CLAIM-1355.** Governance improving yet falling behind what it
+  governs: a race of rates, not a reserve. Keeps governing-possibility.
+- **CASE-205.** Twenty folding cells and three actuators: the dimension
+  of what actuation commands, with no resource or contingency in it.
+  Keeps realizability.
+- **CASE-432 (northern cod).** Overcapacity and dependence in a fishery;
+  it illustrates CLAIM-464 and CLAIM-1443. Keeps
+  dependence-and-domination.
+
+**Keep, and add a line:**
+
+- **CLAIM-1177** (an inquiry ecology kept against resource demands that
+  would extinguish it) and **LEAD-256** (regimes matched on ordinary
+  performance, compared under perturbation): add governing-possibility,
+  whose blurb names "readiness under matched present performance".
+- **LEAD-267** (constitutional organizations under changing environments,
+  with a readiness function for a governance architecture): add
   governing-possibility.
-- **Nucleation sites: CLAIM-1004, CLAIM-1177.** Persisted perspectives
-  and an inquiry ecology; learning-and-inquiry and distributed-agency
-  primary. *Proposal:* drop readiness. Keep CLAIM-1148 and CLAIM-1195 (the
-  standing cost of a maintained nucleus), and link CLAIM-1195
-  `complements` CLAIM-921, both decay-and-maintenance models.
-- **Cognitive load: CLAIM-1450, CLAIM-1404.** Applications of the root to
-  minds. *Proposal:* re-line to learning-and-inquiry; keep CLAIM-1360 on
-  both, since it rests directly on CLAIM-571 and CLAIM-567.
-- **Review saturation: CLAIM-1534, CLAIM-1539, CLAIM-1542; curatorial
-  scarcity, CLAIM-1523.** Scholarly-publishing or learning-and-inquiry
-  first, no relation to the spine but CLAIM-1542's `complements` to
-  CLAIM-1288. *Proposal:* re-line to their first lines; the complements
-  edge stays as the bridge.
-- **Consumption trap: CLAIM-1541, CLAIM-1526, ARG-274.** They bear on
-  QUESTION-555 (learning-and-inquiry, distributed-agency). *Proposal:*
-  re-line to learning-and-inquiry.
-- **Other lines' normativity: CLAIM-1253, TERM-178, LEAD-267 (rightful
-  power); CLAIM-1561 (self-correction); CLAIM-1355, LEAD-291
-  (governing-possibility, record-as-apparatus).** No relation to any
-  member here. *Proposal:* drop readiness from each.
-- **Leads advancing only other lines' claims: LEAD-256, LEAD-279.**
-  *Proposal:* drop readiness. LEAD-166 and LEAD-171 (Done) advance
-  CLAIM-602 on transient support, which the line's blurb names as a line
-  of its own: re-line both there.
-- **DNA origami and actuation: CLAIM-598, CASE-215, QUESTION-400,
-  CASE-205.** Assembly yield and actuated folding, illustrating
-  realizability claims (CLAIM-562). *Proposal:* re-line to realizability.
-- **Cases illustrating CLAIM-296 (distributed-agency): CASE-201, CASE-203,
-  CASE-211.** CASE-211 is the example in CLAIM-571's "What it does not
-  say" (time substituting for peak capacity); CASE-203 shows fire records
-  omitting the calls a department could not answer. *Proposal:* link
-  CASE-211 `illustrates` CLAIM-569 or cite it from CLAIM-571; link
-  CASE-203 `bears_on` QUESTION-395; re-line CASE-201 to realizability.
-- **Overconsolidation: CLAIM-757, QUESTION-495.** Learned-structure.
-  *Proposal:* drop readiness; keep CLAIM-758, which rests on CLAIM-569.
-- **Governance across time: CLAIM-1060, ARG-238; and CLAIM-1137.** Stored
-  inquiry and reference adaptation, no tie to the spine. *Proposal:*
-  re-line to realizability.
-- **ARG-222.** Concludes CLAIM-1038 on another line. *Proposal:* re-line
-  to realizability.
-- **CASE-432 (northern cod).** Illustrates CLAIM-464 and CLAIM-1443, on
-  other lines. *Proposal:* re-line to dependence-and-domination, or link
-  it `illustrates` CLAIM-679 if its overcapacity story is meant to.
-- **Unlinked but in the story: CLAIM-1246, CLAIM-1378.** Option value of
-  waiting, and a collective lacking readiness for a transition it wants.
-  *Proposal:* keep; link CLAIM-1246 `complements` CLAIM-679 and CLAIM-1378
-  `complements` CLAIM-577.
-- **Reading-check questions: QUESTION-434, QUESTION-435, QUESTION-444.**
-  Second-source checks moved off readings at status reviews; no member
-  relation. *Proposal:* leave (they verify readings the line uses), but
-  they belong in no story and an EXEC should not list them as open.
-- **QUESTION-528, QUESTION-543.** Manuscript gaps about viability kernels
-  and deferred work. *Proposal:* re-line to realizability.
+- **CLAIM-1060, ARG-238** (governance as allocation across time, keeping
+  the capacity to reallocate) and **CLAIM-1137** (a deadline sets a floor
+  on passed noise): add governing-possibility; the realizability summary
+  keeps them there too.
+- **QUESTION-528** (what secures readiness after each retuning): add
+  governing-possibility, the manuscript it came from.
+- **CASE-201** (fixed material, variable usable capacity): add
+  realizability; it carries readiness alone.
+
+**Keep, and link:**
+
+- **CLAIM-1114** `complements` CLAIM-922, whose least time at budget it
+  explains.
+- **CLAIM-1195** `complements` CLAIM-921, both decay-and-maintenance
+  models.
+- **CLAIM-1541** `bears_on` QUESTION-386: investment following observed
+  consumption loses the skill to make an alternative, the question's
+  mechanism.
+- **CLAIM-1561** `complements` CLAIM-569: competences lost to suppression
+  are not restored when it lifts, cheap to keep and costly to reacquire.
+- **LEAD-279** `advances` QUESTION-523: it scores runs against a demand
+  the specification does not name.
+- **CASE-203** `bears_on` QUESTION-395; **CASE-211** `illustrates`
+  CLAIM-571, whose "What it does not say" uses it.
+- **CLAIM-1246** `complements` CLAIM-679; **CLAIM-1378** `complements`
+  CLAIM-577.
+
+**Keep** (about the line's subject; no change):
+
+- **CLAIM-1575, CLAIM-1579**: a capability's utility as excess readiness
+  under its own future, and pricing it. About paying for capacities.
+- **Asking and answering under a deadline: CLAIM-1157, CLAIM-1008,
+  CLAIM-1203, CLAIM-1025, QUESTION-520, CASE-386.** Response capability
+  by a deadline, through execution readiness and time as a shared
+  resource. Already also on learning-and-inquiry.
+- **CLAIM-1032, ARG-230**: the game is strategic only when one prepared
+  policy serves several contingencies through shared resources.
+  **CLAIM-1054, CLAIM-1003**: routine questioning that optimizes away a
+  capacity only an unasked query needs.
+- **CLAIM-1148** (maintained nuclei shorten time to response).
+- **Cognitive load: CLAIM-1360, CLAIM-1404, CLAIM-1450.** Peak and total
+  budgets, and stored work lowering a task's peak: the resource threshold
+  of a transition in a mind.
+- **CLAIM-1539, CLAIM-1542**: a budget squeeze that erodes error
+  detection and crowds out curation; CLAIM-1542 already `complements`
+  CLAIM-1288.
+- **CLAIM-1526**: the formal test of the consumption trap.
+- **CLAIM-1253** (preserving structure does not preserve capacities),
+  **TERM-178** (keeping relationships through changed processes; a close
+  call), **LEAD-291** (whether a collective stays ready for the next
+  revision).
+- **LEAD-166, LEAD-171**: they advance CLAIM-602, which is on this line.
+- **CLAIM-598, CASE-215, QUESTION-400**: how allocating a resource
+  changes whether a target is reached, the threshold of a transition.
+- **CLAIM-757, QUESTION-495, CLAIM-758**: overconsolidation raises the
+  budget to acquire later; investing in future learnability.
+- **ARG-222**: concludes CLAIM-1038, which `bears_on` QUESTION-395.
+- **QUESTION-434, QUESTION-435, QUESTION-444**: second-source checks on
+  preparedness readings the line uses. They need not be listed as open in
+  an EXEC.
+- **QUESTION-543**: a deferred cost that grows before it is paid.
+
+**Leave:** CLAIM-1574 (Superseded) and ARG-274 (Rejected). Retired; their
+lines follow what they answered or tested.
 
 ---
 
@@ -334,3 +364,35 @@ TERM-107 to TERM-106: a DISTINCTION. QUESTION-386 has no claim that
 the result the line's two halves reach together: that funding and
 maintained skill are separate conditions of readiness, now only in a note
 on QUESTION-386.
+
+### Recheck
+
+Rechecked on 2026-12-02 under ADR-tmprvith v3 (black-sheep-recheck,
+brief v1). Every member the first section named was asked whether it is
+about this line's subject, by its statement and, for the borderline,
+its relations. The six sections above are unchanged; none of them cites
+a member the recheck drops.
+
+- **Proposals: 73 before, 73 after.** Before: 53 re-line or drop, 5 add
+  a line, 6 link, 4 keep, 5 leave. After: 35 keep, 8 add a line, 9
+  link, 19 drop, 0 merge or retire, 2 leave.
+- **The drops that remain**, each because it is not about keeping,
+  reaching or paying for capacities valued in rare circumstances:
+  QUESTION-558, CLAIM-1576, CLAIM-1577, CLAIM-1578, CLAIM-1580, LEAD-335
+  (what intelligence is); CLAIM-1031, CLAIM-1012, QUESTION-524 (the
+  query–target game's form and the questioner's side); CLAIM-1087,
+  CLAIM-1053, CLAIM-1050, CLAIM-1188 (co-adapting standards, to
+  governing-possibility first); CLAIM-1004 (perspectives as nucleation
+  sites); CLAIM-1534 and CLAIM-1523 (review throughput, curation
+  scarcity); CLAIM-1355 (a race of rates); CASE-205 (actuation
+  dimension); CASE-432 (a fishery's overcapacity).
+- **No member is left with no line.** CLAIM-1053 carries readiness alone
+  and gets governing-possibility before readiness is dropped; CASE-201,
+  CASE-203 and CASE-211 carry readiness alone and keep it.
+- **What changed from the first section.** It had judged most groups by
+  whether they told this summary's story. The deadline cluster, cognitive
+  load, the consumption trap, the DNA-origami allocation entries,
+  overconsolidation and the governance-across-time entries are about
+  response capability, budgets and transition thresholds, and stay. The
+  intelligence cluster splits: the two claims that price a capability by
+  excess readiness stay; those on what intelligence is go.
