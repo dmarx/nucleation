@@ -91,3 +91,16 @@ def test_render_lists_every_member_with_relations_inside_the_line():
     assert "## All members" in out
     assert "- CLAIM-2, Proposed, 0 rest on it:  [rests_on CLAIM-1]" in out
     assert "CLAIM-5" not in out.split("## All members")[1]
+
+
+def test_clusters_join_members_by_relations_inside_the_line():
+    groups = lv.clusters(_entries(), "l")
+    assert groups[0] == ["CLAIM-1", "CLAIM-2", "CLAIM-3"]
+    assert ["QUESTION-1"] in groups and ["CLAIM-4"] in groups
+
+
+def test_render_shows_a_members_other_lines():
+    e = _entries()
+    e["CLAIM-2"]["line"] = ["l", "other"]
+    out = lv.render(e, "l", generated="2026-12-02")
+    assert "(also: other)" in out

@@ -164,6 +164,34 @@ def coverage(entries: dict, line: str) -> dict:
     }
 
 
+def clusters(entries: dict, line: str) -> list[list[str]]:
+    """Connected groups of the line's members, joined by stored relations
+    between members (either direction); largest first, then isolates."""
+    mem = members(entries, line)
+    ms = set(mem)
+    adj = {c: set() for c in mem}
+    for c in mem:
+        for field in RELATIONS:
+            for x in as_list(entries[c].get(field)):
+                if x in ms and x != c:
+                    adj[c].add(x)
+                    adj[x].add(c)
+    seen, groups = set(), []
+    for c in mem:
+        if c in seen:
+            continue
+        group, todo = [], [c]
+        seen.add(c)
+        while todo:
+            x = todo.pop()
+            group.append(x)
+            for y in adj[x] - seen:
+                seen.add(y)
+                todo.append(y)
+        groups.append(sorted(group, key=sort_key))
+    return sorted(groups, key=lambda g: (-len(g), sort_key(g[0])))
+
+
 def title(entries: dict, code: str) -> str:
     return str(entries.get(code, {}).get("title", "")).strip()
 
@@ -270,6 +298,26 @@ def render(entries: dict, line: str, generated: str) -> str:
                       if a else " (no answer offered)"))
     if not qs:
         out.append("- None.")
+    groups = clusters(entries, line)
+    big = [g for g in groups if len(g) > 1]
+    alone = [g[0] for g in groups if len(g) == 1]
+    out += ["", "## Clusters", "",
+            f"Members joined by stored relations inside the line: {len(big)} "
+            f"connected group(s) and {len(alone)} member(s) linked to no other "
+            "member. Each group is named by its most relied-on member, and its "
+            "members' other lines are counted: a group whose members mostly "
+            "carry another line may belong to it.", ""]
+    for i, g in enumerate(big, 1):
+        head = max(g, key=lambda c: (rel[c], -sort_key(c)[2]))
+        others = collections.Counter(
+            x for c in g for x in as_list(entries[c].get("line")) if x != line)
+        tops = ", ".join(f"{k} {v}" for k, v in others.most_common(3))
+        out.append(f"- Group {i}, {len(g)} members, around {head} "
+                   f"({title(entries, head)})"
+                   + (f"; other lines: {tops}" if tops else "")
+                   + f": {', '.join(g)}")
+    if alone:
+        out.append(f"- Linked to no other member: {', '.join(alone)}")
     out += ["", "## All members", "",
             "Every member, by scheme; in force first, most relied on first. "
             "Each line gives the standing, how many entries rest on it, and "
@@ -285,9 +333,11 @@ def render(entries: dict, line: str, generated: str) -> str:
                 inside = [x for x in as_list(entries[c].get(field)) if x in mem]
                 if inside:
                     links.append(f"{field} {', '.join(inside)}")
+            other = [x for x in as_list(entries[c].get("line")) if x != line]
             out.append(f"- {c}, {entries[c].get('status')}, {rel[c]} rest on "
                        f"it: {title(entries, c)}"
-                       + (f" [{'; '.join(links)}]" if links else ""))
+                       + (f" [{'; '.join(links)}]" if links else "")
+                       + (f" (also: {', '.join(other)})" if other else ""))
         out.append("")
     out += ["The line's chains of support are in `docs/argument-lines.md`; "
             "its parts' relations, by `scratch/formal/line_parts.py`.", ""]
