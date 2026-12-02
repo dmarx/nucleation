@@ -215,3 +215,29 @@ hearing a concern is not necessarily equivalent to hearing it while action
 remains feasible." That is the term's deadline applied to the first
 stages; no change to the definition. The member's side of the first stage
 is [CLAIM-1560](../claims.d/CLAIM-1560.md), and who bears each stage's cost is [CLAIM-1558](../claims.d/CLAIM-1558.md).
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A69 §12.5.6
+
+A69 §12.5.6 of the exchange "Branch · Branch · Propose Executive Summaries"
+(ChatGPT, 2026-11-30 to 2026-12-01): "The organization as a whole can
+possess the capability to correct a problem. A particular participant can
+lack any effective means of initiating that correction. Collective
+correctability and participant-indexed correctability are therefore
+distinct. An evaluation should identify who can invoke the relevant
+processes, under which conditions and with what resources." It adds that
+the split "is central where the organization contains independently
+significant participants rather than one predominant owner".
+
+This term's α_J is the arrangement's: the supremum runs over Π(G, q, B),
+every search-and-action policy available to G. A69's participant-indexed
+version restricts Π to the policies a given participant can start and
+carry, as A64 of "Assess Depp Heard Abuse" did for a claimant (α_J^B, the
+note of 2026-11-17). So the restriction is held for one case and A69 states
+it in general. The two can come apart in either direction: high α_J with a
+participant's version near zero is a correction the organization could make
+and no affected participant can set going. A69 cites the term correctly
+elsewhere (§12.6). If the manuscript leans on the split, a DISTINCTION
+binding the two readings would hold it, with `tells_apart` the share of
+corrections started by a given participant against all made; until then
+this note suffices. The definition is unchanged; the reading is the
+assistant's (Claude, in this session).

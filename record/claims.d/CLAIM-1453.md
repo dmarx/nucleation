@@ -66,6 +66,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1252 CLAIM-1334 CLAIM-1287 CLAIM-1251 CLAIM-656 CLAIM-1326 CLAIM-667 SYNTHESIS-121 SYNTHESIS-102 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 SYNTHESIS-093 TERM-162 TERM-167 CLAIM-1429 CLAIM-1241 TERM-181 — Proposed, open or new; the claims it rests on, the accounts it cites, the terms its formal criterion uses, and the entries filed with it -->
 <!-- inactive-ok-file: CLAIM-1104 CLAIM-730 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1235 CLAIM-1390 — Proposed; cited in the note of 2026-12-02 on A81 and A83 -->
 
 # CLAIM-1453: A platform for institutional alignment must govern development
 
@@ -219,3 +220,63 @@ A proposed change, waiting on the owner: if this claim is revised, add the
 three new items as requirements and cite the U19 question as its open
 ground. The wording is the assistant's (Claude, in this session); adopting
 it is the owner's call.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A81 §15 and A83 §11
+
+A81 §15 of the exchange "Branch · Branch · Propose Executive Summaries"
+(ChatGPT, 2026-11-30 to 2026-12-01) gives eighteen requirements, each with a
+discriminating test, and says "The following register extends CLAIM-1453".
+Its numbers are not this claim's: A81's R9 is "Preserve legitimate
+authority", this claim's R9 "Maintain the capacities required for
+governance". A83 §11.4 adds two more, R19 "Preserve legitimate opacity" and
+R20 "Make the governing platform answerable", which "recover important
+components of CLAIM-1453 that were insufficiently explicit in the preceding
+installment". They are this claim's R13 and R14.
+
+In this claim's numbering:
+
+| A81 | Requirement | Here |
+|---|---|---|
+| R1 | Develop specifications | R7 in part: R7 amends the grammar, A81's test asks for a better specification of a task |
+| R2 | Support purpose formation | **new**: a newly possible activity's value investigated "without treating the new capability as automatically authorized" |
+| R3 | Maintain inquiry standing | R11 in part; **new** is the standing: "a promising question lacking preliminary evidence" given a bounded pathway, the absorbing state of CLAIM-1235 |
+| R4 | Develop representations | R7 |
+| R5 | Preserve pragmatic significance | no requirement; A15's data model ("should not all share the same lifecycle") in part |
+| R6 | Preserve intellectual identity | no requirement; the record's own practice of retiring by status |
+| R7 | Maintain reconsideration pathways | no requirement; CLAIM-1390's "dependency-aware correction" |
+| R8 | Manage memory economically | no requirement |
+| R9 | Preserve legitimate authority | R3 and R4 in part; A81's test, an exact prediction of a choice executed without authorization, is not theirs |
+| R10 | Maintain independent assurance | R6 |
+| R11 | Govern the evaluators | R12, with R6 |
+| R12 | Maintain corrective readiness | R9 |
+| R13 | Preserve effective contestation | R5 |
+| R14 | Distinguish amendment from execution | R12 |
+| R15 | Support legitimate organizational inheritance | **new**: "Replace a model participant and subsequently disturb an earlier premise or commitment" |
+| R16 | Expand developmental capability | **new**; R8 represents developmental possibilities, R16 asks that acquisition enlarge them |
+| R17 | Govern dependence | R10 |
+| R18 | Recognize legitimate completion | **new**: "Resolve the demand motivating provision. Can the service appropriately terminate or redirect its activity despite incentives favoring continuation?" |
+| R19 (A83) | Preserve legitimate opacity | R13 |
+| R20 (A83) | Make the governing platform answerable | R14 |
+
+This claim's R1 (the institution as an evolving organization) and R2 (the
+independent standing of heterogeneous demands) have no row in A81.
+
+So A81 adds five requirements with no counterpart here: R2, R3's standing,
+R15, R16 and R18. R5 to R8 have no counterpart as requirements either. The
+record holds their substance elsewhere (the data model, its own practice,
+CLAIM-1390), so whether they belong in the register is a separate question.
+A81 §15.1 adds a point this claim's tests lack: "Several requirements can be
+individually satisfied while their joint realization remains inadequate",
+so the register needs "both separating tests and composed scenarios".
+
+A83 §11.3 reads the tension between R4 and R13 and says "The record
+proposes a possible resolution: demand appropriate legibility of an office
+in the exercise of its entrusted powers, while preserving protected spheres
+of the person occupying that office." That resolution is the assistant's
+note of 2026-11-26 above, not this claim, which leaves the tension open.
+
+A proposed change, waiting on the owner: if this claim is revised, add R2,
+R3's standing, R15, R16 and R18 as R15 to R19 in this claim's numbering,
+and add A81 §15.1's composed scenarios to the tests. The manuscript should
+cite requirements by this claim's numbers, not A81's. The quotations are
+A's; the note is the assistant's (Claude, in this session).
