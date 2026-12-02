@@ -25,7 +25,6 @@ line:
 - realizability
 - readiness
 - governing-possibility
-- governing-possibility
 summary: 'A gap of the manuscript governance-of-possibility, §8.6 (GA3): the second-order
   kernel of [TERM-167](../terms.d/TERM-167.md)''s note of 2026-11-23 "secures one retuning", and the
   manuscript names two stronger objects that the record holds neither of. The wording

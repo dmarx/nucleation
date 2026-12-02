@@ -33,7 +33,6 @@ line:
 - realizability
 - readiness
 - governing-possibility
-- governing-possibility
 rests_on:
 - CLAIM-1152
 complements:
