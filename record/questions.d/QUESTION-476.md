@@ -58,6 +58,7 @@ summary: >-
   question is the filer's (Claude, in this session), and adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-751 — Proposed; cited in the note of 2026-12-02 for keeping provenance apart from blame -->
 <!-- inactive-ok-file: CLAIM-707 — Proposed or Open; filed from the first share of the same exchange (PR 510) and reconciled with this filing on 2026-11-18 -->
 <!-- inactive-ok-file: CLAIM-717 CLAIM-733 CLAIM-742 TERM-127 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; the record's nearest entries, cited with their standing -->
@@ -211,3 +212,9 @@ and the pilot of [CLAIM-905](../claims.d/CLAIM-905.md) say where internal review
 stop, at the reviewing team's authority. A34 was written from the codes
 it cites, which do not include those. No status change; the question
 stays Open. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A9 §8
+
+A9 §8 sets blameless post-incident practice beside what that exchange calls justificatory stewardship (TERM-tmpp0chc), "different temporal orientations of a single organizational commitment": a postmortem "Reconstructs the grounds and conditions of a failure" and "Recovers provenance"; stewardship "Preserves grounds before their reconstruction becomes necessary" and "Maintains provenance". It "Prevents ordinary requests for reasons from being interpreted as accusations", the counterpart of keeping accountability apart from blame (CLAIM-751).
+
+One consequence bears on this question's first half: "an excellent blameless postmortem culture cannot, by itself, establish that an organization adequately maintains its justificatory capacities. The postmortems may be excellent precisely because the organization continually incurs epistemic losses that its investigators must repair." That is a conjecture, with no case. If it held, a postmortem record's quality would be no evidence that provenance is kept before failures. It would be the pattern of CLAIM-462, effectiveness as no evidence of correctability, applied to investigation. No status change; the question stays Open. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

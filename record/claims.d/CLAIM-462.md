@@ -134,6 +134,7 @@ bears_on:
 - QUESTION-278
 - QUESTION-041
 ---
+<!-- inactive-ok-file: TERM-128 CLAIM-1245 CLAIM-1318 — Proposed; cited in the note of 2026-12-02 as A9 used them -->
 <!-- inactive-ok-file: THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-1607 LIT-1614 LIT-1615 — Unavailable since 2026-10-29; works that may already hold the claim, cited as not reached, nothing here rests on them -->
@@ -347,3 +348,9 @@ counterfactual baseline. No change of status or title.
 <!-- inactive-ok-file: CLAIM-1544 CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §5 (ChatGPT) cites this claim accurately and sets it in a control-theoretic table, observability, controllability, correctability and self-governance, "not equivalent achievements": "An organization may possess considerable power to intervene in its constituents' conditions while possessing very poor knowledge of those conditions." What it adds is the sensor point, that an organization's reporters change their willingness to report with how earlier reports were treated, filed as [CLAIM-1544](CLAIM-1544.md) and [CLAIM-1553](CLAIM-1553.md). An application. The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A9 §10
+
+A9 §10 sets out kinds of continuity an organization can keep or lose: behaviour ("Operational continuity"), structure and governing constraints ("Organizational continuity"), commitments ("Practical continuity"), reasons and provenance ("Justificatory continuity"), and the "Capacity to reconsider commitments appropriately" ("Normative governability", TERM-128). "An organization could excel at the first three while progressively losing the last two." An organization that transmits its policies and procedures but not "the reasons upon which these arrangements were established, the objections raised against them, or the conditions under which they should be revised" has "transmitted its operative constraints while losing access to their justification"; "**The reproduction of a service organization's identity can become opposed to the continued fulfillment of its service obligations.**"
+
+This is this claim's pattern, carried across membership change. Effective action is kept by relations that differ from those that keep correctability, so the first is no evidence of the second. A9 did not cite this claim; it cited CLAIM-1245 and CLAIM-1318. The table is a taxonomy without criteria for any of its rows. It adds no evidence, only an application to transmission. No status change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
