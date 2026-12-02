@@ -34,8 +34,8 @@ summary: >-
   newly filed LIT items and propose new THEORY/CLAIM/CASE/etc items as you
   are able. Anticipate what we would likely file if we had done those
   readings"). It is stated from the assistant's prior knowledge of the
-  work. The work is unread, so the statement is unverified until read, and
-  it grounds nothing until then. The wording is the assistant's (Claude,
+  work. The work is unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmp72uq6 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
@@ -74,7 +74,7 @@ stopping short of an unrestricted right to repair.
 
 ## What it does not show
 
-Anything, until the work is read. The obligation to repair covers only the
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The obligation to repair covers only the
 annexed goods, and the ban on impeding repair admits objective
 justifications, among them the protection of intellectual property. A
 legislature's adopting an obligation does not show that the obligation is

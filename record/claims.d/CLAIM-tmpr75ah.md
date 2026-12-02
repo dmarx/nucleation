@@ -38,6 +38,8 @@ complements:
 uses:
 - TERM-tmpp0chc
 - TERM-tmpsff7q
+grounds:
+- THEORY-tmpwjmej
 summary: >-
   A's central thesis, A5 §10 of the exchange "Philosophical Discourse on
   Care Transfer" (ChatGPT, 2026-12-02), generalizing the owner's case
@@ -128,3 +130,11 @@ kept is the successor's capacity for informed revision (A5 §6), and "a
 well-documented decision is one that can be intelligently undone". It
 does not say the duty is new or irreducible; A disclaims "demonstrated
 originality" (A5 §9).
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmpwjmej in `grounds`: the account the record
+expects from Hardwig, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.

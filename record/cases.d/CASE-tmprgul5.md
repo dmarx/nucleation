@@ -21,6 +21,8 @@ line:
 - records-of-inquiry
 illustrates:
 - CLAIM-tmpr75ah
+draws_on:
+- THEORY-tmp1v2xn
 summary: >-
   A7 §VI of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), applying Hills's distinction between knowing that

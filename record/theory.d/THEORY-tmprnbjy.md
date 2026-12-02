@@ -28,8 +28,9 @@ summary: >-
   to draw from the work, attributed at the owner's direction of 2026-12-02
   ("Anticipate what we would likely file if we had done those readings"). It
   is stated from the assistant's prior knowledge of the work. The work is
-  unread, so the statement is unverified until read, and it grounds nothing
-  until then. The wording is the assistant's (Claude, in this session);
+  unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpefs9t CLAIM-1198 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
@@ -70,7 +71,7 @@ the exchange draws between a charge and a possession.
 
 ## What it does not show
 
-Anything, until the work is read. Its adult-centred interest is the point
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. Its adult-centred interest is the point
 Gheaus's child-centred account contests ([THEORY-tmpllkor](THEORY-tmpllkor.md), filed as its
 rival); others contest whether the interest in parenting is weighty enough
 to ground a right to parent a particular child.

@@ -39,6 +39,8 @@ complements:
 - CLAIM-tmpxrinu
 uses:
 - TERM-tmp038mh
+grounds:
+- THEORY-tmpoynhf
 summary: >-
   A12 §§19-20 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "A candidate synthesis of existing claims", on the
@@ -102,3 +104,11 @@ of future service, not only its present performance, is the step from
 "improves" are undefined. A's own scope note: "I have not established that
 the proposed normative principle is original or irreducible to existing
 duties."
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmpoynhf in `grounds`: the account the record
+expects from the SRE Workbook, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.

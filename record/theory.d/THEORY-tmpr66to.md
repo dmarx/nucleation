@@ -29,7 +29,9 @@ summary: >-
   THEORY/CLAIM/CASE/etc items as you are able. Anticipate what we would
   likely file if we had done those readings"). It is stated from the
   assistant's prior knowledge of the work. The work is unread, so the
-  statement is unverified until read, and it grounds nothing until then.
+  statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02).
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -67,7 +69,7 @@ this account extends the same apparatus across persons and institutions.
 
 ## What it does not show
 
-Anything, until the work is read. The `promote_when` asks only that a
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account. Bratman is known not to derive
 mutual obligations from shared intention itself: in Shared Agency he refers
 obligations among participants to further moral principles about

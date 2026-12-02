@@ -28,8 +28,9 @@ summary: >-
   from the work, attributed at the owner's direction of 2026-12-02
   ("Anticipate what we would likely file if we had done those readings"). It
   is stated from the assistant's prior knowledge of the work. The work is
-  unread, so the statement is unverified until read, and it grounds nothing
-  until then. The wording is the assistant's (Claude, in this session);
+  unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpj4v79 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
@@ -66,7 +67,7 @@ that governance needs a justification the transfer does not supply.
 
 ## What it does not show
 
-Anything, until the work is read. The book is a work of political theory and
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The book is a work of political theory and
 visual culture written as a manifesto as much as an argument; its scope (it
 extends the critique to sovereignty and human rights) and its method have
 been criticized as sweeping by historians.

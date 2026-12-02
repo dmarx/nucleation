@@ -28,8 +28,9 @@ summary: >-
   draw from the work, attributed at the owner's direction of 2026-12-02
   ("Anticipate what we would likely file if we had done those readings"). It
   is stated from the assistant's prior knowledge of the work. The work is
-  unread, so the statement is unverified until read, and it grounds nothing
-  until then. The wording is the assistant's (Claude, in this session);
+  unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpho44g CLAIM-1212 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
@@ -71,6 +72,6 @@ as [CLAIM-tmphb1qb](../claims.d/CLAIM-tmphb1qb.md), which needs this account.
 
 ## What it does not show
 
-Anything, until the work is read. Care ethicists have objected that a
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. Care ethicists have objected that a
 dependency principle reduces care ethics to a form of the impartial
 beneficence it set out to rival.

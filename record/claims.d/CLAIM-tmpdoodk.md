@@ -31,6 +31,7 @@ rests_on:
 - CLAIM-727
 grounds:
 - LIT-1297
+- THEORY-tmp6r63b
 summary: >-
   A14 §2 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), after Perzanowski and Schultz's The End of
@@ -86,3 +87,11 @@ That owners must be free to modify everything, or that every residual
 control is unjustified. A14 §13 (l.4598-4618) keeps safety, validation and
 intellectual property as possible justifications; the claim only says they
 must be given.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmp6r63b in `grounds`: the account the record
+expects from Perzanowski, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.

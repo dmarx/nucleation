@@ -29,8 +29,9 @@ summary: >-
   LIT items and propose new THEORY/CLAIM/CASE/etc items as you are able.
   Anticipate what we would likely file if we had done those readings"). It
   is stated from the assistant's prior knowledge of the work. The work is
-  unread, so the statement is unverified until read, and it grounds
-  nothing until then. The wording is the assistant's (Claude, in this
+  unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpc1xxp — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
@@ -65,7 +66,7 @@ is the contrasting ideal.
 
 ## What it does not show
 
-Anything, until the work is read. It is a practitioners' account of one
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. It is a practitioners' account of one
 company's experience, not a study, and its endpoint, the system that needs
 no external automation, is an aspiration it describes rather than a result
 it shows.

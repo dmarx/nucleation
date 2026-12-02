@@ -38,6 +38,8 @@ bears_on:
 - QUESTION-538
 uses:
 - TERM-tmp038mh
+grounds:
+- THEORY-tmp1ofkp
 summary: >-
   A12 §7 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "The contradiction in asking workers to automate
@@ -101,3 +103,11 @@ anything. [QUESTION-538](../questions.d/QUESTION-538.md) (when reliance makes co
 from; this claim bears on [QUESTION-538](../questions.d/QUESTION-538.md) by asking the converse, what an
 institution owes for the reliance it has dissolved. [CASE-tmpr3enc](../cases.d/CASE-tmpr3enc.md)
 separates the duty from these institutional conditions.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmp1ofkp in `grounds`: the account the record
+expects from Braverman, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.

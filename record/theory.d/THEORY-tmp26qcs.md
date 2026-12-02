@@ -38,8 +38,8 @@ summary: >-
   the newly filed LIT items and propose new THEORY/CLAIM/CASE/etc items as
   you are able. Anticipate what we would likely file if we had done those
   readings"). It is stated from the assistant's prior knowledge of the
-  work. The work is unread, so the statement is unverified until read, and
-  it grounds nothing until then. The wording is the assistant's (Claude,
+  work. The work is unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpwfvi1 CLAIM-712 CLAIM-742 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
@@ -80,7 +80,7 @@ this reading, states that application and grounds it here.
 
 ## What it does not show
 
-Anything, until the work is read. The `promote_when` asks only that a
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account. The book's formalization of
 the problem in a logic of responsibility is not summarized here and is the
 part least known to the assistant. Whether a responsibility gap is morally

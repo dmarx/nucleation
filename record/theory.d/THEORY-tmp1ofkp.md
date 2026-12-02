@@ -22,8 +22,6 @@ tags:
 date: '2026-12-02'
 source:
 - LIT-tmppp4kw
-corroborates:
-- CLAIM-tmpvayd6
 summary: >-
   Braverman, Labor and Monopoly Capital (1974). The account the record
   expects to draw from the work, attributed at the owner's direction of
@@ -31,7 +29,9 @@ summary: >-
   THEORY/CLAIM/CASE/etc items as you are able. Anticipate what we would
   likely file if we had done those readings"). It is stated from the
   assistant's prior knowledge of the work. The work is unread, so the
-  statement is unverified until read, and it grounds nothing until then.
+  statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02).
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -55,7 +55,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates [CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md) on the side of appropriation: externalized
+It grounds [CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md) on the side of appropriation: externalized
 knowledge of a labour process can become the means of separating judgment
 from execution and of weakening the worker's hold, which is the case
 [CLAIM-tmpvayd6](../claims.d/CLAIM-tmpvayd6.md) says governance decides. It bears on [CLAIM-tmpxrinu](../claims.d/CLAIM-tmpxrinu.md) and
@@ -65,7 +65,7 @@ of the same mechanism ([THEORY-1844](THEORY-1844.md)), which takes it to office 
 
 ## What it does not show
 
-Anything, until the work is read. The labour-process debate it began
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The labour-process debate it began
 objected that it neglected workers' resistance and consent and the
 managerial strategies of responsible autonomy, and the general deskilling
 thesis is disputed by evidence of upskilling. It describes a tendency under

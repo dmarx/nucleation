@@ -26,8 +26,9 @@ summary: >-
   from the work, attributed at the owner's direction of 2026-12-02
   ("Anticipate what we would likely file if we had done those readings"). It
   is stated from the assistant's prior knowledge of the work. The work is
-  unread, so the statement is unverified until read, and it grounds nothing
-  until then. The wording is the assistant's (Claude, in this session);
+  unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpt8p7e — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
@@ -64,6 +65,6 @@ capability and not only a commercial choice.
 
 ## What it does not show
 
-Anything, until the work is read. It is a programmatic essay, a call for a
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. It is a programmatic essay, a call for a
 field's change of attention rather than an argument for a duty; it says
 nothing of who owes repair or its conditions.

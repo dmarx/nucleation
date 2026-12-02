@@ -23,8 +23,9 @@ summary: >-
   attributed at the owner's direction of 2026-11-26 ("even deferred, you
   can still attribute to those works the theories we expect to draw from
   them"). It is stated from the assistant's prior knowledge of the work.
-  The work is unread, so the statement is unverified until read, and it
-  grounds nothing until then. The wording is the assistant's (Claude, in
+  The work is unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-3301 CLAIM-1437 — Deferred or new; the unread source and the entries the expected account is read against -->
@@ -46,5 +47,5 @@ It is the view most likely to refuse [CLAIM-1437](../claims.d/CLAIM-1437.md)'s a
 
 ## What it does not show
 
-Anything, until the work is read. The `promote_when` asks only that a
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. The `promote_when` asks only that a
 reading confirm the work states this account.

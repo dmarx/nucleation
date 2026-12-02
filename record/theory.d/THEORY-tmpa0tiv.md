@@ -30,7 +30,9 @@ summary: >-
   the work, attributed at the owner's direction of 2026-12-02 ("Anticipate
   what we would likely file if we had done those readings"). It is stated
   from the assistant's prior knowledge of the work. The work is unread, so
-  the statement is unverified until read, and it grounds nothing until then.
+  the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02).
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -76,7 +78,7 @@ stewardship duty would sustain.
 
 ## What it does not show
 
-Anything, until the work is read. Its abolitionist conclusion is contested,
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. Its abolitionist conclusion is contested,
 including by child-welfare scholars who accept the racial disparities but
 dispute their causes or hold that the system protects children who would
 otherwise be harmed; the account argues a policy conclusion from a

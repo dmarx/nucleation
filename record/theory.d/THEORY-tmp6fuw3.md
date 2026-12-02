@@ -32,8 +32,9 @@ summary: >-
   items and propose new THEORY/CLAIM/CASE/etc items as you are able.
   Anticipate what we would likely file if we had done those readings"). It
   is stated from the assistant's prior knowledge of the work. The work is
-  unread, so the statement is unverified until read, and it grounds
-  nothing until then. The wording is the assistant's (Claude, in this
+  unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpohmy1 CLAIM-1364 CLAIM-1456 THEORY-1534 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
@@ -70,7 +71,7 @@ technical-objects book itself.
 
 ## What it does not show
 
-Anything, until the work is read. Marxist readers have objected that it
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. Marxist readers have objected that it
 underplays the property relation in alienation. It describes a cultural
 condition; it does not say who owes the conditions for technical
 understanding.

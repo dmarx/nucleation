@@ -29,8 +29,9 @@ summary: >-
   expects to draw from the work, attributed at the owner's direction of
   2026-12-02 ("Anticipate what we would likely file if we had done those
   readings"). It is stated from the assistant's prior knowledge of the work.
-  The work is unread, so the statement is unverified until read, and it
-  grounds nothing until then. The wording is the assistant's (Claude, in
+  The work is unread, so the statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-tmpnl3vd — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
@@ -66,6 +67,6 @@ of repair are a matter of care ([CLAIM-tmpwycut](../claims.d/CLAIM-tmpwycut.md))
 
 ## What it does not show
 
-Anything, until the work is read. It declines to give care a normative code,
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. It declines to give care a normative code,
 so it does not say what is owed to whom; critics find its extension of care
 to nonhumans dilutes the concept.

@@ -27,6 +27,8 @@ line:
 complements:
 - CLAIM-707
 - CLAIM-713
+grounds:
+- THEORY-tmpr6ija
 summary: >-
   A7 §IX (on Walker) of the exchange "Philosophical Discourse on Care
   Transfer" (ChatGPT, 2026-12-02): documentation "performs two related
@@ -77,3 +79,11 @@ It does not settle whether a duty nobody was told of binds. If it does
 not, what the workaround leaves is a hazard placed on someone, which is
 still a distribution of a burden without notice; the defeat condition is
 written for that reading.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmpr6ija in `grounds`: the account the record
+expects from Walker, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.

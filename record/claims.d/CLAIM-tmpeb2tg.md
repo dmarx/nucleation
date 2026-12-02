@@ -31,6 +31,8 @@ bears_on:
 - QUESTION-480
 uses:
 - TERM-124
+grounds:
+- THEORY-tmpwjmej
 summary: >-
   A7 §II of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), extending a distinction A4 drew (l.321-327) into
@@ -88,3 +90,11 @@ this session).
 - [CLAIM-739](CLAIM-739.md) already counts "consequential dependence" among the grounds on
   which answerability is owed; this claim adds that the dependence can be
   manufactured by the control of reasons.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmpwjmej in `grounds`: the account the record
+expects from Hardwig, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.

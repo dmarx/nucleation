@@ -1,6 +1,6 @@
 ---
 name: expected-readings
-version: 1
+version: 2
 status: current
 purpose: >-
   File, from the assistant's prior knowledge and without reading, the accounts (THEORY) the record expects to draw from registered but unread works, and the few claims, cases or questions those accounts would prompt, marked throughout as expected and unverified.
@@ -84,14 +84,15 @@ Model it on THEORY-2312:
   expects to draw from the work, attributed at the owner's direction of
   {DIRECTION's date} ({DIRECTION}). It is stated from the assistant's prior
   knowledge of the work. The work is unread, so the statement is
-  unverified until read, and it grounds nothing until then. The wording is
-  the assistant's (Claude, in this session); adopting it is the owner's
-  call."
+  unverified until read, and the record may build on it meanwhile: a claim
+  resting on it carries its Proposed standing, and is a reason to read the
+  work sooner (the owner, 2026-12-02). The wording is the assistant's
+  (Claude, in this session); adopting it is the owner's call."
 - Body: `# CODE: title`, a bibliographic line, `## The account, as
   expected` (a short paragraph, ending "This is the account the record
   expects to find. It is not quoted from the work, which is unread."),
   `## Bearing on the record` (which entries, and how), `## What it does not
-  show` ("Anything, until the work is read." plus any known limit or
+  show` (that the work states it, until read; any known limit or
   well-known criticism of the account, named as such).
 - An `<!-- inactive-ok-file: ... -->` directive below the frontmatter
   naming the Deferred LIT and every code cited in prose that is not in
@@ -106,7 +107,11 @@ work reports (CASE, `standing: documented`, `kind: reported-study` or
 `specimen`, `reported_in` the THEORY; mark it as known from the literature,
 unread), or a question it opens. The voice is the assistant's ("The
 wording is the assistant's (Claude, in this session), from its prior
-knowledge of <work>; adopting it is the owner's call."). A claim that
+knowledge of <work>; adopting it is the owner's call."). **Build on the
+readings**: where a new claim of the filing (`{ENTRIES}`) rests on what
+the expected account holds, say so, and the lead adds the THEORY to that
+claim's `grounds`; an expected reading is a dependency like any Proposed
+one, and its standing carries to what rests on it. A claim you file that
 needs the account names the THEORY in `grounds`. Keep these few: the
 point is the readings.
 
@@ -118,9 +123,17 @@ of, then `FILES`.
 
 ## Known failure modes
 
-- None yet recorded.
+- **Treating an expected reading as inert** (v1, from THEORY-2312's
+  wording, "it grounds nothing until then"). The owner corrected it on
+  2026-12-02: the point of mining works for ideas is to build on them, and
+  a dependence on an expected reading strengthens the argument and shows
+  which works to read first. Proposed status is the disclaimer.
 
 ## Changes
+
+- v2 (2026-12-02): expected readings may be built on; the summary and
+  limits wording changed, and filers say which new claims rest on each
+  reading. At the owner's correction of v1's first run.
 
 - v1 (2026-12-02): written for the expected readings of the works from the
   exchange "Philosophical Discourse on Care Transfer", after THEORY-2312's

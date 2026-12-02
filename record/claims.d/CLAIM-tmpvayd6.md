@@ -35,6 +35,8 @@ rests_on:
 - CLAIM-678
 uses:
 - TERM-tmpp0chc
+grounds:
+- THEORY-tmp1ofkp
 summary: >-
   A12 §§5-6 of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), on the owner's U7: Marx's objectification and
@@ -100,3 +102,11 @@ intelligible or answerable to them."
 The governance criterion is named, not specified: A does not say how much
 access or say over revision makes the cooperation reciprocal. The
 attribution to Marx and Braverman is A's summary of works not read here.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+This claim now names THEORY-tmp1ofkp in `grounds`: the account the record
+expects from Braverman, filed from the assistant's prior knowledge and not yet
+read. The owner directed (2026-12-02) that expected readings may be built
+on; the claim carries the reading's Proposed standing, and the dependence is
+a reason to read the work sooner.
