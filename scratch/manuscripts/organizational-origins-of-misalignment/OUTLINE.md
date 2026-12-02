@@ -16,7 +16,7 @@ Inquiry, Justice, and the Organization of Intelligent Systems* (A43's).
   (the assistant's suggestion after the owner's ruling of 2026-12-02, not
   anyone's ruling).
 
-**Version 5, 2026-12-02** (versions 1 to 4 the same day; see the log).
+**Version 6, 2026-12-02** (versions 1 to 5 the same day; see the log).
 Seeded from ChatGPT's A43 of the exchange "Propose Executive Summaries"
 (`motivating/A43-outline.md`, verbatim), as audited in the curation entry
 of 2026-12-02 03:28:15. v3 takes in eleven audits (`audit/`) of ChatGPT's
@@ -1204,7 +1204,7 @@ that normative adequacy as the organization develops.
 7. **The positive conception.** CLAIM-tmpf62fr [P, ChatGPT (PES)], answering
    QUESTION-tmp7g8vv [O, owner, U19].
    - Set beside TERM-162 [P], CLAIM-1453 [P] and SYNTHESIS-121 [P].
-     Refines or rivals is question 2. New material for "refines": the
+     Refines (ruled in v6). New material for "refines": the
      sketch's "Harmony is not sufficient for justice" (A71 §13.17.5,
      ChatGPT's), and A58 §7.29.4's lay "appearance of harmony", which is
      not TERM-162.
@@ -1718,7 +1718,7 @@ What should be supplied is a governed means of developing the schema.
 
 **Order (v3).** The chapter opens on organizational memory without AI,
 then the theory of distinctions, then memory's economics, then the LLM
-case; the order of the two routes to the thesis is question 3.
+case; the memory route comes first (ruled in v6).
 
 **Steps:**
 
@@ -1899,7 +1899,7 @@ case; the order of the two routes to the thesis is question 3.
 - **Gap kept: requirements develop through use.** Both routes to
   CLAIM-tmpyignp need it, and no held result states it (ARG-tmp19ven step
   2). CLAIM-tmp997s9 does not supply it.
-- **Order:** question 3. The note on ARG-tmp19ven reads the justice-first
+- **Order:** the memory route first, the justice-first ordering as the close (v6). The note on ARG-tmp19ven reads the justice-first
   route (A60) as an alternative ordering of the same premises, not a
   second route; it inherits the same gap.
 
@@ -1998,7 +1998,7 @@ to be maintained.
       (CLAIM-tmp6bim1, CLAIM-tmpjw1i0).
 11. **Harmony.** The sketch's §10.27 goes to TERM-162 and SYNTHESIS-121,
     with governance-of-possibility §12 ("Harmony as conserved capability")
-    reproduced (§3b); refines or rivals is question 2.
+    reproduced (§3b); it refines (v6).
 
 **What it needs:**
 - **Filed:** CLAIM-tmp226pa, CLAIM-tmptkuii, CLAIM-tmpra2ym,
@@ -3232,25 +3232,10 @@ both discourses, and Chapter 9 split into Chapters 9 to 11.
    label change from "organizational-origins-of-misalignment" (a
    `luria.yaml` change, ADR-152's term)? Or one of the alternatives in the
    header?
-2. **The positive conception.** Does CLAIM-tmpf62fr refine or rival
-   TERM-162's harmony? New material: ChatGPT's "Harmony is not sufficient
-   for justice" (A71 §13.17.5), and governance-of-possibility §12 on
-   harmony as conserved capability, now reproduced at Chapter 8 step 7.
-   The note on CLAIM-tmpf62fr of 2026-12-02 (#928) adds that A71 §13.24 is
-   a degree reading of the same claim and A81 §20 an objective joining it
-   to CLAIM-tmpranb1; whether to record A71's wording as a revision is W16.
-   **Lean: refines.**
-3. **The order of Chapter 13's routes.** After the opening on
-   organizational memory without AI: the memory route first (ARG-tmp19ven,
-   then ARG-tmp5czyd, the developmental route filed for F9), or the
-   justice-first route (A60: standing → legibility → non-unique adequacy →
-   development → governed amendment), which follows the owner's U21 ruling
-   on "an inadequate grammar can obstruct the effective realization of
-   standing"? The note on ARG-tmp19ven of 2026-12-02 (#928) reads the
-   justice-first route as an alternative ordering of the same premises, not
-   a second route, and calls this its "question 5 for the owner". **Lean:
-   memory route first, justice-first route as the chapter's close**, since
-   all three inherit the "requirements develop" gap.
+Questions 2 and 3 of v5 are ruled in v6 (log): CLAIM-tmpf62fr refines
+TERM-162's harmony, and Chapter 13 takes the memory route first with the
+justice-first route as its close.
+
 ---
 
 ## 8. Log
@@ -3357,3 +3342,15 @@ both discourses, and Chapter 9 split into Chapters 9 to 11.
     Chapter 7 step 5 for CLAIM-705 (not step 4).
   - Nothing is declined against a ruling. §7 keeps its three questions,
     with the filing's material added to questions 2 and 3.
+- **v6, 2026-12-02.** The owner: "On the three questions, go ahead with
+  your leanings."
+  - Question 2: CLAIM-tmpf62fr **refines** TERM-162's harmony. Chapter 8
+    step 7 presents the positive conception as a refinement, harmony as a
+    condition it keeps and goes beyond ("Harmony is not sufficient for
+    justice", A71 §13.17.5), not as a rival account.
+  - Question 3: Chapter 13 takes the **memory route first** (ARG-tmp19ven,
+    then ARG-tmp5czyd), and closes on the justice-first ordering as a
+    re-reading of the same premises from standing (U21).
+  - Question 1 carried no lean, so nothing changes: the working title
+    stays A43's and the `works` label stays
+    organizational-origins-of-misalignment. It remains open.
