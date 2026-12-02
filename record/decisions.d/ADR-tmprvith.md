@@ -156,7 +156,7 @@ much of it is misfiled entries.
   It also flagged some members that belong. Membership is decided by the
   summary's writer, who reads, as the next point says.
 - **An executive summary is written from the view and the entries.** It
-  keeps ADR-156's sections and voice, and adds a section, "Black sheep".
+  keeps [ADR-156](ADR-156.md)'s sections and voice, and adds a section, "Black sheep".
 
   **A member is a black sheep only if it is not about the line's
   subject.** The test is the line's blurb and its questions, not the
