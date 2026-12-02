@@ -16,3 +16,8 @@ To regenerate one, run from the repository root:
 
 - `readiness.md`: generated 2026-12-02. A review of readiness starts from
   it.
+- `readiness-account-after.md`: SYNTHESIS-031 rewritten as the decision
+  would have it, argument only, with SYNTHESIS-124 joined as a third part.
+  A demonstration, not a record revision.
+- `readiness-before-after.md`: the two side by side, and what moved from
+  the account into the view.
