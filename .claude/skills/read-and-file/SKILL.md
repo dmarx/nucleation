@@ -200,6 +200,10 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 ## 6. Read
 
 - **Delegate one reader per work**, in parallel, using the brief below.
+  For an exchange too long to read alone, use the persisted briefs
+  (ADR-tmphui0u): `.claude/briefs/exchange-ledger.md` for one reader per
+  segment, then `.claude/briefs/exchange-filing.md` for the same worker
+  to file its segment.
   A subagent may be refused when it writes a file named as a report;
   ask for the report as its reply, and save it yourself.
 - **Running notes, visible in flight** (ADR-108). Before starting a

@@ -1,0 +1,55 @@
+# Briefs
+
+The prompts that delegated workers receive (readers, filers, writers,
+checkers), kept so that they can be reused and improved, not written
+afresh each time (ADR-tmphui0u). A skill says *how* a kind of work is
+done. A brief is the message a worker gets for one part of that work.
+
+## How a brief is used
+
+- **Point the worker at the file.** The invoking message names the
+  brief's path and gives only its parameters: the line, the segment, the
+  working tree, the paths. Do not paste a paraphrase of a brief into a
+  message. A paraphrase is a new, unreviewed version.
+- **Parameters are named in the brief**, in a "Parameters" section, as
+  `{NAME}`. Anything a run needs that the brief does not name is either a
+  parameter to add or a sign that the brief is wrong.
+- **Record each use** in the brief's `used:` list: the date, the pull
+  request, and one line on how it went.
+
+## How a brief changes
+
+- **When a run shows a flaw, fix the brief in that run's pull request.**
+  Bump its `version`, say under "Changes" what changed and why, and add
+  the failure to "Known failure modes". Fixing the brief is the point.
+  The next run should not repeat what this one got wrong (DP-003).
+- **Retire a brief by status, never by deletion.** A retired brief keeps
+  its text and says what replaced it.
+- **A brief that worked well is reused as it stands.** Prefer it to a new
+  one, and say in the invoking message which version is used.
+
+## The frontmatter
+
+```yaml
+name: <the file's stem>
+version: <n>
+status: current | retired
+purpose: <one line>
+used:
+- date: 'YYYY-MM-DD'
+  pr: <link or description>
+  outcome: <one line>
+```
+
+## The briefs
+
+| Brief | Status | For |
+|---|---|---|
+| `exchange-ledger.md` | current | reading one segment of a long exchange into an idea ledger |
+| `exchange-filing.md` | current | filing one segment's entries, by the worker who read it |
+| `summary-from-view.md` | current | writing a line's executive summary from its line view |
+| `black-sheep-recheck.md` | current | re-checking a summary's black-sheep section under the corrected test |
+| `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
+
+The reader's brief for a single work stays in the read-and-file skill,
+under "The reader's brief". It is part of that skill's steps.
