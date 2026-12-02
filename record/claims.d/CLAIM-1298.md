@@ -10,7 +10,7 @@ statement: >-
   distinction's relevance rather than its existence, and clarifying it can
   coarsen as well as refine: readings found to agree on every case that
   matters are merged
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   where such cases are common. The second clause is defeated by a showing
   that every clarification of an ambiguity adds a distinction, so that
   merging readings is never what clarifying achieves.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-281, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - epistemology
 - individuation
@@ -28,6 +37,7 @@ date: '2026-11-24'
 line:
 - learning-and-inquiry
 - pragmatic-transport
+- distributed-agency
 complements:
 - CLAIM-1329
 - CLAIM-762

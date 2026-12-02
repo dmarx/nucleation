@@ -14,7 +14,7 @@ statement: >-
   point, and only an intervention that renews what was used up, such as
   reinitializing units, does, at any point; the evidence read so far fits
   the second
-version: 3
+version: 4
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,6 +47,13 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.2, §11.3. No other
     change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-495,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - learning-theory
 - representation-learning
@@ -54,6 +61,7 @@ date: '2026-11-19'
 line:
 - learned-structure
 - readiness
+- realizability
 rests_on:
 - CLAIM-605
 - CLAIM-758

@@ -12,7 +12,7 @@ statement: >-
   who has it, the user, can steer; command-to-outcome mutual information
   measures that channel without passing through the task, and maximizing it
   pursues the record's new channel, a maintained capacity, directly
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -26,6 +26,14 @@ defeated_if: >-
   principle, because the informed party cannot act through any channel the
   system could form, stated so that it bears on this claim's repair and not
   only on its measure.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-404,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - learning-theory
 - agency
@@ -34,6 +42,7 @@ date: '2026-11-21'
 line:
 - will-organization
 - distributed-agency
+- realizability
 grounds:
 - THEORY-2147
 rests_on:

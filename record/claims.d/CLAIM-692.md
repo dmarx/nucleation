@@ -11,7 +11,7 @@ statement: >-
   1/f structure is present in every field recording, a coupling measure can
   be met by one non-sinusoidal rhythm, and the attention coupling it cites
   is a correlation with no control of waveform shape
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -23,6 +23,13 @@ history:
     Active, and each supplies one clause of the title. No objection
     is filed, and no study in the record meets the defeat condition.
     The claim is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries formal-apparatus as well, at ADR-085: it bears on
+    QUESTION-507, whose first line is formal-apparatus, so it takes part
+    in that line's argument. Applied in the ADR-085 sweep of 2026-12-02,
+    which brought the record into line with the rule. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -41,6 +48,7 @@ tags:
 date: '2026-11-14'
 line:
 - will-organization
+- formal-apparatus
 grounds:
 - THEORY-1312
 - THEORY-1317

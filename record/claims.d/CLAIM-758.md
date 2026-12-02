@@ -14,7 +14,7 @@ statement: >-
   overfitting to a data distribution, nor task-level overfitting within a
   training task distribution, and it is a failure only relative to that
   family and horizon
-version: 4
+version: 5
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,6 +54,13 @@ history:
     Dated note of 2026-11-26 from the exchange "Alignment consequences
     brainstorm" (ChatGPT, 2026-11-26): A2 §5's alignment form and its
     measure, mapped to LEAD-012. No other change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-495,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - learning-theory
 - representation-learning
@@ -62,6 +69,7 @@ date: '2026-11-19'
 line:
 - learned-structure
 - readiness
+- realizability
 rests_on:
 - CLAIM-675
 - CLAIM-569

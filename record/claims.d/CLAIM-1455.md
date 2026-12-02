@@ -12,7 +12,7 @@ statement: >-
   reaching the full justification would have spent, and the freed budget
   can make inquiries realizable that were not, so selective forgetting can
   take part in forming new capabilities and not only in saving search
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -22,6 +22,14 @@ history:
     operations of A34's fifth pilot as what "relevant operational and
     corrective capabilities" names. The defeater is the assistant's (step
     9a).
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-095, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -42,6 +50,7 @@ date: '2026-11-26'
 line:
 - record-as-apparatus
 - nucleating-argument
+- distributed-agency
 rests_on:
 - CLAIM-761
 uses:

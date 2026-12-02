@@ -4,13 +4,22 @@ status: Proposed
 formerly:
 - CLAIM-tmpc0gv3
 title: 'The toy model of mutual production–consumption decay has no trap: its long-run capacity is set by independent maintenance alone'
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
   An error in the derivation or the script; or a showing that the widget
   A3 §6 ran is not the map stated here, so that the result is about
   another model.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries learning-and-inquiry as well, at ADR-085: it bears on
+    QUESTION-555, whose first line is learning-and-inquiry, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - economics
 - control-theory
@@ -19,6 +28,7 @@ date: '2026-11-28'
 line:
 - readiness
 - formal-apparatus
+- learning-and-inquiry
 bears_on:
 - QUESTION-555
 statement: >-

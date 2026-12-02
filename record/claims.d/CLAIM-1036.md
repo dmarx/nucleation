@@ -13,7 +13,7 @@ statement: >-
   optimum privileges one self, and the rule that privileges the present
   self, though it gives an optimum, counts nothing that only a later
   valuation would see
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -22,6 +22,14 @@ history:
     (ChatGPT, 2026-11-26), A21: the construction described correctly and
     applied to the development of values; Paul and Callard registered. No
     change of status or statement.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries will-organization as well, at ADR-085: it bears on
+    QUESTION-364, whose first line is will-organization, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -40,6 +48,7 @@ date: '2026-11-23'
 line:
 - learned-structure
 - realizability
+- will-organization
 complements:
 - CLAIM-754
 uses:

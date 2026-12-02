@@ -13,7 +13,7 @@ statement: >-
   demand, so it raises the user's intrinsic motivation to continue, which
   helps explain why the conversations that co-create delusions run to
   hundreds of hours
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   not raise users' motivation to continue; or that engagement in the
   reported cases is sustained by something other than the praise, such as
   distress or compulsion, with praise playing no part.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-548, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - insight-and-delusion
 - motivation
@@ -29,6 +38,7 @@ date: '2026-11-27'
 line:
 - flourishing-and-meaning
 - transient-support
+- pragmatic-transport
 bears_on:
 - QUESTION-548
 rests_on:

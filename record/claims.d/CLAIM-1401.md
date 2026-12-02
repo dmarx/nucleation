@@ -13,7 +13,7 @@ statement: >-
   relatedness; so need frustration measured before heavy use should predict
   delusional drift, and the dominant theme should follow the most frustrated
   need
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   chatbot use does not predict delusional drift once vulnerability to
   psychosis is controlled for; or co-created delusions whose themes show no
   relation to which need was frustrated.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-548, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - insight-and-delusion
 - psychopathology-and-treatment
@@ -29,6 +38,7 @@ date: '2026-11-27'
 line:
 - transient-support
 - flourishing-and-meaning
+- pragmatic-transport
 bears_on:
 - QUESTION-548
 rests_on:

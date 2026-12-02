@@ -12,7 +12,7 @@ statement: >-
   undetectable error, self-serving review, engineered dependence and
   unilateral change, so as stated they support the reading on which the
   record's account only supplements contractualism
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -28,6 +28,15 @@ defeated_if: >-
   by disagreement over the reasons' weight, so long as some principle
   allowing the better member of each pair survives where every principle
   allowing the worse does not.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries dependence-and-domination as well, at ADR-085: it bears on
+    QUESTION-481, whose first line is dependence-and-domination, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - ethics
 - society-and-governance
@@ -35,6 +44,7 @@ date: '2026-11-22'
 line:
 - rightful-power
 - organizational-normativity
+- dependence-and-domination
 grounds:
 - CASE-336
 - THEORY-1971

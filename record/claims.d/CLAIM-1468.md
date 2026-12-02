@@ -12,7 +12,7 @@ statement: >-
   separable, so a communication can change the receiver's affect and still
   obtain no authority over what it asked for, and uptake cannot be
   identified with grant
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-30'
@@ -24,6 +24,14 @@ history:
     nothing on the record meets its defeated_if. Its concession is written
     into CLAIM-1437 (version 2): "a grant is the claim's uptake" becomes
     "a grant is one kind of the claim's uptake".
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries will-organization as well, at ADR-085: it bears on
+    QUESTION-270, whose first line is will-organization, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: counter
 warrant: interpretive
 tags:
@@ -34,6 +42,7 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - distributed-agency
+- will-organization
 objects_to:
 - CLAIM-1437
 rests_on:

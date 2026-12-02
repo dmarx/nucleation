@@ -9,9 +9,18 @@ statement: >-
   to formulate objections, control of review, the erosion of alternatives or
   the power to revise the rules, with variants that stipulate the protective
   reasons away
-version: 1
+version: 2
 standing: stipulated
 kind: construction
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries dependence-and-domination as well, at ADR-085: it bears on
+    QUESTION-481, whose first line is dependence-and-domination, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - ethics
 - society-and-governance
@@ -19,6 +28,7 @@ date: '2026-11-22'
 line:
 - rightful-power
 - organizational-normativity
+- dependence-and-domination
 bears_on:
 - QUESTION-483
 - QUESTION-481

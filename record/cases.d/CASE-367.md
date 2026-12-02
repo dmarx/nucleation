@@ -12,7 +12,7 @@ statement: >-
   while users and creators adapted, and fell when the same adaptation ran
   without them; concentration, fit to raw counts and stability rose with use
   alone and were highest for the exposure-made clusters
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -20,6 +20,14 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-030 as a delegated
     lead worker. Code, results and a README are committed under
     scratch/studies/lead-030/.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries pragmatic-transport as well, at ADR-085: it bears on
+    QUESTION-028, whose first line is pragmatic-transport, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 standing: documented
 kind: executed-study
 tags:
@@ -30,6 +38,7 @@ date: '2026-11-22'
 line:
 - formal-apparatus
 - distributed-agency
+- pragmatic-transport
 bears_on:
 - QUESTION-028
 - QUESTION-276

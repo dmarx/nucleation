@@ -12,7 +12,7 @@ statement: >-
   is productive capacity and some of the labour of governance while the
   capacity to govern grows; whether it does over time is an empirical
   question this record can be used to study
-version: 1
+version: 2
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -22,6 +22,15 @@ defeated_if: >-
   would leave the owner less able to govern the record than before it was
   delegated; or that the owner's governing decisions came to follow the
   assistants' proposals without independent check.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries transient-support as well, at ADR-085: it bears on
+    QUESTION-551, whose first line is transient-support, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - design-rationale
 - self-governance
@@ -30,6 +39,7 @@ date: '2026-11-26'
 line:
 - record-as-apparatus
 - dependence-and-domination
+- transient-support
 bears_on:
 - QUESTION-551
 complements:

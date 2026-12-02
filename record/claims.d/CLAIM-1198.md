@@ -8,12 +8,21 @@ statement: >-
   What regulation should conserve in an industrial ecosystem is often a
   capability and the conditions of its reproduction, its infrastructure,
   expertise and access, and not the organization that now performs it
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: A case where the function cannot be reproduced apart from its present
   occupant, so that conserving the capability is conserving the occupant; or a showing
   that CLAIM-556 or CLAIM-916 already states this.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-525, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - society-and-governance
 - ecology
@@ -22,6 +31,7 @@ date: '2026-11-23'
 line:
 - readiness
 - dependence-and-domination
+- distributed-agency
 rests_on:
 - CLAIM-556
 - CLAIM-075

@@ -11,7 +11,7 @@ statement: >-
   threshold and a slower one more; the meme enters only as a scalar forcing,
   so the model expresses the environment's receptivity but not which
   organization a seed nucleates
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-24'
@@ -26,6 +26,14 @@ history:
     (ChatGPT, 2026-11-26), A21 §5: a two-variable model of interest
     without this claim's bistable window, and a variant that has it. No
     change of status or statement.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-539, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -40,6 +48,7 @@ date: '2026-11-24'
 line:
 - transient-support
 - formal-apparatus
+- distributed-agency
 rests_on:
 - CLAIM-463
 grounds:
