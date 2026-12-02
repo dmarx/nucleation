@@ -30,24 +30,24 @@ line falls into parts", verbatim:
 
 > ## The parts
 > 
-> - **Keeping and judging ([SYNTHESIS-027](SYNTHESIS-027.md)), 25 entries.** Readiness is a
->   probability of response to an imposed contingency ([TERM-115](../terms.d/TERM-115.md)), so use
->   and cancellation counts do not show waste ([CASE-210](../cases.d/CASE-210.md), [CLAIM-561](../claims.d/CLAIM-561.md),
->   [ARG-053](../arguments.d/ARG-053.md) Rejected); a capacity's value depends on the others it works
->   with ([CLAIM-587](../claims.d/CLAIM-587.md)); records per capacity bound readiness and do not
->   identify it ([CLAIM-632](../claims.d/CLAIM-632.md), Proposed); and a capability kept for rare
->   events decays without practice outside operation ([CLAIM-558](../claims.d/CLAIM-558.md)).
-> - **Reaching and paying ([SYNTHESIS-024](SYNTHESIS-024.md)), 25 entries.** A transition has a
->   threshold of its own ([CLAIM-571](../claims.d/CLAIM-571.md)); feasible, reachable and reliably
->   reached come apart ([CLAIM-567](../claims.d/CLAIM-567.md)); obstructions have distinct remedies
->   ([CLAIM-568](../claims.d/CLAIM-568.md), [CLAIM-556](../claims.d/CLAIM-556.md)); a form costs separately to build, keep and move
->   ([CLAIM-569](../claims.d/CLAIM-569.md)); several resources give a frontier ([CLAIM-585](../claims.d/CLAIM-585.md)); and a
+> - **Keeping and judging (SYNTHESIS-027), 25 entries.** Readiness is a
+>   probability of response to an imposed contingency (TERM-115), so use
+>   and cancellation counts do not show waste (CASE-210, CLAIM-561,
+>   ARG-053 Rejected); a capacity's value depends on the others it works
+>   with (CLAIM-587); records per capacity bound readiness and do not
+>   identify it (CLAIM-632, Proposed); and a capability kept for rare
+>   events decays without practice outside operation (CLAIM-558).
+> - **Reaching and paying (SYNTHESIS-024), 25 entries.** A transition has a
+>   threshold of its own (CLAIM-571); feasible, reachable and reliably
+>   reached come apart (CLAIM-567); obstructions have distinct remedies
+>   (CLAIM-568, CLAIM-556); a form costs separately to build, keep and move
+>   (CLAIM-569); several resources give a frontier (CLAIM-585); and a
 >   spend-matching budget loses transitions without a sign in output
->   ([CLAIM-577](../claims.d/CLAIM-577.md)).
-> - **[CLAIM-602](../claims.d/CLAIM-602.md)** (the assistant's, demonstrated, Active), first line
+>   (CLAIM-577).
+> - **CLAIM-602** (the assistant's, demonstrated, Active), first line
 >   transient-support since the split: supply that does the party's work
 >   lowers the capacity it keeps. It keeps readiness because it bears on
->   [QUESTION-386](../questions.d/QUESTION-386.md) ("Funding that rewards disbursing, or that pays for the
+>   QUESTION-386 ("Funding that rewards disbursing, or that pays for the
 >   work rather than for the organization doing it, selects substitution").
 > 
 > Withdrawing transient support, the third part of version 1, is the line
@@ -59,11 +59,11 @@ line falls into parts", verbatim:
 > components linked by a front-matter relation or a mention in either's
 > body or summary, there are 163 pairs:
 > 
-> | | [SYNTHESIS-027](SYNTHESIS-027.md) | [SYNTHESIS-024](SYNTHESIS-024.md) | [SYNTHESIS-032](SYNTHESIS-032.md) |
+> | | SYNTHESIS-027 | SYNTHESIS-024 | SYNTHESIS-032 |
 > |---|---|---|---|
-> | [SYNTHESIS-027](SYNTHESIS-027.md) | 50 | 28 | 5 |
-> | [SYNTHESIS-024](SYNTHESIS-024.md) | | 59 | 1 |
-> | [SYNTHESIS-032](SYNTHESIS-032.md) | | | 20 |
+> | SYNTHESIS-027 | 50 | 28 | 5 |
+> | SYNTHESIS-024 | | 59 | 1 |
+> | SYNTHESIS-032 | | | 20 |
 
 ## Excerpt of the after account
 
