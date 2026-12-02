@@ -1,3 +1,4 @@
+<!-- inactive-ok-file: CLAIM-tmpw406m — Proposed; the owner's thesis the outline now rests on -->
 ### Added
 
 - **Manuscripts are outline-first** (ADR-tmp5zynh, at the owner's word).
@@ -11,3 +12,8 @@
   (`scratch/manuscripts/organizational-origins-of-misalignment/OUTLINE.md`,
   version 1), for the owner to workshop. Its brief is persisted as
   `.claude/briefs/manuscript-outline.md`.
+- **The alignment manuscript's thesis**, at the owner's word: so-called
+  alignment is an organizational problem that precedes AI
+  (CLAIM-tmpw406m, in the owner's voice). The owner's earlier claim, that
+  the alignment discourse is overdue for a course correction, is now its
+  motivation, left implicit in the argument. The outline is at version 2.

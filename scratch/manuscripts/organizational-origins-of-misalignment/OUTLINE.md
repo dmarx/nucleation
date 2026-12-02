@@ -11,11 +11,11 @@ Inquiry, Justice, and the Organization of Intelligent Systems* (A43's).
   `works` vocabulary (ADR-152) and the title of A27's first draft;
 - *The Organization of Aligned Intelligence: Developmental Cooperation,
   Justice, and Governed Memory*, A43's own alternative;
-- a title that names the course correction U23 asks the work to make, such
-  as *Alignment Beyond the Model: ...* (the outliner's suggestion, not
+- a title that states the thesis, such as *Alignment Before AI: ...*
+  (the assistant's suggestion after the owner's ruling of 2026-12-02, not
   anyone's ruling).
 
-**Version 1, 2026-12-02.** Seeded from ChatGPT's A43 of the exchange
+**Version 2, 2026-12-02** (version 1 the same day; see the log). Seeded from ChatGPT's A43 of the exchange
 "Propose Executive Summaries" (`motivating/A43-outline.md`, verbatim), as
 audited in the curation entry of 2026-12-02 03:28:15 (sections "Voices",
 "Where the record already held it", "Gaps", "Syntheses audited"). It is
@@ -56,38 +56,54 @@ where the step's firmness matters.
 
 ## 1. Thesis
 
-The broader discourse on "alignment" locates the problem in a model's
-fidelity to an objective or a principal. It leaves out the organization
-through which the model's capabilities become consequential:
+**The thesis** (the owner's ruling of 2026-12-02): so-called alignment is
+an organizational problem that precedes AI. CLAIM-tmpw406m [P, owner].
+
+The problem the word names is whether an organization's optimization
+serves those it affects:
 - which objectives may govern which levers;
-- whether faithful components compose into an aligned whole;
-- whether that organization stays just as service provision accumulates
-  constraints, dependencies and standing.
+- whether faithful components compose into a whole that serves them;
+- whether the organization stays just and correctable as service
+  provision accumulates constraints, dependencies and standing.
 
-This is the owner's thesis, CLAIM-tmpadqie [P, owner, U23]. It rests on:
-- CLAIM-1398 [P, owner];
-- CLAIM-1357 [P, ChatGPT];
-- CLAIM-1390 [P, ChatGPT];
-- CLAIM-tmpf62fr [P, ChatGPT (PES)].
+Corporations, bureaucracies and markets pose it without AI, and a model
+enters it as one participant. The thesis rests on:
+- CLAIM-1398 [P, owner]: the paperclip problem is already here, "with no
+  AI required";
+- CLAIM-1400 [P, ChatGPT (ACB)]: jurisdiction, not the objective, sets what
+  an optimizer can harm;
+- CLAIM-1357 [P, ChatGPT]: aligning each component does not align what
+  they compose;
+- CLAIM-1390 [P, ChatGPT]: the model is a participant, not the sole locus.
 
-The correction the work offers is a positive account in three steps:
+**The argument for it**, in three steps:
 
 1. **Explanatory.** Cooperation develops by accumulating constraints. Even
    a simple service grows complex over a long enough horizon and a large
    enough portfolio of demands. This is the owner's CLAIM-tmp9vzzs [P, U16],
-   on CLAIM-761 [A] and CLAIM-331 [A].
+   on CLAIM-761 [A] and CLAIM-331 [A]. Nothing in this step depends on AI.
 2. **Normative.** Alignment is the maintenance of just cooperation through
    that development: CLAIM-tmpf62fr [P, ChatGPT (PES)], on CLAIM-725 [A],
-   CLAIM-518 [A] and CLAIM-075 [A].
-3. **Architectural.** What can be engineered is the capacity to discover,
-   keep and legitimately revise the conditions of adequacy. No adequate
-   specification, constitution or memory schema can be fixed in advance.
+   CLAIM-518 [A] and CLAIM-075 [A]. The standard applies to any
+   organization, with or without AI.
+3. **Architectural.** No adequate specification, constitution or memory
+   schema can be fixed in advance. What can be engineered is the capacity
+   to discover, keep and legitimately revise the conditions of adequacy.
    The memory case is the owner's CLAIM-tmpyignp [P, U21], by ARG-tmp19ven
-   [P, ChatGPT (PES) with Claude's wording].
+   [P, ChatGPT (PES) with Claude's wording]. This is where AI enters, as a
+   participant whose memory and constitution are organized like any other.
 
-Every load-bearing premise of the thesis itself is Proposed. The draft says
-so in its own words, and the conclusion says what would defeat it
-(CLAIM-tmpadqie's `defeated_if`).
+**The motivation, not the thesis.** The owner's U23 claim, that the
+discourse on alignment is "overdue for a course correction"
+(CLAIM-tmpadqie [P, owner]), is why the manuscript is written. It follows
+from the thesis: a discourse that locates alignment in a model's fidelity
+"hasn't even correctly framed the problem" (the owner, 2026-12-02). The
+manuscript leaves the correction implicit. It shows the problem's
+organizational nature, and does not argue against the alignment community.
+
+Every load-bearing premise of the thesis is Proposed. The draft says so in
+its own words, and the conclusion states what would defeat it
+(CLAIM-tmpw406m's `defeated_if`).
 
 ---
 
@@ -96,15 +112,22 @@ so in its own words, and the conclusion says what would defeat it
 **What the manuscript is for.** U23: "I am much less concerned about
 claiming novelty than I am about communicating why the broader discourse
 around "alignment" is myopic and overdue for a course correction (in the
-form of the argument we are providing)." So the course correction is the
-frame, not one subsection (A43 §1.1).
+form of the argument we are providing)." The owner's ruling of 2026-12-02
+makes that the motivation, not the thesis. "The need for a course
+correction should be implicit in the argument (i.e. the alignment
+community hasn't even correctly framed the problem they are purporting to
+be working towards solving)."
 
 How the outline serves this:
-- Chapter 1 states what the discourse leaves out, and why it matters.
-- Each Part opens with **"What this corrects"**: the assumption of the
-  discourse that the Part displaces.
-- The conclusion (Chapter 12) returns to the thesis and to what would
-  defeat it.
+- **Chapter 1 frames the problem** as organizational and older than AI,
+  with the paperclip problem already here as its opening case. It does not
+  set out to criticize the discourse.
+- **Each Part opens with "What this shows about the problem"**: what the
+  Part establishes about alignment as an organizational problem. The
+  reader draws the contrast with the model-centric framing; the text does
+  not argue it.
+- **The conclusion (Chapter 12)** returns to the thesis and to what would
+  defeat it. It states the motivation once, as what follows.
 
 **The positive account.** U13 asks for the positive account "we're
 capable of making an argument for right now", leaving further research to
@@ -168,16 +191,25 @@ says the individual relationship is "not merely a miniature corporation"
 
 ---
 
-### Chapter 1. What the alignment discourse leaves out
+### Chapter 1. Alignment is an organizational problem older than AI
 
-**Claim.** The prevailing object of alignment is the fidelity of a model to
-an objective or a principal. Three further questions lie outside it:
-- whether that objective or principal is warranted;
-- whether it has jurisdiction over the levers it reaches;
-- whether the organization stays correctable.
+**Claim.** The problem the word "alignment" names is whether an
+organization's optimization serves those it affects. Corporations,
+bureaucracies and markets already pose it, and a model enters it as one
+participant (CLAIM-tmpw406m [P, owner], the thesis). The chapter frames the
+problem, shows that fidelity to an objective covers only part of it, and
+answers the rival that would make AI's case new in kind. It states the
+plan. It does not argue against the alignment community. The reader sees
+the misframing in the problem as framed here (the owner's ruling of
+2026-12-02).
 
-Success on fidelity settles none of the three. The chapter states the
-correction, the rival it must answer, and the plan.
+**Order of the steps (v2).** The paperclip problem, already here, opens the
+chapter as its case (old step 3), followed by jurisdiction (old step 4).
+Then non-composition (old step 2) and the bundle (old step 1) show that
+fidelity is one part of the problem. The change of unit (old step 5)
+follows, then the alignment research that already reaches the
+organization (old step 6), then the thesis and its rival (old step 7).
+The steps are listed below in their v1 numbering.
 
 **Steps:**
 
@@ -224,21 +256,24 @@ correction, the rival it must answer, and the plan.
      socio-technical governance proposal registered as LIT-1039 [Active
      LIT], with a reading THEORY-223.
 
-   These narrow "myopic" towards "insufficiently central", as
-   CLAIM-tmpadqie's body anticipates. They do not defeat it.
-7. **The thesis** (CLAIM-tmpadqie [P, owner]), and its rival: model-level
-   alignment is the hard, AI-specific part, and the organizational problems
-   are ordinary governance. CLAIM-tmpadqie names this rival and does not
-   answer it.
+   These are told as research that already meets the organizational
+   problem, not as concessions. They bear on the motivation
+   (CLAIM-tmpadqie), not on the thesis.
+7. **The thesis** (CLAIM-tmpw406m [P, owner]), and its rival: model-level
+   alignment is the hard, AI-specific part, new in kind, and the
+   organizational problems are ordinary governance. The thesis's first
+   defeater is this rival. CLAIM-tmpadqie names it and does not answer it.
 
 **What it needs:**
 
-- **Gap: the discourse is unsurveyed.** "Myopic" is a claim about a body
-  of literature the record has not surveyed (CLAIM-tmpadqie, "What it
-  needs"). LEAD-tmpxrd44 [O] step 4 covers only the alignment literature
-  the record already reaches. A reading lead on what the alignment
-  literature treats as alignment's object is needed. It is filed as a gap
-  at drafting.
+- **Gap: the discourse is unsurveyed.** The motivation (CLAIM-tmpadqie)
+  is a claim about a body of literature the record has not surveyed. The
+  thesis is not, but the rival it must answer is stated from inside that
+  literature. LEAD-tmpxrd44 [O] step 4 covers only the alignment
+  literature the record already reaches. A reading lead on what the
+  alignment literature treats as alignment's object, and on what it says
+  makes AI's case new in kind, is needed. It is filed as a gap at
+  drafting.
   - Unread or unregistered sources the chapter would cite: LIT-3309
     (Bostrom, Deferred, unread); LIT-2453 (Unfetched); Constitutional AI
     and Collective Constitutional AI (unregistered; audit, "What was
@@ -262,8 +297,10 @@ correction, the rival it must answer, and the plan.
 
 ### Part I. How cooperation develops
 
-**What this corrects:** treating the objective, the specification or the
-principal's wishes as given before the service and fixed during it.
+**What this shows about the problem:** the objective, the specification
+and the principal's wishes are not given before a service and fixed
+during it. They are formed and re-formed in cooperation, by any service
+provider, with or without AI.
 
 #### Chapter 2. Inquiry and service provision
 
@@ -445,11 +482,12 @@ relief, and CLAIM-346's independence result.
 
 ### Part II. What makes cooperation just
 
-**What this corrects:** taking a principal's or an objective's warrant as
-settled once fidelity to it is achieved. The discourse asks whether a model
-does what it is asked. This Part asks what makes the asking, and the
-arrangement that gives it force, warranted. That is U19 and U20's request
-to ground alignment in justice and the emergence of standing.
+**What this shows about the problem:** fidelity to a principal or an
+objective does not settle its warrant. What makes the asking, and the
+arrangement that gives it force, warranted is a question of justice and of
+the standing that emerges in cooperation, and it is the same question for
+any organization. That is U19 and U20's request to ground alignment in
+justice and the emergence of standing.
 
 #### Chapter 5. Standing, dependence, domination and obligation
 
@@ -600,10 +638,10 @@ that normative adequacy as the organization develops.
 
 ### Part III. Organizational misalignment
 
-**What this corrects:** locating misalignment in a model's objective,
-generalization or reasoning. Here misalignment is derived from the
-positive account. It can arise while every component is competent and
-faithful to its criterion. A43 §7's purpose is kept.
+**What this shows about the problem:** misalignment is an organizational
+failure, derived here from the positive account. It arises while every
+component is competent and faithful to its criterion, and corporations
+and markets show it without AI. A43 §7's purpose is kept.
 
 #### Chapter 7. How faithful optimization becomes misaligned
 
@@ -723,11 +761,10 @@ silence.
 
 ### Part IV. What aligned organization requires
 
-**What this corrects:** prescriptions that act only on the model (better
-objectives, better training, oversight of the model). These prescriptions
-act on the organization and are implementation-independent (U18). Each is
-anchored positively in Part II, as U19 asks (QUESTION-tmp7g8vv), not only
-negatively in Part III.
+**What this shows about the problem:** what aligned organization requires
+acts on the organization, whatever its participants are. The prescriptions
+are implementation-independent (U18). Each is anchored positively in Part
+II, as U19 asks (QUESTION-tmp7g8vv), not only negatively in Part III.
 
 #### Chapter 8. Implementation-independent prescriptions
 
@@ -841,9 +878,12 @@ discovery).
 
 ### Part V. Memory and constitutional learning
 
-**What this corrects:** treating an assistant's memory as personalization
-or retrieval, and a constitution as a fixed specification a model applies.
-A43 §9 makes this a central contribution, and the outline keeps it so.
+**What this shows about the problem:** where AI enters the organizational
+problem, its memory and its constitution are organized retained work and
+maintained specifications of cooperation, governed like any other
+organization's. They are not personalization or a fixed specification a
+model applies. A43 §9 makes this a central contribution, and the outline
+keeps it so.
 
 #### Chapter 9. Memory as the developmental organization of retained work
 
@@ -1003,10 +1043,10 @@ argument).
 
 ### Part VI. Luria and Nucleation: an exhibition
 
-**What this corrects:** the assumption that an alignment-relevant
-organizational capacity must be realized in model parameters. This Part
-exhibits a working mechanism. It establishes no superiority (U18: kept
-apart from the prescriptions it exhibits).
+**What this shows about the problem:** an alignment-relevant capacity can
+be realized in an organization's apparatus rather than in model
+parameters. This Part exhibits one working mechanism. It establishes no
+superiority (U18: kept apart from the prescriptions it exhibits).
 
 #### Chapter 11. A governed research organization
 
@@ -1081,13 +1121,14 @@ and memory; constitutional steering), as the audit maps them.
 
 ---
 
-### Chapter 12. Conclusion: the course correction
+### Chapter 12. Conclusion: alignment before and after AI
 
-**Claim.** The return to U23's purpose:
-- what the discourse omitted;
-- what the argument puts in its place;
+**Claim.** The return to the thesis (CLAIM-tmpw406m):
+- the problem as framed here, and what each Part showed about it;
 - what the manuscript has and has not shown;
-- what would defeat the thesis.
+- what would defeat the thesis;
+- the motivation, stated once as what follows: a framing that puts the
+  problem at the model has not framed it (CLAIM-tmpadqie, the owner's U23).
 
 **Steps:**
 
@@ -1098,9 +1139,10 @@ and memory; constitutional steering), as the audit maps them.
 2. **An aligned model and an aligned organization** are distinct
    achievements, and neither makes the other unnecessary (CLAIM-1390's
    complementarity).
-3. **What would defeat the thesis**, quoted from CLAIM-tmpadqie's
-   `defeated_if`: the literature already treats the organizational
-   questions as central, or they reduce to model-level alignment.
+3. **What would defeat the thesis**, quoted from CLAIM-tmpw406m's
+   `defeated_if`: something specific to AI makes the problem new in kind,
+   or a model's fidelity settles whether the organization serves those it
+   affects.
 4. **What is left to the future** (U13): the open questions and leads
    named in each chapter, listed once.
 
@@ -1242,9 +1284,13 @@ on. It is a sample, not the walk:
 
 **Frame and scope (U23):**
 
-1. **The course correction is the frame.** A43 §1.1 becomes Chapter 1 as a
-   whole. Each Part gains "What this corrects", and the conclusion returns
-   to CLAIM-tmpadqie and its defeater. (U23.)
+1. **The thesis is that alignment is an organizational problem older than
+   AI** (CLAIM-tmpw406m, the owner's ruling of 2026-12-02). The course
+   correction U23 names is the motivation, left implicit. A43 §1.1 becomes
+   Chapter 1 as a whole, framing the problem. Each Part opens with "What
+   this shows about the problem", and the conclusion returns to the thesis
+   and its defeater. (U23, and the ruling of 2026-12-02; v1 had made the
+   correction the thesis.)
 2. **The length budget is withdrawn** (A43 §10): no word count, no
    percentages. (U23.)
 3. **The derivations are kept.** A43 §5's seven main-text results stand.
@@ -1321,8 +1367,10 @@ Only what must be decided before drafting.
    omission up front. The alternative is to lead with Part III's mechanisms
    as the evidence that the discourse is myopic, then build the positive
    account. **Lean: A43's order**, because U13 and U20 ask for the positive
-   account and A43 §7 derives the failures from it. Confirm or reverse.
-3. **Whose discourse.** Is the "broader discourse around alignment"
+   account and A43 §7 derives the failures from it, and because leading
+   with the failures would read as an argument against the discourse,
+   which the ruling of 2026-12-02 leaves implicit. Confirm or reverse.
+3. **Whose discourse, now that it is the motivation.** Is the "broader discourse around alignment"
    technical alignment research, AI governance and ethics, or both? This
    fixes what Chapter 1 engages. Should the reading lead (Chapter 1's gap)
    run before Chapter 1 is drafted, or should Chapter 1 be drafted with
@@ -1353,3 +1401,24 @@ Only what must be decided before drafting.
 
 - **v1, 2026-12-02.** Drafted for the first workshop. Seeded from A43 as
   audited, under U13 to U23. No owner comments yet.
+- **v2, 2026-12-02.** The owner's first workshop comment: "'alignment
+  discourse is overdue for a course correction' is the manuscript's
+  motivation, not its thesis. its thesis should be closer to 'so called
+  'alignment' is an organizational problem that precedes AI'. The need for
+  a course correction should be implicit in the argument (i.e. the
+  alignment community hasn't even correctly framed the problem they are
+  purporting to be working towards solving)."
+  - The thesis is filed in the owner's voice as CLAIM-tmpw406m, resting
+    on CLAIM-1398, CLAIM-1400, CLAIM-1357 and CLAIM-1390.
+  - CLAIM-tmpadqie now rests on it, as its motivation.
+  - §1 is rewritten around the new thesis. The three-step argument stays,
+    with what each step owes nothing to AI said in it.
+  - §2: Chapter 1 frames the problem; it does not criticize the
+    discourse.
+  - Chapter 1 is retitled "Alignment is an organizational problem older
+    than AI" and reordered to open on the paperclip problem already here.
+  - Chapter 12 is retitled "Alignment before and after AI"; its defeater
+    is the new thesis's.
+  - Each Part's "What this corrects" becomes "What this shows about the
+    problem", rewritten as a positive statement.
+  - The title alternatives gain *Alignment Before AI: ...*.
