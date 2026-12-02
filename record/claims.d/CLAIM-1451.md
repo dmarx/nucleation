@@ -48,6 +48,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-268 CLAIM-472 CLAIM-181 — Proposed; the argument filed beside this claim, and held claims cited -->
+<!-- inactive-ok-file: NOTE-147 NOTE-832 NOTE-1437 LIT-536 LIT-1004 — Skimmed notes and unreached works, cited in the note of 2026-12-02 as the perturbations of the Δ run -->
 
 # CLAIM-1451: A grammar revision can make an inert distinction consequential
 
@@ -109,3 +110,240 @@ expressible, and supplies an instance of the stronger thing from [ADR-069](../de
   "Some distinctions should be ignored", and §10 warns that every
   configuration "makes some activities easier, some distinctions more
   visible", which is [CLAIM-181](CLAIM-181.md) and [CLAIM-472](CLAIM-472.md)'s point.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.9.3 to §11.11, with the Δ for ADR-069 run
+
+**Expressible is not consequential.** A67 §11.9.3: "The corroboration case
+establishes that a missing relationship became appropriately expressible
+… However, establishing a particular change in validation sensitivity
+requires specifying and comparing the relevant outputs. … We must
+distinguish expressive, computational and governing consequences." It
+then offers ADR-069 as "a more direct example of mechanically
+consequential differentiation", with a truth table (A67 §11.10.5) that
+matches ADR-069, and its Proposition 11.2: "An existing substantive
+distinction can become newly consequential to a record's implemented
+governance when the organization acquires an executable condition
+relating that distinction to detectable findings." This is ARG-268's
+narrowing, reached independently; A adds nothing to it but the table. No
+one had computed the Δ, so it was run here.
+
+### The run
+
+M′ is luria.yaml as it stands; M is the same file without ADR-069's three
+patterns and their `fail_on` lines (the clone's history starts at
+2026-11-19, so the file of 2026-11-01 is not in it; ADR-069 says those
+lines are the whole decision). Because M′ = M plus three patterns,
+F_M′(X) = F_M(X) ∪ P(X) for any record X, where P is the patterns'
+matches, so Δ_M′(R, δ) − Δ_M(R, δ) = |P(R ⊕ δ) △ P(R)| for every δ.
+The rest of M is the same on both sides and cancels; Δ_M itself was not
+computed (a full lint is minutes a run, ADR-054).
+
+Two checks. With luria's own engine (`pattern_rules.reported()`, luria
+1.13.0) on copies of the tree at the filing branch's head:
+
+| Record | Under M′ | Under M |
+|---|---|---|
+| R | no match of any `report: true` pattern | none |
+| R with NOTE-1437 and NOTE-832 set Skimmed → Read | (NOTE-1437, LIT-536) `read_but_unfetched`; (NOTE-832, LIT-1004) `read_but_unreached` | none |
+| R with LIT-022 set Active → Deferred | (NOTE-001, LIT-022) `read_but_unreviewed` | none |
+
+And over the history this clone holds (`delta_history.py`, below: the
+newest first-parent commit of each day, read from git without a
+checkout), for the 13 days from 2026-11-19 to 2026-12-02:
+
+- **On R, Δ = 0 every day.** |P(R)| = 0 at every sampled commit: the rule
+  has never fired on the record, as ADR-069 said of 2026-11-01. Its whole
+  effect is on perturbations, so no history of findings would show it.
+- **NOTE-side perturbations: 11, every day.** The notes not Read whose
+  work is Unavailable (4), Unfetched (4) or Deferred (3), each set to
+  Read: Δ_M′ − Δ_M = 1 each. They are the same eleven skims ADR-069
+  counted on 2026-11-01 (NOTE-147, -179, -335, -457, -734, -823, -832,
+  -1355, -1375, -1382, -1437); none carries `superseded_by`, which a Read
+  note may not.
+- **LIT-side perturbations: 1,993 on 2026-11-19, 2,210 at head.** Each work
+  with a Read note, set to one of the three statuses: Δ_M′ − Δ_M = 1 each
+  (no work has two Read notes).
+- **Controls, Δ_M′ − Δ_M = 0:** at head, 212 notes on reached works set to
+  Read, and 174 reached works with no Read note set to an unreached
+  status.
+
+Pairings at head (note status / LIT status): Read with Active 2,159,
+Proposed 32, Rejected 15, Superseded 4; Skimmed with Active 172, Deferred
+3, Unavailable 4, Unfetched 4; Superseded with Active 40.
+
+### What it shows
+
+- CLAIM-1451's stronger clause holds on the record's own data, for the
+  findings the distinction itself produces: for 2,221 single-entry
+  perturbations expressible under both rule sets, Δ_M′ exceeds Δ_M by
+  exactly one finding, the Read/unreached pairing, which M never reports;
+  for the controls the two agree. Δ_M is not shown to be 0 for these
+  perturbations: the eleven notes are each cited by 1 to 10 other files,
+  and a note moving into force can change reference findings, equally
+  under M and M′. This is the domain-fixed kind of revision ARG-268
+  separates from CASE-131's domain-enlarging kind, and the two should be
+  reported apart.
+- The rule is a negative control for "more findings": on R it produced
+  none, so its value is invisible to a count of findings over time.
+  That is A67 §11.11.3's point, "The number of findings is not
+  independently an appropriate optimization criterion", in the record's
+  own case.
+- Only C_f of A's profile (CLAIM-523's note of today) is measured. Whether
+  a finding would be attended to, decided on and acted on is not.
+- It is step 4 of LEAD-300 for one rule. LEAD-300 is left Open: other
+  rules and the full lint are not run.
+
+### Script
+
+`delta_history.py`, run with `python3 -I delta_history.py <tree>`
+(PyYAML; about 95 s):
+
+```python
+"""The delta for ADR-069 over the record's own history.
+
+Usage: python3 -I delta_history.py <tree>
+
+For each commit sampled from the tree's history (the last commit of each day
+on the first-parent line, and HEAD), read every NOTE's status, paper and
+superseded_by, and every LIT's status, straight from git (no checkout), and
+compute:
+
+  P(R)       the matches of ADR-069's three patterns: a NOTE with status Read
+             whose paper is a LIT with status Unavailable, Unfetched or
+             Deferred. M' = M + these three patterns and nothing else, so
+             F_M'(X) = F_M(X) + P(X) for every record X, and
+             Delta_M'(R, d) - Delta_M(R, d) = |P(R+d) symdiff P(R)|.
+  D_note(R)  the single-entry perturbations that ADR-069 makes consequential
+             on the NOTE side: a NOTE not Read, on an unreached LIT, set to
+             Read. Each has |P(R+d) symdiff P(R)| = 1.
+  D_lit(R)   on the LIT side: a LIT not unreached, with k >= 1 Read notes, set
+             to one of the three statuses. Each has |P symdiff| = k.
+  controls   perturbations of the same form that the rule treats alike: a
+             NOTE on a reached LIT set to Read (|P symdiff| = 0), and a LIT with
+             no Read note set to an unreached status (0).
+
+Delta_M of each perturbation, the findings the rest of the grammar gives,
+is checked only where the grammar can see it: a Read note may not carry
+superseded_by (NOTE's forbidden_when), so those are counted apart.
+"""
+import collections
+import re
+import subprocess
+import sys
+
+import yaml
+
+CODE = re.compile(r"\bLIT-\d+\b")
+UNREACHED = ("Unavailable", "Unfetched", "Deferred")
+TREE = sys.argv[1]
+
+
+def git(*args, inp=None):
+    return subprocess.run(["git", "-C", TREE, *args], input=inp,
+                          capture_output=True, check=True).stdout
+
+
+def frontmatter(text):
+    if not text.startswith("---"):
+        return {}
+    end = text.find("\n---", 3)
+    try:
+        return yaml.safe_load(text[3:end]) or {}
+    except yaml.YAMLError:
+        return {}
+
+
+def load(commit):
+    """{code: fm} for NOTE and LIT at a commit, via one cat-file batch."""
+    names = git("ls-tree", "-r", "--name-only", commit, "--",
+                "record/notes.d", "record/literature.d").decode().split("\n")
+    names = [n for n in names if n.endswith(".md") and "/_" not in n
+             and n.rsplit("/", 1)[1][:4] in ("NOTE", "LIT-")]
+    batch = "".join(f"{commit}:{n}\n" for n in names).encode()
+    raw = git("cat-file", "--batch", inp=batch)
+    out, i = {}, 0
+    for n in names:
+        nl = raw.index(b"\n", i)
+        size = int(raw[i:nl].split()[2])
+        body = raw[nl + 1: nl + 1 + size].decode("utf-8", "replace")
+        i = nl + 1 + size + 1
+        out[n.rsplit("/", 1)[1][:-3]] = frontmatter(body)
+    notes = {c: fm for c, fm in out.items() if c.startswith("NOTE")}
+    lits = {c: fm for c, fm in out.items() if c.startswith("LIT")}
+    return notes, lits
+
+
+def measure(notes, lits):
+    lit_status = {c: fm.get("status") for c, fm in lits.items()}
+    pairs = collections.Counter()
+    P, d_note, d_note_sup, ctrl_note = [], [], [], 0
+    read_on = collections.Counter()
+    for c, fm in notes.items():
+        paper, st = fm.get("paper"), fm.get("status")
+        if isinstance(paper, list):
+            paper = paper[0] if paper else None
+        if isinstance(paper, str):        # luria reads the code out of a
+            m = CODE.search(paper)        # value with prose after it
+            paper = m.group(0) if m else None
+        ls = lit_status.get(paper)
+        pairs[(st, ls)] += 1
+        if st == "Read":
+            read_on[paper] += 1
+            if ls in UNREACHED:
+                P.append((c, paper, ls))
+        elif ls in UNREACHED:
+            (d_note_sup if fm.get("superseded_by") else d_note).append(c)
+        elif ls is not None:
+            ctrl_note += 1
+    d_lit = {l: k for l, k in read_on.items()
+             if k and lit_status.get(l) not in UNREACHED and l in lit_status}
+    ctrl_lit = sum(1 for l, s in lit_status.items()
+                   if s not in UNREACHED and not read_on.get(l))
+    return dict(P=P, pairs=pairs, d_note=d_note, d_note_sup=d_note_sup,
+                ctrl_note=ctrl_note, d_lit=d_lit, ctrl_lit=ctrl_lit,
+                n_notes=len(notes), n_lits=len(lits))
+
+
+def samples():
+    log = git("log", "--first-parent", "--format=%H %cs", "HEAD").decode()
+    by_day = {}
+    for line in log.strip().split("\n"):
+        h, day = line.split()
+        by_day.setdefault(day, h)        # newest commit of each day
+    return sorted(by_day.items())
+
+
+def main():
+    rows = []
+    for day, h in samples():
+        m = measure(*load(h))
+        rows.append((day, h[:9], m))
+        print(f"{day} {h[:9]} notes={m['n_notes']} lits={m['n_lits']} "
+              f"|P(R)|={len(m['P'])} |D_note|={len(m['d_note'])} "
+              f"(+{len(m['d_note_sup'])} superseded) "
+              f"|D_lit|={len(m['d_lit'])} (sum k={sum(m['d_lit'].values())}) "
+              f"ctrl_note={m['ctrl_note']} ctrl_lit={m['ctrl_lit']}")
+    day, h, m = rows[-1]
+    print("\nHEAD pairings (note status, LIT status): count")
+    for (ns, ls), n in sorted(m["pairs"].items(), key=lambda x: (str(x[0][0]), str(x[0][1]))):
+        print(f"  {ns} / {ls}: {n}")
+    print("\nHEAD P(R):", m["P"])
+    print("HEAD D_note:", sorted(m["d_note"]))
+    print("HEAD D_note with superseded_by:", sorted(m["d_note_sup"]))
+    top = sorted(m["d_lit"].items(), key=lambda x: -x[1])[:5]
+    print("HEAD D_lit, largest k:", top)
+    print("HEAD D_lit k distribution:",
+          sorted(collections.Counter(m["d_lit"].values()).items()))
+
+
+if __name__ == "__main__":
+    main()
+```
+
+The engine check ran `luria.pattern_rules.reported()` with `LURIA_ROOT`
+set to a copy made by `git archive HEAD luria.yaml record`, perturbed with
+`sed` on the `status:` line, and for M with the three `read_but_*`
+declarations and `fail_on` lines removed from the copy's luria.yaml.
+
+The wording is the assistant's (Claude, in this session); adopting it is
+the owner's call.

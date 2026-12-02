@@ -155,6 +155,7 @@ summary: >-
 <!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: THEORY-1285 — Proposed; Bencherki's pre-individual account of organizational action, cited for its unsupplied standard -->
+<!-- inactive-ok-file: CLAIM-1451 — Proposed; cited in the note of 2026-12-02 from the exchange "Branch · Branch · Propose Executive Summaries" -->
 
 # CLAIM-523: Discrepancy to action needs three achievements
 
@@ -471,3 +472,32 @@ corrigibility as a duty is [CLAIM-624](CLAIM-624.md)'s. A2's addition is only th
 transfer to AI systems, with the remark that the second order "would
 require longitudinal, organizational evaluation". An application; the
 claim is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.11
+
+**The three achievements as a profile of an apparatus's findings.** A67
+§11.11.1: "For a declared perturbation δ, consider a profile C(δ) = (C_f,
+C_a, C_d, C_o)", whether the perturbation "changes an implemented
+finding", whether "the relevant participants attend to the finding",
+whether "it changes an appropriate decision" and whether "it changes
+subsequent operative activity". "The first can often be investigated
+mechanically. The remaining components require evidence concerning actual
+organizational behavior." The same profile is in CLAIM-1451's body, from
+A25 §11 of an earlier exchange, as A's programme.
+
+Against this claim: C_f and C_a split legibility into a finding produced
+and a finding seen; C_d is volitional efficacy; C_o is correctability
+carried through, which CLAIM-422 separates again from a capacity kept.
+A67 §11.11.2 is this claim's "any can fail while the others hold" told of
+a validator: a finding "repeatedly reported" that "No participant has the
+resources to investigate" is "mechanically consequential while failing to
+become practically corrective". §11.11.3 adds a caution the claim leaves
+implicit: "The number of findings is not independently an appropriate
+optimization criterion", which is CLAIM-662's incentive seen from the
+apparatus's side.
+
+Gap: none of the four components is measured for any finding of the
+record. The run in CLAIM-1451's note of today measures C_f for ADR-069's
+rule (on the record itself it never fired), and nothing measures the
+other three. An application; the claim is unchanged. The wording is the
+assistant's (Claude, in this session); adopting it is the owner's call.

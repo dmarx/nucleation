@@ -120,3 +120,27 @@ in the grammar rather than in the people using it. The join is that some
 failures of legibility are failures of the categories available to
 everyone in the organization, so no competence inside them repairs them.
 That is the content this claim adds.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A67 §11.6.2 and A83 §2.2
+
+**A formal premise for the conflations.** A67 §11.6.2's Proposition 11.1,
+filed as CLAIM-tmpyogvn: one standing value shared by two objects can
+express only the diagonal of S × S, so where the two can rightly differ
+their disagreement cannot be written without a further distinction. A83
+§2.2 extends it to "preference and authorization, confidence and
+authority". Each row of A41's table above is a case of it: a "prior
+instruction" kept with one standing cannot record that it was a temporary
+request and not a standing authorization.
+
+The construction is demonstrated and trivial; what it adds here is that
+the first link of this claim's argument, a grammar that cannot represent a
+difference, is a matter of the grammar's form and not of anyone's
+competence inside it. That is the join "The step the premises do not take"
+names, given a formal floor. CLAIM-535 is the observation-side version
+(indistinguishable circumstances); CLAIM-tmpyogvn is the
+representation-side one.
+
+Proposed change, waiting on the owner: add CLAIM-tmpyogvn to this claim's
+`rests_on`. No status, statement or version is changed here. The wording
+is the assistant's (Claude, in this session); adopting it is the owner's
+call.
