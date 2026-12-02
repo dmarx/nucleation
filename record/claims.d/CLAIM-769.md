@@ -12,7 +12,7 @@ statement: >-
   hyperbolic-like discounting, though the exact hyperbola needs a particular
   spread: per-level rates falling by the square of the branching on a
   uniform tree, or an exponential spread of hazards
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,14 @@ defeated_if: >-
   average of exponentials over hazard or time-scale rates in the cases the
   claim names, so that the shared form is a coincidence of functional
   shape and not a shared mechanism.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-169, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - complex-systems
 - motivation
@@ -38,6 +46,8 @@ grounds:
 - THEORY-2141
 - THEORY-2131
 - THEORY-1117
+complements:
+- CLAIM-169
 summary: >-
   The result of [LEAD-200](../leads.d/LEAD-200.md). The assistant's check of 2026-11-21 found the
   return probability on designed rate trees decaying as a power of time
@@ -49,6 +59,7 @@ summary: >-
   rates. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-169 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2141 THEORY-2131 LIT-2954 CLAIM-777 LEAD-200 CLAIM-781 — Proposed, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 <!-- inactive-ok-file: CLAIM-795 CLAIM-840 CLAIM-829 THEORY-2150 — Proposed or new; cited in the note of 2026-11-21 on the exchange "Rich Get Richer Power Laws" -->
 <!-- inactive-ok-file: THEORY-2176 CLAIM-857 — Proposed; the reading of Beck and Cohen and the assistant's condition on the spread, 2026-11-22 -->

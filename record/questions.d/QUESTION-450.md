@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmpiib1m
 title: "Does a law that constrains without being produced by what it constrains, such as a symmetry, a conservation law or constructor theory's laws of possibility, count as a constraint realized and maintained by something, or does it individuate kinds while realized by nothing?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries pragmatic-transport as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - metaphysics
 - individuation
@@ -12,6 +20,7 @@ tags:
 date: '2026-11-11'
 line:
 - distributed-agency
+- pragmatic-transport
 summary: >-
   Raised by the reading review of 2026-11-11, by topic (quantum
   foundations), from [THEORY-1078](../theory.d/THEORY-1078.md), which splits constraint into

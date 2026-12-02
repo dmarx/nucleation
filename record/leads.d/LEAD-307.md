@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpolbqp
 title: "Pilot logical cooling with ghost retrieval on one research line: a retention field independent of standing, working views that stand in for tiers without moving files, a catalogue of cooled entries, and a log of every recovery"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -13,6 +13,13 @@ history:
     exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26).
     The checks against luria 1.11.0, the trial's arms and its criteria
     are the assistant's (Claude, in this session).
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries records-of-inquiry as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 stage: costed
 method:
 - empirical
@@ -23,6 +30,7 @@ tags:
 date: '2026-11-26'
 line:
 - record-as-apparatus
+- records-of-inquiry
 advances:
 - CLAIM-1394
 - CLAIM-1369

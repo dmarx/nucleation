@@ -10,14 +10,25 @@ statement: >-
   intervention that sets it to 1, and two two-constraint systems with the
   same constant trajectory, one closed and one reset from outside, that part
   under one perturbation
-version: 1
+version: 2
 standing: fictional
 kind: construction
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries distributed-agency as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - mathematics
 - individuation
 date: '2026-10-22'
-line: evidence-for-experience
+line:
+- evidence-for-experience
+- distributed-agency
 illustrates:
 - CLAIM-414
 summary: >-

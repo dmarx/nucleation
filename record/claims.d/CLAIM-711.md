@@ -10,7 +10,7 @@ statement: >-
   the process can foreclose alternatives keep it open to intervention
   without delaying it, so an opportunity to intervene does not consist in
   friction
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-11-16'
@@ -54,6 +54,13 @@ history:
     Joins the work governance-of-possibility (ADR-144), the owner's
     manuscript from the exchange "Explain First Contact RL": A48 §7 uses
     it: slow rule formation with fast execution. No other change.
+- version: 10
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries dependence-and-domination as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -72,6 +79,7 @@ tags:
 date: '2026-11-15'
 line:
 - distributed-agency
+- dependence-and-domination
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom

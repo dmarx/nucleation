@@ -9,7 +9,7 @@ statement: >-
   the evaluating decision needs and not every detail: publication count is
   adequate to a question about throughput and inadequate to one about
   contribution to knowledge
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -17,6 +17,13 @@ history:
     Gains the line scholarly-publishing: it is about evaluating and
     publishing research over a record, and the line's first synthesis
     (SYNTHESIS-126) integrates it. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): uses TERM-064, as proposed in the black-sheep sections of the
+    line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -38,6 +45,8 @@ complements:
 - CLAIM-1325
 bears_on:
 - QUESTION-542
+uses:
+- TERM-064
 summary: >-
   A24 §4 of the exchange "Hyper article interpretation" (2026-11-22)
   applies [CLAIM-535](CLAIM-535.md), which says which distinctions must be made legible

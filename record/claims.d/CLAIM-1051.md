@@ -13,7 +13,7 @@ statement: >-
   tolerance ε if LΔθ/(γH) ≤ ε; the condition is sufficient, not necessary,
   and it complements the necessary bound that a reference revisable at rate
   v cannot reach a demand farther than vH
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -31,6 +31,14 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §1.2, §7.3. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries governing-possibility as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the bound. As a reading of organizations, defeated
@@ -44,6 +52,7 @@ date: '2026-11-23'
 line:
 - realizability
 - will-organization
+- governing-possibility
 complements:
 - CLAIM-1010
 summary: 'A44 §4 of the exchange "Explain First Contact RL" (ChatGPT, third

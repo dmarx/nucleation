@@ -13,7 +13,7 @@ statement: >-
   bias a second time, so that the chain converges on an elaborated version
   of the user's frame, its coherence rising while its fidelity to evidence
   and the live alternatives fall
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -22,6 +22,14 @@ defeated_if: >-
   converges on (which would favour CLAIM-1444); or a showing that a
   second reconstructor with the same bias does not raise the gain of
   convergence over one reconstructor alone.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-033, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - insight-and-delusion
 - psychopathology-and-treatment
@@ -42,6 +50,8 @@ grounds:
 - THEORY-258
 uses:
 - TERM-027
+bears_on:
+- QUESTION-033
 summary: >-
   Alternative A on the content's source, beside [CLAIM-1444](CLAIM-1444.md). Filed at
   the owner's request of 2026-11-26 to relate the "llm psychosis

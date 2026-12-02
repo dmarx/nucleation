@@ -9,7 +9,7 @@ statement: >-
   effective action while its capacity to be effectively corrected by others
   degrades, because the two are maintained by different relations, so the
   first is no evidence of the second
-version: 11
+version: 12
 history:
 - version: 2
   date: '2026-10-29'
@@ -79,6 +79,14 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
+- version: 12
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    bears on QUESTION-041, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -124,6 +132,7 @@ summary: >-
   owed.
 bears_on:
 - QUESTION-278
+- QUESTION-041
 ---
 <!-- inactive-ok-file: THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->

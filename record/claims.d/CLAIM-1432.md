@@ -13,7 +13,7 @@ statement: >-
   other, so knowledge of a practice without appreciation of it, a concern
   without the language to state it, and a recognized value without
   practical standing are each possible
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   constitutional frontier is fixed by the axiological (that whatever an
   organization recognizes as a reason it can thereby give standing),
   across the cases the claim gives.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1356, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - learning-theory
 - motivation
@@ -34,6 +42,7 @@ line:
 - governing-possibility
 complements:
 - CLAIM-754
+- CLAIM-1356
 uses:
 - TERM-092
 summary: >-
@@ -47,6 +56,7 @@ summary: >-
   [CLAIM-754](CLAIM-754.md)'s three frontiers. The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-754 CLAIM-1423 SYNTHESIS-105 TERM-189 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1432: Axiological and constitutional frontiers move apart

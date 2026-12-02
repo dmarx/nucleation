@@ -4,12 +4,20 @@ status: Open
 formerly:
 - LEAD-tmpl7r2q
 title: 'Remove a biased selection regime after varying periods and measure whether the organization''s epistemic capacities recover at once or must be rebuilt'
-version: 1
+version: 2
 stage: idea
 method:
 - formal
 - empirical
 - historical
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): advances CLAIM-1527, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - epistemology
 - society-and-governance
@@ -21,6 +29,7 @@ line:
 advances:
 - CLAIM-1561
 - CLAIM-1559
+- CLAIM-1527
 summary: >-
   A18 §17 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U11: populations of heterogeneous members
@@ -33,6 +42,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange "Hyper Palatable Foods
   Explained"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1527 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1561 CASE-437 CLAIM-1549 — Proposed; filed from the same exchange -->
 
 # LEAD-331: Remove a biased selection regime after varying periods and measure whether the organization's epistemic capacities recover at once or must be rebuilt

@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp4japt
 title: 'When an organizational perspective stops being enacted, what distinguishes a temporary loss of activation, a loss of the conditions for enacting it, an interruption of its social reproduction, and irreversible loss or later reconstruction, and what survives when a practice survives but the arrangements that authorized, interpreted and reproduced it do not?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-27'
@@ -13,12 +13,21 @@ history:
     A3 restated this question without citing it, with a clause on self-
     governance, and the expulsion of the Chagossians is filed as its third
     case. The question is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organization-of-perspective as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - individuation
 - social-science
 - cognition
 date: '2026-10-22'
-line: distributed-agency
+line:
+- distributed-agency
+- organization-of-perspective
 summary: >-
   From the branch of the exchange of 2026-10-22: A37's elevated question
   and A39's wording for the record, from the owner's U37 on the doorway

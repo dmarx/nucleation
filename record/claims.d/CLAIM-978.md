@@ -13,7 +13,7 @@ statement: >-
   there the two first part at execution, after identical challenges and
   rulings, and when the executive only holds the order they part in timing
   first and in outcome only once the hold passes the deadline
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -22,6 +22,13 @@ history:
     runs of CASE-380, as one of two alternative readings of the
     first difference. The other is CLAIM-979. Choosing which the
     record takes as the lead's answer is the owner's call.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well; and bears on QUESTION-482, as
+    proposed in the black-sheep sections of the line summaries,
+    rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -42,6 +49,7 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - dependence-and-domination
+- rightful-power
 grounds:
 - CASE-380
 uses:
@@ -53,6 +61,7 @@ corroborates:
 bears_on:
 - QUESTION-278
 - QUESTION-279
+- QUESTION-482
 summary: >-
   One of two alternative readings of where [CASE-380](../cases.d/CASE-380.md)'s arrangements
   first differ, filed for [LEAD-168](../leads.d/LEAD-168.md); the other is [CLAIM-979](CLAIM-979.md). With

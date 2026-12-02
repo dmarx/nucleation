@@ -13,7 +13,7 @@ statement: >-
   purpose and the authority to decide whether it should go on governing
   need to be held apart, with inquiry into the purpose resourced and
   governed independently of it
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   serve shareholder value that nonetheless routinely adopts proposals
   against it, say); or that separating the two authorities makes no
   difference to whether a purpose is revised when its grounds fail.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-727; complements CLAIM-1550, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - self-governance
@@ -35,6 +43,8 @@ line:
 complements:
 - CLAIM-1252
 - CLAIM-1287
+- CLAIM-727
+- CLAIM-1550
 summary: >-
   A16 §3 and §6 of the exchange "Alignment consequences brainstorm"
   (ChatGPT, 2026-11-26), on the owner's U9, which quoted A15's "help
@@ -49,6 +59,7 @@ summary: >-
   [CLAIM-1287](CLAIM-1287.md) (narrow optimizers value weakening the constraints on them).
   The wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1550 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1104 CLAIM-1252 CLAIM-1287 CLAIM-1340 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1371: A purpose can govern its own reconsideration

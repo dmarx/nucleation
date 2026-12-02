@@ -8,7 +8,7 @@ statement: >-
   Communicative categories form a concept lattice rather than a hierarchy:
   categories such as affectionate teasing and sarcastic condemnation share
   attributes and differ in a few social-relational constraints
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-30'
@@ -17,6 +17,13 @@ history:
     delegated these rulings). The book is Unavailable and unread, and the
     claim cites it in its body as what the exchange names, not as evidence
     (ADR-058, ADR-057). The claim is unchanged; it stays Proposed.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-025, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,12 +38,15 @@ date: '2026-10-08'
 line: pragmatic-transport
 rests_on:
 - CLAIM-042
+bears_on:
+- QUESTION-025
 summary: >-
   A75 §7, recovered: formal concept analysis as the direct formalization
   of the owner's "objects are intersections of regions". Absent from
   A81, C6 and the manuscript without critique. The record holds Ganter
   and Wille unread.
 ---
+<!-- inactive-ok-file: QUESTION-025 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: LIT-267 — Proposed or open; cited as a qualification and an open question, not as settled -->
 <!-- inactive-ok-file: LIT-344 — Unavailable; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
 

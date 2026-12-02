@@ -13,7 +13,7 @@ statement: >-
   can give shared understanding without shared preference, so cross-scale
   affective communication is a problem of partial evaluative transport and
   not the transmission of a common scalar quantity
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,14 @@ defeated_if: >-
   ordering-preserving correspondence always exists, or that cross-community
   curation in practice transmits one shared ordering rather than a mapping
   between orderings.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-130, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - emotion-and-affect
 - translation
@@ -29,6 +37,8 @@ date: '2026-11-28'
 line:
 - pragmatic-transport
 - organizational-affect
+bears_on:
+- QUESTION-130
 summary: >-
   A22 §12 of the exchange "Explain Questions Answer Game" (ChatGPT,
   2026-11-28), on the owner's U12: "We can formulate the task as

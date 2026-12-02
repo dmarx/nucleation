@@ -11,7 +11,7 @@ statement: >-
   stage completed before the contingency contributing nothing, so the
   slowest component bounds the response time only when it lies on the route
   and is still to be done
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-25'
@@ -32,6 +32,14 @@ history:
     1,596. ADR-057: it rests on no claim and grounds on nothing; it
     uses TERM-085, Active; no objection targets it; and nothing meets
     its defeated_if.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-922, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the construction; or a route of stages that share no resource
@@ -47,11 +55,14 @@ line:
 - distributed-agency
 uses:
 - TERM-085
+complements:
+- CLAIM-922
 summary: 'A gap fill: a gap of the manuscript governance-of-possibility, §10.3 (GC8),
   "The simple part could be shown by construction". It is the critical path, applied
   to [TERM-085](../terms.d/TERM-085.md)''s split of the time to correct. Checked with python3 -I. The wording
   is the assistant''s (Claude, in this session); adopting it is the owner''s call.'
 ---
+<!-- inactive-ok-file: CLAIM-922 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-711 CLAIM-423 CASE-316 — Proposed; the claims the manuscript's join also uses, and the case of competing stages -->
 

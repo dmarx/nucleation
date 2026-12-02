@@ -10,7 +10,7 @@ statement: >-
   party's preferences unchanged, by raising what pursuing the objective
   costs, in spending or in time, above what that party can sustain until
   relief arrives
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -31,6 +31,13 @@ history:
     Explained' (ChatGPT, 2026-11-28) carries the siege inside an
     organization, with affective costs among the resources, filed as
     CLAIM-1565. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -50,6 +57,7 @@ date: '2026-11-17'
 line:
 - dependence-and-domination
 - distributed-agency
+- rightful-power
 grounds:
 - CASE-287
 bears_on:

@@ -4,18 +4,27 @@ status: Open
 formerly:
 - LEAD-tmpb8gee
 title: 'Compare two arrangements whose overseer has the same authority and resources and that differ only in how fast the acting institution can act'
-version: 1
+version: 2
 stage: specified
 priority: high
 method:
 - empirical
 - historical
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries dependence-and-domination as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - society-and-governance
 - philosophy-of-technology
 date: '2026-11-19'
 line:
 - distributed-agency
+- dependence-and-domination
 advances:
 - CLAIM-464
 - CLAIM-731

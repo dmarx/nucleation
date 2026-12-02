@@ -4,12 +4,25 @@ status: Open
 formerly:
 - QUESTION-tmp4iwgh
 title: 'Does semantic caching keep its ordering against page caching once probe and remainder computation and region upkeep are charged, or in an implemented client-server system?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-095; and carries distributed-agency as
+    ADR-085 then requires, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - databases
 - information-retrieval
 date: '2026-10-20'
-line: nucleating-argument
+line:
+- nucleating-argument
+- distributed-agency
+refines:
+- QUESTION-095
 summary: >-
   The promotion condition formerly on [THEORY-376](../theory.d/THEORY-376.md), moved unchanged when that
   account was narrowed and promoted on 2026-10-20 on the one simulation it

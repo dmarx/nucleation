@@ -9,7 +9,7 @@ statement: >-
   durably narrow the possibilities later open to those it affects, the
   burden of justifying it should rise with the size and the irreversibility
   of the narrowing
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-15'
@@ -27,6 +27,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.4. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-526; and carries readiness as ADR-085 then
+    requires, as proposed in the black-sheep sections of the line
+    summaries, rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -47,8 +54,11 @@ tags:
 date: '2026-11-13'
 line:
 - dependence-and-domination
+- readiness
 complements:
 - CLAIM-677
+bears_on:
+- QUESTION-526
 summary: >-
   A's, A13 §VIII of the exchange "Analyze technological civilization trap"
   (2026-11-13), "the reversibility principle", offered as "a practical

@@ -13,13 +13,21 @@ statement: >-
   commitments is reduced, which makes the entrapment self-sustaining even when
   an exit is open; the load is part of the mechanism of control, not only its
   symptom
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
   Evidence that people under coercive control plan and weigh exits as well as
   matched others when their options and incentives are held fixed; or that
   the load scarcity imposes leaves no measurable deficit in planning.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-709, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - persuasion-and-influence
 - self-governance
@@ -36,6 +44,8 @@ rests_on:
 grounds:
 - THEORY-1943
 - THEORY-300
+complements:
+- CLAIM-709
 summary: >-
   Filed at the owner's request of 2026-11-27. It joins [THEORY-1943](../theory.d/THEORY-1943.md) (coercive
   control as unfreedom) and [CLAIM-545](CLAIM-545.md) (free will as governance of one's
@@ -46,6 +56,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-709 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1436 CLAIM-545 THEORY-1943 THEORY-300 CLAIM-1388 — Proposed or new; the claims and readings it rests on, its counter and the lead -->
 
 # CLAIM-1442: Coercive control works partly as a standing load on the target's capacity to govern itself

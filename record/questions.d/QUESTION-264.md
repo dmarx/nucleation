@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppa8l7
 title: 'Under what conditions do the organization that determines what counts as meaningful, the organization that determines what becomes effective in action, and the organization that reproduces either one through time coincide, diverge, and reorganize one another?'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-11'
@@ -18,12 +18,21 @@ history:
   note: >-
     A dated note added: LEAD-077's run of CASE-158's design. The entry
     is otherwise unchanged.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organization-of-perspective as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - social-ontology
 - individuation
 - self-governance
 date: '2026-10-23'
-line: distributed-agency
+line:
+- distributed-agency
+- organization-of-perspective
 works:
 - organization-of-perspective
 refines:

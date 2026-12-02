@@ -10,7 +10,7 @@ statement: >-
   sense, so such cases can show the judgement–observation loop running down
   but never running with no action at all, and a null result cannot tell
   lost judgement from a lost channel
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-30'
@@ -22,6 +22,14 @@ history:
     following studies the case reads answer through imagined action, a
     channel the patient drives, and by their authors' own account their
     null results cannot be interpreted. The claim is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    bears on QUESTION-048, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -42,6 +50,8 @@ grounds:
 complements:
 - CLAIM-339
 - CLAIM-341
+bears_on:
+- QUESTION-048
 summary: >-
   Stated in [CASE-107](../cases.d/CASE-107.md)'s "What it can show" ("CLIS is the test, and it is
   asymmetric") and held by no claim, found in the audit of 2026-10-27.

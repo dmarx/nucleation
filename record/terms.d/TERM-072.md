@@ -10,7 +10,7 @@ complements:
 title: 'perspective'
 statement: >-
   perspective, and which sense: organizational, represented or phenomenal
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-22'
@@ -65,12 +65,22 @@ history:
     decision" after the adoption of 2026-10-29. It now says the term
     was adopted then, on the owner's ruling. The definition and status
     are unchanged. No other change.
+- version: 8
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries organization-of-perspective as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - consciousness
 - self
 - phenomenal-unity
 date: '2026-10-22'
-line: evidence-for-experience
+line:
+- evidence-for-experience
+- organization-of-perspective
 summary: >-
   The exchange on experience and interpretation used "perspective" in
   three senses and, by A11's own account, slid between them. Organizational

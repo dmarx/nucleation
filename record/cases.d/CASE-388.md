@@ -11,9 +11,17 @@ statement: >-
   time to a meaningful evaluation, approval, implementation, and whether
   unfamiliar but valuable classes of proposal survive long enough to produce
   evidence
-version: 1
+version: 2
 standing: stipulated
 kind: proposed-study
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learning-and-inquiry as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - society-and-governance
 - operations-research
@@ -21,6 +29,7 @@ tags:
 date: '2026-11-23'
 line:
 - distributed-agency
+- learning-and-inquiry
 illustrates:
 - CLAIM-1117
 - CLAIM-1140

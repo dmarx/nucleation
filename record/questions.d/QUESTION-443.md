@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp0eghp
 title: 'Does a chat model''s position along a persona axis follow the latest user message in conversations with human users not chosen by domain, and does its previous position add to the prediction once the message is known, so that a sequential model of persona position predicts held-out trajectories better than both an episode-fixed persona and independent per-turn draws?'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-06'
@@ -13,11 +13,20 @@ history:
     owner delegated these rulings): the replication demand of THEORY-1339's
     promote_when, moved here when that reading was narrowed to what Lu et al.
     measured and promoted (ADR-065; ADR-047, kind 4).
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries distributed-agency as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - representation-learning
 - self
 date: '2026-11-06'
-line: learned-structure
+line:
+- learned-structure
+- distributed-agency
 summary: >-
   Lu et al. (2026, [LIT-1991](../literature.d/LIT-1991.md), [NOTE-1505](../notes.d/NOTE-1505.md); [THEORY-1339](../theory.d/THEORY-1339.md)) find, in synthetic
   conversations with frontier models playing the user, that persona position

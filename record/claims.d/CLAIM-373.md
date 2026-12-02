@@ -9,7 +9,7 @@ statement: >-
   A′Φ and E_B = ΦB − B′Φ, then Φ[A,B] − [A′,B′]Φ = A′E_B + E_A B − B′E_A −
   E_B A, so the commutator is carried to within (‖A‖ + ‖A′‖)‖E_B‖ + (‖B‖ +
   ‖B′‖)‖E_A‖
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-10-19'
@@ -21,6 +21,14 @@ history:
     empirical with no observation under it. This claim is the identity the
     manuscript's §9 states, with its proof. ARG-006 holds the exact case
     (zero defects). CLAIM-063 keeps the thesis and rests on this claim.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-267, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -35,6 +43,8 @@ line:
 - formal-apparatus
 uses:
 - TERM-024
+complements:
+- CLAIM-267
 summary: >-
   The commutator-distortion identity of the manuscript's §9, on its own and
   proved. A map that nearly intertwines each of two operations carries their

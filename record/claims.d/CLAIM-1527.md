@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpdbs2c
 title: 'Curation may be constitutive of a collective''s identity, not a service to it'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -13,6 +13,14 @@ defeated_if: >-
   a wholesale change in what it notices, investigates and acts on, with its
   members and rules held fixed, so that its curation is not part of what
   makes it the collective it is.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-329, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - social-ontology
 - individuation
@@ -25,6 +33,7 @@ rests_on:
 - CLAIM-1165
 complements:
 - CLAIM-1179
+- CLAIM-329
 statement: >-
   A collective cannot pursue every question, realize every answer or
   incorporate every perspective's contribution, so its curatorial

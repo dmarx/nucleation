@@ -12,12 +12,20 @@ statement: >-
   authority over cases where the correlate and the truthmaker come apart, so
   a correct training objective does not prevent the harm, and limiting the
   rule's jurisdiction to its family does
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
   A shortcut that does harm within the family on which its correlate holds;
   or one whose harm is not reduced by confining its use to that family.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1400, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - shortcut-learning
 - learning-theory
@@ -31,6 +39,8 @@ bears_on:
 - QUESTION-493
 rests_on:
 - CLAIM-1406
+complements:
+- CLAIM-1400
 summary: >-
   The owner, 2026-11-27, pointing to the record's account of paperclip
   maximization in the exchange "Alignment consequences brainstorm", filed
@@ -43,6 +53,7 @@ summary: >-
   cited once that filing merges. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1400 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1406 DISTINCTION-002 CASE-416 — Proposed, Open or new; the account of shortcuts, the question, the distinction, and the case -->
 
 # CLAIM-1457: A shortcut is harmless within its training family and pathological in the jurisdiction it is granted
@@ -79,7 +90,6 @@ cannot be confined to it, and only the first remedy remains.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §2
 
-<!-- inactive-ok-block: CLAIM-1400 — Proposed; the jurisdiction claim and the shortcut account -->
 
 A18 §2 (ChatGPT, 2026-11-30) qualifies the statement's "exactly where".
 "Consider a hypothetical classifier that predicts a person's likely

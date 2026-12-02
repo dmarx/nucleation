@@ -9,7 +9,7 @@ statement: >-
   the Pennsylvania Assembly when he stood again as its clerk, asked to
   borrow a rare book from him rather than courting him, returned it with
   thanks, and found the man civil and later a friend
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-29'
@@ -17,13 +17,23 @@ history:
     Note of 2026-10-29 added: the Autobiography read
     (NOTE-1360); the member is described but not named. The case
     is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries organization-of-perspective as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 standing: documented
 kind: specimen
 tags:
 - social-science
 - moral-psychology
 date: '2026-10-22'
-line: distributed-agency
+line:
+- distributed-agency
+- organization-of-perspective
 illustrates:
 - CLAIM-275
 summary: >-

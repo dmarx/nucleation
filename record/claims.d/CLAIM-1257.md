@@ -3,7 +3,7 @@ number: 1257
 status: Proposed
 formerly:
 - CLAIM-tmpbucep
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
@@ -12,6 +12,13 @@ history:
     brainstorm" (ChatGPT, 2026-11-26): The owner's U4 and A6 §1's history of
     shareholder value; Jensen and Meckling registered unread. No other
     change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-441, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -43,6 +50,8 @@ statement: >-
   Shareholder value maximization is a kind of willful ignorance with respect
   to the legitimate standing of a corporation's non-shareholder
   relationships
+bears_on:
+- QUESTION-441
 summary: >-
   The owner's thesis at U30 of the exchange "Memes, Contracts, and Systemic
   Normativity" (2026-11-24): "shareholder value maximization as a kind of

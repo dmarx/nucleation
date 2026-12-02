@@ -4,17 +4,26 @@ status: Open
 formerly:
 - LEAD-tmpme72c
 title: 'Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention'
-version: 1
+version: 2
 stage: idea
 priority: medium
 method:
 - reading
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - motivation
 - psychometrics
 date: '2026-11-19'
 line:
 - distributed-agency
+- flourishing-and-meaning
 advances:
 - QUESTION-369
 - QUESTION-451

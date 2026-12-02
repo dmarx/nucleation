@@ -13,7 +13,7 @@ statement: >-
   served; jurisdictional expansion, where the criterion gains influence over
   further domains; and constitutional capture, where the process compromises
   the mechanisms that could identify, constrain or reverse its consequences
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,14 @@ defeated_if: >-
   harm than the others; or an argument that the erosion of evaluators is
   always a consequence of harm already done, so that it marks nothing the
   harm does not.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries gamed-evaluators as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - ethics
@@ -32,6 +40,7 @@ date: '2026-11-26'
 line:
 - organizational-normativity
 - dependence-and-domination
+- gamed-evaluators
 rests_on:
 - CLAIM-1287
 - CLAIM-1400

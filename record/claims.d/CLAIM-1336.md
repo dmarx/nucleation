@@ -11,7 +11,7 @@ statement: >-
   permissible toward each holder and may require remedy for an isolated
   violation, so a statistical tolerance for failures does not make any
   failure within it acceptable
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,14 @@ defeated_if: >-
   is already a license for the errors within the tolerance; or a practice
   in which a right is coherently held as a rate, its holders having no
   claim to remedy for a violation that falls within an agreed fraction.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-741, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - ethics
 - society-and-governance
@@ -32,6 +40,7 @@ line:
 complements:
 - CLAIM-348
 - CLAIM-1293
+- CLAIM-741
 grounds:
 - LIT-3256
 summary: >-
@@ -43,6 +52,7 @@ summary: >-
   the exchange "Memes, Contracts, and Systemic Normativity"); adopting it
   is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-741 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: LIT-3256 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 

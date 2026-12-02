@@ -14,7 +14,7 @@ statement: >-
   training family, it fails exactly on interventions that separate the
   correlate from the truthmaker, and it is prevented by training families
   in which the correlate is not reliable
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -23,6 +23,14 @@ defeated_if: >-
   available truthmaker; or learners that go on to acquire the truthmaker
   after the correlate has already made their training answers reliable,
   without any change to the training family.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-039, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - shortcut-learning
 - learning-theory
@@ -34,6 +42,7 @@ line:
 - gamed-evaluators
 bears_on:
 - QUESTION-493
+- QUESTION-039
 rests_on:
 - CLAIM-1086
 grounds:

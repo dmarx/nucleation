@@ -1,7 +1,7 @@
 ---
 status: Active
 title: "A generated line view is the map of a line, an executive summary is written from it with a black-sheep section, and a line no longer needs a synthesis"
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-12-02'
@@ -36,6 +36,17 @@ history:
     mechanically by scratch/formal/check_proposals.py, which also finds
     members that the proposals together would leave with no line. The
     rule is ADR-085's; this version only says the view applies it.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the owner's word of 2026-12-02: "don't skip held entries. strike
+    'changes to held entries wait on the owner' from the new adr". The
+    proposals a summary files are `line` edits and relations, on held
+    entries as on Proposed ones. The clause was the assistant's
+    conservative reading. The record reserves status changes on held
+    entries for the owner, and a line or a link is not one. First
+    applied in the line hygiene of the eighteen lines, which adds the
+    held entries' edits.
 tags:
 - record
 - mechanism
@@ -200,9 +211,8 @@ much of it is misfiled entries.
   **The calls are proposals, reviewed in the summary's pull request.** Two
   writers could judge a member's place differently, so each call is made
   visible before it changes anything. The proposals are filed as changes
-  in that pull request: `line` edits and relations on Proposed entries.
-  The owner sees each one there, and changes to held entries wait on the
-  owner.
+  in that pull request: `line` edits and relations, on held entries as
+  on Proposed ones. The owner sees each one there.
 - **A line no longer needs a synthesis.** An EXEC need not summarize a
   SYNTHESIS. Where a summary rests on a reading the relations do not
   carry, the reading goes in one of two places:

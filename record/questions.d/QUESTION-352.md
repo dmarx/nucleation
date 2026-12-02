@@ -4,12 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmp5fmg2
 title: 'Once Qualified Competitors have used the index snapshot, the Glue and RankEmbed data and the syndication licence ordered in United States v. Google, do their results close the gap on long-tail queries, and does their search share move, compared with rivals or periods without the data?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries nucleating-argument as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - society-and-governance
 - information-retrieval
 date: '2026-10-30'
-line: distributed-agency
+line:
+- distributed-agency
+- nucleating-argument
 summary: >-
   The promotion condition formerly on [THEORY-480](../theory.d/THEORY-480.md). It moved here when the
   twenty-fourth status review promoted that entry as a report of the

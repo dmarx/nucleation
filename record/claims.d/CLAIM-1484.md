@@ -16,7 +16,7 @@ statement: >-
   evidence of pleasantness or benefit, an engagement-driven curator can
   build a loop that resembles hedonic reinforcement while being
   insensitive to whether its receivers benefit
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -25,6 +25,14 @@ defeated_if: >-
   behaviour as well as a ranking fitted to those appraisals; or receivers
   who, under such a curator, keep the authority to revise its ordering by
   channels other than their behaviour.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1498, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - search-and-ranking
 - society-and-governance
@@ -38,6 +46,7 @@ complements:
 - CLAIM-1430
 - CLAIM-442
 - CLAIM-655
+- CLAIM-1498
 summary: >-
   A20 §10 and A11 §9 of the exchange "Explain Questions Answer Game"
   (ChatGPT, 2026-11-28). A20: "We might characterize this pathology as
@@ -54,6 +63,7 @@ summary: >-
 uses:
 - TERM-193
 ---
+<!-- inactive-ok-file: CLAIM-1498 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-442 CLAIM-655 CLAIM-1480 CLAIM-1430 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1484: A curator can shape its receivers' evaluation while hearing them only through compressed proxies

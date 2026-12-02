@@ -4,13 +4,23 @@ status: Open
 formerly:
 - QUESTION-tmps5cfz
 title: "Does greedy layered search on the graph HNSW actually builds take expected O(log N) distance computations to a stated recall, under a stated condition on the data such as bounded doubling dimension?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries nucleating-argument as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - databases
 - information-retrieval
 - network-science
 date: '2026-10-19'
-line: 'distributed-agency'
+line:
+- distributed-agency
+- nucleating-argument
 summary: >-
   The promotion condition formerly on [THEORY-365](../theory.d/THEORY-365.md), moved here when
   [THEORY-365](../theory.d/THEORY-365.md) was narrowed to what [LIT-1098](../literature.d/LIT-1098.md) measured and promoted on

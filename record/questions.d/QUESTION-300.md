@@ -4,18 +4,27 @@ status: Open
 formerly:
 - QUESTION-tmprbq0b
 title: "Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups?"
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - altruism
 - self
 - moral-psychology
 date: '2026-10-29'
-line: distributed-agency
+line:
+- distributed-agency
+- flourishing-and-meaning
 summary: >-
   The owner's question, from the discussion that first raised
   self-categorization theory (2026-10-28 and 29). If selves can be more or

@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpzje42
 title: 'Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions?'
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-22'
@@ -45,12 +45,21 @@ history:
     2024 (LIT-1946, LIT-1943): his minimal case lacks
     phenomenal oneness and local contexts, so it is neither kind (1)
     nor kind (2). The question is unchanged.
+- version: 7
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-254, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - phenomenal-unity
 - mathematics
 - consciousness
 date: '2026-10-21'
 line: evidence-for-experience
+refines:
+- QUESTION-254
 summary: >-
   A7 §10 of the exchange of 2026-10-21, after A6 found a sheaf-theoretic
   account of global phenomenal unity. The record's self line already

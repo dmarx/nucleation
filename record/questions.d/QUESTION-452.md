@@ -4,13 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmp5i0v5
 title: 'Does keeping a maintained organization precise cost dissipation in proportion to the precision, so that how exactly a self-maintaining structure holds its state is bounded by what it spends, and does that bound separate organizations that persist from structures that merely last?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries realizability as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - thermodynamics
 - complex-systems
 date: '2026-11-11'
 line:
 - distributed-agency
+- realizability
 summary: >-
   Raised by the second by-topic reading review of 2026-11-11 ([ADR-091](../decisions.d/ADR-091.md),
   [ADR-093](../decisions.d/ADR-093.md)). The record holds five readings in stochastic

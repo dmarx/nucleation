@@ -9,7 +9,7 @@ statement: >-
   source, argument, expository and transition coverage, each of which can be
   high while another is low, and a view's review status is a different thing
   from the standing of the claims it presents
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -18,6 +18,14 @@ defeated_if: >-
   conclusions, or that a reviewed exposition always has its overlaps with
   neighbouring views checked; or that a view's review status and its
   claims' standing are one judgment.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1335, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - design-rationale
 - epistemology
@@ -26,6 +34,8 @@ line:
 - record-as-apparatus
 rests_on:
 - CLAIM-178
+complements:
+- CLAIM-1335
 summary: >-
   A53 §5 and A57 §6 of the exchange "Hyper article interpretation"
   (2026-11-25), at the owner's U24 ("what regions of Nucleation already
@@ -36,6 +46,7 @@ summary: >-
   wording is A's (ChatGPT's, at A53 and A57 of the exchange "Hyper article
   interpretation"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1335 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-178 ADR-143 CLAIM-1238 — Proposed or new; the manuscript-as-view claim it rests on, the manuscript protocol, the report that would measure it and the gap fill on transitions -->
 

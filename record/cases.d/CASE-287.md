@@ -13,9 +13,17 @@ statement: >-
   claimant's runway from eight months to four cuts its chance of relief from
   86 to 63 per cent, and a cost that moves the cheapest route to relief past
   the claimant's budget removes the whole remedy
-version: 1
+version: 2
 standing: fictional
 kind: construction
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - game-theory
 - mathematics
@@ -24,6 +32,7 @@ date: '2026-11-17'
 line:
 - dependence-and-domination
 - distributed-agency
+- rightful-power
 bears_on:
 - QUESTION-479
 summary: >-

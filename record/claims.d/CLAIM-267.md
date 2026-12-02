@@ -9,7 +9,7 @@ statement: >-
   compound through the sensitivity of the later steps, so the same local
   error can be damped, accumulated or amplified, and closeness at every step
   can coexist with large end-to-end divergence
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-10-13'
@@ -33,6 +33,14 @@ history:
     reference point and L_i is the Lipschitz constant of the actual chain's
     map f_i. A section of witnesses for the three regimes is added. The
     claim is otherwise unchanged.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-783, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: A chain of maps on a metric space, with per-step discrepancies
@@ -46,6 +54,8 @@ tags:
 date: '2026-10-13'
 line:
 - formal-apparatus
+complements:
+- CLAIM-783
 summary: 'The general content of [CLAIM-056](CLAIM-056.md), filed alone under [ADR-040](../decisions.d/ADR-040.md) so that
   the line-neutral recursion does not rest on [CLAIM-106](CLAIM-106.md)''s account of fidelity.
   It is elementary: with e_(i+1) ≤ L_i e_i + ε_i, the end-to-end error is
@@ -54,6 +64,7 @@ summary: 'The general content of [CLAIM-056](CLAIM-056.md), filed alone under [A
   coefficients do not exceed one, so amplification needs another metric or
   a nonlinear, adaptive state.'
 ---
+<!-- inactive-ok-file: CLAIM-783 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-068 CLAIM-191 — Proposed; cited for what each holds or applies, open, not settled -->
 
 # CLAIM-267: Small per-step errors can compound

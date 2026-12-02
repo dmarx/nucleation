@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmp2lvhi
 title: 'What makes one agent''s authority to decide about another''s body legitimate when the other has standing but cannot decide: the other''s welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent''s consent for an infant and an advance directive for one''s own later self?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - ethics
 - personhood
@@ -13,6 +21,7 @@ date: '2026-11-12'
 line:
 - organizational-normativity
 - will-organization
+- rightful-power
 summary: >-
   A's (ChatGPT's), A9 §5 and "QUESTION B" of the exchange "Medical Ethics
   and Media Enshitification" (2026-11-11), on the owner's U4 ("connect our

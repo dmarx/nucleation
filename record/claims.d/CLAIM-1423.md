@@ -13,7 +13,7 @@ statement: >-
   comes to direct attention, activity and learning; so a model of
   preference change is not a model of valuational differentiation, and
   generating new goals under a fixed criterion is neither
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -25,6 +25,14 @@ defeated_if: >-
   development; or an argument that the agent's prior evaluative
   organization cannot be told apart from the theorist's description of
   it, so that the distinction the claim draws is empty.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1356, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - motivation
 - moral-psychology
@@ -38,6 +46,7 @@ complements:
 - CLAIM-1036
 - CLAIM-169
 - CLAIM-762
+- CLAIM-1356
 uses:
 - TERM-185
 summary: >-
@@ -55,6 +64,7 @@ summary: >-
   distinction content is the assistant's, in the body. The wording is A's;
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1493 TERM-195 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-1036 CLAIM-169 CLAIM-680 CLAIM-762 CLAIM-1352 LIT-3279 LIT-3287 LIT-3304 TERM-185 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 

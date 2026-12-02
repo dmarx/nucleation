@@ -10,7 +10,7 @@ statement: >-
   coverage of the ecology that holds them, so perspectives that are all
   consistently wrong are close under it however differently they answer, and
   diversity without coverage needs a metric on what is answered
-version: 2
+version: 3
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -24,6 +24,13 @@ history:
     whose first line is realizability, so it takes part in that line's
     argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
     the record into line with the rule. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1186, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - probabilistic-modeling
 - epistemology
@@ -36,6 +43,7 @@ line:
 complements:
 - CLAIM-1106
 - CLAIM-1042
+- CLAIM-1186
 bears_on:
 - QUESTION-529
 summary: >-

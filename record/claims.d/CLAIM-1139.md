@@ -11,7 +11,7 @@ statement: >-
   rules and infrastructure that settle recurring conflicts automatically do
   not show that the collaborators have learned to coordinate, though they
   may be a stage on the way to it
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -23,6 +23,14 @@ history:
     is cited for the second mechanism's cost, which the title does not
     need, and stays in complements. The developmental hypothesis remains a
     hypothesis, tested by LEAD-227.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    bears on QUESTION-034, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -44,6 +52,7 @@ line:
 - record-as-apparatus
 bears_on:
 - QUESTION-519
+- QUESTION-034
 complements:
 - CLAIM-358
 - CLAIM-711

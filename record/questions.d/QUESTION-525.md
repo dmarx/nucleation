@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmpn9t5a
 title: 'Can a regulation work in an industrial ecosystem as a stabilizing mechanism does in coexistence theory, so that a capability reduced to rarity recovers when demand for it returns without continuing support, and what separates that from regulation that holds visible diversity in place or that protects incumbent firms?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries realizability as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - ecology
@@ -12,6 +20,7 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+- realizability
 summary: >-
   A33 §4 and §9 of the exchange "Explain First Contact RL" (ChatGPT,
   2026-11-22), after the owner's thesis on regulation ([CLAIM-1201](../claims.d/CLAIM-1201.md)).

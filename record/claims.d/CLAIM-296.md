@@ -9,7 +9,7 @@ statement: >-
   task's deadline are different, and the last is a relation among the
   resource, the agent, its environment, the task, the deadline and the cue,
   not a property of any one of them
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-29'
@@ -33,6 +33,14 @@ history:
     execute it". The claim, A18's first, holds that "what it knows it
     has, and what it can deploy within a task's deadline are
     different": evidence that the two come apart. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries readiness as well, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -46,7 +54,9 @@ tags:
 - cognition
 - embodied-cognition
 date: '2026-10-15'
-line: distributed-agency
+line:
+- distributed-agency
+- readiness
 uses:
 - TERM-055
 grounds:

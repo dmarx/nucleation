@@ -11,7 +11,7 @@ statement: >-
   arrive at rate λ and are resolved at rate μ < λ, at most a share μ/λ can
   ever be resolved in time, whatever the order of review, and under
   first-come review none filed after a finite time is
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-11-16'
@@ -50,6 +50,13 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §10.3, §13.4. No other
     change.
+- version: 8
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries dependence-and-domination, rightful-power as well, as
+    proposed in the black-sheep sections of the line summaries,
+    rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -66,6 +73,8 @@ tags:
 date: '2026-11-15'
 line:
 - distributed-agency
+- dependence-and-domination
+- rightful-power
 complements:
 - CLAIM-462
 - CLAIM-464

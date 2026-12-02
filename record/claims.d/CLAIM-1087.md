@@ -11,7 +11,7 @@ statement: >-
   fixed by their initial conditions and not by any independent target; a
   pull of the standard toward an independently grounded target makes that
   target the stable equilibrium
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   with κ > 0, a = q = d is not the unique asymptotically stable equilibrium.
   A showing that real standards and responses do not adapt this way bears on
   its use (CLAIM-1053), not on it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries gamed-evaluators as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - control-theory
 - society-and-governance
@@ -28,6 +36,7 @@ date: '2026-11-23'
 line:
 - readiness
 - formal-apparatus
+- gamed-evaluators
 complements:
 - CLAIM-342
 - CLAIM-297

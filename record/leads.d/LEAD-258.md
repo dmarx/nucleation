@@ -4,16 +4,25 @@ status: Open
 formerly:
 - LEAD-tmphmakt
 title: 'Test whether instructors assess understanding better from a submission with its governed collaboration record and follow-up questions than from the submission alone'
-version: 1
+version: 2
 stage: idea
 method:
 - empirical
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries scholarly-publishing as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - epistemology
 - philosophy-of-technology
 date: '2026-11-25'
 line:
 - records-of-inquiry
+- scholarly-publishing
 advances:
 - CLAIM-1314
 - CLAIM-1213

@@ -16,7 +16,7 @@ statement: >-
   the organization's condition; so an organization can regulate itself on
   information it never represents, and can represent its condition without
   that representation governing what it does
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -28,6 +28,14 @@ defeated_if: >-
   representational access to a condition reliably fixes the regulatory
   and affective response to it, so that the second dissociation does not
   occur.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-560, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - emotion-and-affect
 - social-ontology
@@ -41,6 +49,8 @@ grounds:
 - CASE-047
 complements:
 - CLAIM-439
+bears_on:
+- QUESTION-560
 summary: >-
   A7 §7 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), "Interoception as organizational self-perception", not

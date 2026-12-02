@@ -11,7 +11,7 @@ statement: >-
   obligation reading and the coordination reading are complementary, and at
   age three the conspicuous split is a known default rather than a focal
   point found by mutual expectation
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -19,6 +19,14 @@ defeated_if: >-
   commitment (it appears as strongly after parallel or merely co-present
   work), or the equal norm is shown not to be available to three-year-olds
   before collaboration (they do not state or recognize it with windfalls).
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-128, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - moral-psychology
 - cognition
@@ -30,6 +38,8 @@ grounds:
 - THEORY-495
 - THEORY-2120
 - THEORY-2111
+bears_on:
+- QUESTION-128
 summary: >-
   The owner's, from the discussion of 2026-11-20 on Schelling and
   Tomasello: the "we" motivates settling a division and the 50-50 split is

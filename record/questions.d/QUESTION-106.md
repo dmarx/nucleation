@@ -6,12 +6,22 @@ formerly:
 title: Can a textual instruction, a retrieved structured record and an activation
   intervention preserve the same pragmatic obligations across context shifts, judged
   on the decisions that matter and not on outputs or embeddings?
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-002, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - pragmatics
 - representation-learning
 date: '2026-10-15'
 line: pragmatic-transport
+refines:
+- QUESTION-002
 summary: >-
   A3's question C. It asks [CLAIM-050](../claims.d/CLAIM-050.md)'s question of three conditioning mechanisms
   instead of two renderings. Its example obligation is the record's own: describing

@@ -44,7 +44,6 @@ line:
 - readiness
 - realizability
 - governing-possibility
-- governing-possibility
 works:
 - governance-of-becoming
 rests_on:

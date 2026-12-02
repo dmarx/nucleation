@@ -9,7 +9,7 @@ statement: >-
   understanding but a better basis for questioning it: who first proposed a
   step, how it was evaluated and whether it was adopted are different pieces
   of information, and the submission becomes a view over a learning process
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-25'
@@ -32,6 +32,13 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-250, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -52,6 +59,8 @@ rests_on:
 - CLAIM-668
 bears_on:
 - QUESTION-072
+complements:
+- CLAIM-250
 summary: >-
   A35 of the exchange "Hyper article interpretation" (2026-11-22), on the owner's [CLAIM-1213](CLAIM-1213.md):
   "Right now, educational assessment often treats the submitted artifact as a
@@ -65,6 +74,7 @@ summary: >-
 works:
 - hyperarticles
 ---
+<!-- inactive-ok-file: CLAIM-250 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-668 — Proposed; the premise that a record can represent who contributed -->
 <!-- inactive-ok-file: CLAIM-1213 CLAIM-1299 — new; filed from the same exchange -->

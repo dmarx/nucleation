@@ -11,13 +11,22 @@ statement: >-
   and governance (who can set and revise the relations fixing the other
   three), which vary independently, so that a restriction on one is not a
   restriction on another
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - agency
 - society-and-governance
 date: '2026-11-17'
 line:
 - dependence-and-domination
+- rightful-power
 summary: >-
   A's, from the exchange "Assess Depp Heard Abuse" (2026-11-16), built
   over three turns answering the owner's question at U20

@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmp6iu8e
 title: 'Does help that maximizes the user''s long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user''s unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries transient-support as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - learning-theory
 - agency
@@ -13,6 +21,7 @@ date: '2026-11-21'
 line:
 - will-organization
 - distributed-agency
+- transient-support
 summary: >-
   Raised by [CLAIM-787](../claims.d/CLAIM-787.md). [CLAIM-675](../claims.d/CLAIM-675.md) holds that where capacity is learned
   by doing and decays with disuse, support that does the work can erode it;

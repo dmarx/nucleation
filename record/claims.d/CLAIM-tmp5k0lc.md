@@ -8,7 +8,7 @@ statement: >-
   and dependencies, alignment concerns not only a producer's fidelity to a
   specification but the adequacy of the organization through which
   specifications are developed, realized, evaluated and revised
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -17,6 +17,13 @@ defeated_if: >-
   producer realizes each specification faithfully, the relationship's
   development, its distribution of evaluation and its revision of
   requirements cannot be inadequate.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries learning-and-inquiry as well, at ADR-085: it bears on
+    QUESTION-555, so it takes part in that line's argument. Found by the
+    line view's ADR-085 check of 2026-12-02. No other change.
 tags:
 - society-and-governance
 - agency
@@ -25,6 +32,7 @@ date: '2026-12-02'
 line:
 - distributed-agency
 - organizational-normativity
+- learning-and-inquiry
 works:
 - organizational-origins-of-misalignment
 rests_on:

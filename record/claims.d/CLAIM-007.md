@@ -8,7 +8,7 @@ statement: >-
   In a bridge or chain of progressive reconstruction the path itself is
   observable: which constraints survive early, which are introduced late,
   and which relations emerge only through refinement
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -23,6 +23,13 @@ history:
     evidence for it. A sentence under "Where it went" now names
     the work and its reading, so the body keeps the citation. The
     claim and its status are unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-031, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -33,6 +40,8 @@ tags:
 - probabilistic-modeling
 date: '2026-10-08'
 line: pragmatic-transport
+complements:
+- CLAIM-031
 summary: >-
   A97 §3 on Schrödinger bridges, recovered. The manuscript keeps the
   bridge only as "a complementary path-space viewpoint" (§7); the

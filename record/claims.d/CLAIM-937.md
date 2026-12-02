@@ -9,7 +9,7 @@ statement: >-
   finite count, but it has a confidence interval and a no-signalling test
   that are valid at every count, and a content seen at most twice in each
   context can never be found signalling by a valid 5% test
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -22,6 +22,14 @@ defeated_if: >-
   or a nonrandomized level-α test of equal marginals for one content, from
   n and m occurrences, that rejects some table although
   nⁿmᵐ/(n+m)ⁿ⁺ᵐ exceeds α.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-509, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - mathematical-statistics
 - contextuality
@@ -35,6 +43,8 @@ grounds:
 complements:
 - CLAIM-235
 - CLAIM-896
+bears_on:
+- QUESTION-509
 summary: >-
   Derived for [LEAD-072](../leads.d/LEAD-072.md) on 2026-11-22 and checked by exact enumeration
   and simulation ([CASE-359](../cases.d/CASE-359.md)). Δ, a sum of absolute differences of
