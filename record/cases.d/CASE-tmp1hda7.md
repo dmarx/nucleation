@@ -29,6 +29,7 @@ bears_on:
 illustrates:
 - CLAIM-690
 - CLAIM-682
+- CLAIM-tmpw479y
 summary: >-
   A14 §V of the exchange "Philosophical Discourse on Care Transfer"
   (ChatGPT, 2026-12-02), "A particularly useful matched case", offered as a
@@ -113,3 +114,14 @@ monopolies carry expected harm. And it does not settle whether discretion
 without harm is a wrong: an account that denies standing any weight apart
 from outcomes will find the two arrangements equal, and the case does not
 refute that account; it only isolates where the accounts differ.
+
+## Note, 2026-12-02: it illustrates CLAIM-tmpw479y
+
+Added `illustrates: CLAIM-tmpw479y` in the workshop integrating the
+exchange with the manuscript organizational-origins-of-misalignment. The
+case's stipulation, that B never withdraws, reprices or refuses service,
+makes the two manufacturers' records of operation identical, so it is the
+concrete form of CLAIM-tmpw479y: benign operation cannot show the absence
+of domination, and only the constraints on B, or B's response when an
+owner seeks independent repair, could. The edge is the assistant's
+(Claude's).
