@@ -6,9 +6,12 @@ purpose: >-
   Check a list of works a source names against the record, verify their identifiers, and register each one not held as a Deferred LIT, unread, in a shared tree.
 used:
 - date: '2026-12-02'
-  pr: the filing of the exchange "Philosophical Discourse on Care Transfer"
+  pr: https://github.com/dmarx/nucleation/pull/930
   outcome: >-
-    First use; two registrars over about seventy works named across the exchange.
+    First use; three registrars over 75 works named across the exchange: 56
+    registered, 18 held, one (an FTC report) not confirmed because its hosts
+    refused the lookups. Crossref rate-limited one registrar after about a
+    dozen calls.
 ---
 
 <!-- .claude/briefs/register-works.md -->
@@ -117,7 +120,11 @@ any service that refused you, then `FILES`.
 
 ## Known failure modes
 
-- None yet recorded.
+- **Crossref rate limits** (HTTP 429) a registrar after about a dozen
+  calls in quick succession. Space calls, and use OpenAlex for the rest.
+- **Government and archive hosts refuse automated fetches** (ftc.gov,
+  eur-lex, the Wayback Machine, PhilArchive): a work known only from such a
+  host may go unconfirmed; report it rather than registering from memory.
 
 ## Changes
 
