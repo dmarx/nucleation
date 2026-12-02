@@ -9,15 +9,26 @@ statement: >-
   similar ones may as well not be owned, a black brick among white ones
   needs no bin of its own, and every brick can be found by going through the
   whole collection
-version: 1
+version: 2
 standing: stipulated
 kind: thought-experiment
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries nucleating-argument as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - cognition
 - information-retrieval
 - agency
 date: '2026-10-15'
-line: distributed-agency
+line:
+- distributed-agency
+- nucleating-argument
 illustrates:
 - CLAIM-296
 - CLAIM-307

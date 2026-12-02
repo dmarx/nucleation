@@ -11,7 +11,7 @@ statement: >-
   eigenvectors are branch contrasts whose eigenvalues fall strictly with
   depth, so a truncated embedding keeps exactly the shallow attributes and
   merges siblings below the cut
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -28,6 +28,14 @@ history:
     THEORY-185 (Active), tests re-run; point 3 now states the strict
     threshold and the tie at b = 2; QUESTION-025 is marked Answered in the
     same change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries learned-structure as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -47,6 +55,7 @@ tags:
 date: '2026-11-22'
 line:
 - pragmatic-transport
+- learned-structure
 answers:
 - QUESTION-025
 bears_on:

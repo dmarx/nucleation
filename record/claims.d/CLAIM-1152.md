@@ -13,7 +13,7 @@ statement: >-
   fastest adaptation is optimal in general, and the per-frequency optimum
   S_d/(S_d + λS_n) passes variation where genuine demand outweighs noise and
   holds steady where noise outweighs it
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-23'
@@ -34,6 +34,14 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition without citing it, in scope 14. No other
     change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries governing-possibility as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: 'An error in the transfer functions or the optimum. As a reading
@@ -49,6 +57,7 @@ date: '2026-11-23'
 line:
 - realizability
 - will-organization
+- governing-possibility
 complements:
 - CLAIM-1104
 - CLAIM-1192

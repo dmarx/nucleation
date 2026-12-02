@@ -10,7 +10,7 @@ statement: >-
   relative to that regime, a fair test need not be neutral across
   competences, and a perspective that gains influence over the test can
   change what later success shows
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-22'
@@ -33,6 +33,14 @@ history:
     meets its condition. THEORY-854 corroborates it and is not needed. The
     body's 'Penglase (LIT-1391, unread)' is corrected: it was read in full
     on 2026-10-22. The claim is unchanged.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries organization-of-perspective as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,6 +58,7 @@ tags:
 date: '2026-10-22'
 line:
 - distributed-agency
+- organization-of-perspective
 complements:
 - CLAIM-402
 grounds:

@@ -11,7 +11,7 @@ statement: >-
   technology leaves a collective dependent on rivals that adopt it, none of
   the competitors can decline it alone, and the capacity exists, if
   anywhere, in coordination among them
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-15'
@@ -36,6 +36,14 @@ history:
     Active; no objection is filed; nothing in the record shows a
     collective sustaining alone a refusal that leaves it dependent
     on rivals. Interpretive. No change of title.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-684, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -63,6 +71,7 @@ rests_on:
 complements:
 - CLAIM-677
 - CLAIM-545
+- CLAIM-684
 summary: >-
   A's, from the exchange "Analyze technological civilization trap"
   (2026-11-13). A8 §XV and A13 §X make restraint a form of agency: "the
@@ -80,6 +89,7 @@ summary: >-
   items the first filing left. The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-684 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-677 CLAIM-685 CLAIM-684 TERM-120 ARG-104 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-545 — Proposed; the record's account of self-direction, cited with its standing -->
 

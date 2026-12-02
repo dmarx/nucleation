@@ -11,7 +11,7 @@ statement: >-
   systems that agree under ordinary operation differ in each, and a
   specified intervention exposes the difference that passive observation of
   the matched trajectories does not
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-10-22'
@@ -43,6 +43,14 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §1.1, §9.3, §10.2, §11.5. No
     other change.
+- version: 6
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries distributed-agency as well; and bears on QUESTION-254, as
+    proposed in the black-sheep sections of the line summaries,
+    rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -60,6 +68,7 @@ date: '2026-10-22'
 line:
 - evidence-for-experience
 - formal-apparatus
+- distributed-agency
 grounds:
 - CASE-126
 complements:
@@ -74,6 +83,8 @@ complements:
 uses:
 - TERM-070
 - TERM-073
+bears_on:
+- QUESTION-254
 summary: >-
   A10 of the exchange on experience and interpretation, re-run here.
   Three one-bit systems behave alike when the interpretation is 0. Under

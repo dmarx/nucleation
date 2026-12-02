@@ -11,7 +11,7 @@ statement: >-
   organization appears to have depends on the boundary of the system whose
   costs are counted; work saved, work transferred and valuable capability
   expanded are three separate achievements
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-20'
@@ -39,6 +39,14 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 3 abstract, §4 (ADR-147). No
     change of title or status.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-1554, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -66,6 +74,7 @@ complements:
 - CLAIM-676
 - CLAIM-731
 - CLAIM-761
+- CLAIM-1554
 summary: >-
   A's, from A62 §9 of the exchange "Topological protection explained"
   (2026-11-19), with A41 §9's examples: "We should therefore distinguish
@@ -79,6 +88,7 @@ summary: >-
   claimants now do the work. The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1554 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2030 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: LIT-2823 — Unavailable; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-731 — Proposed; cited in this filing of 2026-11-19 -->

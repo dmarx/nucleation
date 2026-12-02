@@ -9,7 +9,7 @@ statement: >-
   map depends on a representation only through its column space, so it takes
   one value on all column-centred representations of rank n − 1, as it does
   on all representations of rank n
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-10-19'
@@ -30,6 +30,14 @@ history:
     generalization of Kornblith et al.'s Theorem 1 (THEORY-236) to
     any common column space, so the work is cited for attribution
     only. The body keeps the citation. The text is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-269, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -40,6 +48,8 @@ tags:
 - representation-learning
 date: '2026-10-19'
 line: formal-apparatus
+complements:
+- CLAIM-269
 summary: >-
   The generalization of [THEORY-236](../theory.d/THEORY-236.md)'s theorem. If col(X) = col(Y), write
   X = BC and Y = BD with B a basis of the common column space and C, D of

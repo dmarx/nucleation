@@ -7,7 +7,7 @@ title: 'Wu-wei: dynamics perspectives over sinology'
 statement: >-
   In the record's account of wu-wei, the computational-mechanics and
   nonlinear-dynamics perspectives take precedence over the sinological one
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -18,6 +18,14 @@ history:
     is the owner's ruling of 2026-11-23, quoted. The body's choice of the
     stronger reading of "take precedence" is unchanged and is listed for
     the owner.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-541, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: A finding that the record's dynamical account of effortless action
@@ -30,12 +38,15 @@ tags:
 date: '2026-11-23'
 line:
 - will-organization
+complements:
+- CLAIM-541
 summary: 'The owner''s ruling of 2026-11-23, in this session, after the assistant
   related the exchange "Explain First Contact RL" to wu-wei: "the computational
   mechanics and nonlinear dynamics perspectives should take precedence over
   the sinological perspective in our account." The owner''s. Applied in the
   same change to [CLAIM-541](CLAIM-541.md), [CLAIM-1061](CLAIM-1061.md), [CLAIM-998](CLAIM-998.md) and [LEAD-231](../leads.d/LEAD-231.md).'
 ---
+<!-- inactive-ok-file: CLAIM-541 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-541 CLAIM-998 CLAIM-1071 CLAIM-1135 CLAIM-1061 — Proposed or Open; filed or revised at the owner's ruling of 2026-11-23 -->
 

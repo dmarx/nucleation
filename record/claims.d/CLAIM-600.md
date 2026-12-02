@@ -17,7 +17,7 @@ statement: >-
   meeting them all is not enough, since support can carry a function nobody
   names before withdrawal; and persistence after withdrawal is needed to
   tell which, though slow reversion can mimic it
-version: 10
+version: 11
 history:
 - version: 2
   date: '2026-11-06'
@@ -155,6 +155,15 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §12.4, §12.7. No other
     change.
+- version: 11
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    bears on QUESTION-462; and carries flourishing-and-meaning as
+    ADR-085 then requires, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -182,6 +191,7 @@ tags:
 date: '2026-11-05'
 line:
 - transient-support
+- flourishing-and-meaning
 rests_on:
 - CLAIM-597
 - CLAIM-604
@@ -198,6 +208,7 @@ complements:
 bears_on:
 - QUESTION-398
 - QUESTION-399
+- QUESTION-462
 summary: >-
   The assistant's, at the owner's request of 2026-11-05 to characterize
   "what differentiates transient support that induces dependency and is

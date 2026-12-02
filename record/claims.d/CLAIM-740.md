@@ -12,7 +12,7 @@ statement: >-
   explanation without contestation is transparency without accountability,
   contestation without interruption a right that arrives too late, and
   interruption without reasons an arbitrary veto
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -39,6 +39,14 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.3. No other change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries rightful-power as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -58,6 +66,7 @@ date: '2026-11-17'
 line:
 - dependence-and-domination
 - distributed-agency
+- rightful-power
 rests_on:
 - CLAIM-523
 complements:

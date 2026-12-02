@@ -9,7 +9,7 @@ statement: >-
   that all motivation serves the self is true by definition and rules
   nothing out; the thesis has content only with a criterion of the self's
   extent that can come apart from what the agent cares about
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-30'
@@ -27,6 +27,14 @@ history:
     objection's lineage, which takes no edge (ADR-058). A defeated_if is
     added, with a bullet under What it does not say that fixes "cares
     about" as what the agent is moved to promote. The title is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries flourishing-and-meaning as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -39,6 +47,7 @@ tags:
 date: '2026-10-29'
 line:
 - distributed-agency
+- flourishing-and-meaning
 objects_to:
 - CLAIM-491
 bears_on:

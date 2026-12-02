@@ -8,7 +8,7 @@ statement: >-
   A deep network under conventional training: competing losses, an external
   optimizer and a scheduler, with three architectures that move governance
   inward and crossed interventions that locate it
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-26'
@@ -22,13 +22,23 @@ history:
     Draws on THEORY-253 ("The optimizer arm has a documented instance
     in a solvable model"). First application of draws_on
     (ADR-095). No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries distributed-agency as well, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 standing: stipulated
 kind: thought-experiment
 tags:
 - learning-theory
 - agency
 date: '2026-10-18'
-line: learned-structure
+line:
+- learned-structure
+- distributed-agency
 summary: >-
   The owner's application case, U30–U31 of the exchange of 2026-10-17: a
   deep network during training, taken apart with the record's

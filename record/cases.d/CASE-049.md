@@ -6,14 +6,25 @@ formerly:
 title: 'A tree falls with no one to hear it'
 statement: >-
   A tree falls in the woods with no one to hear it
-version: 1
+version: 2
 standing: stipulated
 kind: thought-experiment
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    illustrates CLAIM-171, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - pragmatics
 - philosophy-of-language
 date: '2026-10-11'
 line: pragmatic-transport
+illustrates:
+- CLAIM-171
 summary: >-
   The old puzzle, filed so its variants have something to vary. A
   physical event happens with no perceiver. Whether it "made a sound"
@@ -21,6 +32,7 @@ summary: >-
   it was made for anyone, and that is the respect the storage variant
   changes.
 ---
+<!-- inactive-ok-file: CLAIM-171 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CASE-049: A tree falls with no one to hear it
 
