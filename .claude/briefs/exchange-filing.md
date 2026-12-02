@@ -1,6 +1,6 @@
 ---
 name: exchange-filing
-version: 1
+version: 2
 status: current
 purpose: >-
   Have the worker who ledgered a segment file its assigned entries and dated notes in a shared tree, listing its files for the lead to commit.
@@ -19,11 +19,17 @@ used:
   filers.
 - `{EXCHANGE}`, `{DATE}`: the exchange's title and date, as used in
   summaries and note headings.
+- `{SOURCE}`: the exchange's text, verbatim, to quote from.
+- `{FINDINGS}`: what the assignment was drawn from: your own idea ledger
+  for the segment, or the audits (their "What it adds" sections) and the
+  plan (an outline's to-file list) that name each item. If you did not
+  ledger the segment yourself, read the passages each item cites in
+  `{SOURCE}` before filing it.
 - The assignment itself (entries to file, notes to add, the only existing
   files the filer may edit) is in the invoking message.
 
 
-You built the idea ledger for one segment. Now file the entries assigned to
+File the entries assigned to
 you in the message that pointed you here, in the working tree
 {TREE} (branch {BRANCH}, cut from staging).
 Other workers write in the same tree at the same time.
@@ -98,6 +104,14 @@ Other workers write in the same tree at the same time.
 - Fill a real gap you meet in an assigned item in the assistant's voice
   (ADR-137), and report it.
 
+## Models to run
+
+An item marked "run" is a construction or model that the filing needs
+executed. Write the script, run it with `python3 -I` from your own scratch
+folder, and give the script and its numbers in the entry's body, as
+CLAIM-1235 does. A run that fails to show what the item says is a finding:
+file what it shows, and report it.
+
 ## Your reply
 
 Under 120 lines: each entry filed (temp code, title, one line), each note
@@ -109,7 +123,15 @@ added, anything skipped and why, findings the lead must know, then FILES.
   and survived only because one was warned. Assign each existing entry
   to one filer.
 
+- **Filing from someone else's findings** (v1 assumed the filer had
+  ledgered the segment). v2 names `{FINDINGS}` and `{SOURCE}`, and has the
+  filer read each cited passage first.
+
 ## Changes
+
+- v2 (2026-12-02): `{SOURCE}` and `{FINDINGS}`, so that a filer can work
+  from audits and an outline's to-file list; a section on models to run.
+  For the filing of the manuscript sketch.
 
 - v1 (2026-12-02): written for "Propose Executive Summaries"; persisted
   unchanged but for parameters.

@@ -47,6 +47,7 @@ summary: >-
   it is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-1355 — Proposed; the rates claim cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1357 CLAIM-1375 TERM-181 CLAIM-1398 — Proposed; the claim it rests on, the claim and term it sits beside, and the owner's paperclip claim -->
 
 # CLAIM-tmpk2xsa: Alignment names six questions, and the first three do not settle the rest
@@ -116,3 +117,50 @@ That model-level alignment is unimportant. The first three questions
 remain real requirements. The owner's paperclip claim, [CLAIM-1398](CLAIM-1398.md), is the
 motivating instance: the danger lies in which objectives may act on
 significant levers, not in the optimizer's infidelity.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A58 §7.31 and A71 §13.2.4
+
+This note compares, in the assistant's voice, two more lists from the
+branch of the exchange (ChatGPT, 2026-11-30 to 2026-12-01) with this
+claim's six questions. The outline (F31) cites the four levels as A56
+§13.2.4; the turn is A71.
+
+| This claim's six | A58 §7.31's six kinds | A71 §13.2.4's four levels |
+|---|---|---|
+| Objective fidelity, generalization | Realizational ("fails to perform the activity it is appropriately assigned"; shortcuts) | Objective fidelity |
+| — | Specification ("The assigned criterion does not adequately represent the purpose") | — |
+| Principal fidelity | — | Service adequacy ("realizations appropriately serve the declared demands") |
+| Normative adequacy, jurisdiction | Jurisdictional ("influence lacks appropriate authorization or warrant") | Organizational legitimacy ("the arrangement of authority, burdens and protections is justified") |
+| Constitutional integrity | Constitutional (the arrangement "compromises the means" of evaluation and revision) | — |
+| — | Compositional | — |
+| — | Developmental ("cuts across the others") | Developmental alignment ("through changing circumstances") |
+
+The split this claim is filed for survives both lists. Every item sorts to
+one side, fidelity to a given reference or the standing of that reference,
+except compositional and developmental misalignment. Specification needs a
+word:
+
+- **Specification** is fidelity one level up: the criterion's fidelity to a
+  purpose taken as given. It falls on the first side.
+- **Compositional misalignment** is not a question about one component. It
+  is CLAIM-1357's non-composition, which this claim rests on. A58 makes it a
+  kind; this claim treats it as the reason the first three questions do not
+  settle the rest.
+- **Developmental misalignment, or alignment,** is a different axis. A58
+  says it "cuts across the others", and A71 makes it a trajectory. It says
+  when a relation that held can cease to hold, which is CLAIM-1355's
+  uneven development. It is not a further question beside the six.
+
+Two gaps noted above are partly answered:
+- **Constitutional integrity "as A words it, is a capacity of the
+  system".** A58 makes it a property of the arrangement, which puts it with
+  normative adequacy and jurisdiction.
+- **Normative adequacy and jurisdiction.** A58 and A71 each merge them into
+  one item, which supports the doubt above that the six are independent.
+
+None of the three lists is shown exhaustive, and A58 §7.31.7 says so: "The
+categories are not exhaustive or mutually exclusive." The proposed change,
+which waits on the owner, is to keep the two-sided split as the claim and
+to tell the three lists as views on it. Two additions would go in "What it
+does not derive": composition as the mechanism, and development as the
+time axis. No status or statement change.

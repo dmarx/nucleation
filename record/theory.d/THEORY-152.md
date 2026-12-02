@@ -28,6 +28,8 @@ tags:
 date: '2026-10-05'
 source:
 - LIT-750
+corroborates:
+- CLAIM-686
 summary: >-
   Hirschman (1974; Milbank reprint 1980), [LIT-750](../literature.d/LIT-750.md), revisiting his 1970
   book ([LIT-748](../literature.d/LIT-748.md), unread). Exit and voice are the two ways members
@@ -99,3 +101,7 @@ voice.
   and managers' interest in steering it; for §7.2, voice is acting through
   one's own organization; for §8.4, floors of exit and voice are a
   condition of an organization learning about itself.
+
+## Note of 2026-12-02: corroborates CLAIM-686
+
+CLAIM-686 holds that the achievements of normative efficacy (legibility, volitional efficacy, correctability) are the voice side of a dependent's protection and do not reach exit, so the domination threshold's third condition is met by their failure only together with a failure of exit. Hirschman treats exit and voice as distinct recuperation mechanisms, carrying different information, each needed at a floor level, so that one can fail while the other works. That is independent evidence for the claim's separation, which the claim does not rest on (it rests on CLAIM-523), and this reading now carries `corroborates` to it (ADR-058). The claim does not cite Hirschman. Added at the provenance repair of 2026-12-02. No status changes.

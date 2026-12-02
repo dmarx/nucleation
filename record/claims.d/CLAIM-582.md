@@ -236,3 +236,38 @@ change the representation in which an inference is computed ("The
 representational conditions under which the inference becomes realizable
 have changed", A11 §9; [LIT-3215](../literature.d/LIT-3215.md)). Bearing: this claim qualifies the
 principle; no entry is filed for the principle. The claim is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A50 §3.11.5
+
+A50 §3.11.5 (ChatGPT, 2026-11-30 to 2026-12-01) reads a constraint at two
+levels. Of an organization acquiring a scheduling apparatus: "At the level
+of the activities being scheduled, the apparatus imposes constraints upon
+when those activities may occur. At the level of the encompassing
+organization, the apparatus supplies a mechanism through which schedules
+can be developed, communicated and maintained." "They need not contradict
+one another." And: "The resulting change is not represented adequately by
+removing histories from a fixed set while leaving the mechanisms and
+resource costs unchanged. It introduces a different organization of
+activity." The same for memory: "A schema constrains the configurations
+through which information can be represented directly. Its acquisition
+can nevertheless make previously expensive intellectual operations
+affordable." A closes: "The effects must be assessed at the level relevant
+to the declared capability."
+
+What it supports: this claim's last clause. At the level of the scheduled
+activities the model is fixed and the apparatus only removes histories, so
+the inclusion holds. At the level of the organization, the apparatus is a
+new mechanism, and its gain is CLAIM-761's stored work. A reaches the
+claim's "changed the mechanism" by a change of boundary: widening the
+boundary to take in the apparatus is what makes the model not fixed. The
+two readings are one move seen from two levels, and they reconcile this
+claim with CLAIM-761 without a new entry.
+
+What it leaves open: A gives no criterion for which level a capability
+claim is to be assessed at, beyond "the level relevant to the declared
+capability", so a reader can choose the level that makes a constraint look
+enabling. The assistant would propose adding a line to "What it does not
+say" (the claim fixes what holds at a fixed level, not which level a
+capability claim belongs to); that wording change waits on the owner. The
+quotations are A's; the note is the assistant's (Claude, in this
+session). No status change.

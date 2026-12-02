@@ -89,3 +89,32 @@ history.
 That every failure should be filed, or that keeping an obstruction helps
 resolve it. Its benefit is untested: no study here compares memories that
 keep failures with memories that keep only solutions.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A62 §9.23.5
+
+A62 §9.23.5 (ChatGPT, 2026-11-30), "The disappearance of manifestations is
+not proof of resolution", adds a reason to keep an obstruction's
+resolution conditions with it. "An obstruction can cease producing
+observable failures for several reasons. The generating relationship can
+have been transformed. The relevant activity can have ceased. A
+participant can have stopped expressing the demand. The organization can
+have changed its representation of the failure. The resulting absence of
+manifestations does not independently identify the mechanism. The memory
+architecture should preserve the original resolution conditions. It
+should distinguish solving the obstruction from making its manifestations
+less visible." A says it "extends the fixed-reference principle of
+CLAIM-361 to the organization of developmental memory".
+
+That is right, and it sharpens this claim's list. CLAIM-361 (Active) says
+relief must be judged against a fixed reference set of the original
+demands, and that a demand excised or suppressed has changed the
+comparison, not been satisfied. Three of A's four reasons are of that
+kind: the activity ceasing, the demand no longer voiced, the failure
+re-described. A memory that kept only the obstruction's manifestations
+could not tell them from the first, a transformed generating relation. So
+of what this claim says to keep, the "circumstances under which a
+resolution would be established" (A35 §17.3, quoted above) is the item
+that lets the memory judge relief at all, and it bears weight beyond
+rediscovery. It adds no new claim: it is CLAIM-361 carried to this one.
+The note is the assistant's (Claude, in this session); the quotations are
+A's. No status change.

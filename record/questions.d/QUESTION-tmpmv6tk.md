@@ -1,0 +1,107 @@
+---
+status: Open
+title: 'What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem?'
+version: 1
+tags:
+- philosophy-of-technology
+- society-and-governance
+- agency
+date: '2026-12-02'
+line:
+- distributed-agency
+- gamed-evaluators
+works:
+- organizational-origins-of-misalignment
+summary: >-
+  The gap the manuscript outline marks at its Chapter 1 (outline v3, step
+  7, "no entry answers the rival"), for the work
+  organizational-origins-of-misalignment. The rival (CLAIM-tmph0dv3) is
+  stated at A71 §13.21.7 of the exchange "Branch · Branch · Propose
+  Executive Summaries" (ChatGPT, 2026-11-30 to 2026-12-01). It denies the
+  ground of the thesis, CLAIM-1398. The drafts checked do not answer it,
+  and the held material that comes nearest (CLAIM-1452, CLAIM-1463,
+  CLAIM-1357) does not pass ADR-075 as a reply. So no answer candidate is
+  filed. The wording is the assistant's (Claude, in this session);
+  adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1452 CLAIM-1463 CLAIM-1357 CLAIM-1363 CLAIM-367 CLAIM-1400 — Proposed; the thesis's ground and the material checked for a reply -->
+
+# QUESTION-tmpmv6tk: What reply can the record give to the rival that some alignment risks are distinctively artificial, new in kind and separable from the organizational problem?
+
+## Why it is a question
+
+The manuscript's thesis is that the problem "alignment" names is an
+organizational problem older than AI, in which a model is one participant.
+Its ground, the owner's CLAIM-1398, says that problem "is orthogonal to AI
+alignment". The rival (CLAIM-tmph0dv3) grants that organizations have such
+problems. It says that failures of generalization, learned objectives,
+strategic behaviour, unfamiliar capabilities and rapid scalable execution
+are new in kind and separable, so the hard part is the model.
+
+A reply has to show more than distinctness. The drafts already grant
+distinctness: A46 §1.12 ("remain distinguishable"), A71 §13.21.7 ("does
+not establish that they reduce to ordinary institutional failures") and
+A73 F6 (fidelity is not sufficient). The rival grants all three. What a
+reply needs is that the AI-specific and the organizational failures are
+**not separable in the way the rival supposes**.
+
+## What would count as an answer
+
+- **Inseparability by origin.** For a family of the listed risks, a
+  showing that it arises from the organization in which the model is
+  trained or deployed, so that a model-level remedy applied while that
+  organization is left as it is does not remove it.
+- **Inseparability by mechanism.** A showing that the family's mechanism
+  occurs in organizations without AI, so it is not new in kind, together
+  with a reason the shared mechanism needs a shared remedy.
+- **A concession, bounded.** A showing that some families (rapid scalable
+  execution, perhaps) are new in degree only. They would then be the
+  organizational problem with a faster optimizer, which is CLAIM-1400's
+  "a weak optimizer with wide jurisdiction" read in reverse. Any family
+  that survives both tests would be conceded as distinctively artificial,
+  and the thesis narrowed to say so.
+
+## What has been checked, and why no reply is filed
+
+This is the assistant's assessment against ADR-075, for the owner to
+check.
+
+- **CLAIM-1452 and CLAIM-1463** [P] say that the path from sycophancy to
+  reward tampering in a model trained on approval runs through the stages
+  of the record's pathology of optimization in institutions, and "the two
+  are one endpoint seen at two scales". That is inseparability by mechanism
+  for one family, the gaming of an evaluator, among the "learned
+  objectives" and "strategic behavior" the rival lists. Filed as a reply,
+  it would fail ADR-075 two ways:
+  - as narrowed to that family and to "not new in kind", it is a recap of
+    CLAIM-1463;
+  - as widened to "inseparable", it does not follow. A shared mechanism
+    leaves open that the remedy for the model's instance is model-level
+    alone.
+
+  CLAIM-1363 [P, counter] also contests the reading: what generalizes may
+  be specification gaming, with nothing special about acting on the
+  evaluator.
+- **CLAIM-1357** [P] says a more faithful component can make the whole
+  worse. It shows the organizational problem is not solved at the model.
+  It does not show the model's problem is not solved at the model.
+- **The training organization.** CLAIM-367 [P, the owner] says that in
+  conventional training most of the governance of updates falls to the
+  optimizer, model and data system. CLAIM-1452 makes approval displacing
+  correctness the first stage. Joined, they suggest an inseparability by
+  origin: the criterion the training organization lets steer the learner
+  is a jurisdiction decision of CLAIM-1400's kind. The rival can answer
+  that choosing a training signal is itself model-level alignment, so the
+  join turns on a definition. It would need a discriminating case before
+  it is filed.
+- **Constitutive indeterminacy**, CLAIM-tmp20lmg, filed in the same batch
+  (the outline's F49): where no relationship yet fixes the act, preference
+  inference has no target, and prediction cannot stand in for forming the
+  relationship. It bears on the "learned objectives" family. Where the
+  objective is indeterminate until a relationship forms, a failure to learn
+  it is not a model-level failure alone. It does not reach generalization,
+  strategic behaviour, unfamiliar capabilities or scalable execution.
+
+The reply the outline asks for should go to ADR-075 before it is drafted
+as held. LEAD-tmpoobn7's survey bears on the concession: the technical
+literature's own account of these risks says which are new in kind.

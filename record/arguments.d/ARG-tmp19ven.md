@@ -110,3 +110,88 @@ together."
   organization under resource bounds.
 - **That governed development beats a fixed schema in practice.** That
   is [CLAIM-667](../claims.d/CLAIM-667.md)'s comparison (Proposed), a design not yet run.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A60 "Significance", A62 §§9.19.2 to 9.19.6, A75 §6.3
+
+**A justice-first ordering.** A60's "Significance for the manuscript"
+(ChatGPT, 2026-11-30) runs the same argument from the other end: "1.
+Justice concerns effective standing. 2. Effective standing requires
+appropriate legibility. 3. Appropriate legibility depends upon the
+activity being governed. There need not be a unique sufficient
+representation, even for a fixed task. 4. Development changes the
+requirements of representation. 5. The representational apparatus must
+become governably amendable." Its steps 1 and 2 are this argument's step
+4 (CLAIM-tmpjy3cm, with CLAIM-523's legibility), its step 3 is step 1
+(CLAIM-535's policy-relativity bullet), its step 4 is step 2. It is an
+alternative ordering of the same premises, not a second route: its step
+3 → 4 inherits step 2's gap, that no held result says requirements develop
+through use. A60's "It is not an argument from the existence or
+convenience of Luria" holds for both orders. Which order the manuscript
+uses is the outline's question 5 for the owner; nothing new is filed.
+
+**Held answers to two of its points** (A62 §§9.19.4 and 9.19.6, A75
+§6.3).
+
+- *"What it does not show", the lossless archive.* A62 §9.19.4: "Suppose
+  the architecture retains both X₁ and X₂. The finite-retention
+  obstruction disappears. However, the parity example ... establishes
+  that the raw representation can remain inadequate to a resource-bounded
+  observer who cannot perform the required transformation." That is
+  CLAIM-455 (Active, demonstrated): for one bounded observer the raw pair
+  and its XOR are ordered only per task. With CLAIM-304 (recoverable in
+  principle, infeasible in practice), it is a held result for this
+  argument's qualification that the conclusion "concerns operational
+  organization under resource bounds". CLAIM-455's observer is bounded by
+  stipulation, so it shows the qualification is coherent, not that real
+  readers are so bounded.
+- *Critical question 2, in part.* CLAIM-387 and CLAIM-392 (Active,
+  demonstrated): with the target fixed, raising the information-bottleneck
+  budget moves the optimal partition from {0,1,2}|{3} to {0,1}|{2,3},
+  state 2 changing sides; neither refines the other, deterministic or
+  stochastic. A75 §6.3: "Even when the underlying predictive problem
+  remains fixed, changing the resource trade-off can change which
+  organization of distinctions is optimal ... It can require restructuring
+  the hierarchy." So classes can need regrouping, not only splitting,
+  with no change of requirements at all. What they do not supply is step
+  2: their β is a resource trade-off in a predictive objective with one
+  fixed task, not a requirement that develops.
+
+**Whether "schemas restructure, not refine, as budgets move" is a claim
+(the outline's F36).** By ADR-075's three routes, no. As a derived result
+it is CLAIM-387 and CLAIM-392 read through the mapping premise that
+critical question 1 already answers, "schema" put for "encoder", which is
+trivial. No coherent case has both held claims and the mapping hold and
+the memory version fail, so it is no independent hypothesis, and it
+states no outcome they leave open. The held claims can serve directly.
+The assistant proposes adding CLAIM-387 and CLAIM-392 to this argument's
+`rests_on` beside CLAIM-535, as premises of step 1, with critical question
+1's mapping covering them as it covers CLAIM-535. Adding the premises
+waits on the owner; the argument's premises are unchanged here.
+
+**The constructions, run** (the assistant's, 2026-12-02).
+
+- CASE-tmplu4io is A41's two users, given acceptable sets: each user's
+  coarsest adequate schema is unique (AB|CD, AC|BD), the two are
+  incomparable, and no two-class schema serves both; with the second
+  user's demands equal to the first's, one does. Critical question 2's
+  "an instance, not a result about real users" stands.
+- CASE-tmp0z8c6 is its time-varying case, one user whose requirements
+  move from the first profile to the second. The schema fails because the
+  change splits a class it merges, and a control change that splits none
+  leaves it adequate: critical question 2's condition, on both sides.
+  Every repair within the two-class budget regroups, and keeping service
+  while migrating needs a third class at the peak (CLAIM-571's B* = 3,
+  against 2 without the service condition). Of 81 stipulated later
+  profiles, 32 break the schema; that is a count under a uniform choice,
+  not the typicality the question asks about, which stays open.
+- CASE-tmp6mjgp is A62 §9.19.2's one-bit construction: the best memory of
+  two fair bits under a one-bit budget reverses at p = ½, with a tie there
+  that includes encoders keeping neither bit. It instances step 1 without
+  the observation-class criterion, and so without the stretch of CLAIM-535
+  that critical question 1 records.
+
+**A second route.** ARG-tmp5czyd concludes CLAIM-tmpyignp from A50's
+operationally adequate and developmentally inadequate schema
+(CLAIM-tmpjdp78, with a run), without CLAIM-535's criterion. It shares this
+argument's step 2. The note is the assistant's (Claude, in this session);
+the quotations are A's. No status change.

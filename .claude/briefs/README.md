@@ -53,6 +53,7 @@ used:
 | `exec-promote.md` | current | promoting a workshop summary to an EXEC entry, refreshed against the current view |
 | `manuscript-outline.md` | current | drafting a manuscript's outline for the owner to workshop before any prose (write-manuscript step 2a) |
 | `motivating-draft-audit.md` | current | auditing one chunk of a manuscript's motivating draft against the record and the outline (write-manuscript step 2) |
+| `provenance-repair.md` | current | adding missing `grounds` and `corroborates` edges so claims credit their prior literature |
 | `summary-polish.md` | retired | polishing summary drafts against their synthesis (replaced by `summary-from-view.md`) |
 
 The reader's brief for a single work stays in the read-and-file skill,

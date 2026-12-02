@@ -151,3 +151,37 @@ settle the rest) and [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md) (an agent can execute a
 constitution without authority to amend it). Both are set beside this
 claim. The quotations are A's. The note is the assistant's (Claude, in this
 session). No status change.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A64 §10.15
+
+A64 §10.15 (ChatGPT, 2026-11-30), "Dependency-aware authorization", is a
+fifth drafting of the permission dependency the note above records, and
+it adds two things the earlier drafts did not.
+
+- **Necessary grounds against corroboration.** §10.15.3: "Suppose a
+  permission is justified through one necessary safety evaluation and
+  several additional pieces of corroborating evidence. The loss of the
+  necessary evaluation can require suspension or reauthorization under the
+  declared policy. The loss of one corroborating result can weaken the
+  evidence without independently determining the same consequence. A
+  dependency-aware architecture should preserve the distinction." That is
+  the record's own split between `rests_on` and `corroborates` (ADR-044),
+  carried from claims to permissions, and A cites CLAIM-293 and CLAIM-664
+  for it: the topology of support does not fix revision, and the record
+  computes no withdrawals.
+- **Flagging is not deciding.** §10.15.4: "The architecture must
+  distinguish the identification of an affected permission from the
+  authoritative determination of its current status." CLAIM-664's rule,
+  that retiring an entry reports its dependants and leaves their fate to
+  a judgment, is the claim-side form. §10.15.6 adds that targeted
+  reconsideration is "a form of stored constitutional work" that "does not
+  independently settle the judgments whose relevance it reveals".
+
+§10.15.5's worked example (three permissions P₁ to P₃, with their
+necessary conditions and supporting evidence, and which are affected when
+independent review lapses or an access grant is withdrawn) is a
+stipulated table. It shows what such a record would flag; it is not a
+record carrying a permission's dependency, so the gap the note above names
+stands. The two refinements belong to this claim's "dependency-aware
+correction" and change nothing in it. The note is the assistant's (Claude,
+in this session); the quotations are A's. No status change.
