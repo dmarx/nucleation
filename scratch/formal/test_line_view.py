@@ -137,3 +137,45 @@ def test_open_questions_show_bearing_claims_beside_answers():
     e["CLAIM-2"]["bears_on"] = ["QUESTION-1"]
     out = lv.render(e, "l", generated="2026-12-02")
     assert "QUESTION-1" in out and "bearing on it: CLAIM-2" in out
+
+
+def _adr085_entries():
+    return {
+        "QUESTION-1": {"status": "Open", "line": ["a", "b"]},
+        "QUESTION-2": {"status": "Open", "line": ["c"], "refines": ["QUESTION-1"]},
+        "CLAIM-1": {"status": "Proposed", "line": ["b"], "answers": ["QUESTION-1"]},
+        "CLAIM-2": {"status": "Proposed", "line": ["c"], "objects_to": ["CLAIM-1"],
+                    "rests_on": ["CLAIM-1"]},
+        "CLAIM-3": {"status": "Proposed", "line": ["c"], "complements": ["CLAIM-1"],
+                    "uses": ["CLAIM-1"]},
+        "TERM-1": {"status": "Active", "line": ["c"]},
+        "TERM-2": {"status": "Active", "line": ["d"], "refines": ["TERM-1"]},
+        "CLAIM-534": {"status": "Proposed", "line": ["x"], "bears_on": ["QUESTION-1"]},
+    }
+
+
+def test_adr085_takes_the_targets_first_line_in_one_step():
+    e = _adr085_entries()
+    assert lv.adr085_lines(e, "CLAIM-1") == {"a"}        # answers Q1, first line a
+    assert lv.adr085_lines(e, "QUESTION-2") == {"a"}     # refines a question
+    assert lv.adr085_lines(e, "CLAIM-2") == {"b"}        # objects to CLAIM-1 (first b)
+
+
+def test_adr085_ignores_dependency_complements_term_refines_and_the_exception():
+    e = _adr085_entries()
+    assert lv.adr085_lines(e, "CLAIM-3") == set()        # complements, uses
+    assert lv.adr085_lines(e, "TERM-2") == set()         # refines between terms
+    assert lv.adr085_lines(e, "CLAIM-534") == set()      # recorded exception
+
+
+def test_adr085_protects_a_line_from_being_dropped():
+    e = _adr085_entries()
+    assert lv.protected(e, "CLAIM-1", "a")
+    assert not lv.protected(e, "CLAIM-1", "b")
+
+
+def test_render_reports_missing_and_implied_lines():
+    e = _adr085_entries()
+    out = lv.render(e, "a", generated="2026-12-02")
+    assert "## Lines implied by ADR-085" in out
+    assert "CLAIM-1" in out.split("## Lines implied by ADR-085")[1]

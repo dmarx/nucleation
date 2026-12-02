@@ -238,6 +238,34 @@ def title(entries: dict, code: str) -> str:
     return str(entries.get(code, {}).get("title", "")).strip()
 
 
+ADR085_FIELDS = ("answers", "objects_to", "bears_on")
+ADR085_EXCEPTIONS = {"CLAIM-534"}   # ADR-085: a boundary filed as bears_on
+
+
+def adr085_lines(entries: dict, code: str) -> set[str]:
+    """The lines ADR-085 says an entry carries: the first line of each entry
+    it answers, objects to or bears on, and of each question it refines
+    (question to question only). One step; dependency (rests_on, grounds,
+    uses) and complements add none."""
+    if code in ADR085_EXCEPTIONS:
+        return set()
+    fm = entries.get(code, {})
+    targets = [x for f in ADR085_FIELDS for x in as_list(fm.get(f))]
+    if scheme(code) == "QUESTION":
+        targets += [x for x in as_list(fm.get("refines"))
+                    if scheme(x) == "QUESTION"]
+    lines = set()
+    for x in targets:
+        first = as_list(entries.get(x, {}).get("line"))[:1]
+        lines.update(first)
+    return lines
+
+
+def protected(entries: dict, code: str, line: str) -> bool:
+    """Whether ADR-085 keeps `line` on `code`, so it may not be dropped."""
+    return line in adr085_lines(entries, code)
+
+
 def render(entries: dict, line: str, generated: str) -> str:
     mem = members(entries, line)
     rel = reliance(entries)
@@ -330,12 +358,35 @@ def render(entries: dict, line: str, generated: str) -> str:
         out.append("- None.")
     out.append("")
 
-    loose = sorted((c for c in mem if att[c][0] <= 1 and att[c][1] > att[c][0]),
+    missing = {c: sorted(adr085_lines(entries, c)
+                         - set(as_list(entries[c].get("line"))))
+               for c in mem}
+    missing = {c: m for c, m in missing.items() if m}
+    owed = sorted((c for c, fm in entries.items()
+                   if scheme(c) not in ACCOUNTS and "line" in fm
+                   and not on_line(fm, line) and protected(entries, c, line)),
+                  key=sort_key)
+    out += ["## Lines implied by ADR-085", "",
+            "ADR-085: an entry carries the first line of each entry it "
+            "answers, objects to or bears on, and of each question it "
+            "refines. A line so implied is never a black-sheep drop.", "",
+            f"- Entries the rule puts on this line that do not carry it: "
+            f"{len(owed)}" + (": " + ", ".join(owed) if owed else "."),
+            f"- Members missing a line the rule implies: {len(missing)}"
+            + (":" if missing else ".")]
+    for c in sorted(missing, key=sort_key):
+        out.append(f"  - {c} lacks {', '.join(missing[c])}")
+    out.append("")
+
+    loose = sorted((c for c in mem if att[c][0] <= 1 and att[c][1] > att[c][0]
+                    and not protected(entries, c, line)),
                    key=lambda c: (-att[c][1], sort_key(c)))
-    bare = sorted((c for c in mem if att[c] == (0, 0)), key=sort_key)
+    bare = sorted((c for c in mem if att[c] == (0, 0)
+                   and not protected(entries, c, line)), key=sort_key)
     out += ["## Possible black sheep", "",
             "Signals for reading, not verdicts. Relations are counted both "
-            "ways; links to the line's readings count as inside.", ""]
+            "ways; links to the line's readings count as inside. Members "
+            "ADR-085 keeps on the line are not listed.", ""]
     for c in loose:
         other = [x for x in as_list(entries[c].get("line")) if x != line]
         out.append(f"- {c}: {att[c][0]} relation(s) inside the line, "
@@ -368,6 +419,8 @@ def render(entries: dict, line: str, generated: str) -> str:
                     links.append(f"{field} {', '.join(inside)}")
             other = [x for x in as_list(fm.get("line")) if x != line]
             kind = ", ".join(str(fm[k]) for k in ("warrant", "role") if fm.get(k))
+            if protected(entries, c, line):
+                kind = (kind + ", " if kind else "") + "ADR-085"
             out.append(f"- {c}, {fm.get('status')}"
                        + (f" ({kind})" if kind else "")
                        + f", {rel[c]} rest on it: {title(entries, c)}"

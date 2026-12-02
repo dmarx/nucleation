@@ -180,9 +180,20 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - THEORY-2325 (Proposed): Chatbots may fuel delusions through dissonance and opacity ← QUESTION-548
 - THEORY-2327 (Proposed): Feedback-optimized confirmation may fuel delusions; test it ← QUESTION-548
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 1: CLAIM-1449
+- Members missing a line the rule implies: 4:
+  - CLAIM-1310 lacks distributed-agency
+  - CLAIM-1379 lacks pragmatic-transport
+  - CLAIM-1401 lacks pragmatic-transport
+  - CLAIM-1503 lacks distributed-agency
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-671: 0 relation(s) inside the line, 6 outside; also on dependence-and-domination: Imposed vulnerability strengthens responsibility
 - CLAIM-1503: 1 relation(s) inside the line, 4 outside; also on organizational-affect: Shared affect can outlast a withdrawn hub past a coupling threshold, and persistence does not show a collective
@@ -199,13 +210,13 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CLAIM
 
-- CLAIM-602, Active (demonstrated, thesis), 27 rest on it: Supplied work erodes learned capacity [bears_on QUESTION-398; complements CLAIM-597, CLAIM-604] (also: readiness)
-- CLAIM-604, Active (demonstrated, thesis), 20 rest on it: Flux-repaired structures have an ignition point [grounds THEORY-1270; bears_on QUESTION-399, QUESTION-398; complements CLAIM-597, CLAIM-601, CLAIM-602, CLAIM-606] (also: distributed-agency)
-- CLAIM-605, Active (demonstrated, thesis), 18 rest on it: Capacity support has a withdrawal deadline [rests_on CLAIM-602, CLAIM-604; bears_on QUESTION-398; complements CLAIM-600]
-- CLAIM-675, Active (demonstrated, thesis), 13 rest on it: Assess support by capability trajectory [rests_on CLAIM-605; bears_on QUESTION-398] (also: will-organization, flourishing-and-meaning)
+- CLAIM-602, Active (demonstrated, thesis, ADR-085), 27 rest on it: Supplied work erodes learned capacity [bears_on QUESTION-398; complements CLAIM-597, CLAIM-604] (also: readiness)
+- CLAIM-604, Active (demonstrated, thesis, ADR-085), 20 rest on it: Flux-repaired structures have an ignition point [grounds THEORY-1270; bears_on QUESTION-399, QUESTION-398; complements CLAIM-597, CLAIM-601, CLAIM-602, CLAIM-606] (also: distributed-agency)
+- CLAIM-605, Active (demonstrated, thesis, ADR-085), 18 rest on it: Capacity support has a withdrawal deadline [rests_on CLAIM-602, CLAIM-604; bears_on QUESTION-398; complements CLAIM-600]
+- CLAIM-675, Active (demonstrated, thesis, ADR-085), 13 rest on it: Assess support by capability trajectory [rests_on CLAIM-605; bears_on QUESTION-398] (also: will-organization, flourishing-and-meaning)
 - CLAIM-1310, Active (demonstrated, thesis), 10 rest on it: Seeds persist only past the unstable threshold [complements CLAIM-1275] (also: formal-apparatus)
-- CLAIM-597, Active (demonstrated, thesis), 1 rest on it: Independent of founders, never of feeders [bears_on QUESTION-398, QUESTION-399; complements CLAIM-602, CLAIM-603, CLAIM-604, CLAIM-606] (also: distributed-agency)
-- CLAIM-600, Active (interpretive, thesis), 0 rest on it: Safe withdrawal needs a self-sustaining process [rests_on CLAIM-597, CLAIM-604, CLAIM-602; grounds THEORY-1465, THEORY-1461, THEORY-1492; bears_on QUESTION-398, QUESTION-399; complements CLAIM-601, CLAIM-605, CLAIM-606]
+- CLAIM-597, Active (demonstrated, thesis, ADR-085), 1 rest on it: Independent of founders, never of feeders [bears_on QUESTION-398, QUESTION-399; complements CLAIM-602, CLAIM-603, CLAIM-604, CLAIM-606] (also: distributed-agency)
+- CLAIM-600, Active (interpretive, thesis, ADR-085), 0 rest on it: Safe withdrawal needs a self-sustaining process [rests_on CLAIM-597, CLAIM-604, CLAIM-602; grounds THEORY-1465, THEORY-1461, THEORY-1492; bears_on QUESTION-398, QUESTION-399; complements CLAIM-601, CLAIM-605, CLAIM-606]
 - CLAIM-601, Active (demonstrated, thesis), 0 rest on it: A savings buffer is a stock of time [complements CLAIM-600, CLAIM-604]
 - CLAIM-673, Active (interpretive, thesis), 0 rest on it: An arrangement can erode the capacity to govern it [rests_on CLAIM-605; complements CLAIM-675] (also: dependence-and-domination)
 - CLAIM-1305, Active (demonstrated, thesis), 0 rest on it: Coupling alone cannot outlast representation (also: formal-apparatus)
@@ -213,32 +224,32 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1513, Active (demonstrated, thesis), 0 rest on it: A reinforcement model holds an addictive regime past unfavourable appraisal only when reinforcement outruns decay fourfold, and does not tell addiction from passion [rests_on CLAIM-1310] (also: organizational-affect)
 - CLAIM-1339, Proposed (interpretive, thesis), 6 rest on it: Hyperstition success is not memetic fitness (also: distributed-agency)
 - CLAIM-1391, Proposed (interpretive, thesis), 5 rest on it: A conversation can nucleate a delusion that outlasts it [rests_on CLAIM-1310, CLAIM-1339; grounds THEORY-258; answers QUESTION-548] (also: distributed-agency, pragmatic-transport)
-- CLAIM-603, Proposed (interpretive, thesis), 4 rest on it: The supply, not the loss, decides dependency [rests_on CLAIM-602; grounds THEORY-1048, THEORY-1103, THEORY-1480, THEORY-1483, THEORY-1459; bears_on QUESTION-398; complements CLAIM-597; corroborates CLAIM-600] (also: distributed-agency)
+- CLAIM-603, Proposed (interpretive, thesis, ADR-085), 4 rest on it: The supply, not the loss, decides dependency [rests_on CLAIM-602; grounds THEORY-1048, THEORY-1103, THEORY-1480, THEORY-1483, THEORY-1459; bears_on QUESTION-398; complements CLAIM-597; corroborates CLAIM-600] (also: distributed-agency)
 - CLAIM-1216, Proposed (interpretive, thesis), 4 rest on it: Expectations can be structural, not represented [complements CLAIM-603, CLAIM-605, CLAIM-600] (also: dependence-and-domination)
 - CLAIM-670, Proposed (interpretive, thesis), 2 rest on it: An arrangement can produce exploitable dependence [rests_on CLAIM-603; complements CLAIM-669] (also: dependence-and-domination)
 - CLAIM-1401, Proposed (interpretive, thesis), 2 rest on it: Need frustration is the window in which a conversation nucleates a delusion [rests_on CLAIM-1391; grounds THEORY-052, THEORY-2324; bears_on QUESTION-548] (also: flourishing-and-meaning)
 - CLAIM-671, Proposed (interpretive, supposed), 1 rest on it: Imposed vulnerability strengthens responsibility (also: dependence-and-domination)
 - CLAIM-1275, Proposed (interpretive, thesis), 1 rest on it: Seed, organization and perspective persist apart [complements CLAIM-600] (also: distributed-agency, pragmatic-transport)
-- CLAIM-1377, Proposed (demonstrated, thesis), 1 rest on it: What freed effort builds leaves the withdrawal cost unchanged [rests_on CLAIM-602; bears_on QUESTION-551] (also: dependence-and-domination)
+- CLAIM-1377, Proposed (demonstrated, thesis, ADR-085), 1 rest on it: What freed effort builds leaves the withdrawal cost unchanged [rests_on CLAIM-602; bears_on QUESTION-551] (also: dependence-and-domination)
 - CLAIM-1379, Proposed (interpretive, thesis), 1 rest on it: Sycophantic praise is informational and so sustains the engagement [grounds THEORY-049; bears_on QUESTION-548] (also: flourishing-and-meaning)
-- CLAIM-606, Proposed (interpretive, thesis), 0 rest on it: Three ways a localized structure persists [grounds THEORY-1548, THEORY-1500, THEORY-1506, THEORY-1502, THEORY-1507, THEORY-1509, THEORY-1501; bears_on QUESTION-398, QUESTION-399; complements CLAIM-604, CLAIM-600, CLAIM-597] (also: distributed-agency)
+- CLAIM-606, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Three ways a localized structure persists [grounds THEORY-1548, THEORY-1500, THEORY-1506, THEORY-1502, THEORY-1507, THEORY-1509, THEORY-1501; bears_on QUESTION-398, QUESTION-399; complements CLAIM-604, CLAIM-600, CLAIM-597] (also: distributed-agency)
 - CLAIM-669, Proposed (interpretive, thesis), 0 rest on it: Exploitation through successful inclusion [complements CLAIM-670] (also: dependence-and-domination)
 - CLAIM-693, Proposed (demonstrated, thesis), 0 rest on it: Detecting outside maintenance scales with mimicry [grounds CASE-268, CASE-265] (also: distributed-agency)
 - CLAIM-721, Proposed (interpretive, thesis), 0 rest on it: Competence restrictions confirm themselves [complements CLAIM-602, CLAIM-673, CLAIM-675] (also: dependence-and-domination, rightful-power)
-- CLAIM-865, Proposed (demonstrated, thesis), 0 rest on it: Withdrawal cost is fragility times worth [grounds CASE-308; bears_on QUESTION-398; complements CLAIM-600, CLAIM-602, CLAIM-604]
+- CLAIM-865, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Withdrawal cost is fragility times worth [grounds CASE-308; bears_on QUESTION-398; complements CLAIM-600, CLAIM-602, CLAIM-604]
 - CLAIM-950, Proposed (demonstrated, thesis), 0 rest on it: The competence-restriction loop is demonstrable [rests_on CLAIM-605; grounds CASE-364; corroborates CLAIM-721] (also: dependence-and-domination, rightful-power)
-- CLAIM-951, Proposed (demonstrated, thesis), 0 rest on it: A partial loop can need more outside supply [grounds CASE-365; bears_on QUESTION-399] (also: distributed-agency)
-- CLAIM-952, Proposed (demonstrated, thesis), 0 rest on it: Repair alone never frees a nucleus from supply [grounds CASE-365; bears_on QUESTION-399; corroborates CLAIM-597] (also: distributed-agency)
-- CLAIM-953, Proposed (demonstrated, thesis), 0 rest on it: Withdrawal point is a joint-state threshold [grounds CASE-365; bears_on QUESTION-399; corroborates CLAIM-604] (also: distributed-agency)
-- CLAIM-956, Proposed (interpretive, thesis), 0 rest on it: Closing-nucleus loop is organizational closure [grounds CASE-365; bears_on QUESTION-399] (also: distributed-agency)
-- CLAIM-957, Proposed (demonstrated, thesis), 0 rest on it: Teaching gain alone decides succession [grounds CASE-365; bears_on QUESTION-399] (also: distributed-agency, pragmatic-transport)
-- CLAIM-958, Proposed (interpretive, counter), 0 rest on it: Closing-nucleus loop is autocatalysis [grounds CASE-365; bears_on QUESTION-399; objects_to CLAIM-956] (also: distributed-agency)
+- CLAIM-951, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: A partial loop can need more outside supply [grounds CASE-365; bears_on QUESTION-399] (also: distributed-agency)
+- CLAIM-952, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Repair alone never frees a nucleus from supply [grounds CASE-365; bears_on QUESTION-399; corroborates CLAIM-597] (also: distributed-agency)
+- CLAIM-953, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Withdrawal point is a joint-state threshold [grounds CASE-365; bears_on QUESTION-399; corroborates CLAIM-604] (also: distributed-agency)
+- CLAIM-956, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Closing-nucleus loop is organizational closure [grounds CASE-365; bears_on QUESTION-399] (also: distributed-agency)
+- CLAIM-957, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Teaching gain alone decides succession [grounds CASE-365; bears_on QUESTION-399] (also: distributed-agency, pragmatic-transport)
+- CLAIM-958, Proposed (interpretive, counter, ADR-085), 0 rest on it: Closing-nucleus loop is autocatalysis [grounds CASE-365; bears_on QUESTION-399; objects_to CLAIM-956] (also: distributed-agency)
 - CLAIM-1195, Proposed (demonstrated, thesis), 0 rest on it: Holding a nucleus costs decay times level [rests_on CLAIM-605] (also: learning-and-inquiry, readiness)
 - CLAIM-1237, Proposed (demonstrated, thesis), 0 rest on it: Supply doing one's work lowers one's terms [rests_on CLAIM-605; complements CLAIM-670] (also: dependence-and-domination)
 - CLAIM-1352, Proposed (interpretive, thesis), 0 rest on it: Competence and valuation can sustain an interest [grounds CASE-430; complements CLAIM-600] (also: will-organization, flourishing-and-meaning)
-- CLAIM-1364, Proposed (interpretive, thesis), 0 rest on it: The record answers the Luddite objection only through reciprocity and control of terms [rests_on CLAIM-603; answers QUESTION-551] (also: dependence-and-domination)
-- CLAIM-1454, Proposed (demonstrated, counter), 0 rest on it: Linear coupling leaves support no role in interest [rests_on CLAIM-1310; grounds CASE-430; objects_to CLAIM-1352] (also: will-organization)
-- CLAIM-1456, Proposed (interpretive, thesis), 0 rest on it: Retained-skill models cannot weigh net empowerment [bears_on QUESTION-551; complements CLAIM-675, CLAIM-603] (also: dependence-and-domination)
+- CLAIM-1364, Proposed (interpretive, thesis, ADR-085), 0 rest on it: The record answers the Luddite objection only through reciprocity and control of terms [rests_on CLAIM-603; answers QUESTION-551] (also: dependence-and-domination)
+- CLAIM-1454, Proposed (demonstrated, counter, ADR-085), 0 rest on it: Linear coupling leaves support no role in interest [rests_on CLAIM-1310; grounds CASE-430; objects_to CLAIM-1352] (also: will-organization)
+- CLAIM-1456, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Retained-skill models cannot weigh net empowerment [bears_on QUESTION-551; complements CLAIM-675, CLAIM-603] (also: dependence-and-domination)
 - CLAIM-1476, Proposed (interpretive, thesis), 0 rest on it: Curation can substitute for its receivers' appraisal or develop it [complements CLAIM-600] (also: organizational-affect, dependence-and-domination)
 - CLAIM-1507, Proposed (interpretive, thesis), 0 rest on it: Feed dynamics can supply the memetic forcing, and virality does not measure nucleation [rests_on CLAIM-1310, CLAIM-1275] (also: distributed-agency)
 - CLAIM-1584, Proposed (interpretive, thesis), 0 rest on it: Unsearched claims of novelty or mission counterfeit the need for competence [rests_on CLAIM-1401] (also: gamed-evaluators)
@@ -248,13 +259,13 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 - QUESTION-398, Open, 0 rest on it: Under what conditions does a partial organization become independent of the intervention that originally established it?
 - QUESTION-399, Open, 0 rest on it: Under what conditions does a productive partial organization become a self-maintaining nucleus, one whose continued operation contributes to regenerating the very constraints that make its productive influence possible? (also: distributed-agency)
-- QUESTION-401, Open, 0 rest on it: Does a one-off productive-asset transfer to poor households in another setting or population show a non-concave asset transition with an unstable threshold, households placed above it accumulating assets and moving into self-employment while those below lose assets, surviving controls for baseline ability; and does a design that randomizes transfer size, and so which side of the threshold a household lands on, find the same? [bears_on QUESTION-398]
+- QUESTION-401, Open (ADR-085), 0 rest on it: Does a one-off productive-asset transfer to poor households in another setting or population show a non-concave asset transition with an unstable threshold, households placed above it accumulating assets and moving into self-employment while those below lose assets, surviving controls for baseline ability; and does a design that randomizes transfer size, and so which side of the threshold a household lands on, find the same? [bears_on QUESTION-398]
 - QUESTION-406, Open, 0 rest on it: Does an independent or better-powered estimate of manufacturing agglomeration on comparable US county data also find no density range with a higher elasticity, and was the Tennessee Valley Authority region's 1960–2000 manufacturing gain caused by the TVA?
 - QUESTION-408, Open, 0 rest on it: Is the positive interaction of R&D intensity with distance to the productivity frontier on productivity growth replicated in an independent industry or firm panel, or under an external instrument for R&D, with absorption still near or above half of R&D's return at about half the frontier's productivity?
 - QUESTION-409, Open, 0 rest on it: Does an independent pre-registered replication, by a team other than the authors, of Shah, Mullainathan and Shafir's Angry Blueberries or a Family Feud borrowing experiment find that poor-budget players borrow a larger share of their budget than rich-budget players and score lower with interest-bearing borrowing than without, while rich-budget players do not, and that poor-budget players spend longer aiming each shot?
 - QUESTION-411, Open, 0 rest on it: Does an independent replicated comparison of applied nucleation, plantation and natural regeneration, 15 years or more after maintenance ended, show both planted treatments raising later-successional seedling and sapling recruitment and lowering among-site compositional variability relative to natural regeneration, while the tree layer in every treatment stays dominated by a few pioneers and the planted cohort, whose own seedlings seldom reach the sapling layer?
 - QUESTION-412, Open, 0 rest on it: Does a re-analysis of the Social Sciences Replication Project's data for Study 1 of Shah, Mullainathan and Shafir (2012), or a further independent replication of that study, also find no poor-versus-rich difference in the original direction on the Dots-Mixed task?
-- QUESTION-413, Open, 0 rest on it: Do the graduation-programme results of Banerjee and colleagues' six-country trials and of Banerjee, Duflo and Sharma's West Bengal follow-up hold elsewhere: does a further randomized evaluation of a time-limited asset-and-support programme for ultra-poor households, at another site, find effects on consumption and income still significant a year or more after all support ended, with no fall in working time, and does a long-term follow-up there find effects significant at least seven years after the transfer, not shrinking after the third year, carried mainly by wage employment or migration rather than by the transferred activity? [bears_on QUESTION-398]
+- QUESTION-413, Open (ADR-085), 0 rest on it: Do the graduation-programme results of Banerjee and colleagues' six-country trials and of Banerjee, Duflo and Sharma's West Bengal follow-up hold elsewhere: does a further randomized evaluation of a time-limited asset-and-support programme for ultra-poor households, at another site, find effects on consumption and income still significant a year or more after all support ended, with no fall in working time, and does a long-term follow-up there find effects significant at least seven years after the transfer, not shrinking after the third year, carried mainly by wage employment or migration rather than by the transferred activity? [bears_on QUESTION-398]
 - QUESTION-414, Open, 0 rest on it: Does a systematic review or meta-analysis of experimental and quasi-experimental evaluations in low- and middle-income countries find, for transfers without an employment focus, pooled effects on prime-age adults' employment and hours near zero, with confidence intervals that exclude a reduction of more than a few percent; reduced work among pension-age recipients; and positive effects on work or earnings for transfers tied to job search or business start-up?
 - QUESTION-415, Open, 0 rest on it: Does an independent study of large, exogenous, unconditional windfalls in US administrative data, from lotteries or another as-good-as-random source, find over a multi-year horizon a marginal propensity to earn out of unearned income of roughly −0.5, the windfall largely smoothed rather than spent at once, a per-dollar earnings response rising with pre-win income and falling with prize size, and no increase in self-employment with profits above about $15,000?
 - QUESTION-416, Open, 0 rest on it: Does an independent long-run evaluation of greenfield serviced plots against later upgrading of squatter areas find the contrast Michaels and colleagues found in Tanzania: better housing and better-kept roads and water mains in the greenfield areas, and no gain in the upgraded ones?
@@ -266,11 +277,11 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-424, Open, 0 rest on it: Does a replication of Knack's cross-country estimates, with better-justified instruments and reported first stages, or with country panels and fixed effects, again find that higher aid goes with smaller gains in governance, more so for technical assistance, not depending on initial governance and less so where aid is variable?
 - QUESTION-425, Open, 0 rest on it: Does an independent study of randomly assigned lottery prizes or other unconditional wealth shocks, on the Swedish registers or on another country's administrative data, find a reduction in the recipient's labour earnings of the same order (about 1% of the windfall a year), appearing in the year of the shock and lasting at least five years, coming mostly through hours, and smaller for the spouse than for the recipient?
 - QUESTION-426, Open, 0 rest on it: Does a replication or long-run follow-up of Moving to Opportunity, or of another randomized housing-mobility programme, again find adult earnings gains for children who moved young, declining with age at move, and no earnings gain for the adults moved?
-- QUESTION-427, Open, 0 rest on it: Do post-delisting census data for the Kirtland's Warbler show breeding-male numbers tracking the area of plantation habitat supplied, holding at a lower level when that area is reduced and not returning to the earlier level without the area being restored, with winter conditions accounted for? [bears_on QUESTION-398]
+- QUESTION-427, Open (ADR-085), 0 rest on it: Do post-delisting census data for the Kirtland's Warbler show breeding-male numbers tracking the area of plantation habitat supplied, holding at a lower level when that area is reduced and not returning to the earlier level without the area being restored, with winter conditions accounted for? [bears_on QUESTION-398]
 - QUESTION-429, Open, 0 rest on it: Does an independent re-analysis of Banerjee, Hanna, Kreindler and Olken's harmonized micro-data, or a further pooled analysis of randomized evaluations of government cash transfer programmes, find no systematic effect of the transfers on whether adults work or on their weekly hours, with moderate reductions excluded for men?
 - QUESTION-430, Open, 0 rest on it: Does an independent study using randomly sized windfalls, in another lottery, state or period, find that large winners' lower rate of bankruptcy in the first two years or so after winning is offset by a higher rate later, leaving no detectable difference over about five years, and that large winners who file have net assets and unsecured debt like small winners who file?
 - QUESTION-431, Open, 0 rest on it: Does an independent pooled analysis or large cohort of adult corticosteroid users, tested at least 24 hours after the last dose, reproduce the route ordering, the rise of adrenal suppression with dose and duration and a persisting fraction of about 15–25% weeks to months after stopping, and does a comparative trial show any withdrawal scheme effective or safe?
-- QUESTION-432, Open, 0 rest on it: Do aid-funded projects whose beneficiaries stated the demand, contributed their own resources, received the benefits and shared the decision to continue keep their benefits after donor support ends more often than projects funded and controlled by the donor, and does a recipient's own spending on maintaining donor-funded assets fall as its expectation of donor repair rises? [refines QUESTION-398]
+- QUESTION-432, Open (ADR-085), 0 rest on it: Do aid-funded projects whose beneficiaries stated the demand, contributed their own resources, received the benefits and shared the decision to continue keep their benefits after donor support ends more often than projects funded and controlled by the donor, and does a recipient's own spending on maintaining donor-funded assets fall as its expectation of donor repair rises? [refines QUESTION-398]
 - QUESTION-436, Open, 0 rest on it: Does an independent threshold-regression test of unique against multiple equilibria, on the Japanese bombing data or another large temporary shock to cities, find a preferred multiple-equilibria model whose intercepts satisfy the ordering that larger negative shocks lead to lower equilibria?
 - QUESTION-462, Open, 0 rest on it: Can arrangements make gains in people's capabilities self-reinforcing, so that security, credible refusal, wider participation and more accountable institutions each raise the next and the dependency ratchet runs the other way, and if so past what threshold and on what continuing supply? (also: flourishing-and-meaning)
 - QUESTION-490, Open, 0 rest on it: Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts? (also: distributed-agency)
@@ -283,15 +294,15 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 ### CASE
 
-- CASE-365, Proposed, 6 rest on it: Nuclei that make their own teachers [bears_on QUESTION-399; illustrates CLAIM-597, CLAIM-604] (also: distributed-agency)
+- CASE-365, Proposed (ADR-085), 6 rest on it: Nuclei that make their own teachers [bears_on QUESTION-399; illustrates CLAIM-597, CLAIM-604] (also: distributed-agency)
 - CASE-430, Proposed, 3 rest on it: Coupled competence and valuation model of interest (also: will-organization, flourishing-and-meaning)
 - CASE-225, Proposed, 1 rest on it: Forced Stuart–Landau oscillator (also: realizability, distributed-agency)
-- CASE-265, Proposed, 1 rest on it: Mutual-maintenance construction [bears_on QUESTION-398, QUESTION-399; illustrates CLAIM-597, CLAIM-604] (also: distributed-agency)
+- CASE-265, Proposed (ADR-085), 1 rest on it: Mutual-maintenance construction [bears_on QUESTION-398, QUESTION-399; illustrates CLAIM-597, CLAIM-604] (also: distributed-agency)
 - CASE-268, Proposed, 1 rest on it: Outside maintainers for mutual maintenance (also: distributed-agency)
-- CASE-308, Proposed, 1 rest on it: Scaffold withdrawn from a small assembly model [bears_on QUESTION-398] (also: realizability)
+- CASE-308, Proposed (ADR-085), 1 rest on it: Scaffold withdrawn from a small assembly model [bears_on QUESTION-398] (also: realizability)
 - CASE-364, Proposed, 1 rest on it: The competence-restriction loop [illustrates CLAIM-721, CLAIM-605] (also: dependence-and-domination, rightful-power)
-- CASE-262, Proposed, 0 rest on it: Assisted learning: doing versus scaffolding [bears_on QUESTION-398]
-- CASE-269, Proposed, 0 rest on it: Field testbed: kink, vortices and mediator [bears_on QUESTION-398, QUESTION-399; draws_on THEORY-1507, THEORY-1869] (also: distributed-agency, realizability, formal-apparatus)
+- CASE-262, Proposed (ADR-085), 0 rest on it: Assisted learning: doing versus scaffolding [bears_on QUESTION-398]
+- CASE-269, Proposed (ADR-085), 0 rest on it: Field testbed: kink, vortices and mediator [bears_on QUESTION-398, QUESTION-399; draws_on THEORY-1507, THEORY-1869] (also: distributed-agency, realizability, formal-apparatus)
 
 ### ARG
 

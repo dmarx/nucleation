@@ -1,7 +1,7 @@
 ---
 status: Active
 title: "A generated line view is the map of a line, an executive summary is written from it with a black-sheep section, and a line no longer needs a synthesis"
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-12-02'
@@ -26,6 +26,16 @@ history:
     lines are many-valued; and adding a missing line comes before
     dropping one. The choice of a black-sheep section stands; only its
     criterion was wrong.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the owner's word of 2026-12-02, ADR-085 is derived in the view. A
+    member's lines implied by ADR-085 (the first line of each entry it
+    answers, objects to or bears on, and of each question it refines) are
+    shown, and are never black-sheep drops. Proposals are checked
+    mechanically by scratch/formal/check_proposals.py, which also finds
+    members that the proposals together would leave with no line. The
+    rule is ADR-085's; this version only says the view applies it.
 tags:
 - record
 - mechanism

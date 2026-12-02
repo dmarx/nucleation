@@ -150,17 +150,28 @@ THEORY, LIT and NOTE entries a member names, or that bear on a member question, 
 - LIT-3222 (Deferred): Introduction ← CLAIM-1288
 - LIT-3234 (Deferred): Service Level Objectives ← CLAIM-1256
 
+## Lines implied by ADR-085
+
+ADR-085: an entry carries the first line of each entry it answers, objects to or bears on, and of each question it refines. A line so implied is never a black-sheep drop.
+
+- Entries the rule puts on this line that do not carry it: 3: CLAIM-1002, CLAIM-1038, CLAIM-1073
+- Members missing a line the rule implies: 6:
+  - CLAIM-757 lacks realizability
+  - CLAIM-758 lacks realizability
+  - CLAIM-1198 lacks distributed-agency
+  - CLAIM-1526 lacks learning-and-inquiry
+  - CLAIM-1561 lacks will-organization
+  - QUESTION-527 lacks distributed-agency
+
 ## Possible black sheep
 
-Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside.
+Signals for reading, not verdicts. Relations are counted both ways; links to the line's readings count as inside. Members ADR-085 keeps on the line are not listed.
 
 - CLAIM-1561: 1 relation(s) inside the line, 11 outside; also on self-correction, distributed-agency: Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore
-- CLAIM-1221: 1 relation(s) inside the line, 6 outside; also on dependence-and-domination: Unused fallbacks change the terms offered
 - CLAIM-1542: 1 relation(s) inside the line, 5 outside; also on scholarly-publishing: Displaced quality assurance crowds out the higher-order curation the same reviewers were to do
 - TERM-105: 1 relation(s) inside the line, 5 outside; also on realizability: resource constraint
 - TERM-108: 1 relation(s) inside the line, 5 outside: proxy objective
 - LEAD-291: 1 relation(s) inside the line, 5 outside; also on record-as-apparatus, self-correction: Run the Luria study under rising automation: periodically make the inherited ontology or evaluation criteria inadequate, and measure whether the human–AI collective still recognizes the inadequacy, authorizes, implements and stays ready for the next revision
-- CLAIM-1031: 1 relation(s) inside the line, 4 outside; also on learning-and-inquiry: Possibility as a query–target game
 - CLAIM-1450: 1 relation(s) inside the line, 4 outside; also on learning-and-inquiry: Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others
 - CASE-424: 1 relation(s) inside the line, 4 outside; also on dependence-and-domination: The Chubby planned outage
 - LEAD-256: 0 relation(s) inside the line, 4 outside; also on distributed-agency, dependence-and-domination: Put the exchange's testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships
@@ -192,58 +203,58 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 ### CLAIM
 
 - CLAIM-571, Active (demonstrated, thesis), 75 rest on it: Reaching a target can cost more than holding it [grounds CASE-233] (also: realizability, formal-apparatus)
-- CLAIM-602, Active (demonstrated, thesis), 27 rest on it: Supplied work erodes learned capacity [bears_on QUESTION-386; complements CLAIM-558] (also: transient-support)
+- CLAIM-602, Active (demonstrated, thesis, ADR-085), 27 rest on it: Supplied work erodes learned capacity [bears_on QUESTION-386; complements CLAIM-558] (also: transient-support)
 - CLAIM-567, Active (demonstrated, thesis), 26 rest on it: Feasible, reachable and reliable are three [rests_on CLAIM-571; complements CLAIM-568] (also: realizability, formal-apparatus)
-- CLAIM-569, Active (demonstrated, thesis), 16 rest on it: Cheap to keep is not cheap to acquire [rests_on CLAIM-571; uses TERM-105; bears_on QUESTION-395, QUESTION-386] (also: realizability)
+- CLAIM-569, Active (demonstrated, thesis, ADR-085), 16 rest on it: Cheap to keep is not cheap to acquire [rests_on CLAIM-571; uses TERM-105; bears_on QUESTION-395, QUESTION-386] (also: realizability)
 - CLAIM-1114, Active (demonstrated, thesis), 10 rest on it: Response time is a property of the route (also: distributed-agency)
-- CLAIM-1157, Active (demonstrated, thesis), 9 rest on it: Bounded asking and answering need not compete [rests_on CLAIM-1114; answers QUESTION-520] (also: learning-and-inquiry)
-- CLAIM-1042, Active (demonstrated, thesis), 6 rest on it: Duplicate perspectives add no coverage [bears_on QUESTION-395] (also: realizability, formal-apparatus)
-- CLAIM-577, Active (demonstrated, thesis), 4 rest on it: Last-peak budgeting shrinks what is reachable [rests_on CLAIM-571; uses TERM-106; bears_on QUESTION-386] (also: formal-apparatus, realizability, governing-possibility)
+- CLAIM-1157, Active (demonstrated, thesis, ADR-085), 9 rest on it: Bounded asking and answering need not compete [rests_on CLAIM-1114; answers QUESTION-520] (also: learning-and-inquiry)
+- CLAIM-1042, Active (demonstrated, thesis, ADR-085), 6 rest on it: Duplicate perspectives add no coverage [bears_on QUESTION-395] (also: realizability, formal-apparatus)
+- CLAIM-577, Active (demonstrated, thesis, ADR-085), 4 rest on it: Last-peak budgeting shrinks what is reachable [rests_on CLAIM-571; uses TERM-106; bears_on QUESTION-386] (also: formal-apparatus, realizability, governing-possibility)
 - CLAIM-679, Active (demonstrated, thesis), 4 rest on it: Cutting slack to need freezes the configuration [rests_on CLAIM-571; uses TERM-106; complements CLAIM-579, CLAIM-587]
 - CLAIM-1575, Active (demonstrated, thesis), 4 rest on it: A capability's utility is coverage under its own future [rests_on CLAIM-1042; bears_on QUESTION-558] (also: learning-and-inquiry, formal-apparatus)
 - CLAIM-568, Active (interpretive, thesis), 2 rest on it: Four ways a transition can fail [rests_on CLAIM-571; bears_on QUESTION-392, QUESTION-404; complements CLAIM-567] (also: realizability)
 - CLAIM-556, Active (interpretive, thesis), 1 rest on it: Compatibility precedes, regeneration follows [rests_on CLAIM-568; bears_on QUESTION-392] (also: realizability)
-- CLAIM-558, Active (interpretive, thesis), 1 rest on it: Rare capabilities are kept by practice [grounds THEORY-1424, THEORY-1404; bears_on QUESTION-395, QUESTION-433; complements CLAIM-602]
-- CLAIM-561, Active (demonstrated, thesis), 1 rest on it: Mobilize early though cancellation is likely [grounds CASE-213; uses TERM-109; bears_on QUESTION-394, QUESTION-395; complements CLAIM-572; undercuts ARG-053] (also: formal-apparatus)
+- CLAIM-558, Active (interpretive, thesis, ADR-085), 1 rest on it: Rare capabilities are kept by practice [grounds THEORY-1424, THEORY-1404; bears_on QUESTION-395, QUESTION-433; complements CLAIM-602]
+- CLAIM-561, Active (demonstrated, thesis, ADR-085), 1 rest on it: Mobilize early though cancellation is likely [grounds CASE-213; uses TERM-109; bears_on QUESTION-394, QUESTION-395; complements CLAIM-572; undercuts ARG-053] (also: formal-apparatus)
 - CLAIM-580, Active (demonstrated, thesis), 1 rest on it: Transition threshold is stable under error [rests_on CLAIM-571; complements CLAIM-585] (also: formal-apparatus)
-- CLAIM-587, Active (demonstrated, thesis), 1 rest on it: Utilization need not track response capability [uses TERM-115; bears_on QUESTION-395, QUESTION-386]
-- CLAIM-921, Active (demonstrated, thesis), 1 rest on it: Use-following budgets can lose a capability [grounds CASE-343; bears_on QUESTION-386; complements CLAIM-577, CLAIM-878, CLAIM-602] (also: formal-apparatus)
-- CLAIM-1008, Active (demonstrated, thesis), 1 rest on it: Optimal inquiry depth depends on deadline [rests_on CLAIM-1157; bears_on QUESTION-520] (also: learning-and-inquiry)
-- CLAIM-1025, Active (demonstrated, thesis), 1 rest on it: Joint frontier lies between two bounds [rests_on CLAIM-1114, CLAIM-1157; bears_on QUESTION-520] (also: learning-and-inquiry, formal-apparatus)
-- CLAIM-1099, Active (demonstrated, counter), 1 rest on it: Redesign lowers the reserve, rarely replaces it [rests_on CLAIM-577, CLAIM-679, CLAIM-571; objects_to CLAIM-1093] (also: realizability)
+- CLAIM-587, Active (demonstrated, thesis, ADR-085), 1 rest on it: Utilization need not track response capability [uses TERM-115; bears_on QUESTION-395, QUESTION-386]
+- CLAIM-921, Active (demonstrated, thesis, ADR-085), 1 rest on it: Use-following budgets can lose a capability [grounds CASE-343; bears_on QUESTION-386; complements CLAIM-577, CLAIM-878, CLAIM-602] (also: formal-apparatus)
+- CLAIM-1008, Active (demonstrated, thesis, ADR-085), 1 rest on it: Optimal inquiry depth depends on deadline [rests_on CLAIM-1157; bears_on QUESTION-520] (also: learning-and-inquiry)
+- CLAIM-1025, Active (demonstrated, thesis, ADR-085), 1 rest on it: Joint frontier lies between two bounds [rests_on CLAIM-1114, CLAIM-1157; bears_on QUESTION-520] (also: learning-and-inquiry, formal-apparatus)
+- CLAIM-1099, Active (demonstrated, counter, ADR-085), 1 rest on it: Redesign lowers the reserve, rarely replaces it [rests_on CLAIM-577, CLAIM-679, CLAIM-571; objects_to CLAIM-1093] (also: realizability)
 - CLAIM-1246, Active (demonstrated, thesis), 1 rest on it: Irreversibility gives waiting an option value (also: realizability)
 - CLAIM-1580, Active (interpretive, thesis), 1 rest on it: Intelligence is a model of how inquiry moves its questions [rests_on CLAIM-1575; bears_on QUESTION-558] (also: learning-and-inquiry)
-- CLAIM-559, Active (demonstrated, thesis), 0 rest on it: Activate-then-cancel can both be optimal [rests_on CLAIM-561; uses TERM-109; bears_on QUESTION-394] (also: formal-apparatus)
+- CLAIM-559, Active (demonstrated, thesis, ADR-085), 0 rest on it: Activate-then-cancel can both be optimal [rests_on CLAIM-561; uses TERM-109; bears_on QUESTION-394] (also: formal-apparatus)
 - CLAIM-572, Active (demonstrated, thesis), 0 rest on it: Shared budgets give disconnected splits [complements CLAIM-561] (also: realizability, formal-apparatus)
 - CLAIM-579, Active (interpretive, thesis), 0 rest on it: Slack counts only where it can be applied [grounds THEORY-1418; uses TERM-106]
 - CLAIM-585, Active (demonstrated, thesis), 0 rest on it: Sufficient budgets form a nonconvex up-set [rests_on CLAIM-571; complements CLAIM-580] (also: formal-apparatus)
 - CLAIM-598, Active (demonstrated, thesis), 0 rest on it: More resource can raise or lower assembly odds [bears_on QUESTION-400] (also: realizability, formal-apparatus)
-- CLAIM-632, Active (demonstrated, thesis), 0 rest on it: Capacity records bound reserve readiness [rests_on CLAIM-587, CLAIM-558; uses TERM-115; answers QUESTION-498; bears_on QUESTION-395] (also: formal-apparatus)
-- CLAIM-878, Active (demonstrated, thesis), 0 rest on it: Peak budgets favour provisional dispatch [rests_on CLAIM-577; grounds CASE-315; uses TERM-109; bears_on QUESTION-386, QUESTION-394; complements CLAIM-561] (also: formal-apparatus)
-- CLAIM-1093, Active (interpretive, thesis), 0 rest on it: Reserve and redesign are complementary [rests_on CLAIM-577, CLAIM-571; bears_on QUESTION-395] (also: realizability)
+- CLAIM-632, Active (demonstrated, thesis, ADR-085), 0 rest on it: Capacity records bound reserve readiness [rests_on CLAIM-587, CLAIM-558; uses TERM-115; answers QUESTION-498; bears_on QUESTION-395] (also: formal-apparatus)
+- CLAIM-878, Active (demonstrated, thesis, ADR-085), 0 rest on it: Peak budgets favour provisional dispatch [rests_on CLAIM-577; grounds CASE-315; uses TERM-109; bears_on QUESTION-386, QUESTION-394; complements CLAIM-561] (also: formal-apparatus)
+- CLAIM-1093, Active (interpretive, thesis, ADR-085), 0 rest on it: Reserve and redesign are complementary [rests_on CLAIM-577, CLAIM-571; bears_on QUESTION-395] (also: realizability)
 - CLAIM-1180, Active (demonstrated, thesis), 0 rest on it: Shrunk reserve loses transitions in (θ′, θ] [rests_on CLAIM-571, CLAIM-577, CLAIM-1099] (also: realizability)
-- CLAIM-1203, Active (demonstrated, thesis), 0 rest on it: A longer deadline can favour shallower inquiry [rests_on CLAIM-1008; bears_on QUESTION-520] (also: learning-and-inquiry, formal-apparatus)
+- CLAIM-1203, Active (demonstrated, thesis, ADR-085), 0 rest on it: A longer deadline can favour shallower inquiry [rests_on CLAIM-1008; bears_on QUESTION-520] (also: learning-and-inquiry, formal-apparatus)
 - CLAIM-1360, Proposed (interpretive, thesis), 19 rest on it: Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget [rests_on CLAIM-571, CLAIM-567] (also: learning-and-inquiry)
 - CLAIM-1450, Proposed (interpretive, thesis), 16 rest on it: Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others [rests_on CLAIM-1360] (also: learning-and-inquiry)
 - CLAIM-758, Proposed (interpretive, thesis), 8 rest on it: Overconsolidation, a generalization of overfitting [rests_on CLAIM-569; bears_on QUESTION-495] (also: learned-structure)
-- CLAIM-1004, Proposed (interpretive, thesis), 6 rest on it: Persisted perspectives as nucleation sites [bears_on QUESTION-520] (also: learning-and-inquiry, distributed-agency)
+- CLAIM-1004, Proposed (interpretive, thesis, ADR-085), 6 rest on it: Persisted perspectives as nucleation sites [bears_on QUESTION-520] (also: learning-and-inquiry, distributed-agency)
 - CLAIM-1087, Proposed (demonstrated, thesis), 5 rest on it: Co-adapting standard converges to no target (also: formal-apparatus)
 - CLAIM-1148, Proposed (interpretive, thesis), 5 rest on it: Maintained nuclei shorten time to response [rests_on CLAIM-1004] (also: learning-and-inquiry, distributed-agency)
 - CLAIM-1404, Proposed (interpretive, thesis), 4 rest on it: Cognitive load theory prices peaks and resource-rational analysis prices totals; bounded inquiry needs both [rests_on CLAIM-1360, CLAIM-571, CLAIM-1157; grounds THEORY-359, THEORY-330, THEORY-343] (also: learning-and-inquiry)
 - CLAIM-1053, Proposed (interpretive, thesis), 3 rest on it: Equilibrium may be a stabilized query–answer pair [rests_on CLAIM-1087]
 - CLAIM-1256, Proposed (interpretive, thesis), 3 rest on it: Over-reliable providers lower resilience [grounds CASE-424, LIT-3234] (also: dependence-and-domination)
-- CLAIM-1012, Proposed (interpretive, thesis), 2 rest on it: Hardest queries are not good governance [uses TERM-115; bears_on QUESTION-524] (also: learning-and-inquiry)
+- CLAIM-1012, Proposed (interpretive, thesis, ADR-085), 2 rest on it: Hardest queries are not good governance [uses TERM-115; bears_on QUESTION-524] (also: learning-and-inquiry)
 - CLAIM-1253, Proposed (interpretive, thesis), 2 rest on it: Preserving structure does not preserve capacities (also: rightful-power, organizational-normativity)
-- CLAIM-700, Proposed (interpretive, thesis), 1 rest on it: Compensation read as adequacy locks in shortfall [rests_on CLAIM-679; uses TERM-106, TERM-110; bears_on QUESTION-386; complements CLAIM-577] (also: organizational-normativity)
+- CLAIM-700, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Compensation read as adequacy locks in shortfall [rests_on CLAIM-679; uses TERM-106, TERM-110; bears_on QUESTION-386; complements CLAIM-577] (also: organizational-normativity)
 - CLAIM-1003, Proposed (interpretive, thesis), 1 rest on it: Losing the ability to ask is harder to detect [uses TERM-115] (also: learning-and-inquiry)
-- CLAIM-1031, Proposed (interpretive, thesis), 1 rest on it: Possibility as a query–target game [bears_on QUESTION-524] (also: learning-and-inquiry)
+- CLAIM-1031, Proposed (interpretive, thesis, ADR-085), 1 rest on it: Possibility as a query–target game [bears_on QUESTION-524] (also: learning-and-inquiry)
 - CLAIM-1054, Proposed (interpretive, thesis), 1 rest on it: Routine queries can set a capability trap [uses TERM-164; complements CLAIM-1003]
 - CLAIM-1526, Proposed (demonstrated, thesis), 1 rest on it: The toy model of mutual production–consumption decay has no trap: its long-run capacity is set by independent maintenance alone (also: formal-apparatus)
 - CLAIM-1534, Proposed (demonstrated, thesis), 1 rest on it: Under a fixed review budget, more submissions let through more inadequate work, by volume, quality and congestion together (also: scholarly-publishing)
-- CLAIM-584, Proposed (interpretive, disclaimed), 0 rest on it: Unused specialized capability is wasteful [bears_on QUESTION-395, QUESTION-386]
+- CLAIM-584, Proposed (interpretive, disclaimed, ADR-085), 0 rest on it: Unused specialized capability is wasteful [bears_on QUESTION-395, QUESTION-386]
 - CLAIM-757, Proposed (interpretive, thesis), 0 rest on it: Relief's deadline turns on how capacity is lost [rests_on CLAIM-758; bears_on QUESTION-495] (also: learned-structure)
 - CLAIM-922, Proposed (demonstrated, thesis), 0 rest on it: Staging creates reachability only if disconnected [rests_on CLAIM-571; grounds CASE-345; uses TERM-115; bears_on QUESTION-392; complements CLAIM-568] (also: realizability)
-- CLAIM-1032, Proposed (demonstrated, thesis), 0 rest on it: Interrogation is a game only with shared state [rests_on CLAIM-1012; bears_on QUESTION-524] (also: formal-apparatus)
+- CLAIM-1032, Proposed (demonstrated, thesis, ADR-085), 0 rest on it: Interrogation is a game only with shared state [rests_on CLAIM-1012; bears_on QUESTION-524] (also: formal-apparatus)
 - CLAIM-1050, Proposed (demonstrated, thesis), 0 rest on it: Weak anchoring shows compliance before adequacy [rests_on CLAIM-1087] (also: formal-apparatus)
 - CLAIM-1060, Proposed (interpretive, thesis), 0 rest on it: Governance allocates resources across time (also: realizability)
 - CLAIM-1137, Proposed (demonstrated, thesis), 0 rest on it: Adaptation speed times passed noise is constant [uses TERM-115] (also: realizability)
@@ -251,8 +262,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CLAIM-1188, Proposed (interpretive, thesis), 0 rest on it: Governance as co-developing inquiry and response [rests_on CLAIM-1003, CLAIM-1053] (also: learning-and-inquiry)
 - CLAIM-1195, Proposed (demonstrated, thesis), 0 rest on it: Holding a nucleus costs decay times level [rests_on CLAIM-1148] (also: learning-and-inquiry, transient-support)
 - CLAIM-1198, Proposed (interpretive, thesis), 0 rest on it: Conserve capabilities, not current performers [rests_on CLAIM-556] (also: dependence-and-domination)
-- CLAIM-1221, Proposed (interpretive, thesis), 0 rest on it: Unused fallbacks change the terms offered [bears_on QUESTION-395] (also: dependence-and-domination)
-- CLAIM-1259, Proposed (interpretive, thesis), 0 rest on it: Rarer capabilities are lost sooner [rests_on CLAIM-921; grounds CASE-343; bears_on QUESTION-386] (also: formal-apparatus)
+- CLAIM-1221, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Unused fallbacks change the terms offered [bears_on QUESTION-395] (also: dependence-and-domination)
+- CLAIM-1259, Proposed (interpretive, thesis, ADR-085), 0 rest on it: Rarer capabilities are lost sooner [rests_on CLAIM-921; grounds CASE-343; bears_on QUESTION-386] (also: formal-apparatus)
 - CLAIM-1288, Proposed (interpretive, thesis), 0 rest on it: Reactive work can consume transformative capacity [grounds LIT-3222, LIT-3202; complements CLAIM-700, CLAIM-571, CLAIM-921] (also: dependence-and-domination)
 - CLAIM-1355, Proposed (interpretive, thesis), 0 rest on it: Governance can improve and still fall behind what it governs (also: governing-possibility)
 - CLAIM-1378, Proposed (interpretive, thesis), 0 rest on it: A collective can want a transition and lack the readiness for it (also: distributed-agency, dependence-and-domination)
@@ -288,7 +299,7 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - QUESTION-528, Open, 0 rest on it: What object secures readiness again after each retuning, a family of demand specifications closed under the move from D to each alternative with readiness for the family required again from there, or a viability kernel defined recursively over sequences of changes, and do the two coincide? (also: realizability)
 - QUESTION-543, Open, 0 rest on it: Is work deferred to a later time a movement of work of its own, beside moving it earlier, into upkeep or to other parties, and does it differ from a transfer in that a deferred cost can grow before it is paid? (also: realizability)
 - QUESTION-558, Open, 0 rest on it: Is intelligence the capability to infer the momentum of an inquiry (also: learning-and-inquiry)
-- QUESTION-498, Answered, 0 rest on it: Do records kept of each capacity a response needs identify a reserve's readiness for a contingency or only bound it, and which verdicts that rise with readiness can they settle? [refines QUESTION-395]
+- QUESTION-498, Answered (ADR-085), 0 rest on it: Do records kept of each capacity a response needs identify a reserve's readiness for a contingency or only bound it, and which verdicts that rise with readiness can they settle? [refines QUESTION-395]
 - QUESTION-520, Answered, 0 rest on it: Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown? (also: learning-and-inquiry)
 
 ### TERM
@@ -310,14 +321,14 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 
 - CASE-233, Active, 77 rest on it: A transition with a capacity barrier (also: realizability, governing-possibility)
 - CASE-213, Active, 3 rest on it: Provisional dispatch and cancellation [illustrates CLAIM-559]
-- CASE-343, Active, 2 rest on it: Maintenance-funding loop with decoupling [bears_on QUESTION-386; illustrates CLAIM-921] (also: formal-apparatus)
+- CASE-343, Active (ADR-085), 2 rest on it: Maintenance-funding loop with decoupling [bears_on QUESTION-386; illustrates CLAIM-921] (also: formal-apparatus)
 - CASE-206, Active, 1 rest on it: A degree-4 vertex under a footprint budget [illustrates CLAIM-571, CLAIM-567, CLAIM-572] (also: realizability)
-- CASE-315, Active, 1 rest on it: Readiness simulator: spend-matching, carry-over [bears_on QUESTION-394, QUESTION-386; illustrates CLAIM-577] (also: formal-apparatus, realizability, governing-possibility)
-- CASE-397, Active, 0 rest on it: Unnamed demand in the matched-performance model [bears_on QUESTION-523; illustrates CLAIM-1180] (also: distributed-agency, organizational-normativity)
-- CASE-412, Active, 0 rest on it: Regulation model under six budget regimes [bears_on QUESTION-395; illustrates CLAIM-577, CLAIM-1099, CLAIM-878, CLAIM-1180] (also: formal-apparatus, realizability, governing-possibility)
+- CASE-315, Active (ADR-085), 1 rest on it: Readiness simulator: spend-matching, carry-over [bears_on QUESTION-394, QUESTION-386; illustrates CLAIM-577] (also: formal-apparatus, realizability, governing-possibility)
+- CASE-397, Active (ADR-085), 0 rest on it: Unnamed demand in the matched-performance model [bears_on QUESTION-523; illustrates CLAIM-1180] (also: distributed-agency, organizational-normativity)
+- CASE-412, Active (ADR-085), 0 rest on it: Regulation model under six budget regimes [bears_on QUESTION-395; illustrates CLAIM-577, CLAIM-1099, CLAIM-878, CLAIM-1180] (also: formal-apparatus, realizability, governing-possibility)
 - CASE-424, Proposed, 5 rest on it: The Chubby planned outage (also: dependence-and-domination)
 - CASE-210, Proposed, 1 rest on it: Two departments, one deadline extrication
-- CASE-314, Proposed, 1 rest on it: Refitting Tatel and Ackerman's data by task [bears_on QUESTION-433; draws_on THEORY-1424]
+- CASE-314, Proposed (ADR-085), 1 rest on it: Refitting Tatel and Ackerman's data by task [bears_on QUESTION-433; draws_on THEORY-1424]
 - CASE-345, Proposed, 1 rest on it: Staging experiment: home and staging spaces [bears_on QUESTION-392] (also: realizability)
 - CASE-432, Proposed, 1 rest on it: The collapse of the northern cod fishery (also: dependence-and-domination)
 - CASE-198, Proposed, 0 rest on it: An architecture-mediated transition [illustrates CLAIM-571] (also: realizability)
@@ -328,8 +339,8 @@ By scheme; in force first, most relied on first. Each gives the standing, the wa
 - CASE-209, Proposed, 0 rest on it: A repertoire broader than simultaneous capacity [illustrates CLAIM-567]
 - CASE-211, Proposed, 0 rest on it: Time for peak capacity
 - CASE-215, Proposed, 0 rest on it: Supply placement in a branching assembly model [illustrates CLAIM-598] (also: realizability)
-- CASE-237, Proposed, 0 rest on it: Complementary capacities that decorrelate [bears_on QUESTION-395; illustrates CLAIM-632, CLAIM-587] (also: formal-apparatus)
-- CASE-386, Proposed, 0 rest on it: The employee's idea and the ten-day window [bears_on QUESTION-520; illustrates CLAIM-1008] (also: dependence-and-domination)
+- CASE-237, Proposed (ADR-085), 0 rest on it: Complementary capacities that decorrelate [bears_on QUESTION-395; illustrates CLAIM-632, CLAIM-587] (also: formal-apparatus)
+- CASE-386, Proposed (ADR-085), 0 rest on it: The employee's idea and the ten-day window [bears_on QUESTION-520; illustrates CLAIM-1008] (also: dependence-and-domination)
 - CASE-426, Proposed, 0 rest on it: Google SRE's cap on operational work [illustrates CLAIM-1288] (also: dependence-and-domination)
 
 ### ARG
