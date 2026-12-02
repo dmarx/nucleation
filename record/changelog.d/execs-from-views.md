@@ -1,6 +1,6 @@
 ### Added
 
-- **Executive summaries for twenty lines** (ADR-tmprvith, ADR-156). The
+- **Executive summaries for twenty lines** ([ADR-tmprvith](record/decisions.d/ADR-tmprvith.md), [ADR-156](record/decisions.d/ADR-156.md)). The
   record had four. Each was written from its line's generated view, with
   every member gone through and no synthesis opened, then refreshed
   against the current view. Each ends with a "Membership" section: what
