@@ -235,3 +235,44 @@ confer unrestricted governing authority, just as financial ownership does
 not automatically exhaust the grounds of legitimate standing.**" Bearing:
 an application of the claim to corporate governance, used in
 [CLAIM-1252](CLAIM-1252.md). The claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A73 §5 C6
+
+<!-- inactive-ok-file: ARG-210 TERM-124 — Rejected or Proposed; the argument on the claim's timing clause and the reading of domination, cited in the note of 2026-12-02 -->
+
+A73 §5 C6 of the exchange "Branch · Branch · Propose Executive Summaries"
+(ChatGPT, 2026-11-30 to 2026-12-01), "Residual control becomes
+constitutionally significant", cites this claim and carries it to
+intelligent assistance. "When an unforeseen circumstance occurs, residual
+control determines who can decide what happens." Among the questions it
+lists: "Who decides whether an earlier permission covers a new
+operation?", "Who determines whether an exception establishes a
+precedent?" and "Who determines whether the memory schema should be
+transformed?" It names Grossman and Hart and Hart and Moore as "a direct
+intellectual precedent", and adds: "The connection also explains why the
+provider's ownership of a memory apparatus can become normatively
+significant even when its ordinary assistance is excellent."
+
+Bearing: an application, in A's voice, of the claim to the governance of a
+memory schema. It meets the owner's CLAIM-tmpyignp: if no memory schema is
+right for every user and the right one should evolve with the user's
+needs, then deciding when and how to transform the schema is not a rare
+uncovered contingency but a recurring one, and whoever holds residual
+control over it holds it in ordinary use. That is the reading on which the
+allocation matters most.
+
+What it leaves open, in the assistant's voice: A assumes that the bearer of
+residual control over the schema is the provider ("the provider's
+ownership"), and neither A nor the record says who holds it or should. The
+readings of Grossman and Hart and of Hart (ARG-210) would add that the
+control acts ex ante, through the user's anticipation of who will decide,
+and not only when a schema change is called for, which bears on this
+claim's third clause as the note of 2026-11-22 sets out. Whether the
+control is domination turns, as the claim says, on whether it is
+answerable to the user under a declared standard (TERM-124).
+
+No change to the claim. A claim that residual control over a user's memory
+schema belongs, in part, with the user would be a new entry, and filing it
+waits on the owner. The wording of this note is the assistant's (Claude,
+in this session), reporting A's (ChatGPT's) text; adopting what it reports
+is the owner's call.
