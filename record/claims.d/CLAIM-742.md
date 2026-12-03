@@ -10,7 +10,7 @@ statement: >-
   of what it does, the claims of those it harms, or the need for correction,
   because the grounds of correction are not exhausted by the grounds of
   blame
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-17'
@@ -29,6 +29,13 @@ history:
   note: >-
     A dated note added: the SRE chapter on postmortem culture
     (LIT-2784) read, corroborates. No change of status or title.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,6 +57,7 @@ line:
 - organizational-normativity
 - distributed-agency
 - authenticity
+- rightful-power
 bears_on:
 - QUESTION-068
 - QUESTION-470

@@ -6,11 +6,19 @@ formerly:
 title: Test whether, among organizations or models with matched relaxation spectra,
   failures to meet demands that need slow modes moved track how controllable those
   modes are rather than how slow
-version: 1
+version: 2
 stage: idea
 method:
 - formal
 - empirical
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - control-theory
@@ -18,6 +26,7 @@ date: '2026-11-23'
 line:
 - will-organization
 - realizability
+- governing-possibility
 advances:
 - CLAIM-1066
 summary: 'A gap of the manuscript governance-of-possibility, §5.2 (GB6): [CLAIM-1066](../claims.d/CLAIM-1066.md)''s

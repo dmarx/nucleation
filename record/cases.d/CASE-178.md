@@ -101,7 +101,7 @@ rates below.
 
 | level | added | per day | days with one | first half / second half |
 |---|---|---|---|---|
-| document | 5030 | 158 | 32 | 2271 / 2759 |
+| document | 5030 | 157 | 32 | 2271 / 2759 |
 | vocabulary term | 106 | 3.3 | 18 | 82 / 24 |
 | scheme member (field or relation) | 79 | 2.5 | 8 | 67 / 12 |
 | vocabulary | 8 | 0.25 | 3 | 6 / 2 |
@@ -260,3 +260,7 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Tudorache, Nyulas, Noy and Musen** ([THEORY-1768](../theory.d/THEORY-1768.md)): WebProtégé records schema changes but not decisions about them; the contrast is exactly [CLAIM-419](../claims.d/CLAIM-419.md)'s "amendable by decision".
 
 The case is unchanged.
+
+## Note of 2026-12-02: the document rate corrected
+
+The rate of documents was given as 158 a day. 5,030 over the 32 days is 157.19, so it is 157. An audit of ChatGPT's manuscript sketch for organizational-origins-of-misalignment (`audit/A67-A83.md` in that manuscript's directory) found it; recomputed with python3 -I. The other rows recompute as given. The correction is the assistant's (Claude, in this session), at the owner's word of 2026-12-02 to repair what the audits found.

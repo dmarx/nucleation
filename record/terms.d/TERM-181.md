@@ -90,3 +90,27 @@ normative criterion."
   nothing, and a lever used without authority is a different wrong (a
   usurpation, not an overreach). The tuple lists them apart; the term
   needs both present for a jurisdiction to exist.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A58 §7.2.2 and A85 §2.2
+
+This note qualifies the term, in A's voice with the assistant's reading.
+A58 §7.2.2 (ChatGPT, 2026-11-30 to 2026-12-01) splits this term's domain
+into four: validated domain, authorized jurisdiction, legitimate jurisdiction
+and effective reach. It then says that "optimization jurisdiction" means the
+authorized one: "We use optimization jurisdiction principally to concern the
+domain of decisions over which a criterion is made authoritative."
+[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) binds the four, with [TERM-tmpiq223](TERM-tmpiq223.md), [TERM-tmpno7px](TERM-tmpno7px.md) and
+[TERM-tmpranqq](TERM-tmpranqq.md) as the other sides.
+
+This addresses two of the limits above:
+- **"A and L are not independent."** A sets the authorized domain and L the
+  effective reach. A lever used without authority is reach beyond the grant.
+- **"Adequate normative criterion" needs a standard.** Legitimate
+  jurisdiction names the domain that standard would fix. It still does not
+  supply the standard ([QUESTION-485](../questions.d/QUESTION-485.md)).
+
+A85 §2.2 makes a three-way cut: productive competence, effective
+jurisdiction and legitimate jurisdiction. Its "effective jurisdiction" is
+effective reach. The proposed change is to restate this term's definition
+as the authorized domain, "the decisions over which J has been granted
+authority", and to drop "through A and L". That change waits on the owner.

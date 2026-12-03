@@ -27,6 +27,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - distributed-agency
+- gamed-evaluators
 answers:
 - QUESTION-549
 rests_on:

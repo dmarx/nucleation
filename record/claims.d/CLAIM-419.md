@@ -334,3 +334,21 @@ agnotology" ([CLAIM-1453](CLAIM-1453.md); the term is [CLAIM-1252](CLAIM-1252.md
 <!-- inactive-ok-file: CLAIM-1451 ARG-268 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A25 §3 cites this claim correctly: the record "originally could not adequately distinguish corroboration from inferential dependence. A relation fixer consequently introduced a dependency that nobody had asserted", and [ADR-044](../decisions.d/ADR-044.md) added `corroborates`. A reads the amendment as more than descriptive accuracy: "The organization developed a new distinction in how changes to evidence ought to become consequential to future inquiry." [CLAIM-1451](CLAIM-1451.md) states that as a claim about the grammar, and [ARG-268](../arguments.d/ARG-268.md) finds that this claim's instance shows a distinction made expressible, which is what this claim is about, while [ADR-069](../decisions.d/ADR-069.md) shows an expressible distinction made to produce findings, which this claim does not cover. The two are kinds of amendment this claim's census (note of 2026-11-20) does not separate: a revision that widens what can be written, and one that changes what the checks do with what could already be written. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A32 §10
+
+A32 §10 rereads this claim's practice as the individuation of a recurring
+obstruction: "An amendment to Luria's grammar can therefore be understood as
+the operationalization of a distinction acquired through the individuation
+of a recurring organizational obstruction." Its example is [CASE-131](../cases.d/CASE-131.md)'s: "The
+solution was not to instruct each subsequent agent to reason more carefully
+around the representational problem. It was to modify the slower apparatus
+governing their activity." That is consistent with this claim's "repeatedly",
+and it adds a reading this claim does not make: that a misfit becomes a
+grammar defect once a relation generating such misfits is identified, by
+[CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s criterion. One qualification. [CASE-131](../cases.d/CASE-131.md) is one misfiling
+whose generating relation (a relation with a mechanically written converse)
+was identified at once, so it shows that what is individuated is the
+relation, not that recurrence was needed. That fits [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s point
+that duration is not necessary. The reading is A's (ChatGPT, at A32); the
+note is the assistant's (Claude, in this session). No status change.

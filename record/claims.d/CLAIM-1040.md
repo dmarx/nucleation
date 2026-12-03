@@ -12,7 +12,7 @@ statement: >-
   so governing the distinction between demand and disturbance is a
   higher-order task, and the capacity to recognize a demand as demand-worthy
   is a slow capability that must stay open to correction
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -28,6 +28,14 @@ history:
     Joins the work governance-of-possibility (ADR-144), the owner's
     manuscript from the exchange "Explain First Contact RL": A48 §4.1
     states it: the filter classifies its own inputs. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries governing-possibility as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An organization whose classification of signal against noise
@@ -45,6 +53,7 @@ date: '2026-11-23'
 line:
 - realizability
 - distributed-agency
+- governing-possibility
 complements:
 - CLAIM-361
 - CLAIM-403

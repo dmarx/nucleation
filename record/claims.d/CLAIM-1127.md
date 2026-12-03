@@ -12,7 +12,7 @@ statement: >-
   tightens the bound, the property depends on nothing they cannot see, and
   the training-signal limit holds only where the property outruns the probes
   or their coverage
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -25,6 +25,14 @@ defeated_if: >-
   are this claim's instance. It is not defeated by a case where a
   training probe fails to certify with no such bound, such as CASE-041:
   that is the case it leaves to CLAIM-266.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries gamed-evaluators as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - model-comparison
 - mathematics
@@ -35,6 +43,7 @@ line:
 - formal-apparatus
 - records-of-inquiry
 - distributed-agency
+- gamed-evaluators
 objects_to:
 - CLAIM-266
 rests_on:

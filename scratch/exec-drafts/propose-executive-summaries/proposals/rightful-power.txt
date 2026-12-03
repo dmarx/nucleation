@@ -1,0 +1,17 @@
+drop: CLAIM-1357 CLAIM-1359 | composition of alignment; power accruing by selection
+drop: CLAIM-1340 | how a belief gains authority, not whether rightful
+keep: CLAIM-1457 TERM-180 CLAIM-703 CLAIM-1257 CLAIM-1250 CLAIM-1254 CLAIM-1274 CLAIM-1253 CLAIM-1255 CLAIM-1220 CLAIM-1294 CLAIM-1295 CLAIM-1315 CLAIM-1301 CLAIM-1313 CLAIM-1266 ARG-258 ARG-259 ARG-260 TERM-178 LEAD-238 LEAD-253 LEAD-267 LEAD-280 CLAIM-732 CLAIM-725 CLAIM-747 CLAIM-1336 CLAIM-1371 CLAIM-1231 CLAIM-1211
+add gamed-evaluators: CLAIM-1457 CLAIM-703 | shortcut-learning and persuasion thread entries
+add rightful-power: TERM-129 CLAIM-748 CLAIM-740 CLAIM-745 CASE-287 CLAIM-742 CLAIM-704 CLAIM-705 | gaps: in the line's story, lack the line
+link: CLAIM-1457 complements CLAIM-1400
+link: CLAIM-1295 complements CLAIM-727
+link: CLAIM-1255 bears_on QUESTION-481
+link: CLAIM-1241 bears_on QUESTION-482
+link: CLAIM-1254 complements CLAIM-1250
+link: CLAIM-1274 complements CLAIM-1250
+link: LEAD-267 advances TERM-178
+link: CLAIM-1336 complements CLAIM-741
+link: CLAIM-1371 complements CLAIM-727
+link: CLAIM-1231 complements CLAIM-727
+link: CLAIM-1211 complements CLAIM-1343
+newline: constitutional part (alternative, owner's): CLAIM-1250 CLAIM-1254 CLAIM-1274 CLAIM-1253 CLAIM-1255 CLAIM-1220 CLAIM-1294 CLAIM-1295 CLAIM-1315 CLAIM-1301 CLAIM-1313 CLAIM-1266 ARG-258 ARG-259 ARG-260 TERM-178 LEAD-238 LEAD-253 LEAD-267 LEAD-280 | the recheck keeps it here, linked

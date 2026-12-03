@@ -15,6 +15,7 @@ source:
 - LIT-2572
 corroborates:
 - CLAIM-352
+- CLAIM-681
 tags:
 - society-and-governance
 - well-being
@@ -45,3 +46,7 @@ The reading in [NOTE-1925](../notes.d/NOTE-1925.md), key results 1–7. It corro
 ## What it does not say
 
 Nothing on how capabilities change over time or under support; the capability set is evaluated at a time.
+
+## Note of 2026-12-02: corroborates [CLAIM-681](../claims.d/CLAIM-681.md)
+
+[CLAIM-681](../claims.d/CLAIM-681.md) says a person can hold formal rights and adequate income while lacking the time to exercise their capacities, and cites this reading for conversion factors: the same commodities yield different living conditions under different bodily, climatic and social circumstances, so resources do not measure what a person can do. That is independent evidence for the claim's contrast between resources and freedom, and this reading now carries `corroborates` to it ([ADR-058](../decisions.d/ADR-058.md)). That time is one more such factor is A's step, not Sen's, and the claim rests on [CLAIM-352](../claims.d/CLAIM-352.md), not on this reading. Added at the provenance repair of 2026-12-02. No status changes.

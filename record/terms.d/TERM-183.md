@@ -17,6 +17,7 @@ tags:
 date: '2026-11-27'
 line:
 - organizational-normativity
+- gamed-evaluators
 summary: >-
   Named for Goodhart's law, in Strathern's later wording "when a measure
   becomes a target, it ceases to be a good measure"; Goodhart's own 1975

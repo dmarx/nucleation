@@ -14,7 +14,7 @@ statement: >-
   indistinguishability, so a condensation that preserves every present
   consequence, as logical forgetting does, is unsafe whenever two records
   agree now and a declared correction separates them
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -26,6 +26,14 @@ defeated_if: >-
   maps on records (that what a correction does depends on more than the
   record it is applied to) would leave the derivation standing and its
   application unmade.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-300, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - logic
 - mathematics
@@ -37,6 +45,8 @@ line:
 bears_on:
 - QUESTION-105
 - QUESTION-552
+complements:
+- CLAIM-300
 summary: >-
   The assistant's fill for a gap in A29 §§10–11 of the exchange "Alignment
   consequences brainstorm" (ChatGPT, 2026-11-26). A shows by example that

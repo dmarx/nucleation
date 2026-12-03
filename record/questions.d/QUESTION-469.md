@@ -4,19 +4,27 @@ status: Open
 formerly:
 - QUESTION-tmpxe81d
 title: 'When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern''s identity then depend on the carrier''s?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
   note: >-
     Note of 2026-11-18 added: Holm and Stechmann (2004), read, on a
     filament whose motion is set by its Hamiltonian. No status change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries transient-support as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - individuation
 - complex-systems
 date: '2026-11-15'
 line:
 - distributed-agency
+- transient-support
 summary: >-
   The assistant's question, offered at the end of the filing of 2026-11-15
   and filed at the owner's request. In every model the filing read, the

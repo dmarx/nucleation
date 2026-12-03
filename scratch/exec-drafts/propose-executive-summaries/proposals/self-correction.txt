@@ -1,0 +1,7 @@
+keep: CASE-431 ARG-062 LEAD-291 CLAIM-466 CLAIM-1371 TERM-206
+add gamed-evaluators: CASE-431 | a defeat device gaming a test
+add self-correction: QUESTION-041 QUESTION-278 | gaps: no question on the line (or file a root question)
+link: LEAD-291 advances CLAIM-523
+link: CLAIM-466 complements CLAIM-1544
+link: CLAIM-1371 complements CLAIM-1550
+link: TERM-206 complements CLAIM-1563

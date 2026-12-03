@@ -13,7 +13,7 @@ statement: >-
   fastest adaptation is optimal in general, and the per-frequency optimum
   S_d/(S_d + λS_n) passes variation where genuine demand outweighs noise and
   holds steady where noise outweighs it
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-23'
@@ -34,6 +34,14 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition without citing it, in scope 14. No other
     change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries governing-possibility as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: 'An error in the transfer functions or the optimum. As a reading
@@ -49,6 +57,7 @@ date: '2026-11-23'
 line:
 - realizability
 - will-organization
+- governing-possibility
 complements:
 - CLAIM-1104
 - CLAIM-1192
@@ -111,3 +120,32 @@ don't stir, you don't pass noise into the organization. [CLAIM-1040](CLAIM-1040.
 is the limit: not stirring is wu-wei only relative to a classification of
 noise. An institution that will not be stirred by objections to its
 categories has entrenched its filter. This is an analogy; no edge.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A69 §12.18.8
+
+A69 §12.18.7 of the exchange "Branch · Branch · Propose Executive
+Summaries" (ChatGPT, 2026-11-30 to 2026-12-01) relays this claim's gains
+correctly, ω²/(k² + ω²) for tracking error and k²/(k² + ω²) for noise, and
+§12.18.8 then states a limit: "Normative importance is not determined by
+frequency" "A rapidly arising event can carry an urgent justified
+requirement. A slowly persistent signal can remain irrelevant. A rare event
+can justify substantial readiness expenditure. The organization should not
+classify every fast variation as noise or every persistent variation as
+authoritative." And: "distinguish temporal filtering from the normative
+classification of the signals being filtered."
+
+The claim's statement does not say this, and its reading of identity
+stabilization invites the slide A69 warns against: what the filter passes
+is what persists, and what persists is not thereby what is owed. The body
+holds two pieces of it. A44's "Fourier spectra cannot fully characterize
+event-triggered obligations, irreversible harms, or response deadlines"
+covers the rare decisive event, which needs [TERM-115](../terms.d/TERM-115.md)'s readiness rather
+than a gain. [CLAIM-1040](CLAIM-1040.md), on who sets S_n, covers what counts as noise. A69
+joins them: a fast or rare demand's warrant is fixed by the norm, not by its
+spectrum, so the choice of k is answerable to a classification the filter
+cannot make. A proposed addition to "What it shows, and its limits", waiting
+on the owner: "Frequency does not fix normative importance. The filter
+separates signals by timescale; which of them carry justified requirements
+is settled elsewhere ([CLAIM-1040](CLAIM-1040.md)), and a rare or fast one may call for
+readiness the filter cannot give ([TERM-115](../terms.d/TERM-115.md))." The quotations are A's; the
+note is the assistant's (Claude, in this session).

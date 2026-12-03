@@ -315,3 +315,7 @@ to this one. A31 of the exchange "Explain Questions Answer Game" (same day)
 makes the family explicit, anxiety beside addiction, as "a productive
 generalization" of this claim; that is filed from the other exchange. The
 account of addiction it belongs to is [CLAIM-1566](CLAIM-1566.md).
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A9 §14
+
+A9 §14 proposes as new "Successful interventions can create epistemic dependence", which "Distinguishes intervention-generated dependence from dependence arising through expertise alone". The exchange's form of it, that a successful intervention can conceal the evidence of its own necessity, is filed as [CLAIM-tmp90cjn](CLAIM-tmp90cjn.md). Its core is held here. This claim's interventions "shift the evidence used to judge its necessity". The exchange's case is a small one: oxygen given by an EMT, retries disabled by an engineer. Its relevance is that the shift needs no regime that maintains itself and no interest in continuing. The concealment can be a by-product of success in one act handed on, and what is owed is the evidence, to a successor. That is the difference between [CLAIM-tmp90cjn](CLAIM-tmp90cjn.md) and this claim. A9 did not cite this claim. No status change. The wording of this note is the assistant's (Claude, in this session); adopting it is the owner's call.

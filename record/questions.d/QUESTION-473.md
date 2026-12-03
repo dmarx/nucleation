@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmppfb7b
 title: 'When an organization has substantially contributed to the conditions that produced an agent''s wrongdoing, what remains of its moral standing to blame that agent, as distinct from its authority to investigate, correct or sanction the wrongdoing?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -13,6 +13,13 @@ history:
     its QUESTION-487 (agents holding principals accountable for
     conditions) was compared with this question and judged distinct; a
     sentence on the difference added. No change of status or title.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-470, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - ethics
 - society-and-governance
@@ -20,6 +27,8 @@ tags:
 date: '2026-11-16'
 line:
 - organizational-normativity
+refines:
+- QUESTION-470
 summary: >-
   Raised by the third review of 2026-11-16 (ChatGPT's, forwarded by the
   owner), from the exchange's discussion of institutions that make

@@ -33,6 +33,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - pragmatic-transport
+- gamed-evaluators
 answers:
 - QUESTION-550
 rests_on:

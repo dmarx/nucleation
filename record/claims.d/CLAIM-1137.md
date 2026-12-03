@@ -10,12 +10,20 @@ statement: >-
   from white noise of intensity σ², kσ²/2, is σ² ln(1/δ)/2 whatever k is, so
   a deadline H for the step sets a floor σ² ln(1/δ)/(2H) on the noise the
   reference passes
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the derivation or the check; or a reference following
   this first-order rule whose product of step-response time and stationary noise
   variance depends on k.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility, governing-possibility as well, as proposed in
+    the black-sheep section of the readiness and realizability executive
+    summary, rechecked and checked against ADR-085. No other change.
 tags:
 - control-theory
 - mathematics
@@ -24,6 +32,7 @@ date: '2026-11-23'
 line:
 - realizability
 - readiness
+- governing-possibility
 rests_on:
 - CLAIM-1152
 complements:

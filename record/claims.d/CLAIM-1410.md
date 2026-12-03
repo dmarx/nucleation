@@ -29,6 +29,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - organizational-normativity
+- gamed-evaluators
 answers:
 - QUESTION-549
 rests_on:
@@ -86,3 +87,28 @@ is good:
 That every stable point is a degraded web. If the ranking reads effects of
 quality that cost as much to forge as to earn ([CLAIM-1397](CLAIM-1397.md)), the web it
 induces is a web of quality, and stability is success.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A79 §4.3–4.4
+
+This note qualifies the claim's first half, in the assistant's voice, on
+A79 (ChatGPT, 2026-11-30 to 2026-12-01). A79 §4.4 says that performative
+stability does not "generally establish perfect predictive accuracy, the
+disappearance of every Goodhart effect, or degradation of the environment",
+and presents this as a narrowing of the claim.
+
+Read in [TERM-183](../terms.d/TERM-183.md)'s sense, it is an objection, [CLAIM-tmpvz8qw](CLAIM-tmpvz8qw.md). In a
+construction the assistant ran, a Bayes-optimal ranking at its stable point
+is right about at most 69% of pages, and its signal keeps 0.22 of the one
+bit it carried before use. That meets this claim's own defeat condition, a
+stable ranking "not accurate on the distribution it induces". What
+retraining removes is the lag between a ranking and the web it faces. The
+claim's body calls that lag "accuracy decaying under its own deployment".
+
+A79 is right on the last point. The claim's application to search is an
+interpretation and not a theorem, and the claim does not say otherwise.
+
+The second half, the Campbell effect at stability and the gap to the
+performative optimum, is untouched. Proposed change, which waits on the
+owner: restate the first half as "removes the lag between the ranking and
+the web it faces", and leave the removal of the Goodhart effect to signals
+costly to forge ([CLAIM-1397](CLAIM-1397.md)). No status change.

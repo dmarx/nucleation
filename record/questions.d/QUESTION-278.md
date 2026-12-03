@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp6xeir
 title: 'When several institutions can together produce an outcome, what relations among them must hold for a challenge to it to produce authorized, timely and effective correction, without their forming one collective agent?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -13,12 +13,21 @@ history:
     third grade: CLAIM-427 is Superseded by ARG-025, which holds the
     grading. Reported by the synthesis review of 2026-11-11 (seventh
     round). No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries self-correction as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - social-ontology
 - self-governance
 date: '2026-10-27'
-line: distributed-agency
+line:
+- distributed-agency
+- self-correction
 refines:
 - QUESTION-041
 summary: >-

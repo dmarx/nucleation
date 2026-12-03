@@ -11,7 +11,7 @@ statement: >-
   yet demanded, so diversity of consequential capabilities, not the number
   of constituents, tracks richness, and it is a generally informative proxy
   rather than a quantity that always rises with richness
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,14 @@ defeated_if: >-
   count of constituents at tracking richness. Not defeated by redundancy
   that improves reliability: the claim allows that redundancy has value
   of its own.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries readiness as well, at ADR-085: it bears on QUESTION-395,
+    whose first line is readiness, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - ecology
 - complex-systems
@@ -32,6 +40,7 @@ date: '2026-11-23'
 line:
 - realizability
 - distributed-agency
+- readiness
 rests_on:
 - CLAIM-554
 - CLAIM-463

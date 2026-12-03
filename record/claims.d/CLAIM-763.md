@@ -11,7 +11,7 @@ statement: >-
   foundational leverage, discriminating power, tractability and
   generativity, with some attention kept for foundational questions that are
   not yet tractable
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,12 +20,21 @@ defeated_if: >-
   the owner's considered priority disagrees; or the objection that the
   procedure only restates what the record already does in its lines and
   "What would answer it?" sections.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learning-and-inquiry as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - epistemology
 - philosophy-of-science
 date: '2026-11-19'
 line:
 - records-of-inquiry
+- learning-and-inquiry
 answers:
 - QUESTION-496
 summary: >-

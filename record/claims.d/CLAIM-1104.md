@@ -12,7 +12,7 @@ statement: >-
   and on how fast it can be revised, and adaptive governance maintains a
   hierarchy of revisable constraints whose response times suit their
   demands, conserving selectively what enables later transformation
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-23'
@@ -27,6 +27,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 14 formal centre (ADR-147). No
     change of title or status.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An organization in which every identity-conserving constraint
@@ -44,6 +51,7 @@ date: '2026-11-22'
 line:
 - will-organization
 - realizability
+- governing-possibility
 rests_on:
 - CLAIM-478
 - CLAIM-758
@@ -114,3 +122,18 @@ constraint's adequacy is not indexed to the demands' timescales, and the
 claim's central clause has no work to do. What the claim adds is that
 demands differ in timescale, so that one constraint can be adequate to
 one and obstruct another. [CLAIM-1010](CLAIM-1010.md) shows this in a model.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A32 §7
+
+A32 §7 restates this claim without citing it: "The producer's acquired
+governance should not necessarily respond to every demand at the same
+rate", and "The governance problem is partly one of matching the response
+dynamics of constraints to the dynamics of the requirements they govern."
+It cites only [CLAIM-1152](CLAIM-1152.md)'s temporal filter, which is the model, not the
+thesis. A34 §9.3, the manuscript draft that followed, corrects this: "The
+general account of matching revisable constraints to the timescales of
+demands remains a proposed integration in CLAIM-1104", with [CLAIM-1152](CLAIM-1152.md) as
+"a concrete reason why such matching matters". That citation and its
+standing are right. The note is the
+assistant's (Claude, in this session), reporting A's (ChatGPT's) text. No
+status change.

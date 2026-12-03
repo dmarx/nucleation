@@ -14,7 +14,7 @@ statement: >-
   dispositions, residual exposure or continued authority, so telling a
   self-maintaining collective from these needs interventions on the
   relations among members, not withdrawal alone
-version: 2
+version: 4
 history:
 - version: 2
   date: '2026-11-29'
@@ -25,6 +25,21 @@ history:
     symmetric gain a+k held fixed, the coupled model and uncoupled members
     with a learned individual gain give identical trajectories, so
     withdrawal alone separates nothing. The claim is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-063, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    uses TERM-198, as proposed in the black-sheep sections of the line
+    summaries, rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -40,6 +55,7 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - transient-support
+- distributed-agency
 rests_on:
 - CLAIM-1310
 grounds:
@@ -47,6 +63,8 @@ grounds:
 bears_on:
 - QUESTION-063
 - QUESTION-053
+uses:
+- TERM-198
 summary: >-
   A22 §9 and A24 §12 of the exchange "Explain Questions Answer Game"
   (ChatGPT, 2026-11-28). A22 §9 builds the model and states the threshold
@@ -59,6 +77,7 @@ summary: >-
   drive. The threshold was checked by the assistant (Claude, in this
   session). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: TERM-198 — not in force; named in the line-hygiene history note as relation targets -->
 
 # CLAIM-1503: Shared affect can outlast a withdrawn hub past a coupling threshold, and persistence does not show a collective
 

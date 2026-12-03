@@ -10,7 +10,7 @@ statement: >-
   class of admissible correspondences between their observations, and a
   correspondence admitted only because it removes the disagreement decides
   nothing
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-10-13'
@@ -39,6 +39,14 @@ history:
     onto D2 does the work in both steps. The title and the defeat
     condition are unchanged; with the steps corrected the proof is
     complete, the claim rests on no other claim and no claim objects to it.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-197, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: A case in which two local descriptions are shown to obstruct
@@ -55,6 +63,8 @@ line:
 - formal-apparatus
 grounds:
 - CASE-039
+complements:
+- CLAIM-197
 summary: The general content of [CLAIM-143](CLAIM-143.md), filed alone under [ADR-040](../decisions.d/ADR-040.md) so that
   the order of tests does not rest on [CLAIM-011](CLAIM-011.md), [CLAIM-004](CLAIM-004.md) and [CLAIM-035](CLAIM-035.md),
   which are about translation. Disagreement between local descriptions sorts

@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpmx9ha
 title: "What, if anything, do the living owe people who will live in the far future, and does that obligation rest on the good of those people, on an impersonal good, or on what the living themselves value?"
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -19,12 +19,21 @@ history:
     preference and does not use it. The sentence now attributes it so.
     Flagged by the curation entry of the read-and-file pass of
     2026-11-11.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - future-generations
 - ethics
 - altruism
 date: '2026-10-29'
-line: distributed-agency
+line:
+- distributed-agency
+- flourishing-and-meaning
 summary: >-
   The owner's extension of 2026-10-29 of the legacy line
   ([QUESTION-301](QUESTION-301.md)) to obligations toward the future, "e.g.

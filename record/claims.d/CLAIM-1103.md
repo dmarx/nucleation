@@ -10,14 +10,24 @@ statement: >-
   the trauma, because the germline-exposed grandchildren's mothers were
   exposed only in utero, so their methylation difference is evidence for a
   route that does not pass through an exposed parent's experience
-version: 1
+version: 2
 role: counter
 warrant: interpretive
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries the new line inherited-trauma first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    distributed-agency, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - psychopathology-and-treatment
 - natural-sciences
 date: '2026-11-23'
 line:
+- inherited-trauma
 - distributed-agency
 objects_to:
 - CLAIM-1017

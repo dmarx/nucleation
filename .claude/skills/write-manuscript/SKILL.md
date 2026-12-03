@@ -1,6 +1,6 @@
 ---
 name: write-manuscript
-description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work in the `works` vocabulary and a motivating draft (an assistant's write-up, an owner's outline) to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-104 the membership rule.
+description: How a manuscript is manifested and fleshed out from the record as a view over its argument - from a work in the `works` vocabulary and a motivating draft (an assistant's write-up, an owner's outline) through an outline workshopped with the owner before drafting and revised from each draft, to a cited, fact-checked, reviewed working draft in scratch/manuscripts/, with its analysis executed, its gaps fed back to the record, its open items routed to the owner, and its refreshes as the record moves. Use it when the owner asks to draft, flesh out, refresh or revise a manuscript tied to the record's arguments, or to turn an exchange's write-up into one. ADR-143 holds the invariants; ADR-104 the membership rule.
 ---
 <!-- .claude/skills/write-manuscript/SKILL.md -->
 
@@ -83,6 +83,32 @@ is not the record's text.
 - **File what it adds**, in the voices of whoever put it forward, in the
   work's pull request, before drafting on it (read-and-file steps 9 and
   9a).
+
+## 2a. The outline (ADR-tmp5zynh)
+
+The manuscript is written from an outline, and the outline is workshopped
+with the owner before any prose is drafted.
+
+- **Seed it from the motivating draft** when there is one: its scope, its
+  order and its questions, as the audit (step 2) left them. With no
+  motivating draft, build it from the work's blurb and the line views of
+  the lines it draws on (ADR-tmprvith).
+- **It lives in `OUTLINE.md`** in the work's directory, with a version
+  number, the date, and a log of changes at the end. Each section says:
+  - what the section argues, in one or two sentences;
+  - its steps in the order they depend on each other, each with the entry
+    that holds it and that entry's standing and voice;
+  - what the section needs and the record lacks (a gap, a join, a model
+    to run), so that it is visible before drafting;
+  - where the owner's rulings bear on it.
+- **Workshop it before drafting.** Put it to the owner in its pull
+  request. Revise it on the owner's comments, and record each ruling in
+  the outline's log and the README. Drafting starts at the owner's go on
+  the outline. Digests (step 3) and analysis (step 4) can be scoped by it
+  and run alongside.
+- **The outline is the plan, not the text.** It may quote the motivating
+  draft only as the draft. Every step it names is checked against its
+  entry (ADR-143's second invariant).
 
 ## 3. Background digests
 
@@ -210,8 +236,9 @@ manuscript's census came from its review.
   falsifier before the results that grade it. Use a census, or another
   sampling frame, not hand-picked cases. Do not count a measure that holds
   by lint or policy as evidence.
-- **Use the motivating draft for scope and order, not text.** Rewrite from
-  the digests and the entries, and quote the draft only as the draft.
+- **Draft from the outline** as the owner last workshopped it (step 2a),
+  not from the motivating draft. Rewrite from the digests and the entries,
+  and quote the motivating draft only as the draft.
 - **State limits early**: how the argument was developed (with AI
   assistants, who also study the record that holds it), and what in the
   manuscript is a model rather than evidence.
@@ -363,6 +390,26 @@ is followed by a review of those entries' standing.
   pull request (ADR-115). When the batch closes, check ADR-110's triggers
   for a retrospective. The first manuscript took none, and RETRO-006 had
   to reconstruct it.
+
+## 8a. Revise the outline from the draft (ADR-tmp5zynh)
+
+Once a draft exists, what drafting showed goes back into the outline,
+and the outline guides each later change to the draft.
+
+- **After the review (step 7), and before revising**, write the outline's
+  next version from the draft:
+  - sections that did not carry their argument, or that carried a
+    different one;
+  - steps that turned out to need a join, a gap entry or a model;
+  - an order the draft found better;
+  - what the review and the contact search changed.
+
+  Log each change and the reason for it.
+- **Put that version to the owner**, as in step 2a. The revisions of
+  step 8 follow the outline as revised, not the review's list alone.
+- **Keep the two in step.** A change of structure is made in the outline
+  first and then in the draft. A refresh (step 9) begins by revising the
+  outline.
 
 ## 9. Refresh
 

@@ -168,3 +168,35 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 - **Orzechowski, Tawfiq and Kosciolek** ([THEORY-1807](../theory.d/THEORY-1807.md)): **supports the scoring design**. The paper shows a schema-derived checker missing exactly the class of error CASE-253 cares about (changes of meaning), and checks whose flags corrupt correct work when acted on, which argues for the case's hidden-assertion oracle with known ground truth and for counting regressions. It also supplies a design lesson the case can adopt: compare every checker with a trivial baseline and with a random flag at the same rate.
 
 The case is unchanged.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §8 and A20
+
+
+Two designs from the exchange (ChatGPT, 2026-11-30), both A's, both
+offered as refinements of this case rather than new leads.
+
+- **A18 §8, longitudinal arms.** Three conditions, "A fixed collection of
+  source documents with retrieval", a record with revisable contents and a
+  fixed schema, and one whose schema "can both be revised through
+  explicitly authorized procedures", over repeated rounds with domain
+  changes, total resources matched "including maintenance, review and
+  schema-revision costs", and a final task not in the corpus. Prediction:
+  the revisable arm's advantage "should be most visible following changes
+  that make the inherited representational apparatus inadequate", and "It
+  need not outperform the fixed conditions under stationary demands". A:
+  "Its novelty lies mainly in combining longitudinal inquiry, matched
+  lifetime costs and later acquisition tasks." The fixed-or-modifiable
+  arms and the misfit tasks are already this case's.
+- **A20, relation errors.** Plant relation errors ("A necessary premise
+  represented as corroboration", "Corroborating evidence represented as a
+  necessary premise", "A contested interpretation represented as the
+  premise of a result that requires only a shared weaker proposition", "An
+  application represented as part of the warrant of an independently
+  demonstrated formal result") and compare reviews over plain documents,
+  untyped links and a typed record. This case's seed, [CASE-131](CASE-131.md), is already
+  one such error. A names [CLAIM-1406](../claims.d/CLAIM-1406.md) and [CLAIM-1287](../claims.d/CLAIM-1287.md) as pilot clusters, and
+  a limit: the test "must distinguish the effect of representing relations
+  from the effect of the prior editorial work that established them".
+
+Neither has a sample, scoring rule or way of fixing the ground truth. The
+case is unchanged.

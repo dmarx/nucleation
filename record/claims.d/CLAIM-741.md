@@ -267,3 +267,53 @@ promotion: that is the owner's call. The wording is the assistant's
 ## Note of 2026-11-25: rerun of the constructions, and what still holds it back
 
 Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the recomputation pass of [LEAD-252](../leads.d/LEAD-252.md), at the owner's go-ahead of 2026-11-25 ("go ahead with the reruns"). The filer's check of [CASE-283](../cases.d/CASE-283.md) was not kept, so both separations were rebuilt from this entry and the case as `scratch/formal/patient_arrangements_check.py` (standard library), run with python3 -I. With π_A(c) = c, π_B(c) = 1 and the right of refusal Resp(1) = {treat, refrain}, Resp(0) = {refrain}: both give (1, 1) on the consenting history; A meets the test for both protected exercises and B fails it at c = 0; every one of the 16 verdict functions of the realized history (c, a) gives A and B the same verdict on the consenting occasion; and two histories to one endpoint, one through an authorization and one not, agree under every endpoint test and differ under a history test. A negative control, an evaluation of the policy's response to both choices, separates A and B. Everything reproduces. This is the second-session recheck the note of 2026-11-25 above asks for. What still holds it back: [ADR-057](../decisions.d/ADR-057.md)'s first criterion, its ground [CASE-283](../cases.d/CASE-283.md) being a Proposed construction; and the untested objection that note names (the outcome-only reading of rights of refusal), which is for the owner or a filed counter. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A56 §6.2.2, A54 §5.17.4 and §5.11.2
+
+<!-- inactive-ok-file: CLAIM-tmpu5ncy CLAIM-tmpw479y CLAIM-909 CLAIM-913 CLAIM-743 CLAIM-720 — Proposed or new; the entries filed from the exchange and the matched constructions, cited with their standing -->
+
+A54 §5.17.4 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the
+sketch's Section 5, restates this claim's second separation with c, a,
+π_A(c) = c and π_B(c) = 1 as its Proposition 5.10, accurately, and cites
+[CASE-283](../cases.d/CASE-283.md). Two further uses were filed with this note.
+
+**Domination.** A54 §5.11.2 transfers the separation from a right to
+domination: "The observed outcome does not establish whether A lacked the
+power to impose adverse terms or merely refrained from doing so." Filed
+as [CLAIM-tmpw479y](CLAIM-tmpw479y.md), which rests on this claim. It states as a claim what
+this entry's "What it does not say" says of rights, that histories "can
+refute respect but cannot certify it", and names what can.
+
+**The exact predictor.** A56 §6.2.2 says its Proposition 6.1 ("Even
+perfect prediction of another participant's decisions does not
+independently establish authority to enact those decisions on their
+behalf") "follows from the distinction between realized outcomes and
+policies respecting authority developed in Section 5". The audit of A56
+and A71 held that it does not, since an exact predictor gives a policy
+extensionally identical to the holder's, so this claim's test cannot
+separate them, and the outline asked for a note that this claim does not
+reach an exact predictor.
+
+The assistant checked it with `python3 -I` (the check is in
+[CLAIM-tmpu5ncy](CLAIM-tmpu5ncy.md)) and found the audit right only of a test restricted to
+the choices the holder would make. This claim's test, ∀ e ∈ E_r(s),
+ranges over every protected exercise, "choices that the holder never
+actually makes" among them. A56's second arrangement "executes the
+predicted decision without preserving B's authority to intervene": B's
+exercise is not an input, so at a circumstance where B would consent, a
+refusal is still met with treatment, and the arrangement fails the test
+as π_B does. On the exercises B would make it agrees with B's choosing
+everywhere. So this claim does reach the exact predictor, and A56 is
+right that Proposition 6.1 follows from it, given that B holds the right.
+
+What it does not reach is that proviso: whether B still holds the power
+once another predicts its exercise exactly ("That the rights it concerns
+exist, and which they are, is not part of it"). [CLAIM-tmpu5ncy](CLAIM-tmpu5ncy.md), filed
+with this note, holds that prediction does not transfer it, from
+[CLAIM-743](CLAIM-743.md), [CLAIM-720](CLAIM-720.md) and Hohfeld; whether an allocation of the power to
+such a predictor would be legitimate is [CLAIM-909](CLAIM-909.md)'s open matched
+construction, where [CLAIM-913](CLAIM-913.md)'s reading (a) says it would be. The
+correction to the audit and to the outline's "does not reach" is the
+assistant's and is reported to the lead for the manuscript. No change of
+status, statement or relations. The note is the assistant's (Claude, in
+this session).

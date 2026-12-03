@@ -4,12 +4,20 @@ status: Open
 formerly:
 - LEAD-tmpfq5cj
 title: 'Put the exchange''s testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships'
-version: 1
+version: 2
 stage: idea
 priority: medium
 method:
 - formal
 - operationalization
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the readiness executive summary, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - complex-systems
 - society-and-governance
@@ -19,6 +27,7 @@ line:
 - distributed-agency
 - dependence-and-domination
 - readiness
+- governing-possibility
 advances:
 - CLAIM-1156
 - CLAIM-1319

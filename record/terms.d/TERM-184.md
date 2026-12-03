@@ -18,6 +18,7 @@ tags:
 date: '2026-11-27'
 line:
 - learned-structure
+- gamed-evaluators
 draws_on:
 - THEORY-279
 summary: >-

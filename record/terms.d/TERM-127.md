@@ -54,6 +54,8 @@ summary: >-
   senses A relays from Miller, Young and corrective justice. The wording is
   A's; adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-708 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-714 CLAIM-717 CLAIM-733 CLAIM-742 TERM-126 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 <!-- inactive-ok-file: LIT-2246 — Deferred; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: THEORY-122 THEORY-147 THEORY-207 — Proposed; the record's nearest entries, cited with their standing -->
@@ -181,3 +183,7 @@ No status changes.
 ## Note of 2026-11-18: what holds it back
 
 Not adopted. The definition is not settled: filed on 2026-11-17, it has readings that question its list of senses and none answered, Miller's outcome responsibility with no slot among the five and Shoemaker's answerability as a kind the term does not list (note of 2026-11-17). And not every use says which sense it means: [CLAIM-708](../claims.d/CLAIM-708.md), [CLAIM-713](../claims.d/CLAIM-713.md) and [CLAIM-726](../claims.d/CLAIM-726.md) say only that "the senses of responsibility" are this term's, and [CLAIM-708](../claims.d/CLAIM-708.md)'s "answer for that wrong" could be culpability, remedial or constitutive. [CLAIM-742](../claims.d/CLAIM-742.md) and [CLAIM-751](../claims.d/CLAIM-751.md) name their senses.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A15 §I
+
+A naming collision. A15 §I (exchange l.4755-4800) coins "constitutive responsibility" as "a proposed unifying concept, not a claim that the terminology or principle is established": "Where an agent exercises a capability that transforms the conditions under which others must pursue legitimate purposes or discharge independently justified responsibilities, the agent may acquire obligations concerning the preservation and development of those others' capacities for agency within the resulting conditions." Its governing question: "What conditions of future agency have I produced through my actions?" This term already has a constitutive sense, A's from another exchange: "Who was responsible for establishing or maintaining the conditions that produced the outcome?" A15 does not cite it. The two differ in direction and object: this term's is backward-looking, toward an outcome, usually a wrong ([CLAIM-708](../claims.d/CLAIM-708.md): responsible for "creating the conditions that constrain and corrupt other people's conduct"); A15's is forward-looking, toward others' future agency, and covers beneficial conduct (the exchange's case is a justified intervention whose grounds the successor lacks: [CLAIM-tmpr75ah](../claims.d/CLAIM-tmpr75ah.md), [CLAIM-tmpxduwv](../claims.d/CLAIM-tmpxduwv.md)). The assistant (Claude, in this session) proposes, waiting on the owner, either a sixth, forward-looking sense here or a DISTINCTION between the two once A15's sense is filed as a term; until then the record should not file a second term of the same name. A15's integrating principle is not filed as a claim (its audit is in the filing's curation entry). No change to this term made. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

@@ -10,7 +10,7 @@ statement: >-
   always kept and records no violation while one occurs, and the adequate
   regime keeps itself only when the penalty on a recorded breach exceeds the
   convenience of breaching plus the cost of reporting
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-07'
@@ -25,6 +25,13 @@ history:
     The syntheses this pointed at returned to CLAIM at the decision that
     a SYNTHESIS is an account (ADR-084), so `illustrates` names
     CLAIM-624 for SYNTHESIS-002. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organizational-normativity as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 standing: fictional
 kind: construction
 tags:
@@ -34,6 +41,7 @@ tags:
 date: '2026-11-07'
 line:
 - distributed-agency
+- organizational-normativity
 variant_of:
 - CASE-110
 illustrates:

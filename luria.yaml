@@ -825,7 +825,18 @@ vocabularies:
         blurb: what happens when a bounded evaluator judges by cheap signals of what it values and something
           is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an
           agent acting on it from outside — and what restores the evaluator; the integrating argument of
-          the threads on false insight, sycophancy, shortcut learning, search and influence (ADR-155)
+          the threads on false insight, sycophancy, shortcut learning, search and influence, and the
+          super-line over them, whose entries carry this line beside their own (ADR-155, as amended)
+      inherited-trauma:
+        label: Inherited trauma
+        blurb: whether the effects of trauma reach descendants who did not live through it, and by which
+          route (germline epigenetic marks, the womb, parenting or culture), and what study designs could
+          tell the routes apart in humans (the decision adding this line)
+      hyperbolic-codes:
+        label: Hyperbolic codes
+        blurb: trees and hierarchies coded in hyperbolic space, in embeddings, in neural codes such as odour
+          space and hippocampal place cells, and in hyperbolic neural networks; what the geometry costs and
+          what evidence separates it from a flat code (the decision adding this line)
   works:
     label: Works
     blurb: A manuscript the record's claims are marshalled into. Membership says a claim is in the work;
@@ -2619,11 +2630,13 @@ schemes:
       A line of inquiry, or a part of one, told in the record's voice to a reader outside it (a new collaborator, someone
       the argument is made to, a manuscript's reader): what the line asks, where it has got to, its
       standing, what is open and what would move it next, in plain prose that presumes a reader
-      who has not read the line's entries. It summarizes one SYNTHESIS, the scope's account; a gap
-      that writing it finds is filled on the record, as an entry it cites, never in its prose
-      alone; the synthesis stays the record's working
-      map, and the executive summary is its reading for a person, and the nearest thing the record
-      has to a manuscript's abstract (the decision adding the EXEC scheme).
+      who has not read the line's entries. It is written from the line's generated view, the map
+      of the line, and the entries, with a "Black sheep" section proposing what to do with the
+      members that do not belong to the line's story; where an account (SYNTHESIS) exists it may
+      summarize it, and a line needs none. A gap that writing it finds is filled on the record, as
+      an entry it cites, never in its prose alone. It is the nearest thing the record has to a
+      manuscript's abstract (the decision adding the EXEC scheme; the decision making the line view
+      the map of a line).
     dir: record/summaries.d
     output: docs/summaries
     active: Current
@@ -2651,10 +2664,11 @@ schemes:
     references:
       summarizes:
         label: Summarizes
-        blurb: the one SYNTHESIS this summary is the reading of, a line's account or a part's; what
-          the summary needs and it lacks is filed as its own entry and cited
+        blurb: the SYNTHESIS this summary is the reading of, where the line or part has one; a summary
+          written from the line view alone names none (the decision making the line view the map of a
+          line)
         scheme: SYNTHESIS
-        required: true
+        required: false
         many: true
         converse: summarized_by
       bears_on:

@@ -90,3 +90,19 @@ make modular duality irrelevant to this half.
 ## Note of 2026-11-22: A39's case study 2 run
 
 [CASE-317](../cases.d/CASE-317.md) adds demands and a feasible-update oracle to [CASE-099](../cases.d/CASE-099.md), as [LEAD-081](../leads.d/LEAD-081.md) asks. It gives half of what this question counts as an answer: a model with demands g_i, a Euclidean update geometry and weights updated by a conferral rule, in which scoring by agreement captures influence and holds Γ ≈ 0.15 while Φ ≤ 0. It does not give the condition in the parameters, beyond a sweep showing capture set in between γ = 1 and 2 at every memory tried. Nor does it give a dependence on the norm. No status changes.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", U16 and A32-A34
+
+The owner, at U16 of the exchange "Propose Executive Summaries" (ChatGPT,
+2026-11-30), named "individuation (e.g. of obstructions) as a consequence
+of rate differences", in a service that must "operate on a long enough
+timescale to accumulate a portfolio of diverse consumers with competing
+demands" ([CLAIM-tmp9vzzs](../claims.d/CLAIM-tmp9vzzs.md)). That is this question's transition, from
+transient conflict to a persistent regime, set among a producer's consumers
+rather than under conferral dynamics. A32 §3 and A34 §7.3 give a criterion
+for when the persistent regime is one obstruction: a generating relation
+that outlasts its manifestations and buys an intervention
+([CLAIM-tmp9xli3](../claims.d/CLAIM-tmp9xli3.md)). [LEAD-tmpyqrq2](../leads.d/LEAD-tmpyqrq2.md) would measure where that crossover falls
+against consumer turnover. None of this supplies the condition in an
+update geometry that the question's second half asks for. The note is the
+assistant's (Claude, in this session). No status change.

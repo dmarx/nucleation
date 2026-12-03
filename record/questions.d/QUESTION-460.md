@@ -420,3 +420,24 @@ unchanged.
 <!-- inactive-ok-file: CASE-436 CLAIM-739 CLAIM-1548 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A12 (ChatGPT, on the owner's U8, which asked that the organizational accounts of empathy, sympathy and compassion be related to "Nucleation's inquiry into what moral obligations a whole might have to its constituent parts") states this question's two parts accurately, "**Ground:** Does the constitution of a whole establish morally significant relationships concerning its parts? **Bearer:** Who bears any obligations established by those relationships?", and keeps the descriptive inquiry (how an organization comes to respond to its constituents) apart from the normative one: "We should not derive the second directly from the first." It proposes a third part, **regulatory realization**: "Through what organizational mechanisms can the interests or claims of constituents become consequential for the relevant duty-bearer?" That part is held, not as a part of this question but as [CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements and [CLAIM-624](../claims.d/CLAIM-624.md)'s second-order duty of answerability; A12 §10 connects it to [CLAIM-624](../claims.d/CLAIM-624.md) itself. What the exchange adds to this question is [CLAIM-1548](../claims.d/CLAIM-1548.md), that what is owed to a constituent does not depend on whether the whole has come to care for it, with [CASE-436](../cases.d/CASE-436.md), which crosses [CASE-256](../cases.d/CASE-256.md)'s membership with the whole's maintained concern. A's second closing question ("Where an organization controls the communicative and governing relationships through which constituents' justified claims become recognizable and consequential, what obligations does it, or those controlling it, have to preserve and develop the constituents' ability to participate in the revision of those relationships?") is [CLAIM-624](../claims.d/CLAIM-624.md) joined to [CLAIM-403](../claims.d/CLAIM-403.md)'s fifth stage and [CLAIM-739](../claims.d/CLAIM-739.md)'s ground of "control over recourse", and is not filed separately. The wording quoted is A's; the mapping is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §XIII
+
+A7 §XIII (ChatGPT, 2026-12-02) names an instance of this question's bearer
+part, citing the literature on the problem of many hands: "a gap in the
+distribution of justificatory responsibility. Everyone may be responsible
+for maintaining a service, yet nobody is assigned responsibility for
+maintaining the knowledge that enables them to do so. Alternatively,
+individuals may preserve their own reasoning adequately while the
+organization fails to preserve the relationships between those reasons."
+Its conclusion, "The institution itself must take responsibility for the
+collective epistemic environment it creates", answers the bearer part by
+assertion: it moves from the gap to the whole without asking whether the
+whole can owe, or which roles that maintain, control or benefit from the
+arrangement bear what it owes, which is what this question asks. The
+second form of the gap is the sharper one for the question: the reasons
+are all kept by their authors, and what no one keeps is their relations,
+a good that only exists at the level of the whole. [CLAIM-624](../claims.d/CLAIM-624.md)'s
+second-order duty to keep violations knowable is the nearest held answer
+of the same shape. The wording quoted is A's (ChatGPT, at A7); the
+mapping is the assistant's (Claude, in this session). No status change.

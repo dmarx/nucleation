@@ -55,3 +55,26 @@ list, which requirements Luria meets, which it meets only for
 representations, and which it does not address. A15's answer is
 [CLAIM-1453](../claims.d/CLAIM-1453.md); its estimate is that Luria would be the first of four
 stages.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", U18 and A35 §§16–19
+
+The owner made this question's move again, for the manuscript "The
+Organizational Origins of Misalignment". At U18:
+
+> let's workshop sections 16+. we should present the prescriptive
+> recommendations that are consequent from our argument independently
+> from our exhibition of how luria satisfies those prescriptions.
+
+A35 adopted it. It derives eight prescriptions (§16), then memory (§17)
+and constitutional steering (§18), and only then examines Luria (§19)
+against them, so that "Section 19 could be removed without compromising
+the manuscript's principal argument". A35 adds a reason this question's
+filing gave in other words: the separation "gives us standards against
+which Luria itself can be criticized". Its §19.8 table scores Luria
+against each prescription and names what it leaves undone.
+
+A35 cites neither this question nor its answer, [CLAIM-1453](../claims.d/CLAIM-1453.md). Most of its
+prescriptions are [CLAIM-1453](../claims.d/CLAIM-1453.md)'s requirements; the note of 2026-12-02 on
+[CLAIM-1453](../claims.d/CLAIM-1453.md) maps them. Nothing here changes the question's status: A35's
+derivation stays as Proposed as A15's. The wording is the assistant's
+(Claude, in this session); adopting it is the owner's call.

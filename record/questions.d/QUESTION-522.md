@@ -6,7 +6,15 @@ formerly:
 title: By what mechanism is an organization's classification of signal against
   noise revised, and what observation would measure its responsiveness to reasons
   for revising that classification, apart from its responsiveness within it?
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-456, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - society-and-governance
 - control-theory
@@ -14,6 +22,8 @@ date: '2026-11-23'
 line:
 - realizability
 - organizational-normativity
+refines:
+- QUESTION-456
 summary: 'A gap of the manuscript governance-of-possibility, §4.1 (GB2): [CLAIM-1040](../claims.d/CLAIM-1040.md)
   says the classification "must stay open to correction" and not how, and [CLAIM-719](../claims.d/CLAIM-719.md)''s
   second-order measure is "named, not defined". The wording is the assistant''s

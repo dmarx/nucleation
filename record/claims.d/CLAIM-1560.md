@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpcyu83
 title: "What a whole counts as friction can be a part's attempt at regulation"
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -14,6 +14,14 @@ defeated_if: >-
   coordination cost loses nothing; or organizations that so evaluate every
   interruption and do not, compared with others, miss problems whose
   consequences had not yet become visible at their level.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1565, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - emotion-and-affect
@@ -28,6 +36,7 @@ complements:
 - CLAIM-1471
 - CLAIM-1563
 - CLAIM-1075
+- CLAIM-1565
 statement: >-
   Friction is ordinarily a cost of coordination, but a complaint,
   objection, hesitation or refusal can be a constituent's communication of
@@ -50,6 +59,7 @@ summary: >-
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CLAIM-1565 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1471 CLAIM-1563 — Proposed; filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-710 CLAIM-731 — Proposed; the held friction claims -->
 

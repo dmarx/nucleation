@@ -4,12 +4,20 @@ status: Open
 formerly:
 - LEAD-tmpu1jj5
 title: 'Test formation and maintenance provenance for a maintained object richer than a scalar capacity, first in artificial agents, with interventions on the maintaining mechanism inside a declared boundary and dispositional models as the rival'
-version: 1
+version: 2
 stage: specified
 priority: medium
 method:
 - empirical
 - formal
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): advances QUESTION-071, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - individuation
 - cultural-evolution
@@ -21,6 +29,7 @@ advances:
 - CLAIM-522
 - CLAIM-1004
 - CLAIM-1227
+- QUESTION-071
 summary: >-
   A gap the manuscript governance-of-becoming found (Article 1, §5.5).
   A49's design for Article 1 intervenes only on state. [CLAIM-522](../claims.d/CLAIM-522.md) says

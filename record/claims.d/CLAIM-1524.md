@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp8cmnk
 title: 'Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -13,6 +13,14 @@ defeated_if: >-
   mechanically at negligible cost, so that no recursion arises; or an
   account on which specification and evaluation cannot be told apart
   even in principle, collapsing the three roles into the record's two.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1530, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - epistemology
 - software-engineering
@@ -25,6 +33,7 @@ complements:
 - CLAIM-470
 - CLAIM-475
 - CLAIM-342
+- CLAIM-1530
 statement: >-
   Specification, realization and evaluation are three distinguishable,
   costly roles, not two: deciding whether a realization satisfies a
@@ -46,8 +55,8 @@ summary: >-
   of AI output; the record's gamed-evaluator thread holds the wider
   structure ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1530 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1393 CLAIM-1087 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1524: Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it

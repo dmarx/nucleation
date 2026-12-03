@@ -4,13 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmpiualy
 title: 'How should the record triage its open questions, so that the questions it hopes to answer choose the method, given that experiment is not the only way to advance them?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries learning-and-inquiry as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - epistemology
 - philosophy-of-science
 date: '2026-11-19'
 line:
 - records-of-inquiry
+- learning-and-inquiry
 summary: >-
   The owner's, at U38 of the follow-up turns of the exchange "Topological
   protection explained" (2026-11-19), after ChatGPT ranked experiments to

@@ -11,7 +11,7 @@ statement: >-
   the reasons its decisions are supposed to answer to, and that the
   criterion is imposed, and complied with, establishes neither its legal
   authority nor its justification
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -26,6 +26,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §4.1, §13.2. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,6 +52,7 @@ date: '2026-11-17'
 line:
 - organizational-normativity
 - dependence-and-domination
+- rightful-power
 rests_on:
 - CLAIM-725
 grounds:

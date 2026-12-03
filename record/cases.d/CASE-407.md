@@ -7,7 +7,7 @@ title: 'Function-preserving rescaling before fine-tuning'
 statement: >-
   Function-preserving rescaling of a pretrained diagonal linear network
   before fine-tuning, run on two main tasks
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -15,6 +15,13 @@ history:
     Filed by the lead run of 2026-11-23, as the check of the inference
     that run draws from Lippl and Lindsey. Code, tests and results are
     committed under scratch/studies/lead-007/.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-495,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 standing: documented
 kind: executed-study
 tags:
@@ -23,6 +30,7 @@ tags:
 date: '2026-11-23'
 line:
 - learned-structure
+- realizability
 draws_on:
 - THEORY-2305
 bears_on:

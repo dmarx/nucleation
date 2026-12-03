@@ -12,7 +12,7 @@ statement: >-
   can grant it authority, the grantor need not be a conscious subject, and
   consciousness is one possible consequence of, or participant in, that
   communication and not a condition of it
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,14 @@ defeated_if: >-
   regulation in question is in every case accompanied by experience that
   goes unreported, which would make "without phenomenal uptake" an artefact
   of report.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-559, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - emotion-and-affect
 - consciousness
@@ -40,6 +48,7 @@ complements:
 bears_on:
 - QUESTION-544
 - QUESTION-059
+- QUESTION-559
 summary: >-
   The owner's U3 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28): "an anatomical (probably a better word for this) message can

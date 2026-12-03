@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp79qro
 title: "Prototype mark-and-review collection with luria patterns and a view: trace the closure of declared working roots, list the material outside it for review without deleting anything, and compare that set with the material history shows to be inactive"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -14,6 +14,13 @@ history:
     The checks of A31's configuration against luria 1.11.0 and the
     working tree, and the corrected root policy, are the assistant's
     (Claude, in this session).
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries records-of-inquiry as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 stage: costed
 method:
 - operationalization
@@ -25,6 +32,7 @@ tags:
 date: '2026-11-26'
 line:
 - record-as-apparatus
+- records-of-inquiry
 advances:
 - CLAIM-1394
 - QUESTION-552

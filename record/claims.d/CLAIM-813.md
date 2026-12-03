@@ -11,7 +11,7 @@ statement: >-
   so a model can be sloppy everywhere and singular nowhere or singular
   everywhere with no spread, and at a singular point the Fisher spectrum
   does not give the learning coefficient
-version: 1
+version: 2
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -22,6 +22,14 @@ defeated_if: >-
   models whose loss differs only beyond second order (u² + v⁴ against
   u² + v⁶). A model that is both sloppy and singular does not defeat it:
   the claim is that the properties come apart, not that they never meet.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-188, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - information-geometry
 - learning-theory
@@ -42,6 +50,8 @@ grounds:
 - THEORY-2155
 uses:
 - TERM-135
+complements:
+- CLAIM-188
 summary: >-
   A39 §§1, 3–4 of the exchange "Rich Get Richer Power Laws" (2026-11-21),
   answering the owner's U24: "A model can be highly sloppy without being

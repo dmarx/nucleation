@@ -10,7 +10,7 @@ statement: >-
   behave as specified are findings about the theory, not only about the
   artifact; the record itself, built to study how an argument develops, is
   inquiry by this method
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -19,6 +19,14 @@ defeated_if: >-
   the build alone; or an account showing that what building finds could
   always have been found by observing an existing system, so that making
   adds no access.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-503, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - philosophy-of-science
 - epistemology
@@ -38,6 +46,8 @@ uses:
 - TERM-095
 works:
 - from-obstruction-to-reorganization
+bears_on:
+- QUESTION-503
 summary: >-
   The second reading of the owner's "engineering as a form of inquiry"
   (2026-11-21, under the dialectic regime): engineering as a method of

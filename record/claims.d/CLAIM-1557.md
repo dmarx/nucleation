@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmp4hu4p
 title: 'A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which'
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -13,6 +13,14 @@ defeated_if: >-
   bearer and over time; or cases in which one of the five cannot lower the
   visible cost without lowering the total, so that it is not a separate
   route.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): bears on
+    QUESTION-543, as proposed in the black-sheep section of the
+    realizability executive summary, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - operations-research
@@ -41,6 +49,8 @@ statement: >-
   monitoring or defensive preparation; trust and learned submission both
   reduce recurrent arbitration, the second by a stored expectation of
   punishment or futility, through mechanisms with different consequences
+bears_on:
+- QUESTION-543
 summary: >-
   A20 §§7–8 of the exchange "Hyper Palatable Foods Explained" (ChatGPT,
   2026-11-28), on the owner's U12, with its candidate proposition

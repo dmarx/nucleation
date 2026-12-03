@@ -11,7 +11,7 @@ statement: >-
   standards, where the inherited standards are inadequate to the problems
   met, and not on routine work, where the added governance costs without
   benefit
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-15'
@@ -30,6 +30,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §4.1, §13.7. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries self-correction as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -54,6 +61,7 @@ date: '2026-11-13'
 line:
 - dependence-and-domination
 - organizational-normativity
+- self-correction
 complements:
 - CLAIM-667
 bears_on:

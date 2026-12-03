@@ -12,7 +12,7 @@ statement: >-
   status quo irreversibly erodes the capacity to transform, the ranking can
   reverse, so symmetric scrutiny requires pricing irreversibility on both
   sides
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -20,6 +20,14 @@ history:
     Active: an independent checker, who did not write it, reproduced every
     computation in it with its own code (2026-11-24). The owner left the
     promotion of verified entries to the assistant's discretion.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-679, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -34,6 +42,8 @@ date: '2026-11-24'
 line:
 - readiness
 - realizability
+complements:
+- CLAIM-679
 summary: >-
   A gap fill ([ADR-137](../decisions.d/ADR-137.md)) for A38 §3 of the exchange "Memes, Contracts, and
   Systemic Normativity" (2026-11-24), whose preservation-versus-transformation comparison "Excludes uncertainty" and concludes that "Our

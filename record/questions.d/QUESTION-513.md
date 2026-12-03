@@ -4,7 +4,15 @@ status: Open
 formerly:
 - QUESTION-tmpss7dl
 title: "Does a pragmatic frame take part in determining which meaning becomes actual, or does it only select among descriptions of a meaning fixed without it?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): refines QUESTION-021, as proposed in the black-sheep sections
+    of the line summaries, rechecked and checked against ADR-085. No
+    other change.
 tags:
 - pragmatics
 - translation
@@ -12,6 +20,8 @@ tags:
 date: '2026-11-21'
 line:
 - pragmatic-transport
+refines:
+- QUESTION-021
 summary: >-
   The question [CLAIM-109](../claims.d/CLAIM-109.md) answered yes to, held open on its own now that
   the route to that answer has been rejected ([ARG-002](../arguments.d/ARG-002.md), by analogy with

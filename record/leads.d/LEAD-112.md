@@ -4,17 +4,26 @@ status: Open
 formerly:
 - LEAD-tmpj1na4
 title: 'Find cases where access and experience come apart and each kind of evidence follows one of them: superblindsight, inconspicuous rivalry recorded intracranially, a marker accepted in advance'
-version: 1
+version: 2
 stage: idea
 priority: high
 method:
 - reading
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries evidence-for-experience as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - consciousness
 - neuroscience
 date: '2026-11-19'
 line:
 - organizational-affect
+- evidence-for-experience
 advances:
 - QUESTION-048
 - QUESTION-061

@@ -127,3 +127,58 @@ measurable variable, and whether it explains outcomes beyond incentive and
 regulatory-capture accounts, is [LEAD-318](../leads.d/LEAD-318.md). Chaney, Stewart and
 Engelhardt ([LIT-3268](../literature.d/LIT-3268.md), registered unread) is A6's cited model of the
 attention-economy loop.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", U12 and A25, with A27, A30 and A32
+
+<!-- inactive-ok-block: CLAIM-1390 — Proposed; the claims and term A25 builds this claim out with -->
+
+**The owner's linking move.** At U12 of the exchange "Propose Executive
+Summaries" (ChatGPT, 2026-11-30), the owner quoted A23 §8's sentence, "The
+larger implication is that perhaps we have been placing too much of the
+alignment problem inside the model.", and wrote: "double click on this (I
+think there's also relevant material onthe recordin the neighborhood of the
+paperclip maximization example)". The quoted sentence is A's, and its
+content is [CLAIM-1390](CLAIM-1390.md)'s. The link to this claim is the owner's: the thesis
+that alignment is not all inside the model is joined to the owner's own
+U4, that paperclip maximizing is already here without AI.
+
+**A25 builds it out.** A25 quotes this claim's sentence and restates the
+owner's argument: "paperclip maximization is not fundamentally a problem
+originating with artificial intelligence." From it A draws: "**Alignment is
+not exclusively a property of an optimizer. It is also a property of the
+organization through which optimization becomes consequential.**" A25 then
+runs through the entries filed with this claim ([TERM-181](../terms.d/TERM-181.md), [CLAIM-1400](CLAIM-1400.md),
+[CLAIM-1357](CLAIM-1357.md), [CLAIM-1443](CLAIM-1443.md)) and cites each correctly with its standing. The
+one thing A25 adds against this claim is [CLAIM-tmpk2xsa](CLAIM-tmpk2xsa.md) (alignment names
+six questions, and the first three do not settle the rest), which takes
+the owner's "which optimization objectives you permit" as the questions of
+jurisdiction and normative adequacy, separate from fidelity.
+
+**How the later drafts carry it.** The owner wrote that paperclip
+maximization "was orthogonal to AI alignment". The manuscript drafts in the
+same exchange soften this. A27's abstract: "The resulting account
+complements model-level alignment by identifying a distinct object of
+engineering". A30's abstract: "The resulting account complements
+model-level alignment by identifying a further object of engineering". A25
+itself ends that its unification is "not yet an established result or a
+reason to abandon model-level alignment research". "Complements" and
+"orthogonal" are compatible, since an independent problem can sit beside
+another. But the drafts no longer state the owner's stronger point, that
+the paperclip problem is not an AI-alignment problem at all. Whether the
+manuscript keeps the owner's word is the owner's call.
+
+**A developmental reading.** A32 §9, "This also gives us a better account
+of the paperclip maximizer": the pathology is "not merely because a narrow
+criterion receives excessive authority at a single moment. It represents
+an organization in which the continued development of productive
+capability is not accompanied by an adequate development of the
+organization governing the resulting portfolio of constraints. Or worse,
+the productive criterion comes to govern the development of that
+organization itself. This is a more developmental reading of optimization
+jurisdiction." Its last clause is [CLAIM-1443](CLAIM-1443.md)'s third stage. What it adds is
+the time axis, jurisdiction as something that grows or fails to grow with
+capability rather than a fixed grant. A keeps the normative caveat: "A
+constraint's emergence, persistence or contribution to the producer's
+viability does not establish that it is justified." Nothing is filed for
+it here. The quotations are the owner's and A's, as marked. The note is
+the assistant's (Claude, in this session). No status change.

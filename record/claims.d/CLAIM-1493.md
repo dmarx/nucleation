@@ -14,7 +14,7 @@ statement: >-
   evaluative capacities that make later demand possible, and an
   organization that can only communicate obstruction can mobilize
   resources to correct but not around a newly discovered possibility
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,6 +24,14 @@ defeated_if: >-
   before any exposure; or that organizations with only corrective
   signalling form new concerns as readily as those with positive
   communication, other things matched.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-1356, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - motivation
 - emotion-and-affect
@@ -37,6 +45,7 @@ complements:
 - CLAIM-1423
 - CLAIM-1131
 - CLAIM-1262
+- CLAIM-1356
 summary: >-
   A15 §10 and §11, A18 §15 and A20 §9 of the exchange "Explain Questions
   Answer Game" (ChatGPT, 2026-11-28). A15: "Negative appraisal can tell an
@@ -49,6 +58,7 @@ summary: >-
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CLAIM-1356 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1262 CLAIM-447 CLAIM-1423 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1493: Positive appraisal can form wants that no prior demand specified

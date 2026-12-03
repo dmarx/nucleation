@@ -70,6 +70,8 @@ summary: >-
   the position of the optimizer as what separates the cases. Its counter is
   [CLAIM-1441](CLAIM-1441.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
+grounds:
+- CASE-tmpbgx9i
 ---
 <!-- inactive-ok-file: CLAIM-1374 CLAIM-1446 CLAIM-1406 CLAIM-1397 CLAIM-1358 CLAIM-1424 CLAIM-1443 DISTINCTION-001 CLAIM-1441 CLAIM-1444 CLAIM-1434 CLAIM-1438 CLAIM-1405 CLAIM-1409 CLAIM-1436 CLAIM-1458 CLAIM-1410 CLAIM-1354 — Proposed or new; the claims it rests on and ties together, its distinction and its counter -->
 

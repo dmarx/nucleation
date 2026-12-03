@@ -9,7 +9,7 @@ statement: >-
   whose contests were fought over the rules as well as under them, and whose
   matches placed them in a racial hierarchy as well as ranking them by
   results
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-22'
@@ -26,6 +26,14 @@ history:
     (NOTE-1092, the note of that date), and each place now says so.
     Reported by the synthesis review of 2026-11-11 (seventh round).
     No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    carries organization-of-perspective as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 standing: documented
 kind: specimen
 tags:
@@ -33,7 +41,9 @@ tags:
 - embodied-cognition
 - individuation
 date: '2026-10-22'
-line: distributed-agency
+line:
+- distributed-agency
+- organization-of-perspective
 illustrates:
 - CLAIM-417
 summary: >-

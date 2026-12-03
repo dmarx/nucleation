@@ -8,15 +8,26 @@ statement: >-
   Dancing to the same or different music, seen or unseen: in dyads facing
   each other, shared music and visual contact were removed independently,
   and each synchronized different movements of the pair
-version: 1
+version: 2
 standing: documented
 kind: reported-study
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    illustrates CLAIM-172, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - complex-systems
 - embodied-cognition
 - social-science
 date: '2026-10-23'
 line: distributed-agency
+illustrates:
+- CLAIM-172
 summary: >-
   Bigand et al. (2024), [LIT-1424](../literature.d/LIT-1424.md), read in [NOTE-1093](../notes.d/NOTE-1093.md). Filed from
   the owner's exchange "Framework Overview Request" of 2026-10-23 as an

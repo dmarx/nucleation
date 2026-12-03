@@ -10,7 +10,7 @@ statement: >-
   affordable yet impermissible until alternatives are arranged or the duty
   is transferred, so a party who controls the circumstances that keep the
   restriction in place controls the other's exit without raising its price
-version: 1
+version: 3
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,20 @@ defeated_if: >-
   that the permissible route's cost (arranging alternatives, transferring
   the duty) is never under another party's control, so that no one
   controls exit through it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): bears on
+    QUESTION-530, as proposed in the black-sheep section of the
+    realizability executive summary, rechecked and checked against
+    ADR-085. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-530, so it takes part in that line's argument. Found by the
+    line view's ADR-085 check of 2026-12-02. No other change.
 tags:
 - ethics
 - society-and-governance
@@ -28,10 +42,12 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - realizability
+- distributed-agency
 works:
 - governance-of-becoming
 bears_on:
 - QUESTION-472
+- QUESTION-530
 complements:
 - CLAIM-703
 - CLAIM-713

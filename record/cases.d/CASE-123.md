@@ -36,7 +36,9 @@ tags:
 - persuasion-and-influence
 - self-governance
 date: '2026-10-21'
-line: distributed-agency
+line:
+- distributed-agency
+- gamed-evaluators
 variant_of:
 - CASE-099
 illustrates:

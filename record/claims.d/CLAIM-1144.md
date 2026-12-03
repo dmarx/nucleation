@@ -8,7 +8,7 @@ statement: >-
   There is an inherent tension between stabilizing an organization's
   identity and keeping it adaptable, and the appropriate response to a
   demand depends on the timescale of that demand
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -17,6 +17,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 the
     abstract and §15 state it, on its weak reading, without naming it as
     the owner's. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: 'Read strongly, that stabilizing identity always costs adaptability:
@@ -35,6 +42,7 @@ date: '2026-11-22'
 line:
 - will-organization
 - realizability
+- governing-possibility
 summary: 'The owner''s U20 in the second share of the exchange "Explain First
   Contact RL" (2026-11-22): "the inherent tension between identity stabilization
   and adaptability, and how appropriate response to demands is timescale dependent".

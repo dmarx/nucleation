@@ -8,12 +8,21 @@ statement: >-
   What regulation should conserve in an industrial ecosystem is often a
   capability and the conditions of its reproduction, its infrastructure,
   expertise and access, and not the organization that now performs it
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: A case where the function cannot be reproduced apart from its present
   occupant, so that conserving the capability is conserving the occupant; or a showing
   that CLAIM-556 or CLAIM-916 already states this.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries distributed-agency as well, at ADR-085: it bears on
+    QUESTION-525, whose first line is distributed-agency, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - society-and-governance
 - ecology
@@ -22,6 +31,7 @@ date: '2026-11-23'
 line:
 - readiness
 - dependence-and-domination
+- distributed-agency
 rests_on:
 - CLAIM-556
 - CLAIM-075
@@ -56,3 +66,7 @@ On [CLAIM-556](CLAIM-556.md)'s distinction of regeneration from persistence (a c
 that survives turnover), and on [CLAIM-075](CLAIM-075.md) for why viability alone does
 not choose what to conserve. It bears on the exchange's open question of
 mechanism against compensation ([QUESTION-525](../questions.d/QUESTION-525.md)).
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §5
+
+A14 §5, "Preserving the industrial ecology of repair" (exchange l.4247-4263), cites this claim (as Proposed) and applies it: "Independent repair shops, technical schools, parts suppliers, repair cafés, documentation repositories, and experienced technicians collectively constitute a repair ecosystem. If these disappear, the ability to maintain products independently can disappear with them." The loss is hidden while the incumbent performs: "A manufacturer might remain capable of providing excellent service throughout that deterioration. Ordinary measures of product reliability and customer satisfaction might fail to register the loss. The difference becomes visible only when the manufacturer withdraws support, increases its prices, ceases operating, or refuses to accommodate some legitimate need." Hence: "**Independent repair capacity has option value even when few people currently exercise it.**" The repair case adds to this claim a reason the incumbent is not enough that the claim does not state: the capability is the alternative to the incumbent, so keeping only the incumbent loses it by definition. Its option value is [CLAIM-1246](CLAIM-1246.md)'s (Active; irreversibility gives waiting an option value) and its upkeep [CLAIM-558](CLAIM-558.md)'s (Active; rare capabilities are kept by practice). [TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md) names the capability. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmppvumr
 title: "An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance"
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -14,6 +14,14 @@ defeated_if: >-
   organizations whose criteria differ by stage; or a showing that the
   criteria cannot be told apart in any organization, so that their
   collapse is not an observable condition.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-657, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - epistemology
 - society-and-governance
@@ -29,6 +37,7 @@ complements:
 - CLAIM-1140
 - CLAIM-1550
 - CLAIM-1546
+- CLAIM-657
 statement: >-
   An organization needs selection: it must tell reliable contributions
   from unreliable ones, relevant concerns from irrelevant ones and
@@ -54,6 +63,7 @@ summary: >-
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CLAIM-657 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1559 CLAIM-1140 CLAIM-1550 CLAIM-1546 — Proposed; filed from the same exchange, and the held neighbour -->
 
 # CLAIM-1568: An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance

@@ -12,7 +12,7 @@ statement: >-
   development that the prevailing organization's demands for resources and
   authority would otherwise extinguish, so their value lies in keeping
   different capacities to discover which questions are worth asking
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   of inquiry and response and still meets questions it did not foresee; or
   a showing that alternative perspectives add to adaptability only by
   supplying different answers to questions already posed.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the readiness executive summary, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - society-and-governance
 - epistemology
@@ -29,6 +37,7 @@ line:
 - learning-and-inquiry
 - distributed-agency
 - readiness
+- governing-possibility
 rests_on:
 - CLAIM-1004
 - CLAIM-1148

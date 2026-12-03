@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpn78rt
 title: 'When a collective reproduces its organization through the replacement of all its members, what must stay causally continuous for the later organization to be the earlier one persisting, and not a similar one produced anew, and when several later collectives each continue it in a different respect, which successor relation, if any, is its persistence?'
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-10-23'
@@ -46,11 +46,20 @@ history:
   date: '2026-11-23'
   note: >-
     Note of 2026-11-23 (later) added: how the 2005 Nationals are counted, coded by the lead run of that date. The question is unchanged.
+- version: 9
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organization-of-perspective as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - individuation
 - social-ontology
 date: '2026-10-16'
-line: distributed-agency
+line:
+- distributed-agency
+- organization-of-perspective
 refines:
 - QUESTION-035
 - QUESTION-043

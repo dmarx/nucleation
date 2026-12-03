@@ -10,7 +10,7 @@ statement: >-
   empowered to let them do it, so adaptive governance needs maintained
   pathways by which locally intelligible inquiry acquires evidence,
   resources and authority
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -18,6 +18,14 @@ defeated_if: >-
   competence and resources whoever must make an inquiry intelligible to whom;
   or that, once its perspectives are plural, pathways from local
   intelligibility to authority add nothing to its capacity to adapt.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - self-governance
@@ -26,6 +34,7 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - realizability
+- governing-possibility
 rests_on:
 - CLAIM-996
 - CLAIM-1117

@@ -22,7 +22,9 @@ tags:
 - shortcut-learning
 - model-comparison
 date: '2026-10-10'
-line: pragmatic-transport
+line:
+- pragmatic-transport
+- gamed-evaluators
 illustrates:
 - CLAIM-142
 - CLAIM-011

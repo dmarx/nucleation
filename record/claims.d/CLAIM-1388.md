@@ -25,6 +25,7 @@ tags:
 date: '2026-11-27'
 line:
 - dependence-and-domination
+- gamed-evaluators
 rests_on:
 - CLAIM-1442
 grounds:

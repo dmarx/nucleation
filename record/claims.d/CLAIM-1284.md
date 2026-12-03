@@ -188,3 +188,64 @@ at λ = 8, below b ≈ −4.33 only the low state exists. The sentence "not
 its disappearance" above is withdrawn in favour of this. [CLAIM-1318](CLAIM-1318.md)
 says what the owner's case adds. The wording of this note is the
 assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A54 §5.5.5
+
+A54 §5.5.5 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01) restates
+this model and derives two results it does not hold. The derivation is
+ChatGPT's; the check is the assistant's.
+
+- **A necessary condition for multiplicity.** Writing the equilibrium
+  condition as log[x/(1 − x)] = b + λx² and f(x) = log[x/(1 − x)] − λx²,
+  "Turning points require 2λx²(1 − x) = 1. The function x²(1 − x) achieves
+  its maximum on the interval at x = 2/3, with value 4/27. Consequently,
+  distinct turning points can occur only when λ > 27/8."
+- **An instability criterion.** With k = λx*(1 − x*), "p(s) = (s + 1)(s +
+  α)(s + β) − kβx*(s + 2α)", whose "constant term is p(0) = αβ[1 −
+  2λ(x*)²(1 − x*)]. Where this constant term is negative, continuity of the
+  polynomial and its positive leading coefficient imply a positive real
+  eigenvalue."
+
+Checked with `python3 -I` on 2026-12-02 (standard library: a grid and
+bisection for the equilibria, the determinant of sI − J expanded directly,
+Durand–Kerner for the cubic's roots):
+
+| check | result |
+|---|---|
+| max of x²(1 − x) on (0, 1) | 0.148148 = 4/27, at x = 0.6667 |
+| most equilibria over b ∈ [−12, 2], λ = 3.0, 3.3, 3.375 | 1 |
+| the same, λ = 3.45, 3.6, 4, 6.4, 8 | 3 |
+| λ = 3.45: f's turning points | x = 0.6082 and 0.7219; at b = −0.8402, equilibria 0.5628, 0.6671, 0.7592 |
+| det(sI − J) against A54's p(s), and p(0) against αβ[1 − 2λx²(1 − x)], 10,000 random (x, λ, α, β, s) | agree to 2.3 × 10⁻¹³ |
+| b = −3, λ = 8, α = β = 0.2: x* = 0.0483 | p(0) = +0.0386; eigenvalues −0.169, −0.228, −1.003 |
+| x* = 0.6886 | p(0) = −0.0545; eigenvalues +0.133, −0.343, −1.190 |
+| x* = 0.9925 | p(0) = +0.0353; eigenvalues −0.140, −0.249, −1.011 |
+
+Both results hold, and two things follow that A54 does not say:
+
+- λ > 27/8 is **necessary and sufficient** for some baseline b to give
+  three equilibria, not only necessary. Since f runs from −∞ to +∞ on
+  (0, 1), two turning points leave a window of b between f's local
+  maximum and minimum with three solutions; the λ = 3.45 row shows one.
+  For a given b more is needed: at b = −3, about λ > 6.4, as this entry's
+  body found.
+- 1 − 2λx²(1 − x) = x(1 − x)f′(x), checked to 10⁻¹⁵. So p(0) < 0 exactly
+  where f is falling, which is the middle of three equilibria: the middle
+  one is always a saddle, whatever α and β. p(0) > 0 at the outer ones does
+  not by itself make them stable; the eigenvalues above do, at these
+  settings.
+
+The script is short enough to give in its core:
+
+    f = lambda x, b, lam: math.log(x/(1-x)) - lam*x*x - b   # zeros: equilibria
+    J = [[-1, 0, lam*x*(1-x)], [a, -a, 0], [be*x, be*x, -be]]
+    p = lambda s: (s+1)*(s+a)*(s+be) - lam*x*(1-x)*be*x*(s+2*a)
+    # det(sI - J) by cofactors against p(s) at random draws;
+    # p(0) against a*be*(1 - 2*lam*x*x*(1-x)); roots of the monic cubic
+    # s^3 + (1+a+be)s^2 + (a+be+a*be-k*be*x)s + (a*be-2*a*k*be*x), k = lam*x*(1-x)
+
+The outline places both results in an appendix beside this entry's
+bistability table. No change of status, statement or relations. The note
+is the assistant's (Claude, in this session); the derivation it checks is
+A's (ChatGPT, at A54 of the exchange "Branch · Branch · Propose Executive
+Summaries").

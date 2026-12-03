@@ -12,7 +12,7 @@ statement: >-
   which its own authority is determined; the last two need no Goodhart
   effect in the statistical sense, so a perfectly accurate measure does
   not cure them
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   argument that jurisdictional or constitutional failure reduces in every
   case to a proxy ceasing to track its target, so that improving the
   measure's fit to its target is always the remedy.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): uses TERM-173, as proposed in the black-sheep sections of the
+    line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - society-and-governance
 - search-and-ranking
@@ -29,10 +37,13 @@ date: '2026-11-26'
 line:
 - dependence-and-domination
 - organizational-normativity
+- gamed-evaluators
 rests_on:
 - CLAIM-1334
 - CLAIM-348
 - CLAIM-1287
+uses:
+- TERM-173
 summary: >-
   A11 §7 of the exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26), on the owner's U6, which asked for further points of
   contact between the exchange's topics and the record. A reads
@@ -45,6 +56,7 @@ summary: >-
   not hold the four as one division with the measure's accuracy as the
   axis. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: TERM-173 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1334 CLAIM-1287 TERM-181 — Proposed or new; the claims it rests on and the term it is stated beside -->
 
 # CLAIM-1375: A governing metric can fail in four distinct ways

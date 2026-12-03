@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp11ze3
 title: 'When an organized whole''s operative course moves apart from what its members intend, what channels from the members keep that course correctable, and is losing them the loss of the whole''s capacity to transform its own organization?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-21'
@@ -14,12 +14,21 @@ history:
     unresolved choice whether maintaining legibility is constitutive of
     self-governance, which is this question's second half asked of
     recognition; no answer is added. The question is unchanged.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries self-correction as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - society-and-governance
 - social-science
 - ethics
 date: '2026-10-12'
-line: 'distributed-agency'
+line:
+- distributed-agency
+- self-correction
 summary: >-
   Filed in the fourth synthesis pass to give readings no question asked
   for a place in the argument. It bears on [CLAIM-030](../claims.d/CLAIM-030.md), [CLAIM-025](../claims.d/CLAIM-025.md) and

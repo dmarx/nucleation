@@ -4,14 +4,24 @@ status: Open
 formerly:
 - QUESTION-tmpruhu4
 title: "Is acting for one's legacy, for how one is remembered or for people who will live after one's death, self-interest on a self extended in time, as collectivism on the owner's thesis is self-interest on a self extended across people?"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - altruism
 - self
 - motivation
 - future-generations
 date: '2026-10-29'
-line: distributed-agency
+line:
+- distributed-agency
+- flourishing-and-meaning
 summary: >-
   The owner's angle of 2026-10-29, opened by Johnston's Surviving Death,
   whose good person lives on in "the onward rush of humankind". The owner's

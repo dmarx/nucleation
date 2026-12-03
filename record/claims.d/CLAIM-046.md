@@ -8,7 +8,7 @@ statement: >-
   Different hidden-state models can produce identical observations, so
   pragmatic identity and fidelity should be defined on observable responses
   before any equivalence of internal states is assumed
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-10-27'
@@ -19,6 +19,13 @@ history:
     is the pragmatic-transport line's adopted method. No objection is
     filed, its defeater is unmet, and two Active claims, CLAIM-247 and
     CLAIM-253, already rested on it.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    uses TERM-037, as proposed in the black-sheep sections of the line
+    summaries, rechecked and checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -35,6 +42,7 @@ works:
 - what-survives-translation
 uses:
 - TERM-033
+- TERM-037
 summary: >-
   The reason for the A39 restructure, made under U16: put "observational
   equivalence at the center of the formal theory". The manuscript is

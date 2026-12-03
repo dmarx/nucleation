@@ -1,0 +1,10 @@
+keep: TERM-117 QUESTION-397 LEAD-095 CLAIM-595 CLAIM-315 CLAIM-1272 QUESTION-323 LEAD-042 LEAD-240 QUESTION-237 CLAIM-1394 CLAIM-1455 CLAIM-1361 CLAIM-1403 ARG-262 LEAD-154 LEAD-186 CLAIM-767 QUESTION-541 CASE-306 CLAIM-863
+drop: CLAIM-1269 | biases against a standard, not an argument's anchors
+move transient-support: QUESTION-172 | a state kept after support is released
+move learned-structure: QUESTION-201 | Hopfield capacity: what the Hebbian rule stores
+drop: CLAIM-1239 | contract-like relations between processes
+drop: LEAD-293 | compaction of the record's machinery
+link: CLAIM-595 objects_to CLAIM-185 | the summary's reading
+link: QUESTION-237 refines QUESTION-095
+link: CASE-306 grounds CLAIM-483
+link: CLAIM-863 complements CLAIM-778

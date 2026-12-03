@@ -10,7 +10,7 @@ statement: >-
   admission probabilities undoes the first and leaves the second, so
   correcting for how evidence was selected is not correcting how it is
   scored
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-30'
@@ -50,6 +50,14 @@ history:
     Dated note of 2026-11-26 from the exchange "Alignment consequences
     brainstorm" (ChatGPT, 2026-11-26): A2 §4's numbers, checked against the
     claim. No other change.
+- version: 7
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    complements CLAIM-1544, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -70,6 +78,7 @@ grounds:
 complements:
 - CLAIM-404
 - CLAIM-297
+- CLAIM-1544
 summary: >-
   Stated in [CASE-162](../cases.d/CASE-162.md)'s "What it can show" and held by no claim, found in
   the audit of 2026-10-27. In the lab's population, admission that depends
@@ -84,6 +93,7 @@ works:
 - conditions-of-correction
 - governance-of-possibility
 ---
+<!-- inactive-ok-file: CLAIM-1544 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-758 THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-466: Selection and self-scoring lock-in need two cures

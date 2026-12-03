@@ -9,7 +9,7 @@ statement: >-
   an opportunity to intervene in a process is exposed and perhaps what such
   an opportunity consists in, so removing friction can remove the points at
   which an unfolding decision can still be interrupted
-version: 14
+version: 15
 history:
 - version: 2
   date: '2026-11-16'
@@ -77,6 +77,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 13 abstract, §5 (ADR-147). No
     change of title or status.
+- version: 15
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries dependence-and-domination as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -97,6 +104,7 @@ tags:
 date: '2026-11-15'
 line:
 - distributed-agency
+- dependence-and-domination
 works:
 - governance-of-becoming
 complements:

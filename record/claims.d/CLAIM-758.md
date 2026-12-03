@@ -14,7 +14,7 @@ statement: >-
   overfitting to a data distribution, nor task-level overfitting within a
   training task distribution, and it is a failure only relative to that
   family and horizon
-version: 4
+version: 5
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,6 +54,13 @@ history:
     Dated note of 2026-11-26 from the exchange "Alignment consequences
     brainstorm" (ChatGPT, 2026-11-26): A2 §5's alignment form and its
     measure, mapped to LEAD-012. No other change.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-495,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - learning-theory
 - representation-learning
@@ -62,6 +69,7 @@ date: '2026-11-19'
 line:
 - learned-structure
 - readiness
+- realizability
 rests_on:
 - CLAIM-675
 - CLAIM-569
@@ -316,3 +324,36 @@ and post-training in place of pretraining. A2's figure is labelled
 
 An application with a candidate task family for [LEAD-012](../leads.d/LEAD-012.md), not new
 evidence; the claim is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A62 §§9.15.4 to 9.15.6
+
+A62 (ChatGPT, 2026-11-30) carries this claim from a learner to a memory's
+grammar. §9.15.5: "A memory system can become increasingly efficient at
+representing information according to its established grammar. More
+operations can become automated within that grammar. ... At the same
+time, representing a newly important distinction can require more
+extensive reconstruction. The architecture can acquire greater competence
+within its established organization while becoming less capable of
+transforming that organization." A is careful about its standing: "This
+is an architectural analogue of the overconsolidation hypothesis. The
+analogy supplies a research question rather than a demonstration that the
+same learning dynamics govern both systems." §9.15.6 gives the mechanism
+in stipulated numbers: adding an object under the grammar costs one unit,
+changing the grammar fifty "because existing operations depend upon it",
+so that "Each individual choice can appear economical" while "The memory
+can become increasingly populated while remaining insufficiently
+expressive." §9.15.4 restates this claim's version 2 correctly, with
+collateral forgetting counted.
+
+What the record now holds for the memory side is a comparison of designs,
+not a time course. [CLAIM-tmpjdp78](CLAIM-tmpjdp78.md) (Proposed, filed 2026-12-02) constructs
+two schemas both adequate for the present demands, the one cheaper to run
+costing more to amend, under a stated condition on the upkeep of compiled
+operations. That is this claim's signature in [CLAIM-754](CLAIM-754.md)'s frontier terms
+for a schema, without its time course: nothing in the construction is
+continued stabilization of one memory. So it corroborates neither this
+claim nor its analogue's dynamics; it shows the end states can differ as
+the signature says. A62's analogue, a grammar that grows more efficient
+and harder to change as records accumulate under it, stays the research
+question A calls it. The note is the assistant's (Claude, in this
+session); the quotations are A's. The claim is unchanged.

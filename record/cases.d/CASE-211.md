@@ -9,9 +9,17 @@ statement: >-
   minute need a peak of 2 under a one-minute deadline and a peak of 1 under
   a two-minute one, unless a coupling between them forbids folding one
   before the other
-version: 1
+version: 2
 standing: fictional
 kind: construction
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): illustrates
+    CLAIM-571, as proposed in the black-sheep section of the readiness
+    executive summary, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - operations-research
 - mathematics
@@ -20,6 +28,7 @@ line:
 - readiness
 illustrates:
 - CLAIM-296
+- CLAIM-571
 summary: >-
   A's proposal, from the pasted synthesis on constraint architectures
   (pasted by the owner on 2026-11-04, continuing the exchange on emergency

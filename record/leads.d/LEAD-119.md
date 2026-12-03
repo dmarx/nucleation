@@ -28,6 +28,7 @@ summary: >-
   [CLAIM-750](../claims.d/CLAIM-750.md) and [QUESTION-476](../questions.d/QUESTION-476.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: CASE-293 CLAIM-750 — Proposed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-1062 — Proposed; the objection to the unit of coding, cited in the note of 2026-12-02 -->
 
 # LEAD-119: Code a corpus of public postmortems for the highest organizational level named among contributing causes and for action items above the reviewing team's authority, internal reviews against independent ones
 
@@ -58,3 +59,25 @@ A pilot was run by a delegated lead worker (the assistant). The codebook, the sa
 **What remains.** An independent second coder on the same 40 documents, using the committed codebook. An NTSB arm. A design that separates commissioning body from domain: internal and independent reviews of the same incidents, or of one domain. Internal postmortems read end to end rather than by located passages. Completion of action items ([CLAIM-719](../claims.d/CLAIM-719.md)'s note), which no document coded reports. The web.archive.org copies on the list could not be reached from the session.
 
 No status or stage changed.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A16 §3B
+
+A16 §3B of the exchange "Propose Executive Summaries" (ChatGPT,
+2026-11-30), reviewing rightful-power, reads [CLAIM-1062](../claims.d/CLAIM-1062.md) against this
+lead's design: "A single incident report may stop at the engineering
+team's authority while a higher-level review investigates patterns of
+failure across many reports. Coding only individual reports could then
+mistake a division of investigative labor for a failure of
+accountability." Its disposition: "Revise the associated research design,
+LEAD-119, to include review escalation, recurrent-incident analysis and
+higher-level governance proceedings. Do not discard the original pilot.
+Treat it as evidence motivating a better-specified comparison." It adds
+that a record keeping "links among investigations across time" could make
+patterns identifiable "that would remain obscure in individually
+sufficient documents".
+
+[CLAIM-1062](../claims.d/CLAIM-1062.md) was filed for [LEAD-189](LEAD-189.md), and this lead's design has not been
+revised since. Proposed change, A's, waiting on the owner: the unit of
+coding becomes an organization's review system for an incident (the
+postmortem, any review of repeated incidents, and any review above the
+team), with the pilot ([CASE-335](../cases.d/CASE-335.md)) kept as the motivation.

@@ -92,6 +92,7 @@ grounds:
 - LIT-1292
 - LIT-905
 - LIT-582
+- THEORY-tmpo3e52
 complements:
 - CLAIM-327
 - CLAIM-395
@@ -654,3 +655,95 @@ assume that contractual change is always slow. A breach, emergency,
 objection or successful renegotiation could produce rapid
 reorganization", which is a case outside this claim's window, where the
 rate separation fails. An application; no change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §2
+
+
+A20 §2 (ChatGPT, 2026-11-30) reviewed this claim for standing. Two points.
+
+- **Rates without coupling.** A sets ẋ = −100x, ẏ = −y beside ẋ = −100(x −
+  y), ẏ = −y: "Both systems possess substantial rate differences. Only the
+  second develops the illustrated slaving relation". A itself says this "is
+  not a new objection"; the defeater already holds it ("slowness makes a
+  constraint available, not that it makes one effective"). A's proposed
+  wording adds "where coupled dynamics settle into an attracting relation".
+- **The edge to [CLAIM-477](CLAIM-477.md).** "The mechanism established by fast-slow
+  dynamical models does not require accepting the unrestricted
+  relata–realization analogy." A would recheck `rests_on: CLAIM-477` once
+  the wording is fixed, "not made simply to facilitate promotion".
+
+A's review does not mention [CLAIM-1088](CLAIM-1088.md), this claim's live objection that
+phase mixing closes a law with no rate difference. Coupling bears on
+whether rate differences suffice; [CLAIM-1088](CLAIM-1088.md) on whether they are
+necessary. A narrowing would have to answer both. A also proposes
+reviewing [CLAIM-780](CLAIM-780.md)'s resistance bound on its own; the assistant checked
+its statement of the bound against [CLAIM-780](CLAIM-780.md)'s defeater, and they agree.
+The rewording and the edge wait on the owner.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §7
+
+
+A23 §7 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30),
+headed "Three timescales of steering", sets an agent's organization in
+three tiers. "Fast — deliberation" covers responses, plans and hypotheses.
+"Intermediate — maintained knowledge" covers claims, evidence and
+procedures. "Slow — governing organization" covers grammar,
+constitutional principles and amendment procedures. "The slower
+organization constrains the faster activity. But the faster activity can
+produce evidence motivating revision of the slower organization. This is
+the bidirectional relationship investigated in CLAIM-478." A's design
+rules: "Reasoning can remain flexible without continuously renegotiating
+its foundations. Knowledge can change without every change becoming
+constitutional. Constitutional commitments can remain stable without
+becoming permanently immune to inquiry." A marks the tiers as
+"Illustrative relative persistence, not measured timescales".
+
+This is A's governance reading, and it reaches past what this claim says.
+The claim concerns degrees of freedom that settle at different rates,
+where the relation the fast ones settle into constrains over a window. A's
+tiers are rates of permitted revision set by decision, not rates of
+settling. Its "bidirectional relationship" matches only the claim's
+second clause, that organization can make new rate differences, and only
+by analogy. A cites the claim without giving its standing (Proposed). The
+reading's own risk is [CLAIM-1355](CLAIM-1355.md) (Proposed): governance can improve and
+still fall behind what it governs. A slow tier kept stable on purpose is
+the case where that happens. Whether constitutional stability is a rate
+difference in this claim's sense, or a stipulated one that only borrows the
+form, is open. No edge is proposed. A related claim filed from the same
+turn, [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md), puts amendment authority in a separate function
+rather than in a slower one. The quotations are A's. The note is the
+assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A50 §§3.3.1–3.3.2
+
+A50 (ChatGPT, 2026-11-30 to 2026-12-01) gives both halves of this claim an
+elementary derivation at finite rates, now filed with a run as
+[CLAIM-tmpft7sl](CLAIM-tmpft7sl.md). For ẋ = −a(x − h(y)), ẏ = g(x, y) with ‖Dh·g‖ ≤ M, the
+departure from the relation obeys ‖e(t)‖ ≤ e^(−at)‖e(0)‖ + M/a, and for
+ż = μz − z³ the relaxation time is 1/|μ| below the transition and 1/(2μ)
+above it. A's Proposition 3.1: "A sufficiently rapid relaxation toward a
+moving relation can make that relation an approximately maintained
+constraint upon slower activity."
+
+What it supports: the first half ("separation makes a constraint") no
+longer depends on Tikhonov and Fenichel ([LIT-1638](../literature.d/LIT-1638.md), unread) or on the
+flagged proof in [LIT-1292](../literature.d/LIT-1292.md), and needs no limit, which is what version 5's
+"rate differences" wording asked for. The second half gets its simplest
+witness, a slow mode made by a change in the dynamics. What it qualifies:
+A says the bound is on instantaneous departure only ("Small local error
+does not independently establish small accumulated trajectory error"),
+and that the relation must exist and be stable. The bound also needs x to
+relax toward a relation that y moves; the run's control, which relaxes as
+fast toward a fixed point, makes no constraint. That is A20 §2's
+coupling condition above, now with a construction. What it leaves open:
+whether a slow mode so made comes to constrain the faster variables
+(defeater (b)), and [CLAIM-1088](CLAIM-1088.md).
+
+The assistant would propose that this claim rest on [CLAIM-tmpft7sl](CLAIM-tmpft7sl.md), or
+that the new entry stay as `corroborates`; the change of relations waits
+on the owner. The quotations are A's; the note is the assistant's (Claude,
+in this session). No status change.
+
+## Note of 2026-12-02: grounded on an expected reading
+
+Added `grounds: THEORY-tmpo3e52`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first step names Fenichel's theorem as giving the conditions; the reading was filed as corroborating, and the relation is moved here, since the claim borrows the theorem. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

@@ -8,7 +8,7 @@ statement: >-
   An organized whole's operative intention is not the expectation of its
   members' intentions; it is produced by systemic mechanisms that can evolve
   apart from what the members intend
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-19'
@@ -29,6 +29,14 @@ history:
     the note of 2026-10-27 already says, and the summary now says
     so. Reported by the synthesis review of 2026-11-11 (seventh
     round). No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    applies a summary's proposals to held entries as to Proposed ones):
+    bears on QUESTION-464; uses TERM-080, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -45,6 +53,10 @@ grounds:
 - CASE-138
 - THEORY-725
 - THEORY-127
+bears_on:
+- QUESTION-464
+uses:
+- TERM-080
 summary: >-
   The owner's thesis at U12, and the one that ran through the whole
   exchange. List and Pettit's result that a group judging proposition by
@@ -55,6 +67,7 @@ summary: >-
 complements:
 - CLAIM-332
 ---
+<!-- inactive-ok-file: TERM-080 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-1838 THEORY-1858 THEORY-1864 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; open, and cited as open: under test, not settled -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; set aside, and cited to say what was set aside with it -->

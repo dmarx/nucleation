@@ -11,7 +11,7 @@ statement: >-
   while their legal independence stays intact, so an architecture of checks
   needs independence of the dispositions to check under the circumstances
   that call for correction, not only separate offices
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,15 @@ defeated_if: >-
   correction; or a showing that what fails under shared alignment is not
   the disposition to check but the occasion, fewer abuses arising, so that
   less checking is not failed checking.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-482; and carries dependence-and-domination
+    as ADR-085 then requires, as proposed in the black-sheep sections of
+    the line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - society-and-governance
 - social-science
@@ -28,12 +37,15 @@ date: '2026-11-24'
 line:
 - rightful-power
 - distributed-agency
+- dependence-and-domination
 works:
 - governance-of-becoming
 complements:
 - CLAIM-1002
 grounds:
 - LIT-3239
+bears_on:
+- QUESTION-482
 summary: >-
   A36 §6 of the exchange "Memes, Contracts, and Systemic Normativity"
   (ChatGPT, 2026-11-24): "A central principle of reliability engineering
@@ -102,3 +114,32 @@ it is the owner's call.
 
 Proposed, in A's voice. A38, later in the exchange, returns to correlated
 failure; that turn is filed by another group.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A60 §8.12.2
+
+A60 §8.12.2 of the exchange "Branch · Branch · Propose Executive Summaries"
+(ChatGPT, 2026-11-30 to 2026-12-01), "Assurance requires access to relevant
+distinctions": "Suppose a productive process is evaluated through an
+observation map h." By [CLAIM-535](CLAIM-535.md) a policy can meet a set of acceptable-action
+conditions only if every observation class admits a common acceptable
+action; "An assurance mechanism can face the same informational
+limitation." "Adding further evaluators using the same representation need
+not resolve the problem. The relevant distinctions must become available
+through an appropriate source of evidence or an alternative organization of
+observation."
+
+This is a second common-mode route, beside the one this claim names. Here
+the checks share a disposition to use their powers; in A60 they share the
+observation map through which they see what they check. The second needs no
+motive: evaluators who merge the same circumstances fail together on the
+cases that circumstance-merging hides, however independent their offices
+and incentives. [CLAIM-1002](CLAIM-1002.md) holds the general form, that parallel routes help
+only insofar as their failures are independent. A60 names the shared cause
+for assurance, and [CLAIM-535](CLAIM-535.md) makes it exact: adding an evaluator that reads
+through h cannot separate circumstances h merges. It is within [CLAIM-535](CLAIM-535.md)'s
+scope, an evaluator being an organization that acts (concludes) on what it
+observes. The claim's statement names "dispositions to check", so a
+revision to cover both routes, independence of the dispositions and of the
+representations through which checks observe, would be the owner's call. No
+new entry; the note is the assistant's (Claude, in this session), the
+quotations A's.

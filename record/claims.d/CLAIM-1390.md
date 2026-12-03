@@ -45,6 +45,7 @@ summary: >-
   ([CLAIM-1357](CLAIM-1357.md)). The gap in the note below is the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1429 CLAIM-1357 CASE-431 CLAIM-1287 CLAIM-1241 — Proposed or new; the claims it rests on and is set beside, and the case and lead filed with it -->
+<!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's paperclip claim, cited in the note of 2026-12-02 -->
 
 # CLAIM-1390: Alignment can be distributed across a governed organization
 
@@ -101,3 +102,86 @@ reach. That is the condition the `defeated_if` above tests. It is also why
 A13's own caveat, that Luria is not a runtime authorization system,
 matters more than it says: a record of representations is a place where
 the separation can be stated, not a means of enforcing it. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A23 §8 and A25 §§8–9
+
+A23 §8 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30)
+restates this claim and cites it: "A foundation model is being asked to
+simultaneously realize knowledge, normative judgment, prioritization,
+planning, self-evaluation, memory management, conflict resolution and
+recognition of its own limitations." "The LLM becomes a participant in an
+organized alignment regime, rather than the sole locus of alignment. This
+does not eliminate the need for model alignment. It changes what we demand
+that model alignment accomplish on its own." Its sentence "perhaps we have
+been placing too much of the alignment problem inside the model" is A's.
+The owner quoted it back at U12 and asked A to develop it, pointing to the
+paperclip material ([CLAIM-1398](CLAIM-1398.md)).
+
+A25 adds two things.
+
+- **Effective, not formal, separation (§8).** The other mechanisms "should
+  not merely be additional prompts issued to the same model"; "five
+  oversight agents driven by the same objective, reading the same
+  model-generated reports and depending on the same organization for their
+  continuation may have little effective independence" ([CLAIM-1241](CLAIM-1241.md)).
+  "Formal separation is not enough." This agrees with the note of
+  2026-11-26 above. A does not take up that note's sharper point, a model
+  that conditions its conduct on which function is observing it
+  ([CASE-431](../cases.d/CASE-431.md)).
+- **Permissions depending on evaluations (§9).** A permission justified by
+  an evaluation and a safeguard: if new evidence undermines the evaluation,
+  "Permission-017 becomes a candidate for reconsideration, even though the
+  permission itself has not been edited". "It concerns whether a grant of
+  practical authority remains justified." That is A13 §3's question above,
+  turned into a dependency the record's `rests_on` already models for
+  claims. A notes the limit as this claim does: "The current Luria
+  implementation is not itself an AI sandbox, access-control system or
+  runtime enforcement engine."
+
+The later manuscript drafts in the same exchange restate the permission
+dependency almost word for word: A27 §12.2, A30 §14.2 and A34 §18.3, each
+headed "Constitutional memory". A34: "The same representational mechanism
+used to maintain intellectual commitments can participate in maintaining
+grants of practical authority." The repetition adds no support. It is one
+proposal, drafted four times. What is missing is unchanged. No entry shows
+a record carrying a permission's dependency on an evaluation, and none
+shows the reconsideration it would trigger. Filed from the same turns are
+[CLAIM-tmpk2xsa](CLAIM-tmpk2xsa.md) (alignment names six questions, and fidelity does not
+settle the rest) and [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md) (an agent can execute and question a
+constitution without authority to amend it). Both are set beside this
+claim. The quotations are A's. The note is the assistant's (Claude, in this
+session). No status change.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A64 §10.15
+
+A64 §10.15 (ChatGPT, 2026-11-30), "Dependency-aware authorization", is a
+fifth drafting of the permission dependency the note above records, and
+it adds two things the earlier drafts did not.
+
+- **Necessary grounds against corroboration.** §10.15.3: "Suppose a
+  permission is justified through one necessary safety evaluation and
+  several additional pieces of corroborating evidence. The loss of the
+  necessary evaluation can require suspension or reauthorization under the
+  declared policy. The loss of one corroborating result can weaken the
+  evidence without independently determining the same consequence. A
+  dependency-aware architecture should preserve the distinction." That is
+  the record's own split between `rests_on` and `corroborates` ([ADR-044](../decisions.d/ADR-044.md)),
+  carried from claims to permissions, and A cites [CLAIM-293](CLAIM-293.md) and [CLAIM-664](CLAIM-664.md)
+  for it: the topology of support does not fix revision, and the record
+  computes no withdrawals.
+- **Flagging is not deciding.** §10.15.4: "The architecture must
+  distinguish the identification of an affected permission from the
+  authoritative determination of its current status." [CLAIM-664](CLAIM-664.md)'s rule,
+  that retiring an entry reports its dependants and leaves their fate to
+  a judgment, is the claim-side form. §10.15.6 adds that targeted
+  reconsideration is "a form of stored constitutional work" that "does not
+  independently settle the judgments whose relevance it reveals".
+
+§10.15.5's worked example (three permissions P₁ to P₃, with their
+necessary conditions and supporting evidence, and which are affected when
+independent review lapses or an access grant is withdrawn) is a
+stipulated table. It shows what such a record would flag; it is not a
+record carrying a permission's dependency, so the gap the note above names
+stands. The two refinements belong to this claim's "dependency-aware
+correction" and change nothing in it. The note is the assistant's (Claude,
+in this session); the quotations are A's. No status change.

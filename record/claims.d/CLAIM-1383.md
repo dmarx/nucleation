@@ -28,6 +28,7 @@ date: '2026-11-27'
 line:
 - pragmatic-transport
 - distributed-agency
+- gamed-evaluators
 answers:
 - QUESTION-548
 rests_on:

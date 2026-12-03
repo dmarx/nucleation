@@ -4,13 +4,23 @@ status: Open
 formerly:
 - QUESTION-tmpildq9
 title: 'Do the concepts a language model''s workspace makes reportable across an Assistant episode share an episode-level mixture, so that an LDA-style admixture over J-lens readouts predicts their co-occurrence better than one persona selected per conversation and better than independent draws per position; does intervening on the inferred mixture change which concepts reach report while leaving the consumers that bypass the workspace unchanged; and if two models matched on persona distribution and mixture differ under such interventions, whose will-organization is that difference: the simulated Assistant''s, the network''s or the deployed system''s?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries distributed-agency as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - representation-learning
 - probabilistic-modeling
 - agency
 date: '2026-11-02'
-line: learned-structure
+line:
+- learned-structure
+- distributed-agency
 summary: >-
   From the owner's U10 and U12 of the exchange "Assess SDT Coverage"
   (2026-11-02): "the J-Space is basically this kind of LDA", and H2, not

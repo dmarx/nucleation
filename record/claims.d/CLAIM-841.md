@@ -9,7 +9,7 @@ statement: >-
   criticality: symmetry, flux, growth, coarsening, geometry and broad
   relaxation spectra each remove a characteristic scale without a tuned
   transition
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-11-22'
@@ -42,6 +42,13 @@ history:
     row rests on LIT-2969 with Kosterlitz (1974), not on Mermin–Wagner,
     and its phase is "critical" only in another sense (ARG-198). The
     readings join `grounds`. The thesis and status are unchanged.
+- version: 5
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-803, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -83,6 +90,7 @@ grounds:
 - LIT-3059
 complements:
 - CLAIM-862
+- CLAIM-803
 summary: >-
   A's, stated at A10 §6 ("Scale invariance is a mathematical property that
   can be produced by many different mechanisms. Criticality is one
@@ -96,6 +104,7 @@ summary: >-
   wording is A's (the other assistant in the exchange "Rich Get Richer
   Power Laws", A10, A23, A24, A26, A27); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-803 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 ARG-167 — Proposed; the readings of 2026-11-22 and the argument on this claim's network bullet -->
 <!-- inactive-ok-file: LIT-3041 — Deferred; the reply disputing Broido and Clauset, registered and unread -->
 <!-- inactive-ok-file: TERM-139 CLAIM-846 — filed with this claim on 2026-11-21 -->
@@ -105,7 +114,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2202 THEORY-2201 THEORY-2198 THEORY-2199 THEORY-2206 THEORY-2197 THEORY-2203 THEORY-2194 THEORY-2195 NOTE-2285 NOTE-2295 ARG-195 ARG-197 ARG-198 CLAIM-862 — Proposed, Skimmed or new; the readings of 2026-11-22, their arguments, and the claim filed beside this one -->
 <!-- inactive-ok-file: THEORY-2179 ARG-178 CLAIM-858 — Proposed or new; the reading of Bak, Tang and Wiesenfeld, the argument on this claim and the record's sandpile reproduction -->
 <!-- inactive-ok-file: CLAIM-769 — Proposed; power-law relaxation from a spread of rates -->
-<!-- inactive-ok-file: CLAIM-803 CLAIM-795 — filed from the same exchange on 2026-11-21, Proposed -->
+<!-- inactive-ok-file: CLAIM-795 — filed from the same exchange on 2026-11-21, Proposed -->
 
 # CLAIM-841: A power law alone does not indicate criticality
 

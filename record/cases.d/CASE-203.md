@@ -9,9 +9,17 @@ statement: >-
   units assigned, arrived and turned back are recorded, while a call a
   department could not answer for lack of resources is not an incident at
   all, so the data omit the failures that most concern readiness
-version: 1
+version: 2
 standing: documented
 kind: specimen
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): bears on
+    QUESTION-395, as proposed in the black-sheep section of the
+    readiness executive summary, rechecked and checked against ADR-085.
+    No other change.
 tags:
 - society-and-governance
 - operations-research
@@ -21,6 +29,8 @@ line:
 - readiness
 illustrates:
 - CLAIM-296
+bears_on:
+- QUESTION-395
 summary: >-
   Filed at the owner's request on 2026-11-04, to account for what the
   reading of the U.S. Fire Administration's NFIRS coding guidance

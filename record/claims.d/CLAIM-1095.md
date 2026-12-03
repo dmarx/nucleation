@@ -11,7 +11,7 @@ statement: >-
   apart, so the developmental comparison should observe the post-state only
   through its later responses, as a bisimulation pseudometric does, which
   keeps the separation of a learning and a suppressing organization
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -27,6 +27,13 @@ history:
     python3 -I: the table reproduces (s, t: 0, 1, 0; u, v: 0, 1, 5.4). A
     counter: its concession is written on CLAIM-1156 in the same pass
     (ADR-059).
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-384,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 role: counter
 warrant: demonstrated
 defeated_if: >-
@@ -42,6 +49,7 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - formal-apparatus
+- realizability
 objects_to:
 - CLAIM-1156
 grounds:

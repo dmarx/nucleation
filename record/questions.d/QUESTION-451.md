@@ -4,13 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmp3tgdc
 title: 'Is need frustration, as self-determination theory measures it, a process distinct from low need satisfaction, or does the evidence for the distinction rest on item keying and correlations that a single dimension would also produce?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries flourishing-and-meaning as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - motivation
 - psychometrics
 date: '2026-11-11'
 line:
 - distributed-agency
+- flourishing-and-meaning
 summary: >-
   Raised by the second by-topic reading review of 2026-11-11 ([ADR-091](../decisions.d/ADR-091.md),
   [ADR-093](../decisions.d/ADR-093.md)). Five readings of self-determination theory's measures and

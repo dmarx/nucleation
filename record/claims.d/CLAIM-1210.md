@@ -8,7 +8,7 @@ statement: >-
   Contracts include implicit ones: an unspoken understanding can form as
   expectations and assumptions built on consistently observed behaviour
   evolve into dependencies, with no agreement ever made
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -21,6 +21,14 @@ defeated_if: >-
   defeated by contracts that are explicit, nor by dependences that never
   became contracts: the claim is that the implicit route exists, not that
   every dependence takes it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): uses TERM-176, as proposed in the black-sheep sections of the
+    line summaries, rechecked and checked against ADR-085. No other
+    change.
 tags:
 - social-ontology
 - society-and-governance
@@ -35,6 +43,8 @@ complements:
 - CLAIM-1270
 - CLAIM-1212
 - CLAIM-1293
+uses:
+- TERM-176
 summary: >-
   The owner's thesis at U16 of the exchange "Memes, Contracts, and Systemic
   Normativity" (2026-11-24), after the turns on contracts between processes:
@@ -47,6 +57,7 @@ summary: >-
   implicit contract is identified by its response to perturbation) and
   [CLAIM-1212](CLAIM-1212.md) (an operative obligation is not thereby owed).
 ---
+<!-- inactive-ok-file: TERM-176 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-1216 CLAIM-1219 CLAIM-1212 CLAIM-603 CLAIM-728 LIT-3198 LIT-3259 LIT-473 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
 

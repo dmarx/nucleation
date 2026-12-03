@@ -12,7 +12,7 @@ statement: >-
   and narrative, presented and modeled selves involve representations that
   may describe a perspective, attribute it to a bearer or construct an
   owner, none of them the perspective itself
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-22'
@@ -59,6 +59,13 @@ history:
     Joins the work governance-of-becoming under ADR-104's rule, as
     stated or used in A49 Article 1 §4, Article 14 §8 (ADR-147). No
     change of title or status.
+- version: 8
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organization-of-perspective as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -78,6 +85,7 @@ tags:
 date: '2026-10-22'
 line:
 - distributed-agency
+- organization-of-perspective
 uses:
 - TERM-072
 - TERM-045

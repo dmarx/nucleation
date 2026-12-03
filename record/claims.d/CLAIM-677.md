@@ -10,7 +10,7 @@ statement: >-
   adoption, the alternatives left to those who decline it shrink, so the
   freedom an arrangement leaves is measured by what remains open to a
   non-adopter, not by what it lets adopters do
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-13'
@@ -28,6 +28,13 @@ history:
     Dated note of 2026-11-26 from the exchange "Alignment consequences
     brainstorm" (ChatGPT, 2026-11-26): A5 §2's automobile and AI
     restatement. No other change.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): bears on QUESTION-462, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,6 +63,8 @@ grounds:
 complements:
 - CLAIM-670
 - CLAIM-428
+bears_on:
+- QUESTION-462
 summary: >-
   A's, from the exchange "Analyze technological civilization trap"
   (2026-11-13), stated four times: A3 §III ("collective dependence arising

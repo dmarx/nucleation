@@ -12,7 +12,7 @@ statement: >-
   corrective function formally in place while their failures become
   correlated, so the capacity to coordinate correction is not the capacity
   to remain independently correctable
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +20,14 @@ defeated_if: >-
   processes that evaluate or correct the executive; or that, under such
   control, corrective processes stay effective when their findings go
   against the controlling authority (A40 §3.4's own test).
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): complements CLAIM-727, as proposed in the black-sheep
+    sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - law
 - society-and-governance
@@ -32,6 +40,8 @@ works:
 - governance-of-becoming
 rests_on:
 - CLAIM-1220
+complements:
+- CLAIM-727
 summary: >-
   A's critique of strong unitary executive theory in the exchange "Memes,
   Contracts, and Systemic Normativity" (2026-11-24), at the owner's U25

@@ -10,7 +10,7 @@ statement: >-
   while the correctability of its fitting remedy falls to zero, and an
   acceptance or settlement reached under the conditions the violation
   created does not by that fact authorize the violation
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-17'
@@ -18,6 +18,13 @@ history:
     Hohfeld (1913) read; his separation of legal from physical power
     is the distinction A87 §2 uses, and his theory is added to the
     claim's grounds.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries rightful-power as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -37,6 +44,7 @@ date: '2026-11-17'
 line:
 - organizational-normativity
 - distributed-agency
+- rightful-power
 rests_on:
 - CLAIM-464
 complements:
@@ -152,3 +160,7 @@ apart from suppression.
 <!-- inactive-ok-file: THEORY-1984 — new readings and theory of 2026-11-18, Proposed -->
 
 Hohfeld 1913, read ([NOTE-2071](../notes.d/NOTE-2071.md), [THEORY-1984](../theory.d/THEORY-1984.md)). A87 §2's separation of CanPhysically(A, x) from Power_N(A, Δr_B), on which the claim's "gains a wrongdoer no normative power" turns, is Hohfeld's: "a legal power (as distinguished, of course, from a mental or physical power) is the opposite of legal disability, and the correlative of legal liability" (p. 44), and one must "distinguish carefully between the legal power, the physical power to do the things necessary for the 'exercise' of the legal power, and, finally, the privilege of doing these things" (p. 52). A power's holder is the one "whose volitional control is paramount" over the change in legal relations (p. 44); a wrongdoer who makes a remedy unreachable has physical control over the world, not that. Scope: Hohfeld analyses positive legal relations and says nothing about moral claims or about correctability; that a valid claim persists while its remedy becomes unreachable is the claim's, not his. Galanter's "more rights and rules 'on the books' than can be vindicated or enforced" ([NOTE-2059](../notes.d/NOTE-2059.md), p. 122) describes the same gap between validity and effect, descriptively. No status changes.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §1
+
+A14 §1 (exchange l.4037-4064, ChatGPT, 2026-12-02), answering the owner's U8 ("relate our discussion to the right to repair."), states this claim's repair instance without citing it: "The analogy suggests that a manufacturer can sometimes fail an obligation even if it has never explicitly prohibited repair. The artifact may have been designed, documented, or provisioned in a manner that makes independent maintenance practically impossible." And: "**The absence of an explicit prohibition does not establish the presence of an effective right.**" Here the right is a liberty to repair (A14's Hohfeldian table, l.4114-4128) rather than a claim with a remedy, and what falls toward zero is the capability to exercise it (parts, information, tools), not access to a remedy; the shape is this claim's. [CLAIM-tmpwycut](CLAIM-tmpwycut.md) files A's positive repair obligation; [TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md) names the capability. No change to this claim proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

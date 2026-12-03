@@ -31,6 +31,7 @@ tags:
 date: '2026-11-27'
 line:
 - pragmatic-transport
+- gamed-evaluators
 bears_on:
 - QUESTION-547
 grounds:

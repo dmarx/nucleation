@@ -80,8 +80,10 @@ outside work, or a contributor's record elsewhere.
    evidence and permission is lost eventually, at an expected time that
    grows with a and b.
 3. With g > 0 or s > 0, (0, 0) is left with probability
-   1 − (1 − g)(1 − s) > 0 each period, so it is not absorbing; the chain
-   is irreducible and the expected stay in (0, 0) is 1/(1 − (1 − g)(1 − s)).
+   1 − (1 − g)(1 − s) > 0 each period, so it is not absorbing, and the
+   expected stay in (0, 0) is 1/(1 − (1 − g)(1 − s)). (Corrected
+   2026-12-02: the chain need not be irreducible; see the note of that
+   date.)
 4. Only a = b = 1 with g = s = 0 keeps a proposal that starts with both;
    then (1, 1) is absorbing as well, and where a proposal ends is fixed by
    where it started, which is [CLAIM-277](CLAIM-277.md)'s trust loop in its sharpest form.
@@ -145,3 +147,12 @@ def T(M):  # expected periods to reach (0,0)
 
 Proposed, demonstrated for the model as stated. In the assistant's voice;
 adopting it is the owner's call.
+
+## Note of 2026-12-02: step 3's "irreducible" corrected
+
+An audit of ChatGPT's manuscript sketch for organizational-origins-of-misalignment (its A81, and the audit `audit/A79-A85.md` in that manuscript's directory) found that step 3 said too much. With g > 0 or s > 0 the state (0, 0) is left with positive probability, as stated, but the chain is not always irreducible:
+
+- with b = s = 0, evidence is never produced, so no state with e = 1 is reached from a state with e = 0;
+- with a = b = 1, (1, 1) goes only to itself, so it is absorbing and nothing else is reached from it.
+
+Both were checked with python3 -I by reachability over the four states, against the script above; with a, b < 1 and b > 0 or s > 0 the chain is irreducible, as the table's examples are. The claim's statement and its `defeated_if` concern only whether (0, 0) absorbs, which is unchanged, and so is the table. Step 3 is reworded to drop "irreducible". The correction is the assistant's (Claude, in this session), at the owner's word of 2026-12-02 to repair what the audits found.

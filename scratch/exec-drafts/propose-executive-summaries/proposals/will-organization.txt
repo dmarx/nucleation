@@ -1,0 +1,22 @@
+drop: CLAIM-741 CASE-283 QUESTION-454 | normative judgment the blurb excludes
+drop: CLAIM-1323 CLAIM-1325 | research evaluation
+drop: CLAIM-620 CASE-230 LEAD-251 | meaning and classification
+drop: CLAIM-787 CLAIM-1072 | a measure and an interface design
+drop: CLAIM-1487 CLAIM-1480 CLAIM-1489 CLAIM-1493 TERM-207 | what pleasantness is
+drop: CLAIM-441 CLAIM-872 LEAD-054 | where flow's positivity lies
+drop: LEAD-252 | record hygiene
+add transient-support: QUESTION-504 | support taking over an agent's work
+keep: QUESTION-504 CLAIM-1139 CLAIM-769 CLAIM-661 CASE-195 LEAD-276 LEAD-298 CLAIM-1187 TERM-208 CLAIM-336 CLAIM-888 CLAIM-1491 CLAIM-1220 CLAIM-1295 CLAIM-1313 LEAD-280 CLAIM-732 CLAIM-686 CLAIM-744 TERM-179 CLAIM-1554 TERM-206 CLAIM-1345 CLAIM-1267 CASE-427 ARG-241 CLAIM-1396 CLAIM-616 CASE-116 CASE-134 CLAIM-1200 ARG-237 LEAD-227 CLAIM-627 ARG-057 CLAIM-1264 CLAIM-622 CLAIM-447 CLAIM-527 CLAIM-1469 CLAIM-1547 CLAIM-1423 CLAIM-1233 LEAD-272 CASE-435 LEAD-323 CLAIM-1104 CLAIM-1066 CLAIM-1135 CLAIM-1144 CLAIM-1152 CLAIM-1010 CLAIM-1051 CLAIM-1082 LEAD-219 CLAIM-1061 CLAIM-423 LEAD-200 CLAIM-660 CASE-244 QUESTION-455 LEAD-138 LEAD-217 CASE-014
+leave: ARG-240 | off the subject, no other line, Rejected
+leave: QUESTION-467 LEAD-124 | belongs here as much as on learning-and-inquiry / readiness
+link: CLAIM-1139 bears_on QUESTION-034
+link: CLAIM-769 complements CLAIM-169
+link: CLAIM-661 bears_on QUESTION-071
+link: CASE-195 bears_on QUESTION-372
+link: LEAD-276 advances QUESTION-071
+link: LEAD-298 advances QUESTION-090
+link: CLAIM-1187 complements CLAIM-541
+link: CLAIM-1566 uses TERM-208
+link: CLAIM-1487 uses TERM-207
+keep: CASE-419 | withdrawn drop: ADR-085 keeps this line
+keep: CLAIM-1122 CLAIM-1191 LEAD-224 | withdrawn drop: every line that held it dropped it; its first line keeps it

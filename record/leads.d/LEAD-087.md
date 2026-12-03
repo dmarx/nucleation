@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpewble
 title: 'Run the study of perspective without collective agency, after saying in advance what distinguishes a shared perspective from correlated responses'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -13,6 +13,13 @@ history:
     (TERM-149, TERM-148) and CASE-145 run (CASE-362,
     CLAIM-945, CLAIM-946). Status and stage are unchanged;
     marking the lead Done is the owner's call.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries organization-of-perspective as well, as proposed in
+    the black-sheep sections of the line summaries, rechecked and
+    checked against ADR-085. No other change.
 stage: specified
 priority: medium
 method:
@@ -25,6 +32,7 @@ tags:
 date: '2026-11-19'
 line:
 - distributed-agency
+- organization-of-perspective
 advances:
 - QUESTION-260
 - CLAIM-418

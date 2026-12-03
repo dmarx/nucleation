@@ -15,7 +15,7 @@ statement: >-
   to centuries where it does not, the resource-reversed and same-institution
   pairs cutting against the rival that only the evidence differed; small-N,
   chosen not sampled, illustrative not powered
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
@@ -24,6 +24,13 @@ history:
     lead worker. Pairs, tally script, tests and sources are committed under
     scratch/studies/lead-129/; the load-bearing procedural facts were checked
     against public standards-body pages that day. No downloads are committed.
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries self-correction as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 standing: documented
 kind: executed-study
 tags:
@@ -34,6 +41,7 @@ date: '2026-11-22'
 line:
 - dependence-and-domination
 - organizational-normativity
+- self-correction
 illustrates:
 - CLAIM-685
 bears_on:

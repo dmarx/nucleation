@@ -17,6 +17,7 @@ tags:
 date: '2026-11-27'
 line:
 - pragmatic-transport
+- gamed-evaluators
 draws_on:
 - THEORY-2324
 summary: >-

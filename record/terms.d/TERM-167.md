@@ -11,7 +11,7 @@ statement: >-
   at every moment, an affordable route that stays within transition
   safeguards to some viable alternative organization after any declared
   contingency
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-26'
@@ -30,12 +30,22 @@ history:
     readiness constraint is not a kernel, and thresholds the
     governed state can lower make every state viable. The definition
     is unchanged.
+- version: 4
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility, readiness as well, as proposed in the black-
+    sheep section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 tags:
 - society-and-governance
 - control-theory
 - mathematics
 date: '2026-11-22'
-line: realizability
+line:
+- realizability
+- governing-possibility
+- readiness
 complements:
 - TERM-115
 summary: A36 of the exchange "Explain First Contact RL" (ChatGPT, second share

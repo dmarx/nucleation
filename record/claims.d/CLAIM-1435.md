@@ -14,7 +14,7 @@ statement: >-
   occasions; so segregation can cure incoherence only by opening cycles,
   and context collapse, or a role carried across contexts, can make a self
   incoherent without any two of its presentations ever clashing
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -25,6 +25,15 @@ defeated_if: >-
   instance; or that people's felt or social incoherence tracks pairwise
   clashes only, and never arises from a cycle of consistent pairs. Not
   defeated by the rarity of such cycles, which the claim does not deny.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries evidence-for-experience as well, at ADR-085: it bears on
+    QUESTION-255, whose first line is evidence-for-experience, so it
+    takes part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - self
 - contextuality
@@ -32,6 +41,7 @@ tags:
 date: '2026-11-26'
 line:
 - distributed-agency
+- evidence-for-experience
 rests_on:
 - CLAIM-153
 - CLAIM-196

@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmpz5twh
 title: 'When automation changes a consequential action from proceeding only on affirmative approval to proceeding unless someone vetoes it, with the reviewer, information, authority and capacity held fixed, what changes in the capacity to prevent harm, in who bears the burden of preventing it, and in whether nonintervention may be read as authorization?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -13,6 +13,13 @@ history:
     its CASE-290 (a proposed study of a fall in complaints) bears on
     this question's last part and is distinct from it; a sentence added. No
     change of status or title.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries dependence-and-domination as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - society-and-governance
 - philosophy-of-technology
@@ -20,6 +27,7 @@ tags:
 date: '2026-11-16'
 line:
 - distributed-agency
+- dependence-and-domination
 summary: >-
   From A23 §8 of the exchange "Assess Depp Heard Abuse" (2026-11-15): "In
   an ordinary procedure, a consequential action might require affirmative

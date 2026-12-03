@@ -11,7 +11,7 @@ statement: >-
   genes, a father's exposure before conception removes the womb but leaves
   his rearing and the group, and a pregnant grandmother's exposure removes
   none; no study found combines designs so as to remove all of them
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -24,11 +24,21 @@ defeated_if: >-
   children; or a showing that one of the designs mapped here removes a
   route this claim says it leaves. Further associations in designs that
   leave a route open, however large, do not defeat it.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries the new line inherited-trauma first, at ADR-tmp3ms1i (the
+    owner's word of 2026-12-02, "file the new lines"). Its earlier line,
+    distributed-agency, stays second: the executive summary of that line
+    proposed dropping it, and that drop is still the owner's to decide.
+    No other change.
 tags:
 - psychopathology-and-treatment
 - natural-sciences
 date: '2026-11-23'
 line:
+- inherited-trauma
 - distributed-agency
 rests_on:
 - CLAIM-1182

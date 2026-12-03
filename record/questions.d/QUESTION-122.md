@@ -4,7 +4,7 @@ status: Open
 formerly:
 - QUESTION-tmp124n3
 title: 'Can a deep network during training have meaningful affect-like states, such as frustration of its demands, and to which unit, the network, the network–optimizer pair or the training process, would they belong?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -15,12 +15,21 @@ history:
     on 2026-10-23 and QUESTION-059 is Open from 2026-11-11; both now
     say so, and the directive naming QUESTION-059 is dropped. The
     question is unchanged. No other change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries distributed-agency as well, as proposed in the black-
+    sheep sections of the line summaries, rechecked and checked against
+    ADR-085. No other change.
 tags:
 - emotion-and-affect
 - learning-theory
 - agency
 date: '2026-10-18'
-line: learned-structure
+line:
+- learned-structure
+- distributed-agency
 summary: >-
   The owner's, U30 of the exchange of 2026-10-17: "the possibility of
   meaningful affective states attributable to a deep neural network

@@ -4,7 +4,7 @@ status: Proposed
 formerly:
 - CLAIM-tmpe8qb2
 title: 'The coupled relations compose into one ecology; they are not reducible to one fundamental dyad'
-version: 1
+version: 2
 role: counter
 warrant: interpretive
 objects_to:
@@ -12,6 +12,15 @@ objects_to:
 bears_on:
 - QUESTION-555
 - QUESTION-556
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries organizational-affect as well, at ADR-085: it bears on
+    QUESTION-556, whose first line is organizational-affect, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 tags:
 - complex-systems
 - economics
@@ -20,6 +29,7 @@ date: '2026-11-28'
 line:
 - learning-and-inquiry
 - distributed-agency
+- organizational-affect
 statement: >-
   Production–consumption, supply–demand, wanting–liking, question–answer
   and curation are distinguishable relations, each possibly

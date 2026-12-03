@@ -4,12 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmpbumel
 title: 'When does a cache replacement value based on distance from the current query beat recency-based eviction: does a competitive analysis, or an analysis under a stated distribution of query paths, say so, and do experiments in another system that vary cycle length relative to cache size recover the crossover with MRU?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    #918): carries nucleating-argument as well, as proposed in the
+    black-sheep sections of the line summaries, rechecked and checked
+    against ADR-085. No other change.
 tags:
 - databases
 - operations-research
 date: '2026-10-30'
-line: distributed-agency
+line:
+- distributed-agency
+- nucleating-argument
 summary: >-
   The promotion condition formerly on [THEORY-375](../theory.d/THEORY-375.md), moved here when the
   status review of 2026-10-30 promoted it under [ADR-065](../decisions.d/ADR-065.md). Dar et al.'s

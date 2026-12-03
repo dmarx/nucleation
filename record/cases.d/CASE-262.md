@@ -104,3 +104,36 @@ study of one skill does not measure. A favours Model C "provisionally" and
 says the preference "must remain empirically revisable"; this case is the
 kind of evidence that would revise it, for the skill learned and not for
 the school. Nothing is filed from the example; the case is unchanged.
+
+## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A69 §§12.14.7 and 12.14.8
+
+A69 §12.14.7 of the exchange "Branch · Branch · Propose Executive
+Summaries" (ChatGPT, 2026-11-30 to 2026-12-01) cites this case correctly
+("comparing substitutive assistance, capacity-first assistance and
+unassisted practice") and says "The broader organizational program requires
+additional conditions": a service that does the work while supplying
+"transparent and independently inspectable infrastructure", one that keeps
+"its rationale and dependencies", one directed at "developing the
+consumer's governing capacities", and one that automates "both production
+and the presentation of constitutional alternatives". §12.14.8 adds four
+conditions of assessment, at intervals: "with the complete service
+available"; "with the productive assistant withdrawn but the retained
+infrastructure available"; "with an alternative independently supplied
+assistant"; and "without the accumulated external apparatus where such
+withdrawal is appropriate and ethical". "They can identify what the
+participant has learned, what remains externalized, what transfers across
+providers and what depends upon one particular organization. The
+unassisted condition should not be treated as the sole normative
+standard."
+
+These extend the design; they do not change what it tests. This case
+measures unassisted performance during and after withdrawal, which is A69's
+fourth condition only. The second and third would separate capability left
+in the learner from capability left in a portable apparatus and from
+capability tied to one provider, which is [CLAIM-675](../claims.d/CLAIM-675.md)'s question (judge
+support by the capabilities it leaves) asked of an apparatus as well as a
+person. The extra arms change the object from one practised skill to a
+service relationship, so they would make a different, larger study. The
+owner's U13 leaves further research to future work, so nothing is filed as
+a lead; adding the arms waits on the owner. The note is the assistant's
+(Claude, in this session), the quotations A's.

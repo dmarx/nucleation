@@ -34,6 +34,7 @@ line:
 - transient-support
 - organizational-affect
 - dependence-and-domination
+- gamed-evaluators
 complements:
 - CLAIM-600
 uses:
@@ -52,6 +53,7 @@ summary: >-
   model". The wording is A's (ChatGPT, in the exchange "Explain Questions
   Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpwtzvu CLAIM-tmpra2ym — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1479 TERM-195 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1476: Curation can substitute for its receivers' appraisal or develop it
@@ -90,3 +92,30 @@ interdependence preserves answerability and revisability."
 - [TERM-195](../terms.d/TERM-195.md) names what developmental curation develops; [CLAIM-1479](CLAIM-1479.md) is the same
   distinction for affective communication in general.
 - [LEAD-324](../leads.d/LEAD-324.md) carries A18 §16's experiment.
+
+## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §18
+
+A12 §18, on the owner's U7, extends this claim from curation to AI
+assistance. "One is to make the human's cognitive contribution
+progressively unnecessary. The other is to make particular forms of
+assistance progressively unnecessary by developing the human's
+capabilities and the shared infrastructure through which those
+capabilities are exercised." Its table: substitutive assistance "Supplies
+conclusions", "Retains important context within the assistant",
+"Encourages continued consultation", "Can increase dependence on the
+assistant"; generative assistance "Develops access to reasons",
+"Externalizes relevant context into shared resources", "Makes previously
+supplied assistance reusable", "Can distribute capabilities across the
+collaboration". A states this claim's test correctly: what recipients can
+do "after the intervention is withdrawn", and "Agreement with the curator
+is not sufficient evidence."
+
+Bearing: an extension in A's voice, from appraisal to assistance in
+general, with one added row the claim lacks: where context is kept, in the
+assistant or in shared resources. The record holds the governing-capacity
+form of the substitutive side in [CLAIM-tmpwtzvu](CLAIM-tmpwtzvu.md), and the persistence of
+what the shared record keeps across model replacement in [CLAIM-tmpra2ym](CLAIM-tmpra2ym.md),
+which A12 §18's "Luria as an alternative to assistant-centered
+dependence" restates. A relation from this claim to those is not proposed
+here; it would be the owner's call. The note is the assistant's (Claude,
+in this session), reporting A's (ChatGPT's) text.

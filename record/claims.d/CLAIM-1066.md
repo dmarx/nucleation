@@ -12,7 +12,7 @@ statement: >-
   is indexed to the timescales of the demands it must answer, and governance
   maintains a fit between the spectrum of its modes and the temporal
   structure of those demands
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -21,6 +21,13 @@ history:
     manuscript from the exchange "Explain First Contact RL": A48 §15
     states it: a mode spectrum appropriate to the demands. No other
     change.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    governing-possibility as well, as proposed in the black-sheep
+    section of the realizability executive summary, rechecked and
+    checked against ADR-085. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: An organization whose identity is carried by fast modes, or by
@@ -37,6 +44,7 @@ date: '2026-11-22'
 line:
 - will-organization
 - realizability
+- governing-possibility
 rests_on:
 - CLAIM-1104
 - CLAIM-331

@@ -161,3 +161,28 @@ synthesis-review skill's stage 4, and is not done here. Whether the
 account is Current is also before the owner in the manuscript's standing
 review. Bearing: a note; no change to `integrates`, the title or the
 status. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-02: the exchange "Propose Executive Summaries", A18 §4
+
+
+A18 §4 (ChatGPT, 2026-11-30) drafts a version 3 of this account, the
+revision the note above says is due. It is input to that synthesis review,
+not the revision. It adds [CASE-326](../cases.d/CASE-326.md), [CLAIM-891](../claims.d/CLAIM-891.md), [CLAIM-892](../claims.d/CLAIM-892.md), [CLAIM-1319](../claims.d/CLAIM-1319.md) and
+[ARG-246](../arguments.d/ARG-246.md) to `integrates`, and gives [CLAIM-761](../claims.d/CLAIM-761.md) and [CLAIM-760](../claims.d/CLAIM-760.md) as Active. The
+assistant checked its figures against [CASE-326](../cases.d/CASE-326.md) and [CLAIM-892](../claims.d/CLAIM-892.md) (the erosion
+term εc[(1 − π) + π(σδ + φ)], and the cockpit and filing pairs 11.8/18,
+9.3/6, 34/45, 46/45, 45/45); they match. Three things a revision built
+from the draft must fix:
+
+- **[CLAIM-605](../claims.d/CLAIM-605.md).** The draft's prose drops [CLAIM-605](../claims.d/CLAIM-605.md) (Active, the withdrawal
+  deadline), which this account cites and integrates. Keep it.
+- **Standing.** The draft says [CLAIM-755](../claims.d/CLAIM-755.md) "demonstrates" the separation of
+  economic from dynamical timescales and gives [CLAIM-756](../claims.d/CLAIM-756.md) as "the proposed
+  account". Both are Proposed with warrant demonstrated. The revision
+  should say so, as it does for [CLAIM-891](../claims.d/CLAIM-891.md).
+- **Voice.** The draft's wording is A's. Its one sentence beyond its
+  components, that the fixed-parameter erosion result need not hold where
+  erosion impairs verification, is held by [ARG-246](../arguments.d/ARG-246.md) and [CLAIM-1319](../claims.d/CLAIM-1319.md), and
+  should cite them.
+
+No change to `integrates`, the title or the status.

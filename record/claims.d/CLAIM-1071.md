@@ -13,7 +13,7 @@ statement: >-
   and with feedback prediction is not enough, since in the record's one
   worked channel no predictive agent is efficient and the efficient agent
   forgets its actions
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -26,6 +26,14 @@ history:
     drive gives H(X_t|X_{t+1}) > 0), and THEORY-026's identity is an
     average per switch. The claim is kept Proposed; see the note of this
     date.
+- version: 3
+  date: '2026-12-02'
+  note: >-
+    Carries learned-structure as well, at ADR-085: it bears on
+    QUESTION-494, whose first line is learned-structure, so it takes
+    part in that line's argument. Applied in the ADR-085 sweep of
+    2026-12-02, which brought the record into line with the rule. No
+    other change.
 role: supposed
 warrant: interpretive
 defeated_if: A model of acting with feedback in which the efficient agents
@@ -41,6 +49,7 @@ date: '2026-11-23'
 line:
 - will-organization
 - formal-apparatus
+- learned-structure
 grounds:
 - THEORY-026
 complements:

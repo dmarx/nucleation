@@ -14,6 +14,7 @@ date: '2026-11-27'
 line:
 - learned-structure
 - pragmatic-transport
+- gamed-evaluators
 summary: >-
   The owner, 2026-11-27: "double click on LLM sycophancy and research into
   what potentially drives its emergence". Sycophancy is the hinge of the

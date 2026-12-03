@@ -33,6 +33,7 @@ bears_on:
 - QUESTION-128
 corroborates:
 - CLAIM-650
+- CLAIM-1520
 summary: >-
   Millikan (2009), "Biosemantics", [LIT-3103](../literature.d/LIT-3103.md), read in [NOTE-2324](../notes.d/NOTE-2324.md)
   from her pre-print. Her own short statement of the selection-based
@@ -111,3 +112,7 @@ current settings (selection through learning)" (p. 5).
   [CLAIM-920](../claims.d/CLAIM-920.md).
 - **[THEORY-1605](THEORY-1605.md)** uses Millikan's term "pushmi-pullyu"; this is its
   source's own statement.
+
+## Note of 2026-12-02: corroborates [CLAIM-1520](../claims.d/CLAIM-1520.md)
+
+[CLAIM-1520](../claims.d/CLAIM-1520.md) names Millikan's producer–consumer biosemantics, with Marx's Grundrisse, as a precedent for its family of reciprocally specifying and realizing processes. On this reading a producer and a consumer were shaped together, by selection or learning, to cooperate through a sign, and what the consumer needs fixes what the producer's output must map onto: one member of the family the claim lists (expression and interpretation), with reciprocal constraint and developmental coupling, worked out independently of it. This reading now carries `corroborates` to the claim ([ADR-058](../decisions.d/ADR-058.md)). It is evidence for one member, not for the family, and the claim does not rest on it. Added at the provenance repair of 2026-12-02. No status changes.

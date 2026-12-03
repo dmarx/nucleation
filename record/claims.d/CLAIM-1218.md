@@ -7,7 +7,7 @@ title: 'A meme can be a nucleation site'
 statement: >-
   A meme can act as a nucleation site: a seed around which beliefs,
   practices and relations organize, and not only a unit that copies itself
-version: 1
+version: 2
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -17,6 +17,14 @@ defeated_if: >-
   copies do not themselves make up; or that the organizations said to
   form around a meme form at the same rate and in the same shape where
   the meme is absent.
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Carries realizability as well, at ADR-085: it bears on QUESTION-380,
+    whose first line is realizability, so it takes part in that line's
+    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
+    the record into line with the rule. No other change.
 tags:
 - cultural-evolution
 - complex-systems
@@ -25,6 +33,7 @@ date: '2026-11-24'
 line:
 - distributed-agency
 - pragmatic-transport
+- realizability
 works:
 - governance-of-becoming
 complements:
