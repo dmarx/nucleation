@@ -49,6 +49,7 @@ corroborates:
 bears_on:
 - QUESTION-517
 ---
+<!-- inactive-ok-file: THEORY-tmpazhd8 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: THEORY-157 — Proposed; named as the general sufficiency result this is an instance of, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 <!-- inactive-ok-file: TERM-146 — Proposed; the term filed from the reading of Shalizi and Moore, 2026-11-22 -->
@@ -152,3 +153,9 @@ prescient partition", and the least complex. Their emergence relation
 ([TERM-146](../terms.d/TERM-146.md), now filed) compares E/Cµ across two such partitions;
 this account's bound E ≤ Cµ keeps that efficiency in [0, 1]. Status
 unchanged.
+
+## Note of 2026-12-03: widened to channels
+
+Barnett and Crutchfield (THEORY-tmpazhd8) carry the coarsest-prescient
+result to channels, with prescience at every finite length, as this
+account's repair needs. It extends this account.

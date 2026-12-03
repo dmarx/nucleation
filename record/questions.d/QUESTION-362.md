@@ -19,6 +19,7 @@ summary: >-
   names several things. This question separates them so that the record
   can investigate each without presupposing that one is fundamental.
 ---
+<!-- inactive-ok-file: ARG-tmpdrg67 THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: CASE-384 CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-519 TERM-086 — Proposed; the thesis and the term this question sorts, cited as open -->
 
@@ -135,3 +136,14 @@ table.
 
 It does not answer the question. It is one tabular, deterministic
 instance of each row.
+
+## Note of 2026-12-03: Richens and Everitt 2024, read, and a developmental counterpart
+
+The earlier, causal instance of the Richens line (LIT-tmpatr1o,
+NOTE-tmpvrr5m) adds causal structure to the "behaviourally encoded" row:
+robustness to every mixture of local interventions fixes the graph and
+joint over the utility's ancestors from the policy (THEORY-tmpzibgp). As
+with the 2025 paper, the reconstructor is outside, so recoverable is still
+not available. A synthesis pasted the same day proposes the developmental
+counterpart of this question, filed as QUESTION-tmpddgdb; the support it
+claims from these results is rejected as an analogy in ARG-tmpdrg67.

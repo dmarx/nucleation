@@ -33,6 +33,7 @@ summary: >-
   not say whether a compact implementation must have a separable
   predictive part.
 ---
+<!-- inactive-ok-file: THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: THEORY-092 — Proposed; Block's argument, cited as open -->
 
 # THEORY-1260: Extractable world models needn't be inside agents
@@ -93,3 +94,11 @@ theorem distinguishes it from a planner with an explicit model.
   agent.
 - **Anything beyond its scope.** Full observation, finite stationary
   communicating environments, deterministic policies ([THEORY-1249](THEORY-1249.md)).
+
+## Note of 2026-12-03: the same holds of the 2024 paper
+
+Richens and Everitt's 2024 theorem (THEORY-tmpzibgp) constrains only the
+shift-conditioned policy: its oracle "does not specify how this policy is
+generated". So this account's point carries over. Its reader adds that the
+mixture weights are real-valued, so a finite table only approximates the
+map, and the approximate theorem then covers it.
