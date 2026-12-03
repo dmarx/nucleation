@@ -25,11 +25,11 @@ corroborates:
 bears_on:
 - QUESTION-517
 summary: >-
-  Littman, Sutton & Singh (2001), LIT-tmpdabcb, read in NOTE-tmpho0ot.
+  Littman, Sutton & Singh (2001), [LIT-tmpdabcb](../literature.d/LIT-tmpdabcb.md), read in [NOTE-tmpho0ot](../notes.d/NOTE-tmpho0ot.md).
   Active: a constructive proof read in full, Lemma 1 and the projection
   step followed. It supplies the action-conditional, finite-dimensional
   side of the predictive-state construction; minimality is the
-  causal-state results' (THEORY-756, THEORY-tmpazhd8).
+  causal-state results' ([THEORY-756](THEORY-756.md), [THEORY-tmpazhd8](THEORY-tmpazhd8.md)).
 ---
 <!-- inactive-ok-file: THEORY-tmpazhd8 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
@@ -37,8 +37,8 @@ summary: >-
 
 ## Source
 
-Littman, Sutton and Singh (2001), LIT-tmpdabcb, §§1–3, Theorem 1 and its
-proof (pp. 1557–1559); read in NOTE-tmpho0ot.
+Littman, Sutton and Singh (2001), [LIT-tmpdabcb](../literature.d/LIT-tmpdabcb.md), §§1–3, Theorem 1 and its
+proof (pp. 1557–1559); read in [NOTE-tmpho0ot](../notes.d/NOTE-tmpho0ot.md).
 
 ## What was actually shown
 

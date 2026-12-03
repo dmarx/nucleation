@@ -14,11 +14,11 @@ summary: >-
   From the synthesis the owner pasted on 2026-12-03 for filing, another
   assistant's (A's) turn on developmental prediction and causal
   organization. A reports it as the owner's intuition: that the
-  development of the predictive capacity CLAIM-1580 calls intelligence
+  development of the predictive capacity [CLAIM-1580](../claims.d/CLAIM-1580.md) calls intelligence
   could serve as "an observable measure of otherwise private causal-model
   acquisition". The owner's own words are not in the paste, so the
   question is filed in A's wording of it. It is the developmental
-  counterpart of QUESTION-362: there, what competence across goals
+  counterpart of [QUESTION-362](QUESTION-362.md): there, what competence across goals
   implies about a world model; here, what prediction across acquisitions
   implies about a model of development.
 ---
@@ -28,7 +28,7 @@ summary: >-
 
 ## The question
 
-CLAIM-1580 defines intelligence by a model's accuracy in mapping an
+[CLAIM-1580](../claims.d/CLAIM-1580.md) defines intelligence by a model's accuracy in mapping an
 inquiry's present question distribution to the one it will reach,
 including by acquiring a new capability. A asks what that accuracy
 implies about what the learner has acquired: "what accurate developmental
@@ -41,15 +41,15 @@ observable measure of otherwise private causal-model acquisition".
 A separates three targets, and an answer must say which it reaches:
 
 1. that accurate prediction bounds the loss of distinctions relevant to
-   the tested interventions (CLAIM-tmp80rky; the record's construction is
-   TERM-062's);
+   the tested interventions ([CLAIM-tmp80rky](../claims.d/CLAIM-tmp80rky.md); the record's construction is
+   [TERM-062](../terms.d/TERM-062.md)'s);
 2. that it bounds the error of a causal model recoverable from the
-   predictions (CLAIM-tmplaotx, CASE-tmpgb2lj);
+   predictions ([CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md), [CASE-tmpgb2lj](../cases.d/CASE-tmpgb2lj.md));
 3. that it shows a particular modeling mechanism realized inside the
-   learner, which neither of the first two does (CLAIM-519, THEORY-1260).
+   learner, which neither of the first two does ([CLAIM-519](../claims.d/CLAIM-519.md), [THEORY-1260](../theory.d/THEORY-1260.md)).
 
 It must also say relative to which family of interventions, since every
-answer of kinds 1 and 2 is relative to it (CLAIM-574, CLAIM-1578).
+answer of kinds 1 and 2 is relative to it ([CLAIM-574](../claims.d/CLAIM-574.md), [CLAIM-1578](../claims.d/CLAIM-1578.md)).
 
 ## Voice
 

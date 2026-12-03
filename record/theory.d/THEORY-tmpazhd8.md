@@ -34,10 +34,10 @@ extends:
 corroborates:
 - CLAIM-152
 summary: >-
-  Barnett & Crutchfield (2015), LIT-tmpnfcqf, read in NOTE-tmpq3ewe.
+  Barnett & Crutchfield (2015), [LIT-tmpnfcqf](../literature.d/LIT-tmpnfcqf.md), read in [NOTE-tmpq3ewe](../notes.d/NOTE-tmpq3ewe.md).
   Proposed: the reader followed the proofs, but the paper's own measure
   theory is loose where input processes give some pasts zero weight. It
-  widens THEORY-756's coarsest-prescient result from processes to
+  widens [THEORY-756](THEORY-756.md)'s coarsest-prescient result from processes to
   channels, and it is the construction behind the synthesis's
   developmental predictive state, with inputs exogenous.
 ---
@@ -46,8 +46,8 @@ summary: >-
 
 ## Source
 
-Barnett and Crutchfield (2015), LIT-tmpnfcqf, Eq. 9, Props. 5–6,
-Theorem 1, Lemma 1 and Theorems 2–3 (pp. 12–17); read in NOTE-tmpq3ewe.
+Barnett and Crutchfield (2015), [LIT-tmpnfcqf](../literature.d/LIT-tmpnfcqf.md), Eq. 9, Props. 5–6,
+Theorem 1, Lemma 1 and Theorems 2–3 (pp. 12–17); read in [NOTE-tmpq3ewe](../notes.d/NOTE-tmpq3ewe.md).
 
 ## What was actually shown
 

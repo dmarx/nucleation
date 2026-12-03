@@ -39,8 +39,8 @@ summary: >-
   developmental. A says the record's account "primarily concerns the
   fourth, with the fifth emerging when the learner can investigate and
   transform its own susceptibility". The record already separates the
-  learner's operational, developmental and inquiry frontiers (CLAIM-754)
-  and five senses of "world model" (QUESTION-362). What this adds is that
+  learner's operational, developmental and inquiry frontiers ([CLAIM-754](CLAIM-754.md))
+  and five senses of "world model" ([QUESTION-362](../questions.d/QUESTION-362.md)). What this adds is that
   modeling a frontier and having it come apart. A's coach models another's
   development, not its own; see the note below. The wording is A's;
   adopting it is the owner's call.
@@ -69,17 +69,17 @@ necessarily a comprehensive world simulator".
 
 ## Where the record holds it
 
-- CLAIM-754: a learner's operational, developmental and inquiry frontiers
+- [CLAIM-754](CLAIM-754.md): a learner's operational, developmental and inquiry frontiers
   move separately. This claim moves the separation from what a learner
   can do to what a model predicts about it.
-- QUESTION-362's five notions of a world model sort what is attributed
+- [QUESTION-362](../questions.d/QUESTION-362.md)'s five notions of a world model sort what is attributed
   and how it would be established. A's five sort the object predicted.
   The two tables are orthogonal.
 
 ## A note on the coach (the assistant's)
 
 The coach shows that a model of a learner's development can exist apart
-from the learner's competence. CLAIM-1580 concerns an inquirer's model of
+from the learner's competence. [CLAIM-1580](CLAIM-1580.md) concerns an inquirer's model of
 its own inquiry. A's reflexive row is the case the account needs, and the
 coach does not show that it dissociates from the domain model in one
 learner. The player who cannot tell what training would help is the

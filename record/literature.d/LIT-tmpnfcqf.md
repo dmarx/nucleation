@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-03 (NOTE-tmpq3ewe) from arXiv 1412.2690v3, which conforms to
+  read 2026-12-03 ([NOTE-tmpq3ewe](../notes.d/NOTE-tmpq3ewe.md)) from arXiv 1412.2690v3, which conforms to
   the published version; worth reading for the causal states of a channel,
   grouped by the law of future outputs given every future input, with
-  optimality theorems parallel to LIT-1126's (THEORY-tmpazhd8)
+  optimality theorems parallel to [LIT-1126](LIT-1126.md)'s ([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md))
 title: 'Computational Mechanics of Input–Output Processes: Structured Transformations and the ε-Transducer'
 version: 2
 history:
@@ -58,7 +58,7 @@ summary: >-
 
 Barnett, N., & Crutchfield, J. P. (2015). Computational mechanics of input–output processes: Structured transformations and the ε-transducer. *Journal of Statistical Physics*, 161(2), 404–451. doi:10.1007/s10955-015-1327-5. arXiv:1412.2690.
 
-Read in NOTE-tmpq3ewe; its account is THEORY-tmpazhd8.
+Read in [NOTE-tmpq3ewe](../notes.d/NOTE-tmpq3ewe.md); its account is [THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md).
 
 ## Key takeaways
 
@@ -70,9 +70,9 @@ Read in NOTE-tmpq3ewe; its account is THEORY-tmpazhd8.
 
 ## Standing in the record
 
-The channel instance of TERM-062, beside the ε-machine and υ-machine
-(LIT-1126, THEORY-820). Read because the pasted synthesis's developmental
+The channel instance of [TERM-062](../terms.d/TERM-062.md), beside the ε-machine and υ-machine
+([LIT-1126](LIT-1126.md), [THEORY-820](../theory.d/THEORY-820.md)). Read because the pasted synthesis's developmental
 predictive state is this construction with formative interventions as
 inputs; the reading shows that the construction's interventional reading
-fails when the learner chooses its own inputs (CLAIM-tmpix6ba,
-CLAIM-tmpwvyl8).
+fails when the learner chooses its own inputs ([CLAIM-tmpix6ba](../claims.d/CLAIM-tmpix6ba.md),
+[CLAIM-tmpwvyl8](../claims.d/CLAIM-tmpwvyl8.md)).

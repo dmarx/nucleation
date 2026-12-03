@@ -65,27 +65,27 @@ history versus generative-model state.
 
 ## Bearing on the record
 
-- **TERM-062 and THEORY-756.** The PSR is the action-conditional analogue
+- **[TERM-062](../terms.d/TERM-062.md) and [THEORY-756](../theory.d/THEORY-756.md).** The PSR is the action-conditional analogue
   of a causal state. This paper bounds PSR size from above; the
   coarsest-partition property is the causal-state result, which the
-  record holds for uncontrolled processes (THEORY-756) and, for channels,
-  in THEORY-tmpazhd8.
-- **CLAIM-152.** Corroborated: sufficiency is "for the environment", that
+  record holds for uncontrolled processes ([THEORY-756](../theory.d/THEORY-756.md)) and, for channels,
+  in [THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md).
+- **[CLAIM-152](../claims.d/CLAIM-152.md).** Corroborated: sufficiency is "for the environment", that
   is, for all tests; a smaller test family gives a different partition.
-- **CLAIM-401.** Fits it: the target is named (all tests, every
+- **[CLAIM-401](../claims.d/CLAIM-401.md).** Fits it: the target is named (all tests, every
   horizon), and linearity is a separate restriction on the representation.
-- **QUESTION-517.** Adds the linear PSR dimension as a further predictive
+- **[QUESTION-517](../questions.d/QUESTION-517.md).** Adds the linear PSR dimension as a further predictive
   dimension, bounded by POMDP states.
-- **THEORY-256.** An empirical counterpart to the paper's conjecture that
+- **[THEORY-256](../theory.d/THEORY-256.md).** An empirical counterpart to the paper's conjecture that
   factored systems have additively sized PSRs.
-- **CLAIM-tmp80rky.** The synthesis's developmental predictive state is
+- **[CLAIM-tmp80rky](../claims.d/CLAIM-tmp80rky.md).** The synthesis's developmental predictive state is
   this construction with acquisitions as actions. Its Proposition uses
   none of the paper's substance (finite dimension, linearity, update), and
-  with a restricted family it is a target-relative partition (CLAIM-152),
+  with a restricted family it is a target-relative partition ([CLAIM-152](../claims.d/CLAIM-152.md)),
   not a PSR; with every test it is the set of distinct PSR states. The
   2ε bound has no counterpart here.
-- **LIT-2056.** Cited (p. 1558) for the POMDP; the PSR is offered as the
-  alternative to its belief state (THEORY-1395).
+- **[LIT-2056](../literature.d/LIT-2056.md).** Cited (p. 1558) for the POMDP; the PSR is offered as the
+  alternative to its belief state ([THEORY-1395](../theory.d/THEORY-1395.md)).
 
 ## Limitations
 

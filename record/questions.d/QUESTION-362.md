@@ -139,11 +139,11 @@ instance of each row.
 
 ## Note of 2026-12-03: Richens and Everitt 2024, read, and a developmental counterpart
 
-The earlier, causal instance of the Richens line (LIT-tmpatr1o,
-NOTE-tmpvrr5m) adds causal structure to the "behaviourally encoded" row:
+The earlier, causal instance of the Richens line ([LIT-tmpatr1o](../literature.d/LIT-tmpatr1o.md),
+[NOTE-tmpvrr5m](../notes.d/NOTE-tmpvrr5m.md)) adds causal structure to the "behaviourally encoded" row:
 robustness to every mixture of local interventions fixes the graph and
-joint over the utility's ancestors from the policy (THEORY-tmpzibgp). As
+joint over the utility's ancestors from the policy ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)). As
 with the 2025 paper, the reconstructor is outside, so recoverable is still
 not available. A synthesis pasted the same day proposes the developmental
-counterpart of this question, filed as QUESTION-tmpddgdb; the support it
-claims from these results is rejected as an analogy in ARG-tmpdrg67.
+counterpart of this question, filed as [QUESTION-tmpddgdb](QUESTION-tmpddgdb.md); the support it
+claims from these results is rejected as an analogy in [ARG-tmpdrg67](../arguments.d/ARG-tmpdrg67.md).

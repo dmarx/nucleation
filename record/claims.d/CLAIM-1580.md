@@ -104,12 +104,12 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
 A synthesis the owner pasted on 2026-12-03 (another assistant's, A's)
 proposes that the accuracy this claim names is evidence of acquired causal
 organization, relative to a separating family of formative interventions.
-Filed from it: the question QUESTION-tmpddgdb; the readings that
-predicting under an acquisition is interventional (CLAIM-tmpfrow0) and
-that chosen acquisitions confound it (CLAIM-tmpix6ba); the weak and strong
-results (CLAIM-tmp80rky, CLAIM-tmplaotx); and A's closing thesis, restated
-(CLAIM-tmp410v9), which rests on this claim. The readings of Richens and
-Everitt (THEORY-tmpzibgp), Littman, Sutton and Singh (THEORY-tmpbmzfu) and
-Barnett and Crutchfield (THEORY-tmpazhd8) bear on this claim by analogy
+Filed from it: the question [QUESTION-tmpddgdb](../questions.d/QUESTION-tmpddgdb.md); the readings that
+predicting under an acquisition is interventional ([CLAIM-tmpfrow0](CLAIM-tmpfrow0.md)) and
+that chosen acquisitions confound it ([CLAIM-tmpix6ba](CLAIM-tmpix6ba.md)); the weak and strong
+results ([CLAIM-tmp80rky](CLAIM-tmp80rky.md), [CLAIM-tmplaotx](CLAIM-tmplaotx.md)); and A's closing thesis, restated
+([CLAIM-tmp410v9](CLAIM-tmp410v9.md)), which rests on this claim. The readings of Richens and
+Everitt ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)), Littman, Sutton and Singh ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)) and
+Barnett and Crutchfield ([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)) bear on this claim by analogy
 and formal vocabulary only, and support no change to it. The status is
 unchanged.

@@ -34,7 +34,7 @@ summary: >-
 Generalizes "the ε-machine presentation of a given process to a
 presentation of a controlled process—that is, to input-output (I/O)
 processes" (§III, pp. 5–6), and proves for it the optimality theorems the
-ε-machine has (LIT-1126, LIT-1260).
+ε-machine has ([LIT-1126](../literature.d/LIT-1126.md), [LIT-1260](../literature.d/LIT-1260.md)).
 
 ## Key results
 
@@ -83,24 +83,24 @@ Markov orders.
 
 ## Bearing on the record
 
-- **TERM-062.** A third instance beside the ε-machine and the υ-machine:
+- **[TERM-062](../terms.d/TERM-062.md).** A third instance beside the ε-machine and the υ-machine:
   pasts are joint input–output pasts, and the target is a family of laws
   indexed by input futures. The term fits with "target" read as that
   family.
-- **CLAIM-152.** Corroborated twice: the choice of target (output given
+- **[CLAIM-152](../claims.d/CLAIM-152.md).** Corroborated twice: the choice of target (output given
   input, against output or joint future) changes what the states keep;
   and §XIV.C.3 makes the input/output split itself a choice of
   "driver-drivee decomposition".
-- **THEORY-756, LIT-1126.** The proofs parallel those for processes, and
-  Theorem 1 holds at every finite length, as THEORY-756's repair needs.
-- **LIT-1240, THEORY-743.** A different partition: those group present
+- **[THEORY-756](../theory.d/THEORY-756.md), [LIT-1126](../literature.d/LIT-1126.md).** The proofs parallel those for processes, and
+  Theorem 1 holds at every finite length, as [THEORY-756](../theory.d/THEORY-756.md)'s repair needs.
+- **[LIT-1240](../literature.d/LIT-1240.md), [THEORY-743](../theory.d/THEORY-743.md).** A different partition: those group present
   inputs; the transducer groups pasts.
-- **CLAIM-tmp80rky, CLAIM-tmpx0l08.** With interventions as inputs,
+- **[CLAIM-tmp80rky](../claims.d/CLAIM-tmp80rky.md), [CLAIM-tmpx0l08](../claims.d/CLAIM-tmpx0l08.md).** With interventions as inputs,
   outcomes as outputs and every finite test in the family, the
   synthesis's developmental predictive state is the ε-transducer, and
   joint unifilarity makes it a state. For a smaller family none of the
   theorems apply.
-- **CLAIM-tmpix6ba, CLAIM-tmpwvyl8.** The reader's analysis, not the
+- **[CLAIM-tmpix6ba](../claims.d/CLAIM-tmpix6ba.md), [CLAIM-tmpwvyl8](../claims.d/CLAIM-tmpwvyl8.md).** The reader's analysis, not the
   paper's: when inputs depend on past outputs, the conditional computed
   from observed data is not the channel's, since future inputs carry
   information about future outputs. The construction then holds only if
@@ -108,10 +108,10 @@ Markov orders.
   own development, there is no outside input, and the closed loop is an
   autonomous joint process (the global ε-machine of §V), with no
   interventions in it.
-- **Held entries the recheck found.** NOTE-032 (LIT-041) uses the
-  transducer's sufficiency and unifilarity. NOTE-1091 names "predictive
+- **Held entries the recheck found.** [NOTE-032](NOTE-032.md) ([LIT-041](../literature.d/LIT-041.md)) uses the
+  transducer's sufficiency and unifilarity. [NOTE-1091](NOTE-1091.md) names "predictive
   state representations and the ε-transducer" together as precedents.
-  NOTE-945 and NOTE-844 cite it. THEORY-820, THEORY-2205 and TERM-146 are
+  [NOTE-945](NOTE-945.md) and [NOTE-844](NOTE-844.md) cite it. [THEORY-820](../theory.d/THEORY-820.md), [THEORY-2205](../theory.d/THEORY-2205.md) and [TERM-146](../terms.d/TERM-146.md) are
   the same construction with other targets.
 
 ## Limitations

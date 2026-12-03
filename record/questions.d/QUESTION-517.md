@@ -200,7 +200,7 @@ predictive information.
 
 ## Note of 2026-12-03: the linear PSR dimension
 
-Littman, Sutton and Singh (THEORY-tmpbmzfu) add a further "dimension of
+Littman, Sutton and Singh ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)) add a further "dimension of
 predictive states": the number of linearly independent tests, at most the
 number of states of a finite POMDP, conjectured additive over factored
 products. It bears on the question without answering it.

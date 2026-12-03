@@ -36,12 +36,12 @@ bears_on:
 - QUESTION-362
 - QUESTION-tmpddgdb
 summary: >-
-  Richens & Everitt (2024), LIT-tmpatr1o, read in NOTE-tmpvrr5m. Proposed
+  Richens & Everitt (2024), [LIT-tmpatr1o](../literature.d/LIT-tmpatr1o.md), read in [NOTE-tmpvrr5m](../notes.d/NOTE-tmpvrr5m.md). Proposed
   until the proofs are checked: the reading followed Theorem 2's proof and
-  skimmed Theorem 1's. It is the causal precedent of THEORY-1249, and like
-  it holds of every implementation of the policy (THEORY-1260). It does
+  skimmed Theorem 1's. It is the causal precedent of [THEORY-1249](THEORY-1249.md), and like
+  it holds of every implementation of the policy ([THEORY-1260](THEORY-1260.md)). It does
   not cover mediated decisions, which include a learner's acquiring a
-  capability (ARG-tmpdrg67).
+  capability ([ARG-tmpdrg67](../arguments.d/ARG-tmpdrg67.md)).
 ---
 <!-- inactive-ok-file: ARG-tmpdrg67 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
@@ -49,8 +49,8 @@ summary: >-
 
 ## Source
 
-Richens and Everitt (2024), LIT-tmpatr1o, Theorems 1–3 and Corollary 1
-(pp. 5–7); read in NOTE-tmpvrr5m.
+Richens and Everitt (2024), [LIT-tmpatr1o](../literature.d/LIT-tmpatr1o.md), Theorems 1–3 and Corollary 1
+(pp. 5–7); read in [NOTE-tmpvrr5m](../notes.d/NOTE-tmpvrr5m.md).
 
 ## What was actually shown
 
@@ -66,7 +66,7 @@ interventions" (p. 6).
 ## What it does not show
 
 - That the agent holds the model internally: the policy "does not specify
-  how this policy is generated" (p. 18). THEORY-1260's point carries over.
+  how this policy is generated" (p. 18). [THEORY-1260](THEORY-1260.md)'s point carries over.
 - Anything for mediated decisions, where the decision affects the
   utility's ancestors, or for a shift family short of every local
   intervention.

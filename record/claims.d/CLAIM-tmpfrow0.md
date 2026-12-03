@@ -37,11 +37,11 @@ summary: >-
   prediction (what question arises next; what arises if capability a is
   acquired; how different acquisitions would transform inquiry), of which
   the second and third, "when tested against actual controlled
-  interventions, demand something stronger". The record's CLAIM-1580
+  interventions, demand something stronger". The record's [CLAIM-1580](CLAIM-1580.md)
   already names both the inquiry's going on and its acquiring a
   capability; what this adds is that the second is interventional. Why
   observational trajectories fall short, which A does not say, is the
-  assistant's CLAIM-tmpix6ba. The wording is A's; adopting it is the
+  assistant's [CLAIM-tmpix6ba](CLAIM-tmpix6ba.md). The wording is A's; adopting it is the
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1579 CLAIM-tmpix6ba — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
@@ -66,10 +66,10 @@ relationship develops".
 
 ## Where it sits
 
-CLAIM-1580's statement already covers both "the inquiry's going on" and
-"its acquiring a new capability". CLAIM-1575 prices a capability on the
+[CLAIM-1580](CLAIM-1580.md)'s statement already covers both "the inquiry's going on" and
+"its acquiring a new capability". [CLAIM-1575](CLAIM-1575.md) prices a capability on the
 distribution it brings about, not the present one. This claim adds the
-causal reading of that conditional, in Pearl's sense of do(a). CLAIM-1579
+causal reading of that conditional, in Pearl's sense of do(a). [CLAIM-1579](CLAIM-1579.md)
 says that error in the map matters only where it misprices capabilities.
 Together they say the model must get the interventional effect right
 wherever it changes the price.

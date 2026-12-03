@@ -2,11 +2,11 @@
 
 - A synthesis another assistant wrote on developmental prediction and
   causal organization, pasted by the owner on 2026-12-03 and filed
-  against CLAIM-1580. Three works were read: Richens & Everitt 2024 on
+  against [CLAIM-1580](record/claims.d/CLAIM-1580.md). Three works were read: Richens & Everitt 2024 on
   robust agents and causal world models, the predictive state
   representations of Littman, Sutton & Singh 2001, and Barnett &
   Crutchfield's ε-transducer. The synthesis's "developmental predictive
-  state" is the record's causal state (TERM-062) with acquisitions as
+  state" is the record's causal state ([TERM-062](record/terms.d/TERM-062.md)) with acquisitions as
   inputs. Filed in its voice: a question, seven Proposed claims (the 2ε
   bound, the bound E/κ corrected to 2E/κ, the log-loss split with its
   floor made explicit, and a restated closing thesis among them), a case

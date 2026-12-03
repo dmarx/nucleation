@@ -260,8 +260,8 @@ unchanged.
 ## Note of 2026-12-03: two readings, corroborating
 
 Littman, Sutton and Singh define a PSR as sufficient "for the environment",
-that is, for every test (THEORY-tmpbmzfu); a smaller family gives another
+that is, for every test ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)); a smaller family gives another
 partition. Barnett and Crutchfield show that the choice of target, output
 future given input future against the output or joint future, changes what
 the causal states keep, and treat the input/output split itself as a choice
-(THEORY-tmpazhd8). Both corroborate the claim.
+([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)). Both corroborate the claim.

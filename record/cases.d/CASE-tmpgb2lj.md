@@ -56,7 +56,7 @@ measurement meaningful".
   example shows that, in a class where predictions and model coincide,
   excitation turns prediction error into model error. It does not show
   that a learner whose predictor is not of the model's form holds a model.
-  This is the separation inequality of CLAIM-tmplaotx with κ = λ, given
+  This is the separation inequality of [CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md) with κ = λ, given
   that the predictions are realizable in the class.
 - **What A means.** A is the response to interventions, a total-effect
   operator. "Causal relationships between n quantities" usually means

@@ -186,9 +186,9 @@ No status, title or warrant changes.
 
 ## Note of 2026-12-03: Richens and Everitt 2024, read
 
-Its defeated_if is not met by the 2024 paper (THEORY-tmpzibgp): it makes
+Its defeated_if is not met by the 2024 paper ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)): it makes
 no matched-resource comparison and no intervention on internals. A
 synthesis pasted the same day restates this claim's point as the third of
 three targets, "Prediction accuracy implies a particular privately
 cultivated modeling mechanism", and leaves it "Not established"
-(QUESTION-tmpddgdb, CLAIM-tmplaotx). The status is unchanged.
+([QUESTION-tmpddgdb](../questions.d/QUESTION-tmpddgdb.md), [CLAIM-tmplaotx](CLAIM-tmplaotx.md)). The status is unchanged.

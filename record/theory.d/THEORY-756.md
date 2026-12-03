@@ -156,6 +156,6 @@ unchanged.
 
 ## Note of 2026-12-03: widened to channels
 
-Barnett and Crutchfield (THEORY-tmpazhd8) carry the coarsest-prescient
+Barnett and Crutchfield ([THEORY-tmpazhd8](THEORY-tmpazhd8.md)) carry the coarsest-prescient
 result to channels, with prescience at every finite length, as this
 account's repair needs. It extends this account.

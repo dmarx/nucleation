@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-03 (NOTE-tmpvrr5m) from arXiv 2402.10877v7; worth reading
-  for the causal precedent of LIT-1891: regret-bounded adaptation to every
+  read 2026-12-03 ([NOTE-tmpvrr5m](../notes.d/NOTE-tmpvrr5m.md)) from arXiv 2402.10877v7; worth reading
+  for the causal precedent of [LIT-1891](LIT-1891.md): regret-bounded adaptation to every
   mixture of local interventions in an unmediated decision task is, at the
   level of the policy, equivalent to an approximate causal model of the
-  utility's ancestors (THEORY-tmpzibgp)
+  utility's ancestors ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md))
 title: 'Robust agents learn causal world models'
 version: 2
 history:
@@ -61,7 +61,7 @@ summary: >-
 
 Richens, J., & Everitt, T. (2024). Robust agents learn causal world models. *The Twelfth International Conference on Learning Representations (ICLR 2024)*, oral. arXiv:2402.10877.
 
-Read in NOTE-tmpvrr5m; its account is THEORY-tmpzibgp.
+Read in [NOTE-tmpvrr5m](../notes.d/NOTE-tmpvrr5m.md); its account is [THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md).
 
 ## Key takeaways
 
@@ -76,8 +76,8 @@ Read in NOTE-tmpvrr5m; its account is THEORY-tmpzibgp.
 
 ## Standing in the record
 
-The earlier, causal instance of LIT-1891's pattern (THEORY-1249,
-THEORY-1260). Registered and read because the pasted synthesis offers
-the developmental counterpart of these results (CLAIM-tmplaotx); the
-reading finds that the counterpart is not an instance (ARG-tmpdrg67).
+The earlier, causal instance of [LIT-1891](LIT-1891.md)'s pattern ([THEORY-1249](../theory.d/THEORY-1249.md),
+[THEORY-1260](../theory.d/THEORY-1260.md)). Registered and read because the pasted synthesis offers
+the developmental counterpart of these results ([CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md)); the
+reading finds that the counterpart is not an instance ([ARG-tmpdrg67](../arguments.d/ARG-tmpdrg67.md)).
 The anthology-candidate flag marks that the anthology may want it.

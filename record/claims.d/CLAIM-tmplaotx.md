@@ -33,8 +33,6 @@ line:
 bears_on:
 - QUESTION-tmpddgdb
 - QUESTION-362
-illustrated_by:
-- CASE-tmpgb2lj
 summary: >-
   A's §7 "developmental prediction as causal tomography" and the "strong
   version" of A's developmental identifiability principle (§13), in the
@@ -61,7 +59,7 @@ A calls it the developmental identifiability principle:
 > consequences bounds the inaccuracy of the causal distinctions
 > recoverable from its acquired predictive organization.
 
-A's weak version, functional necessity, is CLAIM-tmp80rky. The strong
+A's weak version, functional necessity, is [CLAIM-tmp80rky](CLAIM-tmp80rky.md). The strong
 version, causal-model recovery, is this claim. A's separation inequality
 over a model class is
 d_pred(F_T(M₁), F_T(M₂)) ≥ κ d_causal(M₁, M₂), with κ > 0, "so
@@ -69,7 +67,7 @@ sufficiently different causal models necessarily make distinguishably
 different predictions about the developmental interventions". Then "low
 prediction error implies" a bounded causal error. A: "The difficult
 mathematical work is establishing the separation inequality, rather than
-deriving the bound." A restricted instance is CASE-tmpgb2lj.
+deriving the bound." A restricted instance is [CASE-tmpgb2lj](../cases.d/CASE-tmpgb2lj.md).
 
 ## Correction (the assistant's)
 
@@ -100,8 +98,8 @@ with this claim.
 - That a learner's predictive organization realizes the model. A's third
   target, "Prediction accuracy implies a particular privately cultivated
   modeling mechanism", is "Not established" (A, §10), for the reason
-  CLAIM-519 gives.
+  [CLAIM-519](CLAIM-519.md) gives.
 - That any family of formative interventions an actual inquiry meets is
   separating. A single learner cannot replicate an intervention on its
-  own development (CLAIM-tmpwvyl8), and an observed acquisition is
-  confounded with its choice (CLAIM-tmpix6ba).
+  own development ([CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md)), and an observed acquisition is
+  confounded with its choice ([CLAIM-tmpix6ba](CLAIM-tmpix6ba.md)).

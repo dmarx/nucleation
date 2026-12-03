@@ -59,19 +59,19 @@ loop inherits it.
 
 ## What follows
 
-- **For A's measurement programme (LEAD-tmpmutk5).** A trained model's
+- **For A's measurement programme ([LEAD-tmpmutk5](../leads.d/LEAD-tmpmutk5.md)).** A trained model's
   checkpoint can be copied and given different acquisitions, a
   randomized formative intervention at one state. That is what makes
   A's measurements possible for artificial learners. It is also what
   makes them answer a question about the copies, not about any one
   learner's own capacity to identify its development.
-- **For CLAIM-1580.** An inquirer's model of how its inquiry moves under
+- **For [CLAIM-1580](CLAIM-1580.md).** An inquirer's model of how its inquiry moves under
   acquisitions is learned from many states and other inquirers, never
   from the state it is at. Its accuracy there is a prediction across
-  states. That sits with CLAIM-1577's reading that intelligence can outrun
+  states. That sits with [CLAIM-1577](CLAIM-1577.md)'s reading that intelligence can outrun
   predictions of its own inquiry.
 - **For the reading of the ε-transducer.** The reading of Barnett and
   Crutchfield (2015) for this filing notes that their channel's states
   are interventional because the input is set from outside. When the
   learner's own acquisitions are the input, that condition fails
-  (CLAIM-tmpix6ba).
+  ([CLAIM-tmpix6ba](CLAIM-tmpix6ba.md)).

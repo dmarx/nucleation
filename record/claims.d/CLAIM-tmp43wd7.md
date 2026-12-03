@@ -43,10 +43,10 @@ summary: >-
   criterion is Bayesian experimental design's expected information gain
   (Lindley's), turned on a model of one's own development. The record holds
   the neighbours: acquisitions valued by their effect on later ones
-  (CLAIM-756), a capability's utility under its own future (CLAIM-1575),
-  and a test of information-gain probe selection (LEAD-004). It does not
+  ([CLAIM-756](CLAIM-756.md)), a capability's utility under its own future ([CLAIM-1575](CLAIM-1575.md)),
+  and a test of information-gain probe selection ([LEAD-004](../leads.d/LEAD-004.md)). It does not
   hold self-identification as a motive for acquisition. Why identification
-  is hard for one learner is the assistant's CLAIM-tmpwvyl8. The wording
+  is hard for one learner is the assistant's [CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md). The wording
   is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1130 CLAIM-756 CLAIM-tmpwvyl8 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
@@ -76,8 +76,8 @@ directed toward one's own learnability".
 
 - **An exchange rate.** The three values are named, but nothing says how
   information about M_dev trades against competence or opened inquiry.
-  CLAIM-1130 shows that values compounding across periods can leave no
+  [CLAIM-1130](CLAIM-1130.md) shows that values compounding across periods can leave no
   optimum without a bound on horizon or discount.
 - **Whether the evidence can be had.** Every acquisition by which a
   learner tests its developmental model also changes the learner. The
-  learner cannot return to the state it tested. See CLAIM-tmpwvyl8.
+  learner cannot return to the state it tested. See [CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md).

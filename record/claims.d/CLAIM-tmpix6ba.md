@@ -71,8 +71,8 @@ only on D (P(Q=1|D=1)=0.8, P(Q=1|D=0)=0.2, equal priors), P(Q=1|a=1) =
 ## What follows
 
 - A predictor of acquisition utility trained on inquiries' own choices
-  learns, in part, which inquiries choose what. That is CLAIM-1580's
+  learns, in part, which inquiries choose what. That is [CLAIM-1580](CLAIM-1580.md)'s
   first tier, momentum, mislabelled as the second.
 - An artificial learner's checkpoints can be copied and given different
   acquisitions. That is a controlled intervention, which a human inquiry
-  cannot have (CLAIM-tmpwvyl8).
+  cannot have ([CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md)).

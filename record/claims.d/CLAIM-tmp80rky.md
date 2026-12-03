@@ -36,11 +36,11 @@ summary: >-
   A's §4 and §5, "developmental predictive sufficiency" and its
   approximate form, in the synthesis the owner pasted on 2026-12-03, and
   A's "weak version" of its developmental identifiability principle (§13).
-  The exact case is TERM-062's causal-state construction, and the PSR
+  The exact case is [TERM-062](../terms.d/TERM-062.md)'s causal-state construction, and the PSR
   construction of Littman, Sutton and Singh, with formative interventions
   as the actions; it adds no mathematics, as A's §6 concedes. The
   approximate bound is elementary, correct and tight (checked). Whether
-  the partition is a state is CLAIM-tmpx0l08. The wording is A's;
+  the partition is a state is [CLAIM-tmpx0l08](CLAIM-tmpx0l08.md). The wording is A's;
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpx0l08 TERM-185 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
@@ -71,18 +71,18 @@ represented".
 
 ## Where the record holds it
 
-- The exact case is the causal state (TERM-062): "a class of pasts that
+- The exact case is the causal state ([TERM-062](../terms.d/TERM-062.md)): "a class of pasts that
   induce the same conditional law over a declared target future, the
   coarsest prescient partition". Here the target future is the family of
   developmental tests. That the coarsest partition depends on the target is
-  CLAIM-152.
+  [CLAIM-152](CLAIM-152.md).
 - That the partition only refines as the probe family grows, and that an
   equivalence a richer family breaks was relative to the family, is
-  CLAIM-574. A's §10 point, that the measure "becomes informative through
+  [CLAIM-574](CLAIM-574.md). A's §10 point, that the measure "becomes informative through
   the richness and separating power of the interventions", is that claim.
 - A's "a distinction becomes necessary to an adequate model when
   conflating its alternatives produces incompatible predictions about
-  consequential interventions" is TERM-185's potential consequentiality,
+  consequential interventions" is [TERM-185](../terms.d/TERM-185.md)'s potential consequentiality,
   with the witnesses restricted to the declared tests.
 
 What the record did not hold is the approximate bound stated for a
@@ -91,4 +91,4 @@ learner's representation. It is elementary and is filed as A's.
 ## What it does not say
 
 That the learner holds the distinctions in any particular form, or holds
-the quotient as a state it can update; on the second, see CLAIM-tmpx0l08.
+the quotient as a state it can update; on the second, see [CLAIM-tmpx0l08](CLAIM-tmpx0l08.md).

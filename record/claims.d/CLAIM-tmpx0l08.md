@@ -61,8 +61,8 @@ h (ending in s = 0) and h′ (ending in s = 1) agree on T = {look}. After
 the common continuation "flip" they disagree on "look", 1 against 0. So
 ∼_T is not preserved and Z_T is not a state. Adding flip·look to T
 separates them. In general the family of all tests is closed under
-prefixing, so its quotient is a state. This is why TERM-062's causal states
-and the PSRs of Littman, Sutton and Singh are states (THEORY-756).
+prefixing, so its quotient is a state. This is why [TERM-062](../terms.d/TERM-062.md)'s causal states
+and the PSRs of Littman, Sutton and Singh are states ([THEORY-756](../theory.d/THEORY-756.md)).
 
 ## What follows
 

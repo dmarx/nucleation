@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read in full 2026-12-03 (NOTE-tmpho0ot) from the authors' copy on
+  read in full 2026-12-03 ([NOTE-tmpho0ot](../notes.d/NOTE-tmpho0ot.md)) from the authors' copy on
   Sutton's publications page; the founding paper on predictive state
   representations, the action-conditional form of the predictive-state
-  construction the record holds as TERM-062
+  construction the record holds as [TERM-062](../terms.d/TERM-062.md)
 title: 'Predictive Representations of State'
 version: 2
 history:
@@ -56,7 +56,7 @@ summary: >-
 
 Littman, M. L., Sutton, R. S., & Singh, S. (2002). Predictive representations of state. In T. G. Dietterich, S. Becker & Z. Ghahramani (Eds.), *Advances in Neural Information Processing Systems 14* (NIPS 2001), pp. 1555–1561. MIT Press.
 
-Read in NOTE-tmpho0ot; its account is THEORY-tmpbmzfu. The `published`
+Read in [NOTE-tmpho0ot](../notes.d/NOTE-tmpho0ot.md); its account is [THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md). The `published`
 date is the conference's opening day, 3 December 2001, since no source
 gives a day for the paper itself.
 
@@ -69,6 +69,6 @@ gives a day for the paper itself.
 ## Standing in the record
 
 The action-conditional counterpart of the causal-state construction
-(TERM-062, THEORY-756), which supplies the minimality this paper does
+([TERM-062](../terms.d/TERM-062.md), [THEORY-756](../theory.d/THEORY-756.md)), which supplies the minimality this paper does
 not. Read because the pasted synthesis's developmental predictive state is
-this construction with acquisitions as the actions (CLAIM-tmp80rky).
+this construction with acquisitions as the actions ([CLAIM-tmp80rky](../claims.d/CLAIM-tmp80rky.md)).

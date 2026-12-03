@@ -80,18 +80,18 @@ equivalence of a policy and a model.
 
 ## Bearing on the record
 
-- **CLAIM-513, THEORY-1249, THEORY-1260.** The earlier, causal instance of
-  the 2025 result (LIT-1891). Its recovery device is an indifference
+- **[CLAIM-513](../claims.d/CLAIM-513.md), [THEORY-1249](../theory.d/THEORY-1249.md), [THEORY-1260](../theory.d/THEORY-1260.md).** The earlier, causal instance of
+  the 2025 result ([LIT-1891](../literature.d/LIT-1891.md)). Its recovery device is an indifference
   point between mixed interventions, not a binomial switch point. As with
   the 2025 paper, the recovery is from the input–output map, so it holds
   of a lookup table. The reader adds that the mixture weights are
   real-valued, so a literal finite table only approximates the map, and
   Theorem 2 then covers it.
-- **CLAIM-519.** Its defeated_if is not met: there is no matched-resource
+- **[CLAIM-519](../claims.d/CLAIM-519.md).** Its defeated_if is not met: there is no matched-resource
   comparison and no intervention on internals.
-- **QUESTION-362.** Adds causal structure to the "behaviourally encoded"
+- **[QUESTION-362](../questions.d/QUESTION-362.md).** Adds causal structure to the "behaviourally encoded"
   row; recoverable is still not available.
-- **CLAIM-tmplaotx and the pasted synthesis.** The synthesis's gloss is
+- **[CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md) and the pasted synthesis.** The synthesis's gloss is
   accurate but omits that the shift family must be complete, that
   "encode" means recoverable from the policy, that only the utility's
   ancestors are recovered, and that mediated tasks are excluded. Its
@@ -99,11 +99,11 @@ equivalence of a policy and a model.
   is the learner acting on itself, a mediated decision; and the theorem
   bounds the regret of decisions, while the synthesis bounds the error of
   interventional predictions, which answer interventional queries
-  directly (ARG-tmpdrg67).
-- **CLAIM-1580.** By analogy only.
-- **Further entries the reader's recheck found:** THEORY-527 (Kenton et
-  al.'s causal-diagram definition of agents), THEORY-801, CLAIM-991,
-  CLAIM-514, CASE-384 with LEAD-160, CLAIM-1457 (shortcut harm under
+  directly ([ARG-tmpdrg67](../arguments.d/ARG-tmpdrg67.md)).
+- **[CLAIM-1580](../claims.d/CLAIM-1580.md).** By analogy only.
+- **Further entries the reader's recheck found:** [THEORY-527](../theory.d/THEORY-527.md) (Kenton et
+  al.'s causal-diagram definition of agents), [THEORY-801](../theory.d/THEORY-801.md), [CLAIM-991](../claims.d/CLAIM-991.md),
+  [CLAIM-514](../claims.d/CLAIM-514.md), [CASE-384](../cases.d/CASE-384.md) with [LEAD-160](../leads.d/LEAD-160.md), [CLAIM-1457](../claims.d/CLAIM-1457.md) (shortcut harm under
   shift).
 
 ## Limitations

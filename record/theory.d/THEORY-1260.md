@@ -97,7 +97,7 @@ theorem distinguishes it from a planner with an explicit model.
 
 ## Note of 2026-12-03: the same holds of the 2024 paper
 
-Richens and Everitt's 2024 theorem (THEORY-tmpzibgp) constrains only the
+Richens and Everitt's 2024 theorem ([THEORY-tmpzibgp](THEORY-tmpzibgp.md)) constrains only the
 shift-conditioned policy: its oracle "does not specify how this policy is
 generated". So this account's point carries over. Its reader adds that the
 mixture weights are real-valued, so a finite table only approximates the

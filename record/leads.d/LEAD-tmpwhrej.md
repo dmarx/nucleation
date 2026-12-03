@@ -24,8 +24,8 @@ summary: >-
   separation inequality as where "the difficult mathematical work" lies.
   None of it is registered. Three readings would settle what the record
   can claim: identifiability under persistent excitation, which
-  CASE-tmpgb2lj instances; Bayesian experimental design's expected
-  information gain, which is CLAIM-tmp43wd7's criterion; and the later
+  [CASE-tmpgb2lj](../cases.d/CASE-tmpgb2lj.md) instances; Bayesian experimental design's expected
+  information gain, which is [CLAIM-tmp43wd7](../claims.d/CLAIM-tmp43wd7.md)'s criterion; and the later
   Richens line, which may cover mediated decisions. Stage idea. The
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
@@ -38,18 +38,18 @@ summary: >-
 
 1. **Persistent excitation and identifiability** in linear and nonlinear
    system identification: the conditions under which input–output data
-   fix a model, with stability bounds of the κ kind in CLAIM-tmplaotx.
+   fix a model, with stability bounds of the κ kind in [CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md).
    A standard text, or Ljung's *System Identification*, is the
    starting point.
 2. **Bayesian experimental design**, from Lindley's 1956 measure of the
-   information an experiment provides: the criterion CLAIM-tmp43wd7 turns
+   information an experiment provides: the criterion [CLAIM-tmp43wd7](../claims.d/CLAIM-tmp43wd7.md) turns
    on the learner's own development.
 3. **"Agents Robust to Distribution Shifts Learn Causal World Models Even
    Under Mediation"** (NeurIPS 2025, OpenReview JvHif4fyeP), found by the
-   reader of LIT-tmpatr1o and not read. If it covers mediated decisions,
-   ARG-tmpdrg67's first critical question needs revisiting.
+   reader of [LIT-tmpatr1o](../literature.d/LIT-tmpatr1o.md) and not read. If it covers mediated decisions,
+   [ARG-tmpdrg67](../arguments.d/ARG-tmpdrg67.md)'s first critical question needs revisiting.
 4. **Later PSR theory**, core tests and the system-dynamics matrix, for
-   the dimension and learnability of predictive states (THEORY-tmpbmzfu).
+   the dimension and learnability of predictive states ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)).
 
 ## What it would settle
 

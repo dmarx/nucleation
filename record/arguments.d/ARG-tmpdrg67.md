@@ -30,7 +30,7 @@ summary: >-
   A support judgement on §2 and §13 of the synthesis the owner pasted on
   2026-12-03, from the reading of Richens & Everitt (2024) filed with it.
   Rejected as an analogy. The conclusion's standing lives in
-  CLAIM-tmplaotx, which stands, as far as it does, by its own derivation:
+  [CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md), which stands, as far as it does, by its own derivation:
   a separation inequality over a declared class, which is an inverse
   problem of system identification, not an instance of the Richens
   theorems. The wording is the assistant's (Claude, in this session);
@@ -42,8 +42,8 @@ summary: >-
 
 ## The inference
 
-Source domain: Richens and Everitt (THEORY-tmpzibgp), and the 2025 result
-(THEORY-1249). Regret-bounded behaviour across a rich family of shifts or
+Source domain: Richens and Everitt ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)), and the 2025 result
+([THEORY-1249](../theory.d/THEORY-1249.md)). Regret-bounded behaviour across a rich family of shifts or
 goals fixes a model recoverable from the policy. Target domain: accurate
 prediction of the consequences of acquisitions would fix a causal model
 of learner–environment development (A's §2: "what causal model it must
@@ -69,13 +69,13 @@ possibilities").
   case by case, and A says the separation it needs "is likely to be highly
   dependent on the intervention repertoire and the observables".
 - **Is there a counter-analogy?** Yes, a better one: system identification
-  under persistent excitation (CASE-tmpgb2lj), which is what A's own
+  under persistent excitation ([CASE-tmpgb2lj](../cases.d/CASE-tmpgb2lj.md)), which is what A's own
   worked example is.
 
 ## Verdict
 
-Rejected as an argument from the Richens results. CLAIM-tmplaotx keeps
+Rejected as an argument from the Richens results. [CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md) keeps
 its own derivation, as A gives it and with the assistant's correction.
-What the precedent does carry over is THEORY-1260's point: whatever is
+What the precedent does carry over is [THEORY-1260](../theory.d/THEORY-1260.md)'s point: whatever is
 recovered is recovered from the input–output map, a lookup table
 included.

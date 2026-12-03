@@ -41,7 +41,7 @@ summary: >-
   The statement carries the corrected form. A's qualification, that the
   two parts can move in opposite directions, ties it to the record's
   distinction between content and the consumers that read it
-  (CLAIM-1418). The wording is A's, as corrected; adopting it is the
+  ([CLAIM-1418](CLAIM-1418.md)). The wording is A's, as corrected; adopting it is the
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-003 CLAIM-1418 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
@@ -82,4 +82,4 @@ lost information, though, since the KL terms differ too.
 "The representation could improve while its consumers deteriorate, or
 vice versa." That is the record's account of access: the same content
 can drive a computation without being in a format the flexible consumers
-read (CLAIM-1418, CLAIM-003). A ties it to the J-space work (LEAD-290).
+read ([CLAIM-1418](CLAIM-1418.md), [CLAIM-003](CLAIM-003.md)). A ties it to the J-space work ([LEAD-290](../leads.d/LEAD-290.md)).

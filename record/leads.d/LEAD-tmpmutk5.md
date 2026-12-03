@@ -22,8 +22,8 @@ advances:
 summary: >-
   A's §12, in the synthesis the owner pasted on 2026-12-03, revising a
   "proposed monitoring program" that the record does not hold under that
-  name (its nearest are the Pythia checkpoint studies, LEAD-010 and
-  LEAD-012 on CASE-294). Environments with known but concealed
+  name (its nearest are the Pythia checkpoint studies, [LEAD-010](LEAD-010.md) and
+  [LEAD-012](LEAD-012.md) on [CASE-294](../cases.d/CASE-294.md)). Environments with known but concealed
   dependencies among strategic capabilities; at each checkpoint, measure
   predicted against actual consequences of acquiring each capability,
   alone and in novel combinations, beside recovery of the dependencies
@@ -59,21 +59,21 @@ structure, despite the model never being explicitly trained to report
 that structure". A also proposes asking whether accurate causal
 representations come before observable developmental prediction, which
 would separate forming the knowledge from acquiring consumers that use it
-(CLAIM-tmpt2wef, CLAIM-1418).
+([CLAIM-tmpt2wef](../claims.d/CLAIM-tmpt2wef.md), [CLAIM-1418](../claims.d/CLAIM-1418.md)).
 
 ## What it needs before it is specified (the assistant's)
 
 - **Elicitation.** A checkpoint must output predictions of what an
   acquisition will do. That needs a probe, a head trained on other
   checkpoints, or a prompted report. Each measures a different thing
-  (CLAIM-tmpt2wef: content against its consumers).
+  ([CLAIM-tmpt2wef](../claims.d/CLAIM-tmpt2wef.md): content against its consumers).
 - **Control.** Ground truth comes from copies of the checkpoint given
-  each acquisition, which a copyable learner allows (CLAIM-tmpwvyl8).
+  each acquisition, which a copyable learner allows ([CLAIM-tmpwvyl8](../claims.d/CLAIM-tmpwvyl8.md)).
   Predictions fitted to the training run's own choices are confounded
-  (CLAIM-tmpix6ba).
+  ([CLAIM-tmpix6ba](../claims.d/CLAIM-tmpix6ba.md)).
 - **The family.** The acquisitions tested must be declared and closed
-  under the continuations the predictions concern (CLAIM-tmpx0l08). The
-  dependencies must make the class separating (CLAIM-tmplaotx), or the
+  under the continuations the predictions concern ([CLAIM-tmpx0l08](../claims.d/CLAIM-tmpx0l08.md)). The
+  dependencies must make the class separating ([CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md)), or the
   study shows prediction without identifying anything.
-- **Matched nulls.** As CLAIM-967 requires of multi-reader retention
+- **Matched nulls.** As [CLAIM-967](../claims.d/CLAIM-967.md) requires of multi-reader retention
   tests.
