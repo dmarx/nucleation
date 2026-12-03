@@ -4,10 +4,10 @@
 
 *Lines of inquiry — A named line of the record's own argument, so that a line can be set aside as a whole and what depends on it can be found. Retracting a line is a status change on its members, never a deletion (ADR-032).*
 
-**Gamed evaluators** — what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence (ADR-155).
+**Gamed evaluators** — what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence, and the super-line over them, whose entries carry this line beside their own (ADR-155, as amended).
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-012](../../../record/summaries.d/EXEC-012.md) v2 | Gamed evaluators |  | Current |

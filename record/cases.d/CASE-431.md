@@ -18,7 +18,7 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
     #918): carries gamed-evaluators as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
@@ -34,11 +34,11 @@ line:
 illustrates:
 - CLAIM-416
 - CLAIM-1443
-- CLAIM-tmpomjnt
+- CLAIM-1645
 reported_in:
 - LIT-3291
 draws_on:
-- THEORY-tmpcn7w2
+- THEORY-2393
 summary: >-
   A8 §5 of the exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26), "deceptive alignment before advanced AI", on the owner's
   U5. A8 cites no named source; the figures are the EPA's ([LIT-3291](../literature.d/LIT-3291.md),
@@ -98,4 +98,4 @@ optimization without intent.
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `draws_on: THEORY-tmpcn7w2`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The case draws on the EPA's account of Volkswagen's defeat devices. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `draws_on: THEORY-2393`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The case draws on the EPA's account of Volkswagen's defeat devices. Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

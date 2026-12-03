@@ -1,0 +1,278 @@
+---
+number: 16
+status: Current
+formerly:
+- EXEC-tmpiekfb
+title: 'Evidence for experience'
+version: 2
+date: '2026-12-02'
+history:
+- version: 2
+  date: '2026-12-02'
+  note: >-
+    Set Current at the owner's word of 2026-12-02: "set the execs
+    current". Promoted the same day from the line's workshop summary,
+    written from its line view (ADR-162). The text is unchanged.
+tags:
+- consciousness
+- phenomenal-unity
+- neuroscience
+- emotion-and-affect
+- self
+line:
+- evidence-for-experience
+bears_on:
+- QUESTION-048
+- QUESTION-046
+- QUESTION-254
+- QUESTION-255
+- QUESTION-350
+- QUESTION-351
+- QUESTION-442
+- QUESTION-559
+- QUESTION-560
+- QUESTION-368
+---
+<!-- inactive-ok-file: ARG-271 CASE-350 CASE-376 CASE-434 CLAIM-003 CLAIM-1418 CLAIM-1472 CLAIM-1583 CLAIM-1587 CLAIM-355 CLAIM-412 CLAIM-439 CLAIM-643 CLAIM-927 CLAIM-971 TERM-082 — Proposed; cited where the summary reports it or proposes a change to it -->
+<!-- inactive-ok-file: ARG-018 — Rejected; cited where the summary reports it or proposes a change to it -->
+
+# EXEC-016: Evidence for experience
+
+## The question
+
+What could show that a system has experience, and not only access to
+information or the function that experience would serve? The line asks it
+of people, of organized groups, and of systems without a cortex or without
+biology. It has two root questions, both filed on 2026-10-12 to give a
+place in the argument to readings that no question yet asked for. The
+first asks what four kinds of evidence (report, no-report, deficit and
+architecture) can each establish about experience as opposed to access,
+and whether any of it survives in a system that lacks cortex or biology
+([QUESTION-048](../questions.d/QUESTION-048.md)). The second asks for a criterion that, applied the same way
+to a modular mind and to an organized group, would say whether an
+organized whole is a subject of experience and not only an agent
+([QUESTION-046](../questions.d/QUESTION-046.md)). Two claims elsewhere in the record wait on the answers: one
+on whether groups have experience ([CLAIM-039](../claims.d/CLAIM-039.md)), one on compartmented access
+([CLAIM-003](../claims.d/CLAIM-003.md)).
+
+Throughout, "consciousness" is split into its senses, phenomenal, access,
+self-consciousness and wakefulness ([TERM-082](../terms.d/TERM-082.md)), and the line's question is
+always the phenomenal one against the access one.
+
+## Where it has got to
+
+**The evidence half: every kind reaches experience through access.** The
+record's standing point is that no report, no-report, deficit or
+architectural evidence it holds separates experience from access
+([CLAIM-643](../claims.d/CLAIM-643.md)). The limits of each kind share one form. When consciousness
+and a capacity are lost together, access is lost too, so the loss does not
+show that the capacity was experience's. No-report designs leave the
+cognition that follows a percept in place. A remembered report of a
+selfless state is weak evidence of the state. Architectural markers either
+need report to be validated or presuppose the functionalism under dispute.
+In each case what reaches the record is a report, a capacity or a
+structure, and each is a fact about access unless some case shows access
+and experience apart. The record holds no such case. A bounded literature
+search on 2026-11-22 looked for one of each kind (a superblindsight
+patient, rivalry that is both unnoticed and recorded inside the skull, a
+marker both sides accept in advance) and found none; it is recorded as a
+dated note on [QUESTION-048](../questions.d/QUESTION-048.md), not as a claim.
+
+Deficit evidence has a further, sharper limit. In the completely
+locked-in state ([CASE-107](../cases.d/CASE-107.md)), any evidence of lucid judgement must cross a
+channel the patient drives, so such cases can show judgement running
+down but never running with no action at all, and a null result cannot
+tell lost judgement from a lost channel ([CLAIM-460](../claims.d/CLAIM-460.md)). Two of the readings
+the line relies on from the COGITATE adversarial study were narrowed at a
+status review on 2026-10-30, and what would extend them is kept as two
+precise empirical questions: whether visual and category-selective cortex
+stay synchronized while an image is seen ([QUESTION-350](../questions.d/QUESTION-350.md)), and whether
+prefrontal cortex carries an image's category but not its identity
+without report ([QUESTION-351](../questions.d/QUESTION-351.md)).
+
+For machines the line adds one result of its own. Unconscious access, on
+the record's reading of interpretability work on a language model, is the
+same content as conscious access in a format the system's flexible
+consumers (report, arbitrary use) cannot read; so access consciousness is
+a relation between a format and its consumers, and any measure of
+information content that is unchanged by recoding cannot tell conscious
+from unconscious use ([CLAIM-1418](../claims.d/CLAIM-1418.md)). That carries [CLAIM-643](../claims.d/CLAIM-643.md)'s limit into
+architecture: an information measure does not reach even access, let alone
+experience. [CLAIM-1418](../claims.d/CLAIM-1418.md) was filed at the owner's request of 2026-11-26.
+
+**The criterion half: an organizational account and what it lacks.** The
+owner's thesis, from an exploratory dialogue with a language model
+(ChatGPT) on 2026-10-21, is that experience is constituted by
+interpretive organization, not produced by it: an organized process in
+which signals acquire significance for a system is the experience, so
+whether a system can have experience becomes whether it can sustain that
+organization ([CLAIM-412](../claims.d/CLAIM-412.md)). It is stated in two of the record's terms:
+interpretation, a context-dependent determination of significance defined
+without experience ([TERM-073](../terms.d/TERM-073.md)), and perspective in three senses,
+organizational, represented and phenomenal ([TERM-072](../terms.d/TERM-072.md)). Two held claims
+from the same dialogue bound it. The owner's premise, as the dialogue
+restated it, is that grounding is a relation among an interpretation,
+what it is about and something that constrains it, not a property of an
+experience, so ungrounded is not unconstrained ([CLAIM-413](../claims.d/CLAIM-413.md)). And the
+language model raised the thesis's most serious objection, which the
+record holds and every later turn accepted: a broad definition of interpretation admits much processing not shown to be
+experiential, blindsight among it, so interpretation alone does not
+establish experience ([CLAIM-411](../claims.d/CLAIM-411.md)). The thesis lacks a sufficiency
+condition. [QUESTION-254](../questions.d/QUESTION-254.md) asks for it under three constraints: it must not
+require veridical contents, must not be read off the verdict it gives on
+groups and machines, and must not appeal to the phenomenal unity it is
+meant to explain. One route to the thesis, from illusions, reappraisal
+and interoception, was rejected ([ARG-018](../arguments.d/ARG-018.md)): the works it cited motivate the
+question and do not support the identity.
+
+Behaviour alone cannot supply the condition either. In toy systems the
+language model built in the same dialogue, re-run by script on the
+record, systems that behave identically part under an
+intervention, one representing an interpretation, one acting on it, one
+maintaining it by its own closure ([CLAIM-414](../claims.d/CLAIM-414.md), [CASE-126](../cases.d/CASE-126.md)). That result was
+filed about efficacy, not experience; reading it as the behavioural
+counterpart of [CLAIM-643](../claims.d/CLAIM-643.md)'s limit is this summary's, and no relation
+carries it.
+
+**The group case: a measure that does not divide minds from groups.** For
+[QUESTION-046](../questions.d/QUESTION-046.md) the record ran one integration measure, autoregressive
+integrated information with the exclusion rule, by one procedure on a
+modular mind and on a group of such minds ([CASE-350](../cases.d/CASE-350.md)). In both, the whole
+is the subject only when coupling across its seams outweighs its parts'
+own integration; the measure separates tightly from loosely coupled
+wholes, not minds from groups ([CLAIM-927](../claims.d/CLAIM-927.md)). So the "same procedure" half of
+[QUESTION-046](../questions.d/QUESTION-046.md) is met for this measure, and the "different verdicts" half is
+not. Whether a unified experience can include parts that fail to fit
+together consistently is asked, in the language of sheaves, by
+[QUESTION-255](../questions.d/QUESTION-255.md).
+
+**The felt half: a functional "felt", and an owner that is constructed.**
+The line holds a candidate for when a valence regime is felt: when the
+system also models it, at a deeper level, and uses that model to guide
+attention, report or regulation ([CLAIM-439](../claims.d/CLAIM-439.md)). This is "felt" in a
+functional sense, attended and available, and so it is a sufficiency
+condition for affect only in that sense. Beside it, the owner proposed on
+2026-10-17 that in a distributed agent the binding of a response can be
+real while the single owner a self-model attributes it to is a
+construction ([CLAIM-355](../claims.d/CLAIM-355.md)). A built and run model on 2026-11-22 showed a
+centralized self-model, matched in capacity to an accurate one and
+reproducing behaviour exactly, still naming the wrong cause about four
+times in five ([CASE-376](../cases.d/CASE-376.md), [CLAIM-971](../claims.d/CLAIM-971.md)). Whether the self-model that makes
+valence felt is the one that presents the owner is asked, not claimed
+([QUESTION-442](../questions.d/QUESTION-442.md)).
+
+Two late threads, from an exchange with ChatGPT of 2026-11-28, press the
+same gap from the other side. A communication within an organism can be
+received and acted on with no experience anywhere, as in the withdrawal
+reflex and the baroreflex ([CASE-434](../cases.d/CASE-434.md)), so affect communicated to processes
+that grant it authority needs no conscious grantor ([CLAIM-1472](../claims.d/CLAIM-1472.md)); the
+reflexes support this only as an analogy, on the premise that affect can
+be a functional state without experience ([ARG-271](../arguments.d/ARG-271.md)). And an organization's
+self-perception has regulatory, affective and representational access
+that come apart ([CLAIM-1583](../claims.d/CLAIM-1583.md)). On 2026-11-29 the owner asked what it is for
+a state to be felt at all ([QUESTION-559](../questions.d/QUESTION-559.md)), and whether phenomenal
+experience can be given an organizational account ([QUESTION-560](../questions.d/QUESTION-560.md)). These
+are now the line's deepest questions: every functional "felt" it holds
+answers the access side of them.
+
+## Its standing
+
+Four of the line's fifteen claims are held (Active). One is
+demonstrated: that matched behaviour can hide differences in efficacy
+([CLAIM-414](../claims.d/CLAIM-414.md)), which twenty-two entries rest on, counted through the chain,
+mostly on other lines. Three are
+interpretive: the locked-in limit ([CLAIM-460](../claims.d/CLAIM-460.md)), the grounding relation
+([CLAIM-413](../claims.d/CLAIM-413.md)) and the objection to the constitutive thesis ([CLAIM-411](../claims.d/CLAIM-411.md)). The
+two terms the thesis is stated in, interpretation and perspective, are
+held, and both are load-bearing: forty-five entries rest on perspective
+and twenty-four on interpretation.
+
+The rest is Proposed, "stated and plausible, not yet held". The line's
+standing point ([CLAIM-643](../claims.d/CLAIM-643.md)) is Proposed because most of its grounds are
+Proposed readings and adopting the synthesis of their limits is the
+owner's call. The constitutive thesis ([CLAIM-412](../claims.d/CLAIM-412.md)) is held back by two
+unanswered objections, eliminativism and circularity, and by the missing
+sufficiency condition. The constructed owner ([CLAIM-355](../claims.d/CLAIM-355.md)) was held back
+because no case showed a self-model misdescribing who controls what; the
+run of 2026-11-22 supplies one, and whether it suffices to promote the
+claim is the owner's call. Two claims are derived but not yet adopted:
+the integration result ([CLAIM-927](../claims.d/CLAIM-927.md)) and the misattribution result
+([CLAIM-971](../claims.d/CLAIM-971.md)), both demonstrated in models whose code is under
+scratch/studies/. No Proposed member is load-bearing, so the line has no
+promotion candidate at [ADR-156](../decisions.d/ADR-156.md)'s threshold.
+
+Most of the line's argument came from two dialogues the owner held with
+a language model (2026-10-17, and ChatGPT on 2026-10-21) and from the assistant's (Claude's)
+filings, models and searches since. Its evidence layer is published
+readings, about fifty, most of them Proposed.
+
+## What is open
+
+- **Both root questions** ([QUESTION-048](../questions.d/QUESTION-048.md), [QUESTION-046](../questions.d/QUESTION-046.md)). No answer is
+  offered to either. For [QUESTION-048](../questions.d/QUESTION-048.md) the line holds a negative result on
+  its own evidence; for [QUESTION-046](../questions.d/QUESTION-046.md), one measure that fails the test.
+- **The sufficiency condition** for the constitutive thesis
+  ([QUESTION-254](../questions.d/QUESTION-254.md)), and whether a unified experience can include parts that
+  fail to glue ([QUESTION-255](../questions.d/QUESTION-255.md)).
+- **What it is for a state to be felt** ([QUESTION-559](../questions.d/QUESTION-559.md)) and whether that
+  has an organizational account ([QUESTION-560](../questions.d/QUESTION-560.md)).
+- **Whether feltness and ownership come apart** ([QUESTION-442](../questions.d/QUESTION-442.md)).
+- **Two empirical extensions** of readings held ([QUESTION-350](../questions.d/QUESTION-350.md),
+  [QUESTION-351](../questions.d/QUESTION-351.md)).
+- **Whether a system with experience but no self and no valence would
+  have moral standing** ([QUESTION-368](../questions.d/QUESTION-368.md)), from a reading of Metzinger.
+
+## What would move it next
+
+- **A case where access and experience come apart.** The search of
+  2026-11-22 found registered works it did not read: relative blindsight
+  and its patient version, two intracranial rivalry studies, and a paper
+  on validating tests for consciousness. Reading them is the cheapest step
+  that could change [CLAIM-643](../claims.d/CLAIM-643.md). The lead that ran the search is [LEAD-112](../leads.d/LEAD-112.md).
+- **A second measure** for [QUESTION-046](../questions.d/QUESTION-046.md): IIT's own Phi on discrete
+  models, a dynamic-core measure, or an anti-nesting rule justified on
+  other grounds, as [LEAD-063](../leads.d/LEAD-063.md)'s note leaves open, and estimates of seam
+  coupling in real brains and groups.
+- **The J-space test** ([LEAD-290](../leads.d/LEAD-290.md)): whether the same content sits in and
+  outside the reportable format, differing only in which consumers follow
+  a swap. It would test [CLAIM-1418](../claims.d/CLAIM-1418.md)'s content half.
+- **A status review** of [CLAIM-643](../claims.d/CLAIM-643.md), [CLAIM-355](../claims.d/CLAIM-355.md) (with the owner's call on
+  whether [LEAD-134](../leads.d/LEAD-134.md)'s run answers Drayson's objection), [CLAIM-927](../claims.d/CLAIM-927.md) and
+  [CLAIM-971](../claims.d/CLAIM-971.md), and of whether [LEAD-063](../leads.d/LEAD-063.md) and [LEAD-134](../leads.d/LEAD-134.md) are done.
+
+## Where to read more
+
+The root questions are [QUESTION-048](../questions.d/QUESTION-048.md) and [QUESTION-046](../questions.d/QUESTION-046.md); the standing point
+is [CLAIM-643](../claims.d/CLAIM-643.md); the thesis and its bounds are [CLAIM-412](../claims.d/CLAIM-412.md), [CLAIM-413](../claims.d/CLAIM-413.md) and
+[CLAIM-411](../claims.d/CLAIM-411.md), stated in [TERM-073](../terms.d/TERM-073.md) and [TERM-072](../terms.d/TERM-072.md). The models are [CASE-350](../cases.d/CASE-350.md),
+[CASE-376](../cases.d/CASE-376.md) and [CASE-126](../cases.d/CASE-126.md). The felt half is [CLAIM-439](../claims.d/CLAIM-439.md), [CLAIM-355](../claims.d/CLAIM-355.md) and
+[QUESTION-442](../questions.d/QUESTION-442.md), with [QUESTION-559](../questions.d/QUESTION-559.md) and [QUESTION-560](../questions.d/QUESTION-560.md). The leads are [LEAD-063](../leads.d/LEAD-063.md),
+[LEAD-134](../leads.d/LEAD-134.md), [LEAD-290](../leads.d/LEAD-290.md) and [LEAD-112](../leads.d/LEAD-112.md).
+
+## Membership
+
+**Applied.** The line additions and links this summary's review of the
+line's members proposed were made in dmarx/nucleation#920, not yet
+merged when this was written. Distributed-agency was added to [CLAIM-414](../claims.d/CLAIM-414.md)
+and [CASE-126](../cases.d/CASE-126.md), whose subject is also how a whole's operative direction
+relates to its members'; organization-of-perspective to [TERM-072](../terms.d/TERM-072.md), used
+mostly there; and this line to [LEAD-112](../leads.d/LEAD-112.md), which advances [QUESTION-048](../questions.d/QUESTION-048.md).
+Seven links were added: `CLAIM-1583 bears_on QUESTION-560`, `CLAIM-414
+bears_on QUESTION-254`, `CLAIM-1472 bears_on QUESTION-559`, `CLAIM-460
+bears_on QUESTION-048`, `CLAIM-1418 bears_on QUESTION-048`,
+`QUESTION-255 refines QUESTION-254` and `QUESTION-559 refines
+QUESTION-059`.
+
+**Waiting on the owner.** One drop of this line remains a proposal:
+[CLAIM-1587](../claims.d/CLAIM-1587.md), a rule for the assistant's conduct. It says what an
+assistant's reports of its own feeling do to a conversation, not what
+they show about whether it has experience, and it keeps gamed-evaluators
+and pragmatic-transport. One judgement about support is left for the
+owner: whether [CLAIM-643](../claims.d/CLAIM-643.md) rests on [CLAIM-460](../claims.d/CLAIM-460.md), which it already cites in
+prose.
+
+**Lines not yet made.** [QUESTION-368](../questions.d/QUESTION-368.md), whether minimal phenomenal
+experience without a self or valence would confer moral standing, is a
+normative question rather than one about evidence. It would go to a
+line on moral status if one is made. Until then it stays here, its only
+line.

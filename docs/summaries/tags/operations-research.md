@@ -6,8 +6,9 @@
 
 **Operations research** — optimization of real systems — routing, scheduling, facility location, combinatorial algorithms.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+2 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-008](../../../record/summaries.d/EXEC-008.md) v2 | Resource-bounded realizability and individuation |  | Current |
+| [EXEC-022](../../../record/summaries.d/EXEC-022.md) v2 | Readiness and slack |  | Current |

@@ -201,7 +201,7 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 - **Delegate one reader per work**, in parallel, using the brief below.
   For an exchange too long to read alone, use the persisted briefs
-  (ADR-tmphui0u): `.claude/briefs/exchange-ledger.md` for one reader per
+  (ADR-163): `.claude/briefs/exchange-ledger.md` for one reader per
   segment, then `.claude/briefs/exchange-filing.md` for the same worker
   to file its segment.
   A subagent may be refused when it writes a file named as a report;
@@ -427,7 +427,7 @@ synthesis as well.
     component left out, or a link no component states.
 - **An exchange gets no synthesis of its own** (ADR-151). The map of
   turns to codes stays in the curation entry, and nowhere else. A line
-  needs no synthesis (ADR-tmprvith), so the filing does not revise the
+  needs no synthesis (ADR-162), so the filing does not revise the
   syntheses of the lines it advanced. Its new entries carry their lines,
   and each line's generated view
   (`python3 -I scratch/formal/line_view.py <line>`) shows them. Where the

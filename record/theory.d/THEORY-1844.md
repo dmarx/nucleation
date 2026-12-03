@@ -26,7 +26,7 @@ promote_when: >-
   the separation of judgment from the job for labour cost, its spread by
   competition and its extension to office work.
 extends:
-- THEORY-tmp1ofkp
+- THEORY-2345
 summary: >-
   Crawford (2006), read in [NOTE-1932](../notes.d/NOTE-1932.md). Deskilling as relocation of
   judgment. A stand-in for [LIT-2608](../literature.d/LIT-2608.md); corroborates [CLAIM-675](../claims.d/CLAIM-675.md) and
@@ -51,7 +51,7 @@ Evidence on individual skill decay; the argument is historical.
 
 ## Note of 2026-12-02: Braverman's account
 
-This reading now `extends` [THEORY-tmp1ofkp](THEORY-tmp1ofkp.md), the account the record
+This reading now `extends` [THEORY-2345](THEORY-2345.md), the account the record
 expects from Braverman's Labor and Monopoly Capital (registered Deferred,
 unread): the degradation of work by separating conception from execution,
 of which removing judgment from the worker is the later statement. Added

@@ -273,9 +273,9 @@ remains the nearest held case. The first application states a premise A
 does not supply, that rebuilding governance per session costs more than
 keeping the record. This claim's guards ([CLAIM-443](CLAIM-443.md), and the retrieval and
 verification costs in its conditions) say that premise needs showing.
-Filed from the same exchange, [CLAIM-tmp3vjy0](CLAIM-tmp3vjy0.md) (operationalizing a distinction
-frees its use from recalling why), [CLAIM-tmpun9gw](CLAIM-tmpun9gw.md) (a grammar amendment can
-move the inquiry frontier) and [CLAIM-tmp0w4g2](CLAIM-tmp0w4g2.md) (an organization can learn
+Filed from the same exchange, [CLAIM-1596](CLAIM-1596.md) (operationalizing a distinction
+frees its use from recalling why), [CLAIM-1609](CLAIM-1609.md) (a grammar amendment can
+move the inquiry frontier) and [CLAIM-1595](CLAIM-1595.md) (an organization can learn
 while its model stays fixed) rest on this claim. The quotations are A's.
 The note is the assistant's (Claude, in this session). No status change.
 
@@ -300,9 +300,9 @@ within a finite budget".
 
 Bearing: a worked example, A's. It drops this claim's conditions (the
 costs of constructing, keeping, retrieving, verifying and revising the
-constraint) and its entrenchment clause; the exchange's [CLAIM-tmpekjpm](CLAIM-tmpekjpm.md)
-(execution transferred without judgment) and [CLAIM-tmpvayd6](CLAIM-tmpvayd6.md) (whom the
+constraint) and its entrenchment clause; the exchange's [CLAIM-1690](CLAIM-1690.md)
+(execution transferred without judgment) and [CLAIM-1693](CLAIM-1693.md) (whom the
 externalized capability empowers) are where those return. The ladder's
-order is asserted, not derived. [CLAIM-tmpxq83q](CLAIM-tmpxq83q.md), filed from the same turn,
+order is asserted, not derived. [CLAIM-1694](CLAIM-1694.md), filed from the same turn,
 rests on this claim. No change to this entry is proposed. The note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text.

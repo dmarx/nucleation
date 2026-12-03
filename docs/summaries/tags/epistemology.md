@@ -6,8 +6,15 @@
 
 **Epistemology** — knowledge, belief and evidence — justification and rational credence, the value of knowledge, testimony, trust and expertise, and social and inductive-risk questions about evidence (group: philosophy).
 
-1 of 4 EXEC documents. Back to the [full index](../README.md).
+8 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-002](../../../record/summaries.d/EXEC-002.md) | Learning and inquiry |  | Proposed |
+| [EXEC-002](../../../record/summaries.d/EXEC-002.md) v2 | Learning and inquiry |  | Current |
+| [EXEC-006](../../../record/summaries.d/EXEC-006.md) v2 | Nucleating an argument |  | Current |
+| [EXEC-007](../../../record/summaries.d/EXEC-007.md) v2 | How an organization can know and fail to correct |  | Current |
+| [EXEC-011](../../../record/summaries.d/EXEC-011.md) v2 | Scholarly publishing over governed records |  | Current |
+| [EXEC-012](../../../record/summaries.d/EXEC-012.md) v2 | Gamed evaluators |  | Current |
+| [EXEC-021](../../../record/summaries.d/EXEC-021.md) v2 | Normative judgment about organizations |  | Current |
+| [EXEC-023](../../../record/summaries.d/EXEC-023.md) v2 | The record as its own apparatus |  | Current |
+| [EXEC-024](../../../record/summaries.d/EXEC-024.md) v2 | What a record of inquiry keeps |  | Current |

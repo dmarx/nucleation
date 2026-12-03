@@ -2,7 +2,7 @@
 
 # Objections and replies
 
-119 lines, walked from `objects_to:` and `undercuts_support_of` (`(u:CLAIM)-[:undercuts]->(g:ARG)-[:concludes]->(c:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+126 lines, walked from `objects_to:` and `undercuts_support_of` (`(u:CLAIM)-[:undercuts]->(g:ARG)-[:concludes]->(c:CLAIM)`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 ## From Changing-cover transport is the open problem
 
@@ -408,6 +408,29 @@
 - [CLAIM-1389](../record/claims.d/CLAIM-1389.md) — Retention requirements join over an entry's uses *(thesis, Proposed)*
   - [CLAIM-1448](../record/claims.d/CLAIM-1448.md) — Alternative support has no least retention requirement *(counter, Proposed)*
 
+## From Alignment can be distributed across a governed organization
+
+- [CLAIM-1390](../record/claims.d/CLAIM-1390.md) — Alignment can be distributed across a governed organization *(thesis, Proposed)*
+  - [CLAIM-1621](../record/claims.d/CLAIM-1621.md) — Distributing alignment across an organization only relocates the alignment problem *(counter, Proposed)*
+    - [CLAIM-1640](../record/claims.d/CLAIM-1640.md) — Distributing alignment differentiates the problem into separately governable relations rather than relocating it *(thesis, Proposed)*
+
+## From Paperclip maximizing is already here, in which objectives may steer behaviour
+
+- [CLAIM-1398](../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(thesis, Proposed)*
+  - [CLAIM-1635](../record/claims.d/CLAIM-1635.md) — Some alignment risks are distinctively artificial, so model-level alignment is the hard part of the problem *(counter, Proposed)*
+    - [CLAIM-1701](../record/claims.d/CLAIM-1701.md) — That a risk is new in kind does not place its remedy at the model *(thesis, Proposed)*
+
+## From Effective reach, not the objective, sets what an optimizer can harm
+
+- [CLAIM-1400](../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(thesis, Proposed)*
+  - [CLAIM-1648](../record/claims.d/CLAIM-1648.md) — An adequately specified objective could include every requirement the organization must meet *(counter, Proposed)*
+    - [CLAIM-1622](../record/claims.d/CLAIM-1622.md) — Writing a requirement into an objective does not give the organization what it requires *(thesis, Proposed)*
+
+## From Performative stability is the Campbell effect with the Goodhart effect retrained away
+
+- [CLAIM-1410](../record/claims.d/CLAIM-1410.md) — Performative stability is the Campbell effect with the Goodhart effect retrained away *(thesis, Proposed)*
+  - [CLAIM-1655](../record/claims.d/CLAIM-1655.md) — A performatively stable ranking can keep its Goodhart effect *(counter, Proposed)*
+
 ## From Appraisal is negotiation among perspectives
 
 - [CLAIM-440](../record/claims.d/CLAIM-440.md) — Appraisal is negotiation among perspectives *(thesis, Proposed)*
@@ -465,6 +488,11 @@
 - [CLAIM-160](../record/claims.d/CLAIM-160.md) — Intended meaning is fixed at the write *(thesis, Proposed)*
   - [CLAIM-171](../record/claims.d/CLAIM-171.md) — An unread text has no fixed meaning *(counter, Proposed)*
 
+## From The discourse on alignment is myopic and overdue for a course correction
+
+- [CLAIM-1601](../record/claims.d/CLAIM-1601.md) — The discourse on alignment is myopic and overdue for a course correction *(thesis, Proposed)*
+  - [CLAIM-1630](../record/claims.d/CLAIM-1630.md) — The institutional turn is already under way in alignment research *(counter, Proposed)*
+
 ## From "Synchronization" lacks a mechanism
 
 - [CLAIM-163](../record/claims.d/CLAIM-163.md) — "Synchronization" lacks a mechanism *(counter, Superseded)*
@@ -475,6 +503,19 @@
 - [CLAIM-172](../record/claims.d/CLAIM-172.md) — Mutual entrainment marks a combined form of peers *(thesis, Active)*
   - [CLAIM-165](../record/claims.d/CLAIM-165.md) — Entrained dancers are still two subjects *(counter, Proposed)*
     - [CLAIM-175](../record/claims.d/CLAIM-175.md) — A dancing couple is one combined cognitive form *(thesis, Active)*
+
+## From Service responsibility includes keeping the grounds others will need
+
+- [CLAIM-1672](../record/claims.d/CLAIM-1672.md) — Service responsibility includes keeping the grounds others will need *(thesis, Proposed)*
+  - [CLAIM-1673](../record/claims.d/CLAIM-1673.md) — The duty to keep grounds for successors reduces to familiar duties *(counter, Proposed)*
+    - [CLAIM-1700](../record/claims.d/CLAIM-1700.md) — Stewardship reduces to familiar duties in its ground, not in its content *(thesis, Proposed)*
+  - [CLAIM-1687](../record/claims.d/CLAIM-1687.md) — Delegated documentation discharges the stewardship duty *(counter, Proposed)*
+  - [CLAIM-1688](../record/claims.d/CLAIM-1688.md) — Stewardship would sustain a wrongful service *(counter, Proposed)*
+
+## From Dependence can fix what a duty requires without grounding the duty
+
+- [CLAIM-1678](../record/claims.d/CLAIM-1678.md) — Dependence can fix what a duty requires without grounding the duty *(thesis, Proposed)*
+  - [CLAIM-1698](../record/claims.d/CLAIM-1698.md) — Dependence one is well placed to meet grounds a duty to meet it *(counter, Proposed)*
 
 ## From Recurrence triggers persistence
 

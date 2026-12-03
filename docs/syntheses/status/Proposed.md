@@ -6,7 +6,7 @@
 
 **Offered** — drafted and offered; its mapping not yet reviewed.
 
-122 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
+124 of 135 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -132,3 +132,5 @@
 | [SYNTHESIS-131](../../../record/syntheses.d/SYNTHESIS-131.md) | Affect is conditioned on the level that bears it |  | Proposed |
 | [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md) | Affective selection shapes what a whole knows |  | Proposed |
 | [SYNTHESIS-133](../../../record/syntheses.d/SYNTHESIS-133.md) | Capture and addiction as precedence regimes |  | Proposed |
+| [SYNTHESIS-134](../../../record/syntheses.d/SYNTHESIS-134.md) | Knowing, acting and remaining correctable | The line's synthesis over its part synthesis [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md). Its argument follows the draft A wrote at A16 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), checked against the components. A's draft referred to an "editorial review" of [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md); no such review is on the record, and the qualification A proposed is a dated note on [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md) of 2026-12-02. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as checked by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |
+| [SYNTHESIS-135](../../../record/syntheses.d/SYNTHESIS-135.md) | Perspectives persist, transform and may govern their own reproduction | The line's first synthesis. Its argument follows the draft A wrote at A16 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), corrected against the components: A's draft said [ARG-025](../../../record/arguments.d/ARG-025.md) draws on [CLAIM-427](../../../record/claims.d/CLAIM-427.md), which is Superseded by [ARG-025](../../../record/arguments.d/ARG-025.md) itself; [ARG-025](../../../record/arguments.d/ARG-025.md) rests on [CLAIM-414](../../../record/claims.d/CLAIM-414.md) and concludes [CLAIM-417](../../../record/claims.d/CLAIM-417.md). A's draft also spoke of three senses of persistence, where [TERM-071](../../../record/terms.d/TERM-071.md) holds five. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as corrected by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |

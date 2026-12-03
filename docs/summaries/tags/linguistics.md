@@ -6,8 +6,8 @@
 
 **Linguistics** — the study of language itself — morphology, lexicalism, word segmentation, syntax and semantics as linguists pose them, not as models encode them.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-017](../../../record/summaries.d/EXEC-017.md) v2 | Contextual pragmatic information transport |  | Current |

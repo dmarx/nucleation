@@ -6,7 +6,7 @@
 
 **Mathematics** — mathematics read for itself — category theory, topoi and sheaves, spectral geometry, set and measure theory — including mathematical frameworks applied to other fields.
 
-19 of 336 LEAD documents. Back to the [full index](../README.md).
+19 of 347 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -18,7 +18,7 @@
 | [LEAD-116](../../../record/leads.d/LEAD-116.md) | Run stochastic and factorial assembly scored by committor | Named in [CASE-220](../../../record/cases.d/CASE-220.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-135](../../../record/leads.d/LEAD-135.md) | Run individuation by probing at rising budgets | Named in [CASE-202](../../../record/cases.d/CASE-202.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-145](../../../record/leads.d/LEAD-145.md) | Read dual control and the value-of-information literature for shared observe-and-act budgets | Named in the curation entry of 2026-11-05 (042017). Filed by the backlog audit of 2026-11-19. | Open |
-| [LEAD-147](../../../record/leads.d/LEAD-147.md) | Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families | [QUESTION-025](../../../record/questions.d/QUESTION-025.md) is among the most-cited questions in the record and names both halves. Named in [QUESTION-025](../../../record/questions.d/QUESTION-025.md) and [QUESTION-178](../../../record/questions.d/QUESTION-178.md). Filed by the backlog audit of 2026-11-19. | Open |
+| [LEAD-147](../../../record/leads.d/LEAD-147.md) v2 | Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families | [QUESTION-025](../../../record/questions.d/QUESTION-025.md) is among the most-cited questions in the record and names both halves. Named in [QUESTION-025](../../../record/questions.d/QUESTION-025.md) and [QUESTION-178](../../../record/questions.d/QUESTION-178.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-173](../../../record/leads.d/LEAD-173.md) | For each closure condition, in a linear Gaussian VAR, construct a case that meets the other four and fails it, or prove that the other four entail it | The question names this as its answer's form, and A84 names it as the next advance without an experiment; [LEAD-003](../../../record/leads.d/LEAD-003.md) covers only the empirical half. Named in [QUESTION-252](../../../record/questions.d/QUESTION-252.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-174](../../../record/leads.d/LEAD-174.md) | Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift | Named in [CLAIM-208](../../../record/claims.d/CLAIM-208.md) and [CLAIM-059](../../../record/claims.d/CLAIM-059.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-181](../../../record/leads.d/LEAD-181.md) v2 | Use the tolerance-indexed simulation to test whether penalizing newly recognized violations produces avoidance of inquiry | Named in [CLAIM-662](../../../record/claims.d/CLAIM-662.md). Filed by the backlog audit of 2026-11-19. | Done |

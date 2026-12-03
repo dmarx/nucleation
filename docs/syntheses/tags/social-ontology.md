@@ -6,7 +6,7 @@
 
 **Social ontology** — what social facts, groups, institutions and social kinds are, and what makes them exist — collective intentionality, joint commitment, status functions, convention, social construction, and whether groups can be agents or minds (group: philosophy; ADR-017).
 
-13 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
+14 of 135 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -23,3 +23,4 @@
 | [SYNTHESIS-125](../../../record/syntheses.d/SYNTHESIS-125.md) v5 | Memes, Contracts exchange: norms from reliance | The account of the exchange 'Memes, Contracts, and Systemic Normativity' (the owner with ChatGPT, 2026-11-24, U1 to U30; U31 and its answer A49 are audited separately), with the owner's two sidebars of this session. It maps the entries nine filers filed, by the turns they came from, and attributes each link to the entry that states it. It adds nothing: what A's candidate syntheses asserted and no entry holds is listed under "Not stated on the record". The mapping is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |
 | [SYNTHESIS-130](../../../record/syntheses.d/SYNTHESIS-130.md) | Curation is affective communication in feeds |  | Proposed |
 | [SYNTHESIS-131](../../../record/syntheses.d/SYNTHESIS-131.md) | Affect is conditioned on the level that bears it |  | Proposed |
+| [SYNTHESIS-135](../../../record/syntheses.d/SYNTHESIS-135.md) | Perspectives persist, transform and may govern their own reproduction | The line's first synthesis. Its argument follows the draft A wrote at A16 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), corrected against the components: A's draft said [ARG-025](../../../record/arguments.d/ARG-025.md) draws on [CLAIM-427](../../../record/claims.d/CLAIM-427.md), which is Superseded by [ARG-025](../../../record/arguments.d/ARG-025.md) itself; [ARG-025](../../../record/arguments.d/ARG-025.md) rests on [CLAIM-414](../../../record/claims.d/CLAIM-414.md) and concludes [CLAIM-417](../../../record/claims.d/CLAIM-417.md). A's draft also spoke of three senses of persistence, where [TERM-071](../../../record/terms.d/TERM-071.md) holds five. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as corrected by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |

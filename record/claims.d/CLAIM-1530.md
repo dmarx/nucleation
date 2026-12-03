@@ -145,12 +145,12 @@ automation "must also be evaluated through whether it preserves the
 assurance relationships upon which subsequent collaborators depend."
 
 Bearing: an extension, A's. It ties this claim to justificatory
-stewardship ([TERM-tmpp0chc](../terms.d/TERM-tmpp0chc.md)): the producer's assurance is the justification
-owed to the successor, here the reviewer, as in [CLAIM-tmpqbucw](CLAIM-tmpqbucw.md)'s handover.
+stewardship ([TERM-217](../terms.d/TERM-217.md)): the producer's assurance is the justification
+owed to the successor, here the reviewer, as in [CLAIM-1671](CLAIM-1671.md)'s handover.
 A also cites a 2025 CHI study of knowledge workers shifting toward
 verification, and says rightly that "Its evidence is self-reported rather
 than proof of long-term skill decay"; the work is registered separately.
 A's conjecture that the best automation targets "reducing the burden of
-establishing justified trust" is [LEAD-tmpa44ce](../leads.d/LEAD-tmpa44ce.md), which advances this claim.
+establishing justified trust" is [LEAD-347](../leads.d/LEAD-347.md), which advances this claim.
 No change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text.

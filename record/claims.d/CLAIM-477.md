@@ -516,5 +516,5 @@ would not abandon the owner's unrestricted research ambition. I would
 preserve it as the scope of the question while declining to treat
 universality as an established conclusion." Its three relations of a
 specification to an entity (classifying, constituting, producing) are
-filed as [DISTINCTION-tmpz3oe3](../distinctions.d/DISTINCTION-tmpz3oe3.md), with this claim as the constitutive side.
+filed as [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md), with this claim as the constitutive side.
 No change to the claim.

@@ -21,7 +21,7 @@
 
 ### Changed
 
-- Expected readings may be built on ([ADR-tmpfw3p8](record/decisions.d/ADR-tmpfw3p8.md), at the owner's
+- Expected readings may be built on ([ADR-167](record/decisions.d/ADR-167.md), at the owner's
   direction): the "grounds nothing until read" clause is gone from all 55,
   and seven claims of this filing now rest on one, carrying its Proposed
   standing; the relations their prose named are now written, none removed.

@@ -270,7 +270,7 @@ Rerun on 2026-11-25 by the assistant, a session other than the filer's, in the r
 
 ## Note of 2026-12-02: the exchange "Branch · Branch · Propose Executive Summaries", A56 §6.2.2, A54 §5.17.4 and §5.11.2
 
-<!-- inactive-ok-file: CLAIM-tmpu5ncy CLAIM-tmpw479y CLAIM-909 CLAIM-913 CLAIM-743 CLAIM-720 — Proposed or new; the entries filed from the exchange and the matched constructions, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1653 CLAIM-1656 CLAIM-909 CLAIM-913 CLAIM-743 CLAIM-720 — Proposed or new; the entries filed from the exchange and the matched constructions, cited with their standing -->
 
 A54 §5.17.4 of the exchange (ChatGPT, 2026-11-30 to 2026-12-01), the
 sketch's Section 5, restates this claim's second separation with c, a,
@@ -280,7 +280,7 @@ sketch's Section 5, restates this claim's second separation with c, a,
 **Domination.** A54 §5.11.2 transfers the separation from a right to
 domination: "The observed outcome does not establish whether A lacked the
 power to impose adverse terms or merely refrained from doing so." Filed
-as [CLAIM-tmpw479y](CLAIM-tmpw479y.md), which rests on this claim. It states as a claim what
+as [CLAIM-1656](CLAIM-1656.md), which rests on this claim. It states as a claim what
 this entry's "What it does not say" says of rights, that histories "can
 refute respect but cannot certify it", and names what can.
 
@@ -295,7 +295,7 @@ separate them, and the outline asked for a note that this claim does not
 reach an exact predictor.
 
 The assistant checked it with `python3 -I` (the check is in
-[CLAIM-tmpu5ncy](CLAIM-tmpu5ncy.md)) and found the audit right only of a test restricted to
+[CLAIM-1653](CLAIM-1653.md)) and found the audit right only of a test restricted to
 the choices the holder would make. This claim's test, ∀ e ∈ E_r(s),
 ranges over every protected exercise, "choices that the holder never
 actually makes" among them. A56's second arrangement "executes the
@@ -308,7 +308,7 @@ right that Proposition 6.1 follows from it, given that B holds the right.
 
 What it does not reach is that proviso: whether B still holds the power
 once another predicts its exercise exactly ("That the rights it concerns
-exist, and which they are, is not part of it"). [CLAIM-tmpu5ncy](CLAIM-tmpu5ncy.md), filed
+exist, and which they are, is not part of it"). [CLAIM-1653](CLAIM-1653.md), filed
 with this note, holds that prediction does not transfer it, from
 [CLAIM-743](CLAIM-743.md), [CLAIM-720](CLAIM-720.md) and Hohfeld; whether an allocation of the power to
 such a predictor would be legitimate is [CLAIM-909](CLAIM-909.md)'s open matched

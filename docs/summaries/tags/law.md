@@ -6,8 +6,8 @@
 
 **Law** — law and jurisprudence as a subject — constitutional theory and interpretation (originalism and its rivals), separation of powers and executive authority, doctrine and case law, corporate and fiduciary law, and legal conventions and their enforcement; politics and policy at large stay in society-and-governance (ADR-150).
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-018](../../../record/summaries.d/EXEC-018.md) v2 | Rightful power: restriction, answerability and rights |  | Current |

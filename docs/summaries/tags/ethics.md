@@ -6,8 +6,12 @@
 
 **Ethics** — moral philosophy — what is owed, permitted or good — including applied ethics of technology and institutions (group: philosophy).
 
-1 of 4 EXEC documents. Back to the [full index](../README.md).
+5 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-003](../../../record/summaries.d/EXEC-003.md) | Authenticity |  | Proposed |
+| [EXEC-003](../../../record/summaries.d/EXEC-003.md) v2 | Authenticity |  | Current |
+| [EXEC-009](../../../record/summaries.d/EXEC-009.md) v2 | Flourishing and meaning in life |  | Current |
+| [EXEC-014](../../../record/summaries.d/EXEC-014.md) v2 | Wholes, parts and dependence |  | Current |
+| [EXEC-018](../../../record/summaries.d/EXEC-018.md) v2 | Rightful power: restriction, answerability and rights |  | Current |
+| [EXEC-021](../../../record/summaries.d/EXEC-021.md) v2 | Normative judgment about organizations |  | Current |

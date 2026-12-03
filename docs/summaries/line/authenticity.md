@@ -6,8 +6,8 @@
 
 **Authenticity and concordance** — what makes a will-organization the agent's own, and normativity across the scales an agent spans. Set aside on 2026-10-05 as future work.
 
-1 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-003](../../../record/summaries.d/EXEC-003.md) | Authenticity |  | Proposed |
+| [EXEC-003](../../../record/summaries.d/EXEC-003.md) v2 | Authenticity |  | Current |

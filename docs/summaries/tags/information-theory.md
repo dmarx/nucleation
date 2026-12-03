@@ -6,8 +6,9 @@
 
 **Information theory** — entropy, channels, coding and capacity read for themselves — including information-theoretic accounts of work, memory and inference outside machine learning.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+2 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-005](../../../record/summaries.d/EXEC-005.md) v2 | How training finds structure |  | Current |
+| [EXEC-015](../../../record/summaries.d/EXEC-015.md) v2 | Formal apparatus |  | Current |

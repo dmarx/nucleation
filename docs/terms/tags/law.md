@@ -6,8 +6,8 @@
 
 **Law** — law and jurisprudence as a subject — constitutional theory and interpretation (originalism and its rivals), separation of powers and executive authority, doctrine and case law, corporate and fiduciary law, and legal conventions and their enforcement; politics and policy at large stay in society-and-governance (ADR-150).
 
-0 of 209 TERM documents. Back to the [full index](../README.md).
+1 of 220 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [TERM-215](../../../record/terms.d/TERM-215.md) | effective repair capability | A14 §5 of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), "Repairability is a property of an ecosystem, not just an artifact": an artifact can be designed for repair without being effectively repairable, since repair is realized only when material access, epistemic access, competence, authorization, infrastructure and affordability coincide. A offers it as where the record "could contribute substantially to existing right-to-repair discourse". The wording is A's (ChatGPT, at A14 of the exchange "Philosophical Discourse on Care Transfer"); adopting it is the owner's call. | Proposed |

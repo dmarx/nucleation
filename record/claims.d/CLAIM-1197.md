@@ -27,7 +27,7 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
     learning-and-inquiry as well, as proposed in the black-sheep section
     of the realizability executive summary, rechecked and checked
     against ADR-085. No other change.

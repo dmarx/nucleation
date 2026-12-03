@@ -6,8 +6,8 @@
 
 **Scholarly publishing over governed records** — what a research record keeps when publishing separates communication, attribution, preservation, assessment and evaluation — articles as views over a maintained record, editorial assessments as attributable judgements, journals as feeds over editors, and what a host does not supply; atlas scope 15 (ADR-146). What a record of inquiry keeps stays with records-of-inquiry, the record's own machinery with record-as-apparatus.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-011](../../../record/summaries.d/EXEC-011.md) v2 | Scholarly publishing over governed records |  | Current |

@@ -225,6 +225,6 @@ restriction. The application is new: the constituents whose frustration
 differentiation relieves are a producer's consumers, and the
 differentiated roles are functions inside the producer (scheduling,
 assurance, adjudication), not niches among the constituents.
-[CLAIM-tmpyuzfp](CLAIM-tmpyuzfp.md) rests on this claim for that step. The note is the
+[CLAIM-1612](CLAIM-1612.md) rests on this claim for that step. The note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text. No
 status change.

@@ -26,7 +26,7 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
     #918): bears on QUESTION-033, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.

@@ -12,7 +12,7 @@ history:
   note: >-
     Set Current at the owner's word of 2026-12-02: "set the older four
     execs current too". Written earlier as the reading of its line's
-    synthesis (ADR-156); a line no longer needs one (ADR-tmprvith). The
+    synthesis (ADR-156); a line no longer needs one (ADR-162). The
     text is unchanged.
 tags:
 - self-governance

@@ -97,12 +97,12 @@ The owner, at U16 of the exchange "Propose Executive Summaries" (ChatGPT,
 2026-11-30), named "individuation (e.g. of obstructions) as a consequence
 of rate differences", in a service that must "operate on a long enough
 timescale to accumulate a portfolio of diverse consumers with competing
-demands" ([CLAIM-tmp9vzzs](../claims.d/CLAIM-tmp9vzzs.md)). That is this question's transition, from
+demands" ([CLAIM-1599](../claims.d/CLAIM-1599.md)). That is this question's transition, from
 transient conflict to a persistent regime, set among a producer's consumers
 rather than under conferral dynamics. A32 §3 and A34 §7.3 give a criterion
 for when the persistent regime is one obstruction: a generating relation
 that outlasts its manifestations and buys an intervention
-([CLAIM-tmp9xli3](../claims.d/CLAIM-tmp9xli3.md)). [LEAD-tmpyqrq2](../leads.d/LEAD-tmpyqrq2.md) would measure where that crossover falls
+([CLAIM-1600](../claims.d/CLAIM-1600.md)). [LEAD-342](../leads.d/LEAD-342.md) would measure where that crossover falls
 against consumer turnover. None of this supplies the condition in an
 update geometry that the question's second half asks for. The note is the
 assistant's (Claude, in this session). No status change.

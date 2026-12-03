@@ -253,7 +253,7 @@ provider's ownership of a memory apparatus can become normatively
 significant even when its ordinary assistance is excellent."
 
 Bearing: an application, in A's voice, of the claim to the governance of a
-memory schema. It meets the owner's [CLAIM-tmpyignp](CLAIM-tmpyignp.md): if no memory schema is
+memory schema. It meets the owner's [CLAIM-1611](CLAIM-1611.md): if no memory schema is
 right for every user and the right one should evolve with the user's
 needs, then deciding when and how to transform the schema is not a rare
 uncovered contingency but a recurring one, and whoever holds residual

@@ -30,7 +30,7 @@ history:
 - version: 3
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
     applies a summary's proposals to held entries as to Proposed ones):
     carries flourishing-and-meaning as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against

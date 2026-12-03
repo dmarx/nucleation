@@ -6,8 +6,8 @@
 
 **Search and ranking** — rankings and the populations optimizing against them — search engine optimization, Goodhart and Campbell effects on indicators, performative prediction, and the incentives of a ranking's owner (ADR-155).
 
-1 of 11 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 15 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [DISTINCTION-003](../../../record/distinctions.d/DISTINCTION-003.md) | The Goodhart effect corrupts the measure; the Campbell effect corrupts the measured | The owner, 2026-11-27: "relate SEO to Goodhart's law and Campbell's law". The record held both names in passing, [CLAIM-1375](../../../record/claims.d/CLAIM-1375.md)'s table of four metric failures among them, and no distinction between them. SEO shows both, apart. The defeater's first clause is the strongest objection. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |
+| [DISTINCTION-003](../../../record/distinctions.d/DISTINCTION-003.md) v2 | The Goodhart effect corrupts the measure; the Campbell effect corrupts the measured | The owner, 2026-11-27: "relate SEO to Goodhart's law and Campbell's law". The record held both names in passing, [CLAIM-1375](../../../record/claims.d/CLAIM-1375.md)'s table of four metric failures among them, and no distinction between them. SEO shows both, apart. The defeater's first clause is the strongest objection. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

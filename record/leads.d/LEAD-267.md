@@ -12,14 +12,14 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): carries
+    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
     governing-possibility as well, as proposed in the black-sheep
     section of the readiness executive summary, rechecked and checked
     against ADR-085. No other change.
 - version: 3
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
     #918): advances TERM-178, as proposed in the black-sheep sections of
     the line summaries, rechecked and checked against ADR-085. No other
     change.

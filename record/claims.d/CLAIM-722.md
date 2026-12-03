@@ -21,7 +21,7 @@ history:
 - version: 3
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
@@ -163,4 +163,4 @@ Hohfeld 1913, read ([NOTE-2071](../notes.d/NOTE-2071.md), [THEORY-1984](../theor
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §1
 
-A14 §1 (exchange l.4037-4064, ChatGPT, 2026-12-02), answering the owner's U8 ("relate our discussion to the right to repair."), states this claim's repair instance without citing it: "The analogy suggests that a manufacturer can sometimes fail an obligation even if it has never explicitly prohibited repair. The artifact may have been designed, documented, or provisioned in a manner that makes independent maintenance practically impossible." And: "**The absence of an explicit prohibition does not establish the presence of an effective right.**" Here the right is a liberty to repair (A14's Hohfeldian table, l.4114-4128) rather than a claim with a remedy, and what falls toward zero is the capability to exercise it (parts, information, tools), not access to a remedy; the shape is this claim's. [CLAIM-tmpwycut](CLAIM-tmpwycut.md) files A's positive repair obligation; [TERM-tmph6ia5](../terms.d/TERM-tmph6ia5.md) names the capability. No change to this claim proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+A14 §1 (exchange l.4037-4064, ChatGPT, 2026-12-02), answering the owner's U8 ("relate our discussion to the right to repair."), states this claim's repair instance without citing it: "The analogy suggests that a manufacturer can sometimes fail an obligation even if it has never explicitly prohibited repair. The artifact may have been designed, documented, or provisioned in a manner that makes independent maintenance practically impossible." And: "**The absence of an explicit prohibition does not establish the presence of an effective right.**" Here the right is a liberty to repair (A14's Hohfeldian table, l.4114-4128) rather than a claim with a remedy, and what falls toward zero is the capability to exercise it (parts, information, tools), not access to a remedy; the shape is this claim's. [CLAIM-1668](CLAIM-1668.md) files A's positive repair obligation; [TERM-215](../terms.d/TERM-215.md) names the capability. No change to this claim proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.

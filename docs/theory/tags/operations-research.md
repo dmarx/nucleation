@@ -6,7 +6,7 @@
 
 **Operations research** — optimization of real systems — routing, scheduling, facility location, combinatorial algorithms.
 
-44 of 2334 THEORY documents. Back to the [full index](../README.md).
+45 of 2419 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -54,3 +54,4 @@
 | [THEORY-1697](../../../record/theory.d/THEORY-1697.md) | Org-aware recommender cuts workshop imbalance | Davoudabadi, Makui and Rasouli, read in [NOTE-1740](../../../record/notes.d/NOTE-1740.md) (Read). The authors propose a recommender that scores each candidate item for a user by combining (a) a user-side score and (b) an organization-side score. User side: a reference point built from the user's peak and most recent purchase utilities (peak-end rule), item distances to it split into gains and losses with a prospect-theory-style value function (the EXPTODIM method), and a "user flexibility" index from the diversity of the user's past purchases. | Proposed |
 | [THEORY-1750](../../../record/theory.d/THEORY-1750.md) | Graceful extensibility patterns found in Fyra | The central account of [LIT-2490](../../../record/literature.d/LIT-2490.md), skimmed in [NOTE-1885](../../../record/notes.d/NOTE-1885.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-2283](../../../record/theory.d/THEORY-2283.md) | Zambian stock-outs came from replenishment rules | During Zambia's 2009/10 supply chain pilot, with dedicated staff enforcing the max-min policy and central stock above 800,000 adult regimens, stocked-out clinics fell to 5 % or less late in 2009 and rose to about 20 % (30 % for one product) early in 2010. A discrete-event simulation of one clinic, validated out of sample, reproduces the rise: targets from the last three months' issues make the December order small and the larger orders arrive after peak demand. Raising the target buys service at roughly proportional extra stock; the recommended averaging changes help little. | Proposed |
+| [THEORY-2381](../../../record/theory.d/THEORY-2381.md) | Optimal solutions rise with a parameter that complements the decision | Topkis, Minimizing a Submodular Function on a Lattice (1978). The account the record expects to draw from the work, attributed at the owner's direction of 2026-12-02 ("and yes, go ahead and write expected readings where they're still needed"). It is stated from the assistant's prior knowledge of the work. The work is unread, so the statement is unverified until read, and the record may build on it meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

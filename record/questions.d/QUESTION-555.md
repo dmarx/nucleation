@@ -84,8 +84,8 @@ question open: "we don't need to settle the proposed reduction of
 production–consumption to question–answer activity to make the manuscript's
 argument". A30 rebuilt the draft of organizational-origins-of-misalignment
 on the compositional reading ([CLAIM-1529](../claims.d/CLAIM-1529.md)). What the exchange adds bears on
-the question without answering it. [CLAIM-tmp5k0lc](../claims.d/CLAIM-tmp5k0lc.md) puts the alignment
-consequence in A's voice, and [CLAIM-tmp9vzzs](../claims.d/CLAIM-tmp9vzzs.md), the owner's U16, puts how a
+the question without answering it. [CLAIM-1597](../claims.d/CLAIM-1597.md) puts the alignment
+consequence in A's voice, and [CLAIM-1599](../claims.d/CLAIM-1599.md), the owner's U16, puts how a
 service becomes complex. Both hold whichever answer this question gets, so
 the manuscript does not wait on it. The note is the assistant's (Claude, in
 this session). No status change.

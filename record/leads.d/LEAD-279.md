@@ -12,7 +12,7 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): advances
+    At the line-hygiene pilot of 2026-12-02 (ADR-162): advances
     QUESTION-523, as proposed in the black-sheep section of the
     readiness executive summary, rechecked and checked against ADR-085.
     No other change.

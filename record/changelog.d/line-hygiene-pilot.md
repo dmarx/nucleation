@@ -1,6 +1,6 @@
 ### Changed
 
-- **Line-hygiene pilot on readiness and realizability** ([ADR-tmprvith](record/decisions.d/ADR-tmprvith.md)).
+- **Line-hygiene pilot on readiness and realizability** ([ADR-162](record/decisions.d/ADR-162.md)).
   The two lines' executive summaries proposed, in their black-sheep
   sections, which members should also carry another line and which links
   were missing. Those proposals were rechecked, then checked against

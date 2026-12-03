@@ -6,8 +6,9 @@
 
 **How an organization can know and fail to correct** — the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 (ADR-146), first named as a candidate line at the synthesis review of 2026-11-23.
 
-1 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
+2 of 135 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md) | Affective selection shapes what a whole knows |  | Proposed |
+| [SYNTHESIS-134](../../../record/syntheses.d/SYNTHESIS-134.md) | Knowing, acting and remaining correctable | The line's synthesis over its part synthesis [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md). Its argument follows the draft A wrote at A16 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), checked against the components. A's draft referred to an "editorial review" of [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md); no such review is on the record, and the qualification A proposed is a dated note on [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md) of 2026-12-02. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as checked by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |

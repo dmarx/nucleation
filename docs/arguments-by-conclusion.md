@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 297 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 303 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 30 matches
 
@@ -155,6 +155,8 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
     - [CLAIM-232](../record/claims.d/CLAIM-232.md) — Human stance and fidelity ratings share construal *(Active, counter)*
     - [CLAIM-233](../record/claims.d/CLAIM-233.md) — Defeat tests ignore rivals that predict the same *(Active, granted)*
   - [ARG-029](../record/arguments.d/ARG-029.md) — Operational account → identity in relations *(Proposed, abduction)*
+- [CLAIM-1393](../record/claims.d/CLAIM-1393.md) — A bounded evaluator reads cheap signals, and what is optimized against them learns the signals *(Proposed, thesis)*
+  - [ARG-279](../record/arguments.d/ARG-279.md) — The signal-only construction, by existence, shows that raising detection can make substantive work pay, the first remedy for a gamed bounded evaluator, and not that detection is affordable *(Proposed, existence)*
 - [CLAIM-1398](../record/claims.d/CLAIM-1398.md) — Paperclip maximizing is already here, in which objectives may steer behaviour *(Proposed, thesis)*
   - [ARG-264](../record/arguments.d/ARG-264.md) — The paperclip maximizer, by analogy, carries to the firm and the attention economy for a narrow criterion steering behaviour, not for unbounded maximization *(Proposed, analogy)*
 - [CLAIM-1403](../record/claims.d/CLAIM-1403.md) — A tier is priced by retrieval noise and recovery *(Proposed, thesis)*
@@ -197,8 +199,17 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-275](../record/arguments.d/ARG-275.md) — The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform *(Rejected, formal-application)*
 - [CLAIM-1567](../record/claims.d/CLAIM-1567.md) — An activity can make itself indispensable by producing the demand it relieves *(Proposed, thesis)*
   - [ARG-276](../record/arguments.d/ARG-276.md) — The exchange's regulation model, by formal application, shows an activity producing the demand it relieves *(Rejected, formal-application)*
+- [CLAIM-1611](../record/claims.d/CLAIM-1611.md) — No memory schema is right for every user: the right one follows the user's demands and evolves with them *(Proposed, thesis)*
+  - [ARG-278](../record/arguments.d/ARG-278.md) — The observation-class criterion, applied to a memory schema whose requirements develop and whose revision needs governance, shows that no schema is right for every user *(Proposed, formal-application)*
+  - [ARG-280](../record/arguments.d/ARG-280.md) — A schema better for present use and worse to amend, under requirements that develop, shows by a second route that no schema is right for every user *(Proposed, formal-application)*
 - [CLAIM-162](../record/claims.d/CLAIM-162.md) — Flow is effortless because valuations coincide *(Proposed, thesis)*
   - [ARG-016](../record/arguments.d/ARG-016.md) — Coordination dynamics → flow as valuations met *(Proposed, analogy)*
+- [CLAIM-1681](../record/claims.d/CLAIM-1681.md) — A duty to a common beneficiary can ground a duty to a co-provider *(Proposed, thesis)*
+  - [ARG-281](../record/arguments.d/ARG-281.md) — A duty to the beneficiary, by means transmission, yields a duty carried out through the successor *(Proposed, formal-application)*
+- [CLAIM-1689](../record/claims.d/CLAIM-1689.md) — Leaving justificatory debt shifts epistemic labour onto others *(Proposed, thesis)*
+  - [ARG-282](../record/arguments.d/ARG-282.md) — Grudin's capture disparity, by analogy, shows the fairness of justificatory debt is two-sided *(Proposed, analogy)*
+- [CLAIM-1695](../record/claims.d/CLAIM-1695.md) — Conscientious externalization of a capability can undermine the one who makes it *(Proposed, thesis)*
+  - [ARG-283](../record/arguments.d/ARG-283.md) — Control of terms, not supply's erosion of capacity, carries the engineer's loss of bargaining power *(Proposed, cause-to-effect)*
 - [CLAIM-185](../record/claims.d/CLAIM-185.md) — Nucleation threshold is persistence *(Proposed, thesis)*
   - [ARG-028](../record/arguments.d/ARG-028.md) — Anchoring measures → persistence and drift *(Proposed, evidence)*
   - [ARG-045](../record/arguments.d/ARG-045.md) — Simondon → nucleation threshold is persistence *(Rejected, analogy)*

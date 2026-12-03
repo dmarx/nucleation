@@ -6,12 +6,12 @@
 
 **Compositionality** — how the structure and meaning of a whole come from its parts and how they are combined — the principle of compositionality and compositional semantics, the emergence of compositional structure in languages under transmission, and composition and binding in learned models (generalization to unseen combinations, attribute binding, composing distributions or concepts). A work on making a model generalize compositionally is ML practice and goes to the anthology (ADR-031).
 
-16 of 1593 CLAIM documents. Back to the [full index](../README.md).
+16 of 1702 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [CLAIM-001](../../../record/claims.d/CLAIM-001.md) | Conditional diffusion already covers transport | The owner at U34, quoting A93's research opportunity: "I think conditional diffusion literature has us covered here." Accepted for compositional conditioning and transport between distributions; never shown for changing covers, and limited by A97 itself. | Proposed |
-| [CLAIM-007](../../../record/claims.d/CLAIM-007.md) v2 | The reconstruction path is observable | A97 §3 on Schrödinger bridges, recovered. The manuscript keeps the bridge only as "a complementary path-space viewpoint" (§7); the programme of observing the path was dropped without critique. | Proposed |
+| [CLAIM-007](../../../record/claims.d/CLAIM-007.md) v3 | The reconstruction path is observable | A97 §3 on Schrödinger bridges, recovered. The manuscript keeps the bridge only as "a complementary path-space viewpoint" (§7); the programme of observing the path was dropped without critique. | Proposed |
 | [CLAIM-013](../../../record/claims.d/CLAIM-013.md) v2 | T2I benchmarks miss stance and uptake | The manuscript's §10, Case III, which calls T2I-CompBench and GenEval object-centered baselines. [CLAIM-097](../../../record/claims.d/CLAIM-097.md) qualifies that for T2I-CompBench. | Proposed |
 | [CLAIM-048](../../../record/claims.d/CLAIM-048.md) | Translation, LMs and T2I are one process | Proposal v6 (A100, under U35), *Contextual Information Transport Across Language, Images, and Communicative Frames*. It made conditional generation "part of the central theory, not merely an application at the end". Revised at A102 with structuralism. | Superseded — by [CLAIM-036](../../../record/claims.d/CLAIM-036.md) |
 | [CLAIM-066](../../../record/claims.d/CLAIM-066.md) v2 | Kirby and Griffiths results are narrower | From the readings of Griffiths and Kalish ([NOTE-599](../../../record/notes.d/NOTE-599.md)) and Kirby, Cornish and Smith ([NOTE-596](../../../record/notes.d/NOTE-596.md), Skimmed). The manuscript cites them as showing one thing; they show different things. | Superseded — by [ARG-035](../../../record/arguments.d/ARG-035.md) |

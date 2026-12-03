@@ -99,8 +99,8 @@ into four: validated domain, authorized jurisdiction, legitimate jurisdiction
 and effective reach. It then says that "optimization jurisdiction" means the
 authorized one: "We use optimization jurisdiction principally to concern the
 domain of decisions over which a criterion is made authoritative."
-[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) binds the four, with [TERM-tmpiq223](TERM-tmpiq223.md), [TERM-tmpno7px](TERM-tmpno7px.md) and
-[TERM-tmpranqq](TERM-tmpranqq.md) as the other sides.
+[DISTINCTION-015](../distinctions.d/DISTINCTION-015.md) binds the four, with [TERM-212](TERM-212.md), [TERM-213](TERM-213.md) and
+[TERM-214](TERM-214.md) as the other sides.
 
 This addresses two of the limits above:
 - **"A and L are not independent."** A sets the authorized domain and L the

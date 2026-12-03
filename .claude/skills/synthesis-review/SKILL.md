@@ -18,7 +18,7 @@ says "account", read "synthesis": an account in the sense of an
 explanation, never a ledger. A synthesis review looks across the record and
 asks three questions:
 
-- **Coverage.** Since ADR-tmprvith, a line needs no account. Its
+- **Coverage.** Since ADR-162, a line needs no account. Its
   generated view (`python3 -I scratch/formal/line_view.py <line>`) is its
   map, and the view answers what this question used to ask. Where an
   account exists, check that it is still faithful to its components as

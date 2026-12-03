@@ -25,7 +25,7 @@ summary: >-
   model cannot weigh net empowerment ([CLAIM-1456](../claims.d/CLAIM-1456.md)), and reinvestment
   answers for capacity, not dependency ([CLAIM-1377](../claims.d/CLAIM-1377.md)).
 ---
-<!-- inactive-ok-file: CLAIM-tmpap8r1 — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1628 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1364 CLAIM-1456 TERM-180 — Proposed or Open; cited in the note of 2026-12-02 -->
 
 <!-- inactive-ok-file: CLAIM-603 CLAIM-690 CLAIM-684 — Proposed; the held claims the question tests -->
@@ -105,7 +105,7 @@ to evaluate, contest, redirect, or leave that infrastructure depends." So
 the line between technological history and the pathology is drawn by
 whether governing capabilities are lost, beside [CLAIM-1364](../claims.d/CLAIM-1364.md)'s reciprocity
 and control of terms; the governing-capacity premise is [CLAIM-673](../claims.d/CLAIM-673.md) and
-[CLAIM-tmpap8r1](../claims.d/CLAIM-tmpap8r1.md). The historical part of the question, whether past
+[CLAIM-1628](../claims.d/CLAIM-1628.md). The historical part of the question, whether past
 technologies in fact kept those capabilities, is not addressed.
 
 A14 §V misapplies the question: it offers "Matched operational

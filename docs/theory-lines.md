@@ -2,7 +2,7 @@
 
 # Lines of explanation
 
-241 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
+243 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -936,6 +936,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-932](../record/theory.d/THEORY-932.md) — Frequency-adjusted Q-learning follows replicator *(Active)*
   - [THEORY-1234](../record/theory.d/THEORY-1234.md) — Replicator model fits FAQ, not plain Q-learning *(Proposed)*
+
+### From Asset owners hold residual control rights
+
+- [THEORY-1979](../record/theory.d/THEORY-1979.md) — Asset owners hold residual control rights *(Proposed)*
+  - [THEORY-2413](../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)*
 
 ### From Local observability fixes learnable comparisons
 
@@ -2141,6 +2146,13 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 - [THEORY-674](../record/theory.d/THEORY-674.md) — Causal-method share in economics rose to 31.7% *(Active)*
   - [THEORY-824](../record/theory.d/THEORY-824.md) — Design-based identification rose fourfold *(Proposed)*
 
+## philosophy-of-technology
+
+### From Scientific management degrades work by separating conception from execution
+
+- [THEORY-2345](../record/theory.d/THEORY-2345.md) — Scientific management degrades work by separating conception from execution *(Proposed)*
+  - [THEORY-1844](../record/theory.d/THEORY-1844.md) — Work is degraded by removing judgment *(Proposed)*
+
 ## pragmatics
 
 ### From Size principle follows from informative speech
@@ -2805,6 +2817,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-150](../record/theory.d/THEORY-150.md) — Platforms decay in three stages *(Proposed)*
   - [THEORY-470](../record/theory.d/THEORY-470.md) — Enshittification follows weakened constraints *(Proposed)*
+
+### From Asset owners hold residual control rights
+
+- [THEORY-1979](../record/theory.d/THEORY-1979.md) — Asset owners hold residual control rights *(Proposed)*
+  - [THEORY-2413](../record/theory.d/THEORY-2413.md) — Authority over people derives from control of assets *(Proposed)*
 
 ### From Tempe operator pleaded guilty to endangerment
 

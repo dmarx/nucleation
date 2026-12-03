@@ -6,8 +6,8 @@
 
 **Privacy** — privacy and surveillance — informational privacy and contextual integrity, monitoring, observability and legibility as instruments of control, chilling effects, and the law of searches and association (ADR-150).
 
-0 of 560 QUESTION documents. Back to the [full index](../README.md).
+1 of 571 QUESTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [QUESTION-567](../../../record/questions.d/QUESTION-567.md) | When a party's authority to withdraw information from a memory conflicts with the memory's keeping the history that makes past action accountable, what should govern removal, and what must removal leave behind? | A62 §9.25.5 of the exchange "Branch · Branch · Propose Executive Summaries" (ChatGPT, 2026-11-30), "Historical preservation has legitimate limits", against A62 §§9.25.3 and 9.25.4 on historical continuity and supersession. It sharpens [QUESTION-552](../../../record/questions.d/QUESTION-552.md)'s third part ("What to erase"), which asks it for retrieval economy, into a normative conflict: a person's authority to withdraw information against [CLAIM-1594](../../../record/claims.d/CLAIM-1594.md)'s fourth ground for keeping an entry, historical accountability, and against the record's own rule of retirement by status, never deletion. The question's wording is the assistant's (Claude, in this session), from A's (ChatGPT, at A62 of the exchange "Branch · Branch · Propose Executive Summaries"). | Open |

@@ -167,7 +167,7 @@ to A4 §4's three. Its Luria row is a claim that the third, operations easier
 to perform, is what a governed record supplies. It sharpens one version of
 that answer. For some operations the reviser does not perform them at all,
 because the record carries a distinction's consequences whether or not the
-reviser recalls it. That version is filed as [CLAIM-tmp3vjy0](../claims.d/CLAIM-tmp3vjy0.md), which bears
+reviser recalls it. That version is filed as [CLAIM-1596](../claims.d/CLAIM-1596.md), which bears
 on this question and names the three-arm design (note, procedure, typed
 relation) that would separate it. A gives no comparison, so the table is
 a taxonomy, not evidence. The quotations are A's. The note is the

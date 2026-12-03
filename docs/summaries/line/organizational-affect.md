@@ -6,8 +6,8 @@
 
 **Organizational affect** — affective states as properties of organized systems, read through Frijda — the line the will paper grew out of.
 
-1 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-001](../../../record/summaries.d/EXEC-001.md) | Organizational affect |  | Proposed |
+| [EXEC-001](../../../record/summaries.d/EXEC-001.md) v2 | Organizational affect |  | Current |

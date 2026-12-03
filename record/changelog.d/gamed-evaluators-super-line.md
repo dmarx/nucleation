@@ -2,7 +2,7 @@
 ### Changed
 
 - **gamed-evaluators is the super-line over its five threads**
-  ([ADR-tmpl21yf](record/decisions.d/ADR-tmpl21yf.md), at the owner's word). The 92 entries tagged
+  ([ADR-164](record/decisions.d/ADR-164.md), at the owner's word). The 92 entries tagged
   `sycophancy`, `shortcut-learning`, `search-and-ranking`,
   `persuasion-and-influence` or `insight-and-delusion` now carry the line
   beside their own lines. The line had held only the integrating argument

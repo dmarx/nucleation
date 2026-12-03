@@ -6,7 +6,7 @@
 
 **Epistemology** — knowledge, belief and evidence — justification and rational credence, the value of knowledge, testimony, trust and expertise, and social and inductive-risk questions about evidence (group: philosophy).
 
-21 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
+22 of 135 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -31,3 +31,4 @@
 | [SYNTHESIS-126](../../../record/syntheses.d/SYNTHESIS-126.md) v3 | Publishing over a record unbundles the paper |  | Proposed |
 | [SYNTHESIS-128](../../../record/syntheses.d/SYNTHESIS-128.md) | Gamed evaluators: the account |  | Proposed |
 | [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md) | Affective selection shapes what a whole knows |  | Proposed |
+| [SYNTHESIS-134](../../../record/syntheses.d/SYNTHESIS-134.md) | Knowing, acting and remaining correctable | The line's synthesis over its part synthesis [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md). Its argument follows the draft A wrote at A16 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), checked against the components. A's draft referred to an "editorial review" of [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md); no such review is on the record, and the qualification A proposed is a dated note on [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md) of 2026-12-02. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as checked by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |

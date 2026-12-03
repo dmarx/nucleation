@@ -23,9 +23,9 @@ line:
 - rightful-power
 - organizational-normativity
 rests_on:
-- CLAIM-tmpufy2l
+- CLAIM-1702
 uses:
-- TERM-tmpranqq
+- TERM-214
 - TERM-181
 complements:
 - CLAIM-1398
@@ -44,9 +44,9 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    Restated in effective reach (TERM-tmpranqq) at the owner's reading
+    Restated in effective reach (TERM-214) at the owner's reading
     that the claim's "jurisdiction" means scope of influence, not of
-    authority; it now rests on the owner's CLAIM-tmpufy2l. Title and
+    authority; it now rests on the owner's CLAIM-1702. Title and
     defeater changed to match. Version 1's statement is quoted in the
     note of 2026-12-02 in the body.
 summary: >-
@@ -121,10 +121,10 @@ carries the former implication, but I believe CLAIM-1400's sense is the
 latter. I'd propose that what an agent is authorized to affect is only
 relevant insofar as that governs the reach of their effect."
 
-[DISTINCTION-tmpnhzl6](../distinctions.d/DISTINCTION-tmpnhzl6.md) already separated the two senses and noted that this
+[DISTINCTION-015](../distinctions.d/DISTINCTION-015.md) already separated the two senses and noted that this
 claim used both: "granted authority" in A6 §3 and "the distribution of
 causal authority" in A6 §4. Version 2 states the claim in effective reach
-([TERM-tmpranqq](../terms.d/TERM-tmpranqq.md)). It now rests on the owner's [CLAIM-tmpufy2l](CLAIM-tmpufy2l.md), which
+([TERM-214](../terms.d/TERM-214.md)). It now rests on the owner's [CLAIM-1702](CLAIM-1702.md), which
 says authorization bears on harm only through the reach it governs. It
 keeps [TERM-181](../terms.d/TERM-181.md) in `uses` until the naming of the two sides is settled
 (the workbench entry of 2026-12-02 on naming jurisdiction and reach). The title and defeater change

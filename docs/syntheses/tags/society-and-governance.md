@@ -6,7 +6,7 @@
 
 **Society and governance** — law, politics, policy, security and institutions — court records, doctrine, democratic theory, information operations.
 
-32 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
+33 of 135 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -42,3 +42,4 @@
 | [SYNTHESIS-125](../../../record/syntheses.d/SYNTHESIS-125.md) v5 | Memes, Contracts exchange: norms from reliance | The account of the exchange 'Memes, Contracts, and Systemic Normativity' (the owner with ChatGPT, 2026-11-24, U1 to U30; U31 and its answer A49 are audited separately), with the owner's two sidebars of this session. It maps the entries nine filers filed, by the turns they came from, and attributes each link to the entry that states it. It adds nothing: what A's candidate syntheses asserted and no entry holds is listed under "Not stated on the record". The mapping is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |
 | [SYNTHESIS-126](../../../record/syntheses.d/SYNTHESIS-126.md) v3 | Publishing over a record unbundles the paper |  | Proposed |
 | [SYNTHESIS-127](../../../record/syntheses.d/SYNTHESIS-127.md) | Governing possibility: what a system can still become |  | Proposed |
+| [SYNTHESIS-134](../../../record/syntheses.d/SYNTHESIS-134.md) | Knowing, acting and remaining correctable | The line's synthesis over its part synthesis [SYNTHESIS-132](../../../record/syntheses.d/SYNTHESIS-132.md). Its argument follows the draft A wrote at A16 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), checked against the components. A's draft referred to an "editorial review" of [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md); no such review is on the record, and the qualification A proposed is a dated note on [CLAIM-1571](../../../record/claims.d/CLAIM-1571.md) of 2026-12-02. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as checked by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |

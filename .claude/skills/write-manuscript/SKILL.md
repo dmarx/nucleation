@@ -84,7 +84,7 @@ is not the record's text.
   work's pull request, before drafting on it (read-and-file steps 9 and
   9a).
 
-## 2a. The outline (ADR-tmp5zynh)
+## 2a. The outline (ADR-166)
 
 The manuscript is written from an outline, and the outline is workshopped
 with the owner before any prose is drafted.
@@ -92,7 +92,7 @@ with the owner before any prose is drafted.
 - **Seed it from the motivating draft** when there is one: its scope, its
   order and its questions, as the audit (step 2) left them. With no
   motivating draft, build it from the work's blurb and the line views of
-  the lines it draws on (ADR-tmprvith).
+  the lines it draws on (ADR-162).
 - **It lives in `OUTLINE.md`** in the work's directory, with a version
   number, the date, and a log of changes at the end. Each section says:
   - what the section argues, in one or two sentences;
@@ -391,7 +391,7 @@ is followed by a review of those entries' standing.
   for a retrospective. The first manuscript took none, and RETRO-006 had
   to reconstruct it.
 
-## 8a. Revise the outline from the draft (ADR-tmp5zynh)
+## 8a. Revise the outline from the draft (ADR-166)
 
 Once a draft exists, what drafting showed goes back into the outline,
 and the outline guides each later change to the draft.

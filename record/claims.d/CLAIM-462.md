@@ -82,7 +82,7 @@ history:
 - version: 12
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, version 5, which
+    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
     applies a summary's proposals to held entries as to Proposed ones):
     bears on QUESTION-041, as proposed in the black-sheep sections of
     the line summaries, rechecked and checked against ADR-085. No other

@@ -147,7 +147,7 @@ summary: >-
   violation in reproducing what keeps a standard from constraining. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpeb2tg — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
+<!-- inactive-ok-file: CLAIM-1685 — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
 <!-- unresolved-ok-file: CLAIM-tmpa2l21 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: THEORY-1914 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: THEORY-1919 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
@@ -459,7 +459,7 @@ conditions such that another can act well: an engineer whose unrecorded
 grounds leave a colleague unable to serve a customer competently. The
 exchange thus supports the distinction's generality; it adds a positive
 duty over the conditions of another's action, where this claim has a
-wrong of structuring them. Its domination case, [CLAIM-tmpeb2tg](CLAIM-tmpeb2tg.md), is where
+wrong of structuring them. Its domination case, [CLAIM-1685](CLAIM-1685.md), is where
 the two directions meet: withholding the reasons for an arrangement
 structures its inheritors' conditions. Whether this claim's statement
 should name both directions is the owner's call; no change is proposed

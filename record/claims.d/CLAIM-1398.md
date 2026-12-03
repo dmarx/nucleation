@@ -149,7 +149,7 @@ not exclusively a property of an optimizer. It is also a property of the
 organization through which optimization becomes consequential.**" A25 then
 runs through the entries filed with this claim ([TERM-181](../terms.d/TERM-181.md), [CLAIM-1400](CLAIM-1400.md),
 [CLAIM-1357](CLAIM-1357.md), [CLAIM-1443](CLAIM-1443.md)) and cites each correctly with its standing. The
-one thing A25 adds against this claim is [CLAIM-tmpk2xsa](CLAIM-tmpk2xsa.md) (alignment names
+one thing A25 adds against this claim is [CLAIM-1606](CLAIM-1606.md) (alignment names
 six questions, and the first three do not settle the rest), which takes
 the owner's "which optimization objectives you permit" as the questions of
 jurisdiction and normative adequacy, separate from fidelity.

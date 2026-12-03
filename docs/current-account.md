@@ -4579,9 +4579,88 @@ The first account of the line flourishing-and-meaning ([ADR-099](../record/decis
 
 **What would show the account unfaithful:** A component misstated or misattributed here, its voice, status or warrant included; an in-force entry whose line is flourishing-and-meaning left out; or a link this account states that no component states. Its standing is its components': most of them are Proposed, and a component retired, demoted or narrowed takes its clause with it, and nothing here holds the clause up.
 
+## The organization of perspective
+
+how a perspective is organized, held and changed by an individual or a collective, and how an organization of perspectives keeps or loses its identity; atlas scope 09 ([ADR-146](../record/decisions.d/ADR-146.md)). What an organized whole is stays with distributed-agency
+
+### [SYNTHESIS-135](../record/syntheses.d/SYNTHESIS-135.md): Perspectives persist, transform and may govern their own reproduction
+
+*Proposed · version 1*
+
+The line's first synthesis. Its argument follows the draft A wrote at A16 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), corrected against the components: A's draft said [ARG-025](../record/arguments.d/ARG-025.md) draws on [CLAIM-427](../record/claims.d/CLAIM-427.md), which is Superseded by [ARG-025](../record/arguments.d/ARG-025.md) itself; [ARG-025](../record/arguments.d/ARG-025.md) rests on [CLAIM-414](../record/claims.d/CLAIM-414.md) and concludes [CLAIM-417](../record/claims.d/CLAIM-417.md). A's draft also spoke of three senses of persistence, where [TERM-071](../record/terms.d/TERM-071.md) holds five. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as corrected by the assistant (Claude, in this session); adopting it is the owner's call.
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-418](../record/claims.d/CLAIM-418.md) | CLAIM | Active | A perspective does not make an agent |
+| [TERM-071](../record/terms.d/TERM-071.md) | TERM | Active | persistence |
+| [CLAIM-329](../record/claims.d/CLAIM-329.md) | CLAIM | Active | Persistence by transmission, not resemblance |
+| [CASE-133](../record/cases.d/CASE-133.md) | CASE | Active | American party realignment |
+| [CASE-137](../record/cases.d/CASE-137.md) | CASE | Active | Clive Wearing |
+| [CLAIM-424](../record/claims.d/CLAIM-424.md) | CLAIM | Active | Reflexive governance is a capacity some have |
+| [TERM-121](../record/terms.d/TERM-121.md) | TERM | Proposed | cultural reflexivity |
+| [CASE-138](../record/cases.d/CASE-138.md) | CASE | Active | Challenger to Columbia |
+| [ARG-025](../record/arguments.d/ARG-025.md) | ARG | Proposed | Matched trajectories → organizational self |
+| [CLAIM-1527](../record/claims.d/CLAIM-1527.md) | CLAIM | Proposed | Curation may be constitutive of a collective's identity, not a service to it |
+| [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of organization-of-perspective left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
 ## How an organization can know and fail to correct
 
 the separable achievements of recognizing, making legible, acting on and correcting an error, and how the coupling of evidence, evaluation and authority decides whether a system can correct itself; atlas scope 10 ([ADR-146](../record/decisions.d/ADR-146.md)), first named as a candidate line at the synthesis review of 2026-11-23
+
+### [SYNTHESIS-134](../record/syntheses.d/SYNTHESIS-134.md): Knowing, acting and remaining correctable
+
+*Proposed · version 1*
+
+The line's synthesis over its part synthesis [SYNTHESIS-132](../record/syntheses.d/SYNTHESIS-132.md). Its argument follows the draft A wrote at A16 §2 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), checked against the components. A's draft referred to an "editorial review" of [CLAIM-1571](../record/claims.d/CLAIM-1571.md); no such review is on the record, and the qualification A proposed is a dated note on [CLAIM-1571](../record/claims.d/CLAIM-1571.md) of 2026-12-02. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as checked by the assistant (Claude, in this session); adopting it is the owner's call.
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-403](../record/claims.d/CLAIM-403.md) | CLAIM | Active | Five separable stages of epistemic inclusion |
+| [CASE-132](../record/cases.d/CASE-132.md) | CASE | Active | One complaint, two taxonomies |
+| [TERM-064](../record/terms.d/TERM-064.md) | TERM | Active | legibility |
+| [CLAIM-535](../record/claims.d/CLAIM-535.md) | CLAIM | Active | Policy needs one action per observation class |
+| [CLAIM-466](../record/claims.d/CLAIM-466.md) | CLAIM | Active | Selection and self-scoring lock-in need two cures |
+| [CASE-431](../record/cases.d/CASE-431.md) | CASE | Proposed | Volkswagen's emissions defeat device |
+| [CLAIM-523](../record/claims.d/CLAIM-523.md) | CLAIM | Active | Discrepancy to action needs three achievements |
+| [CASE-138](../record/cases.d/CASE-138.md) | CASE | Active | Challenger to Columbia |
+| [ARG-062](../record/arguments.d/ARG-062.md) | ARG | Proposed | Challenger to Columbia → answerability duty |
+| [CLAIM-1571](../record/claims.d/CLAIM-1571.md) | CLAIM | Proposed | Problem-monitor silence confounds three states |
+| [CLAIM-1371](../record/claims.d/CLAIM-1371.md) | CLAIM | Proposed | A purpose can govern its own reconsideration |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of self-correction left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
+
+#### [SYNTHESIS-132](../record/syntheses.d/SYNTHESIS-132.md): Affective selection shapes what a whole knows
+
+*Proposed · version 1*
+
+| component | kind | its status | what it holds |
+|---|---|---|---|
+| [CLAIM-1559](../record/claims.d/CLAIM-1559.md) | CLAIM | Proposed | Affective consequences of speaking can change what a whole knows with no member changing a belief |
+| [ARG-277](../record/arguments.d/ARG-277.md) | ARG | Proposed | Holman and Bruner's funding model, by analogy, shows that the affective consequences of speaking can bias a whole with no member's belief changed |
+| [CLAIM-1556](../record/claims.d/CLAIM-1556.md) | CLAIM | Proposed | An interpretation's evidential, motivational, governance and reproductive fitness can diverge |
+| [CLAIM-1568](../record/claims.d/CLAIM-1568.md) | CLAIM | Proposed | An organization's epistemic pathology can be the collapse of distinct selection criteria into compatibility with its governance |
+| [CLAIM-1564](../record/claims.d/CLAIM-1564.md) | CLAIM | Proposed | Affective governance can transform its members' concerns, not only select among them |
+| [CLAIM-1561](../record/claims.d/CLAIM-1561.md) | CLAIM | Proposed | Suppressing what members say can end in losing what they can know, which lifting the suppression does not restore |
+| [CASE-437](../record/cases.d/CASE-437.md) | CASE | Proposed | A recursive voice model with learned risk and impact |
+| [CLAIM-1549](../record/claims.d/CLAIM-1549.md) | CLAIM | Proposed | The exchange's recursive voice model shows no lasting lag after reform, no sudden dissent and no silence from futility |
+| [ARG-275](../record/arguments.d/ARG-275.md) | ARG | Rejected | The exchange's recursive voice model, by formal application, shows voice recovering slowly after reform |
+| [CLAIM-1546](../record/claims.d/CLAIM-1546.md) | CLAIM | Proposed | Psychological safety is directed and message-conditional, so local safety does not establish it elsewhere |
+| [CLAIM-1550](../record/claims.d/CLAIM-1550.md) | CLAIM | Proposed | Safety to challenge an arrangement is distinct from safety within it |
+| [CLAIM-1545](../record/claims.d/CLAIM-1545.md) | CLAIM | Proposed | Silence from fear and silence from futility are separate, and so are actual protection and perceived safety |
+| [CLAIM-1553](../record/claims.d/CLAIM-1553.md) | CLAIM | Proposed | A response's effect on the problem reported and its effect on future reporting are separate |
+| [CLAIM-1544](../record/claims.d/CLAIM-1544.md) | CLAIM | Proposed | A count of reports cannot tell fewer problems from less reporting |
+| [CLAIM-1563](../record/claims.d/CLAIM-1563.md) | CLAIM | Proposed | Rewarding uninterrupted flow can select against the signals that should interrupt it |
+| [CLAIM-1560](../record/claims.d/CLAIM-1560.md) | CLAIM | Proposed | What a whole counts as friction can be a part's attempt at regulation |
+| [CLAIM-1557](../record/claims.d/CLAIM-1557.md) | CLAIM | Proposed | A fall in visible coordination cost can be amortization, specialization, displacement, suppression or deferral, and the cost alone does not say which |
+| [CLAIM-1554](../record/claims.d/CLAIM-1554.md) | CLAIM | Proposed | A whole can be fluent by exporting disfluency to its parts |
+| [CLAIM-1565](../record/claims.d/CLAIM-1565.md) | CLAIM | Proposed | Affective costs can put contestation out of a member's reach without changing its merits |
+| [CLAIM-1558](../record/claims.d/CLAIM-1558.md) | CLAIM | Proposed | Displaced corrective burdens can deplete the capacity by which a whole corrects itself |
+| [TERM-206](../record/terms.d/TERM-206.md) | TERM | Proposed | contestable fluency |
+| [QUESTION-557](../record/questions.d/QUESTION-557.md) | QUESTION | Open | When does an organization's control over the consequences of its members' epistemic activity make it responsible for preserving their independent epistemic capacities? |
+
+**What would show the account unfaithful:** A component misstated or misattributed here; an in-force entry of self-correction or dependence-and-domination about the affective selection of communication, psychological safety, voice, or burdens of correction and fluency left out without a reason given; or a link this synthesis states that no component states. Its standing is its components': a component retired takes its step with it.
 
 ## Governing possibility
 
@@ -4680,7 +4759,7 @@ what a research record keeps when publishing separates communication, attributio
 
 ## Gamed evaluators
 
-what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence ([ADR-155](../record/decisions.d/ADR-155.md))
+what happens when a bounded evaluator judges by cheap signals of what it values and something is selected against its verdicts — in the evaluator itself, in a learner trained on it, or in an agent acting on it from outside — and what restores the evaluator; the integrating argument of the threads on false insight, sycophancy, shortcut learning, search and influence, and the super-line over them, whose entries carry this line beside their own ([ADR-155](../record/decisions.d/ADR-155.md), as amended)
 
 ### [SYNTHESIS-128](../record/syntheses.d/SYNTHESIS-128.md): Gamed evaluators: the account
 
@@ -4717,4 +4796,5 @@ what happens when a bounded evaluator judges by cheap signals of what it values 
 
 ## Lines with no account yet
 
-- The organization of perspective
+- Inherited trauma
+- Hyperbolic codes

@@ -6,9 +6,12 @@
 
 **Social ontology** — what social facts, groups, institutions and social kinds are, and what makes them exist — collective intentionality, joint commitment, status functions, convention, social construction, and whether groups can be agents or minds (group: philosophy; ADR-017).
 
-2 of 4 EXEC documents. Back to the [full index](../README.md).
+5 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-001](../../../record/summaries.d/EXEC-001.md) | Organizational affect |  | Proposed |
-| [EXEC-003](../../../record/summaries.d/EXEC-003.md) | Authenticity |  | Proposed |
+| [EXEC-001](../../../record/summaries.d/EXEC-001.md) v2 | Organizational affect |  | Current |
+| [EXEC-003](../../../record/summaries.d/EXEC-003.md) v2 | Authenticity |  | Current |
+| [EXEC-010](../../../record/summaries.d/EXEC-010.md) v2 | Distributed agency |  | Current |
+| [EXEC-014](../../../record/summaries.d/EXEC-014.md) v2 | Wholes, parts and dependence |  | Current |
+| [EXEC-020](../../../record/summaries.d/EXEC-020.md) v2 | The organization of perspective |  | Current |

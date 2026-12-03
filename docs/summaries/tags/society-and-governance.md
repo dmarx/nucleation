@@ -6,8 +6,16 @@
 
 **Society and governance** — law, politics, policy, security and institutions — court records, doctrine, democratic theory, information operations.
 
-1 of 4 EXEC documents. Back to the [full index](../README.md).
+9 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-004](../../../record/summaries.d/EXEC-004.md) | Governing possibility |  | Proposed |
+| [EXEC-004](../../../record/summaries.d/EXEC-004.md) v2 | Governing possibility |  | Current |
+| [EXEC-007](../../../record/summaries.d/EXEC-007.md) v2 | How an organization can know and fail to correct |  | Current |
+| [EXEC-009](../../../record/summaries.d/EXEC-009.md) v2 | Flourishing and meaning in life |  | Current |
+| [EXEC-011](../../../record/summaries.d/EXEC-011.md) v2 | Scholarly publishing over governed records |  | Current |
+| [EXEC-013](../../../record/summaries.d/EXEC-013.md) v2 | Withdrawing transient support |  | Current |
+| [EXEC-014](../../../record/summaries.d/EXEC-014.md) v2 | Wholes, parts and dependence |  | Current |
+| [EXEC-018](../../../record/summaries.d/EXEC-018.md) v2 | Rightful power: restriction, answerability and rights |  | Current |
+| [EXEC-021](../../../record/summaries.d/EXEC-021.md) v2 | Normative judgment about organizations |  | Current |
+| [EXEC-022](../../../record/summaries.d/EXEC-022.md) v2 | Readiness and slack |  | Current |

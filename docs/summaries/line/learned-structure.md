@@ -6,8 +6,8 @@
 
 **How training finds structure** — why trained networks come to have the structure they have, which features, symmetries and connected solution sets training reaches and why — understanding, not instruction for practice, which belongs to the anthology.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+1 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-005](../../../record/summaries.d/EXEC-005.md) v2 | How training finds structure |  | Current |

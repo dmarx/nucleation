@@ -53,7 +53,7 @@ summary: >-
   model". The wording is A's (ChatGPT, in the exchange "Explain Questions
   Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpwtzvu CLAIM-tmpra2ym — Proposed; cited in the note of 2026-12-02 -->
+<!-- inactive-ok-file: CLAIM-1657 CLAIM-1647 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1479 TERM-195 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1476: Curation can substitute for its receivers' appraisal or develop it
@@ -113,8 +113,8 @@ is not sufficient evidence."
 Bearing: an extension in A's voice, from appraisal to assistance in
 general, with one added row the claim lacks: where context is kept, in the
 assistant or in shared resources. The record holds the governing-capacity
-form of the substitutive side in [CLAIM-tmpwtzvu](CLAIM-tmpwtzvu.md), and the persistence of
-what the shared record keeps across model replacement in [CLAIM-tmpra2ym](CLAIM-tmpra2ym.md),
+form of the substitutive side in [CLAIM-1657](CLAIM-1657.md), and the persistence of
+what the shared record keeps across model replacement in [CLAIM-1647](CLAIM-1647.md),
 which A12 §18's "Luria as an alternative to assistant-centered
 dependence" restates. A relation from this claim to those is not proposed
 here; it would be the owner's call. The note is the assistant's (Claude,

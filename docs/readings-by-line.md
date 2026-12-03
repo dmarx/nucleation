@@ -23,7 +23,7 @@ serve none.
 
 | line | readings it uses |
 |---|---|
-| Distributed agency | 392 |
+| Distributed agency | 380 |
 | Will-organization | 60 |
 | Normative judgment about organizations | 10 |
 | Wholes, parts and dependence | 2 |
@@ -36,7 +36,7 @@ serve none.
 | The record as its own apparatus | 13 |
 | Learning and inquiry | 0 |
 | Evidence for experience | 12 |
-| How training finds structure | 126 |
+| How training finds structure | 122 |
 | Formal apparatus | 123 |
 | Readiness and slack | 15 |
 | Withdrawing transient support | 55 |
@@ -47,6 +47,8 @@ serve none.
 | Governing possibility | 0 |
 | Scholarly publishing over governed records | 0 |
 | Gamed evaluators | 1 |
+| Inherited trauma | 14 |
+| Hyperbolic codes | 4 |
 
 ## Distributed agency
 
@@ -95,7 +97,7 @@ serve none.
 - [THEORY-318](../record/theory.d/THEORY-318.md): DP bounds max-information, hence overfitting *(used by 2)*
 - [THEORY-321](../record/theory.d/THEORY-321.md): DeGroot crowds are wise iff no one dominates *(used by 6)*
 - [THEORY-324](../record/theory.d/THEORY-324.md): Adaptation needs a second, parameter-changing loop *(used by 5; also will-organization, organizational-affect)*
-- [THEORY-327](../record/theory.d/THEORY-327.md): Testimonial injustice is ingenuous, not deliberate *(used by 4; also record-as-apparatus)*
+- [THEORY-327](../record/theory.d/THEORY-327.md): Testimonial injustice is ingenuous, not deliberate *(used by 5; also record-as-apparatus)*
 - [THEORY-332](../record/theory.d/THEORY-332.md): Online index tuner is not three-competitive *(used by 3; also records-of-inquiry)*
 - [THEORY-333](../record/theory.d/THEORY-333.md): Cracking beats sort-then-search to ~10^5 queries *(used by 2)*
 - [THEORY-334](../record/theory.d/THEORY-334.md): Block copiers look back rather than memorize *(used by 2)*
@@ -381,7 +383,6 @@ serve none.
 - [THEORY-1573](../record/theory.d/THEORY-1573.md): Mortality salience effect fails to replicate *(used by 1)*
 - [THEORY-1574](../record/theory.d/THEORY-1574.md): Existential risk reduction is a global priority *(used by 2)*
 - [THEORY-1575](../record/theory.d/THEORY-1575.md): Creating a person neither benefits nor harms *(used by 1)*
-- [THEORY-1576](../record/theory.d/THEORY-1576.md): Transgenerational inheritance is rare in mammals *(used by 1)*
 - [THEORY-1577](../record/theory.d/THEORY-1577.md): What matters depends on others surviving us *(used by 2)*
 - [THEORY-1578](../record/theory.d/THEORY-1578.md): Parental care gives no evidence for altruism *(used by 1)*
 - [THEORY-1579](../record/theory.d/THEORY-1579.md): Most feel responsible to future generations *(used by 1)*
@@ -391,46 +392,35 @@ serve none.
 - [THEORY-1583](../record/theory.d/THEORY-1583.md): Self-definition predicts guilt, investment excuses *(used by 2)*
 - [THEORY-1584](../record/theory.d/THEORY-1584.md): Fans recall plays by allegiance *(used by 1)*
 - [THEORY-1585](../record/theory.d/THEORY-1585.md): Generativity is not altruism *(used by 1)*
-- [THEORY-1587](../record/theory.d/THEORY-1587.md): Rodent trauma passes via sperm RNA *(used by 2)*
 - [THEORY-1589](../record/theory.d/THEORY-1589.md): Only name memorization made implicit in-group bias *(used by 1)*
 - [THEORY-1590](../record/theory.d/THEORY-1590.md): Self is construed independent or interdependent *(used by 2)*
 - [THEORY-1591](../record/theory.d/THEORY-1591.md): Burden framing raises legacy concern *(used by 1)*
 - [THEORY-1592](../record/theory.d/THEORY-1592.md): Group identification yields group-based emotion *(used by 1)*
-- [THEORY-1593](../record/theory.d/THEORY-1593.md): Hunger Winter conception lowers IGF2 methylation *(used by 1)*
-- [THEORY-1594](../record/theory.d/THEORY-1594.md): POW fathers' sons died earlier in old age *(used by 3)*
 - [THEORY-1595](../record/theory.d/THEORY-1595.md): Low self-esteem doesn't drive discrimination *(used by 1)*
-- [THEORY-1596](../record/theory.d/THEORY-1596.md): Grandparental diet tracks grandchild mortality *(used by 1)*
-- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 2)*
+- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 2; also inherited-trauma)*
 - [THEORY-1598](../record/theory.d/THEORY-1598.md): Identity processes alone don't explain prejudice *(used by 1)*
 - [THEORY-1599](../record/theory.d/THEORY-1599.md): Legacy writing nudges pro-environmental intent *(used by 2)*
 - [THEORY-1600](../record/theory.d/THEORY-1600.md): Generative legacy stands apart as its own factor *(used by 1)*
 - [THEORY-1601](../record/theory.d/THEORY-1601.md): Planarian memory may survive decapitation *(used by 1)*
-- [THEORY-1602](../record/theory.d/THEORY-1602.md): Paternal odour fear passes as odour sensitivity *(used by 2)*
 - [THEORY-1603](../record/theory.d/THEORY-1603.md): People seek positive identity via comparison *(used by 1)*
 - [THEORY-1604](../record/theory.d/THEORY-1604.md): Best options now are best for the far future *(used by 1)*
 - [THEORY-1605](../record/theory.d/THEORY-1605.md): Group identification is two separable processes *(used by 1)*
-- [THEORY-1606](../record/theory.d/THEORY-1606.md): Slavery became cultural trauma in retrospect *(used by 2)*
+- [THEORY-1606](../record/theory.d/THEORY-1606.md): Slavery became cultural trauma in retrospect *(used by 2; also inherited-trauma)*
 - [THEORY-1607](../record/theory.d/THEORY-1607.md): Synaptic plasticity alone can't explain memory *(used by 1)*
 - [THEORY-1608](../record/theory.d/THEORY-1608.md): In-group influence is private acceptance *(used by 1)*
 - [THEORY-1609](../record/theory.d/THEORY-1609.md): Low future-self similarity predicts impatience *(used by 3)*
 - [THEORY-1610](../record/theory.d/THEORY-1610.md): Wide person-affecting view solves non-identity *(used by 1)*
 - [THEORY-1611](../record/theory.d/THEORY-1611.md): Common identity removes helping bias *(used by 1)*
-- [THEORY-1612](../record/theory.d/THEORY-1612.md): Evidence accumulates for inherited trauma marks *(used by 2)*
-- [THEORY-1613](../record/theory.d/THEORY-1613.md): Flashbulb memories make distant witnesses *(used by 1)*
-- [THEORY-1614](../record/theory.d/THEORY-1614.md): No validated route to inherited epigenomes *(used by 1)*
 - [THEORY-1615](../record/theory.d/THEORY-1615.md): Death reminders raise in-group entitativity *(used by 1)*
 - [THEORY-1616](../record/theory.d/THEORY-1616.md): Payoff to future generations cut cooperation *(used by 1)*
 - [THEORY-1617](../record/theory.d/THEORY-1617.md): Laypeople weigh happy and unhappy lives equally *(used by 1)*
-- [THEORY-1618](../record/theory.d/THEORY-1618.md): Human epigenetic inheritance can hardly be proven *(used by 4)*
 - [THEORY-1619](../record/theory.d/THEORY-1619.md): Minimal groups yield favouritism with fairness *(used by 1)*
 - [THEORY-1620](../record/theory.d/THEORY-1620.md): Extinction not judged uniquely worse by most *(used by 1)*
-- [THEORY-1621](../record/theory.d/THEORY-1621.md): Child survivors' daughters showed no difference *(used by 1)*
 - [THEORY-1622](../record/theory.d/THEORY-1622.md): Juggernaut redub dated; line's reason untold *(used by 1)*
 - [THEORY-1623](../record/theory.d/THEORY-1623.md): Existential risk estimates have moved little *(used by 1)*
 - [THEORY-1624](../record/theory.d/THEORY-1624.md): Psychological altruism is not yet established *(used by 1)*
 - [THEORY-1625](../record/theory.d/THEORY-1625.md): Partners include each other in the self *(used by 2)*
 - [THEORY-1626](../record/theory.d/THEORY-1626.md): Advancing progress rarely rivals risk reduction *(used by 1)*
-- [THEORY-1627](../record/theory.d/THEORY-1627.md): Post-war family milieu outweighs wartime history *(used by 1)*
 - [THEORY-1629](../record/theory.d/THEORY-1629.md): Mortality-salience effects shrink under correction *(used by 1)*
 - [THEORY-1630](../record/theory.d/THEORY-1630.md): Team reasoning represents trust and exchange *(used by 1)*
 - [THEORY-1632](../record/theory.d/THEORY-1632.md): Relational and collective selves serve two needs *(used by 1)*
@@ -720,7 +710,7 @@ serve none.
 
 ## The record as its own apparatus
 
-- [THEORY-327](../record/theory.d/THEORY-327.md): Testimonial injustice is ingenuous, not deliberate *(used by 4; also distributed-agency)*
+- [THEORY-327](../record/theory.d/THEORY-327.md): Testimonial injustice is ingenuous, not deliberate *(used by 5; also distributed-agency)*
 - [THEORY-1064](../record/theory.d/THEORY-1064.md): Spurious counterexamples locate missing splits *(used by 1)*
 - [THEORY-1072](../record/theory.d/THEORY-1072.md): Well-structuredness is solver-relative and graded *(used by 1)*
 - [THEORY-1074](../record/theory.d/THEORY-1074.md): Perspectives merge by coupling, in examples only *(used by 2; also distributed-agency)*
@@ -773,8 +763,6 @@ serve none.
 - [THEORY-184](../record/theory.d/THEORY-184.md): Equivariant updates keep coincident neurons *(used by 1)*
 - [THEORY-187](../record/theory.d/THEORY-187.md): Depth slows learning only from small strength *(used by 5)*
 - [THEORY-189](../record/theory.d/THEORY-189.md): Transitive hyperbolic cones fail near origin *(used by 7; also pragmatic-transport)*
-- [THEORY-191](../record/theory.d/THEORY-191.md): Odour statistics look hyperbolic, not Euclidean *(used by 1)*
-- [THEORY-192](../record/theory.d/THEORY-192.md): Place-cell correlations look hyperbolic *(used by 1)*
 - [THEORY-195](../record/theory.d/THEORY-195.md): Deep CNNs learn hierarchies via synonym invariance *(used by 2)*
 - [THEORY-197](../record/theory.d/THEORY-197.md): RBM training is RG only at a perfect fit *(used by 1)*
 - [THEORY-204](../record/theory.d/THEORY-204.md): Data-limited loss exponent overlaps γ/(2β) *(used by 2)*
@@ -812,13 +800,11 @@ serve none.
 - [THEORY-481](../record/theory.d/THEORY-481.md): Linear attention learns staged by input spectrum *(used by 3; also pragmatic-transport)*
 - [THEORY-504](../record/theory.d/THEORY-504.md): SAE fidelity measures disagree by site *(used by 1)*
 - [THEORY-509](../record/theory.d/THEORY-509.md): MoE gate symmetry is only expert permutation *(used by 1)*
-- [THEORY-566](../record/theory.d/THEORY-566.md): Hyperbolic nets curve only through biases *(used by 1)*
 - [THEORY-629](../record/theory.d/THEORY-629.md): Hilbert-space functionals are inner products *(used by 1)*
 - [THEORY-668](../record/theory.d/THEORY-668.md): Hierarchy-pruned IB is solved exactly bottom-up *(used by 2; also pragmatic-transport)*
 - [THEORY-698](../record/theory.d/THEORY-698.md): Probe lattices are guaranteed by construction *(used by 4; also distributed-agency, realizability, pragmatic-transport)*
 - [THEORY-702](../record/theory.d/THEORY-702.md): Local transfer entropy picks out gliders *(used by 3; also formal-apparatus)*
 - [THEORY-732](../record/theory.d/THEORY-732.md): Layerwise linearity explains mode connectivity *(used by 1)*
-- [THEORY-734](../record/theory.d/THEORY-734.md): Hyperbolic trees need many bits of precision *(used by 1)*
 - [THEORY-736](../record/theory.d/THEORY-736.md): Dropout-stable solutions are mode connected *(used by 1)*
 - [THEORY-738](../record/theory.d/THEORY-738.md): Imbalanced max-margin optimum is simplex labels *(used by 1)*
 - [THEORY-740](../record/theory.d/THEORY-740.md): Deep linear nets learn modes one at a time *(used by 5)*
@@ -1148,6 +1134,30 @@ serve none.
 ## Gamed evaluators
 
 - [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 6; also pragmatic-transport, learned-structure)*
+
+## Inherited trauma
+
+- [THEORY-1576](../record/theory.d/THEORY-1576.md): Transgenerational inheritance is rare in mammals *(used by 1)*
+- [THEORY-1587](../record/theory.d/THEORY-1587.md): Rodent trauma passes via sperm RNA *(used by 2)*
+- [THEORY-1593](../record/theory.d/THEORY-1593.md): Hunger Winter conception lowers IGF2 methylation *(used by 1)*
+- [THEORY-1594](../record/theory.d/THEORY-1594.md): POW fathers' sons died earlier in old age *(used by 3)*
+- [THEORY-1596](../record/theory.d/THEORY-1596.md): Grandparental diet tracks grandchild mortality *(used by 1)*
+- [THEORY-1597](../record/theory.d/THEORY-1597.md): Ancestral injury becomes a chosen trauma *(used by 2; also distributed-agency)*
+- [THEORY-1602](../record/theory.d/THEORY-1602.md): Paternal odour fear passes as odour sensitivity *(used by 2)*
+- [THEORY-1606](../record/theory.d/THEORY-1606.md): Slavery became cultural trauma in retrospect *(used by 2; also distributed-agency)*
+- [THEORY-1612](../record/theory.d/THEORY-1612.md): Evidence accumulates for inherited trauma marks *(used by 2)*
+- [THEORY-1613](../record/theory.d/THEORY-1613.md): Flashbulb memories make distant witnesses *(used by 1)*
+- [THEORY-1614](../record/theory.d/THEORY-1614.md): No validated route to inherited epigenomes *(used by 1)*
+- [THEORY-1618](../record/theory.d/THEORY-1618.md): Human epigenetic inheritance can hardly be proven *(used by 4)*
+- [THEORY-1621](../record/theory.d/THEORY-1621.md): Child survivors' daughters showed no difference *(used by 1)*
+- [THEORY-1627](../record/theory.d/THEORY-1627.md): Post-war family milieu outweighs wartime history *(used by 1)*
+
+## Hyperbolic codes
+
+- [THEORY-191](../record/theory.d/THEORY-191.md): Odour statistics look hyperbolic, not Euclidean *(used by 1)*
+- [THEORY-192](../record/theory.d/THEORY-192.md): Place-cell correlations look hyperbolic *(used by 1)*
+- [THEORY-566](../record/theory.d/THEORY-566.md): Hyperbolic nets curve only through biases *(used by 1)*
+- [THEORY-734](../record/theory.d/THEORY-734.md): Hyperbolic trees need many bits of precision *(used by 1)*
 
 ## Readings no line uses
 

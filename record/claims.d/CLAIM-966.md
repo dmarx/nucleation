@@ -31,7 +31,7 @@ history:
 - version: 3
   date: '2026-12-02'
   note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-tmprvith): complements
+    At the line-hygiene pilot of 2026-12-02 (ADR-162): complements
     CLAIM-697, as proposed in the black-sheep sections of the readiness
     and realizability executive summaries, rechecked and checked against
     ADR-085. No other change.

@@ -346,9 +346,9 @@ around the representational problem. It was to modify the slower apparatus
 governing their activity." That is consistent with this claim's "repeatedly",
 and it adds a reading this claim does not make: that a misfit becomes a
 grammar defect once a relation generating such misfits is identified, by
-[CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s criterion. One qualification. [CASE-131](../cases.d/CASE-131.md) is one misfiling
+[CLAIM-1600](CLAIM-1600.md)'s criterion. One qualification. [CASE-131](../cases.d/CASE-131.md) is one misfiling
 whose generating relation (a relation with a mechanically written converse)
 was identified at once, so it shows that what is individuated is the
-relation, not that recurrence was needed. That fits [CLAIM-tmp9xli3](CLAIM-tmp9xli3.md)'s point
+relation, not that recurrence was needed. That fits [CLAIM-1600](CLAIM-1600.md)'s point
 that duration is not necessary. The reading is A's (ChatGPT, at A32); the
 note is the assistant's (Claude, in this session). No status change.

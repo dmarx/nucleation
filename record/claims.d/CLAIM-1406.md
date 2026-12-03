@@ -27,7 +27,7 @@ history:
 - version: 2
   date: '2026-12-02'
   note: >-
-    At the line hygiene of 2026-12-02 (ADR-tmprvith, after the pilot of
+    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
     #918): bears on QUESTION-039, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
@@ -50,7 +50,7 @@ grounds:
 - THEORY-759
 - THEORY-794
 - CASE-416
-- THEORY-tmppnoot
+- THEORY-2410
 summary: >-
   Filed when the owner asked, 2026-11-27, "what's our current account of
   shortcut learning? I don't think we use that language". The record held
@@ -151,4 +151,4 @@ statement along A20's proposed wording, wait on the owner.
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `grounds: THEORY-tmppnoot`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The claim takes its definition of a shortcut from Geirhos et al., beside [THEORY-279](../theory.d/THEORY-279.md). Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `grounds: THEORY-2410`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The claim takes its definition of a shortcut from Geirhos et al., beside [THEORY-279](../theory.d/THEORY-279.md). Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

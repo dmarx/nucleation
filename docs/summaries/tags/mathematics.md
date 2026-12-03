@@ -6,8 +6,12 @@
 
 **Mathematics** — mathematics read for itself — category theory, topoi and sheaves, spectral geometry, set and measure theory — including mathematical frameworks applied to other fields.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+5 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-008](../../../record/summaries.d/EXEC-008.md) v2 | Resource-bounded realizability and individuation |  | Current |
+| [EXEC-013](../../../record/summaries.d/EXEC-013.md) v2 | Withdrawing transient support |  | Current |
+| [EXEC-015](../../../record/summaries.d/EXEC-015.md) v2 | Formal apparatus |  | Current |
+| [EXEC-017](../../../record/summaries.d/EXEC-017.md) v2 | Contextual pragmatic information transport |  | Current |
+| [EXEC-022](../../../record/summaries.d/EXEC-022.md) v2 | Readiness and slack |  | Current |

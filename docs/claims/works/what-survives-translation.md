@@ -6,7 +6,7 @@
 
 **What Survives Translation?** — the owner's working manuscript, drafted October 2026: contextual pragmatic information transport, combining structuralism, speech-act pragmatics, sheaf-theoretic contextuality, symmetry, rate–distortion and Blackwell comparison, conditional diffusion and iterated learning.
 
-45 of 1593 CLAIM documents. Back to the [full index](../README.md).
+45 of 1702 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -20,7 +20,7 @@
 | [CLAIM-041](../../../record/claims.d/CLAIM-041.md) v4 | Order effects do not prove nonclassicality | Built over A21–A30, against the assistant's quantum move and then the owner's U13. The manuscript §9 states it. The record's [THEORY-013](../../../record/theory.d/THEORY-013.md), the empirical reason A24 gave and now a corroborating reading (Proposed), not a ground, is not cited in the manuscript. The claim is demonstrated by [CASE-001](../../../record/cases.d/CASE-001.md) and [THEORY-545](../../../record/theory.d/THEORY-545.md). | Active |
 | [CLAIM-042](../../../record/claims.d/CLAIM-042.md) v2 | Levels organize observables, not objects | The owner's correction at U28, accepted by A75 as "a more fundamental formulation". The manuscript §2: observations "are not ordered into one strict ontological ladder", and "An identified communicative object may be represented by an intersection of such regions." | Active |
 | [CLAIM-043](../../../record/claims.d/CLAIM-043.md) | Equal entropy, unequal relational structure | A86 §4. The manuscript §5 keeps its example: perfect correlation and perfect anticorrelation of two fair binary observables have equal entropy and reverse a fundamental relationship. | Active |
-| [CLAIM-046](../../../record/claims.d/CLAIM-046.md) v2 | Define fidelity on observable responses | The reason for the A39 restructure, made under U16: put "observational equivalence at the center of the formal theory". The manuscript is built on it: observables are operational, no latent coordinate is primitive, and latents are validated by prediction (§2–3). | Active |
+| [CLAIM-046](../../../record/claims.d/CLAIM-046.md) v3 | Define fidelity on observable responses | The reason for the A39 restructure, made under U16: put "observational equivalence at the center of the formal theory". The manuscript is built on it: observables are operational, no latent coordinate is primitive, and latents are validated by prediction (§2–3). | Active |
 | [CLAIM-050](../../../record/claims.d/CLAIM-050.md) v7 | Blackwell order bounds report fidelity | The manuscript's §5: rate–distortion makes coding cost explicit, Blackwell comparison (restricted to a family Q of communicative decision problems) makes fidelity operational, and decoder side information is a Wyner–Ziv problem. | Active |
 | [CLAIM-052](../../../record/claims.d/CLAIM-052.md) v4 | Framing operations generally do not commute | A30's H1, "pragmatic noncommutativity", what the owner's U13 claim became. Manuscript §9: order-dependent framing "is central to pragmatic reconstruction". | Proposed |
 | [CLAIM-056](../../../record/claims.d/CLAIM-056.md) v5 | Sensitivity-weighted bound on chain drift | A50 §2–3, kept nearly verbatim in outline v4 and the manuscript §8. The manuscript later restricts the expansive regime: for stochastic kernels in total variation, contraction coefficients do not exceed one. | Active |

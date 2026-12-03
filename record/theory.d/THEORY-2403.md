@@ -1,0 +1,91 @@
+---
+number: 2403
+status: Proposed
+formerly:
+- THEORY-tmpkdcrk
+promote_when: >-
+  A reading of the work confirms that Hadfield-Menell and Hadfield state
+  that the misspecification of an AI system's reward is an instance of
+  incomplete contracting, and that as human contracts are completed by
+  external normative structure (law, courts, norms), aligning AI will need
+  systems able to draw on that structure. Whether the account is right is
+  not asserted.
+title: 'AI misalignment is incomplete contracting, which humans complete with external normative structure'
+statement: >-
+  Hadfield-Menell and Hadfield argue that the misspecification of an AI
+  system's reward or objective is an instance of the incomplete contracting
+  that economics and law study in human principal-agent relationships, and
+  that since incomplete human contracts are completed by external normative
+  structure, courts, law and social norms that the parties can read and are
+  bound by, aligning AI will need systems able to model and draw on that
+  structure, not only better-specified rewards
+version: 1
+tags:
+- economics
+- law
+- philosophy-of-technology
+date: '2026-12-02'
+source:
+- LIT-3375
+corroborates:
+- CLAIM-1664
+summary: >-
+  Hadfield-Menell and Hadfield, Incomplete Contracting and AI Alignment
+  (2019). The account the record expects to draw from the work, attributed
+  at the owner's direction of 2026-12-02 ("and yes, go ahead and write
+  expected readings where they're still needed"). It is stated from the
+  assistant's prior knowledge of the work. The work is unread, so the
+  statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is the
+  assistant's (Claude, in this session); adopting it is the owner's call.
+---
+<!-- inactive-ok-file: LIT-3375 CLAIM-728 CLAIM-1210 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+
+# THEORY-2403: AI misalignment is incomplete contracting, which humans complete with external normative structure
+
+Dylan Hadfield-Menell and Gillian K. Hadfield, "Incomplete Contracting and
+AI Alignment", Proceedings of the 2019 AAAI/ACM Conference on AI, Ethics,
+and Society, [LIT-3375](../literature.d/LIT-3375.md).
+
+## The account, as expected
+
+The authors map the problem of specifying an AI system's objective onto the
+theory of incomplete contracts. A contract between a principal and an agent
+cannot specify the right action in every contingency, for reasons of cost,
+foresight and language; a reward function given to an AI system is
+incomplete for the same reasons. Economics and law have studied how human
+relationships cope: much of the completion is done by external structure,
+the courts and law that fill gaps and the social norms and institutions that
+both parties understand and that sanction departures. Misalignment between
+AI and humans is therefore a familiar problem, and they argue that the
+analogue of that external structure, systems that can read and respond to
+the normative order around them, is what alignment needs.
+
+This is the account the record expects to find. It is not quoted from the
+work, which is unread.
+
+## Bearing on the record
+
+It corroborates the first clause of [CLAIM-1664](../claims.d/CLAIM-1664.md) (so-called alignment is
+an organizational problem that precedes AI): the account independently
+places AI misalignment within a problem human institutions already pose and
+already partly solve. This is the relation the outline's F68 note on CLAIM-
+tmpw406m named as a candidate once the work is read; the owner's direction
+of 2026-12-02 and [ADR-167](../decisions.d/ADR-167.md) let it be written now, at the account's
+Proposed standing. It does not reach the thesis's second clause, that a
+discourse locating alignment in a model's fidelity has misframed the
+problem: the account keeps the model as the agent to be completed.
+
+It bears on the record's incomplete-contracting line, [CLAIM-728](../claims.d/CLAIM-728.md) (residual
+control leaves terms at discretion) and [CLAIM-1210](../claims.d/CLAIM-1210.md) (implicit contracts form
+without agreement), read from Grossman and Hart ([LIT-2745](../literature.d/LIT-2745.md)) and Hart
+([LIT-2776](../literature.d/LIT-2776.md)). The assistant does not know the paper to argue either claim, so
+no relation is written.
+
+## What it does not show
+
+That the work states it, until the work is read; whatever rests on it is as
+provisional as it is. It is a short conference paper that proposes a framing
+and a research direction; it gives no construction of a system that reads
+normative structure.

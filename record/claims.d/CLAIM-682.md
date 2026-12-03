@@ -274,7 +274,7 @@ dependence into an arrangement that is more opaque, less contestable, or
 more vulnerable to arbitrary control."
 
 Bearing: a route by which this claim's three conditions can come to hold,
-A's. Making oneself unnecessary to a user ([TERM-tmp038mh](../terms.d/TERM-tmp038mh.md)) can move the
+A's. Making oneself unnecessary to a user ([TERM-219](../terms.d/TERM-219.md)) can move the
 user's participation onto an infrastructure whose controllers hold
 discretion; the condition A draws is this claim's third condition (means
 of protection, challenge or withdrawal) kept through the move. A's

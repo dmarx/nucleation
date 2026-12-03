@@ -6,8 +6,9 @@
 
 **Control theory** — the analysis and design of feedback — stability and Lyapunov certificates, invariance, viability and barrier certificates, input-to-state stability and small-gain conditions, contraction, adaptive, dual and safe control, and controller synthesis under constraints; dynamical systems without a control input stay with complex-systems (ADR-066).
 
-1 of 4 EXEC documents. Back to the [full index](../README.md).
+2 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [EXEC-004](../../../record/summaries.d/EXEC-004.md) | Governing possibility |  | Proposed |
+| [EXEC-004](../../../record/summaries.d/EXEC-004.md) v2 | Governing possibility |  | Current |
+| [EXEC-019](../../../record/summaries.d/EXEC-019.md) v2 | Will-organization |  | Current |

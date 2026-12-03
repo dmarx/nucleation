@@ -6,8 +6,11 @@
 
 **Design rationale** — recording the reasoning behind a design or decision as it is made — issues, positions and arguments, options and criteria (IBIS, gIBIS, QOC and their successors) — and why such capture systems are or are not used: who bears the cost of capture and who gets the benefit, premature formalization, cognitive overhead, and the groupware adoption problems behind them (ADR-030).
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+4 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-006](../../../record/summaries.d/EXEC-006.md) v2 | Nucleating an argument |  | Current |
+| [EXEC-011](../../../record/summaries.d/EXEC-011.md) v2 | Scholarly publishing over governed records |  | Current |
+| [EXEC-023](../../../record/summaries.d/EXEC-023.md) v2 | The record as its own apparatus |  | Current |
+| [EXEC-024](../../../record/summaries.d/EXEC-024.md) v2 | What a record of inquiry keeps |  | Current |

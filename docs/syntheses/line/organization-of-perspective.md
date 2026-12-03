@@ -6,8 +6,8 @@
 
 **The organization of perspective** — how a perspective is organized, held and changed by an individual or a collective, and how an organization of perspectives keeps or loses its identity; atlas scope 09 (ADR-146). What an organized whole is stays with distributed-agency.
 
-0 of 133 SYNTHESIS documents. Back to the [full index](../README.md).
+1 of 135 SYNTHESIS documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [SYNTHESIS-135](../../../record/syntheses.d/SYNTHESIS-135.md) | Perspectives persist, transform and may govern their own reproduction | The line's first synthesis. Its argument follows the draft A wrote at A16 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), corrected against the components: A's draft said [ARG-025](../../../record/arguments.d/ARG-025.md) draws on [CLAIM-427](../../../record/claims.d/CLAIM-427.md), which is Superseded by [ARG-025](../../../record/arguments.d/ARG-025.md) itself; [ARG-025](../../../record/arguments.d/ARG-025.md) rests on [CLAIM-414](../../../record/claims.d/CLAIM-414.md) and concludes [CLAIM-417](../../../record/claims.d/CLAIM-417.md). A's draft also spoke of three senses of persistence, where [TERM-071](../../../record/terms.d/TERM-071.md) holds five. The wording is A's (ChatGPT, at A16 of the exchange "Propose Executive Summaries"), as corrected by the assistant (Claude, in this session); adopting it is the owner's call. | Proposed |

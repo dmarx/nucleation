@@ -6,8 +6,31 @@
 
 **The current account** — the record's account of its scope, its mapping reviewed by the owner; it may integrate Proposed claims, since it vouches for the map, not for what is mapped.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+24 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-001](../../../record/summaries.d/EXEC-001.md) v2 | Organizational affect |  | Current |
+| [EXEC-002](../../../record/summaries.d/EXEC-002.md) v2 | Learning and inquiry |  | Current |
+| [EXEC-003](../../../record/summaries.d/EXEC-003.md) v2 | Authenticity |  | Current |
+| [EXEC-004](../../../record/summaries.d/EXEC-004.md) v2 | Governing possibility |  | Current |
+| [EXEC-005](../../../record/summaries.d/EXEC-005.md) v2 | How training finds structure |  | Current |
+| [EXEC-006](../../../record/summaries.d/EXEC-006.md) v2 | Nucleating an argument |  | Current |
+| [EXEC-007](../../../record/summaries.d/EXEC-007.md) v2 | How an organization can know and fail to correct |  | Current |
+| [EXEC-008](../../../record/summaries.d/EXEC-008.md) v2 | Resource-bounded realizability and individuation |  | Current |
+| [EXEC-009](../../../record/summaries.d/EXEC-009.md) v2 | Flourishing and meaning in life |  | Current |
+| [EXEC-010](../../../record/summaries.d/EXEC-010.md) v2 | Distributed agency |  | Current |
+| [EXEC-011](../../../record/summaries.d/EXEC-011.md) v2 | Scholarly publishing over governed records |  | Current |
+| [EXEC-012](../../../record/summaries.d/EXEC-012.md) v2 | Gamed evaluators |  | Current |
+| [EXEC-013](../../../record/summaries.d/EXEC-013.md) v2 | Withdrawing transient support |  | Current |
+| [EXEC-014](../../../record/summaries.d/EXEC-014.md) v2 | Wholes, parts and dependence |  | Current |
+| [EXEC-015](../../../record/summaries.d/EXEC-015.md) v2 | Formal apparatus |  | Current |
+| [EXEC-016](../../../record/summaries.d/EXEC-016.md) v2 | Evidence for experience |  | Current |
+| [EXEC-017](../../../record/summaries.d/EXEC-017.md) v2 | Contextual pragmatic information transport |  | Current |
+| [EXEC-018](../../../record/summaries.d/EXEC-018.md) v2 | Rightful power: restriction, answerability and rights |  | Current |
+| [EXEC-019](../../../record/summaries.d/EXEC-019.md) v2 | Will-organization |  | Current |
+| [EXEC-020](../../../record/summaries.d/EXEC-020.md) v2 | The organization of perspective |  | Current |
+| [EXEC-021](../../../record/summaries.d/EXEC-021.md) v2 | Normative judgment about organizations |  | Current |
+| [EXEC-022](../../../record/summaries.d/EXEC-022.md) v2 | Readiness and slack |  | Current |
+| [EXEC-023](../../../record/summaries.d/EXEC-023.md) v2 | The record as its own apparatus |  | Current |
+| [EXEC-024](../../../record/summaries.d/EXEC-024.md) v2 | What a record of inquiry keeps |  | Current |

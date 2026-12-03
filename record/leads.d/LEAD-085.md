@@ -87,7 +87,7 @@ distinction will also recognize the next misfit of that kind, so
 recognizing future inadequacies needs misfits of a kind not seen before.
 A's four systems differ in more than one factor at once. As arms of this
 lead they would be read through [CASE-253](../cases.d/CASE-253.md)'s independent variation, not as a
-ranking of architectures. [CLAIM-tmp3vjy0](../claims.d/CLAIM-tmp3vjy0.md), filed from the same turn, names
+ranking of architectures. [CLAIM-1596](../claims.d/CLAIM-1596.md), filed from the same turn, names
 a smaller test that could share this lead's tasks: one distinction kept
 as a note, a procedure or a typed relation. Adding the arms to the lead's
 plan waits on the owner. The quotations are A's. The note is the

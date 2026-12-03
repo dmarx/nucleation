@@ -6,8 +6,11 @@
 
 **Complex systems** — emergence, information decomposition, individuality, self-organization — how collective behaviour arises from parts.
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+4 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-008](../../../record/summaries.d/EXEC-008.md) v2 | Resource-bounded realizability and individuation |  | Current |
+| [EXEC-010](../../../record/summaries.d/EXEC-010.md) v2 | Distributed agency |  | Current |
+| [EXEC-013](../../../record/summaries.d/EXEC-013.md) v2 | Withdrawing transient support |  | Current |
+| [EXEC-015](../../../record/summaries.d/EXEC-015.md) v2 | Formal apparatus |  | Current |

@@ -203,7 +203,7 @@ the list, each with no failure of an AI in it:
   §11.18.3: "The problem was not simply inconsistent filing by
   contributors. The governing classification itself contained a
   redundancy." [ADR-084](../decisions.d/ADR-084.md) withdrew the admitted SYNTHESIS (see the note of
-  today on [CLAIM-tmp9vzzs](CLAIM-tmp9vzzs.md)).
+  today on [CLAIM-1599](CLAIM-1599.md)).
 - **Amendment's own risks ([CASE-300](../cases.d/CASE-300.md)).** "Constitutional amendment
   introducing new risks | Migration errors and reversed grammar changes":
   10 grammar changes followed by a recorded error the change caused, and

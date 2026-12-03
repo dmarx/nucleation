@@ -6,8 +6,9 @@
 
 **Motivation** — why organisms act and persist — intrinsic and extrinsic motivation, needs, goals and values, the internalization of regulation, and the difference between autonomous and controlled motives; the empirical counterpart of the philosophy of autonomy under `agency` (ADR-023).
 
-0 of 4 EXEC documents. Back to the [full index](../README.md).
+2 of 24 EXEC documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [EXEC-009](../../../record/summaries.d/EXEC-009.md) v2 | Flourishing and meaning in life |  | Current |
+| [EXEC-019](../../../record/summaries.d/EXEC-019.md) v2 | Will-organization |  | Current |

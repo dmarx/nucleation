@@ -92,7 +92,7 @@ grounds:
 - LIT-1292
 - LIT-905
 - LIT-582
-- THEORY-tmpo3e52
+- THEORY-2408
 complements:
 - CLAIM-327
 - CLAIM-395
@@ -710,7 +710,7 @@ still fall behind what it governs. A slow tier kept stable on purpose is
 the case where that happens. Whether constitutional stability is a rate
 difference in this claim's sense, or a stipulated one that only borrows the
 form, is open. No edge is proposed. A related claim filed from the same
-turn, [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md), puts amendment authority in a separate function
+turn, [CLAIM-1610](CLAIM-1610.md), puts amendment authority in a separate function
 rather than in a slower one. The quotations are A's. The note is the
 assistant's (Claude, in this session). No status change.
 
@@ -718,7 +718,7 @@ assistant's (Claude, in this session). No status change.
 
 A50 (ChatGPT, 2026-11-30 to 2026-12-01) gives both halves of this claim an
 elementary derivation at finite rates, now filed with a run as
-[CLAIM-tmpft7sl](CLAIM-tmpft7sl.md). For ẋ = −a(x − h(y)), ẏ = g(x, y) with ‖Dh·g‖ ≤ M, the
+[CLAIM-1633](CLAIM-1633.md). For ẋ = −a(x − h(y)), ẏ = g(x, y) with ‖Dh·g‖ ≤ M, the
 departure from the relation obeys ‖e(t)‖ ≤ e^(−at)‖e(0)‖ + M/a, and for
 ż = μz − z³ the relaxation time is 1/|μ| below the transition and 1/(2μ)
 above it. A's Proposition 3.1: "A sufficiently rapid relaxation toward a
@@ -739,11 +739,11 @@ coupling condition above, now with a construction. What it leaves open:
 whether a slow mode so made comes to constrain the faster variables
 (defeater (b)), and [CLAIM-1088](CLAIM-1088.md).
 
-The assistant would propose that this claim rest on [CLAIM-tmpft7sl](CLAIM-tmpft7sl.md), or
+The assistant would propose that this claim rest on [CLAIM-1633](CLAIM-1633.md), or
 that the new entry stay as `corroborates`; the change of relations waits
 on the owner. The quotations are A's; the note is the assistant's (Claude,
 in this session). No status change.
 
 ## Note of 2026-12-02: grounded on an expected reading
 
-Added `grounds: THEORY-tmpo3e52`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first step names Fenichel's theorem as giving the conditions; the reading was filed as corroborating, and the relation is moved here, since the claim borrows the theorem. Under [ADR-tmpfw3p8](../decisions.d/ADR-tmpfw3p8.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+Added `grounds: THEORY-2408`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its first step names Fenichel's theorem as giving the conditions; the reading was filed as corroborating, and the relation is moved here, since the claim borrows the theorem. Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).

@@ -1,7 +1,7 @@
-<!-- inactive-ok-file: CLAIM-tmpw406m — Proposed; the owner's thesis the outline now rests on -->
+<!-- inactive-ok-file: CLAIM-1664 — Proposed; the owner's thesis the outline now rests on -->
 ### Added
 
-- **Manuscripts are outline-first** ([ADR-tmp5zynh](record/decisions.d/ADR-tmp5zynh.md), at the owner's word).
+- **Manuscripts are outline-first** ([ADR-166](record/decisions.d/ADR-166.md), at the owner's word).
   The write-manuscript skill gains two steps:
   - an outline, seeded from the motivating draft and workshopped with the
     owner before any prose;
@@ -14,6 +14,6 @@
   `.claude/briefs/manuscript-outline.md`.
 - **The alignment manuscript's thesis**, at the owner's word: so-called
   alignment is an organizational problem that precedes AI
-  ([CLAIM-tmpw406m](record/claims.d/CLAIM-tmpw406m.md), in the owner's voice). The owner's earlier claim, that
+  ([CLAIM-1664](record/claims.d/CLAIM-1664.md), in the owner's voice). The owner's earlier claim, that
   the alignment discourse is overdue for a course correction, is now its
   motivation, left implicit in the argument. The outline is at version 2.

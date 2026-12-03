@@ -146,8 +146,8 @@ grants of practical authority." The repetition adds no support. It is one
 proposal, drafted four times. What is missing is unchanged. No entry shows
 a record carrying a permission's dependency on an evaluation, and none
 shows the reconsideration it would trigger. Filed from the same turns are
-[CLAIM-tmpk2xsa](CLAIM-tmpk2xsa.md) (alignment names six questions, and fidelity does not
-settle the rest) and [CLAIM-tmpv22i3](CLAIM-tmpv22i3.md) (an agent can execute and question a
+[CLAIM-1606](CLAIM-1606.md) (alignment names six questions, and fidelity does not
+settle the rest) and [CLAIM-1610](CLAIM-1610.md) (an agent can execute and question a
 constitution without authority to amend it). Both are set beside this
 claim. The quotations are A's. The note is the assistant's (Claude, in this
 session). No status change.

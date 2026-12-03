@@ -234,6 +234,6 @@ A69 adds are design extensions:
 
 The first three fit this case's damage arm, whose "reconstruction" lesion
 (new agents inherit obsolete instructions) is the nearest. The fourth adds a
-factor this case lacks, and it is filed as [LEAD-tmpw557e](../leads.d/LEAD-tmpw557e.md) with A81 §12's
+factor this case lacks, and it is filed as [LEAD-344](../leads.d/LEAD-344.md) with A81 §12's
 two-by-two of model and organization. Adding the others waits on the owner.
 The note is the assistant's (Claude, in this session), the quotations A's.

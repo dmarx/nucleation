@@ -6,8 +6,8 @@
 
 **Philosophy of science** — what science is and what its theories say about the world — realism and structural realism, explanation, causation and evidence, the interpretation of physical theories (group: philosophy).
 
-0 of 11 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 15 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-013](../../../record/distinctions.d/DISTINCTION-013.md) | Classifying, constituting and producing an entity are different relations of a specification to it | A20 §1 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30), in its review of [CLAIM-477](../../../record/claims.d/CLAIM-477.md): "There are at least three senses in which a specification can relate to an entity". The record held two of the separations: [CLAIM-150](../../../record/claims.d/CLAIM-150.md) (Active) that identification underdetermines constitution, and [CLAIM-477](../../../record/claims.d/CLAIM-477.md)'s own summary that "satisfying a specification is not being produced by it". It held no entry naming the three together. The wording is A's (ChatGPT, at A20 of the exchange "Propose Executive Summaries"); adopting it is the owner's call. | Proposed |

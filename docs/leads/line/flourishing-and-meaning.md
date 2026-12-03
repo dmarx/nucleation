@@ -6,8 +6,9 @@
 
 **Flourishing and meaning in life** — what makes a life go well for the one living it and what makes it meaningful — meaning in life as subjective attraction to what is objectively worthwhile (Wolf), capability and agency freedom against functionings achieved and well-being freedom (Sen), basic needs against what only raises reported well-being, self-realization and its distortions when a life is organized around a proxy for its good, and how arrangements and technologies widen or narrow the lives open to people. Whose a will is stays with authenticity, what organizes efficacy with will-organization, judging an organization with organizational-normativity, and a whole's success against its members' good with distributed-agency (ADR-099).
 
-0 of 336 LEAD documents. Back to the [full index](../README.md).
+2 of 347 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [LEAD-062](../../../record/leads.d/LEAD-062.md) v2 | Find or design a study that measures the self's extent apart from caring and tests whether concern for future people and for one's legacy follows it, including legacy priming where no one will know | Three central questions and an Active claim share one test. Named in [QUESTION-301](../../../record/questions.d/QUESTION-301.md), [QUESTION-299](../../../record/questions.d/QUESTION-299.md) and [NOTE-1280](../../../record/notes.d/NOTE-1280.md). Filed by the backlog audit of 2026-11-19. | Open |
+| [LEAD-127](../../../record/leads.d/LEAD-127.md) v2 | Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention | Named in [QUESTION-369](../../../record/questions.d/QUESTION-369.md). Filed by the backlog audit of 2026-11-19. | Open |

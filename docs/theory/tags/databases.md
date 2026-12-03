@@ -6,7 +6,7 @@
 
 **Databases and data structures** — how stored data is organized so that it can be found and kept current — physical database design and index selection, materialized views and the choice of which answers to precompute, adaptive and self-organizing structures, lower bounds on lookup, caching and paging; and the cost of organizing ahead of use against organizing in use. Read for itself, not as ML practice: learned indexes and other machine-learning approaches go to the anthology (ADR-045).
 
-54 of 2334 THEORY documents. Back to the [full index](../README.md).
+55 of 2419 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -64,3 +64,4 @@
 | [THEORY-1806](../../../record/theory.d/THEORY-1806.md) | PROV-O has no terms for evidential standing | The central account of [LIT-2489](../../../record/literature.d/LIT-2489.md), skimmed in [NOTE-1859](../../../record/notes.d/NOTE-1859.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-1807](../../../record/theory.d/THEORY-1807.md) | Ontology checks of agent SPARQL barely beat random | The central account of [LIT-2495](../../../record/literature.d/LIT-2495.md), read in [NOTE-1890](../../../record/notes.d/NOTE-1890.md). Proposed until its promote_when is met. | Proposed |
 | [THEORY-1812](../../../record/theory.d/THEORY-1812.md) | Best agent solves ~25% of DiscoveryBench | The central account of [LIT-2317](../../../record/literature.d/LIT-2317.md), read in [NOTE-1824](../../../record/notes.d/NOTE-1824.md). Proposed until its promote_when is met. | Proposed |
+| [THEORY-2394](../../../record/theory.d/THEORY-2394.md) | A language model can page its own context like virtual memory | Packer et al., MemGPT (2023). The account the record expects to draw from the work, attributed at the owner's direction of 2026-12-02 ("and yes, go ahead and write expected readings where they're still needed"). It is stated from the assistant's prior knowledge of the work. The work is unread, so the statement is unverified until read, and the record may build on it meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

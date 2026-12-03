@@ -15,7 +15,7 @@ history:
 - version: 3
   date: '2026-12-02'
   note: >-
-    Carries the new line hyperbolic-codes first, at ADR-tmp3ms1i (the
+    Carries the new line hyperbolic-codes first, at ADR-165 (the
     owner's word of 2026-12-02, "file the new lines"). Its earlier line,
     learned-structure, stays second: the executive summary of that line
     proposed dropping it, and that drop is still the owner's to decide.

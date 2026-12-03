@@ -96,7 +96,7 @@ stability does not "generally establish perfect predictive accuracy, the
 disappearance of every Goodhart effect, or degradation of the environment",
 and presents this as a narrowing of the claim.
 
-Read in [TERM-183](../terms.d/TERM-183.md)'s sense, it is an objection, [CLAIM-tmpvz8qw](CLAIM-tmpvz8qw.md). In a
+Read in [TERM-183](../terms.d/TERM-183.md)'s sense, it is an objection, [CLAIM-1655](CLAIM-1655.md). In a
 construction the assistant ran, a Bayes-optimal ranking at its stable point
 is right about at most 69% of pages, and its signal keeps 0.22 of the one
 bit it carried before use. That meets this claim's own defeat condition, a

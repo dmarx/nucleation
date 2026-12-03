@@ -4,31 +4,16 @@
 
 Working sessions on the record's own arguments — what was proposed, objected to, revised, set aside and why, dated and never rewritten. The claims hold where the argument stands; this holds how it got there (ADR-032).
 
-## Currently — [November 2026](2026-11.md)
+## Currently — [December 2026](2026-12.md)
 
-- [29 Nov 19:48 — Status review of the organizational-affect line, 2026-11-29: ten promotions, the line's core held back by three objections and two readings](2026-11.md#status-review-of-the-organizational-affect-line-2026-11-29-ten-promotions-the-lines-core-held-back-by-three-objections-and-two-readings)
-- [26 Nov 17:06 — Negotiation scenarios among two and three perspectives, read for valence](2026-11.md#negotiation-scenarios-among-two-and-three-perspectives-read-for-valence)
-- [23 Nov 02:50 — Status review of the promotion batch of 2026-11-23](2026-11.md#status-review-of-the-promotion-batch-of-2026-11-23)
-- [21 Nov 06:38 — Adoption review of 2026-11-21: the 48 Proposed decisions on staging, sorted into adopt, adopt after a look, and leave](2026-11.md#adoption-review-of-2026-11-21-the-48-proposed-decisions-on-staging-sorted-into-adopt-adopt-after-a-look-and-leave)
-- [20 Nov 22:45 — Admission audit of the manuscript's principles; principles filed as accounts](2026-11.md#admission-audit-of-the-manuscripts-principles-principles-filed-as-accounts)
-- [20 Nov 21:06 — Status review of 2026-11-20: entries proximal to PR 555's manuscript; 11 promoted](2026-11.md#status-review-of-2026-11-20-entries-proximal-to-pr-555s-manuscript-11-promoted)
-- [18 Nov 08:39 — Status review of 2026-11-18: the sections that must be empty, five clusters and a follow-up; 25 promoted](2026-11.md#status-review-of-2026-11-18-the-sections-that-must-be-empty-five-clusters-and-a-follow-up-25-promoted)
-- [11 Nov 16:54 — Status review of the 74 readings filed 2026-11-11: 73 promoted, 7 narrowed, 3 ties removed](2026-11.md#status-review-of-the-74-readings-filed-2026-11-11-73-promoted-7-narrowed-3-ties-removed)
-- [7 Nov 01:51 — The exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07, U1–U24): from the record's core synthesis, through synchronization as a laboratory, timescale separation and slaving, metastability and absorbing states, viable-history sheaves, software products and contested succession, to meaning, "anti-vax", will and disposition; what each run of turns found, and what was filed](2026-11.md#the-exchange-individuation-possibility-and-disposition-2026-11-06-to-07-u1u24-from-the-records-core-synthesis-through-synchronization-as-a-laboratory-timescale-separation-and-slaving-metastability-and-absorbing-states-viable-history-sheaves-software-products-and-contested-succession-to-meaning-anti-vax-will-and-disposition-what-each-run-of-turns-found-and-what-was-filed)
-- [6 Nov 08:00 — The thirtieth status review: fourteen skimmed sources read further, twelve NOTEs to Read and thirteen entries promoted](2026-11.md#the-thirtieth-status-review-fourteen-skimmed-sources-read-further-twelve-notes-to-read-and-thirteen-entries-promoted)
-- [6 Nov 06:33 — The twenty-ninth status review: the skimmed sources behind held readings read further, twenty NOTEs to Read and twenty-two entries promoted](2026-11.md#the-twenty-ninth-status-review-the-skimmed-sources-behind-held-readings-read-further-twenty-notes-to-read-and-twenty-two-entries-promoted)
-- [6 Nov 05:14 — The twenty-eighth status review: sixty-three of the week's readings promoted under ADR-065, CLAIM-600's grounds sorted, and Rocks and Mehta read in full](2026-11.md#the-twenty-eighth-status-review-sixty-three-of-the-weeks-readings-promoted-under-adr-065-claim-600s-grounds-sorted-and-rocks-and-mehta-read-in-full)
-- [6 Nov 04:44 — The twenty-seventh status review: seventeen claims and twelve readings promoted, and four skimmed sources read in full](2026-11.md#the-twenty-seventh-status-review-seventeen-claims-and-twelve-readings-promoted-and-four-skimmed-sources-read-in-full)
-- [6 Nov 03:45 — The twenty-sixth status review: sixteen claims promoted, forty held entries rechecked, and a partial concession written in](2026-11.md#the-twenty-sixth-status-review-sixteen-claims-promoted-forty-held-entries-rechecked-and-a-partial-concession-written-in)
-- [6 Nov 02:59 — The twenty-fifth status review: thirty-six claims, ten readings, six terms and three cases promoted across six clusters](2026-11.md#the-twenty-fifth-status-review-thirty-six-claims-ten-readings-six-terms-and-three-cases-promoted-across-six-clusters)
-- [4 Nov 06:43 — The exchange "Organizational Nucleation and SLT" (2026-11-02 to 03, U1–U29), continuing "Assess SDT Coverage": from the record's singular learning theory account and the compatibility complex, through frustration and niche differentiation, new CASE constructions, tolerance as an endorsement criterion, Frankfurt's sense, activation thresholds and psychological flexibility, figures and a sheaf, to a simulation, motivating perspectives and maladaptation; seven claims, two terms, one question and four cases filed, and what was not filed](2026-11.md#the-exchange-organizational-nucleation-and-slt-2026-11-02-to-03-u1u29-continuing-assess-sdt-coverage-from-the-records-singular-learning-theory-account-and-the-compatibility-complex-through-frustration-and-niche-differentiation-new-case-constructions-tolerance-as-an-endorsement-criterion-frankfurts-sense-activation-thresholds-and-psychological-flexibility-figures-and-a-sheaf-to-a-simulation-motivating-perspectives-and-maladaptation-seven-claims-two-terms-one-question-and-four-cases-filed-and-what-was-not-filed)
-- [3 Nov 20:40 — The exchange "Assess SDT Coverage" (2026-11-02, U1–U33): from self-determination theory's coverage, through Jennings on attention as free will, language models as distributions over perspectives and LDA, Frankfurt and Kane, chaos, controllability, wu-wei, reflexive control and legibility, to tolerance-bounded compatibility, individuation and positive accounts; fourteen claims and two questions filed, fifty-one works registered, Jennings read, and what was not filed](2026-11.md#the-exchange-assess-sdt-coverage-2026-11-02-u1u33-from-self-determination-theorys-coverage-through-jennings-on-attention-as-free-will-language-models-as-distributions-over-perspectives-and-lda-frankfurt-and-kane-chaos-controllability-wu-wei-reflexive-control-and-legibility-to-tolerance-bounded-compatibility-individuation-and-positive-accounts-fourteen-claims-and-two-questions-filed-fifty-one-works-registered-jennings-read-and-what-was-not-filed)
+- [2 Dec 22:49 — Naming jurisdiction and reach](2026-12.md#naming-jurisdiction-and-reach)
 
 ## All books
 
-138 entries across 2 books, newest first.
+139 entries across 3 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
+| [2026-12](2026-12.md) | 1 | 2026-12-02 | 2026-12-02 |
 | [2026-11](2026-11.md) | 17 | 2026-11-03 | 2026-11-29 |
 | [2026-10](2026-10.md) | 121 | 2026-10-07 | 2026-10-31 |
