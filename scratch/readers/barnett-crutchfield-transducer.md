@@ -203,8 +203,9 @@ feedforward and feedback); causal-state wordmap; history vs generator
 - LIT-1126 (Shalizi & Crutchfield 2001; NOTE-1372): cited as [19]; Props
   3–4, Thm 1, Lemma 1, Thms 2–3 are its causal-shielding, prescience,
   refinement, minimality and uniqueness results carried over to channels. Its
-  NOTE's caveat that minimality is for the whole future carries over: Thm 1
-  equalities are at every L, but Lemma 1 needs prescience at every L.
+  NOTE's caveat that minimality is for the whole future carries over: Lemma
+  1 needs a rival prescient at every L; a rival matching only a finite
+  horizon can be coarser.
 - LIT-1240 (memoryless transduction; THEORY-743): a different partition.
   LIT-1240 groups present inputs x by Pr(Y | X = x). The ε-transducer groups
   pasts, with the present input conditioned on, not partitioned; for a
@@ -266,7 +267,9 @@ complexity, predictive state, controlled process, 1412.2690, Nix Barnett.
   representations and the ε-transducer for memory defined by future tests" as
   precedents, the synthesis's very pairing); NOTE-945 / LIT-1165 (James,
   Barnett & Crutchfield 2016, transfer-entropy critique, which points to the
-  ε-transducer, the sequel this paper's §XIV.C.2 promises as [86]); NOTE-844
+  ε-transducer; §XIV.C.2 here cites as [85] a criticism of transfer entropy
+  and promises its own sequel [86], "Shannon information measures and
+  decompositions", in preparation); NOTE-844
   (contextuality simulation: "ε-transducers need log 24 ≈ 4.585 bits").
 - Same construction, other target: THEORY-820 (υ-machine, "coarsest
   prescient partition", Rosas et al.); THEORY-2205 / TERM-146 (macrostates as
