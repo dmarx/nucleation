@@ -92,6 +92,7 @@ summary: >-
   no entry on inalienability. The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp4ixal — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-083 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CASE-286 — filed from the same exchange, Proposed or new -->
 
@@ -192,3 +193,11 @@ Hohfeld 1913, read ([NOTE-2071](../notes.d/NOTE-2071.md), [THEORY-1984](../theor
 <!-- inactive-ok-file: NOTE-2077 THEORY-1959 — new skim and theory of 2026-11-18, Skimmed or Proposed -->
 
 Locke, Second Treatise, skimmed on §§4, 6, 22–27, 95, 135–136, 149, 168, 222 and 240 ([NOTE-2077](../notes.d/NOTE-2077.md), [THEORY-1959](../theory.d/THEORY-1959.md)). The claim is filed "after Locke's Second Treatise §§22–23 and 135". The form is Locke's, which the THEORY's corroborates carries: "a man, not having the power of his own life, cannot, by compact, or his own consent, enslave himself to any one ... No body can give more power than he has himself" (§23); "no body can transfer to another more power than he has in himself; and no body has an absolute arbitrary power over himself" (§135); and the people's judgment of breach is one "they cannot part with" (§168). Two qualifications. (1) Locke's ground is not the holder's standing in general but the absence of power over one's own life, persons being God's "property, whose workmanship they are" (§6); what cannot be conferred is arbitrary power over life, and liberty from it as preservation's safeguard. (2) Locke admits forfeiture: one "having by his fault forfeited his own life, by some act that deserves death" may be held by the one he forfeited it to (§23). The claim's list of what cannot remove standing (delegation, contract, collective decision, success in imposing an arrangement) does not include wrongdoing, and its defeat condition does not address forfeiture; it should say whether standing can be forfeited, or that it departs from Locke here. Since the claim names Locke as its source and the reading narrows what Locke carries for it, the lead may want an ARG from [THEORY-1959](../theory.d/THEORY-1959.md) to the claim (form: argument from a source's authority or from analogy), answering whether Locke's life-based ground extends to standing. No status changes.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A carries this claim from rights to formative relationships. Authorizing
+a transformative relationship, such as joining a community whose standards
+will change what one finds significant, does not authorize it to
+extinguish one's standing to reconsider it, though the commitment need not
+be costlessly reversible ([CLAIM-tmp4ixal](CLAIM-tmp4ixal.md)).

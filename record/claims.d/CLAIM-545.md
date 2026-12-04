@@ -128,6 +128,7 @@ summary: >-
   CLAIM-545 at the synthesis review of 2026-11-07 ([ADR-078](../decisions.d/ADR-078.md)),
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
+<!-- inactive-ok-file: ADR-147 CLAIM-tmp3e2nc CLAIM-tmpqd4yx NOTE-2014 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-682 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: CLAIM-624 CASE-225 CLAIM-616 TERM-083 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
 <!-- inactive-ok-file: LIT-1614 TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
@@ -419,3 +420,13 @@ governs the inward ones; A42's addition is the outward relation in its own
 right. A42 §4 restates the "used or not" ("An authority has not established
 non-domination merely because it has not abused every power available to
 it"). Bearing: an extension. No status change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A's central thesis extends this claim to development: "autonomy is not
+freedom from being shaped by the world. It is the maintained capacity to
+participate in governing the relationships through which the world shapes
+us." The autonomy claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry. Delegation
+without relinquishment, and the failure mode of an apparatus that governs
+its user's susceptibility, are [CLAIM-tmp3e2nc](CLAIM-tmp3e2nc.md). Governing how one learns is
+[CLAIM-tmpqd4yx](CLAIM-tmpqd4yx.md).

@@ -76,6 +76,7 @@ summary: >-
   worked on without reopening the set-aside authenticity line, where
   [CLAIM-016](../claims.d/CLAIM-016.md)'s manipulation defeater sits.
 ---
+<!-- inactive-ok-file: CLAIM-tmp1mk38 NOTE-823 THEORY-040 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-1837 THEORY-1843 THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1504 — new or Proposed; readings of 2026-11-03 cited as open -->
 <!-- inactive-ok-file: THEORY-047 — new or Proposed; cited from the construction of 2026-11-03 -->
@@ -398,3 +399,14 @@ adds no answer. Two further points bear on the question.
 A8–A10 propose that the capacity to revise one's own governing relations
 can itself be seeded from outside ([CLAIM-1236](../claims.d/CLAIM-1236.md)), which raises this
 question for that capacity too. The question stays Open.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A calls this the most important open question for intentional
+self-formation, which needs a theory of the provenance of self-formation.
+Two individuals can share present dispositions and endorsements yet differ
+in whether they keep effective authority over the mechanisms that produced
+them ([CLAIM-tmp1mk38](../claims.d/CLAIM-tmp1mk38.md)). Three arrangements, self-maintained, installed and
+externally upheld, can match in performance (the note on [CLAIM-522](../claims.d/CLAIM-522.md) of this
+date). A frames the separating construction as alignment against
+governability.

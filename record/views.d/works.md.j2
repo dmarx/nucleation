@@ -1,0 +1,16 @@
+{#- record/views.d/works.md.j2
+    The index of the per-work pages (work.md.j2): every term of `works`,
+    with how many claims name it. Codes and links are the fixer's. -#}
+{%- set retired = ["Superseded", "Rejected"] -%}
+# Works
+
+*The manuscripts the record's argument is gathering toward, one page each.
+Generated from the `works` vocabulary in `luria.yaml` and the entries that
+name a work in `works:`. Edit those, not this page.*
+
+| work | claims | of them Active | arguments | summary |
+|---|---|---|---|---|
+{% for t in vocabulary("works") %}
+{% set cs = docs("CLAIM", works=t.value) | rejectattr("status", "in", retired) | list %}
+| [{{ t.label | cell }}]({{ t.value }}.md) | {{ cs | length }} | {{ cs | selectattr("status", "equalto", "Active") | list | length }} | {{ docs("ARG", works=t.value) | length }} | {{ "yes" if docs("EXEC", works=t.value) else "none yet" }} |
+{% endfor %}

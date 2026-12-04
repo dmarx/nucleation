@@ -45,6 +45,7 @@ summary: >-
   and this term says nothing about determinism. [ADR-056](../decisions.d/ADR-056.md)'s proposed kinds
   would class it as a construct.
 ---
+<!-- inactive-ok-file: ADR-056 CLAIM-544 CLAIM-tmpay0vk — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: LIT-1985 — Proposed, Open, Deferred or new; cited as open -->
 <!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
@@ -107,3 +108,13 @@ preferences and overcoming limits, which look like self-formation. But they
 frame the path as discovery ("we are what we are", p. 130). The paper
 cannot tell formation from a disposition held all along, which is the
 term's exclusion of mere installation. No change to the term.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A asks what makes a motivated change to a Luria configuration
+self-formation in this term's sense. A answers that it meets the term's
+provenance, maintenance and transfer conditions, and that a configuration
+copied without its rationale is installation ([CLAIM-tmpay0vk](../claims.d/CLAIM-tmpay0vk.md)). A also
+asks for a broader account of intentional participation in one's
+formation, for deliberately seeking a transformation that someone else
+mediates. This term's stipulation excludes that case ([QUESTION-tmpbg5hc](../questions.d/QUESTION-tmpbg5hc.md)).

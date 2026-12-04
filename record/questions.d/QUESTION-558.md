@@ -27,6 +27,7 @@ summary: >-
   [CLAIM-1577](../claims.d/CLAIM-1577.md). An answer would say which holds, or under what condition
   each does.
 ---
+<!-- inactive-ok-file: CLAIM-tmp7cbcu — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-tmpqkoh1 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
 
@@ -84,6 +85,14 @@ The owner answered in reading A's direction, sharpened.
 
 The question stays Open. Reading B has not been ruled on, and the account
 has not been tested.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A proposes that curiosity recruits inquiry toward the inadequacies of
+intelligence's developmental models, so that an organization can model
+conditions conducive to discovery without anticipating the discoveries
+([CLAIM-tmp7cbcu](../claims.d/CLAIM-tmp7cbcu.md)). A calls this "a candidate resolution, not a complete
+one".
 
 ## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
 

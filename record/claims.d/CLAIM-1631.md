@@ -13,7 +13,16 @@ statement: >-
   arrangement makes consequential, which is operational standing; whether
   the standing so acquired is warranted is a further, normative question
   that its acquisition does not answer
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Joins the work contracts-we-become (ADR-tmph9027) at its filing, under
+    ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    contracts-we-become, §5 and §10, operational standing and the step to
+    normative standing). No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -38,6 +47,7 @@ line:
 - dependence-and-domination
 works:
 - organizational-origins-of-misalignment
+- contracts-we-become
 rests_on:
 - CLAIM-1210
 - CLAIM-1239

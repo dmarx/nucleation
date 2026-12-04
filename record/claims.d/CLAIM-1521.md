@@ -49,6 +49,7 @@ summary: >-
   tracks wanting, not liking. The step inside a self of A7 §14's
   collective claim ([CLAIM-1527](CLAIM-1527.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp661yu — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: TERM-200 CLAIM-1527 TERM-199 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1196 CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -76,3 +77,15 @@ functional benefit or long-term viability."
 adds a second-order operation, one perspective reweighting another's
 outputs for a third. [CLAIM-438](CLAIM-438.md)'s sensitized wanting is the internal case
 of appetitive curation winning ([TERM-199](../terms.d/TERM-199.md)).
+
+## Note of 2026-12-04: the turns on will engineering, standing, the locus of learning, curiosity and attention
+
+A applies this claim to productive inquiry. Each result supplies new
+questions, which recruit investigation that produces more results, so an
+inquiry can sustain its own precedence beyond the point where more
+resources are warranted. A draws a structural analogy to the paperclip
+pathology, a locally successful regime gaining influence because its
+activity reinforces the conditions of its efficacy, and says it is neither
+a neurological explanation nor a moral characterization of ADHD. The
+recruitment of a person's agency into such an arrangement is
+[CLAIM-tmp661yu](CLAIM-tmp661yu.md).

@@ -44,6 +44,7 @@ summary: >-
   aligning each component does not align what they compose
   ([CLAIM-1357](CLAIM-1357.md)). The gap in the note below is the assistant's. The wording is A's (ChatGPT, in the exchange "Alignment consequences brainstorm"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp9ficn CLAIM-tmpgqn4f CLAIM-tmpmv7p1 LIT-3355 TERM-tmpu7z72 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1429 CLAIM-1357 CASE-431 CLAIM-1287 CLAIM-1241 — Proposed or new; the claims it rests on and is set beside, and the case and lead filed with it -->
 <!-- inactive-ok-file: CLAIM-1398 — Proposed; the owner's paperclip claim, cited in the note of 2026-12-02 -->
 
@@ -185,3 +186,10 @@ record carrying a permission's dependency, so the gap the note above names
 stands. The two refinements belong to this claim's "dependency-aware
 correction" and change nothing in it. The note is the assistant's (Claude,
 in this session); the quotations are A's. No status change.
+
+## Note of 2026-12-04: the turns on will engineering, standing, the locus of learning, curiosity and attention
+
+A generalizes this claim into will engineering ([TERM-tmpu7z72](../terms.d/TERM-tmpu7z72.md),
+[CLAIM-tmpmv7p1](CLAIM-tmpmv7p1.md)), with AI control ([LIT-3355](../literature.d/LIT-3355.md)) as an instance, and keeps
+its limit: representing a constraint externally does not enforce it
+([CLAIM-tmpgqn4f](CLAIM-tmpgqn4f.md)). A's four alignment problems are [CLAIM-tmp9ficn](CLAIM-tmp9ficn.md).

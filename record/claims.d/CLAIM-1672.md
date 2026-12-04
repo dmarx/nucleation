@@ -12,7 +12,15 @@ statement: >-
   responsibilities foreseeably depends on access to the reasons for one's
   decisions, preserving and communicating those reasons is a defeasible duty
   owed both to that agent and to the beneficiaries
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Joins the work justificatory-stewardship (ADR-tmph9027) at its filing,
+    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    justificatory-stewardship, its central argument). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -31,6 +39,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - dependence-and-domination
+works:
+- justificatory-stewardship
 rests_on:
 - CLAIM-1681
 - CLAIM-1670
