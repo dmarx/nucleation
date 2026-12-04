@@ -32,6 +32,7 @@ summary: >-
   share (note 1), cases chosen to illustrate it, and its rival [THEORY-666](THEORY-666.md).
 ---
 <!-- inactive-ok-file: THEORY-628 THEORY-666 — Proposed; the account this is split from, which holds the question whether the argument is right, and its rival -->
+<!-- inactive-ok-file: THEORY-tmpglv7r NOTE-tmp9s5pu — new or Unfetched; cited in the note of 2026-12-04 -->
 
 # THEORY-1166: Graded norms need adaptivity, not autopoiesis
 
@@ -84,3 +85,14 @@ formulations of autopoiesis may contain adaptivity. Weber and Varela
 case with the viability set and state space stated formally is
 [THEORY-628](THEORY-628.md)'s `promote_when`, and [THEORY-628](THEORY-628.md) stays Proposed until the
 record holds it.
+
+## Note of 2026-12-04: Segura's formalization, read
+
+Segura's axioms for autopoiesis ([THEORY-tmpglv7r](THEORY-tmpglv7r.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md))
+are all-or-nothing: at a given viability topology a system is autopoietic
+or not. That fits this account's premise that autopoiesis as defined gives
+only the norm "to go on or to die". The viability modality does not give
+the system a graded norm: it is the analyst's scale, fixing which
+differences count, not a capacity of the system to detect and reverse
+tendencies toward its boundary. A consistent reading, not independent
+support for the argument; no relation written.
