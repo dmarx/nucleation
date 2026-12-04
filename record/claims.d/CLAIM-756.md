@@ -63,7 +63,7 @@ summary: >-
   numbers; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ADR-144 CLAIM-tmpguak2 CLAIM-tmpkaexo LEAD-002 TERM-tmpoqhbf THEORY-2075 THEORY-2318 THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpgvloq THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: ADR-144 LEAD-002 THEORY-2075 THEORY-2318 THEORY-tmpcihpv — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-tmpcihpv — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: ARG-120 CASE-295 — Proposed; cited in this filing of 2026-11-19 -->
 
