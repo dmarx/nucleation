@@ -69,19 +69,19 @@ positive learning progress; progress niches; unfeasible subspaces.
 
 ## Bearing on the record
 
-- **CLAIM-756 (contrast).** A clear instance of valuing a region by present
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (contrast).** A clear instance of valuing a region by present
   progress there. It gives no case where a zero-progress acquisition lowers
   a later cost. Its Appendix A toy could be altered so that unlocking
   practice carries no reward, which would separate the two valuations.
-- **QUESTION-495, QUESTION-397.** It answers myopically. The unlocking rule
+- **[QUESTION-495](../questions.d/QUESTION-495.md), [QUESTION-397](../questions.d/QUESTION-397.md).** It answers myopically. The unlocking rule
   is a toy instance of partial organization changing what is reachable.
-- **CLAIM-572 (background, weak).** Steering away from regions with no
+- **[CLAIM-572](../claims.d/CLAIM-572.md) (background, weak).** Steering away from regions with no
   progress is myopic stopping transposed to curricula.
-- **THEORY-2045 (analogy).** The teacher is no better than random on easy
+- **[THEORY-2045](../theory.d/THEORY-2045.md) (analogy).** The teacher is no better than random on easy
   spaces and loses to a positive-progress teacher on the toys.
-- **LIT-2849, THEORY-2065 (contrast).** There is no explicit dependency
+- **[LIT-2849](../literature.d/LIT-2849.md), [THEORY-2065](../theory.d/THEORY-2065.md) (contrast).** There is no explicit dependency
   graph. Mixtures beating staged sequences agrees with Skill-It.
-- **Neighbours found on recheck.** CLAIM-596, CLAIM-758, LEAD-002, LEAD-006.
+- **Neighbours found on recheck.** [CLAIM-596](../claims.d/CLAIM-596.md), [CLAIM-758](../claims.d/CLAIM-758.md), [LEAD-002](../leads.d/LEAD-002.md), [LEAD-006](../leads.d/LEAD-006.md).
 
 ## Limitations
 

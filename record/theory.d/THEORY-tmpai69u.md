@@ -33,7 +33,7 @@ bears_on:
 - QUESTION-558
 - QUESTION-495
 summary: >-
-  Russell and Wefald (1991), LIT-tmpsudlo, read in NOTE-tmpqiqzf from the
+  Russell and Wefald (1991), [LIT-tmpsudlo](../literature.d/LIT-tmpsudlo.md), read in [NOTE-tmpqiqzf](../notes.d/NOTE-tmpqiqzf.md) from the
   author's copy. Interpretive: a definitional framework with
   approximations and search experiments. The developmental value of
   computation proposed in the exchange on developmental active learning
@@ -45,7 +45,7 @@ summary: >-
 
 ## Source
 
-Russell, S., & Wefald, E. (1991). Principles of metareasoning. Artificial Intelligence, 49(1–3), 361–395. doi:10.1016/0004-3702(91)90015-C. Read in NOTE-tmpqiqzf.
+Russell, S., & Wefald, E. (1991). Principles of metareasoning. Artificial Intelligence, 49(1–3), 361–395. doi:10.1016/0004-3702(91)90015-C. Read in [NOTE-tmpqiqzf](../notes.d/NOTE-tmpqiqzf.md).
 
 ## What was shown
 

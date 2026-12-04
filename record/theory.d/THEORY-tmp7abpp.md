@@ -29,7 +29,7 @@ source:
 bears_on:
 - QUESTION-558
 summary: >-
-  Konyushkova et al. (2017), LIT-tmp3wybq, read in NOTE-tmp1enqa.
+  Konyushkova et al. (2017), [LIT-tmp3wybq](../literature.d/LIT-tmp3wybq.md), read in [NOTE-tmp1enqa](../notes.d/NOTE-tmp1enqa.md).
   Empirical. Cited in the exchange on developmental active learning the
   owner pasted on 2026-12-04 as a precedent for learning a predictor of an
   acquisition's consequences rather than a policy; what it predicts is
@@ -40,7 +40,7 @@ summary: >-
 
 ## Source
 
-Konyushkova, K., Sznitman, R., & Fua, P. (2017). Learning active learning from data. NeurIPS 2017. arXiv:1703.03365. Read in NOTE-tmp1enqa.
+Konyushkova, K., Sznitman, R., & Fua, P. (2017). Learning active learning from data. NeurIPS 2017. arXiv:1703.03365. Read in [NOTE-tmp1enqa](../notes.d/NOTE-tmp1enqa.md).
 
 ## What was shown
 

@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmprv7ac) from the authors' manuscript, arXiv
+  read 2026-12-04 ([NOTE-tmprv7ac](../notes.d/NOTE-tmprv7ac.md)) from the authors' manuscript, arXiv
   2206.01134v2; worth reading as a Perspective arguing that autotelic
   agents, which generate and pursue their own goals, stay near the effects
   they have already experienced unless they internalize language and
-  culture as tools for producing goals (THEORY-tmpizbne)
+  culture as tools for producing goals ([THEORY-tmpizbne](../theory.d/THEORY-tmpizbne.md))
 title: 'Language and culture internalization for human-like autotelic AI'
 version: 2
 history:
@@ -60,7 +60,7 @@ summary: >-
 
 Colas, C., Karch, T., Moulin-Frier, C., & Oudeyer, P.-Y. (2022). Language and culture internalization for human-like autotelic AI. Nature Machine Intelligence, 4, 1068–1076. doi:10.1038/s42256-022-00591-4. arXiv:2206.01134.
 
-Read in NOTE-tmprv7ac; its account is THEORY-tmpizbne.
+Read in [NOTE-tmprv7ac](../notes.d/NOTE-tmprv7ac.md); its account is [THEORY-tmpizbne](../theory.d/THEORY-tmpizbne.md).
 
 ## Key takeaways
 
@@ -69,4 +69,4 @@ Read in NOTE-tmprv7ac; its account is THEORY-tmpizbne.
 
 ## Standing in the record
 
-Read because the exchange cites the autotelic program for the endogenous development of goal repertoires. The paper treats questions only as goals; the exchange's separation of question space from goal space is its own (NOTE-tmprv7ac).
+Read because the exchange cites the autotelic program for the endogenous development of goal repertoires. The paper treats questions only as goals; the exchange's separation of question space from goal space is its own ([NOTE-tmprv7ac](../notes.d/NOTE-tmprv7ac.md)).

@@ -81,23 +81,23 @@ independence; bounded optimality.
 
 ## Bearing on the record
 
-- **CLAIM-756 (structural analogue).** The S1/S2 example is a step worth
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (structural analogue).** The S1/S2 example is a step worth
   nothing alone whose value appears through a later one. The meta-greedy
   barrier is myopic valuation stopping too early. The setting is one
   episode, not the cost of later acquisitions, and no ranking reversal is
-  shown. CASE-295 is its two-step twin.
-- **CLAIM-572 (supports by analogy).** The meta-greedy barrier and the
+  shown. [CASE-295](../cases.d/CASE-295.md) is its two-step twin.
+- **[CLAIM-572](../claims.d/CLAIM-572.md) (supports by analogy).** The meta-greedy barrier and the
   single-step underestimate are myopic stopping halting when a sequence
   would pay. There are no nested probes.
-- **CLAIM-1575 (contrast).** The decision problem and utility are fixed, so
+- **[CLAIM-1575](../claims.d/CLAIM-1575.md) (contrast).** The decision problem and utility are fixed, so
   what is valued never moves with the computation. The deferred utility over
   lifetimes is where present and future valuation would come apart.
-- **CLAIM-1580, QUESTION-558 (background).** The agent's model of its own
+- **[CLAIM-1580](../claims.d/CLAIM-1580.md), [QUESTION-558](../questions.d/QUESTION-558.md) (background).** The agent's model of its own
   future computations enters the value of computation. That is a
   self-model thesis, though within one decision.
-- **Neighbours found on recheck.** LIT-1071 and THEORY-359 (resource-rational
-  analysis), CLAIM-1404, CLAIM-303 (filing pays only when reuse covers its
-  cost: the record's lemma case), CLAIM-1576.
+- **Neighbours found on recheck.** [LIT-1071](../literature.d/LIT-1071.md) and [THEORY-359](../theory.d/THEORY-359.md) (resource-rational
+  analysis), [CLAIM-1404](../claims.d/CLAIM-1404.md), [CLAIM-303](../claims.d/CLAIM-303.md) (filing pays only when reuse covers its
+  cost: the record's lemma case), [CLAIM-1576](../claims.d/CLAIM-1576.md).
 
 ## Limitations
 

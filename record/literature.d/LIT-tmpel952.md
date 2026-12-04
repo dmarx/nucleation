@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmphp0rr) from arXiv 1708.00088v1 and the PMLR copy;
+  read 2026-12-04 ([NOTE-tmphp0rr](../notes.d/NOTE-tmphp0rr.md)) from arXiv 1708.00088v1 and the PMLR copy;
   worth reading as an acquisition policy meta-learned end to end by
   reinforcement learning across related tasks, with no model of how an
-  acquisition changes the learner (THEORY-tmpd7n35)
+  acquisition changes the learner ([THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md))
 title: 'Learning Algorithms for Active Learning'
 version: 2
 history:
@@ -53,7 +53,7 @@ summary: >-
 
 Bachman, P., Sordoni, A., & Trischler, A. (2017). Learning algorithms for active learning. ICML, PMLR 70, 301–310. arXiv:1708.00088.
 
-Read in NOTE-tmphp0rr; its account is THEORY-tmpd7n35.
+Read in [NOTE-tmphp0rr](../notes.d/NOTE-tmphp0rr.md); its account is [THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md).
 
 ## Key takeaways
 
@@ -62,4 +62,4 @@ Read in NOTE-tmphp0rr; its account is THEORY-tmpd7n35.
 
 ## Standing in the record
 
-Read because the exchange cites it as a precedent for learning an acquisition policy directly. It is, and the learner it serves never develops: acquisition only grows a support set read by a fixed predictor (NOTE-tmphp0rr).
+Read because the exchange cites it as a precedent for learning an acquisition policy directly. It is, and the learner it serves never develops: acquisition only grows a support set read by a fixed predictor ([NOTE-tmphp0rr](../notes.d/NOTE-tmphp0rr.md)).

@@ -32,7 +32,7 @@ source:
 bears_on:
 - QUESTION-495
 summary: >-
-  Matiisen et al. (2020), LIT-tmpcm22y, read in NOTE-tmpc43m6 from the
+  Matiisen et al. (2020), [LIT-tmpcm22y](../literature.d/LIT-tmpcm22y.md), read in [NOTE-tmpc43m6](../notes.d/NOTE-tmpc43m6.md) from the
   arXiv preprint. Empirical, three seeds. A comparator in the exchange on
   developmental active learning the owner pasted on 2026-12-04: each task
   is credited only with its own present progress.
@@ -42,7 +42,7 @@ summary: >-
 
 ## Source
 
-Matiisen, T., Oliver, A., Cohen, T., & Schulman, J. (2020). Teacher–student curriculum learning. IEEE Transactions on Neural Networks and Learning Systems, 31(9), 3732–3740. doi:10.1109/TNNLS.2019.2934906. arXiv:1707.00183. Read in NOTE-tmpc43m6.
+Matiisen, T., Oliver, A., Cohen, T., & Schulman, J. (2020). Teacher–student curriculum learning. IEEE Transactions on Neural Networks and Learning Systems, 31(9), 3732–3740. doi:10.1109/TNNLS.2019.2934906. arXiv:1707.00183. Read in [NOTE-tmpc43m6](../notes.d/NOTE-tmpc43m6.md).
 
 ## What was shown
 

@@ -69,18 +69,18 @@ contrastive bounds; permutation-invariant pooling of the history.
 
 ## Bearing on the record
 
-- **CLAIM-572 (parallel; does not support).** Another case of a per-step
+- **[CLAIM-572](../claims.d/CLAIM-572.md) (parallel; does not support).** Another case of a per-step
   rule missing the optimum of a total. There is no shared observe-and-act
   budget and no stopping decision.
-- **THEORY-2261 (contrast).** DAD acts on an information state alone. It is
+- **[THEORY-2261](../theory.d/THEORY-2261.md) (contrast).** DAD acts on an information state alone. It is
   dual control with the control half removed.
-- **THEORY-956, LIT-1525 (background; qualifies by scope).** In nonlinear
+- **[THEORY-956](../theory.d/THEORY-956.md), [LIT-1525](../literature.d/LIT-1525.md) (background; qualifies by scope).** In nonlinear
   models, adaptive policies beat the best static design, which is
-  consistent with THEORY-956's linear-Gaussian scope.
-- **CLAIM-756 (weak partial instance).** The first design is valued partly by
+  consistent with [THEORY-956](../theory.d/THEORY-956.md)'s linear-Gaussian scope.
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (weak partial instance).** The first design is valued partly by
   its effect on how informative later designs are. That effect works only
   through what is known; nothing in it changes the learner or a later cost.
-- **THEORY-2045 (background).** A non-myopic, policy-level alternative to
+- **[THEORY-2045](../theory.d/THEORY-2045.md) (background).** A non-myopic, policy-level alternative to
   greedy selection.
 
 ## Limitations

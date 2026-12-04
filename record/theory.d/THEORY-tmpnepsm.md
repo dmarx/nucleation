@@ -31,10 +31,10 @@ source:
 bears_on:
 - QUESTION-495
 summary: >-
-  Huan, Jagalur and Marzouk (2024), LIT-tmpumsib, read in part in NOTE-
+  Huan, Jagalur and Marzouk (2024), [LIT-tmpumsib](../literature.d/LIT-tmpumsib.md), read in part in NOTE-
   tmpeulvb. Demonstrated where it restates derivations; its sequential-
   design generalization is cited. Its linear-Gaussian result agrees with
-  THEORY-956 and limits the linear example in the exchange on
+  [THEORY-956](THEORY-956.md) and limits the linear example in the exchange on
   developmental active learning the owner pasted on 2026-12-04.
 ---
 
@@ -42,7 +42,7 @@ summary: >-
 
 ## Source
 
-Huan, X., Jagalur, J., & Marzouk, Y. (2024). Optimal experimental design: formulations and computations. Acta Numerica, 33, 715–840. doi:10.1017/S0962492924000023. arXiv:2407.16212. Read in NOTE-tmpeulvb.
+Huan, X., Jagalur, J., & Marzouk, Y. (2024). Optimal experimental design: formulations and computations. Acta Numerica, 33, 715–840. doi:10.1017/S0962492924000023. arXiv:2407.16212. Read in [NOTE-tmpeulvb](../notes.d/NOTE-tmpeulvb.md).
 
 ## What was shown
 

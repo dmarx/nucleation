@@ -66,20 +66,20 @@ forgetting; non-stationary bandits.
 
 ## Bearing on the record
 
-- **CLAIM-756 (contrast, with a weak premise instance).** It values each
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (contrast, with a weak premise instance).** It values each
   acquisition by its own recent slope, the per-step valuation the claim says
   can misrank. In Minecraft, earlier subtasks were needed for the final one.
   The claim's own case is never tested.
-- **QUESTION-495.** It answers myopically the question of when investing in
+- **[QUESTION-495](../questions.d/QUESTION-495.md).** It answers myopically the question of when investing in
   future learnability beats present competence.
-- **CLAIM-572 (background).** An example of greedy selection accepted because
+- **[CLAIM-572](../claims.d/CLAIM-572.md) (background).** An example of greedy selection accepted because
   the full problem is intractable.
-- **THEORY-2045 (parallel).** Uniform sampling is competitive and the manual
+- **[THEORY-2045](../theory.d/THEORY-2045.md) (parallel).** Uniform sampling is competitive and the manual
   curriculum is hard to beat in 2D, echoing "not reliably".
-- **LIT-2849 and THEORY-2065, Skill-It (contrast).** Skill-It models which
+- **[LIT-2849](../literature.d/LIT-2849.md) and [THEORY-2065](../theory.d/THEORY-2065.md), Skill-It (contrast).** Skill-It models which
   skills help which. This teacher has no model of transfer.
-- **Neighbours found on recheck.** CLAIM-596 (yields cannot tell a nucleus
-  from a head start), QUESTION-397, THEORY-2057, LIT-2868.
+- **Neighbours found on recheck.** [CLAIM-596](../claims.d/CLAIM-596.md) (yields cannot tell a nucleus
+  from a head start), [QUESTION-397](../questions.d/QUESTION-397.md), [THEORY-2057](../theory.d/THEORY-2057.md), [LIT-2868](../literature.d/LIT-2868.md).
 
 ## Limitations
 

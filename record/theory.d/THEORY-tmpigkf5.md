@@ -32,7 +32,7 @@ source:
 bears_on:
 - QUESTION-495
 summary: >-
-  Foster et al. (2021), LIT-tmpsnvdh, read in NOTE-tmpszy4f. Empirical:
+  Foster et al. (2021), [LIT-tmpsnvdh](../literature.d/LIT-tmpsnvdh.md), read in [NOTE-tmpszy4f](../notes.d/NOTE-tmpszy4f.md). Empirical:
   one identity and a permutation result, with experiments. Its lookahead
   is over the posterior of a learner whose model and update rule are
   fixed, which bears on how much the sequential problem of the exchange on
@@ -44,7 +44,7 @@ summary: >-
 
 ## Source
 
-Foster, A., Ivanova, D. R., Malik, I., & Rainforth, T. (2021). Deep adaptive design: amortizing sequential Bayesian experimental design. ICML, PMLR 139. arXiv:2103.02438. Read in NOTE-tmpszy4f.
+Foster, A., Ivanova, D. R., Malik, I., & Rainforth, T. (2021). Deep adaptive design: amortizing sequential Bayesian experimental design. ICML, PMLR 139. arXiv:2103.02438. Read in [NOTE-tmpszy4f](../notes.d/NOTE-tmpszy4f.md).
 
 ## What was shown
 

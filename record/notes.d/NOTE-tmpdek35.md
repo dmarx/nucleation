@@ -30,7 +30,7 @@ summary: >-
   the property even for linear objectives; applies it to generalized
   binary search. Excludes selections that alter the realization.
 ---
-<!-- inactive-ok-file: CLAIM-756 CASE-295 CLAIM-1370 THEORY-2045 THEORY-2263 THEORY-2381 CLAIM-1203 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-756 CASE-295 CLAIM-1370 THEORY-2045 THEORY-2263 THEORY-2381 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
 
 # NOTE-tmpdek35: Golovin and Krause — with diminishing expected returns given what is observed, greedy acquisition approaches the best adaptive policy, and without them nothing efficient does
 
@@ -78,28 +78,28 @@ adaptive submodularity; adaptivity gap; treasure-hunting instance.
 
 ## Bearing on the record
 
-- **CLAIM-756 (background; does not ground it).** An acquisition worth making
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (background; does not ground it).** An acquisition worth making
   for what it does to later acquisitions is a failure of diminishing returns.
   Where that happens greedy loses its guarantee, and in the worst case
   nothing efficient recovers it. The hardness is worst-case and says nothing
-  about how often greedy fails. CASE-295 has the shape of the exchange's
+  about how often greedy fails. [CASE-295](../cases.d/CASE-295.md) has the shape of the exchange's
   notation-and-method example.
-- **CLAIM-572 (qualifies; background).** A first probe with negative
+- **[CLAIM-572](../claims.d/CLAIM-572.md) (qualifies; background).** A first probe with negative
   immediate value violates adaptive monotonicity as well as diminishing
   returns, so both hypotheses of Theorem 5 fail. Fixed item states are the
-  analogue of CLAIM-572's exclusion of dual control.
-- **CLAIM-1370 (background).** The paper's synergies are the formal case of
+  analogue of [CLAIM-572](../claims.d/CLAIM-572.md)'s exclusion of dual control.
+- **[CLAIM-1370](../claims.d/CLAIM-1370.md) (background).** The paper's synergies are the formal case of
   an optimizer adding one capacity at a time by marginal effect and
   neglecting joint ones.
-- **CLAIM-1575 (contrast).** The theory assumes selection does not change the
-  realization or its distribution. That is the case CLAIM-1575 excludes.
-- **THEORY-2045 (supports, and qualifies).** It confirms that greedy
+- **[CLAIM-1575](../claims.d/CLAIM-1575.md) (contrast).** The theory assumes selection does not change the
+  realization or its distribution. That is the case [CLAIM-1575](../claims.d/CLAIM-1575.md) excludes.
+- **[THEORY-2045](../theory.d/THEORY-2045.md) (supports, and qualifies).** It confirms that greedy
   guarantees hold only under submodularity, in the form of sufficient
   conditions plus hardness. Against "generally are not", one active-learning
   criterion, version-space reduction, is shown adaptive submodular.
-- **Neighbours found on recheck.** THEORY-2263 (nonconcave value of
-  information is the informational form of increasing returns), THEORY-2381,
-  CLAIM-1203.
+- **Neighbours found on recheck.** [THEORY-2263](../theory.d/THEORY-2263.md) (nonconcave value of
+  information is the informational form of increasing returns), [THEORY-2381](../theory.d/THEORY-2381.md),
+  [CLAIM-1203](../claims.d/CLAIM-1203.md).
 
 ## Limitations
 

@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmpdek35) from arXiv 1003.3967v5; worth reading for the
+  read 2026-12-04 ([NOTE-tmpdek35](../notes.d/NOTE-tmpdek35.md)) from arXiv 1003.3967v5; worth reading for the
   conditions, adaptive monotonicity and adaptive submodularity, under
   which greedy acquisition provably approaches the best adaptive policy,
-  and the hardness without them (THEORY-tmprajhg); cite v5, which withdraws a bound
+  and the hardness without them ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)); cite v5, which withdraws a bound
   the version of record still states
 title: 'Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization'
 version: 2
@@ -58,7 +58,7 @@ summary: >-
 
 Golovin, D., & Krause, A. (2011). Adaptive submodularity: theory and applications in active learning and stochastic optimization. Journal of Artificial Intelligence Research, 42, 427–486. arXiv:1003.3967 (v5, 2017).
 
-Read in NOTE-tmpdek35; its account is THEORY-tmprajhg.
+Read in [NOTE-tmpdek35](../notes.d/NOTE-tmpdek35.md); its account is [THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md).
 
 ## Key takeaways
 
@@ -67,4 +67,4 @@ Read in NOTE-tmpdek35; its account is THEORY-tmprajhg.
 
 ## Standing in the record
 
-Read because the exchange cites it beside its example of complementary acquisitions. The paper gives sufficient conditions for greedy to work and worst-case hardness without them, not conditions under which complementarities defeat greedy (NOTE-tmpdek35). Its JAIR Theorem 5.8 was corrected in arXiv v5.
+Read because the exchange cites it beside its example of complementary acquisitions. The paper gives sufficient conditions for greedy to work and worst-case hardness without them, not conditions under which complementarities defeat greedy ([NOTE-tmpdek35](../notes.d/NOTE-tmpdek35.md)). Its JAIR Theorem 5.8 was corrected in arXiv v5.

@@ -26,7 +26,7 @@ summary: >-
   a balanced labelled set on Omniglot, where a diversity heuristic does as
   well, and beats fixed heuristics on cold-start MovieLens.
 ---
-<!-- inactive-ok-file: CLAIM-1580 THEORY-2045 THEORY-2025 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
+<!-- inactive-ok-file: THEORY-2045 THEORY-2025 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
 
 # NOTE-tmphp0rr: Bachman, Sordoni and Trischler — an acquisition policy meta-learned across tasks by reinforcement, with no model of the learner's change
 
@@ -70,20 +70,20 @@ active learning; controller state; policy gradient with GAE; cold start.
 
 ## Bearing on the record
 
-- **CLAIM-1580 (contrast, by illustration).** A strong acquisition policy
+- **[CLAIM-1580](../claims.d/CLAIM-1580.md) (contrast, by illustration).** A strong acquisition policy
   learned without any model of how acquisition changes the learner. It
   illustrates the exchange's point that a good acquirer need not hold the
-  model CLAIM-1580 calls intelligence. It does not test the claim.
-- **CLAIM-1575 (background, weak).** Reward summed over steps credits
+  model [CLAIM-1580](../claims.d/CLAIM-1580.md) calls intelligence. It does not test the claim.
+- **[CLAIM-1575](../claims.d/CLAIM-1575.md) (background, weak).** Reward summed over steps credits
   acquisitions for later effects within an episode. Nothing in it separates
   present from post-acquisition distributions.
-- **THEORY-2045 (supports modestly).** The learned rule does no better than a
+- **[THEORY-2045](../theory.d/THEORY-2045.md) (supports modestly).** The learned rule does no better than a
   simple heuristic on Omniglot. It gains where tasks are personalized.
-- **LIT-2014 (contrast).** Jiang and Lucas transfer an explicit overhypothesis
+- **[LIT-2014](../literature.d/LIT-2014.md) (contrast).** Jiang and Lucas transfer an explicit overhypothesis
   and select by information gain: model-based selection. This paper transfers
   a policy with no explicit model. The two sit at opposite ends of the
   exchange's two approaches.
-- **Neighbours found on recheck.** LIT-2816 (MAML) and THEORY-2025 (feature
+- **Neighbours found on recheck.** [LIT-2816](../literature.d/LIT-2816.md) (MAML) and [THEORY-2025](../theory.d/THEORY-2025.md) (feature
   reuse rather than adaptation).
 
 ## Limitations

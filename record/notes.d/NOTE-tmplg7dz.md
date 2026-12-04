@@ -24,7 +24,7 @@ summary: >-
   supplies (the pool, unlabelled target samples, or a reweighted pool),
   and beats or matches BALD in classification.
 ---
-<!-- inactive-ok-file: CLAIM-1575 THEORY-2045 LIT-1675 THEORY-2263 LIT-tmpsnvdh — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
+<!-- inactive-ok-file: THEORY-2045 LIT-1675 THEORY-2263 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
 
 # NOTE-tmplg7dz: Bickford Smith et al. — information about parameters is not information about predictions, and EPIG targets predictions on a supplied distribution
 
@@ -66,25 +66,25 @@ target input distribution; transductive active learning.
 
 ## Bearing on the record
 
-- **CLAIM-1575 (qualifies; background).** EPIG with fixed p* is the claim's
+- **[CLAIM-1575](../claims.d/CLAIM-1575.md) (qualifies; background).** EPIG with fixed p* is the claim's
   special case: utility under the present distribution, exact only when the
   acquisition leaves the distribution unchanged. A question outside p*'s
-  support, like CLAIM-1575's q3, contributes nothing to EPIG. The paper
+  support, like [CLAIM-1575](../claims.d/CLAIM-1575.md)'s q3, contributes nothing to EPIG. The paper
   supplies the fixed-target formalism; the endogenous-target extension is
   the exchange's.
-- **THEORY-2045 (supports).** A sharp instance of Settles's caveat: a
+- **[THEORY-2045](../theory.d/THEORY-2045.md) (supports).** A sharp instance of Settles's caveat: a
   standard criterion can be worse than random.
-- **CLAIM-1580, QUESTION-558 (background).** EPIG needs a model of the
+- **[CLAIM-1580](../claims.d/CLAIM-1580.md), [QUESTION-558](../questions.d/QUESTION-558.md) (background).** EPIG needs a model of the
   target distribution, but treats it as given. It has nothing on predicting
   how that distribution moves.
-- **TERM-185 (contrast).** Information about predictions at target inputs is
-  present relevance to a fixed task. TERM-185's consequences attainable only
+- **[TERM-185](../terms.d/TERM-185.md) (contrast).** Information about predictions at target inputs is
+  present relevance to a fixed task. [TERM-185](../terms.d/TERM-185.md)'s consequences attainable only
   through development have no counterpart.
-- **LIT-1336, performative prediction (contrast).** There the distribution
+- **[LIT-1336](../literature.d/LIT-1336.md), performative prediction (contrast).** There the distribution
   depends on the deployed model; here p* is exogenous. The paper does not
   cite it.
-- **Neighbours found on recheck.** LIT-1675 (Lindley), CLAIM-470, LIT-2014,
-  THEORY-2263 and LIT-tmpsnvdh.
+- **Neighbours found on recheck.** [LIT-1675](../literature.d/LIT-1675.md) (Lindley), [CLAIM-470](../claims.d/CLAIM-470.md), [LIT-2014](../literature.d/LIT-2014.md),
+  [THEORY-2263](../theory.d/THEORY-2263.md) and [LIT-tmpsnvdh](../literature.d/LIT-tmpsnvdh.md).
 
 ## Limitations
 

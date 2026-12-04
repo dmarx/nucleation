@@ -34,7 +34,7 @@ bears_on:
 - QUESTION-495
 - QUESTION-397
 summary: >-
-  Portelas et al. (2020), LIT-tmpk07nn, read in NOTE-tmpfec4q. Empirical.
+  Portelas et al. (2020), [LIT-tmpk07nn](../literature.d/LIT-tmpk07nn.md), read in [NOTE-tmpfec4q](../notes.d/NOTE-tmpfec4q.md). Empirical.
   A comparator in the exchange on developmental active learning the owner
   pasted on 2026-12-04: it values regions by present progress only.
 ---
@@ -43,7 +43,7 @@ summary: >-
 
 ## Source
 
-Portelas, R., Colas, C., Hofmann, K., & Oudeyer, P.-Y. (2020). Teacher algorithms for curriculum learning of deep RL in continuously parameterized environments. CoRL 2019, PMLR 100. arXiv:1910.07224. Read in NOTE-tmpfec4q.
+Portelas, R., Colas, C., Hofmann, K., & Oudeyer, P.-Y. (2020). Teacher algorithms for curriculum learning of deep RL in continuously parameterized environments. CoRL 2019, PMLR 100. arXiv:1910.07224. Read in [NOTE-tmpfec4q](../notes.d/NOTE-tmpfec4q.md).
 
 ## What was shown
 

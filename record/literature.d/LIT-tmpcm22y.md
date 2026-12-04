@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmpc43m6) from the arXiv preprint 1707.00183v2; worth
+  read 2026-12-04 ([NOTE-tmpc43m6](../notes.d/NOTE-tmpc43m6.md)) from the arXiv preprint 1707.00183v2; worth
   reading as the learning-progress teacher: subtasks chosen by the
   absolute slope of the student's learning curve on each, by bandit
-  heuristics in place of the POMDP the paper states (THEORY-tmpgvloq); the journal
+  heuristics in place of the POMDP the paper states ([THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md)); the journal
   version was not read
 title: 'Teacher-Student Curriculum Learning'
 version: 2
@@ -55,7 +55,7 @@ summary: >-
 
 Matiisen, T., Oliver, A., Cohen, T., & Schulman, J. (2020). Teacher–student curriculum learning. IEEE Transactions on Neural Networks and Learning Systems, 31(9), 3732–3740. doi:10.1109/TNNLS.2019.2934906. arXiv:1707.00183.
 
-Read in NOTE-tmpc43m6; its account is THEORY-tmpgvloq.
+Read in [NOTE-tmpc43m6](../notes.d/NOTE-tmpc43m6.md); its account is [THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md).
 
 ## Key takeaways
 
@@ -64,4 +64,4 @@ Read in NOTE-tmpc43m6; its account is THEORY-tmpgvloq.
 
 ## Standing in the record
 
-Read as a comparator the exchange names for automatic curriculum learning. It values each acquisition by its own present progress, the valuation the exchange says can miss acquisitions with no immediate benefit; the paper does not test such a case (NOTE-tmpc43m6).
+Read as a comparator the exchange names for automatic curriculum learning. It values each acquisition by its own present progress, the valuation the exchange says can miss acquisitions with no immediate benefit; the paper does not test such a case ([NOTE-tmpc43m6](../notes.d/NOTE-tmpc43m6.md)).

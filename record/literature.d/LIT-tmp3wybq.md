@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmp1enqa) from arXiv 1703.03365v3; worth reading as a
+  read 2026-12-04 ([NOTE-tmp1enqa](../notes.d/NOTE-tmp1enqa.md)) from arXiv 1703.03365v3; worth reading as a
   learned predictor of an acquisition's immediate effect, the one-step
   drop in test error from one label given a few statistics of the
   classifier, used greedily and transferred from synthetic 2D data to real
-  tasks (THEORY-tmp7abpp)
+  tasks ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md))
 title: 'Learning Active Learning from Data'
 version: 2
 history:
@@ -53,7 +53,7 @@ summary: >-
 
 Konyushkova, K., Sznitman, R., & Fua, P. (2017). Learning active learning from data. NeurIPS 2017. arXiv:1703.03365.
 
-Read in NOTE-tmp1enqa; its account is THEORY-tmp7abpp.
+Read in [NOTE-tmp1enqa](../notes.d/NOTE-tmp1enqa.md); its account is [THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md).
 
 ## Key takeaways
 
@@ -62,4 +62,4 @@ Read in NOTE-tmp1enqa; its account is THEORY-tmp7abpp.
 
 ## Standing in the record
 
-Read because the exchange cites it as a precedent for learning a developmental predictor rather than a policy. It is a predictor of immediate error change on a fixed task, never evaluated as a predictor (NOTE-tmp1enqa).
+Read because the exchange cites it as a precedent for learning a developmental predictor rather than a policy. It is a predictor of immediate error change on a fixed task, never evaluated as a predictor ([NOTE-tmp1enqa](../notes.d/NOTE-tmp1enqa.md)).
