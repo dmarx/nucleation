@@ -62,9 +62,9 @@ used:
 
 ## Rules
 
-- Do not commit, stage, push, pull or check out. Do not run luria except
-  `python3 -I scratch/formal/line_view.py <line>` for a view. You need no
-  network.
+- Do not commit, stage, push, pull or check out. Do not run luria. A
+  line's map is its page, `docs/lines/<line>.md`, and a work's is
+  `docs/works/<work>.md`. You need no network.
 - Read `.claude/skills/write-manuscript/SKILL.md` (steps 2, 2a and 5) and
   ADR-143's invariants before writing.
 - **The owner's rulings govern.** Where a ruling and the motivating draft

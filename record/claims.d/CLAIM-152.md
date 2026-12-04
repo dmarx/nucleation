@@ -93,6 +93,7 @@ complements:
 - CLAIM-350
 - CLAIM-535
 ---
+<!-- inactive-ok-file: THEORY-tmpazhd8 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: THEORY-277 — Proposed; the reading behind the qualification of 2026-10-14, not leaned on -->
 <!-- inactive-ok-file: THEORY-320 — Proposed; cited in a note of 2026-10-14 as a formal instance, not leaned on -->
 <!-- inactive-ok-file: CLAIM-213 — Proposed; filed 2026-10-12 from the interlocutor's reading as advice, cited in a note as open -->
@@ -255,3 +256,12 @@ levels "coexist, because they are intended to answer different
 questions — not because one is more objective than the other" (§IV.B).
 That is this claim's relativity, for thermodynamic macrostates. Status
 unchanged.
+
+## Note of 2026-12-03: two readings, corroborating
+
+Littman, Sutton and Singh define a PSR as sufficient "for the environment",
+that is, for every test ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)); a smaller family gives another
+partition. Barnett and Crutchfield show that the choice of target, output
+future given input future against the output or joint future, changes what
+the causal states keep, and treat the input/output split itself as a choice
+([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)). Both corroborate the claim.

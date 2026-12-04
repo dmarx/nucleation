@@ -53,6 +53,7 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
+<!-- inactive-ok-file: CLAIM-tmp410v9 CLAIM-tmp80rky CLAIM-tmpfrow0 CLAIM-tmpix6ba CLAIM-tmplaotx THEORY-tmpazhd8 THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-tmp9svfk CLAIM-tmpguak2 CLAIM-tmpkaexo CLAIM-tmplzgyl THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
@@ -98,6 +99,21 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
   must be accurate only where the inquiry will go. The assistant's
   [CLAIM-1578](CLAIM-1578.md) takes this to make intelligence relative to a
   trajectory.
+
+## Note of 2026-12-03: a reading of the claim as diagnostic of causal organization
+
+A synthesis the owner pasted on 2026-12-03 (another assistant's, A's)
+proposes that the accuracy this claim names is evidence of acquired causal
+organization, relative to a separating family of formative interventions.
+Filed from it: the question [QUESTION-tmpddgdb](../questions.d/QUESTION-tmpddgdb.md); the readings that
+predicting under an acquisition is interventional ([CLAIM-tmpfrow0](CLAIM-tmpfrow0.md)) and
+that chosen acquisitions confound it ([CLAIM-tmpix6ba](CLAIM-tmpix6ba.md)); the weak and strong
+results ([CLAIM-tmp80rky](CLAIM-tmp80rky.md), [CLAIM-tmplaotx](CLAIM-tmplaotx.md)); and A's closing thesis, restated
+([CLAIM-tmp410v9](CLAIM-tmp410v9.md)), which rests on this claim. The readings of Richens and
+Everitt ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)), Littman, Sutton and Singh ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)) and
+Barnett and Crutchfield ([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)) bear on this claim by analogy
+and formal vocabulary only, and support no change to it. The status is
+unchanged.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 

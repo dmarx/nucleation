@@ -53,6 +53,7 @@ corroborates:
 - CLAIM-515
 - CLAIM-519
 ---
+<!-- inactive-ok-file: THEORY-tmp1myfo — Proposed; the reading filed on 2026-12-04 -->
 <!-- inactive-ok-file: CLAIM-519 — Proposed; the record's world-model claim and its four-question principle, cited as the claims this reading bears on -->
 
 # THEORY-1290: Fit alone can't choose among dynamical models
@@ -126,3 +127,11 @@ Bechtel and Abrahamsen (2010), [LIT-1936](../literature.d/LIT-1936.md), §§2, 4
 - **[CLAIM-522](../claims.d/CLAIM-522.md).** Different mechanisms, internal producer and outside
   controller, with identical dynamics. This paper's remedy, find the parts
   and intervene on them, is the one [CLAIM-522](../claims.d/CLAIM-522.md) gives.
+
+## Note of 2026-12-04: Shmueli's statistical counterpart
+
+Shmueli (2010, [THEORY-tmp1myfo](THEORY-tmp1myfo.md)) reaches part of this point from
+statistical method. A misspecified regression can predict new
+observations better than the true one, so higher predictive accuracy does
+not show a model truer. Her reason is bias and variance, not
+underdetermination, and it fades with more data.
