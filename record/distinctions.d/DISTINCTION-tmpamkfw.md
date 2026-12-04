@@ -95,7 +95,7 @@ own processes" ([TERM-099](../terms.d/TERM-099.md); maintenance provenance in [T
 autopoietic system is a natural host for self-formation, and Di Paolo's
 adaptivity ([THEORY-1166](../theory.d/THEORY-1166.md)), a graded capacity to regulate toward viability,
 sits between them: more than conservation, less than forming a new
-capacity. It has its own term, TERM-tmpsds9h: an adaptive system
+capacity. It has its own term, [TERM-tmpsds9h](../terms.d/TERM-tmpsds9h.md): an adaptive system
 regulates with the distinctions and channels it has, and a self-forming
 one acquires new ones.
 
