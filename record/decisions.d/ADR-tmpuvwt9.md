@@ -34,9 +34,9 @@ follow.
 Porting it showed the script's reading was weaker than luria's. The script
 read only what a document's own file states. luria reads a declared
 relation from either side (`held/4`), so a relation stated only on its
-converse side counts. In the readiness line, for example, CLAIM-1288
-states that it complements CLAIM-571, and `complements` is its own
-converse, but the script did not show the relation on CLAIM-571. A
+converse side counts. In the readiness line, for example, [CLAIM-1288](../claims.d/CLAIM-1288.md)
+states that it complements [CLAIM-571](../claims.d/CLAIM-571.md), and `complements` is its own
+converse, but the script did not show the relation on [CLAIM-571](../claims.d/CLAIM-571.md). A
 template could not read `held/4` either, so the port needed luria to
 expose it (luria's decision that a template reads relations from either
 side, dmarx/luria#420).
@@ -54,7 +54,7 @@ side, dmarx/luria#420).
     chain by luria's reliance closure;
   - members derived but not yet adopted;
   - readings;
-  - ADR-085's implied lines, for a line only;
+  - [ADR-085](ADR-085.md)'s implied lines, for a line only;
   - possible black sheep;
   - every member;
   - the accounts touching a line, for a line only.
@@ -89,10 +89,10 @@ side, dmarx/luria#420).
 - **Measured on the readiness line.** The page matches the script section
   by section for members, open questions, load-bearing members,
   derived-not-adopted, readings and accounts. It differs only where the
-  converse reading adds a relation: one more dependent of LEAD-226, a
-  relation such as CLAIM-571's `complements` CLAIM-1288 among the members'
-  relations, and a black-sheep signal that moves with them (CLAIM-1542
-  leaves the list, CLAIM-1050 joins it).
+  converse reading adds a relation: one more dependent of [LEAD-226](../leads.d/LEAD-226.md), a
+  relation such as [CLAIM-571](../claims.d/CLAIM-571.md)'s `complements` [CLAIM-1288](../claims.d/CLAIM-1288.md) among the members'
+  relations, and a black-sheep signal that moves with them ([CLAIM-1542](../claims.d/CLAIM-1542.md)
+  leaves the list, [CLAIM-1050](../claims.d/CLAIM-1050.md) joins it).
 - **Cost.** A warm page takes 1.4 to 3.9 seconds, and the first about 8,
   including luria's one-off derivations.
 - **It needs a luria release with dmarx/luria#420.** The CI pins move to
