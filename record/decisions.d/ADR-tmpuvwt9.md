@@ -1,7 +1,7 @@
 ---
 status: Active
 title: "The line view is rendered by luria, from the template a work's page uses"
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-04'
@@ -9,6 +9,15 @@ history:
     Adopted by the owner on 2026-12-04: "adopt the ADRs, merge the stack".
     ADR-162, whose line view this renders, carries a history note pointing
     here.
+- version: 3
+  date: '2026-12-04'
+  note: >-
+    The script is retired at the owner's word of 2026-12-04, "retire the
+    script": scratch/formal/line_view.py and its tests are deleted. The
+    helpers scratch/formal/check_proposals.py needed (reading the entries,
+    ordering codes, ADR-085's implied lines) move to
+    scratch/formal/adr085.py with their three tests. The consequence below
+    that kept the script is superseded by this note.
 tags:
 - record
 date: '2026-12-04'

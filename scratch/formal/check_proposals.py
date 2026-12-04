@@ -23,9 +23,9 @@ import re
 import sys
 
 _spec = importlib.util.spec_from_file_location(
-    "line_view", pathlib.Path(__file__).with_name("line_view.py"))
-lv = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(lv)
+    "adr085", pathlib.Path(__file__).with_name("adr085.py"))
+adr085 = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(adr085)
 
 CODE = re.compile(r"\b[A-Z]+-(?:\d+|tmp[a-z0-9]+)\b")
 
@@ -55,27 +55,27 @@ def parse(directory: pathlib.Path) -> tuple[list, list]:
 
 def check(entries: dict, drops: list, adds: list) -> dict:
     forbidden = [(c, l, p) for c, l, p in drops
-                 if c in entries and lv.protected(entries, c, l)]
+                 if c in entries and adr085.protected(entries, c, l)]
     after = {}
     touched = {c for c, _, _ in drops} | {c for c, _, _ in adds}
     for c in touched:
         if c not in entries:
             continue
-        lines = set(lv.as_list(entries[c].get("line")))
+        lines = set(adr085.as_list(entries[c].get("line")))
         lines |= {l for x, l, _ in adds if x == c}
         lines -= {l for x, l, _ in drops if x == c
-                  and not lv.protected(entries, x, l)}
+                  and not adr085.protected(entries, x, l)}
         after[c] = lines
-    orphans = sorted((c for c, ls in after.items() if not ls), key=lv.sort_key)
-    unknown = sorted({c for c in touched if c not in entries}, key=lv.sort_key)
+    orphans = sorted((c for c, ls in after.items() if not ls), key=adr085.sort_key)
+    unknown = sorted({c for c in touched if c not in entries}, key=adr085.sort_key)
     implied = []
     for c in touched:
         if c in entries:
-            miss = lv.adr085_lines(entries, c) - after.get(c, set())
+            miss = adr085.adr085_lines(entries, c) - after.get(c, set())
             if miss:
                 implied.append((c, sorted(miss)))
     return {"forbidden": forbidden, "orphans": orphans, "unknown": unknown,
-            "implied": sorted(implied, key=lambda x: lv.sort_key(x[0]))}
+            "implied": sorted(implied, key=lambda x: adr085.sort_key(x[0]))}
 
 
 def render(result: dict, drops: list, adds: list) -> str:
@@ -92,7 +92,7 @@ def render(result: dict, drops: list, adds: list) -> str:
            "## Drops forbidden by ADR-085, by proposing line", ""]
     for p, n in by.most_common():
         codes = [c for c, _, q in result["forbidden"] if q == p]
-        out.append(f"- {p} ({n}): {', '.join(sorted(codes, key=lv.sort_key))}")
+        out.append(f"- {p} ({n}): {', '.join(sorted(codes, key=adr085.sort_key))}")
     out += ["", "## Left with no line", ""]
     out += [f"- {c}" for c in result["orphans"]] or ["- None."]
     out += ["", "## Missing a line ADR-085 implies", ""]
@@ -105,7 +105,7 @@ def main(argv: list[str]) -> int:
         print(__doc__)
         return 2
     drops, adds = parse(pathlib.Path(argv[0]))
-    entries = lv.load_entries()
+    entries = adr085.load_entries()
     print(render(check(entries, drops, adds), drops, adds))
     return 0
 
