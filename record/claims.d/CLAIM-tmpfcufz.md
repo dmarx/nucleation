@@ -39,22 +39,22 @@ bears_on:
 summary: >-
   The assistant's, offered at the end of the filing of 2026-12-03 and
   accepted by the owner on 2026-12-04 ("file all of your ideas"). It
-  draws a consequence of CLAIM-tmpwvyl8 for the owner's definition of
+  draws a consequence of [CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md) for the owner's definition of
   intelligence: the evidence for an inquirer's developmental model comes
-  from elsewhere. It meets A's CLAIM-1106 on ecological richness from a
+  from elsewhere. It meets A's [CLAIM-1106](CLAIM-1106.md) on ecological richness from a
   different direction. A hypothesis; the cheapest objection is that it
-  only restates CLAIM-tmpwvyl8 with CLAIM-1580 substituted, and the reply
+  only restates [CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md) with [CLAIM-1580](CLAIM-1580.md) substituted, and the reply
   is the last clause, a ranking the premises do not give. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpwvyl8 CLAIM-1106 CLAIM-1577 — Proposed or new; the premise, the held claim it meets, and the reading it sits beside -->
 
-# CLAIM-tmpfcufz: A learner's model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence in CLAIM-1580's sense is partly a population achievement
+# CLAIM-tmpfcufz: A learner's model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence in [CLAIM-1580](CLAIM-1580.md)'s sense is partly a population achievement
 
 ## The argument
 
-CLAIM-tmpwvyl8: each acquisition changes the learner, so it observes one
+[CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md): each acquisition changes the learner, so it observes one
 acquisition's consequences from each of its states, and its developmental
 model is identified only through assumptions that link states. The
 states it can link to are other inquirers' (a student learning from
@@ -67,16 +67,16 @@ matches it.
 
 - **A ranking the premises do not give.** Two inquirers with the same
   history and the same learning procedure differ in intelligence, by
-  CLAIM-1580, according to the populations they can observe. An inquirer
+  [CLAIM-1580](CLAIM-1580.md), according to the populations they can observe. An inquirer
   on a path no one has walked is less intelligent by the definition. That
-  sits with CLAIM-1577's reading that intelligence can outrun predictions
+  sits with [CLAIM-1577](CLAIM-1577.md)'s reading that intelligence can outrun predictions
   of its own inquiry, and suggests a reconciliation: the outrunning
   happens where the population runs out.
 - **For artificial learners,** copies make the population constructible
-  (LEAD-tmpmutk5).
-- **It meets CLAIM-1106,** where intelligence organizes an ecology's
+  ([LEAD-tmpmutk5](../leads.d/LEAD-tmpmutk5.md)).
+- **It meets [CLAIM-1106](CLAIM-1106.md),** where intelligence organizes an ecology's
   richness: here the ecology supplies the evidence for the model that
-  CLAIM-1580 calls intelligence.
+  [CLAIM-1580](CLAIM-1580.md) calls intelligence.
 
 ## What would test it
 

@@ -103,25 +103,25 @@ would separate forming the knowledge from acquiring consumers that use it
    outcome vector: win rate against a fixed panel, and the questions
    reached, as the positions where the policy's value estimate changes
    most. These are randomized formative interventions at one state, which
-   no single uncopied learner allows (CLAIM-tmpwvyl8).
+   no single uncopied learner allows ([CLAIM-tmpwvyl8](../claims.d/CLAIM-tmpwvyl8.md)).
 4. **Elicitation (prediction arm).** Three readers of the same checkpoint
    predict the outcome vector for each acquisition: a linear probe
    trained on the other checkpoints' forks, a small head fine-tuned the
    same way, and, for a language-model agent, a prompted report. The
    three separate content from the consumers that read it
-   (CLAIM-tmpt2wef).
+   ([CLAIM-tmpt2wef](../claims.d/CLAIM-tmpt2wef.md)).
 5. **Scores.**
    - Developmental prediction error, measured in price, which is the
-     utility difference the acquisition makes (CLAIM-tmpw0ijy), and on
+     utility difference the acquisition makes ([CLAIM-tmpw0ijy](../claims.d/CLAIM-tmpw0ijy.md)), and on
      the outcome vector.
    - Recovery of the concealed DAG from the predictions alone, by
      whether predicted pair effects exceed the sum of the single effects.
    - Ordinary task accuracy.
 6. **Nulls.**
    - A predictor fitted to the training run's own curriculum choices
-     instead of the forks, which measures the confound of CLAIM-tmpix6ba.
+     instead of the forks, which measures the confound of [CLAIM-tmpix6ba](../claims.d/CLAIM-tmpix6ba.md).
    - Predictions from a checkpoint of a run on a shuffled DAG.
-   - Matched-world nulls as in CLAIM-967.
+   - Matched-world nulls as in [CLAIM-967](../claims.d/CLAIM-967.md).
 7. **What would count.**
    - For A's hypothesis: DAG recovery from the prediction arm rises with
      developmental prediction accuracy, beyond what task accuracy
