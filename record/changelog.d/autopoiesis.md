@@ -10,3 +10,7 @@
 - **Segura (2026)**, a topos-theoretic definition of autopoiesis
   ([LIT-tmpuoxsv](record/literature.d/LIT-tmpuoxsv.md)), skimmed from its preview, with its account
   ([THEORY-tmpglv7r](record/theory.d/THEORY-tmpglv7r.md)).
+- **Adaptivity** (TERM-tmpsds9h) has a term in Di Paolo's sense: a
+  system's graded capacity to tell tendencies toward the edge of its
+  viability from those away from it, and to reverse the first. It sits
+  between autopoiesis and self-formation.

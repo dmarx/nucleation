@@ -31,7 +31,7 @@ summary: >-
   ([THEORY-tmpglv7r](../theory.d/THEORY-tmpglv7r.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-666 THEORY-tmpglv7r DISTINCTION-tmpamkfw — Proposed, new or Unavailable; the readings it draws on, the distinction filed with it and the unread classic source -->
+<!-- inactive-ok-file: THEORY-666 THEORY-tmpglv7r DISTINCTION-tmpamkfw TERM-tmpsds9h — Proposed, new or Unavailable; the readings it draws on, the distinction filed with it and the unread classic source -->
 
 # TERM-tmpziy7v: autopoiesis
 
@@ -65,7 +65,7 @@ Its parts:
 - **Organizational closure in general** ([TERM-070](TERM-070.md)). Closure of constraints
   need not produce a boundary, and autopoiesis is a closure of production.
   Segura sets the two programs side by side as related and distinct.
-- **Adaptivity.** On Di Paolo's argument ([THEORY-1166](../theory.d/THEORY-1166.md)), autopoiesis alone
+- **Adaptivity** (TERM-tmpsds9h). On Di Paolo's argument ([THEORY-1166](../theory.d/THEORY-1166.md)), autopoiesis alone
   gives an all-or-nothing norm, to go on or not; a graded capacity to
   detect and reverse tendencies toward the edge of viability is a further
   property.

@@ -61,7 +61,7 @@ line:
 - will-organization
 - distributed-agency
 ---
-<!-- inactive-ok-file: TERM-tmpziy7v THEORY-tmpglv7r THEORY-666 — new; the term and the reading filed with this distinction -->
+<!-- inactive-ok-file: TERM-tmpziy7v THEORY-tmpglv7r THEORY-666 TERM-tmpsds9h — new; the term and the reading filed with this distinction -->
 
 # DISTINCTION-tmpamkfw: Autopoiesis conserves an organization; self-formation adds a capacity to it
 
@@ -95,8 +95,9 @@ own processes" ([TERM-099](../terms.d/TERM-099.md); maintenance provenance in [T
 autopoietic system is a natural host for self-formation, and Di Paolo's
 adaptivity ([THEORY-1166](../theory.d/THEORY-1166.md)), a graded capacity to regulate toward viability,
 sits between them: more than conservation, less than forming a new
-capacity. The record holds no term for adaptivity; this distinction does
-not need one.
+capacity. It has its own term, TERM-tmpsds9h: an adaptive system
+regulates with the distinctions and channels it has, and a self-forming
+one acquires new ones.
 
 [CASE-191](../cases.d/CASE-191.md) shows the nearest approach. A self-formed capacity that keeps
 itself, as there, is a closed cycle of production in miniature, so
