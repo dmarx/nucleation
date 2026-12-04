@@ -22,4 +22,4 @@ summary: >-
 
 # TERM-tmpuy2yw: governance of susceptibility
 
-Held apart from the engineering of susceptibility (TERM-tmpe2nyp) by DISTINCTION-tmp9nnaf. Its standing is constrained: an organization cannot shed obligations by refusing to stay susceptible to others' justified claims (TERM-128, CLAIM-727, CLAIM-tmpup3f1).
+Held apart from the engineering of susceptibility ([TERM-tmpe2nyp](TERM-tmpe2nyp.md)) by [DISTINCTION-tmp9nnaf](../distinctions.d/DISTINCTION-tmp9nnaf.md). Its standing is constrained: an organization cannot shed obligations by refusing to stay susceptible to others' justified claims ([TERM-128](TERM-128.md), [CLAIM-727](../claims.d/CLAIM-727.md), [CLAIM-tmpup3f1](../claims.d/CLAIM-tmpup3f1.md)).

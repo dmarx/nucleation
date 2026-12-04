@@ -24,4 +24,4 @@ summary: >-
 
 # TERM-tmpe2nyp: engineering of susceptibility
 
-Held apart from the governance of susceptibility (TERM-tmpuy2yw) by DISTINCTION-tmp9nnaf. A motivated change to a Luria configuration is A's example of a project engineering its own susceptibility (CLAIM-tmpay0vk).
+Held apart from the governance of susceptibility ([TERM-tmpuy2yw](TERM-tmpuy2yw.md)) by [DISTINCTION-tmp9nnaf](../distinctions.d/DISTINCTION-tmp9nnaf.md). A motivated change to a Luria configuration is A's example of a project engineering its own susceptibility ([CLAIM-tmpay0vk](../claims.d/CLAIM-tmpay0vk.md)).

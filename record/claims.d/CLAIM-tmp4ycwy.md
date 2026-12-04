@@ -60,7 +60,7 @@ learning geometry differs.
 - **The assistant's addition.** With a nonzero start the initialization is
   the prior's mean and the preconditioner its covariance. That ties
   together the "initialization" and "preconditioning" rows of A's
-  table of mechanisms (CLAIM-tmpbogvi).
+  table of mechanisms ([CLAIM-tmpbogvi](CLAIM-tmpbogvi.md)).
 - **A's limits, kept.** A general adaptive optimizer need not correspond
   to a fixed prior. A fixed positive-definite preconditioner does not move
   a smooth objective's stationary points. Implicit bias can also come from

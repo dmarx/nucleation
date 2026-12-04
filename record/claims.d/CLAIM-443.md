@@ -242,4 +242,4 @@ A16 §7 (ChatGPT) cites this claim's learned prior over governing relations as t
 A reads the learned prior over which processes govern as a higher-order
 inductive bias, a route from reflective endorsement to amortized
 governance, and keeps this claim's qualification that persistence is not
-evidence of amortization (CLAIM-tmpk92i9).
+evidence of amortization ([CLAIM-tmpk92i9](CLAIM-tmpk92i9.md)).

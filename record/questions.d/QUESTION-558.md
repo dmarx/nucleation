@@ -90,5 +90,5 @@ has not been tested.
 A proposes that curiosity recruits inquiry toward the inadequacies of
 intelligence's developmental models, so that an organization can model
 conditions conducive to discovery without anticipating the discoveries
-(CLAIM-tmp7cbcu). A calls this "a candidate resolution, not a complete
+([CLAIM-tmp7cbcu](../claims.d/CLAIM-tmp7cbcu.md)). A calls this "a candidate resolution, not a complete
 one".

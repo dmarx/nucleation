@@ -33,8 +33,8 @@ bears_on:
 - QUESTION-493
 summary: >-
   A's, from §I of the synthesis "The governance of becoming", generalizing
-  TERM-100's formation and maintenance provenance, TERM-131's learning and
-  QUESTION-493's question of where knowing sits. The wording is A's;
+  [TERM-100](../terms.d/TERM-100.md)'s formation and maintenance provenance, [TERM-131](../terms.d/TERM-131.md)'s learning and
+  [QUESTION-493](../questions.d/QUESTION-493.md)'s question of where knowing sits. The wording is A's;
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpc4tr2 TERM-131 TERM-tmp7f2fy — Proposed, Rejected or new; entries this filing cites as open -->
@@ -44,15 +44,15 @@ summary: >-
 ## The loci
 
 The computational, epistemic, developmental, volitional, constitutional
-and normative loci are tabulated under TERM-tmp7f2fy.
+and normative loci are tabulated under [TERM-tmp7f2fy](../terms.d/TERM-tmp7f2fy.md).
 
 ## Notes
 
 - A's example is a platform that becomes more intelligent about its users
   while its users become less able to govern their own interactions with
   it. A says this matters most once intelligence is read as developmental
-  foresight (CLAIM-1580). The platform then models the users' development,
+  foresight ([CLAIM-1580](CLAIM-1580.md)). The platform then models the users' development,
   and the users do not.
 - The claim filed in the pull request filing the turns on pretraining and self-play, that the locus of a developmental model
   must be declared, is the same structure for the model of development.
-- The danger A draws from it is CLAIM-tmpc4tr2.
+- The danger A draws from it is [CLAIM-tmpc4tr2](CLAIM-tmpc4tr2.md).

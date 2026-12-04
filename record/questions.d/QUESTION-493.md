@@ -123,14 +123,13 @@ A73) yes. On every learner the two agree. No status change.
 
 ## Note of 2026-11-27: shortcut learning
 
-<!-- inactive-ok-block: CLAIM-1406 CLAIM-1372 — new; filed when the owner asked for the record's account of shortcut learning -->
 
 The owner asked for the record's account of shortcut learning, noting that the record does not use the term. It is this question's, in its own words. [CASE-416](../cases.d/CASE-416.md), the watermark-reading classifier, is the canonical shortcut. [CLAIM-1086](../claims.d/CLAIM-1086.md) and [CLAIM-1028](../claims.d/CLAIM-1028.md) share its diagnosis, an intervention that separates the cue from what makes the answer true. [CLAIM-1406](../claims.d/CLAIM-1406.md) joins that definition to the order in which networks learn ([THEORY-279](../theory.d/THEORY-279.md), [THEORY-759](../theory.d/THEORY-759.md)) to say why shortcuts arise, and [CLAIM-1372](../claims.d/CLAIM-1372.md) reads sycophancy as one. The reading is [LEAD-286](../leads.d/LEAD-286.md).
 
 ## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
 
 A separates the computational, epistemic, developmental, volitional,
-constitutional and normative loci of learning (CLAIM-tmpps429,
-TERM-tmp7f2fy). This question's knowing sits at the epistemic locus,
+constitutional and normative loci of learning ([CLAIM-tmpps429](../claims.d/CLAIM-tmpps429.md),
+[TERM-tmp7f2fy](../terms.d/TERM-tmp7f2fy.md)). This question's knowing sits at the epistemic locus,
 which need not be where the computation is performed or where the
 learning is governed.

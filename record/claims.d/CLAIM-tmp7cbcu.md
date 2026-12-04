@@ -36,7 +36,7 @@ summary: >-
 
 ## Notes
 
-- A offers it as a way to investigate QUESTION-558's tension, between
+- A offers it as a way to investigate [QUESTION-558](../questions.d/QUESTION-558.md)'s tension, between
   intelligence as anticipating inquiry's momentum and intelligence as
   acquiring what carries inquiry past it. An organization can model
   conditions conducive to discovery without anticipating the discoveries.

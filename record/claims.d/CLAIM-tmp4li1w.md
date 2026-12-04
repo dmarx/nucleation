@@ -60,11 +60,11 @@ summary: >-
 - **Two levels of learning.** In project-level learning, Nucleation learns
   to organize its own inquiry and its configuration retains that. In
   apparatus-level learning, Luria acquires a configurable mechanism other
-  projects can use without adopting Nucleation's grammar (CLAIM-1247).
+  projects can use without adopting Nucleation's grammar ([CLAIM-1247](CLAIM-1247.md)).
 - **A's qualification, kept.** Whether the collaboration's intelligence
   actually develops "must be established through independent evaluation,
-  not inferred from growth of the record". LEAD-344's two-by-two of model
-  and developed organization is the held test. CLAIM-1637 shows the
-  apparatus can move the joint frontier with the model fixed. CLAIM-475
+  not inferred from growth of the record". [LEAD-344](../leads.d/LEAD-344.md)'s two-by-two of model
+  and developed organization is the held test. [CLAIM-1637](CLAIM-1637.md) shows the
+  apparatus can move the joint frontier with the model fixed. [CLAIM-475](CLAIM-475.md)
   says a stabilized specification makes some questions cheaper and others
   dearer.

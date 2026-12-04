@@ -35,7 +35,7 @@ summary: >-
   A's, from §§1–4 of the turn on motivated changes to a Luria
   configuration, which opens "A motivated change to a Luria configuration
   is an attempt at intentional organizational self-formation" and then
-  restricts the claim to TERM-099's conditions. The wording is A's;
+  restricts the claim to [TERM-099](../terms.d/TERM-099.md)'s conditions. The wording is A's;
   adopting it is the owner's call.
 ---
 
@@ -52,16 +52,16 @@ summary: >-
 
 ## A's examples
 
-- **ADR-043.** The warrant field made a distinction expressible only in
+- **[ADR-043](../decisions.d/ADR-043.md).** The warrant field made a distinction expressible only in
   prose into a maintained dimension of every claim. It became a filing
   obligation and a basis for review.
-- **ADR-109, amended by ADR-111.** LEAD gave research opportunities an
+- **[ADR-109](../decisions.d/ADR-109.md), amended by [ADR-111](../decisions.d/ADR-111.md).** LEAD gave research opportunities an
   identity of their own. At the time, 264 of 451 open questions carried
   answering sections in prose, and 54 cases were proposed studies.
   Separating status from stage made them easier to triage and pursue.
-- **ADR-084.** It corrected an earlier formative act, returning
+- **[ADR-084](../decisions.d/ADR-084.md).** It corrected an earlier formative act, returning
   substantive propositions from SYNTHESIS to CLAIM.
-- **ADR-162.** It moved line mapping to generated views.
+- **[ADR-162](../decisions.d/ADR-162.md).** It moved line mapping to generated views.
 
 The last two show refinement, reconsideration and removal, not only
 accumulation. A says the most interesting question is "what future

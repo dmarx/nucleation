@@ -34,7 +34,7 @@ uses:
 - TERM-tmpuy2yw
 summary: >-
   A's, from §§III and V of the synthesis "The governance of becoming".
-  CLAIM-354's dimensions of autonomy are what it governs. The wording is
+  [CLAIM-354](CLAIM-354.md)'s dimensions of autonomy are what it governs. The wording is
   A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1284 CLAIM-1326 CLAIM-1371 CLAIM-1548 TERM-128 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -48,12 +48,12 @@ summary: >-
   Nominal sovereignty can coexist with too little capacity to govern
   oneself meaningfully.
 - A's sharpest corollary is that "the sovereignty of a purpose is not
-  necessarily the sovereignty of the individual pursuing it" (CLAIM-1371).
+  necessarily the sovereignty of the individual pursuing it" ([CLAIM-1371](CLAIM-1371.md)).
   A voluntary commitment can erode the autonomy that established it.
 - Standing constrains it. The normative achievement is neither maximal
   self-determination nor unconditional corrigibility. It is a justified
   allocation of governing relationships, including susceptibility to
-  claims the organization may prefer to disregard (TERM-128, CLAIM-727).
+  claims the organization may prefer to disregard ([TERM-128](../terms.d/TERM-128.md), [CLAIM-727](CLAIM-727.md)).
   Operational standing, effective authority and moral standing stay
-  distinct (CLAIM-1548). Reliance can explain an operative obligation
-  without justifying it (CLAIM-1284, CLAIM-1326, QUESTION-538).
+  distinct ([CLAIM-1548](CLAIM-1548.md)). Reliance can explain an operative obligation
+  without justifying it ([CLAIM-1284](CLAIM-1284.md), [CLAIM-1326](CLAIM-1326.md), [QUESTION-538](../questions.d/QUESTION-538.md)).

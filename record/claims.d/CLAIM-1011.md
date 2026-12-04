@@ -118,4 +118,4 @@ status change.
 This claim is a case of A's boundary for developmental preconditioning.
 A function-preserving reparameterization is a change of per-coordinate
 step sizes, so it changes the geometry of learning without changing the
-problem (TERM-tmpsih6i).
+problem ([TERM-tmpsih6i](../terms.d/TERM-tmpsih6i.md)).

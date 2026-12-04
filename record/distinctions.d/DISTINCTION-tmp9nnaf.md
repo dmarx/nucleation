@@ -42,7 +42,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1371 CLAIM-tmpldpqm TERM-tmpe2nyp TERM-tmpuy2yw — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1371 CLAIM-tmpldpqm — Proposed, Rejected or new; entries this filing cites as open -->
 
 # DISTINCTION-tmp9nnaf: Changing the mechanisms through which influences transform an organization is distinct from holding authority over who may change them
 
@@ -52,11 +52,11 @@ summary: >-
 - An individual establishes a disposition that becomes inadequately
   revisable.
 - An acquired interest comes to dominate the processes by which its own
-  significance could be reconsidered (CLAIM-1371).
+  significance could be reconsidered ([CLAIM-1371](../claims.d/CLAIM-1371.md)).
 
 ## Notes
 
 The defeater's regress is the one A answers for endorsement. No ultimate,
 unconditioned executive is needed, because governance can be distributed
 across mutually constraining, revisable relations. The formal setting is
-CLAIM-tmpldpqm.
+[CLAIM-tmpldpqm](../claims.d/CLAIM-tmpldpqm.md).

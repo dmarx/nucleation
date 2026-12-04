@@ -114,7 +114,7 @@ term's exclusion of mere installation. No change to the term.
 A asks what makes a motivated change to a Luria configuration
 self-formation in this term's sense. A answers that it meets the term's
 provenance, maintenance and transfer conditions, and that a configuration
-copied without its rationale is installation (CLAIM-tmpay0vk). A also
+copied without its rationale is installation ([CLAIM-tmpay0vk](../claims.d/CLAIM-tmpay0vk.md)). A also
 asks for a broader account of intentional participation in one's
 formation, for deliberately seeking a transformation that someone else
-mediates. This term's stipulation excludes that case (QUESTION-tmpbg5hc).
+mediates. This term's stipulation excludes that case ([QUESTION-tmpbg5hc](../questions.d/QUESTION-tmpbg5hc.md)).

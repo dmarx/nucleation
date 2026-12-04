@@ -46,8 +46,8 @@ constraint. Not every judgment admits mechanical implementation.
 - Luria's `required_when`, from Luria's own decisions, is A's example. A
   Proposed claim can be required to carry a promotion condition, but no
   mechanism can tell whether the condition is adequate or has been met.
-- In the governing-rules language of CLAIM-1451, a lint finding is
+- In the governing-rules language of [CLAIM-1451](CLAIM-1451.md), a lint finding is
   produced, but producing a finding is not producing a correction
-  (LEAD-tmp74s2o).
+  ([LEAD-tmp74s2o](../leads.d/LEAD-tmp74s2o.md)).
 - This is a candidate design principle. Adopting it as a DP is the owner's
   call.

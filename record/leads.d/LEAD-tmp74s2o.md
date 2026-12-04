@@ -19,7 +19,7 @@ advances:
 - CLAIM-1451
 summary: >-
   A's, from §§7 and 11 of the turn on motivated changes to a Luria
-  configuration. It extends CASE-300, which asks who changed the record's
+  configuration. It extends [CASE-300](../cases.d/CASE-300.md), which asks who changed the record's
   grammar and why, to what each change did afterwards. It reads each
   decision as the hypothesis "if we maintain this distinction or
   regulatory relationship, later intellectual activity will develop more
@@ -33,7 +33,7 @@ summary: >-
 ## Design
 
 For each configuration change g → g′, replay the record under both
-configurations and measure CLAIM-1451's consequentiality before and after
+configurations and measure [CLAIM-1451](../claims.d/CLAIM-1451.md)'s consequentiality before and after
 the change:
 
 Δχ = χ_(g′)(R, δ) − χ_g(R, δ), where χ_g(R, δ) = d(F_g(R ⊕ δ), F_g(R)).
@@ -55,5 +55,5 @@ interventions can often be replayed.
 
 A finding is not a correction. Whether a finding led to a correction is
 read from the history of the record after it, entry by entry. The warrant
-field (ADR-043), the LEAD scheme (ADR-109), the reform of SYNTHESIS
-(ADR-084) and generated line views (ADR-162) are the first cases.
+field ([ADR-043](../decisions.d/ADR-043.md)), the LEAD scheme ([ADR-109](../decisions.d/ADR-109.md)), the reform of SYNTHESIS
+([ADR-084](../decisions.d/ADR-084.md)) and generated line views ([ADR-162](../decisions.d/ADR-162.md)) are the first cases.

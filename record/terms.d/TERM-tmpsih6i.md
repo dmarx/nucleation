@@ -36,9 +36,9 @@ summary: >-
 An invertible reparameterization, or a fixed positive-definite
 preconditioner, need not change the objective or the feasibility of
 realizing it. A ReLU rescaling is a change of per-coordinate step sizes
-(CLAIM-1011), and shared descent survives reparameterization
-(CLAIM-366). Organizational development can also introduce distinctions,
-capabilities and demands that change the problem itself (CLAIM-470). A
+([CLAIM-1011](../claims.d/CLAIM-1011.md)), and shared descent survives reparameterization
+([CLAIM-366](../claims.d/CLAIM-366.md)). Organizational development can also introduce distinctions,
+capabilities and demands that change the problem itself ([CLAIM-470](../claims.d/CLAIM-470.md)). A
 says to distinguish "improving the geometry of an existing problem from
 developing the space in which problems become formulable".
 
@@ -47,12 +47,12 @@ developing the space in which problems become formulable".
 - **Within an episode.** Recursive least squares updates both its estimate
   and the matrix that fixes its susceptibility to later observations: an
   exact, restricted case. The record's in-context learning readings carry
-  the same structure (THEORY-169, THEORY-481, THEORY-2313).
+  the same structure ([THEORY-169](../theory.d/THEORY-169.md), [THEORY-481](../theory.d/THEORY-481.md), [THEORY-2313](../theory.d/THEORY-2313.md)).
 - **Thinking tokens.** A takes thinking that builds representations for a
   class of later problems as a candidate realization, under
   s_t ∼ π_θ(· | c_t), c_(t+1) = c_t ⊕ s_t.
 - **A Luria configuration.** A takes a configuration change as an
-  explicit, persistent, inspectable instance (CLAIM-tmpay0vk).
+  explicit, persistent, inspectable instance ([CLAIM-tmpay0vk](../claims.d/CLAIM-tmpay0vk.md)).
 - **The assistant's note.** Under a fixed preconditioner this is exactly
-  an inductive prior (CLAIM-tmp4ycwy). The developmental case is the one
+  an inductive prior ([CLAIM-tmp4ycwy](../claims.d/CLAIM-tmp4ycwy.md)). The developmental case is the one
   where P itself is acquired.

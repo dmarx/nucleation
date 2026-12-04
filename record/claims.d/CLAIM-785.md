@@ -178,8 +178,8 @@ no evidence. The regulatory claim is [CLAIM-1131](CLAIM-1131.md). No status chan
 A extends this claim in two directions.
 - **To the grammar.** A configuration change narrows and inclines the
   record's development as a predicate narrows an entry's
-  (CLAIM-tmpjumr2).
+  ([CLAIM-tmpjumr2](CLAIM-tmpjumr2.md)).
 - **To dynamics.** Predicates fix a distributional prior, and the
   machinery's costs fix how readily the record reaches its favoured
-  states (CLAIM-tmpbogvi). Under a fixed preconditioner the two are exactly
-  related (CLAIM-tmp4ycwy).
+  states ([CLAIM-tmpbogvi](CLAIM-tmpbogvi.md)). Under a fixed preconditioner the two are exactly
+  related ([CLAIM-tmp4ycwy](CLAIM-tmp4ycwy.md)).

@@ -312,6 +312,6 @@ assistant's (Claude, in this session), reporting A's (ChatGPT's) text.
 
 A draws a design principle from this claim. Compile the recurring
 regulatory operation, not the assumption that executing it settles the
-question that motivated it (CLAIM-tmpb7126). A then asks when a
+question that motivated it ([CLAIM-tmpb7126](CLAIM-tmpb7126.md)). A then asks when a
 compiled procedure keeps a product of earlier work while losing the
-intelligence that produced it (QUESTION-tmp1irgc).
+intelligence that produced it ([QUESTION-tmp1irgc](../questions.d/QUESTION-tmp1irgc.md)).

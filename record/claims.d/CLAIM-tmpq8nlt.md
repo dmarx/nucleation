@@ -28,7 +28,7 @@ rests_on:
 summary: >-
   A's, from §II of the synthesis "The governance of becoming", offered as
   a separating case for the distinctions among activation, claimed
-  precedence, granted authority and efficacy (CLAIM-283, CLAIM-548). The
+  precedence, granted authority and efficacy ([CLAIM-283](CLAIM-283.md), [CLAIM-548](CLAIM-548.md)). The
   wording is A's; adopting it is the owner's call.
 ---
 

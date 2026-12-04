@@ -18,7 +18,7 @@ summary: >-
   A's, from §I of the synthesis "The governance of becoming", where it
   answers the question of what an artificial intelligence would want by
   asking whose purpose an apparent purpose is. It extends the formation
-  and maintenance provenance of TERM-100 from capacities to will. The
+  and maintenance provenance of [TERM-100](TERM-100.md) from capacities to will. The
   wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpps429 TERM-131 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -38,7 +38,7 @@ A sets it in a table of loci that need not coincide:
 | Constitutional | Who governs the relationships producing that efficacy? |
 | Normative | Whose justified claims constrain the arrangement? |
 
-The claim that they come apart is CLAIM-tmpps429. The epistemic locus is
-QUESTION-493's question, and the developmental one is TERM-131's
+The claim that they come apart is [CLAIM-tmpps429](../claims.d/CLAIM-tmpps429.md). The epistemic locus is
+[QUESTION-493](../questions.d/QUESTION-493.md)'s question, and the developmental one is [TERM-131](TERM-131.md)'s
 declared system. A lists this term among the working formulations that
 still need novelty, warrant and separating-case checks.

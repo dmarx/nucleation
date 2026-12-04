@@ -50,10 +50,10 @@ It trains intermediate computation by its downstream usefulness, which is
 the reasoning half of the contextual achievements in the synthesis "The governance of becoming". Its reward is
 the improvement on the text that follows, within one stretch of text. It
 is not a model of what the rationale makes learnable across problems,
-which is what CLAIM-1580's intelligence asks of it and what the
+which is what [CLAIM-1580](../claims.d/CLAIM-1580.md)'s intelligence asks of it and what the
 reasoning-model lead in the pull request filing the turns on developmental active learning would test.
 
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. A rationale's value is measured on the
-next few tokens, so it is a one-step valuation in the sense of CLAIM-756.
+next few tokens, so it is a one-step valuation in the sense of [CLAIM-756](../claims.d/CLAIM-756.md).

@@ -37,4 +37,4 @@ Zelikman, Harik, Shao, Jayasiri, Haber and Goodman (2024). arXiv:2403.09629.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the synthesis "The governance of becoming" cites it for thinking tokens trained by their usefulness to later computation; its expected reading is THEORY-tmp4jqgp.
+Registered Deferred, unread. Here because the synthesis "The governance of becoming" cites it for thinking tokens trained by their usefulness to later computation; its expected reading is [THEORY-tmp4jqgp](../theory.d/THEORY-tmp4jqgp.md).

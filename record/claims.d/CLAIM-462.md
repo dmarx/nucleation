@@ -361,4 +361,4 @@ This is this claim's pattern, carried across membership change. Effective action
 A gives this claim's self-governing counterpart a formal setting. The
 governing configuration gets dynamics and input channels of its own, so
 an organization can gain reach through its state while losing reach over
-its own architecture (CLAIM-tmpldpqm, LEAD-tmp643he).
+its own architecture ([CLAIM-tmpldpqm](CLAIM-tmpldpqm.md), [LEAD-tmp643he](../leads.d/LEAD-tmp643he.md)).

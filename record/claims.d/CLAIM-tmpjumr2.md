@@ -31,7 +31,7 @@ uses:
 - TERM-tmpsih6i
 summary: >-
   A's, from §10 of the turn on motivated changes to a Luria configuration
-  and §5 of the turn on preconditioning and inductive priors. CLAIM-785
+  and §5 of the turn on preconditioning and inductive priors. [CLAIM-785](CLAIM-785.md)
   already holds that narrowing an entry's revisions is not inherently
   good; this extends it from entries to the grammar. The wording is A's;
   adopting it is the owner's call.

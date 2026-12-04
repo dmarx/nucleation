@@ -57,8 +57,8 @@ summary: >-
 - **The constructive counterpart.** A service that helps its consumers
   acquire capabilities whose value they could not specify beforehand,
   without treating that advantage as a warrant for sovereignty
-  (CLAIM-1625).
-- **Mechanism.** It rests on the separation of loci in CLAIM-tmpps429. The
+  ([CLAIM-1625](CLAIM-1625.md)).
+- **Mechanism.** It rests on the separation of loci in [CLAIM-tmpps429](CLAIM-tmpps429.md). The
   institution's foresight about the users' development is the platform
   case there.
 - **The assistant's note.** It belongs with the record's argument that the

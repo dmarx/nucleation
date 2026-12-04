@@ -128,5 +128,5 @@ hierarchy of revisable constraints.
 
 A states this claim's consequence for autonomy: "the sovereignty of a
 purpose is not necessarily the sovereignty of the individual pursuing
-it" (CLAIM-tmpup3f1). A then turns it on institutions that acquire
-foresight about others' development (CLAIM-tmpc4tr2).
+it" ([CLAIM-tmpup3f1](CLAIM-tmpup3f1.md)). A then turns it on institutions that acquire
+foresight about others' development ([CLAIM-tmpc4tr2](CLAIM-tmpc4tr2.md)).

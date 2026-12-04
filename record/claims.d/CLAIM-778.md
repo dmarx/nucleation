@@ -237,4 +237,4 @@ A quotes the owner's formulation here as the precursor of the turn on
 preconditioning and inductive priors. A's mathematical bridge is that
 preconditioned descent on an underdetermined problem selects the
 solution of a Gaussian prior with the preconditioner as covariance
-(CLAIM-tmp4ycwy).
+([CLAIM-tmp4ycwy](CLAIM-tmp4ycwy.md)).

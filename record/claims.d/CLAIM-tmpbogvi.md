@@ -33,7 +33,7 @@ uses:
 - TERM-tmpsih6i
 summary: >-
   A's, from §§4–6 of the turn on preconditioning and inductive priors:
-  CLAIM-783 and CLAIM-785 give the constraint-based account, and "our
+  [CLAIM-783](CLAIM-783.md) and [CLAIM-785](CLAIM-785.md) give the constraint-based account, and "our
   susceptibility framework adds the latter dynamical account". The wording
   is A's; adopting it is the owner's call.
 ---

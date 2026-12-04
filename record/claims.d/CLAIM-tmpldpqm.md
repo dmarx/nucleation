@@ -34,7 +34,7 @@ uses:
 summary: >-
   A's, from §VI of the synthesis "The governance of becoming": "the
   control of controllability". It is the self-governing counterpart of
-  CLAIM-462, where an arrangement's capacity for effective action grows
+  [CLAIM-462](CLAIM-462.md), where an arrangement's capacity for effective action grows
   while its correctability by others decays. The wording is A's; adopting
   it is the owner's call.
 ---
@@ -49,18 +49,18 @@ the environment's v; and ġ = H(g, x) + D_s(g)a + D_e(g)b, with the
 organization's interventions a on its governing configuration g and
 outside interventions b. The D channels are the capacities for governing
 the architecture. Whether they are maintained is a further question,
-which leads to the reorganization viability kernel (TERM-167) and to
-reachability indexed by actor and authority (LEAD-254).
+which leads to the reorganization viability kernel ([TERM-167](../terms.d/TERM-167.md)) and to
+reachability indexed by actor and authority ([LEAD-254](../leads.d/LEAD-254.md)).
 
 ## Notes
 
 - **Existing separations.** The program already holds several, which this
   model makes into one dynamical object. Controllability does not fix the
-  cost of control (CLAIM-345). Sensitivity does not fix control's
-  allocation (CLAIM-542). Sensitivity and indeterminacy do not fix
-  authorship (CLAIM-533). Persistence does not fix how hard a mode is to
-  redirect (CLAIM-1192). What counts as noise must be governed
-  (CLAIM-1040). Recovery does not locate maintenance (CLAIM-522).
+  cost of control ([CLAIM-345](CLAIM-345.md)). Sensitivity does not fix control's
+  allocation ([CLAIM-542](CLAIM-542.md)). Sensitivity and indeterminacy do not fix
+  authorship ([CLAIM-533](CLAIM-533.md)). Persistence does not fix how hard a mode is to
+  redirect ([CLAIM-1192](CLAIM-1192.md)). What counts as noise must be governed
+  ([CLAIM-1040](CLAIM-1040.md)). Recovery does not locate maintenance ([CLAIM-522](CLAIM-522.md)).
 - **The normative task.** A says it is separate: which allocations and
   constraints are justified. Neither task substitutes for the other.
 - **The assistant's note.** The existence claim, that capacity to act
