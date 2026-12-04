@@ -39,7 +39,7 @@ summary: >-
   ([CLAIM-678](../claims.d/CLAIM-678.md)) or the resources a form needs ([CLAIM-569](../claims.d/CLAIM-569.md)). The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-737 CLAIM-721 — filed from the same exchange, Proposed or new -->
+<!-- inactive-ok-file: CLAIM-737 CLAIM-721 TERM-tmpr6p5g TERM-tmpc7rar DISTINCTION-tmpnxzlm TERM-213 — filed from the same exchange, Proposed or new -->
 
 # TERM-129: capability
 
@@ -113,3 +113,21 @@ restriction ([CLAIM-737](../claims.d/CLAIM-737.md) answers [QUESTION-478](../que
 unsettled by a restriction the record needs to describe that reaches none
 of the four, or by a pair of the four that cannot in fact vary
 independently, so that the decomposition double counts.
+
+## Note of 2026-12-04: which sense of authority
+
+TERM-tmpr6p5g (authority), restated on 2026-12-04, makes authority a
+capacity held in an organization's relations, with two senses: practical
+authority (TERM-tmpc7rar), whether a demand in fact settles the matter,
+and granted authority, conferred through a grant (TERM-101). The authority
+here, "who is entitled to decide whether it proceeds", answers A41 §1's
+"May the actor do it?", so it is the granted sense, with legitimacy
+(TERM-213) a further judgment. The wording is A's and stays.
+
+The decomposition does not name practical authority, and
+DISTINCTION-tmpnxzlm says it can part from the grant. So a restriction on
+the grant need not restrict who in fact decides whether the act proceeds,
+which is this term's own point (the four vary independently) carried one
+step further. Whether practical authority belongs in the decomposition as
+a fifth component, or under exercise, is open; it would be a new version
+here.

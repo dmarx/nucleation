@@ -1,0 +1,18 @@
+### Added
+
+- **Practical authority** (TERM-tmpc7rar), the record's long-used phrase
+  given a term: a demand's capacity to have its say in fact settle what
+  an organization decides, held in others' uptake rather than in its own
+  competence, with or without a grant.
+- **A distinction** (DISTINCTION-tmpnxzlm) between practical authority, a
+  grant of authority, claimed precedence and legitimate jurisdiction,
+  each of which can come apart from the others.
+
+### Changed
+
+- **Authority** (TERM-tmpr6p5g) is restated as a capacity held in an
+  organization's relations, with practical and granted authority as its
+  senses and legitimacy as a judgment on a grant, in place of a
+  descriptive and a normative sense in one definition.
+- **Capability** (TERM-129) carries a note that its authority is the
+  granted sense, and that practical authority can part from it.
