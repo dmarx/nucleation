@@ -347,3 +347,10 @@ declarations and `fail_on` lines removed from the copy's luria.yaml.
 
 The wording is the assistant's (Claude, in this session); adopting it is
 the owner's call.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A applies this measure to a configuration change. The change's effect is
+Δχ = χ_(g′) − χ_g, and a discrepancy with χ_g = 0 and χ_(g′) > 0 becomes
+mechanically visible. A adds that a finding is not a correction. The
+study is LEAD-tmp74s2o.

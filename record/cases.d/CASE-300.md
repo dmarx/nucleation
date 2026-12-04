@@ -59,6 +59,7 @@ summary: >-
   how often the grammar grew; this measures who changed it, how, and what
   the changes did.
 ---
+<!-- inactive-ok-file: ADR-115 ADR-116 CLAIM-791 CLAIM-tmpay0vk — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: ADR-124 — Proposed or Open; filed on 2026-11-21 and cited in the refresh of this pull request -->
 
 <!-- inactive-ok-file: ADR-047 ADR-076 ADR-077 ADR-080 — Superseded; cited as decisions the census coded -->
@@ -210,3 +211,11 @@ record would update both; until then its figures hold as of 2026-11-20.
 ## Note of 2026-11-21: anthology-candidate was not redefined
 
 The owner, on pull request 582: "the flag didn't change meaning, visiting these is the responsibility of processes on the anthology to consider if they want to add these candidates or not. pretty sure no action is required on Nucleation's end." The audit had classed [ADR-048](../decisions.d/ADR-048.md)'s rewording of the flag's blurb as a redefinition in place that reached none of its 237 entries. The flag records what [ADR-005](../decisions.d/ADR-005.md) made it record, that someone judged the anthology may want the work. [ADR-048](../decisions.d/ADR-048.md) changed what that implies about the work's filing here, not what the flag records. So no carry-through was needed, and the audit has no redefinition in place. [CLAIM-791](../claims.d/CLAIM-791.md) is corrected to match (version 2). The counts are unchanged; only the classification of one row moved.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A proposes following each grammar change forward, measuring what it made
+consequential, amortized, enabled and cost, and whether it stayed
+revisable (LEAD-tmp74s2o). This case asks who changed the grammar and
+why. A's examples are ADR-043, ADR-109, ADR-084 and ADR-162
+(CLAIM-tmpay0vk).

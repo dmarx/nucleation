@@ -61,6 +61,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp4ycwy CLAIM-tmpbogvi CLAIM-tmpjumr2 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-184 CLAIM-068 CLAIM-119 TERM-132 — Proposed; the claims this restates in terms of predicates, and the risks it keeps -->
 <!-- inactive-ok-file: CLAIM-783 TERM-134 TERM-133 — Proposed; filed in this contribution of 2026-11-21 -->
 
@@ -171,3 +172,14 @@ standard and a technology prescription constrain different dimensions,
 and which to choose "depends on observability, enforceability, and
 uncertainty". The analogy is A's. It gives this claim a second domain and
 no evidence. The regulatory claim is [CLAIM-1131](CLAIM-1131.md). No status change.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A extends this claim in two directions.
+- **To the grammar.** A configuration change narrows and inclines the
+  record's development as a predicate narrows an entry's
+  (CLAIM-tmpjumr2).
+- **To dynamics.** Predicates fix a distributional prior, and the
+  machinery's costs fix how readily the record reaches its favoured
+  states (CLAIM-tmpbogvi). Under a fixed preconditioner the two are exactly
+  related (CLAIM-tmp4ycwy).

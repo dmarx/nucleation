@@ -135,6 +135,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
+<!-- inactive-ok-file: ADR-144 ADR-147 ADR-149 CLAIM-1595 CLAIM-1596 CLAIM-1609 CLAIM-1690 CLAIM-1693 CLAIM-1694 CLAIM-tmpb7126 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1455 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -306,3 +307,11 @@ externalized capability empowers) are where those return. The ladder's
 order is asserted, not derived. [CLAIM-1694](CLAIM-1694.md), filed from the same turn,
 rests on this claim. No change to this entry is proposed. The note is the
 assistant's (Claude, in this session), reporting A's (ChatGPT's) text.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A draws a design principle from this claim. Compile the recurring
+regulatory operation, not the assumption that executing it settles the
+question that motivated it (CLAIM-tmpb7126). A then asks when a
+compiled procedure keeps a product of earlier work while losing the
+intelligence that produced it (QUESTION-tmp1irgc).

@@ -91,6 +91,7 @@ summary: >-
   limits are kept: persistence is not amortization, and a prior over
   authority must be told from a prior over actions.
 ---
+<!-- inactive-ok-file: CLAIM-358 CLAIM-364 CLAIM-tmpk92i9 LIT-1492 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-924 — new; filed by LEAD-076 on 2026-11-22 and cited in its note of that date -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
@@ -235,3 +236,10 @@ A5 §8's third candidate (ChatGPT, 2026-11-28), "**Standing authority in reflexi
 <!-- inactive-ok-file: CASE-437 CLAIM-1549 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §7 (ChatGPT) cites this claim's learned prior over governing relations as the analogue of what constituents learn about speaking up: "Psychological safety might similarly involve learned expectations about the future consequences of communicative acts", so that "Organizational history can be preserved in the dispositions of constituents long after the institutional arrangements responsible for those dispositions have been formally altered." An analogy, not an application of this claim's mechanism: the learned quantity in A16's model ([CASE-437](../cases.d/CASE-437.md)) is a constituent's expected risk and impact, not a prior over which process governs. Run, that model's memory of a punitive history is transient ([CLAIM-1549](CLAIM-1549.md)). The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A reads the learned prior over which processes govern as a higher-order
+inductive bias, a route from reflective endorsement to amortized
+governance, and keeps this claim's qualification that persistence is not
+evidence of amortization (CLAIM-tmpk92i9).
