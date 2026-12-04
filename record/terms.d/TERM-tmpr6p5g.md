@@ -57,25 +57,25 @@ maintained relations rather than in its holder and whether exercised or
 not, to settle what the organization decides, classifies, suspends,
 overrides or revises.
 
-- **Practical authority** (TERM-tmpc7rar) is the sense in which a demand
+- **Practical authority** ([TERM-tmpc7rar](TERM-tmpc7rar.md)) is the sense in which a demand
   in fact settles the matter, because the rest of the organization takes
   it up as settling.
 - **Granted authority** is the sense in which it is conferred through a
-  grant (TERM-101), a maintained relation of granting, delegation,
+  grant ([TERM-101](TERM-101.md)), a maintained relation of granting, delegation,
   eligibility or support. A power under declared rules, in Hohfeld's
-  sense (NOTE-2071), is its institutional case.
+  sense ([NOTE-2071](../notes.d/NOTE-2071.md)), is its institutional case.
 
 The two come apart either way: practical authority without a grant, and a
-grant that does not take hold (CLAIM-1616). Whether a grant is legitimate
-is a further judgment (TERM-213), not a third sense. DISTINCTION-tmpnxzlm
-binds the senses, with claimed precedence (CLAIM-283) and legitimacy.
+grant that does not take hold ([CLAIM-1616](../claims.d/CLAIM-1616.md)). Whether a grant is legitimate
+is a further judgment ([TERM-213](TERM-213.md)), not a third sense. [DISTINCTION-tmpnxzlm](../distinctions.d/DISTINCTION-tmpnxzlm.md)
+binds the senses, with claimed precedence ([CLAIM-283](../claims.d/CLAIM-283.md)) and legitimacy.
 
 ## What it is not
 
 - Not competence: the capacity is held in others' uptake, not in the
-  holder's skill or equipment, which is why TERM-129 keeps authority
+  holder's skill or equipment, which is why [TERM-129](TERM-129.md) keeps authority
   apart from competence within capability.
-- Not effective reach (TERM-214), a process's causal influence on
+- Not effective reach ([TERM-214](TERM-214.md)), a process's causal influence on
   outcomes at large.
 - Not epistemic authority, being worth believing, which the record also
   calls authority and which is a different concept.

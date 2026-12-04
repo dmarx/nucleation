@@ -67,18 +67,18 @@ line:
 
 ## The sides
 
-- **Claimed precedence** (CLAIM-283): the control a demand presses for,
+- **Claimed precedence** ([CLAIM-283](../claims.d/CLAIM-283.md)): the control a demand presses for,
   whether or not it gets it.
-- **A grant** (TERM-101): control conferred through a maintained relation
+- **A grant** ([TERM-101](../terms.d/TERM-101.md)): control conferred through a maintained relation
   of granting, delegation, eligibility or support. A power under declared
   rules, in Hohfeld's sense, is the institutional case.
-- **Practical authority** (TERM-tmpc7rar): the capacity to have one's
+- **Practical authority** ([TERM-tmpc7rar](../terms.d/TERM-tmpc7rar.md)): the capacity to have one's
   demands in fact settle what the organization decides, classifies,
   suspends, overrides or revises, held in others' uptake.
-- **Legitimate jurisdiction** (TERM-213): the decisions over which a grant
+- **Legitimate jurisdiction** ([TERM-213](../terms.d/TERM-213.md)): the decisions over which a grant
   is justified.
 
-Authority (TERM-tmpr6p5g) is the capacity the middle two are senses of.
+Authority ([TERM-tmpr6p5g](../terms.d/TERM-tmpr6p5g.md)) is the capacity the middle two are senses of.
 Legitimacy is a judgment on a grant, not a third sense of authority; it is
 a side here because the record holds it as a term.
 
@@ -88,21 +88,21 @@ Each pair, by the entry that shows it can part:
 
 | | comes apart by |
 |---|---|
-| claimed, granted | CLAIM-283: control claimed and not granted, granted and not claimed |
-| granted, practical | TERM-101's facilitation test, for practical authority without a grant; CLAIM-1616, for a grant without it |
-| granted, legitimate | DISTINCTION-015: a grant without sufficient normative grounds |
-| claimed, practical | CLAIM-1465: a signal that stays intact and loses practical authority to a strengthened competing claim |
+| claimed, granted | [CLAIM-283](../claims.d/CLAIM-283.md): control claimed and not granted, granted and not claimed |
+| granted, practical | [TERM-101](../terms.d/TERM-101.md)'s facilitation test, for practical authority without a grant; [CLAIM-1616](../claims.d/CLAIM-1616.md), for a grant without it |
+| granted, legitimate | [DISTINCTION-015](DISTINCTION-015.md): a grant without sufficient normative grounds |
+| claimed, practical | [CLAIM-1465](../claims.d/CLAIM-1465.md): a signal that stays intact and loses practical authority to a strengthened competing claim |
 
 The routes to practical authority without a grant are the capture terms:
-TERM-066, TERM-193 and CLAIM-1608. The record has no case that separates
+[TERM-066](../terms.d/TERM-066.md), [TERM-193](../terms.d/TERM-193.md) and [CLAIM-1608](../claims.d/CLAIM-1608.md). The record has no case that separates
 all four sides in one organization.
 
 ## What it does not say
 
 - It is not about epistemic authority, being worth believing, which the
   record also calls authority and which is a different concept.
-- It is not about effective reach (TERM-214), a process's causal influence
+- It is not about effective reach ([TERM-214](../terms.d/TERM-214.md)), a process's causal influence
   on outcomes at large; practical authority is the narrower say over the
   organization's own choices.
-- It is not CLAIM-746's four judgments about an authority, which evaluate
+- It is not [CLAIM-746](../claims.d/CLAIM-746.md)'s four judgments about an authority, which evaluate
   an authority already identified rather than say what authority is.
