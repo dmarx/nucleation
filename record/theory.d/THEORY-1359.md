@@ -46,6 +46,7 @@ summary: >-
   failing at the group level. The wording is the reader's; adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpl4xlj THEORY-tmpd7n35 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-1359: Interventions also seek causal overhypotheses
 
@@ -84,3 +85,18 @@ arXiv:2206.09777, [LIT-2014](../literature.d/LIT-2014.md); read in [NOTE-1546](.
   and for arbitrarily complex problems".
 - Anything beyond monotone generative causes, one conjunctive target form
   in Experiment 2, and MTurk samples.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- **The exchange's extension.** It proposes extending this model from
+  learning a prior over an established class of hypotheses to developing
+  "the organization through which hypotheses become formulable". For a
+  Bayesian learner the overhypothesis space is part of the fixed hypothesis
+  space, so by [CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md) its posterior is its whole developmental
+  state. The extension needs a learner whose space itself changes.
+- **Bachman et al. ([THEORY-tmpd7n35](THEORY-tmpd7n35.md)).** A contrast: they transfer a learned
+  policy with no explicit model of what an acquisition teaches, where Jiang
+  and Lucas transfer an explicit overhypothesis and select by information.
+- **The exchange's characterization of the reading is accurate.** "The
+  no-transfer model performed better on average" and the full model "best
+  for the largest individual subgroup".

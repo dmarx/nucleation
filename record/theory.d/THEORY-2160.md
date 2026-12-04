@@ -87,3 +87,10 @@ Type-A and Type-B Bayesian transitions, the second an equal-loss
 transition with a falling LLC, which is a name for the decreases this
 reading reports ([QUESTION-518](../questions.d/QUESTION-518.md)). Neither supports nor contradicts the
 reading's sentence.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+A cites this account as the methodological precedent for tying
+behavioural to mechanistic development. The question is whether a stage
+transition marks the emergence of representations of the usefulness of
+representations ([LEAD-tmpob0fy](../leads.d/LEAD-tmpob0fy.md)).

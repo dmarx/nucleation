@@ -59,6 +59,7 @@ summary: >-
   [CLAIM-1089](CLAIM-1089.md); the assistant leans to this one. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpzry4t — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1043 CLAIM-1089 CLAIM-754 CLAIM-1011 THEORY-2077 THEORY-2305 — Proposed; the claims filed by the lead run of 2026-11-23, the claim the verdict bears on, and the readings it is set against -->
 
 # CLAIM-1013: Current function does not fix learnability
@@ -105,3 +106,12 @@ That present function never fixes later learning for any learner. A
 learner whose acquisition procedure is invariant to its reparameterizations
 (natural-gradient methods aim at this) would not show the effect, and
 [CLAIM-1089](CLAIM-1089.md) presses that point.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+A's turn on self-play gives the game-playing case. Two systems of equal
+playing strength can have different developmental organization, one with
+abstractions that make new strategic capabilities cheap to acquire, one
+with specialized policies that are harder to adapt. So Elo cannot serve
+as a measure of intelligence ([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)). This claim also separates
+learning from learning to learn in [CLAIM-tmpzry4t](CLAIM-tmpzry4t.md).
