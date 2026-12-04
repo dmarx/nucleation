@@ -20,7 +20,7 @@ summary: >-
   developmental intelligence during pretraining of the exchange on
   developmental prediction the owner pasted on 2026-12-04, with the
   shortcut-against-abstraction task of §7. A calls it a direct test of
-  CLAIM-1575 and CLAIM-756. It is close to LEAD-302 and to the synthetic
+  [CLAIM-1575](../claims.d/CLAIM-1575.md) and [CLAIM-756](../claims.d/CLAIM-756.md). It is close to [LEAD-302](LEAD-302.md) and to the synthetic
   environment lead filed in the pull request filing the earlier turns on
   developmental active learning. The wording is A's; adopting it is the
   owner's call.

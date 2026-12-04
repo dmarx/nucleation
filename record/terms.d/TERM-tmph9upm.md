@@ -20,7 +20,7 @@ summary: >-
   pretraining of the exchange on developmental prediction the owner pasted
   on 2026-12-04, named so as not to presume that selecting informative
   observations shows "an enduring motivational disposition of curiosity".
-  It extends LEAD-004's comparison of probe-selection rules and its
+  It extends [LEAD-004](../leads.d/LEAD-004.md)'s comparison of probe-selection rules and its
   forced-probe control to frozen checkpoints. The wording is A's; adopting
   it is the owner's call.
 ---
@@ -35,4 +35,4 @@ summary: >-
   would otherwise stay invisible.
 - Ordinary pretraining supplies a largely exogenous sequence of
   experiences. Frozen checkpoints are periodically given the choice
-  instead (LEAD-tmp5cr8u).
+  instead ([LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md)).

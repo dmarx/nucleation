@@ -212,10 +212,10 @@ acquisition budgets against it.
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 
 A's turn on pretraining extends this study from what checkpoints cost to
-teach to what they predict about being taught (LEAD-tmp5cr8u). It
+teach to what they predict about being taught ([LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md)). It
 keeps three models, 160M, 410M and 1.4B, and 24 checkpoints each, with
 in-context learning first and bounded fine-tuning second. It adds
 elicited and likelihood-based predictions, records each before
 branching, and realizes every candidate acquisition. It would separate
-learning, learning to learn and intelligence (CLAIM-tmpzry4t), and A
-expects them to move apart (CLAIM-tmpws8dv).
+learning, learning to learn and intelligence ([CLAIM-tmpzry4t](../claims.d/CLAIM-tmpzry4t.md)), and A
+expects them to move apart ([CLAIM-tmpws8dv](../claims.d/CLAIM-tmpws8dv.md)).

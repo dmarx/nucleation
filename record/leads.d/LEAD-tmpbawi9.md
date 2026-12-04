@@ -53,14 +53,14 @@ structure, to separate preconditioning from generic extra training.
 ## Measures beyond Elo
 
 Two systems of equal strength can differ in developmental organization
-(CLAIM-758, CLAIM-1013). The measures are:
+([CLAIM-758](../claims.d/CLAIM-758.md), [CLAIM-1013](../claims.d/CLAIM-1013.md)). The measures are:
 
 - fixed-position performance;
 - concept acquisition cost;
 - cross-concept transfer, giving a capability-to-capability transfer
-  matrix (TERM-tmpfw7re);
+  matrix ([TERM-tmpfw7re](../terms.d/TERM-tmpfw7re.md));
 - movement of the state distribution;
-- conceptual diversity (the methods of THEORY-tmprreo5 and THEORY-tmpe9l1c);
+- conceptual diversity (the methods of [THEORY-tmprreo5](../theory.d/THEORY-tmprreo5.md) and [THEORY-tmpe9l1c](../theory.d/THEORY-tmpe9l1c.md));
 - curriculum prediction error and acquisition regret;
 - adaptation to rule variants.
 
@@ -73,7 +73,7 @@ blind spots.
 The environments come in order:
 
 1. small, exactly solvable games;
-2. small-board Hex, where THEORY-342's compute scaling is known;
+2. small-board Hex, where [THEORY-342](../theory.d/THEORY-342.md)'s compute scaling is known;
 3. mini-chess or chess;
 4. procedurally varied games;
 5. open-ended multi-agent environments.

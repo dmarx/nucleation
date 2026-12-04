@@ -61,8 +61,8 @@ face different questions.
 
 | Level | Curriculum mechanism | Example |
 |---|---|---|
-| Endogenous | Acquired capabilities change future experience | AlphaZero (THEORY-tmp854r5), hide-and-seek (THEORY-tmpb5e3e) |
-| Adaptive | Selection responds to present competence | Prioritized level replay (THEORY-tmpcihpv) |
+| Endogenous | Acquired capabilities change future experience | AlphaZero ([THEORY-tmp854r5](../theory.d/THEORY-tmp854r5.md)), hide-and-seek ([THEORY-tmpb5e3e](../theory.d/THEORY-tmpb5e3e.md)) |
+| Adaptive | Selection responds to present competence | Prioritized level replay ([THEORY-tmpcihpv](../theory.d/THEORY-tmpcihpv.md)) |
 | Developmentally informed | Selection anticipates consequences for later acquisitions | None known |
 | Reflexively governed | The learner investigates and revises how its curriculum is generated | None known |
 
@@ -73,5 +73,5 @@ self-play visits under the declared search budget. It can be observed
 without eliciting questions, which is what makes the setting clean. But
 A's novice and expert differ in which distinctions matter in a position,
 not only in which positions they reach. A change in visited positions is
-the observable part of the movement CLAIM-1580 means. Whether it is all
+the observable part of the movement [CLAIM-1580](CLAIM-1580.md) means. Whether it is all
 of it is open.

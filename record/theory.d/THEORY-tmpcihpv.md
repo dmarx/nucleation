@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is an adaptive curriculum in CLAIM-tmpfa1gr's ladder. It selects by the agent's present learning signal on each level, and it has no model of what training on a level makes learnable later. Like teacher–student curriculum learning and ALP-GMM, it is the valuation CLAIM-756 argues against.
+It is an adaptive curriculum in [CLAIM-tmpfa1gr](../claims.d/CLAIM-tmpfa1gr.md)'s ladder. It selects by the agent's present learning signal on each level, and it has no model of what training on a level makes learnable later. Like teacher–student curriculum learning and ALP-GMM, it is the valuation [CLAIM-756](../claims.d/CLAIM-756.md) argues against.
 
 ## What it does not show
 

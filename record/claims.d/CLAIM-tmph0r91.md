@@ -33,7 +33,7 @@ summary: >-
   A's, from the closing section of the turn on measuring developmental
   intelligence during pretraining of the exchange on developmental
   prediction the owner pasted on 2026-12-04: "a specific hypothesis about
-  the emergence of meaningful intelligence". It dates CLAIM-1580's
+  the emergence of meaningful intelligence". It dates [CLAIM-1580](CLAIM-1580.md)'s
   property within development and names a further, reflexive stage. The
   wording is A's; adopting it is the owner's call.
 ---
@@ -54,8 +54,8 @@ summary: >-
   in-context acquisitions scored against what is written about human
   learners. The distinction between structural and content-level foresight
   in the pull request filing the earlier turns on developmental active learning bears on it.
-- The reflexive stage is CLAIM-1580 applied to its own model. Where that
-  model is the developmental head of LEAD-tmp9042n, it is open whether the
-  head belongs to the learner (CLAIM-tmpc0y7j).
+- The reflexive stage is [CLAIM-1580](CLAIM-1580.md) applied to its own model. Where that
+  model is the developmental head of [LEAD-tmp9042n](../leads.d/LEAD-tmp9042n.md), it is open whether the
+  head belongs to the learner ([CLAIM-tmpc0y7j](CLAIM-tmpc0y7j.md)).
 
-The studies are LEAD-tmp5cr8u, LEAD-tmpqd8dd and LEAD-tmpob0fy.
+The studies are [LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md), [LEAD-tmpqd8dd](../leads.d/LEAD-tmpqd8dd.md) and [LEAD-tmpob0fy](../leads.d/LEAD-tmpob0fy.md).

@@ -34,7 +34,7 @@ summary: >-
 The head is g_φ(z_t, e, B, h) = (ΔR̂, μ̂_(t+h)). Here z_t describes the
 learner's current organization, e is a candidate training experience, B an
 acquisition budget and h a horizon. Its targets come from the checkpoint
-branches of LEAD-tmpbawi9.
+branches of [LEAD-tmpbawi9](LEAD-tmpbawi9.md).
 
 1. **Spontaneous.** Do representations useful for predicting
    developmental consequences emerge in ordinary self-play?
@@ -42,11 +42,11 @@ branches of LEAD-tmpbawi9.
    over curriculum selection.
 
 A readout that predicts training outcomes does not show that the player
-has or uses the prediction (CLAIM-tmpc0y7j).
+has or uses the prediction ([CLAIM-tmpc0y7j](../claims.d/CLAIM-tmpc0y7j.md)).
 
 ## Compute
 
-A extends THEORY-342's exchange between training and search compute to
+A extends [THEORY-342](../theory.d/THEORY-342.md)'s exchange between training and search compute to
 three uses:
 
 - search for a winning move, which is immediate realization;

@@ -113,5 +113,5 @@ A's turn on self-play gives the game-playing case. Two systems of equal
 playing strength can have different developmental organization, one with
 abstractions that make new strategic capabilities cheap to acquire, one
 with specialized policies that are harder to adapt. So Elo cannot serve
-as a measure of intelligence (LEAD-tmpbawi9). This claim also separates
-learning from learning to learn in CLAIM-tmpzry4t.
+as a measure of intelligence ([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)). This claim also separates
+learning from learning to learn in [CLAIM-tmpzry4t](CLAIM-tmpzry4t.md).

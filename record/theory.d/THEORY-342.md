@@ -142,6 +142,6 @@ samples."
 A's turn on self-play reads the exchange rate as one between spending
 work on realization and spending it on the conditions of realization. It
 adds a third use of compute: learning which searches produce valuable
-training experience (LEAD-tmp9042n). Small-board Hex, where this account
+training experience ([LEAD-tmp9042n](../leads.d/LEAD-tmp9042n.md)). Small-board Hex, where this account
 measured the trade, is A's first substantial environment for
-counterfactual self-play (LEAD-tmpbawi9).
+counterfactual self-play ([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)).

@@ -43,7 +43,7 @@ reversal.
 
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 
-A's "capability before need" benchmark (LEAD-tmp7d75i) is close
+A's "capability before need" benchmark ([LEAD-tmp7d75i](LEAD-tmp7d75i.md)) is close
 to this lead. Its abstraction gives little present benefit and opens a
 new family of problems later. Its decoy abstractions mean that preferring
 abstraction as such earns no credit.

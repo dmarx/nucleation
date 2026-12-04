@@ -32,8 +32,8 @@ summary: >-
   intelligence during pretraining of the exchange on developmental
   prediction the owner pasted on 2026-12-04, which makes it "the
   organizing principle of the experimental program". It separates the
-  learnability CLAIM-1013 holds apart from present function from the
-  foresight CLAIM-1580 calls intelligence. The wording is A's; adopting it
+  learnability [CLAIM-1013](CLAIM-1013.md) holds apart from present function from the
+  foresight [CLAIM-1580](CLAIM-1580.md) calls intelligence. The wording is A's; adopting it
   is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1013 CLAIM-758 CLAIM-tmpws8dv — Proposed, Rejected or new; entries this filing cites as open -->
@@ -56,12 +56,12 @@ will-organization.
 
 ## Notes
 
-- The first two coming apart is CLAIM-1013's point: one function, two
+- The first two coming apart is [CLAIM-1013](CLAIM-1013.md)'s point: one function, two
   developmental frontiers. Overconsolidation is the case where the first
-  rises as the second falls (CLAIM-758, CLAIM-tmpws8dv).
+  rises as the second falls ([CLAIM-758](CLAIM-758.md), [CLAIM-tmpws8dv](CLAIM-tmpws8dv.md)).
 - The assistant's note: the third presupposes the second only for its
   object. A model can predict that it would be costly to teach, and be
   right, so intelligence in this sense is not bounded by how efficient a
   learner is.
 
-The measures are in LEAD-tmp5cr8u and LEAD-tmpqd8dd.
+The measures are in [LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md) and [LEAD-tmpqd8dd](../leads.d/LEAD-tmpqd8dd.md).

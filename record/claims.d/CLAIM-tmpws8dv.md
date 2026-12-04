@@ -32,7 +32,7 @@ rests_on:
 summary: >-
   A's, from §11 of the turn on measuring developmental intelligence during
   pretraining of the exchange on developmental prediction the owner pasted
-  on 2026-12-04, extending the overconsolidation of CLAIM-758 from
+  on 2026-12-04, extending the overconsolidation of [CLAIM-758](CLAIM-758.md) from
   capability to the model of capability's development. An increasingly
   powerful model, A says, "might be becoming increasingly specialized in
   the developmental trajectories its training distribution induces", which
@@ -54,8 +54,8 @@ summary: >-
 | Self-confirming inquiry | The learner increasingly selects experiences that confirm its existing representations |
 | Entrenched preconditioning | Once useful intermediate organization becomes hard to abandon |
 
-The first is CLAIM-758's own case; the rest are A's extension. The
-monitoring A proposes is in LEAD-tmp5cr8u, with a dashboard of separate
+The first is [CLAIM-758](CLAIM-758.md)'s own case; the rest are A's extension. The
+monitoring A proposes is in [LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md), with a dashboard of separate
 measures and no single score. A notes the dashboard's use to choose
-training policies makes it adaptive, so the reusable holdout (THEORY-318)
+training policies makes it adaptive, so the reusable holdout ([THEORY-318](../theory.d/THEORY-318.md))
 is needed to keep its results credible.

@@ -50,7 +50,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-Each phase changes the distribution of situations the other side meets, which is the movement CLAIM-tmpfa1gr says self-play makes observable. Neither side selects its experiences for their developmental consequences, so it is an endogenous curriculum, not a developmentally informed one.
+Each phase changes the distribution of situations the other side meets, which is the movement [CLAIM-tmpfa1gr](../claims.d/CLAIM-tmpfa1gr.md) says self-play makes observable. Neither side selects its experiences for their developmental consequences, so it is an endogenous curriculum, not a developmentally informed one.
 
 ## What it does not show
 

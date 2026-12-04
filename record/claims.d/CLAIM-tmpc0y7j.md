@@ -34,7 +34,7 @@ summary: >-
   developmental prediction the owner pasted on 2026-12-04. A raises it as
   a trap for the program: researchers can become good at predicting a
   model's development without the model having developmental intelligence.
-  The implicit-curriculum preprint (LIT-tmpdqk2i, unread) is A's example
+  The implicit-curriculum preprint ([LIT-tmpdqk2i](../literature.d/LIT-tmpdqk2i.md), unread) is A's example
   of the researcher's locus. The wording is A's; adopting it is the
   owner's call.
 ---
@@ -57,11 +57,11 @@ A says it must be declared.
 ## Notes
 
 - The expected readings of McGrath et al. and Schut et al.
-  (THEORY-tmprreo5, THEORY-tmpe9l1c) are the researcher's locus. The concepts
+  ([THEORY-tmprreo5](../theory.d/THEORY-tmprreo5.md), [THEORY-tmpe9l1c](../theory.d/THEORY-tmpe9l1c.md)) are the researcher's locus. The concepts
   are found and the teachable ones chosen by people, not by the learner.
 - A's strongest evidence for the network's locus is developmental
   prediction that generalizes to new acquisition environments and causally
-  informs its own choice of experiences (LEAD-tmpob0fy).
+  informs its own choice of experiences ([LEAD-tmpob0fy](../leads.d/LEAD-tmpob0fy.md)).
 - The assistant's note: a probe trained on a frozen network's activations
   is a fourth locus, between researcher and network. It shows the
   information is present, not that the network uses it.

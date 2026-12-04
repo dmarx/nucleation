@@ -289,7 +289,6 @@ scientists.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-<!-- inactive-ok-block: ADR-144 TERM-164 — Proposed; the work and the term -->
 Extension. A48 §11 of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md)) carries this
 claim to industrial ecosystems and draws productive specialization against
 destructive lock-in ([TERM-164](../terms.d/TERM-164.md)), with the justification standard left
@@ -364,6 +363,6 @@ session); the quotations are A's. The claim is unchanged.
 A extends overconsolidation from capability to the model of
 capability's development. Training on a present objective can narrow a
 learner's developmental predictions to familiar families, or cut them off
-from use (CLAIM-tmpws8dv). In self-play, equal Elo can hide different
+from use ([CLAIM-tmpws8dv](CLAIM-tmpws8dv.md)). In self-play, equal Elo can hide different
 developmental organization, so A's measures go beyond strength
-(LEAD-tmpbawi9).
+([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)).

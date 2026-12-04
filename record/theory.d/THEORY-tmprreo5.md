@@ -46,7 +46,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is a method for the concept-acquisition measures of LEAD-tmpbawi9: what a self-play learner has acquired, and when. Like the implicit-curriculum work, it is a researcher's model of the learner's development, which CLAIM-tmpc0y7j holds apart from the learner's own.
+It is a method for the concept-acquisition measures of [LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md): what a self-play learner has acquired, and when. Like the implicit-curriculum work, it is a researcher's model of the learner's development, which [CLAIM-tmpc0y7j](../claims.d/CLAIM-tmpc0y7j.md) holds apart from the learner's own.
 
 ## What it does not show
 

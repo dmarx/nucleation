@@ -43,4 +43,4 @@ summary: >-
   - Measured on questions the experimenter supplies, it gives readiness
     gain on a fixed set, not coverage under the distribution the
     intervention brings about. A grants this in §4 and supplies the second
-    in LEAD-tmpby19j.
+    in [LEAD-tmpby19j](../leads.d/LEAD-tmpby19j.md).

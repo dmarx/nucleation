@@ -104,14 +104,14 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
 Two turns of the exchange on developmental prediction propose ways to
 measure this claim.
 - **Prediction against measured effects.** Measured effects of
-  acquisitions (TERM-tmpfw7re) are compared with the learner's
-  predictions of them (TERM-tmp4d909, LEAD-tmp5cr8u).
+  acquisitions ([TERM-tmpfw7re](../terms.d/TERM-tmpfw7re.md)) are compared with the learner's
+  predictions of them ([TERM-tmp4d909](../terms.d/TERM-tmp4d909.md), [LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md)).
 - **Question distributions.** The distributions reached with and without
-  an acquisition are compared with the predicted one (LEAD-tmpby19j).
+  an acquisition are compared with the predicted one ([LEAD-tmpby19j](../leads.d/LEAD-tmpby19j.md)).
   A calls this the most direct operationalization.
 - **Self-play.** The learner's acquisitions there generate its next
-  problem distribution (CLAIM-tmpfa1gr, LEAD-tmpbawi9).
+  problem distribution ([CLAIM-tmpfa1gr](CLAIM-tmpfa1gr.md), [LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)).
 
-They date the property within development (CLAIM-tmph0r91) and ask whose
+They date the property within development ([CLAIM-tmph0r91](CLAIM-tmph0r91.md)) and ask whose
 it is: the researcher's, the network's or the training organization's
-(CLAIM-tmpc0y7j).
+([CLAIM-tmpc0y7j](CLAIM-tmpc0y7j.md)).

@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-Its teachability filter measures an acquisition's effect on a learner by experiment: an agent's readiness on a concept after training on its prototypes. That is an entry of the developmental response surface (TERM-tmpfw7re), and a precedent for its transfer measures in LEAD-tmpbawi9. The decision about which concept to teach is the researchers', not the learner's (CLAIM-tmpc0y7j).
+Its teachability filter measures an acquisition's effect on a learner by experiment: an agent's readiness on a concept after training on its prototypes. That is an entry of the developmental response surface ([TERM-tmpfw7re](../terms.d/TERM-tmpfw7re.md)), and a precedent for its transfer measures in [LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md). The decision about which concept to teach is the researchers', not the learner's ([CLAIM-tmpc0y7j](../claims.d/CLAIM-tmpc0y7j.md)).
 
 ## What it does not show
 

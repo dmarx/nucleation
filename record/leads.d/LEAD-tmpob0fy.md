@@ -20,7 +20,7 @@ summary: >-
   pretraining of the exchange on developmental prediction the owner pasted
   on 2026-12-04: a developmental transition marked by representations of
   "the usefulness of representations". Hoogland et al.'s stagewise
-  development (THEORY-2160) is A's methodological precedent. The wording
+  development ([THEORY-2160](../theory.d/THEORY-2160.md)) is A's methodological precedent. The wording
   is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-tmpws8dv THEORY-2160 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -31,7 +31,7 @@ summary: >-
 
 | Instrument | What it would investigate |
 |---|---|
-| Local learning coefficient (THEORY-2160) | Structural transitions in acquired organization |
+| Local learning coefficient ([THEORY-2160](../theory.d/THEORY-2160.md)) | Structural transitions in acquired organization |
 | Hessian and Fisher spectra | Differentiation of learning geometry |
 | Cross-task gradient interactions | Shared or interfering update directions |
 | Consumer-specific Jacobians | Whether downstream processes can reach developmental representations |
@@ -45,5 +45,5 @@ preserving the ability to solve the current problem. A rates this well
 above decoding future performance from activations. A representation of
 developmental utility need not have effective causal access to the
 mechanisms that allocate effort, as A says of Frankfurtian endorsement.
-So decoding and efficacy are measured apart (CLAIM-tmpws8dv, foresight
+So decoding and efficacy are measured apart ([CLAIM-tmpws8dv](../claims.d/CLAIM-tmpws8dv.md), foresight
 without efficacy).

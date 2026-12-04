@@ -93,4 +93,4 @@ reading's sentence.
 A cites this account as the methodological precedent for tying
 behavioural to mechanistic development. The question is whether a stage
 transition marks the emergence of representations of the usefulness of
-representations (LEAD-tmpob0fy).
+representations ([LEAD-tmpob0fy](../leads.d/LEAD-tmpob0fy.md)).

@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the ordinary metacognition the turn on pretraining sets TERM-tmp4d909 against: a model's prediction of its present competence on a question, not of what an acquisition would change. Its calibration depending on format is the confound the turn names for early checkpoints, between having a prediction and being able to state it (LEAD-tmp5cr8u).
+It is the ordinary metacognition the turn on pretraining sets [TERM-tmp4d909](../terms.d/TERM-tmp4d909.md) against: a model's prediction of its present competence on a question, not of what an acquisition would change. Its calibration depending on format is the confound the turn names for early checkpoints, between having a prediction and being able to state it ([LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md)).
 
 ## What it does not show
 

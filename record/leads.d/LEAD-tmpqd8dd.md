@@ -39,11 +39,11 @@ checkpoints, under these conditions:
 | Supplied intermediate representation | Ability to exploit preconditioning |
 | Self-generated intermediate representation | Ability to construct preconditioning |
 | Choice among candidate representations | Ability to select preconditioning |
-| Prediction of later benefits | Developmental foresight (TERM-tmp4d909) |
+| Prediction of later benefits | Developmental foresight ([TERM-tmp4d909](../terms.d/TERM-tmp4d909.md)) |
 
 A expects a long interval in which supplied representations help a great
 deal but the model cannot yet construct or select them. Its end would be a
-milestone (CLAIM-tmph0r91).
+milestone ([CLAIM-tmph0r91](../claims.d/CLAIM-tmph0r91.md)).
 
 A further measure is whether the self-generated organization improves
 learning on a later task, not only performance on the present one. The

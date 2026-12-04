@@ -22,7 +22,7 @@ summary: >-
   intelligence during pretraining of the exchange on developmental
   prediction the owner pasted on 2026-12-04, with the curves of §1 and the
   monitoring of §12. It extends the acquisition-budget study of Pythia
-  checkpoints (CASE-294) from what checkpoints cost to teach to what they
+  checkpoints ([CASE-294](../cases.d/CASE-294.md)) from what checkpoints cost to teach to what they
   predict about being taught. Its general form is the checkpoint clone
   study filed in the pull request filing the earlier turns on
   developmental active learning. The wording is A's; adopting it is the
@@ -36,28 +36,28 @@ summary: >-
 
 | Element | A's choice |
 |---|---|
-| Model sizes | Pythia 160M, 410M and 1.4B (LIT-2841) |
+| Model sizes | Pythia 160M, 410M and 1.4B ([LIT-2841](../literature.d/LIT-2841.md)) |
 | Checkpoints | 24 per model, at first spaced logarithmically |
 | Task environment | Procedurally generated symbolic and compositional tasks |
 | Acquisition procedures | In-context learning first; bounded fine-tuning in a second arm |
 | Candidate acquisitions | Examples, rules, abstractions and intermediate representations |
 | Prediction format | Likelihood-based comparisons and elicited utility estimates |
-| Primary measures | Developmental prediction error (TERM-tmp4d909) and acquisition regret |
+| Primary measures | Developmental prediction error ([TERM-tmp4d909](../terms.d/TERM-tmp4d909.md)) and acquisition regret |
 | Main control | Matched present competence and equal acquisition budgets |
 
 Each context is branched after its prediction is recorded, and every
 candidate acquisition is realized independently, not only the one chosen.
 Checkpoints stay frozen, so that prediction is not confounded with a newly
-trained head. A probe is a secondary analysis only (CLAIM-tmpc0y7j).
+trained head. A probe is a secondary analysis only ([CLAIM-tmpc0y7j](../claims.d/CLAIM-tmpc0y7j.md)).
 
 ## Questions
 
 1. When does meaningful in-context learning emerge?
 2. When does cross-capability developmental transfer emerge
-   (TERM-tmpfw7re)?
+   ([TERM-tmpfw7re](../terms.d/TERM-tmpfw7re.md))?
 3. When does the model become able to predict that transfer?
 4. When does it use those predictions to choose better formative
-   experiences (TERM-tmph9upm)?
+   experiences ([TERM-tmph9upm](../terms.d/TERM-tmph9upm.md))?
 5. Do these achievements persist under unfamiliar task structures?
 
 ## Monitoring

@@ -20,7 +20,7 @@ summary: >-
   A's, from §3 of the turn on measuring developmental intelligence during
   pretraining of the exchange on developmental prediction the owner pasted
   on 2026-12-04, set against Kadavath et al.'s ordinary metacognition
-  (THEORY-tmpu1pn1, an expected reading). A counts its reliable emergence
+  ([THEORY-tmpu1pn1](../theory.d/THEORY-tmpu1pn1.md), an expected reading). A counts its reliable emergence
   as "a particularly important milestone". The wording is A's; adopting it
   is the owner's call.
 ---
@@ -40,9 +40,9 @@ summary: >-
 ## Measuring it
 
 A's measure is the error between predicted and measured effects on the
-response surface (TERM-tmpfw7re), E_dev(t) = E[(D̂_t − D_t)²], with rank
+response surface ([TERM-tmpfw7re](TERM-tmpfw7re.md)), E_dev(t) = E[(D̂_t − D_t)²], with rank
 correlation, calibration and acquisition regret beside it. Early
 checkpoints follow instructions poorly. Predictions must therefore also be
 elicited by likelihood-based choices and completion formats, or the
 emergence of developmental intelligence will be confused with the
-emergence of the ability to say it (LEAD-tmp5cr8u).
+emergence of the ability to say it ([LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md)).

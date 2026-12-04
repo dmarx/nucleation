@@ -204,7 +204,6 @@ status change.
 
 ## Note of 2026-11-26: Veeriah et al. (2019), read
 
-<!-- inactive-ok-block: THEORY-2318 — new; the reading this note reports -->
 
 Corroborated, in a narrow form. [LIT-3295](../literature.d/LIT-3295.md) ([NOTE-2427](../notes.d/NOTE-2427.md)) values a
 learning step, the choice of auxiliary questions, only by its effect on
@@ -219,8 +218,8 @@ direct return is shown inside the best policy. [THEORY-2318](../theory.d/THEORY-
 
 Two leads would test this claim directly. In the first, an abstraction
 with little present value opens a new problem family, with decoys
-(LEAD-tmp7d75i). The second is counterfactual self-play, whose
+([LEAD-tmp7d75i](../leads.d/LEAD-tmp7d75i.md)). The second is counterfactual self-play, whose
 branch F selects positions for predicted long-term developmental utility
-against branch E's immediate progress (LEAD-tmpbawi9). Prioritized level
-replay (THEORY-tmpcihpv) is the valuation by present progress this claim
+against branch E's immediate progress ([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)). Prioritized level
+replay ([THEORY-tmpcihpv](../theory.d/THEORY-tmpcihpv.md)) is the valuation by present progress this claim
 argues against.

@@ -52,6 +52,6 @@ counts as the same present competence.
 A's turn on pretraining extends this lead to frozen checkpoints, which
 are periodically given the choice of experiments, observations or
 demonstrations. It names the measure inquiry-policy competence
-(TERM-tmph9upm). The measure is whether the choice improves the conditions
+([TERM-tmph9upm](../terms.d/TERM-tmph9upm.md)). The measure is whether the choice improves the conditions
 of later inquiry, not how much uncertainty it reduces. The forced-probe
 control appears as supplying the evidence the learner failed to seek.

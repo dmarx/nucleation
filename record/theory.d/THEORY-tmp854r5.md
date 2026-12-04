@@ -50,7 +50,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the type of the endogenous curriculum in CLAIM-tmpfa1gr: the network that is learning plays the games it learns from, so what it has acquired fixes the positions it next meets. It is the setting of LEAD-tmpbawi9 and LEAD-tmp9042n. Search improving on the raw policy is the trade between search and training compute in THEORY-342.
+It is the type of the endogenous curriculum in [CLAIM-tmpfa1gr](../claims.d/CLAIM-tmpfa1gr.md): the network that is learning plays the games it learns from, so what it has acquired fixes the positions it next meets. It is the setting of [LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md) and [LEAD-tmp9042n](../leads.d/LEAD-tmp9042n.md). Search improving on the raw policy is the trade between search and training compute in [THEORY-342](THEORY-342.md).
 
 ## What it does not show
 

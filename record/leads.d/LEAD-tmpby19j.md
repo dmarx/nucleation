@@ -18,8 +18,8 @@ summary: >-
   A's, from §4 of the turn on measuring developmental intelligence during
   pretraining of the exchange on developmental prediction the owner pasted
   on 2026-12-04, which A calls "probably the most direct
-  operationalization of CLAIM-1580", because the questions are not all
-  supplied in advance. Following CLAIM-1579, it scores the prediction in
+  operationalization of [CLAIM-1580](../claims.d/CLAIM-1580.md)", because the questions are not all
+  supplied in advance. Following [CLAIM-1579](../claims.d/CLAIM-1579.md), it scores the prediction in
   utility as well as in distribution. The wording is A's; adopting it is
   the owner's call.
 ---
@@ -40,8 +40,8 @@ distance d. Each distribution is relative to a declared inquiry
 procedure, environment, resource budget and horizon. Questions are
 counted by independently defined families or semantic equivalence
 classes, so that a rewording is not a discovery. Errors in the predicted
-distribution and in predicted utility can come apart (CLAIM-1579), so
+distribution and in predicted utility can come apart ([CLAIM-1579](../claims.d/CLAIM-1579.md)), so
 both are measured.
 
-The assistant's note: this is the measure TERM-tmpfw7re lacks, the
+The assistant's note: this is the measure [TERM-tmpfw7re](../terms.d/TERM-tmpfw7re.md) lacks, the
 coverage under the distribution the acquisition brings about.
