@@ -1,15 +1,12 @@
 ---
 status: Rejected
-title: 'Shmueli''s bias–variance argument, as evidence, does not show that predicting under an acquisition needs more than observed trajectories'
+title: 'Shmueli''s bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories'
 statement: >-
-  The exchange cites Shmueli (2010) for "why observational predictive
-  accuracy does not establish causal understanding", in support of the
-  reading that predicting under an acquisition is interventional; the
-  paper shows that a misspecified model can predict observations better
-  than the true one, for reasons of bias and variance, and never treats
-  prediction under intervention, so it supports only the narrower point
-  that observational accuracy does not certify a model as true, and not
-  that the conditional tier needs interventional knowledge
+  Shmueli (2010) shows that observational predictive accuracy does not
+  establish causal understanding, so predicting the effect of an
+  acquisition needs more than the regularities in observed trajectories:
+  the exchange cites the paper for this, in support of the reading that
+  predicting under an acquisition is interventional
 version: 1
 form: evidence
 grounds:
@@ -34,7 +31,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmpfrow0 CLAIM-tmpix6ba THEORY-tmp1myfo — Proposed, Rejected or new; entries this filing cites as open -->
 
-# ARG-tmps117h: Shmueli's bias–variance argument, as evidence, does not show that predicting under an acquisition needs more than observed trajectories
+# ARG-tmps117h: Shmueli's bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories
 
 ## The inference
 

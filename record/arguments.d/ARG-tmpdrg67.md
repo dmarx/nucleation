@@ -1,17 +1,13 @@
 ---
 status: Rejected
-title: 'Richens and Everitt''s theorem, by analogy, does not show that predicting formative interventions requires a causal model of development'
+title: 'Richens and Everitt''s theorem, by analogy, shows that predicting formative interventions requires a causal model of development'
 statement: >-
-  The synthesis offers predictive competence across formative
-  interventions as "a developmental counterpart to the Richens results",
-  so that, as robustness to every local intervention fixes a causal model
-  from an agent's policy, accurate prediction of acquisitions would fix a
-  causal model of development; the analogy fails, since the theorem
-  covers only unmediated decisions and acquiring a capability is a
-  mediated one, it concerns decisions, whose sufficing is the surprise,
-  while predictions of interventional laws answer interventional queries
-  directly, and it needs a complete family of interventions that the
-  synthesis's tests are not declared to be
+  As robustness to every local intervention fixes a causal model from an
+  agent's policy (Richens and Everitt), so accurate prediction of the
+  consequences of formative interventions fixes a causal model of the
+  learner's development: the synthesis offers predictive competence
+  across formative interventions as "a developmental counterpart to the
+  Richens results"
 version: 1
 form: analogy
 grounds:
@@ -38,7 +34,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmplaotx THEORY-tmpzibgp — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
-# ARG-tmpdrg67: Richens and Everitt's theorem, by analogy, does not show that predicting formative interventions requires a causal model of development
+# ARG-tmpdrg67: Richens and Everitt's theorem, by analogy, shows that predicting formative interventions requires a causal model of development
 
 ## The inference
 
