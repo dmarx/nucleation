@@ -53,6 +53,7 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
+<!-- inactive-ok-file: CLAIM-tmp7pqyq CLAIM-tmpixu5f CLAIM-tmpqkoh1 CLAIM-tmpw4ijo CLAIM-tmpzw9jv — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
@@ -97,3 +98,18 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
   must be accurate only where the inquiry will go. The assistant's
   [CLAIM-1578](CLAIM-1578.md) takes this to make intelligence relative to a
   trajectory.
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+Four turns develop this claim.
+- **Response operators.** It is read as a model of developmental response
+  operators and their composition (CLAIM-tmpixu5f).
+- **Levels.** Its foresight is graded from specific acquisitions up to
+  formative arrangements (CLAIM-tmpqkoh1).
+- **Compiled guidance.** It is held apart from guidance compiled into
+  dispositions (CLAIM-tmpzw9jv).
+- **Reflexive.** It is applied to the organization's own mechanisms
+  (CLAIM-tmpw4ijo), with a test on the record's grammar
+  (LEAD-tmp7slza).
+- **In reasoning.** A thinking span's developmental utility differs from
+  its continuation advantage (CLAIM-tmp7pqyq).

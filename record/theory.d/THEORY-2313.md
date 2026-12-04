@@ -55,6 +55,7 @@ summary: >-
   without answering it. The wording is the reader's, revised by the filer;
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpe9nq3 THEORY-tmpdh9yv — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2313: Trained transformers bind tokens, then optimize in context
 
@@ -80,3 +81,11 @@ discovered a hybrid algorithm that descends over layers the mesa-objective"
 - **Anything about language models.** "Strictly speaking, these results are
   not sufficient to make claims on whether mesa-optimization is occurring
   within standard Transformers" (Appendix G).
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+The mesa-layer's recursive least squares is A's exact case of learning
+that changes later susceptibility to learning. Each example updates the
+matrix through which later examples update the learner (CLAIM-tmpe9nq3).
+Ahn et al. on trained linear transformers implementing preconditioned
+descent (THEORY-tmpdh9yv) is a further precedent.

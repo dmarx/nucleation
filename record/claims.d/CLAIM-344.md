@@ -93,6 +93,7 @@ complements:
 bears_on:
 - QUESTION-440
 ---
+<!-- inactive-ok-file: CLAIM-tmp61gld — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: THEORY-067 — Proposed; an open claim this one cites and the reading that corroborates it, cited as open -->
 <!-- inactive-ok-file: THEORY-1795 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
@@ -282,3 +283,11 @@ isn't resolve" as a test. [CLAIM-982](CLAIM-982.md) states the conjunction a run
 trained learner would need. The agents are constructed, so this neither
 supports nor defeats the claim; it bears on how its defeated_if is applied.
 No status changes.
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+A sets productive against entrenching momentum in autoregressive
+reasoning and holds that contextual persistence is not evidence of
+intention. Of the sources of apparent momentum in a context, only a
+deliberately maintained, revisable commitment is a plausible analogue of
+resolve (CLAIM-tmp61gld).

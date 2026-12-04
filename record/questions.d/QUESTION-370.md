@@ -35,6 +35,7 @@ summary: >-
   mixture, and the workspace's privilege is selective, where an LDA topic
   mediates every word.
 ---
+<!-- inactive-ok-file: CLAIM-tmpe9nq3 THEORY-tmpo073b — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-1226 THEORY-490 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
 # QUESTION-370: Do the concepts a language model's workspace makes reportable across an Assistant episode share an episode-level mixture, so that an LDA-style admixture over J-lens readouts predicts their co-occurrence better than one persona selected per conversation and better than independent draws per position; does intervening on the inferred mixture change which concepts reach report while leaving the consumers that bypass the workspace unchanged; and if two models matched on persona distribution and mixture differ under such interventions, whose will-organization is that difference: the simulated Assistant's, the network's or the deployed system's?
@@ -106,3 +107,13 @@ beats an episode-fixed persona, is now its own question ([QUESTION-443](QUESTION
 filed from [THEORY-1339](../theory.d/THEORY-1339.md)'s narrowing). The R² 0.10 in the Assistant Axis
 paper is the user-message embeddings' fit to the change in position, not
 evidence about the previous position ([NOTE-1505](../notes.d/NOTE-1505.md)).
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+A separates three questions about what a context teaches:
+- what task information is acquired;
+- which processes can access it;
+- how having it changes later learning (CLAIM-tmpe9nq3).
+
+Function vectors (THEORY-tmpo073b) are a handle on the first. A proposes
+extending this question to the third.

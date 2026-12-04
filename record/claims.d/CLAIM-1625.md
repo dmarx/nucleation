@@ -120,3 +120,14 @@ for Chapter 11's "requirements develop through cooperation" (F61).
 
 What would make the service's influence warranted. [CLAIM-1608](CLAIM-1608.md)'s gap
 ("Inappropriate" and "warrant" need a standard) is this claim's too.
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+A generalizes this claim's case to teachers, therapists and platforms. A
+party can model another's development without governing it, so the
+relation runs from independent self-formation, through
+autonomy-supporting education and answerable assistance, to developmental
+domination. A person can become more capable, and even more intelligent,
+while losing authority over the conditions of their development. The
+institutional-power claim filed in the pull request on the governance of
+becoming is the mapped entry.

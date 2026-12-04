@@ -27,6 +27,7 @@ summary: >-
   [CLAIM-1577](../claims.d/CLAIM-1577.md). An answer would say which holds, or under what condition
   each does.
 ---
+<!-- inactive-ok-file: CLAIM-tmpqkoh1 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
 
 # QUESTION-558: Is intelligence the capability to infer the momentum of an inquiry
@@ -83,3 +84,11 @@ The owner answered in reading A's direction, sharpened.
 
 The question stays Open. Reading B has not been ruled on, and the account
 has not been tested.
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+A offers levels of developmental foresight as a way past this question's
+tension. Foresight about formative arrangements and their governability
+can stay adequate where specific discoveries cannot be predicted, so an
+organization can cultivate openness to transformations it cannot yet
+evaluate (CLAIM-tmpqkoh1).
