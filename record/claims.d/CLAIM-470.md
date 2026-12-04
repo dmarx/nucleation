@@ -11,7 +11,7 @@ statement: >-
   specification that constrains later inquiry; so inquiry stands to its
   findings as a specification to its realizations, with one difference, that
   an inquiry can revise what an answer could be
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-10-29'
@@ -83,6 +83,14 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition or uses it as a step, in scope 01, section V.
     No other change.
+- version: 10
+  date: '2026-12-04'
+  note: >-
+    Joins the work organization-of-inquiry (ADR-tmph9027) at its filing,
+    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    organization-of-inquiry, §1, inquiry as specification). No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -108,6 +116,7 @@ works:
 - atlas
 - conditions-of-correction
 - governance-of-becoming
+- organization-of-inquiry
 complements:
 - CLAIM-476
 - CLAIM-469
