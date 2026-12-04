@@ -338,5 +338,5 @@ arrangements the individual can affordably establish or revise by its own
 authorized activity. Robust autonomy then poses a game: is there a policy
 π_s that keeps specified governance capacities against every external
 policy π_e in a declared admissible class? Reachability is kept apart from
-legitimacy. The separating construction is in the note on CLAIM-982 of
+legitimacy. The separating construction is in the note on [CLAIM-982](../claims.d/CLAIM-982.md) of
 this date.

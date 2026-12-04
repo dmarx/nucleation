@@ -60,5 +60,5 @@ beyond reconsideration.
 
 ## Where it meets the record
 
-CLAIM-1371 is the institutional case. The organizational-origins work is
+[CLAIM-1371](CLAIM-1371.md) is the institutional case. The organizational-origins work is
 where A would use it, which is the owner's call on membership. The wording is A's; adopting it is the owner's call.

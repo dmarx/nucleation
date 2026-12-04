@@ -47,13 +47,13 @@ from binding oneself to an arrangement that governs one's future
 susceptibility to that activity. Joining a research community does not
 just commit one to tasks; it exposes one to standards, distinctions,
 aspirations and authorities that change what one later finds significant.
-Applying CLAIM-720: authorizing a transformative relationship does not
+Applying [CLAIM-720](CLAIM-720.md): authorizing a transformative relationship does not
 authorize it to extinguish one's authority to reconsider it. Serious
 commitments need not be costlessly reversible, but the arrangements for
 contesting and revising them still matter.
 
 ## Where it meets the record
 
-CLAIM-720 limits normative powers rather than their exercise; this carries
-it from rights to formative relationships. CLAIM-tmp3e2nc is the
+[CLAIM-720](CLAIM-720.md) limits normative powers rather than their exercise; this carries
+it from rights to formative relationships. [CLAIM-tmp3e2nc](CLAIM-tmp3e2nc.md) is the
 delegation case. The wording is A's; adopting it is the owner's call.

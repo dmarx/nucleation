@@ -25,7 +25,7 @@ summary: >-
   A's, from the turn on intention and sovereignty of the exchange with A
   the owner pasted on 2026-12-04, without instruction, after the turns on
   susceptibility, in-context learning and thinking tokens. It generalizes
-  the political sense (THEORY-tmpiet8o) from territory to any domain, and
+  the political sense ([THEORY-tmpiet8o](../theory.d/THEORY-tmpiet8o.md)) from territory to any domain, and
   separates effective from rightful supremacy as power from authority. The
   wording is A's; adopting it is the owner's call.
 ---
@@ -59,6 +59,6 @@ unable to use it, and an actor can gain effective control without
 legitimate authority. Sovereignty is indexed: a person may have ultimate
 authority over their own body in some respects without having it over
 every consequence of their acts for others. The autonomy claim filed in the pull request filing the synthesis on the governance of becoming
-holds that autonomy does not need sovereignty; CLAIM-tmp1jvkh uses the
-term for a purpose's supremacy. TERM-124 (domination) and TERM-128
+holds that autonomy does not need sovereignty; [CLAIM-tmp1jvkh](../claims.d/CLAIM-tmp1jvkh.md) uses the
+term for a purpose's supremacy. [TERM-124](TERM-124.md) (domination) and [TERM-128](TERM-128.md)
 (normative governability) constrain the rightful sense. The wording is A's; adopting it is the owner's call.

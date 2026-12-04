@@ -406,7 +406,7 @@ A calls this the most important open question for intentional
 self-formation, which needs a theory of the provenance of self-formation.
 Two individuals can share present dispositions and endorsements yet differ
 in whether they keep effective authority over the mechanisms that produced
-them (CLAIM-tmp1mk38). Three arrangements, self-maintained, installed and
-externally upheld, can match in performance (the note on CLAIM-522 of this
+them ([CLAIM-tmp1mk38](../claims.d/CLAIM-tmp1mk38.md)). Three arrangements, self-maintained, installed and
+externally upheld, can match in performance (the note on [CLAIM-522](../claims.d/CLAIM-522.md) of this
 date). A frames the separating construction as alignment against
 governability.

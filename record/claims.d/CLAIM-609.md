@@ -125,4 +125,4 @@ prestress, an established relation in the network, not by bond stiffness.
 A's organizational analogue: a commitment or acquired regulatory
 structure can make an otherwise inconsequential intervention effective,
 which changing component strengths does not reproduce. The local
-formalization is CLAIM-tmpq4vl8.
+formalization is [CLAIM-tmpq4vl8](CLAIM-tmpq4vl8.md).

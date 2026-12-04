@@ -58,6 +58,6 @@ inadequately answerable authority over later development.
 
 ## Where it meets the record
 
-CLAIM-1192 holds that persistence does not mean hardness to redirect, the
-dynamical counterpart. TERM-167's reorganization viability is the formal
+[CLAIM-1192](CLAIM-1192.md) holds that persistence does not mean hardness to redirect, the
+dynamical counterpart. [TERM-167](../terms.d/TERM-167.md)'s reorganization viability is the formal
 home of recoverability. The wording is A's; adopting it is the owner's call.

@@ -46,7 +46,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the conventional sense TERM-tmpyqeyi generalizes from territory to any declared domain of governance, and it already separates authority from power, as TERM-tmpyqeyi's effective and rightful senses do.
+It is the conventional sense [TERM-tmpyqeyi](../terms.d/TERM-tmpyqeyi.md) generalizes from territory to any declared domain of governance, and it already separates authority from power, as [TERM-tmpyqeyi](../terms.d/TERM-tmpyqeyi.md)'s effective and rightful senses do.
 
 ## What it does not show
 

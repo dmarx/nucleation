@@ -49,19 +49,19 @@ If a consequence is f(x, g), with g the governing organization, then D_x f
 is present susceptibility, D_g f the immediate effect of changing
 governance, and D_g D_x f = ∂²f/∂g∂x how governance changes future
 susceptibility. A tensor for vector outputs, it is not in general a
-scalar-loss Hessian. A applies it to conferral (TERM-103). If p_j = π_j(a,
+scalar-loss Hessian. A applies it to conferral ([TERM-103](../terms.d/TERM-103.md)). If p_j = π_j(a,
 g) is process j's probability of gaining practical authority, given
 activations a, then C_ijk = ∂²p_j/∂g_k∂a_i says how changing governing
 relation k modifies process i's influence on j's authority.
 
-A's caveat, which the assistant endorses: TERM-103 is causal and
+A's caveat, which the assistant endorses: [TERM-103](../terms.d/TERM-103.md) is causal and
 counterfactual, so observational derivatives need not identify it. The
 variables must be meaningful interventions, with boundary and background
-declared (CLAIM-414).
+declared ([CLAIM-414](CLAIM-414.md)).
 
 ## Where it meets the record
 
 The susceptibility term filed in the pull request filing the synthesis on the governance of becoming carries the first-order response
-operator; this adds its dependence on governance. CLAIM-609 is a held case
+operator; this adds its dependence on governance. [CLAIM-609](CLAIM-609.md) is a held case
 where retained organization (prestress) decides which force couples to a
-mode, and CLAIM-443 a learned prior over who governs. The wording is A's; adopting it is the owner's call.
+mode, and [CLAIM-443](CLAIM-443.md) a learned prior over who governs. The wording is A's; adopting it is the owner's call.

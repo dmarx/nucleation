@@ -40,4 +40,4 @@ Duckworth, Gendler and Gross (2016), Perspectives on Psychological Science 11(1)
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on engineering susceptibility and intentional self-formation cites it; its expected reading is THEORY-tmp3qi7e.
+Registered Deferred, unread. Here because the turn on engineering susceptibility and intentional self-formation cites it; its expected reading is [THEORY-tmp3qi7e](../theory.d/THEORY-tmp3qi7e.md).

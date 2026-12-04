@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-Its procedural-independence condition is the hierarchical tradition's answer to the problem CLAIM-tmp1mk38 presses: endorsement alone does not show autonomous provenance. A's addition is to ask what organization produced and maintains the endorsement, which is QUESTION-071's historical question. LIT-297 and LIT-560 are held surveys of the hierarchical view.
+Its procedural-independence condition is the hierarchical tradition's answer to the problem [CLAIM-tmp1mk38](../claims.d/CLAIM-tmp1mk38.md) presses: endorsement alone does not show autonomous provenance. A's addition is to ask what organization produced and maintains the endorsement, which is [QUESTION-071](../questions.d/QUESTION-071.md)'s historical question. [LIT-297](../literature.d/LIT-297.md) and [LIT-560](../literature.d/LIT-560.md) are held surveys of the hierarchical view.
 
 ## What it does not show
 

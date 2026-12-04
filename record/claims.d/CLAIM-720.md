@@ -200,4 +200,4 @@ A carries this claim from rights to formative relationships. Authorizing
 a transformative relationship, such as joining a community whose standards
 will change what one finds significant, does not authorize it to
 extinguish one's standing to reconsider it, though the commitment need not
-be costlessly reversible (CLAIM-tmp4ixal).
+be costlessly reversible ([CLAIM-tmp4ixal](CLAIM-tmp4ixal.md)).

@@ -55,7 +55,7 @@ subordinate to it once formed.
 
 ## Where it meets the record
 
-CLAIM-982 holds that momentum alone does not show resolve. CLAIM-tmp1jvkh
+[CLAIM-982](CLAIM-982.md) holds that momentum alone does not show resolve. [CLAIM-tmp1jvkh](CLAIM-tmp1jvkh.md)
 is the case where a purpose, not a disposition, comes to govern. The
 regimes claim on ADHD filed in the pull request filing the synthesis on the governance of becoming is the case of transitions into and out
 of absorbing regimes. The wording is A's; adopting it is the owner's call.

@@ -51,7 +51,7 @@ Repeated endorsement of a commitment can end in four ways:
 - **reflexive development**: a general capacity to set, evaluate and revise
   such relations.
 
-CLAIM-443's learned prior over who governs is a candidate mechanism for the
+[CLAIM-443](CLAIM-443.md)'s learned prior over who governs is a candidate mechanism for the
 third. Earlier reflection can thus feed a maintained organization that
 realizes the commitment without re-reflecting each time. A calls this
 amortized endorsement, provisionally, and says its retained effect must be
@@ -59,5 +59,5 @@ kept apart from endorsement itself.
 
 ## Where it meets the record
 
-TERM-102 is the endorsement; TERM-103 the conferral it may or may not
-effect; CLAIM-358 amortized arbitration, the parallel. The wording is A's; adopting it is the owner's call.
+[TERM-102](../terms.d/TERM-102.md) is the endorsement; [TERM-103](../terms.d/TERM-103.md) the conferral it may or may not
+effect; [CLAIM-358](CLAIM-358.md) amortized arbitration, the parallel. The wording is A's; adopting it is the owner's call.

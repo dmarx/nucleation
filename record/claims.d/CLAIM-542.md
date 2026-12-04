@@ -144,9 +144,9 @@ Murray and Sastry ([NOTE-1622](../notes.d/NOTE-1622.md)), from the pasted synthe
 A builds on this claim: let the channel gains depend on the governing
 arrangement, B_s(g) and B_e(g). That separates three things: controlling
 the state; controlling the allocation of influence through g; and
-controlling who may change g, a constitutional question. CLAIM-354 already
+controlling who may change g, a constitutional question. [CLAIM-354](CLAIM-354.md) already
 considers slow variables that change channel gains. The configuration-as-
-state claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry, and CLAIM-tmpq4vl8 is its
+state claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry, and [CLAIM-tmpq4vl8](CLAIM-tmpq4vl8.md) is its
 local form. A's illustration, checked by the assistant: with an outside
 channel's gain four times the individual's, the individual needs sixteen
-times the effort for the same unit displacement (CLAIM-tmp576hi).
+times the effort for the same unit displacement ([CLAIM-tmp576hi](CLAIM-tmp576hi.md)).

@@ -83,7 +83,7 @@ prioritizing growth:
 - attributed (an observer describes it so).
 
 Three are this term's. Individual intention is outside its scope; operative
-intention is CLAIM-1351's operative purpose and CLAIM-030's operative
+intention is [CLAIM-1351](../claims.d/CLAIM-1351.md)'s operative purpose and [CLAIM-030](../claims.d/CLAIM-030.md)'s operative
 intention of a whole. A warns that "operative intention" names an
 orientation, not a demonstrated planning attitude. A language model can
 take part in realizing a corporate intention without having it.

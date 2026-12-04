@@ -46,9 +46,9 @@ summary: >-
 
 How can I intentionally become someone whose values differ from mine? If I
 already appreciate the value, I am developing an existing disposition; if I
-do not, what makes its pursuit intelligible? Callard's aspiration (LIT-3287,
-expected reading THEORY-2317) answers with proleptic reasons; Paul's
-transformative experience (LIT-3304, expected reading THEORY-tmprxcxy) argues
+do not, what makes its pursuit intelligible? Callard's aspiration ([LIT-3287](../literature.d/LIT-3287.md),
+expected reading [THEORY-2317](../theory.d/THEORY-2317.md)) answers with proleptic reasons; Paul's
+transformative experience ([LIT-3304](../literature.d/LIT-3304.md), expected reading [THEORY-tmprxcxy](../theory.d/THEORY-tmprxcxy.md)) argues
 such choices escape standard decision theory, and has contested Callard's
 answer. A's contribution: an aspirant can have an adequate intention about
 the organization of the transformative process without an adequate
@@ -58,7 +58,7 @@ discoveries change why I undertook it.
 
 ## Where it meets the record
 
-CLAIM-tmpnbk00 states the general claim; this applies it to aspiration.
+[CLAIM-tmpnbk00](CLAIM-tmpnbk00.md) states the general claim; this applies it to aspiration.
 Both works are registered and unread, so the comparison is to expected
-readings. CLAIM-1036 says why no scalar optimum settles which self should
+readings. [CLAIM-1036](CLAIM-1036.md) says why no scalar optimum settles which self should
 judge. The wording is A's; adopting it is the owner's call.

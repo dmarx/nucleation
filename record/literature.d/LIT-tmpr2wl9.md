@@ -40,4 +40,4 @@ Philpott (2003, substantive revision 2024), Stanford Encyclopedia of Philosophy.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on intention and sovereignty cites it; its expected reading is THEORY-tmpiet8o.
+Registered Deferred, unread. Here because the turn on intention and sovereignty cites it; its expected reading is [THEORY-tmpiet8o](../theory.d/THEORY-tmpiet8o.md).

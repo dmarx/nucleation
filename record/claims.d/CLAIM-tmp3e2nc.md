@@ -66,8 +66,8 @@ intelligent services.
 
 ## Where it meets the record
 
-CLAIM-545 holds free will as the governance of one's governability. CLAIM-673
-holds that an arrangement can erode the capacity to govern it. CLAIM-720
-limits what any delegation can alienate. CLAIM-1625 holds an assistant's
+[CLAIM-545](CLAIM-545.md) holds free will as the governance of one's governability. [CLAIM-673](CLAIM-673.md)
+holds that an arrangement can erode the capacity to govern it. [CLAIM-720](CLAIM-720.md)
+limits what any delegation can alienate. [CLAIM-1625](CLAIM-1625.md) holds an assistant's
 developmental foresight apart from authority over the user's development.
 The Luria-as-apparatus claim filed in the pull request filing the synthesis on the governance of becoming is the record's positive half. The wording is A's; adopting it is the owner's call.

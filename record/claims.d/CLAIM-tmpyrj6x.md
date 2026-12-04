@@ -62,7 +62,7 @@ The third may not be describable as movement on a fixed loss landscape.
 
 ## Where it meets the record
 
-CLAIM-1423 holds that a new value can be a newly consequential distinction;
+[CLAIM-1423](CLAIM-1423.md) holds that a new value can be a newly consequential distinction;
 this extends it from values to susceptibility generally. The second
 achievement is the developmental-preconditioning term filed in the pull request filing the synthesis on the governance of becoming, and
 the two-ways-to-engineer-a-prior claim there separates the first two.

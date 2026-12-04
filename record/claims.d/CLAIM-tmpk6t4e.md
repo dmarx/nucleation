@@ -53,11 +53,11 @@ impulse.
 There is also no regress needing an ultimate governor. Governance can be
 realized through differentiated, mutually constraining, historically
 maintained relations, if they keep chances for correction and the governed
-processes cannot capture their governors (CLAIM-282, CLAIM-727, CLAIM-1185).
+processes cannot capture their governors ([CLAIM-282](CLAIM-282.md), [CLAIM-727](CLAIM-727.md), [CLAIM-1185](CLAIM-1185.md)).
 
 ## Where it meets the record
 
-CLAIM-349 is the held distinction between adaptive regulation and
+[CLAIM-349](CLAIM-349.md) is the held distinction between adaptive regulation and
 unconditional inhibition. The work "Self without a sovereign" is the
 record's own treatment; whether this claim belongs to it is the owner's
 call. The wording is A's; adopting it is the owner's call.

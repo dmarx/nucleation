@@ -174,4 +174,4 @@ grammar, worklists or assistants decide which concerns become
 consequential, while becoming inaccessible to revision, can become a
 governor of its user's susceptibility. Two assistants can be equally
 helpful while only one develops the user's capacity to govern the
-collaboration (CLAIM-tmp3e2nc).
+collaboration ([CLAIM-tmp3e2nc](CLAIM-tmp3e2nc.md)).

@@ -34,7 +34,7 @@ summary: >-
   A's, from the turn on the governance of susceptibility and autonomy of
   the exchange with A the owner pasted on 2026-12-04, without instruction,
   after the turns on susceptibility, in-context learning and thinking
-  tokens. Susser, Roessler and Nissenbaum (LIT-1002) are held. The wording
+  tokens. Susser, Roessler and Nissenbaum ([LIT-1002](../literature.d/LIT-1002.md)) are held. The wording
   is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1465 CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -63,8 +63,8 @@ govern the relationship.
 
 ## Where it meets the record
 
-Susser, Roessler and Nissenbaum are held (LIT-1002). CLAIM-1465 is the
+Susser, Roessler and Nissenbaum are held ([LIT-1002](../literature.d/LIT-1002.md)). [CLAIM-1465](CLAIM-1465.md) is the
 first rung, a stimulus capturing regulatory precedence without falsifying
-what it outweighs. CLAIM-1500 is curation taking part in forming
+what it outweighs. [CLAIM-1500](CLAIM-1500.md) is curation taking part in forming
 curiosity. The last sentence is the loci-of-learning claim, and the
 institutional-power claim, filed in the pull request filing the synthesis on the governance of becoming. The wording is A's; adopting it is the owner's call.

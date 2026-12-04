@@ -53,7 +53,7 @@ could notice.
 
 ## Where it meets the record
 
-CLAIM-1451 holds that a grammar revision can make an inert distinction
+[CLAIM-1451](CLAIM-1451.md) holds that a grammar revision can make an inert distinction
 consequential (the second order). The configuration-as-state claim and the
 config-change lead, both filed in the pull request filing the synthesis on the governance of becoming, are the formal and the historical
 sides. The wording is A's; adopting it is the owner's call.

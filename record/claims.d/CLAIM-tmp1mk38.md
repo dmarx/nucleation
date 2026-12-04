@@ -47,8 +47,8 @@ summary: >-
 
 ## A's account
 
-Hierarchical accounts of autonomy (Frankfurt, LIT-692; Dworkin,
-LIT-tmpqord5) and self-determination theory (LIT-560) give reflective
+Hierarchical accounts of autonomy (Frankfurt, [LIT-692](../literature.d/LIT-692.md); Dworkin,
+[LIT-tmpqord5](../literature.d/LIT-tmpqord5.md)) and self-determination theory ([LIT-560](../literature.d/LIT-560.md)) give reflective
 endorsement a central role. If another organization helps shape what a
 person finds worth endorsing, the endorsement does not by itself show that
 the formation was autonomous. Someone can sincerely endorse an activity
@@ -68,10 +68,10 @@ override a higher-order volition; it can produce it.
 
 ## Where it meets the record
 
-CLAIM-1036 holds that judging policies by the selves they produce lets
-preference-shaping arrangements look self-justifying. CLAIM-539 holds that
+[CLAIM-1036](CLAIM-1036.md) holds that judging policies by the selves they produce lets
+preference-shaping arrangements look self-justifying. [CLAIM-539](CLAIM-539.md) holds that
 Frankfurt's and Jennings's accounts face the manipulated-organization
-problem alike. QUESTION-071 asks what in a history would have to be
-examined. TERM-100 separates formation from maintenance provenance. The
-expected reading of Dworkin, THEORY-tmpcoa8h, carries procedural
+problem alike. [QUESTION-071](../questions.d/QUESTION-071.md) asks what in a history would have to be
+examined. [TERM-100](../terms.d/TERM-100.md) separates formation from maintenance provenance. The
+expected reading of Dworkin, [THEORY-tmpcoa8h](../theory.d/THEORY-tmpcoa8h.md), carries procedural
 independence, the tradition's own answer. The wording is A's; adopting it is the owner's call.

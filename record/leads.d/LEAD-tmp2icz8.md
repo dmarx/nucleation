@@ -45,7 +45,7 @@ Then compare three outcomes:
 ## Where it meets the record
 
 The config-change lead filed in the pull request filing the synthesis on the governance of becoming traces the record's own history, one
-organization over time. This is the comparative design. CLAIM-tmpsbj0x
+organization over time. This is the comparative design. [CLAIM-tmpsbj0x](../claims.d/CLAIM-tmpsbj0x.md)
 says which order of intervention each rule is. The no-content controls of
 the reasoning-token leads apply: an effect of a rule should be compared
 against matched changes in volume. The wording is A's; adopting it is the owner's call.

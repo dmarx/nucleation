@@ -40,4 +40,4 @@ Gollwitzer and Schaal (1998), Personality and Social Psychology Review 2(2), 124
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on intention and sovereignty cites it; its expected reading is THEORY-tmp8wy6d.
+Registered Deferred, unread. Here because the turn on intention and sovereignty cites it; its expected reading is [THEORY-tmp8wy6d](../theory.d/THEORY-tmp8wy6d.md).

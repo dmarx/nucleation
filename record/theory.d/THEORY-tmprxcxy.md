@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-Its problem is the one CLAIM-tmpsxp44 answers: a person may choose to govern the conditions of a transformation they cannot evaluate in advance. Paul's choice for revelation is close to A's "intended exploration" (CLAIM-tmpnbk00). THEORY-2317 is the record's expected reading of Callard, whose proleptic reasons Paul has contested; CLAIM-1036 is held on the absence of a scalar optimum across self-changing values.
+Its problem is the one [CLAIM-tmpsxp44](../claims.d/CLAIM-tmpsxp44.md) answers: a person may choose to govern the conditions of a transformation they cannot evaluate in advance. Paul's choice for revelation is close to A's "intended exploration" ([CLAIM-tmpnbk00](../claims.d/CLAIM-tmpnbk00.md)). [THEORY-2317](THEORY-2317.md) is the record's expected reading of Callard, whose proleptic reasons Paul has contested; [CLAIM-1036](../claims.d/CLAIM-1036.md) is held on the absence of a scalar optimum across self-changing values.
 
 ## What it does not show
 

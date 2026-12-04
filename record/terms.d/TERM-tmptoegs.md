@@ -37,7 +37,7 @@ future realization is governed.
 
 ## Why it is needed
 
-Dual control (THEORY-2261, from LIT-3129) trades immediate performance for
+Dual control ([THEORY-2261](../theory.d/THEORY-2261.md), from [LIT-3129](../literature.d/LIT-3129.md)) trades immediate performance for
 information about a plant with unknown but fixed parameters. A's point is
 that an inquiry may not only learn the dynamics of its object but
 transform them, add control channels, or change what the controller can
@@ -46,7 +46,7 @@ maps exploitation to realizing an intention, exploration to activity that
 reveals unknown possibilities, system identification to learning one's own
 and the environment's dynamics, and dual control to coordinating present
 activity with learning that improves future regulation. It connects
-CLAIM-1580's intelligence (anticipating developmental consequences) and
+[CLAIM-1580](../claims.d/CLAIM-1580.md)'s intelligence (anticipating developmental consequences) and
 curiosity (motivating exploration).
 
 ## Caveat

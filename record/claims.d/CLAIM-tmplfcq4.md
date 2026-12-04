@@ -61,6 +61,6 @@ protect the conditions of their own reproduction from inquiry.
 
 The three orders are the operational, susceptibility and developmental
 levels of the coupled model filed as the configuration-as-state claim in
-the pull request filing the synthesis on the governance of becoming. CLAIM-1371 is the institutional case of a commitment governing its own
-reconsideration; CLAIM-673 is the case of an arrangement eroding the
+the pull request filing the synthesis on the governance of becoming. [CLAIM-1371](CLAIM-1371.md) is the institutional case of a commitment governing its own
+reconsideration; [CLAIM-673](CLAIM-673.md) is the case of an arrangement eroding the
 capacity to govern it. The wording is A's; adopting it is the owner's call.

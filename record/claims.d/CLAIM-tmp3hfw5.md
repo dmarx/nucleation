@@ -57,11 +57,11 @@ purposes, plans and exploratory directions.
 ## Note by the assistant
 
 The record partly does this already: a LEAD carries its own status and
-stage (ADR-109), and a WORKBENCH holds work in progress. What A adds is
+stage ([ADR-109](../decisions.d/ADR-109.md)), and a WORKBENCH holds work in progress. What A adds is
 that a purpose should carry the grounds and revision conditions a CLAIM
 carries. Whether to extend a scheme that way is a decision for the owner.
 
 ## Where it meets the record
 
 The Luria-as-apparatus claim filed in the pull request filing the synthesis on the governance of becoming is the episode-spanning
-counterpart; CLAIM-tmp1jvkh is the pathology it guards against. The wording is A's; adopting it is the owner's call.
+counterpart; [CLAIM-tmp1jvkh](CLAIM-tmp1jvkh.md) is the pathology it guards against. The wording is A's; adopting it is the owner's call.

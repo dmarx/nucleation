@@ -47,7 +47,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is A's concrete instance of an intention reorganizing future susceptibility (CLAIM-tmp6nqd7): a plan formed now changes which encounter will recruit the response later. THEORY-904 is held on the scope condition, that such plans help only when the goal intention they serve is strong.
+It is A's concrete instance of an intention reorganizing future susceptibility ([CLAIM-tmp6nqd7](../claims.d/CLAIM-tmp6nqd7.md)): a plan formed now changes which encounter will recruit the response later. [THEORY-904](THEORY-904.md) is held on the scope condition, that such plans help only when the goal intention they serve is strong.
 
 ## What it does not show
 

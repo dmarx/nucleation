@@ -54,7 +54,7 @@ changes that susceptibility. Someone who must keep resisting an influence
 can have much first-order control and little control over the conditions
 that make resistance necessary. Reorganizing those conditions replaces a
 recurring expense with a maintained arrangement, as stored work does
-(CLAIM-761). So autonomy is to be judged partly by what exercising it
+([CLAIM-761](CLAIM-761.md)). So autonomy is to be judged partly by what exercising it
 costs. A person can look as if they exercise less self-control because
 they have organized it better.
 
@@ -66,11 +66,11 @@ move from 4 to 1. If acquiring it costs K and maintaining it over n
 encounters costs M(n), it pays when K + M(n) < n(J₀ − J₁). The assistant
 checked both. The model illustrates the claim and does not demonstrate it. It is
 economics, not provenance: whether the acquired
-gain is self-formation in TERM-099's sense is a further question.
+gain is self-formation in [TERM-099](../terms.d/TERM-099.md)'s sense is a further question.
 
 ## Where it meets the record
 
-CLAIM-358 holds that learned accommodation amortizes arbitration, CLAIM-345
-that control cost varies at equal rank, CLAIM-998 that effortless action
-has a direction. LIT-tmpyprmt is the psychological literature on situational
+[CLAIM-358](CLAIM-358.md) holds that learned accommodation amortizes arbitration, [CLAIM-345](CLAIM-345.md)
+that control cost varies at equal rank, [CLAIM-998](CLAIM-998.md) that effortless action
+has a direction. [LIT-tmpyprmt](../literature.d/LIT-tmpyprmt.md) is the psychological literature on situational
 strategies. The wording is A's; adopting it is the owner's call.

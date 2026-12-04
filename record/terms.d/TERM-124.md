@@ -175,5 +175,5 @@ relationship. A contrasts three relationships:
   answerable to the person.
 
 As the term's "used or not" says, the third can persist when no influence
-is being exercised. The ordering of manipulations is CLAIM-tmp1xkp8; the
-cost asymmetry is CLAIM-tmp576hi.
+is being exercised. The ordering of manipulations is [CLAIM-tmp1xkp8](../claims.d/CLAIM-tmp1xkp8.md); the
+cost asymmetry is [CLAIM-tmp576hi](../claims.d/CLAIM-tmp576hi.md).

@@ -70,5 +70,5 @@ A says they need not be modules or a hierarchy.
 
 The configuration-as-state claim filed in the pull request filing the synthesis on the governance of becoming has the same split for
 control rather than learning; this adds the retained-organization variable
-and its learning law. CLAIM-542 is the linear base. A says it is a sketch,
+and its learning law. [CLAIM-542](CLAIM-542.md) is the linear base. A says it is a sketch,
 not a demonstrated model. The wording is A's; adopting it is the owner's call.

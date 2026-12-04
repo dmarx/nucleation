@@ -53,11 +53,11 @@ not by itself secure autonomy.
 
 ## Where it meets the record
 
-CLAIM-345 is the control-cost result it applies. The same asymmetry, with
+[CLAIM-345](CLAIM-345.md) is the control-cost result it applies. The same asymmetry, with
 an outside channel's gain four times the individual's, makes the outside
 party's effort a sixteenth of the individual's for the same displacement
-(CLAIM-542), which A gives as an illustration and the assistant checked.
-CLAIM-727 holds that control of the cost of a challenge needs its own
-justification, and CLAIM-724 is the record's case of correctability under
+([CLAIM-542](CLAIM-542.md)), which A gives as an illustration and the assistant checked.
+[CLAIM-727](CLAIM-727.md) holds that control of the cost of a challenge needs its own
+justification, and [CLAIM-724](CLAIM-724.md) is the record's case of correctability under
 opposition. A's model is additive and leaves out recovery, fatigue and
 adaptation. The wording is A's; adopting it is the owner's call.

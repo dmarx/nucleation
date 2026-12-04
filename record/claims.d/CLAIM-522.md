@@ -305,4 +305,4 @@ behaviour:
 Present performance, and even recovery under perturbation, need not tell
 them apart; the production mechanisms must be investigated. This is the
 control-theoretic counterpart of the provenance of self-formation
-(TERM-100, QUESTION-071).
+([TERM-100](../terms.d/TERM-100.md), [QUESTION-071](../questions.d/QUESTION-071.md)).

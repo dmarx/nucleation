@@ -240,7 +240,7 @@ What the three readings support, weighed in [ARG-139](../arguments.d/ARG-139.md)
 
 ## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
 
-A gives the J-space results (THEORY-865) as an empirical counterpart:
+A gives the J-space results ([THEORY-865](../theory.d/THEORY-865.md)) as an empirical counterpart:
 components carrying little activation variance carried most of the causal
 effect on report. A lists metrics that rank directions differently:
 activation covariance, a consumer's Jacobian norm, the predictive Fisher,

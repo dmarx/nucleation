@@ -31,7 +31,7 @@ summary: >-
   A's, from the turn on J-space, Hessians, momentum and Frankfurtian
   endorsement of the exchange with A the owner pasted on 2026-12-04,
   without instruction, after the turns on susceptibility, in-context
-  learning and thinking tokens. CLAIM-1574, the first statement of inquiry
+  learning and thinking tokens. [CLAIM-1574](CLAIM-1574.md), the first statement of inquiry
   momentum, is Superseded. The wording is A's; adopting it is the owner's
   call.
 ---
@@ -44,7 +44,7 @@ summary: >-
 Optimizer momentum, m' = βm + (1 − β)g, lets a past gradient keep acting
 after it is gone (half-life about 4.3 updates at β = 0.85, which the
 assistant checked). A contrasts it with the inquiry momentum of the
-intelligence claims (CLAIM-1576 to CLAIM-1580):
+intelligence claims ([CLAIM-1576](CLAIM-1576.md) to [CLAIM-1580](CLAIM-1580.md)):
 - ordinary momentum keeps information about earlier update directions;
   inquiry momentum keeps the directional consequences of earlier inquiry;
 - ordinary momentum assumes a fixed parameter space; inquiry may develop
@@ -60,6 +60,6 @@ those distributions live in.
 
 ## Where it meets the record
 
-CLAIM-1574, which first named the momentum of an inquiry, is Superseded;
-CLAIM-1577 and CLAIM-1578 are its live heirs. QUESTION-558 is the open
+[CLAIM-1574](CLAIM-1574.md), which first named the momentum of an inquiry, is Superseded;
+[CLAIM-1577](CLAIM-1577.md) and [CLAIM-1578](CLAIM-1578.md) are its live heirs. [QUESTION-558](../questions.d/QUESTION-558.md) is the open
 question. The wording is A's; adopting it is the owner's call.

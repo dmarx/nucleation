@@ -63,8 +63,8 @@ self-authorship need not mean exclusive causal authorship.
 
 ## Where it meets the record
 
-TERM-099 is narrower: it requires the agent's own activity to produce the
+[TERM-099](../terms.d/TERM-099.md) is narrower: it requires the agent's own activity to produce the
 capacity. A keeps that sense and calls the wider achievement intentional
-participation in one's formation. CLAIM-1575 holds that a capability can
+participation in one's formation. [CLAIM-1575](CLAIM-1575.md) holds that a capability can
 make questions accessible whose significance was unavailable before. The
 curiosity claim in the pull request filing the synthesis on the governance of becoming is the motive. The wording is A's; adopting it is the owner's call.

@@ -39,4 +39,4 @@ Dworkin (1988), Cambridge University Press. doi:10.1017/CBO9780511625206.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on the governance of susceptibility and autonomy cites it; its expected reading is THEORY-tmpcoa8h.
+Registered Deferred, unread. Here because the turn on the governance of susceptibility and autonomy cites it; its expected reading is [THEORY-tmpcoa8h](../theory.d/THEORY-tmpcoa8h.md).

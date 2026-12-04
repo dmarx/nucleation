@@ -428,5 +428,5 @@ freedom from being shaped by the world. It is the maintained capacity to
 participate in governing the relationships through which the world shapes
 us." The autonomy claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry. Delegation
 without relinquishment, and the failure mode of an apparatus that governs
-its user's susceptibility, are CLAIM-tmp3e2nc. Governing how one learns is
-CLAIM-tmpqd4yx.
+its user's susceptibility, are [CLAIM-tmp3e2nc](CLAIM-tmp3e2nc.md). Governing how one learns is
+[CLAIM-tmpqd4yx](CLAIM-tmpqd4yx.md).

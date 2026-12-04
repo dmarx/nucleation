@@ -58,5 +58,5 @@ be settled by the preferences the process yields.
 
 ## Where it meets the record
 
-CLAIM-1036 is the formal result it rests on. CLAIM-tmp1mk38 is its
+[CLAIM-1036](CLAIM-1036.md) is the formal result it rests on. [CLAIM-tmp1mk38](CLAIM-tmp1mk38.md) is its
 consequence for legitimacy. The wording is A's; adopting it is the owner's call.

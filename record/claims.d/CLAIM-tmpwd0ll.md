@@ -57,8 +57,8 @@ relations, neither better in itself.
 
 ## Where it meets the record
 
-CLAIM-349 separates access, authority and action. TERM-100's provenance
+[CLAIM-349](CLAIM-349.md) separates access, authority and action. [TERM-100](../terms.d/TERM-100.md)'s provenance
 senses say whose process an acquired disposition is. The engineering and
 governance of susceptibility are the terms filed in the pull request filing the synthesis on the governance of becoming. The process model
-of self-control (THEORY-tmp3qi7e) has the same early-to-late ordering.
+of self-control ([THEORY-tmp3qi7e](../theory.d/THEORY-tmp3qi7e.md)) has the same early-to-late ordering.
 The wording is A's; adopting it is the owner's call.

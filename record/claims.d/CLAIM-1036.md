@@ -172,8 +172,8 @@ No change of status or statement.
 
 ## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
 
-Two claims draw on this one. CLAIM-tmpq6opl holds that governed
+Two claims draw on this one. [CLAIM-tmpq6opl](CLAIM-tmpq6opl.md) holds that governed
 self-formation is not self-optimization, and asks who governs the
 idealized reflection that some alignment proposals appeal to.
-CLAIM-tmp1mk38 holds that a formative relationship cannot establish its
+[CLAIM-tmp1mk38](CLAIM-tmp1mk38.md) holds that a formative relationship cannot establish its
 legitimacy by producing someone who endorses it.

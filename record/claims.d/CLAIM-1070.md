@@ -126,7 +126,7 @@ A50 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23) quotes this
 
 A adds that temporal response structure is direction-dependent. In a
 heavy-ball model the damping ratio differs across Hessian eigenmodes
-(THEORY-779 is the held Langevin model), so one organization can oscillate
+([THEORY-779](../theory.d/THEORY-779.md) is the held Langevin model), so one organization can oscillate
 along some directions and relax slowly along others: revising a fact
 quickly, a commitment slowly, oscillating between two regimes. A says
 frequency cannot settle significance: a fundamental criticism may deserve

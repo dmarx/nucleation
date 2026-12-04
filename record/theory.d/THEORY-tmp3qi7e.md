@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the empirical counterpart of CLAIM-tmpapplq: reorganizing the conditions under which an influence becomes effective, against resisting each occurrence of it. Its stages map onto the points of intervention in CLAIM-tmpwd0ll. CLAIM-349 is the record's held distinction between access and authority, which the model's attentional strategies bear on.
+It is the empirical counterpart of [CLAIM-tmpapplq](../claims.d/CLAIM-tmpapplq.md): reorganizing the conditions under which an influence becomes effective, against resisting each occurrence of it. Its stages map onto the points of intervention in [CLAIM-tmpwd0ll](../claims.d/CLAIM-tmpwd0ll.md). [CLAIM-349](../claims.d/CLAIM-349.md) is the record's held distinction between access and authority, which the model's attentional strategies bear on.
 
 ## What it does not show
 
