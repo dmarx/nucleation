@@ -44,6 +44,7 @@ summary: >-
   assistant's [CLAIM-tmpix6ba](CLAIM-tmpix6ba.md). The wording is A's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: ARG-tmps117h — new; the reading and argument filed on 2026-12-04 -->
 <!-- inactive-ok-file: CLAIM-1579 CLAIM-tmpix6ba — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-tmpfrow0: Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention
@@ -79,3 +80,13 @@ wherever it changes the price.
 That the learner's model must be a causal graph or a simulator. A's §9
 and §10 resist that, and the claim needs only interventional adequacy on
 the acquisitions in question.
+
+## Note of 2026-12-04: what Shmueli does and does not support
+
+The exchange's second turn cites Shmueli (2010, LIT-tmpeqav2) for this
+claim. Read in NOTE-tmpmfafq, the paper supports only the narrower point
+that observational accuracy does not certify a model as true: its argument
+is bias–variance and the measurement of constructs, and it never treats
+prediction under intervention. ARG-tmps117h rejects it as evidence for the
+claim as stated. The evidence is THEORY-419 and THEORY-1146, which now
+corroborate the claim.

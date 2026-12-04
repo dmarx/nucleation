@@ -26,6 +26,7 @@ summary: >-
   follow only by inversion. The derivation is A's; the reading is the
   assistant's (Claude, in this session).
 ---
+<!-- inactive-ok-file: CLAIM-tmpxmoxj — new; the bound filed on 2026-12-04 -->
 <!-- inactive-ok-file: CLAIM-tmplaotx — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CASE-tmpgb2lj: Linear response: predicting interventions accurately recovers the response operator only on the directions the interventions excite
@@ -67,3 +68,10 @@ measurement meaningful".
 - **What holds.** A's conclusion stands for the class the example sets
   up: excitation of every direction is what makes prediction a measure of
   the model. The neutral case, Σ_u singular, is A's own converse.
+
+## Note of 2026-12-04: the inversion carried out
+
+The exchange's second turn (§5) inverts the linear example. It bounds
+the error in the direct couplings by the error in the total-effect matrix
+G, as ‖B̂ − B‖_F ≤ ‖Ĝ⁻¹‖₂‖G⁻¹‖₂√(E/λ). Filed, with the conditions it
+needs, as CLAIM-tmpxmoxj.

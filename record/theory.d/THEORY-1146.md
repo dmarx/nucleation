@@ -53,6 +53,8 @@ source:
 - LIT-1802
 bears_on:
 - QUESTION-346
+corroborates:
+- CLAIM-tmpfrow0
 summary: >-
   Simoes, Dastani and van Ommen (UAI 2025), [LIT-1802](../literature.d/LIT-1802.md), §8 and
   Appendices E–F, read in [NOTE-1347](../notes.d/NOTE-1347.md). Three SCMs with 7, 4 and 16
@@ -62,6 +64,7 @@ summary: >-
   that the search finds the causal one, in toy problems only. Active as a
   report (ADR-065); whether search finds it at scale is QUESTION-346.
 ---
+<!-- inactive-ok-file: CLAIM-tmpfrow0 CLAIM-tmpix6ba — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
 
 
 # THEORY-1146: Causal IB recovers causal partition under confound
@@ -119,3 +122,10 @@ The title said the partitions differ under confounding and that the
 bottleneck learns and misses distinctions, as if always; it now says what
 confounding makes possible and what the toy models showed. Whether the
 search scales is [QUESTION-346](../questions.d/QUESTION-346.md).
+
+## Note of 2026-12-04: evidence for the record's reading of the conditional tier
+
+This account now `corroborates` CLAIM-tmpfrow0. Under confounding, the
+partition of histories sufficient for prediction can differ from the one
+sufficient for predicting interventions, so a learner exact on observed
+trajectories can still mispredict a chosen acquisition (CLAIM-tmpix6ba).

@@ -1,16 +1,18 @@
 ---
 status: Proposed
-title: 'Relative to a separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions'
+title: 'Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions'
 statement: >-
-  If a class of causal models of learner–environment development is
-  separating for a family of formative interventions, so that any two
-  models in it differ in their predictions for the family by at least κ
-  times their causal distance, then a learner whose predictions for the
-  family lie within E of the true model's determines a model in the class
-  within 2E/κ of the true one, and within E/κ when its predictions are
-  exactly some model's in the class; the bound says nothing outside the
-  class or the family, and nothing about how or whether the learner
-  realizes the model
+  For a class of causal models of learner–environment development and a
+  family of formative interventions, let the separation modulus ω(r) be
+  the least predictive difference the family shows between two models at
+  causal distance at least r; then if a learner's predictions are those of
+  some model in the class and lie within ε of the true model's, ω(r) > ε
+  implies that model is within r of the true one, and where ω(r) ≥ κr it
+  is within ε/κ, or within 2ε/κ of the nearest model when the predictions
+  are no model's; the resolution of the inference is set jointly by the
+  learner's error and the conditioning of the family, and the bound says
+  nothing outside the class or the family, or about how or whether the
+  learner realizes the model
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -21,7 +23,20 @@ defeated_if: >-
   are not separating, for which the claim asserts nothing, nor by learners
   that realize no model internally (CLAIM-519), since the model is the one
   recoverable from the predictions.
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    From A's second turn, pasted by the owner on 2026-12-04: "Separation
+    is not enough: we need stable separation." A separating family makes
+    distinct models eventually distinguishable, but only a quantitative
+    modulus turns small prediction errors into small causal errors. The
+    statement now states the modulus form and keeps the linear one as its
+    case; "separating" becomes "stably separating" in the title. A now
+    assumes the predictions are a model's in the class, which version 1's
+    correction made explicit; the 2ε/κ case stays for predictions that
+    are not.
 tags:
 - causality
 - cognition
@@ -46,9 +61,10 @@ summary: >-
   observables". The wording is A's, as corrected; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp4119m CLAIM-tmpxmoxj TERM-tmpqm9c0 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-519 CLAIM-tmp80rky CLAIM-tmpix6ba CLAIM-tmpwvyl8 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
-# CLAIM-tmplaotx: Relative to a separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions
+# CLAIM-tmplaotx: Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions
 
 ## A's principle
 
@@ -103,3 +119,32 @@ with this claim.
   separating. A single learner cannot replicate an intervention on its
   own development ([CLAIM-tmpwvyl8](CLAIM-tmpwvyl8.md)), and an observed acquisition is
   confounded with its choice ([CLAIM-tmpix6ba](CLAIM-tmpix6ba.md)).
+
+## Note of 2026-12-04: the separation modulus (A's second turn)
+
+A defines
+ω_T(r) = inf { d_T(M₁, M₂) : M₁, M₂ ∈ 𝓜, d_causal(M₁, M₂) ≥ r }:
+"Among models differing by at least r in their causal organization, what
+is the smallest difference our developmental tests can detect?" If
+d_T(M̂, M*) ≤ ε, then ω_T(r) > ε implies d_causal(M̂, M*) < r. Otherwise
+d_causal ≥ r would give d_T ≥ ω_T(r) > ε. And ω_T(r) ≥ κr gives
+d_causal ≤ ε/κ: put r = d_causal(M̂, M*), so that ε ≥ d_T ≥ ω_T(r) ≥ κr.
+Both steps check. "The coefficient κ measures the conditioning of the
+causal inverse problem", and so "the mathematical structure of the
+evaluation problem is itself a problem of conditioning". A's carried-
+forward principle:
+
+> Relative to a quantitatively separating family of formative
+> interventions, developmental predictive accuracy bounds the error of a
+> recoverable causal model of the learner–environment relationship. The
+> resolution of this inference is jointly determined by the learner's
+> predictive error and the conditioning of the intervention repertoire.
+
+Two consequences are filed separately: that redundant tests cannot raise
+the modulus (CLAIM-tmp4119m), and the linear structural instance
+(CLAIM-tmpxmoxj). The resolution the modulus fixes is named in
+TERM-tmpqm9c0. A caution, the assistant's: ω_T can be zero at every r in
+a class that is not compact, for instance when models can differ causally
+without bound in a direction no test reaches. The bound then says
+nothing, which is the singular-Σ case of CASE-tmpgb2lj in general form.
+

@@ -18,3 +18,16 @@
   word: the 2ε bound restated over capability prices, the thesis that
   intelligence in [CLAIM-1580](record/claims.d/CLAIM-1580.md)'s sense is partly a population achievement,
   and the self-play lead specified with a forked-checkpoint control arm.
+- The exchange's second turn, pasted by the owner on 2026-12-04. Filed:
+  - A's precise version of the principle, revised as a separation-modulus
+    bound;
+  - three demonstrated results, on redundant tests, direct couplings in
+    a linear structural model, and representational capacity;
+  - the developmental hypothesis, held apart from the result;
+  - the term "developmental causal resolution";
+  - a question on when predictive sufficiency implies an internal causal
+    model;
+  - a pretraining study.
+  Shmueli's "To Explain or to Predict?" was read. It supports less than
+  it was cited for, since its argument is statistical, not interventional.
+

@@ -1,6 +1,6 @@
 ---
 status: Proposed
-title: 'A learner''s model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence in CLAIM-1580''s sense is partly a population achievement'
+title: 'A learner''s model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence as a model of that movement is partly a population achievement'
 statement: >-
   Since a single uncopied learner cannot observe the effect of
   alternative acquisitions at any one of its states, the accuracy of its
@@ -50,7 +50,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmpwvyl8 CLAIM-1106 CLAIM-1577 — Proposed or new; the premise, the held claim it meets, and the reading it sits beside -->
 
-# CLAIM-tmpfcufz: A learner's model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence in [CLAIM-1580](CLAIM-1580.md)'s sense is partly a population achievement
+# CLAIM-tmpfcufz: A learner's model of how acquisitions move its own inquiry is learned from other inquirers or copies of itself, so intelligence as a model of that movement is partly a population achievement
 
 ## The argument
 

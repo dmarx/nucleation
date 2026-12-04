@@ -43,6 +43,7 @@ summary: >-
   the partition is a state is [CLAIM-tmpx0l08](CLAIM-tmpx0l08.md). The wording is A's;
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpazhd8 — Proposed; the reading of the ε-transducer filed on 2026-12-03 -->
 <!-- inactive-ok-file: CLAIM-tmpx0l08 TERM-185 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-tmp80rky: A learner that predicts every developmental test to within ε cannot merge histories whose predictions differ by more than 2ε
@@ -92,3 +93,12 @@ learner's representation. It is elementary and is filed as A's.
 
 That the learner holds the distinctions in any particular form, or holds
 the quotient as a state it can update; on the second, see [CLAIM-tmpx0l08](CLAIM-tmpx0l08.md).
+
+## Note of 2026-12-04: the "terminological trap"
+
+In the exchange's second turn (§2), A warns that classes of
+predictively equivalent histories are not causal states in the
+interventional sense. The record already holds this in TERM-062, under
+"Not interventional". When the tests are inputs the evaluator sets, the
+classes are classes of interventional behaviour, as in the
+ε-transducer (THEORY-tmpazhd8). This claim's bound concerns that case.

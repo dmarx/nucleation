@@ -44,6 +44,7 @@ summary: >-
   ([CLAIM-1418](CLAIM-1418.md)). The wording is A's, as corrected; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1100 CLAIM-1142 — new or Proposed; the study and held claims the second turn maps to -->
 <!-- inactive-ok-file: CLAIM-003 CLAIM-1418 — Proposed, Rejected or new; entries of the filing of 2026-12-03 and held entries cited as open -->
 
 # CLAIM-tmpt2wef: Excess log loss on developmental outcomes splits into information the representation lost and error in reading it
@@ -83,3 +84,14 @@ lost information, though, since the KL terms differ too.
 vice versa." That is the record's account of access: the same content
 can drive a computation without being in a format the flexible consumers
 read ([CLAIM-1418](CLAIM-1418.md), [CLAIM-003](CLAIM-003.md)). A ties it to the J-space work ([LEAD-290](../leads.d/LEAD-290.md)).
+
+## Note of 2026-12-04: A states the floor caveat
+
+In the exchange's second turn (§8), A states the caveat this claim's
+correction added: the excess log loss bounds divergence only above the
+entropy floor, and the floor is not observed. A also proposes that
+improvements in prediction lag improvements in the model behind them.
+The record holds the nearest neighbours in CLAIM-1100 and CLAIM-1142.
+There, what is decodable from a learner is stored, not yet known, and
+storing, believing and knowing come apart. A lag in either direction is
+one of the measurements LEAD-tmpzyolj would take.
