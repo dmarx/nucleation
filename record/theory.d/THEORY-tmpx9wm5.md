@@ -46,7 +46,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the control every claim about the content of thinking needs. Extra steps can help with no semantic content, so the benefit of verbalizing (CLAIM-tmpnd4u4) or of generating a representation (CLAIM-tmpb3bx1, and the endogenous-preconditioning lead in the pull request filing the turns on pretraining and self-play) has to be shown against matched filler.
+It is the control every claim about the content of thinking needs. Extra steps can help with no semantic content, so the benefit of verbalizing ([CLAIM-tmpnd4u4](../claims.d/CLAIM-tmpnd4u4.md)) or of generating a representation ([CLAIM-tmpb3bx1](../claims.d/CLAIM-tmpb3bx1.md), and the endogenous-preconditioning lead in the pull request filing the turns on pretraining and self-play) has to be shown against matched filler.
 
 ## What it does not show
 

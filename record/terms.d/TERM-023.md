@@ -95,4 +95,4 @@ A reads this term's relations of accessibility, precedence, persistence,
 jurisdiction, suspension and transformation into the structure of a
 model's context. Demonstrations, instructions, corrections, history,
 source distinctions and review arrangements each play a part
-(CLAIM-tmpykw8p). A keeps open whose will such a context realizes.
+([CLAIM-tmpykw8p](../claims.d/CLAIM-tmpykw8p.md)). A keeps open whose will such a context realizes.

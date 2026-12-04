@@ -290,4 +290,4 @@ A sets productive against entrenching momentum in autoregressive
 reasoning and holds that contextual persistence is not evidence of
 intention. Of the sources of apparent momentum in a context, only a
 deliberately maintained, revisable commitment is a plausible analogue of
-resolve (CLAIM-tmp61gld).
+resolve ([CLAIM-tmp61gld](CLAIM-tmp61gld.md)).

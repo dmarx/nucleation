@@ -49,18 +49,18 @@ summary: >-
   sets productive momentum (useful distinctions, reusable results, grounds
   for correction) against entrenching momentum (unsupported assumptions,
   mutually reinforcing errors, narrowing alternatives). This parallels
-  resolve and entrenchment (CLAIM-344, CLAIM-982). A reasoning trajectory
+  resolve and entrenchment ([CLAIM-344](CLAIM-344.md), [CLAIM-982](CLAIM-982.md)). A reasoning trajectory
   is judged by its susceptibility to warranted redirection, not its
   coherence. A wants a model that "learn[s] to construct useful
   preconditioners without becoming trapped by them".
 - **Commitments.** A generated "I should try an independent derivation"
   can be a plausible continuation, a redirection, a lasting procedure, or
   overridden. That is higher-order volition against effective conferral
-  (TERM-102, TERM-103), now within an episode.
+  ([TERM-102](../terms.d/TERM-102.md), [TERM-103](../terms.d/TERM-103.md)), now within an episode.
 - **Within an episode.** The same loop is a microstructure of recursive
   development, in which a model recognizes its repertoire is inadequate,
   anticipates and generates a capability, uses it and reconsiders. It
   needs no weight update, no independent individual and no drive to
   self-improve.
-- The precedents are DeepSeek-R1 (THEORY-tmprdvmc) and Quiet-STaR, whose
+- The precedents are DeepSeek-R1 ([THEORY-tmprdvmc](../theory.d/THEORY-tmprdvmc.md)) and Quiet-STaR, whose
   expected reading is filed in the pull request filing the synthesis on the governance of becoming.

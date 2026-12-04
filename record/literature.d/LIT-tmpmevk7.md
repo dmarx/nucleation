@@ -39,4 +39,4 @@ Pfau, Merrill and Bowman (2024), arXiv:2404.15758. arXiv:2404.15758.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on thinking tokens cites it; its expected reading is THEORY-tmpx9wm5.
+Registered Deferred, unread. Here because the turn on thinking tokens cites it; its expected reading is [THEORY-tmpx9wm5](../theory.d/THEORY-tmpx9wm5.md).

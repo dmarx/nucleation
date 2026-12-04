@@ -47,7 +47,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is a trained case of differentiated susceptibility: the model stays open to what a tool output says while denying its instructions authority (CLAIM-tmpsratr). Its ranking is by source, a single scale of privilege. CLAIM-tmpsratr separates four susceptibilities a source can have, of which the hierarchy governs one.
+It is a trained case of differentiated susceptibility: the model stays open to what a tool output says while denying its instructions authority ([CLAIM-tmpsratr](../claims.d/CLAIM-tmpsratr.md)). Its ranking is by source, a single scale of privilege. [CLAIM-tmpsratr](../claims.d/CLAIM-tmpsratr.md) separates four susceptibilities a source can have, of which the hierarchy governs one.
 
 ## What it does not show
 

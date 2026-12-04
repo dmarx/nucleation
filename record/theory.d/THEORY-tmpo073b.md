@@ -46,7 +46,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the record's handle on what a context has taught a model, apart from what the model can report of it. That makes three questions separable: what task information is acquired, which processes can use it (QUESTION-370, LEAD-290, THEORY-865), and how having it changes later learning (CLAIM-tmpe9nq3). A says function vectors and the J-space may overlap, which is not established. LIT-942 is held on whether prompting methods share a task representation.
+It is the record's handle on what a context has taught a model, apart from what the model can report of it. That makes three questions separable: what task information is acquired, which processes can use it ([QUESTION-370](../questions.d/QUESTION-370.md), [LEAD-290](../leads.d/LEAD-290.md), [THEORY-865](THEORY-865.md)), and how having it changes later learning ([CLAIM-tmpe9nq3](../claims.d/CLAIM-tmpe9nq3.md)). A says function vectors and the J-space may overlap, which is not established. [LIT-942](../literature.d/LIT-942.md) is held on whether prompting methods share a task representation.
 
 ## What it does not show
 

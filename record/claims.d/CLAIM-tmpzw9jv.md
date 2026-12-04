@@ -50,8 +50,8 @@ susceptibility can become exploitable.
 
 ## Notes
 
-The second form is not intelligence in CLAIM-1580's sense: it is a product
+The second form is not intelligence in [CLAIM-1580](CLAIM-1580.md)'s sense: it is a product
 of intelligence that no longer consults the model. This claim answers the
 question filed in the pull request filing the synthesis on the governance of becoming, when a compiled procedure keeps earlier work
 without the intelligence that produced it. It rests on stored work
-(CLAIM-761) and learned authority (CLAIM-443).
+([CLAIM-761](CLAIM-761.md)) and learned authority ([CLAIM-443](CLAIM-443.md)).

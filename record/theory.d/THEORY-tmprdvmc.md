@@ -49,7 +49,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the type of the outcome-based reasoning training CLAIM-tmp61gld reads as engineering a model's disposition to generate material to which its own later computation is productively susceptible, and the training whose reward CLAIM-tmp7pqyq distinguishes from developmental utility.
+It is the type of the outcome-based reasoning training [CLAIM-tmp61gld](../claims.d/CLAIM-tmp61gld.md) reads as engineering a model's disposition to generate material to which its own later computation is productively susceptible, and the training whose reward [CLAIM-tmp7pqyq](../claims.d/CLAIM-tmp7pqyq.md) distinguishes from developmental utility.
 
 ## What it does not show
 

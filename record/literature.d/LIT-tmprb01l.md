@@ -39,4 +39,4 @@ Todd, Li, Sen Sharma, Mueller, Wallace and Bau (2024), ICLR. arXiv:2310.15213.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on in-context learning cites it; its expected reading is THEORY-tmpo073b.
+Registered Deferred, unread. Here because the turn on in-context learning cites it; its expected reading is [THEORY-tmpo073b](../theory.d/THEORY-tmpo073b.md).

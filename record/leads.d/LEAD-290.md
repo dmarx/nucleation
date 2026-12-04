@@ -60,5 +60,5 @@ reproduction of the Jacobian lens on an open model. Neither is in hand.
 ## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
 
 A proposes that thinking tokens can carry an achievement from a
-specialized consumer to others by verbalizing it (CLAIM-tmpnd4u4). This
+specialized consumer to others by verbalizing it ([CLAIM-tmpnd4u4](../claims.d/CLAIM-tmpnd4u4.md)). This
 lead's swaps are the method for testing it.

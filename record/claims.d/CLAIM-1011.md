@@ -116,6 +116,6 @@ status change.
 ## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
 
 A gives the general linear case. Gradient descent after x = Az is
-preconditioned descent with P = AAᵀ (CLAIM-tmpb3bx1). A applies
-CLAIM-1089's qualification to thinking tokens: a better representation is
+preconditioned descent with P = AAᵀ ([CLAIM-tmpb3bx1](CLAIM-tmpb3bx1.md)). A applies
+[CLAIM-1089](CLAIM-1089.md)'s qualification to thinking tokens: a better representation is
 not by itself a capacity to learn.

@@ -54,7 +54,7 @@ summary: >-
 - **Contextual constitutional capture.** A system builds contexts that
   reinforce its established orientation and become less susceptible to
   evidence that the orientation is inadequate.
-- **Held evidence.** CLAIM-928 found, in simulation, a later improver
+- **Held evidence.** [CLAIM-928](CLAIM-928.md) found, in simulation, a later improver
   beating an earlier one through procedures that consult its record. The
   same simulation found that a test of the improver's products does not
   see it shed its own checks.

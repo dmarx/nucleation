@@ -49,7 +49,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is a literal case of the preconditioning A carries into thinking: training installs a preconditioner the model applies to its context (THEORY-481, THEORY-2313). By CLAIM-tmpb3bx1, a learned linear change of representation is a preconditioner, so the per-layer variant is a representation being built for later layers.
+It is a literal case of the preconditioning A carries into thinking: training installs a preconditioner the model applies to its context ([THEORY-481](THEORY-481.md), [THEORY-2313](THEORY-2313.md)). By [CLAIM-tmpb3bx1](../claims.d/CLAIM-tmpb3bx1.md), a learned linear change of representation is a preconditioner, so the per-layer variant is a representation being built for later layers.
 
 ## What it does not show
 

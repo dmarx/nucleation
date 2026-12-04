@@ -52,8 +52,8 @@ summary: >-
 - A retrieved document can rightly supply evidence without authority to
   change the task. A high-authority instruction is not thereby a reliable
   factual assertion. The record already keeps warrant and standing apart
-  (ADR-043).
-- The instruction hierarchy (THEORY-tmphg210) ranks sources by a single
+  ([ADR-043](../decisions.d/ADR-043.md)).
+- The instruction hierarchy ([THEORY-tmphg210](../theory.d/THEORY-tmphg210.md)) ranks sources by a single
   privilege, which governs the volitional channel. The claim asks for the
   four channels to be set separately per source.
 - A relates it to attentional hijacking, an influence that changes which

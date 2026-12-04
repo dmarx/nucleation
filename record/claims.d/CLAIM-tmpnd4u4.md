@@ -28,7 +28,7 @@ grounds:
 - THEORY-865
 summary: >-
   A's, from §7 of the turn on thinking tokens, a hypothesis tying
-  THEORY-865's J-space and CLAIM-1418's consumer-relative access to
+  [THEORY-865](../theory.d/THEORY-865.md)'s J-space and [CLAIM-1418](CLAIM-1418.md)'s consumer-relative access to
   thinking. The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1418 CLAIM-tmpb3bx1 THEORY-tmpx9wm5 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -44,16 +44,16 @@ summary: >-
 
 ## Notes
 
-- **A's limit, kept.** The J-space evidence (THEORY-865) does not show this
+- **A's limit, kept.** The J-space evidence ([THEORY-865](../theory.d/THEORY-865.md)) does not show this
   explains chain-of-thought's benefits in general. Filler tokens can help
-  with no content at all (THEORY-tmpx9wm5), so the benefit of steps has to be
+  with no content at all ([THEORY-tmpx9wm5](../theory.d/THEORY-tmpx9wm5.md)), so the benefit of steps has to be
   separated from the benefit of their content.
 - **The separating mechanisms A lists.** Information acquisition,
-  memoization, representational preconditioning (CLAIM-tmpb3bx1),
+  memoization, representational preconditioning ([CLAIM-tmpb3bx1](CLAIM-tmpb3bx1.md)),
   algorithm acquisition and the engineering of susceptibility can coexist
   in one span.
 - **The assistant's note.** A direct test would ablate the J-space
   component of an intermediate achievement before it is verbalized, and
   check whether the later consumer that uses the verbalization loses it
-  while a consumer reading the activation directly does not. LEAD-290's
+  while a consumer reading the activation directly does not. [LEAD-290](../leads.d/LEAD-290.md)'s
   swaps would supply the method.

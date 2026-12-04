@@ -29,7 +29,7 @@ uses:
 - TERM-023
 summary: >-
   A's, from §§8 and 10 of the turn on in-context learning, reading
-  TERM-023's will-organization into the structure of a context. The
+  [TERM-023](../terms.d/TERM-023.md)'s will-organization into the structure of a context. The
   wording is A's; adopting it is the owner's call.
 ---
 
@@ -61,4 +61,4 @@ conclusions.
 - **Commitments.** A model's stating a commitment, keeping it in context,
   applying it to a new case, learning to apply it reliably and
   reconsidering its scope are distinct achievements. The first does not
-  show the others (TERM-102, TERM-103).
+  show the others ([TERM-102](../terms.d/TERM-102.md), [TERM-103](../terms.d/TERM-103.md)).

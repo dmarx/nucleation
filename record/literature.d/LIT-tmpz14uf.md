@@ -40,4 +40,4 @@ DeepSeek-AI, Guo, Yang et al. (2025), Nature 645, 633–638. arXiv:2501.12948.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on thinking tokens cites it; its expected reading is THEORY-tmprdvmc.
+Registered Deferred, unread. Here because the turn on thinking tokens cites it; its expected reading is [THEORY-tmprdvmc](../theory.d/THEORY-tmprdvmc.md).

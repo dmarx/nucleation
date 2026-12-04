@@ -59,18 +59,18 @@ k_t = P_tx_t/(1 + x_tᵀP_tx_t), update
 w_(t+1) = w_t + k_t(y_t − x_tᵀw_t), and
 P_(t+1) = P_t − P_tx_tx_tᵀP_t/(1 + x_tᵀP_tx_t). Every example changes the
 matrix through which later examples update the learner. The record holds
-in-context recursive least squares as a mesa-layer (THEORY-2313, LIT-3313).
+in-context recursive least squares as a mesa-layer ([THEORY-2313](../theory.d/THEORY-2313.md), [LIT-3313](../literature.d/LIT-3313.md)).
 It is not evidence that language models do this in general.
 
 ## Notes
 
 - **A's example.** Teaching a model a notation lets it read expressions in
   the notation. The further achievement is that learning further concepts
-  stated in the notation becomes easier (CLAIM-756).
-- **Learning is not the substrate.** Learning in TERM-131's sense is
-  allowed within an episode. CLAIM-118 and CLAIM-074 tell context from
+  stated in the notation becomes easier ([CLAIM-756](CLAIM-756.md)).
+- **Learning is not the substrate.** Learning in [TERM-131](../terms.d/TERM-131.md)'s sense is
+  allowed within an episode. [CLAIM-118](CLAIM-118.md) and [CLAIM-074](CLAIM-074.md) tell context from
   interpreter by what each carries, not by substrate.
 - **Pretraining.** It engineers a model's susceptibility to context, and
-  meta-training such as MetaICL (LIT-2803) engineers it further. Learning
-  efficiently is still not intelligence in CLAIM-1580's sense (the claim
+  meta-training such as MetaICL ([LIT-2803](../literature.d/LIT-2803.md)) engineers it further. Learning
+  efficiently is still not intelligence in [CLAIM-1580](CLAIM-1580.md)'s sense (the claim
   filed in the pull request filing the turns on pretraining and self-play).

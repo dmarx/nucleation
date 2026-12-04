@@ -65,4 +65,4 @@ A keeps intelligence from swallowing agency by holding the fourth apart.
   resources to govern it.
 - **A's test for the record.** Does Nucleation become better at
   anticipating the consequences of changing its own apparatus
-  (LEAD-tmp7slza)?
+  ([LEAD-tmp7slza](../leads.d/LEAD-tmp7slza.md))?

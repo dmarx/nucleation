@@ -86,6 +86,6 @@ discovered a hybrid algorithm that descends over layers the mesa-objective"
 
 The mesa-layer's recursive least squares is A's exact case of learning
 that changes later susceptibility to learning. Each example updates the
-matrix through which later examples update the learner (CLAIM-tmpe9nq3).
+matrix through which later examples update the learner ([CLAIM-tmpe9nq3](../claims.d/CLAIM-tmpe9nq3.md)).
 Ahn et al. on trained linear transformers implementing preconditioned
-descent (THEORY-tmpdh9yv) is a further precedent.
+descent ([THEORY-tmpdh9yv](THEORY-tmpdh9yv.md)) is a further precedent.

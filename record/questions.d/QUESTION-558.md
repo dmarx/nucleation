@@ -91,4 +91,4 @@ A offers levels of developmental foresight as a way past this question's
 tension. Foresight about formative arrangements and their governability
 can stay adequate where specific discoveries cannot be predicted, so an
 organization can cultivate openness to transformations it cannot yet
-evaluate (CLAIM-tmpqkoh1).
+evaluate ([CLAIM-tmpqkoh1](../claims.d/CLAIM-tmpqkoh1.md)).

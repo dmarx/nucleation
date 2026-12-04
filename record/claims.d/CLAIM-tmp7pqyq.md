@@ -39,7 +39,7 @@ summary: >-
 The continuation value under a fixed policy and budget is
 V^π(c, B) = E_π[R(Y) | c, B]. A span s costing k(s) has net continuation
 advantage A(s | c, B) = V^π(c ⊕ s, B − k(s)) − V^π(c, B). If s produces a
-contextual capability p_s, CLAIM-1575 gives its developmental utility
+contextual capability p_s, [CLAIM-1575](CLAIM-1575.md) gives its developmental utility
 U(p_s | K) = E_(q∼μ_(K∪{p_s}))[Δr_(p_s)(q)].
 
 A's example is a model that notices a conserved quantity. It may supply a
@@ -51,7 +51,7 @@ become accessible only once it is generated.
 
 A's fourth turn gives a cost-based variant for a representational
 acquisition p: V(p) = E_(q∼μ_p)[C(q | ∅) − C(q | p)] − K(p). A grants it is
-not CLAIM-1575's utility, and that it needs a counterfactual cost for
+not [CLAIM-1575](CLAIM-1575.md)'s utility, and that it needs a counterfactual cost for
 questions that may not be formulable without p. The developmental
 acquisition function filed in the pull request filing the turns on developmental active learning is the readiness form, with
 readiness zero for such questions.

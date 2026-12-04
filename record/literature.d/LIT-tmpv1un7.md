@@ -39,4 +39,4 @@ Wallace, Xiao, Leike, Weng, Heidecke and Beutel (2024), arXiv:2404.13208. arXiv:
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on in-context learning cites it; its expected reading is THEORY-tmphg210.
+Registered Deferred, unread. Here because the turn on in-context learning cites it; its expected reading is [THEORY-tmphg210](../theory.d/THEORY-tmphg210.md).

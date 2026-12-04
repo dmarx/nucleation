@@ -39,13 +39,13 @@ summary: >-
    - what recurring work it saves;
    - what maintenance it adds;
    - what it might foreclose.
-2. After a declared horizon, measure the outcome. Use CLAIM-1451's
+2. After a declared horizon, measure the outcome. Use [CLAIM-1451](../claims.d/CLAIM-1451.md)'s
    consequentiality for what the change made visible, and the record's
    history for filing rates, repairs and reversals.
-3. Score the predictions, and track the score across decisions. CLAIM-1580
+3. Score the predictions, and track the score across decisions. [CLAIM-1580](../claims.d/CLAIM-1580.md)
    applied reflexively says that a rising score is the organization's
    intelligence about its own apparatus developing.
 
 The assistant's limit: one record yields few decisions, so the test is
 weak unless predictions are made per decision and pooled across many.
-CASE-300 gives a base rate of how the grammar has changed.
+[CASE-300](../cases.d/CASE-300.md) gives a base rate of how the grammar has changed.

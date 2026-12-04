@@ -46,13 +46,13 @@ out the cost of building and applying the preconditioner, which A says
 
 ## Notes
 
-- The record's case is CLAIM-1011: a function-preserving rescaling of a
-  ReLU network is a change of per-coordinate step sizes. CLAIM-1089 holds
+- The record's case is [CLAIM-1011](CLAIM-1011.md): a function-preserving rescaling of a
+  ReLU network is a change of per-coordinate step sizes. [CLAIM-1089](CLAIM-1089.md) holds
   that such a change belongs to the procedure, not the learner. A applies
   that qualification to thinking tokens. Acquiring a better representation
   is not, by itself, acquiring a capacity to learn.
 - A positive-definite preconditioner keeps a smooth objective's
-  stationary points (CLAIM-366). A sets preconditioning, which improves the
+  stationary points ([CLAIM-366](CLAIM-366.md)). A sets preconditioning, which improves the
   realization of a problem, against reorganization, which can change the
   problem. The boundary is the one on developmental preconditioning filed
   in the pull request filing the synthesis on the governance of becoming.
@@ -61,5 +61,5 @@ out the cost of building and applying the preconditioner, which A says
   acquisition, memoization and algorithm acquisition, and two equivalent
   formulations can differ in ease for a given model with no information
   added. Trained linear transformers implement preconditioned descent in
-  context (THEORY-tmpdh9yv), and von Oswald et al.'s GD++ transforms its own
-  inputs to improve conditioning (LIT-792).
+  context ([THEORY-tmpdh9yv](../theory.d/THEORY-tmpdh9yv.md)), and von Oswald et al.'s GD++ transforms its own
+  inputs to improve conditioning ([LIT-792](../literature.d/LIT-792.md)).

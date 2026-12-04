@@ -103,13 +103,13 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
 
 Four turns develop this claim.
 - **Response operators.** It is read as a model of developmental response
-  operators and their composition (CLAIM-tmpixu5f).
+  operators and their composition ([CLAIM-tmpixu5f](CLAIM-tmpixu5f.md)).
 - **Levels.** Its foresight is graded from specific acquisitions up to
-  formative arrangements (CLAIM-tmpqkoh1).
+  formative arrangements ([CLAIM-tmpqkoh1](CLAIM-tmpqkoh1.md)).
 - **Compiled guidance.** It is held apart from guidance compiled into
-  dispositions (CLAIM-tmpzw9jv).
+  dispositions ([CLAIM-tmpzw9jv](CLAIM-tmpzw9jv.md)).
 - **Reflexive.** It is applied to the organization's own mechanisms
-  (CLAIM-tmpw4ijo), with a test on the record's grammar
-  (LEAD-tmp7slza).
+  ([CLAIM-tmpw4ijo](CLAIM-tmpw4ijo.md)), with a test on the record's grammar
+  ([LEAD-tmp7slza](../leads.d/LEAD-tmp7slza.md)).
 - **In reasoning.** A thinking span's developmental utility differs from
-  its continuation advantage (CLAIM-tmp7pqyq).
+  its continuation advantage ([CLAIM-tmp7pqyq](CLAIM-tmp7pqyq.md)).

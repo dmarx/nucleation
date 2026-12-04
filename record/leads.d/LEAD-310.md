@@ -47,11 +47,11 @@ A proposes extending this lead to reasoning tokens. On tasks invariant
 under a transformation that makes them easier, compare five conditions at
 equal computation:
 - solving directly;
-- matched filler (THEORY-tmpx9wm5);
+- matched filler ([THEORY-tmpx9wm5](../theory.d/THEORY-tmpx9wm5.md));
 - a supplied representation;
 - a self-generated representation;
 - a representation generated after predicting its effects.
 
 The tests are whether a self-generated representation acts as a
-preconditioner (CLAIM-tmpb3bx1), and whether the model anticipates its
+preconditioner ([CLAIM-tmpb3bx1](../claims.d/CLAIM-tmpb3bx1.md)), and whether the model anticipates its
 benefit.

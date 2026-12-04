@@ -39,4 +39,4 @@ Ahn, Cheng, Daneshmand and Sra (2023), NeurIPS. arXiv:2306.00297.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on preconditioning and thinking cites it; its expected reading is THEORY-tmpdh9yv.
+Registered Deferred, unread. Here because the turn on preconditioning and thinking cites it; its expected reading is [THEORY-tmpdh9yv](../theory.d/THEORY-tmpdh9yv.md).

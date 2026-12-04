@@ -143,6 +143,6 @@ improver making them has kept its checks.
 A states the general loop this simulation instances. It holds that
 recursive organizational improvement needs no weight update, and that its
 safety question is whether improvement preserves governance of its own
-conditions (CLAIM-tmpv2iup). The simulation's finding, that a test of the
+conditions ([CLAIM-tmpv2iup](CLAIM-tmpv2iup.md)). The simulation's finding, that a test of the
 improver's products does not see it shed its checks, is A's "contextual
 constitutional capture".

@@ -113,7 +113,7 @@ evidence about the previous position ([NOTE-1505](../notes.d/NOTE-1505.md)).
 A separates three questions about what a context teaches:
 - what task information is acquired;
 - which processes can access it;
-- how having it changes later learning (CLAIM-tmpe9nq3).
+- how having it changes later learning ([CLAIM-tmpe9nq3](../claims.d/CLAIM-tmpe9nq3.md)).
 
-Function vectors (THEORY-tmpo073b) are a handle on the first. A proposes
+Function vectors ([THEORY-tmpo073b](../theory.d/THEORY-tmpo073b.md)) are a handle on the first. A proposes
 extending this question to the third.

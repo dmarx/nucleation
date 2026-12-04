@@ -60,6 +60,6 @@ change them.
   between structural and content-level foresight filed in the pull request filing the turns on developmental active learning. What it
   adds is the deliberate cultivation of openness, and governability as a
   level of foresight.
-- QUESTION-558's tension and CLAIM-1576's split are A's starting point.
+- [QUESTION-558](../questions.d/QUESTION-558.md)'s tension and [CLAIM-1576](CLAIM-1576.md)'s split are A's starting point.
   An intelligent organization "need not predict every discovery" if it
   models the conditions under which fruitful discoveries become possible.
