@@ -61,7 +61,7 @@ summary: >-
 <!-- inactive-ok-file: ADR-167 CLAIM-730 CLAIM-tmp1xkp8 CLAIM-tmp576hi THEORY-1960 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-123 CLAIM-690 CASE-264 — filed with this term, Proposed -->
 <!-- inactive-ok-file: CLAIM-545 CLAIM-624 CLAIM-603 CLAIM-671 CASE-256 TERM-083 — Proposed; the record's entries this term draws its wording from or sets beside, cited with their standing -->
-<!-- inactive-ok-file: LIT-1614 — Unavailable; Pettit, the source CLAIM-545's clause follows, unread; ask again whether a lawful copy has appeared -->
+<!-- inactive-ok-file: LIT-1614 until 2027-02-13 — Unavailable; Pettit, the source CLAIM-545's clause follows, unread; ask again whether a lawful copy has appeared -->
 
 # TERM-124: domination
 

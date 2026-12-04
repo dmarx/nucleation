@@ -90,7 +90,7 @@ summary: >-
   condition. Filed on 2026-11-13 from the items the first filing left. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-624 CLAIM-876 CLAIM-877 CLAIM-tmp3e2nc TERM-215 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-144 CLAIM-tmp3e2nc TERM-215 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1561 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's account of dependency against division of labour, cited with its standing -->

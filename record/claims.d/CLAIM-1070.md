@@ -61,7 +61,7 @@ summary: A42's retained thesis in the exchange "Explain First Contact RL"
 works:
 - governance-of-possibility
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-1003 CLAIM-1188 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-711 CLAIM-758 CLAIM-1066 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 

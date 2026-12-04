@@ -66,7 +66,7 @@ summary: >-
   asked for is the assistant's (Claude, in this session); adopting either
   is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1338 CLAIM-982 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-982 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1016 CLAIM-603 CLAIM-670 CLAIM-1221 CLAIM-1265 TERM-116 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
 <!-- inactive-ok-file: CLAIM-1565 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
