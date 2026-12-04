@@ -23,6 +23,7 @@ summary: >-
   CECOT case, where two governments coordinated without one intention.
   Proposed.
 ---
+<!-- inactive-ok-file: CLAIM-1351 CLAIM-332 CLAIM-415 LIT-391 LIT-471 LIT-476 LIT-477 LIT-488 TERM-063 THEORY-076 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-080: collective intention
 
@@ -70,3 +71,19 @@ record already holds, though A12 cited only Tuomela:
   institution bears responsibility" ([CASE-175](../cases.d/CASE-175.md)). [CLAIM-332](../claims.d/CLAIM-332.md) is the
   record's case of a loosely organized population changing an institution
   through separately motivated acts, with no collective intention.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A distinguishes five senses of intention for a corporation that keeps
+prioritizing growth:
+- individual (an executive intends it);
+- shared (participants hold interlocking commitments);
+- constituted (authorized procedures establish it);
+- operative (the organization maintains a practical orientation);
+- attributed (an observer describes it so).
+
+Three are this term's. Individual intention is outside its scope; operative
+intention is [CLAIM-1351](../claims.d/CLAIM-1351.md)'s operative purpose and [CLAIM-030](../claims.d/CLAIM-030.md)'s operative
+intention of a whole. A warns that "operative intention" names an
+orientation, not a demonstrated planning attitude. A language model can
+take part in realizing a corporate intention without having it.
