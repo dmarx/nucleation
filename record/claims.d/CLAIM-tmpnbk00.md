@@ -29,8 +29,6 @@ rests_on:
 uses:
 - TERM-099
 - TERM-100
-bears_on:
-- CLAIM-1423
 summary: >-
   A's, from the turn on engineering susceptibility and intentional self-
   formation of the exchange with A the owner pasted on 2026-12-04, without
@@ -38,6 +36,8 @@ summary: >-
   thinking tokens. The turns on intention and on the governance of
   susceptibility state it too. The wording is A's; adopting it is the
   owner's call.
+complements:
+- CLAIM-1423
 ---
 
 # CLAIM-tmpnbk00: One can intentionally take part in one's own formation without specifying its result, by intending the organization of a transformative process rather than its product

@@ -24,8 +24,6 @@ line:
 - will-organization
 rests_on:
 - CLAIM-720
-bears_on:
-- TERM-124
 complements:
 - CLAIM-tmp3e2nc
 summary: >-
@@ -33,6 +31,8 @@ summary: >-
   formation of the exchange with A the owner pasted on 2026-12-04, without
   instruction, after the turns on susceptibility, in-context learning and
   thinking tokens. The wording is A's; adopting it is the owner's call.
+uses:
+- TERM-124
 ---
 <!-- inactive-ok-file: CLAIM-720 CLAIM-tmp3e2nc — Proposed, Rejected or new; entries this filing cites as open -->
 

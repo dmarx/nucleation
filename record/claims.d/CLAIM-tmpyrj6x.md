@@ -25,8 +25,6 @@ line:
 - learned-structure
 rests_on:
 - CLAIM-1423
-bears_on:
-- CLAIM-835
 summary: >-
   A's, from the turn on engineering susceptibility and intentional self-
   formation of the exchange with A the owner pasted on 2026-12-04, without
@@ -34,6 +32,8 @@ summary: >-
   thinking tokens. The three achievements are from the turn on J-space,
   Hessians and momentum. The wording is A's; adopting it is the owner's
   call.
+complements:
+- CLAIM-835
 ---
 <!-- inactive-ok-file: CLAIM-1423 — Proposed, Rejected or new; entries this filing cites as open -->
 

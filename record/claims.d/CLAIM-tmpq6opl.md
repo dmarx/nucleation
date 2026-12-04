@@ -26,10 +26,9 @@ line:
 - will-organization
 rests_on:
 - CLAIM-1036
-bears_on:
-- CLAIM-1423
 complements:
 - CLAIM-tmp1mk38
+- CLAIM-1423
 summary: >-
   A's, from the turn on engineering susceptibility and intentional self-
   formation of the exchange with A the owner pasted on 2026-12-04, without

@@ -27,10 +27,9 @@ line:
 rests_on:
 - CLAIM-545
 - CLAIM-673
-bears_on:
-- CLAIM-1625
 complements:
 - CLAIM-720
+- CLAIM-1625
 summary: >-
   A's, from the turn on the governance of susceptibility and autonomy of
   the exchange with A the owner pasted on 2026-12-04, without instruction,

@@ -26,10 +26,9 @@ line:
 - learning-and-inquiry
 rests_on:
 - CLAIM-542
-bears_on:
-- CLAIM-1371
 complements:
 - CLAIM-673
+- CLAIM-1371
 summary: >-
   A's, from the turn on the governance of susceptibility and autonomy of
   the exchange with A the owner pasted on 2026-12-04, without instruction,

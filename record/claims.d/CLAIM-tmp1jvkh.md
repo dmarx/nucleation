@@ -26,13 +26,13 @@ rests_on:
 - CLAIM-1371
 uses:
 - TERM-tmpyqeyi
-bears_on:
-- CLAIM-344
 summary: >-
   A's, from the turn on intention and sovereignty of the exchange with A
   the owner pasted on 2026-12-04, without instruction, after the turns on
   susceptibility, in-context learning and thinking tokens. The wording is
   A's; adopting it is the owner's call.
+complements:
+- CLAIM-344
 ---
 <!-- inactive-ok-file: CLAIM-1371 — Proposed, Rejected or new; entries this filing cites as open -->
 

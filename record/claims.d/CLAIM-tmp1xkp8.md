@@ -28,14 +28,14 @@ rests_on:
 - CLAIM-1465
 uses:
 - TERM-124
-bears_on:
-- CLAIM-1500
 summary: >-
   A's, from the turn on the governance of susceptibility and autonomy of
   the exchange with A the owner pasted on 2026-12-04, without instruction,
   after the turns on susceptibility, in-context learning and thinking
   tokens. Susser, Roessler and Nissenbaum ([LIT-1002](../literature.d/LIT-1002.md)) are held. The wording
   is A's; adopting it is the owner's call.
+complements:
+- CLAIM-1500
 ---
 <!-- inactive-ok-file: CLAIM-1465 CLAIM-1500 — Proposed, Rejected or new; entries this filing cites as open -->
 

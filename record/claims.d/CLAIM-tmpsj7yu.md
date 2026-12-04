@@ -26,7 +26,6 @@ rests_on:
 - CLAIM-1578
 bears_on:
 - QUESTION-558
-- CLAIM-1577
 summary: >-
   A's, from the turn on J-space, Hessians, momentum and Frankfurtian
   endorsement of the exchange with A the owner pasted on 2026-12-04,
@@ -34,6 +33,8 @@ summary: >-
   learning and thinking tokens. [CLAIM-1574](CLAIM-1574.md), the first statement of inquiry
   momentum, is Superseded. The wording is A's; adopting it is the owner's
   call.
+complements:
+- CLAIM-1577
 ---
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1576 CLAIM-1577 CLAIM-1578 — Proposed, Rejected or new; entries this filing cites as open -->
 

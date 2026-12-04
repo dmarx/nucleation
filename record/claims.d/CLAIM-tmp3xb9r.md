@@ -23,10 +23,9 @@ line:
 - learning-and-inquiry
 rests_on:
 - CLAIM-344
-bears_on:
-- CLAIM-982
 complements:
 - CLAIM-tmp1jvkh
+- CLAIM-982
 summary: >-
   A's, from the turn on J-space, Hessians, momentum and Frankfurtian
   endorsement of the exchange with A the owner pasted on 2026-12-04,

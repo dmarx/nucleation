@@ -23,13 +23,13 @@ line:
 - record-as-apparatus
 rests_on:
 - CLAIM-1451
-bears_on:
-- CLAIM-424
 summary: >-
   A's, from the turn on the control-theoretic program of the exchange with
   A the owner pasted on 2026-12-04, without instruction, after the turns
   on susceptibility, in-context learning and thinking tokens. The wording
   is A's; adopting it is the owner's call.
+complements:
+- CLAIM-424
 ---
 <!-- inactive-ok-file: CLAIM-1451 — Proposed, Rejected or new; entries this filing cites as open -->
 

@@ -29,14 +29,14 @@ rests_on:
 grounds:
 - THEORY-2317
 - THEORY-tmprxcxy
-bears_on:
-- CLAIM-1423
 summary: >-
   A's, from the turn on engineering susceptibility and intentional self-
   formation of the exchange with A the owner pasted on 2026-12-04, without
   instruction, after the turns on susceptibility, in-context learning and
   thinking tokens. Callard and Paul are held, Deferred. The wording is
   A's; adopting it is the owner's call.
+complements:
+- CLAIM-1423
 ---
 <!-- inactive-ok-file: CLAIM-1036 CLAIM-tmpnbk00 LIT-3287 LIT-3304 THEORY-2317 THEORY-tmprxcxy — Proposed, Rejected or new; entries this filing cites as open -->
 

@@ -24,11 +24,10 @@ line:
 - will-organization
 rests_on:
 - CLAIM-349
-bears_on:
-- CLAIM-727
-- CLAIM-282
 complements:
 - CLAIM-424
+- CLAIM-727
+- CLAIM-282
 summary: >-
   A's, from the turn on intention and sovereignty of the exchange with A
   the owner pasted on 2026-12-04, without instruction, after the turns on

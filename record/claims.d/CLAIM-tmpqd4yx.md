@@ -25,9 +25,6 @@ line:
 - governing-possibility
 rests_on:
 - CLAIM-542
-bears_on:
-- CLAIM-354
-- TERM-167
 summary: >-
   A's, from the turn on engineering susceptibility and intentional self-
   formation of the exchange with A the owner pasted on 2026-12-04, without
@@ -35,6 +32,10 @@ summary: >-
   thinking tokens. Its extended state and three orders are from the turn
   on J-space, Hessians and momentum. The wording is A's; adopting it is
   the owner's call.
+complements:
+- CLAIM-354
+uses:
+- TERM-167
 ---
 
 # CLAIM-tmpqd4yx: Governing how one learns differs from being able to learn: an organization's realization, its susceptibility and the development of its susceptibility are three orders of achievement, each with its own control problem

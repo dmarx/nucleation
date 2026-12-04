@@ -30,10 +30,9 @@ rests_on:
 - CLAIM-358
 grounds:
 - THEORY-tmp3qi7e
-bears_on:
-- CLAIM-354
 complements:
 - CLAIM-998
+- CLAIM-354
 summary: >-
   A's, from the turn on the governance of susceptibility and autonomy of
   the exchange with A the owner pasted on 2026-12-04, without instruction,

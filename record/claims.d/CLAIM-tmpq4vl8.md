@@ -28,11 +28,10 @@ rests_on:
 - CLAIM-542
 uses:
 - TERM-103
-bears_on:
-- CLAIM-414
-- CLAIM-443
 complements:
 - CLAIM-609
+- CLAIM-414
+- CLAIM-443
 summary: >-
   A's, from the turn on J-space, Hessians, momentum and Frankfurtian
   endorsement of the exchange with A the owner pasted on 2026-12-04,
