@@ -79,3 +79,9 @@ only to know where it goes in respects that would change which
 capability to acquire. An intelligent inquirer, on this reading, can be
 badly wrong about its future questions in every respect its choices do
 not turn on.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+A's inquiry-frontier study ([LEAD-tmpby19j](../leads.d/LEAD-tmpby19j.md)) cites this claim as the
+reason to score developmental prediction in utility as well as in
+distribution, and measures both.

@@ -63,6 +63,7 @@ summary: >-
   numbers; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ADR-144 CLAIM-tmpguak2 CLAIM-tmpkaexo LEAD-002 TERM-tmpoqhbf THEORY-2075 THEORY-2318 THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpgvloq THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-tmpcihpv — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: ARG-120 CASE-295 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -239,3 +240,13 @@ cost.
 - **New entries.** The exchange develops this claim into an interaction
   matrix ([TERM-tmpoqhbf](../terms.d/TERM-tmpoqhbf.md)), and into a thesis on where intelligence
   contributes ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)), with a bound ([CLAIM-tmpguak2](CLAIM-tmpguak2.md)).
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+Two leads would test this claim directly. In the first, an abstraction
+with little present value opens a new problem family, with decoys
+([LEAD-tmp7d75i](../leads.d/LEAD-tmp7d75i.md)). The second is counterfactual self-play, whose
+branch F selects positions for predicted long-term developmental utility
+against branch E's immediate progress ([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)). Prioritized level
+replay ([THEORY-tmpcihpv](../theory.d/THEORY-tmpcihpv.md)) is the valuation by present progress this claim
+argues against.
