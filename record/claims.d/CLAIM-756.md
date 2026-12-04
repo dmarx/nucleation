@@ -62,6 +62,7 @@ summary: >-
   return is part of the best policy. The wording is A's with the filer's
   numbers; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ADR-144 CLAIM-tmpguak2 CLAIM-tmpkaexo LEAD-002 TERM-tmpoqhbf THEORY-2075 THEORY-2318 THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpgvloq THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: ADR-144 LEAD-002 THEORY-2075 THEORY-2318 THEORY-tmpcihpv — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: ARG-120 CASE-295 — Proposed; cited in this filing of 2026-11-19 -->
@@ -213,6 +214,32 @@ for the final policy to do anything meaningful". The later acquisition is
 the same fixed task, not a different one, and no step with a negative
 direct return is shown inside the best policy. [THEORY-2318](../theory.d/THEORY-2318.md)
 `corroborates` this claim. No status change.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+Eight readings filed from the exchange bear on this claim. None tests the
+claim's own case, a ranking reversal from an acquisition that lowers a later
+cost.
+- **Parallels.** Russell and Wefald's credit for a computation that "made it
+  possible for S2 to have its effect" ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)) is a structural
+  analogue. So is Deep Adaptive Design's first design, worse alone and
+  better in total ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)), though its effect runs only through
+  what is known. The Bellman recursion of sequential design is a formal
+  precedent, on information rather than cost ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)).
+- **The valuation the claim argues against.** Teacher–student curriculum
+  learning and ALP-GMM value each task by the student's present progress on
+  it ([THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md), [THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md)). Learned expected-error reduction
+  values a label by its immediate effect on a fixed test set
+  ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)).
+- **Background.** Golovin and Krause ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)): where an acquisition
+  raises another's value, greedy loses its guarantee, and in the worst case
+  nothing efficient recovers it.
+- **A separating test.** ALP-GMM's unlocking toy could be altered so that
+  practising a prerequisite yields no progress, which would separate the two
+  valuations ([NOTE-tmpfec4q](../notes.d/NOTE-tmpfec4q.md)).
+- **New entries.** The exchange develops this claim into an interaction
+  matrix ([TERM-tmpoqhbf](../terms.d/TERM-tmpoqhbf.md)), and into a thesis on where intelligence
+  contributes ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)), with a bound ([CLAIM-tmpguak2](CLAIM-tmpguak2.md)).
 
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 

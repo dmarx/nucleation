@@ -39,6 +39,7 @@ summary: >-
   [QUESTION-495](../questions.d/QUESTION-495.md). The wording is the reader's, revised by the filer; adopting
   it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-756 THEORY-tmpizbne — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2318: Meta-learned questions can build a representation alone
 
@@ -63,3 +64,12 @@ optimal".
   inspected.
 - **A general data-efficiency gain in joint training.** Over all 57 games
   the median is not above IMPALA's.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- **Colas et al. ([THEORY-tmpizbne](THEORY-tmpizbne.md)).** They also use auxiliary targets,
+  language production, to shape a representation. Theirs are internalized
+  from culture; these are meta-learned through a main-task loss.
+- **The exchange's characterization.** It describes this reading
+  accurately. Its limitation, that usefulness is judged against an
+  established main task, is [LEAD-302](../leads.d/LEAD-302.md)'s.

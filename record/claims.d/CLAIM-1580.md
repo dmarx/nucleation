@@ -54,6 +54,7 @@ summary: >-
   owner's voice.
 ---
 <!-- inactive-ok-file: CLAIM-tmp410v9 CLAIM-tmp80rky CLAIM-tmpfrow0 CLAIM-tmpix6ba CLAIM-tmplaotx THEORY-tmpazhd8 THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- inactive-ok-file: CLAIM-tmp9svfk CLAIM-tmpguak2 CLAIM-tmpkaexo CLAIM-tmplzgyl THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-tmpc0y7j CLAIM-tmpfa1gr CLAIM-tmph0r91 TERM-tmp4d909 TERM-tmpfw7re — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
@@ -114,6 +115,23 @@ Everitt ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)), Littman, Sutton and
 Barnett and Crutchfield ([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)) bear on this claim by analogy
 and formal vocabulary only, and support no change to it. The status is
 unchanged.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- **Konyushkova et al. ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)).** A learned model of an
+  acquisition's consequence, but immediate and scalar, judged only through
+  its policy.
+- **Bachman et al. ([THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md)).** A competent acquisition policy with
+  no such model. It illustrates the exchange's claim that a policy can do
+  without one ([CLAIM-tmplzgyl](CLAIM-tmplzgyl.md)).
+- **EPIG and Russell–Wefald ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md), [THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)).** Both take
+  as given, or model within one decision, what this claim asks a learner to
+  predict.
+- **New entries.** The exchange holds that intelligence is the
+  developmental model, not the valuation ([CLAIM-tmplzgyl](CLAIM-tmplzgyl.md)). It locates its
+  contribution where returns increase ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)), which the
+  assistant bounds ([CLAIM-tmpguak2](CLAIM-tmpguak2.md)). It allows the model to be structural
+  rather than content-level ([CLAIM-tmp9svfk](CLAIM-tmp9svfk.md)).
 
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 

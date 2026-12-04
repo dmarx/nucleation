@@ -27,6 +27,7 @@ summary: >-
   makes askable ([CLAIM-475](../claims.d/CLAIM-475.md)). The question's wording is the filer's,
   joining the owner's U21 to A's open problems.
 ---
+<!-- inactive-ok-file: CLAIM-tmpguak2 CLAIM-tmpl4xlj THEORY-2059 THEORY-2318 THEORY-tmpgvloq THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2034 THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CASE-294 CLAIM-576 CLAIM-697 CLAIM-754 CLAIM-756 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -140,7 +141,6 @@ status change.
 
 ## Note of 2026-11-26: Veeriah et al. (2019), read
 
-<!-- inactive-ok-block: THEORY-2318 — new; the reading this note reports -->
 
 Bears on the question. [LIT-3295](../literature.d/LIT-3295.md) ([NOTE-2427](../notes.d/NOTE-2427.md)) invests in future
 learnability directly: it chooses what to predict by its effect on later
@@ -148,3 +148,18 @@ learning, and shows that valuing only the immediate effect fails. The
 valuation is one fixed task over a truncated horizon, so the question's
 hard part, consequences that cannot be specified in advance, is not
 reached. [THEORY-2318](../theory.d/THEORY-2318.md) `bears_on` this question. No status change.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+Five readings filed from the exchange answer this question myopically, or
+fix what it asks about.
+- Teacher–student curriculum learning and ALP-GMM invest by present progress
+  ([THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md), [THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md)).
+- Deep Adaptive Design and sequential experimental design look ahead over
+  the beliefs of a fixed learner ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md), [THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)).
+- Golovin and Krause give the condition under which one-step valuation is
+  near-optimal ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)).
+
+The assistant's [CLAIM-tmpguak2](../claims.d/CLAIM-tmpguak2.md) turns that condition into a bound on what
+foresight adds. [CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md) says when "what the learner can later
+learn" is already fixed by its beliefs.

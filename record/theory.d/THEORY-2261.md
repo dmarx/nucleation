@@ -41,6 +41,7 @@ source:
 bears_on:
 - QUESTION-374
 ---
+<!-- inactive-ok-file: CLAIM-tmp8nmh7 CLAIM-tmpl4xlj THEORY-tmpigkf5 THEORY-tmpnepsm — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2261: Dual control trades performance for information
 
@@ -93,3 +94,15 @@ budget, so it marks the boundary of the question's shared-budget part. It
 is the complement of [CLAIM-572](../claims.d/CLAIM-572.md)'s separated-budget model (which excludes
 the dual-control case) and the unconstrained background to
 [THEORY-1254](../theory.d/THEORY-1254.md)'s safety-constrained dual-control bound.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- Deep Adaptive Design ([THEORY-tmpigkf5](THEORY-tmpigkf5.md)) acts on an information state
+  alone, with no performance term: the information half of this account.
+- Sequential experimental design's belief state plus physical state
+  ([THEORY-tmpnepsm](THEORY-tmpnepsm.md)) parallels the extended state. The survey does not
+  mention dual control.
+
+The exchange proposes adjoining a developmental state as well
+([CLAIM-tmp8nmh7](../claims.d/CLAIM-tmp8nmh7.md)). For a Bayesian learner on a fixed hypothesis space, the
+information state already is that state ([CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md)).
