@@ -141,3 +141,13 @@ to cognitive use only once recoded, is the same structure in perception.
   only not what separates access-conscious from unconscious use.
 
 [LEAD-290](../leads.d/LEAD-290.md) proposes the test of the content half.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A extends this claim's split from consciousness to will. A motive can be
+present without a format that makes its evaluation or regulation
+possible. A motive can also become accessible to reflective evaluation
+without becoming subject to reflective control. Being represented, being
+accessible and being causally effective are three properties.
+QUESTION-tmp92fmx asks which a representation of which process should govern
+has.

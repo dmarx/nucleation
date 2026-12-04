@@ -289,3 +289,20 @@ behaviourally indistinguishable during ordinary operation while differing
 fundamentally in their capacity to withstand an attempt at capture"), and
 A5 §6's H1 to populations, in a study filed as [LEAD-283](../leads.d/LEAD-283.md). Each is an
 application; the claim is unchanged.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A applies this claim to autonomy. Changes to an organization's governing
+configuration can be unobservable from its ordinary outputs, and can
+improve present performance. Three arrangements can produce the same
+behaviour:
+- **self-maintained regulation**: the individual's organization produces
+  and maintains the capability;
+- **installed regulation**: another party installed it, the individual
+  maintains it;
+- **externally upheld regulation**: another party keeps supplying the work.
+
+Present performance, and even recovery under perturbation, need not tell
+them apart; the production mechanisms must be investigated. This is the
+control-theoretic counterpart of the provenance of self-formation
+(TERM-100, QUESTION-071).

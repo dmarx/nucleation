@@ -66,6 +66,7 @@ summary: >-
   asked for is the assistant's (Claude, in this session); adopting either
   is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1338 CLAIM-982 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1016 CLAIM-603 CLAIM-670 CLAIM-1221 CLAIM-1265 TERM-116 — Proposed, Rejected or new; entries this one reads or rests on, cited whatever their standing -->
 <!-- inactive-ok-file: CLAIM-1565 CLAIM-1559 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
@@ -327,3 +328,15 @@ contributes to affordability, activation and practical accessibility. It
 should not collapse normative permissibility into motivational costs",
 [CLAIM-1265](../claims.d/CLAIM-1265.md)'s safeguard. Affective cost as one of the resources is
 [CLAIM-1565](../claims.d/CLAIM-1565.md); what shrinks Q_i is [CLAIM-1559](../claims.d/CLAIM-1559.md)'s selection.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A would extend this lead rather than open a separate programme for the
+governance of susceptibility. Index reachable governance configurations as
+well as operational states: R^g_self(z, B, T) would be the governing
+arrangements the individual can affordably establish or revise by its own
+authorized activity. Robust autonomy then poses a game: is there a policy
+π_s that keeps specified governance capacities against every external
+policy π_e in a declared admissible class? Reachability is kept apart from
+legitimacy. The separating construction is in the note on CLAIM-982 of
+this date.

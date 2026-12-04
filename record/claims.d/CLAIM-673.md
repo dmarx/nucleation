@@ -90,6 +90,7 @@ summary: >-
   condition. Filed on 2026-11-13 from the items the first filing left. The
   wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ADR-144 CLAIM-624 CLAIM-876 CLAIM-877 CLAIM-tmp3e2nc TERM-215 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1561 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's account of dependency against division of labour, cited with its standing -->
@@ -165,3 +166,12 @@ For [LEAD-131](../leads.d/LEAD-131.md). "Arrangement" here declares no sense; [T
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A14 §4
 
 A14 §4 (exchange l.4181-4212) applies this claim to repair: "When users are systematically excluded from maintaining and understanding their technological environment, the corresponding competencies and communities of practice may deteriorate. Eventually, removing the restrictions may no longer suffice to restore effective independence. The legal right can be restored faster than the capability necessary to exercise it." The last sentence is this claim with [CLAIM-605](CLAIM-605.md)'s deadline (Active) read for a legal remedy: lifting a restriction restores the permission at once and the capability only by relearning, and not at all past the deadline. [CLAIM-1561](CLAIM-1561.md) (Proposed) states the same for suppressed knowledge in an organization. A cites the claim correctly, as Active. [TERM-215](../terms.d/TERM-215.md) names the capability whose loss is meant. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A applies this claim to Luria and to assistants. An apparatus whose
+grammar, worklists or assistants decide which concerns become
+consequential, while becoming inaccessible to revision, can become a
+governor of its user's susceptibility. Two assistants can be equally
+helpful while only one develops the user's capacity to govern the
+collaboration (CLAIM-tmp3e2nc).

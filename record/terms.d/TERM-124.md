@@ -58,9 +58,10 @@ summary: >-
   wording is the assistant's (Claude, in this session), after [CLAIM-545](../claims.d/CLAIM-545.md) and
   A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ADR-167 CLAIM-730 CLAIM-tmp1xkp8 CLAIM-tmp576hi THEORY-1960 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-123 CLAIM-690 CASE-264 — filed with this term, Proposed -->
 <!-- inactive-ok-file: CLAIM-545 CLAIM-624 CLAIM-603 CLAIM-671 CASE-256 TERM-083 — Proposed; the record's entries this term draws its wording from or sets beside, cited with their standing -->
-<!-- inactive-ok-file: LIT-1614 until 2027-02-13 — Unavailable; Pettit, the source CLAIM-545's clause follows, unread; ask again whether a lawful copy has appeared -->
+<!-- inactive-ok-file: LIT-1614 — Unavailable; Pettit, the source CLAIM-545's clause follows, unread; ask again whether a lawful copy has appeared -->
 
 # TERM-124: domination
 
@@ -160,3 +161,19 @@ Not adopted: one use departs from the definition. [CLAIM-730](../claims.d/CLAIM-
 ## Note of 2026-12-02: grounded on an expected reading
 
 Added `draws_on: THEORY-2379`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Its "after Pettit" names Pettit's non-domination, which no reading held (the outline's E5 proposed the analogous edge to [THEORY-1960](../theory.d/THEORY-1960.md)). Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A reads this term as power over another's governability. Influence alone
+does not undermine autonomy. The concern is one party's discretionary
+control over another's susceptibility while the latter cannot govern the
+relationship. A contrasts three relationships:
+- **trusted mentorship**: extensive influence, open to challenge;
+- **unwanted distraction**: significant on an occasion, with remedies left
+  to the person;
+- **attentional domination**: potentially durable influence on terms not
+  answerable to the person.
+
+As the term's "used or not" says, the third can persist when no influence
+is being exercised. The ordering of manipulations is CLAIM-tmp1xkp8; the
+cost asymmetry is CLAIM-tmp576hi.

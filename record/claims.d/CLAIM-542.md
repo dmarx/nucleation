@@ -59,6 +59,7 @@ summary: >-
   less decisive against noise. [CLAIM-345](CLAIM-345.md) holds the cost formula and not
   the allocation across channels.
 ---
+<!-- inactive-ok-file: CLAIM-tmp576hi CLAIM-tmpq4vl8 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: NOTE-1536 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 <!-- inactive-ok-file: LIT-1997 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
@@ -137,3 +138,15 @@ neural noise generally is.
 ## Note of 2026-11-05: the constraint-architecture readings
 
 Murray and Sastry ([NOTE-1622](../notes.d/NOTE-1622.md)), from the pasted synthesis on constraint architectures, support the claim in kind, from nonlinear control: that a driftless system is controllable says nothing of which inputs reach a direction or how much cycling it takes, motion along higher brackets needing more cycles. It is the same family as [CLAIM-345](CLAIM-345.md), outside the linear setting the claim works in. The paper computes no least energy beyond the first-order case, says nothing of Lyapunov exponents or noise, and does not separate an agent's own channel from an outside party's. No status changes.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A builds on this claim: let the channel gains depend on the governing
+arrangement, B_s(g) and B_e(g). That separates three things: controlling
+the state; controlling the allocation of influence through g; and
+controlling who may change g, a constitutional question. CLAIM-354 already
+considers slow variables that change channel gains. The configuration-as-
+state claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry, and CLAIM-tmpq4vl8 is its
+local form. A's illustration, checked by the assistant: with an outside
+channel's gain four times the individual's, the individual needs sixteen
+times the effort for the same unit displacement (CLAIM-tmp576hi).

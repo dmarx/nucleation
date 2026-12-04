@@ -238,3 +238,13 @@ What the three readings support, weighed in [ARG-139](../arguments.d/ARG-139.md)
   of descent, which is [THEORY-082](../theory.d/THEORY-082.md)'s point that steepest descent is defined
   only relative to a metric. Written as `corroborates`, weak.
 
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A gives the J-space results (THEORY-865) as an empirical counterpart:
+components carrying little activation variance carried most of the causal
+effect on report. A lists metrics that rank directions differently:
+activation covariance, a consumer's Jacobian norm, the predictive Fisher,
+the loss Hessian and the controllability Gramian. A notes the
+generalized-Gauss–Newton split of the loss Hessian, JᵀH_ℓJ plus the
+curvature of the map. Its conclusion: the organization of influence cannot
+be read off the geometry of representation.

@@ -91,6 +91,7 @@ summary: >-
 bears_on:
 - QUESTION-423
 ---
+<!-- inactive-ok-file: CLAIM-tmpq4vl8 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-609: Bond stiffness never redirects zero-mode force
 
@@ -115,3 +116,13 @@ Take Rocks and Mehta's setting ([NOTE-1557](../notes.d/NOTE-1557.md)). The compa
 ## Bearing
 
 It sharpens the reading of Rocks and Mehta ([THEORY-1414](../theory.d/THEORY-1414.md)). Their two worked networks show the localization, and this result says why it must happen whenever prestress acts transversely on a zero mode. It also qualifies the record's mechanical analogy for [CLAIM-345](CLAIM-345.md): which force excites a mode depends on prestress, not on stiffness.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A takes this claim as a physical model of retained organization
+redirecting susceptibility. Which force couples to a zero mode is set by
+prestress, an established relation in the network, not by bond stiffness.
+A's organizational analogue: a commitment or acquired regulatory
+structure can make an otherwise inconsequential intervention effective,
+which changing component strengths does not reproduce. The local
+formalization is CLAIM-tmpq4vl8.
