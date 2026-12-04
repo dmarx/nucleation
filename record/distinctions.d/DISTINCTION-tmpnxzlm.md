@@ -42,7 +42,11 @@ tells_apart: >-
   intervening on the granting relation and seeing whether the demand still
   settles them would separate the two. Granted without practical:
   CLAIM-1616's formal amendment authority that is not affordable or
-  effective. Granted against legitimate: DISTINCTION-015's "An institution
+  effective, and sovereignty's (TERM-tmpyqeyi) institution that "can
+  formally reserve ultimate authority to its members while its practical
+  organization leaves them unable to use it". Practical against
+  legitimate: sovereignty's actor who can "gain effective control without
+  legitimate authority". Granted against legitimate: DISTINCTION-015's "An institution
   can grant a permission it lacks sufficient normative grounds to grant".
   The record holds no CASE that separates all four; CASE-325 models one
   arrangement of authority and does not separate them.
@@ -61,7 +65,7 @@ line:
 - will-organization
 - rightful-power
 ---
-<!-- inactive-ok-file: TERM-tmpc7rar TERM-tmpr6p5g TERM-213 TERM-214 CLAIM-1616 DISTINCTION-015 TERM-066 TERM-193 CLAIM-1608 CLAIM-746 — Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-tmpc7rar TERM-tmpr6p5g TERM-213 TERM-214 CLAIM-1616 DISTINCTION-015 TERM-tmpyqeyi TERM-066 TERM-193 CLAIM-1608 CLAIM-746 — Proposed or new; entries this filing cites as open -->
 
 # DISTINCTION-tmpnxzlm: Practical authority, a grant of authority, claimed precedence and legitimate jurisdiction can each come apart
 
@@ -89,8 +93,9 @@ Each pair, by the entry that shows it can part:
 | | comes apart by |
 |---|---|
 | claimed, granted | [CLAIM-283](../claims.d/CLAIM-283.md): control claimed and not granted, granted and not claimed |
-| granted, practical | [TERM-101](../terms.d/TERM-101.md)'s facilitation test, for practical authority without a grant; [CLAIM-1616](../claims.d/CLAIM-1616.md), for a grant without it |
+| granted, practical | [TERM-101](../terms.d/TERM-101.md)'s facilitation test, for practical authority without a grant; [CLAIM-1616](../claims.d/CLAIM-1616.md), for a grant without it; TERM-tmpyqeyi, for ultimate authority formally reserved to members whose practical organization leaves them unable to use it |
 | granted, legitimate | [DISTINCTION-015](DISTINCTION-015.md): a grant without sufficient normative grounds |
+| practical, legitimate | TERM-tmpyqeyi: effective control gained without legitimate authority |
 | claimed, practical | [CLAIM-1465](../claims.d/CLAIM-1465.md): a signal that stays intact and loses practical authority to a strengthened competing claim |
 
 The routes to practical authority without a grant are the capture terms:

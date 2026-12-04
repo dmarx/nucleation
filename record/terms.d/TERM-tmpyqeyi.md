@@ -26,7 +26,7 @@ summary: >-
   separates effective from rightful supremacy as power from authority. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp1jvkh TERM-124 TERM-128 THEORY-tmpiet8o — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-tmp1jvkh TERM-124 TERM-128 THEORY-tmpiet8o TERM-tmpr6p5g TERM-tmpc7rar TERM-213 DISTINCTION-tmpnxzlm — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-tmpyqeyi: sovereignty
 
@@ -59,3 +59,28 @@ every consequence of their acts for others. The autonomy claim filed in the pull
 holds that autonomy does not need sovereignty; [CLAIM-tmp1jvkh](../claims.d/CLAIM-tmp1jvkh.md) uses the
 term for a purpose's supremacy. [TERM-124](TERM-124.md) (domination) and [TERM-128](TERM-128.md)
 (normative governability) constrain the rightful sense. The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-04: its senses in the record's terms for authority
+
+Authority (TERM-tmpr6p5g), restated on 2026-12-04, is a capacity with two
+senses, practical authority (TERM-tmpc7rar) and granted authority, with
+legitimacy (TERM-213) a judgment on a grant. In those terms, effective
+sovereignty is ultimate practical authority over the domain's governing
+relations, and rightful sovereignty is who, if anyone, would hold
+ultimate legitimate jurisdiction over them. The term's three objects,
+constitutional, regulatory and executive, are what authority is indexed
+to there.
+
+The summary's gloss, which "separates effective from rightful supremacy as
+power from authority", is the political-theory idiom in which authority is
+only the rightful side. The record does not adopt it: its claims, A's
+among them, speak of practical and effective authority throughout, and
+this term's own body speaks of executive or regulatory authority in
+either sense. Read "power" there as practical authority. The wording
+above is A's and stays.
+
+The two divergences under "Why it is needed" are two of the pairs in
+DISTINCTION-tmpnxzlm: authority formally reserved to members who cannot
+use it is a grant without practical authority, and effective control
+gained without legitimate authority is practical authority without
+legitimacy.

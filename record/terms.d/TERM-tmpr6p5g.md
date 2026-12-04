@@ -2,10 +2,14 @@
 status: Proposed
 title: 'authority'
 statement: >-
-  authority, in an organization: the capacity, held in the organization's
-  maintained relations rather than in its holder and whether exercised or
-  not, to settle what the organization decides, classifies, suspends,
-  overrides or revises; it is practical authority (TERM-tmpc7rar) where
+  authority, in an organization, over a declared domain and object: the
+  capacity, held in the organization's maintained relations rather than in
+  its holder and whether exercised or not, to settle what the organization
+  decides, classifies, suspends, overrides or revises there, where the
+  object can be constitutional (how authority is allocated and revised),
+  regulatory (which demands may govern) or executive (which actions are
+  taken), and authority over one need not carry authority over another; it
+  is practical authority (TERM-tmpc7rar) where
   others' uptake in fact makes a demand settle the matter, and granted
   where it is conferred through a grant (TERM-101), of which a power
   under declared rules is the institutional case; the two can come apart
@@ -20,7 +24,9 @@ history:
     this term: a search of the record found authority used in a granted
     sense, a practical or effective sense, a legitimate sense and an
     epistemic one, and the owner asked whether authority is a capacity.
-    Version 2 makes it a capacity held in relations, with the practical
+    A reading of how the batch filed with it uses the word added that
+    authority is indexed to a domain and object, after sovereignty
+    (TERM-tmpyqeyi). Version 2 makes it a capacity held in relations, with the practical
     and the granted as its senses and legitimacy a judgment on a grant;
     how they differ is DISTINCTION-tmpnxzlm. Version 1 read: the
     maintained relations that settle which demands or processes may
@@ -46,16 +52,36 @@ summary: >-
   one. The wording is the assistant's (Claude, in this session); adopting
   it is the owner's call. The concern is A's.
 ---
-<!-- inactive-ok-file: TERM-129 TERM-213 TERM-214 TERM-tmpc7rar DISTINCTION-tmpnxzlm CLAIM-1616 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-129 TERM-213 TERM-214 TERM-tmpc7rar DISTINCTION-tmpnxzlm CLAIM-1616 TERM-tmpyqeyi TERM-tmpsox9y TERM-tmp312de — Proposed, Rejected or new; entries this filing cites as open -->
 
 # TERM-tmpr6p5g: authority
 
 ## The term
 
-Authority, in an organization: the capacity, held in the organization's
-maintained relations rather than in its holder and whether exercised or
-not, to settle what the organization decides, classifies, suspends,
-overrides or revises.
+Authority, in an organization, over a declared domain and object: the
+capacity, held in the organization's maintained relations rather than in
+its holder and whether exercised or not, to settle what the organization
+decides, classifies, suspends, overrides or revises there.
+
+## What it is over
+
+Authority is indexed, as sovereignty (TERM-tmpyqeyi) is: to a domain and
+to an object within it. Sovereignty's three objects are the main ones:
+
+- **constitutional**: how authority is allocated, constrained and revised;
+- **regulatory**: which intentions, demands and signals may govern
+  activity;
+- **executive**: which actions are taken.
+
+Authority over one need not carry authority over another: A's example is
+an individual holding "executive authority without regulatory authority,
+or regulatory authority without authority over the conditions on which it
+can be withdrawn". Other terms name authority over a particular object:
+representational jurisdiction (TERM-tmpsox9y), over which distinctions
+become operational, and governance (TERM-tmp312de), over how an
+organization's arrangements develop.
+
+## Its senses
 
 - **Practical authority** ([TERM-tmpc7rar](TERM-tmpc7rar.md)) is the sense in which a demand
   in fact settles the matter, because the rest of the organization takes
