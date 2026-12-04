@@ -14,13 +14,13 @@ summary: >-
   of Evaluation", which A added to the factorization later in the same
   paste. Works IV, XIII and XIV are the held works governance-of-possibility,
   organizational-origins-of-misalignment and
-  from-obstruction-to-reorganization. Membership follows ADR-104's rule;
+  from-obstruction-to-reorganization. Membership follows [ADR-104](ADR-104.md)'s rule;
   sixteen memberships of fourteen held claims are the first application.
   Not taken: A's five books, its publication waves, its seven-way typing of
   membership, and renaming governance-of-becoming as the program; those are
   set out for the owner.
 ---
-<!-- inactive-ok-file: CLAIM-1607 CLAIM-1624 CLAIM-1627 CLAIM-1631 CLAIM-1639 CLAIM-1672 CLAIM-557 CLAIM-889 CLAIM-068 CLAIM-350 — Proposed; members of the works, cited as members whatever their standing -->
+<!-- inactive-ok-file: CLAIM-1607 CLAIM-1624 CLAIM-1627 CLAIM-1631 CLAIM-1639 CLAIM-1672 CLAIM-889 CLAIM-068 — Proposed; members of the works, cited as members whatever their standing -->
 
 # ADR-tmph9027: Works are added for the components of the owner-requested factorization of the research program: eleven of its fourteen works, its formal companion and its later work on evaluation; three components are held works
 
@@ -89,23 +89,23 @@ claims are marshalled into, and a view over the argument, not its owner.
 
   | Work | Section | Member |
   |---|---|---|
-  | identity-and-development-of-organization | §6, individuation of obstructions | CLAIM-1627 |
-  | identity-and-development-of-organization | §7, differentiation and self-formation | CLAIM-532 |
-  | theory-of-distinctions | §2, sufficiency as factorization | CLAIM-350 |
-  | theory-of-distinctions | §3, observing splits, acting merges | CLAIM-557 |
-  | organization-of-inquiry | §1, inquiry as specification | CLAIM-470 |
-  | contracts-we-become | §5 and §10, operational standing settles nothing normative | CLAIM-1631 |
-  | architecture-of-will | the comparison under interventions on authority | CLAIM-889 |
-  | developmental-justice | §9, justice through development | CLAIM-1607 |
-  | rightful-power | §6, the throughput of rights | CLAIM-1624 |
-  | justificatory-stewardship | the central argument | CLAIM-1672 |
-  | organization-of-ignorance | §9, protected evidence enables correction and can entrench error | CLAIM-1183, CLAIM-1185 |
-  | governance-of-memory | §5, operational against developmental adequacy | CLAIM-1639 |
-  | memes-that-make-worlds | §2, convergence and drift | CLAIM-068 |
-  | mathematics-of-governable-organization | observation and representation; compatibility geometry | CLAIM-350, CLAIM-1627 |
+  | identity-and-development-of-organization | §6, individuation of obstructions | [CLAIM-1627](../claims.d/CLAIM-1627.md) |
+  | identity-and-development-of-organization | §7, differentiation and self-formation | [CLAIM-532](../claims.d/CLAIM-532.md) |
+  | theory-of-distinctions | §2, sufficiency as factorization | [CLAIM-350](../claims.d/CLAIM-350.md) |
+  | theory-of-distinctions | §3, observing splits, acting merges | [CLAIM-557](../claims.d/CLAIM-557.md) |
+  | organization-of-inquiry | §1, inquiry as specification | [CLAIM-470](../claims.d/CLAIM-470.md) |
+  | contracts-we-become | §5 and §10, operational standing settles nothing normative | [CLAIM-1631](../claims.d/CLAIM-1631.md) |
+  | architecture-of-will | the comparison under interventions on authority | [CLAIM-889](../claims.d/CLAIM-889.md) |
+  | developmental-justice | §9, justice through development | [CLAIM-1607](../claims.d/CLAIM-1607.md) |
+  | rightful-power | §6, the throughput of rights | [CLAIM-1624](../claims.d/CLAIM-1624.md) |
+  | justificatory-stewardship | the central argument | [CLAIM-1672](../claims.d/CLAIM-1672.md) |
+  | organization-of-ignorance | §9, protected evidence enables correction and can entrench error | [CLAIM-1183](../claims.d/CLAIM-1183.md), [CLAIM-1185](../claims.d/CLAIM-1185.md) |
+  | governance-of-memory | §5, operational against developmental adequacy | [CLAIM-1639](../claims.d/CLAIM-1639.md) |
+  | memes-that-make-worlds | §2, convergence and drift | [CLAIM-068](../claims.d/CLAIM-068.md) |
+  | mathematics-of-governable-organization | observation and representation; compatibility geometry | [CLAIM-350](../claims.d/CLAIM-350.md), [CLAIM-1627](../claims.d/CLAIM-1627.md) |
 
   Entries that open pull requests annotate were passed over, among them
-  CLAIM-761, the stored-work claim §3 of Work I states. The full pass,
+  [CLAIM-761](../claims.d/CLAIM-761.md), the stored-work claim §3 of Work I states. The full pass,
   work by work, and the membership of the paste's own claims in
   developmental-dynamics-of-evaluation follow once those merge.
 
