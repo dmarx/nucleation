@@ -70,25 +70,25 @@ extractive and productive models; goal imagination.
 
 ## Bearing on the record
 
-- **QUESTION-558 (background; mild contrast).** It gives a mechanism by which
+- **[QUESTION-558](../questions.d/QUESTION-558.md) (background; mild contrast).** It gives a mechanism by which
   a goal repertoire moves beyond what its own past predicts: recombining
   borrowed linguistic structure. That movement is scaffolded socially, not
   inferred by the agent.
-- **CLAIM-1575 (illustration only).** Acquiring language changes the
+- **[CLAIM-1575](../claims.d/CLAIM-1575.md) (illustration only).** Acquiring language changes the
   distribution of goals reached, opening goals unreachable before. That is
   the claim's case of a capability that opens new questions. Nothing is
   measured.
-- **CLAIM-1580 (background).** The nearest analogue is an external
+- **[CLAIM-1580](../claims.d/CLAIM-1580.md) (background).** The nearest analogue is an external
   predictor: cultural models used to bias goal selection "towards more
   feasible, interesting, or valuable options" (p. 10).
-- **LIT-3295, THEORY-2318 (contrast).** Both use auxiliary targets to shape a
+- **[LIT-3295](../literature.d/LIT-3295.md), [THEORY-2318](../theory.d/THEORY-2318.md) (contrast).** Both use auxiliary targets to shape a
   representation. Here the targets are internalized from culture; in
   Veeriah et al. they are meta-learned through a main-task loss.
-- **CLAIM-1423 (open flank).** The paper does not say what criterion selects
+- **[CLAIM-1423](../claims.d/CLAIM-1423.md) (open flank).** The paper does not say what criterion selects
   among imagined goals beyond intrinsic motivation and cultural bias, nor
   whether that criterion develops.
-- **Neighbours found on recheck.** CLAIM-356 (exogenous objectives becoming
-  one's own), CLAIM-754, CLAIM-756, QUESTION-495, CLAIM-1352.
+- **Neighbours found on recheck.** [CLAIM-356](../claims.d/CLAIM-356.md) (exogenous objectives becoming
+  one's own), [CLAIM-754](../claims.d/CLAIM-754.md), [CLAIM-756](../claims.d/CLAIM-756.md), [QUESTION-495](../questions.d/QUESTION-495.md), [CLAIM-1352](../claims.d/CLAIM-1352.md).
 
 ## Limitations
 

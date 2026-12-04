@@ -27,7 +27,7 @@ summary: >-
   feedback adds no expected utility and sequential design equals batch
   design.
 ---
-<!-- inactive-ok-file: CLAIM-756 THEORY-2261 THEORY-2016 CLAIM-520 THEORY-2263 THEORY-2313 CASE-421 LIT-1675 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
+<!-- inactive-ok-file: CLAIM-756 THEORY-2261 THEORY-2016 THEORY-2263 THEORY-2313 LIT-1675 — Proposed, Deferred, Unfetched or new; entries this reading bears on, cited as open -->
 
 # NOTE-tmpeulvb: Huan, Jagalur and Marzouk — sequential design combines lookahead and feedback, and in linear-Gaussian models feedback is worth nothing
 
@@ -82,27 +82,27 @@ submodularity of criteria.
 
 ## Bearing on the record
 
-- **THEORY-956 (supports).** It reproduces Bayes D as EIG and quadratic loss
+- **[THEORY-956](../theory.d/THEORY-956.md) (supports).** It reproduces Bayes D as EIG and quadratic loss
   as Bayes A. It also gives, independently, the clause that sequential
   design gains nothing in the linear-Gaussian case (p. 88), in a more general
   setting.
-- **THEORY-954, NOTE-1161 (supports).** The survey calls the prior-averaged
+- **[THEORY-954](../theory.d/THEORY-954.md), [NOTE-1161](NOTE-1161.md) (supports).** The survey calls the prior-averaged
   log-det criterion "rather imprecise" and best viewed as an approximation
-  of an expected utility. It corroborates C7 of NOTE-1161.
-- **CLAIM-572 (contrast).** A related moral in another setting. Greedy loses
+  of an expected utility. It corroborates C7 of [NOTE-1161](NOTE-1161.md).
+- **[CLAIM-572](../claims.d/CLAIM-572.md) (contrast).** A related moral in another setting. Greedy loses
   to sequential design in one example, but there is no shared
   observe-and-act budget.
-- **THEORY-2261 (parallel).** Belief state plus physical state parallels the
+- **[THEORY-2261](../theory.d/THEORY-2261.md) (parallel).** Belief state plus physical state parallels the
   extended state of dual control. The survey has no performance term and does
   not mention dual control.
-- **CLAIM-756 (formal precedent, limited).** The Bellman recursion values a
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (formal precedent, limited).** The Bellman recursion values a
   design by its effect on the value of later designs. That effect is on
   information, not cost, and in the linear-Gaussian case it can all be
   planned in batch.
-- **LIT-1675 (background).** The survey credits the decision-theoretic
+- **[LIT-1675](../literature.d/LIT-1675.md) (background).** The survey credits the decision-theoretic
   justification of Lindley's criterion to Bernardo (1979).
-- **Neighbours found on recheck.** THEORY-1395, THEORY-2016, CLAIM-520,
-  THEORY-2263, THEORY-2313 and CASE-421 (the recursive-least-squares items
+- **Neighbours found on recheck.** [THEORY-1395](../theory.d/THEORY-1395.md), [THEORY-2016](../theory.d/THEORY-2016.md), [CLAIM-520](../claims.d/CLAIM-520.md),
+  [THEORY-2263](../theory.d/THEORY-2263.md), [THEORY-2313](../theory.d/THEORY-2313.md) and [CASE-421](../cases.d/CASE-421.md) (the recursive-least-squares items
   the exchange points to).
 
 ## Limitations

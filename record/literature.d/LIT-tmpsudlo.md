@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmpqiqzf) from the author's copy on Stuart Russell's
+  read 2026-12-04 ([NOTE-tmpqiqzf](../notes.d/NOTE-tmpqiqzf.md)) from the author's copy on Stuart Russell's
   Berkeley publications page; worth reading for the value of computation,
   which values a computation by its effect on the action eventually taken,
   including through the later computations it enables, and for the myopic
-  approximations that drop that effect (THEORY-tmpai69u)
+  approximations that drop that effect ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md))
 title: 'Principles of metareasoning'
 version: 2
 history:
@@ -57,7 +57,7 @@ summary: >-
 
 Russell, S., & Wefald, E. (1991). Principles of metareasoning. Artificial Intelligence, 49(1–3), 361–395. doi:10.1016/0004-3702(91)90015-C.
 
-Read in NOTE-tmpqiqzf; its account is THEORY-tmpai69u.
+Read in [NOTE-tmpqiqzf](../notes.d/NOTE-tmpqiqzf.md); its account is [THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md).
 
 ## Key takeaways
 
@@ -66,4 +66,4 @@ Read in NOTE-tmpqiqzf; its account is THEORY-tmpai69u.
 
 ## Standing in the record
 
-Read because the exchange proposes extending the value of computation to its effect on later computation. Within one decision the definition already does that; across episodes, for learning and compilation, the paper names the case and defers it (NOTE-tmpqiqzf).
+Read because the exchange proposes extending the value of computation to its effect on later computation. Within one decision the definition already does that; across episodes, for learning and compilation, the paper names the case and defers it ([NOTE-tmpqiqzf](../notes.d/NOTE-tmpqiqzf.md)).

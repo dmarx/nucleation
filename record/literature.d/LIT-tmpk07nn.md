@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmpfec4q) from arXiv 1910.07224v1 and the PMLR copy;
+  read 2026-12-04 ([NOTE-tmpfec4q](../notes.d/NOTE-tmpfec4q.md)) from arXiv 1910.07224v1 and the PMLR copy;
   worth reading as ALP-GMM, a teacher sampling a continuous space of
   environments by the student's absolute learning progress, robust to
-  unfeasible regions, and valuing regions only by present progress (THEORY-tmpyf4tu)
+  unfeasible regions, and valuing regions only by present progress ([THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md))
 title: 'Teacher algorithms for curriculum learning of Deep RL in continuously parameterized environments'
 version: 2
 history:
@@ -54,7 +54,7 @@ summary: >-
 
 Portelas, R., Colas, C., Hofmann, K., & Oudeyer, P.-Y. (2020). Teacher algorithms for curriculum learning of deep RL in continuously parameterized environments. CoRL 2019, PMLR 100. arXiv:1910.07224.
 
-Read in NOTE-tmpfec4q; its account is THEORY-tmpyf4tu.
+Read in [NOTE-tmpfec4q](../notes.d/NOTE-tmpfec4q.md); its account is [THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md).
 
 ## Key takeaways
 
@@ -63,4 +63,4 @@ Read in NOTE-tmpfec4q; its account is THEORY-tmpyf4tu.
 
 ## Standing in the record
 
-Read as a comparator the exchange names for automatic curriculum learning. Its Appendix A unlocking toy could be altered so that unlocking practice yields no reward, which would separate present-progress valuation from developmental value (NOTE-tmpfec4q).
+Read as a comparator the exchange names for automatic curriculum learning. Its Appendix A unlocking toy could be altered so that unlocking practice yields no reward, which would separate present-progress valuation from developmental value ([NOTE-tmpfec4q](../notes.d/NOTE-tmpfec4q.md)).

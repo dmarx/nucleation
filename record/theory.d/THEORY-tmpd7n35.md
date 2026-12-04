@@ -30,7 +30,7 @@ source:
 bears_on:
 - QUESTION-558
 summary: >-
-  Bachman et al. (2017), LIT-tmpel952, read in NOTE-tmphp0rr. Empirical.
+  Bachman et al. (2017), [LIT-tmpel952](../literature.d/LIT-tmpel952.md), read in [NOTE-tmphp0rr](../notes.d/NOTE-tmphp0rr.md). Empirical.
   Cited in the exchange on developmental active learning the owner pasted
   on 2026-12-04 as a precedent for learning an acquisition policy
   directly, against explicit developmental prediction; the learner it
@@ -41,7 +41,7 @@ summary: >-
 
 ## Source
 
-Bachman, P., Sordoni, A., & Trischler, A. (2017). Learning algorithms for active learning. ICML, PMLR 70, 301–310. arXiv:1708.00088. Read in NOTE-tmphp0rr.
+Bachman, P., Sordoni, A., & Trischler, A. (2017). Learning algorithms for active learning. ICML, PMLR 70, 301–310. arXiv:1708.00088. Read in [NOTE-tmphp0rr](../notes.d/NOTE-tmphp0rr.md).
 
 ## What was shown
 

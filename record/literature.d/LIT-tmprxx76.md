@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmplg7dz) from arXiv 2304.08151v1; worth reading for the
+  read 2026-12-04 ([NOTE-tmplg7dz](../notes.d/NOTE-tmplg7dz.md)) from arXiv 2304.08151v1; worth reading for the
   separation of parameter information from predictive information in
   active learning, and for EPIG, the expected information a label gives
-  about predictions on a supplied target input distribution (THEORY-tmpbstvu)
+  about predictions on a supplied target input distribution ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md))
 title: 'Prediction-Oriented Bayesian Active Learning'
 version: 2
 history:
@@ -52,7 +52,7 @@ summary: >-
 
 Bickford Smith, F., Kirsch, A., Farquhar, S., Gal, Y., Foster, A., & Rainforth, T. (2023). Prediction-oriented Bayesian active learning. AISTATS, PMLR 206. arXiv:2304.08151.
 
-Read in NOTE-tmplg7dz; its account is THEORY-tmpbstvu.
+Read in [NOTE-tmplg7dz](../notes.d/NOTE-tmplg7dz.md); its account is [THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md).
 
 ## Key takeaways
 
@@ -61,4 +61,4 @@ Read in NOTE-tmplg7dz; its account is THEORY-tmpbstvu.
 
 ## Standing in the record
 
-Read because the exchange builds an endogenous-target extension on it. EPIG with a fixed target is the special case CLAIM-1575 names, utility under the present distribution; the extension is the exchange's own (NOTE-tmplg7dz).
+Read because the exchange builds an endogenous-target extension on it. EPIG with a fixed target is the special case [CLAIM-1575](../claims.d/CLAIM-1575.md) names, utility under the present distribution; the extension is the exchange's own ([NOTE-tmplg7dz](../notes.d/NOTE-tmplg7dz.md)).

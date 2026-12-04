@@ -31,7 +31,7 @@ source:
 bears_on:
 - QUESTION-495
 summary: >-
-  Golovin and Krause (2011), LIT-tmp9x2or, read in NOTE-tmpdek35 from
+  Golovin and Krause (2011), [LIT-tmp9x2or](../literature.d/LIT-tmp9x2or.md), read in [NOTE-tmpdek35](../notes.d/NOTE-tmpdek35.md) from
   arXiv v5. Demonstrated. The deterministic case is classical
   submodularity; the adaptive results are the paper's own. It gives no
   condition under which a particular complementarity defeats greedy,
@@ -43,7 +43,7 @@ summary: >-
 
 ## Source
 
-Golovin, D., & Krause, A. (2011). Adaptive submodularity: theory and applications in active learning and stochastic optimization. Journal of Artificial Intelligence Research, 42, 427–486. arXiv:1003.3967 (v5, 2017). Read in NOTE-tmpdek35.
+Golovin, D., & Krause, A. (2011). Adaptive submodularity: theory and applications in active learning and stochastic optimization. Journal of Artificial Intelligence Research, 42, 427–486. arXiv:1003.3967 (v5, 2017). Read in [NOTE-tmpdek35](../notes.d/NOTE-tmpdek35.md).
 
 ## What was shown
 

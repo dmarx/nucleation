@@ -33,7 +33,7 @@ bears_on:
 - QUESTION-558
 - QUESTION-495
 summary: >-
-  Colas et al. (2022), LIT-tmph3scc, read in NOTE-tmprv7ac from the
+  Colas et al. (2022), [LIT-tmph3scc](../literature.d/LIT-tmph3scc.md), read in [NOTE-tmprv7ac](../notes.d/NOTE-tmprv7ac.md) from the
   authors' manuscript. Interpretive: a Perspective with no new
   experiments. It treats questions only as goals, so the separation of
   question space from goal space in the exchange on developmental active
@@ -44,7 +44,7 @@ summary: >-
 
 ## Source
 
-Colas, C., Karch, T., Moulin-Frier, C., & Oudeyer, P.-Y. (2022). Language and culture internalization for human-like autotelic AI. Nature Machine Intelligence, 4, 1068–1076. doi:10.1038/s42256-022-00591-4. arXiv:2206.01134. Read in NOTE-tmprv7ac.
+Colas, C., Karch, T., Moulin-Frier, C., & Oudeyer, P.-Y. (2022). Language and culture internalization for human-like autotelic AI. Nature Machine Intelligence, 4, 1068–1076. doi:10.1038/s42256-022-00591-4. arXiv:2206.01134. Read in [NOTE-tmprv7ac](../notes.d/NOTE-tmprv7ac.md).
 
 ## What was shown
 

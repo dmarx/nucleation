@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read in part 2026-12-04 (NOTE-tmpeulvb) from arXiv 2407.16212v2; worth reading
+  read in part 2026-12-04 ([NOTE-tmpeulvb](../notes.d/NOTE-tmpeulvb.md)) from arXiv 2407.16212v2; worth reading
   as a survey of design criteria and of sequential design as a belief-
   state MDP, and for the result that in linear-Gaussian models feedback
-  adds nothing, so sequential and batch design coincide (THEORY-tmpnepsm)
+  adds nothing, so sequential and batch design coincide ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md))
 title: 'Optimal experimental design: Formulations and computations'
 version: 2
 history:
@@ -52,7 +52,7 @@ summary: >-
 
 Huan, X., Jagalur, J., & Marzouk, Y. (2024). Optimal experimental design: formulations and computations. Acta Numerica, 33, 715–840. doi:10.1017/S0962492924000023. arXiv:2407.16212.
 
-Read in NOTE-tmpeulvb; its account is THEORY-tmpnepsm.
+Read in [NOTE-tmpeulvb](../notes.d/NOTE-tmpeulvb.md); its account is [THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md).
 
 ## Key takeaways
 
@@ -61,4 +61,4 @@ Read in NOTE-tmpeulvb; its account is THEORY-tmpnepsm.
 
 ## Standing in the record
 
-Read because the exchange cites it for its linear-Gaussian update and for non-myopic design. The survey's own result is that the exchange's linear-Gaussian example of a design "transforming susceptibility" can be planned entirely in advance (NOTE-tmpeulvb).
+Read because the exchange cites it for its linear-Gaussian update and for non-myopic design. The survey's own result is that the exchange's linear-Gaussian example of a design "transforming susceptibility" can be planned entirely in advance ([NOTE-tmpeulvb](../notes.d/NOTE-tmpeulvb.md)).

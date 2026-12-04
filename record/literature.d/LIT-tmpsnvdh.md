@@ -1,10 +1,10 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmpszy4f) from arXiv 2103.02438v2; worth reading for
+  read 2026-12-04 ([NOTE-tmpszy4f](../notes.d/NOTE-tmpszy4f.md)) from arXiv 2103.02438v2; worth reading for
   total expected information gain as a function of a design policy, which
   lets a policy trained before the experiment trade one step's information
-  for the total (THEORY-tmpigkf5)
+  for the total ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md))
 title: 'Deep Adaptive Design: Amortizing Sequential Bayesian Experimental Design'
 version: 2
 history:
@@ -50,7 +50,7 @@ summary: >-
 
 Foster, A., Ivanova, D. R., Malik, I., & Rainforth, T. (2021). Deep adaptive design: amortizing sequential Bayesian experimental design. ICML, PMLR 139. arXiv:2103.02438.
 
-Read in NOTE-tmpszy4f; its account is THEORY-tmpigkf5.
+Read in [NOTE-tmpszy4f](../notes.d/NOTE-tmpszy4f.md); its account is [THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md).
 
 ## Key takeaways
 
@@ -59,4 +59,4 @@ Read in NOTE-tmpszy4f; its account is THEORY-tmpigkf5.
 
 ## Standing in the record
 
-Read because the exchange cites it for non-myopic design. Its non-myopia is lookahead over the beliefs of a learner whose model and update rule never change, which is the case the exchange wants to go beyond (NOTE-tmpszy4f).
+Read because the exchange cites it for non-myopic design. Its non-myopia is lookahead over the beliefs of a learner whose model and update rule never change, which is the case the exchange wants to go beyond ([NOTE-tmpszy4f](../notes.d/NOTE-tmpszy4f.md)).

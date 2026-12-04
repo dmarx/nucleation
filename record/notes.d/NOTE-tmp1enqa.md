@@ -70,21 +70,21 @@ variants; cold and warm start.
 
 ## Bearing on the record
 
-- **CLAIM-1575 (contrast).** It values each label only under the present,
+- **[CLAIM-1575](../claims.d/CLAIM-1575.md) (contrast).** It values each label only under the present,
   fixed test distribution. That is the special case where present and
   future valuation coincide, which holds by construction in pool-based
   learning with a fixed test set.
-- **CLAIM-756 (contrast).** It represents the myopic valuation CLAIM-756
+- **[CLAIM-756](../claims.d/CLAIM-756.md) (contrast).** It represents the myopic valuation [CLAIM-756](../claims.d/CLAIM-756.md)
   argues against, and is not evidence either way.
-- **CLAIM-1580 (background).** A learned, transferable model of an
+- **[CLAIM-1580](../claims.d/CLAIM-1580.md) (background).** A learned, transferable model of an
   acquisition's consequence, conditioned on the learner's state. What it
   predicts is a scalar change on a fixed question set, not a moving
   distribution.
-- **THEORY-2045, LIT-2799 (supports).** It restates Settles's caveats with
+- **[THEORY-2045](../theory.d/THEORY-2045.md), [LIT-2799](../literature.d/LIT-2799.md) (supports).** It restates Settles's caveats with
   evidence of its own: uncertainty sampling fails under class imbalance and
   on XOR-like tasks. Its iterative variant answers the selection-bias caveat.
-- **Neighbours found on recheck.** CLAIM-754 (the change measured is on the
-  operational frontier only), CLAIM-758, THEORY-1260 and THEORY-1249 (a
+- **Neighbours found on recheck.** [CLAIM-754](../claims.d/CLAIM-754.md) (the change measured is on the
+  operational frontier only), [CLAIM-758](../claims.d/CLAIM-758.md), [THEORY-1260](../theory.d/THEORY-1260.md) and [THEORY-1249](../theory.d/THEORY-1249.md) (a
   rival to the premise that a policy can be competent without an extractable
   model).
 

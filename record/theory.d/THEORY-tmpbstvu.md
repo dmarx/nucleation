@@ -30,20 +30,19 @@ bears_on:
 - QUESTION-558
 - QUESTION-495
 summary: >-
-  Bickford Smith et al. (2023), LIT-tmprxx76, read in NOTE-tmplg7dz.
+  Bickford Smith et al. (2023), [LIT-tmprxx76](../literature.d/LIT-tmprxx76.md), read in [NOTE-tmplg7dz](../notes.d/NOTE-tmplg7dz.md).
   Empirical: one demonstrated example and classification experiments. The
   target distribution is fixed by the practitioner, so the criterion is
-  CLAIM-1575's present-distribution special case; the endogenous-target
+  [CLAIM-1575](../claims.d/CLAIM-1575.md)'s present-distribution special case; the endogenous-target
   extension proposed in the exchange on developmental active learning the
   owner pasted on 2026-12-04 is not in the paper.
 ---
-<!-- inactive-ok-file: CLAIM-1575 — Proposed or new; entries this account is set against -->
 
 # THEORY-tmpbstvu: Information about a model's parameters can grow without limit while information about its predictions vanishes, so acquisition should target predictions on a supplied target distribution
 
 ## Source
 
-Bickford Smith, F., Kirsch, A., Farquhar, S., Gal, Y., Foster, A., & Rainforth, T. (2023). Prediction-oriented Bayesian active learning. AISTATS, PMLR 206. arXiv:2304.08151. Read in NOTE-tmplg7dz.
+Bickford Smith, F., Kirsch, A., Farquhar, S., Gal, Y., Foster, A., & Rainforth, T. (2023). Prediction-oriented Bayesian active learning. AISTATS, PMLR 206. arXiv:2304.08151. Read in [NOTE-tmplg7dz](../notes.d/NOTE-tmplg7dz.md).
 
 ## What was shown
 
