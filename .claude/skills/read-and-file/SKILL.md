@@ -429,8 +429,8 @@ synthesis as well.
   turns to codes stays in the curation entry, and nowhere else. A line
   needs no synthesis (ADR-162), so the filing does not revise the
   syntheses of the lines it advanced. Its new entries carry their lines,
-  and each line's generated view
-  (`python3 -I scratch/formal/line_view.py <line>`) shows them. Where the
+  and each line's generated page (`docs/lines/<line>.md`, which luria
+  renders on the default branch) shows them. Where the
   exchange gives a reading of a line that its relations do not carry,
   file it as a claim, or as a synthesis of that scope if it needs a home
   of its own.

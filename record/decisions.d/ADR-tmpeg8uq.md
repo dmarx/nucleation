@@ -1,7 +1,16 @@
 ---
-status: Proposed
+status: Active
 title: 'A work has a page generated from its members'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Adopted by the owner on 2026-12-04: "adopt the ADRs, merge the stack".
+    The work's page is rendered from the shared map template since the
+    decision that moves the line view into luria (ADR-tmpuvwt9), adopted
+    with it; this decision's sections are that template's, read through
+    luria 1.15's relations from either side.
 tags:
 - record
 date: '2026-12-04'

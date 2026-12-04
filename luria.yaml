@@ -2983,8 +2983,15 @@ views:
   style-guide:
     template: record/views.d/style-guide.md.j2
     output: docs/style-guide.md
-  # A page per work: the map of a manuscript-in-waiting, one template
-  # rendered once per term of `works` (luria 1.14, `each:`).
+  # A page per line: the map of a line (ADR-162), one template rendered
+  # once per term of `lines` (`each:`). It replaces
+  # scratch/formal/line_view.py.
+  line:
+    each: lines
+    template: record/views.d/line.md.j2
+    output: docs/lines/{term}.md
+  # A page per work: the map of a manuscript-in-waiting, from the same
+  # template as a line's page.
   work:
     each: works
     template: record/views.d/work.md.j2
