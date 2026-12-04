@@ -53,6 +53,7 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
+<!-- inactive-ok-file: CLAIM-tmpc0y7j CLAIM-tmpfa1gr CLAIM-tmph0r91 TERM-tmp4d909 TERM-tmpfw7re — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
@@ -97,3 +98,20 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
   must be accurate only where the inquiry will go. The assistant's
   [CLAIM-1578](CLAIM-1578.md) takes this to make intelligence relative to a
   trajectory.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+Two turns of the exchange on developmental prediction propose ways to
+measure this claim.
+- **Prediction against measured effects.** Measured effects of
+  acquisitions (TERM-tmpfw7re) are compared with the learner's
+  predictions of them (TERM-tmp4d909, LEAD-tmp5cr8u).
+- **Question distributions.** The distributions reached with and without
+  an acquisition are compared with the predicted one (LEAD-tmpby19j).
+  A calls this the most direct operationalization.
+- **Self-play.** The learner's acquisitions there generate its next
+  problem distribution (CLAIM-tmpfa1gr, LEAD-tmpbawi9).
+
+They date the property within development (CLAIM-tmph0r91) and ask whose
+it is: the researcher's, the network's or the training organization's
+(CLAIM-tmpc0y7j).

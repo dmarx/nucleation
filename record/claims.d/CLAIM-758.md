@@ -102,6 +102,7 @@ uses:
 works:
 - governance-of-possibility
 ---
+<!-- inactive-ok-file: ADR-144 CLAIM-1639 CLAIM-tmpws8dv TERM-164 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2006 THEORY-2015 THEORY-2019 THEORY-2025 THEORY-2027 THEORY-2034 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CASE-294 CLAIM-695 CLAIM-754 THEORY-1353 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -357,3 +358,12 @@ the signature says. A62's analogue, a grammar that grows more efficient
 and harder to change as records accumulate under it, stays the research
 question A calls it. The note is the assistant's (Claude, in this
 session); the quotations are A's. The claim is unchanged.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+A extends overconsolidation from capability to the model of
+capability's development. Training on a present objective can narrow a
+learner's developmental predictions to familiar families, or cut them off
+from use (CLAIM-tmpws8dv). In self-play, equal Elo can hide different
+developmental organization, so A's measures go beyond strength
+(LEAD-tmpbawi9).

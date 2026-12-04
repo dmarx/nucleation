@@ -22,6 +22,7 @@ summary: >-
   ChatGPT's inquiry experiment (A80), filed as a dated note on [CLAIM-754](../claims.d/CLAIM-754.md):
   the test of the inquiry frontier moving apart from the operational one.
 ---
+<!-- inactive-ok-file: TERM-tmph9upm — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-754 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # LEAD-004: Test whether acquired organization changes which probes a learner can afford or chooses to make: random, uncertainty, information-gain, expected-free-energy and cost-aware probe selection after the environment changes, with a forced-probe condition separating inquiry failure from inference failure
@@ -45,3 +46,12 @@ He and colleagues ([THEORY-2092](../theory.d/THEORY-2092.md)) give a concrete pa
 similar present competence (a grokked and a shortcut model) whose later
 acquisition differs, which bears on this lead's unsettled point of what
 counts as the same present competence.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+A's turn on pretraining extends this lead to frozen checkpoints, which
+are periodically given the choice of experiments, observations or
+demonstrations. It names the measure inquiry-policy competence
+(TERM-tmph9upm). The measure is whether the choice improves the conditions
+of later inquiry, not how much uncertainty it reduces. The forced-probe
+control appears as supplying the evidence the learner failed to seek.

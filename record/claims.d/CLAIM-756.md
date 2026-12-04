@@ -62,6 +62,7 @@ summary: >-
   return is part of the best policy. The wording is A's with the filer's
   numbers; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: ADR-144 LEAD-002 THEORY-2075 THEORY-2318 THEORY-tmpcihpv — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2046 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: ARG-120 CASE-295 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -213,3 +214,13 @@ for the final policy to do anything meaningful". The later acquisition is
 the same fixed task, not a different one, and no step with a negative
 direct return is shown inside the best policy. [THEORY-2318](../theory.d/THEORY-2318.md)
 `corroborates` this claim. No status change.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+Two leads would test this claim directly. In the first, an abstraction
+with little present value opens a new problem family, with decoys
+(LEAD-tmp7d75i). The second is counterfactual self-play, whose
+branch F selects positions for predicted long-term developmental utility
+against branch E's immediate progress (LEAD-tmpbawi9). Prioritized level
+replay (THEORY-tmpcihpv) is the valuation by present progress this claim
+argues against.
