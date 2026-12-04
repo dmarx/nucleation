@@ -37,10 +37,10 @@ statement: >-
   sheaves over finite tissues, closure reduces to equalizer or kernel tests
   and cyclic tissues show local-to-global obstructions
 summary: >-
-  Segura's account (LIT-tmpuoxsv), skimmed from the article preview in
-  NOTE-tmp9s5pu: autopoiesis as closure of self-production, boundary
+  Segura's account ([LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md)), skimmed from the article preview in
+  [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md): autopoiesis as closure of self-production, boundary
   included, at a declared scale of viability. Filed as the formal reading
-  behind TERM-tmpziy7v. Its warrant is the paper's own proofs, of which the
+  behind [TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md). Its warrant is the paper's own proofs, of which the
   preview shows Lemma 1's and Proposition 1's.
 ---
 <!-- inactive-ok-file: NOTE-tmp9s5pu TERM-tmpziy7v DISTINCTION-tmpamkfw — new; this filing's work, reading and term -->
@@ -50,8 +50,8 @@ summary: >-
 ## Source
 
 Juan J. Segura (2026), "Autopoiesis as viability-localized self-production
-in a topos", *BioSystems* 265, 105808, LIT-tmpuoxsv, skimmed from the
-publisher's preview in NOTE-tmp9s5pu.
+in a topos", *BioSystems* 265, 105808, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md), skimmed from the
+publisher's preview in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md).
 
 ## The account
 
@@ -75,9 +75,9 @@ a kernel computation that a given model passes or fails.
   j nor T is observable. Whether an organism satisfies the axioms depends
   on a model and a choice of j the paper does not supply.
 - **That autopoiesis gives the system norms of its own.** The axioms are
-  all-or-nothing at a given j, as THEORY-1166 says of autopoiesis
+  all-or-nothing at a given j, as [THEORY-1166](THEORY-1166.md) says of autopoiesis
   generally; the viability modality is the analyst's scale, not the
   system's capacity to regulate itself toward it.
 - **Anything about how an organization forms or changes.** Proposition 2
   shows autopoiesis survives viability-equivalent rewiring; nothing says
-  how a new capacity is acquired (DISTINCTION-tmpamkfw).
+  how a new capacity is acquired ([DISTINCTION-tmpamkfw](../distinctions.d/DISTINCTION-tmpamkfw.md)).

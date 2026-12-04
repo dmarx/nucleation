@@ -123,10 +123,10 @@ mediates. This term's stipulation excludes that case ([QUESTION-tmpbg5hc](../que
 ## Note of 2026-12-04: not autopoiesis
 
 The owner asked on 2026-12-04 whether this term would be better named
-"autopoiesis", pointing to Segura (2026, LIT-tmpuoxsv). It keeps its name.
-Autopoiesis (TERM-tmpziy7v) is a system's continued production of the
+"autopoiesis", pointing to Segura (2026, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md)). It keeps its name.
+Autopoiesis ([TERM-tmpziy7v](TERM-tmpziy7v.md)) is a system's continued production of the
 components and boundary that realize it, which conserves an organization;
 this term is the production of a capacity the agent did not have. The two
-come apart in both directions, and DISTINCTION-tmpamkfw says how to tell
+come apart in both directions, and [DISTINCTION-tmpamkfw](../distinctions.d/DISTINCTION-tmpamkfw.md) says how to tell
 them apart: Segura's closure test for autopoiesis, this term's transfer
 test for self-formation. The definition is unchanged.

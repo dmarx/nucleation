@@ -96,7 +96,7 @@ repair branches that make no difference to viability are discarded there
 - **autopoiesis** — "a network of processes that produces the components
   that regenerate the network and, in doing so, produces a boundary that
   constitutes the system as a unity" (after Varela et al. 1974; Maturana
-  and Varela 1980). Fixed for the record as TERM-tmpziy7v.
+  and Varela 1980). Fixed for the record as [TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md).
 - **viability-local closure** — closure asserted after localization at the
   viability modality, not in the ambient model.
 - **boundary admissibility** — a predicate on boundary states that
@@ -107,50 +107,50 @@ repair branches that make no difference to viability are discarded there
 ## Connections
 
 - **Varela, Maturana and Uribe 1974; Maturana and Varela 1980** (the latter
-  LIT-1656, Unavailable) are the sources of the classic sense it
+  [LIT-1656](../literature.d/LIT-1656.md), Unavailable) are the sources of the classic sense it
   formalizes.
-- **Montévil and Mossio 2015** (LIT-582, read in NOTE-468) is the
+- **Montévil and Mossio 2015** ([LIT-582](../literature.d/LIT-582.md), read in [NOTE-468](NOTE-468.md)) is the
   closure-of-constraints program, which the paper names as related and
   distinct: closure of constraints on processes, where this paper closes
   production with a produced boundary.
 - **Nomura 2001** gave an earlier category-theoretic description in
   Rosen's frame; not held.
-- **LIT-1030**, the same author's "Experimental probes of autopoietic
+- **[LIT-1030](../literature.d/LIT-1030.md)**, the same author's "Experimental probes of autopoietic
   self-maintenance", cites this paper; with "Viability-localized
   autopoiesis II", not held, it is the empirical side the introduction
   defers to a companion manuscript.
 
 ## Bearing on the record
 
-- **TERM-tmpziy7v (autopoiesis).** The term's sense, filed with this
+- **[TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md) (autopoiesis).** The term's sense, filed with this
   reading. The paper is drawn on for the boundary's place in the
   definition and for closure at a declared scale of viability.
-- **DISTINCTION-tmpamkfw (autopoiesis against self-formation).** The
+- **[DISTINCTION-tmpamkfw](../distinctions.d/DISTINCTION-tmpamkfw.md) (autopoiesis against self-formation).** The
   paper's invariance under viability-equivalent rewiring (Proposition 2)
   is the formal form of the point the distinction relies on: autopoiesis
   survives change to the system that leaves its viability-relevant
   organization the same. Nothing in the four axioms asks for a new
-  capacity, which TERM-099 requires.
-- **TERM-070 (organizational closure).** A parallel, not evidence: AP1 is
+  capacity, which [TERM-099](../terms.d/TERM-099.md) requires.
+- **[TERM-070](../terms.d/TERM-070.md) (organizational closure).** A parallel, not evidence: AP1 is
   called organizational closure, but it is closure of production up to
-  viability, while TERM-070 is closure of constraints. A dated note on
-  TERM-070 says how they differ.
-- **THEORY-1166 (graded norms need adaptivity, not autopoiesis).** The
+  viability, while [TERM-070](../terms.d/TERM-070.md) is closure of constraints. A dated note on
+  [TERM-070](../terms.d/TERM-070.md) says how they differ.
+- **[THEORY-1166](../theory.d/THEORY-1166.md) (graded norms need adaptivity, not autopoiesis).** The
   paper's axioms are all-or-nothing: a system is autopoietic at j or not.
   That fits Di Paolo's reading of autopoiesis as conservation. The
   viability modality is not adaptivity; it is the analyst's scale, not a
   capacity of the system to detect and reverse tendencies toward its
   boundary. A contrast that supports the theory's premise; no edge.
-- **THEORY-666 (autopoiesis gives organisms intrinsic purpose).** No
+- **[THEORY-666](../theory.d/THEORY-666.md) (autopoiesis gives organisms intrinsic purpose).** No
   bearing on whether autopoiesis grounds purpose; the paper is silent on
   teleology.
-- **QUESTION-086 (telling two matching systems apart by whether their own
+- **[QUESTION-086](../questions.d/QUESTION-086.md) (telling two matching systems apart by whether their own
   processes generate their constraints).** Evidence on how the question
   could be operationalized: a closure test on a model at a declared
   viability scale distinguishes a system whose realization is invertible
   from one whose repair comes from outside, without a behavioural
   difference. It does not answer the question, since it tests a model, and
-  j is supplied by the modeller. Hence `bears_on` from THEORY-tmpglv7r and
+  j is supplied by the modeller. Hence `bears_on` from [THEORY-tmpglv7r](../theory.d/THEORY-tmpglv7r.md) and
   a dated note on the question.
 
 ## Limitations
@@ -168,4 +168,4 @@ repair branches that make no difference to viability are discarded there
 - **No account of change.** The definition says when an organization
   closes, not how it becomes one or changes into another. That is outside
   its aim, and it is why it cannot stand in for self-formation
-  (DISTINCTION-tmpamkfw).
+  ([DISTINCTION-tmpamkfw](../distinctions.d/DISTINCTION-tmpamkfw.md)).

@@ -133,11 +133,11 @@ No status changes.
 
 ## Note of 2026-12-04: Segura's viability-local closure, read
 
-Segura (2026, LIT-tmpuoxsv, skimmed in NOTE-tmp9s5pu) names his first axiom
+Segura (2026, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md)) names his first axiom
 "organizational closure", but it is a closure of production: the
 realization map of a production-and-repair monad becomes an isomorphism
 after localization at a viability modality, with a produced boundary as a
 separate axiom. This term is closure of constraints. Segura sets the two
 programs side by side as "related" and distinct, and the record follows
-him: autopoiesis (TERM-tmpziy7v) is not this term, as that term's "What it
+him: autopoiesis ([TERM-tmpziy7v](TERM-tmpziy7v.md)) is not this term, as that term's "What it
 is not" says. A parallel, not evidence; the term is unchanged.

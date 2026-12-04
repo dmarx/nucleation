@@ -41,7 +41,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: NOTE-tmp9s5pu THEORY-tmpglv7r LIT-1030 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: LIT-1030 THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
 # QUESTION-086: Can two systems with matching behaviour and persistence be told apart by whether their own processes generate and revise the constraints that keep them going, and by what intervention?
 
@@ -267,7 +267,7 @@ so A10's problem of scale is untouched. The question is unchanged.
 
 ## Note of 2026-12-04: Segura, a closure test for a model, read
 
-Segura (2026, LIT-tmpuoxsv, skimmed in NOTE-tmp9s5pu; THEORY-tmpglv7r)
+Segura (2026, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md); [THEORY-tmpglv7r](../theory.d/THEORY-tmpglv7r.md))
 gives a test this question can use for models: whether a system's own
 production closes, boundary included, at a declared scale of viability,
 which on finite tissues is an equalizer or kernel computation. Two models
@@ -277,6 +277,6 @@ difference. It does not answer the question. It tests a model, not a
 system; the viability scale is the modeller's choice, and a choice that
 discards the repair branches that fail could make closure hold by
 construction; and the paper defers empirical protocols to a companion
-manuscript. LIT-1030, the same author's paper on experimental probes of
+manuscript. [LIT-1030](../literature.d/LIT-1030.md), the same author's paper on experimental probes of
 self-maintenance, registered for this question and still Unfetched, is
 where such a protocol would be.

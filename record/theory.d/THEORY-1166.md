@@ -88,7 +88,7 @@ record holds it.
 
 ## Note of 2026-12-04: Segura's formalization, read
 
-Segura's axioms for autopoiesis (THEORY-tmpglv7r, skimmed in NOTE-tmp9s5pu)
+Segura's axioms for autopoiesis ([THEORY-tmpglv7r](THEORY-tmpglv7r.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md))
 are all-or-nothing: at a given viability topology a system is autopoietic
 or not. That fits this account's premise that autopoiesis as defined gives
 only the norm "to go on or to die". The viability modality does not give

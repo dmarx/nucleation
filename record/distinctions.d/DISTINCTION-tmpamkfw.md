@@ -67,10 +67,10 @@ line:
 
 ## The sides
 
-- **Autopoiesis** (TERM-tmpziy7v): the continued self-production of a
+- **Autopoiesis** ([TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md)): the continued self-production of a
   system's components and boundary, which conserves its organization at a
   declared scale of viability.
-- **Self-formation** (TERM-099): the production, by an agent's own
+- **Self-formation** ([TERM-099](../terms.d/TERM-099.md)): the production, by an agent's own
   activity on a discrepancy it cannot yet resolve, of a new maintained
   capacity that outlasts the discrepancy and serves a class of later
   ones.
@@ -79,11 +79,11 @@ line:
 
 | | autopoietic | not autopoietic |
 |---|---|---|
-| **self-forming** | an organism that learns a new discrimination under a conflict it could not resolve | CASE-191's agent: a capacity whose parts produce each other, in a construction that produces no boundary and not the agent as a unity |
-| **not self-forming** | a system in one steady regime, closing on itself indefinitely | a capacity installed from outside (TERM-099's own exclusion) |
+| **self-forming** | an organism that learns a new discrimination under a conflict it could not resolve | [CASE-191](../cases.d/CASE-191.md)'s agent: a capacity whose parts produce each other, in a construction that produces no boundary and not the agent as a unity |
+| **not self-forming** | a system in one steady regime, closing on itself indefinitely | a capacity installed from outside ([TERM-099](../terms.d/TERM-099.md)'s own exclusion) |
 
 The two tests are independent: Segura's closure test asks whether a model's
-realization is invertible at a viability scale, and TERM-099's test asks
+realization is invertible at a viability scale, and [TERM-099](../terms.d/TERM-099.md)'s test asks
 whether a capacity formed by the agent transfers to a new discrepancy of
 its class. Neither test's outcome fixes the other's.
 
@@ -91,14 +91,14 @@ its class. Neither test's outcome fixes the other's.
 
 Self-formation's *maintained* part is a condition that autopoiesis
 satisfies in its own way: a self-formed capacity is "kept by the agent's
-own processes" (TERM-099; maintenance provenance in TERM-100). So an
+own processes" ([TERM-099](../terms.d/TERM-099.md); maintenance provenance in [TERM-100](../terms.d/TERM-100.md)). So an
 autopoietic system is a natural host for self-formation, and Di Paolo's
-adaptivity (THEORY-1166), a graded capacity to regulate toward viability,
+adaptivity ([THEORY-1166](../theory.d/THEORY-1166.md)), a graded capacity to regulate toward viability,
 sits between them: more than conservation, less than forming a new
 capacity. The record holds no term for adaptivity; this distinction does
 not need one.
 
-CASE-191 shows the nearest approach. A self-formed capacity that keeps
+[CASE-191](../cases.d/CASE-191.md) shows the nearest approach. A self-formed capacity that keeps
 itself, as there, is a closed cycle of production in miniature, so
 self-formation can create a sub-organization with autopoiesis's closure
 and without its boundary. Whether self-formation in a living system always
@@ -110,4 +110,4 @@ closure would be the new capacity's, and the autopoiesis the system's.
 - That self-formation should be renamed. The owner asked on 2026-12-04, and
   this distinction is why the name stays.
 - That autopoiesis is the right account of life. That is the readings'
-  question (THEORY-666, THEORY-1166).
+  question ([THEORY-666](../theory.d/THEORY-666.md), [THEORY-1166](../theory.d/THEORY-1166.md)).
