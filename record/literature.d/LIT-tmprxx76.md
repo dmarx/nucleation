@@ -24,7 +24,7 @@ keywords: []
 implementations: []
 summary: >-
   Bickford Smith, Kirsch, Farquhar, Gal, Foster and Rainforth (2023), AISTATS, PMLR 206. The exchange describes it as expected predictive information gain (EPIG): information about predictions at target inputs drawn from a target distribution, against information about parameters (BALD); unverified until read. Here
-  because the exchange's §2 builds an endogenous-target extension on it, against CLAIM-1575.
+  because the exchange's §2 builds an endogenous-target extension on it, against [CLAIM-1575](../claims.d/CLAIM-1575.md).
 ---
 
 # LIT-tmprxx76: Prediction-Oriented Bayesian Active Learning

@@ -24,7 +24,7 @@ keywords: []
 implementations: []
 summary: >-
   Golovin and Krause (2011), Journal of Artificial Intelligence Research 42. The exchange describes it as adaptive submodularity and adaptive monotonicity, under which greedy adaptive policies approximate the optimal policy; unverified until read. Here
-  because the exchange cites it for the conditions under which complementary acquisitions defeat greedy acquisition, against CLAIM-572 and CLAIM-756.
+  because the exchange cites it for the conditions under which complementary acquisitions defeat greedy acquisition, against [CLAIM-572](../claims.d/CLAIM-572.md) and [CLAIM-756](../claims.d/CLAIM-756.md).
 ---
 
 # LIT-tmp9x2or: Adaptive Submodularity: Theory and Applications in Active Learning and Stochastic Optimization

@@ -25,7 +25,7 @@ keywords: []
 implementations: []
 summary: >-
   Huan, Jagalur and Marzouk (2024), Acta Numerica 33, 715–840. The exchange describes it as a survey of optimal experimental design: information-based and decision-theoretic criteria, sequential and non-myopic design policies, and their computation; unverified until read. Here
-  because the exchange cites it as a contemporary mathematical reference beside LIT-1675 and LIT-1525.
+  because the exchange cites it as a contemporary mathematical reference beside [LIT-1675](LIT-1675.md) and [LIT-1525](LIT-1525.md).
 ---
 
 # LIT-tmpumsib: Optimal experimental design: Formulations and computations

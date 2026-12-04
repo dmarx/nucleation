@@ -24,7 +24,7 @@ keywords: []
 implementations: []
 summary: >-
   Foster, Ivanova, Malik and Rainforth (2021), ICML, PMLR 139. The exchange describes it as a design network trained before the experiment that proposes each design from the history, amortizing sequential Bayesian experimental design; unverified until read. Here
-  because the exchange cites it as a practical framework for non-myopic design policies, against CLAIM-572 and THEORY-2261.
+  because the exchange cites it as a practical framework for non-myopic design policies, against [CLAIM-572](../claims.d/CLAIM-572.md) and [THEORY-2261](../theory.d/THEORY-2261.md).
 ---
 
 # LIT-tmpsnvdh: Deep Adaptive Design: Amortizing Sequential Bayesian Experimental Design
