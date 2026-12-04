@@ -37,6 +37,7 @@ summary: >-
   and in nonlinear models the criteria are approximations
   ([THEORY-954](THEORY-954.md)). E- and G-optimality have no utility behind them.
 ---
+<!-- inactive-ok-file: CLAIM-tmpl4xlj THEORY-tmpigkf5 THEORY-tmpnepsm — Proposed, Rejected or new; entries this filing cites as open -->
 # THEORY-956: Bayes D- and A-optimality are data-free
 
 ## Source
@@ -112,3 +113,19 @@ elsewhere.
   which raises all three criteria.
 - **[CASE-159](../cases.d/CASE-159.md)** is not linear in this sense. Its information depends on
   the share being estimated ([THEORY-954](THEORY-954.md)).
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+The OED survey (THEORY-tmpnepsm) independently gives Bayes D as expected
+information gain and quadratic loss as Bayes A. It also gives this
+account's clause that sequencing gains nothing in the linear-Gaussian
+case, more generally: "sOED is equivalent to batch OED" there, because the
+posterior covariance does not depend on the data. Deep Adaptive Design
+shows the other side: in nonlinear models adaptive policies beat static
+ones (THEORY-tmpigkf5).
+
+The exchange uses the linear-Gaussian update to read design as "selecting
+interventions that transform the learner's future susceptibility to
+evidence". By this account the change is real but data-free, so it can be
+planned in advance and adaptivity adds nothing. The reading needs a
+nonlinear model, or a learner whose organization changes (CLAIM-tmpl4xlj).

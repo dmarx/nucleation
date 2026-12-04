@@ -43,6 +43,7 @@ summary: >-
   organizational capacities sufficient to make a distinction
   consequential". The wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpkaexo TERM-tmpoqhbf THEORY-tmprajhg — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-237 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1370: Consequentiality can need jointly acquired capacities
@@ -81,3 +82,13 @@ minimal sufficient sets.
 - [LEAD-285](../leads.d/LEAD-285.md) includes A23's test: "Joint acquisition produces
   consequential distinctions not available through separate
   acquisitions."
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+Golovin and Krause (THEORY-tmprajhg) give the formal case. Where the
+expected marginal benefit of an item can rise with what is already held or
+observed, greedy loses its guarantee. In the worst case no efficient policy
+approximates the optimum, even for linear objectives with informational
+synergies. The exchange builds on this claim (CLAIM-tmpkaexo). Its
+interaction matrix (TERM-tmpoqhbf) shows such joint enabling only through
+its state dependence.

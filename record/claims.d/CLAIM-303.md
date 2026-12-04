@@ -106,6 +106,7 @@ summary: >-
   threshold of [CLAIM-185](CLAIM-185.md) are approximations to this trade, and can fail in both
   directions.
 ---
+<!-- inactive-ok-file: ADR-145 CLAIM-1065 CLAIM-1117 CLAIM-1672 CLAIM-630 CLAIM-tmpza7vw QUESTION-489 TERM-218 THEORY-tmpai69u — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2023 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-603 CLAIM-731 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
@@ -219,3 +220,11 @@ A27 §1 cites this claim first among the entries that "are almost directly speci
 A5 §4 of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), at the owner's U3, sets an ethical account of documentation beside the instrumental one this claim states: "Documentation is ordinarily justified on instrumental grounds", and the ethical account "explains why documentation can remain obligatory even when its immediate economic benefit is uncertain." Its table pairs, for instance, "Documentation reduces key-person dependency" with "Others should not be unnecessarily dependent upon one's continued presence". It also moves the standard: "The relevant question is not simply whether a record exists, but whether the record adequately equips others to exercise judgment."
 
 The two meet at this claim's criterion. Here filing is worth it "only when expected reuse covers" its cost, a cost to whoever files and a saving to whoever reconstructs. On A's account ([CLAIM-1672](CLAIM-1672.md)) part of what is weighed is owed, not merely saved, and the reconstruction burden falls on others ([TERM-218](../terms.d/TERM-218.md)), so filing can be required where expected reuse does not cover cost. A says the ethical account "does not displace the instrumental one"; it does not say how the two are weighed when they disagree. A scope note on this claim, that it prices filing for the record's own reuse and not what is owed to others, would settle the tension; that waits on the owner. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+Russell and Wefald's value of computation (THEORY-tmpai69u) defers what
+this claim prices: work whose value lies in later reuse, "utility over
+lifetimes". The exchange's claim that a lemma or notation is valued for
+reorganizing later computation (CLAIM-tmpza7vw) is this claim's case
+applied to computation.

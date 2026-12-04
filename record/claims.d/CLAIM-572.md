@@ -78,6 +78,7 @@ summary: >-
   systems checked. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpai69u THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2045 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-572: Shared budgets give disconnected splits
@@ -259,3 +260,18 @@ committing to a probe order, not of the observe/act budget as such — rather
 than contradicting it; the claim's own theorem stands. This is the
 assistant's reading across (Claude, in this session); adopting it is the
 owner's call. No status change.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+Readings filed from the exchange give parallels in other settings. None
+has a shared observe-and-act budget, so none bears on the mechanism.
+- Deep Adaptive Design's two-step example (THEORY-tmpigkf5).
+- The greedy design that loses to sequential design in the OED survey
+  (THEORY-tmpnepsm).
+- Russell and Wefald's meta-greedy barrier, where search stops though a
+  sequence of steps would pay (THEORY-tmpai69u).
+
+Golovin and Krause (THEORY-tmprajhg) qualify the claim's setting. A first
+probe of negative immediate value violates adaptive monotonicity as well as
+diminishing returns, so both hypotheses of their greedy guarantee fail.
+The exchange describes this claim accurately.

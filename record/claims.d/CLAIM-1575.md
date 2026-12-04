@@ -60,6 +60,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpdl9xj TERM-tmp8qhth THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpizbne THEORY-tmprajhg — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1576 — Proposed, Open or new; the coverage claim this extends, the question, the alternatives and the claim that uses this -->
 
 # CLAIM-1575: A capability's utility is coverage under its own future
@@ -137,3 +138,27 @@ the frontier that, on [CLAIM-1576](CLAIM-1576.md), the second kind of capability
 The first search, for "momentum", "intelligence" and "capability before
 need", missed both; this is a corroborating parallel, recorded as a note
 with no edge.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- **EPIG (THEORY-tmpbstvu).** EPIG values a label by its predictive
+  information on a target distribution the practitioner supplies and holds
+  fixed. That is this claim's present-distribution special case. A question
+  outside the target's support, like q3 here, counts for nothing. The
+  exchange proposes an "endogenous-target extension" of EPIG, distinguishing
+  "information gained about a target from the formative activity that makes
+  the target accessible". Those are this claim's two quantities: excess
+  readiness and the distribution the capability brings about. The extension
+  is mapped here and not filed apart.
+- **Learned expected-error reduction (THEORY-tmp7abpp).** It values labels
+  under a fixed test set, where the two valuations coincide by construction.
+- **Colas et al. (THEORY-tmpizbne).** Acquiring language opens goals
+  unreachable before, an unmeasured instance.
+- **Golovin and Krause, and Russell and Wefald (THEORY-tmprajhg,
+  THEORY-tmpai69u).** Both exclude what this claim is about: selections that
+  change the distribution, and computations whose value outlasts the
+  decision.
+- **New entries.** The exchange's developmental acquisition function
+  (TERM-tmp8qhth) is this claim's utility in expectation over outcomes, less
+  cost. Its decomposition (CLAIM-tmpdl9xj) splits the change in total
+  coverage that this claim distinguishes from utility.

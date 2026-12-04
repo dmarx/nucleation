@@ -27,6 +27,7 @@ summary: >-
   [CLAIM-1577](../claims.d/CLAIM-1577.md). An answer would say which holds, or under what condition
   each does.
 ---
+<!-- inactive-ok-file: CLAIM-tmp9svfk THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 THEORY-tmpizbne — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
 
 # QUESTION-558: Is intelligence the capability to infer the momentum of an inquiry
@@ -83,3 +84,23 @@ The owner answered in reading A's direction, sharpened.
 
 The question stays Open. Reading B has not been ruled on, and the account
 has not been tested.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- **Structural foresight.** The exchange distinguishes content-level from
+  structural foresight to ease this question's tension (CLAIM-tmp9svfk). If
+  a model of inquiry's movement can foresee the kind of change an
+  acquisition makes without the questions it opens, the two readings can
+  both hold.
+- **Questions as operators.** It proposes representing a question by the
+  transition P(z′ | z, q) its investigation brings about, so that inquiry's
+  dependency graph itself develops. That is mapped to CLAIM-470 and
+  CLAIM-1575 and not filed apart.
+- **Background readings.**
+  - Colas et al. (THEORY-tmpizbne) give a route past an agent's own prior
+    distribution: borrowed structure, not foresight.
+  - Russell and Wefald (THEORY-tmpai69u) make the agent's model of its own
+    future computation part of the value of computation.
+  - EPIG (THEORY-tmpbstvu) takes the target distribution as given.
+  - The learned rules (THEORY-tmp7abpp, THEORY-tmpd7n35) predict immediate
+    effects, or none.

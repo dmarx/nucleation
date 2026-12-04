@@ -53,6 +53,7 @@ summary: >-
   by the momentum trajectory." It replaces [CLAIM-1574](CLAIM-1574.md). Filed in the
   owner's voice.
 ---
+<!-- inactive-ok-file: CLAIM-tmp9svfk CLAIM-tmpguak2 CLAIM-tmpkaexo CLAIM-tmplzgyl THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
@@ -97,3 +98,20 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
   must be accurate only where the inquiry will go. The assistant's
   [CLAIM-1578](CLAIM-1578.md) takes this to make intelligence relative to a
   trajectory.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+- **Konyushkova et al. (THEORY-tmp7abpp).** A learned model of an
+  acquisition's consequence, but immediate and scalar, judged only through
+  its policy.
+- **Bachman et al. (THEORY-tmpd7n35).** A competent acquisition policy with
+  no such model. It illustrates the exchange's claim that a policy can do
+  without one (CLAIM-tmplzgyl).
+- **EPIG and Russell–Wefald (THEORY-tmpbstvu, THEORY-tmpai69u).** Both take
+  as given, or model within one decision, what this claim asks a learner to
+  predict.
+- **New entries.** The exchange holds that intelligence is the
+  developmental model, not the valuation (CLAIM-tmplzgyl). It locates its
+  contribution where returns increase (CLAIM-tmpkaexo), which the
+  assistant bounds (CLAIM-tmpguak2). It allows the model to be structural
+  rather than content-level (CLAIM-tmp9svfk).

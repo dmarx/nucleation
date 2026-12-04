@@ -27,6 +27,7 @@ summary: >-
   compatible subsystem helps; this asks by which of the two routes. The
   wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-397: Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state?
 
@@ -142,3 +143,10 @@ assembly setting.
 - **The profile of A's withdrawal measure D(s) across states does not reliably tell them apart either.** In a random sweep it fell in 83 % of parameter sets with the rate effect, and with the state effect alone it rose in 42 % and fell in 9 %.
 
 A model with invented rates. No status changes.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+ALP-GMM's toy space (THEORY-tmpyf4tu, Appendix A) is a small instance. A
+hypercube is locked until enough samples are taken in a neighbouring one.
+Practice in the prerequisite yields progress of its own, so it does not
+separate the question's routes.
