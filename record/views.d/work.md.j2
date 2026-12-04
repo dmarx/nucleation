@@ -1,0 +1,127 @@
+{#- record/views.d/work.md.j2
+    One page per term of the `works` vocabulary (`each: works`, luria
+    1.14): the map of one manuscript-in-waiting. Its members are the
+    entries that name the work in `works:` (CLAIM, ARG and EXEC; ADR-104's
+    rule). Everything else is derived from their relations when the page is
+    built, so it moves as membership and the argument move (DP-2). Codes
+    are written bare; the link fixer spells them. -#}
+{%- set w = term.value -%}
+{%- set retired = ["Superseded", "Rejected"] -%}
+{%- set claims = docs("CLAIM", works=w) -%}
+{%- set args = docs("ARG", works=w) -%}
+{%- set execs = docs("EXEC", works=w) -%}
+{%- set live = claims | rejectattr("status", "in", retired) | list -%}
+{%- set mine = live | map(attribute="code") | list -%}
+{#- Who rests on a claim is held on the dependant's side (`rests_on`), so
+    the dependants are gathered once, record-wide, from the claims in
+    force or proposed. -#}
+{%- set rested = {} -%}
+{%- for c in docs("CLAIM") if c.status not in retired -%}
+  {%- for x in c.rests_on -%}{%- set k = x.code if x.code is defined else x -%}{%- set _ = rested.setdefault(k, []).append(c.code) -%}{%- endfor -%}
+{%- endfor -%}
+{%- set acc = namespace(load=[], readings={}, questions={}) -%}
+{%- for c in live -%}
+  {%- set by = rested.get(c.code, []) -%}
+  {%- if by | length >= 3 -%}
+    {%- set acc.load = acc.load + [{"d": c, "n": by | length, "inside": by | select("in", mine) | list | length}] -%}
+  {%- endif -%}
+  {%- for x in c.grounds + c.corroborated_by + c.bounded_by -%}
+    {%- set k = x.code if x.code is defined else x -%}
+    {%- if k.startswith("THEORY-") -%}{%- set _ = acc.readings.setdefault(k, []).append(c.code) -%}{%- endif -%}
+  {%- endfor -%}
+  {%- for x in c.answers + c.bears_on -%}
+    {%- set k = x.code if x.code is defined else x -%}
+    {%- set _ = acc.questions.setdefault(k, []).append(c.code) -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for a in args if a.status not in retired -%}
+  {%- for x in a.grounds -%}
+    {%- set k = x.code if x.code is defined else x -%}
+    {%- if k.startswith("THEORY-") -%}{%- set _ = acc.readings.setdefault(k, []).append(a.code) -%}{%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- set open = [] -%}
+{%- for k, by in acc.questions | dictsort -%}
+  {%- set q = doc(k) -%}
+  {%- if q.status == "Open" -%}{%- set _ = open.append({"d": q, "n": by | length}) -%}{%- endif -%}
+{%- endfor -%}
+# {{ term.label }}
+
+*The map of one work: its members, what rests on them, the readings they
+ground on and the questions they leave open. Generated from the entries
+that name `{{ w }}` in `works:`. Edit those, not this page. It decides
+nothing.*
+
+{{ term.blurb }}
+
+## Executive summary
+
+{% if execs %}
+{% for e in execs %}
+{{ e | step }}
+
+{{ e.body }}
+
+{% endfor %}
+{% else %}
+None yet. A work's summary is an EXEC that carries `works: [{{ w }}]`.
+
+{% endif %}
+## Members
+
+| scheme | in force | Proposed | retired | total |
+|---|---|---|---|---|
+{% for label, ds in [("CLAIM", claims), ("ARG", args), ("EXEC", execs)] %}
+{% set n_in = ds | selectattr("status", "in", ["Active", "Current"]) | list | length %}
+{% set n_ret = ds | selectattr("status", "in", retired) | list | length %}
+{% set n_prop = ds | selectattr("status", "equalto", "Proposed") | list | length %}
+| {{ label }} | {{ n_in }} | {{ n_prop }} | {{ n_ret }} | {{ ds | length }} |
+{% endfor %}
+
+## Load-bearing members
+
+Members on which three or more claims in the record rest directly, most
+first, with how many of those are members too. Direct only: what rests on
+them through a chain is not counted here.
+
+{% for r in acc.load | sort(attribute="n", reverse=True) %}
+- {{ r.d | step }}: {{ r.n }} rest on it, {{ r.inside }} of them members
+{% else %}
+- None.
+{% endfor %}
+
+## Open questions
+
+Open questions that members answer or bear on, by how many members do.
+
+{% for r in open | sort(attribute="n", reverse=True) %}
+- {{ r.d | step }}: {{ r.n }} member{{ "s" if r.n != 1 }}
+{% else %}
+- None.
+{% endfor %}
+
+## Readings
+
+The readings (THEORY) that members ground on, are corroborated by or are
+bounded by, by how many members use them.
+
+{% set ranked = [] %}
+{% for k, by in acc.readings | dictsort %}
+{% set _ = ranked.append({"k": k, "n": by | unique | list | length}) %}
+{% endfor %}
+{% for r in ranked | sort(attribute="n", reverse=True) %}
+- {{ doc(r.k) | step }}: {{ r.n }}
+{% else %}
+- None.
+{% endfor %}
+
+## All members
+
+{% for label, ds in [("CLAIM", claims), ("ARG", args)] if ds %}
+### {{ label }}
+
+{% for d in ds %}
+- {{ d | step }}
+{% endfor %}
+
+{% endfor %}

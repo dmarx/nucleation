@@ -2983,5 +2983,14 @@ views:
   style-guide:
     template: record/views.d/style-guide.md.j2
     output: docs/style-guide.md
+  # A page per work: the map of a manuscript-in-waiting, one template
+  # rendered once per term of `works` (luria 1.14, `each:`).
+  work:
+    each: works
+    template: record/views.d/work.md.j2
+    output: docs/works/{term}.md
+  works:
+    template: record/views.d/works.md.j2
+    output: docs/works/README.md
 site:
   social_cards: false
