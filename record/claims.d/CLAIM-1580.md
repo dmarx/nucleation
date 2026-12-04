@@ -56,6 +56,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-tmp410v9 CLAIM-tmp80rky CLAIM-tmpfrow0 CLAIM-tmpix6ba CLAIM-tmplaotx THEORY-tmpazhd8 THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-tmp9svfk CLAIM-tmpguak2 CLAIM-tmpkaexo CLAIM-tmplzgyl THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-tmpc0y7j CLAIM-tmpfa1gr CLAIM-tmph0r91 TERM-tmp4d909 TERM-tmpfw7re — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-tmp7pqyq CLAIM-tmpixu5f CLAIM-tmpqkoh1 CLAIM-tmpw4ijo CLAIM-tmpzw9jv — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1579 CLAIM-1578 — Proposed, Superseded, Open or new; the question, the premise, the claim replaced, the alternative, and the assistant's gap fills -->
 
 # CLAIM-1580: Intelligence is a model of how inquiry moves its questions
@@ -149,3 +150,18 @@ measure this claim.
 They date the property within development ([CLAIM-tmph0r91](CLAIM-tmph0r91.md)) and ask whose
 it is: the researcher's, the network's or the training organization's
 ([CLAIM-tmpc0y7j](CLAIM-tmpc0y7j.md)).
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+Four turns develop this claim.
+- **Response operators.** It is read as a model of developmental response
+  operators and their composition ([CLAIM-tmpixu5f](CLAIM-tmpixu5f.md)).
+- **Levels.** Its foresight is graded from specific acquisitions up to
+  formative arrangements ([CLAIM-tmpqkoh1](CLAIM-tmpqkoh1.md)).
+- **Compiled guidance.** It is held apart from guidance compiled into
+  dispositions ([CLAIM-tmpzw9jv](CLAIM-tmpzw9jv.md)).
+- **Reflexive.** It is applied to the organization's own mechanisms
+  ([CLAIM-tmpw4ijo](CLAIM-tmpw4ijo.md)), with a test on the record's grammar
+  ([LEAD-tmp7slza](../leads.d/LEAD-tmp7slza.md)).
+- **In reasoning.** A thinking span's developmental utility differs from
+  its continuation advantage ([CLAIM-tmp7pqyq](CLAIM-tmp7pqyq.md)).

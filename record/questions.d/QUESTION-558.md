@@ -29,6 +29,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-tmp7cbcu — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-tmp9svfk THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 THEORY-tmpizbne — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpqkoh1 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
 
 # QUESTION-558: Is intelligence the capability to infer the momentum of an inquiry
@@ -113,3 +114,11 @@ one".
   - EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) takes the target distribution as given.
   - The learned rules ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md), [THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md)) predict immediate
     effects, or none.
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+A offers levels of developmental foresight as a way past this question's
+tension. Foresight about formative arrangements and their governability
+can stay adequate where specific discoveries cannot be predicted, so an
+organization can cultivate openness to transformations it cannot yet
+evaluate ([CLAIM-tmpqkoh1](../claims.d/CLAIM-tmpqkoh1.md)).
