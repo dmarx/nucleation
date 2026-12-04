@@ -13,7 +13,16 @@ statement: >-
   time, which no log-additive control gate reaches with any amount of such
   data; priced on the training arrangements alone, the same test also passes
   a will-organization whose relations compose otherwise than it says
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Joins the work architecture-of-will (ADR-tmph9027) at its filing,
+    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    architecture-of-will, its comparison of model classes under
+    interventions on authority). No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -34,6 +43,8 @@ date: '2026-11-22'
 line:
 - will-organization
 - distributed-agency
+works:
+- architecture-of-will
 grounds:
 - CASE-325
 bears_on:
