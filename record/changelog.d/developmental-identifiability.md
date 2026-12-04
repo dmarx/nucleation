@@ -14,3 +14,7 @@
   confounded acquisitions, test families that are not states, and
   interventions a learner cannot repeat on itself. Also filed: a Rejected
   argument that the Richens results carry the developmental counterpart.
+- The assistant's own contributions from that filing, at the owner's
+  word: the 2ε bound restated over capability prices, the thesis that
+  intelligence in CLAIM-1580's sense is partly a population achievement,
+  and the self-play lead specified with a forked-checkpoint control arm.
