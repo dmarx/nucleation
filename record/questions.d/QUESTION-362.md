@@ -19,6 +19,8 @@ summary: >-
   names several things. This question separates them so that the record
   can investigate each without presupposing that one is fundamental.
 ---
+<!-- inactive-ok-file: CLAIM-tmplaotx CLAIM-tmp2udg5 — Proposed or new; entries filed on 2026-12-03 and 2026-12-04 -->
+<!-- inactive-ok-file: ARG-tmpdrg67 THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: CASE-384 CLAIM-991 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-519 TERM-086 — Proposed; the thesis and the term this question sorts, cited as open -->
 
@@ -135,3 +137,25 @@ table.
 
 It does not answer the question. It is one tabular, deterministic
 instance of each row.
+
+## Note of 2026-12-03: Richens and Everitt 2024, read, and a developmental counterpart
+
+The earlier, causal instance of the Richens line ([LIT-tmpatr1o](../literature.d/LIT-tmpatr1o.md),
+[NOTE-tmpvrr5m](../notes.d/NOTE-tmpvrr5m.md)) adds causal structure to the "behaviourally encoded" row:
+robustness to every mixture of local interventions fixes the graph and
+joint over the utility's ancestors from the policy ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)). As
+with the 2025 paper, the reconstructor is outside, so recoverable is still
+not available. A synthesis pasted the same day proposes the developmental
+counterpart of this question, filed as [QUESTION-tmpddgdb](QUESTION-tmpddgdb.md); the support it
+claims from these results is rejected as an analogy in [ARG-tmpdrg67](../arguments.d/ARG-tmpdrg67.md).
+
+## Note of 2026-12-04: four readings of "has a causal model"
+
+The exchange's second turn (§9) separates four readings of a learner's
+having a causal model of its development. In predictive sufficiency, its
+predictions of acquisitions are accurate. In the recoverable reading, a
+causal model can be read off those predictions. In the internal reading,
+the model is realized inside the learner. In endogenous cultivation, the
+learner chooses its acquisitions by that model. The first two are
+[CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md)'s. The step from them to the third is [QUESTION-tmpywziu](QUESTION-tmpywziu.md),
+and the fourth is [CLAIM-tmp2udg5](../claims.d/CLAIM-tmp2udg5.md)'s hypothesis.
