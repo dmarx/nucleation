@@ -88,7 +88,7 @@ by the fixer, checked for staleness, and removed when its work is retired.
 - Every work has a page from the next generation on main, and a new work
   gets one the moment it joins the vocabulary.
 - The first render shows where membership is thin. On The Organizational
-  Origins of Misalignment, CLAIM-1287 has nine dependants and none of them
+  Origins of Misalignment, [CLAIM-1287](../claims.d/CLAIM-1287.md) has nine dependants and none of them
   is a member. That gives the full membership pass something to check
   against.
 - No work has an executive summary yet. Writing them is follow-up work, one
