@@ -64,11 +64,11 @@ their work around its unchanged service is A's example.
 
 ## Where it meets the record
 
-TERM-174 separates asserted claim, operational standing, effective
-authority and moral standing; CLAIM-1210, CLAIM-1284 and CLAIM-1326 are how
-reliance builds operative commitments; CLAIM-1212 and QUESTION-538 hold
-that reliance alone does not make anything owed, and CLAIM-671 and
-CLAIM-518 how history and imposed vulnerability can. The three-set
+[TERM-174](../terms.d/TERM-174.md) separates asserted claim, operational standing, effective
+authority and moral standing; [CLAIM-1210](CLAIM-1210.md), [CLAIM-1284](CLAIM-1284.md) and [CLAIM-1326](CLAIM-1326.md) are how
+reliance builds operative commitments; [CLAIM-1212](CLAIM-1212.md) and [QUESTION-538](../questions.d/QUESTION-538.md) hold
+that reliance alone does not make anything owed, and [CLAIM-671](CLAIM-671.md) and
+[CLAIM-518](CLAIM-518.md) how history and imposed vulnerability can. The three-set
 formalization and the name are A's proposals; A says their novelty is
 unchecked.
 

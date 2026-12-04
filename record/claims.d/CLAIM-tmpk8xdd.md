@@ -50,7 +50,7 @@ in ADHD; the first is not registered for want of an identifier.
 ## Where it meets the record
 
 The ADHD claim filed in the pull request filing the synthesis on the governance of becoming frames regulatory difficulty as transitions
-among regimes; CLAIM-439 is affect as an evaluation made available to other
-processes. LIT-tmpssx7v is the effort review, unread.
+among regimes; [CLAIM-439](CLAIM-439.md) is affect as an evaluation made available to other
+processes. [LIT-tmpssx7v](../literature.d/LIT-tmpssx7v.md) is the effort review, unread.
 
 The wording is A's; adopting it is the owner's call.

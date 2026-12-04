@@ -44,7 +44,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-A calls it the direct comparison for the record's account of practical precedence (CLAIM-283, CLAIM-027). TERM-tmppl85w needs to say what it adds.
+A calls it the direct comparison for the record's account of practical precedence ([CLAIM-283](../claims.d/CLAIM-283.md), [CLAIM-027](../claims.d/CLAIM-027.md)). [TERM-tmppl85w](../terms.d/TERM-tmppl85w.md) needs to say what it adds.
 
 ## What it does not show
 

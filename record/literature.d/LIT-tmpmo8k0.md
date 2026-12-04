@@ -41,4 +41,4 @@ Turner, Smith, Shah, Critch and Tadepalli (2021), Advances in Neural Information
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record cites it; its expected reading is THEORY-tmp8s1vh.
+Registered Deferred, unread. Here because the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record cites it; its expected reading is [THEORY-tmp8s1vh](../theory.d/THEORY-tmp8s1vh.md).

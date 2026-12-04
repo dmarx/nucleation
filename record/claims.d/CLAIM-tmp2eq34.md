@@ -62,10 +62,10 @@ preferable boundary.
 
 ## Where it meets the record
 
-TERM-131 requires the declared system and horizon; CLAIM-540 is the case
-where the observer learned and the observed did not; CLAIM-522 is why state
-recovery cannot locate maintenance; CLAIM-765 separates identifiability
-from localization. Which boundary to prefer is QUESTION-497 and
-QUESTION-035.
+[TERM-131](../terms.d/TERM-131.md) requires the declared system and horizon; [CLAIM-540](CLAIM-540.md) is the case
+where the observer learned and the observed did not; [CLAIM-522](CLAIM-522.md) is why state
+recovery cannot locate maintenance; [CLAIM-765](CLAIM-765.md) separates identifiability
+from localization. Which boundary to prefer is [QUESTION-497](../questions.d/QUESTION-497.md) and
+[QUESTION-035](../questions.d/QUESTION-035.md).
 
 The wording is A's; adopting it is the owner's call.

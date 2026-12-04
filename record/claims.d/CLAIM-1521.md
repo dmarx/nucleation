@@ -88,4 +88,4 @@ pathology, a locally successful regime gaining influence because its
 activity reinforces the conditions of its efficacy, and says it is neither
 a neurological explanation nor a moral characterization of ADHD. The
 recruitment of a person's agency into such an arrangement is
-CLAIM-tmp661yu.
+[CLAIM-tmp661yu](CLAIM-tmp661yu.md).

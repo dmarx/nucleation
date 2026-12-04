@@ -59,8 +59,8 @@ organizational learning is needed.
 
 ## Where it meets the record
 
-TERM-100 and CASE-191 show that a capacity's present organization need not
-reveal its formation; CLAIM-1142 separates stored, believed, known and
+[TERM-100](../terms.d/TERM-100.md) and [CASE-191](../cases.d/CASE-191.md) show that a capacity's present organization need not
+reveal its formation; [CLAIM-1142](CLAIM-1142.md) separates stored, believed, known and
 understood. Articulating a learned capacity into a record can omit tacit
 distinctions and keep the outcome without what made it intelligible.
 

@@ -123,6 +123,6 @@ what such a product does inside the organization that consumes it.
 A builds a taxonomy on this claim: attentional capture, redirection,
 hijacking and the capture of governance, with hijacking set beside
 deception, persuasion and conditioning as a distinct route of influence
-(CLAIM-tmpskluj). Better information about how a platform influences a
+([CLAIM-tmpskluj](CLAIM-tmpskluj.md)). Better information about how a platform influences a
 person may not help, since the knowledge can be present without
 authority.

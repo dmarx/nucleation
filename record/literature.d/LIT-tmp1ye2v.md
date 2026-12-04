@@ -41,4 +41,4 @@ Bostrom (2003), in Cognitive, Emotive and Ethical Aspects of Decision Making in 
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record cites it; its expected reading is THEORY-tmp6edzt.
+Registered Deferred, unread. Here because the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record cites it; its expected reading is [THEORY-tmp6edzt](../theory.d/THEORY-tmp6edzt.md).

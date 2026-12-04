@@ -48,6 +48,6 @@ without suppressing curiosity.
 Luria has not been evaluated as a clinical intervention, and a study with
 participants needs the usual consent and ethics review. A also proposes
 reconstructing the record's own curiosity from its history of questions and
-leads; the note on CLAIM-1500 of this date keeps that.
+leads; the note on [CLAIM-1500](../claims.d/CLAIM-1500.md) of this date keeps that.
 
 The wording is A's; adopting it is the owner's call.

@@ -50,7 +50,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the counterweight A sets against too quick a denial of artificial motivational organization. CLAIM-tmpn7d0s and CLAIM-tmpf0ck8 hold that such behaviour calls for distinguishing situated enactment, learned disposition, maintained goal and endogenous will-organization, which the experiments do not by themselves separate.
+It is the counterweight A sets against too quick a denial of artificial motivational organization. [CLAIM-tmpn7d0s](../claims.d/CLAIM-tmpn7d0s.md) and [CLAIM-tmpf0ck8](../claims.d/CLAIM-tmpf0ck8.md) hold that such behaviour calls for distinguishing situated enactment, learned disposition, maintained goal and endogenous will-organization, which the experiments do not by themselves separate.
 
 ## What it does not show
 

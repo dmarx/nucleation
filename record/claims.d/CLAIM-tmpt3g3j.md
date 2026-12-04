@@ -52,8 +52,8 @@ one: an old individual acquiring powerful new organs.
 
 ## Where it meets the record
 
-CLAIM-1398 is the paperclip thesis this sharpens; CLAIM-673 and CLAIM-675
+[CLAIM-1398](CLAIM-1398.md) is the paperclip thesis this sharpens; [CLAIM-673](CLAIM-673.md) and [CLAIM-675](CLAIM-675.md)
 are how faithful service can erode the capacities that govern it;
-CLAIM-1443 is the erosion of evaluators.
+[CLAIM-1443](CLAIM-1443.md) is the erosion of evaluators.
 
 The wording is A's; adopting it is the owner's call.

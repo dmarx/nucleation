@@ -59,12 +59,12 @@ capable process is the agent they presuppose.
 
 ## Where it meets the record
 
-CLAIM-532 sets the more demanding criterion for self-formation; CLAIM-174
-and CLAIM-155 the tests for agency and will. The expected readings
-THEORY-tmp8s1vh and THEORY-tmpmj07j are the formal result A grants and the
+[CLAIM-532](CLAIM-532.md) sets the more demanding criterion for self-formation; [CLAIM-174](CLAIM-174.md)
+and [CLAIM-155](CLAIM-155.md) the tests for agency and will. The expected readings
+[THEORY-tmp8s1vh](../theory.d/THEORY-tmp8s1vh.md) and [THEORY-tmpmj07j](../theory.d/THEORY-tmpmj07j.md) are the formal result A grants and the
 experimental counterweight A keeps; the alignment-faking findings call for
 separating situated enactment, learned disposition, maintained goal and
-endogenous will. QUESTION-457 asks the related question of a collective
+endogenous will. [QUESTION-457](../questions.d/QUESTION-457.md) asks the related question of a collective
 that improves its own procedures.
 
 The wording is A's; adopting it is the owner's call.

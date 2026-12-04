@@ -103,7 +103,7 @@ Added `grounds: THEORY-2407`, an expected reading filed at the owner's direction
 
 A sets this claim beside Nelson and Winter's evolutionary theory of
 economic change (1982) as its economic tradition, and beside Turner and
-colleagues' formal results on optimal policies (THEORY-tmp8s1vh) and
-Gallow's criticism of instrumental convergence (LIT-tmp4h1q3). Nelson and
+colleagues' formal results on optimal policies ([THEORY-tmp8s1vh](../theory.d/THEORY-tmp8s1vh.md)) and
+Gallow's criticism of instrumental convergence ([LIT-tmp4h1q3](../literature.d/LIT-tmp4h1q3.md)). Nelson and
 Winter, and Cyert and March's behavioural theory of the firm, which A also
 cites, are not registered: their publishers' pages put up bot checks.

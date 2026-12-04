@@ -55,8 +55,8 @@ consequential for the design of assistants.
 
 ## Where it meets the record
 
-CLAIM-1390 distributes alignment; CLAIM-1396 separates sources of an
-apparent objective; CLAIM-tmp6f8mz is how developmental alignment can
+[CLAIM-1390](CLAIM-1390.md) distributes alignment; [CLAIM-1396](CLAIM-1396.md) separates sources of an
+apparent objective; [CLAIM-tmp6f8mz](CLAIM-tmp6f8mz.md) is how developmental alignment can
 fail without deviation.
 
 The wording is A's; adopting it is the owner's call.

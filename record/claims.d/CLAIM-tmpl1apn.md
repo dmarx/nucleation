@@ -60,9 +60,9 @@ governable.
 
 ## Where it meets the record
 
-CLAIM-470 lets inquiry revise its own specification; CLAIM-545 is freedom
-of will as governance of one's governability; CLAIM-727, CLAIM-1185 and
-THEORY-318 are the three limits A cites. CLAIM-532 is the self-formation
+[CLAIM-470](CLAIM-470.md) lets inquiry revise its own specification; [CLAIM-545](CLAIM-545.md) is freedom
+of will as governance of one's governability; [CLAIM-727](CLAIM-727.md), [CLAIM-1185](CLAIM-1185.md) and
+[THEORY-318](../theory.d/THEORY-318.md) are the three limits A cites. [CLAIM-532](CLAIM-532.md) is the self-formation
 the reflexive capacity would occasion.
 
 The wording is A's; adopting it is the owner's call.

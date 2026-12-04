@@ -51,9 +51,9 @@ accuracy is the empirical neighbour A cites.
 
 ## Where it meets the record
 
-CLAIM-tmpn7d0s is the criticism; CLAIM-545 governance of one's
-governability; CLAIM-284 a self governing the conditions of its
-persistence. LIT-tmpyjg17 and LIT-tmpfk918 are the works A cites,
+[CLAIM-tmpn7d0s](CLAIM-tmpn7d0s.md) is the criticism; [CLAIM-545](CLAIM-545.md) governance of one's
+governability; [CLAIM-284](CLAIM-284.md) a self governing the conditions of its
+persistence. [LIT-tmpyjg17](../literature.d/LIT-tmpyjg17.md) and [LIT-tmpfk918](../literature.d/LIT-tmpfk918.md) are the works A cites,
 unread.
 
 The wording is A's; adopting it is the owner's call.

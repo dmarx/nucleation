@@ -87,7 +87,7 @@ dialectic regime gives exploration scoped authority, and retrospectives
 study how the record learns. A proposes reconstructing the record's
 curiosity from its history of questions and leads, comparing the reasons
 given for an inquiry with what it later made possible, anticipated against
-discovered value, with knowledge-network methods (THEORY-tmp5cl4n,
-LIT-tmpvtont). A warns that the retrospective record has selection
+discovered value, with knowledge-network methods ([THEORY-tmp5cl4n](../theory.d/THEORY-tmp5cl4n.md),
+[LIT-tmpvtont](../literature.d/LIT-tmpvtont.md)). A warns that the retrospective record has selection
 and documentation biases. That learning shapes curiosity is
-CLAIM-tmpi6o6x.
+[CLAIM-tmpi6o6x](CLAIM-tmpi6o6x.md).

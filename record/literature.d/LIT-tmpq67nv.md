@@ -37,4 +37,4 @@ Barkley (1997), Psychological Bulletin 121(1), 65–94. doi:10.1037/0033-2909.12
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on ADHD cites it; its expected reading is THEORY-tmprlwoh.
+Registered Deferred, unread. Here because the turn on ADHD cites it; its expected reading is [THEORY-tmprlwoh](../theory.d/THEORY-tmprlwoh.md).

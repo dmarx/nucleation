@@ -57,9 +57,9 @@ consequence of intelligence alone.
 
 ## Where it meets the record
 
-CLAIM-1352 is a route by which interests acquire endogenous maintenance;
-CLAIM-1359 a selectional route to power; CLAIM-283 and CLAIM-548 separate
-activation, authority and efficacy. LEAD-tmplkelf turns the two
+[CLAIM-1352](CLAIM-1352.md) is a route by which interests acquire endogenous maintenance;
+[CLAIM-1359](CLAIM-1359.md) a selectional route to power; [CLAIM-283](CLAIM-283.md) and [CLAIM-548](CLAIM-548.md) separate
+activation, authority and efficacy. [LEAD-tmplkelf](../leads.d/LEAD-tmplkelf.md) turns the two
 replacements into a crossed design.
 
 The wording is A's; adopting it is the owner's call.

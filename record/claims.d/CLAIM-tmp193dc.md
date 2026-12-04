@@ -54,9 +54,9 @@ been evaluated as an ADHD intervention.
 
 ## Where it meets the record
 
-The record's QUESTION and LEAD schemes are the mechanism; CLAIM-358
-(local accommodation amortizes arbitration) and CLAIM-761 (stored work) are
-what it saves; CLAIM-344 is resolve as maintained organization.
-LEAD-tmp0nqmw is the test.
+The record's QUESTION and LEAD schemes are the mechanism; [CLAIM-358](CLAIM-358.md)
+(local accommodation amortizes arbitration) and [CLAIM-761](CLAIM-761.md) (stored work) are
+what it saves; [CLAIM-344](CLAIM-344.md) is resolve as maintained organization.
+[LEAD-tmp0nqmw](../leads.d/LEAD-tmp0nqmw.md) is the test.
 
 The wording is A's; adopting it is the owner's call.

@@ -98,5 +98,5 @@ it.
 A builds on this term's four quantities. The justified, recognized and
 effective claims on an organization form three sets that need not nest, and
 an organization's own development can widen the first without the others
-(CLAIM-tmp6f8mz). A also places Luria's fields among four senses of
-standing (CLAIM-tmpk787u).
+([CLAIM-tmp6f8mz](../claims.d/CLAIM-tmp6f8mz.md)). A also places Luria's fields among four senses of
+standing ([CLAIM-tmpk787u](../claims.d/CLAIM-tmpk787u.md)).

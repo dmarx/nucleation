@@ -38,4 +38,4 @@ Watzl (2017), Oxford University Press. doi:10.1093/acprof:oso/9780199658428.001.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on attentional hijacking cites it; its expected reading is THEORY-tmp1gdme.
+Registered Deferred, unread. Here because the turn on attentional hijacking cites it; its expected reading is [THEORY-tmp1gdme](../theory.d/THEORY-tmp1gdme.md).

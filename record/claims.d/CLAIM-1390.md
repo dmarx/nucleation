@@ -189,7 +189,7 @@ in this session); the quotations are A's. No status change.
 
 ## Note of 2026-12-04: the turns on will engineering, standing, the locus of learning, curiosity and attention
 
-A generalizes this claim into will engineering (TERM-tmpu7z72,
-CLAIM-tmpmv7p1), with AI control (LIT-3355) as an instance, and keeps
+A generalizes this claim into will engineering ([TERM-tmpu7z72](../terms.d/TERM-tmpu7z72.md),
+[CLAIM-tmpmv7p1](CLAIM-tmpmv7p1.md)), with AI control ([LIT-3355](../literature.d/LIT-3355.md)) as an instance, and keeps
 its limit: representing a constraint externally does not enforce it
-(CLAIM-tmpgqn4f). A's four alignment problems are CLAIM-tmp9ficn.
+([CLAIM-tmpgqn4f](CLAIM-tmpgqn4f.md)). A's four alignment problems are [CLAIM-tmp9ficn](CLAIM-tmp9ficn.md).

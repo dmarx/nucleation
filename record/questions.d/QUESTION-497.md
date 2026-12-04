@@ -84,5 +84,5 @@ question leaves it open.
 A proposes three tests for locating learning in a declared candidate:
 historical comparison, retention in its own organization, and mechanism
 intervention, with several nested candidates able to pass for one
-experience (CLAIM-tmp2eq34). Which boundary to prefer is still this
-question. LEAD-tmppocdv is A's experiment.
+experience ([CLAIM-tmp2eq34](../claims.d/CLAIM-tmp2eq34.md)). Which boundary to prefer is still this
+question. [LEAD-tmppocdv](../leads.d/LEAD-tmppocdv.md) is A's experiment.

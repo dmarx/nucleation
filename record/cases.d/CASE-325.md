@@ -213,6 +213,6 @@ Rerun on 2026-11-25 by the assistant, at the owner's word ("go ahead with the re
 
 A proposes this study as the basis for a crossed design that holds the
 model fixed while varying the organization, and the reverse
-(LEAD-tmplkelf). A reads the result as A states it: conditional, an
+([LEAD-tmplkelf](../leads.d/LEAD-tmplkelf.md)). A reads the result as A states it: conditional, an
 advantage where the stipulated relational organization holds, lost where
 authority is idle or idiosyncratic.

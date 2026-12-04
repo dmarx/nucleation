@@ -57,7 +57,7 @@ activity to the emergence of a new individual whose interests govern it.
 
 ## Where it meets the record
 
-CLAIM-tmp2h0e1 is the first separation; CLAIM-545 the third
-achievement. CLAIM-174's fourth test is what a constituted will must pass.
+[CLAIM-tmp2h0e1](CLAIM-tmp2h0e1.md) is the first separation; [CLAIM-545](CLAIM-545.md) the third
+achievement. [CLAIM-174](CLAIM-174.md)'s fourth test is what a constituted will must pass.
 
 The wording is A's; adopting it is the owner's call.

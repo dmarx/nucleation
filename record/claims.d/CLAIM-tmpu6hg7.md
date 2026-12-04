@@ -54,9 +54,9 @@ organization, standing and governability.
 
 ## Where it meets the record
 
-CLAIM-656 (attention revenue selects against investigation), CLAIM-1398
-and CLAIM-1500 are the record's side; CLAIM-tmpt3g3j is the faithful
+[CLAIM-656](CLAIM-656.md) (attention revenue selects against investigation), [CLAIM-1398](CLAIM-1398.md)
+and [CLAIM-1500](CLAIM-1500.md) are the record's side; [CLAIM-tmpt3g3j](CLAIM-tmpt3g3j.md) is the faithful
 service; the claim filed in the pull request filing the turns on autonomy, intention and sovereignty on manipulating the conditions of future
-influence is the mechanism. LIT-tmpzvajo is the work, unread.
+influence is the mechanism. [LIT-tmpzvajo](../literature.d/LIT-tmpzvajo.md) is the work, unread.
 
 The wording is A's; adopting it is the owner's call.

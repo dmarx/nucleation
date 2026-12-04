@@ -58,8 +58,8 @@ knowledge can be present without authority.
 
 ## Where it meets the record
 
-CLAIM-1465 holds that a stimulus can capture regulatory precedence without
-falsifying what it outweighs; CLAIM-349 separates access, authority and
+[CLAIM-1465](CLAIM-1465.md) holds that a stimulus can capture regulatory precedence without
+falsifying what it outweighs; [CLAIM-349](CLAIM-349.md) separates access, authority and
 action. The three orders of influence filed in the pull request filing the turns on autonomy, intention and sovereignty order the routes by
 what they act on.
 

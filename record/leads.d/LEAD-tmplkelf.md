@@ -56,7 +56,7 @@ component, since the effects can be non-additive.
 
 ## Where it meets the record
 
-It extends CASE-325's Northstar study. LEAD-316 varies one governing
+It extends [CASE-325](../cases.d/CASE-325.md)'s Northstar study. [LEAD-316](LEAD-316.md) varies one governing
 arrangement in AI collectives; the comparative lead filed in the pull request filing the turns on autonomy, intention and sovereignty varies
 exposure, retention, evaluation and adoption across organizations. The
 term volitional provenance filed in the pull request filing the synthesis on the governance of becoming names what it measures.

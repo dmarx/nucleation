@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-A proposes its methods for reconstructing the record's own curiosity from the growth of its claim graph; the note on CLAIM-1500 of this date gives the idea.
+A proposes its methods for reconstructing the record's own curiosity from the growth of its claim graph; the note on [CLAIM-1500](../claims.d/CLAIM-1500.md) of this date gives the idea.
 
 ## What it does not show
 

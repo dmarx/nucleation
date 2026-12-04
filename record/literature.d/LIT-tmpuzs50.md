@@ -38,4 +38,4 @@ Ten, Kaushik, Oudeyer and Gottlieb (2021), Nature Communications 12. doi:10.1038
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is THEORY-tmpkigds.
+Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is [THEORY-tmpkigds](../theory.d/THEORY-tmpkigds.md).

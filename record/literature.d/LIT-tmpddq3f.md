@@ -38,4 +38,4 @@ Dubey and Griffiths (2020), Psychological Review 127(3), 455–476. doi:10.1037/
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is THEORY-tmpdxyje.
+Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is [THEORY-tmpdxyje](../theory.d/THEORY-tmpdxyje.md).

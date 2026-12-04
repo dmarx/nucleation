@@ -46,7 +46,7 @@ budgets and independent evaluation.
 
 ## Where it meets the record
 
-CLAIM-tmp2eq34 gives the three tests each condition applies;
-CLAIM-540 is the observer-learning confound it must rule out.
+[CLAIM-tmp2eq34](../claims.d/CLAIM-tmp2eq34.md) gives the three tests each condition applies;
+[CLAIM-540](../claims.d/CLAIM-540.md) is the observer-learning confound it must rule out.
 
 The wording is A's; adopting it is the owner's call.

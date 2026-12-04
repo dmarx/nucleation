@@ -36,7 +36,7 @@ summary: >-
 ## What the term is for
 
 It names an object of engineering the record had not named: the
-organization of will of CLAIM-027, as distinct from the contents of the
+organization of will of [CLAIM-027](../claims.d/CLAIM-027.md), as distinct from the contents of the
 demands it governs. Its job is to keep apart interventions that change what
 a process can do or wants from interventions that change which of its
 demands take effect, so that a claim about alignment can say which it
@@ -45,8 +45,8 @@ records, human judgment and independent evaluation can carry it.
 
 ## Where it meets the record
 
-CLAIM-tmpmv7p1 is the thesis stated in it; CLAIM-tmpgqn4f separates it
-from knowledge engineering; CLAIM-tmp6fq1m and CLAIM-tmpl1apn are
+[CLAIM-tmpmv7p1](../claims.d/CLAIM-tmpmv7p1.md) is the thesis stated in it; [CLAIM-tmpgqn4f](../claims.d/CLAIM-tmpgqn4f.md) separates it
+from knowledge engineering; [CLAIM-tmp6fq1m](../claims.d/CLAIM-tmp6fq1m.md) and [CLAIM-tmpl1apn](../claims.d/CLAIM-tmpl1apn.md) are
 its two cautions. The term engineering of susceptibility filed in the pull request filing the synthesis on the governance of becoming
 is a neighbour: it engineers how influence takes effect on an organization
 rather than which of its demands do.

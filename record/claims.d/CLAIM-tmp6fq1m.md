@@ -57,8 +57,8 @@ practical efficacy without adequate governance of the will engineered.
 
 ## Where it meets the record
 
-CLAIM-761 stores work and can entrench; CLAIM-673 and CLAIM-727 are the
-governing capacities at risk; CLAIM-1287 and CLAIM-1443 are how a narrow
+[CLAIM-761](CLAIM-761.md) stores work and can entrench; [CLAIM-673](CLAIM-673.md) and [CLAIM-727](CLAIM-727.md) are the
+governing capacities at risk; [CLAIM-1287](CLAIM-1287.md) and [CLAIM-1443](CLAIM-1443.md) are how a narrow
 optimizer comes to value weakening its constraints and erodes its
 evaluators.
 

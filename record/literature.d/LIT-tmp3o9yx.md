@@ -39,4 +39,4 @@ Anderson, Laurent and Yantis (2011), Proceedings of the National Academy of Scie
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on attentional hijacking cites it; its expected reading is THEORY-tmpoh95d.
+Registered Deferred, unread. Here because the turn on attentional hijacking cites it; its expected reading is [THEORY-tmpoh95d](../theory.d/THEORY-tmpoh95d.md).

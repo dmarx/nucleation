@@ -51,8 +51,8 @@ investigative and other demands.
 
 ## Where it meets the record
 
-CLAIM-tmpwqvrv is the same burden from recognition rather than cost;
-CLAIM-tmp193dc one answer to it; CLAIM-1625 the developmental standard for a
+[CLAIM-tmpwqvrv](CLAIM-tmpwqvrv.md) is the same burden from recognition rather than cost;
+[CLAIM-tmp193dc](CLAIM-tmp193dc.md) one answer to it; [CLAIM-1625](CLAIM-1625.md) the developmental standard for a
 service.
 
 The wording is A's; adopting it is the owner's call.

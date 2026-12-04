@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-A calls it the closest formal comparator to CLAIM-1575. The question A takes into the reading is whether its usefulness accommodates a need structure that the acquisition itself changes; CLAIM-tmpi6o6x is the record's side of it.
+A calls it the closest formal comparator to [CLAIM-1575](../claims.d/CLAIM-1575.md). The question A takes into the reading is whether its usefulness accommodates a need structure that the acquisition itself changes; [CLAIM-tmpi6o6x](../claims.d/CLAIM-tmpi6o6x.md) is the record's side of it.
 
 ## What it does not show
 

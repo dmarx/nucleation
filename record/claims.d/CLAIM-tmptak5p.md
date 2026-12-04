@@ -38,9 +38,9 @@ summary: >-
 ## The claim
 
 The record holds three nearby accounts: intelligence as organizing
-ecological richness (CLAIM-1106), as epistemic richness itself
-(CLAIM-1134), and as a model of how inquiry moves its questions
-(CLAIM-1580, Active). A proposes that they name three properties rather
+ecological richness ([CLAIM-1106](CLAIM-1106.md)), as epistemic richness itself
+([CLAIM-1134](CLAIM-1134.md)), and as a model of how inquiry moves its questions
+([CLAIM-1580](CLAIM-1580.md), Active). A proposes that they name three properties rather
 than rival definitions:
 - **epistemic richness**: the diversity of viable ways of asking,
   investigating and answering;
@@ -53,7 +53,7 @@ present tasks with little developmental foresight.
 
 ## Where it meets the record
 
-SYNTHESIS-118 names the missing relation among the three accounts; this is
+[SYNTHESIS-118](../syntheses.d/SYNTHESIS-118.md) names the missing relation among the three accounts; this is
 a candidate for it. Whether the three properties vary independently is the
 test.
 

@@ -190,8 +190,8 @@ A's two article drafts, "We Are Already Paperclip Maximizing" (revised)
 and "The Will Behind the Machine", develop this claim. The artificial
 intelligence may be less the paperclip maximizer than an increasingly
 powerful organ of one, "an old individual acquiring powerful new organs";
-that is CLAIM-tmpt3g3j. The drafts add the Wells Fargo enforcement action
-(LIT-tmpz0ly5) and an FTC staff report on platform data practices as
+that is [CLAIM-tmpt3g3j](CLAIM-tmpt3g3j.md). The drafts add the Wells Fargo enforcement action
+([LIT-tmpz0ly5](../literature.d/LIT-tmpz0ly5.md)) and an FTC staff report on platform data practices as
 evidence; the report's URL returned 404 and it is not registered. A's
 extension to the market for access to people's development is
-CLAIM-tmpu6hg7.
+[CLAIM-tmpu6hg7](CLAIM-tmpu6hg7.md).

@@ -47,7 +47,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is a comparator for CLAIM-1445 and CLAIM-1352, the record's accounts of purposes and interests that arise through acquired organization.
+It is a comparator for [CLAIM-1445](../claims.d/CLAIM-1445.md) and [CLAIM-1352](../claims.d/CLAIM-1352.md), the record's accounts of purposes and interests that arise through acquired organization.
 
 ## What it does not show
 

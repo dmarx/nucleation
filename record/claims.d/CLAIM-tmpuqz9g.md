@@ -55,9 +55,9 @@ to organize curiosity's practical significance, not to maximize it.
 
 ## Where it meets the record
 
-CLAIM-1580, CLAIM-1576 and CLAIM-1577 are the account and its limit, that
+[CLAIM-1580](CLAIM-1580.md), [CLAIM-1576](CLAIM-1576.md) and [CLAIM-1577](CLAIM-1577.md) are the account and its limit, that
 intelligence outruns predictions of its own inquiry; the claim filed in
 the pull request filing the synthesis on the governance of becoming that curiosity and intelligence develop each other is the mechanism.
-THEORY-tmpkigds is the empirical work on learning progress A draws on.
+[THEORY-tmpkigds](../theory.d/THEORY-tmpkigds.md) is the empirical work on learning progress A draws on.
 
 The wording is A's; adopting it is the owner's call.

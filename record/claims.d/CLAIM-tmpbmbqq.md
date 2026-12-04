@@ -48,7 +48,7 @@ A capability is a maintained possibility of action, realizable relative to
 resources, environment, time and governing relations; it need not involve
 knowledge, as a thermostat or an unreflectively reproduced procedure shows.
 Knowledge is a capability qualified by a truth-connected, grounded relation
-to what makes its judgments correct. Intelligence, in CLAIM-1580's sense,
+to what makes its judgments correct. Intelligence, in [CLAIM-1580](CLAIM-1580.md)'s sense,
 concerns how well the organization anticipates what it could become capable
 of knowing and doing; it can involve developmental knowledge of how
 acquisitions move inquiry, though an accurate model of inquiry need not
@@ -59,8 +59,8 @@ differ in what their knowledge lets them become.
 
 ## Where it meets the record
 
-TERM-129, CLAIM-296, CLAIM-413 and QUESTION-493 are the pieces;
-CLAIM-1580 and CLAIM-1575 the account of intelligence; CLAIM-754 the
+[TERM-129](../terms.d/TERM-129.md), [CLAIM-296](CLAIM-296.md), [CLAIM-413](CLAIM-413.md) and [QUESTION-493](../questions.d/QUESTION-493.md) are the pieces;
+[CLAIM-1580](CLAIM-1580.md) and [CLAIM-1575](CLAIM-1575.md) the account of intelligence; [CLAIM-754](CLAIM-754.md) the
 separately moving frontiers. The claim filed in the pull request on
 pretraining and self-play, that learning, learning to learn and
 intelligence come apart, is its neighbour.

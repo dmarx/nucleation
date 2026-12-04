@@ -47,7 +47,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the established account A sets beside the regulatory-transitions claim filed in the pull request filing the synthesis on the governance of becoming and CLAIM-tmplz0gq, which separate mechanisms Barkley groups.
+It is the established account A sets beside the regulatory-transitions claim filed in the pull request filing the synthesis on the governance of becoming and [CLAIM-tmplz0gq](../claims.d/CLAIM-tmplz0gq.md), which separate mechanisms Barkley groups.
 
 ## What it does not show
 

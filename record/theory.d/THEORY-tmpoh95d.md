@@ -45,7 +45,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It grounds CLAIM-tmpp5sty: learned attentional priority can outlast the value that formed it.
+It grounds [CLAIM-tmpp5sty](../claims.d/CLAIM-tmpp5sty.md): learned attentional priority can outlast the value that formed it.
 
 ## What it does not show
 

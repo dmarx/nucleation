@@ -55,10 +55,10 @@ in developing what a learner finds worth knowing.
 
 ## Where it meets the record
 
-CLAIM-1352 is how interests come to sustain themselves; CLAIM-1500 how
-curation forms an organization's curiosity; CLAIM-1445 how a capability can
-precede the desire it makes possible. THEORY-tmpdxyje asks the matching
-question of usefulness under a changing need structure, and LIT-tmp7x95q
-and LIT-tmphabjy are the empirical works A cites, unread.
+[CLAIM-1352](CLAIM-1352.md) is how interests come to sustain themselves; [CLAIM-1500](CLAIM-1500.md) how
+curation forms an organization's curiosity; [CLAIM-1445](CLAIM-1445.md) how a capability can
+precede the desire it makes possible. [THEORY-tmpdxyje](../theory.d/THEORY-tmpdxyje.md) asks the matching
+question of usefulness under a changing need structure, and [LIT-tmp7x95q](../literature.d/LIT-tmp7x95q.md)
+and [LIT-tmphabjy](../literature.d/LIT-tmphabjy.md) are the empirical works A cites, unread.
 
 The wording is A's; adopting it is the owner's call.

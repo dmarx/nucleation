@@ -56,9 +56,9 @@ delay aversion, reward processing and state regulation.
 
 ## Where it meets the record
 
-CLAIM-331 (levels have a temporal facet) and CLAIM-344 (resolve is
-maintained organization) are the record's temporal account; CLAIM-349 and
-CLAIM-523 separate access, authority and realizability.
-THEORY-tmprlwoh is the established account.
+[CLAIM-331](CLAIM-331.md) (levels have a temporal facet) and [CLAIM-344](CLAIM-344.md) (resolve is
+maintained organization) are the record's temporal account; [CLAIM-349](CLAIM-349.md) and
+[CLAIM-523](CLAIM-523.md) separate access, authority and realizability.
+[THEORY-tmprlwoh](../theory.d/THEORY-tmprlwoh.md) is the established account.
 
 The wording is A's; adopting it is the owner's call.

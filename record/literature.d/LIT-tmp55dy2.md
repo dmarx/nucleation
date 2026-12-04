@@ -37,4 +37,4 @@ Loewenstein (1994), Psychological Bulletin 116(1), 75–98. doi:10.1037/0033-290
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is THEORY-tmpxqcq0.
+Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is [THEORY-tmpxqcq0](../theory.d/THEORY-tmpxqcq0.md).

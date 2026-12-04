@@ -49,8 +49,8 @@ developed.
 
 ## Where it meets the record
 
-THEORY-tmpoh95d is the value-driven case; LIT-tmpqf378 the
-informational one, unread. CLAIM-1555 is the addictive version, wearing
+[THEORY-tmpoh95d](../theory.d/THEORY-tmpoh95d.md) is the value-driven case; [LIT-tmpqf378](../literature.d/LIT-tmpqf378.md) the
+informational one, unread. [CLAIM-1555](CLAIM-1555.md) is the addictive version, wearing
 away alternatives without ending the wanting.
 
 The wording is A's; adopting it is the owner's call.

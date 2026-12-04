@@ -284,5 +284,5 @@ A reads corporate power as possibly maintaining the separation between
 constitutive dependence and normative efficacy: an organization can draw on
 its constituents' capacities, transform their conditions, model them
 closely and develop their dependence while keeping their justified claims
-practically ineffective. A cites CLAIM-1548 for the separation and
-CLAIM-tmp6f8mz for its development over time.
+practically ineffective. A cites [CLAIM-1548](../claims.d/CLAIM-1548.md) for the separation and
+[CLAIM-tmp6f8mz](../claims.d/CLAIM-tmp6f8mz.md) for its development over time.

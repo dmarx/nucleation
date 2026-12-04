@@ -49,7 +49,7 @@ object of intervention to the environment as well as the individual.
 
 ## Where it meets the record
 
-LIT-tmpzrmlr is the finding, unread. CLAIM-tmplz0gq separates the
-mechanisms; CLAIM-296 makes deployability a relation in the same way.
+[LIT-tmpzrmlr](../literature.d/LIT-tmpzrmlr.md) is the finding, unread. [CLAIM-tmplz0gq](CLAIM-tmplz0gq.md) separates the
+mechanisms; [CLAIM-296](CLAIM-296.md) makes deployability a relation in the same way.
 
 The wording is A's; adopting it is the owner's call.

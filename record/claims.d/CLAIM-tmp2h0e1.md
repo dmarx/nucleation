@@ -56,8 +56,8 @@ evidence of a disposition, not of whose interests the activity serves.
 
 The term volitional provenance filed in the pull request filing the synthesis on the governance of becoming names what is to be
 identified; this is the thesis that it can lie outside the performing
-process. CLAIM-1390 distributes alignment across a governed organization;
-CLAIM-1247 is Luria's own history, an apparatus extracted from one
+process. [CLAIM-1390](CLAIM-1390.md) distributes alignment across a governed organization;
+[CLAIM-1247](CLAIM-1247.md) is Luria's own history, an apparatus extracted from one
 collaboration into another, which A offers as the small instance: the
 developing organization is not identifiable with any participating model.
 

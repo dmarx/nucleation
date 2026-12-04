@@ -59,9 +59,9 @@ built-in schema.
 
 ## Where it meets the record
 
-ADR-043 introduced the warrant field; TERM-174 is operational standing;
-TERM-083 moral standing; CLAIM-668 holds that a shared record shows
-standing, not belief. CLAIM-tmpgqn4f says when such fields take part in
+[ADR-043](../decisions.d/ADR-043.md) introduced the warrant field; [TERM-174](../terms.d/TERM-174.md) is operational standing;
+[TERM-083](../terms.d/TERM-083.md) moral standing; [CLAIM-668](CLAIM-668.md) holds that a shared record shows
+standing, not belief. [CLAIM-tmpgqn4f](CLAIM-tmpgqn4f.md) says when such fields take part in
 a will.
 
 The wording is A's; adopting it is the owner's call.

@@ -39,4 +39,4 @@ von Stumm, Hell and Chamorro-Premuzic (2011), Perspectives on Psychological Scie
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is THEORY-tmpvvami.
+Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is [THEORY-tmpvvami](../theory.d/THEORY-tmpvvami.md).

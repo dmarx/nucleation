@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the source of the thought experiment CLAIM-1398 reinterprets. LIT-3309, Bostrom's later paper, carries the orthogonality and instrumental convergence theses.
+It is the source of the thought experiment [CLAIM-1398](../claims.d/CLAIM-1398.md) reinterprets. [LIT-3309](../literature.d/LIT-3309.md), Bostrom's later paper, carries the orthogonality and instrumental convergence theses.
 
 ## What it does not show
 

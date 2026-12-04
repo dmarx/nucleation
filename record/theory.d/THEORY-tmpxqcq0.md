@@ -46,7 +46,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-A reads it against the record's account of frustration, as curiosity occasioned by a recognized discrepancy. CLAIM-tmpi6o6x adds that what one is curious about can itself be learned.
+A reads it against the record's account of frustration, as curiosity occasioned by a recognized discrepancy. [CLAIM-tmpi6o6x](../claims.d/CLAIM-tmpi6o6x.md) adds that what one is curious about can itself be learned.
 
 ## What it does not show
 

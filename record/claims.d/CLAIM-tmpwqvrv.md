@@ -49,8 +49,8 @@ memory, planning and inhibition.
 
 ## Where it meets the record
 
-CLAIM-1575 and CLAIM-1580 are what intelligence recognizes;
-CLAIM-tmpe5oaz is the same burden produced by a cheaper channel of
+[CLAIM-1575](CLAIM-1575.md) and [CLAIM-1580](CLAIM-1580.md) are what intelligence recognizes;
+[CLAIM-tmpe5oaz](CLAIM-tmpe5oaz.md) is the same burden produced by a cheaper channel of
 inquiry rather than by recognition.
 
 The wording is A's; adopting it is the owner's call.

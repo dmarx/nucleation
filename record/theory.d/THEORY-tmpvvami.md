@@ -44,7 +44,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is independent evidence for keeping curiosity and intelligence apart, though for psychometric constructs, not CLAIM-1580's developmental intelligence. The curiosity-and-intelligence claim filed in the pull request filing the synthesis on the governance of becoming presupposes the separation.
+It is independent evidence for keeping curiosity and intelligence apart, though for psychometric constructs, not [CLAIM-1580](../claims.d/CLAIM-1580.md)'s developmental intelligence. The curiosity-and-intelligence claim filed in the pull request filing the synthesis on the governance of becoming presupposes the separation.
 
 ## What it does not show
 

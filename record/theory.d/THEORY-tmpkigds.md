@@ -45,7 +45,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It supports generalizing learning progress beyond prediction error to the record's resource-indexed account of learning (TERM-131, CLAIM-754). CLAIM-tmpuqz9g draws on it.
+It supports generalizing learning progress beyond prediction error to the record's resource-indexed account of learning ([TERM-131](../terms.d/TERM-131.md), [CLAIM-754](../claims.d/CLAIM-754.md)). [CLAIM-tmpuqz9g](../claims.d/CLAIM-tmpuqz9g.md) draws on it.
 
 ## What it does not show
 

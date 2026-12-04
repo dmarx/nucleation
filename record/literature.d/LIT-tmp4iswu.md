@@ -41,4 +41,4 @@ Greenblatt and colleagues (2024), arXiv:2412.14093. arXiv:2412.14093.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record cites it; its expected reading is THEORY-tmpmj07j.
+Registered Deferred, unread. Here because the turn revising the article "We Are Already Paperclip Maximizing", with its audit of the record cites it; its expected reading is [THEORY-tmpmj07j](../theory.d/THEORY-tmpmj07j.md).

@@ -48,7 +48,7 @@ recruitment.
 
 ## Where it meets the record
 
-CLAIM-1521 is the internal attention economy within a self; CLAIM-545 the
+[CLAIM-1521](CLAIM-1521.md) is the internal attention economy within a self; [CLAIM-545](CLAIM-545.md) the
 autonomy at stake; the cost asymmetry filed in the pull request filing the turns on autonomy, intention and sovereignty is how locally minor
 interruptions compose.
 

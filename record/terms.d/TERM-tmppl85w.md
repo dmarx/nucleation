@@ -50,9 +50,9 @@ and interruption counts can improve while it deteriorates.
 
 ## Where it meets the record
 
-CLAIM-545 is the general form; CLAIM-349 separates adaptive regulation from
-unconditional inhibition; CLAIM-tmpskluj and CLAIM-tmp661yu are what
-erodes it. THEORY-tmp1gdme is the priority-structure account the term
+[CLAIM-545](../claims.d/CLAIM-545.md) is the general form; [CLAIM-349](../claims.d/CLAIM-349.md) separates adaptive regulation from
+unconditional inhibition; [CLAIM-tmpskluj](../claims.d/CLAIM-tmpskluj.md) and [CLAIM-tmp661yu](../claims.d/CLAIM-tmp661yu.md) are what
+erodes it. [THEORY-tmp1gdme](../theory.d/THEORY-tmp1gdme.md) is the priority-structure account the term
 must be set against, and Watzl's 2026 paper on attentional landscaping,
 registered in the pull request filing the turns on autonomy, intention and sovereignty, is the constructive counterpart A cites.
 

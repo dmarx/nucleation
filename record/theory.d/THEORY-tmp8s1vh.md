@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-1359 is the record's selectional route to convergence on power; this is the formal route through optimality. CLAIM-tmpn7d0s grants the result and asks a different question: whose policy, maintained by which organization.
+[CLAIM-1359](../claims.d/CLAIM-1359.md) is the record's selectional route to convergence on power; this is the formal route through optimality. [CLAIM-tmpn7d0s](../claims.d/CLAIM-tmpn7d0s.md) grants the result and asks a different question: whose policy, maintained by which organization.
 
 ## What it does not show
 

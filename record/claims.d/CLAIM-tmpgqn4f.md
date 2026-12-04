@@ -59,12 +59,12 @@ discrepancy an authorized reviewer.
 
 ## Where it meets the record
 
-A maps Luria's mechanisms onto CLAIM-027's six dimensions as a proposed
+A maps Luria's mechanisms onto [CLAIM-027](CLAIM-027.md)'s six dimensions as a proposed
 interpretation, with a limit on each: a view can omit a distinction, status
 alone does not enforce priority, stored information can be practically
 inaccessible, detection is not suspension, and the amendment process must
-itself stay governable. CLAIM-664 (the record computes no withdrawals) and
-CLAIM-523 are the record's own cases of recognition held apart from
+itself stay governable. [CLAIM-664](CLAIM-664.md) (the record computes no withdrawals) and
+[CLAIM-523](CLAIM-523.md) are the record's own cases of recognition held apart from
 judgment.
 
 The wording is A's; adopting it is the owner's call.

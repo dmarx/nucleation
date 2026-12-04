@@ -38,4 +38,4 @@ Lydon-Staley, Zhou, Blevins, Zurn and Bassett (2021), Nature Human Behaviour 5, 
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is THEORY-tmp5cl4n.
+Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is [THEORY-tmp5cl4n](../theory.d/THEORY-tmp5cl4n.md).

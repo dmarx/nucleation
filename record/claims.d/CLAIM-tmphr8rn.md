@@ -56,9 +56,9 @@ constituted authority.
 
 ## Where it meets the record
 
-CLAIM-tmpl1apn is self-governability engineered; CLAIM-545 is its
-individual form; CLAIM-1548 separates normative from constitutive and
-affective integration; CLAIM-1320 lets claims carry weight without
+[CLAIM-tmpl1apn](CLAIM-tmpl1apn.md) is self-governability engineered; [CLAIM-545](CLAIM-545.md) is its
+individual form; [CLAIM-1548](CLAIM-1548.md) separates normative from constitutive and
+affective integration; [CLAIM-1320](CLAIM-1320.md) lets claims carry weight without
 direct authority.
 
 The wording is A's; adopting it is the owner's call.

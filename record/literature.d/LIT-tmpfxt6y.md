@@ -38,4 +38,4 @@ Colas, Karch, Moulin-Frier and Oudeyer (2022), Nature Machine Intelligence 4, 10
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is THEORY-tmpwcqeh.
+Registered Deferred, unread. Here because the turn on curiosity cites it; its expected reading is [THEORY-tmpwcqeh](../theory.d/THEORY-tmpwcqeh.md).

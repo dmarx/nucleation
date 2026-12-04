@@ -53,8 +53,8 @@ exhaustive.
 
 ## Where it meets the record
 
-TERM-131 makes learning relative to a declared system and horizon; the
+[TERM-131](../terms.d/TERM-131.md) makes learning relative to a declared system and horizon; the
 claim filed in the pull request filing the synthesis on the governance of becoming that the loci of learning come apart is the general
-thesis; CLAIM-761 is how a retained change becomes stored work.
+thesis; [CLAIM-761](CLAIM-761.md) is how a retained change becomes stored work.
 
 The wording is A's; adopting it is the owner's call.

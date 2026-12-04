@@ -52,14 +52,14 @@ weights or its motivational dispositions. A distinguishes capability,
 behavioural, motivational and will engineering as overlapping concerns, and
 says will engineering need not be internal to a model: its realizers can be
 procedures, permissions, records and human judgment. AI control research
-(LIT-3355) is an instance; will engineering is the more general subject.
+([LIT-3355](../literature.d/LIT-3355.md)) is an instance; will engineering is the more general subject.
 
 ## Where it meets the record
 
-CLAIM-027, CLAIM-283 and CLAIM-482 are the relations; CASE-325 and
-CLAIM-889 show, conditionally, that a relational model of authority earns
-explanatory standing under unseen interventions. TERM-tmpu7z72 is the
-term. The record's own warrant field (ADR-043) and its standing grants
-(ADR-127, ADR-121, CLAIM-1016) are A's examples of the practice.
+[CLAIM-027](CLAIM-027.md), [CLAIM-283](CLAIM-283.md) and [CLAIM-482](CLAIM-482.md) are the relations; [CASE-325](../cases.d/CASE-325.md) and
+[CLAIM-889](CLAIM-889.md) show, conditionally, that a relational model of authority earns
+explanatory standing under unseen interventions. [TERM-tmpu7z72](../terms.d/TERM-tmpu7z72.md) is the
+term. The record's own warrant field ([ADR-043](../decisions.d/ADR-043.md)) and its standing grants
+([ADR-127](../decisions.d/ADR-127.md), [ADR-121](../decisions.d/ADR-121.md), [CLAIM-1016](CLAIM-1016.md)) are A's examples of the practice.
 
 The wording is A's; adopting it is the owner's call.
