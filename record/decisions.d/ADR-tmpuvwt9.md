@@ -1,7 +1,14 @@
 ---
-status: Proposed
+status: Active
 title: "The line view is rendered by luria, from the template a work's page uses"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Adopted by the owner on 2026-12-04: "adopt the ADRs, merge the stack".
+    ADR-162, whose line view this renders, carries a history note pointing
+    here.
 tags:
 - record
 date: '2026-12-04'
