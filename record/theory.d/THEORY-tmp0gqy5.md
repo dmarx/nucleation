@@ -1,0 +1,56 @@
+---
+status: Proposed
+promote_when: >-
+  A reading of the work confirms that Recht and colleagues report the
+  accuracy drop on rebuilt test sets, the preserved ordering, and
+  attribute the gap to distribution shift rather than adaptive
+  overfitting. Whether the account is right is not asserted.
+title: 'On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting'
+statement: >-
+  Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10 and
+  ImageNet by following the original data-collection procedures and
+  evaluated many published models on them; accuracy fell by several to
+  more than ten percentage points, yet the models' order was largely kept
+  and accuracy on the new sets was close to a linear function of accuracy
+  on the old, so gains on the original test sets mostly transferred; they
+  attribute the drop to the new sets' slightly harder distribution rather
+  than to adaptive overfitting from years of reuse
+version: 1
+tags:
+- learning-theory
+- mathematical-statistics
+date: '2026-12-04'
+source:
+- LIT-tmp2p3xu
+summary: >-
+  Recht and colleagues, do ImageNet classifiers generalize to ImageNet?
+  (2019). The account the record expects to draw from the work, attributed
+  at the owner's direction of 2026-12-04 ("file anticipated readings from
+  here forward. register the LITs deferred."). It is stated from the
+  assistant's prior knowledge of the work. The work is unread, so the
+  statement is unverified until read, and the record may build on it
+  meanwhile: a claim resting on it carries its Proposed standing, and is a
+  reason to read the work sooner (the owner, 2026-12-02). The wording is
+  the assistant's (Claude, in this session); adopting it is the owner's
+  call.
+---
+<!-- inactive-ok-file: CLAIM-tmpex1br CLAIM-tmps4yvk — Proposed, Rejected or new; entries this filing cites as open -->
+
+# THEORY-tmp0gqy5: On new test sets built like the originals, accuracy drops but improvements on CIFAR-10 and ImageNet largely carry over, which points to distribution shift rather than adaptive overfitting
+
+Recht and colleagues, do ImageNet classifiers generalize to ImageNet? (2019).
+
+## The account, as expected
+
+Recht, Roelofs, Schmidt and Shankar rebuilt test sets for CIFAR-10 and ImageNet by following the original data-collection procedures and evaluated many published models on them; accuracy fell by several to more than ten percentage points, yet the models' order was largely kept and accuracy on the new sets was close to a linear function of accuracy on the old, so gains on the original test sets mostly transferred; they attribute the drop to the new sets' slightly harder distribution rather than to adaptive overfitting from years of reuse.
+
+This is the account the record expects to find. It is not quoted from the
+work, which is unread.
+
+## Bearing on the record
+
+It is the negative control A sets against an overly general thesis of benchmark depreciation: CLAIM-tmpex1br takes it as evidence that counting evaluations overestimates adaptive dependence, and CLAIM-tmps4yvk needs a fresh evaluation of this kind to separate its three processes.
+
+## What it does not show
+
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. Resilience on two benchmarks does not show resilience for benchmarks with different access regimes or communities.

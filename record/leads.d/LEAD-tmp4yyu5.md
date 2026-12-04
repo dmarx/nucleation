@@ -1,0 +1,37 @@
+---
+status: Open
+title: 'Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria'
+stage: idea
+priority: medium
+method:
+- formal
+- empirical
+tags:
+- society-and-governance
+- agency
+date: '2026-12-04'
+line:
+- will-organization
+- gamed-evaluators
+advances:
+- CLAIM-tmpfqtq5
+- CLAIM-467
+summary: >-
+  A's, from the turn re-auditing the program's open problems against
+  staging of the four turns of A the owner pasted on 2026-12-04 with the
+  request to file works for the factorization's components. The wording is
+  A's; adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-tmpfqtq5 — Proposed, Rejected or new; entries this filing cites as open -->
+
+# LEAD-tmp4yyu5: Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria
+
+CLAIM-467's router matched learned allocation under full-information
+independent audits. Hold everything else fixed and degrade evaluation:
+incomplete, endogenous to the routed components, or contested by them.
+CLAIM-tmpfqtq5 predicts that governing organization (who evaluates the
+router, whether specialists can challenge, whether criteria can be
+revised) starts to pay only there. CASE-325's Northstar comparison and
+CLAIM-1202's evaluator-capture model are the nearest constructions.
+
+The wording is A's; adopting it is the owner's call.

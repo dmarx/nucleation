@@ -49,6 +49,7 @@ bears_on:
 - QUESTION-040
 - QUESTION-196
 ---
+<!-- inactive-ok-file: CLAIM-tmp3bqph CLAIM-tmpaj5a7 LIT-tmpfo8dg LIT-tmpzcqkg SYNTHESIS-111 SYNTHESIS-121 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: NOTE-848 — Skimmed; the reading this rests on, of the Supplementary Material only -->
 
 # THEORY-318: DP bounds max-information, hence overfitting
@@ -139,3 +140,13 @@ These are the proofs [NOTE-848](../notes.d/NOTE-848.md) checked in the Supplemen
 stronger transfers (Theorems 6 and 8) and Thresholdout's guarantee
 (Theorem 11), stated above, are not re-derived; they are what
 [QUESTION-196](../questions.d/QUESTION-196.md) asks about.
+
+## Note of 2026-12-04: the turns on the factorization, the re-audit, the reusable holdout and benchmarks
+
+A found, and the assistant confirmed, that neither SYNTHESIS-111 nor
+SYNTHESIS-121, nor the organizational-origins outline, cites this reading
+or LIT-964. A ties it to protected correction: an unchanged reference can
+be depleted by adaptive reuse, a failure distinct from evaluative capture
+(CLAIM-tmpaj5a7). CLAIM-tmp3bqph combines this entry's two bounds
+with Hoeffding's inequality into a certifiable resolution for a benchmark.
+The companion papers are registered (LIT-tmpzcqkg, LIT-tmpfo8dg).
