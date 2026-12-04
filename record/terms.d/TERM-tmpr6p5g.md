@@ -65,7 +65,7 @@ decides, classifies, suspends, overrides or revises there.
 
 ## What it is over
 
-Authority is indexed, as sovereignty (TERM-tmpyqeyi) is: to a domain and
+Authority is indexed, as sovereignty ([TERM-tmpyqeyi](TERM-tmpyqeyi.md)) is: to a domain and
 to an object within it. Sovereignty's three objects are the main ones:
 
 - **constitutional**: how authority is allocated, constrained and revised;
@@ -77,8 +77,8 @@ Authority over one need not carry authority over another: A's example is
 an individual holding "executive authority without regulatory authority,
 or regulatory authority without authority over the conditions on which it
 can be withdrawn". Other terms name authority over a particular object:
-representational jurisdiction (TERM-tmpsox9y), over which distinctions
-become operational, and governance (TERM-tmp312de), over how an
+representational jurisdiction ([TERM-tmpsox9y](TERM-tmpsox9y.md)), over which distinctions
+become operational, and governance ([TERM-tmp312de](TERM-tmp312de.md)), over how an
 organization's arrangements develop.
 
 ## Its senses
