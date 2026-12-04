@@ -62,9 +62,9 @@ term for a purpose's supremacy. [TERM-124](TERM-124.md) (domination) and [TERM-1
 
 ## Note of 2026-12-04: its senses in the record's terms for authority
 
-Authority (TERM-tmpr6p5g), restated on 2026-12-04, is a capacity with two
-senses, practical authority (TERM-tmpc7rar) and granted authority, with
-legitimacy (TERM-213) a judgment on a grant. In those terms, effective
+Authority ([TERM-tmpr6p5g](TERM-tmpr6p5g.md)), restated on 2026-12-04, is a capacity with two
+senses, practical authority ([TERM-tmpc7rar](TERM-tmpc7rar.md)) and granted authority, with
+legitimacy ([TERM-213](TERM-213.md)) a judgment on a grant. In those terms, effective
 sovereignty is ultimate practical authority over the domain's governing
 relations, and rightful sovereignty is who, if anyone, would hold
 ultimate legitimate jurisdiction over them. The term's three objects,
@@ -80,7 +80,7 @@ either sense. Read "power" there as practical authority. The wording
 above is A's and stays.
 
 The two divergences under "Why it is needed" are two of the pairs in
-DISTINCTION-tmpnxzlm: authority formally reserved to members who cannot
+[DISTINCTION-tmpnxzlm](../distinctions.d/DISTINCTION-tmpnxzlm.md): authority formally reserved to members who cannot
 use it is a grant without practical authority, and effective control
 gained without legitimate authority is practical authority without
 legitimacy.
