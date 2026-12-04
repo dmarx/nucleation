@@ -25,7 +25,7 @@ keywords: []
 implementations: []
 summary: >-
   Colas, Karch, Moulin-Frier and Oudeyer (2022), Nature Machine Intelligence 4, 1068–1076. The exchange describes it as autotelic agents that generate and pursue their own goals, with language and culture internalized as cognitive tools; unverified until read. Here
-  because the exchange cites it for the endogenous development of goal repertoires, beside question spaces (QUESTION-558).
+  because the exchange cites it for the endogenous development of goal repertoires, beside question spaces ([QUESTION-558](../questions.d/QUESTION-558.md)).
 ---
 
 # LIT-tmph3scc: Language and culture internalization for human-like autotelic AI
