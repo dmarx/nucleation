@@ -30,11 +30,11 @@ source:
 bears_on:
 - QUESTION-tmpddgdb
 summary: >-
-  Shmueli (2010), LIT-tmpeqav2, read in NOTE-tmpmfafq. Interpretive: a
+  Shmueli (2010), [LIT-tmpeqav2](../literature.d/LIT-tmpeqav2.md), read in [NOTE-tmpmfafq](../notes.d/NOTE-tmpmfafq.md). Interpretive: a
   position paper whose one formal result is borrowed; Proposed until that
   result is checked. It does not concern interventions; the record's
   account that observational equivalence leaves intervention effects open
-  is THEORY-419's (ARG-tmps117h).
+  is [THEORY-419](THEORY-419.md)'s ([ARG-tmps117h](../arguments.d/ARG-tmps117h.md)).
 ---
 <!-- inactive-ok-file: ARG-tmps117h — Proposed, Rejected or new; entries this filing cites as open -->
 
@@ -42,8 +42,8 @@ summary: >-
 
 ## Source
 
-Shmueli (2010), LIT-tmpeqav2, §§1–4 and the Appendix; read in
-NOTE-tmpmfafq.
+Shmueli (2010), [LIT-tmpeqav2](../literature.d/LIT-tmpeqav2.md), §§1–4 and the Appendix; read in
+[NOTE-tmpmfafq](../notes.d/NOTE-tmpmfafq.md).
 
 ## What was actually shown
 

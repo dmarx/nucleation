@@ -83,10 +83,10 @@ the acquisitions in question.
 
 ## Note of 2026-12-04: what Shmueli does and does not support
 
-The exchange's second turn cites Shmueli (2010, LIT-tmpeqav2) for this
-claim. Read in NOTE-tmpmfafq, the paper supports only the narrower point
+The exchange's second turn cites Shmueli (2010, [LIT-tmpeqav2](../literature.d/LIT-tmpeqav2.md)) for this
+claim. Read in [NOTE-tmpmfafq](../notes.d/NOTE-tmpmfafq.md), the paper supports only the narrower point
 that observational accuracy does not certify a model as true: its argument
 is bias–variance and the measurement of constructs, and it never treats
-prediction under intervention. ARG-tmps117h rejects it as evidence for the
-claim as stated. The evidence is THEORY-419 and THEORY-1146, which now
+prediction under intervention. [ARG-tmps117h](../arguments.d/ARG-tmps117h.md) rejects it as evidence for the
+claim as stated. The evidence is [THEORY-419](../theory.d/THEORY-419.md) and [THEORY-1146](../theory.d/THEORY-1146.md), which now
 corroborate the claim.

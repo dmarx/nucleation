@@ -141,10 +141,10 @@ forward principle:
 > predictive error and the conditioning of the intervention repertoire.
 
 Two consequences are filed separately: that redundant tests cannot raise
-the modulus (CLAIM-tmp4119m), and the linear structural instance
-(CLAIM-tmpxmoxj). The resolution the modulus fixes is named in
-TERM-tmpqm9c0. A caution, the assistant's: ω_T can be zero at every r in
+the modulus ([CLAIM-tmp4119m](CLAIM-tmp4119m.md)), and the linear structural instance
+([CLAIM-tmpxmoxj](CLAIM-tmpxmoxj.md)). The resolution the modulus fixes is named in
+[TERM-tmpqm9c0](../terms.d/TERM-tmpqm9c0.md). A caution, the assistant's: ω_T can be zero at every r in
 a class that is not compact, for instance when models can differ causally
 without bound in a direction no test reaches. The bound then says
-nothing, which is the singular-Σ case of CASE-tmpgb2lj in general form.
+nothing, which is the singular-Σ case of [CASE-tmpgb2lj](../cases.d/CASE-tmpgb2lj.md) in general form.
 

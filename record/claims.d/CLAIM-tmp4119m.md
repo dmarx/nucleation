@@ -28,8 +28,6 @@ rests_on:
 - CLAIM-tmplaotx
 bears_on:
 - QUESTION-tmpddgdb
-illustrated_by:
-- CASE-tmpgb2lj
 summary: >-
   A's §§3, 4 and 6 in the second turn of the exchange whose first turn was
   filed on 2026-12-03, pasted by the owner on 2026-12-04: "Increasing the
@@ -68,7 +66,7 @@ the researcher's into the model the learner acquires.
 
 The separation modulus is
 ω_T(r) = inf { d_T(M₁, M₂) : d_causal(M₁, M₂) ≥ r }
-(CLAIM-tmplaotx, version 2). Suppose an added test's predictions are a
+([CLAIM-tmplaotx](CLAIM-tmplaotx.md), version 2). Suppose an added test's predictions are a
 function of the family's for every model. Then two models that agree on
 the family agree on it too. And the d_T of models within δ on the family
 grows only by however that function amplifies δ. For the linear case,

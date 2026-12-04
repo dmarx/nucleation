@@ -23,9 +23,9 @@ summary: >-
   exchange whose first turn was filed on 2026-12-03, pasted by the owner
   on 2026-12-04. A small transformer is trained on interaction sequences
   from environments with known hidden causal structures. Some pairs share
-  passive correlations and differ under intervention (THEORY-419). Each
+  passive correlations and differ under intervention ([THEORY-419](../theory.d/THEORY-419.md)). Each
   checkpoint is scored on five tiers, from passive forecasting to
-  selecting its own experiences. It is a sibling of LEAD-tmpmutk5 (self-play,
+  selecting its own experiences. It is a sibling of [LEAD-tmpmutk5](LEAD-tmpmutk5.md) (self-play,
   forked control), and is stage idea because the last two tiers have no
   measurement yet. The wording is A's; adopting it is the owner's call.
 ---
@@ -55,18 +55,18 @@ equivalent causal systems have different developmental consequences".
 A also predicts a lag. "A model could privately acquire causally relevant
 distinctions before those distinctions become available to the processes
 through which it reports or acts on developmental predictions." That is
-the record's distinction between decodable and known (CLAIM-1100,
-CLAIM-1142) and CLAIM-tmpt2wef's split between lost information and
+the record's distinction between decodable and known ([CLAIM-1100](../claims.d/CLAIM-1100.md),
+[CLAIM-1142](../claims.d/CLAIM-1142.md)) and [CLAIM-tmpt2wef](../claims.d/CLAIM-tmpt2wef.md)'s split between lost information and
 reading error, dated across training.
 
 ## What it needs before it is specified (the assistant's)
 
 - **Tiers 3 and 4.** Ground truth is the checkpoint's own change after a
   controlled dose of evidence. That takes forked copies, as in
-  LEAD-tmpmutk5 (CLAIM-tmpwvyl8).
+  [LEAD-tmpmutk5](LEAD-tmpmutk5.md) ([CLAIM-tmpwvyl8](../claims.d/CLAIM-tmpwvyl8.md)).
 - **Tier 5** needs the model to have a say in its own data, a channel
   from prediction to acquisition. Without one it cannot show
-  CLAIM-tmp410v9's second clause.
+  [CLAIM-tmp410v9](../claims.d/CLAIM-tmp410v9.md)'s second clause.
 - **The lag** needs a probe for the distinctions in the representation,
   dated separately from the reporting tiers, with the matched nulls of
-  CLAIM-967.
+  [CLAIM-967](../claims.d/CLAIM-967.md).

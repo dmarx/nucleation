@@ -130,7 +130,7 @@ Bechtel and Abrahamsen (2010), [LIT-1936](../literature.d/LIT-1936.md), §§2, 4
 
 ## Note of 2026-12-04: Shmueli's statistical counterpart
 
-Shmueli (2010, THEORY-tmp1myfo) reaches part of this point from
+Shmueli (2010, [THEORY-tmp1myfo](THEORY-tmp1myfo.md)) reaches part of this point from
 statistical method. A misspecified regression can predict new
 observations better than the true one, so higher predictive accuracy does
 not show a model truer. Her reason is bias and variance, not

@@ -13,6 +13,8 @@ line:
 - formal-apparatus
 illustrates:
 - CLAIM-tmplaotx
+- CLAIM-tmp4119m
+- CLAIM-tmpxmoxj
 bears_on:
 - QUESTION-tmpddgdb
 summary: >-
@@ -74,4 +76,4 @@ measurement meaningful".
 The exchange's second turn (§5) inverts the linear example. It bounds
 the error in the direct couplings by the error in the total-effect matrix
 G, as ‖B̂ − B‖_F ≤ ‖Ĝ⁻¹‖₂‖G⁻¹‖₂√(E/λ). Filed, with the conditions it
-needs, as CLAIM-tmpxmoxj.
+needs, as [CLAIM-tmpxmoxj](../claims.d/CLAIM-tmpxmoxj.md).

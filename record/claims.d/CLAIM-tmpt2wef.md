@@ -91,7 +91,7 @@ In the exchange's second turn (§8), A states the caveat this claim's
 correction added: the excess log loss bounds divergence only above the
 entropy floor, and the floor is not observed. A also proposes that
 improvements in prediction lag improvements in the model behind them.
-The record holds the nearest neighbours in CLAIM-1100 and CLAIM-1142.
+The record holds the nearest neighbours in [CLAIM-1100](CLAIM-1100.md) and [CLAIM-1142](CLAIM-1142.md).
 There, what is decodable from a learner is stored, not yet known, and
 storing, believing and knowing come apart. A lag in either direction is
-one of the measurements LEAD-tmpzyolj would take.
+one of the measurements [LEAD-tmpzyolj](../leads.d/LEAD-tmpzyolj.md) would take.

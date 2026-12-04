@@ -175,9 +175,9 @@ is [QUESTION-226](../questions.d/QUESTION-226.md).
 
 ## Note of 2026-12-04: evidence for the record's reading of the conditional tier
 
-This account now `corroborates` CLAIM-tmpfrow0, the claim that predicting
+This account now `corroborates` [CLAIM-tmpfrow0](../claims.d/CLAIM-tmpfrow0.md), the claim that predicting
 what an acquisition would do is interventional. Models that agree on every
 observational distribution can disagree on an intervention's effect, so
 observed trajectories alone need not fix that prediction. The exchange
-cited Shmueli (2010) for the same point; ARG-tmps117h rejects that
+cited Shmueli (2010) for the same point; [ARG-tmps117h](../arguments.d/ARG-tmps117h.md) rejects that
 citation as evidence and names this account as the one that bears on it.

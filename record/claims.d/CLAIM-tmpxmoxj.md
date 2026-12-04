@@ -25,15 +25,13 @@ line:
 - formal-apparatus
 rests_on:
 - CLAIM-tmplaotx
-illustrated_by:
-- CASE-tmpgb2lj
 bears_on:
 - QUESTION-tmpddgdb
 summary: >-
   A's §5 in the second turn of the exchange whose first turn was filed on
   2026-12-03, pasted by the owner on 2026-12-04: "a literal causal-model
   recovery bound". It carries out what the assistant's reading of
-  CASE-tmpgb2lj said to first order. The identity and the bound are
+  [CASE-tmpgb2lj](../cases.d/CASE-tmpgb2lj.md) said to first order. The identity and the bound are
   correct, checked in 3,000 random trials. The assistant adds the
   conditions A leaves implicit and the limit on recovering the graph,
   which the statement includes. The wording is A's, with the assistant's

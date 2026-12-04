@@ -26,8 +26,8 @@ summary: >-
   developmental causal resolution", for "how finely the learner can
   distinguish causal alternatives according to their developmental
   consequences". A gives it no formula. The definition fixes it through
-  the separation modulus of CLAIM-tmplaotx (version 2), so that it is
-  measurable on a declared family. TERM-185 asks which differences could
+  the separation modulus of [CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md) (version 2), so that it is
+  measurable on a declared family. [TERM-185](TERM-185.md) asks which differences could
   come to matter; this term asks how finely a learner already tells them
   apart. The wording is A's, made exact by the assistant (Claude, in this
   session); adopting it is the owner's call.
@@ -42,7 +42,7 @@ summary: >-
 For a model class 𝓜, a family of developmental tests T, and the learner's
 predictions P̂ within ε of the true model's on T, the resolution is the
 least r with ω_T(r) > ε, where ω_T is T's separation modulus
-(CLAIM-tmplaotx). Below r the learner's predictions do not rule out a
+([CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md)). Below r the learner's predictions do not rule out a
 model r away from the truth; above it they do.
 
 ## The job it does
@@ -58,15 +58,15 @@ intelligence:
   interventions that demand finer differentiation.
 - It "accommodates our theory of distinctions": meaningful distinctions
   are those "whose preservation becomes consequential to the
-  realizability of subsequent activity", TERM-185's sense.
+  realizability of subsequent activity", [TERM-185](TERM-185.md)'s sense.
 
 ## What it is not
 
 - **Not prediction error.** Two learners with equal error can differ in
-  resolution, if their families differ in conditioning (CLAIM-tmp4119m).
+  resolution, if their families differ in conditioning ([CLAIM-tmp4119m](../claims.d/CLAIM-tmp4119m.md)).
 - **Not the difficulty of the inquiry.** A: "the learner's predictive
   resolution can improve even while the complexity of the inquiry it
   generates increases", so "the error of its present causal model" is to
   be told apart from "the difficulty of the developmental trajectories it
-  becomes capable of initiating". That is where CLAIM-1578 puts the edge
+  becomes capable of initiating". That is where [CLAIM-1578](../claims.d/CLAIM-1578.md) puts the edge
   of the region its model must cover.

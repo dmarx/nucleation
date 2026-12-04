@@ -42,7 +42,7 @@ summary: >-
   cultivation"), in the second turn of the exchange whose first turn was
   filed on 2026-12-03, pasted by the owner on 2026-12-04. A marks it an
   "Interpretive hypothesis" to be held apart from the conditional result
-  (CLAIM-tmplaotx). It is the earlier closing thesis (CLAIM-tmp410v9)
+  ([CLAIM-tmplaotx](CLAIM-tmplaotx.md)). It is the earlier closing thesis ([CLAIM-tmp410v9](CLAIM-tmp410v9.md))
   without its clause on self-formation, and with the controls stated. A's
   "private cultivation" is A's phrase for the owner's intuition. The
   wording is A's; adopting it is the owner's call.
@@ -68,10 +68,10 @@ claim."
 
 ## How it differs from the earlier thesis
 
-CLAIM-tmp410v9 adds that an intelligent learner's organization can
+[CLAIM-tmp410v9](CLAIM-tmp410v9.md) adds that an intelligent learner's organization can
 inform the selection of its own formative experiences. This claim leaves
 that out. A puts self-direction in the last tier of its proposed study
-(LEAD-tmpzyolj). The two complement each other: this one is about what
+([LEAD-tmpzyolj](../leads.d/LEAD-tmpzyolj.md)). The two complement each other: this one is about what
 is observable, the other about what the observed organization can do.
 
 ## A's four readings of "proxy"
@@ -83,7 +83,7 @@ is observable, the other about what the observed organization can do.
 | Internal causal modeling | A particular internal process realizes and uses the recovered causal structure. |
 | Endogenous causal-model cultivation | The learner's own activity produces and maintains that modeling organization. |
 
-The first two are CLAIM-tmp80rky and CLAIM-tmplaotx. The third is
-CLAIM-519's question. The fourth is QUESTION-362's last row, the
+The first two are [CLAIM-tmp80rky](CLAIM-tmp80rky.md) and [CLAIM-tmplaotx](CLAIM-tmplaotx.md). The third is
+[CLAIM-519](CLAIM-519.md)'s question. The fourth is [QUESTION-362](../questions.d/QUESTION-362.md)'s last row, the
 self-maintaining world-modeling organization. "Identifying the
 cultivation process requires longitudinal evidence."

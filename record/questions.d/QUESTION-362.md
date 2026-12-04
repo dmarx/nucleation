@@ -157,5 +157,5 @@ predictions of acquisitions are accurate. In the recoverable reading, a
 causal model can be read off those predictions. In the internal reading,
 the model is realized inside the learner. In endogenous cultivation, the
 learner chooses its acquisitions by that model. The first two are
-CLAIM-tmplaotx's. The step from them to the third is QUESTION-tmpywziu,
-and the fourth is CLAIM-tmp2udg5's hypothesis.
+[CLAIM-tmplaotx](../claims.d/CLAIM-tmplaotx.md)'s. The step from them to the third is [QUESTION-tmpywziu](QUESTION-tmpywziu.md),
+and the fourth is [CLAIM-tmp2udg5](../claims.d/CLAIM-tmp2udg5.md)'s hypothesis.

@@ -33,7 +33,7 @@ summary: >-
   A's §7 in the second turn of the exchange whose first turn was filed on
   2026-12-03, pasted by the owner on 2026-12-04: "a necessary capacity
   bound", B ≥ log₂ N_pack(2ε). It follows from the 2ε bound by counting.
-  A ties it to the record's account of epistemic richness (CLAIM-1106)
+  A ties it to the record's account of epistemic richness ([CLAIM-1106](CLAIM-1106.md))
   and to rate–distortion, metric entropy and learned geometry. The
   assistant makes the separation strict (more than 2ε) and says what
   "bits" can mean for a continuous representation. The wording is A's,
@@ -58,7 +58,7 @@ on effective predictive differentiation".
 ## Precisions (the assistant's)
 
 - **Strict separation.** At exactly 2ε two histories can share a
-  representation (CLAIM-tmp80rky's tight case). The packing must be of
+  representation ([CLAIM-tmp80rky](CLAIM-tmp80rky.md)'s tight case). The packing must be of
   histories more than 2ε apart: five points spaced 0.25 for ε = 0.1 need
   log₂ 5 ≈ 2.32 bits; six spaced 0.2 need nothing.
 - **Bits of what.** A real-valued representation has infinitely many
@@ -69,6 +69,6 @@ on effective predictive differentiation".
 ## Where the record has it
 
 Information about a target that a representation must keep is the
-record's rate–distortion and coarse-graining material (QUESTION-105,
-QUESTION-155). The epistemic richness A means is CLAIM-1106's. What is
+record's rate–distortion and coarse-graining material ([QUESTION-105](../questions.d/QUESTION-105.md),
+[QUESTION-155](../questions.d/QUESTION-155.md)). The epistemic richness A means is [CLAIM-1106](CLAIM-1106.md)'s. What is
 new is the count indexed by developmental prediction error.

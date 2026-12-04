@@ -125,7 +125,7 @@ search scales is [QUESTION-346](../questions.d/QUESTION-346.md).
 
 ## Note of 2026-12-04: evidence for the record's reading of the conditional tier
 
-This account now `corroborates` CLAIM-tmpfrow0. Under confounding, the
+This account now `corroborates` [CLAIM-tmpfrow0](../claims.d/CLAIM-tmpfrow0.md). Under confounding, the
 partition of histories sufficient for prediction can differ from the one
 sufficient for predicting interventions, so a learner exact on observed
-trajectories can still mispredict a chosen acquisition (CLAIM-tmpix6ba).
+trajectories can still mispredict a chosen acquisition ([CLAIM-tmpix6ba](../claims.d/CLAIM-tmpix6ba.md)).

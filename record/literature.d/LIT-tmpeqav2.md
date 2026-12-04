@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-04 (NOTE-tmpmfafq) from the publisher's reprint on arXiv
+  read 2026-12-04 ([NOTE-tmpmfafq](../notes.d/NOTE-tmpmfafq.md)) from the publisher's reprint on arXiv
   (1101.0891v1); worth reading for the explain/predict distinction in
   statistical practice and its bias–variance argument that a wrong model
   can predict better, cited by the record against reading observational
-  accuracy as causal knowledge (THEORY-tmp1myfo)
+  accuracy as causal knowledge ([THEORY-tmp1myfo](../theory.d/THEORY-tmp1myfo.md))
 title: 'To Explain or to Predict?'
 version: 2
 history:
@@ -57,7 +57,7 @@ summary: >-
 
 Shmueli, G. (2010). To explain or to predict? *Statistical Science*, 25(3), 289–310. doi:10.1214/10-STS330. arXiv:1101.0891.
 
-Read in NOTE-tmpmfafq; its account is THEORY-tmp1myfo. The `published`
+Read in [NOTE-tmpmfafq](../notes.d/NOTE-tmpmfafq.md); its account is [THEORY-tmp1myfo](../theory.d/THEORY-tmp1myfo.md). The `published`
 date is the first of the issue's month: the reprint and Crossref, as the
 reader found them, give the issue (August 2010) and no day.
 
@@ -72,4 +72,4 @@ reader found them, give the issue (August 2010) and no day.
 
 Read because the exchange cites it beside Pearl. It carries less than it
 was cited for: its argument is statistical, not interventional
-(ARG-tmps117h). The record's interventional point is THEORY-419's.
+([ARG-tmps117h](../arguments.d/ARG-tmps117h.md)). The record's interventional point is [THEORY-419](../theory.d/THEORY-419.md)'s.

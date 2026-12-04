@@ -98,7 +98,7 @@ the quotient as a state it can update; on the second, see [CLAIM-tmpx0l08](CLAIM
 
 In the exchange's second turn (§2), A warns that classes of
 predictively equivalent histories are not causal states in the
-interventional sense. The record already holds this in TERM-062, under
+interventional sense. The record already holds this in [TERM-062](../terms.d/TERM-062.md), under
 "Not interventional". When the tests are inputs the evaluator sets, the
 classes are classes of interventional behaviour, as in the
-ε-transducer (THEORY-tmpazhd8). This claim's bound concerns that case.
+ε-transducer ([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)). This claim's bound concerns that case.
