@@ -32,12 +32,12 @@ summary: >-
   A's, from §6 of the first turn of the exchange on developmental active
   learning the owner pasted on 2026-12-04 ("The learner's state must
   include not only what it knows, but how it can subsequently learn"),
-  with §1 of the second turn. It extends dual control (THEORY-2261) and
-  cites Deep Adaptive Design. The assistant's CLAIM-tmpl4xlj limits it:
+  with §1 of the second turn. It extends dual control ([THEORY-2261](../theory.d/THEORY-2261.md)) and
+  cites Deep Adaptive Design. The assistant's [CLAIM-tmpl4xlj](CLAIM-tmpl4xlj.md) limits it:
   for a Bayesian learner on a fixed hypothesis space the belief state
   already is that state, so the claim has content only for learners whose
   organization can change. Deep Adaptive Design's lookahead is over
-  beliefs (THEORY-tmpigkf5). The wording is A's; adopting it is the
+  beliefs ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)). The wording is A's; adopting it is the
   owner's call.
 ---
 <!-- inactive-ok-file: TERM-tmpylrr9 THEORY-tmpai69u THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg — Proposed, Rejected or new; entries this filing cites as open -->
@@ -49,21 +49,21 @@ summary: >-
 
 A's state is z = (K, ρ, Q, g) and its transition is z′ = T(z, a, y). An
 acquisition can matter for what it settles, or for how it reorganizes later
-learning (TERM-tmpylrr9). Dual control adjoins an information state to the
-physical one (THEORY-2261). A would adjoin the learner's learning
+learning ([TERM-tmpylrr9](../terms.d/TERM-tmpylrr9.md)). Dual control adjoins an information state to the
+physical one ([THEORY-2261](../theory.d/THEORY-2261.md)). A would adjoin the learner's learning
 organization as well.
 
 ## What the readings show
 
 - Deep Adaptive Design is non-myopic over the beliefs of a fixed learner
-  (THEORY-tmpigkf5). Sequential experimental design is a belief MDP
-  (THEORY-tmpnepsm). Neither has a state beyond beliefs. That fits CLAIM-tmpl4xlj.
+  ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)). Sequential experimental design is a belief MDP
+  ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)). Neither has a state beyond beliefs. That fits [CLAIM-tmpl4xlj](CLAIM-tmpl4xlj.md).
 - The case the claim needs is a learner whose organization changes. Golovin
   and Krause exclude selections that change the realization
-  (THEORY-tmprajhg). Russell and Wefald defer learning across episodes to a
-  theory of utility over lifetimes (THEORY-tmpai69u).
+  ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)). Russell and Wefald defer learning across episodes to a
+  theory of utility over lifetimes ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)).
 
 ## Its scope
 
 Learners whose hypothesis space, representation or update rule changes with
-what they acquire (CLAIM-tmpl4xlj).
+what they acquire ([CLAIM-tmpl4xlj](CLAIM-tmpl4xlj.md)).

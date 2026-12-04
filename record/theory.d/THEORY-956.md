@@ -116,16 +116,16 @@ elsewhere.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-The OED survey (THEORY-tmpnepsm) independently gives Bayes D as expected
+The OED survey ([THEORY-tmpnepsm](THEORY-tmpnepsm.md)) independently gives Bayes D as expected
 information gain and quadratic loss as Bayes A. It also gives this
 account's clause that sequencing gains nothing in the linear-Gaussian
 case, more generally: "sOED is equivalent to batch OED" there, because the
 posterior covariance does not depend on the data. Deep Adaptive Design
 shows the other side: in nonlinear models adaptive policies beat static
-ones (THEORY-tmpigkf5).
+ones ([THEORY-tmpigkf5](THEORY-tmpigkf5.md)).
 
 The exchange uses the linear-Gaussian update to read design as "selecting
 interventions that transform the learner's future susceptibility to
 evidence". By this account the change is real but data-free, so it can be
 planned in advance and adaptivity adds nothing. The reading needs a
-nonlinear model, or a learner whose organization changes (CLAIM-tmpl4xlj).
+nonlinear model, or a learner whose organization changes ([CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md)).

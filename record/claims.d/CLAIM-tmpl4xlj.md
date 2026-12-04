@@ -36,8 +36,8 @@ summary: >-
   "developmental states, rather than merely over present beliefs", with
   the state z = (K, ρ, Q, g). A does not say for which learners that
   differs from the belief state. The derivation is one line. Deep Adaptive
-  Design's permutation argument (THEORY-tmpigkf5) is the same fact for
-  designs. The survey's belief-MDP state (THEORY-tmpnepsm) is posterior
+  Design's permutation argument ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)) is the same fact for
+  designs. The survey's belief-MDP state ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)) is posterior
   plus physical state. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
@@ -56,9 +56,9 @@ After a history D, the learner holds p(h | D).
 Both depend on D only through p(h | D). So two histories with the same
 posterior give the same response to every later sequence of evidence. Every
 quantity a design policy or acquisition value can use is then a function
-of the posterior. This is why the optimal policy in THEORY-tmpigkf5 depends
+of the posterior. This is why the optimal policy in [THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md) depends
 on the history only through the posterior. It is also why sequential
-design is a belief MDP (THEORY-tmpnepsm).
+design is a belief MDP ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)).
 
 ## What follows
 
@@ -70,9 +70,9 @@ design is a belief MDP (THEORY-tmpnepsm).
   scientist enlarging a model class. That is the exchange's own extension of
   Jiang and Lucas, from a prior over a fixed class to "the organization through
   which hypotheses become formulable".
-- **For DISTINCTION-tmp9htzc.** Every acquisition of such a learner is epistemic in the
+- **For [DISTINCTION-tmp9htzc](../distinctions.d/DISTINCTION-tmp9htzc.md).** Every acquisition of such a learner is epistemic in the
   distinction's criterion. That gives the distinction an observable side.
-- **For dual control (THEORY-2261).** Its information state is this
+- **For dual control ([THEORY-2261](../theory.d/THEORY-2261.md)).** Its information state is this
   posterior. A's extension to actions that transform "the mechanisms
   through which information becomes useful" goes past dual control only for
   learners outside this claim's hypothesis.
@@ -80,7 +80,7 @@ design is a belief MDP (THEORY-tmpnepsm).
 ## What it does not say
 
 - That a Bayesian learner's susceptibility cannot change. It changes with
-  the posterior; THEORY-tmpnepsm shows the linear-Gaussian case, where the
+  the posterior; [THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md) shows the linear-Gaussian case, where the
   change is even independent of the data.
 - That non-Bayesian learners lack a sufficient state. It says only that the
   posterior is not it.

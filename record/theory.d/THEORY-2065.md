@@ -79,8 +79,8 @@ decides everything there.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-Teacher–student curriculum learning and ALP-GMM (THEORY-tmpgvloq,
-THEORY-tmpyf4tu) choose tasks with no model of which skills help which,
+Teacher–student curriculum learning and ALP-GMM ([THEORY-tmpgvloq](THEORY-tmpgvloq.md),
+[THEORY-tmpyf4tu](THEORY-tmpyf4tu.md)) choose tasks with no model of which skills help which,
 the contrast with this account's skills graph. ALP-GMM's mixtures beating
 a staged curriculum agrees with this account's finding that sequential
 curricula can underperform mixtures.

@@ -121,6 +121,6 @@ linearization at the guess can be estimable while the function is not.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-The OED survey (THEORY-tmpnepsm, p. 14) calls the prior-averaged log-det
+The OED survey ([THEORY-tmpnepsm](THEORY-tmpnepsm.md), p. 14) calls the prior-averaged log-det
 criterion "rather imprecise", best viewed as an approximation of an expected
 utility. That supports this account's reading.

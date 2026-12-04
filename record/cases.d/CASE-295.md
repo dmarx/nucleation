@@ -78,6 +78,6 @@ A real instance of this case's pattern ([THEORY-2057](../theory.d/THEORY-2057.md
 
 Two readings give this case's shape in other settings. Russell and
 Wefald's S1/S2 example is a computation worth nothing alone that enables a
-later one (THEORY-tmpai69u). The exchange's notation-and-method example is
+later one ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)). The exchange's notation-and-method example is
 an acquisition set that greedy misses, where Golovin and Krause's
-guarantee lapses (THEORY-tmprajhg, CLAIM-tmpguak2).
+guarantee lapses ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md), [CLAIM-tmpguak2](../claims.d/CLAIM-tmpguak2.md)).

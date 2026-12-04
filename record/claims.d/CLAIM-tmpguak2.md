@@ -36,9 +36,9 @@ summary: >-
   on developmental active learning the owner pasted on 2026-12-04. A
   argues that complementary acquisitions defeat greedy acquisition, and
   that intelligence may contribute most by anticipating "regions of
-  increasing developmental returns" (CLAIM-tmpkaexo). A cites adaptive
+  increasing developmental returns" ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)). A cites adaptive
   submodularity without saying what it bounds. This is a corollary of
-  THEORY-tmprajhg. The value of foresight beyond one-step prediction is
+  [THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md). The value of foresight beyond one-step prediction is
   bounded by e/(e−1) where returns diminish, and unbounded where they
   increase. The greedy example is A's, checked with python3 -I. The
   wording is the assistant's (Claude, in this session); adopting it is the
@@ -51,7 +51,7 @@ summary: >-
 
 ## The corollary
 
-Golovin and Krause (THEORY-tmprajhg, Theorem 5): under adaptive
+Golovin and Krause ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md), Theorem 5): under adaptive
 monotonicity and adaptive submodularity, the greedy policy reaches at least
 1−1/e of the best adaptive policy with budget k. Greedy needs only Δ(e | ψ),
 each candidate's expected marginal benefit given what has been observed: a
@@ -71,14 +71,14 @@ together add 10.
 
 That is consistent: the example is not submodular. It is deterministic,
 where adaptive submodularity is ordinary submodularity, the classical
-Nemhauser–Wolsey case (THEORY-tmprajhg). Checked with python3 -I on
+Nemhauser–Wolsey case ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)). Checked with python3 -I on
 2026-12-04.
 
 ## What follows for intelligence
 
-The model CLAIM-1580 calls intelligence earns little where returns
+The model [CLAIM-1580](CLAIM-1580.md) calls intelligence earns little where returns
 diminish, and is needed where they increase: notation, instruments,
-enabling methods (CLAIM-1370). It does not follow that greedy fails on a
+enabling methods ([CLAIM-1370](CLAIM-1370.md)). It does not follow that greedy fails on a
 given complementary case. The hardness is worst-case.
 
 ## What it does not say

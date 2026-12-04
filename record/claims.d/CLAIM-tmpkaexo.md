@@ -32,8 +32,8 @@ bears_on:
 summary: >-
   A's, from §4 of the second turn of the exchange on developmental active
   learning the owner pasted on 2026-12-04, which "extends the logic
-  already present in CLAIM-572 and CLAIM-756". A's example is a notation
-  that pays only with a method. The assistant's CLAIM-tmpguak2 gives it a
+  already present in [CLAIM-572](CLAIM-572.md) and [CLAIM-756](CLAIM-756.md)". A's example is a notation
+  that pays only with a method. The assistant's [CLAIM-tmpguak2](CLAIM-tmpguak2.md) gives it a
   bound: where returns diminish, foresight adds at most a factor of about
   1.58 over one-step valuation. A cites adaptive submodularity (THEORY-
   tmprajhg) as giving "precise conditions under which developmental
@@ -54,20 +54,20 @@ complementarities, and intelligence is anticipating them.
 
 ## Where the record holds it
 
-- CLAIM-1370: an optimizer adding one capacity at a time by its marginal
+- [CLAIM-1370](CLAIM-1370.md): an optimizer adding one capacity at a time by its marginal
   effect neglects capacities needed together.
-- CLAIM-756: an acquisition valued by what it does to later ones.
-- THEORY-2045: greedy guarantees hold only for submodular objectives.
-- CASE-295: a two-step acquisition with this shape.
+- [CLAIM-756](CLAIM-756.md): an acquisition valued by what it does to later ones.
+- [THEORY-2045](../theory.d/THEORY-2045.md): greedy guarantees hold only for submodular objectives.
+- [CASE-295](../cases.d/CASE-295.md): a two-step acquisition with this shape.
 
-The claim's new step is to locate intelligence's contribution there. CLAIM-tmpguak2
+The claim's new step is to locate intelligence's contribution there. [CLAIM-tmpguak2](CLAIM-tmpguak2.md)
 gives that step a bound.
 
 ## A correction
 
 A writes that adaptive submodularity gives "precise conditions under which
 developmental complementarities defeat greedy acquisition". The reading
-(THEORY-tmprajhg) gives sufficient conditions for greedy to succeed, and
+([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)) gives sufficient conditions for greedy to succeed, and
 worst-case hardness without them. It does not characterize when a given
 complementarity defeats greedy. Its own synergies are informational, with
 linear objectives.

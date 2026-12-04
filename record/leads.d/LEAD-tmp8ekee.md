@@ -48,7 +48,7 @@ Compare these policies:
 | Expected error reduction | Improvement on fixed future tasks |
 | Learning progress | Present acquisition efficiency |
 | Meta-learning | Transfer to later tasks |
-| Developmental acquisition | Effects on subsequent inquiry and acquisitions (TERM-tmp8qhth) |
+| Developmental acquisition | Effects on subsequent inquiry and acquisitions ([TERM-tmp8qhth](../terms.d/TERM-tmp8qhth.md)) |
 | Oracle | The observed counterfactual developmental effects |
 
 Measures:
@@ -58,9 +58,9 @@ Measures:
 - movement of the inquiry frontier.
 
 Watch whether regret falls over training, especially where myopic criteria
-pick the wrong experiences. Run the comparison of CLAIM-tmplzgyl as an arm: a learned
-acquisition policy (THEORY-tmpd7n35 is a precedent) against explicit
-prediction followed by selection (THEORY-tmp7abpp, though that predicts
+pick the wrong experiences. Run the comparison of [CLAIM-tmplzgyl](../claims.d/CLAIM-tmplzgyl.md) as an arm: a learned
+acquisition policy ([THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md) is a precedent) against explicit
+prediction followed by selection ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md), though that predicts
 only an immediate effect), scored on transfer.
 
 ## What it needs (the assistant's notes)
@@ -73,7 +73,7 @@ only an immediate effect), scored on transfer.
 - **Regret needs μ after each clone's acquisition.** That is observable
   only if the clones go on to choose their own questions, as in self-play.
 - **Baselines exist.** Learning progress has two read baselines,
-  THEORY-tmpgvloq and THEORY-tmpyf4tu, and EPIG is THEORY-tmpbstvu.
+  [THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md) and [THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md), and EPIG is [THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md).
 
 These notes are the assistant's (Claude, in this session); adopting them
 is the owner's call.

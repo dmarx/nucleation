@@ -17,7 +17,7 @@ summary: >-
   A's term, from §1 of the second turn of the exchange on developmental
   active learning the owner pasted on 2026-12-04: "An epistemic
   acquisition answers a question under the current organization." It is
-  the contrary of TERM-tmpylrr9; how they differ is DISTINCTION-tmp9htzc.
+  the contrary of [TERM-tmpylrr9](TERM-tmpylrr9.md); how they differ is [DISTINCTION-tmp9htzc](../distinctions.d/DISTINCTION-tmp9htzc.md).
   The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: DISTINCTION-tmp9htzc TERM-tmpylrr9 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -33,4 +33,4 @@ formative acquisition, and an acquired method can itself be knowledge.
 
 ## Relation
 
-The contrary of TERM-tmpylrr9; the distinction is DISTINCTION-tmp9htzc.
+The contrary of [TERM-tmpylrr9](TERM-tmpylrr9.md); the distinction is [DISTINCTION-tmp9htzc](../distinctions.d/DISTINCTION-tmp9htzc.md).

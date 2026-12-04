@@ -35,9 +35,9 @@ summary: >-
   A's, from §7 of the second turn of the exchange on developmental active
   learning the owner pasted on 2026-12-04, with the safeguard of §8 of the
   first turn, and drawing an analogy with performative prediction
-  (LIT-1336). The identity is a telescoping sum. A's measurement
+  ([LIT-1336](../literature.d/LIT-1336.md)). The identity is a telescoping sum. A's measurement
   principle: "A decline in apparent competence can accompany the expansion
-  of an inquiry frontier." CLAIM-1575 already says a capability's utility
+  of an inquiry frontier." [CLAIM-1575](CLAIM-1575.md) already says a capability's utility
   is not the change in total coverage; this splits that change. The
   example is the assistant's, checked with python3 -I. The wording is A's;
   adopting it is the owner's call.
@@ -52,14 +52,14 @@ summary: >-
    = [C(z_a, μ_a) − C(z, μ_a)] + [C(z, μ_a) − C(z, μ_z)].
 
 The first term is the readiness gain, measured at the new distribution. It
-is CLAIM-1575's utility U and the integrand of TERM-tmp8qhth. The second term is
+is [CLAIM-1575](CLAIM-1575.md)'s utility U and the integrand of [TERM-tmp8qhth](../terms.d/TERM-tmp8qhth.md). The second term is
 the shift, valued at the old readiness. It needs readiness defined on
 questions the old organization never met. Where no admissible procedure
 could address them, that readiness is zero.
 
 ## A worked case (the assistant's, checked with python3 -I on 2026-12-04)
 
-Take CLAIM-1575's setting: readiness (0.8, 0.7, 0) on three questions,
+Take [CLAIM-1575](CLAIM-1575.md)'s setting: readiness (0.8, 0.7, 0) on three questions,
 with μ_z = (0.5, 0.5, 0). An acquisition opens q3 with readiness 0.4 and
 moves μ to (0.35, 0.35, 0.30).
 - The readiness gain is +0.12.
@@ -77,7 +77,7 @@ where the learner partly chooses its questions.
 
 ## The analogy
 
-In performative prediction (LIT-1336) deploying a model shifts the
+In performative prediction ([LIT-1336](../literature.d/LIT-1336.md)) deploying a model shifts the
 distribution it predicts. Here acquiring a capability shifts the
 distribution it is used on. The decomposition does not depend on the
 analogy.

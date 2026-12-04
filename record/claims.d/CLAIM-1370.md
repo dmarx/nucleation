@@ -85,10 +85,10 @@ minimal sufficient sets.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-Golovin and Krause (THEORY-tmprajhg) give the formal case. Where the
+Golovin and Krause ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)) give the formal case. Where the
 expected marginal benefit of an item can rise with what is already held or
 observed, greedy loses its guarantee. In the worst case no efficient policy
 approximates the optimum, even for linear objectives with informational
-synergies. The exchange builds on this claim (CLAIM-tmpkaexo). Its
-interaction matrix (TERM-tmpoqhbf) shows such joint enabling only through
+synergies. The exchange builds on this claim ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)). Its
+interaction matrix ([TERM-tmpoqhbf](../terms.d/TERM-tmpoqhbf.md)) shows such joint enabling only through
 its state dependence.

@@ -158,7 +158,7 @@ formed by positive appraisal of an unsought encounter) build on it, and
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-Colas et al. (THEORY-tmpizbne) leave open the flank this claim presses.
+Colas et al. ([THEORY-tmpizbne](../theory.d/THEORY-tmpizbne.md)) leave open the flank this claim presses.
 They do not say what criterion selects among imagined goals beyond
 intrinsic motivation and cultural bias, nor whether that criterion
 develops.

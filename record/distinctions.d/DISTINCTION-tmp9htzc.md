@@ -51,22 +51,22 @@ summary: >-
 
 ## Each side, as the record holds it
 
-- Epistemic: TERM-tmp1c6sd. The record's readings of active learning work here.
-  Expected information gain, EPIG (THEORY-tmpbstvu) and the learned rules
-  of THEORY-tmp7abpp and THEORY-tmpd7n35 value acquisitions by what they
+- Epistemic: [TERM-tmp1c6sd](../terms.d/TERM-tmp1c6sd.md). The record's readings of active learning work here.
+  Expected information gain, EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) and the learned rules
+  of [THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md) and [THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md) value acquisitions by what they
   tell a learner whose model is fixed.
-- Formative: TERM-tmpylrr9. CLAIM-756 and CLAIM-1575 value acquisitions by what
+- Formative: [TERM-tmpylrr9](../terms.d/TERM-tmpylrr9.md). [CLAIM-756](../claims.d/CLAIM-756.md) and [CLAIM-1575](../claims.d/CLAIM-1575.md) value acquisitions by what
   they do to later acquisition and to the questions reached.
 
 ## Where they come apart
 
 For a learner that is Bayesian on a fixed hypothesis space, nothing is
-formative beyond belief change (CLAIM-tmpl4xlj). Deep Adaptive Design's optimal
+formative beyond belief change ([CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md)). Deep Adaptive Design's optimal
 policy depends on the history only through the posterior
-(THEORY-tmpigkf5). In linear-Gaussian models even the change in later
-susceptibility is fixed by the design alone (THEORY-tmpnepsm). The sides
+([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)). In linear-Gaussian models even the change in later
+susceptibility is fixed by the design alone ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)). The sides
 come apart for learners whose representation, hypothesis space or update
 rule changes, such as a network whose features change or a learner that
-acquires a notation. Jiang and Lucas's learners (THEORY-1359), whose
+acquires a notation. Jiang and Lucas's learners ([THEORY-1359](../theory.d/THEORY-1359.md)), whose
 overhypothesis space is itself fixed, stay on the epistemic side however
 much they transfer.

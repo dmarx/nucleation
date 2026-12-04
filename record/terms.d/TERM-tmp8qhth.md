@@ -21,9 +21,9 @@ summary: >-
   A's, from §8 of the first turn of the exchange on developmental active
   learning the owner pasted on 2026-12-04, offered as "a proposed
   generalization of our existing readiness-based utility, not an
-  established active-learning criterion". It is CLAIM-1575's utility of a
+  established active-learning criterion". It is [CLAIM-1575](../claims.d/CLAIM-1575.md)'s utility of a
   capability, taken in expectation over the acquisition's outcome and net
-  of cost. It is the readiness-gain term of CLAIM-tmpdl9xj's
+  of cost. It is the readiness-gain term of [CLAIM-tmpdl9xj](../claims.d/CLAIM-tmpdl9xj.md)'s
   decomposition, so it is immune to the pure shift term but not to the
   weighting. The wording is A's; adopting it is the owner's call.
 ---
@@ -43,16 +43,16 @@ acquisitions. Acquisition regret is max_a A_dev(a | z) − A_dev(a_chosen | z).
 
 ## Where the record holds it
 
-For a deterministic outcome and no cost, this is CLAIM-1575's
+For a deterministic outcome and no cost, this is [CLAIM-1575](../claims.d/CLAIM-1575.md)'s
 U(p) = C(E ∪ {p}; μ_{E∪p}) − C(E; μ_{E∪p}). That is the excess under the
 distribution the capability brings about. It reduces to the present-distribution
-valuation that EPIG (THEORY-tmpbstvu) and learned expected-error reduction
-(THEORY-tmp7abpp) use only when μ does not move.
+valuation that EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) and learned expected-error reduction
+([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)) use only when μ does not move.
 
 ## A's safeguard, and where it bites
 
 "A learner could make itself increasingly inclined to encounter questions it
-has already become good at answering." In CLAIM-tmpdl9xj's decomposition, A_dev is the
+has already become good at answering." In [CLAIM-tmpdl9xj](../claims.d/CLAIM-tmpdl9xj.md)'s decomposition, A_dev is the
 readiness-gain term, measured at the new distribution. It does not reward a
 pure shift of inquiry toward questions already answered well; that is the
 second term. It can still be raised by weighting: an acquisition that

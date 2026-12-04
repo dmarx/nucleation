@@ -88,19 +88,19 @@ has not been tested.
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
 - **Structural foresight.** The exchange distinguishes content-level from
-  structural foresight to ease this question's tension (CLAIM-tmp9svfk). If
+  structural foresight to ease this question's tension ([CLAIM-tmp9svfk](../claims.d/CLAIM-tmp9svfk.md)). If
   a model of inquiry's movement can foresee the kind of change an
   acquisition makes without the questions it opens, the two readings can
   both hold.
 - **Questions as operators.** It proposes representing a question by the
   transition P(z′ | z, q) its investigation brings about, so that inquiry's
-  dependency graph itself develops. That is mapped to CLAIM-470 and
-  CLAIM-1575 and not filed apart.
+  dependency graph itself develops. That is mapped to [CLAIM-470](../claims.d/CLAIM-470.md) and
+  [CLAIM-1575](../claims.d/CLAIM-1575.md) and not filed apart.
 - **Background readings.**
-  - Colas et al. (THEORY-tmpizbne) give a route past an agent's own prior
+  - Colas et al. ([THEORY-tmpizbne](../theory.d/THEORY-tmpizbne.md)) give a route past an agent's own prior
     distribution: borrowed structure, not foresight.
-  - Russell and Wefald (THEORY-tmpai69u) make the agent's model of its own
+  - Russell and Wefald ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)) make the agent's model of its own
     future computation part of the value of computation.
-  - EPIG (THEORY-tmpbstvu) takes the target distribution as given.
-  - The learned rules (THEORY-tmp7abpp, THEORY-tmpd7n35) predict immediate
+  - EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) takes the target distribution as given.
+  - The learned rules ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md), [THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md)) predict immediate
     effects, or none.

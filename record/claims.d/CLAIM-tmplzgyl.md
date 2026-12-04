@@ -39,9 +39,9 @@ summary: >-
   value function. A ties this to the record's separation of intelligence
   and will. The readings A cites are weaker precedents than A suggests.
   Konyushkova et al. predict one label's immediate effect on a fixed test
-  set and never report the predictor's accuracy (THEORY-tmp7abpp). Bachman
+  set and never report the predictor's accuracy ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)). Bachman
   et al. learn a policy for a learner that does not develop (THEORY-
-  tmpd7n35). THEORY-1249 tells against the policy clause. The wording is
+  tmpd7n35). [THEORY-1249](../theory.d/THEORY-1249.md) tells against the policy clause. The wording is
   A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-tmp7abpp THEORY-tmpd7n35 — Proposed, Unfetched or new; entries this one is set against or built from -->
@@ -66,20 +66,20 @@ developmental consequences."
 
 - **The predictor side.** Konyushkova et al. learn a predictor of an
   acquisition's consequence and use it greedily, and it transfers across
-  binary tasks (THEORY-tmp7abpp). But the consequence predicted is
+  binary tasks ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)). But the consequence predicted is
   immediate and scalar, on a fixed test set. The predictor is judged only
   through the policy it induces. It is a precedent for the architecture, not
   for a developmental model.
 - **The policy side.** Bachman et al. meta-learn a selection policy with no
-  model of how acquisition changes the learner (THEORY-tmpd7n35). On
+  model of how acquisition changes the learner ([THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md)). On
   Omniglot it is matched by a diversity heuristic. The learner it serves
   never develops.
 - **Neither tests the comparison.** Neither paper tests the comparison the
-  claim predicts. That is LEAD-tmp8ekee.
+  claim predicts. That is [LEAD-tmp8ekee](../leads.d/LEAD-tmp8ekee.md).
 
 ## What tells against it
 
-THEORY-1249 and THEORY-1260 argue that general competence across enough
+[THEORY-1249](../theory.d/THEORY-1249.md) and [THEORY-1260](../theory.d/THEORY-1260.md) argue that general competence across enough
 goals determines an extractable world model, though it need not reside
 inside the agent. If that holds for acquisition tasks, a competent policy
 has a usable model, and the policy clause fails. The claim is safest for

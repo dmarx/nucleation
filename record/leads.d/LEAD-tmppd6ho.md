@@ -42,9 +42,9 @@ summary: >-
 | Representational organization | Fixed, extensible |
 
 Comparisons: uncertainty sampling, predictive information gain
-(THEORY-tmpbstvu), expected error reduction, learning progress
-(THEORY-tmpgvloq, THEORY-tmpyf4tu) and non-myopic planners (THEORY-tmpigkf5,
-THEORY-tmpnepsm), on the same information and budget.
+([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)), expected error reduction, learning progress
+([THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md), [THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md)) and non-myopic planners ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md),
+[THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)), on the same information and budget.
 
 The separating result would be a learner that:
 - predicts the benefits of formative experiences in held-out environments;
@@ -55,12 +55,12 @@ The separating result would be a learner that:
 ## Predictions the record already makes (the assistant's notes)
 
 - **Fixed representational organization.** With a Bayesian learner, the
-  developmental state is the belief state (CLAIM-tmpl4xlj), so non-myopic design over
+  developmental state is the belief state ([CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md)), so non-myopic design over
   beliefs should match any developmental planner. A difference there would
-  defeat CLAIM-tmpl4xlj.
+  defeat [CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md).
 - **Diminishing returns.** Greedy should come within 1−1/e of the best
-  (CLAIM-tmpguak2), so the complementary condition is where the comparison has room.
-- **Endogenous question distribution.** Report CLAIM-tmpdl9xj's two terms separately.
+  ([CLAIM-tmpguak2](../claims.d/CLAIM-tmpguak2.md)), so the complementary condition is where the comparison has room.
+- **Endogenous question distribution.** Report [CLAIM-tmpdl9xj](../claims.d/CLAIM-tmpdl9xj.md)'s two terms separately.
 
 These notes are the assistant's (Claude, in this session); adopting them is
 the owner's call.

@@ -65,17 +65,17 @@ A parallel ([NOTE-2141](../notes.d/NOTE-2141.md)): Howard and Ruder use the same
 
 Six readings bear on this account.
 - **BALD.** It can do worse than random on large uncurated pools
-  (THEORY-tmpbstvu). That is a sharp instance of "not reliably".
+  ([THEORY-tmpbstvu](THEORY-tmpbstvu.md)). That is a sharp instance of "not reliably".
 - **Learned acquisition rules.** Konyushkova et al. restate the
   uncertainty-sampling failures with evidence of their own
-  (THEORY-tmp7abpp). Bachman et al.'s learned policy is matched by a simple
-  heuristic on Omniglot (THEORY-tmpd7n35).
+  ([THEORY-tmp7abpp](THEORY-tmp7abpp.md)). Bachman et al.'s learned policy is matched by a simple
+  heuristic on Omniglot ([THEORY-tmpd7n35](THEORY-tmpd7n35.md)).
 - **Learning-progress teachers.** They are no better than random on easy
-  spaces (THEORY-tmpgvloq, THEORY-tmpyf4tu).
-- **Golovin and Krause (THEORY-tmprajhg).** They confirm the greedy clause as
+  spaces ([THEORY-tmpgvloq](THEORY-tmpgvloq.md), [THEORY-tmpyf4tu](THEORY-tmpyf4tu.md)).
+- **Golovin and Krause ([THEORY-tmprajhg](THEORY-tmprajhg.md)).** They confirm the greedy clause as
   sufficient conditions plus hardness. They qualify "generally are not":
   version-space reduction is shown adaptive submodular.
 
 The exchange reads the bias caveat as an organization selecting against its
-own correction, with CLAIM-1368 and CLAIM-758. That reading is mapped here,
+own correction, with [CLAIM-1368](../claims.d/CLAIM-1368.md) and [CLAIM-758](../claims.d/CLAIM-758.md). That reading is mapped here,
 not filed apart.

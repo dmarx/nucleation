@@ -133,7 +133,7 @@ existing ones, is not captured by a supremum over a fixed family
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-EPIG (THEORY-tmpbstvu) measures what a label tells about predictions on a
+EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) measures what a label tells about predictions on a
 fixed target. That is present relevance to a fixed task. This term's
 consequences, attainable only through development, have no counterpart in
 it.

@@ -101,17 +101,17 @@ assistant's [CLAIM-1576](CLAIM-1576.md) and the note on [CLAIM-1577](CLAIM-1577.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-- **Konyushkova et al. (THEORY-tmp7abpp).** A learned model of an
+- **Konyushkova et al. ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)).** A learned model of an
   acquisition's consequence, but immediate and scalar, judged only through
   its policy.
-- **Bachman et al. (THEORY-tmpd7n35).** A competent acquisition policy with
+- **Bachman et al. ([THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md)).** A competent acquisition policy with
   no such model. It illustrates the exchange's claim that a policy can do
-  without one (CLAIM-tmplzgyl).
-- **EPIG and Russell–Wefald (THEORY-tmpbstvu, THEORY-tmpai69u).** Both take
+  without one ([CLAIM-tmplzgyl](CLAIM-tmplzgyl.md)).
+- **EPIG and Russell–Wefald ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md), [THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)).** Both take
   as given, or model within one decision, what this claim asks a learner to
   predict.
 - **New entries.** The exchange holds that intelligence is the
-  developmental model, not the valuation (CLAIM-tmplzgyl). It locates its
-  contribution where returns increase (CLAIM-tmpkaexo), which the
-  assistant bounds (CLAIM-tmpguak2). It allows the model to be structural
-  rather than content-level (CLAIM-tmp9svfk).
+  developmental model, not the valuation ([CLAIM-tmplzgyl](CLAIM-tmplzgyl.md)). It locates its
+  contribution where returns increase ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)), which the
+  assistant bounds ([CLAIM-tmpguak2](CLAIM-tmpguak2.md)). It allows the model to be structural
+  rather than content-level ([CLAIM-tmp9svfk](CLAIM-tmp9svfk.md)).

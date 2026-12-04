@@ -67,9 +67,9 @@ optimal".
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-- **Colas et al. (THEORY-tmpizbne).** They also use auxiliary targets,
+- **Colas et al. ([THEORY-tmpizbne](THEORY-tmpizbne.md)).** They also use auxiliary targets,
   language production, to shape a representation. Theirs are internalized
   from culture; these are meta-learned through a main-task loss.
 - **The exchange's characterization.** It describes this reading
   accurately. Its limitation, that usefulness is judged against an
-  established main task, is LEAD-302's.
+  established main task, is [LEAD-302](../leads.d/LEAD-302.md)'s.

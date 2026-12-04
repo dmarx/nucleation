@@ -265,13 +265,13 @@ owner's call. No status change.
 
 Readings filed from the exchange give parallels in other settings. None
 has a shared observe-and-act budget, so none bears on the mechanism.
-- Deep Adaptive Design's two-step example (THEORY-tmpigkf5).
+- Deep Adaptive Design's two-step example ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)).
 - The greedy design that loses to sequential design in the OED survey
-  (THEORY-tmpnepsm).
+  ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)).
 - Russell and Wefald's meta-greedy barrier, where search stops though a
-  sequence of steps would pay (THEORY-tmpai69u).
+  sequence of steps would pay ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)).
 
-Golovin and Krause (THEORY-tmprajhg) qualify the claim's setting. A first
+Golovin and Krause ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)) qualify the claim's setting. A first
 probe of negative immediate value violates adaptive monotonicity as well as
 diminishing returns, so both hypotheses of their greedy guarantee fail.
 The exchange describes this claim accurately.

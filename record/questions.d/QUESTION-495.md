@@ -141,7 +141,6 @@ status change.
 
 ## Note of 2026-11-26: Veeriah et al. (2019), read
 
-<!-- inactive-ok-block: THEORY-2318 — new; the reading this note reports -->
 
 Bears on the question. [LIT-3295](../literature.d/LIT-3295.md) ([NOTE-2427](../notes.d/NOTE-2427.md)) invests in future
 learnability directly: it chooses what to predict by its effect on later
@@ -155,12 +154,12 @@ reached. [THEORY-2318](../theory.d/THEORY-2318.md) `bears_on` this question. No 
 Five readings filed from the exchange answer this question myopically, or
 fix what it asks about.
 - Teacher–student curriculum learning and ALP-GMM invest by present progress
-  (THEORY-tmpgvloq, THEORY-tmpyf4tu).
+  ([THEORY-tmpgvloq](../theory.d/THEORY-tmpgvloq.md), [THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md)).
 - Deep Adaptive Design and sequential experimental design look ahead over
-  the beliefs of a fixed learner (THEORY-tmpigkf5, THEORY-tmpnepsm).
+  the beliefs of a fixed learner ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md), [THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)).
 - Golovin and Krause give the condition under which one-step valuation is
-  near-optimal (THEORY-tmprajhg).
+  near-optimal ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)).
 
-The assistant's CLAIM-tmpguak2 turns that condition into a bound on what
-foresight adds. CLAIM-tmpl4xlj says when "what the learner can later
+The assistant's [CLAIM-tmpguak2](../claims.d/CLAIM-tmpguak2.md) turns that condition into a bound on what
+foresight adds. [CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md) says when "what the learner can later
 learn" is already fixed by its beliefs.

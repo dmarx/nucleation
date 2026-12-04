@@ -92,9 +92,9 @@ arXiv:2206.09777, [LIT-2014](../literature.d/LIT-2014.md); read in [NOTE-1546](.
   learning a prior over an established class of hypotheses to developing
   "the organization through which hypotheses become formulable". For a
   Bayesian learner the overhypothesis space is part of the fixed hypothesis
-  space, so by CLAIM-tmpl4xlj its posterior is its whole developmental
+  space, so by [CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md) its posterior is its whole developmental
   state. The extension needs a learner whose space itself changes.
-- **Bachman et al. (THEORY-tmpd7n35).** A contrast: they transfer a learned
+- **Bachman et al. ([THEORY-tmpd7n35](THEORY-tmpd7n35.md)).** A contrast: they transfer a learned
   policy with no explicit model of what an acquisition teaches, where Jiang
   and Lucas transfer an explicit overhypothesis and select by information.
 - **The exchange's characterization of the reading is accurate.** "The

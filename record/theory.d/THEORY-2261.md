@@ -97,12 +97,12 @@ the dual-control case) and the unconstrained background to
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-- Deep Adaptive Design (THEORY-tmpigkf5) acts on an information state
+- Deep Adaptive Design ([THEORY-tmpigkf5](THEORY-tmpigkf5.md)) acts on an information state
   alone, with no performance term: the information half of this account.
 - Sequential experimental design's belief state plus physical state
-  (THEORY-tmpnepsm) parallels the extended state. The survey does not
+  ([THEORY-tmpnepsm](THEORY-tmpnepsm.md)) parallels the extended state. The survey does not
   mention dual control.
 
 The exchange proposes adjoining a developmental state as well
-(CLAIM-tmp8nmh7). For a Bayesian learner on a fixed hypothesis space, the
-information state already is that state (CLAIM-tmpl4xlj).
+([CLAIM-tmp8nmh7](../claims.d/CLAIM-tmp8nmh7.md)). For a Bayesian learner on a fixed hypothesis space, the
+information state already is that state ([CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md)).

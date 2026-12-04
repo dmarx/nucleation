@@ -141,7 +141,7 @@ with no edge.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-- **EPIG (THEORY-tmpbstvu).** EPIG values a label by its predictive
+- **EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)).** EPIG values a label by its predictive
   information on a target distribution the practitioner supplies and holds
   fixed. That is this claim's present-distribution special case. A question
   outside the target's support, like q3 here, counts for nothing. The
@@ -150,15 +150,15 @@ with no edge.
   the target accessible". Those are this claim's two quantities: excess
   readiness and the distribution the capability brings about. The extension
   is mapped here and not filed apart.
-- **Learned expected-error reduction (THEORY-tmp7abpp).** It values labels
+- **Learned expected-error reduction ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md)).** It values labels
   under a fixed test set, where the two valuations coincide by construction.
-- **Colas et al. (THEORY-tmpizbne).** Acquiring language opens goals
+- **Colas et al. ([THEORY-tmpizbne](../theory.d/THEORY-tmpizbne.md)).** Acquiring language opens goals
   unreachable before, an unmeasured instance.
-- **Golovin and Krause, and Russell and Wefald (THEORY-tmprajhg,
-  THEORY-tmpai69u).** Both exclude what this claim is about: selections that
+- **Golovin and Krause, and Russell and Wefald ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md),
+  [THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)).** Both exclude what this claim is about: selections that
   change the distribution, and computations whose value outlasts the
   decision.
 - **New entries.** The exchange's developmental acquisition function
-  (TERM-tmp8qhth) is this claim's utility in expectation over outcomes, less
-  cost. Its decomposition (CLAIM-tmpdl9xj) splits the change in total
+  ([TERM-tmp8qhth](../terms.d/TERM-tmp8qhth.md)) is this claim's utility in expectation over outcomes, less
+  cost. Its decomposition ([CLAIM-tmpdl9xj](CLAIM-tmpdl9xj.md)) splits the change in total
   coverage that this claim distinguishes from utility.

@@ -18,11 +18,11 @@ line:
 - learning-and-inquiry
 summary: >-
   A's, from §3 of the second turn of the exchange on developmental active
-  learning the owner pasted on 2026-12-04, developing CLAIM-756 into a
+  learning the owner pasted on 2026-12-04, developing [CLAIM-756](../claims.d/CLAIM-756.md) into a
   measurable quantity. A names five phenomena: developmental
   complementarity, interference, centrality, asymmetry and bottlenecks.
   The assistant notes that a pairwise array at one state cannot show joint
-  enabling (CLAIM-1370), which only the set function over acquisitions, or
+  enabling ([CLAIM-1370](../claims.d/CLAIM-1370.md)), which only the set function over acquisitions, or
   the arrays at the states acquisitions reach, recovers. The wording is
   A's; adopting it is the owner's call.
 ---
@@ -45,8 +45,8 @@ abstraction aids verification while making another acquisition dearer.
 
 ## Where the record holds it
 
-CLAIM-756 holds the scalar case: an acquisition valued by what it does to
-the cost of later ones. CLAIM-1370 holds the joint case: a distinction
+[CLAIM-756](../claims.d/CLAIM-756.md) holds the scalar case: an acquisition valued by what it does to
+the cost of later ones. [CLAIM-1370](../claims.d/CLAIM-1370.md) holds the joint case: a distinction
 that becomes consequential only through several capacities held together.
 
 ## What a pairwise array misses (the assistant's note)

@@ -184,7 +184,6 @@ change.
 
 ## Note of 2026-11-23: the work transferred to claimants, filed
 
-<!-- inactive-ok-block: CLAIM-1117 CLAIM-1065 — Proposed; filed from the exchange "Explain First Contact RL" -->
 The point in (b) of the note of 2026-11-19, a bureaucracy cheap for
 administrators because claimants do the work of fitting its categories,
 left unfiled as close to definitional, came back at A56 §4 of the exchange
@@ -223,8 +222,8 @@ The two meet at this claim's criterion. Here filing is worth it "only when expec
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-Russell and Wefald's value of computation (THEORY-tmpai69u) defers what
+Russell and Wefald's value of computation ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)) defers what
 this claim prices: work whose value lies in later reuse, "utility over
 lifetimes". The exchange's claim that a lemma or notation is valued for
-reorganizing later computation (CLAIM-tmpza7vw) is this claim's case
+reorganizing later computation ([CLAIM-tmpza7vw](CLAIM-tmpza7vw.md)) is this claim's case
 applied to computation.
