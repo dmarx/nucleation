@@ -18,9 +18,6 @@ date: '2026-12-04'
 line:
 - rightful-power
 - will-organization
-draws_on:
-- TERM-124
-- TERM-128
 summary: >-
   A's, from the turn on intention and sovereignty of the exchange with A
   the owner pasted on 2026-12-04, without instruction, after the turns on
