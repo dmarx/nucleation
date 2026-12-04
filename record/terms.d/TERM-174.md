@@ -32,6 +32,7 @@ summary: >-
   wording is A's (ChatGPT, in the exchange 'Memes, Contracts, and Systemic
   Normativity'); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp6f8mz CLAIM-tmpk787u — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-723 CLAIM-739 CLAIM-1222 CLAIM-1239 CLAIM-1293 TERM-083 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # TERM-174: operational standing
@@ -91,3 +92,11 @@ What makes an eligibility "maintained" and "recognized" without a
 representing process is not said; [CLAIM-1239](../claims.d/CLAIM-1239.md)'s conditions for a
 contract-like relation are A16's answer for the arrangement that confers
 it.
+
+## Note of 2026-12-04: the turns on will engineering, standing, the locus of learning, curiosity and attention
+
+A builds on this term's four quantities. The justified, recognized and
+effective claims on an organization form three sets that need not nest, and
+an organization's own development can widen the first without the others
+(CLAIM-tmp6f8mz). A also places Luria's fields among four senses of
+standing (CLAIM-tmpk787u).
