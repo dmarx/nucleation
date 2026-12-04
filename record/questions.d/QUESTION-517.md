@@ -197,3 +197,10 @@ must say which definition it uses. The paper also warns that an observer
 who stops at a finite block length converts unseen memory into apparent
 randomness (Props. 13–15), which bears on any finite-window estimate of
 predictive information.
+
+## Note of 2026-12-03: the linear PSR dimension
+
+Littman, Sutton and Singh ([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)) add a further "dimension of
+predictive states": the number of linearly independent tests, at most the
+number of states of a finite POMDP, conjectured additive over factored
+products. It bears on the question without answering it.

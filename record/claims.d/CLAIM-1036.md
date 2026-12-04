@@ -70,6 +70,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
+<!-- inactive-ok-file: CLAIM-tmp1mk38 CLAIM-tmpq6opl — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1197 ARG-227 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1036: Self-changing values fix no scalar optimum
@@ -168,3 +169,11 @@ What the exchange adds is an application, a parallel and two works:
 - **Generation.** The outcome "past its inquiry frontier" that has no u₀ value is the case [CLAIM-1350](CLAIM-1350.md) (A's) calls an unconstituted purpose.
 
 No change of status or statement.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+Two claims draw on this one. [CLAIM-tmpq6opl](CLAIM-tmpq6opl.md) holds that governed
+self-formation is not self-optimization, and asks who governs the
+idealized reflection that some alignment proposals appeal to.
+[CLAIM-tmp1mk38](CLAIM-tmp1mk38.md) holds that a formative relationship cannot establish its
+legitimacy by producing someone who endorses it.

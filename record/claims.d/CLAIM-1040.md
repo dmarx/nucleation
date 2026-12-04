@@ -65,6 +65,7 @@ summary: 'A44 §3 and §7 of the exchange "Explain First Contact RL" (ChatGPT,
 works:
 - governance-of-possibility
 ---
+<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1040: What counts as noise must be governed
 
@@ -104,3 +105,17 @@ and yet the demands behind the objections are never answered. What the
 claim adds is that the classification of signal against noise is a
 variable of the institution's temporal organization, and is not fixed by
 its admission rules.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A separates three levels of filtering:
+- **signal filtering**: which variations reach the organization;
+- **semantic filtering**: which variations are recognized as evidence,
+  demand or disturbance;
+- **governance of filtering**: how those classifications and their effects
+  can be reconsidered.
+
+Disturbance rejection does not settle which applies. Resistance to
+criticism can protect against harassment or block valid evidence. A's
+summary: "a system can become better controlled by becoming less
+susceptible to the very influences that ought to correct it."

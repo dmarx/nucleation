@@ -9,7 +9,7 @@ statement: >-
   resource for acting merges what can be turned into one another, so a
   system's budgeted individuation runs in opposite directions from outside
   and from inside and is indexed by a pair of budgets, not one
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-06'
@@ -26,6 +26,14 @@ history:
     without anyone noticing", but a configuration observers can tell from
     every other is noticed whenever it is left; the unnoticed case is one
     merged with others both from outside and from inside.
+- version: 3
+  date: '2026-12-04'
+  note: >-
+    Joins the work theory-of-distinctions (ADR-tmph9027) at its filing,
+    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    theory-of-distinctions, §3, observing splits and acting merges). No
+    other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -45,6 +53,8 @@ date: '2026-11-05'
 line:
 - realizability
 - formal-apparatus
+works:
+- theory-of-distinctions
 rests_on:
 - CLAIM-574
 - CLAIM-581

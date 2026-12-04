@@ -19,8 +19,8 @@ explanation, never a ledger. A synthesis review looks across the record and
 asks three questions:
 
 - **Coverage.** Since ADR-162, a line needs no account. Its
-  generated view (`python3 -I scratch/formal/line_view.py <line>`) is its
-  map, and the view answers what this question used to ask. Where an
+  generated page (`docs/lines/<line>.md`, rendered by luria on the
+  default branch) is its map, and the view answers what this question used to ask. Where an
   account exists, check that it is still faithful to its components as
   they now stand.
 - **Arm A, claims that are accounts.** Which CLAIMs only map their
