@@ -3100,8 +3100,8 @@ views:
     template: record/views.d/style-guide.md.j2
     output: docs/style-guide.md
   # A page per line: the map of a line (ADR-162), one template rendered
-  # once per term of `lines` (`each:`). It replaces
-  # scratch/formal/line_view.py.
+  # once per term of `lines` (`each:`). It replaced
+  # scratch/formal/line_view.py, retired on 2026-12-04.
   line:
     each: lines
     template: record/views.d/line.md.j2
