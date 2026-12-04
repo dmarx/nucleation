@@ -103,3 +103,13 @@ agree:
   different participants different reach. An order of formal amendment
   authority may therefore not be the order in which the layers can
   actually be changed.
+
+## Note of 2026-12-04: the turns on the factorization, the re-audit, the reusable holdout and benchmarks
+
+A adds that the order of precedence (which requirement prevails in
+conflict) and the order of amendment (which process may legitimately
+revise a requirement) need not be total orders, and need not coincide. A
+constitutional requirement might prevail over a working procedure in
+execution while that procedure supplies the inquiry through which an
+amendment to it is proposed. A would model the two structures separately
+and then their interaction.

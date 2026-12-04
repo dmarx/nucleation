@@ -13,7 +13,15 @@ statement: >-
   collapses as findings approach and pass capacity, and does not under
   review that passes over findings it can no longer finish in time, where
   timely correction keeps rising toward the bound set by capacity
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Joins the work rightful-power (ADR-tmph9027) at its filing, under
+    ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    rightful-power, §6, the throughput of rights). No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -35,6 +43,7 @@ line:
 - rightful-power
 works:
 - organizational-origins-of-misalignment
+- rightful-power
 rests_on:
 - CLAIM-523
 - CLAIM-705

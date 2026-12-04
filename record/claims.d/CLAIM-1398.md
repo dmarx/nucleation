@@ -52,6 +52,7 @@ summary: >-
   granted "jurisdiction over an insufficiently bounded domain" ([TERM-181](../terms.d/TERM-181.md),
   [CLAIM-1400](CLAIM-1400.md)). How far the analogy carries is [ARG-264](../arguments.d/ARG-264.md).
 ---
+<!-- inactive-ok-file: CLAIM-tmpt3g3j CLAIM-tmpu6hg7 LIT-tmpz0ly5 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1257 CLAIM-656 CLAIM-1287 CLAIM-1268 — Proposed; the owner's and A's held neighbours -->
 <!-- inactive-ok-file: TERM-181 CLAIM-1400 CLAIM-1359 CLAIM-1357 ARG-264 LIT-3277 LIT-3268 — filed with this claim from the same exchange, Proposed or Deferred -->
@@ -182,3 +183,15 @@ constraint's emergence, persistence or contribution to the producer's
 viability does not establish that it is justified." Nothing is filed for
 it here. The quotations are the owner's and A's, as marked. The note is
 the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-04: the turns on will engineering, standing, the locus of learning, curiosity and attention
+
+A's two article drafts, "We Are Already Paperclip Maximizing" (revised)
+and "The Will Behind the Machine", develop this claim. The artificial
+intelligence may be less the paperclip maximizer than an increasingly
+powerful organ of one, "an old individual acquiring powerful new organs";
+that is [CLAIM-tmpt3g3j](CLAIM-tmpt3g3j.md). The drafts add the Wells Fargo enforcement action
+([LIT-tmpz0ly5](../literature.d/LIT-tmpz0ly5.md)) and an FTC staff report on platform data practices as
+evidence; the report's URL returned 404 and it is not registered. A's
+extension to the market for access to people's development is
+[CLAIM-tmpu6hg7](CLAIM-tmpu6hg7.md).

@@ -8,7 +8,7 @@ statement: >-
   Repeated reconstruction is attraction toward conventional regions of
   communicative possibility: pragmatic stances, not only lexicon and
   grammar, can be stabilized by transmission
-version: 4
+version: 5
 history:
 - version: 2
   date: '2026-10-29'
@@ -37,6 +37,13 @@ history:
     the record ends on a prior measured on its own transmitters before
     transmission (QUESTION-137)". The line is unchanged under ADR-085:
     the target's line is already this entry's. No other change.
+- version: 5
+  date: '2026-12-04'
+  note: >-
+    Joins the work memes-that-make-worlds (ADR-tmph9027) at its filing,
+    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    memes-that-make-worlds, §2, convergence and drift). No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -60,6 +67,8 @@ summary: >-
   to footing. Apparently dropped by inadvertence.
 bears_on:
 - QUESTION-137
+works:
+- memes-that-make-worlds
 ---
 <!-- inactive-ok-file: THEORY-167 — Proposed; cited as bearing on this claim, not as settled -->
 <!-- inactive-ok-file: CLAIM-090 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
