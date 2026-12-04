@@ -52,8 +52,8 @@ philosophical commitments.
 
 ## Where it meets the record
 
-It extends CLAIM-tmp5zpqh to a single result. The record's warrant field
-already separates a demonstrated claim from an interpretive one (ADR-043),
+It extends [CLAIM-tmp5zpqh](CLAIM-tmp5zpqh.md) to a single result. The record's warrant field
+already separates a demonstrated claim from an interpretive one ([ADR-043](../decisions.d/ADR-043.md)),
 and many demonstrated claims carry their interpretation in the same entry.
 A's companion work, The Mathematics of Governable Organization, is filed
 as a work in the pull request adding the factorization's works.

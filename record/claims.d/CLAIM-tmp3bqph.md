@@ -36,7 +36,7 @@ summary: >-
 
 ## The claim
 
-Combining the two results THEORY-318 holds with Hoeffding's inequality:
+Combining the two results [THEORY-318](../theory.d/THEORY-318.md) holds with Hoeffding's inequality:
 if the selected statistic's max-information about an n-point evaluation
 sample is at most k bits, and the statistic is bounded in [0, 1] on an
 i.i.d. sample, then for the observed mean μ̂ and population mean μ
@@ -63,8 +63,8 @@ A's simplifying hypothesis.
 
 ## Where it meets the record
 
-THEORY-318 holds the max-information bound and the differential-privacy
-bound on max-information, re-derived on 2026-10-19. THEORY-tmpukerv and
-THEORY-tmpzsjej are the mechanisms that keep k small.
+[THEORY-318](../theory.d/THEORY-318.md) holds the max-information bound and the differential-privacy
+bound on max-information, re-derived on 2026-10-19. [THEORY-tmpukerv](../theory.d/THEORY-tmpukerv.md) and
+[THEORY-tmpzsjej](../theory.d/THEORY-tmpzsjej.md) are the mechanisms that keep k small.
 
 The wording is A's; adopting it is the owner's call.

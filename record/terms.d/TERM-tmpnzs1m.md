@@ -45,6 +45,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-CLAIM-761 holds stabilized constraints as stored work. TERM-090 (effective boundary constraint), TERM-105 (resource constraint) and TERM-114 (resource-bounded constraint system) are narrower terms this one generalizes.
+[CLAIM-761](../claims.d/CLAIM-761.md) holds stabilized constraints as stored work. [TERM-090](TERM-090.md) (effective boundary constraint), [TERM-105](TERM-105.md) (resource constraint) and [TERM-114](TERM-114.md) (resource-bounded constraint system) are narrower terms this one generalizes.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

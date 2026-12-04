@@ -54,9 +54,9 @@ distinctions, not categories established in the record.
 
 ## Where it meets the record
 
-TERM-218 holds justificatory debt; this claim adds the other two and
-says the three can come apart. CLAIM-1699 holds that lost grounds let a
-constraint be wrongly dropped or wrongly kept, and CLAIM-1672 that service
+[TERM-218](../terms.d/TERM-218.md) holds justificatory debt; this claim adds the other two and
+says the three can come apart. [CLAIM-1699](CLAIM-1699.md) holds that lost grounds let a
+constraint be wrongly dropped or wrongly kept, and [CLAIM-1672](CLAIM-1672.md) that service
 responsibility includes keeping the grounds others will need. The work
 justificatory-stewardship is filed in the pull request adding the factorization's works.
 

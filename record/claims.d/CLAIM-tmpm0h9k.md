@@ -51,7 +51,7 @@ benchmark generations could tell them apart.
 
 ## Where it meets the record
 
-CLAIM-tmpwl4t7 is the premise it would supply an instance of, and
-LEAD-tmpd9e32 the study that would trace it.
+[CLAIM-tmpwl4t7](CLAIM-tmpwl4t7.md) is the premise it would supply an instance of, and
+[LEAD-tmpd9e32](../leads.d/LEAD-tmpd9e32.md) the study that would trace it.
 
 The wording is A's; adopting it is the owner's call.

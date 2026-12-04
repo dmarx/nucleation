@@ -45,6 +45,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-TERM-017 (precedence, jurisdiction and suspension), TERM-047 (jurisdiction), TERM-101 (grant) and TERM-213 (legitimate jurisdiction) are its parts and its normative side; TERM-129 keeps authority apart from competence within capability. CASE-325 compares model classes under interventions on it.
+[TERM-017](TERM-017.md) (precedence, jurisdiction and suspension), [TERM-047](TERM-047.md) (jurisdiction), [TERM-101](TERM-101.md) (grant) and [TERM-213](TERM-213.md) (legitimate jurisdiction) are its parts and its normative side; [TERM-129](TERM-129.md) keeps authority apart from competence within capability. [CASE-325](../cases.d/CASE-325.md) compares model classes under interventions on it.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

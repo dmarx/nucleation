@@ -51,8 +51,8 @@ A's design, in four phases:
 ImageNet (long history, ImageNetV2, cost estimates) and Kaggle (explicit
 adaptive interaction and private final sets) come first; GLUE to
 SuperGLUE and SQuAD versions serve succession. The registered works
-LIT-tmp06sc0, LIT-tmpyn9dn and LIT-tmp3ysd8 supply data and rivals;
-LIT-tmp2p3xu and LIT-tmpllgsd are the negative controls. The
+[LIT-tmp06sc0](../literature.d/LIT-tmp06sc0.md), [LIT-tmpyn9dn](../literature.d/LIT-tmpyn9dn.md) and [LIT-tmp3ysd8](../literature.d/LIT-tmp3ysd8.md) supply data and rivals;
+[LIT-tmp2p3xu](../literature.d/LIT-tmp2p3xu.md) and [LIT-tmpllgsd](../literature.d/LIT-tmpllgsd.md) are the negative controls. The
 Anthology of the SOTA could supply the record of technical inheritance.
 
 The wording is A's; adopting it is the owner's call.

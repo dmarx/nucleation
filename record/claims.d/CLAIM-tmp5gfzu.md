@@ -48,7 +48,7 @@ supports.
 
 ## Where it meets the record
 
-LEAD-252 asks for recomputation in a session other than the filer's.
+[LEAD-252](../leads.d/LEAD-252.md) asks for recomputation in a session other than the filer's.
 The assistant checked only that the outline mentions irreducibility, not
 each correction A lists.
 

@@ -49,9 +49,9 @@ organized.
 
 ## Where it meets the record
 
-The warrant field (ADR-043) records how a claim is warranted, as
+The warrant field ([ADR-043](../decisions.d/ADR-043.md)) records how a claim is warranted, as
 demonstrated, empirical or interpretive. A's four kinds are another axis:
-what kind of conclusion a claim is. CLAIM-tmpzg8be applies the
+what kind of conclusion a claim is. [CLAIM-tmpzg8be](CLAIM-tmpzg8be.md) applies the
 distinction to a single formal result. The works filed in the pull request adding the factorization's works
 are organized by A along these kinds.
 

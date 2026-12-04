@@ -55,7 +55,7 @@ indicators, audits and examinations.
 
 ## Where it meets the record
 
-CLAIM-tmpaj5a7 is the depletion; CLAIM-761 the accumulation. The
+[CLAIM-tmpaj5a7](CLAIM-tmpaj5a7.md) is the depletion; [CLAIM-761](CLAIM-761.md) the accumulation. The
 organizational-origins manuscript's thesis that success erodes the
 capacities that evaluate it is the general form.
 

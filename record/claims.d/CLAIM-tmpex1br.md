@@ -57,9 +57,9 @@ decay.
 
 ## Where it meets the record
 
-THEORY-tmp0gqy5 and THEORY-tmpjsac3 are the two findings. A reports that Akhtar and
+[THEORY-tmp0gqy5](../theory.d/THEORY-tmp0gqy5.md) and [THEORY-tmpjsac3](../theory.d/THEORY-tmpjsac3.md) are the two findings. A reports that Akhtar and
 colleagues associate saturation with age, and find expert curation
 consequential and public test data not; their results are a rival to
-compare. LEAD-tmpd9e32 is the test.
+compare. [LEAD-tmpd9e32](../leads.d/LEAD-tmpd9e32.md) is the test.
 
 The wording is A's; adopting it is the owner's call.

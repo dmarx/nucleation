@@ -50,7 +50,7 @@ publishing the first.
 
 ## Where it meets the record
 
-CLAIM-363 and TERM-059 are the realism; QUESTION-128 and QUESTION-129
+[CLAIM-363](CLAIM-363.md) and [TERM-059](../terms.d/TERM-059.md) are the realism; [QUESTION-128](../questions.d/QUESTION-128.md) and [QUESTION-129](../questions.d/QUESTION-129.md)
 are the foundational questions.
 
 The wording is A's; adopting it is the owner's call.

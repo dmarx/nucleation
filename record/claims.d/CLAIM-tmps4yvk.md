@@ -51,8 +51,8 @@ developed.
 
 ## Where it meets the record
 
-CLAIM-tmp3bqph gives the formal starting point, CLAIM-tmpex1br the
-hypothesis about what drives depreciation, and LEAD-tmpd9e32 the study.
+[CLAIM-tmp3bqph](CLAIM-tmp3bqph.md) gives the formal starting point, [CLAIM-tmpex1br](CLAIM-tmpex1br.md) the
+hypothesis about what drives depreciation, and [LEAD-tmpd9e32](../leads.d/LEAD-tmpd9e32.md) the study.
 A cautions that Dwork and colleagues bound the deterioration of
 statistical guarantees; a decay law for benchmark utility would be a
 substantive extension.

@@ -143,10 +143,10 @@ stronger transfers (Theorems 6 and 8) and Thresholdout's guarantee
 
 ## Note of 2026-12-04: the turns on the factorization, the re-audit, the reusable holdout and benchmarks
 
-A found, and the assistant confirmed, that neither SYNTHESIS-111 nor
-SYNTHESIS-121, nor the organizational-origins outline, cites this reading
-or LIT-964. A ties it to protected correction: an unchanged reference can
+A found, and the assistant confirmed, that neither [SYNTHESIS-111](../syntheses.d/SYNTHESIS-111.md) nor
+[SYNTHESIS-121](../syntheses.d/SYNTHESIS-121.md), nor the organizational-origins outline, cites this reading
+or [LIT-964](../literature.d/LIT-964.md). A ties it to protected correction: an unchanged reference can
 be depleted by adaptive reuse, a failure distinct from evaluative capture
-(CLAIM-tmpaj5a7). CLAIM-tmp3bqph combines this entry's two bounds
+([CLAIM-tmpaj5a7](../claims.d/CLAIM-tmpaj5a7.md)). [CLAIM-tmp3bqph](../claims.d/CLAIM-tmp3bqph.md) combines this entry's two bounds
 with Hoeffding's inequality into a certifiable resolution for a benchmark.
-The companion papers are registered (LIT-tmpzcqkg, LIT-tmpfo8dg).
+The companion papers are registered ([LIT-tmpzcqkg](../literature.d/LIT-tmpzcqkg.md), [LIT-tmpfo8dg](../literature.d/LIT-tmpfo8dg.md)).

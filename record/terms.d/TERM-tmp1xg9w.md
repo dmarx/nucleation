@@ -45,6 +45,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-SYNTHESIS-092 sorts dependence into domination by control of its terms; CLAIM-671 holds that imposed vulnerability strengthens responsibility; CLAIM-1284 and CLAIM-1326 that reliance can stabilize a norm.
+[SYNTHESIS-092](../syntheses.d/SYNTHESIS-092.md) sorts dependence into domination by control of its terms; [CLAIM-671](../claims.d/CLAIM-671.md) holds that imposed vulnerability strengthens responsibility; [CLAIM-1284](../claims.d/CLAIM-1284.md) and [CLAIM-1326](../claims.d/CLAIM-1326.md) that reliance can stabilize a norm.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

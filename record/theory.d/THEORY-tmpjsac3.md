@@ -49,7 +49,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-With THEORY-tmp0gqy5, it is the counterevidence CLAIM-tmpex1br keeps: a theory of depreciation must explain the resilience of reused evaluations as well as their decay.
+With [THEORY-tmp0gqy5](THEORY-tmp0gqy5.md), it is the counterevidence [CLAIM-tmpex1br](../claims.d/CLAIM-tmpex1br.md) keeps: a theory of depreciation must explain the resilience of reused evaluations as well as their decay.
 
 ## What it does not show
 

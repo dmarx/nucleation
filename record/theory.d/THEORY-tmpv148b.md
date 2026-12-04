@@ -50,7 +50,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-THEORY-318 holds the max-information route to the same end; this is the earlier statement of it. CLAIM-tmpaj5a7 rests the claim that unaltered evidence can be depleted by its disclosure on this result and its companion, and LEAD-tmpgxgcj reads both.
+[THEORY-318](THEORY-318.md) holds the max-information route to the same end; this is the earlier statement of it. [CLAIM-tmpaj5a7](../claims.d/CLAIM-tmpaj5a7.md) rests the claim that unaltered evidence can be depleted by its disclosure on this result and its companion, and [LEAD-tmpgxgcj](../leads.d/LEAD-tmpgxgcj.md) reads both.
 
 ## What it does not show
 

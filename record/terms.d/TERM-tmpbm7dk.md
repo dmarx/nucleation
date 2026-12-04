@@ -44,6 +44,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-CLAIM-350 is the factorization condition, a judgment preserved if and only if constant on the representation's fibres, and CLAIM-557 that observing splits while acting merges.
+[CLAIM-350](../claims.d/CLAIM-350.md) is the factorization condition, a judgment preserved if and only if constant on the representation's fibres, and [CLAIM-557](../claims.d/CLAIM-557.md) that observing splits while acting merges.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

@@ -32,14 +32,14 @@ summary: >-
 
 ## The claim
 
-CLAIM-1702 holds that authorization bears on what a process can harm only
+[CLAIM-1702](CLAIM-1702.md) holds that authorization bears on what a process can harm only
 through the reach it governs. A accepts that as an improvement on
 optimization jurisdiction, which conflated what an optimizer was allowed
 to affect with what it could affect, and adds that two processes with
 equal causal capacities can stand in different normative relations to
 those they affect: the same intervention can be permissible when
 authorized and impermissible when not, with identical material effects.
-That is not a counterexample to CLAIM-1702 if its target is the capacity
+That is not a counterexample to [CLAIM-1702](CLAIM-1702.md) if its target is the capacity
 to cause harm, not the full normative assessment of conduct.
 
 ## Where it meets the record

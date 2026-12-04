@@ -25,13 +25,13 @@ summary: >-
 
 Under what conditions does a system itself acquire and maintain a representation of a persistent obstruction, and does that representation enable transferable relief beyond what local repair or ordinary adaptation achieves?
 
-A finds the formal half answered: CLAIM-1627 individuates an obstruction
+A finds the formal half answered: [CLAIM-1627](../claims.d/CLAIM-1627.md) individuates an obstruction
 as a cycle class that survives changes in its local residuals and predicts
-which interventions cannot relieve it, and CLAIM-532 gives sufficient
-conditions for self-formation, with SYNTHESIS-116 and SYNTHESIS-048 around
+which interventions cannot relieve it, and [CLAIM-532](../claims.d/CLAIM-532.md) gives sufficient
+conditions for self-formation, with [SYNTHESIS-116](../syntheses.d/SYNTHESIS-116.md) and [SYNTHESIS-048](../syntheses.d/SYNTHESIS-048.md) around
 them. What stays open is whether the organization itself comes to
 individuate the obstruction, rather than an analyst imposing the
-representation. QUESTION-319 supplies a test, following holonomy of
+representation. [QUESTION-319](QUESTION-319.md) supplies a test, following holonomy of
 independently established transports under perturbation; this question
 asks for the endogenous counterpart.
 

@@ -58,11 +58,11 @@ existential or conditional result may suffice for the memory argument.
 
 ## Where it meets the record
 
-ARG-278 applies the observation-class criterion to a memory schema
+[ARG-278](../arguments.d/ARG-278.md) applies the observation-class criterion to a memory schema
 whose requirements develop; the outline's chapter on memory schemas marks
-the premise missing. CLAIM-1639 is the separation between operational and
-developmental adequacy, and CLAIM-1625 the service claim that does not
-supply the premise. CLAIM-tmpm0h9k offers benchmark succession as an
+the premise missing. [CLAIM-1639](CLAIM-1639.md) is the separation between operational and
+developmental adequacy, and [CLAIM-1625](CLAIM-1625.md) the service claim that does not
+supply the premise. [CLAIM-tmpm0h9k](CLAIM-tmpm0h9k.md) offers benchmark succession as an
 empirical instance.
 
 The wording is A's; adopting it is the owner's call.

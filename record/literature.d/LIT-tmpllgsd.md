@@ -41,4 +41,4 @@ Roelofs, Shankar, Recht, Fridovich-Keil, Hardt, Miller and Schmidt (2019), Advan
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is THEORY-tmpjsac3.
+Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is [THEORY-tmpjsac3](../theory.d/THEORY-tmpjsac3.md).

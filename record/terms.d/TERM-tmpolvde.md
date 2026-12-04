@@ -47,6 +47,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-The three senses are held: TERM-174 (operational standing), TERM-210 (relational normative standing) and TERM-083 (moral standing). CLAIM-1631 holds that operational standing settles nothing normative. This term names what A treats as one theoretical object across them.
+The three senses are held: [TERM-174](TERM-174.md) (operational standing), [TERM-210](TERM-210.md) (relational normative standing) and [TERM-083](TERM-083.md) (moral standing). [CLAIM-1631](../claims.d/CLAIM-1631.md) holds that operational standing settles nothing normative. This term names what A treats as one theoretical object across them.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

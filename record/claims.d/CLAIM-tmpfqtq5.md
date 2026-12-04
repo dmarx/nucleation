@@ -32,7 +32,7 @@ summary: >-
 
 ## The claim
 
-CLAIM-467 found a learned allocation of influence no better than a
+[CLAIM-467](CLAIM-467.md) found a learned allocation of influence no better than a
 contextual router under full-information independent audits. A takes that
 as the baseline for the positive theory: governance becomes more than
 assigning work to the best-performing components when the adequacy,
@@ -44,8 +44,8 @@ A conceptual distinction is not yet a comparative result.
 
 ## Where it meets the record
 
-LEAD-tmp4yyu5 is the test A proposes. It would connect CLAIM-467 with
-CASE-325's Northstar comparison and the evaluator-capture results
-(CLAIM-1202).
+[LEAD-tmp4yyu5](../leads.d/LEAD-tmp4yyu5.md) is the test A proposes. It would connect [CLAIM-467](CLAIM-467.md) with
+[CASE-325](../cases.d/CASE-325.md)'s Northstar comparison and the evaluator-capture results
+([CLAIM-1202](CLAIM-1202.md)).
 
 The wording is A's; adopting it is the owner's call.

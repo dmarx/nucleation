@@ -61,8 +61,8 @@ improvement.
 
 ## Where it meets the record
 
-THEORY-tmp1fovj and THEORY-tmprr7x4 are the measurements; CLAIM-761 (stored work)
-is the organizational reading, and QUESTION-457 and CASE-348 the
+[THEORY-tmp1fovj](../theory.d/THEORY-tmp1fovj.md) and [THEORY-tmprr7x4](../theory.d/THEORY-tmprr7x4.md) are the measurements; [CLAIM-761](CLAIM-761.md) (stored work)
+is the organizational reading, and [QUESTION-457](../questions.d/QUESTION-457.md) and [CASE-348](../cases.d/CASE-348.md) the
 recursive-improvement work the third measure meets.
 
 The wording is A's; adopting it is the owner's call.

@@ -35,7 +35,7 @@ representations, for what purposes, and under which forms of challenge.
 ## Why A introduces it
 
 An organization cannot give effect to a judgment its operative
-representations do not preserve the distinctions for (CLAIM-350). So
+representations do not preserve the distinctions for ([CLAIM-350](../claims.d/CLAIM-350.md)). So
 control over representational grammar can be control over which claims
 become institutionally consequential. The descriptive point is easier than
 its normative implications: some distinctions ought not to be represented,
@@ -46,7 +46,7 @@ not as terminology whose standing is settled.
 
 ## Where it meets the record
 
-CASE-300 traces who changed the record's own grammar; CLAIM-792 separates
+[CASE-300](../cases.d/CASE-300.md) traces who changed the record's own grammar; [CLAIM-792](../claims.d/CLAIM-792.md) separates
 delegating the noticing of misfits from delegating judgment about them.
 Residual control over representation is §9 of A's prospectus for the work
 governance-of-memory.

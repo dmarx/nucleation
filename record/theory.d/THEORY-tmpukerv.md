@@ -51,7 +51,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It carries the proofs that NOTE-848 found deferred and that QUESTION-196 asks to check; LEAD-tmpgxgcj reads it for them. CLAIM-tmp3bqph uses the max-information bound to state a certifiable resolution for a benchmark.
+It carries the proofs that [NOTE-848](../notes.d/NOTE-848.md) found deferred and that [QUESTION-196](../questions.d/QUESTION-196.md) asks to check; [LEAD-tmpgxgcj](../leads.d/LEAD-tmpgxgcj.md) reads it for them. [CLAIM-tmp3bqph](../claims.d/CLAIM-tmp3bqph.md) uses the max-information bound to state a certifiable resolution for a benchmark.
 
 ## What it does not show
 

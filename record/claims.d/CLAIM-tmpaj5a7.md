@@ -57,7 +57,7 @@ evaluative integrity into four dimensions:
 | Information-exposure control | It adaptively overfits a protected reference. |
 
 The first three are developed in the record; the fourth has mathematical
-support (THEORY-318) not yet tied into the architectural account. In A's
+support ([THEORY-318](../theory.d/THEORY-318.md)) not yet tied into the architectural account. In A's
 words: "Evaluative validity can be a consumable organizational resource
 even when the underlying evidence is not consumed." Applied to Luria, a
 fixed test battery protected from revision by the agents improving the
@@ -66,11 +66,11 @@ being shown to them.
 
 ## Where it meets the record
 
-CLAIM-1183 and CLAIM-1185 are the beacon results, and CLAIM-342 holds
+[CLAIM-1183](CLAIM-1183.md) and [CLAIM-1185](CLAIM-1185.md) are the beacon results, and [CLAIM-342](CLAIM-342.md) holds
 that evidence whose arrival or scoring the interpretation does not govern
-can interrupt self-confirmation. A asks how THEORY-318 bears on those three
-and on CLAIM-1024. The companion papers are registered with expected
-readings THEORY-tmpv148b and THEORY-tmpukerv; LEAD-tmprq1cq applies the
+can interrupt self-confirmation. A asks how [THEORY-318](../theory.d/THEORY-318.md) bears on those three
+and on [CLAIM-1024](CLAIM-1024.md). The companion papers are registered with expected
+readings [THEORY-tmpv148b](../theory.d/THEORY-tmpv148b.md) and [THEORY-tmpukerv](../theory.d/THEORY-tmpukerv.md); [LEAD-tmprq1cq](../leads.d/LEAD-tmprq1cq.md) applies the
 claim to the record's own evaluations. Whether Thresholdout transfers to
 evaluating arguments or schemas is open: its statistical assumptions are
 substantive.

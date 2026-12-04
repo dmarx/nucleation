@@ -49,7 +49,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the negative control A sets against an overly general thesis of benchmark depreciation: CLAIM-tmpex1br takes it as evidence that counting evaluations overestimates adaptive dependence, and CLAIM-tmps4yvk needs a fresh evaluation of this kind to separate its three processes.
+It is the negative control A sets against an overly general thesis of benchmark depreciation: [CLAIM-tmpex1br](../claims.d/CLAIM-tmpex1br.md) takes it as evidence that counting evaluations overestimates adaptive dependence, and [CLAIM-tmps4yvk](../claims.d/CLAIM-tmps4yvk.md) needs a fresh evaluation of this kind to separate its three processes.
 
 ## What it does not show
 

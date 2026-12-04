@@ -45,6 +45,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-TERM-067 is the governance-response profile, a formal description of how a state responds to interventions on its governing mechanisms. CLAIM-tmp4dxr6 separates self-governance from reconfiguration and reflexive evaluation, and QUESTION-566 asks how its layers are ordered.
+[TERM-067](TERM-067.md) is the governance-response profile, a formal description of how a state responds to interventions on its governing mechanisms. [CLAIM-tmp4dxr6](../claims.d/CLAIM-tmp4dxr6.md) separates self-governance from reconfiguration and reflexive evaluation, and [QUESTION-566](../questions.d/QUESTION-566.md) asks how its layers are ordered.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

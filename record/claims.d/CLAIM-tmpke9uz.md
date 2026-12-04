@@ -52,7 +52,7 @@ arguments for outside scrutiny, and less on new conceptual territory.
 
 ## Where it meets the record
 
-CLAIM-tmpgbmce is the sorting of gaps behind it; CLAIM-tmp5gfzu is its
+[CLAIM-tmpgbmce](CLAIM-tmpgbmce.md) is the sorting of gaps behind it; [CLAIM-tmp5gfzu](CLAIM-tmp5gfzu.md) is its
 verification step. A's four merged programs (the endogenous development
 of inquiry, the normative organization of development, the organization
 of reflexive authority, and operationally governed epistemic development)

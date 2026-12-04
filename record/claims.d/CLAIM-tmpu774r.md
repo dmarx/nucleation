@@ -58,8 +58,8 @@ the unity is a research hypothesis.
 
 ## Where it meets the record
 
-CLAIM-761 holds that stabilized constraints are stored work, CLAIM-470
-that inquiry can revise what counts as its answer, and CLAIM-532 that a
+[CLAIM-761](CLAIM-761.md) holds that stabilized constraints are stored work, [CLAIM-470](CLAIM-470.md)
+that inquiry can revise what counts as its answer, and [CLAIM-532](CLAIM-532.md) that a
 discrepancy can occasion self-formation; each is one row of the table.
 
 The wording is A's; adopting it is the owner's call.

@@ -41,4 +41,4 @@ Dwork, Feldman, Hardt, Pitassi, Reingold and Roth (2015), Proceedings of the 47t
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on the reusable holdout cites it; its expected reading is THEORY-tmpv148b.
+Registered Deferred, unread. Here because the turn on the reusable holdout cites it; its expected reading is [THEORY-tmpv148b](../theory.d/THEORY-tmpv148b.md).

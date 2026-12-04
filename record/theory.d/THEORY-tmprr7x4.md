@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the decomposition A cites for CLAIM-tmpj2dgd, and an existing instance of the separation CLAIM-tmps4yvk asks for between resources applied and organization acquired.
+It is the decomposition A cites for [CLAIM-tmpj2dgd](../claims.d/CLAIM-tmpj2dgd.md), and an existing instance of the separation [CLAIM-tmps4yvk](../claims.d/CLAIM-tmps4yvk.md) asks for between resources applied and organization acquired.
 
 ## What it does not show
 

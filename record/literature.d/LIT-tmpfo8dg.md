@@ -40,4 +40,4 @@ Dwork, Feldman, Hardt, Pitassi, Reingold and Roth (2015), Advances in Neural Inf
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on the reusable holdout cites it; its expected reading is THEORY-tmpukerv.
+Registered Deferred, unread. Here because the turn on the reusable holdout cites it; its expected reading is [THEORY-tmpukerv](../theory.d/THEORY-tmpukerv.md).

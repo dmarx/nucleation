@@ -26,12 +26,12 @@ summary: >-
 
 # LEAD-tmp4yyu5: Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria
 
-CLAIM-467's router matched learned allocation under full-information
+[CLAIM-467](../claims.d/CLAIM-467.md)'s router matched learned allocation under full-information
 independent audits. Hold everything else fixed and degrade evaluation:
 incomplete, endogenous to the routed components, or contested by them.
-CLAIM-tmpfqtq5 predicts that governing organization (who evaluates the
+[CLAIM-tmpfqtq5](../claims.d/CLAIM-tmpfqtq5.md) predicts that governing organization (who evaluates the
 router, whether specialists can challenge, whether criteria can be
-revised) starts to pay only there. CASE-325's Northstar comparison and
-CLAIM-1202's evaluator-capture model are the nearest constructions.
+revised) starts to pay only there. [CASE-325](../cases.d/CASE-325.md)'s Northstar comparison and
+[CLAIM-1202](../claims.d/CLAIM-1202.md)'s evaluator-capture model are the nearest constructions.
 
 The wording is A's; adopting it is the owner's call.

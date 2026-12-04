@@ -49,7 +49,7 @@ and on recursive improvement.
 
 ## Where it meets the record
 
-QUESTION-388 asks what distinguishes a programmable system from one that
+[QUESTION-388](../questions.d/QUESTION-388.md) asks what distinguishes a programmable system from one that
 governs its own reconfiguration; this is A's partition of it.
 
 The wording is A's; adopting it is the owner's call.

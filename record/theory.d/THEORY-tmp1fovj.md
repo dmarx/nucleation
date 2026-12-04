@@ -49,7 +49,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpj2dgd generalizes its measure into a rate of generational development, and checks its arithmetic: 44-fold over seven years is a doubling time of about fifteen and a half months.
+[CLAIM-tmpj2dgd](../claims.d/CLAIM-tmpj2dgd.md) generalizes its measure into a rate of generational development, and checks its arithmetic: 44-fold over seven years is a doubling time of about fifteen and a half months.
 
 ## What it does not show
 

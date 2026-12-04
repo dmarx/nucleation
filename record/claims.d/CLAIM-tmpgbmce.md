@@ -48,9 +48,9 @@ synthesis.
 
 ## Where it meets the record
 
-The reusable holdout is A's case of the fifth kind: LIT-964 and
-THEORY-318 are held and Active, but neither SYNTHESIS-111 nor SYNTHESIS-121
-cites them (CLAIM-tmpaj5a7). The synthesis review (ADR-078) is the
+The reusable holdout is A's case of the fifth kind: [LIT-964](../literature.d/LIT-964.md) and
+[THEORY-318](../theory.d/THEORY-318.md) are held and Active, but neither [SYNTHESIS-111](../syntheses.d/SYNTHESIS-111.md) nor [SYNTHESIS-121](../syntheses.d/SYNTHESIS-121.md)
+cites them ([CLAIM-tmpaj5a7](CLAIM-tmpaj5a7.md)). The synthesis review ([ADR-078](../decisions.d/ADR-078.md)) is the
 record's procedure for that kind; the others have leads.
 
 The wording is A's; adopting it is the owner's call.

@@ -51,6 +51,6 @@ is not the analysed algorithm.
 ## Note of 2026-12-04: the turns on the factorization, the re-audit, the reusable holdout and benchmarks
 
 The two companion papers that carry the deferred proofs are now
-registered, LIT-tmpzcqkg and LIT-tmpfo8dg, and LEAD-tmpgxgcj is the
+registered, [LIT-tmpzcqkg](../literature.d/LIT-tmpzcqkg.md) and [LIT-tmpfo8dg](../literature.d/LIT-tmpfo8dg.md), and [LEAD-tmpgxgcj](../leads.d/LEAD-tmpgxgcj.md) is the
 lead to read them and check the bound. The bound A restates matches the
-one NOTE-848 records.
+one [NOTE-848](../notes.d/NOTE-848.md) records.

@@ -41,4 +41,4 @@ Recht, Roelofs, Schmidt and Shankar (2019), Proceedings of the 36th Internationa
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is THEORY-tmp0gqy5.
+Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is [THEORY-tmp0gqy5](../theory.d/THEORY-tmp0gqy5.md).

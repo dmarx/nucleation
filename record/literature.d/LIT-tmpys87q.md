@@ -40,4 +40,4 @@ Erdil and Besiroglu (2022), arXiv:2212.05153. arXiv:2212.05153.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is THEORY-tmprr7x4.
+Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is [THEORY-tmprr7x4](../theory.d/THEORY-tmprr7x4.md).

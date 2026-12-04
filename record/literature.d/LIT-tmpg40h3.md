@@ -40,4 +40,4 @@ Hernandez and Brown (2020), arXiv:2005.04305. arXiv:2005.04305.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is THEORY-tmp1fovj.
+Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is [THEORY-tmp1fovj](../theory.d/THEORY-tmp1fovj.md).

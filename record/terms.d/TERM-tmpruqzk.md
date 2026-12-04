@@ -46,6 +46,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-CLAIM-1624 makes timely correction depend on review order before a deadline; the governance-of-possibility manuscript treats identity stabilization as temporal filtering, and timescale separation is its account of levels.
+[CLAIM-1624](../claims.d/CLAIM-1624.md) makes timely correction depend on review order before a deadline; the governance-of-possibility manuscript treats identity stabilization as temporal filtering, and timescale separation is its account of levels.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

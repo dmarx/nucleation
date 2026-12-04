@@ -25,11 +25,11 @@ summary: >-
 How should independently justified normative principles apply to developmental histories and accessible organizational transformations, and how are responsibilities for those transformations allocated?
 
 A finds the record already holds more than an absence of normative theory:
-the relational realism of CLAIM-363 and TERM-059, CLAIM-518 on histories,
-CLAIM-1607 on justice through reorganization, and CLAIM-1644, which
+the relational realism of [CLAIM-363](../claims.d/CLAIM-363.md) and [TERM-059](../terms.d/TERM-059.md), [CLAIM-518](../claims.d/CLAIM-518.md) on histories,
+[CLAIM-1607](../claims.d/CLAIM-1607.md) on justice through reorganization, and [CLAIM-1644](../claims.d/CLAIM-1644.md), which
 reaches present burdens through the duty to help establish what is needed
-(CLAIM-729, THEORY-1977). Still open: the warrant of demands and standards
-(QUESTION-128, QUESTION-129), who bears establishment duties, which
+([CLAIM-729](../claims.d/CLAIM-729.md), [THEORY-1977](../theory.d/THEORY-1977.md)). Still open: the warrant of demands and standards
+([QUESTION-128](QUESTION-128.md), [QUESTION-129](QUESTION-129.md)), who bears establishment duties, which
 transitional burdens are permissible, and what contribution is
 proportionate.
 

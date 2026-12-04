@@ -45,6 +45,6 @@ definition is the assistant's, written from A's concern.
 
 ## Where it meets the record
 
-CLAIM-068 holds that repeated reconstruction stabilizes pragmatic stances. The claim on what transmission can pass on, filed in the pull request filing the turns on will engineering, separates a result, a procedure, a distinction, an understanding and a capacity to learn further.
+[CLAIM-068](../claims.d/CLAIM-068.md) holds that repeated reconstruction stabilizes pragmatic stances. The claim on what transmission can pass on, filed in the pull request filing the turns on will engineering, separates a result, a procedure, a distinction, an understanding and a capacity to learn further.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.

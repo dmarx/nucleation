@@ -40,4 +40,4 @@ Blum and Hardt (2015), Proceedings of the 32nd International Conference on Machi
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is THEORY-tmpzsjej.
+Registered Deferred, unread. Here because the turn on benchmark depreciation cites it; its expected reading is [THEORY-tmpzsjej](../theory.d/THEORY-tmpzsjej.md).

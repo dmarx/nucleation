@@ -55,11 +55,11 @@ declared. Three questions stay apart:
 
 ## Where it meets the record
 
-CLAIM-470 holds that inquiry can revise what counts as its answer, with
+[CLAIM-470](CLAIM-470.md) holds that inquiry can revise what counts as its answer, with
 fixed, refinable and revisable regimes compared on common external
-benchmarks. LIT-1634, Simon on ill-structured problems, is the rival: it
+benchmarks. [LIT-1634](../literature.d/LIT-1634.md), Simon on ill-structured problems, is the rival: it
 admits revisions of problem formulation that may come from an encompassing
 mechanism. Counterexample-guided abstraction refinement is a refinable
-regime. QUESTION-388 is the third question.
+regime. [QUESTION-388](../questions.d/QUESTION-388.md) is the third question.
 
 The wording is A's; adopting it is the owner's call.

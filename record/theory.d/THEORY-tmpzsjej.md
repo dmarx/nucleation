@@ -48,7 +48,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the leaderboard form of the reusable holdout, and the more direct bridge to benchmarks that A names. CLAIM-tmpaj5a7 and CLAIM-tmp3bqph draw on it; LEAD-tmpd9e32 would compare communities whose evaluation access differed.
+It is the leaderboard form of the reusable holdout, and the more direct bridge to benchmarks that A names. [CLAIM-tmpaj5a7](../claims.d/CLAIM-tmpaj5a7.md) and [CLAIM-tmp3bqph](../claims.d/CLAIM-tmp3bqph.md) draw on it; [LEAD-tmpd9e32](../leads.d/LEAD-tmpd9e32.md) would compare communities whose evaluation access differed.
 
 ## What it does not show
 
