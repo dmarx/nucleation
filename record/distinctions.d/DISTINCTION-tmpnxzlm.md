@@ -93,9 +93,9 @@ Each pair, by the entry that shows it can part:
 | | comes apart by |
 |---|---|
 | claimed, granted | [CLAIM-283](../claims.d/CLAIM-283.md): control claimed and not granted, granted and not claimed |
-| granted, practical | [TERM-101](../terms.d/TERM-101.md)'s facilitation test, for practical authority without a grant; [CLAIM-1616](../claims.d/CLAIM-1616.md), for a grant without it; TERM-tmpyqeyi, for ultimate authority formally reserved to members whose practical organization leaves them unable to use it |
+| granted, practical | [TERM-101](../terms.d/TERM-101.md)'s facilitation test, for practical authority without a grant; [CLAIM-1616](../claims.d/CLAIM-1616.md), for a grant without it; [TERM-tmpyqeyi](../terms.d/TERM-tmpyqeyi.md), for ultimate authority formally reserved to members whose practical organization leaves them unable to use it |
 | granted, legitimate | [DISTINCTION-015](DISTINCTION-015.md): a grant without sufficient normative grounds |
-| practical, legitimate | TERM-tmpyqeyi: effective control gained without legitimate authority |
+| practical, legitimate | [TERM-tmpyqeyi](../terms.d/TERM-tmpyqeyi.md): effective control gained without legitimate authority |
 | claimed, practical | [CLAIM-1465](../claims.d/CLAIM-1465.md): a signal that stays intact and loses practical authority to a strengthened competing claim |
 
 The routes to practical authority without a grant are the capture terms:
