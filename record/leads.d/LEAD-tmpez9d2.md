@@ -23,7 +23,7 @@ summary: >-
   the owner's U2 ([CLAIM-tmpihvi3](../claims.d/CLAIM-tmpihvi3.md)). The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpihvi3 CLAIM-tmp35uii ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpihvi3 CLAIM-tmp35uii — Proposed or new; entries this entry cites as open -->
 
 # LEAD-tmpez9d2: Promote the topics to a TOPIC scheme with broader, differentiated-from and related relations, the vocabulary derived from it
 

@@ -20,7 +20,6 @@ summary: >-
   relation registry to make groups of relations reusable". The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-tmp1ua6u: Add a relation registry and reusable field definitions to luria, and apply them to this record
 
