@@ -62,3 +62,23 @@ summary: >-
   inquiry without forbidding anything.
 - This is the link A draws between developmental preconditioning and the
   engineering of curiosity.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §6 and A7 §11
+
+A6 §6 (lines 1726-1754) and A7 §11 (lines 2754-2830) carry this claim to
+tokenizers: "A tokenizer changes the relative computational costs of
+processing different linguistic structures. A memory schema changes the
+relative costs of formulating, retrieving, checking and pursuing different
+kinds of intellectual activity." A7 gives the inclination an illustrative
+form, an activity-selection rule Pr(q | z) ∝ exp(β[V(q) − C(q; z)]) with V
+an independently assigned value and C the cost under organization z: "Even if
+the underlying valuation V remains unchanged, a change in organizational
+costs can change the distribution of activities actually pursued", so "A
+representational organization can therefore steer behavior without
+explicitly instructing, requiring or prohibiting it." The rule is A's model,
+stipulated, not measured. A7 §11.1 then draws a consequence this claim does
+not state: observed frequency under an organization is confounded with its
+costs, so acquiring primitives by observed use can pass over the more
+valuable one. That is filed in this batch as a new claim that rests on this
+one, with a construction run under the rule. The note is A's reading,
+relayed by the assistant (Claude, in this session). No change proposed.

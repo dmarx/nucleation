@@ -49,6 +49,7 @@ summary: >-
   and that no coarse-graining is normatively adequate per se ([CLAIM-348](CLAIM-348.md)),
   but not that no memory schema is task-independently right.
 ---
+<!-- inactive-ok-file: CASE-439 — Proposed; the construction cited for an obstruction that fixing the workload removes -->
 <!-- inactive-ok-file: CLAIM-667 — Proposed; the held neighbour on governed schema change -->
 
 # CLAIM-1611: No memory schema is right for every user: the right one follows the user's demands and evolves with them
@@ -141,3 +142,64 @@ It answers in part [QUESTION-458](../questions.d/QUESTION-458.md)'s question of 
 ontology and metamodel evolution: the owner's reason for coupling schema
 change to governance is that no schema can be fixed in advance. The note of
 2026-12-02 on [QUESTION-458](../questions.d/QUESTION-458.md) records it.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A3 §§2, 7 and 9, and A5 §11
+
+The owner asked, at U1, for this claim's argument, at U2 to "extend this
+to argue that, equivalently, no universally optimal tokenizer exists",
+and at U3 for "prior art that makes this argument or which establishes
+results in its neighborhood". A1 tells the argument as "Nucleation's",
+from "§9.19" of "the draft manuscript"; that section is ChatGPT's own
+sketch (A62 of "Propose Executive Summaries"), written under this claim,
+which is the owner's.
+
+**A partial novelty search, of the tokenizer extension, not of this
+claim.** A3 §7: "I would not claim novelty for the assertion that optimal
+tokenization is task-dependent. The literature clearly anticipates that
+claim. However, I did not find a single work explicitly unifying all the
+following propositions under one organizational theory". Its table marks
+"Tokenization and memory-schema development instantiate the same
+organizational problem" as "No explicit unified treatment identified" and
+"Representational development is part of the steering and alignment of
+an intelligent service" as "Not established by the tokenizer literature
+reviewed"; "The potentially distinctive contribution is therefore the
+**unification**". A3 §9 qualifies it: "This is a targeted literature
+survey, not an exhaustive systematic review". So the search looked for
+the tokenizer argument and found its parts held outside; it did not look
+for this claim, the memory-schema thesis, in the memory, personal
+knowledge management or ontology-engineering literatures. It settles no
+novelty question about this claim, and no flag is changed.
+
+**Two impossibilities kept apart.** A3 §2, on the hardness results for
+tokenization (Whittington et al. 2025 and three 2026 papers, as A cites
+them; none held): "Our argument establishes that there need not be one
+solution optimal across workloads. These papers establish computational
+barriers to finding or approximating an optimum even after specifying the
+workload and objective. The two limitations are complementary." This
+claim is of the first kind: an obstruction quantified over workloads, which
+fixing the workload removes ([CASE-439](../cases.d/CASE-439.md) at fixed p has an optimum). The
+second kind survives fixing the workload. A defence of this claim cannot
+use hardness, and a hardness result does not support it. The assistant
+would file this as a DISTINCTION once a hardness work is read and held as
+a THEORY to be its other side; until then it stays this note.
+
+**The owner's idea, told as Nucleation's.** A5 §11, at the owner's U5
+request to update the argument for domain-adapted tokenizers: "For memory
+schemas, the corresponding concern is that a service might inherit an
+ontology developed around another person's activities or around the
+provider's anticipated use cases." That is this claim's second part, the
+owner's own words at U21 of "Propose Executive Summaries": "a memory
+structured around an ontology that was evolved under the pressures of
+solving someone else's problem". A5 sets a tokenizer column beside it
+("Domain terms undergo excessive fragmentation" against "Domain concepts
+lack first-class representation"; "Existing embeddings constrain
+migration" against "Existing workflows constrain migration") and
+concludes: "This strengthens Nucleation's architectural rationale for
+making the organization itself revisable." The rationale is the owner's,
+and A5 itself limits the support: "The empirical tokenization literature
+does not establish the alignment consequences directly. Rather, it
+provides a concrete computational precedent". What it supports is the
+inherited-ontology part by analogy, from a second substrate, with the
+mapping unargued; that the analogy carries is A's. The note is the
+assistant's (Claude, in this session); the quotations are the owner's
+and A's. No status change.

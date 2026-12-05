@@ -68,3 +68,25 @@ will-organization.
   learner is.
 
 The measures are in [LEAD-351](../leads.d/LEAD-351.md) and [LEAD-369](../leads.d/LEAD-369.md).
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A8 §12
+
+A8 §12 proposes "five organizational achievements". The first is
+estimation, "Values within a fixed representation". The second is
+resolution adaptation, "Allocation of representational granularity", for
+example selecting a KDE bandwidth. The third is structural adaptation,
+"Boundaries and available primitives", for example adaptive binning or
+vocabulary development. The fourth is developmental adaptation,
+"Conditions of subsequent capability acquisition", for example learned
+preconditioning. The fifth is developmental foresight, "Anticipation of
+future activities enabled by organizational change". A adds: "These are
+analytical distinctions rather than a proven universal developmental
+hierarchy." Levels 1, 4 and 5 are this claim's learning, learning to
+learn and intelligence. Levels 2 and 3 fall between learning and
+learning to learn: they change the representation through which values
+are estimated, without yet changing the conditions of later acquisition.
+They are a candidate refinement of the claim's first achievement and
+give a further way the achievements can come apart: a learner can adapt
+its resolution well and not its later acquisition. Restating the claim
+with five achievements would be a change of statement and waits on the
+owner. The wording quoted is A's (ChatGPT, at A8 of the exchange "Universal Memory Schema Argument"); the reading is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.

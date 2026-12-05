@@ -250,3 +250,32 @@ gap to the bound at n = k + 1 is O(1/K).
 <!-- inactive-ok-file: CLAIM-1403 — Proposed; filed from the same exchange on 2026-11-26 -->
 
 A29 §7 cites this claim correctly, as "an active formal result resembling the classical online rent-or-buy problem" under which filing once repeated reconstruction would exceed the cost of filing "provides a competitive bound against an optimal policy with hindsight", and draws from it "a family of retention policies based on the work that memory saves". Its example: an entry used 20 times at 1 unit of reconstruction each against one used twice at 100, so 20 against 200 units saved: "Frequency alone would favor A. A reconstruction-cost-sensitive policy might favor B." The arithmetic checks. The transfer is to availability, not filing ([CLAIM-1403](CLAIM-1403.md)), and the bound does not transfer with it: this claim's guarantee is for a one-way decision under fixed known costs, and a tier can be changed back, which is the setting of paging and caching, whose competitive bounds are of a different form. An application; the bound is not claimed for tiers. The note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §8 and A7 §10.4, what the guarantee compares
+
+A6 §8 cites this claim correctly: a break-even filing rule with a
+competitive guarantee of about two against an optimum that knows future
+reuse, limited by fixed costs, recognition costs, staleness and uncertain
+reuse. A7 §10.4 adds a case it does not reach: a primitive "can also be worth
+acquiring because it enables a new class of activity, even when reuse under
+the present workload would not justify it."
+
+The assistant's point of scope: the guarantee compares a rule's costs with
+the hindsight optimum on the sequence of uses that occurred. It holds
+whatever produced that sequence, even a sequence that responds to the rule's
+own filings, since a deterministic rule's adversary can anticipate it. What
+it does not do is compare policies whose filings bring about different
+sequences. Where filing an argument makes later uses of it cheap enough to
+be undertaken, the uses that a rule's not filing prevented appear in neither
+side's cost, and the work they would have saved, or the value they would
+have realized, is not priced. So the claim's "no deterministic rule without
+foresight guarantees materially better" is about cost on a given sequence,
+not about value across the sequences filing brings about. A claim filed in
+this batch from A7 §11.1 gives a construction in which cost-weighted
+recurrence at the observed frequency ranks the less valuable primitive
+first. The same limitation goes on [CLAIM-303](CLAIM-303.md) in a note from this batch.
+
+Proposed change, which waits on the owner: a bullet under "What it does not
+say", "That it prices filings which change which uses occur: the comparison
+is on the realized sequence of uses." The note is the assistant's (Claude, in
+this session). No status change.
