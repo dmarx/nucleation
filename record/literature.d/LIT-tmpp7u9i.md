@@ -35,8 +35,8 @@ summary: >-
   reciprocal coupling between otherwise independent self-organizing
   processes, autocatalysis and encapsulation enabling one another,
   yields a minimal self-producing entity; unverified until read. It
-  bears on CLAIM-516's production cycle, on CASE-365's nuclei that make
-  their own teachers, and on QUESTION-tmppb3lo, whether catalytic
+  bears on [CLAIM-516](../claims.d/CLAIM-516.md)'s production cycle, on [CASE-365](../cases.d/CASE-365.md)'s nuclei that make
+  their own teachers, and on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), whether catalytic
   closure suffices for organizational closure.
 ---
 
@@ -52,4 +52,4 @@ Deacon (2006), Biological Theory 1(2), 136–149, doi:10.1162/biot.2006.1.2.136.
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as the closest antecedent to productive nucleation; it bears on CLAIM-516, CASE-365 and QUESTION-tmppb3lo.
+Registered Deferred, unread. A5 offers it as the closest antecedent to productive nucleation; it bears on [CLAIM-516](../claims.d/CLAIM-516.md), [CASE-365](../cases.d/CASE-365.md) and [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md).

@@ -30,8 +30,8 @@ summary: >-
   1170, doi:10.3389/fphys.2019.01170. A names it in A5 as an
   investigation of how the functional organization of the intercellular
   space makes a collection of cells into a physiologically integrated
-  individual; unverified until read. It bears on TERM-088,
-  individuation, and on THEORY-514, whether closure singles out
+  individual; unverified until read. It bears on [TERM-088](../terms.d/TERM-088.md),
+  individuation, and on [THEORY-514](../theory.d/THEORY-514.md), whether closure singles out
   organisms among organized collectives.
 ---
 
@@ -47,4 +47,4 @@ Bich, Pradeu and Moreau (2019), Frontiers in Physiology 10, article 1170, doi:10
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it for the individuation of multicellular organisms; it bears on TERM-088 and THEORY-514.
+Registered Deferred, unread. A5 offers it for the individuation of multicellular organisms; it bears on [TERM-088](../terms.d/TERM-088.md) and [THEORY-514](../theory.d/THEORY-514.md).

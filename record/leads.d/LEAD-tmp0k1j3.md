@@ -42,28 +42,28 @@ Read Gonçalves and Warnick (2008), registered Deferred from this exchange,
 and the work on dynamical structure functions that follows it. Set it
 against three entries:
 
-- CLAIM-522, that state recovery cannot locate maintenance;
-- CLAIM-414, that matched ordinary trajectories can hide differences in
+- [CLAIM-522](../claims.d/CLAIM-522.md), that state recovery cannot locate maintenance;
+- [CLAIM-414](../claims.d/CLAIM-414.md), that matched ordinary trajectories can hide differences in
   efficacy and in the maintenance of enabling constraints, which a
   specified intervention exposes;
-- QUESTION-086, whether two systems with matching behaviour can be
+- [QUESTION-086](../questions.d/QUESTION-086.md), whether two systems with matching behaviour can be
   told apart by whether their own processes produce their constraints, and
   by what intervention.
 
 For each, say whether the record's result is an instance of a known
 non-identifiability result, and whether the conditions under which the
 literature restores identifiability give the intervention design that
-QUESTION-086 asks for.
+[QUESTION-086](../questions.d/QUESTION-086.md) asks for.
 
 ## What the reading is expected to show
 
-From the assistant's knowledge, unread (ADR-137 fills A's unstated link):
+From the assistant's knowledge, unread ([ADR-137](../decisions.d/ADR-137.md) fills A's unstated link):
 Gonçalves and Warnick show that the dynamical structure function, the
 signal-level structure among the measured variables, is fixed by the
 transfer function only under extra knowledge, such as each measured
 variable having an input that acts on it alone. If that is right, the
-literature's answer to QUESTION-086 is an intervention on each candidate
-producer separately, which is what CLAIM-414's constructions do by hand.
+literature's answer to [QUESTION-086](../questions.d/QUESTION-086.md) is an intervention on each candidate
+producer separately, which is what [CLAIM-414](../claims.d/CLAIM-414.md)'s constructions do by hand.
 The record's results concern which process maintains a constraint, a
 question about provenance, not about the wiring of a linear network. The
 reading would say how far the linear result carries.

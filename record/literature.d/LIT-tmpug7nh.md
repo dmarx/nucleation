@@ -33,7 +33,7 @@ summary: >-
   doi:10.1016/j.biosystems.2019.104063, PMID 31715221. A names it in A5
   as a contemporary survey of competing theories of biological
   organization and lists it first among five readings for reconstructing
-  the 2020 frontier; unverified until read. It bears on TERM-070,
+  the 2020 frontier; unverified until read. It bears on [TERM-070](../terms.d/TERM-070.md),
   organizational closure, among the theories of life it surveys.
 ---
 
@@ -47,4 +47,4 @@ Cornish-Bowden and Cárdenas (2020), BioSystems 188, article 104063 (online 2019
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as a survey of theories of life; it bears on TERM-070.
+Registered Deferred, unread. A5 offers it as a survey of theories of life; it bears on [TERM-070](../terms.d/TERM-070.md).

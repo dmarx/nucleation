@@ -35,9 +35,9 @@ summary: >-
   15038982. A says in A5 that Hordijk and Steel developed the RAF
   framework in 2004, with a polynomial-time algorithm for detecting
   collectively autocatalytic, food-generated reaction sets; unverified
-  until read. It bears on CLAIM-516, whose production-cycle result is
+  until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md), whose production-cycle result is
   known in substance from autocatalytic-set theory, on
-  QUESTION-tmppb3lo, and on LEAD-tmpprt7l's comparison of the record's
+  [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), and on [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md)'s comparison of the record's
   formal account with formal work on closure.
 ---
 
@@ -51,4 +51,4 @@ Hordijk and Steel (2004), Journal of Theoretical Biology 227(4), 451–461 (onli
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as the origin of the RAF framework; it bears on CLAIM-516, QUESTION-tmppb3lo and LEAD-tmpprt7l.
+Registered Deferred, unread. A5 offers it as the origin of the RAF framework; it bears on [CLAIM-516](../claims.d/CLAIM-516.md), [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) and [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md).

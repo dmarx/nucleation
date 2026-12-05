@@ -35,7 +35,7 @@ summary: >-
   and that the open problem was integrating membrane production,
   metabolism, replication and regulation in one autonomous system rather
   than sustaining them separately by apparatus; unverified until read.
-  It bears on CLAIM-516, as a candidate experimental coupling of
+  It bears on [CLAIM-516](../claims.d/CLAIM-516.md), as a candidate experimental coupling of
   boundary and replicator production.
 ---
 
@@ -49,4 +49,4 @@ Kurihara, Tamura, Shohda, Toyota, Suzuki and Sugawara (2011), Nature Chemistry 3
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as a protocell result coupling boundary reproduction to replication; it bears on CLAIM-516.
+Registered Deferred, unread. A5 offers it as a protocell result coupling boundary reproduction to replication; it bears on [CLAIM-516](../claims.d/CLAIM-516.md).

@@ -43,9 +43,9 @@ summary: >-
   constraints can be maintained by networks spanning several organisms
   and abiotic components, and concludes that if ecosystems can realize
   organizational closure, closure cannot be equated with organismality;
-  unverified until read. It bears on THEORY-514 (constraint closure does
-  not single out organisms), which A's conclusion restates, on TERM-070
-  (organizational closure) and on THEORY-072 (organisms differ from
+  unverified until read. It bears on [THEORY-514](../theory.d/THEORY-514.md) (constraint closure does
+  not single out organisms), which A's conclusion restates, on [TERM-070](../terms.d/TERM-070.md)
+  (organizational closure) and on [THEORY-072](../theory.d/THEORY-072.md) (organisms differ from
   flames by differentiation).
 ---
 
@@ -61,4 +61,4 @@ Nei Nunes-Neto, Alvaro Moreno and Charbel N. El-Hani (2014), Biology & Philosoph
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it as closure claimed for ecosystems, which would part closure from organismality. It bears on THEORY-514 (constraint closure does not single out organisms), which A's conclusion restates, on TERM-070 (organizational closure) and on THEORY-072 (organisms differ from flames by differentiation).
+Registered Deferred, unread. Here because A offers it as closure claimed for ecosystems, which would part closure from organismality. It bears on [THEORY-514](../theory.d/THEORY-514.md) (constraint closure does not single out organisms), which A's conclusion restates, on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and on [THEORY-072](../theory.d/THEORY-072.md) (organisms differ from flames by differentiation).

@@ -83,25 +83,25 @@ it. Its maintenance architecture is a self-loop"; and the organism's
 architecture, where "Distinct constraints participate in producing other
 constraints, which in turn participate in producing them."
 
-The record held each piece. CLAIM-597 is the supplied case,
-CLAIM-604 the flux-repaired one, whose body says "One constraint
+The record held each piece. [CLAIM-597](../claims.d/CLAIM-597.md) is the supplied case,
+[CLAIM-604](../claims.d/CLAIM-604.md) the flux-repaired one, whose body says "One constraint
 maintaining the conditions of its own production is a flame, not an
-organism". CLAIM-516 proves that a persistent capacity needs a
+organism". [CLAIM-516](../claims.d/CLAIM-516.md) proves that a persistent capacity needs a
 production cycle and that "a one-member cycle is not closure".
-CLAIM-395 adds that a closed cycle at distinct time scales has a slow
-and a fast dependence. TERM-088 already calls the convection roll
+[CLAIM-395](../claims.d/CLAIM-395.md) adds that a closed cycle at distinct time scales has a slow
+and a fast dependence. [TERM-088](../terms.d/TERM-088.md) already calls the convection roll
 "individuation without autonomy".
 
 ## What it does not say
 
 - **Not that a candle flame has one constraint.** That is the premise
-  CLAIM-395 leaves conditional and THEORY-072's `promote_when` asks to
+  [CLAIM-395](../claims.d/CLAIM-395.md) leaves conditional and [THEORY-072](../theory.d/THEORY-072.md)'s `promote_when` asks to
   check. Cusimano and Sterner (2020), registered from this exchange, argue
   that a flame can realize closure "on a more thorough analysis", as A5
-  reports. The record holds Nahas and Sachs's reply to them (NOTE-094).
+  reports. The record holds Nahas and Sachs's reply to them ([NOTE-094](../notes.d/NOTE-094.md)).
   If a flame turns out closed, the distinction stands and the flame moves
   to its third kind. That would defeat the distinction's placement of the
   flame, not its criterion.
 - **Not that closure makes an organism.** Closure does not single out
-  organisms (THEORY-514), and CLAIM-395 notes the 2015 paper denies
+  organisms ([THEORY-514](../theory.d/THEORY-514.md)), and [CLAIM-395](../claims.d/CLAIM-395.md) notes the 2015 paper denies
   it too.

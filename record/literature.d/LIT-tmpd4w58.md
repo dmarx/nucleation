@@ -33,7 +33,7 @@ summary: >-
   doi:10.1162/1064546041255548, PMID 15245628. A names it in A5 and A6
   as an indispensable historical survey of computational autopoiesis,
   continuing the program Varela, Maturana and Uribe began in 1974;
-  unverified until read. It bears on TERM-070, organizational closure,
+  unverified until read. It bears on [TERM-070](../terms.d/TERM-070.md), organizational closure,
   through the computational models of self-production it reviews.
 ---
 
@@ -47,4 +47,4 @@ McMullin (2004), Artificial Life 10(3), 277–295, doi:10.1162/1064546041255548,
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 and A6 offer it as the survey of computational autopoiesis; it bears on TERM-070.
+Registered Deferred, unread. A5 and A6 offer it as the survey of computational autopoiesis; it bears on [TERM-070](../terms.d/TERM-070.md).

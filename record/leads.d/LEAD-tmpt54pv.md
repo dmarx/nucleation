@@ -26,7 +26,7 @@ summary: >-
   theory "offers technical results that can potentially be imported
   directly rather than merely interpreted by analogy". A names the results
   without stating one; the correspondence below, between a siphon and the
-  production graph of CLAIM-516, is the assistant's, unchecked. The wording
+  production graph of [CLAIM-516](../claims.d/CLAIM-516.md), is the assistant's, unchecked. The wording
   of the plan is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -39,21 +39,21 @@ Read Angeli, De Leenheer and Sontag (2007) on siphons and persistence,
 Deshpande and Gopalkrishnan (2014) on autocatalysis in reaction networks,
 and Blokhuis, Lacoste and Nghe (2020) on the minimal autocatalytic cores,
 all registered Deferred from this exchange. Set each against the
-production-cycle result (CLAIM-516), and say for each whether it proves,
+production-cycle result ([CLAIM-516](../claims.d/CLAIM-516.md)), and say for each whether it proves,
 contradicts or generalizes it, and whether it answers, for catalytic
 networks, whether catalytic closure suffices for organizational closure
-(QUESTION-tmppb3lo).
+([QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md)).
 
 ## The correspondence to check
 
 A says the results can be imported and does not say how. The assistant
-expects this route (ADR-137: the gap is A's, the fill is the assistant's,
+expects this route ([ADR-137](../decisions.d/ADR-137.md): the gap is A's, the fill is the assistant's,
 and it is a hypothesis until the reading checks it):
 
 - **A siphon is a set whose absence is self-perpetuating.** In a Petri
   net, a set S of species is a siphon when every reaction that produces a
   member of S consumes a member of S, so the face where all of S is zero is
-  invariant. In CLAIM-516's model, production "vanishing as its producers
+  invariant. In [CLAIM-516](../claims.d/CLAIM-516.md)'s model, production "vanishing as its producers
   do" makes a set of capacities a siphon when each member's production
   needs a producer in the set. A set closed under the ancestor relation is
   then a siphon, and the claim's extinction of an acyclic architecture
@@ -61,19 +61,19 @@ and it is a hypothesis until the reading checks it):
 - **The sufficient condition for persistence would not apply.** Angeli,
   De Leenheer and Sontag show persistence for conservative networks in
   which every siphon contains the support of a conservation law. With
-  turnover at a positive rate on every capacity, as CLAIM-516 assumes,
+  turnover at a positive rate on every capacity, as [CLAIM-516](../claims.d/CLAIM-516.md) assumes,
   nothing is conserved, so their condition never holds. That matches the
   claim's finding that a cycle is necessary and not sufficient: persistence
   has to come from the rates, not from the structure.
 - **The minimal cores would test the claim's last clause.** Blokhuis,
   Lacoste and Nghe classify minimal autocatalytic cores into five types. If
   any core is a single species catalysing its own production, it is
-  CLAIM-516's one-member cycle, which the claim says is not closure. The
+  [CLAIM-516](../claims.d/CLAIM-516.md)'s one-member cycle, which the claim says is not closure. The
   reading would say which cores have two or more members.
 
 ## What is not yet settled
 
 Whether the record's capacities map onto species or onto catalysts. The
 claim's constraints act like catalysts, conserved at the time scale of the
-reactions they constrain (CLAIM-395), and a Petri net does not separate
+reactions they constrain ([CLAIM-395](../claims.d/CLAIM-395.md)), and a Petri net does not separate
 catalysts from reactants unless the net is written to.

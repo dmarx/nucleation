@@ -39,10 +39,10 @@ summary: >-
   and interdependencies of constraints are objective or depend on how an
   investigator decomposes the system. A ranks it its first priority for
   Nucleation and says it has checked the abstract only; unverified until
-  read. It bears directly on CLAIM-395, whose verdict on the flame is
+  read. It bears directly on [CLAIM-395](../claims.d/CLAIM-395.md), whose verdict on the flame is
   conditional on the flame having one constraint of its own, on
-  THEORY-072, which separates organisms from flames by differentiation,
-  and on how TERM-070 and TERM-088 individuate constraints.
+  [THEORY-072](../theory.d/THEORY-072.md), which separates organisms from flames by differentiation,
+  and on how [TERM-070](../terms.d/TERM-070.md) and [TERM-088](../terms.d/TERM-088.md) individuate constraints.
 ---
 
 <!-- inactive-ok-file: THEORY-072 — Proposed; cited as what the work bears on -->
@@ -57,4 +57,4 @@ Cusimano and Sterner (2019), Acta Biotheoretica 68(2), 253–269 (online 2019-09
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as a direct challenge to the premise CLAIM-395 leaves conditional, that a candle flame has one self-produced constraint; it bears also on THEORY-072, TERM-070 and TERM-088.
+Registered Deferred, unread. A5 offers it as a direct challenge to the premise [CLAIM-395](../claims.d/CLAIM-395.md) leaves conditional, that a candle flame has one self-produced constraint; it bears also on [THEORY-072](../theory.d/THEORY-072.md), [TERM-070](../terms.d/TERM-070.md) and [TERM-088](../terms.d/TERM-088.md).

@@ -34,8 +34,8 @@ summary: >-
   paper of autopoiesis, which included a computational model of a
   minimal self-producing system relating internal production, boundary
   formation and continued organizational identity; unverified until
-  read. It bears on TERM-070, organizational closure, as one of its
-  origins, and on CLAIM-516's production cycle.
+  read. It bears on [TERM-070](../terms.d/TERM-070.md), organizational closure, as one of its
+  origins, and on [CLAIM-516](../claims.d/CLAIM-516.md)'s production cycle.
 ---
 
 # LIT-tmprcig5: Autopoiesis: The organization of living systems, its characterization and a model
@@ -48,4 +48,4 @@ Varela, Maturana and Uribe (1974), BioSystems 5(4), 187–196, doi:10.1016/0303-
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as the computational origin of autopoiesis; it bears on TERM-070 and CLAIM-516.
+Registered Deferred, unread. A5 offers it as the computational origin of autopoiesis; it bears on [TERM-070](../terms.d/TERM-070.md) and [CLAIM-516](../claims.d/CLAIM-516.md).

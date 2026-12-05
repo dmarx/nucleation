@@ -45,8 +45,8 @@ summary: >-
   dynamically persistent one and one the system's own processes produce
   are not automatically the same, and lists it for statistical against
   organizational boundaries; unverified until read. It bears on
-  CLAIM-194 (the gap test cannot tell made from imposed boundaries) and
-  TERM-088 (individuation), as a statistical criterion for a boundary.
+  [CLAIM-194](../claims.d/CLAIM-194.md) (the gap test cannot tell made from imposed boundaries) and
+  [TERM-088](../terms.d/TERM-088.md) (individuation), as a statistical criterion for a boundary.
 ---
 
 # LIT-tmp58xrp: The Markov blankets of life: autonomy, active inference and the free energy principle
@@ -59,4 +59,4 @@ Michael Kirchhoff, Thomas Parr, Ensor Palacios, Karl Friston and Julian Kiverste
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it for the difference between a statistical boundary and one the system produces. It bears on CLAIM-194 (the gap test cannot tell made from imposed boundaries) and TERM-088 (individuation), as a statistical criterion for a boundary.
+Registered Deferred, unread. Here because A offers it for the difference between a statistical boundary and one the system produces. It bears on [CLAIM-194](../claims.d/CLAIM-194.md) (the gap test cannot tell made from imposed boundaries) and [TERM-088](../terms.d/TERM-088.md) (individuation), as a statistical criterion for a boundary.
