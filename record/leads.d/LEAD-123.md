@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmplcp4l
 title: 'Build the three-perspective agenda model with a latent Condorcet cycle, in which a chair or a legibility regime controls which pairwise contests enter the record'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - formal
 tags:
 - emotion-and-affect
 - motivation
 - self-governance
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - organizational-affect

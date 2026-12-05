@@ -4,8 +4,9 @@ status: Open
 formerly:
 - LEAD-tmpnvrld
 title: 'Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions'
-version: 3
+version: 4
 stage: idea
+delegation: agent
 method:
 - formal
 history:
@@ -23,10 +24,17 @@ history:
     #918): advances TERM-178, as proposed in the black-sheep sections of
     the line summaries, rechecked and checked against ADR-085. No other
     change.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - society-and-governance
 - law
 - operations-research
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - rightful-power

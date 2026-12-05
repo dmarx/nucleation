@@ -6,7 +6,8 @@ formerly:
 title: 'Close the open slot in the admission case that would otherwise defeat its claim'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - conceptual
 tags:

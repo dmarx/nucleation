@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmp8leli
 title: 'Test executive summaries as transports, scoring readers of a summary, its synthesis and a transcript-derived summary on standing and propagation'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+delegation: human
 method:
 - empirical
 tags:
 - pragmatics
 - epistemology
 - design-rationale
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - record-as-apparatus

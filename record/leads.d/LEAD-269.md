@@ -4,8 +4,16 @@ status: Open
 formerly:
 - LEAD-tmpotdfw
 title: 'Tell a governance heuristic from an action heuristic: after clear feedback in one of several tasks that share a cue, test whether the shift toward deliberation generalizes across the tasks that share it, including those where intuition is still right, measured by response time and markers of deliberation apart from the choice'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
+delegation: human
 method:
 - empirical
 - operationalization
@@ -13,6 +21,7 @@ tags:
 - cognition
 - learning-and-conditioning
 - motivation
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - will-organization

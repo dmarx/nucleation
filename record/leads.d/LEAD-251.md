@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmpbtms0
 title: 'Take a census of established cognitive biases against the two classes of spurious sensitivity and spurious invariance, each bias with its transformation and its standard declared, counting how many fall in each class, in both, and in neither, status quo bias and motivated skepticism among them'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
+delegation: agent
 method:
 - reading
 - conceptual
 tags:
 - cognition
 - epistemology
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - pragmatic-transport

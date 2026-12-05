@@ -4,14 +4,24 @@ status: Open
 formerly:
 - LEAD-tmp2icz8
 title: 'Give organizations the same intellectual material under different rules for exposure, retention, evaluation and adoption, and compare the curiosity, vulnerabilities and self-correction they develop'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - operationalization
 tags:
 - design-rationale
 - epistemology
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - record-as-apparatus

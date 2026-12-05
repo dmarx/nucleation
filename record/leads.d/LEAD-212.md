@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmptgrc7
 title: "Test the owner's truncated-band picture in trained language models: whether the unembedding's top singular directions track token frequency as stop words do, and where a low-signal floor sits below the discriminating band"
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -15,12 +15,23 @@ history:
     track the data's principal components only in the large-step regime.
     That also lets the test separate the owner's claim from the rival
     reading CLAIM-855.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-854: "Whether the top singular
+    directions track token frequency, as stop words would. Xu does
+    not test it." Other readings measure no per-direction
+    discrimination. No other change.
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:
 - representation-learning
 - linguistics
+- untried
 date: '2026-11-22'
 line:
 - learned-structure

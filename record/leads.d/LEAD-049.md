@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp89oxs
 title: 'Prove a restricted theorem for a population of adaptive operators: sufficient conditions, for symmetric competitive interactions and bounded niche adaptation, for a locally stable differentiated equilibrium in which every specialist can reinvade'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -14,14 +14,22 @@ history:
     residents filed (CLAIM-886), and both checked numerically
     (CASE-322). Status and stage are unchanged; marking the lead
     Done is the owner's call.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: high
+delegation: agent
+urgency: high
 method:
 - formal
 tags:
 - complex-systems
 - ecology
 - self-governance
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

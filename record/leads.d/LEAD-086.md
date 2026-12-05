@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmpeqq2o
 title: 'Reanalyse the released r/place placement logs: recruitment after visible growth or damage, retention as a function of the survival of one''s own pixels, and the population of overwrites and repairs'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:
 - complex-systems
 - social-science
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

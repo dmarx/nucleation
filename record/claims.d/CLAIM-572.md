@@ -11,7 +11,7 @@ statement: >-
   disconnected, so shifting resources gradually from response to observation
   can pass through splits that are not ready, and stopping when the next
   probe does not pay can miss the optimum
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -30,6 +30,13 @@ history:
     At the synthesis review of 2026-11-07: the summary's rate of greedy
     stopping is scoped to the systems checked, since a reader's generator
     gave about half where the filer's gave a quarter. No other change.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    publishable, a demonstrated result held Active that a
+    publication lead on robust compatibility and shared budgets
+    would write up. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -45,6 +52,7 @@ tags:
 - society-and-governance
 - mathematics
 - epistemology
+- publishable
 date: '2026-11-05'
 line:
 - readiness

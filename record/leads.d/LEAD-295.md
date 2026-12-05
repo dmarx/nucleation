@@ -4,9 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpeqy94
 title: 'Compare retention policies on a frozen snapshot of the record: complete corpus, standing-filtered retrieval, availability tiers, tiers with condensation and aggressive removal, on tasks drawn from the record''s own work, with a historical replay'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 - historical
@@ -14,6 +22,7 @@ tags:
 - information-retrieval
 - databases
 - design-rationale
+- novelty-unchecked
 date: '2026-11-26'
 line:
 - records-of-inquiry

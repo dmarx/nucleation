@@ -20,7 +20,7 @@ history:
     LIT-488, QUESTION-041) is beyond this lead's run and would be a
     lead of its own. The stage is left as it stood.
 stage: idea
-priority: high
+urgency: high
 method:
 - formal
 - conceptual

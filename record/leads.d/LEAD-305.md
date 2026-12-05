@@ -16,6 +16,7 @@ history:
     to act on; the design, the checks and the success and failure
     criteria are the assistant's (Claude, in this session).
 stage: costed
+delegation: agent
 method:
 - empirical
 - operationalization

@@ -10,7 +10,7 @@ statement: >-
   cost of holding the present configuration, so redesign lowers the reserve
   a transition needs by the fall in its threshold and replaces the reserve
   only where it leaves no reconfiguration slack
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-24'
@@ -24,6 +24,14 @@ history:
     promoted in the same pass, reproduces the kept-exactly-when
     condition in its tests. Its concession is written on CLAIM-1093 in
     the same pass (ADR-059).
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    publishable, a demonstrated result held Active that a
+    publication lead on matched performance and divergent readiness
+    would write up; and novelty-unchecked, since no one has checked
+    whether others have stated it. No other change.
 role: counter
 warrant: demonstrated
 defeated_if: An error in the derivation or in scratch/formal/redesign_reserve_check.py;
@@ -33,6 +41,8 @@ tags:
 - operations-research
 - mathematics
 - society-and-governance
+- publishable
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - readiness

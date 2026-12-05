@@ -4,8 +4,9 @@ status: Open
 formerly:
 - LEAD-tmpl7r2q
 title: 'Remove a biased selection regime after varying periods and measure whether the organization''s epistemic capacities recover at once or must be rebuilt'
-version: 2
+version: 3
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical
@@ -18,10 +19,17 @@ history:
     #918): advances CLAIM-1527, as proposed in the black-sheep sections
     of the line summaries, rechecked and checked against ADR-085. No
     other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - epistemology
 - society-and-governance
 - complex-systems
+- novelty-unchecked
 date: '2026-11-28'
 line:
 - self-correction

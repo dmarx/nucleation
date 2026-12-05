@@ -4,14 +4,24 @@ status: Open
 formerly:
 - LEAD-tmprq1cq
 title: 'Run the improver-improving collective with its evaluation battery under different disclosure regimes, to see whether an unchanged battery loses its ability to tell real improvement from accommodation'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - operationalization
 tags:
 - mathematical-statistics
 - design-rationale
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - gamed-evaluators

@@ -12,7 +12,7 @@ statement: >-
   object two and a promoted vocabulary makes a value an entity; it keeps,
   enforces and propagates those distinctions; and its distinctions are
   revised through the record's own use
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-29'
@@ -54,6 +54,13 @@ history:
   note: >-
     A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
     2026-11-26), A25 (see the note). No other change.
+- version: 7
+  date: '2026-12-05'
+  note: >-
+    Note of 2026-12-05 added, from the exchange "Consolidate Luria
+    Config": the topics as an instance of distinctions revised through
+    the record's own use, and the proposals to promote topics, works and
+    lines. The claim is unchanged.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -195,3 +202,19 @@ ChatGPT, at A24 of the exchange "Hyper article interpretation" (2026-11-22), cit
 Asked to "circle back to luria and how it ties into all of this" (U14), A25 restates this claim in the vocabulary of the exchange's earlier turns: "Luria is an apparatus for constructing, maintaining, and governing relations of consequentiality between distinctions", whose "central achievement is not that it stores information" but that "it makes certain differences capable of producing consequences in the future activity of an organization". That is this claim's "keeps, enforces and propagates those distinctions", with [TERM-185](../terms.d/TERM-185.md)'s potential consequentiality (filed from U13) as the word for what is kept. What A25 adds that has content of its own is a measure, the findings difference a perturbation makes under the record's rules, and the observation that a change of rules can make an inert distinction produce findings: [CLAIM-1451](CLAIM-1451.md), with [LEAD-300](../leads.d/LEAD-300.md) to measure it.
 
 A25 §10 also turns the claim round: every configuration "makes some activities easier, some distinctions more visible, and some relationships more consequential", so the record "is therefore not a neutral substrate", and "Luria therefore needs to be evaluated not only by the quality of the records it maintains but by the inquiry it makes possible and the inquiry it unintentionally inhibits." That is held: [CLAIM-181](CLAIM-181.md) (the grammar formalizes early and a misfit is forced or lost), [CLAIM-472](CLAIM-472.md) (apparatus choice is evaluable, not only verifiable), and [CLAIM-1215](CLAIM-1215.md) for publishing systems. A25's table of design choices (which schemes, relations, statuses, findings, blocking findings, views and affordable migrations exist) is a checklist for that evaluation and adds no claim. A restatement and a parallel; no edge. The note is the assistant's (Claude, in this session). No status change.
+
+<!-- inactive-ok-file: CLAIM-tmpihvi3 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
+
+## Note of 2026-12-05: the topics as distinctions revised through use
+
+A2 of the exchange "Consolidate Luria Config" reads the topic vocabulary as
+this claim's last clause at work: "the taxonomy is developing through
+successive differentiation", coarse classification, then coherent clusters
+distinguishable in the holdings, then the structure made explicit as a new
+topic ([ADR-055](../decisions.d/ADR-055.md), [ADR-062](../decisions.d/ADR-062.md)), which "becomes the representational apparatus
+for the next iteration". It is an instance, not a new claim. What the
+record keeps of it, the owner observes, is only the result: the splits'
+relations to their parents are not held as data ([CLAIM-tmpihvi3](CLAIM-tmpihvi3.md)). The
+exchange proposes promoting topics, works and lines to schemes
+([LEAD-tmpez9d2](../leads.d/LEAD-tmpez9d2.md), [LEAD-tmpxr3mv](../leads.d/LEAD-tmpxr3mv.md)), each a revision of the kind this claim
+names, "a promoted vocabulary makes a value an entity".

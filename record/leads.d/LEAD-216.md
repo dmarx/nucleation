@@ -7,13 +7,22 @@ title: Extend the oversight queueing model with an affected party who petitions
   to revise a precommitted limit and a revision process of its own speed, and measure
   the harm done to that party before the limit can be revised against the speed
   of application
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
+delegation: agent
 method:
 - formal
 tags:
 - society-and-governance
 - operations-research
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - distributed-agency

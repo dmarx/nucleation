@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmpgzz38
 title: 'Construct a nucleus that, once formed, takes part in producing or repairing the constraints of its own formation, and measure when the loop closes'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 tags:
 - complex-systems
 - individuation
 - natural-sciences
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

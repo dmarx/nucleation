@@ -4,20 +4,29 @@ status: Open
 formerly:
 - LEAD-tmpdesma
 title: 'Run audited governance against a contextual router, given the same audit delay and cost, after expertise reverses and in the arms where a router could lose'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
   note: >-
     A dated note added: LEAD-077's run of CASE-158's design. The entry
     is otherwise unchanged.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: high
+priority: 30
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:
 - self-governance
 - social-ontology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

@@ -4,9 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpacwt7
 title: 'State the criterion that separates reframing a communicative act from changing it, and test it by having judges sort pairs of renderings into the two classes'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: high
+delegation: human
+urgency: high
 method:
 - conceptual
 - empirical
@@ -14,6 +22,7 @@ tags:
 - philosophy-of-language
 - pragmatics
 - contextuality
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

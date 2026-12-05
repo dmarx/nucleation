@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmpfn6o3
 title: 'Run the memory ablation for revision on synthetic inquiries, with MEME''s Cascade and Absence tasks as an external testbed, under two ingestion modes'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:
 - epistemology
 - design-rationale
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - records-of-inquiry

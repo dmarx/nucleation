@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmpcu27l
 title: 'Run the staging experiment: states A and B with a staging state C, measuring the bottleneck budget, the least time at budget and the readiness, to produce the four kinds of case'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 tags:
 - operations-research
 - society-and-governance
 - mathematics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - realizability

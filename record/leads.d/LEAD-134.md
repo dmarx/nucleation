@@ -4,21 +4,29 @@ status: Open
 formerly:
 - LEAD-tmpny0s9
 title: 'Run the imagined owner: a case with cause and report recorded apart, in which a unified self-model misdescribes who controls what'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
   note: >-
     Note of 2026-11-22 added: the build was carried out (CASE-376,
     finding CLAIM-971). The status and stage are left for the owner.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - formal
 tags:
 - self
 - consciousness
 - emotion-and-affect
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - organizational-affect

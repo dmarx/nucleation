@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmp0523n
 title: 'Run the curation-completeness study: an agent given a source and the record as it stood produces the filing''s accounting, scored against the filing and its later corrections'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: high
+delegation: human
+urgency: high
 method:
 - empirical
 tags:
 - epistemology
 - design-rationale
 - model-comparison
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - records-of-inquiry

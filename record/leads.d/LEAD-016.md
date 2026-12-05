@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0fbe3
 title: 'Run emergent specialization in a population of identical adaptive operators, holding the final diversity fixed while changing the mechanism that produced it'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -12,14 +12,22 @@ history:
     Note of 2026-11-22 added: a reduced run of CASE-117 was carried
     out (CASE-341, CLAIM-918, CLAIM-919). Status and
     stage are unchanged; marking the lead Done is the owner's call.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:
 - complex-systems
 - self-governance
 - ecology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

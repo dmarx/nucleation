@@ -10,7 +10,7 @@ statement: >-
   contextual source into pure signalling, so per-content signalling is not
   monotone under such maps and the quantity to bound is joint overlap
   discrepancy
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-11'
@@ -21,11 +21,19 @@ history:
     on 2026-10-29. A dated correction after the note says so; the
     note is kept as written and the grounds are unchanged. No
     other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    publishable, a demonstrated result held Active that a
+    publication lead on directed transport would write up. No other
+    change.
 role: granted
 warrant: demonstrated
 tags:
 - contextuality
 - mathematics
+- publishable
 date: '2026-10-10'
 line:
 - pragmatic-transport

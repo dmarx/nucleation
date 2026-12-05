@@ -6,7 +6,8 @@ formerly:
 title: 'Run the suppressed-against-removed capability study with a benign sleeper-agent stand-in'
 version: 1
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:

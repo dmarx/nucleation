@@ -4,8 +4,16 @@ status: Open
 formerly:
 - LEAD-tmpa44ce
 title: 'Design automation that lowers the cost of establishing justified trust rather than raising the rate of production'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+delegation: human
 method:
 - conceptual
 - empirical
@@ -13,6 +21,7 @@ tags:
 - software-engineering
 - epistemology
 - social-science
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - scholarly-publishing

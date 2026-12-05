@@ -4,9 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpiktom
 title: 'Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: low
+delegation: human
+urgency: low
 method:
 - empirical
 - operationalization
@@ -14,6 +22,7 @@ tags:
 - cultural-evolution
 - social-science
 - complex-systems
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - distributed-agency

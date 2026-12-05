@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmp97xdc
 title: 'Build the common testbed of continuous fields (a kink, vortices, a nucleus making a diffusing mediator), beginning with a Dirac field coupled to the kink and the support withdrawn'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 - empirical
 tags:
 - complex-systems
 - natural-sciences
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

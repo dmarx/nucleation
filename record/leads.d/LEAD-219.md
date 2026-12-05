@@ -6,8 +6,9 @@ formerly:
 title: Test whether, among organizations or models with matched relaxation spectra,
   failures to meet demands that need slow modes moved track how controllable those
   modes are rather than how slow
-version: 2
+version: 3
 stage: idea
+delegation: human
 method:
 - formal
 - empirical
@@ -19,9 +20,16 @@ history:
     governing-possibility as well, as proposed in the black-sheep
     section of the realizability executive summary, rechecked and
     checked against ADR-085. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - society-and-governance
 - control-theory
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - will-organization

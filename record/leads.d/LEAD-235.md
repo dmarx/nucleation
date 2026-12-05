@@ -15,7 +15,8 @@ history:
     twelve; see the note of that date. Status stays Open: the syntheses,
     the kept entries and the discovery signals remain.
 stage: underway
-priority: high
+delegation: human
+urgency: high
 method:
 - formal
 - operationalization

@@ -4,14 +4,25 @@ status: Open
 formerly:
 - LEAD-tmphqkoe
 title: 'Run the factorial study of wording, attributed speaker and judgement order, with hierarchical, sequential and quantum models compared and the order effects of different renderings of the same sources'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-063: "No study has measured the order
+    effects of different renderings of the same sources under one
+    outcome correspondence fixed across items." No other change.
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:
 - philosophy-of-language
 - contextuality
+- untried
 date: '2026-11-19'
 line:
 - pragmatic-transport

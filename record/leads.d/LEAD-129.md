@@ -4,9 +4,10 @@ status: Open
 formerly:
 - LEAD-tmpn4zba
 title: 'Compare institutions with and without effective means to revise their governing standards, matched on resources and independence of evidence'
-version: 2
+version: 3
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - historical
 history:
@@ -17,9 +18,18 @@ history:
     #918): carries self-correction as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-685: "the record holds no comparison
+    of institutions with and without effective means to revise their
+    governing standards, matched on resources". No other change.
 tags:
 - society-and-governance
 - social-science
+- untried
 date: '2026-11-19'
 line:
 - dependence-and-domination

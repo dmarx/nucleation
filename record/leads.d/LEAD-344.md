@@ -4,8 +4,16 @@ status: Open
 formerly:
 - LEAD-tmpw557e
 title: "Test what an organization's governing capability inherits across model replacement, in a two-by-two of model and developed organization under disturbance"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+delegation: agent
 method:
 - empirical
 - operationalization
@@ -13,6 +21,7 @@ tags:
 - design-rationale
 - society-and-governance
 - philosophy-of-technology
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - record-as-apparatus

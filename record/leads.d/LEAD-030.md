@@ -21,7 +21,7 @@ history:
     under "What remains" are further work, not this lead's test. The
     stage is left as it stood.
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

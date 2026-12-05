@@ -4,13 +4,22 @@ status: Open
 formerly:
 - LEAD-tmp2x04m
 title: 'Compare across interpretive methodologies the actual distribution of interpretive authority, evidential burdens and correction costs, to test whether recovering historical meaning relocates discretion rather than eliminating it'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+delegation: human
 method:
 - empirical
 - historical
 tags:
 - law
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - rightful-power

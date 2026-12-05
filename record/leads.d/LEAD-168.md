@@ -4,9 +4,10 @@ status: Open
 formerly:
 - LEAD-tmpu9xa3
 title: 'Construct three institutions in two arrangements alike in routine, one with enforcement independent of the executive and one in which the executive can condition it'
-version: 2
+version: 3
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - conceptual
 - formal
@@ -18,9 +19,16 @@ history:
     #918): carries dependence-and-domination as well, as proposed in the
     black-sheep sections of the line summaries, rechecked and checked
     against ADR-085. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - society-and-governance
 - social-ontology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

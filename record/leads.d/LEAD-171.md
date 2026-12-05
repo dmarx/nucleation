@@ -19,7 +19,7 @@ history:
     does not regrow (the note of 2026-11-22). The stage is left as it
     stood.
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 tags:

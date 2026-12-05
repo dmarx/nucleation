@@ -4,13 +4,23 @@ status: Open
 formerly:
 - LEAD-tmp643he
 title: 'Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 tags:
 - control-theory
 - self-governance
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - governing-possibility

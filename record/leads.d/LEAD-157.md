@@ -4,14 +4,25 @@ status: Open
 formerly:
 - LEAD-tmpsn7tp
 title: 'Measure the permutation-aligned barrier over several path families, and test whether alignment always removes the barrier between networks known to share a mechanism'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-263: "a barrier surviving alignment
+    marks a different mechanism, which no held source tests on deep
+    networks trained on the same data". No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:
 - loss-landscapes
 - representation-learning
+- untried
 date: '2026-11-19'
 line:
 - learned-structure

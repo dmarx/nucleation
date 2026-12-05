@@ -4,15 +4,26 @@ status: Open
 formerly:
 - LEAD-tmprscqw
 title: 'Measure, for each generation of image model, the number of generations of one character at which training a character LoRA becomes cheaper than conditioning on references'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: QUESTION-095: "The case asks how a change
+    in per-use cost across model generations moves the break-even,
+    which none of the readings above measures." No other change.
 stage: specified
-priority: high
+delegation: human
+urgency: high
 method:
 - empirical
 tags:
 - cognition
 - embodied-cognition
 - learning-theory
+- untried
 date: '2026-11-19'
 line:
 - distributed-agency

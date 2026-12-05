@@ -4,14 +4,24 @@ status: Open
 formerly:
 - LEAD-tmpb2w1a
 title: 'Model a second realizer with the Northstar construction''s variables, a person such as the reluctant writer, whose relations of precedence, jurisdiction, suspension and override decide which regime becomes effective, and price it against the best model of that realizer''s own field by the same log-evidence test'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+priority: 25
+delegation: agent
 method:
 - formal
 tags:
 - agency
 - model-comparison
 - self-governance
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - will-organization

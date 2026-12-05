@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmpat49k
 title: 'Apply an integration or dynamic-core measure, or a justified anti-nesting rule, to a modular-mind model and to a group model'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 tags:
 - consciousness
 - mereology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - evidence-for-experience

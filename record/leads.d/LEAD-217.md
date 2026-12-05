@@ -4,15 +4,27 @@ status: Open
 formerly:
 - LEAD-tmp4eo5e
 title: 'Separate interface improvement from user accommodation in an adaptive scroll interface: cross user experience with a fixed or updated mapping, freeze the mapping at intervals, test transfer to unfamiliar documents, and restore standard scrolling for a while to see what the user can do unassisted'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: QUESTION-504: the removal test "First
+    Contact itself does not run it (NOTE-2236). The nearest held
+    evidence is THEORY-1521" (a non-AI automation reading). No other
+    change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:
 - learning-theory
 - control-theory
 - agency
+- untried
 date: '2026-11-22'
 line:
 - will-organization

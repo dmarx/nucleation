@@ -6,7 +6,8 @@ formerly:
 title: 'Read the works on obligation and repair'
 version: 1
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

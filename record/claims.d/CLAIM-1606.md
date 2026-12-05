@@ -13,7 +13,14 @@ statement: >-
   its authority, are right, so success on the first three does not settle
   the last three, and a more faithful component can make the arrangement it
   serves worse
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -28,6 +35,7 @@ tags:
 - philosophy-of-technology
 - ethics
 - agency
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - distributed-agency

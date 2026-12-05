@@ -4,13 +4,23 @@ status: Open
 formerly:
 - LEAD-tmp7d75i
 title: 'Build benchmark families in which an abstraction gives little present benefit but opens a new family of problems, with decoy abstractions, and test whether learners choose it over more examples'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:
 - learning-theory
 - cognition
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - learning-and-inquiry

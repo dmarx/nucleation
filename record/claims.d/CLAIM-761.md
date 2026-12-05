@@ -12,7 +12,7 @@ statement: >-
   conditional on the costs of constructing, keeping, retrieving, verifying
   and revising the constraint and on the distribution of later demands, and
   the persistence that buys it can entrench
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-20'
@@ -72,6 +72,12 @@ history:
     part in that line's argument. Applied in the ADR-085 sweep of
     2026-12-02, which brought the record into line with the rule. No
     other change.
+- version: 9
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -94,6 +100,7 @@ tags:
 - complex-systems
 - information-theory
 - learning-theory
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - realizability

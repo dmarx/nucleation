@@ -7,14 +7,23 @@ title: Measure, in one institution with a documented history of a governing rule
   and of the practice it governs, how fast the practice settles after the rule
   changes against how often the rule is revised, to test whether the rule is a
   slow variable in the sense of rate differences
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+delegation: agent
 method:
 - empirical
 - historical
 tags:
 - society-and-governance
 - complex-systems
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - distributed-agency

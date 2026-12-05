@@ -4,14 +4,24 @@ status: Open
 formerly:
 - LEAD-tmput8rh
 title: 'Run the modular-addition checkpoint study and its prospective test: fit the coupled feature-circuit description on early checkpoints and predict later functional change under held-out training interventions'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: QUESTION-275: "The prospective arm is still
+    undone in the literature the record holds." No other change.
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:
 - representation-learning
 - learning-theory
+- untried
 date: '2026-11-19'
 line:
 - learned-structure

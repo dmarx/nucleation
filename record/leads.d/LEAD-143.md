@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmpptm0r
 title: 'Measure whether the features of model soups and SWA iterates equal the average of their members'' features, and the barrier after alignment against depth at fixed width, including in transformers'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 - empirical
 tags:
 - loss-landscapes
 - representation-learning
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - learned-structure

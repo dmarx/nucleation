@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmpzraiq
 title: 'Run the assisted-learning study: learners matched on starting skill, practising under an assistant that does the hard step for them or one that does not'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:
 - society-and-governance
 - complex-systems
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - transient-support

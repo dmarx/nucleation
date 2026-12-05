@@ -6,7 +6,8 @@ formerly:
 title: 'Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants'' distress against group identification'
 version: 2
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 history:

@@ -4,14 +4,23 @@ status: Open
 formerly:
 - LEAD-tmp49pn2
 title: 'Train small recurrent networks with a Z2 symmetry on a boundary-dependent task, compute the four candidate partitions of the hidden field, and move walls by intervention'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:
 - representation-learning
 - complex-systems
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - learned-structure

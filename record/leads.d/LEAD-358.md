@@ -4,13 +4,23 @@ status: Open
 formerly:
 - LEAD-tmp9042n
 title: 'Study developmental prediction in self-play twice: whether representations that predict training consequences emerge in ordinary self-play, and whether a developmental head trained on branch outcomes and given control of the curriculum improves development'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:
 - learning-theory
 - game-theory
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - learning-and-inquiry

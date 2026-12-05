@@ -4,9 +4,10 @@ status: Open
 formerly:
 - LEAD-tmpaqtir
 title: 'Find or design a study that measures the self''s extent apart from caring and tests whether concern for future people and for one''s legacy follows it, including legacy priming where no one will know'
-version: 2
+version: 3
 stage: idea
-priority: high
+delegation: human
+urgency: high
 method:
 - reading
 - empirical
@@ -18,9 +19,19 @@ history:
     #918): carries flourishing-and-meaning as well, as proposed in the
     black-sheep sections of the line summaries, rechecked and checked
     against ADR-085. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: "No study was found that measures felt
+    continuity... apart from caring and tests whether concern
+    follows it" (LEAD-062); LIT-3083, flagged likeliest, unread. No
+    other change.
 tags:
 - altruism
 - self
+- untried
 date: '2026-11-19'
 line:
 - distributed-agency

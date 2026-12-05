@@ -7,13 +7,22 @@ title: Extend the readiness simulator to two capacity resources, a cumulative co
   of transition and several contingencies with different deadlines, and test whether
   readiness stays a step function of the reserve, whether a drill still holds the
   budget as a reserve does, and how the ranking of reserve against redesign changes
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
+delegation: agent
 method:
 - formal
 tags:
 - operations-research
 - society-and-governance
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - readiness

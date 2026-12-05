@@ -4,15 +4,24 @@ status: Open
 formerly:
 - LEAD-tmp0ccpq
 title: 'Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - formal
 tags:
 - complex-systems
 - self-governance
 - society-and-governance
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpng7or
 title: 'Write and try a protocol that reads which mechanism maintains an observed power law from how its cutoff, its rescaled distributions, its dynamics and its response to a symmetry-breaking field behave'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -25,7 +25,14 @@ history:
     against GOE against Gaussian); a row for a finite interaction range
     (a penetration depth λ) beside the symmetry-breaking field; the
     flock's observables named. The plan and status are unchanged.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical
@@ -33,6 +40,7 @@ tags:
 - complex-systems
 - natural-sciences
 - mathematical-statistics
+- novelty-unchecked
 date: '2026-11-21'
 line:
 - formal-apparatus

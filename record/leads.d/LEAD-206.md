@@ -6,7 +6,9 @@ formerly:
 title: 'Have a human second coder recode the decision census''s random sample of 30 decisions against its fixed codebook, and report agreement with the first coding field by field, to test whether the census''s reliability survives a coder who is not an instance of the same model'
 version: 1
 stage: specified
-priority: medium
+priority: 25
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:
