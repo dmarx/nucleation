@@ -6,6 +6,7 @@ formerly:
 title: 'Remove a biased selection regime after varying periods and measure whether the organization''s epistemic capacities recover at once or must be rebuilt'
 version: 2
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical

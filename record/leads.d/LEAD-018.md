@@ -6,7 +6,8 @@ formerly:
 title: 'Read Millikan''s teleosemantics, owed by two claims'
 version: 1
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

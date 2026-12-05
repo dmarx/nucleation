@@ -3,7 +3,8 @@ status: Open
 title: 'Compare the record''s formal account of closure and production cycles with the recent formal and experimental work on organizational closure'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - reading
 - formal

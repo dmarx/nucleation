@@ -6,7 +6,8 @@ formerly:
 title: 'Read the works on manipulation and outside governance'
 version: 1
 stage: idea
-priority: high
+delegation: agent
+urgency: high
 method:
 - reading
 tags:

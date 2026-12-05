@@ -3,6 +3,7 @@ status: Open
 title: 'Read the system-identification and experimental-design results that would say when a family of formative interventions is separating'
 version: 1
 stage: idea
+delegation: agent
 method:
 - reading
 - formal

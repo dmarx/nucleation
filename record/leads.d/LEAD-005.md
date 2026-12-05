@@ -6,6 +6,7 @@ formerly:
 title: 'Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:

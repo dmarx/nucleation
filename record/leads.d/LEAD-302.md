@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmpkh0uz
 title: 'Test whether question discovery valued on a different later task beats same-task valuation'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:

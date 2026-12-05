@@ -6,6 +6,7 @@ formerly:
 title: 'Find a field case of hyperstition with a withdrawal: a representation whose circulation is withdrawn, or stops, after what it describes has formed, with a record of whether the realization persisted'
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 - historical

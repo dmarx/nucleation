@@ -8,7 +8,8 @@ title: 'Read whether animal migration routes are socially learned and regenerate
   premise of the migration reading of the pseudo-self question'
 version: 1
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

@@ -21,7 +21,7 @@ history:
     result answers QUESTION-460, stays the owner's; the closing does
     not choose. The stage is left as it stood.
 stage: specified
-priority: medium
+urgency: medium
 method:
 - conceptual
 tags:

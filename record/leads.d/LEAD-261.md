@@ -6,6 +6,7 @@ formerly:
 title: "Classify luria's decisions since Nucleation began by what occasioned each and whether its answer is configuration any record can use or a change only Nucleation needs"
 version: 1
 stage: idea
+delegation: agent
 method:
 - historical
 tags:

@@ -6,6 +6,7 @@ formerly:
 title: 'Take a census of established cognitive biases against the two classes of spurious sensitivity and spurious invariance, each bias with its transformation and its standard declared, counting how many fall in each class, in both, and in neither, status quo bias and motivated skepticism among them'
 version: 1
 stage: specified
+delegation: agent
 method:
 - reading
 - conceptual

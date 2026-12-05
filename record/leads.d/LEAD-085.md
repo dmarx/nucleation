@@ -14,7 +14,9 @@ history:
     2026-11-12) include none that varies governance against
     performance-gating, which this study does. No other change.
 stage: specified
-priority: high
+priority: 25
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

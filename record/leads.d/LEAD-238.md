@@ -6,6 +6,7 @@ formerly:
 title: 'Compare across interpretive methodologies the actual distribution of interpretive authority, evidential burdens and correction costs, to test whether recovering historical meaning relocates discretion rather than eliminating it'
 version: 1
 stage: idea
+delegation: human
 method:
 - empirical
 - historical

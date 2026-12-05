@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmpp60f9
 title: 'Read the clinical and documented reports of delusions during extended chatbot use, for theme convergence across users, exposure dose, course after use stops, and personas carried between instances'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

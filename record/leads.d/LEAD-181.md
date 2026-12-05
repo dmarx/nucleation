@@ -18,7 +18,7 @@ history:
     decides the test, CLAIM-1120 or CLAIM-997, stays the owner's; the
     closing does not choose. The stage is left as it stood.
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

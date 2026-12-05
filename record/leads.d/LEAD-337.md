@@ -6,6 +6,7 @@ formerly:
 title: 'Test executive summaries as transports, scoring readers of a summary, its synthesis and a transcript-derived summary on standing and propagation'
 version: 1
 stage: idea
+delegation: human
 method:
 - empirical
 tags:

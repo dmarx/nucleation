@@ -6,7 +6,8 @@ formerly:
 title: 'Run the memory ablation for revision on synthetic inquiries, with MEME''s Cascade and Absence tasks as an external testbed, under two ingestion modes'
 version: 1
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

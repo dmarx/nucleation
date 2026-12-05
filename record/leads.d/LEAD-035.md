@@ -6,7 +6,8 @@ formerly:
 title: 'Check the SNR singular values against the predicted quarter-power law for neural collapse'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

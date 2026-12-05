@@ -6,7 +6,8 @@ formerly:
 title: 'Do handover failures concentrate on interventions that hide their own indications'
 version: 1
 stage: idea
-priority: low
+delegation: agent
+urgency: low
 method:
 - empirical
 - reading

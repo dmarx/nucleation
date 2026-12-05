@@ -2,7 +2,8 @@
 status: Open
 title: 'After a person and a model solve an unfamiliar problem together, test successors that keep or drop the original context, the developed record and the experienced person, to locate where the learning persisted'
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

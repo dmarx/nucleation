@@ -6,7 +6,8 @@ formerly:
 title: 'Read a primary wanting-liking dissociation study and an outside replication'
 version: 1
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

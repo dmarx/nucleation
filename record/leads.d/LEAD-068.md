@@ -6,7 +6,8 @@ formerly:
 title: 'Compare two arrangements whose overseer has the same authority and resources and that differ only in how fast the acting institution can act'
 version: 2
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 - historical

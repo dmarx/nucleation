@@ -6,6 +6,7 @@ formerly:
 title: 'Run the Pythia study: measure across checkpoints whether the cost of acquiring held-out task families rises while the pretraining objective improves, with forgetting measured and the secondary arms added only after the primary contrast'
 version: 1
 stage: specified
+delegation: human
 method:
 - empirical
 tags:

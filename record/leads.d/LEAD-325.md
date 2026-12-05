@@ -6,6 +6,7 @@ formerly:
 title: 'Build the minimal feed model and probe it by intervention, holding response functions fixed before letting taste develop'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical

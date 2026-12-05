@@ -6,6 +6,7 @@ formerly:
 title: 'Add a version-pinned citation to luria, a code that names the version or commit it relied on beside the code that follows the entry'
 version: 1
 stage: idea
+delegation: human
 method:
 - operationalization
 tags:

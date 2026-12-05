@@ -6,6 +6,7 @@ formerly:
 title: "Trace the manuscript's claims back through their premises and grounds to the literature its borrowed ideas come from"
 version: 1
 stage: specified
+delegation: agent
 method:
 - reading
 - conceptual

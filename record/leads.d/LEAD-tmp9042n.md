@@ -2,7 +2,8 @@
 status: Open
 title: 'Study developmental prediction in self-play twice: whether representations that predict training consequences emerge in ordinary self-play, and whether a developmental head trained on branch outcomes and given control of the curriculum improves development'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:
