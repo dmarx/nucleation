@@ -41,7 +41,7 @@ summary: >-
   consist of communications reproducing communications, literally
   realize autopoiesis or stretch the biological concept beyond its
   domain, and lists it for cross-domain closure; unverified until read.
-  It bears on TERM-070 (organizational closure) and THEORY-514
+  It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and [THEORY-514](../theory.d/THEORY-514.md)
   (constraint closure does not single out organisms), as a test of
   closure outside biology.
 ---
@@ -58,4 +58,4 @@ John Mingers (2002), The Sociological Review 50(2), 278–299, doi:10.1111/1467-
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it as the critical treatment of whether closure can be realized by a social system. It bears on TERM-070 (organizational closure) and THEORY-514 (constraint closure does not single out organisms), as a test of closure outside biology.
+Registered Deferred, unread. Here because A offers it as the critical treatment of whether closure can be realized by a social system. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and [THEORY-514](../theory.d/THEORY-514.md) (constraint closure does not single out organisms), as a test of closure outside biology.

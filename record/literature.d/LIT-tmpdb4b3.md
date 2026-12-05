@@ -37,7 +37,7 @@ summary: >-
   paper that directly addressed how historical continuity and
   organizational relations jointly individuate organisms, and lists it
   among five readings for reconstructing the 2020 frontier; unverified
-  until read. It bears on TERM-088, individuation, and on TERM-070,
+  until read. It bears on [TERM-088](../terms.d/TERM-088.md), individuation, and on [TERM-070](../terms.d/TERM-070.md),
   organizational closure, which it relates to historical identity.
 ---
 
@@ -51,4 +51,4 @@ Montévil and Mossio (2020), Frontiers in Physiology 11, article 611, doi:10.338
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it for the integration of history, organization and individuation; it bears on TERM-088 and TERM-070.
+Registered Deferred, unread. A5 offers it for the integration of history, organization and individuation; it bears on [TERM-088](../terms.d/TERM-088.md) and [TERM-070](../terms.d/TERM-070.md).

@@ -31,7 +31,7 @@ summary: >-
   23075853. A names it in A5 as laboratory evidence of cooperative
   catalytic RNA networks: mutually enabling chemical organizations can
   arise, though A adds that this does not show they constitute
-  organisms; unverified until read. It bears on QUESTION-tmppb3lo,
+  organisms; unverified until read. It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md),
   whether catalytic closure suffices for organizational closure.
 ---
 
@@ -45,4 +45,4 @@ Vaidya, Manapat, Chen, Xulvi-Brunet, Hayden and Lehman (2012), Nature 491(7422),
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as experimental evidence of collectively catalytic networks; it bears on QUESTION-tmppb3lo.
+Registered Deferred, unread. A5 offers it as experimental evidence of collectively catalytic networks; it bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md).

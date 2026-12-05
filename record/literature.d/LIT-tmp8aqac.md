@@ -34,7 +34,7 @@ summary: >-
   doi:10.1162/1064546041255584, PMID 15245626. A names it in A5 as a
   landmark in which Ruiz-Mirazo and Moreno tried to give autopoiesis a
   stronger thermodynamic and chemical foundation; unverified until read.
-  It bears on TERM-070, organizational closure, and on CLAIM-474, since
+  It bears on [TERM-070](../terms.d/TERM-070.md), organizational closure, and on [CLAIM-474](../claims.d/CLAIM-474.md), since
   it treats basic autonomy as a step among organizational achievements.
 ---
 
@@ -48,4 +48,4 @@ Ruiz-Mirazo and Moreno (2004), Artificial Life 10(3), 235–259, doi:10.1162/106
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as the thermodynamic grounding of autopoiesis; it bears on TERM-070 and CLAIM-474.
+Registered Deferred, unread. A5 offers it as the thermodynamic grounding of autopoiesis; it bears on [TERM-070](../terms.d/TERM-070.md) and [CLAIM-474](../claims.d/CLAIM-474.md).

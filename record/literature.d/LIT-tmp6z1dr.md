@@ -44,11 +44,11 @@ summary: >-
   investigating their identity, boundaries, perturbations and possible
   interactions, and as carrying the flame problem into a computational
   medium: how much organism-like organization a very simple dynamical
-  individual can possess; unverified until read. It bears on CLAIM-516
-  (a self-loop is not closure) and CLAIM-194 (the gap test cannot tell a
+  individual can possess; unverified until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md)
+  (a self-loop is not closure) and [CLAIM-194](../claims.d/CLAIM-194.md) (the gap test cannot tell a
   made boundary from an imposed one), through A's question whether a
   modelled individual produces its own constraints or the fixed update
-  rule supplies them, and on TERM-088 (individuation).
+  rule supplies them, and on [TERM-088](../terms.d/TERM-088.md) (individuation).
 ---
 
 # LIT-tmp6z1dr: Autopoiesis and Cognition in the Game of Life
@@ -61,4 +61,4 @@ Randall D. Beer (2004), Artificial Life 10(3), 309–326, doi:10.1162/1064546041
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it as the computational test of how much organization a minimal dynamical individual has, and asks of such models whether the individual makes its own constraints or the update rule supplies them. It bears on CLAIM-516 (a self-loop is not closure) and CLAIM-194 (the gap test cannot tell a made boundary from an imposed one), through A's question whether a modelled individual produces its own constraints or the fixed update rule supplies them, and on TERM-088 (individuation).
+Registered Deferred, unread. Here because A offers it as the computational test of how much organization a minimal dynamical individual has, and asks of such models whether the individual makes its own constraints or the update rule supplies them. It bears on [CLAIM-516](../claims.d/CLAIM-516.md) (a self-loop is not closure) and [CLAIM-194](../claims.d/CLAIM-194.md) (the gap test cannot tell a made boundary from an imposed one), through A's question whether a modelled individual produces its own constraints or the fixed update rule supplies them, and on [TERM-088](../terms.d/TERM-088.md) (individuation).

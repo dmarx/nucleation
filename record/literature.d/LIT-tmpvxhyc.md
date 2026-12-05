@@ -41,8 +41,8 @@ summary: >-
   autonomy, distinguishing self-producing systems from machines that
   merely operate without human supervision, and lists it among the
   interdisciplinary works to prioritize, for competing criteria of
-  autonomy; unverified until read. It bears on TERM-070 (organizational
-  closure) and CLAIM-474 (organizational achievements form a partial
+  autonomy; unverified until read. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational
+  closure) and [CLAIM-474](../claims.d/CLAIM-474.md) (organizational achievements form a partial
   order), since A offers it for competing criteria of autonomy.
 ---
 
@@ -56,4 +56,4 @@ Tom Froese, Nathaniel Virgo and Eduardo Izquierdo (2007), in Advances in Artific
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it for the competing criteria of autonomy, self-production against mere operation without supervision. It bears on TERM-070 (organizational closure) and CLAIM-474 (organizational achievements form a partial order), since A offers it for competing criteria of autonomy.
+Registered Deferred, unread. Here because A offers it for the competing criteria of autonomy, self-production against mere operation without supervision. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and [CLAIM-474](../claims.d/CLAIM-474.md) (organizational achievements form a partial order), since A offers it for competing criteria of autonomy.

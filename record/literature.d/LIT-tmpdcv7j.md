@@ -47,8 +47,8 @@ summary: >-
   states, laboratories and markets; and that novelty arises by
   recombining previously distinct networks, unspecified by any
   participant beforehand. A calls it an even closer analogue of
-  Nucleation than Luhmann; unverified until read. It bears on TERM-070
-  (organizational closure) and THEORY-514 (constraint closure does not
+  Nucleation than Luhmann; unverified until read. It bears on [TERM-070](../terms.d/TERM-070.md)
+  (organizational closure) and [THEORY-514](../theory.d/THEORY-514.md) (constraint closure does not
   single out organisms), as closure claimed for social networks.
 ---
 
@@ -64,4 +64,4 @@ John F. Padgett and Walter W. Powell (2012), The Emergence of Organizations and 
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it as social autocatalysis, the closest analogue it finds outside biology to productive nucleation. It bears on TERM-070 (organizational closure) and THEORY-514 (constraint closure does not single out organisms), as closure claimed for social networks.
+Registered Deferred, unread. Here because A offers it as social autocatalysis, the closest analogue it finds outside biology to productive nucleation. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and [THEORY-514](../theory.d/THEORY-514.md) (constraint closure does not single out organisms), as closure claimed for social networks.

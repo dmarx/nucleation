@@ -37,7 +37,7 @@ summary: >-
   Arnellos contributed a chapter giving an explicitly organizational
   account of organismality; the chapter is not registered separately,
   since A's point is the collection's; unverified until read. It bears
-  on TERM-088, individuation, and on what the record takes an organism
+  on [TERM-088](../terms.d/TERM-088.md), individuation, and on what the record takes an organism
   to be.
 ---
 
@@ -51,4 +51,4 @@ Nicholson and Dupré (eds.) (2018), Everything Flows: Towards a Processual Philo
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as the consolidation of process ontology for organisms; it bears on TERM-088.
+Registered Deferred, unread. A5 offers it as the consolidation of process ontology for organisms; it bears on [TERM-088](../terms.d/TERM-088.md).

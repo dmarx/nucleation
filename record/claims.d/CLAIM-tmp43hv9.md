@@ -38,8 +38,8 @@ summary: >-
   Care", unread: "An organization can successfully reproduce its own formal
   structure while degrading the capacities that make its continued
   existence possible." The record holds that closure does not free an
-  organization from supply (CLAIM-952) and that effectiveness and
-  correctability are maintained by different relations (CLAIM-462); it
+  organization from supply ([CLAIM-952](CLAIM-952.md)) and that effectiveness and
+  correctability are maintained by different relations ([CLAIM-462](CLAIM-462.md)); it
   did not hold that self-reproduction can consume its own conditions. A
   gives no case; the separating case in the body is the assistant's.
   The wording is A's (ChatGPT, at A7 of the exchange "Nucleation's
@@ -58,9 +58,9 @@ organization can successfully reproduce its own formal structure while
 degrading the capacities that make its continued existence possible.
 [...] Organizational reproduction and the reproduction of its conditions
 are not necessarily aligned." The claim filed here states it in the
-record's terms. Closure (TERM-070) is a property of the constraints an
+record's terms. Closure ([TERM-070](../terms.d/TERM-070.md)) is a property of the constraints an
 organization produces. What it draws from outside (the flux of
-CLAIM-604, the supply of CLAIM-952, the capacities of its members or of
+[CLAIM-604](CLAIM-604.md), the supply of [CLAIM-952](CLAIM-952.md), the capacities of its members or of
 its environment) is outside closure by definition. Nothing in the
 definition makes the organization's operation replenish what it draws, so
 its reproduction can run while those conditions decline, and the decline
@@ -68,7 +68,7 @@ need not show in the reproduction until it crosses a threshold.
 
 ## Admission: a separating case
 
-A gives none; this one is the assistant's (ADR-137). A bacterial culture in
+A gives none; this one is the assistant's ([ADR-137](../decisions.d/ADR-137.md)). A bacterial culture in
 a closed vessel of medium, the batch culture of microbiology. Each cell
 realizes closure: membrane, enzymes and genome are produced by processes
 they constrain, and the population reproduces them through many divisions.
@@ -90,4 +90,4 @@ medium is consumed.
 - **Not that the degradation is invisible.** It is invisible to measures of
   the reproduction alone; measures of the drawn-on capacity see it. That
   matches the record's theme that matched trajectories hide maintenance
-  (CLAIM-414, CLAIM-522).
+  ([CLAIM-414](CLAIM-414.md), [CLAIM-522](CLAIM-522.md)).

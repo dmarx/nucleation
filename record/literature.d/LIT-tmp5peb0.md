@@ -33,7 +33,7 @@ summary: >-
   PMID 15068038. A says in A5 that Ruiz-Mirazo and Moreno argued, with
   Peretó, that life involves both individual autonomy and the capacity
   for open-ended evolution, two distinct explanatory dimensions;
-  unverified until read. It bears on CLAIM-474, since it separates
+  unverified until read. It bears on [CLAIM-474](../claims.d/CLAIM-474.md), since it separates
   autonomy and open-ended evolution as distinct achievements.
 ---
 
@@ -47,4 +47,4 @@ Ruiz-Mirazo, Peretó and Moreno (2004), Origins of Life and Evolution of Biosphe
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it for the split between autonomy and open-ended evolution; it bears on CLAIM-474.
+Registered Deferred, unread. A5 offers it for the split between autonomy and open-ended evolution; it bears on [CLAIM-474](../claims.d/CLAIM-474.md).

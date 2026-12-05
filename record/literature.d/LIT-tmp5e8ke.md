@@ -41,7 +41,7 @@ summary: >-
   requirements, as part of systems biology's work on the mechanisms by
   which living organizations sustain themselves without committing to an
   organizational definition of life; unverified until read. It bears on
-  CLAIM-522 (state recovery cannot locate maintenance), since robustness
+  [CLAIM-522](../claims.d/CLAIM-522.md) (state recovery cannot locate maintenance), since robustness
   is shown by recovery from perturbation.
 ---
 
@@ -55,4 +55,4 @@ Hiroaki Kitano (2004), Nature Reviews Genetics 5(11), 826–837, doi:10.1038/nrg
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it as systems biology's account of the mechanisms that sustain living organization. It bears on CLAIM-522 (state recovery cannot locate maintenance), since robustness is shown by recovery from perturbation.
+Registered Deferred, unread. Here because A offers it as systems biology's account of the mechanisms that sustain living organization. It bears on [CLAIM-522](../claims.d/CLAIM-522.md) (state recovery cannot locate maintenance), since robustness is shown by recovery from perturbation.

@@ -40,8 +40,8 @@ summary: >-
   monitoring, enforcing and revising their rules, and calls this paper
   an important synthesis, an empirical social-scientific counterpart to
   organizational autonomy not formulated as constraint closure;
-  unverified until read. It bears on TERM-070 (organizational closure)
-  and THEORY-2221 (regulation is second-order control), as endogenous
+  unverified until read. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure)
+  and [THEORY-2221](../theory.d/THEORY-2221.md) (regulation is second-order control), as endogenous
   production of the rules that govern a system.
 ---
 
@@ -57,4 +57,4 @@ Elinor Ostrom (2009), Science 325(5939), 419–422, doi:10.1126/science.1172133.
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because A offers it as the empirical counterpart, from commons governance, to a system producing the constraints that govern it. It bears on TERM-070 (organizational closure) and THEORY-2221 (regulation is second-order control), as endogenous production of the rules that govern a system.
+Registered Deferred, unread. Here because A offers it as the empirical counterpart, from commons governance, to a system producing the constraints that govern it. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and [THEORY-2221](../theory.d/THEORY-2221.md) (regulation is second-order control), as endogenous production of the rules that govern a system.
