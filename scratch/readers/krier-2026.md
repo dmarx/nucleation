@@ -31,4 +31,7 @@ Running notes of the delegated reader. Not a record entry.
 - Cited works held: LIT-848, LIT-905, LIT-2753, LIT-2325, LIT-1347, LIT-1541 (Active); LIT-3309, LIT-3359,
   LIT-3375, LIT-3277, LIT-3214 (Deferred); LIT-1613 (Unfetched); LIT-1656, LIT-529, LIT-430 (Unavailable).
 
-## Step 3: report (written to the scratchpad report.md)
+## Step 3: report returned to the lead (done)
+
+- Central THEORY candidate and two optional ones drafted; SYNTHESIS-074 judged a false positive;
+  "gradual disempowerment" is not revisited (only the title pun "Gradual Empowerment?").
