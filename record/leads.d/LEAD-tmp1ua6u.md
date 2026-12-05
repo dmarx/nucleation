@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'Add a relation registry and reusable field definitions to luria, and apply them to this record'
-version: 2
+version: 3
 stage: idea
 method:
 - operationalization
@@ -61,6 +61,29 @@ QUESTION names its converse `bearing` on 4 and not on SYNTHESIS or EXEC.
 Whether each difference is intended is for the migration's report, not
 this note.
 
+## Note of 2026-12-05: built in luria, waiting on a release
+
+At the owner's go-ahead of 2026-12-05, three luria pull requests:
+- dmarx/luria#424 (merged, released in 1.18.0): the opt-in lint class
+  `divergent-relations`. It found the converse drift that dmarx/nucleation#961
+  fixes.
+- dmarx/luria#426: an acknowledgement scoped to the converses it accepts.
+- dmarx/luria#427: the registry (`relations:`) and shared fields
+  (`fields:`, `use:`), expanded at load, with `luria upgrade
+  relation-registry`.
+
+Fired on a copy of this record's config, the upgrade registered 31
+relations and 5 shared fields, and cut 3,209 lines to 2,268. The result
+loaded to the same declarations. Two of the planner's assumptions were
+wrong on this record: a remote target (ANTH) and an intended `required`
+difference (`reviews`, per ADR-115). Both were found by the dry run's
+notes and fixed before the pull request opened.
+
+What remains is this record's migration. It waits for a luria release
+that carries #427, because a release without it would read the
+`relations:` table as nothing.
+
 ## History
 
 - v2 (2026-12-05): the luria issue opened.
+- v3 (2026-12-05): the luria work built; migration waits on a release.
