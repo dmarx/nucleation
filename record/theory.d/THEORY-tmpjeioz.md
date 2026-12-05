@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmpjeioz: Least authority is good modular design, so security is not a separable concern
 
-Mark S. Miller, Bill Tulloh and Jonathan S. Shapiro (2005), The Structure of Authority: Why Security Is Not a Separable Concern, in P. Van Roy (ed.), Multiparadigm Programming in Mozart/Oz, LNCS 3389, Springer (LIT-tmp4fxmo).
+Mark S. Miller, Bill Tulloh and Jonathan S. Shapiro (2005), The Structure of Authority: Why Security Is Not a Separable Concern, in P. Van Roy (ed.), Multiparadigm Programming in Mozart/Oz, LNCS 3389, Springer ([LIT-tmp4fxmo](../literature.d/LIT-tmp4fxmo.md)).
 
 ## The account, as expected
 
@@ -61,17 +61,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1400 (effective reach, not the objective, sets what an
+It corroborates [CLAIM-1400](../claims.d/CLAIM-1400.md) (effective reach, not the objective, sets what an
 optimizer can harm): on the expected account what a component can damage is
 bounded by the authority it holds, not by its intent or its code's
 correctness, and least authority is the means of setting that bound. That is
 the claim's thesis in software, reached independently, with authority
 bearing on harm through the reach it gives, as the claim's version 2 has it.
 
-Krier's THEORY-tmpc3kyj takes least authority from it as the code-level form
-of restricting an agent's action space. It is a neighbour of CLAIM-1620
+Krier's [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md) takes least authority from it as the code-level form
+of restricting an agent's action space. It is a neighbour of [CLAIM-1620](../claims.d/CLAIM-1620.md)
 (incomplete specification is no argument for unrestricted discretion) and
-CLAIM-1643 (competence and jurisdiction extend separately), which bound
+[CLAIM-1643](../claims.d/CLAIM-1643.md) (competence and jurisdiction extend separately), which bound
 authority apart from capability in institutions; no edge is written, since
 the account argues from program structure, not from either claim's premises.
 

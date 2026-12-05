@@ -47,7 +47,7 @@ summary: >-
 
 # THEORY-tmp32w25: Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment
 
-Dan Hendrycks (2023), Natural Selection Favors AIs over Humans, arXiv:2303.16200 (LIT-tmp1nuwf).
+Dan Hendrycks (2023), Natural Selection Favors AIs over Humans, arXiv:2303.16200 ([LIT-tmp1nuwf](../literature.d/LIT-tmp1nuwf.md)).
 
 ## The account, as expected
 
@@ -65,7 +65,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It rivals Krier's THEORY-tmpry1tn. Both accept that selection operates on AI
+It rivals Krier's [THEORY-tmpry1tn](THEORY-tmpry1tn.md). Both accept that selection operates on AI
 systems through competition; they cannot both be right about its direction.
 Hendrycks holds that competition favours selfish, less constrained agents
 even where people do the selecting, because such agents win for their
@@ -73,13 +73,13 @@ principals; Krier holds that selection has no intrinsic bias toward
 dominance and that the fitness criteria actually applied, developers'
 approval, consumers' demand and legal liability, favour bounded,
 instruction-following systems. One of them is wrong about what present
-markets reward, which is QUESTION-tmp56nff. Krier names Hendrycks as the
+markets reward, which is [QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md). Krier names Hendrycks as the
 account he argues against.
 
-It rivals THEORY-tmpry1zt (Boudry and Friederich), which answers it
+It rivals [THEORY-tmpry1zt](THEORY-tmpry1zt.md) (Boudry and Friederich), which answers it
 directly.
 
-It corroborates CLAIM-1359 (selection alone can make organizations converge
+It corroborates [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge
 on power) by a parallel argument: convergence on power through differential
 success under competition, needing no agent to reason its way there.
 Hendrycks's subjects are AI agents and the companies deploying them, so the
@@ -93,5 +93,5 @@ the work states this account.
 
 The known criticism, named as such: that satisfying the minimal conditions
 for selection does not fix which traits are selected, since people set much
-of the selective environment (THEORY-tmpry1zt; Krier). The paper's "selfish"
+of the selective environment ([THEORY-tmpry1zt](THEORY-tmpry1zt.md); Krier). The paper's "selfish"
 is functional, not a claim that AIs will have motives.

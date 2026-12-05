@@ -43,7 +43,7 @@ summary: >-
 
 # THEORY-tmpmrf8n: What evolution selects for depends on an ecosystem's rules: where encapsulation forbids theft, as in markets and designed computational systems, entities prosper by serving others
 
-Mark S. Miller and K. Eric Drexler (1988), Comparative Ecology: A Computational Perspective, in B. A. Huberman (ed.), The Ecology of Computation, North-Holland (LIT-tmpc2639).
+Mark S. Miller and K. Eric Drexler (1988), Comparative Ecology: A Computational Perspective, in B. A. Huberman (ed.), The Ecology of Computation, North-Holland ([LIT-tmpc2639](../literature.d/LIT-tmpc2639.md)).
 
 ## The account, as expected
 
@@ -61,13 +61,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmp56nff: it is the oldest of the readings that make
+It bears on [QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md): it is the oldest of the readings that make
 the direction of selection depend on the rules of the selective environment.
-Krier cites it for that point, and his THEORY-tmpry1tn (selection's
+Krier cites it for that point, and his [THEORY-tmpry1tn](THEORY-tmpry1tn.md) (selection's
 direction set by fitness criteria) develops it; the `extends` edge belongs
 on that entry, which this filing does not edit.
 
-It qualifies CLAIM-1359 (selection alone can make organizations converge on
+It qualifies [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge on
 power) without an edge: on the expected account selection converges on power
 where the environment lets entities take, and on service where it forbids
 taking. The claim's text does not cite it, so it is not written as `bounds`.
@@ -83,4 +83,4 @@ contrast between biological predation and market exchange under property
 rights is what it expects the paper to hold, and the details of the
 comparison are not stated here. Nor does it show that the institutions of AI
 development forbid the relevant kind of taking: that is an empirical
-question about present markets, QUESTION-tmp56nff.
+question about present markets, [QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md).

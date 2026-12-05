@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmpbiqut: Recursively self-improving software can be defined and classified, and its improvement faces limits
 
-Roman V. Yampolskiy (2015), From Seed AI to Technological Singularity via Recursively Self-Improving Software, arXiv:1502.06512 (LIT-tmpozj5a).
+Roman V. Yampolskiy (2015), From Seed AI to Technological Singularity via Recursively Self-Improving Software, arXiv:1502.06512 ([LIT-tmpozj5a](../literature.d/LIT-tmpozj5a.md)).
 
 ## The account, as expected
 
@@ -55,13 +55,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-Krier's THEORY-tmpry1tn sets this definition aside as the agent-located
+Krier's [THEORY-tmpry1tn](THEORY-tmpry1tn.md) sets this definition aside as the agent-located
 view: recursive improvement inside one persistent, self-modifying system,
 where Krier locates it in the wider R&D process. The two are not rivals: one
 defines the phenomenon, the other says where it occurs in present AI
 development, and Yampolskiy's definition can be true of software that does
-not now exist. It is a neighbour of CLAIM-1815 (recursive improvement
-without a weight update) and THEORY-1793 (self-referential agents improve,
+not now exist. It is a neighbour of [CLAIM-1815](../claims.d/CLAIM-1815.md) (recursive improvement
+without a weight update) and [THEORY-1793](THEORY-1793.md) (self-referential agents improve,
 sometimes regress), which concern improvement located outside a single
 model's code.
 

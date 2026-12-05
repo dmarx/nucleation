@@ -45,7 +45,7 @@ summary: >-
 
 # THEORY-tmpriib6: Advanced AI can be delivered as comprehensive services bounded in task, time and resources, without a unitary agent
 
-K. Eric Drexler (2019), Reframing Superintelligence: Comprehensive AI Services as General Intelligence, Technical Report, Future of Humanity Institute, University of Oxford (LIT-tmpdiw8i).
+K. Eric Drexler (2019), Reframing Superintelligence: Comprehensive AI Services as General Intelligence, Technical Report, Future of Humanity Institute, University of Oxford ([LIT-tmpdiw8i](../literature.d/LIT-tmpdiw8i.md)).
 
 ## The account, as expected
 
@@ -64,26 +64,26 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the account Krier's THEORY-tmpgsklh develops: Krier says he unpacks
+It is the account Krier's [THEORY-tmpgsklh](THEORY-tmpgsklh.md) develops: Krier says he unpacks
 Drexler's framework, and takes from it task-bounded services,
 superintelligence as a property of an ecosystem, and recursive improvement
-located in the wider R&D process. THEORY-tmpgsklh `extends` this account;
+located in the wider R&D process. [THEORY-tmpgsklh](THEORY-tmpgsklh.md) `extends` this account;
 the edge belongs on that entry, which this filing does not edit. Krier's
-THEORY-tmpry1tn draws its first clause, recursive improvement with no self,
+[THEORY-tmpry1tn](THEORY-tmpry1tn.md) draws its first clause, recursive improvement with no self,
 from the same source.
 
-It corroborates CLAIM-1400: on the expected account, bounding a service's
+It corroborates [CLAIM-1400](../claims.d/CLAIM-1400.md): on the expected account, bounding a service's
 task, time and resources bounds what it can do whatever its competence,
 which is independent support for reach rather than intelligence as what sets
 the harm an optimizer can do. It does not speak to the claim's further
 clause on the objective.
 
-It sets the scope of Bostrom's instrumental convergence (THEORY-2407,
-THEORY-2419) without rivalling it: Bostrom's thesis concerns agents pursuing
+It sets the scope of Bostrom's instrumental convergence ([THEORY-2407](THEORY-2407.md),
+[THEORY-2419](THEORY-2419.md)) without rivalling it: Bostrom's thesis concerns agents pursuing
 final goals, and Drexler's point is that services need not be such agents.
-It is a neighbour of CLAIM-1636 (model alignment as one service an
+It is a neighbour of [CLAIM-1636](../claims.d/CLAIM-1636.md) (model alignment as one service an
 organization consumes), which shares the vocabulary of services and not the
-argument, and of CLAIM-1815 (recursive improvement without a weight update).
+argument, and of [CLAIM-1815](../claims.d/CLAIM-1815.md) (recursive improvement without a weight update).
 
 ## What it does not show
 

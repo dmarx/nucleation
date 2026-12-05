@@ -13,8 +13,8 @@ line:
 summary: >-
   The assistant's, from the rivalry among readings, two of them expected
   readings filed at the owner's direction of 2026-12-05 ("file the expected
-  readings for the Krier works"): Hendrycks (THEORY-tmp32w25) against Boudry
-  and Friederich (THEORY-tmpry1zt) and Krier (THEORY-tmpry1tn). The wording
+  readings for the Krier works"): Hendrycks ([THEORY-tmp32w25](../theory.d/THEORY-tmp32w25.md)) against Boudry
+  and Friederich ([THEORY-tmpry1zt](../theory.d/THEORY-tmpry1zt.md)) and Krier ([THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md)). The wording
   is the assistant's (Claude, in this session), from its prior knowledge of
   those works; adopting it is the owner's call.
 ---
@@ -24,17 +24,17 @@ summary: >-
 
 ## Why it is a question
 
-THEORY-tmp32w25 (Hendrycks, expected) holds that competition among AI
+[THEORY-tmp32w25](../theory.d/THEORY-tmp32w25.md) (Hendrycks, expected) holds that competition among AI
 developers and agents favours selfish, less constrained agents, because they
-win for those who deploy them. THEORY-tmpry1zt (Boudry and Friederich,
-expected) and Krier's THEORY-tmpry1tn hold that selection has no intrinsic
+win for those who deploy them. [THEORY-tmpry1zt](../theory.d/THEORY-tmpry1zt.md) (Boudry and Friederich,
+expected) and Krier's [THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md) hold that selection has no intrinsic
 direction and takes it from the fitness criteria people set, which for AI
-include approval, demand and liability. THEORY-tmpmrf8n (Miller and Drexler,
+include approval, demand and liability. [THEORY-tmpmrf8n](../theory.d/THEORY-tmpmrf8n.md) (Miller and Drexler,
 expected) adds that an ecosystem's rules decide whether taking or serving
 pays. All grant that selection operates; they differ on what present and
 near markets reward, which is an empirical question none of them settles.
 
-CLAIM-1359 holds the organizational analogue, that selection alone can make
+[CLAIM-1359](../claims.d/CLAIM-1359.md) holds the organizational analogue, that selection alone can make
 organizations converge on power, and leaves the direction to the
 environment. An answer here would say whether the AI case is one where the
 environment pushes toward power or away from it.

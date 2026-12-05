@@ -43,7 +43,7 @@ summary: >-
 
 # THEORY-tmpry1zt: That AI development meets the minimal conditions for natural selection says little about which traits it favours, since humans largely set the selective environment
 
-Maarten Boudry and Simon Friederich (2024), The selfish machine? On the power and limitation of natural selection to understand the development of advanced AI, Philosophical Studies 182 (LIT-tmplzy89).
+Maarten Boudry and Simon Friederich (2024), The selfish machine? On the power and limitation of natural selection to understand the development of advanced AI, Philosophical Studies 182 ([LIT-tmplzy89](../literature.d/LIT-tmplzy89.md)).
 
 ## The account, as expected
 
@@ -60,16 +60,16 @@ work, which is unread.
 
 ## Bearing on the record
 
-It rivals THEORY-tmp32w25 (Hendrycks), the argument it was written against:
+It rivals [THEORY-tmp32w25](THEORY-tmp32w25.md) (Hendrycks), the argument it was written against:
 if the minimal conditions do not fix the traits selected, Hendrycks's
 inference from competition to selfishness fails as a general one.
 
-Krier's THEORY-tmpry1tn develops it: Krier cites it for selection having no
+Krier's [THEORY-tmpry1tn](THEORY-tmpry1tn.md) develops it: Krier cites it for selection having no
 intrinsic bias toward selfishness or dominance, its direction set by who
 sets the fitness criteria. The `extends` edge belongs on that entry, which
 this filing does not edit.
 
-It bears on QUESTION-tmp56nff, and qualifies CLAIM-1359 by analogy as
+It bears on [QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md), and qualifies [CLAIM-1359](../claims.d/CLAIM-1359.md) by analogy as
 Krier's reading does: the selectional route stands, its direction open.
 
 ## What it does not show

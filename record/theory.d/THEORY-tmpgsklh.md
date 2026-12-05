@@ -160,4 +160,3 @@ This account now `rivals` [THEORY-2398](THEORY-2398.md) (the control problem mus
 
 Not filed: a counter. A counter is a claim of the record's own, in the opposing voice, that `objects_to` another claim. Bostrom's accounts are readings (THEORY), not claims of the record, and no claim of the record states the unitary-agent position (only [CLAIM-1359](../claims.d/CLAIM-1359.md) cites these readings, for selection). A counter would first need that position filed as a claim, in Bostrom's voice, for the record's own claim to object to; that is the owner's call. The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-tmpriib6 THEORY-tmpk153j — Proposed; the expected readings of CAIS and agoric systems this account carries further -->

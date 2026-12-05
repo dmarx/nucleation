@@ -45,7 +45,7 @@ summary: >-
 
 # THEORY-tmpo8fdg: Machines, bureaucracies and markets are kindred artificial intelligences, so experience in governing the older two applies to the newest
 
-Richard Danzig (2022), Machines, Bureaucracies, and Markets as Artificial Intelligences, Center for Security and Emerging Technology, Georgetown University (LIT-tmpjmrri).
+Richard Danzig (2022), Machines, Bureaucracies, and Markets as Artificial Intelligences, Center for Security and Emerging Technology, Georgetown University ([LIT-tmpjmrri](../literature.d/LIT-tmpjmrri.md)).
 
 ## The account, as expected
 
@@ -63,14 +63,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1664 (so-called alignment is an organizational problem
+It corroborates [CLAIM-1664](../claims.d/CLAIM-1664.md) (so-called alignment is an organizational problem
 that precedes AI): on the expected account bureaucracies and markets already
 pose the problem machine intelligence poses, as intelligences of the same
 kind, which is independent support for the claim's first clause, from a
 policy analyst with no stake in the alignment discourse. Krier draws on it
-for that point within THEORY-tmpgsklh.
+for that point within [THEORY-tmpgsklh](THEORY-tmpgsklh.md).
 
-It bears on QUESTION-568, whether some alignment risks are distinctively
+It bears on [QUESTION-568](../questions.d/QUESTION-568.md), whether some alignment risks are distinctively
 artificial and separable from the organizational problem: Danzig's thesis is
 evidence against the novelty in kind the rival asserts, without answering
 for the specific family of risks the question names.
@@ -84,5 +84,5 @@ the work states this account.
 The argument is by analogy, and its known limit is where machine learning
 differs from the older two: speed, scale, the absence of human participants
 inside the process, and the opacity of learned models. Those differences are
-what QUESTION-568's rival rests on, so the reading cannot settle the
+what [QUESTION-568](../questions.d/QUESTION-568.md)'s rival rests on, so the reading cannot settle the
 question alone.

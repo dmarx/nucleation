@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmpk153j: Large open software systems can be coordinated as computational markets, with encapsulation standing to objects as property rights stand to persons
 
-Mark S. Miller and K. Eric Drexler (1988), Markets and Computation: Agoric Open Systems, in B. A. Huberman (ed.), The Ecology of Computation, North-Holland (LIT-tmplcvpk).
+Mark S. Miller and K. Eric Drexler (1988), Markets and Computation: Agoric Open Systems, in B. A. Huberman (ed.), The Ecology of Computation, North-Holland ([LIT-tmplcvpk](../literature.d/LIT-tmplcvpk.md)).
 
 ## The account, as expected
 
@@ -59,17 +59,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-It extends THEORY-841, Hayek's account of prices conveying dispersed
+It extends [THEORY-841](THEORY-841.md), Hayek's account of prices conveying dispersed
 knowledge, which the authors carry from economies to computation; Krier
 names Hayek among their inspirations.
 
-It is the second account Krier's THEORY-tmpgsklh develops ("agoric open
+It is the second account Krier's [THEORY-tmpgsklh](THEORY-tmpgsklh.md) develops ("agoric open
 systems"); the `extends` edge belongs on that entry, which this filing does
 not edit. Krier takes from it encapsulation as the boundary that lets
 components with diverse goals coordinate without one global objective.
 
-It is a neighbour of CLAIM-1664 (alignment as an organizational problem
-older than AI) and CLAIM-1640 (distributing alignment into separately
+It is a neighbour of [CLAIM-1664](../claims.d/CLAIM-1664.md) (alignment as an organizational problem
+older than AI) and [CLAIM-1640](../claims.d/CLAIM-1640.md) (distributing alignment into separately
 governable relations): it treats the coordination of many components as a
 problem of institutional design, but says nothing of alignment, so no edge
 is written.

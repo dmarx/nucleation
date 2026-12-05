@@ -116,4 +116,3 @@ in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md).
   self-improving agents is consistent with Krier's scepticism that the loop
   is closing, and does not test his account of where it sits.
 
-<!-- inactive-ok-file: THEORY-tmpry1zt THEORY-tmpmrf8n — Proposed; the expected readings this account carries further -->

@@ -41,7 +41,7 @@ summary: >-
 
 # THEORY-tmp02fk3: A singleton, a world order with one decision-making agency at the highest level, is a coherent and plausible long-run outcome that could arise by several routes
 
-Nick Bostrom (2006), What is a Singleton?, Linguistic and Philosophical Investigations 5(2) (LIT-tmpen1p4).
+Nick Bostrom (2006), What is a Singleton?, Linguistic and Philosophical Investigations 5(2) ([LIT-tmpen1p4](../literature.d/LIT-tmpen1p4.md)).
 
 ## The account, as expected
 
@@ -59,12 +59,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-Krier's THEORY-tmpgsklh holds that a singleton is conditional on design and
+Krier's [THEORY-tmpgsklh](THEORY-tmpgsklh.md) holds that a singleton is conditional on design and
 institutional choices, not a default of intelligence. The two can both be
 right: on the expected account Bostrom calls the singleton plausible and
 reachable by deliberate routes, including political ones, which is not a
 claim that intelligence produces it by default. No `rivals` edge is written.
-It is background to Bostrom's later readings (THEORY-2398, THEORY-2419),
+It is background to Bostrom's later readings ([THEORY-2398](THEORY-2398.md), [THEORY-2419](THEORY-2419.md)),
 where a superintelligent singleton is the case analysed.
 
 ## What it does not show

@@ -38,11 +38,11 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmpq8w7h THEORY-2407 THEORY-2380 THEORY-2430 CLAIM-1287 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-tmpq8w7h THEORY-2407 THEORY-2430 CLAIM-1287 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-tmpkdpl3: Sufficiently advanced goal-seeking systems tend, unless counteracted, toward basic drives of self-improvement, rationality, goal preservation, self-protection and resource acquisition
 
-Stephen M. Omohundro (2008), The Basic AI Drives, in P. Wang, B. Goertzel and S. Franklin (eds.), Artificial General Intelligence 2008, IOS Press (LIT-tmpq8w7h).
+Stephen M. Omohundro (2008), The Basic AI Drives, in P. Wang, B. Goertzel and S. Franklin (eds.), Artificial General Intelligence 2008, IOS Press ([LIT-tmpq8w7h](../literature.d/LIT-tmpq8w7h.md)).
 
 ## The account, as expected
 
@@ -61,13 +61,13 @@ work, which is unread.
 ## Bearing on the record
 
 It is the earlier statement of Bostrom's instrumental convergence
-(THEORY-2407), whose own text names Omohundro's drives as the thesis Bostrom
-developed; THEORY-2407 `extends` this account, an edge that belongs on that
+([THEORY-2407](THEORY-2407.md)), whose own text names Omohundro's drives as the thesis Bostrom
+developed; [THEORY-2407](THEORY-2407.md) `extends` this account, an edge that belongs on that
 entry, which this filing does not edit. Turner and colleagues' formal
-treatment of power-seeking in optimal policies (THEORY-2430) is a later,
+treatment of power-seeking in optimal policies ([THEORY-2430](THEORY-2430.md)) is a later,
 narrower result on the same theme.
 
-It rivals Krier's THEORY-tmpc3kyj. The two cannot both be right at one
+It rivals Krier's [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md). The two cannot both be right at one
 point: Omohundro holds that a sufficiently advanced goal-seeking system will
 tend to make itself a coherent expected-utility maximizer, and the drives
 follow from that; Krier holds that coherence arguments establish at most
@@ -81,9 +81,9 @@ the generality each claims, and a reading of both would settle whether
 Omohundro's "sufficiently advanced" already presupposes the persistence
 Krier names.
 
-It is a neighbour of CLAIM-1287 (narrow optimizers value weakening
+It is a neighbour of [CLAIM-1287](../claims.d/CLAIM-1287.md) (narrow optimizers value weakening
 constraints), whose mechanism it states for an artificial agent, and of
-CLAIM-1359's deliberative route; no edge is written, since both claims
+[CLAIM-1359](../claims.d/CLAIM-1359.md)'s deliberative route; no edge is written, since both claims
 concern institutions.
 
 ## What it does not show
