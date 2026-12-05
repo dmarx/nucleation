@@ -28,11 +28,11 @@ illustrates:
 summary: >-
   The episode of 2026-12-05 in which luria's rule that a chain walks one
   scheme forced the record's dialectic page from a chain to a templated
-  view (ADR-tmpbbq8x, ADR-tmpow325). Filed at the owner's word: "we
+  view ([ADR-tmpbbq8x](../decisions.d/ADR-tmpbbq8x.md), [ADR-tmpow325](../decisions.d/ADR-tmpow325.md)). Filed at the owner's word: "we
   should note the forced migration from chains to views as an example of
   a 'productive constraint' in action". The owner's phrase admits two
-  readings, filed as alternatives: CLAIM-tmpupmix (productive by refusing
-  the narrow fix) and CLAIM-tmp4zmw6 (enabling in TERM-234's sense, by
+  readings, filed as alternatives: [CLAIM-tmpupmix](../claims.d/CLAIM-tmpupmix.md) (productive by refusing
+  the narrow fix) and [CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md) (enabling in [TERM-234](../terms.d/TERM-234.md)'s sense, by
   keeping what a chain checks). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
@@ -55,13 +55,13 @@ summary: >-
    `denies` (CLAIM to THEORY), and two patterns, `denies_ground_of` and
    `denies_corroboration_of`, that turned "denies a reading this claim
    rests on" into a claim-to-claim step the chain could walk
-   (ADR-tmpbbq8x, dmarx/nucleation#976). The undercut had already needed
-   the same kind of pattern (ADR-061).
+   ([ADR-tmpbbq8x](../decisions.d/ADR-tmpbbq8x.md), dmarx/nucleation#976). The undercut had already needed
+   the same kind of pattern ([ADR-061](../decisions.d/ADR-061.md)).
 4. The assistant reported the refusal and the workaround. The owner:
    "regarding chains staying within one scheme: maybe we should swap out
    our chain invocations for templated views that support richer
    queries."
-5. The dialectic page became a view (ADR-tmpow325,
+5. The dialectic page became a view ([ADR-tmpow325](../decisions.d/ADR-tmpow325.md),
    dmarx/nucleation#977). It reads objections, undercuts and denials
    directly, adds a section of readings the record denies, and retires
    the three patterns. The chains that declare an `invariant` (`argument`,
@@ -74,14 +74,14 @@ summary: >-
 ## What it shows
 
 - The misfit (a claim denying a reading) was answered by amending the
-  grammar, as CLAIM-419 says such moves are. CLAIM-181's "forced into one"
+  grammar, as [CLAIM-419](../claims.d/CLAIM-419.md) says such moves are. [CLAIM-181](../claims.d/CLAIM-181.md)'s "forced into one"
   was what the workaround did: the denial was forced into a claim-to-claim
   step.
 - The constraint came from the tool, not the record's grammar. It refused
   the narrow amendment, and the general one, a view, came from the owner
   after the workaround made the rule's cost visible. It did not come from
-  the refusal alone (CLAIM-tmpupmix).
+  the refusal alone ([CLAIM-tmpupmix](../claims.d/CLAIM-tmpupmix.md)).
 - The rule was kept, not eroded. The chains that rely on it still check
-  what it guarantees (CLAIM-tmp4zmw6).
-- Unlike CLAIM-1234's cases, the misfit was answered inside the record
+  what it guarantees ([CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md)).
+- Unlike [CLAIM-1234](../claims.d/CLAIM-1234.md)'s cases, the misfit was answered inside the record
   with luria's existing view machinery, and luria itself did not change.

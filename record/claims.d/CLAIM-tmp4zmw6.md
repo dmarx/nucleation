@@ -28,8 +28,8 @@ summary: >-
   The alternative reading of the owner's word of 2026-12-05, "we should
   note the forced migration from chains to views as an example of a
   'productive constraint' in action": the constraint was productive as an
-  enabling constraint, in TERM-234's sense, by keeping what chains check,
-  not, or not only, by forcing a better design (CLAIM-tmpupmix). The two
+  enabling constraint, in [TERM-234](../terms.d/TERM-234.md)'s sense, by keeping what chains check,
+  not, or not only, by forcing a better design ([CLAIM-tmpupmix](CLAIM-tmpupmix.md)). The two
   readings are not exclusive, and the owner chooses which to keep. The
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
@@ -41,7 +41,7 @@ summary: >-
 
 ## The claim
 
-TERM-234 defines a constraint as "restrictive as a limit, and enabling
+[TERM-234](../terms.d/TERM-234.md) defines a constraint as "restrictive as a limit, and enabling
 where it stores work that later activity need not redo". Luria's rule
 restricted: `objects_to` could not reach THEORY. It also stores work.
 Because a chain walks one scheme, its `invariant` (`line` on claims,
@@ -51,7 +51,7 @@ not recomputed by each reader.
 
 Widening the dialectic chain to cross into THEORY would have kept the
 page but made it a chain whose members carry different fields. The rule
-refused that, and the migration (CASE-tmp5htrv, ADR-tmpow325) left the
+refused that, and the migration ([CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md), [ADR-tmpow325](../decisions.d/ADR-tmpow325.md)) left the
 checking chains as they were and moved only the page that checks nothing.
 
 ## Where it is weakest

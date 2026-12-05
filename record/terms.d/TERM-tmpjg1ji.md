@@ -16,10 +16,10 @@ line:
 - record-as-apparatus
 summary: >-
   The alternative reading of the owner's word of 2026-12-05, "productive
-  constraint probably merits a term": an umbrella over TERM-234's enabling
-  sense and the redirecting sense of TERM-tmpo1fi1, so that the two are
+  constraint probably merits a term": an umbrella over [TERM-234](TERM-234.md)'s enabling
+  sense and the redirecting sense of [TERM-tmpo1fi1](TERM-tmpo1fi1.md), so that the two are
   kinds of productive constraint, not a productive constraint and its
-  neighbour. If the owner keeps this one, DISTINCTION-tmp5vzyh separates
+  neighbour. If the owner keeps this one, [DISTINCTION-tmp5vzyh](../distinctions.d/DISTINCTION-tmp5vzyh.md) separates
   its two kinds. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
@@ -31,14 +31,14 @@ summary: >-
 ## What the definition does
 
 It names the class: constraints that pay for themselves. Its two kinds
-are TERM-234's enabling constraint, which stores work, and TERM-tmpo1fi1's
-redirecting one, which forces a more general answer. CASE-tmp5htrv may be
-both (CLAIM-tmp4zmw6, CLAIM-tmpupmix).
+are [TERM-234](TERM-234.md)'s enabling constraint, which stores work, and [TERM-tmpo1fi1](TERM-tmpo1fi1.md)'s
+redirecting one, which forces a more general answer. [CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md) may be
+both ([CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md), [CLAIM-tmpupmix](../claims.d/CLAIM-tmpupmix.md)).
 
 ## Against the narrow reading
 
-The broad term matches the phrase's ordinary use, and CLAIM-755's report
+The broad term matches the phrase's ordinary use, and [CLAIM-755](../claims.d/CLAIM-755.md)'s report
 of a conjecture that "productive constraints often have both" separations
 fits under it. The cost is that "productive" then adds nothing to
-"enabling" except the redirecting kind, which TERM-tmpo1fi1 names on its
+"enabling" except the redirecting kind, which [TERM-tmpo1fi1](TERM-tmpo1fi1.md) names on its
 own.

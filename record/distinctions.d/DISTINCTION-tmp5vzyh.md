@@ -37,9 +37,9 @@ date: '2026-12-05'
 line:
 - record-as-apparatus
 summary: >-
-  Filed with TERM-tmpo1fi1 at the owner's word of 2026-12-05, "productive
+  Filed with [TERM-tmpo1fi1](../terms.d/TERM-tmpo1fi1.md) at the owner's word of 2026-12-05, "productive
   constraint probably merits a term", to keep the new term apart from
-  TERM-234's enabling sense, which CLAIM-tmp4zmw6 applies to the same case.
+  [TERM-234](../terms.d/TERM-234.md)'s enabling sense, which [CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md) applies to the same case.
   No case on the record yet holds one side without the other. The wording
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
@@ -51,11 +51,11 @@ summary: >-
 
 ## The sides
 
-- **Enabling** (TERM-234): the benefit is in what goes on within the
+- **Enabling** ([TERM-234](../terms.d/TERM-234.md)): the benefit is in what goes on within the
   constraint. A closed vocabulary makes every later tag comparable. A
   chain that walks one scheme makes its line check meaningful for every
   run.
-- **Productive** (TERM-tmpo1fi1): the benefit is in the answer to a
+- **Productive** ([TERM-tmpo1fi1](../terms.d/TERM-tmpo1fi1.md)): the benefit is in the answer to a
   refused move. luria's refusal to let `objects_to` reach THEORY led,
   after a workaround and a review, to the dialectic view.
 
@@ -64,7 +64,7 @@ summary: >-
 A constraint can be enabling and never productive: nobody ever pushes on
 it. It could also be productive once and enabling of nothing: a rule that
 protects nothing still forces a better answer when someone tries to break
-it. The second is what CLAIM-tmp4zmw6's weakness raises, since the
+it. The second is what [CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md)'s weakness raises, since the
 dialectic chain declared no invariant. Collapsing the two would make
 every useful refusal look like stored work, and every stored work look
 like a forcing.

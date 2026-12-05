@@ -34,11 +34,11 @@ summary: >-
   One reading of the owner's word of 2026-12-05, "we should note the
   forced migration from chains to views as an example of a 'productive
   constraint' in action": productive by refusing the narrow fix. The
-  alternative reading is CLAIM-tmp4zmw6 (enabling, in TERM-234's sense);
+  alternative reading is [CLAIM-tmp4zmw6](CLAIM-tmp4zmw6.md) (enabling, in [TERM-234](../terms.d/TERM-234.md)'s sense);
   the two are not exclusive, and the owner chooses which to keep. The
   qualification, that the workaround came first and the general mechanism
   needed a review that saw its cost, is the assistant's, from the episode
-  (CASE-tmp5htrv). The wording is the assistant's (Claude, in this
+  ([CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
 
@@ -48,10 +48,10 @@ summary: >-
 
 ## The claim
 
-CLAIM-419 holds that a move the grammar cannot hold is answered by
+[CLAIM-419](CLAIM-419.md) holds that a move the grammar cannot hold is answered by
 amending the grammar. This claim is about which amendment. A constraint
 that refuses the narrowest one can push the answer toward a more general
-mechanism, but not by itself. In CASE-tmp5htrv luria refused to widen
+mechanism, but not by itself. In [CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md) luria refused to widen
 `objects_to` to THEORY, and the first answer was a workaround: a new
 relation and two patterns. The general mechanism, a view, came when the
 owner saw what the rule had forced and proposed it. The refusal made the
@@ -69,7 +69,7 @@ template.
 ## Where it is weakest
 
 One episode. The record has other refusals answered by workarounds that
-stayed. The undercut pattern (ADR-061) lasted until this episode, and
-CLAIM-181 names misfits "forced into one" category. The claim needs a
+stayed. The undercut pattern ([ADR-061](../decisions.d/ADR-061.md)) lasted until this episode, and
+[CLAIM-181](CLAIM-181.md) names misfits "forced into one" category. The claim needs a
 count over luria's refusals and how each was answered (see
 `defeated_if`).
