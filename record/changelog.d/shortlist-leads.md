@@ -12,6 +12,6 @@
   - the corrective-capacity results gathered and rechecked
     ([LEAD-tmpuhkp3](record/leads.d/LEAD-tmpuhkp3.md), 25);
   - the memory-schema result stated on its own ([LEAD-tmpa2fr7](record/leads.d/LEAD-tmpa2fr7.md), 40).
-- **A publication method for leads** (ADR-tmpyaxqj): a lead can be the
+- **A publication method for leads** ([ADR-tmpyaxqj](record/decisions.d/ADR-tmpyaxqj.md)): a lead can be the
   write-up of what the record holds as a bounded work. The corrective-capacity
   and memory-schema leads take it, and the backlog has a publication page.

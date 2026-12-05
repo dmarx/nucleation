@@ -48,6 +48,6 @@ bounded account they make together, with what it assumes.
 
 Its methods are publication, the bounded write-up A asks for, done with the
 write-manuscript skill, and formal, for the consolidation and rechecking
-that comes first (ADR-tmpyaxqj). [LEAD-252](LEAD-252.md)'s
+that comes first ([ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md)). [LEAD-252](LEAD-252.md)'s
 recomputation overlaps where these claims are among the manuscript's
 demonstrated claims.

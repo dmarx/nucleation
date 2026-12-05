@@ -10,9 +10,9 @@ summary: >-
   At the owner's request of 2026-12-05, `lead-methods` gains `publication`:
   a lead that writes up what the record already holds as a bounded work for
   readers outside it, such as a paper or a standalone note, done with the
-  write-manuscript skill (ADR-143). First applied to the two leads filed
+  write-manuscript skill ([ADR-143](ADR-143.md)). First applied to the two leads filed
   from A's research shortlist whose items A marked "Publication"
-  (LEAD-tmpuhkp3, LEAD-tmpa2fr7), which keep `formal` for the checking that
+  ([LEAD-tmpuhkp3](../leads.d/LEAD-tmpuhkp3.md), [LEAD-tmpa2fr7](../leads.d/LEAD-tmpa2fr7.md)), which keep `formal` for the checking that
   comes first. The backlog gains a publication page. Rejected: filing
   publication work under `formal`, and keeping it out of the leads, as work
   on a manuscript rather than on the record. The wording is the
@@ -23,7 +23,7 @@ summary: >-
 
 ## Context
 
-A lead's `method` says what kind of work it is (ADR-109): reading,
+A lead's `method` says what kind of work it is ([ADR-109](ADR-109.md)): reading,
 conceptual, formal, empirical, historical or operationalization. A's
 research shortlist of 2026-12-04 marked two of its items "Publication":
 consolidating the corrective-capacity results into a bounded work, and
@@ -37,14 +37,14 @@ filed as `formal`, which named only the checking. The owner asked on
 - **`publication`** joins `lead-methods`: write up what the record
   already holds as a bounded work for readers outside it, such as a paper,
   an article or a standalone note. The writing follows the write-manuscript
-  skill (ADR-143), which keeps the draft as a view over the record's
+  skill ([ADR-143](ADR-143.md)), which keeps the draft as a view over the record's
   argument in `scratch/manuscripts/`.
 - **It is about writing, not finding out.** A publication lead advances the
   entries it presents. The checking a write-up needs first (rederiving,
   rerunning, reading what it must cite) is a second method on the same
   lead, or a lead of its own.
-- **First application.** LEAD-tmpuhkp3 (the corrective-capacity results)
-  and LEAD-tmpa2fr7 (the memory-schema result) take `publication` first,
+- **First application.** [LEAD-tmpuhkp3](../leads.d/LEAD-tmpuhkp3.md) (the corrective-capacity results)
+  and [LEAD-tmpa2fr7](../leads.d/LEAD-tmpa2fr7.md) (the memory-schema result) take `publication` first,
   and keep `formal`. No other Open lead is a write-up; a search of their
   titles for writing words found none.
 - **The backlog** renders a page per method, so `docs/backlog/publication.md`
@@ -66,6 +66,6 @@ filed as `formal`, which named only the checking. The owner asked on
 - A publication lead's delegation is judged like any other. Drafting from
   the record is work an agent can do. Choosing a venue, or adopting the
   text, is the owner's, and as with any lead that is not a step of it
-  (ADR-tmpgofzs).
+  ([ADR-tmpgofzs](ADR-tmpgofzs.md)).
 - A publication lead is Done when the draft exists and is filed. What
   becomes of it outside the record is not the lead's.
