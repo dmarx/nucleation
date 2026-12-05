@@ -22,7 +22,7 @@ tags:
 - agency
 date: '2026-12-04'
 source:
-- LIT-3480
+- LIT-3484
 summary: >-
   Colas, Karch, Moulin-Frier and Oudeyer, language and culture
   internalization for autotelic AI (2022). The account the record expects
@@ -55,3 +55,12 @@ It is a comparator for [CLAIM-1445](../claims.d/CLAIM-1445.md) and [CLAIM-1352](
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. A proposal for design; it does not show that internalized goals are maintained by the agent rather than its training arrangement.
+
+## Note of 2026-12-05: source moved to the surviving registration
+
+The work was registered twice, as LIT-3480 and LIT-3484. LIT-3480 is
+retired as Superseded by LIT-3484, and this account's source moves with it.
+LIT-3484 has been read, and THEORY-2448 is the reading drawn from it; this
+account was anticipated before that reading. Whether to retire this account
+in THEORY-2448's favour is the owner's call. The wording is the assistant's
+(Claude, in this session).
