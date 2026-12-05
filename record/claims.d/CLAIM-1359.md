@@ -107,3 +107,9 @@ colleagues' formal results on optimal policies ([THEORY-2430](../theory.d/THEORY
 Gallow's criticism of instrumental convergence ([LIT-3455](../literature.d/LIT-3455.md)). Nelson and
 Winter, and Cyert and March's behavioural theory of the firm, which A also
 cites, are not registered: their publishers' pages put up bot checks.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpry1tn — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Qualifies, no edge. Krier (2026), read in full (NOTE-tmp399dn), filed as THEORY-tmpry1tn, holds that "selection itself has no intrinsic bias toward selfishness, dominance, or aggression: what traits get selected for depends entirely on who or what sets the fitness criteria" (p.17), and with Hayek that "power maximisation" is "often being favoured in autocratic and centralized command structures" (p.18). That leaves this claim's selectional route intact, since it says only that selection "can" converge on power, and his market argument is itself selectional: an undifferentiated lab is "selected out of economic competition" (p.13). What it qualifies is the direction: on Krier's account it depends on the selection environment, which the claim does not specify. His subjects are AI systems selected by developers and markets, not organizations, so the bearing is by analogy. No change to the claim.

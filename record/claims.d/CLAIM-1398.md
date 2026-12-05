@@ -195,3 +195,7 @@ that is [CLAIM-1808](CLAIM-1808.md). The drafts add the Wells Fargo enforcement 
 evidence; the report's URL returned 404 and it is not registered. A's
 extension to the market for access to people's development is
 [CLAIM-1810](CLAIM-1810.md).
+
+## Note of 2026-12-05: Krier (2026), read
+
+An analogy with the opposite valence, no edge. Krier (2026), read in full (NOTE-tmp399dn), likewise sets AI beside corporations and markets: "We already govern a world of superintelligent systems such as markets, corporations, legal institutions, and bureaucracies. None of these systems are 'naturally aligned'" (p.9). Where this claim finds the paperclip problem already afflicting society through corporations, Krier finds those systems already steerable "partly as a result of their modularity and boundedness" (p.9). The two agree that the problem is not new with AI and disagree on how well it is being met. The paper does not take up the attention economy or any case the claim names.

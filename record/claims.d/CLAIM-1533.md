@@ -73,3 +73,7 @@ about 18%, is right (2/8 and 13/11). The numbers are stipulated.
 That the producer's choice is wrong for the producer. It is the
 organization's loss; whether the producer bears any of it later (through
 reputation, or the trust of [CLAIM-1528](CLAIM-1528.md)) is outside the model.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full (NOTE-tmp399dn), relies on "verifying observable behaviours" and on separating producing agents from "monitoring or adversarial auditor agents" (pp.8, 22), and names "verification bottlenecks" among the limits on centralization (pp.10, 12). He does not consider who bears the cost of verification. This claim's externality, a producer rewarded for submissions verifying less than the organization needs, is a reason his verification layer may be under-supplied with no one at fault.
