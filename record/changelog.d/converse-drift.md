@@ -11,8 +11,8 @@
 
 ### Added
 
-- `lint.divergent_relations` is on, with `supports` acknowledged: it is one
-  derived field read off two primary relations. The check reports a field
-  declared as different relations on different schemes (luria #424). It
-  takes effect when the record's pinned luria includes it, and is ignored
-  until then.
+- `lint.divergent_relations` is on (luria 1.19). It reports a reference
+  field declared as different relations on different schemes. `supports`
+  is acknowledged for its two converses, `grounds` and `rests_on`: it is
+  one derived field read off two primary relations. A third converse on
+  it would still be reported.
