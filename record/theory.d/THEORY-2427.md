@@ -24,6 +24,8 @@ tags:
 date: '2026-12-04'
 source:
 - LIT-3446
+rivals:
+- THEORY-tmpgsklh
 summary: >-
   Bostrom, ethical issues in advanced artificial intelligence (2003). The
   account the record expects to draw from the work, attributed at the
@@ -62,3 +64,9 @@ That the work states it, until the work is read; whatever rests on it is as prov
 <!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
 
 Contradicts the frame, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), does not cite this paper, but denies its premise: that advanced AI is an individual agent with a given top goal whose initial structure is decisive. On his account ([THEORY-tmpgsklh](THEORY-tmpgsklh.md)) intelligence is a resource organized into task-bounded services, and "Agent AIs do not necessarily unify into an unconstrainable optimization process" (p.24). That is the caveat this entry already flags. The promote_when, a reading of Bostrom's paper, is untouched.
+
+## Note of 2026-12-05: rivals set at the owner's direction
+
+<!-- inactive-ok-file: THEORY-tmpgsklh THEORY-tmpc3kyj — Proposed; the Krier readings this note names -->
+
+Rivals THEORY-tmpgsklh (Krier 2026). This account treats a superintelligence as one agent whose top goal governs what it does to its surroundings; Krier denies that advanced AI is such an agent, and treats goals as properties of bounded tasks set by a harness. Both cannot be right about what kind of thing the system is. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other (ADR-022); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).
