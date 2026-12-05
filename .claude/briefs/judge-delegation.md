@@ -1,6 +1,6 @@
 ---
 name: judge-delegation
-version: 2
+version: 3
 status: current
 purpose: >-
   Judge, for each of a list of LEADs, whether an LLM agent could carry it out alone, start to finish (`delegation: agent`), or a step needs a person (`delegation: human`), and write the field, in a shared tree.
@@ -12,7 +12,9 @@ used:
     ADR-tmpgofzs: 179 agent, 172 human, 106 marked unsure. The workers
     split on three cases the brief left open (a lead already partly run,
     a Deferred commercial book, compute), and the lead reconciled five
-    leads to the rules v2 states.
+    leads to the rules v2 states. In review the owner ruled that a
+    reading-only lead is an agent's, and 49 reading-only leads judged
+    `human` were changed to `agent` (v3).
 ---
 
 <!-- .claude/briefs/judge-delegation.md -->
@@ -56,11 +58,11 @@ agent in a cloud session, with a shell, Python, ordinary compute, the
 record, and lawful access to the open web, do it with no person's help?
 `agent` only if every step passes. Otherwise `human`.
 
-- **Reading.** `agent` when the works are on arXiv, have an open copy, or
-  are registered `Deferred` with no sign that a copy is out of reach (the
-  owner's own example). `human` when a work it needs is `Unfetched` or
-  `Unavailable`, or its status note says only the owner can supply a copy,
-  or the lead says the owner will paste or upload it.
+- **Reading.** A lead whose only method is `reading` is `agent`, whatever
+  the standing of its works (the owner's ruling of 2026-12-05). Reaching a
+  lawful copy is part of the agent's work; when none is reached, the
+  worker asks the owner for one, and that request does not make the lead
+  `human`. A lead with other methods besides reading is judged by them.
 - **Formal and conceptual** (a proof, a derivation, a model, a
   distinction, a construction): `agent`, unless a step is an owner's
   ruling or judgement the lead reserves to the owner.
@@ -83,10 +85,6 @@ record, and lawful access to the open web, do it with no person's help?
   `human`. When real work an agent could do remains, `agent`, even if the
   owner will also have a choice to make: adopting a result is not a step of
   the lead, or every lead would be `human`.
-- **A `Deferred` work that is a commercial book or a paywalled paper** with
-  no open copy noted counts as out of reach: `human`, unsure. A Deferred
-  work on arXiv, in an open-access venue, or with an author's copy noted is
-  reachable.
 - **Compute.** A session has CPUs and no GPU. Training or fine-tuning
   beyond a small model, or runs that take GPU-hours, are `human`, unsure.
 - **"A second coder" or "a rater"** with nothing saying a person is meant
@@ -107,5 +105,8 @@ makes it the agent's). Then reply in under 40 lines: the counts, every
 - v2 (2026-12-05): rules for a partly run lead, a Deferred commercial
   work, compute and an unspecified second coder, after the first run's
   workers split on them.
+- v3 (2026-12-05): a reading-only lead is `agent`, at the owner's review
+  comment "reading-only LEADs get 'agent' delegation"; the rule on a
+  Deferred commercial work is dropped.
 
 - v1 (2026-12-05): written for the sweep after ADR-tmpgofzs.

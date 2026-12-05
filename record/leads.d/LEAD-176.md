@@ -11,7 +11,7 @@ history:
   note: >-
     A dated note saying what LEAD-176's worker did and what remains. Status and stage unchanged.
 stage: idea
-delegation: human
+delegation: agent
 urgency: medium
 method:
 - reading

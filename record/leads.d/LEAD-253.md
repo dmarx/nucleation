@@ -6,7 +6,7 @@ formerly:
 title: 'Read originalism''s, unitary executive theory''s and conservatism''s defenders in their own statements, to check the strawman marks on the exchange''s three critiques and the three objections filed against them'
 version: 1
 stage: idea
-delegation: human
+delegation: agent
 method:
 - reading
 tags:

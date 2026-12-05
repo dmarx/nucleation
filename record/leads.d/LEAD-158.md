@@ -6,7 +6,7 @@ formerly:
 title: 'Read the works on the objectivity of relational norms, with Leffler on constitutivism as the adversarial test'
 version: 1
 stage: idea
-delegation: human
+delegation: agent
 urgency: medium
 method:
 - reading

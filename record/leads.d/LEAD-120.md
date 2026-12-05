@@ -6,7 +6,7 @@ formerly:
 title: 'Read the contact works and search for single studies that contrast extended with direct contact, or the order of cooperation and debate'
 version: 2
 stage: idea
-delegation: human
+delegation: agent
 urgency: medium
 method:
 - reading

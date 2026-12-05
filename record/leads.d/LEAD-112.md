@@ -6,7 +6,7 @@ formerly:
 title: 'Find cases where access and experience come apart and each kind of evidence follows one of them: superblindsight, inconspicuous rivalry recorded intracranially, a marker accepted in advance'
 version: 2
 stage: idea
-delegation: human
+delegation: agent
 urgency: high
 method:
 - reading

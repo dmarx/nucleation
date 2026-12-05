@@ -54,10 +54,11 @@ proceed without them.
   do remains, it is `agent`, even if the owner will also choose among the
   results: adopting a result is not a step of the lead, and counting it
   would make every lead `human`.
-- **A reading needs works an agent can lawfully fetch.** A Deferred work
-  that is a commercial book or a paywalled paper with no open copy noted
-  counts as out of reach. So the owner's example, "reading deferred work",
-  is `agent` when those works are open, as an arXiv preprint is.
+- **A reading-only lead is `agent`** (the owner's review comment of
+  2026-12-05: "reading-only LEADs get 'agent' delegation"). Reaching a
+  lawful copy is part of the work; a worker that reaches none asks the
+  owner for one, and that request does not make the lead `human`. A lead
+  that also has another method is judged by that method's steps.
 - **The views use it.** The backlog's front page opens with the most
   pressing Open leads marked `agent`, across methods. Each method page has
   a delegation column.

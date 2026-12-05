@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmptupsj
 title: 'Read the communicative accounts of emotion against the claim reading'
 stage: idea
-delegation: human
+delegation: agent
 urgency: medium
 method:
 - reading

@@ -6,7 +6,7 @@ formerly:
 title: 'Read the meta-analysis of procedural skill retention and decay'
 version: 1
 stage: idea
-delegation: human
+delegation: agent
 urgency: high
 method:
 - reading

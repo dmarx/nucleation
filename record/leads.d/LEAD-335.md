@@ -6,7 +6,7 @@ formerly:
 title: Read the arguments that future knowledge cannot be predicted
 version: 1
 stage: idea
-delegation: human
+delegation: agent
 method:
 - reading
 tags:

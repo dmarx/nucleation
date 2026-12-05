@@ -6,7 +6,7 @@ formerly:
 title: 'Read the works on remedies and correction, Levinson first'
 version: 2
 stage: idea
-delegation: human
+delegation: agent
 urgency: medium
 method:
 - reading
