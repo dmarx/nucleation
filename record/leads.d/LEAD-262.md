@@ -6,6 +6,7 @@ formerly:
 title: 'Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - formal

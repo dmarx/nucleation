@@ -6,6 +6,7 @@ formerly:
 title: 'Test dependency against division of labour by the capability trajectory under withdrawal, in a microbial co-culture whose supplied metabolite can be removed'
 version: 1
 stage: costed
+delegation: human
 urgency: high
 method:
 - reading

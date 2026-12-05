@@ -6,6 +6,7 @@ formerly:
 title: 'Build resource-bounded profiles of two organizations matched on their ordinary trajectories, under nested probe families and a pair of observing and acting budgets, and find whether and at which budget the profiles tell them apart'
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 tags:

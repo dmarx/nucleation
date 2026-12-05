@@ -6,6 +6,7 @@ formerly:
 title: 'Price the recurrence of learned accommodation: two populations meeting one recurring conflict, one settling it locally and one escalating every instance at the per-encounter price already fitted, with the break-even counted against the cost of forming the relation and a population whose conflict admits no stable accommodation as the control'
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 tags:

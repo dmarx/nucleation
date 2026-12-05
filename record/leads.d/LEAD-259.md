@@ -6,6 +6,7 @@ formerly:
 title: 'Read the works on associative obligation and fair play, for whether membership in a cooperative scheme grounds obligations of its own'
 version: 1
 stage: idea
+delegation: human
 method:
 - reading
 tags:

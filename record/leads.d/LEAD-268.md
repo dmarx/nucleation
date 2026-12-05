@@ -6,6 +6,7 @@ formerly:
 title: 'Let directed tolerances and the conditions of a grant be learned from the history of interaction, extending the forager that learns its own warning signs, and test whether learned tolerances do anything a fixed threshold does not'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:

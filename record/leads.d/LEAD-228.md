@@ -8,6 +8,7 @@ title: Operationalize harmonious integration's three conjuncts, viability, accom
   accommodation not reducible to the other two
 version: 1
 stage: idea
+delegation: agent
 method:
 - operationalization
 - formal

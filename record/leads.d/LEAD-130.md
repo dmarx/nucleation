@@ -6,6 +6,7 @@ formerly:
 title: 'Read the works on epistemic oppression and exploitation'
 version: 1
 stage: idea
+delegation: human
 urgency: high
 blocked_on:
 - 'copies of the works behind PhilArchive and SSRN, which the owner must supply; the others can be read now'

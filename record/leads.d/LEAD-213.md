@@ -15,6 +15,7 @@ history:
     protocols for the judgement LEAD-201 and LEAD-204 leave open; the other
     is LEAD-214. Which to adopt is ARG-028's open dispute and the owner's call.
 stage: specified
+delegation: human
 urgency: medium
 method:
 - empirical

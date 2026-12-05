@@ -6,6 +6,7 @@ formerly:
 title: "Read the work on biodiversity and ecosystem functioning, similarity-sensitive diversity measures and diverse problem-solving groups, and set what it found against the thesis that diversity generally measures an ecosystem's richness"
 version: 1
 stage: idea
+delegation: agent
 urgency: low
 method:
 - reading

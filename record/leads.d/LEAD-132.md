@@ -6,6 +6,7 @@ formerly:
 title: 'Measure the real-money cost of a standardized loot-box reward across a game''s releases, against the economic weight of its high spenders'
 version: 1
 stage: specified
+delegation: human
 urgency: medium
 method:
 - empirical

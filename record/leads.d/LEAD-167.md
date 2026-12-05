@@ -13,6 +13,7 @@ history:
     (CASE-320, CLAIM-884); what remains is listed. Status and
     stage unchanged.
 stage: idea
+delegation: human
 urgency: high
 method:
 - formal

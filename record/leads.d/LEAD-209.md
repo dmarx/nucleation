@@ -26,6 +26,7 @@ history:
     (a penetration depth λ) beside the symmetry-breaking field; the
     flock's observables named. The plan and status are unchanged.
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical

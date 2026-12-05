@@ -6,6 +6,7 @@ formerly:
 title: 'Measure how much of the owner''s originating turn each settled claim retains, judged blind in a metric fixed in advance, to tell entries whose content was copied exactly from entries contracted onto the record''s conventions'
 version: 1
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

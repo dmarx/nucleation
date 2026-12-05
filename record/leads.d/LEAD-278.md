@@ -6,6 +6,7 @@ formerly:
 title: 'Extend the propagandist model of Weatherall, O''Connor and Bruner so that policy makers pass on to newcomers the rule by which they choose or weight the studies they hear, remove the propagandist after a time, and test whether the false belief persists, separating an externally maintained epistemic distortion from an internally reproduced limitation'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:

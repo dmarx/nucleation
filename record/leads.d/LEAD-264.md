@@ -6,6 +6,7 @@ formerly:
 title: 'Read the published rivals of memetic nucleation, complex contagion, cultural attraction and dual-inheritance cultural evolution, for the threshold baseline a nucleation study must beat and the transmission models a seed thesis must exclude'
 version: 1
 stage: idea
+delegation: human
 method:
 - reading
 tags:

@@ -6,6 +6,7 @@ formerly:
 title: 'Run the cross of topic and act, with a behavioural uptake predictor against a fidelity-rating criterion'
 version: 1
 stage: specified
+delegation: human
 urgency: medium
 method:
 - empirical

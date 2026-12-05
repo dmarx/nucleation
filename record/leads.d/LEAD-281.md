@@ -6,6 +6,7 @@ formerly:
 title: "Define a metric on the record's argument graph and compute routes through it, testing whether the routes an editor proposes are walks on the graph's typed edges and how far they are from the shortest"
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 - operationalization

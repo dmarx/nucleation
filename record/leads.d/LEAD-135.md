@@ -6,6 +6,7 @@ formerly:
 title: 'Run individuation by probing at rising budgets'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

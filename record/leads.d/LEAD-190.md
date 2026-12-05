@@ -6,6 +6,7 @@ formerly:
 title: 'Simulate the population comparisons the authority-grant claims name: role-indexed against scalar grants, and operators bound by the two grant conditions'
 version: 1
 stage: specified
+delegation: human
 urgency: medium
 method:
 - formal

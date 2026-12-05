@@ -6,6 +6,7 @@ formerly:
 title: 'Extend perspective transplantation to memes: transfer chosen memes between matched populations and test whether characteristic response profiles, their blind spots included, are reproduced when evidence is held fixed and its source, medium and implications are varied'
 version: 1
 stage: idea
+delegation: agent
 urgency: low
 method:
 - empirical

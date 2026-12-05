@@ -6,6 +6,7 @@ formerly:
 title: 'Test in a repeated-judgement task whether an anchor''s or a frame''s influence persists after it is withdrawn and challenged, depends on the path by which later evidence arrives and transfers to judgements it never touched, to tell anchoring by nucleation from insufficient adjustment and selective accessibility'
 version: 1
 stage: idea
+delegation: human
 urgency: low
 method:
 - empirical

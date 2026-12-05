@@ -6,6 +6,7 @@ formerly:
 title: "Generate a coverage report of the record's lines against its works, giving for each view the entries it draws on with their standings, whether it has been reviewed, and its missing dependencies, unsupported joins and unchecked overlaps"
 version: 1
 stage: idea
+delegation: human
 method:
 - operationalization
 tags:

@@ -17,6 +17,7 @@ history:
     across compared checkpoints; and the sampler's settling is checked
     (App. H), since an unsettled sampler underestimates.
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - empirical

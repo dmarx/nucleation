@@ -6,6 +6,7 @@ formerly:
 title: 'Vary the direction of a social attribution while holding its stated grounds fixed, and estimate the part of each person''s response that reverses with the attribution, to tell conformity and defiance, which share it, from a response governed by the grounds'
 version: 2
 stage: idea
+delegation: human
 method:
 - empirical
 - operationalization

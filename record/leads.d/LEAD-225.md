@@ -9,6 +9,7 @@ title: 'Tell the structural and the regime-relative answers apart on an industri
   horizon'
 version: 1
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - empirical
