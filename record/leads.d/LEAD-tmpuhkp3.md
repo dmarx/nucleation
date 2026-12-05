@@ -25,7 +25,7 @@ summary: >-
   of organizational-origins-of-misalignment, publication: "Consolidate
   the existing formal results into a bounded work." Filed at the owner's
   word of 2026-12-05 ("file and sweep the leads"), with the priority its
-  tier gives under ADR-tmpd32ny. The wording of the plan is the
+  tier gives under [ADR-tmpd32ny](../decisions.d/ADR-tmpd32ny.md). The wording of the plan is the
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -36,10 +36,10 @@ summary: >-
 ## What it would do
 
 Gather the results the outline's Appendix Q holds on corrective capacity:
-CLAIM-705's ceiling on timely challenges, CLAIM-704 on scheduling under
-overload, with the event-level simulation; CLAIM-732's chain; CLAIM-724's
-two-route example; CASE-287's hazard curve; CLAIM-716's bargaining numbers;
-and CLAIM-1624's queueing run. Put them in one notation, recheck each
+[CLAIM-705](../claims.d/CLAIM-705.md)'s ceiling on timely challenges, [CLAIM-704](../claims.d/CLAIM-704.md) on scheduling under
+overload, with the event-level simulation; [CLAIM-732](../claims.d/CLAIM-732.md)'s chain; [CLAIM-724](../claims.d/CLAIM-724.md)'s
+two-route example; [CASE-287](../cases.d/CASE-287.md)'s hazard curve; [CLAIM-716](../claims.d/CLAIM-716.md)'s bargaining numbers;
+and [CLAIM-1624](../claims.d/CLAIM-1624.md)'s queueing run. Put them in one notation, recheck each
 derivation and rerun each simulation from its kept script, and state the
 bounded account they make together, with what it assumes.
 
@@ -47,6 +47,6 @@ bounded account they make together, with what it assumes.
 
 The record has no lead method for writing up results. This lead is filed as
 formal for the consolidation and rechecking, which is the part the record
-can do; turning it into a paper is the write-manuscript skill's. LEAD-252's
+can do; turning it into a paper is the write-manuscript skill's. [LEAD-252](LEAD-252.md)'s
 recomputation overlaps where these claims are among the manuscript's
 demonstrated claims.

@@ -18,13 +18,13 @@ advances:
 summary: >-
   From A's research audit of 2026-12-04 (the turn re-auditing the
   program's open problems), section 7, its priority shortlist:
-  "Stewardship literature and objections", P1, CLAIM-1700, literature:
+  "Stewardship literature and objections", P1, [CLAIM-1700](../claims.d/CLAIM-1700.md), literature:
   "Establish novelty and adequacy of the normative argument." A adds:
   "The major remaining work is to test the normative argument against
   existing literature in professional ethics, epistemic dependence,
   collective responsibility, maintenance, and repair." Filed at the
   owner's word of 2026-12-05 ("file and sweep the leads"), with the
-  priority its tier gives under ADR-tmpd32ny. The wording of the plan is
+  priority its tier gives under [ADR-tmpd32ny](../decisions.d/ADR-tmpd32ny.md). The wording of the plan is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -37,7 +37,7 @@ summary: >-
 Search the five literatures A names for an argument that a provider owes
 later providers the grounds they will need, and for objections to one.
 Register what is found, read what can be lawfully reached, and say for
-CLAIM-1700 whether its split, reduction in ground but not in content, is
+[CLAIM-1700](../claims.d/CLAIM-1700.md) whether its split, reduction in ground but not in content, is
 anticipated, contradicted or new.
 
 ## What is not yet settled

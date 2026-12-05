@@ -20,10 +20,10 @@ advances:
 summary: >-
   From A's research audit of 2026-12-04 (the turn re-auditing the
   program's open problems), section 7, its priority shortlist:
-  "Constitutional amendment and precedence", P1, QUESTION-566,
+  "Constitutional amendment and precedence", P1, [QUESTION-566](../questions.d/QUESTION-566.md),
   theoretical: "Specify the two orders and their interaction." Filed at
   the owner's word of 2026-12-05 ("file and sweep the leads"), with the
-  priority its tier gives under ADR-tmpd32ny. The wording of the plan is
+  priority its tier gives under [ADR-tmpd32ny](../decisions.d/ADR-tmpd32ny.md). The wording of the plan is
   the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -32,7 +32,7 @@ summary: >-
 
 ## What it would do
 
-Take the four layers of QUESTION-566 (protected requirements, constitutional
+Take the four layers of [QUESTION-566](../questions.d/QUESTION-566.md) (protected requirements, constitutional
 principles, operating rules, delegated working procedures) and define two
 relations over them: which layer may amend which, and which prevails when
 two conflict. Say whether either must be a total order, whether the two must
