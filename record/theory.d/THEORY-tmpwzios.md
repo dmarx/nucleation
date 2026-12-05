@@ -25,11 +25,14 @@ tags:
 date: '2026-12-05'
 source:
 - LIT-tmp90ofa
+bears_on:
+- QUESTION-458
 summary: >-
   Jayshree et al. (2026), read in full ([NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)). The account is the
   authors'; the wording is the assistant's (Claude, in this session). On
-  [QUESTION-458](../questions.d/QUESTION-458.md) it is a parallel from agent supervision, filed as a dated
-  note there with no edge.
+  [QUESTION-458](../questions.d/QUESTION-458.md) it is evidence from agent supervision on the second
+  half, by the owner's ruling of 2026-12-05 ("treat it as evidence, add
+  the bears_on"); it was first filed as a parallel with no edge.
 ---
 
 # THEORY-tmpwzios: A record of why each failure happened, applied by an explicit rule, calibrates long-horizon trust in agents better than outcome history

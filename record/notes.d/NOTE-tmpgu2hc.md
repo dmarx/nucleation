@@ -103,12 +103,14 @@ over- and under-distrust; true-cause and inferred-cause rules.
 
 ## Bearing on the record
 
-- **[QUESTION-458](../questions.d/QUESTION-458.md) (parallel, no edge).** The paper tests, in agent
-  supervision, the shape of the question's second half: whether a change
-  coupled to its recorded reason and to an explicit rule does work that
-  the change without them does not. The recorded reason alone helps
-  unevenly, and the rule does most of the work. It is not a test of schema
-  evolution, so it is filed as a note, not as evidence.
+- **[QUESTION-458](../questions.d/QUESTION-458.md) (evidence, by the owner's ruling).** The paper
+  tests, in agent supervision, the shape of the question's second half:
+  whether a change coupled to its recorded reason and to an explicit rule
+  does work that the change without them does not. The recorded reason
+  alone helps unevenly, and the rule does most of the work. It is not a
+  test of schema evolution. It was first filed as a parallel with no edge;
+  the owner ruled on 2026-12-05 to treat it as evidence, and the THEORY
+  `bears_on` the question.
 - **[CLAIM-277](../claims.d/CLAIM-277.md) (contrast, no edge).** That claim makes trust the regularity
   of grants that policies earn "by being right often", an outcome history.
   The paper finds outcome-only trust miscalibrated in both directions when
