@@ -37,3 +37,6 @@ summary: >-
 
 He reports that, in the public Darwin Gödel Machine logs, self-modifications did not repair the randomly chosen failure they were shown more often than the parent's other failures (12 repairs against 16.4 expected over 145 modifications), and that in controlled self-revision studies with small open models target-specific repair, when it occurred, did not reliably yield held-out gains, which appeared mainly where failures shared an identifiable, editable cause.
 
+## Note of 2026-12-05: Krier (2026), read
+
+Background, consistent, no edge. Krier (2026), read in full (NOTE-tmp399dn), is sceptical that self-modifying agents close the improvement loop (p.20). This reading's finding, that self-modifications did not target the failures they were shown, is consistent with that scepticism and does not test his account.

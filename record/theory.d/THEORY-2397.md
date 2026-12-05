@@ -89,3 +89,7 @@ That the work states it, until the work is read; whatever rests on it is as
 provisional as it is. It is a research agenda: it argues for priorities and
 does not report results, and its claim that the multi-multi case is
 neglected was a judgement about the field in 2020.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A parallel, no edge. Krier (2026), read in full (NOTE-tmp399dn), works in the many-to-many case without naming it: "in multi-agent multi-principal settings, a platform will not necessarily have full knowledge of all agents, and so system safety should not have to depend on the benevolence of individual agents" (p.8). He does not cite Critch and Krueger, and gives no account of delegation's comprehension, instruction and control; his remedy is protocol and attestation (p.24).

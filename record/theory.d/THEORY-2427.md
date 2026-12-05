@@ -56,3 +56,9 @@ It is the source of the thought experiment [CLAIM-1398](../claims.d/CLAIM-1398.m
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is as provisional as it is. The illustration assumes an individual whose top goal is given; it does not explain how such an individual is constituted.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Contradicts the frame, no edge. Krier (2026), read in full (NOTE-tmp399dn), does not cite this paper, but denies its premise: that advanced AI is an individual agent with a given top goal whose initial structure is decisive. On his account (THEORY-tmpgsklh) intelligence is a resource organized into task-bounded services, and "Agent AIs do not necessarily unify into an unconstrainable optimization process" (p.24). That is the caveat this entry already flags. The promote_when, a reading of Bostrom's paper, is untouched.

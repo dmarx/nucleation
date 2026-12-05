@@ -75,3 +75,7 @@ provisional as it is. The `promote_when` asks only that a reading confirm
 the work states this account. The paper treats the shutdown problem for
 idealized expected-utility maximizers; whether its impossibility results
 bear on trained systems that are not such maximizers is disputed.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Weakly qualifies, no edge. Krier (2026), read in full (NOTE-tmp399dn), calls the Palisade shutdown-resistance setup "actively primed for these behaviours in high-pressure setups with limits to their ecological validity" (p.16), and meets the shutdown problem structurally: after Cohen and Levesque, goals scoped to a session, models that "defer to the user when re-prompted", and harnesses that "enforce hard conditions like interrupts, inference caps, model re-routing, and session resets" (pp.14–15). That presumes the instrumental incentive to resist shutdown does not arise without persistent goals; it does not engage the formal problem this paper states for agents that have them. The promote_when is untouched.

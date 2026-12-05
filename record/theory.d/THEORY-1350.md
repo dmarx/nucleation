@@ -80,3 +80,7 @@ about 50% for the base model).
 - That a router exists: it is a constructed possibility.
 - That one persona is selected per conversation: the statement has context
   conditioning the persona within a rollout.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Consistent, no edge. Krier (2026), read in full (NOTE-tmp399dn), grants that "treating a model instance as a particular persona with distinct behavioural properties can be very useful for predicting how it will respond", but calls a persona "a convenient surface label covering very different underlying mechanisms" and "a weak foundation for an ontology of what models are" (p.7). That fits this reading's disowning of a single coherent persona. He also attributes evaluation behaviours to "framing-sensitive persona completion" (p.16), which this reading's runtime conditioning of the persona posterior would explain.

@@ -44,3 +44,6 @@ that the loss lies in surfacing unshared facts rather than integrating them, sin
 disclosure nearly restores accuracy, and that a two-stage exchange-then-decide protocol raises
 accuracy on a subset of the tasks.
 
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full (NOTE-tmp399dn), prescribes differentiated agents with isolated contexts and separation of duties (pp.4, 22). This reading's finding, that LLM groups fail to surface unshared facts, is a cost of that partition he does not weigh: isolating contexts limits collusion and also limits pooling.

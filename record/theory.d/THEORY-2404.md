@@ -84,3 +84,7 @@ the work states this account. The authors are known to present control as a
 stopgap for models not much more capable than their overseers, and their
 setting is a single toy task with stipulated budgets. That safety then rests
 on the protocol does not show it can rest there for much stronger models.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A parallel, no edge. Krier (2026), read in full (NOTE-tmp399dn), endorses the control agenda by name, citing the GDM roadmap (Phuong et al. 2026) rather than this paper: agents performing tasks separated from "monitoring or adversarial auditor agents", "a corporate separation of duties" (p.22). His CAIS ground differs from this paper's: it does not assume a model subverting its overseers, but "an inability to read minds" (p.8). He cites a result bearing on untrusted monitoring: "monitoring can degrade sharply when a monitor recognizes its own model's outputs" (p.22). The promote_when is untouched.

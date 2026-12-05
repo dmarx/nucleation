@@ -75,3 +75,9 @@ paper beside the claim.
   whether trained systems are such agents is a separate question, and
   critics argue the convergent goals follow only for agents with open-ended
   goals over long horizons.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Qualifies, no edge. Krier (2026), read in full (NOTE-tmp399dn), quotes the paper directly: an agent optimizing a final goal "would have a convergent instrumental reason, in many situations, to acquire an unlimited amount of physical resources and, if possible, to eliminate potential threats to itself and its goal system" (p.14), and gives Bostrom's definition and Omohundro's drives ("self-preservation, preventing the alteration of final goals, and resource acquisition", p.14). That agrees with the expected account, but it is second-hand and covers only part of the list, so the promote_when is not met. Krier is the critic this entry's "What it does not show" anticipates: the thesis holds "only insofar as" a "persistent, utility-maximizing agent operating over an open-ended action space" is assumed (p.14), filed as THEORY-tmpc3kyj. He conditions the thesis; he does not deny it.

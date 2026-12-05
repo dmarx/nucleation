@@ -91,3 +91,7 @@ legality" (ms p. 17). It adds two limits:
 - **That system-level decision is better.** The "zenith" verdict rests on
   one cited finding, and n. 6 records errors where staff "relied too
   heavily on the system".
+
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full (NOTE-tmp399dn), holds that as implementation is automated humans "climb the ladder of abstraction upwards, just as CEOs do in companies" (p.21), keeping guidance and monitoring. This reading finds that when routine decisions are automated, discretion passes to the system designers, and the problems become controlling the designers and rigidity in hard cases. Krier's ladder is that move, and he treats it as preserving human agency; this reading names what it leaves open, which he does not address.

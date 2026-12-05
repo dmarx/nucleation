@@ -178,3 +178,7 @@ dependence.
   turbulent cascade, coupling between scales falls off as a power of their
   ratio with no gap, and the whole flux crosses every scale. It is banded,
   not block-diagonal, so this theorem does not apply to it.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Background Krier leans on, no edge. Krier (2026), read in full (NOTE-tmp399dn), quotes Simon that near-decomposability is "a major facilitating factor enabling us to understand, to describe, and even to 'see' such systems and their parts" (p.9), and paraphrases him that systems "built from decomposable subassemblies tend to adapt orders of magnitude faster than monoliths, because failures stay localized" (p.11). The first use agrees with this reading. The second takes the watchmaker argument about the stability of subassemblies into a claim about localized failure, which this reading's separation of fast and slow dynamics supports only loosely.

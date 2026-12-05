@@ -76,3 +76,7 @@ the work states this account. It is an agenda, not a finding; it surveys
 problems and does not show that any is solved. Its institutions are mostly
 mechanisms for agents' cooperation, which is not the same as an
 organization's governance of its own objectives.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A mixed parallel, no edge. Krier (2026), read in full (NOTE-tmp399dn), criticizes "Certain cooperative AI and 'dealmaking' … scenarios" for "implicitly treating the latter as an 'other', a competitor against which we lose, or a collaborator with whom resources ought to be shared" (p.2), citing the dealmaking literature, not this paper. He shares its multi-agent emphasis: Leibo, one of its authors, is cited approvingly on recursive improvement (p.20), and multi-agent market design is among his prescriptions (p.24). He treats cooperation among AI systems as a matter of protocol and harness design, not of the systems' own capabilities for cooperation.

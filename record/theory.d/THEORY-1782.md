@@ -42,3 +42,7 @@ adding agents beyond a few lowers milestone achievement.
 2's "primary drivers" sentence, the
 §4.3 topology and group-discussion results, and §5's agent-number result
 against the text.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full (NOTE-tmp399dn), takes division of labour among agents to be "important features of intelligence, not bugs" (p.11). This reading finds multi-agent success depends mainly on the model rather than on coordination, and falls as agents are added beyond a few. Krier's case for decomposition is chiefly about safety and control, so this does not refute it, but it qualifies his descriptive claim that systems gain capability from multiplicity.

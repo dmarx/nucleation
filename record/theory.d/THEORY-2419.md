@@ -74,3 +74,9 @@ the work states this account. Critics have questioned whether orthogonality
 holds for systems trained on human data, and whether instrumental
 convergence applies to systems that are not goal-directed maximizers; the
 step from the two theses to a default of danger is the contested part.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-2380 THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Opposed in premise, no edge. Krier (2026), read in full (NOTE-tmp399dn), treats system-level control as the lasting approach and denies that advanced AI is the unitary, goal-directed agent this account's default of danger assumes: instrumental convergence holds "only insofar as" a persistent utility maximizer over an open-ended action space is assumed (p.14; THEORY-tmpc3kyj). He does not take up orthogonality (THEORY-2380) by name; his nearest point is that Bostrom's "space of possible minds" overlooks that "many intelligent systems do not necessarily have mind-like properties" (p.6). The two accounts differ on what advanced AI is, and each is coherent on its own premise, so no `rivals` is written; whether the record should hold them as rivals is the owner's call. The promote_when, a reading of Bostrom's book, is untouched.
