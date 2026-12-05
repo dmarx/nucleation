@@ -7,7 +7,7 @@ tags:
 date: '2026-12-05'
 summary: >-
   At the owner's request of 2026-12-05, a LEAD's coarse tier (high, medium,
-  low), called `priority` since ADR-111, is renamed `urgency`, with its
+  low), called `priority` since [ADR-111](ADR-111.md), is renamed `urgency`, with its
   vocabulary `lead-urgencies`. `priority` becomes a whole number from 0 to
   100, lower sooner, read as 50 when unset, which orders the backlog within
   and across tiers. The backlog is generated: a page per lead method
@@ -20,20 +20,19 @@ summary: >-
   meaning sooner. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ADR-111 — the decision that added the tier this renames -->
 
 # ADR-tmpd32ny: A lead's tier is its urgency, and its priority is a number that orders the backlog
 
 ## Context
 
-ADR-111 gave each LEAD an optional `priority`: high, medium or low, for
+[ADR-111](ADR-111.md) gave each LEAD an optional `priority`: high, medium or low, for
 triage. By 2026-12-05, 289 leads carried one, most of them medium, and
 the backlog had no order finer than the tier. The owner asked, on
 2026-12-05, for a numeric priority with a fixed default, so that views can
 list the most pressing leads of each kind: experiments, readings and the
 rest. A's research audit of 2026-12-04 had just proposed a P0 to P2
 shortlist over held leads, which the tiers could not express: its one
-experimental P0, LEAD-252, carries no priority at all.
+experimental P0, [LEAD-252](../leads.d/LEAD-252.md), carries no priority at all.
 
 Leads already carry `tags` from the closed `topics` vocabulary, required,
 and a `method` from `lead-methods`, which is the kind of work a view
@@ -83,7 +82,7 @@ groups by. Neither needed adding.
 
 - Every lead that had `priority:` now has `urgency:`, and the record
   description lists `urgency` where `priority` was. Prose in earlier
-  entries that speaks of a lead's priority, ADR-111's included, means the
+  entries that speaks of a lead's priority, [ADR-111](ADR-111.md)'s included, means the
   tier; it is not rewritten.
 - A brief or skill that sets a lead's tier writes `urgency:`. None of the
   current briefs or skills sets one.
