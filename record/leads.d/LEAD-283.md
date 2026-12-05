@@ -6,6 +6,7 @@ formerly:
 title: 'Compare populations matched on present outcomes under a common disturbance, diversified against single-industry economies, car-dependent against multimodal cities, unionized against non-unionized workforces, to test whether equal performance hides different maintenance, development and authority'
 version: 1
 stage: idea
+delegation: human
 method:
 - empirical
 - historical

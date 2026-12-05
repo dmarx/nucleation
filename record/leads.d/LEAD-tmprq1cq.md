@@ -2,6 +2,7 @@
 status: Open
 title: 'Run the improver-improving collective with its evaluation battery under different disclosure regimes, to see whether an unchanged battery loses its ability to tell real improvement from accommodation'
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - empirical

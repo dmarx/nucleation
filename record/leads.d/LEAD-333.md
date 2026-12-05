@@ -6,6 +6,7 @@ formerly:
 title: 'Tell governance learning from action learning in addiction, by whether what is learned transfers as an allocation of control across actions'
 version: 1
 stage: idea
+delegation: human
 method:
 - empirical
 - operationalization

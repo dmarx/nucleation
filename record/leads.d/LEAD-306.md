@@ -6,6 +6,7 @@ formerly:
 title: "Compare optimization regimes that eroded their evaluators with matched regimes that stayed constrained, coding each mechanism's evidence separately"
 version: 1
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - historical

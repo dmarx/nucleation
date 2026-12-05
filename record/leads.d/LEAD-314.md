@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpuszbx
 title: 'Formalize the will-organization as the state of the grant scheme'
 stage: underway
+delegation: agent
 urgency: medium
 method:
 - formal

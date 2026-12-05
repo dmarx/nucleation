@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpx6pah
 title: 'Test whether losing control of audience separation shifts repair onto the roles'
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

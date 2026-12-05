@@ -2,6 +2,7 @@
 status: Open
 title: 'Before each change to the record grammar, have the proposer predict which inquiries it will make cheaper, which it will make dearer and what it will cost to maintain, and score the predictions against what follows'
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

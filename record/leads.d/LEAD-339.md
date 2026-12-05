@@ -6,6 +6,7 @@ formerly:
 title: 'Test whether a governed record widens the set of tasks an agent can complete under a fixed context budget, against a transcript and a summary of the same work'
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:

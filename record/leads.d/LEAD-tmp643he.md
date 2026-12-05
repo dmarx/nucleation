@@ -2,6 +2,7 @@
 status: Open
 title: 'Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts'
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - formal

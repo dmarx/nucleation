@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpzaznf
 title: 'Read Goffman''s The Presentation of Self in Everyday Life for audience segregation'
 stage: idea
+delegation: human
 urgency: medium
 method:
 - reading

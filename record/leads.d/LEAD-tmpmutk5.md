@@ -11,6 +11,7 @@ history:
     accepted by the owner on 2026-12-04 ("file all of your ideas"). The
     design section is the assistant's; A's proposal above is unchanged.
 stage: specified
+delegation: agent
 method:
 - empirical
 - operationalization

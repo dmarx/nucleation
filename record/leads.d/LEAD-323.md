@@ -6,6 +6,7 @@ formerly:
 title: 'Measure consummatory appraisal in layers and by an intervention profile, each layer by its own observation'
 version: 1
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

@@ -10,7 +10,7 @@ title: 'Read Slingerland''s openly available work on wu-wei, as a neighbour
   routes differ in what they conserve'
 version: 1
 stage: idea
-delegation: agent
+delegation: human
 urgency: low
 method:
 - reading

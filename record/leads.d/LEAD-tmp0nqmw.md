@@ -2,6 +2,7 @@
 status: Open
 title: 'Compare an open-ended research task with no capture mechanism, an ordinary notes document and a structured record of questions with review, for interruptions, resumption, retained questions, later learning and felt control'
 stage: idea
+delegation: human
 urgency: low
 method:
 - empirical

@@ -1,6 +1,6 @@
 ---
 name: judge-delegation
-version: 1
+version: 2
 status: current
 purpose: >-
   Judge, for each of a list of LEADs, whether an LLM agent could carry it out alone, start to finish (`delegation: agent`), or a step needs a person (`delegation: human`), and write the field, in a shared tree.
@@ -8,8 +8,11 @@ used:
 - date: '2026-12-05'
   pr: the pull request sweeping the Open leads' delegation
   outcome: >-
-    First use; four workers over the 351 Open leads unjudged after
-    ADR-tmpgofzs.
+    First use (v1); four workers over the 351 Open leads unjudged after
+    ADR-tmpgofzs: 179 agent, 172 human, 106 marked unsure. The workers
+    split on three cases the brief left open (a lead already partly run,
+    a Deferred commercial book, compute), and the lead reconciled five
+    leads to the rules v2 states.
 ---
 
 <!-- .claude/briefs/judge-delegation.md -->
@@ -74,6 +77,21 @@ record, and lawful access to the open web, do it with no person's help?
   `agent`, unless it ends in a choice reserved to the owner.
 - **`blocked_on`.** When the lead is blocked on something only a person can
   clear (a copy, a ruling, a host to allow), `human`.
+- **A lead already partly run.** Judge what remains, from its dated notes,
+  not the original plan. When nothing remains but the owner's choice
+  between alternatives a run filed, a promotion, or closing the lead,
+  `human`. When real work an agent could do remains, `agent`, even if the
+  owner will also have a choice to make: adopting a result is not a step of
+  the lead, or every lead would be `human`.
+- **A `Deferred` work that is a commercial book or a paywalled paper** with
+  no open copy noted counts as out of reach: `human`, unsure. A Deferred
+  work on arXiv, in an open-access venue, or with an author's copy noted is
+  reachable.
+- **Compute.** A session has CPUs and no GPU. Training or fine-tuning
+  beyond a small model, or runs that take GPU-hours, are `human`, unsure.
+- **"A second coder" or "a rater"** with nothing saying a person is meant
+  may be another agent: `agent`. Only a lead that asks for a human, or for
+  people's judgements as data, is `human` on that account.
 - **When in doubt, `human`**, and say why on your line: an `agent` lead is
   handed to a worker, so a wrong `agent` costs a failed run.
 
@@ -85,5 +103,9 @@ makes it the agent's). Then reply in under 40 lines: the counts, every
 `unsure` line, and anything about the brief that did not fit.
 
 ## Changes
+
+- v2 (2026-12-05): rules for a partly run lead, a Deferred commercial
+  work, compute and an unspecified second coder, after the first run's
+  workers split on them.
 
 - v1 (2026-12-05): written for the sweep after ADR-tmpgofzs.

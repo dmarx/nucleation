@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmp71xhs
 title: 'Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering'
 stage: idea
+delegation: agent
 urgency: high
 method:
 - reading
