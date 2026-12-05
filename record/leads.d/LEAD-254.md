@@ -34,7 +34,8 @@ history:
     realizability executive summary, rechecked and checked against
     ADR-085. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 tags:

@@ -6,6 +6,7 @@ formerly:
 title: 'Show which assumptions are needed for a scalar optimum of learning to exist when what is learned changes what can later be learned'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 - conceptual

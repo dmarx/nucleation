@@ -6,6 +6,7 @@ formerly:
 title: 'Test whether engagement-based curation selects outputs high in acquisition propensity relative to independently rated epistemic usefulness'
 version: 1
 stage: idea
+delegation: human
 method:
 - empirical
 - operationalization

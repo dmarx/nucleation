@@ -6,6 +6,7 @@ formerly:
 title: 'Operationalize optimization jurisdiction and test whether it explains outcomes beyond incentive and regulatory-capture accounts'
 version: 1
 stage: idea
+delegation: human
 method:
 - operationalization
 - empirical

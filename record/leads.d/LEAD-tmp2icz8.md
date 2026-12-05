@@ -2,7 +2,8 @@
 status: Open
 title: 'Give organizations the same intellectual material under different rules for exposure, retention, evaluation and adoption, and compare the curiosity, vulnerabilities and self-correction they develop'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - operationalization

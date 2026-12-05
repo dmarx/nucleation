@@ -6,7 +6,8 @@ formerly:
 title: 'Test whether one intervention on an independently measured constraint, the concern-relative significance of a domain or the provenance of selected evidence, moves several named bias measures together with the information held fixed, against noisy-processing and resource-rational accounts of their co-variation'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 - operationalization

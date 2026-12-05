@@ -6,7 +6,8 @@ formerly:
 title: 'File the demonstrated corollary that answers part of the question on reinforcing loops'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - formal
 tags:

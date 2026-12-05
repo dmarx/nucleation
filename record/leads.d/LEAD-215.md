@@ -22,7 +22,8 @@ history:
     A dated note added: Rondon, Kawaguchi and Jhala read. The lead's text
     is unchanged.
 stage: underway
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmpl2s2z
 title: 'Read the social-choice accounts of domain decisiveness and of top cycles against the record''s indecision'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

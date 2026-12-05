@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmpzicqu
 title: 'Read Lewin on valence as an outcome''s pull, against reading C'
 stage: idea
-priority: low
+delegation: agent
+urgency: low
 method:
 - reading
 tags:

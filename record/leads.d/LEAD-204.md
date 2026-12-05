@@ -6,7 +6,8 @@ formerly:
 title: 'From the record''s exchange history, trace ideas restated across sessions before they were coded, to tell which kind of drift they show (saturating at the collaborators'' framings, linear, or undirected), whether ideas further from those framings are lost sooner, and whether drift accrues per restatement or per unit of time'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 - operationalization

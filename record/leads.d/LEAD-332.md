@@ -6,6 +6,7 @@ formerly:
 title: 'Compare recurrent arbitration, negotiated accommodation, affective suppression and protected reflexive coordination at matched performance, by cost per constituent, inquiry repertoire and recovery after perturbation'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical

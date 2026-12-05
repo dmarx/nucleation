@@ -6,7 +6,8 @@ formerly:
 title: 'Read the historiography and the quantitative work on the persistence of race-based power after American abolition, to check the owner''s case and to find comparisons that separate maintenance by reliance from maintenance by sanction'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - reading
 - historical

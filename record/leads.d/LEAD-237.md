@@ -6,7 +6,8 @@ formerly:
 title: 'Extend the stored-work cost model with a store that its own use updates, and test whether contract invocation needs new cost terms or only a richer state'
 version: 1
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 - conceptual

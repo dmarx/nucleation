@@ -6,6 +6,7 @@ formerly:
 title: 'Read the hyper-palatability studies for which of five mechanisms their evidence can tell apart'
 version: 1
 stage: idea
+delegation: agent
 method:
 - reading
 tags:

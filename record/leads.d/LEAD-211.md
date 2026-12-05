@@ -6,6 +6,7 @@ formerly:
 title: 'Track the cutoff of an event-size distribution, and how it scales with system size, rather than its exponent, as a sign that a system is approaching a continuous transition, and compare it with the variance and autocorrelation warnings of critical slowing down'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical

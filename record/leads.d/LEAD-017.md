@@ -14,7 +14,8 @@ history:
     (CASE-355, CLAIM-934). Status and stage are unchanged;
     marking the lead Done is the owner's call.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 - operationalization

@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmp9j2yh
 title: 'Compare the information in J-space and J-orthogonal components against which consumers follow a swap'
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 - formal

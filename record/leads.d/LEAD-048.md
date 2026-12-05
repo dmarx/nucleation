@@ -6,7 +6,8 @@ formerly:
 title: 'Run maintained inquiry under damage: a second correction after the diagnostic and copying machinery is injured, in a world that leaves its hypothesis family, with evidence generation, admission and scoring separately lesionable'
 version: 1
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

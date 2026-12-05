@@ -21,6 +21,7 @@ history:
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
 stage: costed
+delegation: human
 method:
 - empirical
 tags:

@@ -6,7 +6,8 @@ formerly:
 title: 'Code a corpus of public postmortems for the highest organizational level named among contributing causes and for action items above the reviewing team''s authority, internal reviews against independent ones'
 version: 1
 stage: specified
-priority: high
+delegation: human
+urgency: high
 method:
 - empirical
 tags:

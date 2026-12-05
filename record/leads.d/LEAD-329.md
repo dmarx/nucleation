@@ -6,7 +6,8 @@ formerly:
 title: "Probe whether a whole's choices between performance-equivalent acts favour a constituent's welfare, with reputation, liability and reciprocity held fixed"
 version: 1
 stage: idea
-priority: low
+delegation: human
+urgency: low
 method:
 - empirical
 - conceptual

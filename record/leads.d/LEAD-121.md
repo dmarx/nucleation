@@ -6,7 +6,8 @@ formerly:
 title: 'Decide whether share-dependent advantage counts as independent scoring, and close the term of the reinforcing-authority claim'
 version: 1
 stage: idea
-priority: high
+delegation: human
+urgency: high
 method:
 - conceptual
 tags:

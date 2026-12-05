@@ -6,7 +6,8 @@ formerly:
 title: 'Construct systems with identical sensory correlations but different memory persistence, downstream use and adaptive capacity, starting with a forager that learns its own failure criteria'
 version: 1
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 - empirical

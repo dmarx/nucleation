@@ -15,6 +15,7 @@ history:
     measures, controls and criteria are the assistant's (Claude, in this
     session).
 stage: costed
+delegation: agent
 method:
 - empirical
 tags:

@@ -6,6 +6,7 @@ formerly:
 title: 'Characterize correction-safe condensation when a conclusion has alternative sufficient grounds: retention requirements stated on sets of entries, and the least safe condensation under them'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:

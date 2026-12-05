@@ -114,9 +114,9 @@ jobs:
           python-version: "3.12"
       - id: site
         # Pin a released tag once you depend on this in anger.
-        uses: dmarx/luria/actions/site@1.18.0
+        uses: dmarx/luria/actions/site@1.20.0
         with:
-          pip-spec: luria==1.18.0
+          pip-spec: luria==1.20.0
           timings: ${{ inputs.timings && 'true' || 'false' }}
       - uses: actions/upload-pages-artifact@v3
         with:

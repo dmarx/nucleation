@@ -8,6 +8,7 @@ title: Extend the four-mechanism governance model with a protected anchor placed
   to the anchor's placement rather than to the world
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:
