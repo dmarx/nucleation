@@ -39,6 +39,8 @@ source:
 - LIT-tmpj3ukp
 extends:
 - THEORY-tmpgsklh
+- THEORY-tmpry1zt
+- THEORY-tmpmrf8n
 summary: >-
   Krier (2026), §4.3 and §5, read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is
   the author's; the wording is the reader's and the assistant's (Claude,
@@ -113,3 +115,5 @@ in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md).
 - **[THEORY-1784](THEORY-1784.md), [THEORY-1789](THEORY-1789.md), [THEORY-1793](THEORY-1793.md)**: the record's evidence on
   self-improving agents is consistent with Krier's scepticism that the loop
   is closing, and does not test his account of where it sits.
+
+<!-- inactive-ok-file: THEORY-tmpry1zt THEORY-tmpmrf8n — Proposed; the expected readings this account carries further -->

@@ -26,6 +26,8 @@ source:
 - LIT-3309
 rivals:
 - THEORY-tmpc3kyj
+extends:
+- THEORY-tmpkdpl3
 summary: >-
   Bostrom, The Superintelligent Will (2012). The account the record expects
   to draw from the work, attributed at the owner's direction of 2026-12-02
@@ -89,3 +91,5 @@ Qualifies, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-
 <!-- inactive-ok-file: THEORY-tmpgsklh THEORY-tmpc3kyj — Proposed; the Krier readings this note names -->
 
 Rivals THEORY-tmpc3kyj (Krier 2026). Bostrom holds that agents with almost any final goal converge on instrumental goals such as acquiring resources; Krier holds that convergence follows only for a persistent utility maximizer with an open-ended action space, conditions that harnessed, task-bounded systems need not meet, and that what remains is a principal-agent problem. Both cannot be right about whether convergence is a property of intelligence or of a design. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other (ADR-022); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpkdpl3 — Proposed; the expected reading of Omohundro (2008) this account carries further -->

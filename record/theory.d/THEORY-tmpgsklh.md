@@ -55,6 +55,9 @@ bears_on:
 rivals:
 - THEORY-2398
 - THEORY-2427
+extends:
+- THEORY-tmpriib6
+- THEORY-tmpk153j
 summary: >-
   Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is the author's;
   the wording is the reader's and the assistant's (Claude, in this
@@ -156,3 +159,5 @@ The owner, 2026-12-05: "file it as a rival to bostrom (if not as an outright cou
 This account now `rivals` THEORY-2398 (the control problem must be solved in advance, and its lasting part is loading values) and THEORY-2427 (a superintelligence as one agent whose top goal governs what it does). Its sibling THEORY-tmpc3kyj rivals THEORY-2407 and THEORY-2419 (convergent instrumental goals and power for almost any final goal). The owner's remark that the paper is extremely close to the position the record takes is what its `corroborates` edges to CLAIM-1664, CLAIM-1630, CLAIM-1636, CLAIM-1640 and CLAIM-1701 already record.
 
 Not filed: a counter. A counter is a claim of the record's own, in the opposing voice, that `objects_to` another claim. Bostrom's accounts are readings (THEORY), not claims of the record, and no claim of the record states the unitary-agent position (only CLAIM-1359 cites these readings, for selection). A counter would first need that position filed as a claim, in Bostrom's voice, for the record's own claim to object to; that is the owner's call. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpriib6 THEORY-tmpk153j — Proposed; the expected readings of CAIS and agoric systems this account carries further -->
