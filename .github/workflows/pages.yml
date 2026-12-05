@@ -116,7 +116,7 @@ jobs:
         # Pin a released tag once you depend on this in anger.
         uses: dmarx/luria/actions/site@1.16.0
         with:
-          pip-spec: luria==1.16.0
+          pip-spec: luria==1.18.0
           timings: ${{ inputs.timings && 'true' || 'false' }}
       - uses: actions/upload-pages-artifact@v3
         with:
