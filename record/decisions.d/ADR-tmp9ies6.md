@@ -1,7 +1,14 @@
 ---
-status: Proposed
+status: Active
 title: 'Three curation flags sort what could be published: a publishable result, an untried study, an unchecked idea'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Adopted by the owner on 2026-12-05 ("adopt all four ADRs"), answering
+    the choices listed on the promotion pull request after its batch
+    merged into staging. Status Proposed → Active.
 tags:
 - record
 - taxonomy
