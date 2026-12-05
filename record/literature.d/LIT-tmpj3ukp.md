@@ -42,4 +42,4 @@ Krier, S. (2026). Intelligence as a Resource: How exactly should we think about 
 
 ## Standing in the record
 
-Filed at the owner's request. The record has argued about AI systems as agents (instrumental convergence, THEORY-2407; orthogonality, THEORY-2427) and about the organizational origins of misalignment, and holds nothing from the CAIS or agoric literature this paper builds on.
+Filed at the owner's request. The record has argued about AI systems as agents (instrumental convergence, [THEORY-2407](../theory.d/THEORY-2407.md); orthogonality, [THEORY-2427](../theory.d/THEORY-2427.md)) and about the organizational origins of misalignment, and holds nothing from the CAIS or agoric literature this paper builds on.
