@@ -195,19 +195,23 @@ These are theses argued, not results shown.
 
 ## Connections
 
-The paper leans most on works the record does not hold: Drexler's
-*Reframing Superintelligence* (FHI Technical Report 2019-1); Miller and
-Drexler's "Markets and Computation: Agoric Open Systems" and "Comparative
-Ecology: A Computational Perspective" (both 1988, in Huberman's *The
-Ecology of Computation*); Drexler's "The Resource Frame" (2025); Omohundro's
-"The Basic AI Drives" (2008); Bostrom's "What is a Singleton?" (2006);
+The paper leans most on works the record did not hold. Eleven were
+registered Deferred with this reading: Drexler's *Reframing
+Superintelligence* (FHI Technical Report 2019-1, LIT-tmpdiw8i); Miller and
+Drexler's "Markets and Computation: Agoric Open Systems" (LIT-tmplcvpk) and
+"Comparative Ecology: A Computational Perspective" (LIT-tmpc2639), both
+1988, in Huberman's *The Ecology of Computation*; Drexler's "The Resource
+Frame" (2025, LIT-tmpt5zdz); Omohundro's "The Basic AI Drives" (2008,
+LIT-tmpq8w7h); Bostrom's "What is a Singleton?" (2006, LIT-tmpen1p4);
 Danzig's *Machines, Bureaucracies, and Markets as Artificial Intelligences*
-(2022); Hendrycks's "Natural Selection Favors AIs over Humans" (2023);
-Boudry and Friederich's "The selfish machine?" (2025); Miller, Tulloh and
-Shapiro's "The Structure of Authority" (2005); Yampolskiy (2015); Hayek
-(1944, 1948); Bresnahan and Trajtenberg (1995); Teece (1986); Cohen and
-Levesque (1990); Imas, Koh and Legg (2026); and the GDM control roadmap of
-Phuong et al. (2026).
+(2022, LIT-tmpjmrri); Hendrycks's "Natural Selection Favors AIs over
+Humans" (2023, LIT-tmp1nuwf); Boudry and Friederich's "The selfish
+machine?" (online 2024, LIT-tmplzy89); Miller, Tulloh and Shapiro's "The
+Structure of Authority" (2005, LIT-tmp4fxmo); and Yampolskiy (2015,
+LIT-tmpozj5a). Not registered: Hayek (1944, 1948), Bresnahan and
+Trajtenberg (1995), Teece (1986), Cohen and Levesque (1990), Imas, Koh and
+Legg (2026), and the GDM control roadmap of Phuong et al. (2026), which
+the paper cites for single points.
 
 Of the works it cites, the record holds Bostrom 2012 (LIT-3309), Simon
 (LIT-905), Holmström and Milgrom (LIT-2753), Hadfield-Menell and Hadfield
