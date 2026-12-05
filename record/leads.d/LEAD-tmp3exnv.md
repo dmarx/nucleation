@@ -28,7 +28,7 @@ summary: >-
   call.
 ---
 
-# LEAD-tmp3exnv: "Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact"
+# LEAD-tmp3exnv: Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact
 
 ## What it would do
 

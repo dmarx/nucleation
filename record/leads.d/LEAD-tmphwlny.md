@@ -30,7 +30,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1611 ARG-278 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
-# LEAD-tmphwlny: "Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation"
+# LEAD-tmphwlny: Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation
 
 ## What it would do
 

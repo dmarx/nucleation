@@ -32,7 +32,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-705 CLAIM-704 CLAIM-732 CLAIM-724 CASE-287 CLAIM-1624 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
-# LEAD-tmpuhkp3: "Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run"
+# LEAD-tmpuhkp3: Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run
 
 ## What it would do
 
