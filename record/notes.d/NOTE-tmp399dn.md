@@ -197,59 +197,59 @@ These are theses argued, not results shown.
 
 The paper leans most on works the record did not hold. Eleven were
 registered Deferred with this reading: Drexler's *Reframing
-Superintelligence* (FHI Technical Report 2019-1, LIT-tmpdiw8i); Miller and
-Drexler's "Markets and Computation: Agoric Open Systems" (LIT-tmplcvpk) and
-"Comparative Ecology: A Computational Perspective" (LIT-tmpc2639), both
+Superintelligence* (FHI Technical Report 2019-1, [LIT-tmpdiw8i](../literature.d/LIT-tmpdiw8i.md)); Miller and
+Drexler's "Markets and Computation: Agoric Open Systems" ([LIT-tmplcvpk](../literature.d/LIT-tmplcvpk.md)) and
+"Comparative Ecology: A Computational Perspective" ([LIT-tmpc2639](../literature.d/LIT-tmpc2639.md)), both
 1988, in Huberman's *The Ecology of Computation*; Drexler's "The Resource
-Frame" (2025, LIT-tmpt5zdz); Omohundro's "The Basic AI Drives" (2008,
-LIT-tmpq8w7h); Bostrom's "What is a Singleton?" (2006, LIT-tmpen1p4);
+Frame" (2025, [LIT-tmpt5zdz](../literature.d/LIT-tmpt5zdz.md)); Omohundro's "The Basic AI Drives" (2008,
+[LIT-tmpq8w7h](../literature.d/LIT-tmpq8w7h.md)); Bostrom's "What is a Singleton?" (2006, [LIT-tmpen1p4](../literature.d/LIT-tmpen1p4.md));
 Danzig's *Machines, Bureaucracies, and Markets as Artificial Intelligences*
-(2022, LIT-tmpjmrri); Hendrycks's "Natural Selection Favors AIs over
-Humans" (2023, LIT-tmp1nuwf); Boudry and Friederich's "The selfish
-machine?" (online 2024, LIT-tmplzy89); Miller, Tulloh and Shapiro's "The
-Structure of Authority" (2005, LIT-tmp4fxmo); and Yampolskiy (2015,
-LIT-tmpozj5a). Not registered: Hayek (1944, 1948), Bresnahan and
+(2022, [LIT-tmpjmrri](../literature.d/LIT-tmpjmrri.md)); Hendrycks's "Natural Selection Favors AIs over
+Humans" (2023, [LIT-tmp1nuwf](../literature.d/LIT-tmp1nuwf.md)); Boudry and Friederich's "The selfish
+machine?" (online 2024, [LIT-tmplzy89](../literature.d/LIT-tmplzy89.md)); Miller, Tulloh and Shapiro's "The
+Structure of Authority" (2005, [LIT-tmp4fxmo](../literature.d/LIT-tmp4fxmo.md)); and Yampolskiy (2015,
+[LIT-tmpozj5a](../literature.d/LIT-tmpozj5a.md)). Not registered: Hayek (1944, 1948), Bresnahan and
 Trajtenberg (1995), Teece (1986), Cohen and Levesque (1990), Imas, Koh and
 Legg (2026), and the GDM control roadmap of Phuong et al. (2026), which
 the paper cites for single points.
 
-Of the works it cites, the record holds Bostrom 2012 (LIT-3309), Simon
-(LIT-905), Holmström and Milgrom (LIT-2753), Hadfield-Menell and Hadfield
-(LIT-3375), Coase (LIT-3214), Jensen and Meckling (LIT-3277), Bostrom 2014
-(LIT-3359), Farrell et al. (LIT-848), CooperBench (LIT-2325), Lindsey et al.
-(LIT-1541), Gurnee et al. (LIT-1347), Maturana and Varela (LIT-1656), Deacon
-(LIT-529), Dennett (LIT-430) and Leveson (LIT-1613). The Hayek the record
-holds (LIT-1337, 1945) is not the one cited.
+Of the works it cites, the record holds Bostrom 2012 ([LIT-3309](../literature.d/LIT-3309.md)), Simon
+([LIT-905](../literature.d/LIT-905.md)), Holmström and Milgrom ([LIT-2753](../literature.d/LIT-2753.md)), Hadfield-Menell and Hadfield
+([LIT-3375](../literature.d/LIT-3375.md)), Coase ([LIT-3214](../literature.d/LIT-3214.md)), Jensen and Meckling ([LIT-3277](../literature.d/LIT-3277.md)), Bostrom 2014
+([LIT-3359](../literature.d/LIT-3359.md)), Farrell et al. ([LIT-848](../literature.d/LIT-848.md)), CooperBench ([LIT-2325](../literature.d/LIT-2325.md)), Lindsey et al.
+([LIT-1541](../literature.d/LIT-1541.md)), Gurnee et al. ([LIT-1347](../literature.d/LIT-1347.md)), Maturana and Varela ([LIT-1656](../literature.d/LIT-1656.md)), Deacon
+([LIT-529](../literature.d/LIT-529.md)), Dennett ([LIT-430](../literature.d/LIT-430.md)) and Leveson ([LIT-1613](../literature.d/LIT-1613.md)). The Hayek the record
+holds ([LIT-1337](../literature.d/LIT-1337.md), 1945) is not the one cited.
 
 ## Bearing on the record
 
-Three readings are filed from it: the central account (THEORY-tmpgsklh),
-instrumental convergence as a principal-agent problem (THEORY-tmpc3kyj), and
+Three readings are filed from it: the central account ([THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md)),
+instrumental convergence as a principal-agent problem ([THEORY-tmpc3kyj](../theory.d/THEORY-tmpc3kyj.md)), and
 improvement without a self with selection directed by its fitness criteria
-(THEORY-tmpry1tn). The dated notes on each entry below say what the reading
+([THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md)). The dated notes on each entry below say what the reading
 supports, qualifies or leaves open.
 
 - **Independent support, written as `corroborates`.** An independent author
-  argues these, with argument as his warrant, not data: CLAIM-1664 (on its
-  first clause; partly on its second), CLAIM-1630, CLAIM-1636, CLAIM-1640,
-  CLAIM-1620, CLAIM-1400 and CLAIM-1701.
-- **Opposed.** CLAIM-1635, through CLAIM-1701, which objects to it; the
-  Bostrom readings THEORY-2419 and THEORY-2398, whose premises Krier denies
-  rather than refutes. THEORY-2427's frame likewise.
-- **Qualifies, or is qualified by.** CLAIM-1287, CLAIM-1359, CLAIM-1443,
-  CLAIM-1533, CLAIM-1696, CLAIM-1815, CLAIM-1621, CLAIM-1601, THEORY-2407,
-  THEORY-2403, THEORY-2409, THEORY-1938, THEORY-863 and the multi-agent
-  evidence (THEORY-1735, THEORY-1747, THEORY-1782, THEORY-402).
-- **Parallels and analogies, no edge.** CLAIM-1453, CLAIM-1643 with
-  DISTINCTION-015, CLAIM-1641, CLAIM-1398, CLAIM-1420 with THEORY-835,
-  THEORY-2404, THEORY-2395, THEORY-2397, THEORY-137, THEORY-1350,
-  THEORY-2269, THEORY-2270, THEORY-173, THEORY-661, THEORY-841,
-  THEORY-1978 and the readings on recursive self-improvement (THEORY-1784,
-  THEORY-1789, THEORY-1793).
-- **Contrast.** CASE-428 and CASE-432, against the paper's reassurance that
+  argues these, with argument as his warrant, not data: [CLAIM-1664](../claims.d/CLAIM-1664.md) (on its
+  first clause; partly on its second), [CLAIM-1630](../claims.d/CLAIM-1630.md), [CLAIM-1636](../claims.d/CLAIM-1636.md), [CLAIM-1640](../claims.d/CLAIM-1640.md),
+  [CLAIM-1620](../claims.d/CLAIM-1620.md), [CLAIM-1400](../claims.d/CLAIM-1400.md) and [CLAIM-1701](../claims.d/CLAIM-1701.md).
+- **Opposed.** [CLAIM-1635](../claims.d/CLAIM-1635.md), through [CLAIM-1701](../claims.d/CLAIM-1701.md), which objects to it; the
+  Bostrom readings [THEORY-2419](../theory.d/THEORY-2419.md) and [THEORY-2398](../theory.d/THEORY-2398.md), whose premises Krier denies
+  rather than refutes. [THEORY-2427](../theory.d/THEORY-2427.md)'s frame likewise.
+- **Qualifies, or is qualified by.** [CLAIM-1287](../claims.d/CLAIM-1287.md), [CLAIM-1359](../claims.d/CLAIM-1359.md), [CLAIM-1443](../claims.d/CLAIM-1443.md),
+  [CLAIM-1533](../claims.d/CLAIM-1533.md), [CLAIM-1696](../claims.d/CLAIM-1696.md), [CLAIM-1815](../claims.d/CLAIM-1815.md), [CLAIM-1621](../claims.d/CLAIM-1621.md), [CLAIM-1601](../claims.d/CLAIM-1601.md), [THEORY-2407](../theory.d/THEORY-2407.md),
+  [THEORY-2403](../theory.d/THEORY-2403.md), [THEORY-2409](../theory.d/THEORY-2409.md), [THEORY-1938](../theory.d/THEORY-1938.md), [THEORY-863](../theory.d/THEORY-863.md) and the multi-agent
+  evidence ([THEORY-1735](../theory.d/THEORY-1735.md), [THEORY-1747](../theory.d/THEORY-1747.md), [THEORY-1782](../theory.d/THEORY-1782.md), [THEORY-402](../theory.d/THEORY-402.md)).
+- **Parallels and analogies, no edge.** [CLAIM-1453](../claims.d/CLAIM-1453.md), [CLAIM-1643](../claims.d/CLAIM-1643.md) with
+  [DISTINCTION-015](../distinctions.d/DISTINCTION-015.md), [CLAIM-1641](../claims.d/CLAIM-1641.md), [CLAIM-1398](../claims.d/CLAIM-1398.md), [CLAIM-1420](../claims.d/CLAIM-1420.md) with [THEORY-835](../theory.d/THEORY-835.md),
+  [THEORY-2404](../theory.d/THEORY-2404.md), [THEORY-2395](../theory.d/THEORY-2395.md), [THEORY-2397](../theory.d/THEORY-2397.md), [THEORY-137](../theory.d/THEORY-137.md), [THEORY-1350](../theory.d/THEORY-1350.md),
+  [THEORY-2269](../theory.d/THEORY-2269.md), [THEORY-2270](../theory.d/THEORY-2270.md), [THEORY-173](../theory.d/THEORY-173.md), [THEORY-661](../theory.d/THEORY-661.md), [THEORY-841](../theory.d/THEORY-841.md),
+  [THEORY-1978](../theory.d/THEORY-1978.md) and the readings on recursive self-improvement ([THEORY-1784](../theory.d/THEORY-1784.md),
+  [THEORY-1789](../theory.d/THEORY-1789.md), [THEORY-1793](../theory.d/THEORY-1793.md)).
+- **Contrast.** [CASE-428](../cases.d/CASE-428.md) and [CASE-432](../cases.d/CASE-432.md), against the paper's reassurance that
   approval, demand and liability made sectors safer.
-- **Background.** QUESTION-487 (the paper's principal-agent analysis runs
-  downward only); LEAD-343, whose survey should list the paper.
+- **Background.** [QUESTION-487](../questions.d/QUESTION-487.md) (the paper's principal-agent analysis runs
+  downward only); [LEAD-343](../leads.d/LEAD-343.md), whose survey should list the paper.
 
 **A correction to the brief's characterization.** The paper does not take
 up the gradual-disempowerment literature. "Gradual Empowerment?" is only

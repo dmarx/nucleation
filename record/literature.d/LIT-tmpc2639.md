@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the full text is linked from the abstract page on papers.agoric.com.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the full text is linked from the abstract page on papers.agoric.com.'
 title: 'Comparative Ecology: A Computational Perspective'
 version: 1
 history:
@@ -29,11 +29,11 @@ implementations: []
 summary: >-
   Mark S. Miller and K. Eric Drexler (1988), in Bernardo A. Huberman
   (ed.), The Ecology of Computation, Elsevier Science Publishers /
-  North-Holland, 51-76. Krier (2026, LIT-tmpj3ukp) cites it for comparing
+  North-Holland, 51-76. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it for comparing
   evolutionary ecosystems, biological and computational, and showing that
   evolutionary selection need not have a single universal character: what
   is selected for depends on the ecosystem's institutions. It bears on
-  CLAIM-1359 (selection alone can make organizations converge on power),
+  [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge on power),
   whose premise it qualifies. Unverified until read.
 ---
 
@@ -49,9 +49,9 @@ Mark S. Miller and K. Eric Drexler (1988), in Bernardo A. Huberman (ed.), The Ec
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it
 for comparing evolutionary ecosystems, biological and computational, and
 showing that evolutionary selection need not have a single universal
 character: what is selected for depends on the ecosystem's institutions. It
-bears on CLAIM-1359 (selection alone can make organizations converge on
+bears on [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge on
 power), whose premise it qualifies.

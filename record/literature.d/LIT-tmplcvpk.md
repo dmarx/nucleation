@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the full text on papers.agoric.com.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the full text on papers.agoric.com.'
 title: 'Markets and Computation: Agoric Open Systems'
 version: 1
 history:
@@ -29,11 +29,11 @@ implementations: []
 summary: >-
   Mark S. Miller and K. Eric Drexler (1988), in Bernardo A. Huberman
   (ed.), The Ecology of Computation, Elsevier Science Publishers /
-  North-Holland, 133-176. Krier (2026, LIT-tmpj3ukp) cites it as the
+  North-Holland, 133-176. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as the
   foundation of the Drexler-Miller view: computation organized as markets,
   encapsulation of information and property, and the claim that it is a
   fallacy to assume a coherent result requires a guiding plan. It bears on
-  CLAIM-1664 (alignment as an organizational problem older than AI), for
+  [CLAIM-1664](../claims.d/CLAIM-1664.md) (alignment as an organizational problem older than AI), for
   treating the coordination of many components as an institutional design
   problem. Unverified until read.
 ---
@@ -50,10 +50,10 @@ Mark S. Miller and K. Eric Drexler (1988), in Bernardo A. Huberman (ed.), The Ec
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it as
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as
 the foundation of the Drexler-Miller view: computation organized as markets,
 encapsulation of information and property, and the claim that it is a
 fallacy to assume a coherent result requires a guiding plan. It bears on
-CLAIM-1664 (alignment as an organizational problem older than AI), for
+[CLAIM-1664](../claims.d/CLAIM-1664.md) (alignment as an organizational problem older than AI), for
 treating the coordination of many components as an institutional design
 problem.

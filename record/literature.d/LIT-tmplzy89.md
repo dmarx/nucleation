@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred.'
 title: 'The selfish machine? On the power and limitation of natural selection to understand the development of advanced AI'
 version: 1
 history:
@@ -25,11 +25,11 @@ keywords: ["natural selection", "advanced AI", "selfishness", "domestication"]
 implementations: []
 summary: >-
   Maarten Boudry and Simon Friederich (2024; issue 2025), Philosophical
-  Studies 182(7), 1789-1812. Krier (2026, LIT-tmpj3ukp) cites it as
+  Studies 182(7), 1789-1812. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as
   showing that satisfying minimal criteria for selection tells little
   about which traits emerge: selection has no intrinsic bias toward
   selfishness or dominance, and what is selected depends on who sets the
-  fitness criteria. It bears on CLAIM-1359 (selection alone can make
+  fitness criteria. It bears on [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make
   organizations converge on power), whose reliance on selection it
   qualifies. Unverified until read.
 ---
@@ -46,9 +46,9 @@ Maarten Boudry and Simon Friederich (2024; issue 2025), Philosophical Studies 18
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it as
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as
 showing that satisfying minimal criteria for selection tells little about
 which traits emerge: selection has no intrinsic bias toward selfishness or
 dominance, and what is selected depends on who sets the fitness criteria. It
-bears on CLAIM-1359 (selection alone can make organizations converge on
+bears on [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge on
 power), whose reliance on selection it qualifies.

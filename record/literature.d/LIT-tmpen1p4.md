@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the author''s page.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the author''s page.'
 title: 'What is a Singleton?'
 version: 1
 history:
@@ -28,7 +28,7 @@ keywords: ["singleton", "world order", "decision-making agency"]
 implementations: []
 summary: >-
   Nick Bostrom (2006), Linguistic and Philosophical Investigations 5(2),
-  48-54. Krier (2026, LIT-tmpj3ukp) cites it for the singleton, a world
+  48-54. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it for the singleton, a world
   order with a single decision-making agency at the highest level, as the
   case of AI discussion overindexing on a single unit; Krier argues that a
   singleton is a design outcome, not a default. No held entry plainly
@@ -46,7 +46,7 @@ Nick Bostrom (2006), Linguistic and Philosophical Investigations 5(2), 48-54.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it
 for the singleton, a world order with a single decision-making agency at the
 highest level, as the case of AI discussion overindexing on a single unit;
 Krier argues that a singleton is a design outcome, not a default. No held

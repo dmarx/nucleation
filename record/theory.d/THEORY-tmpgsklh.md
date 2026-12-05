@@ -53,13 +53,13 @@ corroborates:
 bears_on:
 - QUESTION-568
 summary: >-
-  Krier (2026), read in full (NOTE-tmp399dn). The account is the author's;
+  Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is the author's;
   the wording is the reader's and the assistant's (Claude, in this
   session). This reading meets the promote_when; whether the record holds
-  it is the owner's call (ADR-161). Its warrant is argument and citation,
+  it is the owner's call ([ADR-161](../decisions.d/ADR-161.md)). Its warrant is argument and citation,
   with no data: it corroborates five of the record's claims on the
   organization of alignment as an independent author's argument, and gives
-  the record's open QUESTION-568 a reply in kind. It does not show that the
+  the record's open [QUESTION-568](../questions.d/QUESTION-568.md) a reply in kind. It does not show that the
   harness boundaries it relies on survive competition.
 ---
 
@@ -70,8 +70,8 @@ summary: >-
 ## Source
 
 Sébastien Krier, "Intelligence as a Resource: How exactly should we think
-about artificial intelligence?", arXiv 2612.04545 (2026), LIT-tmpj3ukp, read
-in full in NOTE-tmp399dn from the author's PDF dated 2026-12-04.
+about artificial intelligence?", arXiv 2612.04545 (2026), [LIT-tmpj3ukp](../literature.d/LIT-tmpj3ukp.md), read
+in full in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md) from the author's PDF dated 2026-12-04.
 
 ## What was argued
 
@@ -95,7 +95,7 @@ Trajtenberg, and Maturana and Varela.
 - **The canonical risks are conditional.** Instrumental convergence (§4),
   selection (§4.3) and recursive self-improvement (§5) are recast as
   conditional on how authority and objectives are structured; the two
-  sibling readings (THEORY-tmpc3kyj, THEORY-tmpry1tn) carry those parts.
+  sibling readings ([THEORY-tmpc3kyj](THEORY-tmpc3kyj.md), [THEORY-tmpry1tn](THEORY-tmpry1tn.md)) carry those parts.
 - **Safety as system engineering** (§6). Safety is "less about trusting
   what is inside the black box, and more about enforcing structural limits
   (e.g. through harnesses) and verifying observable behaviours" (p.8), and
@@ -111,7 +111,7 @@ What could have gone the other way is chiefly the HuggingFace case
 (§6.1): it could have shown a failure that held with the agoric
 prescriptions followed. Krier reads it as failure where they were not
 ("egress controls off", "monitors not running"), which is the reading the
-account predicts, but the case does not test it (NOTE-tmp399dn,
+account predicts, but the case does not test it ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md),
 Limitations).
 
 ## What this does not say
@@ -129,17 +129,17 @@ Limitations).
 
 ## Bearing on the record
 
-- **Corroborates** CLAIM-1664 (on its first clause, partly its second),
-  CLAIM-1630 (the paper is itself an instance of the turn), CLAIM-1636,
-  CLAIM-1640 and CLAIM-1701. Each claim's dated note of 2026-12-05 says how
+- **Corroborates** [CLAIM-1664](../claims.d/CLAIM-1664.md) (on its first clause, partly its second),
+  [CLAIM-1630](../claims.d/CLAIM-1630.md) (the paper is itself an instance of the turn), [CLAIM-1636](../claims.d/CLAIM-1636.md),
+  [CLAIM-1640](../claims.d/CLAIM-1640.md) and [CLAIM-1701](../claims.d/CLAIM-1701.md). Each claim's dated note of 2026-12-05 says how
   far.
-- **Bears on QUESTION-568**: it treats reward hacking and misgeneralization
+- **Bears on [QUESTION-568](../questions.d/QUESTION-568.md)**: it treats reward hacking and misgeneralization
   as "a standard statistical robustness and specification failure" (p.18)
   met on the model side and the deployment side, a reply in kind to the
-  rival CLAIM-1635, and so opposes that rival, through CLAIM-1701.
-- **Opposed in premise** to THEORY-2398 and THEORY-2419: Krier denies that
+  rival [CLAIM-1635](../claims.d/CLAIM-1635.md), and so opposes that rival, through [CLAIM-1701](../claims.d/CLAIM-1701.md).
+- **Opposed in premise** to [THEORY-2398](THEORY-2398.md) and [THEORY-2419](THEORY-2419.md): Krier denies that
   advanced AI is the unitary agent those accounts take it to be. That is
   not a refutation of either on its own premises, so no `rivals` is
   written.
-- CLAIM-1621's regress, that the governing apparatus needs aligning in
+- [CLAIM-1621](../claims.d/CLAIM-1621.md)'s regress, that the governing apparatus needs aligning in
   turn, it grants as a continuing process and does not answer.

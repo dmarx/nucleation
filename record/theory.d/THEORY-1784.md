@@ -45,4 +45,4 @@ improver gain.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Background, consistent, no edge. Krier (2026), read in full (NOTE-tmp399dn), doubts that "the loop is, in fact, closing" (p.20) and sets aside the speed of the process (p.21). This reading's finding, that few self-improvement studies compare improvers at matched budgets, is consistent with that caution and does not test his account of where improvement sits.
+Background, consistent, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), doubts that "the loop is, in fact, closing" (p.20) and sets aside the speed of the process (p.21). This reading's finding, that few self-improvement studies compare improvers at matched budgets, is consistent with that caution and does not test his account of where improvement sits.

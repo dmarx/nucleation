@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-05 (NOTE-tmp399dn). Worth reading as the clearest current statement of Drexler's Comprehensive AI Services and Miller and Drexler's agoric systems applied to scaffolded language-model systems, and as an insider's map of where the alignment discourse's canonical concepts (singletons, instrumental convergence, selection, recursive self-improvement) rest on a unitary-agent ontology. Cautions: a position paper with no data; several load-bearing steps are asserted (that the modular architecture prevents power-seeking, that harness boundaries persist because operators want them); many sources are 2026 posts and podcasts, some the author's own; the author works at Google DeepMind and cites its products as evidence. It does not take up the gradual-disempowerment literature: "Gradual Empowerment?" is only its conclusion's title.
+  Read in full 2026-12-05 ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). Worth reading as the clearest current statement of Drexler's Comprehensive AI Services and Miller and Drexler's agoric systems applied to scaffolded language-model systems, and as an insider's map of where the alignment discourse's canonical concepts (singletons, instrumental convergence, selection, recursive self-improvement) rest on a unitary-agent ontology. Cautions: a position paper with no data; several load-bearing steps are asserted (that the modular architecture prevents power-seeking, that harness boundaries persist because operators want them); many sources are 2026 posts and podcasts, some the author's own; the author works at Google DeepMind and cites its products as evidence. It does not take up the gradual-disempowerment literature: "Gradual Empowerment?" is only its conclusion's title.
 title: 'Intelligence as a Resource'
 version: 2
 history:
@@ -44,12 +44,12 @@ Krier, S. (2026). Intelligence as a Resource: How exactly should we think about 
 
 ## Key takeaways
 
-- AI systems are "better understood as ecosystems of modular, task-bounded services" (abstract); "persistence, authority, and division of labour are largely properties of the surrounding agentic harness … rather than intrinsic drives inside the weights" (p.4). THEORY-tmpgsklh.
-- Instrumental convergence holds "only insofar as" a persistent, utility-maximizing agent acts over an open-ended action space (p.14); what remains is a principal-agent problem, met by restricting the action space and by least authority against "ambient authority" (p.18). THEORY-tmpc3kyj.
-- "there is no locus of activity that corresponds to recursive 'self' improvement" (Drexler, quoted p.19); selection "has no intrinsic bias toward selfishness, dominance, or aggression" (p.17). THEORY-tmpry1tn.
+- AI systems are "better understood as ecosystems of modular, task-bounded services" (abstract); "persistence, authority, and division of labour are largely properties of the surrounding agentic harness … rather than intrinsic drives inside the weights" (p.4). [THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md).
+- Instrumental convergence holds "only insofar as" a persistent, utility-maximizing agent acts over an open-ended action space (p.14); what remains is a principal-agent problem, met by restricting the action space and by least authority against "ambient authority" (p.18). [THEORY-tmpc3kyj](../theory.d/THEORY-tmpc3kyj.md).
+- "there is no locus of activity that corresponds to recursive 'self' improvement" (Drexler, quoted p.19); selection "has no intrinsic bias toward selfishness, dominance, or aggression" (p.17). [THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md).
 - Safety as iterative systems engineering: "trial and error is only a problem insofar as you only have a single chance to align a singleton" (p.21); centralized command "an exception argued for at a specific layer of the stack" (p.24).
-- Its cautions are in NOTE-tmp399dn's Limitations: load-bearing steps asserted, selection given one direction where it matters, and the economy layer conceded open (p.14) and then leaned on.
+- Its cautions are in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)'s Limitations: load-bearing steps asserted, selection given one direction where it matters, and the economy layer conceded open (p.14) and then leaned on.
 
 ## Standing in the record
 
-Filed at the owner's request, and read in full. Before the reading, the record had argued about AI systems as agents (instrumental convergence, THEORY-2407; the paperclip maximizer, THEORY-2427) and about the organizational origins of misalignment, and held nothing from the CAIS or agoric literature this paper builds on.
+Filed at the owner's request, and read in full. Before the reading, the record had argued about AI systems as agents (instrumental convergence, [THEORY-2407](../theory.d/THEORY-2407.md); the paperclip maximizer, [THEORY-2427](../theory.d/THEORY-2427.md)) and about the organizational origins of misalignment, and held nothing from the CAIS or agoric literature this paper builds on.

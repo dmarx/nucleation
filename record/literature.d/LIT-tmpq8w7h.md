@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the author''s PDF, which the lookup fetched.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the author''s PDF, which the lookup fetched.'
 title: 'The Basic AI Drives'
 version: 1
 history:
@@ -33,11 +33,11 @@ implementations: []
 summary: >-
   Stephen M. Omohundro (2008), in P. Wang, B. Goertzel and S. Franklin
   (eds.), Artificial General Intelligence 2008, FAIA 171, IOS Press,
-  483-492. Krier (2026, LIT-tmpj3ukp) cites it as the source of 'AI
+  483-492. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as the source of 'AI
   drives', self-preservation, goal preservation and resource acquisition
   in any sufficiently advanced goal-seeking system, and argues that
   bounded, episodic services need not generate them. It bears on
-  THEORY-2407 (Bostrom's instrumental convergence, LIT-3309), whose drives
+  [THEORY-2407](../theory.d/THEORY-2407.md) (Bostrom's instrumental convergence, [LIT-3309](LIT-3309.md)), whose drives
   it named first. Unverified until read.
 ---
 
@@ -55,9 +55,9 @@ Stephen M. Omohundro (2008), in P. Wang, B. Goertzel and S. Franklin (eds.), Art
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it as
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as
 the source of 'AI drives', self-preservation, goal preservation and resource
 acquisition in any sufficiently advanced goal-seeking system, and argues
 that bounded, episodic services need not generate them. It bears on
-THEORY-2407 (Bostrom's instrumental convergence, LIT-3309), whose drives it
+[THEORY-2407](../theory.d/THEORY-2407.md) (Bostrom's instrumental convergence, [LIT-3309](LIT-3309.md)), whose drives it
 named first.

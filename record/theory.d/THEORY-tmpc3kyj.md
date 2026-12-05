@@ -45,11 +45,11 @@ corroborates:
 - CLAIM-1620
 - CLAIM-1400
 summary: >-
-  Krier (2026), §4, read in full (NOTE-tmp399dn). The account is the
+  Krier (2026), §4, read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is the
   author's; the wording is the reader's and the assistant's (Claude, in
   this session). This reading meets the promote_when; whether the record
-  holds it is the owner's call (ADR-161). It corroborates CLAIM-1620 and
-  CLAIM-1400 by independent argument. It engages no formal power-seeking
+  holds it is the owner's call ([ADR-161](../decisions.d/ADR-161.md)). It corroborates [CLAIM-1620](../claims.d/CLAIM-1620.md) and
+  [CLAIM-1400](../claims.d/CLAIM-1400.md) by independent argument. It engages no formal power-seeking
   result, and its case on coherence rests on two blog posts.
 ---
 
@@ -59,7 +59,7 @@ summary: >-
 
 ## Source
 
-Krier (2026), LIT-tmpj3ukp, §4 (pp.14–19), read in full in NOTE-tmp399dn.
+Krier (2026), [LIT-tmpj3ukp](../literature.d/LIT-tmpj3ukp.md), §4 (pp.14–19), read in full in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md).
 
 ## What was argued
 
@@ -109,13 +109,13 @@ Krier (2026), LIT-tmpj3ukp, §4 (pp.14–19), read in full in NOTE-tmp399dn.
 
 ## Bearing on the record
 
-- **Corroborates CLAIM-1620**: incomplete specification is met by managing
+- **Corroborates [CLAIM-1620](../claims.d/CLAIM-1620.md)**: incomplete specification is met by managing
   discretion, not by granting it unrestricted.
-- **Corroborates CLAIM-1400**: the harm depends on the authority and
+- **Corroborates [CLAIM-1400](../claims.d/CLAIM-1400.md)**: the harm depends on the authority and
   opportunities for action an agent has, and restricting them is the
   remedy; Krier keeps objectives in his list, so the support is for reach
   as the lever, not for reach alone.
-- **Qualifies THEORY-2407 and THEORY-2419**, by conditioning the thesis
-  rather than denying it. THEORY-2403's diagnosis it shares; its remedy it
-  replaces with structural limits. THEORY-1978's substitute instruments
+- **Qualifies [THEORY-2407](THEORY-2407.md) and [THEORY-2419](THEORY-2419.md)**, by conditioning the thesis
+  rather than denying it. [THEORY-2403](THEORY-2403.md)'s diagnosis it shares; its remedy it
+  replaces with structural limits. [THEORY-1978](THEORY-1978.md)'s substitute instruments
   are the ones it uses.

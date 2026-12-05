@@ -40,13 +40,13 @@ source:
 extends:
 - THEORY-tmpgsklh
 summary: >-
-  Krier (2026), §4.3 and §5, read in full (NOTE-tmp399dn). The account is
+  Krier (2026), §4.3 and §5, read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is
   the author's; the wording is the reader's and the assistant's (Claude,
   in this session). This reading meets the promote_when; whether the
-  record holds it is the owner's call (ADR-161). The two clauses could be
+  record holds it is the owner's call ([ADR-161](../decisions.d/ADR-161.md)). The two clauses could be
   split; they are kept together because the paper argues both from one
   premise, that AI systems are allopoietic and designed. It qualifies
-  CLAIM-1359 without contradicting it. The speed of the process is out of
+  [CLAIM-1359](../claims.d/CLAIM-1359.md) without contradicting it. The speed of the process is out of
   its scope.
 ---
 
@@ -56,8 +56,8 @@ summary: >-
 
 ## Source
 
-Krier (2026), LIT-tmpj3ukp, §4.3 (pp.17–18) and §5 (pp.19–21), read in full
-in NOTE-tmp399dn.
+Krier (2026), [LIT-tmpj3ukp](../literature.d/LIT-tmpj3ukp.md), §4.3 (pp.17–18) and §5 (pp.19–21), read in full
+in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md).
 
 ## What was argued
 
@@ -100,16 +100,16 @@ in NOTE-tmp399dn.
 
 ## Bearing on the record
 
-- **CLAIM-1359** (selection alone can make organizations converge on
+- **[CLAIM-1359](../claims.d/CLAIM-1359.md)** (selection alone can make organizations converge on
   power): compatible in form, a selectional route with no reasoning, and
   qualifying in direction, which the account makes depend on the fitness
   criteria.
-- **CLAIM-1815** (recursive improvement with no weight update): a
+- **[CLAIM-1815](../claims.d/CLAIM-1815.md)** (recursive improvement with no weight update): a
   parallel locating improvement outside the weights, with the opposite
   emphasis on what is kept.
-- **THEORY-1938**: discretion moving up to system designers qualifies the
+- **[THEORY-1938](THEORY-1938.md)**: discretion moving up to system designers qualifies the
   ladder of abstraction, since control of those at the top is what the
   account leaves open.
-- **THEORY-1784, THEORY-1789, THEORY-1793**: the record's evidence on
+- **[THEORY-1784](THEORY-1784.md), [THEORY-1789](THEORY-1789.md), [THEORY-1793](THEORY-1793.md)**: the record's evidence on
   self-improving agents is consistent with Krier's scepticism that the loop
   is closing, and does not test his account of where it sits.

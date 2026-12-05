@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the full text linked from the abstract page on papers.agoric.com.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the full text linked from the abstract page on papers.agoric.com.'
 title: 'The Structure of Authority: Why Security Is Not a Separable Concern'
 version: 1
 history:
@@ -28,13 +28,13 @@ implementations: []
 summary: >-
   Mark S. Miller, Bill Tulloh and Jonathan S. Shapiro (2005), in P. Van
   Roy (ed.), Multiparadigm Programming in Mozart/Oz (MOZ 2004), LNCS 3389,
-  Springer, 2-20. Krier (2026, LIT-tmpj3ukp) cites it for the Principle of
+  Springer, 2-20. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it for the Principle of
   Least Authority: components get narrowly attenuated permissions for the
   tasks at hand rather than broad ambient authority, which Krier reads as
   putting into code the economist's answer to objectives that cannot be
   fully specified, restricting the action space and partitioning tasks
-  across roles. It bears on CLAIM-1620 (incomplete specification is no
-  argument for unrestricted discretion) and CLAIM-1643 (competence and
+  across roles. It bears on [CLAIM-1620](../claims.d/CLAIM-1620.md) (incomplete specification is no
+  argument for unrestricted discretion) and [CLAIM-1643](../claims.d/CLAIM-1643.md) (competence and
   jurisdiction extend separately), both of which bound authority apart
   from capability. Unverified until read.
 ---
@@ -53,12 +53,12 @@ Mark S. Miller, Bill Tulloh and Jonathan S. Shapiro (2005), in P. Van Roy (ed.),
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it
 for the Principle of Least Authority: components get narrowly attenuated
 permissions for the tasks at hand rather than broad ambient authority, which
 Krier reads as putting into code the economist's answer to objectives that
 cannot be fully specified, restricting the action space and partitioning
-tasks across roles. It bears on CLAIM-1620 (incomplete specification is no
-argument for unrestricted discretion) and CLAIM-1643 (competence and
+tasks across roles. It bears on [CLAIM-1620](../claims.d/CLAIM-1620.md) (incomplete specification is no
+argument for unrestricted discretion) and [CLAIM-1643](../claims.d/CLAIM-1643.md) (competence and
 jurisdiction extend separately), both of which bound authority apart from
 capability.

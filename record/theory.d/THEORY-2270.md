@@ -76,4 +76,4 @@ and did.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-An analogy, no edge. Krier (2026), read in full (NOTE-tmp399dn), holds that harness boundaries are "by definition extrinsic and not meant to be absorbed" (p.13), while thin scaffolds are absorbed by training (footnote 4, p.10). On this reading, a property held only by a scaffold is Darwinian-like until internal mechanisms keep it after the scaffold is removed. In Krier's terms that is the condition under which a bounded service would stay bounded with its harness taken away, which he does not ask for and does not expect.
+An analogy, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), holds that harness boundaries are "by definition extrinsic and not meant to be absorbed" (p.13), while thin scaffolds are absorbed by training (footnote 4, p.10). On this reading, a property held only by a scaffold is Darwinian-like until internal mechanisms keep it after the scaffold is removed. In Krier's terms that is the condition under which a bounded service would stay bounded with its harness taken away, which he does not ask for and does not expect.

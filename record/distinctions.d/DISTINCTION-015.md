@@ -158,4 +158,4 @@ justification. The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-12-05: Krier (2026), read
 
-A parallel, no edge. Krier (2026), read in full (NOTE-tmp399dn), works with two of these four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18) against "ambient authority". His HuggingFace reading names "broad ambient authority" (p.23) as a cause, a case of effective reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction.
+A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), works with two of these four quantities: what an agent can do, and the permissions it holds, which POLA narrows to "the exact set of tasks at hand" (p.18) against "ambient authority". His HuggingFace reading names "broad ambient authority" (p.23) as a cause, a case of effective reach exceeding what the task needed. He does not separate authorized from legitimate jurisdiction.

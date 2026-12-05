@@ -93,4 +93,4 @@ The question stays open.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Background; it does not answer the question. Krier (2026), read in full (NOTE-tmp399dn), recasts AI risk as "principal-agent problems" (p.18), but his analysis runs downward only: how principals bound agents' discretion. The single gesture upward is that incentives belong "aimed at the human principals" (p.17), which concerns principals' accountability to law and markets, not to their agents. The question's inverse direction is not taken up.
+Background; it does not answer the question. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), recasts AI risk as "principal-agent problems" (p.18), but his analysis runs downward only: how principals bound agents' discretion. The single gesture upward is that incentives belong "aimed at the human principals" (p.17), which concerns principals' accountability to law and markets, not to their agents. The question's inverse direction is not taken up.

@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the post on Substack.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the post on Substack.'
 title: 'The Resource Frame: What AI Doesn''t Inherit From Evolution'
 version: 1
 history:
@@ -30,10 +30,10 @@ implementations: []
 summary: >-
   K. Eric Drexler (2025, revised 2026-01-24), AI Prospects (Substack);
   first published as "Why AI Systems Don't Want Anything". Krier (2026,
-  LIT-tmpj3ukp) cites it for the 'resource frame': AI as an expanding
+  [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it for the 'resource frame': AI as an expanding
   capacity to solve problems, against the 'creature frame' that imports
   from biology the expectation of drives, survival and wants. It bears on
-  THEORY-2407 (instrumental convergence) and CLAIM-1359 (selection alone
+  [THEORY-2407](../theory.d/THEORY-2407.md) (instrumental convergence) and [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone
   can make organizations converge on power), arguing that AI does not
   inherit the evolutionary pressures both assume. Unverified until read.
 ---
@@ -52,10 +52,10 @@ K. Eric Drexler (2025, revised 2026-01-24), AI Prospects (Substack); first publi
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it
 for the 'resource frame': AI as an expanding capacity to solve problems,
 against the 'creature frame' that imports from biology the expectation of
-drives, survival and wants. It bears on THEORY-2407 (instrumental
-convergence) and CLAIM-1359 (selection alone can make organizations converge
+drives, survival and wants. It bears on [THEORY-2407](../theory.d/THEORY-2407.md) (instrumental
+convergence) and [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge
 on power), arguing that AI does not inherit the evolutionary pressures both
 assume.

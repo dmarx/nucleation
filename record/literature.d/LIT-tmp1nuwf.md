@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: arXiv.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: arXiv.'
 title: 'Natural Selection Favors AIs over Humans'
 version: 1
 history:
@@ -25,10 +25,10 @@ first_author: 'Hendrycks'
 keywords: ["natural selection", "evolution", "AI risk", "competition"]
 implementations: []
 summary: >-
-  Dan Hendrycks (2023), arXiv:2303.16200. Krier (2026, LIT-tmpj3ukp) cites
+  Dan Hendrycks (2023), arXiv:2303.16200. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites
   it as the frequently cited argument that evolutionary pressure among
   competing AIs selects for selfish traits that disfavour humans, and
-  argues that it rests on a 'creature' frame. It bears on CLAIM-1359
+  argues that it rests on a 'creature' frame. It bears on [CLAIM-1359](../claims.d/CLAIM-1359.md)
   (selection alone can make organizations converge on power), which makes
   the parallel argument for organizations. Unverified until read.
 ---
@@ -45,9 +45,9 @@ Dan Hendrycks (2023), arXiv:2303.16200.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) cites it as
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it as
 the frequently cited argument that evolutionary pressure among competing AIs
 selects for selfish traits that disfavour humans, and argues that it rests
-on a 'creature' frame. It bears on CLAIM-1359 (selection alone can make
+on a 'creature' frame. It bears on [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make
 organizations converge on power), which makes the parallel argument for
 organizations.

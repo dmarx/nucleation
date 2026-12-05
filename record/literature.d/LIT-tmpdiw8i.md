@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' (LIT-tmpj3ukp), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the report''s PDF in the Oxford University Research Archive, and the copy Krier cites on the former Future of Humanity Institute site.'
+status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the report''s PDF in the Oxford University Research Archive, and the copy Krier cites on the former Future of Humanity Institute site.'
 title: 'Reframing Superintelligence: Comprehensive AI Services as General Intelligence'
 version: 1
 history:
@@ -29,14 +29,14 @@ first_author: 'Drexler'
 keywords: ["comprehensive AI services", "CAIS", "superintelligence", "recursive improvement"]
 implementations: []
 summary: >-
-  K. Eric Drexler (2019), Technical Report #2019-1, Future of Humanity
-  Institute, University of Oxford. Krier (2026, LIT-tmpj3ukp) builds on it
+  K. Eric Drexler (2019), Technical Report [#2019](https://github.com/dmarx/nucleation/issues/2019)-1, Future of Humanity
+  Institute, University of Oxford. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) builds on it
   throughout: it is said to frame superintelligence as Comprehensive AI
   Services, an expanding ecosystem of bounded, task-focused services
   rather than a unitary agent, with no locus of recursive 'self'
   improvement and with human guidance in research and product development.
-  It bears on CLAIM-1636 (model alignment as one service the organization
-  consumes) and on THEORY-2407 (instrumental convergence), which Krier
+  It bears on [CLAIM-1636](../claims.d/CLAIM-1636.md) (model alignment as one service the organization
+  consumes) and on [THEORY-2407](../theory.d/THEORY-2407.md) (instrumental convergence), which Krier
   says bounded, episodic services escape. Unverified until read.
 ---
 
@@ -46,7 +46,7 @@ summary: >-
 
 # LIT-tmpdiw8i: Reframing Superintelligence: Comprehensive AI Services as General Intelligence
 
-K. Eric Drexler (2019), Technical Report #2019-1, Future of Humanity Institute, University of Oxford.
+K. Eric Drexler (2019), Technical Report [#2019](https://github.com/dmarx/nucleation/issues/2019)-1, Future of Humanity Institute, University of Oxford.
 
 ## Key takeaways
 
@@ -54,11 +54,11 @@ K. Eric Drexler (2019), Technical Report #2019-1, Future of Humanity Institute, 
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, LIT-tmpj3ukp) builds on
+Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) builds on
 it throughout: it is said to frame superintelligence as Comprehensive AI
 Services, an expanding ecosystem of bounded, task-focused services rather
 than a unitary agent, with no locus of recursive 'self' improvement and with
-human guidance in research and product development. It bears on CLAIM-1636
+human guidance in research and product development. It bears on [CLAIM-1636](../claims.d/CLAIM-1636.md)
 (model alignment as one service the organization consumes) and on
-THEORY-2407 (instrumental convergence), which Krier says bounded, episodic
+[THEORY-2407](../theory.d/THEORY-2407.md) (instrumental convergence), which Krier says bounded, episodic
 services escape.

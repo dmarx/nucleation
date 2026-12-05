@@ -119,4 +119,4 @@ only in consequence of change". The essay does not test that premise.
 
 ## Note of 2026-12-05: Krier (2026), read
 
-Background Krier leans on, no edge. Krier (2026), read in full (NOTE-tmp399dn), names "Hayekian local knowledge" among the structural limits on centralizing information and accountability (p.12), and Miller and Drexler's agoric systems as "partly inspired by Hayek" (p.3). He cites Hayek 1944 and 1948, not the 1945 essay this reading is from, but his use agrees with it. It gives no evidence toward the promote_when.
+Background Krier leans on, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), names "Hayekian local knowledge" among the structural limits on centralizing information and accountability (p.12), and Miller and Drexler's agoric systems as "partly inspired by Hayek" (p.3). He cites Hayek 1944 and 1948, not the 1945 essay this reading is from, but his use agrees with it. It gives no evidence toward the promote_when.
