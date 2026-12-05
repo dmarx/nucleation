@@ -229,3 +229,18 @@ Mordvintsev and colleagues ([THEORY-2024](../theory.d/THEORY-2024.md)), read, se
 Masumori and colleagues ([THEORY-2008](../theory.d/THEORY-2008.md)), read, find a damage-trained cellular automaton keeping its form by continuous, distributed activity on a recurrent attracting state, with maintenance and repair "two expressions of the same precarious organization". With damage in place of turnover, persistence and regeneration converge, as the claim says they do where persistence needs ongoing regeneration. The rule and alive mask are fixed from outside, so this is not closure either. It fits the claim and does not test it.
 
 No status change.
+
+## Note of 2026-12-05: the exchange "Nucleation's account of an organism, and the literature around it"
+
+A6 and A7 of that exchange (ChatGPT, pasted 2026-12-05) raise this claim's
+point for two further families. Of artificial life, A6 asks: "does the
+modeled individual produce its own constraints, or does the simulation's
+fixed update rule supply the relevant constraints externally?" This
+claim's notes of 2026-11-19 answer it for neural cellular automata, and
+Beer's gliders ([LIT-tmp6z1dr](../literature.d/LIT-tmp6z1dr.md), [LIT-tmpjverl](../literature.d/LIT-tmpjverl.md), Deferred) are the next cases.
+Of self-stabilizing algorithms (Dijkstra 1974, [LIT-tmp5o51e](../literature.d/LIT-tmp5o51e.md), Deferred) and
+autonomic computing ([LIT-2312](../literature.d/LIT-2312.md)), A7 says they "can exhibit remarkably
+sophisticated self-maintenance while their constitutive rules remain
+externally specified". In this claim's terms, they regenerate without
+closure. Both are analogies, so no relation is written. The note is the
+assistant's (Claude, in this session).
