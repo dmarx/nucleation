@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'Add a relation registry and reusable field definitions to luria, and apply them to this record'
-version: 1
+version: 2
 stage: idea
 method:
 - operationalization
@@ -48,3 +48,19 @@ configuration with `yaml.safe_load`, which resolves anchors, aliases and
 `<<` merge keys (checked on 2026-12-05), but an anchor declares no relation
 and checks nothing. Whether a group of related flags, such as
 ADR-tmp9ies6's, is a reusable field or a vocabulary group is for the design.
+
+## Note of 2026-12-05: the luria issue opened
+
+At the owner's go-ahead, 2026-12-05, opened as dmarx/luria#423: a
+top-level relation registry declaring a relation once with both ends, and
+reusable field definitions taken with `use:`, with a migration that groups
+identical declarations and reports near-identical ones. Measuring for the
+issue found the drift A1 predicted, not only the volume: `superseded_by`
+is declared on 16 schemes and names its converse on 6; `bears_on` to
+QUESTION names its converse `bearing` on 4 and not on SYNTHESIS or EXEC.
+Whether each difference is intended is for the migration's report, not
+this note.
+
+## History
+
+- v2 (2026-12-05): the luria issue opened.
