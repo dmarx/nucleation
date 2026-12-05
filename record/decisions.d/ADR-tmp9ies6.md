@@ -9,7 +9,7 @@ date: '2026-12-05'
 summary: >-
   At the owner's direction of 2026-12-05, to find results that could be
   published, the closed `topics` vocabulary gains three curation flags,
-  carried after an entry's topics as `anthology-candidate` is (ADR-005):
+  carried after an entry's topics as `anthology-candidate` is ([ADR-005](ADR-005.md)):
   `publishable`, on a claim, a result held correct (Active, with a
   demonstrated or empirical warrant) that an Open publication lead would
   write up; `untried`, on a lead, a study or experiment that as far as the
@@ -55,18 +55,18 @@ three classes.
   partial check, such as a reading of the nearest precursors, is recorded
   in the entry's text, and removes `novelty-unchecked`.
 - **First application.**
-  - `publishable`: CLAIM-1099, CLAIM-237, CLAIM-245, CLAIM-537 and
-    CLAIM-572, the demonstrated Active claims the publication leads of
+  - `publishable`: [CLAIM-1099](../claims.d/CLAIM-1099.md), [CLAIM-237](../claims.d/CLAIM-237.md), [CLAIM-245](../claims.d/CLAIM-245.md), [CLAIM-537](../claims.d/CLAIM-537.md) and
+    [CLAIM-572](../claims.d/CLAIM-572.md), the demonstrated Active claims the publication leads of
     the pull request filing A's shortlist leads would write up. The
-    corrective-capacity claims (CLAIM-705, CLAIM-704, CLAIM-1624) and
-    CLAIM-1639 are demonstrated but Proposed, so not yet.
-  - `untried`: LEAD-085, the governed schema comparison. None of the ten
-    systems read for QUESTION-458 varies governance against
+    corrective-capacity claims ([CLAIM-705](../claims.d/CLAIM-705.md), [CLAIM-704](../claims.d/CLAIM-704.md), [CLAIM-1624](../claims.d/CLAIM-1624.md)) and
+    [CLAIM-1639](../claims.d/CLAIM-1639.md) are demonstrated but Proposed, so not yet.
+  - `untried`: [LEAD-085](../leads.d/LEAD-085.md), the governed schema comparison. None of the ten
+    systems read for [QUESTION-458](../questions.d/QUESTION-458.md) varies governance against
     performance-gating.
   - `novelty-unchecked`: the claims of the publication leads nobody has
-    checked: CLAIM-1672, CLAIM-1700, CLAIM-761, CLAIM-1093, CLAIM-1099,
-    CLAIM-1357, CLAIM-1606, CLAIM-1639, CLAIM-705, CLAIM-704 and
-    CLAIM-1624.
+    checked: [CLAIM-1672](../claims.d/CLAIM-1672.md), [CLAIM-1700](../claims.d/CLAIM-1700.md), [CLAIM-761](../claims.d/CLAIM-761.md), [CLAIM-1093](../claims.d/CLAIM-1093.md), [CLAIM-1099](../claims.d/CLAIM-1099.md),
+    [CLAIM-1357](../claims.d/CLAIM-1357.md), [CLAIM-1606](../claims.d/CLAIM-1606.md), [CLAIM-1639](../claims.d/CLAIM-1639.md), [CLAIM-705](../claims.d/CLAIM-705.md), [CLAIM-704](../claims.d/CLAIM-704.md) and
+    [CLAIM-1624](../claims.d/CLAIM-1624.md).
 
 ## Alternatives rejected
 
