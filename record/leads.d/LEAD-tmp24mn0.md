@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Weigh merging POSTMORTEM and RETRO into one review scheme with a kind, against the reasons ADR-115 kept them apart'
+title: 'Weigh merging POSTMORTEM and RETRO into one review scheme with a kind, against the reasons they were kept apart'
 version: 1
 stage: idea
 method:
@@ -24,7 +24,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: ADR-115 CASE-tmpjffl6 — Proposed or new; entries this entry cites as open -->
 
-# LEAD-tmp24mn0: Weigh merging POSTMORTEM and RETRO into one review scheme with a kind, against the reasons [ADR-115](../decisions.d/ADR-115.md) kept them apart
+# LEAD-tmp24mn0: Weigh merging POSTMORTEM and RETRO into one review scheme with a kind, against the reasons they were kept apart
 
 ## What it would do
 
