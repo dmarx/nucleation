@@ -31,6 +31,13 @@ line:
 - learned-structure
 rests_on:
 - CLAIM-tmpiteyb
+grounds:
+- CASE-tmp567bi
+- CASE-tmp1meve
+- CASE-tmplu66e
+- CASE-tmpbhs6f
+- CASE-tmp0s9nc
+- CASE-tmpxg821
 summary: >-
   A9 §16 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), its table of "resolution bottlenecks" and its reading of

@@ -31,6 +31,8 @@ rests_on:
 complements:
 - CLAIM-1740
 - CLAIM-1596
+- CLAIM-tmpy56v4
+- CLAIM-tmpi1ldk
 summary: >-
   A7 §5 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), "three forms of organizational work", with A6 §3's contrast

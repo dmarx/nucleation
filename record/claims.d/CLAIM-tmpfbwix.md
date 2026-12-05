@@ -33,6 +33,7 @@ complements:
 - CLAIM-1580
 - CLAIM-1831
 - CLAIM-1770
+- CLAIM-tmpglh7a
 summary: >-
   A9 §18, "The broader thesis: intelligence as coordinated adaptive
   resolution", of the exchange "Universal Memory Schema Argument"

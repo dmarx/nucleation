@@ -26,6 +26,8 @@ tags:
 date: '2026-12-05'
 line:
 - learned-structure
+complements:
+- CLAIM-tmpxhsf7
 summary: >-
   A3 §1 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), reporting Schmidt et al. (EMNLP 2024) and Zouhar et al.

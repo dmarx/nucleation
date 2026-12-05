@@ -29,6 +29,8 @@ line:
 - learned-structure
 rests_on:
 - CLAIM-1611
+complements:
+- CLAIM-tmpgbsxq
 summary: >-
   A8 §14, "Revised integrated thesis: the governance of resolution", with
   the opening framing of A8 that nonuniversal representational primitives

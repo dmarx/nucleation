@@ -18,6 +18,7 @@ line:
 advances:
 - CLAIM-1595
 - CLAIM-1637
+- CLAIM-tmp6qdxw
 summary: >-
   A7 §16's Experiment A of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05), "Organizational substitution", with the controls A6
