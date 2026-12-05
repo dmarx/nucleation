@@ -1215,6 +1215,7 @@ schemes:
         converse: reported_in
         derived: true
       superseded_by:
+        converse: supersedes
         scheme:
         - LIT
         - ANTH
@@ -1226,6 +1227,13 @@ schemes:
         forbidden_when:
           status:
           - Active
+      supersedes:
+        label: Supersedes
+        scheme: LIT
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       published:
         required: true
@@ -1283,6 +1291,7 @@ schemes:
         converse: reported_in
         derived: true
       superseded_by:
+        converse: supersedes
         scheme: NOTE
         many: true
         required: false
@@ -1292,6 +1301,13 @@ schemes:
         forbidden_when:
           status:
           - Read
+      supersedes:
+        label: Supersedes
+        scheme: NOTE
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       status:
         vocabulary: note-statuses
@@ -1468,6 +1484,7 @@ schemes:
         converse: reported_in
         derived: true
       superseded_by:
+        converse: supersedes
         scheme: THEORY
         many: true
         required: false
@@ -1477,6 +1494,13 @@ schemes:
         forbidden_when:
           status:
           - Active
+      supersedes:
+        label: Supersedes
+        scheme: THEORY
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       promote_when:
         required_when:
@@ -1536,6 +1560,7 @@ schemes:
     axis: tags
     references:
       superseded_by:
+        converse: supersedes
         scheme: ADR
         many: true
         required: false
@@ -1545,6 +1570,13 @@ schemes:
         forbidden_when:
           status:
           - Active
+      supersedes:
+        label: Supersedes
+        scheme: ADR
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
       reviewed_by:
         label: Reviewed by
         blurb: the postmortems and retrospectives that review how this decision has worked, derived from their `reviews`, computed for
@@ -1584,6 +1616,7 @@ schemes:
     axis: tags
     references:
       superseded_by:
+        converse: supersedes
         scheme: DP
         many: true
         required: false
@@ -1593,6 +1626,13 @@ schemes:
         forbidden_when:
           status:
           - Active
+      supersedes:
+        label: Supersedes
+        scheme: DP
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
   QUESTION:
     title: Questions
     blurb: >-
@@ -1670,12 +1710,13 @@ schemes:
         label: Bearing on it
         blurb: the claims, accounts and cases that bear on this question without answering it, written
           by `luria link --fix` from their `bears_on` (ADR-060, ADR-092)
-        scheme: [CLAIM, THEORY, CASE, DISTINCTION]
+        scheme: [CLAIM, THEORY, CASE, DISTINCTION, SYNTHESIS, EXEC]
         required: false
         many: true
         converse: bears_on
         derived: true
       superseded_by:
+        converse: supersedes
         scheme: QUESTION
         many: true
         required: false
@@ -1685,6 +1726,13 @@ schemes:
         forbidden_when:
           status:
           - Open
+      supersedes:
+        label: Supersedes
+        scheme: QUESTION
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       status:
         vocabulary: question-statuses
@@ -2055,6 +2103,7 @@ schemes:
         many: true
         converse: drawn_on_by
       superseded_by:
+        converse: supersedes
         scheme: CASE
         many: true
         required: false
@@ -2064,6 +2113,13 @@ schemes:
         forbidden_when:
           status:
           - Active
+      supersedes:
+        label: Supersedes
+        scheme: CASE
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       status:
         vocabulary: statuses
@@ -2286,12 +2342,13 @@ schemes:
         label: Supersedes
         blurb: the claim about support this argument replaced, written by `luria link --fix` from its
           `superseded_by` (ADR-061)
-        scheme: CLAIM
+        scheme: [CLAIM, ARG]
         required: false
         many: true
         converse: superseded_by
         derived: true
       superseded_by:
+        converse: supersedes
         scheme: ARG
         many: true
         required: false
@@ -2376,6 +2433,7 @@ schemes:
         converse: presupposes
         derived: true
       superseded_by:
+        converse: supersedes
         scheme: LEAD
         many: true
         required: false
@@ -2385,6 +2443,13 @@ schemes:
         forbidden_when:
           status:
           - Open
+      supersedes:
+        label: Supersedes
+        scheme: LEAD
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       status:
         vocabulary: lead-statuses
@@ -2559,6 +2624,7 @@ schemes:
         many: true
         converse: prompted_by
       superseded_by:
+        converse: supersedes
         scheme: [POSTMORTEM, RETRO]
         many: true
         required: false
@@ -2568,6 +2634,13 @@ schemes:
         forbidden_when:
           status:
           - Accepted
+      supersedes:
+        label: Supersedes
+        scheme: POSTMORTEM
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       status:
         vocabulary: postmortem-statuses
@@ -2623,6 +2696,7 @@ schemes:
         many: true
         converse: prompted_by
       superseded_by:
+        converse: supersedes
         scheme: RETRO
         many: true
         required: false
@@ -2632,6 +2706,13 @@ schemes:
         forbidden_when:
           status:
           - Accepted
+      supersedes:
+        label: Supersedes
+        scheme: [RETRO, POSTMORTEM]
+        required: false
+        many: true
+        converse: superseded_by
+        derived: true
     fields:
       status:
         vocabulary: postmortem-statuses
@@ -2716,6 +2797,7 @@ schemes:
         many: true
         converse: integrated_by
       bears_on:
+        converse: bearing
         label: Bears on
         blurb: a question the account's scope answers or leaves open
         scheme: QUESTION
@@ -2788,6 +2870,7 @@ schemes:
         many: true
         converse: summarized_by
       bears_on:
+        converse: bearing
         label: Bears on
         blurb: a question the summary reports as answered or open
         scheme: QUESTION
@@ -2906,6 +2989,13 @@ code:
 repair:
   prune_stale: true
 lint:
+  # One relation, declared alike wherever it is declared (luria #423). The
+  # acknowledged fields differ on purpose, each with why.
+  divergent_relations:
+    supports: >-
+      one derived field read off two primary relations, `rests_on` between
+      claims and `grounds` from outside them (ADR-032), so a claim's page lists
+      everything it supports in one place
   fail_on:
   - workflow-temp-codes
   - source-mismatch
