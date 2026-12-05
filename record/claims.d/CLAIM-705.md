@@ -11,7 +11,7 @@ statement: >-
   arrive at rate λ and are resolved at rate μ < λ, at most a share μ/λ can
   ever be resolved in time, whatever the order of review, and under
   first-come review none filed after a finite time is
-version: 8
+version: 9
 history:
 - version: 2
   date: '2026-11-16'
@@ -57,6 +57,12 @@ history:
     #918): carries dependence-and-domination, rightful-power as well, as
     proposed in the black-sheep sections of the line summaries,
     rechecked and checked against ADR-085. No other change.
+- version: 9
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -70,6 +76,7 @@ tags:
 - society-and-governance
 - operations-research
 - philosophy-of-technology
+- novelty-unchecked
 date: '2026-11-15'
 line:
 - distributed-agency

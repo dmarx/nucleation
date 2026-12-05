@@ -33,17 +33,16 @@ history:
 - version: 4
   date: '2026-12-05'
   note: >-
-    At the owner's proposal of 2026-12-05 to tag opportunities for
-    novelty and suspected novelty (ADR-tmp9ies6): its posing of the
-    first problem and the automatic direction, whose novelty rests
-    on THEORY-174's remark that the simulation preorder is not shown
-    to relate to Blackwell's order. No other change.
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    publishable, a demonstrated result held Active that a
+    publication lead on directed transport would write up. No other
+    change.
 role: granted
 warrant: demonstrated
 tags:
 - mathematical-statistics
 - contextuality
-- novelty-suspected
+- publishable
 date: '2026-10-10'
 line: pragmatic-transport
 grounds:

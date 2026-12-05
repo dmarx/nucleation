@@ -13,7 +13,7 @@ statement: >-
   which of them holds authority over the others, so a state can stay
   continuous as an actor while the organization producing its positions
   changes under it
-version: 7
+version: 6
 history:
 - version: 2
   date: '2026-10-22'
@@ -53,13 +53,6 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §7.0, §10.3. No other change.
-- version: 7
-  date: '2026-12-05'
-  note: >-
-    At the owner's proposal of 2026-12-05 to tag opportunities for
-    novelty and suspected novelty (ADR-tmp9ies6): Pierson's 1997
-    precursor, Abbott, Sewell and Putnam do not state it; Pierson's
-    2000 article is unread. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -74,7 +67,6 @@ tags:
 - society-and-governance
 - complex-systems
 - agency
-- novelty-suspected
 date: '2026-10-22'
 line:
 - distributed-agency

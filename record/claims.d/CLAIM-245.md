@@ -24,16 +24,16 @@ history:
 - version: 3
   date: '2026-12-05'
   note: >-
-    At the owner's proposal of 2026-12-05 to tag opportunities for
-    novelty and suspected novelty (ADR-tmp9ies6): its
-    counterexamples answer a gap one reading named; no search was
-    made. No other change.
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    publishable, a demonstrated result held Active that a
+    publication lead on directed transport would write up. No other
+    change.
 role: granted
 warrant: demonstrated
 tags:
 - contextuality
 - mathematics
-- novelty-suspected
+- publishable
 date: '2026-10-10'
 line:
 - pragmatic-transport

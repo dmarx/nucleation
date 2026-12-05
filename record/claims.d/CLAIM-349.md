@@ -12,7 +12,7 @@ statement: >-
   unconditional, is a maladaptive regime and not more control, so
   flexibility is a context-sensitive property of maintained influence
   relations, not of how much is inhibited
-version: 9
+version: 8
 history:
 - version: 2
   date: '2026-10-21'
@@ -74,13 +74,6 @@ history:
     Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
     states its proposition without citing it, in scope 10. No other
     change.
-- version: 9
-  date: '2026-12-05'
-  note: >-
-    At the owner's proposal of 2026-12-05 to tag opportunities for
-    novelty and suspected novelty (ADR-tmp9ies6): the three-way
-    split, left standing against Guida et al.; Bond 2018, the
-    closest precursor, is Unavailable. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -98,7 +91,6 @@ tags:
 - self-governance
 - psychopathology-and-treatment
 - agency
-- novelty-suspected
 date: '2026-10-18'
 line:
 - will-organization

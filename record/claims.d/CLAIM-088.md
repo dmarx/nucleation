@@ -9,7 +9,7 @@ statement: >-
   goal-oriented communication; what is new is applying it to
   sheaf-structured pragmatic observations under sequential,
   context-dependent reconstruction
-version: 3
+version: 2
 history:
 - version: 2
   date: '2026-11-11'
@@ -17,20 +17,11 @@ history:
     The summary said none of the three works A86 named is in the record;
     all three were read on 2026-10-09, as "The prior art, read" says.
     The summary now says so. No other change.
-- version: 3
-  date: '2026-12-05'
-  note: >-
-    At the owner's proposal of 2026-12-05 to tag opportunities for
-    novelty and suspected novelty (ADR-tmp9ies6): the
-    sheaf-structured application left after three works were read;
-    that the remainder is new is inferred, not searched. No other
-    change.
 role: granted
 warrant: interpretive
 tags:
 - information-theory
 - philosophy-of-language
-- novelty-suspected
 date: '2026-10-08'
 line: pragmatic-transport
 complements:

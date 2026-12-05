@@ -4,7 +4,15 @@ status: Open
 formerly:
 - LEAD-tmpeng6t
 title: 'Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    untried: the ten systems read for QUESTION-458 (its note of
+    2026-11-12) include none that varies governance against
+    performance-gating, which this study does. No other change.
 stage: specified
 priority: high
 method:
@@ -12,6 +20,7 @@ method:
 tags:
 - design-rationale
 - databases
+- untried
 date: '2026-11-19'
 line:
 - record-as-apparatus
