@@ -13,7 +13,7 @@ summary: >-
   patterns, `denies_ground_of` and `denies_corroboration_of`, put a
   denying claim in the `dialectic` thread of each claim that takes the
   denied reading as grounds or corroboration. First application:
-  CLAIM-tmpb1ptv denies THEORY-2398, Bostrom's control problem. Rejected:
+  [CLAIM-tmpb1ptv](../claims.d/CLAIM-tmpb1ptv.md) denies [THEORY-2398](../theory.d/THEORY-2398.md), Bostrom's control problem. Rejected:
   widening `objects_to` to THEORY, which luria refuses because a chain
   walks one scheme; filing the outside position as a claim in its
   author's voice for the record to object to, which duplicates the
@@ -30,7 +30,7 @@ not as an outright counter". A rival is THEORY to THEORY: two outside
 accounts that cannot both be right. A counter, in the record's sense, is
 one of its own claims that `objects_to` another claim, and `objects_to` is
 declared CLAIM to CLAIM. Bostrom's positions are on the record only as
-readings (THEORY-2398, THEORY-2407, THEORY-2419, THEORY-2427), and no claim
+readings ([THEORY-2398](../theory.d/THEORY-2398.md), [THEORY-2407](../theory.d/THEORY-2407.md), [THEORY-2419](../theory.d/THEORY-2419.md), [THEORY-2427](../theory.d/THEORY-2427.md)), and no claim
 of the record states them. So the record could say that Krier and Bostrom
 disagree, but not that the record itself holds Bostrom wrong. The owner:
 "we should make it so CLAIMs can deny THEORYs".
@@ -53,8 +53,8 @@ chain. Two patterns put it there:
 - `denies_corroboration_of`: `(d:CLAIM)-[:denies]->(t:THEORY)-[:corroborates]->(c:CLAIM)`,
   so a claim the denied reading corroborates has it too.
 
-The demonstration is CLAIM-tmpb1ptv, which denies THEORY-2398 and so joins
-the thread of CLAIM-1635, the objection that THEORY-2398 corroborates.
+The demonstration is [CLAIM-tmpb1ptv](../claims.d/CLAIM-tmpb1ptv.md), which denies [THEORY-2398](../theory.d/THEORY-2398.md) and so joins
+the thread of [CLAIM-1635](../claims.d/CLAIM-1635.md), the objection that [THEORY-2398](../theory.d/THEORY-2398.md) corroborates.
 
 A denial is a claim's content, not a status on the reading: the reading
 stays what the source says, and it is the claim's credence (`status`) that
@@ -84,6 +84,6 @@ reading's page lists the claims that deny it. A claim that rests on a
 denied reading shows the denial in its thread, so a conflict between two
 of the record's claims mediated by a reading is no longer invisible.
 Applying it elsewhere is ordinary filing. Krier's readings, once their pull
-request merges, can be added to CLAIM-tmpb1ptv as `grounds`.
+request merges, can be added to [CLAIM-tmpb1ptv](../claims.d/CLAIM-tmpb1ptv.md) as `grounds`.
 
 <!-- inactive-ok-file: CLAIM-tmpb1ptv CLAIM-1635 THEORY-2398 THEORY-2407 THEORY-2419 THEORY-2427 — Proposed; the first application and the entries it concerns -->

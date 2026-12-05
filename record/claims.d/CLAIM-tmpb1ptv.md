@@ -34,12 +34,12 @@ denies:
 - THEORY-2398
 summary: >-
   The record's own claim against Bostrom's control-problem account
-  (THEORY-2398), filed as the first application of ADR-tmpbbq8x at the
+  ([THEORY-2398](../theory.d/THEORY-2398.md)), filed as the first application of [ADR-tmpbbq8x](../decisions.d/ADR-tmpbbq8x.md) at the
   owner's direction of 2026-12-05: "we should make it so CLAIMs can deny
   THEORYs", following "file it as a rival to bostrom (if not as an
   outright counter. the krier paper is extremely close to the position we
-  are taking.)". It draws together what CLAIM-1664, CLAIM-1636 and
-  CLAIM-1640 already hold and states it against the reading. The wording
+  are taking.)". It draws together what [CLAIM-1664](CLAIM-1664.md), [CLAIM-1636](CLAIM-1636.md) and
+  [CLAIM-1640](CLAIM-1640.md) already hold and states it against the reading. The wording
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
@@ -50,22 +50,22 @@ summary: >-
 
 ## The claim
 
-THEORY-2398 reads Bostrom (2014) as holding that the control problem must
+[THEORY-2398](../theory.d/THEORY-2398.md) reads Bostrom (2014) as holding that the control problem must
 be solved before a first superintelligence exists, and that since
 capability control is at best temporary, the lasting solution is loading
 suitable values into the system. This claim denies that reading's last
-step. It does not deny that a model's dispositions matter: CLAIM-1636
+step. It does not deny that a model's dispositions matter: [CLAIM-1636](CLAIM-1636.md)
 holds model alignment to be one specialized service the organization
 consumes. It denies that this service is where the problem's lasting part
 lies.
 
 ## Why
 
-- CLAIM-1664: what is called alignment is an organizational problem that
+- [CLAIM-1664](CLAIM-1664.md): what is called alignment is an organizational problem that
   precedes AI, and a model enters it as one participant.
-- CLAIM-1636: model alignment is one service within the organization that
+- [CLAIM-1636](CLAIM-1636.md): model alignment is one service within the organization that
   employs the model, not an alternative to that organization's alignment.
-- CLAIM-1640: distributing alignment differentiates the problem into
+- [CLAIM-1640](CLAIM-1640.md): distributing alignment differentiates the problem into
   separately governable relations rather than relocating it.
 
 If those hold, the lasting part of the problem is the governing of those
@@ -84,5 +84,5 @@ added as `grounds`.
 ## Standing
 
 Proposed. In the dialectic thread, `denies_corroboration_of` places this
-claim beside CLAIM-1635, the record's objection that model-level alignment
-is the hard part, which THEORY-2398 corroborates.
+claim beside [CLAIM-1635](CLAIM-1635.md), the record's objection that model-level alignment
+is the hard part, which [THEORY-2398](../theory.d/THEORY-2398.md) corroborates.
