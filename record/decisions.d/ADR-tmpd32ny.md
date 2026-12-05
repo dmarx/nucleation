@@ -69,26 +69,26 @@ groups by. Neither needed adding.
   research audit of 2026-12-04 are seeded: a lead A names at P0 gets 10,
   at P1 25, at P2 40; a lead that advances an entry A names, without being
   named itself, gets 5 more (15, 30, 45). A lead reached both ways takes
-  the sooner value. LEAD-249 is counted as named: it is the second
-  realizer A's P1 item asks for, though A cites CASE-325 and CLAIM-890
+  the sooner value. [LEAD-249](../leads.d/LEAD-249.md) is counted as named: it is the second
+  realizer A's P1 item asks for, though A cites [CASE-325](../cases.d/CASE-325.md) and [CLAIM-890](../claims.d/CLAIM-890.md)
   rather than the lead.
 
   | lead | value | why |
   |---|---|---|
-  | LEAD-252 | 10 | named at P0, independent formal recomputation |
-  | LEAD-193 | 15 | advances CLAIM-470, P0 |
-  | LEAD-140 | 15 | advances QUESTION-388, P0 |
-  | LEAD-249 | 25 | the second realizer of A's P1 item |
-  | LEAD-206 | 25 | named at P1, independent census coding |
-  | LEAD-085 | 25 | named at P1, governed schema comparison |
-  | LEAD-312 | 25 | named at P1, owner capability trajectories |
-  | LEAD-343 | 30 | named at P2, and advances QUESTION-568, P1 |
-  | LEAD-077 | 30 | advances CLAIM-467, P1 |
-  | LEAD-tmp4yyu5 | 30 | advances CLAIM-467, P1 |
+  | [LEAD-252](../leads.d/LEAD-252.md) | 10 | named at P0, independent formal recomputation |
+  | [LEAD-193](../leads.d/LEAD-193.md) | 15 | advances [CLAIM-470](../claims.d/CLAIM-470.md), P0 |
+  | [LEAD-140](../leads.d/LEAD-140.md) | 15 | advances [QUESTION-388](../questions.d/QUESTION-388.md), P0 |
+  | [LEAD-249](../leads.d/LEAD-249.md) | 25 | the second realizer of A's P1 item |
+  | [LEAD-206](../leads.d/LEAD-206.md) | 25 | named at P1, independent census coding |
+  | [LEAD-085](../leads.d/LEAD-085.md) | 25 | named at P1, governed schema comparison |
+  | [LEAD-312](../leads.d/LEAD-312.md) | 25 | named at P1, owner capability trajectories |
+  | [LEAD-343](../leads.d/LEAD-343.md) | 30 | named at P2, and advances [QUESTION-568](../questions.d/QUESTION-568.md), P1 |
+  | [LEAD-077](../leads.d/LEAD-077.md) | 30 | advances [CLAIM-467](../claims.d/CLAIM-467.md), P1 |
+  | [LEAD-tmp4yyu5](../leads.d/LEAD-tmp4yyu5.md) | 30 | advances [CLAIM-467](../claims.d/CLAIM-467.md), P1 |
 
-  Seven items have no lead: ARG-278 (P0), QUESTION-538 (P0), QUESTION-566,
-  CLAIM-1700 and Appendix Q (P1), CLAIM-1639 (P2), and CASE-325 beyond
-  LEAD-249. They stay unseeded until a lead is filed for them.
+  Seven items have no lead: [ARG-278](../arguments.d/ARG-278.md) (P0), [QUESTION-538](../questions.d/QUESTION-538.md) (P0), [QUESTION-566](../questions.d/QUESTION-566.md),
+  [CLAIM-1700](../claims.d/CLAIM-1700.md) and Appendix Q (P1), [CLAIM-1639](../claims.d/CLAIM-1639.md) (P2), and [CASE-325](../cases.d/CASE-325.md) beyond
+  [LEAD-249](../leads.d/LEAD-249.md). They stay unseeded until a lead is filed for them.
 
 ## Alternatives rejected
 

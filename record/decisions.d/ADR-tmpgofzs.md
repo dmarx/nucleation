@@ -24,7 +24,7 @@ summary: >-
 
 ## Context
 
-The backlog (ADR-tmpd32ny) orders leads by when to take them up. The
+The backlog ([ADR-tmpd32ny](ADR-tmpd32ny.md)) orders leads by when to take them up. The
 owner asked, on 2026-12-05, for a flag saying whether a lead can be
 "tractably completely delegatable to an LLM agent, e.g. a lead suggesting
 reading deferred work, a numerical simulation". Such a lead can be handed
@@ -52,15 +52,15 @@ proceed without them.
   pressing Open leads marked `agent`, across methods. Each method page has
   a delegation column.
 - **First application.** The ten leads seeded from A's shortlist
-  (ADR-tmpd32ny) are judged from their plans:
-  - LEAD-206 is `human`: it asks for a human second coder.
+  ([ADR-tmpd32ny](ADR-tmpd32ny.md)) are judged from their plans:
+  - [LEAD-206](../leads.d/LEAD-206.md) is `human`: it asks for a human second coder.
   - The other nine are `agent`:
-    - LEAD-252, a recomputation in another session;
-    - LEAD-193, LEAD-140, LEAD-085, LEAD-077 and LEAD-tmp4yyu5, simulated
+    - [LEAD-252](../leads.d/LEAD-252.md), a recomputation in another session;
+    - [LEAD-193](../leads.d/LEAD-193.md), [LEAD-140](../leads.d/LEAD-140.md), [LEAD-085](../leads.d/LEAD-085.md), [LEAD-077](../leads.d/LEAD-077.md) and [LEAD-tmp4yyu5](../leads.d/LEAD-tmp4yyu5.md), simulated
       or agent-run studies;
-    - LEAD-249, a model of a second realizer;
-    - LEAD-312, coding the census and the devlog;
-    - LEAD-343, a survey of literature, so far as its works can be fetched
+    - [LEAD-249](../leads.d/LEAD-249.md), a model of a second realizer;
+    - [LEAD-312](../leads.d/LEAD-312.md), coding the census and the devlog;
+    - [LEAD-343](../leads.d/LEAD-343.md), a survey of literature, so far as its works can be fetched
       lawfully.
 
 ## Alternatives rejected
