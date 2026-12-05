@@ -16,3 +16,8 @@
   general one, given a review that sees the workaround's cost) and
   CLAIM-tmp4zmw6 (luria's one-scheme rule was enabling, keeping what a
   chain checks).
+- **A term for it**, at the owner's word: TERM-tmpo1fi1, productive
+  constraint (a constraint whose refusal of a narrow fix redirects the
+  answer to a more general one), kept apart from TERM-234's enabling
+  constraint by DISTINCTION-tmp5vzyh; and, as the alternative,
+  TERM-tmpjg1ji, a broad term covering both.

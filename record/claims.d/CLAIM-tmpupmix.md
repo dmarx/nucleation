@@ -28,6 +28,8 @@ line:
 - record-as-apparatus
 complements:
 - CLAIM-419
+uses:
+- TERM-tmpo1fi1
 summary: >-
   One reading of the owner's word of 2026-12-05, "we should note the
   forced migration from chains to views as an example of a 'productive
