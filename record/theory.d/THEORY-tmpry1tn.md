@@ -41,6 +41,7 @@ extends:
 - THEORY-tmpgsklh
 - THEORY-tmpry1zt
 - THEORY-tmpmrf8n
+- THEORY-tmpsqwgc
 summary: >-
   Krier (2026), §4.3 and §5, read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is
   the author's; the wording is the reader's and the assistant's (Claude,
@@ -116,3 +117,8 @@ in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md).
   self-improving agents is consistent with Krier's scepticism that the loop
   is closing, and does not test his account of where it sits.
 
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Carries further THEORY-tmpsqwgc. Drexler argues that automating AI research "isn't 'self'-modification of an entity—it's an accelerating development process with no persistent self", and that selection on AI points to human utility, which are this account's two parts. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

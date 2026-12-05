@@ -48,3 +48,9 @@ auditable ones, and whether that changes as liability, audit and procurement
 rules change. A finding either way, with the selective environment
 described, answers it for that environment; a general answer would need the
 environments compared.
+
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Bears on it (THEORY-tmpsqwgc). Drexler answers that selection favours "human utility and satisfaction", as in domestication, so that the risk is harm from pleasing humans, not autonomous agents. He does not show that the utility selected for disfavours autonomy and persistence, which is what this question asks (NOTE-tmpdoxzt, Limitations). The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

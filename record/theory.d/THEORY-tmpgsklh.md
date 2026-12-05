@@ -58,6 +58,7 @@ rivals:
 extends:
 - THEORY-tmpriib6
 - THEORY-tmpk153j
+- THEORY-tmpsqwgc
 summary: >-
   Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)). The account is the author's;
   the wording is the reader's and the assistant's (Claude, in this
@@ -160,3 +161,8 @@ This account now `rivals` [THEORY-2398](THEORY-2398.md) (the control problem mus
 
 Not filed: a counter. A counter is a claim of the record's own, in the opposing voice, that `objects_to` another claim. Bostrom's accounts are readings (THEORY), not claims of the record, and no claim of the record states the unitary-agent position (only [CLAIM-1359](../claims.d/CLAIM-1359.md) cites these readings, for selection). A counter would first need that position filed as a claim, in Bostrom's voice, for the record's own claim to object to; that is the owner's call. The wording is the assistant's (Claude, in this session).
 
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Carries further THEORY-tmpsqwgc, the resource frame Krier cites (Drexler 2025c), now read. Krier's account adds the economics (Coase, general-purpose technologies) and the ecosystem; the selection argument and the conditional reading of instrumental convergence are already Drexler's. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

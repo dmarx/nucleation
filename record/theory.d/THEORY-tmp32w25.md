@@ -27,6 +27,7 @@ source:
 - LIT-tmp1nuwf
 rivals:
 - THEORY-tmpry1tn
+- THEORY-tmpsqwgc
 corroborates:
 - CLAIM-1359
 bears_on:
@@ -95,3 +96,9 @@ The known criticism, named as such: that satisfying the minimal conditions
 for selection does not fix which traits are selected, since people set much
 of the selective environment ([THEORY-tmpry1zt](THEORY-tmpry1zt.md); Krier). The paper's "selfish"
 is functional, not a claim that AIs will have motives.
+
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Rivals THEORY-tmpsqwgc (Drexler). Both take AI development to be under selection. Hendrycks has competition favour selfish, unconstrained agents; Drexler has selection for "perceived value" favour what serves and pleases humans, "more similar to domestic animal breeding than to evolution in wild environments". Both cannot be right about the default direction; QUESTION-tmp56nff asks which holds under market competition. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

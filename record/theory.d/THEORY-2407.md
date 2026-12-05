@@ -91,3 +91,8 @@ Qualifies, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-
 
 Rivals [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md) (Krier 2026). Bostrom holds that agents with almost any final goal converge on instrumental goals such as acquiring resources; Krier holds that convergence follows only for a persistent utility maximizer with an open-ended action space, conditions that harnessed, task-bounded systems need not meet, and that what remains is a principal-agent problem. Both cannot be right about whether convergence is a property of intelligence or of a design. Written at the owner's direction of 2026-12-05, "file it as a rival to bostrom (if not as an outright counter. the krier paper is extremely close  to the position we are taking.)". `rivals` holds two accounts of the same phenomenon that cannot both be right, where neither yet corrects the other ([ADR-022](../decisions.d/ADR-022.md)); settling it would write `corrects` on the winner and a status on the loser. The note of the same date above, which recorded no edge, is superseded on this point. The wording is the assistant's (Claude, in this session).
 
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Conditions it, no edge (THEORY-tmpsqwgc). Drexler holds instrumental convergence arguments "correct given their conditions", the condition being "that AI systems act on (not merely reason about) final goals", and objects only that "Many discussions drop this condition". This is the conditional reading Krier develops (THEORY-tmpc3kyj). The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpc3kyj THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

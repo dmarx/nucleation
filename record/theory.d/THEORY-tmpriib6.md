@@ -96,3 +96,9 @@ favoured over bounded tools or services because agency is more useful and
 competitive, so that services tend to be wrapped into agents (Gwern Branwen,
 2016, "Why Tool AIs Want to Be Agent AIs"). Krier himself notes that parts
 of the framework read as dated, written before large language models.
+
+## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
+
+Carried further by THEORY-tmpsqwgc, the same author's later statement: Comprehensive AI Services argued from architecture, the resource frame from the unit of selection. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

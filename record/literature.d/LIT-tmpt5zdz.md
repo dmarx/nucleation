@@ -1,8 +1,16 @@
 ---
-status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Krier (2026), ''Intelligence as a Resource'' ([LIT-tmpj3ukp](LIT-tmpj3ukp.md)), which leans on it; not read, at the owner''s instruction that readings be filed Deferred. Copy: Open: the post on Substack.'
+status: Active
+status_note: >-
+  Read in full 2026-12-05 (NOTE-tmpdoxzt). Worth reading as the shortest
+  statement of the frame Krier (2026) builds on: an argument from the unit
+  and criterion of selection that organism-like drives are not AI's
+  default, with the risk relocated to selection for pleasing humans.
+  Cautions: an essay with no data; its distinction between foundational
+  and learned drives has no test; its existence claim answers
+  inevitability, not which architectures are deployed; revised with
+  Claude's assistance, as it states.
 title: 'The Resource Frame: What AI Doesn''t Inherit From Evolution'
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-12-05'
@@ -16,6 +24,16 @@ history:
     keeps the original title, 'Why AI Systems Don't Want Anything'. The
     title is the revised one, as Krier gives it. No email address was sent
     to any service.
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Read in full from the post at its address, fetched as HTML (NOTE-tmpdoxzt),
+    at the owner's request of 2026-12-05: "read and file drexler too". Set
+    Active. One reading filed, THEORY-tmpsqwgc. Four works it cites
+    registered Deferred: LIT-tmpfmxbd, LIT-tmp66m9y, LIT-tmpmr07m and
+    LIT-tmpmela9. Summary and takeaways rewritten from the reading; the
+    expected bearing on THEORY-2407 and CLAIM-1359 is corrected: it
+    conditions the first and qualifies the second.
 tags:
 - philosophy-of-technology
 - agency
@@ -29,33 +47,32 @@ keywords: ["resource frame", "creature frame", "AI drives", "evolution"]
 implementations: []
 summary: >-
   K. Eric Drexler (2025, revised 2026-01-24), AI Prospects (Substack);
-  first published as "Why AI Systems Don't Want Anything". Krier (2026,
-  [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it for the 'resource frame': AI as an expanding
-  capacity to solve problems, against the 'creature frame' that imports
-  from biology the expectation of drives, survival and wants. It bears on
-  [THEORY-2407](../theory.d/THEORY-2407.md) (instrumental convergence) and [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone
-  can make organizations converge on power), arguing that AI does not
-  inherit the evolutionary pressures both assume. Unverified until read.
+  first published as "Why AI Systems Don't Want Anything". The creature
+  frame expects any capable intelligence to pursue its own goals and
+  preserve itself because every intelligence we know was shaped by
+  biological evolution; the resource frame treats AI as capabilities to be
+  composed and directed. Selection in ML acts on parameters, architectures,
+  procedures and data for fitness for purpose, never on a system's own
+  persistence, so foundational drives do not arise by default; selection
+  points instead toward human utility, as in domestication, and the risk is
+  harm from pleasing humans. Structured Agency Architectures keep capable
+  AI steerable. Krier (2026, LIT-tmpj3ukp) builds on it.
 ---
 
-<!-- inactive-ok-file: THEORY-2407 — Proposed; an entry this registration bears on -->
-
-<!-- inactive-ok-file: CLAIM-1359 — Proposed; an entry this registration bears on -->
+<!-- inactive-ok-file: THEORY-tmpsqwgc THEORY-tmpgsklh THEORY-2407 CLAIM-1359 CLAIM-1387 CLAIM-1398 — Proposed; the reading filed from this work and the entries it bears on -->
 
 # LIT-tmpt5zdz: The Resource Frame: What AI Doesn't Inherit From Evolution
 
-K. Eric Drexler (2025, revised 2026-01-24), AI Prospects (Substack); first published as "Why AI Systems Don't Want Anything".
+Drexler, K. E. (2025). The Resource Frame: What AI Doesn't Inherit From Evolution. AI Prospects (Substack), 21 November 2025, renamed and substantially revised 24 January 2026; first published as "Why AI Systems Don't Want Anything".
 
 ## Key takeaways
 
-- Not read.
+- "what selects determines what survives; what survives determines what exists" (II): in ML, "Notably absent: an individual system's own persistence as an optimization target". THEORY-tmpsqwgc.
+- Goal-directed behaviour in AI is "learned patterns" or "contingent agency" (note 8), not a "foundational organizing principle".
+- Selection for human utility is "more similar to domestic animal breeding"; the risk is "evolution toward 'pleasing humans' with catastrophic consequences" (III), which corroborates CLAIM-1387 and CLAIM-1398.
+- Instrumental convergence arguments are "correct given their conditions" (IV); THEORY-2407 is conditioned, not denied.
+- Its cautions are in NOTE-tmpdoxzt's Limitations.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it
-for the 'resource frame': AI as an expanding capacity to solve problems,
-against the 'creature frame' that imports from biology the expectation of
-drives, survival and wants. It bears on [THEORY-2407](../theory.d/THEORY-2407.md) (instrumental
-convergence) and [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge
-on power), arguing that AI does not inherit the evolutionary pressures both
-assume.
+Read, and set Active. Krier (2026, LIT-tmpj3ukp) cites it for the resource frame, and his central account (THEORY-tmpgsklh) carries it further. It qualifies CLAIM-1359 (selection alone can make organizations converge on power): Drexler denies a selectional route to drives in the models but names "profit maximization by AI/corporate entities" as a pathway to contingent agency.
