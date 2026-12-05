@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp14n26
 title: 'Extend the stored-work cost model with a store that its own use updates, and test whether contract invocation needs new cost terms or only a richer state'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -14,6 +21,7 @@ method:
 tags:
 - operations-research
 - society-and-governance
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - realizability

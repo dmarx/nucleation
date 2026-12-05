@@ -7,7 +7,14 @@ title: 'Tell the structural and the regime-relative answers apart on an industri
   ecosystem that adopts a shared standard: compute the pseudo-self integration diagnostic
   at two horizons, before and after adoption, and look for a threshold at a fixed
   horizon'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -17,6 +24,7 @@ method:
 tags:
 - social-ontology
 - complex-systems
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - distributed-agency

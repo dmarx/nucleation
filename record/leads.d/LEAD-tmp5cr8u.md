@@ -1,6 +1,14 @@
 ---
 status: Open
 title: 'Measure across Pythia checkpoints when in-context learning, cross-capability developmental transfer, the prediction of that transfer, and its use in choosing formative experiences each emerge'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 delegation: agent
 urgency: medium
@@ -9,6 +17,7 @@ method:
 tags:
 - learning-theory
 - representation-learning
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - learning-and-inquiry

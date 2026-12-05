@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpq1z2m
 title: 'Fit the dynamic beta-Bernoulli feature model to a mechanistic organizational simulator that does not assume its prior, with a shared-driver null, and score it on held-out interventions on the coupling'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 delegation: agent
 urgency: high
@@ -14,6 +21,7 @@ method:
 tags:
 - probabilistic-modeling
 - social-ontology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

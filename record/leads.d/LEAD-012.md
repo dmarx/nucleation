@@ -4,7 +4,16 @@ status: Open
 formerly:
 - LEAD-tmpyaeh1
 title: 'Run the Pythia study: measure across checkpoints whether the cost of acquiring held-out task families rises while the pretraining objective improves, with forgetting measured and the secondary arms added only after the primary contrast'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: "None prices a later acquisition by
+    checkpoint." (CASE-294, note on follow-up readings; Liu et al.
+    nearest design differs in estimand). No other change.
 stage: specified
 delegation: human
 method:
@@ -12,6 +21,7 @@ method:
 tags:
 - learning-theory
 - representation-learning
+- untried
 date: '2026-11-19'
 line:
 - learned-structure

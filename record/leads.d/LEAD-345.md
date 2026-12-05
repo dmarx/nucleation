@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp9c45a
 title: 'Do handover failures concentrate on interventions that hide their own indications'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: low
@@ -15,6 +22,7 @@ tags:
 - epistemology
 - ethics
 - design-rationale
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - organizational-normativity

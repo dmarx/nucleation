@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpobng3
 title: 'Let directed tolerances and the conditions of a grant be learned from the history of interaction, extending the forager that learns its own warning signs, and test whether learned tolerances do anything a fixed threshold does not'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 method:
@@ -13,6 +20,7 @@ tags:
 - learning-and-conditioning
 - self-governance
 - complex-systems
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - will-organization

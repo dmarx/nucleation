@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpxcaq5
 title: 'Change a structural variable in a community or a multi-session argument with members'' reasoning held fixed, as the anchoring-rate test proposes'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: human
 urgency: medium
@@ -14,6 +21,7 @@ tags:
 - epistemology
 - design-rationale
 - network-science
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

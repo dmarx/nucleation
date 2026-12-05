@@ -4,7 +4,16 @@ status: Open
 formerly:
 - LEAD-tmphfbq0
 title: 'Investigate task composition: whether a structure learned for one task lowers the cost of later tasks composed on it, with learners matched on first-stage performance, looking first for prior research that already runs the experiment'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: "No work runs the full design... That
+    combination is not in the literature found" (LEAD-006, note of
+    2026-11-19, after eight readings). No other change.
 stage: idea
 delegation: agent
 method:
@@ -13,6 +22,7 @@ method:
 tags:
 - learning-theory
 - representation-learning
+- untried
 date: '2026-11-19'
 line:
 - learned-structure

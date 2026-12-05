@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmplps4n
 title: 'Run a staged smart-scroll study: instrument default scrolling, adapt one friction parameter from correction statistics, then optimize a First Contact score over gesture windows, and ask whether the friction that minimizes corrections is the friction that maximizes the score'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: human
 urgency: medium
@@ -14,6 +21,7 @@ tags:
 - information-theory
 - control-theory
 - learning-theory
+- novelty-unchecked
 date: '2026-11-22'
 line:
 - will-organization

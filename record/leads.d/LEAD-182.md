@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpwq9wf
 title: 'Find or run an adequately powered Contextuality-by-Default test on human pragmatic judgements, with signalling accounted for and outcome coding fixed in advance'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -13,6 +13,14 @@ history:
     the literature check, the design (CASE-329) and its power
     simulation (CASE-328). operationalized_in CASE-329 added.
     Status and stage unchanged; marking it done is the owner's.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-105 "documents that no adequately
+    powered CbD test on pragmatic judgements has been run"; the
+    lead's 2026-11-22 search found none. No other change.
 stage: idea
 delegation: human
 urgency: high
@@ -22,6 +30,7 @@ method:
 tags:
 - contextuality
 - philosophy-of-language
+- untried
 date: '2026-11-19'
 line:
 - pragmatic-transport

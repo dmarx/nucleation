@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp1jmer
 title: 'Run the study of a fall in complaints: with working conditions fixed, measure separately whether members find them acceptable, see the discrepancy, are motivated and are able to voice it'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 delegation: human
 urgency: high
@@ -14,6 +21,7 @@ tags:
 - society-and-governance
 - self-governance
 - agency
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - will-organization

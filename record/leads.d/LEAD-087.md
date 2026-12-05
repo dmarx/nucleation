@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpewble
 title: 'Run the study of perspective without collective agency, after saying in advance what distinguishes a shared perspective from correlated responses'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -20,6 +20,12 @@ history:
     #918): carries organization-of-perspective as well, as proposed in
     the black-sheep sections of the line summaries, rechecked and
     checked against ADR-085. No other change.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 delegation: agent
 urgency: medium
@@ -30,6 +36,7 @@ tags:
 - agency
 - individuation
 - social-ontology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

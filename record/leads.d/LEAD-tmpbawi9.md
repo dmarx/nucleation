@@ -1,6 +1,14 @@
 ---
 status: Open
 title: 'At self-play checkpoints, clone the whole learner, train branches under different curricula for equal budgets, return all of them to ordinary self-play, and compare their later trajectories with predictions made beforehand'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: human
 urgency: medium
@@ -9,6 +17,7 @@ method:
 tags:
 - learning-theory
 - game-theory
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - learning-and-inquiry

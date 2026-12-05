@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpl9fm6
 title: 'Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: human
 urgency: low
@@ -14,6 +21,7 @@ method:
 tags:
 - society-and-governance
 - design-rationale
+- novelty-unchecked
 date: '2026-11-26'
 line:
 - governing-possibility

@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpv7rgf
 title: 'Estimate per-step kernels from several independent retellers per generation on held-out and perturbed inputs, in a metric fixed beforehand, and predict end-to-end drift'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: human
 urgency: medium
@@ -15,6 +22,7 @@ tags:
 - philosophy-of-science
 - philosophy-of-language
 - mathematics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

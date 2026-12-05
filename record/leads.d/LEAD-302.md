@@ -4,6 +4,16 @@ status: Open
 formerly:
 - LEAD-tmpkh0uz
 title: 'Test whether question discovery valued on a different later task beats same-task valuation'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-756 note on LIT-3295: "The later
+    acquisition is the same fixed task, not a different one"; other
+    works read "Neither bears on" it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -12,6 +22,7 @@ method:
 tags:
 - learning-theory
 - representation-learning
+- untried
 date: '2026-11-26'
 line:
 - learned-structure

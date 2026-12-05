@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp2guat
 title: 'Simulate populations with the same turnover and aggregate statistics where the criteria of individuality disagree, and test a search procedure and a lagged block criterion against them'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -12,6 +12,12 @@ history:
     Note of 2026-11-22 added: carried out on a simulated model
     (CASE-347, CLAIM-926); what remains is listed. Status and
     stage unchanged.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 delegation: agent
 urgency: medium
@@ -21,6 +27,7 @@ method:
 tags:
 - individuation
 - information-theory
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

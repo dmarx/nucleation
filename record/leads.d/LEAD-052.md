@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp8w5n1
 title: 'Train on synthetic data with a known tree and spectral strength per level varied independently of the tree, and map when acquisition is coarse-first, fine-first, simultaneous or mixed'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -14,6 +21,7 @@ method:
 tags:
 - learning-theory
 - representation-learning
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - learned-structure

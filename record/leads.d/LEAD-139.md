@@ -4,7 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpoz8qx
 title: 'Test relational measures against surface or embedding similarity as predictors of trope-identity judgements on recasts, with held-out trope families'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-147: "No study in the record compares
+    relational measures against surface or embedding similarity as
+    predictors of human judgements of trope identity on recasts." No
+    other change.
 stage: idea
 delegation: human
 urgency: medium
@@ -13,6 +23,7 @@ method:
 tags:
 - translation
 - pragmatics
+- untried
 date: '2026-11-19'
 line:
 - pragmatic-transport

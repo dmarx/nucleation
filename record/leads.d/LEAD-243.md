@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp5l71z
 title: 'Build a multi-agent environment in which cooperation can change the participants'' capacities and dependencies, implicit contracts can form and governance can be revised, and compare regimes matched on joint production and ordinary behaviour by their responses to withdrawal, disagreement, renegotiation and unforeseen contingencies'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -15,6 +22,7 @@ tags:
 - complex-systems
 - game-theory
 - society-and-governance
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - dependence-and-domination

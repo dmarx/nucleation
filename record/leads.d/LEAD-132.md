@@ -4,7 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpnkagr
 title: 'Measure the real-money cost of a standardized loot-box reward across a game''s releases, against the economic weight of its high spenders'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CASE-248, of Amano and Simonov, the closest
+    study: "cross-sectional in design (one release), so it does not
+    test drift across releases." Other cited studies unread. No
+    other change.
 stage: specified
 delegation: human
 urgency: medium
@@ -13,6 +23,7 @@ method:
 tags:
 - social-science
 - society-and-governance
+- untried
 date: '2026-11-19'
 line:
 - organizational-normativity

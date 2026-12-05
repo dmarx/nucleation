@@ -1,7 +1,14 @@
 ---
 status: Open
 title: 'Train a small transformer on environments with hidden causal structure, some observationally equivalent and interventionally different, and track five tiers of prediction and self-direction across checkpoints'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 method:
@@ -10,6 +17,7 @@ tags:
 - cognition
 - causality
 - learning-theory
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - learning-and-inquiry

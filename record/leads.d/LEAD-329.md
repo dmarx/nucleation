@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp4rwtn
 title: "Probe whether a whole's choices between performance-equivalent acts favour a constituent's welfare, with reputation, liability and reciprocity held fixed"
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: human
 urgency: low
@@ -15,6 +22,7 @@ tags:
 - emotion-and-affect
 - ethics
 - social-science
+- novelty-unchecked
 date: '2026-11-28'
 line:
 - organizational-affect

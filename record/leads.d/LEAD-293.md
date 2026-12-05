@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpd85zk
 title: "Pilot synthesis-mediated compaction on one mature argument cluster: a compact working representation of what its synthesis integrates, tested on understanding, applying, challenging and revising after a premise is withdrawn"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -13,6 +13,12 @@ history:
     exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26).
     The check of A31's declarations, the correction to the mediation
     ratio and the criteria are the assistant's (Claude, in this session).
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: costed
 delegation: agent
 method:
@@ -21,6 +27,7 @@ tags:
 - information-retrieval
 - design-rationale
 - epistemology
+- novelty-unchecked
 date: '2026-11-26'
 line:
 - record-as-apparatus

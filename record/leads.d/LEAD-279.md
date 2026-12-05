@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpv3s18
 title: 'Join learned excision to self-certification: let the institution that learns to stop inquiring choose whether to excise or to revise a demand the specification does not name, and score each run against the original specification, its own and the true demands'
-version: 2
+version: 3
 stage: specified
 delegation: agent
 method:
@@ -17,10 +17,17 @@ history:
     QUESTION-523, as proposed in the black-sheep section of the
     readiness executive summary, rechecked and checked against ADR-085.
     No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - society-and-governance
 - operations-research
 - learning-theory
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - organizational-normativity

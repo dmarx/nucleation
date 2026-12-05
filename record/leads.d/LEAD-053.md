@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp92u7x
 title: 'Find a non-arbitrary way to choose the constraint set for an agent''s regulatory capacities'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -14,6 +21,7 @@ method:
 tags:
 - agency
 - self-governance
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - will-organization

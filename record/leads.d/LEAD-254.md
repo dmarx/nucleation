@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpeo8wq
 title: 'Index the resource-bounded constraint system''s reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition'
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-26'
@@ -33,6 +33,12 @@ history:
     QUESTION-530, as proposed in the black-sheep section of the
     realizability executive summary, rechecked and checked against
     ADR-085. No other change.
+- version: 6
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -42,6 +48,7 @@ tags:
 - complex-systems
 - operations-research
 - society-and-governance
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - realizability

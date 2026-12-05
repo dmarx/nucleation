@@ -1,6 +1,14 @@
 ---
 status: Open
 title: 'At successive checkpoints, clone the learner across controlled formative experiences and compare acquisition policies by developmental prediction accuracy, acquisition regret and transfer, including learned policies against explicit developmental prediction'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 delegation: agent
 urgency: medium
@@ -9,6 +17,7 @@ method:
 tags:
 - learning-theory
 - cognition
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - learning-and-inquiry

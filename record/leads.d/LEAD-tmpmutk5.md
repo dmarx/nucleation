@@ -1,7 +1,7 @@
 ---
 status: Open
 title: 'Test whether checkpoints that predict the consequences of acquisitions also come to encode the environment''s concealed causal dependencies, in self-play environments built with known ones'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-04'
@@ -10,6 +10,12 @@ history:
     checkpoints), offered at the end of the filing of 2026-12-03 and
     accepted by the owner on 2026-12-04 ("file all of your ideas"). The
     design section is the assistant's; A's proposal above is unchanged.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 delegation: agent
 method:
@@ -19,6 +25,7 @@ tags:
 - cognition
 - causality
 - learning-theory
+- novelty-unchecked
 date: '2026-12-03'
 line:
 - learning-and-inquiry
