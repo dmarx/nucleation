@@ -128,3 +128,9 @@ audit/A79-A85.md.
 [LIT-3294](../literature.d/LIT-3294.md) (Denison and colleagues, read), [LIT-1008](../literature.d/LIT-1008.md), [LIT-1039](../literature.d/LIT-1039.md), [LIT-1584](../literature.d/LIT-1584.md),
 [LIT-2286](../literature.d/LIT-2286.md) and [LIT-2453](../literature.d/LIT-2453.md) (Unfetched). These are mostly on evaluator gaming
 and oversight. None is one of A85's central interlocutors.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: CLAIM-1601 CLAIM-1630 — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+The paper belongs in the survey. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), is an insider's map and critique of the alignment discourse's canonical concepts (singletons, instrumental convergence, preference stability, selection, recursive self-improvement, "solving" alignment), citing Bostrom, Omohundro, Yudkowsky, Hendrycks, Bengio, Christiano, Cotra, Carlsmith, Greenblatt and Kokotajlo. It also shows where the discourse already reaches the institution: the GDM control roadmap (Phuong et al. 2026, p.22), multi-agent market design (Tomašev et al.), and Omohundro's own turn to "software 'harnesses' around potentially risky AI models" (p.18). Its bearing on the lead's three targets is in the notes of 2026-12-05 on [CLAIM-1601](../claims.d/CLAIM-1601.md), [CLAIM-1630](../claims.d/CLAIM-1630.md) and [QUESTION-568](../questions.d/QUESTION-568.md). The lead's scope, stage and status are unchanged.

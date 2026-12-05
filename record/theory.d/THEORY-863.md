@@ -147,3 +147,7 @@ is not lock-in by increasing returns: the direction each atom takes is
 chosen by "initialization noise and the cubic terms" on a shared,
 degenerate unstable subspace, and then persists by slow angular
 diffusion for a finite window (Prop. 2). Nothing compounds. No edge.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Exposes an unstated condition, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), argues against a winner-takes-all race from commoditization, weak appropriability and multi-homing (p.13), and from Drexler's prediction of "diminishing returns from attempts to apply single-system generalization capacity" (p.5). This reading shows that with increasing returns adoption locks in to one winner, not necessarily the better one, and with diminishing returns shares stay split. Krier's case needs diminishing returns, which rests on a quotation, and does not consider increasing returns (network effects, data, scale in training).

@@ -54,3 +54,7 @@ muted incentives.
   efforts are perfect substitutes in cost.
 - **Organizational budgets.** It concerns an agent's pay, not how an
   organization allocates resources by observed activity.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Background Krier leans on, in agreement, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), cites the paper for "imperfect specification of complex objectives generally cannot be solved outright through clever incentive contracts, and so a desirable safety property is to restrict the agent's allowable action space and partition tasks across specialized roles" (p.18). That is this reading's limits on activities and job design as substitute instruments, applied to AI agents. It is a second-hand use, not the independent confirmation the promote_when asks for.

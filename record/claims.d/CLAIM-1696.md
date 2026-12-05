@@ -98,3 +98,7 @@ claim joins Chapter 9's non-composition step. [CLAIM-1357](CLAIM-1357.md) says a
 component does not align what they compose; this claim is the same shape
 for responsibility: each agent discharging their part does not discharge
 the whole's. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), proposes assigning "roles, responsibilities, and authority … at that system level rather than the model instance level" (p.17), and moves humans to guidance and monitoring as implementation is automated (p.19). This claim's many-hands gap is the risk that assignment leaves: each party discharges its part while no one keeps the reasons the system runs on. The paper does not address it.

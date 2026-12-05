@@ -41,3 +41,6 @@ start to levels matching or beating a meta-learned agent designer on four reason
 and that in 100 MGSM trials it ended below its starting policy 14% of the time, with its rare
 crashes typically caused by editing its own improvement module.
 
+## Note of 2026-12-05: Krier (2026), read
+
+Background, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), contrasts his ecosystem account with Yampolskiy's "Recursive Source-Code Improvement" in a single self-modifying agent (p.19). This reading reports an agent rewriting its own code, improvement routine included, with gains and occasional regression, a small instance of the agent-internal loop. It does not bear on whether such loops close at scale, which Krier doubts.

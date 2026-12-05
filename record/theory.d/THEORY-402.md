@@ -110,3 +110,7 @@ are measured.
 - **Variance pooling ([THEORY-696](THEORY-696.md))** is another case of a group gaining
   from averaging over members, in growth rather than in error, with the
   same dependence on how correlated the members are.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), argues that firms outperform individuals through "complementary specialization ('mosaic intelligence') and coordination" (p.11) and that decomposition localizes failure (p.12). This reading's trade-off, more resources against coordination and cooperation costs, predicts that groups sometimes do worse than their members; Krier names coordination costs (p.10) without weighing them.

@@ -104,3 +104,7 @@ of authority keeps [CLAIM-1457](CLAIM-1457.md) and [CLAIM-743](CLAIM-743.md) and
   legitimately revise its allocation of authority."
 - Not that competence is irrelevant to authority. It can be a reason to
   grant jurisdiction, not a grant.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), separates authority from capability in the Principle of Least Authority: "rather than broad 'ambient authority' (like unrestricted network access), agents should be designed with narrowly attenuated permissions for the exact set of tasks at hand" (p.18), whatever the agent can do. That is this claim's point that competence does not carry jurisdiction with it, stated as an engineering rule. He does not argue it as a claim about justification, which is this claim's content.

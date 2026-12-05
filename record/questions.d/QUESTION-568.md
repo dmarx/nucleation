@@ -108,3 +108,9 @@ check.
 The reply the outline asks for should go to [ADR-075](../decisions.d/ADR-075.md) before it is drafted
 as held. [LEAD-343](../leads.d/LEAD-343.md)'s survey bears on the concession: the technical
 literature's own account of these risks says which are new in kind.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Evidence, written as `bears_on` from [THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md). Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), offers a reply of the second kind the question lists, inseparability by mechanism, for two of the rival's families. Reward hacking and misgeneralization are "a standard statistical robustness and specification failure" (p.18); bureaucracies reward-hack too, which the Government Accountability Office exists to discourage (p.11) and Jensen and Meckling's monitoring and bonding mitigate (pp.20–21); and the remedy is shared, "better RL … (on the model side) and better scaffolds and sandboxes (on the deployment side)" (p.18). It meets the question's "reason the shared mechanism needs a shared remedy" only in part, since it keeps a model-side remedy. It says nothing on unfamiliar capabilities or rapid scalable execution beyond the general claim that harness boundaries hold. The reply is argued, not shown. If the owner wants it filed as an answer candidate, it would be a claim in Krier's voice tested against [ADR-075](../decisions.d/ADR-075.md); this note does not file one.

@@ -118,3 +118,9 @@ pointer to the paperclip material.
   governance. [CLAIM-1398](CLAIM-1398.md)'s own "What it does not say" keeps the
   AI-specific failures inside the larger problem; this claim does not deny
   them.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: CLAIM-1630 THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Partial support, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), finds the discourse misframed: its "dominant ontology" of creatures and "singular unitary rational agents" distorts "threat models, economic analysis, and governance prescriptions" (abstract), and many of its ideas "continue to shape" interpretation though "Most frontier researchers have moved well past the older safety literature" (p.1). His diagnosis is the unitary-agent ontology, not the neglect of the organization's development that this claim names. And the paper is itself evidence for the objection [CLAIM-1630](CLAIM-1630.md) (corroborated by [THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md)): it is the discourse taking the institutional turn. Read both ways, it narrows the claim toward "insufficiently central", as [CLAIM-1630](CLAIM-1630.md) does. No change to the claim.

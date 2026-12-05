@@ -101,3 +101,7 @@ does it show how much of smoking's prevalence the levers explain.
 ## Note of 2026-12-02: grounded on an expected reading
 
 Added `draws_on: THEORY-2401`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). The case draws on the court's findings in United States v. Philip Morris. Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-05: Krier (2026), read
+
+A contrast, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), reassures that the fitness criteria on AI "are in fact mediated by many layers of human approval, consumer demand, and legal liability. These are in fact the very pressures that made the aviation and nuclear sectors progressively safer over time rather than more predatory" (p.17), the second sentence uncited. This case, as A reports it, is one where the firm shaped demand and the evidence of harm for decades, and liability came late; it is the third rung of [CLAIM-1430](../claims.d/CLAIM-1430.md), demand engineered, which would defeat the evidence Krier takes demand to give. The case is A's report and unverified, so it marks a question for Krier's premise, not a finding against it.
