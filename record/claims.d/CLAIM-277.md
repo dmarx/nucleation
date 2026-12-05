@@ -311,3 +311,7 @@ being right; it is held here and in [CLAIM-404](CLAIM-404.md)'s interpretationâ€
 loop, and not filed again. A18 Â§10's governance fitness depending on
 prevalence and authority, G_i(x_t, W_t), would model it and is not built
 ([CLAIM-1556](CLAIM-1556.md)). The selection it starts from is [CLAIM-1559](CLAIM-1559.md).
+
+## Note of 2026-12-05: Jayshree et al., read
+
+Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph" (2026), read in full ([THEORY-tmpwzios](../theory.d/THEORY-tmpwzios.md); [NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)). A contrast from agent supervision, filed with no edge. A supervisor whose trust in subagents is the history of their being right or wrong, outcome-only memory, is miscalibrated in both directions when the same failure can have different causes: it over-penalizes transient failures and under-reacts to persistent weakness. This qualifies trust as a regularity of outcomes as a design for calibrated trust. It does not bear on the claim's own point, that durable authority need not be primitive, nor on the entrenchment loop. The wording is the assistant's (Claude, in this session).
