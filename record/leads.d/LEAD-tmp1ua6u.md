@@ -20,7 +20,7 @@ summary: >-
   relation registry to make groups of relations reusable". The wording
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-tmp1ua6u: Add a relation registry and reusable field definitions to luria, and apply them to this record
 
@@ -47,7 +47,7 @@ suggests YAML anchors as a stopgap and had not tested them: luria reads its
 configuration with `yaml.safe_load`, which resolves anchors, aliases and
 `<<` merge keys (checked on 2026-12-05), but an anchor declares no relation
 and checks nothing. Whether a group of related flags, such as
-ADR-tmp9ies6's, is a reusable field or a vocabulary group is for the design.
+[ADR-tmp9ies6](../decisions.d/ADR-tmp9ies6.md)'s, is a reusable field or a vocabulary group is for the design.
 
 ## Note of 2026-12-05: the luria issue opened
 

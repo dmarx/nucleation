@@ -23,7 +23,7 @@ summary: >-
   the owner's U2 ([CLAIM-tmpihvi3](../claims.d/CLAIM-tmpihvi3.md)). The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi CLAIM-tmpihvi3 CLAIM-tmp35uii LEAD-tmpg7bca LEAD-tmp2dbci LEAD-tmp1ua6u ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpihvi3 CLAIM-tmp35uii ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
 
 # LEAD-tmpez9d2: Promote the topics to a TOPIC scheme with broader, differentiated-from and related relations, the vocabulary derived from it
 
@@ -40,7 +40,7 @@ derive the LIT scheme's philosophy group from the hierarchy.
 
 A2 adds two things the migration should do. Take the curation flags out of
 the topical vocabulary: [ADR-005](../decisions.d/ADR-005.md) put `anthology-candidate` there "because of
-the available indexing machinery", and the flags since added (ADR-tmp9ies6,
+the available indexing machinery", and the flags since added ([ADR-tmp9ies6](../decisions.d/ADR-tmp9ies6.md),
 in an open pull request) followed it. And keep historical classification as
 it was: "preserve existing tag order, primary topics and historical
 classifications, then introduce hierarchical retrieval separately. Otherwise
