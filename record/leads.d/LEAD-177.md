@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpvo4ci
 title: 'Construct systems with identical sensory correlations but different memory persistence, downstream use and adaptive capacity, starting with a forager that learns its own failure criteria'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 priority: medium
 method:
@@ -14,6 +21,7 @@ tags:
 - philosophy-of-biology
 - epistemology
 - ethics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

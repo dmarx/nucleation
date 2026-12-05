@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpb4tsj
 title: 'Build the finite evaluative-transport construction: three overlapping contexts, comparisons on overlaps, derived transport, and the null of trivial holonomy'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -12,6 +19,7 @@ method:
 tags:
 - mathematics
 - ethics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

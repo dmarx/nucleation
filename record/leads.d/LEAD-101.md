@@ -4,7 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpho9an
 title: 'Test whether corporations changed only by sanction keep weighing others'' harms once the sanction is lifted, with reputation and benefit held fixed'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CASE-405: "No case meets the lead's
+    standard: none holds reputation and benefit fixed" (one scoping
+    search, purposive frame); CLAIM-431: "a test nobody has run". No
+    other change.
 stage: idea
 priority: medium
 method:
@@ -14,6 +24,7 @@ tags:
 - ethics
 - social-ontology
 - emotion-and-affect
+- untried
 date: '2026-11-19'
 line:
 - organizational-affect

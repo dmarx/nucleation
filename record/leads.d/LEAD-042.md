@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp5nz21
 title: 'Find or run an anchoring design whose retrieval measure is first shown sensitive to direct priming, holding memory and evidence fixed'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -13,6 +20,7 @@ method:
 tags:
 - cognition
 - social-science
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

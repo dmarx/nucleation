@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmphklt0
 title: 'Build a receiver-restricted informativeness order with its own results, or argue that judged access tracks ideal informativeness'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -13,6 +20,7 @@ tags:
 - information-theory
 - philosophy-of-language
 - mathematical-statistics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

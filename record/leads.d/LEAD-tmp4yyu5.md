@@ -1,6 +1,14 @@
 ---
 status: Open
 title: 'Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -9,6 +17,7 @@ method:
 tags:
 - society-and-governance
 - agency
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - will-organization

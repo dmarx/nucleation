@@ -4,7 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpml4d4
 title: 'Find or make a fit of the expected-value-of-control model in which control intensity falls with its cost'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: LEAD-128 note: Europe PMC/arXiv search
+    "found no published fit that plainly demonstrates control
+    intensity falling with its cost". Fit to an existing data set.
+    No other change.
 stage: idea
 priority: medium
 method:
@@ -13,6 +23,7 @@ method:
 tags:
 - behavioral-integration
 - self-governance
+- untried
 date: '2026-11-19'
 line:
 - will-organization

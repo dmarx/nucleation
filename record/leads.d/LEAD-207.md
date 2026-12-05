@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpfrw11
 title: 'In a small network trained on a synthetic hierarchy whose signal strengths and dependencies are known, date for each distinction the onset of decodability, the sign change of its stability eigenvalue, its gain in held-out fit and any change in the local learning coefficient, with its variance and task sensitivity along the way; then move the onsets by changing parent strength, regularization and the timing of fine examples'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-21'
@@ -16,6 +16,15 @@ history:
     localizer's precision γ is varied too; sampler settings are held fixed
     across compared checkpoints; and the sampler's settling is checked
     (App. H), since an unsettled sampler underestimates.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: LEAD-207, on Hoogland et al.: "the
+    separation this lead proposes ... is not made there"; on Lee et
+    al.: "CLAIM-828's order by dependency stays untested". No other
+    change.
 stage: idea
 priority: medium
 method:
@@ -25,6 +34,7 @@ tags:
 - learning-theory
 - representation-learning
 - loss-landscapes
+- untried
 date: '2026-11-21'
 line:
 - learned-structure

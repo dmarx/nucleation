@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp8ogv0
 title: 'Run the study of research organizations matched on familiar inquiry and differing in how inquiry is authorized and perspectives maintained, in simulation first, with an arm on slack that holds authorization fixed'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 method:
 - formal
@@ -13,6 +20,7 @@ tags:
 - epistemology
 - society-and-governance
 - operations-research
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - learning-and-inquiry

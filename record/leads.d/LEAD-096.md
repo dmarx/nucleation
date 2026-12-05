@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmphd916
 title: 'Give receivers a report task and a re-performance task on the same renderings, and classify the line''s central cases as reports or re-performances'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -14,6 +21,7 @@ tags:
 - information-theory
 - translation
 - mathematical-statistics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

@@ -6,7 +6,14 @@ formerly:
 title: Extend the readiness simulator with a redesign arm, a sweep of reserve sizes
   between holding cost and threshold, and a harm absent from the demand specification
   introduced mid-run
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -14,6 +21,7 @@ method:
 tags:
 - operations-research
 - society-and-governance
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - readiness

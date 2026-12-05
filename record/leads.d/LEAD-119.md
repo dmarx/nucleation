@@ -4,7 +4,17 @@ status: Open
 formerly:
 - LEAD-tmpk92q1
 title: 'Code a corpus of public postmortems for the highest organizational level named among contributing causes and for action items above the reviewing team''s authority, internal reviews against independent ones'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: CLAIM-750: "no reading codes postmortems by
+    the highest organizational level their contributing causes and
+    action items reach, internal against independent". No other
+    change.
 stage: specified
 priority: high
 method:
@@ -12,6 +22,7 @@ method:
 tags:
 - society-and-governance
 - ethics
+- untried
 date: '2026-11-19'
 line:
 - rightful-power

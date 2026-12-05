@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpxn781
 title: 'Show which assumptions are needed for a scalar optimum of learning to exist when what is learned changes what can later be learned'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 method:
 - formal
@@ -12,6 +19,7 @@ method:
 tags:
 - learning-theory
 - epistemology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - learned-structure

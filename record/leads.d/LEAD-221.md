@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmph7m7s
 title: 'Intervene on a record-keeping team''s members and record one at a time, replacing a member while keeping the record, withdrawing the record while keeping the members, and giving one member justified dissent, to see whether team-level dispositions persist and how the team answers the dissent'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -13,6 +20,7 @@ tags:
 - social-ontology
 - individuation
 - design-rationale
+- novelty-unchecked
 date: '2026-11-22'
 line:
 - distributed-agency

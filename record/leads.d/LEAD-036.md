@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp3u86k
 title: 'Model or trace the loop by which activity-based funding erodes rarely used capability, against a control that decouples maintenance funding from observed activity'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -13,6 +20,7 @@ method:
 tags:
 - society-and-governance
 - operations-research
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - readiness

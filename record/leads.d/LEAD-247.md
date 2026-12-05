@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp8nbac
 title: 'Measure whether a demand is still maintained before a clarification and after it, by withheld probes in which meeting it costs nothing, apart from whether it presses again, to tell a settlement that drops a demand from one that only quiets it'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 method:
 - formal
@@ -13,6 +20,7 @@ tags:
 - epistemology
 - society-and-governance
 - learning-and-conditioning
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - will-organization

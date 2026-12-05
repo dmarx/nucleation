@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmps9jkd
 title: 'Compare six documented episodes of American governance, the Twenty-Second Amendment, the Electoral Count Reform Act, continuing resolutions, debt-limit impasses, federal disaster assistance and Medicaid redetermination, reconstructing for each the legal specification, the operative arrangements, the dependencies formed, the distribution of authority and costs, how the deficiency became legible and what the interventions did'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 method:
 - historical
@@ -12,6 +19,7 @@ method:
 tags:
 - society-and-governance
 - social-science
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - rightful-power

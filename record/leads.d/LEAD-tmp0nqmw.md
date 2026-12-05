@@ -1,6 +1,14 @@
 ---
 status: Open
 title: 'Compare an open-ended research task with no capture mechanism, an ordinary notes document and a structured record of questions with review, for interruptions, resumption, retained questions, later learning and felt control'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: low
 method:
@@ -8,6 +16,7 @@ method:
 tags:
 - psychopathology-and-treatment
 - design-rationale
+- novelty-unchecked
 date: '2026-12-04'
 line:
 - record-as-apparatus

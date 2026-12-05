@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpbxhk1
 title: 'Build signalling estimators with bias correction and a stated sampling error, or a signalling test with a stated null, and apply them to the published systems with their occurrence counts'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -14,6 +14,12 @@ history:
     check by enumeration and simulation and the application to LIT-842's
     printed systems (CASE-359), and why LIT-851 could not be used.
     Status and stage unchanged; marking it done is the owner's.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -21,6 +27,7 @@ method:
 tags:
 - contextuality
 - mathematical-statistics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

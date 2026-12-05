@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp37m0o
 title: 'Derive a prediction that follows from the shared organizational variables and not from phenomenon-specific or central-executive models, and a joint prediction of two lines through the mapping'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: high
 method:
@@ -14,6 +21,7 @@ tags:
 - self-governance
 - behavioral-integration
 - agency
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

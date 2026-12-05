@@ -4,7 +4,16 @@ status: Open
 formerly:
 - LEAD-tmpm9pls
 title: 'Run tolerance-based balanced colouring on relational-rule MLPs and test whether the rule direction lies in the synchrony subspace as flip rate rises'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: QUESTION-492: Velarde et al. read, "no rule
+    task is run. Their tolerance-based colouring ... is still to be
+    run on Li and Webb's models." No other change.
 stage: idea
 priority: medium
 method:
@@ -12,6 +21,7 @@ method:
 tags:
 - representation-learning
 - network-science
+- untried
 date: '2026-11-19'
 line:
 - learned-structure

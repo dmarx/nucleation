@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpp88ld
 title: "Track a fixed probe set's representations across training checkpoints at several widths and sample sizes, against isotropic, covariance-matched and shuffled nulls, and time a linear probe's onset against PCA outlier detachment, cone enrichment and collective relaxation, to tell concentration, detectability and collective organization apart"
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -14,6 +14,12 @@ history:
     to the per-checkpoint measurements, with the covariance-matched
     Gaussian as its null, after the paper's Fig. 5B, and THEORY-2189 is
     added to advances. The design is otherwise unchanged.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 priority: medium
 method:
@@ -22,6 +28,7 @@ tags:
 - representation-learning
 - learning-theory
 - mathematical-statistics
+- novelty-unchecked
 date: '2026-11-21'
 line:
 - learned-structure

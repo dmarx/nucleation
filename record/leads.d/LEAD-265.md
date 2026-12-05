@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpmmfxt
 title: 'Use simulated service ecologies as a testbed for the SRE readings: over-reliable providers and fallback erosion, retry amplification, operational overload under a protected allocation, error-budget precedence against fixed priorities, and utilization-funded recovery capabilities, each against a queueing or control baseline'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 method:
 - formal
@@ -13,6 +20,7 @@ tags:
 - software-engineering
 - complex-systems
 - operations-research
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - readiness

@@ -4,7 +4,15 @@ status: Open
 formerly:
 - LEAD-tmpxhqs2
 title: 'Read the owed IP-Adapter work and test whether a LoRA learned on one base model is reusable on its successor'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: LEAD-186 note: IP-Adapter read; "The LoRA
+    transfer test is not held". Only one work read. No other change.
 stage: idea
 priority: medium
 method:
@@ -14,6 +22,7 @@ tags:
 - learning-theory
 - cognition
 - embodied-cognition
+- untried
 date: '2026-11-19'
 line:
 - distributed-agency

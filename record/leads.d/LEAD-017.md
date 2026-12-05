@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp0gocc
 title: 'Extend the synthetic separation with three organizations of matched behaviour and different endorsement relations, measuring registration apart from the experimenter''s setting'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
@@ -13,6 +13,12 @@ history:
     registration measure that does not read the setting was run on them
     (CASE-355, CLAIM-934). Status and stage are unchanged;
     marking the lead Done is the owner's call.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -21,6 +27,7 @@ method:
 tags:
 - self-governance
 - emotion-and-affect
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - will-organization

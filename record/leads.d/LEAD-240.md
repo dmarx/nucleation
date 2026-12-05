@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp3nqe0
 title: 'Test in a repeated-judgement task whether an anchor''s or a frame''s influence persists after it is withdrawn and challenged, depends on the path by which later evidence arrives and transfers to judgements it never touched, to tell anchoring by nucleation from insufficient adjustment and selective accessibility'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: low
 method:
@@ -12,6 +19,7 @@ method:
 tags:
 - cognition
 - complex-systems
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - nucleating-argument

@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpt1z9t
 title: 'Test corrigible resolve against entrenchment: perturb or ablate a learner''s slow influence structure with task information and capacity held fixed'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 priority: medium
 method:
@@ -12,6 +19,7 @@ method:
 tags:
 - self-governance
 - behavioral-integration
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - will-organization

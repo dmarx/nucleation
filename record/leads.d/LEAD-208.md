@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpl5wxz
 title: 'Compute the effective dimensions of the two-dimensional Ising model at and away from its critical point on one set of finite lattices, the stiff Fisher count at several sample sizes, the growth of predictive information, the relevant directions and the cluster dimension, to see which agree'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: low
 method:
@@ -14,6 +21,7 @@ tags:
 - information-geometry
 - information-theory
 - complex-systems
+- novelty-unchecked
 date: '2026-11-21'
 line:
 - formal-apparatus

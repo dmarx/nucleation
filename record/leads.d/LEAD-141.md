@@ -4,7 +4,16 @@ status: Open
 formerly:
 - LEAD-tmppaeon
 title: 'Test the will-organization claim across realizers: interventions that block or restore the epistemic agent model with competing thoughts held fixed, reading Axelrod and colleagues first'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: LEAD-141 note, Europe PMC search: "No study
+    was found that manipulates the agent's awareness of its own
+    control and records the onset (H1)..." No other change.
 stage: idea
 priority: medium
 method:
@@ -13,6 +22,7 @@ method:
 tags:
 - agency
 - self-governance
+- untried
 date: '2026-11-19'
 line:
 - will-organization

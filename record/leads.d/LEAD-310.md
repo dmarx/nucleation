@@ -4,6 +4,17 @@ status: Open
 formerly:
 - LEAD-tmprek0f
 title: 'Intervene on the decoded in-context training set to test mesa-optimization'
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    has done this study: NOTE-2426 (and THEORY-2313): "No
+    intervention on the decoded training set or preconditioned
+    inputs is reported." The 2026-12-04 reasoning-token extension is
+    unchecked. No other change.
 stage: idea
 priority: medium
 method:
@@ -11,6 +22,7 @@ method:
 tags:
 - learning-theory
 - representation-learning
+- untried
 date: '2026-11-26'
 line:
 - pragmatic-transport

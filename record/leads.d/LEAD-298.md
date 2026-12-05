@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpicg4k
 title: 'Run a multi-agent test of whether a reflexively governed organization constitutes a maintained collective concern that survives removal of its stimulus, a change of membership and conflict with local objectives, against a fixed global objective, local optimization and negotiated commitments'
-version: 2
+version: 3
 stage: idea
 priority: medium
 method:
@@ -18,10 +18,17 @@ history:
     #918): advances QUESTION-090, as proposed in the black-sheep
     sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - agency
 - social-ontology
 - learning-theory
+- novelty-unchecked
 date: '2026-11-26'
 line:
 - distributed-agency

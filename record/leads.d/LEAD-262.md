@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpl9349
 title: 'Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 priority: medium
 method:
@@ -13,6 +20,7 @@ method:
 tags:
 - society-and-governance
 - complex-systems
+- novelty-unchecked
 date: '2026-11-24'
 line:
 - dependence-and-domination

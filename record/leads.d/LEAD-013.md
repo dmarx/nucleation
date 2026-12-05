@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmptdlel
 title: 'Run the identity-acquisition study: when does a capability reachable by sampling become reliable in training, and does reliability coincide with the learned identity becoming localized'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 method:
 - empirical
@@ -12,6 +19,7 @@ tags:
 - representation-learning
 - learning-theory
 - individuation
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - learned-structure

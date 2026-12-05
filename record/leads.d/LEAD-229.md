@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpps25j
 title: 'Design a test of counterfactual epistemic richness that holds current task performance fixed, perturbs the environment and introduces unencountered questions, and measures the breadth, cost, speed and reliability of the paths to renewed understanding; and read the definitions of intelligence it would compete with'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: low
 method:
@@ -14,6 +21,7 @@ tags:
 - cognition
 - psychometrics
 - philosophy-of-science
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - distributed-agency

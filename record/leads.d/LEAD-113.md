@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpj7wct
 title: 'Run the perspective-transplantation simulation, to tell numerical continuation, branching descent and reconstitution apart'
-version: 2
+version: 3
 stage: specified
 priority: medium
 method:
@@ -17,9 +17,16 @@ history:
     #918): carries organization-of-perspective as well, as proposed in
     the black-sheep sections of the line summaries, rechecked and
     checked against ADR-085. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 tags:
 - individuation
 - social-ontology
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

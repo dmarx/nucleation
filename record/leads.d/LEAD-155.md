@@ -4,13 +4,19 @@ status: Open
 formerly:
 - LEAD-tmprt998
 title: 'File one corpus under two apparatuses and test whether the change of apparatus changes later inquiry beyond visualization'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-26'
   note: >-
     A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
     2026-11-26), A25 §13 (see the note). No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -19,6 +25,7 @@ tags:
 - design-rationale
 - epistemology
 - metaphysics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - record-as-apparatus

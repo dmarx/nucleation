@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpbcwxl
 title: 'Characterize correction-safe condensation when a conclusion has alternative sufficient grounds: retention requirements stated on sets of entries, and the least safe condensation under them'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 method:
 - formal
@@ -12,6 +19,7 @@ tags:
 - databases
 - logic
 - design-rationale
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - records-of-inquiry

@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmpqn4dk
 title: 'Price the recurrence of learned accommodation: two populations meeting one recurring conflict, one settling it locally and one escalating every instance at the per-encounter price already fitted, with the break-even counted against the cost of forming the relation and a population whose conflict admits no stable accommodation as the control'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 method:
 - formal
@@ -12,6 +19,7 @@ tags:
 - behavioral-integration
 - self-governance
 - operations-research
+- novelty-unchecked
 date: '2026-11-25'
 line:
 - will-organization

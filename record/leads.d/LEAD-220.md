@@ -9,7 +9,14 @@ title: Build one model that hosts the four mechanisms of the governance leads
   and scoring apart from agreement, and test whether each is a separate requirement
   for self-correction or whether one entails the others; add a miscalibrated
   protected anchor and a slower survey of it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -18,6 +25,7 @@ method:
 tags:
 - society-and-governance
 - epistemology
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - distributed-agency

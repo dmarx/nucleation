@@ -4,7 +4,14 @@ status: Open
 formerly:
 - LEAD-tmp0n5t8
 title: 'Run the discriminating fidelity study: renderings built to dissociate wording, proposition, static stance and transport structure, judged by named receivers, against a proposition-plus-force rival and a text-similarity baseline'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: specified
 priority: high
 method:
@@ -13,6 +20,7 @@ tags:
 - philosophy-of-language
 - translation
 - psychometrics
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - pragmatic-transport

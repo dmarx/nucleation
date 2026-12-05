@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmpydsk9
 title: 'Prove a projection perturbation bound for the coarse-graining claim, reading the biorthogonal diffusion wavelets first'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-23'
@@ -14,6 +14,12 @@ history:
     bound is proved for any T with norm at most one and filed as a
     Proposed claim, with a numerical check. The lead's status and stage
     are unchanged.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: idea
 priority: medium
 method:
@@ -22,6 +28,7 @@ method:
 tags:
 - mathematics
 - individuation
+- novelty-unchecked
 date: '2026-11-19'
 line:
 - distributed-agency

@@ -4,7 +4,7 @@ status: Open
 formerly:
 - LEAD-tmp14mq0
 title: "Map the record's claims in a stability-generativity phase space, prose stability against new structure formed around each claim, at matched age, and test whether the regimes the map shows are distinguishable and stable under reasonable choices of measure"
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-26'
@@ -14,6 +14,12 @@ history:
     recommended first experiment and the owner has asked to start. The
     measures, controls and criteria are the assistant's (Claude, in this
     session).
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged in the sweep of the Open leads of 2026-12-05
+    (ADR-tmp9ies6): novelty-unchecked, since nothing the record
+    holds says what others have done on it. No other change.
 stage: costed
 method:
 - empirical
@@ -21,6 +27,7 @@ tags:
 - individuation
 - design-rationale
 - epistemology
+- novelty-unchecked
 date: '2026-11-26'
 line:
 - record-as-apparatus
