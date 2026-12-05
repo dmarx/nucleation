@@ -17,4 +17,18 @@ Running notes of the delegated reader. Not a record entry.
 - "Gradual disempowerment" does not appear as such; the conclusion's title "Gradual Empowerment?" plays on it,
   without citing the gradual-disempowerment literature. "disempowerment" appears once (p.6, Hendrycks).
 
-## Step 2: search the record (next)
+## Step 2: record search (done)
+
+- The work itself is registered on staging as LIT-tmpj3ukp (Deferred; arXiv 2612.04545 v1 2026-12-02).
+- No entry names Drexler, CAIS, agoric, Krier, Omohundro's drives as a reading, least authority, Hendrycks, Boudry, Danzig.
+- Named codes read: THEORY-2407, -2427, -2403, CLAIM-1287, -1359, -1443, -1453, QUESTION-487, LEAD-343,
+  SYNTHESIS-074 (false positive: mathematical "singletons"), CASE-428, CASE-432.
+- Nearest found beyond the list: CLAIM-1664, -1630, -1601, -1635, -1636, -1640, -1621, -1641, -1620, -1643,
+  -1647, -1701, -1400, -1398, -1815, -1420, -1533, -1696; QUESTION-568; THEORY-2380, -2419, -2398, -2404,
+  -2409, -2395, -2397, -173 (Farrell et al., LIT-848), -841 (Hayek), -661 (Simon), -1978 (Holmstrom-Milgrom),
+  -1735 (CooperBench), -1747, -1782, -402, -863 (Arthur lock-in), -835, -1938, -137, -1350, -2269, -2270,
+  -1784, -1789, -1793, -2128; DISTINCTION-015.
+- Cited works held: LIT-848, LIT-905, LIT-2753, LIT-2325, LIT-1347, LIT-1541 (Active); LIT-3309, LIT-3359,
+  LIT-3375, LIT-3277, LIT-3214 (Deferred); LIT-1613 (Unfetched); LIT-1656, LIT-529, LIT-430 (Unavailable).
+
+## Step 3: report (written to the scratchpad report.md)
