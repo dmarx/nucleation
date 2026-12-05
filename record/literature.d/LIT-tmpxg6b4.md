@@ -31,8 +31,8 @@ summary: >-
   score conditioned on the reference summaries of the task, across BART,
   PEGASUS and BertSumAbs, with a reported 15.74% ROUGE-L gain zero-shot
   and 17.29% in high out-of-vocabulary settings. Unverified until read. It
-  bears on CLAIM-455, that legibility is ordered only per task, since the
-  vocabulary is fitted to one downstream task, and on CLAIM-1611, the
+  bears on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is ordered only per task, since the
+  vocabulary is fitted to one downstream task, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), the
   owner's thesis that no memory schema is right for every user, which the
   exchange extends to tokenizers.
 ---
@@ -54,7 +54,7 @@ paper the owner half-remembered at U4) and A5: it treats the vocabulary as
 a parameter optimized during downstream adaptation, by a fragmentation
 score conditioned on the reference summaries of the task, across BART,
 PEGASUS and BertSumAbs, with a reported 15.74% ROUGE-L gain zero-shot and
-17.29% in high out-of-vocabulary settings. It bears on CLAIM-455, that
+17.29% in high out-of-vocabulary settings. It bears on [CLAIM-455](../claims.d/CLAIM-455.md), that
 legibility is ordered only per task, since the vocabulary is fitted to one
-downstream task, and on CLAIM-1611, the owner's thesis that no memory
+downstream task, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), the owner's thesis that no memory
 schema is right for every user, which the exchange extends to tokenizers.

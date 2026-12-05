@@ -328,7 +328,7 @@ intelligence that produced it ([QUESTION-572](../questions.d/QUESTION-572.md)).
 Two passages of the exchange "Universal Memory Schema Argument" (ChatGPT,
 2026-12-05) give outside instances of this claim.
 
-A5 §4.2 gives K-Tokeniser (CASE-tmpbhs6f, filed from it). On A's report,
+A5 §4.2 gives K-Tokeniser ([CASE-tmpbhs6f](../cases.d/CASE-tmpbhs6f.md), filed from it). On A's report,
 clinical ontologies are built into a tokenizer's vocabulary and the
 initial embeddings of its new tokens, and less training data is then
 needed to match a baseline. A: "Organizational work performed by human
@@ -352,7 +352,7 @@ one another", and it "learns new abstractions that extend the language in
 which subsequent programs are expressed". A calls Soar "strikingly close to
 Nucleation's conception of memory as retained organizational work". That
 phrase is A's, not the record's; the record's nearest entries are this
-claim and CLAIM-475's stored specification. Soar is this claim's
+claim and [CLAIM-475](CLAIM-475.md)'s stored specification. Soar is this claim's
 amortization inside one problem solver. DreamCoder adds what this claim
 does not state: the stored work changes the language later work is
 expressed in, as well as what that work costs. Neither is a reading yet;

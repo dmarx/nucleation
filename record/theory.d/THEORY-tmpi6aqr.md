@@ -54,13 +54,13 @@ the work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpv33l7 in its simplest instance: with the budget
+It corroborates [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md) in its simplest instance: with the budget
 of levels and the loss fixed, where a quantizer's resolution goes is set
 by the distribution of what it quantizes, so no placement of levels is
-best for every input. CLAIM-tmpz2mwg rests on it: the claim grounds the
-work (LIT-tmpvlspa) and computes its quantizer instance by Lloyd's
+best for every input. [CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md) rests on it: the claim grounds the
+work ([LIT-tmpvlspa](../literature.d/LIT-tmpvlspa.md)) and computes its quantizer instance by Lloyd's
 iteration, so this THEORY belongs in the claim's grounds. The cube-root
-point density CLAIM-tmpz2mwg names is, on the expected account, a result
+point density [CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md) names is, on the expected account, a result
 of the high-resolution theory of quantization (Panter and Dite;
 Bennett), not of this paper; the reading should say which the paper
 states.
@@ -73,4 +73,4 @@ the iteration converges to a stationary point, which for some
 distributions is not the global optimum. The paper is the 1982
 publication of a Bell Laboratories memorandum of 1957. It fixes the
 distortion measure and the number of levels; that changing either moves
-the optimum is CLAIM-tmpv33l7's point, not something this work shows.
+the optimum is [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md)'s point, not something this work shows.

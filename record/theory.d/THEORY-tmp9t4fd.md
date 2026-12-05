@@ -53,13 +53,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpp6cv9: within one estimate, on one sample, the
+It corroborates [CLAIM-tmpp6cv9](../claims.d/CLAIM-tmpp6cv9.md): within one estimate, on one sample, the
 best smoothing is not one value but varies with the local density. It is
 an instance of an allocation of resolution that follows a power of the
-density, the form of CLAIM-tmpz2mwg, though reached by cancelling bias
+density, the form of [CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md), though reached by cancelling bias
 terms rather than by minimizing that claim's functional, so it is named
 there in prose only. It is the density-adaptive allocation that
-LEAD-tmp0w1ma would set against error-adaptive and utility-adaptive ones.
+[LEAD-tmp0w1ma](../leads.d/LEAD-tmp0w1ma.md) would set against error-adaptive and utility-adaptive ones.
 
 ## What it does not show
 

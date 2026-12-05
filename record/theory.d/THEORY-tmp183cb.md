@@ -49,14 +49,14 @@ the work, which is unread.
 
 ## Bearing on the record
 
-It is the complement the exchange (A3) names to CLAIM-tmp3jbi6: that
+It is the complement the exchange (A3) names to [CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md): that
 claim says no one tokenizer is optimal for every workload; this says
 that with the workload fixed and token count the objective, finding the
-optimum is intractable in general. It bears on CLAIM-tmpprsug, which
+optimum is intractable in general. It bears on [CLAIM-tmpprsug](../claims.d/CLAIM-tmpprsug.md), which
 separates token count from downstream adequacy: the objective proved
 hard is the one that claim says does not measure adequacy, so the
 hardness carries to a downstream objective only by further argument. It
-bears on QUESTION-tmp1k2qz, whose vocabularies built by merges are the
+bears on [QUESTION-tmp1k2qz](../questions.d/QUESTION-tmp1k2qz.md), whose vocabularies built by merges are the
 bottom-up variant here, without answering it. No relation is marked: the
 account limits what can be found, and supports or opposes no claim of
 the filing.
@@ -67,5 +67,5 @@ That the work states it, until the work is read; whatever rests on it is
 as provisional as it is. The hardness is worst-case and for the
 compression objective; it says nothing of how far greedy merging falls
 short on natural corpora, and whether the optimization can be
-approximated is a separate question, which the later LIT-tmpwq59n takes
+approximated is a separate question, which the later [LIT-tmpwq59n](../literature.d/LIT-tmpwq59n.md) takes
 up.

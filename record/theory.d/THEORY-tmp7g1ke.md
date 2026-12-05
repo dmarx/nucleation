@@ -33,11 +33,11 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmp509qa CLAIM-1611 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-tmp509qa — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-tmp7g1ke: Refining a grid locally where the estimated error is large reaches a required accuracy with far less work than a uniformly fine grid
 
-Berger and Oliger (1984), Journal of Computational Physics 53(3), 484-512 (LIT-tmp509qa).
+Berger and Oliger (1984), Journal of Computational Physics 53(3), 484-512 ([LIT-tmp509qa](../literature.d/LIT-tmp509qa.md)).
 
 ## The account, as expected
 
@@ -54,12 +54,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpryshn rests on it: that claim names this work in its
+[CLAIM-tmpryshn](../claims.d/CLAIM-tmpryshn.md) rests on it: that claim names this work in its
 `grounds` for development as the selective reallocation of resolution,
 refining where inadequacy has become consequential and coarsening where
 refinement no longer serves; the lead adds this THEORY to its `grounds`.
-It is the error-adaptive case for LEAD-tmp0w1ma and an instance of the
-allocation CLAIM-tmpz2mwg derives, with local error as the weight.
+It is the error-adaptive case for [LEAD-tmp0w1ma](../leads.d/LEAD-tmp0w1ma.md) and an instance of the
+allocation [CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md) derives, with local error as the weight.
 
 ## What it does not show
 

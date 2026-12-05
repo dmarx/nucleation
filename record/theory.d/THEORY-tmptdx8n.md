@@ -56,14 +56,14 @@ the work, which is unread.
 
 It is the study the exchange (A3) names of a vocabulary developed during
 training rather than fixed before it, the developmental case of
-CLAIM-1639 and CLAIM-tmpvx5yr. It corroborates CLAIM-tmp6qdxw:
+[CLAIM-1639](../claims.d/CLAIM-1639.md) and [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md). It corroborates [CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md):
 reorganizing the vocabulary in step with training buys efficiency that a
 fixed vocabulary would pay for in computation. Its allocation pattern
-bears on CLAIM-tmpz2mwg and CLAIM-tmpryshn: resolution goes unevenly,
+bears on [CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md) and [CLAIM-tmpryshn](../claims.d/CLAIM-tmpryshn.md): resolution goes unevenly,
 coarse where text is predictable and fine where it is not; it is only
-partial support for CLAIM-tmpryshn, since a curriculum that only adds
+partial support for [CLAIM-tmpryshn](../claims.d/CLAIM-tmpryshn.md), since a curriculum that only adds
 tokens shows no coarsening by removal. It is among the works
-LEAD-tmpx11vu would read first.
+[LEAD-tmpx11vu](../leads.d/LEAD-tmpx11vu.md) would read first.
 
 ## What it does not show
 

@@ -58,7 +58,7 @@ shows that segmenting a domain's terms as a linguist would is not, by
 itself, what helps; against the claim, filed in this batch, that
 reorganizing primitives can substitute for other adaptation resources, it
 marks the claim's "under some conditions" as doing real work. It
-illustrates CLAIM-1417 only on A's reading, in which the model is the
+illustrates [CLAIM-1417](../claims.d/CLAIM-1417.md) only on A's reading, in which the model is the
 expert for whom the extra structure is redundant; that the models compose
 the terms cheaply is A's hypothesis, not something A reports the study
 measuring.

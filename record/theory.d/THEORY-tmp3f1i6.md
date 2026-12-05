@@ -55,12 +55,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpv33l7: the right representational resolution of
+It corroborates [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md): the right representational resolution of
 a language model's input, its vocabulary size, moves with the resources of
-the system that uses it. It corroborates CLAIM-tmpgbsxq on the side of the
+the system that uses it. It corroborates [CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md) on the side of the
 consumer's capabilities: a larger model is fit by a larger vocabulary. It
-is one of the manipulations LEAD-tmpb9tjb would separate, and it leaves
-QUESTION-tmp1k2qz open: it concerns how many tokens, not whether raising
+is one of the manipulations [LEAD-tmpb9tjb](../leads.d/LEAD-tmpb9tjb.md) would separate, and it leaves
+[QUESTION-tmp1k2qz](../questions.d/QUESTION-tmp1k2qz.md) open: it concerns how many tokens, not whether raising
 the budget moves the boundaries of those already held.
 
 ## What it does not show

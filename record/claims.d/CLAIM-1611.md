@@ -177,7 +177,7 @@ solution optimal across workloads. These papers establish computational
 barriers to finding or approximating an optimum even after specifying the
 workload and objective. The two limitations are complementary." This
 claim is of the first kind: an obstruction quantified over workloads, which
-fixing the workload removes (CASE-439 at fixed p has an optimum). The
+fixing the workload removes ([CASE-439](../cases.d/CASE-439.md) at fixed p has an optimum). The
 second kind survives fixing the workload. A defence of this claim cannot
 use hardness, and a hardness result does not support it. The assistant
 would file this as a DISTINCTION once a hardness work is read and held as

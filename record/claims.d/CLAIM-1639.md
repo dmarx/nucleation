@@ -184,7 +184,7 @@ construction is a stipulated reversal: two primitives at acquisition cost 10.
 A saves 3 per period on the present workload; B saves nothing there but
 yields 8 per period from activities it makes reachable. Over ten periods A
 nets 20 and B nets −10 on the present workload, or 70 counting what it opens
-(the assistant checked the arithmetic). That is CLAIM-1575's capability of zero
+(the assistant checked the arithmetic). That is [CLAIM-1575](CLAIM-1575.md)'s capability of zero
 present utility and positive utility under its own future, with tokens for
 capabilities. It adds a witness, not a new result.
 
@@ -204,6 +204,6 @@ a horizon of organizational interventions and warns that it "cannot simply
 reward performance on whatever tasks the system happens to encounter", since
 "A developmental policy could improve its score by narrowing the distribution
 of activities to those it already performs well". That warning is
-CLAIM-1746's. A says the objective "is not offered as a universal welfare
+[CLAIM-1746](CLAIM-1746.md)'s. A says the objective "is not offered as a universal welfare
 function. It is a formal scaffold". The note is A's reading, relayed by the
 assistant (Claude, in this session). No change proposed.

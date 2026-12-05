@@ -53,15 +53,15 @@ the work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpp6cv9 rests on it: the claim's adaptive-optimization instance,
+[CLAIM-tmpp6cv9](../claims.d/CLAIM-tmpp6cv9.md) rests on it: the claim's adaptive-optimization instance,
 an optimizer geometry fixed by the data rather than universal, is this
 account, so the THEORY belongs in its grounds. It corroborates
-CLAIM-tmpoyiik: the adaptive geometry competes with the best fixed
+[CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md): the adaptive geometry competes with the best fixed
 geometry in hindsight, over the family the bounds cover, without knowing
-it beforehand, the generality of an apparatus that CLAIM-tmpvx5yr
-describes. THEORY-427, that Shampoo preconditions at least as well as
+it beforehand, the generality of an apparatus that [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md)
+describes. [THEORY-427](THEORY-427.md), that Shampoo preconditions at least as well as
 full-matrix AdaGrad, takes this account's full-matrix statistic as its
-reference; CLAIM-1721 bears on what a preconditioner selects.
+reference; [CLAIM-1721](../claims.d/CLAIM-1721.md) bears on what a preconditioner selects.
 
 ## What it does not show
 

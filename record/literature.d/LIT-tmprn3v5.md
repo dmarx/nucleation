@@ -29,8 +29,8 @@ summary: >-
   1807.08305. In A8: quantizers designed for a downstream estimation or
   decision task rather than for faithful reconstruction of the signal,
   with the distortion achievable at finite resolution. Unverified until
-  read. It bears on CLAIM-088, that task-sensitive information
-  preservation is prior art, and on CLAIM-455, that legibility is ordered
+  read. It bears on [CLAIM-088](../claims.d/CLAIM-088.md), that task-sensitive information
+  preservation is prior art, and on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is ordered
   only per task.
 ---
 
@@ -47,6 +47,6 @@ Shlezinger, Eldar and Rodrigues (2019), IEEE Transactions on Signal Processing 6
 Deferred. Unread, it grounds nothing. In A8: quantizers designed for a
 downstream estimation or decision task rather than for faithful
 reconstruction of the signal, with the distortion achievable at finite
-resolution. It bears on CLAIM-088, that task-sensitive information
-preservation is prior art, and on CLAIM-455, that legibility is ordered
+resolution. It bears on [CLAIM-088](../claims.d/CLAIM-088.md), that task-sensitive information
+preservation is prior art, and on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is ordered
 only per task.

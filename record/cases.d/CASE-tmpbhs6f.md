@@ -57,10 +57,10 @@ components of an intelligent system."
 
 ## What it can show
 
-An outside instance of CLAIM-761's stored work: classifications that
+An outside instance of [CLAIM-761](../claims.d/CLAIM-761.md)'s stored work: classifications that
 others built (the clinical ontologies) are put where they replace part of
 the learning a task would otherwise need. On A's own caveat it shows the
 learning relocated, not removed: the ontology's construction and the
-embedding initialization are costs paid elsewhere, which CLAIM-761 counts
+embedding initialization are costs paid elsewhere, which [CLAIM-761](../claims.d/CLAIM-761.md) counts
 among the costs its expansion is conditional on. It cannot separate the
 tokenizer's share of the gain from the initialization's.

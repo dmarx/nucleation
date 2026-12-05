@@ -11,7 +11,7 @@ line:
 - learned-structure
 - formal-apparatus
 summary: >-
-  The faithful tokenizer analogue of CLAIM-387, which A2 §4 of the exchange
+  The faithful tokenizer analogue of [CLAIM-387](../claims.d/CLAIM-387.md), which A2 §4 of the exchange
   "Universal Memory Schema Argument" (ChatGPT, 2026-12-05) reaches for
   and misses: A2 cites the result as one about changing resource
   constraints, then gives an example driven by a change of task. A first
@@ -25,18 +25,18 @@ summary: >-
 
 ## Why it is a question
 
-CLAIM-387 (Active, demonstrated) holds that with the target fixed,
+[CLAIM-387](../claims.d/CLAIM-387.md) (Active, demonstrated) holds that with the target fixed,
 raising the information-bottleneck budget can reorganize the optimal
 partition, {0,1,2 | 3} to {0,1 | 2,3}, neither refining the other; it
-answers QUESTION-244 for deterministic encoders. A2 §4 says "The
+answers [QUESTION-244](QUESTION-244.md) for deterministic encoders. A2 §4 says "The
 manuscript establishes that optimal representations under changing
 resource constraints need not be hierarchical refinements of one
 another", then gives `abc` split as ab|c or a|bc and argues: "If `ab` is
 the relevant operational unit for one task, and `bc` for another, changing
 tasks can motivate moving token boundaries rather than merely adding or
-removing them." That is a change of task, which is CLAIM-405's and
-CLAIM-152's ground (different criteria, crossing units), not CLAIM-387's.
-The analogue of CLAIM-387 keeps the corpus and objective fixed and moves
+removing them." That is a change of task, which is [CLAIM-405](../claims.d/CLAIM-405.md)'s and
+[CLAIM-152](../claims.d/CLAIM-152.md)'s ground (different criteria, crossing units), not [CLAIM-387](../claims.d/CLAIM-387.md)'s.
+The analogue of [CLAIM-387](../claims.d/CLAIM-387.md) keeps the corpus and objective fixed and moves
 only the vocabulary budget.
 
 A2 adds: "A hierarchy of merges can encode useful representational
@@ -81,4 +81,4 @@ budget buys whole strings, which says little.
   merges, or needs merges undone, which is the claim A2 makes about merge
   hierarchies without a case.
 - A no would be a result that optimal tokenizations nest under the
-  objectives that matter, a limit on the analogy with CLAIM-387.
+  objectives that matter, a limit on the analogy with [CLAIM-387](../claims.d/CLAIM-387.md).

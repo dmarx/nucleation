@@ -88,11 +88,11 @@ about 2.5 times.
 
 ## Where it stands
 
-- It is independent evidence for CLAIM-455, that legibility regimes are
+- It is independent evidence for [CLAIM-455](CLAIM-455.md), that legibility regimes are
   ordered only per task: here the regimes are bandwidths, and the order
   of their quality turns with the estimand, for an observer with nothing
   bounded but its sample.
-- It bears on QUESTION-217. With a Gaussian kernel the coarser estimate
+- It bears on [QUESTION-217](../questions.d/QUESTION-217.md). With a Gaussian kernel the coarser estimate
   is the finer one smoothed further, since Gaussian smoothing is a
   semigroup, so bandwidths are ordered by refinement. Their order of
   relevance is not monotone in that order and turns with the estimand.

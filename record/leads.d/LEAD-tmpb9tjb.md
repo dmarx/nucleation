@@ -32,7 +32,7 @@ summary: >-
 
 Does a domain-adapted tokenizer help where tokenization is the binding
 constraint, and fail to help where the limit lies elsewhere or is
-already compensated (CLAIM-tmp0znl1)?
+already compensated ([CLAIM-tmp0znl1](../claims.d/CLAIM-tmp0znl1.md))?
 
 ## A design (the assistant's)
 
@@ -44,7 +44,7 @@ A factorial over one domain task family, such as biomedical text:
 - **Training budget:** continued pretraining tokens at two or three
   levels.
 - **Evaluation resolution:** a held-out set large enough to certify the
-  expected differences, sized by CLAIM-1711's bound if it is reused
+  expected differences, sized by [CLAIM-1711](../claims.d/CLAIM-1711.md)'s bound if it is reused
   adaptively.
 
 The bottleneck reading predicts an interaction: the tokenizer's effect

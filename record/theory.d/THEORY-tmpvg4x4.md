@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmpvg4x4: Adaptive gradient methods can converge to solutions that generalize worse than those of gradient descent
 
-Wilson, Roelofs, Stern, Srebro and Recht (2017), arXiv 1705.08292 (LIT-tmp4qfj9).
+Wilson, Roelofs, Stern, Srebro and Recht (2017), arXiv 1705.08292 ([LIT-tmp4qfj9](../literature.d/LIT-tmp4qfj9.md)).
 
 ## The account, as expected
 
@@ -60,10 +60,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-1721: the geometry an optimizer imposes selects
+It corroborates [CLAIM-1721](../claims.d/CLAIM-1721.md): the geometry an optimizer imposes selects
 which of many interpolating solutions is learned, and so what generalizes;
 the constructed problem is an underdetermined one of the kind that claim
-derives exactly for a fixed preconditioner. It corroborates CLAIM-tmpoyiik:
+derives exactly for a fixed preconditioner. It corroborates [CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md):
 an adaptive procedure has an inductive bias of its own and can do worse
 than a non-adaptive one, so adaptivity is not universally better. No new
 claim of this filing rests on it.

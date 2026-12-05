@@ -37,7 +37,7 @@ summary: >-
 
 # THEORY-tmpqwjej: Tokenizing medical codes by their text descriptions and ontology relations improves models of health records
 
-Su, Messica, Huang, Johnson, Fesser, Gao, Sahneh and Zitnik (2025), ICML 2025; arXiv 2502.04397 (LIT-tmpfvs2x).
+Su, Messica, Huang, Johnson, Fesser, Gao, Sahneh and Zitnik (2025), ICML 2025; arXiv 2502.04397 ([LIT-tmpfvs2x](../literature.d/LIT-tmpfvs2x.md)).
 
 ## The account, as expected
 
@@ -53,9 +53,9 @@ work, which is unread.
 
 ## Bearing on the record
 
-It belongs with CASE-tmpbhs6f: in both, organization done by experts
+It belongs with [CASE-tmpbhs6f](../cases.d/CASE-tmpbhs6f.md): in both, organization done by experts
 (clinical ontologies) is built into a model's primitives, the route
-CLAIM-tmp6qdxw calls representational adaptation and CLAIM-761 calls
+[CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md) calls representational adaptation and [CLAIM-761](../claims.d/CLAIM-761.md) calls
 stored work. It is not set as corroborating either, since the comparison is
 of downstream performance with the model's learning not held to a budget.
 No new claim of this filing rests on it.

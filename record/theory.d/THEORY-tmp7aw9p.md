@@ -59,9 +59,9 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-088: task-sensitive preservation of information is
+It corroborates [CLAIM-088](../claims.d/CLAIM-088.md): task-sensitive preservation of information is
 established in signal processing, and this is one of its founding results
-in quantization. It corroborates CLAIM-tmpgbsxq: under a fixed bit budget,
+in quantization. It corroborates [CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md): under a fixed bit budget,
 the representation that serves a consumer's task differs from the one
 that serves reconstruction, so neither is optimal apart from what the
 consumer must do. It is the formal pair the exchange sets beside

@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmp6tit7: With a suitable tokenizer even a unigram model over tokens comes near the optimal loss on Markov data that transformers fail to learn from characters
 
-Rajaraman, Jiao and Ramchandran (2024), Advances in Neural Information Processing Systems 37 (LIT-tmphrc3b).
+Rajaraman, Jiao and Ramchandran (2024), Advances in Neural Information Processing Systems 37 ([LIT-tmphrc3b](../literature.d/LIT-tmphrc3b.md)).
 
 ## The account, as expected
 
@@ -56,11 +56,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-761: the dependencies a tokenizer resolves in
+It corroborates [CLAIM-761](../claims.d/CLAIM-761.md): the dependencies a tokenizer resolves in
 advance are work the model no longer has to do, so a model too weak to
 learn the source from characters can model it well over tokens. It
-corroborates CLAIM-tmp6qdxw: primitives and parametric learning partly
-substitute. It bears on THEORY-846's point that computation on the data
+corroborates [CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md): primitives and parametric learning partly
+substitute. It bears on [THEORY-846](THEORY-846.md)'s point that computation on the data
 can make information usable by a restricted family of predictors: the
 tokenizer is that computation and the unigram model the restricted family.
 No new claim of this filing rests on it.

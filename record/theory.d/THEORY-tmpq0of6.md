@@ -60,13 +60,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-761: a chunk is a stabilized constraint that
+It corroborates [CLAIM-761](../claims.d/CLAIM-761.md): a chunk is a stabilized constraint that
 replaces later problem solving with a cheaper recognition, the amortization
 that claim calls stored work, gained without new resources. It is the
 precedent the exchange names for consolidation, and for the memory as
-retained organizational work that CLAIM-tmpky5oa's stored work refines;
+retained organizational work that [CLAIM-tmpky5oa](../claims.d/CLAIM-tmpky5oa.md)'s stored work refines;
 in Soar a chunk's conditions are fixed by what the subgoal used, so its
-use is given with its allocation, the case CLAIM-tmpky5oa sets apart.
+use is given with its allocation, the case [CLAIM-tmpky5oa](../claims.d/CLAIM-tmpky5oa.md) sets apart.
 
 ## What it does not show
 
@@ -75,5 +75,5 @@ chunking, documented after this work as the utility problem (Minton) and
 the problem of expensive chunks (Tambe, Newell and Rosenbloom), is that
 stored chunks can cost more to match than they save and can
 overgeneralize; that is the conditionality on retrieval cost and later
-demand that CLAIM-761 builds in, and it marks the account as a mechanism
+demand that [CLAIM-761](../claims.d/CLAIM-761.md) builds in, and it marks the account as a mechanism
 that can pay, not one that always does.

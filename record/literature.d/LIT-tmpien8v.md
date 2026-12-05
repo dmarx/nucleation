@@ -28,9 +28,9 @@ summary: >-
   downstream medical dataset improves classification accuracy by up to ten
   points, on MeDAL abbreviation disambiguation among others, with and
   without intermediate masked language modelling. Unverified until read.
-  It bears on CLAIM-761, that a stabilized constraint can be stored work,
+  It bears on [CLAIM-761](../claims.d/CLAIM-761.md), that a stabilized constraint can be stored work,
   since a fitted vocabulary is said to stand in for more data, and on
-  CLAIM-1611, which the exchange extends to tokenizers.
+  [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to tokenizers.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; an entry this registration bears on -->
@@ -49,7 +49,7 @@ Deferred. Unread, it grounds nothing. In A4 and A5: replacing a pretrained
 model's vocabulary with one built for its downstream medical dataset
 improves classification accuracy by up to ten points, on MeDAL
 abbreviation disambiguation among others, with and without intermediate
-masked language modelling. It bears on CLAIM-761, that a stabilized
+masked language modelling. It bears on [CLAIM-761](../claims.d/CLAIM-761.md), that a stabilized
 constraint can be stored work, since a fitted vocabulary is said to stand
-in for more data, and on CLAIM-1611, which the exchange extends to
+in for more data, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
 tokenizers.

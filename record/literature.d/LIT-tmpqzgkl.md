@@ -31,8 +31,8 @@ summary: >-
   fragments medical terms, and medical experts judged vocabulary-adapted
   summaries more relevant and faithful; A5 draws from it a distinction
   between representational capacity and representational allocation.
-  Unverified until read. It bears on CLAIM-455, that legibility is ordered
-  only per task, and on CLAIM-1611, which the exchange extends to
+  Unverified until read. It bears on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is ordered
+  only per task, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
   tokenizers.
 ---
 
@@ -52,6 +52,6 @@ Deferred. Unread, it grounds nothing. In A4 and A5: even Llama-3.1, with
 about 128,000 vocabulary entries, fragments medical terms, and medical
 experts judged vocabulary-adapted summaries more relevant and faithful; A5
 draws from it a distinction between representational capacity and
-representational allocation. It bears on CLAIM-455, that legibility is
-ordered only per task, and on CLAIM-1611, which the exchange extends to
+representational allocation. It bears on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is
+ordered only per task, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
 tokenizers.

@@ -88,7 +88,7 @@ qn = (pdf(t[:-1]) - pdf(t[1:]))/(cdf(t[1:]) - cdf(t[:-1]))
   assistant's observation, unexamined.
 - **The development-sensitive row** needs a measure of prospective value
   to put in a(x). The record's candidate is coverage under a capability's
-  own future (CLAIM-1575). Nothing here says how to estimate it region
+  own future ([CLAIM-1575](CLAIM-1575.md)). Nothing here says how to estimate it region
   by region.
 - Novelty unchecked: the Lagrange calculation is standard in
   high-resolution quantization theory and mesh optimization.

@@ -33,8 +33,8 @@ summary: >-
   to it, and finds the best tokenizer differs between them, so a
   distinction that is nuisance for one activity is information for
   another. Unverified until read. It bears on legibility ordered only
-  per task (CLAIM-455) and on the thesis the exchange extends to
-  tokenizers (CLAIM-1611).
+  per task ([CLAIM-455](../claims.d/CLAIM-455.md)) and on the thesis the exchange extends to
+  tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -54,5 +54,5 @@ Deferred. Unread, it grounds nothing. Named in A3 (lines 552-562) and A5
 variation from tasks that should be sensitive to it, and finds the best
 tokenizer differs between them, so a distinction that is nuisance for
 one activity is information for another. It bears on legibility ordered
-only per task (CLAIM-455) and on the thesis the exchange extends to
-tokenizers (CLAIM-1611).
+only per task ([CLAIM-455](../claims.d/CLAIM-455.md)) and on the thesis the exchange extends to
+tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)).

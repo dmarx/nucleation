@@ -34,8 +34,8 @@ summary: >-
   tokens are harmful, and reports Rényi efficiency correlating with BLEU
   at +0.82 against -0.30 for compressed length, so raw compression and
   learnability differ. Unverified until read. It bears on the reading
-  that computation can create usable information (THEORY-846, from
-  LIT-1309), the measure A3 sets beside it.
+  that computation can create usable information ([THEORY-846](../theory.d/THEORY-846.md), from
+  [LIT-1309](LIT-1309.md)), the measure A3 sets beside it.
 ---
 
 # LIT-tmpn9f87: Tokenization and the Noiseless Channel
@@ -54,5 +54,5 @@ channel between text and model, argues that both very frequent and very
 rare tokens are harmful, and reports Rényi efficiency correlating with
 BLEU at +0.82 against -0.30 for compressed length, so raw compression
 and learnability differ. It bears on the reading that computation can
-create usable information (THEORY-846, from LIT-1309), the measure A3
+create usable information ([THEORY-846](../theory.d/THEORY-846.md), from [LIT-1309](LIT-1309.md)), the measure A3
 sets beside it.

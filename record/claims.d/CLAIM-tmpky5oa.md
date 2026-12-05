@@ -36,10 +36,10 @@ complements:
 summary: >-
   A7 §5 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), "three forms of organizational work", with A6 §3's contrast
-  between a token and a typed relation. CLAIM-761 makes a stabilized constraint
+  between a token and a typed relation. [CLAIM-761](CLAIM-761.md) makes a stabilized constraint
   stored work only if it lowers the least cost of later work, and its
-  defeated_if excludes a constraint that does not. CLAIM-1740 separates
-  compiling an operation from settling the judgment behind it. CLAIM-1596
+  defeated_if excludes a constraint that does not. [CLAIM-1740](CLAIM-1740.md) separates
+  compiling an operation from settling the judgment behind it. [CLAIM-1596](CLAIM-1596.md)
   says a distinction carried by the grammar still needs understanding at
   filing. None splits the work of acquiring a primitive into establishing,
   integrating and maintaining it. The wording is A's (ChatGPT, at A7 of the
@@ -82,9 +82,9 @@ logical guarantees."
 
 ## How it differs from what the record holds
 
-CLAIM-761 already requires that stored work lower the least cost of later
+[CLAIM-761](CLAIM-761.md) already requires that stored work lower the least cost of later
 work. This claim says what that takes for a primitive: integration by the
-consumer, which is work of its own and can fail. CLAIM-1740 is the
+consumer, which is work of its own and can fail. [CLAIM-1740](CLAIM-1740.md) is the
 second sentence of A's last quotation, for regulatory operations.
 
 "Allocation" here is the allocation of one vocabulary entry or relation type.

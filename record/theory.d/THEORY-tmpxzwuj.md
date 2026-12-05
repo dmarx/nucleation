@@ -59,14 +59,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpgbsxq: if a tokenizer tuned to the downstream
+It corroborates [CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md): if a tokenizer tuned to the downstream
 model's loss does better than one tuned to the corpus, the tokenizer fit for
 a model is not fixed apart from the activity and the consumer it serves. It
-is evidence of the same kind as CLAIM-tmpprsug, that the segmentation a
+is evidence of the same kind as [CLAIM-tmpprsug](../claims.d/CLAIM-tmpprsug.md), that the segmentation a
 corpus statistic prefers is not the one the downstream task prefers, though
 its baseline is a likelihood-trained tokenizer rather than a
 minimum-token one, so it is named there in prose only. It is a working
-instance of the developmental tokenization that LEAD-tmpx11vu asks the
+instance of the developmental tokenization that [LEAD-tmpx11vu](../leads.d/LEAD-tmpx11vu.md) asks the
 priority papers to tell apart (vocabulary revision in training).
 
 ## What it does not show

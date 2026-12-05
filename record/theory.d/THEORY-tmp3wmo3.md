@@ -53,11 +53,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmp3zm3u rests on what this account holds: its formula and its
+[CLAIM-tmp3zm3u](../claims.d/CLAIM-tmp3zm3u.md) rests on what this account holds: its formula and its
 reading, that the best granularity moves with the sample size while the
 target and the loss stay fixed, are Scott's result. The claim names the
 work in `grounds`; this reading is the account it would rest on, and the
-lead may add it there. It corroborates CLAIM-tmpp6cv9, which places the
+lead may add it there. It corroborates [CLAIM-tmpp6cv9](../claims.d/CLAIM-tmpp6cv9.md), which places the
 memory-schema thesis among results like this one, where the best
 resolution is fixed by the data available and the structure of the
 target.

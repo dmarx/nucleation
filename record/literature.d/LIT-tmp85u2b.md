@@ -32,7 +32,7 @@ summary: >-
   segmentation jointly with language modeling, so segmentation becomes
   part of learning rather than preprocessing. Unverified until read. It
   bears on the claim that a memory schema can be operationally adequate
-  and developmentally inadequate (CLAIM-1639), the developmental strand
+  and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)), the developmental strand
   the exchange carries to tokenizers.
 ---
 
@@ -52,5 +52,5 @@ Deferred. Unread, it grounds nothing. Named in A3 (line 733), in a table
 of architectural prior art: it learns segmentation jointly with language
 modeling, so segmentation becomes part of learning rather than
 preprocessing. It bears on the claim that a memory schema can be
-operationally adequate and developmentally inadequate (CLAIM-1639), the
+operationally adequate and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)), the
 developmental strand the exchange carries to tokenizers.

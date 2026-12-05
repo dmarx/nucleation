@@ -34,9 +34,9 @@ summary: >-
   segmentation across 18 languages and finds different learning
   architectures discover substantially different but effective token
   organizations. Unverified until read. It bears on the thesis the
-  exchange extends to tokenizers (CLAIM-1611) and on the claim that a
+  exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)) and on the claim that a
   memory schema can be operationally adequate and developmentally
-  inadequate (CLAIM-1639).
+  inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 CLAIM-1639 — Proposed; the entries this registration bears on -->
@@ -55,6 +55,6 @@ Deferred. Unread, it grounds nothing. Named in A3 (line 739), in a table
 of architectural prior art: it compares learned segmentation across 18
 languages and finds different learning architectures discover
 substantially different but effective token organizations. It bears on
-the thesis the exchange extends to tokenizers (CLAIM-1611) and on the
+the thesis the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)) and on the
 claim that a memory schema can be operationally adequate and
-developmentally inadequate (CLAIM-1639).
+developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)).

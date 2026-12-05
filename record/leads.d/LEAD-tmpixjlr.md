@@ -24,7 +24,7 @@ summary: >-
   The sixth of the investigations A9 §17 of the exchange "Universal
   Memory Schema Argument" (ChatGPT, 2026-12-05) proposes: "Measure
   resolution mismatch among observation, representation, evaluation and
-  transformation", against TERM-194, CLAIM-1801 and CLAIM-754, one of
+  transformation", against [TERM-194](../terms.d/TERM-194.md), [CLAIM-1801](../claims.d/CLAIM-1801.md) and [CLAIM-754](../claims.d/CLAIM-754.md), one of
   the two A calls "especially promising candidates for a new synthesis".
   The wording is A's (ChatGPT, at A9 of the exchange "Universal Memory
   Schema Argument"); adopting it is the owner's call.
@@ -36,8 +36,8 @@ summary: >-
 ## What A proposed
 
 A9 §17 lists "Measure resolution mismatch among observation,
-representation, evaluation and transformation" as advancing TERM-194,
-CLAIM-1801 and CLAIM-754. "The sixth and seventh investigations strike
+representation, evaluation and transformation" as advancing [TERM-194](../terms.d/TERM-194.md),
+[CLAIM-1801](../claims.d/CLAIM-1801.md) and [CLAIM-754](../claims.d/CLAIM-754.md). "The sixth and seventh investigations strike
 me as especially promising candidates for a new synthesis, because they
 combine established mathematical mechanisms with Nucleation's
 distinctive developmental account."
@@ -50,12 +50,12 @@ none. Plausible ones in one system:
 - **Observational:** the finest input difference the system's encoder
   separates.
 - **Representational:** the number of directions resolved at a declared
-  precision, as in CLAIM-825.
+  precision, as in [CLAIM-825](../claims.d/CLAIM-825.md).
 - **Evaluative:** the smallest improvement the evaluation can certify,
-  CLAIM-1711's τ.
+  [CLAIM-1711](../claims.d/CLAIM-1711.md)'s τ.
 - **Transformational:** the smallest change training can reliably bring
   about.
 
 The first step is the operationalization. The second is to see whether
 a mismatch so measured predicts where an intervention pays, which tests
-the bottleneck claim (CLAIM-tmp0znl1).
+the bottleneck claim ([CLAIM-tmp0znl1](../claims.d/CLAIM-tmp0znl1.md)).

@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmp8grml: Bayesian Blocks finds the optimal partition of a series into blocks of data-determined width
 
-Scargle, Norris, Jackson and Chiang (2013), The Astrophysical Journal 764(2), 167; arXiv 1207.5578 (LIT-tmp1wvvb).
+Scargle, Norris, Jackson and Chiang (2013), The Astrophysical Journal 764(2), 167; arXiv 1207.5578 ([LIT-tmp1wvvb](../literature.d/LIT-tmp1wvvb.md)).
 
 ## The account, as expected
 
@@ -56,13 +56,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpp6cv9: a histogram-like representation whose
+It corroborates [CLAIM-tmpp6cv9](../claims.d/CLAIM-tmpp6cv9.md): a histogram-like representation whose
 bin edges are set by the data and a declared fitness, and not fixed in
-advance, is the irregular counterpart of CLAIM-tmp3zm3u, where even a
+advance, is the irregular counterpart of [CLAIM-tmp3zm3u](../claims.d/CLAIM-tmp3zm3u.md), where even a
 regular bin width moves with the sample size. Here the width varies across
 the domain as well, so the granularity follows where the data change. It is
-a worked instance of density-adaptive allocation for LEAD-tmp0w1ma, and the
-exchange (A8) carries it to the memory-schema thesis, CLAIM-1611, by
+a worked instance of density-adaptive allocation for [LEAD-tmp0w1ma](../leads.d/LEAD-tmp0w1ma.md), and the
+exchange (A8) carries it to the memory-schema thesis, [CLAIM-1611](../claims.d/CLAIM-1611.md), by
 analogy only. No new claim of this filing rests on it.
 
 ## What it does not show

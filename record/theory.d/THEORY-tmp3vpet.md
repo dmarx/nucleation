@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmp3vpet: Adding domain-specific subword sequences to a pretrained tokenizer recovers most of the gain of domain-adaptive pretraining at a fraction of its cost
 
-Sachidananda, Kessler and Lai (2021), SustaiNLP 2021, 155-165; arXiv 2109.07460 (LIT-tmp59aj0).
+Sachidananda, Kessler and Lai (2021), SustaiNLP 2021, 155-165; arXiv 2109.07460 ([LIT-tmp59aj0](../literature.d/LIT-tmp59aj0.md)).
 
 ## The account, as expected
 
@@ -54,11 +54,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the account behind CASE-tmp1meve, which the filing reports from
-this work. CLAIM-tmp6qdxw and CLAIM-tmp0znl1 rest on that case in their
+It is the account behind [CASE-tmp1meve](../cases.d/CASE-tmp1meve.md), which the filing reports from
+this work. [CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md) and [CLAIM-tmp0znl1](../claims.d/CLAIM-tmp0znl1.md) rest on that case in their
 `grounds`, so they rest on what this account holds; the lead may add this
 THEORY to their `grounds`, or to the case's `reported_in`. It is the
-paradigm of the substitution CLAIM-tmp6qdxw states: a change of primitives
+paradigm of the substitution [CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md) states: a change of primitives
 standing in for most of a round of parametric adaptation.
 
 ## What it does not show

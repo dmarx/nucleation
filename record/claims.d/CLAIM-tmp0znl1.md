@@ -85,7 +85,7 @@ components."
 The empirical part is the reading of the tokenizer studies, which the
 record holds as cases from the earlier turns of this exchange. No study
 yet manipulates the components separately. The lead filed with this
-claim (LEAD-tmpb9tjb) asks for that design. The claim rests on the
-multidimensional reading of resolution (CLAIM-tmpiteyb). The six-row
+claim ([LEAD-tmpb9tjb](../leads.d/LEAD-tmpb9tjb.md)) asks for that design. The claim rests on the
+multidimensional reading of resolution ([CLAIM-tmpiteyb](CLAIM-tmpiteyb.md)). The six-row
 table is a taxonomy and is not tested as such. The two rows on
 development and governance go beyond what any study here touches.

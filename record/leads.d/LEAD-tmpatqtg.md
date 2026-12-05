@@ -24,7 +24,7 @@ summary: >-
   (ChatGPT, 2026-12-05), "Organizational substitution", with the controls A6
   §13 names. It would test whether changing a model's representational
   organization can stand in for parametric adaptation at a known cost, which
-  CLAIM-1595 and CLAIM-1637 hold for an apparatus and the medical tokenizer
+  [CLAIM-1595](../claims.d/CLAIM-1595.md) and [CLAIM-1637](../claims.d/CLAIM-1637.md) hold for an apparatus and the medical tokenizer
   studies A cites suggest without matched budgets. The wording is A's
   (ChatGPT, at A7 of the exchange "Universal Memory Schema Argument");
   adopting it is the owner's call.
@@ -61,8 +61,8 @@ It would say whether, and at what cost, a representational change does work
 that parametric adaptation would otherwise do, the substitution A reads into
 the medical studies (Sachidananda et al. 2021, Singh et al. 2022, MEDVOC,
 K-Tokeniser), none of which the record has read. It would not show that the
-encompassing organization learned (CLAIM-1595's sense). A designer changes
-the vocabulary here, which CLAIM-1738 would call installation.
+encompassing organization learned ([CLAIM-1595](../claims.d/CLAIM-1595.md)'s sense). A designer changes
+the vocabulary here, which [CLAIM-1738](../claims.d/CLAIM-1738.md) would call installation.
 
 Marked untried: the record has read nothing that runs this design. The
 studies A cites compare fewer arms and do not match budgets.

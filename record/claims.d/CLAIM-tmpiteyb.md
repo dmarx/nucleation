@@ -65,17 +65,17 @@ the proposed inquiry."
 
 ## Where it stands
 
-- CLAIM-754 holds three learner frontiers (operational, developmental,
+- [CLAIM-754](CLAIM-754.md) holds three learner frontiers (operational, developmental,
   inquiry) that move separately. This claim splits along a different
   axis, by the process whose resolution it is, and the two complement
   each other.
 - A's table assigns record entries to each kind. Observational:
-  CLAIM-574, CLAIM-825. Representational: CLAIM-455, CLAIM-861,
-  TERM-182. Evaluative: TERM-194, CLAIM-1711, CLAIM-1801.
-  Transformational: CLAIM-557, CLAIM-570, CLAIM-592. Developmental:
-  CLAIM-754, TERM-232, TERM-242. Temporal: QUESTION-115, THEORY-758.
-  Two placements are loose and are not adopted here. CLAIM-592 concerns
-  the order of an observer's probe costs, which is observational. THEORY-758's
+  [CLAIM-574](CLAIM-574.md), [CLAIM-825](CLAIM-825.md). Representational: [CLAIM-455](CLAIM-455.md), [CLAIM-861](CLAIM-861.md),
+  [TERM-182](../terms.d/TERM-182.md). Evaluative: [TERM-194](../terms.d/TERM-194.md), [CLAIM-1711](CLAIM-1711.md), [CLAIM-1801](CLAIM-1801.md).
+  Transformational: [CLAIM-557](CLAIM-557.md), [CLAIM-570](CLAIM-570.md), [CLAIM-592](CLAIM-592.md). Developmental:
+  [CLAIM-754](CLAIM-754.md), [TERM-232](../terms.d/TERM-232.md), [TERM-242](../terms.d/TERM-242.md). Temporal: [QUESTION-115](../questions.d/QUESTION-115.md), [THEORY-758](../theory.d/THEORY-758.md).
+  Two placements are loose and are not adopted here. [CLAIM-592](CLAIM-592.md) concerns
+  the order of an observer's probe costs, which is observational. [THEORY-758](../theory.d/THEORY-758.md)'s
   levels are spectral bands of a diffusion operator, temporal only
   through diffusion time.
 - **Gap.** The formal sketch names its coordinates and gives them no

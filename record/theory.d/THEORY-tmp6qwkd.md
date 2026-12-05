@@ -53,13 +53,13 @@ the work, which is unread.
 
 ## Bearing on the record
 
-CASE-tmp567bi reports the work as the exchange gave it; this THEORY is
+[CASE-tmp567bi](../cases.d/CASE-tmp567bi.md) reports the work as the exchange gave it; this THEORY is
 the account the case would be reported in, and the lead may add it to
-the case's reported_in. CLAIM-tmp6qdxw and CLAIM-tmp0znl1 ground that
+the case's reported_in. [CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md) and [CLAIM-tmp0znl1](../claims.d/CLAIM-tmp0znl1.md) ground that
 case, and so rest on this account through it. It corroborates
-CLAIM-tmpy56v4: the general vocabulary the summarizers start with has
+[CLAIM-tmpy56v4](../claims.d/CLAIM-tmpy56v4.md): the general vocabulary the summarizers start with has
 the capacity but fragments the terms medical summaries need, and
-reallocating it to them is what helps. It bears on CLAIM-455: the
+reallocating it to them is what helps. It bears on [CLAIM-455](../claims.d/CLAIM-455.md): the
 vocabulary is fitted to one downstream task's summaries, not to medical
 text at large.
 
@@ -70,4 +70,4 @@ as provisional as it is. The assistant knows the work from its abstract
 rather than its details, so the size of the gains and the selection
 procedure are the reading's to settle. The models are encoder-decoder
 summarizers of moderate size; the account does not show the effect on
-large language models, which CASE-tmp0s9nc reports from a later study.
+large language models, which [CASE-tmp0s9nc](../cases.d/CASE-tmp0s9nc.md) reports from a later study.

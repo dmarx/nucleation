@@ -43,7 +43,7 @@ investment despite its low frequency."
 
 ## The work
 
-In the variational model (CLAIM-tmpz2mwg) the three criteria are three
+In the variational model ([CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md)) the three criteria are three
 choices of the weight a(x). The lead would build one domain, a density
 f, an estimator and a downstream decision loss, in which:
 

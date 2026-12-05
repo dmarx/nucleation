@@ -53,14 +53,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpoyiik rests on what this account holds, that adaptation is not
+[CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md) rests on what this account holds, that adaptation is not
 free and has limits of its own: an adaptive procedure can estimate as
 well as an oracle that knows the smoothness, but cannot in general also
 certify its own accuracy at that rate. The claim names the work in
 `grounds`; this reading is the account it would rest on, and the lead may
-add it there. ARG-tmpxvsir draws the same limit for the apparatus of
-CLAIM-tmpvx5yr. The gap between adapting and certifying the adaptation is
-also close to the evaluative resolution of CLAIM-tmpdyxm7, which the
+add it there. [ARG-tmpxvsir](../arguments.d/ARG-tmpxvsir.md) draws the same limit for the apparatus of
+[CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md). The gap between adapting and certifying the adaptation is
+also close to the evaluative resolution of [CLAIM-tmpdyxm7](../claims.d/CLAIM-tmpdyxm7.md), which the
 assistant notes without relating it.
 
 ## What it does not show

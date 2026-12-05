@@ -77,7 +77,7 @@ score well merely by restricting itself to an easy self-generated workload."
 A calls it "potentially the most distinctive contribution of Nucleation's
 inquiry". This lead already holds that design (filed 2026-12-04, at A's
 commit), with the abstraction as the primitive and decoys where A has
-independently specified states. A cites CLAIM-1575 and CLAIM-1580 and not
+independently specified states. A cites [CLAIM-1575](../claims.d/CLAIM-1575.md) and [CLAIM-1580](../claims.d/CLAIM-1580.md) and not
 this lead. The exchange adds a tokenizer arm: vocabulary entries as the
 candidate acquisitions, chosen by frequency against prospective value. A
 claim filed in this batch, that observed frequency under an organization is

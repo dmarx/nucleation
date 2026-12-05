@@ -59,17 +59,17 @@ the work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-761, that a stabilized constraint can be stored
+It corroborates [CLAIM-761](../claims.d/CLAIM-761.md), that a stabilized constraint can be stored
 work: an abstraction added to the library replaces search that later
 tasks would otherwise repeat, so tasks out of reach under the earlier
-library come within the search budget. It corroborates CLAIM-tmp6qdxw
+library come within the search budget. It corroborates [CLAIM-tmp6qdxw](../claims.d/CLAIM-tmp6qdxw.md)
 for program learning: reorganizing the primitives the search works in
 does part of the work more search or more training would otherwise do.
 It is the architectural precedent the exchange (A3) gives for an
-apparatus that develops its own organization (CLAIM-tmpvx5yr,
-CLAIM-tmpglh7a) and for a library adequate now and inadequate for later
-demands (CLAIM-1639). Its retraining of the search network on each new
-library bears on CLAIM-tmpky5oa: a new primitive pays only once the
+apparatus that develops its own organization ([CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md),
+[CLAIM-tmpglh7a](../claims.d/CLAIM-tmpglh7a.md)) and for a library adequate now and inadequate for later
+demands ([CLAIM-1639](../claims.d/CLAIM-1639.md)). Its retraining of the search network on each new
+library bears on [CLAIM-tmpky5oa](../claims.d/CLAIM-tmpky5oa.md): a new primitive pays only once the
 consumer has learned to use it.
 
 ## What it does not show

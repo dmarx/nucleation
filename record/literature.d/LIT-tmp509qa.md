@@ -27,7 +27,7 @@ summary: >-
   realization of the architecture the exchange proposes: grids refined or
   removed according to estimates of numerical error, to reach a required
   accuracy at least computational work. Unverified until read. It bears on
-  CLAIM-1611, which the exchange extends to the allocation of resolution.
+  [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to the allocation of resolution.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; an entry this registration bears on -->
@@ -45,5 +45,5 @@ Berger and Oliger (1984), Journal of Computational Physics 53(3), 484-512, doi 1
 Deferred. Unread, it grounds nothing. In A8, as a concrete realization of
 the architecture the exchange proposes: grids refined or removed according
 to estimates of numerical error, to reach a required accuracy at least
-computational work. It bears on CLAIM-1611, which the exchange extends to
+computational work. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
 the allocation of resolution.

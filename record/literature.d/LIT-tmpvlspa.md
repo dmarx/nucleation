@@ -30,7 +30,7 @@ summary: >-
   quantization: allocating a finite budget of quantization levels to
   minimize reconstruction distortion, with optimal boundaries that depend
   on the input distribution and the distortion criterion. Unverified until
-  read. It bears on CLAIM-1611, which the exchange extends to
+  read. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
   quantization.
 ---
 
@@ -50,4 +50,4 @@ Deferred. Unread, it grounds nothing. In A8, as classical Lloyd-Max
 quantization: allocating a finite budget of quantization levels to
 minimize reconstruction distortion, with optimal boundaries that depend on
 the input distribution and the distortion criterion. It bears on
-CLAIM-1611, which the exchange extends to quantization.
+[CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to quantization.

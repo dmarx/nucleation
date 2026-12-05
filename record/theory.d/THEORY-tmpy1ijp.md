@@ -60,11 +60,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpmgmr0 from inside one procedure: to choose the
+It corroborates [CLAIM-tmpmgmr0](../claims.d/CLAIM-tmpmgmr0.md) from inside one procedure: to choose the
 bandwidth for the density, the method estimates a functional of its
 second derivative, and the bandwidth right for that auxiliary estimand is
 of a different order from the one right for the density, on the same data
-with the same kernel. It corroborates CLAIM-tmpp6cv9 as one of the
+with the same kernel. It corroborates [CLAIM-tmpp6cv9](../claims.d/CLAIM-tmpp6cv9.md) as one of the
 data-based resolution choices that claim names.
 
 ## What it does not show

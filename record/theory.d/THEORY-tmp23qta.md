@@ -51,14 +51,14 @@ the work, which is unread.
 
 ## Bearing on the record
 
-CASE-tmpxg821 reports the work as the exchange gave it, and
-CLAIM-tmp0znl1 grounds that case: its explanation of why tokenizer
+[CASE-tmpxg821](../cases.d/CASE-tmpxg821.md) reports the work as the exchange gave it, and
+[CLAIM-tmp0znl1](../claims.d/CLAIM-tmp0znl1.md) grounds that case: its explanation of why tokenizer
 adaptation helps in some studies and not others needs this null result,
 so the claim rests on the account through the case, and the lead may add
-this THEORY to the case's reported_in. It bears on QUESTION-tmpn6qor: a
+this THEORY to the case's reported_in. It bears on [QUESTION-tmpn6qor](../questions.d/QUESTION-tmpn6qor.md): a
 model that composes what a better segmentation would supply is doing in
 its layers the work the tokenizer left undone, which is what that
-question asks to measure. It qualifies CLAIM-tmp3jbi6: a segmentation's
+question asks to measure. It qualifies [CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md): a segmentation's
 linguistic adequacy is not its operational adequacy for the model.
 
 ## What it does not show
@@ -70,4 +70,4 @@ work shows that the models compose entity representations or only infers
 it. The models are BERT-sized encoders and the tasks recognition and
 linking; the null result does not extend to generation, to dense
 out-of-vocabulary settings, or to vocabularies chosen for a downstream
-objective, as in CASE-tmp567bi.
+objective, as in [CASE-tmp567bi](../cases.d/CASE-tmp567bi.md).

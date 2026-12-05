@@ -53,13 +53,13 @@ the work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpoyiik rests on it: its second half, that no procedure for
+[CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md) rests on it: its second half, that no procedure for
 developing organizations is universally optimal, is this theorem's form
-for search, and the claim already grounds the work (LIT-tmpzv9pz); this
+for search, and the claim already grounds the work ([LIT-tmpzv9pz](../literature.d/LIT-tmpzv9pz.md)); this
 THEORY belongs in its grounds. Through that claim it is what
-ARG-tmpxvsir uses to narrow CLAIM-tmpvx5yr to a generality of capacity
+[ARG-tmpxvsir](../arguments.d/ARG-tmpxvsir.md) uses to narrow [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md) to a generality of capacity
 rather than of optimal procedure. It is the limit the exchange (A8) sets
-on CLAIM-1611 as extended to adaptive optimization.
+on [CLAIM-1611](../claims.d/CLAIM-1611.md) as extended to adaptive optimization.
 
 ## What it does not show
 

@@ -41,13 +41,13 @@ integrate into the repository, I would prioritize these". The table's
 titles are lost in the transcript; its closing links give them in order:
 Xu et al. (2020), Rajaraman et al. (2024), Hiraoka et al. (2021), Schmidt
 et al. (2024), Dynamic Chunking / H-Net, Ellis et al., DreamCoder. Xu et
-al. is held and read (LIT-1309; THEORY-846). Read the other five:
+al. is held and read ([LIT-1309](../literature.d/LIT-1309.md); [THEORY-846](../theory.d/THEORY-846.md)). Read the other five:
 
 | paper (A's label) | A's stated contribution | what the reading must settle |
 |---|---|---|
-| Rajaraman, Jiao & Ramchandran 2024, transformers under Markov data | "Tokenization reorganizes predictive computation" | whether it gives a tokenizer instance of CLAIM-455: information-equivalent inputs that a bounded learner uses differently |
+| Rajaraman, Jiao & Ramchandran 2024, transformers under Markov data | "Tokenization reorganizes predictive computation" | whether it gives a tokenizer instance of [CLAIM-455](../claims.d/CLAIM-455.md): information-equivalent inputs that a bounded learner uses differently |
 | Hiraoka et al. 2021, joint optimization with the downstream model | "Task-relative and model-relative tokenization" | whether the best tokenization differs by task with the model fixed, or by model with the task fixed |
-| Schmidt et al. 2024, more than compression | "Compression is insufficient as an optimization criterion" | CLAIM-tmpprsug's evidence: whether model and training budget are held fixed |
+| Schmidt et al. 2024, more than compression | "Compression is insufficient as an optimization criterion" | [CLAIM-tmpprsug](../claims.d/CLAIM-tmpprsug.md)'s evidence: whether model and training budget are held fixed |
 | H-Net (dynamic chunking, 2025) | "Learned representational hierarchies" | which of the three mechanisms below it is |
 | Ellis et al., DreamCoder | "Co-development of representational language and capability" | which mechanism, and whether its library is revised (entries dropped or split) or only grown |
 
@@ -65,15 +65,15 @@ acquired capabilities are distinct mechanisms."
 3. **Restructuring after capability gains:** the primitives change
    because, and after, the model acquired a capability that makes other
    primitives better. Only this is the tokenizer counterpart of
-   CLAIM-1611's fourth part and of ARG-278's step 2, that requirements
+   [CLAIM-1611](../claims.d/CLAIM-1611.md)'s fourth part and of [ARG-278](../arguments.d/ARG-278.md)'s step 2, that requirements
    develop through use.
 
 For each paper, the reading says which mechanism it shows, and for
 mechanism 3 whether the change was caused by the capability or only
-followed it. A finding of mechanism 3 would bear on ARG-278's step 2 and
-on CLAIM-1639 in a second substrate; finding only 1 and 2 would leave
-the developmental part of the owner's reading (CLAIM-tmp3jbi6), which
-A's reading (CLAIM-tmpgbsxq) does not carry, without outside support.
+followed it. A finding of mechanism 3 would bear on [ARG-278](../arguments.d/ARG-278.md)'s step 2 and
+on [CLAIM-1639](../claims.d/CLAIM-1639.md) in a second substrate; finding only 1 and 2 would leave
+the developmental part of the owner's reading ([CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md)), which
+A's reading ([CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md)) does not carry, without outside support.
 
 ## Done when
 

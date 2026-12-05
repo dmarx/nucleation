@@ -30,7 +30,7 @@ summary: >-
   no-free-lunch theorems constrain claims of universal optimization under
   their averaging assumptions without ruling out effective adaptive
   optimization on structured problem families. Unverified until read. It
-  bears, as a limit, on CLAIM-1611 as the exchange extends it to adaptive
+  bears, as a limit, on [CLAIM-1611](../claims.d/CLAIM-1611.md) as the exchange extends it to adaptive
   optimization.
 ---
 
@@ -49,5 +49,5 @@ Wolpert and Macready (1997), IEEE Transactions on Evolutionary Computation 1(1),
 Deferred. Unread, it grounds nothing. In A8: the no-free-lunch theorems
 constrain claims of universal optimization under their averaging
 assumptions without ruling out effective adaptive optimization on
-structured problem families. It bears, as a limit, on CLAIM-1611 as the
+structured problem families. It bears, as a limit, on [CLAIM-1611](../claims.d/CLAIM-1611.md) as the
 exchange extends it to adaptive optimization.

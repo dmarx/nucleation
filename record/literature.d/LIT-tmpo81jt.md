@@ -28,7 +28,7 @@ summary: >-
   10.1214/aos/1176345986. In A8: varying the kernel bandwidth with the
   local density, roughly as its inverse square root, so that the estimator
   allocates smoothing unevenly across its domain. Unverified until read.
-  It bears on CLAIM-1611, which the exchange extends to kernel density
+  It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to kernel density
   bandwidth.
 ---
 
@@ -47,4 +47,4 @@ Abramson (1982), Annals of Statistics 10(4), 1217-1223, doi 10.1214/aos/11763459
 Deferred. Unread, it grounds nothing. In A8: varying the kernel bandwidth
 with the local density, roughly as its inverse square root, so that the
 estimator allocates smoothing unevenly across its domain. It bears on
-CLAIM-1611, which the exchange extends to kernel density bandwidth.
+[CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to kernel density bandwidth.

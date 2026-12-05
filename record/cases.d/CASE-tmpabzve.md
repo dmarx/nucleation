@@ -25,7 +25,7 @@ illustrates:
 summary: >-
   A1 §4 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), "Why another person's memory schema may be inadequate for
-  you". It makes vivid CLAIM-1605's grammar that cannot draw "acceptance
+  you". It makes vivid [CLAIM-1605](../claims.d/CLAIM-1605.md)'s grammar that cannot draw "acceptance
   from endorsement". The five attitudes are A's and A gives no argument
   that they are complete; the record's own grammar draws most of them,
   which the body maps. The wording is A's (ChatGPT, at A1 of the exchange
@@ -65,10 +65,10 @@ retrieve it. What varies: only whether the schema keeps the attitude.
 
 - **A merge that costs authority, not recall.** With retrieval perfect,
   an assistant that reads "X" under facts cannot tell its own suggestion
-  from the user's belief: CLAIM-535's criterion in a small case, the five
+  from the user's belief: [CLAIM-535](../claims.d/CLAIM-535.md)'s criterion in a small case, the five
   histories merged into one class whose acceptable responses (defer,
   ask, use conditionally, flag as unendorsed, drop) do not intersect.
-- **An instance of CLAIM-1605's mechanism.** CLAIM-1605 says a grammar
+- **An instance of [CLAIM-1605](../claims.d/CLAIM-1605.md)'s mechanism.** [CLAIM-1605](../claims.d/CLAIM-1605.md) says a grammar
   that cannot draw "acceptance from endorsement" can reason well in its
   categories and still fail to let a claim that depends on the missing
   distinction count. Here the dependent claim is the user's authority
@@ -84,6 +84,6 @@ retrieve it. What varies: only whether the schema keeps the attitude.
 Given its standing it cannot show that deployed memories make this merge,
 how often, or that the five attitudes are the right or complete set; A
 asserts them. It is not about memory schemas fitting one user rather than
-another (CLAIM-1611): any user in a collaboration needs these
+another ([CLAIM-1611](../claims.d/CLAIM-1611.md)): any user in a collaboration needs these
 distinctions, so it shows a schema inadequate for a kind of use, not that
 schemas must differ across users.

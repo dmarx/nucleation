@@ -31,7 +31,7 @@ summary: >-
   677), in a table of hardness results: hardness persists even for
   binary alphabets, and both variants are APX-hard. Unverified until
   read. It bears on the thesis the exchange extends to tokenizers
-  (CLAIM-1611), as the complementary limitation.
+  ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the complementary limitation.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -49,4 +49,4 @@ Kastreva, Whittington, Komm and Pimentel (2026), International Conference on Lea
 Deferred. Unread, it grounds nothing. Named in A3 (line 677), in a table
 of hardness results: hardness persists even for binary alphabets, and
 both variants are APX-hard. It bears on the thesis the exchange extends
-to tokenizers (CLAIM-1611), as the complementary limitation.
+to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the complementary limitation.

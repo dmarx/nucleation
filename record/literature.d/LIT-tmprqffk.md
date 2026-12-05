@@ -31,7 +31,7 @@ summary: >-
   laws and shows the appropriate vocabulary size changes with the
   compute budget, so representational organization cannot be optimized
   apart from the consuming system's resources. Unverified until read. It
-  bears on the thesis the exchange extends to tokenizers (CLAIM-1611):
+  bears on the thesis the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)):
   the right representation follows the consumer.
 ---
 
@@ -52,5 +52,5 @@ brings vocabulary size into language-model scaling laws and shows the
 appropriate vocabulary size changes with the compute budget, so
 representational organization cannot be optimized apart from the
 consuming system's resources. It bears on the thesis the exchange
-extends to tokenizers (CLAIM-1611): the right representation follows the
+extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)): the right representation follows the
 consumer.

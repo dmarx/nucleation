@@ -52,15 +52,15 @@ the work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpoyiik's first half, that an adaptive procedure
+It corroborates [CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md)'s first half, that an adaptive procedure
 can approach an oracle that knows the right organization in advance: the
 dictionary the algorithm works through is not fixed beforehand but is
 the recent input itself, so the organization is developed as the data
 arrive. It is the counterpoint the exchange (A3) raised against the
 thesis that no fixed vocabulary is optimal for every workload
-(CLAIM-1611, CLAIM-tmp3jbi6), and on the expected account it sharpens
+([CLAIM-1611](../claims.d/CLAIM-1611.md), [CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md)), and on the expected account it sharpens
 that thesis rather than refutes it: what is universal is a procedure
-that adapts, not a fixed vocabulary, which is where CLAIM-tmpvx5yr
+that adapts, not a fixed vocabulary, which is where [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md)
 locates generality. The redundancy by which the adaptive code falls
 short of a source-specific one at finite length is the model A3 points
 to for the cost of representational development.

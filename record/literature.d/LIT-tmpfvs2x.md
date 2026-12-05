@@ -26,7 +26,7 @@ summary: >-
   Su, Messica, Huang, Johnson, Fesser, Gao, Sahneh and Zitnik (2025), ICML
   2025; arXiv 2502.04397. In A4, among other possible matches: replacing
   existing medical code tokenizers improves AUPRC by 4.10-11.30% across
-  three datasets. Unverified until read. It bears on CLAIM-1611, which the
+  three datasets. Unverified until read. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the
   exchange extends to tokenizers.
 ---
 
@@ -44,5 +44,5 @@ Su, Messica, Huang, Johnson, Fesser, Gao, Sahneh and Zitnik (2025), ICML 2025; a
 
 Deferred. Unread, it grounds nothing. In A4, among other possible matches:
 replacing existing medical code tokenizers improves AUPRC by 4.10-11.30%
-across three datasets. It bears on CLAIM-1611, which the exchange extends
+across three datasets. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends
 to tokenizers.

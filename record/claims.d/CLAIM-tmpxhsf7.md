@@ -37,10 +37,10 @@ complements:
 - CLAIM-1746
 summary: >-
   A7 §11.1 of the exchange "Universal Memory Schema Argument" (ChatGPT,
-  2026-12-05), its Proposition VII, "Endogenous demand selection". CLAIM-1766
+  2026-12-05), its Proposition VII, "Endogenous demand selection". [CLAIM-1766](CLAIM-1766.md)
   holds that a configuration making some operations cheaper inclines the
-  organization to perform them; CLAIM-1594 that reuse frequency prices only
-  one ground for keeping an entry; CLAIM-1746 that a learner can raise its
+  organization to perform them; [CLAIM-1594](CLAIM-1594.md) that reuse frequency prices only
+  one ground for keeping an entry; [CLAIM-1746](CLAIM-1746.md) that a learner can raise its
   observed success by moving toward questions it already answers well. None
   says that observed frequency is confounded with the organization's own
   costs as evidence of value, which is what this claim adds. The assistant
@@ -76,7 +76,7 @@ The premise is A7 §11's selection rule, Pr(q | z) ∝ exp(β[V(q) − C(q; z)])
 with V the independently assigned value of an activity and C its cost under
 organization z: "Even if the underlying valuation V remains unchanged, a
 change in organizational costs can change the distribution of activities
-actually pursued." That is CLAIM-1766's inclination, given a functional
+actually pursued." That is [CLAIM-1766](CLAIM-1766.md)'s inclination, given a functional
 form.
 
 ## A construction (the assistant's)
@@ -113,23 +113,23 @@ primitive for B: observed-frequency x saving = 0.477; freq after {'A': 0.119, 'B
 
 B is observed 11.9% of the time, and only because it is expensive. A rule
 that prices a primitive by observed use times the work it saves, the rule
-CLAIM-308 makes the filing criterion, ranks A's primitive first (0.881
+[CLAIM-308](CLAIM-308.md) makes the filing criterion, ranks A's primitive first (0.881
 against 0.477). B's primitive realizes about twice the value per period
 (1.762 against 0.858). Acquiring A's primitive drops B's frequency from 11.9%
 to 4.7%, so the next count favours A further. That is the self-reinforcement
 A describes, in a model that is stipulated, not measured.
 
-## Admission (ADR-075)
+## Admission ([ADR-075](../decisions.d/ADR-075.md))
 
 The claim is admitted by a derivation, and the construction above is a
-witness. Its premises hold: the selection rule realizes CLAIM-1766's
-inclination, and the cost-weighted rule is CLAIM-308's. The conclusion,
+witness. Its premises hold: the selection rule realizes [CLAIM-1766](CLAIM-1766.md)'s
+inclination, and the cost-weighted rule is [CLAIM-308](CLAIM-308.md)'s. The conclusion,
 that observed-frequency pricing can rank the less valuable primitive first,
-is stated by none of CLAIM-1766, CLAIM-1594, CLAIM-1746 or CLAIM-308.
-CLAIM-308's guarantee does not contradict it: that guarantee compares
+is stated by none of [CLAIM-1766](CLAIM-1766.md), [CLAIM-1594](CLAIM-1594.md), [CLAIM-1746](CLAIM-1746.md) or [CLAIM-308](CLAIM-308.md).
+[CLAIM-308](CLAIM-308.md)'s guarantee does not contradict it: that guarantee compares
 filing costs on the sequence of uses that occurred, and does not price
 the uses a filing would have brought about (see the dated note of
-2026-12-05 on CLAIM-308).
+2026-12-05 on [CLAIM-308](CLAIM-308.md)).
 
 ## What it does not say
 

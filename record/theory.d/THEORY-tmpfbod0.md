@@ -52,11 +52,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpprsug rests on what this account holds, that how far a
+[CLAIM-tmpprsug](../claims.d/CLAIM-tmpprsug.md) rests on what this account holds, that how far a
 tokenizer compresses does not track how well the model reading its output
 performs. The claim names the work in `grounds`; this reading is the
 account it would rest on, and the lead may add it there. It also states
-in the work's own terms the point of CLAIM-tmpi1ldk that the right units
+in the work's own terms the point of [CLAIM-tmpi1ldk](../claims.d/CLAIM-tmpi1ldk.md) that the right units
 are fixed neither by frequency nor by granularity alone.
 
 ## What it does not show

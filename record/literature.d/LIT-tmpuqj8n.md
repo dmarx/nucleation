@@ -30,9 +30,9 @@ summary: >-
   learned representational hierarchy; A3 calls it, with the vocabulary
   curriculum, especially pertinent to the developmental thesis.
   Unverified until read. It bears on the claim that a memory schema can
-  be operationally adequate and developmentally inadequate (CLAIM-1639),
+  be operationally adequate and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)),
   and on the thesis that the right schema evolves with the user's
-  demands (CLAIM-1611).
+  demands ([CLAIM-1611](../claims.d/CLAIM-1611.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1639 CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -53,5 +53,5 @@ end to end, replacing the fixed tokenizer pipeline with a learned
 representational hierarchy; A3 calls it, with the vocabulary curriculum,
 especially pertinent to the developmental thesis. It bears on the claim
 that a memory schema can be operationally adequate and developmentally
-inadequate (CLAIM-1639), and on the thesis that the right schema evolves
-with the user's demands (CLAIM-1611).
+inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)), and on the thesis that the right schema evolves
+with the user's demands ([CLAIM-1611](../claims.d/CLAIM-1611.md)).

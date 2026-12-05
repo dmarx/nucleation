@@ -28,7 +28,7 @@ summary: >-
   764(2), 167, doi 10.1088/0004-637X/764/2/167; arXiv 1207.5578. In A8:
   data-dependent segmentations with unequal block widths, found by
   optimizing a declared fitness criterion. Unverified until read. It bears
-  on CLAIM-1611, which the exchange extends to histogram bin width.
+  on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to histogram bin width.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; an entry this registration bears on -->
@@ -45,5 +45,5 @@ Scargle, Norris, Jackson and Chiang (2013), The Astrophysical Journal 764(2), 16
 
 Deferred. Unread, it grounds nothing. In A8: data-dependent segmentations
 with unequal block widths, found by optimizing a declared fitness
-criterion. It bears on CLAIM-1611, which the exchange extends to histogram
+criterion. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to histogram
 bin width.

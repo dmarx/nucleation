@@ -29,8 +29,8 @@ summary: >-
   acquisition; A3 calls it, with H-Net, especially pertinent to the
   developmental thesis. Unverified until read. It bears on the claim
   that a memory schema can be operationally adequate and developmentally
-  inadequate (CLAIM-1639), and on the thesis that the right schema
-  evolves with the user's demands (CLAIM-1611).
+  inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)), and on the thesis that the right schema
+  evolves with the user's demands ([CLAIM-1611](../claims.d/CLAIM-1611.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1639 CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -50,6 +50,6 @@ of architectural prior art: it alternates vocabulary expansion with
 model optimization, a direct study of developmental vocabulary
 acquisition; A3 calls it, with H-Net, especially pertinent to the
 developmental thesis. It bears on the claim that a memory schema can be
-operationally adequate and developmentally inadequate (CLAIM-1639), and
+operationally adequate and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)), and
 on the thesis that the right schema evolves with the user's demands
-(CLAIM-1611).
+([CLAIM-1611](../claims.d/CLAIM-1611.md)).

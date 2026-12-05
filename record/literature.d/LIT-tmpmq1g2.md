@@ -32,7 +32,7 @@ summary: >-
   consolidates subwords and generates their embeddings, letting existing
   models use new representational primitives. Unverified until read. It
   bears on the claim that a memory schema can be operationally adequate
-  and developmentally inadequate (CLAIM-1639).
+  and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1639 — Proposed; the entries this registration bears on -->
@@ -52,4 +52,4 @@ of architectural prior art: it dynamically consolidates subwords and
 generates their embeddings, letting existing models use new
 representational primitives. It bears on the claim that a memory schema
 can be operationally adequate and developmentally inadequate
-(CLAIM-1639).
+([CLAIM-1639](../claims.d/CLAIM-1639.md)).

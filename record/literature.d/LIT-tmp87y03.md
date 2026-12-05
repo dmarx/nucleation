@@ -31,8 +31,8 @@ summary: >-
   prediction, allocating representational granularity by local
   computational demand. Unverified until read. It bears on the claim
   that a memory schema can be operationally adequate and developmentally
-  inadequate (CLAIM-1639), and on the thesis the exchange extends to
-  tokenizers (CLAIM-1611).
+  inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)), and on the thesis the exchange extends to
+  tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1639 CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -52,5 +52,5 @@ of architectural prior art: it forms variable-length byte patches by the
 entropy of next-byte prediction, allocating representational granularity
 by local computational demand. It bears on the claim that a memory
 schema can be operationally adequate and developmentally inadequate
-(CLAIM-1639), and on the thesis the exchange extends to tokenizers
-(CLAIM-1611).
+([CLAIM-1639](../claims.d/CLAIM-1639.md)), and on the thesis the exchange extends to tokenizers
+([CLAIM-1611](../claims.d/CLAIM-1611.md)).

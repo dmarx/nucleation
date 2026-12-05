@@ -27,8 +27,8 @@ summary: >-
   at MICCAI 2025; arXiv 2508.09952. In A4, among other possible matches:
   radiology-specific tokenizers improve summarization and reduce memory,
   and pretraining partly compensates for a poorer tokenizer. Unverified
-  until read. It bears on CLAIM-1611, which the exchange extends to
-  tokenizers, and on CLAIM-455, that legibility is ordered only per task.
+  until read. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
+  tokenizers, and on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is ordered only per task.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; an entry this registration bears on -->
@@ -46,5 +46,5 @@ Warr, Xu, Anthony, Ibrahim, McGowan and Kamnitsas (2025), ELAMI workshop at MICC
 Deferred. Unread, it grounds nothing. In A4, among other possible matches:
 radiology-specific tokenizers improve summarization and reduce memory, and
 pretraining partly compensates for a poorer tokenizer. It bears on
-CLAIM-1611, which the exchange extends to tokenizers, and on CLAIM-455,
+[CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to tokenizers, and on [CLAIM-455](../claims.d/CLAIM-455.md),
 that legibility is ordered only per task.

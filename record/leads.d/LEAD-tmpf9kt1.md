@@ -20,11 +20,11 @@ summary: >-
   A7 §16's Experiment C of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05), "Capability-relative expertise reversal", testing A7
   §7's Proposition IV and A's explanation of the conflicting biomedical
-  tokenizer results. It would give CLAIM-1417's per-observer ordering a
+  tokenizer results. It would give [CLAIM-1417](../claims.d/CLAIM-1417.md)'s per-observer ordering a
   computational witness. The wording is A's (ChatGPT, at A7 of the exchange
   "Universal Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1417 LEAD-297 — Proposed or Open; the entries this lead would advance or cites -->
+<!-- inactive-ok-file: CLAIM-1417 — Proposed or Open; the entries this lead would advance or cites -->
 
 # LEAD-tmpf9kt1: Apply one representational intervention to consumers with different prior domain experience, to test whether its value falls with the reconstructive capability already acquired
 
@@ -49,8 +49,8 @@ remove different amounts of actual computational burden from differently
 developed models." A: "That explanation is testable, but the existing studies
 do not by themselves establish it as the cause of the observed differences."
 
-CLAIM-1417 rests on the assistant's memory of the expertise reversal effect.
-LEAD-297, the reading of cognitive load theory, is still open, so this lead
+[CLAIM-1417](../claims.d/CLAIM-1417.md) rests on the assistant's memory of the expertise reversal effect.
+[LEAD-297](LEAD-297.md), the reading of cognitive load theory, is still open, so this lead
 would give the claim a computational case before its human one is read. The
 consumers' "prior domain experience" needs a measure of reconstructive
 capability: for example, accuracy at recovering a domain term's meaning from

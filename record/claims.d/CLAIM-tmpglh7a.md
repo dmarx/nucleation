@@ -36,10 +36,10 @@ summary: >-
   The central thesis of A7 of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05), line 3226, revising A5's "Proposed central thesis"
   (line 1550), which is not filed separately. Anticipating the consequences of
-  a representational acquisition is CLAIM-1580's model applied to one kind of
-  acquisition, priced as CLAIM-1575 prices any capability. What the thesis
+  a representational acquisition is [CLAIM-1580](CLAIM-1580.md)'s model applied to one kind of
+  acquisition, priced as [CLAIM-1575](CLAIM-1575.md) prices any capability. What the thesis
   adds is acquiring and governing as parts of intelligence. That arguably
-  amends the owner's Active CLAIM-1580, which makes intelligence the model
+  amends the owner's Active [CLAIM-1580](CLAIM-1580.md), which makes intelligence the model
   alone, and it is flagged for the owner. The wording is A's (ChatGPT, at A7
   of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
@@ -53,7 +53,7 @@ summary: >-
 A7's central thesis (line 3226 of the exchange): "**Intelligence consists
 partly in the capacity to acquire, anticipate the consequences of, and govern
 the development of the representational organizations through which
-intelligent activity becomes realizable.**" A7 §14 reaches it from CLAIM-1580:
+intelligent activity becomes realizable.**" A7 §14 reaches it from [CLAIM-1580](CLAIM-1580.md):
 "If representational acquisitions alter the operational, developmental and
 inquiry frontiers, then an intelligent system should be able to anticipate
 the consequences of acquiring particular representations." Such a system "can
@@ -71,31 +71,31 @@ is not filed separately.
 
 ## Where the record stands
 
-- CLAIM-1580 (Active, the owner's thesis) makes intelligence "the property of
+- [CLAIM-1580](CLAIM-1580.md) (Active, the owner's thesis) makes intelligence "the property of
   possessing a model which (to low error) maps the current distribution to the
   distribution that will be brought about". The "anticipate" clause is that
-  model, for acquisitions of representational organization. CLAIM-1575 (Active)
+  model, for acquisitions of representational organization. [CLAIM-1575](CLAIM-1575.md) (Active)
   prices any capability under the distribution it brings about.
-- CLAIM-1741 (Proposed) says intelligence "concerns how adequately the
+- [CLAIM-1741](CLAIM-1741.md) (Proposed) says intelligence "concerns how adequately the
   organization anticipates how acquiring and exercising capabilities would
   transform its inquiry". It is the same anticipation, without the clauses on
   acquiring and governing.
-- CLAIM-1738 (Proposed) and its four levels say what it is for a project to
-  change its own configuration. CLAIM-1453 (Proposed) asks a platform to let
+- [CLAIM-1738](CLAIM-1738.md) (Proposed) and its four levels say what it is for a project to
+  change its own configuration. [CLAIM-1453](CLAIM-1453.md) (Proposed) asks a platform to let
   those who depend on it govern how its capacities develop.
 
-## Admission (ADR-075)
+## Admission ([ADR-075](../decisions.d/ADR-075.md))
 
 The claim is admitted by a separating case. Take an inquirer whose model of
-how its question distribution will move is as accurate as CLAIM-1580 asks,
+how its question distribution will move is as accurate as [CLAIM-1580](CLAIM-1580.md) asks,
 but whose representational organization is fixed and outside its control.
-Every premise holds of it. CLAIM-1580 counts it fully intelligent, and this
+Every premise holds of it. [CLAIM-1580](CLAIM-1580.md) counts it fully intelligent, and this
 claim says part of intelligence is missing. So the thesis is not entailed by
-its components. It goes beyond CLAIM-1580 and arguably amends it. That is the
-owner's call, since CLAIM-1580 is the owner's own and Active.
+its components. It goes beyond [CLAIM-1580](CLAIM-1580.md) and arguably amends it. That is the
+owner's call, since [CLAIM-1580](CLAIM-1580.md) is the owner's own and Active.
 
 The narrower reading, that anticipating a representational acquisition is
-CLAIM-1580's model applied to it, is already held and is not what this claim
+[CLAIM-1580](CLAIM-1580.md)'s model applied to it, is already held and is not what this claim
 files.
 
 ## What it does not say
@@ -104,7 +104,7 @@ files.
   acquiring and governing are constituents, not what weight they carry.
 - Who governs. "Govern" here is the system's capacity to direct and revise its
   own representational development. Whose authority that development answers
-  to is CLAIM-1453's and A7 §12.2's question, and A7 itself says it needs
+  to is [CLAIM-1453](CLAIM-1453.md)'s and A7 §12.2's question, and A7 itself says it needs
   "normative premises, not consequences of information theory".
 - That tokenization shows it. A7 says tokenization "demonstrates" the
   organizational phenomenon "in a comparatively elementary computational

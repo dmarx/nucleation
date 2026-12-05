@@ -92,22 +92,22 @@ with the observer fixed.
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A2 §2 and A3 §2
 
 **A tokenizer instance, stated and not shown.** A2 §2, extending the
-owner's CLAIM-1611 to tokenizers at the owner's U2, states that for a
+owner's [CLAIM-1611](CLAIM-1611.md) to tokenizers at the owner's U2, states that for a
 deterministic, lossless tokenizer T, H(Y | T(X)) = H(Y | X), "But this
 does not imply that two tokenizations produce equivalent performance for a
 **resource-bounded learner**", and proposes "**Proposition T.2 —
 Observer-relative tokenization.** Information-equivalent tokenizations can
 differ in their effective legibility to a computationally bounded
-observer." A3 §2 restates it with Xu et al.'s V-information (LIT-1309,
-THEORY-846): for lossless T₁, T₂ one can have I(T₁(X); Y) = I(T₂(X); Y)
+observer." A3 §2 restates it with Xu et al.'s V-information ([LIT-1309](../literature.d/LIT-1309.md),
+[THEORY-846](../theory.d/THEORY-846.md)): for lossless T₁, T₂ one can have I(T₁(X); Y) = I(T₂(X); Y)
 "while simultaneously" the usable information differs. ("Effective
 legibility" is A's phrase, from ChatGPT's manuscript sketch, not a term of
-the record, whose term is legibility, TERM-064.)
+the record, whose term is legibility, [TERM-064](../terms.d/TERM-064.md).)
 
 What this entry supports: Proposition T.2 is this claim with a tokenizer
 put for the transformation. A lossless tokenization is a bijective
 recoding, and this claim's construction (the raw pair against its
-exclusive-or) is not lossless, so the instance needs THEORY-846's
+exclusive-or) is not lossless, so the instance needs [THEORY-846](../theory.d/THEORY-846.md)'s
 observation that computing on data can change V-information, which holds
 for bijections too: the recoding (X₁, X₂) ↦ (X₁, X₁ ⊕ X₂) is lossless, and a
 one-coordinate family reads the exclusive-or from the second form and

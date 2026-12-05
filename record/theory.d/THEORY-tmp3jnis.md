@@ -55,13 +55,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the input-dependent segmentation that LEAD-tmpx11vu asks the
+It is the input-dependent segmentation that [LEAD-tmpx11vu](../leads.d/LEAD-tmpx11vu.md) asks the
 priority papers to tell apart from vocabulary revision in training and
-restructuring after capability gains. It illustrates CLAIM-tmpky5oa's
+restructuring after capability gains. It illustrates [CLAIM-tmpky5oa](../claims.d/CLAIM-tmpky5oa.md)'s
 separation of allocating a primitive from integrating it: a merged token
 is usable by the model only because a hypernetwork supplies its
 embedding, the work of giving it operational significance. It is
-material for CLAIM-tmpgbsxq, a tokenization that need not be fixed apart
+material for [CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md), a tokenization that need not be fixed apart
 from the input it serves. The assistant relates none of these by field:
 the bearing is by illustration, not plainly evidence.
 

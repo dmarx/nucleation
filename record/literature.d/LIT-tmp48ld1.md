@@ -27,7 +27,7 @@ summary: >-
   rather than choose one bandwidth, SiZer asks which features of a curve
   are statistically significant across both location and smoothing scale,
   which A8 takes to challenge bandwidth selection as the search for one
-  right resolution. Unverified until read. It bears on CLAIM-1611, which
+  right resolution. Unverified until read. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which
   the exchange extends to kernel density bandwidth.
 ---
 
@@ -47,5 +47,5 @@ Deferred. Unread, it grounds nothing. In A8: rather than choose one
 bandwidth, SiZer asks which features of a curve are statistically
 significant across both location and smoothing scale, which A8 takes to
 challenge bandwidth selection as the search for one right resolution. It
-bears on CLAIM-1611, which the exchange extends to kernel density
+bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to kernel density
 bandwidth.

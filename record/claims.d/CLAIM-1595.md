@@ -124,6 +124,6 @@ studies motivate is narrower: "the allocation of learning work across
 components matters". A7 §6.1 states it as "Organizational substitution" and
 adds that changing the vocabulary is a designer's intervention, not the
 system's own learning. A7 §16's Experiment A, filed in this batch as a lead
-that advances this claim and CLAIM-1637, is the matched comparison. None of
+that advances this claim and [CLAIM-1637](CLAIM-1637.md), is the matched comparison. None of
 the medical studies is read on the record. The note is A's reading, relayed
 by the assistant (Claude, in this session). No change proposed.

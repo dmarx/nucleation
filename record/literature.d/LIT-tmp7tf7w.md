@@ -29,7 +29,7 @@ summary: >-
   for alternative vocabularies, partially decoupling a model's acquired
   capabilities from a fixed tokenizer. Unverified until read. It bears
   on the claim that a memory schema can be operationally adequate and
-  developmentally inadequate (CLAIM-1639).
+  developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1639 — Proposed; the entries this registration bears on -->
@@ -48,4 +48,4 @@ Deferred. Unread, it grounds nothing. Named in A3 (line 734), in a table
 of architectural prior art: it predicts embeddings for alternative
 vocabularies, partially decoupling a model's acquired capabilities from
 a fixed tokenizer. It bears on the claim that a memory schema can be
-operationally adequate and developmentally inadequate (CLAIM-1639).
+operationally adequate and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)).

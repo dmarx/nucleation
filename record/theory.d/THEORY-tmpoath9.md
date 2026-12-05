@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmpoath9: A hypernetwork can give a pretrained language model working embeddings for a tokenizer it was not trained with
 
-Minixhofer, Ponti and Vulić (2024), arXiv 2405.07883 (LIT-tmp7tf7w).
+Minixhofer, Ponti and Vulić (2024), arXiv 2405.07883 ([LIT-tmp7tf7w](../literature.d/LIT-tmp7tf7w.md)).
 
 ## The account, as expected
 
@@ -55,13 +55,13 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpky5oa: giving a model new tokens is not
+It corroborates [CLAIM-tmpky5oa](../claims.d/CLAIM-tmpky5oa.md): giving a model new tokens is not
 enough; their operational significance for the model must be supplied,
 here by a learned predictor of embeddings, and the residual gap closed by
 training is the part of that work the predictor does not do. It bears on
-CLAIM-1639: it lowers the cost of amending a model's tokenizer, so a fixed
+[CLAIM-1639](../claims.d/CLAIM-1639.md): it lowers the cost of amending a model's tokenizer, so a fixed
 tokenizer's developmental inadequacy becomes a cost that tooling can
-reduce, the kind of apparatus CLAIM-tmpvx5yr places generality in. No new
+reduce, the kind of apparatus [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md) places generality in. No new
 claim of this filing rests on it.
 
 ## What it does not show
@@ -72,5 +72,5 @@ confirm the work states this account.
 
 It replaces only the embeddings; the layers above remain as trained on
 the original tokenization, and whether they still compensate for it is
-QUESTION-tmpn6qor's question, not this account's. How near the original
+[QUESTION-tmpn6qor](../questions.d/QUESTION-tmpn6qor.md)'s question, not this account's. How near the original
 it comes varies with the target tokenizer and language.

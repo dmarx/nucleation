@@ -43,7 +43,7 @@ summary: >-
   drawn from the medical tokenizer studies A4 found when the owner, at U4,
   recalled a medical-domain paper showing "significant benefits for task
   adaptation when the tokenizer was adapted to the problem domain".
-  CLAIM-761 holds that stored work changes what is feasible within a
+  [CLAIM-761](CLAIM-761.md) holds that stored work changes what is feasible within a
   budget; this claim adds the empirical form for a learner's primitives,
   with parameters as the other route. The figures under it are A's report
   of unread works. The wording is A's (ChatGPT, at A5 of the exchange
@@ -70,23 +70,23 @@ the work of learning should be embodied within its organization".
 
 ## The evidence, as A reports it
 
-- For computation: CASE-tmp1meve, over 85% of domain-adaptive
+- For computation: [CASE-tmp1meve](../cases.d/CASE-tmp1meve.md), over 85% of domain-adaptive
   pretraining's benefit recovered by adding domain tokens, on wall-clock
   time across unlike hardware.
-- For data: CASE-tmplu66e (a discrepancy in A's account between replacing
-  and extending the vocabulary) and CASE-tmpbhs6f (relocated, not removed,
+- For data: [CASE-tmplu66e](../cases.d/CASE-tmplu66e.md) (a discrepancy in A's account between replacing
+  and extending the vocabulary) and [CASE-tmpbhs6f](../cases.d/CASE-tmpbhs6f.md) (relocated, not removed,
   learning, on A's own caveat).
-- For task-time adaptation: CASE-tmp567bi.
-- The limit: CASE-tmpxg821, where better segmentation of biomedical terms
+- For task-time adaptation: [CASE-tmp567bi](../cases.d/CASE-tmp567bi.md).
+- The limit: [CASE-tmpxg821](../cases.d/CASE-tmpxg821.md), where better segmentation of biomedical terms
   bought nothing.
 
 ## Where the record stands
 
-CLAIM-761 (Active) says a stabilized constraint can be stored work that
+[CLAIM-761](CLAIM-761.md) (Active) says a stabilized constraint can be stored work that
 makes activities feasible within a fixed budget; this claim needs it, and
 is its learner-side, empirical instance with parameters as the competing
-route. CLAIM-1637 (the apparatus moves the joint frontier with the model
-fixed) and CLAIM-1720 (development without changing weights) are its
+route. [CLAIM-1637](CLAIM-1637.md) (the apparatus moves the joint frontier with the model
+fixed) and [CLAIM-1720](CLAIM-1720.md) (development without changing weights) are its
 neighbours for an apparatus outside the model. Tokenizer adaptation is not
 that: it adds embeddings, so the model changes too.
 
@@ -95,8 +95,8 @@ that: it adds embeddings, so the model changes too.
 Filled in the assistant's voice. None of the reported studies measures the
 resources on one scale: one compares wall-clock time on CPUs and TPUs,
 others compare accuracy at fixed data. "Partially complementary" is
-asserted, and no study A cites shows complementarity. And CLAIM-602
+asserted, and no study A cites shows complementarity. And [CLAIM-602](CLAIM-602.md)
 (Active) gives a reason to expect a cost the claim does not count: supply
 that does work first can erode the capacity that doing it would build. That
-is asked in QUESTION-tmpl5gu2. The wording of this section is the
+is asked in [QUESTION-tmpl5gu2](../questions.d/QUESTION-tmpl5gu2.md). The wording of this section is the
 assistant's (Claude, in this session); adopting it is the owner's call.

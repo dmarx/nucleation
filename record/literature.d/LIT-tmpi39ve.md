@@ -33,8 +33,8 @@ summary: >-
   tokenizer optimality is conditional on the task and the consuming
   model. Unverified until read. It bears on the thesis that no memory
   schema is right for every user, which the exchange extends to
-  tokenizers (CLAIM-1611), and on legibility ordered only per task
-  (CLAIM-455).
+  tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), and on legibility ordered only per task
+  ([CLAIM-455](../claims.d/CLAIM-455.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -55,4 +55,4 @@ model's loss rather than corpus statistics alone, on classification and
 machine translation, so that tokenizer optimality is conditional on the
 task and the consuming model. It bears on the thesis that no memory
 schema is right for every user, which the exchange extends to tokenizers
-(CLAIM-1611), and on legibility ordered only per task (CLAIM-455).
+([CLAIM-1611](../claims.d/CLAIM-1611.md)), and on legibility ordered only per task ([CLAIM-455](../claims.d/CLAIM-455.md)).

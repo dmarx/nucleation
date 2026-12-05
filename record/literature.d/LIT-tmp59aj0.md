@@ -31,9 +31,9 @@ summary: >-
   tokenizer, adding about 10,000 domain-specific tokens and 6% more
   parameters, recovers over 85% of the benefit of domain-specific
   pretraining with over 72 times faster adaptation, per the abstract.
-  Unverified until read. It bears on CLAIM-761, that a stabilized
+  Unverified until read. It bears on [CLAIM-761](../claims.d/CLAIM-761.md), that a stabilized
   constraint can be stored work, since a changed vocabulary stands in for
-  further pretraining, and on CLAIM-1611, which the exchange extends to
+  further pretraining, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
   tokenizers.
 ---
 
@@ -52,7 +52,7 @@ Sachidananda, Kessler and Lai (2021), Proceedings of the Second Workshop on Simp
 Deferred. Unread, it grounds nothing. In A4: adapting the tokenizer,
 adding about 10,000 domain-specific tokens and 6% more parameters,
 recovers over 85% of the benefit of domain-specific pretraining with over
-72 times faster adaptation, per the abstract. It bears on CLAIM-761, that
+72 times faster adaptation, per the abstract. It bears on [CLAIM-761](../claims.d/CLAIM-761.md), that
 a stabilized constraint can be stored work, since a changed vocabulary
-stands in for further pretraining, and on CLAIM-1611, which the exchange
+stands in for further pretraining, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange
 extends to tokenizers.

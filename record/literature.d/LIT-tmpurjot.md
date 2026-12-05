@@ -28,7 +28,7 @@ summary: >-
   doi 10.1214/11-AOS883; arXiv 1009.1016. In A8: data-dependent bandwidth
   selection with near-oracle guarantees and minimax adaptation over
   declared families of densities. Unverified until read. It bears on
-  CLAIM-1611, which the exchange extends to kernel density bandwidth.
+  [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to kernel density bandwidth.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; an entry this registration bears on -->
@@ -45,5 +45,5 @@ Goldenshluger and Lepski (2011), Annals of Statistics 39(3), 1608-1632, doi 10.1
 
 Deferred. Unread, it grounds nothing. In A8: data-dependent bandwidth
 selection with near-oracle guarantees and minimax adaptation over declared
-families of densities. It bears on CLAIM-1611, which the exchange extends
+families of densities. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends
 to kernel density bandwidth.

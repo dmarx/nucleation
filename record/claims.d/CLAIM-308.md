@@ -273,7 +273,7 @@ foresight guarantees materially better" is about cost on a given sequence,
 not about value across the sequences filing brings about. A claim filed in
 this batch from A7 §11.1 gives a construction in which cost-weighted
 recurrence at the observed frequency ranks the less valuable primitive
-first. The same limitation goes on CLAIM-303 in a note from this batch.
+first. The same limitation goes on [CLAIM-303](CLAIM-303.md) in a note from this batch.
 
 Proposed change, which waits on the owner: a bullet under "What it does not
 say", "That it prices filings which change which uses occur: the comparison

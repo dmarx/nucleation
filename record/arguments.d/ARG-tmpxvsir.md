@@ -25,12 +25,12 @@ line:
 summary: >-
   A support judgement between two theses of the exchange "Universal Memory
   Schema Argument" (ChatGPT, 2026-12-05): A7 §18's thesis that generality
-  belongs to an apparatus for developing organizations (CLAIM-tmpvx5yr),
+  belongs to an apparatus for developing organizations ([CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md)),
   and A8 §9's thesis that no procedure for developing organizations is
-  universally optimal either (CLAIM-tmpoyiik). A never sets the two side by
+  universally optimal either ([CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md)). A never sets the two side by
   side. Read together, the later one narrows the earlier to a general
-  capacity, which is how CLAIM-tmpvx5yr's own body already reads itself.
-  The conclusion's standing lives in CLAIM-tmpvx5yr. The wording is the
+  capacity, which is how [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md)'s own body already reads itself.
+  The conclusion's standing lives in [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
@@ -38,13 +38,13 @@ summary: >-
 
 ## The inference
 
-CLAIM-tmpvx5yr (A7 §18) moves generality from any one substantive
+[CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md) (A7 §18) moves generality from any one substantive
 organization to "an apparatus able to acquire, maintain, use, evaluate and
 revise such organizations". Its step from "no substantive organization is
 universally optimal" to "an apparatus can be general" is asserted, not
 argued, as its own body says.
 
-CLAIM-tmpoyiik (A8 §9) holds that adaptive selection can compete with an
+[CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md) (A8 §9) holds that adaptive selection can compete with an
 oracle over specified classes (Goldenshluger and Lepski's oracle
 inequalities, as A reports them), while adaptive inference has limits of
 its own (Hoffmann and Nickl), and no procedure is best over every problem

@@ -34,7 +34,7 @@ summary: >-
   optimal for every workload (false in general), and points to its
   theory of redundancy as a model for the cost of representational
   development. Unverified until read. It bears on the thesis the
-  exchange extends to tokenizers (CLAIM-1611), as the objection it must
+  exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the objection it must
   meet.
 ---
 
@@ -58,4 +58,4 @@ algorithm approaching source-specific bounds (possible) from one fixed
 finite vocabulary optimal for every workload (false in general), and
 points to its theory of redundancy as a model for the cost of
 representational development. It bears on the thesis the exchange
-extends to tokenizers (CLAIM-1611), as the objection it must meet.
+extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the objection it must meet.

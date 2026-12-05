@@ -35,8 +35,8 @@ summary: >-
   extending the language later programs are written in, which A3 maps
   onto memory schema and vocabulary development. Unverified until read.
   It bears on the claim that a memory schema can be operationally
-  adequate and developmentally inadequate (CLAIM-1639) and on stabilized
-  constraints as stored work (CLAIM-761).
+  adequate and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)) and on stabilized
+  constraints as stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1639 — Proposed; the entries this registration bears on -->
@@ -57,5 +57,5 @@ library of reusable program components and a neural search policy that
 improve each other, extending the language later programs are written
 in, which A3 maps onto memory schema and vocabulary development. It
 bears on the claim that a memory schema can be operationally adequate
-and developmentally inadequate (CLAIM-1639) and on stabilized
-constraints as stored work (CLAIM-761).
+and developmentally inadequate ([CLAIM-1639](../claims.d/CLAIM-1639.md)) and on stabilized
+constraints as stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).

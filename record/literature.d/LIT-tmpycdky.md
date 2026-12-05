@@ -34,7 +34,7 @@ summary: >-
   information as intrinsic, a foundation for telling task-relevant
   structure from detail and for how optimal representations change under
   resource trade-offs. Unverified until read. It bears on the claim that
-  deterministic information-bottleneck optima need not nest (CLAIM-387),
+  deterministic information-bottleneck optima need not nest ([CLAIM-387](../claims.d/CLAIM-387.md)),
   which is stated in its objective.
 ---
 
@@ -54,4 +54,4 @@ target variable rather than treating the importance of information as
 intrinsic, a foundation for telling task-relevant structure from detail
 and for how optimal representations change under resource trade-offs. It
 bears on the claim that deterministic information-bottleneck optima need
-not nest (CLAIM-387), which is stated in its objective.
+not nest ([CLAIM-387](../claims.d/CLAIM-387.md)), which is stated in its objective.

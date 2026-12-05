@@ -41,7 +41,7 @@ summary: >-
 
 # THEORY-tmpvxkud: For biomedicine, pretraining from scratch on in-domain text with an in-domain vocabulary beats adapting a general-domain model
 
-Gu, Tinn, Cheng, Lucas, Usuyama, Liu, Naumann, Gao and Poon (2020), arXiv 2007.15779; ACM Transactions on Computing for Healthcare 3(1) (LIT-tmpezbe4).
+Gu, Tinn, Cheng, Lucas, Usuyama, Liu, Naumann, Gao and Poon (2020), arXiv 2007.15779; ACM Transactions on Computing for Healthcare 3(1) ([LIT-tmpezbe4](../literature.d/LIT-tmpezbe4.md)).
 
 ## The account, as expected
 
@@ -57,10 +57,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpy56v4: a large general-purpose vocabulary
+It corroborates [CLAIM-tmpy56v4](../claims.d/CLAIM-tmpy56v4.md): a large general-purpose vocabulary
 spends its capacity poorly for a specialized domain, and a vocabulary of
 like size allocated to the domain does better. It is one of the tokenizer
-results the exchange (A4) offers for the thesis, CLAIM-tmp3jbi6. No new
+results the exchange (A4) offers for the thesis, [CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md). No new
 claim of this filing rests on it.
 
 ## What it does not show

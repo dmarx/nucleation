@@ -56,16 +56,16 @@ the work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpvx5yr: in place of one fixed segmentation the
+It corroborates [CLAIM-tmpvx5yr](../claims.d/CLAIM-tmpvx5yr.md): in place of one fixed segmentation the
 model carries an apparatus that develops its segmentation from what it
 is trained on, and the apparatus does at least as well as the fixed
 organization. Its larger gains where a fixed tokenizer fits worst bear
-on CLAIM-tmp3jbi6 and CLAIM-tmpy56v4, that a general-purpose vocabulary
+on [CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md) and [CLAIM-tmpy56v4](../claims.d/CLAIM-tmpy56v4.md), that a general-purpose vocabulary
 can be poorly allocated for a given workload. Its byte-level encoder,
-which does the work of segmentation, bears on QUESTION-tmpn6qor, how
+which does the work of segmentation, bears on [QUESTION-tmpn6qor](../questions.d/QUESTION-tmpn6qor.md), how
 much early-layer computation compensates for a tokenizer, without
 answering it. A3 names it with the vocabulary curriculum as especially
-pertinent to the developmental thesis (CLAIM-1639).
+pertinent to the developmental thesis ([CLAIM-1639](../claims.d/CLAIM-1639.md)).
 
 ## What it does not show
 

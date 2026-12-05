@@ -33,8 +33,8 @@ summary: >-
   parameters, and finds that minimizing token count does not reliably
   maximize downstream performance, against compression as a sufficient
   objective. Unverified until read. It bears on the thesis the exchange
-  extends to tokenizers (CLAIM-1611) and on legibility ordered only per
-  task (CLAIM-455).
+  extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)) and on legibility ordered only per
+  task ([CLAIM-455](../claims.d/CLAIM-455.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -54,5 +54,5 @@ Deferred. Unread, it grounds nothing. Named in A3 (lines 566-576) and A5
 given vocabulary, trains 64 language models of 350M to 2.4B parameters,
 and finds that minimizing token count does not reliably maximize
 downstream performance, against compression as a sufficient objective.
-It bears on the thesis the exchange extends to tokenizers (CLAIM-1611)
-and on legibility ordered only per task (CLAIM-455).
+It bears on the thesis the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md))
+and on legibility ordered only per task ([CLAIM-455](../claims.d/CLAIM-455.md)).

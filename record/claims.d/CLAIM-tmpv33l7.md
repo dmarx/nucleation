@@ -36,7 +36,7 @@ summary: >-
   the opening framing of A8 that nonuniversal representational primitives
   are "a special case of the nonuniversality of optimal resolution", in
   the exchange "Universal Memory Schema Argument" (ChatGPT, 2026-12-05).
-  It generalizes CLAIM-1611. The wording is A's (ChatGPT, at A8 of the
+  It generalizes [CLAIM-1611](CLAIM-1611.md). The wording is A's (ChatGPT, at A8 of the
   exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
 ---
@@ -63,19 +63,19 @@ principle".
 
 ## Instances on the record and in this batch
 
-- The optimal bin width moves with the sample size (CLAIM-tmp3zm3u).
-- The optimal bandwidth moves with the estimand (CLAIM-tmpmgmr0).
+- The optimal bin width moves with the sample size ([CLAIM-tmp3zm3u](CLAIM-tmp3zm3u.md)).
+- The optimal bandwidth moves with the estimand ([CLAIM-tmpmgmr0](CLAIM-tmpmgmr0.md)).
 - The optimal allocation follows the weight one declares
-  (CLAIM-tmpz2mwg).
-- The effective dimension grows with the data (CLAIM-825).
-- A preconditioner selects which solution is learned (CLAIM-1721).
+  ([CLAIM-tmpz2mwg](CLAIM-tmpz2mwg.md)).
+- The effective dimension grows with the data ([CLAIM-825](CLAIM-825.md)).
+- A preconditioner selects which solution is learned ([CLAIM-1721](CLAIM-1721.md)).
 
 ## Gaps
 
 - **What resolution is.** A does not define "resolution" so that it
   covers a vocabulary or a schema's distinctions as well as a bin width.
   The "special case" is asserted, not shown, and it is the step on which
-  CLAIM-1611 joins the statistical results.
+  [CLAIM-1611](CLAIM-1611.md) joins the statistical results.
 - **"Developmental trajectory".** The statistical instances vary data,
   estimand and objective. None varies the system's acquired organization
   or trajectory, which is the part A calls distinctive ("Nucleation's

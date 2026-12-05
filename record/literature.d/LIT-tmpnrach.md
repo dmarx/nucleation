@@ -29,7 +29,7 @@ summary: >-
   problem-solving as reusable productions, learned incrementally during
   problem-solving, which A3 calls strikingly close to memory as retained
   organizational work. Unverified until read. It bears on stabilized
-  constraints as stored work (CLAIM-761).
+  constraints as stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).
 ---
 
 # LIT-tmpnrach: Chunking in Soar: The Anatomy of a General Learning Mechanism
@@ -46,4 +46,4 @@ Deferred. Unread, it grounds nothing. Named in A3 (lines 773-781):
 Soar's chunking retains the results of problem-solving as reusable
 productions, learned incrementally during problem-solving, which A3
 calls strikingly close to memory as retained organizational work. It
-bears on stabilized constraints as stored work (CLAIM-761).
+bears on stabilized constraints as stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).

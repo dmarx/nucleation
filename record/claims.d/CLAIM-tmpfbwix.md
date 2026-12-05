@@ -70,14 +70,14 @@ anticipate the consequences of doing so."
 
 ## Where it stands
 
-- It complements the owner's CLAIM-1580 (Active): intelligence as a
+- It complements the owner's [CLAIM-1580](CLAIM-1580.md) (Active): intelligence as a
   model of how inquiry moves its questions. This claim names what that
   model would have to anticipate the development of. It does not
   replace the owner's definition. A says "in part", and whether to read
-  it into CLAIM-1580 is the owner's call.
-- CLAIM-1831 separates learning, learning to learn and intelligence.
-  CLAIM-1770 takes intelligence to anticipate the inductive biases
+  it into [CLAIM-1580](CLAIM-1580.md) is the owner's call.
+- [CLAIM-1831](CLAIM-1831.md) separates learning, learning to learn and intelligence.
+  [CLAIM-1770](CLAIM-1770.md) takes intelligence to anticipate the inductive biases
   acquisitions introduce. This claim puts both in terms of resolution.
 - **Gaps.** It rests on the multidimensional reading of resolution
-  (CLAIM-tmpiteyb), whose kinds have no measures yet. "Coordinate" is not
-  defined beyond the bottlenecks of CLAIM-tmp0znl1.
+  ([CLAIM-tmpiteyb](CLAIM-tmpiteyb.md)), whose kinds have no measures yet. "Coordinate" is not
+  defined beyond the bottlenecks of [CLAIM-tmp0znl1](CLAIM-tmp0znl1.md).

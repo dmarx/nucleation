@@ -32,11 +32,11 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmp48ld1 CLAIM-1611 CLAIM-178 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: LIT-tmp48ld1 CLAIM-178 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-tmpv7pv4: The features of a curve can be judged across all smoothing scales at once instead of at one chosen bandwidth
 
-Chaudhuri and Marron (1999), Journal of the American Statistical Association 94(447), 807-823 (LIT-tmp48ld1).
+Chaudhuri and Marron (1999), Journal of the American Statistical Association 94(447), 807-823 ([LIT-tmp48ld1](../literature.d/LIT-tmp48ld1.md)).
 
 ## The account, as expected
 
@@ -52,12 +52,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpp6cv9: which smoothing is right depends on
+It corroborates [CLAIM-tmpp6cv9](../claims.d/CLAIM-tmpp6cv9.md): which smoothing is right depends on
 which structure one asks about, so no single bandwidth serves every
-question; CLAIM-tmpmgmr0 states the same for estimands of different order,
+question; [CLAIM-tmpmgmr0](../claims.d/CLAIM-tmpmgmr0.md) states the same for estimands of different order,
 by derivation. Its architectural reading, keeping several resolutions over
 one maintained substrate and choosing among them by activity, is the A8 §4
-passage in CLAIM-178's note of 2026-12-05. No new claim of this filing rests
+passage in [CLAIM-178](../claims.d/CLAIM-178.md)'s note of 2026-12-05. No new claim of this filing rests
 on it.
 
 ## What it does not show

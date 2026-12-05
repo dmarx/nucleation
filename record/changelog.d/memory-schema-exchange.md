@@ -2,7 +2,7 @@
 
 - The exchange "Universal Memory Schema Argument" (ChatGPT, 2026-12-05),
   which carries the owner's thesis that no memory schema is universally
-  optimal (CLAIM-1611) to tokenizers, to medical tokenizer adaptation, and
+  optimal ([CLAIM-1611](record/claims.d/CLAIM-1611.md)) to tokenizers, to medical tokenizer adaptation, and
   to the allocation of resolution (bin width, bandwidth, adaptive
   optimization). Filed, all Proposed:
   - 21 claims, among them the owner's U2 and U8 readings in the owner's

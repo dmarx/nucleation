@@ -35,15 +35,15 @@ complements:
 summary: >-
   A7 §18 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), "The revised architectural thesis", revising A5 §13, "The
-  architectural conclusion". It moves the owner's CLAIM-1611, that no memory
+  architectural conclusion". It moves the owner's [CLAIM-1611](CLAIM-1611.md), that no memory
   schema is right for every user, to the level at which a design can still be
-  general. The record holds the parts: CLAIM-1611 for memory, CLAIM-1453's
-  platform that assumes no fixed ontology, and SYNTHESIS-012's amendable
+  general. The record holds the parts: [CLAIM-1611](CLAIM-1611.md) for memory, [CLAIM-1453](CLAIM-1453.md)'s
+  platform that assumes no fixed ontology, and [SYNTHESIS-012](../syntheses.d/SYNTHESIS-012.md)'s amendable
   grammar. None says where generality goes once substantive optimality is
   given up. The wording is A's (ChatGPT, at A7 of the exchange "Universal
   Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 CLAIM-1453 SYNTHESIS-012 CLAIM-1639 — Proposed; the premise, the neighbours and the account this claim is set beside -->
+<!-- inactive-ok-file: CLAIM-1611 CLAIM-1453 SYNTHESIS-012 — Proposed; the premise, the neighbours and the account this claim is set beside -->
 
 # CLAIM-tmpvx5yr: Generality belongs to an apparatus for developing representational organizations, not to any one substantive organization
 
@@ -77,12 +77,12 @@ particular grammars") of ChatGPT's earlier sketch in
 scratch/manuscripts/organizational-origins-of-misalignment/motivating/sketch/A62.md.
 That is A's text from another exchange, not the record's.
 
-## Admission (ADR-075)
+## Admission ([ADR-075](../decisions.d/ADR-075.md))
 
-The claim is admitted by a separating case. CLAIM-1611 holds that no memory
+The claim is admitted by a separating case. [CLAIM-1611](CLAIM-1611.md) holds that no memory
 schema is right for every user, and is consistent with a world in which
 nothing is general: every organization is particular, and so is every way of
-developing one. In that world CLAIM-1611 holds and this claim is false. So
+developing one. In that world [CLAIM-1611](CLAIM-1611.md) holds and this claim is false. So
 the claim says more than its premise: it says generality survives, one level
 up.
 
@@ -103,7 +103,7 @@ how this claim is meant.
 
 - That a general apparatus exists, or that Luria is one. A7 §15 treats Luria
   as a "concrete realization of representational development"; the record's
-  account of its grammar is SYNTHESIS-012.
+  account of its grammar is [SYNTHESIS-012](../syntheses.d/SYNTHESIS-012.md).
 - That a default organization is wrong. Defaults and inherited organizations
   are starting points; A7 §15.1: "transfer provides a starting organization,
   not a guarantee of developmental adequacy".

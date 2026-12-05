@@ -30,7 +30,7 @@ summary: >-
   1-23 (online 2021-10-15), doi 10.1145/3458754. In A4, among other
   possible matches: in-domain vocabularies give shorter sequences and
   better biomedical task performance. Unverified until read. It bears on
-  CLAIM-1611, which the exchange extends to tokenizers.
+  [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to tokenizers.
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; an entry this registration bears on -->
@@ -47,5 +47,5 @@ Gu, Tinn, Cheng, Lucas, Usuyama, Liu, Naumann, Gao and Poon (2020), arXiv 2007.1
 
 Deferred. Unread, it grounds nothing. In A4, among other possible matches:
 in-domain vocabularies give shorter sequences and better biomedical task
-performance. It bears on CLAIM-1611, which the exchange extends to
+performance. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to
 tokenizers.

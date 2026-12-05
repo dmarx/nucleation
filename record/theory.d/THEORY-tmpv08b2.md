@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmpv08b2: Minimizing the number of tokens does not by itself make a better tokenizer for language models
 
-Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter and Tanner (2024), Proceedings of EMNLP 2024, 678-702 (LIT-tmpcoj6h).
+Schmidt, Reddy, Zhang, Alameddine, Uzan, Pinter and Tanner (2024), Proceedings of EMNLP 2024, 678-702 ([LIT-tmpcoj6h](../literature.d/LIT-tmpcoj6h.md)).
 
 ## The account, as expected
 
@@ -55,9 +55,9 @@ work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpprsug rests on it: that claim names this work in its `grounds`
+[CLAIM-tmpprsug](../claims.d/CLAIM-tmpprsug.md) rests on it: that claim names this work in its `grounds`
 for compression not predicting downstream performance; the lead adds this
-THEORY to its `grounds`. Through that claim it bears on CLAIM-455, that
+THEORY to its `grounds`. Through that claim it bears on [CLAIM-455](../claims.d/CLAIM-455.md), that
 legibility is ordered only per task: token count is one objective and not
 the measure of adequacy.
 

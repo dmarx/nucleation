@@ -34,8 +34,8 @@ summary: >-
   characters, while with a suitable tokenization even a unigram model
   over tokens approximates the source near-optimally. Unverified until
   read. It bears on the reading that computation can create usable
-  information (THEORY-846) and on stabilized constraints as stored work
-  (CLAIM-761).
+  information ([THEORY-846](../theory.d/THEORY-846.md)) and on stabilized constraints as stored work
+  ([CLAIM-761](../claims.d/CLAIM-761.md)).
 ---
 
 # LIT-tmphrc3b: An Analysis of Tokenization: Transformers under Markov Data
@@ -54,5 +54,5 @@ retained computational work, and in A5 (line 1177): transformers trained
 on higher-order Markov sources struggle to learn them from characters,
 while with a suitable tokenization even a unigram model over tokens
 approximates the source near-optimally. It bears on the reading that
-computation can create usable information (THEORY-846) and on stabilized
-constraints as stored work (CLAIM-761).
+computation can create usable information ([THEORY-846](../theory.d/THEORY-846.md)) and on stabilized
+constraints as stored work ([CLAIM-761](../claims.d/CLAIM-761.md)).

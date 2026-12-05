@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmpnxzw2: Byte patches sized by next-byte entropy match tokenized language models at scale and scale better at fixed inference cost
 
-Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman and Iyer (2024), arXiv preprint (LIT-tmp87y03).
+Pagnoni, Pasunuru, Rodriguez, Nguyen, Muller, Li, Zhou, Yu, Weston, Zettlemoyer, Ghosh, Lewis, Holtzman and Iyer (2024), arXiv preprint ([LIT-tmp87y03](../literature.d/LIT-tmp87y03.md)).
 
 ## The account, as expected
 
@@ -58,11 +58,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpv33l7: granularity allocated by local
+It corroborates [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md): granularity allocated by local
 predictive difficulty, in place of a fixed vocabulary, does at least as
 well at matched compute, and the right patch size moves with the compute
-budget. The entropy is the weight of the allocation CLAIM-tmpz2mwg derives.
-The exchange carries it to CLAIM-1611 and CLAIM-1639. No new claim of this
+budget. The entropy is the weight of the allocation [CLAIM-tmpz2mwg](../claims.d/CLAIM-tmpz2mwg.md) derives.
+The exchange carries it to [CLAIM-1611](../claims.d/CLAIM-1611.md) and [CLAIM-1639](../claims.d/CLAIM-1639.md). No new claim of this
 filing rests on it.
 
 ## What it does not show

@@ -55,21 +55,21 @@ the work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-387, that optimal deterministic bottleneck partitions at two
+[CLAIM-387](../claims.d/CLAIM-387.md), that optimal deterministic bottleneck partitions at two
 budgets need not nest, is stated in this work's objective; the account
 is the provenance of that objective, not evidence for the claim, which
 its own example demonstrates, so no relation is marked. The exchange
 (A3) cites the work for compression relative to a target: which
 distinctions a representation keeps is fixed by the relevance variable
 and the trade-off parameter, not by the input alone, the bottleneck's
-form of CLAIM-tmpv33l7 and of the selective reallocation in
-CLAIM-tmpryshn.
+form of [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md) and of the selective reallocation in
+[CLAIM-tmpryshn](../claims.d/CLAIM-tmpryshn.md).
 
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is
 as provisional as it is. That the optimum depends on the relevance
 variable is built into the objective rather than found, so the account
-is no independent evidence for CLAIM-tmpv33l7. The results are for
+is no independent evidence for [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md). The results are for
 discrete variables with a known joint distribution; estimating the
 bottleneck from samples is a separate problem.

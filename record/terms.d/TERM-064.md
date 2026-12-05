@@ -374,7 +374,7 @@ an observer, an evaluative purpose and the resources available to
 conduct an activity." That is this term's relational form, a
 representation, an observer's rule class, its resources and a task,
 carried over to resolution. It adds the word and no new relatum. The
-bandwidth result, filed in this batch as CLAIM-tmpmgmr0, is a
+bandwidth result, filed in this batch as [CLAIM-tmpmgmr0](../claims.d/CLAIM-tmpmgmr0.md), is a
 statistical instance of the term's task-relativity. There, data and
 estimator are fixed, and the best resolution turns with the task. The
 term is unchanged. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call. No status change.

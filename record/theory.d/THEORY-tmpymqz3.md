@@ -54,13 +54,13 @@ the work, which is unread.
 
 ## Bearing on the record
 
-CLAIM-tmpoyiik rests on what it holds: its first half, that an adaptive
+[CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md) rests on what it holds: its first half, that an adaptive
 procedure can do nearly as well as an oracle knowing the right
 organization in advance, over specified classes, is this result for
-bandwidths, and the claim already grounds the work (LIT-tmpurjot); this
+bandwidths, and the claim already grounds the work ([LIT-tmpurjot](../literature.d/LIT-tmpurjot.md)); this
 THEORY is the account that grounding takes, and belongs in the claim's
-grounds. Through that claim it reaches ARG-tmpxvsir. It sits beside
-CLAIM-tmpmgmr0, that the optimal bandwidth depends on the estimand: the
+grounds. Through that claim it reaches [ARG-tmpxvsir](../arguments.d/ARG-tmpxvsir.md). It sits beside
+[CLAIM-tmpmgmr0](../claims.d/CLAIM-tmpmgmr0.md), that the optimal bandwidth depends on the estimand: the
 rule adapts to an unknown smoothness for a declared estimand and loss,
 and does not remove that dependence.
 
@@ -70,5 +70,5 @@ That the work states it, until the work is read; whatever rests on it is
 as provisional as it is. The guarantee holds over the declared classes
 and for the declared loss, with constants and a remainder; outside the
 classes, or for another estimand, it says nothing, which is the limit
-CLAIM-tmpoyiik itself draws. Whether the rule is computationally
+[CLAIM-tmpoyiik](../claims.d/CLAIM-tmpoyiik.md) itself draws. Whether the rule is computationally
 practical in high dimension is not part of the account.

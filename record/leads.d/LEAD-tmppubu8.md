@@ -20,7 +20,7 @@ advances:
 summary: >-
   A7 §16's Experiment B of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05), "Mechanistic redistribution of computational work",
-  the test of the question A6 §10 asks about THEORY-2144's detokenization
+  the test of the question A6 §10 asks about [THEORY-2144](../theory.d/THEORY-2144.md)'s detokenization
   stage. The wording is A's (ChatGPT, at A7 of the exchange "Universal Memory
   Schema Argument"); adopting it is the owner's call.
 ---
@@ -42,7 +42,7 @@ consequences."
 
 The design constraint: "Decodability alone would not establish that a
 concept is being causally employed. Appropriate interventions would be needed
-to distinguish the two." THEORY-2144's own methods (single-layer deletion and
+to distinguish the two." [THEORY-2144](../theory.d/THEORY-2144.md)'s own methods (single-layer deletion and
 swapping, logit lens, probes) are the instruments to hand.
 
 ## What it needs

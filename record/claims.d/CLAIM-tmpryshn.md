@@ -60,13 +60,13 @@ resolution.**"
 
 ## Where it stands
 
-- It is not CLAIM-557. There, observing splits and acting merges, on two
+- It is not [CLAIM-557](CLAIM-557.md). There, observing splits and acting merges, on two
   budgets. Here one activity's evaluative criterion drives both
   splitting and merging of one representation.
-- TERM-182 defines consolidation of the record's entries as one such
+- [TERM-182](../terms.d/TERM-182.md) defines consolidation of the record's entries as one such
   move, with the originals kept. This claim adds its converse, splitting
   an entry into finer ones, as an equal part of development.
-- It sits beside CLAIM-1639: a schema adequate now can be costly to amend
+- It sits beside [CLAIM-1639](CLAIM-1639.md): a schema adequate now can be costly to amend
   later. Selective reallocation is the amending that claim prices.
 
 ## Gaps

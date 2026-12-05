@@ -32,10 +32,10 @@ complements:
 - CLAIM-758
 summary: >-
   A5 §8 of the exchange "Universal Memory Schema Argument" (ChatGPT,
-  2026-12-05). CLAIM-455 orders legibility only per task; this claim says
+  2026-12-05). [CLAIM-455](CLAIM-455.md) orders legibility only per task; this claim says
   what in a task decides it for a unit's boundary: the operations that
   must cross it. A frames the section with the record's "productive
-  nucleus" in a sense TERM-117 does not have; the claim does not use it.
+  nucleus" in a sense [TERM-117](../terms.d/TERM-117.md) does not have; the claim does not use it.
   The wording is A's (ChatGPT, at A5 of the exchange "Universal Memory
   Schema Argument"); adopting it is the owner's call.
 ---
@@ -58,29 +58,29 @@ boundaries depend upon the operations that need to cross them."
 
 ## What it adds
 
-CLAIM-455 (Active) says a transformation can make one task's distinction
+[CLAIM-455](CLAIM-455.md) (Active) says a transformation can make one task's distinction
 legible and another's illegible to one observer. This claim names the
 feature of a task that decides the question for a unit: whether the task's
-operations must reach inside it. That gives a criterion where CLAIM-455
+operations must reach inside it. That gives a criterion where [CLAIM-455](CLAIM-455.md)
 gives an ordering, and joins the tokenizer and the memory schema under it.
-CLAIM-303 (Active) already says recurrence is evidence of reuse, not the
+[CLAIM-303](CLAIM-303.md) (Active) already says recurrence is evidence of reuse, not the
 criterion; this claim says what the criterion depends on for boundaries.
 
 ## Corrections, in the assistant's voice
 
 - A calls a token "a small-scale productive nucleus: a retained structure
-  around which subsequent activity can be organized". TERM-117 (Active)
+  around which subsequent activity can be organized". [TERM-117](../terms.d/TERM-117.md) (Active)
   defines a productive nucleus by its causal effect, against a declared
   comparator, on forming a declared target, and separates it from a
   structural seed, an early recognizable substructure. A's gloss is nearer
   the seed. The claim does not use the term; a token could be a productive
   nucleus only if shown to change, against a comparator, how readily some
   declared target forms.
-- A's "overconsolidated for another task" is not CLAIM-758's
+- A's "overconsolidated for another task" is not [CLAIM-758](CLAIM-758.md)'s
   overconsolidation, which is continued stabilization raising the budget
   for later acquisitions. A's sense is per-task inaccessibility of
-  constituents, CLAIM-455's kind of loss; the two are complementary, not
-  the same. TERM-182's consolidation concerns record entries replaced by a
+  constituents, [CLAIM-455](CLAIM-455.md)'s kind of loss; the two are complementary, not
+  the same. [TERM-182](../terms.d/TERM-182.md)'s consolidation concerns record entries replaced by a
   more economical representation that keeps the same judgment; A's
   "Nucleation's existing theory of consolidation" stretches it.
 

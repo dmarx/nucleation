@@ -30,9 +30,9 @@ summary: >-
   reward the true distribution, score equivalent predictions identically
   and tie all untrained models, so ostensibly tokenizer-independent
   metrics favour different vocabularies. Unverified until read. It bears
-  on legibility ordered only per task (CLAIM-455), here per evaluation
+  on legibility ordered only per task ([CLAIM-455](../claims.d/CLAIM-455.md)), here per evaluation
   objective, and on the thesis the exchange extends to tokenizers
-  (CLAIM-1611).
+  ([CLAIM-1611](../claims.d/CLAIM-1611.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -53,5 +53,5 @@ proposes a trilemma, that no metric can at once uniquely reward the true
 distribution, score equivalent predictions identically and tie all
 untrained models, so ostensibly tokenizer-independent metrics favour
 different vocabularies. It bears on legibility ordered only per task
-(CLAIM-455), here per evaluation objective, and on the thesis the
-exchange extends to tokenizers (CLAIM-1611).
+([CLAIM-455](../claims.d/CLAIM-455.md)), here per evaluation objective, and on the thesis the
+exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)).

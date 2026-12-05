@@ -33,7 +33,7 @@ summary: >-
   The owner, U8 of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05): "I bet we can also relate this to results in
   the neighborhood of histogram bin widths, KDE bandwidth, adaptive
-  optimization, etc." It extends the owner's CLAIM-1611 to a family
+  optimization, etc." It extends the owner's [CLAIM-1611](CLAIM-1611.md) to a family
   of classical results. The owner states the link without arguing it; A8
   supplies the argument, filed as separate entries in A's voice. Filed in
   the owner's voice.
@@ -47,26 +47,26 @@ summary: >-
 The owner's words, at U8: "I bet we can also relate this to results in
 the neighborhood of histogram bin widths, KDE bandwidth, adaptive
 optimization, etc." "This" is the argument of the earlier turns, that no
-memory schema (CLAIM-1611), and no tokenizer, is optimal for every user
+memory schema ([CLAIM-1611](CLAIM-1611.md)), and no tokenizer, is optimal for every user
 and task.
 
 The owner names the neighbourhood and gives no argument for the link.
 A8 supplies one, filed in A's voice in this batch:
 
 - the optimal histogram bin width moves with the sample size with target
-  and loss fixed (CLAIM-tmp3zm3u);
+  and loss fixed ([CLAIM-tmp3zm3u](CLAIM-tmp3zm3u.md));
 - the optimal kernel bandwidth changes order with the estimand, data
-  and estimator fixed (CLAIM-tmpmgmr0);
+  and estimator fixed ([CLAIM-tmpmgmr0](CLAIM-tmpmgmr0.md));
 - a variational model in which the allocation of resolution follows a
-  declared weight (CLAIM-tmpz2mwg);
+  declared weight ([CLAIM-tmpz2mwg](CLAIM-tmpz2mwg.md));
 - A's general thesis that no allocation of resolution is optimal
   independently of the activities and resources it serves
-  (CLAIM-tmpv33l7).
+  ([CLAIM-tmpv33l7](CLAIM-tmpv33l7.md)).
 
 On adaptive optimization the record already holds the nearest entries:
 a preconditioner fixes which zero-residual solution gradient descent
-reaches (CLAIM-1721) and the term developmental preconditioning
-(TERM-242).
+reaches ([CLAIM-1721](CLAIM-1721.md)) and the term developmental preconditioning
+([TERM-242](../terms.d/TERM-242.md)).
 
 ## What it does not say
 

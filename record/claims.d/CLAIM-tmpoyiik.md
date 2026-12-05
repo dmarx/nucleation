@@ -42,7 +42,6 @@ summary: >-
   record has read. The wording is A's (ChatGPT, at A8 of the exchange
   "Universal Memory Schema Argument"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1611 — Proposed; the substantive nonuniversality this claim does not extend to procedures -->
 
 # CLAIM-tmpoyiik: That no substantive organization is universally optimal does not make any procedure for developing organizations universally optimal
 

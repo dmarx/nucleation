@@ -33,8 +33,8 @@ summary: >-
   gradient learning to the gradients seen so far, with regret guarantees
   relative to geometries chosen in hindsight; A8 takes it as an example of
   generality located in the apparatus that develops an organization.
-  Unverified until read. It bears on THEORY-427, that Shampoo
-  preconditions at least as well as full AdaGrad, and on CLAIM-1721, that
+  Unverified until read. It bears on [THEORY-427](../theory.d/THEORY-427.md), that Shampoo
+  preconditions at least as well as full AdaGrad, and on [CLAIM-1721](../claims.d/CLAIM-1721.md), that
   preconditioning selects which solution is learned.
 ---
 
@@ -54,6 +54,6 @@ Deferred. Unread, it grounds nothing. In A8: AdaGrad adapts the geometry
 of gradient learning to the gradients seen so far, with regret guarantees
 relative to geometries chosen in hindsight; A8 takes it as an example of
 generality located in the apparatus that develops an organization. It
-bears on THEORY-427, that Shampoo preconditions at least as well as full
-AdaGrad, and on CLAIM-1721, that preconditioning selects which solution is
+bears on [THEORY-427](../theory.d/THEORY-427.md), that Shampoo preconditions at least as well as full
+AdaGrad, and on [CLAIM-1721](../claims.d/CLAIM-1721.md), that preconditioning selects which solution is
 learned.

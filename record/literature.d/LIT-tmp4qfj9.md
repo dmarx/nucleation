@@ -26,7 +26,7 @@ summary: >-
   Wilson, Roelofs, Stern, Srebro and Recht (2017), arXiv 1705.08292. In
   A8: adaptive and non-adaptive optimizers can select very different
   solutions with different generalization. Unverified until read. It bears
-  on CLAIM-1721, that preconditioning selects which solution is learned.
+  on [CLAIM-1721](../claims.d/CLAIM-1721.md), that preconditioning selects which solution is learned.
 ---
 
 <!-- inactive-ok-file: CLAIM-1721 — Proposed; an entry this registration bears on -->
@@ -43,5 +43,5 @@ Wilson, Roelofs, Stern, Srebro and Recht (2017), arXiv 1705.08292.
 
 Deferred. Unread, it grounds nothing. In A8: adaptive and non-adaptive
 optimizers can select very different solutions with different
-generalization. It bears on CLAIM-1721, that preconditioning selects which
+generalization. It bears on [CLAIM-1721](../claims.d/CLAIM-1721.md), that preconditioning selects which
 solution is learned.

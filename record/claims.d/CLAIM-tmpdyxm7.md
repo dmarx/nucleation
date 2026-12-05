@@ -32,12 +32,12 @@ uses:
 - TERM-194
 summary: >-
   A9 §10 of the exchange "Universal Memory Schema Argument" (ChatGPT,
-  2026-12-05), joining CLAIM-1801's resolution exhaustion to
-  CLAIM-1711's bound on adaptive exposure. The wording is A's (ChatGPT, at
+  2026-12-05), joining [CLAIM-1801](CLAIM-1801.md)'s resolution exhaustion to
+  [CLAIM-1711](CLAIM-1711.md)'s bound on adaptive exposure. The wording is A's (ChatGPT, at
   A9 of the exchange "Universal Memory Schema Argument"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1801 CLAIM-1711 TERM-194 — Proposed; the premises, and the term for evaluative capability -->
+<!-- inactive-ok-file: CLAIM-1801 CLAIM-1711 — Proposed; the premises, and the term for evaluative capability -->
 
 # CLAIM-tmpdyxm7: The development of capabilities must be matched by developing and protecting the resolution of the evaluation that judges them
 
@@ -47,7 +47,7 @@ A9 §10: "An organization can become inadequate because the activity it
 successfully supports develops beyond the resolution at which the
 organization was constructed. A benchmark can distinguish relatively
 weak systems but fail to distinguish increasingly capable systems." With
-CLAIM-1711's bound, τ_cert = √((k ln 2 + ln(1/β))/(2n)), A sets out
+[CLAIM-1711](CLAIM-1711.md)'s bound, τ_cert = √((k ln 2 + ln(1/β))/(2n)), A sets out
 "two opposing developmental pressures": more independent observations
 "Can improve statistically available resolution", while "Repeated
 adaptive use of an evaluation sample" "Can consume its capacity to
@@ -63,9 +63,9 @@ capabilities are evaluated.**"
 
 ## What the premises give and what they do not
 
-- CLAIM-1801 holds that a benchmark's history superimposes capability
+- [CLAIM-1801](CLAIM-1801.md) holds that a benchmark's history superimposes capability
   development, evaluative depreciation and resolution exhaustion.
-  CLAIM-1711 prices depreciation in bits of adaptive exposure. Neither
+  [CLAIM-1711](CLAIM-1711.md) prices depreciation in bits of adaptive exposure. Neither
   holds the normative step, which is this claim's own.
 - A's caution is kept: "The bound is a sufficient statistical guarantee
   under specific assumptions. It does not establish that a benchmark

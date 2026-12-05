@@ -81,11 +81,11 @@ adequacy."
   A2 §5's domain table (morphemes, syntactic constructs, sequence motifs,
   user terminology as "potentially valuable" primitives), which A gives
   without evidence and which is not filed.
-- **Neighbour.** CLAIM-348 (Active) holds in general that no
+- **Neighbour.** [CLAIM-348](CLAIM-348.md) (Active) holds in general that no
   coarse-graining is adequate because it preserves a performance measure;
   this is a counterpart for one measure of one representation. No
-  relation is written: CLAIM-348 is about what a coarse-graining merges
+  relation is written: [CLAIM-348](CLAIM-348.md) is about what a coarse-graining merges
   that members' claims must distinguish, and a lossless tokenization
-  merges nothing. The constructions CASE-439 and CASE-tmpwnh9a
+  merges nothing. The constructions [CASE-439](../cases.d/CASE-439.md) and [CASE-tmpwnh9a](../cases.d/CASE-tmpwnh9a.md)
   optimize token count or retention error directly, and so do not bear on
   this claim.

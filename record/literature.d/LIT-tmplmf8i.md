@@ -30,7 +30,7 @@ summary: >-
   honest adaptive confidence bands over some smoothness classes, and
   conditions under which adaptation becomes possible; A8 cites it to say
   adaptation is not universally free. Unverified until read. It bears, as
-  a limit, on CLAIM-1611 as the exchange extends it to adaptive
+  a limit, on [CLAIM-1611](../claims.d/CLAIM-1611.md) as the exchange extends it to adaptive
   estimation.
 ---
 
@@ -49,5 +49,5 @@ Hoffmann and Nickl (2011), Annals of Statistics 39(5), 2383-2409, doi 10.1214/11
 Deferred. Unread, it grounds nothing. In A8: impossibility results for
 honest adaptive confidence bands over some smoothness classes, and
 conditions under which adaptation becomes possible; A8 cites it to say
-adaptation is not universally free. It bears, as a limit, on CLAIM-1611 as
+adaptation is not universally free. It bears, as a limit, on [CLAIM-1611](../claims.d/CLAIM-1611.md) as
 the exchange extends it to adaptive estimation.

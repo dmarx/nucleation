@@ -28,7 +28,7 @@ summary: >-
   in A3 (line 678), in a table of hardness results, as a November 2026
   preprint that rules out polynomial-time constant-factor approximation
   for the studied objective unless P=NP. Unverified until read. It bears
-  on the thesis the exchange extends to tokenizers (CLAIM-1611), as the
+  on the thesis the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the
   complementary limitation.
 ---
 
@@ -48,4 +48,4 @@ Deferred. Unread, it grounds nothing. Named in A3 (line 678), in a table
 of hardness results, as a November 2026 preprint that rules out
 polynomial-time constant-factor approximation for the studied objective
 unless P=NP. It bears on the thesis the exchange extends to tokenizers
-(CLAIM-1611), as the complementary limitation.
+([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the complementary limitation.

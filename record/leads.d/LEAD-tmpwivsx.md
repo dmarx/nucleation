@@ -20,8 +20,8 @@ advances:
 summary: >-
   A7 §16's Experiment D of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05), "Developmental overconsolidation", with A6 §7's
-  transfer frontier. It is the representational sibling of LEAD-012, which
-  tests CLAIM-758 across pretraining checkpoints with the vocabulary fixed;
+  transfer frontier. It is the representational sibling of [LEAD-012](LEAD-012.md), which
+  tests [CLAIM-758](../claims.d/CLAIM-758.md) across pretraining checkpoints with the vocabulary fixed;
   here the vocabulary is what is specialized. The wording is A's (ChatGPT, at
   A7 of the exchange "Universal Memory Schema Argument"); adopting it is the
   owner's call.
@@ -39,7 +39,7 @@ distribution, while maintaining previously acquired capabilities above a
 declared reliability threshold." "The important quantity is not merely
 cross-domain accuracy immediately following specialization. It is the
 acquisition cost of the new capabilities, conditional on preserving the old
-ones." That is CLAIM-758's signature: present performance improving while
+ones." That is [CLAIM-758](../claims.d/CLAIM-758.md)'s signature: present performance improving while
 a*(z; Q), the least cost of acquiring the family Q with the held
 capabilities kept, rises (A7 §10.2).
 
@@ -52,9 +52,9 @@ retention of previously acquired capabilities."
 A7 §10.2: specialization "might also do the opposite: specialization could
 establish transferable abstractions that facilitate subsequent learning.
 Which occurs is an empirical question." A rise in a* with present performance
-rising would be a representational witness for CLAIM-758. A fall would show
-that specialization of this kind is not overconsolidation. LEAD-012's
-calibration, LEAD-010, is the model for checking first that the held-out
+rising would be a representational witness for [CLAIM-758](../claims.d/CLAIM-758.md). A fall would show
+that specialization of this kind is not overconsolidation. [LEAD-012](LEAD-012.md)'s
+calibration, [LEAD-010](LEAD-010.md), is the model for checking first that the held-out
 family is learnable and its cost measurable.
 
 Marked untried: the record has read nothing that runs it.

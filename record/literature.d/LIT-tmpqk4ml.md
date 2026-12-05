@@ -26,7 +26,7 @@ summary: >-
   Sheather and Jones (1991), Journal of the Royal Statistical Society
   Series B 53(3), 683-690, doi 10.1111/j.2517-6161.1991.tb01857.x. In A8's
   summary table and links: data-dependent bandwidth selection. Unverified
-  until read. It bears on CLAIM-1611, which the exchange extends to kernel
+  until read. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to kernel
   density bandwidth.
 ---
 
@@ -43,5 +43,5 @@ Sheather and Jones (1991), Journal of the Royal Statistical Society Series B 53(
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. In A8's summary table and links:
-data-dependent bandwidth selection. It bears on CLAIM-1611, which the
+data-dependent bandwidth selection. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the
 exchange extends to kernel density bandwidth.

@@ -35,7 +35,7 @@ summary: >-
   languages, with the findings said to generalize to subword
   tokenization; A3 calls it an unusually direct analogue of the argument
   about changing compression regimes. Unverified until read. It bears on
-  the thesis the exchange extends to tokenizers (CLAIM-1611).
+  the thesis the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)).
 ---
 
 <!-- inactive-ok-file: CLAIM-1611 — Proposed; the entries this registration bears on -->
@@ -56,4 +56,4 @@ compute-optimal compression rate changes with scale, falls as compute
 grows and differs across languages, with the findings said to generalize
 to subword tokenization; A3 calls it an unusually direct analogue of the
 argument about changing compression regimes. It bears on the thesis the
-exchange extends to tokenizers (CLAIM-1611).
+exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)).

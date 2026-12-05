@@ -32,7 +32,7 @@ summary: >-
   calls these barriers to finding an optimum even once the workload is
   fixed, complementary to the exchange's point that no one optimum
   serves every workload. Unverified until read. It bears on the thesis
-  the exchange extends to tokenizers (CLAIM-1611), as the complementary
+  the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the complementary
   limitation.
 ---
 
@@ -53,5 +53,5 @@ of hardness results: direct vocabulary optimization and bottom-up merge
 optimization are NP-complete. A3 calls these barriers to finding an
 optimum even once the workload is fixed, complementary to the exchange's
 point that no one optimum serves every workload. It bears on the thesis
-the exchange extends to tokenizers (CLAIM-1611), as the complementary
+the exchange extends to tokenizers ([CLAIM-1611](../claims.d/CLAIM-1611.md)), as the complementary
 limitation.

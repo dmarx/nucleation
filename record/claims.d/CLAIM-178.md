@@ -247,5 +247,5 @@ need not compete. That holds only while the substrate keeps what the
 coarser views drop. Discarding the observations and keeping the bin
 counts is, in A's words, "a substantively different
 transformation", and
-CLAIM-1427 gives the condition under which a condensation stays safe
+[CLAIM-1427](CLAIM-1427.md) gives the condition under which a condensation stays safe
 under correction. The wording quoted is A's (ChatGPT, at A8 and A9 of the exchange "Universal Memory Schema Argument"); the reading is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.

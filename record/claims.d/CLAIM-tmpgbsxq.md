@@ -37,12 +37,12 @@ grounds:
 summary: >-
   A2 §7 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), its "Representational nonuniversality principle", filed as
-  A's reading of the owner's U2 and an alternative to CLAIM-tmp3jbi6, the
+  A's reading of the owner's U2 and an alternative to [CLAIM-tmp3jbi6](CLAIM-tmp3jbi6.md), the
   owner's reading, under which the tokenizer thesis is the memory thesis
-  restated. By ADR-075's test, applied in the body, it passes no route as
+  restated. By [ADR-075](../decisions.d/ADR-075.md)'s test, applied in the body, it passes no route as
   stated: it is exhausted by its components and the mapping. It is filed
   only so that the owner can choose between the readings; if the owner
-  does not choose it, ADR-075 withdraws it before merge. The wording is
+  does not choose it, [ADR-075](../decisions.d/ADR-075.md) withdraws it before merge. The wording is
   A's (ChatGPT, at A2 of the exchange "Universal Memory Schema Argument");
   adopting it is the owner's call.
 ---
@@ -71,11 +71,11 @@ byte-level encodings are impossible."
 
 ## Alternatives
 
-This entry and CLAIM-tmp3jbi6 are **alternative readings** of the owner's
+This entry and [CLAIM-tmp3jbi6](CLAIM-tmp3jbi6.md) are **alternative readings** of the owner's
 U2, "extend this to argue that, equivalently, no universally optimal
 tokenizer exists", filed both, the owner to choose:
 
-- **CLAIM-tmp3jbi6 (the owner's):** the tokenizer thesis is CLAIM-1611
+- **[CLAIM-tmp3jbi6](CLAIM-tmp3jbi6.md) (the owner's):** the tokenizer thesis is [CLAIM-1611](CLAIM-1611.md)
   restated.
 - **This one (A's):** both are instances of one principle, and neither
   restates the other. A2 opens with "a tokenizer is itself a memory
@@ -84,24 +84,24 @@ tokenizer exists", filed both, the owner to choose:
 
 ## Its components
 
-- **Demands (activities).** CLAIM-152 (Active, demonstrated): a
+- **Demands (activities).** [CLAIM-152](CLAIM-152.md) (Active, demonstrated): a
   sufficiency-based boundary is relative to its target, so "no boundary
-  drawn this way is universal". CASE-439 and CASE-tmpwnh9a are the two
+  drawn this way is universal". [CASE-439](../cases.d/CASE-439.md) and [CASE-tmpwnh9a](../cases.d/CASE-tmpwnh9a.md) are the two
   substrates' budget constructions; each reverses at p = ½.
-- **Consumers.** CLAIM-455 (Active, demonstrated): for one bounded
+- **Consumers.** [CLAIM-455](CLAIM-455.md) (Active, demonstrated): for one bounded
   observer, legibility regimes "are ordered only relative to a task".
-- **Transformation costs.** CLAIM-571 (Active) and CLAIM-1639 (Proposed)
+- **Transformation costs.** [CLAIM-571](CLAIM-571.md) (Active) and [CLAIM-1639](CLAIM-1639.md) (Proposed)
   hold that reaching or migrating to an organization has its own cost;
   the principle names the cost but nothing here derives from it.
-- Nearest held generalization: CLAIM-754 (Proposed), no scalar ranks
+- Nearest held generalization: [CLAIM-754](CLAIM-754.md) (Proposed), no scalar ranks
   learners independently of context.
 
-## ADR-075's test (the assistant's)
+## [ADR-075](../decisions.d/ADR-075.md)'s test (the assistant's)
 
 - **Independent hypothesis: fails.** "Can in general be presumed" is
   existential: it is false only where no counterexample exists, and the
   components supply counterexamples in both substrates. No coherent case
-  has CLAIM-152, CLAIM-455 and the constructions hold and the principle
+  has [CLAIM-152](CLAIM-152.md), [CLAIM-455](CLAIM-455.md) and the constructions hold and the principle
   fail.
 - **Derived result: fails.** It follows from the components, but by
   existential generalization, which is trivial.
@@ -111,7 +111,7 @@ tokenizer exists", filed both, the owner to choose:
   substrate meeting it behaves alike; A2's table pairs terms without such
   a condition. The nearest candidate is the condition the two runs share,
   a binding budget of primitives facing demands that no one allocation
-  serves jointly; stated so, it is CASE-439's form and adds no claim.
+  serves jointly; stated so, it is [CASE-439](../cases.d/CASE-439.md)'s form and adds no claim.
 
 So it is a recap with a label. It is kept only as the alternative to the
 owner's reading. If the owner picks this reading, a narrower statement
@@ -120,7 +120,7 @@ withdrawn before merge and its text goes into the batch's curation entry.
 
 ## What it leaves open
 
-ARG-278's step 2, that requirements develop through use, has no
+[ARG-278](../arguments.d/ARG-278.md)'s step 2, that requirements develop through use, has no
 counterpart here: the principle speaks of heterogeneous demands, not of
 demands that arise through the representation's own use, so it does not
-carry CLAIM-1611's developmental part.
+carry [CLAIM-1611](CLAIM-1611.md)'s developmental part.

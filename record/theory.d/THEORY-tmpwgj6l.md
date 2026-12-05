@@ -58,13 +58,13 @@ the work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-455 for tokenizers: a segmentation that merges
+It corroborates [CLAIM-455](../claims.d/CLAIM-455.md) for tokenizers: a segmentation that merges
 spelling variants serves a task for which variation is nuisance and
 hides what a task for which it is signal needs, so which tokenizer is
-more legible depends on the task. It corroborates CLAIM-tmp3jbi6, and
-through it the tokenizer half of CLAIM-tmpgbsxq: on one model family the
+more legible depends on the task. It corroborates [CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md), and
+through it the tokenizer half of [CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md): on one model family the
 best tokenizer moves with the workload, an empirical counterpart of the
-constructed reversal in CASE-tmpwnh9a. It bears on CLAIM-tmpi1ldk, that
+constructed reversal in [CASE-tmpwnh9a](../cases.d/CASE-tmpwnh9a.md). It bears on [CLAIM-tmpi1ldk](../claims.d/CLAIM-tmpi1ldk.md), that
 where a representation's boundaries belong depends on the operations
 that must cross them.
 

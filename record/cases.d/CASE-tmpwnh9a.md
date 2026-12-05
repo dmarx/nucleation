@@ -27,9 +27,9 @@ summary: >-
   2026-12-05), "A finite-vocabulary impossibility result", and its
   Proposition T.1, run by the assistant over every five-token vocabulary
   with composites up to four characters, with two controls. The run
-  confirms A's figures. It is CASE-439 read through a mapping, a token
+  confirms A's figures. It is [CASE-439](CASE-439.md) read through a mapping, a token
   count put for a retained bit, and not independent evidence for the
-  thesis CASE-439 illustrates. Under this workload the first merge a
+  thesis [CASE-439](CASE-439.md) illustrates. Under this workload the first merge a
   frequency rule would make is also the optimal one, so the case does not
   separate frequency from value. The construction is A's (ChatGPT, at A2
   of the exchange "Universal Memory Schema Argument"); the run and the
@@ -55,8 +55,8 @@ tokenizations cannot be jointly realized within that budget."
 
 A calls this "a direct analogue of Nucleation's Proposition 9.7". That
 proposition is ChatGPT's own, in the manuscript sketch (A62 §9.19.2); the
-record holds it as CASE-439, a construction, and the thesis it serves is
-the owner's CLAIM-1611.
+record holds it as [CASE-439](CASE-439.md), a construction, and the thesis it serves is
+the owner's [CLAIM-1611](../claims.d/CLAIM-1611.md).
 
 ## The run
 
@@ -90,16 +90,16 @@ frequency-based rule, is cd below ½, ab above it, and both at ½.
   tie there.
 - **With the alphabet, the budget and the objective fixed, the best
   vocabulary depends on the workload**, and the controls locate the cause
-  as in CASE-439: a binding budget and demands it cannot jointly serve.
-- **It adds nothing beyond CASE-439 as evidence.** Put a token count for
+  as in [CASE-439](CASE-439.md): a binding budget and demands it cannot jointly serve.
+- **It adds nothing beyond [CASE-439](CASE-439.md) as evidence.** Put a token count for
   a one-bit retention error and the two constructions have one form. It
-  instances the shared form (CLAIM-tmpgbsxq) in a second substrate, and
-  the owner's reading (CLAIM-tmp3jbi6); it does not bear their weight.
+  instances the shared form ([CLAIM-tmpgbsxq](../claims.d/CLAIM-tmpgbsxq.md)) in a second substrate, and
+  the owner's reading ([CLAIM-tmp3jbi6](../claims.d/CLAIM-tmp3jbi6.md)); it does not bear their weight.
 - **It does not separate frequency from value** (A2 §5's point): here the
   frequency rule picks the optimum. A case for that needs a workload in
   which a rare string matters more than its count, which this one lacks.
 
 Given its standing it cannot show that real tokenizers face budgets that
 bind this way, nor anything about downstream performance: its only
-objective is expected token count, which A3 §1 and CLAIM-tmpprsug say is
+objective is expected token count, which A3 §1 and [CLAIM-tmpprsug](../claims.d/CLAIM-tmpprsug.md) say is
 not the downstream optimum.

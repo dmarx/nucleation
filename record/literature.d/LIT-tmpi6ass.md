@@ -28,8 +28,8 @@ summary: >-
   and the bin width that minimizes it, which depends on the sample size
   and on the roughness of the density; A8 reads it as a resource- and
   structure-dependent optimal resolution. Unverified until read. It bears
-  on CLAIM-1611, which the exchange extends from memory schemas to
-  histogram bin width, and on CLAIM-825, that effective dimension grows
+  on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends from memory schemas to
+  histogram bin width, and on [CLAIM-825](../claims.d/CLAIM-825.md), that effective dimension grows
   with the data, since the optimal bin narrows as the sample grows.
 ---
 
@@ -50,6 +50,6 @@ Deferred. Unread, it grounds nothing. In A8: the asymptotic mean
 integrated squared error of a regular histogram and the bin width that
 minimizes it, which depends on the sample size and on the roughness of the
 density; A8 reads it as a resource- and structure-dependent optimal
-resolution. It bears on CLAIM-1611, which the exchange extends from memory
-schemas to histogram bin width, and on CLAIM-825, that effective dimension
+resolution. It bears on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends from memory
+schemas to histogram bin width, and on [CLAIM-825](../claims.d/CLAIM-825.md), that effective dimension
 grows with the data, since the optimal bin narrows as the sample grows.

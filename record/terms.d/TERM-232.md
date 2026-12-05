@@ -62,5 +62,5 @@ learning." It also says what the surface would show: "An intervention
 can have little immediate utility but substantial off-target
 developmental effects." A's plot is labelled "Hypothetical values, not
 experimental results." The lead filed in this batch on pricing
-representational amendments (LEAD-tmp85ihs) would measure on this
+representational amendments ([LEAD-tmp85ihs](../leads.d/LEAD-tmp85ihs.md)) would measure on this
 surface. The term is unchanged. The wording is A's (ChatGPT, at A8 of the exchange "Universal Memory Schema Argument"), reported by the assistant (Claude, in this session); adopting it is the owner's call. No status change.

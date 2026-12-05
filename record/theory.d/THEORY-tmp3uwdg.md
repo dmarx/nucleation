@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmp3uwdg: Learning where to segment a sequence makes a hierarchical transformer faster and better than pooling fixed-length segments
 
-Nawrot, Chorowski, Łańcucki and Ponti (2023), Proceedings of the 61st Annual Meeting of the ACL, 6403-6417 (LIT-tmp85u2b).
+Nawrot, Chorowski, Łańcucki and Ponti (2023), Proceedings of the 61st Annual Meeting of the ACL, 6403-6417 ([LIT-tmp85u2b](../literature.d/LIT-tmp85u2b.md)).
 
 ## The account, as expected
 
@@ -57,11 +57,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-tmpv33l7: a uniform allocation of resolution
+It corroborates [CLAIM-tmpv33l7](../claims.d/CLAIM-tmpv33l7.md): a uniform allocation of resolution
 over the sequence (fixed-length pooling) is beaten, at like compute, by one
 that follows the content. Segmentation becomes part of what is learned
 rather than a preprocessing step fixed in advance, which is the
-developmental strand the exchange carries to tokenizers (CLAIM-1639). No
+developmental strand the exchange carries to tokenizers ([CLAIM-1639](../claims.d/CLAIM-1639.md)). No
 new claim of this filing rests on it.
 
 ## What it does not show

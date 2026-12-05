@@ -32,7 +32,7 @@ summary: >-
   A5 §4.3 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), from a 2025 study in which Llama-3.1's vocabulary of about
   128,000 entries still fragments medical terms. A draws the memory
-  analogue itself. It bears on the owner's CLAIM-1611 (a schema evolved
+  analogue itself. It bears on the owner's [CLAIM-1611](CLAIM-1611.md) (a schema evolved
   for someone else's problem is likely inadequate) as one of its
   mechanisms. The wording is A's (ChatGPT, at A5 of the exchange "Universal
   Memory Schema Argument"); adopting it is the owner's call.
@@ -43,7 +43,7 @@ summary: >-
 
 ## The claim
 
-A5 §4.3, after the 2025 study (CASE-tmp0s9nc): "This establishes an
+A5 §4.3, after the 2025 study ([CASE-tmp0s9nc](../cases.d/CASE-tmp0s9nc.md)): "This establishes an
 important distinction between **representational capacity and
 representational allocation**. Increasing the total capacity of a
 vocabulary does not ensure that the available capacity is allocated to
@@ -54,10 +54,10 @@ poorly organized for a particular intellectual collaboration."
 
 ## Where the record stands
 
-CLAIM-535 (Active) says which distinctions must be made legible depends on
+[CLAIM-535](CLAIM-535.md) (Active) says which distinctions must be made legible depends on
 the action taken, so no size of observation settles adequacy by itself;
 this claim is the budgeted form, for a representation whose units are
-finite and chosen in advance. CLAIM-1611 (the owner's, Proposed) says a
+finite and chosen in advance. [CLAIM-1611](CLAIM-1611.md) (the owner's, Proposed) says a
 memory organized by an ontology evolved for someone else's problem is
 likely inadequate; misallocation is one way that happens. Not held before:
 no entry separates capacity from allocation.

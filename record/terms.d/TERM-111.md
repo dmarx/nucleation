@@ -208,7 +208,7 @@ Its definition was edited on 2026-11-06 to place the later pastes' divisions, an
 **Two further senses, of optimality.** A3 §6, answering universal source
 coding (Ziv and Lempel, 1977, as A cites it) as "an important
 counterpoint" to the owner's thesis that no memory schema is right for
-every user (CLAIM-1611), separates "several different meanings of
+every user ([CLAIM-1611](../claims.d/CLAIM-1611.md)), separates "several different meanings of
 universality":
 
 | A's universality claim | A's status |
@@ -226,7 +226,7 @@ code, whose price A names as "a well-developed theory of redundancy: the
 cost of encoding data without already knowing its source distribution".
 The third and fourth are universality of optimality: one object best for
 every member of a class of demands or of consumers. That is the sense
-CLAIM-1611 and its neighbours deny, and it is neither expressive,
+[CLAIM-1611](../claims.d/CLAIM-1611.md) and its neighbours deny, and it is neither expressive,
 computational nor scaling. The fifth is the organizational level the
 definition's history already places.
 

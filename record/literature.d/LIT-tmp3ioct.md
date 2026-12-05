@@ -35,9 +35,9 @@ summary: >-
   construction and initializes the embeddings of new tokens, needing less
   data to match a baseline tokenizer trained on the full set, with a
   reported 13% gain in micro-F1 for automated clinical coding. Unverified
-  until read. It bears on CLAIM-761, that a stabilized constraint can be
+  until read. It bears on [CLAIM-761](../claims.d/CLAIM-761.md), that a stabilized constraint can be
   stored work, since organization done by human experts is said to reduce
-  the task learning later needed, and on CLAIM-1611, which the exchange
+  the task learning later needed, and on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange
   extends to tokenizers.
 ---
 
@@ -57,7 +57,7 @@ Deferred. Unread, it grounds nothing. In A4 and A5: K-Tokeniser builds
 knowledge from clinical ontologies into vocabulary construction and
 initializes the embeddings of new tokens, needing less data to match a
 baseline tokenizer trained on the full set, with a reported 13% gain in
-micro-F1 for automated clinical coding. It bears on CLAIM-761, that a
+micro-F1 for automated clinical coding. It bears on [CLAIM-761](../claims.d/CLAIM-761.md), that a
 stabilized constraint can be stored work, since organization done by human
 experts is said to reduce the task learning later needed, and on
-CLAIM-1611, which the exchange extends to tokenizers.
+[CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange extends to tokenizers.

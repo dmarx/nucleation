@@ -275,7 +275,7 @@ tokenizers.
 It supports this claim's qualified form, a scalar once task, costs and
 purposes are declared (the note of 2026-11-23), and adds nothing against
 it. Its "learnability" and "transfer" are this claim's developmental
-frontier under other names; "amendment cost" is CLAIM-1639's developmental
+frontier under other names; "amendment cost" is [CLAIM-1639](CLAIM-1639.md)'s developmental
 adequacy. Only one conflict is shown, compression against downstream
 performance; the others are asserted. No change proposed. The note is the
 assistant's (Claude, in this session); adopting it is the owner's call.

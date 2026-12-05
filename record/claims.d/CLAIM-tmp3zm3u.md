@@ -91,13 +91,13 @@ over three decades of n, as n^(−1/3) says.
 
 ## Where it stands
 
-- CLAIM-825 holds the same pattern for effective dimension: more data
+- [CLAIM-825](CLAIM-825.md) holds the same pattern for effective dimension: more data
   resolve more Fisher directions. This is the histogram's instance, a
   different mechanism with the same direction.
 - **What it does not reach.** A calls it a precedent for the
   developmental argument. In this result, though, the optimum moves
   because the sample grows. The target and the objective stay fixed. In
-  CLAIM-1639 a schema becomes inadequate because its use brings about
+  [CLAIM-1639](CLAIM-1639.md) a schema becomes inadequate because its use brings about
   demands that were not there before, so the objective itself moves. The
   histogram shows that adequacy can be indexed by resources. It does not
   show that it can be indexed by demands that arise through use. That

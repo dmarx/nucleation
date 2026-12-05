@@ -33,8 +33,8 @@ summary: >-
   more accurately in linguistic terms did not improve named entity
   recognition, entity linking or masked language modelling, which A4 reads
   as separating linguistic from operational adequacy. Unverified until
-  read. It bears, as a qualification, on CLAIM-1611, which the exchange
-  extends to tokenizers, and on CLAIM-455, that legibility is ordered only
+  read. It bears, as a qualification, on [CLAIM-1611](../claims.d/CLAIM-1611.md), which the exchange
+  extends to tokenizers, and on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is ordered only
   per task.
 ---
 
@@ -54,6 +54,6 @@ Deferred. Unread, it grounds nothing. In A4, as a counterexample that
 qualifies the argument: segmenting biomedical terms more accurately in
 linguistic terms did not improve named entity recognition, entity linking
 or masked language modelling, which A4 reads as separating linguistic from
-operational adequacy. It bears, as a qualification, on CLAIM-1611, which
-the exchange extends to tokenizers, and on CLAIM-455, that legibility is
+operational adequacy. It bears, as a qualification, on [CLAIM-1611](../claims.d/CLAIM-1611.md), which
+the exchange extends to tokenizers, and on [CLAIM-455](../claims.d/CLAIM-455.md), that legibility is
 ordered only per task.
