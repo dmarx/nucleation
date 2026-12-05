@@ -1,8 +1,10 @@
 ---
 number: 2465
-status: Proposed
+status: Superseded
 formerly:
 - THEORY-tmpwcqeh
+superseded_by:
+- THEORY-2448
 promote_when: >-
   A reading of the work confirms that Colas and colleagues argue for
   autotelic agents that internalize language and culture to represent,
@@ -16,7 +18,16 @@ statement: >-
   goals, to imagine new goals by composition and to take in social
   guidance, and they propose such Vygotskian autotelic agents as a
   research direction
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Superseded by THEORY-2448, the reading drawn from the same work once
+    it was read. This account was anticipated before the reading, from a
+    duplicate registration of the work (LIT-3480, now superseded). The
+    owner left the reconciliation to the assistant ("reconcile how you see
+    fit"). Nothing rested on this account.
 tags:
 - learning-theory
 - agency
@@ -61,6 +72,7 @@ That the work states it, until the work is read; whatever rests on it is as prov
 The work was registered twice, as LIT-3480 and LIT-3484. LIT-3480 is
 retired as Superseded by LIT-3484, and this account's source moves with it.
 LIT-3484 has been read, and THEORY-2448 is the reading drawn from it; this
-account was anticipated before that reading. Whether to retire this account
-in THEORY-2448's favour is the owner's call. The wording is the assistant's
+account was anticipated before that reading. It is retired in THEORY-2448's
+favour, which states the same account from the reading and carries its
+bearings. The wording is the assistant's
 (Claude, in this session).
