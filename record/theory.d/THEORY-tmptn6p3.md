@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmptn6p3: Capitalism depletes the social reproduction it depends on
 
-Fraser (2016), New Left Review II/100, LIT-tmp6olyt.
+Fraser (2016), New Left Review II/100, [LIT-tmp6olyt](../literature.d/LIT-tmp6olyt.md).
 
 ## The account, as expected
 
@@ -61,14 +61,14 @@ the record expects to find. It is not quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It gives support to CLAIM-tmp43hv9, which A drew from this paper: an
+It gives support to [CLAIM-tmp43hv9](../claims.d/CLAIM-tmp43hv9.md), which A drew from this paper: an
 organization, here an economy, that reproduces its own constitutive forms
 while depleting capacities it does not produce and on which it depends. As A
 drew the claim from the work, the lead may judge this reading the claim's
-ground rather than independent support; if so, CLAIM-tmp43hv9 names this
+ground rather than independent support; if so, [CLAIM-tmp43hv9](../claims.d/CLAIM-tmp43hv9.md) names this
 THEORY in its grounds and the corroborates line here should go.
 
-It also bears on CLAIM-952: like a nucleus that repairs without producing,
+It also bears on [CLAIM-952](../claims.d/CLAIM-952.md): like a nucleus that repairs without producing,
 an economy that draws on a supply of capacities it does not make never frees
 itself from that supply.
 

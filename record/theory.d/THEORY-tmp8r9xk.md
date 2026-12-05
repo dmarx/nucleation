@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmp8r9xk: In reaction networks, the species sets that can go extinct together are autocatalytic
 
-Deshpande and Gopalkrishnan (2014), Bulletin of Mathematical Biology 76(10), 2570-2595, LIT-tmprlskm.
+Deshpande and Gopalkrishnan (2014), Bulletin of Mathematical Biology 76(10), 2570-2595, [LIT-tmprlskm](../literature.d/LIT-tmprlskm.md).
 
 ## The account, as expected
 
@@ -56,14 +56,14 @@ from the work, which is unread.
 
 ## Bearing on the record
 
-With LIT-tmp8gsop it is what LEAD-tmpt54pv sets against CLAIM-516: here the
+With [LIT-tmp8gsop](../literature.d/LIT-tmp8gsop.md) it is what [LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md) sets against [CLAIM-516](../claims.d/CLAIM-516.md): here the
 sets whose loss is irreversible are the self-producing ones, so the same
 structure that lets a set sustain itself is the structure through which it
 can be lost together, which is the reaction-network counterpart of
-CLAIM-516's claim that removing a feedback edge set extinguishes every
+[CLAIM-516](../claims.d/CLAIM-516.md)'s claim that removing a feedback edge set extinguishes every
 capacity.
 
-It bears on QUESTION-tmppb3lo by giving autocatalysis a precise, checkable
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) by giving autocatalysis a precise, checkable
 definition, against which the question's catalytic closure can be stated.
 
 ## What it does not show
@@ -76,4 +76,4 @@ the exact split between draining and self-replicating siphons, are recalled
 here only in outline and are to be taken from the paper. Their autocatalysis
 is stoichiometric, of species producing species; catalysis in the sense of a
 constraint acting without being consumed is not the same notion, and
-QUESTION-tmppb3lo turns on that difference.
+[QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) turns on that difference.

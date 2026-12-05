@@ -13,13 +13,13 @@
 
   The registrars also filed 36 expected readings and two documented
   cases, all unread.
-- **A distinction** (DISTINCTION-tmp0rmwg): supplied, self-maintaining and
+- **A distinction** ([DISTINCTION-tmp0rmwg](record/distinctions.d/DISTINCTION-tmp0rmwg.md)): supplied, self-maintaining and
   organizationally closed structures differ by the architecture of
   constraint production.
-- **A claim** (CLAIM-tmp43hv9): reproducing an organization need not
+- **A claim** ([CLAIM-tmp43hv9](record/claims.d/CLAIM-tmp43hv9.md)): reproducing an organization need not
   maintain its conditions.
-- **Two leads**: on reaction-network persistence (LEAD-tmpt54pv) and on
-  structural identifiability (LEAD-tmp0k1j3).
+- **Two leads**: on reaction-network persistence ([LEAD-tmpt54pv](record/leads.d/LEAD-tmpt54pv.md)) and on
+  structural identifiability ([LEAD-tmp0k1j3](record/leads.d/LEAD-tmp0k1j3.md)).
 
 ### Changed
 

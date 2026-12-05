@@ -36,7 +36,7 @@ summary: >-
 
 # THEORY-tmputyan: Reflexive law regulates the self-regulation of social systems rather than conduct
 
-Teubner (1983), Law & Society Review 17(2), 239-285, LIT-tmptawnv.
+Teubner (1983), Law & Society Review 17(2), 239-285, [LIT-tmptawnv](../literature.d/LIT-tmptawnv.md).
 
 ## The account, as expected
 
@@ -53,7 +53,7 @@ expects to find. It is not quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It is a legal counterpart of the order THEORY-2221 describes in biology,
+It is a legal counterpart of the order [THEORY-2221](THEORY-2221.md) describes in biology,
 regulation as control over the regime of the processes it governs rather
 than one of them. A's table of first-, second- and third-order constraints
 in the exchange is A's abstraction, not Teubner's, and the reading should

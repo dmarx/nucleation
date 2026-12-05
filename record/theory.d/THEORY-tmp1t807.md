@@ -36,7 +36,7 @@ summary: >-
 
 # THEORY-tmp1t807: In a self-replacing economy, prices follow from the methods of production and one distributive variable
 
-Sraffa (1960), Production of Commodities by Means of Commodities, Cambridge University Press, LIT-tmpcgpx7.
+Sraffa (1960), Production of Commodities by Means of Commodities, Cambridge University Press, [LIT-tmpcgpx7](../literature.d/LIT-tmpcgpx7.md).
 
 ## The account, as expected
 
@@ -56,7 +56,7 @@ record expects to find. It is not quoted from the work, which is unread.
 ## Bearing on the record
 
 It is A's example of a productive network that must reproduce its own means
-of production, beside CLAIM-516's production cycle. The economy's
+of production, beside [CLAIM-516](../claims.d/CLAIM-516.md)'s production cycle. The economy's
 self-replacement is a condition on the input-output matrix, not on how the
 inputs are made; A's caution in the exchange, that this does not by itself
 establish autonomy or closure, stands.

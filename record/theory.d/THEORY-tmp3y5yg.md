@@ -34,7 +34,7 @@ summary: >-
 
 # THEORY-tmp3y5yg: Only commodities that enter the production of every commodity govern prices and the rate of profit
 
-Sraffa (1960), Production of Commodities by Means of Commodities, Cambridge University Press, LIT-tmpcgpx7.
+Sraffa (1960), Production of Commodities by Means of Commodities, Cambridge University Press, [LIT-tmpcgpx7](../literature.d/LIT-tmpcgpx7.md).
 
 ## The account, as expected
 
@@ -52,11 +52,11 @@ which is unread.
 
 Read as a production graph, the basics are the strongly connected part of
 the economy, each produced with the help of every other, and the non-basics
-hang from it without feeding back. That is the shape CLAIM-516 gives a
+hang from it without feeding back. That is the shape [CLAIM-516](../claims.d/CLAIM-516.md) gives a
 system of capacities under turnover: what persists sits on a production
 cycle, and what hangs from the cycle persists only through it. Whether the
 parallel is more than a parallel is a question for the reading, and
-LEAD-tmpt54pv's comparison of structural persistence results could take it
+[LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md)'s comparison of structural persistence results could take it
 in.
 
 ## What it does not show
@@ -64,6 +64,6 @@ in.
 That the work states it, until the work is read; whatever rests on it is as
 provisional as it is.
 
-The economic system is not under turnover in CLAIM-516's sense, and prices
+The economic system is not under turnover in [CLAIM-516](../claims.d/CLAIM-516.md)'s sense, and prices
 are not capacities; the account supports the shape of the parallel, not a
 claim about organisms.

@@ -37,7 +37,7 @@ summary: >-
 
 # THEORY-tmp3xc7z: The immune system responds to sudden change in molecular motifs, not to non-self
 
-Pradeu, Jaeger and Vivier (2013), Nature Reviews Immunology 13(10), 764-769, LIT-tmpby6px.
+Pradeu, Jaeger and Vivier (2013), Nature Reviews Immunology 13(10), 764-769, [LIT-tmpby6px](../literature.d/LIT-tmpby6px.md).
 
 ## The account, as expected
 
@@ -55,14 +55,14 @@ from the work, which is unread.
 
 ## Bearing on the record
 
-It bears on TERM-088, individuation in the constitutive sense: on this
+It bears on [TERM-088](../terms.d/TERM-088.md), individuation in the constitutive sense: on this
 account the boundary the immune system maintains is drawn by the history of
 interaction, not by origin, so what belongs to the organism is fixed by
 integration rather than by provenance. It is a well-known biological case of
-a boundary the organism makes, beside CLAIM-194's point that a coupling
+a boundary the organism makes, beside [CLAIM-194](../claims.d/CLAIM-194.md)'s point that a coupling
 criterion alone cannot tell such a boundary from an imposed one. The record
-holds Pradeu's book on the same theme, LIT-1227, and the related reading
-THEORY-tmpwmnc0.
+holds Pradeu's book on the same theme, [LIT-1227](../literature.d/LIT-1227.md), and the related reading
+[THEORY-tmpwmnc0](THEORY-tmpwmnc0.md).
 
 ## What it does not show
 

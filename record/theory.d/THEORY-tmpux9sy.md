@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmpux9sy: A cell's self-manufacture closes through three reciprocally dependent kinds of cause, one of them uncatalysed self-assembly
 
-Hofmeyr (2021), Biosystems 207, 104463, LIT-tmpsjxq7.
+Hofmeyr (2021), Biosystems 207, 104463, [LIT-tmpsjxq7](../literature.d/LIT-tmpsjxq7.md).
 
 ## The account, as expected
 
@@ -60,12 +60,12 @@ quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmppb3lo: on Hofmeyr's model, closure is reached not by
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): on Hofmeyr's model, closure is reached not by
 catalysis alone but by catalysis together with a non-catalytic step,
 spontaneous assembly, so a set closed only under catalysis would lack part
 of what closes the cell. That is a candidate for the additional architecture
-the question asks about. It is one of the formal works LEAD-tmpprt7l would
-set against CLAIM-516, whose production cycle it would refine into kinds of
+the question asks about. It is one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would
+set against [CLAIM-516](../claims.d/CLAIM-516.md), whose production cycle it would refine into kinds of
 production.
 
 ## What it does not show

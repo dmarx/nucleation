@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmpkkngj: A reaction network whose every siphon contains a conserved set is persistent
 
-Angeli, De Leenheer and Sontag (2007), Mathematical Biosciences 210(2), 598-618, LIT-tmp8gsop.
+Angeli, De Leenheer and Sontag (2007), Mathematical Biosciences 210(2), 598-618, [LIT-tmp8gsop](../literature.d/LIT-tmp8gsop.md).
 
 ## The account, as expected
 
@@ -56,14 +56,14 @@ quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It is the first of the works LEAD-tmpt54pv sets against CLAIM-516. A siphon
+It is the first of the works [LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md) sets against [CLAIM-516](../claims.d/CLAIM-516.md). A siphon
 is a set closed under its own production: the species in it are made only
-from species in it. CLAIM-516 says a capacity that persists under turnover
+from species in it. [CLAIM-516](../claims.d/CLAIM-516.md) says a capacity that persists under turnover
 needs a production cycle among its ancestors; a siphon is a structural
 object of the same kind on the other side, the sets whose loss is
 irreversible. The correspondence is the lead's to check, not this reading's.
 
-It also bears on the irreversible outage of CLAIM-604: a structure whose
+It also bears on the irreversible outage of [CLAIM-604](../claims.d/CLAIM-604.md): a structure whose
 producing set is a siphon, once emptied, is not relit by restoring the
 inputs, which is the reaction-network form of an outage after which
 restoring the supply does not relight.
@@ -75,5 +75,5 @@ provisional as it is.
 
 The condition is sufficient, not necessary; and persistence in this sense is
 about species amounts, not about constraints or capacities, so carrying it
-over to CLAIM-516's production graph is a translation the record would have
+over to [CLAIM-516](../claims.d/CLAIM-516.md)'s production graph is a translation the record would have
 to justify.

@@ -40,7 +40,7 @@ summary: >-
 
 # THEORY-tmppm0jb: A living cell is a self-fabricating factory closed to efficient causation
 
-Hofmeyr (2007), in Boogerd, Bruggeman, Hofmeyr and Westerhoff (eds.), Systems Biology: Philosophical Foundations, Elsevier, LIT-tmprvb3t.
+Hofmeyr (2007), in Boogerd, Bruggeman, Hofmeyr and Westerhoff (eds.), Systems Biology: Philosophical Foundations, Elsevier, [LIT-tmprvb3t](../literature.d/LIT-tmprvb3t.md).
 
 ## The account, as expected
 
@@ -58,16 +58,16 @@ unread.
 
 ## Bearing on the record
 
-It gives independent support to CLAIM-516: a cell whose every catalyst turns
+It gives independent support to [CLAIM-516](../claims.d/CLAIM-516.md): a cell whose every catalyst turns
 over persists only because those catalysts are produced in a cycle among
-themselves, which is the production cycle CLAIM-516 says persistence needs.
+themselves, which is the production cycle [CLAIM-516](../claims.d/CLAIM-516.md) says persistence needs.
 
-It bears on QUESTION-tmppb3lo: Hofmeyr's closure is closure of catalysis
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): Hofmeyr's closure is closure of catalysis
 together with what keeps the catalysts made, and the reading is evidence on
 whether catalytic closure is all organizational closure needs. It is one of
-the works LEAD-tmpprt7l would set against the record's account, and a
+the works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's account, and a
 biochemical instance of the organizationally closed kind in
-DISTINCTION-tmp0rmwg.
+[DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md).
 
 ## What it does not show
 

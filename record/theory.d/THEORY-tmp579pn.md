@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmp579pn: A chemically fuelled gel exists only while fuel is consumed, and refuelling restores it
 
-Boekhoven, Hendriksen, Koper, Eelkema and van Esch (2015), Science 349(6252), 1075-1079, LIT-tmp6sdmt.
+Boekhoven, Hendriksen, Koper, Eelkema and van Esch (2015), Science 349(6252), 1075-1079, [LIT-tmp6sdmt](../literature.d/LIT-tmp6sdmt.md).
 
 ## The account, as expected
 
@@ -60,17 +60,17 @@ It is not quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It gives independent support to the second half of CLAIM-604: here the
+It gives independent support to the second half of [CLAIM-604](../claims.d/CLAIM-604.md): here the
 building blocks are activated at a rate set by the fuel alone, whatever the
-state of the fibres, and, as CLAIM-604 says of supply-set repair, the
+state of the fibres, and, as [CLAIM-604](../claims.d/CLAIM-604.md) says of supply-set repair, the
 material has no outage after which restoring the supply fails to rebuild it.
 It does not bear on the first half, the ignition point of flux-repaired
 structures, which needs repair proportional to the intact share.
 
-It is an instance of the supplied kind in DISTINCTION-tmp0rmwg: the
+It is an instance of the supplied kind in [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md): the
 structure is kept in being by a fuel cycle it does not influence, and so is
-the laboratory foil to a flame. CASE-tmp78nrg holds it as a case. Its
-relation to CLAIM-952, whose repair never frees a nucleus from supply, is
+the laboratory foil to a flame. [CASE-tmp78nrg](../cases.d/CASE-tmp78nrg.md) holds it as a case. Its
+relation to [CLAIM-952](../claims.d/CLAIM-952.md), whose repair never frees a nucleus from supply, is
 that nothing here repairs anything: the material simply follows its supply.
 
 ## What it does not show

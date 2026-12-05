@@ -37,7 +37,7 @@ summary: >-
 
 # THEORY-tmpxbtw0: A distributed system can return to legitimate states from any state by local rules alone
 
-Dijkstra (1974), Communications of the ACM 17(11), 643-644, LIT-tmp5o51e.
+Dijkstra (1974), Communications of the ACM 17(11), 643-644, [LIT-tmp5o51e](../literature.d/LIT-tmp5o51e.md).
 
 ## The account, as expected
 
@@ -56,18 +56,18 @@ unread.
 
 ## Bearing on the record
 
-It gives independent support to CLAIM-566: a self-stabilizing ring
+It gives independent support to [CLAIM-566](../claims.d/CLAIM-566.md): a self-stabilizing ring
 regenerates its legitimate configuration after any disturbance of state, yet
 produces none of the rules that make it do so, which are fixed from outside
 by design; regeneration is achieved without closure. It is A's negative
 control for organizational autonomy in the exchange.
 
-It is also an instance of the construction behind CLAIM-522: recovery from
+It is also an instance of the construction behind [CLAIM-522](../claims.d/CLAIM-522.md): recovery from
 every perturbation of state, with the maintaining law supplied rather than
 produced, so that recovery alone does not locate where maintenance is
 realized.
 
-The lead removed this reading's `corroborates` edge to CLAIM-566 on 2026-12-05: self-stabilization regenerates a legitimate state under rules fixed from outside, which is CLAIM-566's regeneration without closure in another medium, so it is an analogy, and under the read-and-file skill an analogy gets a note and no edge (as CLAIM-566's own dated note of 2026-12-05 says).
+The lead removed this reading's `corroborates` edge to [CLAIM-566](../claims.d/CLAIM-566.md) on 2026-12-05: self-stabilization regenerates a legitimate state under rules fixed from outside, which is [CLAIM-566](../claims.d/CLAIM-566.md)'s regeneration without closure in another medium, so it is an analogy, and under the read-and-file skill an analogy gets a note and no edge (as [CLAIM-566](../claims.d/CLAIM-566.md)'s own dated note of 2026-12-05 says).
 
 ## What it does not show
 
@@ -76,4 +76,4 @@ provisional as it is.
 
 Self-stabilization concerns the convergence of a configuration under fixed
 transition rules; it says nothing about systems whose rules turn over, so it
-supports CLAIM-566 only on its side of regeneration without closure.
+supports [CLAIM-566](../claims.d/CLAIM-566.md) only on its side of regeneration without closure.

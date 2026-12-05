@@ -38,7 +38,7 @@ summary: >-
 
 # THEORY-tmp82rog: Accurate self-reproduction is possible under no-design laws if they allow digital information media
 
-Marletto (2015), Journal of the Royal Society Interface 12(104), 20141226, LIT-tmpfp6p3.
+Marletto (2015), Journal of the Royal Society Interface 12(104), 20141226, [LIT-tmpfp6p3](../literature.d/LIT-tmpfp6p3.md).
 
 ## The account, as expected
 
@@ -59,11 +59,11 @@ quoted from the work, which is unread.
 ## Bearing on the record
 
 It is the constructor-theoretic account of life beside the record's
-constructor-theoretic claims about information (CLAIM-1037, CLAIM-1161),
-which turn on Deutsch and Marletto's account of information (LIT-1663). Its
+constructor-theoretic claims about information ([CLAIM-1037](../claims.d/CLAIM-1037.md), [CLAIM-1161](../claims.d/CLAIM-1161.md)),
+which turn on Deutsch and Marletto's account of information ([LIT-1663](../literature.d/LIT-1663.md)). Its
 constructor, which performs a task and keeps the capacity to do so, is the
 analogue A drew of a maintained productive capacity; whether a
-self-reproducer, on this account, has the production cycle CLAIM-516
+self-reproducer, on this account, has the production cycle [CLAIM-516](../claims.d/CLAIM-516.md)
 requires is a question for the reading, since the vehicle and the replicator
 each take part in making the other.
 

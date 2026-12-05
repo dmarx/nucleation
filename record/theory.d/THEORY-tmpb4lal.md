@@ -37,7 +37,7 @@ summary: >-
 
 # THEORY-tmpb4lal: Culture evolves through entrenched scaffolds that each generation develops within
 
-Wimsatt and Griesemer (2007), in Sansom and Brandon (eds.), Integrating Evolution and Development, MIT Press, LIT-tmpg9l3u.
+Wimsatt and Griesemer (2007), in Sansom and Brandon (eds.), Integrating Evolution and Development, MIT Press, [LIT-tmpg9l3u](../literature.d/LIT-tmpg9l3u.md).
 
 ## The account, as expected
 
@@ -56,9 +56,9 @@ not quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It is the source of the entrenchment and scaffolding that CLAIM-531 says do
+It is the source of the entrenchment and scaffolding that [CLAIM-531](../claims.d/CLAIM-531.md) says do
 not by themselves give closure: a scaffold supplied from outside and later
-withdrawn is the root of an acyclic order, which persists, on CLAIM-531,
+withdrawn is the root of an acyclic order, which persists, on [CLAIM-531](../claims.d/CLAIM-531.md),
 only while something outside supplies its core. The reading would show
 whether the account treats any reproduced scaffold as maintained by the
 structures it supports, which is what closure would add.
@@ -73,4 +73,4 @@ provisional as it is.
 
 The account is programmatic and its case material is illustrative; it does
 not set out conditions under which an entrenched structure is
-self-producing, and so cannot of itself settle CLAIM-531.
+self-producing, and so cannot of itself settle [CLAIM-531](../claims.d/CLAIM-531.md).

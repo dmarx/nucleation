@@ -39,7 +39,7 @@ summary: >-
 
 # THEORY-tmp14hf2: Every autocatalytic network contains one of five kinds of minimal autocatalytic core
 
-Blokhuis, Lacoste and Nghe (2020), Proceedings of the National Academy of Sciences 117(41), LIT-tmpezviu.
+Blokhuis, Lacoste and Nghe (2020), Proceedings of the National Academy of Sciences 117(41), [LIT-tmpezviu](../literature.d/LIT-tmpezviu.md).
 
 ## The account, as expected
 
@@ -58,11 +58,11 @@ from the work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmppb3lo, and is one of the works LEAD-tmpt54pv sets
-against CLAIM-516. Autocatalysis, on this account, includes the one-reaction
-core, a species that makes more of itself; CLAIM-516 holds that a one-member
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), and is one of the works [LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md) sets
+against [CLAIM-516](../claims.d/CLAIM-516.md). Autocatalysis, on this account, includes the one-reaction
+core, a species that makes more of itself; [CLAIM-516](../claims.d/CLAIM-516.md) holds that a one-member
 cycle is not closure. So if the classification is right, catalytic closure
-in the stoichiometric sense admits cases that CLAIM-516 does not count as
+in the stoichiometric sense admits cases that [CLAIM-516](../claims.d/CLAIM-516.md) does not count as
 closure, which is one way the question could be answered in the negative.
 
 ## What it does not show

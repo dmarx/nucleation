@@ -42,7 +42,7 @@ summary: >-
 
 # THEORY-tmpcgnra: A network's transfer function does not fix its internal structure without prior structural knowledge
 
-Gonçalves and Warnick (2008), IEEE Transactions on Automatic Control 53(7), 1670-1674, LIT-tmpr0w9p.
+Gonçalves and Warnick (2008), IEEE Transactions on Automatic Control 53(7), 1670-1674, [LIT-tmpr0w9p](../literature.d/LIT-tmpr0w9p.md).
 
 ## The account, as expected
 
@@ -61,19 +61,19 @@ work, which is unread.
 
 ## Bearing on the record
 
-It gives independent support to CLAIM-414: two networks that agree in every
+It gives independent support to [CLAIM-414](../claims.d/CLAIM-414.md): two networks that agree in every
 input-output trajectory can differ in internal structure, and the difference
 is exposed only by specified interventions, inputs aimed at single nodes,
 not by passive observation of the matched behaviour.
 
-It bears on QUESTION-086, whose paired systems match in behaviour: it is a
+It bears on [QUESTION-086](../questions.d/QUESTION-086.md), whose paired systems match in behaviour: it is a
 theorem of that form for linear networks, saying which interventions
-suffice. It is the work LEAD-tmp0k1j3 sets against CLAIM-522, whose state
+suffice. It is the work [LEAD-tmp0k1j3](../leads.d/LEAD-tmp0k1j3.md) sets against [CLAIM-522](../claims.d/CLAIM-522.md), whose state
 interventions cannot locate maintenance while interventions on production
 mechanisms can; whether node-targeted inputs correspond to interventions on
 mechanisms is the lead's question.
 
-The lead removed this reading's `corroborates` edge to CLAIM-414 on 2026-12-05: a non-identifiability result for linear networks parallels CLAIM-414's matched trajectories, but concerns wiring, not which process maintains a constraint, so it is an analogy, and under the read-and-file skill an analogy gets a note and no edge (as CLAIM-522's dated note of 2026-12-05 says of the same result).
+The lead removed this reading's `corroborates` edge to [CLAIM-414](../claims.d/CLAIM-414.md) on 2026-12-05: a non-identifiability result for linear networks parallels [CLAIM-414](../claims.d/CLAIM-414.md)'s matched trajectories, but concerns wiring, not which process maintains a constraint, so it is an analogy, and under the read-and-file skill an analogy gets a note and no edge (as [CLAIM-522](../claims.d/CLAIM-522.md)'s dated note of 2026-12-05 says of the same result).
 
 ## What it does not show
 
