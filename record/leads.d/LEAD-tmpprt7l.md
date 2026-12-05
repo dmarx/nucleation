@@ -27,7 +27,7 @@ summary: >-
   The wording of the plan is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmpjqdpx LIT-tmp7e7uu LIT-tmp5pq6y LIT-1030 LIT-tmpuhygw THEORY-tmppn5si THEORY-tmpglv7r — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: LIT-tmpjqdpx LIT-tmp7e7uu LIT-tmp5pq6y LIT-1030 LIT-tmpuhygw THEORY-tmppn5si THEORY-2443 — Deferred, Unfetched, Proposed or new; entries this filing cites as open -->
 
 # LEAD-tmpprt7l: Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure
 
@@ -40,7 +40,7 @@ control ([LIT-tmp5pq6y](../literature.d/LIT-tmp5pq6y.md), expected reading [THEO
 work beyond the paper the record holds ([LIT-582](../literature.d/LIT-582.md)), and set each against the
 record's formal results: the production-cycle result ([CLAIM-516](../claims.d/CLAIM-516.md)), the slow
 and fast dependences of closure ([CLAIM-395](../claims.d/CLAIM-395.md)), and the reading of Segura's
-first paper ([THEORY-tmpglv7r](../theory.d/THEORY-tmpglv7r.md)). For each, say whether it proves, contradicts
+first paper ([THEORY-2443](../theory.d/THEORY-2443.md)). For each, say whether it proves, contradicts
 or generalizes a result the record holds, and whether its probes would serve
 [QUESTION-086](../questions.d/QUESTION-086.md), telling apart two systems with matching behaviour by whether
 their own processes produce their constraints.

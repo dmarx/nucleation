@@ -30,7 +30,7 @@ summary: >-
   doi:10.1016/j.biosystems.2026.105978, PMID 42874835. The survey says
   it treats context-dependent repair, transport and empirical
   diagnostics, continuing the topos-theoretic account of autopoiesis of
-  [LIT-tmpuoxsv](LIT-tmpuoxsv.md); unverified until read.
+  [LIT-3515](LIT-3515.md); unverified until read.
 ---
 
 # LIT-tmp7e7uu: Viability-localized autopoiesis II: Context-indexed repair transport and empirical diagnostics
@@ -39,4 +39,4 @@ Segura (2026), BioSystems 270, article 105978, doi:10.1016/j.biosystems.2026.105
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because it is the third of Segura's 2026 papers, with [LIT-tmpuoxsv](LIT-tmpuoxsv.md) and [LIT-1030](LIT-1030.md), which the record holds.
+Registered Deferred, unread. Here because it is the third of Segura's 2026 papers, with [LIT-3515](LIT-3515.md) and [LIT-1030](LIT-1030.md), which the record holds.

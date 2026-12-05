@@ -39,7 +39,7 @@ summary: >-
   pasted on 2026-12-05. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmpyr8g2 TERM-tmpsds9h TERM-tmpziy7v — Deferred, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: LIT-tmpyr8g2 TERM-241 TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-tmpjtw3p: Behaviour may have preceded and shaped the origin of organisms
 
@@ -61,8 +61,8 @@ work, which is unread.
 
 ## Bearing on the record
 
-It puts something like adaptivity ([TERM-tmpsds9h](../terms.d/TERM-tmpsds9h.md)) before full
-self-production ([TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md)) in time, which matters for [QUESTION-399](../questions.d/QUESTION-399.md): a
+It puts something like adaptivity ([TERM-241](../terms.d/TERM-241.md)) before full
+self-production ([TERM-249](../terms.d/TERM-249.md)) in time, which matters for [QUESTION-399](../questions.d/QUESTION-399.md): a
 partial organization might become self-maintaining by behaving before it
 produces its own boundary.
 
