@@ -28,9 +28,9 @@ summary: >-
   glosses it: "A separation between objective fidelity and
   organizational adequacy." Filed at the owner's word of 2026-12-05
   ("let's also attach publication leads to the items and results where
-  we've demonstrated novelty"), as an application of ADR-tmpyaxqj.
+  we've demonstrated novelty"), as an application of [ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md).
   Priority is left unset: A's tiers are not the shortlist the backlog
-  was seeded from (ADR-tmpd32ny). The wording of the plan is the
+  was seeded from ([ADR-tmpd32ny](../decisions.d/ADR-tmpd32ny.md)). The wording of the plan is the
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
@@ -40,16 +40,16 @@ summary: >-
 
 ## What it would do
 
-Draft a paper stating CLAIM-1357, that aligning each component does not
+Draft a paper stating [CLAIM-1357](../claims.d/CLAIM-1357.md), that aligning each component does not
 align what they compose, by its counterexamples and the conditions they hold
-under, with CLAIM-1606's six questions as the frame that separates fidelity
+under, with [CLAIM-1606](../claims.d/CLAIM-1606.md)'s six questions as the frame that separates fidelity
 to an objective from the adequacy of an organization. Keep it independent of
 the thesis of the work organizational-origins-of-misalignment, as A asks.
 Follow the write-manuscript skill.
 
 ## What is not yet settled
 
-Novelty is not yet shown. A's P2 survey of alignment discourse, LEAD-343, is
+Novelty is not yet shown. A's P2 survey of alignment discourse, [LEAD-343](LEAD-343.md), is
 to "separate intellectual provenance, convergence, and the project's
 remaining distinctive contribution", and this lead presupposes it. Which
 counterexamples the record holds in a checkable form is the outline's first
