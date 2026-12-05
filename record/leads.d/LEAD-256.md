@@ -6,7 +6,8 @@ formerly:
 title: 'Put the exchange''s testbeds on one organizational state, participants, contracts, capabilities, authority, monitoring and resources, whose transition returns the organization its own activity changed, with normative evaluation kept outside the monitoring it changes, so the six experiment families extend one architecture and each compares regimes matched on ordinary performance by their divergence under perturbation of the governing relationships'
 version: 3
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 - operationalization

@@ -15,7 +15,8 @@ history:
     effects of different renderings of the same sources under one
     outcome correspondence fixed across items." No other change.
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

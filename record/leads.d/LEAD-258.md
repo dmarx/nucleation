@@ -6,6 +6,7 @@ formerly:
 title: 'Test whether instructors assess understanding better from a submission with its governed collaboration record and follow-up questions than from the submission alone'
 version: 3
 stage: idea
+delegation: human
 method:
 - empirical
 history:

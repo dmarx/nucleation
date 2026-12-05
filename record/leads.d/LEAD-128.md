@@ -16,7 +16,8 @@ history:
     intensity falling with its cost". Fit to an existing data set.
     No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 - empirical

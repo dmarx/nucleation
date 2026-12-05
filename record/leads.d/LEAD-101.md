@@ -16,7 +16,8 @@ history:
     search, purposive frame); CLAIM-431: "a test nobody has run". No
     other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - historical
 - reading

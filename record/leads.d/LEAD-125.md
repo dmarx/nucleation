@@ -15,7 +15,8 @@ history:
     task is run. Their tolerance-based colouring ... is still to be
     run on Li and Webb's models." No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:

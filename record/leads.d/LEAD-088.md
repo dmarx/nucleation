@@ -6,7 +6,8 @@ formerly:
 title: 'Compare the drive profiles that interests, the expected value of control and will-organization predict for an agent resisting temptation, and estimate one for a real system'
 version: 3
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - formal
 - empirical

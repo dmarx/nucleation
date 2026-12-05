@@ -26,7 +26,8 @@ history:
     al.: "CLAIM-828's order by dependency stays untested". No other
     change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - formal

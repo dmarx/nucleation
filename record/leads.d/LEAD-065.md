@@ -21,7 +21,8 @@ history:
     no perturbation and no removal of a core unit" (NOTE-1414); only
     the source paper checked. No other change.
 stage: idea
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

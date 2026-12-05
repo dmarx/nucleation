@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmpruvpw
 title: 'Read Goodhart, Strathern, Campbell, and Manheim and Garrabrant on what governing by an indicator does'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

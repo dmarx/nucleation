@@ -6,7 +6,8 @@ formerly:
 title: 'Test formation and maintenance provenance for a maintained object richer than a scalar capacity, first in artificial agents, with interventions on the maintaining mechanism inside a declared boundary and dispositional models as the rival'
 version: 3
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - formal

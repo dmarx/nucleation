@@ -6,6 +6,7 @@ formerly:
 title: 'Simulate four constitutional organizations under changing environments, one with stable specifications and costly revision, one with concentrated executive direction, one preserving inherited relational constraints, one with differentiated authority and protected inquiry and reconfiguration pathways, measuring ordinary performance, coordination cost, continuity of commitments, upkeep, independent corrective capacity and the ability to realize legitimate revisions'
 version: 4
 stage: idea
+delegation: agent
 method:
 - formal
 history:

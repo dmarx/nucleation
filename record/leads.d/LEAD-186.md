@@ -14,7 +14,8 @@ history:
     has done this study: LEAD-186 note: IP-Adapter read; "The LoRA
     transfer test is not held". Only one work read. No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - reading
 - empirical

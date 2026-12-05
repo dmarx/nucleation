@@ -15,7 +15,8 @@ history:
     acquisition is the same fixed task, not a different one"; other
     works read "Neither bears on" it. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:

@@ -14,7 +14,8 @@ history:
     has done this study: QUESTION-274: "No work the record holds has
     run the comparison." No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

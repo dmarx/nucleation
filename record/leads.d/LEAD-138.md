@@ -6,7 +6,8 @@ formerly:
 title: 'Read the endosymbiosis primaries behind the integration question and its cases'
 version: 1
 stage: idea
-priority: high
+delegation: agent
+urgency: high
 method:
 - reading
 tags:

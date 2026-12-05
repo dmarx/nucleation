@@ -6,6 +6,7 @@ formerly:
 title: 'Test the restorative and evidential readings of shared perspective by introducing deviant content into a feed network'
 version: 3
 stage: idea
+delegation: human
 method:
 - empirical
 - operationalization

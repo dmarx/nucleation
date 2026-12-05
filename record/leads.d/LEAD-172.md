@@ -14,7 +14,8 @@ history:
     has done this study: QUESTION-275: "The prospective arm is still
     undone in the literature the record holds." No other change.
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

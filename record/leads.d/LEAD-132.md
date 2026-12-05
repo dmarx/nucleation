@@ -16,7 +16,8 @@ history:
     test drift across releases." Other cited studies unread. No
     other change.
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

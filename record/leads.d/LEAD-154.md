@@ -15,7 +15,8 @@ history:
     in per-use cost across model generations moves the break-even,
     which none of the readings above measures." No other change.
 stage: specified
-priority: high
+delegation: human
+urgency: high
 method:
 - empirical
 tags:

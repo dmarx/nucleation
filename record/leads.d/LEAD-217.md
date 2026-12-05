@@ -16,7 +16,8 @@ history:
     evidence is THEORY-1521" (a non-AI automation reading). No other
     change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

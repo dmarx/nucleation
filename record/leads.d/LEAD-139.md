@@ -16,7 +16,8 @@ history:
     predictors of human judgements of trope identity on recasts." No
     other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

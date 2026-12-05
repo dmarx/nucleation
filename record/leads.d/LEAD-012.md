@@ -15,6 +15,7 @@ history:
     checkpoint." (CASE-294, note on follow-up readings; Liu et al.
     nearest design differs in estimand). No other change.
 stage: specified
+delegation: human
 method:
 - empirical
 tags:

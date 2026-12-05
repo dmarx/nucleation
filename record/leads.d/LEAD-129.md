@@ -6,7 +6,8 @@ formerly:
 title: 'Compare institutions with and without effective means to revise their governing standards, matched on resources and independence of evidence'
 version: 3
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - historical
 history:

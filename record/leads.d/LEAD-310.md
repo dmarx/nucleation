@@ -16,7 +16,8 @@ history:
     inputs is reported." The 2026-12-04 reasoning-token extension is
     unchecked. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:

@@ -6,7 +6,8 @@ formerly:
 title: 'Read the radically open dialectical behaviour therapy works and the organizational flexibility sources'
 version: 1
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

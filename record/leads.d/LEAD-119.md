@@ -16,7 +16,8 @@ history:
     action items reach, internal against independent". No other
     change.
 stage: specified
-priority: high
+delegation: human
+urgency: high
 method:
 - empirical
 tags:

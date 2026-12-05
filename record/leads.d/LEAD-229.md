@@ -13,7 +13,8 @@ history:
     (ADR-tmp9ies6): novelty-unchecked, since nothing the record
     holds says what others have done on it. No other change.
 stage: idea
-priority: low
+delegation: agent
+urgency: low
 method:
 - operationalization
 - reading

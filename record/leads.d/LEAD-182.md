@@ -22,7 +22,8 @@ history:
     powered CbD test on pragmatic judgements has been run"; the
     lead's 2026-11-22 search found none. No other change.
 stage: idea
-priority: high
+delegation: human
+urgency: high
 method:
 - reading
 - empirical

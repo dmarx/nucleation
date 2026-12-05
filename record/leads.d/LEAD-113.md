@@ -6,7 +6,8 @@ formerly:
 title: 'Run the perspective-transplantation simulation, to tell numerical continuation, branching descent and reconstitution apart'
 version: 3
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 history:

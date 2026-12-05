@@ -15,7 +15,8 @@ history:
     al.: "neither measures a committor." Only two works; toy model.
     No other change.
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - formal

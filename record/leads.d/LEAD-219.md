@@ -8,6 +8,7 @@ title: Test whether, among organizations or models with matched relaxation spect
   modes are rather than how slow
 version: 3
 stage: idea
+delegation: human
 method:
 - formal
 - empirical

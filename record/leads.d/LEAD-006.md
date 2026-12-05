@@ -15,6 +15,7 @@ history:
     combination is not in the literature found" (LEAD-006, note of
     2026-11-19, after eight readings). No other change.
 stage: idea
+delegation: agent
 method:
 - reading
 - empirical

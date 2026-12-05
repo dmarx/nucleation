@@ -25,6 +25,7 @@ history:
     not test it." Other readings measure no per-direction
     discrimination. No other change.
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:

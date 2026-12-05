@@ -15,7 +15,8 @@ history:
     marks a different mechanism, which no held source tests on deep
     networks trained on the same data". No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

@@ -15,7 +15,8 @@ history:
     case the record holds"; Bjørnskov et al. read, "no data on
     measures outliving". Some sources unread. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - historical
 tags:

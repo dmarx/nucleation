@@ -15,7 +15,8 @@ history:
     was found that manipulates the agent's awareness of its own
     control and records the onset (H1)..." No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - reading
 - empirical

@@ -6,7 +6,8 @@ formerly:
 title: 'Study contested and accepted open-source successions, timing the community''s verdicts against the move'
 version: 3
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - historical
 - empirical
