@@ -15,7 +15,7 @@ summary: >-
   concluding it (through the ARG), and that deny a reading it rests on or
   is corroborated by (through the THEORY), plus a section listing each
   reading the record denies. The patterns that fed those steps into the
-  chain (`undercuts_support_of`, and ADR-tmpbbq8x's `denies_ground_of` and
+  chain (`undercuts_support_of`, and [ADR-tmpbbq8x](ADR-tmpbbq8x.md)'s `denies_ground_of` and
   `denies_corroboration_of`) are retired. The other chains stay chains:
   `argument`, `lineage` and `theory` declare an `invariant`, the
   line-crossing check, which only a chain can state. Rejected: swapping
@@ -27,12 +27,12 @@ summary: >-
 
 ## Context
 
-ADR-tmpbbq8x let a claim deny a reading (`denies`, CLAIM to THEORY). luria
+[ADR-tmpbbq8x](ADR-tmpbbq8x.md) let a claim deny a reading (`denies`, CLAIM to THEORY). luria
 refused to widen `objects_to` to THEORY, because a chain walks one scheme,
 so the denial reached the `dialectic` page only through two patterns that
 translate "denies a reading this claim rests on" into a CLAIM-to-CLAIM step.
 The undercut had needed the same workaround (`undercuts_support_of`,
-ADR-061). Each new cross-scheme reply would need another.
+[ADR-061](ADR-061.md)). Each new cross-scheme reply would need another.
 
 The owner: "regarding chains staying within one scheme: maybe we should
 swap out our chain invocations for templated views that support richer
@@ -63,7 +63,7 @@ The line, work and backlog pages are views of this kind.
 The chains that declare an `invariant` stay chains: `argument` (line),
 `lineage` and `theory` (tags). The invariant is a check, not a rendering:
 it reports a run of the chain whose members share no value, which is how a
-line set aside is seen to reach into one still standing (ADR-032). luria
+line set aside is seen to reach into one still standing ([ADR-032](ADR-032.md)). luria
 states it only for a chain. `revisions` and `term-revisions` stay as well:
 each walks one scheme by nature and gains nothing from a view.
 
@@ -74,7 +74,7 @@ each walks one scheme by nature and gains nothing from a view.
   `broken-chains` lint, which no view states. A richer reading beside one
   of those chains can be added as a view next to it.
 - **Keep the dialectic a chain, with a pattern for each cross-scheme
-  reply.** Workable, as ADR-tmpbbq8x showed, but each new kind of reply
+  reply.** Workable, as [ADR-tmpbbq8x](ADR-tmpbbq8x.md) showed, but each new kind of reply
   costs a pattern, and the pattern hides the reading or argument a reply
   went through unless the chain renderer names it.
 - **Ask luria to let a chain cross schemes.** A change to luria's model of
@@ -85,9 +85,9 @@ each walks one scheme by nature and gains nothing from a view.
 
 A rendering of the page from this branch, set beside the chain's page on
 staging, keeps every claim and every reply the chain showed. It adds the
-denial filed under ADR-tmpbbq8x, and it shows both sides of four mutual
-objections (CLAIM-866 and CLAIM-867, CLAIM-870 and CLAIM-871, CLAIM-873
-and CLAIM-874, CLAIM-876 and CLAIM-877), which the chain drew only one way.
+denial filed under [ADR-tmpbbq8x](ADR-tmpbbq8x.md), and it shows both sides of four mutual
+objections ([CLAIM-866](../claims.d/CLAIM-866.md) and [CLAIM-867](../claims.d/CLAIM-867.md), [CLAIM-870](../claims.d/CLAIM-870.md) and [CLAIM-871](../claims.d/CLAIM-871.md), [CLAIM-873](../claims.d/CLAIM-873.md)
+and [CLAIM-874](../claims.d/CLAIM-874.md), [CLAIM-876](../claims.d/CLAIM-876.md) and [CLAIM-877](../claims.d/CLAIM-877.md)), which the chain drew only one way.
 Rendering takes about seven seconds.
 
 The page is now a template the record maintains, so its layout is the
