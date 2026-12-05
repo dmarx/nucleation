@@ -49,7 +49,7 @@ summary: >-
   tracks wanting, not liking. The step inside a self of A7 §14's
   collective claim ([CLAIM-1527](CLAIM-1527.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp661yu — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1726 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: TERM-200 CLAIM-1527 TERM-199 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1196 CLAIM-437 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -88,4 +88,4 @@ pathology, a locally successful regime gaining influence because its
 activity reinforces the conditions of its efficacy, and says it is neither
 a neurological explanation nor a moral characterization of ADHD. The
 recruitment of a person's agency into such an arrangement is
-[CLAIM-tmp661yu](CLAIM-tmp661yu.md).
+[CLAIM-1726](CLAIM-1726.md).

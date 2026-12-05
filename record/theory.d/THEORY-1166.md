@@ -32,7 +32,7 @@ summary: >-
   share (note 1), cases chosen to illustrate it, and its rival [THEORY-666](THEORY-666.md).
 ---
 <!-- inactive-ok-file: THEORY-628 THEORY-666 — Proposed; the account this is split from, which holds the question whether the argument is right, and its rival -->
-<!-- inactive-ok-file: THEORY-tmpglv7r NOTE-tmp9s5pu — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: THEORY-2443 NOTE-2435 — new or Unfetched; cited in the note of 2026-12-04 -->
 
 # THEORY-1166: Graded norms need adaptivity, not autopoiesis
 
@@ -88,7 +88,7 @@ record holds it.
 
 ## Note of 2026-12-04: Segura's formalization, read
 
-Segura's axioms for autopoiesis ([THEORY-tmpglv7r](THEORY-tmpglv7r.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md))
+Segura's axioms for autopoiesis ([THEORY-2443](THEORY-2443.md), skimmed in [NOTE-2435](../notes.d/NOTE-2435.md))
 are all-or-nothing: at a given viability topology a system is autopoietic
 or not. That fits this account's premise that autopoiesis as defined gives
 only the norm "to go on or to die". The viability modality does not give

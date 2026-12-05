@@ -41,7 +41,7 @@ source:
 bears_on:
 - QUESTION-374
 ---
-<!-- inactive-ok-file: CLAIM-tmp8nmh7 CLAIM-tmpl4xlj THEORY-tmpigkf5 THEORY-tmpnepsm — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1733 CLAIM-1775 THEORY-2447 THEORY-2452 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2261: Dual control trades performance for information
 
@@ -97,12 +97,12 @@ the dual-control case) and the unconstrained background to
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-- Deep Adaptive Design ([THEORY-tmpigkf5](THEORY-tmpigkf5.md)) acts on an information state
+- Deep Adaptive Design ([THEORY-2447](THEORY-2447.md)) acts on an information state
   alone, with no performance term: the information half of this account.
 - Sequential experimental design's belief state plus physical state
-  ([THEORY-tmpnepsm](THEORY-tmpnepsm.md)) parallels the extended state. The survey does not
+  ([THEORY-2452](THEORY-2452.md)) parallels the extended state. The survey does not
   mention dual control.
 
 The exchange proposes adjoining a developmental state as well
-([CLAIM-tmp8nmh7](../claims.d/CLAIM-tmp8nmh7.md)). For a Bayesian learner on a fixed hypothesis space, the
-information state already is that state ([CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md)).
+([CLAIM-1733](../claims.d/CLAIM-1733.md)). For a Bayesian learner on a fixed hypothesis space, the
+information state already is that state ([CLAIM-1775](../claims.d/CLAIM-1775.md)).

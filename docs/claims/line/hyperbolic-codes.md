@@ -6,7 +6,7 @@
 
 **Hyperbolic codes** — trees and hierarchies coded in hyperbolic space, in embeddings, in neural codes such as odour space and hippocampal place cells, and in hyperbolic neural networks; what the geometry costs and what evidence separates it from a flat code (the decision adding this line).
 
-0 of 1702 CLAIM documents. Back to the [full index](../README.md).
+0 of 1832 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

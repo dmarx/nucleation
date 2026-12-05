@@ -93,7 +93,7 @@ complements:
 bears_on:
 - QUESTION-440
 ---
-<!-- inactive-ok-file: CLAIM-tmp61gld — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1725 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: THEORY-067 — Proposed; an open claim this one cites and the reading that corroborates it, cited as open -->
 <!-- inactive-ok-file: THEORY-1795 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
@@ -290,4 +290,4 @@ A sets productive against entrenching momentum in autoregressive
 reasoning and holds that contextual persistence is not evidence of
 intention. Of the sources of apparent momentum in a context, only a
 deliberately maintained, revisable commitment is a plausible analogue of
-resolve ([CLAIM-tmp61gld](CLAIM-tmp61gld.md)).
+resolve ([CLAIM-1725](CLAIM-1725.md)).

@@ -29,7 +29,7 @@ history:
   date: '2026-12-04'
   note: >-
     Joins the works theory-of-distinctions and mathematics-of-governable-
-    organization (ADR-tmph9027) at their filing, under ADR-104's rule: the
+    organization (ADR-169) at their filing, under ADR-104's rule: the
     prospectus in ChatGPT's factorization of the research program, pasted
     2026-12-04, states its proposition (for theory-of-distinctions, §2,
     sufficiency as factorization; for mathematics-of-governable-

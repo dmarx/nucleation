@@ -80,7 +80,7 @@ history:
 - version: 8
   date: '2026-12-04'
   note: >-
-    Joins the work identity-and-development-of-organization (ADR-tmph9027)
+    Joins the work identity-and-development-of-organization (ADR-169)
     at its filing, under ADR-104's rule: the prospectus in ChatGPT's
     factorization of the research program, pasted 2026-12-04, states its
     proposition (for identity-and-development-of-organization, §7,

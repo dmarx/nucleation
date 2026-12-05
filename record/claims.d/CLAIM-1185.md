@@ -63,7 +63,7 @@ history:
 - version: 5
   date: '2026-12-04'
   note: >-
-    Joins the work organization-of-ignorance (ADR-tmph9027) at its filing,
+    Joins the work organization-of-ignorance (ADR-169) at its filing,
     under ADR-104's rule: the prospectus in ChatGPT's factorization of the
     research program, pasted 2026-12-04, states its proposition (for
     organization-of-ignorance, §9, protected evidence). No other change.

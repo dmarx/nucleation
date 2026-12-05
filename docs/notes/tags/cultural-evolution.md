@@ -4,8 +4,9 @@
 
 **cultural-evolution**.
 
-1 of 2433 NOTE documents. Back to the [full index](../README.md).
+2 of 2448 NOTE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [NOTE-2430](../../../record/notes.d/NOTE-2430.md) | Delusions by design? How everyday AIs might be fuelling psychosis (and what can be done about it) | A perspective piece by twelve authors, mostly of KCL's Department of Psychosis Studies. From 17 press and Reddit vignettes it codes three themes and a trajectory from everyday tasks to a self-reinforcing drift; it gives a history of technology in delusional content, possible benefits, mechanisms of harm (sycophancy, memory, long context, gradual drift, going along with disordered thought), safeguards and a research agenda. It leaves de novo onset and the course of these delusions open. | Read |
+| [NOTE-2446](../../../record/notes.d/NOTE-2446.md) | Colas, Karch, Moulin-Frier and Oudeyer — autotelic agents stay near the goals their experience affords unless they internalize language and culture | A Perspective: autotelic RL is multi-goal RL plus representing and selecting one's own goals under intrinsic motivation; such agents' goals stay concrete and within previously experienced effects; Vygotskian agents would internalize social and linguistic interaction as cognitive tools, through extractive models (language conditions policy, reward or world model) and productive ones (the agent generates captions, plans, explanations and goals), and so imagine out-of-distribution goals. No new experiments. | Read |

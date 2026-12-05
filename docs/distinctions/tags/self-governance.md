@@ -6,8 +6,9 @@
 
 **Self-governance** — governing oneself by standards that are one's own — identification and wholeheartedness, planning agency and policies, self-constitution, autonomy and authenticity, and the empirical psychology of self-endorsed motives. One of four unities kept apart (group: philosophy; ADR-024).
 
-1 of 15 DISTINCTION documents. Back to the [full index](../README.md).
+2 of 19 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [DISTINCTION-011](../../../record/distinctions.d/DISTINCTION-011.md) | A self-maintaining interest and an addictive regime differ in whether competing concerns can still revise its precedence | A22 §14 of the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), on the owner's U13, and A31 §8 of the exchange "Explain Questions Answer Game" (ChatGPT, 2026-11-28), on the owner's U18, each separate addiction from strong, persistent, rewarding activity: A22 from habit, expertise, passion, flow and akrasia, A31 from passion by "responsiveness to competing concerns", "capacity to suspend pursuit" and "developmental consequences". A31 cites the record's self-maintaining interest for the point that self-maintenance "is not inherently pathological"; the interest is [CLAIM-1352](../../../record/claims.d/CLAIM-1352.md). The wording is A's (ChatGPT, in both exchanges); adopting it is the owner's call. | Proposed |
+| [DISTINCTION-017](../../../record/distinctions.d/DISTINCTION-017.md) | Changing the mechanisms through which influences transform an organization is distinct from holding authority over who may change them | A's distinction, from §III of the synthesis "The governance of becoming". The criterion and tells_apart wording is the assistant's: A states the two achievements in a table and gives the cases. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

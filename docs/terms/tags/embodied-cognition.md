@@ -6,8 +6,8 @@
 
 **Embodied cognition** — cognition as embodied, embedded, enacted or extended — enactivism and sense-making, coordination dynamics, situated robotics, and mind as organism–environment coupling (group: philosophy; ADR-025).
 
-0 of 220 TERM documents. Back to the [full index](../README.md).
+1 of 249 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [TERM-241](../../../record/terms.d/TERM-241.md) | adaptivity | At the owner's request of 2026-12-04, after the assistant offered it while filing autopoiesis ([TERM-249](../../../record/terms.d/TERM-249.md)) and its distinction from self-formation ([DISTINCTION-018](../../../record/distinctions.d/DISTINCTION-018.md)), where adaptivity sits between the two sides. The sense is Di Paolo's (2005, [LIT-1017](../../../record/literature.d/LIT-1017.md), read in [NOTE-719](../../../record/notes.d/NOTE-719.md)), as [THEORY-1166](../../../record/theory.d/THEORY-1166.md) and [THEORY-628](../../../record/theory.d/THEORY-628.md) hold it. Of 42 entries that used the word before this filing, about 31 used it in this sense, with no term to cite; the rest use other senses, the statistical one among them. The wording is the assistant's (Claude, in this session), restating Di Paolo's definition; adopting it is the owner's call. | Proposed |

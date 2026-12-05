@@ -6,7 +6,7 @@
 
 **Superseded** — later work covers this better, and the note names it.
 
-7 of 3440 LIT documents. Back to the [full index](../README.md).
+7 of 3530 LIT documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

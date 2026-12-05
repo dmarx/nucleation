@@ -39,7 +39,7 @@ summary: >-
   [QUESTION-495](../questions.d/QUESTION-495.md). The wording is the reader's, revised by the filer; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-756 THEORY-tmpizbne — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-756 THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2318: Meta-learned questions can build a representation alone
 
@@ -67,7 +67,7 @@ optimal".
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-- **Colas et al. ([THEORY-tmpizbne](THEORY-tmpizbne.md)).** They also use auxiliary targets,
+- **Colas et al. ([THEORY-2448](THEORY-2448.md)).** They also use auxiliary targets,
   language production, to shape a representation. Theirs are internalized
   from culture; these are meta-learned through a main-task loss.
 - **The exchange's characterization.** It describes this reading

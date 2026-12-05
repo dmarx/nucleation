@@ -39,7 +39,7 @@ summary: >-
   ([CLAIM-678](../claims.d/CLAIM-678.md)) or the resources a form needs ([CLAIM-569](../claims.d/CLAIM-569.md)). The wording is
   A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-737 CLAIM-721 TERM-tmpr6p5g TERM-tmpc7rar DISTINCTION-tmpnxzlm TERM-213 — filed from the same exchange, Proposed or new -->
+<!-- inactive-ok-file: CLAIM-737 CLAIM-721 TERM-239 TERM-229 DISTINCTION-019 TERM-213 — filed from the same exchange, Proposed or new -->
 
 # TERM-129: capability
 
@@ -116,16 +116,16 @@ independently, so that the decomposition double counts.
 
 ## Note of 2026-12-04: which sense of authority
 
-[TERM-tmpr6p5g](TERM-tmpr6p5g.md) (authority), restated on 2026-12-04, makes authority a
+[TERM-239](TERM-239.md) (authority), restated on 2026-12-04, makes authority a
 capacity held in an organization's relations, with two senses: practical
-authority ([TERM-tmpc7rar](TERM-tmpc7rar.md)), whether a demand in fact settles the matter,
+authority ([TERM-229](TERM-229.md)), whether a demand in fact settles the matter,
 and granted authority, conferred through a grant ([TERM-101](TERM-101.md)). The authority
 here, "who is entitled to decide whether it proceeds", answers A41 §1's
 "May the actor do it?", so it is the granted sense, with legitimacy
 ([TERM-213](TERM-213.md)) a further judgment. The wording is A's and stays.
 
 The decomposition does not name practical authority, and
-[DISTINCTION-tmpnxzlm](../distinctions.d/DISTINCTION-tmpnxzlm.md) says it can part from the grant. So a restriction on
+[DISTINCTION-019](../distinctions.d/DISTINCTION-019.md) says it can part from the grant. So a restriction on
 the grant need not restrict who in fact decides whether the act proceeds,
 which is this term's own point (the four vary independently) carried one
 step further. Whether practical authority belongs in the decomposition as

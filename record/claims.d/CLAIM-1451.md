@@ -353,4 +353,4 @@ the owner's call.
 A applies this measure to a configuration change. The change's effect is
 Δχ = χ_(g′) − χ_g, and a discrepancy with χ_g = 0 and χ_(g′) > 0 becomes
 mechanically visible. A adds that a finding is not a correction. The
-study is [LEAD-tmp74s2o](../leads.d/LEAD-tmp74s2o.md).
+study is [LEAD-353](../leads.d/LEAD-353.md).

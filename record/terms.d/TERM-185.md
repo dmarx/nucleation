@@ -41,7 +41,7 @@ summary: >-
   new is the witness family extended by development. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpbstvu — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2436 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1002 CLAIM-1038 CLAIM-762 CLAIM-1350 CLAIM-1370 CLAIM-1414 CLAIM-1416 CLAIM-1423 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # TERM-185: potential consequentiality
@@ -133,7 +133,7 @@ existing ones, is not captured by a supremum over a fixed family
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) measures what a label tells about predictions on a
+EPIG ([THEORY-2436](../theory.d/THEORY-2436.md)) measures what a label tells about predictions on a
 fixed target. That is present relevance to a fixed task. This term's
 consequences, attainable only through development, have no counterpart in
 it.

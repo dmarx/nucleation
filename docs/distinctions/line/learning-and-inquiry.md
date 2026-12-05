@@ -6,8 +6,8 @@
 
 **Learning and inquiry** — how a system that draws distinctions comes to learn and to inquire — distinctions relative to a target and a budget, learning as the formation of a maintained capacity, distinction or channel, occasioned and not guaranteed by a discrepancy it cannot resolve, and inquiry as specification that can revise its own language, answers and criteria; kept apart from what a record of inquiry secures (records-of-inquiry) and from the record as its own apparatus (record-as-apparatus).
 
-0 of 15 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 19 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-016](../../../record/distinctions.d/DISTINCTION-016.md) | An acquisition can answer a question under the learner's organization or transform the organization through which questions become answerable | A's distinction, from §1 of the second turn of the exchange on developmental active learning the owner pasted on 2026-12-04. A states it by consequences and grants that the categories overlap. The observable side is the assistant's: §1 gives none. It rests on CLAIM- tmpl4xlj, that for a fixed Bayesian learner the posterior is the whole developmental state. The wording is A's; adopting it is the owner's call. The tells_apart and criterion wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

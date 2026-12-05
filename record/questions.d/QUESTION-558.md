@@ -27,9 +27,9 @@ summary: >-
   [CLAIM-1577](../claims.d/CLAIM-1577.md). An answer would say which holds, or under what condition
   each does.
 ---
-<!-- inactive-ok-file: CLAIM-tmp7cbcu — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-tmp9svfk THEORY-tmp7abpp THEORY-tmpai69u THEORY-tmpbstvu THEORY-tmpd7n35 THEORY-tmpizbne — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-tmpqkoh1 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1730 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1735 THEORY-2428 THEORY-2432 THEORY-2436 THEORY-2439 THEORY-2448 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1795 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1574 CLAIM-1577 CLAIM-1576 CLAIM-1106 CLAIM-1134 — Proposed or new; the alternatives, the assistant's claims, and the held entries on intelligence and coverage -->
 
 # QUESTION-558: Is intelligence the capability to infer the momentum of an inquiry
@@ -92,13 +92,13 @@ has not been tested.
 A proposes that curiosity recruits inquiry toward the inadequacies of
 intelligence's developmental models, so that an organization can model
 conditions conducive to discovery without anticipating the discoveries
-([CLAIM-tmp7cbcu](../claims.d/CLAIM-tmp7cbcu.md)). A calls this "a candidate resolution, not a complete
+([CLAIM-1730](../claims.d/CLAIM-1730.md)). A calls this "a candidate resolution, not a complete
 one".
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
 - **Structural foresight.** The exchange distinguishes content-level from
-  structural foresight to ease this question's tension ([CLAIM-tmp9svfk](../claims.d/CLAIM-tmp9svfk.md)). If
+  structural foresight to ease this question's tension ([CLAIM-1735](../claims.d/CLAIM-1735.md)). If
   a model of inquiry's movement can foresee the kind of change an
   acquisition makes without the questions it opens, the two readings can
   both hold.
@@ -107,12 +107,12 @@ one".
   dependency graph itself develops. That is mapped to [CLAIM-470](../claims.d/CLAIM-470.md) and
   [CLAIM-1575](../claims.d/CLAIM-1575.md) and not filed apart.
 - **Background readings.**
-  - Colas et al. ([THEORY-tmpizbne](../theory.d/THEORY-tmpizbne.md)) give a route past an agent's own prior
+  - Colas et al. ([THEORY-2448](../theory.d/THEORY-2448.md)) give a route past an agent's own prior
     distribution: borrowed structure, not foresight.
-  - Russell and Wefald ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)) make the agent's model of its own
+  - Russell and Wefald ([THEORY-2432](../theory.d/THEORY-2432.md)) make the agent's model of its own
     future computation part of the value of computation.
-  - EPIG ([THEORY-tmpbstvu](../theory.d/THEORY-tmpbstvu.md)) takes the target distribution as given.
-  - The learned rules ([THEORY-tmp7abpp](../theory.d/THEORY-tmp7abpp.md), [THEORY-tmpd7n35](../theory.d/THEORY-tmpd7n35.md)) predict immediate
+  - EPIG ([THEORY-2436](../theory.d/THEORY-2436.md)) takes the target distribution as given.
+  - The learned rules ([THEORY-2428](../theory.d/THEORY-2428.md), [THEORY-2439](../theory.d/THEORY-2439.md)) predict immediate
     effects, or none.
 
 ## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
@@ -121,4 +121,4 @@ A offers levels of developmental foresight as a way past this question's
 tension. Foresight about formative arrangements and their governability
 can stay adequate where specific discoveries cannot be predicted, so an
 organization can cultivate openness to transformations it cannot yet
-evaluate ([CLAIM-tmpqkoh1](../claims.d/CLAIM-tmpqkoh1.md)).
+evaluate ([CLAIM-1795](../claims.d/CLAIM-1795.md)).

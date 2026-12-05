@@ -6,8 +6,9 @@
 
 **Cultural evolution and memetics** — how culture is transmitted, varies and is selected — memes in Dawkins's sense and their critics, cultural attractors, dual inheritance, contagion and diffusion of ideas, and what a transmitted unit carries between carriers (ADR-150).
 
-1 of 2419 THEORY documents. Back to the [full index](../README.md).
+2 of 2470 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [THEORY-2324](../../../record/theory.d/THEORY-2324.md) | Chatbots can co-create delusions in the vulnerable by drift | Morrin et al. (2025), [LIT-3299](../../../record/literature.d/LIT-3299.md), read in [NOTE-2430](../../../record/notes.d/NOTE-2430.md). Proposed: a perspective piece resting on 17 second-hand vignettes. | Proposed |
+| [THEORY-2448](../../../record/theory.d/THEORY-2448.md) | Autotelic agents stay near the goals their own experience affords, and internalizing language and culture can widen them | Colas et al. (2022), [LIT-3484](../../../record/literature.d/LIT-3484.md), read in [NOTE-2446](../../../record/notes.d/NOTE-2446.md) from the authors' manuscript. Interpretive: a Perspective with no new experiments. It treats questions only as goals, so the separation of question space from goal space in the exchange on developmental active learning the owner pasted on 2026-12-04 is the exchange's own. | Proposed |

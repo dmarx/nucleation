@@ -6,7 +6,7 @@
 
 **Philosophy of language** — meaning, content and reference as philosophy poses them — theories of meaning, meaning holism, assertion and whether machines assert, and conceptual change (group: philosophy).
 
-139 of 1702 CLAIM documents. Back to the [full index](../README.md).
+139 of 1832 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -50,7 +50,7 @@
 | [CLAIM-064](../../../record/claims.d/CLAIM-064.md) | Translation reconstructs the situation of saying | A12's one-line thesis, recovered. Last stated at A12; it fell out when the vocabulary moved to speech acts (A14) and then to observables, apparently inadvertently, never refuted. | Proposed |
 | [CLAIM-065](../../../record/claims.d/CLAIM-065.md) | Pragmatic fidelity preserves later conditioning | The thesis of the U17 replies and outline v3 (A45 §10, A48), adding learned dispositions and language models to A40's observation-relative thesis. Superseded at A50–A52 by the transport thesis. | Superseded — by [CLAIM-101](../../../record/claims.d/CLAIM-101.md) |
 | [CLAIM-067](../../../record/claims.d/CLAIM-067.md) | Exact intertwining preserves all trajectories | A49's "compositional preservation theorem", proposed as the paper's organizing result. True as algebra; superseded at U20 when the owner objected that fidelity is similarity within ε, not equivalence. Its rationale, test generators and infer trajectories, lives on in the drift bound. | Superseded — by [CLAIM-106](../../../record/claims.d/CLAIM-106.md) |
-| [CLAIM-068](../../../record/claims.d/CLAIM-068.md) v4 | Transmission stabilizes pragmatic stances | A50 §3 and §6, A52 §5.5 and §7.4–7.5, recovered. The manuscript keeps the stable conventional endpoint and one stance-drift example, but not attraction, selection pressures or the extension of iterated learning to footing. Apparently dropped by inadvertence. | Proposed |
+| [CLAIM-068](../../../record/claims.d/CLAIM-068.md) v5 | Transmission stabilizes pragmatic stances | A50 §3 and §6, A52 §5.5 and §7.4–7.5, recovered. The manuscript keeps the stable conventional endpoint and one stance-drift example, but not attraction, selection pressures or the extension of iterated learning to footing. Apparently dropped by inadvertence. | Proposed |
 | [CLAIM-072](../../../record/claims.d/CLAIM-072.md) v2 | Saussure: the sign as a whole is positive | From the reading of the Cours ([NOTE-594](../../../record/notes.d/NOTE-594.md)). The manuscript's paraphrase is right about value and loose about difference, and Saussure's value is distinct from signification, which the manuscript's "significance" blurs. | Superseded — by [ARG-034](../../../record/arguments.d/ARG-034.md), [ARG-033](../../../record/arguments.d/ARG-033.md) |
 | [CLAIM-074](../../../record/claims.d/CLAIM-074.md) v5 | Fidelity is relative to learning history | A44 §4 and A48 §5.5, recovered. Kept to outline v4 (§9.5); absent from the manuscript, which keeps the context/interpreter split but not its consequence for fidelity. Apparently dropped by inadvertence. | Active |
 | [CLAIM-076](../../../record/claims.d/CLAIM-076.md) v2 | Cross-modal chains expose reconstruction | A110 §21, recovered. The manuscript's Case III keeps the protocol and drops the reason for it; C7 Appendix D keeps a related control (captioners blind to the source). | Proposed |

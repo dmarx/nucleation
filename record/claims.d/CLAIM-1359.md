@@ -48,7 +48,7 @@ summary: >-
   tendencies are retained across turnover, is stated here, not by A. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmp4h1q3 THEORY-tmp8s1vh — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: LIT-3455 THEORY-2430 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1398 LIT-3309 — filed from the same exchange, Proposed or Deferred -->
 <!-- inactive-ok-file: SYNTHESIS-087 CLAIM-1287 — Proposed; the held neighbours -->
@@ -103,7 +103,7 @@ Added `grounds: THEORY-2407`, an expected reading filed at the owner's direction
 
 A sets this claim beside Nelson and Winter's evolutionary theory of
 economic change (1982) as its economic tradition, and beside Turner and
-colleagues' formal results on optimal policies ([THEORY-tmp8s1vh](../theory.d/THEORY-tmp8s1vh.md)) and
-Gallow's criticism of instrumental convergence ([LIT-tmp4h1q3](../literature.d/LIT-tmp4h1q3.md)). Nelson and
+colleagues' formal results on optimal policies ([THEORY-2430](../theory.d/THEORY-2430.md)) and
+Gallow's criticism of instrumental convergence ([LIT-3455](../literature.d/LIT-3455.md)). Nelson and
 Winter, and Cyert and March's behavioural theory of the firm, which A also
 cites, are not registered: their publishers' pages put up bot checks.

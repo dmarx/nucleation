@@ -26,7 +26,7 @@ summary: >-
 complements:
 - TERM-100
 ---
-<!-- inactive-ok-file: ARG-051 CLAIM-tmpykw8p THEORY-1300 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ARG-051 CLAIM-1827 THEORY-1300 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-003 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 
 # TERM-023: will-organization
@@ -95,4 +95,4 @@ A reads this term's relations of accessibility, precedence, persistence,
 jurisdiction, suspension and transformation into the structure of a
 model's context. Demonstrations, instructions, corrections, history,
 source distinctions and review arrangements each play a part
-([CLAIM-tmpykw8p](../claims.d/CLAIM-tmpykw8p.md)). A keeps open whose will such a context realizes.
+([CLAIM-1827](../claims.d/CLAIM-1827.md)). A keeps open whose will such a context realizes.

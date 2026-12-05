@@ -6,7 +6,7 @@
 
 **Information theory** — entropy, channels, coding and capacity read for themselves — including information-theoretic accounts of work, memory and inference outside machine learning.
 
-151 of 2419 THEORY documents. Back to the [full index](../README.md).
+152 of 2470 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -161,3 +161,4 @@
 | [THEORY-2205](../../../record/theory.d/THEORY-2205.md) | Macrostates are causal states of observables | Shalizi and Moore (2003), [LIT-2996](../../../record/literature.d/LIT-2996.md), read in [NOTE-2294](../../../record/notes.d/NOTE-2294.md). Their answer to whether macrostates are objective or subjective is "both": the observables are the observer's, the causal states reached from them are fixed by the dynamics. "A different set of initial variables will, generally, lead to a different set of causal states"; "Nature has no preferred questions." Their emergence is a coarse-graining predicted more efficiently (argon: 0.87 against 0.5), held in [TERM-146](../../../record/terms.d/TERM-146.md). | Proposed |
 | [THEORY-2238](../../../record/theory.d/THEORY-2238.md) | Nafaanra went from three colour terms to seven | Zaslavsky, Garvin, Kemp, Tishby and Regier (2019), [LIT-3107](../../../record/literature.d/LIT-3107.md), a CogSci abstract read in full in [NOTE-2329](../../../record/notes.d/NOTE-2329.md), standing in for the unread journal paper [LIT-3106](../../../record/literature.d/LIT-3106.md). 1978 World Color Survey: light, dark and red. 2017 resurvey in Banda Ahenkro: those three "now name smaller categories", with new terms for roughly yellow, green, blue and purple. Both near the efficiency bound of [THEORY-163](../../../record/theory.d/THEORY-163.md). Stated without figures; later sources give 2018 and nine terms. | Proposed |
 | [THEORY-2263](../../../record/theory.d/THEORY-2263.md) | Value of information nonconcavity is an artifact |  | Proposed |
+| [THEORY-2433](../../../record/theory.d/THEORY-2433.md) | The causal states of a channel, grouped by future outputs given every future input, are its minimal unique prescient states | Barnett & Crutchfield (2015), [LIT-3498](../../../record/literature.d/LIT-3498.md), read in [NOTE-2444](../../../record/notes.d/NOTE-2444.md). Proposed: the reader followed the proofs, but the paper's own measure theory is loose where input processes give some pasts zero weight. It widens [THEORY-756](../../../record/theory.d/THEORY-756.md)'s coarsest-prescient result from processes to channels, and it is the construction behind the synthesis's developmental predictive state, with inputs exogenous. | Proposed |

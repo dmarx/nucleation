@@ -39,7 +39,7 @@ summary: >-
   removal.
 ---
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: NOTE-tmp9s5pu THEORY-tmpglv7r LIT-1030 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: NOTE-2435 THEORY-2443 LIT-1030 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 
@@ -267,7 +267,7 @@ so A10's problem of scale is untouched. The question is unchanged.
 
 ## Note of 2026-12-04: Segura, a closure test for a model, read
 
-Segura (2026, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md); [THEORY-tmpglv7r](../theory.d/THEORY-tmpglv7r.md))
+Segura (2026, [LIT-3515](../literature.d/LIT-3515.md), skimmed in [NOTE-2435](../notes.d/NOTE-2435.md); [THEORY-2443](../theory.d/THEORY-2443.md))
 gives a test this question can use for models: whether a system's own
 production closes, boundary included, at a declared scale of viability,
 which on finite tissues is an equalizer or kernel computation. Two models

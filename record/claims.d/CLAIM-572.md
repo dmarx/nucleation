@@ -86,7 +86,7 @@ summary: >-
   systems checked. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpai69u THEORY-tmpigkf5 THEORY-tmpnepsm THEORY-tmprajhg — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2432 THEORY-2447 THEORY-2452 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2045 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-572: Shared budgets give disconnected splits
@@ -273,13 +273,13 @@ owner's call. No status change.
 
 Readings filed from the exchange give parallels in other settings. None
 has a shared observe-and-act budget, so none bears on the mechanism.
-- Deep Adaptive Design's two-step example ([THEORY-tmpigkf5](../theory.d/THEORY-tmpigkf5.md)).
+- Deep Adaptive Design's two-step example ([THEORY-2447](../theory.d/THEORY-2447.md)).
 - The greedy design that loses to sequential design in the OED survey
-  ([THEORY-tmpnepsm](../theory.d/THEORY-tmpnepsm.md)).
+  ([THEORY-2452](../theory.d/THEORY-2452.md)).
 - Russell and Wefald's meta-greedy barrier, where search stops though a
-  sequence of steps would pay ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)).
+  sequence of steps would pay ([THEORY-2432](../theory.d/THEORY-2432.md)).
 
-Golovin and Krause ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)) qualify the claim's setting. A first
+Golovin and Krause ([THEORY-2455](../theory.d/THEORY-2455.md)) qualify the claim's setting. A first
 probe of negative immediate value violates adaptive monotonicity as well as
 diminishing returns, so both hypotheses of their greedy guarantee fail.
 The exchange describes this claim accurately.

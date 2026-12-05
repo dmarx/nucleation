@@ -55,7 +55,7 @@ summary: >-
   without answering it. The wording is the reader's, revised by the filer;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpe9nq3 THEORY-tmpdh9yv — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1748 THEORY-2440 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2313: Trained transformers bind tokens, then optimize in context
 
@@ -86,6 +86,6 @@ discovered a hybrid algorithm that descends over layers the mesa-objective"
 
 The mesa-layer's recursive least squares is A's exact case of learning
 that changes later susceptibility to learning. Each example updates the
-matrix through which later examples update the learner ([CLAIM-tmpe9nq3](../claims.d/CLAIM-tmpe9nq3.md)).
+matrix through which later examples update the learner ([CLAIM-1748](../claims.d/CLAIM-1748.md)).
 Ahn et al. on trained linear transformers implementing preconditioned
-descent ([THEORY-tmpdh9yv](THEORY-tmpdh9yv.md)) is a further precedent.
+descent ([THEORY-2440](THEORY-2440.md)) is a further precedent.

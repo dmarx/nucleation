@@ -23,7 +23,7 @@ summary: >-
   [CLAIM-765](../claims.d/CLAIM-765.md) holds that the two come apart. This asks which of them
   the boundary and identity of a learner follow.
 ---
-<!-- inactive-ok-file: CLAIM-tmp2eq34 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1707 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-765 TERM-131 CLAIM-519 — Proposed or newly filed; cited in this filing of 2026-11-19 -->
 
 # QUESTION-497: When what a learner retains is identifiable but not localized, or localized but not identifiable, which of the two, if either, fixes the boundary of the learner and its individuation by its learning history?
@@ -84,5 +84,5 @@ question leaves it open.
 A proposes three tests for locating learning in a declared candidate:
 historical comparison, retention in its own organization, and mechanism
 intervention, with several nested candidates able to pass for one
-experience ([CLAIM-tmp2eq34](../claims.d/CLAIM-tmp2eq34.md)). Which boundary to prefer is still this
-question. [LEAD-tmppocdv](../leads.d/LEAD-tmppocdv.md) is A's experiment.
+experience ([CLAIM-1707](../claims.d/CLAIM-1707.md)). Which boundary to prefer is still this
+question. [LEAD-368](../leads.d/LEAD-368.md) is A's experiment.
