@@ -15,3 +15,10 @@
 - **A publication method for leads** (ADR-tmpyaxqj): a lead can be the
   write-up of what the record holds as a bounded work. The corrective-capacity
   and memory-schema leads take it, and the backlog has a publication page.
+- **Six publication leads**: four for the bounded papers A's audit of
+  2026-12-04 calls mature (justificatory stewardship, constraint as stored
+  work, matched performance with divergent readiness, the non-composition
+  of alignment), each with the novelty check it still needs, and two for
+  results whose novelty a reading of their precursors checked (luria's
+  coupling of schema change to a cited decision; the open problems of
+  directed transport).

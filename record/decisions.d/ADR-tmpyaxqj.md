@@ -47,6 +47,20 @@ filed as `formal`, which named only the checking. The owner asked on
   and LEAD-tmpa2fr7 (the memory-schema result) take `publication` first,
   and keep `formal`. No other Open lead is a write-up; a search of their
   titles for writing words found none.
+- **Further application.** At the owner's word of 2026-12-05 ("let's also
+  attach publication leads to the items and results where we've
+  demonstrated novelty"), six more leads, of two kinds:
+  - four of the six bounded papers A's audit puts under "Consolidate and
+    publish mature arguments" that had no lead: justificatory stewardship
+    (LEAD-tmphako2), constraint as stored work (LEAD-tmpcr47n), matched
+    performance with divergent readiness (LEAD-tmpij40b) and the
+    non-composition of alignment (LEAD-tmpieyln). Their novelty has not
+    been checked, so each says how it will be: by a lead it presupposes
+    or by its own `reading` method;
+  - two items whose novelty a reading of their nearest precursors did
+    check, with part surviving: QUESTION-458's first part
+    (LEAD-tmpouiqu) and the open problems of directed transport
+    (LEAD-tmpbqat8).
 - **The backlog** renders a page per method, so `docs/backlog/publication.md`
   appears with no change to the views.
 
