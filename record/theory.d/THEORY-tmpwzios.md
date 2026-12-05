@@ -26,16 +26,15 @@ date: '2026-12-05'
 source:
 - LIT-tmp90ofa
 summary: >-
-  Jayshree et al. (2026), read in full (NOTE-tmpgu2hc). The account is the
+  Jayshree et al. (2026), read in full ([NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)). The account is the
   authors'; the wording is the assistant's (Claude, in this session). On
-  QUESTION-458 it is a parallel from agent supervision, filed as a dated
+  [QUESTION-458](../questions.d/QUESTION-458.md) it is a parallel from agent supervision, filed as a dated
   note there with no edge.
 ---
-<!-- inactive-ok-file: QUESTION-458 — Open; the question this reading is a parallel to -->
 
 # THEORY-tmpwzios: A record of why each failure happened, applied by an explicit rule, calibrates long-horizon trust in agents better than outcome history
 
-Jayshree, Sharma, Agrawal and Jiang (2026), LIT-tmp90ofa.
+Jayshree, Sharma, Agrawal and Jiang (2026), [LIT-tmp90ofa](../literature.d/LIT-tmp90ofa.md).
 
 ## The evidence
 

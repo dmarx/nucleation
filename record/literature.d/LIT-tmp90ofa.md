@@ -1,11 +1,11 @@
 ---
 status: Active
 status_note: >-
-  read 2026-12-05 (NOTE-tmpgu2hc) from arXiv 2612.04824v1; worth reading
+  read 2026-12-05 ([NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)) from arXiv 2612.04824v1; worth reading
   as a controlled test of whether recording why each failure happened
   improves an agent supervisor's trust updates over recording only that
   it failed, with the answer that the record helps unevenly alone and
-  decisively when an explicit rule applies it (THEORY-tmpwzios)
+  decisively when an explicit rule applies it ([THEORY-tmpwzios](../theory.d/THEORY-tmpwzios.md))
 title: 'Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance'
 version: 1
 history:
@@ -66,6 +66,6 @@ Jayshree, Sharma, Agrawal and Jiang (2026), arXiv:2612.04824.
 
 ## Standing in the record
 
-Filed as concurrent work on the second half of QUESTION-458, whether
+Filed as concurrent work on the second half of [QUESTION-458](../questions.d/QUESTION-458.md), whether
 coupling a change to its recorded reason and to executable checks does work.
 It is a parallel from agent supervision, not a study of schema evolution.

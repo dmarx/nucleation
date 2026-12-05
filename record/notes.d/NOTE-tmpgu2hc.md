@@ -23,7 +23,6 @@ summary: >-
   graph alone with the true cause and part of that with an inferred one.
   Lineage alone does nothing; task success is unchanged.
 ---
-<!-- inactive-ok-file: QUESTION-458 THEORY-tmpwzios — Open, Proposed or new; entries this reading bears on, cited as open -->
 
 # NOTE-tmpgu2hc: Jayshree, Sharma, Agrawal and Jiang — a recorded cause helps a supervisor calibrate trust only when an explicit rule turns it into magnitude
 
@@ -104,24 +103,24 @@ over- and under-distrust; true-cause and inferred-cause rules.
 
 ## Bearing on the record
 
-- **QUESTION-458 (parallel, no edge).** The paper tests, in agent
+- **[QUESTION-458](../questions.d/QUESTION-458.md) (parallel, no edge).** The paper tests, in agent
   supervision, the shape of the question's second half: whether a change
   coupled to its recorded reason and to an explicit rule does work that
   the change without them does not. The recorded reason alone helps
   unevenly, and the rule does most of the work. It is not a test of schema
   evolution, so it is filed as a note, not as evidence.
-- **CLAIM-277 (contrast, no edge).** That claim makes trust the regularity
+- **[CLAIM-277](../claims.d/CLAIM-277.md) (contrast, no edge).** That claim makes trust the regularity
   of grants that policies earn "by being right often", an outcome history.
   The paper finds outcome-only trust miscalibrated in both directions when
   failures have different causes. It qualifies outcome-regularity as a
   design for calibrated trust; it does not bear on the claim's own point,
   that authority need not be primitive.
-- **CASE-tmpjffl6 (parallel, open in pull request #960).** The case of A's
-  merge proposal being caught by ADR-115 is an oversight gain without a
-  change in output, like the paper's. A's missing ADR-115 is a
+- **CASE-tmpjffl6 (parallel, open in pull request [#960](https://github.com/dmarx/nucleation/issues/960)).** The case of A's
+  merge proposal being caught by [ADR-115](../decisions.d/ADR-115.md) is an oversight gain without a
+  change in output, like the paper's. A's missing [ADR-115](../decisions.d/ADR-115.md) is a
   missing-context failure, the cause the paper's supervisors misread most
-  often. The note goes on the case once #960 merges.
-- **CASE-253 (design, through LEAD-tmp78iy5).** The paper's experiment
+  often. The note goes on the case once [#960](https://github.com/dmarx/nucleation/issues/960) merges.
+- **[CASE-253](../cases.d/CASE-253.md) (design, through [LEAD-tmp78iy5](../leads.d/LEAD-tmp78iy5.md)).** The paper's experiment
   design, more than its result, carries over to the proposed study of
   governed schema adaptation: matched causes, a ladder of arms with an
   oracle bound, field ablations, and oversight scored apart from accuracy.
