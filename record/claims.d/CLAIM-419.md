@@ -352,3 +352,9 @@ was identified at once, so it shows that what is individuated is the
 relation, not that recurrence was needed. That fits [CLAIM-1600](CLAIM-1600.md)'s point
 that duration is not necessary. The reading is A's (ChatGPT, at A32); the
 note is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-05: a productive constraint, the chain that would not cross schemes
+
+Illustrated by [CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md): a claim denying a reading fitted no relation, and was answered by amending the grammar, first with a workaround and then by moving the dialectic page from a chain to a view. That case raises which amendment a misfit gets, which this claim leaves open. The owner calls it "a 'productive constraint' in action", and the two readings of that are [CLAIM-tmpupmix](CLAIM-tmpupmix.md) and [CLAIM-tmp4zmw6](CLAIM-tmp4zmw6.md). The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: CASE-tmp5htrv CLAIM-tmpupmix CLAIM-tmp4zmw6 — Proposed; the case and the two readings filed from it -->

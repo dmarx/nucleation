@@ -83,6 +83,5 @@ added as `grounds`.
 
 ## Standing
 
-Proposed. In the dialectic thread, `denies_corroboration_of` places this
-claim beside [CLAIM-1635](CLAIM-1635.md), the record's objection that model-level alignment
+Proposed. On the dialectic page this claim stands in the thread of [CLAIM-1635](CLAIM-1635.md), the record's objection that model-level alignment
 is the hard part, which [THEORY-2398](../theory.d/THEORY-2398.md) corroborates.

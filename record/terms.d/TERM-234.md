@@ -51,3 +51,9 @@ definition is the assistant's, written from A's concern.
 [CLAIM-761](../claims.d/CLAIM-761.md) holds stabilized constraints as stored work. [TERM-090](TERM-090.md) (effective boundary constraint), [TERM-105](TERM-105.md) (resource constraint) and [TERM-114](TERM-114.md) (resource-bounded constraint system) are narrower terms this one generalizes.
 
 The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-05: a productive constraint, the chain that would not cross schemes
+
+Used by [CLAIM-tmp4zmw6](../claims.d/CLAIM-tmp4zmw6.md), which reads luria's rule that a chain walks one scheme as enabling in this term's sense: it stores the work of keeping a chain's invariant checkable ([CASE-tmp5htrv](../cases.d/CASE-tmp5htrv.md)). The alternative reading of the owner's "productive constraint", [CLAIM-tmpupmix](../claims.d/CLAIM-tmpupmix.md), is productive by refusal, which this term does not name. Whether the term should take that sense too is the owner's call. The wording is the assistant's (Claude, in this session).
+
+<!-- inactive-ok-file: CLAIM-tmp4zmw6 CASE-tmp5htrv CLAIM-tmpupmix — Proposed; the readings and the case that use this term -->

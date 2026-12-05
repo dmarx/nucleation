@@ -53,7 +53,7 @@ line:
 # the spine the `argument` chain walks. `grounds` names evidence from outside
 # it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
 # weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` chain walks; `undercuts` names an ARG whose inference this
+# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
 # denies.
 # Before filing a counter, ask: does it say the conclusion is false, or that
 # something does not show it? The second is not a claim but an ARG from the
