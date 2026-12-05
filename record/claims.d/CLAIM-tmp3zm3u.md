@@ -30,6 +30,7 @@ bears_on:
 - QUESTION-tmp1k2qz
 grounds:
 - LIT-tmpi6ass
+- THEORY-tmp3wmo3
 summary: >-
   A8 §1 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), after Scott (1979): the AMISE of a regular histogram and

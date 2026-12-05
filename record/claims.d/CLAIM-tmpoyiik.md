@@ -30,6 +30,7 @@ grounds:
 - LIT-tmpurjot
 - LIT-tmplmf8i
 - LIT-tmpzv9pz
+- THEORY-tmp6hsty
 summary: >-
   A8 §9 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), from oracle inequalities for data-driven bandwidth
