@@ -1590,6 +1590,22 @@ relations:
     converse_blurb: the converse of `objects_to`, written by `luria link --fix`.
     between:
       CLAIM: CLAIM
+  denies:
+    field: denies
+    converse: denied_by
+    derived: converse
+    many: true
+    required: false
+    label: Denies
+    blurb: an account (THEORY) of an outside author that this claim holds false, the record's own
+      argument taking a position against a reading it holds. The cross-scheme form of `objects_to`,
+      which stays between claims because the `dialectic` chain walks one scheme; a claim that rests
+      on the denied account joins the denial's thread through `denies_ground_of` (ADR-tmpbbq8x)
+    converse_label: Denied by
+    converse_blurb: the record's own claims that hold this account false; the converse of `denies`,
+      written by `luria link --fix`.
+    between:
+      CLAIM: THEORY
   operationalized_in:
     field: operationalized_in
     converse: operationalizes
@@ -2920,6 +2936,18 @@ patterns:
     match: >-
       (u:CLAIM)-[:undercuts]->(g:ARG)-[:concludes]->(c:CLAIM)
     blurb: A claim and the claims that undercut an argument concluding it.
+  # A claim and the claims that deny an account it rests on. `denies` targets
+  # a THEORY, so it cannot itself be a step of the `dialectic` chain, which
+  # walks claims; this puts the denying claim in the thread of each claim
+  # that takes the account as grounds or as corroboration (ADR-tmpbbq8x).
+  denies_ground_of:
+    match: >-
+      (d:CLAIM)-[:denies]->(t:THEORY)<-[:grounds]-(c:CLAIM)
+    blurb: A claim and the claims that deny an account it is grounded in.
+  denies_corroboration_of:
+    match: >-
+      (d:CLAIM)-[:denies]->(t:THEORY)-[:corroborates]->(c:CLAIM)
+    blurb: A claim and the claims that deny an account that corroborates it.
   # Every argument under the claim it concludes, and every claim undercutting
   # it under the argument: one outline page, since the two patterns share an
   # output and merge by position (luria 1.5.0). An argument nothing undercuts
@@ -2976,6 +3004,8 @@ chains:
     relation:
     - objects_to
     - undercuts_support_of
+    - denies_ground_of
+    - denies_corroboration_of
     output: docs/dialectic.md
     title: Objections and replies
     blurb: Each objection with the reply to it and the reply to that, as one thread. An undercut joins
