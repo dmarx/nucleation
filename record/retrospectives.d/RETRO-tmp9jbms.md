@@ -186,7 +186,8 @@ One session with the dialectic regime off ([ADR-127](../decisions.d/ADR-127.md))
    concretizes, or the assistant checks, at the start of a session and
    before merging into staging, that staging is not behind main
    (`compare/main...staging`, `behind_by` 0). The first is a CI change and
-   waits for the owner; the second can start now.
+   waits for the owner; the second can start now. The owner deferred the choice to a
+   revisit of the workflow, tracked in issue #971.
 5. **When a reading is a controlled study of the same mechanism in another
    domain, file the evidence edge as the leading alternative**, not the
    no-edge parallel. The skill's "an analogy gets a note and no edge" fits a
