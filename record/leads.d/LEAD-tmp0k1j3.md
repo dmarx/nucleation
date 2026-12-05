@@ -38,7 +38,8 @@ summary: >-
 
 ## What it would do
 
-Read Gonçalves and Warnick (2008), registered Deferred from this exchange,
+Read Gonçalves and Warnick (2008), registered Deferred from this exchange
+(LIT-tmpr0w9p),
 and the work on dynamical structure functions that follows it. Set it
 against three entries:
 

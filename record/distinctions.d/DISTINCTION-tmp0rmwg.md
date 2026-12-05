@@ -70,7 +70,7 @@ summary: >-
   literature around it"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-072 THEORY-514 — Proposed readings, cited for the limits of this distinction -->
+<!-- inactive-ok-file: THEORY-072 THEORY-514 LIT-tmpg8ikp — Proposed readings, cited for the limits of this distinction -->
 
 # DISTINCTION-tmp0rmwg: Supplied, self-maintaining and organizationally closed structures differ by the architecture of constraint production
 
@@ -96,7 +96,8 @@ and a fast dependence. [TERM-088](../terms.d/TERM-088.md) already calls the conv
 
 - **Not that a candle flame has one constraint.** That is the premise
   [CLAIM-395](../claims.d/CLAIM-395.md) leaves conditional and [THEORY-072](../theory.d/THEORY-072.md)'s `promote_when` asks to
-  check. Cusimano and Sterner (2020), registered from this exchange, argue
+  check. Cusimano and Sterner (2020), registered from this exchange (LIT-tmpg8ikp,
+  expected reading THEORY-tmp1q2xr), argue
   that a flame can realize closure "on a more thorough analysis", as A5
   reports. The record holds Nahas and Sachs's reply to them ([NOTE-094](../notes.d/NOTE-094.md)).
   If a flame turns out closed, the distinction stands and the flame moves

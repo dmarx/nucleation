@@ -107,6 +107,7 @@ bounds:
 <!-- inactive-ok-file: THEORY-2220 THEORY-2221 — Proposed; the readings of the two stand-ins, 2026-11-22 -->
 <!-- inactive-ok-file: LIT-536 LIT-529 — Unfetched or Unavailable; Biological Autonomy (Unfetched for its chapters; the Introduction is read in NOTE-1437), Deacon and Nicolis & Prigogine are named as the unread works that would bear on this, not leaned on -->
 <!-- inactive-ok-file: THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
+<!-- inactive-ok-file: THEORY-658 — Proposed; Nahas and Sachs's reply, cited in the note of 2026-12-05 -->
 
 # THEORY-072: Organisms differ from flames by differentiation
 
@@ -317,3 +318,21 @@ leave the promote_when's first half undone**.
 A reading of the book's chapters 1 and 3 is still what the promote_when
 names. The status is unchanged; how to word the account in the light of
 this is the owner's call.
+
+## Note of 2026-12-05: the exchange "Nucleation's account of an organism, and the literature around it"
+
+The owner's U2 in that exchange (ChatGPT, pasted 2026-12-05) put this
+account's test to A's definition of an organism: "a flame doesn't satisfy
+this definition?" A5 found the same objection in the literature: Cusimano
+and Sterner (2019, LIT-tmpg8ikp, Deferred), who argue that "Self-maintaining
+systems such as candle flames can realize closure on a more thorough
+analysis of the case" (A5's quotation of their abstract, unverified until
+read). Its expected reading, THEORY-tmp1q2xr, rivals this account. It is the
+refutation this account's `promote_when` names, a flame whose wax pool and
+wick are constraints it produces, asserted without the definitions applied.
+The record already holds Nahas and Sachs's reply to it (NOTE-094,
+THEORY-658), that closure as a model need not demarcate. Nothing changes
+here; reading Cusimano and Sterner would say whether they apply Definitions
+1–4 of LIT-582 to a flame, which is what `promote_when` asks for. The
+exchange's three architectures of maintenance are filed as
+DISTINCTION-tmp0rmwg. The note is the assistant's (Claude, in this session).

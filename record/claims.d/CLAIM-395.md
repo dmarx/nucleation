@@ -161,3 +161,17 @@ its basic instances, on the action of only one constraint", while closure
 and Moreno ([NOTE-2311](../notes.d/NOTE-2311.md)) put the flame on the single-constraint side (pdf
 p. 7). Both state the authors' side of this claim's lower bound informally;
 neither derives it.
+
+## Note of 2026-12-05: the exchange "Nucleation's account of an organism, and the literature around it"
+
+A3 of that exchange (ChatGPT, pasted 2026-12-05) cited this claim correctly,
+with its condition: "the formal result does not itself demonstrate that
+every physical flame has only one relevant constraint". It then attributed
+to "the record" the two sentences on a hierarchy of time scales that this
+claim's note of 2026-10-27 quotes from A13 of another exchange; they are that
+assistant's, not this claim's. A5 named the work that contests the
+condition: Cusimano and Sterner (2019, LIT-tmpg8ikp, Deferred; expected
+reading THEORY-tmp1q2xr), who argue that a candle flame can realize closure
+on a fuller analysis. If they are right, this claim is untouched and its
+third part does not reach the flame, as "What this does not say" already
+allows. The note is the assistant's (Claude, in this session).
