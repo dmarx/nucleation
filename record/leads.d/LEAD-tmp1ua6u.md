@@ -1,0 +1,50 @@
+---
+status: Open
+title: 'Add a relation registry and reusable field definitions to luria, and apply them to this record'
+version: 1
+stage: idea
+method:
+- operationalization
+tags:
+- design-rationale
+- software-engineering
+date: '2026-12-05'
+line:
+- record-as-apparatus
+advances:
+- QUESTION-tmp649gi
+summary: >-
+  From A1 §§5 and 6 of the exchange "Consolidate Luria Config" (ChatGPT,
+  shared 2026-12-05), which A1 calls "the biggest structural opportunity
+  for Luria itself", and the owner's request of 2026-12-05 for "a
+  relation registry to make groups of relations reusable". The wording
+  is A's; adopting it is the owner's call.
+---
+<!-- inactive-ok-file: QUESTION-tmp649gi ADR-tmp9ies6 — Proposed or new; entries this entry cites as open -->
+
+# LEAD-tmp1ua6u: Add a relation registry and reusable field definitions to luria, and apply them to this record
+
+## What it would do
+
+In luria: a top-level `relations:` table declaring a relation once, with
+both ends (its forward field on the source schemes, its converse on the
+targets), from which each scheme's declarations are derived; and reusable
+field definitions that a scheme takes with `use:`, narrowed locally where it
+must be. A1: "It would make it structurally impossible to forget to declare
+a converse on one of the target schemes. In a sense, Luria has already
+implemented this principle at the instance level: derived edges are computed
+instead of stored. This would apply the same principle at the schema level."
+Then migrate this record's `luria.yaml`, reporting the declarations that
+differ for no reason.
+
+## What is not yet settled
+
+A1's figures check, on 2026-12-05: 198 field and reference declarations, 35
+of them textual repeats of another (about 173 lines); `tags` identical on
+ten schemes and `line` on eight; `integrated_by` identical on seven, which
+`SYNTHESIS.integrates` already lists; 112 references declare a converse. A1
+suggests YAML anchors as a stopgap and had not tested them: luria reads its
+configuration with `yaml.safe_load`, which resolves anchors, aliases and
+`<<` merge keys (checked on 2026-12-05), but an anchor declares no relation
+and checks nothing. Whether a group of related flags, such as
+ADR-tmp9ies6's, is a reusable field or a vocabulary group is for the design.
