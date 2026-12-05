@@ -2,6 +2,9 @@
 status: Open
 title: 'Adapt the matched-cause design of CausalTrustBench to the governed schema adaptation study'
 stage: idea
+priority: 20
+urgency: medium
+delegation: agent
 method:
 - empirical
 - operationalization
@@ -69,3 +72,14 @@ limits. Pre-register the arms and metrics instead.
 
 The next step is to write the matched causes for a schema-change episode.
 That would move this lead to `specified`.
+
+**Priority, urgency and delegation** (set 2026-12-05 at the owner's
+request).
+- **Priority 20.** This is sooner than LEAD-085's 25, because LEAD-085
+  runs CASE-253 and this lead would change its design. Doing it after the
+  run would be wasted.
+- **Urgency medium.** It sharpens a study and settles nothing by itself.
+- **Delegation agent.** Writing the matched causes, the ladder and the
+  ablations is design work an agent can do alone from the paper and
+  CASE-253. Adopting the revised design is the owner's call, as for any
+  Proposed entry, but no step of the lead needs a person.
