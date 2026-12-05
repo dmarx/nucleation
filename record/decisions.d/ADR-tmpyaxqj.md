@@ -58,13 +58,13 @@ filed as `formal`, which named only the checking. The owner asked on
     been checked, so each says how it will be: by a lead it presupposes
     or by its own `reading` method;
   - two items whose novelty a reading of their nearest precursors did
-    check, with part surviving: QUESTION-458's first part
-    (LEAD-tmpouiqu) and the open problems of directed transport
-    (LEAD-tmpbqat8).
+    check, with part surviving: [QUESTION-458](../questions.d/QUESTION-458.md)'s first part
+    ([LEAD-tmpouiqu](../leads.d/LEAD-tmpouiqu.md)) and the open problems of directed transport
+    ([LEAD-tmpbqat8](../leads.d/LEAD-tmpbqat8.md)).
   - at the owner's "file the thinner ones too", three whose check is a
-    work or two, or misses the closest precursor: CLAIM-423
-    (LEAD-tmpwolvl), CLAIM-537 with CLAIM-572 (LEAD-tmplo3bm) and
-    CLAIM-349 (LEAD-tmpp2q7w). Each reads what the check missed before
+    work or two, or misses the closest precursor: [CLAIM-423](../claims.d/CLAIM-423.md)
+    ([LEAD-tmpwolvl](../leads.d/LEAD-tmpwolvl.md)), [CLAIM-537](../claims.d/CLAIM-537.md) with [CLAIM-572](../claims.d/CLAIM-572.md) ([LEAD-tmplo3bm](../leads.d/LEAD-tmplo3bm.md)) and
+    [CLAIM-349](../claims.d/CLAIM-349.md) ([LEAD-tmpp2q7w](../leads.d/LEAD-tmpp2q7w.md)). Each reads what the check missed before
     it writes.
 - **The backlog** renders a page per method, so `docs/backlog/publication.md`
   appears with no change to the views.

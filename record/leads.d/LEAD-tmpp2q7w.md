@@ -16,16 +16,16 @@ line:
 advances:
 - CLAIM-349
 summary: >-
-  From CLAIM-349, that recognizing a signal, granting it authority and
+  From [CLAIM-349](../claims.d/CLAIM-349.md), that recognizing a signal, granting it authority and
   acting on it separate at the organizational level. Guida, Minutola and
   Presti, read, are "a prior transfer of ACT" to organizations "and not
   a prior statement of this claim's three-way split". Bond's
-  organizational flexibility model of 2018 (LIT-1830), the closest
+  organizational flexibility model of 2018 ([LIT-1830](../literature.d/LIT-1830.md)), the closest
   precursor, is Unavailable, and the claim "does not claim novelty
   against Bond". Filed at the owner's word of 2026-12-05 ("file the
   thinner ones too"), after the search of 2026-12-05 for items whose
   novelty a reading of their precursors checked found this one with a
-  thinner check than the two filed first (ADR-tmpyaxqj). Priority is
+  thinner check than the two filed first ([ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md)). Priority is
   left unset. The wording of the plan is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---

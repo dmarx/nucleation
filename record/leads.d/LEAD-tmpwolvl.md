@@ -17,16 +17,16 @@ line:
 advances:
 - CLAIM-423
 summary: >-
-  From CLAIM-423, that political timescales are not merely nested: a
+  From [CLAIM-423](../claims.d/CLAIM-423.md), that political timescales are not merely nested: a
   component's temporal horizon can decide which component holds
   authority. It concedes it is "Not new as political science" in its
   parts, and falls "if Pierson or Putnam already state it". Pierson's
   1997 precursor, Abbott, Sewell and Putnam's two-level games are read,
-  and none states it; Pierson's 2000 article (LIT-1372) is not yet read.
+  and none states it; Pierson's 2000 article ([LIT-1372](../literature.d/LIT-1372.md)) is not yet read.
   Filed at the owner's word of 2026-12-05 ("file the thinner ones too"),
   after the search of 2026-12-05 for items whose novelty a reading of
   their precursors checked found this one with a thinner check than the
-  two filed first (ADR-tmpyaxqj). Priority is left unset. The wording of
+  two filed first ([ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md)). Priority is left unset. The wording of
   the plan is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
@@ -42,7 +42,7 @@ Sewell, and the cases that would show it. Follow the write-manuscript skill.
 
 ## What is not yet settled
 
-CLAIM-423's note of 2026-10-30 says no case in the record yet shows a
+[CLAIM-423](../claims.d/CLAIM-423.md)'s note of 2026-10-30 says no case in the record yet shows a
 component's horizon, rather than a formal rule, deciding which component
 holds authority. A paper without one is a conjecture with its precursors
 placed, and may be better as a section of governance-of-possibility than a

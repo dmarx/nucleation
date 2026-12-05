@@ -45,5 +45,5 @@ Goodin's book and article are Unavailable: no lawful copy was reached.
 The lead is marked `agent` all the same, at the owner's ruling of
 2026-12-05 that a reading-only lead is an agent's: a worker tries again
 for a lawful copy, and asks the owner for one only if none is reached.
-Its case work is LEAD-tmpfp1sa. Which works on reliance and assurance to
+Its case work is [LEAD-tmpfp1sa](LEAD-tmpfp1sa.md). Which works on reliance and assurance to
 register.
