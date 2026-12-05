@@ -10,6 +10,8 @@ statement: >-
 version: 1
 standing: documented
 kind: reported-study
+reported_in:
+- LIT-tmpyy7t6
 tags:
 - representation-learning
 - linguistics

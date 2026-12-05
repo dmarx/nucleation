@@ -11,6 +11,8 @@ statement: >-
 version: 1
 standing: documented
 kind: reported-study
+reported_in:
+- LIT-tmpien8v
 tags:
 - representation-learning
 - learning-theory
