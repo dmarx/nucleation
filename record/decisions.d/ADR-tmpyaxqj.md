@@ -61,6 +61,11 @@ filed as `formal`, which named only the checking. The owner asked on
     check, with part surviving: QUESTION-458's first part
     (LEAD-tmpouiqu) and the open problems of directed transport
     (LEAD-tmpbqat8).
+  - at the owner's "file the thinner ones too", three whose check is a
+    work or two, or misses the closest precursor: CLAIM-423
+    (LEAD-tmpwolvl), CLAIM-537 with CLAIM-572 (LEAD-tmplo3bm) and
+    CLAIM-349 (LEAD-tmpp2q7w). Each reads what the check missed before
+    it writes.
 - **The backlog** renders a page per method, so `docs/backlog/publication.md`
   appears with no change to the views.
 

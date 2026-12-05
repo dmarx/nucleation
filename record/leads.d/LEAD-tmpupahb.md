@@ -4,7 +4,7 @@ title: 'Read the literature on vulnerability-based obligation and on reasonable 
 version: 1
 stage: idea
 priority: 10
-delegation: human
+delegation: agent
 method:
 - reading
 tags:
@@ -41,7 +41,9 @@ which of [QUESTION-538](../questions.d/QUESTION-538.md)'s grounds it defends and
 
 ## What is not yet settled
 
-Goodin's book and article are Unavailable: no lawful copy was reached, so
-the owner would have to supply them. That is why this lead is marked
-`human`; its case work is [LEAD-tmpfp1sa](LEAD-tmpfp1sa.md), which an agent can do. Which works
-on reliance and assurance to register.
+Goodin's book and article are Unavailable: no lawful copy was reached.
+The lead is marked `agent` all the same, at the owner's ruling of
+2026-12-05 that a reading-only lead is an agent's: a worker tries again
+for a lawful copy, and asks the owner for one only if none is reached.
+Its case work is LEAD-tmpfp1sa. Which works on reliance and assurance to
+register.

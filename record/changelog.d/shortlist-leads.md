@@ -22,3 +22,7 @@
   results whose novelty a reading of their precursors checked (luria's
   coupling of schema change to a cited decision; the open problems of
   directed transport).
+- **Three more publication leads**, for results whose novelty check is
+  thinner (political timescales and authority; robust compatibility and
+  shared budgets; access, authority and action on a signal), each reading
+  what its check missed first.
