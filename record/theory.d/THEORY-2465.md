@@ -69,10 +69,10 @@ That the work states it, until the work is read; whatever rests on it is as prov
 
 ## Note of 2026-12-05: source moved to the surviving registration
 
-The work was registered twice, as LIT-3480 and LIT-3484. LIT-3480 is
-retired as Superseded by LIT-3484, and this account's source moves with it.
-LIT-3484 has been read, and THEORY-2448 is the reading drawn from it; this
-account was anticipated before that reading. It is retired in THEORY-2448's
+The work was registered twice, as [LIT-3480](../literature.d/LIT-3480.md) and [LIT-3484](../literature.d/LIT-3484.md). [LIT-3480](../literature.d/LIT-3480.md) is
+retired as Superseded by [LIT-3484](../literature.d/LIT-3484.md), and this account's source moves with it.
+[LIT-3484](../literature.d/LIT-3484.md) has been read, and [THEORY-2448](THEORY-2448.md) is the reading drawn from it; this
+account was anticipated before that reading. It is retired in [THEORY-2448](THEORY-2448.md)'s
 favour, which states the same account from the reading and carries its
 bearings. The wording is the assistant's
 (Claude, in this session).
