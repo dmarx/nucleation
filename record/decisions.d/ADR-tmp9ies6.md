@@ -25,7 +25,7 @@ summary: >-
 
 ## Context
 
-The publication leads of ADR-tmpyaxqj raised the question of which of the
+The publication leads of [ADR-tmpyaxqj](ADR-tmpyaxqj.md) raised the question of which of the
 record's results could be published. The owner asked on 2026-12-05 for a
 simple way to tell three things apart: results confirmed correct that a
 publication lead would write up; a lead proposing an experiment nobody has
