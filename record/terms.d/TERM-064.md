@@ -359,3 +359,22 @@ And A42 §5's monitoring that produces the conformity it records
 2026-11-15, "has no place for": one that induces the distinction it
 reports. Bearing: applications and one instance of the open point. The
 term is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A8 §2 and A9's opening
+
+A8 §2 says the KDE result (that changing the estimand changes the optimal
+bandwidth) "bears directly on Nucleation's distinction between
+information availability and effective legibility". The phrase
+"effective legibility" is from ChatGPT's earlier manuscript sketch, not
+the record's. The record's term is this one: legibility, bounded above by
+what the source makes possible for an ideal receiver. A9 opens with what
+it calls "the strongest new insight": "resolution is not merely a
+property of a representation. It is a relationship among a phenomenon,
+an observer, an evaluative purpose and the resources available to
+conduct an activity." That is this term's relational form, a
+representation, an observer's rule class, its resources and a task,
+carried over to resolution. It adds the word and no new relatum. The
+bandwidth result, filed in this batch as CLAIM-tmpmgmr0, is a
+statistical instance of the term's task-relativity. There, data and
+estimator are fixed, and the best resolution turns with the task. The
+term is unchanged. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call. No status change.

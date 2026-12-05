@@ -70,6 +70,7 @@ summary: >-
 refines:
 - QUESTION-039
 ---
+<!-- inactive-ok-file: CLAIM-1721 — Proposed; cited in the note of 2026-12-05 for the acquisition-order example -->
 <!-- inactive-ok-file: CASE-331 — new; the run of LEAD-172, filed 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: THEORY-777 — Proposed; the Ising numerics, cited as open -->
@@ -324,3 +325,28 @@ must say at what risk. It bounds acquisition against the levels; it does
 not say whether the levels' rates fall with depth, which is where the
 strength sits ([LEAD-052](../leads.d/LEAD-052.md)), and it does not touch the relevance order. No
 status change.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A9 §6
+
+A9 §6 offers elementary constructions that would separate the three
+orders: "The statistical distinction between optimal bandwidths for
+density estimation and derivative estimation offers a particularly clean
+example of refinement and relevance diverging. The adaptive optimizer
+literature offers examples of acquisition order being influenced by the
+geometry of learning. The tokenizer examples offer cases where
+appropriate representational changes involve crossing segmentations
+rather than a simple progression from coarse to fine." And: "These
+observations do not answer QUESTION-217 in its full generality."
+
+The bandwidth construction holds under a condition A does not state.
+With a Gaussian kernel the estimate at bandwidth h₂ > h₁ is the estimate
+at h₁ smoothed by a Gaussian of width √(h₂² − h₁²), so the bandwidths
+form a refinement chain. Their relevance order, by MISE, is not monotone
+along it and turns with the estimand: at n = 10⁵ for a normal density
+the optimum is about 0.106 for the density and 0.189 for its first
+derivative (CLAIM-tmpmgmr0, run). For a kernel without that semigroup
+property the coarser estimate is not a function of the finer one, and
+the chain fails, so the construction then separates nothing. The
+acquisition-order example rests on CLAIM-1721: a preconditioner changes
+which solution is reached, not only how fast. The condition and the
+numbers are the assistant's (Claude, in this session); A's wording is A's (ChatGPT, at A9 of the exchange "Universal Memory Schema Argument"); adopting them is the owner's call. No status change.

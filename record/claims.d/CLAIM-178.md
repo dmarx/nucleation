@@ -104,6 +104,7 @@ summary: >-
 bears_on:
 - QUESTION-258
 ---
+<!-- inactive-ok-file: CLAIM-1427 — Proposed; cited in the note of 2026-12-05 for the correction-safety condition -->
 <!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: CLAIM-017 — Superseded; cited as the history of a thesis or term, whose change is the point -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
@@ -224,3 +225,27 @@ is the assistant's (Claude, in this session). No status change.
 
 <!-- inactive-ok-block: CLAIM-1283 TERM-175 TERM-177 — new and Proposed; the owner's hyperarticle thesis, its term, and the owner's feed -->
 The owner opened the exchange with "github dmarx/nucleation as a "hyper article "" (U1) and "an essay advocating the hyperarticle for modern scientific publishing via living documents and attribution" (U2). That takes this claim from the record's own manuscripts to scientific publishing: what is published is the work, and a paper is one view of it. It is filed as the owner's [CLAIM-1283](CLAIM-1283.md), which rests here, with its word as [TERM-175](../terms.d/TERM-175.md) (ChatGPT's definition at A5). At U5 the owner gave a view a memory ("A 'view' (with a memory) over data", [TERM-177](../terms.d/TERM-177.md)), which this claim's views do not need: a manuscript drawn from the record is a view over a memory the record keeps. The note is the assistant's (Claude, in this session), quoting the owner; adopting it is the owner's call. No status change.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A8 §4 and A9 §11
+
+Two passages in the exchange reach this claim's view model from
+multiscale statistics. A8 §4, after SiZer (Chaudhuri and Marron 1999),
+which studies which structures are significant across a range of
+bandwidths and does not pick one: "The corresponding architectural
+ambition would be to retain several representational organizations and
+select among them according to the current activity. … For memory, it
+suggests separating maintained knowledge from task-specific views of
+that knowledge." A9 §11, on rebinning a histogram while keeping its
+observations: "A system can operate at a coarse resolution while
+preserving access to the information necessary for subsequent
+refinement. … A maintained substrate can support several operational
+resolutions, with refinement available when needed."
+
+What this adds to the claim: a view can be read as a choice of
+resolution over the record, and several views at different resolutions
+need not compete. That holds only while the substrate keeps what the
+coarser views drop. Discarding the observations and keeping the bin
+counts is, in A's words, "a substantively different
+transformation", and
+CLAIM-1427 gives the condition under which a condensation stays safe
+under correction. The wording quoted is A's (ChatGPT, at A8 and A9 of the exchange "Universal Memory Schema Argument"); the reading is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.
