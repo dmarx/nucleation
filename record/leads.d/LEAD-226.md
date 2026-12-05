@@ -8,7 +8,7 @@ title: Extend the readiness simulator with a redesign arm, a sweep of reserve si
   introduced mid-run
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

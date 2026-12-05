@@ -2,7 +2,7 @@
 status: Open
 title: 'In a procedurally generated mathematical world, compare the question distributions reached with and without an acquisition against the learner''s prediction of them, scoring error both in distribution and in utility'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

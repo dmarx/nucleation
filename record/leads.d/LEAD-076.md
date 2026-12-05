@@ -6,7 +6,7 @@ formerly:
 title: 'Separate structural frustration from operative thwarting in each direction, and run the self-protecting sentry in full with hidden state and evidence restriction'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - conceptual
 - formal

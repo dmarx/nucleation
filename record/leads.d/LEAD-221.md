@@ -6,7 +6,7 @@ formerly:
 title: 'Intervene on a record-keeping team''s members and record one at a time, replacing a member while keeping the record, withdrawing the record while keeping the members, and giving one member justified dissent, to see whether team-level dispositions persist and how the team answers the dissent'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

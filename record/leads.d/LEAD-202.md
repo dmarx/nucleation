@@ -11,7 +11,7 @@ history:
   note: >-
     Done on 2026-11-21: all seven works read.
 stage: underway
-priority: medium
+urgency: medium
 method:
 - reading
 - formal

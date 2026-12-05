@@ -13,7 +13,7 @@ history:
     and filings listed and what remains. No change of status, stage or
     title.
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 - historical

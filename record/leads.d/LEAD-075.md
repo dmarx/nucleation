@@ -6,7 +6,7 @@ formerly:
 title: 'Run the staging experiment: states A and B with a staging state C, measuring the bottleneck budget, the least time at budget and the readiness, to produce the four kinds of case'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - formal
 tags:

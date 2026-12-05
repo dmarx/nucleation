@@ -15,7 +15,7 @@ history:
     Gaussian as its null, after the paper's Fig. 5B, and THEORY-2189 is
     added to advances. The design is otherwise unchanged.
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

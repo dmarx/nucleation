@@ -6,7 +6,7 @@ formerly:
 title: 'Read the robustness and insider-threat sources for the governance trade-off'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 tags:

@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmpbyvwu
 title: 'Read Callard''s Aspiration against the record''s self-formation and value-change questions'
 stage: idea
-priority: high
+urgency: high
 method:
 - reading
 tags:

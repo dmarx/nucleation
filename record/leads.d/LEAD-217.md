@@ -6,7 +6,7 @@ formerly:
 title: 'Separate interface improvement from user accommodation in an adaptive scroll interface: cross user experience with a fixed or updated mapping, freeze the mapping at intervals, test transfer to unfamiliar documents, and restore standard scrolling for a while to see what the user can do unassisted'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

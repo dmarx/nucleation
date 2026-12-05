@@ -6,7 +6,7 @@ formerly:
 title: 'Run the study of a fall in complaints: with working conditions fixed, measure separately whether members find them acceptable, see the discrepancy, are motivated and are able to voice it'
 version: 1
 stage: specified
-priority: high
+urgency: high
 method:
 - empirical
 tags:

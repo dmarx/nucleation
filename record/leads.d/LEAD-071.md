@@ -6,7 +6,7 @@ formerly:
 title: 'Read the inputs to the loot-box study'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 tags:

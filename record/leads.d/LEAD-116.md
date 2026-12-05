@@ -6,7 +6,7 @@ formerly:
 title: 'Run stochastic and factorial assembly scored by committor'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 - formal

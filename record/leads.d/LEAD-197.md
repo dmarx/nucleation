@@ -6,7 +6,7 @@ formerly:
 title: 'Run the assisted-learning study: learners matched on starting skill, practising under an assistant that does the hard step for them or one that does not'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

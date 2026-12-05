@@ -11,7 +11,7 @@ history:
   note: >-
     A dated note: Bovier and colleagues read; Fenichel still needs a copy.
 stage: underway
-priority: medium
+urgency: medium
 method:
 - reading
 - formal

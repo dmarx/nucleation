@@ -6,7 +6,9 @@ formerly:
 title: 'Run governed schema adaptation with a performance-gated arm, including its secondary estimand on routine tasks'
 version: 1
 stage: specified
-priority: high
+priority: 25
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

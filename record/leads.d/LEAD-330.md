@@ -6,7 +6,7 @@ formerly:
 title: 'Test whether psychological safety is directed, message-conditional and history-dependent, against independent measures of the conditions reported'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 - reading

@@ -6,7 +6,7 @@ formerly:
 title: 'Build a model industrial ecosystem with heterogeneous producers, a shared infrastructure bottleneck, an externality and a few declared public demands, and compare an unregulated baseline, a uniform conduct constraint and a regime that also changes infrastructure access, measuring the compatibility complex, realized violations and the recovery of rare capabilities'
 version: 2
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 - operationalization

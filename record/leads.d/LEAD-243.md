@@ -6,7 +6,7 @@ formerly:
 title: 'Build a multi-agent environment in which cooperation can change the participants'' capacities and dependencies, implicit contracts can form and governance can be revised, and compare regimes matched on joint production and ordinary behaviour by their responses to withdrawal, disagreement, renegotiation and unforeseen contingencies'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 - operationalization

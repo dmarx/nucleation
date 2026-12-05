@@ -2,7 +2,7 @@
 status: Open
 title: 'Trace the record''s configuration changes forward, measuring which perturbations each made consequential, what work it amortized, what it made possible, what it cost and whether it stayed revisable'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 - historical

@@ -786,10 +786,11 @@ vocabularies:
       underway:
         label: Underway
         blurb: being done
-  lead-priorities:
-    label: Lead priorities
-    blurb: How much a LEAD would move the record if done, for triage; set by the owner or by an audit and
-      revised freely (the decision revising the LEAD scheme).
+  lead-urgencies:
+    label: Lead urgencies
+    blurb: How much a LEAD would move the record if done, a coarse tier for triage; set by the owner or
+      by an audit and revised freely (the decision revising the LEAD scheme). Called `priority` until
+      ADR-tmpd32ny, which gave that name to the number that orders the backlog.
     alert: Closed.
     terms:
       high:
@@ -801,6 +802,20 @@ vocabularies:
       low:
         label: Low
         blurb: would move a single entry little else depends on
+  lead-delegation:
+    label: Lead delegation
+    blurb: Whether an LLM agent could carry the lead out alone, start to finish, or it needs a person at
+      some step. Unset is not yet judged (ADR-tmpgofzs).
+    alert: Closed.
+    terms:
+      agent:
+        label: Agent
+        blurb: an agent can do all of it with what it can reach itself, such as reading works it can lawfully
+          fetch, a derivation or proof, a simulation, a computation, or coding entries the record holds
+      human:
+        label: Human
+        blurb: a step needs a person, such as a copy only the owner can supply, an owner's ruling, a human
+          coder or participants, or work in the world
   lead-methods:
     label: Lead methods
     blurb: What kind of work a LEAD is. Experiment is one kind among several (CLAIM-764, ADR-109).
@@ -2414,8 +2429,19 @@ schemes:
       stage:
         vocabulary: lead-stages
         required: true
+      urgency:
+        vocabulary: lead-urgencies
+        required: false
       priority:
-        vocabulary: lead-priorities
+        label: Priority
+        blurb: when to take the lead up, a whole number from 0 to 100, lower sooner, 50 when unset; it
+          orders the backlog within and across urgencies (ADR-tmpd32ny)
+        type: integer
+        min: 0
+        max: 100
+        default: 50
+      delegation:
+        vocabulary: lead-delegation
         required: false
       blocked_on:
         label: Blocked on
@@ -2977,6 +3003,15 @@ views:
   # A page per line: the map of a line (ADR-162), one template rendered
   # once per term of `lines` (`each:`). It replaced
   # scratch/formal/line_view.py, retired on 2026-12-04.
+  # The backlog, one page per term of `lead-methods`: the Open leads of
+  # that kind, most pressing first (ADR-tmpd32ny).
+  backlog:
+    each: lead-methods
+    template: record/views.d/backlog.md.j2
+    output: docs/backlog/{term}.md
+  backlog-index:
+    template: record/views.d/backlog-index.md.j2
+    output: docs/backlog/README.md
   line:
     each: lines
     template: record/views.d/line.md.j2

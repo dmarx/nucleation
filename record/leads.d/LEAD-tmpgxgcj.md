@@ -2,7 +2,7 @@
 status: Open
 title: 'Read the two companion papers of the reusable holdout and check the deferred proofs of Thresholdout''s reuse guarantee'
 stage: idea
-priority: high
+urgency: high
 method:
 - reading
 - formal

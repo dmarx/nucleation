@@ -12,7 +12,7 @@ history:
     Done on 2026-11-21: the formal step run, both works sought and read
     through neighbours, and the claim filed.
 stage: underway
-priority: low
+urgency: low
 method:
 - reading
 - formal

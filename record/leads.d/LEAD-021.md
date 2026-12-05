@@ -6,7 +6,7 @@ formerly:
 title: 'Run diagnose-before-repair under a probe budget'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

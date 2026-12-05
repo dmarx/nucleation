@@ -6,7 +6,7 @@ formerly:
 title: 'Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention'
 version: 2
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 history:

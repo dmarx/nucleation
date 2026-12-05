@@ -6,7 +6,7 @@ formerly:
 title: 'Derive the PMI spectrum of a co-occurrence model with implication among binary attributes, and measure PMI additivity across a known hierarchy and across analogy families'
 version: 2
 stage: idea
-priority: high
+urgency: high
 method:
 - formal
 - empirical

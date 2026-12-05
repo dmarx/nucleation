@@ -6,7 +6,7 @@ formerly:
 title: 'Test institutional architectures matched on ordinary performance against a battery of deliberate disturbances'
 version: 1
 stage: idea
-priority: low
+urgency: low
 method:
 - empirical
 - conceptual
