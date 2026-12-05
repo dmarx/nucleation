@@ -32,15 +32,15 @@ summary: >-
 From the entries' tags, compute the co-occurrence graph of the topics
 (counts and a normalized association such as PMI), controlling for the
 tagging rules: the primary topic first and the flags last. From the
-decisions that added topics (ADR-003, ADR-055, ADR-062 and the rest) and the
+decisions that added topics ([ADR-003](../decisions.d/ADR-003.md), [ADR-055](../decisions.d/ADR-055.md), [ADR-062](../decisions.d/ADR-062.md) and the rest) and the
 history of `luria.yaml`, reconstruct each topic's split: when, from which
 topics, and over which holdings. Then test the owner's account
-(CLAIM-tmpihvi3): does the co-occurrence graph recover the splits the
-decisions describe? Test CLAIM-tmp35uii: are a split topic's sources its
-broader topics? And apply CLAIM-tmp2bkj0's table to the result.
+([CLAIM-tmpihvi3](../claims.d/CLAIM-tmpihvi3.md)): does the co-occurrence graph recover the splits the
+decisions describe? Test [CLAIM-tmp35uii](../claims.d/CLAIM-tmp35uii.md): are a split topic's sources its
+broader topics? And apply [CLAIM-tmp2bkj0](../claims.d/CLAIM-tmp2bkj0.md)'s table to the result.
 
 ## What is not yet settled
 
 Which association measure to use, and how to keep the tagging rules from
-making structure. CASE-344's comparison of PMI with WordNet may serve as a
+making structure. [CASE-344](../cases.d/CASE-344.md)'s comparison of PMI with WordNet may serve as a
 method.

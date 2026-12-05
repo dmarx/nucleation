@@ -14,12 +14,12 @@ summary: >-
   gotten rather large. I'm wondering if we should promote a vocabulary
   or maybe consolidate kinds somewhere or some other opportunity for
   improvement?" A1 and A2 answer with three kinds of change: promote
-  vocabularies whose values have acquired identity (CLAIM-tmp2xd3b),
+  vocabularies whose values have acquired identity ([CLAIM-tmp2xd3b](../claims.d/CLAIM-tmp2xd3b.md)),
   consolidate schemes that differ only by kind, and factor repeated
   declarations. The question is the owner's; the answers are A's, and
   adopting them is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpihvi3 CLAIM-tmp2xd3b CLAIM-tmppajqt LEAD-tmpez9d2 LEAD-tmpxr3mv LEAD-tmp24mn0 LEAD-tmplzfu4 LEAD-tmp1ua6u LEAD-tmpg7bca — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpihvi3 CLAIM-tmp2xd3b CLAIM-tmppajqt — Proposed or new; entries this entry cites as open -->
 
 # QUESTION-tmp649gi: Which of the record's configuration is knowledge about the record that belongs in entries of its own, and how should the rest be factored so that each declaration is made once?
 
@@ -35,23 +35,23 @@ record's own.
 
 A1 sorts the answer into three kinds, in its order of priority:
 
-- **Promote a vocabulary** whose values have identity of their own (CLAIM-tmp2xd3b):
+- **Promote a vocabulary** whose values have identity of their own ([CLAIM-tmp2xd3b](../claims.d/CLAIM-tmp2xd3b.md)):
   `works` and `lines` in A1, and in A2, at the owner's prompting,
-  `topics` first (LEAD-tmpez9d2, LEAD-tmpxr3mv).
+  `topics` first ([LEAD-tmpez9d2](../leads.d/LEAD-tmpez9d2.md), [LEAD-tmpxr3mv](../leads.d/LEAD-tmpxr3mv.md)).
 - **Consolidate schemes** that differ only by kind: POSTMORTEM and RETRO
-  (LEAD-tmp24mn0); EXEC to be investigated (LEAD-tmplzfu4).
+  ([LEAD-tmp24mn0](../leads.d/LEAD-tmp24mn0.md)); EXEC to be investigated ([LEAD-tmplzfu4](../leads.d/LEAD-tmplzfu4.md)).
 - **Factor repeated declarations** in luria itself: a relation registry
-  and reusable field definitions (LEAD-tmp1ua6u), and a vocabulary a scheme supplies
-  (LEAD-tmpg7bca).
+  and reusable field definitions ([LEAD-tmp1ua6u](../leads.d/LEAD-tmp1ua6u.md)), and a vocabulary a scheme supplies
+  ([LEAD-tmpg7bca](../leads.d/LEAD-tmpg7bca.md)).
 
 Behind all three is A's reading that some of the configuration is
-knowledge about the record (CLAIM-tmppajqt).
+knowledge about the record ([CLAIM-tmppajqt](../claims.d/CLAIM-tmppajqt.md)).
 
 ## Bearing
 
-- CLAIM-469 holds that luria's distinctions are revised through the
+- [CLAIM-469](../claims.d/CLAIM-469.md) holds that luria's distinctions are revised through the
   record's own use, a split scheme making one object two and a promoted
   vocabulary making a value an entity. This question asks which revisions
   are now due.
-- The owner's account of how the topics grew (CLAIM-tmpihvi3) is the case A2 turns
+- The owner's account of how the topics grew ([CLAIM-tmpihvi3](../claims.d/CLAIM-tmpihvi3.md)) is the case A2 turns
   on.

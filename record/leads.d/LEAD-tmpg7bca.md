@@ -22,7 +22,6 @@ summary: >-
   proposed extension, not a capability I found in the current schema."
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi CLAIM-tmp2xd3b — Proposed or new; entries this entry cites as open -->
 
 # LEAD-tmpg7bca: Let a luria vocabulary be derived from a scheme, keeping its values as stable slugs
 

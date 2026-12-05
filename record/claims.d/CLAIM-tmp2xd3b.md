@@ -37,7 +37,7 @@ summary: >-
   parent, a status, relations, a history), that's a type error." A does
   not cite it. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi CLAIM-tmpihvi3 LEAD-tmpez9d2 LEAD-tmpxr3mv — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpihvi3 — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-tmp2xd3b: A vocabulary value should become an entry when it acquires an identity governed on its own
 
@@ -57,15 +57,15 @@ constrained scheme: values with a label and a blurb, nothing else. When a
 record needs a value to carry more (a parent, a status, relations, a
 history), that's a type error. The repair is the long form, not a richer
 vocabulary." The claim is held here as its application to this record,
-which CLAIM-469 describes in general: "a promoted vocabulary makes a value
+which [CLAIM-469](CLAIM-469.md) describes in general: "a promoted vocabulary makes a value
 an entity".
 
 ## The cases A gives
 
 - `works`: blurbs record folding, series membership and drafts, "relationships
   and properties of documents, not definitions of vocabulary words".
-- `lines`: lines are split (ADR-082), mapped to the atlas's scopes
-  (ADR-146) and set aside.
-- `topics`, after the owner's U2: its values have a genealogy (CLAIM-tmpihvi3).
+- `lines`: lines are split ([ADR-082](../decisions.d/ADR-082.md)), mapped to the atlas's scopes
+  ([ADR-146](../decisions.d/ADR-146.md)) and set aside.
+- `topics`, after the owner's U2: its values have a genealogy ([CLAIM-tmpihvi3](CLAIM-tmpihvi3.md)).
 
-The promotions are LEAD-tmpez9d2 and LEAD-tmpxr3mv.
+The promotions are [LEAD-tmpez9d2](../leads.d/LEAD-tmpez9d2.md) and [LEAD-tmpxr3mv](../leads.d/LEAD-tmpxr3mv.md).

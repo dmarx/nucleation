@@ -212,9 +212,9 @@ This states the design intent behind the coupling this question asks about: luri
 
 ## Note of 2026-12-05: a proposal caught by a recorded decision
 
-The owner offered CASE-tmpjffl6 as an instance of part 2, the work the coupling does:
+The owner offered [CASE-tmpjffl6](../cases.d/CASE-tmpjffl6.md) as an instance of part 2, the work the coupling does:
 a merge of POSTMORTEM and RETRO, proposed by A from the configuration
-alone, had been rejected by ADR-115 in the decision that made the schema
+alone, had been rejected by [ADR-115](../decisions.d/ADR-115.md) in the decision that made the schema
 change, with its reason. The filing found the decision and filed the
 proposal as a lead that must answer it. The case is one instance, and it
 cuts both ways: the decision was missed by A's reading of the repository

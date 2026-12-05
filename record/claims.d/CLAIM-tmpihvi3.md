@@ -31,10 +31,9 @@ summary: >-
   promoting it is it would give us a more direct way to encode the
   topical hierarchy. right now, we just split when we need new
   vocabulary, and the hierarchy is implicit in the topic co-occurrence
-  structure." The claim is the owner's; A2's examples are ADR-055 and
-  ADR-062.
+  structure." The claim is the owner's; A2's examples are [ADR-055](../decisions.d/ADR-055.md) and
+  [ADR-062](../decisions.d/ADR-062.md).
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi LEAD-tmpez9d2 LEAD-tmp2dbci — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-tmpihvi3: The record's topics grow by splitting, and their hierarchy is held only in how they co-occur
 
@@ -45,16 +44,16 @@ and the hierarchy is implicit in the topic co-occurrence structure."
 
 ## What shows it
 
-- **Splits.** ADR-055 adds `endosymbiosis`, from holdings spread across
-  `ecology` and `natural-sciences`; ADR-062 adds `social-identity` and
+- **Splits.** [ADR-055](../decisions.d/ADR-055.md) adds `endosymbiosis`, from holdings spread across
+  `ecology` and `natural-sciences`; [ADR-062](../decisions.d/ADR-062.md) adds `social-identity` and
   `altruism`. Each decision says where the new topic came from, in prose;
   the vocabulary keeps only the new term.
 - **The one declared structure** is the LIT scheme's `philosophy` tag group
-  (ADR-003), a label over 25 topics, which "is not a rule about how they
+  ([ADR-003](../decisions.d/ADR-003.md)), a label over 25 topics, which "is not a rule about how they
   combine".
 
 ## What it leaves open
 
 Whether the co-occurrence structure would recover the hierarchy the
-decisions describe is LEAD-tmp2dbci's to test. Whether to hold the hierarchy as
-data is LEAD-tmpez9d2's.
+decisions describe is [LEAD-tmp2dbci](../leads.d/LEAD-tmp2dbci.md)'s to test. Whether to hold the hierarchy as
+data is [LEAD-tmpez9d2](../leads.d/LEAD-tmpez9d2.md)'s.

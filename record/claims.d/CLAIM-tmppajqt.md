@@ -35,7 +35,7 @@ summary: >-
   integration and presentation. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi CLAIM-tmp2xd3b — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CLAIM-tmp2xd3b — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-tmppajqt: Part of the record's configuration is knowledge about the record that belongs on the record
 
@@ -60,7 +60,7 @@ repository into separate records".
 
 ## What it rests on
 
-CLAIM-tmp2xd3b: a value is knowledge about the record once it has an identity of
+[CLAIM-tmp2xd3b](CLAIM-tmp2xd3b.md): a value is knowledge about the record once it has an identity of
 its own. The size of the configuration is A's signal, not its argument:
 "The size of `luria.yaml` is a useful signal of that, not merely a
 maintenance nuisance."

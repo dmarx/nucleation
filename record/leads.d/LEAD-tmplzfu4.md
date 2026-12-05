@@ -20,7 +20,6 @@ summary: >-
   of semantic drift through reuse" in the status vocabularies. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi — Proposed or new; entries this entry cites as open -->
 
 # LEAD-tmplzfu4: Settle whether an executive summary is an entry or a presentation of a synthesis, and fit the status vocabularies the argument schemes borrow
 

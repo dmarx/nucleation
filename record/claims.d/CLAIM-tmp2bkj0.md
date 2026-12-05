@@ -33,13 +33,13 @@ complements:
 summary: >-
   A's, at A2 §4 of the exchange "Consolidate Luria Config" (ChatGPT,
   shared 2026-12-05): keep the co-occurrence structure the owner points
-  to (CLAIM-tmpihvi3) "as an independent empirical signal against which
+  to ([CLAIM-tmpihvi3](CLAIM-tmpihvi3.md)) "as an independent empirical signal against which
   the explicit taxonomy can be evaluated", with a table reading kinds of
   disagreement, and the caveat that co-occurrence "is symmetric, whereas
   a broader/narrower relation is directional". The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi CLAIM-tmpihvi3 LEAD-tmp2dbci CASE-344 — Proposed or new; entries this entry cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpihvi3 CASE-344 — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-tmp2bkj0: Where the declared topic hierarchy and topic co-occurrence disagree, the disagreement is evidence for revising the taxonomy or the tagging
 
@@ -66,7 +66,7 @@ review."
 ## Gap
 
 A2 says it has "not computed the actual topical co-occurrence matrix or
-reconstructed the full taxonomy's history". The claim has no test; LEAD-tmp2dbci is
-one. The record holds a related use of co-occurrence elsewhere: CASE-344
+reconstructed the full taxonomy's history". The claim has no test; [LEAD-tmp2dbci](../leads.d/LEAD-tmp2dbci.md) is
+one. The record holds a related use of co-occurrence elsewhere: [CASE-344](../cases.d/CASE-344.md)
 reads PMI along WordNet, a declared hierarchy against co-occurrence
 statistics in text, which may supply the method.

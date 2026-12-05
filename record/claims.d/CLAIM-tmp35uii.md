@@ -34,7 +34,6 @@ summary: >-
   moral psychology, natural sciences and personhood, a subtopic of
   none). The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: QUESTION-tmp649gi CLAIM-tmpihvi3 LEAD-tmp2dbci — Proposed or new; entries this entry cites as open -->
 
 # CLAIM-tmp35uii: A topic's genealogy is not its place in the hierarchy
 
@@ -56,6 +55,6 @@ topic of all three." A2 calls its figure hypothetical.
 
 ## Check
 
-ADR-062, which added `altruism`, is the place to test the example: which
+[ADR-062](../decisions.d/ADR-062.md), which added `altruism`, is the place to test the example: which
 topics its holdings came from, and whether any of them is a topic
-`altruism` falls under. LEAD-tmp2dbci tests the claim across the record's splits.
+`altruism` falls under. [LEAD-tmp2dbci](../leads.d/LEAD-tmp2dbci.md) tests the claim across the record's splits.
