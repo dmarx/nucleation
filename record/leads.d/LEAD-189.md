@@ -13,6 +13,7 @@ history:
     and filings listed and what remains. No change of status, stage or
     title.
 stage: idea
+delegation: human
 urgency: medium
 method:
 - reading

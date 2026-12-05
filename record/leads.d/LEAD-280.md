@@ -6,6 +6,7 @@ formerly:
 title: 'Test whether corrective processes stay effective when their findings go against the interests of the authority that controls their resources, evidence, criteria, personnel or continued existence'
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:

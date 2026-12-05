@@ -48,6 +48,17 @@ proceed without them.
   step is. A lead that is mostly computation but ends with an owner's
   ruling is `human`; splitting it into two leads is the way to delegate the
   rest.
+- **A lead already partly run is judged by what remains.** When nothing
+  remains but the owner's choice between alternatives a run filed, a
+  promotion, or closing the lead, it is `human`. When work an agent could
+  do remains, it is `agent`, even if the owner will also choose among the
+  results: adopting a result is not a step of the lead, and counting it
+  would make every lead `human`.
+- **A reading-only lead is `agent`** (the owner's review comment of
+  2026-12-05: "reading-only LEADs get 'agent' delegation"). Reaching a
+  lawful copy is part of the work; a worker that reaches none asks the
+  owner for one, and that request does not make the lead `human`. A lead
+  that also has another method is judged by that method's steps.
 - **The views use it.** The backlog's front page opens with the most
   pressing Open leads marked `agent`, across methods. Each method page has
   a delegation column.
@@ -73,8 +84,10 @@ proceed without them.
   only the owner has, and an empirical lead can be a simulation, so the
   method does not settle it. `blocked_on` records a present obstacle, not
   whether a person is needed in principle.
-- **Judge every Open lead now.** That is a sweep of some 300 leads, a unit
-  of its own. It waits for the owner's go-ahead.
+- **Leave the rest unjudged.** The owner asked on 2026-12-05 for the sweep
+  ("file and sweep the leads"). It was done in its own pull request, by
+  four workers under the brief `judge-delegation`: of the 361 Open leads,
+  183 are `agent` and 178 `human`.
 
 ## Consequences
 

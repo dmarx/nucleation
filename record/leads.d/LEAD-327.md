@@ -6,6 +6,7 @@ formerly:
 title: 'Run a matched-task software experiment with a shared, bounded review budget under displaced, retained and automated assurance'
 version: 1
 stage: idea
+delegation: human
 method:
 - empirical
 tags:

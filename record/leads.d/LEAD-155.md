@@ -12,6 +12,7 @@ history:
     A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
     2026-11-26), A25 §13 (see the note). No other change.
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

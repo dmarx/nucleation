@@ -6,6 +6,7 @@ formerly:
 title: 'Run the factorial study of wording, attributed speaker and judgement order, with hierarchical, sequential and quantum models compared and the order effects of different renderings of the same sources'
 version: 1
 stage: specified
+delegation: human
 urgency: medium
 method:
 - empirical

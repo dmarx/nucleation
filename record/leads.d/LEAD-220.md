@@ -11,6 +11,7 @@ title: Build one model that hosts the four mechanisms of the governance leads
   protected anchor and a slower survey of it
 version: 1
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - formal

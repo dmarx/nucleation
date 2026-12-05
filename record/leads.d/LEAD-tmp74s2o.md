@@ -2,6 +2,7 @@
 status: Open
 title: 'Trace the record''s configuration changes forward, measuring which perturbations each made consequential, what work it amortized, what it made possible, what it cost and whether it stayed revisable'
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - empirical

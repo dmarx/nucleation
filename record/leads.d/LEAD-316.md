@@ -6,6 +6,7 @@ formerly:
 title: 'Run institutional-alignment experiments on governed records kept by AI collectives, varying one governing arrangement at a time'
 version: 1
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

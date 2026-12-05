@@ -14,6 +14,7 @@ history:
     The check of A31's declarations, the correction to the mediation
     ratio and the criteria are the assistant's (Claude, in this session).
 stage: costed
+delegation: agent
 method:
 - empirical
 tags:

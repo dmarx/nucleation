@@ -6,6 +6,7 @@ formerly:
 title: 'Tell a governance heuristic from an action heuristic: after clear feedback in one of several tasks that share a cue, test whether the shift toward deliberation generalizes across the tasks that share it, including those where intuition is still right, measured by response time and markers of deliberation apart from the choice'
 version: 1
 stage: specified
+delegation: human
 method:
 - empirical
 - operationalization

@@ -6,6 +6,7 @@ formerly:
 title: 'Read the literature on concepts revised under counterexample and on cooperation without shared meaning, to test whether misunderstanding detects or creates distinctions and when leaving it unresolved is productive'
 version: 1
 stage: idea
+delegation: agent
 urgency: low
 method:
 - reading

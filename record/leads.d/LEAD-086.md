@@ -6,6 +6,7 @@ formerly:
 title: 'Reanalyse the released r/place placement logs: recruitment after visible growth or damage, retention as a function of the survival of one''s own pixels, and the population of overwrites and repairs'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

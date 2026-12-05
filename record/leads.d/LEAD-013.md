@@ -6,6 +6,7 @@ formerly:
 title: 'Run the identity-acquisition study: when does a capability reachable by sampling become reliable in training, and does reliability coincide with the learned identity becoming localized'
 version: 1
 stage: specified
+delegation: human
 method:
 - empirical
 tags:

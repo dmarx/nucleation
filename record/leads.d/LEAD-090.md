@@ -6,6 +6,7 @@ formerly:
 title: 'Build the coupled meaning-influence model with its linearization, and place a reduced form of it inside its predecessor models or find a phenomenon it produces that they cannot'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - formal

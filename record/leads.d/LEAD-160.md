@@ -6,6 +6,7 @@ formerly:
 title: 'Run the world-model achievements study under matched competence'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

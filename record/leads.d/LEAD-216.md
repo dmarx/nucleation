@@ -9,6 +9,7 @@ title: Extend the oversight queueing model with an affected party who petitions
   of application
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 tags:

@@ -6,6 +6,7 @@ formerly:
 title: "Test what an organization's governing capability inherits across model replacement, in a two-by-two of model and developed organization under disturbance"
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 - operationalization

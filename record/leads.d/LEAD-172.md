@@ -6,6 +6,7 @@ formerly:
 title: 'Run the modular-addition checkpoint study and its prospective test: fit the coupled feature-circuit description on early checkpoints and predict later functional change under held-out training interventions'
 version: 1
 stage: specified
+delegation: agent
 urgency: high
 method:
 - empirical

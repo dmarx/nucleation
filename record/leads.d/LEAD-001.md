@@ -6,6 +6,7 @@ formerly:
 title: 'Construct cases that separate reliable performance from non-accidental epistemic competence in a learning system'
 version: 1
 stage: idea
+delegation: human
 method:
 - conceptual
 tags:

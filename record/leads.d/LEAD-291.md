@@ -6,6 +6,7 @@ formerly:
 title: 'Run the Luria study under rising automation: periodically make the inherited ontology or evaluation criteria inadequate, and measure whether the human–AI collective still recognizes the inadequacy, authorizes, implements and stays ready for the next revision'
 version: 2
 stage: idea
+delegation: human
 method:
 - empirical
 history:

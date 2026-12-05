@@ -6,6 +6,7 @@ formerly:
 title: 'Run stochastic and factorial assembly scored by committor'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

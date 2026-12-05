@@ -2,6 +2,7 @@
 status: Open
 title: 'Look for internal features that predict whether a candidate abstraction will make a later problem easier, and test by intervention whether they steer acquisition choices while leaving present problem solving intact'
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - empirical

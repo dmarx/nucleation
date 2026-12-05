@@ -6,6 +6,7 @@ formerly:
 title: 'Test whether curation develops evaluative capability rather than transmitting preference, by transfer to new objects after the curator is withdrawn'
 version: 1
 stage: idea
+delegation: human
 urgency: medium
 method:
 - empirical

@@ -13,6 +13,7 @@ history:
     exchange 'Alignment consequences brainstorm' (ChatGPT, 2026-11-26)
     build on this lead's scripts (see the note). No other change.
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

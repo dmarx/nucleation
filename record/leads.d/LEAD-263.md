@@ -6,6 +6,7 @@ formerly:
 title: 'Read the transaction-cost and dynamic-optimization literature that Article 3 of the manuscript governance-of-becoming must be compared against: Coase, Williamson, and resource-bounded planning'
 version: 1
 stage: idea
+delegation: agent
 urgency: low
 method:
 - reading

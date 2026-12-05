@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmpjue1r
 title: 'Read the research on the felt quality of insight: the fluency account, the Eureka heuristic and its failures, false insights, and the illumination and verification of mathematical discovery'
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - reading

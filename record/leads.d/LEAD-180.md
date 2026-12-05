@@ -11,6 +11,7 @@ history:
   note: >-
     A dated note added: the lead carried out in reduced form. The lead is otherwise unchanged.
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

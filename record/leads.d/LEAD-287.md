@@ -5,6 +5,7 @@ formerly:
 - LEAD-tmp3x6rg
 title: 'Find a documented case of a contextual self: three audiences meeting pairwise'
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - historical

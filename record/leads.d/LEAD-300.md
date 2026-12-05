@@ -6,6 +6,7 @@ formerly:
 title: 'Measure how much a distinction matters to the record by perturbation: change one entry, one relation or one rule in a frozen copy and diff the findings, as a dry-run impact report'
 version: 1
 stage: idea
+delegation: agent
 urgency: medium
 method:
 - empirical

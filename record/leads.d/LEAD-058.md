@@ -6,6 +6,7 @@ formerly:
 title: 'Run HiddenBench hidden-profile tasks under conversation, the published structured protocol and a governed record, tracing each clue through admission, interpretation, credit and use'
 version: 1
 stage: specified
+delegation: agent
 urgency: high
 method:
 - empirical

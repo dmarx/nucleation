@@ -6,6 +6,7 @@ formerly:
 title: 'Design a test of counterfactual epistemic richness that holds current task performance fixed, perturbs the environment and introduces unencountered questions, and measures the breadth, cost, speed and reliability of the paths to renewed understanding; and read the definitions of intelligence it would compete with'
 version: 1
 stage: idea
+delegation: agent
 urgency: low
 method:
 - operationalization

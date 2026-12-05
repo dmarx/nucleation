@@ -13,6 +13,7 @@ history:
     (CASE-347, CLAIM-926); what remains is listed. Status and
     stage unchanged.
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical
