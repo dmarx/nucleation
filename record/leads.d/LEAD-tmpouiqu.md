@@ -15,7 +15,7 @@ line:
 advances:
 - QUESTION-458
 summary: >-
-  From QUESTION-458's part 1, whether what distinguishes luria from
+  From [QUESTION-458](../questions.d/QUESTION-458.md)'s part 1, whether what distinguishes luria from
   ontology and metamodel evolution is the coupling of schema change to
   recorded decision, migration and executable checks. Its dated note of
   2026-11-12 read ten systems (among them DILIGENT, OntoGov, COPE, KGCL,
@@ -25,7 +25,7 @@ summary: >-
   process as the content it governs, with the migration landing in the
   same change". Filed at the owner's word of 2026-12-05 ("let's also
   attach publication leads to the items and results where we've
-  demonstrated novelty"), as an application of ADR-tmpyaxqj. A search of
+  demonstrated novelty"), as an application of [ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md). A search of
   the record on 2026-12-05 for items whose novelty a reading of their
   precursors checked, and part of which survived, found this among the
   few. The check is a reading of the nearest precursors, not a
@@ -49,8 +49,8 @@ luria-beyond-software, or a note of its own.
 
 Part 2 of the question, whether the coupling does work that
 argumentation-governed or performance-gated evolution does not, is
-untouched, and the paper should not claim it; LEAD-085's comparison is where
-it would be tested. LEAD-266, reading Octopus, DORA and CoARA as prior art,
+untouched, and the paper should not claim it; [LEAD-085](LEAD-085.md)'s comparison is where
+it would be tested. [LEAD-266](LEAD-266.md), reading Octopus, DORA and CoARA as prior art,
 bears on the same question and should be read before the related work is
 closed. Whether the paper is the owner's to publish, since it describes the
 owner's tool, is the owner's call.

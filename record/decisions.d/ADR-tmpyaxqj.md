@@ -52,15 +52,15 @@ filed as `formal`, which named only the checking. The owner asked on
   demonstrated novelty"), six more leads, of two kinds:
   - four of the six bounded papers A's audit puts under "Consolidate and
     publish mature arguments" that had no lead: justificatory stewardship
-    (LEAD-tmphako2), constraint as stored work (LEAD-tmpcr47n), matched
-    performance with divergent readiness (LEAD-tmpij40b) and the
-    non-composition of alignment (LEAD-tmpieyln). Their novelty has not
+    ([LEAD-tmphako2](../leads.d/LEAD-tmphako2.md)), constraint as stored work ([LEAD-tmpcr47n](../leads.d/LEAD-tmpcr47n.md)), matched
+    performance with divergent readiness ([LEAD-tmpij40b](../leads.d/LEAD-tmpij40b.md)) and the
+    non-composition of alignment ([LEAD-tmpieyln](../leads.d/LEAD-tmpieyln.md)). Their novelty has not
     been checked, so each says how it will be: by a lead it presupposes
     or by its own `reading` method;
   - two items whose novelty a reading of their nearest precursors did
-    check, with part surviving: QUESTION-458's first part
-    (LEAD-tmpouiqu) and the open problems of directed transport
-    (LEAD-tmpbqat8).
+    check, with part surviving: [QUESTION-458](../questions.d/QUESTION-458.md)'s first part
+    ([LEAD-tmpouiqu](../leads.d/LEAD-tmpouiqu.md)) and the open problems of directed transport
+    ([LEAD-tmpbqat8](../leads.d/LEAD-tmpbqat8.md)).
 - **The backlog** renders a page per method, so `docs/backlog/publication.md`
   appears with no change to the views.
 

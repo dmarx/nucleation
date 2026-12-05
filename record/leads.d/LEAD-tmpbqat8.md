@@ -21,19 +21,19 @@ advances:
 - CLAIM-088
 summary: >-
   From The pragmatic-transport line's narrowing of its novelty to what
-  survived its precursors: CLAIM-088, that only the sheaf-structured
-  application is new; CLAIM-125, two problems the literature read
+  survived its precursors: [CLAIM-088](../claims.d/CLAIM-088.md), that only the sheaf-structured
+  application is new; [CLAIM-125](../claims.d/CLAIM-125.md), two problems the literature read
   (Karvonen, Abramsky and colleagues, "Closing Bell",
   Contextuality-by-Default) does not settle, as "None of these works
   compares source and target models by what they let a decision-maker
-  do"; CLAIM-237, which poses the first and proves the preservation
+  do"; [CLAIM-237](../claims.d/CLAIM-237.md), which poses the first and proves the preservation
   direction for situation-independent classical simulations; and
-  CLAIM-245, which answers the second with a counterexample:
+  [CLAIM-245](../claims.d/CLAIM-245.md), which answers the second with a counterexample:
   deterministic recodings can create or erase contextuality, and
   per-content signalling is not monotone under them. Filed at the
   owner's word of 2026-12-05 ("let's also attach publication leads to
   the items and results where we've demonstrated novelty"), as an
-  application of ADR-tmpyaxqj. A search of the record on 2026-12-05 for
+  application of [ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md). A search of the record on 2026-12-05 for
   items whose novelty a reading of their precursors checked, and part of
   which survived, found this among the few. The check is a reading of
   the nearest precursors, not a systematic search. Priority is left
@@ -46,17 +46,17 @@ summary: >-
 ## What it would do
 
 Draft a short mathematical note: the setting (empirical models, simulations
-between them, a change of cover), CLAIM-237's posing of the first problem as
+between them, a change of cover), [CLAIM-237](../claims.d/CLAIM-237.md)'s posing of the first problem as
 an order on menus of experiments with its proof of the automatic direction,
-CLAIM-245's examples for signalling data, and what remains open, the
+[CLAIM-245](../claims.d/CLAIM-245.md)'s examples for signalling data, and what remains open, the
 converse of the first problem. Recheck each proof as it is written. Follow
 the write-manuscript skill.
 
 ## What is not yet settled
 
-Novelty here rests on a few readings: CLAIM-245's gap was named by one
-reading, and CLAIM-237's by THEORY-174's remark that the simulation preorder
+Novelty here rests on a few readings: [CLAIM-245](../claims.d/CLAIM-245.md)'s gap was named by one
+reading, and [CLAIM-237](../claims.d/CLAIM-237.md)'s by [THEORY-174](../theory.d/THEORY-174.md)'s remark that the simulation preorder
 "is not shown to relate to Blackwell's informativeness order". The lead's
 reading method is a search of the later contextuality and resource-theory
-literature for either result before the note claims it. LEAD-072 and
-LEAD-111 are formal follow-ons the note does not need.
+literature for either result before the note claims it. [LEAD-072](LEAD-072.md) and
+[LEAD-111](LEAD-111.md) are formal follow-ons the note does not need.

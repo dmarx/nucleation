@@ -27,8 +27,8 @@ summary: >-
   performance does not establish reorganization capacity." Filed at the
   owner's word of 2026-12-05 ("let's also attach publication leads to
   the items and results where we've demonstrated novelty"), as an
-  application of ADR-tmpyaxqj. Priority is left unset: A's tiers are not
-  the shortlist the backlog was seeded from (ADR-tmpd32ny). The wording
+  application of [ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md). Priority is left unset: A's tiers are not
+  the shortlist the backlog was seeded from ([ADR-tmpd32ny](../decisions.d/ADR-tmpd32ny.md)). The wording
   of the plan is the assistant's (Claude, in this session); adopting it
   is the owner's call.
 ---
@@ -40,8 +40,8 @@ summary: >-
 Draft a paper showing that two organizations matched on ordinary performance
 can differ in their capacity to reorganize, so that the first does not
 establish the second. A names no entries for it; the assistant's starting
-points are the readiness line's reserve results, CLAIM-1093 (reserve and
-redesign are complementary) and CLAIM-1099 (redesign lowers the reserve,
+points are the readiness line's reserve results, [CLAIM-1093](../claims.d/CLAIM-1093.md) (reserve and
+redesign are complementary) and [CLAIM-1099](../claims.d/CLAIM-1099.md) (redesign lowers the reserve,
 rarely replaces it, with its constructions), and the paper's first step is
 to find the members the argument needs. Follow the write-manuscript skill.
 
@@ -50,5 +50,5 @@ to find the members the argument needs. Follow the write-manuscript skill.
 Which entries A meant is a guess, and the outline should confirm it. Novelty
 is not yet shown: the lead's reading method is a search of the literatures
 on resilience, slack and organizational ambidexterity for the separation.
-LEAD-304's battery of disturbances is the empirical test of the same
+[LEAD-304](LEAD-304.md)'s battery of disturbances is the empirical test of the same
 separation, and is not presupposed by a conditional paper.
