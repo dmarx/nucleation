@@ -6,6 +6,7 @@ formerly:
 title: 'Run the forgetting study in small transformers: whether apparent forgetting is loss, readdressing, interference or suppression'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

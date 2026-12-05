@@ -6,6 +6,7 @@ formerly:
 title: 'Run diagnose-before-repair under a probe budget'
 version: 1
 stage: specified
+delegation: agent
 urgency: medium
 method:
 - empirical

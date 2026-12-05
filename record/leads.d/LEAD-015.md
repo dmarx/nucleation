@@ -6,6 +6,7 @@ formerly:
 title: 'Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators'
 version: 1
 stage: specified
+delegation: agent
 urgency: high
 method:
 - formal

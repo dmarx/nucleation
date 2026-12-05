@@ -6,6 +6,7 @@ formerly:
 title: 'Compute turns per filed entry and set inbound references and turns per anchor against drift judged blind, to test the anchoring theses on the record''s own exchanges'
 version: 1
 stage: specified
+delegation: agent
 urgency: high
 method:
 - empirical

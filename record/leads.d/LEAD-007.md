@@ -6,6 +6,7 @@ formerly:
 title: 'Read Lippl and Lindsey on regimes of feature reuse in multi-task learning and fine-tuning, the direct precursor of Anguita and colleagues'
 version: 1
 stage: idea
+delegation: human
 method:
 - reading
 tags:

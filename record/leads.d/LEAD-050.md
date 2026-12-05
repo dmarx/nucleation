@@ -6,6 +6,7 @@ formerly:
 title: 'Read the works on epistemic governance'
 version: 1
 stage: idea
+delegation: human
 urgency: medium
 method:
 - reading

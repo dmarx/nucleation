@@ -6,6 +6,7 @@ formerly:
 title: 'Read the single unread works under central entries'
 version: 1
 stage: idea
+delegation: human
 urgency: medium
 method:
 - reading
