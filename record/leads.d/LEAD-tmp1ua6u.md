@@ -76,11 +76,11 @@ Fired on a copy of this record's config, the upgrade registered 31
 relations and 5 shared fields, and cut 3,209 lines to 2,268. The result
 loaded to the same declarations. Two of the planner's assumptions were
 wrong on this record: a remote target (ANTH) and an intended `required`
-difference (`reviews`, per ADR-115). Both were found by the dry run's
+difference (`reviews`, per [ADR-115](../decisions.d/ADR-115.md)). Both were found by the dry run's
 notes and fixed before the pull request opened.
 
 What remains is this record's migration. It waits for a luria release
-that carries #427, because a release without it would read the
+that carries [#427](https://github.com/dmarx/nucleation/issues/427), because a release without it would read the
 `relations:` table as nothing.
 
 ## History
