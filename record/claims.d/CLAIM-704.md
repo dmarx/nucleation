@@ -13,7 +13,7 @@ statement: >-
   finish in time reaches the largest possible share, μ/λ, once F ≥ s + 1/λ;
   under insufficient review capacity, scheduling distributes preventive
   rights
-version: 5
+version: 6
 history:
 - version: 2
   date: '2026-11-16'
@@ -50,6 +50,12 @@ history:
     #918): carries rightful-power as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 6
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -64,6 +70,7 @@ tags:
 - society-and-governance
 - operations-research
 - ethics
+- novelty-unchecked
 date: '2026-11-16'
 line:
 - distributed-agency

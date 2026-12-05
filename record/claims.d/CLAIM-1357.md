@@ -4,7 +4,14 @@ status: Proposed
 formerly:
 - CLAIM-tmp3dn8p
 title: 'Aligning each component does not align what they compose'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -20,6 +27,7 @@ tags:
 - agency
 - ethics
 - philosophy-of-technology
+- novelty-unchecked
 date: '2026-11-26'
 line:
 - distributed-agency

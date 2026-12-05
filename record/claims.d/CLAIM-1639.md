@@ -12,7 +12,7 @@ statement: >-
   its use, so a schema efficient for the uses its designers anticipated is
   not thereby the better schema for its user, and present adequacy does
   not rank schemas
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-04'
@@ -22,6 +22,12 @@ history:
     research program, pasted 2026-12-04, states its proposition (for
     governance-of-memory, §5, operational against developmental adequacy).
     No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -37,6 +43,7 @@ tags:
 - design-rationale
 - databases
 - learning-theory
+- novelty-unchecked
 date: '2026-12-02'
 line:
 - record-as-apparatus

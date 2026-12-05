@@ -13,7 +13,7 @@ statement: >-
   what it observes needs the second condition within each class of
   disturbances it cannot tell apart, so whether a compatible state can be
   selected lies between the two and depends on what the agent can read
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-10'
@@ -22,6 +22,13 @@ history:
     rule (2026-11-10): the entry takes part in that line's argument,
     through the first line of an entry it names: distributed-agency,
     since it bears on QUESTION-282. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    publishable, a demonstrated result held Active that a
+    publication lead on robust compatibility and shared budgets
+    would write up. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -31,6 +38,7 @@ defeated_if: >-
 tags:
 - mathematics
 - agency
+- publishable
 date: '2026-11-03'
 line:
 - will-organization

@@ -11,7 +11,7 @@ statement: >-
   budget that follows peak use they are complementary requirements rather
   than independently sufficient alternatives, unless the redesigned barrier
   is no higher than the cost of holding
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-24'
@@ -43,6 +43,12 @@ history:
     one for the other costs, and says CLAIM-1093 is the distinction);
     and the owner's word is the assent. An interpretive promotion,
     listed for the owner in the pull request.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    novelty-unchecked: proposed for publication, and no one has
+    checked whether others have written it. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: A showing that one route always requires the other, so that they are
@@ -52,6 +58,7 @@ tags:
 - operations-research
 - society-and-governance
 - self-governance
+- novelty-unchecked
 date: '2026-11-23'
 line:
 - readiness

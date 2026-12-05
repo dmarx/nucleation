@@ -444,6 +444,15 @@ vocabularies:
         blurb: 'a curation flag, not a subject — somebody judged the Anthology of the SOTA may want this
           work as well; it stays here unless a transfer is decided, and is never a primary topic
           (ADR-005, ADR-048; group: flags)'
+      publishable:
+        label: Publishable
+        blurb: 'a curation flag, not a subject — a result held correct (Active, with a demonstrated or empirical warrant) that could be written up: on a lead, the publication lead that would write it up; on a claim or other entry, the result itself; carried after the topics, never first (ADR-tmp9ies6)'
+      untried:
+        label: Untried
+        blurb: 'a curation flag, not a subject — a study or experiment that, as far as the record has read, nobody has done: on a lead, the lead that proposes it; on a claim, question or case, the entry that proposes or designs it; the entry says what was read; carried after the topics, never first (ADR-tmp9ies6)'
+      novelty-unchecked:
+        label: Novelty unchecked
+        blurb: 'a curation flag, not a subject — an idea of the record''s own not yet checked against what others have written, on a lead or on the claim, question or case that holds it; removed, with a note, when someone checks; carried after the topics, never first (ADR-tmp9ies6)'
   lit-statuses:
     label: Paper statuses
     blurb: 'A work''s standing in this record: whether it is worth reading. Not whether its findings are
@@ -1907,7 +1916,7 @@ schemes:
             blurb: tags that mark a work for a curation decision rather than say what it is about.
               Carried after the topics, never first (ADR-005).
             require: any
-            tags: [anthology-candidate]
+            tags: [anthology-candidate, publishable, untried, novelty-unchecked]
     axis: tags
     retires_on: Superseded
     successor: superseded_by
