@@ -5,13 +5,15 @@
   optimal (CLAIM-1611) to tokenizers, to medical tokenizer adaptation, and
   to the allocation of resolution (bin width, bandwidth, adaptive
   optimization). Filed, all Proposed:
-  - 28 claims, among them the owner's U2 and U8 readings in the owner's
+  - 21 claims, among them the owner's U2 and U8 readings in the owner's
     voice; the owner's "equivalently" and A's nonuniversality principle
     are filed as alternatives;
   - 8 cases, six of them reported medical tokenizer studies;
   - 3 questions, 9 leads and one argument;
-  - dated notes on 28 held entries.
-  Four constructions were run, and all came out as stated. 45 works are
+  - dated notes on 24 held entries.
+  Six constructions were run. A's held as stated; one also showed the
+  workload-reversal case cannot support "frequency is not value", and one
+  answered the nesting question for token count. 45 works are
   registered Deferred, with 35 expected readings.
 
 ### Changed
