@@ -47,6 +47,7 @@ summary: >-
   the claim is about which formulable questions gain the precedence to be
   pursued. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-tmpi6o6x LIT-tmpvtont THEORY-tmp5cl4n — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1501 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1500: Curation takes part in forming an organization's curiosity
@@ -72,3 +73,21 @@ distribution ([CLAIM-1518](CLAIM-1518.md)). [TERM-092](../terms.d/TERM-092.md)'s
 this claim concerns which of the formulable questions acquire readiness to
 pursue them, a curated and affective selection within the frontier, and,
 through evaluative absence, a narrowing of the frontier itself.
+
+## Note of 2026-12-04: the turns on will engineering, standing, the locus of learning, curiosity and attention
+
+A extends this claim to organizations. Two laboratories with researchers of
+identical interests can explore very differently if one protects
+exploratory time, keeps an archive of anomalies and lets investigations
+outgrow their specifications, and the other evaluates everything against
+fixed deliverables. A maps the record's own mechanisms onto curiosity:
+questions retain discrepancies, leads keep candidate directions, defeaters
+make inadequacies consequential, syntheses occasion reorganization, the
+dialectic regime gives exploration scoped authority, and retrospectives
+study how the record learns. A proposes reconstructing the record's
+curiosity from its history of questions and leads, comparing the reasons
+given for an inquiry with what it later made possible, anticipated against
+discovered value, with knowledge-network methods ([THEORY-tmp5cl4n](../theory.d/THEORY-tmp5cl4n.md),
+[LIT-tmpvtont](../literature.d/LIT-tmpvtont.md)). A warns that the retrospective record has selection
+and documentation biases. That learning shapes curiosity is
+[CLAIM-tmpi6o6x](CLAIM-tmpi6o6x.md).

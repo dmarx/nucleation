@@ -67,6 +67,7 @@ summary: >-
 works:
 - governance-of-possibility
 ---
+<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-383 — new, the study this claim rests on, filed in the same batch -->
 
 # CLAIM-982: Ablations tell resolve only in conjunction
@@ -127,3 +128,21 @@ maintained level of precedence, and making it fast leaves the protection
 in place while making a slow estimator fast removes inertia's. It speaks to
 [CLAIM-344](CLAIM-344.md)'s test, not to whether the claim is true, so the relation is
 carried in a dated note there.
+
+## Note of 2026-12-04: the turns on autonomy, intention, sovereignty and the engineering of susceptibility
+
+A proposes a separating construction on this claim and [CASE-383](../cases.d/CASE-383.md). Two
+organizations acquire the same operational capability by developing the
+same responsiveness g. One keeps the capacity c to investigate and revise
+g; the other lets it decay. They are matched on task performance. Then an
+independently warranted reason to change g arrives, and three probes
+follow:
+- can each detect the reason, suspend the arrangement and redirect its
+  development?
+- can it do so once the formative service is withdrawn?
+- can it do so while the service resists?
+
+A notes that optimizer momentum ([CLAIM-1192](CLAIM-1192.md)'s slow modes and [THEORY-779](../theory.d/THEORY-779.md)'s
+damping) is not resolve. The lead filed in the pull request filing the synthesis on the governance of becoming on controllability growing
+while governability contracts is the formal home; this is its empirical
+counterpart.

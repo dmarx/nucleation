@@ -40,6 +40,8 @@ tags:
 date: '2026-10-16'
 source:
 - LIT-894
+corroborates:
+- CLAIM-tmpfrow0
 summary: >-
   Pearl (2009), [LIT-894](../literature.d/LIT-894.md), skimmed in [NOTE-696](../notes.d/NOTE-696.md) from four excerpts the author
   posts: the contents, the second-edition preface, §§5.3.2–5.4.1 and the
@@ -52,6 +54,7 @@ summary: >-
 bears_on:
 - QUESTION-226
 ---
+<!-- inactive-ok-file: CLAIM-tmpfrow0 ARG-tmps117h — new; the claim this account corroborates and the entries filed with it on 2026-12-04 -->
 <!-- inactive-ok-file: NOTE-696 — Skimmed; the reading this account rests on, as it says -->
 <!-- inactive-ok-file: CLAIM-127 — Proposed; the claims that cite this account, named in Connections -->
 <!-- inactive-ok-file: THEORY-491 — Proposed; named in Connections, not leaned on -->
@@ -169,3 +172,12 @@ surgery and conditioning definitions as stated on pp. 157–158, 417 and 421.
 
 Whether the book defines intervention the same way in the chapters not read
 is [QUESTION-226](../questions.d/QUESTION-226.md).
+
+## Note of 2026-12-04: evidence for the record's reading of the conditional tier
+
+This account now `corroborates` [CLAIM-tmpfrow0](../claims.d/CLAIM-tmpfrow0.md), the claim that predicting
+what an acquisition would do is interventional. Models that agree on every
+observational distribution can disagree on an intervention's effect, so
+observed trajectories alone need not fix that prediction. The exchange
+cited Shmueli (2010) for the same point; [ARG-tmps117h](../arguments.d/ARG-tmps117h.md) rejects that
+citation as evidence and names this account as the one that bears on it.

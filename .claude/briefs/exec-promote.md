@@ -66,9 +66,10 @@ used:
    The question, Where it has got to, Its standing, What is open, What
    would move it next, Where to read more. Then a section,
    "Membership". Do not carry the workshop notes over.
-3. **Refresh against the current view.** Run
-   `python3 -I scratch/formal/line_view.py {LINE}`. Its reliance counts go
-   through the chain, as luria's pending report does, and they changed
+3. **Refresh against the current view.** Read the line's page,
+   `docs/lines/{LINE}.md` as the default branch last rendered it. Its
+   reliance counts go through the chain, as luria's pending report does,
+   and its relations are read from either side, so they changed
    after the summary was written. Correct in "Its standing":
    - the promotion candidates: Proposed entries five or more rest on;
    - every count of entries resting on a member;

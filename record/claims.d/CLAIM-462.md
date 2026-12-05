@@ -134,6 +134,7 @@ bears_on:
 - QUESTION-278
 - QUESTION-041
 ---
+<!-- inactive-ok-file: ADR-144 CLAIM-423 CLAIM-tmpldpqm — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-128 CLAIM-1245 CLAIM-1318 — Proposed; cited in the note of 2026-12-02 as A9 used them -->
 <!-- inactive-ok-file: THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
@@ -354,3 +355,10 @@ A16 §5 (ChatGPT) cites this claim accurately and sets it in a control-theoretic
 A9 §10 sets out kinds of continuity an organization can keep or lose: behaviour ("Operational continuity"), structure and governing constraints ("Organizational continuity"), commitments ("Practical continuity"), reasons and provenance ("Justificatory continuity"), and the "Capacity to reconsider commitments appropriately" ("Normative governability", [TERM-128](../terms.d/TERM-128.md)). "An organization could excel at the first three while progressively losing the last two." An organization that transmits its policies and procedures but not "the reasons upon which these arrangements were established, the objections raised against them, or the conditions under which they should be revised" has "transmitted its operative constraints while losing access to their justification"; "**The reproduction of a service organization's identity can become opposed to the continued fulfillment of its service obligations.**"
 
 This is this claim's pattern, carried across membership change. Effective action is kept by relations that differ from those that keep correctability, so the first is no evidence of the second. A9 did not cite this claim; it cited [CLAIM-1245](CLAIM-1245.md) and [CLAIM-1318](CLAIM-1318.md). The table is a taxonomy without criteria for any of its rows. It adds no evidence, only an application to transmission. No status change. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+A gives this claim's self-governing counterpart a formal setting. The
+governing configuration gets dynamics and input channels of its own, so
+an organization can gain reach through its state while losing reach over
+its own architecture ([CLAIM-tmpldpqm](CLAIM-tmpldpqm.md), [LEAD-tmp643he](../leads.d/LEAD-tmp643he.md)).

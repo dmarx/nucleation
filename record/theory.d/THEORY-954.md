@@ -40,6 +40,7 @@ summary: >-
   optimal Bayesian designs gain support points as the prior disperses rests
   on examples, not a theorem, and is not part of this account.
 ---
+<!-- inactive-ok-file: THEORY-tmpnepsm — Proposed, Rejected or new; entries this filing cites as open -->
 # THEORY-954: Bayesian design averages local criteria over prior
 
 ## Source
@@ -117,3 +118,9 @@ linearization at the guess can be estimable while the function is not.
   point example is a case where the best probes for a linearized question
   fail the real one.
 - **[THEORY-956](THEORY-956.md)** is the linear case, where none of this arises.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+The OED survey ([THEORY-tmpnepsm](THEORY-tmpnepsm.md), p. 14) calls the prior-averaged log-det
+criterion "rather imprecise", best viewed as an approximation of an expected
+utility. That supports this account's reading.

@@ -1,0 +1,54 @@
+---
+status: Proposed
+promote_when: >-
+  A reading of the work confirms that Colas and colleagues argue for
+  autotelic agents that internalize language and culture to represent,
+  imagine and be guided toward goals. Whether the account is right is not
+  asserted.
+title: 'Agents that set their own goals should internalize language and culture, using them to represent, imagine and receive guidance about goals'
+statement: >-
+  Colas, Karch, Moulin-Frier and Oudeyer argue, following Vygotsky, that
+  artificial agents which generate and pursue their own goals should
+  internalize linguistic and cultural tools, using language to represent
+  goals, to imagine new goals by composition and to take in social
+  guidance, and they propose such Vygotskian autotelic agents as a
+  research direction
+version: 1
+tags:
+- learning-theory
+- agency
+date: '2026-12-04'
+source:
+- LIT-tmpfxt6y
+summary: >-
+  Colas, Karch, Moulin-Frier and Oudeyer, language and culture
+  internalization for autotelic AI (2022). The account the record expects
+  to draw from the work, attributed at the owner's direction of 2026-12-04
+  ("file anticipated readings from here forward. register the LITs
+  deferred."). It is stated from the assistant's prior knowledge of the
+  work. The work is unread, so the statement is unverified until read, and
+  the record may build on it meanwhile: a claim resting on it carries its
+  Proposed standing, and is a reason to read the work sooner (the owner,
+  2026-12-02). The wording is the assistant's (Claude, in this session);
+  adopting it is the owner's call.
+---
+<!-- inactive-ok-file: CLAIM-1352 CLAIM-1445 — Proposed, Rejected or new; entries this filing cites as open -->
+
+# THEORY-tmpwcqeh: Agents that set their own goals should internalize language and culture, using them to represent, imagine and receive guidance about goals
+
+Colas, Karch, Moulin-Frier and Oudeyer, language and culture internalization for autotelic AI (2022).
+
+## The account, as expected
+
+Colas, Karch, Moulin-Frier and Oudeyer argue, following Vygotsky, that artificial agents which generate and pursue their own goals should internalize linguistic and cultural tools, using language to represent goals, to imagine new goals by composition and to take in social guidance, and they propose such Vygotskian autotelic agents as a research direction.
+
+This is the account the record expects to find. It is not quoted from the
+work, which is unread.
+
+## Bearing on the record
+
+It is a comparator for [CLAIM-1445](../claims.d/CLAIM-1445.md) and [CLAIM-1352](../claims.d/CLAIM-1352.md), the record's accounts of purposes and interests that arise through acquired organization.
+
+## What it does not show
+
+That the work states it, until the work is read; whatever rests on it is as provisional as it is. A proposal for design; it does not show that internalized goals are maintained by the agent rather than its training arrangement.

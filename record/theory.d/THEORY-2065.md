@@ -33,6 +33,7 @@ summary: >-
   lowering a target's cost at a fixed budget, the earlier data's cost
   counted. Proposed until its promote_when is met.
 ---
+<!-- inactive-ok-file: THEORY-2081 THEORY-tmpgvloq THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-2065: Mixing prerequisite skills speeds learning
 
@@ -75,3 +76,11 @@ composition's sub-tasks into training barely lowers the composed task's
 samples, where mixing prerequisites in saved steps here; the measures
 differ. Ito and colleagues ([THEORY-2091](THEORY-2091.md)) contrast on order: sequence
 decides everything there.
+
+## Note of 2026-12-04: readings from the exchange on developmental active learning
+
+Teacher–student curriculum learning and ALP-GMM ([THEORY-tmpgvloq](THEORY-tmpgvloq.md),
+[THEORY-tmpyf4tu](THEORY-tmpyf4tu.md)) choose tasks with no model of which skills help which,
+the contrast with this account's skills graph. ALP-GMM's mixtures beating
+a staged curriculum agrees with this account's finding that sequential
+curricula can underperform mixtures.

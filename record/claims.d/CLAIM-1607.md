@@ -13,7 +13,16 @@ statement: >-
   whether continuing to impose the present burdens is justified, though an
   enlarged complex is not itself a gain in justice and there is no
   unconditional duty to enlarge it
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-04'
+  note: >-
+    Joins the work developmental-justice (ADR-tmph9027) at its filing,
+    under ADR-104's rule: the prospectus in ChatGPT's factorization of the
+    research program, pasted 2026-12-04, states its proposition (for
+    developmental-justice, §9, justice through development). No other
+    change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -33,6 +42,7 @@ line:
 - realizability
 works:
 - organizational-origins-of-misalignment
+- developmental-justice
 rests_on:
 - CLAIM-347
 - CLAIM-361

@@ -60,6 +60,7 @@ bears_on:
 - QUESTION-095
 - QUESTION-338
 ---
+<!-- inactive-ok-file: THEORY-331 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 
 # THEORY-342: Training and search compute trade log-linearly
@@ -135,3 +136,12 @@ samples."
   per-use cost: the retrieval cost of the precomputed store, which here is
   not traded.
 - [THEORY-331](THEORY-331.md) adds the term this lacks, expected use, in language models.
+
+## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
+
+A's turn on self-play reads the exchange rate as one between spending
+work on realization and spending it on the conditions of realization. It
+adds a third use of compute: learning which searches produce valuable
+training experience ([LEAD-tmp9042n](../leads.d/LEAD-tmp9042n.md)). Small-board Hex, where this account
+measured the trade, is A's first substantial environment for
+counterfactual self-play ([LEAD-tmpbawi9](../leads.d/LEAD-tmpbawi9.md)).

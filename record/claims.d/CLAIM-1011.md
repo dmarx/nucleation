@@ -51,6 +51,8 @@ summary: >-
   ([CASE-404](../cases.d/CASE-404.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: TERM-tmpsih6i — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-tmpb3bx1 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-404 — new; the study filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1011: ReLU rescaling equals step-size change
@@ -111,3 +113,17 @@ rescaling the weights after pretraining ([THEORY-2305](../theory.d/THEORY-2305.m
 which they present as part of fine-tuning. [CLAIM-1089](CLAIM-1089.md) rests on it to
 read the case of [CLAIM-1043](CLAIM-1043.md) as one learner under two procedures. No
 status change.
+
+## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
+
+This claim is a case of A's boundary for developmental preconditioning.
+A function-preserving reparameterization is a change of per-coordinate
+step sizes, so it changes the geometry of learning without changing the
+problem ([TERM-tmpsih6i](../terms.d/TERM-tmpsih6i.md)).
+
+## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
+
+A gives the general linear case. Gradient descent after x = Az is
+preconditioned descent with P = AAᵀ ([CLAIM-tmpb3bx1](CLAIM-tmpb3bx1.md)). A applies
+[CLAIM-1089](CLAIM-1089.md)'s qualification to thinking tokens: a better representation is
+not by itself a capacity to learn.

@@ -8,6 +8,7 @@
 - [The current account](current-account.md) — the syntheses the record has admitted, line by line: what its parts add up to, with each component's own status and voice ([ADR-076](../record/decisions.d/ADR-076.md)).
 - [Readings by line](readings-by-line.md) — each line's readings, derived from the entries that use them, and the readings in force that no line uses ([ADR-090](../record/decisions.d/ADR-090.md)).
 - [Style guide](style-guide.md) — the record's standing rules for how entries are written, generated from the decisions tagged `style` ([ADR-157](../record/decisions.d/ADR-157.md)).
+- [Works](works/README.md) — the manuscripts the record's argument is gathered into, each with a page generated from its members; each line of argument has a page of the same kind in `lines/`.
 - [Workbench](workbench/README.md) — the working sessions on that argument, dated: what moved, and why.
 - [Lines of work](lineage.md) and [lines of explanation](theory-lines.md) — the relations between works and between accounts.
 - [Curation log](curation/README.md) — why things entered this record, and why they left.
