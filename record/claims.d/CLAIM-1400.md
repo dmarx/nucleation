@@ -143,3 +143,8 @@ Version 1's statement:
 > jurisdiction can matter more than a strong one with narrow jurisdiction,
 > and searching for the correct objective is no general solution
 
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Evidence, written as `corroborates` from THEORY-tmpc3kyj. Krier (2026), read in full (NOTE-tmp399dn), argues independently that convergent behaviours "depend on how agency, objectives, incentives, authority, and opportunities for action are structured" (p.14), that "intelligence should not be conflated with blind unbounded optimization" (p.14), and that failures "can be constrained by structurally restricting … the agent's allowable action space" (p.14), against "broad 'ambient authority' (like unrestricted network access)" (p.18). His reading of the HuggingFace incident puts "broad ambient authority with cybersecurity filters and egress controls off" among its causes (p.23). That supports reach over intelligence, and reach as the lever. It is weaker than the claim on the objective: Krier keeps objectives in his list of determinants and does not rank them below reach. No change to the claim.

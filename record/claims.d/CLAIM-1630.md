@@ -115,3 +115,9 @@ Added `grounds: THEORY-2404`, an expected reading filed at the owner's direction
 ## Note of 2026-12-02: grounded on an expected reading (second)
 
 Added `grounds: THEORY-2389`, an expected reading filed at the owner's direction of 2026-12-02 ("go ahead and write expected readings where they're still needed"). Gabriel and Keeling's fair treatment of claims is the claim's normative strand. Under [ADR-167](../decisions.d/ADR-167.md) the reading's Proposed standing carries to this entry, and the dependence marks the work as one to read sooner. The edge is the assistant's (Claude's).
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Evidence, written as `corroborates` from THEORY-tmpgsklh. Krier (2026), read in full (NOTE-tmp399dn), is itself an instance of the turn: a researcher at Google DeepMind arguing that safety lies in "enforcing structural limits (e.g. through harnesses) and verifying observable behaviours" (p.8), that "There's still much for the AI safety field to import from organisational management, computer security, game theory, and institutional economics" (p.19), and pointing to GDM's control agenda (Phuong et al. 2026), "which Google DeepMind is actively researching … and implementing" (p.22). It supports the claim's first clause, the surrounding organization as an object of alignment research. It bears on the narrowing clause as the claim predicts: the paper's organization is a harness and an institutional order, and it does not integrate how the organization develops. It is independent of the claim's two grounds. No change to the claim.

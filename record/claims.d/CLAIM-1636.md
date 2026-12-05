@@ -112,3 +112,9 @@ gap is the assistant's (Claude, in this session).
 That model alignment is unimportant or secondary in difficulty. A71 calls
 it "specialized", and a specialized service can be the hardest part of
 provision.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Evidence, written as `corroborates` from THEORY-tmpgsklh. Krier (2026), read in full (NOTE-tmp399dn), argues independently that what a model does is largely set by the system around it: "persistence, authority, and division of labour are largely properties of the surrounding agentic harness … rather than intrinsic drives inside the weights" (p.4); a deployed model is "a software object developed to perform a service for a client" (p.4); downstream organizations "design a specialised application, verify its safety, integrate it" (p.13); and Figure 1 (p.5) nests the base model inside post-training, scaffolds, multi-agent harnesses and institutional governance. Model propensities "are important features worth shaping", but "they alone are insufficient" (p.22). That supports the claim's producer–consumer reading of model alignment. It does not reach the last clause, that what is demanded of the model develops as the organization develops. No change to the claim.

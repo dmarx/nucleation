@@ -90,3 +90,9 @@ capability are properties of the optimizer and not of its jurisdiction.
 It does not say the organizational problems are unreal or easy. [CLAIM-1398](CLAIM-1398.md)'s
 own "What it does not say" keeps the AI-specific failures inside the larger
 problem, and this rival denies that they belong there.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: CLAIM-1701 THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Krier (2026), read in full (NOTE-tmp399dn), tells against this rival, by argument and not data. He treats misgeneralization and reward hacking, two of the families listed, as "a standard statistical robustness and specification failure that can be addressed with better RL and training environments (on the model side) and better scaffolds and sandboxes (on the deployment side)" (p.18), and finds reward hacking in bureaucracies too (pp.11, 21). That denies "new in kind" for those families and puts part of the remedy outside the model. It does not meet the first defeater as written: he keeps a model-side remedy, so he does not show the failures are "remedied only through" the organization. The opposition runs through CLAIM-1701, which THEORY-tmpgsklh corroborates and which objects to this claim; no ARG is filed, since no status rests on it. No change to the claim.

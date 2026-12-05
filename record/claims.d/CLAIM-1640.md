@@ -94,3 +94,9 @@ governs whether they are used. Differentiation helps only as far as the
 dispositions to check are independent, which is the first clause of
 `defeated_if`. Nor does it say the apparatus is aligned. It says the
 problem has been made governable in parts, not solved.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Evidence, written as `corroborates` from THEORY-tmpgsklh. Krier (2026), read in full (NOTE-tmp399dn), argues independently that organizations that are not "naturally aligned" are steerable "partly as a result of their modularity and boundedness: dividing knowledge and labour across structurally contained parts makes their failure modes inspectable, and corrigible through continuous institutional design" (p.9), and that "if one abstracted humans into a unified optimizing God, designing institutions would also seem futile" (p.22). With Miller's Madisonian structure, which "pits bounded powers against one another so no single actor can fail catastrophically" (p.9), that is this claim's differentiation into separately governable relations. He does not take up the common-mode limit (CLAIM-1241). His warrant is argument. No change to the claim.
