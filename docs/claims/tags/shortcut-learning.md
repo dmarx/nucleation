@@ -6,7 +6,7 @@
 
 **Shortcut learning** — a learner acquiring a correlate of what its objective rewards instead of the thing, and failing off the training family — spurious features, simplicity bias, and shortcuts against proxy optima (ADR-155).
 
-5 of 1702 CLAIM documents. Back to the [full index](../README.md).
+5 of 1832 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

@@ -50,7 +50,7 @@ summary: >-
   is Dong's plasticity loss over Pythia training ([THEORY-1353](../theory.d/THEORY-1353.md), Proposed).
   Not run. The design is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpws8dv CLAIM-tmpzry4t — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1822 CLAIM-1831 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2006 THEORY-2013 THEORY-2019 THEORY-2025 THEORY-2039 THEORY-2042 THEORY-2049 THEORY-2053 THEORY-2056 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-697 CLAIM-758 THEORY-1353 THEORY-1703 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -212,10 +212,10 @@ acquisition budgets against it.
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 
 A's turn on pretraining extends this study from what checkpoints cost to
-teach to what they predict about being taught ([LEAD-tmp5cr8u](../leads.d/LEAD-tmp5cr8u.md)). It
+teach to what they predict about being taught ([LEAD-351](../leads.d/LEAD-351.md)). It
 keeps three models, 160M, 410M and 1.4B, and 24 checkpoints each, with
 in-context learning first and bounded fine-tuning second. It adds
 elicited and likelihood-based predictions, records each before
 branching, and realizes every candidate acquisition. It would separate
-learning, learning to learn and intelligence ([CLAIM-tmpzry4t](../claims.d/CLAIM-tmpzry4t.md)), and A
-expects them to move apart ([CLAIM-tmpws8dv](../claims.d/CLAIM-tmpws8dv.md)).
+learning, learning to learn and intelligence ([CLAIM-1831](../claims.d/CLAIM-1831.md)), and A
+expects them to move apart ([CLAIM-1822](../claims.d/CLAIM-1822.md)).

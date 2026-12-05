@@ -45,8 +45,8 @@ summary: >-
   and this term says nothing about determinism. [ADR-056](../decisions.d/ADR-056.md)'s proposed kinds
   would class it as a construct.
 ---
-<!-- inactive-ok-file: ADR-056 CLAIM-544 CLAIM-tmpay0vk — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: TERM-tmpziy7v DISTINCTION-tmpamkfw — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: ADR-056 CLAIM-544 CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-249 DISTINCTION-018 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CLAIM-174 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: LIT-1985 — Proposed, Open, Deferred or new; cited as open -->
 <!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
@@ -115,18 +115,18 @@ term's exclusion of mere installation. No change to the term.
 A asks what makes a motivated change to a Luria configuration
 self-formation in this term's sense. A answers that it meets the term's
 provenance, maintenance and transfer conditions, and that a configuration
-copied without its rationale is installation ([CLAIM-tmpay0vk](../claims.d/CLAIM-tmpay0vk.md)). A also
+copied without its rationale is installation ([CLAIM-1738](../claims.d/CLAIM-1738.md)). A also
 asks for a broader account of intentional participation in one's
 formation, for deliberately seeking a transformation that someone else
-mediates. This term's stipulation excludes that case ([QUESTION-tmpbg5hc](../questions.d/QUESTION-tmpbg5hc.md)).
+mediates. This term's stipulation excludes that case ([QUESTION-574](../questions.d/QUESTION-574.md)).
 
 ## Note of 2026-12-04: not autopoiesis
 
 The owner asked on 2026-12-04 whether this term would be better named
-"autopoiesis", pointing to Segura (2026, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md)). It keeps its name.
-Autopoiesis ([TERM-tmpziy7v](TERM-tmpziy7v.md)) is a system's continued production of the
+"autopoiesis", pointing to Segura (2026, [LIT-3515](../literature.d/LIT-3515.md)). It keeps its name.
+Autopoiesis ([TERM-249](TERM-249.md)) is a system's continued production of the
 components and boundary that realize it, which conserves an organization;
 this term is the production of a capacity the agent did not have. The two
-come apart in both directions, and [DISTINCTION-tmpamkfw](../distinctions.d/DISTINCTION-tmpamkfw.md) says how to tell
+come apart in both directions, and [DISTINCTION-018](../distinctions.d/DISTINCTION-018.md) says how to tell
 them apart: Segura's closure test for autopoiesis, this term's transfer
 test for self-formation. The definition is unchanged.

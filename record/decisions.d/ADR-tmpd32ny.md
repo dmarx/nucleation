@@ -91,7 +91,7 @@ groups by. Neither needed adding.
   | [LEAD-312](../leads.d/LEAD-312.md) | 25 | named at P1, owner capability trajectories |
   | [LEAD-343](../leads.d/LEAD-343.md) | 30 | named at P2, and advances [QUESTION-568](../questions.d/QUESTION-568.md), P1 |
   | [LEAD-077](../leads.d/LEAD-077.md) | 30 | advances [CLAIM-467](../claims.d/CLAIM-467.md), P1 |
-  | [LEAD-tmp4yyu5](../leads.d/LEAD-tmp4yyu5.md) | 30 | advances [CLAIM-467](../claims.d/CLAIM-467.md), P1 |
+  | [LEAD-350](../leads.d/LEAD-350.md) | 30 | advances [CLAIM-467](../claims.d/CLAIM-467.md), P1 |
 
   Seven items have no lead: [ARG-278](../arguments.d/ARG-278.md) (P0), [QUESTION-538](../questions.d/QUESTION-538.md) (P0), [QUESTION-566](../questions.d/QUESTION-566.md),
   [CLAIM-1700](../claims.d/CLAIM-1700.md) and Appendix Q (P1), [CLAIM-1639](../claims.d/CLAIM-1639.md) (P2), and [CASE-325](../cases.d/CASE-325.md) beyond

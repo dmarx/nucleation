@@ -91,7 +91,7 @@ summary: >-
 bears_on:
 - QUESTION-423
 ---
-<!-- inactive-ok-file: CLAIM-tmpq4vl8 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-609: Bond stiffness never redirects zero-mode force
 
@@ -125,4 +125,4 @@ prestress, an established relation in the network, not by bond stiffness.
 A's organizational analogue: a commitment or acquired regulatory
 structure can make an otherwise inconsequential intervention effective,
 which changing component strengths does not reproduce. The local
-formalization is [CLAIM-tmpq4vl8](CLAIM-tmpq4vl8.md).
+formalization is [CLAIM-1791](CLAIM-1791.md).

@@ -27,7 +27,7 @@ summary: >-
   compatible subsystem helps; this asks by which of the two routes. The
   wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-397: Under what conditions does a partial organization increase the probability of subsequent organization by changing the transition dynamics, rather than merely providing a more advanced initial state?
 
@@ -146,7 +146,7 @@ A model with invented rates. No status changes.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-ALP-GMM's toy space ([THEORY-tmpyf4tu](../theory.d/THEORY-tmpyf4tu.md), Appendix A) is a small instance. A
+ALP-GMM's toy space ([THEORY-2468](../theory.d/THEORY-2468.md), Appendix A) is a small instance. A
 hypercube is locked until enough samples are taken in a neighbouring one.
 Practice in the prerequisite yields progress of its own, so it does not
 separate the question's routes.

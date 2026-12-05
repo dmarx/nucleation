@@ -92,7 +92,7 @@ summary: >-
   no entry on inalienability. The wording is A's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp4ixal — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1719 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-083 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: CASE-286 — filed from the same exchange, Proposed or new -->
 
@@ -200,4 +200,4 @@ A carries this claim from rights to formative relationships. Authorizing
 a transformative relationship, such as joining a community whose standards
 will change what one finds significant, does not authorize it to
 extinguish one's standing to reconsider it, though the commitment need not
-be costlessly reversible ([CLAIM-tmp4ixal](CLAIM-tmp4ixal.md)).
+be costlessly reversible ([CLAIM-1719](CLAIM-1719.md)).

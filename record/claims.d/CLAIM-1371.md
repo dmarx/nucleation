@@ -59,7 +59,7 @@ summary: >-
   [CLAIM-1287](CLAIM-1287.md) (narrow optimizers value weakening the constraints on them).
   The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpc4tr2 CLAIM-tmpup3f1 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1744 CLAIM-1813 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1550 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1104 CLAIM-1252 CLAIM-1287 CLAIM-1340 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
@@ -128,5 +128,5 @@ hierarchy of revisable constraints.
 
 A states this claim's consequence for autonomy: "the sovereignty of a
 purpose is not necessarily the sovereignty of the individual pursuing
-it" ([CLAIM-tmpup3f1](CLAIM-tmpup3f1.md)). A then turns it on institutions that acquire
-foresight about others' development ([CLAIM-tmpc4tr2](CLAIM-tmpc4tr2.md)).
+it" ([CLAIM-1813](CLAIM-1813.md)). A then turns it on institutions that acquire
+foresight about others' development ([CLAIM-1744](CLAIM-1744.md)).

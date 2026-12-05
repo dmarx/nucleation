@@ -45,7 +45,7 @@ draws_on:
 - THEORY-072
 ---
 <!-- inactive-ok-file: THEORY-072 THEORY-071 — Proposed; the demarcation and the agency reading that use this sense, cited as open -->
-<!-- inactive-ok-file: NOTE-tmp9s5pu TERM-tmpziy7v — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: NOTE-2435 TERM-249 — new or Unfetched; cited in the note of 2026-12-04 -->
 
 # TERM-070: organizational closure
 
@@ -133,11 +133,11 @@ No status changes.
 
 ## Note of 2026-12-04: Segura's viability-local closure, read
 
-Segura (2026, [LIT-tmpuoxsv](../literature.d/LIT-tmpuoxsv.md), skimmed in [NOTE-tmp9s5pu](../notes.d/NOTE-tmp9s5pu.md)) names his first axiom
+Segura (2026, [LIT-3515](../literature.d/LIT-3515.md), skimmed in [NOTE-2435](../notes.d/NOTE-2435.md)) names his first axiom
 "organizational closure", but it is a closure of production: the
 realization map of a production-and-repair monad becomes an isomorphism
 after localization at a viability modality, with a produced boundary as a
 separate axiom. This term is closure of constraints. Segura sets the two
 programs side by side as "related" and distinct, and the record follows
-him: autopoiesis ([TERM-tmpziy7v](TERM-tmpziy7v.md)) is not this term, as that term's "What it
+him: autopoiesis ([TERM-249](TERM-249.md)) is not this term, as that term's "What it
 is not" says. A parallel, not evidence; the term is unchanged.

@@ -6,16 +6,25 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [4 Dec 22:50 — Segura 2026 read from the owner-supplied preview; autopoiesis and self-formation distinguished](2026-12.md#segura-2026-read-from-the-owner-supplied-preview-autopoiesis-and-self-formation-distinguished)
+- [4 Dec 05:31 — Four turns factoring the research program, re-auditing its open problems, and on the reusable holdout and benchmark depreciation (pasted 2026-12-04): eleven works registered Deferred with seven expected readings, twenty claims, two questions, nine terms and four leads](2026-12.md#four-turns-factoring-the-research-program-re-auditing-its-open-problems-and-on-the-reusable-holdout-and-benchmark-depreciation-pasted-2026-12-04-eleven-works-registered-deferred-with-seven-expected-readings-twenty-claims-two-questions-nine-terms-and-four-leads)
+- [4 Dec 04:11 — Ten turns on will engineering, standing, the locus of learning, curiosity and attention (pasted 2026-12-04): forty-two works registered Deferred with twelve expected readings, thirty-one claims, two terms and three leads](2026-12.md#ten-turns-on-will-engineering-standing-the-locus-of-learning-curiosity-and-attention-pasted-2026-12-04-forty-two-works-registered-deferred-with-twelve-expected-readings-thirty-one-claims-two-terms-and-three-leads)
+- [4 Dec 03:51 — Five turns on autonomy, intention, sovereignty and the engineering of susceptibility (pasted 2026-12-04): eight works registered Deferred with five expected readings, twenty-three claims, two terms, a question and a lead](2026-12.md#five-turns-on-autonomy-intention-sovereignty-and-the-engineering-of-susceptibility-pasted-2026-12-04-eight-works-registered-deferred-with-five-expected-readings-twenty-three-claims-two-terms-a-question-and-a-lead)
+- [4 Dec 03:39 — Four turns on susceptibility and intelligence, in-context learning, thinking tokens and preconditioning (pasted 2026-12-04): six works registered Deferred with five expected readings, thirteen claims and a lead](2026-12.md#four-turns-on-susceptibility-and-intelligence-in-context-learning-thinking-tokens-and-preconditioning-pasted-2026-12-04-six-works-registered-deferred-with-five-expected-readings-thirteen-claims-and-a-lead)
+- [4 Dec 03:32 — The synthesis "The governance of becoming" and its two turns on configuration and inductive priors (pasted 2026-12-04): one work registered Deferred, five terms, a distinction, thirteen claims, two questions and two leads](2026-12.md#the-synthesis-the-governance-of-becoming-and-its-two-turns-on-configuration-and-inductive-priors-pasted-2026-12-04-one-work-registered-deferred-five-terms-a-distinction-thirteen-claims-two-questions-and-two-leads)
+- [4 Dec 03:25 — Two earlier turns of the exchange on developmental prediction, on pretraining and on self-play (pasted 2026-12-04): seven works registered Deferred with six expected readings, and the turns' argument](2026-12.md#two-earlier-turns-of-the-exchange-on-developmental-prediction-on-pretraining-and-on-self-play-pasted-2026-12-04-seven-works-registered-deferred-with-six-expected-readings-and-the-turns-argument)
+- [4 Dec 03:17 — Two earlier turns of the exchange on developmental active learning (pasted 2026-12-04): ten works read, four terms, a distinction, eight claims and four leads](2026-12.md#two-earlier-turns-of-the-exchange-on-developmental-active-learning-pasted-2026-12-04-ten-works-read-four-terms-a-distinction-eight-claims-and-four-leads)
+- [3 Dec 23:38 — A pasted synthesis on developmental prediction and causal organization (another assistant, 2026-12-03): three works read, the construction mapped to causal states, four gaps filled](2026-12.md#a-pasted-synthesis-on-developmental-prediction-and-causal-organization-another-assistant-2026-12-03-three-works-read-the-construction-mapped-to-causal-states-four-gaps-filled)
 - [2 Dec 20:57 — The exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02): justificatory stewardship, the service triad, making oneself unnecessary and repair, with every reading Deferred](2026-12.md#the-exchange-philosophical-discourse-on-care-transfer-chatgpt-2026-12-02-justificatory-stewardship-the-service-triad-making-oneself-unnecessary-and-repair-with-every-reading-deferred)
 - [2 Dec 03:28 — The exchange "Propose Executive Summaries" (ChatGPT, shared 2026-11-30): twenty draft summaries audited, Luria as reflexive governance, and alignment as governed developmental cooperation](2026-12.md#the-exchange-propose-executive-summaries-chatgpt-shared-2026-11-30-twenty-draft-summaries-audited-luria-as-reflexive-governance-and-alignment-as-governed-developmental-cooperation)
 
 ## All books
 
-368 entries across 4 books, newest first.
+377 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 2 | 2026-12-02 | 2026-12-02 |
+| [2026-12](2026-12.md) | 11 | 2026-12-02 | 2026-12-04 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

@@ -79,7 +79,7 @@ grounds:
 uses:
 - TERM-132
 ---
-<!-- inactive-ok-file: CLAIM-tmp4ycwy — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1721 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-307 CLAIM-864 CLAIM-863 — Proposed; LEAD-199's study of 2026-11-22 and its two readings -->
 <!-- inactive-ok-file: CLAIM-785 CLAIM-783 TERM-134 — Proposed; filed on 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-478 CLAIM-184 CLAIM-191 CLAIM-114 — Proposed; open, cited for what each holds -->
@@ -237,4 +237,4 @@ A quotes the owner's formulation here as the precursor of the turn on
 preconditioning and inductive priors. A's mathematical bridge is that
 preconditioned descent on an underdetermined problem selects the
 solution of a Gaussian prior with the preconditioner as covariance
-([CLAIM-tmp4ycwy](CLAIM-tmp4ycwy.md)).
+([CLAIM-1721](CLAIM-1721.md)).

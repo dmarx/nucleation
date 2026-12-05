@@ -19,7 +19,7 @@ history:
   date: '2026-12-04'
   note: >-
     Joins the works identity-and-development-of-organization and
-    mathematics-of-governable-organization (ADR-tmph9027) at their filing,
+    mathematics-of-governable-organization (ADR-169) at their filing,
     under ADR-104's rule: the prospectus in ChatGPT's factorization of the
     research program, pasted 2026-12-04, states its proposition (for
     identity-and-development-of-organization, §6, the individuation of

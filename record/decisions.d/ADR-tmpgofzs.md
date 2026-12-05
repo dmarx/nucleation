@@ -74,7 +74,7 @@ proceed without them.
   - [LEAD-206](../leads.d/LEAD-206.md) is `human`: it asks for a human second coder.
   - The other nine are `agent`:
     - [LEAD-252](../leads.d/LEAD-252.md), a recomputation in another session;
-    - [LEAD-193](../leads.d/LEAD-193.md), [LEAD-140](../leads.d/LEAD-140.md), [LEAD-085](../leads.d/LEAD-085.md), [LEAD-077](../leads.d/LEAD-077.md) and [LEAD-tmp4yyu5](../leads.d/LEAD-tmp4yyu5.md), simulated
+    - [LEAD-193](../leads.d/LEAD-193.md), [LEAD-140](../leads.d/LEAD-140.md), [LEAD-085](../leads.d/LEAD-085.md), [LEAD-077](../leads.d/LEAD-077.md) and [LEAD-350](../leads.d/LEAD-350.md), simulated
       or agent-run studies;
     - [LEAD-249](../leads.d/LEAD-249.md), a model of a second realizer;
     - [LEAD-312](../leads.d/LEAD-312.md), coding the census and the devlog;

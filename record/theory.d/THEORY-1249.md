@@ -29,7 +29,7 @@ summary: >-
   component of the agent represents it, and it needs full observation,
   determinism and the regret bound on every listed goal.
 ---
-<!-- inactive-ok-file: CLAIM-tmplzgyl — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1780 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-1249: Deep-goal competence determines the world model
 
@@ -102,6 +102,6 @@ pins the switch.
 
 The exchange claims that an acquisition policy can become very good
 without an independently usable model of what acquisitions bring about
-([CLAIM-tmplzgyl](../claims.d/CLAIM-tmplzgyl.md)). This account is the objection: across enough goals,
+([CLAIM-1780](../claims.d/CLAIM-1780.md)). This account is the objection: across enough goals,
 competence determines an extractable world model. The claim is safest for
 policies competent over a narrow family of acquisition tasks.

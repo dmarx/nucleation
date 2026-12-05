@@ -106,7 +106,7 @@ summary: >-
   threshold of [CLAIM-185](CLAIM-185.md) are approximations to this trade, and can fail in both
   directions.
 ---
-<!-- inactive-ok-file: ADR-145 CLAIM-1065 CLAIM-1117 CLAIM-1672 CLAIM-630 CLAIM-tmpza7vw QUESTION-489 TERM-218 THEORY-tmpai69u — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-145 CLAIM-1065 CLAIM-1117 CLAIM-1672 CLAIM-630 CLAIM-1829 QUESTION-489 TERM-218 THEORY-2432 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-2023 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-603 CLAIM-731 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
@@ -222,8 +222,8 @@ The two meet at this claim's criterion. Here filing is worth it "only when expec
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-Russell and Wefald's value of computation ([THEORY-tmpai69u](../theory.d/THEORY-tmpai69u.md)) defers what
+Russell and Wefald's value of computation ([THEORY-2432](../theory.d/THEORY-2432.md)) defers what
 this claim prices: work whose value lies in later reuse, "utility over
 lifetimes". The exchange's claim that a lemma or notation is valued for
-reorganizing later computation ([CLAIM-tmpza7vw](CLAIM-tmpza7vw.md)) is this claim's case
+reorganizing later computation ([CLAIM-1829](CLAIM-1829.md)) is this claim's case
 applied to computation.

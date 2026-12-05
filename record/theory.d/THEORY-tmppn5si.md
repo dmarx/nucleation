@@ -35,7 +35,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-tmp5pq6y THEORY-2221 TERM-tmpsds9h TERM-tmpziy7v — Deferred, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: LIT-tmp5pq6y THEORY-2221 TERM-241 TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-tmppn5si: Purposiveness rests on regulatory control, not on closure alone
 
@@ -60,8 +60,8 @@ work, which is unread.
 It continues Bich and colleagues' definition of regulation as second-order
 control ([THEORY-2221](THEORY-2221.md)) into an account of teleology. It sits between
 conserving an organization and adaptivity in the record's terms: the
-regulatory capacity it names is what adaptivity ([TERM-tmpsds9h](../terms.d/TERM-tmpsds9h.md)) adds to
-autopoiesis ([TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md)), and A sets it beside the record's distinction
+regulatory capacity it names is what adaptivity ([TERM-241](../terms.d/TERM-241.md)) adds to
+autopoiesis ([TERM-249](../terms.d/TERM-249.md)), and A sets it beside the record's distinction
 between maintaining an organization and governing the conditions of its
 efficacy.
 

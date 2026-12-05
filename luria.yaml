@@ -1230,7 +1230,7 @@ vocabularies:
       identity-and-development-of-organization:
         label: 'The Identity and Development of Organization'
         blurb: 'Work I of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which
-          asked that works be filed for its components (ADR-tmph9027): Individuation, Constraint Accumulation,
+          asked that works be filed for its components (ADR-169): Individuation, Constraint Accumulation,
           and the Emergence of Organized Possibility. What makes an organization an organization and how it
           becomes capable of what its processes could not do together: individuating achievements kept apart,
           maintenance provenance, constraint as accumulated work, timescale differentiation, frustration and
@@ -1239,7 +1239,7 @@ vocabularies:
       theory-of-distinctions:
         label: 'A Theory of Distinctions'
         blurb: 'Work II of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): Representation, Observation, and
+          which asked that works be filed for its components (ADR-169): Representation, Observation, and
           the Organization of Possibility. A distinction''s adequacy is relative to what a system must
           observe, realize, evaluate or govern: sufficiency as factorization of a judgment through a
           representation, observing splits and acting merges, incomparable adequate representations, the cost
@@ -1248,7 +1248,7 @@ vocabularies:
       organization-of-inquiry:
         label: 'The Organization of Inquiry'
         blurb: 'Work III of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): How Inquiry Changes the Inquirer.
+          which asked that works be filed for its components (ADR-169): How Inquiry Changes the Inquirer.
           Inquiry as resource-bounded specification that develops the conditions under which questions become
           askable and answerable: the cost of asking, the joint inquiry frontier, evaluation as inquiry,
           acquired epistemic infrastructure, three developmental frontiers, and intelligence as anticipating
@@ -1257,7 +1257,7 @@ vocabularies:
       contracts-we-become:
         label: 'The Contracts We Become'
         blurb: 'Work V of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which
-          asked that works be filed for its components (ADR-tmph9027): Relational Invocation, Stored
+          asked that works be filed for its components (ADR-169): Relational Invocation, Stored
           Coordination, and the Formation of Interdependence. Maintained coordination acquires contractual
           structure without explicit contracting when it governs what happens on deviation, conflict or
           breach: reliance, complementary adaptation, operational standing, relational invocation,
@@ -1267,7 +1267,7 @@ vocabularies:
       architecture-of-will:
         label: 'The Architecture of Will'
         blurb: 'Work VI of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): Practical Authority,
+          which asked that works be filed for its components (ADR-169): Practical Authority,
           Organizational Affect, and the Negotiation of Incompatible Demands. An organization''s behaviour
           depends on the maintained relations governing which of its demands become practically effective,
           whether or not that authority is legitimate: differentiated authority, grants and recursive
@@ -1277,7 +1277,7 @@ vocabularies:
       developmental-justice:
         label: 'Developmental Justice'
         blurb: 'Work VII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): The Political Economy of
+          which asked that works be filed for its components (ADR-169): The Political Economy of
           Becoming. What justice requires of relationships that transform the people, capabilities,
           dependencies and possibilities it applies to, evaluated across developmental histories: standing,
           histories of obligation, dependence and capability, domination, exploited commitment, the formation
@@ -1286,7 +1286,7 @@ vocabularies:
       rightful-power:
         label: 'Rightful Power'
         blurb: 'Work VIII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): The Material Conditions of
+          which asked that works be filed for its components (ADR-169): The Material Conditions of
           Authority, Contestation, and Correction. What an organization must be able to do for its
           participants'' rights and authority to be effectively realized: competence is not authority, rights
           as properties of policies, decision against challenge, the chain of contestation, the throughput of
@@ -1295,7 +1295,7 @@ vocabularies:
       justificatory-stewardship:
         label: 'Justificatory Stewardship'
         blurb: 'Work IX of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): The Ethics of Inheriting and
+          which asked that works be filed for its components (ADR-169): The Ethics of Inheriting and
           Transferring Responsibility. What is owed to those who must continue, maintain, repair or govern the
           work left behind: handover, interventions that conceal their grounds, the beneficiary-grounded duty,
           justificatory debt (with epistemic and governing debt, proposed), prospective answerability,
@@ -1303,7 +1303,7 @@ vocabularies:
       organization-of-ignorance:
         label: 'The Organization of Ignorance'
         blurb: 'Work X of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which
-          asked that works be filed for its components (ADR-tmph9027): How Institutions Become Unable to Know
+          asked that works be filed for its components (ADR-169): How Institutions Become Unable to Know
           What They Need to Know. Ignorance as a property of organizational arrangements: selective exposure,
           evaluative capture, penalized discovery, self-confirming governance, disappearing objections,
           representational ignorance, knowledge without correction, protected evidence and epistemic self-
@@ -1312,7 +1312,7 @@ vocabularies:
       governance-of-memory:
         label: 'The Governance of Memory'
         blurb: 'Work XI of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): The Developmental Organization of
+          which asked that works be filed for its components (ADR-169): The Developmental Organization of
           Retained Work. Memory as the maintained organization of acquired distinctions, reasoning and
           capabilities: retention against operationalization, the economics of retained work, a schema as
           accumulated inquiry, operational against developmental adequacy, normative history, residual control
@@ -1320,7 +1320,7 @@ vocabularies:
       memes-that-make-worlds:
         label: 'Memes That Make Worlds'
         blurb: 'Work XII of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04,
-          which asked that works be filed for its components (ADR-tmph9027): Pragmatic Transport, Cultural
+          which asked that works be filed for its components (ADR-169): Pragmatic Transport, Cultural
           Nucleation, and the Formation of Operative Reality. What happens when an expression participates in
           organizing the world it describes: the limits of the replicator picture, convergence and drift,
           pragmatic transport, the meme as organizational seed, social attribution, hyperstition, self-
@@ -1329,7 +1329,7 @@ vocabularies:
       mathematics-of-governable-organization:
         label: 'The Mathematics of Governable Organization'
         blurb: 'The formal companion of ChatGPT''s factorization of the research program, pasted by the owner on
-          2026-12-04, which asked that works be filed for its components (ADR-tmph9027): Compatibility,
+          2026-12-04, which asked that works be filed for its components (ADR-169): Compatibility,
           Representation, Capability, and Development. The record''s formal results collected at their own
           level of abstraction and owned by no one manuscript: compatibility geometry, resource composition,
           observation and representation, dynamical individuation, capability dynamics, reorganization

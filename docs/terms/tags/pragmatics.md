@@ -6,8 +6,8 @@
 
 **Pragmatics** — language in use — speech acts and illocutionary force, assertion and common ground, presupposition, dynamic and update semantics, footing and stance in discourse, and probabilistic models of speakers and listeners (rational speech acts); what an utterance does, beyond what it says (ADR-034).
 
-0 of 220 TERM documents. Back to the [full index](../README.md).
+1 of 249 TERM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [TERM-227](../../../record/terms.d/TERM-227.md) | transmission | A names transmission as one of fourteen theoretical objects in the turn factoring the research program into fourteen works of the four turns of A the owner pasted on 2026-12-04 with the request to file works for the factorization's components: "a more stable set of theoretical objects that can be developed across works", with the primary concern "How distinctions and structures are carried across participants and time", drawn on by its Works IX, XI, XII. Filed as a term at the owner's request of 2026-12-04 that the objects have terms where the record lacks one. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. The concern is A's. | Proposed |

@@ -61,7 +61,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmp4ycwy CLAIM-tmpbogvi CLAIM-tmpjumr2 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1721 CLAIM-1742 CLAIM-1766 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-778 CLAIM-772 CLAIM-184 CLAIM-068 CLAIM-119 TERM-132 — Proposed; the claims this restates in terms of predicates, and the risks it keeps -->
 <!-- inactive-ok-file: CLAIM-783 TERM-134 TERM-133 — Proposed; filed in this contribution of 2026-11-21 -->
 
@@ -178,8 +178,8 @@ no evidence. The regulatory claim is [CLAIM-1131](CLAIM-1131.md). No status chan
 A extends this claim in two directions.
 - **To the grammar.** A configuration change narrows and inclines the
   record's development as a predicate narrows an entry's
-  ([CLAIM-tmpjumr2](CLAIM-tmpjumr2.md)).
+  ([CLAIM-1766](CLAIM-1766.md)).
 - **To dynamics.** Predicates fix a distributional prior, and the
   machinery's costs fix how readily the record reaches its favoured
-  states ([CLAIM-tmpbogvi](CLAIM-tmpbogvi.md)). Under a fixed preconditioner the two are exactly
-  related ([CLAIM-tmp4ycwy](CLAIM-tmp4ycwy.md)).
+  states ([CLAIM-1742](CLAIM-1742.md)). Under a fixed preconditioner the two are exactly
+  related ([CLAIM-1721](CLAIM-1721.md)).

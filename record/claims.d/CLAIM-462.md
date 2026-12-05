@@ -134,7 +134,7 @@ bears_on:
 - QUESTION-278
 - QUESTION-041
 ---
-<!-- inactive-ok-file: ADR-144 CLAIM-423 CLAIM-tmpldpqm — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-144 CLAIM-423 CLAIM-1777 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: TERM-128 CLAIM-1245 CLAIM-1318 — Proposed; cited in the note of 2026-12-02 as A9 used them -->
 <!-- inactive-ok-file: THEORY-1923 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
@@ -361,4 +361,4 @@ This is this claim's pattern, carried across membership change. Effective action
 A gives this claim's self-governing counterpart a formal setting. The
 governing configuration gets dynamics and input channels of its own, so
 an organization can gain reach through its state while losing reach over
-its own architecture ([CLAIM-tmpldpqm](CLAIM-tmpldpqm.md), [LEAD-tmp643he](../leads.d/LEAD-tmp643he.md)).
+its own architecture ([CLAIM-1777](CLAIM-1777.md), [LEAD-352](../leads.d/LEAD-352.md)).

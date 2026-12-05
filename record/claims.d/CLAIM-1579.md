@@ -82,6 +82,6 @@ not turn on.
 
 ## Note of 2026-12-04: the turns on developmental intelligence in pretraining and in self-play
 
-A's inquiry-frontier study ([LEAD-tmpby19j](../leads.d/LEAD-tmpby19j.md)) cites this claim as the
+A's inquiry-frontier study ([LEAD-360](../leads.d/LEAD-360.md)) cites this claim as the
 reason to score developmental prediction in utility as well as in
 distribution, and measures both.
