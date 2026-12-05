@@ -151,6 +151,6 @@ Evidence, written as `corroborates` from [THEORY-tmpc3kyj](../theory.d/THEORY-tm
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Corroborates in part (THEORY-tmpsqwgc, NOTE-tmpdoxzt). Drexler's Structured Agency Architecture has action-focused systems "execute specific tasks within scopes bounded in authority and resources, not capability", locating safety in what a component can reach, not in what it is optimizing or how capable it is. It is a design proposal, not a demonstration. The wording is the assistant's (Claude, in this session).
+Corroborates in part ([THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md), [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Drexler's Structured Agency Architecture has action-focused systems "execute specific tasks within scopes bounded in authority and resources, not capability", locating safety in what a component can reach, not in what it is optimizing or how capable it is. It is a design proposal, not a demonstration. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

@@ -125,6 +125,6 @@ Krier (2026), [LIT-tmpj3ukp](../literature.d/LIT-tmpj3ukp.md), §4 (pp.14–19),
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Parallel, no edge (THEORY-tmpsqwgc). Drexler states the condition this account develops: convergence arguments assume a system that acts on final goals, and "Without that condition, convergence arguments don't follow". He does not recast the remainder as a principal-agent problem; Krier does. The wording is the assistant's (Claude, in this session).
+Parallel, no edge ([THEORY-tmpsqwgc](THEORY-tmpsqwgc.md)). Drexler states the condition this account develops: convergence arguments assume a system that acts on final goals, and "Without that condition, convergence arguments don't follow". He does not recast the remainder as a principal-agent problem; Krier does. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

@@ -202,6 +202,6 @@ An analogy with the opposite valence, no edge. Krier (2026), read in full ([NOTE
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Corroborates (THEORY-tmpsqwgc, NOTE-tmpdoxzt). Drexler's threat model is this claim's: engagement-optimized social media and recommenders "aren't misaligned agents pursuing their own goals, they're systems doing what they were selected to do, optimizing for human-defined metrics ... yet still causing harm", "perhaps more insidious, because harms come from successfully optimizing for metrics we chose". The wording is the assistant's (Claude, in this session).
+Corroborates ([THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md), [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Drexler's threat model is this claim's: engagement-optimized social media and recommenders "aren't misaligned agents pursuing their own goals, they're systems doing what they were selected to do, optimizing for human-defined metrics ... yet still causing harm", "perhaps more insidious, because harms come from successfully optimizing for metrics we chose". The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

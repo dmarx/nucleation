@@ -103,6 +103,6 @@ Evidence, written as `corroborates` from [THEORY-tmpgsklh](../theory.d/THEORY-tm
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Corroborates (THEORY-tmpsqwgc, NOTE-tmpdoxzt). Drexler's Structured Agency Architecture separates planning, choice, bounded action and assessment, as organizations do, and "can achieve superhuman capability while maintaining decision points and oversight"; he claims it "supports risk reduction, not elimination", which is this claim's concession that no final mechanism is infallible. The wording is the assistant's (Claude, in this session).
+Corroborates ([THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md), [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Drexler's Structured Agency Architecture separates planning, choice, bounded action and assessment, as organizations do, and "can achieve superhuman capability while maintaining decision points and oversight"; he claims it "supports risk reduction, not elimination", which is this claim's concession that no final mechanism is infallible. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

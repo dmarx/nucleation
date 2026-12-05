@@ -87,6 +87,6 @@ Hendrycks's reply.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Parallel, no edge (THEORY-tmpsqwgc). Drexler makes the domestication point independently: AI is selected for "human utility and satisfaction", as domestic animals were for traits humans wanted, which "decrease wild fitness". The wording is the assistant's (Claude, in this session).
+Parallel, no edge ([THEORY-tmpsqwgc](THEORY-tmpsqwgc.md)). Drexler makes the domestication point independently: AI is selected for "human utility and satisfaction", as domestic animals were for traits humans wanted, which "decrease wild fitness". The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

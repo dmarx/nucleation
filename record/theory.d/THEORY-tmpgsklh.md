@@ -163,6 +163,6 @@ Not filed: a counter. A counter is a claim of the record's own, in the opposing 
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Carries further THEORY-tmpsqwgc, the resource frame Krier cites (Drexler 2025c), now read. Krier's account adds the economics (Coase, general-purpose technologies) and the ecosystem; the selection argument and the conditional reading of instrumental convergence are already Drexler's. The wording is the assistant's (Claude, in this session).
+Carries further [THEORY-tmpsqwgc](THEORY-tmpsqwgc.md), the resource frame Krier cites (Drexler 2025c), now read. Krier's account adds the economics (Coase, general-purpose technologies) and the ecosystem; the selection argument and the conditional reading of instrumental convergence are already Drexler's. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

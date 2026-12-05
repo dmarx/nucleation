@@ -92,6 +92,6 @@ coupling.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Corroborates, independently (THEORY-tmpsqwgc, NOTE-tmpdoxzt). Drexler finds the same two sources for AI behaviour in general: a "mimicry channel", in which language models are "trained to model the thinking of entities that value continued existence, pursue power and resources", and selection for "perceived value", closer to "domestic animal breeding", which points toward "pleasing humans". He argues it from the unit of selection, not from sycophancy studies. The wording is the assistant's (Claude, in this session).
+Corroborates, independently ([THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md), [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Drexler finds the same two sources for AI behaviour in general: a "mimicry channel", in which language models are "trained to model the thinking of entities that value continued existence, pursue power and resources", and selection for "perceived value", closer to "domestic animal breeding", which points toward "pleasing humans". He argues it from the unit of selection, not from sycophancy studies. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

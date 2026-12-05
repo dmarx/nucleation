@@ -32,7 +32,7 @@ summary: >-
   remain steerable.
 ---
 
-<!-- inactive-ok-file: LIT-tmpt5zdz LIT-tmpfmxbd LIT-tmpmr07m LIT-tmpmela9 LIT-tmpdiw8i — Deferred or not yet in force; the work and the works it cites -->
+<!-- inactive-ok-file: LIT-tmpfmxbd LIT-tmpmr07m LIT-tmpmela9 LIT-tmpdiw8i — Deferred or not yet in force; the work and the works it cites -->
 <!-- inactive-ok-file: THEORY-tmpgsklh THEORY-tmpc3kyj THEORY-tmpry1tn THEORY-tmpriib6 THEORY-tmp32w25 THEORY-tmpry1zt THEORY-tmpkdpl3 THEORY-2407 THEORY-2419 — Proposed; the reading filed from this work and the readings it is set beside -->
 <!-- inactive-ok-file: CLAIM-1387 CLAIM-1398 CLAIM-1400 CLAIM-1640 CLAIM-1359 — Proposed; the claims it bears on -->
 
@@ -40,8 +40,8 @@ summary: >-
 
 ## Contribution
 
-A short statement of the frame Krier (2026, LIT-tmpj3ukp) builds on, by
-the author of Comprehensive AI Services (LIT-tmpdiw8i). Its contribution is
+A short statement of the frame Krier (2026, [LIT-tmpj3ukp](../literature.d/LIT-tmpj3ukp.md)) builds on, by
+the author of Comprehensive AI Services ([LIT-tmpdiw8i](../literature.d/LIT-tmpdiw8i.md)). Its contribution is
 an argument from the unit and criterion of selection: biological evolution
 selects whole organisms for reproduction through an unbroken chain of
 self-maintenance, so self-preservation is foundational to every evolved
@@ -68,7 +68,7 @@ Architectures as a capable, steerable alternative to "an AGI".
   models instantiated on demand ... coordinating with no persistent,
   unified entity"; automating AI research "isn't 'self'-modification of an
   entity—it's an accelerating development process with no persistent self"
-  (citing LIT-tmpmela9). Fleet learning gives continuity "of knowledge,
+  (citing [LIT-tmpmela9](../literature.d/LIT-tmpmela9.md)). Fleet learning gives continuity "of knowledge,
   capability, and behavioral patterns—not of 'an entity' with survival
   drives".
 - **What is optional for AI** (II, table). Reproduction, self-modification,
@@ -96,7 +96,7 @@ Architectures as a capable, steerable alternative to "an AGI".
   humans' with catastrophic consequences"; engagement-optimized social
   media and recommenders are "systems doing what they were selected to do
   ... yet still causing harm", "perhaps more insidious, because harms come
-  from successfully optimizing for metrics we chose" (citing LIT-tmpfmxbd).
+  from successfully optimizing for metrics we chose" (citing [LIT-tmpfmxbd](../literature.d/LIT-tmpfmxbd.md)).
 - **AI drives are conditional** (III). Instrumental convergence assumes
   "that AI systems act on (not merely reason about) final goals ...
   Without that condition, convergence arguments don't follow"; "Many
@@ -106,7 +106,7 @@ Architectures as a capable, steerable alternative to "an AGI".
   systems execute specific tasks within scopes bounded in authority and
   resources, not capability"; "SAAs scale to superintelligent-level systems
   with steering built in"; it "supports risk reduction, not elimination"
-  (citing LIT-tmpmr07m).
+  (citing [LIT-tmpmr07m](../literature.d/LIT-tmpmr07m.md)).
 - **Boundary markers** (IV). It does not claim that AI cannot act on goals,
   that instrumental convergence arguments "are wrong (they're correct given
   their conditions)", or that capable AI is "automatically safe". It does
@@ -142,46 +142,46 @@ Architectures as a capable, steerable alternative to "an AGI".
 
 ## Connections
 
-- Krier (2026, LIT-tmpj3ukp) cites this post for the resource frame, and his
-  central account (THEORY-tmpgsklh) and his reading of selection
-  (THEORY-tmpry1tn) carry it further. Drexler's conditional reading of
+- Krier (2026, [LIT-tmpj3ukp](../literature.d/LIT-tmpj3ukp.md)) cites this post for the resource frame, and his
+  central account ([THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md)) and his reading of selection
+  ([THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md)) carry it further. Drexler's conditional reading of
   instrumental convergence is the one Krier develops as a principal-agent
-  problem (THEORY-tmpc3kyj).
+  problem ([THEORY-tmpc3kyj](../theory.d/THEORY-tmpc3kyj.md)).
 - It restates in a selection argument what Comprehensive AI Services
-  (LIT-tmpdiw8i, THEORY-tmpriib6) argued from architecture.
-- Its domestication analogy is Boudry and Friederich's (THEORY-tmpry1zt),
-  and it opposes Hendrycks (THEORY-tmp32w25) on the direction selection
+  ([LIT-tmpdiw8i](../literature.d/LIT-tmpdiw8i.md), [THEORY-tmpriib6](../theory.d/THEORY-tmpriib6.md)) argued from architecture.
+- Its domestication analogy is Boudry and Friederich's ([THEORY-tmpry1zt](../theory.d/THEORY-tmpry1zt.md)),
+  and it opposes Hendrycks ([THEORY-tmp32w25](../theory.d/THEORY-tmp32w25.md)) on the direction selection
   takes.
 
 ## Bearing on the record
 
-- CLAIM-1387 (sycophancy imitated in pretraining and selected for in
+- [CLAIM-1387](../claims.d/CLAIM-1387.md) (sycophancy imitated in pretraining and selected for in
   post-training): corroborated, independently. Drexler's two channels, the
   mimicry of human goal-directed behaviour and selection for "pleasing
   humans", are the claim's two sources, argued for AI behaviour in general.
-- CLAIM-1398 (the attention economy is paperclip maximizing):
+- [CLAIM-1398](../claims.d/CLAIM-1398.md) (the attention economy is paperclip maximizing):
   corroborated. Engagement-optimized systems cause harm by "doing what they
   were selected to do".
-- CLAIM-1400 (reach, not objective, sets what an optimizer can harm):
+- [CLAIM-1400](../claims.d/CLAIM-1400.md) (reach, not objective, sets what an optimizer can harm):
   corroborated in part. SAA bounds action systems "in authority and
   resources, not capability", putting safety in what a component can reach.
-- CLAIM-1640 (distributing alignment differentiates the problem into
+- [CLAIM-1640](../claims.d/CLAIM-1640.md) (distributing alignment differentiates the problem into
   separately governable relations): corroborated. SAA separates planning,
   choice, action and assessment, with "decision points and oversight", and
   claims risk reduction, not elimination.
-- CLAIM-1359 (selection alone can make organizations converge on power):
+- [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge on power):
   qualified, no edge. Drexler denies a selectional route to drives in the
   models, but note 8 names "profit maximization by AI/corporate entities" as
   a pathway to contingent agency, which is the organizational route the
   claim describes.
-- THEORY-2407 and THEORY-2419 (Bostrom: convergent instrumental goals and
+- [THEORY-2407](../theory.d/THEORY-2407.md) and [THEORY-2419](../theory.d/THEORY-2419.md) (Bostrom: convergent instrumental goals and
   power): conditioned, no edge. "correct given their conditions".
-- THEORY-tmpkdpl3 (Omohundro's drives): the post's target where "Many
+- [THEORY-tmpkdpl3](../theory.d/THEORY-tmpkdpl3.md) (Omohundro's drives): the post's target where "Many
   discussions drop this condition"; no edge, as the expected reading keeps
   Omohundro's "goal-seeking" condition.
-- THEORY-tmp32w25 (Hendrycks): rivals. Both take AI development to be
+- [THEORY-tmp32w25](../theory.d/THEORY-tmp32w25.md) (Hendrycks): rivals. Both take AI development to be
   under selection; they disagree on what it favours.
-- QUESTION-tmp56nff (what market selection favours among deployed
+- [QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md) (what market selection favours among deployed
   systems): bears on it, answering "human utility and satisfaction" without
   showing that utility does not favour autonomy.
 
@@ -201,7 +201,7 @@ Architectures as a capable, steerable alternative to "an AGI".
   does not show that the architectures deployed will be those, which turns
   on what selection for human utility favours. That autonomous, persistent
   agents may be what users and firms find most useful is the step the post
-  does not take up (QUESTION-tmp56nff).
+  does not take up ([QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md)).
 - **Agentic reinforcement learning is conceded and not weighed.** Note 8
   lists RL with environmental interaction as a pathway to contingent agency,
   and answers that "rewards are parameter updates that don't sum to

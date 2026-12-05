@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' (LIT-tmpt5zdz), which cites it; not read. Copy: Open: the page at its address.'
+status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' ([LIT-tmpt5zdz](LIT-tmpt5zdz.md)), which cites it; not read. Copy: Open: the page at its address.'
 title: 'The Shift from Models to Compound AI Systems'
 version: 1
 history:
@@ -18,10 +18,10 @@ first_author: 'Zaharia'
 keywords: ["compound AI systems", "retrieval", "multi-model systems"]
 implementations: []
 summary: >-
-  Zaharia et al. (2024), BAIR Blog. Drexler (LIT-tmpt5zdz, note 4) cites it as documenting the trend toward compound AI systems that combine several models, retrieval and programmatic logic rather than one model, the evidence for his claim that a deployed 'system' need not be one persistent entity. It bears on THEORY-tmpgsklh (Krier: AI as ecosystems of bounded services). Unverified until read.
+  Zaharia et al. (2024), BAIR Blog. Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 4) cites it as documenting the trend toward compound AI systems that combine several models, retrieval and programmatic logic rather than one model, the evidence for his claim that a deployed 'system' need not be one persistent entity. It bears on [THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md) (Krier: AI as ecosystems of bounded services). Unverified until read.
 ---
 
-<!-- inactive-ok-file: LIT-tmpt5zdz THEORY-tmpgsklh — Proposed or Deferred; the entries this registration names -->
+<!-- inactive-ok-file: THEORY-tmpgsklh — Proposed or Deferred; the entries this registration names -->
 
 # LIT-tmp66m9y: The Shift from Models to Compound AI Systems
 
@@ -33,4 +33,4 @@ Zaharia et al.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. (2024), BAIR Blog. Drexler (LIT-tmpt5zdz, note 4) cites it as documenting the trend toward compound AI systems that combine several models, retrieval and programmatic logic rather than one model, the evidence for his claim that a deployed 'system' need not be one persistent entity. It bears on THEORY-tmpgsklh (Krier: AI as ecosystems of bounded services). Unverified until read.
+Deferred. Unread, it grounds nothing. (2024), BAIR Blog. Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 4) cites it as documenting the trend toward compound AI systems that combine several models, retrieval and programmatic logic rather than one model, the evidence for his claim that a deployed 'system' need not be one persistent entity. It bears on [THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md) (Krier: AI as ecosystems of bounded services). Unverified until read.

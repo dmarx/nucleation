@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' (LIT-tmpt5zdz), which cites it; not read. Copy: Open: the page at its address.'
+status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' ([LIT-tmpt5zdz](LIT-tmpt5zdz.md)), which cites it; not read. Copy: Open: the page at its address.'
 title: 'How to harness powerful AI'
 version: 1
 history:
@@ -20,10 +20,10 @@ first_author: 'Drexler'
 keywords: ["structured agency", "AI architecture", "planning", "oversight"]
 implementations: []
 summary: >-
-  K. Eric Drexler (2024), AI Prospects (Substack). Drexler (LIT-tmpt5zdz, note 15) points to it for AI agency architectures, the fuller treatment of what that post calls a Structured Agency Architecture: planning, choice, bounded implementation and feedback, with AI in each role. It bears on CLAIM-1640 (distributing alignment into separately governable relations) and CLAIM-1400 (reach, not objective). Unverified until read.
+  K. Eric Drexler (2024), AI Prospects (Substack). Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 15) points to it for AI agency architectures, the fuller treatment of what that post calls a Structured Agency Architecture: planning, choice, bounded implementation and feedback, with AI in each role. It bears on [CLAIM-1640](../claims.d/CLAIM-1640.md) (distributing alignment into separately governable relations) and [CLAIM-1400](../claims.d/CLAIM-1400.md) (reach, not objective). Unverified until read.
 ---
 
-<!-- inactive-ok-file: LIT-tmpt5zdz CLAIM-1640 CLAIM-1400 — Proposed or Deferred; the entries this registration names -->
+<!-- inactive-ok-file: CLAIM-1640 CLAIM-1400 — Proposed or Deferred; the entries this registration names -->
 
 # LIT-tmpmr07m: How to harness powerful AI
 
@@ -35,4 +35,4 @@ K.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Eric Drexler (2024), AI Prospects (Substack). Drexler (LIT-tmpt5zdz, note 15) points to it for AI agency architectures, the fuller treatment of what that post calls a Structured Agency Architecture: planning, choice, bounded implementation and feedback, with AI in each role. It bears on CLAIM-1640 (distributing alignment into separately governable relations) and CLAIM-1400 (reach, not objective). Unverified until read.
+Deferred. Unread, it grounds nothing. Eric Drexler (2024), AI Prospects (Substack). Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 15) points to it for AI agency architectures, the fuller treatment of what that post calls a Structured Agency Architecture: planning, choice, bounded implementation and feedback, with AI in each role. It bears on [CLAIM-1640](../claims.d/CLAIM-1640.md) (distributing alignment into separately governable relations) and [CLAIM-1400](../claims.d/CLAIM-1400.md) (reach, not objective). Unverified until read.

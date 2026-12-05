@@ -99,6 +99,6 @@ is functional, not a claim that AIs will have motives.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Rivals THEORY-tmpsqwgc (Drexler). Both take AI development to be under selection. Hendrycks has competition favour selfish, unconstrained agents; Drexler has selection for "perceived value" favour what serves and pleases humans, "more similar to domestic animal breeding than to evolution in wild environments". Both cannot be right about the default direction; QUESTION-tmp56nff asks which holds under market competition. The wording is the assistant's (Claude, in this session).
+Rivals [THEORY-tmpsqwgc](THEORY-tmpsqwgc.md) (Drexler). Both take AI development to be under selection. Hendrycks has competition favour selfish, unconstrained agents; Drexler has selection for "perceived value" favour what serves and pleases humans, "more similar to domestic animal breeding than to evolution in wild environments". Both cannot be right about the default direction; [QUESTION-tmp56nff](../questions.d/QUESTION-tmp56nff.md) asks which holds under market competition. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

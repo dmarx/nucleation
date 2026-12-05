@@ -116,5 +116,5 @@ Qualifies, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Qualifies, no edge (NOTE-tmpdoxzt). Drexler denies that selection in ML development gives models foundational drives toward persistence, since "an individual system's own persistence" is no optimization target. But among the pathways to "contingent agency" he names "profit maximization by AI/corporate entities" (note 8), which is the organizational route this claim describes. The two agree once the unit of selection is the organization, not the model. The wording is the assistant's (Claude, in this session).
+Qualifies, no edge ([NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Drexler denies that selection in ML development gives models foundational drives toward persistence, since "an individual system's own persistence" is no optimization target. But among the pathways to "contingent agency" he names "profit maximization by AI/corporate entities" (note 8), which is the organizational route this claim describes. The two agree once the unit of selection is the organization, not the model. The wording is the assistant's (Claude, in this session).
 

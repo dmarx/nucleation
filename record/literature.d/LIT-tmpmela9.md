@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' (LIT-tmpt5zdz), which cites it; not read. Copy: Open: the page at its address.'
+status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' ([LIT-tmpt5zdz](LIT-tmpt5zdz.md)), which cites it; not read. Copy: Open: the page at its address.'
 title: 'The Reality of Recursive Improvement: How AI Automates Its Own Progress'
 version: 1
 history:
@@ -19,10 +19,10 @@ first_author: 'Drexler'
 keywords: ["recursive improvement", "AI research automation", "self-improvement"]
 implementations: []
 summary: >-
-  K. Eric Drexler (2025), AI Prospects (Substack). Drexler (LIT-tmpt5zdz, note 5) cites it for the claim that AI-driven automation of AI research is an accelerating development pipeline of tools created, modified and discarded, not a persistent entity modifying itself. It bears on THEORY-tmpry1tn (Krier: improvement without a self). Unverified until read.
+  K. Eric Drexler (2025), AI Prospects (Substack). Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 5) cites it for the claim that AI-driven automation of AI research is an accelerating development pipeline of tools created, modified and discarded, not a persistent entity modifying itself. It bears on [THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md) (Krier: improvement without a self). Unverified until read.
 ---
 
-<!-- inactive-ok-file: LIT-tmpt5zdz THEORY-tmpry1tn — Proposed or Deferred; the entries this registration names -->
+<!-- inactive-ok-file: THEORY-tmpry1tn — Proposed or Deferred; the entries this registration names -->
 
 # LIT-tmpmela9: The Reality of Recursive Improvement: How AI Automates Its Own Progress
 
@@ -34,4 +34,4 @@ K.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Eric Drexler (2025), AI Prospects (Substack). Drexler (LIT-tmpt5zdz, note 5) cites it for the claim that AI-driven automation of AI research is an accelerating development pipeline of tools created, modified and discarded, not a persistent entity modifying itself. It bears on THEORY-tmpry1tn (Krier: improvement without a self). Unverified until read.
+Deferred. Unread, it grounds nothing. Eric Drexler (2025), AI Prospects (Substack). Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 5) cites it for the claim that AI-driven automation of AI research is an accelerating development pipeline of tools created, modified and discarded, not a persistent entity modifying itself. It bears on [THEORY-tmpry1tn](../theory.d/THEORY-tmpry1tn.md) (Krier: improvement without a self). Unverified until read.

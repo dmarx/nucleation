@@ -119,6 +119,6 @@ in [NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md).
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Carries further THEORY-tmpsqwgc. Drexler argues that automating AI research "isn't 'self'-modification of an entity—it's an accelerating development process with no persistent self", and that selection on AI points to human utility, which are this account's two parts. The wording is the assistant's (Claude, in this session).
+Carries further [THEORY-tmpsqwgc](THEORY-tmpsqwgc.md). Drexler argues that automating AI research "isn't 'self'-modification of an entity—it's an accelerating development process with no persistent self", and that selection on AI points to human utility, which are this account's two parts. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

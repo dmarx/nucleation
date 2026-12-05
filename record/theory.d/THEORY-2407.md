@@ -93,6 +93,6 @@ Rivals [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md) (Krier 2026). Bostrom holds that ag
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Conditions it, no edge (THEORY-tmpsqwgc). Drexler holds instrumental convergence arguments "correct given their conditions", the condition being "that AI systems act on (not merely reason about) final goals", and objects only that "Many discussions drop this condition". This is the conditional reading Krier develops (THEORY-tmpc3kyj). The wording is the assistant's (Claude, in this session).
+Conditions it, no edge ([THEORY-tmpsqwgc](THEORY-tmpsqwgc.md)). Drexler holds instrumental convergence arguments "correct given their conditions", the condition being "that AI systems act on (not merely reason about) final goals", and objects only that "Many discussions drop this condition". This is the conditional reading Krier develops ([THEORY-tmpc3kyj](THEORY-tmpc3kyj.md)). The wording is the assistant's (Claude, in this session).
 
-<!-- inactive-ok-file: THEORY-tmpc3kyj THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->
+<!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

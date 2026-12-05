@@ -101,6 +101,6 @@ from observation of built systems.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Bears on it, no edge (THEORY-tmpsqwgc). Drexler's target is reading the drives as applying "to any sufficiently intelligent system". The expected reading keeps Omohundro's condition, goal-seeking systems, so the two need not conflict; whether Omohundro's text drops the condition is for the reading of the work to settle. The wording is the assistant's (Claude, in this session).
+Bears on it, no edge ([THEORY-tmpsqwgc](THEORY-tmpsqwgc.md)). Drexler's target is reading the drives as applying "to any sufficiently intelligent system". The expected reading keeps Omohundro's condition, goal-seeking systems, so the two need not conflict; whether Omohundro's text drops the condition is for the reading of the work to settle. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

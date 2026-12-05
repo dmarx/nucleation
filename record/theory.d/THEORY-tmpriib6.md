@@ -99,6 +99,6 @@ of the framework read as dated, written before large language models.
 
 ## Note of 2026-12-05: Drexler (2025), "The Resource Frame", read
 
-Carried further by THEORY-tmpsqwgc, the same author's later statement: Comprehensive AI Services argued from architecture, the resource frame from the unit of selection. The wording is the assistant's (Claude, in this session).
+Carried further by [THEORY-tmpsqwgc](THEORY-tmpsqwgc.md), the same author's later statement: Comprehensive AI Services argued from architecture, the resource frame from the unit of selection. The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->

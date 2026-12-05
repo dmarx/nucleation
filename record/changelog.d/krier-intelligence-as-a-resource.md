@@ -14,10 +14,10 @@
     agoric papers.
 - Drexler (2025, revised 2026), "The Resource Frame: What AI Doesn't
   Inherit From Evolution", the post Krier builds on, read in full at the
-  owner's request (NOTE-tmpdoxzt, THEORY-tmpsqwgc): AI is selected for task
+  owner's request ([NOTE-tmpdoxzt](record/notes.d/NOTE-tmpdoxzt.md), [THEORY-tmpsqwgc](record/theory.d/THEORY-tmpsqwgc.md)): AI is selected for task
   performance and human utility, not its own persistence, so organism-like
-  drives are not its default. It corroborates CLAIM-1387, CLAIM-1398,
-  CLAIM-1400 and CLAIM-1640, rivals Hendrycks (THEORY-tmp32w25), and four
+  drives are not its default. It corroborates [CLAIM-1387](record/claims.d/CLAIM-1387.md), [CLAIM-1398](record/claims.d/CLAIM-1398.md),
+  [CLAIM-1400](record/claims.d/CLAIM-1400.md) and [CLAIM-1640](record/claims.d/CLAIM-1640.md), rivals Hendrycks ([THEORY-tmp32w25](record/theory.d/THEORY-tmp32w25.md)), and four
   works it cites are registered Deferred.
-- Expected readings of ten works Krier cites, and QUESTION-tmp56nff on what
+- Expected readings of ten works Krier cites, and [QUESTION-tmp56nff](record/questions.d/QUESTION-tmp56nff.md) on what
   market selection favours among deployed AI systems.

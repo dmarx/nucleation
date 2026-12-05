@@ -1,7 +1,7 @@
 ---
 status: Active
 status_note: >-
-  Read in full 2026-12-05 (NOTE-tmpdoxzt). Worth reading as the shortest
+  Read in full 2026-12-05 ([NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Worth reading as the shortest
   statement of the frame Krier (2026) builds on: an argument from the unit
   and criterion of selection that organism-like drives are not AI's
   default, with the risk relocated to selection for pleasing humans.
@@ -56,7 +56,7 @@ summary: >-
   persistence, so foundational drives do not arise by default; selection
   points instead toward human utility, as in domestication, and the risk is
   harm from pleasing humans. Structured Agency Architectures keep capable
-  AI steerable. Krier (2026, LIT-tmpj3ukp) builds on it.
+  AI steerable. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) builds on it.
 ---
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc THEORY-tmpgsklh THEORY-2407 CLAIM-1359 CLAIM-1387 CLAIM-1398 — Proposed; the reading filed from this work and the entries it bears on -->
@@ -67,12 +67,12 @@ Drexler, K. E. (2025). The Resource Frame: What AI Doesn't Inherit From Evolutio
 
 ## Key takeaways
 
-- "what selects determines what survives; what survives determines what exists" (II): in ML, "Notably absent: an individual system's own persistence as an optimization target". THEORY-tmpsqwgc.
+- "what selects determines what survives; what survives determines what exists" (II): in ML, "Notably absent: an individual system's own persistence as an optimization target". [THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md).
 - Goal-directed behaviour in AI is "learned patterns" or "contingent agency" (note 8), not a "foundational organizing principle".
-- Selection for human utility is "more similar to domestic animal breeding"; the risk is "evolution toward 'pleasing humans' with catastrophic consequences" (III), which corroborates CLAIM-1387 and CLAIM-1398.
-- Instrumental convergence arguments are "correct given their conditions" (IV); THEORY-2407 is conditioned, not denied.
-- Its cautions are in NOTE-tmpdoxzt's Limitations.
+- Selection for human utility is "more similar to domestic animal breeding"; the risk is "evolution toward 'pleasing humans' with catastrophic consequences" (III), which corroborates [CLAIM-1387](../claims.d/CLAIM-1387.md) and [CLAIM-1398](../claims.d/CLAIM-1398.md).
+- Instrumental convergence arguments are "correct given their conditions" (IV); [THEORY-2407](../theory.d/THEORY-2407.md) is conditioned, not denied.
+- Its cautions are in [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)'s Limitations.
 
 ## Standing in the record
 
-Read, and set Active. Krier (2026, LIT-tmpj3ukp) cites it for the resource frame, and his central account (THEORY-tmpgsklh) carries it further. It qualifies CLAIM-1359 (selection alone can make organizations converge on power): Drexler denies a selectional route to drives in the models but names "profit maximization by AI/corporate entities" as a pathway to contingent agency.
+Read, and set Active. Krier (2026, [LIT-tmpj3ukp](LIT-tmpj3ukp.md)) cites it for the resource frame, and his central account ([THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md)) carries it further. It qualifies [CLAIM-1359](../claims.d/CLAIM-1359.md) (selection alone can make organizations converge on power): Drexler denies a selectional route to drives in the models but names "profit maximization by AI/corporate entities" as a pathway to contingent agency.

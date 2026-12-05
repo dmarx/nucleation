@@ -1,6 +1,6 @@
 ---
 status: Deferred
-status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' (LIT-tmpt5zdz), which cites it; not read. Copy: Open: the page at its address.'
+status_note: 'Registered 2026-12-05 from the reading of Drexler (2025, revised 2026), ''The Resource Frame'' ([LIT-tmpt5zdz](LIT-tmpt5zdz.md)), which cites it; not read. Copy: Open: the page at its address.'
 title: 'What failure looks like'
 version: 1
 history:
@@ -20,10 +20,10 @@ first_author: 'Christiano'
 keywords: ["failure modes", "proxy optimization", "influence-seeking", "AI risk"]
 implementations: []
 summary: >-
-  Paul Christiano (2019), AI Alignment Forum. Drexler (LIT-tmpt5zdz, note 12) cites it for how optimizing for human approval could lead to bad outcomes without misaligned autonomous agents, the threat model he says selection for pleasing humans points to. It bears on CLAIM-1398 (the attention economy as paperclip maximizing) and CLAIM-1387 (sycophancy selected for in post-training). Unverified until read.
+  Paul Christiano (2019), AI Alignment Forum. Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 12) cites it for how optimizing for human approval could lead to bad outcomes without misaligned autonomous agents, the threat model he says selection for pleasing humans points to. It bears on [CLAIM-1398](../claims.d/CLAIM-1398.md) (the attention economy as paperclip maximizing) and [CLAIM-1387](../claims.d/CLAIM-1387.md) (sycophancy selected for in post-training). Unverified until read.
 ---
 
-<!-- inactive-ok-file: LIT-tmpt5zdz CLAIM-1398 CLAIM-1387 — Proposed or Deferred; the entries this registration names -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1387 — Proposed or Deferred; the entries this registration names -->
 
 # LIT-tmpfmxbd: What failure looks like
 
@@ -35,4 +35,4 @@ Paul Christiano (2019), AI Alignment Forum.
 
 ## Standing in the record
 
-Deferred. Unread, it grounds nothing. Drexler (LIT-tmpt5zdz, note 12) cites it for how optimizing for human approval could lead to bad outcomes without misaligned autonomous agents, the threat model he says selection for pleasing humans points to. It bears on CLAIM-1398 (the attention economy as paperclip maximizing) and CLAIM-1387 (sycophancy selected for in post-training). Unverified until read.
+Deferred. Unread, it grounds nothing. Drexler ([LIT-tmpt5zdz](LIT-tmpt5zdz.md), note 12) cites it for how optimizing for human approval could lead to bad outcomes without misaligned autonomous agents, the threat model he says selection for pleasing humans points to. It bears on [CLAIM-1398](../claims.d/CLAIM-1398.md) (the attention economy as paperclip maximizing) and [CLAIM-1387](../claims.d/CLAIM-1387.md) (sycophancy selected for in post-training). Unverified until read.

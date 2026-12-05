@@ -56,13 +56,12 @@ bears_on:
 - QUESTION-tmp56nff
 summary: >-
   Drexler (2025, revised 2026-01-24), 'The Resource Frame: What AI Doesn't
-  Inherit From Evolution', read in full (NOTE-tmpdoxzt). Read at the
+  Inherit From Evolution', read in full ([NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Read at the
   owner's request of 2026-12-05, "read and file drexler too", after Krier
   (2026), which cites it. The account is the author's; the wording is the
   assistant's (Claude, in this session).
 ---
 
-<!-- inactive-ok-file: LIT-tmpt5zdz — Deferred or Proposed; the work and the paper that cites it -->
 <!-- inactive-ok-file: THEORY-tmpgsklh THEORY-tmpry1tn THEORY-tmpc3kyj THEORY-tmpry1zt THEORY-tmp32w25 THEORY-tmpriib6 THEORY-2407 — Proposed; the readings it is set beside -->
 <!-- inactive-ok-file: CLAIM-1387 CLAIM-1398 CLAIM-1400 CLAIM-1640 CLAIM-1359 — Proposed; the claims it bears on -->
 
@@ -87,21 +86,21 @@ without eliminating it.
 
 ## Relations
 
-- **Extends** THEORY-tmpriib6 (Comprehensive AI Services): the same
+- **Extends** [THEORY-tmpriib6](THEORY-tmpriib6.md) (Comprehensive AI Services): the same
   author's architecture, now argued from the unit of selection.
-- **Rivals** THEORY-tmp32w25 (Hendrycks): both put AI development under
+- **Rivals** [THEORY-tmp32w25](THEORY-tmp32w25.md) (Hendrycks): both put AI development under
   selection; Hendrycks has it favour selfish, unconstrained agents, Drexler
   has it favour what serves and pleases humans. Both cannot be right about
-  the default direction. Agrees with THEORY-tmpry1zt (Boudry and
+  the default direction. Agrees with [THEORY-tmpry1zt](THEORY-tmpry1zt.md) (Boudry and
   Friederich) on domestication, without an edge: two independent statements
   of the same point.
-- **Carried further by** THEORY-tmpgsklh and THEORY-tmpry1tn (Krier, who
-  cites it), and the conditional reading of THEORY-2407 that THEORY-tmpc3kyj
+- **Carried further by** [THEORY-tmpgsklh](THEORY-tmpgsklh.md) and [THEORY-tmpry1tn](THEORY-tmpry1tn.md) (Krier, who
+  cites it), and the conditional reading of [THEORY-2407](THEORY-2407.md) that [THEORY-tmpc3kyj](THEORY-tmpc3kyj.md)
   develops.
-- **Corroborates** CLAIM-1387 (sycophancy from imitation and selection),
-  CLAIM-1398 (the attention economy as paperclip maximizing), CLAIM-1400
-  (reach, not objective) and CLAIM-1640 (distributing alignment). See
-  NOTE-tmpdoxzt, Bearing on the record. Qualifies CLAIM-1359, without an
+- **Corroborates** [CLAIM-1387](../claims.d/CLAIM-1387.md) (sycophancy from imitation and selection),
+  [CLAIM-1398](../claims.d/CLAIM-1398.md) (the attention economy as paperclip maximizing), [CLAIM-1400](../claims.d/CLAIM-1400.md)
+  (reach, not objective) and [CLAIM-1640](../claims.d/CLAIM-1640.md) (distributing alignment). See
+  [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md), Bearing on the record. Qualifies [CLAIM-1359](../claims.d/CLAIM-1359.md), without an
   edge.
 
 ## Cautions
@@ -109,4 +108,4 @@ without eliminating it.
 Its central distinction, foundational against learned or contingent
 drives, comes with no test that would tell them apart; and its existence
 claim answers inevitability, not which architectures get deployed. See
-NOTE-tmpdoxzt, Limitations.
+[NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md), Limitations.
