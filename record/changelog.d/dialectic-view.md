@@ -7,3 +7,12 @@
   reading the record denies. Mutual objections now show both sides, and
   threads that close on themselves have a section of their own. The
   patterns that fed undercuts and denials into the old chain are retired.
+
+### Added
+
+- **The migration as a case of a productive constraint**, at the owner's
+  word: CASE-tmp5htrv, with two alternative readings of the phrase,
+  CLAIM-tmpupmix (a constraint that refuses the narrow fix can force a
+  general one, given a review that sees the workaround's cost) and
+  CLAIM-tmp4zmw6 (luria's one-scheme rule was enabling, keeping what a
+  chain checks).
