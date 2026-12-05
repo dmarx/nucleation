@@ -55,7 +55,8 @@ classes: opportunities for novelty, and suspected novelty.
   `novelty-suspected`.
 - **First application.** The search of 2026-12-05 found nine entries with
   a check that left part standing. Each check is a reading of the nearest
-  precursors, not a systematic search, so all are `suspected`:
+  precursors, not a systematic search, so no result here is more than
+  suspected; a problem the works read leave open is an opportunity:
 
   | entry | flag | what the check left |
   |---|---|---|
