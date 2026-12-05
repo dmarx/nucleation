@@ -10,7 +10,7 @@ statement: >-
   natural order on menus any state-independent classical simulation is
   dominated automatically, so what is open is only the converse or a
   deficiency bound
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-19'
@@ -30,11 +30,20 @@ history:
     on 2026-10-29. A dated correction after the note says so, as
     CLAIM-121, CLAIM-125 and CLAIM-245 carry; the note is kept as
     written and the grounds are unchanged. No other change.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    At the owner's proposal of 2026-12-05 to tag opportunities for
+    novelty and suspected novelty (ADR-tmp9ies6): its posing of the
+    first problem and the automatic direction, whose novelty rests
+    on THEORY-174's remark that the simulation preorder is not shown
+    to relate to Blackwell's order. No other change.
 role: granted
 warrant: demonstrated
 tags:
 - mathematical-statistics
 - contextuality
+- novelty-suspected
 date: '2026-10-10'
 line: pragmatic-transport
 grounds:

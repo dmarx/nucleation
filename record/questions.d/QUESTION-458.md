@@ -4,11 +4,22 @@ status: Open
 formerly:
 - QUESTION-tmps5iou
 title: 'Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    At the owner's proposal of 2026-12-05 to tag opportunities for
+    novelty and suspected novelty (ADR-tmp9ies6): novelty-suspected
+    for part 1, which the note of 2026-11-12 left standing after
+    reading ten systems; novelty-opportunity for part 2, which none
+    of them tests. No other change.
 tags:
 - design-rationale
 - databases
 - epistemology
+- novelty-suspected
+- novelty-opportunity
 date: '2026-11-12'
 line:
 - record-as-apparatus

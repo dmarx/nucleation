@@ -11,7 +11,7 @@ statement: >-
   disconnected, so shifting resources gradually from response to observation
   can pass through splits that are not ready, and stopping when the next
   probe does not pay can miss the optimum
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -30,6 +30,13 @@ history:
     At the synthesis review of 2026-11-07: the summary's rate of greedy
     stopping is scoped to the systems checked, since a reader's generator
     gave about half where the filer's gave a quarter. No other change.
+- version: 4
+  date: '2026-12-05'
+  note: >-
+    At the owner's proposal of 2026-12-05 to tag opportunities for
+    novelty and suspected novelty (ADR-tmp9ies6): its theorem, left
+    standing against two standard treatments read for LEAD-145;
+    point 4 is conceded. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -45,6 +52,7 @@ tags:
 - society-and-governance
 - mathematics
 - epistemology
+- novelty-suspected
 date: '2026-11-05'
 line:
 - readiness

@@ -8,7 +8,7 @@ statement: >-
   Directed transport between empirical models whose covers change has two
   open problems: when it preserves decision-relevant information, and how it
   extends to signalling data
-version: 7
+version: 8
 history:
 - version: 2
   date: '2026-10-10'
@@ -63,6 +63,13 @@ history:
   note: >-
     A dated note says what LEAD-072 found about testing the signalling
     counts 'How much signalling language data carry' quotes. No other change.
+- version: 8
+  date: '2026-12-05'
+  note: >-
+    At the owner's proposal of 2026-12-05 to tag opportunities for
+    novelty and suspected novelty (ADR-tmp9ies6): two problems the
+    works read do not settle; the converse of the first is still
+    open. No other change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -76,6 +83,7 @@ defeated_if: >-
 tags:
 - contextuality
 - mathematics
+- novelty-opportunity
 date: '2026-10-09'
 line: pragmatic-transport
 rests_on:

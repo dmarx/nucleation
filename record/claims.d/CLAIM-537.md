@@ -13,7 +13,7 @@ statement: >-
   what it observes needs the second condition within each class of
   disturbances it cannot tell apart, so whether a compatible state can be
   selected lies between the two and depends on what the agent can read
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-10'
@@ -22,6 +22,12 @@ history:
     rule (2026-11-10): the entry takes part in that line's argument,
     through the first line of an entry it names: distributed-agency,
     since it bears on QUESTION-282. No other change.
+- version: 3
+  date: '2026-12-05'
+  note: >-
+    At the owner's proposal of 2026-12-05 to tag opportunities for
+    novelty and suspected novelty (ADR-tmp9ies6): condition III,
+    left standing against Ben-Tal et al. alone. No other change.
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -31,6 +37,7 @@ defeated_if: >-
 tags:
 - mathematics
 - agency
+- novelty-suspected
 date: '2026-11-03'
 line:
 - will-organization
