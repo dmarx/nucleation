@@ -648,6 +648,10 @@ vocabularies:
       operationalization:
         label: Operationalization
         blurb: work out how a question or claim could be advanced at all
+      publication:
+        label: Publication
+        blurb: write up what the record already holds as a bounded work for readers outside it, such as
+          a paper or a standalone note, with the write-manuscript skill (ADR-tmpyaxqj)
   postmortem-statuses:
     label: Postmortem and retrospective statuses
     blurb: Where a POSTMORTEM or a RETRO stands. Neither is ever deleted; each is accepted, or replaced

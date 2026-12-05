@@ -1,0 +1,71 @@
+---
+status: Proposed
+title: 'A lead can be a publication: writing up what the record holds as a bounded work'
+version: 1
+tags:
+- record
+- taxonomy
+date: '2026-12-05'
+summary: >-
+  At the owner's request of 2026-12-05, `lead-methods` gains `publication`:
+  a lead that writes up what the record already holds as a bounded work for
+  readers outside it, such as a paper or a standalone note, done with the
+  write-manuscript skill (ADR-143). First applied to the two leads filed
+  from A's research shortlist whose items A marked "Publication"
+  (LEAD-tmpuhkp3, LEAD-tmpa2fr7), which keep `formal` for the checking that
+  comes first. The backlog gains a publication page. Rejected: filing
+  publication work under `formal`, and keeping it out of the leads, as work
+  on a manuscript rather than on the record. The wording is the
+  assistant's (Claude, in this session); adopting it is the owner's call.
+---
+
+# ADR-tmpyaxqj: A lead can be a publication: writing up what the record holds as a bounded work
+
+## Context
+
+A lead's `method` says what kind of work it is (ADR-109): reading,
+conceptual, formal, empirical, historical or operationalization. A's
+research shortlist of 2026-12-04 marked two of its items "Publication":
+consolidating the corrective-capacity results into a bounded work, and
+presenting a conditional result on memory schemas without waiting for the
+general thesis. When their leads were filed, no method fit, and they were
+filed as `formal`, which named only the checking. The owner asked on
+2026-12-05 for a publication method.
+
+## Decision
+
+- **`publication`** joins `lead-methods`: write up what the record
+  already holds as a bounded work for readers outside it, such as a paper,
+  an article or a standalone note. The writing follows the write-manuscript
+  skill (ADR-143), which keeps the draft as a view over the record's
+  argument in `scratch/manuscripts/`.
+- **It is about writing, not finding out.** A publication lead advances the
+  entries it presents. The checking a write-up needs first (rederiving,
+  rerunning, reading what it must cite) is a second method on the same
+  lead, or a lead of its own.
+- **First application.** LEAD-tmpuhkp3 (the corrective-capacity results)
+  and LEAD-tmpa2fr7 (the memory-schema result) take `publication` first,
+  and keep `formal`. No other Open lead is a write-up; a search of their
+  titles for writing words found none.
+- **The backlog** renders a page per method, so `docs/backlog/publication.md`
+  appears with no change to the views.
+
+## Alternatives rejected
+
+- **Leave it under `formal`.** That says how the result is checked, not
+  that the lead's product is a work for others. The backlog could not list
+  what is ready to be written up.
+- **Keep publication out of the leads.** Manuscripts are kept as works
+  (the `works` vocabulary) and drafted with the write-manuscript skill, so
+  a write-up might seem to belong there. But a bounded paper on one result
+  is often not one of the record's works, and as a lead it gets a priority
+  and a delegation like any other work.
+
+## Consequences
+
+- A publication lead's delegation is judged like any other. Drafting from
+  the record is work an agent can do. Choosing a venue, or adopting the
+  text, is the owner's, and as with any lead that is not a step of it
+  (ADR-tmpgofzs).
+- A publication lead is Done when the draft exists and is filed. What
+  becomes of it outside the record is not the lead's.

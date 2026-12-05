@@ -6,6 +6,7 @@ stage: idea
 priority: 25
 delegation: agent
 method:
+- publication
 - formal
 tags:
 - society-and-governance
@@ -45,8 +46,8 @@ bounded account they make together, with what it assumes.
 
 ## What is not yet settled
 
-The record has no lead method for writing up results. This lead is filed as
-formal for the consolidation and rechecking, which is the part the record
-can do; turning it into a paper is the write-manuscript skill's. [LEAD-252](LEAD-252.md)'s
+Its methods are publication, the bounded write-up A asks for, done with the
+write-manuscript skill, and formal, for the consolidation and rechecking
+that comes first (ADR-tmpyaxqj). [LEAD-252](LEAD-252.md)'s
 recomputation overlaps where these claims are among the manuscript's
 demonstrated claims.

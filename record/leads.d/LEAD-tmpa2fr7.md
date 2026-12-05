@@ -6,6 +6,7 @@ stage: idea
 priority: 40
 delegation: agent
 method:
+- publication
 - formal
 tags:
 - design-rationale
@@ -41,6 +42,7 @@ need.
 
 ## What is not yet settled
 
-As for the corrective-capacity lead, the record has no lead method for
-writing; this is filed as formal for stating and checking the result, and a
-paper is the write-manuscript skill's.
+Its methods are publication, the standalone write-up A asks for, done with
+the write-manuscript skill, and formal, for stating and checking the result
+(ADR-tmpyaxqj). Where it would be published, and whether as a note or inside
+a larger work, is the owner's call.
