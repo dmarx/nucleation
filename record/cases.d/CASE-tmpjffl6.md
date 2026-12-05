@@ -73,9 +73,9 @@ reasons must answer.
 
 ## Note of 2026-12-05: Jayshree et al., read
 
-Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph" (2026), read in full (THEORY-tmpwzios; NOTE-tmpgu2hc). It is a parallel from agent supervision, filed with no edge. Two of its findings have counterparts in this case.
+Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph" (2026), read in full ([THEORY-tmpwzios](../theory.d/THEORY-tmpwzios.md); [NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)). It is a parallel from agent supervision, filed with no edge. Two of its findings have counterparts in this case.
 
 - **Where the gain shows.** In the paper, a recorded cause applied by a rule changed the supervisor's oversight decisions and left task success where it was. Here the recorded decision changed what was filed: a lead to weigh, not a recommendation. A's audit itself was unchanged.
-- **How it fails.** The paper's supervisors most often misread missing context, a failure whose cause is something absent from the record they are given. A's proposal failed the same way: ADR-115 was absent from what A had read. What caught it was a step that looked for the decision, the filing's search, not the decision's mere existence.
+- **How it fails.** The paper's supervisors most often misread missing context, a failure whose cause is something absent from the record they are given. A's proposal failed the same way: [ADR-115](../decisions.d/ADR-115.md) was absent from what A had read. What caught it was a step that looked for the decision, the filing's search, not the decision's mere existence.
 
 The paper's own limit applies: its gain needed the cause to be known, and a misread cause did harm. The wording is the assistant's (Claude, in this session).
