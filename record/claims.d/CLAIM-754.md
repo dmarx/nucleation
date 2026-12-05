@@ -254,3 +254,28 @@ act. The paper shows that what a learner predicts can be learned, and that
 this changes what it can later do through its representation. It does not
 show formulation of questions in this claim's inquiry-frontier sense. No
 status change.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §7
+<!-- inactive-ok-file: CLAIM-1639 — Proposed; cited in the note of 2026-12-05 -->
+
+A5 §7 of the exchange "Universal Memory Schema Argument" (ChatGPT,
+2026-12-05) gives tokenizers this claim's conclusion that no
+context-independent scalar ranks them. It lists seven dimensions on which a
+tokenizer can be judged (compression, learnability, realizability,
+compositionality, fidelity, amendment cost, transfer), says "These
+dimensions can conflict", and concludes: "Consequently, even the objective
+according to which a tokenizer should be optimized cannot be determined
+independently of the purposes of the system." Two works carry it, both
+unread here: Schmidt and colleagues (2024), in which minimizing token count
+"does not reliably maximize downstream language model performance", and
+Wegmann and colleagues (2025), in which tasks needing sensitivity to
+linguistic variation and tasks needing invariance to it prefer different
+tokenizers.
+
+It supports this claim's qualified form, a scalar once task, costs and
+purposes are declared (the note of 2026-11-23), and adds nothing against
+it. Its "learnability" and "transfer" are this claim's developmental
+frontier under other names; "amendment cost" is CLAIM-1639's developmental
+adequacy. Only one conflict is shown, compression against downstream
+performance; the others are asserted. No change proposed. The note is the
+assistant's (Claude, in this session); adopting it is the owner's call.
