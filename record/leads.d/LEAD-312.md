@@ -6,6 +6,8 @@ formerly:
 title: "Measure the owner's own noticing of misfits over time against the share noticed by procedures"
 version: 1
 stage: idea
+priority: 25
+delegation: agent
 urgency: medium
 method:
 - historical

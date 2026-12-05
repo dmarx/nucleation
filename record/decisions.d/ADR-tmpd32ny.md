@@ -13,9 +13,11 @@ summary: >-
   and across tiers. The backlog is generated: a page per lead method
   (reading, empirical, formal and the rest) listing the Open leads by
   priority, then urgency, then code, and a front page with the ten most
-  pressing of each. The number is declared, typed and checked once luria
-  supports typed fields (luria's pull request 422); until then the views
-  read an unset priority as 50 and no lead carries one. Rejected: keeping
+  pressing of each. The number is declared with luria 1.17's typed fields
+  (`type: integer`, 0 to 100, default 50) and checked by the lint. Its
+  first values are seeded from A's research shortlist of 2026-12-04, at
+  the owner's word: P0 10, P1 25, P2 40, and 5 more for a lead that serves
+  an entry A named rather than being named itself. Rejected: keeping
   the tiers alone, a second numeric field beside `priority`, and higher
   meaning sooner. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
@@ -55,13 +57,38 @@ groups by. Neither needed adding.
   method, ordered by priority, then urgency (high, medium, low, none),
   then code. `backlog-index` renders `docs/backlog/README.md`, the ten most
   pressing of each method. A lead with two methods appears on both pages.
-- **The number is typed once luria can type it.** Luria's fields had no
-  numeric type: a vocabulary's values are names, and a plain field has no
-  default and reads 0 as absent. Luria's pull request 422 adds `type:
-  integer` with `min`, `max` and `default`. When it is released, this
-  record declares `priority` with `type: integer`, `min: 0`, `max: 100`
-  and `default: 50`, and bumps its pin. Until then `priority` is
-  undeclared, no lead sets it, and the views read its absence as 50.
+- **The number is typed.** Luria's fields had no numeric type: a
+  vocabulary's values are names, and a plain field had no default and read
+  0 as absent. Luria's pull request 422 added `type: integer` with `min`,
+  `max` and `default`, released in luria 1.17.0. This record pins 1.17.0
+  and declares `priority` with `type: integer`, `min: 0`, `max: 100` and
+  `default: 50`, so a value outside the range, or not a whole number, is a
+  lint finding, and an unset lead reads as 50 in the views.
+- **The first values come from A's shortlist.** At the owner's word of
+  2026-12-05 ("seed the priorities from A's shortlist"), the leads of A's
+  research audit of 2026-12-04 are seeded: a lead A names at P0 gets 10,
+  at P1 25, at P2 40; a lead that advances an entry A names, without being
+  named itself, gets 5 more (15, 30, 45). A lead reached both ways takes
+  the sooner value. LEAD-249 is counted as named: it is the second
+  realizer A's P1 item asks for, though A cites CASE-325 and CLAIM-890
+  rather than the lead.
+
+  | lead | value | why |
+  |---|---|---|
+  | LEAD-252 | 10 | named at P0, independent formal recomputation |
+  | LEAD-193 | 15 | advances CLAIM-470, P0 |
+  | LEAD-140 | 15 | advances QUESTION-388, P0 |
+  | LEAD-249 | 25 | the second realizer of A's P1 item |
+  | LEAD-206 | 25 | named at P1, independent census coding |
+  | LEAD-085 | 25 | named at P1, governed schema comparison |
+  | LEAD-312 | 25 | named at P1, owner capability trajectories |
+  | LEAD-343 | 30 | named at P2, and advances QUESTION-568, P1 |
+  | LEAD-077 | 30 | advances CLAIM-467, P1 |
+  | LEAD-tmp4yyu5 | 30 | advances CLAIM-467, P1 |
+
+  Seven items have no lead: ARG-278 (P0), QUESTION-538 (P0), QUESTION-566,
+  CLAIM-1700 and Appendix Q (P1), CLAIM-1639 (P2), and CASE-325 beyond
+  LEAD-249. They stay unseeded until a lead is filed for them.
 
 ## Alternatives rejected
 
@@ -76,7 +103,7 @@ groups by. Neither needed adding.
 - **Convert the tiers into numbers** (high 20, medium 50, low 80). The two
   fields say different things, how much a lead would move the record and
   when to do it, and a conversion would put numbers on 289 leads that
-  nobody chose.
+  nobody chose. Only the shortlisted leads are seeded.
 
 ## Consequences
 
@@ -86,6 +113,6 @@ groups by. Neither needed adding.
   tier; it is not rewritten.
 - A brief or skill that sets a lead's tier writes `urgency:`. None of the
   current briefs or skills sets one.
-- Setting a lead's `priority` waits for luria with typed fields to be
-  pinned, since an undeclared field with no type cannot be checked.
+- Every other Open lead sits at 50 until someone sets it. Its urgency
+  orders it among the rest there.
 - The backlog pages are views and are never edited.

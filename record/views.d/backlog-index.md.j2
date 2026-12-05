@@ -4,11 +4,27 @@
 
 *The record's Open leads by method, most pressing first: by `priority`, a
 number from 0 to 100, lower first and 50 when unset, then by `urgency`
-(high, medium, low). Each method has a page with all its leads. Generated
-from the leads' frontmatter (ADR-tmpd32ny). Edit the leads, not this page.*
+(high, medium, low). The first table is the leads an LLM agent could carry
+out alone (`delegation: agent`), whatever their method. Each method has a
+page with all its leads. Generated from the leads' frontmatter (ADR-tmpd32ny). Edit the leads, not this page.*
+
+{% set method = none -%}
+{%- set delegation = "agent" -%}
+{%- set rows = [] -%}
+{%- include "record/views.d/backlog-rows.md.j2" %}
+## Delegable to an agent
+
+{{ rows | length }} Open leads an agent could carry out alone. The most pressing:
+
+| priority | urgency | method | lead |
+|---|---|---|---|
+{% for p, u, code, d in (rows | sort)[:15] %}
+| {{ p }} | {{ d.urgency or "" }} | {{ d.method | join(", ") }} | {{ code }}: {{ d.title | cell }} |
+{% endfor %}
 
 {% for t in vocabulary("lead-methods") %}
 {%- set method = t.value -%}
+{%- set delegation = none -%}
 {%- set rows = [] -%}
 {%- include "record/views.d/backlog-rows.md.j2" %}
 ## [{{ t.label }}]({{ t.value }}.md)

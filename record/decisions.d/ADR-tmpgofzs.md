@@ -1,0 +1,86 @@
+---
+status: Proposed
+title: 'A lead says whether an agent could carry it out alone'
+version: 1
+tags:
+- record
+date: '2026-12-05'
+summary: >-
+  At the owner's request of 2026-12-05, a LEAD may carry `delegation`:
+  `agent` when an LLM agent could carry it out alone, start to finish, with
+  what it can reach itself (a reading of works it can lawfully fetch, a
+  derivation, a simulation, a computation, coding entries the record
+  holds), or `human` when a step needs a person (a copy only the owner can
+  supply, an owner's ruling, a human coder or participants, work in the
+  world). Unset is not yet judged. The backlog's front page lists the most
+  pressing agent leads first, and each method page shows the field. First
+  applied to the ten leads seeded from A's shortlist. Rejected: a boolean,
+  which luria cannot type, and inferring it from `method` or `blocked_on`.
+  The wording is the assistant's (Claude, in this session); adopting it is
+  the owner's call.
+---
+
+# ADR-tmpgofzs: A lead says whether an agent could carry it out alone
+
+## Context
+
+The backlog (ADR-tmpd32ny) orders leads by when to take them up. The
+owner asked, on 2026-12-05, for a flag saying whether a lead can be
+"tractably completely delegatable to an LLM agent, e.g. a lead suggesting
+reading deferred work, a numerical simulation". Such a lead can be handed
+to a worker with the run-lead skill and come back done. Any other lead
+waits on the owner at some step, and knowing which is which says what can
+proceed without them.
+
+## Decision
+
+- **The field.** `delegation`, optional, from the closed vocabulary
+  `lead-delegation`:
+  - `agent`: an agent can do all of it with what it can reach itself. That
+    covers reading works it can lawfully fetch, a derivation or proof, a
+    simulation, a computation, and coding entries the record holds.
+  - `human`: a step needs a person. That covers a copy only the owner can
+    supply, an owner's ruling, a human coder or participants, and work in
+    the world.
+
+  Unset means nobody has judged it yet. It does not mean no.
+- **The judgement is of the whole lead.** A lead is `agent` only if every
+  step is. A lead that is mostly computation but ends with an owner's
+  ruling is `human`; splitting it into two leads is the way to delegate the
+  rest.
+- **The views use it.** The backlog's front page opens with the most
+  pressing Open leads marked `agent`, across methods. Each method page has
+  a delegation column.
+- **First application.** The ten leads seeded from A's shortlist
+  (ADR-tmpd32ny) are judged from their plans:
+  - LEAD-206 is `human`: it asks for a human second coder.
+  - The other nine are `agent`:
+    - LEAD-252, a recomputation in another session;
+    - LEAD-193, LEAD-140, LEAD-085, LEAD-077 and LEAD-tmp4yyu5, simulated
+      or agent-run studies;
+    - LEAD-249, a model of a second realizer;
+    - LEAD-312, coding the census and the devlog;
+    - LEAD-343, a survey of literature, so far as its works can be fetched
+      lawfully.
+
+## Alternatives rejected
+
+- **A boolean** (`agent_delegable: true`). It is what "flag" suggests, but
+  luria has no boolean type. A plain field would accept any value, and
+  YAML reads `yes` and `no` as booleans in one place and as words in
+  another. Two named values are checked and read the same everywhere.
+- **Infer it from `method` or `blocked_on`.** A reading can need a copy
+  only the owner has, and an empirical lead can be a simulation, so the
+  method does not settle it. `blocked_on` records a present obstacle, not
+  whether a person is needed in principle.
+- **Judge every Open lead now.** That is a sweep of some 300 leads, a unit
+  of its own. It waits for the owner's go-ahead.
+
+## Consequences
+
+- A filer of a new lead may set `delegation`. The run-lead skill can take
+  `agent` leads in order of priority.
+- A lead judged `agent` that turns out to need a person is corrected to
+  `human`, and the run that found out says why in the lead.
+- Most leads are unjudged until a sweep, so the front page's agent table
+  is short at first.

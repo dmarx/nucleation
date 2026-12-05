@@ -14,6 +14,8 @@ history:
     pass, and the pass was run the same day (the note of 2026-11-25).
     Status and stage unchanged: one item, CASE-382's fit, remains.
 stage: specified
+priority: 10
+delegation: agent
 method:
 - formal
 tags:

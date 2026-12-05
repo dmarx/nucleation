@@ -611,6 +611,20 @@ vocabularies:
       low:
         label: Low
         blurb: would move a single entry little else depends on
+  lead-delegation:
+    label: Lead delegation
+    blurb: Whether an LLM agent could carry the lead out alone, start to finish, or it needs a person at
+      some step. Unset is not yet judged (ADR-tmpgofzs).
+    alert: Closed.
+    terms:
+      agent:
+        label: Agent
+        blurb: an agent can do all of it with what it can reach itself, such as reading works it can lawfully
+          fetch, a derivation or proof, a simulation, a computation, or coding entries the record holds
+      human:
+        label: Human
+        blurb: a step needs a person, such as a copy only the owner can supply, an owner's ruling, a human
+          coder or participants, or work in the world
   lead-methods:
     label: Lead methods
     blurb: What kind of work a LEAD is. Experiment is one kind among several (CLAIM-764, ADR-109).
@@ -2394,6 +2408,17 @@ schemes:
         required: true
       urgency:
         vocabulary: lead-urgencies
+        required: false
+      priority:
+        label: Priority
+        blurb: when to take the lead up, a whole number from 0 to 100, lower sooner, 50 when unset; it
+          orders the backlog within and across urgencies (ADR-tmpd32ny)
+        type: integer
+        min: 0
+        max: 100
+        default: 50
+      delegation:
+        vocabulary: lead-delegation
         required: false
       blocked_on:
         label: Blocked on
