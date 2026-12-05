@@ -89,7 +89,7 @@ jobs:
           python-version: "3.12"
       - id: generate
         # Pin a released tag once you depend on this in anger.
-        uses: dmarx/luria/actions/generate@1.16.0
+        uses: dmarx/luria/actions/generate@1.18.0
         with:
           pip-spec: luria==1.18.0
           # Assign real numbers to merge-allocated temporary codes
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/lint@1.16.0
+      - uses: dmarx/luria/actions/lint@1.18.0
         with:
           pip-spec: luria==1.18.0
 
@@ -140,11 +140,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: dmarx/luria/actions/generate@1.16.0
+      - uses: dmarx/luria/actions/generate@1.18.0
         with:
           pip-spec: luria==1.18.0
           views: "false"
-      - uses: dmarx/luria/actions/lint@1.16.0
+      - uses: dmarx/luria/actions/lint@1.18.0
         with:
           pip-spec: luria==1.18.0
 
