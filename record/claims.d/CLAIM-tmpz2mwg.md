@@ -25,6 +25,8 @@ date: '2026-12-05'
 line:
 - formal-apparatus
 - learned-structure
+grounds:
+- LIT-tmpvlspa
 summary: >-
   A8 §10 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), "a proposed generalization, not a claim that every listed

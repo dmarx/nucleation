@@ -24,6 +24,8 @@ date: '2026-12-05'
 line:
 - learning-and-inquiry
 - learned-structure
+grounds:
+- LIT-tmp509qa
 summary: >-
   A8 §6 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), from adaptive mesh refinement (Berger and Oliger 1984),

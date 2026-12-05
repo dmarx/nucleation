@@ -27,6 +27,8 @@ complements:
 - CLAIM-825
 bears_on:
 - QUESTION-374
+grounds:
+- LIT-tmpi6ass
 summary: >-
   A8 §1 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), after Scott (1979): the AMISE of a regular histogram and
