@@ -6,11 +6,11 @@
 
 **Persuasion and influence** — changing what others believe or do — persuasion and its psychology, manipulation, coercion and coercive control, malign influence campaigns, and the definitions of lying, deception and misleading (ADR-155).
 
-4 of 372 LEAD documents. Back to the [full index](../README.md).
+4 of 397 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [LEAD-038](../../../record/leads.d/LEAD-038.md) | Construct a manipulated will and its unmanipulated twin and find a present-structure feature that tells them apart, or argue that none can and state what a record of the will's formation must contain | A central question of the will-organization line; the readings it names are Unavailable, so the conceptual route is the one open. Named in [QUESTION-071](../../../record/questions.d/QUESTION-071.md). Filed by the backlog audit of 2026-11-19. | Open |
+| [LEAD-038](../../../record/leads.d/LEAD-038.md) v2 | Construct a manipulated will and its unmanipulated twin and find a present-structure feature that tells them apart, or argue that none can and state what a record of the will's formation must contain | A central question of the will-organization line; the readings it names are Unavailable, so the conceptual route is the one open. Named in [QUESTION-071](../../../record/questions.d/QUESTION-071.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-074](../../../record/leads.d/LEAD-074.md) | Read the works on manipulation and outside governance | From the record's Deferred and Unfetched works. Filed by the backlog audit of 2026-11-19. | Open |
-| [LEAD-097](../../../record/leads.d/LEAD-097.md) | State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test | Named in [CLAIM-614](../../../record/claims.d/CLAIM-614.md). Filed by the backlog audit of 2026-11-19. | Open |
+| [LEAD-097](../../../record/leads.d/LEAD-097.md) v2 | State the wrong of reproducing projections apart from the harm, and read the gaslighting review proposed as a boundary test | Named in [CLAIM-614](../../../record/claims.d/CLAIM-614.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-309](../../../record/leads.d/LEAD-309.md) | Read the psychology of persuasion, and of influence under load | The owner asked on 2026-11-27 whether the record has discussed the psychology of persuasion. It has not. It holds the philosophy of manipulation, Bayesian persuasion and reflexive control, but no elaboration likelihood or heuristic-systematic model, no Cialdini, and no work on belief under load. The works are from the assistant's memory, unverified and unregistered. Registering and reading them is the owner's call. The wording is the assistant's (Claude, in this session). | Open |

@@ -54,7 +54,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-423](../../record/claims.d/CLAIM-423.md): 0 relation(s) inside, 5 outside; also on distributed-agency, will-organization: Political timescales are not merely nested
+- [CLAIM-423](../../record/claims.d/CLAIM-423.md): 0 relation(s) inside, 6 outside; also on distributed-agency, will-organization: Political timescales are not merely nested
 
 ## All members
 

@@ -203,7 +203,7 @@ Asked to "circle back to luria and how it ties into all of this" (U14), A25 rest
 
 A25 §10 also turns the claim round: every configuration "makes some activities easier, some distinctions more visible, and some relationships more consequential", so the record "is therefore not a neutral substrate", and "Luria therefore needs to be evaluated not only by the quality of the records it maintains but by the inquiry it makes possible and the inquiry it unintentionally inhibits." That is held: [CLAIM-181](CLAIM-181.md) (the grammar formalizes early and a misfit is forced or lost), [CLAIM-472](CLAIM-472.md) (apparatus choice is evaluable, not only verifiable), and [CLAIM-1215](CLAIM-1215.md) for publishing systems. A25's table of design choices (which schemes, relations, statuses, findings, blocking findings, views and affordable migrations exist) is a checklist for that evaluation and adds no claim. A restatement and a parallel; no edge. The note is the assistant's (Claude, in this session). No status change.
 
-<!-- inactive-ok-file: CLAIM-tmpihvi3 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
+<!-- inactive-ok-file: CLAIM-1836 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
 
 ## Note of 2026-12-05: the topics as distinctions revised through use
 
@@ -214,7 +214,7 @@ distinguishable in the holdings, then the structure made explicit as a new
 topic ([ADR-055](../decisions.d/ADR-055.md), [ADR-062](../decisions.d/ADR-062.md)), which "becomes the representational apparatus
 for the next iteration". It is an instance, not a new claim. What the
 record keeps of it, the owner observes, is only the result: the splits'
-relations to their parents are not held as data ([CLAIM-tmpihvi3](CLAIM-tmpihvi3.md)). The
+relations to their parents are not held as data ([CLAIM-1836](CLAIM-1836.md)). The
 exchange proposes promoting topics, works and lines to schemes
-([LEAD-tmpez9d2](../leads.d/LEAD-tmpez9d2.md), [LEAD-tmpxr3mv](../leads.d/LEAD-tmpxr3mv.md)), each a revision of the kind this claim
+([LEAD-381](../leads.d/LEAD-381.md), [LEAD-397](../leads.d/LEAD-397.md)), each a revision of the kind this claim
 names, "a promoted vocabulary makes a value an entity".

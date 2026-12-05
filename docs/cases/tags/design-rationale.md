@@ -6,7 +6,7 @@
 
 **Design rationale** — recording the reasoning behind a design or decision as it is made — issues, positions and arguments, options and criteria (IBIS, gIBIS, QOC and their successors) — and why such capture systems are or are not used: who bears the cost of capture and who gets the benefit, premature formalization, cognitive overhead, and the groupware adoption problems behind them (ADR-030).
 
-21 of 452 CASE documents. Back to the [full index](../README.md).
+22 of 453 CASE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -31,3 +31,4 @@
 | [CASE-445](../../../record/cases.d/CASE-445.md) | The delay removed as unnecessary | A's case, A5 §2 of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), the engineering counterpart of the owner's oxygen case ([CASE-446](../../../record/cases.d/CASE-446.md)), offered at the owner's U3. A calls it "structurally identical to the oxygen example". Stipulated, though it is a familiar kind of incident. The construction is A's (ChatGPT, at A5 of the exchange); adopting it is the owner's call. | Proposed |
 | [CASE-447](../../../record/cases.d/CASE-447.md) | Instruction, reason, reconsideration condition | A7 §VI of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), applying Hills's distinction between knowing that a judgment is correct and understanding its grounds to professional handover, with a qualification A draws from Hardwig. The wording is A's (ChatGPT, at A7 of the exchange "Philosophical Discourse on Care Transfer"); adopting it is the owner's call. | Proposed |
 | [CASE-448](../../../record/cases.d/CASE-448.md) | The timeout with three rationales | A7 §V of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), with A9's "matched-state construction" from the same exchange (l.1851-1891), which A9 offers as "an instance of [CLAIM-294](../../../record/claims.d/CLAIM-294.md)'s more general result". The wording is A's (ChatGPT, at A7 and A9 of the exchange "Philosophical Discourse on Care Transfer"); adopting it is the owner's call. | Proposed |
+| [CASE-453](../../../record/cases.d/CASE-453.md) | A proposed scheme merge that the record had already rejected, caught at filing by the decision that rejected it | The owner's, on 2026-12-05, during the filing of the exchange "Consolidate Luria Config": "I think you mentioned you were looking for examples that illustrated how persisting decisions alongside schema changes was helpful. I think this probably illustrates the idea." The case is the owner's observation; its account of what happened is the assistant's (Claude, in this session), from the filing. | Proposed |

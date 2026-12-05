@@ -1,18 +1,18 @@
 ### Added
 
 - **Seven leads for the items of A's research shortlist that had none**,
-  each with the priority its tier gives ([ADR-tmpd32ny](record/decisions.d/ADR-tmpd32ny.md)) and its delegation
-  ([ADR-tmpgofzs](record/decisions.d/ADR-tmpgofzs.md)):
-  - the sources of requirement change ([LEAD-tmphwlny](record/leads.d/LEAD-tmphwlny.md), 10);
-  - cases that tell apart the grounds of an owed reliance ([LEAD-tmpfp1sa](record/leads.d/LEAD-tmpfp1sa.md),
-    10), and the literature on them ([LEAD-tmpupahb](record/leads.d/LEAD-tmpupahb.md), 10, needs the owner's
+  each with the priority its tier gives ([ADR-172](record/decisions.d/ADR-172.md)) and its delegation
+  ([ADR-173](record/decisions.d/ADR-173.md)):
+  - the sources of requirement change ([LEAD-385](record/leads.d/LEAD-385.md), 10);
+  - cases that tell apart the grounds of an owed reliance ([LEAD-382](record/leads.d/LEAD-382.md),
+    10), and the literature on them ([LEAD-395](record/leads.d/LEAD-395.md), 10, needs the owner's
     copies);
-  - the orders of amendment and precedence ([LEAD-tmp3exnv](record/leads.d/LEAD-tmp3exnv.md), 25);
-  - the stewardship literature ([LEAD-tmpi53l1](record/leads.d/LEAD-tmpi53l1.md), 25);
+  - the orders of amendment and precedence ([LEAD-376](record/leads.d/LEAD-376.md), 25);
+  - the stewardship literature ([LEAD-386](record/leads.d/LEAD-386.md), 25);
   - the corrective-capacity results gathered and rechecked
-    ([LEAD-tmpuhkp3](record/leads.d/LEAD-tmpuhkp3.md), 25);
-  - the memory-schema result stated on its own ([LEAD-tmpa2fr7](record/leads.d/LEAD-tmpa2fr7.md), 40).
-- **A publication method for leads** ([ADR-tmpyaxqj](record/decisions.d/ADR-tmpyaxqj.md)): a lead can be the
+    ([LEAD-394](record/leads.d/LEAD-394.md), 25);
+  - the memory-schema result stated on its own ([LEAD-378](record/leads.d/LEAD-378.md), 40).
+- **A publication method for leads** ([ADR-174](record/decisions.d/ADR-174.md)): a lead can be the
   write-up of what the record holds as a bounded work. The corrective-capacity
   and memory-schema leads take it, and the backlog has a publication page.
 - **Six publication leads**: four for the bounded papers A's audit of

@@ -6,6 +6,9 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## Currently — [December 2026](2026-12.md)
 
+- [5 Dec 06:03 — Filed and read Jayshree et al. on causal trust graphs](2026-12.md#filed-and-read-jayshree-et-al-on-causal-trust-graphs)
+- [5 Dec 03:38 — The exchange "Consolidate Luria Config" filed: the owner's question on the configuration's size and topic hierarchy, four of A's claims, seven leads for promotions, consolidations and luria features, and the owner's case of a proposed merge caught by ADR-115](2026-12.md#the-exchange-consolidate-luria-config-filed-the-owners-question-on-the-configurations-size-and-topic-hierarchy-four-of-as-claims-seven-leads-for-promotions-consolidations-and-luria-features-and-the-owners-case-of-a-proposed-merge-caught-by-adr-115)
+- [5 Dec 00:40 — A survey of research on organizational autonomy, closure and organismality (pasted 2026-12-05): ten works registered Deferred with five expected readings, a question and a lead](2026-12.md#a-survey-of-research-on-organizational-autonomy-closure-and-organismality-pasted-2026-12-05-ten-works-registered-deferred-with-five-expected-readings-a-question-and-a-lead)
 - [4 Dec 22:50 — Segura 2026 read from the owner-supplied preview; autopoiesis and self-formation distinguished](2026-12.md#segura-2026-read-from-the-owner-supplied-preview-autopoiesis-and-self-formation-distinguished)
 - [4 Dec 05:31 — Four turns factoring the research program, re-auditing its open problems, and on the reusable holdout and benchmark depreciation (pasted 2026-12-04): eleven works registered Deferred with seven expected readings, twenty claims, two questions, nine terms and four leads](2026-12.md#four-turns-factoring-the-research-program-re-auditing-its-open-problems-and-on-the-reusable-holdout-and-benchmark-depreciation-pasted-2026-12-04-eleven-works-registered-deferred-with-seven-expected-readings-twenty-claims-two-questions-nine-terms-and-four-leads)
 - [4 Dec 04:11 — Ten turns on will engineering, standing, the locus of learning, curiosity and attention (pasted 2026-12-04): forty-two works registered Deferred with twelve expected readings, thirty-one claims, two terms and three leads](2026-12.md#ten-turns-on-will-engineering-standing-the-locus-of-learning-curiosity-and-attention-pasted-2026-12-04-forty-two-works-registered-deferred-with-twelve-expected-readings-thirty-one-claims-two-terms-and-three-leads)
@@ -20,11 +23,11 @@ Why things entered this record, and why they left for the anthology or anywhere 
 
 ## All books
 
-377 entries across 4 books, newest first.
+380 entries across 4 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 11 | 2026-12-02 | 2026-12-04 |
+| [2026-12](2026-12.md) | 14 | 2026-12-02 | 2026-12-05 |
 | [2026-11](2026-11.md) | 169 | 2026-11-01 | 2026-11-28 |
 | [2026-10](2026-10.md) | 150 | 2026-10-01 | 2026-10-31 |
 | [2026-09](2026-09.md) | 47 | 2026-09-25 | 2026-09-30 |

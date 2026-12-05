@@ -19,7 +19,7 @@ what a constrained system can realize, reach, tell apart and become under comput
 | TERM | 3 | 8 | 0 | 0 | 11 |
 | CASE | 10 | 34 | 0 | 0 | 44 |
 | ARG | 2 | 17 | 0 | 0 | 19 |
-| LEAD | 23 | 0 | 0 | 0 | 23 |
+| LEAD | 25 | 0 | 0 | 0 | 25 |
 
 ## Open questions
 
@@ -715,6 +715,8 @@ lines.
 - [LEAD-285](../../record/leads.d/LEAD-285.md), Open, 0 rest on it: Run separating cases for potential consequentiality: presently equivalent states that diverge after capability building, equally predictive compressions that differ in later learning cost, jointly but not separately consequential capacities, and a recognized distinction that loses efficacy under a change of authority without becoming less legible [advances [CLAIM-1370](../../record/claims.d/CLAIM-1370.md)] (also: learned-structure, governing-possibility)
 - [LEAD-302](../../record/leads.d/LEAD-302.md), Open, 0 rest on it: Test whether question discovery valued on a different later task beats same-task valuation [advances [CLAIM-756](../../record/claims.d/CLAIM-756.md), [THEORY-2318](../../record/theory.d/THEORY-2318.md)] (also: learned-structure)
 - [LEAD-339](../../record/leads.d/LEAD-339.md), Open, 0 rest on it: Test whether a governed record widens the set of tasks an agent can complete under a fixed context budget, against a transcript and a summary of the same work [advances [CLAIM-761](../../record/claims.d/CLAIM-761.md)] (also: records-of-inquiry)
+- [LEAD-380](../../record/leads.d/LEAD-380.md), Open, 0 rest on it: Write up constraint accumulation as stored work as a bounded paper, with the search for its precursors [advances [CLAIM-761](../../record/claims.d/CLAIM-761.md)] (also: learned-structure)
+- [LEAD-388](../../record/leads.d/LEAD-388.md), Open, 0 rest on it: Write up matched performance with divergent readiness as a bounded paper, with the search for its precursors [advances [CLAIM-1093](../../record/claims.d/CLAIM-1093.md), [CLAIM-1099](../../record/claims.d/CLAIM-1099.md)] (also: readiness)
 
 ## Existing accounts
 

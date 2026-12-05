@@ -6,8 +6,8 @@
 
 **Shortcut learning** — a learner acquiring a correlate of what its objective rewards instead of the thing, and failing off the training family — spurious features, simplicity bias, and shortcuts against proxy optima (ADR-155).
 
-1 of 372 LEAD documents. Back to the [full index](../README.md).
+1 of 397 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [LEAD-286](../../../record/leads.d/LEAD-286.md) | Read Geirhos and colleagues on shortcut learning, and test whether shortcuts are the earliest-learnable reliable correlates | From the owner's question of 2026-11-27 on the record's account of shortcut learning. Geirhos and colleagues (2020) named the phenomenon, and the record holds none of the shortcut-learning literature. The test is a design, not yet worked out. The wording is the assistant's (Claude, in this session). | Open |
+| [LEAD-286](../../../record/leads.d/LEAD-286.md) v2 | Read Geirhos and colleagues on shortcut learning, and test whether shortcuts are the earliest-learnable reliable correlates | From the owner's question of 2026-11-27 on the record's account of shortcut learning. Geirhos and colleagues (2020) named the phenomenon, and the record holds none of the shortcut-learning literature. The test is a design, not yet worked out. The wording is the assistant's (Claude, in this session). | Open |

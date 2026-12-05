@@ -10,7 +10,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: CASE-248, of Amano and Simonov, the closest
     study: "cross-sectional in design (one release), so it does not
     test drift across releases." Other cited studies unread. No

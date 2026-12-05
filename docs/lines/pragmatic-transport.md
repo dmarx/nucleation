@@ -20,7 +20,7 @@ what survives when an utterance is translated, retold or rendered in another med
 | CASE | 58 | 20 | 1 | 0 | 79 |
 | ARG | 2 | 13 | 22 | 0 | 37 |
 | DISTINCTION | 0 | 4 | 0 | 0 | 4 |
-| LEAD | 43 | 0 | 0 | 0 | 43 |
+| LEAD | 44 | 0 | 0 | 0 | 44 |
 
 ## Open questions
 
@@ -1220,6 +1220,7 @@ lines.
 - [LEAD-308](../../record/leads.d/LEAD-308.md), Open, 0 rest on it: Read the clinical and documented reports of delusions during extended chatbot use, for theme convergence across users, exposure dose, course after use stops, and personas carried between instances [advances [CLAIM-1391](../../record/claims.d/CLAIM-1391.md), [CLAIM-1402](../../record/claims.d/CLAIM-1402.md), [CLAIM-1419](../../record/claims.d/CLAIM-1419.md), [CLAIM-1444](../../record/claims.d/CLAIM-1444.md), [DISTINCTION-005](../../record/distinctions.d/DISTINCTION-005.md), [DISTINCTION-006](../../record/distinctions.d/DISTINCTION-006.md), [QUESTION-548](../../record/questions.d/QUESTION-548.md)] (also: transient-support, gamed-evaluators)
 - [LEAD-310](../../record/leads.d/LEAD-310.md), Open, 0 rest on it: Intervene on the decoded in-context training set to test mesa-optimization [advances [CLAIM-118](../../record/claims.d/CLAIM-118.md), [THEORY-2313](../../record/theory.d/THEORY-2313.md)]
 - [LEAD-337](../../record/leads.d/LEAD-337.md), Open, 0 rest on it: Test executive summaries as transports, scoring readers of a summary, its synthesis and a transcript-derived summary on standing and propagation [advances [CLAIM-199](../../record/claims.d/CLAIM-199.md), [TERM-043](../../record/terms.d/TERM-043.md)] (also: record-as-apparatus)
+- [LEAD-379](../../record/leads.d/LEAD-379.md), Open, 0 rest on it: Write up the open problems of directed transport across a change of cover, with the counterexamples the record proved, as a bounded note [advances [CLAIM-088](../../record/claims.d/CLAIM-088.md), [CLAIM-125](../../record/claims.d/CLAIM-125.md), [CLAIM-237](../../record/claims.d/CLAIM-237.md), [CLAIM-245](../../record/claims.d/CLAIM-245.md)] (also: formal-apparatus)
 
 ## Existing accounts
 

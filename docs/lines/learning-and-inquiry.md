@@ -20,7 +20,7 @@ how a system that draws distinctions comes to learn and to inquire — distincti
 | CASE | 1 | 5 | 0 | 0 | 6 |
 | ARG | 0 | 5 | 2 | 0 | 7 |
 | DISTINCTION | 0 | 1 | 0 | 0 | 1 |
-| LEAD | 27 | 0 | 0 | 0 | 27 |
+| LEAD | 29 | 0 | 0 | 0 | 29 |
 
 ## Open questions
 
@@ -490,6 +490,8 @@ lines.
 - [LEAD-369](../../record/leads.d/LEAD-369.md), Open, 0 rest on it: Across checkpoints, separate using, constructing, selecting and foreseeing intermediate organization, from direct answers to predictions of later benefit [advances [CLAIM-1759](../../record/claims.d/CLAIM-1759.md), [CLAIM-1831](../../record/claims.d/CLAIM-1831.md)] (also: readiness)
 - [LEAD-371](../../record/leads.d/LEAD-371.md), Open, 0 rest on it: Read the system-identification and experimental-design results that would say when a family of formative interventions is separating [advances [CLAIM-1717](../../record/claims.d/CLAIM-1717.md), [CLAIM-1776](../../record/claims.d/CLAIM-1776.md), [QUESTION-575](../../record/questions.d/QUESTION-575.md)] (also: formal-apparatus)
 - [LEAD-372](../../record/leads.d/LEAD-372.md), Open, 0 rest on it: Train a small transformer on environments with hidden causal structure, some observationally equivalent and interventionally different, and track five tiers of prediction and self-direction across checkpoints [advances [CLAIM-1710](../../record/claims.d/CLAIM-1710.md), [CLAIM-1715](../../record/claims.d/CLAIM-1715.md), [QUESTION-575](../../record/questions.d/QUESTION-575.md), [QUESTION-577](../../record/questions.d/QUESTION-577.md)] (also: readiness)
+- [LEAD-378](../../record/leads.d/LEAD-378.md), Open, 0 rest on it: State the operational and developmental adequacy of a memory schema as a standalone conditional result [advances [CLAIM-1639](../../record/claims.d/CLAIM-1639.md)] (also: record-as-apparatus)
+- [LEAD-385](../../record/leads.d/LEAD-385.md), Open, 0 rest on it: Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation [advances [CLAIM-1611](../../record/claims.d/CLAIM-1611.md), [CLAIM-470](../../record/claims.d/CLAIM-470.md)] (also: record-as-apparatus)
 
 ## Existing accounts
 

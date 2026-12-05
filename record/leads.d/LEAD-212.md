@@ -19,7 +19,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: CLAIM-854: "Whether the top singular
     directions track token frequency, as stop words would. Xu does
     not test it." Other readings measure no per-direction

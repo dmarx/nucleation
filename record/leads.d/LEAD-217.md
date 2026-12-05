@@ -10,7 +10,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: QUESTION-504: the removal test "First
     Contact itself does not run it (NOTE-2236). The nearest held
     evidence is THEORY-1521" (a non-AI automation reading). No other

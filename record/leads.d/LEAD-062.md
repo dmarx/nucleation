@@ -23,7 +23,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: "No study was found that measures felt
     continuity... apart from caring and tests whether concern
     follows it" (LEAD-062); LIT-3083, flagged likeliest, unread. No

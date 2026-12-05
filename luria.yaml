@@ -446,13 +446,13 @@ vocabularies:
           (ADR-005, ADR-048; group: flags)'
       publishable:
         label: Publishable
-        blurb: 'a curation flag, not a subject — a result held correct (Active, with a demonstrated or empirical warrant) that could be written up: on a lead, the publication lead that would write it up; on a claim or other entry, the result itself; carried after the topics, never first (ADR-tmp9ies6)'
+        blurb: 'a curation flag, not a subject — a result held correct (Active, with a demonstrated or empirical warrant) that could be written up: on a lead, the publication lead that would write it up; on a claim or other entry, the result itself; carried after the topics, never first (ADR-171)'
       untried:
         label: Untried
-        blurb: 'a curation flag, not a subject — a study or experiment that, as far as the record has read, nobody has done: on a lead, the lead that proposes it; on a claim, question or case, the entry that proposes or designs it; the entry says what was read; carried after the topics, never first (ADR-tmp9ies6)'
+        blurb: 'a curation flag, not a subject — a study or experiment that, as far as the record has read, nobody has done: on a lead, the lead that proposes it; on a claim, question or case, the entry that proposes or designs it; the entry says what was read; carried after the topics, never first (ADR-171)'
       novelty-unchecked:
         label: Novelty unchecked
-        blurb: 'a curation flag, not a subject — an idea of the record''s own not yet checked against what others have written, on a lead or on the claim, question or case that holds it; removed, with a note, when someone checks; carried after the topics, never first (ADR-tmp9ies6)'
+        blurb: 'a curation flag, not a subject — an idea of the record''s own not yet checked against what others have written, on a lead or on the claim, question or case that holds it; removed, with a note, when someone checks; carried after the topics, never first (ADR-171)'
   lit-statuses:
     label: Paper statuses
     blurb: 'A work''s standing in this record: whether it is worth reading. Not whether its findings are
@@ -799,7 +799,7 @@ vocabularies:
     label: Lead urgencies
     blurb: How much a LEAD would move the record if done, a coarse tier for triage; set by the owner or
       by an audit and revised freely (the decision revising the LEAD scheme). Called `priority` until
-      ADR-tmpd32ny, which gave that name to the number that orders the backlog.
+      ADR-172, which gave that name to the number that orders the backlog.
     alert: Closed.
     terms:
       high:
@@ -814,7 +814,7 @@ vocabularies:
   lead-delegation:
     label: Lead delegation
     blurb: Whether an LLM agent could carry the lead out alone, start to finish, or it needs a person at
-      some step. Unset is not yet judged (ADR-tmpgofzs).
+      some step. Unset is not yet judged (ADR-173).
     alert: Closed.
     terms:
       agent:
@@ -851,7 +851,7 @@ vocabularies:
       publication:
         label: Publication
         blurb: write up what the record already holds as a bounded work for readers outside it, such as
-          a paper or a standalone note, with the write-manuscript skill (ADR-tmpyaxqj)
+          a paper or a standalone note, with the write-manuscript skill (ADR-174)
   postmortem-statuses:
     label: Postmortem and retrospective statuses
     blurb: Where a POSTMORTEM or a RETRO stands. Neither is ever deleted; each is accepted, or replaced
@@ -2448,7 +2448,7 @@ schemes:
       priority:
         label: Priority
         blurb: when to take the lead up, a whole number from 0 to 100, lower sooner, 50 when unset; it
-          orders the backlog within and across urgencies (ADR-tmpd32ny)
+          orders the backlog within and across urgencies (ADR-172)
         type: integer
         min: 0
         max: 100
@@ -3017,7 +3017,7 @@ views:
   # once per term of `lines` (`each:`). It replaced
   # scratch/formal/line_view.py, retired on 2026-12-04.
   # The backlog, one page per term of `lead-methods`: the Open leads of
-  # that kind, most pressing first (ADR-tmpd32ny).
+  # that kind, most pressing first (ADR-172).
   backlog:
     each: lead-methods
     template: record/views.d/backlog.md.j2

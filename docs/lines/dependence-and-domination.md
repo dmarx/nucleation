@@ -20,7 +20,7 @@ what wholes and their parts owe and can claim of each other, and when a dependen
 | CASE | 0 | 31 | 0 | 0 | 31 |
 | ARG | 0 | 15 | 2 | 0 | 17 |
 | DISTINCTION | 0 | 2 | 0 | 0 | 2 |
-| LEAD | 30 | 0 | 0 | 2 | 32 |
+| LEAD | 33 | 0 | 0 | 2 | 35 |
 
 ## Open questions
 
@@ -293,6 +293,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [LEAD-262](../../record/leads.d/LEAD-262.md): 1 relation(s) inside, 2 outside; also on organizational-normativity: Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted
 - [LEAD-263](../../record/leads.d/LEAD-263.md): 0 relation(s) inside, 2 outside; also on realizability: Read the transaction-cost and dynamic-optimization literature that Article 3 of the manuscript governance-of-becoming must be compared against: Coase, Williamson, and resource-bounded planning
 - [LEAD-312](../../record/leads.d/LEAD-312.md): 1 relation(s) inside, 2 outside; also on record-as-apparatus: Measure the owner's own noticing of misfits over time against the share noticed by procedures
+- [LEAD-394](../../record/leads.d/LEAD-394.md): 1 relation(s) inside, 2 outside; also on rightful-power: Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run
 - [QUESTION-464](../../record/questions.d/QUESTION-464.md): 0 relation(s) inside, 1 outside; also on distributed-agency: When an organized whole's trajectory is said to diverge from the purposes its constituents would endorse, which procedure of evaluation fixes those purposes, so that a divergence can be found and not only asserted?
 - [QUESTION-527](../../record/questions.d/QUESTION-527.md): 0 relation(s) inside, 1 outside; also on readiness, distributed-agency: How is a capability identified apart from the organizations that now hold it, so that conserving the capability can be told from conserving its occupant?
 - [QUESTION-537](../../record/questions.d/QUESTION-537.md): 0 relation(s) inside, 1 outside; also on pragmatic-transport: Is the relationship an act invokes, a friendship, an employment or an emergency, a communicative kind in the record's sense, a repeatable relational organization partly constituted by roles, norms and expected uptake and recognized only relative to the probes used, so that invoking a relationship can be misread, translated and transported as a communicative kind can?
@@ -626,6 +627,9 @@ lines.
 - [LEAD-312](../../record/leads.d/LEAD-312.md), Open, 0 rest on it: Measure the owner's own noticing of misfits over time against the share noticed by procedures [advances [CLAIM-1449](../../record/claims.d/CLAIM-1449.md)] (also: record-as-apparatus)
 - [LEAD-318](../../record/leads.d/LEAD-318.md), Open, 0 rest on it: Operationalize optimization jurisdiction and test whether it explains outcomes beyond incentive and regulatory-capture accounts [advances [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [TERM-181](../../record/terms.d/TERM-181.md)] (also: rightful-power)
 - [LEAD-332](../../record/leads.d/LEAD-332.md), Open, 0 rest on it: Compare recurrent arbitration, negotiated accommodation, affective suppression and protected reflexive coordination at matched performance, by cost per constituent, inquiry repertoire and recovery after perturbation [advances [CLAIM-1554](../../record/claims.d/CLAIM-1554.md), [CLAIM-1557](../../record/claims.d/CLAIM-1557.md), [TERM-206](../../record/terms.d/TERM-206.md)] (also: will-organization, self-correction)
+- [LEAD-382](../../record/leads.d/LEAD-382.md), Open, 0 rest on it: Construct cases that tell apart the grounds on which reliance could make conduct owed: knowing inducement, reasonableness, control of what the reliance needs, and vulnerability [advances [QUESTION-538](../../record/questions.d/QUESTION-538.md)]
+- [LEAD-394](../../record/leads.d/LEAD-394.md), Open, 0 rest on it: Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run [advances [CLAIM-705](../../record/claims.d/CLAIM-705.md)] (also: rightful-power)
+- [LEAD-395](../../record/leads.d/LEAD-395.md), Open, 0 rest on it: Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance [advances [QUESTION-538](../../record/questions.d/QUESTION-538.md)]
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: transient-support, rightful-power)
 - [LEAD-110](../../record/leads.d/LEAD-110.md), Done, 0 rest on it: Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation [advances [QUESTION-460](../../record/questions.d/QUESTION-460.md)] (also: organizational-normativity)
 

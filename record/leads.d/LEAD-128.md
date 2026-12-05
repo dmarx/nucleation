@@ -10,7 +10,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: LEAD-128 note: Europe PMC/arXiv search
     "found no published fit that plainly demonstrates control
     intensity falling with its cost". Fit to an existing data set.

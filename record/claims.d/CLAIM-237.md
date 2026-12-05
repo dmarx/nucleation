@@ -33,7 +33,7 @@ history:
 - version: 4
   date: '2026-12-05'
   note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    Flagged at the owner's direction of 2026-12-05 (ADR-171):
     publishable, a demonstrated result held Active that a
     publication lead on directed transport would write up. No other
     change.
