@@ -2992,10 +2992,12 @@ lint:
   # One relation, declared alike wherever it is declared (luria #423). The
   # acknowledged fields differ on purpose, each with why.
   divergent_relations:
-    supports: >-
-      one derived field read off two primary relations, `rests_on` between
-      claims and `grounds` from outside them (ADR-032), so a claim's page lists
-      everything it supports in one place
+    supports:
+      converses: [grounds, rests_on]
+      why: >-
+        one derived field read off two primary relations, `rests_on` between
+        claims and `grounds` from outside them (ADR-032), so a claim's page
+        lists everything it supports in one place
   fail_on:
   - workflow-temp-codes
   - source-mismatch
