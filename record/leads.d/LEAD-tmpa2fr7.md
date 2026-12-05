@@ -44,5 +44,5 @@ need.
 
 Its methods are publication, the standalone write-up A asks for, done with
 the write-manuscript skill, and formal, for stating and checking the result
-(ADR-tmpyaxqj). Where it would be published, and whether as a note or inside
+([ADR-tmpyaxqj](../decisions.d/ADR-tmpyaxqj.md)). Where it would be published, and whether as a note or inside
 a larger work, is the owner's call.
