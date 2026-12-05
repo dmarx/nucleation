@@ -41,7 +41,7 @@ summary: >-
 # THEORY-tmpsrwf9: Game of Life gliders admit an autopoietic analysis of their domain of interactions
 
 Randall D. Beer (2004), "Autopoiesis and Cognition in the Game of Life",
-Artificial Life 10(3), LIT-tmp6z1dr.
+Artificial Life 10(3), [LIT-tmp6z1dr](../literature.d/LIT-tmp6z1dr.md).
 
 ## The account, as expected
 
@@ -59,20 +59,20 @@ work, which is unread.
 ## Bearing on the record
 
 It is the computational case A names for the flame problem: how much
-organization a minimal dynamical individual has. It bears on CLAIM-566:
-the glider regenerates under a rule fixed from outside, so on CLAIM-566's
+organization a minimal dynamical individual has. It bears on [CLAIM-566](../claims.d/CLAIM-566.md):
+the glider regenerates under a rule fixed from outside, so on [CLAIM-566](../claims.d/CLAIM-566.md)'s
 terms its persistence and regeneration are no evidence of organizational
 closure; the law that regenerates it is the update rule, not a constraint
 the glider produces. It is the case for A's question whether a modelled
 individual produces its own constraints or the update rule supplies them.
 
-It bears on the record's Game of Life individuation pair, CLAIM-870 and
-CLAIM-871, for a different construction: Beer individuates the glider
+It bears on the record's Game of Life individuation pair, [CLAIM-870](../claims.d/CLAIM-870.md) and
+[CLAIM-871](../claims.d/CLAIM-871.md), for a different construction: Beer individuates the glider
 relative to a stated set of perturbations, which is the dynamical sense
-CLAIM-871 uses, and shows such an individuation can be carried through
+[CLAIM-871](../claims.d/CLAIM-871.md) uses, and shows such an individuation can be carried through
 exhaustively in Life.
 
-On DISTINCTION-tmp0rmwg it would sit as supplied or at most
+On [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md) it would sit as supplied or at most
 self-maintaining: no constraint of the glider takes part in producing
 another that the rule does not already fix.
 
@@ -81,7 +81,7 @@ another that the rule does not already fix.
 That the work states it, until read. The well-known objection to reading
 gliders as autopoietic, which Beer himself discusses, is that the Life
 rule is fixed and global, so the glider produces no constraint on its own
-dynamics; on the record's terms (CLAIM-516, CLAIM-566) its self-production
+dynamics; on the record's terms ([CLAIM-516](../claims.d/CLAIM-516.md), [CLAIM-566](../claims.d/CLAIM-566.md)) its self-production
 is a description of a pattern, not closure. Whatever rests on it is as
 provisional as it is; the `promote_when` asks only that a reading confirm
 the work states this account.

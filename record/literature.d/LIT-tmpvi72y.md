@@ -39,7 +39,7 @@ summary: >-
   on memory evolutive systems), A says it models, with categories of
   components, functors for temporal change and colimits for higher-level
   objects, systems whose organization persists while their constituents
-  change; unverified until read. It bears on TERM-088 (individuation): A
+  change; unverified until read. It bears on [TERM-088](../terms.d/TERM-088.md) (individuation): A
   offers it for multiscale individuation and the formation of
   organizational levels.
 ---
@@ -57,5 +57,5 @@ Deferred, unread; it grounds nothing. In A7 of the exchange (its section on
 memory evolutive systems), A says it models, with categories of components,
 functors for temporal change and colimits for higher-level objects, systems
 whose organization persists while their constituents change; unverified
-until read. It bears on TERM-088 (individuation): A offers it for multiscale
+until read. It bears on [TERM-088](../terms.d/TERM-088.md) (individuation): A offers it for multiscale
 individuation and the formation of organizational levels.

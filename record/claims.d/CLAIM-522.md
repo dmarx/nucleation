@@ -310,12 +310,12 @@ control-theoretic counterpart of the provenance of self-formation
 ## Note of 2026-12-05: the exchange "Nucleation's account of an organism, and the literature around it"
 
 A7 §16 of that exchange (ChatGPT, pasted 2026-12-05) names a parallel in
-control theory: Gonçalves and Warnick (2008, LIT-tmpr0w9p, Deferred) show
+control theory: Gonçalves and Warnick (2008, [LIT-tmpr0w9p](../literature.d/LIT-tmpr0w9p.md), Deferred) show
 that a perfectly identified transfer function does not in general fix a
 network's internal structure. That is a non-identifiability result of the
 same shape as this claim, for linear networks and their wiring rather than
 for which process maintains a constraint. It is a parallel, not evidence, so
-no relation is written. LEAD-tmp0k1j3 would read it against this claim and
+no relation is written. [LEAD-tmp0k1j3](../leads.d/LEAD-tmp0k1j3.md) would read it against this claim and
 say whether the conditions under which the literature restores
-identifiability give an intervention design for QUESTION-086. The note is
+identifiability give an intervention design for [QUESTION-086](../questions.d/QUESTION-086.md). The note is
 the assistant's (Claude, in this session).

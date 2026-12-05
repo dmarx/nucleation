@@ -42,7 +42,7 @@ summary: >-
 
 Nei Nunes-Neto, Alvaro Moreno and Charbel N. El-Hani (2014; online 2013),
 "Function in ecology: an organizational approach", Biology & Philosophy
-29(1), LIT-tmptl29e.
+29(1), [LIT-tmptl29e](../literature.d/LIT-tmptl29e.md).
 
 ## The account, as expected
 
@@ -59,16 +59,16 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the work behind THEORY-514's point that ecosystems meet closure too,
+It is the work behind [THEORY-514](THEORY-514.md)'s point that ecosystems meet closure too,
 and behind A's conclusion that if ecosystems can be closed, closure is not
-organismality. It bears on THEORY-072, which locates the difference
+organismality. It bears on [THEORY-072](THEORY-072.md), which locates the difference
 between organisms and flames in differentiation: a closed ecosystem would
 be differentiated without being an organism.
 
-On DISTINCTION-tmp0rmwg it is a claim that the third kind,
+On [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md) it is a claim that the third kind,
 organizationally closed, is met by a network spanning several organisms
 and abiotic components; whether its constraints are each conserved at the
-time scale of the process they act on, as CLAIM-395 requires, is what a
+time scale of the process they act on, as [CLAIM-395](../claims.d/CLAIM-395.md) requires, is what a
 reading would check.
 
 ## What it does not show
@@ -76,7 +76,7 @@ reading would check.
 That the work states it, until read. Critics of ecosystem-level function
 hold that ecosystems lack the selection or integration that ground
 function in organisms; the authors' own qualification, that ecological
-closure is weaker, leaves open whether it is closure in TERM-070's sense
+closure is weaker, leaves open whether it is closure in [TERM-070](../terms.d/TERM-070.md)'s sense
 or a looser analogue. Whatever rests on it is as provisional as it is; the
 `promote_when` asks only that a reading confirm the work states this
 account.

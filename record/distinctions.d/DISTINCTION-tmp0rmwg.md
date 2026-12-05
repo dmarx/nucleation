@@ -96,8 +96,8 @@ and a fast dependence. [TERM-088](../terms.d/TERM-088.md) already calls the conv
 
 - **Not that a candle flame has one constraint.** That is the premise
   [CLAIM-395](../claims.d/CLAIM-395.md) leaves conditional and [THEORY-072](../theory.d/THEORY-072.md)'s `promote_when` asks to
-  check. Cusimano and Sterner (2020), registered from this exchange (LIT-tmpg8ikp,
-  expected reading THEORY-tmp1q2xr), argue
+  check. Cusimano and Sterner (2020), registered from this exchange ([LIT-tmpg8ikp](../literature.d/LIT-tmpg8ikp.md),
+  expected reading [THEORY-tmp1q2xr](../theory.d/THEORY-tmp1q2xr.md)), argue
   that a flame can realize closure "on a more thorough analysis", as A5
   reports. The record holds Nahas and Sachs's reply to them ([NOTE-094](../notes.d/NOTE-094.md)).
   If a flame turns out closed, the distinction stands and the flame moves

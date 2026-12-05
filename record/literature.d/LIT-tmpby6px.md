@@ -38,10 +38,10 @@ summary: >-
   of molecular interaction rather than the origin of the interacting
   material, part of an approach to organismality through the maintenance
   of distinctions between what belongs to an organism and what does not;
-  unverified until read. It bears on TERM-088 (individuation) and on
-  CLAIM-194 (the gap test cannot tell made from imposed boundaries), as
+  unverified until read. It bears on [TERM-088](../terms.d/TERM-088.md) (individuation) and on
+  [CLAIM-194](../claims.d/CLAIM-194.md) (the gap test cannot tell made from imposed boundaries), as
   an account of a boundary an organism makes. The record holds Pradeu's
-  The Limits of the Self as LIT-1227.
+  The Limits of the Self as [LIT-1227](LIT-1227.md).
 ---
 <!-- inactive-ok-file: LIT-1227 — Proposed or Unavailable; entries this registration says it bears on -->
 
@@ -61,7 +61,7 @@ Immunity, says it puts immune responses down to changes in patterns of
 molecular interaction rather than the origin of the interacting material,
 part of an approach to organismality through the maintenance of distinctions
 between what belongs to an organism and what does not; unverified until
-read. It bears on TERM-088 (individuation) and on CLAIM-194 (the gap test
+read. It bears on [TERM-088](../terms.d/TERM-088.md) (individuation) and on [CLAIM-194](../claims.d/CLAIM-194.md) (the gap test
 cannot tell made from imposed boundaries), as an account of a boundary an
 organism makes. The record holds Pradeu's The Limits of the Self as
-LIT-1227.
+[LIT-1227](LIT-1227.md).

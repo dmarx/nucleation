@@ -38,7 +38,7 @@ summary: >-
   the conditions for further legal operations; A's table of orders of
   constraint (a rule of conduct, a rule for making rules, a procedure
   for changing rule-making authority) is A's own abstraction, not
-  Teubner's terms; unverified until read. It bears on THEORY-2221
+  Teubner's terms; unverified until read. It bears on [THEORY-2221](../theory.d/THEORY-2221.md)
   (regulation is second-order control), as a constraint system that
   regulates its own constraints.
 ---
@@ -60,5 +60,5 @@ Luhmann's autopoietic account to law, where legal operations reproduce the
 conditions for further legal operations; A's table of orders of constraint
 (a rule of conduct, a rule for making rules, a procedure for changing
 rule-making authority) is A's own abstraction, not Teubner's terms;
-unverified until read. It bears on THEORY-2221 (regulation is second-order
+unverified until read. It bears on [THEORY-2221](../theory.d/THEORY-2221.md) (regulation is second-order
 control), as a constraint system that regulates its own constraints.

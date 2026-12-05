@@ -53,10 +53,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It applies the regulation of THEORY-2221 to the multicellular level and
-bears on TERM-088, individuation, by locating the integration of a
+It applies the regulation of [THEORY-2221](THEORY-2221.md) to the multicellular level and
+bears on [TERM-088](../terms.d/TERM-088.md), individuation, by locating the integration of a
 multicellular individual in produced intercellular structure. Against
-THEORY-514's worry that closure is too permissive, it offers a criterion
+[THEORY-514](THEORY-514.md)'s worry that closure is too permissive, it offers a criterion
 of organismal integration beyond closure: regulatory control carried by an
 intercellular organization.
 

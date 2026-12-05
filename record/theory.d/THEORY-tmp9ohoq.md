@@ -54,10 +54,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It qualifies THEORY-tmpta0lc: the founding model's membrane repair is not
-the consequence of the described rules alone. For CLAIM-516 and
-DISTINCTION-tmp0rmwg it is a warning that a model's closure can rest on a
-mechanism its description omits, which is CLAIM-522's concern from another
+It qualifies [THEORY-tmpta0lc](THEORY-tmpta0lc.md): the founding model's membrane repair is not
+the consequence of the described rules alone. For [CLAIM-516](../claims.d/CLAIM-516.md) and
+[DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md) it is a warning that a model's closure can rest on a
+mechanism its description omits, which is [CLAIM-522](../claims.d/CLAIM-522.md)'s concern from another
 side.
 
 ## What it does not show

@@ -56,12 +56,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It gives QUESTION-tmppb3lo its precise notion of catalytic closure, the
-RAF, against which organizational closure can be compared. CLAIM-516's
+It gives [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) its precise notion of catalytic closure, the
+RAF, against which organizational closure can be compared. [CLAIM-516](../claims.d/CLAIM-516.md)'s
 summary says its production-cycle result is known in substance from
 autocatalytic-set theory; the pruning that finds the maximal RAF is the
-analogue of CLAIM-516's removal of what cannot be produced, and
-LEAD-tmpprt7l's comparison of the record's formal account with formal work
+analogue of [CLAIM-516](../claims.d/CLAIM-516.md)'s removal of what cannot be produced, and
+[LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md)'s comparison of the record's formal account with formal work
 on closure starts here.
 
 ## What it does not show

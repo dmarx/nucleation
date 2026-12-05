@@ -55,10 +55,10 @@ work, which is unread.
 ## Bearing on the record
 
 It is the documented case of a collectively autocatalytic chemical set
-that QUESTION-tmppb3lo asks about: catalytic closure realized in the
+that [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) asks about: catalytic closure realized in the
 laboratory, with no boundary and no regulation, so a test of whether such
 a set has whatever organizational closure asks beyond it. The record files
-it as CASE-tmps9gbq.
+it as [CASE-tmps9gbq](../cases.d/CASE-tmps9gbq.md).
 
 ## What it does not show
 

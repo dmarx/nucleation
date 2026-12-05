@@ -37,7 +37,7 @@ summary: >-
 # THEORY-tmp0zo33: A glider's self-producing network of processes and its boundary can be made precise
 
 Randall D. Beer (2015; online 2014), "Characterizing Autopoiesis in the
-Game of Life", Artificial Life 21(1), LIT-tmpjverl.
+Game of Life", Artificial Life 21(1), [LIT-tmpjverl](../literature.d/LIT-tmpjverl.md).
 
 ## The account, as expected
 
@@ -52,16 +52,16 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the follow-up to THEORY-tmpsrwf9 and bears on the same entries. Its
+It is the follow-up to [THEORY-tmpsrwf9](THEORY-tmpsrwf9.md) and bears on the same entries. Its
 definitions of process network and boundary are what
-DISTINCTION-tmp0rmwg's criterion would be applied to: the production graph
+[DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md)'s criterion would be applied to: the production graph
 of the glider's constraints. If, as expected, the processes are cell
 transitions all governed by the one fixed rule, the glider has no cycle
-through two or more distinct constraints and is not closed in TERM-070's
+through two or more distinct constraints and is not closed in [TERM-070](../terms.d/TERM-070.md)'s
 sense, whatever its self-production in Beer's sense.
 
 Its finding that the answer depends on how processes and boundary are
-individuated bears on CLAIM-194: a boundary read from a pattern does not
+individuated bears on [CLAIM-194](../claims.d/CLAIM-194.md): a boundary read from a pattern does not
 by itself say whether the pattern made it.
 
 ## What it does not show
@@ -69,7 +69,7 @@ by itself say whether the pattern made it.
 That the work states it, until read. The record knows this paper less
 closely than Beer 2004; the statement is held to its general aim and
 finding, and a reading may need to narrow it. The objection to
-THEORY-tmpsrwf9, that the global rule supplies the constraints, applies
+[THEORY-tmpsrwf9](THEORY-tmpsrwf9.md), that the global rule supplies the constraints, applies
 here too. Whatever rests on it is as provisional as it is; the
 `promote_when` asks only that a reading confirm the work states this
 account.

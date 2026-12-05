@@ -44,9 +44,9 @@ summary: >-
   repeatedly brings about a transformation while keeping its capacity to
   do so, onto a maintained productive capacity, as a correspondence to
   examine rather than an equivalence; unverified until read. It bears on
-  CLAIM-516 (persistent capacities need a production cycle), the claim
+  [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle), the claim
   about what a maintained productive capacity needs. The record holds
-  Deutsch and Marletto's Constructor theory of information as LIT-1663.
+  Deutsch and Marletto's Constructor theory of information as [LIT-1663](LIT-1663.md).
 ---
 # LIT-tmpfp6p3: Constructor theory of life
 
@@ -64,7 +64,7 @@ biological adaptation are physically possible under laws that do not already
 specify their designs, and maps constructor theory's constructor, a thing
 that repeatedly brings about a transformation while keeping its capacity to
 do so, onto a maintained productive capacity, as a correspondence to examine
-rather than an equivalence; unverified until read. It bears on CLAIM-516
+rather than an equivalence; unverified until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md)
 (persistent capacities need a production cycle), the claim about what a
 maintained productive capacity needs. The record holds Deutsch and
-Marletto's Constructor theory of information as LIT-1663.
+Marletto's Constructor theory of information as [LIT-1663](LIT-1663.md).

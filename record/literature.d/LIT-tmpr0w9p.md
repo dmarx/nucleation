@@ -41,7 +41,7 @@ summary: >-
   does not suffice to reconstruct its internal network structure, and
   calls it potentially one of the most technically valuable
   neighbourhoods for the record's maintenance-provenance work;
-  unverified until read. It bears on CLAIM-522 (recovery under
+  unverified until read. It bears on [CLAIM-522](../claims.d/CLAIM-522.md) (recovery under
   interventions on state cannot locate where maintenance is realized;
   only interventions on the production mechanisms separate the
   architectures), which A names, and which may have here a theorem of
@@ -63,7 +63,7 @@ establishes that even perfect identification of a system's input-output
 transfer function generally does not suffice to reconstruct its internal
 network structure, and calls it potentially one of the most technically
 valuable neighbourhoods for the record's maintenance-provenance work;
-unverified until read. It bears on CLAIM-522 (recovery under interventions
+unverified until read. It bears on [CLAIM-522](../claims.d/CLAIM-522.md) (recovery under interventions
 on state cannot locate where maintenance is realized; only interventions on
 the production mechanisms separate the architectures), which A names, and
 which may have here a theorem of the same form.

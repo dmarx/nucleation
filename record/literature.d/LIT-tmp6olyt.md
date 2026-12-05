@@ -39,7 +39,7 @@ summary: >-
   undermine the social-reproductive conditions on which their own
   continued operation depends: an organization can reproduce its formal
   structure while degrading the capacities that make its existence
-  possible; unverified until read. It bears on CLAIM-952 (repair alone
+  possible; unverified until read. It bears on [CLAIM-952](../claims.d/CLAIM-952.md) (repair alone
   never frees a nucleus from supply), as a case of an organization whose
   maintenance is supplied from outside it and which can exhaust that
   supply.
@@ -61,6 +61,6 @@ social reproduction theory), A says it argues that economic organizations
 can undermine the social-reproductive conditions on which their own
 continued operation depends: an organization can reproduce its formal
 structure while degrading the capacities that make its existence possible;
-unverified until read. It bears on CLAIM-952 (repair alone never frees a
+unverified until read. It bears on [CLAIM-952](../claims.d/CLAIM-952.md) (repair alone never frees a
 nucleus from supply), as a case of an organization whose maintenance is
 supplied from outside it and which can exhaust that supply.

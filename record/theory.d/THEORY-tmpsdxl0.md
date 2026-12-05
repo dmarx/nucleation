@@ -47,7 +47,7 @@ summary: >-
 Michael Kirchhoff, Thomas Parr, Ensor Palacios, Karl Friston and Julian
 Kiverstein (2018), "The Markov blankets of life: autonomy, active
 inference and the free energy principle", Journal of the Royal Society
-Interface 15(138), LIT-tmp58xrp.
+Interface 15(138), [LIT-tmp58xrp](../literature.d/LIT-tmp58xrp.md).
 
 ## The account, as expected
 
@@ -65,21 +65,21 @@ work, which is unread.
 
 ## Bearing on the record
 
-It rivals THEORY-1097, that no Markov blanket formulation individuates a
+It rivals [THEORY-1097](THEORY-1097.md), that no Markov blanket formulation individuates a
 system or can represent a boundary the system produces: Kirchhoff and
 colleagues take the blanket as what individuates the living system and as
-maintained by its own activity. It stands against THEORY-073 and
-THEORY-066 for the same reason.
+maintained by its own activity. It stands against [THEORY-073](THEORY-073.md) and
+[THEORY-066](THEORY-066.md) for the same reason.
 
-It is the case for CLAIM-194, that a gap or coupling criterion cannot tell
+It is the case for [CLAIM-194](../claims.d/CLAIM-194.md), that a gap or coupling criterion cannot tell
 a boundary a system makes from one imposed on it: a Markov blanket is such
 a criterion, and A's point, that statistical, dynamically persistent and
-self-produced boundaries are not automatically the same, is CLAIM-194's.
+self-produced boundaries are not automatically the same, is [CLAIM-194](../claims.d/CLAIM-194.md)'s.
 
 ## What it does not show
 
 That the work states it, until read. The well-known objections are those
-THEORY-066, THEORY-073 and THEORY-1097 hold: a blanket can be drawn around
+[THEORY-066](THEORY-066.md), [THEORY-073](THEORY-073.md) and [THEORY-1097](THEORY-1097.md) hold: a blanket can be drawn around
 almost any set, its place is fixed by modelling choices, and statistical
 independence does not show that the system produced the boundary. Whatever
 rests on it is as provisional as it is; the `promote_when` asks only that

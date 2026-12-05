@@ -60,18 +60,18 @@ work, which is unread.
 
 ## Bearing on the record
 
-It rivals THEORY-2220, Mossio and Moreno's reading that a flame maintains
-itself through a single constraint and so without closure, and THEORY-072,
+It rivals [THEORY-2220](THEORY-2220.md), Mossio and Moreno's reading that a flame maintains
+itself through a single constraint and so without closure, and [THEORY-072](THEORY-072.md),
 the record's reading that organisms differ from flames by differentiation:
 if a flame can be decomposed into several mutually dependent constraints,
-neither line holds as drawn. It bears on the premise CLAIM-395 leaves
-conditional. CLAIM-395 is demonstrated for any system with a single
+neither line holds as drawn. It bears on the premise [CLAIM-395](../claims.d/CLAIM-395.md) leaves
+conditional. [CLAIM-395](../claims.d/CLAIM-395.md) is demonstrated for any system with a single
 constraint of its own and is untouched as a conditional; what this account
 contests is that the flame meets the condition, which is the step
-THEORY-072 needs from it. It bears likewise on DISTINCTION-tmp0rmwg, whose
+[THEORY-072](THEORY-072.md) needs from it. It bears likewise on [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md), whose
 line between self-maintaining and organizationally closed structures needs
 constraints counted in a way the account says is not fixed. The record
-holds one reply already: Nahas and Sachs (NOTE-094, THEORY-658) argue that
+holds one reply already: Nahas and Sachs ([NOTE-094](../notes.d/NOTE-094.md), [THEORY-658](THEORY-658.md)) argue that
 Cusimano and Sterner do not draw the conclusion their own argument
 supports, since a scientific model of closure can leave the demarcation
 indefinite, so that the objection tells against a metaphysical use of
@@ -83,6 +83,6 @@ That the work states it, until the work is read; whatever rests on it is
 as provisional as it is. The account is known in outline, from the
 abstract A quotes and the paper's reception; how the flame's constraints
 are counted in it, and so whether its decomposition gives two constraints
-at distinct time scales in the sense CLAIM-395 asks, is exactly what
-reading it would settle. Nahas and Sachs's reply (NOTE-094) is the
+at distinct time scales in the sense [CLAIM-395](../claims.d/CLAIM-395.md) asks, is exactly what
+reading it would settle. Nahas and Sachs's reply ([NOTE-094](../notes.d/NOTE-094.md)) is the
 criticism the record holds.

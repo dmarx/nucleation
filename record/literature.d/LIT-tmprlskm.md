@@ -40,9 +40,9 @@ summary: >-
   literature on persistence, extinction and autocatalysis in reaction
   networks, which A would put very high on the list because its results
   might be imported directly rather than by analogy; unverified until
-  read. It bears on QUESTION-tmppb3lo (does catalytic closure suffice
-  for organizational closure) and on CLAIM-516 (persistent capacities
-  need a production cycle), and is one of the formal works LEAD-tmpprt7l
+  read. It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does catalytic closure suffice
+  for organizational closure) and on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities
+  need a production cycle), and is one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md)
   would set against the record's account.
 ---
 # LIT-tmprlskm: Autocatalysis in Reaction Networks
@@ -60,7 +60,7 @@ chemical reaction network theory and Petri nets), A lists it among the
 important readings of a literature on persistence, extinction and
 autocatalysis in reaction networks, which A would put very high on the list
 because its results might be imported directly rather than by analogy;
-unverified until read. It bears on QUESTION-tmppb3lo (does catalytic closure
-suffice for organizational closure) and on CLAIM-516 (persistent capacities
-need a production cycle), and is one of the formal works LEAD-tmpprt7l would
+unverified until read. It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does catalytic closure
+suffice for organizational closure) and on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities
+need a production cycle), and is one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would
 set against the record's account.

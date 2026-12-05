@@ -52,11 +52,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is an instance of what CLAIM-474 holds in general, that organizational
+It is an instance of what [CLAIM-474](../claims.d/CLAIM-474.md) holds in general, that organizational
 achievements are distinct and none implies the next: here autonomy and
-open-ended evolution. It separates what TERM-070, organizational closure,
+open-ended evolution. It separates what [TERM-070](../terms.d/TERM-070.md), organizational closure,
 can deliver from what life asks beyond it, and it stands beside
-THEORY-tmpqr0ps, the same group's account of autonomy alone.
+[THEORY-tmpqr0ps](THEORY-tmpqr0ps.md), the same group's account of autonomy alone.
 
 ## What it does not show
 

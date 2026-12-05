@@ -40,7 +40,7 @@ summary: >-
   reproducing the productive network is a condition of the economy's
   continued existence; A adds that this mathematics of productive
   interdependence does not by itself establish autonomy or closure;
-  unverified until read. It bears on CLAIM-516 (persistent capacities
+  unverified until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities
   need a production cycle), as a production network that must replace
   its own means of production.
 ---
@@ -60,6 +60,6 @@ system that produces enough commodities to replace those consumed in
 production, so that reproducing the productive network is a condition of the
 economy's continued existence; A adds that this mathematics of productive
 interdependence does not by itself establish autonomy or closure; unverified
-until read. It bears on CLAIM-516 (persistent capacities need a production
+until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production
 cycle), as a production network that must replace its own means of
 production.

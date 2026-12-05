@@ -40,10 +40,10 @@ summary: >-
   states, and offers this literature as negative controls for
   organizational autonomy: sophisticated self-maintenance whose
   constitutive rules stay externally specified; unverified until read.
-  It bears on CLAIM-522 (recovery under interventions on state cannot
+  It bears on [CLAIM-522](../claims.d/CLAIM-522.md) (recovery under interventions on state cannot
   locate where maintenance is realized). The record holds the paper A
   names beside it, Kephart and Chess's The vision of autonomic
-  computing, as LIT-2312.
+  computing, as [LIT-2312](LIT-2312.md).
 ---
 # LIT-tmp5o51e: Self-stabilizing systems in spite of distributed control
 
@@ -60,7 +60,7 @@ distributed computing and self-stabilization), A says it introduced systems
 that recover a legitimate configuration from arbitrary initial states, and
 offers this literature as negative controls for organizational autonomy:
 sophisticated self-maintenance whose constitutive rules stay externally
-specified; unverified until read. It bears on CLAIM-522 (recovery under
+specified; unverified until read. It bears on [CLAIM-522](../claims.d/CLAIM-522.md) (recovery under
 interventions on state cannot locate where maintenance is realized). The
 record holds the paper A names beside it, Kephart and Chess's The vision of
-autonomic computing, as LIT-2312.
+autonomic computing, as [LIT-2312](LIT-2312.md).

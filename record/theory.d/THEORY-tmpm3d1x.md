@@ -54,14 +54,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmppb3lo, which asks whether catalytic closure
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), which asks whether catalytic closure
 suffices for organizational closure: on this account the theories
 converge, which, if right, narrows the gap the question asks about. It
-sets TERM-070 in the company of the older theories.
+sets [TERM-070](../terms.d/TERM-070.md) in the company of the older theories.
 
 ## What it does not show
 
 That the work states it, until the work is read; whatever rests on it is
 as provisional as it is. That the paper states it, until read. The
 convergence it reports is contested: the organizational school
-(THEORY-221) distinguishes closure of constraints from catalytic closure.
+([THEORY-221](THEORY-221.md)) distinguishes closure of constraints from catalytic closure.
