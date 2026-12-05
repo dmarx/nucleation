@@ -115,11 +115,11 @@ over- and under-distrust; true-cause and inferred-cause rules.
   failures have different causes. It qualifies outcome-regularity as a
   design for calibrated trust; it does not bear on the claim's own point,
   that authority need not be primitive.
-- **[CASE-tmpjffl6](../cases.d/CASE-tmpjffl6.md) (parallel, open in pull request [#960](https://github.com/dmarx/nucleation/issues/960)).** The case of A's
-  merge proposal being caught by [ADR-115](../decisions.d/ADR-115.md) is an oversight gain without a
-  change in output, like the paper's. A's missing [ADR-115](../decisions.d/ADR-115.md) is a
-  missing-context failure, the cause the paper's supervisors misread most
-  often. The note goes on the case once [#960](https://github.com/dmarx/nucleation/issues/960) merges.
+- **CASE-tmpjffl6 (parallel, no edge).** The case of A's merge proposal
+  being caught by ADR-115 is an oversight gain without a change in output,
+  like the paper's. A's missing ADR-115 is a missing-context failure, the
+  cause the paper's supervisors misread most often. A dated note on the
+  case says so.
 - **[CASE-253](../cases.d/CASE-253.md) (design, through [LEAD-tmp78iy5](../leads.d/LEAD-tmp78iy5.md)).** The paper's experiment
   design, more than its result, carries over to the proposed study of
   governed schema adaptation: matched causes, a ladder of arms with an
