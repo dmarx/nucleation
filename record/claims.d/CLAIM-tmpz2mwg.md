@@ -27,6 +27,7 @@ line:
 - learned-structure
 grounds:
 - LIT-tmpvlspa
+- THEORY-tmpi6aqr
 summary: >-
   A8 §10 of the exchange "Universal Memory Schema Argument" (ChatGPT,
   2026-12-05), "a proposed generalization, not a claim that every listed

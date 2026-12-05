@@ -27,6 +27,8 @@ line:
 - record-as-apparatus
 rests_on:
 - CLAIM-1611
+grounds:
+- THEORY-tmp2gamw
 summary: >-
   The owner, U8 of the exchange "Universal Memory Schema Argument"
   (ChatGPT, 2026-12-05): "I bet we can also relate this to results in
