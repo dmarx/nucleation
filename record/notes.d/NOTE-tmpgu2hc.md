@@ -115,7 +115,7 @@ over- and under-distrust; true-cause and inferred-cause rules.
   failures have different causes. It qualifies outcome-regularity as a
   design for calibrated trust; it does not bear on the claim's own point,
   that authority need not be primitive.
-- **CASE-tmpjffl6 (parallel, open in pull request [#960](https://github.com/dmarx/nucleation/issues/960)).** The case of A's
+- **[CASE-tmpjffl6](../cases.d/CASE-tmpjffl6.md) (parallel, open in pull request [#960](https://github.com/dmarx/nucleation/issues/960)).** The case of A's
   merge proposal being caught by [ADR-115](../decisions.d/ADR-115.md) is an oversight gain without a
   change in output, like the paper's. A's missing [ADR-115](../decisions.d/ADR-115.md) is a
   missing-context failure, the cause the paper's supervisors misread most

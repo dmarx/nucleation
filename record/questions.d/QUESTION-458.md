@@ -4,7 +4,14 @@ status: Open
 formerly:
 - QUESTION-tmps5iou
 title: 'Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not?'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-05'
+  note: >-
+    Note of 2026-12-05 added: the owner's case CASE-tmpjffl6, a proposed
+    scheme merge caught by the decision that had rejected it, bears on
+    part 2. The question is unchanged.
 tags:
 - design-rationale
 - databases
@@ -200,6 +207,20 @@ Carnap's *Logical Foundations of Probability*, read in full ([THEORY-2017](../th
 The owner, at U21 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30): "part of the motivation underlying luria is a fundamental argument that a "perfect schema for memory" does not exist and the appropriate structure for persisting information is necessarily a consequence of the demands of the person using the system and it should be expected to evolve with the needs of the person as they engage with the system and its evolving capabilities and constraints over time."
 
 This states the design intent behind the coupling this question asks about: luria couples schema change to governance because, on the owner's argument, no schema can be fixed in advance, so change must be expected and must be governed. The argument is filed as the owner's thesis ([CLAIM-1611](../claims.d/CLAIM-1611.md), bears_on this question), with A's development as [ARG-278](../arguments.d/ARG-278.md). It bears on the question's first half, what distinguishes luria from ontology and metamodel evolution, by giving the reason for the coupling. It does not answer the second half, whether the coupling does work that argumentation-governed or performance-gated evolution does not; that remains empirical, and [CLAIM-667](../claims.d/CLAIM-667.md)'s comparison is the design for it. A41 §7 of the same exchange puts the distinction as "a general framework for governed memory and a universal grammar of remembered content". The question stays Open. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+<!-- inactive-ok-file: CASE-tmpjffl6 ADR-115 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
+
+## Note of 2026-12-05: a proposal caught by a recorded decision
+
+The owner offered [CASE-tmpjffl6](../cases.d/CASE-tmpjffl6.md) as an instance of part 2, the work the coupling does:
+a merge of POSTMORTEM and RETRO, proposed by A from the configuration
+alone, had been rejected by [ADR-115](../decisions.d/ADR-115.md) in the decision that made the schema
+change, with its reason. The filing found the decision and filed the
+proposal as a lead that must answer it. The case is one instance, and it
+cuts both ways: the decision was missed by A's reading of the repository
+and found by a filing step that searches the decisions, so the work was
+done by the coupling together with that step. It does not compare the
+coupling with argumentation-governed evolution, which keeps reasons too.
 
 ## Note of 2026-12-05: Jayshree et al., read
 
