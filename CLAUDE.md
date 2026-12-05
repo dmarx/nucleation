@@ -71,6 +71,12 @@ file is wrong.
   so on a branch that edits `luria.yaml` it can lag the file. For what a
   key can hold, see Luria's
   [configuration reference](https://github.com/dmarx/luria/blob/main/docs/configuration.md).
+- `luria.yaml` declares each relation used on several schemes once, under
+  `relations:`, and each repeated field once, under `fields:`, taken with
+  `use:`. To change a relation, edit its entry there. A scheme's own
+  declaration of a registered field may only narrow it (`required`,
+  `required_when`, `forbidden_when`, `label`, `blurb`); luria refuses
+  anything else.
 
 ## The boundary
 

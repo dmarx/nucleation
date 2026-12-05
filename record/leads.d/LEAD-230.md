@@ -9,6 +9,7 @@ title: Extend the readiness simulator to two capacity resources, a cumulative co
   budget as a reserve does, and how the ranking of reserve against redesign changes
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 tags:

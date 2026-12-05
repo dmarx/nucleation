@@ -6,7 +6,8 @@ formerly:
 title: 'Measure, for each generation of image model, the number of generations of one character at which training a character LoRA becomes cheaper than conditioning on references'
 version: 1
 stage: specified
-priority: high
+delegation: human
+urgency: high
 method:
 - empirical
 tags:

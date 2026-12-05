@@ -14,7 +14,8 @@ history:
     atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
     documented as a line. No other change.
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - reading
 tags:

@@ -6,6 +6,7 @@ formerly:
 title: 'Put a claimant''s runway and a capacity learned by doing in one model, so that the cost of contesting and the cost of exit move together as substitutive supply erodes the claimant''s capacity'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:

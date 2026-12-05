@@ -6,6 +6,7 @@ formerly:
 title: 'Calibrate the Pythia study: pilot two task families on four checkpoints of one model and confirm that each family is learnable and that adaptation cost is measurable before any arm is added'
 version: 1
 stage: specified
+delegation: agent
 method:
 - empirical
 tags:

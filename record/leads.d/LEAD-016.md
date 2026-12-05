@@ -13,7 +13,8 @@ history:
     out (CASE-341, CLAIM-918, CLAIM-919). Status and
     stage are unchanged; marking the lead Done is the owner's call.
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 tags:

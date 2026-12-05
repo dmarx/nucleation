@@ -6,6 +6,7 @@ formerly:
 title: 'Build organizations that behave alike and differ in affective architecture, perturb them, and test the distinction against standard models of action selection'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 - empirical

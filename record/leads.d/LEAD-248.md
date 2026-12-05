@@ -6,6 +6,7 @@ formerly:
 title: 'Run the study of research organizations matched on familiar inquiry and differing in how inquiry is authorized and perspectives maintained, in simulation first, with an arm on slack that holds authorization fixed'
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 - empirical

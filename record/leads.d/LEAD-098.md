@@ -6,7 +6,8 @@ formerly:
 title: 'Run the coupling, correspondence-map and revision-apparatus network study with its three added arms, including displacing a shared drive for one member only'
 version: 1
 stage: specified
-priority: high
+delegation: agent
+urgency: high
 method:
 - empirical
 - formal

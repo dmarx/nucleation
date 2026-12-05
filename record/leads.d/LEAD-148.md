@@ -6,7 +6,8 @@ formerly:
 title: 'Show whether action readiness with control precedence can be had without hedonic valence, reading Veit first-hand'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - conceptual
 - reading

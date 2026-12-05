@@ -2,7 +2,8 @@
 status: Open
 title: 'Build benchmark families in which an abstraction gives little present benefit but opens a new family of problems, with decoy abstractions, and test whether learners choose it over more examples'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 tags:

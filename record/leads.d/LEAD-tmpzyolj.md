@@ -3,6 +3,7 @@ status: Open
 title: 'Train a small transformer on environments with hidden causal structure, some observationally equivalent and interventionally different, and track five tiers of prediction and self-direction across checkpoints'
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:

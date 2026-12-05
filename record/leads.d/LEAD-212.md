@@ -16,6 +16,7 @@ history:
     That also lets the test separate the owner's claim from the rival
     reading CLAIM-855.
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:

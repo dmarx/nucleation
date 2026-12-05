@@ -6,7 +6,8 @@ formerly:
 title: 'Design a memetic nucleation study that varies the seed and the receiving organization separately, withdraws the seed once organization forms, interrupts its endogenous reinforcement, and measures new persistent relations among participants against a threshold-contagion baseline'
 version: 1
 stage: idea
-priority: low
+delegation: human
+urgency: low
 method:
 - empirical
 - operationalization

@@ -9,6 +9,7 @@ title: Measure, in one institution with a documented history of a governing rule
   slow variable in the sense of rate differences
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 - historical

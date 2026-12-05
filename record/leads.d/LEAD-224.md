@@ -6,7 +6,8 @@ formerly:
 title: 'Run a staged smart-scroll study: instrument default scrolling, adapt one friction parameter from correction statistics, then optimize a First Contact score over gesture windows, and ask whether the friction that minimizes corrections is the friction that maximizes the score'
 version: 1
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

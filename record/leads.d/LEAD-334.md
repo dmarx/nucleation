@@ -6,6 +6,7 @@ formerly:
 title: 'Read the hyper-palatability and feed-engagement literature for a selection loop on the captured behaviour'
 version: 1
 stage: idea
+delegation: agent
 method:
 - reading
 tags:

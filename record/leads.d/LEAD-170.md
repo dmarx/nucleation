@@ -6,7 +6,8 @@ formerly:
 title: 'Run repeated reconstruction chains, cross-modal (text, image, caption, image) against text-only of the same length, scored with an overlapping-context design at each stage'
 version: 1
 stage: specified
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

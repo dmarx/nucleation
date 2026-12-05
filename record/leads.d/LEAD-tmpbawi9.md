@@ -2,7 +2,8 @@
 status: Open
 title: 'At self-play checkpoints, clone the whole learner, train branches under different curricula for equal budgets, return all of them to ordinary self-play, and compare their later trajectories with predictions made beforehand'
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - empirical
 tags:

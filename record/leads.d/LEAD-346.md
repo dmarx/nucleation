@@ -6,6 +6,7 @@ formerly:
 title: 'Measure justificatory significance and reconstruction burden in a change history'
 version: 1
 stage: idea
+delegation: agent
 method:
 - empirical
 tags:

@@ -2,7 +2,8 @@
 status: Open
 title: 'Pilot forecasting the developmental effects of a cohort of the record''s own leads before pursuing them, and compare the forecasts with what happened'
 stage: idea
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - empirical
 - conceptual

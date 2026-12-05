@@ -6,7 +6,8 @@ formerly:
 title: 'Build the common testbed of continuous fields (a kink, vortices, a nucleus making a diffusing mediator), beginning with a Dirac field coupled to the kink and the support withdrawn'
 version: 1
 stage: specified
-priority: medium
+delegation: agent
+urgency: medium
 method:
 - formal
 - empirical

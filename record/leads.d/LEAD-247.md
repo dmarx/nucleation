@@ -6,6 +6,7 @@ formerly:
 title: 'Measure whether a demand is still maintained before a clarification and after it, by withheld probes in which meeting it costs nothing, apart from whether it presses again, to tell a settlement that drops a demand from one that only quiets it'
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 - operationalization

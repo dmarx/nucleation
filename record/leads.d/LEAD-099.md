@@ -18,7 +18,8 @@ history:
     the black-sheep sections of the line summaries, rechecked and
     checked against ADR-085. No other change.
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - historical
 tags:

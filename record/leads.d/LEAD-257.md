@@ -6,6 +6,7 @@ formerly:
 title: 'Price the provider''s side of the decaying fallback: with the supplier''s cost of supply in the model, find whether it prefers to supply past the party''s capacity deadline, and under which supply rules'
 version: 1
 stage: idea
+delegation: agent
 method:
 - formal
 tags:

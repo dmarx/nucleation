@@ -14,7 +14,8 @@ history:
     simulation (CASE-328). operationalized_in CASE-329 added.
     Status and stage unchanged; marking it done is the owner's.
 stage: idea
-priority: high
+delegation: human
+urgency: high
 method:
 - reading
 - empirical

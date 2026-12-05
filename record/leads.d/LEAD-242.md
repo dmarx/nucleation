@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmp466iv
 version: 1
 stage: idea
-priority: low
+delegation: human
+urgency: low
 method:
 - historical
 - empirical

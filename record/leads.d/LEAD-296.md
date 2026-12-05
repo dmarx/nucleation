@@ -5,7 +5,8 @@ formerly:
 - LEAD-tmphtuan
 title: 'Read the literatures on delusions with mathematical content: the phenomenology of delusion formation, delusions of invention, mathematical ability and psychosis, first-person accounts, mathematical cranks, and chatbot cases with transcripts'
 stage: idea
-priority: medium
+delegation: human
+urgency: medium
 method:
 - reading
 - historical

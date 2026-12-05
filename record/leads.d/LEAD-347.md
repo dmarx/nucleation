@@ -6,6 +6,7 @@ formerly:
 title: 'Design automation that lowers the cost of establishing justified trust rather than raising the rate of production'
 version: 1
 stage: idea
+delegation: human
 method:
 - conceptual
 - empirical

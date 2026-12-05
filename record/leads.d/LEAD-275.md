@@ -6,6 +6,7 @@ formerly:
 title: 'Run the study of project proposals through centralized review, translation support, protected exploration and distributed evaluation, in simulation with a hidden true value, with a fifth arm of standing budgets under centralized review and tasks in which novel inquiry is genuinely unhelpful'
 version: 1
 stage: specified
+delegation: agent
 method:
 - formal
 - empirical

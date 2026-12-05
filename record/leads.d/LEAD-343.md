@@ -6,6 +6,8 @@ formerly:
 title: "Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization"
 version: 1
 stage: idea
+priority: 30
+delegation: agent
 method:
 - reading
 tags:
