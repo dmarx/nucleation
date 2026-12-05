@@ -54,10 +54,10 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on TERM-088, individuation: on this view an organism is
+It bears on [TERM-088](../terms.d/TERM-088.md), individuation: on this view an organism is
 individuated as a stabilized pattern of activity, which is the footing on
-which the record's maintenance accounts (CLAIM-516, CLAIM-604) already
-treat structures. The time-scale point is the one THEORY-072 and CLAIM-395
+which the record's maintenance accounts ([CLAIM-516](../claims.d/CLAIM-516.md), [CLAIM-604](../claims.d/CLAIM-604.md)) already
+treat structures. The time-scale point is the one [THEORY-072](THEORY-072.md) and [CLAIM-395](../claims.d/CLAIM-395.md)
 make with slow and fast constraints.
 
 ## What it does not show

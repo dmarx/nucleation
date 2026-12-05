@@ -44,7 +44,7 @@ summary: >-
 # THEORY-tmpkhfte: Social-ecological systems are diagnosed by a nested multitier framework of variables
 
 Elinor Ostrom (2009), "A General Framework for Analyzing Sustainability of
-Social-Ecological Systems", Science 325(5939), LIT-tmpyqgt6.
+Social-Ecological Systems", Science 325(5939), [LIT-tmpyqgt6](../literature.d/LIT-tmpyqgt6.md).
 
 ## The account, as expected
 
@@ -61,17 +61,17 @@ work, which is unread.
 
 ## Bearing on the record
 
-It widens THEORY-1809's Institutional Analysis and Development framework
+It widens [THEORY-1809](THEORY-1809.md)'s Institutional Analysis and Development framework
 to the coupled system of a resource and its users, and sits beside
-THEORY-149, Ostrom's design principles for long-lived commons.
+[THEORY-149](THEORY-149.md), Ostrom's design principles for long-lived commons.
 
-It bears on CLAIM-tmp43hv9: the framework keeps the governance system and
+It bears on [CLAIM-tmp43hv9](../claims.d/CLAIM-tmp43hv9.md): the framework keeps the governance system and
 the resource as distinct subsystems with separate outcomes, so a
 governance system that reproduces its rules and a resource that is
 sustained are measured apart, which is the separation the claim needs.
 
 A names it as an empirical counterpart to a system producing the rules
-that govern it; on DISTINCTION-tmp0rmwg, a self-governing commons is a
+that govern it; on [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md), a self-governing commons is a
 candidate for closure across users and rules, not a demonstrated one.
 
 ## What it does not show

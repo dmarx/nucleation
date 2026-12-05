@@ -170,8 +170,8 @@ every physical flame has only one relevant constraint". It then attributed
 to "the record" the two sentences on a hierarchy of time scales that this
 claim's note of 2026-10-27 quotes from A13 of another exchange; they are that
 assistant's, not this claim's. A5 named the work that contests the
-condition: Cusimano and Sterner (2019, LIT-tmpg8ikp, Deferred; expected
-reading THEORY-tmp1q2xr), who argue that a candle flame can realize closure
+condition: Cusimano and Sterner (2019, [LIT-tmpg8ikp](../literature.d/LIT-tmpg8ikp.md), Deferred; expected
+reading [THEORY-tmp1q2xr](../theory.d/THEORY-tmp1q2xr.md)), who argue that a candle flame can realize closure
 on a fuller analysis. If they are right, this claim is untouched and its
 third part does not reach the flame, as "What this does not say" already
 allows. The note is the assistant's (Claude, in this session).

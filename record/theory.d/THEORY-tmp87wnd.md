@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmp87wnd: Luhmann does not show that social systems are autopoietic
 
 John Mingers (2002), "Can Social Systems Be Autopoietic? Assessing
-Luhmann's Social Theory", The Sociological Review 50(2), LIT-tmpscthp.
+Luhmann's Social Theory", The Sociological Review 50(2), [LIT-tmpscthp](../literature.d/LIT-tmpscthp.md).
 
 ## The account, as expected
 
@@ -60,12 +60,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on TERM-070 and on DISTINCTION-tmp0rmwg as a case of closure
+It bears on [TERM-070](../terms.d/TERM-070.md) and on [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md) as a case of closure
 claimed outside biology: the question is whether a network of
 communications is a production graph of constraints at all, and if so
 whether it is closed or supplied by the people whose activity carries it.
 
-It bears on THEORY-514, that closure does not single out organisms: if
+It bears on [THEORY-514](THEORY-514.md), that closure does not single out organisms: if
 Mingers is right that closure, not autopoiesis, is what social systems may
 have, closure extends further than self-production does.
 

@@ -44,7 +44,7 @@ summary: >-
 
 Tom Froese, Nathaniel Virgo and Eduardo Izquierdo (2007), "Autonomy: A
 Review and a Reappraisal", in Advances in Artificial Life (ECAL 2007),
-LIT-tmpvxhyc.
+[LIT-tmpvxhyc](../literature.d/LIT-tmpvxhyc.md).
 
 ## The account, as expected
 
@@ -61,21 +61,21 @@ work, which is unread.
 
 ## Bearing on the record
 
-It corroborates CLAIM-474, that organizational achievements are distinct
+It corroborates [CLAIM-474](../claims.d/CLAIM-474.md), that organizational achievements are distinct
 and none implies the next: operating independently is not maintaining
 one's own constitutive constraints.
 
-It is a neighbour of DISTINCTION-tmp0rmwg, drawn on a different axis:
+It is a neighbour of [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md), drawn on a different axis:
 Froese and colleagues separate operating from constituting, where the
 distinction separates supplied, self-maintaining and closed by the
 architecture of constraint production. Their constitutive autonomy is
-TERM-070's organizational closure, or close to it; their behavioural
+[TERM-070](../terms.d/TERM-070.md)'s organizational closure, or close to it; their behavioural
 autonomy cuts across all three of the distinction's kinds.
 
 ## What it does not show
 
 That the work states it, until read. The account is conceptual: it names
 the distinction and a programme, and gives no criterion of the kind
-DISTINCTION-tmp0rmwg states for telling constitutive autonomy apart in a
+[DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md) states for telling constitutive autonomy apart in a
 model. Whatever rests on it is as provisional as it is; the `promote_when`
 asks only that a reading confirm the work states this account.

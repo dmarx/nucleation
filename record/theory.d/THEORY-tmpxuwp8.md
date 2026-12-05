@@ -57,12 +57,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmppb3lo by making the missing piece explicit: the
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) by making the missing piece explicit: the
 autocatalytic set alone is not self-maintaining as an individual;
 containment, produced by the set, is what holds it together. It is a
-two-member production cycle of the kind CLAIM-516 says persistence needs,
-and in DISTINCTION-tmp0rmwg's terms it sits on the closed side. It is
-close to CASE-365's nuclei that make their own teachers, where what a
+two-member production cycle of the kind [CLAIM-516](../claims.d/CLAIM-516.md) says persistence needs,
+and in [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md)'s terms it sits on the closed side. It is
+close to [CASE-365](../cases.d/CASE-365.md)'s nuclei that make their own teachers, where what a
 nucleus makes in turn helps form it. The record's other Deacon entries
 hold his later teleodynamics.
 

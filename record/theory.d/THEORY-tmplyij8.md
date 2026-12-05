@@ -42,7 +42,7 @@ summary: >-
 # THEORY-tmplyij8: Biological robustness is achieved by control, redundancy, modularity and buffering, and trades off with fragility
 
 Hiroaki Kitano (2004), "Biological robustness", Nature Reviews Genetics
-5(11), LIT-tmp5e8ke.
+5(11), [LIT-tmp5e8ke](../literature.d/LIT-tmp5e8ke.md).
 
 ## The account, as expected
 
@@ -60,14 +60,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on CLAIM-522, that recovery under interventions on state cannot
+It bears on [CLAIM-522](../claims.d/CLAIM-522.md), that recovery under interventions on state cannot
 show where maintenance is realized: Kitano's robustness is recovery of
 function under perturbation, and its first mechanism, feedback control, is
-exactly what CLAIM-522's outside controller supplies. A system robust in
+exactly what [CLAIM-522](../claims.d/CLAIM-522.md)'s outside controller supplies. A system robust in
 Kitano's sense may keep its functions by its own production or by control
 supplied from outside, and robustness alone does not say which.
 
-Its trade-off between robustness and fragility bears on CLAIM-tmp43hv9: a
+Its trade-off between robustness and fragility bears on [CLAIM-tmp43hv9](../claims.d/CLAIM-tmp43hv9.md): a
 system robust in reproducing its organization can be fragile in the
 capacities it draws on.
 
@@ -76,6 +76,6 @@ capacities it draws on.
 That the work states it, until read. It is a review and a programme:
 robustness is defined relative to a function and a set of perturbations,
 and it does not separate maintenance by a system's own production from
-maintenance supplied to it, the separation CLAIM-522 makes. Whatever rests
+maintenance supplied to it, the separation [CLAIM-522](../claims.d/CLAIM-522.md) makes. Whatever rests
 on it is as provisional as it is; the `promote_when` asks only that a
 reading confirm the work states this account.

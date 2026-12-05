@@ -40,7 +40,7 @@ summary: >-
   more developments come to depend on them, to cultural transmission and
   learning, and offers it as a source of discriminating cases, since an
   entrenched architecture need not be self-producing; unverified until
-  read. It bears on TERM-070 (organizational closure) and CLAIM-516
+  read. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and [CLAIM-516](../claims.d/CLAIM-516.md)
   (persistent capacities need a production cycle), as entrenchment that
   is not closure.
 ---
@@ -59,6 +59,6 @@ generative entrenchment), A says it extends generative entrenchment, the way
 structures become foundational as more developments come to depend on them,
 to cultural transmission and learning, and offers it as a source of
 discriminating cases, since an entrenched architecture need not be
-self-producing; unverified until read. It bears on TERM-070 (organizational
-closure) and CLAIM-516 (persistent capacities need a production cycle), as
+self-producing; unverified until read. It bears on [TERM-070](../terms.d/TERM-070.md) (organizational
+closure) and [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle), as
 entrenchment that is not closure.

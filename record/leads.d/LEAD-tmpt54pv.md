@@ -36,11 +36,11 @@ summary: >-
 ## What it would do
 
 Read Angeli, De Leenheer and Sontag (2007) on siphons and persistence
-(LIT-tmp8gsop), Deshpande and Gopalkrishnan (2014) on autocatalysis in
-reaction networks (LIT-tmprlskm), and Blokhuis, Lacoste and Nghe (2020) on
-the minimal autocatalytic cores (LIT-tmpezviu), all registered Deferred
-from this exchange, with Hordijk and Steel's RAF sets (LIT-tmpsw213,
-expected reading THEORY-tmp2buan) as the first comparison. Set each against the
+([LIT-tmp8gsop](../literature.d/LIT-tmp8gsop.md)), Deshpande and Gopalkrishnan (2014) on autocatalysis in
+reaction networks ([LIT-tmprlskm](../literature.d/LIT-tmprlskm.md)), and Blokhuis, Lacoste and Nghe (2020) on
+the minimal autocatalytic cores ([LIT-tmpezviu](../literature.d/LIT-tmpezviu.md)), all registered Deferred
+from this exchange, with Hordijk and Steel's RAF sets ([LIT-tmpsw213](../literature.d/LIT-tmpsw213.md),
+expected reading [THEORY-tmp2buan](../theory.d/THEORY-tmp2buan.md)) as the first comparison. Set each against the
 production-cycle result ([CLAIM-516](../claims.d/CLAIM-516.md)), and say for each whether it proves,
 contradicts or generalizes it, and whether it answers, for catalytic
 networks, whether catalytic closure suffices for organizational closure

@@ -50,11 +50,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-In DISTINCTION-tmp0rmwg's terms the coupling it reports is supplied:
+In [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md)'s terms the coupling it reports is supplied:
 amplification runs on external thermal cycling and added reagents, and the
 membrane grows from precursor the experimenter adds, so neither process
 produces the other's conditions. That makes it a reproduction without
-maintenance of its conditions, the situation CLAIM-tmp43hv9 describes,
+maintenance of its conditions, the situation [CLAIM-tmp43hv9](../claims.d/CLAIM-tmp43hv9.md) describes,
 here because the system produces almost none of them.
 
 ## What it does not show

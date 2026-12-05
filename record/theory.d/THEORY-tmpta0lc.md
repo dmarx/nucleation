@@ -55,14 +55,14 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmppb3lo: autopoiesis asks more than a set of
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): autopoiesis asks more than a set of
 reactions whose products catalyse one another, namely that the network
 produce the boundary that makes it a unity, which is one answer to what
-causal architecture catalytic closure lacks. It is an origin of TERM-070,
+causal architecture catalytic closure lacks. It is an origin of [TERM-070](../terms.d/TERM-070.md),
 organizational closure, and its model is a production cycle of the kind
-CLAIM-516 says persistence needs. In DISTINCTION-tmp0rmwg's terms the
+[CLAIM-516](../claims.d/CLAIM-516.md) says persistence needs. In [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md)'s terms the
 model's membrane and catalyst take part in producing one another, so it
-falls on the closed side. THEORY-666 holds a later account of
+falls on the closed side. [THEORY-666](THEORY-666.md) holds a later account of
 autopoiesis's consequences for purpose; this one is the definition and
 model.
 
@@ -71,5 +71,5 @@ model.
 That the work states it, until the work is read; whatever rests on it is
 as provisional as it is. The model's published behaviour depended on an
 interaction the paper did not report, as McMullin's review
-(THEORY-tmp9ohoq) is expected to show; and whether autopoiesis, defined
+([THEORY-tmp9ohoq](THEORY-tmp9ohoq.md)) is expected to show; and whether autopoiesis, defined
 for the cell, extends to multicellular organisms is contested.

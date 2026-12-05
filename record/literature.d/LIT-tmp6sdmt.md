@@ -37,10 +37,10 @@ summary: >-
   experimental contribution: chemically fueled materials that assemble,
   disassemble, regenerate and sometimes repair themselves only while
   energy is spent, a physical testbed between a flame and a cell;
-  unverified until read. It bears on CLAIM-604 (flux-repaired structures
-  have an ignition point) and CLAIM-952 (repair alone never frees a
+  unverified until read. It bears on [CLAIM-604](../claims.d/CLAIM-604.md) (flux-repaired structures
+  have an ignition point) and [CLAIM-952](../claims.d/CLAIM-952.md) (repair alone never frees a
   nucleus from supply), whose fuel-dependent structures it may realize,
-  and on THEORY-072 (organisms differ from flames by differentiation).
+  and on [THEORY-072](../theory.d/THEORY-072.md) (organisms differ from flames by differentiation).
 ---
 <!-- inactive-ok-file: CLAIM-952 THEORY-072 — Proposed or Unavailable; entries this registration says it bears on -->
 
@@ -58,8 +58,8 @@ Deferred, unread; it grounds nothing. In A7 of the exchange (its section on
 dissipative materials), A calls it a landmark experimental contribution:
 chemically fueled materials that assemble, disassemble, regenerate and
 sometimes repair themselves only while energy is spent, a physical testbed
-between a flame and a cell; unverified until read. It bears on CLAIM-604
-(flux-repaired structures have an ignition point) and CLAIM-952 (repair
+between a flame and a cell; unverified until read. It bears on [CLAIM-604](../claims.d/CLAIM-604.md)
+(flux-repaired structures have an ignition point) and [CLAIM-952](../claims.d/CLAIM-952.md) (repair
 alone never frees a nucleus from supply), whose fuel-dependent structures it
-may realize, and on THEORY-072 (organisms differ from flames by
+may realize, and on [THEORY-072](../theory.d/THEORY-072.md) (organisms differ from flames by
 differentiation).

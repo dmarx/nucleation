@@ -237,9 +237,9 @@ point for two further families. Of artificial life, A6 asks: "does the
 modeled individual produce its own constraints, or does the simulation's
 fixed update rule supply the relevant constraints externally?" This
 claim's notes of 2026-11-19 answer it for neural cellular automata, and
-Beer's gliders (LIT-tmp6z1dr, LIT-tmpjverl, Deferred) are the next cases.
-Of self-stabilizing algorithms (Dijkstra 1974, LIT-tmp5o51e, Deferred) and
-autonomic computing (LIT-2312), A7 says they "can exhibit remarkably
+Beer's gliders ([LIT-tmp6z1dr](../literature.d/LIT-tmp6z1dr.md), [LIT-tmpjverl](../literature.d/LIT-tmpjverl.md), Deferred) are the next cases.
+Of self-stabilizing algorithms (Dijkstra 1974, [LIT-tmp5o51e](../literature.d/LIT-tmp5o51e.md), Deferred) and
+autonomic computing ([LIT-2312](../literature.d/LIT-2312.md)), A7 says they "can exhibit remarkably
 sophisticated self-maintenance while their constitutive rules remain
 externally specified". In this claim's terms, they regenerate without
 closure. Both are analogies, so no relation is written. The note is the

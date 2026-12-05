@@ -40,10 +40,10 @@ summary: >-
   biochemical account of how a cell outlives every one of its material
   components by continuously producing its own machinery, which A calls
   extremely close to the flame-organism problem; unverified until read.
-  It bears on CLAIM-516 (persistent capacities need a production cycle),
-  on TERM-070 (organizational closure) and on QUESTION-tmppb3lo (does
+  It bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle),
+  on [TERM-070](../terms.d/TERM-070.md) (organizational closure) and on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does
   catalytic closure suffice for organizational closure), and is one of
-  the formal closure works LEAD-tmpprt7l would set against the record's
+  the formal closure works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's
   account.
 ---
 # LIT-tmprvb3t: The biochemical factory that autonomously fabricates itself: A systems biological view of the living cell
@@ -60,8 +60,8 @@ Deferred, unread; it grounds nothing. In A7 of the exchange (its section on
 relational biology), A says it gives an explicitly biochemical account of
 how a cell outlives every one of its material components by continuously
 producing its own machinery, which A calls extremely close to the
-flame-organism problem; unverified until read. It bears on CLAIM-516
-(persistent capacities need a production cycle), on TERM-070 (organizational
-closure) and on QUESTION-tmppb3lo (does catalytic closure suffice for
+flame-organism problem; unverified until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md)
+(persistent capacities need a production cycle), on [TERM-070](../terms.d/TERM-070.md) (organizational
+closure) and on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does catalytic closure suffice for
 organizational closure), and is one of the formal closure works
-LEAD-tmpprt7l would set against the record's account.
+[LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's account.

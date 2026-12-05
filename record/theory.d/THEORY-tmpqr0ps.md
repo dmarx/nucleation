@@ -60,12 +60,12 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-tmppb3lo: on this account catalytic closure is not
+It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): on this account catalytic closure is not
 enough, since autonomy also needs the coupling of energetic processes and
 a boundary that regulates exchange, which a collectively autocatalytic set
-fed from outside need not have. It fits CLAIM-474's partial order,
+fed from outside need not have. It fits [CLAIM-474](../claims.d/CLAIM-474.md)'s partial order,
 autonomy being one achievement that does not yield the next (open-ended
-evolution, THEORY-tmpmzjvk), and it refines TERM-070 with thermodynamic
+evolution, [THEORY-tmpmzjvk](THEORY-tmpmzjvk.md)), and it refines [TERM-070](../terms.d/TERM-070.md) with thermodynamic
 conditions.
 
 ## What it does not show
