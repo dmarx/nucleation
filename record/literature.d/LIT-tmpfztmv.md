@@ -39,4 +39,4 @@ Kauffman and Roli (2025), Philosophical Transactions of the Royal Society B 380(
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the survey asks, from it, whether catalytic closure suffices for organizational closure (QUESTION-tmppb3lo).
+Registered Deferred, unread. Here because the survey asks, from it, whether catalytic closure suffices for organizational closure ([QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md)).

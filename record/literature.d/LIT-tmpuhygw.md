@@ -39,4 +39,4 @@ Ding (2026), Acta Biotheoretica 75(1), article 2, doi:10.1007/s10441-026-09550-7
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the survey relates it to the record's work on timescale separation (CLAIM-395) and to Baedke's persisters and overcomers (THEORY-514).
+Registered Deferred, unread. Here because the survey relates it to the record's work on timescale separation ([CLAIM-395](../claims.d/CLAIM-395.md)) and to Baedke's persisters and overcomers ([THEORY-514](../theory.d/THEORY-514.md)).

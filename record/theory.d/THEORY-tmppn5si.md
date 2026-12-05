@@ -58,10 +58,10 @@ work, which is unread.
 ## Bearing on the record
 
 It continues Bich and colleagues' definition of regulation as second-order
-control (THEORY-2221) into an account of teleology. It sits between
+control ([THEORY-2221](THEORY-2221.md)) into an account of teleology. It sits between
 conserving an organization and adaptivity in the record's terms: the
-regulatory capacity it names is what adaptivity (TERM-tmpsds9h) adds to
-autopoiesis (TERM-tmpziy7v), and A sets it beside the record's distinction
+regulatory capacity it names is what adaptivity ([TERM-tmpsds9h](../terms.d/TERM-tmpsds9h.md)) adds to
+autopoiesis ([TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md)), and A sets it beside the record's distinction
 between maintaining an organization and governing the conditions of its
 efficacy.
 
@@ -69,5 +69,5 @@ efficacy.
 
 That the work states it, until the work is read. Whether regulation can be
 told from constitutive feedback in a given organism without already assuming
-the verdict is the account's known difficulty, which THEORY-2221 states in
+the verdict is the account's known difficulty, which [THEORY-2221](THEORY-2221.md) states in
 its own terms.

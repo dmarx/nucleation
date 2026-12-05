@@ -60,9 +60,9 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is an independent account of what THEORY-072 separates organisms from
+It is an independent account of what [THEORY-072](THEORY-072.md) separates organisms from
 flames by: reciprocal production of distinct constraints, here between two
-self-organizing processes. It bears on QUESTION-399, when a productive
+self-organizing processes. It bears on [QUESTION-399](../questions.d/QUESTION-399.md), when a productive
 partial organization becomes a self-maintaining nucleus, since the autogen
 is a minimal answer.
 

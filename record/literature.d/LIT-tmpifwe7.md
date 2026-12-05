@@ -39,4 +39,4 @@ Barandiaran (2025), RIEV, Revista Internacional de los Estudios Vascos 70(2), do
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the survey pairs it with Di Paolo (LIT-1017) on adaptivity.
+Registered Deferred, unread. Here because the survey pairs it with Di Paolo ([LIT-1017](LIT-1017.md)) on adaptivity.

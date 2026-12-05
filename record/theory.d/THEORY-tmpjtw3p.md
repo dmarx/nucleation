@@ -61,8 +61,8 @@ work, which is unread.
 
 ## Bearing on the record
 
-It puts something like adaptivity (TERM-tmpsds9h) before full
-self-production (TERM-tmpziy7v) in time, which matters for QUESTION-399: a
+It puts something like adaptivity ([TERM-tmpsds9h](../terms.d/TERM-tmpsds9h.md)) before full
+self-production ([TERM-tmpziy7v](../terms.d/TERM-tmpziy7v.md)) in time, which matters for [QUESTION-399](../questions.d/QUESTION-399.md): a
 partial organization might become self-maintaining by behaving before it
 produces its own boundary.
 

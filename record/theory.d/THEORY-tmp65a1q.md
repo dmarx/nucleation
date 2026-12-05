@@ -62,11 +62,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It is the account A's question (QUESTION-tmppb3lo) starts from: it holds
-that catalytic closure brings constraint closure with it, which THEORY-221,
+It is the account A's question ([QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md)) starts from: it holds
+that catalytic closure brings constraint closure with it, which [THEORY-221](THEORY-221.md),
 on which catalytic cycles approximate closure without instantiating it,
 denies. The record's own closing-nucleus loop is read both ways, as closure
-(CLAIM-956) and as autocatalysis (CLAIM-958).
+([CLAIM-956](../claims.d/CLAIM-956.md)) and as autocatalysis ([CLAIM-958](../claims.d/CLAIM-958.md)).
 
 ## What it does not show
 

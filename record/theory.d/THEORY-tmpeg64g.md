@@ -61,11 +61,11 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on QUESTION-090, how heterogeneous processes come to a
+It bears on [QUESTION-090](../questions.d/QUESTION-090.md), how heterogeneous processes come to a
 differentiated governance structure that acts coherently without suppressing
 their plurality: on this account, coherence is the organization of many
 controllers, not their subordination to one. It shares its notion of control
-with THEORY-2221.
+with [THEORY-2221](THEORY-2221.md).
 
 ## What it does not show
 

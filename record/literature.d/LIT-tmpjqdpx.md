@@ -39,4 +39,4 @@ Brown and Vittadello (2025), BioSystems 257, article 105567, doi:10.1016/j.biosy
 
 ## Standing in the record
 
-Registered Deferred, unread. Here because the survey names it the natural comparison for CLAIM-516's production-cycle result.
+Registered Deferred, unread. Here because the survey names it the natural comparison for [CLAIM-516](../claims.d/CLAIM-516.md)'s production-cycle result.
