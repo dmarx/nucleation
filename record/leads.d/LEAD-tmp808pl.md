@@ -2,7 +2,7 @@
 status: Open
 title: 'Test whether reasoning models can anticipate the value of an intermediate step across later problems, beyond its value for the problem at hand'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

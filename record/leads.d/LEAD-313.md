@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmptupsj
 title: 'Read the communicative accounts of emotion against the claim reading'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 tags:

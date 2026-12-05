@@ -595,10 +595,11 @@ vocabularies:
       underway:
         label: Underway
         blurb: being done
-  lead-priorities:
-    label: Lead priorities
-    blurb: How much a LEAD would move the record if done, for triage; set by the owner or by an audit and
-      revised freely (the decision revising the LEAD scheme).
+  lead-urgencies:
+    label: Lead urgencies
+    blurb: How much a LEAD would move the record if done, a coarse tier for triage; set by the owner or
+      by an audit and revised freely (the decision revising the LEAD scheme). Called `priority` until
+      ADR-tmpd32ny, which gave that name to the number that orders the backlog.
     alert: Closed.
     terms:
       high:
@@ -2391,8 +2392,8 @@ schemes:
       stage:
         vocabulary: lead-stages
         required: true
-      priority:
-        vocabulary: lead-priorities
+      urgency:
+        vocabulary: lead-urgencies
         required: false
       blocked_on:
         label: Blocked on
@@ -3102,6 +3103,15 @@ views:
   # A page per line: the map of a line (ADR-162), one template rendered
   # once per term of `lines` (`each:`). It replaced
   # scratch/formal/line_view.py, retired on 2026-12-04.
+  # The backlog, one page per term of `lead-methods`: the Open leads of
+  # that kind, most pressing first (ADR-tmpd32ny).
+  backlog:
+    each: lead-methods
+    template: record/views.d/backlog.md.j2
+    output: docs/backlog/{term}.md
+  backlog-index:
+    template: record/views.d/backlog-index.md.j2
+    output: docs/backlog/README.md
   line:
     each: lines
     template: record/views.d/line.md.j2

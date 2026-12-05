@@ -2,7 +2,7 @@
 status: Open
 title: 'Across checkpoints, separate using, constructing, selecting and foreseeing intermediate organization, from direct answers to predictions of later benefit'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

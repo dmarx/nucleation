@@ -1,0 +1,12 @@
+{#- record/views.d/backlog-rows.md.j2: the Open leads of one method, most
+    pressing first (ADR-tmpd32ny). The including template sets `method` and
+    an empty list `rows`, which this fills with [priority, urgency rank,
+    code, doc]; the includer sorts it, since a `set` here stays here. Order: `priority`, lower
+    first, 50 when unset; then `urgency`, high, medium, low, then none; then
+    code. -#}
+{%- set urgencies = ["high", "medium", "low"] -%}
+{%- for d in docs("LEAD", method=method) if d.status == "Open" -%}
+{%- set p = d.priority if d.priority is number else 50 -%}
+{%- set u = urgencies.index(d.urgency) if d.urgency in urgencies else 3 -%}
+{%- set _ = rows.append([p, u, d.code, d]) -%}
+{%- endfor -%}

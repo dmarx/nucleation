@@ -9,7 +9,7 @@ title: 'Tell the structural and the regime-relative answers apart on an industri
   horizon'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 - formal

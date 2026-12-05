@@ -1,0 +1,25 @@
+{#- record/views.d/backlog-index.md.j2: the backlog's front page, the ten
+    most pressing Open leads of each method (ADR-tmpd32ny). -#}
+# Backlog
+
+*The record's Open leads by method, most pressing first: by `priority`, a
+number from 0 to 100, lower first and 50 when unset, then by `urgency`
+(high, medium, low). Each method has a page with all its leads. Generated
+from the leads' frontmatter (ADR-tmpd32ny). Edit the leads, not this page.*
+
+{% for t in vocabulary("lead-methods") %}
+{%- set method = t.value -%}
+{%- set rows = [] -%}
+{%- include "record/views.d/backlog-rows.md.j2" %}
+## [{{ t.label }}]({{ t.value }}.md)
+
+{{ rows | length }} Open leads.{% if rows %} The most pressing:
+
+| priority | urgency | lead |
+|---|---|---|
+{% for p, u, code, d in (rows | sort)[:10] %}
+| {{ p }} | {{ d.urgency or "" }} | {{ code }}: {{ d.title | cell }} |
+{% endfor %}
+{% endif %}
+
+{% endfor %}

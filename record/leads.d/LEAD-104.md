@@ -20,7 +20,7 @@ history:
     and CLAIM-950, stay the owner's; the closing does not decide them.
     The stage is left as it stood.
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 tags:

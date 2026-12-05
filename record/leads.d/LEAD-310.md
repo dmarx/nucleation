@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmprek0f
 title: 'Intervene on the decoded in-context training set to test mesa-optimization'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

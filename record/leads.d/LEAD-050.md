@@ -6,7 +6,7 @@ formerly:
 title: 'Read the works on epistemic governance'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 tags:

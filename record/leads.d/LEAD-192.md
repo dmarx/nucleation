@@ -15,7 +15,7 @@ history:
     Proposed claim, with a numerical check. The lead's status and stage
     are unchanged.
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 - formal

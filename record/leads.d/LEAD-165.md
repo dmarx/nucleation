@@ -6,7 +6,7 @@ formerly:
 title: 'Run the language-model experiments on frame commutation and on in-context learning against test-time training'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

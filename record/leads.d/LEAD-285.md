@@ -6,7 +6,7 @@ formerly:
 title: 'Run separating cases for potential consequentiality: presently equivalent states that diverge after capability building, equally predictive compressions that differ in later learning cost, jointly but not separately consequential capacities, and a recognized distinction that loses efficacy under a change of authority without becoming less legible'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 - formal

@@ -2,7 +2,7 @@
 status: Open
 title: 'Reconstruct benchmark histories, starting with ImageNet and Kaggle, to separate capability development, adaptive depreciation and resolution exhaustion, and test whether exposure predicts depreciation better than age'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 - historical

@@ -11,7 +11,7 @@ history:
   note: >-
     Done on 2026-11-21: both papers read (NOTE-2229, NOTE-2231).
 stage: underway
-priority: medium
+urgency: medium
 method:
 - reading
 - formal

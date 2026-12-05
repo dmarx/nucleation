@@ -2,7 +2,7 @@
 status: Open
 title: 'Measure across Pythia checkpoints when in-context learning, cross-capability developmental transfer, the prediction of that transfer, and its use in choosing formative experiences each emerge'
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

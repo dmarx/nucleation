@@ -2,7 +2,7 @@
 status: Open
 title: 'Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 - empirical

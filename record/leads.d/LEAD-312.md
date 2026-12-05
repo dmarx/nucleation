@@ -6,7 +6,7 @@ formerly:
 title: "Measure the owner's own noticing of misfits over time against the share noticed by procedures"
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - historical
 - empirical

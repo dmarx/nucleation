@@ -6,7 +6,7 @@ formerly:
 title: 'Compare retention policies on a frozen snapshot of the record: complete corpus, standing-filtered retrieval, availability tiers, tiers with condensation and aggressive removal, on tasks drawn from the record''s own work, with a historical replay'
 version: 1
 stage: idea
-priority: high
+urgency: high
 method:
 - empirical
 - historical

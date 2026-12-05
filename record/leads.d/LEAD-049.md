@@ -15,7 +15,7 @@ history:
     (CASE-322). Status and stage are unchanged; marking the lead
     Done is the owner's call.
 stage: idea
-priority: high
+urgency: high
 method:
 - formal
 tags:

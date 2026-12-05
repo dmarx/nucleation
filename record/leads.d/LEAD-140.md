@@ -6,7 +6,7 @@ formerly:
 title: 'Compare an earlier and a later improver of a record-keeping collective from the same fresh state at the same budget, then damage its diagnostic machinery'
 version: 1
 stage: specified
-priority: high
+urgency: high
 method:
 - empirical
 tags:

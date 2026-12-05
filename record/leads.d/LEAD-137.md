@@ -6,7 +6,7 @@ formerly:
 title: 'Check on a non-lattice system of coupled agents whether variables chosen for informativeness across a buffer match the gap-isolated block'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 - empirical

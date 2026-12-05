@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmpyqrq2
 title: 'Construct a case where repairing a recurring obstruction as a class beats repairing each instance'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 tags:

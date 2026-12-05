@@ -12,7 +12,7 @@ history:
     Note of 2026-11-22 added: the build was carried out (CASE-376,
     finding CLAIM-971). The status and stage are left for the owner.
 stage: specified
-priority: medium
+urgency: medium
 method:
 - formal
 tags:

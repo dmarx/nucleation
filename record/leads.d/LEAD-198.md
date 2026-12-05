@@ -6,7 +6,7 @@ formerly:
 title: 'Test whether the joint commitment supplies the motive and the conspicuous split the content of children''s equal division, by crossing commitment with the availability of a salient or known split'
 version: 1
 stage: specified
-priority: medium
+urgency: medium
 method:
 - empirical
 - reading

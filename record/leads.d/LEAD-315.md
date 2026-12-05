@@ -6,7 +6,7 @@ formerly:
 title: 'Build a dry-run retention diagnostic for luria: deterministic worklists from declared roots, reachability, cycles, revision chains, cross-tier dependencies, age and size, with an explanation of why each entry is kept'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - operationalization
 - conceptual

@@ -15,7 +15,7 @@ history:
     printed systems (CASE-359), and why LIT-851 could not be used.
     Status and stage unchanged; marking it done is the owner's.
 stage: idea
-priority: medium
+urgency: medium
 method:
 - formal
 tags:

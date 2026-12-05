@@ -5,7 +5,7 @@ formerly:
 - LEAD-tmpqkdqg
 title: 'Read the psychology of persuasion, and of influence under load'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 tags:

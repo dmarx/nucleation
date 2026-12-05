@@ -6,7 +6,7 @@ formerly:
 title: 'Compare collaborators working across sessions from a shared transcript, shared searchable documents and a governed record, measuring stability, synchronization, belief convergence, retained plurality, governance overhead, experienced flow and corrective capacity separately'
 version: 1
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

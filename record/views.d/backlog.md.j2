@@ -1,0 +1,19 @@
+{#- record/views.d/backlog.md.j2: the backlog of one method, one page per
+    term of `lead-methods` (ADR-tmpd32ny). -#}
+{%- set method = term.value -%}
+{%- set rows = [] -%}
+{%- include "record/views.d/backlog-rows.md.j2" -%}
+# Backlog: {{ term.label }}
+
+*The Open leads whose method is {{ term.label | lower }} ({{ term.blurb }}),
+most pressing first: by `priority`, lower first and 50 when unset, then by
+`urgency`. Generated from the leads' frontmatter (ADR-tmpd32ny). Edit the
+leads, not this page.*
+
+{{ rows | length }} Open leads.
+
+| priority | urgency | stage | lead | advances |
+|---|---|---|---|---|
+{% for p, u, code, d in rows | sort %}
+| {{ p }} | {{ d.urgency or "" }} | {{ d.stage }} | {{ code }}: {{ d.title | cell }} | {{ (d.advances or []) | map(attribute="code") | join(", ") }} |
+{% endfor %}

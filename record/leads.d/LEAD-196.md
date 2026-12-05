@@ -14,7 +14,7 @@ history:
     still Unavailable; Servan and Allesina already held and read. The
     lead's status and stage are unchanged.
 stage: idea
-priority: medium
+urgency: medium
 method:
 - reading
 tags:

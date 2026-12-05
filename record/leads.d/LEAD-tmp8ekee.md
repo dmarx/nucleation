@@ -2,7 +2,7 @@
 status: Open
 title: 'At successive checkpoints, clone the learner across controlled formative experiences and compare acquisition policies by developmental prediction accuracy, acquisition regret and transfer, including learned policies against explicit developmental prediction'
 stage: idea
-priority: medium
+urgency: medium
 method:
 - empirical
 tags:

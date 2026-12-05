@@ -21,7 +21,7 @@ history:
     the black-sheep sections of the line summaries, rechecked and
     checked against ADR-085. No other change.
 stage: specified
-priority: medium
+urgency: medium
 method:
 - operationalization
 - empirical
