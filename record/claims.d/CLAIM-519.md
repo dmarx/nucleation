@@ -74,7 +74,7 @@ summary: >-
   lookup-table argument ([THEORY-092](../theory.d/THEORY-092.md)) applied to agency, so it is
   elementary; the thesis is the reading of it.
 ---
-<!-- inactive-ok-file: CLAIM-tmplaotx THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- inactive-ok-file: CLAIM-1776 THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: CASE-384 CLAIM-990 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-092 — Proposed or Open; Block's argument and the question of endogenous revision, cited as open -->
 
@@ -186,9 +186,9 @@ No status, title or warrant changes.
 
 ## Note of 2026-12-03: Richens and Everitt 2024, read
 
-Its defeated_if is not met by the 2024 paper ([THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)): it makes
+Its defeated_if is not met by the 2024 paper ([THEORY-2469](../theory.d/THEORY-2469.md)): it makes
 no matched-resource comparison and no intervention on internals. A
 synthesis pasted the same day restates this claim's point as the third of
 three targets, "Prediction accuracy implies a particular privately
 cultivated modeling mechanism", and leaves it "Not established"
-([QUESTION-tmpddgdb](../questions.d/QUESTION-tmpddgdb.md), [CLAIM-tmplaotx](CLAIM-tmplaotx.md)). The status is unchanged.
+([QUESTION-575](../questions.d/QUESTION-575.md), [CLAIM-1776](CLAIM-1776.md)). The status is unchanged.

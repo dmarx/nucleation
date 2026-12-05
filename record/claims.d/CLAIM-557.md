@@ -29,7 +29,7 @@ history:
 - version: 3
   date: '2026-12-04'
   note: >-
-    Joins the work theory-of-distinctions (ADR-tmph9027) at its filing,
+    Joins the work theory-of-distinctions (ADR-169) at its filing,
     under ADR-104's rule: the prospectus in ChatGPT's factorization of the
     research program, pasted 2026-12-04, states its proposition (for
     theory-of-distinctions, §3, observing splits and acting merges). No

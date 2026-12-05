@@ -135,7 +135,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
-<!-- inactive-ok-file: ADR-144 ADR-147 ADR-149 CLAIM-1595 CLAIM-1596 CLAIM-1609 CLAIM-1690 CLAIM-1693 CLAIM-1694 CLAIM-tmpb7126 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-144 ADR-147 ADR-149 CLAIM-1595 CLAIM-1596 CLAIM-1609 CLAIM-1690 CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1455 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
@@ -312,6 +312,6 @@ assistant's (Claude, in this session), reporting A's (ChatGPT's) text.
 
 A draws a design principle from this claim. Compile the recurring
 regulatory operation, not the assumption that executing it settles the
-question that motivated it ([CLAIM-tmpb7126](CLAIM-tmpb7126.md)). A then asks when a
+question that motivated it ([CLAIM-1740](CLAIM-1740.md)). A then asks when a
 compiled procedure keeps a product of earlier work while losing the
-intelligence that produced it ([QUESTION-tmp1irgc](../questions.d/QUESTION-tmp1irgc.md)).
+intelligence that produced it ([QUESTION-572](../questions.d/QUESTION-572.md)).

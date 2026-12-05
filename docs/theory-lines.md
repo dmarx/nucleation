@@ -2,7 +2,7 @@
 
 # Lines of explanation
 
-243 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
+244 lines, walked from `extends:` and `corrects:` on THEORY documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `tags`, which every line holds in common — a line about two things is listed under both.
 
@@ -458,6 +458,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-2295](../record/theory.d/THEORY-2295.md) — Ott–Antonsen manifold reduces Kuramoto to ODEs *(Active)*
   - [THEORY-2276](../record/theory.d/THEORY-2276.md) — Ott–Antonsen manifold attracts when Δ > 0 *(Proposed)*
+
+### From Thermodynamic depth rate depends on macrostates
+
+- [THEORY-756](../record/theory.d/THEORY-756.md) — Thermodynamic depth rate depends on macrostates *(Active)*
+  - [THEORY-2433](../record/theory.d/THEORY-2433.md) — The causal states of a channel, grouped by future outputs given every future input, are its minimal unique prescient states *(Proposed)*
 
 ### From Exact dynamical independence is non-generic
 
@@ -1066,6 +1071,11 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 - [THEORY-204](../record/theory.d/THEORY-204.md) — Data-limited loss exponent overlaps γ/(2β) *(Active)*
   - [THEORY-784](../record/theory.d/THEORY-784.md) — Data-limited loss falls as context horizon grows *(Proposed)*
+
+### From Thermodynamic depth rate depends on macrostates
+
+- [THEORY-756](../record/theory.d/THEORY-756.md) — Thermodynamic depth rate depends on macrostates *(Active)*
+  - [THEORY-2433](../record/theory.d/THEORY-2433.md) — The causal states of a channel, grouped by future outputs given every future input, are its minimal unique prescient states *(Proposed)*
 
 ### From Exact dynamical independence is non-generic
 

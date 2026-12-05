@@ -47,7 +47,7 @@ summary: >-
   the claim is about which formulable questions gain the precedence to be
   pursued. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpi6o6x LIT-tmpvtont THEORY-tmp5cl4n — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1761 LIT-3518 THEORY-2426 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1501 CLAIM-1518 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1500: Curation takes part in forming an organization's curiosity
@@ -87,7 +87,7 @@ dialectic regime gives exploration scoped authority, and retrospectives
 study how the record learns. A proposes reconstructing the record's
 curiosity from its history of questions and leads, comparing the reasons
 given for an inquiry with what it later made possible, anticipated against
-discovered value, with knowledge-network methods ([THEORY-tmp5cl4n](../theory.d/THEORY-tmp5cl4n.md),
-[LIT-tmpvtont](../literature.d/LIT-tmpvtont.md)). A warns that the retrospective record has selection
+discovered value, with knowledge-network methods ([THEORY-2426](../theory.d/THEORY-2426.md),
+[LIT-3518](../literature.d/LIT-3518.md)). A warns that the retrospective record has selection
 and documentation biases. That learning shapes curiosity is
-[CLAIM-tmpi6o6x](CLAIM-tmpi6o6x.md).
+[CLAIM-1761](CLAIM-1761.md).

@@ -91,7 +91,7 @@ summary: >-
   limits are kept: persistence is not amortization, and a prior over
   authority must be told from a prior over actions.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-364 CLAIM-tmpk92i9 LIT-1492 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-358 CLAIM-364 CLAIM-1770 LIT-1492 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-924 — new; filed by LEAD-076 on 2026-11-22 and cited in its note of that date -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 
@@ -242,4 +242,4 @@ A16 §7 (ChatGPT) cites this claim's learned prior over governing relations as t
 A reads the learned prior over which processes govern as a higher-order
 inductive bias, a route from reflective endorsement to amortized
 governance, and keeps this claim's qualification that persistence is not
-evidence of amortization ([CLAIM-tmpk92i9](CLAIM-tmpk92i9.md)).
+evidence of amortization ([CLAIM-1770](CLAIM-1770.md)).

@@ -48,7 +48,7 @@ draws_on:
 - THEORY-820
 - THEORY-2205
 ---
-<!-- inactive-ok-file: CLAIM-tmp80rky CLAIM-tmpx0l08 THEORY-tmpazhd8 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- inactive-ok-file: CLAIM-1732 CLAIM-1824 THEORY-2433 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: THEORY-2028 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
@@ -118,13 +118,13 @@ term's relativity stated for thermodynamics. Status unchanged.
 
 ## Note of 2026-12-03: the ε-transducer and predictive state representations, read
 
-Barnett and Crutchfield ([THEORY-tmpazhd8](../theory.d/THEORY-tmpazhd8.md)) give a third instance of the
+Barnett and Crutchfield ([THEORY-2433](../theory.d/THEORY-2433.md)) give a third instance of the
 term beside the ε-machine and the υ-machine: joint input–output pasts,
 grouped by the law of future outputs given every future input, with
 minimality and uniqueness proved. The term fits with "target" read as the
 family of laws indexed by input futures. Littman, Sutton and Singh
-([THEORY-tmpbmzfu](../theory.d/THEORY-tmpbmzfu.md)) give the action-conditional, finite-dimensional
+([THEORY-2435](../theory.d/THEORY-2435.md)) give the action-conditional, finite-dimensional
 counterpart without a minimality result. A synthesis pasted the same day
 rebuilds the construction as a "developmental predictive state"
-([CLAIM-tmp80rky](../claims.d/CLAIM-tmp80rky.md)). It is a state only when its test family is closed under
-continuation ([CLAIM-tmpx0l08](../claims.d/CLAIM-tmpx0l08.md)). The term is unchanged.
+([CLAIM-1732](../claims.d/CLAIM-1732.md)). It is a state only when its test family is closed under
+continuation ([CLAIM-1824](../claims.d/CLAIM-1824.md)). The term is unchanged.

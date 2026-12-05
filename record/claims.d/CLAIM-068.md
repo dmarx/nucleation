@@ -40,7 +40,7 @@ history:
 - version: 5
   date: '2026-12-04'
   note: >-
-    Joins the work memes-that-make-worlds (ADR-tmph9027) at its filing,
+    Joins the work memes-that-make-worlds (ADR-169) at its filing,
     under ADR-104's rule: the prospectus in ChatGPT's factorization of the
     research program, pasted 2026-12-04, states its proposition (for
     memes-that-make-worlds, §2, convergence and drift). No other change.

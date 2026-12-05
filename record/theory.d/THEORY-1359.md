@@ -46,7 +46,7 @@ summary: >-
   failing at the group level. The wording is the reader's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpl4xlj THEORY-tmpd7n35 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1775 THEORY-2439 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # THEORY-1359: Interventions also seek causal overhypotheses
 
@@ -92,9 +92,9 @@ arXiv:2206.09777, [LIT-2014](../literature.d/LIT-2014.md); read in [NOTE-1546](.
   learning a prior over an established class of hypotheses to developing
   "the organization through which hypotheses become formulable". For a
   Bayesian learner the overhypothesis space is part of the fixed hypothesis
-  space, so by [CLAIM-tmpl4xlj](../claims.d/CLAIM-tmpl4xlj.md) its posterior is its whole developmental
+  space, so by [CLAIM-1775](../claims.d/CLAIM-1775.md) its posterior is its whole developmental
   state. The extension needs a learner whose space itself changes.
-- **Bachman et al. ([THEORY-tmpd7n35](THEORY-tmpd7n35.md)).** A contrast: they transfer a learned
+- **Bachman et al. ([THEORY-2439](THEORY-2439.md)).** A contrast: they transfer a learned
   policy with no explicit model of what an acquisition teaches, where Jiang
   and Lucas transfer an explicit overhypothesis and select by information.
 - **The exchange's characterization of the reading is accurate.** "The

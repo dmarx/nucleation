@@ -6,8 +6,8 @@
 
 **Governing possibility** — regulation as the governance of which organizations a system can attain, sustain and revise, not only of conduct within one; readiness under matched present performance, and identity stabilization as filtering indexed to the timescales of demands; atlas scope 14 (ADR-146). The cost structure of what is realizable stays with realizability, slack with readiness.
 
-0 of 15 DISTINCTION documents. Back to the [full index](../README.md).
+1 of 19 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-
+| [DISTINCTION-017](../../../record/distinctions.d/DISTINCTION-017.md) | Changing the mechanisms through which influences transform an organization is distinct from holding authority over who may change them | A's distinction, from §III of the synthesis "The governance of becoming". The criterion and tells_apart wording is the assistant's: A states the two achievements in a table and gives the cases. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

@@ -50,7 +50,7 @@ summary: >-
   and the comparisons it proposed are in the body; colonial theatre in
   Saint-Domingue ([CASE-257](../cases.d/CASE-257.md)) is its case.
 ---
-<!-- inactive-ok-file: CLAIM-1548 CLAIM-tmp6f8mz — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1548 CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: LIT-2686 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CASE-261 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
 <!-- inactive-ok-file: CLAIM-682 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
@@ -285,4 +285,4 @@ constitutive dependence and normative efficacy: an organization can draw on
 its constituents' capacities, transform their conditions, model them
 closely and develop their dependence while keeping their justified claims
 practically ineffective. A cites [CLAIM-1548](../claims.d/CLAIM-1548.md) for the separation and
-[CLAIM-tmp6f8mz](../claims.d/CLAIM-tmp6f8mz.md) for its development over time.
+[CLAIM-1727](../claims.d/CLAIM-1727.md) for its development over time.

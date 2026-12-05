@@ -43,7 +43,7 @@ summary: >-
   on the feedback premise of [QUESTION-494](../questions.d/QUESTION-494.md). Read in its NOTE
   (skimmed).
 ---
-<!-- inactive-ok-file: CLAIM-1368 CLAIM-758 THEORY-tmp7abpp THEORY-tmpbstvu THEORY-tmpd7n35 THEORY-tmpgvloq THEORY-tmprajhg THEORY-tmpyf4tu — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1368 CLAIM-758 THEORY-2428 THEORY-2436 THEORY-2439 THEORY-2444 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: NOTE-2118 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2045: Active learning usually but not reliably helps
@@ -65,14 +65,14 @@ A parallel ([NOTE-2141](../notes.d/NOTE-2141.md)): Howard and Ruder use the same
 
 Six readings bear on this account.
 - **BALD.** It can do worse than random on large uncurated pools
-  ([THEORY-tmpbstvu](THEORY-tmpbstvu.md)). That is a sharp instance of "not reliably".
+  ([THEORY-2436](THEORY-2436.md)). That is a sharp instance of "not reliably".
 - **Learned acquisition rules.** Konyushkova et al. restate the
   uncertainty-sampling failures with evidence of their own
-  ([THEORY-tmp7abpp](THEORY-tmp7abpp.md)). Bachman et al.'s learned policy is matched by a simple
-  heuristic on Omniglot ([THEORY-tmpd7n35](THEORY-tmpd7n35.md)).
+  ([THEORY-2428](THEORY-2428.md)). Bachman et al.'s learned policy is matched by a simple
+  heuristic on Omniglot ([THEORY-2439](THEORY-2439.md)).
 - **Learning-progress teachers.** They are no better than random on easy
-  spaces ([THEORY-tmpgvloq](THEORY-tmpgvloq.md), [THEORY-tmpyf4tu](THEORY-tmpyf4tu.md)).
-- **Golovin and Krause ([THEORY-tmprajhg](THEORY-tmprajhg.md)).** They confirm the greedy clause as
+  spaces ([THEORY-2444](THEORY-2444.md), [THEORY-2468](THEORY-2468.md)).
+- **Golovin and Krause ([THEORY-2455](THEORY-2455.md)).** They confirm the greedy clause as
   sufficient conditions plus hardness. They qualify "generally are not":
   version-space reduction is shown adaptive submodular.
 

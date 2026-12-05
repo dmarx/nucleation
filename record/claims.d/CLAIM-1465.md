@@ -54,7 +54,7 @@ summary: >-
   ([TERM-193](../terms.d/TERM-193.md)). The wording is A's (ChatGPT, in the exchange "Hyper
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpskluj — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1804 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-656 CLAIM-1070 — Proposed; the held entries this claim is set beside -->
 <!-- inactive-ok-file: TERM-193 CASE-433 — filed from the same exchange, Proposed -->
@@ -123,6 +123,6 @@ what such a product does inside the organization that consumes it.
 A builds a taxonomy on this claim: attentional capture, redirection,
 hijacking and the capture of governance, with hijacking set beside
 deception, persuasion and conditioning as a distinct route of influence
-([CLAIM-tmpskluj](CLAIM-tmpskluj.md)). Better information about how a platform influences a
+([CLAIM-1804](CLAIM-1804.md)). Better information about how a platform influences a
 person may not help, since the knowledge can be present without
 authority.

@@ -6,7 +6,7 @@
 
 **Inherited trauma** — whether the effects of trauma reach descendants who did not live through it, and by which route (germline epigenetic marks, the womb, parenting or culture), and what study designs could tell the routes apart in humans (the decision adding this line).
 
-0 of 15 DISTINCTION documents. Back to the [full index](../README.md).
+0 of 19 DISTINCTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

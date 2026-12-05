@@ -6,7 +6,7 @@
 
 **The current account** — the account the record holds and argues in; how it is supported is its warrant, not its status.
 
-8 of 283 ARG documents. Back to the [full index](../README.md).
+8 of 285 ARG documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

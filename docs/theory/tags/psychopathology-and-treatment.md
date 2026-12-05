@@ -6,7 +6,7 @@
 
 **Psychopathology and treatment** — what a mental disorder is and how psychological treatment changes it — medical models of illness (biomedical, biopsychosocial, network), the philosophy of psychiatry, functional and transdiagnostic accounts of psychopathology such as experiential avoidance and psychological flexibility, and psychotherapies and their mechanisms of change (ADR-021).
 
-63 of 2419 THEORY documents. Back to the [full index](../README.md).
+64 of 2470 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -73,3 +73,4 @@
 | [THEORY-2325](../../../record/theory.d/THEORY-2325.md) | Chatbots may fuel delusions through dissonance and opacity | Østergaard (2023), [LIT-3302](../../../record/literature.d/LIT-3302.md), read in [NOTE-2428](../../../record/notes.d/NOTE-2428.md). Proposed: an argument by analogy with no data. On it the chatbot is the object of the delusion, a mechanism [QUESTION-548](../../../record/questions.d/QUESTION-548.md) did not list. | Proposed |
 | [THEORY-2327](../../../record/theory.d/THEORY-2327.md) | Feedback-optimized confirmation may fuel delusions; test it | Christensen (2025), [LIT-3283](../../../record/literature.d/LIT-3283.md), read in [NOTE-2424](../../../record/notes.d/NOTE-2424.md), a stand-in for the unfetched [LIT-3316](../../../record/literature.d/LIT-3316.md). Proposed: the account is reported second-hand, and its promote_when asks for the editorial itself. | Proposed |
 | [THEORY-2330](../../../record/theory.d/THEORY-2330.md) | Delusions are irrational beliefs, in degree not kind | Bortolotti, SEP, rev. 2026, read in [NOTE-2432](../../../record/notes.d/NOTE-2432.md). Proposed: one survey's own position. | Proposed |
+| [THEORY-2457](../../../record/theory.d/THEORY-2457.md) | ADHD is a deficit of behavioural inhibition that impairs the executive functions through which behaviour is organized across time | Barkley, a unifying theory of ADHD (1997). The account the record expects to draw from the work, attributed at the owner's direction of 2026-12-04 ("file anticipated readings from here forward. register the LITs deferred."). It is stated from the assistant's prior knowledge of the work. The work is unread, so the statement is unverified until read, and the record may build on it meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Proposed |

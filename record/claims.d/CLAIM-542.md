@@ -59,7 +59,7 @@ summary: >-
   less decisive against noise. [CLAIM-345](CLAIM-345.md) holds the cost formula and not
   the allocation across channels.
 ---
-<!-- inactive-ok-file: CLAIM-tmp576hi CLAIM-tmpq4vl8 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1722 CLAIM-1791 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: NOTE-1536 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 <!-- inactive-ok-file: LIT-1997 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 
@@ -146,7 +146,7 @@ arrangement, B_s(g) and B_e(g). That separates three things: controlling
 the state; controlling the allocation of influence through g; and
 controlling who may change g, a constitutional question. [CLAIM-354](CLAIM-354.md) already
 considers slow variables that change channel gains. The configuration-as-
-state claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry, and [CLAIM-tmpq4vl8](CLAIM-tmpq4vl8.md) is its
+state claim filed in the pull request filing the synthesis on the governance of becoming is the mapped entry, and [CLAIM-1791](CLAIM-1791.md) is its
 local form. A's illustration, checked by the assistant: with an outside
 channel's gain four times the individual's, the individual needs sixteen
-times the effort for the same unit displacement ([CLAIM-tmp576hi](CLAIM-tmp576hi.md)).
+times the effort for the same unit displacement ([CLAIM-1722](CLAIM-1722.md)).

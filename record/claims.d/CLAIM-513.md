@@ -46,7 +46,7 @@ summary: >-
   calling a world model an explanatory attribution is too weak. The bound
   was re-derived and checked against an adversarial agent.
 ---
-<!-- inactive-ok-file: THEORY-tmpzibgp — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
+<!-- inactive-ok-file: THEORY-2469 — Proposed, Rejected or new; the entries of the filing of 2026-12-03 cited in its dated note -->
 <!-- inactive-ok-file: CASE-384 CLAIM-991 — new or Proposed; the LEAD-160 study and claims cited in the note of 2026-11-22 -->
 
 # CLAIM-513: Competence across goals requires a world model
@@ -114,8 +114,8 @@ No status, title or warrant changes.
 
 ## Note of 2026-12-03: Richens and Everitt 2024, read
 
-The precursor of the theorem this claim reports ([LIT-tmpatr1o](../literature.d/LIT-tmpatr1o.md),
-[THEORY-tmpzibgp](../theory.d/THEORY-tmpzibgp.md)) corroborates its pattern with a different device, an
+The precursor of the theorem this claim reports ([LIT-3467](../literature.d/LIT-3467.md),
+[THEORY-2469](../theory.d/THEORY-2469.md)) corroborates its pattern with a different device, an
 indifference point between mixed interventions. It also qualifies "Anything
 for one fixed objective" under "What it does not say": that paper recovers
 a causal model from a single utility, through shift-conditioned policies

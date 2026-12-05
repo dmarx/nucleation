@@ -19,7 +19,7 @@ summary: >-
   privacy bounds max-information. The holdout clause, and the former
   promote_when's request for the deferred proofs, are held here.
 ---
-<!-- inactive-ok-file: LIT-tmpfo8dg LIT-tmpzcqkg NOTE-848 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: LIT-3479 LIT-3528 NOTE-848 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # QUESTION-196: Does Thresholdout keep every one of m adaptively chosen statistical queries within τ of its true mean, with probability 1 − β, on a holdout whose size grows only logarithmically in m, as Dwork and co-authors' Theorem 11 states?
 
@@ -51,6 +51,6 @@ is not the analysed algorithm.
 ## Note of 2026-12-04: the turns on the factorization, the re-audit, the reusable holdout and benchmarks
 
 The two companion papers that carry the deferred proofs are now
-registered, [LIT-tmpzcqkg](../literature.d/LIT-tmpzcqkg.md) and [LIT-tmpfo8dg](../literature.d/LIT-tmpfo8dg.md), and [LEAD-tmpgxgcj](../leads.d/LEAD-tmpgxgcj.md) is the
+registered, [LIT-3528](../literature.d/LIT-3528.md) and [LIT-3479](../literature.d/LIT-3479.md), and [LEAD-362](../leads.d/LEAD-362.md) is the
 lead to read them and check the bound. The bound A restates matches the
 one [NOTE-848](../notes.d/NOTE-848.md) records.

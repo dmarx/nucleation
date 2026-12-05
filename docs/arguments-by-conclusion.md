@@ -4,7 +4,7 @@
 
 Each claim an argument concludes, its arguments beneath it, and beneath each argument the claims that undercut it. An argument's status is credence in its inference, not in its conclusion ([ADR-059](../record/decisions.d/ADR-059.md)), so a Rejected argument under an Active claim is one route that failed.
 
-**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 303 matches
+**argued_for** · `(c:CLAIM)<-[:concludes]-(g:ARG)` · 305 matches
 
 **argued_for_undercut** · `(c:CLAIM)<-[:concludes]-(g:ARG)<-[:undercuts]-(u:CLAIM)` · 30 matches
 
@@ -188,7 +188,7 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-038](../record/arguments.d/ARG-038.md) — Realization-free invariant → relations, act *(Rejected, analogy)*
     - [CLAIM-150](../record/claims.d/CLAIM-150.md) — Identification underdetermines constitution *(Active, disclaimed)*
 - [CLAIM-1541](../record/claims.d/CLAIM-1541.md) — An absence of demand can be an absence of the capacity to demand *(Proposed, thesis)*
-  - [ARG-274](../record/arguments.d/ARG-274.md) — A3's toy model of production and consumption, by formal application, does not show a consumption-induced capability trap *(Rejected, formal-application)*
+  - [ARG-274](../record/arguments.d/ARG-274.md) — A3's toy model of production and consumption, by formal application, shows a consumption-induced capability trap *(Rejected, formal-application)*
 - [CLAIM-1555](../record/claims.d/CLAIM-1555.md) — Addiction can wear away the alternatives, so that an agent loses them without ceasing to want them *(Proposed, thesis)*
   - [ARG-276](../record/arguments.d/ARG-276.md) — The exchange's regulation model, by formal application, shows an activity producing the demand it relieves *(Rejected, formal-application)*
 - [CLAIM-1559](../record/claims.d/CLAIM-1559.md) — Affective consequences of speaking can change what a whole knows with no member changing a belief *(Proposed, thesis)*
@@ -210,6 +210,10 @@ Each claim an argument concludes, its arguments beneath it, and beneath each arg
   - [ARG-282](../record/arguments.d/ARG-282.md) — Grudin's capture disparity, by analogy, shows the fairness of justificatory debt is two-sided *(Proposed, analogy)*
 - [CLAIM-1695](../record/claims.d/CLAIM-1695.md) — Conscientious externalization of a capability can undermine the one who makes it *(Proposed, thesis)*
   - [ARG-283](../record/arguments.d/ARG-283.md) — Control of terms, not supply's erosion of capacity, carries the engineer's loss of bargaining power *(Proposed, cause-to-effect)*
+- [CLAIM-1755](../record/claims.d/CLAIM-1755.md) — Predicting how an inquiry moves under an acquisition is predicting the effect of an intervention *(Proposed, thesis)*
+  - [ARG-285](../record/arguments.d/ARG-285.md) — Shmueli's bias–variance argument, as evidence, shows that predicting under an acquisition needs more than observed trajectories *(Rejected, evidence)*
+- [CLAIM-1776](../record/claims.d/CLAIM-1776.md) — Relative to a stably separating family of formative interventions, developmental prediction error bounds the error of the causal model recoverable from the predictions *(Proposed, thesis)*
+  - [ARG-284](../record/arguments.d/ARG-284.md) — Richens and Everitt's theorem, by analogy, shows that predicting formative interventions requires a causal model of development *(Rejected, analogy)*
 - [CLAIM-185](../record/claims.d/CLAIM-185.md) — Nucleation threshold is persistence *(Proposed, thesis)*
   - [ARG-028](../record/arguments.d/ARG-028.md) — Anchoring measures → persistence and drift *(Proposed, evidence)*
   - [ARG-045](../record/arguments.d/ARG-045.md) — Simondon → nucleation threshold is persistence *(Rejected, analogy)*

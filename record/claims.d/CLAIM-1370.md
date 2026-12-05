@@ -43,7 +43,7 @@ summary: >-
   organizational capacities sufficient to make a distinction
   consequential". The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpkaexo TERM-tmpoqhbf THEORY-tmprajhg — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1771 TERM-236 THEORY-2455 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-237 — Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # CLAIM-1370: Consequentiality can need jointly acquired capacities
@@ -85,10 +85,10 @@ minimal sufficient sets.
 
 ## Note of 2026-12-04: readings from the exchange on developmental active learning
 
-Golovin and Krause ([THEORY-tmprajhg](../theory.d/THEORY-tmprajhg.md)) give the formal case. Where the
+Golovin and Krause ([THEORY-2455](../theory.d/THEORY-2455.md)) give the formal case. Where the
 expected marginal benefit of an item can rise with what is already held or
 observed, greedy loses its guarantee. In the worst case no efficient policy
 approximates the optimum, even for linear objectives with informational
-synergies. The exchange builds on this claim ([CLAIM-tmpkaexo](CLAIM-tmpkaexo.md)). Its
-interaction matrix ([TERM-tmpoqhbf](../terms.d/TERM-tmpoqhbf.md)) shows such joint enabling only through
+synergies. The exchange builds on this claim ([CLAIM-1771](CLAIM-1771.md)). Its
+interaction matrix ([TERM-236](../terms.d/TERM-236.md)) shows such joint enabling only through
 its state dependence.

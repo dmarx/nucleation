@@ -24,7 +24,7 @@ summary: >-
   differing only in which consumers read it. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-tmpnd4u4 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1787 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-1418 — new; the claim this lead would test -->
 
 # LEAD-290: Compare the information in J-space and J-orthogonal components against which consumers follow a swap
@@ -60,5 +60,5 @@ reproduction of the Jacobian lens on an open model. Neither is in hand.
 ## Note of 2026-12-04: the turns on susceptibility, in-context learning and thinking tokens
 
 A proposes that thinking tokens can carry an achievement from a
-specialized consumer to others by verbalizing it ([CLAIM-tmpnd4u4](../claims.d/CLAIM-tmpnd4u4.md)). This
+specialized consumer to others by verbalizing it ([CLAIM-1787](../claims.d/CLAIM-1787.md)). This
 lead's swaps are the method for testing it.

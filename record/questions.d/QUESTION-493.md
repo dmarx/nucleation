@@ -25,7 +25,7 @@ summary: >-
   what it can deploy ([CLAIM-296](../claims.d/CLAIM-296.md)), grounding as a relation ([CLAIM-413](../claims.d/CLAIM-413.md)) and
   coverage against delivered success ([CLAIM-697](../claims.d/CLAIM-697.md)).
 ---
-<!-- inactive-ok-file: CLAIM-1372 CLAIM-1406 CLAIM-tmpps429 TERM-tmp7f2fy THEORY-279 THEORY-759 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1372 CLAIM-1406 CLAIM-1790 TERM-225 THEORY-279 THEORY-759 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-519 CLAIM-697 CLAIM-754 TERM-079 TERM-131 THEORY-1737 THEORY-438 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CASE-408 CASE-416 CASE-399 CASE-413 CASE-414 CASE-403 CLAIM-1142 CLAIM-1086 CLAIM-1028 CLAIM-1100 CLAIM-1092 CLAIM-1059 CLAIM-1109 — Proposed; filed by the lead run of 2026-11-23 -->
 
@@ -129,7 +129,7 @@ The owner asked for the record's account of shortcut learning, noting that the r
 ## Note of 2026-12-04: the synthesis on the governance of becoming, and its two turns on configuration and inductive priors
 
 A separates the computational, epistemic, developmental, volitional,
-constitutional and normative loci of learning ([CLAIM-tmpps429](../claims.d/CLAIM-tmpps429.md),
-[TERM-tmp7f2fy](../terms.d/TERM-tmp7f2fy.md)). This question's knowing sits at the epistemic locus,
+constitutional and normative loci of learning ([CLAIM-1790](../claims.d/CLAIM-1790.md),
+[TERM-225](../terms.d/TERM-225.md)). This question's knowing sits at the epistemic locus,
 which need not be where the computation is performed or where the
 learning is governed.

@@ -59,7 +59,7 @@ summary: >-
   how often the grammar grew; this measures who changed it, how, and what
   the changes did.
 ---
-<!-- inactive-ok-file: ADR-115 ADR-116 CLAIM-791 CLAIM-tmpay0vk — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-115 ADR-116 CLAIM-791 CLAIM-1738 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: ADR-124 — Proposed or Open; filed on 2026-11-21 and cited in the refresh of this pull request -->
 
 <!-- inactive-ok-file: ADR-047 ADR-076 ADR-077 ADR-080 — Superseded; cited as decisions the census coded -->
@@ -216,6 +216,6 @@ The owner, on pull request 582: "the flag didn't change meaning, visiting these 
 
 A proposes following each grammar change forward, measuring what it made
 consequential, amortized, enabled and cost, and whether it stayed
-revisable ([LEAD-tmp74s2o](../leads.d/LEAD-tmp74s2o.md)). This case asks who changed the grammar and
+revisable ([LEAD-353](../leads.d/LEAD-353.md)). This case asks who changed the grammar and
 why. A's examples are [ADR-043](../decisions.d/ADR-043.md), [ADR-109](../decisions.d/ADR-109.md), [ADR-084](../decisions.d/ADR-084.md) and [ADR-162](../decisions.d/ADR-162.md)
-([CLAIM-tmpay0vk](../claims.d/CLAIM-tmpay0vk.md)).
+([CLAIM-1738](../claims.d/CLAIM-1738.md)).
