@@ -1,0 +1,50 @@
+---
+# Don't copy this file by hand — run `luria new term`. A TERM characterizes
+# one concept the argument is stated in. It has no credence; it has a
+# definition, and when the definition changes, a new TERM supersedes the old
+# one so the claims stated in it can be found (ADR-032). What holds it apart
+# from a neighbouring term is a DISTINCTION binding the two, not prose on
+# either (the decision adding the DISTINCTION scheme).
+
+# The standing of the DEFINITION, not a credence (ADR-046):
+#   Proposed   a candidate, recorded and not adopted; the body says what it
+#              would replace or add, and what would settle it
+#   Active     adopted: the argument may be stated in it
+#   Deferred   a candidate whose adoption is put off
+#   Superseded adopted, then replaced; its `superseded_by` names the successor
+#   Rejected   a candidate declined, or retired with nothing in its place
+status: Active
+
+# Relations to other terms, each optional (ADR-046). `rivals` and
+# `complements` are symmetric: `luria link --fix` writes the other side.
+# rivals:       # cannot both be adopted for one use; neither has won yet.
+# - TERM-tmpn6vim    # A Proposed candidate rivals the Active term it would replace.
+# complements:  # in force side by side, for a different sense or dimension
+# - TERM-tmpn6vim
+# refines:      # a special case of this broader term; both stay in force
+# - TERM-tmpn6vim
+# superseded_by: # the term adopted in place of this one, which goes Superseded;
+# - TERM-tmpn6vim     # the successor's `supersedes` is derived from it, never written
+
+# The term itself.
+title: 'Dark curation'
+
+version: 1
+tags:
+- agency
+date: '2026-12-06'
+# line: will-organization
+
+---
+
+# TERM-tmpn6vim: Dark curation
+
+## Definition
+
+The definition: what the concept is and what job it does.
+
+## Distinctions
+
+The neighbouring terms it must not be confused with, each by the
+DISTINCTION that binds the two. File the distinction with `luria new
+distinction`; this term's `distinguished_by` is derived from it.
