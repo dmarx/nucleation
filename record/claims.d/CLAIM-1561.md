@@ -41,6 +41,9 @@ line:
 - readiness
 - distributed-agency
 - will-organization
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1559
 complements:

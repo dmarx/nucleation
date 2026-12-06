@@ -39,6 +39,9 @@ line:
 - governing-possibility
 - organizational-normativity
 - record-as-apparatus
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-545
 rests_on:

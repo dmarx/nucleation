@@ -30,6 +30,9 @@ date: '2026-11-28'
 line:
 - dependence-and-domination
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1398
 - CLAIM-1518

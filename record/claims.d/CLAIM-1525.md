@@ -21,6 +21,9 @@ date: '2026-11-28'
 line:
 - organizational-normativity
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-656
 - CLAIM-1458

@@ -29,6 +29,9 @@ date: '2026-11-28'
 line:
 - distributed-agency
 - organization-of-perspective
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1165
 complements:

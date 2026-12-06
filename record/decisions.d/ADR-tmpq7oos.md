@@ -1,7 +1,7 @@
 ---
 status: Proposed
 title: 'A focused work, The Political Economy of Alignment, is added under organizational-origins-of-misalignment, and a work declared part of another passes its members up'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-06'
@@ -13,6 +13,14 @@ history:
     this manuscript, offers its four-way distinction for it, and ADR-104
     counts a passage A offers for the manuscript. The first pass read only
     the three drafts.
+- version: 3
+  date: '2026-12-06'
+  note: >-
+    The twenty-seven entries left out below as cited only in anchor lists are
+    members under ADR-tmpwc5v5, which supersedes ADR-104 and counts a
+    citation unless reading shows it mispaired. Each was read against its
+    section; none is. The work has 93 members. The text below records the
+    first pass and is otherwise unchanged.
 tags:
 - record
 date: '2026-12-06'

@@ -41,6 +41,7 @@ line:
 works:
 - governance-of-becoming
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 uses:
 - TERM-064
 - TERM-108

@@ -34,6 +34,7 @@ line:
 - record-as-apparatus
 works:
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 rests_on:
 - CLAIM-1597
 - CLAIM-1654

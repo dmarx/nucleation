@@ -38,6 +38,7 @@ line:
 - learning-and-inquiry
 works:
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 rests_on:
 - CLAIM-470
 - CLAIM-1115

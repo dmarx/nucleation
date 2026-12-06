@@ -27,6 +27,9 @@ line:
 - dependence-and-domination
 - organizational-normativity
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 uses:
 - TERM-181
 complements:
