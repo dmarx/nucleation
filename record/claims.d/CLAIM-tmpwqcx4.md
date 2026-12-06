@@ -89,6 +89,22 @@ a "hub of hubs" with governance centrality but not evaluative centrality
 widespread dissatisfaction need not produce a viable competitor", which is
 CLAIM-1378 (a collective can want a transition and lack readiness for it).
 
+## Later in the exchange (A45, A46)
+
+A46 §8, in A's manuscript sketch, adds a fourth object to A41's three:
+"Community formation | Control over the conditions through which
+collective agency develops", and restates the thesis: "A platform need not
+acquire ownership of a creator's content to acquire considerable authority
+over the community formed through it. Nor does acknowledging and
+compensating a creator necessarily resolve questions about the governance
+of the resulting relationships" (the second sentence is CLAIM-tmpvp6di).
+A45 §16 sets "Appropriative individuation" ("Infrastructure captures the
+governing significance of their relationships"; "The intermediary becomes
+indispensable to community continuity") against "Reciprocal
+individuation" ("Communities retain viable possibilities for
+succession"): "Both can generate successful organizations. Only the second
+is organized around the reproduction of constituent autonomy."
+
 ## Open term
 
 "Disproportionate" carries the definition and is not defined. A41 itself:

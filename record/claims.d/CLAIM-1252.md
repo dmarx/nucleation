@@ -206,3 +206,12 @@ recognized instrumentally without their standing being recognized." A7 §7
 tied it to "The distinction between a threshold and a compensable cost",
 filed as CLAIM-tmp2xzxw. The owner's U3 (CLAIM-tmprihet) is the observation
 these turns develop.
+
+Later in the same exchange, A43 §6 ("Separating authorization from the
+auction") extends the constrained auction to viewers, A_{c,v} = P ∩ C_c ∩
+V_v: "The important difference is that willingness to pay cannot override
+an applicable authorization constraint" (the construction is
+CASE-tmpyx1pv). A45 §9 cites this claim correctly: "some justified claims
+concern what another agent is entitled to do, rather than how desirable its
+doing so would be. ... In alignment terms, a right is not necessarily a
+sufficiently large reward penalty."
