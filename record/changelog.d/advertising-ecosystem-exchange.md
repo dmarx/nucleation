@@ -21,7 +21,14 @@
     interest);
   - two arguments, one of them Rejected ([ARG-tmp991ot](record/arguments.d/ARG-tmp991ot.md));
   - 29 leads, among them reading the liquid-democracy literature
-    ([LEAD-tmp783zj](record/leads.d/LEAD-tmp783zj.md)), which the record does not yet hold.
+    ([LEAD-tmp783zj](record/leads.d/LEAD-tmp783zj.md)), which the record did not hold.
+- **Seventy-three works the exchange names, registered Deferred.** They
+  include the record's first works on liquid democracy (fourteen, among
+  them Blum and Zuber, LIT-tmpqjnrf, and Kahng, Mackenzie and Procaccia,
+  LIT-tmpfe704). The rest are on online community governance and
+  migration, two-sided markets, private regulation, representation,
+  research funding, political-ad delivery, advertising in AI products
+  and campaign finance. The curation entry lists them.
 
 ### Changed
 
