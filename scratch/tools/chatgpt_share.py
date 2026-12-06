@@ -40,6 +40,15 @@ back to. That fallback drops the text of inline links, leaving a gap, so
 the decoder lists each turn's links, text and address, in the order they
 occur, at the end of the turn. It does not guess where each gap was.
 
+When the page itself will not load (since December 2026 cloud sessions
+get an HTTP 503 page whose `__WEB_MOBILE_DATA__` reads `kind: not_found`,
+`failedEntity: {kind: conversation, status: 503}`), the share API serves
+the same conversation as plain JSON, and the decoder takes that file too:
+
+    curl -sS -o share.json -H "User-Agent: ..." -H "Accept: application/json" \\
+      https://chatgpt.com/backend-api/share/<id>
+    python3 -I scratch/tools/chatgpt_share.py share.json > exchange.txt
+
 The format is not a published interface. When the page changes shape the
 decoder raises ShareFormatError rather than writing a partial transcript;
 it never guesses.
@@ -234,12 +243,34 @@ def _extra(m: dict, role: str, text: str, seen: set[str]) -> tuple[str, str] | s
 
 
 def decode(html: str, visible_only: bool = False) -> Exchange:
-    """Decode a share page's HTML into the shared branch's numbered turns,
+    """Decode a share page's HTML, or the share API's JSON, into the shared branch's numbered turns,
     with everything else the assistant produced attached as extras."""
+    api = _share_json(html)
+    if api is not None:
+        return decode_conversation(api, visible_only)
     octane = OCTANE.search(html)
     if octane:
         return _decode_octane(html, octane.group(1))
-    conv = _conversation(_table(html))
+    return decode_conversation(_conversation(_table(html)), visible_only)
+
+
+def _share_json(text: str) -> dict | None:
+    """The conversation, when `text` is the share API's JSON rather than a
+    page; None when it is not JSON at all."""
+    if not text.lstrip().startswith("{"):
+        return None
+    try:
+        conv = json.loads(text)
+    except json.JSONDecodeError as e:
+        raise ShareFormatError(f"the share JSON does not parse: {e}") from e
+    if not isinstance(conv, dict) or not isinstance(conv.get("mapping"), dict):
+        raise ShareFormatError("the share JSON has no conversation `mapping`")
+    return conv
+
+
+def decode_conversation(conv: dict, visible_only: bool = False) -> Exchange:
+    """Walk a conversation object (`mapping`, `current_node`, `title`) into
+    the shared branch's numbered turns."""
     mapping, cur = conv["mapping"], conv.get("current_node")
     if cur not in mapping:
         raise ShareFormatError("the conversation's `current_node` is missing from its mapping")
@@ -307,7 +338,7 @@ def render(exchange: Exchange) -> str:
 
 
 def main(page: str, visible_only: bool = False) -> None:
-    """Print the decoded exchange from a saved share page; --visible_only
+    """Print the decoded exchange from a saved share page or share-API JSON; --visible_only
     leaves out everything the share page does not show."""
     print(render(decode(Path(page).read_text(encoding="utf-8"), visible_only=visible_only)), end="")
 
