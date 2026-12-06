@@ -34,6 +34,8 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1821 — Proposed; the regulatory-burden claim A21 §5 sets beside this one -->
 <!-- inactive-ok-file: CLAIM-1625 CLAIM-1703 CLAIM-1821 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1747: An assistant that makes inquiry cheap removes a natural limit on exploration, so successful assistance can create a new problem of governing inquiry
@@ -59,3 +61,23 @@ investigative and other demands.
 service.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §5 and A23 §IV
+
+A23 §IV adds advertising to this claim's setting: "Even separately
+displayed advertising can create this conflict without influencing the
+answer itself. The advertisement does not need to persuade the user to
+abandon their pursuit. It need only offer a sufficiently attractive
+alternative to the activity they were about to perform." "The advertiser
+receives the benefit of recruiting attention. The user bears the cost of
+reorganizing it." A21 §5 takes the claim, with CLAIM-1821, to the
+collective scale of an open-source project: "The community's exploratory
+capacity expands, but so does the work required to evaluate, prioritize
+and integrate those possibilities."
+
+Bearing: where this claim has assistance remove a natural limit on
+exploration, A23 adds a party that profits from introducing competing
+activities at chosen moments. The cost of interruption is the subject of
+CLAIM-tmpe1f8v, filed from the same exchange (an interruption's
+resumption cost is an externality the interrupter does not bear). No
+change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

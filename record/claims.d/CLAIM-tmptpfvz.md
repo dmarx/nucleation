@@ -1,81 +1,94 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Disclosure is adequate only on the timescale of the decision it is meant to govern'
-
+statement: >-
+  Disclosure serves its corrective function only if what it makes legible
+  becomes legible before the decision it is meant to inform has been taken,
+  so an arrangement can meet a formal disclosure requirement and still
+  fail that function when the information arrives after the opportunity
+  for consequential action has passed
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that information disclosed after a decision restores the
+  affected parties' capacity to correct that decision as fully as timely
+  disclosure would have (for instance, that remedies available after an
+  election reverse the effect of undisclosed funding as reliably as
+  voters informed beforehand could have); or an argument that disclosure's
+  function is not corrective but only historical, so timing does not bear
+  on its adequacy.
 tags:
-- agency
-
+- society-and-governance
+- law
+- epistemology
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
+- rightful-power
 - will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+rests_on:
+- CLAIM-523
+uses:
+- TERM-tmppks73
+summary: >-
+  A25 §4, "Legibility has a deadline", and the candidate proposition
+  "Temporal adequacy of disclosure" of A25 §14, in the exchange
+  "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06). It applies
+  CLAIM-523's separation of legibility from correctability, whose
+  correctability already includes acting "within deadline and resources",
+  to disclosure: legibility that comes after the deadline does not give
+  correctability. A's instance is pop-up super PACs that report donors
+  only after voting. The wording is A's (ChatGPT, at A25 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1308 — Proposed; the counterweight A25 §12 cites -->
 
 # CLAIM-tmptpfvz: Disclosure is adequate only on the timescale of the decision it is meant to govern
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A25 §4: "Disclosure that occurs after voting may improve historical
+knowledge without preserving the electorate's capability to act on that
+knowledge at the relevant moment." "Information can become legible after
+the opportunity for correction has passed." "This suggests a broader
+principle: **Transparency must be evaluated relative to the timescale of
+the decision it is supposed to govern.** An arrangement can satisfy a
+formal disclosure requirement while failing to realize the democratic
+function for which disclosure is necessary."
+
+A25 §14: "Disclosure can satisfy formal requirements while failing its
+corrective function when information becomes legible only after the
+relevant opportunity for consequential action has passed."
+
+## What it rests on
+
+CLAIM-523 (Active): a discrepancy makes a difference only through
+legibility, volitional efficacy and correctability, the last including
+that a revision can be carried out "within deadline and resources". This
+claim is that schema with the deadline set by the decision the disclosure
+serves. What it adds is that legibility and correctability come apart in
+time as well as in kind.
+
+## The case A gives
+
+A25 §1 and §4 cite the Campaign Legal Center's report of 2 December 2026,
+which A says identified 65 pop-up super PACs spending about $80 million.
+These groups "Can exploit reporting timelines so that funding sources
+become known only after voting". The figures are A's report and the
+record has not checked them. A filed CASE would ground this claim. None is
+filed here; a registrar should first register the report.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+- Not that all disclosure must come before every decision. Disclosure
+  that informs later decisions (the next election, an enforcement action)
+  serves those, and the claim judges it against their deadlines.
+- Not that more disclosure is always better. A25 §12 (CLAIM-1308) keeps
+  the case for protected opacity, and dark conferral (TERM-tmppks73) marks
+  only illegibility to parties with standing.
+
+## Restated in A33 §12.2
+
+The manuscript outline of A33 (exchange l.10618-10628) keeps it as a
+section: "Information disclosed after a consequential decision may satisfy formal requirements without realizing its corrective function."

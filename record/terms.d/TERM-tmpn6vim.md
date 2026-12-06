@@ -1,50 +1,89 @@
 ---
-# Don't copy this file by hand — run `luria new term`. A TERM characterizes
-# one concept the argument is stated in. It has no credence; it has a
-# definition, and when the definition changes, a new TERM supersedes the old
-# one so the claims stated in it can be found (ADR-032). What holds it apart
-# from a neighbouring term is a DISTINCTION binding the two, not prose on
-# either (the decision adding the DISTINCTION scheme).
-
-# The standing of the DEFINITION, not a credence (ADR-046):
-#   Proposed   a candidate, recorded and not adopted; the body says what it
-#              would replace or add, and what would settle it
-#   Active     adopted: the argument may be stated in it
-#   Deferred   a candidate whose adoption is put off
-#   Superseded adopted, then replaced; its `superseded_by` names the successor
-#   Rejected   a candidate declined, or retired with nothing in its place
-status: Active
-
-# Relations to other terms, each optional (ADR-046). `rivals` and
-# `complements` are symmetric: `luria link --fix` writes the other side.
-# rivals:       # cannot both be adopted for one use; neither has won yet.
-# - TERM-tmpn6vim    # A Proposed candidate rivals the Active term it would replace.
-# complements:  # in force side by side, for a different sense or dimension
-# - TERM-tmpn6vim
-# refines:      # a special case of this broader term; both stay in force
-# - TERM-tmpn6vim
-# superseded_by: # the term adopted in place of this one, which goes Superseded;
-# - TERM-tmpn6vim     # the successor's `supersedes` is derived from it, never written
-
-# The term itself.
+status: Proposed
 title: 'Dark curation'
-
 version: 1
 tags:
-- agency
+- persuasion-and-influence
+- epistemology
+- search-and-ranking
 date: '2026-12-06'
-# line: will-organization
-
+line:
+- distributed-agency
+- organization-of-perspective
+summary: >-
+  A25 §8 and §14 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06): an intermediary organizes another agent's
+  informational environment or inquiry by evaluative or allocation
+  criteria whose provenance and governing authority that agent cannot
+  read. The influence needs no identifiable advertisement and no false
+  statement, so fact-checking does not find it (CLAIM-1536). A gives it as
+  the epistemic counterpart of dark money and calls it "a candidate
+  concept, not an established term in Nucleation". The wording is A's
+  (ChatGPT, at A25 of the exchange "Contemporary Advertising Ecosystem");
+  adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1536 CLAIM-1286 TERM-066 TERM-181 — Proposed; the claims and terms it is stated against -->
 
 # TERM-tmpn6vim: Dark curation
 
-## Definition
+## Definition (A25 §8)
 
-The definition: what the concept is and what job it does.
+"I would call the latter *dark curation*: the organization of another
+agent's informational environment through evaluative or allocation
+criteria whose governing provenance is insufficiently legible to that
+agent." "This is a candidate concept, not an established term in
+Nucleation."
+
+A25 §14's candidate proposition: "An intermediary can organize another
+agent's inquiry through evaluative criteria whose provenance and governing
+authority remain inaccessible to that agent, producing systematic effects
+independently of factual falsehood."
+
+A25 §8 contrasts it with dark money question by question: "Who financed
+this message?" against "Whose criteria governed this answer?"; "What
+other messages were distributed?" against "What alternatives were
+omitted?"; "Was the message adequately disclosed?" against "Was the
+influence over the epistemic process disclosed?"
+
+## What job it does
+
+"Its significance is that the influence need not take the form of an
+identifiable advertisement. It could operate through the selection of
+evidence, prioritization of interpretations, generation of alternatives
+or organization of inquiry." Since, by CLAIM-1536, every statement can be
+correct while the collection is inadequate, "Dark curation would
+therefore be more difficult to identify through conventional
+fact-checking than a false political advertisement." A23 §III had made
+the same point for commercial influence on answers: "A fact-checker could
+verify every sentence in the answer while failing to establish whether
+the inquiry was adequately organized."
 
 ## Distinctions
 
-The neighbouring terms it must not be confused with, each by the
-DISTINCTION that binds the two. File the distinction with `luria new
-distinction`; this term's `distinguished_by` is derived from it.
+- **Dark conferral** (TERM-tmppks73): hides who stands behind an
+  influence. Dark curation hides the criteria that organized an inquiry.
+  They can occur apart: a disclosed sponsor can still curate by undisclosed
+  criteria.
+- **Interpretive capture** (TERM-066): the party evaluated controls how
+  evidence about it is read. Dark curation needs no evaluator of the
+  curator; it acts on the curated agent's environment.
+- **Optimization jurisdiction** (TERM-181): dark curation is a criterion
+  acting beyond the jurisdiction its subject granted, without the subject
+  being able to see it.
+- CLAIM-1286 (perspectives transmit ignorance without falsehood) is the
+  general mechanism; dark curation is the case where the perspective's
+  provenance is hidden.
+
+## Standing and boundary
+
+A says the case is prospective: OpenAI's advertising policy of
+20 November 2026, as A reports it, "prohibits political advertising", and
+"There is no evidence in the sources reviewed that political donors are
+purchasing influence over ChatGPT's answers." The term names a
+possibility to watch for, not an observed practice.
+
+## Restated in A33 §12.3
+
+The manuscript outline of A33 (exchange l.10618-10628) keeps it as a
+section: "Introduce the hypothetical epistemic analogue of dark money: influence over inquiry whose governing criteria and provenance remain insufficiently legible."

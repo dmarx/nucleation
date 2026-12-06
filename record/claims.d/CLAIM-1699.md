@@ -57,6 +57,8 @@ summary: >-
   adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-1670 — Proposed; the claim whose mechanism A attributed to this one -->
+
 # CLAIM-1699: Lost grounds let a constraint be wrongly dropped or wrongly kept
 
 ## The claim
@@ -111,3 +113,18 @@ question about defaults and about which constraints hide their need;
 It does not say keeping grounds is always worth its cost. That comparison
 is [CLAIM-1689](CLAIM-1689.md)'s, and it complements this claim: this claim says
 what the debt costs, and that one asks who bears it.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §3
+
+A21 §3 cites this claim for maintenance's invisibility: it "anticipates
+the difficulty of evaluating constraints whose successful operation has
+concealed the evidence of their necessity". That gloss is CLAIM-1670's
+mechanism ("A successful intervention can conceal the evidence of its own
+necessity"), which this claim cites for its "wrongly dropped" arm. This
+claim's own point, that lost grounds let a constraint be wrongly dropped
+or kept, is not what A uses.
+
+Bearing: a miscitation in A's voice. The filing of the same exchange
+(CLAIM-tmpb3a9g) rests on CLAIM-1670 instead. A partial reading is
+possible: maintenance whose grounds are lost could be wrongly cut, the
+first arm. A does not make that argument. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

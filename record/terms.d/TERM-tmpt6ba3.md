@@ -1,50 +1,91 @@
 ---
-# Don't copy this file by hand — run `luria new term`. A TERM characterizes
-# one concept the argument is stated in. It has no credence; it has a
-# definition, and when the definition changes, a new TERM supersedes the old
-# one so the claims stated in it can be found (ADR-032). What holds it apart
-# from a neighbouring term is a DISTINCTION binding the two, not prose on
-# either (the decision adding the DISTINCTION scheme).
-
-# The standing of the DEFINITION, not a credence (ADR-046):
-#   Proposed   a candidate, recorded and not adopted; the body says what it
-#              would replace or add, and what would settle it
-#   Active     adopted: the argument may be stated in it
-#   Deferred   a candidate whose adoption is put off
-#   Superseded adopted, then replaced; its `superseded_by` names the successor
-#   Rejected   a candidate declined, or retired with nothing in its place
-status: Active
-
-# Relations to other terms, each optional (ADR-046). `rivals` and
-# `complements` are symmetric: `luria link --fix` writes the other side.
-# rivals:       # cannot both be adopted for one use; neither has won yet.
-# - TERM-tmpt6ba3    # A Proposed candidate rivals the Active term it would replace.
-# complements:  # in force side by side, for a different sense or dimension
-# - TERM-tmpt6ba3
-# refines:      # a special case of this broader term; both stay in force
-# - TERM-tmpt6ba3
-# superseded_by: # the term adopted in place of this one, which goes Superseded;
-# - TERM-tmpt6ba3     # the successor's `supersedes` is derived from it, never written
-
-# The term itself.
+status: Proposed
 title: 'Effective forkability'
-
 version: 1
 tags:
-- agency
+- software-engineering
+- society-and-governance
+- individuation
 date: '2026-12-06'
-# line: will-organization
-
+line:
+- dependence-and-domination
+- rightful-power
+complements:
+- TERM-215
+summary: >-
+  A21 §9, §13 and §16 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), on the owner's U17. The capability of a project's
+  participants to reproduce a viable organization outside its existing
+  governance, as distinct from the legal permission to copy its code: "The
+  right to fork is not identical to the capability to sustain a fork." A
+  names six conditions (legal permission, technical competence, community
+  migration, financial resources, independent infrastructure and
+  institutional memory) and draws it explicitly on TERM-215's model:
+  forkability becomes a property of an ecosystem, not of a licence. The
+  six conditions are listed, not derived; the gap is stated in the body.
+  The wording is A's (ChatGPT, at A21 of the exchange "Contemporary
+  Advertising Ecosystem"); adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: TERM-215 TERM-129 CLAIM-613 CLAIM-617 CASE-411 CLAIM-690 — Proposed; the model term, the capability term, and the record's fork claims and study -->
 
 # TERM-tmpt6ba3: Effective forkability
 
-## Definition
+## Definition (A21 §9, §13, §16)
 
-The definition: what the concept is and what job it does.
+A21 §9: "The important distinction is between openness of the underlying
+artifact and governability of the arrangement through which its
+capabilities are realized. Source code can remain available while the
+knowledge, personnel, infrastructure and resources necessary to operate it
+independently become scarce." "Open-source licensing can preserve legal
+permissions while failing to ensure the effective capability to exercise
+them. The right to fork is not identical to the capability to sustain a
+fork."
+
+A21 §13 names the conditions in a figure around "Viable alternative":
+legal permission, technical competence, community migration, financial
+resources, independent infrastructure, institutional memory. "These
+conditions make forkability a property of an ecosystem, not merely of a
+software license." "A project may legally be forkable while being
+practically impossible for its community to reproduce."
+
+A21 §16: "The formal permission to reproduce an artifact constitutes
+effective constitutional capability only insofar as the relevant
+participants can reproduce a viable organization through which alternative
+developmental commitments acquire efficacy."
+
+## What job it does
+
+It separates two things the word "fork" runs together: copying the code,
+which a licence permits, and continuing the project, which is what
+CLAIM-613 (a fork can empower a suppressed disposition) and CLAIM-617
+(judging succession helps make succession) are about. In TERM-129's
+dimensions, a licence settles authority over copying and leaves competence
+and exercise open. A21 §13 also gives the term a political use: "The
+existence of a credible fork can constrain governing authorities even
+when nobody exercises it." Like any exit option in CLAIM-690's account,
+then, effective forkability changes the terms of a dependence before it
+is used. A's ground for that is "the distinction between domination and
+actual interference", which A cites without a source.
 
 ## Distinctions
 
-The neighbouring terms it must not be confused with, each by the
-DISTINCTION that binds the two. File the distinction with `luria new
-distinction`; this term's `distinguished_by` is derived from it.
+- **Effective repair capability** (TERM-215): the model. Repair is
+  realized only when material and epistemic access, competence,
+  authorization, infrastructure and affordability coincide. Effective
+  forkability is the same construction applied to reproducing an
+  organization rather than restoring an artifact. A DISTINCTION binding
+  the two would need an observation on which one holds and the other does
+  not. None is filed here.
+- **Legal forkability** has no TERM; the body above is where the two are
+  set apart.
+
+## The gap
+
+The six conditions are listed, not derived, and none is shown to be
+necessary. CASE-411's eleven successions could test them: whether the
+successions that recognition followed are those in which the movers held
+the six, and whether any succession failed with legal permission intact.
+CASE-411 records "partial" moves where recognition split. Coding those
+cases for the six conditions is the test. This paragraph is the
+assistant's (Claude, in this session).

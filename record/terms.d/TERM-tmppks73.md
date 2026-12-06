@@ -1,50 +1,101 @@
 ---
-# Don't copy this file by hand — run `luria new term`. A TERM characterizes
-# one concept the argument is stated in. It has no credence; it has a
-# definition, and when the definition changes, a new TERM supersedes the old
-# one so the claims stated in it can be found (ADR-032). What holds it apart
-# from a neighbouring term is a DISTINCTION binding the two, not prose on
-# either (the decision adding the DISTINCTION scheme).
-
-# The standing of the DEFINITION, not a credence (ADR-046):
-#   Proposed   a candidate, recorded and not adopted; the body says what it
-#              would replace or add, and what would settle it
-#   Active     adopted: the argument may be stated in it
-#   Deferred   a candidate whose adoption is put off
-#   Superseded adopted, then replaced; its `superseded_by` names the successor
-#   Rejected   a candidate declined, or retired with nothing in its place
-status: Active
-
-# Relations to other terms, each optional (ADR-046). `rivals` and
-# `complements` are symmetric: `luria link --fix` writes the other side.
-# rivals:       # cannot both be adopted for one use; neither has won yet.
-# - TERM-tmppks73    # A Proposed candidate rivals the Active term it would replace.
-# complements:  # in force side by side, for a different sense or dimension
-# - TERM-tmppks73
-# refines:      # a special case of this broader term; both stay in force
-# - TERM-tmppks73
-# superseded_by: # the term adopted in place of this one, which goes Superseded;
-# - TERM-tmppks73     # the successor's `supersedes` is derived from it, never written
-
-# The term itself.
+status: Proposed
 title: 'Dark conferral'
-
 version: 1
 tags:
-- agency
+- persuasion-and-influence
+- society-and-governance
+- law
 date: '2026-12-06'
-# line: will-organization
-
+line:
+- distributed-agency
+- rightful-power
+refines:
+- TERM-103
+summary: >-
+  A25 §2, §4 and §14 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), on the owner's U19 ("relate to the current state
+  of political campaign financing and dark money"). Conferral (TERM-103)
+  whose organizing relationship, meaning who confers, through whom and in
+  whose pursuit, is not legible to the parties it affects, so that they
+  cannot evaluate or contest it, while the conferral loses none of its
+  efficacy. Dark money is A's instance. The asymmetric legibility of A25
+  §4 (the population legible to the sponsor, the sponsor not legible to
+  the population) and A25 §5's point that observed salience is not the
+  distribution of collective volition are folded in here. The wording is
+  A's (ChatGPT, at A25 of the exchange "Contemporary Advertising
+  Ecosystem"); adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: TERM-066 CLAIM-1251 DISTINCTION-007 CLAIM-1308 — Proposed; the neighbouring term and claims, cited with their standing -->
 
 # TERM-tmppks73: Dark conferral
 
-## Definition
+## Definition (A25 §14)
 
-The definition: what the concept is and what job it does.
+"**Dark conferral** Influence can be allocated through organizational
+relationships whose provenance remains insufficiently legible to affected
+parties, impairing their capacity to evaluate and contest those
+relationships without necessarily reducing the efficacy of the
+influence."
+
+A25 §2 introduces it on dark money: "Dark money presents a case in which
+conferral can be highly effective while the organization of the conferral
+relationship remains partially illegible to the parties affected by it."
+The record's framework, A says, "separates **the exercise of influence
+from the authority, provenance and normative warrant of that
+influence**."
+
+## What it adds to conferral
+
+TERM-103 measures conferral as the change in another's influence that an
+intervention makes. That measure is the same whether or not the affected
+parties can see who intervened. Dark conferral marks the case where they
+cannot. What it removes is their ability to evaluate and contest the
+relationship, not the influence.
+
+A25 §4 adds the asymmetry: "The population is made legible to the
+political advertiser, while the political advertiser's relationship to
+the population remains comparatively illegible." "A citizen might know
+what they are being told but not whose sustained pursuit the
+communication serves."
+
+A25 §5 draws the consequence for reading a public: "What looks like
+widespread independently organized concern may sometimes reflect
+concentrated funding. Conversely, a genuinely widespread concern may lack
+comparable financial support. The observed distribution of political
+salience cannot be straightforwardly interpreted as the distribution of
+collective volition."
 
 ## Distinctions
 
-The neighbouring terms it must not be confused with, each by the
-DISTINCTION that binds the two. File the distinction with `luria new
-distinction`; this term's `distinguished_by` is derived from it.
+- **Dark curation** (TERM-tmpn6vim): dark conferral hides who is behind
+  an influence, and dark curation hides the criteria by which an inquiry
+  was organized. A message can be darkly conferred and fully accurate;
+  dark curation acts through selection, not through a message.
+- **Interpretive capture** (TERM-066): there, the party under evaluation
+  decides how evidence about it is read. Dark conferral needs no capture
+  of an evaluator, only that the relationship cannot be reconstructed by
+  those it affects.
+- **Legitimate opacity** (CLAIM-1308): A25 §12 itself warns that
+  anonymity can protect vulnerable association. Whether a given opacity is
+  dark conferral or protected privacy "depends on standing, purpose,
+  jurisdiction and the distribution of vulnerability". The term marks
+  illegibility to parties with standing to evaluate the relationship, not
+  every undisclosed source.
+- Neighbours: DISTINCTION-007 (a feed manages availability, a record keeps
+  provenance), which A cites for a message "immediately available without
+  its provenance being reconstructible"; CLAIM-1251 (observability as a
+  surface for domination), the converse face of the asymmetry; CLAIM-404
+  (governing an organization through its evidence).
+
+## Standing
+
+A candidate. A's evidence is the Brennan Center's estimate of at least
+$1.9 billion in dark money in 2024 federal elections and the 2026 cycle
+figures it reports. The record has not checked them.
+
+## Restated in A33 §12.1
+
+The manuscript outline of A33 (exchange l.10618-10628) keeps it as a
+section: "Analyze influence whose financial provenance remains insufficiently legible to affected parties."

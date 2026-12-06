@@ -206,3 +206,33 @@ conduct.
 <!-- inactive-ok-file: THEORY-1957 NOTE-2077 — new readings and theory of 2026-11-18, Proposed or Skimmed -->
 
 Schlager & Ostrom 1992, read ([NOTE-2062](../notes.d/NOTE-2062.md), [THEORY-1957](../theory.d/THEORY-1957.md)): corroboration of the claim's structural premise, which the THEORY carries. Authority over one level does not carry authority over the next: "The five property rights are independent of one another" (p. 252); "It is possible ... to have management rights without exclusion rights" (p. 252); and holding collective-choice rights is "the difference between exercising a right and participating in the definition of future rights to be exercised" (p. 251), with a constitutional level above that, at which "Constitutional-choice actions entail devising collective-choice rules" (n. 2). What the paper does not address is challenge: its upper levels devise operational rules; they are not the cost, timing, forum or remedy of contesting a decision. It adds an observation the claim may use: "Since authorized users do not design the rules they are expected to follow, they are less likely to agree to the necessity and legitimacy of the rules" (p. 257). Locke's Second Treatise, skimmed ([NOTE-2077](../notes.d/NOTE-2077.md)), gives a classical form of the claim's refusal of self-certification: to "who shall be judge whether his trustee or deputy acts well", "The people shall be judge" (§240), not the trustee. No status changes.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §12 and A23 §X
+
+A21 §12 applies this claim to open-source governance: "A project can be
+extremely open to contributions while being highly centralized in its
+governance. Participants can have extensive freedom to propose, discuss
+and implement changes without possessing meaningful authority over the
+conditions under which those contributions are accepted. That is agency
+without corresponding autonomy." "A project may accept thousands of
+contributions while reserving constitutional authority over licensing,
+ownership and succession to a narrow set of actors. Openness at the
+operational level is not necessarily openness at the constitutional
+level." A23 §X cites this claim for an assistant that both selects a
+dependency and evaluates the selection: "the arrangement could become
+self-certifying".
+
+Bearing: faithful applications. A21 §12 adds a distinction of levels
+(operational against constitutional openness) that this claim implies
+but does not name. A23 §X is held more closely by CLAIM-1658 (a service
+that supplies the means of its own evaluation), noted the same day.
+
+Earlier in the exchange, A17 §10 (exchange l.5313-5321) gives this claim a
+political role: "Independent journalism is valuable partly because it
+helps keep those two authorities separate. When institutions lose
+independent investigative capabilities, those exercising power can become
+increasingly capable of governing the evidence, resources and forums
+through which their own exercise of power is evaluated. That is a failure
+of answerability, not merely a failure of information provision." That
+names an institution that keeps the two authorities apart, which this
+claim does not. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

@@ -119,3 +119,39 @@ checking it, and the recursion stops. This sentence is the assistant's
   mechanisms by the service is needed, only that it is the consumer's
   source of the capacities, and [CLAIM-1241](CLAIM-1241.md)'s common-mode failure is a
   different route to the same lack of independence.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §X and §XVIII
+
+A23 §X states this claim's recursion for software, without citing it. A
+developer delegates implementation, then review, then the evaluation of
+the review: "Eventually, the infrastructure being evaluated and the
+infrastructure performing the evaluation may depend on the same
+underlying provider, models or information sources." "If a commercially
+influenced assistant were responsible both for selecting a dependency and
+evaluating whether that selection was justified, the arrangement could
+become self-certifying. The existence of multiple generated reviews would
+not necessarily resolve that problem. The relevant independence concerns
+governance, not merely the number of review processes." A23 §XVIII's
+candidate proposition, "Substitution–evaluation circularity": "Assistance
+that substitutes for productive competence can increase dependence on
+assistance for evaluating its own products, weakening the independence
+of the mechanisms through which its performance and authority are
+judged."
+
+Bearing: held. A's candidate is this claim, so no new entry is filed. A
+adds two things. First, a chain of stages (generation, verification,
+interpretation, revision), each delegated, so the recursion grows by
+steps rather than being given. Second, the point that more reviews do not
+make for independence when they share governance, which joins this claim
+to CLAIM-1241's common-mode route. The commercial incentive is the
+setting, not part of the mechanism. No change proposed.
+
+A45 §6 (exchange l.14805 on) states a neighbour at the scale of a
+community, under CLAIM-1608 (specification capture): a platform's
+communities' "conception of what they need from a platform may reflect
+the particular organization of their dependence upon it". That is filed
+as CLAIM-tmpzjekz (a service relationship can come to shape the criteria
+by which alternatives to it are judged). It is close to this claim, but
+the service shapes the criteria of judgment rather than supplying the
+capacity to judge. A relation between the two would be the owner's
+call. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

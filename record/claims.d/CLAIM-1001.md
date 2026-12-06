@@ -56,6 +56,8 @@ summary: >-
   biologist's sense. The wording is A's (ChatGPT, in the exchange of
   2026-11-22); adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1720 — Proposed; the record-as-apparatus claim this note sets beside -->
 <!-- inactive-ok-file: TERM-119 CLAIM-181 THEORY-446 THEORY-612 TERM-162 — Proposed; the shared epistemic state this is stated in, the grammar claim it complements, the readings on niche construction, and the term filed with it on 2026-11-22 -->
 
 # CLAIM-1001: A governed record can build epistemic niches
@@ -91,3 +93,27 @@ The biological sense of niche construction is in the record's readings
 ([THEORY-446](../theory.d/THEORY-446.md), [THEORY-612](../theory.d/THEORY-612.md)); [CLAIM-181](CLAIM-181.md) holds the grammar failure; ADRs
 adding words to the closed topic vocabulary by decision are the record's
 own route for revising its structure.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §XV
+
+A23 §XV reads the record as a contrast to assistant-centred inquiry:
+"Nucleation is itself an attempt to organize LLM-mediated inquiry. Its use
+of durable claims, questions, leads, evidence, objections, status
+distinctions, provenance and explicit governance procedures can be
+interpreted as an attempt to avoid making the assistant the exclusive
+locus of epistemic organization." Its table sets "Context remains in
+conversation" against "Context becomes portable", "Assistant determines
+what to revisit" against "Review procedures preserve user governance",
+and "Changing providers risks discontinuity" against "Alternative
+assistants can work from the record". "The research program becomes more
+effectively forkable when its epistemic organization can be maintained
+independently of a particular model provider." "It is the **transmissible
+organization of capability**."
+
+Bearing: A's self-description of the record. It agrees with this claim
+(a governed record builds the niches its collaborators' dispositions
+need) and with CLAIM-1720. It adds that the record makes the research
+program forkable across providers, in the sense of effective forkability
+(TERM-tmpt6ba3), filed from the same exchange. That is untested. A test
+would run the same lead with a different model provider working from the
+record and compare. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.
