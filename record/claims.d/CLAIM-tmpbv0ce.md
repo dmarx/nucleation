@@ -82,7 +82,12 @@ refiled.
 Further restatements, also not refiled: A16 §7; A18 §VIII, "an asymmetry
 in the **capacity to organize agency across time and scale**"; and A19 §9,
 "an asymmetry in **the capacity to maintain governing significance across
-time**".
+time**"; and A46 §5.2, "Asymmetric resolve": "Concentrated interests can
+finance organizations dedicated to maintaining particular pursuits across
+years. Dispersed populations depend upon institutional infrastructure to
+maintain comparable continuity. The deterioration of that infrastructure
+can produce an asymmetry of resolve without changing the underlying
+distribution of political commitments."
 
 ## Gaps
 

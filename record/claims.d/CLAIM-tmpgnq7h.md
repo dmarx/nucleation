@@ -91,6 +91,13 @@ identify conditions under which delay becomes more dangerous than intervention โ
 conclusion is that **incrementalism is itself an institutional capability that must be
 reproduced**."
 
+A43 ยง10 applies it to a five-stage roadmap for independent advertising curation on YouTube
+(CASE-tmpyx1pv), from an "Independent advertiser assessment commons" to "Interoperable
+constitutional infrastructure": "The sequence illustrates our earlier notion of
+capability-preserving incrementalism. Each stage should develop capabilities that remain useful
+even if subsequent stages are delayed." That last sentence is a usable test for a stage of
+capability-preserving reform.
+
 ## What it rests on
 
 - CLAIM-1246 (Active, demonstrated): waiting has option value, and the ranking reverses when

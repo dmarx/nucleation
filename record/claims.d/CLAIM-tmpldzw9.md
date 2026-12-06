@@ -102,6 +102,16 @@ from "Defunding investigation | Production of knowledge" to "Constitutional capt
 revise the governing arrangement", ending: "**Knowledge without governing efficacy is compatible
 with substantial domination.**"
 
+A45 §12, later in the exchange, widens the set: "Independent journalism, scientific research,
+education and open-source maintenance are not merely domains in which alignment problems occur.
+They are constituent processes of society's alignment mechanisms." Its table gives eight
+institutions, among them "Investigative journalism | Detect discrepancies between institutional
+conduct and public commitments", "Representative institutions | Organize heterogeneous concerns
+into consequential activity" and "Independent courts and oversight | Adjudicate and enforce
+justified constraints", which are this claim's three achievements again, with science,
+education, public statistics, archives and open source added on the side of legibility and its
+reproduction.
+
 ## Where the record stands
 
 - CLAIM-523 (Active) is the triad. CLAIM-673 (Active) is the self-eroding pattern of the last

@@ -58,3 +58,5 @@ TERM-167 (Proposed) is the formal shape of that.
 - CLAIM-tmpkr5za and CLAIM-tmphwy4d (A's) bear on it: a reachability criterion for reforms,
   and complementarity.
 - LEAD-tmpo8hds would find the indicators that decide it in a given domain.
+- CASE-tmpyx1pv bears on it: A43 §10's staged roadmap for delegated advertising judgment on
+  YouTube, which A calls an instance of capability-preserving incrementalism.
