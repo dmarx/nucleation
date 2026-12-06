@@ -1,7 +1,7 @@
 ### Added
 
 - **A third reading of the owner's U11 on wanting and liking**
-  (CLAIM-tmp6axvs). An endorsed pursuit and what one is predisposed to
+  ([CLAIM-tmp6axvs](record/claims.d/CLAIM-tmp6axvs.md)). An endorsed pursuit and what one is predisposed to
   consume differ in the authority the will-organization grants them. They
   do not differ in the kind of salience. Model-based against cached
   control is a second axis that crosses this one. A workbench entry of
@@ -9,6 +9,6 @@
 
 ### Changed
 
-- **The U11 choice is reopened.** DISTINCTION-tmp4ara4 and the note on
-  CLAIM-437 are marked open again. The distinction gains a note: its two
+- **The U11 choice is reopened.** [DISTINCTION-tmp4ara4](record/distinctions.d/DISTINCTION-tmp4ara4.md) and the note on
+  [CLAIM-437](record/claims.d/CLAIM-437.md) are marked open again. The distinction gains a note: its two
   sides differ on two axes at once, and its test reads only one of them.

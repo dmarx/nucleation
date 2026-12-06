@@ -56,7 +56,7 @@ summary: >-
 # DISTINCTION-tmp4ara4: Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first
 
 **Alternative (a), reopened.** Filed beside alternative (b), the note of
-2026-12-06 on CLAIM-437. The owner's go-ahead of 2026-12-06 had adopted
+2026-12-06 on [CLAIM-437](../claims.d/CLAIM-437.md). The owner's go-ahead of 2026-12-06 had adopted
 (a), the lead's lean. The owner then reopened the choice the same day,
 asking whether the reorganization (b) would force might be productive.
 The note below gives what that showed.
@@ -104,16 +104,16 @@ distinction's sides differ on two axes at once.
 
 - **Model-based against cached control.** The `tells_apart` (outcome
   devaluation) tests this axis. On it, cue-triggered 'wanting' is not
-  uniformly on the cached side: Dayan and Berridge's salt result (LIT-584,
-  as THEORY-062 reports it) shows a cue's 'wanting' revalued from a model
+  uniformly on the cached side: Dayan and Berridge's salt result ([LIT-584](../literature.d/LIT-584.md),
+  as [THEORY-062](../theory.d/THEORY-062.md) reports it) shows a cue's 'wanting' revalued from a model
   before the new outcome was tasted.
 - **Endorsed against unendorsed.** U11 means this axis. The record holds
   it in the will-organization line as granted against claimed precedence
-  (CLAIM-283, CLAIM-442). An endorsed commitment can also run cached
-  (CLAIM-1797).
+  ([CLAIM-283](../claims.d/CLAIM-283.md), [CLAIM-442](../claims.d/CLAIM-442.md)). An endorsed commitment can also run cached
+  ([CLAIM-1797](../claims.d/CLAIM-1797.md)).
 
 The two cross, so "endorsed, model-based" against "cue-triggered" is not
-one criterion. CLAIM-tmp6axvs states the consequence. This distinction
+one criterion. [CLAIM-tmp6axvs](../claims.d/CLAIM-tmp6axvs.md) states the consequence. This distinction
 would be revised either into two distinctions or into one on granted
 against claimed precedence, with a `tells_apart` that tests the grant.
 Nothing is revised here. The wording of the note is the assistant's
