@@ -284,3 +284,17 @@ A's; the note is the assistant's (Claude, in this session).
 ## Note of 2026-12-05: Krier (2026), read
 
 An analogy, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), treats governance as design of the arrangement around capabilities, "Policy and governance act as a version of 'scaffold engineering' for human societies" (p.24), and holds that "centralized command should be an exception argued for at a specific layer of the stack, not the default attractor state" (p.24), with Figure 1 nesting the model inside layers of institutional control (p.5). That is near this claim's refusal of a single objective or infallible authority. It does not derive requirements of a platform, and it says nothing of constituents' power to govern the conditions of development, which is the claim's aim.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A43 §7 and A45 §15
+
+A45 §15 (A's voice, on the owner's U31) calls the liquid-democratic
+advertising design "a domain-specific implementation of that more general
+architecture", and its table names what the domain adds, e.g. "How is
+authority legitimately granted? | Domain-specific liquid delegation" and "How
+are alignment capabilities financed? | Independent assurance funding from
+economic activity". A43 §7 is a mechanism for this claim's "fund inquiry
+outside the criteria it questions": not paying curators in proportion to the
+revenue of what they approve (CLAIM-tmp2bumj). A45 adds a sentence the claim
+does not hold: "It could help constitute agents capable of participating in
+their own alignment." A cites the claim correctly, including "no aggregate
+alignment score". No change proposed.
