@@ -128,3 +128,24 @@ amid abundant scientific information. The explanation is untested.
 This is the claim's last clause, with CLAIM-1643's competence and
 jurisdiction extending separately. It is not refiled; the claim is
 unchanged.
+
+A41 §4, later in the same exchange, makes the platform "a hub of hubs":
+"The platform need not independently reproduce the expertise, trust or
+cultural significance of every creator. It can acquire practical
+authority over the aggregate organization through which those
+achievements are expressed." It cites this claim, listing four of its
+five centralities ("exposure, evaluative, developmental and governance
+centrality") and omitting affective centrality. It concludes: "The
+platform can acquire governance centrality without possessing the
+situated evaluative competence of the communities it integrates." That
+bears on CLAIM-tmpwqcx4, community appropriation, which is the owner's
+U29 and another segment's entry. The claim is unchanged.
+
+A43 §11 turns the claim into a remedy: "A creator might have enormous
+exposure centrality but little medical competence. A small scientific
+organization might have little exposure centrality but substantial
+evaluative competence. Liquid delegation could allow the latter to
+acquire governing significance through the informed grants of others,
+rather than requiring it to become a successful attention-economy
+participant." That bears on CLAIM-tmpww0q3, another segment's entry. The
+claim is unchanged.

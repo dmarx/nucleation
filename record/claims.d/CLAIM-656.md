@@ -348,6 +348,8 @@ with reduced newsroom staffing and political reporting, which is not
 registered; it would bear on the subsidy branch. In A's voice where
 quoted; the claim is unchanged.
 
+<!-- inactive-ok-file: CLAIM-1525 — Proposed; named in the paragraph on A18 §IV of 2026-12-06 -->
+
 A18 §IV, later in the same exchange, says of subsidy and objective
 displacement: "Nucleation already anticipates both through CLAIM-656 and
 CLAIM-1525." That overstates the record. Its notes treat subsidy collapse
