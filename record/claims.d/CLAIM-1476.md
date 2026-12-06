@@ -53,6 +53,7 @@ summary: >-
   model". The wording is A's (ChatGPT, in the exchange "Explain Questions
   Answer Game"); adopting it is the owner's call.
 ---
+
 <!-- inactive-ok-file: CLAIM-1657 CLAIM-1647 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1479 TERM-195 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
@@ -119,3 +120,30 @@ which A12 §18's "Luria as an alternative to assistant-centered
 dependence" restates. A relation from this claim to those is not proposed
 here; it would be the owner's call. The note is the assistant's (Claude,
 in this session), reporting A's (ChatGPT's) text.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §IX and A32 §5
+
+A23 §IX restates the 2026-12-02 extension to AI assistance (its table:
+"Develops understanding" against "Supplies answers", "Preserves portable
+knowledge" against "Retains context within the service"). It adds an
+incentive the claim does not state: "An assistant that successfully
+develops users' capabilities may reduce their need to consult it. An
+assistant that repeatedly supplies capabilities without developing them
+may retain more opportunities for commercial interaction." A bounds it:
+"OpenAI explicitly states that it does not optimize ChatGPT for time
+spent. The structural conflict identified here is therefore a risk to be
+examined". A23 §XVII states this claim's own test for assistance:
+"Compare what users can independently understand, maintain and verify
+after different forms of assistance are withdrawn."
+
+A cites [CLAIM-605](CLAIM-605.md) with [CLAIM-673](CLAIM-673.md) for why "long-term capability
+development must become an explicit object of evaluation". [CLAIM-605](CLAIM-605.md) is a
+model of the withdrawal deadline for substitutive support. It bears on
+the risk, since substitution past the deadline traps capacity, but it
+says nothing about evaluation. The citation carries less than A gives it.
+
+A32 §5 (exchange l.9903-9922) applies the claim to education,
+"Substitutive provision" against "Developmental education", and draws a
+political consequence: "Weakening educational capabilities can therefore
+impair the practical efficacy of political standing without changing
+formal political rights." No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

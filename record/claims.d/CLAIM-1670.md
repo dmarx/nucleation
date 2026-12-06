@@ -52,6 +52,8 @@ summary: >-
   of the exchange "Philosophical Discourse on Care Transfer"); adopting it
   is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1699 — Proposed; the entry A cited for this claim's mechanism -->
 <!-- inactive-ok-file: CLAIM-702 CLAIM-1266 — Proposed; cited as neighbours and as the converse, not as settled -->
 
 # CLAIM-1670: A successful intervention can conceal the evidence of its own necessity
@@ -107,3 +109,21 @@ becomes necessary."
 Not every intervention conceals its warrant; one whose evidence persists
 or is cheap to regather does not. It does not say the concealment is a
 wrong; the duty it grounds is [CLAIM-1672](CLAIM-1672.md)'s.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §3
+
+A21 §3 applies this claim's mechanism to maintenance, without citing it:
+"A successful security intervention may prevent an incident that never
+becomes observable. A successful maintenance effort may make a release
+completely uneventful. Good documentation may prevent thousands of
+questions from ever being asked. The better these activities function,
+the less visible some of their benefits become." A cites [CLAIM-1699](CLAIM-1699.md),
+which cites this claim, for "the difficulty of evaluating constraints
+whose successful operation has concealed the evidence of their
+necessity".
+
+Bearing: [CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md), filed from the same exchange (maintenance is
+illegible to allocation that tracks the consumption of its outputs),
+rests on this claim. It adds a consequence for allocation, which this
+claim, about what successors can know, does not state. No change
+proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

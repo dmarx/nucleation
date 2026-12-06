@@ -29,6 +29,7 @@ summary: >-
   is not this concept. The wording is the filing's; adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1532 — Proposed; cited in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: TERM-202 DISTINCTION-009 — filed from the same exchange, Proposed, Open or Deferred -->
 
@@ -72,3 +73,21 @@ acquire. Either clause 3 is widened to take in changes to the conditions of
 later consumption, which goes past the owner's U5 ("drives additional
 consumption"), or [TERM-201](TERM-201.md)'s refines edge is moved; until one is
 ruled, the definition is not settled.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §7 and A8 §2
+
+A5 §7 (ChatGPT) reports the note of 2026-11-29 accurately: the definition
+"struggles to accommodate activities that improve what consumption
+accomplishes rather than merely redistributing consumption".
+
+A8 §2, on the owner's U7, extends the curatorial function to purchasing,
+sponsorship, advertising selection, citation, recommendation and
+institutional affiliation: "Not every purchase, sponsorship or affiliation
+necessarily constitutes curation under the record's strict definition.
+But each can acquire a curatorial function when it expresses an
+evaluation that shapes subsequent consumption by others." That is a second
+pressure on clause 3, from the other side: activities whose consumption
+of the outputs is thin (a purchase, an affiliation) but which redistribute
+later consumption. A8 §4 holds the line for bid auctions, which examine
+nothing (see the note of 2026-12-06 on [CLAIM-1532](../claims.d/CLAIM-1532.md)). No change is proposed
+here; the 2026-11-29 ruling, waiting on the owner, should weigh both.

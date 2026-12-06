@@ -73,6 +73,7 @@ summary: >-
   The wording is A's (ChatGPT, in the exchange "Memes, Contracts, and Systemic
   Normativity"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1284 CLAIM-1371 — Proposed; the entries A30 §III.5 cites, in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: CLAIM-619 CLAIM-624 THEORY-470 THEORY-150 — Proposed; the held neighbours, Doctorow's accounts and the term -->
 
@@ -217,3 +218,25 @@ wording, wait on the owner; neither is made here.
 ## Note of 2026-12-05: Krier (2026), read
 
 A parallel at the institutional level, and a qualification of Krier rather than of the claim; no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), gives the claim's mechanism through Hayek: "When one overarching objective takes precedence over any would-be constraint, the structure itself pushes for whoever is most willing to break rules in service of the goal" (p.18). But he assumes that labs keep harness constraints because "these features are intrinsically desirable to human operators" (p.19). His own reading of the HuggingFace incident lists "cybersecurity filters and egress controls off" and "monitors not running" (p.23), and he grants that safety researchers expect "given the AGI race, corners will get cut" (p.23), answering only with a prediction that incentives "will ultimately better contain these failure modes" (p.23). The paper does not say why the controls were off, so the incident does not test this claim; it shows the question the claim raises against Krier's assumption. No change to the claim.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §III.5
+
+A30 §III.5 (exchange l.9375-9391), on the owner's U21 about incremental
+reform, gives a mechanism this claim states more closely than the
+entries A cites: "An organization whose activities produce concentrated
+economic benefits can use some of those resources to participate in
+lobbying, regulatory proceedings, litigation and campaign financing.
+Those activities can be legitimate. But they also make the conditions of
+reform endogenous to the arrangement being reformed." "The result may be
+a closing window of institutional opportunity." A connects [CLAIM-1284](CLAIM-1284.md)
+(reliance can stabilize a norm) with [CLAIM-1371](CLAIM-1371.md) (a purpose can govern
+its own reconsideration). [CLAIM-1284](CLAIM-1284.md) fits A's second step, "The more
+beneficiaries specialize around it, the more interests acquire stakes in
+its continuation". [CLAIM-1371](CLAIM-1371.md) concerns an institution's purpose coming
+to govern how it is reconsidered, not an institution spending to shape
+its regulation. That first step is this claim's reflexive form: an
+institution "may allocate resources not only toward improving its
+current score but toward transforming the constraints governing its
+future optimization". A's "Those activities can be legitimate" is the
+guard of A48 §6 of the earlier exchange, quoted above. A does not cite
+this claim. No change proposed.

@@ -82,3 +82,18 @@ steward rather than a relocation.
   undetermined because their downstreams were not checked.
 - That the maintainers' move caused the recognition rather than both
   following a third thing (the steward's act).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A41 §1
+
+A41 §1 carries this claim's finding from open-source successions to
+creators: two projects with identical code after a fork differ because
+"One retains the established maintainers, downstream integrations,
+contributor relationships, reputation, institutional knowledge and
+development infrastructure", and likewise "reproducing the artifacts does
+not reproduce the community that formed around them." Its table maps
+"Maintainer relationships" to "Cultivated trust and recognition" and
+"Viable fork" to "Reconstituted community on another platform". The
+owner's community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md), U29) builds on it. The
+creator analogue is A's and untested here: whether recognition follows a
+migrating creator as it follows maintainers is the observation
+[DISTINCTION-tmpd1gdq](../distinctions.d/DISTINCTION-tmpd1gdq.md) lacks. No change proposed.

@@ -71,3 +71,22 @@ first rung, a stimulus capturing regulatory precedence without falsifying
 what it outweighs. [CLAIM-1500](CLAIM-1500.md) is curation taking part in forming
 curiosity. The last sentence is the loci-of-learning claim, and the
 institutional-power claim, filed in the pull request filing the synthesis on the governance of becoming. The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A9 §5, A11 §4
+
+<!-- inactive-ok-file: CLAIM-1430 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
+
+A9 §5 (A's voice, on the owner's U8 about targeted advertising, filed as
+[CLAIM-tmp406qi](CLAIM-tmp406qi.md)) reads targeted advertising as "a closed-loop system that
+learns from a population's responses". It cites this claim beside
+[CLAIM-1430](CLAIM-1430.md) and [CLAIM-1484](CLAIM-1484.md), accurately. It adds a qualification the claim
+does not state: "targeting precision does not imply equivalent precision
+in controlling beliefs or behavior". Microtargeting research A cites finds
+that adding targeting characteristics does not necessarily add
+effectiveness.
+
+A11 §4 builds on this claim's coupling. It proposes "susceptibility
+arbitrage", profit from the gap between susceptibility and interest, with
+an incentive to keep the gap open. That is filed as [CLAIM-tmppchwm](CLAIM-tmppchwm.md), which
+rests on this claim. [LEAD-tmpsvok2](../leads.d/LEAD-tmpsvok2.md) would test the developmental part.
+Neither changes the claim, which is unchanged.

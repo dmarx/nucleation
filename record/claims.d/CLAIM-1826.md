@@ -64,3 +64,17 @@ responsibility includes keeping the grounds others will need. The work
 justificatory-stewardship is filed in the pull request adding the factorization's works.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A27 §8.1
+
+A27 §8.1 of the exchange (ChatGPT, 2026-12-06), in the manuscript A wrote at the owner's U20,
+cites this claim for the effect of a coding assistant choosing a library or service: "An
+organization can inherit epistemic debt (missing knowledge), justificatory debt (missing grounds
+for decisions), and governing debt (impaired ability to revise or replace the arrangement), which
+vary independently (CLAIM-1826). Commercially influenced generation could thus confer not merely
+exposure but a position within another organization's productive structure." Faithful. What A
+adds is a source of governing debt: a dependency placed by a selection the inheritor did not
+govern, which A marks as hypothetical for commercial influence. [CLAIM-tmpa5ipg](CLAIM-tmpa5ipg.md) holds the
+distinction it turns on, [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) the test, and [CLAIM-tmp028ap](CLAIM-tmp028ap.md) (A30 §II.4, portability as
+organizational succession) the remedy, which is this claim's debts carried across a migration. No
+change proposed. This note is the assistant's (Claude, in this session), relaying A's text.

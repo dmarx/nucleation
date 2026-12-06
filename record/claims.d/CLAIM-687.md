@@ -108,6 +108,7 @@ summary: >-
   met. Interpretive. Filed on 2026-11-13 from the items the first filing
   left. The wording is A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-671 CLAIM-690 — Proposed; the claims A27 builds its inversion from -->
 <!-- inactive-ok-file: CLAIM-682 CLAIM-684 CLAIM-677 CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 TERM-108 — Proposed; the record's nearest entries, cited with their standing -->
 
@@ -238,3 +239,21 @@ assistant would propose, for the owner, citing it in "What it does not
 say" as the record's candidate measure; low priority, as the audit of A54
 ranks it. No change of status, statement or relations. The note is the
 assistant's (Claude, in this session), relaying A's text.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A27 §7.1
+
+A27 §7.1 of the exchange (ChatGPT, 2026-12-06), in the manuscript A wrote at the owner's U20,
+names a "dependency–responsibility inversion": "Where a transformation increases a constituent's
+vulnerability to a responsible agent's discretionary choices, and such vulnerability grounds
+special obligations under a justified principle, that agent's responsibilities may increase
+([CLAIM-671](CLAIM-671.md)). The same transformation can reduce the constituent's credible alternatives and
+therefore bargaining power ([CLAIM-690](CLAIM-690.md)). … normative reasons for responsiveness may strengthen as
+instrumental reasons weaken." A builds it from [CLAIM-671](CLAIM-671.md) and [CLAIM-690](CLAIM-690.md) and does not cite this
+claim, which already says that accountability owed rises with indispensability. What A adds is
+the second half, that the dependent's leverage falls as the same accountability rises, which is
+[CLAIM-690](CLAIM-690.md)'s. A40 §IX of the same exchange restates it: "Thus obligations can strengthen while
+effective accountability deteriorates. The people to whom an institution becomes increasingly
+answerable may become increasingly incapable of making it answer." The first half is this claim;
+the second, that the capacity to enforce falls as the obligation rises, is what A adds. The
+inversion is the subject of another filer's entry from this exchange. Supports;
+no change proposed. This note is the assistant's (Claude, in this session), relaying A's text.

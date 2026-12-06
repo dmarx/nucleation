@@ -305,3 +305,15 @@ between carriers and perspectives, and built [TERM-161](../terms.d/TERM-161.md)'
 singularity and [TERM-166](../terms.d/TERM-166.md)'s pseudo-self (both Proposed) on it.
 [CLAIM-1019](CLAIM-1019.md) (Proposed) concludes that self-like unity does not require
 one overarching perspective. The claim is unchanged.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A41 §§6 and 9
+
+Two uses. A41 §6 cites this claim for the daycare usurpation case, which
+is in a section here, not its thesis (see the note of the same date on
+[CLAIM-403](CLAIM-403.md); [CLAIM-tmpvp6di](CLAIM-tmpvp6di.md)). A41 §9 cites it correctly, as "Nucleation's
+active CLAIM-418 — A perspective does not make an agent", to scope the
+owner's community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md)): "Not every audience
+constitutes a community, and not every community constitutes an agent
+capable of governing itself", with the ladder audience, community,
+collective agent, autonomous collective. [CLAIM-tmpb7f2r](CLAIM-tmpb7f2r.md) (constitutive
+bypass) rests on this claim for that scope. A's voice; no change proposed.

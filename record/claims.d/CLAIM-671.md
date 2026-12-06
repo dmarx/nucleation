@@ -123,6 +123,7 @@ summary: >-
   support it ([ARG-099](../arguments.d/ARG-099.md)). It bears on the owner's [QUESTION-460](../questions.d/QUESTION-460.md),
   for the vulnerability ground and for the bearer question.
 ---
+<!-- inactive-ok-file: CLAIM-690 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-2519 — Unavailable; registered from the same exchange -->
 <!-- inactive-ok-file: THEORY-1823 THEORY-1818 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
@@ -315,3 +316,22 @@ No status changes.
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U8–A12
 
 A12 §11 (ChatGPT) cites this claim accurately, with its condition, and offers a mechanism for the increase in vulnerability: integration can move regulatory capacities from the constituent to the whole, so that "The constituent's needs may not have changed. What has changed is its capacity to address those needs independently", and the constituent comes to depend on "The whole's capacity to detect its condition", its interpretation, its willingness to allocate resources, its authorization of alternatives and its willingness to revise these arrangements. "If independently justified obligations already exist, control over these conditions can substantially change what discharging those obligations requires." The mechanism is [CLAIM-602](CLAIM-602.md)'s, which A does not cite: capacity learned by doing the work decays when the whole does it, so the order of supply decides the dependence. A cites [NOTE-1900](../notes.d/NOTE-1900.md) (Kittay's nested dependency) as close and says generalizing it beyond persons "would require additional moral argument". The reading is the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A46 §15
+
+A46 §15 (exchange l.15785-15793), on the owner's U32 ("tie it all
+together as a manuscript sketch"), plans a section of the manuscript on
+this claim, without its code: "An organization can become increasingly
+indispensable to its constituents. Under an appropriate normative
+principle, their resulting vulnerability can strengthen the
+organization's responsibilities while weakening their practical ability
+to enforce those responsibilities." "An organization can become
+increasingly answerable to people who are becoming increasingly
+incapable of making it answer." A's conditional wording keeps the
+claim's condition, faithfully. The half on enforcement is [CLAIM-690](CLAIM-690.md)'s (a
+part with no hold on the terms); A17 §8 and A18 §VII of the same
+exchange state the same inversion, noted on [CLAIM-690](CLAIM-690.md). A46 §16 lists
+this claim among its "Nucleation anchors". The sketch builds a section
+on a claim whose role is supposed, resting on a principle the record
+does not hold (see "Why it is filed as supposed"); a manuscript drawn
+from it carries that condition with it. No change proposed.

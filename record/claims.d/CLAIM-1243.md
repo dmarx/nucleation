@@ -60,6 +60,7 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1615 CLAIM-1653 — Proposed; the claims A cites and the one its closing line restates -->
 <!-- inactive-ok-file: CLAIM-044 CLAIM-151 CLAIM-430 CLAIM-1317 — Proposed or new; this filing's entries and the held entries it maps to, cited with their standing -->
 
 # CLAIM-1243: Three kinds of relational uncertainty
@@ -147,3 +148,18 @@ So the division needs, beside Γ, a record of which specification is
 maintained, and the claim's second kind is the only one Γ alone
 identifies. The wording of this note is the assistant's (Claude, in this
 session); adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §5
+
+A45 §5 (A's voice, on the owner's U31) applies this claim's three kinds to a
+creator who has never decided about pharmaceutical advertisers: "Epistemic
+uncertainty | The creator has a policy, but the advertiser's practices are
+unknown | Investigation"; "Relational disagreement | Creator and viewer have
+incompatible advertising preferences | Legitimate coordination or refusal";
+"Constitutive indeterminacy | Neither has established the policy or
+delegation that should govern the encounter | Formation of the governing
+relationship". A cites [CLAIM-1615](CLAIM-1615.md) for it and not this claim, whose division
+it is. The example adds a case in which the relationship to be formed is a
+delegation ([CLAIM-tmpww0q3](CLAIM-tmpww0q3.md)). A's closing line, "Knowing what someone might
+authorize is not equivalent to having received authorization", is
+[CLAIM-1653](CLAIM-1653.md)'s thesis, likewise uncited. No change proposed.

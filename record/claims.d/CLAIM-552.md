@@ -206,3 +206,17 @@ Bearing: an extension from a directed tolerance to an agreed one. The
 claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
 <!-- inactive-ok-file: CLAIM-1293 CLAIM-1239 LIT-3260 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §3
+
+A5 §3 (ChatGPT) applies the claim to advertising, on the owner's U3: "In
+a directly negotiated sponsorship, the creator's tolerance for the
+advertiser's contribution can govern whether the advertiser receives a
+grant. In an automated advertising system, that decision can instead be
+governed principally by the platform's tolerance for the advertiser." "The
+problem is not that the platform has evaluative criteria of its own. It is
+that the platform's criteria can acquire authority over relations that the
+creator's criteria would otherwise govern." The claim is used correctly:
+whose tolerance is the criterion for a grant is a matter of which rule
+carries it, which the claim keeps apart from the tolerance itself.
+[CLAIM-tmp2ul15](CLAIM-tmp2ul15.md) files the consequence. No change proposed.

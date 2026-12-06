@@ -87,3 +87,21 @@ The two divergences under "Why it is needed" are two of the pairs in
 use it is a grant without practical authority, and effective control
 gained without legitimate authority is practical authority without
 legitimacy.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §9
+
+A5 §9 (exchange l.1098-1120), at the owner's U4 ("look for points of
+contact between these ideas and the inquiry tracked at
+github.com/dmarx/nucleation"), applies the term's three objects to a
+creator. It names the term at the section's head, among "The most recent
+entries from December 4", but gives the table without saying the three
+are the term's: "Executive | What content do I create?", "Regulatory |
+Which commercial demands and relationships may influence my work?",
+"Constitutional | Who determines and revises the rules governing those
+relationships?" "A creator might retain executive authority while
+surrendering substantial regulatory and constitutional authority." That
+is the term's own example ("An individual can hold executive authority
+without regulatory authority") applied faithfully, in the effective
+sense. A calls them "levels of control" where the term calls them
+analytical distinctions, not a hierarchy; A's use needs no hierarchy.
+The credit is thin, not missing. The term is unchanged.

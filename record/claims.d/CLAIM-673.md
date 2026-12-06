@@ -90,6 +90,8 @@ summary: >-
   condition. Filed on 2026-11-13 from the items the first filing left. The
   wording is A's; adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1443 CLAIM-tmpldzw9 CLAIM-tmphdsoh CASE-247 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: ADR-144 CLAIM-1712 TERM-215 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1561 — Proposed; cited in the note of 2026-12-02 -->
@@ -175,3 +177,52 @@ consequential, while becoming inaccessible to revision, can become a
 governor of its user's susceptibility. Two assistants can be equally
 helpful while only one develops the user's capacity to govern the
 collaboration ([CLAIM-1712](CLAIM-1712.md)).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A16 §9 and A18 §X
+
+A16 §9 (exchange l.4814-4847), at the owner's U13, applies this claim to
+journalism and distributed curation, with a reflexive turn: "journalism is
+one of the institutions that could investigate the organization of the
+advertising ecosystem itself. A system can therefore undermine an
+independent capability through which its own consequences would otherwise
+become legible." "This is the transition from ordinary misalignment to
+constitutional capture" ([CLAIM-1443](CLAIM-1443.md)'s third stage). A17 §13's fourth
+candidate states it as "Investigative journalism as constitutional
+infrastructure"; it is not filed separately, since [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md)
+(journalism as a constituent of collective volition) and [CLAIM-tmpldzw9](CLAIM-tmpldzw9.md)
+(the institutions that realize legibility and correction) hold it with
+this claim. The application needs this claim's premise that the
+capacities are kept by exercise and lost with disuse; for investigative
+capacity A asserts it (sources, institutional memory, "cannot simply be
+purchased anew") and [CASE-247](../cases.d/CASE-247.md) stipulates it. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
+
+A23 §XVIII.6 (exchange l.7966-7967), at the owner's U18 on advertising
+in LLM products, proposes as a candidate "Constitutional capture through
+cognitive infrastructure": "An organization supplying increasingly
+indispensable epistemic and executive capabilities can acquire authority
+over the conditions through which its recipients develop the competence,
+evidence and alternatives necessary to govern their dependence upon it."
+That is this claim applied to an assistant: the arrangement is a
+supplier, and the capacities are competence, evidence and alternatives.
+A does not cite the claim there and offers the candidate as new; it is
+held here and is not filed. A adds: "These are candidate formulations,
+not adopted Nucleation claims or findings about OpenAI's present
+conduct." A23 §IX (l.7659-7661) cites this claim, with [CLAIM-605](CLAIM-605.md), for
+"why long-term capability development must become an explicit object of
+evaluation": "An assistant can perform extraordinarily well while its
+user becomes less capable of evaluating, replacing or governing it." For
+this claim the use is fair: an arrangement that erodes the capacity to
+govern it can look good by its present performance.
+
+A25 §10 (l.8346-8370), at the owner's U19 on campaign finance and dark
+money, cites the claim for an investigative organization relying on an
+LLM: "if it loses the competence to independently verify the analysis,
+replace the tools or identify omitted evidence, it may become
+constitutionally dependent on the infrastructure through which it
+performs scrutiny. The organization remains productive while its
+evaluative independence becomes more fragile." The use is faithful and
+narrows the claim to scrutiny: the capacities that erode are verifying,
+replacing and noticing omissions, lost if the assistant does that work.
+That is the claim's premise of loss by disuse, which A asserts and does
+not show. No change proposed. The additions of this note are the
+assistant's (Claude, in this session), relaying A's text.

@@ -30,6 +30,8 @@ summary: >-
   the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-1252 — Proposed; the standing claim A23 §XI cites -->
+
 <!-- inactive-ok-file: CLAIM-1398 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-108 CLAIM-1287 — Proposed; the held neighbours -->
 
@@ -114,3 +116,41 @@ jurisdiction and legitimate jurisdiction. Its "effective jurisdiction" is
 effective reach. The proposed change is to restate this term's definition
 as the authorized domain, "the decisions over which J has been granted
 authority", and to drop "through A and L". That change waits on the owner.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §XI and closing section
+
+A23 uses this term without citing it. §XI, on the user, the assistant and
+the advertiser: "The problem cannot be adequately represented as a
+weighted optimization of user welfare and advertiser value." "A
+commercial relationship may authorize the placement of a clearly
+distinguished advertisement. That does not necessarily authorize
+commercial intervention in the epistemic process itself. This is why the
+separation between organic answer generation and advertising is
+normatively significant. It represents a boundary of **optimization
+jurisdiction**." A23 closes: "It is that commercial optimization acquires
+jurisdiction over the infrastructure through which agents develop and
+exercise the capacity to govern themselves."
+
+Bearing: a faithful use. Under this term's definition, the decisions over
+which a criterion has been granted authority, the user's delegation
+grants the assistant authority to help with the user's problem and does
+not extend the advertiser's criterion over the answer. A cites [CLAIM-1252](../claims.d/CLAIM-1252.md)
+for the standing that bounds the grant. Dark curation ([TERM-tmpn6vim](TERM-tmpn6vim.md)) is
+a criterion acting beyond its granted jurisdiction where its subject
+cannot see it.
+
+Later in the exchange A applies the term to curation bodies. A38 §8
+(exchange l.12570-12580): "An organization established to evaluate whether
+supplement advertisements are scientifically warranted does not thereby
+acquire authority to coordinate its members' advertising prices." "This
+is a concrete application of **optimization jurisdiction**." A39 §5
+(l.12765-12773) calls it "Nucleation's principle of bounded optimization
+jurisdiction". That overstates its standing: this is a Proposed term, not
+an adopted principle. The application is filed as [CLAIM-tmp4lcfp](../claims.d/CLAIM-tmp4lcfp.md). No
+change proposed.
+
+A30 §II.1 (exchange l.9045) also invokes it without a code: "The
+Nucleation concept of optimization jurisdiction is especially useful
+here. A legitimate commercial objective need not confer legitimate
+authority over every process through which that objective could be
+advanced." That is faithful. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

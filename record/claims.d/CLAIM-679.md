@@ -179,3 +179,24 @@ cost does ([CLAIM-1099](CLAIM-1099.md)).
 
 <!-- inactive-ok-block: CLAIM-646 — Proposed; the cumulative-cost limit -->
 Converse, the assistant's. A gap of the manuscript governance-of-possibility, §9.7 (GC3). For one capacity held at each moment and finitely many paths, a path is affordable exactly when the budget is at least its peak ([CLAIM-571](CLAIM-571.md)). With path thresholds θ₁ < … < θ_k, the set of affordable paths is constant on each interval [θ_j, θ_{j+1}). Where readiness depends on the budget only through that set (more budget does not cross a path faster), readiness is a step function of the reserve B − r(q), with steps only at θ_j − r(q). A reserve strictly between two thresholds buys exactly what the lower one buys, and costs more. This claim is the downward half: cutting the holding removes exactly the transitions whose thresholds fall in the gap. The manuscript's study shows both in its model: R(6) = 0.269 for every reserve from 0 to 1.75 in the original architecture and 0.907 at 2; in the redesigned one, 0.151 from 0 to 0.75, 0.664 from 1 to 1.75 and 0.907 at 2 (scratch/manuscripts/governance-of-possibility/analysis/results.json, read with python3 -I). It need not hold with several resources, where the sufficient budgets form an upward-closed set with a Pareto frontier ([CLAIM-585](CLAIM-585.md)), or with cumulative costs ([CLAIM-646](CLAIM-646.md)). The note is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §III.3
+
+A30 §III.3 (exchange l.9307-9345), answering the owner's U21 on whether
+the structure of the problem permits incremental reform, cites this
+claim, with [TERM-106](../terms.d/TERM-106.md), for building an alternative to
+advertising-dependent journalism: "An organization may have enough
+resources to maintain its current configuration, and another
+configuration may be equally inexpensive to maintain, yet transitioning
+between them may require substantially more resources than either."
+"Getting there is the expensive part. Consequently, incremental reform
+can fail if every intermediate step must be independently profitable or
+budget-neutral." "A society can be too efficiently organized around its
+current regime to afford to change it." The use is faithful. A rule that
+every step be budget-neutral holds the organization at its holding cost,
+which is this claim's zero-slack limit, and A's remedy ("Temporary
+subsidies, transition funds, parallel infrastructure and protected
+institutional reserves") is slack held above it. It is a new instance,
+without numbers. [CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md), filed from A30 in answer to
+[QUESTION-tmpwog1c](../questions.d/QUESTION-tmpwog1c.md), rests on this claim for that step. No change
+proposed.

@@ -186,3 +186,37 @@ assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
 adopting what it reports is the owner's call.
 
 <!-- inactive-ok-file: CLAIM-1286 LIT-3242 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity' (A1–A6), whatever its standing -->
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §11
+
+<!-- inactive-ok-file: CLAIM-1501 CLAIM-1436 CLAIM-1550 CLAIM-1252 — Proposed; the entries this note of 2026-12-06 names -->
+
+A13 §11 (A's voice, on the owner's U10) lists seven suppression mechanisms
+and what each compromises:
+
+- censorship: the ability to communicate a finding;
+- defunding: the ability to investigate in the first place;
+- saturation: the ability to evaluate competing claims;
+- marginalization: the ability of findings to acquire collective
+  attention;
+- fragmentation: the ability to establish shared knowledge;
+- normative exclusion: the ability of recognized facts to acquire
+  practical significance;
+- constitutional capture: the ability to change the arrangement producing
+  these failures.
+
+"A society can tolerate extensive criticism while experiencing several of
+the other failures." The phrase it closes on is "**knowledge without
+sufficient governing efficacy**".
+
+This claim's two non-censoring routes are close to A's defunding and to
+its selective disappearance. [CLAIM-1501](CLAIM-1501.md)'s four absences, [CLAIM-1436](CLAIM-1436.md)'s
+flooding and [CLAIM-1550](CLAIM-1550.md)'s safety to challenge cover saturation,
+fragmentation, normative exclusion and constitutional capture.
+
+A13 does not cite this claim. It cites [CLAIM-1286](CLAIM-1286.md) and [CLAIM-1252](CLAIM-1252.md), and the
+latter is about standing, not ignorance.
+
+A proposed change, which waits on the owner: widen the claim's list of
+non-censoring routes with A's taxonomy, or file the taxonomy as a
+distinction with this claim as one side. The claim is unchanged.

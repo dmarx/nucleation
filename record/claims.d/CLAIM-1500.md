@@ -91,3 +91,19 @@ discovered value, with knowledge-network methods ([THEORY-2426](../theory.d/THEO
 [LIT-3518](../literature.d/LIT-3518.md)). A warns that the retrospective record has selection
 and documentation biases. That learning shapes curiosity is
 [CLAIM-1761](CLAIM-1761.md).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §V
+
+A23 §V applies this claim to commercial assistance: "A hypothetically
+commercially biased system might disproportionately foreground problems
+with purchasable solutions." Its table sets "Which supplement should I
+purchase?" against "What explains my symptoms?", and "Which AI tool will
+solve this problem?" against "Should this problem be automated at all?".
+"**Advertising inside inquiry infrastructure could influence not only
+which answers society receives, but which questions society learns to
+ask.**"
+
+Bearing: an application in A's voice, filed from the same exchange as
+[CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md) (commercial selection favors questions with purchasable
+answers), which takes this claim's mechanism, curation forming curiosity,
+and adds a commercial selector. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

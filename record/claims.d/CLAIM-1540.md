@@ -77,3 +77,14 @@ claim is to be read.
 
 Where curation sits among production and consumption. A7 §1 put it
 between them; the owner's U5 corrects that ([CLAIM-1532](CLAIM-1532.md)).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", U7 and A8
+
+The owner, U7: "what if we reframe it as distributed curation?", of A's
+"distributed quality-assurance mechanism" in advertising (A6 §2, A7). It
+carries this claim's curatorial frame from review and journalism to the
+selection of advertisers. A8 accepts it: "I think **distributed curation**
+may be a more generative framing than distributed quality assurance,
+particularly because it accommodates both the positive and negative
+functions of advertising relationships." Filed as [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md), credited
+to U7. A fourth case for the claim, from the owner; no change proposed.

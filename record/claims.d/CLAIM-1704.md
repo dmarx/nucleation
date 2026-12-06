@@ -37,6 +37,7 @@ summary: >-
 complements:
 - CLAIM-344
 ---
+<!-- inactive-ok-file: CLAIM-1400 — Proposed; the nearer support for A's point -->
 <!-- inactive-ok-file: CLAIM-1371 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1704: An intention legitimate within a jurisdiction does not warrant expanding it, and a purpose can become sovereign over the person or institution pursuing it, so the sovereignty of a purpose is not the sovereignty of its bearer
@@ -65,3 +66,18 @@ beyond reconsideration.
 
 [CLAIM-1371](CLAIM-1371.md) is the institutional case. The organizational-origins work is
 where A would use it, which is the owner's call on membership. The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §2
+
+A45 §2 (A's voice, on the owner's U31) concludes "**The paperclip problem
+concerns the sovereignty of an objective, not merely its content.**" and
+says "This is precisely the distinction made in" this claim. It is less than
+precise. This claim holds that a legitimate purpose does not warrant
+expanding its jurisdiction and that a growing purpose can come to govern its
+own reconsideration, so that its bearer governs it less; A uses it for the
+point that even a benevolent objective ("public welfare") goes wrong when it
+gains "unilateral authority to determine what welfare means". The jurisdiction
+limb carries that; the claim says nothing about content against sovereignty.
+[CLAIM-1400](CLAIM-1400.md) (even a benevolent objective harms beyond its reach) is the nearer
+support. The judgment is the assistant's (Claude, in this session); no
+change proposed.

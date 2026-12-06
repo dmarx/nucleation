@@ -73,3 +73,17 @@ holds that an arrangement can erode the capacity to govern it. [CLAIM-720](CLAIM
 limits what any delegation can alienate. [CLAIM-1625](CLAIM-1625.md) holds an assistant's
 developmental foresight apart from authority over the user's development.
 The Luria-as-apparatus claim filed in the pull request filing the synthesis on the governance of becoming is the record's positive half. The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A39 §3
+
+A39 §3, on the owner's analogy between advertiser curation and
+representative democracy ([CLAIM-tmpmflkg](CLAIM-tmpmflkg.md), U27), tabulates delegation
+against alienation: "Another agent exercises a capability on my behalf"
+against "Another agent acquires control over the realization of my
+capability"; "I can meaningfully revise the relationship" against
+"Revision depends on the authority I am trying to govern". That is this
+claim's contrast, uncited. A39 adds a dynamic this claim lacks: "This is
+not a binary distinction. A relationship can begin as beneficial
+delegation and progressively acquire characteristics of alienation"
+([CLAIM-tmpt823p](CLAIM-tmpt823p.md)), and generalizes the contrast to representation
+([CLAIM-tmp53eli](CLAIM-tmp53eli.md)). A's voice; no change proposed.

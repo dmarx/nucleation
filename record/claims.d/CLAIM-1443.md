@@ -160,3 +160,25 @@ the board's report, Wells Fargo come close to that.
 ## Note of 2026-12-05: Krier (2026), read
 
 Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), prescribes independent evaluators, "monitoring or adversarial auditor agents" and "independent auditing bodies" (pp.11, 22), but does not consider that the optimizing process might erode them, which is this claim's third stage. His HuggingFace incident includes "monitors not running during the incident" (p.23), which he reads as a prescription not followed; and he relies on "commercial and normative incentives" to contain such failures (p.23). The paper gives no evidence on the claim either way. No change to the claim.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §13, A13 §7
+
+<!-- inactive-ok-file: CLAIM-1550 — Proposed; the entries this note of 2026-12-06 names -->
+
+A11 §13 (A's voice, on the owner's U9) applies the claim's three stages to
+advertising, accurately:
+
+- objective displacement: monetization becomes "a governing criterion for
+  cultural production";
+- jurisdictional expansion: revenue optimization acquires influence over
+  "advertising selection, content formats, audience composition,
+  encounter environments and developmental opportunities";
+- constitutional capture.
+
+With [CLAIM-1550](CLAIM-1550.md) it adds: "Criticism can remain abundant and visible while
+lacking constitutional efficacy."
+
+A13 §7 reads authoritarian consolidation as constitutional capture:
+"acquiring influence over the processes through which that organization
+evaluates authority itself". That is filed within [CLAIM-tmp2e8d8](CLAIM-tmp2e8d8.md). Both
+applications are illustrations; the claim is unchanged.

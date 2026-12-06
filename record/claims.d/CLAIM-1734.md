@@ -35,6 +35,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1606 — Proposed; the six questions the decompositions overlap -->
 <!-- inactive-ok-file: CLAIM-1390 CLAIM-1396 CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1734: Alignment of intelligence, of motivation, of will and of development are four problems that the optimizer picture compresses into finding a suitable objective
@@ -63,3 +64,18 @@ apparent objective; [CLAIM-1727](CLAIM-1727.md) is how developmental alignment c
 fail without deviation.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §4 and §18
+
+A45 (A's voice, on the owner's U31) gives two decompositions beside this
+claim's four achievements. §4, "Alignment with what?": "Behavioral
+dispositions | Anticipating what someone is likely to consume", "Expressed
+preferences | Satisfying what someone says they prefer", "Maintained pursuits
+| Supporting the organization of what someone wants to accomplish",
+"Constitutional agency | Preserving their capability to develop, evaluate and
+revise their pursuits". §18: operational, jurisdictional, relational,
+developmental and constitutional alignment, "a proposed decomposition, not an
+established Nucleation taxonomy". The §4 list divides the objects aligned
+with; this claim divides the organization's achievements; the §18 list
+overlaps both and [CLAIM-1606](CLAIM-1606.md). Whether the record wants a DISTINCTION binding
+them is the owner's call. [CLAIM-tmp2ijiu](CLAIM-tmp2ijiu.md) files A's closing proposition.

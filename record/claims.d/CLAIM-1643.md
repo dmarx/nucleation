@@ -108,3 +108,16 @@ of authority keeps [CLAIM-1457](CLAIM-1457.md) and [CLAIM-743](CLAIM-743.md) and
 ## Note of 2026-12-05: Krier (2026), read
 
 A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), separates authority from capability in the Principle of Least Authority: "rather than broad 'ambient authority' (like unrestricted network access), agents should be designed with narrowly attenuated permissions for the exact set of tasks at hand" (p.18), whatever the agent can do. That is this claim's point that competence does not carry jurisdiction with it, stated as an engineering rule. He does not argue it as a claim about justification, which is this claim's content.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A36 coda and A38 §8
+
+Two applications, both A's. A36: "An intermediary can perform an
+exceptionally useful function while acquiring authority over aspects of an
+agent's activity that were not necessary to delegate alongside that
+function" (Google's coordination of advertisers and publishers). A38 §8:
+"An organization established to evaluate whether supplement advertisements
+are scientifically warranted does not thereby acquire authority to
+coordinate its members' advertising prices." A names it optimization
+jurisdiction, and at A39 §5 "Nucleation's principle of bounded optimization
+jurisdiction", which overstates the standing of a Proposed term. Filed as
+[CLAIM-tmp4lcfp](CLAIM-tmp4lcfp.md). No change proposed.

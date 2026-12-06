@@ -193,3 +193,20 @@ A generalizes this claim into will engineering ([TERM-245](../terms.d/TERM-245.m
 [CLAIM-1782](CLAIM-1782.md)), with AI control ([LIT-3355](../literature.d/LIT-3355.md)) as an instance, and keeps
 its limit: representing a constraint externally does not enforce it
 ([CLAIM-1757](CLAIM-1757.md)). A's four alignment problems are [CLAIM-1734](CLAIM-1734.md).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §8
+
+A45 §8 (A's voice, on the owner's U31) reads the liquid-democratic advertising
+design ([CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)) as "an implementation of" this claim, with a table of
+ten functions and their realizations, among them "Representation | Scoped
+and revocable liquid delegation", "Optimization | Advertising auctions
+within authorized constraints" and "Institutional succession | Portable
+relationships and effective forkability". "The auction does not have to
+understand the complete moral significance of every community. It has to
+respect the eligibility conditions established through an appropriate
+organization of authority." A cites the claim correctly. The design adds
+two functions to this claim's list, representation and institutional
+succession; whether the statement should name them is the owner's call. The
+enforcement this claim says a record of representations does not supply is
+here the auction's eligibility filter (A: "A delivery system that ignores
+authorized constraints would still be defective").

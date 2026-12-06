@@ -282,3 +282,24 @@ candidate question "When does eliminating personal dependence produce
 infrastructural domination?" (A12 §20) is largely answered here and was
 not filed. No change proposed. The note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) text.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A36 §4
+
+A36 §4 (exchange l.11963-11983), at the owner's U25, separates consent
+from endorsement in ad programs. It lists five acts of authorization,
+from "Authorization to monetize one's work" to "Reflective endorsement
+of that advertiser's activities", and then: "This is particularly
+important under conditions of dependency. A creator who cannot
+economically sustain their activity outside the program might accept its
+existing terms without regarding those terms as desirable. Their
+participation is genuine, but it does not settle the question of the
+legitimacy of the arrangement." A does not cite this claim. The passage
+bears on it at one point. Where the program is essential to the
+creator's work (the first condition) and the creator cannot justifiably
+withdraw (part of the third), the creator's acceptance of the terms is
+not evidence that the third condition fails: accepting for want of an
+alternative is not one of the "effective means of protection, influence,
+challenge or justified withdrawal". That consequence is the assistant's;
+A's own conclusion is weaker ("does not settle"). [CLAIM-tmpbr579](CLAIM-tmpbr579.md), filed
+from the same turn, cites the passage. No change proposed. The note is
+the assistant's (Claude, in this session), relaying A's text.

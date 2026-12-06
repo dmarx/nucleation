@@ -30,6 +30,7 @@ summary: >-
   The wording is A's; adopting it is the owner's call.
 ---
 
+
 <!-- inactive-ok-file: SYNTHESIS-105 CLAIM-545 — Proposed; the held frontier vocabulary and governance of governability -->
 
 # TERM-180: constitutional capability
@@ -143,3 +144,32 @@ absorb both productive functions and the meta-functions by which humans
 govern their delegation") gives the mechanism A does not. Any revision of
 the definition waits on the owner. The quotations are A's. The note is
 the assistant's (Claude, in this session). No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A32 §2 and A35 §VII
+
+A32 §2 (exchange l.9796-9815) lists investigative journalism, scientific
+research, education, universities, public statistical agencies,
+open-source communities, libraries and archives, and civic institutions,
+and says "Their collective significance lies not merely in supplying
+information but in maintaining society's **capacity to independently
+produce, evaluate and act upon information**. That is a constitutional
+capability in Nucleation's sense of TERM-180." The application is wider
+than the definition: TERM-180's constitutional capability is
+participating in determining, contesting and revising purposes, and an
+institution's capacity to produce information is productive unless it is
+used for that; the term's own table already counts statistics as
+"Independently evaluating institutional claims". A32 also asserts that
+"The deterioration of any one can therefore propagate through the others"
+(l.9811) without tracing a route.
+
+A35 §VII (l.11751-11753) calls the 2025 ruling that Google unlawfully
+monopolized the open-web publisher ad-server and ad-exchange markets, and
+the behavioural remedies of September 2026, "an unusually direct
+empirical case for Nucleation's distinction between maintaining
+productive capability and maintaining constitutional capability":
+interoperability may improve publishers' ability to govern their
+dependence, but neither it nor divestiture "guarantees the reproduction
+of a viable independent publishing ecosystem". The facts are A's, from
+sources this filing has not read. No change proposed. The note is the
+assistant's (Claude, in this session), reporting A's (ChatGPT's) text;
+adopting what it reports is the owner's call.

@@ -48,6 +48,8 @@ summary: >-
   at μ/λ; this claim is about what passes, not what is late. The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-tmpmrmfy CLAIM-tmpt3kjd — new; CLAIM-1528 — Proposed -->
+
 <!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-705 — Proposed, Deferred or Skimmed; the held entries it names -->
 
@@ -91,3 +93,32 @@ volume, the inadequate share and the miss rate.
 That LLMs caused any rise in submissions; A5 §2: its NeurIPS figures
 "[do] not establish that LLMs caused the submission growth". The model
 is A's construction, and its functional form for d is stipulated.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A35 §§III, 9-10
+
+A35 applies this claim's mechanism to ad review, without citing it: "This
+is precisely the mechanism we've discussed in relation to LLM-generated
+pull requests and scientific peer review. A deceptive advertiser can
+generate multiple candidate advertising artifacts. Each candidate creates
+a demand on the platform's evaluative infrastructure. The cost of
+generating an additional candidate need not equal the cost of adequately
+investigating it" (exchange l.11397-11401). Before it, from Google's own
+April 2026 Ads Safety Report as A gives it: over 8.3 billion ads blocked
+or removed in 2025, 24.9 million advertiser accounts suspended, 602
+million scam-associated ads removed; and A's caveat that the figures
+"describe enforcement activity, not an independent estimate of the
+prevalence of scam impressions": "enforcement volume and ecosystem safety
+are distinct measurements" (l.11357-11389).
+
+Two additions beyond this claim. The budget is not only throughput: "It
+also concerns the distribution of relevant knowledge. A platform may lack
+the specialized medical, linguistic, cultural or technical competence that
+a particular creator or community possesses" (l.11420-11424), with a
+February 2025 Documented investigation of misleading supplement ads aimed
+at Vietnamese-speaking consumers; "Centralized screening and distributed
+community evaluation need not be alternatives" (l.11430), which is
+[CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md)'s ground. And the inadequate submissions can pay more to
+be seen, [CLAIM-tmpmrmfy](CLAIM-tmpmrmfy.md). A35 §10 carries the cost on to [CLAIM-1528](CLAIM-1528.md). No
+change proposed. The note is the assistant's (Claude, in this session),
+reporting A's (ChatGPT's) text; adopting what it reports is the owner's
+call.
