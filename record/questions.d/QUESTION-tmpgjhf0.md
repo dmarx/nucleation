@@ -16,7 +16,7 @@ summary: >-
   it with. It joins two of A's questions, "What allows a community to
   survive a change of technical intermediary?" and "Can governance
   capabilities themselves be made portable and forkable?", which bear on
-  the same claim (CLAIM-tmpku991). The wording is A's (ChatGPT, at A48 of
+  the same claim ([CLAIM-tmpku991](../claims.d/CLAIM-tmpku991.md)). The wording is A's (ChatGPT, at A48 of
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
@@ -29,5 +29,5 @@ A48 §11: "What allows a community to survive a change of technical
 intermediary?" (with "Platform migration, network effects, open-source
 succession") and "Can governance capabilities themselves be made portable
 and forkable?" (with "Modular politics, institutional interoperability").
-CLAIM-tmpku991 answers the second in part: portability is
-reconstitutability, not exportable data. LEAD-tmpdpb3j would study the first.
+[CLAIM-tmpku991](../claims.d/CLAIM-tmpku991.md) answers the second in part: portability is
+reconstitutability, not exportable data. [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md) would study the first.

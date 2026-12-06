@@ -74,10 +74,10 @@ splits off the grant.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §1 and A7 §8
 
-A5 §1 (ChatGPT) cites this term, TERM-101 and TERM-102 accurately and
+A5 §1 (ChatGPT) cites this term, [TERM-101](TERM-101.md) and [TERM-102](TERM-102.md) accurately and
 uses them to restate the owner's U3 ("patronage goes both ways"): ad
 placement confers influence on an advertiser without a grant from the
-creator or any endorsement (CLAIM-tmp2ul15, CLAIM-tmprihet).
+creator or any endorsement ([CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md), [CLAIM-tmprihet](../claims.d/CLAIM-tmprihet.md)).
 
 A7 §8 applies negative conferral: "In a relational system, refusing to
 advertise a deceptive product is an exercise of negative conferral,

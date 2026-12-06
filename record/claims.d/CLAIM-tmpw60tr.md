@@ -33,9 +33,9 @@ rests_on:
 summary: >-
   A19 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), at the owner's U16 ("Relate to Nucleation's account of
-  ADHD"). Each part is held: retained questions (CLAIM-1703), resolve as
-  maintained organization (CLAIM-344, the owner's) and rights that do not
-  depend on being demanded (CLAIM-738). What A adds is the identification
+  ADHD"). Each part is held: retained questions ([CLAIM-1703](CLAIM-1703.md)), resolve as
+  maintained organization ([CLAIM-344](CLAIM-344.md), the owner's) and rights that do not
+  depend on being demanded ([CLAIM-738](CLAIM-738.md)). What A adds is the identification
   of the three as one requirement and its normative consequence. The
   wording is A's (ChatGPT, at A19 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
@@ -72,14 +72,14 @@ the disappearance of a concern from being mistaken for its resolution".
 
 ## Where it meets the record
 
-- CLAIM-1703: retaining a question with its context separates its
+- [CLAIM-1703](CLAIM-1703.md): retaining a question with its context separates its
   significance from its claim on present attention (epistemic).
-- CLAIM-344: resolve keeps a temporally extended policy effective across
+- [CLAIM-344](CLAIM-344.md): resolve keeps a temporally extended policy effective across
   changes in locally dominant evaluations (volitional).
-- CLAIM-738: a right does not depend on being demanded (normative). What
+- [CLAIM-738](CLAIM-738.md): a right does not depend on being demanded (normative). What
   this claim adds to it is the practical side: a claim that persists in
   right can lapse in effect when its salience does, which is where
-  TERM-130's protected contestability comes in.
+  [TERM-130](../terms.d/TERM-130.md)'s protected contestability comes in.
 
 ## What it does not say
 

@@ -379,7 +379,7 @@ Three turns of the exchange (ChatGPT) use this claim's stages. A12 §10 "extends
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A41 §6
 
-A41 §6 cites this claim, with CLAIM-418 and ARG-047, as where the record
+A41 §6 cites this claim, with [CLAIM-418](CLAIM-418.md) and [ARG-047](../arguments.d/ARG-047.md), as where the record
 "examines this as a distinction between co-individuation and usurpation".
 The daycare case is in this claim's section on Bencherki's paper
 ("Usurpation is uptake without attribution"), not in its thesis (five
@@ -387,7 +387,7 @@ stages of epistemic inclusion). A extends it: "Usurpation need not involve
 denying who produced the original artifact. A platform can prominently
 recognize and compensate a creator while acquiring disproportionate
 authority over the organizational consequences of their contribution",
-attributional against governance appropriation, filed as CLAIM-tmpvp6di,
+attributional against governance appropriation, filed as [CLAIM-tmpvp6di](CLAIM-tmpvp6di.md),
 which rests on this claim. A's voice; no change proposed.
 
 A7 §3 of the same exchange gives a commercial case of competence without
@@ -396,4 +396,4 @@ centralized ad allocation "The medical, technological and agricultural
 expertise still exists. What changes is the relationship between that
 knowledge and the processes governing the distribution of advertisements.
 This is a distinction between **distributed knowledge and distributed
-epistemic authority**." Filed as CLAIM-tmpt3kjd.
+epistemic authority**." Filed as [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md).

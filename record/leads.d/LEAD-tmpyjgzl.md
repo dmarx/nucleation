@@ -35,4 +35,4 @@ A27 §11: "Compare attention and actual investigative follow-up across instituti
 different continuity mechanisms; distinguish interruption from resumption and correction." A27
 §4 is the motive: "a controversy may disappear from public attention before investigation or
 correction is complete", and institutions that keep a concern when it is not salient are the
-collective analogue of CLAIM-1703's retained question.
+collective analogue of [CLAIM-1703](../claims.d/CLAIM-1703.md)'s retained question.

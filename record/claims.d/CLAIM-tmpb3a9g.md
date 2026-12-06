@@ -40,10 +40,10 @@ summary: >-
   (ChatGPT, 2026-12-06), on the owner's U17 ("relate our discussion to the
   dynamics of the open source community"), with the candidate proposition
   A21 §16 calls "Maintenance as reproductive infrastructure". It is the
-  maintenance case of CLAIM-tmpos9x7 (allocation that registers realized
+  maintenance case of [CLAIM-tmpos9x7](CLAIM-tmpos9x7.md) (allocation that registers realized
   consumption cannot register frustrated pursuits), and its mechanism of
-  invisibility is CLAIM-1670's. A cited CLAIM-1699 for that mechanism; the
-  mechanism is CLAIM-1670's, which CLAIM-1699 cites. The step from
+  invisibility is [CLAIM-1670](CLAIM-1670.md)'s. A cited [CLAIM-1699](CLAIM-1699.md) for that mechanism; the
+  mechanism is [CLAIM-1670](CLAIM-1670.md)'s, which [CLAIM-1699](CLAIM-1699.md) cites. The step from
   illegible to underfunded, and the gap it leaves, are stated in the body.
   The wording is A's (ChatGPT, at A21 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
@@ -80,18 +80,18 @@ principally to realized consumption."
 
 ## What it rests on
 
-- **CLAIM-1670**: a successful intervention can conceal the evidence of
+- **[CLAIM-1670](CLAIM-1670.md)**: a successful intervention can conceal the evidence of
   its own necessity. That is why maintenance becomes less visible as it
-  works. A cited CLAIM-1699 here ("the difficulty of evaluating
+  works. A cited [CLAIM-1699](CLAIM-1699.md) here ("the difficulty of evaluating
   constraints whose successful operation has concealed the evidence of
-  their necessity"). CLAIM-1699's own point is that lost grounds let a
-  constraint be wrongly dropped or kept, and it cites CLAIM-1670 for this
+  their necessity"). [CLAIM-1699](CLAIM-1699.md)'s own point is that lost grounds let a
+  constraint be wrongly dropped or kept, and it cites [CLAIM-1670](CLAIM-1670.md) for this
   arm.
-- **CLAIM-tmpos9x7**, filed from the same exchange: allocation that
+- **[CLAIM-tmpos9x7](CLAIM-tmpos9x7.md)**, filed from the same exchange: allocation that
   registers realized consumption cannot register frustrated pursuits.
   This claim is its case for maintenance.
-- CLAIM-656 (attention revenue selects against investigation) is the
-  journalism instance A sets beside it. CLAIM-1528 (upstream assurance as
+- [CLAIM-656](CLAIM-656.md) (attention revenue selects against investigation) is the
+  journalism instance A sets beside it. [CLAIM-1528](CLAIM-1528.md) (upstream assurance as
   shared capital) is the assurance instance.
 
 ## The gap
@@ -129,5 +129,5 @@ the familiar public-goods problem: "underproduction can eventually impair
 the capabilities through which the underproduction is recognized and
 corrected". Its candidate proposition: "An organization can improve its
 immediate productivity by consuming the conditions of its continued
-productivity and governability." The added step is CLAIM-673's erosion of
+productivity and governability." The added step is [CLAIM-673](CLAIM-673.md)'s erosion of
 the capacity to govern, applied to the recognition of underproduction.

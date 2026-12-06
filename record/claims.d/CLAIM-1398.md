@@ -56,7 +56,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1808 CLAIM-1810 LIT-3524 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1257 CLAIM-656 CLAIM-1287 CLAIM-1268 — Proposed; the owner's and A's held neighbours -->
-<!-- inactive-ok-file: TERM-181 CLAIM-1400 CLAIM-1359 CLAIM-1357 ARG-264 LIT-3277 LIT-3268 — filed with this claim from the same exchange, Proposed or Deferred -->
+<!-- inactive-ok-file: CLAIM-1400 CLAIM-1359 CLAIM-1357 ARG-264 LIT-3277 LIT-3268 — filed with this claim from the same exchange, Proposed or Deferred -->
 
 # CLAIM-1398: Paperclip maximizing is already here, in which objectives may steer behaviour
 
@@ -210,7 +210,7 @@ Corroborates ([THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md), [NOTE-tmpdoxzt]
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §4 and A6 §4
 
 A5 §4 (ChatGPT) cites this as "an existing owner-authored thesis", with
-TERM-181, CLAIM-1443 and CLAIM-1704, attributions correct. It applies the
+[TERM-181](../terms.d/TERM-181.md), [CLAIM-1443](CLAIM-1443.md) and [CLAIM-1704](CLAIM-1704.md), attributions correct. It applies the
 claim to ad optimization: "The advertising example is particularly useful
 because the objective of the optimizer is not inherently objectionable."
 "The question is what that objective is permitted to govern." Its table

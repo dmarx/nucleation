@@ -31,9 +31,9 @@ complements:
 - CLAIM-tmpf5keq
 summary: >-
   A43 §2 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), on the owner's U30. CLAIM-tmpf5keq holds the creator's
+  2026-12-06), on the owner's U30. [CLAIM-tmpf5keq](CLAIM-tmpf5keq.md) holds the creator's
   standing over which advertisers they platform (the owner's U25);
-  CLAIM-1252 holds that standing constrains what may be optimized. The
+  [CLAIM-1252](CLAIM-1252.md) holds that standing constrains what may be optimized. The
   record held no claim that the viewer's and the creator's standings are
   independent conditions of one placement. A45 §7 adds that the two can
   conflict and lists the conflicts without resolving them. The wording is
@@ -60,7 +60,7 @@ A43 §6 writes the conditions as a set: for creator c and viewer v,
 A = P ∩ C_c ∩ V_v, the platform- and legally eligible advertisements, those
 the creator's policy authorizes and those the viewer's policy permits; "The
 auction then selects among advertisements belonging to all three sets"
-(CASE-tmpyx1pv).
+([CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)).
 
 ## What it leaves open
 

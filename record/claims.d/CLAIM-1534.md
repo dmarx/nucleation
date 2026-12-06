@@ -117,8 +117,8 @@ a particular creator or community possesses" (l.11420-11424), with a
 February 2025 Documented investigation of misleading supplement ads aimed
 at Vietnamese-speaking consumers; "Centralized screening and distributed
 community evaluation need not be alternatives" (l.11430), which is
-CLAIM-tmpt3kjd's ground. And the inadequate submissions can pay more to
-be seen, CLAIM-tmpmrmfy. A35 §10 carries the cost on to CLAIM-1528. No
+[CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md)'s ground. And the inadequate submissions can pay more to
+be seen, [CLAIM-tmpmrmfy](CLAIM-tmpmrmfy.md). A35 §10 carries the cost on to [CLAIM-1528](CLAIM-1528.md). No
 change proposed. The note is the assistant's (Claude, in this session),
 reporting A's (ChatGPT's) text; adopting what it reports is the owner's
 call.

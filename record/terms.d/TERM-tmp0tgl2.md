@@ -39,9 +39,9 @@ monopolizing the authority to confer."
 
 ## The job it does
 
-It names the positive arrangement CLAIM-tmp4lcfp and CLAIM-tmpkhxbu
-describe, against which alienated conferral (CLAIM-tmp2ul15) is the
-failure. Conferral is TERM-103's sense. A40 XI draws it as five layers:
+It names the positive arrangement [CLAIM-tmp4lcfp](../claims.d/CLAIM-tmp4lcfp.md) and [CLAIM-tmpkhxbu](../claims.d/CLAIM-tmpkhxbu.md)
+describe, against which alienated conferral ([CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)) is the
+failure. Conferral is [TERM-103](TERM-103.md)'s sense. A40 XI draws it as five layers:
 shared evidence commons, plural curators, publishers' authorized policies,
 commercial coordination ("Auction within authorized eligibility"), and
 independent constitutional safeguards ("Appeal, interoperability, exit,
@@ -54,7 +54,7 @@ Polycentric Governance of Complex Economic Systems", her Nobel lecture,
 which the record has read); A38: "The alternative to centralized allocation
 need not be atomized individual decision-making. It can be an ecology of
 overlapping, specialized and mutually constraining institutions." "Effective
-forkability", one of the properties' means, is TERM-tmpt6ba3.
+forkability", one of the properties' means, is [TERM-tmpt6ba3](TERM-tmpt6ba3.md).
 
 ## Limits
 

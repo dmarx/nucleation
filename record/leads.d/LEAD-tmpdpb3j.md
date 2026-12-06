@@ -23,7 +23,7 @@ summary: >-
   2026-12-06), on the owner's U33: compare communities that migrated
   between platforms successfully with those that did not, starting from
   Fiesler and Dym (2020), "Moving Across Lands" (unregistered; LEAD-
-  tmpcqu6f). It would carry CASE-411's open-source successions over to
+  tmpcqu6f). It would carry [CASE-411](../cases.d/CASE-411.md)'s open-source successions over to
   social communities. The wording is A's (ChatGPT, at A48 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -45,7 +45,7 @@ organizational succession rather than a concept specific to software."
 
 ## What it would settle
 
-Whether the relationships CLAIM-tmpku991 says must be reconstitutable are
+Whether the relationships [CLAIM-tmpku991](../claims.d/CLAIM-tmpku991.md) says must be reconstitutable are
 what separates the communities that survive migration, against the rival that
-platform-independent identity alone suffices; and whether CLAIM-617's
-judgments of succession appear in fandom migrations as they do in CASE-411.
+platform-independent identity alone suffices; and whether [CLAIM-617](../claims.d/CLAIM-617.md)'s
+judgments of succession appear in fandom migrations as they do in [CASE-411](../cases.d/CASE-411.md).

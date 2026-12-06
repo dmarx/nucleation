@@ -43,5 +43,5 @@ its evaluations to guide direct sponsorships and existing blocking
 controls. Full implementation, however, would depend on platforms
 supporting sufficiently granular pre-placement eligibility rules."
 
-The record format of CASE-tmprgpvb is stage 2. A38 also says
+The record format of [CASE-tmprgpvb](../cases.d/CASE-tmprgpvb.md) is stage 2. A38 also says
 "Implementation would require competition-law review."

@@ -15,7 +15,7 @@ summary: >-
   2026-12-06), on the owner's U33: one of seven questions A proposes
   "Rather than simply accumulating citations", with the literature A pairs
   it with. A says of it: "The last question may become the most important
-  constructive contribution of our manuscript." CASE-tmpyx1pv is A's
+  constructive contribution of our manuscript." [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) is A's
   construction of a yes. The wording is A's (ChatGPT, at A48 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
@@ -33,5 +33,5 @@ most important constructive contribution of our manuscript."
 A43 §12 sets out the two trajectories: "Community forms", "Attention
 aggregates", "Platform allocates", "Revenue reinforces platform authority",
 against "Community forms", "Trust enables delegation", "Collective capability
-develops", "Resources reproduce autonomy". CASE-tmpyx1pv is a construction of
+develops", "Resources reproduce autonomy". [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) is a construction of
 the second; nothing on the record shows it happening.

@@ -71,11 +71,11 @@ differently organized."
 
 ## On the record
 
-CLAIM-605 (Active): support that does the work has a withdrawal deadline
+[CLAIM-605](CLAIM-605.md) (Active): support that does the work has a withdrawal deadline
 after which the capacity does not return; here the capacity is the
 collection of evidence, and the "support" is generated explanation, which
-cannot do that work at all. CLAIM-1561 is the organizational route to the
-same loss; TERM-180 names what the loop erodes. CASE-172 holds the
+cannot do that work at all. [CLAIM-1561](CLAIM-1561.md) is the organizational route to the
+same loss; [TERM-180](../terms.d/TERM-180.md) names what the loop erodes. [CASE-172](../cases.d/CASE-172.md) holds the
 documented cuts, including IES's suspended multiyear studies.
 
 ## What it does not say

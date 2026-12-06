@@ -19,7 +19,7 @@ summary: >-
   A33 §20 and §11 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06): the row "Commercial, political and technological
   pressures interact | Compare cases exhibiting different combinations of
-  the three regimes", which would test CLAIM-tmpu3lwk's non-additivity.
+  the three regimes", which would test [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md)'s non-additivity.
   The wording is A's (ChatGPT, at A33 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -45,5 +45,5 @@ A measure of independent capability that is not a measure of output
 investigate the regimes themselves; A33 §20's row on political
 restrictions lists "funding, personnel, research topics, training and
 recovery after restrictions are lifted"), and cases that differ in which
-regimes act on comparable institutions. CASE-172 is one regime's case.
+regimes act on comparable institutions. [CASE-172](../cases.d/CASE-172.md) is one regime's case.
 None is specified in the exchange; the design is undone.

@@ -50,7 +50,7 @@ draws_on:
 - THEORY-151
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpu3lwk QUESTION-tmp4ltq5 CLAIM-tmpnz9ns — new, filed from the exchange "Contemporary Advertising Ecosystem" -->
+<!-- inactive-ok-file: CLAIM-tmpu3lwk CLAIM-tmpnz9ns — new, filed from the exchange "Contemporary Advertising Ecosystem" -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
 <!-- inactive-ok-file: LIT-1609 — Deferred; its introduction read on 2026-10-29 and cited in the note of that date for that part, nothing here rests on it -->
 
@@ -202,10 +202,10 @@ correction of the evaluation": the restructuring was justified by poor
 outcomes, yet IES produces the evidence about those outcomes, and the GAO
 "found that the Department of Education had not supplied analysis
 substantiating its chosen staffing level" (l.9967-9985). That is the
-question QUESTION-tmp4ltq5 files. A32 §9 makes this case the political
-regime of CLAIM-tmpu3lwk, and A32 §8 the ground of CLAIM-tmpnz9ns.
+question [QUESTION-tmp4ltq5](../questions.d/QUESTION-tmp4ltq5.md) files. A32 §9 makes this case the political
+regime of [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md), and A32 §8 the ground of [CLAIM-tmpnz9ns](../claims.d/CLAIM-tmpnz9ns.md).
 
-A proposed change, waiting on the owner: add CLAIM-727 to `illustrates`
+A proposed change, waiting on the owner: add [CLAIM-727](../claims.d/CLAIM-727.md) to `illustrates`
 for the IES particular. The note is the assistant's (Claude, in this
 session), reporting A's (ChatGPT's) text; adopting what it reports is the
 owner's call.

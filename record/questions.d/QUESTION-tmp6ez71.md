@@ -14,7 +14,7 @@ summary: >-
   2026-12-06), on the owner's U33: one of seven questions A proposes
   "Rather than simply accumulating citations", with the literature A pairs
   it with. It sets the instant recall of liquid democracy against
-  CLAIM-344 (Active: resolve is maintained organization, not slowness).
+  [CLAIM-344](../claims.d/CLAIM-344.md) (Active: resolve is maintained organization, not slowness).
   The wording is A's (ChatGPT, at A48 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -28,7 +28,7 @@ resolve? A48 pairs it with "Political representation, institutional
 governance", and §1 notes that Valsangiacomo (2021) asks "whether immediate
 revocability compromises representative continuity".
 
-CLAIM-344 holds that resolve is maintained organization; a representative
+[CLAIM-344](../claims.d/CLAIM-344.md) holds that resolve is maintained organization; a representative
 who can be withdrawn at any moment may be unable to hold a pursuit across
 the time it needs. A43 §8 answers the opposite danger, delegations that
 "become effectively permanent", with "Periodic review, straightforward

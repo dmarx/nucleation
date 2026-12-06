@@ -53,11 +53,11 @@ viability of the institutions producing and evaluating them must be measured sep
 
 ## Where the record stands
 
-- CLAIM-727 (Active): an actor's own judgment that it met an independently justified claim
+- [CLAIM-727](CLAIM-727.md) (Active): an actor's own judgment that it met an independently justified claim
   cannot always establish that it has. This claim is that point for verification passes.
-- CLAIM-404 (Active): an organization can be governed through the evidence its procedures
+- [CLAIM-404](CLAIM-404.md) (Active): an organization can be governed through the evidence its procedures
   receive. A provider that supplies the context of a review governs the review that way.
-- CLAIM-1443 (Proposed): optimization turns pathological by eroding its evaluators.
+- [CLAIM-1443](CLAIM-1443.md) (Proposed): optimization turns pathological by eroding its evaluators.
 
 ## What it does not say
 

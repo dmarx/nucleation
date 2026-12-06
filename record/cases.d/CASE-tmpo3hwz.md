@@ -60,6 +60,6 @@ monetized videos."
 It shows the form of the creator's authority: a bounded blocklist, not a
 choice of sponsors, and none at all on channels outside the Partner
 Program. It cannot show how often creators' work carries ads they would
-reject; A's proposed creator ledger (LEAD-tmpv6f5r) would make that
+reject; A's proposed creator ledger ([LEAD-tmpv6f5r](../leads.d/LEAD-tmpv6f5r.md)) would make that
 observable. The owner's U25 says the point the owner meant was display
 ads on webpages as well as YouTube; this case is the YouTube half only.

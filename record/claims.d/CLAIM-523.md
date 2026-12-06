@@ -518,6 +518,6 @@ commitments while losing the infrastructure required to make discrepancies
 from those commitments consequential." A18 adds a table of seven
 pathologies by what each impairs, and "**Knowledge without governing
 efficacy is compatible with substantial domination.**" The institutional
-mapping is CLAIM-tmpldzw9 (filed from A27); CLAIM-686 holds when failures
+mapping is [CLAIM-tmpldzw9](CLAIM-tmpldzw9.md) (filed from A27); [CLAIM-686](CLAIM-686.md) holds when failures
 of the three become domination. The assignment of each mechanism to an
 achievement is A's and asserted. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

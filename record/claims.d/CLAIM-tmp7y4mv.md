@@ -61,14 +61,14 @@ capacity to change them."
 
 ## Where the record stands
 
-- CLAIM-1246 (Active) is the reason for speed where waiting erodes the capacity to
-  transform; CLAIM-1294 (Proposed) the reason for caution. CLAIM-tmphwy4d holds the
+- [CLAIM-1246](CLAIM-1246.md) (Active) is the reason for speed where waiting erodes the capacity to
+  transform; [CLAIM-1294](CLAIM-1294.md) (Proposed) the reason for caution. [CLAIM-tmphwy4d](CLAIM-tmphwy4d.md) holds the
   coordinated component.
-- CLAIM-605 (Active) qualifies the gradual component: where the relied-on arrangement
-  substitutes for practice, a slow withdrawal is the riskier one (see CLAIM-tmpgnq7h and the
-  note of 2026-12-06 on CLAIM-605).
+- [CLAIM-605](CLAIM-605.md) (Active) qualifies the gradual component: where the relied-on arrangement
+  substitutes for practice, a slow withdrawal is the riskier one (see [CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md) and the
+  note of 2026-12-06 on [CLAIM-605](CLAIM-605.md)).
 
 ## What it does not say
 
 Which components fall in which class in any domain. A30's examples are illustrative, and
-LEAD-tmpo8hds is the lead for the indicators.
+[LEAD-tmpo8hds](../leads.d/LEAD-tmpo8hds.md) is the lead for the indicators.

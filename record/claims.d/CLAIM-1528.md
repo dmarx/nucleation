@@ -49,7 +49,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1530 — Proposed; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1216 THEORY-1839 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1528: Upstream assurance is shared capital: displacing it raises every producer's verification cost and draws down the reviewers' capacity
@@ -87,7 +86,7 @@ without them.
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §5–6
 
 A7 §5–6 (ChatGPT) restates this claim for the distribution of ads,
-citing only the owner's CLAIM-1530: "One medical editor reviewing an
+citing only the owner's [CLAIM-1530](CLAIM-1530.md): "One medical editor reviewing an
 advertisement could potentially protect a hundred thousand readers from
 each having to review it independently. The editor's assurance work
 functions as a shared epistemic resource." "**The disappearance of an

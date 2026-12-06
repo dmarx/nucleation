@@ -77,5 +77,5 @@ revise their pursuits". §18: operational, jurisdictional, relational,
 developmental and constitutional alignment, "a proposed decomposition, not an
 established Nucleation taxonomy". The §4 list divides the objects aligned
 with; this claim divides the organization's achievements; the §18 list
-overlaps both and CLAIM-1606. Whether the record wants a DISTINCTION binding
-them is the owner's call. CLAIM-tmp2ijiu files A's closing proposition.
+overlaps both and [CLAIM-1606](CLAIM-1606.md). Whether the record wants a DISTINCTION binding
+them is the owner's call. [CLAIM-tmp2ijiu](CLAIM-tmp2ijiu.md) files A's closing proposition.

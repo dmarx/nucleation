@@ -21,7 +21,7 @@ line:
 - distributed-agency
 summary: >-
   A15 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), scaling the owner's U11 (CLAIM-tmph55ee) to a collective:
+  2026-12-06), scaling the owner's U11 ([CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md)) to a collective:
   "I think there is a potentially useful reading of this phenomenon as
   organizationally induced collective akrasia." The wording is A's
   (ChatGPT, at A15 of the exchange "Contemporary Advertising Ecosystem");
@@ -48,19 +48,19 @@ dysfunctional arrangement. And unlike an individual trying to change their
 diet, a community may lack sufficiently organized authority over the
 environment producing its frustration."
 
-The term names the collective case of CLAIM-tmph55ee. It is stated in
-TERM-060's frustration: the maintained demands are not jointly realized
+The term names the collective case of [CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md). It is stated in
+[TERM-060](TERM-060.md)'s frustration: the maintained demands are not jointly realized
 under the collective's governance.
 
 ## Neighbours
 
-- CLAIM-1490's gluttony also needs no felt pleasure and can hold of
+- [CLAIM-1490](../claims.d/CLAIM-1490.md)'s gluttony also needs no felt pleasure and can hold of
   organizations. The difference is that gluttony is consumption outrunning
   countervailing concerns, whereas akrasia is an endorsed commitment
   displaced.
-- CLAIM-1496 distributes an addictive regime across person, feed and
+- [CLAIM-1496](../claims.d/CLAIM-1496.md) distributes an addictive regime across person, feed and
   institution.
-- DISTINCTION-011 separates a self-maintaining interest from an addictive
+- [DISTINCTION-011](../distinctions.d/DISTINCTION-011.md) separates a self-maintaining interest from an addictive
   regime. In akrasia, competing concerns keep their endorsement but lose
   efficacy.
 

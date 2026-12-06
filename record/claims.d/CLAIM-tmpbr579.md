@@ -32,7 +32,7 @@ rests_on:
 - CLAIM-tmp2ul15
 summary: >-
   A36 §3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), developing the owner's U25 (CLAIM-tmpf5keq): four separable
+  2026-12-06), developing the owner's U25 ([CLAIM-tmpf5keq](CLAIM-tmpf5keq.md)): four separable
   harms of ad placement, argued by the case in which every viewer knows ads
   are automated and the creator still objects. §4 separates consent from
   endorsement, and §12 separates involuntary patronage from exposure to
@@ -62,7 +62,7 @@ merely how their agency is perceived."
 | Governance displacement | The creator lacks sufficient authority over the resulting relationship |
 
 "Advertising disclaimers primarily address the first. They do not
-necessarily address the other three." A36 ties this to CLAIM-1252: the
+necessarily address the other three." A36 ties this to [CLAIM-1252](CLAIM-1252.md): the
 creator's concern "may constitute a constraint on which advertising
 relationships the intermediary is entitled to establish in the first
 place."
@@ -74,8 +74,8 @@ intermediary, of categories of relationship, of a particular advertiser,
 and "Reflective endorsement of that advertiser's activities". "The
 creator's participation in the first two does not establish the fifth."
 Under dependency, "Their participation is genuine, but it does not settle
-the question of the legitimacy of the arrangement" (compare CLAIM-682 on
-dominating dependence and CLAIM-1705 on endorsement not showing
+the question of the legitimacy of the arrangement" (compare [CLAIM-682](CLAIM-682.md) on
+dominating dependence and [CLAIM-1705](CLAIM-1705.md) on endorsement not showing
 provenance).
 
 ## Involuntary patronage is not exposure to disagreement (A36 §12)

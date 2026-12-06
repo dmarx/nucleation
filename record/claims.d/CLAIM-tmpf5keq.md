@@ -37,11 +37,11 @@ summary: >-
   ads and YouTube ads: both use creators "as a medium for platforming the
   message of advertisers" with no concern for the creator's standing over
   which advertisers they platform. A36 develops it into alienated conferral
-  (CLAIM-tmp2ul15) and four separable harms (CLAIM-tmpbr579). The claim is
+  ([CLAIM-tmp2ul15](CLAIM-tmp2ul15.md)) and four separable harms ([CLAIM-tmpbr579](CLAIM-tmpbr579.md)). The claim is
   the owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1252 CLAIM-1548 CLAIM-1810 THEORY-1647 — Proposed; the premise A invokes and the record's neighbours, cited as open -->
+<!-- inactive-ok-file: CLAIM-1252 — Proposed; the premise A invokes and the record's neighbours, cited as open -->
 
 # CLAIM-tmpf5keq: Display advertising ignores the creator's standing over which advertisers they platform
 
@@ -66,7 +66,7 @@ programmatic arrangement does not make that claim consequential.
 A36 takes the redirect as "a substantially more interesting comparison"
 and states the pathology as "the separation of the capacity to confer
 influence from the authority to determine upon whom that influence is
-conferred" (filed as CLAIM-tmp2ul15). Its §2 table sets "Publisher as
+conferred" (filed as [CLAIM-tmp2ul15](CLAIM-tmp2ul15.md)). Its §2 table sets "Publisher as
 participant" ("Selects commercial relationships", "Exercises positive
 patronage") against "Publisher as medium" ("Supplies opportunities for
 commercial exposure", "Primarily exercises restricted vetoes"). Its §7
@@ -74,13 +74,13 @@ records, from web search not checked here, that AdSense and YouTube let
 creators block advertiser URLs and categories and review ads after they
 run, and that affirmative approval of every advertiser before exposure is
 "Not the ordinary AdSense workflow" nor YouTube's. The difference between
-the two default rules is QUESTION-474's.
+the two default rules is [QUESTION-474](../questions.d/QUESTION-474.md)'s.
 
 A36 §10 makes the creator's policy a constraint on the auction, not a
 term in it: the eligible set A_i = {a ∈ A : P(a)=1, C_i(a)=1}, then
 a_i* ∈ argmax_{a ∈ A_i} V(a,i); "the publisher's authorized conditions
 delimit the feasible set. They are not merely weighted against revenue."
-That is CLAIM-1252's thesis (standing constrains what an agent may
+That is [CLAIM-1252](CLAIM-1252.md)'s thesis (standing constrains what an agent may
 optimize) applied, and it rests there.
 
 ## What it does not say

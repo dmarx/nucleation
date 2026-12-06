@@ -112,7 +112,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CASE-264 ARG-110 TERM-124 TERM-123 — filed with this claim, Proposed -->
-<!-- inactive-ok-file: CLAIM-671 CLAIM-428 CLAIM-603 CLAIM-669 CASE-256 CASE-257 TERM-083 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-671 CLAIM-428 CLAIM-669 CASE-256 CASE-257 TERM-083 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
 <!-- inactive-ok-file: LIT-2531 until 2027-02-13 — Unavailable; Goodin, whose principle the obligation clause is conditional on; ask again whether a lawful copy has appeared -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
@@ -283,7 +283,7 @@ relaying A's text.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §5
 
-A5 §5 (ChatGPT) applies the claim, with CLAIM-603, to creators and ad
+A5 §5 (ChatGPT) applies the claim, with [CLAIM-603](CLAIM-603.md), to creators and ad
 platforms: "The important point from CLAIM-690 is that the platform's
 reciprocal dependence on creators does not necessarily give creators
 meaningful authority over the relationship. YouTube needs creators.

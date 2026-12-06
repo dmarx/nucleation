@@ -55,11 +55,11 @@ considerations."
 
 ## Where the record stands
 
-- CLAIM-1198 (Proposed): conserve capabilities, not current performers. This claim adds that
+- [CLAIM-1198](CLAIM-1198.md) (Proposed): conserve capabilities, not current performers. This claim adds that
   conserving the capability needs its own funding once the performer's revenue goes.
-- CLAIM-690 (Proposed): who controls the terms sorts dependence. Discretionary public funding
+- [CLAIM-690](CLAIM-690.md) (Proposed): who controls the terms sorts dependence. Discretionary public funding
   keeps the terms with the scrutinized.
-- CLAIM-tmpb3a9g holds why maintenance is illegible to allocation by consumption.
+- [CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md) holds why maintenance is illegible to allocation by consumption.
 
 ## What it does not say
 

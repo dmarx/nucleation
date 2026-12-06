@@ -38,7 +38,7 @@ summary: >-
   candidate concepts. A states it as a principle without arguing the
   parity it rests on; the defeat condition names that gap. The owner's U25,
   the turn after, puts the point as the creator's standing over which
-  advertisers they platform, which is CLAIM-tmpf5keq (the owner's); this
+  advertisers they platform, which is [CLAIM-tmpf5keq](CLAIM-tmpf5keq.md) (the owner's); this
   claim is A's earlier, narrower version. The wording is A's (ChatGPT, at
   A35 of the exchange "Contemporary Advertising Ecosystem"); adopting it is
   the owner's call.
@@ -65,7 +65,7 @@ may have legitimate interests in determining which businesses their
 content supports. The platform's allocation of authority should recognize
 both."
 
-A35 §5 (l.11207-11220) gives the current controls (CASE-tmpo3hwz):
+A35 §5 (l.11207-11220) gives the current controls ([CASE-tmpo3hwz](../cases.d/CASE-tmpo3hwz.md)):
 "Creators possess some negative control over commercial associations.
 They do not generally exercise the same affirmative selection authority
 that characterizes direct sponsorship."
@@ -74,7 +74,7 @@ that characterizes direct sponsorship."
 
 The step from the advertiser's interest to the creator's is by analogy.
 What it needs is that the creator's work confers on the advertiser as the
-advertiser's money confers on the creator (CLAIM-tmp2ul15, the exchange's
+advertiser's money confers on the creator ([CLAIM-tmp2ul15](CLAIM-tmp2ul15.md), the exchange's
 "patronage both ways"); with that premise the parity follows for the
 interest, not yet for equal authority, since the roles differ, as A says.
 This is the assistant's reading (Claude, in this session).

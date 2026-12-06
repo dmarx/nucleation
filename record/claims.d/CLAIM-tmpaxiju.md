@@ -51,6 +51,6 @@ activity. Both can affect the realization of a pursuit."
 
 ## On the record
 
-CLAIM-tmpuhokx is the same point of interception in ordinary search.
-CLAIM-1537 (resolving a demand can conflict with reproducing a
+[CLAIM-tmpuhokx](CLAIM-tmpuhokx.md) is the same point of interception in ordinary search.
+[CLAIM-1537](CLAIM-1537.md) (resolving a demand can conflict with reproducing a
 monetizable one) bears on which transitions a commercial curator offers.

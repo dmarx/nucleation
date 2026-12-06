@@ -35,7 +35,7 @@ complements:
 - CLAIM-tmpb3a9g
 summary: >-
   A14 §10 and A15 §2 of the exchange "Contemporary Advertising Ecosystem"
-  (ChatGPT, 2026-12-06), on the owner's U11 (CLAIM-tmph55ee): "Markets
+  (ChatGPT, 2026-12-06), on the owner's U11 ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)): "Markets
   tend to register realized transactions. Advertising platforms register
   realized engagement. Neither necessarily registers the pursuits that
   agents failed to realize because their resources were recruited
@@ -44,7 +44,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1003 CLAIM-1430 CLAIM-1531 ARG-088 CLAIM-523 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1003 CLAIM-1430 CLAIM-1531 ARG-088 — Proposed; entries this filing cites as open -->
 
 # CLAIM-tmpos9x7: Allocation that registers realized consumption cannot register frustrated pursuits
 
@@ -73,7 +73,7 @@ mistaken for their undesirability."
 - A18 §III, "The economic illegibility of frustrated volition", restates
   the reading-and-scrolling example and adds: "The environment generates
   behavior that subsequently serves as justification for reproducing the
-  environment." That loop is CLAIM-tmpmmumn.
+  environment." That loop is [CLAIM-tmpmmumn](CLAIM-tmpmmumn.md).
 - A18 XII-3 offers it as a candidate: "Resource-allocation mechanisms
   responsive to realized consumption can systematically underrepresent the
   significance of pursuits whose realization is frustrated by the
@@ -83,20 +83,20 @@ All are restatements and are cited, not refiled.
 
 ## Where the record stands
 
-- CLAIM-1003 has the same shape for inquiry: a question nobody formulates
+- [CLAIM-1003](CLAIM-1003.md) has the same shape for inquiry: a question nobody formulates
   leaves no recorded failure to answer it. This claim applies it to
   pursuits.
-- CLAIM-1430 says revealed demand fails as evidence once shaped. CLAIM-1531
+- [CLAIM-1430](CLAIM-1430.md) says revealed demand fails as evidence once shaped. [CLAIM-1531](CLAIM-1531.md)
   says revealed demand is an insufficient measure of the value of
   consumption.
-- ARG-088 records Scalco and colleagues' point that latent demand cannot
+- [ARG-088](../arguments.d/ARG-088.md) records Scalco and colleagues' point that latent demand cannot
   be detected.
-- CLAIM-tmpb3a9g (another segment's) says the same of maintenance whose
+- [CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md) (another segment's) says the same of maintenance whose
   outputs are not consumed.
 - A14 calls the distinction between possessing a concern and possessing
   the practical authority to realize it a Nucleation distinction, but
-  cites no code for it. The nearest are CLAIM-523 (volitional efficacy)
-  and CLAIM-534 (realization as governance frustration).
+  cites no code for it. The nearest are [CLAIM-523](CLAIM-523.md) (volitional efficacy)
+  and [CLAIM-534](CLAIM-534.md) (realization as governance frustration).
 
 ## What it does not say
 

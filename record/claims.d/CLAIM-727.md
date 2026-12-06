@@ -224,7 +224,7 @@ self-certifying".
 
 Bearing: faithful applications. A21 §12 adds a distinction of levels
 (operational against constitutional openness) that this claim implies
-but does not name. A23 §X is held more closely by CLAIM-1658 (a service
+but does not name. A23 §X is held more closely by [CLAIM-1658](CLAIM-1658.md) (a service
 that supplies the means of its own evaluation), noted the same day.
 
 Earlier in the exchange, A17 §10 (exchange l.5313-5321) gives this claim a

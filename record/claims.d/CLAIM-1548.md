@@ -140,4 +140,4 @@ recognizing what they are owed. And recognizing what they are owed is not
 equivalent to granting those claims practical authority." A's reading of
 affective integration as being modelled for engagement is thinner than
 this claim's (what becomes significant to the whole and what it is
-disposed toward); the test A proposes is CLAIM-1252's. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
+disposed toward); the test A proposes is [CLAIM-1252](CLAIM-1252.md)'s. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

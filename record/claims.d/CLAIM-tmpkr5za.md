@@ -40,7 +40,7 @@ uses:
 summary: >-
   A30 §VII of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), "A formal criterion for deciding when incrementalism is
-  adequate", built on TERM-167. The state z_t and the set R(z_t; B, T) are
+  adequate", built on [TERM-167](../terms.d/TERM-167.md). The state z_t and the set R(z_t; B, T) are
   sketched and not defined further. The wording is A's (ChatGPT, at A30 of
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
@@ -51,7 +51,7 @@ summary: >-
 
 ## The claim
 
-A30 §VII takes TERM-167's reorganization viability kernel as its starting point and writes
+A30 §VII takes [TERM-167](../terms.d/TERM-167.md)'s reorganization viability kernel as its starting point and writes
 the institutional state as z_t = (x_t, g_t, c_t): x_t "the productive and economic
 organization", g_t "its governing relationships", c_t "the capabilities available for
 independently investigating, contesting and reorganizing it". It defines R(z_t; B, T) "as
@@ -68,12 +68,12 @@ feasible?**"
 
 ## Where the record stands
 
-- TERM-167 (Proposed) defines the kernel for a family of contingencies, a budget and a
+- [TERM-167](../terms.d/TERM-167.md) (Proposed) defines the kernel for a family of contingencies, a budget and a
   deadline; this claim turns it into a test for reforms.
-- CLAIM-684 (Proposed): the burden of justification rises with the size and irreversibility
+- [CLAIM-684](CLAIM-684.md) (Proposed): the burden of justification rises with the size and irreversibility
   of a durable narrowing. This claim is that burden made a criterion for reforms.
 
 ## What it does not say
 
-How to compute the set. A30 gives no construction of R, and the gap is the one TERM-167
+How to compute the set. A30 gives no construction of R, and the gap is the one [TERM-167](../terms.d/TERM-167.md)
 leaves: the declared family of alternatives does the work.

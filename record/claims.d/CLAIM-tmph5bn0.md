@@ -52,11 +52,11 @@ future relationships."
 
 ## Where the record stands
 
-- CLAIM-673 (Active): an arrangement can erode the capacity to govern it; that erosion is
+- [CLAIM-673](CLAIM-673.md) (Active): an arrangement can erode the capacity to govern it; that erosion is
   what autonomy protection would examine.
-- CLAIM-1813 (Proposed): autonomy as governance of susceptibility, distinct from agency.
-- TERM-130 (Proposed), protected contestability, is one of A's eight principles by name.
-- LEAD-tmpwft6l is the lead for the assessment this would need.
+- [CLAIM-1813](CLAIM-1813.md) (Proposed): autonomy as governance of susceptibility, distinct from agency.
+- [TERM-130](../terms.d/TERM-130.md) (Proposed), protected contestability, is one of A's eight principles by name.
+- [LEAD-tmpwft6l](../leads.d/LEAD-tmpwft6l.md) is the lead for the assessment this would need.
 
 ## What it does not say
 

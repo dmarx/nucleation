@@ -115,12 +115,12 @@ Advertising introduces another criterion: the advertiser's willingness to
 pay for exposure during that inquiry"; the pathology "emerges when the
 authority delegated for the first purpose becomes difficult to
 distinguish from the authority exercised for the second". A cites
-CLAIM-1525 for it (under the label "Curatorial objective inversion", not
+[CLAIM-1525](CLAIM-1525.md) for it (under the label "Curatorial objective inversion", not
 that claim's title), not this claim, which is closer: the engine's own
 ranking set against its users. A grants that Google's Ad Rank weighs
 quality and relevance with the bid (l.11059). A adds three mechanisms
-this claim does not name: intention interception (CLAIM-tmpuhokx), the
-toll on demand others produced (CLAIM-tmpie7zi), and commercial selection
-of the step after an AI answer (CLAIM-tmpaxiju). No change proposed. The
+this claim does not name: intention interception ([CLAIM-tmpuhokx](CLAIM-tmpuhokx.md)), the
+toll on demand others produced ([CLAIM-tmpie7zi](CLAIM-tmpie7zi.md)), and commercial selection
+of the step after an AI answer ([CLAIM-tmpaxiju](CLAIM-tmpaxiju.md)). No change proposed. The
 note is the assistant's (Claude, in this session), reporting A's
 (ChatGPT's) text; adopting what it reports is the owner's call.

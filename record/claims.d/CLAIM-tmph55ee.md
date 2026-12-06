@@ -43,13 +43,13 @@ summary: >-
   that is suroounded by junk food, my opportunity to engage my endorsed
   pursuit process is short circuited by the immediacy of availability of
   options that I'm predisposed to consume." Filed in the owner's voice. A14
-  and A15 build on it and credit it. How it stands to CLAIM-437's
+  and A15 build on it and credit it. How it stands to [CLAIM-437](CLAIM-437.md)'s
   vocabulary is filed as two alternatives: alternative (a), a second sense
-  of wanting, DISTINCTION-tmp4ara4; alternative (b), a revision of
-  CLAIM-437's vocabulary, the note of 2026-12-06 on CLAIM-437.
+  of wanting, [DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md); alternative (b), a revision of
+  [CLAIM-437](CLAIM-437.md)'s vocabulary, the note of 2026-12-06 on [CLAIM-437](CLAIM-437.md).
 ---
 
-<!-- inactive-ok-file: CLAIM-437 CLAIM-447 CLAIM-1518 CLAIM-1484 CLAIM-1288 CLAIM-484 CLAIM-655 — Proposed; the claims this one rests on or sits beside -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-447 CLAIM-1518 CLAIM-1288 CLAIM-484 CLAIM-655 — Proposed; the claims this one rests on or sits beside -->
 
 # CLAIM-tmph55ee: An environment of immediately available options short-circuits an endorsed pursuit
 
@@ -80,7 +80,7 @@ opportunities for realization" (A14 opening). "**The environment
 establishes a distribution of opportunities that need not reflect the
 agent's distribution of priorities.**" (A14 §1). On timing (A14 §2): "It
 can recruit activity before the health pursuit has an opportunity to
-organize that activity." A14 §3 ties it to CLAIM-1518's
+organize that activity." A14 §3 ties it to [CLAIM-1518](CLAIM-1518.md)'s
 A_i(a) = Σ_x p_i(x) K_i(a | x, c): the system changes the encounter
 distribution p_i and leaves the response dispositions K_i in place.
 "Manipulation of the agent's internal priorities is not necessary.
@@ -96,42 +96,42 @@ frustration of volition**: An agent can retain its endorsed pursuits and
 exercise substantial agency while its encounter environment
 systematically facilitates competing consummatory processes, impairing
 the realization of its pursuits without transforming its underlying
-commitments." A18 XII-2 repeats it as a candidate, "Extends CLAIM-437,
-CLAIM-1518 and CLAIM-534", without crediting U11. Both are restatements of
+commitments." A18 XII-2 repeats it as a candidate, "Extends [CLAIM-437](CLAIM-437.md),
+[CLAIM-1518](CLAIM-1518.md) and [CLAIM-534](CLAIM-534.md)", without crediting U11. Both are restatements of
 this claim, which is the owner's. They are not refiled.
 
 ## Where the record stands
 
-- CLAIM-1518 holds the ecological reorganization with K fixed. It does not
+- [CLAIM-1518](CLAIM-1518.md) holds the ecological reorganization with K fixed. It does not
   say that the reorganization can frustrate an endorsed pursuit. This
   claim adds that.
-- CLAIM-447 separates model-based wanting, which ranks predicted futures,
+- [CLAIM-447](CLAIM-447.md) separates model-based wanting, which ranks predicted futures,
   from cue-triggered wanting. The owner's "want to be healthy" is the
   first, and the pull of junk food is mostly the second, with liking.
   A14 marks this itself: "Eating junk food can involve its own immediate
   wanting ... That does not make it equivalent to the more enduring
   pursuit of health."
-- CLAIM-484 calls internal conflict a gap between a motive's precedence
+- [CLAIM-484](CLAIM-484.md) calls internal conflict a gap between a motive's precedence
   and the authority the organization grants it. This claim says an
   environment can widen that gap from outside.
-- CLAIM-1288 has the same shape on a budget: immediate demands consume the
+- [CLAIM-1288](CLAIM-1288.md) has the same shape on a budget: immediate demands consume the
   capacity to prevent future ones.
-- CLAIM-655 moves measured demand with no taste changing by reweighting
+- [CLAIM-655](CLAIM-655.md) moves measured demand with no taste changing by reweighting
   users. This claim does it by reweighting opportunities.
 
 ## The gap the assistant fills
 
-The claim does not say which process "want" names in CLAIM-437's terms.
-CLAIM-437 makes 'wanting' salience relative to the pursuit process, which
-is Berridge's incentive salience. CLAIM-438 (Active) says the potential
+The claim does not say which process "want" names in [CLAIM-437](CLAIM-437.md)'s terms.
+[CLAIM-437](CLAIM-437.md) makes 'wanting' salience relative to the pursuit process, which
+is Berridge's incentive salience. [CLAIM-438](CLAIM-438.md) (Active) says the potential
 tracks that wanting. The pull U11 calls "predisposed to consume" mixes
 cue-triggered wanting with liking. Two readings are filed, marked as
 alternatives:
 
-- **alternative (a):** DISTINCTION-tmp4ara4 treats this as a second sense
-  of wanting beside CLAIM-437's.
-- **alternative (b):** the note of 2026-12-06 on CLAIM-437 proposes
-  revising CLAIM-437's vocabulary.
+- **alternative (a):** [DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md) treats this as a second sense
+  of wanting beside [CLAIM-437](CLAIM-437.md)'s.
+- **alternative (b):** the note of 2026-12-06 on [CLAIM-437](CLAIM-437.md) proposes
+  revising [CLAIM-437](CLAIM-437.md)'s vocabulary.
 
 The lead leans (a). The owner chooses. This paragraph is in the
 assistant's voice (Claude, in this session); adopting it is the owner's
@@ -143,6 +143,6 @@ call.
   endorsed pursuits are always right.
 - It does not say that the community's "want" is a single endorsed
   ordering. How a community endorses anything is left open; see
-  TERM-tmpr1bu8.
+  [TERM-tmpr1bu8](../terms.d/TERM-tmpr1bu8.md).
 - It does not say that A13's reading was the record's mistake. A13
-  restated CLAIM-437 and CLAIM-438 as filed (see the note on CLAIM-437).
+  restated [CLAIM-437](CLAIM-437.md) and [CLAIM-438](CLAIM-438.md) as filed (see the note on [CLAIM-437](CLAIM-437.md)).

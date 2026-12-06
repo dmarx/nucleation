@@ -60,12 +60,12 @@ authorization."
 
 ## Where the record stands
 
-- CLAIM-1800 (Proposed): the same intervention can be permissible when authorized and not
+- [CLAIM-1800](CLAIM-1800.md) (Proposed): the same intervention can be permissible when authorized and not
   when not. This claim applies it to a delegation whose purpose fixes what it authorizes.
-- CLAIM-1608 (Proposed), specification capture, and CLAIM-1367 (Proposed), a ranking
-  optimized against its users, are the nearest held mechanisms. TERM-181 (Proposed),
+- [CLAIM-1608](CLAIM-1608.md) (Proposed), specification capture, and [CLAIM-1367](CLAIM-1367.md) (Proposed), a ranking
+  optimized against its users, are the nearest held mechanisms. [TERM-181](../terms.d/TERM-181.md) (Proposed),
   optimization jurisdiction, is the concept A30 invokes for the boundary.
-- CLAIM-tmp0dwr1 holds the effect on which questions get asked; LEAD-tmp3yjeb is the test.
+- [CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md) holds the effect on which questions get asked; [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) is the test.
 
 ## What it does not say
 

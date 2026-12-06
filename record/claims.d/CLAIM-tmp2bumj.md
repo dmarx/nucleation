@@ -31,7 +31,7 @@ bears_on:
 - QUESTION-tmp5hb2f
 summary: >-
   A43 §7 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), on the owner's U30; A46 §19.6 restates it. CLAIM-1453 lists
+  2026-12-06), on the owner's U30; A46 §19.6 restates it. [CLAIM-1453](CLAIM-1453.md) lists
   "fund inquiry outside the criteria it questions" among a governing
   platform's requirements; this claim is a mechanism for advertising
   assurance. A does not name the familiar analogue, rating agencies paid

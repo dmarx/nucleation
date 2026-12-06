@@ -56,7 +56,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-202 — Proposed; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-1532 CLAIM-1542 TERM-202 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1532 CLAIM-1542 TERM-200 — filed from the same exchange, Proposed, Open or Deferred -->
 
 # DISTINCTION-009: Quality assurance decides what is available; curation favours some of what is available
 
@@ -85,11 +85,11 @@ observe, which is its defeater.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §2 and A8 §3
 
-A7 §2 (ChatGPT) cites this distinction and TERM-202 for a different point:
+A7 §2 (ChatGPT) cites this distinction and [TERM-202](../terms.d/TERM-202.md) for a different point:
 "**Admission can communicate that something has passed a threshold of
 scrutiny without communicating that it is recommended.** This is precisely
-the distinction already drawn in Nucleation's TERM-202 and
-DISTINCTION-009." ARG-tmp9zsi0 narrows the citation: the distinction
+the distinction already drawn in Nucleation's [TERM-202](../terms.d/TERM-202.md) and
+DISTINCTION-009." [ARG-tmp9zsi0](../arguments.d/ARG-tmp9zsi0.md) narrows the citation: the distinction
 carries admission without endorsement, not what admission signals to an
 audience.
 

@@ -25,8 +25,8 @@ summary: >-
   hypothesis: "The open-source community may want sustainable
   infrastructure while continually reproducing an environment that
   favors novelty consumption and production." It would test
-  CLAIM-tmpb3a9g in open source and is the open-source case of the
-  owner's CLAIM-tmph55ee (an environment of immediately available options
+  [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) in open source and is the open-source case of the
+  owner's [CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md) (an environment of immediately available options
   short-circuits an endorsed pursuit). Stage idea; the first design below
   is the assistant's. The question is A's (ChatGPT, at A21 of the exchange
   "Contemporary Advertising Ecosystem"), and the design is the

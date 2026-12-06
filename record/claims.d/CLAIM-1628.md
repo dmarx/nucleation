@@ -60,7 +60,7 @@ summary: >-
 
 <!-- inactive-ok-file: TERM-180 CLAIM-1813 — Proposed or new; cited in the note of 2026-12-06 -->
 
-<!-- inactive-ok-file: CLAIM-624 TERM-180 CLAIM-1456 CLAIM-1355 CLAIM-1449 CLAIM-1611 — Proposed; the duty of answerability, the constitutional-capability term and the claims on assisted capacity and memory, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 CLAIM-1456 CLAIM-1355 CLAIM-1449 CLAIM-1611 — Proposed; the duty of answerability, the constitutional-capability term and the claims on assisted capacity and memory, cited with their standing -->
 
 # CLAIM-1628: The capacities support must preserve are the governing ones
 
@@ -152,8 +152,8 @@ U14: "An arrangement can expand a collective's productive capabilities
 while displacing the capabilities through which it governs the conditions
 of their realization, thereby increasing effective agency without
 increasing autonomy." A18 §XII restates it as its fourth proposition. It
-is this claim with TERM-180 and CLAIM-673, applied to publishers, readers
+is this claim with [TERM-180](../terms.d/TERM-180.md) and [CLAIM-673](CLAIM-673.md), applied to publishers, readers
 and investigative journalism ("It can be a deterioration of society's
 constitutional capabilities"), and is not filed separately. What A adds is
-the agency/autonomy reading of the result (CLAIM-1813). No change
+the agency/autonomy reading of the result ([CLAIM-1813](CLAIM-1813.md)). No change
 proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

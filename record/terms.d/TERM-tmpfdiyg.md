@@ -20,8 +20,8 @@ line:
 - dependence-and-domination
 summary: >-
   A9's "candidate synthesis" in the exchange "Contemporary Advertising
-  Ecosystem" (ChatGPT, 2026-12-06), on the owner's U8 (CLAIM-tmp406qi): "I
-  would consider this a candidate concept for the record." LEAD-tmpth0ig
+  Ecosystem" (ChatGPT, 2026-12-06), on the owner's U8 ([CLAIM-tmp406qi](../claims.d/CLAIM-tmp406qi.md)): "I
+  would consider this a candidate concept for the record." [LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md)
   carries A9's hypothesis. The wording is A's (ChatGPT, at A9 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
@@ -42,15 +42,15 @@ or reciprocally direct those influences."
 
 It gathers A9's four shifts: weakening endogenous selection, strengthening
 exogenous selection, weakening collective observability
-(CLAIM-tmp7ihy1), and strengthening external feedback (CLAIM-1706,
-CLAIM-1484).
+([CLAIM-tmp7ihy1](../claims.d/CLAIM-tmp7ihy1.md)), and strengthening external feedback ([CLAIM-1706](../claims.d/CLAIM-1706.md),
+[CLAIM-1484](../claims.d/CLAIM-1484.md)).
 
 Its normative side: "The desirable alternative would not necessarily be
 impermeable communities. It would be communities capable of **governing
 their own permeability**." And: "autonomy does not require independence
 from external influence. It requires meaningful participation in governing
 the relationships through which external influence acquires efficacy."
-That is CLAIM-1813's autonomy and TERM-237's attentional autonomy, carried
+That is [CLAIM-1813](../claims.d/CLAIM-1813.md)'s autonomy and [TERM-237](TERM-237.md)'s attentional autonomy, carried
 to an organization's boundary.
 
 ## Hypothesis
@@ -61,7 +61,7 @@ capable of detecting, contesting and correcting harmful influence
 campaigns." It is to be weighed against "the benefits of relevant
 advertising, centralized fraud detection and the possibility that local
 intermediaries themselves exercise oppressive or exclusionary control."
-LEAD-tmpth0ig carries it.
+[LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md) carries it.
 
 ## What it does not say
 

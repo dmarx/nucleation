@@ -38,11 +38,11 @@ grounds:
 summary: >-
   A43 §9 and A45 §11 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06): A43 on the owner's U30, A45 on the owner's U31.
-  It applies effective forkability (TERM-tmpt6ba3, from earlier in the
+  It applies effective forkability ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md), from earlier in the
   exchange) to the delegation network of the liquid-democratic design
-  (CASE-tmpyx1pv). The record held identity carried by causal transmission
-  (CLAIM-615), judgments of succession that help make it (CLAIM-617),
-  eleven open-source successions (CASE-411), and among CLAIM-1453's
+  ([CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)). The record held identity carried by causal transmission
+  ([CLAIM-615](CLAIM-615.md)), judgments of succession that help make it ([CLAIM-617](CLAIM-617.md)),
+  eleven open-source successions ([CASE-411](../cases.d/CASE-411.md)), and among [CLAIM-1453](CLAIM-1453.md)'s
   requirements "represent and maintain routes to alternative
   arrangements"; it held no claim that a governance network's portability
   is its reconstitutability. The wording is A's (ChatGPT, at A43 and A45
@@ -83,5 +83,5 @@ achievement is the **reachability of alternative organizations**."
 ## What it leaves open
 
 How portability is reconciled with participants' consent and privacy is
-asserted, not designed. LEAD-tmpdpb3j would study what lets communities
-survive migration; QUESTION-tmpgjhf0 asks it.
+asserted, not designed. [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md) would study what lets communities
+survive migration; [QUESTION-tmpgjhf0](../questions.d/QUESTION-tmpgjhf0.md) asks it.

@@ -46,7 +46,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1527 CLAIM-1502 QUESTION-281 — Proposed or Open; entries this filing rests on or bears on -->
+<!-- inactive-ok-file: CLAIM-1527 CLAIM-1502 — Proposed or Open; entries this filing rests on or bears on -->
 
 # CLAIM-tmp42j84: Influence that bypasses a community's curatorial relations can disindividuate it as an agent while leaving its members in place
 
@@ -70,14 +70,14 @@ minds."
 
 ## Where the record stands
 
-It rests on CLAIM-1527 (curation may be constitutive of a collective's
-identity) and CLAIM-1502 (curation as cultural individuation), both
-Proposed, as A11 says. QUESTION-281 asks by which transitions the
+It rests on [CLAIM-1527](CLAIM-1527.md) (curation may be constitutive of a collective's
+identity) and [CLAIM-1502](CLAIM-1502.md) (curation as cultural individuation), both
+Proposed, as A11 says. [QUESTION-281](../questions.d/QUESTION-281.md) asks by which transitions the
 distinctions individuation needs come and go; this is a candidate route
 of loss.
 
 ## Gap
 
 No observable is named for an organization's declining capacity "to
-function as an organized perspective". DISTINCTION-tmpw7ebr's test of
+function as an organized perspective". [DISTINCTION-tmpw7ebr](../distinctions.d/DISTINCTION-tmpw7ebr.md)'s test of
 whether outside parties must deal with the group as a unit is the nearest.

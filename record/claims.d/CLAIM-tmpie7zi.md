@@ -31,7 +31,7 @@ summary: >-
   A35 §3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), and A35 §X's fifth candidate concept, "commercially
   mediated relational tolls". A relates it to the exchange's alienated
-  conferral, CLAIM-tmp2ul15. Like the rest of A35 §§1-4 it is about search
+  conferral, [CLAIM-tmp2ul15](CLAIM-tmp2ul15.md). Like the rest of A35 §§1-4 it is about search
   ads, where the owner's U25 says display ads were meant. The wording is
   A's (ChatGPT, at A35 of the exchange "Contemporary Advertising
   Ecosystem"); adopting it is the owner's call.
@@ -62,10 +62,10 @@ organizational work."
 
 ## On the record
 
-CLAIM-1567 (an activity can make itself indispensable by producing the
+[CLAIM-1567](CLAIM-1567.md) (an activity can make itself indispensable by producing the
 demand it relieves) is the converse: there the activity makes the demand;
 here another process made it and the intermediary taxes its delivery.
-CLAIM-tmpuhokx is the searcher's side of the same interception.
+[CLAIM-tmpuhokx](CLAIM-tmpuhokx.md) is the searcher's side of the same interception.
 
 ## What it does not say
 

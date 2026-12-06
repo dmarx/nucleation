@@ -42,7 +42,7 @@ summary: >-
   A5 of the exchange "Contemporary Advertising Ecosystem"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-364 CLAIM-1430 QUESTION-084 — Proposed or Open; the held neighbours -->
+<!-- inactive-ok-file: CLAIM-364 CLAIM-1430 — Proposed or Open; the held neighbours -->
 
 # CLAIM-tmp8dhf2: An arrangement can keep the observable consequences of an endorsement while removing the evaluative act that would warrant reading them as one
 

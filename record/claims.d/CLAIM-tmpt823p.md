@@ -31,10 +31,10 @@ complements:
 - CLAIM-tmpmflkg
 summary: >-
   A39 §3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), on the owner's democracy analogy (CLAIM-tmpmflkg): delegation
-  versus alienation is a continuum crossed by success. It extends CLAIM-277's
+  2026-12-06), on the owner's democracy analogy ([CLAIM-tmpmflkg](CLAIM-tmpmflkg.md)): delegation
+  versus alienation is a continuum crossed by success. It extends [CLAIM-277](CLAIM-277.md)'s
   loop (early advantage, influence, grants) from trust to representation,
-  and CLAIM-1712's delegation/relinquishment contrast from a moment to a
+  and [CLAIM-1712](CLAIM-1712.md)'s delegation/relinquishment contrast from a moment to a
   trajectory. The wording is A's (ChatGPT, at A39 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -64,10 +64,10 @@ deliberate collusion".
 
 ## Where the record stands
 
-CLAIM-277 names the same loop for trust ("This is how a system might
+[CLAIM-277](CLAIM-277.md) names the same loop for trust ("This is how a system might
 develop both well-calibrated expertise and undeserved authority").
-CLAIM-1631 (operational standing from repetition alone) is the mechanism by
-which reliance becomes standing. CLAIM-1712 holds the static contrast.
+[CLAIM-1631](CLAIM-1631.md) (operational standing from repetition alone) is the mechanism by
+which reliance becomes standing. [CLAIM-1712](CLAIM-1712.md) holds the static contrast.
 
 ## Gap
 

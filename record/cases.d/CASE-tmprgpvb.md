@@ -53,7 +53,7 @@ composable information resource than a territorially exclusive market."
 ## Design principles against concentration (A38 §4)
 
 Non-exclusivity, composability, open standards, portable assessments,
-independent appeals, effective forkability (TERM-tmpt6ba3), commercial
+independent appeals, effective forkability ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md)), commercial
 separation, conflict-of-interest protections. "The underlying principle is
 that successful evaluation should earn influence without automatically
 acquiring constitutional authority over competing evaluators."
@@ -61,5 +61,5 @@ acquiring constitutional authority over competing evaluators."
 ## What it cannot show
 
 It is stipulated: it shows the arrangement is coherent, not that pools so
-built resist the concentration loop A38 §4 draws (CLAIM-tmpt823p). A
+built resist the concentration loop A38 §4 draws ([CLAIM-tmpt823p](../claims.d/CLAIM-tmpt823p.md)). A
 notes the likeness to the record's own architecture.

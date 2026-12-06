@@ -120,5 +120,5 @@ complained of. … Its deterioration does not remove people's moral
 standing. It can impair the institutional realization of that standing."
 A19 §8 adds the temporal side: a claim keeps its standing when attention
 moves on, while the ability to obtain redress depends on salience
-(CLAIM-tmpw60tr). Both are applications in A's voice that support the
+([CLAIM-tmpw60tr](../claims.d/CLAIM-tmpw60tr.md)). Both are applications in A's voice that support the
 term's "resource-bounded" clause. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

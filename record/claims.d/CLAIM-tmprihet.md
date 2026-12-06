@@ -39,7 +39,6 @@ summary: >-
   consents), recorded in the body. The claim is the owner's; the
   statement's wording is the filing's.
 ---
-<!-- inactive-ok-file: QUESTION-084 — Open; cited as open -->
 
 # CLAIM-tmprihet: Automated ad placement makes creators platform advertisers they would not endorse, while placement can still be read as endorsement
 

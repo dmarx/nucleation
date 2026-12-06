@@ -13,7 +13,7 @@ line:
 summary: >-
   A14's closing "three questions" in the exchange "Contemporary
   Advertising Ecosystem" (ChatGPT, 2026-12-06), on the owner's U11
-  (CLAIM-tmph55ee): "1. What does an agent want? 2. What is an agent
+  ([CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md)): "1. What does an agent want? 2. What is an agent
   predisposed to consume? 3. How is the environment organized to determine
   which of those processes acquires practical efficacy? The third question
   is fundamentally a question of governance." The wording is A's (ChatGPT,
@@ -27,11 +27,11 @@ summary: >-
 
 ## Why it is asked
 
-CLAIM-tmph55ee says an environment can short-circuit an endorsed pursuit
+[CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md) says an environment can short-circuit an endorsed pursuit
 without changing it. That leaves open which features of an environment
 decide the outcome between the two. A14 names candidates: "requirements
 for coordination, effort, time and environmental support". Under
-DISTINCTION-tmp4ara4's alternative (a), the question is which sense of
+[DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md)'s alternative (a), the question is which sense of
 wanting a given environment favours.
 
 A14 continues: "distributed curation may historically have provided part
@@ -42,11 +42,11 @@ consumes, but **whose wanting governs what society becomes.**"
 
 ## What would answer it
 
-- A model in CLAIM-1518's notation, A_i(a) = Σ_x p_i(x) K_i(a | x, c), in
+- A model in [CLAIM-1518](../claims.d/CLAIM-1518.md)'s notation, A_i(a) = Σ_x p_i(x) K_i(a | x, c), in
   which the endorsed pursuit's activities need coordination over time and
   the competing consumption does not, showing which features of p_i shift
   efficacy between them.
 - Or a study varying immediacy and coordination cost with endorsed
   priorities held fixed.
 
-CLAIM-523's volitional efficacy is the achievement in question.
+[CLAIM-523](../claims.d/CLAIM-523.md)'s volitional efficacy is the achievement in question.

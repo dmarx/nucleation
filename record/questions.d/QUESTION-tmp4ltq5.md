@@ -40,15 +40,15 @@ warranted if the evaluative process is inadequate. But it can also weaken
 the ability to determine whether the former has succeeded." Its instance
 is the Institute of Education Sciences, cut while the Department's
 restructuring was justified by poor outcomes; see the note of 2026-12-06
-on CASE-172.
+on [CASE-172](../cases.d/CASE-172.md).
 
 ## What bears on it
 
-CLAIM-727 (Active): authority over a decision is not authority over the
+[CLAIM-727](../claims.d/CLAIM-727.md) (Active): authority over a decision is not authority over the
 conditions of its challenge, and where an actor controls the decision,
 its authority and the procedure that evaluates both, "apparent
-justification may be self-confirming". CLAIM-1443: optimization turns
-pathological by eroding its evaluators. CLAIM-673 (Active): an
+justification may be self-confirming". [CLAIM-1443](../claims.d/CLAIM-1443.md): optimization turns
+pathological by eroding its evaluators. [CLAIM-673](../claims.d/CLAIM-673.md) (Active): an
 arrangement can erode the capacity to govern it. None states when control
 over an evaluator's resources crosses from priority-setting into
 disabling it, which is what an answer needs.

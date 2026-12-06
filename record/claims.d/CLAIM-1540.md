@@ -86,5 +86,5 @@ carries this claim's curatorial frame from review and journalism to the
 selection of advertisers. A8 accepts it: "I think **distributed curation**
 may be a more generative framing than distributed quality assurance,
 particularly because it accommodates both the positive and negative
-functions of advertising relationships." Filed as CLAIM-tmpt3kjd, credited
+functions of advertising relationships." Filed as [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md), credited
 to U7. A fourth case for the claim, from the owner; no change proposed.

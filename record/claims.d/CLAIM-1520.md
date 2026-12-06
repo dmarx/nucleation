@@ -110,5 +110,5 @@ more firmly than the record does. A45 also sets "Appropriative
 individuation" against "Reciprocal individuation" ("Infrastructure captures
 the governing significance of their relationships" against "Relationships
 develop independently exercisable governing significance"), which belongs
-with community appropriation (CLAIM-tmpwqcx4) rather than here. No change
+with community appropriation ([CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md)) rather than here. No change
 proposed.

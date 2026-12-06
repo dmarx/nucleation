@@ -34,13 +34,13 @@ complements:
 summary: >-
   A38 §§1-2, 5 and 8 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), answering the owner's cartel objection
-  (CLAIM-tmp66s7s): "Pool knowledge, not necessarily decisions." It applies
-  CLAIM-349's separation of access, authority and action, which A cites
+  ([CLAIM-tmp66s7s](CLAIM-tmp66s7s.md)): "Pool knowledge, not necessarily decisions." It applies
+  [CLAIM-349](CLAIM-349.md)'s separation of access, authority and action, which A cites
   correctly. The wording is A's (ChatGPT, at A38 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1643 TERM-181 CLAIM-737 CLAIM-1365 — Proposed; neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-1643 TERM-181 — Proposed; neighbours cited as open -->
 
 # CLAIM-tmp4lcfp: Curators can pool evaluative knowledge without pooling the authority to act on it
 
@@ -59,12 +59,12 @@ produce reusable evaluations of advertisers, while publishers retain
 authority over how those evaluations become consequential. ... A curator's
 judgment would not automatically constitute an ecosystem-wide prohibition.
 This preserves Nucleation's distinction between access to an evaluation,
-the authority granted to it, and action upon it (CLAIM-349)."
+the authority granted to it, and action upon it ([CLAIM-349](CLAIM-349.md))."
 
 §8 keeps collective bargaining apart: "An organization established to
 evaluate whether supplement advertisements are scientifically warranted
 does not thereby acquire authority to coordinate its members' advertising
-prices." A calls this optimization jurisdiction (TERM-181); CLAIM-1643
+prices." A calls this optimization jurisdiction ([TERM-181](../terms.d/TERM-181.md)); [CLAIM-1643](CLAIM-1643.md)
 (competence and jurisdiction extend separately) is the record's form.
 
 ## Advertisers' standing (A38 §5)
@@ -78,6 +78,6 @@ publisher must carry my advertisements".
 
 That a widely trusted curator's findings stay advisory is assumed. A38 §4
 names the counter-dynamic itself (a curator becoming "effectively
-indispensable" through repeated delegation, CLAIM-277), and its remedies
-are design principles, not a demonstration. CASE-tmprgpvb is the
+indispensable" through repeated delegation, [CLAIM-277](CLAIM-277.md)), and its remedies
+are design principles, not a demonstration. [CASE-tmprgpvb](../cases.d/CASE-tmprgpvb.md) is the
 construction.

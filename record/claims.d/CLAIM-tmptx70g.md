@@ -110,16 +110,16 @@ intervention than currently documented separate advertising placements."
 
 ## Its relation to the record
 
-- CLAIM-1252 (standing constrains what an agent may optimize) and TERM-181
+- [CLAIM-1252](CLAIM-1252.md) (standing constrains what an agent may optimize) and [TERM-181](../terms.d/TERM-181.md)
   (optimization jurisdiction) give the normative boundary. A23 §XI says a
   user's delegation "does not automatically authorize the assistant to use
   that delegated authority to advance an advertiser's interests".
-- CLAIM-1516's five centralities are A23 §II's account of why an assistant
+- [CLAIM-1516](CLAIM-1516.md)'s five centralities are A23 §II's account of why an assistant
   sits deeper than a search engine.
 - The consequences are filed apart: dependency placement
-  (CLAIM-tmp9p9hy), questions with purchasable answers (CLAIM-tmp0dwr1),
-  depletion of the sources the assistant draws on (CLAIM-tmp0b5qp), and
-  dark curation (TERM-tmpn6vim).
+  ([CLAIM-tmp9p9hy](CLAIM-tmp9p9hy.md)), questions with purchasable answers ([CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md)),
+  depletion of the sources the assistant draws on ([CLAIM-tmp0b5qp](CLAIM-tmp0b5qp.md)), and
+  dark curation ([TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)).
 
 ## What it does not say
 

@@ -114,4 +114,4 @@ A8 §7 adds the selection side, as the claim's monoculture does: "A
 business can become more successful by becoming valuable to a network of
 independently evaluating relationships. Alternatively, it can become
 successful by becoming particularly effective at satisfying a centralized
-allocation mechanism." Filed under CLAIM-tmpt3kjd. No change proposed.
+allocation mechanism." Filed under [CLAIM-tmpt3kjd](CLAIM-tmpt3kjd.md). No change proposed.

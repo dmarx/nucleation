@@ -42,11 +42,11 @@ summary: >-
   economy of will formation", in the exchange "Contemporary Advertising
   Ecosystem" (ChatGPT, 2026-12-06), on the owner's U19 ("relate to the
   current state of political campaign financing and dark money"). It
-  integrates the turn and the two before it: dark money (TERM-tmppks73),
-  organized resolve (CLAIM-tmpbv0ce), commercial intermediation
-  (CLAIM-tmptx70g) and the erosion of the capacity to govern (CLAIM-673).
-  Its middle level is TERM-023's will-organization; its third is
-  CLAIM-673's erosion applied to the formation of will. The three levels
+  integrates the turn and the two before it: dark money ([TERM-tmppks73](../terms.d/TERM-tmppks73.md)),
+  organized resolve ([CLAIM-tmpbv0ce](CLAIM-tmpbv0ce.md)), commercial intermediation
+  ([CLAIM-tmptx70g](CLAIM-tmptx70g.md)) and the erosion of the capacity to govern ([CLAIM-673](CLAIM-673.md)).
+  Its middle level is [TERM-023](../terms.d/TERM-023.md)'s will-organization; its third is
+  [CLAIM-673](CLAIM-673.md)'s erosion applied to the formation of will. The three levels
   are asserted, not derived. The wording is A's (ChatGPT, at A25 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
@@ -83,12 +83,12 @@ realizing a will of its own.**"
 
 ## What it rests on, and the gap
 
-The second level is TERM-023 (Active): will-organization is "the
+The second level is [TERM-023](../terms.d/TERM-023.md) (Active): will-organization is "the
 maintained organization of relations governing the conditions under which
 an agent's available action-generating regimes acquire, retain, lose, or
 alter practical efficacy". A's "which concerns acquire practical
 efficacy" is that definition at the scale of a population. The third
-level rests on CLAIM-673 (Active): an arrangement can erode the capacity
+level rests on [CLAIM-673](CLAIM-673.md) (Active): an arrangement can erode the capacity
 to govern it. The development of will is that capacity.
 
 What A asserts and does not show is the placement of each kind of

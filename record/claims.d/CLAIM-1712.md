@@ -77,7 +77,7 @@ The Luria-as-apparatus claim filed in the pull request filing the synthesis on t
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A39 §3
 
 A39 §3, on the owner's analogy between advertiser curation and
-representative democracy (CLAIM-tmpmflkg, U27), tabulates delegation
+representative democracy ([CLAIM-tmpmflkg](CLAIM-tmpmflkg.md), U27), tabulates delegation
 against alienation: "Another agent exercises a capability on my behalf"
 against "Another agent acquires control over the realization of my
 capability"; "I can meaningfully revise the relationship" against
@@ -85,5 +85,5 @@ capability"; "I can meaningfully revise the relationship" against
 claim's contrast, uncited. A39 adds a dynamic this claim lacks: "This is
 not a binary distinction. A relationship can begin as beneficial
 delegation and progressively acquire characteristics of alienation"
-(CLAIM-tmpt823p), and generalizes the contrast to representation
-(CLAIM-tmp53eli). A's voice; no change proposed.
+([CLAIM-tmpt823p](CLAIM-tmpt823p.md)), and generalizes the contrast to representation
+([CLAIM-tmp53eli](CLAIM-tmp53eli.md)). A's voice; no change proposed.

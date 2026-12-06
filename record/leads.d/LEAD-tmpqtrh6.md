@@ -41,4 +41,4 @@ A way to tell navigational from exploratory queries before the result,
 which the exchange leaves open, and an outcome: whether the searcher
 reached the destination searched for, at what cost, and whether they
 report having wanted an alternative (which would point to the short-
-circuit, CLAIM-tmph55ee, not interception).
+circuit, [CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md), not interception).

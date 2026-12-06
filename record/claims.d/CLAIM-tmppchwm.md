@@ -35,13 +35,13 @@ summary: >-
   A11 §4 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U9: "I would introduce susceptibility
   arbitrage as a candidate economic interpretation." A's own record-status
-  line calls it a "new candidate formulation". LEAD-tmpsvok2 carries the
+  line calls it a "new candidate formulation". [LEAD-tmpsvok2](../leads.d/LEAD-tmpsvok2.md) carries the
   test A proposes at A11 §VII. The wording is A's (ChatGPT, at A11 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1706 CLAIM-1430 CLAIM-1778 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1706 CLAIM-1778 — Proposed; entries this filing cites as open -->
 
 # CLAIM-tmppchwm: An advertiser can profit from the gap between what an agent is susceptible to and what serves it, and adaptive targeting has an incentive to keep the gap open
 
@@ -55,11 +55,11 @@ discover such discrepancies but also to preserve or enlarge them."
 
 ## Where the record stands
 
-- CLAIM-1706 holds interventions that "exploit" a susceptibility "for one
+- [CLAIM-1706](CLAIM-1706.md) holds interventions that "exploit" a susceptibility "for one
   decision, strengthen it, organize the exposure through which new
   susceptibilities develop", and the coupling of a platform's learning to
   the user's development.
-- CLAIM-1778 holds the three orders of influence, which A11 §4 applies to
+- [CLAIM-1778](CLAIM-1778.md) holds the three orders of influence, which A11 §4 applies to
   advertising.
 
 This claim adds the economic reading: the gap itself is what is sold. It
@@ -69,5 +69,5 @@ also adds the incentive to keep the gap open.
 
 That the system has an incentive to enlarge the gap is asserted, not
 modelled. It would need the advertiser's returns to rise with the gap's
-size and the system's exposures to be able to widen it. LEAD-tmpsvok2
+size and the system's exposures to be able to widen it. [LEAD-tmpsvok2](../leads.d/LEAD-tmpsvok2.md)
 tests the second.

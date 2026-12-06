@@ -145,14 +145,14 @@ adds two things. First, a chain of stages (generation, verification,
 interpretation, revision), each delegated, so the recursion grows by
 steps rather than being given. Second, the point that more reviews do not
 make for independence when they share governance, which joins this claim
-to CLAIM-1241's common-mode route. The commercial incentive is the
+to [CLAIM-1241](CLAIM-1241.md)'s common-mode route. The commercial incentive is the
 setting, not part of the mechanism. No change proposed.
 
 A45 §6 (exchange l.14805 on) states a neighbour at the scale of a
-community, under CLAIM-1608 (specification capture): a platform's
+community, under [CLAIM-1608](CLAIM-1608.md) (specification capture): a platform's
 communities' "conception of what they need from a platform may reflect
 the particular organization of their dependence upon it". That is filed
-as CLAIM-tmpzjekz (a service relationship can come to shape the criteria
+as [CLAIM-tmpzjekz](CLAIM-tmpzjekz.md) (a service relationship can come to shape the criteria
 by which alternatives to it are judged). It is close to this claim, but
 the service shapes the criteria of judgment rather than supplying the
 capacity to judge. A relation between the two would be the owner's

@@ -35,8 +35,8 @@ summary: >-
   standing"), on publishers and advertising intermediaries: the savings
   "might also be captured by the intermediary, while the publisher loses
   the capabilities previously exercised through those activities". A
-  draws it from CLAIM-1244, which runs the other way (ARG-tmp991ot); the
-  premises it needs are CLAIM-605 and CLAIM-690, set here by the
+  draws it from [CLAIM-1244](CLAIM-1244.md), which runs the other way ([ARG-tmp991ot](../arguments.d/ARG-tmp991ot.md)); the
+  premises it needs are [CLAIM-605](CLAIM-605.md) and [CLAIM-690](CLAIM-690.md), set here by the
   assistant. The wording is A's (ChatGPT, at A17 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -61,26 +61,26 @@ and who retains the capabilities necessary to govern the relationship**."
 
 ## Its premises
 
-A cites CLAIM-1244, but CLAIM-1244's asymmetry runs the other way: there
+A cites [CLAIM-1244](CLAIM-1244.md), but [CLAIM-1244](CLAIM-1244.md)'s asymmetry runs the other way: there
 the party that divests its regulatory capacity keeps the savings and the
-party better at maintaining the relationship bears the cost. ARG-tmp991ot
+party better at maintaining the relationship bears the cost. [ARG-tmp991ot](../arguments.d/ARG-tmp991ot.md)
 records that the analogy fails. The route that does carry A's conclusion,
 set here by the assistant:
 
-- CLAIM-605: a capacity learned by doing and lost by disuse decays under
+- [CLAIM-605](CLAIM-605.md): a capacity learned by doing and lost by disuse decays under
   support that does the work, past a point after which withdrawal no
   longer restores it. Delegating sponsor relations is such support.
-- CLAIM-690: what sorts a dependence is who controls the terms; with the
+- [CLAIM-690](CLAIM-690.md): what sorts a dependence is who controls the terms; with the
   terms at the intermediary's discretion the publisher's need gives it no
   hold. Once its own capacity has decayed, the publisher has no
   alternative from which to renegotiate, so the surplus goes where the
   terms are set.
 
-CASE-tmptyg2k is the publisher's case. Whether the loss is specialization
-or dependency is CLAIM-603's question: it turns on the supply.
+[CASE-tmptyg2k](../cases.d/CASE-tmptyg2k.md) is the publisher's case. Whether the loss is specialization
+or dependency is [CLAIM-603](CLAIM-603.md)'s question: it turns on the supply.
 
 ## What it does not say
 
 That delegating to intermediaries is a mistake, or that intermediaries do
 take the surplus: A says "might". Delegation with reciprocal supply and
-retained control of terms is CLAIM-603's division of labour.
+retained control of terms is [CLAIM-603](CLAIM-603.md)'s division of labour.

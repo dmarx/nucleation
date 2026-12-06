@@ -197,7 +197,7 @@ its limit: representing a constraint externally does not enforce it
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §8
 
 A45 §8 (A's voice, on the owner's U31) reads the liquid-democratic advertising
-design (CASE-tmpyx1pv) as "an implementation of" this claim, with a table of
+design ([CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)) as "an implementation of" this claim, with a table of
 ten functions and their realizations, among them "Representation | Scoped
 and revocable liquid delegation", "Optimization | Advertising auctions
 within authorized constraints" and "Institutional succession | Portable

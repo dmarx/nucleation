@@ -316,7 +316,7 @@ test ([LEAD-328](../leads.d/LEAD-328.md)); it "complements rather than replaces"
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §3-4, A15 §2-3
 
-<!-- inactive-ok-file: ARG-088 CLAIM-1500 CLAIM-1522 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- inactive-ok-file: CLAIM-1500 — Proposed; the entries this note of 2026-12-06 names -->
 
 **A misattribution.** A13 §3 (A's voice) restates this claim's three
 steps without crediting the owner. It says investigative journalism
@@ -324,10 +324,10 @@ steps without crediting the owner. It says investigative journalism
 public benefits", and that "A population cannot express demand for
 knowledge of a scandal whose existence has not yet been established". This
 claim is the owner's (U16 of "Medical Ethics and Media Enshitification").
-A13 cites CLAIM-1500 there, not this claim. A15 §2 later cites this claim
+A13 cites [CLAIM-1500](CLAIM-1500.md) there, not this claim. A15 §2 later cites this claim
 without attribution.
 
-A13 §3 reports ARG-088's verdict accurately: the readings do not isolate
+A13 §3 reports [ARG-088](../arguments.d/ARG-088.md)'s verdict accurately: the readings do not isolate
 attention optimization from the collapse of older subsidies and from
 consolidation.
 
@@ -335,23 +335,22 @@ consolidation.
 attention optimization as "complementary mechanisms within a larger
 transformation": subsidy displacement and objective displacement, both
 products of the decoupling of audiences from the institutions that
-cultivated them. That is filed as CLAIM-tmpcwz1m, in A's voice. It
+cultivated them. That is filed as [CLAIM-tmpcwz1m](CLAIM-tmpcwz1m.md), in A's voice. It
 reverses this claim's notes, which treat subsidy collapse as the rival to
 the claim's causal centre. If it holds, the claim's centre would be one of
 two joint mechanisms, not a contested cause. Any change to this claim
 waits on the owner.
 
-The exchange also files CLAIM-tmphdsoh, journalism as a process of a
+The exchange also files [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md), journalism as a process of a
 collective's volition, which rests on this claim. It cites a 2025 *Review
 of Economic Studies* study of Craigslist's entry into local advertising,
 with reduced newsroom staffing and political reporting, which is not
 registered; it would bear on the subsidy branch. In A's voice where
 quoted; the claim is unchanged.
 
-<!-- inactive-ok-file: CLAIM-1525 — Proposed; named in the paragraph on A18 §IV of 2026-12-06 -->
 
 A18 §IV, later in the same exchange, says of subsidy and objective
 displacement: "Nucleation already anticipates both through CLAIM-656 and
-CLAIM-1525." That overstates the record. Its notes treat subsidy collapse
+[CLAIM-1525](CLAIM-1525.md)." That overstates the record. Its notes treat subsidy collapse
 as a rival to this claim's causal centre, not as a mechanism the claim
-anticipates (see CLAIM-tmpcwz1m).
+anticipates (see [CLAIM-tmpcwz1m](CLAIM-tmpcwz1m.md)).

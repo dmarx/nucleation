@@ -64,7 +64,7 @@ evidence and careful treatment of competing causal explanations."
 ## What it needs first
 
 Rows that other filings of this exchange hold as claims (alienated conferral
-CLAIM-tmp2ul15, community appropriation CLAIM-tmpwqcx4, frustrated pursuits
-CLAIM-tmpos9x7, convergent selection CLAIM-tmpu3lwk, incremental reform
-CLAIM-tmpgnq7h) should each get their own lead once one is costed; this lead
+[CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md), community appropriation [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md), frustrated pursuits
+[CLAIM-tmpos9x7](../claims.d/CLAIM-tmpos9x7.md), convergent selection [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md), incremental reform
+[CLAIM-tmpgnq7h](../claims.d/CLAIM-tmpgnq7h.md)) should each get their own lead once one is costed; this lead
 holds A's programme as one list until then.

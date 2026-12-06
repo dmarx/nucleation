@@ -43,7 +43,7 @@ effects."
 
 ## Why
 
-ARG-088 (Proposed) found the readings of 2026-11-12 do not carry CLAIM-656's central step,
+[ARG-088](../arguments.d/ARG-088.md) (Proposed) found the readings of 2026-11-12 do not carry [CLAIM-656](../claims.d/CLAIM-656.md)'s central step,
 that attention optimization costs investigative capacity, and one of them favours cost-driven
 syndication as the cause. A design that separates the two shocks and ownership would say which
 of them, if any, costs investigation. The staggered entry of Craigslist (Djourelova, Durante

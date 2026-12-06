@@ -36,7 +36,7 @@ complements:
 summary: >-
   A14 §8-9 and A15 §4 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), developing the owner's U8 (targeting) and U11
-  (CLAIM-tmph55ee): "This is an asymmetry in the capacity for sustained,
+  ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)): "This is an asymmetry in the capacity for sustained,
   organized pursuit, not merely an asymmetry in persuasive power." Later
   restatements in the same exchange (A17 §4, A19 §9, A25, A33 §12, A46)
   are cited, not refiled. The wording is A's (ChatGPT, at A14 and A15 of
@@ -44,7 +44,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1726 — Proposed; an entry this filing cites as open -->
 
 # CLAIM-tmpbv0ce: Organized interests can sustain pursuits that dispersed publics cannot
 
@@ -100,4 +99,4 @@ distribution of political commitments."
 
 It does not say that organized interests are malign, or that dispersed
 publics cannot organize. It names a difference in capacity that
-CLAIM-tmph55ee's environmental short-circuiting widens.
+[CLAIM-tmph55ee](CLAIM-tmph55ee.md)'s environmental short-circuiting widens.

@@ -38,8 +38,8 @@ summary: >-
   (ChatGPT, 2026-12-06), applying to corporate sponsorship of open source
   the owner's U3 ("patronage goes both ways though"), which A credits ("Your
   original observation about advertising applies quite directly"). It is
-  CLAIM-690's thesis (control of terms, not magnitude, sorts dependence)
-  for support given to an organization. CLAIM-669 (new dependencies made by
+  [CLAIM-690](CLAIM-690.md)'s thesis (control of terms, not magnitude, sorts dependence)
+  for support given to an organization. [CLAIM-669](CLAIM-669.md) (new dependencies made by
   offering access on terms of asymmetric control) is its extractive side.
   A gives a five-row table and no criterion for placing a given
   arrangement in it; the defeater asks for one. The wording is A's
@@ -87,11 +87,11 @@ sponsorship and the condition stated here are A's.
 
 ## What it rests on
 
-CLAIM-690: control of the terms on which a need is met (exit,
+[CLAIM-690](CLAIM-690.md): control of the terms on which a need is met (exit,
 renegotiation) sorts dependence, not its magnitude. This claim is that
 thesis for support received. The two conditions it names are the
 recipient's control of the terms and the development of the recipient's
-own capabilities. CLAIM-669 is the extractive side: an organization can
+own capabilities. [CLAIM-669](CLAIM-669.md) is the extractive side: an organization can
 produce new dependencies by offering access to a valuable good on terms
 that keep control asymmetric.
 

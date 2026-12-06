@@ -20,13 +20,12 @@ summary: >-
   A35 §VI.3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06): a ledger that lets a creator reconstruct which advertisers
   their work carried, turning, in A's words, "an ephemeral feed of
-  encounters into a durable record" (DISTINCTION-007 applied). It would
-  make CASE-tmpo3hwz's gap observable. The wording is A's (ChatGPT, at A35
+  encounters into a durable record" ([DISTINCTION-007](../distinctions.d/DISTINCTION-007.md) applied). It would
+  make [CASE-tmpo3hwz](../cases.d/CASE-tmpo3hwz.md)'s gap observable. The wording is A's (ChatGPT, at A35
   of the exchange "Contemporary Advertising Ecosystem"); adopting it is
   the owner's call.
 ---
 
-<!-- inactive-ok-file: DISTINCTION-007 CLAIM-1793 — Proposed; held neighbours named in the body -->
 
 # LEAD-tmpv6f5r: Build and trial a creator-facing ledger of the advertisers, placements and revenue a channel's work facilitated
 
@@ -50,6 +49,6 @@ A35 §IX's metric (l.11798): "the proportion of justified creator
 objections that become consequential within the relevant timescale and
 available resource budget", which A calls a better measure of autonomy
 than the number of settings in YouTube Studio. A ledger is the
-precondition for counting objections at all. DISTINCTION-007 (a feed
+precondition for counting objections at all. [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md) (a feed
 manages availability; a record keeps persistence and provenance) is the
 distinction it applies.

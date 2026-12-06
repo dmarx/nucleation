@@ -35,7 +35,7 @@ summary: >-
   at U24 asked about "google ads, and youtube ads"; A answered with Google
   Search ads, and the owner's U25 says display ads on webpages were meant,
   so this search-side concept is A's frame, not the owner's question.
-  LEAD-tmpqtrh6 would test it. The wording is A's (ChatGPT, at A35 of the
+  [LEAD-tmpqtrh6](../leads.d/LEAD-tmpqtrh6.md) would test it. The wording is A's (ChatGPT, at A35 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
@@ -66,11 +66,11 @@ independent product reviews.
 
 ## On the record
 
-The short-circuit it is set against is CLAIM-tmph55ee (the owner's U11).
-CLAIM-1367 (search's enshittification as ranking optimized against users)
-and CLAIM-1525 (a curator rewarded for attention extracts what it was to
+The short-circuit it is set against is [CLAIM-tmph55ee](CLAIM-tmph55ee.md) (the owner's U11).
+[CLAIM-1367](CLAIM-1367.md) (search's enshittification as ranking optimized against users)
+and [CLAIM-1525](CLAIM-1525.md) (a curator rewarded for attention extracts what it was to
 conserve) are the held accounts of search ads; neither names the point of
-interception. CLAIM-tmpie7zi is the same mechanism seen from the
+interception. [CLAIM-tmpie7zi](CLAIM-tmpie7zi.md) is the same mechanism seen from the
 producer whose demand is intercepted.
 
 ## What it does not say

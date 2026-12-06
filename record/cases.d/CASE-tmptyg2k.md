@@ -25,7 +25,7 @@ illustrates:
 summary: >-
   A17 §2 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), at the owner's U14 ("relate to capability, dependency, and
-  standing"), as A's application of CLAIM-605 and CLAIM-603 to publishers.
+  standing"), as A's application of [CLAIM-605](../claims.d/CLAIM-605.md) and [CLAIM-603](../claims.d/CLAIM-603.md) to publishers.
   A's own caption marks its limit: "The existence and position of a
   recovery threshold would require empirical evidence in the advertising
   case." The wording is A's (ChatGPT, at A17 of the exchange
@@ -66,10 +66,10 @@ case needs it to misbehave.
 
 ## What it can show
 
-That CLAIM-605's mechanism has a plausible commercial instance: support
+That [CLAIM-605](../claims.d/CLAIM-605.md)'s mechanism has a plausible commercial instance: support
 that does the work (here, sponsor relations) can leave a party unable to
 resume it, and so without the alternative that gives it a hold on terms
-(CLAIM-tmpp1jdh). It is stipulated: it does not show that any publisher
+([CLAIM-tmpp1jdh](../claims.d/CLAIM-tmpp1jdh.md)). It is stipulated: it does not show that any publisher
 crossed a recovery threshold, or that such a threshold exists for
 sponsorship capacity. Whether the loss is specialization or dependency
-turns, by CLAIM-603, on the supply, which the case does not fix.
+turns, by [CLAIM-603](../claims.d/CLAIM-603.md), on the supply, which the case does not fix.

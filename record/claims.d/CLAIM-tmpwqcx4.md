@@ -39,11 +39,11 @@ summary: >-
   formation, creators are hubs of communities, so contemporary advertising
   is "a kind of community appropriation". The term is the owner's. The fork
   distinction it starts from was A's earlier in the exchange ("The right to
-  fork is not identical to the capability to sustain a fork", A21), filed as effective forkability (TERM-tmpt6ba3). A41 defines the
-  term and separates it from alienated conferral (DISTINCTION-tmpd1gdq).
+  fork is not identical to the capability to sustain a fork", A21), filed as effective forkability ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md)). A41 defines the
+  term and separates it from alienated conferral ([DISTINCTION-tmpd1gdq](../distinctions.d/DISTINCTION-tmpd1gdq.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-615 CLAIM-1158 CLAIM-1502 CLAIM-1378 CLAIM-1616 CLAIM-1516 — Proposed; the record's neighbours, cited as open -->
+<!-- inactive-ok-file: CLAIM-615 CLAIM-1158 CLAIM-1502 CLAIM-1378 CLAIM-1516 — Proposed; the record's neighbours, cited as open -->
 
 # CLAIM-tmpwqcx4: Contemporary advertising is a kind of community appropriation
 
@@ -65,9 +65,9 @@ immediately after a fork. ... The two possess nominally identical
 artifacts but substantially different developmental capabilities. ... A
 creator can leave YouTube and upload their entire video library to another
 service. But reproducing the artifacts does not reproduce the community
-that formed around them." The open-source half is held: CLAIM-615
+that formed around them." The open-source half is held: [CLAIM-615](CLAIM-615.md)
 (identity carried by causal transmission; two repositories identical at a
-fork become two projects) and CLAIM-1158 (recognition follows the
+fork become two projects) and [CLAIM-1158](CLAIM-1158.md) (recognition follows the
 maintainers, not the name).
 
 A41's definition (14085): "Community appropriation occurs when an
@@ -81,13 +81,13 @@ realization or succession."
 A41 §2 adds that the community is co-produced: "Audience members contribute
 through discussion, recommendation, interpretation and relationships with
 one another. The platform also contributes discovery and communication
-infrastructure." It relies on CLAIM-1502 (a cultural community as "a
+infrastructure." It relies on [CLAIM-1502](CLAIM-1502.md) (a cultural community as "a
 historically maintained network through which evaluative capabilities are
 generated, communicated, negotiated and reproduced"). §4 makes the platform
 a "hub of hubs" with governance centrality but not evaluative centrality
-(CLAIM-1516's split). §7: migration is a coordination threshold, "Even
+([CLAIM-1516](CLAIM-1516.md)'s split). §7: migration is a coordination threshold, "Even
 widespread dissatisfaction need not produce a viable competitor", which is
-CLAIM-1378 (a collective can want a transition and lack readiness for it).
+[CLAIM-1378](CLAIM-1378.md) (a collective can want a transition and lack readiness for it).
 
 ## Later in the exchange (A45, A46)
 
@@ -97,7 +97,7 @@ collective agency develops", and restates the thesis: "A platform need not
 acquire ownership of a creator's content to acquire considerable authority
 over the community formed through it. Nor does acknowledging and
 compensating a creator necessarily resolve questions about the governance
-of the resulting relationships" (the second sentence is CLAIM-tmpvp6di).
+of the resulting relationships" (the second sentence is [CLAIM-tmpvp6di](CLAIM-tmpvp6di.md)).
 A45 §16 sets "Appropriative individuation" ("Infrastructure captures the
 governing significance of their relationships"; "The intermediary becomes
 indispensable to community continuity") against "Reciprocal
@@ -115,7 +115,7 @@ intrinsically appropriative."
 
 That the creator owns the community. A41 §8: "Organizational portability
 cannot mean that a creator owns their audience or can transfer people
-without their consent." And A41 §9 (on CLAIM-418): "Not every audience
+without their consent." And A41 §9 (on [CLAIM-418](CLAIM-418.md)): "Not every audience
 constitutes a community, and not every community constitutes an agent
 capable of governing itself"; the claim needs a community, not an
 audience. A41 extends it to the conditions of formation: "the

@@ -36,7 +36,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1502 CLAIM-317 — Proposed; neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-1502 — Proposed; neighbours cited as open -->
 
 # CLAIM-tmpb7f2r: Targeted advertising can reach a community's members while bypassing the organization through which they exercise collective agency
 
@@ -61,11 +61,11 @@ recognizing a community's standing."
 
 ## Scope
 
-A41 §9, following CLAIM-418 (a perspective does not make an agent): "Not
+A41 §9, following [CLAIM-418](CLAIM-418.md) (a perspective does not make an agent): "Not
 every audience constitutes a community, and not every community
 constitutes an agent capable of governing itself." The claim needs the
 second rung of A41's ladder (audience, community, collective agent,
-autonomous collective). CLAIM-1502 gives the sense of community it uses.
+autonomous collective). [CLAIM-1502](CLAIM-1502.md) gives the sense of community it uses.
 
 ## What it does not say
 

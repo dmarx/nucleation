@@ -42,9 +42,9 @@ summary: >-
   A40's "general thesis", the closing of its synthesis of the whole
   exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06),
   restated from four paragraphs into one claim. Its parts are held
-  elsewhere: erosion of correctability (CLAIM-673), convergent selection
-  (CLAIM-tmpu3lwk), autonomy-preserving representation (CLAIM-tmp53eli),
-  reproduction of the capability to reform (CLAIM-tmpgnq7h). What it adds
+  elsewhere: erosion of correctability ([CLAIM-673](CLAIM-673.md)), convergent selection
+  ([CLAIM-tmpu3lwk](CLAIM-tmpu3lwk.md)), autonomy-preserving representation ([CLAIM-tmp53eli](CLAIM-tmp53eli.md)),
+  reproduction of the capability to reform ([CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md)). What it adds
   is their conjunction as one account of collective autonomy; A: "This
   remains a theoretical synthesis rather than an established empirical
   account." A40 tells the owner's moves (patronage both ways at U3, the
@@ -84,7 +84,7 @@ A40, "Toward a general thesis":
 > constitutional capabilities through which agents can continue to govern
 > their collective becoming.
 
-The third paragraph is the convergent-selection claim (CLAIM-tmpu3lwk) and
+The third paragraph is the convergent-selection claim ([CLAIM-tmpu3lwk](CLAIM-tmpu3lwk.md)) and
 is cited, not restated in this claim's statement. A40 XVII frames the whole
 as "a **political economy of governability**", the third of three levels
 (activity, capability, becoming). Its closing line: "the capacity of an
@@ -93,16 +93,16 @@ governing what it becomes."
 
 ## What it adds and what it lacks
 
-Its components are held or filed (see summary); CLAIM-1619 (a service can
+Its components are held or filed (see summary); [CLAIM-1619](CLAIM-1619.md) (a service can
 become more legible while less correctable) is near the productivity
 clause. The conjunction is the addition. A's own caveat: the mechanisms
 "need to be investigated separately, their interactions demonstrated rather
 than presumed, and its normative claims independently justified." The
-chain that would link them is LEAD-tmpzpq5g.
+chain that would link them is [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md).
 
 ## Attribution
 
 A40 (12925): "Our starting observation concerned the bidirectionality of
 patronage" — that observation was the owner's (U1-U3). A40 (12869) tells
 the turn to representative democracy as where "the proposed solution ...
-eventually led us"; it was the owner's, at U27 (CLAIM-tmpmflkg).
+eventually led us"; it was the owner's, at U27 ([CLAIM-tmpmflkg](CLAIM-tmpmflkg.md)).

@@ -186,12 +186,12 @@ one of the institutions that could investigate the organization of the
 advertising ecosystem itself. A system can therefore undermine an
 independent capability through which its own consequences would otherwise
 become legible." "This is the transition from ordinary misalignment to
-constitutional capture" (CLAIM-1443's third stage). A17 §13's fourth
+constitutional capture" ([CLAIM-1443](CLAIM-1443.md)'s third stage). A17 §13's fourth
 candidate states it as "Investigative journalism as constitutional
-infrastructure"; it is not filed separately, since CLAIM-tmphdsoh
-(journalism as a constituent of collective volition) and CLAIM-tmpldzw9
+infrastructure"; it is not filed separately, since [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md)
+(journalism as a constituent of collective volition) and [CLAIM-tmpldzw9](CLAIM-tmpldzw9.md)
 (the institutions that realize legibility and correction) hold it with
 this claim. The application needs this claim's premise that the
 capacities are kept by exercise and lost with disuse; for investigative
 capacity A asserts it (sources, institutional memory, "cannot simply be
-purchased anew") and CASE-247 stipulates it. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
+purchased anew") and [CASE-247](../cases.d/CASE-247.md) stipulates it. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

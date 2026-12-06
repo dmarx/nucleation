@@ -47,5 +47,5 @@ gatekeeping by local institutions".
 ## What it would change
 
 A longer time to correction under targeting, at equal reach, would support
-CLAIM-tmp7ihy1 and give TERM-tmpfdiyg an operational mark. No difference
-would defeat CLAIM-tmp7ihy1.
+[CLAIM-tmp7ihy1](../claims.d/CLAIM-tmp7ihy1.md) and give [TERM-tmpfdiyg](../terms.d/TERM-tmpfdiyg.md) an operational mark. No difference
+would defeat [CLAIM-tmp7ihy1](../claims.d/CLAIM-tmp7ihy1.md).
