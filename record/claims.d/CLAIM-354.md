@@ -93,6 +93,8 @@ summary: >-
   since a precommitment can shrink the set while making an endorsed
   project realizable.
 ---
+
+<!-- inactive-ok-file: CLAIM-1722 TERM-237 CLAIM-tmph55ee — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: NOTE-1786 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: CLAIM-465 TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
@@ -323,3 +325,22 @@ From the reading in [NOTE-1786](../notes.d/NOTE-1786.md) ([LIT-2468](../literatu
 checked by the filer: **leaves open**. One could read reproductive
 manipulation as narrowing the host's reachable reproductive outcomes, but
 the review uses no such framing, and the claim concerns agents' will.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A16 §3
+
+A16 §3 (exchange l.4617-4643), at the owner's U13, reads an environment
+saturated with clickbait along this claim's six dimensions, one impairment
+each (viable reachability, control cost, robustness, governance
+reconfigurability, revisability, motivational integration): people "may
+have substantially more choices while experiencing deterioration along
+several dimensions of autonomy". Its analogy is the owner's U11 food case
+(CLAIM-tmph55ee): "nutritious food remains available somewhere in a city
+dominated by fast-food outlets. Formal availability does not tell us much
+about control cost, robustness or the ability to sustain a pursuit under
+ordinary environmental conditions." A18 §V repeats it: such an environment
+"can increase nominal reachability while worsening control costs,
+robustness, motivational integration and authority over governing
+arrangements". This is an application, A's, that supports the claim's
+point that reachable-set size is not autonomy; CLAIM-1722 and TERM-237 hold
+the same at the scale of a single person's attention. The per-dimension
+impairments are asserted, not shown. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

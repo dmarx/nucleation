@@ -1,81 +1,93 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Collective indispensability with individual substitutability confers no authority'
-
+statement: >-
+  A whole can depend on a population of parts while each part is one it can
+  replace, so that its need is of the population and no one part's
+  withdrawal threatens it; the population's collective indispensability
+  then gives no individual part a hold on the terms on which it is met, and
+  gives the population one only through an organization able to withdraw
+  or renegotiate as one; so the magnitude of a whole's dependence on a
+  class of contributors does not by itself become their authority over it
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A case where parts each individually substitutable, with no organization
+  among them able to act on terms together, nonetheless gained effective
+  authority over the terms of a whole that depends on them collectively,
+  through that dependence alone; or a showing that a whole's dependence on
+  a population is always a dependence on each of its members.
 tags:
+- society-and-governance
+- economics
 - agency
-
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- dependence-and-domination
+- distributed-agency
+rests_on:
+- CLAIM-690
+answers:
+- QUESTION-461
+summary: >-
+  A17 §4 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), at the owner's U14 ("relate to capability, dependency, and
+  standing"): "Creators may be collectively indispensable while
+  individually substitutable." A restates it at A21 (open source), A27
+  (the manuscript) and A33, cited here and not refiled. It gives one
+  answer to QUESTION-461's first half by a variable CLAIM-690 leaves
+  implicit: the scale at which dependence and substitutability are
+  measured. The wording is A's (ChatGPT, at A17 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-690 CLAIM-671 CLAIM-tmpbv0ce — Proposed or new; the claim this one narrows and the shared entry on organized pursuit -->
 
 # CLAIM-tmptsl86: Collective indispensability with individual substitutability confers no authority
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A17 §4 (exchange l.5118-5128), on YouTube and its creators:
+
+> The same degree of economic dependence can support very different
+> distributions of autonomy.
+>
+> YouTube's dependence on creators, for instance, does not automatically
+> confer corresponding bargaining power on individual creators. Creators
+> may be collectively indispensable while individually substitutable.
+>
+> The platform's dependence is upon a population. Each creator's
+> dependence is upon an organized institution.
+>
+> That is an important asymmetry of scale.
+>
+> **Collective indispensability need not translate into individual or
+> collective authority.** It requires organizational mechanisms through
+> which the indispensable population can exercise that authority.
+
+A names "unions, professional associations, cooperatives and other
+intermediate-scale institutions" as what can supply those mechanisms.
+
+## Where it meets the record
+
+- CLAIM-690 holds that control of terms, not the magnitude of dependence,
+  sorts a dependence: "with the part able to withdraw or renegotiate, the
+  whole's need of it becomes the part's hold on its terms". This claim
+  says when that condition fails although the need is great: the need is
+  of the population, and the part's withdrawal is absorbed by
+  substitution. The scale is what CLAIM-690 leaves unstated.
+- QUESTION-461 asks when a whole's dependence on subordinated contributors
+  becomes their effective authority. This answers one condition: only
+  where they can act on terms at the scale at which the whole depends on
+  them.
+- CLAIM-tmpbv0ce (organized interests sustain pursuits dispersed publics
+  cannot) is the same asymmetry of organization seen from the pursuit
+  side.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+That organizing the population is sufficient for authority, or that a
+union or cooperative will use it well. Nor that every substitutable
+contributor is owed bargaining power: what it is owed is a separate
+question (CLAIM-671, CLAIM-738).

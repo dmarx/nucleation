@@ -35,6 +35,8 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-tmpe1f8v TERM-237 — Proposed or new; cited in the note of 2026-12-06 -->
+
 # CLAIM-1793: Some regulatory difficulties are better investigated as the organization of transitions among regimes than as a generic deficit of motivation, with ADHD a candidate domain for testing it
 
 ## A's case
@@ -62,3 +64,18 @@ The record holds no reading of the ADHD literature. Before this claim
 is used, a reading of the work on attentional capture and on
 "hyperfocus" would show whether the two-operation reading is already
 stated there.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A19 §§1 and 3
+
+A19 (exchange l.6150-6243), at the owner's U16 ("Relate to Nucleation's
+account of ADHD"), takes this claim as an individual-scale analogue of the
+collective account of advertising, "a structural analogy, not a claim that
+society literally has ADHD", and applies its transition reading to
+advertising: "It lowers the cost of entering immediately engaging
+activities, continually supplies opportunities to sustain them and can
+increase the relative effort required to resume an interrupted pursuit."
+At the societal scale: "a succession of controversies rapidly acquiring
+public significance, occasionally sustaining intense engagement, and
+subsequently disappearing without resolution". The resumption cost is
+filed as CLAIM-tmpe1f8v. The societal pattern is asserted, not evidenced,
+and the analogy carries no clinical claim. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

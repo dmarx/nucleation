@@ -56,6 +56,8 @@ summary: >-
   is the owner's call.
 ---
 
+<!-- inactive-ok-file: CLAIM-1252 — Proposed or new; cited in the note of 2026-12-06 -->
+
 <!-- inactive-ok-file: CASE-436 CLAIM-1322 CLAIM-1326 CLAIM-959 CLAIM-960 CLAIM-1552 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1548: Constitutive, affective and normative integration of a part into a whole come apart
@@ -119,3 +121,23 @@ maintained care can produce reliance and commitment to which independent
 principles then apply ([CLAIM-1326](CLAIM-1326.md)'s route), so concern can take part in
 how an obligation arises; the claim denies only that its absence cancels
 one.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A17 §7 and A18 §VII
+
+A17 §7 and A18 §VII (exchange l.5184-5231, 5819-5843), at the owner's
+U14 and U15, apply the three integrations to a platform, its creators and
+audiences: constitutive (they produce its value), affective (their
+behaviour and circumstances "become significant to the platform's
+regulatory processes, for example through engagement, retention and
+revenue signals") and normative (their justified claims constrain it).
+"The ecosystem can become increasingly sophisticated at the first two
+while failing to develop the third. Indeed, the abundance of behavioral
+data can obscure that failure by creating the appearance of
+responsiveness." A18 chains four non-equivalences: "Knowing what consumers
+are prone to consume is not equivalent to recognizing what they want to
+accomplish. Recognizing what they want to accomplish is not equivalent to
+recognizing what they are owed. And recognizing what they are owed is not
+equivalent to granting those claims practical authority." A's reading of
+affective integration as being modelled for engagement is thinner than
+this claim's (what becomes significant to the whole and what it is
+disposed toward); the test A proposes is CLAIM-1252's. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

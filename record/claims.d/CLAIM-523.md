@@ -151,6 +151,8 @@ summary: >-
   from an organization's own signals to normatively relevant
   discrepancies. Proposed: the separations are argued, not built.
 ---
+
+<!-- inactive-ok-file: CLAIM-tmpldzw9 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-682 CASE-261 — filed from or for the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
 <!-- inactive-ok-file: CASE-249 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
@@ -501,3 +503,21 @@ record. The run in [CLAIM-1451](CLAIM-1451.md)'s note of today measures C_f for 
 rule (on the record itself it never fired), and nothing measures the
 other three. An application; the claim is unchanged. The wording is the
 assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A16 §5 and A18 §IX
+
+A16 §5 (exchange l.4670-4714) and A18 §IX (l.5906-5958), at the owner's
+U13 and U15, apply the three achievements to democratic correction:
+journalism realizes legibility, distributed curation and civic
+organizations volitional efficacy, courts, elections and oversight bodies
+correctability. "The decline of journalism principally threatens
+legibility, while the organization of the attention economy can
+additionally threaten volitional efficacy. Authoritarian consolidation can
+involve impairing all three." And: "The community may retain its normative
+commitments while losing the infrastructure required to make discrepancies
+from those commitments consequential." A18 adds a table of seven
+pathologies by what each impairs, and "**Knowledge without governing
+efficacy is compatible with substantial domination.**" The institutional
+mapping is CLAIM-tmpldzw9 (filed from A27); CLAIM-686 holds when failures
+of the three become domination. The assignment of each mechanism to an
+achievement is A's and asserted. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

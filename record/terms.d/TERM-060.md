@@ -215,3 +215,17 @@ The exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-
 A95 §2 then separates "Asserted", "Operational" and "Normatively warranted" demands. The demands this term counts are those an organization maintains, A's operational kind, and nothing in an acceptance set carries a warrant; that is filed in [CLAIM-738](../claims.d/CLAIM-738.md). A's "governance-induced" failure (A97 VII, "This is not structural infeasibility") is this term's frustration by governance, which A attributes to [CLAIM-523](../claims.d/CLAIM-523.md).
 
 No status changes.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A16 §10
+
+A16 §10 (exchange l.4849-4879), at the owner's U13, uses this term's two
+cases on the media ecosystem: entertainment and civic pursuit are not
+inherently incompatible, so their conflict may be governance-induced, not
+structural: "Whether contemporary societies actually possess the
+resources to sustain a much stronger investigative journalism ecosystem is
+an empirical question. But the framework allows us to ask whether the
+problem is a genuine scarcity of resources or the failure of the
+community's endorsed pursuits to acquire sufficient authority over their
+allocation." A attributes the split to CLAIM-357, which narrows its
+diagnostics; the split is this term's. The application is A's and names
+the empirical question without a design. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
