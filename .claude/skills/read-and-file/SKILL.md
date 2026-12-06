@@ -39,6 +39,19 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
   The decoder imports `fire` and `loguru`; if the container lacks them,
   `pip install fire loguru` first.
 
+  **If the page will not load**, fetch the share API instead. Since
+  December 2026 cloud sessions can get an HTTP 503 page titled "Details
+  could not be loaded.", whose `__WEB_MOBILE_DATA__` reads `kind:
+  not_found` with `failedEntity: {kind: conversation, status: 503}`, for
+  every share, while the link works in the owner's browser. Neither
+  another browser fingerprint nor rendering in Chromium changes it. The
+  share API serves the same conversation as JSON, and the decoder reads
+  that file as it reads a page:
+
+      curl -sS -o share.json -H "User-Agent: <as above>" \
+        -H "Accept: application/json" https://chatgpt.com/backend-api/share/<id>
+      python3 -I scratch/tools/chatgpt_share.py share.json > exchange.txt
+
   Save both files in their own new directory in the scratchpad. The
   decoder writes the shared branch only, as `===== U1 (user) <time> =====`
   and `===== A1 (assistant) … =====` blocks under a `TITLE:` line: the

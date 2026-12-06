@@ -264,3 +264,26 @@ def test_an_empty_assistant_message_is_counted_not_silently_dropped():
     nodes["ctx"] = {"message": ctx, "parent": "u1"}
     nodes["th"]["parent"] = "ctx"
     assert cs.decode(page(conv)).omitted["empty model context"] == 1
+
+
+def share_json(conv: dict) -> str:
+    """The body `https://chatgpt.com/backend-api/share/<id>` returns: the
+    conversation object itself, as plain JSON, without the page's loader
+    envelope the fixtures carry."""
+    return json.dumps(conv["loaderData"]["share"]["serverResponse"]["data"])
+
+
+def test_the_share_api_json_decodes_like_the_page():
+    conv = rich_conversation()
+    assert cs.render(cs.decode(share_json(conv))) == cs.render(cs.decode(page(conv)))
+
+
+def test_the_share_api_json_keeps_visible_only():
+    conv = conversation()
+    got = cs.decode(share_json(conv), visible_only=True)
+    assert got == cs.decode(page(conv), visible_only=True)
+
+
+def test_json_without_a_mapping_fails_loudly():
+    with pytest.raises(cs.ShareFormatError):
+        cs.decode(json.dumps({"detail": "not found"}))
