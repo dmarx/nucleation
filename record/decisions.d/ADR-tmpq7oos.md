@@ -14,7 +14,7 @@ summary: >-
   can overlap and a focused work can be subsumed under an organizing one. A
   work declared part of another passes its members up: each member of the
   focused work is also a member of the umbrella. Sixty-four memberships, found
-  by ADR-104's rule, are the first application. Not taken: two focused works
+  by [ADR-104](ADR-104.md)'s rule, are the first application. Not taken: two focused works
   (an advertising-curation paper and A46 apart), folding the drafts into the
   umbrella with no work of their own, and a structural "part of" field between
   works.
@@ -44,7 +44,7 @@ discussion to be tied together as a manuscript, and A drafted one each time:
 
 None named a term in the works vocabulary. The assistant first recommended
 folding all three into organizational-origins-of-misalignment
-(ADR-152), arguing in part that a separate work would duplicate it. The owner
+([ADR-152](ADR-152.md)), arguing in part that a separate work would duplicate it. The owner
 corrected that: "works can overlap. we can simultaneously file smaller more
 focused works and have those works be subsumed under the umbrella of a larger
 organizing work. we don't have to do one or the other, we can do both." The
@@ -65,10 +65,10 @@ chose: "go ahead with the one focused work".
   institutional remedy. The vocabulary has no field for one work being part of
   another; the blurb says it in prose, as other blurbs name a precursor.
 - **A work declared part of another passes its members up.** What a part
-  states or uses, the whole states or uses through it, so ADR-104's rule makes
+  states or uses, the whole states or uses through it, so [ADR-104](ADR-104.md)'s rule makes
   each member of the focused work a member of the umbrella too. Both terms are
   written on the entry; a reader filtering by either sees it.
-- **Membership is ADR-104's rule**, read against the three drafts: an entry
+- **Membership is [ADR-104](ADR-104.md)'s rule**, read against the three drafts: an entry
   is a member when a draft states its proposition or uses it as a step. A
   citation in A27's provenance table, or only in A33's or A46's "Nucleation
   anchors" lists, does not count by itself. Sixty-four memberships are the
@@ -76,35 +76,35 @@ chose: "go ahead with the one focused work".
 
   | Draft | Section | Members |
   |---|---|---|
-  | A27 | §1 | CLAIM-1813 |
-  | A27 | §2.1 | CLAIM-1532 |
-  | A27 | §3, §3.1 | CLAIM-437, CLAIM-438, CLAIM-1518, CLAIM-1490, CLAIM-1491 |
-  | A27 | §4 | CLAIM-344, CLAIM-349, CLAIM-1703, CLAIM-1769, CLAIM-1779, CLAIM-1793, CLAIM-1798, CLAIM-1821 |
-  | A27 | §5 | ARG-088, CLAIM-523, CLAIM-tmpldzw9 |
-  | A27 | §6, §6.1 | CLAIM-603, CLAIM-690, CLAIM-1528, CLAIM-1536, CLAIM-1542, CLAIM-613, CLAIM-615, CLAIM-617 |
-  | A27 | §7 | CLAIM-354, CLAIM-357, CLAIM-534, CLAIM-605, CLAIM-673, CLAIM-1726 |
-  | A27 | §7.1 | CLAIM-624, CLAIM-671, CLAIM-687, CLAIM-722, CLAIM-727, CLAIM-738, CLAIM-1252, CLAIM-1548 |
-  | A27 | §8, §8.1, §8.2 | CLAIM-tmpa5ipg, CLAIM-1476, CLAIM-1500, CLAIM-1747, CLAIM-1826, CLAIM-tmpa0ddh |
-  | A27 | §9 | CLAIM-1308 |
-  | A27 | §10 | CLAIM-1371, CLAIM-1443 |
-  | A27 | §12 | CLAIM-1198 |
-  | A27, A33 §13 | creators collectively indispensable | CLAIM-tmptsl86 |
-  | A27, A46 §5.1 | interruption's resumption cost | CLAIM-tmpe1f8v |
-  | A33 | §7 | CLAIM-tmpb3a9g |
-  | A33 | §11 | CLAIM-tmpu3lwk |
-  | A33 §12, A46 §5.2 | asymmetric resolve | CLAIM-tmpbv0ce |
-  | A33 | §12.2 | CLAIM-tmptpfvz |
-  | A33 | §14 | CLAIM-523, CLAIM-tmp2e8d8 |
-  | A33 | §19 | CLAIM-tmpgnq7h |
-  | A46 | §2 | CLAIM-1357 |
-  | A46 | §8 | CLAIM-tmpwqcx4 |
-  | A46 | §19.6 | CLAIM-tmp2bumj |
-  | A46 | §21 | CLAIM-1390, CLAIM-1429 |
-  | A46 | its close | CLAIM-tmp2ijiu |
+  | A27 | §1 | [CLAIM-1813](../claims.d/CLAIM-1813.md) |
+  | A27 | §2.1 | [CLAIM-1532](../claims.d/CLAIM-1532.md) |
+  | A27 | §3, §3.1 | [CLAIM-437](../claims.d/CLAIM-437.md), [CLAIM-438](../claims.d/CLAIM-438.md), [CLAIM-1518](../claims.d/CLAIM-1518.md), [CLAIM-1490](../claims.d/CLAIM-1490.md), [CLAIM-1491](../claims.d/CLAIM-1491.md) |
+  | A27 | §4 | [CLAIM-344](../claims.d/CLAIM-344.md), [CLAIM-349](../claims.d/CLAIM-349.md), [CLAIM-1703](../claims.d/CLAIM-1703.md), [CLAIM-1769](../claims.d/CLAIM-1769.md), [CLAIM-1779](../claims.d/CLAIM-1779.md), [CLAIM-1793](../claims.d/CLAIM-1793.md), [CLAIM-1798](../claims.d/CLAIM-1798.md), [CLAIM-1821](../claims.d/CLAIM-1821.md) |
+  | A27 | §5 | [ARG-088](../arguments.d/ARG-088.md), [CLAIM-523](../claims.d/CLAIM-523.md), [CLAIM-tmpldzw9](../claims.d/CLAIM-tmpldzw9.md) |
+  | A27 | §6, §6.1 | [CLAIM-603](../claims.d/CLAIM-603.md), [CLAIM-690](../claims.d/CLAIM-690.md), [CLAIM-1528](../claims.d/CLAIM-1528.md), [CLAIM-1536](../claims.d/CLAIM-1536.md), [CLAIM-1542](../claims.d/CLAIM-1542.md), [CLAIM-613](../claims.d/CLAIM-613.md), [CLAIM-615](../claims.d/CLAIM-615.md), [CLAIM-617](../claims.d/CLAIM-617.md) |
+  | A27 | §7 | [CLAIM-354](../claims.d/CLAIM-354.md), [CLAIM-357](../claims.d/CLAIM-357.md), [CLAIM-534](../claims.d/CLAIM-534.md), [CLAIM-605](../claims.d/CLAIM-605.md), [CLAIM-673](../claims.d/CLAIM-673.md), [CLAIM-1726](../claims.d/CLAIM-1726.md) |
+  | A27 | §7.1 | [CLAIM-624](../claims.d/CLAIM-624.md), [CLAIM-671](../claims.d/CLAIM-671.md), [CLAIM-687](../claims.d/CLAIM-687.md), [CLAIM-722](../claims.d/CLAIM-722.md), [CLAIM-727](../claims.d/CLAIM-727.md), [CLAIM-738](../claims.d/CLAIM-738.md), [CLAIM-1252](../claims.d/CLAIM-1252.md), [CLAIM-1548](../claims.d/CLAIM-1548.md) |
+  | A27 | §8, §8.1, §8.2 | [CLAIM-tmpa5ipg](../claims.d/CLAIM-tmpa5ipg.md), [CLAIM-1476](../claims.d/CLAIM-1476.md), [CLAIM-1500](../claims.d/CLAIM-1500.md), [CLAIM-1747](../claims.d/CLAIM-1747.md), [CLAIM-1826](../claims.d/CLAIM-1826.md), [CLAIM-tmpa0ddh](../claims.d/CLAIM-tmpa0ddh.md) |
+  | A27 | §9 | [CLAIM-1308](../claims.d/CLAIM-1308.md) |
+  | A27 | §10 | [CLAIM-1371](../claims.d/CLAIM-1371.md), [CLAIM-1443](../claims.d/CLAIM-1443.md) |
+  | A27 | §12 | [CLAIM-1198](../claims.d/CLAIM-1198.md) |
+  | A27, A33 §13 | creators collectively indispensable | [CLAIM-tmptsl86](../claims.d/CLAIM-tmptsl86.md) |
+  | A27, A46 §5.1 | interruption's resumption cost | [CLAIM-tmpe1f8v](../claims.d/CLAIM-tmpe1f8v.md) |
+  | A33 | §7 | [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) |
+  | A33 | §11 | [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) |
+  | A33 §12, A46 §5.2 | asymmetric resolve | [CLAIM-tmpbv0ce](../claims.d/CLAIM-tmpbv0ce.md) |
+  | A33 | §12.2 | [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) |
+  | A33 | §14 | [CLAIM-523](../claims.d/CLAIM-523.md), [CLAIM-tmp2e8d8](../claims.d/CLAIM-tmp2e8d8.md) |
+  | A33 | §19 | [CLAIM-tmpgnq7h](../claims.d/CLAIM-tmpgnq7h.md) |
+  | A46 | §2 | [CLAIM-1357](../claims.d/CLAIM-1357.md) |
+  | A46 | §8 | [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md) |
+  | A46 | §19.6 | [CLAIM-tmp2bumj](../claims.d/CLAIM-tmp2bumj.md) |
+  | A46 | §21 | [CLAIM-1390](../claims.d/CLAIM-1390.md), [CLAIM-1429](../claims.d/CLAIM-1429.md) |
+  | A46 | its close | [CLAIM-tmp2ijiu](../claims.d/CLAIM-tmp2ijiu.md) |
 
-  CLAIM-687 is stated, not cited: A27 §7.1 builds the inversion from
-  CLAIM-671 and CLAIM-690, and its first half is CLAIM-687's proposition, as
-  that claim's note of 2026-12-06 says. CLAIM-tmp6qn48 is not a member: A46
+  [CLAIM-687](../claims.d/CLAIM-687.md) is stated, not cited: A27 §7.1 builds the inversion from
+  [CLAIM-671](../claims.d/CLAIM-671.md) and [CLAIM-690](../claims.d/CLAIM-690.md), and its first half is [CLAIM-687](../claims.d/CLAIM-687.md)'s proposition, as
+  that claim's note of 2026-12-06 says. [CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md) is not a member: A46
   §18.1 states two of its four things.
 
 ## The expectation, checked
@@ -112,17 +112,17 @@ chose: "go ahead with the one focused work".
 The sections were found by script and the uses by reading. Each in-text
 citation in A27 was located in its section (§1 to §12; the provenance table
 begins after §12). In A33 and A46 almost every citation sits in a "Nucleation
-anchors" list; the in-text ones are CLAIM-523 (A33 §14), CLAIM-1357 (A46 §2),
-and CLAIM-1390 and CLAIM-1429 (A46 §21). The claims the drafts state
+anchors" list; the in-text ones are [CLAIM-523](../claims.d/CLAIM-523.md) (A33 §14), [CLAIM-1357](../claims.d/CLAIM-1357.md) (A46 §2),
+and [CLAIM-1390](../claims.d/CLAIM-1390.md) and [CLAIM-1429](../claims.d/CLAIM-1429.md) (A46 §21). The claims the drafts state
 without citing were taken from the filers' notes, each of which quotes the
 passage. Twenty-eight entries appear only in anchor or provenance lists and are
-not members yet: CLAIM-099, CLAIM-403, CLAIM-418, CLAIM-545, CLAIM-552,
-CLAIM-656, CLAIM-679, CLAIM-732, CLAIM-1246, CLAIM-1286, CLAIM-1334,
-CLAIM-1375, CLAIM-1398, CLAIM-1430, CLAIM-1453, CLAIM-1502, CLAIM-1506,
-CLAIM-1516, CLAIM-1522, CLAIM-1525, CLAIM-1527, CLAIM-1540, CLAIM-1561,
-CLAIM-1597, CLAIM-1608, CLAIM-1615, CLAIM-1649 and CLAIM-1704. An anchor
+not members yet: [CLAIM-099](../claims.d/CLAIM-099.md), [CLAIM-403](../claims.d/CLAIM-403.md), [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-545](../claims.d/CLAIM-545.md), [CLAIM-552](../claims.d/CLAIM-552.md),
+[CLAIM-656](../claims.d/CLAIM-656.md), [CLAIM-679](../claims.d/CLAIM-679.md), [CLAIM-732](../claims.d/CLAIM-732.md), [CLAIM-1246](../claims.d/CLAIM-1246.md), [CLAIM-1286](../claims.d/CLAIM-1286.md), [CLAIM-1334](../claims.d/CLAIM-1334.md),
+[CLAIM-1375](../claims.d/CLAIM-1375.md), [CLAIM-1398](../claims.d/CLAIM-1398.md), [CLAIM-1430](../claims.d/CLAIM-1430.md), [CLAIM-1453](../claims.d/CLAIM-1453.md), [CLAIM-1502](../claims.d/CLAIM-1502.md), [CLAIM-1506](../claims.d/CLAIM-1506.md),
+[CLAIM-1516](../claims.d/CLAIM-1516.md), [CLAIM-1522](../claims.d/CLAIM-1522.md), [CLAIM-1525](../claims.d/CLAIM-1525.md), [CLAIM-1527](../claims.d/CLAIM-1527.md), [CLAIM-1540](../claims.d/CLAIM-1540.md), [CLAIM-1561](../claims.d/CLAIM-1561.md),
+[CLAIM-1597](../claims.d/CLAIM-1597.md), [CLAIM-1608](../claims.d/CLAIM-1608.md), [CLAIM-1615](../claims.d/CLAIM-1615.md), [CLAIM-1649](../claims.d/CLAIM-1649.md) and [CLAIM-1704](../claims.d/CLAIM-1704.md). An anchor
 list says a section draws on an entry; whether the section's text uses it is
-a reading of that section, not yet done. CLAIM-656 is the likeliest: A33 §10
+a reading of that section, not yet done. [CLAIM-656](../claims.d/CLAIM-656.md) is the likeliest: A33 §10
 builds a test on its mechanism.
 
 ## Alternatives considered
@@ -133,7 +133,7 @@ builds a test on its mechanism.
 - **Fold the drafts into the umbrella with no work of their own.** The
   assistant's first recommendation, resting partly on the claim that a second
   work would duplicate the first. Works are views and overlap by design
-  (ADR-104, ADR-169), and the owner asked for both.
+  ([ADR-104](ADR-104.md), [ADR-169](ADR-169.md)), and the owner asked for both.
 - **Membership in the focused work only.** It would leave
   organizational-origins-of-misalignment without the members of the part it
   is declared to contain, so a reader filtering by the umbrella would miss its
@@ -143,16 +143,16 @@ builds a test on its mechanism.
   be a change to the tool; the blurb carries the relation in prose until one
   is needed.
 - **Counting anchor lists as membership.** A33 and A46 would add twenty-eight
-  more members at once. ADR-104 excludes a provenance citation with no use in
+  more members at once. [ADR-104](ADR-104.md) excludes a provenance citation with no use in
   the text; an anchor list is closer to that than to a use.
 
 ## Consequences
 
 - `luria.yaml` gains one work; organizational-origins-of-misalignment's blurb
   names the part. The change waits on the owner's merge.
-- Sixty-four entries gain both terms (one, CLAIM-tmp2ijiu, already held the
+- Sixty-four entries gain both terms (one, [CLAIM-tmp2ijiu](../claims.d/CLAIM-tmp2ijiu.md), already held the
   umbrella). Membership says nothing of standing: forty-odd members are
   Proposed, and a manuscript drawn from the work carries their conditions, as
-  CLAIM-671's note warns for its supposed role.
+  [CLAIM-671](../claims.d/CLAIM-671.md)'s note warns for its supposed role.
 - The anchor-only entries wait for a section-by-section reading of A33 and
   A46.
