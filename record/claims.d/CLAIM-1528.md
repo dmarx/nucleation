@@ -21,6 +21,9 @@ date: '2026-11-28'
 line:
 - scholarly-publishing
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1530
 complements:

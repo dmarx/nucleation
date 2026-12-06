@@ -27,6 +27,9 @@ date: '2026-12-06'
 line:
 - will-organization
 - dependence-and-domination
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1722
 summary: >-

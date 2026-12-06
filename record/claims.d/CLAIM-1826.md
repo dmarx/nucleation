@@ -23,6 +23,9 @@ date: '2026-12-04'
 line:
 - organizational-normativity
 - dependence-and-domination
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 uses:
 - TERM-218
 complements:

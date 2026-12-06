@@ -32,6 +32,8 @@ line:
 - self-correction
 works:
 - organization-of-ignorance
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-673
 - CLAIM-1561

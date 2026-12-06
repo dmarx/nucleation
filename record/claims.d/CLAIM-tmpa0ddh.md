@@ -27,6 +27,9 @@ date: '2026-12-06'
 line:
 - dependence-and-domination
 - self-correction
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-727
 - CLAIM-404

@@ -25,6 +25,9 @@ date: '2026-12-06'
 line:
 - organizational-normativity
 - gamed-evaluators
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1453
 bears_on:

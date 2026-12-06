@@ -93,6 +93,8 @@ works:
 - atlas
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-624
 - CLAIM-619

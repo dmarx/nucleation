@@ -31,6 +31,9 @@ date: '2026-11-26'
 line:
 - record-as-apparatus
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1429
 complements:

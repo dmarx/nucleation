@@ -33,6 +33,9 @@ line:
 - will-organization
 - organizational-affect
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1491
 complements:

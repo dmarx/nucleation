@@ -24,6 +24,9 @@ tags:
 date: '2026-12-04'
 line:
 - will-organization
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-331
 - CLAIM-344

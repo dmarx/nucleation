@@ -63,6 +63,9 @@ date: '2026-11-07'
 line:
 - will-organization
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-047
 - CLAIM-287

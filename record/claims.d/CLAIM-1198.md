@@ -37,6 +37,8 @@ rests_on:
 - CLAIM-075
 works:
 - governance-of-possibility
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 summary: 'A48 §12 of the exchange "Explain First Contact RL" (ChatGPT, 2026-11-23),
   the manuscript governance-of-possibility: conserve "a capability and its conditions
   of reproduction, not a particular organizational occupant". It answers part of

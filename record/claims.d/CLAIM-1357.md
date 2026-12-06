@@ -32,6 +32,9 @@ date: '2026-11-26'
 line:
 - distributed-agency
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-060
 - CLAIM-1398

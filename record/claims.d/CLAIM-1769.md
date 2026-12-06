@@ -22,6 +22,9 @@ date: '2026-12-04'
 line:
 - will-organization
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 grounds:
 - LIT-3511
 summary: >-

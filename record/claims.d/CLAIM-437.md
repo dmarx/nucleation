@@ -61,6 +61,9 @@ tags:
 date: '2026-10-23'
 line:
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-440
 complements:

@@ -127,6 +127,8 @@ works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 uses:
 - TERM-064
 - TERM-023

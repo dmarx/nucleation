@@ -29,6 +29,9 @@ date: '2026-12-04'
 line:
 - will-organization
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-354
 - CLAIM-1371

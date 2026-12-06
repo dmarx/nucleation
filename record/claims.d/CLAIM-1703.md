@@ -25,6 +25,9 @@ date: '2026-12-04'
 line:
 - record-as-apparatus
 - will-organization
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-358
 - CLAIM-761

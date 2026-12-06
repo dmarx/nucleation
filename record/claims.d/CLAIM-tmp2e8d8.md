@@ -32,6 +32,9 @@ date: '2026-12-06'
 line:
 - dependence-and-domination
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-tmph55ee
 - CLAIM-tmpbv0ce

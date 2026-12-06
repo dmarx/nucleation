@@ -45,6 +45,9 @@ line:
 - organizational-normativity
 - distributed-agency
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-464
 complements:

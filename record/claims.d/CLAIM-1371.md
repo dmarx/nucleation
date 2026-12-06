@@ -40,6 +40,9 @@ line:
 - organizational-normativity
 - rightful-power
 - self-correction
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1252
 - CLAIM-1287
