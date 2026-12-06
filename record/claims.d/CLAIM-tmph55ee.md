@@ -162,6 +162,6 @@ is the assistant's (Claude, in this session).
 
 **The owner's choice, 2026-12-06.** The owner chose reading (c). This
 claim's "endorsed pursuit" is the pursuit the will-organization grants
-precedence (DISTINCTION-tmp332d7), and it now rests on CLAIM-283. The
-owner's pantry (CASE-tmpcumzu, CLAIM-tmp0i4rr) carries it one step back,
+precedence ([DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)), and it now rests on [CLAIM-283](CLAIM-283.md). The
+owner's pantry ([CASE-tmpcumzu](../cases.d/CASE-tmpcumzu.md), [CLAIM-tmp0i4rr](CLAIM-tmp0i4rr.md)) carries it one step back,
 to where the available options come from.

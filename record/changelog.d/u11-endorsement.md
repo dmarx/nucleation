@@ -15,8 +15,8 @@
 ### Changed
 
 - **The U11 choice is settled on the will-organization reading.** The
-  owner chose it on 2026-12-06. DISTINCTION-tmp332d7 (an endorsed pursuit
+  owner chose it on 2026-12-06. [DISTINCTION-tmp332d7](record/distinctions.d/DISTINCTION-tmp332d7.md) (an endorsed pursuit
   and a predisposition differ in whether their precedence is granted)
-  replaces DISTINCTION-tmp4ara4, which fused two axes. CLAIM-437 and
-  CLAIM-438 stand. CLAIM-433 and QUESTION-267 carry notes on what the
+  replaces [DISTINCTION-tmp4ara4](record/distinctions.d/DISTINCTION-tmp4ara4.md), which fused two axes. [CLAIM-437](record/claims.d/CLAIM-437.md) and
+  [CLAIM-438](record/claims.d/CLAIM-438.md) stand. [CLAIM-433](record/claims.d/CLAIM-433.md) and [QUESTION-267](record/questions.d/QUESTION-267.md) carry notes on what the
   reading changes for them.

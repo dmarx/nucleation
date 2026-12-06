@@ -93,7 +93,7 @@ provide "external support for the organization of volition".
 This axis is not this distinction's. Appetitive and consummatory curation
 both work within consumption. A's axis asks whether curation serves an
 endorsed pursuit or the consumption that competes with it (see
-DISTINCTION-tmp332d7, which replaced DISTINCTION-tmp4ara4 when the owner
+[DISTINCTION-tmp332d7](DISTINCTION-tmp332d7.md), which replaced [DISTINCTION-tmp4ara4](DISTINCTION-tmp4ara4.md) when the owner
 chose reading (c) on 2026-12-06: the two differ in granted precedence).
 
 A proposed change, which waits on the owner: file it as a distinction of

@@ -59,8 +59,8 @@ summary: >-
 # DISTINCTION-tmp4ara4: Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first
 
 **Superseded, 2026-12-06.** The owner chose reading (c) over this one
-(alternative (a)) and over the revision noted on CLAIM-437 (alternative
-(b)). DISTINCTION-tmp332d7 replaces it, drawn on granted against claimed
+(alternative (a)) and over the revision noted on [CLAIM-437](../claims.d/CLAIM-437.md) (alternative
+(b)). [DISTINCTION-tmp332d7](DISTINCTION-tmp332d7.md) replaces it, drawn on granted against claimed
 precedence. The note of 2026-12-06 below gives the reason: this
 distinction fuses two axes.
 

@@ -31,9 +31,9 @@ summary: >-
 without changing it. That leaves open which features of an environment
 decide the outcome between the two. A14 names candidates: "requirements
 for coordination, effort, time and environmental support". Under
-DISTINCTION-tmp4ara4's alternative (a), since superseded, the question
+[DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md)'s alternative (a), since superseded, the question
 was which sense of wanting a given environment favours. Under the
-reading the owner chose (DISTINCTION-tmp332d7), it is which pursuits an
+reading the owner chose ([DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)), it is which pursuits an
 environment lets win precedence without the will-organization's grant.
 
 A14 continues: "distributed curation may historically have provided part

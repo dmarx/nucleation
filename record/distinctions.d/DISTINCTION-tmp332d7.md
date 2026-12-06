@@ -49,39 +49,39 @@ bears_on:
 summary: >-
   The reading of the owner's U11 that the owner chose on 2026-12-06,
   alternative (c) of the workbench entry of that date, replacing
-  DISTINCTION-tmp4ara4. That distinction fused this axis with model-based
+  [DISTINCTION-tmp4ara4](DISTINCTION-tmp4ara4.md). That distinction fused this axis with model-based
   against cached control, and its test read only the second. The test
   here reads the grant. It is Ainslie's precommitment, offered at a remove
   from the cue. The wording is the assistant's (Claude, in this session);
   the reading is the owner's choice.
 ---
-<!-- inactive-ok-file: CLAIM-442 CLAIM-447 CLAIM-1797 THEORY-062 — Proposed; the will-organization and affect entries this distinction joins -->
+<!-- inactive-ok-file: CLAIM-447 CLAIM-1797 THEORY-062 — Proposed; the will-organization and affect entries this distinction joins -->
 
 # DISTINCTION-tmp332d7: An endorsed pursuit and a predisposition differ in whether the will-organization grants their precedence
 
 ## The sides
 
 - **Endorsed pursuit.** The owner's "I want to be healthy",
-  "my endorsed pursuit process" (CLAIM-tmph55ee). Its precedence is
+  "my endorsed pursuit process" ([CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md)). Its precedence is
   granted by the will-organization. The grant can be renewed by
   reflection, or carried by a learned disposition without reflection
-  (CLAIM-1797).
+  ([CLAIM-1797](../claims.d/CLAIM-1797.md)).
 - **Predisposition.** The owner's "options that I'm predisposed to
   consume". It claims precedence, and in an environment of immediately
-  available options it wins without a grant (CLAIM-283, Active: claimed
+  available options it wins without a grant ([CLAIM-283](../claims.d/CLAIM-283.md), Active: claimed
   precedence "is not granted authority").
 
 ## What it does not separate
 
 Model-based against cached control. Either side can run either way:
 
-- Berridge's 'wanting' has a model-based form (LIT-584, as THEORY-062
+- Berridge's 'wanting' has a model-based form ([LIT-584](../literature.d/LIT-584.md), as [THEORY-062](../theory.d/THEORY-062.md)
   reports it).
-- An endorsed commitment can run cached (CLAIM-1797).
+- An endorsed commitment can run cached ([CLAIM-1797](../claims.d/CLAIM-1797.md)).
 - The owner's pantry is one cache that holds both granted and ungranted
-  contents (CASE-tmpcumzu).
+  contents ([CASE-tmpcumzu](../cases.d/CASE-tmpcumzu.md)).
 
-Outcome devaluation reads that axis (THEORY-062, CLAIM-447), not this
+Outcome devaluation reads that axis ([THEORY-062](../theory.d/THEORY-062.md), [CLAIM-447](../claims.d/CLAIM-447.md)), not this
 one.
 
 ## Why the test is a binding
@@ -91,10 +91,10 @@ cue, the agent can say which pursuits they would let govern, and can act
 to keep the others from it. Offering a costless way to bind against a
 pursuit, before the cue is present, reads that. The pantry makes the test
 ordinary: the list written at home against the trolley filled in the
-aisle. The record holds Ainslie on precommitment (LIT-586).
+aisle. The record holds Ainslie on precommitment ([LIT-586](../literature.d/LIT-586.md)).
 
 ## Relations
 
-It replaces DISTINCTION-tmp4ara4. It takes CLAIM-437 and CLAIM-438 as
+It replaces [DISTINCTION-tmp4ara4](DISTINCTION-tmp4ara4.md). It takes [CLAIM-437](../claims.d/CLAIM-437.md) and [CLAIM-438](../claims.d/CLAIM-438.md) as
 they stand: 'wanting' stays Berridge's incentive salience, which can sit
 on either side.

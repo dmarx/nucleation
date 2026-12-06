@@ -304,9 +304,9 @@ on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-8
 <!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
 **Alternative (b), not taken.** The owner chose reading (c) on
-2026-12-06: endorsement is the will-organization's grant (CLAIM-tmp6axvs,
-DISTINCTION-tmp332d7). The revision this note proposes is not made, and
-this claim and CLAIM-438 stand as they are.
+2026-12-06: endorsement is the will-organization's grant ([CLAIM-tmp6axvs](CLAIM-tmp6axvs.md),
+[DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)). The revision this note proposes is not made, and
+this claim and [CLAIM-438](CLAIM-438.md) stand as they are.
 
 A13 §1 (A's voice) restates this claim accurately: "Wanting: the
 significance of something relative to a pursuit process. Liking: the
