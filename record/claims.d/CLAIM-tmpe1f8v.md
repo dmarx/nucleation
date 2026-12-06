@@ -39,7 +39,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1722 CLAIM-1793 TERM-237 LEAD-348 — Proposed or Open; the entries of 2026-12-04 this claim sets beside -->
+<!-- inactive-ok-file: CLAIM-1722 CLAIM-1793 TERM-237 LEAD-348 LEAD-tmp4hznt — Proposed or Open; the entries of 2026-12-04 this claim sets beside -->
 
 # CLAIM-tmpe1f8v: An interruption's resumption cost is an externality the interrupter does not bear
 
@@ -75,12 +75,30 @@ economically illegible. This produces another form of externalized cost."
   resumed" in attentional autonomy. Resumption is the transition whose
   cost this claim prices.
 - LEAD-348 already proposes measuring resumption cost in an open-ended
-  task; a lead to price an advertisement's resumption cost is filed from
-  A35 of the same exchange.
+  task; LEAD-tmp4hznt, filed from A35 of the same exchange, would compare
+  the same advertising time placed at transitions and distributed through
+  an activity.
+
+## A35's restatement
+
+A35 §7 (exchange l.11252-11302), on YouTube mid-rolls, names the further
+costs for a viewer ("reconstruct an argument, recover an emotional state,
+remember a preceding explanation or reestablish concentration") and adds
+one for the creator: "the organization of the work is disrupted". It
+marks the limit of retention as evidence: "Continued consumption does not
+establish that the interrupted pursuit remained adequately supported."
+Its illustrative slider model of advertising time against reorganization
+time "Assumes additive costs and successful resumption after every
+interruption" (l.11287), so it shows the bookkeeping, not a measurement.
+A35 §X (l.11812) lists the claim as a candidate entry: "**Interruption
+externality:** The cost imposed by interrupting a temporally extended
+activity includes the organizational work required for resumption, not
+merely the duration of the interruption."
 
 ## What it does not say
 
 That every interruption is a harm, or that the resumption cost exceeds the
 value of what interrupts. It gives no measurement: the size of the
 resumption cost, and whether it grows at the collective scale as A says,
-are empirical.
+are empirical. Where resumption fails, the cost is not additive at all:
+the pursuit is lost, which A35's model leaves out.

@@ -69,6 +69,11 @@ A17 §4 (exchange l.5118-5128), on YouTube and its creators:
 A names "unions, professional associations, cooperatives and other
 intermediate-scale institutions" as what can supply those mechanisms.
 
+A33 §13 (exchange l.10642), outlining the integrated manuscript, keeps it
+as a rule: "Distinguish functional indispensability from bargaining
+authority. A population can be collectively indispensable while remaining
+individually substitutable."
+
 ## Where it meets the record
 
 - CLAIM-690 holds that control of terms, not the magnitude of dependence,
