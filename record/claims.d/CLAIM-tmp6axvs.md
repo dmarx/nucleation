@@ -9,8 +9,9 @@ statement: >-
   claimed and won without one; whether a pursuit is computed from
   predicted futures (model-based) or from learned, cached value is a
   second axis that crosses the first, since a cue-triggered 'wanting' can
-  revalue at once from a model and an endorsed commitment can come to
-  govern through a learned disposition; so the harm U11 names, an
+  revalue at once from a model, an endorsed commitment can come to govern
+  through a learned disposition, and a cache outside the agent, such as a
+  pantry, can be filled by a grant or by ungranted precedence alike; so the harm U11 names, an
   environment of immediately available options short-circuiting an
   endorsed pursuit, is ungranted precedence prevailing, the vocabulary of
   'wanting' and 'liking' needs no revision to hold it, and outcome
@@ -46,6 +47,7 @@ rests_on:
 grounds:
 - THEORY-062
 - LIT-584
+- CASE-tmpcumzu
 summary: >-
   Workshopped at the owner's request of 2026-12-06 to weigh whether
   revising the record's account of wanting for the owner's U11 of the
@@ -134,7 +136,17 @@ precedence prevail.
 
 ## Standing
 
-An interpretive thesis joining held entries; nothing in it is new
-evidence. The weakest step is the claim that the axes cross in the
-cases U11 concerns, rather than only in the laboratory. That is
-`defeated_if`'s first clause.
+An interpretive thesis joining held entries. The step it was weakest on
+was whether the two axes cross in everyday cases U11 concerns, not only in
+the laboratory. The owner's pantry (CASE-tmpcumzu, 2026-12-06) answers
+it. The pantry is a cache of the acquisition process: it amortizes the
+trip, and does not track a change of value until it is restocked. The
+same pantry can be filled by store salience (ungranted) or from a
+shopping list (granted), so cached control crosses endorsement in an
+everyday case.
+
+That answer extends the axis from caches inside the agent (cached values,
+THEORY-062) to caches outside it (stocked options). The two share the
+marks that matter here, amortization and insensitivity to devaluation
+until refilled. Whether they are one axis or two parallel ones is open.
+The claim needs only that each crosses endorsement.
