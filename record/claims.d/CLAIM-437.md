@@ -304,7 +304,7 @@ on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-8
 <!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
 **Alternative (b), reopened.** Filed beside alternative (a),
-DISTINCTION-tmp4ara4. The owner's go-ahead of 2026-12-06 had set (b)
+[DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md). The owner's go-ahead of 2026-12-06 had set (b)
 aside, and the owner reopened it the same day, asking whether the
 reorganization it forces might be productive. The last paragraph of this
 note gives what that showed.
@@ -346,13 +346,13 @@ above maps incentive salience onto what one is "predisposed to consume"
 and endorsement onto 'wanting'. The record holds two things against that
 mapping:
 
-- 'wanting' in Berridge's sense has a model-based form (LIT-584, as
-  THEORY-062 reports it);
+- 'wanting' in Berridge's sense has a model-based form ([LIT-584](../literature.d/LIT-584.md), as
+  [THEORY-062](../theory.d/THEORY-062.md) reports it);
 - endorsement is the will-organization's grant, not a kind of salience
-  (CLAIM-283, CLAIM-442, CLAIM-122).
+  ([CLAIM-283](CLAIM-283.md), [CLAIM-442](CLAIM-442.md), [CLAIM-122](CLAIM-122.md)).
 
 So (b) as worded would put a will-organization distinction into this
-claim's vocabulary. CLAIM-tmp6axvs puts it where the record holds it, and
+claim's vocabulary. [CLAIM-tmp6axvs](CLAIM-tmp6axvs.md) puts it where the record holds it, and
 on that reading this claim needs no revision. The workbench entry of
 2026-12-06 maps the alternatives. In the assistant's voice; the choice is
 the owner's.
