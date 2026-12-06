@@ -63,6 +63,8 @@ summary: >-
   exchange "Hyper Palatable Foods Explained"); adopting it is the owner's
   call.
 ---
+
+<!-- inactive-ok-file: CLAIM-tmpu3lwk — new; CLAIM-1371 CLAIM-1500 TERM-181 — Proposed, the entries A cites instead -->
 <!-- inactive-ok-file: CLAIM-657 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: CLAIM-1559 CLAIM-1140 CLAIM-1550 CLAIM-1546 — Proposed; filed from the same exchange, and the held neighbour -->
 
@@ -104,3 +106,27 @@ must answer to separate criteria, and the pathology is their merging, not
 selection as such. That answers the objection that protecting members from
 the consequences of speaking would leave an organization unable to weigh
 what they say.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A32 §4
+
+A32 §4 (exchange l.9877-9893) tabulates commercial and political
+selection over research ("Which questions produce monetizable outcomes?"
+against "Which questions advance current policy priorities?") and says:
+"Both criteria have legitimate applications. … The problem arises when
+these criteria exhaust the conditions under which inquiry can acquire
+resources. A healthy scientific ecology needs some independently
+maintained capacity to investigate matters whose significance has not yet
+been established, including questions that may call prevailing commercial
+or political priorities into question." Bolded: "**The authority to
+pursue a purpose is not necessarily the authority to decide which
+inquiries into that purpose deserve to exist.**"
+
+This is this claim at the scale of a research system: distinct criteria
+for which inquiry is resourced collapsing into compatibility with
+governing (or commercial) priorities. A cites CLAIM-1500 and "optimization
+jurisdiction" (TERM-181), not this claim; its bolded line is CLAIM-1371's
+distinction moved from whether a purpose continues to which inquiries
+into it exist. CLAIM-tmpu3lwk takes up the convergence of the two
+regimes. No change proposed. The note is the assistant's (Claude, in this
+session), reporting A's (ChatGPT's) text; adopting what it reports is the
+owner's call.

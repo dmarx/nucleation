@@ -49,6 +49,8 @@ draws_on:
 - THEORY-136
 - THEORY-151
 ---
+
+<!-- inactive-ok-file: CLAIM-tmpu3lwk QUESTION-tmp4ltq5 CLAIM-tmpnz9ns — new, filed from the exchange "Contemporary Advertising Ecosystem" -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
 <!-- inactive-ok-file: LIT-1609 — Deferred; its introduction read on 2026-10-29 and cited in the note of that date for that part, nothing here rests on it -->
 
@@ -172,3 +174,38 @@ its introduction.
   introduction's only one.
 
 The case is unchanged.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A32 §§1 and 7
+
+The owner's U22 (exchange l.9726): "oh hey, let's also integrate the
+republicans attack on science, education, and research to the account."
+A32 §1 adds particulars this case lacks, from web sources A cited and this
+filing has not read, kept as the exchange's (l.9746-9782): Institute of
+Education Sciences staffing "192 → 22", "Approximately 89% reduction
+during 2025, documented by the GAO on December 1, 2026"; new NSF awards
+in FY2026 down 45% against the FY2021-24 average (Grant Witness figures,
+via the Association of American Universities); about 400 federal datasets
+deleted or altered (an August 2026 investigation); NSF FY2026 enacted
+appropriations down 0.9%, "Congress preserved considerably more funding
+than the administration initially requested"; the executive order of
+March 20, 2025 toward closing the Department of Education; grant
+terminations on disfavored subjects, with legal challenges; Senators
+Collins and Murkowski among Republicans preserving independent NIH grant
+selection; and a December 2, 2026 appeals ruling against terminating
+grants under a presidential-priorities regulation. A separates the
+administration's actions from enacted appropriations and says Republican
+lawmakers "have not uniformly supported" the cuts (l.9744); the owner's
+U22 says "republicans".
+
+A32 §7 reads the IES cut as "Destruction of the evaluator rather than
+correction of the evaluation": the restructuring was justified by poor
+outcomes, yet IES produces the evidence about those outcomes, and the GAO
+"found that the Department of Education had not supplied analysis
+substantiating its chosen staffing level" (l.9967-9985). That is the
+question QUESTION-tmp4ltq5 files. A32 §9 makes this case the political
+regime of CLAIM-tmpu3lwk, and A32 §8 the ground of CLAIM-tmpnz9ns.
+
+A proposed change, waiting on the owner: add CLAIM-727 to `illustrates`
+for the IES particular. The note is the assistant's (Claude, in this
+session), reporting A's (ChatGPT's) text; adopting what it reports is the
+owner's call.
