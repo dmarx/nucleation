@@ -22,6 +22,9 @@ line:
 - organizational-normativity
 - organizational-affect
 - distributed-agency
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-656
 - CLAIM-1525

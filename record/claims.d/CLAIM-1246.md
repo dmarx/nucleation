@@ -42,6 +42,9 @@ date: '2026-11-24'
 line:
 - readiness
 - realizability
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-679
 summary: >-

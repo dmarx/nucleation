@@ -36,6 +36,7 @@ line:
 - pragmatic-transport
 works:
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 rests_on:
 - CLAIM-1243
 - CLAIM-470

@@ -38,6 +38,9 @@ line:
 - dependence-and-domination
 - organizational-normativity
 - gamed-evaluators
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1334
 - CLAIM-348

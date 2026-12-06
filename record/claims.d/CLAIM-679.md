@@ -92,6 +92,8 @@ summary: >-
   owner's call.
 works:
 - governance-of-possibility
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-679: Cutting slack to need freezes the configuration

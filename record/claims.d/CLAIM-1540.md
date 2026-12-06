@@ -23,6 +23,9 @@ line:
 - distributed-agency
 - organizational-normativity
 - scholarly-publishing
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1530
 - CLAIM-656

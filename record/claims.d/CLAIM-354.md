@@ -64,6 +64,8 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- capability-restraint-relational-freedom
+- cost-structure-of-possibility
 rests_on:
 - CLAIM-079
 - CLAIM-025
