@@ -45,7 +45,8 @@ summary: >-
   corrects A13's reading of wanting and liking. On this reading U11 uses a
   second sense of 'want', and [CLAIM-437](../claims.d/CLAIM-437.md) stays as it is. Alternative (b),
   revising [CLAIM-437](../claims.d/CLAIM-437.md)'s vocabulary, is the note of 2026-12-06 on [CLAIM-437](../claims.d/CLAIM-437.md).
-  The lead leans (a); the owner chooses. The wording is the assistant's
+  The lead leaned (a), and the owner's go-ahead of 2026-12-06 ("dialectic
+  on") adopted it under ADR-127. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
 
@@ -53,8 +54,11 @@ summary: >-
 
 # DISTINCTION-tmp4ara4: Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first
 
-**Alternative (a).** Filed beside alternative (b), the note of 2026-12-06
-on [CLAIM-437](../claims.d/CLAIM-437.md). The owner chooses between them.
+**Alternative (a), adopted.** Filed beside alternative (b), the note of
+2026-12-06 on [CLAIM-437](../claims.d/CLAIM-437.md). The lead leaned (a). The owner's go-ahead of
+2026-12-06 ("dialectic on"), which under ADR-127 adopts the lean the lead
+stated, chose it, and (b) is set aside. The status stays Proposed: the
+choice settles which reading is filed, not whether the distinction holds.
 
 ## The sides
 

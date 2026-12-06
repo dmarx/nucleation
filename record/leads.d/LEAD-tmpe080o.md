@@ -15,6 +15,7 @@ advances:
 - CLAIM-tmp66s7s
 - CLAIM-tmp4lcfp
 - QUESTION-474
+- CLAIM-tmpmd6zm
 summary: >-
   A36 §13 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), repeated at A40 XVI: four arrangements of allocation
@@ -24,6 +25,8 @@ summary: >-
   concentrate authority. The design is A's (ChatGPT, at A36 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: CLAIM-1544 CLAIM-1634 — Proposed; the self-correction claims the note of 2026-12-06 names -->
 
 # LEAD-tmpe080o: Compare centralized allocation, blocklists, publisher allowlists and shared advertiser pools on the same inventory
 
@@ -56,3 +59,19 @@ proceed only on approval).
 Units (publishers or ad slots), a partner able to vary eligibility rules
 before placement, and measures of "unwanted association" and "authority
 concentration". None is given.
+
+## Note of 2026-12-06: measuring "unwanted associations" (the assistant's)
+
+CLAIM-tmpmd6zm, filed in the same session, bears on the measure. Under
+arrangement B (platform selection with publisher blocklists), the creator
+notices and blocks, so the burden of correction is the creator's. By
+CLAIM-1544 and CLAIM-1634, a falling block or complaint rate then
+predicts both fewer objectionable placements and creators giving up. If
+"unwanted associations" is read from creator blocks or complaints, B will
+look better the more its creators tire. The measure should be an
+independent audit of placements, applied the same way to all four
+arrangements, with block rates recorded beside it so that the gap between
+the two can be read as the fatigue the claim predicts. That comparison
+also tests the claim. The wording of the note is the assistant's (Claude,
+in this session); any change to the design it proposes waits on the
+owner.
