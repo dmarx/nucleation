@@ -65,6 +65,7 @@ summary: >-
   thesis and its term now reads "goal-conduciveness", the owner having
   made that revision.
 ---
+<!-- inactive-ok-file: CLAIM-442 — Proposed; named in the note of 2026-12-06 on the reading the owner chose for U11 -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
 <!-- inactive-ok-file: CLAIM-440 TERM-076 — Proposed; the objection, the thesis, the reading and the term this reply bears on, cited as open -->
 
@@ -179,3 +180,20 @@ review. Its third defeater is untested: whether the relapsing addict's
 goal-conduciveness appraisal, measured apart from choice, is positive at
 the moment of taking, which [NOTE-1109](../notes.d/NOTE-1109.md) says the paper does not report; the
 record's only answer is [CLAIM-437](CLAIM-437.md)'s relativized sign, which is Proposed.
+
+## Note of 2026-12-06: the addict's "goal", reread (the assistant's)
+
+The claim keeps the sign right for the addict who gets the drug and
+enjoys it less by reading "goal conduciveness positive (the goal is
+attained)". The goal it counts is the drug. Under the reading of the
+owner's U11 that the owner chose on 2026-12-06 ([CLAIM-tmp6axvs](CLAIM-tmp6axvs.md),
+[DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)), that goal is the prevailing *claim*: precedence
+the sensitized pursuit wins, whether or not the will-organization grants
+it. The system's valence is read on what the negotiation grants
+([CLAIM-442](CLAIM-442.md)). So where the addict's grant runs against the drug, which the
+offered-binding test of [DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md) would show, the claim's
+"positive" is the valence of a perspective that prevails without
+authority. It is not the system's valence on the goal it endorses.
+Nothing in the claim is changed. A revision of this passage, should the
+owner want one, would say so. The wording of the note is the assistant's
+(Claude, in this session).

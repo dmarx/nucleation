@@ -83,6 +83,7 @@ summary: >-
 bears_on:
 - QUESTION-267
 ---
+<!-- inactive-ok-file: CLAIM-442 THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
 <!-- inactive-ok-file: CLAIM-1477 CLAIM-1480 CLAIM-1482 CLAIM-1487 CLAIM-1491 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
 <!-- inactive-ok-file: CLAIM-440 CLAIM-433 TERM-076 CLAIM-439 — Proposed or Open; the claims, readings, term and questions this reading bears on, cited as open -->
 <!-- inactive-ok-file: CLAIM-1566 CLAIM-1471 — Proposed; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
@@ -302,11 +303,10 @@ on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-8
 
 <!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
-**Alternative (b), set aside.** Filed beside alternative (a),
-[DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md). The owner's go-ahead of 2026-12-06 ("dialectic on"),
-which under [ADR-127](../decisions.d/ADR-127.md) adopts the lean the lead stated, chose (a). The
-revision of this claim's vocabulary proposed below is not made, and
-[CLAIM-438](CLAIM-438.md) is untouched.
+**Alternative (b), not taken.** The owner chose reading (c) on
+2026-12-06: endorsement is the will-organization's grant ([CLAIM-tmp6axvs](CLAIM-tmp6axvs.md),
+[DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)). The revision this note proposes is not made, and
+this claim and [CLAIM-438](CLAIM-438.md) stand as they are.
 
 A13 §1 (A's voice) restates this claim accurately: "Wanting: the
 significance of something relative to a pursuit process. Liking: the
@@ -339,3 +339,19 @@ with 'liking'. The proposed change, which waits on the owner:
 Nothing in this claim is changed by this note. In the assistant's voice
 (Claude, in this session), on the owner's U11; adopting it is the owner's
 call.
+
+**What weighing (b) showed (added the same day).** The revision proposed
+above maps incentive salience onto what one is "predisposed to consume"
+and endorsement onto 'wanting'. The record holds two things against that
+mapping:
+
+- 'wanting' in Berridge's sense has a model-based form ([LIT-584](../literature.d/LIT-584.md), as
+  [THEORY-062](../theory.d/THEORY-062.md) reports it);
+- endorsement is the will-organization's grant, not a kind of salience
+  ([CLAIM-283](CLAIM-283.md), [CLAIM-442](CLAIM-442.md), [CLAIM-122](CLAIM-122.md)).
+
+So (b) as worded would put a will-organization distinction into this
+claim's vocabulary. [CLAIM-tmp6axvs](CLAIM-tmp6axvs.md) puts it where the record holds it, and
+on that reading this claim needs no revision. The workbench entry of
+2026-12-06 maps the alternatives. In the assistant's voice; the choice is
+the owner's.

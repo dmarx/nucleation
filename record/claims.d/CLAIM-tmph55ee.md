@@ -33,6 +33,7 @@ line:
 rests_on:
 - CLAIM-1518
 - CLAIM-447
+- CLAIM-283
 complements:
 - CLAIM-437
 - CLAIM-1484
@@ -44,9 +45,9 @@ summary: >-
   pursuit process is short circuited by the immediacy of availability of
   options that I'm predisposed to consume." Filed in the owner's voice. A14
   and A15 build on it and credit it. How it stands to [CLAIM-437](CLAIM-437.md)'s
-  vocabulary is filed as two alternatives: alternative (a), a second sense
-  of wanting, [DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md); alternative (b), a revision of
-  [CLAIM-437](CLAIM-437.md)'s vocabulary, the note of 2026-12-06 on [CLAIM-437](CLAIM-437.md).
+  vocabulary was filed as two alternatives, and the owner chose a third
+  on 2026-12-06: its "endorsed" is the will-organization's grant
+  (DISTINCTION-tmp332d7, CLAIM-tmp6axvs), and CLAIM-437 stands as it is.
 ---
 
 <!-- inactive-ok-file: CLAIM-437 CLAIM-447 CLAIM-1518 CLAIM-1288 CLAIM-484 CLAIM-655 — Proposed; the claims this one rests on or sits beside -->
@@ -146,3 +147,21 @@ call.
   [TERM-tmpr1bu8](../terms.d/TERM-tmpr1bu8.md).
 - It does not say that A13's reading was the record's mistake. A13
   restated [CLAIM-437](CLAIM-437.md) and [CLAIM-438](CLAIM-438.md) as filed (see the note on [CLAIM-437](CLAIM-437.md)).
+
+## Note of 2026-12-06: where "endorsed" lives (the assistant's)
+
+Weighing the two readings of this claim ([DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md), and the
+note on [CLAIM-437](CLAIM-437.md)) at the owner's request placed its "endorsed pursuit"
+in the will-organization line, not among the saliences. The endorsed
+pursuit is the one the will-organization grants authority ([CLAIM-283](CLAIM-283.md):
+claimed precedence "is not granted authority"). What one is "predisposed
+to consume" claims precedence and, in the environment this claim
+describes, wins it without a grant. [CLAIM-tmp6axvs](CLAIM-tmp6axvs.md) states this and its
+consequences. Nothing in this claim is changed. The wording of the note
+is the assistant's (Claude, in this session).
+
+**The owner's choice, 2026-12-06.** The owner chose reading (c). This
+claim's "endorsed pursuit" is the pursuit the will-organization grants
+precedence ([DISTINCTION-tmp332d7](../distinctions.d/DISTINCTION-tmp332d7.md)), and it now rests on [CLAIM-283](CLAIM-283.md). The
+owner's pantry ([CASE-tmpcumzu](../cases.d/CASE-tmpcumzu.md), [CLAIM-tmp0i4rr](CLAIM-tmp0i4rr.md)) carries it one step back,
+to where the available options come from.
