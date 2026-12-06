@@ -62,10 +62,10 @@ concentration". None is given.
 
 ## Note of 2026-12-06: measuring "unwanted associations" (the assistant's)
 
-CLAIM-tmpmd6zm, filed in the same session, bears on the measure. Under
+[CLAIM-tmpmd6zm](../claims.d/CLAIM-tmpmd6zm.md), filed in the same session, bears on the measure. Under
 arrangement B (platform selection with publisher blocklists), the creator
 notices and blocks, so the burden of correction is the creator's. By
-CLAIM-1544 and CLAIM-1634, a falling block or complaint rate then
+[CLAIM-1544](../claims.d/CLAIM-1544.md) and [CLAIM-1634](../claims.d/CLAIM-1634.md), a falling block or complaint rate then
 predicts both fewer objectionable placements and creators giving up. If
 "unwanted associations" is read from creator blocks or complaints, B will
 look better the more its creators tire. The measure should be an

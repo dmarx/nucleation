@@ -47,10 +47,10 @@ summary: >-
   A contribution drawn across the filing of the exchange "Contemporary
   Advertising Ecosystem" (ChatGPT, 2026-12-06), joining it to the
   readiness line. A30 lists the capabilities incremental reform needs
-  (CLAIM-tmpgnq7h); the readiness line holds that rarer-exercised
-  capabilities are lost sooner (CLAIM-1259, Proposed, observed in
-  CASE-343 but not derived) and that capacities only an unasked query
-  needs can be optimized away unseen (CLAIM-1054). Sorting A30's list by
+  ([CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md)); the readiness line holds that rarer-exercised
+  capabilities are lost sooner ([CLAIM-1259](CLAIM-1259.md), Proposed, observed in
+  [CASE-343](../cases.d/CASE-343.md) but not derived) and that capacities only an unasked query
+  needs can be optimized away unseen ([CLAIM-1054](CLAIM-1054.md)). Sorting A30's list by
   how often each part is exercised predicts which goes first. It is a
   hypothesis; nothing in the filing tests it. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
@@ -61,11 +61,11 @@ summary: >-
 
 ## The claim
 
-A30 §XI of the exchange answers the owner's U21 (QUESTION-tmpwog1c) by
+A30 §XI of the exchange answers the owner's U21 ([QUESTION-tmpwog1c](../questions.d/QUESTION-tmpwog1c.md)) by
 listing what incremental reform needs: "maintained investigative
 capacity, available alternatives, sufficient transition resources,
 effective political contestation and enough time to learn without losing
-the ability to act on what is learned" (CLAIM-tmpgnq7h). A treats the
+the ability to act on what is learned" ([CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md)). A treats the
 list as one capability to be reproduced.
 
 The parts are not exercised equally often. Investigation and contestation
@@ -73,9 +73,9 @@ are used in the arrangement's ordinary course: journalism runs, elections
 recur, complaints are filed. A maintained alternative, and the resources
 and know-how of moving to it, are used only when a transition happens,
 which is the rarest occasion of all. The readiness line holds that
-rarer-exercised capabilities are lost sooner (CLAIM-1259), and that a
+rarer-exercised capabilities are lost sooner ([CLAIM-1259](CLAIM-1259.md)), and that a
 capacity only an unasked query needs can be optimized away without a
-recorded failure (CLAIM-1054; CLAIM-1003 for why such a loss is hard to
+recorded failure ([CLAIM-1054](CLAIM-1054.md); [CLAIM-1003](CLAIM-1003.md) for why such a loss is hard to
 see).
 
 Put together: an arrangement that erodes the capability to reform it
@@ -88,15 +88,15 @@ unreachable.
 ## Standing
 
 A hypothesis, and an application more than a new mechanism. It rests on
-CLAIM-1259, whose ordering the record observes in one simulation
-(CASE-343) and does not derive; there, most loss at moderate rarity ran
+[CLAIM-1259](CLAIM-1259.md), whose ordering the record observes in one simulation
+([CASE-343](../cases.d/CASE-343.md)) and does not derive; there, most loss at moderate rarity ran
 through partial commitment. It also assumes that a transition is rarer
 than the ordinary exercise of investigation and contestation. That holds
 for most arrangements, though not for one under continual piecemeal
 reform.
 
-What it adds to CLAIM-1054 and CLAIM-1259 is a sorted prediction over
-CLAIM-tmpgnq7h's list. If that prediction comes to nothing different
+What it adds to [CLAIM-1054](CLAIM-1054.md) and [CLAIM-1259](CLAIM-1259.md) is a sorted prediction over
+[CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md)'s list. If that prediction comes to nothing different
 from theirs, it should be withdrawn (`defeated_if`).
 
 ## What would test it
@@ -105,7 +105,7 @@ Cases of attempted reform, sorted by which capabilities were still
 present when the attempt began. The claim predicts that failed gradual
 reforms more often found the alternative or the switching capacity gone
 than investigation or contestation. Platform migrations of online
-communities are a near case: LEAD-tmpdpb3j and QUESTION-tmpgjhf0 ask what
+communities are a near case: [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md) and [QUESTION-tmpgjhf0](../questions.d/QUESTION-tmpgjhf0.md) ask what
 lets a community survive a change of intermediary. That literature,
-registered in this filing (Fiesler and Dym, LIT-tmpakl5o), could be read
+registered in this filing (Fiesler and Dym, [LIT-tmpakl5o](../literature.d/LIT-tmpakl5o.md)), could be read
 for it.

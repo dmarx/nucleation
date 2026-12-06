@@ -37,12 +37,12 @@ summary: >-
   Advertising Ecosystem" (ChatGPT, 2026-12-06), joining it to the
   self-correction line. A36 §7 of the exchange shows that under a veto
   rule the creator bears the burden of noticing and prohibiting each
-  advertiser (QUESTION-474; the owner's CLAIM-tmpf5keq). The
+  advertiser ([QUESTION-474](../questions.d/QUESTION-474.md); the owner's [CLAIM-tmpf5keq](CLAIM-tmpf5keq.md)). The
   self-correction line holds that a count of reports cannot tell fewer
-  problems from less reporting (CLAIM-1544) and that displaced corrective
-  burdens lower reporting while correction fails (CLAIM-1634). Neither
+  problems from less reporting ([CLAIM-1544](CLAIM-1544.md)) and that displaced corrective
+  burdens lower reporting while correction fails ([CLAIM-1634](CLAIM-1634.md)). Neither
   line cites the other. The consequence is a caution on measuring
-  LEAD-tmpe080o. The wording is the assistant's (Claude, in this session);
+  [LEAD-tmpe080o](../leads.d/LEAD-tmpe080o.md). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1544 CLAIM-1634 CLAIM-1558 — Proposed; the self-correction claims this one rests on -->
@@ -51,7 +51,7 @@ summary: >-
 
 ## The claim
 
-A36 §7 of the exchange states QUESTION-474's contrast as two rules: "An
+A36 §7 of the exchange states [QUESTION-474](../questions.d/QUESTION-474.md)'s contrast as two rules: "An
 advertiser may use my work to acquire influence unless I discover and
 prohibit the relationship", against "when the relationship satisfies
 criteria I have authorized". "The first imposes an ongoing monitoring
@@ -61,11 +61,11 @@ investigate them."
 
 The self-correction line has the rest:
 
-- **CLAIM-1544:** a count of reports R = pD cannot tell fewer problems
+- **[CLAIM-1544](CLAIM-1544.md):** a count of reports R = pD cannot tell fewer problems
   from less reporting.
-- **CLAIM-1634:** when corrective work is displaced onto those who
+- **[CLAIM-1634](CLAIM-1634.md):** when corrective work is displaced onto those who
   report, reporting falls, the count improves and the arrangement's
-  correction fails. That claim joins CLAIM-1558 to CLAIM-1544.
+  correction fails. That claim joins [CLAIM-1558](CLAIM-1558.md) to [CLAIM-1544](CLAIM-1544.md).
 
 Applied here: a creator's blocks are reports. Under the veto rule the
 creator does the corrective work, and the work grows with the number of
@@ -75,11 +75,11 @@ cannot say which.
 
 ## Why it matters to the filing
 
-LEAD-tmpe080o compares centralized allocation, blocklists, allowlists and
+[LEAD-tmpe080o](../leads.d/LEAD-tmpe080o.md) compares centralized allocation, blocklists, allowlists and
 advertiser pools on "unwanted associations". If that measure is the
 creators' block or complaint rate, arrangement B (blocklists) will look
 better as creators tire. The measure has to be an independent audit of
-placements, the same across arrangements. A dated note on LEAD-tmpe080o
+placements, the same across arrangements. A dated note on [LEAD-tmpe080o](../leads.d/LEAD-tmpe080o.md)
 says so.
 
 ## Standing
