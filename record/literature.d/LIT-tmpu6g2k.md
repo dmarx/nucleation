@@ -11,14 +11,17 @@ history:
     remote branch) was searched by identifier, exact title and first
     author and holds no entry. The source gave no authors. Crossref
     confirms the DOI, the authors, PNAS Nexus 3(7), pgae247, online
-    2024-06-18, and a CC BY-NC 4.0 licence. No email address was sent to
-    any service.
+    2024-06-18, and a CC BY-NC 4.0 licence. The arXiv API gives the
+    preprint, arXiv:2310.10001, v1 submitted 2023-10-16, with the same
+    title and authors; the source field and the published date follow it
+    (ADR-002). No email address was sent to any service.
 tags:
 - society-and-governance
 - persuasion-and-influence
 - search-and-ranking
 date: '2026-12-06'
-published: '2024-06-18'
+published: '2023-10-16'
+arxiv: '2310.10001'
 doi: '10.1093/pnasnexus/pgae247'
 first_author: 'Bär'
 keywords: ['political advertising', 'ad delivery', 'Facebook', 'Instagram', 'targeting']
@@ -26,10 +29,11 @@ implementations: []
 summary: >-
   Bär, Pierri, De Francisci Morales and Feuerriegel (2024), PNAS Nexus
   3(7), pgae247. Named in the exchange "Contemporary Advertising
-  Ecosystem" (A48) for distinguishing the audiences advertisers select
+  Ecosystem" (A9, as a 2024 study of more than 80,000 ads in the 2021
+  German federal election, and A48) for distinguishing the audiences advertisers select
   from those algorithmic delivery actually reaches; unverified until
   read. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-  QUESTION-tmpgejbg and CASE-tmpyc4wp.
+  QUESTION-tmpgejbg, CASE-tmpyc4wp and LEAD-tmpth0ig.
 ---
 
 <!-- inactive-ok-file: CASE-tmpyc4wp — Proposed; the entries this registration bears on -->
@@ -45,7 +49,8 @@ Bär, Pierri, De Francisci Morales and Feuerriegel (2024), PNAS Nexus 3(7), pgae
 ## Standing in the record
 
 Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
-Advertising Ecosystem" (A48) for distinguishing the audiences advertisers
-select from those algorithmic delivery actually reaches. It comes from A48's
-reading list (LEAD-tmpcqu6f). It bears on QUESTION-tmpgejbg and
-CASE-tmpyc4wp.
+Advertising Ecosystem" (A9, as a 2024 study of more than 80,000 ads in
+the 2021 German federal election, and A48) for distinguishing the
+audiences advertisers select from those algorithmic delivery actually
+reaches. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
+QUESTION-tmpgejbg, CASE-tmpyc4wp and LEAD-tmpth0ig.
