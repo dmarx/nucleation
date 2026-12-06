@@ -1,81 +1,92 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Independent ad curation with advertiser pools risks cartels that organizational design can counteract'
-
+statement: >-
+  Independent advertising curation, in which communities of publishers
+  share advertiser pools, is a promising way to restore their judgment over
+  which advertisers their work supports; its risk is the emergence of
+  cartels, which is not a necessary outcome and can be counteracted by
+  organizational mechanisms designed for it
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that shared advertiser pools concentrate allocation authority
+  whatever their design (non-exclusivity, open entry, separation of
+  evaluation from pricing and delivery, independent appeal), so that
+  cartelization or a dominant certifier follows from pooling as such; or
+  that pooling restores no publisher judgment beyond what individual
+  blocklists already give.
 tags:
-- agency
-
+- society-and-governance
+- economics
+- law
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- rightful-power
+- dependence-and-domination
+works:
+- rightful-power
+rests_on:
+- CLAIM-tmpf5keq
+complements:
+- CLAIM-tmp4lcfp
+summary: >-
+  The owner, U26 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06): advertiser pools are promising, the risk is
+  cartels, and it can be designed against. The pools were A's first, at
+  A35 §VI.2 ("trusted advertiser pools", "a shared technical-advertiser
+  pool") and A36 §9; the owner says it was the direction they were heading
+  too. The cartel objection and the claim that it is contingent and can be
+  designed against are the owner's. A38 supplies the mechanisms
+  (CLAIM-tmp4lcfp, CLAIM-tmpkhxbu, TERM-tmp0tgl2).
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1643 TERM-181 CLAIM-1631 — Proposed; neighbours cited as open -->
 
 # CLAIM-tmp66s7s: Independent ad curation with advertiser pools risks cartels that organizational design can counteract
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+The owner, at U26:
+
+> the independent advertising curation with advertiser pools idea I think
+> is particularly promising, at least insofar as that was the direction I
+> was heading as well. I think a potential risk here however is emergence
+> of cartels. I don't think this is a necessary outcome and we can probably
+> design organizational mechanisms to counteract this potentiality.
+
+Three parts: the pools restore what CLAIM-tmpf5keq finds missing; they
+carry a cartel risk; the risk is contingent on organization.
+
+## Credit
+
+A proposed pools first. A35 §VI.2, Mode C (exchange lines 11619-11624):
+"Only advertisers or trusted advertiser pools approved by the creator can
+appear"; Mode D, delegated independent curation (lines 11629-11645): "Technology channels might maintain a shared
+technical-advertiser pool." A36 §9: "A further extension would allow
+communities to develop shared advertiser pools." The objection and its
+contingency are the owner's; A40 XI credits it: "Your concern about cartels
+prevented the proposal from becoming a naive celebration of
+decentralization."
+
+## The mechanisms A38 proposed
+
+A38 opens: "how to pool evaluative work without pooling more market power
+than the work requires." Its answers are filed separately:
+CLAIM-tmp4lcfp (pool knowledge, not decisions), CLAIM-tmpkhxbu (the
+recursive requirement), TERM-tmp0tgl2 (polycentric patronage), and the
+case CASE-tmprgpvb. Two risks A38 §4 adds beyond collusion: a curator that
+becomes "a de facto gatekeeper even without any agreement among competing
+publishers", the loop CLAIM-277 already names; and funding capture (§7):
+"curators should not have a direct financial incentive to approve
+particular advertisers."
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+That the designs work. A38: "These are proposed organizational mechanisms,
+not legally validated safeguards." A38 §6 cites GARM (the advertiser-side
+brand-safety alliance, its closing after X's 2024 suit and a later
+dismissal and settlement) as the contested boundary between collective
+assurance and alleged anticompetitive coordination; those facts are A's,
+from search, and unchecked.

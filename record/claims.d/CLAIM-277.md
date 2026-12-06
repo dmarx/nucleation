@@ -315,3 +315,27 @@ prevalence and authority, G_i(x_t, W_t), would model it and is not built
 ## Note of 2026-12-05: Jayshree et al., read
 
 Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph" (2026), read in full ([THEORY-tmpwzios](../theory.d/THEORY-tmpwzios.md); [NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)). A contrast from agent supervision, filed with no edge. A supervisor whose trust in subagents is the history of their being right or wrong, outcome-only memory, is miscalibrated in both directions when the same failure can have different causes: it over-penalizes transient failures and under-reacts to persistent weakness. This qualifies trust as a regularity of outcomes as a design for calibrated trust. It does not bear on the claim's own point, that durable authority need not be primitive, nor on the entrenchment loop. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A38 §4 and A39 §3
+
+A38 §4 cites this claim, correctly, for "the accumulation of authority
+through recurrent grants", applied to advertising curators: "Curator
+develops a strong reputation", "More publishers delegate evaluation",
+"Advertisers prioritize its certification", "Alternative curators receive
+fewer resources", "Certification becomes effectively indispensable", "even
+without deliberate collusion". A39 §3 generalizes it to representation:
+"The success of a representative can create the conditions for their
+independence from those they represent", filed as CLAIM-tmpt823p, which
+rests on this claim. The answer A proposes is design (non-exclusivity,
+open entry, portable assessments, independent appeals; CASE-tmprgpvb), not
+a change to the dynamics. A's voice; no change proposed.
+
+Earlier in the same exchange, A5 §2 ("Appropriation of a community's
+earned trust") read a creator's audience standing through this claim:
+"Their audience gradually grants them influence through repeated
+encounters with their work. That influence is an emergent property of a
+relationship. ... The platform, however, acquires the capacity to redirect
+some of that influence toward third parties." A captions its diagram
+"Illustrative extension of CLAIM-277, not a diagram from the repository."
+Filed as alienated conferral (CLAIM-tmp2ul15) and the question who may
+allocate such influence (QUESTION-tmpp428a).

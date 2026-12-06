@@ -1,81 +1,107 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Contemporary advertising is a kind of community appropriation'
-
+statement: >-
+  Content creators are hubs of the communities that consume their content,
+  and a community, like an open-source project, is not reproduced by
+  copying its artifacts; so an intermediary that commercially mobilizes the
+  relationships a creator's work formed, without the creator's or the
+  community's authority over that mobilization, appropriates the community
+  and not only the creator's output or the influence it generates
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that the relationships around a creator are reconstituted
+  wherever the creator's content goes, so that a creator who leaves keeps
+  the community and nothing the intermediary controls is appropriated; or
+  that the communities in question are mere audiences, with no
+  relationships among members beyond a common source, so that there is no
+  community to appropriate.
 tags:
-- agency
-
+- society-and-governance
+- social-ontology
+- economics
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- dependence-and-domination
+- distributed-agency
+works:
+- rightful-power
+rests_on:
+- CLAIM-tmpf5keq
+uses:
+- TERM-tmpt6ba3
+summary: >-
+  The owner, U29 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06): the distinction between being able to fork and
+  being able to establish a meaningfully rival product bears on community
+  formation, creators are hubs of communities, so contemporary advertising
+  is "a kind of community appropriation". The term is the owner's. The fork
+  distinction it starts from was A's earlier in the exchange ("The right to
+  fork is not identical to the capability to sustain a fork", A21), filed as effective forkability (TERM-tmpt6ba3). A41 defines the
+  term and separates it from alienated conferral (DISTINCTION-tmpd1gdq).
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-615 CLAIM-1158 CLAIM-1502 CLAIM-1378 CLAIM-1616 CLAIM-1516 — Proposed; the record's neighbours, cited as open -->
 
 # CLAIM-tmpwqcx4: Contemporary advertising is a kind of community appropriation
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+The owner, at U29:
+
+> the connection to open source forking andthe distinction between the
+> capacity to create a fork and the capacity to establish a meaningfully
+> rival product has me thinking about community formation. harkening back
+> to advertising, content creators serve as hubs of communities who
+> consume their content, so the contemporary advertising situation is akin
+> to a kind of community appropriation.
+
+## A's development (A41)
+
+A41 §1: "Consider two open-source projects with identical source code
+immediately after a fork. ... The two possess nominally identical
+artifacts but substantially different developmental capabilities. ... A
+creator can leave YouTube and upload their entire video library to another
+service. But reproducing the artifacts does not reproduce the community
+that formed around them." The open-source half is held: CLAIM-615
+(identity carried by causal transmission; two repositories identical at a
+fork become two projects) and CLAIM-1158 (recognition follows the
+maintainers, not the name).
+
+A41's definition (14085): "Community appropriation occurs when an
+intermediary acquires disproportionate governing authority over
+historically developed relationships whose reproduction depends
+substantially upon the productive and evaluative activity of other agents,
+such that those agents can continue contributing to the relationships
+while losing effective authority over their organization, commercial
+realization or succession."
+
+A41 §2 adds that the community is co-produced: "Audience members contribute
+through discussion, recommendation, interpretation and relationships with
+one another. The platform also contributes discovery and communication
+infrastructure." It relies on CLAIM-1502 (a cultural community as "a
+historically maintained network through which evaluative capabilities are
+generated, communicated, negotiated and reproduced"). §4 makes the platform
+a "hub of hubs" with governance centrality but not evaluative centrality
+(CLAIM-1516's split). §7: migration is a coordination threshold, "Even
+widespread dissatisfaction need not produce a viable competitor", which is
+CLAIM-1378 (a collective can want a transition and lack readiness for it).
+
+## Open term
+
+"Disproportionate" carries the definition and is not defined. A41 itself:
+"Hosting, facilitating and benefiting from community formation are not
+intrinsically appropriative."
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+That the creator owns the community. A41 §8: "Organizational portability
+cannot mean that a creator owns their audience or can transfer people
+without their consent." And A41 §9 (on CLAIM-418): "Not every audience
+constitutes a community, and not every community constitutes an agent
+capable of governing itself"; the claim needs a community, not an
+audience. A41 extends it to the conditions of formation: "the
+appropriation of the conditions of community formation, not merely the
+appropriation of established communities."

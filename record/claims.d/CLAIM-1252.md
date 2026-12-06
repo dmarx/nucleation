@@ -182,3 +182,27 @@ A37 §5 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-11-30) cite
 First, a table of six achievements it takes to be separable: "Legibility", "Productive competence", "Joint realizability", "Operational standing", "Normative warrant" and "Normative efficacy", with "A producer can achieve the first three while failing the latter three." No construction separates the three from the three; the record holds the pieces ([CLAIM-523](CLAIM-523.md), [CLAIM-725](CLAIM-725.md), [TERM-174](../terms.d/TERM-174.md)), not the split.
 
 Second, a separating case, repeated in A39's Section 16.7: two providers, one accommodating consumers "whenever doing so advances its commercial objective", the other "additionally governed by commitments that remain effective when accommodating those requirements ceases to advance its commercial objective". "Their difference may become visible only when the producer's interests and the consumers' justified claims diverge." A's conclusion: "**An aligned relationship is not merely one in which the interests of different participants happen to coincide. It is one in which justified claims can remain consequential when those interests diverge.**" That is this claim's own "discriminating test", "what happens when respecting their justified claims ceases to be profitable", carried from corporations to AI service providers. It adds no new support, since the case is described, not constructed; it is the form in which the organizational-origins-of-misalignment manuscript would use this claim (A43's outline §6.4). No change proposed. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A36 §§3 and 10
+
+A36 applies this claim to programmatic advertising, developing the
+owner's U25 (CLAIM-tmpf5keq). §3: a creator's objection to an advertiser
+"may constitute a constraint on which advertising relationships the
+intermediary is entitled to establish in the first place." §10 writes it
+as a constrained auction: the eligible set A_i = {a ∈ A : P(a)=1,
+C_i(a)=1}, then a_i* ∈ argmax over A_i of V(a,i); "the publisher's
+authorized conditions delimit the feasible set. They are not merely
+weighted against revenue. ... This is a concrete institutional realization
+of CLAIM-1252." A40 IX calls the claim "central". The application is
+faithful; the formal step is trivial, and the substance stays this
+claim's thesis, which A tells without its Proposed standing. CLAIM-tmpf5keq
+and CLAIM-tmpbr579 rest on it. A's voice; no change proposed.
+
+Earlier in the same exchange, A5 §6 applied this claim's discriminating
+test to ad platforms: "**Would the platform honor the creator's refusal of
+an advertiser even if honoring it reduced revenue and the creator had no
+credible threat of exit?** If not, the creator's preferences may be
+recognized instrumentally without their standing being recognized." A7 §7
+tied it to "The distinction between a threshold and a compensable cost",
+filed as CLAIM-tmp2xzxw. The owner's U3 (CLAIM-tmprihet) is the observation
+these turns develop.

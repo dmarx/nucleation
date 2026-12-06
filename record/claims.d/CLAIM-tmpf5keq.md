@@ -1,81 +1,92 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: "Display advertising ignores the creator's standing over which advertisers they platform"
-
+statement: >-
+  Publisher-side display advertising and YouTube advertising share one
+  structure: they use content creators as a medium for platforming
+  advertisers' messages, with the intermediary matching advertisers to the
+  audiences the creators cultivated, and they do so without regard to the
+  creator's standing over which advertisers their work platforms
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that creators in these programs do hold effective, prior
+  authority over which advertisers appear on their work (affirmative
+  approval rather than after-the-fact blocking), so that their standing is
+  in fact consulted; or an argument that a creator has no standing over the
+  advertisers their work platforms, the audience's or the intermediary's
+  claims exhausting it.
 tags:
-- agency
-
+- society-and-governance
+- economics
+- persuasion-and-influence
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- dependence-and-domination
+- rightful-power
+works:
+- rightful-power
+complements:
+- CLAIM-tmp2ul15
+- CLAIM-tmp9l8jf
+- CLAIM-tmprihet
+summary: >-
+  The owner, U25 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), redirecting A from search ads to sidebar display
+  ads and YouTube ads: both use creators "as a medium for platforming the
+  message of advertisers" with no concern for the creator's standing over
+  which advertisers they platform. A36 develops it into alienated conferral
+  (CLAIM-tmp2ul15) and four separable harms (CLAIM-tmpbr579). The claim is
+  the owner's.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1252 CLAIM-1548 CLAIM-1810 THEORY-1647 — Proposed; the premise A invokes and the record's neighbours, cited as open -->
 
 # CLAIM-tmpf5keq: Display advertising ignores the creator's standing over which advertisers they platform
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+The owner, at U25:
+
+> the search facet is helpful too, but I actually meant google ads wrt
+> sidebar ads on webpages. the commonality in those two examples i was
+> inviting you to probe is that they target content creators as a medium
+> for platforming the message of advertisers, mediated through google to
+> connect advertisers to relevant audiences without concern for the
+> standing of the content creator with respect to which advertisers they
+> are platforming.
+
+The problem is located in standing, not in reputation: the creator has a
+claim over which enterprises their work helps to acquire influence, and the
+programmatic arrangement does not make that claim consequential.
+
+## What A added (A36)
+
+A36 takes the redirect as "a substantially more interesting comparison"
+and states the pathology as "the separation of the capacity to confer
+influence from the authority to determine upon whom that influence is
+conferred" (filed as CLAIM-tmp2ul15). Its §2 table sets "Publisher as
+participant" ("Selects commercial relationships", "Exercises positive
+patronage") against "Publisher as medium" ("Supplies opportunities for
+commercial exposure", "Primarily exercises restricted vetoes"). Its §7
+records, from web search not checked here, that AdSense and YouTube let
+creators block advertiser URLs and categories and review ads after they
+run, and that affirmative approval of every advertiser before exposure is
+"Not the ordinary AdSense workflow" nor YouTube's. The difference between
+the two default rules is QUESTION-474's.
+
+A36 §10 makes the creator's policy a constraint on the auction, not a
+term in it: the eligible set A_i = {a ∈ A : P(a)=1, C_i(a)=1}, then
+a_i* ∈ argmax_{a ∈ A_i} V(a,i); "the publisher's authorized conditions
+delimit the feasible set. They are not merely weighted against revenue."
+That is CLAIM-1252's thesis (standing constrains what an agent may
+optimize) applied, and it rests there.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+That creators own their audiences or should control everything their
+audiences see. A40 III: "Audiences possess independent agency and
+standing." Nor that blocking controls are absent: they exist, after the
+fact. The claim is that the creator's standing over the relationship is
+not what governs it.
