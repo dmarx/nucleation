@@ -302,8 +302,11 @@ on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-8
 
 <!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
 
-**Alternative (b).** Filed beside alternative (a), [DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md).
-The owner chooses between them.
+**Alternative (b), set aside.** Filed beside alternative (a),
+[DISTINCTION-tmp4ara4](../distinctions.d/DISTINCTION-tmp4ara4.md). The owner's go-ahead of 2026-12-06 ("dialectic on"),
+which under [ADR-127](../decisions.d/ADR-127.md) adopts the lean the lead stated, chose (a). The
+revision of this claim's vocabulary proposed below is not made, and
+[CLAIM-438](CLAIM-438.md) is untouched.
 
 A13 §1 (A's voice) restates this claim accurately: "Wanting: the
 significance of something relative to a pursuit process. Liking: the
