@@ -1,10 +1,15 @@
 ---
 name: exchange-ledger
-version: 1
+version: 2
 status: current
 purpose: >-
   Read one segment of a long exchange in full and return an idea ledger with a gaps column, a fidelity audit of the codes it leans on, and the owner's ideas quoted.
 used:
+- date: '2026-12-05'
+  pr: the pull request filing the exchange "Universal Memory Schema Argument"
+  outcome: >-
+    Four segments of about 31,000 words; the WORKS section was asked for in
+    the invoking message and is now step 6 (v2).
 - date: '2026-12-02'
   pr: https://github.com/dmarx/nucleation/pull/912
   outcome: >-
@@ -85,6 +90,13 @@ The whole exchange, for orientation: {ORIENTATION}
    in your segment, with its line range, and whether it adds anything
    beyond its components.
 
+6. End with a **WORKS** section: every outside work your segment names
+   (author, year, title as A gives it, any DOI, arXiv id or URL, line
+   numbers), and for each whether `record/literature.d` holds it (grep
+   by DOI, arXiv id, title words and first author; give the LIT code and
+   status if held). Do not look anything up on the network; the
+   registrars verify identifiers.
+
 Keep it tight: tables or compact bullets. Never write from memory: every
 "held" verdict names the code you opened. No email address to any service;
 you should not need the network at all.
@@ -96,6 +108,9 @@ you should not need the network at all.
   "held" or "not held" names the code opened.
 
 ## Changes
+
+- v2 (2026-12-05): step 6, a WORKS section, so the lead can brief
+  registrars from the ledgers without a second pass over the source.
 
 - v1 (2026-12-02): written for the filing of "Propose Executive
   Summaries", eight segments; persisted unchanged but for parameters.

@@ -65,3 +65,7 @@ emergence of new levels of individuality".
   population close to the collective peak when the scaffold goes.
 - How to tell, at a given time, whether a constructed scaffold is inside
   or outside the collective.
+
+## Note of 2026-12-05: Krier (2026), read
+
+An analogy, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), separates "Thin cognitive scaffolds", which "will of course get absorbed by the next training run", from "harnesses and permission boundaries", which will not, "since they're not trying to substitute for learning or capabilities" (footnote 4, p.10; also p.13). This reading has an environmental scaffold impose a level's properties first, and the puzzle is its endogenization. Krier's harness boundaries are scaffolds he argues are not meant to be endogenized; the analogy suggests asking what, in training, would internalize them.

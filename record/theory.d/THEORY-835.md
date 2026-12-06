@@ -123,3 +123,7 @@ crossing.
 - **[THEORY-861](THEORY-861.md)** has the opposite structure: one learner whose
   model reshapes its own data. Here no data are reshaped, and the cost
   comes from correlation across decision-makers.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), cites Bommasani et al. on algorithmic monoculture, not Kleinberg and Raghavan, for the point that "a monoculture … of base models will share correlated blind spots and biases" (p.12). This reading's result, that each party can prefer a shared ranking that leaves all worse off, cuts against his reliance on clients to "multi-home, diversify model providers" (p.13): adoption of one model can be individually rational and collectively worse.

@@ -63,3 +63,24 @@ adequate model of developmental consequences may pick the abstraction.
   checkpoints, measure whether the learner comes to anticipate which
   inductive regime supports later learning, against merely having a
   useful bias or learning which bias fits.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6, recommended leads, and A7 §16, Experiment E
+
+A6 closes (lines 2034-2050) by recommending a lead to "Evaluate tokenizer
+acquisition under future workloads enabled by the acquired primitives, rather
+than only existing workloads", and A7 §16's Experiment E designs it: "Compare
+a policy that chooses representational primitives according to
+present-workload frequency with a policy that evaluates primitives according
+to their prospective developmental consequences. Include independently
+specified capabilities or valuable reachable states so that a policy cannot
+score well merely by restricting itself to an easy self-generated workload."
+A calls it "potentially the most distinctive contribution of Nucleation's
+inquiry". This lead already holds that design (filed 2026-12-04, at A's
+commit), with the abstraction as the primitive and decoys where A has
+independently specified states. A cites [CLAIM-1575](../claims.d/CLAIM-1575.md) and [CLAIM-1580](../claims.d/CLAIM-1580.md) and not
+this lead. The exchange adds a tokenizer arm: vocabulary entries as the
+candidate acquisitions, chosen by frequency against prospective value. A
+claim filed in this batch, that observed frequency under an organization is
+confounded with its costs, is what such an arm would test. The note is A's
+reading, relayed by the assistant (Claude, in this session). No change
+proposed.

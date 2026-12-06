@@ -90,3 +90,7 @@ Santoni de Sio & van den Hoven 2018, read ([NOTE-2024](../notes.d/NOTE-2024.md),
 Elish 2019, read ([NOTE-2019](../notes.d/NOTE-2019.md), [THEORY-1928](../theory.d/THEORY-1928.md), bears_on, weakly): she asks how certifications might be reframed to reflect human–machine interaction (p. 54), a lever on the standards by which operators are judged, held by regulators, not by operators.
 
 The question stays open.
+
+## Note of 2026-12-05: Krier (2026), read
+
+Background; it does not answer the question. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), recasts AI risk as "principal-agent problems" (p.18), but his analysis runs downward only: how principals bound agents' discretion. The single gesture upward is that incentives belong "aimed at the human principals" (p.17), which concerns principals' accountability to law and markets, not to their agents. The question's inverse direction is not taken up.

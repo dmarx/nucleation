@@ -63,6 +63,7 @@ draws_on:
 - THEORY-391
 - THEORY-812
 ---
+<!-- inactive-ok-file: CLAIM-1611 — Proposed; the owner's thesis A3 answers universal coding against -->
 <!-- inactive-ok-file: CLAIM-034 CLAIM-573 QUESTION-008 — Deferred or Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 <!-- inactive-ok-file: CLAIM-473 CLAIM-478 THEORY-812 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
 
@@ -201,3 +202,40 @@ A's fourth paste splits universality into five classifications, constraint, proc
 ## Note of 2026-11-06: what holds it back
 
 Its definition was edited on 2026-11-06 to place the later pastes' divisions, and the placement is the reviewer's reading of A's fourth paste, which the record does not hold beyond its note of 2026-11-05; adoption waits a pass for the edited definition to settle. [CLAIM-573](../claims.d/CLAIM-573.md) is stated in it, as its settle condition asks.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A3 §6
+
+**Two further senses, of optimality.** A3 §6, answering universal source
+coding (Ziv and Lempel, 1977, as A cites it) as "an important
+counterpoint" to the owner's thesis that no memory schema is right for
+every user ([CLAIM-1611](../claims.d/CLAIM-1611.md)), separates "several different meanings of
+universality":
+
+| A's universality claim | A's status |
+|---|---|
+| "One encoding can represent every input" | "Possible" |
+| "One adaptive algorithm can approach source-specific compression bounds" | "Possible under appropriate assumptions" |
+| "One fixed finite vocabulary is exactly optimal for every workload" | "False in general" |
+| "One representation is optimal for every bounded computational consumer" | "False in general" |
+| "One adaptive apparatus can develop useful representations across many domains" | "Possible; an architectural research objective" |
+
+Against this term's senses: the first row is the expressive sense. The
+other four are not among them. The second is universality of a procedure
+over a class of sources, the information-theoretic sense of a universal
+code, whose price A names as "a well-developed theory of redundancy: the
+cost of encoding data without already knowing its source distribution".
+The third and fourth are universality of optimality: one object best for
+every member of a class of demands or of consumers. That is the sense
+[CLAIM-1611](../claims.d/CLAIM-1611.md) and its neighbours deny, and it is neither expressive,
+computational nor scaling. The fifth is the organizational level the
+definition's history already places.
+
+What the assistant would propose, waiting on the owner: either add an
+optimality sense (and a universal-procedure sense) to this term, or file
+them as a separate term complementing this one, since this term is
+defined "of resource-bounded constraint systems" and the optimality sense
+is used of representations. A's table also suggests a question this note
+does not file: whether redundancy, the price of universality of a
+procedure, bounds the cost of developing a schema rather than fixing one.
+The note is the assistant's (Claude, in this session); the quotations are
+A's. No status change.

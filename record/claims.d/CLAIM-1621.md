@@ -64,3 +64,9 @@ no solution. A grants the premise: "The objection is correct insofar as the
 architecture cannot provide a final mechanism whose adequacy needs no
 further investigation." The reply, [CLAIM-1640](CLAIM-1640.md), denies the conclusion,
 not the premise.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: CLAIM-1640 THEORY-tmpgsklh — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), is on the other side, with [CLAIM-1640](CLAIM-1640.md) (corroborated by [THEORY-tmpgsklh](../theory.d/THEORY-tmpgsklh.md)), but does not answer the regress. He grants it in his own terms: "Alignment is better understood as a continuous process rather than something one can 'solve'" (p.9), and "Trial and error is an inherent feature of the process of institutional alignment" (p.11). So the apparatus needs aligning in turn; what he denies is the objection's "nothing has been solved", on the ground that bounded, differentiated parts make failures "inspectable, and corrigible" (p.9). That is a reply to the conclusion, not to the premise. No change to the claim.

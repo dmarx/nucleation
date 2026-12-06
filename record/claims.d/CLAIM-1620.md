@@ -99,3 +99,9 @@ they suffice is what the defeater asks.
 - Not who should hold residual control. [CLAIM-1317](CLAIM-1317.md)'s point, that who
   resolves an ambiguity can matter more than how ambiguous it is, is the
   reason the allocation needs its own justification.
+
+## Note of 2026-12-05: Krier (2026), read
+
+<!-- inactive-ok-file: THEORY-tmpc3kyj — Proposed; the readings filed from Krier (2026) and the entries this note sets beside it -->
+
+Evidence, written as `corroborates` from [THEORY-tmpc3kyj](../theory.d/THEORY-tmpc3kyj.md). Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), makes the same inference independently: objectives are "hard to specify and monitor completely", what Hadfield-Menell and Hadfield call incomplete contracts, and this "is not addressed by encoding a mathematically complete utility function into model weights … but managing discretion structurally, just as law and organizations deal with similar problems" (p.18), by restricting "the agent's allowable action space" and by least authority, "narrowly attenuated permissions for the exact set of tasks at hand" (p.18). His instruments differ from the claim's. Permission limits and task partition replace the claim's procedures, provisional decisions, consultation, suspension and proposals without adoption; only relativized commitment and deference "when re-prompted" (p.14) come near consultation. The core step, from incompleteness to structured rather than unrestricted discretion, is the same. No change to the claim.

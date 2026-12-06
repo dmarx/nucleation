@@ -24,6 +24,7 @@ summary: >-
   grammar, is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
+<!-- inactive-ok-file: CASE-438 — Proposed; the migration construction cited for its peak -->
 
 <!-- inactive-ok-file: CLAIM-666 CASE-253 SYNTHESIS-012 — Proposed; the migration claim and study, and the apparatus account, cited for what each says -->
 
@@ -70,3 +71,30 @@ slack to need freezes the configuration).
   requirement on how a governed record is run, and a candidate
   explanation for [CASE-178](../cases.d/CASE-178.md) beside settling; no, if migrations cost no
   more at peak than upkeep, or if luria's tooling flattens the peak.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A3 §8
+
+**An additive form beside the peak.** A3 §8, extending the owner's
+memory-schema thesis to tokenizers, proposes a transition cost:
+J_transition(T, T′) = J(T′; D′, b′) + μA(T, T′), "where \(A\) captures the
+amendment cost associated with moving from the previous organization to a
+new one", because "A new tokenizer might be preferable in isolation but
+costly to adopt because the model's acquired capabilities are already
+organized around its existing vocabulary. Optimal representation selection
+thus becomes a **path-dependent developmental problem**, not merely static
+optimization."
+
+This question uses [CLAIM-571](../claims.d/CLAIM-571.md)'s form instead: the cost of reaching a target
+is the least, over admissible paths, of the peak requirement along the
+path. The two differ. A's is additive and path-free: a one-off amendment
+charge added to the new organization's running cost, the same whichever
+way the move is made. [CLAIM-571](../claims.d/CLAIM-571.md)'s is a peak along a path, so it can
+exceed both endpoints' holding costs, which is what makes this question's
+budget rule lose migrations ([CLAIM-577](../claims.d/CLAIM-577.md)). A's "path-dependent" is earned
+only by the peak form: under a sum, any affordable A(T, T′) is paid once
+and the budget rule never binds. [CASE-438](../cases.d/CASE-438.md)'s migration needing a third
+class at the peak (B* = 3 against 2) is a peak, which A's sum would
+miss. For this question the peak form is the one that matters; A's form
+fits a budget that pays for migrations from outside ([CLAIM-577](../claims.d/CLAIM-577.md)'s
+"raised from outside"). The comparison is the assistant's (Claude, in
+this session); the quotations are A's. No status change.

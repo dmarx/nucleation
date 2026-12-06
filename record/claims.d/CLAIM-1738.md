@@ -72,3 +72,29 @@ activity becomes differently realizable because the configuration now
 says it".
 
 The assistant checked these characterizations against the decisions.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A6 §12 and A7 §§6.2, 13
+
+A6 §12 (lines 1936-1959) maps this claim's four levels onto a learning
+architecture (correct an entry, learn a fact; correct a relationship, learn
+how facts relate; modify the configuration, change the primitives learning
+works through; modify the process governing configuration changes, learn how
+the representational organization should develop). It reads a domain
+tokenizer through the claim's distinction: "A tokenizer imported from another
+domain is an installation of organizational work", so "externally engineered
+medical tokenizer adaptations establish that representational development can
+be valuable. They do not establish that the model autonomously engages in
+organizational self-formation." A7 §6.2 says the same of K-Tokeniser, which
+builds a clinical ontology into the vocabulary: "inheritance and
+self-formation remain distinct. The fact that a configuration is acquired and
+useful does not establish that it developed through the acquiring system's
+own activity." A7 §13 keeps the bar for the closer candidates, learned and
+dynamic segmentation: "A system that changes its token boundaries in response
+to each input does not necessarily acquire persistent organizational
+knowledge. A system that revises its vocabulary according to a fixed
+external schedule does not necessarily learn how its own organization ought
+to develop." These are outside instances of the claim's installation clause,
+and A applies the provenance, maintenance and transfer conditions correctly.
+The architectural column of A6's table is A's own mapping, not this claim's.
+The note is A's reading, relayed by the assistant (Claude, in this session).
+No change proposed.

@@ -131,3 +131,7 @@ held fixed. Its `defeated_if` is that comparison going the other way.
   "The Off-Switch Game", 2017) "directly relevant contributions". None of
   these works is registered or read here. They are this claim's
   interlocutors, not its grounds.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)): "in multi-agent multi-principal settings, a platform will not necessarily have full knowledge of all agents, and so system safety should not have to depend on the benevolence of individual agents" (p.8). That is near this claim's point that a model's disposition does not settle the organization's correctability. Krier's stages differ: he locates correction in harness, monitors and institutional checks, and does not name recognition, authorization, availability and restoration separately.

@@ -47,3 +47,20 @@ summary: >-
     gain on a fixed set, not coverage under the distribution the
     intervention brings about. A grants this in §4 and supplies the second
     in [LEAD-360](../leads.d/LEAD-360.md).
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A8 §11
+
+A8 §11 restates the surface correctly, D_t(a, q, b) = R_t(q | a, b) −
+R_t(q | ∅, b), noting that "The record uses R_t for readiness, rather
+than risk", and widens the interventions it takes: "The framework can
+accommodate changes in resolution, segmentation, vocabulary, memory
+grammar and preconditioning." It separates two uses. "Ordinary adaptive
+resolution aims to improve the current representation relative to a
+declared objective. Developmental adaptation would additionally evaluate
+how an intervention changes the system's susceptibility to subsequent
+learning." It also says what the surface would show: "An intervention
+can have little immediate utility but substantial off-target
+developmental effects." A's plot is labelled "Hypothetical values, not
+experimental results." The lead filed in this batch on pricing
+representational amendments ([LEAD-tmp85ihs](../leads.d/LEAD-tmp85ihs.md)) would measure on this
+surface. The term is unchanged. The wording is A's (ChatGPT, at A8 of the exchange "Universal Memory Schema Argument"), reported by the assistant (Claude, in this session); adopting it is the owner's call. No status change.

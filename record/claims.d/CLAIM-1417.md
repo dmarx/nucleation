@@ -69,3 +69,28 @@ generated views (docs/) a reason: different views for different observers.
 
 That legibility is subjective. It is relative to a declared observer and
 task, as [TERM-064](../terms.d/TERM-064.md) says, and fixed once they are declared.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §6
+
+A5 §6 of the exchange "Universal Memory Schema Argument" (ChatGPT,
+2026-12-05) carries this claim from presentations for human readers to the
+units a language model reads. Its "Proposition 4 — Capability-relative
+representational value": "The value of making a distinction or composite
+structure explicit depends upon the cost of reconstructing and employing it
+under the consumer's existing organization." Its table runs from
+"Required composition is unavailable | Can enable a previously
+inaccessible operation" through "Composition is inexpensive | May provide
+little benefit" to "Composition already generalizes across tasks |
+Consolidation may reduce useful flexibility", and it ties the whole to
+expertise reversal: "scaffolding that is valuable to a novice can become
+redundant for an expert."
+
+The instance is [CASE-tmpxg821](../cases.d/CASE-tmpxg821.md), filed from the same turn: biomedical models
+gained nothing from linguistically better segmentation of biomedical terms.
+On A's reading the models are this claim's expert, already composing what
+the segmentation would supply. That is A's hypothesis, not something A
+reports the study measuring, so the case illustrates the claim and does not
+bear its weight. The table's rows are asserted, not derived; its fourth
+row is [CLAIM-1450](CLAIM-1450.md)'s rider in another substrate. No change proposed. The
+note is the assistant's (Claude, in this session); adopting it is the
+owner's call.

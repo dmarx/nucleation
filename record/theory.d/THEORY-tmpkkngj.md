@@ -1,0 +1,79 @@
+---
+status: Proposed
+promote_when: >-
+  A reading of the work confirms that Angeli, De Leenheer and Sontag
+  give a structural, rate-independent sufficient condition for
+  persistence of reaction networks in terms of siphons containing the
+  support of a conservation law. Whether the account is right is not
+  asserted.
+title: 'A reaction network whose every siphon contains a conserved set is persistent'
+statement: >-
+  Angeli, De Leenheer and Sontag find that persistence of a chemical
+  reaction network, no species tending to extinction from positive
+  initial amounts, can be decided from its Petri net structure: a
+  conservative network in which every siphon, a set of species that once
+  absent cannot be produced again, contains the support of a
+  conservation law is persistent, whatever its rate constants
+version: 1
+tags:
+- mathematics
+- natural-sciences
+- complex-systems
+date: '2026-12-05'
+source:
+- LIT-tmp8gsop
+summary: >-
+  Angeli, De Leenheer and Sontag, A Petri net approach to persistence in
+  chemical reaction networks (2007). The account the record expects to
+  draw from the work, attributed at the owner's direction of 2026-12-04
+  ("file anticipated readings from here forward. register the LITs
+  deferred."). It is stated from the assistant's prior knowledge of the
+  work. The work is unread, so the statement is unverified until read,
+  and the record may build on it meanwhile: a claim resting on it
+  carries its Proposed standing, and is a reason to read the work sooner
+  (the owner, 2026-12-02). The wording is the assistant's (Claude, in
+  this session); adopting it is the owner's call.
+---
+<!-- inactive-ok-file: LIT-tmp8gsop — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+
+# THEORY-tmpkkngj: A reaction network whose every siphon contains a conserved set is persistent
+
+Angeli, De Leenheer and Sontag (2007), Mathematical Biosciences 210(2), 598-618, [LIT-tmp8gsop](../literature.d/LIT-tmp8gsop.md).
+
+## The account, as expected
+
+The paper reads a reaction network as a Petri net, with species as places
+and reactions as transitions, and uses the Petri net notion of a siphon: a
+set of species such that every reaction producing one of them consumes one
+of them, so that once all are absent none can be made again. Extinction of
+species, in a network with bounded trajectories, can only happen along such
+a set. If every siphon contains the support of a positive conservation law,
+a weighted sum of species that the reactions leave unchanged, then no siphon
+can be emptied, and the network is persistent for all positive kinetics in a
+broad class. The condition is checked on the network's graph, not by solving
+its dynamics. This is the account the record expects to find. It is not
+quoted from the work, which is unread.
+
+## Bearing on the record
+
+It is the first of the works [LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md) sets against [CLAIM-516](../claims.d/CLAIM-516.md). A siphon
+is a set closed under its own production: the species in it are made only
+from species in it. [CLAIM-516](../claims.d/CLAIM-516.md) says a capacity that persists under turnover
+needs a production cycle among its ancestors; a siphon is a structural
+object of the same kind on the other side, the sets whose loss is
+irreversible. The correspondence is the lead's to check, not this reading's.
+
+It also bears on the irreversible outage of [CLAIM-604](../claims.d/CLAIM-604.md): a structure whose
+producing set is a siphon, once emptied, is not relit by restoring the
+inputs, which is the reaction-network form of an outage after which
+restoring the supply does not relight.
+
+## What it does not show
+
+That the work states it, until the work is read; whatever rests on it is as
+provisional as it is.
+
+The condition is sufficient, not necessary; and persistence in this sense is
+about species amounts, not about constraints or capacities, so carrying it
+over to [CLAIM-516](../claims.d/CLAIM-516.md)'s production graph is a translation the record would have
+to justify.

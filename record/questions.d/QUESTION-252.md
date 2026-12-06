@@ -274,3 +274,23 @@ without the omitted variables relaxing. Off the manifold the law is reached
 when frequencies are spread and not when they are identical
 ([THEORY-2276](../theory.d/THEORY-2276.md)). The model class is first-harmonic coupling
 ([CLAIM-1145](../claims.d/CLAIM-1145.md)). [THEORY-2295](../theory.d/THEORY-2295.md) bears on this question.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A9 §8
+
+A9 §8 reads this question as "a much more general version of bandwidth
+selection". It maps choosing a bandwidth to choosing a temporal
+resolution, histogram boundaries to collective boundaries, kernel
+geometry to observational geometry, preserving density features to
+preserving dynamical behavior, and the estimator's complexity penalty
+to a penalty on descriptive or organizational complexity. It proposes:
+"One possible contribution would be to formulate this explicitly as a
+multi-objective optimization over candidate descriptions, while
+preserving the record's investigation into which criteria can be
+reduced to one another and which remain independent." Read against the
+question: a multi-objective form gives a Pareto set of descriptions for
+each system. The configurations this question asks about, one condition
+failing while the others hold, are then points on that set where one
+objective is poor and the rest are near optimal. Which such points
+cannot exist in a model class is a statement about the shape of the
+Pareto set. The formulation does not answer the question but restates
+it in a form that can be computed. The wording quoted is A's (ChatGPT, at A9 of the exchange "Universal Memory Schema Argument"); the reading is the assistant's (Claude, in this session); adopting it is the owner's call. No status change.

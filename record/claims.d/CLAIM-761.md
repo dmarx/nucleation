@@ -322,3 +322,39 @@ regulatory operation, not the assumption that executing it settles the
 question that motivated it ([CLAIM-1740](CLAIM-1740.md)). A then asks when a
 compiled procedure keeps a product of earlier work while losing the
 intelligence that produced it ([QUESTION-572](../questions.d/QUESTION-572.md)).
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A3 §5 and A5 §4.2
+
+Two passages of the exchange "Universal Memory Schema Argument" (ChatGPT,
+2026-12-05) give outside instances of this claim.
+
+A5 §4.2 gives K-Tokeniser ([CASE-tmpbhs6f](../cases.d/CASE-tmpbhs6f.md), filed from it). On A's report,
+clinical ontologies are built into a tokenizer's vocabulary and the
+initial embeddings of its new tokens, and less training data is then
+needed to match a baseline. A: "Organizational work performed by human
+experts is incorporated into the representation, reducing the amount of
+task-specific learning subsequently required." Its caveat matters here:
+"This is not learning from nothing. The prior domain knowledge and
+embedding initialization are themselves inputs to the adaptation
+process." So the case is stored work made by others and moved to where it
+replaces later learning. This claim's guards apply: the expansion is
+conditional on the costs of constructing the stored work, and here those
+were paid by the ontologies' makers.
+
+A3 §5 names two older antecedents, both unread here. The first is chunking
+in Soar (Laird, Rosenbloom and Newell, 1986): "Soar's chunking mechanism
+retains the results of problem-solving activity for subsequent use. Its
+learned chunks function as reusable productions, and the learning occurs
+incrementally during problem-solving." The second is DreamCoder (Ellis and
+colleagues): it "learns a library of reusable program components and a
+neural search policy. The library and search policy iteratively improve
+one another", and it "learns new abstractions that extend the language in
+which subsequent programs are expressed". A calls Soar "strikingly close to
+Nucleation's conception of memory as retained organizational work". That
+phrase is A's, not the record's; the record's nearest entries are this
+claim and [CLAIM-475](CLAIM-475.md)'s stored specification. Soar is this claim's
+amortization inside one problem solver. DreamCoder adds what this claim
+does not state: the stored work changes the language later work is
+expressed in, as well as what that work costs. Neither is a reading yet;
+both would be grounds once read. No change proposed. The note is the
+assistant's (Claude, in this session); adopting it is the owner's call.

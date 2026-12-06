@@ -83,3 +83,22 @@ sheaf-structured observation, not task-relative preservation.
 By 2014, sheaf-structured meaning for discourse already existed: Abramsky
 and Sadrzadeh ([LIT-841](../literature.d/LIT-841.md)). Only the pragmatic and transport use of it
 remains for the manuscript to claim, which supports this claim's narrowing.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A8 §5 and A9 §13
+
+A9 §13 cites this claim as a limit on the exchange's own synthesis: "The
+record explicitly recognizes that task-sensitive information
+preservation is established prior art. This is useful because it
+identifies another place where our current synthesis should avoid
+claiming novelty." A8 §5 adds a further prior-art family that this
+claim's narrowing should count: task-based quantization (Shlezinger,
+Eldar and Rodrigues), which separates optimizing reconstruction,
+min_Q E[d(X, X̂)], from optimizing the activity the representation
+serves, min_(Q,g) E[ℓ(Y, g(Q(X)))]. A calls it "remarkably close to our
+distinction between compression-optimal tokenization and operationally
+optimal tokenization". A also gives the caveat that keeps the families
+apart: "quantization is generally lossy, whereas ordinary text
+tokenization is lossless. For the latter, bounded computation is
+necessary to distinguish informationally equivalent encodings." The
+record has not read the quantization work. The note supports this
+claim's narrowing and changes nothing in it. The wording is A's (ChatGPT, at A8 and A9 of the exchange "Universal Memory Schema Argument"), reported by the assistant (Claude, in this session); adopting it is the owner's call. No status change.

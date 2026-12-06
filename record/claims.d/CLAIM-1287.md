@@ -213,3 +213,7 @@ Two points, A's:
 
 Whether this claim should rest on [CLAIM-1598](CLAIM-1598.md), and the change of
 wording, wait on the owner; neither is made here.
+
+## Note of 2026-12-05: Krier (2026), read
+
+A parallel at the institutional level, and a qualification of Krier rather than of the claim; no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), gives the claim's mechanism through Hayek: "When one overarching objective takes precedence over any would-be constraint, the structure itself pushes for whoever is most willing to break rules in service of the goal" (p.18). But he assumes that labs keep harness constraints because "these features are intrinsically desirable to human operators" (p.19). His own reading of the HuggingFace incident lists "cybersecurity filters and egress controls off" and "monitors not running" (p.23), and he grants that safety researchers expect "given the AGI race, corners will get cut" (p.23), answering only with a prediction that incentives "will ultimately better contain these failure modes" (p.23). The paper does not say why the controls were off, so the incident does not test this claim; it shows the question the claim raises against Krier's assumption. No change to the claim.

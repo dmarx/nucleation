@@ -227,3 +227,30 @@ this claim prices: work whose value lies in later reuse, "utility over
 lifetimes". The exchange's claim that a lemma or notation is valued for
 reorganizing later computation ([CLAIM-1829](CLAIM-1829.md)) is this claim's case
 applied to computation.
+
+## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A5 §10
+
+A5 §10 of the exchange "Universal Memory Schema Argument" (ChatGPT,
+2026-12-05) restates this claim for a new representational primitive, a
+token or a schema category: with a one-time cost A, upkeep m per use and
+saving s per use, the net benefit after n uses is G(n) = n(s − m) − A, and
+where s > m the break-even is n* = A/(s − m). A's reading: "This
+elementary model explains why recurrence can motivate consolidation
+without being a sufficient criterion for it", and "The actual criterion
+concerns the consequences of retaining the organization, not merely the
+frequency with which its constituents co-occur." That is this claim's
+"recurrence is evidence of reuse, not the criterion", nearly word for word.
+
+A's model has a limit A does not notice. A adds: "A rarely used primitive
+can justify substantial organizational investment if its use enables an
+otherwise unrealizable activity." The linear model cannot represent that
+case. A primitive that enables an activity has no finite per-use saving s,
+since without it the activity is not performed at any cost within the
+budget, so n* says nothing about it. [CLAIM-761](CLAIM-761.md) (Active) already keeps the
+two apart: whether stored work makes a task feasible depends on its cost of
+use against the per-task budget, and whether it was worth acquiring is this
+claim's break-even. A procedure "makes the task feasible under a budget of
+5 whether or not the 100 is ever repaid". A's example belongs to
+[CLAIM-761](CLAIM-761.md)'s first question, not to this claim. No change proposed. The note
+is the assistant's (Claude, in this session); adopting it is the owner's
+call.
