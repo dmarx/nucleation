@@ -23,7 +23,7 @@ illustrates:
 - CLAIM-tmp0i4rr
 - CLAIM-tmp6axvs
 summary: >-
-  The owner, 2026-12-06, answering the weakest step of CLAIM-tmp6axvs,
+  The owner, 2026-12-06, answering the weakest step of [CLAIM-tmp6axvs](../claims.d/CLAIM-tmp6axvs.md),
   that its two axes cross in everyday cases and not only in the
   laboratory: "really easy demonstration: the contents of my pantry
   function as a cache relative to the food acquisition process, amortizing
@@ -49,7 +49,7 @@ heuristic takes effect."
 
 ## Why it is a cache
 
-It has the two marks of a cached value in the model-free sense (THEORY-062):
+It has the two marks of a cached value in the model-free sense ([THEORY-062](../theory.d/THEORY-062.md)):
 
 - **It amortizes a costly process.** The trip to the store is not re-run
   for each meal.
@@ -65,7 +65,7 @@ It has the two marks of a cached value in the model-free sense (THEORY-062):
   pantry serves.
 - **Filled from a shopping list** (the assistant's): a grant, made once
   when the list was written, governs those same later choices. This is
-  CLAIM-1797's amortized endorsement with an external disposition doing
+  [CLAIM-1797](../claims.d/CLAIM-1797.md)'s amortized endorsement with an external disposition doing
   the amortizing.
 
 The cache and its mechanism are the same in both, and what differs is
@@ -75,6 +75,6 @@ control crosses endorsement.
 ## What it does not show
 
 That the pantry's contents decide what is eaten. The pantry shapes the
-available options; other perspectives still bid among them (CLAIM-442).
+available options; other perspectives still bid among them ([CLAIM-442](../claims.d/CLAIM-442.md)).
 The owner's "availability heuristic" names the step from available to
-chosen, and CLAIM-tmph55ee holds it.
+chosen, and [CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md) holds it.

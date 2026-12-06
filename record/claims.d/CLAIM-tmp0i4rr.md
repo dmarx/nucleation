@@ -35,7 +35,7 @@ summary: >-
   The owner, 2026-12-06: "salience manipulation at the store can cause me
   to purchase more junk food than I otherwise would. those purchases fill
   my cache (pantry) with junk food, where the availability heuristic takes
-  effect." It extends the owner's U11 claim (CLAIM-tmph55ee), that
+  effect." It extends the owner's U11 claim ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)), that
   immediate availability short-circuits an endorsed pursuit, back one
   step: the availability itself is produced by an earlier acquisition,
   which salience can be used on. Filed in the owner's voice. The closing
@@ -54,7 +54,7 @@ The owner's mechanism has two steps:
 2. The purchases fill the pantry, "where the availability heuristic takes
    effect".
 
-The pantry is a cache of the acquisition process (CASE-tmpcumzu). So a
+The pantry is a cache of the acquisition process ([CASE-tmpcumzu](../cases.d/CASE-tmpcumzu.md)). So a
 single win at the point of purchase is passed on to every later choice
 the pantry serves.
 
@@ -67,7 +67,7 @@ point-of-sale display, and for anything that stocks options: a
 subscription, a default, a feed's queue. The inverse holds for the agent. This section's wording is the assistant's
 (Claude, in this session).
 Endorsement exercised at the moment of filling, such as a list or not
-keeping some foods at home, is amortized the same way. CLAIM-1797 holds
+keeping some foods at home, is amortized the same way. [CLAIM-1797](CLAIM-1797.md) holds
 that for dispositions; the pantry shows it for a store of options.
 
 ## Standing

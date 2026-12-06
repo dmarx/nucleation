@@ -138,7 +138,7 @@ precedence prevail.
 
 An interpretive thesis joining held entries. The step it was weakest on
 was whether the two axes cross in everyday cases U11 concerns, not only in
-the laboratory. The owner's pantry (CASE-tmpcumzu, 2026-12-06) answers
+the laboratory. The owner's pantry ([CASE-tmpcumzu](../cases.d/CASE-tmpcumzu.md), 2026-12-06) answers
 it. The pantry is a cache of the acquisition process: it amortizes the
 trip, and does not track a change of value until it is restocked. The
 same pantry can be filled by store salience (ungranted) or from a
@@ -146,7 +146,7 @@ shopping list (granted), so cached control crosses endorsement in an
 everyday case.
 
 That answer extends the axis from caches inside the agent (cached values,
-THEORY-062) to caches outside it (stocked options). The two share the
+[THEORY-062](../theory.d/THEORY-062.md)) to caches outside it (stocked options). The two share the
 marks that matter here, amortization and insensitivity to devaluation
 until refilled. Whether they are one axis or two parallel ones is open.
 The claim needs only that each crosses endorsement.

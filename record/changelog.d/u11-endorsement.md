@@ -6,10 +6,10 @@
   do not differ in the kind of salience. Model-based against cached
   control is a second axis that crosses this one. A workbench entry of
   2026-12-06 weighs the three readings for the owner.
-- **The owner's pantry case** (CASE-tmpcumzu) and the owner's mechanism
-  (CLAIM-tmp0i4rr): salience at the point of acquisition fills a cache of
+- **The owner's pantry case** ([CASE-tmpcumzu](record/cases.d/CASE-tmpcumzu.md)) and the owner's mechanism
+  ([CLAIM-tmp0i4rr](record/claims.d/CLAIM-tmp0i4rr.md)): salience at the point of acquisition fills a cache of
   options whose contents then govern consumption through availability.
-  CLAIM-tmp6axvs rests on the case to show the two axes cross in an
+  [CLAIM-tmp6axvs](record/claims.d/CLAIM-tmp6axvs.md) rests on the case to show the two axes cross in an
   everyday case.
 
 ### Changed
