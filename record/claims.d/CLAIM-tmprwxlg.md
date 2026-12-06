@@ -36,9 +36,9 @@ summary: >-
   A21 §6 and the candidate proposition "Contribution as consumption of
   regulatory resources" of A21 §16, in the exchange "Contemporary
   Advertising Ecosystem" (ChatGPT, 2026-12-06). The mechanism, cheap
-  generation moving assurance work onto reviewers, is held in CLAIM-1530,
-  CLAIM-1528 and CLAIM-1542. The normative conclusion is new. A asserts it
-  without a derivation; the derivation from CLAIM-738 is the assistant's.
+  generation moving assurance work onto reviewers, is held in [CLAIM-1530](CLAIM-1530.md),
+  [CLAIM-1528](CLAIM-1528.md) and [CLAIM-1542](CLAIM-1542.md). The normative conclusion is new. A asserts it
+  without a derivation; the derivation from [CLAIM-738](CLAIM-738.md) is the assistant's.
   A's example is the curl project ending its bug bounty in January 2026,
   which the record has not checked. The wording is A's (ChatGPT, at A21 of
   the exchange "Contemporary Advertising Ecosystem"), and the derivation
@@ -76,9 +76,9 @@ work to evaluate or disprove." This is A's report about the curl project.
 
 ## The derivation A does not give (the assistant)
 
-The mechanism is held: CLAIM-1530 has cheap generation move the work of
+The mechanism is held: [CLAIM-1530](CLAIM-1530.md) has cheap generation move the work of
 showing that a problem was solved onto the reviewer. The step to "no
-entitlement" needs a premise. CLAIM-738 (Active) supplies it: rights,
+entitlement" needs a premise. [CLAIM-738](CLAIM-738.md) (Active) supplies it: rights,
 demands and commitments are distinct, and "a demand's being asserted,
 maintained or recognized gives it no warrant". A submission is a demand on
 review. That it is made, or that the project is open to such demands,

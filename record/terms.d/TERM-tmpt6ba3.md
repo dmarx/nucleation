@@ -20,7 +20,7 @@ summary: >-
   right to fork is not identical to the capability to sustain a fork." A
   names six conditions (legal permission, technical competence, community
   migration, financial resources, independent infrastructure and
-  institutional memory) and draws it explicitly on TERM-215's model:
+  institutional memory) and draws it explicitly on [TERM-215](TERM-215.md)'s model:
   forkability becomes a property of an ecosystem, not of a licence. The
   six conditions are listed, not derived; the gap is stated in the body.
   The wording is A's (ChatGPT, at A21 of the exchange "Contemporary
@@ -58,19 +58,19 @@ developmental commitments acquire efficacy."
 
 It separates two things the word "fork" runs together: copying the code,
 which a licence permits, and continuing the project, which is what
-CLAIM-613 (a fork can empower a suppressed disposition) and CLAIM-617
-(judging succession helps make succession) are about. In TERM-129's
+[CLAIM-613](../claims.d/CLAIM-613.md) (a fork can empower a suppressed disposition) and [CLAIM-617](../claims.d/CLAIM-617.md)
+(judging succession helps make succession) are about. In [TERM-129](TERM-129.md)'s
 dimensions, a licence settles authority over copying and leaves competence
 and exercise open. A21 §13 also gives the term a political use: "The
 existence of a credible fork can constrain governing authorities even
-when nobody exercises it." Like any exit option in CLAIM-690's account,
+when nobody exercises it." Like any exit option in [CLAIM-690](../claims.d/CLAIM-690.md)'s account,
 then, effective forkability changes the terms of a dependence before it
 is used. A's ground for that is "the distinction between domination and
 actual interference", which A cites without a source.
 
 ## Distinctions
 
-- **Effective repair capability** (TERM-215): the model. Repair is
+- **Effective repair capability** ([TERM-215](TERM-215.md)): the model. Repair is
   realized only when material and epistemic access, competence,
   authorization, infrastructure and affordability coincide. Effective
   forkability is the same construction applied to reproducing an
@@ -83,9 +83,9 @@ actual interference", which A cites without a source.
 ## The gap
 
 The six conditions are listed, not derived, and none is shown to be
-necessary. CASE-411's eleven successions could test them: whether the
+necessary. [CASE-411](../cases.d/CASE-411.md)'s eleven successions could test them: whether the
 successions that recognition followed are those in which the movers held
 the six, and whether any succession failed with legal permission intact.
-CASE-411 records "partial" moves where recognition split. Coding those
+[CASE-411](../cases.d/CASE-411.md) records "partial" moves where recognition split. Coding those
 cases for the six conditions is the test. This paragraph is the
 assistant's (Claude, in this session).

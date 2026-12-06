@@ -29,34 +29,34 @@ to mitigate some of these pathologies? is an incremental roadmap feasible? does 
 of the problem even permit incremental change or is there reason to suspect more dramatic,
 fast change is necessary?"
 
-"These pathologies" are those of A27's manuscript: alienated conferral (CLAIM-tmp2ul15),
-environmental short-circuiting (CLAIM-tmph55ee), the illegibility of frustrated pursuits
-(CLAIM-tmpos9x7), the erosion of journalism and of maintenance, and authoritarian
-susceptibility (CLAIM-tmp2e8d8).
+"These pathologies" are those of A27's manuscript: alienated conferral ([CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)),
+environmental short-circuiting ([CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md)), the illegibility of frustrated pursuits
+([CLAIM-tmpos9x7](../claims.d/CLAIM-tmpos9x7.md)), the erosion of journalism and of maintenance, and authoritarian
+susceptibility ([CLAIM-tmp2e8d8](../claims.d/CLAIM-tmp2e8d8.md)).
 
 ## Why it is a question
 
 What the owner adds is "the structure of the problem": whether the arrangements in question
 erode the conditions any incremental sequence needs, so that the choice between gradual and
 fast change is not free. The record holds the pieces of an answer without the answer:
-CLAIM-1246 (Active), that irreversibility gives waiting an option value and that erosion of
-the capacity to transform reverses the ranking; CLAIM-673 (Active), that an arrangement can
-erode the capacity to govern it; CLAIM-679 (Active), that cutting slack freezes a
-configuration; CLAIM-605 (Active), that substitutive support has a withdrawal deadline; and
-CLAIM-1294 (Proposed), conservatism's valid insight. Whether the conditions hold in any
+[CLAIM-1246](../claims.d/CLAIM-1246.md) (Active), that irreversibility gives waiting an option value and that erosion of
+the capacity to transform reverses the ranking; [CLAIM-673](../claims.d/CLAIM-673.md) (Active), that an arrangement can
+erode the capacity to govern it; [CLAIM-679](../claims.d/CLAIM-679.md) (Active), that cutting slack freezes a
+configuration; [CLAIM-605](../claims.d/CLAIM-605.md) (Active), that substitutive support has a withdrawal deadline; and
+[CLAIM-1294](../claims.d/CLAIM-1294.md) (Proposed), conservatism's valid insight. Whether the conditions hold in any
 present domain is empirical, and A30 says it has no model for the thresholds.
 
 An answer would say, for a declared arrangement, whether some sequence of reforms, each
 affordable and safe, reaches a viable alternative before the capabilities it needs are lost;
-TERM-167 (Proposed) is the formal shape of that.
+[TERM-167](../terms.d/TERM-167.md) (Proposed) is the formal shape of that.
 
 ## Answers offered
 
-- CLAIM-tmpgnq7h (A's): incremental reform is viable only while the capability to reform is
+- [CLAIM-tmpgnq7h](../claims.d/CLAIM-tmpgnq7h.md) (A's): incremental reform is viable only while the capability to reform is
   reproduced; passive and capability-preserving incrementalism.
-- CLAIM-tmp7y4mv (A's): the components can warrant different rates.
-- CLAIM-tmpkr5za and CLAIM-tmphwy4d (A's) bear on it: a reachability criterion for reforms,
+- [CLAIM-tmp7y4mv](../claims.d/CLAIM-tmp7y4mv.md) (A's): the components can warrant different rates.
+- [CLAIM-tmpkr5za](../claims.d/CLAIM-tmpkr5za.md) and [CLAIM-tmphwy4d](../claims.d/CLAIM-tmphwy4d.md) (A's) bear on it: a reachability criterion for reforms,
   and complementarity.
-- LEAD-tmpo8hds would find the indicators that decide it in a given domain.
-- CASE-tmpyx1pv bears on it: A43 §10's staged roadmap for delegated advertising judgment on
+- [LEAD-tmpo8hds](../leads.d/LEAD-tmpo8hds.md) would find the indicators that decide it in a given domain.
+- [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) bears on it: A43 §10's staged roadmap for delegated advertising judgment on
   YouTube, which A calls an instance of capability-preserving incrementalism.

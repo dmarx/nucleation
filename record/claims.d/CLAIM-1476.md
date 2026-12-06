@@ -54,7 +54,6 @@ summary: >-
   Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-605 — cited for A's use of it, which this note qualifies -->
 <!-- inactive-ok-file: CLAIM-1657 CLAIM-1647 — Proposed; cited in the note of 2026-12-02 -->
 <!-- inactive-ok-file: CLAIM-1479 TERM-195 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
@@ -137,8 +136,8 @@ examined". A23 §XVII states this claim's own test for assistance:
 "Compare what users can independently understand, maintain and verify
 after different forms of assistance are withdrawn."
 
-A cites CLAIM-605 with CLAIM-673 for why "long-term capability
-development must become an explicit object of evaluation". CLAIM-605 is a
+A cites [CLAIM-605](CLAIM-605.md) with [CLAIM-673](CLAIM-673.md) for why "long-term capability
+development must become an explicit object of evaluation". [CLAIM-605](CLAIM-605.md) is a
 model of the withdrawal deadline for substitutive support. It bears on
 the risk, since substitution past the deadline traps capacity, but it
 says nothing about evaluation. The citation carries less than A gives it.

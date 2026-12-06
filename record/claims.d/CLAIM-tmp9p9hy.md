@@ -34,11 +34,11 @@ rests_on:
 summary: >-
   A23 §I, §VI and the candidate proposition "Dependency placement" of
   A23 §XVIII, in the exchange "Contemporary Advertising Ecosystem"
-  (ChatGPT, 2026-12-06). It applies CLAIM-669 (an arrangement can exploit
+  (ChatGPT, 2026-12-06). It applies [CLAIM-669](CLAIM-669.md) (an arrangement can exploit
   through the access it grants, leaving a lasting encumbrance) and
-  CLAIM-1826 (inherited arrangements carry epistemic, justificatory and
+  [CLAIM-1826](CLAIM-1826.md) (inherited arrangements carry epistemic, justificatory and
   governing debt) to generated code, under the hypothetical architecture
-  of CLAIM-tmptx70g. A labels the loop "not a claim about current OpenAI
+  of [CLAIM-tmptx70g](CLAIM-tmptx70g.md). A labels the loop "not a claim about current OpenAI
   coding products". The wording is A's (ChatGPT, at A23 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -71,18 +71,18 @@ by its recipients."
 
 ## What it rests on
 
-- CLAIM-tmptx70g: the influence reaches the assistant's choices, not only
+- [CLAIM-tmptx70g](CLAIM-tmptx70g.md): the influence reaches the assistant's choices, not only
   space beside them. That premise is hypothetical.
-- CLAIM-669: access offered on terms that leave a lasting encumbrance
+- [CLAIM-669](CLAIM-669.md): access offered on terms that leave a lasting encumbrance
   narrows later exit. A favoured dependency is such a term.
-- CLAIM-1826: A23 §VI names the three debts. Developers "inherit systems
+- [CLAIM-1826](CLAIM-1826.md): A23 §VI names the three debts. Developers "inherit systems
   they do not adequately understand", "cannot reconstruct why particular
   architectural decisions were made", and "lose viable capabilities for
   revising or replacing the arrangements they inherit".
 
 A23 §VII.3 adds that a favoured project gains documentation, examples and
-training data, so its advantage compounds (CLAIM-1497). Projects then
-adapt to being selected by assistants, which is CLAIM-1542's generative
+training data, so its advantage compounds ([CLAIM-1497](CLAIM-1497.md)). Projects then
+adapt to being selected by assistants, which is [CLAIM-1542](CLAIM-1542.md)'s generative
 favouritism.
 
 ## Evidence and its limit
@@ -92,4 +92,4 @@ recommending nonexistent packages. A says itself that the study "concerns
 hallucination rather than commercial bias, but demonstrates why generated
 dependency decisions are consequential". It shows that generated
 dependency choices matter. It is no evidence of commercial steering.
-LEAD-tmpzb3td gives the test A proposed.
+[LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) gives the test A proposed.

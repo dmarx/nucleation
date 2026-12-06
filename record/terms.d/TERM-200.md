@@ -89,5 +89,5 @@ evaluation that shapes subsequent consumption by others." That is a second
 pressure on clause 3, from the other side: activities whose consumption
 of the outputs is thin (a purchase, an affiliation) but which redistribute
 later consumption. A8 §4 holds the line for bid auctions, which examine
-nothing (see the note of 2026-12-06 on CLAIM-1532). No change is proposed
+nothing (see the note of 2026-12-06 on [CLAIM-1532](../claims.d/CLAIM-1532.md)). No change is proposed
 here; the 2026-11-29 ruling, waiting on the owner, should weigh both.

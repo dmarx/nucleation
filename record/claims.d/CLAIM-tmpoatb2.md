@@ -39,14 +39,14 @@ summary: >-
   owner's U13 ("relate to Nucleation's characterization's of autonomy and
   agency"). The frame of distributed curation is the owner's reframing at
   U7 ("what if we reframe it as distributed curation?"), which A16 does not
-  credit. It applies CLAIM-1813's note that reliance on external
+  credit. It applies [CLAIM-1813](CLAIM-1813.md)'s note that reliance on external
   apparatuses can constitute autonomy to curation, the converse of the
-  owner's CLAIM-tmph55ee. The wording is A's (ChatGPT, at A16 of the
+  owner's [CLAIM-tmph55ee](CLAIM-tmph55ee.md). The wording is A's (ChatGPT, at A16 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1813 CLAIM-1527 TERM-200 CLAIM-1525 — Proposed; the account of autonomy this applies, curation as constitutive, the owner's sense of curation, and the curator's objective -->
+<!-- inactive-ok-file: CLAIM-1813 CLAIM-1527 CLAIM-1525 — Proposed; the account of autonomy this applies, curation as constitutive, the owner's sense of curation, and the curator's objective -->
 
 # CLAIM-tmpoatb2: Distributed curation can be external infrastructure for autonomy
 
@@ -69,19 +69,19 @@ own devices."
 
 ## Where it meets the record
 
-- CLAIM-1813: autonomy is participation in governing one's susceptibility,
+- [CLAIM-1813](CLAIM-1813.md): autonomy is participation in governing one's susceptibility,
   not independence from influence; its notes say reliance on external
   apparatuses can constitute autonomy. This claim names curation as such
   an apparatus.
-- CLAIM-tmph55ee, the owner's U11: an environment of immediately available
+- [CLAIM-tmph55ee](CLAIM-tmph55ee.md), the owner's U11: an environment of immediately available
   options short-circuits an endorsed pursuit. Curation that organizes
   encounters for the pursuit is the converse case.
-- CLAIM-1525 holds the curator's mandate to economize its readers'
-  attention, and how attention revenue can invert it; CLAIM-1527 holds
+- [CLAIM-1525](CLAIM-1525.md) holds the curator's mandate to economize its readers'
+  attention, and how attention revenue can invert it; [CLAIM-1527](CLAIM-1527.md) holds
   curation as constitutive of a collective's identity.
 
 ## What it does not say
 
 That any curation supports autonomy: A's qualifier is "well-governed,
 independently functioning". Curation whose terms the curated cannot
-govern is CLAIM-1813's dependence, not its autonomy.
+govern is [CLAIM-1813](CLAIM-1813.md)'s dependence, not its autonomy.

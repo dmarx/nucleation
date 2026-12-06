@@ -68,19 +68,19 @@ summary: >-
 A16 (exchange l.4548-4616), at the owner's U13 ("relate to Nucleation's
 characterization's of autonomy and agency"), applies this claim's three
 concepts to media and, through the owner's U11 junk-food case
-(CLAIM-tmph55ee), separates them in time: "The individual action is
+([CLAIM-tmph55ee](CLAIM-tmph55ee.md)), separates them in time: "The individual action is
 genuinely mine. The organization of the sequence of actions may be governed
 substantially elsewhere", hence "a distinction between **agency at an
 encounter and autonomy over a trajectory**". A person "can exercise agency
 at every successive encounter while possessing limited authority over the
-trajectory those encounters collectively produce". CLAIM-1726 holds the
+trajectory those encounters collectively produce". [CLAIM-1726](CLAIM-1726.md) holds the
 same condition without the time index. A16 §11 extends the triad to five
-"separable achievements": agency, volition, integration (CLAIM-534),
+"separable achievements": agency, volition, integration ([CLAIM-534](CLAIM-534.md)),
 autonomy and political self-governance, of which the advertising ecosystem
 "can potentially preserve the first two while undermining the last three";
 "separable" is asserted, with no case of each failing alone. A16 §4's
 reading of reliance on journalism as autonomy, not its loss, is this
-claim's note on delegation; CLAIM-tmpoatb2 files it for curation. The
+claim's note on delegation; [CLAIM-tmpoatb2](CLAIM-tmpoatb2.md) files it for curation. The
 assistant would propose, for the owner, a DISTINCTION between agency at an
 encounter and autonomy over a trajectory if the record wants the time
 index kept apart from this claim; nothing is filed for it. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

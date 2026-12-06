@@ -44,11 +44,11 @@ uses:
 - TERM-167
 summary: >-
   A30 §XI of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), A's answer to the owner's U21 (QUESTION-tmpwog1c), drawing
-  on CLAIM-1246, CLAIM-605, CLAIM-679, CLAIM-732 and TERM-167 in its §§III
+  2026-12-06), A's answer to the owner's U21 ([QUESTION-tmpwog1c](../questions.d/QUESTION-tmpwog1c.md)), drawing
+  on [CLAIM-1246](CLAIM-1246.md), [CLAIM-605](CLAIM-605.md), [CLAIM-679](CLAIM-679.md), [CLAIM-732](CLAIM-732.md) and [TERM-167](../terms.d/TERM-167.md) in its §§III
   and VII. A30 itself says its framework has "not been subjected to legal
   feasibility studies, cost estimates or empirical threshold analysis".
-  The filer adds, in the assistant's voice, that CLAIM-605 qualifies A30's
+  The filer adds, in the assistant's voice, that [CLAIM-605](CLAIM-605.md) qualifies A30's
   advice not to withdraw relied-on support abruptly. The wording is A's
   (ChatGPT, at A30 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
@@ -92,7 +92,7 @@ conclusion is that **incrementalism is itself an institutional capability that m
 reproduced**."
 
 A43 §10 applies it to a five-stage roadmap for independent advertising curation on YouTube
-(CASE-tmpyx1pv), from an "Independent advertiser assessment commons" to "Interoperable
+([CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)), from an "Independent advertiser assessment commons" to "Interoperable
 constitutional infrastructure": "The sequence illustrates our earlier notion of
 capability-preserving incrementalism. Each stage should develop capabilities that remain useful
 even if subsequent stages are delayed." That last sentence is a usable test for a stage of
@@ -100,26 +100,26 @@ capability-preserving reform.
 
 ## What it rests on
 
-- CLAIM-1246 (Active, demonstrated): waiting has option value, and the ranking reverses when
+- [CLAIM-1246](CLAIM-1246.md) (Active, demonstrated): waiting has option value, and the ranking reverses when
   the status quo erodes the capacity to transform. That is the rate-dependence.
-- CLAIM-673 (Active): an arrangement can erode the capacity to govern it. That is why the
+- [CLAIM-673](CLAIM-673.md) (Active): an arrangement can erode the capacity to govern it. That is why the
   conditions of incrementalism cannot be assumed.
-- CLAIM-679 (Active, demonstrated) and TERM-106: reform can need slack that efficient
+- [CLAIM-679](CLAIM-679.md) (Active, demonstrated) and [TERM-106](../terms.d/TERM-106.md): reform can need slack that efficient
   operation removes, so a sequence of budget-neutral steps can fail (A30 §III.3).
 
 ## What it does not say
 
-- That reform must be fast. A30 keeps the dangers of abrupt change (§IV, with CLAIM-1294),
-  and CLAIM-tmp7y4mv holds its answer that different components warrant different rates.
+- That reform must be fast. A30 keeps the dangers of abrupt change (§IV, with [CLAIM-1294](CLAIM-1294.md)),
+  and [CLAIM-tmp7y4mv](CLAIM-tmp7y4mv.md) holds its answer that different components warrant different rates.
 - **A qualification in the assistant's voice.** A30 §V puts "Develop sustainable
   alternatives without abruptly withdrawing the capabilities people currently rely upon" under
-  gradual construction. CLAIM-605 (Active, demonstrated) shows that the kind of support decides
+  gradual construction. [CLAIM-605](CLAIM-605.md) (Active, demonstrated) shows that the kind of support decides
   the exit: where the relied-on arrangement does the work through which a capability is kept,
   a slow taper holds practice down and can cross the recovery threshold that an abrupt cut
   would not, while support that covers only what the party cannot yet do withdraws itself. So
   capability-preserving incrementalism does not license slow withdrawal as the cautious
   default; for substitutive support the cautious course is to restore practice, which can
-  mean a faster cut. The dated note of 2026-12-06 on CLAIM-605 records this. The wording of
+  mean a faster cut. The dated note of 2026-12-06 on [CLAIM-605](CLAIM-605.md) records this. The wording of
   this paragraph is the assistant's (Claude, in this session); adopting it is the owner's call.
 - That any present arrangement is past a threshold. A30: "We do not currently have an
-  adequate empirical model for estimating these thresholds"; LEAD-tmpo8hds is the lead.
+  adequate empirical model for estimating these thresholds"; [LEAD-tmpo8hds](../leads.d/LEAD-tmpo8hds.md) is the lead.

@@ -22,8 +22,8 @@ summary: >-
   commercial objectives, holding user requirements and technical adequacy
   fixed". The longitudinal row would "Measure migration costs and retained
   architectural understanding across longitudinal development projects".
-  It would test CLAIM-tmp9p9hy (dependency placement) and its premise
-  CLAIM-tmptx70g. Stage idea. The wording is A's (ChatGPT, at A23 of the
+  It would test [CLAIM-tmp9p9hy](../claims.d/CLAIM-tmp9p9hy.md) (dependency placement) and its premise
+  [CLAIM-tmptx70g](../claims.d/CLAIM-tmptx70g.md). Stage idea. The wording is A's (ChatGPT, at A23 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---

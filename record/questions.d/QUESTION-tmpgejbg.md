@@ -13,8 +13,8 @@ summary: >-
   A46 §14 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U32: four mechanisms A says are distinct and
   whose coupling "should be an object of investigation", dark money,
-  targeted advertising, alienated conferral (CLAIM-tmp2ul15) and dark
-  curation (TERM-tmpn6vim). The wording is A's (ChatGPT, at A46 of the
+  targeted advertising, alienated conferral ([CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)) and dark
+  curation ([TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)). The wording is A's (ChatGPT, at A46 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---

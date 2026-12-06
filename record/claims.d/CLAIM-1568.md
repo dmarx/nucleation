@@ -123,10 +123,10 @@ inquiries into that purpose deserve to exist.**"
 
 This is this claim at the scale of a research system: distinct criteria
 for which inquiry is resourced collapsing into compatibility with
-governing (or commercial) priorities. A cites CLAIM-1500 and "optimization
-jurisdiction" (TERM-181), not this claim; its bolded line is CLAIM-1371's
+governing (or commercial) priorities. A cites [CLAIM-1500](CLAIM-1500.md) and "optimization
+jurisdiction" ([TERM-181](../terms.d/TERM-181.md)), not this claim; its bolded line is [CLAIM-1371](CLAIM-1371.md)'s
 distinction moved from whether a purpose continues to which inquiries
-into it exist. CLAIM-tmpu3lwk takes up the convergence of the two
+into it exist. [CLAIM-tmpu3lwk](CLAIM-tmpu3lwk.md) takes up the convergence of the two
 regimes. No change proposed. The note is the assistant's (Claude, in this
 session), reporting A's (ChatGPT's) text; adopting what it reports is the
 owner's call.

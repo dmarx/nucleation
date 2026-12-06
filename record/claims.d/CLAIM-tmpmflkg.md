@@ -34,11 +34,11 @@ summary: >-
   democracy, Pitkin, separation of powers, representative capture), and
   A40 later tells the turn as one "our proposed solution ... eventually led
   us" to; the move is the owner's. A's developments are filed as
-  CLAIM-tmpt823p and CLAIM-tmp53eli; the liquid-democracy reading is
-  LEAD-tmp783zj. The claim is the owner's.
+  [CLAIM-tmpt823p](CLAIM-tmpt823p.md) and [CLAIM-tmp53eli](CLAIM-tmp53eli.md); the liquid-democracy reading is
+  [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md). The claim is the owner's.
 ---
 
-<!-- inactive-ok-file: CLAIM-1712 QUESTION-481 — Proposed or Open; neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-1712 — Proposed or Open; neighbours cited as open -->
 
 # CLAIM-tmpmflkg: Delegated ad curation resembles representative democracy
 
@@ -49,7 +49,7 @@ The owner, at U27:
 > the pattern we're moving towards feels similar to representative
 > democracy
 
-The pattern is CLAIM-tmp66s7s's: publishers delegating advertiser
+The pattern is [CLAIM-tmp66s7s](CLAIM-tmp66s7s.md)'s: publishers delegating advertiser
 evaluation to independent curators, with the cartel risk designed against.
 
 ## A's development (A39)
@@ -76,8 +76,8 @@ political rights."
 
 ## Where the record stands
 
-CLAIM-1712 holds the core contrast A39 §3 draws, delegating a governing
-function versus relinquishing governance of it. QUESTION-481 asks who has
+[CLAIM-1712](CLAIM-1712.md) holds the core contrast A39 §3 draws, delegating a governing
+function versus relinquishing governance of it. [QUESTION-481](../questions.d/QUESTION-481.md) asks who has
 standing to authorize changes to a governing structure.
 
 ## Attribution

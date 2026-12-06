@@ -75,7 +75,7 @@ later use, an independently rated usefulness). The test is [LEAD-328](../leads.d
 
 <!-- inactive-ok-file: CLAIM-1525 — Proposed; the entry this note of 2026-12-06 names -->
 
-A14 §5 (A's voice, after the owner's U11, CLAIM-tmph55ee) draws a further
+A14 §5 (A's voice, after the owner's U11, [CLAIM-tmph55ee](../claims.d/CLAIM-tmph55ee.md)) draws a further
 axis of curation:
 
 | Pursuit-supporting curation | Consumption-optimizing curation |
@@ -93,8 +93,8 @@ provide "external support for the organization of volition".
 This axis is not this distinction's. Appetitive and consummatory curation
 both work within consumption. A's axis asks whether curation serves an
 endorsed pursuit or the consumption that competes with it (see
-DISTINCTION-tmp4ara4, alternative (a)).
+[DISTINCTION-tmp4ara4](DISTINCTION-tmp4ara4.md), alternative (a)).
 
 A proposed change, which waits on the owner: file it as a distinction of
-its own, with this one and CLAIM-1525 as neighbours. It is not filed
+its own, with this one and [CLAIM-1525](../claims.d/CLAIM-1525.md) as neighbours. It is not filed
 now. The distinction is unchanged.

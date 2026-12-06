@@ -36,9 +36,9 @@ summary: >-
   (ChatGPT, 2026-12-06), on the owner's U8 and U9: "The advertiser can
   increasingly observe the population as a whole, while the population
   cannot readily observe the advertiser's relationship with it as a
-  whole." A11 §8 ties it to DISTINCTION-007, which is about feed against
+  whole." A11 §8 ties it to [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md), which is about feed against
   record, persistence and provenance; the tie is an analogy, not that
-  distinction's content. LEAD-tmpth0ig carries the test A proposes at A11
+  distinction's content. [LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md) carries the test A proposes at A11
   §VII. The wording is A's (ChatGPT, at A9 and A11 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -65,11 +65,11 @@ collective inquiry depends."
 
 ## Where the record stands
 
-- CLAIM-1519 holds that a node's feed is filtered by others' curation, so
+- [CLAIM-1519](CLAIM-1519.md) holds that a node's feed is filtered by others' curation, so
   confirmation feedback is partly outside the observer. This claim adds
   that personalization removes the common object against which recipients
   could compare.
-- CLAIM-1515 holds that recirculation creates an illusion of consensus.
+- [CLAIM-1515](CLAIM-1515.md) holds that recirculation creates an illusion of consensus.
   Here the opposite holds: recipients cannot tell that a campaign is
   common at all.
 

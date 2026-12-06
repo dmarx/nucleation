@@ -120,9 +120,9 @@ production selected for motivational efficacy." That is this claim's
 divergence of epistemic and motivational fitness, applied to whole
 productions in an attention market. It is held here and not refiled.
 
-A13 does not cite this claim. It cites CLAIM-1530 for the verification
-burden. CLAIM-1530 concerns language models moving the work of showing a
+A13 does not cite this claim. It cites [CLAIM-1530](CLAIM-1530.md) for the verification
+burden. [CLAIM-1530](CLAIM-1530.md) concerns language models moving the work of showing a
 problem solved from producer to reviewer, so A's use is an analogy beyond
-its scope. The nearer held claim is CLAIM-1436: "producing a claim costs
+its scope. The nearer held claim is [CLAIM-1436](CLAIM-1436.md): "producing a claim costs
 less than checking it", flooding and firehose propaganda among its cases.
 The claim is unchanged.

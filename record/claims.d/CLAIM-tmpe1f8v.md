@@ -39,7 +39,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1722 CLAIM-1793 TERM-237 LEAD-348 LEAD-tmp4hznt — Proposed or Open; the entries of 2026-12-04 this claim sets beside -->
+<!-- inactive-ok-file: CLAIM-1722 CLAIM-1793 TERM-237 — Proposed or Open; the entries of 2026-12-04 this claim sets beside -->
 
 # CLAIM-tmpe1f8v: An interruption's resumption cost is an externality the interrupter does not bear
 
@@ -65,17 +65,17 @@ economically illegible. This produces another form of externalized cost."
 
 ## Where it meets the record
 
-- CLAIM-1722 holds the neighbouring asymmetry: a party that can generate
+- [CLAIM-1722](CLAIM-1722.md) holds the neighbouring asymmetry: a party that can generate
   demands on a person's regulation more cheaply than the person can meet
   them can exhaust the person's budget although each demand can be
   refused. This claim adds the cost each demand leaves after it is met,
   and who bears it.
-- CLAIM-1793 reads regulatory difficulty as the organization of
-  transitions; TERM-237 includes "when an activity can be interrupted or
+- [CLAIM-1793](CLAIM-1793.md) reads regulatory difficulty as the organization of
+  transitions; [TERM-237](../terms.d/TERM-237.md) includes "when an activity can be interrupted or
   resumed" in attentional autonomy. Resumption is the transition whose
   cost this claim prices.
-- LEAD-348 already proposes measuring resumption cost in an open-ended
-  task; LEAD-tmp4hznt, filed from A35 of the same exchange, would compare
+- [LEAD-348](../leads.d/LEAD-348.md) already proposes measuring resumption cost in an open-ended
+  task; [LEAD-tmp4hznt](../leads.d/LEAD-tmp4hznt.md), filed from A35 of the same exchange, would compare
   the same advertising time placed at transitions and distributed through
   an activity.
 

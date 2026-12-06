@@ -30,7 +30,6 @@ summary: >-
   The wording is A's; adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpu3lwk CLAIM-tmpnz9ns — new -->
 
 <!-- inactive-ok-file: SYNTHESIS-105 CLAIM-545 — Proposed; the held frontier vocabulary and governance of governability -->
 

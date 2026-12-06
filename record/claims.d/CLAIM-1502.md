@@ -53,7 +53,7 @@ summary: >-
   hub." Admission: a discriminating prediction (below). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-617 CLAIM-613 — Proposed; the fork and succession claims A21 joins to this one -->
+<!-- inactive-ok-file: CLAIM-617 — Proposed; the fork and succession claims A21 joins to this one -->
 <!-- inactive-ok-file: CLAIM-1511 CLAIM-1514 — Proposed, Deferred or new; held and new entries cited from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1502: Curation may be a mechanism of cultural individuation
@@ -97,7 +97,7 @@ A21 applies this claim to open source. §1: "A dependency declaration, for
 instance, can have curatorial consequences far beyond an individual
 recommendation. Incorporating a library into a widely used framework can
 introduce thousands of downstream projects to it." "It is an ecology of
-heterogeneous evaluative relationships." §11, on CASE-411 and CLAIM-617:
+heterogeneous evaluative relationships." §11, on [CASE-411](../cases.d/CASE-411.md) and [CLAIM-617](CLAIM-617.md):
 "This is distributed curation operating at a constitutional scale. The
 community is not merely evaluating which artifact to consume. It is
 participating in determining which organized individual continues to
@@ -106,8 +106,8 @@ exist."
 Bearing: an application in A's voice, with one addition this claim lacks.
 A dependency declaration is a curatorial act whose effect runs through the
 dependency graph rather than through recommendation. The succession
-reading is CLAIM-617's. No relation or change is proposed. Effective
-forkability (TERM-tmpt6ba3), filed from the same turn, names what a fork
+reading is [CLAIM-617](CLAIM-617.md)'s. No relation or change is proposed. Effective
+forkability ([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md)), filed from the same turn, names what a fork
 needs to become a curated successor.
 
 Later in the exchange, A40 §II (exchange l.12960) says "This is why
@@ -115,7 +115,7 @@ curation becomes constitutive of individuation in CLAIM-1502". That
 overstates the claim, which is Proposed and says curation "may be" a
 mechanism of individuation. A41 §2 (l.13855) states the claim faithfully
 ("Curation may be a mechanism of cultural individuation") and applies it
-to creator communities, filed as CLAIM-tmpwqcx4.
+to creator communities, filed as [CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md).
 
 A43 §4 (exchange l.14230-14272) applies it without a code ("Nucleation's
 account of individuation") to communities around creators. A community

@@ -112,8 +112,8 @@ organization of capability**."
 
 Bearing: A's self-description of the record. It agrees with this claim
 (a governed record builds the niches its collaborators' dispositions
-need) and with CLAIM-1720. It adds that the record makes the research
+need) and with [CLAIM-1720](CLAIM-1720.md). It adds that the record makes the research
 program forkable across providers, in the sense of effective forkability
-(TERM-tmpt6ba3), filed from the same exchange. That is untested. A test
+([TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md)), filed from the same exchange. That is untested. A test
 would run the same lead with a different model provider working from the
 record and compare. No change proposed. The note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; any change it proposes waits on the owner.

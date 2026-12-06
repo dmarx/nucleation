@@ -32,10 +32,10 @@ summary: >-
   A41 §6 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), extending the record's reading of Bencherki and colleagues'
   daycare case, where usurpation is "uptake without attribution"
-  (CLAIM-403's section on it). A says the record examines co-individuation
-  and usurpation "in CLAIM-403, CLAIM-418 and ARG-047"; the case is in
+  ([CLAIM-403](CLAIM-403.md)'s section on it). A says the record examines co-individuation
+  and usurpation "in [CLAIM-403](CLAIM-403.md), [CLAIM-418](CLAIM-418.md) and [ARG-047](../arguments.d/ARG-047.md)"; the case is in
   sections of the first two, whose claims are about other things, and
-  ARG-047 is Rejected. The wording is A's (ChatGPT, at A41 of the exchange
+  [ARG-047](../arguments.d/ARG-047.md) is Rejected. The wording is A's (ChatGPT, at A41 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
@@ -57,17 +57,17 @@ question."
 
 ## Where the record stands
 
-CLAIM-403 (Active), in its section on Bencherki's paper (LIT-1901, read in
-THEORY-1285): "Usurpation is uptake without attribution. The volunteer-run
-daycare is 'one of the services we offer' (p. 791)." CLAIM-418 (Active)
+[CLAIM-403](CLAIM-403.md) (Active), in its section on Bencherki's paper ([LIT-1901](../literature.d/LIT-1901.md), read in
+[THEORY-1285](../theory.d/THEORY-1285.md)): "Usurpation is uptake without attribution. The volunteer-run
+daycare is 'one of the services we offer' (p. 791)." [CLAIM-418](CLAIM-418.md) (Active)
 reads the same excerpt as an institutional boundary drawn across an
 agential one. Both are attributional appropriation in this claim's terms;
 the governance kind is new.
 
 ## Fidelity of A's citation
 
-CLAIM-403's claim is "Five separable stages of epistemic inclusion" and
-CLAIM-418's is "A perspective does not make an agent"; the daycare case is
-a section of each, not their subject. ARG-047 is Rejected: its inference
-from Bencherki to CLAIM-418 failed, though its body says the usurpation
+[CLAIM-403](CLAIM-403.md)'s claim is "Five separable stages of epistemic inclusion" and
+[CLAIM-418](CLAIM-418.md)'s is "A perspective does not make an agent"; the daycare case is
+a section of each, not their subject. [ARG-047](../arguments.d/ARG-047.md) is Rejected: its inference
+from Bencherki to [CLAIM-418](CLAIM-418.md) failed, though its body says the usurpation
 connection stands.

@@ -33,7 +33,7 @@ summary: >-
 
 A27 §11: "Hold independently elicited commitments and response dispositions fixed as far as
 possible; vary encounter availability and measure attainment of endorsed pursuits, not clicks
-alone." It is CLAIM-1518's separation of the encounter distribution p from the response
+alone." It is [CLAIM-1518](../claims.d/CLAIM-1518.md)'s separation of the encounter distribution p from the response
 dispositions K, run as an experiment: change p, hold K, and see whether an endorsed pursuit is
 frustrated with no change in what the person wants. A27 §11 names the defeater: "Finding that
 engagement reliably tracks independently assessed pursuit attainment would constrain the

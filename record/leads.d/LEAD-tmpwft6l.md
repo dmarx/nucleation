@@ -47,6 +47,6 @@ continued operation preserves their ability to govern their dependence tomorrow.
 ## What would do it
 
 Say, for each measure, what is observed and against what baseline, and which held entry it
-operationalizes: TERM-180 (Proposed) for the class, CLAIM-624 (Proposed) for the duty to keep
-violations knowable, contestable and correctable, TERM-130 (Proposed) for contestation. A30
+operationalizes: [TERM-180](../terms.d/TERM-180.md) (Proposed) for the class, [CLAIM-624](../claims.d/CLAIM-624.md) (Proposed) for the duty to keep
+violations knowable, contestable and correctable, [TERM-130](../terms.d/TERM-130.md) (Proposed) for contestation. A30
 gives the pairs and no method.

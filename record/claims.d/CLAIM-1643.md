@@ -120,4 +120,4 @@ are scientifically warranted does not thereby acquire authority to
 coordinate its members' advertising prices." A names it optimization
 jurisdiction, and at A39 §5 "Nucleation's principle of bounded optimization
 jurisdiction", which overstates the standing of a Proposed term. Filed as
-CLAIM-tmp4lcfp. No change proposed.
+[CLAIM-tmp4lcfp](CLAIM-tmp4lcfp.md). No change proposed.

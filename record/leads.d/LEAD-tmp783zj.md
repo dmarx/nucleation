@@ -76,16 +76,16 @@ the NBER experiments.
 ## What the reading must settle
 
 - Whether delegation to the better informed lowers collective accuracy, and
-  under what conditions (CLAIM-tmpderlu, QUESTION-tmpud371).
+  under what conditions ([CLAIM-tmpderlu](../claims.d/CLAIM-tmpderlu.md), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md)).
 - Whether concentration and cycles have design remedies that keep delegated
   influence from turning into authority over the arrangement
-  (CLAIM-tmpww4yk).
+  ([CLAIM-tmpww4yk](../claims.d/CLAIM-tmpww4yk.md)).
 - Whether instant revocability weakens the continuity of representation
-  (QUESTION-tmp6ez71; Valsangiacomo 2021).
+  ([QUESTION-tmp6ez71](../questions.d/QUESTION-tmp6ez71.md); Valsangiacomo 2021).
 - Whether the literature already separates the four things delegated
-  (CLAIM-tmp6qn48) or treats only voting power, as A48 says.
+  ([CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md)) or treats only voting power, as A48 says.
 - Whether domain-scoped delegation kept apart from following
-  (CLAIM-tmpww0q3) and the split of decisions by kind (CLAIM-tmpb6ofu) are
+  ([CLAIM-tmpww0q3](../claims.d/CLAIM-tmpww0q3.md)) and the split of decisions by kind ([CLAIM-tmpb6ofu](../claims.d/CLAIM-tmpb6ofu.md)) are
   already in it.
 
 ## Also unregistered

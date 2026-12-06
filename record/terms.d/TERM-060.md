@@ -226,6 +226,6 @@ resources to sustain a much stronger investigative journalism ecosystem is
 an empirical question. But the framework allows us to ask whether the
 problem is a genuine scarcity of resources or the failure of the
 community's endorsed pursuits to acquire sufficient authority over their
-allocation." A attributes the split to CLAIM-357, which narrows its
+allocation." A attributes the split to [CLAIM-357](../claims.d/CLAIM-357.md), which narrows its
 diagnostics; the split is this term's. The application is A's and names
 the empirical question without a design. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

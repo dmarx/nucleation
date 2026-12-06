@@ -48,7 +48,7 @@ effective standing and institutional succession". A38 §10: "We would also
 need to measure concentration of curatorial authority, not merely
 concentration of advertising revenue."
 
-B against C is QUESTION-474's contrast (proceed unless vetoed against
+B against C is [QUESTION-474](../questions.d/QUESTION-474.md)'s contrast (proceed unless vetoed against
 proceed only on approval).
 
 ## What it needs before it is specified

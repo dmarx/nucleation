@@ -47,7 +47,6 @@ bears_on:
 - QUESTION-525
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpu3lwk — new -->
 
 <!-- inactive-ok-file: CLAIM-916 — Proposed; named in its defeater -->
 

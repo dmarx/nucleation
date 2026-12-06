@@ -34,7 +34,7 @@ summary: >-
 A27 §11: "In controlled test settings, vary commercial objectives while holding user
 requirements fixed; assess omissions, dependency graphs, portability, and independently judged
 suitability." A27 §8.1 is why dependency graphs are measured: a selected component becomes "a
-position within another organization's productive structure", and CLAIM-1826's governing debt
+position within another organization's productive structure", and [CLAIM-1826](../claims.d/CLAIM-1826.md)'s governing debt
 is what it leaves. A27 §8.1 also says why fact-checking is not the measure: "Fact-checking
 individual sentences cannot establish adequacy of the inquiry as a whole." The lead tests a
 hypothetical; A27 does not say any product does this.

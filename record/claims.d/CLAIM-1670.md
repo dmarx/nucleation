@@ -117,12 +117,12 @@ A21 §3 applies this claim's mechanism to maintenance, without citing it:
 becomes observable. A successful maintenance effort may make a release
 completely uneventful. Good documentation may prevent thousands of
 questions from ever being asked. The better these activities function,
-the less visible some of their benefits become." A cites CLAIM-1699,
+the less visible some of their benefits become." A cites [CLAIM-1699](CLAIM-1699.md),
 which cites this claim, for "the difficulty of evaluating constraints
 whose successful operation has concealed the evidence of their
 necessity".
 
-Bearing: CLAIM-tmpb3a9g, filed from the same exchange (maintenance is
+Bearing: [CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md), filed from the same exchange (maintenance is
 illegible to allocation that tracks the consumption of its outputs),
 rests on this claim. It adds a consequence for allocation, which this
 claim, about what successors can know, does not state. No change

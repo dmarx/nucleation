@@ -44,7 +44,7 @@ assumes some responsibility for the adequacy of the advertisements it
 accepts", and concludes "**Admission can communicate that something has
 passed a threshold of scrutiny without communicating that it is
 recommended.** This is precisely the distinction already drawn in
-Nucleation's TERM-202 and DISTINCTION-009."
+Nucleation's [TERM-202](../terms.d/TERM-202.md) and [DISTINCTION-009](../distinctions.d/DISTINCTION-009.md)."
 
 The premise is the owner's [CLAIM-1532](../claims.d/CLAIM-1532.md): a producer's filtering "is quality
 assurance, which decides which outputs are available to the consuming

@@ -50,7 +50,6 @@ summary: >-
   Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1251 — Proposed; the converse face of legibility, cited beside -->
 
 <!-- inactive-ok-file: CLAIM-1225 LIT-3254 LIT-3251 — Proposed or Deferred; the owner's thesis, the companion claim and the works A42 cites, unread -->
 
@@ -124,7 +123,7 @@ appropriately governed legibility."
 Bearing: faithful. This claim's "observer, purpose, relevant standing
 and justified terms of access" become A's "standing, purpose,
 jurisdiction and the distribution of vulnerability". It bounds dark
-conferral (TERM-tmppks73) and the disclosure claim (CLAIM-tmptpfvz), both
+conferral ([TERM-tmppks73](../terms.d/TERM-tmppks73.md)) and the disclosure claim ([CLAIM-tmptpfvz](CLAIM-tmptpfvz.md)), both
 filed from the same exchange. No change proposed.
 
 A30 §II.5 (exchange l.9191) invokes it without a code, again with Bonta:

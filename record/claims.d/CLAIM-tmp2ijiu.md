@@ -41,12 +41,12 @@ complements:
 - CLAIM-673
 summary: >-
   A45 §18 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), on the owner's U31; A46 closes on it. TERM-189 already
+  2026-12-06), on the owner's U31; A46 closes on it. [TERM-189](../terms.d/TERM-189.md) already
   quotes A16 of the exchange "Alignment consequences brainstorm": an
   institution "whose subsequent development does not destroy the
   conditions under which its purposes can legitimately be determined";
-  CLAIM-1597 puts alignment in the organization of a developing service
-  relationship; CLAIM-673 (Active) holds that an arrangement can erode the
+  [CLAIM-1597](CLAIM-1597.md) puts alignment in the organization of a developing service
+  relationship; [CLAIM-673](CLAIM-673.md) (Active) holds that an arrangement can erode the
   capacity to govern it. The record held no claim that reproducing those
   conditions is what alignment is. A marks its five dimensions as "a
   proposed decomposition, not an established Nucleation taxonomy". LEAD-
@@ -84,8 +84,8 @@ determining what it means for that organization to serve them.**"
 
 A45 §18 proposes five dimensions (operational, jurisdictional, relational,
 developmental, constitutional), "a proposed decomposition, not an
-established Nucleation taxonomy"; they overlap CLAIM-1734's four
-achievements and CLAIM-1606's six questions.
+established Nucleation taxonomy"; they overlap [CLAIM-1734](CLAIM-1734.md)'s four
+achievements and [CLAIM-1606](CLAIM-1606.md)'s six questions.
 
 ## The test
 
@@ -94,4 +94,4 @@ arrangements with similar output quality, profitability and participant
 satisfaction, but different trajectories of independent competence,
 authority concentration, effective contestation and institutional
 succession." "If those trajectories do not differ as anticipated, particular
-mechanisms in our account would need revision." LEAD-tmprx36p.
+mechanisms in our account would need revision." [LEAD-tmprx36p](../leads.d/LEAD-tmprx36p.md).

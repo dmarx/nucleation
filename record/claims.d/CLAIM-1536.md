@@ -50,7 +50,6 @@ summary: >-
   questions unasked without anyone being censored ([CLAIM-657](CLAIM-657.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-181 CLAIM-1286 — Proposed; cited as neighbours -->
 <!-- inactive-ok-file: CLAIM-1572 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: CLAIM-1540 DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
@@ -88,7 +87,7 @@ whether the inquiry was adequately organized." "The relevant unit of
 evaluation is not just the answer. It is the **trajectory of inquiry and
 action**."
 
-A25 §8 builds dark curation (TERM-tmpn6vim) on it: "Under CLAIM-1536,
+A25 §8 builds dark curation ([TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)) on it: "Under CLAIM-1536,
 every individual statement could be correct while the resulting
 representation of the world remains systematically inadequate." A35 §4
 (exchange l.11147-11161) gives a search case, a person searching about

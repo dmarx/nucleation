@@ -38,10 +38,10 @@ complements:
 summary: >-
   A14's "revised candidate synthesis" in the exchange "Contemporary
   Advertising Ecosystem" (ChatGPT, 2026-12-06), on the owner's U11
-  (CLAIM-tmph55ee): "I would replace my earlier formulation of
+  ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)): "I would replace my earlier formulation of
   institutionalized wanting–liking dissociation with something like
   this". The replaced formulation, A13 §13's box A, is already held by
-  CLAIM-1522 and CLAIM-1484 and is not filed. The wording is A's (ChatGPT,
+  [CLAIM-1522](CLAIM-1522.md) and [CLAIM-1484](CLAIM-1484.md) and is not filed. The wording is A's (ChatGPT,
   at A14 of the exchange "Contemporary Advertising Ecosystem"); adopting it
   is the owner's call.
 ---
@@ -67,14 +67,14 @@ can remain relatively stable throughout this process."
 
 ## What it adds
 
-- CLAIM-tmph55ee supplies the short-circuit.
-- CLAIM-tmpos9x7 says allocation cannot see the frustrated pursuit.
+- [CLAIM-tmph55ee](CLAIM-tmph55ee.md) supplies the short-circuit.
+- [CLAIM-tmpos9x7](CLAIM-tmpos9x7.md) says allocation cannot see the frustrated pursuit.
 - This claim joins them into a loop.
 
-"Governance-induced frustration" is CLAIM-534's realization part
-(governance frustration) and TERM-060's frustration. CLAIM-1430 and
-CLAIM-1484 hold the circular use of shaped demand as justification.
-CLAIM-1567 holds an activity producing the demand it relieves.
+"Governance-induced frustration" is [CLAIM-534](CLAIM-534.md)'s realization part
+(governance frustration) and [TERM-060](../terms.d/TERM-060.md)'s frustration. [CLAIM-1430](CLAIM-1430.md) and
+[CLAIM-1484](CLAIM-1484.md) hold the circular use of shaped demand as justification.
+[CLAIM-1567](CLAIM-1567.md) holds an activity producing the demand it relieves.
 
 ## What it does not say
 

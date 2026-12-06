@@ -134,8 +134,8 @@ exercise the capacity to govern themselves."
 Bearing: a faithful use. Under this term's definition, the decisions over
 which a criterion has been granted authority, the user's delegation
 grants the assistant authority to help with the user's problem and does
-not extend the advertiser's criterion over the answer. A cites CLAIM-1252
-for the standing that bounds the grant. Dark curation (TERM-tmpn6vim) is
+not extend the advertiser's criterion over the answer. A cites [CLAIM-1252](../claims.d/CLAIM-1252.md)
+for the standing that bounds the grant. Dark curation ([TERM-tmpn6vim](TERM-tmpn6vim.md)) is
 a criterion acting beyond its granted jurisdiction where its subject
 cannot see it.
 
@@ -146,7 +146,7 @@ acquire authority to coordinate its members' advertising prices." "This
 is a concrete application of **optimization jurisdiction**." A39 §5
 (l.12765-12773) calls it "Nucleation's principle of bounded optimization
 jurisdiction". That overstates its standing: this is a Proposed term, not
-an adopted principle. The application is filed as CLAIM-tmp4lcfp. No
+an adopted principle. The application is filed as [CLAIM-tmp4lcfp](../claims.d/CLAIM-tmp4lcfp.md). No
 change proposed.
 
 A30 §II.1 (exchange l.9045) also invokes it without a code: "The

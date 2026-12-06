@@ -53,7 +53,6 @@ summary: >-
   Contracts, and Systemic Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmpu3lwk — new -->
 
 <!-- inactive-ok-file: CLAIM-1104 THEORY-885 — Proposed, Deferred or Rejected; filed or cited in the filing of the exchange 'Memes, Contracts, and Systemic Normativity', whatever their standing -->
 
@@ -121,7 +120,7 @@ both sides.
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A32 §1
 
 A32 §1 (exchange l.9786-9788), on the federal research and education cuts
-(CASE-172): "Nucleation allows us to evaluate the organizational
+([CASE-172](../cases.d/CASE-172.md)): "Nucleation allows us to evaluate the organizational
 consequences of these interventions separately from their stated
 purposes. In particular, reducing an institution's operating costs,
 changing its priorities and preserving the capabilities it realizes are

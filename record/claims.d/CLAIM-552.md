@@ -219,4 +219,4 @@ that the platform's criteria can acquire authority over relations that the
 creator's criteria would otherwise govern." The claim is used correctly:
 whose tolerance is the criterion for a grant is a matter of which rule
 carries it, which the claim keeps apart from the tolerance itself.
-CLAIM-tmp2ul15 files the consequence. No change proposed.
+[CLAIM-tmp2ul15](CLAIM-tmp2ul15.md) files the consequence. No change proposed.

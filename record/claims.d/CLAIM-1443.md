@@ -163,7 +163,7 @@ Qualifies Krier, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §13, A13 §7
 
-<!-- inactive-ok-file: CLAIM-1550 CLAIM-1778 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- inactive-ok-file: CLAIM-1550 — Proposed; the entries this note of 2026-12-06 names -->
 
 A11 §13 (A's voice, on the owner's U9) applies the claim's three stages to
 advertising, accurately:
@@ -175,10 +175,10 @@ advertising, accurately:
   encounter environments and developmental opportunities";
 - constitutional capture.
 
-With CLAIM-1550 it adds: "Criticism can remain abundant and visible while
+With [CLAIM-1550](CLAIM-1550.md) it adds: "Criticism can remain abundant and visible while
 lacking constitutional efficacy."
 
 A13 §7 reads authoritarian consolidation as constitutional capture:
 "acquiring influence over the processes through which that organization
-evaluates authority itself". That is filed within CLAIM-tmp2e8d8. Both
+evaluates authority itself". That is filed within [CLAIM-tmp2e8d8](CLAIM-tmp2e8d8.md). Both
 applications are illustrations; the claim is unchanged.

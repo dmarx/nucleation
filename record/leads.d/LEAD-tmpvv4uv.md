@@ -41,4 +41,4 @@ which the lead does not yet specify.
 
 ## What it would change
 
-A disproportion would support CLAIM-tmp0dwr1. None would defeat it.
+A disproportion would support [CLAIM-tmp0dwr1](../claims.d/CLAIM-tmp0dwr1.md). None would defeat it.

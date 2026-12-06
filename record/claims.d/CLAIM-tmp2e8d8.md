@@ -45,7 +45,7 @@ summary: >-
   A15 §6 and §9 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), on the owner's U10 and U12 ("tie it back to
   journalism and authoritarianism"), rebuilt on the owner's U11
-  (CLAIM-tmph55ee): "There is no contradiction in such a society remaining
+  ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)): "There is no contradiction in such a society remaining
   sincerely committed to democracy while becoming more vulnerable to
   authoritarian consolidation. This would constitute a failure of
   realization rather than necessarily a failure of endorsement." It takes
@@ -78,16 +78,16 @@ authoritarian consolidation.
 A13 §7, before the owner's correction, supplies the political mechanism:
 authoritarian consolidation "involves acquiring influence over the
 processes through which that organization evaluates authority itself". It
-compares this to CLAIM-1778's orders of influence and calls it "much
-closer to constitutional capture" (CLAIM-1443).
+compares this to [CLAIM-1778](CLAIM-1778.md)'s orders of influence and calls it "much
+closer to constitutional capture" ([CLAIM-1443](CLAIM-1443.md)).
 
-A15 §9's candidate synthesis is this claim, with CLAIM-tmpbv0ce's
+A15 §9's candidate synthesis is this claim, with [CLAIM-tmpbv0ce](CLAIM-tmpbv0ce.md)'s
 asymmetry, and is not filed separately.
 
 ## Evidence named
 
 - Szeidl and Szucs (2021) on Hungarian state advertising and corruption
-  coverage is THEORY-850. It shows a direct route from advertising money to
+  coverage is [THEORY-850](../theory.d/THEORY-850.md). It shows a direct route from advertising money to
   investigative capacity, distinct from commercial optimization.
 - A also names Guriev and Treisman's informational autocracy, King, Pan
   and Roberts (2013) on Chinese censorship, V-Dem's 2026 Democracy Report,
@@ -107,11 +107,11 @@ required to exercise them." A33 §14 makes the claim "The manuscript's main
 political contribution": "A population can remain sincerely committed to
 democratic principles while losing the institutional capabilities
 necessary to realize those commitments." It reads susceptibility to
-domination through the impairment of CLAIM-523's three achievements,
+domination through the impairment of [CLAIM-523](CLAIM-523.md)'s three achievements,
 legibility, volitional efficacy and correctability. It adds that "The
 manuscript should distinguish a demonstrated failure of these
 capabilities from a prediction of authoritarian consolidation."
-CLAIM-tmpldzw9 (another segment's) holds the institutions that realize
+[CLAIM-tmpldzw9](CLAIM-tmpldzw9.md) (another segment's) holds the institutions that realize
 those achievements.
 
 A18 §XI chains the exchange's mechanisms from "Commercial
@@ -121,10 +121,10 @@ caption reads: "Integrated hypothesis. The arrows represent contingent
 mechanisms, not a demonstrated or inevitable historical sequence." Its
 thesis: "**A society can sincerely want to govern itself while exercising
 its agency in ways that reproduce the conditions of its own domination.**"
-LEAD-tmpntx08 (another segment's) carries A18 §XIV's evidence table.
+[LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) (another segment's) carries A18 §XIV's evidence table.
 
 ## What it does not say
 
 It does not say that commercial media cause authoritarianism, or that
 commercial and authoritarian objectives align. Their convergence without
-coordination is CLAIM-tmpu3lwk (another segment's).
+coordination is [CLAIM-tmpu3lwk](CLAIM-tmpu3lwk.md) (another segment's).

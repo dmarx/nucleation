@@ -19,7 +19,7 @@ summary: >-
   (ChatGPT, 2026-12-06): a two-arm comparison holding total advertising
   time fixed and varying only where it falls, so that a difference
   isolates the governance of transitions. It would test the interruption
-  externality, CLAIM-tmpe1f8v, and is a sibling of LEAD-348. The wording
+  externality, [CLAIM-tmpe1f8v](../claims.d/CLAIM-tmpe1f8v.md), and is a sibling of [LEAD-348](LEAD-348.md). The wording
   is A's (ChatGPT, at A35 of the exchange "Contemporary Advertising
   Ecosystem"); adopting it is the owner's call.
 ---
@@ -49,9 +49,9 @@ measures what the model assumes.
 
 ## Its neighbours
 
-LEAD-348 measures interruption and resumption cost in an open-ended
+[LEAD-348](LEAD-348.md) measures interruption and resumption cost in an open-ended
 research task under three capture conditions; this lead fixes the
 interrupter's exposure and moves the interruptions. Both bear on
-CLAIM-1793's transitions among regimes. Measures: comprehension of the
+[CLAIM-1793](../claims.d/CLAIM-1793.md)'s transitions among regimes. Measures: comprehension of the
 interrupted material, resumption time, retention and felt control, with
 ad duration and count identical across arms.

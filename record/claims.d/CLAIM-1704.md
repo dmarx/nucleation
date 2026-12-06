@@ -78,6 +78,6 @@ own reconsideration, so that its bearer governs it less; A uses it for the
 point that even a benevolent objective ("public welfare") goes wrong when it
 gains "unilateral authority to determine what welfare means". The jurisdiction
 limb carries that; the claim says nothing about content against sovereignty.
-CLAIM-1400 (even a benevolent objective harms beyond its reach) is the nearer
+[CLAIM-1400](CLAIM-1400.md) (even a benevolent objective harms beyond its reach) is the nearer
 support. The judgment is the assistant's (Claude, in this session); no
 change proposed.

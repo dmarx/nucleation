@@ -47,7 +47,7 @@ summary: >-
   account"). A puts the political case beside the commercial one the
   exchange had built, and adds AI substitution as a third regime; A33 makes
   the interaction's non-additivity a hypothesis to test, not a finding.
-  CASE-172 is the record's documented instance of the political regime.
+  [CASE-172](../cases.d/CASE-172.md) is the record's documented instance of the political regime.
   The wording is A's (ChatGPT, at A32 and A33 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -87,17 +87,17 @@ investigate these interactions rather than presume them."
 
 ## How it rests
 
-On CLAIM-673 (Active): an arrangement can erode the capacity to govern
+On [CLAIM-673](CLAIM-673.md) (Active): an arrangement can erode the capacity to govern
 it; here three arrangements erode, together, the institutions that
-evaluate all three. On CLAIM-1561: suppression can end in a loss of what
+evaluate all three. On [CLAIM-1561](CLAIM-1561.md): suppression can end in a loss of what
 members can know that lifting it does not restore; A32 §3 carries this
 from suppression of speech to withdrawal of funding, an extension A does
 not argue (non-reproduction of expertise has the same end state; the
-route differs). CLAIM-1568 is the single-organization form of the
+route differs). [CLAIM-1568](CLAIM-1568.md) is the single-organization form of the
 political regime (selection criteria collapsing into compatibility with
-governance); CLAIM-1540 joins the commercial cases (peer review, LLM code,
-journalism) but not the political one. CLAIM-1443 (optimization eroding
-its evaluators) and TERM-180 (constitutional capability) are the terms A
+governance); [CLAIM-1540](CLAIM-1540.md) joins the commercial cases (peer review, LLM code,
+journalism) but not the political one. [CLAIM-1443](CLAIM-1443.md) (optimization eroding
+its evaluators) and [TERM-180](../terms.d/TERM-180.md) (constitutional capability) are the terms A
 uses for what is lost.
 
 ## What it does not say
@@ -107,7 +107,7 @@ together in any particular case: A32 §10 itself says a structural
 vulnerability "is not evidence that particular research reductions were
 caused by undisclosed donors". A32's claim that the combination "is
 potentially more consequential than any component alone" (l.10036) is
-asserted, not shown; LEAD-tmpaeln0 would test it. A also distinguishes the
+asserted, not shown; [LEAD-tmpaeln0](../leads.d/LEAD-tmpaeln0.md) would test it. A also distinguishes the
 administration's actions from congressional appropriations and notes
 Republican resistance (l.9744, 9781); the claim is about mechanisms, not
 a party.

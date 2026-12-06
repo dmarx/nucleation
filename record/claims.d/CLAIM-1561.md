@@ -151,7 +151,7 @@ the dissemination of falsehoods."
 Both carry the claim from suppression of expression to withdrawal of funding. That step is A's
 and is not argued: this claim's route starts from selection on what members say, while defunding
 removes the resources of practice and never touches speech. The mechanism A needs is closer to
-CLAIM-605's disuse decay than to this claim's progression from expression to competence. The
+[CLAIM-605](CLAIM-605.md)'s disuse decay than to this claim's progression from expression to competence. The
 outcome, a capability that lifting the cause does not restore, is shared. Supports the outcome,
 not the route; no change proposed. This note is the assistant's (Claude, in this session),
 relaying A's text.

@@ -74,7 +74,7 @@ for decisions), and governing debt (impaired ability to revise or replace the ar
 vary independently (CLAIM-1826). Commercially influenced generation could thus confer not merely
 exposure but a position within another organization's productive structure." Faithful. What A
 adds is a source of governing debt: a dependency placed by a selection the inheritor did not
-govern, which A marks as hypothetical for commercial influence. CLAIM-tmpa5ipg holds the
-distinction it turns on, LEAD-tmp3yjeb the test, and CLAIM-tmp028ap (A30 §II.4, portability as
+govern, which A marks as hypothetical for commercial influence. [CLAIM-tmpa5ipg](CLAIM-tmpa5ipg.md) holds the
+distinction it turns on, [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) the test, and [CLAIM-tmp028ap](CLAIM-tmp028ap.md) (A30 §II.4, portability as
 organizational succession) the remedy, which is this claim's debts carried across a migration. No
 change proposed. This note is the assistant's (Claude, in this session), relaying A's text.

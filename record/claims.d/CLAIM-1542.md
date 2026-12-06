@@ -121,7 +121,7 @@ generative favouritism.
   coding assistants." "But the criteria favoring a project in generated
   software need not coincide with the criteria that make it secure,
   maintainable or responsive to its community." A23 §VII.3 joins it to
-  CLAIM-1497's compounding.
+  [CLAIM-1497](CLAIM-1497.md)'s compounding.
 - A25 §6, campaign finance, as "a political analogue of generative
   favoritism": a table of levels of influence (electoral, curatorial,
   organizational, developmental, constitutional), and "whether political

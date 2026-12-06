@@ -141,7 +141,7 @@ access and publish, who sets those conditions) and adds a coupling this
 term's statement denies in the static case: "A journalist can retain
 competence while losing opportunities for exercise. … And restrictions on
 exercise can eventually become restrictions on competence if competence is
-maintained through practice." That is CLAIM-605's mechanism (capacity kept
+maintained through practice." That is [CLAIM-605](../claims.d/CLAIM-605.md)'s mechanism (capacity kept
 by exercise decays under disuse) applied across the term's dimensions. The
 term says the four vary independently, "so that a restriction on one is
 not a restriction on another"; A's point holds that only at an instant.

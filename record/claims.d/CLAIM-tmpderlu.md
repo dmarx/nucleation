@@ -36,8 +36,8 @@ summary: >-
   literature: the NBER working paper "Liquid Democracy: Two Experiments on
   Delegation in Voting" (2022) and "Information Aggregation With
   Delegation of Votes" (2026), cited by A from the web and not registered
-  (LEAD-tmp783zj). A43 §8 had already listed correlated judgments among
-  the dangers. CLAIM-1038 holds that diversity indicates richness through
+  ([LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md)). A43 §8 had already listed correlated judgments among
+  the dangers. [CLAIM-1038](CLAIM-1038.md) holds that diversity indicates richness through
   partially independent routes. The claim reports others' results unread;
   its warrant stays interpretive until they are read. The wording is A's
   (ChatGPT, at A48 of the exchange "Contemporary Advertising Ecosystem");
@@ -64,5 +64,5 @@ direct authority toward the most competent available evaluator.**"
 The works A relies on are not read: Kahng, Mackenzie and Procaccia (2018),
 "Liquid Democracy: An Algorithmic Perspective"; "Liquid Democracy: Two
 Experiments on Delegation in Voting" (NBER, 2022); "Information Aggregation
-With Delegation of Votes" (2026). LEAD-tmp783zj reads them, and the
+With Delegation of Votes" (2026). [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) reads them, and the
 conditions under which the result holds are what the reading must state.

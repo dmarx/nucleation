@@ -16,7 +16,7 @@ summary: >-
   informational environment or inquiry by evaluative or allocation
   criteria whose provenance and governing authority that agent cannot
   read. The influence needs no identifiable advertisement and no false
-  statement, so fact-checking does not find it (CLAIM-1536). A gives it as
+  statement, so fact-checking does not find it ([CLAIM-1536](../claims.d/CLAIM-1536.md)). A gives it as
   the epistemic counterpart of dark money and calls it "a candidate
   concept, not an established term in Nucleation". The wording is A's
   (ChatGPT, at A25 of the exchange "Contemporary Advertising Ecosystem");
@@ -51,7 +51,7 @@ influence over the epistemic process disclosed?"
 "Its significance is that the influence need not take the form of an
 identifiable advertisement. It could operate through the selection of
 evidence, prioritization of interpretations, generation of alternatives
-or organization of inquiry." Since, by CLAIM-1536, every statement can be
+or organization of inquiry." Since, by [CLAIM-1536](../claims.d/CLAIM-1536.md), every statement can be
 correct while the collection is inadequate, "Dark curation would
 therefore be more difficult to identify through conventional
 fact-checking than a false political advertisement." A23 §III had made
@@ -61,17 +61,17 @@ the inquiry was adequately organized."
 
 ## Distinctions
 
-- **Dark conferral** (TERM-tmppks73): hides who stands behind an
+- **Dark conferral** ([TERM-tmppks73](TERM-tmppks73.md)): hides who stands behind an
   influence. Dark curation hides the criteria that organized an inquiry.
   They can occur apart: a disclosed sponsor can still curate by undisclosed
   criteria.
-- **Interpretive capture** (TERM-066): the party evaluated controls how
+- **Interpretive capture** ([TERM-066](TERM-066.md)): the party evaluated controls how
   evidence about it is read. Dark curation needs no evaluator of the
   curator; it acts on the curated agent's environment.
-- **Optimization jurisdiction** (TERM-181): dark curation is a criterion
+- **Optimization jurisdiction** ([TERM-181](TERM-181.md)): dark curation is a criterion
   acting beyond the jurisdiction its subject granted, without the subject
   being able to see it.
-- CLAIM-1286 (perspectives transmit ignorance without falsehood) is the
+- [CLAIM-1286](../claims.d/CLAIM-1286.md) (perspectives transmit ignorance without falsehood) is the
   general mechanism; dark curation is the case where the perspective's
   provenance is hidden.
 

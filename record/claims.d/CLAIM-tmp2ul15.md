@@ -45,7 +45,7 @@ summary: >-
   [QUESTION-tmpp428a](../questions.d/QUESTION-tmpp428a.md). The wording is A's (ChatGPT, at A5 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-690 CLAIM-277 CLAIM-1252 TERM-181 — Proposed; the held neighbours A builds on -->
+<!-- inactive-ok-file: CLAIM-690 — Proposed; the held neighbours A builds on -->
 
 # CLAIM-tmp2ul15: Programmatic allocation alienates the conferral a creator's work generates
 

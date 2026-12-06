@@ -29,7 +29,7 @@ summary: >-
 
 ## What it would do
 
-The test asks whether advertising acts at CLAIM-1778's developmental order
+The test asks whether advertising acts at [CLAIM-1778](../claims.d/CLAIM-1778.md)'s developmental order
 and not only at the first order. Candidate design: randomize a period of
 sustained exposure to a product category, or holdout from it, then measure
 response to a fixed later probe ad in that category and an adjacent one.
@@ -38,6 +38,6 @@ Measuring the purchase during exposure is not enough.
 ## What it would change
 
 A changed later response would show that exposure can widen the gap
-CLAIM-tmppchwm says is sold, and would bear on CLAIM-1706's coupling of
+[CLAIM-tmppchwm](../claims.d/CLAIM-tmppchwm.md) says is sold, and would bear on [CLAIM-1706](../claims.d/CLAIM-1706.md)'s coupling of
 platform learning and user development. No change would defeat
-CLAIM-tmppchwm's developmental clause.
+[CLAIM-tmppchwm](../claims.d/CLAIM-tmppchwm.md)'s developmental clause.

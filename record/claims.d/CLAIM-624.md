@@ -557,7 +557,7 @@ be detected, challenged and corrected. The second cannot necessarily be
 satisfied merely by providing an internal reporting form. It may require
 preserving the capabilities of independent parties to scrutinize the
 arrangement, particularly when the intermediary itself has an interest in
-the outcome." The supplement case is the owner's U5 (CLAIM-tmpnaxhb). A's
+the outcome." The supplement case is the owner's U5 ([CLAIM-tmpnaxhb](CLAIM-tmpnaxhb.md)). A's
 "independently governed" asks more than this claim's "feasible means",
 with an argument in the clause on the intermediary's interest; whether the
 duty requires independence where the bearer is interested is a narrowing

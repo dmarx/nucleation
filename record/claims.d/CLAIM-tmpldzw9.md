@@ -44,9 +44,9 @@ summary: >-
   2026-12-06), "Investigative journalism as a constitutional capability", restating
   A16 §5, A17 §13 and A18 §IX,
   in the manuscript A wrote at the owner's U20 ("tie it all together in
-  the form of a manuscript"). CLAIM-523 (Active) supplies the three
+  the form of a manuscript"). [CLAIM-523](CLAIM-523.md) (Active) supplies the three
   achievements; the assignment of institutions to them, and the conclusion
-  about free expression, are A's. CLAIM-tmphdsoh holds journalism as a
+  about free expression, are A's. [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md) holds journalism as a
   process of collective volition; this claim is the institutional mapping.
   The wording is A's (ChatGPT, at A27 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
@@ -58,7 +58,7 @@ summary: >-
 ## The claim
 
 A27 §5, after setting out journalism's economics: "Journalism also has constitutional
-significance. CLAIM-523 distinguishes three achievements needed for a normatively relevant
+significance. [CLAIM-523](CLAIM-523.md) distinguishes three achievements needed for a normatively relevant
 discrepancy to change activity: legibility (recognition of the discrepancy), volitional
 efficacy (a corresponding demand can move action), and correctability (a fitting revision is
 realizable within time and resources). Independent inquiry supports the first; distributed
@@ -72,12 +72,12 @@ collective self-governance. … This is the constitutional significance of the d
 may lose an organ of collective volition and part of the means of correcting the loss
 itself."
 
-The step beyond CLAIM-523 is the mapping. CLAIM-523 says the three achievements are distinct
+The step beyond [CLAIM-523](CLAIM-523.md) is the mapping. [CLAIM-523](CLAIM-523.md) says the three achievements are distinct
 inside one organization. This claim locates them in distinct institutions of a collective, so
 that each institution's decline fails one achievement while the others can hold. The last
 clause, that losing inquiry costs part of the means of correcting the loss, needs inquiry to
 be among the means of correcting its own decline: the decline must be found out before it
-can be corrected. That is CLAIM-673's pattern, an arrangement eroding the capacity to govern
+can be corrected. That is [CLAIM-673](CLAIM-673.md)'s pattern, an arrangement eroding the capacity to govern
 it, applied to inquiry.
 
 A33 §14 of the same exchange, A's integrated outline, restates the mapping with one change of
@@ -87,7 +87,7 @@ under "Correctability", "Protected contestability, independent expertise and con
 capabilities". It adds that "An arrangement can preserve the appearance of democratic
 participation while impairing one or more of these achievements", and keeps the limit that a
 demonstrated failure of these capabilities is not a prediction of authoritarian consolidation
-(CLAIM-tmp2e8d8).
+([CLAIM-tmp2e8d8](CLAIM-tmp2e8d8.md)).
 
 Earlier turns of the same exchange state the mapping first, so A27 §5 restates it. A16 §5,
 "Journalism as infrastructure for normative efficacy", already pairs the achievements with
@@ -114,12 +114,12 @@ reproduction.
 
 ## Where the record stands
 
-- CLAIM-523 (Active) is the triad. CLAIM-673 (Active) is the self-eroding pattern of the last
-  clause. TERM-180 (Proposed) names a capability serving governance of the terms of others,
+- [CLAIM-523](CLAIM-523.md) (Active) is the triad. [CLAIM-673](CLAIM-673.md) (Active) is the self-eroding pattern of the last
+  clause. [TERM-180](../terms.d/TERM-180.md) (Proposed) names a capability serving governance of the terms of others,
   which inquiry, on this mapping, is.
-- CLAIM-tmphdsoh holds journalism as a constituent process of collective volition. This
+- [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md) holds journalism as a constituent process of collective volition. This
   claim adds the division of the three achievements among institutions.
-- CLAIM-656 (Proposed, the owner's) is why the inquiry institution is under pressure.
+- [CLAIM-656](CLAIM-656.md) (Proposed, the owner's) is why the inquiry institution is under pressure.
 
 ## What it does not say
 

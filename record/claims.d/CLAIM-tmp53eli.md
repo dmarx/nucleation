@@ -36,7 +36,7 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06),
   restated in A40 XII. A marks it "a candidate extension of Nucleation's
   existing framework, rather than a new claim already established". It
-  generalizes CLAIM-1712 from delegating a governing function to
+  generalizes [CLAIM-1712](CLAIM-1712.md) from delegating a governing function to
   representation. The wording is A's (ChatGPT, at A39 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -60,7 +60,7 @@ alienating sovereignty."
 A39 §4 (after Pitkin): representatives need judgment, "even disagreeing
 with their constituents. But their competence should not automatically
 confer authority over the terms of their own delegation", which A ties to
-CLAIM-1476 (developmental curation enables informed disagreement), cited
+[CLAIM-1476](CLAIM-1476.md) (developmental curation enables informed disagreement), cited
 correctly. A40 XII adds that representation is "developmentally
 reciprocal", so the aim "cannot simply be perfect obedience to constituent
 preferences".

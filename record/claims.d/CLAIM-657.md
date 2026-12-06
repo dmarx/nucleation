@@ -189,7 +189,7 @@ adopting what it reports is the owner's call.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §11
 
-<!-- inactive-ok-file: CLAIM-1501 CLAIM-1436 CLAIM-1550 CLAIM-1252 CLAIM-1286 — Proposed; the entries this note of 2026-12-06 names -->
+<!-- inactive-ok-file: CLAIM-1501 CLAIM-1436 CLAIM-1550 CLAIM-1252 — Proposed; the entries this note of 2026-12-06 names -->
 
 A13 §11 (A's voice, on the owner's U10) lists seven suppression mechanisms
 and what each compromises:
@@ -210,11 +210,11 @@ the other failures." The phrase it closes on is "**knowledge without
 sufficient governing efficacy**".
 
 This claim's two non-censoring routes are close to A's defunding and to
-its selective disappearance. CLAIM-1501's four absences, CLAIM-1436's
-flooding and CLAIM-1550's safety to challenge cover saturation,
+its selective disappearance. [CLAIM-1501](CLAIM-1501.md)'s four absences, [CLAIM-1436](CLAIM-1436.md)'s
+flooding and [CLAIM-1550](CLAIM-1550.md)'s safety to challenge cover saturation,
 fragmentation, normative exclusion and constitutional capture.
 
-A13 does not cite this claim. It cites CLAIM-1286 and CLAIM-1252, and the
+A13 does not cite this claim. It cites [CLAIM-1286](CLAIM-1286.md) and [CLAIM-1252](CLAIM-1252.md), and the
 latter is about standing, not ignorance.
 
 A proposed change, which waits on the owner: widen the claim's list of

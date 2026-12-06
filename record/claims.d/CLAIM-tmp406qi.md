@@ -41,7 +41,7 @@ summary: >-
   becomes increasingly granular."
 ---
 
-<!-- inactive-ok-file: CLAIM-1398 CLAIM-1706 CLAIM-404 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1398 CLAIM-1706 — Proposed; entries this filing cites as open -->
 
 # CLAIM-tmp406qi: Targeted advertising lets moneyed interests aim influence at chosen populations while those populations lose discretion over the influence they receive
 
@@ -51,7 +51,7 @@ The owner, U8: "and on the flip side, advertising is becoming increasingly
 targeted. so moneyed interests are able to surgically target influence
 campaigns to any population they want." The "flip side" is the earlier
 turns' displacement of creators' and communities' authority over whom
-they lend their influence to (CLAIM-tmp2ul15).
+they lend their influence to ([CLAIM-tmp2ul15](CLAIM-tmp2ul15.md)).
 
 A9 elaborates, in A's voice: "It is not simply a centralization of
 communication. It is a centralization of control over the **directed
@@ -64,13 +64,13 @@ attention".
 
 ## Where the record stands
 
-- CLAIM-1398 (the owner's) holds that the attention economy decides which
+- [CLAIM-1398](CLAIM-1398.md) (the owner's) holds that the attention economy decides which
   objectives may move levers of behavioural influence. This claim names
   targeting as the lever money buys. A9 §6 says money purchases
   "opportunities to influence the conditions under which those beliefs
-  form", which is optimization jurisdiction (TERM-181).
-- CLAIM-1706 holds adaptive influence coupled to the user's development.
-- CLAIM-404 holds governing an organization through its evidence. This
+  form", which is optimization jurisdiction ([TERM-181](../terms.d/TERM-181.md)).
+- [CLAIM-1706](CLAIM-1706.md) holds adaptive influence coupled to the user's development.
+- [CLAIM-404](CLAIM-404.md) holds governing an organization through its evidence. This
   claim adds a route that addresses members one by one.
 
 ## What it does not say

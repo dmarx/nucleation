@@ -45,8 +45,8 @@ the capacity to respond once more is known."
 
 ## What would do it
 
-Each condition is an observable proxy for a term in CLAIM-1246's comparison: the extra
+Each condition is an observable proxy for a term in [CLAIM-1246](../claims.d/CLAIM-1246.md)'s comparison: the extra
 transition cost a period of waiting adds. In that claim's ten-period example waiting stops
-paying at an added cost of 17 (the note of 2026-12-06 on CLAIM-1246). The formal part is to
+paying at an added cost of 17 (the note of 2026-12-06 on [CLAIM-1246](../claims.d/CLAIM-1246.md)). The formal part is to
 say which proxy moves which term; the empirical part is to find one domain where the proxies
 can be tracked over time against the cost of a later transition.

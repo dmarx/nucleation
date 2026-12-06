@@ -37,7 +37,7 @@ summary: >-
   A23 §VII.4, §VIII and the candidate proposition "Epistemic
   infrastructure depletion" of A23 §XVIII, in the exchange "Contemporary
   Advertising Ecosystem" (ChatGPT, 2026-12-06). A calls it a "double
-  displacement" for the open-source commons and extends CLAIM-656 (the
+  displacement" for the open-source commons and extends [CLAIM-656](CLAIM-656.md) (the
   owner's, attention revenue selects against investigation) to answer
   engines. It ends in A's distinction between model-level epistemic
   alignment and ecosystem-level epistemic viability. A DISTINCTION entry
@@ -49,7 +49,7 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-656 CLAIM-669 — Proposed; the journalism claim this extends and the exploitation-through-access claim beside it -->
+<!-- inactive-ok-file: CLAIM-656 — Proposed; the journalism claim this extends and the exploitation-through-access claim beside it -->
 
 # CLAIM-tmp0b5qp: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it
 
@@ -67,7 +67,7 @@ of reproducing the underlying resources remain with the commons."
 A23 §VIII, on journalism: "The intermediary can monetize the consumption
 of knowledge without necessarily bearing a proportionate share of the cost
 of producing new knowledge. If that becomes the dominant relationship, it
-could accelerate the existing problem identified in CLAIM-656." "As
+could accelerate the existing problem identified in [CLAIM-656](CLAIM-656.md)." "As
 independent investigative capacity deteriorates, an assistant may become
 increasingly dependent on sources that remain economically capable of
 producing information. Those sources may disproportionately include
@@ -89,10 +89,10 @@ reproduced."
 
 ## Its relation to the record
 
-- CLAIM-656 (the owner's) has attention revenue select against
+- [CLAIM-656](CLAIM-656.md) (the owner's) has attention revenue select against
   investigation. This claim adds a second route: the answer engine takes
   the attention that was to pay for investigation.
-- CLAIM-tmpb3a9g: maintenance is illegible to allocation by consumption.
+- [CLAIM-tmpb3a9g](CLAIM-tmpb3a9g.md): maintenance is illegible to allocation by consumption.
   Here consumption itself moves away from the producer.
 - A25 §9 restates the journalism side for campaign finance: "The society
   increasingly needs independent investigation precisely as the

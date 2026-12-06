@@ -35,7 +35,7 @@ complements:
 summary: >-
   A13 §8 and A15 §5 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), on the owner's U10 and, at A15, the owner's U11
-  (CLAIM-tmph55ee). A13 §8: "The motivational salience of a concern need
+  ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)). A13 §8: "The motivational salience of a concern need
   not track the extent to which that concern is being addressed." A15 §5:
   "The distinction is between activity associated with a concern and
   activity that realizes the concern." The wording is A's (ChatGPT, at A13
@@ -68,10 +68,10 @@ entertainment."
 
 ## Where the record stands
 
-- CLAIM-1728 holds that acquired organization can raise a demand's
+- [CLAIM-1728](CLAIM-1728.md) holds that acquired organization can raise a demand's
   efficacy while reducing the capacity to challenge it.
-- CLAIM-1522 holds the appetitive against consummatory effects of news.
-- CLAIM-1726 holds agency recruited into the erosion of autonomy.
+- [CLAIM-1522](CLAIM-1522.md) holds the appetitive against consummatory effects of news.
+- [CLAIM-1726](CLAIM-1726.md) holds agency recruited into the erosion of autonomy.
 
 This claim carries them to political mobilization. A13 §13's box E calls
 it "Political mobilization without political integration".

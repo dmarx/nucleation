@@ -15,7 +15,7 @@ refines:
 summary: >-
   A25 §2, §4 and §14 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), on the owner's U19 ("relate to the current state
-  of political campaign financing and dark money"). Conferral (TERM-103)
+  of political campaign financing and dark money"). Conferral ([TERM-103](TERM-103.md))
   whose organizing relationship, meaning who confers, through whom and in
   whose pursuit, is not legible to the parties it affects, so that they
   cannot evaluate or contest it, while the conferral loses none of its
@@ -48,7 +48,7 @@ influence**."
 
 ## What it adds to conferral
 
-TERM-103 measures conferral as the change in another's influence that an
+[TERM-103](TERM-103.md) measures conferral as the change in another's influence that an
 intervention makes. That measure is the same whether or not the affected
 parties can see who intervened. Dark conferral marks the case where they
 cannot. What it removes is their ability to evaluate and contest the
@@ -69,24 +69,24 @@ collective volition."
 
 ## Distinctions
 
-- **Dark curation** (TERM-tmpn6vim): dark conferral hides who is behind
+- **Dark curation** ([TERM-tmpn6vim](TERM-tmpn6vim.md)): dark conferral hides who is behind
   an influence, and dark curation hides the criteria by which an inquiry
   was organized. A message can be darkly conferred and fully accurate;
   dark curation acts through selection, not through a message.
-- **Interpretive capture** (TERM-066): there, the party under evaluation
+- **Interpretive capture** ([TERM-066](TERM-066.md)): there, the party under evaluation
   decides how evidence about it is read. Dark conferral needs no capture
   of an evaluator, only that the relationship cannot be reconstructed by
   those it affects.
-- **Legitimate opacity** (CLAIM-1308): A25 §12 itself warns that
+- **Legitimate opacity** ([CLAIM-1308](../claims.d/CLAIM-1308.md)): A25 §12 itself warns that
   anonymity can protect vulnerable association. Whether a given opacity is
   dark conferral or protected privacy "depends on standing, purpose,
   jurisdiction and the distribution of vulnerability". The term marks
   illegibility to parties with standing to evaluate the relationship, not
   every undisclosed source.
-- Neighbours: DISTINCTION-007 (a feed manages availability, a record keeps
+- Neighbours: [DISTINCTION-007](../distinctions.d/DISTINCTION-007.md) (a feed manages availability, a record keeps
   provenance), which A cites for a message "immediately available without
-  its provenance being reconstructible"; CLAIM-1251 (observability as a
-  surface for domination), the converse face of the asymmetry; CLAIM-404
+  its provenance being reconstructible"; [CLAIM-1251](../claims.d/CLAIM-1251.md) (observability as a
+  surface for domination), the converse face of the asymmetry; [CLAIM-404](../claims.d/CLAIM-404.md)
   (governing an organization through its evidence).
 
 ## Standing

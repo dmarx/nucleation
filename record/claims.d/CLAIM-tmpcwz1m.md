@@ -37,7 +37,7 @@ summary: >-
   2026-12-06), on the owner's U10: "Our discussion of distributed curation
   suggests that these rival explanations may actually be complementary
   mechanisms within a larger transformation." It reverses the framing of
-  ARG-088 and CLAIM-656's notes, which treat the collapse of the older
+  [ARG-088](../arguments.d/ARG-088.md) and [CLAIM-656](CLAIM-656.md)'s notes, which treat the collapse of the older
   advertising subsidy as the rival to attention optimization (see their
   notes of 2026-12-06). The wording is A's (ChatGPT, at A13 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
@@ -49,7 +49,7 @@ summary: >-
 
 ## The claim
 
-A13 §3 first reports ARG-088's verdict: the evidence "does not isolate
+A13 §3 first reports [ARG-088](../arguments.d/ARG-088.md)'s verdict: the evidence "does not isolate
 attention optimization as the principal cause of declining investigative
 capacity. The collapse of older advertising subsidies and ownership
 consolidation remain strong rival explanations." It adds: "I would
@@ -75,10 +75,10 @@ Studies* study of Craigslist's entry, which is not registered.
 
 ## What it changes
 
-ARG-088 and CLAIM-656 set subsidy collapse against attention optimization
+[ARG-088](../arguments.d/ARG-088.md) and [CLAIM-656](CLAIM-656.md) set subsidy collapse against attention optimization
 as rival causes. This claim says both are the same advertising
 transformation, one seen through resources and one through selection. If
-it holds, Gao and colleagues' Craigslist instrument (THEORY-1665)
+it holds, Gao and colleagues' Craigslist instrument ([THEORY-1665](../theory.d/THEORY-1665.md))
 evidences the subsidy branch of one mechanism, not a rival to the thesis.
 
 ## Gap

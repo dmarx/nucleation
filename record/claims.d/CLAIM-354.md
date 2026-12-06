@@ -334,13 +334,13 @@ each (viable reachability, control cost, robustness, governance
 reconfigurability, revisability, motivational integration): people "may
 have substantially more choices while experiencing deterioration along
 several dimensions of autonomy". Its analogy is the owner's U11 food case
-(CLAIM-tmph55ee): "nutritious food remains available somewhere in a city
+([CLAIM-tmph55ee](CLAIM-tmph55ee.md)): "nutritious food remains available somewhere in a city
 dominated by fast-food outlets. Formal availability does not tell us much
 about control cost, robustness or the ability to sustain a pursuit under
 ordinary environmental conditions." A18 §V repeats it: such an environment
 "can increase nominal reachability while worsening control costs,
 robustness, motivational integration and authority over governing
 arrangements". This is an application, A's, that supports the claim's
-point that reachable-set size is not autonomy; CLAIM-1722 and TERM-237 hold
+point that reachable-set size is not autonomy; [CLAIM-1722](CLAIM-1722.md) and [TERM-237](../terms.d/TERM-237.md) hold
 the same at the scale of a single person's attention. The per-dimension
 impairments are asserted, not shown. No change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.

@@ -21,7 +21,7 @@ summary: >-
   A43 "The larger possibility" of the exchange "Contemporary Advertising
   Ecosystem" (ChatGPT, 2026-12-06), on the owner's U30; A46 names it the
   constructive case of the manuscript sketch and a standalone paper. It
-  names the design of CASE-tmpyx1pv. "Reciprocal patronage" is earlier in
+  names the design of [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md). "Reciprocal patronage" is earlier in
   the exchange, from the owner's U3 (patronage both ways). The wording is
   A's (ChatGPT, at A43 of the exchange "Contemporary Advertising
   Ecosystem"); adopting it is the owner's call.
@@ -45,6 +45,6 @@ interdependence.**"
 ## What would settle it
 
 Whether the term picks out anything beyond the design it names: an
-arrangement of this kind found or built (CASE-tmpyx1pv is a construction
-only), and the claims stated in it (CLAIM-tmpww0q3, CLAIM-tmpnawjr,
-CLAIM-tmpww4yk) surviving their tests.
+arrangement of this kind found or built ([CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) is a construction
+only), and the claims stated in it ([CLAIM-tmpww0q3](../claims.d/CLAIM-tmpww0q3.md), [CLAIM-tmpnawjr](../claims.d/CLAIM-tmpnawjr.md),
+[CLAIM-tmpww4yk](../claims.d/CLAIM-tmpww4yk.md)) surviving their tests.

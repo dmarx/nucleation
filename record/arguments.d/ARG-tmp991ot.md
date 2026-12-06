@@ -21,11 +21,11 @@ line:
 - dependence-and-domination
 summary: >-
   A support judgement on A17 §5 of the exchange "Contemporary Advertising
-  Ecosystem" (ChatGPT, 2026-12-06). Rejected: CLAIM-1244's asymmetry
+  Ecosystem" (ChatGPT, 2026-12-06). Rejected: [CLAIM-1244](../claims.d/CLAIM-1244.md)'s asymmetry
   runs the other way, the divesting party keeping the savings and the
   maintaining party bearing the cost, so the analogy carries neither half
-  of the conclusion. The conclusion stands, if at all, on CLAIM-605 and
-  CLAIM-690, which CLAIM-tmpp1jdh rests on. The wording is the
+  of the conclusion. The conclusion stands, if at all, on [CLAIM-605](../claims.d/CLAIM-605.md) and
+  [CLAIM-690](../claims.d/CLAIM-690.md), which [CLAIM-tmpp1jdh](../claims.d/CLAIM-tmpp1jdh.md) rests on. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
 
@@ -35,18 +35,18 @@ summary: >-
 
 ## The inference
 
-A17 §5 (exchange l.5132-5147): "CLAIM-1244 — Regulatory surplus can be
+A17 §5 (exchange l.5132-5147): "[CLAIM-1244](../claims.d/CLAIM-1244.md) — Regulatory surplus can be
 captured asymmetrically adds another dimension." Its savings to a
 publisher "might also be captured by the intermediary, while the publisher
 loses the capabilities previously exercised through those activities."
-Premise: CLAIM-1244. Conclusion: CLAIM-tmpp1jdh.
+Premise: [CLAIM-1244](../claims.d/CLAIM-1244.md). Conclusion: [CLAIM-tmpp1jdh](../claims.d/CLAIM-tmpp1jdh.md).
 
 ## Critical questions
 
 - **In what respect are the cases alike?** Both are a relationship in
   which one party takes over regulatory work (monitoring, verification,
   negotiation) the other no longer does. That much transfers.
-- **Does the asymmetry transfer?** No; it is reversed. In CLAIM-1244 the
+- **Does the asymmetry transfer?** No; it is reversed. In [CLAIM-1244](../claims.d/CLAIM-1244.md) the
   party that divests saves the cost and the party "exceptionally good at
   maintaining" the relationship keeps bearing it, unpaid: "One
   participant may capture the benefits of reduced regulatory expenditure
@@ -55,18 +55,18 @@ Premise: CLAIM-1244. Conclusion: CLAIM-tmpp1jdh.
   captures, and the intermediary, which maintains, is the one exploited.
   A's conclusion assigns the surplus to the maintainer and the loss to the
   divester.
-- **Does the claim supply the capability loss?** No. CLAIM-1244 says the
+- **Does the claim supply the capability loss?** No. [CLAIM-1244](../claims.d/CLAIM-1244.md) says the
   divesting party no longer needs its capacity, not that losing it costs
   that party anything; the cost to the divester is a further premise.
-- **What would carry the conclusion?** CLAIM-605 (a capacity kept by
+- **What would carry the conclusion?** [CLAIM-605](../claims.d/CLAIM-605.md) (a capacity kept by
   exercise decays under support that does the work) for the publisher's
-  loss, and CLAIM-690 (control of terms, not magnitude, sorts a
+  loss, and [CLAIM-690](../claims.d/CLAIM-690.md) (control of terms, not magnitude, sorts a
   dependence) for the surplus going to the party that sets the terms.
-  CLAIM-tmpp1jdh rests on those two. Whether the loss is dependency or
-  specialization is CLAIM-603's test.
+  [CLAIM-tmpp1jdh](../claims.d/CLAIM-tmpp1jdh.md) rests on those two. Whether the loss is dependency or
+  specialization is [CLAIM-603](../claims.d/CLAIM-603.md)'s test.
 
 ## Verdict
 
-Rejected as an analogy from CLAIM-1244. The verdict says nothing about the
-truth of CLAIM-tmpp1jdh, which has its own premises, and nothing against
-CLAIM-1244, whose direction is the one its source argued.
+Rejected as an analogy from [CLAIM-1244](../claims.d/CLAIM-1244.md). The verdict says nothing about the
+truth of [CLAIM-tmpp1jdh](../claims.d/CLAIM-tmpp1jdh.md), which has its own premises, and nothing against
+[CLAIM-1244](../claims.d/CLAIM-1244.md), whose direction is the one its source argued.

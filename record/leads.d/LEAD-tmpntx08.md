@@ -29,7 +29,7 @@ summary: >-
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-tmp2e8d8 CLAIM-656 ARG-088 CLAIM-605 THEORY-440 — new or Proposed; the shared claim, the news claim and its assessment, the support model, and the record's one reading on competitive authoritarianism -->
+<!-- inactive-ok-file: CLAIM-tmp2e8d8 CLAIM-656 ARG-088 THEORY-440 — new or Proposed; the shared claim, the news claim and its assessment, the support model, and the record's one reading on competitive authoritarianism -->
 
 # LEAD-tmpntx08: Gather the evidence for each link of the advertising-to-authoritarian-susceptibility chain, link by link, against its rivals
 
@@ -55,18 +55,18 @@ Rivals A names (l.6119): "ownership consolidation, political coercion,
 technological change, beneficial personalization, superior centralized
 screening and the emergence of new investigative institutions"; and the
 requirement that a collective pursuit be shown maintained, not attributed
-(QUESTION-tmpc3txv).
+([QUESTION-tmpc3txv](../questions.d/QUESTION-tmpc3txv.md)).
 
 ## Where the record stands
 
-- Rows 3-4: ARG-088 finds the readings support subsidy loss and do not
-  isolate attention optimization from it (CLAIM-656).
-- Row 6: CLAIM-605 is the model result; the media application is
-  CASE-tmptyg2k, stipulated.
-- Row 7: A cites no work. The record's one reading is THEORY-440
+- Rows 3-4: [ARG-088](../arguments.d/ARG-088.md) finds the readings support subsidy loss and do not
+  isolate attention optimization from it ([CLAIM-656](../claims.d/CLAIM-656.md)).
+- Row 6: [CLAIM-605](../claims.d/CLAIM-605.md) is the model result; the media application is
+  [CASE-tmptyg2k](../cases.d/CASE-tmptyg2k.md), stipulated.
+- Row 7: A cites no work. The record's one reading is [THEORY-440](../theory.d/THEORY-440.md)
   (competitive authoritarianism, through a column's relay). This row is
   the one to read for first.
-- Row 8: CLAIM-tmp2e8d8 holds the conclusion; nothing holds the chain's
+- Row 8: [CLAIM-tmp2e8d8](../claims.d/CLAIM-tmp2e8d8.md) holds the conclusion; nothing holds the chain's
   links as evidenced.
 
 ## Limits

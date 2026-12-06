@@ -19,7 +19,7 @@ summary: >-
   similar advertisers reach it again ("commercialization of epistemic
   resistance"). A labels it "a hypothetical feedback mechanism, not an
   established causal pattern". It would test the owner's case behind
-  CLAIM-tmpnaxhb. The loop is A's (ChatGPT, at A36); the design notes are
+  [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md). The loop is A's (ChatGPT, at A36); the design notes are
   the assistant's (Claude, in this session); adopting either is the owner's
   call.
 ---
@@ -37,7 +37,7 @@ inventory": the intermediary monetizes the resulting encounters; "Possible
 renewed exposure": similar advertisers reach the same audience. "The
 institution exposing the pathology becomes part of the infrastructure
 through which the pathology can reproduce." The first step, the creator
-bearing verification costs the allocator imposed, is CLAIM-1528's
+bearing verification costs the allocator imposed, is [CLAIM-1528](../claims.d/CLAIM-1528.md)'s
 displacement of assurance.
 
 ## What it needs before it is specified (the assistant's)
@@ -48,4 +48,4 @@ displacement of assurance.
   profiled viewings, or from creators' ad-review records.
 - The comparison: the share of served ads from the exposed advertiser or
   its category, against the controls. The loop predicts a higher share;
-  valence-blind contextual targeting (CLAIM-tmpnaxhb) is its mechanism.
+  valence-blind contextual targeting ([CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md)) is its mechanism.

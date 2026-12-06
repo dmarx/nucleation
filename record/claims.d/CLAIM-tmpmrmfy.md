@@ -65,8 +65,8 @@ says.
 
 ## On the record
 
-CLAIM-1528: assurance displaced upstream raises every producer's
-verification cost. CLAIM-1534 and CLAIM-1539: under a fixed review budget
+[CLAIM-1528](CLAIM-1528.md): assurance displaced upstream raises every producer's
+verification cost. [CLAIM-1534](CLAIM-1534.md) and [CLAIM-1539](CLAIM-1539.md): under a fixed review budget
 more candidates let more through. This claim adds the bidding side: the
 deceptive candidate is not only more numerous but can pay more.
 

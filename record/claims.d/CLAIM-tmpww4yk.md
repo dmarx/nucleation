@@ -30,11 +30,11 @@ complements:
 summary: >-
   A43 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U30, which returns to the owner's cartel
-  objection (CLAIM-tmp66s7s). CLAIM-1334 keeps the authority to define
+  objection ([CLAIM-tmp66s7s](CLAIM-tmp66s7s.md)). [CLAIM-1334](CLAIM-1334.md) keeps the authority to define
   success apart from the authority to pursue it; this claim keeps
   influence won by delegation apart from authority over the arrangement.
   A's table of nine failure modes and mitigations is untested; the
-  research A cites for the dangers is not registered (LEAD-tmp783zj). The
+  research A cites for the dangers is not registered ([LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md)). The
   wording is A's (ChatGPT, at A43 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -68,7 +68,7 @@ rules".
 
 ## Where the record stands
 
-CLAIM-1334 (Proposed) separates defining success from pursuing it;
-CLAIM-tmp66s7s is the owner's cartel risk and A's claim that design can
+[CLAIM-1334](CLAIM-1334.md) (Proposed) separates defining success from pursuing it;
+[CLAIM-tmp66s7s](CLAIM-tmp66s7s.md) is the owner's cartel risk and A's claim that design can
 counter it. This claim names one such design rule. Whether it can be
 enforced against a representative whose influence is large is open.

@@ -36,9 +36,9 @@ summary: >-
   (ChatGPT, 2026-12-06), answering the owner's U30 ("consider how the
   principles of "liquid democracy" could be applied to a potential
   reenvisioned youtube advertising structure"). The record held that
-  claimed precedence is not granted authority (CLAIM-283), conferral apart
-  from grant (TERM-103, TERM-101) and exposure apart from governance
-  centrality (CLAIM-1516); it held nothing on liquid democracy, nor
+  claimed precedence is not granted authority ([CLAIM-283](CLAIM-283.md)), conferral apart
+  from grant ([TERM-103](../terms.d/TERM-103.md), [TERM-101](../terms.d/TERM-101.md)) and exposure apart from governance
+  centrality ([CLAIM-1516](CLAIM-1516.md)); it held nothing on liquid democracy, nor
   delegation scoped by domain and kept apart from subscription. CASE-
   tmpyx1pv is the design. The wording is A's (ChatGPT, at A43 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
@@ -69,8 +69,8 @@ them governing authority."
 
 ## Where the record stands
 
-CLAIM-283 holds that claimed precedence is not granted authority, and
-TERM-103 and TERM-101 keep conferral apart from grant; CLAIM-1516 holds that
+[CLAIM-283](CLAIM-283.md) holds that claimed precedence is not granted authority, and
+[TERM-103](../terms.d/TERM-103.md) and [TERM-101](../terms.d/TERM-101.md) keep conferral apart from grant; [CLAIM-1516](CLAIM-1516.md) holds that
 an influential node's exposure centrality and governance centrality can come
 apart. This claim is a design that keeps them apart on purpose, by giving
 the grant a relationship of its own.
@@ -78,7 +78,7 @@ the grant a relationship of its own.
 ## What it does not say
 
 It does not say that trust-based delegation tracks competence; A43 §8 lists
-concentration and correlated judgment among the dangers (CLAIM-tmpww4yk,
-CLAIM-tmpderlu). Nor that the scheme exists: A calls it "a speculative
+concentration and correlated judgment among the dangers ([CLAIM-tmpww4yk](CLAIM-tmpww4yk.md),
+[CLAIM-tmpderlu](CLAIM-tmpderlu.md)). Nor that the scheme exists: A calls it "a speculative
 institutional design, not an established result about liquid democracy or an
 existing YouTube feature".

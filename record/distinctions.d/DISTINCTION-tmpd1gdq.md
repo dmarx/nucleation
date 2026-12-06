@@ -61,8 +61,8 @@ the second possible without requiring the first. A creator can retain
 copyright over every video while possessing limited authority over how
 their community is commercially mobilized."
 
-Conferral appropriation is CLAIM-tmp2ul15's alienated conferral; community
-appropriation is the owner's, CLAIM-tmpwqcx4. Artifact appropriation has no
+Conferral appropriation is [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)'s alienated conferral; community
+appropriation is the owner's, [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md). Artifact appropriation has no
 entry; it is named only to show that neither of the others needs it.
 
 ## The observation

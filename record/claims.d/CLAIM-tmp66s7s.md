@@ -39,10 +39,9 @@ summary: >-
   pool") and A36 §9; the owner says it was the direction they were heading
   too. The cartel objection and the claim that it is contingent and can be
   designed against are the owner's. A38 supplies the mechanisms
-  (CLAIM-tmp4lcfp, CLAIM-tmpkhxbu, TERM-tmp0tgl2).
+  ([CLAIM-tmp4lcfp](CLAIM-tmp4lcfp.md), [CLAIM-tmpkhxbu](CLAIM-tmpkhxbu.md), [TERM-tmp0tgl2](../terms.d/TERM-tmp0tgl2.md)).
 ---
 
-<!-- inactive-ok-file: CLAIM-1643 TERM-181 CLAIM-1631 — Proposed; neighbours cited as open -->
 
 # CLAIM-tmp66s7s: Independent ad curation with advertiser pools risks cartels that organizational design can counteract
 
@@ -56,7 +55,7 @@ The owner, at U26:
 > of cartels. I don't think this is a necessary outcome and we can probably
 > design organizational mechanisms to counteract this potentiality.
 
-Three parts: the pools restore what CLAIM-tmpf5keq finds missing; they
+Three parts: the pools restore what [CLAIM-tmpf5keq](CLAIM-tmpf5keq.md) finds missing; they
 carry a cartel risk; the risk is contingent on organization.
 
 ## Credit
@@ -74,11 +73,11 @@ decentralization."
 
 A38 opens: "how to pool evaluative work without pooling more market power
 than the work requires." Its answers are filed separately:
-CLAIM-tmp4lcfp (pool knowledge, not decisions), CLAIM-tmpkhxbu (the
-recursive requirement), TERM-tmp0tgl2 (polycentric patronage), and the
-case CASE-tmprgpvb. Two risks A38 §4 adds beyond collusion: a curator that
+[CLAIM-tmp4lcfp](CLAIM-tmp4lcfp.md) (pool knowledge, not decisions), [CLAIM-tmpkhxbu](CLAIM-tmpkhxbu.md) (the
+recursive requirement), [TERM-tmp0tgl2](../terms.d/TERM-tmp0tgl2.md) (polycentric patronage), and the
+case [CASE-tmprgpvb](../cases.d/CASE-tmprgpvb.md). Two risks A38 §4 adds beyond collusion: a curator that
 becomes "a de facto gatekeeper even without any agreement among competing
-publishers", the loop CLAIM-277 already names; and funding capture (§7):
+publishers", the loop [CLAIM-277](CLAIM-277.md) already names; and funding capture (§7):
 "curators should not have a direct financial incentive to approve
 particular advertisers."
 

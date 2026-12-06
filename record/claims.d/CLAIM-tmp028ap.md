@@ -55,11 +55,11 @@ forkability for cognitive infrastructure."
 
 ## Where the record stands
 
-- CLAIM-615 (Proposed): identity is carried by the causal transmission of the relations that
+- [CLAIM-615](CLAIM-615.md) (Proposed): identity is carried by the causal transmission of the relations that
   keep a repertoire realizable. Succession, on this claim, is that transmission.
-- CLAIM-1826 (Proposed): a successor inherits epistemic, justificatory and governing debt,
+- [CLAIM-1826](CLAIM-1826.md) (Proposed): a successor inherits epistemic, justificatory and governing debt,
   which is what export without succession leaves.
-- TERM-tmpt6ba3, effective forkability, is the open-source counterpart; CLAIM-1694
+- [TERM-tmpt6ba3](../terms.d/TERM-tmpt6ba3.md), effective forkability, is the open-source counterpart; [CLAIM-1694](CLAIM-1694.md)
   (Proposed) is a provider's duty to reduce its own indispensability.
 
 ## What it does not say

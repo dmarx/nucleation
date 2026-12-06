@@ -30,9 +30,9 @@ complements:
 - CLAIM-364
 summary: >-
   A45 §10 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), on the owner's U31. It reads CLAIM-1649 (personal LLM
+  2026-12-06), on the owner's U31. It reads [CLAIM-1649](CLAIM-1649.md) (personal LLM
   alignment is not preference prediction) collectively, and it is close to
-  CLAIM-364 (silenced and negotiating processes look alike). A sets
+  [CLAIM-364](CLAIM-364.md) (silenced and negotiating processes look alike). A sets
   "alignment through convergence" against "alignment through
   governability". The wording is A's (ChatGPT, at A45 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
@@ -65,7 +65,7 @@ capabilities are part of what makes delegation governable."
 
 ## Where the record stands
 
-CLAIM-364 holds that processes conditioned never to object look like
+[CLAIM-364](CLAIM-364.md) holds that processes conditioned never to object look like
 negotiating ones until intervention; this claim draws the consequence for
-agreement as evidence. CLAIM-1649 holds the second dimension of a personal
+agreement as evidence. [CLAIM-1649](CLAIM-1649.md) holds the second dimension of a personal
 assistant's alignment, the user's capacity to govern the relationship.

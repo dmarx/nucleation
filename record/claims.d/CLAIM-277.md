@@ -325,9 +325,9 @@ develops a strong reputation", "More publishers delegate evaluation",
 fewer resources", "Certification becomes effectively indispensable", "even
 without deliberate collusion". A39 §3 generalizes it to representation:
 "The success of a representative can create the conditions for their
-independence from those they represent", filed as CLAIM-tmpt823p, which
+independence from those they represent", filed as [CLAIM-tmpt823p](CLAIM-tmpt823p.md), which
 rests on this claim. The answer A proposes is design (non-exclusivity,
-open entry, portable assessments, independent appeals; CASE-tmprgpvb), not
+open entry, portable assessments, independent appeals; [CASE-tmprgpvb](../cases.d/CASE-tmprgpvb.md)), not
 a change to the dynamics. A's voice; no change proposed.
 
 Earlier in the same exchange, A5 §2 ("Appropriation of a community's
@@ -337,5 +337,5 @@ encounters with their work. That influence is an emergent property of a
 relationship. ... The platform, however, acquires the capacity to redirect
 some of that influence toward third parties." A captions its diagram
 "Illustrative extension of CLAIM-277, not a diagram from the repository."
-Filed as alienated conferral (CLAIM-tmp2ul15) and the question who may
-allocate such influence (QUESTION-tmpp428a).
+Filed as alienated conferral ([CLAIM-tmp2ul15](CLAIM-tmp2ul15.md)) and the question who may
+allocate such influence ([QUESTION-tmpp428a](../questions.d/QUESTION-tmpp428a.md)).

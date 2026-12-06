@@ -33,8 +33,8 @@ rests_on:
 summary: >-
   A38 §9 and A39 §5 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06): "a recursive design requirement", met in part by
-  separating powers. A cites CLAIM-673 and CLAIM-727 correctly. It is a
-  normative "should" whose premise beyond CLAIM-673 is unstated. The
+  separating powers. A cites [CLAIM-673](CLAIM-673.md) and [CLAIM-727](CLAIM-727.md) correctly. It is a
+  normative "should" whose premise beyond [CLAIM-673](CLAIM-673.md) is unstated. The
   wording is A's (ChatGPT, at A38 of the exchange "Contemporary Advertising
   Ecosystem"); adopting it is the owner's call.
 ---
@@ -53,8 +53,8 @@ become opaque" and "Constitutional capture | Established curators control
 entry of competing curators". "This suggests a recursive design
 requirement. Every organization supplying a governance capability should
 preserve appropriate capabilities through which its own governance can be
-evaluated, contested and replaced." It cites CLAIM-673 (an arrangement can
-erode the capacity to govern it) and CLAIM-727 (authority over a decision
+evaluated, contested and replaced." It cites [CLAIM-673](CLAIM-673.md) (an arrangement can
+erode the capacity to govern it) and [CLAIM-727](CLAIM-727.md) (authority over a decision
 is not authority over its challenge).
 
 A39 §5 gives the means: six functions "that need not be controlled by the
@@ -66,7 +66,7 @@ from automatically extending into others."
 
 ## Gap
 
-The "should" needs a normative premise CLAIM-673 does not supply (it is
-descriptive: an arrangement can erode the capacity to govern it). CLAIM-511
+The "should" needs a normative premise [CLAIM-673](CLAIM-673.md) does not supply (it is
+descriptive: an arrangement can erode the capacity to govern it). [CLAIM-511](CLAIM-511.md)
 (self-maintainers ought to keep corrigibility) is the record's nearest
 normative form.

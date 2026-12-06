@@ -38,7 +38,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1821 — Proposed; cited in the note of 2026-12-06 on A21 §5 -->
 
-<!-- inactive-ok-file: CLAIM-tmphdsoh CLAIM-tmpw60tr CLAIM-1720 — Proposed or new; cited in the note of 2026-12-06 -->
+<!-- inactive-ok-file: CLAIM-tmphdsoh CLAIM-tmpw60tr — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-358 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1703: Retaining a question durably with its context separates its persisting significance from its claim on present attention, so curiosity need not capture activity to survive
@@ -78,8 +78,8 @@ activity around it. This is a form of distributed executive organization
 at the societal scale." A pairs the record's own apparatus with society's
 (questions with unresolved public matters, leads with investigative
 assignments, scheduled review with follow-up reporting). The journalism
-reading goes to CLAIM-tmphdsoh; the generalization to commitments and
-claims is CLAIM-tmpw60tr. The pairing is an analogy in A's voice; no
+reading goes to [CLAIM-tmphdsoh](CLAIM-tmphdsoh.md); the generalization to commitments and
+claims is [CLAIM-tmpw60tr](CLAIM-tmpw60tr.md). The pairing is an analogy in A's voice; no
 change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
 
 A21 §5 (exchange l.6692-6720), at the owner's U17 on open source, cites

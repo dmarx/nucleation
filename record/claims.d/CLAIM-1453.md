@@ -294,7 +294,7 @@ authority legitimately granted? | Domain-specific liquid delegation" and "How
 are alignment capabilities financed? | Independent assurance funding from
 economic activity". A43 §7 is a mechanism for this claim's "fund inquiry
 outside the criteria it questions": not paying curators in proportion to the
-revenue of what they approve (CLAIM-tmp2bumj). A45 adds a sentence the claim
+revenue of what they approve ([CLAIM-tmp2bumj](CLAIM-tmp2bumj.md)). A45 adds a sentence the claim
 does not hold: "It could help constitute agents capable of participating in
 their own alignment." A cites the claim correctly, including "no aggregate
 alignment score". No change proposed.

@@ -40,11 +40,11 @@ summary: >-
   A13 §5, A14 §6 and A15 §1-3 of the exchange "Contemporary Advertising
   Ecosystem" (ChatGPT, 2026-12-06), on the owner's U10 ("relate to the
   want-like distinction, the collapse of investigative journalism, and the
-  rise of authoritarianism") and U11 (CLAIM-tmph55ee). It merges A13's
+  rise of authoritarianism") and U11 ([CLAIM-tmph55ee](CLAIM-tmph55ee.md)). It merges A13's
   "distributed political perception", A14's "constituent process of
   collective agency" and A15's "instrument of collective volition". The
   economics it rests on, that investigations' value falls to non-payers and
-  cannot be demanded before it exists, is the owner's CLAIM-656, which A13
+  cannot be demanded before it exists, is the owner's [CLAIM-656](CLAIM-656.md), which A13
   restates without credit. The wording is A's (ChatGPT, at A13 to A15 of
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
@@ -90,17 +90,17 @@ importance." Both restate this claim and are not refiled.
 ## Evidence named
 
 - Gao, Lee and Murphy (2020) on newspaper closures and municipal borrowing
-  costs is held as THEORY-1665.
+  costs is held as [THEORY-1665](../theory.d/THEORY-1665.md).
 - A15 also cites a 2025 *Review of Economic Studies* study of Craigslist's
   entry into local advertising, finding reduced newsroom staffing and
   political reporting. It is not registered.
-- ARG-088 finds the readings support the externality step and not the
-  causal centre of CLAIM-656. This claim does not depend on that centre.
+- [ARG-088](../arguments.d/ARG-088.md) finds the readings support the externality step and not the
+  causal centre of [CLAIM-656](CLAIM-656.md). This claim does not depend on that centre.
 
 ## Where the record stands
 
-CLAIM-656 (the owner's) holds the economics. CLAIM-1525 holds the curator
-instituted to conserve attention. CLAIM-tmpldzw9 (another segment's) holds
+[CLAIM-656](CLAIM-656.md) (the owner's) holds the economics. [CLAIM-1525](CLAIM-1525.md) holds the curator
+instituted to conserve attention. [CLAIM-tmpldzw9](CLAIM-tmpldzw9.md) (another segment's) holds
 that inquiry institutions realize legibility, efficacy and correctability.
 This claim adds the reading of journalism as a process of the collective's
 own volition, judged by what it lets the collective do.

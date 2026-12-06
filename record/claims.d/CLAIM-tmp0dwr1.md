@@ -34,10 +34,10 @@ complements:
 summary: >-
   A11 §10 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U9 ("flesh out the pathologies Nucleation
-  anticipates here further"), reading CLAIM-1500 onto advertising:
+  anticipates here further"), reading [CLAIM-1500](CLAIM-1500.md) onto advertising:
   "Questions admitting profitable answers may enjoy a systematic advantage
   in the competition for attention. This would constitute commercial
-  selection over the inquiry frontier." LEAD-tmpvv4uv carries the test A
+  selection over the inquiry frontier." [LEAD-tmpvv4uv](../leads.d/LEAD-tmpvv4uv.md) carries the test A
   proposes at A11 §VII. The wording is A's (ChatGPT, at A11 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
@@ -65,17 +65,17 @@ eventually becomes selection over the capabilities that society develops."
 
 ## Where the record stands
 
-- CLAIM-1500 holds that curation takes part in forming an organization's
+- [CLAIM-1500](CLAIM-1500.md) holds that curation takes part in forming an organization's
   curiosity. This claim names one selective force acting on it, which is
   commercial.
-- CLAIM-1003 holds that a lost ability to ask is hard to detect.
-- CLAIM-1501 holds that selective circulation can turn informational
+- [CLAIM-1003](CLAIM-1003.md) holds that a lost ability to ask is hard to detect.
+- [CLAIM-1501](CLAIM-1501.md) holds that selective circulation can turn informational
   absence into evaluative absence.
 
 ## Gap
 
 That profitable questions are advantaged is asserted, not derived.
-LEAD-tmpvv4uv would test it.
+[LEAD-tmpvv4uv](../leads.d/LEAD-tmpvv4uv.md) would test it.
 
 ## What it does not say
 

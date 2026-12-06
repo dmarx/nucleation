@@ -26,11 +26,11 @@ blocked_on: >-
 summary: >-
   A48 §§2-8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U33: the clusters after liquid democracy
-  (LEAD-tmp783zj). None of the works below is registered (checked by DOI,
+  ([LEAD-tmp783zj](LEAD-tmp783zj.md)). None of the works below is registered (checked by DOI,
   title and first author on staging, 2026-12-06). A48 §9 names the held
-  readings to use instead of duplicating: LIT-2704 (Frey and Schneider,
-  effective voice), LIT-719, LIT-2482, LIT-2761, LIT-748, LIT-750,
-  LIT-1901, LIT-1315 and LIT-744; its statuses for them are right. The
+  readings to use instead of duplicating: [LIT-2704](../literature.d/LIT-2704.md) (Frey and Schneider,
+  effective voice), [LIT-719](../literature.d/LIT-719.md), [LIT-2482](../literature.d/LIT-2482.md), [LIT-2761](../literature.d/LIT-2761.md), [LIT-748](../literature.d/LIT-748.md), [LIT-750](../literature.d/LIT-750.md),
+  [LIT-1901](../literature.d/LIT-1901.md), [LIT-1315](../literature.d/LIT-1315.md) and [LIT-744](../literature.d/LIT-744.md); its statuses for them are right. The
   wording is A's (ChatGPT, at A48 of the exchange "Contemporary
   Advertising Ecosystem"); adopting it is the owner's call.
 ---

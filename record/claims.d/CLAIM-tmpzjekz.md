@@ -33,10 +33,10 @@ complements:
 summary: >-
   A45 §6 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U31. It carries specification capture
-  (CLAIM-1608, a producer's authority over the requirements it serves) to
-  a community and to its judgment of rivals. CLAIM-1658 holds a service
+  ([CLAIM-1608](CLAIM-1608.md), a producer's authority over the requirements it serves) to
+  a community and to its judgment of rivals. [CLAIM-1658](CLAIM-1658.md) holds a service
   that supplies the means of its own evaluation; community appropriation
-  is CLAIM-tmpwqcx4. The record held no claim about the criteria by which
+  is [CLAIM-tmpwqcx4](CLAIM-tmpwqcx4.md). The record held no claim about the criteria by which
   alternatives are judged. The wording is A's (ChatGPT, at A45 of the
   exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
@@ -61,5 +61,5 @@ which replacement is imagined."
 ## What it does not say
 
 That any such shaping is illegitimate: A45 §6 grants that a good educator,
-tool or curator also develops requirements, and CLAIM-1608 puts the
+tool or curator also develops requirements, and [CLAIM-1608](CLAIM-1608.md) puts the
 difference in "the warrant and governance of the producer's influence".

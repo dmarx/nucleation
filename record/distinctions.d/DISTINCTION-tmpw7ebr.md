@@ -36,14 +36,14 @@ line:
 - distributed-agency
 summary: >-
   A9 §3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
-  2026-12-06), on the owner's U8 (CLAIM-tmp406qi): "There is a distinction
+  2026-12-06), on the owner's U8 ([CLAIM-tmp406qi](../claims.d/CLAIM-tmp406qi.md)): "There is a distinction
   here that I would consider developing within the inquiry." A13 §9 later
   uses it for political organization. The wording is A's (ChatGPT, at A9 of
   the exchange "Contemporary Advertising Ecosystem"); adopting it is the
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1502 CLAIM-1527 — Proposed; the side and its neighbour -->
+<!-- inactive-ok-file: CLAIM-1502 — Proposed; the side and its neighbour -->
 
 # DISTINCTION-tmpw7ebr: A community is constituted by its relations and can negotiate as a unit; a target population is constituted by external classification and is addressed member by member
 
@@ -57,17 +57,17 @@ relationships" against "Constituted through classification", and "Can
 negotiate as an organization" against "Members can be addressed
 separately".
 
-The community side is CLAIM-1502's cultural community, "a historically
+The community side is [CLAIM-1502](../claims.d/CLAIM-1502.md)'s cultural community, "a historically
 maintained network through which evaluative capacities are generated,
 communicated, negotiated and reproduced". The population side is the
-object of CLAIM-tmp406qi's targeting.
+object of [CLAIM-tmp406qi](../claims.d/CLAIM-tmp406qi.md)'s targeting.
 
 ## Why it matters
 
 A9 §2: "**Individual accessibility is not equivalent to collective
 autonomy.**" A9 §3: "This is a form of power that does not require the
 dissolution of existing social institutions. It requires only the ability
-to route influence around them." CLAIM-tmp42j84 states the consequence for
+to route influence around them." [CLAIM-tmp42j84](../claims.d/CLAIM-tmp42j84.md) states the consequence for
 the community as an agent.
 
 ## What it does not say

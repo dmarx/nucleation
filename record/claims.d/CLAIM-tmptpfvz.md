@@ -34,7 +34,7 @@ summary: >-
   A25 §4, "Legibility has a deadline", and the candidate proposition
   "Temporal adequacy of disclosure" of A25 §14, in the exchange
   "Contemporary Advertising Ecosystem" (ChatGPT, 2026-12-06). It applies
-  CLAIM-523's separation of legibility from correctability, whose
+  [CLAIM-523](CLAIM-523.md)'s separation of legibility from correctability, whose
   correctability already includes acting "within deadline and resources",
   to disclosure: legibility that comes after the deadline does not give
   correctability. A's instance is pop-up super PACs that report donors
@@ -63,7 +63,7 @@ relevant opportunity for consequential action has passed."
 
 ## What it rests on
 
-CLAIM-523 (Active): a discrepancy makes a difference only through
+[CLAIM-523](CLAIM-523.md) (Active): a discrepancy makes a difference only through
 legibility, volitional efficacy and correctability, the last including
 that a revision can be carried out "within deadline and resources". This
 claim is that schema with the deadline set by the decision the disclosure
@@ -84,8 +84,8 @@ filed here; a registrar should first register the report.
 - Not that all disclosure must come before every decision. Disclosure
   that informs later decisions (the next election, an enforcement action)
   serves those, and the claim judges it against their deadlines.
-- Not that more disclosure is always better. A25 §12 (CLAIM-1308) keeps
-  the case for protected opacity, and dark conferral (TERM-tmppks73) marks
+- Not that more disclosure is always better. A25 §12 ([CLAIM-1308](CLAIM-1308.md)) keeps
+  the case for protected opacity, and dark conferral ([TERM-tmppks73](../terms.d/TERM-tmppks73.md)) marks
   only illegibility to parties with standing.
 
 ## Restated in A33 §12.2

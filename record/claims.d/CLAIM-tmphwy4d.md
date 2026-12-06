@@ -35,7 +35,7 @@ rests_on:
 summary: >-
   A30 §III.4 of the exchange "Contemporary Advertising Ecosystem"
   (ChatGPT, 2026-12-06), "The relevant capabilities are complementary",
-  which A calls "a generalization of CLAIM-732". The wording is A's
+  which A calls "a generalization of [CLAIM-732](CLAIM-732.md)". The wording is A's
   (ChatGPT, at A30 of the exchange "Contemporary Advertising Ecosystem");
   adopting it is the owner's call.
 ---
@@ -64,11 +64,11 @@ combination exists."
 
 ## Where the record stands
 
-- CLAIM-732 (Proposed): a protected objection needs six achievements together, and a reform
+- [CLAIM-732](CLAIM-732.md) (Proposed): a protected objection needs six achievements together, and a reform
   that raises one stage can lower the whole. This claim carries it from objection to reform.
-- CLAIM-523 (Active): legibility, efficacy and correctability come apart. CLAIM-686 (Active):
+- [CLAIM-523](CLAIM-523.md) (Active): legibility, efficacy and correctability come apart. [CLAIM-686](CLAIM-686.md) (Active):
   efficacy failures dominate only with failed exit, which is the portability row.
-- CLAIM-349 (Active): access to a signal and its authority over action separate; the dated
+- [CLAIM-349](CLAIM-349.md) (Active): access to a signal and its authority over action separate; the dated
   note of 2026-12-06 on it records A30 §II.2's "Transparency … is not equivalent to authority".
 
 ## What it does not say

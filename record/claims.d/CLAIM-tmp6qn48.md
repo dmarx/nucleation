@@ -33,7 +33,7 @@ summary: >-
   A48 §1 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U33, with A46 §18.1 ("Distinguish authority
   to exercise a capability from authority to govern the terms of its
-  exercise"). THEORY-1957 (Schlager and Ostrom) splits property rights
+  exercise"). [THEORY-1957](../theory.d/THEORY-1957.md) (Schlager and Ostrom) splits property rights
   into operational and collective-choice rights, the latter "authority to
   define future operational rights", which A48 §9 recommends for the same
   purpose; the four here are a delegation counterpart of that split. The
@@ -64,7 +64,7 @@ a capability from authority to govern the terms of its exercise."
 
 ## Where the record stands
 
-THEORY-1957 holds Schlager and Ostrom's operational and collective-choice
-rights; CLAIM-1334 keeps defining success apart from pursuing it;
-CLAIM-tmpww4yk keeps delegated influence apart from constitutional
+[THEORY-1957](../theory.d/THEORY-1957.md) holds Schlager and Ostrom's operational and collective-choice
+rights; [CLAIM-1334](CLAIM-1334.md) keeps defining success apart from pursuing it;
+[CLAIM-tmpww4yk](CLAIM-tmpww4yk.md) keeps delegated influence apart from constitutional
 authority, which is the last of the four withheld.

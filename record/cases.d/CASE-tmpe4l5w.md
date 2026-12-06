@@ -33,7 +33,7 @@ summary: >-
   Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-671 CLAIM-690 CLAIM-722 — Proposed; the responsibility, terms and remedy claims the case is read against -->
+<!-- inactive-ok-file: CLAIM-671 — Proposed; the responsibility, terms and remedy claims the case is read against -->
 
 # CASE-tmpe4l5w: A volunteer-maintained library becomes critical infrastructure
 
@@ -71,18 +71,18 @@ permission exhaust the normative evaluation of the relationship."
 ## What it can show
 
 - Against reading dependence as authority. The whole depends on the part,
-  and the part gains no say. That is QUESTION-461's question, and
-  CLAIM-tmptsl86's answer, filed from the same exchange: collective
+  and the part gains no say. That is [QUESTION-461](../questions.d/QUESTION-461.md)'s question, and
+  [CLAIM-tmptsl86](../claims.d/CLAIM-tmptsl86.md)'s answer, filed from the same exchange: collective
   indispensability with individual substitutability confers no authority.
   Here the maintainer is not even substitutable, and still gains none,
   which suggests the missing mechanism is organization, not scarcity.
-- CLAIM-738 (Active) keeps the maintainer's commitments apart from the
-  users' demands. CLAIM-671's conditional responsibility, grounded in
+- [CLAIM-738](../claims.d/CLAIM-738.md) (Active) keeps the maintainer's commitments apart from the
+  users' demands. [CLAIM-671](../claims.d/CLAIM-671.md)'s conditional responsibility, grounded in
   imposed vulnerability, applies to the beneficiaries only if their
   reliance was encouraged or imposed. A asks "who encouraged reliance, who
   controls the terms, who captures the benefits".
-- It illustrates CLAIM-tmpb3a9g (maintenance illegible to allocation by
-  consumption) and CLAIM-tmprwxlg (contributions as demands on review).
+- It illustrates [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) (maintenance illegible to allocation by
+  consumption) and [CLAIM-tmprwxlg](../claims.d/CLAIM-tmprwxlg.md) (contributions as demands on review).
 
 Being stipulated, it shows what the concepts separate, not how often the
 pattern occurs or what is owed in any real case.
