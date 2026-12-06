@@ -83,7 +83,7 @@ chose: "go ahead with the one focused work".
   is a member when a draft states its proposition or uses it as a step. A
   citation in A27's provenance table, or only in A33's or A46's "Nucleation
   anchors" lists, does not count by itself. A passage A explicitly offers for
-  the manuscript counts as ADR-104 says; A48, "Literature-gap audit for *The
+  the manuscript counts as [ADR-104](ADR-104.md) says; A48, "Literature-gap audit for *The
   Political Economy of Alignment*", is one. Sixty-six memberships are the
   first application:
 
@@ -140,14 +140,14 @@ not members yet: [CLAIM-099](../claims.d/CLAIM-099.md), [CLAIM-403](../claims.d/
 [CLAIM-1597](../claims.d/CLAIM-1597.md), [CLAIM-1608](../claims.d/CLAIM-1608.md), [CLAIM-1615](../claims.d/CLAIM-1615.md), [CLAIM-1649](../claims.d/CLAIM-1649.md) and [CLAIM-1704](../claims.d/CLAIM-1704.md). An anchor
 list says a section draws on an entry; whether the section's text uses it is
 a reading of that section, not yet done. Reading one such section shows why
-the list is not the test: A33 §8.4 anchors CLAIM-656, but the claim is stated
+the list is not the test: A33 §8.4 anchors [CLAIM-656](../claims.d/CLAIM-656.md), but the claim is stated
 in §8.3, "the selection of informational products according to their ability
 to elicit consumption", set apart from "the loss of historical advertising
 subsidies" as a mechanism needing "separate empirical investigation", which
 is the claim and its strongest rival. It was a member all along, found by
 reading, not by the list. (Version 1 gave a different reason, "A33 §10 builds
 a test on its mechanism"; that A33 §10 is another exchange's, cited in
-CLAIM-656's own field.)
+[CLAIM-656](../claims.d/CLAIM-656.md)'s own field.)
 
 ## Alternatives considered
 
