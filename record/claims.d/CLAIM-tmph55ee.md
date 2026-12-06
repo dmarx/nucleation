@@ -146,3 +146,15 @@ call.
   [TERM-tmpr1bu8](../terms.d/TERM-tmpr1bu8.md).
 - It does not say that A13's reading was the record's mistake. A13
   restated [CLAIM-437](CLAIM-437.md) and [CLAIM-438](CLAIM-438.md) as filed (see the note on [CLAIM-437](CLAIM-437.md)).
+
+## Note of 2026-12-06: where "endorsed" lives (the assistant's)
+
+Weighing the two readings of this claim (DISTINCTION-tmp4ara4, and the
+note on CLAIM-437) at the owner's request placed its "endorsed pursuit"
+in the will-organization line, not among the saliences. The endorsed
+pursuit is the one the will-organization grants authority (CLAIM-283:
+claimed precedence "is not granted authority"). What one is "predisposed
+to consume" claims precedence and, in the environment this claim
+describes, wins it without a grant. CLAIM-tmp6axvs states this and its
+consequences. Nothing in this claim is changed. The wording of the note
+is the assistant's (Claude, in this session).
