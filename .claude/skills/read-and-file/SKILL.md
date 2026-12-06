@@ -52,6 +52,14 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
         -H "Accept: application/json" https://chatgpt.com/backend-api/share/<id>
       python3 -I scratch/tools/chatgpt_share.py share.json > exchange.txt
 
+  The API returns the whole snapshot in one response. It has no cursor
+  and needs no paging, even when the owner's browser loads a long
+  exchange lazily. Check that before filing: `mapping` has one root
+  and one leaf, the leaf is `current_node`, no `parent` or `children`
+  points outside `mapping`, and `linear_conversation` lists the same
+  ids, ending on `current_node`. Then tell the owner the number of user
+  turns and the last one, and ask them to confirm it.
+
   Save both files in their own new directory in the scratchpad. The
   decoder writes the shared branch only, as `===== U1 (user) <time> =====`
   and `===== A1 (assistant) … =====` blocks under a `TITLE:` line: the
