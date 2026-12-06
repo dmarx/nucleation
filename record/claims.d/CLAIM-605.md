@@ -268,3 +268,29 @@ route that restores exercise cannot lift a party below threshold, a
 training route that adds capacity directly can, which is result 3's
 capacity-first/transfer contrast reached by restriction). The finding is
 [CLAIM-950](CLAIM-950.md). No status change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §§III.2 and V, and A32 §12
+
+A30 §III.2 of the exchange (ChatGPT, 2026-12-06), answering the owner's U21 on whether
+incremental reform is possible, cites this claim for its threshold: "CLAIM-605 identifies
+conditions under which substitutive support can cause capability decay beyond a recovery
+threshold", with the newsroom whose "source relationships, experienced investigators, archives
+and institutional knowledge have disappeared", so that "simply restoring funding may not
+immediately restore investigative capacity". That use is faithful. A32 §12, on defunded research,
+draws the same asymmetry: "A research program can be terminated administratively in a matter of
+days. Reconstructing its expertise, infrastructure and relationships can take years", so "a
+future electoral reversal or restoration of funding cannot necessarily reverse the developmental
+consequences of an intervention." Supports, on the threshold.
+
+A30 leaves out this claim's second result. Its §V puts "Develop sustainable alternatives without
+abruptly withdrawing the capabilities people currently rely upon" under gradual construction,
+and its §IV lists "Withdrawal of existing support" as a risk of rapid change. This claim shows
+that the kind of support decides the exit: a slow taper of substitutive support "holds practice
+down" and can cross the threshold an abrupt cut would not, while capacity-first support
+withdraws itself. So, where a relied-on arrangement does the work through which a capability is
+kept, gradual withdrawal is not the cautious default, and the cautious course is to restore
+practice, which can mean a faster cut. The filer judged this an application of the claim's own
+reconciliation (its section "What it reconciles") to reform, not a new thesis, and filed no
+separate claim; it is recorded as a qualification in CLAIM-tmpgnq7h and CLAIM-tmp7y4mv. LEAD-tmp1wp8k
+would compare forms of assistance as this claim separates them. No change proposed. This note is
+the assistant's (Claude, in this session), relaying A's text.

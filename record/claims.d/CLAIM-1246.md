@@ -108,3 +108,22 @@ in question can be put in one scalar; A38's own caption: "Moral rights and
 standing cannot automatically be reduced to numerical costs." Nor does it
 weigh whose losses the waiting costs are (A40 §4.4), which the totals here
 ignore.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §III.1
+
+A30 §III.1 of the exchange (ChatGPT, 2026-12-06), answering the owner's U21 on whether
+incremental reform is possible, says this claim "directly addresses your question" and gives an
+interactive "adaptation of CLAIM-1246's illustrative ten-period model": a slider for the
+"Additional transition cost caused by waiting", with the verdict "Waiting has positive option
+value" below 17, equal costs at 17, and "Capability erosion makes immediate transformation
+preferable in this model" above it. Its lesson: "Doing nothing is not necessarily a reversible
+decision."
+
+The filer reran the example (python3 -I, scratch script): preserve 150, transform now 120; with
+L the added transition cost, waiting costs 0.5(15 + 40 + L + 18) + 0.5(150), which is 111.5 at
+L = 0, 120.0 at L = 17 and 126.5 at L = 30 (this claim's own case). So the break-even L = 17 is
+right; it is A's derivation and not stated here. A caption keeps the limit: "Arbitrary cost units,
+not an empirical estimate of media or AI regulation." CLAIM-tmpgnq7h (A's answer to the owner's
+question QUESTION-tmpwog1c) rests on this claim, and LEAD-tmpo8hds would find observable proxies
+for L. Supports; no change proposed. This note is the assistant's (Claude, in this session),
+relaying A's text.

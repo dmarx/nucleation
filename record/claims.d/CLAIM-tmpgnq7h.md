@@ -1,81 +1,118 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Incremental reform is viable only while the capability to reform is reproduced'
-
+statement: >-
+  Where an arrangement's continued operation erodes the capabilities
+  needed to reform it (investigative capacity, available alternatives,
+  transition resources, effective contestation and time to learn and still
+  act), incremental reform succeeds only if it reproduces those
+  capabilities as an explicit objective of each stage; passive
+  incrementalism, limited reforms while the arrangement keeps transforming
+  the conditions of future reform, can fail where capability-preserving
+  incrementalism would not, so the appropriate rate of transformation
+  depends on how operation changes the reachability of the alternative and
+  not only on the comparison of the two arrangements
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A case where an arrangement eroded the named capabilities while a
+  sequence of limited reforms, none aimed at preserving them, still
+  reached its intended alternative; or a showing that the capabilities the
+  claim names are not consumed by the arrangements it concerns, so that
+  the distinction between the two incrementalisms marks no difference in
+  outcome.
 tags:
-- agency
-
+- society-and-governance
+- self-governance
+- operations-research
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- readiness
+- dependence-and-domination
+- self-correction
+works:
+- governance-of-possibility
+answers:
+- QUESTION-tmpwog1c
+rests_on:
+- CLAIM-1246
+- CLAIM-673
+- CLAIM-679
+uses:
+- TERM-106
+- TERM-167
+summary: >-
+  A30 §XI of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), A's answer to the owner's U21 (QUESTION-tmpwog1c), drawing
+  on CLAIM-1246, CLAIM-605, CLAIM-679, CLAIM-732 and TERM-167 in its §§III
+  and VII. A30 itself says its framework has "not been subjected to legal
+  feasibility studies, cost estimates or empirical threshold analysis".
+  The filer adds, in the assistant's voice, that CLAIM-605 qualifies A30's
+  advice not to withdraw relied-on support abruptly. The wording is A's
+  (ChatGPT, at A30 of the exchange "Contemporary Advertising Ecosystem");
+  adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1294 TERM-167 — Proposed; the conservatism claim A30 cites and the term of its formal criterion -->
 
 # CLAIM-tmpgnq7h: Incremental reform is viable only while the capability to reform is reproduced
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A30 opens: "The central difficulty is that we are dealing with **arrangements whose
+continued operation may erode the capabilities necessary to reform them**. Consequently, the
+feasibility of reform is not independent of the rate at which we undertake it." Its organizing
+principle: "**Preserve the capacity for further reform first; progressively transform the
+arrangements that make reform necessary.**"
+
+§XI answers the owner: "incremental change is feasible only under certain organizational
+conditions. It requires maintained investigative capacity, available alternatives, sufficient
+transition resources, effective political contestation and enough time to learn without
+losing the ability to act on what is learned. These are not background assumptions that can
+safely be taken for granted. They are among the very things our synthesis identifies as
+potentially deteriorating."
+
+Hence two incrementalisms: "**Passive incrementalism** introduces limited reforms while
+allowing the existing arrangement to continue transforming the conditions of future reform.
+**Capability-preserving incrementalism** treats the maintenance and expansion of corrective
+capacity as an explicit objective of every stage of reform." The second "may involve rapid
+interventions at particular points", and "does not require an immediate comprehensive
+replacement of the existing social order."
+
+A's principle for the manuscript: "The appropriate rate of institutional transformation cannot
+be determined solely by comparing the present arrangement with a proposed alternative. It must
+also account for how continued operation transforms the capabilities necessary to reach that
+alternative." And: "**We can afford to be gradual about many substantive reforms only if we
+are sufficiently urgent about preserving our ability to reform.**"
+
+A33 §19 of the same exchange, A's integrated outline, compresses it: "The argument should not
+conclude that comprehensive rapid transformation is necessarily required. Instead, it should
+identify conditions under which delay becomes more dangerous than intervention … The stronger
+conclusion is that **incrementalism is itself an institutional capability that must be
+reproduced**."
+
+## What it rests on
+
+- CLAIM-1246 (Active, demonstrated): waiting has option value, and the ranking reverses when
+  the status quo erodes the capacity to transform. That is the rate-dependence.
+- CLAIM-673 (Active): an arrangement can erode the capacity to govern it. That is why the
+  conditions of incrementalism cannot be assumed.
+- CLAIM-679 (Active, demonstrated) and TERM-106: reform can need slack that efficient
+  operation removes, so a sequence of budget-neutral steps can fail (A30 §III.3).
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+- That reform must be fast. A30 keeps the dangers of abrupt change (§IV, with CLAIM-1294),
+  and CLAIM-tmp7y4mv holds its answer that different components warrant different rates.
+- **A qualification in the assistant's voice.** A30 §V puts "Develop sustainable
+  alternatives without abruptly withdrawing the capabilities people currently rely upon" under
+  gradual construction. CLAIM-605 (Active, demonstrated) shows that the kind of support decides
+  the exit: where the relied-on arrangement does the work through which a capability is kept,
+  a slow taper holds practice down and can cross the recovery threshold that an abrupt cut
+  would not, while support that covers only what the party cannot yet do withdraws itself. So
+  capability-preserving incrementalism does not license slow withdrawal as the cautious
+  default; for substitutive support the cautious course is to restore practice, which can
+  mean a faster cut. The dated note of 2026-12-06 on CLAIM-605 records this. The wording of
+  this paragraph is the assistant's (Claude, in this session); adopting it is the owner's call.
+- That any present arrangement is past a threshold. A30: "We do not currently have an
+  adequate empirical model for estimating these thresholds"; LEAD-tmpo8hds is the lead.

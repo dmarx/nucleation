@@ -1,31 +1,60 @@
 ---
-# Don't copy this file by hand — run `luria new question`. A QUESTION is an
-# open question the record's own argument is organised around. Claims and
-# THEORY readings name it in `answers`, and its page shows both (ADR-032).
-
-# Open | Answered | Dissolved | Deferred | Superseded
 status: Open
-
-# The question, as a question. Repeat it as the `# QUESTION-…:` heading.
 title: 'Does the structure of the problem permit incremental reform'
-
 version: 1
 tags:
-- agency
+- society-and-governance
+- self-governance
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml, primary first.
 line:
-- will-organization
-
-# refines: [QUESTION-000]   # the broader question this sharpens
-
+- readiness
+- dependence-and-domination
+- self-correction
+summary: >-
+  The owner, U21 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), after A's manuscript (A27): "is an incremental
+  roadmap feasible? does the structure of the problem even permit
+  incremental change or is there reason to suspect more dramatic, fast
+  change is necessary?" The question is the owner's; A30 answers it, and
+  its answers are filed as A's.
 ---
-
-<!-- unresolved-ok-file: QUESTION-000 — the placeholder a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1294 TERM-167 — Proposed; the conservatism claim and the term A30 cites -->
 
 # QUESTION-tmpwog1c: Does the structure of the problem permit incremental reform
 
+## The question
+
+The owner, U21: "what are some interventions or regulations we might consider advocating for
+to mitigate some of these pathologies? is an incremental roadmap feasible? does the structure
+of the problem even permit incremental change or is there reason to suspect more dramatic,
+fast change is necessary?"
+
+"These pathologies" are those of A27's manuscript: alienated conferral (CLAIM-tmp2ul15),
+environmental short-circuiting (CLAIM-tmph55ee), the illegibility of frustrated pursuits
+(CLAIM-tmpos9x7), the erosion of journalism and of maintenance, and authoritarian
+susceptibility (CLAIM-tmp2e8d8).
+
 ## Why it is a question
 
-What makes it open, and what would count as an answer.
+What the owner adds is "the structure of the problem": whether the arrangements in question
+erode the conditions any incremental sequence needs, so that the choice between gradual and
+fast change is not free. The record holds the pieces of an answer without the answer:
+CLAIM-1246 (Active), that irreversibility gives waiting an option value and that erosion of
+the capacity to transform reverses the ranking; CLAIM-673 (Active), that an arrangement can
+erode the capacity to govern it; CLAIM-679 (Active), that cutting slack freezes a
+configuration; CLAIM-605 (Active), that substitutive support has a withdrawal deadline; and
+CLAIM-1294 (Proposed), conservatism's valid insight. Whether the conditions hold in any
+present domain is empirical, and A30 says it has no model for the thresholds.
+
+An answer would say, for a declared arrangement, whether some sequence of reforms, each
+affordable and safe, reaches a viable alternative before the capabilities it needs are lost;
+TERM-167 (Proposed) is the formal shape of that.
+
+## Answers offered
+
+- CLAIM-tmpgnq7h (A's): incremental reform is viable only while the capability to reform is
+  reproduced; passive and capability-preserving incrementalism.
+- CLAIM-tmp7y4mv (A's): the components can warrant different rates.
+- CLAIM-tmpkr5za and CLAIM-tmphwy4d (A's) bear on it: a reachability criterion for reforms,
+  and complementarity.
+- LEAD-tmpo8hds would find the indicators that decide it in a given domain.

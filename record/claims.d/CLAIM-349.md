@@ -404,3 +404,16 @@ The claim is unchanged.
 <!-- inactive-ok-file: CLAIM-1469 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 The exchange (ChatGPT, 2026-11-28) leans on this claim throughout and cites it correctly. A5's closing: "the integrity of an agent's self-governance depends not only on what information circulates within it, but on the maintained relations through which that information acquires practical authority", a restatement. A7 §5's five relations ([CLAIM-1468](CLAIM-1468.md)) extend its access, authority and action with interpretive and affective uptake. A9 §11's four regimes, affective rigidity, suppression, volatility and flexibility, with "An organization can remain responsive to a constituent perspective without becoming subordinate to it", restate A42's four classes in the body (undercontrol, overcontrol, authority capture, adaptive governance) for affect; volatility is undercontrol, suppression overcontrol, rigidity a context-blind authority. A9 §6's general locus claim is filed as [CLAIM-1469](CLAIM-1469.md). No change.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A30 §II.2
+
+A30 §II.2 of the exchange (ChatGPT, 2026-12-06), on restoring distributed curatorial authority,
+carries this claim's separation of access from authority to platforms without citing it:
+"Transparency about what a platform is doing is not equivalent to authority over what it does. A
+platform could provide a perfectly accurate explanation of its recommendation algorithm while
+leaving its users with almost no practical authority to modify its behavior." Here the signal is
+the platform's account of itself, the users have access to it, and it has no authority over what
+the platform does. A30 §III.4 makes it a point about reform: transparency introduced alone
+"improves legibility without necessarily improving autonomy", filed as CLAIM-tmphwy4d. Supports,
+at the collective scale; no change proposed. This note is the assistant's (Claude, in this
+session), relaying A's text.
