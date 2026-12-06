@@ -1,50 +1,70 @@
 ---
-# Don't copy this file by hand — run `luria new term`. A TERM characterizes
-# one concept the argument is stated in. It has no credence; it has a
-# definition, and when the definition changes, a new TERM supersedes the old
-# one so the claims stated in it can be found (ADR-032). What holds it apart
-# from a neighbouring term is a DISTINCTION binding the two, not prose on
-# either (the decision adding the DISTINCTION scheme).
-
-# The standing of the DEFINITION, not a credence (ADR-046):
-#   Proposed   a candidate, recorded and not adopted; the body says what it
-#              would replace or add, and what would settle it
-#   Active     adopted: the argument may be stated in it
-#   Deferred   a candidate whose adoption is put off
-#   Superseded adopted, then replaced; its `superseded_by` names the successor
-#   Rejected   a candidate declined, or retired with nothing in its place
-status: Active
-
-# Relations to other terms, each optional (ADR-046). `rivals` and
-# `complements` are symmetric: `luria link --fix` writes the other side.
-# rivals:       # cannot both be adopted for one use; neither has won yet.
-# - TERM-tmp138pf    # A Proposed candidate rivals the Active term it would replace.
-# complements:  # in force side by side, for a different sense or dimension
-# - TERM-tmp138pf
-# refines:      # a special case of this broader term; both stay in force
-# - TERM-tmp138pf
-# superseded_by: # the term adopted in place of this one, which goes Superseded;
-# - TERM-tmp138pf     # the successor's `supersedes` is derived from it, never written
-
-# The term itself.
+status: Proposed
 title: 'Associational autonomy'
-
+statement: >-
+  associational autonomy: an agent's effective participation in governing
+  which other agents receive influence through the relationships, audience
+  and standing it has cultivated, as distinct from creative autonomy,
+  control over what it produces; exercised affirmatively, by choosing whom
+  to lend that influence to, and not only by excluding some
 version: 1
 tags:
+- self-governance
 - agency
+- society-and-governance
 date: '2026-12-06'
-# line: will-organization
-
+line:
+- distributed-agency
+- rightful-power
+complements:
+- TERM-237
+summary: >-
+  A3 §4 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), on the owner's U3, and A5's candidate claim B ("Associational
+  autonomy"). A8 §8 offers "curatorial autonomy" for nearly the same
+  concept; it is recorded below as an alternative wording, for the owner to
+  choose. The wording is A's (ChatGPT, at A3 and A5 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: TERM-237 TERM-248 CLAIM-1726 CLAIM-545 — Proposed; the held neighbours -->
 
 # TERM-tmp138pf: Associational autonomy
 
 ## Definition
 
-The definition: what the concept is and what job it does.
+A3 §4: "I may possess creative autonomy without possessing **associational
+autonomy** — the freedom to determine which institutions and individuals I
+lend my reputation, attention and cultural influence to." A5's candidate
+claim B states it in the record's terms: "An agent's autonomy includes
+effective participation in governing which other agents receive influence
+through the relationships and capabilities it has cultivated, rather than
+merely control over its own immediate actions." A says it builds on
+[CLAIM-545](../claims.d/CLAIM-545.md), [CLAIM-1726](../claims.d/CLAIM-1726.md) and [TERM-248](TERM-248.md).
+
+Its job: to name what [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) says is lost, the governance of the
+conferrals ([TERM-103](TERM-103.md)) one's own work produces, which creative
+control does not cover.
+
+The affirmative clause is A3 §5's: "There is a profound difference between
+a blacklist and a whitelist: A blacklist asks, *Who am I unwilling to
+support?* A whitelist asks, *Who am I willing to support?*" That
+difference, approval against veto, is [QUESTION-474](../questions.d/QUESTION-474.md)'s in general form.
+
+## Alternative wording: curatorial autonomy (A8 §8)
+
+After the owner's U7 reframing ("what if we reframe it as distributed
+curation?"), A8 §8 proposes "**curatorial autonomy**": "the effective
+capacity of an agent or community to govern how the influence it
+generates is conferred upon other processes". It differs in extending the
+bearer to a community and in placing the concept under curation
+([TERM-200](TERM-200.md)) rather than association. The two are filed as one term with
+alternative wordings; the owner chooses which, or whether a community's
+sense is a second term.
 
 ## Distinctions
 
-The neighbouring terms it must not be confused with, each by the
-DISTINCTION that binds the two. File the distinction with `luria new
-distinction`; this term's `distinguished_by` is derived from it.
+Neighbours: attentional autonomy ([TERM-237](TERM-237.md)), an individual's
+governance of its own attention, which it complements; sovereignty
+([TERM-248](TERM-248.md)), whose executive, regulatory and constitutional authority A5
+§9 uses to say a creator can keep the first and lose the others. No
+DISTINCTION is filed yet.

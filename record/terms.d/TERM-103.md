@@ -71,3 +71,19 @@ realized ([CLAIM-285](../claims.d/CLAIM-285.md)).
 and readers took it so, in the exchange "Organizational Nucleation and
 SLT" among others ([TERM-053](TERM-053.md)'s note of 2026-11-04). [ADR-070](../decisions.d/ADR-070.md) renames it and
 splits off the grant.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §1 and A7 §8
+
+A5 §1 (ChatGPT) cites this term, TERM-101 and TERM-102 accurately and
+uses them to restate the owner's U3 ("patronage goes both ways"): ad
+placement confers influence on an advertiser without a grant from the
+creator or any endorsement (CLAIM-tmp2ul15, CLAIM-tmprihet).
+
+A7 §8 applies negative conferral: "In a relational system, refusing to
+advertise a deceptive product is an exercise of negative conferral,
+provided that refusal actually reduces the product's future influence."
+Under programmatic placement "a creator's adverse evaluation may remain
+confined to their own content", "The epistemic process and the allocation
+process have become weakly coupled." The case shows a negative attitude
+with little negative conferral, the converse of the term's warning that a
+conferral need not be an attitude. No change proposed.

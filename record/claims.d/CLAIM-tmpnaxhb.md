@@ -1,81 +1,83 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Valence-blind targeting turns content that exposes a practice into inventory for it'
-
+statement: >-
+  An ad system that allocates attention by topical interest without
+  registering whether the interest is attraction or opposition can recruit
+  activity directed against a harmful practice into the infrastructure that
+  sustains it: content exposing the practice gathers an audience whose
+  interest the system reads as demand, and sells that audience to the
+  practice it exposes
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  Evidence that ad targeting around content critical of a product class
+  serves that class no more often than around neutral content of the same
+  topic and audience, with the advertisers' own blocking held fixed, so
+  that the systems do register the valence of interest; or a showing that
+  such placements reduce the practice's reach on net, the exposure
+  outweighing the sales.
 tags:
-- agency
-
+- society-and-governance
+- persuasion-and-influence
+- epistemology
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- distributed-agency
+- gamed-evaluators
+grounds:
+- CASE-tmppzjmm
+complements:
+- CLAIM-1726
+- CLAIM-713
+summary: >-
+  A6 §5 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), its candidate claim "Recruitment of epistemic resistance",
+  drawn from the owner's example at U5, filed as [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md). The
+  example is the owner's; the claim and its mechanism are A's. The premise
+  that targeting is blind to the valence of interest is A's assumption and
+  untested. The wording is A's (ChatGPT, at A6 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1726 CLAIM-713 — Proposed; the held neighbours -->
 
 # CLAIM-tmpnaxhb: Valence-blind targeting turns content that exposes a practice into inventory for it
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+The owner, U5: "a youtuber could make a video about how these scams work
+while their video promotes the same supplements in its ad breaks."
+
+A6 §5: "A viewer's concern about fraudulent supplements generates demand
+for investigative content. That investigative content creates advertising
+opportunities among people interested in supplements. The advertising
+infrastructure may not distinguish between interest motivated by
+attraction and interest motivated by opposition." Hence: "**Opposition to a
+commercial activity can be interpreted by the system as demand for
+exposure to that activity.**"
+
+A6 §7's candidate: "An organization that monetizes attention independently
+of its intentional significance can recruit activities directed against a
+harmful practice into the infrastructure that sustains that practice." A
+calls it "particularly distinctive. It goes beyond the familiar
+observation that platforms monetize outrage": "a system can fail to
+distinguish between the activity of a process and the purpose for which
+that activity is undertaken, and can allocate the consequences of that
+activity in opposition to its purpose."
+
+## Where the record stands
+
+[CLAIM-1726](CLAIM-1726.md) holds that agency can be recruited into eroding one's own
+autonomy; [CLAIM-713](CLAIM-713.md) that a moral commitment is exploitable by whoever
+controls what triggers it. Neither has this mechanism, a selection
+indifferent to the sign of the interest it sells.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+That the loop is common, or that it outweighs the exposure the content
+achieves: A6's diagram is captioned "Hypothesized feedback loop, not an
+established empirical finding." A6 §4 also grants platform countermeasures
+and creators' limited blocking controls. The open step is the premise
+itself; whether contextual targeting reads stance is an empirical matter
+the exchange does not settle.

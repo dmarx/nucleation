@@ -1,81 +1,147 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority'
-
+statement: >-
+  Where publishers and creators who select their own advertisers have
+  situated competence to judge them, authority over admission and exposure
+  to its consequences, their independent choices form a distributed
+  curation of commerce, quality assurance included; centralizing the
+  allocation of ad placement can displace that curation without removing
+  the knowledge, by separating situated evaluative competence from
+  authority over admission and favour, so that commercial fitness under
+  the intermediary's criteria substitutes for evaluation by the
+  communities whose influence is used
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A comparison holding advertisers and audiences fixed in which giving
+  publishers' or creators' situated judgment authority over admission adds
+  nothing, in misleading placements or in what is favoured, to what
+  centralized screening alone achieves (the strong result of A7 §12, failed);
+  or evidence that the historical regimes of publisher selection did not
+  meet the three conditions (competence, authority, exposure to
+  consequences), so that there was no distributed mechanism to displace.
 tags:
-- agency
-
+- society-and-governance
+- epistemology
+- economics
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- distributed-agency
+- organizational-normativity
+- gamed-evaluators
+uses:
+- TERM-200
+- TERM-202
+complements:
+- CLAIM-1528
+- CLAIM-1532
+- CLAIM-403
+summary: >-
+  A6 §2 and A7 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), A7's candidates A and B, recast under the owner's
+  U7 ("what if we reframe it as distributed curation?") by A8, whose §5
+  mechanism and §9 synthesis are folded in. The quality-assurance mechanism
+  is A's (A6 §2); the curation framing is the owner's. A7 §12 proposes its
+  test ([LEAD-tmprxbgv](../leads.d/LEAD-tmprxbgv.md)); A7 §10 grants that the literature "does not yet
+  establish the central causal hypothesis". The wording is A's (ChatGPT,
+  at A6 to A8 of the exchange "Contemporary Advertising Ecosystem");
+  adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1528 CLAIM-1532 CLAIM-1530 CLAIM-1420 CLAIM-1002 TERM-200 TERM-202 DISTINCTION-009 — Proposed; the held neighbours -->
 
 # CLAIM-tmpt3kjd: Centralized ad allocation keeps distributed knowledge of advertisers while displacing its authority
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A6 §2 introduced it: "Historically, the publisher's discretion over
+advertisers potentially served as a **distributed mechanism of commercial
+quality assurance**." "**The ecosystem contains the knowledge necessary to
+identify a scam but fails to give that knowledge governing authority.**"
+
+A7 states the hypothesis: "**the historical organization of advertising
+distributed responsibility for evaluating commercial claims across a
+network of relatively autonomous cultural institutions. Programmatic
+advertising can displace that distributed evaluative capacity without
+supplying a functionally equivalent replacement.**" Its §3: "This is a
+distinction between **distributed knowledge and distributed epistemic
+authority**." Its candidates:
+
+- A, relational quality assurance: "Repeated relationships between
+  producers, distributors and consumers can constitute distributed
+  quality-assurance infrastructure when the intermediaries possess
+  situated evaluative competence, authority over admission and exposure to
+  the consequences of their decisions."
+- B, displacement of epistemic governance: "Centralizing the allocation of
+  influence can impair organizational quality assurance without reducing
+  the knowledge available within the organization, by separating situated
+  evaluative competence from authority over admissibility."
+
+A7 §4 gives the mechanisms by which local screening could beat central
+screening against scams: situated knowledge, long-running relationships
+("The relationship becomes a kind of institutional memory"), reputational
+feedback, and diversity of evaluators. The last is [CLAIM-1420](CLAIM-1420.md)'s and
+[CLAIM-1002](CLAIM-1002.md)'s correlated failure applied to screening.
+
+## Under the owner's reframing
+
+The owner, U7: "what if we reframe it as distributed curation?" A8 accepts
+it as "more generative", because curation "accommodates both the positive
+and negative functions of advertising relationships" and is "closer to
+your original observation about the bidirectionality of patronage" (the
+owner's U3, [CLAIM-tmprihet](CLAIM-tmprihet.md)). In the record's terms, refusing a deceptive
+advertiser is quality assurance ([TERM-202](../terms.d/TERM-202.md)) at the publication's boundary,
+choosing one to favour is curation ([TERM-200](../terms.d/TERM-200.md)); the claim covers both.
+
+A8 §5 states the mechanism: "**commercial fitness can substitute for
+evaluation by the communities whose influence is being mobilized.**" "A
+supplement scammer no longer necessarily needs to persuade a knowledgeable
+health communicator that their product has merit. They need to pass the
+intermediary's eligibility mechanisms and compete successfully for
+advertising inventory."
+
+A8 §9's candidate synthesis is the general form: "Distributed curation is a
+mechanism through which an organization of heterogeneous perspectives
+collectively governs the distribution of influence and the development of
+its constituent processes. Intermediation can preserve the productive
+activities and evaluative capacities of those perspectives while
+displacing their authority over the allocation of influence, thereby
+reorganizing the selection pressures governing the development of the
+encompassing organization." Its last clause, the developmental one, has no
+support here; A8 §7 says establishing it "would require empirical
+investigation".
+
+## Where the record stands
+
+- That upstream assurance amortizes verification and is a commons is
+  [CLAIM-1528](CLAIM-1528.md) (A7 §5–6's "assurance burden" restates it without citing it).
+- That admission, credibility, uptake and authority over contributions are
+  separable is [CLAIM-403](CLAIM-403.md); this claim is a commercial case of authority
+  withheld from competence.
+- Hayek's dispersed knowledge, which A7 §11 invokes, is registered as a
+  work (Hayek, 1945, "The Use of Knowledge in Society").
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+That decentralized screening is better: A7 §9 argues for "**layered,
+polycentric quality assurance**, rather than unconditional
+decentralization", since "a single rejection by a competent central
+evaluator can protect everyone, whereas distributed systems may allow
+scammers to seek out permissive publishers". Nor that local curation is
+incorruptible: A8 §9 grants "Distributed curation is also susceptible to
+corruption, favoritism, conformity and capture", and the record holds
+favour exchange ([THEORY-852](../theory.d/THEORY-852.md)).
+
+## A later restatement (A35)
+
+A35 of the same exchange turns the claim into a design. Its "Distributed
+assurance integration": "Centralized enforcement can benefit from granting
+independently situated evaluative competence consequential authority over
+admission and allocation." Its "Mode D — Delegated independent curation":
+"Communities or professional associations maintain shared advertiser
+standards", for example "Medical educators might delegate advertiser
+screening to a medically competent organization", which "would avoid
+imposing the full burden of advertiser verification upon each individual
+creator." That is A7 §12's arrangement D, and A7 §9's layered,
+polycentric screening, as a remedy.

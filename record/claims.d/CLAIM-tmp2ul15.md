@@ -1,81 +1,94 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: "Programmatic allocation alienates the conferral a creator's work generates"
-
+statement: >-
+  A process can generate influence while another process holds the
+  authority to decide who receives it: under programmatic advertising the
+  creator still confers influence on advertisers through the audience and
+  standing its work built, but that conferral runs through a grant to the
+  intermediary rather than to the advertiser, so the production of social
+  authority is separated from the governance of its exercise, and what is
+  appropriated is the creator's capacity to confer influence, not its
+  capacity to produce
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that the influence an advertiser gains from placement beside a
+  creator's work owes nothing to the audience or standing that work built
+  (exposure that would come equally from any inventory of the same reach),
+  so that there is no conferral by the creator to alienate; or that the
+  creator's grant to the intermediary is itself a grant to each advertiser,
+  the creator governing who receives the influence as effectively as in a
+  negotiated sponsorship.
 tags:
-- agency
-
+- social-ontology
+- society-and-governance
+- economics
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- distributed-agency
+- rightful-power
+uses:
+- TERM-103
+- TERM-101
+complements:
+- CLAIM-552
+- CLAIM-690
+summary: >-
+  A5 §1 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), its candidate claim A ("Alienated conferral") and the
+  generalization closing A5, on the owner's U2 and U3. Stated in the
+  record's adopted vocabulary: conferral ([TERM-103](../terms.d/TERM-103.md)) is an effect, a grant
+  ([TERM-101](../terms.d/TERM-101.md)) a conferral through a maintained relation. Who rightly
+  allocates the influence a relationship produces is left open, as
+  [QUESTION-tmpp428a](../questions.d/QUESTION-tmpp428a.md). The wording is A's (ChatGPT, at A5 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
-
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-690 CLAIM-277 CLAIM-1252 TERM-181 — Proposed; the held neighbours A builds on -->
 
 # CLAIM-tmp2ul15: Programmatic allocation alienates the conferral a creator's work generates
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A5 §1: "Programmatic advertising can preserve the reciprocal **conferral**
+while removing the directly maintained relationship between the creator
+and advertiser, and removing reflective endorsement altogether." "The
+creator still confers influence upon the advertiser through the audience
+they have developed. But that conferral is mediated by a grant to the
+advertising intermediary, rather than necessarily by a grant to the
+advertiser itself." A names it "**The alienation of conferral from the
+authority to determine its recipients.**" and prefers it to calling the
+ad an involuntary endorsement: "The conferral is real even when the
+endorsement is absent."
+
+Candidate claim A: "A process can generate influence while another
+process acquires the authority to allocate that influence, separating the
+production of social authority from governance of its exercise." A
+builds it on [TERM-103](../terms.d/TERM-103.md), [TERM-101](../terms.d/TERM-101.md), [CLAIM-552](CLAIM-552.md) and [CLAIM-690](CLAIM-690.md).
+
+A5's closing generalization belongs here: "An organization can appropriate
+an agent's capacity to confer influence without appropriating the agent's
+capacity to produce. It can preserve creative freedom while undermining
+associational freedom." "The object of appropriation is not simply their
+labor or its product, but their capacity to confer influence upon others."
+The second sentence is [TERM-tmp138pf](../terms.d/TERM-tmp138pf.md)'s concept.
+
+A5 §2 adds a premise the claim needs and A does not supply: that the
+influence is the creator's to allocate. A grounds it on the earned-grant
+loop of [CLAIM-277](CLAIM-277.md) ("That influence is an emergent property of a
+relationship. It was neither purchased outright nor created by the
+advertising intermediary alone"), and then concedes that "it does not
+follow that any one of them is entitled to dispose of the resulting
+influence unilaterally". So the claim as filed is descriptive: authority
+over the recipients sits apart from the process that produced the
+influence. Whether that is a wrong waits on [QUESTION-tmpp428a](../questions.d/QUESTION-tmpp428a.md).
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+It does not say relational patronage was better: A5 §10 cites the
+record's own counterpoint, favour exchange between government advertisers
+and outlets ([THEORY-850](../theory.d/THEORY-850.md), [THEORY-852](../theory.d/THEORY-852.md)). It does not say the creator is
+censored or uncompensated: "The creator is not necessarily being censored,
+coerced into speech or deprived of compensation. Instead, the social
+efficacy of their activity is being partly governed on their behalf."

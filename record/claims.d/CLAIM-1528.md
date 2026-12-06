@@ -47,6 +47,7 @@ summary: >-
   account the record reads ([THEORY-1839](../theory.d/THEORY-1839.md)). "Submitting a paper is
   simultaneously an act of production and an act of consumption." The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1530 — Proposed; cited in the note of 2026-12-06 -->
 
 <!-- inactive-ok-file: CLAIM-1530 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1216 THEORY-1839 — Proposed, Deferred or Skimmed; the held entries it names -->
@@ -82,3 +83,23 @@ That pooling is inevitable. Records that tell reliable producers apart
 (provenance, track records, [CLAIM-277](CLAIM-277.md)'s earned grants) are what keep the
 diligent from paying for the rest; the claim is about what happens
 without them.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §5–6
+
+A7 §5–6 (ChatGPT) restates this claim for the distribution of ads,
+citing only the owner's CLAIM-1530: "One medical editor reviewing an
+advertisement could potentially protect a hundred thousand readers from
+each having to review it independently. The editor's assurance work
+functions as a shared epistemic resource." "**The disappearance of an
+institutional screening mechanism can produce an enormous multiplication
+of downstream verification costs, even when the commercial transaction
+itself becomes more efficient.**" "This extends the
+assurance-burden-displacement hypothesis from the production of artifacts
+to their distribution." A7's candidate C, "Assurance burden
+multiplication", is held here and is not filed separately. A7 §6 adds
+that displaced work shows up "as either increased downstream labor or
+decreased assurance", since most consumers would not verify, and an
+accounting C_social = C_transaction + C_assurance + C_verification +
+C_harm + C_remediation, its numbers ("10 hours" against "2,500 hours")
+"hypothetical numbers, not measured estimates". A new domain for the
+claim; no change proposed.

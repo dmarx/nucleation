@@ -110,6 +110,7 @@ summary: >-
   it holds. Interpretive. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CASE-264 ARG-110 TERM-124 TERM-123 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: CLAIM-671 CLAIM-428 CLAIM-603 CLAIM-669 CASE-256 CASE-257 TERM-083 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
 <!-- inactive-ok-file: LIT-2531 until 2027-02-13 — Unavailable; Goodin, whose principle the obligation clause is conditional on; ask again whether a lawful copy has appeared -->
@@ -279,3 +280,18 @@ should name joint action is for the owner. A54's sketch is a stipulation,
 not a case built like [CASE-264](../cases.d/CASE-264.md). No change of status, statement or
 relations. The note is the assistant's (Claude, in this session),
 relaying A's text.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §5
+
+A5 §5 (ChatGPT) applies the claim, with CLAIM-603, to creators and ad
+platforms: "The important point from CLAIM-690 is that the platform's
+reciprocal dependence on creators does not necessarily give creators
+meaningful authority over the relationship. YouTube needs creators.
+Creators need YouTube. Yet the distribution of control over the terms of
+that dependence may be highly asymmetric." "This distinguishes reciprocity
+as an economic fact from reciprocity as a governance relationship." "The
+issue is not outsourcing. It is whether the outsourcing arrangement
+preserves the capacity to govern its terms." Read correctly. A's
+five-stage path (beneficial specialization, capability substitution,
+dependency formation, asymmetric governance, reduced capacity for
+renegotiation) is asserted, not shown. No change proposed.

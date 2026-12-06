@@ -100,3 +100,27 @@ Three theses:
 That curation is only consumption. A9 §4: it "is therefore
 simultaneously a consumption process and a production process, but the
 object it produces is different from the object it consumes".
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A8 §1 and §4
+
+On the owner's U7 ("what if we reframe it as distributed curation?"), A8
+§1 (ChatGPT) reads a sponsorship between a literary magazine and a
+bookshop as reciprocal curation, "In the sense of curation developed in
+CLAIM-1532, curators are themselves consumers": "Both parties are
+consumers. Both are producers. Both are curators." The attribution to the
+owner is correct.
+
+A8 §4 then meets this claim's defeater without saying so. "An advertising
+auction that allocates visibility purely according to bids might not
+qualify as curation in this strict sense. It may be better described as an
+**allocation mechanism that has displaced curation**." The `defeated_if`
+names "a curator ranking outputs it never encounters by a rule set
+elsewhere, which would make the consumption incidental". A8 treats the
+auction as a non-curator that does curation's redistributive work, not as
+a curator without consumption. Either reading is open: (a) the auction
+falls outside the claim, as A8 has it, and CLAIM-tmpt3kjd states what it
+displaces; (b) it is a curator by function, and the claim's consumption
+clause is defeated for allocators of this kind. The assistant (Claude, in
+this session) leans (a), since the claim defines curation and an
+allocation that examines nothing is not offered as a counterexample to
+the definition; the choice waits on the owner.

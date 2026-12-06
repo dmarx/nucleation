@@ -91,3 +91,27 @@ of quality, so that only the quality itself is common to all of them.
 ## Note of 2026-12-05: Krier (2026), read
 
 A parallel, no edge. Krier (2026), read in full ([NOTE-tmp399dn](../notes.d/NOTE-tmp399dn.md)), argues for model diversity on the same ground in another domain: "a monoculture (Bommasani et al., 2022) of base models will share correlated blind spots and biases that adversaries can easily leverage" (p.12), and multiple lineages can "cross-examine outputs" (p.13). The claim's mechanism, that gaming pays against one target, supports his argument; his gives no evidence on rankings.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A7 §4, §9 and A8 §7
+
+A7 (ChatGPT) applies the claim's correlated failure to ad screening,
+without citing it. §4: "Centralized screening, by contrast, can introduce
+correlated failure modes. If a particular form of deception passes a
+widely used screening mechanism, it may gain access to a very large
+population of audiences." §9's model compares one shared evaluator that
+passes a deceptive advertiser with probability p against n independent
+evaluators that all pass it with probability p^n: "the expected fraction
+of publications admitting the advertiser is identical in both
+arrangements. But the distribution of failures differs dramatically." A
+gives the converse: "a single rejection by a competent central evaluator
+can protect everyone, whereas distributed systems may allow scammers to
+seek out permissive publishers", and concludes for "**layered, polycentric
+quality assurance**". The model measures universal admission, as its
+caption says, not reach; an advertiser needs only some permissive
+publishers, which the claim's plurality remedy must also answer.
+
+A8 §7 adds the selection side, as the claim's monoculture does: "A
+business can become more successful by becoming valuable to a network of
+independently evaluating relationships. Alternatively, it can become
+successful by becoming particularly effective at satisfying a centralized
+allocation mechanism." Filed under CLAIM-tmpt3kjd. No change proposed.

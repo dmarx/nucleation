@@ -52,6 +52,7 @@ summary: >-
   granted "jurisdiction over an insufficiently bounded domain" ([TERM-181](../terms.d/TERM-181.md),
   [CLAIM-1400](CLAIM-1400.md)). How far the analogy carries is [ARG-264](../arguments.d/ARG-264.md).
 ---
+<!-- inactive-ok-file: TERM-181 CLAIM-1443 CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1808 CLAIM-1810 LIT-3524 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-1257 CLAIM-656 CLAIM-1287 CLAIM-1268 — Proposed; the owner's and A's held neighbours -->
@@ -205,3 +206,18 @@ An analogy with the opposite valence, no edge. Krier (2026), read in full ([NOTE
 Corroborates ([THEORY-tmpsqwgc](../theory.d/THEORY-tmpsqwgc.md), [NOTE-tmpdoxzt](../notes.d/NOTE-tmpdoxzt.md)). Drexler's threat model is this claim's: engagement-optimized social media and recommenders "aren't misaligned agents pursuing their own goals, they're systems doing what they were selected to do, optimizing for human-defined metrics ... yet still causing harm", "perhaps more insidious, because harms come from successfully optimizing for metrics we chose". The wording is the assistant's (Claude, in this session).
 
 <!-- inactive-ok-file: THEORY-tmpsqwgc — Proposed or Deferred; the Drexler reading and the entries this note names -->
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §4 and A6 §4
+
+A5 §4 (ChatGPT) cites this as "an existing owner-authored thesis", with
+TERM-181, CLAIM-1443 and CLAIM-1704, attributions correct. It applies the
+claim to ad optimization: "The advertising example is particularly useful
+because the objective of the optimizer is not inherently objectionable."
+"The question is what that objective is permitted to govern." Its table
+gives six domains the objective acquires (economic, aesthetic,
+associational, reputational, attentional, developmental) and names "a
+particular form of **jurisdictional expansion into associational
+governance**": "The legitimacy of optimizing the price of an advertising
+placement does not itself establish the legitimacy of optimizing the
+identity of a creator's commercial associates." A6 §4 cites the claim
+again for scam ads. A new case of the claim, not a change to it.

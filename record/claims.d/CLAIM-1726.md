@@ -32,6 +32,7 @@ summary: >-
   autonomy, intention and sovereignty. The wording is A's; adopting it is
   the owner's call.
 ---
+<!-- inactive-ok-file: TERM-248 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1521 CLAIM-545 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1726: Agency can be recruited into the erosion of autonomy: a person can act intelligently and deliberately within an arrangement whose governance of their activity lies elsewhere
@@ -56,3 +57,17 @@ autonomy at stake; the cost asymmetry filed in the pull request filing the turns
 interruptions compose.
 
 The wording is A's; adopting it is the owner's call.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §9 and A6 §5
+
+A5 §9 (ChatGPT) applies the claim to creators: "The creator can remain
+highly autonomous in the production of individual artifacts while losing
+autonomy over the larger organization within which that production
+becomes effective." "A creator might retain executive authority while
+surrendering substantial regulatory and constitutional authority." The
+executive, regulatory and constitutional levels are TERM-248's three kinds
+of authority, which A cites but does not credit for the table. A6 §5
+cites the claim for the recruitment of epistemic resistance, filed as
+CLAIM-tmpnaxhb, which names a mechanism this claim lacks: a selection
+blind to whether interest is attraction or opposition. No change
+proposed.
