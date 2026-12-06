@@ -6,50 +6,50 @@ tags:
 - record
 date: '2026-12-06'
 summary: >-
-  At the owner's instruction of 2026-12-06 ("we should change ADR-104
+  At the owner's instruction of 2026-12-06 ("we should change [ADR-104](ADR-104.md)
   (probably a supersession) to take citations seriously instead of brushing
-  them off like this"), this decision supersedes ADR-104. A CLAIM or ARG is
+  them off like this"), this decision supersedes [ADR-104](ADR-104.md). A CLAIM or ARG is
   a member of a work when the manuscript, or a passage A explicitly offers for
   it, states its proposition, uses it as a step, or cites it, in the text, a
   reference list, a provenance table or a section's anchor list. A citation is
   rebutted only by reading that shows it mispaired: the cited entry does not
   hold what the passage draws on it for. A rebuttal is written on the entry,
-  not left as silence. What ADR-104 decided otherwise stands: the work
+  not left as silence. What [ADR-104](ADR-104.md) decided otherwise stands: the work
   capability-restraint-relational-freedom, membership by statement or use,
   passages offered for the manuscript, and the line as no condition. The first
   application adds 30 memberships across three works: the 27 entries A33 and
-  A46 anchor for political-economy-of-alignment, CLAIM-354 and CLAIM-684 for
-  capability-restraint-relational-freedom, and CLAIM-354 for
-  cost-structure-of-possibility. Rejected: keeping ADR-104's rule; counting a
+  A46 anchor for political-economy-of-alignment, [CLAIM-354](../claims.d/CLAIM-354.md) and [CLAIM-684](../claims.d/CLAIM-684.md) for
+  capability-restraint-relational-freedom, and [CLAIM-354](../claims.d/CLAIM-354.md) for
+  cost-structure-of-possibility. Rejected: keeping [ADR-104](ADR-104.md)'s rule; counting a
   citation unconditionally, mispairings included; and typed membership.
 ---
-<!-- inactive-ok-file: ADR-104 ADR-106 ADR-169 ADR-152 ADR-tmpq7oos CLAIM-545 CLAIM-656 CLAIM-732 CLAIM-1286 CLAIM-1334 CLAIM-1375 CLAIM-1398 CLAIM-1430 CLAIM-1453 CLAIM-1502 CLAIM-1506 CLAIM-1516 CLAIM-1522 CLAIM-1525 CLAIM-1527 CLAIM-1540 CLAIM-1561 CLAIM-1597 CLAIM-1608 CLAIM-1615 CLAIM-1649 CLAIM-1704 CLAIM-684 CLAIM-363 CLAIM-670 — Proposed; members named in the first application, or the decisions and entries ADR-104's reasons turned on, cited whatever their standing -->
+<!-- inactive-ok-file: ADR-104 ADR-169 ADR-152 ADR-tmpq7oos CLAIM-545 CLAIM-656 CLAIM-732 CLAIM-1286 CLAIM-1334 CLAIM-1375 CLAIM-1398 CLAIM-1430 CLAIM-1453 CLAIM-1502 CLAIM-1506 CLAIM-1516 CLAIM-1522 CLAIM-1525 CLAIM-1527 CLAIM-1540 CLAIM-1561 CLAIM-1597 CLAIM-1608 CLAIM-1615 CLAIM-1649 CLAIM-1704 CLAIM-684 CLAIM-670 — Proposed; members named in the first application, or the decisions and entries ADR-104's reasons turned on, cited whatever their standing -->
 
 # ADR-tmpwc5v5: A citation is membership: an entry a manuscript cites is a member of its work unless reading shows the citation mispaired
 
 ## Context
 
-ADR-104 set the rule every work since has followed (ADR-106, ADR-152,
-ADR-169, ADR-tmpq7oos): a CLAIM or ARG is a member when the manuscript, or a
+[ADR-104](ADR-104.md) set the rule every work since has followed ([ADR-106](ADR-106.md), [ADR-152](ADR-152.md),
+[ADR-169](ADR-169.md), [ADR-tmpq7oos](ADR-tmpq7oos.md)): a CLAIM or ARG is a member when the manuscript, or a
 passage A explicitly offers for it, states the entry's proposition or uses it
 as a step. "A citation in the provenance table, with no use in the text, does
-not count." Its reasons were CLAIM-354, which A49's provenance table cites
-and whose text supplies "only §1's hedge", CLAIM-684, whose rising burden of
+not count." Its reasons were [CLAIM-354](../claims.d/CLAIM-354.md), which A49's provenance table cites
+and whose text supplies "only §1's hedge", [CLAIM-684](../claims.d/CLAIM-684.md), whose rising burden of
 justification A49 cites and does not argue, and the table's mispairings:
-CLAIM-363 and CLAIM-670 were paired with works neither cites.
+[CLAIM-363](../claims.d/CLAIM-363.md) and [CLAIM-670](../claims.d/CLAIM-670.md) were paired with works neither cites.
 
-Applying the rule to political-economy-of-alignment (ADR-tmpq7oos) left out 28
+Applying the rule to political-economy-of-alignment ([ADR-tmpq7oos](ADR-tmpq7oos.md)) left out 28
 entries cited only in the "Nucleation anchors" lists that close the sections
 of A33 and A46. Those drafts are outlines: a section is a heading and two or
 three sentences, and the anchor list says what it would argue from. Reading
-one showed the exclusion wrong: A33 §8's list names CLAIM-656, and §8.3
+one showed the exclusion wrong: A33 §8's list names [CLAIM-656](../claims.d/CLAIM-656.md), and §8.3
 states it. The owner, on the assistant's account of the exclusion, chose to
-read the anchored sections and added: "we should change ADR-104 (probably a
+read the anchored sections and added: "we should change [ADR-104](ADR-104.md) (probably a
 supersession) to take citations seriously instead of brushing them off like
 this."
 
 The rule had the burden backwards. A citation is the author saying the
-passage draws on the entry. ADR-104 asked the record to confirm that claim
+passage draws on the entry. [ADR-104](ADR-104.md) asked the record to confirm that claim
 from the text before believing it, and treated silence in the text as
 refutation. In a full manuscript the text often settles it; in an outline it
 cannot, and in either a hedge or a premise left unargued is still a use. A
@@ -58,11 +58,11 @@ for its burden rule without arguing it rests on that claim more, not less.
 
 ## Decision
 
-- **ADR-104 is superseded.** What it decided otherwise stands and is restated
+- **[ADR-104](ADR-104.md) is superseded.** What it decided otherwise stands and is restated
   here: the work capability-restraint-relational-freedom; membership is of a
   CLAIM or ARG; a passage A explicitly offers for the manuscript counts and one
   that only extends the discussion does not; joining a work adds no line; and
-  membership says nothing of status (ADR-032).
+  membership says nothing of status ([ADR-032](ADR-032.md)).
 - **Membership.** A CLAIM or ARG is in a work when the manuscript, or a
   passage offered for it, does any of three things:
   - states the entry's proposition, in any wording;
@@ -80,43 +80,43 @@ for its burden rule without arguing it rests on that claim more, not less.
   whose use the passage does not show is a member, marked in the decision's
   table as "use not visible", which is a question for the manuscript, not a
   reason to drop the entry.
-- **Inherited by the works built on ADR-104.** ADR-106, ADR-152, ADR-169 and
-  ADR-tmpq7oos followed ADR-104's rule; from now on their membership follows
+- **Inherited by the works built on [ADR-104](ADR-104.md).** [ADR-106](ADR-106.md), [ADR-152](ADR-152.md), [ADR-169](ADR-169.md) and
+  [ADR-tmpq7oos](ADR-tmpq7oos.md) followed [ADR-104](ADR-104.md)'s rule; from now on their membership follows
   this one.
 
 ## First application
 
-**political-economy-of-alignment** (ADR-tmpq7oos). The 27 entries A33 and A46
+**political-economy-of-alignment** ([ADR-tmpq7oos](ADR-tmpq7oos.md)). The 27 entries A33 and A46
 anchor and their text does not cite. Each was read against its whole
 numbered section, which the anchor list closes. None is mispaired.
 
 | Draft | Section | Members | Reading |
 |---|---|---|---|
-| A33 | §2, agency, autonomy, capability and standing | CLAIM-545 | autonomy as "effective participation in governing the organization of that activity" |
-| A33 | §3.1, §3.2 | CLAIM-1430 | realized consumption governing investment; feedback "need not represent the significance of activities that failed to occur" |
-| A33 | §5, §5.1, §5.2 | CLAIM-552, CLAIM-1502, CLAIM-1527 | whether "independently developed evaluations acquire authority over the distribution of influence"; §5.1 is nearly CLAIM-1527's wording, "what it notices, remembers, investigates" |
-| A33 | §8.3, §8.4 | CLAIM-1522, CLAIM-1525, CLAIM-1286 | selection "according to their ability to elicit consumption"; §8.4, "impoverished without containing false statements", is CLAIM-1286 |
-| A33 | §9.3 to §9.5 | CLAIM-1540, CLAIM-1453 | evaluation under delegated production and journalism as one problem; §9.5's "Nucleation's own research apparatus" as design case |
-| A33 | §10.2 | CLAIM-1561 | "the temporary suppression of communication" against "the non-reproduction of investigative competence", which funding alone does not reverse |
-| A33 | §17 | CLAIM-679, CLAIM-1246, CLAIM-732, CLAIM-099 | §17.1 reconfiguration slack; §17.4 the cost of waiting; §17.3 "improving one component in isolation need not improve the whole"; §17.5 sustaining an arrangement against preserving routes to others |
-| A46 | §2.1 to §2.3 | CLAIM-1398, CLAIM-1375, CLAIM-1334, CLAIM-1704 | the paperclip maximizer as institutional; §2.2's table is CLAIM-1375's four failures; an objective's legitimacy against the authority exercised in pursuing it |
-| A46 | §9 | CLAIM-1502, CLAIM-1516, CLAIM-1506, CLAIM-418 | artifact reproduction against organizational reproduction; a creator's community, its centralities and the platform's levers over it |
-| A46 | §9 | CLAIM-403 | use not visible: §9's outline does not reach the stages of epistemic inclusion |
-| A46 | §13 | CLAIM-1597, CLAIM-1608, CLAIM-1615, CLAIM-1649 | §13's opening is CLAIM-1597; §13.2 is CLAIM-1608; §13.1, "no determinate preference for the assistant to recover", is CLAIM-1615 and CLAIM-1649's prediction against authorization |
+| A33 | §2, agency, autonomy, capability and standing | [CLAIM-545](../claims.d/CLAIM-545.md) | autonomy as "effective participation in governing the organization of that activity" |
+| A33 | §3.1, §3.2 | [CLAIM-1430](../claims.d/CLAIM-1430.md) | realized consumption governing investment; feedback "need not represent the significance of activities that failed to occur" |
+| A33 | §5, §5.1, §5.2 | [CLAIM-552](../claims.d/CLAIM-552.md), [CLAIM-1502](../claims.d/CLAIM-1502.md), [CLAIM-1527](../claims.d/CLAIM-1527.md) | whether "independently developed evaluations acquire authority over the distribution of influence"; §5.1 is nearly [CLAIM-1527](../claims.d/CLAIM-1527.md)'s wording, "what it notices, remembers, investigates" |
+| A33 | §8.3, §8.4 | [CLAIM-1522](../claims.d/CLAIM-1522.md), [CLAIM-1525](../claims.d/CLAIM-1525.md), [CLAIM-1286](../claims.d/CLAIM-1286.md) | selection "according to their ability to elicit consumption"; §8.4, "impoverished without containing false statements", is [CLAIM-1286](../claims.d/CLAIM-1286.md) |
+| A33 | §9.3 to §9.5 | [CLAIM-1540](../claims.d/CLAIM-1540.md), [CLAIM-1453](../claims.d/CLAIM-1453.md) | evaluation under delegated production and journalism as one problem; §9.5's "Nucleation's own research apparatus" as design case |
+| A33 | §10.2 | [CLAIM-1561](../claims.d/CLAIM-1561.md) | "the temporary suppression of communication" against "the non-reproduction of investigative competence", which funding alone does not reverse |
+| A33 | §17 | [CLAIM-679](../claims.d/CLAIM-679.md), [CLAIM-1246](../claims.d/CLAIM-1246.md), [CLAIM-732](../claims.d/CLAIM-732.md), [CLAIM-099](../claims.d/CLAIM-099.md) | §17.1 reconfiguration slack; §17.4 the cost of waiting; §17.3 "improving one component in isolation need not improve the whole"; §17.5 sustaining an arrangement against preserving routes to others |
+| A46 | §2.1 to §2.3 | [CLAIM-1398](../claims.d/CLAIM-1398.md), [CLAIM-1375](../claims.d/CLAIM-1375.md), [CLAIM-1334](../claims.d/CLAIM-1334.md), [CLAIM-1704](../claims.d/CLAIM-1704.md) | the paperclip maximizer as institutional; §2.2's table is [CLAIM-1375](../claims.d/CLAIM-1375.md)'s four failures; an objective's legitimacy against the authority exercised in pursuing it |
+| A46 | §9 | [CLAIM-1502](../claims.d/CLAIM-1502.md), [CLAIM-1516](../claims.d/CLAIM-1516.md), [CLAIM-1506](../claims.d/CLAIM-1506.md), [CLAIM-418](../claims.d/CLAIM-418.md) | artifact reproduction against organizational reproduction; a creator's community, its centralities and the platform's levers over it |
+| A46 | §9 | [CLAIM-403](../claims.d/CLAIM-403.md) | use not visible: §9's outline does not reach the stages of epistemic inclusion |
+| A46 | §13 | [CLAIM-1597](../claims.d/CLAIM-1597.md), [CLAIM-1608](../claims.d/CLAIM-1608.md), [CLAIM-1615](../claims.d/CLAIM-1615.md), [CLAIM-1649](../claims.d/CLAIM-1649.md) | §13's opening is [CLAIM-1597](../claims.d/CLAIM-1597.md); §13.2 is [CLAIM-1608](../claims.d/CLAIM-1608.md); §13.1, "no determinate preference for the assistant to recover", is [CLAIM-1615](../claims.d/CLAIM-1615.md) and [CLAIM-1649](../claims.d/CLAIM-1649.md)'s prediction against authorization |
 
-CLAIM-1502 is anchored in both drafts and counted once. With CLAIM-656 and
-CLAIM-tmp6qn48 (ADR-tmpq7oos, version 2), the work has 93 members, each also a
+[CLAIM-1502](../claims.d/CLAIM-1502.md) is anchored in both drafts and counted once. With [CLAIM-656](../claims.d/CLAIM-656.md) and
+[CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md) ([ADR-tmpq7oos](ADR-tmpq7oos.md), version 2), the work has 93 members, each also a
 member of organizational-origins-of-misalignment.
 
-**capability-restraint-relational-freedom** (ADR-104). CLAIM-354 and CLAIM-684,
-which ADR-104 named as cited in A49's provenance table and not used. CLAIM-354
+**capability-restraint-relational-freedom** ([ADR-104](ADR-104.md)). [CLAIM-354](../claims.d/CLAIM-354.md) and [CLAIM-684](../claims.d/CLAIM-684.md),
+which [ADR-104](ADR-104.md) named as cited in A49's provenance table and not used. [CLAIM-354](../claims.d/CLAIM-354.md)
 supplies §1's hedge that judgments "may remain incomplete or only partially
-comparable", a use. CLAIM-684 is cited for the burden rule §7 does not argue:
+comparable", a use. [CLAIM-684](../claims.d/CLAIM-684.md) is cited for the burden rule §7 does not argue:
 use not visible, and the manuscript rests on it unargued. The pairing errors
-ADR-104 cited (CLAIM-363, CLAIM-670) were errors in which works the table
+[ADR-104](ADR-104.md) cited ([CLAIM-363](../claims.d/CLAIM-363.md), [CLAIM-670](../claims.d/CLAIM-670.md)) were errors in which works the table
 paired with them; both claims were members already, and stay.
 
-**cost-structure-of-possibility** (ADR-106). CLAIM-354, which A43 lists in its
+**cost-structure-of-possibility** ([ADR-106](ADR-106.md)). [CLAIM-354](../claims.d/CLAIM-354.md), which A43 lists in its
 references only, glossed "Multidimensional freedom and organizational
 capability". The gloss names the claim's subject; §9 separates first-order
 capability from revision capacity without stating the dimensions. Use not
@@ -124,7 +124,7 @@ visible; not mispaired.
 
 ## Alternatives considered
 
-- **Keep ADR-104's rule.** It drops what an author cites whenever the text is
+- **Keep [ADR-104](ADR-104.md)'s rule.** It drops what an author cites whenever the text is
   too short to show the use, which is every outline, and it treats a hedge or
   an unargued premise as no use. The owner rejected it.
 - **A citation is membership unconditionally, mispairings included.** This
@@ -134,22 +134,22 @@ visible; not mispaired.
   same as this decision here, since the reading found no mispairing; it would
   differ only when one is found. The owner may prefer it.
 - **Typed membership** (cited, used, stated), as ChatGPT proposed in the
-  factorization (ADR-169). It would keep the distinction this decision
-  collapses, but it changes the scheme, not the vocabulary, and ADR-169 left
+  factorization ([ADR-169](ADR-169.md)). It would keep the distinction this decision
+  collapses, but it changes the scheme, not the vocabulary, and [ADR-169](ADR-169.md) left
   it for the owner. The "use not visible" marks in a decision's table carry
   the distinction for now.
 - **Count anchor lists only in outlines.** It would mend the case that
-  exposed the rule and leave the reasons ADR-104 gave untouched, though they
-  fail for full manuscripts too: CLAIM-354's hedge is a use in A49.
+  exposed the rule and leave the reasons [ADR-104](ADR-104.md) gave untouched, though they
+  fail for full manuscripts too: [CLAIM-354](../claims.d/CLAIM-354.md)'s hedge is a use in A49.
 
 ## Consequences
 
 - Thirty memberships are added: 27 in political-economy-of-alignment, each
-  with organizational-origins-of-misalignment by ADR-tmpq7oos's rule, two in
+  with organizational-origins-of-misalignment by [ADR-tmpq7oos](ADR-tmpq7oos.md)'s rule, two in
   capability-restraint-relational-freedom and one in
   cost-structure-of-possibility.
 - **The other works are not swept yet.** Every work whose first application
-  set a cited entry aside under ADR-104 ("near but not members" in its
+  set a cited entry aside under [ADR-104](ADR-104.md) ("near but not members" in its
   curation entry, where the reason was citation without use) has members to
   add. This pull request adds only the three cases named; a sweep of the
   remaining works' curation entries and manuscripts is open for the owner,
