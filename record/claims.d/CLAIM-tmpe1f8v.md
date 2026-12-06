@@ -102,3 +102,29 @@ value of what interrupts. It gives no measurement: the size of the
 resumption cost, and whether it grows at the collective scale as A says,
 are empirical. Where resumption fails, the cost is not additive at all:
 the pursuit is lost, which A35's model leaves out.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §IV and §XVII, and A46 §5.1
+
+The summary names A23 and A46 among the restatements; these are the
+passages. A23 §IV (exchange l.7374-7394), at the owner's U18 on
+advertising in LLM products, carries the claim into an assistant that
+knows the user's context: "A commercially motivated process can identify
+opportunities to introduce competing activities at relevant moments.
+Even separately displayed advertising can create this conflict without
+influencing the answer itself. The advertisement does not need to
+persuade the user to abandon their pursuit. It need only offer a
+sufficiently attractive alternative to the activity they were about to
+perform." "The user may have to reconstruct context, recover
+motivational precedence and resume the original activity. The advertiser
+receives the benefit of recruiting attention. The user bears the cost of
+reorganizing it." That is the claim, faithfully, with one addition,
+timing: an interrupter that knows the pursuit can choose the moment. A23
+§XVII's first test is the claim's (l.7922): "Separate ads interfere with
+sustained pursuit | Compare interruption, resumption costs and task
+completion under matched answers with and without advertising", close to
+LEAD-348's measurement and LEAD-tmp4hznt's comparison. A46 §5.1
+(l.15529-15533), on the owner's U32, keeps it as a section of the
+manuscript sketch, "Interruption as an organizational externality": "An
+advertisement purchases an interruption without necessarily bearing the
+cognitive or organizational costs of resuming the interrupted activity."
+No change proposed.

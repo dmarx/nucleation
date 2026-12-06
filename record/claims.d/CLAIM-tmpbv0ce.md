@@ -101,3 +101,30 @@ distribution of political commitments."
 It does not say that organized interests are malign, or that dispersed
 publics cannot organize. It names a difference in capacity that
 CLAIM-tmph55ee's environmental short-circuiting widens.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A25 §3 and §14
+
+The summary names A25 among the restatements; these are the passages.
+A25 §3 (exchange l.8105-8130), at the owner's U19 on campaign finance
+and dark money, "Political financing as the unequal distribution of
+sustained pursuit", sets a "Distributed electorate" against a
+"Concentrated political interest": "Attention fluctuates with
+circumstances | Employs personnel to sustain attention", "Depends upon
+independent investigation | Can commission dedicated research",
+"Struggles to maintain resolve across election cycles | Can maintain
+objectives across election cycles". It ties the asymmetry to CLAIM-344,
+which it cites: "Money purchases more than influence. It purchases some
+of the organizational conditions necessary for maintaining resolve." In
+bold: "Moneyed interests can institutionalize their resolve while the
+institutions supporting distributed democratic resolve become
+economically fragile." A25 §14 (l.8476-8478) proposes it as a candidate,
+"Political financing as institutionalized resolve": "Economic resources
+can sustain the governing significance of an organized interest's
+objectives across changes in public attention, producing asymmetries in
+sustained pursuit independently of differences in the strength of
+underlying commitments." That is the claim applied to political finance,
+faithfully, with money as the organized interest's means of sustained
+pursuit; the candidate's last clause is the claim's "not only of
+persuasive power" put as commitments held equal. A25 §13 limits it: "It
+does not require money to reliably determine election outcomes." It
+extends the claim to a domain and is not refiled. No change proposed.

@@ -149,3 +149,19 @@ acquire governing significance through the informed grants of others,
 rather than requiring it to become a successful attention-economy
 participant." That bears on CLAIM-tmpww0q3, another segment's entry. The
 claim is unchanged.
+
+A23 §II (exchange l.7298-7316), at the owner's U18 on advertising in LLM
+products, cites the claim for an assistant: "The assistant potentially
+exercises all five kinds of curatorial centrality identified in
+CLAIM-1516". Its table gives Exposure ("Determines which sources and
+alternatives are encountered"), Affective, Evaluative, Developmental and
+Governance ("Determines which evaluations become consequential in
+action"), and "Commercial influence over such a system could potentially
+propagate through all five dimensions." It applies the five as the claim
+first stated them and omits the claim's revision (A24 §10 of the earlier
+exchange): they are kinds of effect one node has, and only governance
+centrality is where grant applies, the others being conferral at most.
+Read with the revision the table still stands, since one assistant can
+have all five kinds of effect. A's next line, "none of this requires the
+model to communicate false information", is CLAIM-tmp0dwr1's point, not
+this claim's. The claim is unchanged.

@@ -103,3 +103,22 @@ accounting C_social = C_transaction + C_assurance + C_verification +
 C_harm + C_remediation, its numbers ("10 hours" against "2,500 hours")
 "hypothetical numbers, not measured estimates". A new domain for the
 claim; no change proposed.
+
+A36 §8 (exchange l.12120-12153), at the owner's U25, restates the claim
+for a creator, again without citing it. A health educator who finds
+misleading supplement ads on their work "must now perform several kinds
+of work: investigate the advertisement, establish who is responsible,
+navigate reporting interfaces, communicate the problem to the platform
+and monitor whether it recurs. This is work they would not otherwise
+have needed to perform. The platform's allocation arrangement has
+introduced a demand upon the educator's regulatory capabilities." A
+likens it to "Nucleation's account of AI-generated contributions
+overwhelming code reviewers": "The party introducing candidate artifacts
+can impose verification costs upon the organization receiving them."
+That is CLAIM-1530's move of work and this claim's draw on the
+receiver's capacity, applied faithfully, with the receiver a publisher
+and the artifacts advertisements. A's feedback loop, in which exposing a
+scam draws an audience that becomes inventory for similar advertisers,
+is captioned "a hypothetical feedback mechanism, not an established
+causal pattern across Google properties"; LEAD-tmpp6ae9 carries it. No
+change proposed.

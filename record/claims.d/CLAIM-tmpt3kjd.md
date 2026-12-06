@@ -145,3 +145,25 @@ screening to a medically competent organization", which "would avoid
 imposing the full burden of advertiser verification upon each individual
 creator." That is A7 §12's arrangement D, and A7 §9's layered,
 polycentric screening, as a remedy.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A18 §II
+
+A18 §II (exchange l.5491-5544), at the owner's U15 ("tie it all together
+into an integrated synthesis"), restates the claim: "Programmatic
+advertising partially separates the generation of influence from
+authority over its allocation." "The original example of a YouTuber
+investigating fraudulent supplements while their video carries
+advertisements for those supplements captures this transformation. The
+creator's knowledge remains present. Their judgment remains intact. ...
+What has changed is the authority of their judgment over the commercial
+relationships their activity facilitates. The system has not eliminated
+distributed discernment. **It has partially decoupled discernment from
+the allocation of influence.**" The restatement is faithful and adds
+nothing to the claim. Its credit is missing. The section is headed "The
+displacement of distributed curation", the owner's U7 reframing ("what
+if we reframe it as distributed curation?"); "the original example" is
+the owner's U5 ("a youtuber could make a video about how these scams
+work while their video promotes the same supplements in its ad breaks");
+and the starting point, that creators now platform advertisers they
+would not endorse, is the owner's U3 (CLAIM-tmprihet). A18 credits none
+of them. No change proposed.

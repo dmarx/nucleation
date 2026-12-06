@@ -36,6 +36,7 @@ summary: >-
   candidate claim of the turn on attentional hijacking. The wording is
   A's; adopting it is the owner's call.
 ---
+<!-- inactive-ok-file: CLAIM-1821 — Proposed; cited in the note of 2026-12-06 on A21 §5 -->
 
 <!-- inactive-ok-file: CLAIM-tmphdsoh CLAIM-tmpw60tr CLAIM-1720 — Proposed or new; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-358 — Proposed, Rejected or new; entries this filing cites as open -->
@@ -80,3 +81,20 @@ assignments, scheduled review with follow-up reporting). The journalism
 reading goes to CLAIM-tmphdsoh; the generalization to commitments and
 claims is CLAIM-tmpw60tr. The pairing is an analogy in A's voice; no
 change proposed. The wording of the note is the assistant's (Claude, in this session); any change it proposes waits on the owner.
+
+A21 §5 (exchange l.6692-6720), at the owner's U17 on open source, cites
+this claim for a project. Open-source projects need "institutional
+realizations of resolve", among them "Issue trackers that retain
+questions independently of present attention" and "Architecture decision
+records that preserve the reasons for prior decisions"; "These are not
+merely administrative overhead. They are components of the project's
+distributed executive organization." "A well-maintained issue tracker
+allows a worthwhile possibility to survive without requiring immediate
+pursuit. It performs for a project something analogous to what
+Nucleation's research record is intended to perform for inquiry:
+**separating the persistence of significance from the exercise of
+present precedence.**" The use is faithful: it is the claim's mechanism
+with a project as the organization. A pairs it with CLAIM-1821, which it
+cites, for why the regulation is needed: "every additional contributor
+can introduce new possibilities". As with A19 §7, the project case is
+asserted, not shown. No change proposed.

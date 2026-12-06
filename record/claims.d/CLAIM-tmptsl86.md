@@ -96,3 +96,25 @@ That organizing the population is sufficient for authority, or that a
 union or cooperative will use it well. Nor that every substitutable
 contributor is owed bargaining power: what it is owed is a separate
 question (CLAIM-671, CLAIM-738).
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §16
+
+The summary names A21 among the restatements; this is the passage. A21
+§16 (exchange l.7137-7140), at the owner's U17 on open source, lists it
+as a candidate, "Asymmetric indispensability": "A population can be
+collectively indispensable to an organization while its constituent
+agents remain individually substitutable, so functional dependence need
+not confer reciprocal authority unless the population possesses
+mechanisms for organizing that authority." That is the claim,
+faithfully.
+
+CASE-tmpe4l5w, filed from A21 §8, illustrates the claim (its
+`illustrates` names it), with a difference its body records: its
+maintainer is not substitutable and still gains no say, "which suggests
+the missing mechanism is organization, not scarcity". So the case fits
+the claim's conclusion, that a whole's dependence does not by itself
+become authority, without the claim's condition of individual
+substitutability. If the case holds, the claim's narrowing to
+substitutable parts may be stronger than it needs; whether to widen it
+is the owner's call. No change proposed. The note is the assistant's
+(Claude, in this session).

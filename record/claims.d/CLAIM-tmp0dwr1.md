@@ -81,3 +81,35 @@ LEAD-tmpvv4uv would test it.
 
 A11: "The alternative questions are not necessarily better in every
 situation. Individual interventions can be genuinely valuable."
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §V and §XVIII.3
+
+A23 §V (exchange l.7396-7424), at the owner's U18 on advertising in LLM
+products, restates the claim for an assistant, again from CLAIM-1500:
+"Consider someone investigating why they feel exhausted. ... A
+hypothetically commercially biased system might disproportionately
+foreground problems with purchasable solutions." Its table pairs
+"Commercially realizable inquiry" with "Broader possible inquiry", from
+"Which productivity application should I use? | Why is my workload
+organized this way?" to "Which AI tool will solve this problem? | Should
+this problem be automated at all?" "The distinction is not that
+commercial solutions are necessarily inferior." "Over time, problems
+whose resolution supports commercial activity might acquire advantages
+in becoming legible, while problems requiring institutional reform,
+collective action, independent capability development or simply the
+absence of a purchase could receive less attention." And in bold:
+"Advertising inside inquiry infrastructure could influence not only
+which answers society receives, but which questions society learns to
+ask." A23 §XVIII.3 (l.7951-7952) proposes it as a candidate, "Commercial
+selection over the inquiry frontier": "Commercially governed epistemic
+assistance can privilege questions admitting commercially valuable
+realizations, independently of the factual accuracy of its answers."
+
+What it adds: the selection can act inside one person's inquiry, where
+an assistant interprets the question, not only in a public's encounter
+environment; and the candidate's last clause, that the selection does
+not depend on the answers being false, which A23 §II puts as "none of
+this requires the model to communicate false information". The case is
+hypothetical, as A says. It extends the claim and is not refiled. No
+change proposed. The note is the assistant's (Claude, in this session),
+relaying A's text.

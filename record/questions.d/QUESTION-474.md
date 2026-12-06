@@ -106,3 +106,20 @@ to affirmative approval of every advertisement." The burden falls on the
 creator to notice and veto, and the last part of the question, whether
 nonintervention may be read as authorization, is the owner's U3
 (CLAIM-tmprihet): audiences may read an unvetoed ad as endorsed.
+
+A36 §7 (exchange l.12102-12118), at the owner's U25 (creators as "a
+medium for platforming the message of advertisers"), draws the
+question's contrast as two rules: "An advertiser may use my work to
+acquire influence unless I discover and prohibit the relationship." and
+"An advertiser may use my work to acquire influence when the
+relationship satisfies criteria I have authorized." "The first imposes
+an ongoing monitoring burden on the publisher. The second permits the
+publisher to establish an affirmative policy and delegate its
+implementation." "The default rule determines who bears the cost of
+maintaining associational autonomy." That answers the question's middle
+part for this case: under the veto rule the burden falls on the
+publisher. A adds why it grows: "new advertisers and advertising
+creatives can be generated much faster than individual publishers can
+investigate them." LEAD-tmpe080o's arrangement B (publisher blocklists)
+against C (publisher-authorized allowlists) is the comparison with the
+rest held fixed. A applies the question faithfully; nothing changes.

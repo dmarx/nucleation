@@ -1,6 +1,6 @@
 ---
 status: Open
-title: 'Does the structure of the problem permit incremental reform'
+title: 'Does the structure of the problem permit incremental reform?'
 version: 1
 tags:
 - society-and-governance
@@ -20,7 +20,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1294 TERM-167 — Proposed; the conservatism claim and the term A30 cites -->
 
-# QUESTION-tmpwog1c: Does the structure of the problem permit incremental reform
+# QUESTION-tmpwog1c: Does the structure of the problem permit incremental reform?
 
 ## The question
 

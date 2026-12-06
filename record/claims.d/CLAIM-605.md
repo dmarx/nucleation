@@ -294,3 +294,21 @@ reconciliation (its section "What it reconciles") to reform, not a new thesis, a
 separate claim; it is recorded as a qualification in CLAIM-tmpgnq7h and CLAIM-tmp7y4mv. LEAD-tmp1wp8k
 would compare forms of assistance as this claim separates them. No change proposed. This note is
 the assistant's (Claude, in this session), relaying A's text.
+
+A23 §IX (exchange l.7659-7661), at the owner's U18 on advertising in LLM
+products, cites this claim with CLAIM-673: they "suggest why long-term
+capability development must become an explicit object of evaluation."
+"An assistant can perform extraordinarily well while its user becomes
+less capable of evaluating, replacing or governing it." The citation
+carries less than A gives it. This claim models a withdrawal deadline
+and the shape of an exit; it says nothing about evaluation. Read
+generously, it supplies a reason: under substitutive support, capacity
+decays while the support keeps the work done, and past the deadline
+withdrawal no longer restores it, so performance measured during support
+can hide a loss that becomes irreversible. That is a reason to measure
+capacity and not only performance; the step to "an explicit object of
+evaluation" is A's. A23 §XVII's fourth test is the measurement it would
+need: "Compare what users can independently understand, maintain and
+verify after different forms of assistance are withdrawn." A stretches
+the claim; no change proposed. This addition is the assistant's (Claude,
+in this session), relaying A's text.

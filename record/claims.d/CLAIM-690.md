@@ -295,3 +295,40 @@ preserves the capacity to govern its terms." Read correctly. A's
 five-stage path (beneficial specialization, capability substitution,
 dependency formation, asymmetric governance, reduced capacity for
 renegotiation) is asserted, not shown. No change proposed.
+
+A17 §8 (exchange l.5233-5267) and A18 §VII (l.5845-5871), at the owner's
+U14 ("relate to capability, dependency, and standing") and U15, join
+this claim to CLAIM-671 as a "dependency–responsibility inversion". A17
+§8: "As publishers lose independent sponsorship capabilities, their
+vulnerability to platform decisions may increase. ... Yet their
+effective leverage over the institutions governing those environments
+may simultaneously decrease." "The party that increasingly needs
+protection becomes decreasingly capable of securing it." "The economic
+and normative gradients can point in opposite directions." A18 §VII
+repeats it and keeps CLAIM-671's condition ("where an independently
+warranted normative principle grounds obligations in that
+vulnerability"); A17's curves are captioned "illustrative". This claim's
+last clause already holds the inversion at one moment: with the terms at
+an agent's discretion, the part has no hold, and the strengthened
+responsibility falls on that agent. A extends it over time: as
+discretionary dependence deepens, the two move apart together. A17 §13's
+third candidate, "An organizational transformation can simultaneously
+increase a party's vulnerability-grounded claims upon another agent and
+decrease its practical authority to make those claims consequential",
+drops CLAIM-671's condition, an independently justified principle, which
+A17 §8 and A18 §VII keep. CLAIM-tmptsl86 (collective indispensability
+with individual substitutability), filed from A17 §4, rests on this
+claim.
+
+A21 §13 (l.7061-7065), at the owner's U17 on open source, adds an option
+left unexercised: "The existence of a credible fork can constrain
+governing authorities even when nobody exercises it. This recalls the
+distinction between domination and actual interference. Power relations
+depend partly on the alternatives that participants could realize, not
+merely on the actions they are currently taking." That reads this
+claim's "able to withdraw" as a capacity, not an act: the part's hold on
+the terms comes from an exit it could take, so a fork it could not in
+practice realize gives none (TERM-tmpt6ba3, effective forkability). A
+gives no source for the republican premise. It is consistent with the
+claim and extends it. No change proposed. The additions of this note are
+the assistant's (Claude, in this session), relaying A's text.

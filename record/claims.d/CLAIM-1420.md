@@ -115,3 +115,20 @@ business can become more successful by becoming valuable to a network of
 independently evaluating relationships. Alternatively, it can become
 successful by becoming particularly effective at satisfying a centralized
 allocation mechanism." Filed under CLAIM-tmpt3kjd. No change proposed.
+
+A23 §VII.1 (exchange l.7484-7494), at the owner's U18 on LLM-mediated
+software development and OpenAI's interest in advertising, applies the
+claim's language-model turn to the choice of dependencies, without
+citing it: "Those relationships constituted a distributed curatorial
+ecology. LLM-mediated development increasingly delegates part of that
+selection to assistants. A small number of widely deployed models could
+therefore acquire substantial influence over which projects enter new
+software. This could create correlated selection pressures across
+otherwise independent development communities." It extends the claim
+from ranking pages to selecting packages: a few assistants recommending
+libraries are one ranking read by every project, so their errors and
+favours become correlated across projects. It is a hypothesis. A23
+§XVII's nearest test ("Compare generated dependency graphs under
+controlled commercial objectives, holding user requirements and
+technical adequacy fixed") measures commercial distortion, not
+correlation. No change proposed.

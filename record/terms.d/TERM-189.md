@@ -86,3 +86,23 @@ A16 §12 says these "remain substantive questions for the institution and
 those to whom it is answerable", and that "collective self-determination
 must be distinguished from collective authority to impose purposes on
 unwilling constituents or outsiders".
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A45 §14 and A46 §22
+
+A45 §14 (exchange l.15166-15196), on the owner's U31 ("relate our
+discussion to the problem of "alignment""), cites the term and tabulates
+the three reaches as its statement gives them, then applies them: "A
+YouTube community may become more successful at producing and
+distributing videos while losing control over its commercial
+relationships." "These are cases in which operational reach can expand
+while constitutional reach contracts." It adds a criterion in time: "An
+arrangement is not adequately aligned merely because its present
+behavior can be corrected. Its continued operation must also be
+evaluated according to whether correction remains possible in the
+future." A46 §22 (l.15992-16015), on the owner's U32, would make the
+term "the central criterion for evaluating institutional trajectories"
+and states the pathology: "Operational reach can expand while purposive
+and constitutional reach contract." Both use the term faithfully.
+CLAIM-tmp2ijiu, filed from A45, uses it. What the term leaves unsettled,
+who has standing and when a transformation is warranted, the exchange
+does not settle. The term is unchanged.
