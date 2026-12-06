@@ -106,3 +106,23 @@ early, and [CLAIM-443](CLAIM-443.md)'s learned prior over who governs.
 [CLAIM-276](CLAIM-276.md) says the three quantities can move apart; this claim says why
 selection would move them apart: it acts on fitnesses other than the
 evidential one. It rests on [CLAIM-1559](CLAIM-1559.md)'s selection.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §6
+
+<!-- inactive-ok-file: CLAIM-1530 CLAIM-1436 — Proposed; the entries this note of 2026-12-06 names -->
+
+A13 §6 (A's voice, on the owner's U10) sets investigation against
+propaganda as two optimization problems: "An investigator must accommodate
+the constraints imposed by the object of inquiry. A propagandist can
+prioritize the effect of a communication upon its recipients. ... It can
+be a battle between production constrained by truth-seeking and
+production selected for motivational efficacy." That is this claim's
+divergence of epistemic and motivational fitness, applied to whole
+productions in an attention market. It is held here and not refiled.
+
+A13 does not cite this claim. It cites CLAIM-1530 for the verification
+burden. CLAIM-1530 concerns language models moving the work of showing a
+problem solved from producer to reviewer, so A's use is an analogy beyond
+its scope. The nearer held claim is CLAIM-1436: "producing a claim costs
+less than checking it", flooding and firehose propaganda among its cases.
+The claim is unchanged.

@@ -297,3 +297,42 @@ pursuit and consummatory processes apart from the dissociations they are
 invoked to explain, since [TERM-072](../terms.d/TERM-072.md) and [TERM-104](../terms.d/TERM-104.md) both leave individuation
 open ([QUESTION-276](../questions.d/QUESTION-276.md)). Its overlap clause and its relapsing addict also stand
 on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), which are not held.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §1, U11 and A14
+
+<!-- inactive-ok-file: CLAIM-447 CLAIM-1522 CLAIM-1484 — Proposed; the entries this note of 2026-12-06 names -->
+
+**Alternative (b).** Filed beside alternative (a), DISTINCTION-tmp4ara4.
+The owner chooses between them.
+
+A13 §1 (A's voice) restates this claim accurately: "Wanting: the
+significance of something relative to a pursuit process. Liking: the
+significance of something relative to a consummatory process". It reads
+CLAIM-438 as identifying wanting "with the motivational ordering that
+acquires control precedence". It then carries the distinction to the
+attention economy, which CLAIM-1522 and CLAIM-1484 already hold.
+
+The owner's U11 calls this "reading the wanting/liking thing a bit
+incorrectly": "I want to be healthy, but I like junk food. ... my
+opportunity to engage my endorsed pursuit process is short circuited by
+the immediacy of availability of options that I'm predisposed to
+consume." That is filed as CLAIM-tmph55ee, in the owner's voice.
+
+A14 concedes, saying "I was identifying wanting too closely with the
+pursuit that actually acquires control precedence". That concession puts
+the error in the wrong place. The reading A14 disowns is this claim's own,
+and CLAIM-438's (Active).
+
+Read as a revision, U11 would have this claim's 'wanting' name the
+endorsed pursuit (model-based, in CLAIM-447's terms). Incentive salience
+would move to the side of 'what one is predisposed to consume', together
+with 'liking'. The proposed change, which waits on the owner:
+
+- restate 'wanting' as salience relative to an endorsed pursuit process;
+- add cue-triggered pursuit as a third salience beside wanting and liking;
+- review CLAIM-438, whose 'wanting' is incentive salience, for the same
+  vocabulary.
+
+Nothing in this claim is changed by this note. In the assistant's voice
+(Claude, in this session), on the owner's U11; adopting it is the owner's
+call.

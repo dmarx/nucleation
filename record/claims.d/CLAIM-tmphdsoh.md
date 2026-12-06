@@ -1,81 +1,111 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Journalism is a constituent process of collective volition, not only a product'
-
+statement: >-
+  Investigative journalism is part of a community's distributed perception
+  and one of the processes through which its sustained collective pursuits
+  (understanding its government, detecting abuse, holding institutions
+  accountable) are realized; as such it is evaluated by what it enables the
+  community to accomplish, through a division of labour in which most
+  members never consume its outputs, not by its consumption as a product;
+  freedom to communicate knowledge is then distinct from the capacity to
+  produce the knowledge that needs communicating, and journalism's decline
+  is both a symptom of consumption-oriented selection and an amplifier of
+  it
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that the accountability benefits attributed to investigative
+  journalism accrue only to those who consume it, so that its value is
+  exhausted by its consumption; or that communities that lose investigative
+  capacity keep their capacity to discover and act on abuses of power by
+  other means at no loss.
 tags:
+- society-and-governance
+- epistemology
 - agency
-
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- distributed-agency
+- organizational-normativity
+rests_on:
+- CLAIM-656
+complements:
+- CLAIM-1525
+- CLAIM-tmpldzw9
+grounds:
+- THEORY-1665
+summary: >-
+  A13 §5, A14 §6 and A15 §1-3 of the exchange "Contemporary Advertising
+  Ecosystem" (ChatGPT, 2026-12-06), on the owner's U10 ("relate to the
+  want-like distinction, the collapse of investigative journalism, and the
+  rise of authoritarianism") and U11 (CLAIM-tmph55ee). It merges A13's
+  "distributed political perception", A14's "constituent process of
+  collective agency" and A15's "instrument of collective volition". The
+  economics it rests on, that investigations' value falls to non-payers and
+  cannot be demanded before it exists, is the owner's CLAIM-656, which A13
+  restates without credit. The wording is A's (ChatGPT, at A13 to A15 of
+  the exchange "Contemporary Advertising Ecosystem"); adopting it is the
+  owner's call.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-656 CLAIM-1525 THEORY-1665 ARG-088 — Proposed; entries this filing cites as open -->
 
 # CLAIM-tmphdsoh: Journalism is a constituent process of collective volition, not only a product
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A13 §5 lists what investigative journalism does: "Journalism pools the
+labor required to make such activity legible", under the headings
+legibility, discrimination, salience, conferral, coordination, memory and
+reflexivity. "**Freedom to communicate knowledge is distinct from the
+capacity to produce the knowledge that needs communicating.**"
+
+A14 §6, after the owner's U11: "This is a crucial difference between a
+newspaper understood as a **consumer product** and a newspaper understood
+as a **constituent process of collective agency**. The first is evaluated
+according to its consumption. The second is evaluated according to what it
+enables the encompassing organization to accomplish."
+
+A15 §1: "The important distinction is between journalism as something
+people consume and journalism as something a community *does*. ... The
+community's pursuit is realized through a division of labor, not through
+universal consumption of its outputs." A15 §3: "Investigative journalism
+is not merely another casualty of this selection mechanism. It is one of
+the institutions that could otherwise help counteract it," which is
+"distributed curation functioning as **external support for collective
+volition**."
+
+## Later in the exchange
+
+A16 §4: "**Journalism is a socially distributed extension of citizens'
+capacity for autonomous judgment.**" A19 §2: "**Investigative journalism
+can be understood as part of the institutional realization of collective
+resolve.** An investigation can continue for months while the public's
+immediate interests fluctuate. The journalist maintains the pursuit on
+behalf of a community that cannot continuously attend to every matter of
+importance." Both restate this claim and are not refiled.
+
+## Evidence named
+
+- Gao, Lee and Murphy (2020) on newspaper closures and municipal borrowing
+  costs is held as THEORY-1665.
+- A15 also cites a 2025 *Review of Economic Studies* study of Craigslist's
+  entry into local advertising, finding reduced newsroom staffing and
+  political reporting. It is not registered.
+- ARG-088 finds the readings support the externality step and not the
+  causal centre of CLAIM-656. This claim does not depend on that centre.
+
+## Where the record stands
+
+CLAIM-656 (the owner's) holds the economics. CLAIM-1525 holds the curator
+instituted to conserve attention. CLAIM-tmpldzw9 (another segment's) holds
+that inquiry institutions realize legibility, efficacy and correctability.
+This claim adds the reading of journalism as a process of the collective's
+own volition, judged by what it lets the collective do.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+It does not say that all journalism serves collective pursuits, or that
+commercial journalism cannot.

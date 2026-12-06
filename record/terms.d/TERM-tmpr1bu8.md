@@ -1,50 +1,72 @@
 ---
-# Don't copy this file by hand — run `luria new term`. A TERM characterizes
-# one concept the argument is stated in. It has no credence; it has a
-# definition, and when the definition changes, a new TERM supersedes the old
-# one so the claims stated in it can be found (ADR-032). What holds it apart
-# from a neighbouring term is a DISTINCTION binding the two, not prose on
-# either (the decision adding the DISTINCTION scheme).
-
-# The standing of the DEFINITION, not a credence (ADR-046):
-#   Proposed   a candidate, recorded and not adopted; the body says what it
-#              would replace or add, and what would settle it
-#   Active     adopted: the argument may be stated in it
-#   Deferred   a candidate whose adoption is put off
-#   Superseded adopted, then replaced; its `superseded_by` names the successor
-#   Rejected   a candidate declined, or retired with nothing in its place
-status: Active
-
-# Relations to other terms, each optional (ADR-046). `rivals` and
-# `complements` are symmetric: `luria link --fix` writes the other side.
-# rivals:       # cannot both be adopted for one use; neither has won yet.
-# - TERM-tmpr1bu8    # A Proposed candidate rivals the Active term it would replace.
-# complements:  # in force side by side, for a different sense or dimension
-# - TERM-tmpr1bu8
-# refines:      # a special case of this broader term; both stay in force
-# - TERM-tmpr1bu8
-# superseded_by: # the term adopted in place of this one, which goes Superseded;
-# - TERM-tmpr1bu8     # the successor's `supersedes` is derived from it, never written
-
-# The term itself.
+status: Proposed
 title: 'Organizationally induced collective akrasia'
-
+statement: >-
+  organizationally induced collective akrasia: a collective's realized
+  activity systematically fails to realize the commitments it maintains
+  (accountable government, an informed public), not because its members
+  each lack self-control but because the institutions that translate
+  individual activity into collective resource allocation favour what
+  members are predisposed to consume over what the collective endorses,
+  and the collective lacks organized authority over the environment that
+  produces the frustration
 version: 1
 tags:
-- agency
+- self-governance
+- motivation
+- society-and-governance
 date: '2026-12-06'
-# line: will-organization
-
+line:
+- will-organization
+- distributed-agency
+summary: >-
+  A15 §8 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), scaling the owner's U11 (CLAIM-tmph55ee) to a collective:
+  "I think there is a potentially useful reading of this phenomenon as
+  organizationally induced collective akrasia." The wording is A's
+  (ChatGPT, at A15 of the exchange "Contemporary Advertising Ecosystem");
+  adopting it is the owner's call.
 ---
+
+<!-- inactive-ok-file: DISTINCTION-011 CLAIM-1496 CLAIM-1490 — Proposed; neighbouring entries -->
 
 # TERM-tmpr1bu8: Organizationally induced collective akrasia
 
-## Definition
+## What the term is for
 
-The definition: what the concept is and what job it does.
+A15 §8: "Akrasia conventionally refers to acting against one's better
+judgment. But Nucleation allows us to formulate a broader account that
+doesn't locate the entire failure inside the individual." A's table pairs
+"I want to be healthy" with "We want accountable government", and "My
+health-maintaining activities are displaced" with "Our investigative and
+deliberative institutions deteriorate". "The distinction matters because
+collective akrasia need not be a simple aggregation of individual failures
+of self-control. It can emerge from the institutional mechanisms that
+translate individual activities into collective resource allocations. Even
+individually disciplined people can participate in a collectively
+dysfunctional arrangement. And unlike an individual trying to change their
+diet, a community may lack sufficiently organized authority over the
+environment producing its frustration."
 
-## Distinctions
+The term names the collective case of CLAIM-tmph55ee. It is stated in
+TERM-060's frustration: the maintained demands are not jointly realized
+under the collective's governance.
 
-The neighbouring terms it must not be confused with, each by the
-DISTINCTION that binds the two. File the distinction with `luria new
-distinction`; this term's `distinguished_by` is derived from it.
+## Neighbours
+
+- CLAIM-1490's gluttony also needs no felt pleasure and can hold of
+  organizations. The difference is that gluttony is consumption outrunning
+  countervailing concerns, whereas akrasia is an endorsed commitment
+  displaced.
+- CLAIM-1496 distributes an addictive regime across person, feed and
+  institution.
+- DISTINCTION-011 separates a self-maintaining interest from an addictive
+  regime. In akrasia, competing concerns keep their endorsement but lose
+  efficacy.
+
+## Gap
+
+"Better judgment" presupposes a collective judgement. The term does not
+say how a collective endorses one commitment over another. In the
+assistant's voice (Claude, in this session); adopting it is the owner's
+call.

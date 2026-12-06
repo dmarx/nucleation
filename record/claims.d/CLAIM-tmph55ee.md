@@ -1,81 +1,148 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'An environment of immediately available options short-circuits an endorsed pursuit'
-
+statement: >-
+  An agent can endorse a pursuit (to be healthy, to be an informed citizen)
+  while being predisposed to consume options that compete with it (junk
+  food, clickbait); where the environment makes those options immediately
+  available, the endorsed pursuit is short-circuited, since the competing
+  consumption recruits activity before the pursuit can organize it, so the
+  agent's realized consumption follows what it is prone to consume rather
+  than what it endorses, with no change in what it endorses; and at the
+  scale of a community, what the community wants is undermined in favour of
+  what its members are prone to consume
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A showing that, with endorsed priorities measured independently of
+  behaviour and held fixed, making competing options more or less
+  immediately available does not shift realized consumption between the
+  endorsed pursuit and those options; or that every such shift is
+  accompanied by a change in what the agent endorses, so that the
+  environment acts by changing priorities and not by short-circuiting them.
 tags:
-- agency
-
+- motivation
+- emotion-and-affect
+- persuasion-and-influence
+- self-governance
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
+- organizational-affect
 - will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+rests_on:
+- CLAIM-1518
+- CLAIM-447
+complements:
+- CLAIM-437
+- CLAIM-1484
+summary: >-
+  The owner's, U11 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), correcting A13's reading of wanting and liking:
+  "I want to be healthy, but I like junk food. If I'm in an environment
+  that is suroounded by junk food, my opportunity to engage my endorsed
+  pursuit process is short circuited by the immediacy of availability of
+  options that I'm predisposed to consume." Filed in the owner's voice. A14
+  and A15 build on it and credit it. How it stands to CLAIM-437's
+  vocabulary is filed as two alternatives: alternative (a), a second sense
+  of wanting, DISTINCTION-tmp4ara4; alternative (b), a revision of
+  CLAIM-437's vocabulary, the note of 2026-12-06 on CLAIM-437.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-437 CLAIM-447 CLAIM-1518 CLAIM-1484 CLAIM-1288 CLAIM-484 CLAIM-655 — Proposed; the claims this one rests on or sits beside -->
 
 # CLAIM-tmph55ee: An environment of immediately available options short-circuits an endorsed pursuit
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+The owner, U11 of the exchange "Contemporary Advertising Ecosystem"
+(ChatGPT, 2026-12-06), in full:
+
+> I think you're close here but reading the wanting/liking thing a bit
+> incorrectly. I want to be healthy, but I like junk food. If I'm in an
+> environment that is suroounded by junk food, my opportunity to engage my
+> endorsed pursuit process is short circuited by the immediacy of
+> availability of options that I'm predisposed to consume. I may want to
+> be an informed citizen, but if I'm surrounded by clickbait that's
+> probably going to determine the bulk of my media diet. so what the
+> community wants is undermined in favor of what they are prone to
+> consume.
+
+Three things are in it. Wanting is an **endorsed pursuit process**, not
+whichever pursuit wins precedence. The mechanism is **short-circuiting by
+the immediacy of availability**: the environment changes which disposition
+gets an opportunity to act, not what the agent values. And it **scales**
+from a person to a community.
+
+A14 develops it, in A's voice. "The environment need not change what you
+want. It can simply change which of your dispositions are afforded
+opportunities for realization" (A14 opening). "**The environment
+establishes a distribution of opportunities that need not reflect the
+agent's distribution of priorities.**" (A14 §1). On timing (A14 §2): "It
+can recruit activity before the health pursuit has an opportunity to
+organize that activity." A14 §3 ties it to CLAIM-1518's
+A_i(a) = Σ_x p_i(x) K_i(a | x, c): the system changes the encounter
+distribution p_i and leaves the response dispositions K_i in place.
+"Manipulation of the agent's internal priorities is not necessary.
+Manipulation of the conditions under which those priorities become
+effective may suffice."
+
+## Later in the exchange: a misattribution
+
+A16 §2 credits the owner: "Your junk food example illuminates why these
+concepts must remain distinct." A16 §12 then lists the same idea among its
+own proposals ("I would propose four extensions"), as "**Environmental
+frustration of volition**: An agent can retain its endorsed pursuits and
+exercise substantial agency while its encounter environment
+systematically facilitates competing consummatory processes, impairing
+the realization of its pursuits without transforming its underlying
+commitments." A18 XII-2 repeats it as a candidate, "Extends CLAIM-437,
+CLAIM-1518 and CLAIM-534", without crediting U11. Both are restatements of
+this claim, which is the owner's. They are not refiled.
+
+## Where the record stands
+
+- CLAIM-1518 holds the ecological reorganization with K fixed. It does not
+  say that the reorganization can frustrate an endorsed pursuit. This
+  claim adds that.
+- CLAIM-447 separates model-based wanting, which ranks predicted futures,
+  from cue-triggered wanting. The owner's "want to be healthy" is the
+  first, and the pull of junk food is mostly the second, with liking.
+  A14 marks this itself: "Eating junk food can involve its own immediate
+  wanting ... That does not make it equivalent to the more enduring
+  pursuit of health."
+- CLAIM-484 calls internal conflict a gap between a motive's precedence
+  and the authority the organization grants it. This claim says an
+  environment can widen that gap from outside.
+- CLAIM-1288 has the same shape on a budget: immediate demands consume the
+  capacity to prevent future ones.
+- CLAIM-655 moves measured demand with no taste changing by reweighting
+  users. This claim does it by reweighting opportunities.
+
+## The gap the assistant fills
+
+The claim does not say which process "want" names in CLAIM-437's terms.
+CLAIM-437 makes 'wanting' salience relative to the pursuit process, which
+is Berridge's incentive salience. CLAIM-438 (Active) says the potential
+tracks that wanting. The pull U11 calls "predisposed to consume" mixes
+cue-triggered wanting with liking. Two readings are filed, marked as
+alternatives:
+
+- **alternative (a):** DISTINCTION-tmp4ara4 treats this as a second sense
+  of wanting beside CLAIM-437's.
+- **alternative (b):** the note of 2026-12-06 on CLAIM-437 proposes
+  revising CLAIM-437's vocabulary.
+
+The lead leans (a). The owner chooses. This paragraph is in the
+assistant's voice (Claude, in this session); adopting it is the owner's
+call.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+- It does not say that what is predisposed to be consumed is bad, or that
+  endorsed pursuits are always right.
+- It does not say that the community's "want" is a single endorsed
+  ordering. How a community endorses anything is left open; see
+  TERM-tmpr1bu8.
+- It does not say that A13's reading was the record's mistake. A13
+  restated CLAIM-437 and CLAIM-438 as filed (see the note on CLAIM-437).

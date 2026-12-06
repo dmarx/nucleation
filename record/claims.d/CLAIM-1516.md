@@ -111,3 +111,20 @@ simplification, in which a curator differs from other nodes only by having
 more influence ([CLAIM-1512](CLAIM-1512.md)), stand unanswered against dividing that
 influence five ways. A24 §10's revision to five kinds of effect on one
 network has not been put to the owner.
+
+## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §3
+
+<!-- inactive-ok-file: CLAIM-1643 — Proposed; the entry this note of 2026-12-06 names -->
+
+A11 §3 (A's voice, on the owner's U9) applies the claim's centralities to
+advertising intermediaries, accurately: they "may acquire enormous
+exposure and governance centrality without possessing corresponding
+domain-specific evaluative competence. ... This creates a structural
+separation between knowing and governing. A society can become more
+knowledgeable in aggregate while becoming less effectively governed by
+that knowledge." A offers this as one explanation of misinformation
+amid abundant scientific information. The explanation is untested.
+
+This is the claim's last clause, with CLAIM-1643's competence and
+jurisdiction extending separately. It is not refiled; the claim is
+unchanged.

@@ -1,50 +1,69 @@
 ---
-# Don't copy this file by hand — run `luria new term`. A TERM characterizes
-# one concept the argument is stated in. It has no credence; it has a
-# definition, and when the definition changes, a new TERM supersedes the old
-# one so the claims stated in it can be found (ADR-032). What holds it apart
-# from a neighbouring term is a DISTINCTION binding the two, not prose on
-# either (the decision adding the DISTINCTION scheme).
-
-# The standing of the DEFINITION, not a credence (ADR-046):
-#   Proposed   a candidate, recorded and not adopted; the body says what it
-#              would replace or add, and what would settle it
-#   Active     adopted: the argument may be stated in it
-#   Deferred   a candidate whose adoption is put off
-#   Superseded adopted, then replaced; its `superseded_by` names the successor
-#   Rejected   a candidate declined, or retired with nothing in its place
-status: Active
-
-# Relations to other terms, each optional (ADR-046). `rivals` and
-# `complements` are symmetric: `luria link --fix` writes the other side.
-# rivals:       # cannot both be adopted for one use; neither has won yet.
-# - TERM-tmpfdiyg    # A Proposed candidate rivals the Active term it would replace.
-# complements:  # in force side by side, for a different sense or dimension
-# - TERM-tmpfdiyg
-# refines:      # a special case of this broader term; both stay in force
-# - TERM-tmpfdiyg
-# superseded_by: # the term adopted in place of this one, which goes Superseded;
-# - TERM-tmpfdiyg     # the successor's `supersedes` is derived from it, never written
-
-# The term itself.
+status: Proposed
 title: 'Asymmetric curatorial permeability'
-
+statement: >-
+  asymmetric curatorial permeability: an organizational condition in which
+  external agents acquire increasingly differentiated and adaptive
+  capabilities for introducing influences into an organization, while the
+  organization's constituent perspectives have comparatively weak
+  authority to evaluate, collectively observe, constrain or reciprocally
+  direct those influences; its remedy is not impermeability but an
+  organization's governing its own permeability
 version: 1
 tags:
+- society-and-governance
+- persuasion-and-influence
 - agency
 date: '2026-12-06'
-# line: will-organization
-
+line:
+- distributed-agency
+- dependence-and-domination
+summary: >-
+  A9's "candidate synthesis" in the exchange "Contemporary Advertising
+  Ecosystem" (ChatGPT, 2026-12-06), on the owner's U8 (CLAIM-tmp406qi): "I
+  would consider this a candidate concept for the record." LEAD-tmpth0ig
+  carries A9's hypothesis. The wording is A's (ChatGPT, at A9 of the
+  exchange "Contemporary Advertising Ecosystem"); adopting it is the
+  owner's call.
 ---
+
+<!-- inactive-ok-file: TERM-237 CLAIM-1813 CLAIM-1706 CLAIM-1484 — Proposed; neighbouring entries -->
 
 # TERM-tmpfdiyg: Asymmetric curatorial permeability
 
-## Definition
+## What the term is for
 
-The definition: what the concept is and what job it does.
+A9 gives the definition: "**Asymmetric curatorial permeability:** An
+organizational condition in which external agents acquire increasingly
+differentiated and adaptive capabilities for introducing influences into
+an organization, while the organization's constituent perspectives possess
+comparatively weak authority to evaluate, collectively observe, constrain
+or reciprocally direct those influences."
 
-## Distinctions
+It gathers A9's four shifts: weakening endogenous selection, strengthening
+exogenous selection, weakening collective observability
+(CLAIM-tmp7ihy1), and strengthening external feedback (CLAIM-1706,
+CLAIM-1484).
 
-The neighbouring terms it must not be confused with, each by the
-DISTINCTION that binds the two. File the distinction with `luria new
-distinction`; this term's `distinguished_by` is derived from it.
+Its normative side: "The desirable alternative would not necessarily be
+impermeable communities. It would be communities capable of **governing
+their own permeability**." And: "autonomy does not require independence
+from external influence. It requires meaningful participation in governing
+the relationships through which external influence acquires efficacy."
+That is CLAIM-1813's autonomy and TERM-237's attentional autonomy, carried
+to an organization's boundary.
+
+## Hypothesis
+
+A9: "with exposure volume held constant, communities with weaker authority
+over incoming influence and weaker collective observability may be less
+capable of detecting, contesting and correcting harmful influence
+campaigns." It is to be weighed against "the benefits of relevant
+advertising, centralized fraud detection and the possibility that local
+intermediaries themselves exercise oppressive or exclusionary control."
+LEAD-tmpth0ig carries it.
+
+## What it does not say
+
+It sets no threshold for when permeability becomes asymmetric enough to
+matter.

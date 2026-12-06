@@ -1,81 +1,105 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Allocation that registers realized consumption cannot register frustrated pursuits'
-
+statement: >-
+  Markets register realized transactions and advertising platforms
+  register realized engagement, but neither registers the pursuits agents
+  failed to realize because their activity was recruited elsewhere; a
+  pursuit that is frustrated leaves little behavioural evidence of its
+  importance, so its non-realization can be mistaken for its
+  undesirability, and allocation driven by realized consumption diverges
+  from the concerns a community maintains while appearing to serve it
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A registration mechanism already in use by markets or platforms that
+  records frustrated pursuits as reliably as realized consumption (for
+  example, stated or reflective preferences that measurably steer
+  allocation); or a showing that frustrated pursuits do leave behavioural
+  traces from which allocation could infer their weight, so that their
+  non-realization is not read as undesirability.
 tags:
-- agency
-
+- economics
+- motivation
+- society-and-governance
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- distributed-agency
+- organizational-normativity
+rests_on:
+- CLAIM-tmph55ee
+complements:
+- CLAIM-1003
+- CLAIM-1430
+- CLAIM-tmpb3a9g
+summary: >-
+  A14 §10 and A15 §2 of the exchange "Contemporary Advertising Ecosystem"
+  (ChatGPT, 2026-12-06), on the owner's U11 (CLAIM-tmph55ee): "Markets
+  tend to register realized transactions. Advertising platforms register
+  realized engagement. Neither necessarily registers the pursuits that
+  agents failed to realize because their resources were recruited
+  elsewhere." A15 names it "economic illegibility of collective volition".
+  The wording is A's (ChatGPT, at A14 and A15 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1003 CLAIM-1430 CLAIM-1531 ARG-088 CLAIM-523 — Proposed; entries this filing cites as open -->
 
 # CLAIM-tmpos9x7: Allocation that registers realized consumption cannot register frustrated pursuits
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A14 §10: "A person who wanted to read a book but spent the evening
+scrolling generates an extensive behavioral record of scrolling. Their
+frustrated pursuit of reading may generate no economically consequential
+signal whatsoever." Generalized: "The result is a divergence between the
+community's maintained concerns and the productive organization that its
+realized behavior reproduces."
+
+A15 §2 gives it a name, "**economic illegibility of collective
+volition**", and the consequence: "The investigation that never happens,
+the book that never gets read, the civic organization that never forms
+and the political question that never gets pursued produce little
+behavioral evidence of their importance. Their non-realization can be
+mistaken for their undesirability."
+
+## Later in the exchange
+
+- A17 §13, "Dependency through consummatory selection": "Where resource
+  allocation disproportionately responds to realized consumption, it can
+  undermine the reproduction of capabilities necessary to realize endorsed
+  collective pursuits".
+- A18 §III, "The economic illegibility of frustrated volition", restates
+  the reading-and-scrolling example and adds: "The environment generates
+  behavior that subsequently serves as justification for reproducing the
+  environment." That loop is CLAIM-tmpmmumn.
+- A18 XII-3 offers it as a candidate: "Resource-allocation mechanisms
+  responsive to realized consumption can systematically underrepresent the
+  significance of pursuits whose realization is frustrated by the
+  environments those mechanisms reproduce."
+
+All are restatements and are cited, not refiled.
+
+## Where the record stands
+
+- CLAIM-1003 has the same shape for inquiry: a question nobody formulates
+  leaves no recorded failure to answer it. This claim applies it to
+  pursuits.
+- CLAIM-1430 says revealed demand fails as evidence once shaped. CLAIM-1531
+  says revealed demand is an insufficient measure of the value of
+  consumption.
+- ARG-088 records Scalco and colleagues' point that latent demand cannot
+  be detected.
+- CLAIM-tmpb3a9g (another segment's) says the same of maintenance whose
+  outputs are not consumed.
+- A14 calls the distinction between possessing a concern and possessing
+  the practical authority to realize it a Nucleation distinction, but
+  cites no code for it. The nearest are CLAIM-523 (volitional efficacy)
+  and CLAIM-534 (realization as governance frustration).
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+It does not say that stated preferences are a better guide than
+behaviour. It says that allocation by realized consumption cannot tell a
+pursuit that is unwanted from one that is frustrated.

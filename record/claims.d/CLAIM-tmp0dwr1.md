@@ -1,81 +1,83 @@
 ---
-# Don't copy this file by hand — run `luria new claim`, which assigns the
-# code. A CLAIM is the record's OWN proposition, not a reading of someone
-# else's: a reading is a THEORY, and a claim rests on it (ADR-032).
-
-# Active | Proposed | Deferred | Superseded | Rejected — whether the record
-# BELIEVES it. Same words and meanings as a THEORY's. An answered objection
-# is a counter that went Rejected. A conceded one is recorded by its
-# target's revision, and keeps the status its own evidence gives it (ADR-059).
 status: Proposed
-
-# One sentence, stated as a finding. Repeat it as the `# CLAIM-…:` heading.
 title: 'Commercial selection favors questions with purchasable answers'
-
+statement: >-
+  A commercially organized encounter environment continually foregrounds
+  questions whose answers can be sold (which product to buy, which service
+  to subscribe to, which individual intervention to take), while questions
+  without a profitable answer (why so many cannot sleep, how institutions
+  could be improved) have no well-funded mechanism for acquiring salience;
+  since questions recruit inquiry and production, this commercial
+  selection over the inquiry frontier becomes, in time, selection over the
+  capabilities a society develops
 version: 1
-
-# thesis | counter | granted | disclaimed | supposed — whose voice this is
-# in. Independent of status; the mismatched pairs are the information.
 role: thesis
-
-# demonstrated | empirical | interpretive — how the claim AS STATED is
-# supported (ADR-043): by proof or construction, by observation, or by
-# argument and synthesis. Independent of status and role: a theorem whose
-# reading is disputed is demonstrated and Proposed. Never inherited: a claim
-# resting on a demonstrated one is not demonstrated for that. If parts of the
-# claim are warranted differently, split it; do not pick one. REQUIRED.
 warrant: interpretive
-
-# REQUIRED for a thesis: what would defeat it. A kind of result or argument,
-# stated so that the wrong kind cannot satisfy it.
 defeated_if: >-
-  The kind of result or argument that would defeat this.
-
+  A comparison showing that questions with greater commercial support do
+  not gain investigative attention out of proportion to their
+  independently assessed importance; or that the attention they gain does
+  not shift the capabilities later developed.
 tags:
-- agency
-
+- society-and-governance
+- epistemology
+- economics
 date: '2026-12-06'
-
-# REQUIRED: the line or lines of inquiry, from `lines` in luria.yaml. The
-# claims index is grouped by it, and the `argument` chain reports a
-# `rests_on` step that crosses from one line to another (ADR-032). A general
-# result that rests on no claim may also hold `formal-apparatus`, so that
-# setting its first line aside does not retire it (ADR-040).
 line:
-- will-organization
-
-# Optional. The manuscript(s) this claim is marshalled into.
-# works:
-# - organization-of-will
-
-# Relations, each optional; converses are written by `luria link --fix`.
-# `rests_on` names the record's own claims this one could not stand without —
-# the spine the `argument` chain walks. `grounds` names evidence from outside
-# it: THEORY (a reading), CASE, or LIT (a work cited without a reading, the
-# weakest). `objects_to` names a CLAIM (rebut or undermine) and is the thread
-# the `dialectic` view reads; `denies` names a THEORY this claim holds false; `undercuts` names an ARG whose inference this
-# denies.
-# Before filing a counter, ask: does it say the conclusion is false, or that
-# something does not show it? The second is not a claim but an ARG from the
-# premises to the conclusion, Rejected or Proposed (ADR-061).
-# answers: [QUESTION-000]
-# rests_on: [CLAIM-000]
-# grounds: [THEORY-000]
-# objects_to: [CLAIM-000]
-# undercuts: [ARG-000]
-# complements: [CLAIM-000]
-# uses: [TERM-000]
-
+- learning-and-inquiry
+- distributed-agency
+rests_on:
+- CLAIM-1500
+complements:
+- CLAIM-1003
+- CLAIM-1501
+summary: >-
+  A11 §10 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
+  2026-12-06), on the owner's U9 ("flesh out the pathologies Nucleation
+  anticipates here further"), reading CLAIM-1500 onto advertising:
+  "Questions admitting profitable answers may enjoy a systematic advantage
+  in the competition for attention. This would constitute commercial
+  selection over the inquiry frontier." LEAD-tmpvv4uv carries the test A
+  proposes at A11 §VII. The wording is A's (ChatGPT, at A11 of the exchange
+  "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- unresolved-ok-file: QUESTION-000, THEORY-000, CLAIM-000, TERM-000, ARG-000 — the placeholders a new document replaces -->
+<!-- inactive-ok-file: CLAIM-1500 CLAIM-1003 CLAIM-1501 — Proposed; entries this filing cites as open -->
 
 # CLAIM-tmp0dwr1: Commercial selection favors questions with purchasable answers
 
 ## The claim
 
-The claim in a paragraph, and the argument for it if no ARG carries it.
+A11 §10 contrasts commercially foregrounded questions with alternative
+inquiries:
+
+| Commercially foregrounded question | Alternative inquiry |
+|---|---|
+| Which sleep supplement should I purchase? | Why are so many people unable to obtain adequate sleep? |
+| Which productivity tool will help me? | How should my working environment be organized? |
+| Which educational subscription should I buy? | How could educational institutions be improved? |
+| Which personal security product should I purchase? | What produces insecurity in my community? |
+
+"The structural concern is that some questions have well-funded mechanisms
+for acquiring salience while others do not. ... And because questions
+recruit investigative and productive activity, selection over questions
+eventually becomes selection over the capabilities that society develops."
+
+## Where the record stands
+
+- CLAIM-1500 holds that curation takes part in forming an organization's
+  curiosity. This claim names one selective force acting on it, which is
+  commercial.
+- CLAIM-1003 holds that a lost ability to ask is hard to detect.
+- CLAIM-1501 holds that selective circulation can turn informational
+  absence into evaluative absence.
+
+## Gap
+
+That profitable questions are advantaged is asserted, not derived.
+LEAD-tmpvv4uv would test it.
 
 ## What it does not say
 
-The stronger reading it invites and does not support.
+A11: "The alternative questions are not necessarily better in every
+situation. Individual interventions can be genuinely valuable."
