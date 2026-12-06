@@ -22,7 +22,7 @@ date: '2026-12-05'
 source:
 - LIT-tmpezviu
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Blokhuis, Lacoste and Nghe, Universal motifs and the diversity of
   autocatalytic systems (2020). The account the record expects to draw
@@ -58,7 +58,7 @@ from the work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), and is one of the works [LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md) sets
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md), and is one of the works [LEAD-tmpt54pv](../leads.d/LEAD-tmpt54pv.md) sets
 against [CLAIM-516](../claims.d/CLAIM-516.md). Autocatalysis, on this account, includes the one-reaction
 core, a species that makes more of itself; [CLAIM-516](../claims.d/CLAIM-516.md) holds that a one-member
 cycle is not closure. So if the classification is right, catalytic closure

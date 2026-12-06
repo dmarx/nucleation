@@ -20,7 +20,7 @@ what organizes practical efficacy in an agent, and how that organization becomes
 | CASE | 25 | 21 | 0 | 1 | 47 |
 | ARG | 3 | 11 | 8 | 0 | 22 |
 | DISTINCTION | 0 | 4 | 0 | 0 | 4 |
-| LEAD | 50 | 0 | 0 | 2 | 52 |
+| LEAD | 52 | 0 | 0 | 2 | 54 |
 
 ## Open questions
 
@@ -439,6 +439,7 @@ through it.
 - [THEORY-2454](../../record/theory.d/THEORY-2454.md) — Stimuli previously paired with reward capture attention involuntarily even when no longer rewarded or relevant to the task *(Proposed)* ← [CLAIM-1789](../../record/claims.d/CLAIM-1789.md)
 - [THEORY-2457](../../record/theory.d/THEORY-2457.md) — ADHD is a deficit of behavioural inhibition that impairs the executive functions through which behaviour is organized across time *(Proposed)* ← [CLAIM-1779](../../record/claims.d/CLAIM-1779.md)
 - [THEORY-2460](../../record/theory.d/THEORY-2460.md) — Some experiences transform what one knows and what one values, so choosing them cannot be done rationally by the standard model of projecting one's present preferences *(Proposed)* ← [CLAIM-1806](../../record/claims.d/CLAIM-1806.md)
+- [THEORY-2473](../../record/theory.d/THEORY-2473.md) — Organisms integrate their mechanisms through an organized control architecture *(Proposed)* ← [QUESTION-090](../../record/questions.d/QUESTION-090.md)
 - [LIT-292](../../record/literature.d/LIT-292.md) — Identification and Identity *(Active)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-692](../../record/literature.d/LIT-692.md) — Freedom of the Will and the Concept of a Person *(Active)* ← [CLAIM-539](../../record/claims.d/CLAIM-539.md)
 - [LIT-805](../../record/literature.d/LIT-805.md) — The Dual State: A Contribution to the Theory of Dictatorship *(Unavailable)* ← [ARG-003](../../record/arguments.d/ARG-003.md)
@@ -987,6 +988,8 @@ lines.
 - [LEAD-348](../../record/leads.d/LEAD-348.md), Open, 0 rest on it: Compare an open-ended research task with no capture mechanism, an ordinary notes document and a structured record of questions with review, for interruptions, resumption, retained questions, later learning and felt control [advances [CLAIM-1703](../../record/claims.d/CLAIM-1703.md), [CLAIM-1779](../../record/claims.d/CLAIM-1779.md), [CLAIM-1798](../../record/claims.d/CLAIM-1798.md)] (also: record-as-apparatus)
 - [LEAD-350](../../record/leads.d/LEAD-350.md), Open, 0 rest on it: Build matched routing and governance systems where evaluation is incomplete, endogenous or contested, and test whether the extra governing organization improves performance on independently specified criteria [advances [CLAIM-1754](../../record/claims.d/CLAIM-1754.md)] (also: gamed-evaluators)
 - [LEAD-363](../../record/leads.d/LEAD-363.md), Open, 0 rest on it: Hold the model fixed and vary the governing apparatus, and hold the apparatus fixed and vary the model, in a crossed design, to separate where a collaboration's capability and its will reside [advances [CLAIM-1708](../../record/claims.d/CLAIM-1708.md), [CLAIM-1765](../../record/claims.d/CLAIM-1765.md), [CLAIM-1782](../../record/claims.d/CLAIM-1782.md), [CLAIM-889](../../record/claims.d/CLAIM-889.md)] (also: record-as-apparatus)
+- [LEAD-392](../../record/leads.d/LEAD-392.md), Open, 0 rest on it: Write up the separation of access, authority and action on a signal as a bounded paper once Bond 2018 is read [advances [CLAIM-349](../../record/claims.d/CLAIM-349.md)]
+- [LEAD-396](../../record/leads.d/LEAD-396.md), Open, 0 rest on it: Write up the claim that a political timescale decides authority, not only nesting, as a bounded paper once Pierson 2000 is read [advances [CLAIM-423](../../record/claims.d/CLAIM-423.md)] (also: distributed-agency)
 - [LEAD-089](../../record/leads.d/LEAD-089.md), Done, 0 rest on it: Model Northstar with control and metacontrol mechanisms alone and then with a will-organization over them, price the difference, and set planning, control and institutional theory beside the account [advances [CLAIM-024](../../record/claims.d/CLAIM-024.md), [CLAIM-487](../../record/claims.d/CLAIM-487.md), [QUESTION-056](../../record/questions.d/QUESTION-056.md)] (also: distributed-agency)
 - [LEAD-200](../../record/leads.d/LEAD-200.md), Done, 0 rest on it: Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie's account of will to the time geometry of a hierarchy [advances [THEORY-1117](../../record/theory.d/THEORY-1117.md)] (also: formal-apparatus)
 

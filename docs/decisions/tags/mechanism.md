@@ -6,7 +6,7 @@
 
 **Mechanism** — identifiers, generation, the lint.
 
-10 of 170 decisions. Back to the [full index](../README.md).
+10 of 174 decisions. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

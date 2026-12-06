@@ -23,7 +23,7 @@ date: '2026-12-05'
 source:
 - LIT-tmpp7u9i
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Deacon, Reciprocal Linkage between Self-organizing Processes (2006).
   The account the record expects to draw from the work, attributed at
@@ -57,7 +57,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) by making the missing piece explicit: the
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md) by making the missing piece explicit: the
 autocatalytic set alone is not self-maintaining as an individual;
 containment, produced by the set, is what holds it together. It is a
 two-member production cycle of the kind [CLAIM-516](../claims.d/CLAIM-516.md) says persistence needs,

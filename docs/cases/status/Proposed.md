@@ -4,7 +4,7 @@
 
 **Proposed** — not in force yet — an open question, so citing it as settled is the thing the report catches.
 
-234 of 452 CASE documents. Back to the [full index](../README.md).
+235 of 453 CASE documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -242,3 +242,4 @@
 | [CASE-449](../../../record/cases.d/CASE-449.md) | Two engineers, one automates | A12 §20, "A separating case", of the exchange "Philosophical Discourse on Care Transfer" (ChatGPT, 2026-12-02), on the owner's U7. A says it "supplies a possible connection" to [QUESTION-538](../../../record/questions.d/QUESTION-538.md) and [CLAIM-713](../../../record/claims.d/CLAIM-713.md). The verdicts are posed as questions, not given. The construction is A's (ChatGPT, at A12 of the exchange "Philosophical Discourse on Care Transfer"); adopting it is the owner's call. | Proposed |
 | [CASE-450](../../../record/cases.d/CASE-450.md) | Appliances that did not shorten the housewife's week | The episode Cowan's More Work for Mother (1983) is known for, filed as a documented case at the owner's direction of 2026-12-02 to anticipate what the record would file from works it has not read. It is known from the literature and the work is unread, so its details are unverified until read. The wording is the assistant's (Claude, in this session), from its prior knowledge of More Work for Mother; adopting it is the owner's call. | Proposed |
 | [CASE-451](../../../record/cases.d/CASE-451.md) | Family policing under a protective mandate | Known from the literature, unread: the system Roberts's Torn Apart (2022) describes, as the record expects that account ([THEORY-2366](../../../record/theory.d/THEORY-2366.md)) to report it. The exchange "Philosophical Discourse on Care Transfer" named it as the case of care used as a justification for control. The wording is the assistant's (Claude, in this session), from its prior knowledge of Torn Apart; adopting it is the owner's call. | Proposed |
+| [CASE-453](../../../record/cases.d/CASE-453.md) | A proposed scheme merge that the record had already rejected, caught at filing by the decision that rejected it | The owner's, on 2026-12-05, during the filing of the exchange "Consolidate Luria Config": "I think you mentioned you were looking for examples that illustrated how persisting decisions alongside schema changes was helpful. I think this probably illustrates the idea." The case is the owner's observation; its account of what happened is the assistant's (Claude, in this session), from the filing. | Proposed |

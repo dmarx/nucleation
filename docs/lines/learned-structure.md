@@ -20,7 +20,7 @@ why trained networks come to have the structure they have, which features, symme
 | CASE | 3 | 37 | 0 | 0 | 40 |
 | ARG | 0 | 42 | 7 | 0 | 49 |
 | DISTINCTION | 0 | 3 | 0 | 0 | 3 |
-| LEAD | 36 | 0 | 0 | 4 | 40 |
+| LEAD | 37 | 0 | 0 | 4 | 41 |
 
 ## Open questions
 
@@ -1023,6 +1023,7 @@ lines.
 - [LEAD-288](../../record/leads.d/LEAD-288.md), Open, 0 rest on it: Read the research on what drives LLM sycophancy: scaling and instruction tuning, human preference data, deployment feedback, warmth training, separable kinds, and generalization to reward tampering [advances [CLAIM-1387](../../record/claims.d/CLAIM-1387.md), [CLAIM-1446](../../record/claims.d/CLAIM-1446.md), [QUESTION-550](../../record/questions.d/QUESTION-550.md)] (also: gamed-evaluators)
 - [LEAD-292](../../record/leads.d/LEAD-292.md), Open, 0 rest on it: Read Callard's Aspiration against the record's self-formation and value-change questions [advances [CLAIM-1036](../../record/claims.d/CLAIM-1036.md), [QUESTION-495](../../record/questions.d/QUESTION-495.md)] (also: will-organization)
 - [LEAD-302](../../record/leads.d/LEAD-302.md), Open, 0 rest on it: Test whether question discovery valued on a different later task beats same-task valuation [advances [CLAIM-756](../../record/claims.d/CLAIM-756.md), [THEORY-2318](../../record/theory.d/THEORY-2318.md)] (also: realizability)
+- [LEAD-380](../../record/leads.d/LEAD-380.md), Open, 0 rest on it: Write up constraint accumulation as stored work as a bounded paper, with the search for its precursors [advances [CLAIM-761](../../record/claims.d/CLAIM-761.md)] (also: realizability)
 - [LEAD-002](../../record/leads.d/LEAD-002.md), Done, 0 rest on it: Read the data-scheduling and curriculum literature for experiments that order acquisitions, so that the cost of a later acquisition can be measured with and without an earlier one [advances [CLAIM-754](../../record/claims.d/CLAIM-754.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md)]
 - [LEAD-008](../../record/leads.d/LEAD-008.md), Done, 0 rest on it: Find and read work on what data early in pretraining does to the cost of learning other data later: the owner's recollection of social-media or forum text first easing domain text later, code first easing natural language, and the neighbours the first search found [advances [CLAIM-756](../../record/claims.d/CLAIM-756.md), [QUESTION-039](../../record/questions.d/QUESTION-039.md)]
 - [LEAD-009](../../record/leads.d/LEAD-009.md), Done, 0 rest on it: Read the pretraining works that measure what the owner said the literature ought to show: Brown and colleagues on few-shot in-context learning (GPT-3) and Howard and Ruder on sample-efficient fine-tuning (ULMFiT) [advances [CLAIM-756](../../record/claims.d/CLAIM-756.md), [QUESTION-493](../../record/questions.d/QUESTION-493.md)]

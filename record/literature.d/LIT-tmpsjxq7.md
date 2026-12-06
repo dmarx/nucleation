@@ -43,9 +43,9 @@ summary: >-
   concrete biochemical realization against which abstract
   production-graph models could be tested; unverified until read. It
   bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle), on
-  [TERM-070](../terms.d/TERM-070.md) (organizational closure) and on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does
+  [TERM-070](../terms.d/TERM-070.md) (organizational closure) and on [QUESTION-580](../questions.d/QUESTION-580.md) (does
   catalytic closure suffice for organizational closure), and is one of
-  the formal closure works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's
+  the formal closure works [LEAD-393](../leads.d/LEAD-393.md) would set against the record's
   account.
 ---
 # LIT-tmpsjxq7: A biochemically-realisable relational model of the self-manufacturing cell
@@ -65,6 +65,6 @@ specifying what gets produced, what produces it and how the causal machinery
 closes; A offers it as a concrete biochemical realization against which
 abstract production-graph models could be tested; unverified until read. It
 bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle), on
-[TERM-070](../terms.d/TERM-070.md) (organizational closure) and on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does catalytic
+[TERM-070](../terms.d/TERM-070.md) (organizational closure) and on [QUESTION-580](../questions.d/QUESTION-580.md) (does catalytic
 closure suffice for organizational closure), and is one of the formal
-closure works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's account.
+closure works [LEAD-393](../leads.d/LEAD-393.md) would set against the record's account.

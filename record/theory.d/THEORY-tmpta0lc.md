@@ -22,7 +22,7 @@ date: '2026-12-05'
 source:
 - LIT-tmprcig5
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Varela, Maturana and Uribe, Autopoiesis: the organization of living
   systems (1974). The account the record expects to draw from the work,
@@ -55,7 +55,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): autopoiesis asks more than a set of
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md): autopoiesis asks more than a set of
 reactions whose products catalyse one another, namely that the network
 produce the boundary that makes it a unity, which is one answer to what
 causal architecture catalytic closure lacks. It is an origin of [TERM-070](../terms.d/TERM-070.md),

@@ -22,7 +22,7 @@ date: '2026-12-05'
 source:
 - LIT-tmprlskm
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Deshpande and Gopalkrishnan, Autocatalysis in Reaction Networks
   (2014). The account the record expects to draw from the work,
@@ -63,7 +63,7 @@ can be lost together, which is the reaction-network counterpart of
 [CLAIM-516](../claims.d/CLAIM-516.md)'s claim that removing a feedback edge set extinguishes every
 capacity.
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) by giving autocatalysis a precise, checkable
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md) by giving autocatalysis a precise, checkable
 definition, against which the question's catalytic closure can be stated.
 
 ## What it does not show
@@ -76,4 +76,4 @@ the exact split between draining and self-replicating siphons, are recalled
 here only in outline and are to be taken from the paper. Their autocatalysis
 is stoichiometric, of species producing species; catalysis in the sense of a
 constraint acting without being consumed is not the same notion, and
-[QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) turns on that difference.
+[QUESTION-580](../questions.d/QUESTION-580.md) turns on that difference.

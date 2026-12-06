@@ -25,7 +25,7 @@ date: '2026-12-05'
 source:
 - LIT-tmpsjxq7
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Hofmeyr, A biochemically-realisable relational model of the
   self-manufacturing cell (2021). The account the record expects to draw
@@ -60,11 +60,11 @@ quoted from the work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): on Hofmeyr's model, closure is reached not by
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md): on Hofmeyr's model, closure is reached not by
 catalysis alone but by catalysis together with a non-catalytic step,
 spontaneous assembly, so a set closed only under catalysis would lack part
 of what closes the cell. That is a candidate for the additional architecture
-the question asks about. It is one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would
+the question asks about. It is one of the formal works [LEAD-393](../leads.d/LEAD-393.md) would
 set against [CLAIM-516](../claims.d/CLAIM-516.md), whose production cycle it would refine into kinds of
 production.
 

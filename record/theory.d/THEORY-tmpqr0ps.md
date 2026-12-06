@@ -25,7 +25,7 @@ date: '2026-12-05'
 source:
 - LIT-tmp8aqac
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Ruiz-Mirazo and Moreno, Basic Autonomy as a Fundamental Step in the
   Synthesis of Life (2004). The account the record expects to draw from
@@ -60,7 +60,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): on this account catalytic closure is not
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md): on this account catalytic closure is not
 enough, since autonomy also needs the coupling of energetic processes and
 a boundary that regulates exchange, which a collectively autocatalytic set
 fed from outside need not have. It fits [CLAIM-474](../claims.d/CLAIM-474.md)'s partial order,

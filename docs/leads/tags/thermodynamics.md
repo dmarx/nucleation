@@ -6,8 +6,8 @@
 
 **Thermodynamics** — the second law and its extensions read for themselves — entropy and entropy production, irreversibility, nonequilibrium steady states and their stability, dissipative structures, fluctuation theorems and stochastic thermodynamics, and the thermodynamics of computation and of life (ADR-020).
 
-1 of 372 LEAD documents. Back to the [full index](../README.md).
+1 of 397 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [LEAD-005](../../../record/leads.d/LEAD-005.md) | Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps | ChatGPT's first milestone for [QUESTION-494](../../../record/questions.d/QUESTION-494.md) (A80, A84): reproduce a known no-feedback result before adding feedback, so that the question's model is checked against what is known. | Open |
+| [LEAD-005](../../../record/leads.d/LEAD-005.md) v2 | Reproduce a known result on the thermodynamics of prediction without feedback, as the first milestone toward asking which memory a costed agent with feedback keeps | ChatGPT's first milestone for [QUESTION-494](../../../record/questions.d/QUESTION-494.md) (A80, A84): reproduce a known no-feedback result before adding feedback, so that the question's model is checked against what is known. | Open |

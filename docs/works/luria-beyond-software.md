@@ -67,7 +67,7 @@ to the readings count as inside.
 
 - [CLAIM-419](../../record/claims.d/CLAIM-419.md): 1 relation(s) inside, 14 outside; also on record-as-apparatus: Ungrammatical moves amend the grammar
 - [CLAIM-177](../../record/claims.d/CLAIM-177.md): 1 relation(s) inside, 13 outside; also on nucleating-argument, records-of-inquiry: Memoryless collaboration loses the argument
-- [CLAIM-667](../../record/claims.d/CLAIM-667.md): 0 relation(s) inside, 8 outside; also on record-as-apparatus: Governed schema change helps where categories fail
+- [CLAIM-667](../../record/claims.d/CLAIM-667.md): 0 relation(s) inside, 9 outside; also on record-as-apparatus: Governed schema change helps where categories fail
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md): 1 relation(s) inside, 2 outside; also on nucleating-argument, scholarly-publishing: The drafted manuscript dropped items unargued
 
 ## All members

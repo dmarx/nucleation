@@ -19,7 +19,7 @@ what it takes to keep, reach and pay for capacities whose value lies in rare cir
 | TERM | 4 | 14 | 0 | 0 | 18 |
 | CASE | 7 | 16 | 0 | 0 | 23 |
 | ARG | 1 | 4 | 2 | 0 | 7 |
-| LEAD | 20 | 0 | 0 | 1 | 21 |
+| LEAD | 22 | 0 | 0 | 1 | 23 |
 
 ## Open questions
 
@@ -448,6 +448,8 @@ lines.
 - [LEAD-364](../../record/leads.d/LEAD-364.md), Open, 0 rest on it: Test whether checkpoints that predict the consequences of acquisitions also come to encode the environment's concealed causal dependencies, in self-play environments built with known ones [advances [CLAIM-1715](../../record/claims.d/CLAIM-1715.md), [CLAIM-1799](../../record/claims.d/CLAIM-1799.md), [QUESTION-575](../../record/questions.d/QUESTION-575.md)] (also: learning-and-inquiry)
 - [LEAD-369](../../record/leads.d/LEAD-369.md), Open, 0 rest on it: Across checkpoints, separate using, constructing, selecting and foreseeing intermediate organization, from direct answers to predictions of later benefit (also: learning-and-inquiry)
 - [LEAD-372](../../record/leads.d/LEAD-372.md), Open, 0 rest on it: Train a small transformer on environments with hidden causal structure, some observationally equivalent and interventionally different, and track five tiers of prediction and self-direction across checkpoints [advances [CLAIM-1710](../../record/claims.d/CLAIM-1710.md), [CLAIM-1715](../../record/claims.d/CLAIM-1715.md), [QUESTION-575](../../record/questions.d/QUESTION-575.md)] (also: learning-and-inquiry)
+- [LEAD-388](../../record/leads.d/LEAD-388.md), Open, 0 rest on it: Write up matched performance with divergent readiness as a bounded paper, with the search for its precursors [advances [CLAIM-1093](../../record/claims.d/CLAIM-1093.md), [CLAIM-1099](../../record/claims.d/CLAIM-1099.md)] (also: realizability)
+- [LEAD-389](../../record/leads.d/LEAD-389.md), Open, 0 rest on it: Write up robust compatibility indexed by what an agent reads and by what it spends as one bounded note [advances [CLAIM-572](../../record/claims.d/CLAIM-572.md)] (also: formal-apparatus)
 - [LEAD-171](../../record/leads.d/LEAD-171.md), Done, 0 rest on it: Write a threshold version of the crowding-out model [advances [CLAIM-602](../../record/claims.d/CLAIM-602.md)] (also: transient-support)
 
 ## Existing accounts

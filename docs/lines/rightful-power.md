@@ -20,7 +20,7 @@ what makes power over others' capabilities rightful and keeps it so — when a c
 | CASE | 0 | 13 | 0 | 0 | 13 |
 | ARG | 0 | 7 | 2 | 0 | 9 |
 | DISTINCTION | 0 | 4 | 0 | 0 | 4 |
-| LEAD | 11 | 0 | 0 | 1 | 12 |
+| LEAD | 14 | 0 | 0 | 1 | 15 |
 
 ## Open questions
 
@@ -200,7 +200,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1658](../../record/claims.d/CLAIM-1658.md): 1 relation(s) inside, 3 outside; also on dependence-and-domination: A service that supplies the means of its own evaluation
 - [CLAIM-1719](../../record/claims.d/CLAIM-1719.md): 1 relation(s) inside, 3 outside; also on will-organization: Binding oneself to an arrangement that governs one's future susceptibility reaches further than binding oneself to an activity, and authorizing a transformative relationship does not authorize it to extinguish one's authority to reconsider it
 - [TERM-130](../../record/terms.d/TERM-130.md): 0 relation(s) inside, 2 outside; also on dependence-and-domination: protected contestability
-- No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [QUESTION-563](../../record/questions.d/QUESTION-563.md), [QUESTION-566](../../record/questions.d/QUESTION-566.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-235](../../record/terms.d/TERM-235.md), [TERM-243](../../record/terms.d/TERM-243.md)
+- No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [QUESTION-563](../../record/questions.d/QUESTION-563.md), [TERM-223](../../record/terms.d/TERM-223.md), [TERM-235](../../record/terms.d/TERM-235.md), [TERM-243](../../record/terms.d/TERM-243.md)
 
 ## All members
 
@@ -390,6 +390,7 @@ lines.
 
 ### LEAD
 
+- [LEAD-343](../../record/leads.d/LEAD-343.md), Open, 1 rest on it: Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization [advances [CLAIM-1601](../../record/claims.d/CLAIM-1601.md), [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)] (also: distributed-agency)
 - [LEAD-033](../../record/leads.d/LEAD-033.md), Open, 0 rest on it: Work the matched constructions of A102 to test whether reasonable rejection explains them without importing principles of standing [advances [QUESTION-481](../../record/questions.d/QUESTION-481.md), [QUESTION-483](../../record/questions.d/QUESTION-483.md), [QUESTION-484](../../record/questions.d/QUESTION-484.md)] (also: organizational-normativity)
 - [LEAD-119](../../record/leads.d/LEAD-119.md), Open, 0 rest on it: Code a corpus of public postmortems for the highest organizational level named among contributing causes and for action items above the reviewing team's authority, internal reviews against independent ones [advances [CLAIM-750](../../record/claims.d/CLAIM-750.md), [CLAIM-751](../../record/claims.d/CLAIM-751.md), [QUESTION-476](../../record/questions.d/QUESTION-476.md)] (also: organizational-normativity)
 - [LEAD-189](../../record/leads.d/LEAD-189.md), Open, 0 rest on it: Read the blameless post-incident practice and check the Tempe prosecution [advances [CLAIM-750](../../record/claims.d/CLAIM-750.md), [CLAIM-751](../../record/claims.d/CLAIM-751.md), [QUESTION-476](../../record/questions.d/QUESTION-476.md)] (also: organizational-normativity)
@@ -400,7 +401,9 @@ lines.
 - [LEAD-280](../../record/leads.d/LEAD-280.md), Open, 0 rest on it: Test whether corrective processes stay effective when their findings go against the interests of the authority that controls their resources, evidence, criteria, personnel or continued existence [advances [CLAIM-1295](../../record/claims.d/CLAIM-1295.md), [CLAIM-1313](../../record/claims.d/CLAIM-1313.md)] (also: will-organization)
 - [LEAD-318](../../record/leads.d/LEAD-318.md), Open, 0 rest on it: Operationalize optimization jurisdiction and test whether it explains outcomes beyond incentive and regulatory-capture accounts [advances [CLAIM-1398](../../record/claims.d/CLAIM-1398.md), [CLAIM-1400](../../record/claims.d/CLAIM-1400.md), [TERM-181](../../record/terms.d/TERM-181.md)] (also: dependence-and-domination)
 - [LEAD-341](../../record/leads.d/LEAD-341.md), Open, 0 rest on it: Trace the manuscript's claims back through their premises and grounds to the literature its borrowed ideas come from [advances [CLAIM-1601](../../record/claims.d/CLAIM-1601.md)] (also: distributed-agency)
-- [LEAD-343](../../record/leads.d/LEAD-343.md), Open, 0 rest on it: Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization [advances [CLAIM-1601](../../record/claims.d/CLAIM-1601.md), [CLAIM-1630](../../record/claims.d/CLAIM-1630.md)] (also: distributed-agency)
+- [LEAD-376](../../record/leads.d/LEAD-376.md), Open, 0 rest on it: Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact [advances [QUESTION-566](../../record/questions.d/QUESTION-566.md)] (also: organizational-normativity)
+- [LEAD-387](../../record/leads.d/LEAD-387.md), Open, 0 rest on it: Write up the non-composition of alignment as a bounded paper of conditional counterexamples [advances [CLAIM-1357](../../record/claims.d/CLAIM-1357.md), [CLAIM-1606](../../record/claims.d/CLAIM-1606.md)] (also: distributed-agency)
+- [LEAD-394](../../record/leads.d/LEAD-394.md), Open, 0 rest on it: Consolidate the record's results on corrective capacity into one bounded account, rechecking each derivation and run [advances [CLAIM-1624](../../record/claims.d/CLAIM-1624.md), [CLAIM-704](../../record/claims.d/CLAIM-704.md), [CLAIM-705](../../record/claims.d/CLAIM-705.md)] (also: dependence-and-domination)
 - [LEAD-104](../../record/leads.d/LEAD-104.md), Done, 0 rest on it: Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity [advances [CLAIM-721](../../record/claims.d/CLAIM-721.md)] (also: dependence-and-domination, transient-support)
 
 ## Existing accounts

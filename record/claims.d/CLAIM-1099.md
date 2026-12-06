@@ -27,7 +27,7 @@ history:
 - version: 3
   date: '2026-12-05'
   note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-tmp9ies6):
+    Flagged at the owner's direction of 2026-12-05 (ADR-171):
     publishable, a demonstrated result held Active that a
     publication lead on matched performance and divergent readiness
     would write up; and novelty-unchecked, since no one has checked

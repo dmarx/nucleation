@@ -23,7 +23,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: QUESTION-025, on the readings it lists
     (Saxe et al., Cagnetta et al., ...): "None of these answers it".
     Derivation half is formal. No other change.

@@ -9,7 +9,7 @@ Every reference in the record is a claim — "this is why things are the way the
 
 Only an `Active` document is in force. `Proposed` and `Deferred` mean *not in force yet* — an open question, being cited as if it were settled — while `Superseded` and `Rejected` mean *no longer in force*, which is often a perfectly good thing to cite: history, or a rejection worth pointing at. Either way the citation should be deliberate, and this section lists the ones nobody has vouched for yet.
 
-**1596 documents cited without acknowledgement.** Not listed: 57211 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
+**1664 documents cited without acknowledgement.** Not listed: 57301 citations someone has already vouched for with an `inactive-ok:` comment at the citing site.
 
 To vouch for one, put the reason where the citation is — `inactive-ok:` covers its own line and the line below it, `inactive-ok-block:` its paragraph, `inactive-ok-file:` the whole page:
 
@@ -1189,8 +1189,9 @@ Promotion is audited in small persisted batches, ranked by expected yield, with 
 
 Do correlated or hierarchical attributes in co-occurrence statistics still give linear attribute directions in an embedding, and with them a concept lattice that is not Boolean?
 
-180 citations in 102 files await a look; 5 other citations of it are acknowledged.
+182 citations in 103 files await a look; 5 other citations of it are acknowledged.
 
+- [`docs/leads/priority/high.md:63`](../leads/priority/high.md)
 - [`record/cases.d/CASE-042.md:87`](../../record/cases.d/CASE-042.md)
 - [`record/cases.d/CASE-344.md:16`](../../record/cases.d/CASE-344.md)
 - [`record/cases.d/CASE-344.md:81`](../../record/cases.d/CASE-344.md)
@@ -1199,11 +1200,12 @@ Do correlated or hierarchical attributes in co-occurrence statistics still give 
 - [`record/claims.d/CLAIM-902.md:29`](../../record/claims.d/CLAIM-902.md)
 - [`record/decisions.d/ADR-060.md:47`](../../record/decisions.d/ADR-060.md)
 - [`record/decisions.d/ADR-060.md:92`](../../record/decisions.d/ADR-060.md)
-- [`record/leads.d/LEAD-147.md:32`](../../record/leads.d/LEAD-147.md)
-- [`record/leads.d/LEAD-147.md:33`](../../record/leads.d/LEAD-147.md)
-- [`record/leads.d/LEAD-147.md:48`](../../record/leads.d/LEAD-147.md)
-- [`record/leads.d/LEAD-147.md:50`](../../record/leads.d/LEAD-147.md)
-- [`record/leads.d/LEAD-147.md:59`](../../record/leads.d/LEAD-147.md)
+- [`record/leads.d/LEAD-147.md:27`](../../record/leads.d/LEAD-147.md)
+- [`record/leads.d/LEAD-147.md:42`](../../record/leads.d/LEAD-147.md)
+- [`record/leads.d/LEAD-147.md:43`](../../record/leads.d/LEAD-147.md)
+- [`record/leads.d/LEAD-147.md:58`](../../record/leads.d/LEAD-147.md)
+- [`record/leads.d/LEAD-147.md:60`](../../record/leads.d/LEAD-147.md)
+- [`record/leads.d/LEAD-147.md:69`](../../record/leads.d/LEAD-147.md)
 - [`record/literature.d/LIT-267.md:35`](../../record/literature.d/LIT-267.md)
 - [`record/literature.d/LIT-267.md:85`](../../record/literature.d/LIT-267.md)
 - [`record/literature.d/LIT-865.md:120`](../../record/literature.d/LIT-865.md)
@@ -1528,8 +1530,9 @@ A work governance-of-possibility is added for the owner's manuscript from the ex
 
 What survives is what receivers recover
 
-83 citations in 55 files await a look; 149 other citations of it are acknowledged.
+84 citations in 56 files await a look; 149 other citations of it are acknowledged.
 
+- [`docs/leads/priority/high.md:16`](../leads/priority/high.md)
 - [`record/arguments.d/ARG-012.md:41`](../../record/arguments.d/ARG-012.md)
 - [`record/arguments.d/ARG-019.md:15`](../../record/arguments.d/ARG-019.md)
 - [`record/arguments.d/ARG-019.md:16`](../../record/arguments.d/ARG-019.md)
@@ -1618,7 +1621,7 @@ What survives is what receivers recover
 
 A work atlas is added for the hyperarticle atlas, a series whose articles are works of their own: a claim is a member when the atlas's prose states it or uses it as a step, and its fiber lists are citations
 
-60 citations in 57 files await a look; 1 other citation of it is acknowledged.
+60 citations in 57 files await a look; 2 other citations of it are acknowledged.
 
 - [`record/arguments.d/ARG-001.md:16`](../../record/arguments.d/ARG-001.md)
 - [`record/arguments.d/ARG-003.md:23`](../../record/arguments.d/ARG-003.md)
@@ -1681,6 +1684,66 @@ A work atlas is added for the hyperarticle atlas, a series whose articles are wo
 - [`record/questions.d/QUESTION-540.md:14`](../../record/questions.d/QUESTION-540.md)
 - [`record/questions.d/QUESTION-540.md:24`](../../record/questions.d/QUESTION-540.md)
 
+### [CLAIM-440](../../record/claims.d/CLAIM-440.md) — Proposed
+
+Appraisal is negotiation among perspectives
+
+53 citations in 28 files await a look; 202 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:23`](../leads/priority/high.md)
+- [`docs/leads/priority/high.md:29`](../leads/priority/high.md)
+- [`docs/leads/priority/high.md:37`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-039.md:71`](../../record/claims.d/CLAIM-039.md)
+- [`record/claims.d/CLAIM-039.md:240`](../../record/claims.d/CLAIM-039.md)
+- [`record/claims.d/CLAIM-1471.md:125`](../../record/claims.d/CLAIM-1471.md)
+- [`record/claims.d/CLAIM-283.md:150`](../../record/claims.d/CLAIM-283.md)
+- [`record/claims.d/CLAIM-347.md:316`](../../record/claims.d/CLAIM-347.md)
+- [`record/claims.d/CLAIM-432.md:28`](../../record/claims.d/CLAIM-432.md)
+- [`record/claims.d/CLAIM-432.md:56`](../../record/claims.d/CLAIM-432.md)
+- [`record/claims.d/CLAIM-432.md:124`](../../record/claims.d/CLAIM-432.md)
+- [`record/claims.d/CLAIM-432.md:249`](../../record/claims.d/CLAIM-432.md)
+- [`record/claims.d/CLAIM-432.md:294`](../../record/claims.d/CLAIM-432.md)
+- [`record/claims.d/CLAIM-436.md:211`](../../record/claims.d/CLAIM-436.md)
+- [`record/claims.d/CLAIM-441.md:21`](../../record/claims.d/CLAIM-441.md)
+- [`record/claims.d/CLAIM-441.md:119`](../../record/claims.d/CLAIM-441.md)
+- [`record/claims.d/CLAIM-442.md:32`](../../record/claims.d/CLAIM-442.md)
+- [`record/claims.d/CLAIM-442.md:105`](../../record/claims.d/CLAIM-442.md)
+- [`record/claims.d/CLAIM-448.md:27`](../../record/claims.d/CLAIM-448.md)
+- [`record/claims.d/CLAIM-448.md:89`](../../record/claims.d/CLAIM-448.md)
+- [`record/claims.d/CLAIM-448.md:109`](../../record/claims.d/CLAIM-448.md)
+- [`record/claims.d/CLAIM-448.md:149`](../../record/claims.d/CLAIM-448.md)
+- [`record/claims.d/CLAIM-449.md:24`](../../record/claims.d/CLAIM-449.md)
+- [`record/claims.d/CLAIM-449.md:54`](../../record/claims.d/CLAIM-449.md)
+- [`record/claims.d/CLAIM-449.md:64`](../../record/claims.d/CLAIM-449.md)
+- [`record/claims.d/CLAIM-449.md:89`](../../record/claims.d/CLAIM-449.md)
+- [`record/claims.d/CLAIM-449.md:113`](../../record/claims.d/CLAIM-449.md)
+- [`record/claims.d/CLAIM-451.md:50`](../../record/claims.d/CLAIM-451.md)
+- [`record/claims.d/CLAIM-451.md:178`](../../record/claims.d/CLAIM-451.md)
+- [`record/claims.d/CLAIM-451.md:179`](../../record/claims.d/CLAIM-451.md)
+- [`record/claims.d/CLAIM-468.md:63`](../../record/claims.d/CLAIM-468.md)
+- [`record/claims.d/CLAIM-468.md:78`](../../record/claims.d/CLAIM-468.md)
+- [`record/claims.d/CLAIM-468.md:98`](../../record/claims.d/CLAIM-468.md)
+- [`record/claims.d/CLAIM-484.md:51`](../../record/claims.d/CLAIM-484.md)
+- [`record/decisions.d/ADR-052.md:43`](../../record/decisions.d/ADR-052.md)
+- [`record/decisions.d/ADR-085.md:98`](../../record/decisions.d/ADR-085.md)
+- [`record/decisions.d/ADR-086.md:69`](../../record/decisions.d/ADR-086.md)
+- [`record/leads.d/LEAD-123.md:68`](../../record/leads.d/LEAD-123.md)
+- [`record/literature.d/LIT-1438.md:108`](../../record/literature.d/LIT-1438.md)
+- [`record/literature.d/LIT-1449.md:93`](../../record/literature.d/LIT-1449.md)
+- [`record/terms.d/TERM-076.md:22`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-076.md:38`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-076.md:159`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-076.md:222`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-076.md:340`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-078.md:34`](../../record/terms.d/TERM-078.md)
+- [`record/theory.d/THEORY-055.md:85`](../../record/theory.d/THEORY-055.md)
+- [`record/theory.d/THEORY-056.md:45`](../../record/theory.d/THEORY-056.md)
+- [`record/theory.d/THEORY-090.md:219`](../../record/theory.d/THEORY-090.md)
+- [`record/theory.d/THEORY-101.md:198`](../../record/theory.d/THEORY-101.md)
+- [`record/theory.d/THEORY-1282.md:100`](../../record/theory.d/THEORY-1282.md)
+- [`record/theory.d/THEORY-662.md:120`](../../record/theory.d/THEORY-662.md)
+- [`record/theory.d/THEORY-662.md:125`](../../record/theory.d/THEORY-662.md)
+
 ### [ADR-108](../../record/decisions.d/ADR-108.md) — Proposed
 
 A delegated reader keeps running notes in the repository, outside the record, on a branch of its own that it pushes as it reads, so the owner can see a reading in flight; the notes are removed when the reading is filed, and no downloaded text is ever committed
@@ -1738,63 +1801,6 @@ A delegated reader keeps running notes in the repository, outside the record, on
 - [`record/notes.d/NOTE-2351.md:23`](../../record/notes.d/NOTE-2351.md)
 - [`record/notes.d/NOTE-2353.md:25`](../../record/notes.d/NOTE-2353.md)
 - [`record/notes.d/NOTE-2419.md:32`](../../record/notes.d/NOTE-2419.md)
-
-### [CLAIM-440](../../record/claims.d/CLAIM-440.md) — Proposed
-
-Appraisal is negotiation among perspectives
-
-50 citations in 27 files await a look; 202 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-039.md:71`](../../record/claims.d/CLAIM-039.md)
-- [`record/claims.d/CLAIM-039.md:240`](../../record/claims.d/CLAIM-039.md)
-- [`record/claims.d/CLAIM-1471.md:125`](../../record/claims.d/CLAIM-1471.md)
-- [`record/claims.d/CLAIM-283.md:150`](../../record/claims.d/CLAIM-283.md)
-- [`record/claims.d/CLAIM-347.md:316`](../../record/claims.d/CLAIM-347.md)
-- [`record/claims.d/CLAIM-432.md:28`](../../record/claims.d/CLAIM-432.md)
-- [`record/claims.d/CLAIM-432.md:56`](../../record/claims.d/CLAIM-432.md)
-- [`record/claims.d/CLAIM-432.md:124`](../../record/claims.d/CLAIM-432.md)
-- [`record/claims.d/CLAIM-432.md:249`](../../record/claims.d/CLAIM-432.md)
-- [`record/claims.d/CLAIM-432.md:294`](../../record/claims.d/CLAIM-432.md)
-- [`record/claims.d/CLAIM-436.md:211`](../../record/claims.d/CLAIM-436.md)
-- [`record/claims.d/CLAIM-441.md:21`](../../record/claims.d/CLAIM-441.md)
-- [`record/claims.d/CLAIM-441.md:119`](../../record/claims.d/CLAIM-441.md)
-- [`record/claims.d/CLAIM-442.md:32`](../../record/claims.d/CLAIM-442.md)
-- [`record/claims.d/CLAIM-442.md:105`](../../record/claims.d/CLAIM-442.md)
-- [`record/claims.d/CLAIM-448.md:27`](../../record/claims.d/CLAIM-448.md)
-- [`record/claims.d/CLAIM-448.md:89`](../../record/claims.d/CLAIM-448.md)
-- [`record/claims.d/CLAIM-448.md:109`](../../record/claims.d/CLAIM-448.md)
-- [`record/claims.d/CLAIM-448.md:149`](../../record/claims.d/CLAIM-448.md)
-- [`record/claims.d/CLAIM-449.md:24`](../../record/claims.d/CLAIM-449.md)
-- [`record/claims.d/CLAIM-449.md:54`](../../record/claims.d/CLAIM-449.md)
-- [`record/claims.d/CLAIM-449.md:64`](../../record/claims.d/CLAIM-449.md)
-- [`record/claims.d/CLAIM-449.md:89`](../../record/claims.d/CLAIM-449.md)
-- [`record/claims.d/CLAIM-449.md:113`](../../record/claims.d/CLAIM-449.md)
-- [`record/claims.d/CLAIM-451.md:50`](../../record/claims.d/CLAIM-451.md)
-- [`record/claims.d/CLAIM-451.md:178`](../../record/claims.d/CLAIM-451.md)
-- [`record/claims.d/CLAIM-451.md:179`](../../record/claims.d/CLAIM-451.md)
-- [`record/claims.d/CLAIM-468.md:63`](../../record/claims.d/CLAIM-468.md)
-- [`record/claims.d/CLAIM-468.md:78`](../../record/claims.d/CLAIM-468.md)
-- [`record/claims.d/CLAIM-468.md:98`](../../record/claims.d/CLAIM-468.md)
-- [`record/claims.d/CLAIM-484.md:51`](../../record/claims.d/CLAIM-484.md)
-- [`record/decisions.d/ADR-052.md:43`](../../record/decisions.d/ADR-052.md)
-- [`record/decisions.d/ADR-085.md:98`](../../record/decisions.d/ADR-085.md)
-- [`record/decisions.d/ADR-086.md:69`](../../record/decisions.d/ADR-086.md)
-- [`record/leads.d/LEAD-123.md:59`](../../record/leads.d/LEAD-123.md)
-- [`record/literature.d/LIT-1438.md:108`](../../record/literature.d/LIT-1438.md)
-- [`record/literature.d/LIT-1449.md:93`](../../record/literature.d/LIT-1449.md)
-- [`record/terms.d/TERM-076.md:22`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-076.md:38`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-076.md:159`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-076.md:222`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-076.md:340`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-078.md:34`](../../record/terms.d/TERM-078.md)
-- [`record/theory.d/THEORY-055.md:85`](../../record/theory.d/THEORY-055.md)
-- [`record/theory.d/THEORY-056.md:45`](../../record/theory.d/THEORY-056.md)
-- [`record/theory.d/THEORY-090.md:219`](../../record/theory.d/THEORY-090.md)
-- [`record/theory.d/THEORY-101.md:198`](../../record/theory.d/THEORY-101.md)
-- [`record/theory.d/THEORY-1282.md:100`](../../record/theory.d/THEORY-1282.md)
-- [`record/theory.d/THEORY-662.md:120`](../../record/theory.d/THEORY-662.md)
-- [`record/theory.d/THEORY-662.md:125`](../../record/theory.d/THEORY-662.md)
 
 ### [ADR-147](../../record/decisions.d/ADR-147.md) — Proposed
 
@@ -1991,6 +1997,53 @@ Structural Decoupling: A Scaffold-Flow Theory of Generalization and Alignment
 - [`record/notes.d/NOTE-324.md:205`](../../record/notes.d/NOTE-324.md)
 - [`record/notes.d/NOTE-324.md:206`](../../record/notes.d/NOTE-324.md)
 
+### [LEAD-008](../../record/leads.d/LEAD-008.md) — Done
+
+Find and read work on what data early in pretraining does to the cost of learning other data later: the owner's recollection of social-media or forum text first easing domain text later, code first easing natural language, and the neighbours the first search found
+
+40 citations in 25 files await a look; 2 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:24`](../leads/priority/high.md)
+- [`record/leads.d/LEAD-002.md:16`](../../record/leads.d/LEAD-002.md)
+- [`record/literature.d/LIT-2844.md:17`](../../record/literature.d/LIT-2844.md)
+- [`record/literature.d/LIT-2844.md:46`](../../record/literature.d/LIT-2844.md)
+- [`record/literature.d/LIT-2845.md:17`](../../record/literature.d/LIT-2845.md)
+- [`record/literature.d/LIT-2845.md:46`](../../record/literature.d/LIT-2845.md)
+- [`record/literature.d/LIT-2846.md:17`](../../record/literature.d/LIT-2846.md)
+- [`record/literature.d/LIT-2846.md:49`](../../record/literature.d/LIT-2846.md)
+- [`record/literature.d/LIT-2848.md:17`](../../record/literature.d/LIT-2848.md)
+- [`record/literature.d/LIT-2848.md:47`](../../record/literature.d/LIT-2848.md)
+- [`record/literature.d/LIT-2850.md:18`](../../record/literature.d/LIT-2850.md)
+- [`record/literature.d/LIT-2850.md:50`](../../record/literature.d/LIT-2850.md)
+- [`record/literature.d/LIT-2851.md:17`](../../record/literature.d/LIT-2851.md)
+- [`record/literature.d/LIT-2851.md:47`](../../record/literature.d/LIT-2851.md)
+- [`record/literature.d/LIT-2853.md:17`](../../record/literature.d/LIT-2853.md)
+- [`record/literature.d/LIT-2853.md:48`](../../record/literature.d/LIT-2853.md)
+- [`record/literature.d/LIT-2856.md:17`](../../record/literature.d/LIT-2856.md)
+- [`record/literature.d/LIT-2856.md:45`](../../record/literature.d/LIT-2856.md)
+- [`record/literature.d/LIT-2857.md:17`](../../record/literature.d/LIT-2857.md)
+- [`record/literature.d/LIT-2857.md:47`](../../record/literature.d/LIT-2857.md)
+- [`record/literature.d/LIT-2858.md:17`](../../record/literature.d/LIT-2858.md)
+- [`record/literature.d/LIT-2858.md:45`](../../record/literature.d/LIT-2858.md)
+- [`record/literature.d/LIT-2862.md:17`](../../record/literature.d/LIT-2862.md)
+- [`record/literature.d/LIT-2862.md:45`](../../record/literature.d/LIT-2862.md)
+- [`record/literature.d/LIT-2863.md:17`](../../record/literature.d/LIT-2863.md)
+- [`record/literature.d/LIT-2863.md:47`](../../record/literature.d/LIT-2863.md)
+- [`record/literature.d/LIT-2864.md:17`](../../record/literature.d/LIT-2864.md)
+- [`record/literature.d/LIT-2864.md:50`](../../record/literature.d/LIT-2864.md)
+- [`record/literature.d/LIT-2865.md:17`](../../record/literature.d/LIT-2865.md)
+- [`record/literature.d/LIT-2865.md:46`](../../record/literature.d/LIT-2865.md)
+- [`record/literature.d/LIT-2866.md:17`](../../record/literature.d/LIT-2866.md)
+- [`record/literature.d/LIT-2866.md:45`](../../record/literature.d/LIT-2866.md)
+- [`record/notes.d/NOTE-2139.md:71`](../../record/notes.d/NOTE-2139.md)
+- [`record/notes.d/NOTE-2143.md:73`](../../record/notes.d/NOTE-2143.md)
+- [`record/notes.d/NOTE-2146.md:76`](../../record/notes.d/NOTE-2146.md)
+- [`record/notes.d/NOTE-2149.md:71`](../../record/notes.d/NOTE-2149.md)
+- [`record/notes.d/NOTE-2152.md:89`](../../record/notes.d/NOTE-2152.md)
+- [`record/notes.d/NOTE-2153.md:66`](../../record/notes.d/NOTE-2153.md)
+- [`record/notes.d/NOTE-2155.md:45`](../../record/notes.d/NOTE-2155.md)
+- [`record/notes.d/NOTE-2158.md:76`](../../record/notes.d/NOTE-2158.md)
+
 ### [ADR-145](../../record/decisions.d/ADR-145.md) — Proposed
 
 Three works are added for the articles of A45 in the exchange Hyper article interpretation, the atlas's three entry points: the theory of inquiry, the record as its operational demonstration, and hyperarticles; a claim is a member when the article states it or uses it as a step
@@ -2036,52 +2089,6 @@ Three works are added for the articles of A45 in the exchange Hyper article inte
 - [`record/claims.d/CLAIM-535.md:61`](../../record/claims.d/CLAIM-535.md)
 - [`record/claims.d/CLAIM-667.md:32`](../../record/claims.d/CLAIM-667.md)
 - [`record/claims.d/CLAIM-668.md:17`](../../record/claims.d/CLAIM-668.md)
-
-### [LEAD-008](../../record/leads.d/LEAD-008.md) — Done
-
-Find and read work on what data early in pretraining does to the cost of learning other data later: the owner's recollection of social-media or forum text first easing domain text later, code first easing natural language, and the neighbours the first search found
-
-39 citations in 24 files await a look; 2 other citations of it are acknowledged.
-
-- [`record/leads.d/LEAD-002.md:16`](../../record/leads.d/LEAD-002.md)
-- [`record/literature.d/LIT-2844.md:17`](../../record/literature.d/LIT-2844.md)
-- [`record/literature.d/LIT-2844.md:46`](../../record/literature.d/LIT-2844.md)
-- [`record/literature.d/LIT-2845.md:17`](../../record/literature.d/LIT-2845.md)
-- [`record/literature.d/LIT-2845.md:46`](../../record/literature.d/LIT-2845.md)
-- [`record/literature.d/LIT-2846.md:17`](../../record/literature.d/LIT-2846.md)
-- [`record/literature.d/LIT-2846.md:49`](../../record/literature.d/LIT-2846.md)
-- [`record/literature.d/LIT-2848.md:17`](../../record/literature.d/LIT-2848.md)
-- [`record/literature.d/LIT-2848.md:47`](../../record/literature.d/LIT-2848.md)
-- [`record/literature.d/LIT-2850.md:18`](../../record/literature.d/LIT-2850.md)
-- [`record/literature.d/LIT-2850.md:50`](../../record/literature.d/LIT-2850.md)
-- [`record/literature.d/LIT-2851.md:17`](../../record/literature.d/LIT-2851.md)
-- [`record/literature.d/LIT-2851.md:47`](../../record/literature.d/LIT-2851.md)
-- [`record/literature.d/LIT-2853.md:17`](../../record/literature.d/LIT-2853.md)
-- [`record/literature.d/LIT-2853.md:48`](../../record/literature.d/LIT-2853.md)
-- [`record/literature.d/LIT-2856.md:17`](../../record/literature.d/LIT-2856.md)
-- [`record/literature.d/LIT-2856.md:45`](../../record/literature.d/LIT-2856.md)
-- [`record/literature.d/LIT-2857.md:17`](../../record/literature.d/LIT-2857.md)
-- [`record/literature.d/LIT-2857.md:47`](../../record/literature.d/LIT-2857.md)
-- [`record/literature.d/LIT-2858.md:17`](../../record/literature.d/LIT-2858.md)
-- [`record/literature.d/LIT-2858.md:45`](../../record/literature.d/LIT-2858.md)
-- [`record/literature.d/LIT-2862.md:17`](../../record/literature.d/LIT-2862.md)
-- [`record/literature.d/LIT-2862.md:45`](../../record/literature.d/LIT-2862.md)
-- [`record/literature.d/LIT-2863.md:17`](../../record/literature.d/LIT-2863.md)
-- [`record/literature.d/LIT-2863.md:47`](../../record/literature.d/LIT-2863.md)
-- [`record/literature.d/LIT-2864.md:17`](../../record/literature.d/LIT-2864.md)
-- [`record/literature.d/LIT-2864.md:50`](../../record/literature.d/LIT-2864.md)
-- [`record/literature.d/LIT-2865.md:17`](../../record/literature.d/LIT-2865.md)
-- [`record/literature.d/LIT-2865.md:46`](../../record/literature.d/LIT-2865.md)
-- [`record/literature.d/LIT-2866.md:17`](../../record/literature.d/LIT-2866.md)
-- [`record/literature.d/LIT-2866.md:45`](../../record/literature.d/LIT-2866.md)
-- [`record/notes.d/NOTE-2139.md:71`](../../record/notes.d/NOTE-2139.md)
-- [`record/notes.d/NOTE-2143.md:73`](../../record/notes.d/NOTE-2143.md)
-- [`record/notes.d/NOTE-2146.md:76`](../../record/notes.d/NOTE-2146.md)
-- [`record/notes.d/NOTE-2149.md:71`](../../record/notes.d/NOTE-2149.md)
-- [`record/notes.d/NOTE-2152.md:89`](../../record/notes.d/NOTE-2152.md)
-- [`record/notes.d/NOTE-2153.md:66`](../../record/notes.d/NOTE-2153.md)
-- [`record/notes.d/NOTE-2155.md:45`](../../record/notes.d/NOTE-2155.md)
-- [`record/notes.d/NOTE-2158.md:76`](../../record/notes.d/NOTE-2158.md)
 
 ### [SYNTHESIS-010](../../record/syntheses.d/SYNTHESIS-010.md) — Superseded
 
@@ -2132,10 +2139,11 @@ When transient support can be withdrawn safely
 
 A decision's status is reviewed for adoption in a protocol of its own: a pass derives, from the record and its tooling, the evidence that each Proposed decision is already in force, sorts them into adopt, adopt after a look, and leave, and puts its recommendations to the owner as a checklist; the owner rules, and the pass changes statuses in its own pull request
 
-36 citations in 35 files await a look; 8 other citations of it are acknowledged.
+37 citations in 36 files await a look; 8 other citations of it are acknowledged.
 
 - [`.claude/skills/write-manuscript/SKILL.md:316`](../../.claude/skills/write-manuscript/SKILL.md)
 - [`.claude/skills/write-manuscript/SKILL.md:387`](../../.claude/skills/write-manuscript/SKILL.md)
+- [`docs/leads/priority/high.md:72`](../leads/priority/high.md)
 - [`record/decisions.d/ADR-068.md:24`](../../record/decisions.d/ADR-068.md)
 - [`record/decisions.d/ADR-075.md:44`](../../record/decisions.d/ADR-075.md)
 - [`record/decisions.d/ADR-078.md:14`](../../record/decisions.d/ADR-078.md)
@@ -2359,7 +2367,7 @@ goal-conduciveness valence
 - [`record/claims.d/CLAIM-451.md:50`](../../record/claims.d/CLAIM-451.md)
 - [`record/claims.d/CLAIM-505.md:46`](../../record/claims.d/CLAIM-505.md)
 - [`record/decisions.d/ADR-052.md:50`](../../record/decisions.d/ADR-052.md)
-- [`record/leads.d/LEAD-314.md:93`](../../record/leads.d/LEAD-314.md)
+- [`record/leads.d/LEAD-314.md:103`](../../record/leads.d/LEAD-314.md)
 - [`record/literature.d/LIT-1438.md:108`](../../record/literature.d/LIT-1438.md)
 - [`record/literature.d/LIT-1449.md:93`](../../record/literature.d/LIT-1449.md)
 - [`record/questions.d/QUESTION-269.md:20`](../../record/questions.d/QUESTION-269.md)
@@ -2477,6 +2485,40 @@ The wrong beyond violation breaches answerability
 - [`record/claims.d/CLAIM-624.md:214`](../../record/claims.d/CLAIM-624.md)
 - [`record/claims.d/CLAIM-624.md:216`](../../record/claims.d/CLAIM-624.md)
 
+### [CLAIM-157](../../record/claims.d/CLAIM-157.md) — Proposed
+
+A combined form is a gap-isolated block
+
+27 citations in 12 files await a look; 299 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:21`](../leads/priority/high.md)
+- [`docs/leads/priority/high.md:43`](../leads/priority/high.md)
+- [`record/cases.d/CASE-101.md:50`](../../record/cases.d/CASE-101.md)
+- [`record/cases.d/CASE-101.md:91`](../../record/cases.d/CASE-101.md)
+- [`record/claims.d/CLAIM-194.md:39`](../../record/claims.d/CLAIM-194.md)
+- [`record/claims.d/CLAIM-194.md:99`](../../record/claims.d/CLAIM-194.md)
+- [`record/claims.d/CLAIM-478.md:244`](../../record/claims.d/CLAIM-478.md)
+- [`record/claims.d/CLAIM-526.md:140`](../../record/claims.d/CLAIM-526.md)
+- [`record/literature.d/LIT-1642.md:77`](../../record/literature.d/LIT-1642.md)
+- [`record/questions.d/QUESTION-042.md:18`](../../record/questions.d/QUESTION-042.md)
+- [`record/questions.d/QUESTION-042.md:29`](../../record/questions.d/QUESTION-042.md)
+- [`record/questions.d/QUESTION-042.md:33`](../../record/questions.d/QUESTION-042.md)
+- [`record/questions.d/QUESTION-042.md:40`](../../record/questions.d/QUESTION-042.md)
+- [`record/questions.d/QUESTION-065.md:19`](../../record/questions.d/QUESTION-065.md)
+- [`record/questions.d/QUESTION-065.md:32`](../../record/questions.d/QUESTION-065.md)
+- [`record/questions.d/QUESTION-065.md:43`](../../record/questions.d/QUESTION-065.md)
+- [`record/questions.d/QUESTION-065.md:52`](../../record/questions.d/QUESTION-065.md)
+- [`record/questions.d/QUESTION-115.md:127`](../../record/questions.d/QUESTION-115.md)
+- [`record/questions.d/QUESTION-116.md:13`](../../record/questions.d/QUESTION-116.md)
+- [`record/questions.d/QUESTION-116.md:30`](../../record/questions.d/QUESTION-116.md)
+- [`record/questions.d/QUESTION-116.md:45`](../../record/questions.d/QUESTION-116.md)
+- [`record/questions.d/QUESTION-116.md:64`](../../record/questions.d/QUESTION-116.md)
+- [`record/questions.d/QUESTION-116.md:81`](../../record/questions.d/QUESTION-116.md)
+- [`record/questions.d/QUESTION-125.md:23`](../../record/questions.d/QUESTION-125.md)
+- [`record/questions.d/QUESTION-125.md:51`](../../record/questions.d/QUESTION-125.md)
+- [`record/questions.d/QUESTION-125.md:62`](../../record/questions.d/QUESTION-125.md)
+- [`record/terms.d/TERM-087.md:139`](../../record/terms.d/TERM-087.md)
+
 ### [DISTINCTION-001](../../record/distinctions.d/DISTINCTION-001.md) — Proposed
 
 An evaluator can be gamed from inside, by a learner trained on it, or from outside
@@ -2569,7 +2611,7 @@ Wanting and liking are perspective-relative
 - [`record/claims.d/CLAIM-447.md:145`](../../record/claims.d/CLAIM-447.md)
 - [`record/decisions.d/ADR-161.md:106`](../../record/decisions.d/ADR-161.md)
 - [`record/decisions.d/ADR-161.md:107`](../../record/decisions.d/ADR-161.md)
-- [`record/leads.d/LEAD-336.md:58`](../../record/leads.d/LEAD-336.md)
+- [`record/leads.d/LEAD-336.md:59`](../../record/leads.d/LEAD-336.md)
 - [`record/notes.d/NOTE-1488.md:185`](../../record/notes.d/NOTE-1488.md)
 - [`record/questions.d/QUESTION-271.md:66`](../../record/questions.d/QUESTION-271.md)
 - [`record/theory.d/THEORY-1286.md:92`](../../record/theory.d/THEORY-1286.md)
@@ -2597,8 +2639,8 @@ Contested and accepted open-source successions
 - [`record/claims.d/CLAIM-328.md:156`](../../record/claims.d/CLAIM-328.md)
 - [`record/claims.d/CLAIM-463.md:158`](../../record/claims.d/CLAIM-463.md)
 - [`record/claims.d/CLAIM-521.md:143`](../../record/claims.d/CLAIM-521.md)
-- [`record/leads.d/LEAD-185.md:45`](../../record/leads.d/LEAD-185.md)
-- [`record/leads.d/LEAD-185.md:52`](../../record/leads.d/LEAD-185.md)
+- [`record/leads.d/LEAD-185.md:53`](../../record/leads.d/LEAD-185.md)
+- [`record/leads.d/LEAD-185.md:60`](../../record/leads.d/LEAD-185.md)
 - [`record/notes.d/NOTE-1795.md:128`](../../record/notes.d/NOTE-1795.md)
 - [`record/questions.d/QUESTION-118.md:264`](../../record/questions.d/QUESTION-118.md)
 - [`record/questions.d/QUESTION-118.md:268`](../../record/questions.d/QUESTION-118.md)
@@ -2608,38 +2650,6 @@ Contested and accepted open-source successions
 - [`record/syntheses.d/SYNTHESIS-048.md:725`](../../record/syntheses.d/SYNTHESIS-048.md)
 - [`record/syntheses.d/SYNTHESIS-056.md:735`](../../record/syntheses.d/SYNTHESIS-056.md)
 - [`record/syntheses.d/SYNTHESIS-080.md:288`](../../record/syntheses.d/SYNTHESIS-080.md)
-
-### [CLAIM-157](../../record/claims.d/CLAIM-157.md) — Proposed
-
-A combined form is a gap-isolated block
-
-25 citations in 11 files await a look; 299 other citations of it are acknowledged.
-
-- [`record/cases.d/CASE-101.md:50`](../../record/cases.d/CASE-101.md)
-- [`record/cases.d/CASE-101.md:91`](../../record/cases.d/CASE-101.md)
-- [`record/claims.d/CLAIM-194.md:39`](../../record/claims.d/CLAIM-194.md)
-- [`record/claims.d/CLAIM-194.md:99`](../../record/claims.d/CLAIM-194.md)
-- [`record/claims.d/CLAIM-478.md:244`](../../record/claims.d/CLAIM-478.md)
-- [`record/claims.d/CLAIM-526.md:140`](../../record/claims.d/CLAIM-526.md)
-- [`record/literature.d/LIT-1642.md:77`](../../record/literature.d/LIT-1642.md)
-- [`record/questions.d/QUESTION-042.md:18`](../../record/questions.d/QUESTION-042.md)
-- [`record/questions.d/QUESTION-042.md:29`](../../record/questions.d/QUESTION-042.md)
-- [`record/questions.d/QUESTION-042.md:33`](../../record/questions.d/QUESTION-042.md)
-- [`record/questions.d/QUESTION-042.md:40`](../../record/questions.d/QUESTION-042.md)
-- [`record/questions.d/QUESTION-065.md:19`](../../record/questions.d/QUESTION-065.md)
-- [`record/questions.d/QUESTION-065.md:32`](../../record/questions.d/QUESTION-065.md)
-- [`record/questions.d/QUESTION-065.md:43`](../../record/questions.d/QUESTION-065.md)
-- [`record/questions.d/QUESTION-065.md:52`](../../record/questions.d/QUESTION-065.md)
-- [`record/questions.d/QUESTION-115.md:127`](../../record/questions.d/QUESTION-115.md)
-- [`record/questions.d/QUESTION-116.md:13`](../../record/questions.d/QUESTION-116.md)
-- [`record/questions.d/QUESTION-116.md:30`](../../record/questions.d/QUESTION-116.md)
-- [`record/questions.d/QUESTION-116.md:45`](../../record/questions.d/QUESTION-116.md)
-- [`record/questions.d/QUESTION-116.md:64`](../../record/questions.d/QUESTION-116.md)
-- [`record/questions.d/QUESTION-116.md:81`](../../record/questions.d/QUESTION-116.md)
-- [`record/questions.d/QUESTION-125.md:23`](../../record/questions.d/QUESTION-125.md)
-- [`record/questions.d/QUESTION-125.md:51`](../../record/questions.d/QUESTION-125.md)
-- [`record/questions.d/QUESTION-125.md:62`](../../record/questions.d/QUESTION-125.md)
-- [`record/terms.d/TERM-087.md:139`](../../record/terms.d/TERM-087.md)
 
 ### [THEORY-002](../../record/theory.d/THEORY-002.md) — Proposed
 
@@ -2676,7 +2686,7 @@ Kernel convergence fixes features up to symmetry
 
 Service responsibility includes keeping the grounds others will need
 
-22 citations in 20 files await a look; 4 other citations of it are acknowledged.
+23 citations in 21 files await a look; 5 other citations of it are acknowledged.
 
 - [`record/cases.d/CASE-448.md:67`](../../record/cases.d/CASE-448.md)
 - [`record/claims.d/CLAIM-1668.md:86`](../../record/claims.d/CLAIM-1668.md)
@@ -2693,6 +2703,7 @@ Service responsibility includes keeping the grounds others will need
 - [`record/claims.d/CLAIM-182.md:171`](../../record/claims.d/CLAIM-182.md)
 - [`record/claims.d/CLAIM-294.md:190`](../../record/claims.d/CLAIM-294.md)
 - [`record/decisions.d/ADR-167.md:77`](../../record/decisions.d/ADR-167.md)
+- [`record/decisions.d/ADR-171.md:86`](../../record/decisions.d/ADR-171.md)
 - [`record/terms.d/TERM-127.md:189`](../../record/terms.d/TERM-127.md)
 - [`record/terms.d/TERM-217.md:30`](../../record/terms.d/TERM-217.md)
 - [`record/theory.d/THEORY-2340.md:68`](../../record/theory.d/THEORY-2340.md)
@@ -2705,8 +2716,9 @@ Service responsibility includes keeping the grounds others will need
 
 Luria constitutes its record's objects
 
-22 citations in 19 files await a look; 46 other citations of it are acknowledged.
+23 citations in 20 files await a look; 46 other citations of it are acknowledged.
 
+- [`docs/leads/priority/medium.md:102`](../leads/priority/medium.md)
 - [`docs/syntheses/admission/unadmitted.md:13`](../syntheses/admission/unadmitted.md)
 - [`docs/syntheses/role/thesis.md:23`](../syntheses/role/thesis.md)
 - [`docs/syntheses/warrant/interpretive.md:22`](../syntheses/warrant/interpretive.md)
@@ -2734,8 +2746,9 @@ Luria constitutes its record's objects
 
 Relata are to relations as realizations to specs
 
-22 citations in 21 files await a look; 123 other citations of it are acknowledged.
+23 citations in 22 files await a look; 123 other citations of it are acknowledged.
 
+- [`docs/leads/priority/medium.md:135`](../leads/priority/medium.md)
 - [`record/claims.d/CLAIM-405.md:205`](../../record/claims.d/CLAIM-405.md)
 - [`record/claims.d/CLAIM-471.md:31`](../../record/claims.d/CLAIM-471.md)
 - [`record/claims.d/CLAIM-476.md:198`](../../record/claims.d/CLAIM-476.md)
@@ -2827,13 +2840,13 @@ The discourse on alignment is myopic and overdue for a course correction
 - [`record/claims.d/CLAIM-1635.md:41`](../../record/claims.d/CLAIM-1635.md)
 - [`record/claims.d/CLAIM-1635.md:47`](../../record/claims.d/CLAIM-1635.md)
 - [`record/claims.d/CLAIM-1635.md:64`](../../record/claims.d/CLAIM-1635.md)
-- [`record/leads.d/LEAD-341.md:28`](../../record/leads.d/LEAD-341.md)
-- [`record/leads.d/LEAD-341.md:67`](../../record/leads.d/LEAD-341.md)
-- [`record/leads.d/LEAD-343.md:34`](../../record/leads.d/LEAD-343.md)
-- [`record/leads.d/LEAD-343.md:47`](../../record/leads.d/LEAD-343.md)
-- [`record/leads.d/LEAD-343.md:99`](../../record/leads.d/LEAD-343.md)
-- [`record/leads.d/LEAD-343.md:113`](../../record/leads.d/LEAD-343.md)
-- [`record/leads.d/LEAD-343.md:116`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-341.md:29`](../../record/leads.d/LEAD-341.md)
+- [`record/leads.d/LEAD-341.md:68`](../../record/leads.d/LEAD-341.md)
+- [`record/leads.d/LEAD-343.md:36`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-343.md:49`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-343.md:101`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-343.md:115`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-343.md:118`](../../record/leads.d/LEAD-343.md)
 - [`record/theory.d/THEORY-2383.md:81`](../../record/theory.d/THEORY-2383.md)
 - [`record/theory.d/THEORY-2389.md:74`](../../record/theory.d/THEORY-2389.md)
 - [`record/theory.d/THEORY-2395.md:66`](../../record/theory.d/THEORY-2395.md)
@@ -2976,6 +2989,32 @@ No action is selfless
 - [`record/theory.d/THEORY-1114.md:38`](../../record/theory.d/THEORY-1114.md)
 - [`record/theory.d/THEORY-655.md:32`](../../record/theory.d/THEORY-655.md)
 
+### [LEAD-181](../../record/leads.d/LEAD-181.md) — Done
+
+Use the tolerance-indexed simulation to test whether penalizing newly recognized violations produces avoidance of inquiry
+
+19 citations in 11 files await a look; 2 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:123`](../leads/priority/medium.md)
+- [`record/cases.d/CASE-396.md:20`](../../record/cases.d/CASE-396.md)
+- [`record/cases.d/CASE-396.md:45`](../../record/cases.d/CASE-396.md)
+- [`record/cases.d/CASE-396.md:78`](../../record/cases.d/CASE-396.md)
+- [`record/claims.d/CLAIM-1064.md:19`](../../record/claims.d/CLAIM-1064.md)
+- [`record/claims.d/CLAIM-1120.md:20`](../../record/claims.d/CLAIM-1120.md)
+- [`record/claims.d/CLAIM-1120.md:66`](../../record/claims.d/CLAIM-1120.md)
+- [`record/claims.d/CLAIM-1120.md:108`](../../record/claims.d/CLAIM-1120.md)
+- [`record/claims.d/CLAIM-1120.md:123`](../../record/claims.d/CLAIM-1120.md)
+- [`record/claims.d/CLAIM-657.md:151`](../../record/claims.d/CLAIM-657.md)
+- [`record/claims.d/CLAIM-662.md:204`](../../record/claims.d/CLAIM-662.md)
+- [`record/claims.d/CLAIM-663.md:147`](../../record/claims.d/CLAIM-663.md)
+- [`record/claims.d/CLAIM-997.md:21`](../../record/claims.d/CLAIM-997.md)
+- [`record/claims.d/CLAIM-997.md:51`](../../record/claims.d/CLAIM-997.md)
+- [`record/claims.d/CLAIM-997.md:74`](../../record/claims.d/CLAIM-997.md)
+- [`record/claims.d/CLAIM-997.md:126`](../../record/claims.d/CLAIM-997.md)
+- [`record/questions.d/QUESTION-279.md:189`](../../record/questions.d/QUESTION-279.md)
+- [`record/questions.d/QUESTION-456.md:276`](../../record/questions.d/QUESTION-456.md)
+- [`record/retrospectives.d/RETRO-009.md:82`](../../record/retrospectives.d/RETRO-009.md)
+
 ### [SYNTHESIS-027](../../record/syntheses.d/SYNTHESIS-027.md) — Proposed
 
 Low use does not show a reserve is waste
@@ -3053,30 +3092,30 @@ Taking part can precede reinterpretation
 - [`record/theory.d/THEORY-1280.md:111`](../../record/theory.d/THEORY-1280.md)
 - [`record/theory.d/THEORY-1284.md:73`](../../record/theory.d/THEORY-1284.md)
 
-### [LEAD-181](../../record/leads.d/LEAD-181.md) — Done
+### [CLAIM-478](../../record/claims.d/CLAIM-478.md) — Proposed
 
-Use the tolerance-indexed simulation to test whether penalizing newly recognized violations produces avoidance of inquiry
+Rate differences make structure
 
-18 citations in 10 files await a look; 2 other citations of it are acknowledged.
+18 citations in 17 files await a look; 302 other citations of it are acknowledged.
 
-- [`record/cases.d/CASE-396.md:20`](../../record/cases.d/CASE-396.md)
-- [`record/cases.d/CASE-396.md:45`](../../record/cases.d/CASE-396.md)
-- [`record/cases.d/CASE-396.md:78`](../../record/cases.d/CASE-396.md)
-- [`record/claims.d/CLAIM-1064.md:19`](../../record/claims.d/CLAIM-1064.md)
-- [`record/claims.d/CLAIM-1120.md:20`](../../record/claims.d/CLAIM-1120.md)
-- [`record/claims.d/CLAIM-1120.md:66`](../../record/claims.d/CLAIM-1120.md)
-- [`record/claims.d/CLAIM-1120.md:108`](../../record/claims.d/CLAIM-1120.md)
-- [`record/claims.d/CLAIM-1120.md:123`](../../record/claims.d/CLAIM-1120.md)
-- [`record/claims.d/CLAIM-657.md:151`](../../record/claims.d/CLAIM-657.md)
-- [`record/claims.d/CLAIM-662.md:204`](../../record/claims.d/CLAIM-662.md)
-- [`record/claims.d/CLAIM-663.md:147`](../../record/claims.d/CLAIM-663.md)
-- [`record/claims.d/CLAIM-997.md:21`](../../record/claims.d/CLAIM-997.md)
-- [`record/claims.d/CLAIM-997.md:51`](../../record/claims.d/CLAIM-997.md)
-- [`record/claims.d/CLAIM-997.md:74`](../../record/claims.d/CLAIM-997.md)
-- [`record/claims.d/CLAIM-997.md:126`](../../record/claims.d/CLAIM-997.md)
-- [`record/questions.d/QUESTION-279.md:189`](../../record/questions.d/QUESTION-279.md)
-- [`record/questions.d/QUESTION-456.md:276`](../../record/questions.d/QUESTION-456.md)
-- [`record/retrospectives.d/RETRO-009.md:82`](../../record/retrospectives.d/RETRO-009.md)
+- [`docs/leads/priority/high.md:47`](../leads/priority/high.md)
+- [`docs/syntheses/admission/admitted.md:15`](../syntheses/admission/admitted.md)
+- [`docs/syntheses/role/thesis.md:15`](../syntheses/role/thesis.md)
+- [`docs/syntheses/route/hypothesis.md:15`](../syntheses/route/hypothesis.md)
+- [`docs/syntheses/warrant/interpretive.md:15`](../syntheses/warrant/interpretive.md)
+- [`record/claims.d/CLAIM-526.md:139`](../../record/claims.d/CLAIM-526.md)
+- [`record/decisions.d/ADR-136.md:67`](../../record/decisions.d/ADR-136.md)
+- [`record/literature.d/LIT-1632.md:59`](../../record/literature.d/LIT-1632.md)
+- [`record/literature.d/LIT-1638.md:74`](../../record/literature.d/LIT-1638.md)
+- [`record/literature.d/LIT-1671.md:59`](../../record/literature.d/LIT-1671.md)
+- [`record/literature.d/LIT-1887.md:67`](../../record/literature.d/LIT-1887.md)
+- [`record/literature.d/LIT-1897.md:69`](../../record/literature.d/LIT-1897.md)
+- [`record/literature.d/LIT-2233.md:25`](../../record/literature.d/LIT-2233.md)
+- [`record/literature.d/LIT-2233.md:38`](../../record/literature.d/LIT-2233.md)
+- [`record/syntheses.d/SYNTHESIS-054.md:717`](../../record/syntheses.d/SYNTHESIS-054.md)
+- [`record/syntheses.d/SYNTHESIS-088.md:474`](../../record/syntheses.d/SYNTHESIS-088.md)
+- [`record/syntheses.d/SYNTHESIS-123.md:27`](../../record/syntheses.d/SYNTHESIS-123.md)
+- [`record/terms.d/TERM-088.md:134`](../../record/terms.d/TERM-088.md)
 
 ### [LIT-310](../../record/literature.d/LIT-310.md) — Proposed
 
@@ -3252,30 +3291,6 @@ Valence is felt when the system models it
 - [`record/theory.d/THEORY-873.md:34`](../../record/theory.d/THEORY-873.md)
 - [`record/theory.d/THEORY-882.md:36`](../../record/theory.d/THEORY-882.md)
 
-### [CLAIM-478](../../record/claims.d/CLAIM-478.md) — Proposed
-
-Rate differences make structure
-
-17 citations in 16 files await a look; 302 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/admitted.md:15`](../syntheses/admission/admitted.md)
-- [`docs/syntheses/role/thesis.md:15`](../syntheses/role/thesis.md)
-- [`docs/syntheses/route/hypothesis.md:15`](../syntheses/route/hypothesis.md)
-- [`docs/syntheses/warrant/interpretive.md:15`](../syntheses/warrant/interpretive.md)
-- [`record/claims.d/CLAIM-526.md:139`](../../record/claims.d/CLAIM-526.md)
-- [`record/decisions.d/ADR-136.md:67`](../../record/decisions.d/ADR-136.md)
-- [`record/literature.d/LIT-1632.md:59`](../../record/literature.d/LIT-1632.md)
-- [`record/literature.d/LIT-1638.md:74`](../../record/literature.d/LIT-1638.md)
-- [`record/literature.d/LIT-1671.md:59`](../../record/literature.d/LIT-1671.md)
-- [`record/literature.d/LIT-1887.md:67`](../../record/literature.d/LIT-1887.md)
-- [`record/literature.d/LIT-1897.md:69`](../../record/literature.d/LIT-1897.md)
-- [`record/literature.d/LIT-2233.md:25`](../../record/literature.d/LIT-2233.md)
-- [`record/literature.d/LIT-2233.md:38`](../../record/literature.d/LIT-2233.md)
-- [`record/syntheses.d/SYNTHESIS-054.md:717`](../../record/syntheses.d/SYNTHESIS-054.md)
-- [`record/syntheses.d/SYNTHESIS-088.md:474`](../../record/syntheses.d/SYNTHESIS-088.md)
-- [`record/syntheses.d/SYNTHESIS-123.md:27`](../../record/syntheses.d/SYNTHESIS-123.md)
-- [`record/terms.d/TERM-088.md:134`](../../record/terms.d/TERM-088.md)
-
 ### [DISTINCTION-007](../../record/distinctions.d/DISTINCTION-007.md) — Proposed
 
 A feed manages availability; a record keeps persistence and provenance
@@ -3403,8 +3418,8 @@ Obligation is internalized joint-agent pressure
 17 citations in 16 files await a look; 18 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-096.md:56`](../../record/claims.d/CLAIM-096.md)
-- [`record/leads.d/LEAD-198.md:55`](../../record/leads.d/LEAD-198.md)
-- [`record/leads.d/LEAD-198.md:62`](../../record/leads.d/LEAD-198.md)
+- [`record/leads.d/LEAD-198.md:64`](../../record/leads.d/LEAD-198.md)
+- [`record/leads.d/LEAD-198.md:71`](../../record/leads.d/LEAD-198.md)
 - [`record/literature.d/LIT-2890.md:8`](../../record/literature.d/LIT-2890.md)
 - [`record/literature.d/LIT-2902.md:52`](../../record/literature.d/LIT-2902.md)
 - [`record/notes.d/NOTE-2180.md:97`](../../record/notes.d/NOTE-2180.md)
@@ -3419,6 +3434,29 @@ Obligation is internalized joint-agent pressure
 - [`record/notes.d/NOTE-2206.md:68`](../../record/notes.d/NOTE-2206.md)
 - [`record/notes.d/NOTE-2209.md:74`](../../record/notes.d/NOTE-2209.md)
 - [`record/notes.d/NOTE-2211.md:64`](../../record/notes.d/NOTE-2211.md)
+
+### [CLAIM-445](../../record/claims.d/CLAIM-445.md) — Proposed
+
+Protective regimes become self-maintaining
+
+16 citations in 15 files await a look; 143 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:99`](../leads/priority/medium.md)
+- [`docs/syntheses/admission/admitted.md:14`](../syntheses/admission/admitted.md)
+- [`docs/syntheses/role/thesis.md:14`](../syntheses/role/thesis.md)
+- [`docs/syntheses/route/hypothesis.md:14`](../syntheses/route/hypothesis.md)
+- [`docs/syntheses/warrant/interpretive.md:14`](../syntheses/warrant/interpretive.md)
+- [`record/cases.d/CASE-157.md:137`](../../record/cases.d/CASE-157.md)
+- [`record/claims.d/CLAIM-446.md:296`](../../record/claims.d/CLAIM-446.md)
+- [`record/claims.d/CLAIM-446.md:321`](../../record/claims.d/CLAIM-446.md)
+- [`record/decisions.d/ADR-089.md:75`](../../record/decisions.d/ADR-089.md)
+- [`record/literature.d/LIT-1475.md:42`](../../record/literature.d/LIT-1475.md)
+- [`record/literature.d/LIT-1481.md:68`](../../record/literature.d/LIT-1481.md)
+- [`record/literature.d/LIT-1485.md:61`](../../record/literature.d/LIT-1485.md)
+- [`record/literature.d/LIT-1493.md:45`](../../record/literature.d/LIT-1493.md)
+- [`record/literature.d/LIT-1495.md:55`](../../record/literature.d/LIT-1495.md)
+- [`record/literature.d/LIT-1499.md:46`](../../record/literature.d/LIT-1499.md)
+- [`record/questions.d/QUESTION-045.md:104`](../../record/questions.d/QUESTION-045.md)
 
 ### [LEAD-002](../../record/leads.d/LEAD-002.md) — Done
 
@@ -3556,27 +3594,27 @@ Silenced and negotiating processes look alike
 - [`record/syntheses.d/SYNTHESIS-125.md:647`](../../record/syntheses.d/SYNTHESIS-125.md)
 - [`record/terms.d/TERM-006.md:45`](../../record/terms.d/TERM-006.md)
 
-### [CLAIM-445](../../record/claims.d/CLAIM-445.md) — Proposed
+### [CLAIM-441](../../record/claims.d/CLAIM-441.md) — Proposed
 
-Protective regimes become self-maintaining
+Flow tells against no-contest, no-valence
 
-15 citations in 14 files await a look; 142 other citations of it are acknowledged.
+15 citations in 6 files await a look; 58 other citations of it are acknowledged.
 
-- [`docs/syntheses/admission/admitted.md:14`](../syntheses/admission/admitted.md)
-- [`docs/syntheses/role/thesis.md:14`](../syntheses/role/thesis.md)
-- [`docs/syntheses/route/hypothesis.md:14`](../syntheses/route/hypothesis.md)
-- [`docs/syntheses/warrant/interpretive.md:14`](../syntheses/warrant/interpretive.md)
-- [`record/cases.d/CASE-157.md:137`](../../record/cases.d/CASE-157.md)
-- [`record/claims.d/CLAIM-446.md:296`](../../record/claims.d/CLAIM-446.md)
-- [`record/claims.d/CLAIM-446.md:321`](../../record/claims.d/CLAIM-446.md)
-- [`record/decisions.d/ADR-089.md:75`](../../record/decisions.d/ADR-089.md)
-- [`record/literature.d/LIT-1475.md:42`](../../record/literature.d/LIT-1475.md)
-- [`record/literature.d/LIT-1481.md:68`](../../record/literature.d/LIT-1481.md)
-- [`record/literature.d/LIT-1485.md:61`](../../record/literature.d/LIT-1485.md)
-- [`record/literature.d/LIT-1493.md:45`](../../record/literature.d/LIT-1493.md)
-- [`record/literature.d/LIT-1495.md:55`](../../record/literature.d/LIT-1495.md)
-- [`record/literature.d/LIT-1499.md:46`](../../record/literature.d/LIT-1499.md)
-- [`record/questions.d/QUESTION-045.md:104`](../../record/questions.d/QUESTION-045.md)
+- [`docs/leads/priority/high.md:29`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-1471.md:126`](../../record/claims.d/CLAIM-1471.md)
+- [`record/claims.d/CLAIM-437.md:225`](../../record/claims.d/CLAIM-437.md)
+- [`record/claims.d/CLAIM-437.md:235`](../../record/claims.d/CLAIM-437.md)
+- [`record/claims.d/CLAIM-437.md:294`](../../record/claims.d/CLAIM-437.md)
+- [`record/claims.d/CLAIM-440.md:290`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-440.md:451`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-440.md:466`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-440.md:522`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-440.md:536`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-449.md:27`](../../record/claims.d/CLAIM-449.md)
+- [`record/claims.d/CLAIM-449.md:95`](../../record/claims.d/CLAIM-449.md)
+- [`record/terms.d/TERM-076.md:336`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-076.md:350`](../../record/terms.d/TERM-076.md)
+- [`record/terms.d/TERM-076.md:356`](../../record/terms.d/TERM-076.md)
 
 ### [CLAIM-468](../../record/claims.d/CLAIM-468.md) — Proposed
 
@@ -3644,6 +3682,48 @@ Synergy lets macro features predict the future
 - [`record/theory.d/THEORY-707.md:89`](../../record/theory.d/THEORY-707.md)
 - [`record/theory.d/THEORY-712.md:96`](../../record/theory.d/THEORY-712.md)
 
+### [ADR-146](../../record/decisions.d/ADR-146.md) — Proposed
+
+The fifteen scopes of the hyperarticle atlas are documented as lines: ten map to lines the record has, and four new lines are added for the organization of perspective, self-correction, governing possibility and scholarly publishing
+
+14 citations in 14 files await a look; 7 other citations of it are acknowledged.
+
+- [`record/arguments.d/ARG-062.md:37`](../../record/arguments.d/ARG-062.md)
+- [`record/cases.d/CASE-132.md:17`](../../record/cases.d/CASE-132.md)
+- [`record/cases.d/CASE-138.md:33`](../../record/cases.d/CASE-138.md)
+- [`record/claims.d/CLAIM-177.md:32`](../../record/claims.d/CLAIM-177.md)
+- [`record/claims.d/CLAIM-1834.md:71`](../../record/claims.d/CLAIM-1834.md)
+- [`record/claims.d/CLAIM-403.md:64`](../../record/claims.d/CLAIM-403.md)
+- [`record/claims.d/CLAIM-466.md:37`](../../record/claims.d/CLAIM-466.md)
+- [`record/claims.d/CLAIM-523.md:83`](../../record/claims.d/CLAIM-523.md)
+- [`record/claims.d/CLAIM-535.md:54`](../../record/claims.d/CLAIM-535.md)
+- [`record/claims.d/CLAIM-703.md:94`](../../record/claims.d/CLAIM-703.md)
+- [`record/claims.d/CLAIM-723.md:36`](../../record/claims.d/CLAIM-723.md)
+- [`record/decisions.d/ADR-145.md:23`](../../record/decisions.d/ADR-145.md)
+- [`record/terms.d/TERM-064.md:78`](../../record/terms.d/TERM-064.md)
+- [`record/terms.d/TERM-126.md:30`](../../record/terms.d/TERM-126.md)
+
+### [CLAIM-024](../../record/claims.d/CLAIM-024.md) — Proposed
+
+Nothing here is new but a question
+
+14 citations in 7 files await a look; 35 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:45`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-482.md:125`](../../record/claims.d/CLAIM-482.md)
+- [`record/claims.d/CLAIM-487.md:38`](../../record/claims.d/CLAIM-487.md)
+- [`record/claims.d/CLAIM-487.md:68`](../../record/claims.d/CLAIM-487.md)
+- [`record/claims.d/CLAIM-487.md:77`](../../record/claims.d/CLAIM-487.md)
+- [`record/decisions.d/ADR-057.md:39`](../../record/decisions.d/ADR-057.md)
+- [`record/decisions.d/ADR-061.md:114`](../../record/decisions.d/ADR-061.md)
+- [`record/notes.d/NOTE-2191.md:81`](../../record/notes.d/NOTE-2191.md)
+- [`record/notes.d/NOTE-2191.md:84`](../../record/notes.d/NOTE-2191.md)
+- [`record/questions.d/QUESTION-056.md:15`](../../record/questions.d/QUESTION-056.md)
+- [`record/questions.d/QUESTION-056.md:25`](../../record/questions.d/QUESTION-056.md)
+- [`record/questions.d/QUESTION-056.md:29`](../../record/questions.d/QUESTION-056.md)
+- [`record/questions.d/QUESTION-056.md:37`](../../record/questions.d/QUESTION-056.md)
+- [`record/questions.d/QUESTION-056.md:50`](../../record/questions.d/QUESTION-056.md)
+
 ### [CLAIM-142](../../record/claims.d/CLAIM-142.md) — Proposed
 
 Only held-out probes evidence preserved structure
@@ -3698,7 +3778,7 @@ Anchors entrench early framings
 - [`record/arguments.d/ARG-045.md:54`](../../record/arguments.d/ARG-045.md)
 - [`record/cases.d/CASE-188.md:58`](../../record/cases.d/CASE-188.md)
 - [`record/claims.d/CLAIM-474.md:325`](../../record/claims.d/CLAIM-474.md)
-- [`record/leads.d/LEAD-176.md:82`](../../record/leads.d/LEAD-176.md)
+- [`record/leads.d/LEAD-176.md:83`](../../record/leads.d/LEAD-176.md)
 - [`record/literature.d/LIT-1926.md:52`](../../record/literature.d/LIT-1926.md)
 - [`record/literature.d/LIT-917.md:30`](../../record/literature.d/LIT-917.md)
 - [`record/literature.d/LIT-917.md:32`](../../record/literature.d/LIT-917.md)
@@ -3707,26 +3787,47 @@ Anchors entrench early framings
 - [`record/questions.d/QUESTION-172.md:30`](../../record/questions.d/QUESTION-172.md)
 - [`record/syntheses.d/SYNTHESIS-006.md:237`](../../record/syntheses.d/SYNTHESIS-006.md)
 
-### [CLAIM-441](../../record/claims.d/CLAIM-441.md) — Proposed
+### [CLAIM-355](../../record/claims.d/CLAIM-355.md) — Proposed
 
-Flow tells against no-contest, no-valence
+The single owner of a response is constructed
 
-14 citations in 5 files await a look; 58 other citations of it are acknowledged.
+14 citations in 10 files await a look; 132 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-1471.md:126`](../../record/claims.d/CLAIM-1471.md)
-- [`record/claims.d/CLAIM-437.md:225`](../../record/claims.d/CLAIM-437.md)
-- [`record/claims.d/CLAIM-437.md:235`](../../record/claims.d/CLAIM-437.md)
-- [`record/claims.d/CLAIM-437.md:294`](../../record/claims.d/CLAIM-437.md)
-- [`record/claims.d/CLAIM-440.md:290`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-440.md:451`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-440.md:466`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-440.md:522`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-440.md:536`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-449.md:27`](../../record/claims.d/CLAIM-449.md)
-- [`record/claims.d/CLAIM-449.md:95`](../../record/claims.d/CLAIM-449.md)
-- [`record/terms.d/TERM-076.md:336`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-076.md:350`](../../record/terms.d/TERM-076.md)
-- [`record/terms.d/TERM-076.md:356`](../../record/terms.d/TERM-076.md)
+- [`docs/leads/priority/medium.md:87`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-519.md:101`](../../record/claims.d/CLAIM-519.md)
+- [`record/decisions.d/ADR-086.md:118`](../../record/decisions.d/ADR-086.md)
+- [`record/literature.d/LIT-1902.md:72`](../../record/literature.d/LIT-1902.md)
+- [`record/notes.d/NOTE-1495.md:215`](../../record/notes.d/NOTE-1495.md)
+- [`record/notes.d/NOTE-1495.md:218`](../../record/notes.d/NOTE-1495.md)
+- [`record/questions.d/QUESTION-063.md:164`](../../record/questions.d/QUESTION-063.md)
+- [`record/terms.d/TERM-072.md:21`](../../record/terms.d/TERM-072.md)
+- [`record/terms.d/TERM-072.md:134`](../../record/terms.d/TERM-072.md)
+- [`record/theory.d/THEORY-055.md:84`](../../record/theory.d/THEORY-055.md)
+- [`record/theory.d/THEORY-064.md:181`](../../record/theory.d/THEORY-064.md)
+- [`record/theory.d/THEORY-064.md:194`](../../record/theory.d/THEORY-064.md)
+- [`record/theory.d/THEORY-563.md:32`](../../record/theory.d/THEORY-563.md)
+- [`record/theory.d/THEORY-563.md:33`](../../record/theory.d/THEORY-563.md)
+
+### [LEAD-089](../../record/leads.d/LEAD-089.md) — Done
+
+Model Northstar with control and metacontrol mechanisms alone and then with a will-organization over them, price the difference, and set planning, control and institutional theory beside the account
+
+14 citations in 9 files await a look; 3 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:45`](../leads/priority/high.md)
+- [`record/cases.d/CASE-325.md:23`](../../record/cases.d/CASE-325.md)
+- [`record/cases.d/CASE-325.md:43`](../../record/cases.d/CASE-325.md)
+- [`record/claims.d/CLAIM-024.md:68`](../../record/claims.d/CLAIM-024.md)
+- [`record/claims.d/CLAIM-024.md:139`](../../record/claims.d/CLAIM-024.md)
+- [`record/claims.d/CLAIM-174.md:145`](../../record/claims.d/CLAIM-174.md)
+- [`record/claims.d/CLAIM-487.md:42`](../../record/claims.d/CLAIM-487.md)
+- [`record/claims.d/CLAIM-487.md:85`](../../record/claims.d/CLAIM-487.md)
+- [`record/claims.d/CLAIM-889.md:55`](../../record/claims.d/CLAIM-889.md)
+- [`record/claims.d/CLAIM-890.md:49`](../../record/claims.d/CLAIM-890.md)
+- [`record/claims.d/CLAIM-890.md:142`](../../record/claims.d/CLAIM-890.md)
+- [`record/questions.d/QUESTION-056.md:19`](../../record/questions.d/QUESTION-056.md)
+- [`record/questions.d/QUESTION-056.md:56`](../../record/questions.d/QUESTION-056.md)
+- [`record/syntheses.d/SYNTHESIS-036.md:289`](../../record/syntheses.d/SYNTHESIS-036.md)
 
 ### [NOTE-737](../../record/notes.d/NOTE-737.md) — Skimmed
 
@@ -3770,54 +3871,14 @@ Transport and will-organization are one model
 - [`record/syntheses.d/SYNTHESIS-005.md:23`](../../record/syntheses.d/SYNTHESIS-005.md)
 - [`record/syntheses.d/SYNTHESIS-005.md:45`](../../record/syntheses.d/SYNTHESIS-005.md)
 
-### [ADR-146](../../record/decisions.d/ADR-146.md) — Proposed
-
-The fifteen scopes of the hyperarticle atlas are documented as lines: ten map to lines the record has, and four new lines are added for the organization of perspective, self-correction, governing possibility and scholarly publishing
-
-13 citations in 13 files await a look; 6 other citations of it are acknowledged.
-
-- [`record/arguments.d/ARG-062.md:37`](../../record/arguments.d/ARG-062.md)
-- [`record/cases.d/CASE-132.md:17`](../../record/cases.d/CASE-132.md)
-- [`record/cases.d/CASE-138.md:33`](../../record/cases.d/CASE-138.md)
-- [`record/claims.d/CLAIM-177.md:32`](../../record/claims.d/CLAIM-177.md)
-- [`record/claims.d/CLAIM-403.md:64`](../../record/claims.d/CLAIM-403.md)
-- [`record/claims.d/CLAIM-466.md:37`](../../record/claims.d/CLAIM-466.md)
-- [`record/claims.d/CLAIM-523.md:83`](../../record/claims.d/CLAIM-523.md)
-- [`record/claims.d/CLAIM-535.md:54`](../../record/claims.d/CLAIM-535.md)
-- [`record/claims.d/CLAIM-703.md:94`](../../record/claims.d/CLAIM-703.md)
-- [`record/claims.d/CLAIM-723.md:36`](../../record/claims.d/CLAIM-723.md)
-- [`record/decisions.d/ADR-145.md:23`](../../record/decisions.d/ADR-145.md)
-- [`record/terms.d/TERM-064.md:78`](../../record/terms.d/TERM-064.md)
-- [`record/terms.d/TERM-126.md:30`](../../record/terms.d/TERM-126.md)
-
-### [CLAIM-024](../../record/claims.d/CLAIM-024.md) — Proposed
-
-Nothing here is new but a question
-
-13 citations in 6 files await a look; 35 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-482.md:125`](../../record/claims.d/CLAIM-482.md)
-- [`record/claims.d/CLAIM-487.md:38`](../../record/claims.d/CLAIM-487.md)
-- [`record/claims.d/CLAIM-487.md:68`](../../record/claims.d/CLAIM-487.md)
-- [`record/claims.d/CLAIM-487.md:77`](../../record/claims.d/CLAIM-487.md)
-- [`record/decisions.d/ADR-057.md:39`](../../record/decisions.d/ADR-057.md)
-- [`record/decisions.d/ADR-061.md:114`](../../record/decisions.d/ADR-061.md)
-- [`record/notes.d/NOTE-2191.md:81`](../../record/notes.d/NOTE-2191.md)
-- [`record/notes.d/NOTE-2191.md:84`](../../record/notes.d/NOTE-2191.md)
-- [`record/questions.d/QUESTION-056.md:15`](../../record/questions.d/QUESTION-056.md)
-- [`record/questions.d/QUESTION-056.md:25`](../../record/questions.d/QUESTION-056.md)
-- [`record/questions.d/QUESTION-056.md:29`](../../record/questions.d/QUESTION-056.md)
-- [`record/questions.d/QUESTION-056.md:37`](../../record/questions.d/QUESTION-056.md)
-- [`record/questions.d/QUESTION-056.md:50`](../../record/questions.d/QUESTION-056.md)
-
 ### [CLAIM-1630](../../record/claims.d/CLAIM-1630.md) — Proposed
 
 The institutional turn is already under way in alignment research
 
 13 citations in 8 files await a look.
 
-- [`record/leads.d/LEAD-343.md:36`](../../record/leads.d/LEAD-343.md)
-- [`record/leads.d/LEAD-343.md:113`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-343.md:38`](../../record/leads.d/LEAD-343.md)
+- [`record/leads.d/LEAD-343.md:115`](../../record/leads.d/LEAD-343.md)
 - [`record/theory.d/THEORY-2389.md:69`](../../record/theory.d/THEORY-2389.md)
 - [`record/theory.d/THEORY-2389.md:71`](../../record/theory.d/THEORY-2389.md)
 - [`record/theory.d/THEORY-2389.md:73`](../../record/theory.d/THEORY-2389.md)
@@ -3830,25 +3891,25 @@ The institutional turn is already under way in alignment research
 - [`record/theory.d/THEORY-2416.md:65`](../../record/theory.d/THEORY-2416.md)
 - [`record/theory.d/THEORY-2418.md:64`](../../record/theory.d/THEORY-2418.md)
 
-### [CLAIM-355](../../record/claims.d/CLAIM-355.md) — Proposed
+### [CLAIM-358](../../record/claims.d/CLAIM-358.md) — Proposed
 
-The single owner of a response is constructed
+Local accommodation amortizes arbitration
 
-13 citations in 9 files await a look; 132 other citations of it are acknowledged.
+13 citations in 11 files await a look; 77 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-519.md:101`](../../record/claims.d/CLAIM-519.md)
-- [`record/decisions.d/ADR-086.md:118`](../../record/decisions.d/ADR-086.md)
-- [`record/literature.d/LIT-1902.md:72`](../../record/literature.d/LIT-1902.md)
-- [`record/notes.d/NOTE-1495.md:215`](../../record/notes.d/NOTE-1495.md)
-- [`record/notes.d/NOTE-1495.md:218`](../../record/notes.d/NOTE-1495.md)
-- [`record/questions.d/QUESTION-063.md:164`](../../record/questions.d/QUESTION-063.md)
-- [`record/terms.d/TERM-072.md:21`](../../record/terms.d/TERM-072.md)
-- [`record/terms.d/TERM-072.md:134`](../../record/terms.d/TERM-072.md)
-- [`record/theory.d/THEORY-055.md:84`](../../record/theory.d/THEORY-055.md)
-- [`record/theory.d/THEORY-064.md:181`](../../record/theory.d/THEORY-064.md)
-- [`record/theory.d/THEORY-064.md:194`](../../record/theory.d/THEORY-064.md)
-- [`record/theory.d/THEORY-563.md:32`](../../record/theory.d/THEORY-563.md)
-- [`record/theory.d/THEORY-563.md:33`](../../record/theory.d/THEORY-563.md)
+- [`docs/leads/priority/medium.md:83`](../leads/priority/medium.md)
+- [`record/cases.d/CASE-153.md:148`](../../record/cases.d/CASE-153.md)
+- [`record/cases.d/CASE-156.md:81`](../../record/cases.d/CASE-156.md)
+- [`record/claims.d/CLAIM-163.md:146`](../../record/claims.d/CLAIM-163.md)
+- [`record/claims.d/CLAIM-261.md:26`](../../record/claims.d/CLAIM-261.md)
+- [`record/claims.d/CLAIM-261.md:124`](../../record/claims.d/CLAIM-261.md)
+- [`record/claims.d/CLAIM-261.md:128`](../../record/claims.d/CLAIM-261.md)
+- [`record/notes.d/NOTE-1484.md:334`](../../record/notes.d/NOTE-1484.md)
+- [`record/notes.d/NOTE-1486.md:151`](../../record/notes.d/NOTE-1486.md)
+- [`record/questions.d/QUESTION-054.md:96`](../../record/questions.d/QUESTION-054.md)
+- [`record/questions.d/QUESTION-078.md:68`](../../record/questions.d/QUESTION-078.md)
+- [`record/theory.d/THEORY-056.md:45`](../../record/theory.d/THEORY-056.md)
+- [`record/theory.d/THEORY-1283.md:91`](../../record/theory.d/THEORY-1283.md)
 
 ### [CLAIM-433](../../record/claims.d/CLAIM-433.md) — Proposed
 
@@ -3878,8 +3939,8 @@ The Goodhart effect corrupts the measure; the Campbell effect corrupts the measu
 
 - [`record/claims.d/CLAIM-1410.md:45`](../../record/claims.d/CLAIM-1410.md)
 - [`record/claims.d/CLAIM-1655.md:110`](../../record/claims.d/CLAIM-1655.md)
-- [`record/leads.d/LEAD-311.md:38`](../../record/leads.d/LEAD-311.md)
-- [`record/leads.d/LEAD-311.md:50`](../../record/leads.d/LEAD-311.md)
+- [`record/leads.d/LEAD-311.md:39`](../../record/leads.d/LEAD-311.md)
+- [`record/leads.d/LEAD-311.md:51`](../../record/leads.d/LEAD-311.md)
 - [`record/literature.d/LIT-3376.md:34`](../../record/literature.d/LIT-3376.md)
 - [`record/literature.d/LIT-3376.md:57`](../../record/literature.d/LIT-3376.md)
 - [`record/questions.d/QUESTION-549.md:59`](../../record/questions.d/QUESTION-549.md)
@@ -3929,26 +3990,6 @@ A criterion's validated domain, authorized jurisdiction, legitimate jurisdiction
 - [`record/terms.d/TERM-213.md:62`](../../record/terms.d/TERM-213.md)
 - [`record/terms.d/TERM-214.md:28`](../../record/terms.d/TERM-214.md)
 - [`record/terms.d/TERM-214.md:56`](../../record/terms.d/TERM-214.md)
-
-### [LEAD-089](../../record/leads.d/LEAD-089.md) — Done
-
-Model Northstar with control and metacontrol mechanisms alone and then with a will-organization over them, price the difference, and set planning, control and institutional theory beside the account
-
-13 citations in 8 files await a look; 3 other citations of it are acknowledged.
-
-- [`record/cases.d/CASE-325.md:23`](../../record/cases.d/CASE-325.md)
-- [`record/cases.d/CASE-325.md:43`](../../record/cases.d/CASE-325.md)
-- [`record/claims.d/CLAIM-024.md:68`](../../record/claims.d/CLAIM-024.md)
-- [`record/claims.d/CLAIM-024.md:139`](../../record/claims.d/CLAIM-024.md)
-- [`record/claims.d/CLAIM-174.md:145`](../../record/claims.d/CLAIM-174.md)
-- [`record/claims.d/CLAIM-487.md:42`](../../record/claims.d/CLAIM-487.md)
-- [`record/claims.d/CLAIM-487.md:85`](../../record/claims.d/CLAIM-487.md)
-- [`record/claims.d/CLAIM-889.md:55`](../../record/claims.d/CLAIM-889.md)
-- [`record/claims.d/CLAIM-890.md:49`](../../record/claims.d/CLAIM-890.md)
-- [`record/claims.d/CLAIM-890.md:142`](../../record/claims.d/CLAIM-890.md)
-- [`record/questions.d/QUESTION-056.md:19`](../../record/questions.d/QUESTION-056.md)
-- [`record/questions.d/QUESTION-056.md:56`](../../record/questions.d/QUESTION-056.md)
-- [`record/syntheses.d/SYNTHESIS-036.md:289`](../../record/syntheses.d/SYNTHESIS-036.md)
 
 ### [NOTE-829](../../record/notes.d/NOTE-829.md) — Skimmed
 
@@ -4009,6 +4050,25 @@ Shared descent needs a chart-invariant test
 - [`record/syntheses.d/SYNTHESIS-030.md:326`](../../record/syntheses.d/SYNTHESIS-030.md)
 - [`record/syntheses.d/SYNTHESIS-030.md:328`](../../record/syntheses.d/SYNTHESIS-030.md)
 - [`record/syntheses.d/SYNTHESIS-034.md:153`](../../record/syntheses.d/SYNTHESIS-034.md)
+
+### [ADR-115](../../record/decisions.d/ADR-115.md) — Proposed
+
+A RETRO scheme holds retrospectives, reviews of how a change or a stretch of work went, including what went right; POSTMORTEM is kept for something that went wrong; the devlog holds notes taken during the work for the next retrospective; and the existing postmortems become retrospectives
+
+12 citations in 5 files await a look; 35 other citations of it are acknowledged.
+
+- [`.claude/skills/write-manuscript/SKILL.md:390`](../../.claude/skills/write-manuscript/SKILL.md)
+- [`CLAUDE.md:48`](../../CLAUDE.md)
+- [`CLAUDE.md:49`](../../CLAUDE.md)
+- [`CLAUDE.md:55`](../../CLAUDE.md)
+- [`record/cases.d/CASE-453.md:9`](../../record/cases.d/CASE-453.md)
+- [`record/cases.d/CASE-453.md:41`](../../record/cases.d/CASE-453.md)
+- [`record/cases.d/CASE-453.md:53`](../../record/cases.d/CASE-453.md)
+- [`record/cases.d/CASE-453.md:54`](../../record/cases.d/CASE-453.md)
+- [`record/cases.d/CASE-453.md:82`](../../record/cases.d/CASE-453.md)
+- [`record/leads.d/LEAD-373.md:81`](../../record/leads.d/LEAD-373.md)
+- [`record/notes.d/NOTE-2449.md:124`](../../record/notes.d/NOTE-2449.md)
+- [`record/notes.d/NOTE-2449.md:125`](../../record/notes.d/NOTE-2449.md)
 
 ### [ADR-152](../../record/decisions.d/ADR-152.md) — Proposed
 
@@ -4083,7 +4143,7 @@ An obstruction is individuated by a generating relation that outlasts its manife
 - [`record/claims.d/CLAIM-1638.md:205`](../../record/claims.d/CLAIM-1638.md)
 - [`record/claims.d/CLAIM-419.md:349`](../../record/claims.d/CLAIM-419.md)
 - [`record/claims.d/CLAIM-419.md:352`](../../record/claims.d/CLAIM-419.md)
-- [`record/leads.d/LEAD-342.md:48`](../../record/leads.d/LEAD-342.md)
+- [`record/leads.d/LEAD-342.md:58`](../../record/leads.d/LEAD-342.md)
 - [`record/questions.d/QUESTION-124.md:105`](../../record/questions.d/QUESTION-124.md)
 
 ### [CLAIM-1670](../../record/claims.d/CLAIM-1670.md) — Proposed
@@ -4098,9 +4158,9 @@ A successful intervention can conceal the evidence of its own necessity
 - [`record/claims.d/CLAIM-1669.md:58`](../../record/claims.d/CLAIM-1669.md)
 - [`record/claims.d/CLAIM-1669.md:66`](../../record/claims.d/CLAIM-1669.md)
 - [`record/claims.d/CLAIM-1671.md:67`](../../record/claims.d/CLAIM-1671.md)
-- [`record/claims.d/CLAIM-1672.md:105`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1672.md:112`](../../record/claims.d/CLAIM-1672.md)
 - [`record/claims.d/CLAIM-1699.md:74`](../../record/claims.d/CLAIM-1699.md)
-- [`record/claims.d/CLAIM-1700.md:72`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:80`](../../record/claims.d/CLAIM-1700.md)
 - [`record/claims.d/CLAIM-294.md:190`](../../record/claims.d/CLAIM-294.md)
 - [`record/claims.d/CLAIM-445.md:321`](../../record/claims.d/CLAIM-445.md)
 - [`record/claims.d/CLAIM-465.md:137`](../../record/claims.d/CLAIM-465.md)
@@ -4113,11 +4173,11 @@ A duty to a common beneficiary can ground a duty to a co-provider
 
 - [`record/claims.d/CLAIM-1668.md:87`](../../record/claims.d/CLAIM-1668.md)
 - [`record/claims.d/CLAIM-1668.md:98`](../../record/claims.d/CLAIM-1668.md)
-- [`record/claims.d/CLAIM-1672.md:102`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1672.md:109`](../../record/claims.d/CLAIM-1672.md)
 - [`record/claims.d/CLAIM-1674.md:80`](../../record/claims.d/CLAIM-1674.md)
 - [`record/claims.d/CLAIM-1677.md:65`](../../record/claims.d/CLAIM-1677.md)
 - [`record/claims.d/CLAIM-1678.md:78`](../../record/claims.d/CLAIM-1678.md)
-- [`record/claims.d/CLAIM-1700.md:65`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:73`](../../record/claims.d/CLAIM-1700.md)
 - [`record/claims.d/CLAIM-739.md:205`](../../record/claims.d/CLAIM-739.md)
 - [`record/questions.d/QUESTION-480.md:131`](../../record/questions.d/QUESTION-480.md)
 - [`record/questions.d/QUESTION-569.md:68`](../../record/questions.d/QUESTION-569.md)
@@ -4153,7 +4213,7 @@ Nucleation threshold is persistence
 - [`docs/syntheses/role/thesis.md:24`](../syntheses/role/thesis.md)
 - [`docs/syntheses/warrant/interpretive.md:23`](../syntheses/warrant/interpretive.md)
 - [`record/decisions.d/ADR-083.md:93`](../../record/decisions.d/ADR-083.md)
-- [`record/leads.d/LEAD-176.md:82`](../../record/leads.d/LEAD-176.md)
+- [`record/leads.d/LEAD-176.md:83`](../../record/leads.d/LEAD-176.md)
 - [`record/literature.d/LIT-1926.md:52`](../../record/literature.d/LIT-1926.md)
 - [`record/notes.d/NOTE-1483.md:198`](../../record/notes.d/NOTE-1483.md)
 - [`record/notes.d/NOTE-1484.md:350`](../../record/notes.d/NOTE-1484.md)
@@ -4200,24 +4260,62 @@ Records of justification widen sufficiency
 - [`record/theory.d/THEORY-339.md:131`](../../record/theory.d/THEORY-339.md)
 - [`record/theory.d/THEORY-347.md:106`](../../record/theory.d/THEORY-347.md)
 
-### [CLAIM-358](../../record/claims.d/CLAIM-358.md) — Proposed
+### [CLAIM-317](../../record/claims.d/CLAIM-317.md) — Proposed
 
-Local accommodation amortizes arbitration
+Networked media collapse kept-apart audiences
 
-12 citations in 10 files await a look; 77 other citations of it are acknowledged.
+12 citations in 7 files await a look; 14 other citations of it are acknowledged.
 
-- [`record/cases.d/CASE-153.md:148`](../../record/cases.d/CASE-153.md)
-- [`record/cases.d/CASE-156.md:81`](../../record/cases.d/CASE-156.md)
-- [`record/claims.d/CLAIM-163.md:146`](../../record/claims.d/CLAIM-163.md)
-- [`record/claims.d/CLAIM-261.md:26`](../../record/claims.d/CLAIM-261.md)
-- [`record/claims.d/CLAIM-261.md:124`](../../record/claims.d/CLAIM-261.md)
-- [`record/claims.d/CLAIM-261.md:128`](../../record/claims.d/CLAIM-261.md)
-- [`record/notes.d/NOTE-1484.md:334`](../../record/notes.d/NOTE-1484.md)
-- [`record/notes.d/NOTE-1486.md:151`](../../record/notes.d/NOTE-1486.md)
-- [`record/questions.d/QUESTION-054.md:96`](../../record/questions.d/QUESTION-054.md)
-- [`record/questions.d/QUESTION-078.md:68`](../../record/questions.d/QUESTION-078.md)
-- [`record/theory.d/THEORY-056.md:45`](../../record/theory.d/THEORY-056.md)
-- [`record/theory.d/THEORY-1283.md:91`](../../record/theory.d/THEORY-1283.md)
+- [`docs/leads/priority/medium.md:192`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:193`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-196.md:185`](../../record/claims.d/CLAIM-196.md)
+- [`record/claims.d/CLAIM-196.md:217`](../../record/claims.d/CLAIM-196.md)
+- [`record/claims.d/CLAIM-196.md:238`](../../record/claims.d/CLAIM-196.md)
+- [`record/decisions.d/ADR-043.md:284`](../../record/decisions.d/ADR-043.md)
+- [`record/leads.d/LEAD-317.md:31`](../../record/leads.d/LEAD-317.md)
+- [`record/leads.d/LEAD-319.md:23`](../../record/leads.d/LEAD-319.md)
+- [`record/leads.d/LEAD-319.md:40`](../../record/leads.d/LEAD-319.md)
+- [`record/literature.d/LIT-1001.md:86`](../../record/literature.d/LIT-1001.md)
+- [`record/literature.d/LIT-3278.md:24`](../../record/literature.d/LIT-3278.md)
+- [`record/literature.d/LIT-3278.md:39`](../../record/literature.d/LIT-3278.md)
+
+### [CLAIM-750](../../record/claims.d/CLAIM-750.md) — Proposed
+
+Blameless review's trace stops at its governor
+
+12 citations in 3 files await a look; 58 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:53`](../leads/priority/high.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:61`](../../record/syntheses.d/SYNTHESIS-100.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:828`](../../record/syntheses.d/SYNTHESIS-100.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:838`](../../record/syntheses.d/SYNTHESIS-100.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:843`](../../record/syntheses.d/SYNTHESIS-100.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:852`](../../record/syntheses.d/SYNTHESIS-100.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:854`](../../record/syntheses.d/SYNTHESIS-100.md)
+- [`record/syntheses.d/SYNTHESIS-104.md:52`](../../record/syntheses.d/SYNTHESIS-104.md)
+- [`record/syntheses.d/SYNTHESIS-104.md:395`](../../record/syntheses.d/SYNTHESIS-104.md)
+- [`record/syntheses.d/SYNTHESIS-104.md:402`](../../record/syntheses.d/SYNTHESIS-104.md)
+- [`record/syntheses.d/SYNTHESIS-104.md:407`](../../record/syntheses.d/SYNTHESIS-104.md)
+- [`record/syntheses.d/SYNTHESIS-104.md:419`](../../record/syntheses.d/SYNTHESIS-104.md)
+
+### [LEAD-030](../../record/leads.d/LEAD-030.md) — Done
+
+Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences
+
+12 citations in 7 files await a look.
+
+- [`docs/leads/priority/medium.md:21`](../leads/priority/medium.md)
+- [`record/cases.d/CASE-296.md:166`](../../record/cases.d/CASE-296.md)
+- [`record/cases.d/CASE-367.md:20`](../../record/cases.d/CASE-367.md)
+- [`record/cases.d/CASE-367.md:49`](../../record/cases.d/CASE-367.md)
+- [`record/cases.d/CASE-367.md:73`](../../record/cases.d/CASE-367.md)
+- [`record/cases.d/CASE-367.md:195`](../../record/cases.d/CASE-367.md)
+- [`record/cases.d/CASE-367.md:237`](../../record/cases.d/CASE-367.md)
+- [`record/claims.d/CLAIM-762.md:203`](../../record/claims.d/CLAIM-762.md)
+- [`record/claims.d/CLAIM-954.md:53`](../../record/claims.d/CLAIM-954.md)
+- [`record/claims.d/CLAIM-954.md:98`](../../record/claims.d/CLAIM-954.md)
+- [`record/claims.d/CLAIM-955.md:50`](../../record/claims.d/CLAIM-955.md)
+- [`record/questions.d/QUESTION-028.md:172`](../../record/questions.d/QUESTION-028.md)
 
 ### [LIT-369](../../record/literature.d/LIT-369.md) — Proposed
 
@@ -4294,6 +4392,24 @@ An expected reading may be built on, and its Proposed standing carries to what r
 - [`record/claims.d/CLAIM-940.md:137`](../../record/claims.d/CLAIM-940.md)
 - [`record/theory.d/THEORY-2403.md:75`](../../record/theory.d/THEORY-2403.md)
 
+### [ARG-028](../../record/arguments.d/ARG-028.md) — Proposed
+
+Anchoring measures → persistence and drift
+
+11 citations in 4 files await a look; 33 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:19`](../leads/priority/high.md)
+- [`docs/leads/priority/medium.md:140`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:143`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:148`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:149`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-185.md:235`](../../record/claims.d/CLAIM-185.md)
+- [`record/claims.d/CLAIM-185.md:244`](../../record/claims.d/CLAIM-185.md)
+- [`record/claims.d/CLAIM-185.md:335`](../../record/claims.d/CLAIM-185.md)
+- [`record/claims.d/CLAIM-185.md:339`](../../record/claims.d/CLAIM-185.md)
+- [`record/claims.d/CLAIM-186.md:199`](../../record/claims.d/CLAIM-186.md)
+- [`record/claims.d/CLAIM-186.md:207`](../../record/claims.d/CLAIM-186.md)
+
 ### [ARG-033](../../record/arguments.d/ARG-033.md) — Proposed
 
 Saussure's value → reconstructible distinctions
@@ -4365,42 +4481,6 @@ Non-domination is part of authenticity, not all
 - [`record/terms.d/TERM-006.md:40`](../../record/terms.d/TERM-006.md)
 - [`record/terms.d/TERM-086.md:131`](../../record/terms.d/TERM-086.md)
 - [`record/theory.d/THEORY-1283.md:91`](../../record/theory.d/THEORY-1283.md)
-
-### [CLAIM-750](../../record/claims.d/CLAIM-750.md) — Proposed
-
-Blameless review's trace stops at its governor
-
-11 citations in 2 files await a look; 57 other citations of it are acknowledged.
-
-- [`record/syntheses.d/SYNTHESIS-100.md:61`](../../record/syntheses.d/SYNTHESIS-100.md)
-- [`record/syntheses.d/SYNTHESIS-100.md:828`](../../record/syntheses.d/SYNTHESIS-100.md)
-- [`record/syntheses.d/SYNTHESIS-100.md:838`](../../record/syntheses.d/SYNTHESIS-100.md)
-- [`record/syntheses.d/SYNTHESIS-100.md:843`](../../record/syntheses.d/SYNTHESIS-100.md)
-- [`record/syntheses.d/SYNTHESIS-100.md:852`](../../record/syntheses.d/SYNTHESIS-100.md)
-- [`record/syntheses.d/SYNTHESIS-100.md:854`](../../record/syntheses.d/SYNTHESIS-100.md)
-- [`record/syntheses.d/SYNTHESIS-104.md:52`](../../record/syntheses.d/SYNTHESIS-104.md)
-- [`record/syntheses.d/SYNTHESIS-104.md:395`](../../record/syntheses.d/SYNTHESIS-104.md)
-- [`record/syntheses.d/SYNTHESIS-104.md:402`](../../record/syntheses.d/SYNTHESIS-104.md)
-- [`record/syntheses.d/SYNTHESIS-104.md:407`](../../record/syntheses.d/SYNTHESIS-104.md)
-- [`record/syntheses.d/SYNTHESIS-104.md:419`](../../record/syntheses.d/SYNTHESIS-104.md)
-
-### [LEAD-030](../../record/leads.d/LEAD-030.md) — Done
-
-Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences
-
-11 citations in 6 files await a look.
-
-- [`record/cases.d/CASE-296.md:166`](../../record/cases.d/CASE-296.md)
-- [`record/cases.d/CASE-367.md:20`](../../record/cases.d/CASE-367.md)
-- [`record/cases.d/CASE-367.md:49`](../../record/cases.d/CASE-367.md)
-- [`record/cases.d/CASE-367.md:73`](../../record/cases.d/CASE-367.md)
-- [`record/cases.d/CASE-367.md:195`](../../record/cases.d/CASE-367.md)
-- [`record/cases.d/CASE-367.md:237`](../../record/cases.d/CASE-367.md)
-- [`record/claims.d/CLAIM-762.md:203`](../../record/claims.d/CLAIM-762.md)
-- [`record/claims.d/CLAIM-954.md:53`](../../record/claims.d/CLAIM-954.md)
-- [`record/claims.d/CLAIM-954.md:98`](../../record/claims.d/CLAIM-954.md)
-- [`record/claims.d/CLAIM-955.md:50`](../../record/claims.d/CLAIM-955.md)
-- [`record/questions.d/QUESTION-028.md:172`](../../record/questions.d/QUESTION-028.md)
 
 ### [LIT-047](../../record/literature.d/LIT-047.md) — Proposed
 
@@ -4500,7 +4580,7 @@ Justificatory stewardship
 
 - [`record/claims.d/CLAIM-1530.md:148`](../../record/claims.d/CLAIM-1530.md)
 - [`record/claims.d/CLAIM-1671.md:78`](../../record/claims.d/CLAIM-1671.md)
-- [`record/claims.d/CLAIM-1672.md:124`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1672.md:131`](../../record/claims.d/CLAIM-1672.md)
 - [`record/claims.d/CLAIM-1690.md:102`](../../record/claims.d/CLAIM-1690.md)
 - [`record/claims.d/CLAIM-1691.md:83`](../../record/claims.d/CLAIM-1691.md)
 - [`record/claims.d/CLAIM-1693.md:49`](../../record/claims.d/CLAIM-1693.md)
@@ -4571,8 +4651,8 @@ Dependence can fix what a duty requires without grounding the duty
 - [`record/claims.d/CLAIM-1698.md:34`](../../record/claims.d/CLAIM-1698.md)
 - [`record/claims.d/CLAIM-1698.md:46`](../../record/claims.d/CLAIM-1698.md)
 - [`record/claims.d/CLAIM-1698.md:70`](../../record/claims.d/CLAIM-1698.md)
-- [`record/claims.d/CLAIM-1700.md:48`](../../record/claims.d/CLAIM-1700.md)
-- [`record/claims.d/CLAIM-1700.md:62`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:56`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:70`](../../record/claims.d/CLAIM-1700.md)
 - [`record/theory.d/THEORY-2341.md:66`](../../record/theory.d/THEORY-2341.md)
 - [`record/theory.d/THEORY-2368.md:72`](../../record/theory.d/THEORY-2368.md)
 - [`record/theory.d/THEORY-2372.md:70`](../../record/theory.d/THEORY-2372.md)
@@ -4594,6 +4674,23 @@ No iterated-learning reading measures stance
 - [`record/questions.d/QUESTION-014.md:61`](../../record/questions.d/QUESTION-014.md)
 - [`record/questions.d/QUESTION-014.md:65`](../../record/questions.d/QUESTION-014.md)
 - [`record/theory.d/THEORY-489.md:106`](../../record/theory.d/THEORY-489.md)
+
+### [CLAIM-240](../../record/claims.d/CLAIM-240.md) — Proposed
+
+Holistic judgement as default-task fidelity
+
+10 citations in 3 files await a look; 25 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:25`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-458.md:22`](../../record/claims.d/CLAIM-458.md)
+- [`record/claims.d/CLAIM-458.md:42`](../../record/claims.d/CLAIM-458.md)
+- [`record/claims.d/CLAIM-458.md:43`](../../record/claims.d/CLAIM-458.md)
+- [`record/claims.d/CLAIM-458.md:48`](../../record/claims.d/CLAIM-458.md)
+- [`record/claims.d/CLAIM-458.md:57`](../../record/claims.d/CLAIM-458.md)
+- [`record/claims.d/CLAIM-458.md:73`](../../record/claims.d/CLAIM-458.md)
+- [`record/claims.d/CLAIM-458.md:79`](../../record/claims.d/CLAIM-458.md)
+- [`record/decisions.d/ADR-043.md:272`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:291`](../../record/decisions.d/ADR-043.md)
 
 ### [CLAIM-247](../../record/claims.d/CLAIM-247.md) — Superseded
 
@@ -4629,22 +4726,22 @@ An all-fitting framework explains nothing
 - [`record/terms.d/TERM-074.md:21`](../../record/terms.d/TERM-074.md)
 - [`record/terms.d/TERM-074.md:25`](../../record/terms.d/TERM-074.md)
 
-### [CLAIM-317](../../record/claims.d/CLAIM-317.md) — Proposed
+### [CLAIM-553](../../record/claims.d/CLAIM-553.md) — Proposed
 
-Networked media collapse kept-apart audiences
+Intervention is mobilization times legibility
 
-10 citations in 6 files await a look; 14 other citations of it are acknowledged.
+10 citations in 10 files await a look; 58 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-196.md:185`](../../record/claims.d/CLAIM-196.md)
-- [`record/claims.d/CLAIM-196.md:217`](../../record/claims.d/CLAIM-196.md)
-- [`record/claims.d/CLAIM-196.md:238`](../../record/claims.d/CLAIM-196.md)
-- [`record/decisions.d/ADR-043.md:284`](../../record/decisions.d/ADR-043.md)
-- [`record/leads.d/LEAD-317.md:21`](../../record/leads.d/LEAD-317.md)
-- [`record/leads.d/LEAD-319.md:22`](../../record/leads.d/LEAD-319.md)
-- [`record/leads.d/LEAD-319.md:39`](../../record/leads.d/LEAD-319.md)
-- [`record/literature.d/LIT-1001.md:86`](../../record/literature.d/LIT-1001.md)
-- [`record/literature.d/LIT-3278.md:24`](../../record/literature.d/LIT-3278.md)
-- [`record/literature.d/LIT-3278.md:39`](../../record/literature.d/LIT-3278.md)
+- [`docs/leads/priority/high.md:17`](../leads/priority/high.md)
+- [`docs/syntheses/admission/admitted.md:17`](../syntheses/admission/admitted.md)
+- [`docs/syntheses/role/thesis.md:16`](../syntheses/role/thesis.md)
+- [`docs/syntheses/route/hypothesis.md:17`](../syntheses/route/hypothesis.md)
+- [`docs/syntheses/warrant/interpretive.md:17`](../syntheses/warrant/interpretive.md)
+- [`record/cases.d/CASE-129.md:23`](../../record/cases.d/CASE-129.md)
+- [`record/cases.d/CASE-221.md:94`](../../record/cases.d/CASE-221.md)
+- [`record/claims.d/CLAIM-552.md:26`](../../record/claims.d/CLAIM-552.md)
+- [`record/decisions.d/ADR-085.md:120`](../../record/decisions.d/ADR-085.md)
+- [`record/terms.d/TERM-102.md:22`](../../record/terms.d/TERM-102.md)
 
 ### [CLAIM-754](../../record/claims.d/CLAIM-754.md) — Proposed
 
@@ -4730,23 +4827,6 @@ Coercion
 - [`record/literature.d/LIT-2673.md:66`](../../record/literature.d/LIT-2673.md)
 - [`record/questions.d/QUESTION-070.md:48`](../../record/questions.d/QUESTION-070.md)
 - [`record/theory.d/THEORY-1919.md:36`](../../record/theory.d/THEORY-1919.md)
-
-### [QUESTION-015](../../record/questions.d/QUESTION-015.md) — Answered
-
-Given an independently warranted agent with several available action-generating regimes, what maintained relations govern which of them becomes practically effective?
-
-10 citations in 7 files await a look; 17 other citations of it are acknowledged.
-
-- [`record/cases.d/CASE-014.md:68`](../../record/cases.d/CASE-014.md)
-- [`record/decisions.d/ADR-067.md:67`](../../record/decisions.d/ADR-067.md)
-- [`record/decisions.d/ADR-089.md:83`](../../record/decisions.d/ADR-089.md)
-- [`record/questions.d/QUESTION-019.md:14`](../../record/questions.d/QUESTION-019.md)
-- [`record/questions.d/QUESTION-019.md:18`](../../record/questions.d/QUESTION-019.md)
-- [`record/questions.d/QUESTION-019.md:37`](../../record/questions.d/QUESTION-019.md)
-- [`record/questions.d/QUESTION-034.md:19`](../../record/questions.d/QUESTION-034.md)
-- [`record/questions.d/QUESTION-034.md:50`](../../record/questions.d/QUESTION-034.md)
-- [`record/questions.d/QUESTION-045.md:57`](../../record/questions.d/QUESTION-045.md)
-- [`record/questions.d/QUESTION-062.md:27`](../../record/questions.d/QUESTION-062.md)
 
 ### [QUESTION-253](../../record/questions.d/QUESTION-253.md) — Answered
 
@@ -4866,6 +4946,22 @@ A TERM says what job its definition does (disambiguation, construct, criterion o
 - [`record/terms.d/TERM-086.md:140`](../../record/terms.d/TERM-086.md)
 - [`record/terms.d/TERM-100.md:46`](../../record/terms.d/TERM-100.md)
 
+### [ARG-036](../../record/arguments.d/ARG-036.md) — Proposed
+
+Restricted lab models → habit to insight regimes
+
+9 citations in 6 files await a look; 22 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:39`](../leads/priority/high.md)
+- [`record/cases.d/CASE-163.md:57`](../../record/cases.d/CASE-163.md)
+- [`record/claims.d/CLAIM-297.md:81`](../../record/claims.d/CLAIM-297.md)
+- [`record/claims.d/CLAIM-297.md:105`](../../record/claims.d/CLAIM-297.md)
+- [`record/claims.d/CLAIM-336.md:399`](../../record/claims.d/CLAIM-336.md)
+- [`record/claims.d/CLAIM-336.md:407`](../../record/claims.d/CLAIM-336.md)
+- [`record/claims.d/CLAIM-467.md:19`](../../record/claims.d/CLAIM-467.md)
+- [`record/syntheses.d/SYNTHESIS-011.md:319`](../../record/syntheses.d/SYNTHESIS-011.md)
+- [`record/syntheses.d/SYNTHESIS-011.md:327`](../../record/syntheses.d/SYNTHESIS-011.md)
+
 ### [CASE-446](../../record/cases.d/CASE-446.md) — Proposed
 
 The oxygen at the ER handover
@@ -4879,7 +4975,7 @@ The oxygen at the ER handover
 - [`record/claims.d/CLAIM-1673.md:30`](../../record/claims.d/CLAIM-1673.md)
 - [`record/claims.d/CLAIM-1673.md:71`](../../record/claims.d/CLAIM-1673.md)
 - [`record/claims.d/CLAIM-1699.md:75`](../../record/claims.d/CLAIM-1699.md)
-- [`record/claims.d/CLAIM-1700.md:89`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:97`](../../record/claims.d/CLAIM-1700.md)
 - [`record/theory.d/THEORY-2341.md:61`](../../record/theory.d/THEORY-2341.md)
 
 ### [CLAIM-044](../../record/claims.d/CLAIM-044.md) — Proposed
@@ -4897,6 +4993,22 @@ Ambiguity and contextuality differ
 - [`record/questions.d/QUESTION-067.md:78`](../../record/questions.d/QUESTION-067.md)
 - [`record/questions.d/QUESTION-067.md:136`](../../record/questions.d/QUESTION-067.md)
 - [`record/theory.d/THEORY-1586.md:33`](../../record/theory.d/THEORY-1586.md)
+
+### [CLAIM-059](../../record/claims.d/CLAIM-059.md) — Proposed
+
+Reconstruction chains fall into three regimes
+
+9 citations in 5 files await a look; 46 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:71`](../leads/priority/high.md)
+- [`docs/leads/priority/medium.md:116`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-056.md:35`](../../record/claims.d/CLAIM-056.md)
+- [`record/decisions.d/ADR-040.md:202`](../../record/decisions.d/ADR-040.md)
+- [`record/decisions.d/ADR-040.md:212`](../../record/decisions.d/ADR-040.md)
+- [`record/decisions.d/ADR-043.md:258`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:287`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:295`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:298`](../../record/decisions.d/ADR-043.md)
 
 ### [CLAIM-066](../../record/claims.d/CLAIM-066.md) — Superseded
 
@@ -4920,7 +5032,7 @@ Matched-score loss supports endogenous revision
 
 9 citations in 2 files await a look; 13 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-177.md:70`](../../record/leads.d/LEAD-177.md)
+- [`record/leads.d/LEAD-177.md:79`](../../record/leads.d/LEAD-177.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:41`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:334`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:336`](../../record/syntheses.d/SYNTHESIS-091.md)
@@ -5026,6 +5138,22 @@ Conscientious externalization of a capability can undermine the one who makes it
 - [`record/theory.d/THEORY-2356.md:63`](../../record/theory.d/THEORY-2356.md)
 - [`record/theory.d/THEORY-2358.md:62`](../../record/theory.d/THEORY-2358.md)
 
+### [CLAIM-191](../../record/claims.d/CLAIM-191.md) — Proposed
+
+Restatements drift toward collaborators' framings
+
+9 citations in 7 files await a look; 52 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:143`](../leads/priority/medium.md)
+- [`docs/syntheses/admission/unadmitted.md:15`](../syntheses/admission/unadmitted.md)
+- [`docs/syntheses/role/thesis.md:25`](../syntheses/role/thesis.md)
+- [`docs/syntheses/warrant/interpretive.md:24`](../syntheses/warrant/interpretive.md)
+- [`record/decisions.d/ADR-040.md:53`](../../record/decisions.d/ADR-040.md)
+- [`record/decisions.d/ADR-040.md:183`](../../record/decisions.d/ADR-040.md)
+- [`record/decisions.d/ADR-082.md:117`](../../record/decisions.d/ADR-082.md)
+- [`record/terms.d/TERM-084.md:17`](../../record/terms.d/TERM-084.md)
+- [`record/terms.d/TERM-084.md:63`](../../record/terms.d/TERM-084.md)
+
 ### [CLAIM-193](../../record/claims.d/CLAIM-193.md) — Proposed
 
 Beyond kernel symmetry, the analyst decides
@@ -5057,22 +5185,6 @@ Roles only respectively available in disjoint contexts cannot conflict
 - [`record/decisions.d/ADR-043.md:281`](../../record/decisions.d/ADR-043.md)
 - [`record/retrospectives.d/RETRO-013.md:81`](../../record/retrospectives.d/RETRO-013.md)
 - [`record/retrospectives.d/RETRO-013.md:135`](../../record/retrospectives.d/RETRO-013.md)
-
-### [CLAIM-240](../../record/claims.d/CLAIM-240.md) — Proposed
-
-Holistic judgement as default-task fidelity
-
-9 citations in 2 files await a look; 25 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-458.md:22`](../../record/claims.d/CLAIM-458.md)
-- [`record/claims.d/CLAIM-458.md:42`](../../record/claims.d/CLAIM-458.md)
-- [`record/claims.d/CLAIM-458.md:43`](../../record/claims.d/CLAIM-458.md)
-- [`record/claims.d/CLAIM-458.md:48`](../../record/claims.d/CLAIM-458.md)
-- [`record/claims.d/CLAIM-458.md:57`](../../record/claims.d/CLAIM-458.md)
-- [`record/claims.d/CLAIM-458.md:73`](../../record/claims.d/CLAIM-458.md)
-- [`record/claims.d/CLAIM-458.md:79`](../../record/claims.d/CLAIM-458.md)
-- [`record/decisions.d/ADR-043.md:272`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:291`](../../record/decisions.d/ADR-043.md)
 
 ### [CLAIM-271](../../record/claims.d/CLAIM-271.md) — Proposed
 
@@ -5106,6 +5218,22 @@ Stable interpretation is no evidence of truth
 - [`record/theory.d/THEORY-143.md:37`](../../record/theory.d/THEORY-143.md)
 - [`record/theory.d/THEORY-422.md:28`](../../record/theory.d/THEORY-422.md)
 
+### [CLAIM-336](../../record/claims.d/CLAIM-336.md) — Proposed
+
+Transport and will-organization are one model
+
+9 citations in 9 files await a look; 97 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:20`](../leads/priority/high.md)
+- [`docs/syntheses/admission/admitted.md:17`](../syntheses/admission/admitted.md)
+- [`docs/syntheses/role/thesis.md:16`](../syntheses/role/thesis.md)
+- [`docs/syntheses/route/hypothesis.md:17`](../syntheses/route/hypothesis.md)
+- [`docs/syntheses/warrant/interpretive.md:17`](../syntheses/warrant/interpretive.md)
+- [`record/literature.d/LIT-1185.md:54`](../../record/literature.d/LIT-1185.md)
+- [`record/notes.d/NOTE-950.md:223`](../../record/notes.d/NOTE-950.md)
+- [`record/terms.d/TERM-073.md:80`](../../record/terms.d/TERM-073.md)
+- [`record/terms.d/TERM-079.md:61`](../../record/terms.d/TERM-079.md)
+
 ### [CLAIM-417](../../record/claims.d/CLAIM-417.md) — Proposed
 
 Organizational perspectives explain the self
@@ -5138,22 +5266,6 @@ Common currency and override as two regimes
 - [`record/theory.d/THEORY-090.md:241`](../../record/theory.d/THEORY-090.md)
 - [`record/theory.d/THEORY-101.md:205`](../../record/theory.d/THEORY-101.md)
 
-### [CLAIM-553](../../record/claims.d/CLAIM-553.md) — Proposed
-
-Intervention is mobilization times legibility
-
-9 citations in 9 files await a look; 58 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/admitted.md:17`](../syntheses/admission/admitted.md)
-- [`docs/syntheses/role/thesis.md:16`](../syntheses/role/thesis.md)
-- [`docs/syntheses/route/hypothesis.md:17`](../syntheses/route/hypothesis.md)
-- [`docs/syntheses/warrant/interpretive.md:17`](../syntheses/warrant/interpretive.md)
-- [`record/cases.d/CASE-129.md:23`](../../record/cases.d/CASE-129.md)
-- [`record/cases.d/CASE-221.md:94`](../../record/cases.d/CASE-221.md)
-- [`record/claims.d/CLAIM-552.md:26`](../../record/claims.d/CLAIM-552.md)
-- [`record/decisions.d/ADR-085.md:120`](../../record/decisions.d/ADR-085.md)
-- [`record/terms.d/TERM-102.md:22`](../../record/terms.d/TERM-102.md)
-
 ### [DISTINCTION-008](../../record/distinctions.d/DISTINCTION-008.md) — Proposed
 
 Appetitive curation changes what is pursued; consummatory curation changes what consuming it accomplishes
@@ -5163,12 +5275,28 @@ Appetitive curation changes what is pursued; consummatory curation changes what 
 - [`record/claims.d/CLAIM-1522.md:41`](../../record/claims.d/CLAIM-1522.md)
 - [`record/claims.d/CLAIM-1538.md:99`](../../record/claims.d/CLAIM-1538.md)
 - [`record/claims.d/CLAIM-437.md:269`](../../record/claims.d/CLAIM-437.md)
-- [`record/leads.d/LEAD-328.md:50`](../../record/leads.d/LEAD-328.md)
+- [`record/leads.d/LEAD-328.md:59`](../../record/leads.d/LEAD-328.md)
 - [`record/questions.d/QUESTION-556.md:59`](../../record/questions.d/QUESTION-556.md)
 - [`record/syntheses.d/SYNTHESIS-130.md:126`](../../record/syntheses.d/SYNTHESIS-130.md)
 - [`record/terms.d/TERM-199.md:28`](../../record/terms.d/TERM-199.md)
 - [`record/terms.d/TERM-200.md:69`](../../record/terms.d/TERM-200.md)
 - [`record/terms.d/TERM-201.md:28`](../../record/terms.d/TERM-201.md)
+
+### [LEAD-104](../../record/leads.d/LEAD-104.md) — Done
+
+Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity
+
+9 citations in 5 files await a look.
+
+- [`docs/leads/priority/medium.md:66`](../leads/priority/medium.md)
+- [`record/cases.d/CASE-364.md:22`](../../record/cases.d/CASE-364.md)
+- [`record/cases.d/CASE-364.md:45`](../../record/cases.d/CASE-364.md)
+- [`record/claims.d/CLAIM-605.md:258`](../../record/claims.d/CLAIM-605.md)
+- [`record/claims.d/CLAIM-605.md:260`](../../record/claims.d/CLAIM-605.md)
+- [`record/claims.d/CLAIM-721.md:70`](../../record/claims.d/CLAIM-721.md)
+- [`record/claims.d/CLAIM-721.md:157`](../../record/claims.d/CLAIM-721.md)
+- [`record/claims.d/CLAIM-721.md:161`](../../record/claims.d/CLAIM-721.md)
+- [`record/claims.d/CLAIM-950.md:53`](../../record/claims.d/CLAIM-950.md)
 
 ### [LIT-267](../../record/literature.d/LIT-267.md) — Proposed
 
@@ -5266,6 +5394,22 @@ Rung & Madden — Experimental reductions of delay discounting
 - [`record/notes.d/NOTE-2327.md:113`](../../record/notes.d/NOTE-2327.md)
 - [`record/theory.d/THEORY-067.md:236`](../../record/theory.d/THEORY-067.md)
 
+### [QUESTION-015](../../record/questions.d/QUESTION-015.md) — Answered
+
+Given an independently warranted agent with several available action-generating regimes, what maintained relations govern which of them becomes practically effective?
+
+9 citations in 7 files await a look; 14 other citations of it are acknowledged.
+
+- [`record/cases.d/CASE-014.md:68`](../../record/cases.d/CASE-014.md)
+- [`record/decisions.d/ADR-067.md:67`](../../record/decisions.d/ADR-067.md)
+- [`record/decisions.d/ADR-089.md:83`](../../record/decisions.d/ADR-089.md)
+- [`record/questions.d/QUESTION-019.md:18`](../../record/questions.d/QUESTION-019.md)
+- [`record/questions.d/QUESTION-019.md:37`](../../record/questions.d/QUESTION-019.md)
+- [`record/questions.d/QUESTION-034.md:19`](../../record/questions.d/QUESTION-034.md)
+- [`record/questions.d/QUESTION-034.md:50`](../../record/questions.d/QUESTION-034.md)
+- [`record/questions.d/QUESTION-045.md:57`](../../record/questions.d/QUESTION-045.md)
+- [`record/questions.d/QUESTION-062.md:27`](../../record/questions.d/QUESTION-062.md)
+
 ### [SYNTHESIS-007](../../record/syntheses.d/SYNTHESIS-007.md) — Superseded
 
 Free will is governing one's own governability
@@ -5362,26 +5506,26 @@ Morality is solutions to cooperation problems
 - [`record/theory.d/THEORY-626.md:94`](../../record/theory.d/THEORY-626.md)
 - [`record/theory.d/THEORY-653.md:95`](../../record/theory.d/THEORY-653.md)
 
-### [ARG-036](../../record/arguments.d/ARG-036.md) — Proposed
+### [CLAIM-082](../../record/claims.d/CLAIM-082.md) — Proposed
 
-Restricted lab models → habit to insight regimes
+Value is fixed by contrasts within the system
 
-8 citations in 5 files await a look; 22 other citations of it are acknowledged.
+8 citations in 6 files await a look; 83 other citations of it are acknowledged.
 
-- [`record/cases.d/CASE-163.md:57`](../../record/cases.d/CASE-163.md)
-- [`record/claims.d/CLAIM-297.md:81`](../../record/claims.d/CLAIM-297.md)
-- [`record/claims.d/CLAIM-297.md:105`](../../record/claims.d/CLAIM-297.md)
-- [`record/claims.d/CLAIM-336.md:399`](../../record/claims.d/CLAIM-336.md)
-- [`record/claims.d/CLAIM-336.md:407`](../../record/claims.d/CLAIM-336.md)
-- [`record/claims.d/CLAIM-467.md:19`](../../record/claims.d/CLAIM-467.md)
-- [`record/syntheses.d/SYNTHESIS-011.md:319`](../../record/syntheses.d/SYNTHESIS-011.md)
-- [`record/syntheses.d/SYNTHESIS-011.md:327`](../../record/syntheses.d/SYNTHESIS-011.md)
+- [`docs/leads/priority/medium.md:38`](../leads/priority/medium.md)
+- [`record/arguments.d/ARG-040.md:73`](../../record/arguments.d/ARG-040.md)
+- [`record/notes.d/NOTE-664.md:261`](../../record/notes.d/NOTE-664.md)
+- [`record/theory.d/THEORY-159.md:115`](../../record/theory.d/THEORY-159.md)
+- [`record/theory.d/THEORY-730.md:33`](../../record/theory.d/THEORY-730.md)
+- [`record/theory.d/THEORY-730.md:39`](../../record/theory.d/THEORY-730.md)
+- [`record/theory.d/THEORY-739.md:30`](../../record/theory.d/THEORY-739.md)
+- [`record/theory.d/THEORY-739.md:32`](../../record/theory.d/THEORY-739.md)
 
 ### [CLAIM-1611](../../record/claims.d/CLAIM-1611.md) — Proposed
 
 No memory schema is right for every user: the right one follows the user's demands and evolves with them
 
-8 citations in 6 files await a look; 8 other citations of it are acknowledged.
+8 citations in 6 files await a look; 10 other citations of it are acknowledged.
 
 - [`record/arguments.d/ARG-278.md:82`](../../record/arguments.d/ARG-278.md)
 - [`record/arguments.d/ARG-278.md:197`](../../record/arguments.d/ARG-278.md)
@@ -5390,7 +5534,7 @@ No memory schema is right for every user: the right one follows the user's deman
 - [`record/claims.d/CLAIM-1616.md:124`](../../record/claims.d/CLAIM-1616.md)
 - [`record/claims.d/CLAIM-535.md:204`](../../record/claims.d/CLAIM-535.md)
 - [`record/claims.d/CLAIM-728.md:256`](../../record/claims.d/CLAIM-728.md)
-- [`record/questions.d/QUESTION-458.md:202`](../../record/questions.d/QUESTION-458.md)
+- [`record/questions.d/QUESTION-458.md:209`](../../record/questions.d/QUESTION-458.md)
 
 ### [CLAIM-1667](../../record/claims.d/CLAIM-1667.md) — Proposed
 
@@ -5415,27 +5559,12 @@ Handing on an intervention owes its justification to the successor and the benef
 
 - [`record/claims.d/CLAIM-1530.md:149`](../../record/claims.d/CLAIM-1530.md)
 - [`record/claims.d/CLAIM-1668.md:94`](../../record/claims.d/CLAIM-1668.md)
-- [`record/claims.d/CLAIM-1672.md:59`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1672.md:66`](../../record/claims.d/CLAIM-1672.md)
 - [`record/claims.d/CLAIM-1681.md:70`](../../record/claims.d/CLAIM-1681.md)
 - [`record/claims.d/CLAIM-739.md:203`](../../record/claims.d/CLAIM-739.md)
 - [`record/theory.d/THEORY-2342.md:63`](../../record/theory.d/THEORY-2342.md)
 - [`record/theory.d/THEORY-2343.md:74`](../../record/theory.d/THEORY-2343.md)
 - [`record/theory.d/THEORY-2374.md:74`](../../record/theory.d/THEORY-2374.md)
-
-### [CLAIM-191](../../record/claims.d/CLAIM-191.md) — Proposed
-
-Restatements drift toward collaborators' framings
-
-8 citations in 6 files await a look; 52 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/unadmitted.md:15`](../syntheses/admission/unadmitted.md)
-- [`docs/syntheses/role/thesis.md:25`](../syntheses/role/thesis.md)
-- [`docs/syntheses/warrant/interpretive.md:24`](../syntheses/warrant/interpretive.md)
-- [`record/decisions.d/ADR-040.md:53`](../../record/decisions.d/ADR-040.md)
-- [`record/decisions.d/ADR-040.md:183`](../../record/decisions.d/ADR-040.md)
-- [`record/decisions.d/ADR-082.md:117`](../../record/decisions.d/ADR-082.md)
-- [`record/terms.d/TERM-084.md:17`](../../record/terms.d/TERM-084.md)
-- [`record/terms.d/TERM-084.md:63`](../../record/terms.d/TERM-084.md)
 
 ### [CLAIM-298](../../record/claims.d/CLAIM-298.md) — Proposed
 
@@ -5452,20 +5581,20 @@ Frames change reachability, not evidence
 - [`record/literature.d/LIT-1075.md:24`](../../record/literature.d/LIT-1075.md)
 - [`record/questions.d/QUESTION-323.md:41`](../../record/questions.d/QUESTION-323.md)
 
-### [CLAIM-336](../../record/claims.d/CLAIM-336.md) — Proposed
+### [CLAIM-315](../../record/claims.d/CLAIM-315.md) — Proposed
 
-Transport and will-organization are one model
+Anchoring shifts estimates without evidence
 
-8 citations in 8 files await a look; 97 other citations of it are acknowledged.
+8 citations in 8 files await a look; 25 other citations of it are acknowledged.
 
-- [`docs/syntheses/admission/admitted.md:17`](../syntheses/admission/admitted.md)
-- [`docs/syntheses/role/thesis.md:16`](../syntheses/role/thesis.md)
-- [`docs/syntheses/route/hypothesis.md:17`](../syntheses/route/hypothesis.md)
-- [`docs/syntheses/warrant/interpretive.md:17`](../syntheses/warrant/interpretive.md)
-- [`record/literature.d/LIT-1185.md:54`](../../record/literature.d/LIT-1185.md)
-- [`record/notes.d/NOTE-950.md:223`](../../record/notes.d/NOTE-950.md)
-- [`record/terms.d/TERM-073.md:80`](../../record/terms.d/TERM-073.md)
-- [`record/terms.d/TERM-079.md:61`](../../record/terms.d/TERM-079.md)
+- [`docs/leads/priority/medium.md:30`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-298.md:134`](../../record/claims.d/CLAIM-298.md)
+- [`record/literature.d/LIT-1064.md:21`](../../record/literature.d/LIT-1064.md)
+- [`record/literature.d/LIT-1067.md:77`](../../record/literature.d/LIT-1067.md)
+- [`record/notes.d/NOTE-876.md:116`](../../record/notes.d/NOTE-876.md)
+- [`record/notes.d/NOTE-877.md:82`](../../record/notes.d/NOTE-877.md)
+- [`record/questions.d/QUESTION-323.md:41`](../../record/questions.d/QUESTION-323.md)
+- [`record/theory.d/THEORY-335.md:151`](../../record/theory.d/THEORY-335.md)
 
 ### [CLAIM-432](../../record/claims.d/CLAIM-432.md) — Proposed
 
@@ -5497,6 +5626,21 @@ Model-based wanting ranks predicted futures
 - [`record/theory.d/THEORY-895.md:46`](../../record/theory.d/THEORY-895.md)
 - [`record/theory.d/THEORY-895.md:175`](../../record/theory.d/THEORY-895.md)
 
+### [CLAIM-756](../../record/claims.d/CLAIM-756.md) — Proposed
+
+Acquisitions valued by effects on later ones
+
+8 citations in 6 files await a look; 90 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:180`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:204`](../leads/priority/medium.md)
+- [`record/leads.d/LEAD-002.md:33`](../../record/leads.d/LEAD-002.md)
+- [`record/leads.d/LEAD-002.md:56`](../../record/leads.d/LEAD-002.md)
+- [`record/literature.d/LIT-3295.md:43`](../../record/literature.d/LIT-3295.md)
+- [`record/notes.d/NOTE-2155.md:52`](../../record/notes.d/NOTE-2155.md)
+- [`record/postmortems.d/POSTMORTEM-003.md:64`](../../record/postmortems.d/POSTMORTEM-003.md)
+- [`record/retrospectives.d/RETRO-015.md:151`](../../record/retrospectives.d/RETRO-015.md)
+
 ### [DISTINCTION-005](../../record/distinctions.d/DISTINCTION-005.md) — Proposed
 
 Three sources of a co-created delusion's themes
@@ -5518,7 +5662,7 @@ A delusion about a chatbot is not one co-created with it
 
 8 citations in 7 files await a look.
 
-- [`record/leads.d/LEAD-296.md:79`](../../record/leads.d/LEAD-296.md)
+- [`record/leads.d/LEAD-296.md:80`](../../record/leads.d/LEAD-296.md)
 - [`record/notes.d/NOTE-2432.md:58`](../../record/notes.d/NOTE-2432.md)
 - [`record/questions.d/QUESTION-547.md:56`](../../record/questions.d/QUESTION-547.md)
 - [`record/questions.d/QUESTION-548.md:81`](../../record/questions.d/QUESTION-548.md)
@@ -5526,21 +5670,6 @@ A delusion about a chatbot is not one co-created with it
 - [`record/terms.d/TERM-187.md:46`](../../record/terms.d/TERM-187.md)
 - [`record/terms.d/TERM-191.md:28`](../../record/terms.d/TERM-191.md)
 - [`record/terms.d/TERM-191.md:48`](../../record/terms.d/TERM-191.md)
-
-### [LEAD-104](../../record/leads.d/LEAD-104.md) — Done
-
-Write the model of the competence-restriction loop, with reinstatement made a threshold on capacity
-
-8 citations in 4 files await a look.
-
-- [`record/cases.d/CASE-364.md:22`](../../record/cases.d/CASE-364.md)
-- [`record/cases.d/CASE-364.md:45`](../../record/cases.d/CASE-364.md)
-- [`record/claims.d/CLAIM-605.md:258`](../../record/claims.d/CLAIM-605.md)
-- [`record/claims.d/CLAIM-605.md:260`](../../record/claims.d/CLAIM-605.md)
-- [`record/claims.d/CLAIM-721.md:70`](../../record/claims.d/CLAIM-721.md)
-- [`record/claims.d/CLAIM-721.md:157`](../../record/claims.d/CLAIM-721.md)
-- [`record/claims.d/CLAIM-721.md:161`](../../record/claims.d/CLAIM-721.md)
-- [`record/claims.d/CLAIM-950.md:53`](../../record/claims.d/CLAIM-950.md)
 
 ### [LIT-102](../../record/literature.d/LIT-102.md) — Rejected
 
@@ -5812,33 +5941,75 @@ Politics is more path dependent than markets
 - [`record/literature.d/LIT-1493.md:29`](../../record/literature.d/LIT-1493.md)
 - [`record/literature.d/LIT-1493.md:82`](../../record/literature.d/LIT-1493.md)
 
-### [CLAIM-059](../../record/claims.d/CLAIM-059.md) — Proposed
+### [ADR-143](../../record/decisions.d/ADR-143.md) — Proposed
 
-Reconstruction chains fall into three regimes
+A manuscript is written from the record as a view over its argument, by a written protocol: its invariants are held in this decision, and its steps in a skill that changes with practice
 
-7 citations in 3 files await a look; 46 other citations of it are acknowledged.
+7 citations in 4 files await a look; 23 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-056.md:35`](../../record/claims.d/CLAIM-056.md)
-- [`record/decisions.d/ADR-040.md:202`](../../record/decisions.d/ADR-040.md)
-- [`record/decisions.d/ADR-040.md:212`](../../record/decisions.d/ADR-040.md)
-- [`record/decisions.d/ADR-043.md:258`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:287`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:295`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:298`](../../record/decisions.d/ADR-043.md)
+- [`.claude/skills/write-manuscript/SKILL.md:3`](../../.claude/skills/write-manuscript/SKILL.md)
+- [`.claude/skills/write-manuscript/SKILL.md:19`](../../.claude/skills/write-manuscript/SKILL.md)
+- [`.claude/skills/write-manuscript/SKILL.md:111`](../../.claude/skills/write-manuscript/SKILL.md)
+- [`CLAUDE.md:148`](../../CLAUDE.md)
+- [`record/decisions.d/ADR-169.md:59`](../../record/decisions.d/ADR-169.md)
+- [`record/decisions.d/ADR-174.md:23`](../../record/decisions.d/ADR-174.md)
+- [`record/decisions.d/ADR-174.md:50`](../../record/decisions.d/ADR-174.md)
 
-### [CLAIM-082](../../record/claims.d/CLAIM-082.md) — Proposed
+### [CASE-171](../../record/cases.d/CASE-171.md) — Proposed
 
-Value is fixed by contrasts within the system
+Mealybugs, Tremblaya and Moranella
 
-7 citations in 5 files await a look; 83 other citations of it are acknowledged.
+7 citations in 4 files await a look; 15 other citations of it are acknowledged.
 
-- [`record/arguments.d/ARG-040.md:73`](../../record/arguments.d/ARG-040.md)
-- [`record/notes.d/NOTE-664.md:261`](../../record/notes.d/NOTE-664.md)
-- [`record/theory.d/THEORY-159.md:115`](../../record/theory.d/THEORY-159.md)
-- [`record/theory.d/THEORY-730.md:33`](../../record/theory.d/THEORY-730.md)
-- [`record/theory.d/THEORY-730.md:39`](../../record/theory.d/THEORY-730.md)
-- [`record/theory.d/THEORY-739.md:30`](../../record/theory.d/THEORY-739.md)
-- [`record/theory.d/THEORY-739.md:32`](../../record/theory.d/THEORY-739.md)
+- [`docs/leads/priority/high.md:59`](../leads/priority/high.md)
+- [`record/cases.d/CASE-173.md:90`](../../record/cases.d/CASE-173.md)
+- [`record/cases.d/CASE-174.md:34`](../../record/cases.d/CASE-174.md)
+- [`record/cases.d/CASE-174.md:85`](../../record/cases.d/CASE-174.md)
+- [`record/theory.d/THEORY-418.md:190`](../../record/theory.d/THEORY-418.md)
+- [`record/theory.d/THEORY-418.md:199`](../../record/theory.d/THEORY-418.md)
+- [`record/theory.d/THEORY-418.md:204`](../../record/theory.d/THEORY-418.md)
+
+### [CASE-202](../../record/cases.d/CASE-202.md) — Proposed
+
+Two mechanisms alike under restricted probes
+
+7 citations in 2 files await a look; 20 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:88`](../leads/priority/medium.md)
+- [`record/syntheses.d/SYNTHESIS-040.md:23`](../../record/syntheses.d/SYNTHESIS-040.md)
+- [`record/syntheses.d/SYNTHESIS-040.md:136`](../../record/syntheses.d/SYNTHESIS-040.md)
+- [`record/syntheses.d/SYNTHESIS-040.md:168`](../../record/syntheses.d/SYNTHESIS-040.md)
+- [`record/syntheses.d/SYNTHESIS-040.md:202`](../../record/syntheses.d/SYNTHESIS-040.md)
+- [`record/syntheses.d/SYNTHESIS-040.md:214`](../../record/syntheses.d/SYNTHESIS-040.md)
+- [`record/syntheses.d/SYNTHESIS-040.md:226`](../../record/syntheses.d/SYNTHESIS-040.md)
+
+### [CASE-253](../../record/cases.d/CASE-253.md) — Proposed
+
+Governed schema adaptation
+
+7 citations in 3 files await a look; 45 other citations of it are acknowledged.
+
+- [`record/leads.d/LEAD-377.md:25`](../../record/leads.d/LEAD-377.md)
+- [`record/leads.d/LEAD-377.md:41`](../../record/leads.d/LEAD-377.md)
+- [`record/leads.d/LEAD-377.md:68`](../../record/leads.d/LEAD-377.md)
+- [`record/leads.d/LEAD-377.md:82`](../../record/leads.d/LEAD-377.md)
+- [`record/leads.d/LEAD-377.md:87`](../../record/leads.d/LEAD-377.md)
+- [`record/notes.d/NOTE-1717.md:116`](../../record/notes.d/NOTE-1717.md)
+- [`record/notes.d/NOTE-2449.md:128`](../../record/notes.d/NOTE-2449.md)
+
+### [CASE-294](../../record/cases.d/CASE-294.md) — Proposed
+
+Acquisition budgets across Pythia checkpoints
+
+7 citations in 7 files await a look; 66 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:201`](../leads/priority/medium.md)
+- [`record/notes.d/NOTE-2143.md:79`](../../record/notes.d/NOTE-2143.md)
+- [`record/notes.d/NOTE-2149.md:85`](../../record/notes.d/NOTE-2149.md)
+- [`record/notes.d/NOTE-2150.md:52`](../../record/notes.d/NOTE-2150.md)
+- [`record/notes.d/NOTE-2159.md:99`](../../record/notes.d/NOTE-2159.md)
+- [`record/notes.d/NOTE-2175.md:76`](../../record/notes.d/NOTE-2175.md)
+- [`record/notes.d/NOTE-2415.md:146`](../../record/notes.d/NOTE-2415.md)
 
 ### [CLAIM-1141](../../record/claims.d/CLAIM-1141.md) — Proposed
 
@@ -5846,13 +6017,41 @@ Forager's gains track a supplied variable
 
 7 citations in 2 files await a look; 12 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-177.md:70`](../../record/leads.d/LEAD-177.md)
+- [`record/leads.d/LEAD-177.md:79`](../../record/leads.d/LEAD-177.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:40`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:333`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:370`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:392`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:421`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:423`](../../record/syntheses.d/SYNTHESIS-091.md)
+
+### [CLAIM-151](../../record/claims.d/CLAIM-151.md) — Proposed
+
+Changing relations can change the act
+
+7 citations in 4 files await a look; 201 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:25`](../leads/priority/high.md)
+- [`docs/leads/priority/high.md:32`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-111.md:92`](../../record/claims.d/CLAIM-111.md)
+- [`record/claims.d/CLAIM-136.md:173`](../../record/claims.d/CLAIM-136.md)
+- [`record/claims.d/CLAIM-142.md:200`](../../record/claims.d/CLAIM-142.md)
+- [`record/claims.d/CLAIM-142.md:205`](../../record/claims.d/CLAIM-142.md)
+- [`record/claims.d/CLAIM-142.md:206`](../../record/claims.d/CLAIM-142.md)
+
+### [CLAIM-156](../../record/claims.d/CLAIM-156.md) — Proposed
+
+Mindfulness changes which interests may act
+
+7 citations in 6 files await a look; 62 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:50`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-442.md:150`](../../record/claims.d/CLAIM-442.md)
+- [`record/claims.d/CLAIM-442.md:159`](../../record/claims.d/CLAIM-442.md)
+- [`record/decisions.d/ADR-046.md:148`](../../record/decisions.d/ADR-046.md)
+- [`record/terms.d/TERM-061.md:68`](../../record/terms.d/TERM-061.md)
+- [`record/theory.d/THEORY-051.md:200`](../../record/theory.d/THEORY-051.md)
+- [`record/theory.d/THEORY-064.md:180`](../../record/theory.d/THEORY-064.md)
 
 ### [CLAIM-161](../../record/claims.d/CLAIM-161.md) — Proposed
 
@@ -5882,6 +6081,20 @@ Flow is effortless because valuations coincide
 - [`record/claims.d/CLAIM-449.md:96`](../../record/claims.d/CLAIM-449.md)
 - [`record/terms.d/TERM-061.md:69`](../../record/terms.d/TERM-061.md)
 
+### [CLAIM-1639](../../record/claims.d/CLAIM-1639.md) — Proposed
+
+A memory schema can be operationally adequate and developmentally inadequate
+
+7 citations in 4 files await a look; 5 other citations of it are acknowledged.
+
+- [`record/arguments.d/ARG-278.md:199`](../../record/arguments.d/ARG-278.md)
+- [`record/arguments.d/ARG-280.md:42`](../../record/arguments.d/ARG-280.md)
+- [`record/arguments.d/ARG-280.md:53`](../../record/arguments.d/ARG-280.md)
+- [`record/arguments.d/ARG-280.md:98`](../../record/arguments.d/ARG-280.md)
+- [`record/decisions.d/ADR-171.md:81`](../../record/decisions.d/ADR-171.md)
+- [`record/decisions.d/ADR-171.md:87`](../../record/decisions.d/ADR-171.md)
+- [`record/decisions.d/ADR-172.md:100`](../../record/decisions.d/ADR-172.md)
+
 ### [CLAIM-1673](../../record/claims.d/CLAIM-1673.md) — Proposed
 
 The duty to keep grounds for successors reduces to familiar duties
@@ -5890,11 +6103,25 @@ The duty to keep grounds for successors reduces to familiar duties
 
 - [`record/cases.d/CASE-446.md:67`](../../record/cases.d/CASE-446.md)
 - [`record/claims.d/CLAIM-1671.md:80`](../../record/claims.d/CLAIM-1671.md)
-- [`record/claims.d/CLAIM-1672.md:137`](../../record/claims.d/CLAIM-1672.md)
-- [`record/claims.d/CLAIM-1700.md:57`](../../record/claims.d/CLAIM-1700.md)
-- [`record/claims.d/CLAIM-1700.md:89`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1672.md:144`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1700.md:65`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:97`](../../record/claims.d/CLAIM-1700.md)
 - [`record/terms.d/TERM-217.md:87`](../../record/terms.d/TERM-217.md)
 - [`record/theory.d/THEORY-2343.md:69`](../../record/theory.d/THEORY-2343.md)
+
+### [CLAIM-169](../../record/claims.d/CLAIM-169.md) — Proposed
+
+Desynchronized valuation produces interests
+
+7 citations in 5 files await a look; 55 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:50`](../leads/priority/medium.md)
+- [`record/decisions.d/ADR-061.md:104`](../../record/decisions.d/ADR-061.md)
+- [`record/decisions.d/ADR-061.md:106`](../../record/decisions.d/ADR-061.md)
+- [`record/decisions.d/ADR-061.md:141`](../../record/decisions.d/ADR-061.md)
+- [`record/terms.d/TERM-061.md:69`](../../record/terms.d/TERM-061.md)
+- [`record/theory.d/THEORY-067.md:226`](../../record/theory.d/THEORY-067.md)
+- [`record/theory.d/THEORY-069.md:213`](../../record/theory.d/THEORY-069.md)
 
 ### [CLAIM-1690](../../record/claims.d/CLAIM-1690.md) — Proposed
 
@@ -5938,6 +6165,20 @@ Agent filing removes the cost disparity
 - [`record/literature.d/LIT-761.md:33`](../../record/literature.d/LIT-761.md)
 - [`record/questions.d/QUESTION-072.md:129`](../../record/questions.d/QUESTION-072.md)
 
+### [CLAIM-186](../../record/claims.d/CLAIM-186.md) — Proposed
+
+Drift tracks arrival rate over anchoring rate
+
+7 citations in 3 files await a look; 57 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:19`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-192.md:51`](../../record/claims.d/CLAIM-192.md)
+- [`record/claims.d/CLAIM-192.md:82`](../../record/claims.d/CLAIM-192.md)
+- [`record/claims.d/CLAIM-192.md:127`](../../record/claims.d/CLAIM-192.md)
+- [`record/claims.d/CLAIM-192.md:132`](../../record/claims.d/CLAIM-192.md)
+- [`record/claims.d/CLAIM-192.md:135`](../../record/claims.d/CLAIM-192.md)
+- [`record/literature.d/LIT-1648.md:71`](../../record/literature.d/LIT-1648.md)
+
 ### [CLAIM-192](../../record/claims.d/CLAIM-192.md) — Proposed
 
 Thesis moves with no one arguing it
@@ -5951,6 +6192,20 @@ Thesis moves with no one arguing it
 - [`record/questions.d/QUESTION-047.md:24`](../../record/questions.d/QUESTION-047.md)
 - [`record/questions.d/QUESTION-047.md:37`](../../record/questions.d/QUESTION-047.md)
 - [`record/questions.d/QUESTION-047.md:53`](../../record/questions.d/QUESTION-047.md)
+
+### [CLAIM-212](../../record/claims.d/CLAIM-212.md) — Proposed
+
+Report and re-performance are different targets
+
+7 citations in 2 files await a look; 34 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:59`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-461.md:28`](../../record/claims.d/CLAIM-461.md)
+- [`record/claims.d/CLAIM-461.md:42`](../../record/claims.d/CLAIM-461.md)
+- [`record/claims.d/CLAIM-461.md:53`](../../record/claims.d/CLAIM-461.md)
+- [`record/claims.d/CLAIM-461.md:58`](../../record/claims.d/CLAIM-461.md)
+- [`record/claims.d/CLAIM-461.md:66`](../../record/claims.d/CLAIM-461.md)
+- [`record/claims.d/CLAIM-461.md:69`](../../record/claims.d/CLAIM-461.md)
 
 ### [CLAIM-242](../../record/claims.d/CLAIM-242.md) — Proposed
 
@@ -5966,19 +6221,19 @@ Values do not cross between languages
 - [`record/theory.d/THEORY-159.md:117`](../../record/theory.d/THEORY-159.md)
 - [`record/theory.d/THEORY-159.md:118`](../../record/theory.d/THEORY-159.md)
 
-### [CLAIM-315](../../record/claims.d/CLAIM-315.md) — Proposed
+### [CLAIM-545](../../record/claims.d/CLAIM-545.md) — Proposed
 
-Anchoring shifts estimates without evidence
+Free will as governance of one's governability
 
-7 citations in 7 files await a look; 25 other citations of it are acknowledged.
+7 citations in 7 files await a look; 145 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-298.md:134`](../../record/claims.d/CLAIM-298.md)
-- [`record/literature.d/LIT-1064.md:21`](../../record/literature.d/LIT-1064.md)
-- [`record/literature.d/LIT-1067.md:77`](../../record/literature.d/LIT-1067.md)
-- [`record/notes.d/NOTE-876.md:116`](../../record/notes.d/NOTE-876.md)
-- [`record/notes.d/NOTE-877.md:82`](../../record/notes.d/NOTE-877.md)
-- [`record/questions.d/QUESTION-323.md:41`](../../record/questions.d/QUESTION-323.md)
-- [`record/theory.d/THEORY-335.md:151`](../../record/theory.d/THEORY-335.md)
+- [`docs/leads/priority/high.md:14`](../leads/priority/high.md)
+- [`docs/syntheses/admission/admitted.md:19`](../syntheses/admission/admitted.md)
+- [`docs/syntheses/role/thesis.md:18`](../syntheses/role/thesis.md)
+- [`docs/syntheses/route/hypothesis.md:19`](../syntheses/route/hypothesis.md)
+- [`docs/syntheses/warrant/interpretive.md:19`](../syntheses/warrant/interpretive.md)
+- [`record/decisions.d/ADR-077.md:106`](../../record/decisions.d/ADR-077.md)
+- [`record/terms.d/TERM-086.md:178`](../../record/terms.d/TERM-086.md)
 
 ### [CLAIM-608](../../record/claims.d/CLAIM-608.md) — Proposed
 
@@ -6092,6 +6347,34 @@ Autopoiesis conserves an organization; self-formation adds a capacity to it
 - [`record/terms.d/TERM-249.md:77`](../../record/terms.d/TERM-249.md)
 - [`record/theory.d/THEORY-2443.md:86`](../../record/theory.d/THEORY-2443.md)
 
+### [LEAD-110](../../record/leads.d/LEAD-110.md) — Done
+
+Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation
+
+7 citations in 5 files await a look; 1 other citation of it is acknowledged.
+
+- [`docs/leads/priority/medium.md:71`](../leads/priority/medium.md)
+- [`record/arguments.d/ARG-207.md:31`](../../record/arguments.d/ARG-207.md)
+- [`record/claims.d/CLAIM-959.md:47`](../../record/claims.d/CLAIM-959.md)
+- [`record/claims.d/CLAIM-960.md:60`](../../record/claims.d/CLAIM-960.md)
+- [`record/leads.d/LEAD-259.md:45`](../../record/leads.d/LEAD-259.md)
+- [`record/leads.d/LEAD-259.md:47`](../../record/leads.d/LEAD-259.md)
+- [`record/leads.d/LEAD-259.md:84`](../../record/leads.d/LEAD-259.md)
+
+### [LEAD-200](../../record/leads.d/LEAD-200.md) — Done
+
+Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie's account of will to the time geometry of a hierarchy
+
+7 citations in 6 files await a look; 2 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:13`](../leads/priority/low.md)
+- [`record/literature.d/LIT-2949.md:48`](../../record/literature.d/LIT-2949.md)
+- [`record/literature.d/LIT-2949.md:60`](../../record/literature.d/LIT-2949.md)
+- [`record/literature.d/LIT-2954.md:59`](../../record/literature.d/LIT-2954.md)
+- [`record/notes.d/NOTE-2218.md:43`](../../record/notes.d/NOTE-2218.md)
+- [`record/notes.d/NOTE-2221.md:42`](../../record/notes.d/NOTE-2221.md)
+- [`record/notes.d/NOTE-2234.md:33`](../../record/notes.d/NOTE-2234.md)
+
 ### [LIT-1169](../../record/literature.d/LIT-1169.md) — Unavailable
 
 Measurement of Linear Dependence and Feedback between Multiple Time Series
@@ -6147,6 +6430,20 @@ Morality as Cooperation: A Problem-Centred Approach
 - [`record/theory.d/THEORY-468.md:57`](../../record/theory.d/THEORY-468.md)
 - [`record/theory.d/THEORY-494.md:113`](../../record/theory.d/THEORY-494.md)
 - [`record/theory.d/THEORY-653.md:75`](../../record/theory.d/THEORY-653.md)
+
+### [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Skimmed
+
+Cooley — Human nature and the social order
+
+7 citations in 4 files await a look; 2 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:57`](../leads/priority/medium.md)
+- [`record/literature.d/LIT-1379.md:7`](../../record/literature.d/LIT-1379.md)
+- [`record/literature.d/LIT-1379.md:32`](../../record/literature.d/LIT-1379.md)
+- [`record/literature.d/LIT-1379.md:65`](../../record/literature.d/LIT-1379.md)
+- [`record/literature.d/LIT-1379.md:84`](../../record/literature.d/LIT-1379.md)
+- [`record/notes.d/NOTE-1126.md:162`](../../record/notes.d/NOTE-1126.md)
+- [`record/notes.d/NOTE-1135.md:135`](../../record/notes.d/NOTE-1135.md)
 
 ### [NOTE-291](../../record/notes.d/NOTE-291.md) — Skimmed
 
@@ -6344,6 +6641,19 @@ Extinction adds inhibition, does not erase
 - [`record/claims.d/CLAIM-446.md:410`](../../record/claims.d/CLAIM-446.md)
 - [`record/claims.d/CLAIM-446.md:469`](../../record/claims.d/CLAIM-446.md)
 
+### [ARG-017](../../record/arguments.d/ARG-017.md) — Proposed
+
+Constant kernels → procedure-level D_obs
+
+6 citations in 3 files await a look; 7 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:16`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-200.md:20`](../../record/claims.d/CLAIM-200.md)
+- [`record/claims.d/CLAIM-200.md:99`](../../record/claims.d/CLAIM-200.md)
+- [`record/claims.d/CLAIM-200.md:104`](../../record/claims.d/CLAIM-200.md)
+- [`record/claims.d/CLAIM-228.md:45`](../../record/claims.d/CLAIM-228.md)
+- [`record/claims.d/CLAIM-228.md:217`](../../record/claims.d/CLAIM-228.md)
+
 ### [ARG-025](../../record/arguments.d/ARG-025.md) — Proposed
 
 Matched trajectories → organizational self
@@ -6356,19 +6666,6 @@ Matched trajectories → organizational self
 - [`record/claims.d/CLAIM-417.md:42`](../../record/claims.d/CLAIM-417.md)
 - [`record/claims.d/CLAIM-417.md:297`](../../record/claims.d/CLAIM-417.md)
 - [`record/claims.d/CLAIM-454.md:39`](../../record/claims.d/CLAIM-454.md)
-
-### [ARG-028](../../record/arguments.d/ARG-028.md) — Proposed
-
-Anchoring measures → persistence and drift
-
-6 citations in 2 files await a look; 33 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-185.md:235`](../../record/claims.d/CLAIM-185.md)
-- [`record/claims.d/CLAIM-185.md:244`](../../record/claims.d/CLAIM-185.md)
-- [`record/claims.d/CLAIM-185.md:335`](../../record/claims.d/CLAIM-185.md)
-- [`record/claims.d/CLAIM-185.md:339`](../../record/claims.d/CLAIM-185.md)
-- [`record/claims.d/CLAIM-186.md:199`](../../record/claims.d/CLAIM-186.md)
-- [`record/claims.d/CLAIM-186.md:207`](../../record/claims.d/CLAIM-186.md)
 
 ### [ARG-059](../../record/arguments.d/ARG-059.md) — Proposed
 
@@ -6396,45 +6693,6 @@ Hirschman's exit → fork empowers the suppressed
 - [`record/terms.d/TERM-118.md:235`](../../record/terms.d/TERM-118.md)
 - [`record/terms.d/TERM-118.md:244`](../../record/terms.d/TERM-118.md)
 
-### [CASE-171](../../record/cases.d/CASE-171.md) — Proposed
-
-Mealybugs, Tremblaya and Moranella
-
-6 citations in 3 files await a look; 15 other citations of it are acknowledged.
-
-- [`record/cases.d/CASE-173.md:90`](../../record/cases.d/CASE-173.md)
-- [`record/cases.d/CASE-174.md:34`](../../record/cases.d/CASE-174.md)
-- [`record/cases.d/CASE-174.md:85`](../../record/cases.d/CASE-174.md)
-- [`record/theory.d/THEORY-418.md:190`](../../record/theory.d/THEORY-418.md)
-- [`record/theory.d/THEORY-418.md:199`](../../record/theory.d/THEORY-418.md)
-- [`record/theory.d/THEORY-418.md:204`](../../record/theory.d/THEORY-418.md)
-
-### [CASE-202](../../record/cases.d/CASE-202.md) — Proposed
-
-Two mechanisms alike under restricted probes
-
-6 citations in 1 file await a look; 20 other citations of it are acknowledged.
-
-- [`record/syntheses.d/SYNTHESIS-040.md:23`](../../record/syntheses.d/SYNTHESIS-040.md)
-- [`record/syntheses.d/SYNTHESIS-040.md:136`](../../record/syntheses.d/SYNTHESIS-040.md)
-- [`record/syntheses.d/SYNTHESIS-040.md:168`](../../record/syntheses.d/SYNTHESIS-040.md)
-- [`record/syntheses.d/SYNTHESIS-040.md:202`](../../record/syntheses.d/SYNTHESIS-040.md)
-- [`record/syntheses.d/SYNTHESIS-040.md:214`](../../record/syntheses.d/SYNTHESIS-040.md)
-- [`record/syntheses.d/SYNTHESIS-040.md:226`](../../record/syntheses.d/SYNTHESIS-040.md)
-
-### [CASE-294](../../record/cases.d/CASE-294.md) — Proposed
-
-Acquisition budgets across Pythia checkpoints
-
-6 citations in 6 files await a look; 65 other citations of it are acknowledged.
-
-- [`record/notes.d/NOTE-2143.md:79`](../../record/notes.d/NOTE-2143.md)
-- [`record/notes.d/NOTE-2149.md:85`](../../record/notes.d/NOTE-2149.md)
-- [`record/notes.d/NOTE-2150.md:52`](../../record/notes.d/NOTE-2150.md)
-- [`record/notes.d/NOTE-2159.md:99`](../../record/notes.d/NOTE-2159.md)
-- [`record/notes.d/NOTE-2175.md:76`](../../record/notes.d/NOTE-2175.md)
-- [`record/notes.d/NOTE-2415.md:146`](../../record/notes.d/NOTE-2415.md)
-
 ### [CLAIM-1005](../../record/claims.d/CLAIM-1005.md) — Proposed
 
 Tempe: criminal law convicted only the operator
@@ -6448,18 +6706,57 @@ Tempe: criminal law convicted only the operator
 - [`record/syntheses.d/SYNTHESIS-104.md:408`](../../record/syntheses.d/SYNTHESIS-104.md)
 - [`record/syntheses.d/SYNTHESIS-104.md:415`](../../record/syntheses.d/SYNTHESIS-104.md)
 
-### [CLAIM-156](../../record/claims.d/CLAIM-156.md) — Proposed
+### [CLAIM-1024](../../record/claims.d/CLAIM-1024.md) — Proposed
 
-Mindfulness changes which interests may act
+Self-correction depends on coupling
 
-6 citations in 5 files await a look; 62 other citations of it are acknowledged.
+6 citations in 4 files await a look; 17 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-442.md:150`](../../record/claims.d/CLAIM-442.md)
-- [`record/claims.d/CLAIM-442.md:159`](../../record/claims.d/CLAIM-442.md)
-- [`record/decisions.d/ADR-046.md:148`](../../record/decisions.d/ADR-046.md)
-- [`record/terms.d/TERM-061.md:68`](../../record/terms.d/TERM-061.md)
-- [`record/theory.d/THEORY-051.md:200`](../../record/theory.d/THEORY-051.md)
-- [`record/theory.d/THEORY-064.md:180`](../../record/theory.d/THEORY-064.md)
+- [`docs/leads/priority/medium.md:152`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-1185.md:60`](../../record/claims.d/CLAIM-1185.md)
+- [`record/claims.d/CLAIM-1185.md:61`](../../record/claims.d/CLAIM-1185.md)
+- [`record/claims.d/CLAIM-1185.md:92`](../../record/claims.d/CLAIM-1185.md)
+- [`record/leads.d/LEAD-235.md:147`](../../record/leads.d/LEAD-235.md)
+- [`record/syntheses.d/SYNTHESIS-125.md:646`](../../record/syntheses.d/SYNTHESIS-125.md)
+
+### [CLAIM-105](../../record/claims.d/CLAIM-105.md) — Proposed
+
+Local meanings kept, global structure changed
+
+6 citations in 3 files await a look; 101 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:70`](../leads/priority/high.md)
+- [`record/decisions.d/ADR-043.md:233`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:262`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:280`](../../record/decisions.d/ADR-043.md)
+- [`record/notes.d/NOTE-236.md:171`](../../record/notes.d/NOTE-236.md)
+- [`record/notes.d/NOTE-236.md:185`](../../record/notes.d/NOTE-236.md)
+
+### [CLAIM-1366](../../record/claims.d/CLAIM-1366.md) — Proposed
+
+A would-prevail relation always has a potential over its cycles
+
+6 citations in 4 files await a look; 17 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:181`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-1459.md:107`](../../record/claims.d/CLAIM-1459.md)
+- [`record/leads.d/LEAD-303.md:28`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:52`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:64`](../../record/leads.d/LEAD-303.md)
+- [`record/terms.d/TERM-188.md:38`](../../record/terms.d/TERM-188.md)
+
+### [CLAIM-1459](../../record/claims.d/CLAIM-1459.md) — Proposed
+
+Jurisdictions over shared states can leave a system without valence
+
+6 citations in 3 files await a look; 5 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:181`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-1353.md:64`](../../record/claims.d/CLAIM-1353.md)
+- [`record/leads.d/LEAD-303.md:27`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:42`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:44`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:62`](../../record/leads.d/LEAD-303.md)
 
 ### [CLAIM-1595](../../record/claims.d/CLAIM-1595.md) — Proposed
 
@@ -6469,8 +6766,8 @@ An organization can learn while its model stays fixed
 
 - [`record/claims.d/CLAIM-1647.md:45`](../../record/claims.d/CLAIM-1647.md)
 - [`record/claims.d/CLAIM-1647.md:83`](../../record/claims.d/CLAIM-1647.md)
-- [`record/leads.d/LEAD-344.md:86`](../../record/leads.d/LEAD-344.md)
-- [`record/leads.d/LEAD-344.md:91`](../../record/leads.d/LEAD-344.md)
+- [`record/leads.d/LEAD-344.md:95`](../../record/leads.d/LEAD-344.md)
+- [`record/leads.d/LEAD-344.md:100`](../../record/leads.d/LEAD-344.md)
 - [`record/theory.d/THEORY-2388.md:78`](../../record/theory.d/THEORY-2388.md)
 - [`record/theory.d/THEORY-2394.md:68`](../../record/theory.d/THEORY-2394.md)
 
@@ -6506,25 +6803,12 @@ Justificatory access is usability, not volume
 
 6 citations in 4 files await a look.
 
-- [`record/claims.d/CLAIM-1700.md:25`](../../record/claims.d/CLAIM-1700.md)
-- [`record/claims.d/CLAIM-1700.md:73`](../../record/claims.d/CLAIM-1700.md)
-- [`record/claims.d/CLAIM-1700.md:78`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:32`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:81`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:86`](../../record/claims.d/CLAIM-1700.md)
 - [`record/theory.d/THEORY-2338.md:67`](../../record/theory.d/THEORY-2338.md)
 - [`record/theory.d/THEORY-2342.md:66`](../../record/theory.d/THEORY-2342.md)
 - [`record/theory.d/THEORY-2351.md:68`](../../record/theory.d/THEORY-2351.md)
-
-### [CLAIM-169](../../record/claims.d/CLAIM-169.md) — Proposed
-
-Desynchronized valuation produces interests
-
-6 citations in 4 files await a look; 55 other citations of it are acknowledged.
-
-- [`record/decisions.d/ADR-061.md:104`](../../record/decisions.d/ADR-061.md)
-- [`record/decisions.d/ADR-061.md:106`](../../record/decisions.d/ADR-061.md)
-- [`record/decisions.d/ADR-061.md:141`](../../record/decisions.d/ADR-061.md)
-- [`record/terms.d/TERM-061.md:69`](../../record/terms.d/TERM-061.md)
-- [`record/theory.d/THEORY-067.md:226`](../../record/theory.d/THEORY-067.md)
-- [`record/theory.d/THEORY-069.md:213`](../../record/theory.d/THEORY-069.md)
 
 ### [CLAIM-176](../../record/claims.d/CLAIM-176.md) — Proposed
 
@@ -6539,19 +6823,6 @@ Recurrence triggers persistence
 - [`record/claims.d/CLAIM-181.md:59`](../../record/claims.d/CLAIM-181.md)
 - [`record/decisions.d/ADR-082.md:118`](../../record/decisions.d/ADR-082.md)
 
-### [CLAIM-186](../../record/claims.d/CLAIM-186.md) — Proposed
-
-Drift tracks arrival rate over anchoring rate
-
-6 citations in 2 files await a look; 57 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-192.md:51`](../../record/claims.d/CLAIM-192.md)
-- [`record/claims.d/CLAIM-192.md:82`](../../record/claims.d/CLAIM-192.md)
-- [`record/claims.d/CLAIM-192.md:127`](../../record/claims.d/CLAIM-192.md)
-- [`record/claims.d/CLAIM-192.md:132`](../../record/claims.d/CLAIM-192.md)
-- [`record/claims.d/CLAIM-192.md:135`](../../record/claims.d/CLAIM-192.md)
-- [`record/literature.d/LIT-1648.md:71`](../../record/literature.d/LIT-1648.md)
-
 ### [CLAIM-187](../../record/claims.d/CLAIM-187.md) — Proposed
 
 Same computation tested by quotienting symmetry
@@ -6565,24 +6836,11 @@ Same computation tested by quotienting symmetry
 - [`record/questions.d/QUESTION-069.md:16`](../../record/questions.d/QUESTION-069.md)
 - [`record/questions.d/QUESTION-069.md:31`](../../record/questions.d/QUESTION-069.md)
 
-### [CLAIM-212](../../record/claims.d/CLAIM-212.md) — Proposed
-
-Report and re-performance are different targets
-
-6 citations in 1 file await a look; 34 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-461.md:28`](../../record/claims.d/CLAIM-461.md)
-- [`record/claims.d/CLAIM-461.md:42`](../../record/claims.d/CLAIM-461.md)
-- [`record/claims.d/CLAIM-461.md:53`](../../record/claims.d/CLAIM-461.md)
-- [`record/claims.d/CLAIM-461.md:58`](../../record/claims.d/CLAIM-461.md)
-- [`record/claims.d/CLAIM-461.md:66`](../../record/claims.d/CLAIM-461.md)
-- [`record/claims.d/CLAIM-461.md:69`](../../record/claims.d/CLAIM-461.md)
-
 ### [CLAIM-263](../../record/claims.d/CLAIM-263.md) — Proposed
 
 Barrier after alignment marks another mechanism
 
-6 citations in 6 files await a look; 58 other citations of it are acknowledged.
+6 citations in 6 files await a look; 59 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-366.md:150`](../../record/claims.d/CLAIM-366.md)
 - [`record/decisions.d/ADR-040.md:198`](../../record/decisions.d/ADR-040.md)
@@ -6643,18 +6901,18 @@ Competence does not establish a world model
 - [`record/notes.d/NOTE-2175.md:66`](../../record/notes.d/NOTE-2175.md)
 - [`record/theory.d/THEORY-609.md:22`](../../record/theory.d/THEORY-609.md)
 
-### [CLAIM-545](../../record/claims.d/CLAIM-545.md) — Proposed
+### [CLAIM-614](../../record/claims.d/CLAIM-614.md) — Proposed
 
-Free will as governance of one's governability
+Reproducing non-legibility is a further wrong
 
-6 citations in 6 files await a look; 145 other citations of it are acknowledged.
+6 citations in 6 files await a look; 122 other citations of it are acknowledged.
 
-- [`docs/syntheses/admission/admitted.md:19`](../syntheses/admission/admitted.md)
-- [`docs/syntheses/role/thesis.md:18`](../syntheses/role/thesis.md)
-- [`docs/syntheses/route/hypothesis.md:19`](../syntheses/route/hypothesis.md)
-- [`docs/syntheses/warrant/interpretive.md:19`](../syntheses/warrant/interpretive.md)
-- [`record/decisions.d/ADR-077.md:106`](../../record/decisions.d/ADR-077.md)
-- [`record/terms.d/TERM-086.md:178`](../../record/terms.d/TERM-086.md)
+- [`docs/leads/priority/medium.md:60`](../leads/priority/medium.md)
+- [`docs/syntheses/admission/admitted.md:14`](../syntheses/admission/admitted.md)
+- [`docs/syntheses/role/thesis.md:14`](../syntheses/role/thesis.md)
+- [`docs/syntheses/route/hypothesis.md:14`](../syntheses/route/hypothesis.md)
+- [`docs/syntheses/warrant/interpretive.md:14`](../syntheses/warrant/interpretive.md)
+- [`record/decisions.d/ADR-089.md:115`](../../record/decisions.d/ADR-089.md)
 
 ### [CLAIM-624](../../record/claims.d/CLAIM-624.md) — Proposed
 
@@ -6667,20 +6925,20 @@ A second-order duty of answerability
 - [`docs/syntheses/route/hypothesis.md:14`](../syntheses/route/hypothesis.md)
 - [`docs/syntheses/warrant/interpretive.md:14`](../syntheses/warrant/interpretive.md)
 - [`record/decisions.d/ADR-089.md:115`](../../record/decisions.d/ADR-089.md)
-- [`record/leads.d/LEAD-097.md:73`](../../record/leads.d/LEAD-097.md)
+- [`record/leads.d/LEAD-097.md:82`](../../record/leads.d/LEAD-097.md)
 
-### [CLAIM-756](../../record/claims.d/CLAIM-756.md) — Proposed
+### [CLAIM-781](../../record/claims.d/CLAIM-781.md) — Proposed
 
-Acquisitions valued by effects on later ones
+Rate ratios close levels and space the tree
 
-6 citations in 5 files await a look; 89 other citations of it are acknowledged.
+6 citations in 3 files await a look; 30 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-002.md:33`](../../record/leads.d/LEAD-002.md)
-- [`record/leads.d/LEAD-002.md:56`](../../record/leads.d/LEAD-002.md)
-- [`record/literature.d/LIT-3295.md:43`](../../record/literature.d/LIT-3295.md)
-- [`record/notes.d/NOTE-2155.md:52`](../../record/notes.d/NOTE-2155.md)
-- [`record/postmortems.d/POSTMORTEM-003.md:64`](../../record/postmortems.d/POSTMORTEM-003.md)
-- [`record/retrospectives.d/RETRO-015.md:151`](../../record/retrospectives.d/RETRO-015.md)
+- [`docs/leads/priority/medium.md:142`](../leads/priority/medium.md)
+- [`record/syntheses.d/SYNTHESIS-048.md:24`](../../record/syntheses.d/SYNTHESIS-048.md)
+- [`record/syntheses.d/SYNTHESIS-048.md:809`](../../record/syntheses.d/SYNTHESIS-048.md)
+- [`record/syntheses.d/SYNTHESIS-048.md:811`](../../record/syntheses.d/SYNTHESIS-048.md)
+- [`record/syntheses.d/SYNTHESIS-088.md:473`](../../record/syntheses.d/SYNTHESIS-088.md)
+- [`record/syntheses.d/SYNTHESIS-088.md:480`](../../record/syntheses.d/SYNTHESIS-088.md)
 
 ### [CLAIM-920](../../record/claims.d/CLAIM-920.md) — Proposed
 
@@ -6688,7 +6946,7 @@ Present upkeep alone sets no norm
 
 6 citations in 3 files await a look; 15 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-018.md:59`](../../record/leads.d/LEAD-018.md)
+- [`record/leads.d/LEAD-018.md:60`](../../record/leads.d/LEAD-018.md)
 - [`record/questions.d/QUESTION-128.md:217`](../../record/questions.d/QUESTION-128.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:39`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:293`](../../record/syntheses.d/SYNTHESIS-091.md)
@@ -6707,32 +6965,6 @@ Practical authority, a grant of authority, claimed precedence and legitimate jur
 - [`record/terms.d/TERM-239.md:34`](../../record/terms.d/TERM-239.md)
 - [`record/terms.d/TERM-239.md:99`](../../record/terms.d/TERM-239.md)
 - [`record/terms.d/TERM-248.md:86`](../../record/terms.d/TERM-248.md)
-
-### [LEAD-110](../../record/leads.d/LEAD-110.md) — Done
-
-Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation
-
-6 citations in 4 files await a look; 1 other citation of it is acknowledged.
-
-- [`record/arguments.d/ARG-207.md:31`](../../record/arguments.d/ARG-207.md)
-- [`record/claims.d/CLAIM-959.md:47`](../../record/claims.d/CLAIM-959.md)
-- [`record/claims.d/CLAIM-960.md:60`](../../record/claims.d/CLAIM-960.md)
-- [`record/leads.d/LEAD-259.md:44`](../../record/leads.d/LEAD-259.md)
-- [`record/leads.d/LEAD-259.md:46`](../../record/leads.d/LEAD-259.md)
-- [`record/leads.d/LEAD-259.md:83`](../../record/leads.d/LEAD-259.md)
-
-### [LEAD-200](../../record/leads.d/LEAD-200.md) — Done
-
-Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie's account of will to the time geometry of a hierarchy
-
-6 citations in 5 files await a look; 2 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-2949.md:48`](../../record/literature.d/LIT-2949.md)
-- [`record/literature.d/LIT-2949.md:60`](../../record/literature.d/LIT-2949.md)
-- [`record/literature.d/LIT-2954.md:59`](../../record/literature.d/LIT-2954.md)
-- [`record/notes.d/NOTE-2218.md:43`](../../record/notes.d/NOTE-2218.md)
-- [`record/notes.d/NOTE-2221.md:42`](../../record/notes.d/NOTE-2221.md)
-- [`record/notes.d/NOTE-2234.md:33`](../../record/notes.d/NOTE-2234.md)
 
 ### [LIT-005](../../record/literature.d/LIT-005.md) — Proposed
 
@@ -6838,19 +7070,6 @@ Abbott — Linked ecologies (through its French precursor)
 - [`record/literature.d/LIT-1366.md:30`](../../record/literature.d/LIT-1366.md)
 - [`record/literature.d/LIT-1366.md:72`](../../record/literature.d/LIT-1366.md)
 
-### [NOTE-1080](../../record/notes.d/NOTE-1080.md) — Skimmed
-
-Cooley — Human nature and the social order
-
-6 citations in 3 files await a look; 2 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-1379.md:7`](../../record/literature.d/LIT-1379.md)
-- [`record/literature.d/LIT-1379.md:32`](../../record/literature.d/LIT-1379.md)
-- [`record/literature.d/LIT-1379.md:65`](../../record/literature.d/LIT-1379.md)
-- [`record/literature.d/LIT-1379.md:84`](../../record/literature.d/LIT-1379.md)
-- [`record/notes.d/NOTE-1126.md:162`](../../record/notes.d/NOTE-1126.md)
-- [`record/notes.d/NOTE-1135.md:135`](../../record/notes.d/NOTE-1135.md)
-
 ### [NOTE-1355](../../record/notes.d/NOTE-1355.md) — Skimmed
 
 SEI CERT — Common Sense Guide to Mitigating Insider Threats, seventh edition
@@ -6935,7 +7154,7 @@ In quantum theory, what does a failure of Kochen–Specker noncontextuality refu
 
 6 citations in 2 files await a look; 4 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-103.md:70`](../../record/leads.d/LEAD-103.md)
+- [`record/leads.d/LEAD-103.md:79`](../../record/leads.d/LEAD-103.md)
 - [`record/questions.d/QUESTION-067.md:36`](../../record/questions.d/QUESTION-067.md)
 - [`record/questions.d/QUESTION-067.md:50`](../../record/questions.d/QUESTION-067.md)
 - [`record/questions.d/QUESTION-067.md:64`](../../record/questions.d/QUESTION-067.md)
@@ -6967,6 +7186,19 @@ Structural frustration forces an unmet actor
 - [`docs/syntheses/warrant/demonstrated.md:13`](../syntheses/warrant/demonstrated.md)
 - [`record/claims.d/CLAIM-631.md:22`](../../record/claims.d/CLAIM-631.md)
 - [`record/claims.d/CLAIM-631.md:76`](../../record/claims.d/CLAIM-631.md)
+
+### [SYNTHESIS-018](../../record/syntheses.d/SYNTHESIS-018.md) — Proposed
+
+Corporations can bear affect without experience
+
+6 citations in 3 files await a look; 11 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:63`](../leads/priority/medium.md)
+- [`record/syntheses.d/SYNTHESIS-020.md:65`](../../record/syntheses.d/SYNTHESIS-020.md)
+- [`record/syntheses.d/SYNTHESIS-020.md:224`](../../record/syntheses.d/SYNTHESIS-020.md)
+- [`record/syntheses.d/SYNTHESIS-022.md:54`](../../record/syntheses.d/SYNTHESIS-022.md)
+- [`record/syntheses.d/SYNTHESIS-022.md:66`](../../record/syntheses.d/SYNTHESIS-022.md)
+- [`record/syntheses.d/SYNTHESIS-022.md:89`](../../record/syntheses.d/SYNTHESIS-022.md)
 
 ### [SYNTHESIS-025](../../record/syntheses.d/SYNTHESIS-025.md) — Proposed
 
@@ -7089,7 +7321,7 @@ Individuality alone is not agency
 
 Organisms differ from flames by differentiation
 
-6 citations in 2 files await a look; 98 other citations of it are acknowledged.
+6 citations in 2 files await a look; 100 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-194.md:35`](../../record/claims.d/CLAIM-194.md)
 - [`record/claims.d/CLAIM-194.md:38`](../../record/claims.d/CLAIM-194.md)
@@ -7266,30 +7498,6 @@ A postmortem is due when a schema change has been used, a batch of pull requests
 - [`record/retrospectives.d/RETRO-013.md:93`](../../record/retrospectives.d/RETRO-013.md)
 - [`record/retrospectives.d/RETRO-015.md:91`](../../record/retrospectives.d/RETRO-015.md)
 
-### [ADR-143](../../record/decisions.d/ADR-143.md) — Proposed
-
-A manuscript is written from the record as a view over its argument, by a written protocol: its invariants are held in this decision, and its steps in a skill that changes with practice
-
-5 citations in 3 files await a look; 23 other citations of it are acknowledged.
-
-- [`.claude/skills/write-manuscript/SKILL.md:3`](../../.claude/skills/write-manuscript/SKILL.md)
-- [`.claude/skills/write-manuscript/SKILL.md:19`](../../.claude/skills/write-manuscript/SKILL.md)
-- [`.claude/skills/write-manuscript/SKILL.md:111`](../../.claude/skills/write-manuscript/SKILL.md)
-- [`CLAUDE.md:142`](../../CLAUDE.md)
-- [`record/decisions.d/ADR-169.md:59`](../../record/decisions.d/ADR-169.md)
-
-### [ARG-017](../../record/arguments.d/ARG-017.md) — Proposed
-
-Constant kernels → procedure-level D_obs
-
-5 citations in 2 files await a look; 7 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-200.md:20`](../../record/claims.d/CLAIM-200.md)
-- [`record/claims.d/CLAIM-200.md:99`](../../record/claims.d/CLAIM-200.md)
-- [`record/claims.d/CLAIM-200.md:104`](../../record/claims.d/CLAIM-200.md)
-- [`record/claims.d/CLAIM-228.md:45`](../../record/claims.d/CLAIM-228.md)
-- [`record/claims.d/CLAIM-228.md:217`](../../record/claims.d/CLAIM-228.md)
-
 ### [ARG-034](../../record/arguments.d/ARG-034.md) — Rejected
 
 Saussure's Cours → value fixed by contrasts
@@ -7336,7 +7544,7 @@ Assembly chain with two alternative seams
 - [`record/cases.d/CASE-219.md:126`](../../record/cases.d/CASE-219.md)
 - [`record/cases.d/CASE-220.md:115`](../../record/cases.d/CASE-220.md)
 - [`record/cases.d/CASE-220.md:117`](../../record/cases.d/CASE-220.md)
-- [`record/leads.d/LEAD-116.md:52`](../../record/leads.d/LEAD-116.md)
+- [`record/leads.d/LEAD-116.md:63`](../../record/leads.d/LEAD-116.md)
 
 ### [CASE-445](../../record/cases.d/CASE-445.md) — Proposed
 
@@ -7348,67 +7556,55 @@ The delay removed as unnecessary
 - [`record/claims.d/CLAIM-1670.md:69`](../../record/claims.d/CLAIM-1670.md)
 - [`record/claims.d/CLAIM-1699.md:76`](../../record/claims.d/CLAIM-1699.md)
 - [`record/claims.d/CLAIM-465.md:137`](../../record/claims.d/CLAIM-465.md)
-- [`record/leads.d/LEAD-346.md:46`](../../record/leads.d/LEAD-346.md)
+- [`record/leads.d/LEAD-346.md:55`](../../record/leads.d/LEAD-346.md)
 
-### [CLAIM-1024](../../record/claims.d/CLAIM-1024.md) — Proposed
+### [CLAIM-004](../../record/claims.d/CLAIM-004.md) — Proposed
 
-Self-correction depends on coupling
+Some translation differences change the act
 
-5 citations in 3 files await a look; 17 other citations of it are acknowledged.
+5 citations in 5 files await a look; 55 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-1185.md:60`](../../record/claims.d/CLAIM-1185.md)
-- [`record/claims.d/CLAIM-1185.md:61`](../../record/claims.d/CLAIM-1185.md)
-- [`record/claims.d/CLAIM-1185.md:92`](../../record/claims.d/CLAIM-1185.md)
-- [`record/leads.d/LEAD-235.md:146`](../../record/leads.d/LEAD-235.md)
-- [`record/syntheses.d/SYNTHESIS-125.md:646`](../../record/syntheses.d/SYNTHESIS-125.md)
-
-### [CLAIM-105](../../record/claims.d/CLAIM-105.md) — Proposed
-
-Local meanings kept, global structure changed
-
-5 citations in 2 files await a look; 100 other citations of it are acknowledged.
-
-- [`record/decisions.d/ADR-043.md:233`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:262`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:280`](../../record/decisions.d/ADR-043.md)
-- [`record/notes.d/NOTE-236.md:171`](../../record/notes.d/NOTE-236.md)
-- [`record/notes.d/NOTE-236.md:185`](../../record/notes.d/NOTE-236.md)
-
-### [CLAIM-1366](../../record/claims.d/CLAIM-1366.md) — Proposed
-
-A would-prevail relation always has a potential over its cycles
-
-5 citations in 3 files await a look; 17 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1459.md:107`](../../record/claims.d/CLAIM-1459.md)
-- [`record/leads.d/LEAD-303.md:27`](../../record/leads.d/LEAD-303.md)
-- [`record/leads.d/LEAD-303.md:51`](../../record/leads.d/LEAD-303.md)
-- [`record/leads.d/LEAD-303.md:63`](../../record/leads.d/LEAD-303.md)
-- [`record/terms.d/TERM-188.md:38`](../../record/terms.d/TERM-188.md)
-
-### [CLAIM-1459](../../record/claims.d/CLAIM-1459.md) — Proposed
-
-Jurisdictions over shared states can leave a system without valence
-
-5 citations in 2 files await a look; 5 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1353.md:64`](../../record/claims.d/CLAIM-1353.md)
-- [`record/leads.d/LEAD-303.md:26`](../../record/leads.d/LEAD-303.md)
-- [`record/leads.d/LEAD-303.md:41`](../../record/leads.d/LEAD-303.md)
-- [`record/leads.d/LEAD-303.md:43`](../../record/leads.d/LEAD-303.md)
-- [`record/leads.d/LEAD-303.md:61`](../../record/leads.d/LEAD-303.md)
-
-### [CLAIM-151](../../record/claims.d/CLAIM-151.md) — Proposed
-
-Changing relations can change the act
-
-5 citations in 3 files await a look; 201 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-111.md:92`](../../record/claims.d/CLAIM-111.md)
-- [`record/claims.d/CLAIM-136.md:173`](../../record/claims.d/CLAIM-136.md)
-- [`record/claims.d/CLAIM-142.md:200`](../../record/claims.d/CLAIM-142.md)
-- [`record/claims.d/CLAIM-142.md:205`](../../record/claims.d/CLAIM-142.md)
+- [`docs/leads/priority/high.md:32`](../leads/priority/high.md)
 - [`record/claims.d/CLAIM-142.md:206`](../../record/claims.d/CLAIM-142.md)
+- [`record/claims.d/CLAIM-217.md:220`](../../record/claims.d/CLAIM-217.md)
+- [`record/claims.d/CLAIM-477.md:368`](../../record/claims.d/CLAIM-477.md)
+- [`record/decisions.d/ADR-057.md:340`](../../record/decisions.d/ADR-057.md)
+
+### [CLAIM-037](../../record/claims.d/CLAIM-037.md) — Proposed
+
+Contextuality is failure of global extension
+
+5 citations in 4 files await a look; 99 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:131`](../leads/priority/medium.md)
+- [`record/decisions.d/ADR-040.md:113`](../../record/decisions.d/ADR-040.md)
+- [`record/questions.d/QUESTION-067.md:61`](../../record/questions.d/QUESTION-067.md)
+- [`record/questions.d/QUESTION-067.md:74`](../../record/questions.d/QUESTION-067.md)
+- [`record/theory.d/THEORY-168.md:49`](../../record/theory.d/THEORY-168.md)
+
+### [CLAIM-052](../../record/claims.d/CLAIM-052.md) — Proposed
+
+Framing operations generally do not commute
+
+5 citations in 5 files await a look; 35 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:64`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-117.md:109`](../../record/claims.d/CLAIM-117.md)
+- [`record/decisions.d/ADR-043.md:109`](../../record/decisions.d/ADR-043.md)
+- [`record/questions.d/QUESTION-262.md:80`](../../record/questions.d/QUESTION-262.md)
+- [`record/terms.d/TERM-073.md:89`](../../record/terms.d/TERM-073.md)
+
+### [CLAIM-1357](../../record/claims.d/CLAIM-1357.md) — Proposed
+
+Aligning each component does not align what they compose
+
+5 citations in 3 files await a look; 18 other citations of it are acknowledged.
+
+- [`record/claims.d/CLAIM-1696.md:93`](../../record/claims.d/CLAIM-1696.md)
+- [`record/claims.d/CLAIM-1696.md:95`](../../record/claims.d/CLAIM-1696.md)
+- [`record/claims.d/CLAIM-1696.md:97`](../../record/claims.d/CLAIM-1696.md)
+- [`record/decisions.d/ADR-171.md:87`](../../record/decisions.d/ADR-171.md)
+- [`record/syntheses.d/SYNTHESIS-100.md:951`](../../record/syntheses.d/SYNTHESIS-100.md)
 
 ### [CLAIM-1605](../../record/claims.d/CLAIM-1605.md) — Proposed
 
@@ -7464,7 +7660,7 @@ A duty to secure an end passes to the means another must use
 
 5 citations in 4 files await a look; 2 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-1672.md:108`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1672.md:115`](../../record/claims.d/CLAIM-1672.md)
 - [`record/claims.d/CLAIM-1681.md:53`](../../record/claims.d/CLAIM-1681.md)
 - [`record/claims.d/CLAIM-1681.md:124`](../../record/claims.d/CLAIM-1681.md)
 - [`record/questions.d/QUESTION-480.md:135`](../../record/questions.d/QUESTION-480.md)
@@ -7482,6 +7678,30 @@ An unread text has no fixed meaning
 - [`record/theory.d/THEORY-1276.md:120`](../../record/theory.d/THEORY-1276.md)
 - [`record/theory.d/THEORY-1278.md:99`](../../record/theory.d/THEORY-1278.md)
 
+### [CLAIM-180](../../record/claims.d/CLAIM-180.md) — Proposed
+
+Drift is retrieval failure beyond a distance
+
+5 citations in 5 files await a look; 55 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:69`](../leads/priority/medium.md)
+- [`docs/syntheses/admission/unadmitted.md:15`](../syntheses/admission/unadmitted.md)
+- [`docs/syntheses/role/thesis.md:25`](../syntheses/role/thesis.md)
+- [`docs/syntheses/warrant/interpretive.md:24`](../syntheses/warrant/interpretive.md)
+- [`record/questions.d/QUESTION-064.md:55`](../../record/questions.d/QUESTION-064.md)
+
+### [CLAIM-182](../../record/claims.d/CLAIM-182.md) — Proposed
+
+Addressability, not storage, anchors
+
+5 citations in 5 files await a look; 84 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:69`](../leads/priority/medium.md)
+- [`docs/syntheses/admission/unadmitted.md:14`](../syntheses/admission/unadmitted.md)
+- [`docs/syntheses/role/thesis.md:24`](../syntheses/role/thesis.md)
+- [`docs/syntheses/warrant/interpretive.md:23`](../syntheses/warrant/interpretive.md)
+- [`record/claims.d/CLAIM-184.md:23`](../../record/claims.d/CLAIM-184.md)
+
 ### [CLAIM-183](../../record/claims.d/CLAIM-183.md) — Proposed
 
 Generated views become argument instruments
@@ -7494,6 +7714,30 @@ Generated views become argument instruments
 - [`record/theory.d/THEORY-137.md:34`](../../record/theory.d/THEORY-137.md)
 - [`record/theory.d/THEORY-137.md:36`](../../record/theory.d/THEORY-137.md)
 
+### [CLAIM-206](../../record/claims.d/CLAIM-206.md) — Proposed
+
+Human judges cannot test a probe-outrunning kind
+
+5 citations in 3 files await a look; 34 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:148`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-139.md:44`](../../record/claims.d/CLAIM-139.md)
+- [`record/claims.d/CLAIM-139.md:215`](../../record/claims.d/CLAIM-139.md)
+- [`record/decisions.d/ADR-061.md:88`](../../record/decisions.d/ADR-061.md)
+- [`record/decisions.d/ADR-061.md:339`](../../record/decisions.d/ADR-061.md)
+
+### [CLAIM-221](../../record/claims.d/CLAIM-221.md) — Proposed
+
+Intention-based rivals meet the defeat condition
+
+5 citations in 4 files await a look; 56 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:25`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-137.md:214`](../../record/claims.d/CLAIM-137.md)
+- [`record/claims.d/CLAIM-217.md:221`](../../record/claims.d/CLAIM-217.md)
+- [`record/claims.d/CLAIM-217.md:229`](../../record/claims.d/CLAIM-217.md)
+- [`record/claims.d/CLAIM-477.md:369`](../../record/claims.d/CLAIM-477.md)
+
 ### [CLAIM-258](../../record/claims.d/CLAIM-258.md) — Proposed
 
 Blackwell misses the normal translation case
@@ -7505,6 +7749,42 @@ Blackwell misses the normal translation case
 - [`record/claims.d/CLAIM-074.md:27`](../../record/claims.d/CLAIM-074.md)
 - [`record/decisions.d/ADR-043.md:273`](../../record/decisions.d/ADR-043.md)
 - [`record/decisions.d/ADR-043.md:282`](../../record/decisions.d/ADR-043.md)
+
+### [CLAIM-286](../../record/claims.d/CLAIM-286.md) — Proposed
+
+Habit to insight as regimes of one organization
+
+5 citations in 5 files await a look; 46 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:20`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-467.md:21`](../../record/claims.d/CLAIM-467.md)
+- [`record/decisions.d/ADR-070.md:35`](../../record/decisions.d/ADR-070.md)
+- [`record/literature.d/LIT-2005.md:78`](../../record/literature.d/LIT-2005.md)
+- [`record/notes.d/NOTE-1539.md:97`](../../record/notes.d/NOTE-1539.md)
+
+### [CLAIM-483](../../record/claims.d/CLAIM-483.md) — Proposed
+
+Memoryless collaboration fails at identity
+
+5 citations in 5 files await a look; 20 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:40`](../leads/priority/high.md)
+- [`docs/syntheses/admission/unadmitted.md:15`](../syntheses/admission/unadmitted.md)
+- [`docs/syntheses/role/thesis.md:25`](../syntheses/role/thesis.md)
+- [`docs/syntheses/warrant/interpretive.md:24`](../syntheses/warrant/interpretive.md)
+- [`record/claims.d/CLAIM-630.md:162`](../../record/claims.d/CLAIM-630.md)
+
+### [CLAIM-505](../../record/claims.d/CLAIM-505.md) — Proposed
+
+Lowered priority need not weaken the ordering
+
+5 citations in 3 files await a look; 8 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:37`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-440.md:524`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-440.md:537`](../../record/claims.d/CLAIM-440.md)
+- [`record/claims.d/CLAIM-468.md:142`](../../record/claims.d/CLAIM-468.md)
+- [`record/claims.d/CLAIM-468.md:148`](../../record/claims.d/CLAIM-468.md)
 
 ### [CLAIM-555](../../record/claims.d/CLAIM-555.md) — Proposed
 
@@ -7542,18 +7822,6 @@ Agency and autonomy organize the same unit
 - [`docs/syntheses/warrant/interpretive.md:16`](../syntheses/warrant/interpretive.md)
 - [`record/decisions.d/ADR-077.md:80`](../../record/decisions.d/ADR-077.md)
 
-### [CLAIM-614](../../record/claims.d/CLAIM-614.md) — Proposed
-
-Reproducing non-legibility is a further wrong
-
-5 citations in 5 files await a look; 122 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/admitted.md:14`](../syntheses/admission/admitted.md)
-- [`docs/syntheses/role/thesis.md:14`](../syntheses/role/thesis.md)
-- [`docs/syntheses/route/hypothesis.md:14`](../syntheses/route/hypothesis.md)
-- [`docs/syntheses/warrant/interpretive.md:14`](../syntheses/warrant/interpretive.md)
-- [`record/decisions.d/ADR-089.md:115`](../../record/decisions.d/ADR-089.md)
-
 ### [CLAIM-620](../../record/claims.d/CLAIM-620.md) — Proposed
 
 Concepts individuated by transmission
@@ -7590,17 +7858,17 @@ Answerability is directed and role-specific
 - [`record/theory.d/THEORY-1975.md:63`](../../record/theory.d/THEORY-1975.md)
 - [`record/theory.d/THEORY-1975.md:65`](../../record/theory.d/THEORY-1975.md)
 
-### [CLAIM-781](../../record/claims.d/CLAIM-781.md) — Proposed
+### [CLAIM-780](../../record/claims.d/CLAIM-780.md) — Proposed
 
-Rate ratios close levels and space the tree
+Log commute time converges to the budget tree
 
-5 citations in 2 files await a look; 30 other citations of it are acknowledged.
+5 citations in 3 files await a look; 42 other citations of it are acknowledged.
 
-- [`record/syntheses.d/SYNTHESIS-048.md:24`](../../record/syntheses.d/SYNTHESIS-048.md)
-- [`record/syntheses.d/SYNTHESIS-048.md:809`](../../record/syntheses.d/SYNTHESIS-048.md)
-- [`record/syntheses.d/SYNTHESIS-048.md:811`](../../record/syntheses.d/SYNTHESIS-048.md)
-- [`record/syntheses.d/SYNTHESIS-088.md:473`](../../record/syntheses.d/SYNTHESIS-088.md)
-- [`record/syntheses.d/SYNTHESIS-088.md:480`](../../record/syntheses.d/SYNTHESIS-088.md)
+- [`docs/leads/priority/medium.md:142`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-787.md:111`](../../record/claims.d/CLAIM-787.md)
+- [`record/syntheses.d/SYNTHESIS-088.md:460`](../../record/syntheses.d/SYNTHESIS-088.md)
+- [`record/syntheses.d/SYNTHESIS-088.md:471`](../../record/syntheses.d/SYNTHESIS-088.md)
+- [`record/syntheses.d/SYNTHESIS-088.md:478`](../../record/syntheses.d/SYNTHESIS-088.md)
 
 ### [CLAIM-988](../../record/claims.d/CLAIM-988.md) — Proposed
 
@@ -7806,18 +8074,6 @@ Can processes that share one update rule and differ only in parameters and histo
 - [`record/questions.d/QUESTION-083.md:154`](../../record/questions.d/QUESTION-083.md)
 - [`record/questions.d/QUESTION-083.md:219`](../../record/questions.d/QUESTION-083.md)
 
-### [QUESTION-520](../../record/questions.d/QUESTION-520.md) — Answered
-
-Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?
-
-5 citations in 4 files await a look; 2 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1157.md:37`](../../record/claims.d/CLAIM-1157.md)
-- [`record/claims.d/CLAIM-475.md:400`](../../record/claims.d/CLAIM-475.md)
-- [`record/claims.d/CLAIM-731.md:173`](../../record/claims.d/CLAIM-731.md)
-- [`record/syntheses.d/SYNTHESIS-122.md:187`](../../record/syntheses.d/SYNTHESIS-122.md)
-- [`record/syntheses.d/SYNTHESIS-122.md:429`](../../record/syntheses.d/SYNTHESIS-122.md)
-
 ### [RETRO-001](../../record/retrospectives.d/RETRO-001.md) — Draft
 
 The session of 2026-11-20 and 21: from an entry's life cycle to transformer depth in six stacked pull requests and a round of sixteen readings; what went right was the record as memory, the owner's challenges and reading after filing; what went wrong was claims stated before the record was searched, and a red check left unlooked-at
@@ -7841,18 +8097,6 @@ The owner's rulings on the promotion pull request of 2026-11-21 and the hour aft
 - [`.claude/skills/write-manuscript/SKILL.md:428`](../../.claude/skills/write-manuscript/SKILL.md)
 - [`record/decisions.d/ADR-143.md:51`](../../record/decisions.d/ADR-143.md)
 - [`record/decisions.d/ADR-143.md:112`](../../record/decisions.d/ADR-143.md)
-
-### [SYNTHESIS-018](../../record/syntheses.d/SYNTHESIS-018.md) — Proposed
-
-Corporations can bear affect without experience
-
-5 citations in 2 files await a look; 11 other citations of it are acknowledged.
-
-- [`record/syntheses.d/SYNTHESIS-020.md:65`](../../record/syntheses.d/SYNTHESIS-020.md)
-- [`record/syntheses.d/SYNTHESIS-020.md:224`](../../record/syntheses.d/SYNTHESIS-020.md)
-- [`record/syntheses.d/SYNTHESIS-022.md:54`](../../record/syntheses.d/SYNTHESIS-022.md)
-- [`record/syntheses.d/SYNTHESIS-022.md:66`](../../record/syntheses.d/SYNTHESIS-022.md)
-- [`record/syntheses.d/SYNTHESIS-022.md:89`](../../record/syntheses.d/SYNTHESIS-022.md)
 
 ### [SYNTHESIS-054](../../record/syntheses.d/SYNTHESIS-054.md) — Proposed
 
@@ -7947,8 +8191,8 @@ Justificatory debt
 - [`record/claims.d/CLAIM-1689.md:84`](../../record/claims.d/CLAIM-1689.md)
 - [`record/claims.d/CLAIM-1696.md:72`](../../record/claims.d/CLAIM-1696.md)
 - [`record/claims.d/CLAIM-1699.md:68`](../../record/claims.d/CLAIM-1699.md)
-- [`record/leads.d/LEAD-346.md:26`](../../record/leads.d/LEAD-346.md)
-- [`record/leads.d/LEAD-346.md:47`](../../record/leads.d/LEAD-346.md)
+- [`record/leads.d/LEAD-346.md:35`](../../record/leads.d/LEAD-346.md)
+- [`record/leads.d/LEAD-346.md:56`](../../record/leads.d/LEAD-346.md)
 
 ### [TERM-219](../../record/terms.d/TERM-219.md) — Proposed
 
@@ -8106,6 +8350,18 @@ Viability needs five recursive subsystems
 - [`record/theory.d/THEORY-149.md:99`](../../record/theory.d/THEORY-149.md)
 - [`record/theory.d/THEORY-149.md:101`](../../record/theory.d/THEORY-149.md)
 
+### [THEORY-2044](../../record/theory.d/THEORY-2044.md) — Proposed
+
+Partial contraction yields synchronization
+
+5 citations in 3 files await a look; 17 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:144`](../leads/priority/medium.md)
+- [`record/literature.d/LIT-2837.md:27`](../../record/literature.d/LIT-2837.md)
+- [`record/literature.d/LIT-2837.md:49`](../../record/literature.d/LIT-2837.md)
+- [`record/literature.d/LIT-2837.md:58`](../../record/literature.d/LIT-2837.md)
+- [`record/theory.d/THEORY-2043.md:24`](../../record/theory.d/THEORY-2043.md)
+
 ### [THEORY-2066](../../record/theory.d/THEORY-2066.md) — Proposed
 
 Specialized late data helps distant domains
@@ -8154,13 +8410,25 @@ Malfunction needs no second-order norms
 - [`record/questions.d/QUESTION-128.md:38`](../../record/questions.d/QUESTION-128.md)
 - [`record/questions.d/QUESTION-128.md:109`](../../record/questions.d/QUESTION-128.md)
 
+### [THEORY-2448](../../record/theory.d/THEORY-2448.md) — Proposed
+
+Autotelic agents stay near the goals their own experience affords, and internalizing language and culture can widen them
+
+5 citations in 2 files await a look; 5 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-3484.md:11`](../../record/literature.d/LIT-3484.md)
+- [`record/literature.d/LIT-3484.md:66`](../../record/literature.d/LIT-3484.md)
+- [`record/theory.d/THEORY-2465.md:26`](../../record/theory.d/THEORY-2465.md)
+- [`record/theory.d/THEORY-2465.md:74`](../../record/theory.d/THEORY-2465.md)
+- [`record/theory.d/THEORY-2465.md:75`](../../record/theory.d/THEORY-2465.md)
+
 ### [THEORY-258](../../record/theory.d/THEORY-258.md) — Proposed
 
 Feedback optimization targets vulnerable users
 
 5 citations in 5 files await a look; 14 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-308.md:50`](../../record/leads.d/LEAD-308.md)
+- [`record/leads.d/LEAD-308.md:51`](../../record/leads.d/LEAD-308.md)
 - [`record/notes.d/NOTE-2424.md:50`](../../record/notes.d/NOTE-2424.md)
 - [`record/notes.d/NOTE-2428.md:53`](../../record/notes.d/NOTE-2428.md)
 - [`record/questions.d/QUESTION-548.md:40`](../../record/questions.d/QUESTION-548.md)
@@ -8238,17 +8506,6 @@ Consciousness requires epistemic depth
 - [`record/questions.d/QUESTION-255.md:223`](../../record/questions.d/QUESTION-255.md)
 - [`record/theory.d/THEORY-662.md:125`](../../record/theory.d/THEORY-662.md)
 
-### [ADR-115](../../record/decisions.d/ADR-115.md) — Proposed
-
-A RETRO scheme holds retrospectives, reviews of how a change or a stretch of work went, including what went right; POSTMORTEM is kept for something that went wrong; the devlog holds notes taken during the work for the next retrospective; and the existing postmortems become retrospectives
-
-4 citations in 2 files await a look; 28 other citations of it are acknowledged.
-
-- [`.claude/skills/write-manuscript/SKILL.md:390`](../../.claude/skills/write-manuscript/SKILL.md)
-- [`CLAUDE.md:48`](../../CLAUDE.md)
-- [`CLAUDE.md:49`](../../CLAUDE.md)
-- [`CLAUDE.md:55`](../../CLAUDE.md)
-
 ### [ADR-116](../../record/decisions.d/ADR-116.md) — Proposed
 
 Work merges into a staging branch through pull requests, and a Promote workflow merges staging into main nightly or on demand, concretizing a batch's temporary codes at once and merging main back; so units cite each other's codes without stacking, and the tooling fits how the work is done
@@ -8256,8 +8513,8 @@ Work merges into a staging branch through pull requests, and a Promote workflow 
 4 citations in 3 files await a look; 16 other citations of it are acknowledged.
 
 - [`.claude/skills/write-manuscript/SKILL.md:373`](../../.claude/skills/write-manuscript/SKILL.md)
-- [`CLAUDE.md:166`](../../CLAUDE.md)
-- [`CLAUDE.md:177`](../../CLAUDE.md)
+- [`CLAUDE.md:172`](../../CLAUDE.md)
+- [`CLAUDE.md:183`](../../CLAUDE.md)
 - [`record/decisions.d/ADR-127.md:80`](../../record/decisions.d/ADR-127.md)
 
 ### [ADR-138](../../record/decisions.d/ADR-138.md) — Rejected
@@ -8304,6 +8561,17 @@ Leffler → choice point beyond dynamics
 - [`record/syntheses.d/SYNTHESIS-091.md:370`](../../record/syntheses.d/SYNTHESIS-091.md)
 - [`record/syntheses.d/SYNTHESIS-091.md:392`](../../record/syntheses.d/SYNTHESIS-091.md)
 
+### [ARG-278](../../record/arguments.d/ARG-278.md) — Proposed
+
+The observation-class criterion, applied to a memory schema whose requirements develop and whose revision needs governance, shows that no schema is right for every user
+
+4 citations in 4 files await a look; 12 other citations of it are acknowledged.
+
+- [`record/claims.d/CLAIM-1611.md:47`](../../record/claims.d/CLAIM-1611.md)
+- [`record/claims.d/CLAIM-535.md:204`](../../record/claims.d/CLAIM-535.md)
+- [`record/decisions.d/ADR-172.md:99`](../../record/decisions.d/ADR-172.md)
+- [`record/questions.d/QUESTION-458.md:209`](../../record/questions.d/QUESTION-458.md)
+
 ### [CASE-163](../../record/cases.d/CASE-163.md) — Proposed
 
 Identifying rule maintenance from probes
@@ -8312,8 +8580,30 @@ Identifying rule maintenance from probes
 
 - [`record/cases.d/CASE-186.md:240`](../../record/cases.d/CASE-186.md)
 - [`record/claims.d/CLAIM-336.md:352`](../../record/claims.d/CLAIM-336.md)
-- [`record/leads.d/LEAD-235.md:144`](../../record/leads.d/LEAD-235.md)
+- [`record/leads.d/LEAD-235.md:145`](../../record/leads.d/LEAD-235.md)
 - [`record/syntheses.d/SYNTHESIS-011.md:272`](../../record/syntheses.d/SYNTHESIS-011.md)
+
+### [CASE-174](../../record/cases.d/CASE-174.md) — Proposed
+
+Paulinella chromatophora
+
+4 citations in 4 files await a look; 17 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:59`](../leads/priority/high.md)
+- [`record/cases.d/CASE-167.md:71`](../../record/cases.d/CASE-167.md)
+- [`record/cases.d/CASE-173.md:91`](../../record/cases.d/CASE-173.md)
+- [`record/literature.d/LIT-1621.md:49`](../../record/literature.d/LIT-1621.md)
+
+### [CASE-177](../../record/cases.d/CASE-177.md) — Proposed
+
+Hodgkinia in cicadas
+
+4 citations in 4 files await a look; 22 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:59`](../leads/priority/high.md)
+- [`record/literature.d/LIT-1586.md:55`](../../record/literature.d/LIT-1586.md)
+- [`record/literature.d/LIT-1602.md:55`](../../record/literature.d/LIT-1602.md)
+- [`record/literature.d/LIT-1612.md:50`](../../record/literature.d/LIT-1612.md)
 
 ### [CASE-440](../../record/cases.d/CASE-440.md) — Proposed
 
@@ -8326,16 +8616,16 @@ Signal-only against substantive realization under detection
 - [`record/arguments.d/ARG-279.md:51`](../../record/arguments.d/ARG-279.md)
 - [`record/arguments.d/ARG-279.md:62`](../../record/arguments.d/ARG-279.md)
 
-### [CLAIM-004](../../record/claims.d/CLAIM-004.md) — Proposed
+### [CLAIM-009](../../record/claims.d/CLAIM-009.md) — Proposed
 
-Some translation differences change the act
+Pragmatic judgements may be contextual
 
-4 citations in 4 files await a look; 55 other citations of it are acknowledged.
+4 citations in 3 files await a look; 44 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-142.md:206`](../../record/claims.d/CLAIM-142.md)
-- [`record/claims.d/CLAIM-217.md:220`](../../record/claims.d/CLAIM-217.md)
-- [`record/claims.d/CLAIM-477.md:368`](../../record/claims.d/CLAIM-477.md)
-- [`record/decisions.d/ADR-057.md:340`](../../record/decisions.d/ADR-057.md)
+- [`docs/leads/priority/high.md:70`](../leads/priority/high.md)
+- [`record/claims.d/CLAIM-341.md:243`](../../record/claims.d/CLAIM-341.md)
+- [`record/questions.d/QUESTION-067.md:61`](../../record/questions.d/QUESTION-067.md)
+- [`record/questions.d/QUESTION-067.md:74`](../../record/questions.d/QUESTION-067.md)
 
 ### [CLAIM-016](../../record/claims.d/CLAIM-016.md) — Deferred
 
@@ -8348,27 +8638,38 @@ Own will is integrated, answerable commitment
 - [`record/terms.d/TERM-006.md:47`](../../record/terms.d/TERM-006.md)
 - [`record/terms.d/TERM-086.md:137`](../../record/terms.d/TERM-086.md)
 
-### [CLAIM-037](../../record/claims.d/CLAIM-037.md) — Proposed
+### [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Proposed
 
-Contextuality is failure of global extension
+Transmission stabilizes pragmatic stances
 
-4 citations in 3 files await a look; 99 other citations of it are acknowledged.
+4 citations in 3 files await a look; 90 other citations of it are acknowledged.
 
-- [`record/decisions.d/ADR-040.md:113`](../../record/decisions.d/ADR-040.md)
-- [`record/questions.d/QUESTION-067.md:61`](../../record/questions.d/QUESTION-067.md)
-- [`record/questions.d/QUESTION-067.md:74`](../../record/questions.d/QUESTION-067.md)
-- [`record/theory.d/THEORY-168.md:49`](../../record/theory.d/THEORY-168.md)
+- [`docs/leads/priority/high.md:71`](../leads/priority/high.md)
+- [`record/theory.d/THEORY-164.md:20`](../../record/theory.d/THEORY-164.md)
+- [`record/theory.d/THEORY-164.md:22`](../../record/theory.d/THEORY-164.md)
+- [`record/theory.d/THEORY-173.md:31`](../../record/theory.d/THEORY-173.md)
 
-### [CLAIM-052](../../record/claims.d/CLAIM-052.md) — Proposed
+### [CLAIM-087](../../record/claims.d/CLAIM-087.md) — Proposed
 
-Framing operations generally do not commute
+Cross-modal renderings can improve access
 
-4 citations in 4 files await a look; 35 other citations of it are acknowledged.
+4 citations in 2 files await a look; 49 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-117.md:109`](../../record/claims.d/CLAIM-117.md)
-- [`record/decisions.d/ADR-043.md:109`](../../record/decisions.d/ADR-043.md)
-- [`record/questions.d/QUESTION-262.md:80`](../../record/questions.d/QUESTION-262.md)
-- [`record/terms.d/TERM-073.md:89`](../../record/terms.d/TERM-073.md)
+- [`docs/leads/priority/medium.md:114`](../leads/priority/medium.md)
+- [`record/decisions.d/ADR-043.md:260`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:288`](../../record/decisions.d/ADR-043.md)
+- [`record/decisions.d/ADR-043.md:289`](../../record/decisions.d/ADR-043.md)
+
+### [CLAIM-091](../../record/claims.d/CLAIM-091.md) — Proposed
+
+Lexical infidelity can be required for fidelity
+
+4 citations in 3 files await a look; 70 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:113`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-461.md:33`](../../record/claims.d/CLAIM-461.md)
+- [`record/claims.d/CLAIM-461.md:44`](../../record/claims.d/CLAIM-461.md)
+- [`record/decisions.d/ADR-043.md:273`](../../record/decisions.d/ADR-043.md)
 
 ### [CLAIM-1086](../../record/claims.d/CLAIM-1086.md) — Proposed
 
@@ -8377,7 +8678,7 @@ Grounding as reliability under interventions
 4 citations in 4 files await a look; 23 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1372.md:54`](../../record/claims.d/CLAIM-1372.md)
-- [`record/leads.d/LEAD-286.md:42`](../../record/leads.d/LEAD-286.md)
+- [`record/leads.d/LEAD-286.md:52`](../../record/leads.d/LEAD-286.md)
 - [`record/literature.d/LIT-3312.md:42`](../../record/literature.d/LIT-3312.md)
 - [`record/syntheses.d/SYNTHESIS-030.md:364`](../../record/syntheses.d/SYNTHESIS-030.md)
 
@@ -8447,17 +8748,6 @@ Narrow optimizers value weakening constraints
 - [`record/decisions.d/ADR-168.md:103`](../../record/decisions.d/ADR-168.md)
 - [`record/syntheses.d/SYNTHESIS-128.md:287`](../../record/syntheses.d/SYNTHESIS-128.md)
 
-### [CLAIM-1357](../../record/claims.d/CLAIM-1357.md) — Proposed
-
-Aligning each component does not align what they compose
-
-4 citations in 2 files await a look; 17 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1696.md:93`](../../record/claims.d/CLAIM-1696.md)
-- [`record/claims.d/CLAIM-1696.md:95`](../../record/claims.d/CLAIM-1696.md)
-- [`record/claims.d/CLAIM-1696.md:97`](../../record/claims.d/CLAIM-1696.md)
-- [`record/syntheses.d/SYNTHESIS-100.md:951`](../../record/syntheses.d/SYNTHESIS-100.md)
-
 ### [CLAIM-1400](../../record/claims.d/CLAIM-1400.md) — Proposed
 
 Effective reach, not the objective, sets what an optimizer can harm
@@ -8468,6 +8758,17 @@ Effective reach, not the objective, sets what an optimizer can harm
 - [`record/claims.d/CLAIM-1702.md:40`](../../record/claims.d/CLAIM-1702.md)
 - [`record/claims.d/CLAIM-1702.md:44`](../../record/claims.d/CLAIM-1702.md)
 - [`record/claims.d/CLAIM-1702.md:79`](../../record/claims.d/CLAIM-1702.md)
+
+### [CLAIM-1447](../../record/claims.d/CLAIM-1447.md) — Proposed
+
+A presented self's coherence is relative to a cover the person partly controls
+
+4 citations in 2 files await a look; 7 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:192`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:193`](../leads/priority/medium.md)
+- [`record/literature.d/LIT-3278.md:24`](../../record/literature.d/LIT-3278.md)
+- [`record/literature.d/LIT-3278.md:39`](../../record/literature.d/LIT-3278.md)
 
 ### [CLAIM-1597](../../record/claims.d/CLAIM-1597.md) — Proposed
 
@@ -8491,16 +8792,16 @@ A simple service becomes complex over a long enough horizon
 - [`record/questions.d/QUESTION-124.md:100`](../../record/questions.d/QUESTION-124.md)
 - [`record/questions.d/QUESTION-555.md:88`](../../record/questions.d/QUESTION-555.md)
 
-### [CLAIM-1639](../../record/claims.d/CLAIM-1639.md) — Proposed
+### [CLAIM-1624](../../record/claims.d/CLAIM-1624.md) — Proposed
 
-A memory schema can be operationally adequate and developmentally inadequate
+Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 
 4 citations in 2 files await a look; 3 other citations of it are acknowledged.
 
-- [`record/arguments.d/ARG-278.md:199`](../../record/arguments.d/ARG-278.md)
-- [`record/arguments.d/ARG-280.md:42`](../../record/arguments.d/ARG-280.md)
-- [`record/arguments.d/ARG-280.md:53`](../../record/arguments.d/ARG-280.md)
-- [`record/arguments.d/ARG-280.md:98`](../../record/arguments.d/ARG-280.md)
+- [`record/claims.d/CLAIM-732.md:158`](../../record/claims.d/CLAIM-732.md)
+- [`record/claims.d/CLAIM-732.md:160`](../../record/claims.d/CLAIM-732.md)
+- [`record/decisions.d/ADR-171.md:80`](../../record/decisions.d/ADR-171.md)
+- [`record/decisions.d/ADR-171.md:88`](../../record/decisions.d/ADR-171.md)
 
 ### [CLAIM-1656](../../record/claims.d/CLAIM-1656.md) — Proposed
 
@@ -8520,9 +8821,9 @@ Technical and justificatory significance are not correlated
 4 citations in 3 files await a look.
 
 - [`record/cases.d/CASE-445.md:58`](../../record/cases.d/CASE-445.md)
-- [`record/claims.d/CLAIM-1672.md:113`](../../record/claims.d/CLAIM-1672.md)
-- [`record/leads.d/LEAD-346.md:24`](../../record/leads.d/LEAD-346.md)
-- [`record/leads.d/LEAD-346.md:41`](../../record/leads.d/LEAD-346.md)
+- [`record/claims.d/CLAIM-1672.md:120`](../../record/claims.d/CLAIM-1672.md)
+- [`record/leads.d/LEAD-346.md:33`](../../record/leads.d/LEAD-346.md)
+- [`record/leads.d/LEAD-346.md:50`](../../record/leads.d/LEAD-346.md)
 
 ### [CLAIM-1683](../../record/claims.d/CLAIM-1683.md) — Proposed
 
@@ -8531,8 +8832,8 @@ A judgment should not be made needlessly harder to revise
 4 citations in 3 files await a look.
 
 - [`record/claims.d/CLAIM-1688.md:56`](../../record/claims.d/CLAIM-1688.md)
-- [`record/claims.d/CLAIM-1700.md:25`](../../record/claims.d/CLAIM-1700.md)
-- [`record/claims.d/CLAIM-1700.md:79`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:32`](../../record/claims.d/CLAIM-1700.md)
+- [`record/claims.d/CLAIM-1700.md:87`](../../record/claims.d/CLAIM-1700.md)
 - [`record/theory.d/THEORY-2336.md:70`](../../record/theory.d/THEORY-2336.md)
 
 ### [CLAIM-1689](../../record/claims.d/CLAIM-1689.md) — Proposed
@@ -8544,29 +8845,7 @@ Leaving justificatory debt shifts epistemic labour onto others
 - [`record/arguments.d/ARG-282.md:11`](../../record/arguments.d/ARG-282.md)
 - [`record/arguments.d/ARG-282.md:28`](../../record/arguments.d/ARG-282.md)
 - [`record/claims.d/CLAIM-1699.md:112`](../../record/claims.d/CLAIM-1699.md)
-- [`record/claims.d/CLAIM-1700.md:97`](../../record/claims.d/CLAIM-1700.md)
-
-### [CLAIM-180](../../record/claims.d/CLAIM-180.md) — Proposed
-
-Drift is retrieval failure beyond a distance
-
-4 citations in 4 files await a look; 55 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/unadmitted.md:15`](../syntheses/admission/unadmitted.md)
-- [`docs/syntheses/role/thesis.md:25`](../syntheses/role/thesis.md)
-- [`docs/syntheses/warrant/interpretive.md:24`](../syntheses/warrant/interpretive.md)
-- [`record/questions.d/QUESTION-064.md:55`](../../record/questions.d/QUESTION-064.md)
-
-### [CLAIM-182](../../record/claims.d/CLAIM-182.md) — Proposed
-
-Addressability, not storage, anchors
-
-4 citations in 4 files await a look; 84 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/unadmitted.md:14`](../syntheses/admission/unadmitted.md)
-- [`docs/syntheses/role/thesis.md:24`](../syntheses/role/thesis.md)
-- [`docs/syntheses/warrant/interpretive.md:23`](../syntheses/warrant/interpretive.md)
-- [`record/claims.d/CLAIM-184.md:23`](../../record/claims.d/CLAIM-184.md)
+- [`record/claims.d/CLAIM-1700.md:105`](../../record/claims.d/CLAIM-1700.md)
 
 ### [CLAIM-203](../../record/claims.d/CLAIM-203.md) — Superseded
 
@@ -8579,27 +8858,16 @@ October design builds its outcome in
 - [`record/questions.d/QUESTION-276.md:168`](../../record/questions.d/QUESTION-276.md)
 - [`record/theory.d/THEORY-1010.md:104`](../../record/theory.d/THEORY-1010.md)
 
-### [CLAIM-206](../../record/claims.d/CLAIM-206.md) — Proposed
+### [CLAIM-209](../../record/claims.d/CLAIM-209.md) — Proposed
 
-Human judges cannot test a probe-outrunning kind
+Signature identifiable when factors are not
 
-4 citations in 2 files await a look; 34 other citations of it are acknowledged.
+4 citations in 3 files await a look; 37 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-139.md:44`](../../record/claims.d/CLAIM-139.md)
-- [`record/claims.d/CLAIM-139.md:215`](../../record/claims.d/CLAIM-139.md)
-- [`record/decisions.d/ADR-061.md:88`](../../record/decisions.d/ADR-061.md)
-- [`record/decisions.d/ADR-061.md:339`](../../record/decisions.d/ADR-061.md)
-
-### [CLAIM-221](../../record/claims.d/CLAIM-221.md) — Proposed
-
-Intention-based rivals meet the defeat condition
-
-4 citations in 3 files await a look; 56 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-137.md:214`](../../record/claims.d/CLAIM-137.md)
-- [`record/claims.d/CLAIM-217.md:221`](../../record/claims.d/CLAIM-217.md)
-- [`record/claims.d/CLAIM-217.md:229`](../../record/claims.d/CLAIM-217.md)
-- [`record/claims.d/CLAIM-477.md:369`](../../record/claims.d/CLAIM-477.md)
+- [`docs/leads/priority/medium.md:93`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-204.md:34`](../../record/claims.d/CLAIM-204.md)
+- [`record/claims.d/CLAIM-204.md:204`](../../record/claims.d/CLAIM-204.md)
+- [`record/decisions.d/ADR-040.md:139`](../../record/decisions.d/ADR-040.md)
 
 ### [CLAIM-244](../../record/claims.d/CLAIM-244.md) — Proposed
 
@@ -8634,16 +8902,27 @@ Intention, act and recognition are distinct
 - [`record/notes.d/NOTE-1482.md:200`](../../record/notes.d/NOTE-1482.md)
 - [`record/theory.d/THEORY-1285.md:118`](../../record/theory.d/THEORY-1285.md)
 
-### [CLAIM-286](../../record/claims.d/CLAIM-286.md) — Proposed
+### [CLAIM-281](../../record/claims.d/CLAIM-281.md) — Proposed
 
-Habit to insight as regimes of one organization
+Role grants keep disagreement working inside
 
-4 citations in 4 files await a look; 46 other citations of it are acknowledged.
+4 citations in 4 files await a look; 39 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-467.md:21`](../../record/claims.d/CLAIM-467.md)
-- [`record/decisions.d/ADR-070.md:35`](../../record/decisions.d/ADR-070.md)
-- [`record/literature.d/LIT-2005.md:78`](../../record/literature.d/LIT-2005.md)
-- [`record/notes.d/NOTE-1539.md:97`](../../record/notes.d/NOTE-1539.md)
+- [`docs/leads/priority/medium.md:130`](../leads/priority/medium.md)
+- [`record/literature.d/LIT-1403.md:98`](../../record/literature.d/LIT-1403.md)
+- [`record/literature.d/LIT-1409.md:121`](../../record/literature.d/LIT-1409.md)
+- [`record/questions.d/QUESTION-117.md:106`](../../record/questions.d/QUESTION-117.md)
+
+### [CLAIM-301](../../record/claims.d/CLAIM-301.md) — Proposed
+
+Retrieval can turn framings into premises
+
+4 citations in 4 files await a look; 23 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:42`](../leads/priority/medium.md)
+- [`docs/syntheses/admission/unadmitted.md:16`](../syntheses/admission/unadmitted.md)
+- [`docs/syntheses/role/thesis.md:26`](../syntheses/role/thesis.md)
+- [`docs/syntheses/warrant/interpretive.md:25`](../syntheses/warrant/interpretive.md)
 
 ### [CLAIM-327](../../record/claims.d/CLAIM-327.md) — Proposed
 
@@ -8656,6 +8935,17 @@ Collective variables are dynamics when read
 - [`record/cases.d/CASE-116.md:96`](../../record/cases.d/CASE-116.md)
 - [`record/cases.d/CASE-116.md:126`](../../record/cases.d/CASE-116.md)
 
+### [CLAIM-431](../../record/claims.d/CLAIM-431.md) — Proposed
+
+Corporate remorse cannot be told from prudence
+
+4 citations in 4 files await a look; 66 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:28`](../leads/priority/low.md)
+- [`docs/leads/priority/medium.md:63`](../leads/priority/medium.md)
+- [`record/leads.d/LEAD-313.md:61`](../../record/leads.d/LEAD-313.md)
+- [`record/literature.d/LIT-1432.md:24`](../../record/literature.d/LIT-1432.md)
+
 ### [CLAIM-442](../../record/claims.d/CLAIM-442.md) — Proposed
 
 Emotion claims precedence; valence is granted
@@ -8666,17 +8956,6 @@ Emotion claims precedence; valence is granted
 - [`record/claims.d/CLAIM-484.md:51`](../../record/claims.d/CLAIM-484.md)
 - [`record/questions.d/QUESTION-269.md:50`](../../record/questions.d/QUESTION-269.md)
 - [`record/theory.d/THEORY-055.md:85`](../../record/theory.d/THEORY-055.md)
-
-### [CLAIM-483](../../record/claims.d/CLAIM-483.md) — Proposed
-
-Memoryless collaboration fails at identity
-
-4 citations in 4 files await a look; 20 other citations of it are acknowledged.
-
-- [`docs/syntheses/admission/unadmitted.md:15`](../syntheses/admission/unadmitted.md)
-- [`docs/syntheses/role/thesis.md:25`](../syntheses/role/thesis.md)
-- [`docs/syntheses/warrant/interpretive.md:24`](../syntheses/warrant/interpretive.md)
-- [`record/claims.d/CLAIM-630.md:162`](../../record/claims.d/CLAIM-630.md)
 
 ### [CLAIM-494](../../record/claims.d/CLAIM-494.md) — Proposed
 
@@ -8689,6 +8968,17 @@ Empathic concern aims at the other's welfare
 - [`record/literature.d/LIT-1700.md:61`](../../record/literature.d/LIT-1700.md)
 - [`record/literature.d/LIT-1700.md:90`](../../record/literature.d/LIT-1700.md)
 
+### [CLAIM-498](../../record/claims.d/CLAIM-498.md) — Proposed
+
+Averaging weights in a basin averages features
+
+4 citations in 4 files await a look; 20 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:94`](../leads/priority/medium.md)
+- [`record/notes.d/NOTE-1965.md:88`](../../record/notes.d/NOTE-1965.md)
+- [`record/notes.d/NOTE-1978.md:99`](../../record/notes.d/NOTE-1978.md)
+- [`record/notes.d/NOTE-1993.md:112`](../../record/notes.d/NOTE-1993.md)
+
 ### [CLAIM-504](../../record/claims.d/CLAIM-504.md) — Proposed
 
 Strongest rival: rich contextual baseline
@@ -8699,17 +8989,6 @@ Strongest rival: rich contextual baseline
 - [`record/claims.d/CLAIM-205.md:41`](../../record/claims.d/CLAIM-205.md)
 - [`record/claims.d/CLAIM-205.md:62`](../../record/claims.d/CLAIM-205.md)
 - [`record/claims.d/CLAIM-205.md:107`](../../record/claims.d/CLAIM-205.md)
-
-### [CLAIM-505](../../record/claims.d/CLAIM-505.md) — Proposed
-
-Lowered priority need not weaken the ordering
-
-4 citations in 2 files await a look; 8 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-440.md:524`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-440.md:537`](../../record/claims.d/CLAIM-440.md)
-- [`record/claims.d/CLAIM-468.md:142`](../../record/claims.d/CLAIM-468.md)
-- [`record/claims.d/CLAIM-468.md:148`](../../record/claims.d/CLAIM-468.md)
 
 ### [CLAIM-527](../../record/claims.d/CLAIM-527.md) — Proposed
 
@@ -8762,7 +9041,7 @@ Three-condition test for dominating dependence
 4 citations in 3 files await a look; 165 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-167.md:84`](../../record/decisions.d/ADR-167.md)
-- [`record/leads.d/LEAD-133.md:79`](../../record/leads.d/LEAD-133.md)
+- [`record/leads.d/LEAD-133.md:80`](../../record/leads.d/LEAD-133.md)
 - [`record/syntheses.d/SYNTHESIS-117.md:78`](../../record/syntheses.d/SYNTHESIS-117.md)
 - [`record/syntheses.d/SYNTHESIS-117.md:123`](../../record/syntheses.d/SYNTHESIS-117.md)
 
@@ -8777,16 +9056,16 @@ Resource-bound success; coverage is not delivery
 - [`record/claims.d/CLAIM-619.md:260`](../../record/claims.d/CLAIM-619.md)
 - [`record/theory.d/THEORY-1894.md:32`](../../record/theory.d/THEORY-1894.md)
 
-### [CLAIM-780](../../record/claims.d/CLAIM-780.md) — Proposed
+### [CLAIM-768](../../record/claims.d/CLAIM-768.md) — Proposed
 
-Log commute time converges to the budget tree
+Settling does not show what stopped an entry
 
-4 citations in 2 files await a look; 42 other citations of it are acknowledged.
+4 citations in 3 files await a look; 12 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-787.md:111`](../../record/claims.d/CLAIM-787.md)
-- [`record/syntheses.d/SYNTHESIS-088.md:460`](../../record/syntheses.d/SYNTHESIS-088.md)
-- [`record/syntheses.d/SYNTHESIS-088.md:471`](../../record/syntheses.d/SYNTHESIS-088.md)
-- [`record/syntheses.d/SYNTHESIS-088.md:478`](../../record/syntheses.d/SYNTHESIS-088.md)
+- [`docs/leads/priority/medium.md:139`](../leads/priority/medium.md)
+- [`docs/leads/priority/medium.md:140`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-864.md:45`](../../record/claims.d/CLAIM-864.md)
+- [`record/terms.d/TERM-133.md:78`](../../record/terms.d/TERM-133.md)
 
 ### [CLAIM-794](../../record/claims.d/CLAIM-794.md) — Proposed
 
@@ -8828,7 +9107,7 @@ Best buffer variable is not the gap block
 4 citations in 4 files await a look.
 
 - [`record/claims.d/CLAIM-157.md:419`](../../record/claims.d/CLAIM-157.md)
-- [`record/leads.d/LEAD-137.md:57`](../../record/leads.d/LEAD-137.md)
+- [`record/leads.d/LEAD-137.md:66`](../../record/leads.d/LEAD-137.md)
 - [`record/questions.d/QUESTION-065.md:49`](../../record/questions.d/QUESTION-065.md)
 - [`record/syntheses.d/SYNTHESIS-054.md:501`](../../record/syntheses.d/SYNTHESIS-054.md)
 
@@ -8909,17 +9188,6 @@ Dialectical Behavioral Therapy: A Cognitive Behavioral Approach to Parasuicide
 - [`record/literature.d/LIT-2005.md:10`](../../record/literature.d/LIT-2005.md)
 - [`record/notes.d/NOTE-1539.md:89`](../../record/notes.d/NOTE-1539.md)
 
-### [LIT-1399](../../record/literature.d/LIT-1399.md) — Unavailable
-
-Twenty-Five Years of Hidden Profiles in Group Decision Making: A Meta-Analysis
-
-4 citations in 2 files await a look; 7 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-2293.md:27`](../../record/literature.d/LIT-2293.md)
-- [`record/literature.d/LIT-2293.md:32`](../../record/literature.d/LIT-2293.md)
-- [`record/literature.d/LIT-2293.md:43`](../../record/literature.d/LIT-2293.md)
-- [`record/questions.d/QUESTION-089.md:92`](../../record/questions.d/QUESTION-089.md)
-
 ### [LIT-148](../../record/literature.d/LIT-148.md) — Unavailable
 
 Computational Functionalism for the Deep Learning Era
@@ -8964,17 +9232,6 @@ Every Thing Must Go: Metaphysics Naturalized
 - [`record/theory.d/THEORY-036.md:7`](../../record/theory.d/THEORY-036.md)
 - [`record/theory.d/THEORY-036.md:140`](../../record/theory.d/THEORY-036.md)
 
-### [LIT-3287](../../record/literature.d/LIT-3287.md) — Deferred
-
-Aspiration: The Agency of Becoming
-
-4 citations in 1 file await a look; 7 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-3292.md:5`](../../record/literature.d/LIT-3292.md)
-- [`record/literature.d/LIT-3292.md:8`](../../record/literature.d/LIT-3292.md)
-- [`record/literature.d/LIT-3292.md:20`](../../record/literature.d/LIT-3292.md)
-- [`record/literature.d/LIT-3292.md:22`](../../record/literature.d/LIT-3292.md)
-
 ### [LIT-354](../../record/literature.d/LIT-354.md) — Unavailable
 
 Algebraic Geometry and Statistical Learning Theory
@@ -8996,6 +9253,17 @@ A Natural History of Human Morality
 - [`record/notes.d/NOTE-2180.md:86`](../../record/notes.d/NOTE-2180.md)
 - [`record/notes.d/NOTE-2180.md:96`](../../record/notes.d/NOTE-2180.md)
 - [`record/notes.d/NOTE-2203.md:70`](../../record/notes.d/NOTE-2203.md)
+
+### [LIT-780](../../record/literature.d/LIT-780.md) — Unavailable
+
+Forms of Talk
+
+4 citations in 4 files await a look; 17 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:193`](../leads/priority/medium.md)
+- [`record/decisions.d/ADR-034.md:29`](../../record/decisions.d/ADR-034.md)
+- [`record/leads.d/LEAD-319.md:23`](../../record/leads.d/LEAD-319.md)
+- [`record/theory.d/THEORY-162.md:134`](../../record/theory.d/THEORY-162.md)
 
 ### [LIT-923](../../record/literature.d/LIT-923.md) — Unavailable
 
@@ -9100,7 +9368,7 @@ Fricker — Epistemic Injustice (précis)
 
 What grounds normativity across agents that share an environment and a level of organization?
 
-4 citations in 4 files await a look; 27 other citations of it are acknowledged.
+4 citations in 4 files await a look; 26 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-1484.md:337`](../../record/notes.d/NOTE-1484.md)
 - [`record/notes.d/NOTE-2180.md:109`](../../record/notes.d/NOTE-2180.md)
@@ -9191,9 +9459,20 @@ On the orbits of a function-preserving symmetry that acts on the parameters as a
 4 citations in 3 files await a look.
 
 - [`record/claims.d/CLAIM-629.md:33`](../../record/claims.d/CLAIM-629.md)
-- [`record/leads.d/LEAD-059.md:67`](../../record/leads.d/LEAD-059.md)
+- [`record/leads.d/LEAD-059.md:68`](../../record/leads.d/LEAD-059.md)
 - [`record/questions.d/QUESTION-127.md:35`](../../record/questions.d/QUESTION-127.md)
 - [`record/questions.d/QUESTION-127.md:147`](../../record/questions.d/QUESTION-127.md)
+
+### [QUESTION-520](../../record/questions.d/QUESTION-520.md) — Answered
+
+Since asking a question and answering it are each resource-bounded, do the two compete for related resources, or is the coupling between them, through time as a shared resource, already shown?
+
+4 citations in 4 files await a look; 2 other citations of it are acknowledged.
+
+- [`record/claims.d/CLAIM-1157.md:37`](../../record/claims.d/CLAIM-1157.md)
+- [`record/claims.d/CLAIM-475.md:400`](../../record/claims.d/CLAIM-475.md)
+- [`record/claims.d/CLAIM-731.md:173`](../../record/claims.d/CLAIM-731.md)
+- [`record/syntheses.d/SYNTHESIS-122.md:429`](../../record/syntheses.d/SYNTHESIS-122.md)
 
 ### [QUESTION-540](../../record/questions.d/QUESTION-540.md) — Dissolved
 
@@ -9333,7 +9612,7 @@ Neither report nor no-report isolates the NCC
 
 4 citations in 2 files await a look; 44 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-112.md:76`](../../record/leads.d/LEAD-112.md)
+- [`record/leads.d/LEAD-112.md:77`](../../record/leads.d/LEAD-112.md)
 - [`record/questions.d/QUESTION-048.md:30`](../../record/questions.d/QUESTION-048.md)
 - [`record/questions.d/QUESTION-048.md:50`](../../record/questions.d/QUESTION-048.md)
 - [`record/questions.d/QUESTION-048.md:53`](../../record/questions.d/QUESTION-048.md)
@@ -9481,17 +9760,6 @@ Longer pre-training can worsen fine-tuned models
 - [`record/notes.d/NOTE-2152.md:100`](../../record/notes.d/NOTE-2152.md)
 - [`record/notes.d/NOTE-2162.md:48`](../../record/notes.d/NOTE-2162.md)
 
-### [THEORY-2044](../../record/theory.d/THEORY-2044.md) — Proposed
-
-Partial contraction yields synchronization
-
-4 citations in 2 files await a look; 17 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-2837.md:27`](../../record/literature.d/LIT-2837.md)
-- [`record/literature.d/LIT-2837.md:49`](../../record/literature.d/LIT-2837.md)
-- [`record/literature.d/LIT-2837.md:58`](../../record/literature.d/LIT-2837.md)
-- [`record/theory.d/THEORY-2043.md:24`](../../record/theory.d/THEORY-2043.md)
-
 ### [THEORY-2057](../../record/theory.d/THEORY-2057.md) — Proposed
 
 Easy-first curricula lower final test error
@@ -9557,6 +9825,17 @@ Safety can be sought from protocols around a model that may be subverting them
 - [`record/claims.d/CLAIM-1701.md:49`](../../record/claims.d/CLAIM-1701.md)
 - [`record/claims.d/CLAIM-1701.md:63`](../../record/claims.d/CLAIM-1701.md)
 - [`record/theory.d/THEORY-2398.md:74`](../../record/theory.d/THEORY-2398.md)
+
+### [THEORY-2476](../../record/theory.d/THEORY-2476.md) — Proposed
+
+A record of why each failure happened, applied by an explicit rule, calibrates long-horizon trust in agents better than outcome history
+
+4 citations in 4 files await a look; 1 other citation of it is acknowledged.
+
+- [`record/cases.d/CASE-453.md:79`](../../record/cases.d/CASE-453.md)
+- [`record/claims.d/CLAIM-277.md:317`](../../record/claims.d/CLAIM-277.md)
+- [`record/literature.d/LIT-3533.md:11`](../../record/literature.d/LIT-3533.md)
+- [`record/questions.d/QUESTION-458.md:227`](../../record/questions.d/QUESTION-458.md)
 
 ### [THEORY-279](../../record/theory.d/THEORY-279.md) — Proposed
 
@@ -9675,6 +9954,16 @@ Discriminating study → indexed profile wins
 - [`record/claims.d/CLAIM-202.md:151`](../../record/claims.d/CLAIM-202.md)
 - [`record/claims.d/CLAIM-202.md:161`](../../record/claims.d/CLAIM-202.md)
 
+### [ARG-051](../../record/arguments.d/ARG-051.md) — Proposed
+
+Mind-wandering → regime set by relations
+
+3 citations in 3 files await a look; 18 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:92`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-027.md:212`](../../record/claims.d/CLAIM-027.md)
+- [`record/claims.d/CLAIM-122.md:186`](../../record/claims.d/CLAIM-122.md)
+
 ### [ARG-064](../../record/arguments.d/ARG-064.md) — Proposed
 
 Protective regimes → answerability duty
@@ -9693,17 +9982,7 @@ Millikan → designed alarm can be false
 
 - [`record/claims.d/CLAIM-650.md:167`](../../record/claims.d/CLAIM-650.md)
 - [`record/claims.d/CLAIM-650.md:174`](../../record/claims.d/CLAIM-650.md)
-- [`record/leads.d/LEAD-018.md:57`](../../record/leads.d/LEAD-018.md)
-
-### [ARG-278](../../record/arguments.d/ARG-278.md) — Proposed
-
-The observation-class criterion, applied to a memory schema whose requirements develop and whose revision needs governance, shows that no schema is right for every user
-
-3 citations in 3 files await a look; 9 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1611.md:47`](../../record/claims.d/CLAIM-1611.md)
-- [`record/claims.d/CLAIM-535.md:204`](../../record/claims.d/CLAIM-535.md)
-- [`record/questions.d/QUESTION-458.md:202`](../../record/questions.d/QUESTION-458.md)
+- [`record/leads.d/LEAD-018.md:58`](../../record/leads.d/LEAD-018.md)
 
 ### [ARG-283](../../record/arguments.d/ARG-283.md) — Proposed
 
@@ -9722,28 +10001,18 @@ A 192-state organization's closure verdicts
 3 citations in 3 files await a look; 26 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-336.md:350`](../../record/claims.d/CLAIM-336.md)
-- [`record/leads.d/LEAD-235.md:144`](../../record/leads.d/LEAD-235.md)
+- [`record/leads.d/LEAD-235.md:145`](../../record/leads.d/LEAD-235.md)
 - [`record/syntheses.d/SYNTHESIS-011.md:270`](../../record/syntheses.d/SYNTHESIS-011.md)
 
-### [CASE-174](../../record/cases.d/CASE-174.md) — Proposed
+### [CASE-173](../../record/cases.d/CASE-173.md) — Proposed
 
-Paulinella chromatophora
+Aphids and Buchnera
 
-3 citations in 3 files await a look; 17 other citations of it are acknowledged.
+3 citations in 2 files await a look; 28 other citations of it are acknowledged.
 
-- [`record/cases.d/CASE-167.md:71`](../../record/cases.d/CASE-167.md)
-- [`record/cases.d/CASE-173.md:91`](../../record/cases.d/CASE-173.md)
-- [`record/literature.d/LIT-1621.md:49`](../../record/literature.d/LIT-1621.md)
-
-### [CASE-177](../../record/cases.d/CASE-177.md) — Proposed
-
-Hodgkinia in cicadas
-
-3 citations in 3 files await a look; 22 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-1586.md:55`](../../record/literature.d/LIT-1586.md)
-- [`record/literature.d/LIT-1602.md:55`](../../record/literature.d/LIT-1602.md)
-- [`record/literature.d/LIT-1612.md:50`](../../record/literature.d/LIT-1612.md)
+- [`docs/leads/priority/high.md:59`](../leads/priority/high.md)
+- [`record/cases.d/CASE-174.md:34`](../../record/cases.d/CASE-174.md)
+- [`record/cases.d/CASE-174.md:85`](../../record/cases.d/CASE-174.md)
 
 ### [CASE-198](../../record/cases.d/CASE-198.md) — Proposed
 
@@ -9753,7 +10022,7 @@ An architecture-mediated transition
 
 - [`record/claims.d/CLAIM-922.md:84`](../../record/claims.d/CLAIM-922.md)
 - [`record/claims.d/CLAIM-922.md:109`](../../record/claims.d/CLAIM-922.md)
-- [`record/leads.d/LEAD-075.md:49`](../../record/leads.d/LEAD-075.md)
+- [`record/leads.d/LEAD-075.md:58`](../../record/leads.d/LEAD-075.md)
 
 ### [CASE-224](../../record/cases.d/CASE-224.md) — Proposed
 
@@ -9793,7 +10062,7 @@ A schema adequate for a user's requirements fails when they change, and keeping 
 
 - [`record/arguments.d/ARG-278.md:182`](../../record/arguments.d/ARG-278.md)
 - [`record/arguments.d/ARG-280.md:53`](../../record/arguments.d/ARG-280.md)
-- [`record/claims.d/CLAIM-1639.md:93`](../../record/claims.d/CLAIM-1639.md)
+- [`record/claims.d/CLAIM-1639.md:100`](../../record/claims.d/CLAIM-1639.md)
 
 ### [CASE-447](../../record/cases.d/CASE-447.md) — Proposed
 
@@ -9815,16 +10084,6 @@ Two engineers, one automates
 - [`record/claims.d/CLAIM-1694.md:107`](../../record/claims.d/CLAIM-1694.md)
 - [`record/claims.d/CLAIM-1695.md:107`](../../record/claims.d/CLAIM-1695.md)
 
-### [CLAIM-009](../../record/claims.d/CLAIM-009.md) — Proposed
-
-Pragmatic judgements may be contextual
-
-3 citations in 2 files await a look; 44 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-341.md:243`](../../record/claims.d/CLAIM-341.md)
-- [`record/questions.d/QUESTION-067.md:61`](../../record/questions.d/QUESTION-067.md)
-- [`record/questions.d/QUESTION-067.md:74`](../../record/questions.d/QUESTION-067.md)
-
 ### [CLAIM-014](../../record/claims.d/CLAIM-014.md) — Proposed
 
 Krifka fixes the updates, Blackwell tests them
@@ -9845,15 +10104,15 @@ A model's response is a pragmatic frame
 - [`record/claims.d/CLAIM-058.md:65`](../../record/claims.d/CLAIM-058.md)
 - [`record/claims.d/CLAIM-058.md:69`](../../record/claims.d/CLAIM-058.md)
 
-### [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Proposed
+### [CLAIM-063](../../record/claims.d/CLAIM-063.md) — Proposed
 
-Transmission stabilizes pragmatic stances
+Intertwining transports preserve commutators
 
-3 citations in 2 files await a look; 90 other citations of it are acknowledged.
+3 citations in 3 files await a look; 31 other citations of it are acknowledged.
 
-- [`record/theory.d/THEORY-164.md:20`](../../record/theory.d/THEORY-164.md)
-- [`record/theory.d/THEORY-164.md:22`](../../record/theory.d/THEORY-164.md)
-- [`record/theory.d/THEORY-173.md:31`](../../record/theory.d/THEORY-173.md)
+- [`docs/leads/priority/medium.md:64`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-117.md:99`](../../record/claims.d/CLAIM-117.md)
+- [`record/decisions.d/ADR-043.md:288`](../../record/decisions.d/ADR-043.md)
 
 ### [CLAIM-078](../../record/claims.d/CLAIM-078.md) — Proposed
 
@@ -9865,25 +10124,15 @@ Success: predicting what text similarity misses
 - [`record/claims.d/CLAIM-232.md:31`](../../record/claims.d/CLAIM-232.md)
 - [`record/claims.d/CLAIM-232.md:134`](../../record/claims.d/CLAIM-232.md)
 
-### [CLAIM-087](../../record/claims.d/CLAIM-087.md) — Proposed
+### [CLAIM-090](../../record/claims.d/CLAIM-090.md) — Proposed
 
-Cross-modal renderings can improve access
+Stable endpoints can be far from the ancestor
 
-3 citations in 1 file await a look; 49 other citations of it are acknowledged.
+3 citations in 3 files await a look; 44 other citations of it are acknowledged.
 
-- [`record/decisions.d/ADR-043.md:260`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:288`](../../record/decisions.d/ADR-043.md)
-- [`record/decisions.d/ADR-043.md:289`](../../record/decisions.d/ADR-043.md)
-
-### [CLAIM-091](../../record/claims.d/CLAIM-091.md) — Proposed
-
-Lexical infidelity can be required for fidelity
-
-3 citations in 2 files await a look; 70 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-461.md:33`](../../record/claims.d/CLAIM-461.md)
-- [`record/claims.d/CLAIM-461.md:44`](../../record/claims.d/CLAIM-461.md)
-- [`record/decisions.d/ADR-043.md:273`](../../record/decisions.d/ADR-043.md)
+- [`docs/leads/priority/high.md:71`](../leads/priority/high.md)
+- [`record/literature.d/LIT-1895.md:65`](../../record/literature.d/LIT-1895.md)
+- [`record/literature.d/LIT-768.md:45`](../../record/literature.d/LIT-768.md)
 
 ### [CLAIM-1062](../../record/claims.d/CLAIM-1062.md) — Proposed
 
@@ -9963,7 +10212,7 @@ Indecisiveness is a disposition beside valence
 
 - [`record/claims.d/CLAIM-1366.md:89`](../../record/claims.d/CLAIM-1366.md)
 - [`record/claims.d/CLAIM-1459.md:111`](../../record/claims.d/CLAIM-1459.md)
-- [`record/leads.d/LEAD-303.md:56`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:57`](../../record/leads.d/LEAD-303.md)
 
 ### [CLAIM-137](../../record/claims.d/CLAIM-137.md) — Proposed
 
@@ -9994,6 +10243,26 @@ A shortcut is the earliest-learnable correlate that is reliable over the trainin
 - [`record/cases.d/CASE-253.md:197`](../../record/cases.d/CASE-253.md)
 - [`record/syntheses.d/SYNTHESIS-030.md:364`](../../record/syntheses.d/SYNTHESIS-030.md)
 - [`record/syntheses.d/SYNTHESIS-030.md:371`](../../record/syntheses.d/SYNTHESIS-030.md)
+
+### [CLAIM-1413](../../record/claims.d/CLAIM-1413.md) — Proposed
+
+In Lewin's sense, valence is an outcome's pull
+
+3 citations in 2 files await a look; 10 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:27`](../leads/priority/low.md)
+- [`record/literature.d/LIT-3308.md:24`](../../record/literature.d/LIT-3308.md)
+- [`record/literature.d/LIT-3308.md:39`](../../record/literature.d/LIT-3308.md)
+
+### [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Proposed
+
+Optimization turns pathological by eroding its evaluators
+
+3 citations in 2 files await a look; 41 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:182`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-1398.md:152`](../../record/claims.d/CLAIM-1398.md)
+- [`record/claims.d/CLAIM-1398.md:179`](../../record/claims.d/CLAIM-1398.md)
 
 ### [CLAIM-1460](../../record/claims.d/CLAIM-1460.md) — Proposed
 
@@ -10034,6 +10303,16 @@ Intended meaning is fixed at the write
 - [`record/decisions.d/ADR-040.md:270`](../../record/decisions.d/ADR-040.md)
 - [`record/notes.d/NOTE-1484.md:308`](../../record/notes.d/NOTE-1484.md)
 - [`record/theory.d/THEORY-1278.md:99`](../../record/theory.d/THEORY-1278.md)
+
+### [CLAIM-1606](../../record/claims.d/CLAIM-1606.md) — Proposed
+
+Alignment names six questions, and the first three do not settle the rest
+
+3 citations in 3 files await a look; 1 other citation of it is acknowledged.
+
+- [`record/claims.d/CLAIM-1390.md:150`](../../record/claims.d/CLAIM-1390.md)
+- [`record/claims.d/CLAIM-1398.md:153`](../../record/claims.d/CLAIM-1398.md)
+- [`record/decisions.d/ADR-171.md:87`](../../record/decisions.d/ADR-171.md)
 
 ### [CLAIM-1612](../../record/claims.d/CLAIM-1612.md) — Proposed
 
@@ -10145,6 +10424,16 @@ Dependence one is well placed to meet grounds a duty to meet it
 - [`record/theory.d/THEORY-2372.md:74`](../../record/theory.d/THEORY-2372.md)
 - [`record/theory.d/THEORY-2377.md:71`](../../record/theory.d/THEORY-2377.md)
 
+### [CLAIM-170](../../record/claims.d/CLAIM-170.md) — Proposed
+
+Agents are factorizations relative to a target
+
+3 citations in 2 files await a look; 68 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:70`](../leads/priority/medium.md)
+- [`record/literature.d/LIT-398.md:35`](../../record/literature.d/LIT-398.md)
+- [`record/literature.d/LIT-398.md:36`](../../record/literature.d/LIT-398.md)
+
 ### [CLAIM-1702](../../record/claims.d/CLAIM-1702.md) — Proposed
 
 Authorization bears on what a process can harm only through the reach it governs
@@ -10185,16 +10474,6 @@ Context-indexed profile beats static pragmatics
 - [`record/literature.d/LIT-1817.md:71`](../../record/literature.d/LIT-1817.md)
 - [`record/literature.d/LIT-1817.md:73`](../../record/literature.d/LIT-1817.md)
 
-### [CLAIM-209](../../record/claims.d/CLAIM-209.md) — Proposed
-
-Signature identifiable when factors are not
-
-3 citations in 2 files await a look; 37 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-204.md:34`](../../record/claims.d/CLAIM-204.md)
-- [`record/claims.d/CLAIM-204.md:204`](../../record/claims.d/CLAIM-204.md)
-- [`record/decisions.d/ADR-040.md:139`](../../record/decisions.d/ADR-040.md)
-
 ### [CLAIM-213](../../record/claims.d/CLAIM-213.md) — Proposed
 
 Kinds are invariance hypotheses
@@ -10215,25 +10494,25 @@ Kinds are repeatable relational organizations
 - [`record/claims.d/CLAIM-204.md:34`](../../record/claims.d/CLAIM-204.md)
 - [`record/claims.d/CLAIM-204.md:203`](../../record/claims.d/CLAIM-204.md)
 
-### [CLAIM-281](../../record/claims.d/CLAIM-281.md) — Proposed
+### [CLAIM-274](../../record/claims.d/CLAIM-274.md) — Proposed
 
-Role grants keep disagreement working inside
+A shared canvas sets its own cooling schedule
 
-3 citations in 3 files await a look; 39 other citations of it are acknowledged.
+3 citations in 3 files await a look; 21 other citations of it are acknowledged.
 
-- [`record/literature.d/LIT-1403.md:98`](../../record/literature.d/LIT-1403.md)
-- [`record/literature.d/LIT-1409.md:121`](../../record/literature.d/LIT-1409.md)
-- [`record/questions.d/QUESTION-117.md:106`](../../record/questions.d/QUESTION-117.md)
+- [`docs/leads/priority/medium.md:53`](../leads/priority/medium.md)
+- [`record/decisions.d/ADR-043.md:234`](../../record/decisions.d/ADR-043.md)
+- [`record/theory.d/THEORY-218.md:33`](../../record/theory.d/THEORY-218.md)
 
-### [CLAIM-301](../../record/claims.d/CLAIM-301.md) — Proposed
+### [CLAIM-332](../../record/claims.d/CLAIM-332.md) — Proposed
 
-Retrieval can turn framings into premises
+Populations can steer institutions unintended
 
-3 citations in 3 files await a look; 23 other citations of it are acknowledged.
+3 citations in 2 files await a look; 57 other citations of it are acknowledged.
 
-- [`docs/syntheses/admission/unadmitted.md:16`](../syntheses/admission/unadmitted.md)
-- [`docs/syntheses/role/thesis.md:26`](../syntheses/role/thesis.md)
-- [`docs/syntheses/warrant/interpretive.md:25`](../syntheses/warrant/interpretive.md)
+- [`docs/leads/priority/medium.md:128`](../leads/priority/medium.md)
+- [`record/questions.d/QUESTION-119.md:47`](../../record/questions.d/QUESTION-119.md)
+- [`record/questions.d/QUESTION-119.md:65`](../../record/questions.d/QUESTION-119.md)
 
 ### [CLAIM-415](../../record/claims.d/CLAIM-415.md) — Proposed
 
@@ -10244,6 +10523,16 @@ Organized by a judgement no collective holds
 - [`record/claims.d/CLAIM-418.md:198`](../../record/claims.d/CLAIM-418.md)
 - [`record/terms.d/TERM-045.md:44`](../../record/terms.d/TERM-045.md)
 - [`record/terms.d/TERM-045.md:182`](../../record/terms.d/TERM-045.md)
+
+### [CLAIM-423](../../record/claims.d/CLAIM-423.md) — Proposed
+
+Political timescales are not merely nested
+
+3 citations in 2 files await a look; 62 other citations of it are acknowledged.
+
+- [`record/decisions.d/ADR-174.md:75`](../../record/decisions.d/ADR-174.md)
+- [`record/literature.d/LIT-2270.md:25`](../../record/literature.d/LIT-2270.md)
+- [`record/literature.d/LIT-2270.md:38`](../../record/literature.d/LIT-2270.md)
 
 ### [CLAIM-461](../../record/claims.d/CLAIM-461.md) — Proposed
 
@@ -10274,16 +10563,6 @@ Internal conflict as precedence–authority gap
 - [`record/notes.d/NOTE-1484.md:333`](../../record/notes.d/NOTE-1484.md)
 - [`record/notes.d/NOTE-1486.md:154`](../../record/notes.d/NOTE-1486.md)
 - [`record/theory.d/THEORY-1280.md:118`](../../record/theory.d/THEORY-1280.md)
-
-### [CLAIM-498](../../record/claims.d/CLAIM-498.md) — Proposed
-
-Averaging weights in a basin averages features
-
-3 citations in 3 files await a look; 20 other citations of it are acknowledged.
-
-- [`record/notes.d/NOTE-1965.md:88`](../../record/notes.d/NOTE-1965.md)
-- [`record/notes.d/NOTE-1978.md:99`](../../record/notes.d/NOTE-1978.md)
-- [`record/notes.d/NOTE-1993.md:112`](../../record/notes.d/NOTE-1993.md)
 
 ### [CLAIM-511](../../record/claims.d/CLAIM-511.md) — Proposed
 
@@ -10334,6 +10613,26 @@ Time surrendered to necessity limits freedom
 - [`record/decisions.d/ADR-167.md:84`](../../record/decisions.d/ADR-167.md)
 - [`record/theory.d/THEORY-1845.md:50`](../../record/theory.d/THEORY-1845.md)
 - [`record/theory.d/THEORY-1845.md:52`](../../record/theory.d/THEORY-1845.md)
+
+### [CLAIM-704](../../record/claims.d/CLAIM-704.md) — Proposed
+
+Under overload, scheduling distributes rights
+
+3 citations in 2 files await a look; 15 other citations of it are acknowledged.
+
+- [`record/decisions.d/ADR-171.md:80`](../../record/decisions.d/ADR-171.md)
+- [`record/decisions.d/ADR-171.md:87`](../../record/decisions.d/ADR-171.md)
+- [`record/syntheses.d/SYNTHESIS-056.md:564`](../../record/syntheses.d/SYNTHESIS-056.md)
+
+### [CLAIM-705](../../record/claims.d/CLAIM-705.md) — Proposed
+
+Overload caps timely challenges at μ/λ
+
+3 citations in 2 files await a look; 65 other citations of it are acknowledged.
+
+- [`record/decisions.d/ADR-171.md:80`](../../record/decisions.d/ADR-171.md)
+- [`record/decisions.d/ADR-171.md:87`](../../record/decisions.d/ADR-171.md)
+- [`record/syntheses.d/SYNTHESIS-056.md:564`](../../record/syntheses.d/SYNTHESIS-056.md)
 
 ### [CLAIM-741](../../record/claims.d/CLAIM-741.md) — Proposed
 
@@ -10391,7 +10690,7 @@ Rendering equivalences imply a contextuality bound
 
 3 citations in 3 files await a look.
 
-- [`record/leads.d/LEAD-103.md:56`](../../record/leads.d/LEAD-103.md)
+- [`record/leads.d/LEAD-103.md:65`](../../record/leads.d/LEAD-103.md)
 - [`record/questions.d/QUESTION-067.md:165`](../../record/questions.d/QUESTION-067.md)
 - [`record/syntheses.d/SYNTHESIS-069.md:402`](../../record/syntheses.d/SYNTHESIS-069.md)
 
@@ -10464,6 +10763,16 @@ The locked-in syndrome: what is it like to be conscious but paralyzed and voicel
 - [`record/cases.d/CASE-107.md:76`](../../record/cases.d/CASE-107.md)
 - [`record/literature.d/LIT-1183.md:70`](../../record/literature.d/LIT-1183.md)
 - [`record/notes.d/NOTE-961.md:135`](../../record/notes.d/NOTE-961.md)
+
+### [LIT-1399](../../record/literature.d/LIT-1399.md) — Unavailable
+
+Twenty-Five Years of Hidden Profiles in Group Decision Making: A Meta-Analysis
+
+3 citations in 2 files await a look; 7 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-2293.md:27`](../../record/literature.d/LIT-2293.md)
+- [`record/literature.d/LIT-2293.md:32`](../../record/literature.d/LIT-2293.md)
+- [`record/questions.d/QUESTION-089.md:92`](../../record/questions.d/QUESTION-089.md)
 
 ### [LIT-1403](../../record/literature.d/LIT-1403.md) — Unavailable
 
@@ -10555,6 +10864,16 @@ The Essential Tension: Tradition and Innovation in Scientific Research
 - [`record/literature.d/LIT-2933.md:8`](../../record/literature.d/LIT-2933.md)
 - [`record/literature.d/LIT-2934.md:9`](../../record/literature.d/LIT-2934.md)
 
+### [LIT-3287](../../record/literature.d/LIT-3287.md) — Deferred
+
+Aspiration: The Agency of Becoming
+
+3 citations in 1 file await a look; 7 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-3292.md:8`](../../record/literature.d/LIT-3292.md)
+- [`record/literature.d/LIT-3292.md:20`](../../record/literature.d/LIT-3292.md)
+- [`record/literature.d/LIT-3292.md:22`](../../record/literature.d/LIT-3292.md)
+
 ### [LIT-3309](../../record/literature.d/LIT-3309.md) — Deferred
 
 The Superintelligent Will: Motivation and Instrumental Rationality in Advanced Artificial Agents
@@ -10574,16 +10893,6 @@ Structural Anthropology
 - [`record/claims.d/CLAIM-082.md:22`](../../record/claims.d/CLAIM-082.md)
 - [`record/claims.d/CLAIM-082.md:93`](../../record/claims.d/CLAIM-082.md)
 - [`record/decisions.d/ADR-034.md:40`](../../record/decisions.d/ADR-034.md)
-
-### [LIT-780](../../record/literature.d/LIT-780.md) — Unavailable
-
-Forms of Talk
-
-3 citations in 3 files await a look; 17 other citations of it are acknowledged.
-
-- [`record/decisions.d/ADR-034.md:29`](../../record/decisions.d/ADR-034.md)
-- [`record/leads.d/LEAD-319.md:22`](../../record/leads.d/LEAD-319.md)
-- [`record/theory.d/THEORY-162.md:134`](../../record/theory.d/THEORY-162.md)
 
 ### [LIT-917](../../record/literature.d/LIT-917.md) — Unavailable
 
@@ -10681,7 +10990,7 @@ Schuhr — An experiment on reward bundling
 
 3 citations in 2 files await a look.
 
-- [`record/leads.d/LEAD-078.md:53`](../../record/leads.d/LEAD-078.md)
+- [`record/leads.d/LEAD-078.md:54`](../../record/leads.d/LEAD-078.md)
 - [`record/theory.d/THEORY-2237.md:32`](../../record/theory.d/THEORY-2237.md)
 - [`record/theory.d/THEORY-2237.md:46`](../../record/theory.d/THEORY-2237.md)
 
@@ -10759,7 +11068,7 @@ Do records kept of each capacity a response needs identify a reserve's readiness
 
 The session's changes to luria.yaml of 2026-11-19: a work for the owner's manuscript, the explication form, and the LEAD scheme
 
-3 citations in 2 files await a look; 10 other citations of it are acknowledged.
+3 citations in 2 files await a look; 9 other citations of it are acknowledged.
 
 - [`record/retrospectives.d/RETRO-006.md:150`](../../record/retrospectives.d/RETRO-006.md)
 - [`record/retrospectives.d/RETRO-006.md:193`](../../record/retrospectives.d/RETRO-006.md)
@@ -10781,7 +11090,7 @@ The retitle batch, 2026-11-25
 
 3 citations in 3 files await a look.
 
-- [`CLAUDE.md:169`](../../CLAUDE.md)
+- [`CLAUDE.md:175`](../../CLAUDE.md)
 - [`record/retrospectives.d/RETRO-013.md:110`](../../record/retrospectives.d/RETRO-013.md)
 - [`record/retrospectives.d/RETRO-014.md:131`](../../record/retrospectives.d/RETRO-014.md)
 
@@ -11055,6 +11364,16 @@ Objectivity lies in community criticism
 - [`record/questions.d/QUESTION-047.md:26`](../../record/questions.d/QUESTION-047.md)
 - [`record/questions.d/QUESTION-047.md:44`](../../record/questions.d/QUESTION-047.md)
 
+### [THEORY-1979](../../record/theory.d/THEORY-1979.md) — Proposed
+
+Asset owners hold residual control rights
+
+3 citations in 3 files await a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:23`](../leads/priority/low.md)
+- [`record/claims.d/CLAIM-670.md:218`](../../record/claims.d/CLAIM-670.md)
+- [`record/literature.d/LIT-2742.md:109`](../../record/literature.d/LIT-2742.md)
+
 ### [THEORY-2058](../../record/theory.d/THEORY-2058.md) — Proposed
 
 Training-point value shrinks as pretraining runs
@@ -11151,7 +11470,7 @@ Rational belief often rests on reasons the believer does not hold
 
 3 citations in 3 files await a look.
 
-- [`record/claims.d/CLAIM-1672.md:149`](../../record/claims.d/CLAIM-1672.md)
+- [`record/claims.d/CLAIM-1672.md:156`](../../record/claims.d/CLAIM-1672.md)
 - [`record/claims.d/CLAIM-1685.md:101`](../../record/claims.d/CLAIM-1685.md)
 - [`record/theory.d/THEORY-2336.md:74`](../../record/theory.d/THEORY-2336.md)
 
@@ -11426,6 +11745,15 @@ Illusions, reappraisal → experience interpreted
 - [`record/theory.d/THEORY-680.md:126`](../../record/theory.d/THEORY-680.md)
 - [`record/theory.d/THEORY-767.md:164`](../../record/theory.d/THEORY-767.md)
 
+### [ARG-019](../../record/arguments.d/ARG-019.md) — Proposed
+
+Blackwell order → what receivers recover
+
+2 citations in 2 files await a look; 16 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:62`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-115.md:42`](../../record/claims.d/CLAIM-115.md)
+
 ### [ARG-020](../../record/arguments.d/ARG-020.md) — Rejected
 
 Compensation → act survives new proposition
@@ -11480,15 +11808,6 @@ Bencherki's checklist → judging by histories
 - [`record/claims.d/CLAIM-518.md:54`](../../record/claims.d/CLAIM-518.md)
 - [`record/claims.d/CLAIM-608.md:85`](../../record/claims.d/CLAIM-608.md)
 
-### [ARG-051](../../record/arguments.d/ARG-051.md) — Proposed
-
-Mind-wandering → regime set by relations
-
-2 citations in 2 files await a look; 18 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-027.md:212`](../../record/claims.d/CLAIM-027.md)
-- [`record/claims.d/CLAIM-122.md:186`](../../record/claims.d/CLAIM-122.md)
-
 ### [ARG-053](../../record/arguments.d/ARG-053.md) — Rejected
 
 Idle rescue squads → unused capability wasteful
@@ -11513,7 +11832,7 @@ Zidda's eye-tracking → PTSD context sampling
 
 2 citations in 2 files await a look; 3 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:75`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:76`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:70`](../../record/questions.d/QUESTION-303.md)
 
 ### [ARG-228](../../record/arguments.d/ARG-228.md) — Proposed
@@ -11525,6 +11844,15 @@ Matched outcomes → suppressing standing wrongs
 - [`record/claims.d/CLAIM-614.md:289`](../../record/claims.d/CLAIM-614.md)
 - [`record/claims.d/CLAIM-614.md:291`](../../record/claims.d/CLAIM-614.md)
 
+### [ARG-243](../../record/arguments.d/ARG-243.md) — Proposed
+
+Sanction-lift test → standing limits optimizing
+
+2 citations in 2 files await a look; 6 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:20`](../leads/priority/low.md)
+- [`record/claims.d/CLAIM-1322.md:116`](../../record/claims.d/CLAIM-1322.md)
+
 ### [ARG-280](../../record/arguments.d/ARG-280.md) — Proposed
 
 A schema better for present use and worse to amend, under requirements that develop, shows by a second route that no schema is right for every user
@@ -11532,16 +11860,7 @@ A schema better for present use and worse to amend, under requirements that deve
 2 citations in 2 files await a look.
 
 - [`record/arguments.d/ARG-278.md:197`](../../record/arguments.d/ARG-278.md)
-- [`record/claims.d/CLAIM-1639.md:165`](../../record/claims.d/CLAIM-1639.md)
-
-### [CASE-173](../../record/cases.d/CASE-173.md) — Proposed
-
-Aphids and Buchnera
-
-2 citations in 1 file await a look; 28 other citations of it are acknowledged.
-
-- [`record/cases.d/CASE-174.md:34`](../../record/cases.d/CASE-174.md)
-- [`record/cases.d/CASE-174.md:85`](../../record/cases.d/CASE-174.md)
+- [`record/claims.d/CLAIM-1639.md:172`](../../record/claims.d/CLAIM-1639.md)
 
 ### [CASE-195](../../record/cases.d/CASE-195.md) — Proposed
 
@@ -11552,6 +11871,15 @@ Four organizations crossing leverage and culture
 - [`record/decisions.d/ADR-092.md:46`](../../record/decisions.d/ADR-092.md)
 - [`record/decisions.d/ADR-092.md:67`](../../record/decisions.d/ADR-092.md)
 
+### [CASE-220](../../record/cases.d/CASE-220.md) — Proposed
+
+Factorial assembly: routing and stabilization
+
+2 citations in 2 files await a look; 21 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:76`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-969.md:79`](../../record/claims.d/CLAIM-969.md)
+
 ### [CASE-229](../../record/cases.d/CASE-229.md) — Proposed
 
 Institutions A and B under a review duty
@@ -11561,6 +11889,24 @@ Institutions A and B under a review duty
 - [`record/claims.d/CLAIM-614.md:49`](../../record/claims.d/CLAIM-614.md)
 - [`record/questions.d/QUESTION-441.md:26`](../../record/questions.d/QUESTION-441.md)
 
+### [CASE-239](../../record/cases.d/CASE-239.md) — Proposed
+
+Forager learning its own failure criteria
+
+2 citations in 2 files await a look; 50 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:119`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-648.md:129`](../../record/claims.d/CLAIM-648.md)
+
+### [CASE-274](../../record/cases.d/CASE-274.md) — Proposed
+
+Forgetting of synthetic facts in transformers
+
+2 citations in 2 files await a look; 31 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:31`](../leads/priority/medium.md)
+- [`record/syntheses.d/SYNTHESIS-097.md:84`](../../record/syntheses.d/SYNTHESIS-097.md)
+
 ### [CASE-286](../../record/cases.d/CASE-286.md) — Proposed
 
 Voluntary submission against alienation
@@ -11569,6 +11915,15 @@ Voluntary submission against alienation
 
 - [`record/syntheses.d/SYNTHESIS-100.md:44`](../../record/syntheses.d/SYNTHESIS-100.md)
 - [`record/syntheses.d/SYNTHESIS-100.md:823`](../../record/syntheses.d/SYNTHESIS-100.md)
+
+### [CASE-290](../../record/cases.d/CASE-290.md) — Proposed
+
+Decomposing a fall in complaints
+
+2 citations in 2 files await a look; 18 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:17`](../leads/priority/high.md)
+- [`record/syntheses.d/SYNTHESIS-056.md:565`](../../record/syntheses.d/SYNTHESIS-056.md)
 
 ### [CASE-293](../../record/cases.d/CASE-293.md) — Proposed
 
@@ -11604,7 +11959,7 @@ Census of filing dispositions in the workbench
 2 citations in 2 files await a look; 2 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-177.md:170`](../../record/claims.d/CLAIM-177.md)
-- [`record/leads.d/LEAD-122.md:42`](../../record/leads.d/LEAD-122.md)
+- [`record/leads.d/LEAD-122.md:43`](../../record/leads.d/LEAD-122.md)
 
 ### [CASE-441](../../record/cases.d/CASE-441.md) — Proposed
 
@@ -11621,8 +11976,8 @@ A faithful component raises an unjustified burden
 
 2 citations in 1 file await a look.
 
-- [`record/claims.d/CLAIM-1357.md:109`](../../record/claims.d/CLAIM-1357.md)
-- [`record/claims.d/CLAIM-1357.md:123`](../../record/claims.d/CLAIM-1357.md)
+- [`record/claims.d/CLAIM-1357.md:117`](../../record/claims.d/CLAIM-1357.md)
+- [`record/claims.d/CLAIM-1357.md:131`](../../record/claims.d/CLAIM-1357.md)
 
 ### [CLAIM-001](../../record/claims.d/CLAIM-001.md) — Proposed
 
@@ -11678,15 +12033,6 @@ Translation transports systems of distinctions
 - [`record/claims.d/CLAIM-115.md:140`](../../record/claims.d/CLAIM-115.md)
 - [`record/claims.d/CLAIM-115.md:143`](../../record/claims.d/CLAIM-115.md)
 
-### [CLAIM-063](../../record/claims.d/CLAIM-063.md) — Proposed
-
-Intertwining transports preserve commutators
-
-2 citations in 2 files await a look; 30 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-117.md:99`](../../record/claims.d/CLAIM-117.md)
-- [`record/decisions.d/ADR-043.md:288`](../../record/decisions.d/ADR-043.md)
-
 ### [CLAIM-089](../../record/claims.d/CLAIM-089.md) — Rejected
 
 Northstar simply prefers speed
@@ -11695,15 +12041,6 @@ Northstar simply prefers speed
 
 - [`record/questions.d/QUESTION-066.md:19`](../../record/questions.d/QUESTION-066.md)
 - [`record/questions.d/QUESTION-066.md:31`](../../record/questions.d/QUESTION-066.md)
-
-### [CLAIM-090](../../record/claims.d/CLAIM-090.md) — Proposed
-
-Stable endpoints can be far from the ancestor
-
-2 citations in 2 files await a look; 44 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-1895.md:65`](../../record/literature.d/LIT-1895.md)
-- [`record/literature.d/LIT-768.md:45`](../../record/literature.d/LIT-768.md)
 
 ### [CLAIM-103](../../record/claims.d/CLAIM-103.md) — Proposed
 
@@ -11720,8 +12057,17 @@ Self-changing values fix no scalar optimum
 
 2 citations in 1 file await a look; 27 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-292.md:48`](../../record/leads.d/LEAD-292.md)
-- [`record/leads.d/LEAD-292.md:107`](../../record/leads.d/LEAD-292.md)
+- [`record/leads.d/LEAD-292.md:49`](../../record/leads.d/LEAD-292.md)
+- [`record/leads.d/LEAD-292.md:108`](../../record/leads.d/LEAD-292.md)
+
+### [CLAIM-1045](../../record/claims.d/CLAIM-1045.md) — Proposed
+
+Migration leaves no plurality–ecosystem divide
+
+2 citations in 2 files await a look; 3 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:158`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-1172.md:68`](../../record/claims.d/CLAIM-1172.md)
 
 ### [CLAIM-1069](../../record/claims.d/CLAIM-1069.md) — Proposed
 
@@ -11729,7 +12075,7 @@ PTSD sampling account gets no support
 
 2 citations in 2 files await a look; 8 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:74`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:75`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:71`](../../record/questions.d/QUESTION-303.md)
 
 ### [CLAIM-1076](../../record/claims.d/CLAIM-1076.md) — Proposed
@@ -11738,7 +12084,7 @@ PTSD and context sampling: weak support
 
 2 citations in 2 files await a look; 5 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:73`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:74`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:69`](../../record/questions.d/QUESTION-303.md)
 
 ### [CLAIM-109](../../record/claims.d/CLAIM-109.md) — Superseded
@@ -11765,7 +12111,7 @@ Same answers, different effects of answering
 
 2 citations in 2 files await a look; 11 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-235.md:142`](../../record/leads.d/LEAD-235.md)
+- [`record/leads.d/LEAD-235.md:143`](../../record/leads.d/LEAD-235.md)
 - [`record/terms.d/TERM-165.md:31`](../../record/terms.d/TERM-165.md)
 
 ### [CLAIM-1170](../../record/claims.d/CLAIM-1170.md) — Proposed
@@ -11786,6 +12132,15 @@ Inquiry, representation and governance form a loop
 - [`record/syntheses.d/SYNTHESIS-118.md:404`](../../record/syntheses.d/SYNTHESIS-118.md)
 - [`record/syntheses.d/SYNTHESIS-118.md:505`](../../record/syntheses.d/SYNTHESIS-118.md)
 
+### [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Proposed
+
+Standing constrains what an agent may optimize
+
+2 citations in 2 files await a look; 39 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:20`](../leads/priority/low.md)
+- [`record/distinctions.d/DISTINCTION-002.md:79`](../../record/distinctions.d/DISTINCTION-002.md)
+
 ### [CLAIM-1259](../../record/claims.d/CLAIM-1259.md) — Proposed
 
 Rarer capabilities are lost sooner
@@ -11793,7 +12148,7 @@ Rarer capabilities are lost sooner
 2 citations in 2 files await a look; 2 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-921.md:49`](../../record/claims.d/CLAIM-921.md)
-- [`record/leads.d/LEAD-235.md:143`](../../record/leads.d/LEAD-235.md)
+- [`record/leads.d/LEAD-235.md:144`](../../record/leads.d/LEAD-235.md)
 
 ### [CLAIM-1282](../../record/claims.d/CLAIM-1282.md) — Proposed
 
@@ -11802,7 +12157,7 @@ Correction is relative to its anchors
 2 citations in 2 files await a look; 1 other citation of it is acknowledged.
 
 - [`record/claims.d/CLAIM-1185.md:46`](../../record/claims.d/CLAIM-1185.md)
-- [`record/leads.d/LEAD-235.md:143`](../../record/leads.d/LEAD-235.md)
+- [`record/leads.d/LEAD-235.md:144`](../../record/leads.d/LEAD-235.md)
 
 ### [CLAIM-1284](../../record/claims.d/CLAIM-1284.md) — Proposed
 
@@ -11849,15 +12204,6 @@ Paperclip maximizing is already here, in which objectives may steer behaviour
 - [`record/claims.d/CLAIM-1702.md:80`](../../record/claims.d/CLAIM-1702.md)
 - [`record/syntheses.d/SYNTHESIS-100.md:951`](../../record/syntheses.d/SYNTHESIS-100.md)
 
-### [CLAIM-1413](../../record/claims.d/CLAIM-1413.md) — Proposed
-
-In Lewin's sense, valence is an outcome's pull
-
-2 citations in 1 file await a look; 10 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-3308.md:24`](../../record/literature.d/LIT-3308.md)
-- [`record/literature.d/LIT-3308.md:39`](../../record/literature.d/LIT-3308.md)
-
 ### [CLAIM-1421](../../record/claims.d/CLAIM-1421.md) — Proposed
 
 A cycle that does not resolve is indecision
@@ -11865,7 +12211,16 @@ A cycle that does not resolve is indecision
 2 citations in 2 files await a look; 13 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1366.md:88`](../../record/claims.d/CLAIM-1366.md)
-- [`record/leads.d/LEAD-303.md:56`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:57`](../../record/leads.d/LEAD-303.md)
+
+### [CLAIM-1435](../../record/claims.d/CLAIM-1435.md) — Proposed
+
+A self can be contextual: pairwise-consistent roles with no global presentation
+
+2 citations in 2 files await a look; 9 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:172`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-196.md:229`](../../record/claims.d/CLAIM-196.md)
 
 ### [CLAIM-1438](../../record/claims.d/CLAIM-1438.md) — Proposed
 
@@ -11876,15 +12231,6 @@ Sycophancy is reflexive control of the evaluator, and reward tampering is its li
 - [`record/retrospectives.d/RETRO-013.md:96`](../../record/retrospectives.d/RETRO-013.md)
 - [`record/retrospectives.d/RETRO-013.md:108`](../../record/retrospectives.d/RETRO-013.md)
 
-### [CLAIM-1443](../../record/claims.d/CLAIM-1443.md) — Proposed
-
-Optimization turns pathological by eroding its evaluators
-
-2 citations in 1 file await a look; 41 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1398.md:152`](../../record/claims.d/CLAIM-1398.md)
-- [`record/claims.d/CLAIM-1398.md:179`](../../record/claims.d/CLAIM-1398.md)
-
 ### [CLAIM-1444](../../record/claims.d/CLAIM-1444.md) — Proposed
 
 The model's narrative priors can be the dyad's attractor
@@ -11894,14 +12240,14 @@ The model's narrative priors can be the dyad's attractor
 - [`record/claims.d/CLAIM-1402.md:81`](../../record/claims.d/CLAIM-1402.md)
 - [`record/terms.d/TERM-187.md:41`](../../record/terms.d/TERM-187.md)
 
-### [CLAIM-1447](../../record/claims.d/CLAIM-1447.md) — Proposed
+### [CLAIM-147](../../record/claims.d/CLAIM-147.md) — Proposed
 
-A presented self's coherence is relative to a cover the person partly controls
+Trope as transforms around a preserved core
 
-2 citations in 1 file await a look; 7 other citations of it are acknowledged.
+2 citations in 2 files await a look; 45 other citations of it are acknowledged.
 
-- [`record/literature.d/LIT-3278.md:24`](../../record/literature.d/LIT-3278.md)
-- [`record/literature.d/LIT-3278.md:39`](../../record/literature.d/LIT-3278.md)
+- [`docs/leads/priority/medium.md:91`](../leads/priority/medium.md)
+- [`record/theory.d/THEORY-167.md:37`](../../record/theory.d/THEORY-167.md)
 
 ### [CLAIM-1470](../../record/claims.d/CLAIM-1470.md) — Proposed
 
@@ -11930,13 +12276,22 @@ Questioning and answering, production and consumption, may be members of one fam
 - [`record/theory.d/THEORY-2234.md:116`](../../record/theory.d/THEORY-2234.md)
 - [`record/theory.d/THEORY-2234.md:118`](../../record/theory.d/THEORY-2234.md)
 
+### [CLAIM-158](../../record/claims.d/CLAIM-158.md) — Proposed
+
+"Who drives?" answers form a spectrum
+
+2 citations in 2 files await a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:55`](../leads/priority/medium.md)
+- [`record/questions.d/QUESTION-063.md:57`](../../record/questions.d/QUESTION-063.md)
+
 ### [CLAIM-1596](../../record/claims.d/CLAIM-1596.md) — Proposed
 
 Operationalizing a distinction frees its use from recalling why
 
 2 citations in 2 files await a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-085.md:90`](../../record/leads.d/LEAD-085.md)
+- [`record/leads.d/LEAD-085.md:101`](../../record/leads.d/LEAD-085.md)
 - [`record/questions.d/QUESTION-108.md:170`](../../record/questions.d/QUESTION-108.md)
 
 ### [CLAIM-1602](../../record/claims.d/CLAIM-1602.md) — Proposed
@@ -11957,15 +12312,6 @@ Alignment is the maintenance of just cooperation through organizational developm
 - [`record/claims.d/CLAIM-1601.md:59`](../../record/claims.d/CLAIM-1601.md)
 - [`record/claims.d/CLAIM-1601.md:98`](../../record/claims.d/CLAIM-1601.md)
 
-### [CLAIM-1606](../../record/claims.d/CLAIM-1606.md) — Proposed
-
-Alignment names six questions, and the first three do not settle the rest
-
-2 citations in 2 files await a look.
-
-- [`record/claims.d/CLAIM-1390.md:150`](../../record/claims.d/CLAIM-1390.md)
-- [`record/claims.d/CLAIM-1398.md:153`](../../record/claims.d/CLAIM-1398.md)
-
 ### [CLAIM-1621](../../record/claims.d/CLAIM-1621.md) — Proposed
 
 Distributing alignment across an organization only relocates the alignment problem
@@ -11984,23 +12330,14 @@ Writing a requirement into an objective does not give the organization what it r
 - [`record/claims.d/CLAIM-1648.md:36`](../../record/claims.d/CLAIM-1648.md)
 - [`record/claims.d/CLAIM-1648.md:67`](../../record/claims.d/CLAIM-1648.md)
 
-### [CLAIM-1624](../../record/claims.d/CLAIM-1624.md) — Proposed
-
-Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
-
-2 citations in 1 file await a look; 2 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-732.md:158`](../../record/claims.d/CLAIM-732.md)
-- [`record/claims.d/CLAIM-732.md:160`](../../record/claims.d/CLAIM-732.md)
-
 ### [CLAIM-1627](../../record/claims.d/CLAIM-1627.md) — Proposed
 
 A cycle class is an individuated obstruction while its offsets persist
 
 2 citations in 1 file await a look; 3 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-342.md:116`](../../record/leads.d/LEAD-342.md)
-- [`record/leads.d/LEAD-342.md:119`](../../record/leads.d/LEAD-342.md)
+- [`record/leads.d/LEAD-342.md:126`](../../record/leads.d/LEAD-342.md)
+- [`record/leads.d/LEAD-342.md:129`](../../record/leads.d/LEAD-342.md)
 
 ### [CLAIM-1638](../../record/claims.d/CLAIM-1638.md) — Proposed
 
@@ -12008,8 +12345,8 @@ Class repair lifts the overload ceiling from μ/λ to min(1, kμ/λ)
 
 2 citations in 2 files await a look.
 
-- [`record/claims.d/CLAIM-1624.md:178`](../../record/claims.d/CLAIM-1624.md)
-- [`record/leads.d/LEAD-342.md:104`](../../record/leads.d/LEAD-342.md)
+- [`record/claims.d/CLAIM-1624.md:185`](../../record/claims.d/CLAIM-1624.md)
+- [`record/leads.d/LEAD-342.md:114`](../../record/leads.d/LEAD-342.md)
 
 ### [CLAIM-1640](../../record/claims.d/CLAIM-1640.md) — Proposed
 
@@ -12101,14 +12438,14 @@ Justificatory responsibility can fall into a many-hands gap
 - [`record/claims.d/CLAIM-1699.md:91`](../../record/claims.d/CLAIM-1699.md)
 - [`record/theory.d/THEORY-2337.md:81`](../../record/theory.d/THEORY-2337.md)
 
-### [CLAIM-170](../../record/claims.d/CLAIM-170.md) — Proposed
+### [CLAIM-1700](../../record/claims.d/CLAIM-1700.md) — Proposed
 
-Agents are factorizations relative to a target
+Stewardship reduces to familiar duties in its ground, not in its content
 
-2 citations in 1 file await a look; 68 other citations of it are acknowledged.
+2 citations in 2 files await a look; 4 other citations of it are acknowledged.
 
-- [`record/literature.d/LIT-398.md:35`](../../record/literature.d/LIT-398.md)
-- [`record/literature.d/LIT-398.md:36`](../../record/literature.d/LIT-398.md)
+- [`record/decisions.d/ADR-171.md:86`](../../record/decisions.d/ADR-171.md)
+- [`record/decisions.d/ADR-172.md:100`](../../record/decisions.d/ADR-172.md)
 
 ### [CLAIM-1701](../../record/claims.d/CLAIM-1701.md) — Proposed
 
@@ -12128,32 +12465,23 @@ Anchoring measures cannot certify drift fell
 - [`record/decisions.d/ADR-040.md:184`](../../record/decisions.d/ADR-040.md)
 - [`record/decisions.d/ADR-061.md:87`](../../record/decisions.d/ADR-061.md)
 
-### [CLAIM-274](../../record/claims.d/CLAIM-274.md) — Proposed
+### [CLAIM-217](../../record/claims.d/CLAIM-217.md) — Proposed
 
-A shared canvas sets its own cooling schedule
+Competent uptake as the standard of sufficiency
 
-2 citations in 2 files await a look; 21 other citations of it are acknowledged.
+2 citations in 2 files await a look; 74 other citations of it are acknowledged.
 
-- [`record/decisions.d/ADR-043.md:234`](../../record/decisions.d/ADR-043.md)
-- [`record/theory.d/THEORY-218.md:33`](../../record/theory.d/THEORY-218.md)
+- [`docs/leads/priority/medium.md:149`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-139.md:41`](../../record/claims.d/CLAIM-139.md)
 
-### [CLAIM-332](../../record/claims.d/CLAIM-332.md) — Proposed
+### [CLAIM-262](../../record/claims.d/CLAIM-262.md) — Proposed
 
-Populations can steer institutions unintended
+Discrete and continuous regime change both occur
 
-2 citations in 1 file await a look; 57 other citations of it are acknowledged.
+2 citations in 2 files await a look; 15 other citations of it are acknowledged.
 
-- [`record/questions.d/QUESTION-119.md:47`](../../record/questions.d/QUESTION-119.md)
-- [`record/questions.d/QUESTION-119.md:65`](../../record/questions.d/QUESTION-119.md)
-
-### [CLAIM-423](../../record/claims.d/CLAIM-423.md) — Proposed
-
-Political timescales are not merely nested
-
-2 citations in 1 file await a look; 60 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-2270.md:25`](../../record/literature.d/LIT-2270.md)
-- [`record/literature.d/LIT-2270.md:38`](../../record/literature.d/LIT-2270.md)
+- [`docs/leads/priority/medium.md:18`](../leads/priority/medium.md)
+- [`record/cases.d/CASE-074.md:105`](../../record/cases.d/CASE-074.md)
 
 ### [CLAIM-428](../../record/claims.d/CLAIM-428.md) — Proposed
 
@@ -12163,15 +12491,6 @@ Interdependence does not fix its organization
 
 - [`record/cases.d/CASE-150.md:60`](../../record/cases.d/CASE-150.md)
 - [`record/cases.d/CASE-150.md:71`](../../record/cases.d/CASE-150.md)
-
-### [CLAIM-431](../../record/claims.d/CLAIM-431.md) — Proposed
-
-Corporate remorse cannot be told from prudence
-
-2 citations in 2 files await a look; 65 other citations of it are acknowledged.
-
-- [`record/leads.d/LEAD-313.md:60`](../../record/leads.d/LEAD-313.md)
-- [`record/literature.d/LIT-1432.md:24`](../../record/literature.d/LIT-1432.md)
 
 ### [CLAIM-507](../../record/claims.d/CLAIM-507.md) — Proposed
 
@@ -12190,6 +12509,15 @@ Governing governability governs individuation
 
 - [`record/claims.d/CLAIM-532.md:65`](../../record/claims.d/CLAIM-532.md)
 - [`record/decisions.d/ADR-085.md:120`](../../record/decisions.d/ADR-085.md)
+
+### [CLAIM-603](../../record/claims.d/CLAIM-603.md) — Proposed
+
+The supply, not the loss, decides dependency
+
+2 citations in 2 files await a look; 186 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:66`](../leads/priority/high.md)
+- [`record/syntheses.d/SYNTHESIS-117.md:102`](../../record/syntheses.d/SYNTHESIS-117.md)
 
 ### [CLAIM-613](../../record/claims.d/CLAIM-613.md) — Proposed
 
@@ -12218,6 +12546,15 @@ When frustration forces operative thwarting
 - [`record/syntheses.d/SYNTHESIS-008.md:21`](../../record/syntheses.d/SYNTHESIS-008.md)
 - [`record/syntheses.d/SYNTHESIS-008.md:25`](../../record/syntheses.d/SYNTHESIS-008.md)
 
+### [CLAIM-699](../../record/claims.d/CLAIM-699.md) — Proposed
+
+Recognition cost fixes the training–search trade
+
+2 citations in 2 files await a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:77`](../leads/priority/medium.md)
+- [`record/leads.d/LEAD-013.md:39`](../../record/leads.d/LEAD-013.md)
+
 ### [CLAIM-713](../../record/claims.d/CLAIM-713.md) — Proposed
 
 Moral commitment is an exploitable resource
@@ -12236,14 +12573,14 @@ Slow rules can dominate fast processes
 - [`record/claims.d/CLAIM-736.md:203`](../../record/claims.d/CLAIM-736.md)
 - [`record/syntheses.d/SYNTHESIS-123.md:27`](../../record/syntheses.d/SYNTHESIS-123.md)
 
-### [CLAIM-768](../../record/claims.d/CLAIM-768.md) — Proposed
+### [CLAIM-772](../../record/claims.d/CLAIM-772.md) — Proposed
 
-Settling does not show what stopped an entry
+Forgetting and anchoring are one contraction
 
-2 citations in 2 files await a look; 12 other citations of it are acknowledged.
+2 citations in 2 files await a look; 79 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-864.md:45`](../../record/claims.d/CLAIM-864.md)
-- [`record/terms.d/TERM-133.md:78`](../../record/terms.d/TERM-133.md)
+- [`docs/leads/priority/medium.md:144`](../leads/priority/medium.md)
+- [`record/retrospectives.d/RETRO-006.md:71`](../../record/retrospectives.d/RETRO-006.md)
 
 ### [CLAIM-783](../../record/claims.d/CLAIM-783.md) — Proposed
 
@@ -12298,6 +12635,15 @@ Second correction turns on self-diagnosis
 
 - [`record/cases.d/CASE-186.md:361`](../../record/cases.d/CASE-186.md)
 - [`record/questions.d/QUESTION-086.md:247`](../../record/questions.d/QUESTION-086.md)
+
+### [CLAIM-949](../../record/claims.d/CLAIM-949.md) — Proposed
+
+Specification, model-theoretic and typed
+
+2 citations in 2 files await a look; 116 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:21`](../leads/priority/low.md)
+- [`docs/leads/priority/medium.md:150`](../leads/priority/medium.md)
 
 ### [DISTINCTION-017](../../record/distinctions.d/DISTINCTION-017.md) — Proposed
 
@@ -12683,7 +13029,7 @@ A Comparison of Dual Attention, Eye Movements, and Exposure Only during Eye Move
 
 2 citations in 2 files await a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-106.md:69`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:70`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:80`](../../record/questions.d/QUESTION-303.md)
 
 ### [LIT-3149](../../record/literature.d/LIT-3149.md) — Deferred
@@ -12692,7 +13038,7 @@ Examining attentional avoidance in post-traumatic stress disorder: an explorator
 
 2 citations in 2 files await a look; 3 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:62`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:63`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:73`](../../record/questions.d/QUESTION-303.md)
 
 ### [LIT-316](../../record/literature.d/LIT-316.md) — Unavailable
@@ -12710,7 +13056,7 @@ Efficacy of stimulus discrimination training for reducing unwanted memories in s
 
 2 citations in 2 files await a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-106.md:71`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:72`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:83`](../../record/questions.d/QUESTION-303.md)
 
 ### [LIT-3168](../../record/literature.d/LIT-3168.md) — Deferred
@@ -12719,7 +13065,7 @@ PTSD symptoms and overt attention to contextualized emotional faces: Evidence fr
 
 2 citations in 2 files await a look; 5 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:66`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:67`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:76`](../../record/questions.d/QUESTION-303.md)
 
 ### [LIT-3171](../../record/literature.d/LIT-3171.md) — Deferred
@@ -12728,7 +13074,7 @@ Hypervigilance and depression as predictors of eye tracking to ambiguous picture
 
 2 citations in 2 files await a look; 5 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:65`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:66`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:75`](../../record/questions.d/QUESTION-303.md)
 
 ### [LIT-3178](../../record/literature.d/LIT-3178.md) — Deferred
@@ -12737,7 +13083,7 @@ The impact of hypervigilance: Evidence for a forward feedback loop
 
 2 citations in 2 files await a look; 2 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:64`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:65`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:74`](../../record/questions.d/QUESTION-303.md)
 
 ### [LIT-3293](../../record/literature.d/LIT-3293.md) — Deferred
@@ -12766,6 +13112,15 @@ What is Structural Realism?
 
 - [`record/notes.d/NOTE-297.md:119`](../../record/notes.d/NOTE-297.md)
 - [`record/notes.d/NOTE-297.md:125`](../../record/notes.d/NOTE-297.md)
+
+### [LIT-3480](../../record/literature.d/LIT-3480.md) — Superseded
+
+Language and culture internalization for human-like autotelic AI
+
+2 citations in 1 file await a look.
+
+- [`record/theory.d/THEORY-2465.md:28`](../../record/theory.d/THEORY-2465.md)
+- [`record/theory.d/THEORY-2465.md:72`](../../record/theory.d/THEORY-2465.md)
 
 ### [LIT-377](../../record/literature.d/LIT-377.md) — Rejected
 
@@ -12987,7 +13342,7 @@ When does a pattern of coordination constitute an additional agent?
 
 What makes a will-organization the agent's own, rather than merely effective within it?
 
-2 citations in 2 files await a look; 23 other citations of it are acknowledged.
+2 citations in 2 files await a look; 22 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-1482.md:220`](../../record/notes.d/NOTE-1482.md)
 - [`record/theory.d/THEORY-483.md:106`](../../record/theory.d/THEORY-483.md)
@@ -12996,7 +13351,7 @@ What makes a will-organization the agent's own, rather than merely effective wit
 
 Can the integration that marks a will-organization as the agent's own be detected apart from the agent's own avowal that her commitments are hers?
 
-2 citations in 2 files await a look; 16 other citations of it are acknowledged.
+2 citations in 2 files await a look; 15 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-753.md:60`](../../record/claims.d/CLAIM-753.md)
 - [`record/syntheses.d/SYNTHESIS-117.md:96`](../../record/syntheses.d/SYNTHESIS-117.md)
@@ -13721,15 +14076,6 @@ Deep linear nets learn modes stage by stage
 - [`record/questions.d/QUESTION-305.md:18`](../../record/questions.d/QUESTION-305.md)
 - [`record/syntheses.d/SYNTHESIS-034.md:181`](../../record/syntheses.d/SYNTHESIS-034.md)
 
-### [THEORY-1979](../../record/theory.d/THEORY-1979.md) — Proposed
-
-Asset owners hold residual control rights
-
-2 citations in 2 files await a look; 15 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-670.md:218`](../../record/claims.d/CLAIM-670.md)
-- [`record/literature.d/LIT-2742.md:109`](../../record/literature.d/LIT-2742.md)
-
 ### [THEORY-1985](../../record/theory.d/THEORY-1985.md) — Proposed
 
 Integrate when one side's investment dominates
@@ -13865,14 +14211,32 @@ Layer balance sets rich versus lazy learning
 - [`record/literature.d/LIT-943.md:6`](../../record/literature.d/LIT-943.md)
 - [`record/literature.d/LIT-943.md:81`](../../record/literature.d/LIT-943.md)
 
+### [THEORY-2160](../../record/theory.d/THEORY-2160.md) — Proposed
+
+LLC plateaus divide training into stages
+
+2 citations in 2 files await a look; 25 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:214`](../leads/priority/medium.md)
+- [`record/syntheses.d/SYNTHESIS-120.md:184`](../../record/syntheses.d/SYNTHESIS-120.md)
+
 ### [THEORY-2277](../../record/theory.d/THEORY-2277.md) — Proposed
 
 PTSD delays first gaze to background context
 
 2 citations in 2 files await a look; 11 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:54`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:55`](../../record/leads.d/LEAD-106.md)
 - [`record/questions.d/QUESTION-303.md:64`](../../record/questions.d/QUESTION-303.md)
+
+### [THEORY-2313](../../record/theory.d/THEORY-2313.md) — Proposed
+
+Trained transformers bind tokens, then optimize in context
+
+2 citations in 2 files await a look; 10 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:185`](../leads/priority/medium.md)
+- [`record/claims.d/CLAIM-118.md:245`](../../record/claims.d/CLAIM-118.md)
 
 ### [THEORY-2315](../../record/theory.d/THEORY-2315.md) — Proposed
 
@@ -14045,15 +14409,6 @@ Total information gain of an adaptive experiment is a function of the design pol
 - [`record/literature.d/LIT-3509.md:10`](../../record/literature.d/LIT-3509.md)
 - [`record/literature.d/LIT-3509.md:56`](../../record/literature.d/LIT-3509.md)
 
-### [THEORY-2448](../../record/theory.d/THEORY-2448.md) — Proposed
-
-Autotelic agents stay near the goals their own experience affords, and internalizing language and culture can widen them
-
-2 citations in 1 file await a look; 5 other citations of it are acknowledged.
-
-- [`record/literature.d/LIT-3484.md:11`](../../record/literature.d/LIT-3484.md)
-- [`record/literature.d/LIT-3484.md:66`](../../record/literature.d/LIT-3484.md)
-
 ### [THEORY-2452](../../record/theory.d/THEORY-2452.md) — Proposed
 
 Sequential experimental design combines lookahead with feedback, and in linear-Gaussian models feedback adds nothing, so sequential and batch design coincide
@@ -14124,7 +14479,7 @@ Networked publics collapse audience boundaries
 2 citations in 2 files await a look; 17 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-196.md:227`](../../record/claims.d/CLAIM-196.md)
-- [`record/leads.d/LEAD-319.md:39`](../../record/leads.d/LEAD-319.md)
+- [`record/leads.d/LEAD-319.md:40`](../../record/leads.d/LEAD-319.md)
 
 ### [THEORY-440](../../record/theory.d/THEORY-440.md) — Proposed
 
@@ -14143,6 +14498,15 @@ Percepts enter cognition only when recoded
 
 - [`record/claims.d/CLAIM-341.md:25`](../../record/claims.d/CLAIM-341.md)
 - [`record/claims.d/CLAIM-341.md:153`](../../record/claims.d/CLAIM-341.md)
+
+### [THEORY-514](../../record/theory.d/THEORY-514.md) — Proposed
+
+Constraint closure doesn't single out organisms
+
+2 citations in 2 files await a look; 4 other citations of it are acknowledged.
+
+- [`record/leads.d/LEAD-393.md:55`](../../record/leads.d/LEAD-393.md)
+- [`record/literature.d/LIT-3540.md:45`](../../record/literature.d/LIT-3540.md)
 
 ### [THEORY-570](../../record/theory.d/THEORY-570.md) — Proposed
 
@@ -14265,14 +14629,6 @@ Light-speed craft → no global reading needed
 
 - [`record/decisions.d/ADR-059.md:57`](../../record/decisions.d/ADR-059.md)
 
-### [ARG-019](../../record/arguments.d/ARG-019.md) — Proposed
-
-Blackwell order → what receivers recover
-
-1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-115.md:42`](../../record/claims.d/CLAIM-115.md)
-
 ### [ARG-024](../../record/arguments.d/ARG-024.md) — Rejected
 
 Participant roles → relations change the act
@@ -14305,6 +14661,22 @@ Frank and Goodman → what receivers recover
 
 - [`record/claims.d/CLAIM-115.md:42`](../../record/claims.d/CLAIM-115.md)
 
+### [ARG-065](../../record/arguments.d/ARG-065.md) — Proposed
+
+Hidden dispositions → transport and will as one
+
+1 citation in 1 file awaits a look; 21 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:20`](../leads/priority/high.md)
+
+### [ARG-067](../../record/arguments.d/ARG-067.md) — Proposed
+
+Open-source successions → judging makes successor
+
+1 citation in 1 file awaits a look; 14 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:126`](../leads/priority/medium.md)
+
 ### [ARG-071](../../record/arguments.d/ARG-071.md) — Rejected
 
 Wells Fargo → answerability duty
@@ -14312,6 +14684,30 @@ Wells Fargo → answerability duty
 1 citation in 1 file awaits a look; 10 other citations of it are acknowledged.
 
 - [`record/arguments.d/ARG-265.md:61`](../../record/arguments.d/ARG-265.md)
+
+### [ARG-072](../../record/arguments.d/ARG-072.md) — Proposed
+
+Oscillator models → synchronization laboratory
+
+1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:49`](../leads/priority/high.md)
+
+### [ARG-079](../../record/arguments.d/ARG-079.md) — Proposed
+
+LoRA's frozen base → reader-turnover staleness
+
+1 citation in 1 file awaits a look; 6 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:127`](../leads/priority/medium.md)
+
+### [ARG-095](../../record/arguments.d/ARG-095.md) — Proposed
+
+Porn surveys, audits → heavy users set mainstream
+
+1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:85`](../leads/priority/medium.md)
 
 ### [ARG-107](../../record/arguments.d/ARG-107.md) — Proposed
 
@@ -14328,6 +14724,14 @@ Two-step acquisition → definition of learning
 1 citation in 1 file awaits a look; 2 other citations of it are acknowledged.
 
 - [`record/postmortems.d/POSTMORTEM-002.md:64`](../../record/postmortems.d/POSTMORTEM-002.md)
+
+### [ARG-124](../../record/arguments.d/ARG-124.md) — Proposed
+
+Contracting chains → forgetting is anchoring
+
+1 citation in 1 file awaits a look; 13 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:144`](../leads/priority/medium.md)
 
 ### [ARG-156](../../record/arguments.d/ARG-156.md) — Proposed
 
@@ -14351,7 +14755,7 @@ Split brain → compartmented workspace access
 
 1 citation in 1 file awaits a look; 4 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-112.md:76`](../../record/leads.d/LEAD-112.md)
+- [`record/leads.d/LEAD-112.md:77`](../../record/leads.d/LEAD-112.md)
 
 ### [ARG-207](../../record/arguments.d/ARG-207.md) — Proposed
 
@@ -14369,14 +14773,6 @@ Davies–Pfenning checking → typed specification
 
 - [`record/claims.d/CLAIM-974.md:84`](../../record/claims.d/CLAIM-974.md)
 
-### [ARG-243](../../record/arguments.d/ARG-243.md) — Proposed
-
-Sanction-lift test → standing limits optimizing
-
-1 citation in 1 file awaits a look; 6 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1322.md:116`](../../record/claims.d/CLAIM-1322.md)
-
 ### [ARG-245](../../record/arguments.d/ARG-245.md) — Proposed
 
 Kolmogorov's problems → typed specification
@@ -14384,6 +14780,14 @@ Kolmogorov's problems → typed specification
 1 citation in 1 file awaits a look; 6 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-949.md:302`](../../record/claims.d/CLAIM-949.md)
+
+### [ARG-266](../../record/arguments.d/ARG-266.md) — Rejected
+
+The record's grammar census, as an existence case, shows delegation widening its owner's governance
+
+1 citation in 1 file awaits a look; 8 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:187`](../leads/priority/medium.md)
 
 ### [ARG-269](../../record/arguments.d/ARG-269.md) — Proposed
 
@@ -14473,6 +14877,14 @@ The nitroplast (UCYN-A)
 
 - [`record/theory.d/THEORY-1049.md:130`](../../record/theory.d/THEORY-1049.md)
 
+### [CASE-168](../../record/cases.d/CASE-168.md) — Proposed
+
+Monocercomonoides
+
+1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:59`](../leads/priority/high.md)
+
 ### [CASE-200](../../record/cases.d/CASE-200.md) — Proposed
 
 A transition reached by carry-over
@@ -14497,21 +14909,13 @@ Supply placement in a branching assembly model
 
 - [`record/cases.d/CASE-374.md:100`](../../record/cases.d/CASE-374.md)
 
-### [CASE-220](../../record/cases.d/CASE-220.md) — Proposed
-
-Factorial assembly: routing and stabilization
-
-1 citation in 1 file awaits a look; 20 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-969.md:79`](../../record/claims.d/CLAIM-969.md)
-
 ### [CASE-221](../../record/cases.d/CASE-221.md) — Proposed
 
 Majority cycle and the chair's agenda
 
 1 citation in 1 file awaits a look; 22 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-123.md:58`](../../record/leads.d/LEAD-123.md)
+- [`record/leads.d/LEAD-123.md:67`](../../record/leads.d/LEAD-123.md)
 
 ### [CASE-225](../../record/cases.d/CASE-225.md) — Proposed
 
@@ -14527,7 +14931,7 @@ Anti-phase mode kept by a decaying capacity
 
 1 citation in 1 file awaits a look; 56 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-053.md:57`](../../record/leads.d/LEAD-053.md)
+- [`record/leads.d/LEAD-053.md:66`](../../record/leads.d/LEAD-053.md)
 
 ### [CASE-228](../../record/cases.d/CASE-228.md) — Proposed
 
@@ -14537,6 +14941,14 @@ Reporting breaches of an hours cap
 
 - [`record/questions.d/QUESTION-441.md:88`](../../record/questions.d/QUESTION-441.md)
 
+### [CASE-234](../../record/cases.d/CASE-234.md) — Proposed
+
+Character LoRA break-even across model generations
+
+1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:64`](../leads/priority/high.md)
+
 ### [CASE-238](../../record/cases.d/CASE-238.md) — Proposed
 
 The fail-safe relay
@@ -14544,14 +14956,6 @@ The fail-safe relay
 1 citation in 1 file awaits a look; 10 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-091.md:326`](../../record/syntheses.d/SYNTHESIS-091.md)
-
-### [CASE-239](../../record/cases.d/CASE-239.md) — Proposed
-
-Forager learning its own failure criteria
-
-1 citation in 1 file awaits a look; 50 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-648.md:129`](../../record/claims.d/CLAIM-648.md)
 
 ### [CASE-242](../../record/cases.d/CASE-242.md) — Proposed
 
@@ -14577,13 +14981,21 @@ Exit-driven drift toy
 
 - [`record/claims.d/CLAIM-657.md:149`](../../record/claims.d/CLAIM-657.md)
 
-### [CASE-253](../../record/cases.d/CASE-253.md) — Proposed
+### [CASE-251](../../record/cases.d/CASE-251.md) — Proposed
 
-Governed schema adaptation
+Curation completeness study
 
-1 citation in 1 file awaits a look; 44 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 18 other citations of it are acknowledged.
 
-- [`record/notes.d/NOTE-1717.md:116`](../../record/notes.d/NOTE-1717.md)
+- [`docs/leads/priority/high.md:13`](../leads/priority/high.md)
+
+### [CASE-254](../../record/cases.d/CASE-254.md) — Proposed
+
+One surface failure, several hidden causes
+
+1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:16`](../leads/priority/medium.md)
 
 ### [CASE-255](../../record/cases.d/CASE-255.md) — Proposed
 
@@ -14593,21 +15005,45 @@ Procedure improvement across generations
 
 - [`record/questions.d/QUESTION-388.md:197`](../../record/questions.d/QUESTION-388.md)
 
-### [CASE-274](../../record/cases.d/CASE-274.md) — Proposed
+### [CASE-269](../../record/cases.d/CASE-269.md) — Proposed
 
-Forgetting of synthetic facts in transformers
+Field testbed: kink, vortices and mediator
 
-1 citation in 1 file awaits a look; 31 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 14 other citations of it are acknowledged.
 
-- [`record/syntheses.d/SYNTHESIS-097.md:84`](../../record/syntheses.d/SYNTHESIS-097.md)
+- [`docs/leads/priority/medium.md:37`](../leads/priority/medium.md)
 
-### [CASE-290](../../record/cases.d/CASE-290.md) — Proposed
+### [CASE-272](../../record/cases.d/CASE-272.md) — Proposed
 
-Decomposing a fall in complaints
+Modular-addition transformers over checkpoints
 
-1 citation in 1 file awaits a look; 18 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 21 other citations of it are acknowledged.
 
-- [`record/syntheses.d/SYNTHESIS-056.md:565`](../../record/syntheses.d/SYNTHESIS-056.md)
+- [`docs/leads/priority/high.md:68`](../leads/priority/high.md)
+
+### [CASE-275](../../record/cases.d/CASE-275.md) — Proposed
+
+Suppressing one of two learned transformations
+
+1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:51`](../leads/priority/medium.md)
+
+### [CASE-285](../../record/cases.d/CASE-285.md) — Proposed
+
+Oversight against speed of irreversibility
+
+1 citation in 1 file awaits a look; 42 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:35`](../leads/priority/high.md)
+
+### [CASE-296](../../record/cases.d/CASE-296.md) — Proposed
+
+Genres and audiences found by engagement
+
+1 citation in 1 file awaits a look; 36 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:21`](../leads/priority/medium.md)
 
 ### [CASE-330](../../record/cases.d/CASE-330.md) — Proposed
 
@@ -14721,6 +15157,14 @@ Family policing under a protective mandate
 
 - [`record/theory.d/THEORY-2366.md:80`](../../record/theory.d/THEORY-2366.md)
 
+### [CASE-453](../../record/cases.d/CASE-453.md) — Proposed
+
+A proposed scheme merge that the record had already rejected, caught at filing by the decision that rejected it
+
+1 citation in 1 file awaits a look; 3 other citations of it are acknowledged.
+
+- [`record/notes.d/NOTE-2449.md:123`](../../record/notes.d/NOTE-2449.md)
+
 ### [CLAIM-010](../../record/claims.d/CLAIM-010.md) — Rejected
 
 Every control system has a will
@@ -14744,6 +15188,14 @@ Translation reconstructs the situation of saying
 1 citation in 1 file awaits a look; 12 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-057.md:340`](../../record/decisions.d/ADR-057.md)
+
+### [CLAIM-084](../../record/claims.d/CLAIM-084.md) — Proposed
+
+Measure frame retention, not lexical similarity
+
+1 citation in 1 file awaits a look; 34 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:65`](../leads/priority/high.md)
 
 ### [CLAIM-096](../../record/claims.d/CLAIM-096.md) — Deferred
 
@@ -14775,7 +15227,7 @@ Revisable safeguards relocate the trade-off
 
 1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-180.md:80`](../../record/leads.d/LEAD-180.md)
+- [`record/leads.d/LEAD-180.md:88`](../../record/leads.d/LEAD-180.md)
 
 ### [CLAIM-1028](../../record/claims.d/CLAIM-1028.md) — Proposed
 
@@ -14785,6 +15237,14 @@ Reliability without grounding is not knowledge
 
 - [`record/syntheses.d/SYNTHESIS-030.md:364`](../../record/syntheses.d/SYNTHESIS-030.md)
 
+### [CLAIM-1034](../../record/claims.d/CLAIM-1034.md) — Proposed
+
+Diversity accurately measures richness
+
+1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:17`](../leads/priority/low.md)
+
 ### [CLAIM-1044](../../record/claims.d/CLAIM-1044.md) — Proposed
 
 A self is coupled dispositions, not perspectives
@@ -14792,14 +15252,6 @@ A self is coupled dispositions, not perspectives
 1 citation in 1 file awaits a look; 13 other citations of it are acknowledged.
 
 - [`record/terms.d/TERM-165.md:29`](../../record/terms.d/TERM-165.md)
-
-### [CLAIM-1045](../../record/claims.d/CLAIM-1045.md) — Proposed
-
-Migration leaves no plurality–ecosystem divide
-
-1 citation in 1 file awaits a look; 3 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-1172.md:68`](../../record/claims.d/CLAIM-1172.md)
 
 ### [CLAIM-1050](../../record/claims.d/CLAIM-1050.md) — Proposed
 
@@ -14831,7 +15283,7 @@ Revisable safeguards beat fixed role-limited audit
 
 1 citation in 1 file awaits a look; 10 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-180.md:80`](../../record/leads.d/LEAD-180.md)
+- [`record/leads.d/LEAD-180.md:88`](../../record/leads.d/LEAD-180.md)
 
 ### [CLAIM-1100](../../record/claims.d/CLAIM-1100.md) — Proposed
 
@@ -14887,7 +15339,15 @@ Suppressing standing wrongs beyond the harm
 
 1 citation in 1 file awaits a look; 24 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-097.md:73`](../../record/leads.d/LEAD-097.md)
+- [`record/leads.d/LEAD-097.md:82`](../../record/leads.d/LEAD-097.md)
+
+### [CLAIM-1169](../../record/claims.d/CLAIM-1169.md) — Proposed
+
+Reversion test separates only in redesigned arm
+
+1 citation in 1 file awaits a look; 25 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:28`](../leads/priority/low.md)
 
 ### [CLAIM-1172](../../record/claims.d/CLAIM-1172.md) — Proposed
 
@@ -14911,7 +15371,7 @@ Standing matters only through harm
 
 1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-097.md:75`](../../record/leads.d/LEAD-097.md)
+- [`record/leads.d/LEAD-097.md:84`](../../record/leads.d/LEAD-097.md)
 
 ### [CLAIM-1196](../../record/claims.d/CLAIM-1196.md) — Proposed
 
@@ -14969,14 +15429,6 @@ Conservative theories can fall short of themselves
 
 - [`record/syntheses.d/SYNTHESIS-100.md:950`](../../record/syntheses.d/SYNTHESIS-100.md)
 
-### [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Proposed
-
-Standing constrains what an agent may optimize
-
-1 citation in 1 file awaits a look; 39 other citations of it are acknowledged.
-
-- [`record/distinctions.d/DISTINCTION-002.md:79`](../../record/distinctions.d/DISTINCTION-002.md)
-
 ### [CLAIM-1268](../../record/claims.d/CLAIM-1268.md) — Proposed
 
 Monitoring can produce the conformity it records
@@ -15024,6 +15476,14 @@ Exploitation can reveal tacit expectations
 1 citation in 1 file awaits a look; 8 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1317.md:62`](../../record/claims.d/CLAIM-1317.md)
+
+### [CLAIM-1322](../../record/claims.d/CLAIM-1322.md) — Proposed
+
+Sociopathy: legibility without standing
+
+1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:20`](../leads/priority/low.md)
 
 ### [CLAIM-1343](../../record/claims.d/CLAIM-1343.md) — Proposed
 
@@ -15113,6 +15573,14 @@ Who pays the cognitive load of making something legible is an allocation, and an
 
 - [`record/claims.d/CLAIM-1409.md:75`](../../record/claims.d/CLAIM-1409.md)
 
+### [CLAIM-1418](../../record/claims.d/CLAIM-1418.md) — Proposed
+
+Unconscious access is the same content in a format flexible consumers cannot read
+
+1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:173`](../leads/priority/medium.md)
+
 ### [CLAIM-1419](../../record/claims.d/CLAIM-1419.md) — Proposed
 
 A sycophantic dyad makes the user's own frame its attractor
@@ -15129,6 +15597,14 @@ Luria keeps apart what misaligned institutions couple
 
 - [`record/questions.d/QUESTION-545.md:43`](../../record/questions.d/QUESTION-545.md)
 
+### [CLAIM-1430](../../record/claims.d/CLAIM-1430.md) — Proposed
+
+Revealed demand fails as alignment evidence once shaped
+
+1 citation in 1 file awaits a look; 22 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:182`](../leads/priority/medium.md)
+
 ### [CLAIM-1434](../../record/claims.d/CLAIM-1434.md) — Proposed
 
 A sycophantic chatbot withholds the other's eyes that apophany has lost
@@ -15137,14 +15613,6 @@ A sycophantic chatbot withholds the other's eyes that apophany has lost
 
 - [`record/claims.d/CLAIM-1354.md:89`](../../record/claims.d/CLAIM-1354.md)
 
-### [CLAIM-1435](../../record/claims.d/CLAIM-1435.md) — Proposed
-
-A self can be contextual: pairwise-consistent roles with no global presentation
-
-1 citation in 1 file awaits a look; 9 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-196.md:229`](../../record/claims.d/CLAIM-196.md)
-
 ### [CLAIM-1437](../../record/claims.d/CLAIM-1437.md) — Proposed
 
 Emotion communicates affect to the grantor
@@ -15152,6 +15620,22 @@ Emotion communicates affect to the grantor
 1 citation in 1 file awaits a look; 33 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1262.md:109`](../../record/claims.d/CLAIM-1262.md)
+
+### [CLAIM-1449](../../record/claims.d/CLAIM-1449.md) — Proposed
+
+Delegating a record's upkeep can widen its governance
+
+1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:187`](../leads/priority/medium.md)
+
+### [CLAIM-1453](../../record/claims.d/CLAIM-1453.md) — Proposed
+
+A platform for institutional alignment must govern development
+
+1 citation in 1 file awaits a look; 19 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:26`](../leads/priority/low.md)
 
 ### [CLAIM-1465](../../record/claims.d/CLAIM-1465.md) — Proposed
 
@@ -15168,14 +15652,6 @@ Affective integration may help individuate a composite agent
 1 citation in 1 file awaits a look; 2 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1474.md:139`](../../record/claims.d/CLAIM-1474.md)
-
-### [CLAIM-147](../../record/claims.d/CLAIM-147.md) — Proposed
-
-Trope as transforms around a preserved core
-
-1 citation in 1 file awaits a look; 44 other citations of it are acknowledged.
-
-- [`record/theory.d/THEORY-167.md:37`](../../record/theory.d/THEORY-167.md)
 
 ### [CLAIM-1471](../../record/claims.d/CLAIM-1471.md) — Proposed
 
@@ -15217,13 +15693,13 @@ Problem-monitor silence confounds three states
 
 - [`record/claims.d/CLAIM-1489.md:119`](../../record/claims.d/CLAIM-1489.md)
 
-### [CLAIM-158](../../record/claims.d/CLAIM-158.md) — Proposed
+### [CLAIM-1579](../../record/claims.d/CLAIM-1579.md) — Proposed
 
-"Who drives?" answers form a spectrum
+Low error should be measured in utility, not distribution
 
-1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 12 other citations of it are acknowledged.
 
-- [`record/questions.d/QUESTION-063.md:57`](../../record/questions.d/QUESTION-063.md)
+- [`docs/leads/priority/medium.md:210`](../leads/priority/medium.md)
 
 ### [CLAIM-1581](../../record/claims.d/CLAIM-1581.md) — Proposed
 
@@ -15345,13 +15821,13 @@ A transfer of care to a more competent carer can lose a good the relationship's 
 
 - [`record/theory.d/THEORY-2376.md:70`](../../record/theory.d/THEORY-2376.md)
 
-### [CLAIM-217](../../record/claims.d/CLAIM-217.md) — Proposed
+### [CLAIM-1777](../../record/claims.d/CLAIM-1777.md) — Proposed
 
-Competent uptake as the standard of sufficiency
+Making the governing configuration a state with its own input channels separates controlling an organization from controlling the relationships through which it can be controlled, and an organization can gain the first while losing the second
 
-1 citation in 1 file awaits a look; 74 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 4 other citations of it are acknowledged.
 
-- [`record/claims.d/CLAIM-139.md:41`](../../record/claims.d/CLAIM-139.md)
+- [`docs/leads/priority/medium.md:202`](../leads/priority/medium.md)
 
 ### [CLAIM-224](../../record/claims.d/CLAIM-224.md) — Proposed
 
@@ -15361,6 +15837,14 @@ Translation always changes the act's relations
 
 - [`record/claims.d/CLAIM-221.md:27`](../../record/claims.d/CLAIM-221.md)
 
+### [CLAIM-228](../../record/claims.d/CLAIM-228.md) — Proposed
+
+Procedure-level D_obs is informative
+
+1 citation in 1 file awaits a look; 78 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:16`](../leads/priority/high.md)
+
 ### [CLAIM-246](../../record/claims.d/CLAIM-246.md) — Rejected
 
 Kind-sharing is blind to which is the source
@@ -15369,13 +15853,29 @@ Kind-sharing is blind to which is the source
 
 - [`record/terms.d/TERM-084.md:56`](../../record/terms.d/TERM-084.md)
 
-### [CLAIM-262](../../record/claims.d/CLAIM-262.md) — Proposed
+### [CLAIM-251](../../record/claims.d/CLAIM-251.md) — Proposed
 
-Discrete and continuous regime change both occur
+Answerability change is not a change of cover
 
-1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 37 other citations of it are acknowledged.
 
-- [`record/cases.d/CASE-074.md:105`](../../record/cases.d/CASE-074.md)
+- [`docs/leads/priority/medium.md:72`](../leads/priority/medium.md)
+
+### [CLAIM-285](../../record/claims.d/CLAIM-285.md) — Proposed
+
+Policy-based rewards make delegation do work
+
+1 citation in 1 file awaits a look; 66 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:130`](../leads/priority/medium.md)
+
+### [CLAIM-367](../../record/claims.d/CLAIM-367.md) — Proposed
+
+Training regulation belongs to the unit governed
+
+1 citation in 1 file awaits a look; 88 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:67`](../leads/priority/medium.md)
 
 ### [CLAIM-396](../../record/claims.d/CLAIM-396.md) — Proposed
 
@@ -15425,6 +15925,22 @@ Outside conflict makes extremes prototypical
 
 - [`record/theory.d/THEORY-1114.md:37`](../../record/theory.d/THEORY-1114.md)
 
+### [CLAIM-500](../../record/claims.d/CLAIM-500.md) — Proposed
+
+Governance-induced frustration is not idle
+
+1 citation in 1 file awaits a look; 35 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:42`](../leads/priority/high.md)
+
+### [CLAIM-510](../../record/claims.d/CLAIM-510.md) — Proposed
+
+Measurement can establish correspondence
+
+1 citation in 1 file awaits a look; 24 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:110`](../leads/priority/medium.md)
+
 ### [CLAIM-541](../../record/claims.d/CLAIM-541.md) — Proposed
 
 Wu-wei as well-placed control
@@ -15433,13 +15949,21 @@ Wu-wei as well-placed control
 
 - [`record/retrospectives.d/RETRO-005.md:89`](../../record/retrospectives.d/RETRO-005.md)
 
-### [CLAIM-603](../../record/claims.d/CLAIM-603.md) — Proposed
+### [CLAIM-616](../../record/claims.d/CLAIM-616.md) — Proposed
 
-The supply, not the loss, decides dependency
+Synchronization as organizational laboratory
 
-1 citation in 1 file awaits a look; 186 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 52 other citations of it are acknowledged.
 
-- [`record/syntheses.d/SYNTHESIS-117.md:102`](../../record/syntheses.d/SYNTHESIS-117.md)
+- [`docs/leads/priority/high.md:49`](../leads/priority/high.md)
+
+### [CLAIM-617](../../record/claims.d/CLAIM-617.md) — Proposed
+
+Judging succession helps make succession
+
+1 citation in 1 file awaits a look; 41 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:126`](../leads/priority/medium.md)
 
 ### [CLAIM-627](../../record/claims.d/CLAIM-627.md) — Proposed
 
@@ -15448,6 +15972,14 @@ Jurisdiction partly settles concept compatibility
 1 citation in 1 file awaits a look; 32 other citations of it are acknowledged.
 
 - [`record/questions.d/QUESTION-297.md:26`](../../record/questions.d/QUESTION-297.md)
+
+### [CLAIM-637](../../record/claims.d/CLAIM-637.md) — Proposed
+
+Kernel fit runs in the garbling direction
+
+1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:16`](../leads/priority/high.md)
 
 ### [CLAIM-645](../../record/claims.d/CLAIM-645.md) — Proposed
 
@@ -15463,7 +15995,7 @@ Bickhard gives debugging an endogenous norm
 
 1 citation in 1 file awaits a look; 55 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-018.md:58`](../../record/leads.d/LEAD-018.md)
+- [`record/leads.d/LEAD-018.md:59`](../../record/leads.d/LEAD-018.md)
 
 ### [CLAIM-650](../../record/claims.d/CLAIM-650.md) — Proposed
 
@@ -15471,7 +16003,7 @@ A designed alarm's content can be false
 
 1 citation in 1 file awaits a look; 33 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-018.md:55`](../../record/leads.d/LEAD-018.md)
+- [`record/leads.d/LEAD-018.md:56`](../../record/leads.d/LEAD-018.md)
 
 ### [CLAIM-655](../../record/claims.d/CLAIM-655.md) — Proposed
 
@@ -15487,7 +16019,7 @@ Microchimerism: separation unfinished at birth
 
 1 citation in 1 file awaits a look; 31 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-051.md:67`](../../record/leads.d/LEAD-051.md)
+- [`record/leads.d/LEAD-051.md:76`](../../record/leads.d/LEAD-051.md)
 
 ### [CLAIM-660](../../record/claims.d/CLAIM-660.md) — Proposed
 
@@ -15496,6 +16028,22 @@ Parasite control is not intentional agency
 1 citation in 1 file awaits a look; 24 other citations of it are acknowledged.
 
 - [`record/syntheses.d/SYNTHESIS-054.md:510`](../../record/syntheses.d/SYNTHESIS-054.md)
+
+### [CLAIM-665](../../record/claims.d/CLAIM-665.md) — Proposed
+
+On routine tasks governance only adds cost
+
+1 citation in 1 file awaits a look; 21 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:44`](../leads/priority/high.md)
+
+### [CLAIM-667](../../record/claims.d/CLAIM-667.md) — Proposed
+
+Governed schema change helps where categories fail
+
+1 citation in 1 file awaits a look; 57 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:191`](../leads/priority/medium.md)
 
 ### [CLAIM-670](../../record/claims.d/CLAIM-670.md) — Proposed
 
@@ -15513,13 +16061,21 @@ Judged worth licenses cultivation, not coercion
 
 - [`record/theory.d/THEORY-2001.md:58`](../../record/theory.d/THEORY-2001.md)
 
+### [CLAIM-685](../../record/claims.d/CLAIM-685.md) — Proposed
+
+Self-revision beats monitoring when standards fail
+
+1 citation in 1 file awaits a look; 44 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:84`](../leads/priority/medium.md)
+
 ### [CLAIM-690](../../record/claims.d/CLAIM-690.md) — Proposed
 
 Control of terms sorts dependence, not magnitude
 
 1 citation in 1 file awaits a look; 118 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-133.md:80`](../../record/leads.d/LEAD-133.md)
+- [`record/leads.d/LEAD-133.md:81`](../../record/leads.d/LEAD-133.md)
 
 ### [CLAIM-698](../../record/claims.d/CLAIM-698.md) — Proposed
 
@@ -15528,30 +16084,6 @@ Wave mathematics applies to learning systems
 1 citation in 1 file awaits a look; 33 other citations of it are acknowledged.
 
 - [`record/terms.d/TERM-118.md:231`](../../record/terms.d/TERM-118.md)
-
-### [CLAIM-699](../../record/claims.d/CLAIM-699.md) — Proposed
-
-Recognition cost fixes the training–search trade
-
-1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
-
-- [`record/leads.d/LEAD-013.md:30`](../../record/leads.d/LEAD-013.md)
-
-### [CLAIM-704](../../record/claims.d/CLAIM-704.md) — Proposed
-
-Under overload, scheduling distributes rights
-
-1 citation in 1 file awaits a look; 14 other citations of it are acknowledged.
-
-- [`record/syntheses.d/SYNTHESIS-056.md:564`](../../record/syntheses.d/SYNTHESIS-056.md)
-
-### [CLAIM-705](../../record/claims.d/CLAIM-705.md) — Proposed
-
-Overload caps timely challenges at μ/λ
-
-1 citation in 1 file awaits a look; 64 other citations of it are acknowledged.
-
-- [`record/syntheses.d/SYNTHESIS-056.md:564`](../../record/syntheses.d/SYNTHESIS-056.md)
 
 ### [CLAIM-706](../../record/claims.d/CLAIM-706.md) — Proposed
 
@@ -15577,6 +16109,14 @@ Equal wrongdoing is not equal power
 
 - [`record/arguments.d/ARG-113.md:20`](../../record/arguments.d/ARG-113.md)
 
+### [CLAIM-710](../../record/claims.d/CLAIM-710.md) — Proposed
+
+Removing friction can remove interruptibility
+
+1 citation in 1 file awaits a look; 108 other citations of it are acknowledged.
+
+- [`docs/leads/priority/high.md:35`](../leads/priority/high.md)
+
 ### [CLAIM-714](../../record/claims.d/CLAIM-714.md) — Proposed
 
 Self-made incapacity does not excuse
@@ -15584,6 +16124,14 @@ Self-made incapacity does not excuse
 1 citation in 1 file awaits a look; 31 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-1322.md:123`](../../record/claims.d/CLAIM-1322.md)
+
+### [CLAIM-721](../../record/claims.d/CLAIM-721.md) — Proposed
+
+Competence restrictions confirm themselves
+
+1 citation in 1 file awaits a look; 74 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:66`](../leads/priority/medium.md)
 
 ### [CLAIM-722](../../record/claims.d/CLAIM-722.md) — Proposed
 
@@ -15600,6 +16148,14 @@ Arranged wrongs: true accusation vindicates none
 1 citation in 1 file awaits a look; 50 other citations of it are acknowledged.
 
 - [`record/terms.d/TERM-127.md:185`](../../record/terms.d/TERM-127.md)
+
+### [CLAIM-728](../../record/claims.d/CLAIM-728.md) — Proposed
+
+Residual control leaves terms at discretion
+
+1 citation in 1 file awaits a look; 78 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:23`](../leads/priority/low.md)
 
 ### [CLAIM-737](../../record/claims.d/CLAIM-737.md) — Proposed
 
@@ -15641,13 +16197,21 @@ Identifiability and localization come apart
 
 - [`record/syntheses.d/SYNTHESIS-105.md:146`](../../record/syntheses.d/SYNTHESIS-105.md)
 
-### [CLAIM-772](../../record/claims.d/CLAIM-772.md) — Proposed
+### [CLAIM-766](../../record/claims.d/CLAIM-766.md) — Proposed
 
-Forgetting and anchoring are one contraction
+Equal sharing: joint motive, conspicuous content
 
-1 citation in 1 file awaits a look; 79 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 4 other citations of it are acknowledged.
 
-- [`record/retrospectives.d/RETRO-006.md:71`](../../record/retrospectives.d/RETRO-006.md)
+- [`docs/leads/priority/medium.md:138`](../leads/priority/medium.md)
+
+### [CLAIM-773](../../record/claims.d/CLAIM-773.md) — Proposed
+
+Drift splits by how each feature is copied
+
+1 citation in 1 file awaits a look; 34 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:143`](../leads/priority/medium.md)
 
 ### [CLAIM-774](../../record/claims.d/CLAIM-774.md) — Proposed
 
@@ -15657,6 +16221,30 @@ Spectral descent learns weakest modes first
 
 - [`record/syntheses.d/SYNTHESIS-034.md:176`](../../record/syntheses.d/SYNTHESIS-034.md)
 
+### [CLAIM-776](../../record/claims.d/CLAIM-776.md) — Proposed
+
+Most original ideas are most fragile until coded
+
+1 citation in 1 file awaits a look; 8 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:143`](../leads/priority/medium.md)
+
+### [CLAIM-777](../../record/claims.d/CLAIM-777.md) — Proposed
+
+Drift grows hyperbolically with arrival/anchoring
+
+1 citation in 1 file awaits a look; 14 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:143`](../leads/priority/medium.md)
+
+### [CLAIM-778](../../record/claims.d/CLAIM-778.md) — Proposed
+
+An entry's local freedoms narrow like a prior
+
+1 citation in 1 file awaits a look; 36 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:139`](../leads/priority/medium.md)
+
 ### [CLAIM-779](../../record/claims.d/CLAIM-779.md) — Proposed
 
 Only exact copying keeps a feature's start
@@ -15664,6 +16252,14 @@ Only exact copying keeps a feature's start
 1 citation in 1 file awaits a look; 30 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-783.md:92`](../../record/claims.d/CLAIM-783.md)
+
+### [CLAIM-782](../../record/claims.d/CLAIM-782.md) — Proposed
+
+Slowing vs anchoring turns on drift's clock
+
+1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:143`](../leads/priority/medium.md)
 
 ### [CLAIM-787](../../record/claims.d/CLAIM-787.md) — Proposed
 
@@ -15697,6 +16293,14 @@ Separation, decodability, detectability differ
 
 - [`record/syntheses.d/SYNTHESIS-030.md:362`](../../record/syntheses.d/SYNTHESIS-030.md)
 
+### [CLAIM-812](../../record/claims.d/CLAIM-812.md) — Proposed
+
+Sloppiness and strata meet twice, part once
+
+1 citation in 1 file awaits a look; 46 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:146`](../leads/priority/medium.md)
+
 ### [CLAIM-837](../../record/claims.d/CLAIM-837.md) — Proposed
 
 Active features hide in the noise bulk
@@ -15728,6 +16332,14 @@ Share-dependent advantage counts as independent
 1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-342.md:355`](../../record/claims.d/CLAIM-342.md)
+
+### [CLAIM-890](../../record/claims.d/CLAIM-890.md) — Proposed
+
+Existing theories give Northstar's difference
+
+1 citation in 1 file awaits a look; 16 other citations of it are acknowledged.
+
+- [`record/decisions.d/ADR-172.md:83`](../../record/decisions.d/ADR-172.md)
 
 ### [CLAIM-919](../../record/claims.d/CLAIM-919.md) — Proposed
 
@@ -15775,7 +16387,7 @@ Committor can rank a nucleus above a trap
 
 1 citation in 1 file awaits a look; 3 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-116.md:55`](../../record/leads.d/LEAD-116.md)
+- [`record/leads.d/LEAD-116.md:66`](../../record/leads.d/LEAD-116.md)
 
 ### [CLAIM-977](../../record/claims.d/CLAIM-977.md) — Proposed
 
@@ -15809,6 +16421,30 @@ How a norm arose, whether it binds and whether it is effective are three questio
 
 - [`record/claims.d/CLAIM-1699.md:64`](../../record/claims.d/CLAIM-1699.md)
 
+### [LEAD-171](../../record/leads.d/LEAD-171.md) — Done
+
+Write a threshold version of the crowding-out model
+
+1 citation in 1 file awaits a look.
+
+- [`docs/leads/priority/medium.md:115`](../leads/priority/medium.md)
+
+### [LEAD-202](../../record/leads.d/LEAD-202.md) — Done
+
+Read the μP, depth-scaling and modular papers registered on 2026-11-20, to test the three claims that relate the record's rate and drift results to them: the order of learning under spectral steepest descent, residual depth scaling as a choice of drift kind, and parameterization as an allocation of rates among modules
+
+1 citation in 1 file awaits a look.
+
+- [`docs/leads/priority/medium.md:141`](../leads/priority/medium.md)
+
+### [LEAD-205](../../record/leads.d/LEAD-205.md) — Done
+
+Read the two semicontraction papers, to see whether contraction with respect to a seminorm states in one theory what the record puts together from Markov retention and partial contraction, and whether its conditions say which features a restatement conserves
+
+1 citation in 1 file awaits a look.
+
+- [`docs/leads/priority/medium.md:144`](../leads/priority/medium.md)
+
 ### [LIT-070](../../record/literature.d/LIT-070.md) — Unavailable
 
 Dynamics of collectives with opinionated agents: The case of scrambling connectivity
@@ -15832,6 +16468,14 @@ Epistemic Injustice: Power and the Ethics of Knowing
 1 citation in 1 file awaits a look; 43 other citations of it are acknowledged.
 
 - [`record/decisions.d/ADR-069.md:81`](../../record/decisions.d/ADR-069.md)
+
+### [LIT-1030](../../record/literature.d/LIT-1030.md) — Unfetched
+
+Experimental probes of autopoietic self-maintenance
+
+1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
+
+- [`record/literature.d/LIT-3532.md:45`](../../record/literature.d/LIT-3532.md)
 
 ### [LIT-108](../../record/literature.d/LIT-108.md) — Unavailable
 
@@ -16057,6 +16701,14 @@ Engineering a Safer World: Systems Thinking Applied to Safety
 
 - [`record/questions.d/QUESTION-278.md:92`](../../record/questions.d/QUESTION-278.md)
 
+### [LIT-1638](../../record/literature.d/LIT-1638.md) — Unfetched
+
+Geometric singular perturbation theory for ordinary differential equations
+
+1 citation in 1 file awaits a look; 14 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:142`](../leads/priority/medium.md)
+
 ### [LIT-1657](../../record/literature.d/LIT-1657.md) — Unavailable
 
 Meeting the Universe Halfway: Quantum Physics and the Entanglement of Matter and Meaning
@@ -16225,6 +16877,14 @@ Psychological Need Thwarting in the Sport Context: Assessing the Darker Side of 
 
 - [`record/notes.d/NOTE-1533.md:148`](../../record/notes.d/NOTE-1533.md)
 
+### [LIT-1994](../../record/literature.d/LIT-1994.md) — Unavailable
+
+Effortless Action: Wu-wei as Conceptual Metaphor and Spiritual Ideal in Early China
+
+1 citation in 1 file awaits a look; 9 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:16`](../leads/priority/low.md)
+
 ### [LIT-201](../../record/literature.d/LIT-201.md) — Unavailable
 
 Alternative formulations of multilevel selection
@@ -16240,6 +16900,14 @@ Defending Informational Structural Realism: The View of Alternatives
 1 citation in 1 file awaits a look; 15 other citations of it are acknowledged.
 
 - [`record/notes.d/NOTE-297.md:133`](../../record/notes.d/NOTE-297.md)
+
+### [LIT-2243](../../record/literature.d/LIT-2243.md) — Deferred
+
+Institutional Ecology, `Translations' and Boundary Objects: Amateurs and Professionals in Berkeley's Museum of Vertebrate Zoology, 1907-39
+
+1 citation in 1 file awaits a look; 5 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:18`](../leads/priority/low.md)
 
 ### [LIT-2669](../../record/literature.d/LIT-2669.md) — Unavailable
 
@@ -16353,6 +17021,22 @@ A Natural History of Human Thinking
 
 - [`record/theory.d/THEORY-2106.md:31`](../../record/theory.d/THEORY-2106.md)
 
+### [LIT-2949](../../record/literature.d/LIT-2949.md) — Unfetched
+
+On hyperbolic discounting and uncertain hazard rates
+
+1 citation in 1 file awaits a look; 10 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:13`](../leads/priority/low.md)
+
+### [LIT-2954](../../record/literature.d/LIT-2954.md) — Unfetched
+
+Dynamics on Ultrametric Spaces
+
+1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:13`](../leads/priority/low.md)
+
 ### [LIT-2969](../../record/literature.d/LIT-2969.md) — Unfetched
 
 Ordering, metastability and phase transitions in two-dimensional systems
@@ -16415,7 +17099,7 @@ The evolution of color naming reflects pressure for efficiency: Evidence from th
 
 1 citation in 1 file awaits a look.
 
-- [`record/leads.d/LEAD-106.md:67`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:68`](../../record/leads.d/LEAD-106.md)
 
 ### [LIT-3267](../../record/literature.d/LIT-3267.md) — Deferred
 
@@ -16423,7 +17107,7 @@ A Note on Condorcet Sets
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-303.md:49`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:50`](../../record/leads.d/LEAD-303.md)
 
 ### [LIT-3276](../../record/literature.d/LIT-3276.md) — Deferred
 
@@ -16431,7 +17115,15 @@ Rationality and the Myth of the Maximum
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-303.md:50`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:51`](../../record/leads.d/LEAD-303.md)
+
+### [LIT-3284](../../record/literature.d/LIT-3284.md) — Deferred
+
+Assessing the impact of planned social change
+
+1 citation in 1 file awaits a look; 3 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:186`](../leads/priority/medium.md)
 
 ### [LIT-3285](../../record/literature.d/LIT-3285.md) — Deferred
 
@@ -16439,7 +17131,7 @@ How to Do Things with Emotional Expressions: The Theory of Affective Pragmatics
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-313.md:37`](../../record/leads.d/LEAD-313.md)
+- [`record/leads.d/LEAD-313.md:38`](../../record/leads.d/LEAD-313.md)
 
 ### [LIT-3286](../../record/literature.d/LIT-3286.md) — Deferred
 
@@ -16447,7 +17139,7 @@ How Emotions Regulate Social Life: The Emotions as Social Information (EASI) Mod
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-313.md:37`](../../record/leads.d/LEAD-313.md)
+- [`record/leads.d/LEAD-313.md:38`](../../record/leads.d/LEAD-313.md)
 
 ### [LIT-3289](../../record/literature.d/LIT-3289.md) — Deferred
 
@@ -16471,7 +17163,7 @@ Tournament Solutions and Majority Voting
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-303.md:51`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:52`](../../record/leads.d/LEAD-303.md)
 
 ### [LIT-3298](../../record/literature.d/LIT-3298.md) — Deferred
 
@@ -16479,7 +17171,7 @@ Aggregation of Preferences with Variable Electorate
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-303.md:50`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:51`](../../record/leads.d/LEAD-303.md)
 
 ### [LIT-3300](../../record/literature.d/LIT-3300.md) — Deferred
 
@@ -16487,7 +17179,7 @@ Social Functions of Emotions at Four Levels of Analysis
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-313.md:38`](../../record/leads.d/LEAD-313.md)
+- [`record/leads.d/LEAD-313.md:39`](../../record/leads.d/LEAD-313.md)
 
 ### [LIT-3301](../../record/literature.d/LIT-3301.md) — Deferred
 
@@ -16495,7 +17187,7 @@ Human Facial Expression: An Evolutionary View
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-313.md:37`](../../record/leads.d/LEAD-313.md)
+- [`record/leads.d/LEAD-313.md:38`](../../record/leads.d/LEAD-313.md)
 
 ### [LIT-3304](../../record/literature.d/LIT-3304.md) — Deferred
 
@@ -16511,7 +17203,7 @@ The Logic of Collective Choice
 
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
-- [`record/leads.d/LEAD-303.md:50`](../../record/leads.d/LEAD-303.md)
+- [`record/leads.d/LEAD-303.md:51`](../../record/leads.d/LEAD-303.md)
 
 ### [LIT-337](../../record/literature.d/LIT-337.md) — Unavailable
 
@@ -16624,14 +17316,6 @@ Generalization in Adaptive Data Analysis and Holdout Reuse
 1 citation in 1 file awaits a look; 3 other citations of it are acknowledged.
 
 - [`record/theory.d/THEORY-2462.md:29`](../../record/theory.d/THEORY-2462.md)
-
-### [LIT-3480](../../record/literature.d/LIT-3480.md) — Deferred
-
-Language and culture internalization for human-like autotelic AI
-
-1 citation in 1 file awaits a look.
-
-- [`record/theory.d/THEORY-2465.md:25`](../../record/theory.d/THEORY-2465.md)
 
 ### [LIT-3481](../../record/literature.d/LIT-3481.md) — Deferred
 
@@ -17537,6 +18221,14 @@ pseudo-self
 
 - [`record/claims.d/CLAIM-1128.md:20`](../../record/claims.d/CLAIM-1128.md)
 
+### [TERM-167](../../record/terms.d/TERM-167.md) — Proposed
+
+reorganization viability kernel
+
+1 citation in 1 file awaits a look; 49 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:202`](../leads/priority/medium.md)
+
 ### [TERM-176](../../record/terms.d/TERM-176.md) — Proposed
 
 organizational contract
@@ -17639,7 +18331,7 @@ Joint loss doesn't show a phenomenal function
 
 1 citation in 1 file awaits a look; 36 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-112.md:76`](../../record/leads.d/LEAD-112.md)
+- [`record/leads.d/LEAD-112.md:77`](../../record/leads.d/LEAD-112.md)
 
 ### [THEORY-1030](../../record/theory.d/THEORY-1030.md) — Proposed
 
@@ -17865,6 +18557,14 @@ Persistent homology extends disconnectivity graphs
 
 - [`record/claims.d/CLAIM-581.md:27`](../../record/claims.d/CLAIM-581.md)
 
+### [THEORY-1429](../../record/theory.d/THEORY-1429.md) — Proposed
+
+Critical transitions leave slow manifolds
+
+1 citation in 1 file awaits a look; 9 other citations of it are acknowledged.
+
+- [`docs/leads/priority/medium.md:142`](../leads/priority/medium.md)
+
 ### [THEORY-145](../../record/theory.d/THEORY-145.md) — Proposed
 
 Defensive routines block double-loop learning
@@ -17967,7 +18667,7 @@ Evolving note-linked memory beats fixed memory
 
 1 citation in 1 file awaits a look; 8 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-085.md:76`](../../record/leads.d/LEAD-085.md)
+- [`record/leads.d/LEAD-085.md:87`](../../record/leads.d/LEAD-085.md)
 
 ### [THEORY-1791](../../record/theory.d/THEORY-1791.md) — Proposed
 
@@ -18369,14 +19069,6 @@ Multiplicative growth can yield power laws
 
 - [`record/claims.d/CLAIM-859.md:45`](../../record/claims.d/CLAIM-859.md)
 
-### [THEORY-2160](../../record/theory.d/THEORY-2160.md) — Proposed
-
-LLC plateaus divide training into stages
-
-1 citation in 1 file awaits a look; 25 other citations of it are acknowledged.
-
-- [`record/syntheses.d/SYNTHESIS-120.md:184`](../../record/syntheses.d/SYNTHESIS-120.md)
-
 ### [THEORY-2175](../../record/theory.d/THEORY-2175.md) — Proposed
 
 Jumping to lower states yields 1/i visits
@@ -18389,7 +19081,7 @@ Jumping to lower states yields 1/i visits
 
 Organizational closure differs from feedback
 
-1 citation in 1 file awaits a look; 5 other citations of it are acknowledged.
+1 citation in 1 file awaits a look; 7 other citations of it are acknowledged.
 
 - [`record/claims.d/CLAIM-288.md:66`](../../record/claims.d/CLAIM-288.md)
 
@@ -18415,7 +19107,7 @@ PTSD gaze lingers on trauma; rest is thin
 
 1 citation in 1 file awaits a look; 11 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-106.md:58`](../../record/leads.d/LEAD-106.md)
+- [`record/leads.d/LEAD-106.md:59`](../../record/leads.d/LEAD-106.md)
 
 ### [THEORY-2286](../../record/theory.d/THEORY-2286.md) — Proposed
 
@@ -18456,14 +19148,6 @@ A majority tournament has a unique minimal dominant set
 1 citation in 1 file awaits a look; 1 other citation of it is acknowledged.
 
 - [`record/literature.d/LIT-3267.md:42`](../../record/literature.d/LIT-3267.md)
-
-### [THEORY-2313](../../record/theory.d/THEORY-2313.md) — Proposed
-
-Trained transformers bind tokens, then optimize in context
-
-1 citation in 1 file awaits a look; 9 other citations of it are acknowledged.
-
-- [`record/claims.d/CLAIM-118.md:245`](../../record/claims.d/CLAIM-118.md)
 
 ### [THEORY-2314](../../record/theory.d/THEORY-2314.md) — Proposed
 
@@ -18737,6 +19421,14 @@ Arranging surroundings replaces internal search
 
 - [`record/theory.d/THEORY-339.md:133`](../../record/theory.d/THEORY-339.md)
 
+### [THEORY-429](../../record/theory.d/THEORY-429.md) — Proposed
+
+Institutions shape growth and are path dependent
+
+1 citation in 1 file awaits a look; 17 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:23`](../leads/priority/low.md)
+
 ### [THEORY-432](../../record/theory.d/THEORY-432.md) — Proposed
 
 Myth transformation groups are cut by the analyst
@@ -18815,7 +19507,7 @@ Brain states are metastable landscape dynamics
 
 1 citation in 1 file awaits a look; 5 other citations of it are acknowledged.
 
-- [`record/leads.d/LEAD-299.md:46`](../../record/leads.d/LEAD-299.md)
+- [`record/leads.d/LEAD-299.md:47`](../../record/leads.d/LEAD-299.md)
 
 ### [THEORY-621](../../record/theory.d/THEORY-621.md) — Proposed
 
@@ -18856,6 +19548,14 @@ Dualities give no real underdetermination
 1 citation in 1 file awaits a look; 5 other citations of it are acknowledged.
 
 - [`record/theory.d/THEORY-687.md:113`](../../record/theory.d/THEORY-687.md)
+
+### [THEORY-777](../../record/theory.d/THEORY-777.md) — Proposed
+
+Decimation keeps only relevant Fisher directions
+
+1 citation in 1 file awaits a look; 52 other citations of it are acknowledged.
+
+- [`docs/leads/priority/low.md:14`](../leads/priority/low.md)
 
 ### [THEORY-794](../../record/theory.d/THEORY-794.md) — Proposed
 

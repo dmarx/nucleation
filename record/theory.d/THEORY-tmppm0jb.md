@@ -23,7 +23,7 @@ source:
 corroborates:
 - CLAIM-516
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Hofmeyr, The biochemical factory that autonomously fabricates itself
   (2007). The account the record expects to draw from the work,
@@ -62,10 +62,10 @@ It gives independent support to [CLAIM-516](../claims.d/CLAIM-516.md): a cell wh
 over persists only because those catalysts are produced in a cycle among
 themselves, which is the production cycle [CLAIM-516](../claims.d/CLAIM-516.md) says persistence needs.
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): Hofmeyr's closure is closure of catalysis
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md): Hofmeyr's closure is closure of catalysis
 together with what keeps the catalysts made, and the reading is evidence on
 whether catalytic closure is all organizational closure needs. It is one of
-the works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's account, and a
+the works [LEAD-393](../leads.d/LEAD-393.md) would set against the record's account, and a
 biochemical instance of the organizationally closed kind in
 [DISTINCTION-tmp0rmwg](../distinctions.d/DISTINCTION-tmp0rmwg.md).
 

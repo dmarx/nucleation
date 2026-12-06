@@ -54,7 +54,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md): 0 relation(s) inside, 4 outside; also on distributed-agency: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
+- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md): 0 relation(s) inside, 5 outside; also on distributed-agency: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 
 ## All members
 

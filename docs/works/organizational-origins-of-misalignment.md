@@ -139,18 +139,18 @@ to the readings count as inside.
 - [CLAIM-1643](../../record/claims.d/CLAIM-1643.md): 0 relation(s) inside, 7 outside; also on rightful-power: Competence and jurisdiction extend separately
 - [CLAIM-1651](../../record/claims.d/CLAIM-1651.md): 0 relation(s) inside, 7 outside; also on governing-possibility, self-correction, gamed-evaluators: Misalignment can be the uneven development of an organization's functions, none of them defective
 - [CLAIM-1660](../../record/claims.d/CLAIM-1660.md): 0 relation(s) inside, 7 outside; also on rightful-power, organizational-normativity, distributed-agency: Joint realizability of demands that include rights over choices is a question about policies, not histories
+- [CLAIM-1700](../../record/claims.d/CLAIM-1700.md): 0 relation(s) inside, 7 outside; also on organizational-normativity: Stewardship reduces to familiar duties in its ground, not in its content
 - [CLAIM-1628](../../record/claims.d/CLAIM-1628.md): 0 relation(s) inside, 6 outside; also on dependence-and-domination, governing-possibility: The capacities support must preserve are the governing ones
 - [CLAIM-1634](../../record/claims.d/CLAIM-1634.md): 0 relation(s) inside, 6 outside; also on self-correction, gamed-evaluators, distributed-agency: Displaced corrective burdens lower reporting, so the count of reports improves while the arrangement's correction fails
 - [CLAIM-1646](../../record/claims.d/CLAIM-1646.md): 0 relation(s) inside, 6 outside; also on realizability, dependence-and-domination: A trade-off that holds over every affordable option can be an artefact of scarcity, and the options in view cannot tell
 - [CLAIM-1702](../../record/claims.d/CLAIM-1702.md): 1 relation(s) inside, 6 outside; also on rightful-power, organizational-normativity: Authorization bears on what a process can harm only through the reach it governs
 - [DISTINCTION-014](../../record/distinctions.d/DISTINCTION-014.md): 0 relation(s) inside, 6 outside; also on organizational-normativity, rightful-power: How a norm arose, whether it binds and whether it is effective are three questions
 - [CLAIM-1064](../../record/claims.d/CLAIM-1064.md): 1 relation(s) inside, 5 outside; also on organizational-normativity, distributed-agency: Penalized discovery makes inquiry never pay
+- [CLAIM-1606](../../record/claims.d/CLAIM-1606.md): 0 relation(s) inside, 5 outside; also on distributed-agency, rightful-power: Alignment names six questions, and the first three do not settle the rest
 - [CLAIM-1607](../../record/claims.d/CLAIM-1607.md): 1 relation(s) inside, 5 outside; also on rightful-power, realizability: Justice includes developing an organization that relieves conflicts among justified demands
+- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md): 0 relation(s) inside, 5 outside; also on distributed-agency, rightful-power: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 - [CLAIM-1641](../../record/claims.d/CLAIM-1641.md): 0 relation(s) inside, 5 outside; also on self-correction, distributed-agency: A corrigible model does not make a correctable organization
 - [CLAIM-1653](../../record/claims.d/CLAIM-1653.md): 1 relation(s) inside, 5 outside; also on rightful-power: Exact prediction of a choice does not confer the power to make it
-- [CLAIM-1700](../../record/claims.d/CLAIM-1700.md): 0 relation(s) inside, 5 outside; also on organizational-normativity: Stewardship reduces to familiar duties in its ground, not in its content
-- [CLAIM-1606](../../record/claims.d/CLAIM-1606.md): 0 relation(s) inside, 4 outside; also on distributed-agency, rightful-power: Alignment names six questions, and the first three do not settle the rest
-- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md): 0 relation(s) inside, 4 outside; also on distributed-agency, rightful-power: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 - [CLAIM-1627](../../record/claims.d/CLAIM-1627.md): 1 relation(s) inside, 4 outside; also on distributed-agency, formal-apparatus: A cycle class is an individuated obstruction while its offsets persist
 - [CLAIM-1650](../../record/claims.d/CLAIM-1650.md): 0 relation(s) inside, 4 outside; also on distributed-agency, records-of-inquiry: Judging relief needs memory of the demands and their amendments
 - [CLAIM-1656](../../record/claims.d/CLAIM-1656.md): 0 relation(s) inside, 4 outside; also on dependence-and-domination, rightful-power: Benign operation cannot show the absence of domination
@@ -168,9 +168,10 @@ to the readings count as inside.
 - [CLAIM-1640](../../record/claims.d/CLAIM-1640.md): 1 relation(s) inside, 2 outside; also on distributed-agency, rightful-power: Distributing alignment differentiates the problem into separately governable relations rather than relocating it
 - [CLAIM-1652](../../record/claims.d/CLAIM-1652.md): 0 relation(s) inside, 2 outside; also on will-organization, distributed-agency: A rule's precedence in a model's context does not settle its effect where the model classifies its applicability
 - [CLAIM-1655](../../record/claims.d/CLAIM-1655.md): 0 relation(s) inside, 2 outside; also on gamed-evaluators, learned-structure: A performatively stable ranking can keep its Goodhart effect
+- [QUESTION-566](../../record/questions.d/QUESTION-566.md): 0 relation(s) inside, 1 outside; also on rightful-power, organizational-normativity: What orders an organization's constitutional layers: which layer may amend which, which prevails in conflict, and must the two orders coincide?
 - [QUESTION-567](../../record/questions.d/QUESTION-567.md): 0 relation(s) inside, 1 outside; also on record-as-apparatus, records-of-inquiry: When a party's authority to withdraw information from a memory conflicts with the memory's keeping the history that makes past action accountable, what should govern removal, and what must removal leave behind?
 - [CASE-442](../../record/cases.d/CASE-442.md): 0 relation(s) inside, 1 outside; also on distributed-agency, rightful-power: A faithful component raises an unjustified burden
-- No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [QUESTION-566](../../record/questions.d/QUESTION-566.md)
+- No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md)
 
 ## All members
 
@@ -294,5 +295,5 @@ lines.
 
 ### LEAD
 
-- [LEAD-343](../../record/leads.d/LEAD-343.md), Open, 0 rest on it: Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization [advances [CLAIM-1601](../../record/claims.d/CLAIM-1601.md), [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [QUESTION-568](../../record/questions.d/QUESTION-568.md)]
+- [LEAD-343](../../record/leads.d/LEAD-343.md), Open, 1 rest on it: Survey the alignment discourse from A85's map of its literature, for what it takes the object of alignment to be and where it already reaches the organization [advances [CLAIM-1601](../../record/claims.d/CLAIM-1601.md), [CLAIM-1630](../../record/claims.d/CLAIM-1630.md), [QUESTION-568](../../record/questions.d/QUESTION-568.md)]
 

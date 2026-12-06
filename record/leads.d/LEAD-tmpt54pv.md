@@ -18,7 +18,7 @@ line:
 - distributed-agency
 advances:
 - CLAIM-516
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   A's recommendation at A7 §12 of the exchange "Nucleation's account of an
   organism, and the literature around it" (ChatGPT, pasted 2026-12-05),
@@ -44,7 +44,7 @@ expected reading [THEORY-tmp2buan](../theory.d/THEORY-tmp2buan.md)) as the first
 production-cycle result ([CLAIM-516](../claims.d/CLAIM-516.md)), and say for each whether it proves,
 contradicts or generalizes it, and whether it answers, for catalytic
 networks, whether catalytic closure suffices for organizational closure
-([QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md)).
+([QUESTION-580](../questions.d/QUESTION-580.md)).
 
 ## The correspondence to check
 
