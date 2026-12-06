@@ -1,5 +1,7 @@
 ---
-status: Proposed
+status: Superseded
+superseded_by:
+- DISTINCTION-tmp332d7
 title: 'Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first'
 between:
 - CLAIM-437
@@ -45,8 +47,9 @@ summary: >-
   corrects A13's reading of wanting and liking. On this reading U11 uses a
   second sense of 'want', and [CLAIM-437](../claims.d/CLAIM-437.md) stays as it is. Alternative (b),
   revising [CLAIM-437](../claims.d/CLAIM-437.md)'s vocabulary, is the note of 2026-12-06 on [CLAIM-437](../claims.d/CLAIM-437.md).
-  Adopted by the owner's go-ahead of 2026-12-06 and reopened by the owner
-  the same day; see the note of that date. The wording is the assistant's
+  Adopted by the owner's go-ahead of 2026-12-06, reopened by the owner
+  the same day, and superseded when the owner chose reading (c),
+  DISTINCTION-tmp332d7. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-442 CLAIM-1797 THEORY-062 — Proposed; the entries the note of 2026-12-06 on where endorsement lives names -->
@@ -55,11 +58,11 @@ summary: >-
 
 # DISTINCTION-tmp4ara4: Endorsed, model-based wanting and cue-triggered wanting are two senses of wanting, and an environment can favour the second over the first
 
-**Alternative (a), reopened.** Filed beside alternative (b), the note of
-2026-12-06 on [CLAIM-437](../claims.d/CLAIM-437.md). The owner's go-ahead of 2026-12-06 had adopted
-(a), the lead's lean. The owner then reopened the choice the same day,
-asking whether the reorganization (b) would force might be productive.
-The note below gives what that showed.
+**Superseded, 2026-12-06.** The owner chose reading (c) over this one
+(alternative (a)) and over the revision noted on CLAIM-437 (alternative
+(b)). DISTINCTION-tmp332d7 replaces it, drawn on granted against claimed
+precedence. The note of 2026-12-06 below gives the reason: this
+distinction fuses two axes.
 
 ## The sides
 

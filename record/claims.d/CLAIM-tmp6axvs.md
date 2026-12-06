@@ -44,6 +44,8 @@ rests_on:
 - CLAIM-1797
 - CLAIM-447
 - CLAIM-tmph55ee
+uses:
+- DISTINCTION-tmp332d7
 grounds:
 - THEORY-062
 - LIT-584
@@ -60,8 +62,9 @@ summary: >-
   [THEORY-062](../theory.d/THEORY-062.md) and [NOTE-1109](../notes.d/NOTE-1109.md) report it), and the will-organization line's account of
   granted authority ([CLAIM-283](CLAIM-283.md), [CLAIM-442](CLAIM-442.md), [CLAIM-122](CLAIM-122.md), [CLAIM-1797](CLAIM-1797.md)). This
   claim puts endorsement there instead. The workbench entry of 2026-12-06
-  maps what it touches. The wording is the assistant's (Claude, in this
-  session); adopting it is the owner's call.
+  maps what it touches. The owner chose this reading on 2026-12-06, and
+  DISTINCTION-tmp332d7 draws its distinction. The wording is the
+  assistant's (Claude, in this session); its status is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-442 CLAIM-1797 THEORY-062 — Proposed; the will-organization and affect entries this claim joins -->
 
