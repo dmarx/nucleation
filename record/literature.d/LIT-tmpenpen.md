@@ -30,10 +30,10 @@ summary: >-
   20 November 2026 for OpenAI's prohibition of political advertising,
   including election-related advertising and political advocacy, as a
   current boundary: the sources show no political donor buying influence
-  over answers. Unverified until read. It bears on TERM-tmppks73 (dark
-  conferral) and TERM-tmpn6vim (dark curation); LEAD-tmpzb3td and
-  LEAD-tmp3yjeb (assistants under commercial objectives); and CLAIM-1608
-  (Proposed: specification capture); and, as A25 uses it, CASE-tmpyc4wp.
+  over answers. Unverified until read. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark
+  conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and
+  [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md)
+  (Proposed: specification capture); and, as A25 uses it, [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md).
 ---
 
 <!-- inactive-ok-file: CLAIM-1608 — Proposed; an entry this registration bears on -->
@@ -53,7 +53,7 @@ Advertising Ecosystem" (A25, A27), A25 cites the revision of 20 November
 2026 for OpenAI's prohibition of political advertising, including
 election-related advertising and political advocacy, as a current boundary:
 the sources show no political donor buying influence over answers. It bears
-on TERM-tmppks73 (dark conferral) and TERM-tmpn6vim (dark curation);
-LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants under commercial objectives);
-and CLAIM-1608 (Proposed: specification capture); and, as A25 uses it,
-CASE-tmpyc4wp.
+on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation);
+[LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives);
+and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification capture); and, as A25 uses it,
+[CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md).

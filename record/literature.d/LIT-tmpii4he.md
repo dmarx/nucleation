@@ -37,13 +37,13 @@ summary: >-
   grants, centrality and the accumulation of authority. Unverified until
   read. The owner noticed that the record holds nothing on liquid
   democracy and asked for its literature (U33); A48 answered with this
-  reading list. It bears on LEAD-tmp783zj (read the liquid democracy
-  literature), QUESTION-tmppm1d1 (when shared evaluation becomes
-  coordinated exclusion), CLAIM-tmp66s7s (the owner's claim that
+  reading list. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid democracy
+  literature), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes
+  coordinated exclusion), [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that
   advertiser pools risk cartels, which organizational design can
-  counteract), QUESTION-tmpud371 (when delegation increases rather than
-  reduces distributed intelligence), CASE-tmpyx1pv (liquid-democratic
-  YouTube advertising) and TERM-tmp3g40m (liquid-democratic patronage).
+  counteract), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation increases rather than
+  reduces distributed intelligence), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic
+  YouTube advertising) and [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic patronage).
 ---
 
 # LIT-tmpii4he: Voting Behaviour and Power in Online Democracy: A Study of LiquidFeedback in Germany's Pirate Party
@@ -63,10 +63,10 @@ exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says it
 studies observed delegation networks and the emergence of highly influential
 representatives in Germany's Pirate Party, a case for the record's formal
 work on conferral, recursive grants, centrality and the accumulation of
-authority. Unverified until read. It bears on LEAD-tmp783zj (read the liquid
-democracy literature), QUESTION-tmppm1d1 (when shared evaluation becomes
-coordinated exclusion), CLAIM-tmp66s7s (the owner's claim that advertiser
+authority. Unverified until read. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid
+democracy literature), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes
+coordinated exclusion), [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that advertiser
 pools risk cartels, which organizational design can counteract),
-QUESTION-tmpud371 (when delegation increases rather than reduces distributed
-intelligence), CASE-tmpyx1pv (liquid-democratic YouTube advertising) and
-TERM-tmp3g40m (liquid-democratic patronage).
+[QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation increases rather than reduces distributed
+intelligence), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising) and
+[TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic patronage).

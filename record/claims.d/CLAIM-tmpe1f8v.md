@@ -122,7 +122,7 @@ timing: an interrupter that knows the pursuit can choose the moment. A23
 §XVII's first test is the claim's (l.7922): "Separate ads interfere with
 sustained pursuit | Compare interruption, resumption costs and task
 completion under matched answers with and without advertising", close to
-LEAD-348's measurement and LEAD-tmp4hznt's comparison. A46 §5.1
+[LEAD-348](../leads.d/LEAD-348.md)'s measurement and [LEAD-tmp4hznt](../leads.d/LEAD-tmp4hznt.md)'s comparison. A46 §5.1
 (l.15529-15533), on the owner's U32, keeps it as a section of the
 manuscript sketch, "Interruption as an organizational externality": "An
 advertisement purchases an interruption without necessarily bearing the

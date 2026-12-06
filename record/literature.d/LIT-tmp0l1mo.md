@@ -32,9 +32,9 @@ summary: >-
   examining how models behave under experimentally introduced conflicts of
   commercial interest, alongside Salvi et al.; neither, A23 notes, shows
   deployed ChatGPT answers to be influenced by advertising. Unverified
-  until read. It bears on TERM-tmppks73 (dark conferral) and TERM-tmpn6vim
-  (dark curation); LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants under
-  commercial objectives); and CLAIM-1608 (Proposed: specification
+  until read. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)
+  (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under
+  commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification
   capture).
 ---
 
@@ -54,7 +54,7 @@ Deferred. Unread, it grounds nothing. In the exchange "Contemporary
 Advertising Ecosystem" (A23), A23 cites it as examining how models behave
 under experimentally introduced conflicts of commercial interest, alongside
 Salvi et al.; neither, A23 notes, shows deployed ChatGPT answers to be
-influenced by advertising. It bears on TERM-tmppks73 (dark conferral) and
-TERM-tmpn6vim (dark curation); LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants
-under commercial objectives); and CLAIM-1608 (Proposed: specification
+influenced by advertising. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and
+[TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants
+under commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification
 capture).

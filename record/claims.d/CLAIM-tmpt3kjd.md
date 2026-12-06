@@ -165,5 +165,5 @@ if we reframe it as distributed curation?"); "the original example" is
 the owner's U5 ("a youtuber could make a video about how these scams
 work while their video promotes the same supplements in its ad breaks");
 and the starting point, that creators now platform advertisers they
-would not endorse, is the owner's U3 (CLAIM-tmprihet). A18 credits none
+would not endorse, is the owner's U3 ([CLAIM-tmprihet](CLAIM-tmprihet.md)). A18 credits none
 of them. No change proposed.

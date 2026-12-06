@@ -29,9 +29,9 @@ summary: >-
   the exchange "Contemporary Advertising Ecosystem" (A48) for showing
   how nominally technical standard-setting bodies acquire considerable
   economic and political authority; unverified until read. It comes from
-  A48's reading list (LEAD-tmpcqu6f). It bears on CLAIM-tmp66s7s (the
+  A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the
   owner's claim that advertiser pools risk cartels) and
-  QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
+  [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
   exclusion).
 ---
 
@@ -50,6 +50,6 @@ Büthe and Mattli (2011), Princeton University Press (book).
 Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for showing how nominally technical
 standard-setting bodies acquire considerable economic and political
-authority. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-CLAIM-tmp66s7s (the owner's claim that advertiser pools risk cartels) and
-QUESTION-tmppm1d1 (when shared evaluation becomes coordinated exclusion).
+authority. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+[CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that advertiser pools risk cartels) and
+[QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated exclusion).

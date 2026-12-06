@@ -163,5 +163,5 @@ exchange): they are kinds of effect one node has, and only governance
 centrality is where grant applies, the others being conferral at most.
 Read with the revision the table still stands, since one assistant can
 have all five kinds of effect. A's next line, "none of this requires the
-model to communicate false information", is CLAIM-tmp0dwr1's point, not
+model to communicate false information", is [CLAIM-tmp0dwr1](CLAIM-tmp0dwr1.md)'s point, not
 this claim's. The claim is unchanged.

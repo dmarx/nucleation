@@ -26,10 +26,10 @@ summary: >-
   Hannah Arendt (1951), The Origins of Totalitarianism, New York:
   Harcourt, Brace. Named in A13 (l.3670) for its account of atomization,
   recalled beside the loss of independent local political perception. It
-  bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the hypothesized chain from
+  bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized chain from
   advertising and concentrated resources to eroded correctability),
-  LEAD-tmpulhub (separating ad-subsidy loss from other causes of lost
-  investigative capacity) and CLAIM-tmpu3lwk (commercial, political and
+  [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes of lost
+  investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and
   technological selection converging on eroding epistemic capability).
   Unverified until read.
 ---
@@ -46,8 +46,8 @@ Hannah Arendt (1951), The Origins of Totalitarianism, New York: Harcourt, Brace.
 
 Deferred. Unread, it grounds nothing. Named in A13 (l.3670) for its account
 of atomization, recalled beside the loss of independent local political
-perception. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the hypothesized
+perception. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized
 chain from advertising and concentrated resources to eroded correctability),
-LEAD-tmpulhub (separating ad-subsidy loss from other causes of lost
-investigative capacity) and CLAIM-tmpu3lwk (commercial, political and
+[LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes of lost
+investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and
 technological selection converging on eroding epistemic capability).

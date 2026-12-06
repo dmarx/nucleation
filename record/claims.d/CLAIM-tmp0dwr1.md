@@ -85,7 +85,7 @@ situation. Individual interventions can be genuinely valuable."
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A23 §V and §XVIII.3
 
 A23 §V (exchange l.7396-7424), at the owner's U18 on advertising in LLM
-products, restates the claim for an assistant, again from CLAIM-1500:
+products, restates the claim for an assistant, again from [CLAIM-1500](CLAIM-1500.md):
 "Consider someone investigating why they feel exhausted. ... A
 hypothetically commercially biased system might disproportionately
 foreground problems with purchasable solutions." Its table pairs

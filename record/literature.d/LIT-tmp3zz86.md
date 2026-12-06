@@ -28,8 +28,8 @@ summary: >-
   Advertising Ecosystem" (A48) for giving causal evidence that
   contributions buy access to decision-makers, rather than assuming
   donations buy votes; unverified until read. It comes from A48's
-  reading list (LEAD-tmpcqu6f). It bears on QUESTION-tmpgejbg and
-  CASE-tmpyc4wp.
+  reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) and
+  [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md).
 ---
 
 <!-- inactive-ok-file: CASE-tmpyc4wp — Proposed; the entries this registration bears on -->
@@ -47,5 +47,5 @@ Kalla and Broockman (2016), American Journal of Political Science 60(3), 545-558
 Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for giving causal evidence that contributions
 buy access to decision-makers, rather than assuming donations buy votes. It
-comes from A48's reading list (LEAD-tmpcqu6f). It bears on QUESTION-tmpgejbg
-and CASE-tmpyc4wp.
+comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md)
+and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md).

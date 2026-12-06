@@ -28,11 +28,11 @@ summary: >-
   Institute, University of Gothenburg. Named in A13 (l.3707) as
   assessing conditions through 2025 and identifying restrictions on
   freedom of expression as a particularly widespread feature of
-  contemporary democratic backsliding. It bears on LEAD-tmpntx08 and
-  LEAD-tmpzpq5g (the hypothesized chain from advertising and
-  concentrated resources to eroded correctability), LEAD-tmpulhub
+  contemporary democratic backsliding. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and
+  [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized chain from advertising and
+  concentrated resources to eroded correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md)
   (separating ad-subsidy loss from other causes of lost investigative
-  capacity) and CLAIM-tmpu3lwk (commercial, political and technological
+  capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and technological
   selection converging on eroding epistemic capability). Unverified
   until read.
 ---
@@ -50,8 +50,8 @@ Ana Good God, Marina Nord and Staffan I. Lindberg (2026), V-Dem Institute, Unive
 Deferred. Unread, it grounds nothing. Named in A13 (l.3707) as assessing
 conditions through 2025 and identifying restrictions on freedom of
 expression as a particularly widespread feature of contemporary democratic
-backsliding. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the hypothesized
+backsliding. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized
 chain from advertising and concentrated resources to eroded correctability),
-LEAD-tmpulhub (separating ad-subsidy loss from other causes of lost
-investigative capacity) and CLAIM-tmpu3lwk (commercial, political and
+[LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes of lost
+investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and
 technological selection converging on eroding epistemic capability).

@@ -27,10 +27,10 @@ summary: >-
   Alexis de Tocqueville (1835, 1840), De la démocratie en Amérique; in
   English as Democracy in America. Named in A13 (l.3670) for its
   emphasis on voluntary associations as counterweights to centralized
-  authority. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the
+  authority. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the
   hypothesized chain from advertising and concentrated resources to
-  eroded correctability), LEAD-tmpulhub (separating ad-subsidy loss from
-  other causes of lost investigative capacity) and CLAIM-tmpu3lwk
+  eroded correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from
+  other causes of lost investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md)
   (commercial, political and technological selection converging on
   eroding epistemic capability). Unverified until read.
 ---
@@ -47,8 +47,8 @@ Alexis de Tocqueville (1835, 1840), De la démocratie en Amérique; in English a
 
 Deferred. Unread, it grounds nothing. Named in A13 (l.3670) for its emphasis
 on voluntary associations as counterweights to centralized authority. It
-bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the hypothesized chain from
+bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized chain from
 advertising and concentrated resources to eroded correctability),
-LEAD-tmpulhub (separating ad-subsidy loss from other causes of lost
-investigative capacity) and CLAIM-tmpu3lwk (commercial, political and
+[LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes of lost
+investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and
 technological selection converging on eroding epistemic capability).

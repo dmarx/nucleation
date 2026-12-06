@@ -26,7 +26,7 @@ summary: >-
   arguing that information asymmetry can undermine markets for quality;
   A7 suggests publisher screening is one of the institutions that
   historically mitigated it; unverified until read. Named earlier in the
-  exchange than A48's reading list. It bears on CLAIM-1528 (Proposed:
+  exchange than A48's reading list. It bears on [CLAIM-1528](../claims.d/CLAIM-1528.md) (Proposed:
   upstream assurance is shared capital).
 ---
 
@@ -46,5 +46,5 @@ Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A7) for arguing that information asymmetry can
 undermine markets for quality; A7 suggests publisher screening is one of the
 institutions that historically mitigated it. Named earlier in the exchange
-than A48's reading list. It bears on CLAIM-1528 (Proposed: upstream
+than A48's reading list. It bears on [CLAIM-1528](../claims.d/CLAIM-1528.md) (Proposed: upstream
 assurance is shared capital).

@@ -31,11 +31,11 @@ summary: >-
   governance organized around information manipulation, the co-optation
   of informed elites and control of independent communication, as a
   precedent for the narrower claim that resource allocation and media
-  independence bear on political control. It bears on LEAD-tmpntx08 and
-  LEAD-tmpzpq5g (the hypothesized chain from advertising and
-  concentrated resources to eroded correctability), LEAD-tmpulhub
+  independence bear on political control. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and
+  [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized chain from advertising and
+  concentrated resources to eroded correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md)
   (separating ad-subsidy loss from other causes of lost investigative
-  capacity) and CLAIM-tmpu3lwk (commercial, political and technological
+  capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and technological
   selection converging on eroding epistemic capability). Unverified
   until read.
 ---
@@ -55,8 +55,8 @@ and A27 (l.8723) as describing informational autocracy, authoritarian
 governance organized around information manipulation, the co-optation of
 informed elites and control of independent communication, as a precedent for
 the narrower claim that resource allocation and media independence bear on
-political control. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the
+political control. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the
 hypothesized chain from advertising and concentrated resources to eroded
-correctability), LEAD-tmpulhub (separating ad-subsidy loss from other causes
-of lost investigative capacity) and CLAIM-tmpu3lwk (commercial, political
+correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes
+of lost investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political
 and technological selection converging on eroding epistemic capability).

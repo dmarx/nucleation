@@ -28,9 +28,9 @@ summary: >-
   research-funding interruptions and the protective effect of holding
   other grants, a concrete case for redundancy, reserves and
   reconfiguration slack; unverified until read. It comes from A48's
-  reading list (LEAD-tmpcqu6f). It bears on QUESTION-tmp5hb2f (financing
+  reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmp5hb2f](../questions.d/QUESTION-tmp5hb2f.md) (financing
   evaluative institutions without capturing their judgments) and
-  LEAD-tmpyjgzl.
+  [LEAD-tmpyjgzl](../leads.d/LEAD-tmpyjgzl.md).
 ---
 
 # LIT-tmp02ppy: Science, interrupted: Funding delays reduce research activity but having more grants helps
@@ -47,5 +47,5 @@ Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for studying research-funding interruptions and
 the protective effect of holding other grants, a concrete case for
 redundancy, reserves and reconfiguration slack. It comes from A48's reading
-list (LEAD-tmpcqu6f). It bears on QUESTION-tmp5hb2f (financing evaluative
-institutions without capturing their judgments) and LEAD-tmpyjgzl.
+list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmp5hb2f](../questions.d/QUESTION-tmp5hb2f.md) (financing evaluative
+institutions without capturing their judgments) and [LEAD-tmpyjgzl](../leads.d/LEAD-tmpyjgzl.md).

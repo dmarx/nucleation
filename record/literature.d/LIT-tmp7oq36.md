@@ -34,10 +34,10 @@ summary: >-
   Jadbabaie (2021), PsyArXiv preprint. Named in A7 (l.1908), by its MIT
   project page, as research on the relationship between advertising
   content and perceptions of a publisher's credibility. It bears on
-  CLAIM-tmpnaxhb (valence-blind targeting turns content that exposes a
-  practice into inventory for it), CASE-tmppzjmm (the supplement
-  investigator whose ad breaks sell supplements), LEAD-tmpp6ae9 and
-  CLAIM-tmpt3kjd. Unverified until read.
+  [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md) (valence-blind targeting turns content that exposes a
+  practice into inventory for it), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) (the supplement
+  investigator whose ad breaks sell supplements), [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) and
+  [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md). Unverified until read.
 ---
 
 # LIT-tmp7oq36: Native advertising and the credibility of online publishers
@@ -52,7 +52,7 @@ Manon Revel, Amir Tohidi, Dean Eckles, Adam J. Berinsky and Ali Jadbabaie (2021)
 
 Deferred. Unread, it grounds nothing. Named in A7 (l.1908), by its MIT
 project page, as research on the relationship between advertising content
-and perceptions of a publisher's credibility. It bears on CLAIM-tmpnaxhb
+and perceptions of a publisher's credibility. It bears on [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md)
 (valence-blind targeting turns content that exposes a practice into
-inventory for it), CASE-tmppzjmm (the supplement investigator whose ad
-breaks sell supplements), LEAD-tmpp6ae9 and CLAIM-tmpt3kjd.
+inventory for it), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) (the supplement investigator whose ad
+breaks sell supplements), [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) and [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md).

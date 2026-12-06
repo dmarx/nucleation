@@ -29,10 +29,10 @@ summary: >-
   title, as finding a modest reduction in split-ticket voting in
   American communities after local newspaper closures, consistent with
   greater reliance on national identities and sources. It bears on
-  LEAD-tmpntx08 and LEAD-tmpzpq5g (the hypothesized chain from
+  [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized chain from
   advertising and concentrated resources to eroded correctability),
-  LEAD-tmpulhub (separating ad-subsidy loss from other causes of lost
-  investigative capacity) and CLAIM-tmpu3lwk (commercial, political and
+  [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes of lost
+  investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and
   technological selection converging on eroding epistemic capability).
   Unverified until read.
 ---
@@ -50,8 +50,8 @@ Joshua P. Darr, Matthew P. Hitt and Johanna L. Dunaway (2018), Journal of Commun
 Deferred. Unread, it grounds nothing. Named in A13 (l.3666), without title,
 as finding a modest reduction in split-ticket voting in American communities
 after local newspaper closures, consistent with greater reliance on national
-identities and sources. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the
+identities and sources. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the
 hypothesized chain from advertising and concentrated resources to eroded
-correctability), LEAD-tmpulhub (separating ad-subsidy loss from other causes
-of lost investigative capacity) and CLAIM-tmpu3lwk (commercial, political
+correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes
+of lost investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political
 and technological selection converging on eroding epistemic capability).

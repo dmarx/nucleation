@@ -31,10 +31,10 @@ summary: >-
   precedent for taking model-mediated dependency selection seriously:
   code-generating LLMs recommend packages that do not exist, a
   supply-chain vulnerability; A23 notes it concerns hallucination, not
-  commercial bias. Unverified until read. It bears on CLAIM-tmpb3a9g
+  commercial bias. Unverified until read. It bears on [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md)
   (maintenance is illegible to allocation that tracks the consumption of
-  its outputs), LEAD-tmpgrnb1 and CASE-tmpe4l5w; and, as A23 uses it,
-  LEAD-tmpzb3td (generated dependency graphs).
+  its outputs), [LEAD-tmpgrnb1](../leads.d/LEAD-tmpgrnb1.md) and [CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md); and, as A23 uses it,
+  [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) (generated dependency graphs).
 ---
 
 # LIT-tmpjknib: We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs
@@ -52,6 +52,6 @@ Advertising Ecosystem" (A23, A27), A23 cites it as a technical precedent for
 taking model-mediated dependency selection seriously: code-generating LLMs
 recommend packages that do not exist, a supply-chain vulnerability; A23
 notes it concerns hallucination, not commercial bias. It bears on
-CLAIM-tmpb3a9g (maintenance is illegible to allocation that tracks the
-consumption of its outputs), LEAD-tmpgrnb1 and CASE-tmpe4l5w; and, as A23
-uses it, LEAD-tmpzb3td (generated dependency graphs).
+[CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) (maintenance is illegible to allocation that tracks the
+consumption of its outputs), [LEAD-tmpgrnb1](../leads.d/LEAD-tmpgrnb1.md) and [CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md); and, as A23
+uses it, [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) (generated dependency graphs).

@@ -94,7 +94,7 @@ pursuit. It performs for a project something analogous to what
 Nucleation's research record is intended to perform for inquiry:
 **separating the persistence of significance from the exercise of
 present precedence.**" The use is faithful: it is the claim's mechanism
-with a project as the organization. A pairs it with CLAIM-1821, which it
+with a project as the organization. A pairs it with [CLAIM-1821](CLAIM-1821.md), which it
 cites, for why the regulation is needed: "every additional contributor
 can introduce new possibilities". As with A19 §7, the project case is
 asserted, not shown. No change proposed.

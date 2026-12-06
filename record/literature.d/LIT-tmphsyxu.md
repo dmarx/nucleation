@@ -30,7 +30,7 @@ summary: >-
   accountability, descriptive and symbolic representation; A39 cites it
   to argue that a curator needs judgment, not merely instructions;
   unverified until read. It comes from A48's reading list
-  (LEAD-tmpcqu6f). It bears on CASE-tmpyx1pv (scoped delegation of
+  ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (scoped delegation of
   advertising judgment) and the owner's analogy to representative
   democracy.
 ---
@@ -52,5 +52,5 @@ Advertising Ecosystem" (A48; first named in A39) for distinguishing
 substantive representation from authorization, accountability, descriptive
 and symbolic representation; A39 cites it to argue that a curator needs
 judgment, not merely instructions. It comes from A48's reading list
-(LEAD-tmpcqu6f). It bears on CASE-tmpyx1pv (scoped delegation of advertising
+([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (scoped delegation of advertising
 judgment) and the owner's analogy to representative democracy.

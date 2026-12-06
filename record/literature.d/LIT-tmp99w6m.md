@@ -28,9 +28,9 @@ summary: >-
   regulatory institutions become effectively uncontested focal points;
   A48 finds it particularly valuable for the worry that a successful
   advertiser curator becomes an indispensable gatekeeper; unverified
-  until read. It comes from A48's reading list (LEAD-tmpcqu6f). It bears
-  on CLAIM-tmp66s7s (the owner's claim that advertiser pools risk
-  cartels) and QUESTION-tmppm1d1 (when shared evaluation becomes
+  until read. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears
+  on [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that advertiser pools risk
+  cartels) and [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes
   coordinated exclusion).
 ---
 
@@ -50,7 +50,7 @@ Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for showing how private regulatory institutions
 become effectively uncontested focal points; A48 finds it particularly
 valuable for the worry that a successful advertiser curator becomes an
-indispensable gatekeeper. It comes from A48's reading list (LEAD-tmpcqu6f).
-It bears on CLAIM-tmp66s7s (the owner's claim that advertiser pools risk
-cartels) and QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
+indispensable gatekeeper. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)).
+It bears on [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that advertiser pools risk
+cartels) and [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
 exclusion).

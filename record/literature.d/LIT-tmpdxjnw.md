@@ -31,9 +31,9 @@ summary: >-
   for OpenAI's statement that ads run on systems separate from the chat
   model and that advertisers cannot shape, rank or alter ChatGPT's
   responses, and for the start of ad testing in February 2026. Unverified
-  until read. It bears on TERM-tmppks73 (dark conferral) and TERM-tmpn6vim
-  (dark curation); LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants under
-  commercial objectives); and CLAIM-1608 (Proposed: specification
+  until read. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md)
+  (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under
+  commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification
   capture).
 ---
 
@@ -53,7 +53,7 @@ Deferred. Unread, it grounds nothing. In the exchange "Contemporary
 Advertising Ecosystem" (A25, A27), A25 and A27 cite it for OpenAI's
 statement that ads run on systems separate from the chat model and that
 advertisers cannot shape, rank or alter ChatGPT's responses, and for the
-start of ad testing in February 2026. It bears on TERM-tmppks73 (dark
-conferral) and TERM-tmpn6vim (dark curation); LEAD-tmpzb3td and
-LEAD-tmp3yjeb (assistants under commercial objectives); and CLAIM-1608
+start of ad testing in February 2026. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark
+conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and
+[LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md)
 (Proposed: specification capture).

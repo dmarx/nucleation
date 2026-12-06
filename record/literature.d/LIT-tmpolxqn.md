@@ -33,12 +33,12 @@ summary: >-
   community appropriation. Unverified until read. The owner noticed that
   the record holds nothing on liquid democracy and asked for its
   literature (U33); A48 answered with this reading list. It bears on
-  LEAD-tmpcqu6f (A48's other literatures), QUESTION-tmpgjhf0 (what lets a
+  [LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md) (A48's other literatures), [QUESTION-tmpgjhf0](../questions.d/QUESTION-tmpgjhf0.md) (what lets a
   community survive a change of intermediary, and whether governance can
-  be made portable), LEAD-tmpdpb3j, CASE-tmpyx1pv (liquid-democratic
-  YouTube advertising), CLAIM-tmpwqcx4 (the owner's claim that
+  be made portable), [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic
+  YouTube advertising), [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md) (the owner's claim that
   contemporary advertising is a kind of community appropriation) and
-  CLAIM-tmp66s7s (advertiser pools risk cartels, which organizational
+  [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (advertiser pools risk cartels, which organizational
   design can counteract).
 ---
 
@@ -58,10 +58,10 @@ exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says its
 concept of implicit feudalism, the tendency of online community
 infrastructure to provide highly centralized, weakly accountable governance,
 is a close neighbour of the record's concept of community appropriation.
-Unverified until read. It bears on LEAD-tmpcqu6f (A48's other literatures),
-QUESTION-tmpgjhf0 (what lets a community survive a change of intermediary,
-and whether governance can be made portable), LEAD-tmpdpb3j, CASE-tmpyx1pv
-(liquid-democratic YouTube advertising), CLAIM-tmpwqcx4 (the owner's claim
+Unverified until read. It bears on [LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md) (A48's other literatures),
+[QUESTION-tmpgjhf0](../questions.d/QUESTION-tmpgjhf0.md) (what lets a community survive a change of intermediary,
+and whether governance can be made portable), [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md)
+(liquid-democratic YouTube advertising), [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md) (the owner's claim
 that contemporary advertising is a kind of community appropriation) and
-CLAIM-tmp66s7s (advertiser pools risk cartels, which organizational design
+[CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (advertiser pools risk cartels, which organizational design
 can counteract).

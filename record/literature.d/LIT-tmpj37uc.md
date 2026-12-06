@@ -31,13 +31,13 @@ summary: >-
   demand for placement controls; A48 calls it the mirror image of the
   record's advertising observation (advertisers inadvertently supporting
   objectionable publishers) and asks it be prioritized; unverified until
-  read. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-  CLAIM-tmp2ul15 (programmatic allocation alienates the conferral a
-  creator's work generates), CLAIM-tmpt3kjd (centralized ad allocation
+  read. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+  [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic allocation alienates the conferral a
+  creator's work generates), [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md) (centralized ad allocation
   keeps distributed knowledge of advertisers but displaces its
-  authority), CLAIM-tmpf5keq (the owner's claim that display advertising
+  authority), [CLAIM-tmpf5keq](../claims.d/CLAIM-tmpf5keq.md) (the owner's claim that display advertising
   ignores the creator's standing over which advertisers they platform)
-  and CASE-tmptyg2k.
+  and [CASE-tmptyg2k](../cases.d/CASE-tmptyg2k.md).
 ---
 
 <!-- inactive-ok-file: CASE-tmptyg2k CLAIM-tmp2ul15 CLAIM-tmpf5keq CLAIM-tmpt3kjd — Proposed; the entries this registration bears on -->
@@ -59,9 +59,9 @@ it, with observational evidence and experiments on consumer responses and on
 advertisers' demand for placement controls; A48 calls it the mirror image of
 the record's advertising observation (advertisers inadvertently supporting
 objectionable publishers) and asks it be prioritized. It comes from A48's
-reading list (LEAD-tmpcqu6f). It bears on CLAIM-tmp2ul15 (programmatic
+reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic
 allocation alienates the conferral a creator's work generates),
-CLAIM-tmpt3kjd (centralized ad allocation keeps distributed knowledge of
-advertisers but displaces its authority), CLAIM-tmpf5keq (the owner's claim
+[CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md) (centralized ad allocation keeps distributed knowledge of
+advertisers but displaces its authority), [CLAIM-tmpf5keq](../claims.d/CLAIM-tmpf5keq.md) (the owner's claim
 that display advertising ignores the creator's standing over which
-advertisers they platform) and CASE-tmptyg2k.
+advertisers they platform) and [CASE-tmptyg2k](../cases.d/CASE-tmptyg2k.md).

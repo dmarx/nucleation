@@ -33,7 +33,7 @@ summary: >-
   among A's recommended reading on the advertising ecosystem, as a
   history of the commercialization of human attention. It is one of the
   books in A's survey of how the advertising industry understands
-  itself, which bears on CLAIM-tmp2ul15 (programmatic allocation
+  itself, which bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic allocation
   alienates the conferral a creator's work generates). Unverified until
   read.
 ---
@@ -52,5 +52,5 @@ Deferred. Unread, it grounds nothing. Named in A1 (l.478-482) among A's
 recommended reading on the advertising ecosystem, as a history of the
 commercialization of human attention. It is one of the books in A's survey
 of how the advertising industry understands itself, which bears on
-CLAIM-tmp2ul15 (programmatic allocation alienates the conferral a creator's
+[CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic allocation alienates the conferral a creator's
 work generates).

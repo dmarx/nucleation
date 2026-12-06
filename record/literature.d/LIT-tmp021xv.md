@@ -33,9 +33,9 @@ summary: >-
   recommendations and that covert persuasion could be hard for
   participants to detect; A23 notes it does not show that deployed ChatGPT
   answers are influenced by advertising. Unverified until read. It bears
-  on TERM-tmppks73 (dark conferral) and TERM-tmpn6vim (dark curation);
-  LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants under commercial
-  objectives); and CLAIM-1608 (Proposed: specification capture).
+  on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation);
+  [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial
+  objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification capture).
 ---
 
 <!-- inactive-ok-file: CLAIM-1608 — Proposed; an entry this registration bears on -->
@@ -55,6 +55,6 @@ Advertising Ecosystem" (A23), A23 cites it as finding that experimentally
 imposed promotional objectives could influence recommendations and that
 covert persuasion could be hard for participants to detect; A23 notes it
 does not show that deployed ChatGPT answers are influenced by advertising.
-It bears on TERM-tmppks73 (dark conferral) and TERM-tmpn6vim (dark
-curation); LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants under commercial
-objectives); and CLAIM-1608 (Proposed: specification capture).
+It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark
+curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial
+objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification capture).

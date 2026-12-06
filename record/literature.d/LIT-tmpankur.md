@@ -32,9 +32,9 @@ summary: >-
   (l.1909), in the table of where the empirical literature starts, as an
   examination of the difficulty of making distributed local knowledge
   available to centralized platform governance. It bears chiefly on
-  CLAIM-tmpt3kjd (centralized ad allocation keeps distributed knowledge
+  [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md) (centralized ad allocation keeps distributed knowledge
   of advertisers while displacing its authority), and with the
-  deceptive-ad works on CLAIM-tmpnaxhb, CASE-tmppzjmm and LEAD-tmpp6ae9.
+  deceptive-ad works on [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) and [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md).
   Unverified until read.
 ---
 
@@ -51,7 +51,7 @@ Paul Gowder (2023), chapter in The Networked Leviathan: For Democratic Platforms
 Deferred. Unread, it grounds nothing. Named in A7 (l.1909), in the table of
 where the empirical literature starts, as an examination of the difficulty
 of making distributed local knowledge available to centralized platform
-governance. It bears chiefly on CLAIM-tmpt3kjd (centralized ad allocation
+governance. It bears chiefly on [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md) (centralized ad allocation
 keeps distributed knowledge of advertisers while displacing its authority),
-and with the deceptive-ad works on CLAIM-tmpnaxhb, CASE-tmppzjmm and
-LEAD-tmpp6ae9.
+and with the deceptive-ad works on [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) and
+[LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md).

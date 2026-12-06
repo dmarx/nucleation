@@ -27,7 +27,7 @@ summary: >-
   covering elected and nonelected representatives, which A48 finds
   especially compatible with the record's developmental orientation;
   unverified until read. It comes from A48's reading list
-  (LEAD-tmpcqu6f). It bears on CASE-tmpyx1pv (scoped delegation of
+  ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (scoped delegation of
   advertising judgment) and the owner's analogy to representative
   democracy.
 ---
@@ -48,6 +48,6 @@ Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for giving a relational and systemic
 understanding of representation covering elected and nonelected
 representatives, which A48 finds especially compatible with the record's
-developmental orientation. It comes from A48's reading list (LEAD-tmpcqu6f).
-It bears on CASE-tmpyx1pv (scoped delegation of advertising judgment) and
+developmental orientation. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)).
+It bears on [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (scoped delegation of advertising judgment) and
 the owner's analogy to representative democracy.

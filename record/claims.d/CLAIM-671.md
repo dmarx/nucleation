@@ -328,9 +328,9 @@ organization's responsibilities while weakening their practical ability
 to enforce those responsibilities." "An organization can become
 increasingly answerable to people who are becoming increasingly
 incapable of making it answer." A's conditional wording keeps the
-claim's condition, faithfully. The half on enforcement is CLAIM-690's (a
+claim's condition, faithfully. The half on enforcement is [CLAIM-690](CLAIM-690.md)'s (a
 part with no hold on the terms); A17 §8 and A18 §VII of the same
-exchange state the same inversion, noted on CLAIM-690. A46 §16 lists
+exchange state the same inversion, noted on [CLAIM-690](CLAIM-690.md). A46 §16 lists
 this claim among its "Nucleation anchors". The sketch builds a section
 on a claim whose role is supposed, resting on a principle the record
 does not hold (see "Why it is filed as supposed"); a manuscript drawn

@@ -32,7 +32,7 @@ summary: >-
   among A's recommended reading, as an empirical approach to brand
   growth and consumer purchasing behaviour. It is one of the books in
   A's survey of how the advertising industry understands itself, which
-  bears on CLAIM-tmp2ul15 (programmatic allocation alienates the
+  bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic allocation alienates the
   conferral a creator's work generates). Unverified until read.
 ---
 
@@ -49,6 +49,6 @@ Byron Sharp (2010), How Brands Grow: What Marketers Don't Know, Oxford Universit
 Deferred. Unread, it grounds nothing. Named in A1 (l.496-500) among A's
 recommended reading, as an empirical approach to brand growth and consumer
 purchasing behaviour. It is one of the books in A's survey of how the
-advertising industry understands itself, which bears on CLAIM-tmp2ul15
+advertising industry understands itself, which bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)
 (programmatic allocation alienates the conferral a creator's work
 generates).

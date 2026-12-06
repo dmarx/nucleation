@@ -35,13 +35,13 @@ summary: >-
   examines actual delegation and participation across 18 blockchain-based
   organizations. Unverified until read. The owner noticed that the record
   holds nothing on liquid democracy and asked for its literature (U33);
-  A48 answered with this reading list. It bears on LEAD-tmp783zj (read the
-  liquid democracy literature), QUESTION-tmppm1d1 (when shared evaluation
-  becomes coordinated exclusion), CLAIM-tmp66s7s (the owner's claim that
+  A48 answered with this reading list. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the
+  liquid democracy literature), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation
+  becomes coordinated exclusion), [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that
   advertiser pools risk cartels, which organizational design can
-  counteract), QUESTION-tmpud371 (when delegation increases rather than
-  reduces distributed intelligence), CASE-tmpyx1pv (liquid-democratic
-  YouTube advertising) and TERM-tmp3g40m (liquid-democratic patronage).
+  counteract), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation increases rather than
+  reduces distributed intelligence), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic
+  YouTube advertising) and [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic patronage).
 ---
 
 # LIT-tmp0wiyh: What Happens When Anyone Can Be Your Representative? Studying the Use of Liquid Democracy for High-Stakes Decisions in Online Platforms
@@ -58,10 +58,10 @@ working paper 4220.
 Deferred. Unread, it grounds nothing. Named in A48 (line 16307) of the
 exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says it
 examines actual delegation and participation across 18 blockchain-based
-organizations. Unverified until read. It bears on LEAD-tmp783zj (read the
-liquid democracy literature), QUESTION-tmppm1d1 (when shared evaluation
-becomes coordinated exclusion), CLAIM-tmp66s7s (the owner's claim that
+organizations. Unverified until read. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the
+liquid democracy literature), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation
+becomes coordinated exclusion), [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that
 advertiser pools risk cartels, which organizational design can counteract),
-QUESTION-tmpud371 (when delegation increases rather than reduces distributed
-intelligence), CASE-tmpyx1pv (liquid-democratic YouTube advertising) and
-TERM-tmp3g40m (liquid-democratic patronage).
+[QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation increases rather than reduces distributed
+intelligence), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising) and
+[TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic patronage).

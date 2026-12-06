@@ -99,13 +99,13 @@ profound difference between a blacklist and a whitelist: A blacklist asks,
 support?*" "The latter treats commercial association as an intentional
 expression of judgment rather than a default condition from which the
 creator must continually defend themselves." A5's thought experiment sets
-the two side by side with ads and revenue fixed (CASE-tmp6gs5v,
+the two side by side with ads and revenue fixed ([CASE-tmp6gs5v](../cases.d/CASE-tmp6gs5v.md),
 arrangements A and B). A7 §8 on YouTube's creator controls: "Those
 controls partially restore local authority, but they are not equivalent
 to affirmative approval of every advertisement." The burden falls on the
 creator to notice and veto, and the last part of the question, whether
 nonintervention may be read as authorization, is the owner's U3
-(CLAIM-tmprihet): audiences may read an unvetoed ad as endorsed.
+([CLAIM-tmprihet](../claims.d/CLAIM-tmprihet.md)): audiences may read an unvetoed ad as endorsed.
 
 A36 §7 (exchange l.12102-12118), at the owner's U25 (creators as "a
 medium for platforming the message of advertisers"), draws the
@@ -120,6 +120,6 @@ maintaining associational autonomy." That answers the question's middle
 part for this case: under the veto rule the burden falls on the
 publisher. A adds why it grows: "new advertisers and advertising
 creatives can be generated much faster than individual publishers can
-investigate them." LEAD-tmpe080o's arrangement B (publisher blocklists)
+investigate them." [LEAD-tmpe080o](../leads.d/LEAD-tmpe080o.md)'s arrangement B (publisher blocklists)
 against C (publisher-authorized allowlists) is the comparison with the
 rest held fixed. A applies the question faithfully; nothing changes.

@@ -36,7 +36,7 @@ summary: >-
   standing"): "Creators may be collectively indispensable while
   individually substitutable." A restates it at A21 (open source), A27
   (the manuscript) and A33, cited here and not refiled. It gives one
-  answer to QUESTION-461's first half by a variable CLAIM-690 leaves
+  answer to [QUESTION-461](../questions.d/QUESTION-461.md)'s first half by a variable [CLAIM-690](CLAIM-690.md) leaves
   implicit: the scale at which dependence and substitutability are
   measured. The wording is A's (ChatGPT, at A17 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
@@ -76,17 +76,17 @@ individually substitutable."
 
 ## Where it meets the record
 
-- CLAIM-690 holds that control of terms, not the magnitude of dependence,
+- [CLAIM-690](CLAIM-690.md) holds that control of terms, not the magnitude of dependence,
   sorts a dependence: "with the part able to withdraw or renegotiate, the
   whole's need of it becomes the part's hold on its terms". This claim
   says when that condition fails although the need is great: the need is
   of the population, and the part's withdrawal is absorbed by
-  substitution. The scale is what CLAIM-690 leaves unstated.
-- QUESTION-461 asks when a whole's dependence on subordinated contributors
+  substitution. The scale is what [CLAIM-690](CLAIM-690.md) leaves unstated.
+- [QUESTION-461](../questions.d/QUESTION-461.md) asks when a whole's dependence on subordinated contributors
   becomes their effective authority. This answers one condition: only
   where they can act on terms at the scale at which the whole depends on
   them.
-- CLAIM-tmpbv0ce (organized interests sustain pursuits dispersed publics
+- [CLAIM-tmpbv0ce](CLAIM-tmpbv0ce.md) (organized interests sustain pursuits dispersed publics
   cannot) is the same asymmetry of organization seen from the pursuit
   side.
 
@@ -95,7 +95,7 @@ individually substitutable."
 That organizing the population is sufficient for authority, or that a
 union or cooperative will use it well. Nor that every substitutable
 contributor is owed bargaining power: what it is owed is a separate
-question (CLAIM-671, CLAIM-738).
+question ([CLAIM-671](CLAIM-671.md), [CLAIM-738](CLAIM-738.md)).
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A21 §16
 
@@ -108,7 +108,7 @@ not confer reciprocal authority unless the population possesses
 mechanisms for organizing that authority." That is the claim,
 faithfully.
 
-CASE-tmpe4l5w, filed from A21 §8, illustrates the claim (its
+[CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md), filed from A21 §8, illustrates the claim (its
 `illustrates` names it), with a difference its body records: its
 maintainer is not substitutable and still gains no say, "which suggests
 the missing mechanism is organization, not scarcity". So the case fits

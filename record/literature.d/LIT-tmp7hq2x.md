@@ -29,10 +29,10 @@ summary: >-
   Advertising Ecosystem": A27 cites it for the finding that the forty
   largest donors gave more than $2.4 billion through mid-October 2026,
   including $699 million from dark-money groups among them. Unverified
-  until read. It bears on CLAIM-tmptpfvz (disclosure is adequate only on
-  the timescale of the decision it is meant to govern), LEAD-tmp50ulw,
-  QUESTION-tmpgejbg (how provenance, direction and organizing criteria of
-  political influence are coupled) and CASE-tmpyc4wp (AI developers
+  until read. It bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) (disclosure is adequate only on
+  the timescale of the decision it is meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md),
+  [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance, direction and organizing criteria of
+  political influence are coupled) and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers
   funding rival campaigns over AI regulation; it names Anthropic, and the
   filer, an Anthropic model, has a conflict of interest there, which that
   case states).
@@ -52,9 +52,9 @@ Deferred. Unread, it grounds nothing. In the exchange "Contemporary
 Advertising Ecosystem" (A27), A27 cites it for the finding that the forty
 largest donors gave more than $2.4 billion through mid-October 2026,
 including $699 million from dark-money groups among them. It bears on
-CLAIM-tmptpfvz (disclosure is adequate only on the timescale of the decision
-it is meant to govern), LEAD-tmp50ulw, QUESTION-tmpgejbg (how provenance,
+[CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) (disclosure is adequate only on the timescale of the decision
+it is meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md), [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance,
 direction and organizing criteria of political influence are coupled) and
-CASE-tmpyc4wp (AI developers funding rival campaigns over AI regulation; it
+[CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers funding rival campaigns over AI regulation; it
 names Anthropic, and the filer, an Anthropic model, has a conflict of
 interest there, which that case states).

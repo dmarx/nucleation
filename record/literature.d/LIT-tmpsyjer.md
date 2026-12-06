@@ -29,11 +29,11 @@ summary: >-
   A27 (l.8641), without title, as exploiting the staggered entry of
   Craigslist into US counties and finding that newspapers that had
   depended on classified advertising cut newsroom staff and political
-  coverage and lost readership. It bears most directly on LEAD-tmpulhub
+  coverage and lost readership. It bears most directly on [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md)
   (separating ad-subsidy loss from other causes of lost investigative
-  capacity), and on LEAD-tmpntx08 and LEAD-tmpzpq5g (the hypothesized
+  capacity), and on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized
   chain from advertising and concentrated resources to eroded
-  correctability) and CLAIM-tmpu3lwk (commercial, political and
+  correctability) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political and
   technological selection converging on eroding epistemic capability).
   Unverified until read.
 ---
@@ -52,9 +52,9 @@ Deferred. Unread, it grounds nothing. Named in A15 (l.4360) and A27
 (l.8641), without title, as exploiting the staggered entry of Craigslist
 into US counties and finding that newspapers that had depended on classified
 advertising cut newsroom staff and political coverage and lost readership.
-It bears most directly on LEAD-tmpulhub (separating ad-subsidy loss from
-other causes of lost investigative capacity), and on LEAD-tmpntx08 and
-LEAD-tmpzpq5g (the hypothesized chain from advertising and concentrated
-resources to eroded correctability) and CLAIM-tmpu3lwk (commercial,
+It bears most directly on [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from
+other causes of lost investigative capacity), and on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and
+[LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the hypothesized chain from advertising and concentrated
+resources to eroded correctability) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial,
 political and technological selection converging on eroding epistemic
 capability).

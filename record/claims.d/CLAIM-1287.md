@@ -228,11 +228,11 @@ economic benefits can use some of those resources to participate in
 lobbying, regulatory proceedings, litigation and campaign financing.
 Those activities can be legitimate. But they also make the conditions of
 reform endogenous to the arrangement being reformed." "The result may be
-a closing window of institutional opportunity." A connects CLAIM-1284
-(reliance can stabilize a norm) with CLAIM-1371 (a purpose can govern
-its own reconsideration). CLAIM-1284 fits A's second step, "The more
+a closing window of institutional opportunity." A connects [CLAIM-1284](CLAIM-1284.md)
+(reliance can stabilize a norm) with [CLAIM-1371](CLAIM-1371.md) (a purpose can govern
+its own reconsideration). [CLAIM-1284](CLAIM-1284.md) fits A's second step, "The more
 beneficiaries specialize around it, the more interests acquire stakes in
-its continuation". CLAIM-1371 concerns an institution's purpose coming
+its continuation". [CLAIM-1371](CLAIM-1371.md) concerns an institution's purpose coming
 to govern how it is reconsidered, not an institution spending to shape
 its regulation. That first step is this claim's reflexive form: an
 institution "may allocate resources not only toward improving its

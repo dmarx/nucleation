@@ -35,8 +35,8 @@ summary: >-
   across firms using it, modelled replacement values rather than revenue
   or wages, as the gap between the value of a technical commons and the
   resources returned to maintaining it. Unverified until read. It bears on
-  CLAIM-tmpb3a9g (maintenance is illegible to allocation that tracks the
-  consumption of its outputs), LEAD-tmpgrnb1 and CASE-tmpe4l5w.
+  [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) (maintenance is illegible to allocation that tracks the
+  consumption of its outputs), [LEAD-tmpgrnb1](../leads.d/LEAD-tmpgrnb1.md) and [CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md).
 ---
 
 # LIT-tmpp1ktm: The Value of Open Source Software
@@ -55,5 +55,5 @@ replacement value of widely used open-source software of about $4.15 billion
 against a demand-side value of about $8.8 trillion across firms using it,
 modelled replacement values rather than revenue or wages, as the gap between
 the value of a technical commons and the resources returned to maintaining
-it. It bears on CLAIM-tmpb3a9g (maintenance is illegible to allocation that
-tracks the consumption of its outputs), LEAD-tmpgrnb1 and CASE-tmpe4l5w.
+it. It bears on [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) (maintenance is illegible to allocation that
+tracks the consumption of its outputs), [LEAD-tmpgrnb1](../leads.d/LEAD-tmpgrnb1.md) and [CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md).

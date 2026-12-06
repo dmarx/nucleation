@@ -32,7 +32,7 @@ summary: >-
   recommended reading, as an examination of long-term brand building and
   short-term sales activation. It is one of the books in A's survey of
   how the advertising industry understands itself, which bears on
-  CLAIM-tmp2ul15 (programmatic allocation alienates the conferral a
+  [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic allocation alienates the conferral a
   creator's work generates). Unverified until read.
 ---
 
@@ -49,6 +49,6 @@ Les Binet and Peter Field (2013), The Long and the Short of It: Balancing Short 
 Deferred. Unread, it grounds nothing. Named in A1 (l.505-509) among A's
 recommended reading, as an examination of long-term brand building and
 short-term sales activation. It is one of the books in A's survey of how the
-advertising industry understands itself, which bears on CLAIM-tmp2ul15
+advertising industry understands itself, which bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)
 (programmatic allocation alienates the conferral a creator's work
 generates).

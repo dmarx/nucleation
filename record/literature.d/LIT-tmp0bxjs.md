@@ -28,10 +28,10 @@ summary: >-
   Named in A7 (l.1528), among precedents from medical publishing, as
   discussing the risk that advertising placement could imply endorsement
   and undermine the epistemic function of medical publications. It bears
-  on CLAIM-tmpnaxhb (valence-blind targeting turns content that exposes
-  a practice into inventory for it), CASE-tmppzjmm (the supplement
-  investigator whose ad breaks sell supplements), LEAD-tmpp6ae9 and
-  CLAIM-tmpt3kjd. Unverified until read.
+  on [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md) (valence-blind targeting turns content that exposes
+  a practice into inventory for it), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) (the supplement
+  investigator whose ad breaks sell supplements), [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) and
+  [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md). Unverified until read.
 ---
 
 # LIT-tmp0bxjs: Guidelines for advertising on health web sites: Who's guarding the Koop?
@@ -47,7 +47,7 @@ Mildred K. Cho (2000), Western Journal of Medicine 172(4), 230-232.
 Deferred. Unread, it grounds nothing. Named in A7 (l.1528), among precedents
 from medical publishing, as discussing the risk that advertising placement
 could imply endorsement and undermine the epistemic function of medical
-publications. It bears on CLAIM-tmpnaxhb (valence-blind targeting turns
-content that exposes a practice into inventory for it), CASE-tmppzjmm (the
-supplement investigator whose ad breaks sell supplements), LEAD-tmpp6ae9 and
-CLAIM-tmpt3kjd.
+publications. It bears on [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md) (valence-blind targeting turns
+content that exposes a practice into inventory for it), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) (the
+supplement investigator whose ad breaks sell supplements), [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) and
+[CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md).

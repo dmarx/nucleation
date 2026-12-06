@@ -34,9 +34,9 @@ summary: >-
   delays affect research personnel, their later employment and
   publication, relevant to losing early-career researchers and to the
   irreversibility of institutional disruption; unverified until read. It
-  comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-  QUESTION-tmp5hb2f (financing evaluative institutions without capturing
-  their judgments) and LEAD-tmpyjgzl.
+  comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+  [QUESTION-tmp5hb2f](../questions.d/QUESTION-tmp5hb2f.md) (financing evaluative institutions without capturing
+  their judgments) and [LEAD-tmpyjgzl](../leads.d/LEAD-tmpyjgzl.md).
 ---
 
 # LIT-tmptb809: Scientific Talent Leaks Out of Funding Gaps
@@ -53,6 +53,6 @@ Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for showing how NIH funding delays affect
 research personnel, their later employment and publication, relevant to
 losing early-career researchers and to the irreversibility of institutional
-disruption. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-QUESTION-tmp5hb2f (financing evaluative institutions without capturing their
-judgments) and LEAD-tmpyjgzl.
+disruption. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+[QUESTION-tmp5hb2f](../questions.d/QUESTION-tmp5hb2f.md) (financing evaluative institutions without capturing their
+judgments) and [LEAD-tmpyjgzl](../leads.d/LEAD-tmpyjgzl.md).

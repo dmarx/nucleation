@@ -29,15 +29,15 @@ summary: >-
   scheduled to eliminate covered switching charges, data-egress charges
   included, from 12 January 2027, as a precedent for portability, which
   A30 would extend to effective organizational succession. Unverified
-  until read. It bears on CLAIM-tmptpfvz (disclosure is adequate only on
-  the timescale of the decision it is meant to govern), LEAD-tmp50ulw,
-  QUESTION-tmpgejbg (how provenance, direction and organizing criteria of
-  political influence are coupled) and CASE-tmpyc4wp (AI developers
+  until read. It bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) (disclosure is adequate only on
+  the timescale of the decision it is meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md),
+  [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance, direction and organizing criteria of
+  political influence are coupled) and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers
   funding rival campaigns over AI regulation; it names Anthropic, and the
   filer, an Anthropic model, has a conflict of interest there, which that
   case states); A30 cites it for portability and switching rather than
   disclosure, so it also bears on the dependency the open-source line
-  follows (LEAD-tmpgrnb1, CASE-tmpe4l5w).
+  follows ([LEAD-tmpgrnb1](../leads.d/LEAD-tmpgrnb1.md), [CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md)).
 ---
 
 # LIT-tmplalmo: Regulation (EU) 2023/2854 of the European Parliament and of the Council of 13 December 2023 on harmonised rules on fair access to and use of data and amending Regulation (EU) 2017/2394 and Directive (EU) 2020/1828 (Data Act)
@@ -55,12 +55,12 @@ Advertising Ecosystem" (A30), A30 cites its cloud-switching and
 interoperability provisions, which it says are scheduled to eliminate
 covered switching charges, data-egress charges included, from 12 January
 2027, as a precedent for portability, which A30 would extend to effective
-organizational succession. It bears on CLAIM-tmptpfvz (disclosure is
+organizational succession. It bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) (disclosure is
 adequate only on the timescale of the decision it is meant to govern),
-LEAD-tmp50ulw, QUESTION-tmpgejbg (how provenance, direction and organizing
-criteria of political influence are coupled) and CASE-tmpyc4wp (AI
+[LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md), [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance, direction and organizing
+criteria of political influence are coupled) and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI
 developers funding rival campaigns over AI regulation; it names Anthropic,
 and the filer, an Anthropic model, has a conflict of interest there, which
 that case states); A30 cites it for portability and switching rather than
 disclosure, so it also bears on the dependency the open-source line follows
-(LEAD-tmpgrnb1, CASE-tmpe4l5w).
+([LEAD-tmpgrnb1](../leads.d/LEAD-tmpgrnb1.md), [CASE-tmpe4l5w](../cases.d/CASE-tmpe4l5w.md)).

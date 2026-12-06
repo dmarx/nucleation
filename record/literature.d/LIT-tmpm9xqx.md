@@ -33,11 +33,11 @@ summary: >-
   striking down of federal limits on spending coordinated between parties
   and their candidates, which, A25 notes, left direct contribution limits
   in place and did not legalize unrestricted coordination between super
-  PACs and candidates. Unverified until read. It bears on CLAIM-tmptpfvz
+  PACs and candidates. Unverified until read. It bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md)
   (disclosure is adequate only on the timescale of the decision it is
-  meant to govern), LEAD-tmp50ulw, QUESTION-tmpgejbg (how provenance,
+  meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md), [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance,
   direction and organizing criteria of political influence are coupled)
-  and CASE-tmpyc4wp (AI developers funding rival campaigns over AI
+  and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers funding rival campaigns over AI
   regulation; it names Anthropic, and the filer, an Anthropic model, has a
   conflict of interest there, which that case states).
 ---
@@ -57,9 +57,9 @@ Advertising Ecosystem" (A25, A27), A25 cites it for the Court's striking
 down of federal limits on spending coordinated between parties and their
 candidates, which, A25 notes, left direct contribution limits in place and
 did not legalize unrestricted coordination between super PACs and
-candidates. It bears on CLAIM-tmptpfvz (disclosure is adequate only on the
-timescale of the decision it is meant to govern), LEAD-tmp50ulw,
-QUESTION-tmpgejbg (how provenance, direction and organizing criteria of
-political influence are coupled) and CASE-tmpyc4wp (AI developers funding
+candidates. It bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) (disclosure is adequate only on the
+timescale of the decision it is meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md),
+[QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance, direction and organizing criteria of
+political influence are coupled) and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers funding
 rival campaigns over AI regulation; it names Anthropic, and the filer, an
 Anthropic model, has a conflict of interest there, which that case states).

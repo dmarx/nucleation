@@ -29,9 +29,9 @@ summary: >-
   advertising architecture in which a separately operated LLM interprets
   conversational context, selects ads and personalizes their delivery,
   with separation from answer generation meant to keep answers
-  independent. Unverified until read. It bears on TERM-tmppks73 (dark
-  conferral) and TERM-tmpn6vim (dark curation); LEAD-tmpzb3td and
-  LEAD-tmp3yjeb (assistants under commercial objectives); and CLAIM-1608
+  independent. Unverified until read. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark
+  conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and
+  [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md)
   (Proposed: specification capture).
 ---
 
@@ -52,6 +52,6 @@ Advertising Ecosystem" (A23, A27), A23 and A27 cite it for an advertising
 architecture in which a separately operated LLM interprets conversational
 context, selects ads and personalizes their delivery, with separation from
 answer generation meant to keep answers independent. It bears on
-TERM-tmppks73 (dark conferral) and TERM-tmpn6vim (dark curation);
-LEAD-tmpzb3td and LEAD-tmp3yjeb (assistants under commercial objectives);
-and CLAIM-1608 (Proposed: specification capture).
+[TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation);
+[LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives);
+and [CLAIM-1608](../claims.d/CLAIM-1608.md) (Proposed: specification capture).

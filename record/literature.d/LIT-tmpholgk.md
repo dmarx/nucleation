@@ -32,10 +32,10 @@ summary: >-
   (l.1906), in a table of where the empirical literature starts, as
   University of Washington research that documented problematic
   advertising even on mainstream news websites. It bears on
-  CLAIM-tmpnaxhb (valence-blind targeting turns content that exposes a
-  practice into inventory for it), CASE-tmppzjmm (the supplement
-  investigator whose ad breaks sell supplements), LEAD-tmpp6ae9 and
-  CLAIM-tmpt3kjd. Unverified until read.
+  [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md) (valence-blind targeting turns content that exposes a
+  practice into inventory for it), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) (the supplement
+  investigator whose ad breaks sell supplements), [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) and
+  [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md). Unverified until read.
 ---
 
 # LIT-tmpholgk: Bad News: Clickbait and Deceptive Ads on News and Misinformation Websites
@@ -51,7 +51,7 @@ Eric Zeng, Tadayoshi Kohno and Franziska Roesner (2020), IEEE Workshop on Techno
 Deferred. Unread, it grounds nothing. Named in A7 (l.1906), in a table of
 where the empirical literature starts, as University of Washington research
 that documented problematic advertising even on mainstream news websites. It
-bears on CLAIM-tmpnaxhb (valence-blind targeting turns content that exposes
-a practice into inventory for it), CASE-tmppzjmm (the supplement
-investigator whose ad breaks sell supplements), LEAD-tmpp6ae9 and
-CLAIM-tmpt3kjd.
+bears on [CLAIM-tmpnaxhb](../claims.d/CLAIM-tmpnaxhb.md) (valence-blind targeting turns content that exposes
+a practice into inventory for it), [CASE-tmppzjmm](../cases.d/CASE-tmppzjmm.md) (the supplement
+investigator whose ad breaks sell supplements), [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) and
+[CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md).

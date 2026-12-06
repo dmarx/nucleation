@@ -29,8 +29,8 @@ summary: >-
   (A48) for giving preliminary evidence on threatened training pathways
   and research careers, its pilot design limiting generalization;
   unverified until read. It comes from A48's reading list
-  (LEAD-tmpcqu6f). It bears on QUESTION-tmp5hb2f (financing evaluative
-  institutions without capturing their judgments) and LEAD-tmpyjgzl.
+  ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmp5hb2f](../questions.d/QUESTION-tmp5hb2f.md) (financing evaluative
+  institutions without capturing their judgments) and [LEAD-tmpyjgzl](../leads.d/LEAD-tmpyjgzl.md).
 ---
 
 # LIT-tmp96l9h: Early career researcher responses to 2025 United States federal science funding disruptions: a rapid-response pilot survey
@@ -46,6 +46,6 @@ Hammond, Flores, Rouzer, Fernandez, Ralston and Bankston (2026), Frontiers in So
 Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for giving preliminary evidence on threatened
 training pathways and research careers, its pilot design limiting
-generalization. It comes from A48's reading list (LEAD-tmpcqu6f). It bears
-on QUESTION-tmp5hb2f (financing evaluative institutions without capturing
-their judgments) and LEAD-tmpyjgzl.
+generalization. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears
+on [QUESTION-tmp5hb2f](../questions.d/QUESTION-tmp5hb2f.md) (financing evaluative institutions without capturing
+their judgments) and [LEAD-tmpyjgzl](../leads.d/LEAD-tmpyjgzl.md).

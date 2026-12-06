@@ -32,8 +32,8 @@ summary: >-
   Ecosystem" (A9, as a 2024 study of more than 80,000 ads in the 2021
   German federal election, and A48) for distinguishing the audiences advertisers select
   from those algorithmic delivery actually reaches; unverified until
-  read. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-  QUESTION-tmpgejbg, CASE-tmpyc4wp and LEAD-tmpth0ig.
+  read. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+  [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md), [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) and [LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md).
 ---
 
 <!-- inactive-ok-file: CASE-tmpyc4wp — Proposed; the entries this registration bears on -->
@@ -52,5 +52,5 @@ Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A9, as a 2024 study of more than 80,000 ads in
 the 2021 German federal election, and A48) for distinguishing the
 audiences advertisers select from those algorithmic delivery actually
-reaches. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-QUESTION-tmpgejbg, CASE-tmpyc4wp and LEAD-tmpth0ig.
+reaches. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+[QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md), [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) and [LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md).

@@ -31,7 +31,7 @@ summary: >-
   title or authors, as research on political microtargeting that found
   persuasive advantages in some settings but that adding more targeting
   characteristics does not necessarily increase effectiveness; that this
-  is the work A meant is inferred, not given. It bears on LEAD-tmpth0ig
+  is the work A meant is inferred, not given. It bears on [LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md)
   (whether targeted and publicly observable campaigns of equal reach are
   detected and corrected equally). Unverified until read.
 ---
@@ -50,6 +50,6 @@ Deferred. Unread, it grounds nothing. Named in A9 (l.2535), without title or
 authors, as research on political microtargeting that found persuasive
 advantages in some settings but that adding more targeting characteristics
 does not necessarily increase effectiveness; that this is the work A meant
-is inferred, not given. It bears on LEAD-tmpth0ig (whether targeted and
+is inferred, not given. It bears on [LEAD-tmpth0ig](../leads.d/LEAD-tmpth0ig.md) (whether targeted and
 publicly observable campaigns of equal reach are detected and corrected
 equally).

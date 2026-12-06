@@ -30,7 +30,7 @@ summary: >-
   Ecosystem" (A48) for investigating the role of platforms in
   distributing political advertising across Google, Facebook and TikTok;
   unverified until read. It comes from A48's reading list
-  (LEAD-tmpcqu6f). It bears on QUESTION-tmpgejbg and CASE-tmpyc4wp.
+  ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md).
 ---
 
 <!-- inactive-ok-file: CASE-tmpyc4wp — Proposed; the entries this registration bears on -->
@@ -48,5 +48,5 @@ Papakyriakopoulos, Tessono, Narayanan and Kshirsagar (2022), Proceedings of the 
 Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for investigating the role of platforms in
 distributing political advertising across Google, Facebook and TikTok. It
-comes from A48's reading list (LEAD-tmpcqu6f). It bears on QUESTION-tmpgejbg
-and CASE-tmpyc4wp.
+comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md)
+and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md).

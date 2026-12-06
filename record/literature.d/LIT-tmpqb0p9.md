@@ -30,10 +30,10 @@ summary: >-
   that language expressing animosity toward political out-groups
   especially predicted engagement with political social-media posts,
   support for selection of antagonistic content, not for engagement
-  causing authoritarianism. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g
+  causing authoritarianism. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md)
   (the hypothesized chain from advertising and concentrated resources to
-  eroded correctability), LEAD-tmpulhub (separating ad-subsidy loss from
-  other causes of lost investigative capacity) and CLAIM-tmpu3lwk
+  eroded correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from
+  other causes of lost investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md)
   (commercial, political and technological selection converging on
   eroding epistemic capability). Unverified until read.
 ---
@@ -52,8 +52,8 @@ Deferred. Unread, it grounds nothing. Named in A13 (l.3610), without title
 or authors, as finding that language expressing animosity toward political
 out-groups especially predicted engagement with political social-media
 posts, support for selection of antagonistic content, not for engagement
-causing authoritarianism. It bears on LEAD-tmpntx08 and LEAD-tmpzpq5g (the
+causing authoritarianism. It bears on [LEAD-tmpntx08](../leads.d/LEAD-tmpntx08.md) and [LEAD-tmpzpq5g](../leads.d/LEAD-tmpzpq5g.md) (the
 hypothesized chain from advertising and concentrated resources to eroded
-correctability), LEAD-tmpulhub (separating ad-subsidy loss from other causes
-of lost investigative capacity) and CLAIM-tmpu3lwk (commercial, political
+correctability), [LEAD-tmpulhub](../leads.d/LEAD-tmpulhub.md) (separating ad-subsidy loss from other causes
+of lost investigative capacity) and [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) (commercial, political
 and technological selection converging on eroding epistemic capability).

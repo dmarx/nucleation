@@ -34,13 +34,13 @@ summary: >-
   treating liquid democracy as one algorithm. Unverified until read. The
   owner noticed that the record holds nothing on liquid democracy and
   asked for its literature (U33); A48 answered with this reading list. It
-  bears on LEAD-tmp783zj (read the liquid democracy literature),
-  QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
-  exclusion), CLAIM-tmp66s7s (the owner's claim that advertiser pools risk
-  cartels, which organizational design can counteract), QUESTION-tmpud371
+  bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid democracy literature),
+  [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
+  exclusion), [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that advertiser pools risk
+  cartels, which organizational design can counteract), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md)
   (when delegation increases rather than reduces distributed
-  intelligence), CASE-tmpyx1pv (liquid-democratic YouTube advertising) and
-  TERM-tmp3g40m (liquid-democratic patronage).
+  intelligence), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising) and
+  [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic patronage).
 ---
 
 # LIT-tmp12wss: Modeling Liquid Democracy: A Survey of the (Computational) Social Choice Literature
@@ -60,10 +60,10 @@ exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says a
 recent map of the formal literature, including power concentration, cycle
 resolution and epistemic accuracy, which identifies several distinct formal
 failure modes rather than treating liquid democracy as one algorithm.
-Unverified until read. It bears on LEAD-tmp783zj (read the liquid democracy
-literature), QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
-exclusion), CLAIM-tmp66s7s (the owner's claim that advertiser pools risk
-cartels, which organizational design can counteract), QUESTION-tmpud371
+Unverified until read. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid democracy
+literature), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
+exclusion), [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that advertiser pools risk
+cartels, which organizational design can counteract), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md)
 (when delegation increases rather than reduces distributed intelligence),
-CASE-tmpyx1pv (liquid-democratic YouTube advertising) and TERM-tmp3g40m
+[CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising) and [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md)
 (liquid-democratic patronage).

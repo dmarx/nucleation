@@ -34,14 +34,14 @@ summary: >-
   bounded attention, distributed curation and regulatory workload.
   Unverified until read. The owner noticed that the record holds nothing
   on liquid democracy and asked for its literature (U33); A48 answered
-  with this reading list. It bears on LEAD-tmp783zj (read the liquid
-  democracy literature), CASE-tmpyx1pv (liquid-democratic YouTube
-  advertising: scoped delegation of advertising judgment), TERM-tmp3g40m
-  (liquid-democratic patronage), QUESTION-tmpud371 (when delegation
+  with this reading list. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid
+  democracy literature), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube
+  advertising: scoped delegation of advertising judgment), [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md)
+  (liquid-democratic patronage), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation
   increases rather than reduces distributed intelligence),
-  QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
-  exclusion), CLAIM-1712 (delegating a governing function to chosen others
-  can expand autonomy) and CLAIM-tmp66s7s (the owner's claim that
+  [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
+  exclusion), [CLAIM-1712](../claims.d/CLAIM-1712.md) (delegating a governing function to chosen others
+  can expand autonomy) and [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim that
   advertiser pools risk cartels, which organizational design can
   counteract).
 ---
@@ -62,12 +62,12 @@ Joint Conference on Artificial Intelligence (IJCAI 2023), 7069-7070.
 Deferred. Unread, it grounds nothing. Named in A48 (line 16296) of the
 exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says it
 bears especially on bounded attention, distributed curation and regulatory
-workload. Unverified until read. It bears on LEAD-tmp783zj (read the liquid
-democracy literature), CASE-tmpyx1pv (liquid-democratic YouTube advertising:
-scoped delegation of advertising judgment), TERM-tmp3g40m (liquid-democratic
-patronage), QUESTION-tmpud371 (when delegation increases rather than reduces
-distributed intelligence), QUESTION-tmppm1d1 (when shared evaluation becomes
-coordinated exclusion), CLAIM-1712 (delegating a governing function to
-chosen others can expand autonomy) and CLAIM-tmp66s7s (the owner's claim
+workload. Unverified until read. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid
+democracy literature), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising:
+scoped delegation of advertising judgment), [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic
+patronage), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation increases rather than reduces
+distributed intelligence), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes
+coordinated exclusion), [CLAIM-1712](../claims.d/CLAIM-1712.md) (delegating a governing function to
+chosen others can expand autonomy) and [CLAIM-tmp66s7s](../claims.d/CLAIM-tmp66s7s.md) (the owner's claim
 that advertiser pools risk cartels, which organizational design can
 counteract).

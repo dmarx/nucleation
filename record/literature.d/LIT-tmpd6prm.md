@@ -31,12 +31,12 @@ summary: >-
   grounded mechanisms for developing participation, commitment and
   community continuity. Unverified until read. The owner noticed that the
   record holds nothing on liquid democracy and asked for its literature
-  (U33); A48 answered with this reading list. It bears on LEAD-tmpcqu6f
-  (A48's other literatures), LEAD-tmpdpb3j (study what lets online
-  communities survive a change of platform), QUESTION-tmpgjhf0 (what lets
+  (U33); A48 answered with this reading list. It bears on [LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)
+  (A48's other literatures), [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md) (study what lets online
+  communities survive a change of platform), [QUESTION-tmpgjhf0](../questions.d/QUESTION-tmpgjhf0.md) (what lets
   a community survive a change of intermediary, and whether governance can
-  be made portable), CLAIM-1378 (a collective can want a transition and
-  lack the readiness for it) and CLAIM-tmpwqcx4 (the owner's claim that
+  be made portable), [CLAIM-1378](../claims.d/CLAIM-1378.md) (a collective can want a transition and
+  lack the readiness for it) and [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md) (the owner's claim that
   contemporary advertising is a kind of community appropriation).
 ---
 
@@ -58,9 +58,9 @@ Deferred. Unread, it grounds nothing. Named in A48 (line 16400) of the
 exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says it
 gives empirically grounded mechanisms for developing participation,
 commitment and community continuity. Unverified until read. It bears on
-LEAD-tmpcqu6f (A48's other literatures), LEAD-tmpdpb3j (study what lets
-online communities survive a change of platform), QUESTION-tmpgjhf0 (what
+[LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md) (A48's other literatures), [LEAD-tmpdpb3j](../leads.d/LEAD-tmpdpb3j.md) (study what lets
+online communities survive a change of platform), [QUESTION-tmpgjhf0](../questions.d/QUESTION-tmpgjhf0.md) (what
 lets a community survive a change of intermediary, and whether governance
-can be made portable), CLAIM-1378 (a collective can want a transition and
-lack the readiness for it) and CLAIM-tmpwqcx4 (the owner's claim that
+can be made portable), [CLAIM-1378](../claims.d/CLAIM-1378.md) (a collective can want a transition and
+lack the readiness for it) and [CLAIM-tmpwqcx4](../claims.d/CLAIM-tmpwqcx4.md) (the owner's claim that
 contemporary advertising is a kind of community appropriation).

@@ -168,11 +168,11 @@ attempting to establish the accuracy of a claim must bear substantial
 epistemic costs that an organization interested principally in
 circulating the claim need not bear to the same extent." A13's candidate
 B, "Asymmetric epistemic selection" (l.3781), says it "Connects
-CLAIM-1522, CLAIM-656 and CLAIM-1530." The use stretches the claim. This
+[CLAIM-1522](CLAIM-1522.md), [CLAIM-656](CLAIM-656.md) and CLAIM-1530." The use stretches the claim. This
 claim is about work moving from the producer of an artifact to its
 reviewer; A's point is a difference in cost between two producers
 competing for distribution, and nothing moves onto a reviewer. The
-nearer held entry is CLAIM-1436: "because producing a claim costs less
+nearer held entry is [CLAIM-1436](CLAIM-1436.md): "because producing a claim costs less
 than checking it, an influencer who can produce cheaply ... shifts the
 load of legibility onto the evaluator", with "firehose propaganda" among
 its flooding tactics. The claim is unchanged.

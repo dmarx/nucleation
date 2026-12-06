@@ -114,10 +114,10 @@ introduced a demand upon the educator's regulatory capabilities." A
 likens it to "Nucleation's account of AI-generated contributions
 overwhelming code reviewers": "The party introducing candidate artifacts
 can impose verification costs upon the organization receiving them."
-That is CLAIM-1530's move of work and this claim's draw on the
+That is [CLAIM-1530](CLAIM-1530.md)'s move of work and this claim's draw on the
 receiver's capacity, applied faithfully, with the receiver a publisher
 and the artifacts advertisements. A's feedback loop, in which exposing a
 scam draws an audience that becomes inventory for similar advertisers,
 is captioned "a hypothetical feedback mechanism, not an established
-causal pattern across Google properties"; LEAD-tmpp6ae9 carries it. No
+causal pattern across Google properties"; [LEAD-tmpp6ae9](../leads.d/LEAD-tmpp6ae9.md) carries it. No
 change proposed.

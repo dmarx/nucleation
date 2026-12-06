@@ -30,13 +30,13 @@ summary: >-
   of local delegation, even when people delegate to better-informed
   individuals. Unverified until read. The owner noticed that the record
   holds nothing on liquid democracy and asked for its literature (U33);
-  A48 answered with this reading list. It bears on LEAD-tmp783zj (read the
-  liquid democracy literature), QUESTION-tmpud371 (when delegation
+  A48 answered with this reading list. It bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the
+  liquid democracy literature), [QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation
   increases rather than reduces distributed intelligence),
-  QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
-  exclusion), CASE-tmpyx1pv (liquid-democratic YouTube advertising: scoped
-  delegation of advertising judgment), TERM-tmp3g40m (liquid-democratic
-  patronage) and CLAIM-1712 (delegating a governing function to chosen
+  [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
+  exclusion), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising: scoped
+  delegation of advertising judgment), [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic
+  patronage) and [CLAIM-1712](../claims.d/CLAIM-1712.md) (delegating a governing function to chosen
   others can expand autonomy).
 ---
 
@@ -57,10 +57,10 @@ Deferred. Unread, it grounds nothing. Named in A48 (line 16294) of the
 exchange "Contemporary Advertising Ecosystem" (2026-12-06), which says it
 establishes limits on the epistemic benefits of local delegation, even when
 people delegate to better-informed individuals. Unverified until read. It
-bears on LEAD-tmp783zj (read the liquid democracy literature),
-QUESTION-tmpud371 (when delegation increases rather than reduces distributed
-intelligence), QUESTION-tmppm1d1 (when shared evaluation becomes coordinated
-exclusion), CASE-tmpyx1pv (liquid-democratic YouTube advertising: scoped
-delegation of advertising judgment), TERM-tmp3g40m (liquid-democratic
-patronage) and CLAIM-1712 (delegating a governing function to chosen others
+bears on [LEAD-tmp783zj](../leads.d/LEAD-tmp783zj.md) (read the liquid democracy literature),
+[QUESTION-tmpud371](../questions.d/QUESTION-tmpud371.md) (when delegation increases rather than reduces distributed
+intelligence), [QUESTION-tmppm1d1](../questions.d/QUESTION-tmppm1d1.md) (when shared evaluation becomes coordinated
+exclusion), [CASE-tmpyx1pv](../cases.d/CASE-tmpyx1pv.md) (liquid-democratic YouTube advertising: scoped
+delegation of advertising judgment), [TERM-tmp3g40m](../terms.d/TERM-tmp3g40m.md) (liquid-democratic
+patronage) and [CLAIM-1712](../claims.d/CLAIM-1712.md) (delegating a governing function to chosen others
 can expand autonomy).

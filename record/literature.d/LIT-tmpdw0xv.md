@@ -33,9 +33,9 @@ summary: >-
   mechanism by which AI-mediated access reduces encounters with, and
   resources for, the organizations that produce the information; A23 notes
   it concerns Google Search, not ChatGPT, and does not establish publisher
-  revenue effects. Unverified until read. It bears on TERM-tmppks73 (dark
-  conferral) and TERM-tmpn6vim (dark curation); LEAD-tmpzb3td and
-  LEAD-tmp3yjeb (assistants under commercial objectives); and CLAIM-1608
+  revenue effects. Unverified until read. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark
+  conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and
+  [LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md)
   (Proposed: specification capture).
 ---
 
@@ -57,7 +57,7 @@ Google users were less likely to click external links when results included
 an AI summary, as one plausible mechanism by which AI-mediated access
 reduces encounters with, and resources for, the organizations that produce
 the information; A23 notes it concerns Google Search, not ChatGPT, and does
-not establish publisher revenue effects. It bears on TERM-tmppks73 (dark
-conferral) and TERM-tmpn6vim (dark curation); LEAD-tmpzb3td and
-LEAD-tmp3yjeb (assistants under commercial objectives); and CLAIM-1608
+not establish publisher revenue effects. It bears on [TERM-tmppks73](../terms.d/TERM-tmppks73.md) (dark
+conferral) and [TERM-tmpn6vim](../terms.d/TERM-tmpn6vim.md) (dark curation); [LEAD-tmpzb3td](../leads.d/LEAD-tmpzb3td.md) and
+[LEAD-tmp3yjeb](../leads.d/LEAD-tmp3yjeb.md) (assistants under commercial objectives); and [CLAIM-1608](../claims.d/CLAIM-1608.md)
 (Proposed: specification capture).

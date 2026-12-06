@@ -33,12 +33,12 @@ summary: >-
   Ecosystem" (A48) for giving a detailed empirical and regulatory
   account of digital advertising infrastructure, competition and
   intermediary fees; unverified until read. It comes from A48's reading
-  list (LEAD-tmpcqu6f). It bears on CLAIM-tmp2ul15 (programmatic
+  list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic
   allocation alienates the conferral a creator's work generates),
-  CLAIM-tmpt3kjd (centralized ad allocation keeps distributed knowledge
-  of advertisers but displaces its authority), CLAIM-tmpf5keq (the
+  [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md) (centralized ad allocation keeps distributed knowledge
+  of advertisers but displaces its authority), [CLAIM-tmpf5keq](../claims.d/CLAIM-tmpf5keq.md) (the
   owner's claim that display advertising ignores the creator's standing
-  over which advertisers they platform) and CASE-tmptyg2k.
+  over which advertisers they platform) and [CASE-tmptyg2k](../cases.d/CASE-tmptyg2k.md).
 ---
 
 <!-- inactive-ok-file: CASE-tmptyg2k CLAIM-tmp2ul15 CLAIM-tmpf5keq CLAIM-tmpt3kjd — Proposed; the entries this registration bears on -->
@@ -56,9 +56,9 @@ UK Competition and Markets Authority (2020), final report of the market study in
 Deferred. Unread, it grounds nothing. Named in the exchange "Contemporary
 Advertising Ecosystem" (A48) for giving a detailed empirical and regulatory
 account of digital advertising infrastructure, competition and intermediary
-fees. It comes from A48's reading list (LEAD-tmpcqu6f). It bears on
-CLAIM-tmp2ul15 (programmatic allocation alienates the conferral a creator's
-work generates), CLAIM-tmpt3kjd (centralized ad allocation keeps distributed
-knowledge of advertisers but displaces its authority), CLAIM-tmpf5keq (the
+fees. It comes from A48's reading list ([LEAD-tmpcqu6f](../leads.d/LEAD-tmpcqu6f.md)). It bears on
+[CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md) (programmatic allocation alienates the conferral a creator's
+work generates), [CLAIM-tmpt3kjd](../claims.d/CLAIM-tmpt3kjd.md) (centralized ad allocation keeps distributed
+knowledge of advertisers but displaces its authority), [CLAIM-tmpf5keq](../claims.d/CLAIM-tmpf5keq.md) (the
 owner's claim that display advertising ignores the creator's standing over
-which advertisers they platform) and CASE-tmptyg2k.
+which advertisers they platform) and [CASE-tmptyg2k](../cases.d/CASE-tmptyg2k.md).

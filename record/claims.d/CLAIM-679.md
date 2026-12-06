@@ -184,7 +184,7 @@ Converse, the assistant's. A gap of the manuscript governance-of-possibility, §
 
 A30 §III.3 (exchange l.9307-9345), answering the owner's U21 on whether
 the structure of the problem permits incremental reform, cites this
-claim, with TERM-106, for building an alternative to
+claim, with [TERM-106](../terms.d/TERM-106.md), for building an alternative to
 advertising-dependent journalism: "An organization may have enough
 resources to maintain its current configuration, and another
 configuration may be equally inexpensive to maintain, yet transitioning
@@ -197,6 +197,6 @@ every step be budget-neutral holds the organization at its holding cost,
 which is this claim's zero-slack limit, and A's remedy ("Temporary
 subsidies, transition funds, parallel infrastructure and protected
 institutional reserves") is slack held above it. It is a new instance,
-without numbers. CLAIM-tmpgnq7h, filed from A30 in answer to
-QUESTION-tmpwog1c, rests on this claim for that step. No change
+without numbers. [CLAIM-tmpgnq7h](CLAIM-tmpgnq7h.md), filed from A30 in answer to
+[QUESTION-tmpwog1c](../questions.d/QUESTION-tmpwog1c.md), rests on this claim for that step. No change
 proposed.

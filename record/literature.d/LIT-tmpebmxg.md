@@ -29,7 +29,7 @@ summary: >-
   Named in A1 (l.514-518) among A's recommended reading, as a
   foundational historical work on organized persuasion and public
   opinion. It is one of the books in A's survey of how the advertising
-  industry understands itself, which bears on CLAIM-tmp2ul15
+  industry understands itself, which bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)
   (programmatic allocation alienates the conferral a creator's work
   generates). Unverified until read.
 ---
@@ -47,6 +47,6 @@ Edward L. Bernays (1928), Propaganda, New York: Horace Liveright.
 Deferred. Unread, it grounds nothing. Named in A1 (l.514-518) among A's
 recommended reading, as a foundational historical work on organized
 persuasion and public opinion. It is one of the books in A's survey of how
-the advertising industry understands itself, which bears on CLAIM-tmp2ul15
+the advertising industry understands itself, which bears on [CLAIM-tmp2ul15](../claims.d/CLAIM-tmp2ul15.md)
 (programmatic allocation alienates the conferral a creator's work
 generates).

@@ -296,7 +296,7 @@ would compare forms of assistance as this claim separates them. No change propos
 the assistant's (Claude, in this session), relaying A's text.
 
 A23 §IX (exchange l.7659-7661), at the owner's U18 on advertising in LLM
-products, cites this claim with CLAIM-673: they "suggest why long-term
+products, cites this claim with [CLAIM-673](CLAIM-673.md): they "suggest why long-term
 capability development must become an explicit object of evaluation."
 "An assistant can perform extraordinarily well while its user becomes
 less capable of evaluating, replacing or governing it." The citation

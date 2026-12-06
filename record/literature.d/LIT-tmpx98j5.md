@@ -28,11 +28,11 @@ summary: >-
   "Contemporary Advertising Ecosystem": A25 and A27 cite it for 65 pop-up
   super PACs, committees created shortly before an election so that their
   funding is reported only after it, spending about $77 million in the
-  2026 cycle. Unverified until read. It bears on CLAIM-tmptpfvz
+  2026 cycle. Unverified until read. It bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md)
   (disclosure is adequate only on the timescale of the decision it is
-  meant to govern), LEAD-tmp50ulw, QUESTION-tmpgejbg (how provenance,
+  meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md), [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how provenance,
   direction and organizing criteria of political influence are coupled)
-  and CASE-tmpyc4wp (AI developers funding rival campaigns over AI
+  and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers funding rival campaigns over AI
   regulation; it names Anthropic, and the filer, an Anthropic model, has a
   conflict of interest there, which that case states).
 ---
@@ -51,9 +51,9 @@ Deferred. Unread, it grounds nothing. In the exchange "Contemporary
 Advertising Ecosystem" (A25, A27), A25 and A27 cite it for 65 pop-up super
 PACs, committees created shortly before an election so that their funding is
 reported only after it, spending about $77 million in the 2026 cycle. It
-bears on CLAIM-tmptpfvz (disclosure is adequate only on the timescale of the
-decision it is meant to govern), LEAD-tmp50ulw, QUESTION-tmpgejbg (how
+bears on [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) (disclosure is adequate only on the timescale of the
+decision it is meant to govern), [LEAD-tmp50ulw](../leads.d/LEAD-tmp50ulw.md), [QUESTION-tmpgejbg](../questions.d/QUESTION-tmpgejbg.md) (how
 provenance, direction and organizing criteria of political influence are
-coupled) and CASE-tmpyc4wp (AI developers funding rival campaigns over AI
+coupled) and [CASE-tmpyc4wp](../cases.d/CASE-tmpyc4wp.md) (AI developers funding rival campaigns over AI
 regulation; it names Anthropic, and the filer, an Anthropic model, has a
 conflict of interest there, which that case states).
