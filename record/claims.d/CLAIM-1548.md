@@ -33,6 +33,9 @@ line:
 - organizational-normativity
 - dependence-and-domination
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-460
 - QUESTION-461

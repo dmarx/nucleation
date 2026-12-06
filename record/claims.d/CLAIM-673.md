@@ -68,6 +68,8 @@ line:
 works:
 - governance-of-possibility
 - cost-structure-of-possibility
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-605
 complements:

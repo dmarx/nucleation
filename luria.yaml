@@ -1226,7 +1226,7 @@ vocabularies:
           by its jurisdiction more than its content, reshapes the feedback that constrains it, and its
           success erodes the capacities that would evaluate and correct it; the alternative is the
           governed coexistence of heterogeneous demands. No draft yet; filed at the owner''s word
-          (ADR-152)'
+          (ADR-152). Its worked case is the focused work political-economy-of-alignment, a part of it whose members it shares (ADR-tmpq7oos)'
       identity-and-development-of-organization:
         label: 'The Identity and Development of Organization'
         blurb: 'Work I of ChatGPT''s factorization of the research program, pasted by the owner on 2026-12-04, which
@@ -1344,6 +1344,18 @@ vocabularies:
           laws of declining certifiable resolution; saturation told apart from overfitting and capability;
           adaptive exposure and organizational development as the clocks of research; technical inheritance
           and generational development rates; benchmark succession; and governing scientific progress'
+      political-economy-of-alignment:
+        label: 'The Political Economy of Alignment'
+        blurb: 'the manuscript ChatGPT drafted three times in the exchange "Contemporary Advertising Ecosystem"
+          (2026-12-06), at the owner''s U20, U23 and U32: "The Political Economy of Collective Autonomy" (A27),
+          "The Political Economy of Epistemic Reproduction" (A33) and "The Political Economy of Alignment" (A46),
+          each restructuring the last. Alignment as a problem of organizational development, with
+          contemporary advertising as the motivating case: intermediation that separates the production of
+          influence from authority over its allocation, displaces distributed curation, frustrates endorsed
+          pursuits and erodes the capabilities (journalism, open source, science, civic organization) through
+          which a society would correct it; liquid-democratic patronage as the constructive experiment. Part of
+          organizational-origins-of-misalignment, whose worked case it is; its members are that work''s
+          members too (ADR-tmpq7oos)'
 issue_url: https://github.com/dmarx/nucleation/issues/{n}
 # The pending report's age horizon, at the record's own pace: the default 90
 # could not name a stale document in a record a month old (ADR-057).

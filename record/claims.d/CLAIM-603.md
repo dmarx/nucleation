@@ -131,6 +131,8 @@ corroborates:
 works:
 - governance-of-possibility
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
 <!-- inactive-ok-file: CASE-262 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed; cited in the proposed test -->

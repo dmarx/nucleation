@@ -33,6 +33,8 @@ line:
 - self-correction
 works:
 - governance-of-possibility
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-tmpwog1c
 rests_on:

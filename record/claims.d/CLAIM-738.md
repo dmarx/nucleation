@@ -63,6 +63,8 @@ line:
 - will-organization
 works:
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-725
 - CLAIM-743

@@ -23,6 +23,9 @@ date: '2026-11-28'
 line:
 - distributed-agency
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 uses:
 - TERM-200
 - TERM-202

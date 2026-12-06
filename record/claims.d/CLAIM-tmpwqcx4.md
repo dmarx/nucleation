@@ -28,6 +28,8 @@ line:
 - distributed-agency
 works:
 - rightful-power
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-tmpf5keq
 uses:

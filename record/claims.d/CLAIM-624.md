@@ -164,6 +164,8 @@ works:
 - atlas
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-614
 - CLAIM-348

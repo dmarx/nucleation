@@ -29,6 +29,9 @@ line:
 - organizational-normativity
 - records-of-inquiry
 - scholarly-publishing
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-657
 - CLAIM-1572

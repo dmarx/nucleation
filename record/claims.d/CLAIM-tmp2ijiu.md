@@ -32,6 +32,7 @@ line:
 - governing-possibility
 works:
 - organizational-origins-of-misalignment
+- political-economy-of-alignment
 uses:
 - TERM-189
 complements:

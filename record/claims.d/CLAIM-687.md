@@ -85,6 +85,9 @@ date: '2026-11-13'
 line:
 - dependence-and-domination
 - rightful-power
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-480
 complements:

@@ -30,6 +30,9 @@ date: '2026-11-28'
 line:
 - learning-and-inquiry
 - organizational-affect
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1501
 - CLAIM-1518

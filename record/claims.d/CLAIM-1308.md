@@ -24,6 +24,8 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1251
 - CLAIM-1225

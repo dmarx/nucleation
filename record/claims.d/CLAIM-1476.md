@@ -35,6 +35,9 @@ line:
 - organizational-affect
 - dependence-and-domination
 - gamed-evaluators
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-600
 uses:

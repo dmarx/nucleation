@@ -106,6 +106,9 @@ date: '2026-11-12'
 line:
 - dependence-and-domination
 - transient-support
+works:
+- political-economy-of-alignment
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-460
 summary: >-
