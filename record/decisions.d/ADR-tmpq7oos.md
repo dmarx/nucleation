@@ -1,7 +1,18 @@
 ---
 status: Proposed
 title: 'A focused work, The Political Economy of Alignment, is added under organizational-origins-of-misalignment, and a work declared part of another passes its members up'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-06'
+  note: >-
+    Two memberships added and a reason corrected, on the owner's request to
+    elaborate the first pass's exclusions. CLAIM-656 is a member: A33 §8.3
+    states its mechanism; the first pass had given a reason from another
+    exchange's A33. CLAIM-tmp6qn48 is a member: A48, titled as an audit for
+    this manuscript, offers its four-way distinction for it, and ADR-104
+    counts a passage A offers for the manuscript. The first pass read only
+    the three drafts.
 tags:
 - record
 date: '2026-12-06'
@@ -13,7 +24,7 @@ summary: >-
   organizational-origins-of-misalignment, after the owner's ruling that works
   can overlap and a focused work can be subsumed under an organizing one. A
   work declared part of another passes its members up: each member of the
-  focused work is also a member of the umbrella. Sixty-four memberships, found
+  focused work is also a member of the umbrella. Sixty-six memberships, found
   by [ADR-104](ADR-104.md)'s rule, are the first application. Not taken: two focused works
   (an advertising-curation paper and A46 apart), folding the drafts into the
   umbrella with no work of their own, and a structural "part of" field between
@@ -71,7 +82,9 @@ chose: "go ahead with the one focused work".
 - **Membership is [ADR-104](ADR-104.md)'s rule**, read against the three drafts: an entry
   is a member when a draft states its proposition or uses it as a step. A
   citation in A27's provenance table, or only in A33's or A46's "Nucleation
-  anchors" lists, does not count by itself. Sixty-four memberships are the
+  anchors" lists, does not count by itself. A passage A explicitly offers for
+  the manuscript counts as ADR-104 says; A48, "Literature-gap audit for *The
+  Political Economy of Alignment*", is one. Sixty-six memberships are the
   first application:
 
   | Draft | Section | Members |
@@ -91,6 +104,7 @@ chose: "go ahead with the one focused work".
   | A27, A33 §13 | creators collectively indispensable | [CLAIM-tmptsl86](../claims.d/CLAIM-tmptsl86.md) |
   | A27, A46 §5.1 | interruption's resumption cost | [CLAIM-tmpe1f8v](../claims.d/CLAIM-tmpe1f8v.md) |
   | A33 | §7 | [CLAIM-tmpb3a9g](../claims.d/CLAIM-tmpb3a9g.md) |
+  | A33 | §8.3 | [CLAIM-656](../claims.d/CLAIM-656.md) |
   | A33 | §11 | [CLAIM-tmpu3lwk](../claims.d/CLAIM-tmpu3lwk.md) |
   | A33 §12, A46 §5.2 | asymmetric resolve | [CLAIM-tmpbv0ce](../claims.d/CLAIM-tmpbv0ce.md) |
   | A33 | §12.2 | [CLAIM-tmptpfvz](../claims.d/CLAIM-tmptpfvz.md) |
@@ -101,11 +115,14 @@ chose: "go ahead with the one focused work".
   | A46 | §19.6 | [CLAIM-tmp2bumj](../claims.d/CLAIM-tmp2bumj.md) |
   | A46 | §21 | [CLAIM-1390](../claims.d/CLAIM-1390.md), [CLAIM-1429](../claims.d/CLAIM-1429.md) |
   | A46 | its close | [CLAIM-tmp2ijiu](../claims.d/CLAIM-tmp2ijiu.md) |
+  | A48 | §1, offered for the manuscript | [CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md) |
 
   [CLAIM-687](../claims.d/CLAIM-687.md) is stated, not cited: A27 §7.1 builds the inversion from
   [CLAIM-671](../claims.d/CLAIM-671.md) and [CLAIM-690](../claims.d/CLAIM-690.md), and its first half is [CLAIM-687](../claims.d/CLAIM-687.md)'s proposition, as
-  that claim's note of 2026-12-06 says. [CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md) is not a member: A46
-  §18.1 states two of its four things.
+  that claim's note of 2026-12-06 says. A46 §18.1 states two of [CLAIM-tmp6qn48](../claims.d/CLAIM-tmp6qn48.md)'s four things (authority to
+  exercise a capability against authority to govern the terms of its
+  exercise); A48 §1 states all four as "one important distinction our
+  framework could contribute", which "our advertising proposal requires".
 
 ## The expectation, checked
 
@@ -115,15 +132,22 @@ begins after §12). In A33 and A46 almost every citation sits in a "Nucleation
 anchors" list; the in-text ones are [CLAIM-523](../claims.d/CLAIM-523.md) (A33 §14), [CLAIM-1357](../claims.d/CLAIM-1357.md) (A46 §2),
 and [CLAIM-1390](../claims.d/CLAIM-1390.md) and [CLAIM-1429](../claims.d/CLAIM-1429.md) (A46 §21). The claims the drafts state
 without citing were taken from the filers' notes, each of which quotes the
-passage. Twenty-eight entries appear only in anchor or provenance lists and are
+passage. Twenty-seven entries appear only in anchor or provenance lists and are
 not members yet: [CLAIM-099](../claims.d/CLAIM-099.md), [CLAIM-403](../claims.d/CLAIM-403.md), [CLAIM-418](../claims.d/CLAIM-418.md), [CLAIM-545](../claims.d/CLAIM-545.md), [CLAIM-552](../claims.d/CLAIM-552.md),
-[CLAIM-656](../claims.d/CLAIM-656.md), [CLAIM-679](../claims.d/CLAIM-679.md), [CLAIM-732](../claims.d/CLAIM-732.md), [CLAIM-1246](../claims.d/CLAIM-1246.md), [CLAIM-1286](../claims.d/CLAIM-1286.md), [CLAIM-1334](../claims.d/CLAIM-1334.md),
+[CLAIM-679](../claims.d/CLAIM-679.md), [CLAIM-732](../claims.d/CLAIM-732.md), [CLAIM-1246](../claims.d/CLAIM-1246.md), [CLAIM-1286](../claims.d/CLAIM-1286.md), [CLAIM-1334](../claims.d/CLAIM-1334.md),
 [CLAIM-1375](../claims.d/CLAIM-1375.md), [CLAIM-1398](../claims.d/CLAIM-1398.md), [CLAIM-1430](../claims.d/CLAIM-1430.md), [CLAIM-1453](../claims.d/CLAIM-1453.md), [CLAIM-1502](../claims.d/CLAIM-1502.md), [CLAIM-1506](../claims.d/CLAIM-1506.md),
 [CLAIM-1516](../claims.d/CLAIM-1516.md), [CLAIM-1522](../claims.d/CLAIM-1522.md), [CLAIM-1525](../claims.d/CLAIM-1525.md), [CLAIM-1527](../claims.d/CLAIM-1527.md), [CLAIM-1540](../claims.d/CLAIM-1540.md), [CLAIM-1561](../claims.d/CLAIM-1561.md),
 [CLAIM-1597](../claims.d/CLAIM-1597.md), [CLAIM-1608](../claims.d/CLAIM-1608.md), [CLAIM-1615](../claims.d/CLAIM-1615.md), [CLAIM-1649](../claims.d/CLAIM-1649.md) and [CLAIM-1704](../claims.d/CLAIM-1704.md). An anchor
 list says a section draws on an entry; whether the section's text uses it is
-a reading of that section, not yet done. [CLAIM-656](../claims.d/CLAIM-656.md) is the likeliest: A33 §10
-builds a test on its mechanism.
+a reading of that section, not yet done. Reading one such section shows why
+the list is not the test: A33 §8.4 anchors CLAIM-656, but the claim is stated
+in §8.3, "the selection of informational products according to their ability
+to elicit consumption", set apart from "the loss of historical advertising
+subsidies" as a mechanism needing "separate empirical investigation", which
+is the claim and its strongest rival. It was a member all along, found by
+reading, not by the list. (Version 1 gave a different reason, "A33 §10 builds
+a test on its mechanism"; that A33 §10 is another exchange's, cited in
+CLAIM-656's own field.)
 
 ## Alternatives considered
 
@@ -150,9 +174,10 @@ builds a test on its mechanism.
 
 - `luria.yaml` gains one work; organizational-origins-of-misalignment's blurb
   names the part. The change waits on the owner's merge.
-- Sixty-four entries gain both terms (one, [CLAIM-tmp2ijiu](../claims.d/CLAIM-tmp2ijiu.md), already held the
+- Sixty-six entries gain both terms (one, [CLAIM-tmp2ijiu](../claims.d/CLAIM-tmp2ijiu.md), already held the
   umbrella). Membership says nothing of standing: forty-odd members are
   Proposed, and a manuscript drawn from the work carries their conditions, as
   [CLAIM-671](../claims.d/CLAIM-671.md)'s note warns for its supposed role.
 - The anchor-only entries wait for a section-by-section reading of A33 and
-  A46.
+  A46. Other passages A offers for the manuscript (in A48, and in A47 if any)
+  have not been read for membership beyond A48 §1.
