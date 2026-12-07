@@ -1,6 +1,6 @@
 ---
 name: promotion-look
-version: 1
+version: 2
 status: current
 purpose: >-
   Read one shard of a promotion review (the promotion-review skill): the
@@ -40,8 +40,12 @@ against it when:
   `undercuts`, `counterexample_to`, `denies` or `rivals` it, and nothing on
   the record answers that objection;
 - **a dated note tells against it**: a "Note of …" section says a reading
-  qualifies or contradicts it, that it is mispaired, too broad, or awaiting
-  something, and nothing later settles that;
+  qualifies or contradicts it, that it is mispaired or too broad, and
+  nothing later settles that. **A note that only says the entry is waiting
+  on a test, a case or a study not yet run is not against it** (the owner,
+  2026-12-07: "promote them and move the untested defeaters into LEADs";
+  ADR-179, Proposed "is a flag … not a waiting room"). Promote it, and name
+  the Open LEAD that carries the test, or say "needs a LEAD: <the test>";
 - **its own text marks it unheld**: `role: counter`, `supposed` or
   `disclaimed` (a position the record states in order to answer or
   suppose, not to hold), a `status_note` giving a reason it stays Proposed,
@@ -102,8 +106,17 @@ Return as your reply, not a file:
 
 ## Changes
 
+- v2: a note that only waits on an untested test no longer holds an entry
+  back; the test goes to a LEAD. After v1's run of 2026-12-07, where
+  reviewers left such entries, and the owner's ruling on them.
 - v1: first version, for the promotion review of 2026-12-07.
 
 ## Known failure modes
 
-None yet.
+- **Waiting counted as against** (v1, 2026-12-07): reviewers left entries
+  whose only hold was an untested defeater. Fixed in v2 by the owner's
+  ruling.
+- **Premises in other shards** (v1): reviewers differed on whether a
+  Proposed premise reviewed elsewhere made a row conditional. The compile
+  resolves premises across shards, on `rests_on` and `grounds`, so a
+  reviewer may give promote and name the premise.
