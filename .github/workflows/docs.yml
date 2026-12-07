@@ -36,6 +36,11 @@
 #                  in-flight rebases, reintroducing the conflict fragments
 #                  exist to remove).
 #
+# Started by hand (workflow_dispatch), a run does what a push or the schedule
+# does: `docs` (on by default) runs docs-generate, docs-lint and back-merge on
+# main, and `collect` (off by default) runs the collection. It replaces a
+# push run that never started, such as one an Actions outage stranded.
+#
 # One caution for maintainers: GitHub skips a workflow run when the head
 # commit message carries its skip marker, in the first or last line, in any
 # of its five spellings — so a commit message *describing* the bot's commit
@@ -51,6 +56,20 @@ on:
     # Weekly collection. Adjust to taste; the only wrong answer is "every merge".
     - cron: "0 9 * * 1"
   workflow_dispatch:
+    # A run started by hand does what a push or the schedule does, so a push
+    # run an Actions outage stranded can be replaced (luria's CI and template
+    # since dmarx/luria#431). `docs` runs docs-generate, docs-lint and
+    # back-merge on main only, where codes are concretized; `collect`
+    # commits too, so it is asked for.
+    inputs:
+      docs:
+        description: "Repair, regenerate, lint and back-merge main, as a push does"
+        type: boolean
+        default: true
+      collect:
+        description: "Collect changelog fragments, as the weekly run does"
+        type: boolean
+        default: false
 
 # On a pull request, a newer push cancels the run it overtakes (ADR-054).
 # docs-check's repair rebases onto the branch before pushing, so an older
@@ -67,14 +86,18 @@ on:
 # pending run, so a third push replaces the one waiting; that is harmless,
 # because docs-generate checks out the branch, not the triggering commit,
 # and the run that does start regenerates everything merged before it.
-# Scheduled and manual runs keep a group of their own.
+# A manual run on main joins the push group, since it does what a push does;
+# scheduled runs and manual runs elsewhere keep a group of their own.
 concurrency:
-  group: ${{ github.event_name == 'pull_request' && format('docs-pr-{0}', github.head_ref) || github.event_name == 'push' && 'docs-main' || format('docs-run-{0}', github.run_id) }}
+  group: ${{ github.event_name == 'pull_request' && format('docs-pr-{0}', github.head_ref) || (github.event_name == 'push' || github.event_name == 'workflow_dispatch' && github.ref_name == 'main') && 'docs-main' || format('docs-run-{0}', github.run_id) }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   docs-generate:
-    if: github.event_name == 'push'
+    if: >-
+      github.event_name == 'push' ||
+      (github.event_name == 'workflow_dispatch' && inputs.docs &&
+      github.ref_name == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -98,7 +121,10 @@ jobs:
           concretize: "true"
 
   docs-lint:
-    if: github.event_name == 'push'
+    if: >-
+      github.event_name == 'push' ||
+      (github.event_name == 'workflow_dispatch' && inputs.docs &&
+      github.ref_name == github.event.repository.default_branch)
     needs: docs-generate
     runs-on: ubuntu-latest
     steps:
@@ -117,7 +143,10 @@ jobs:
       - run: pip install -q luria==1.21.1 && python .github/scripts/retired_citations.py
 
   back-merge:
-    if: github.event_name == 'push'
+    if: >-
+      github.event_name == 'push' ||
+      (github.event_name == 'workflow_dispatch' && inputs.docs &&
+      github.ref_name == github.event.repository.default_branch)
     needs: [docs-generate, docs-lint]
     runs-on: ubuntu-latest
     permissions:
@@ -157,12 +186,19 @@ jobs:
       - run: pip install -q luria==1.21.1 && python .github/scripts/retired_citations.py
 
   collect:
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    # After docs-generate, from the branch tip, so the two bot pushes do not
+    # race; `!cancelled()` lets it run when docs-generate was skipped.
+    needs: docs-generate
+    if: >-
+      ${{ !cancelled() && (github.event_name == 'schedule' ||
+      (github.event_name == 'workflow_dispatch' && inputs.collect)) }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
