@@ -14,7 +14,7 @@ what makes a will-organization the agent's own, and normativity across the scale
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 0 | 3 | 0 | 3 | 6 |
+| CLAIM | 3 | 0 | 0 | 3 | 6 |
 | QUESTION | 0 | 0 | 0 | 4 | 4 |
 | TERM | 0 | 0 | 0 | 2 | 2 |
 | CASE | 2 | 0 | 0 | 0 | 2 |
@@ -32,7 +32,7 @@ Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
 - [CASE-129](../../record/cases.d/CASE-129.md) — The alarm that learned and the one disabled *(Active)*: 6 rest on it
-- [CLAIM-742](../../record/claims.d/CLAIM-742.md) — Blame and accountability are not the same *(Proposed)*: 3 rest on it, interpretive
+- [CLAIM-742](../../record/claims.d/CLAIM-742.md) — Blame and accountability are not the same *(Active)*: 3 rest on it, interpretive
 - [TERM-006](../../record/terms.d/TERM-006.md) — organizational authenticity *(Deferred)*: 3 rest on it
 - [TERM-012](../../record/terms.d/TERM-012.md) — cross-scale concordance *(Deferred)*: 3 rest on it
 
@@ -50,11 +50,11 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
-- [THEORY-1285](../../record/theory.d/THEORY-1285.md) — Whose action it is results from individuation *(Proposed)* ← [QUESTION-011](../../record/questions.d/QUESTION-011.md), [CASE-128](../../record/cases.d/CASE-128.md)
+- [THEORY-1285](../../record/theory.d/THEORY-1285.md) — Whose action it is results from individuation *(Active)* ← [QUESTION-011](../../record/questions.d/QUESTION-011.md), [CASE-128](../../record/cases.d/CASE-128.md)
 - [THEORY-027](../../record/theory.d/THEORY-027.md) — Liberalism and Pareto clash despite comparability *(Active)* ← [QUESTION-007](../../record/questions.d/QUESTION-007.md)
 - [THEORY-029](../../record/theory.d/THEORY-029.md) — Higher-order attitudes can't confer ownership *(Proposed)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
 - [THEORY-040](../../record/theory.d/THEORY-040.md) — Manipulation cases have no shown historical escape *(Proposed)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
-- [THEORY-047](../../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Proposed)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
+- [THEORY-047](../../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Active)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
 - [THEORY-054](../../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)* ← [CLAIM-016](../../record/claims.d/CLAIM-016.md)
 - [THEORY-067](../../record/theory.d/THEORY-067.md) — Self-control needs no faculty of will *(Proposed)* ← [CASE-128](../../record/cases.d/CASE-128.md)
 - [THEORY-074](../../record/theory.d/THEORY-074.md) — Self-reports miss implicit true-self accessibility *(Proposed)* ← [QUESTION-057](../../record/questions.d/QUESTION-057.md)
@@ -65,7 +65,7 @@ through it.
 - [THEORY-122](../../record/theory.d/THEORY-122.md) — Responsibility needs normative competence *(Proposed)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
 - [THEORY-147](../../record/theory.d/THEORY-147.md) — Attributability and accountability are independent *(Proposed)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
 - [THEORY-1118](../../record/theory.d/THEORY-1118.md) — Mesh accounts must accept manipulees or history *(Active)* ← [CLAIM-364](../../record/claims.d/CLAIM-364.md)
-- [THEORY-1853](../../record/theory.d/THEORY-1853.md) — False needs let administration contain change *(Proposed)* ← [QUESTION-057](../../record/questions.d/QUESTION-057.md)
+- [THEORY-1853](../../record/theory.d/THEORY-1853.md) — False needs let administration contain change *(Active)* ← [QUESTION-057](../../record/questions.d/QUESTION-057.md)
 - [THEORY-1915](../../record/theory.d/THEORY-1915.md) — AI support opens an attributability gap *(Proposed)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
 - [THEORY-1973](../../record/theory.d/THEORY-1973.md) — Determinism can't undermine the reactive attitudes *(Proposed)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
 - [THEORY-1987](../../record/theory.d/THEORY-1987.md) — Attributability and accountability deserts differ *(Proposed)* ← [QUESTION-068](../../record/questions.d/QUESTION-068.md)
@@ -97,12 +97,12 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-742](../../record/claims.d/CLAIM-742.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Blame and accountability are not the same [bears_on [QUESTION-068](../../record/questions.d/QUESTION-068.md)] (also: organizational-normativity, distributed-agency, rightful-power)
+- [CLAIM-742](../../record/claims.d/CLAIM-742.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 3 rest on it: Blame and accountability are not the same [bears_on [QUESTION-068](../../record/questions.d/QUESTION-068.md)] (also: organizational-normativity, distributed-agency, rightful-power)
+- [CLAIM-364](../../record/claims.d/CLAIM-364.md), Active (interpretive, counter), 2 rest on it: Silenced and negotiating processes look alike [grounds [THEORY-1118](../../record/theory.d/THEORY-1118.md); undercuts [ARG-030](../../record/arguments.d/ARG-030.md)] (also: will-organization)
+- [CLAIM-362](../../record/claims.d/CLAIM-362.md), Active (interpretive, thesis), 0 rest on it: Non-domination is part of authenticity, not all [complements [CLAIM-016](../../record/claims.d/CLAIM-016.md)] (also: will-organization)
 - [CLAIM-016](../../record/claims.d/CLAIM-016.md), Deferred (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 2 rest on it: Own will is integrated, answerable commitment [grounds [THEORY-029](../../record/theory.d/THEORY-029.md), [THEORY-040](../../record/theory.d/THEORY-040.md), [THEORY-047](../../record/theory.d/THEORY-047.md), [THEORY-054](../../record/theory.d/THEORY-054.md); uses [TERM-006](../../record/terms.d/TERM-006.md), [TERM-012](../../record/terms.d/TERM-012.md); answers [QUESTION-011](../../record/questions.d/QUESTION-011.md); complements [CLAIM-362](../../record/claims.d/CLAIM-362.md)]
-- [CLAIM-364](../../record/claims.d/CLAIM-364.md), Proposed (interpretive, counter), 2 rest on it: Silenced and negotiating processes look alike [grounds [THEORY-1118](../../record/theory.d/THEORY-1118.md); undercuts [ARG-030](../../record/arguments.d/ARG-030.md)] (also: will-organization)
 - [CLAIM-096](../../record/claims.d/CLAIM-096.md), Deferred (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Interacting wills are a normative object [rests_on [CLAIM-016](../../record/claims.d/CLAIM-016.md); answers [QUESTION-007](../../record/questions.d/QUESTION-007.md)]
 - [CLAIM-104](../../record/claims.d/CLAIM-104.md), Deferred (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Authenticity grounds normativity downward only [rests_on [CLAIM-016](../../record/claims.d/CLAIM-016.md); bears_on [QUESTION-007](../../record/questions.d/QUESTION-007.md)]
-- [CLAIM-362](../../record/claims.d/CLAIM-362.md), Proposed (interpretive, thesis), 0 rest on it: Non-domination is part of authenticity, not all [complements [CLAIM-016](../../record/claims.d/CLAIM-016.md)] (also: will-organization)
 
 ### QUESTION
 

@@ -59,7 +59,7 @@ file is wrong.
 - `.claude/briefs/`: the briefs delegated workers are given (readers,
   filers, summary writers, checkers), versioned with the runs they were
   used in. Each is a template rendered with the standing instructions of
-  its kind of worker ([ADR-tmp8hac8](record/decisions.d/ADR-tmp8hac8.md)): render it with
+  its kind of worker ([ADR-189](record/decisions.d/ADR-189.md)): render it with
   `scratch/tools/render_brief.py`, then point the worker at the rendered
   file with its parameters; do not paraphrase it. Fix a brief in the pull request of the run that showed
   its flaw ([ADR-163](record/decisions.d/ADR-163.md)).
@@ -161,7 +161,7 @@ upload or a work, and for reading registered works. Its steps are the
 view over its argument kept in `scratch/manuscripts/<work>/`. Its steps are
 the `write-manuscript` skill (`.claude/skills/write-manuscript/SKILL.md`).
 
-[ADR-tmp0ao99](record/decisions.d/ADR-tmp0ao99.md) holds that an entry worked into a manuscript's argument is
+[ADR-187](record/decisions.d/ADR-187.md) holds that an entry worked into a manuscript's argument is
 held, and is promoted unless the record says otherwise. Its steps are the
 `promotion-review` skill (`.claude/skills/promotion-review/SKILL.md`).
 

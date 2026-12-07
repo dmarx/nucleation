@@ -1370,7 +1370,7 @@ vocabularies:
   # The briefs delegated workers are given, one term per current brief
   # (ADR-163). The `brief` view renders each from its template,
   # .claude/briefs/<term>.md.j2, with the standing instructions of its
-  # role, into docs/briefs/<term>.md (ADR-tmp8hac8). A new brief is a
+  # role, into docs/briefs/<term>.md (ADR-189). A new brief is a
   # new term and a new template; a retired one leaves the list.
   briefs:
     label: Briefs
@@ -1416,7 +1416,7 @@ vocabularies:
         blurb: inferring from the record's neighbourhood which of a set of alternatives the owner's views favour
       promotion-look:
         label: A promotion review, one shard
-        blurb: 'reading one shard of a promotion review (ADR-tmp0ao99): a verdict, promote or leave, on each Proposed entry a manuscript cites'
+        blurb: 'reading one shard of a promotion review (ADR-187): a verdict, promote or leave, on each Proposed entry a manuscript cites'
       provenance-repair:
         label: Repair missing provenance edges
         blurb: adding missing `grounds` and `corroborates` edges so claims credit their prior literature
@@ -3132,7 +3132,7 @@ views:
     output: docs/dialectic.md
   # A page per brief: the brief a worker reads, its template with the
   # standing instructions of its role composed in, and the index of them
-  # (ADR-tmp8hac8).
+  # (ADR-189).
   brief:
     each: briefs
     template: .claude/briefs/parts/page.md.j2

@@ -85,7 +85,7 @@ through it.
 - [THEORY-1770](../../record/theory.d/THEORY-1770.md) — Agents nearly never ace hypothesis revision *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [THEORY-1816](../../record/theory.d/THEORY-1816.md) — Saint-Domingue theatre upheld the racial scale *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
 - [THEORY-1820](../../record/theory.d/THEORY-1820.md) — Colonial theatre's story includes its enslaved *(Proposed)* ← [CLAIM-403](../../record/claims.d/CLAIM-403.md)
-- [THEORY-1918](../../record/theory.d/THEORY-1918.md) — Platforms cheapen exit, lack effective voice *(Proposed)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
+- [THEORY-1918](../../record/theory.d/THEORY-1918.md) — Platforms cheapen exit, lack effective voice *(Active)* ← [CLAIM-523](../../record/claims.d/CLAIM-523.md)
 - [THEORY-2004](../../record/theory.d/THEORY-2004.md) — Logical probability is analytic confirmation *(Proposed)* ← [CLAIM-294](../../record/claims.d/CLAIM-294.md)
 - [THEORY-2094](../../record/theory.d/THEORY-2094.md) — Paradigms enable puzzles and expose anomalies *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
 - [THEORY-2382](../../record/theory.d/THEORY-2382.md) — An explanation answers a why-question fixed by its context *(Proposed)* ← [CLAIM-470](../../record/claims.d/CLAIM-470.md)

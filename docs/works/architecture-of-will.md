@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [architecture-of-will
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 1 |
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -39,7 +39,7 @@ Promotion candidates (Proposed, 5 or more rest on it): none.
 
 Proposed members whose warrant is demonstrated.
 
-- [CLAIM-889](../../record/claims.d/CLAIM-889.md) — Will-organization beats control on Northstar *(Proposed)*: 1 rest on it
+- None.
 
 ## Readings the work argues from
 
@@ -65,7 +65,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-889](../../record/claims.d/CLAIM-889.md), Proposed (demonstrated, thesis), 1 rest on it: Will-organization beats control on Northstar
+- [CLAIM-889](../../record/claims.d/CLAIM-889.md), Active (demonstrated, thesis), 1 rest on it: Will-organization beats control on Northstar
 
 ## Retired, bearing on members
 

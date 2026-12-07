@@ -14,9 +14,9 @@ what makes a life go well for the one living it and what makes it meaningful —
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 7 | 19 | 0 | 0 | 26 |
+| CLAIM | 11 | 15 | 0 | 0 | 26 |
 | QUESTION | 7 | 0 | 0 | 0 | 7 |
-| TERM | 0 | 2 | 0 | 0 | 2 |
+| TERM | 1 | 1 | 0 | 0 | 2 |
 | CASE | 0 | 3 | 0 | 0 | 3 |
 | ARG | 0 | 7 | 0 | 0 | 7 |
 | LEAD | 2 | 0 | 0 | 0 | 2 |
@@ -40,7 +40,7 @@ luria's pending report counts.
 
 - [CLAIM-352](../../record/claims.d/CLAIM-352.md) — Sen's two freedoms map reach and organization *(Active)*: 20 rest on it, interpretive
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md) — Assess support by capability trajectory *(Active)*: 18 rest on it, demonstrated
-- [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 16 rest on it, interpretive
+- [CLAIM-1382](../../record/claims.d/CLAIM-1382.md) — A sycophantic chatbot can counterfeit all three basic needs *(Proposed)*: 15 rest on it, interpretive
 - [CASE-430](../../record/cases.d/CASE-430.md) — Coupled competence and valuation model of interest *(Proposed)*: 5 rest on it
 
 Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CASE-430](../../record/cases.d/CASE-430.md).
@@ -58,10 +58,10 @@ the members they touch. A member linked only through a reading is attached
 through it.
 
 - [THEORY-1836](../../record/theory.d/THEORY-1836.md) — Meaning is loving worthy objects actively *(Active)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-680](../../record/claims.d/CLAIM-680.md), [CLAIM-683](../../record/claims.d/CLAIM-683.md), [CLAIM-689](../../record/claims.d/CLAIM-689.md), [TERM-120](../../record/terms.d/TERM-120.md), [ARG-106](../../record/arguments.d/ARG-106.md)
-- [THEORY-1853](../../record/theory.d/THEORY-1853.md) — False needs let administration contain change *(Proposed)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-102](../../record/arguments.d/ARG-102.md), [ARG-108](../../record/arguments.d/ARG-108.md)
+- [THEORY-1853](../../record/theory.d/THEORY-1853.md) — False needs let administration contain change *(Active)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-102](../../record/arguments.d/ARG-102.md), [ARG-108](../../record/arguments.d/ARG-108.md)
 - [THEORY-1861](../../record/theory.d/THEORY-1861.md) — Tools replacing labour enslave their users *(Proposed)* ← [CLAIM-674](../../record/claims.d/CLAIM-674.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-102](../../record/arguments.d/ARG-102.md)
 - [THEORY-1609](../../record/theory.d/THEORY-1609.md) — Low future-self similarity predicts impatience *(Active)* ← [QUESTION-299](../../record/questions.d/QUESTION-299.md), [QUESTION-301](../../record/questions.d/QUESTION-301.md), [CASE-323](../../record/cases.d/CASE-323.md)
-- [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)
+- [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)
 - [THEORY-052](../../record/theory.d/THEORY-052.md) — Need frustration is transdiagnostic *(Proposed)* ← [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-1401](../../record/claims.d/CLAIM-1401.md)
 - [THEORY-863](../../record/theory.d/THEORY-863.md) — Increasing returns lock in a random winner *(Active)* ← [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-104](../../record/arguments.d/ARG-104.md)
 - [THEORY-1574](../../record/theory.d/THEORY-1574.md) — Existential risk reduction is a global priority *(Active)* ← [CLAIM-491](../../record/claims.d/CLAIM-491.md), [QUESTION-299](../../record/questions.d/QUESTION-299.md)
@@ -74,7 +74,7 @@ through it.
 - [THEORY-1625](../../record/theory.d/THEORY-1625.md) — Partners include each other in the self *(Active)* ← [QUESTION-300](../../record/questions.d/QUESTION-300.md), [CASE-323](../../record/cases.d/CASE-323.md)
 - [THEORY-1844](../../record/theory.d/THEORY-1844.md) — Work is degraded by removing judgment *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md)
 - [THEORY-1845](../../record/theory.d/THEORY-1845.md) — Living standard is capabilities, not opulence *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-681](../../record/claims.d/CLAIM-681.md)
-- [THEORY-1847](../../record/theory.d/THEORY-1847.md) — Automated warfare risks moral deskilling *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md)
+- [THEORY-1847](../../record/theory.d/THEORY-1847.md) — Automated warfare risks moral deskilling *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md)
 - [THEORY-1852](../../record/theory.d/THEORY-1852.md) — Development is expanding substantive freedoms *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1863](../../record/theory.d/THEORY-1863.md) — Past an energy threshold, transport cuts equity *(Proposed)* ← [CLAIM-677](../../record/claims.d/CLAIM-677.md), [ARG-107](../../record/arguments.d/ARG-107.md)
 - [THEORY-049](../../record/theory.d/THEORY-049.md) — Control lowers motivation; competence info raises *(Proposed)* ← [CLAIM-1379](../../record/claims.d/CLAIM-1379.md)
@@ -116,7 +116,7 @@ through it.
 - [THEORY-1492](../../record/theory.d/THEORY-1492.md) — Lasting exit needs resources and early linkage *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
 - [THEORY-1493](../../record/theory.d/THEORY-1493.md) — Ultra-poor gains grew for a decade *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
 - [THEORY-1495](../../record/theory.d/THEORY-1495.md) — Hatchery fish are less fit in the wild *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
-- [THEORY-1509](../../record/theory.d/THEORY-1509.md) — Damped solitons shrink and shed a shelf *(Proposed)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
+- [THEORY-1509](../../record/theory.d/THEORY-1509.md) — Damped solitons shrink and shed a shelf *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
 - [THEORY-1514](../../record/theory.d/THEORY-1514.md) — Ventilate to quiet-breathing diaphragm effort *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
 - [THEORY-1518](../../record/theory.d/THEORY-1518.md) — Absorptive capacity rests on own R&D *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
 - [THEORY-1521](../../record/theory.d/THEORY-1521.md) — Automated subtasks' skills decay unnoticed *(Active)* ← [CLAIM-600](../../record/claims.d/CLAIM-600.md)
@@ -175,8 +175,8 @@ through it.
 - [THEORY-1864](../../record/theory.d/THEORY-1864.md) — Technique is an autonomous, total milieu *(Proposed)* ← [CLAIM-677](../../record/claims.d/CLAIM-677.md)
 - [THEORY-1866](../../record/theory.d/THEORY-1866.md) — Good life is resonance, not resources *(Proposed)* ← [TERM-120](../../record/terms.d/TERM-120.md)
 - [THEORY-1867](../../record/theory.d/THEORY-1867.md) — Kaczynski's case fails counted even-handedly *(Proposed)* ← [CLAIM-677](../../record/claims.d/CLAIM-677.md)
-- [THEORY-2006](../../record/theory.d/THEORY-2006.md) — Longer pre-training can worsen fine-tuned models *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
-- [THEORY-2015](../../record/theory.d/THEORY-2015.md) — Pre-training loss misranks fine-tuned models *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [THEORY-2006](../../record/theory.d/THEORY-2006.md) — Longer pre-training can worsen fine-tuned models *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [THEORY-2015](../../record/theory.d/THEORY-2015.md) — Pre-training loss misranks fine-tuned models *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-2077](../../record/theory.d/THEORY-2077.md) — Init scales set four fine-tuning regimes *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-2212](../../record/theory.d/THEORY-2212.md) — Expected group continuity lowers prejudice *(Proposed)* ← [CASE-323](../../record/cases.d/CASE-323.md)
 - [THEORY-2213](../../record/theory.d/THEORY-2213.md) — Negative impact frustrates without ill-being *(Proposed)* ← [QUESTION-369](../../record/questions.d/QUESTION-369.md)
@@ -220,27 +220,27 @@ lines.
 - [CLAIM-675](../../record/claims.d/CLAIM-675.md), Active (demonstrated, thesis), 18 rest on it: Assess support by capability trajectory [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); complements [CLAIM-1352](../../record/claims.d/CLAIM-1352.md), [CLAIM-676](../../record/claims.d/CLAIM-676.md)] (also: transient-support, will-organization)
 - [CLAIM-676](../../record/claims.d/CLAIM-676.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Same outcome, different participation [bears_on [QUESTION-465](../../record/questions.d/QUESTION-465.md); complements [CLAIM-675](../../record/claims.d/CLAIM-675.md)]
 - [CLAIM-689](../../record/claims.d/CLAIM-689.md), Active (interpretive, thesis), 1 rest on it: Social origin does not discredit a want [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md)]
+- [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), Active (interpretive, thesis), 1 rest on it: Closing a possibility can foreclose a valuing [complements [CLAIM-1423](../../record/claims.d/CLAIM-1423.md), [CLAIM-1432](../../record/claims.d/CLAIM-1432.md), [CLAIM-1445](../../record/claims.d/CLAIM-1445.md), [CLAIM-1493](../../record/claims.d/CLAIM-1493.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: governing-possibility)
+- [CLAIM-1432](../../record/claims.d/CLAIM-1432.md), Active (interpretive, thesis), 1 rest on it: Axiological and constitutional frontiers move apart [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md)] (also: learned-structure, governing-possibility)
 - [CLAIM-492](../../record/claims.d/CLAIM-492.md), Active (interpretive, counter), 0 rest on it: Self-interest by definition rules nothing out [bears_on [QUESTION-300](../../record/questions.d/QUESTION-300.md); objects_to [CLAIM-491](../../record/claims.d/CLAIM-491.md)] (also: distributed-agency)
 - [CLAIM-600](../../record/claims.d/CLAIM-600.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Safe withdrawal needs a self-sustaining process [grounds [THEORY-1461](../../record/theory.d/THEORY-1461.md), [THEORY-1465](../../record/theory.d/THEORY-1465.md), [THEORY-1492](../../record/theory.d/THEORY-1492.md); bears_on [QUESTION-462](../../record/questions.d/QUESTION-462.md); complements [CLAIM-1352](../../record/claims.d/CLAIM-1352.md)] (also: transient-support)
 - [CLAIM-674](../../record/claims.d/CLAIM-674.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Satisfied preferences do not show better lives [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md); bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md), [QUESTION-465](../../record/questions.d/QUESTION-465.md); complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), [CLAIM-677](../../record/claims.d/CLAIM-677.md)] (also: distributed-agency)
-- [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), Proposed (interpretive, thesis), 16 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds [THEORY-052](../../record/theory.d/THEORY-052.md), [THEORY-1319](../../record/theory.d/THEORY-1319.md); bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md); complements [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: distributed-agency, pragmatic-transport, gamed-evaluators)
+- [CLAIM-677](../../record/claims.d/CLAIM-677.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Technology can become compulsory without a rule [grounds [THEORY-863](../../record/theory.d/THEORY-863.md); bears_on [QUESTION-462](../../record/questions.d/QUESTION-462.md); complements [CLAIM-1691](../../record/claims.d/CLAIM-1691.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: distributed-agency)
+- [CLAIM-1691](../../record/claims.d/CLAIM-1691.md), Active (interpretive, thesis), 0 rest on it: A relationship can become more valuable as it becomes less compulsory [uses [TERM-220](../../record/terms.d/TERM-220.md); complements [CLAIM-677](../../record/claims.d/CLAIM-677.md)] (also: dependence-and-domination)
+- [CLAIM-1382](../../record/claims.d/CLAIM-1382.md), Proposed (interpretive, thesis), 15 rest on it: A sycophantic chatbot can counterfeit all three basic needs [grounds [THEORY-052](../../record/theory.d/THEORY-052.md), [THEORY-1319](../../record/theory.d/THEORY-1319.md); bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md); complements [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: distributed-agency, pragmatic-transport, gamed-evaluators)
 - [CLAIM-1352](../../record/claims.d/CLAIM-1352.md), Proposed (interpretive, thesis), 2 rest on it: Competence and valuation can sustain an interest [grounds [CASE-430](../../record/cases.d/CASE-430.md); complements [CLAIM-600](../../record/claims.d/CLAIM-600.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md)] (also: transient-support, will-organization)
 - [CLAIM-1401](../../record/claims.d/CLAIM-1401.md), Proposed (interpretive, thesis), 2 rest on it: Need frustration is the window in which a conversation nucleates a delusion [rests_on [CLAIM-1382](../../record/claims.d/CLAIM-1382.md); grounds [THEORY-052](../../record/theory.d/THEORY-052.md), [THEORY-2324](../../record/theory.d/THEORY-2324.md)] (also: transient-support, pragmatic-transport, gamed-evaluators)
-- [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), Proposed (interpretive, thesis), 1 rest on it: Closing a possibility can foreclose a valuing [complements [CLAIM-1423](../../record/claims.d/CLAIM-1423.md), [CLAIM-1432](../../record/claims.d/CLAIM-1432.md), [CLAIM-1445](../../record/claims.d/CLAIM-1445.md), [CLAIM-1493](../../record/claims.d/CLAIM-1493.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: governing-possibility)
 - [CLAIM-1379](../../record/claims.d/CLAIM-1379.md), Proposed (interpretive, thesis), 1 rest on it: Sycophantic praise is informational and so sustains the engagement [rests_on [CLAIM-1382](../../record/claims.d/CLAIM-1382.md); grounds [THEORY-049](../../record/theory.d/THEORY-049.md)] (also: transient-support, pragmatic-transport, gamed-evaluators)
 - [CLAIM-1423](../../record/claims.d/CLAIM-1423.md), Proposed (interpretive, thesis), 1 rest on it: A new value is a newly consequential distinction [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), [CLAIM-1493](../../record/claims.d/CLAIM-1493.md)] (also: will-organization, learned-structure)
-- [CLAIM-1432](../../record/claims.d/CLAIM-1432.md), Proposed (interpretive, thesis), 1 rest on it: Axiological and constitutional frontiers move apart [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md)] (also: learned-structure, governing-possibility)
 - [CLAIM-1445](../../record/claims.d/CLAIM-1445.md), Proposed (interpretive, thesis), 1 rest on it: Purposes can be constituted, not aggregated [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md)] (also: distributed-agency)
 - [CLAIM-491](../../record/claims.d/CLAIM-491.md), Proposed (interpretive, thesis), 0 rest on it: No action is selfless [grounds [LIT-1728](../../record/literature.d/LIT-1728.md); answers [QUESTION-300](../../record/questions.d/QUESTION-300.md)] (also: distributed-agency)
 - [CLAIM-494](../../record/claims.d/CLAIM-494.md), Proposed (empirical, counter), 0 rest on it: Empathic concern aims at the other's welfare [grounds [LIT-1729](../../record/literature.d/LIT-1729.md); answers [QUESTION-300](../../record/questions.d/QUESTION-300.md); objects_to [CLAIM-491](../../record/claims.d/CLAIM-491.md)] (also: distributed-agency)
-- [CLAIM-677](../../record/claims.d/CLAIM-677.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Technology can become compulsory without a rule [grounds [THEORY-863](../../record/theory.d/THEORY-863.md); bears_on [QUESTION-462](../../record/questions.d/QUESTION-462.md); complements [CLAIM-1691](../../record/claims.d/CLAIM-1691.md), [CLAIM-674](../../record/claims.d/CLAIM-674.md)] (also: distributed-agency)
 - [CLAIM-680](../../record/claims.d/CLAIM-680.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Judged worth licenses cultivation, not coercion [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md); bears_on [QUESTION-465](../../record/questions.d/QUESTION-465.md)]
 - [CLAIM-681](../../record/claims.d/CLAIM-681.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Time surrendered to necessity limits freedom [rests_on [CLAIM-352](../../record/claims.d/CLAIM-352.md); bears_on [QUESTION-465](../../record/questions.d/QUESTION-465.md)]
 - [CLAIM-683](../../record/claims.d/CLAIM-683.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Targeting measured meaning displaces it [grounds [THEORY-1836](../../record/theory.d/THEORY-1836.md); bears_on [QUESTION-465](../../record/questions.d/QUESTION-465.md)] (also: gamed-evaluators)
 - [CLAIM-753](../../record/claims.d/CLAIM-753.md), Proposed (interpretive, thesis), 0 rest on it: Formation alone cannot ground want critique [rests_on [CLAIM-689](../../record/claims.d/CLAIM-689.md)]
 - [CLAIM-1373](../../record/claims.d/CLAIM-1373.md), Proposed (interpretive, thesis), 0 rest on it: Felt need satisfaction from a chatbot is need satisfaction [bears_on [QUESTION-369](../../record/questions.d/QUESTION-369.md)] (also: distributed-agency, gamed-evaluators)
 - [CLAIM-1493](../../record/claims.d/CLAIM-1493.md), Proposed (interpretive, thesis), 0 rest on it: Positive appraisal can form wants that no prior demand specified [complements [CLAIM-1356](../../record/claims.d/CLAIM-1356.md), [CLAIM-1423](../../record/claims.d/CLAIM-1423.md)] (also: will-organization, organizational-affect)
-- [CLAIM-1691](../../record/claims.d/CLAIM-1691.md), Proposed (interpretive, thesis), 0 rest on it: A relationship can become more valuable as it becomes less compulsory [uses [TERM-220](../../record/terms.d/TERM-220.md); complements [CLAIM-677](../../record/claims.d/CLAIM-677.md)] (also: dependence-and-domination)
 - [CLAIM-1697](../../record/claims.d/CLAIM-1697.md), Proposed (interpretive, thesis), 0 rest on it: A transfer of care to a more competent carer can lose a good the relationship's history constitutes [grounds [THEORY-2376](../../record/theory.d/THEORY-2376.md)] (also: dependence-and-domination)
 
 ### QUESTION
@@ -255,7 +255,7 @@ lines.
 
 ### TERM
 
-- [TERM-220](../../record/terms.d/TERM-220.md), Proposed, 1 rest on it: relinquishing necessity (also: dependence-and-domination)
+- [TERM-220](../../record/terms.d/TERM-220.md), Active, 1 rest on it: relinquishing necessity (also: dependence-and-domination)
 - [TERM-120](../../record/terms.d/TERM-120.md), Proposed, 0 rest on it: value-constituting limit [draws_on [THEORY-1836](../../record/theory.d/THEORY-1836.md), [THEORY-1866](../../record/theory.d/THEORY-1866.md)]
 
 ### CASE

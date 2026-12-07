@@ -1,5 +1,5 @@
 {% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/exchange-filing.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-filing.md (ADR-tmp8hac8) -#}
+{#- .claude/briefs/exchange-filing.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-filing.md (ADR-189) -#}
 ---
 name: exchange-filing
 version: 5
@@ -80,7 +80,7 @@ Other workers write in the same tree at the same time.
   - A gap you fill yourself (an unstated premise, a correction): the
     assistant's voice; summary ends "The wording is the assistant's
     (Claude, in this session)."
-  - Prose does not restate status (ADR-tmp9g6zh): no "adopting it is the
+  - Prose does not restate status (ADR-188): no "adopting it is the
     owner's call", no "Proposed because". A Proposed entry's doubt, or the
     premise holding it back, goes in `status_note:`; an entry with no
     doubt beyond awaiting the owner carries no `status_note`.
@@ -146,8 +146,8 @@ added, anything skipped and why, findings the lead must know, then FILES.
 ## Changes
 
 - v5 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-tmp27yye).
-- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-tmp9g6zh). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
+  branch, and the reply points to it (ADR-190).
+- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-188). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
 - v3 (2026-12-05): the dated-note heading takes `{DATE}` instead of a
   literal date. For "Universal Memory Schema Argument".
 

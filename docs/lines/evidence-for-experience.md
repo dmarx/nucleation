@@ -14,7 +14,7 @@ what could show that a system, organized, non-biological or without a cortex, ha
 
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
-| CLAIM | 4 | 11 | 0 | 0 | 15 |
+| CLAIM | 5 | 10 | 0 | 0 | 15 |
 | QUESTION | 11 | 0 | 0 | 0 | 11 |
 | TERM | 2 | 1 | 0 | 0 | 3 |
 | CASE | 3 | 3 | 0 | 0 | 6 |
@@ -42,7 +42,7 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 55 rest on it
+- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 53 rest on it
 - [TERM-073](../../record/terms.d/TERM-073.md) — interpretation *(Active)*: 29 rest on it
 - [CASE-126](../../record/cases.d/CASE-126.md) — Represented, authorized and self-maintained *(Active)*: 28 rest on it
 - [CLAIM-414](../../record/claims.d/CLAIM-414.md) — Matched trajectories can hide efficacy *(Active)*: 27 rest on it, demonstrated
@@ -76,11 +76,11 @@ through it.
 - [THEORY-766](../../record/theory.d/THEORY-766.md) — Rubber hand reports may reflect expectation *(Active)* ← [QUESTION-048](../../record/questions.d/QUESTION-048.md), [ARG-018](../../record/arguments.d/ARG-018.md)
 - [THEORY-1295](../../record/theory.d/THEORY-1295.md) — Selfless-consciousness claim outruns its evidence *(Active)* ← [CLAIM-643](../../record/claims.d/CLAIM-643.md), [QUESTION-048](../../record/questions.d/QUESTION-048.md)
 - [THEORY-056](../../record/theory.d/THEORY-056.md) — Regulation is not separate from emotion generation *(Proposed)* ← [ARG-018](../../record/arguments.d/ARG-018.md)
-- [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-090](../../record/theory.d/THEORY-090.md) — Basic affective consciousness is subcortical *(Proposed)* ← [CASE-107](../../record/cases.d/CASE-107.md)
 - [THEORY-095](../../record/theory.d/THEORY-095.md) — Inverted Earth leaves only internal accounts *(Proposed)* ← [CLAIM-413](../../record/claims.d/CLAIM-413.md)
 - [THEORY-103](../../record/theory.d/THEORY-103.md) — Phenomenal experience overflows access *(Proposed)* ← [TERM-082](../../record/terms.d/TERM-082.md)
-- [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-227](../../record/theory.d/THEORY-227.md) — Mutual information doesn't fix representation *(Active)* ← [CLAIM-1418](../../record/claims.d/CLAIM-1418.md)
 - [THEORY-245](../../record/theory.d/THEORY-245.md) — Prefrontal cortex carries category, not identity *(Active)* ← [QUESTION-351](../../record/questions.d/QUESTION-351.md)
 - [THEORY-449](../../record/theory.d/THEORY-449.md) — Plants may have very low moral status *(Proposed)* ← [QUESTION-368](../../record/questions.d/QUESTION-368.md)
@@ -89,9 +89,9 @@ through it.
 - [THEORY-554](../../record/theory.d/THEORY-554.md) — Standing grounds don't secure human priority *(Proposed)* ← [QUESTION-368](../../record/questions.d/QUESTION-368.md)
 - [THEORY-563](../../record/theory.d/THEORY-563.md) — Consciousness is a coarse real pattern *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-577](../../record/theory.d/THEORY-577.md) — Hard-problem judgments are an easy problem *(Proposed)* ← [QUESTION-048](../../record/questions.d/QUESTION-048.md)
-- [THEORY-662](../../record/theory.d/THEORY-662.md) — Fluency is inferred processing precision *(Proposed)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md)
+- [THEORY-662](../../record/theory.d/THEORY-662.md) — Fluency is inferred processing precision *(Active)* ← [CLAIM-439](../../record/claims.d/CLAIM-439.md)
 - [THEORY-680](../../record/theory.d/THEORY-680.md) — Emotion regulation differs by point of action *(Proposed)* ← [ARG-018](../../record/arguments.d/ARG-018.md)
-- [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-699](../../record/theory.d/THEORY-699.md) — Insentient self-maintainers have a good *(Proposed)* ← [QUESTION-368](../../record/questions.d/QUESTION-368.md)
 - [THEORY-767](../../record/theory.d/THEORY-767.md) — Heartbeat signals feed body ownership *(Proposed)* ← [ARG-018](../../record/arguments.d/ARG-018.md)
 - [THEORY-866](../../record/theory.d/THEORY-866.md) — Contentless meditation states retain content *(Active)* ← [CLAIM-412](../../record/claims.d/CLAIM-412.md)
@@ -144,10 +144,10 @@ lines.
 
 - [CLAIM-414](../../record/claims.d/CLAIM-414.md), Active (demonstrated, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 27 rest on it: Matched trajectories can hide efficacy [grounds [CASE-126](../../record/cases.d/CASE-126.md); uses [TERM-073](../../record/terms.d/TERM-073.md); bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md)] (also: formal-apparatus, distributed-agency)
 - [CLAIM-413](../../record/claims.d/CLAIM-413.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Grounding is a relation, not a property [bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md); complements [CLAIM-412](../../record/claims.d/CLAIM-412.md)]
+- [CLAIM-355](../../record/claims.d/CLAIM-355.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); bears_on [QUESTION-442](../../record/questions.d/QUESTION-442.md); complements [CLAIM-412](../../record/claims.d/CLAIM-412.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md)] (also: organizational-affect)
 - [CLAIM-411](../../record/claims.d/CLAIM-411.md), Active (interpretive, counter, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Broad interpretation admits unconscious processing [bears_on [QUESTION-254](../../record/questions.d/QUESTION-254.md); complements [CLAIM-1418](../../record/claims.d/CLAIM-1418.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md); objects_to [CLAIM-412](../../record/claims.d/CLAIM-412.md)]
 - [CLAIM-460](../../record/claims.d/CLAIM-460.md), Active (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Locked-in cases cannot show action-free loops [grounds [CASE-107](../../record/cases.d/CASE-107.md); bears_on [QUESTION-048](../../record/questions.d/QUESTION-048.md)]
 - [CLAIM-1418](../../record/claims.d/CLAIM-1418.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 1 rest on it: Unconscious access is the same content in a format flexible consumers cannot read [grounds [THEORY-227](../../record/theory.d/THEORY-227.md), [THEORY-865](../../record/theory.d/THEORY-865.md); bears_on [QUESTION-048](../../record/questions.d/QUESTION-048.md), [QUESTION-254](../../record/questions.d/QUESTION-254.md); complements [CLAIM-411](../../record/claims.d/CLAIM-411.md)] (also: organizational-affect)
-- [CLAIM-355](../../record/claims.d/CLAIM-355.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); bears_on [QUESTION-442](../../record/questions.d/QUESTION-442.md); complements [CLAIM-412](../../record/claims.d/CLAIM-412.md), [CLAIM-439](../../record/claims.d/CLAIM-439.md)] (also: organizational-affect)
 - [CLAIM-412](../../record/claims.d/CLAIM-412.md), Proposed (interpretive, thesis), 0 rest on it: Experience is constituted by interpretation [uses [TERM-072](../../record/terms.d/TERM-072.md), [TERM-073](../../record/terms.d/TERM-073.md); complements [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-413](../../record/claims.d/CLAIM-413.md)]
 - [CLAIM-439](../../record/claims.d/CLAIM-439.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: Valence is felt when the system models it [grounds [LIT-1451](../../record/literature.d/LIT-1451.md), [LIT-1452](../../record/literature.d/LIT-1452.md), [LIT-1468](../../record/literature.d/LIT-1468.md), [THEORY-662](../../record/theory.d/THEORY-662.md); bears_on [QUESTION-442](../../record/questions.d/QUESTION-442.md); complements [CLAIM-1472](../../record/claims.d/CLAIM-1472.md), [CLAIM-1583](../../record/claims.d/CLAIM-1583.md), [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-411](../../record/claims.d/CLAIM-411.md)] (also: organizational-affect)
 - [CLAIM-643](../../record/claims.d/CLAIM-643.md), Proposed (interpretive, thesis, [ADR-085](../../record/decisions.d/ADR-085.md)), 0 rest on it: No evidence held separates experience from access [grounds [THEORY-023](../../record/theory.d/THEORY-023.md), [THEORY-091](../../record/theory.d/THEORY-091.md), [THEORY-094](../../record/theory.d/THEORY-094.md), [THEORY-100](../../record/theory.d/THEORY-100.md), [THEORY-1295](../../record/theory.d/THEORY-1295.md), [THEORY-296](../../record/theory.d/THEORY-296.md), [THEORY-298](../../record/theory.d/THEORY-298.md); bears_on [QUESTION-048](../../record/questions.d/QUESTION-048.md)]
@@ -174,7 +174,7 @@ lines.
 
 ### TERM
 
-- [TERM-072](../../record/terms.d/TERM-072.md), Active, 55 rest on it: perspective [complements [TERM-073](../../record/terms.d/TERM-073.md), [TERM-082](../../record/terms.d/TERM-082.md)] (also: organization-of-perspective)
+- [TERM-072](../../record/terms.d/TERM-072.md), Active, 53 rest on it: perspective [complements [TERM-073](../../record/terms.d/TERM-073.md), [TERM-082](../../record/terms.d/TERM-082.md)] (also: organization-of-perspective)
 - [TERM-073](../../record/terms.d/TERM-073.md), Active, 29 rest on it: interpretation [complements [TERM-072](../../record/terms.d/TERM-072.md)]
 - [TERM-082](../../record/terms.d/TERM-082.md), Proposed, 0 rest on it: consciousness [complements [TERM-072](../../record/terms.d/TERM-072.md); draws_on [THEORY-091](../../record/theory.d/THEORY-091.md), [THEORY-103](../../record/theory.d/THEORY-103.md)]
 

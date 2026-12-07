@@ -6,7 +6,7 @@
 
 **Novelty unchecked** — a curation flag, not a subject — an idea of the record's own not yet checked against what others have written, on a lead or on the claim, question or case that holds it; removed, with a note, when someone checks; carried after the topics, never first (ADR-171).
 
-0 of 599 QUESTION documents. Back to the [full index](../README.md).
+0 of 601 QUESTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

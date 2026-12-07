@@ -1,12 +1,15 @@
 ---
+number: 18
 status: Draft
+formerly:
+- RETRO-tmp2tgf8
 title: 'The session of 2026-12-07, continued: the retro''s recommendations filed, and the first promotion review of the manuscript-cited entries'
 tags:
 - record
 - mechanism
 date: '2026-12-07'
 reviews:
-- ADR-tmp0ao99
+- ADR-187
 - ADR-163
 - ADR-049
 - ADR-179
@@ -37,7 +40,7 @@ summary: >-
   still speaks as Proposed.
 ---
 
-# RETRO-tmp2tgf8: The session of 2026-12-07, continued: the retro's recommendations filed, and the first promotion review of the manuscript-cited entries
+# RETRO-018: The session of 2026-12-07, continued: the retro's recommendations filed, and the first promotion review of the manuscript-cited entries
 
 ## What it covers
 
@@ -53,7 +56,7 @@ The rest of the session [RETRO-017](RETRO-017.md) reviewed, from dmarx/nucleatio
   were adopted, and [#972](https://github.com/dmarx/nucleation/issues/972) was promoted to main.
 - **Temporary codes in views and briefs** ([#1010](https://github.com/dmarx/nucleation/issues/1010)). The promotion left them
   behind, so `code.globs` was widened and the templates repaired.
-- **The promotion review** ([#1011](https://github.com/dmarx/nucleation/issues/1011)). [ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md) (an entry worked into a
+- **The promotion review** ([#1011](https://github.com/dmarx/nucleation/issues/1011)). [ADR-187](../decisions.d/ADR-187.md) (an entry worked into a
   manuscript's argument is held) came with the `promotion-review` skill,
   three briefs and a gathering script. Workers read 1,039 entries. At the
   owner's word, 659 were promoted, 13 premises were promoted, and eight
@@ -141,7 +144,7 @@ The rest of the session [RETRO-017](RETRO-017.md) reviewed, from dmarx/nucleatio
    was caught on inspection and redone. A report the lead cannot find
    reliably is a report it may misquote.
 7. **A statement in a checklist was not checked before it was written.**
-   The checklist of [#1011](https://github.com/dmarx/nucleation/issues/1011) said the promote list "includes [ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)
+   The checklist of [#1011](https://github.com/dmarx/nucleation/issues/1011) said the promote list "includes [ADR-187](../decisions.d/ADR-187.md)
    itself"; it did not. It was caught and removed within the turn
    ([ADR-181](../decisions.d/ADR-181.md)).
 8. **No devlog note was filed during the work.** [ADR-115](../decisions.d/ADR-115.md) asks for notes as
@@ -244,6 +247,6 @@ None. No note was filed or earmarked since [RETRO-017](RETRO-017.md) (point 8 ab
 
 ## What it does not say
 
-It does not judge [ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md) itself, which is Proposed and waits on the
+It does not judge [ADR-187](../decisions.d/ADR-187.md) itself, which is Proposed and waits on the
 owner. Nor does it weigh the review's verdicts one by one: the curation
 entry of 2026-12-07 08:56 holds them with their reasons.

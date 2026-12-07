@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [governance-of-memory
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 1 |
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -39,7 +39,7 @@ Promotion candidates (Proposed, 5 or more rest on it): none.
 
 Proposed members whose warrant is demonstrated.
 
-- [CLAIM-1639](../../record/claims.d/CLAIM-1639.md) — A memory schema can be operationally adequate and developmentally inadequate *(Proposed)*: 1 rest on it
+- None.
 
 ## Readings the work argues from
 
@@ -65,7 +65,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-1639](../../record/claims.d/CLAIM-1639.md), Proposed (demonstrated, thesis), 1 rest on it: A memory schema can be operationally adequate and developmentally inadequate
+- [CLAIM-1639](../../record/claims.d/CLAIM-1639.md), Active (demonstrated, thesis), 1 rest on it: A memory schema can be operationally adequate and developmentally inadequate
 
 ## Retired, bearing on members
 

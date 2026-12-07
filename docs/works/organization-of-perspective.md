@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [organization-of-pers
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 5 | 4 | 0 | 9 |
+| CLAIM | 7 | 2 | 0 | 9 |
 | QUESTION | 1 | 0 | 0 | 1 |
 | CASE | 3 | 0 | 0 | 3 |
 | ARG | 0 | 1 | 0 | 1 |
@@ -42,7 +42,7 @@ luria's pending report counts.
 
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md) — A recorded correction is not a maintained one *(Active)*: 8 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
@@ -59,12 +59,12 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
-- [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
-- [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-140](../../record/theory.d/THEORY-140.md) — Columbia repeated Challenger's causes *(Active)* ← [CLAIM-422](../../record/claims.d/CLAIM-422.md)
-- [THEORY-142](../../record/theory.d/THEORY-142.md) — Exploitation crowds out exploration *(Proposed)* ← [CASE-144](../../record/cases.d/CASE-144.md)
+- [THEORY-142](../../record/theory.d/THEORY-142.md) — Exploitation crowds out exploration *(Active)* ← [CASE-144](../../record/cases.d/CASE-144.md)
 - [THEORY-563](../../record/theory.d/THEORY-563.md) — Consciousness is a coarse real pattern *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
-- [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-872](../../record/theory.d/THEORY-872.md) — The self is real as a pattern, not a substance *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-889](../../record/theory.d/THEORY-889.md) — Slavery's legacy shapes white Southern politics *(Active)* ← [CLAIM-420](../../record/claims.d/CLAIM-420.md)
 - [THEORY-1738](../../record/theory.d/THEORY-1738.md) — Hardened evaluators cut agent exploits to 0.8% *(Proposed)* ← [CASE-144](../../record/cases.d/CASE-144.md)
@@ -93,12 +93,12 @@ lines.
 
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-420](../../record/claims.d/CLAIM-420.md)]
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
 - [CLAIM-422](../../record/claims.d/CLAIM-422.md), Active (interpretive, thesis), 8 rest on it: A recorded correction is not a maintained one
 - [CLAIM-420](../../record/claims.d/CLAIM-420.md), Active (interpretive, thesis), 2 rest on it: Influence persists in three separable ways [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)]
-- [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [complements [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
-- [CLAIM-423](../../record/claims.d/CLAIM-423.md), Proposed (interpretive, thesis), 1 rest on it: Political timescales are not merely nested
-- [CLAIM-355](../../record/claims.d/CLAIM-355.md), Proposed (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+- [CLAIM-423](../../record/claims.d/CLAIM-423.md), Active (interpretive, thesis), 1 rest on it: Political timescales are not merely nested
+- [CLAIM-355](../../record/claims.d/CLAIM-355.md), Active (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+- [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 0 rest on it: Organizational perspectives explain the self [complements [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md), [CLAIM-430](../../record/claims.d/CLAIM-430.md)]
 - [CLAIM-430](../../record/claims.d/CLAIM-430.md), Proposed (interpretive, thesis), 0 rest on it: Taking part can precede reinterpretation [complements [CLAIM-417](../../record/claims.d/CLAIM-417.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)]
 
 ### QUESTION

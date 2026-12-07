@@ -270,3 +270,58 @@ carries.
   record's process go in the README and a short note on method, not in the
   argument. The draft still keeps its scope conditions, and its joins
   still go back to the record (the write-manuscript skill, step 6).
+
+## An entry's prose does not restate its status: the reason for a status goes in status_note, and a voice line names the voice without leaving adoption to the owner ([ADR-188](../record/decisions.d/ADR-188.md))
+
+1. **Prose does not restate status.** An entry's summary and body say what
+   it holds, what it rests on and whose wording it is. They do not say the
+   entry's status, why it has that status, or who may change it.
+2. **The reason for a status goes in `status_note:`.** Where a status owes
+   a reason ([ADR-179](../record/decisions.d/ADR-179.md)'s doubt or holding premise, a Deferred LIT's copy, a
+   Rejected ARG's route), the reason is the `status_note`. It is written
+   with the status and changed or cleared when the status changes. A
+   status change that leaves a stale `status_note` is incomplete.
+   Awaiting the owner's adoption is not a reason: it is what Proposed
+   means. A Proposed entry whose only reason is that the owner has not
+   adopted it carries no `status_note` and no sentence anywhere saying so
+   (the owner, on this pull request: "if the only reason it's proposed is
+   because the owner hasn't adopted it, that doesn't even merit
+   restatement anywhere").
+3. **The voice line names the voice and stops.** "The wording is A's
+   (ChatGPT, at A<n> of the exchange "…")." or "The wording is the
+   assistant's (Claude, in this session)." Voice is not status ([ADR-179](../record/decisions.d/ADR-179.md));
+   that the owner may adopt or demote an entry is what status means, and
+   it needs no sentence in every entry.
+4. **Dated notes are exempt.** A "Note of DATE" section is true about its
+   day and may say what the entry's status was then. A history entry says
+   what changed, statuses included.
+
+On adoption, [ADR-179](../record/decisions.d/ADR-179.md)'s clause "Its summary or body says which" reads "Its
+`status_note` says which".
+
+Existing prose is not swept by this decision. An entry whose summary
+restates its status is corrected when it is next revised. A sweep of the
+1,836 files is a change of its own, for the owner to ask for.
+
+## A status change alone writes nothing in the entry, and a history item or dated note names its occasion rather than the rule it ran under ([ADR-191](../record/decisions.d/ADR-191.md))
+
+1. **A status change alone writes nothing in the entry.** It bumps no
+   `version`, adds no `history:` item and writes no dated note. Where the
+   status owes a reason, the reason is the `status_note` ([ADR-188](../record/decisions.d/ADR-188.md)).
+   Who changed it, when and on whose word is in the curation entry, the
+   pull request and the file's git history.
+2. **A history item records a change to the entry's content**: its title,
+   statement, scope, or a relation it asserts. It says what changed. A
+   status change made in the same edit is mentioned in that item, not
+   given one of its own.
+3. **A dated note records something that bears on the entry's subject**:
+   a reading, a re-derivation, an objection, a test, a correction, a
+   narrowing. A decision about the entry's status is not such a thing.
+4. **A history item or dated note names its occasion, not its rule.** When
+   a review or sweep occasioned it, it names the review, its date and its
+   pull request ("in the promotion review of 2026-12-07, [#1011](https://github.com/dmarx/nucleation/issues/1011)"). The
+   decision the review ran under is cited once, by the curation entry.
+   Rules are superseded; occasions are not.
+5. **Nothing already written is changed.** Existing history items and
+   dated notes are true history and stay. Whether to sweep them is the
+   owner's.

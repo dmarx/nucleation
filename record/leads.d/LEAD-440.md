@@ -1,5 +1,8 @@
 ---
+number: 440
 status: Open
+formerly:
+- LEAD-tmpmvkpj
 title: 'Find a comparison of constrained systems that a process repertoire makes and a costed configuration space with its moves does not'
 version: 1
 stage: idea
@@ -19,7 +22,7 @@ advances:
 summary: >-
   [CLAIM-576](../claims.d/CLAIM-576.md)'s defeater, moved into a lead at the owner's word of 2026-12-07
   ("promote them and move the untested defeaters into LEADs"). The claim
-  is promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)); what its note of
+  is promoted on its manuscript use ([ADR-187](../decisions.d/ADR-187.md)); what its note of
   2026-11-20 said held it back is this test, not yet run. Find, or build,
   a comparison the record needs (telling [CASE-194](../cases.d/CASE-194.md)'s three organizations
   apart, or deciding whether an intervention creates a capability) that
@@ -28,7 +31,7 @@ summary: >-
   of declared models, which defeats the claim.
 ---
 
-# LEAD-tmpmvkpj: Find a comparison of constrained systems that a process repertoire makes and a costed configuration space with its moves does not
+# LEAD-440: Find a comparison of constrained systems that a process repertoire makes and a costed configuration space with its moves does not
 
 ## What it would do
 
@@ -51,4 +54,4 @@ or of observation without loss, in a declared class of models.
 ## Where it came from
 
 The "what holds it back" notes on [CLAIM-576](../claims.d/CLAIM-576.md) of 2026-11-06 and 2026-11-20,
-and the promotion review of 2026-12-07 ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)).
+and the promotion review of 2026-12-07 ([ADR-187](../decisions.d/ADR-187.md)).

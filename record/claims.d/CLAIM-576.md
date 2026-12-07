@@ -46,11 +46,11 @@ history:
 - version: 5
   date: '2026-12-07'
   note: >-
-    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    Active in the promotion review of 2026-12-07 (ADR-187; the
     curation entry of 2026-12-07 08:56), at the owner's word: "promote the
     652". A manuscript's argument works it in, so its wording is adopted,
     and the review found nothing on the record against holding it. Its
-    untested defeater is carried by LEAD-tmpmvkpj, at the owner's ruling:
+    untested defeater is carried by LEAD-440, at the owner's ruling:
     "promote them and move the untested defeaters into LEADs".
 role: thesis
 warrant: interpretive

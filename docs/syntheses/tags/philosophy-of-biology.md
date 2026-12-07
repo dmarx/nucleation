@@ -11,4 +11,4 @@
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [SYNTHESIS-048](../../../record/syntheses.d/SYNTHESIS-048.md) v3 | Interconnection to individuation: a partial order |  | Proposed |
-| [SYNTHESIS-053](../../../record/syntheses.d/SYNTHESIS-053.md) | When dependent partners become one is open |  | Proposed |
+| [SYNTHESIS-053](../../../record/syntheses.d/SYNTHESIS-053.md) v2 | When dependent partners become one is open |  | Current |

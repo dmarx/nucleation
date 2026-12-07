@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [developmental-justic
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 1 |
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -65,7 +65,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Proposed (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands
+- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Active (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands
 
 ## Retired, bearing on members
 

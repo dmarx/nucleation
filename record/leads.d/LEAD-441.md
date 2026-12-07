@@ -1,5 +1,8 @@
 ---
+number: 441
 status: Open
+formerly:
+- LEAD-tmp1oetj
 title: 'Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops'
 version: 1
 stage: specified
@@ -26,9 +29,9 @@ summary: >-
   control stops; or a reading of OGY or Shinbrot et al. if either becomes
   available.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 LIT-1997 LIT-1972 — Proposed or Unavailable; the promotion rule, the claim this lead advances, and the unread works its formal instance rests on -->
+<!-- inactive-ok-file: ADR-187 LIT-1997 LIT-1972 — Proposed or Unavailable; the promotion rule, the claim this lead advances, and the unread works its formal instance rests on -->
 
-# LEAD-tmp1oetj: Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops
+# LEAD-441: Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops
 
 ## What it would do
 
@@ -78,7 +81,7 @@ The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. The claim was held back on it, the sinological wait being over
 under the owner's ruling [CLAIM-1187](../claims.d/CLAIM-1187.md); under that ruling it can be promoted
-on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here, as
+on its manuscript use ([ADR-187](../decisions.d/ADR-187.md)), and the test is kept here, as
 [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the entry it bears on.
 [LEAD-231](LEAD-231.md), the reading of Slingerland, carries the sinological check, not
 this one.

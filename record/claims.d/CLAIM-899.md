@@ -39,8 +39,8 @@ history:
     Active with the split of QUESTION-268 (ADR-049), at the owner's word
     ("split 555 and 268, leave 550 open"), in the follow-up to the
     promotion review of 2026-12-07, in the promotion review of 2026-12-07
-    (ADR-tmp0ao99), where it was held back only by the Open question it
-    answered. answers moved from QUESTION-268 to QUESTION-tmpwxciy.
+    (ADR-187), where it was held back only by the Open question it
+    answered. answers moved from QUESTION-268 to QUESTION-601.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -76,7 +76,7 @@ uses:
 - TERM-078
 - TERM-076
 answers:
-- QUESTION-tmpwxciy
+- QUESTION-601
 summary: >-
   [QUESTION-268](../questions.d/QUESTION-268.md) asks for a procedure that, applied to a record of conduct,
   returns which ranking prevails and how strongly, separates ambivalence

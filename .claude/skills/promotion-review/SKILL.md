@@ -1,13 +1,13 @@
 ---
 name: promotion-review
-description: A review of the Proposed entries the record's manuscripts cite (claims, cases, terms, THEORYs, syntheses, distinctions, arguments), for promotion - an entry worked into a manuscript's argument is held unless the record says otherwise; it gathers the evidence by script, has each shard read by a worker, puts the promote and leave lists to the owner, and applies the ruling premises first. Use it when the owner asks for a promotion review, before manuscripts are linted, or when many cited entries are Proposed. ADR-tmp0ao99 holds the invariants.
+description: A review of the Proposed entries the record's manuscripts cite (claims, cases, terms, THEORYs, syntheses, distinctions, arguments), for promotion - an entry worked into a manuscript's argument is held unless the record says otherwise; it gathers the evidence by script, has each shard read by a worker, puts the promote and leave lists to the owner, and applies the ruling premises first. Use it when the owner asks for a promotion review, before manuscripts are linted, or when many cited entries are Proposed. ADR-187 holds the invariants.
 ---
 <!-- .claude/skills/promotion-review/SKILL.md -->
-<!-- inactive-ok-file: ADR-tmp0ao99 — Proposed; the decision this skill carries out, until the owner adopts it -->
+<!-- inactive-ok-file: ADR-187 — Proposed; the decision this skill carries out, until the owner adopts it -->
 
 # Promotion review
 
-ADR-tmp0ao99 decides what holds: an entry worked into a manuscript's
+ADR-187 decides what holds: an entry worked into a manuscript's
 argument is held, and is promoted unless the record says something against
 it. This file says how a review runs, and changes when a step proves wrong.
 It mirrors the adoption-review skill, which does the same for decisions.
@@ -29,7 +29,7 @@ gathers; it decides nothing (ADR-181).
 Split the rows into shards of about 100 to 250, by the work that cites
 each most, and the blocking premises as a shard of their own. Give each to
 a worker under the brief `promotion-look`, rendered with
-`scratch/tools/render_brief.py` (ADR-tmp8hac8), which returns a verdict
+`scratch/tools/render_brief.py` (ADR-189), which returns a verdict
 and a reason per entry. Every row is read, the pre-sorted `promote` ones
 included: the script cannot read a dated note.
 
@@ -58,7 +58,7 @@ In the same pull request, or one per work when the ruling is split:
 - promote premises before what rests on them, so lint's `inverted_premise`
   and `inverted_ground` hold at each step;
 - change each status alone: no version, no history item, no dated note
-  (ADR-tmpsvjli). A doubt that remains goes in `status_note`. The
+  (ADR-191). A doubt that remains goes in `status_note`. The
   curation entry lists what changed, with the date and the owner's word,
   and the pull request names the review;
 - run `promotion_consequences.py` on what is about to change, and push

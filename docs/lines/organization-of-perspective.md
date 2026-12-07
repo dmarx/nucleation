@@ -36,12 +36,12 @@ Most relied on first; the roots are usually at the top.
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 55 rest on it
+- [TERM-072](../../record/terms.d/TERM-072.md) — perspective *(Active)*: 53 rest on it
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md) — Persistence by transmission, not resemblance *(Active)*: 22 rest on it, interpretive
 - [TERM-071](../../record/terms.d/TERM-071.md) — persistence *(Active)*: 16 rest on it
 - [CASE-138](../../record/cases.d/CASE-138.md) — Challenger to Columbia *(Active)*: 14 rest on it
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md) — Reflexive governance is a capacity some have *(Active)*: 13 rest on it, interpretive
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
 - [CASE-130](../../record/cases.d/CASE-130.md) — Gracie jiu-jitsu against luta livre *(Active)*: 5 rest on it
 - [CLAIM-416](../../record/claims.d/CLAIM-416.md) — Perspectives compete over their tests *(Active)*: 4 rest on it, interpretive
 
@@ -65,9 +65,9 @@ through it.
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [TERM-071](../../record/terms.d/TERM-071.md)
 - [THEORY-418](../../record/theory.d/THEORY-418.md) — New individuality needs collaboration and closure *(Proposed)* ← [TERM-071](../../record/terms.d/TERM-071.md)
 - [THEORY-465](../../record/theory.d/THEORY-465.md) — Being reproduced does not entail reproducing *(Proposed)* ← [TERM-071](../../record/terms.d/TERM-071.md)
-- [THEORY-854](../../record/theory.d/THEORY-854.md) — Rankings can make their own noise real *(Proposed)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md)
-- [THEORY-1814](../../record/theory.d/THEORY-1814.md) — Group obligations pass to successor agents *(Proposed)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
-- [THEORY-1819](../../record/theory.d/THEORY-1819.md) — Organizations lack moral status; members have it *(Proposed)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [THEORY-854](../../record/theory.d/THEORY-854.md) — Rankings can make their own noise real *(Active)* ← [CLAIM-416](../../record/claims.d/CLAIM-416.md)
+- [THEORY-1814](../../record/theory.d/THEORY-1814.md) — Group obligations pass to successor agents *(Active)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
+- [THEORY-1819](../../record/theory.d/THEORY-1819.md) — Organizations lack moral status; members have it *(Active)* ← [QUESTION-118](../../record/questions.d/QUESTION-118.md)
 - [THEORY-2315](../../record/theory.d/THEORY-2315.md) — BDSM self-definition spans scene roles to identification *(Proposed)* ← [QUESTION-257](../../record/questions.d/QUESTION-257.md)
 - [LIT-1902](../../record/literature.d/LIT-1902.md) — Agency Without Agents: Affective Forces, Communicative Events, and Organizational Becomings *(Active)* ← [ARG-044](../../record/arguments.d/ARG-044.md)
 
@@ -109,10 +109,10 @@ lines.
 
 - [CLAIM-329](../../record/claims.d/CLAIM-329.md), Active (interpretive, thesis), 22 rest on it: Persistence by transmission, not resemblance [complements [CLAIM-1527](../../record/claims.d/CLAIM-1527.md)] (also: distributed-agency)
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md), Active (interpretive, thesis), 13 rest on it: Reflexive governance is a capacity some have [uses [TERM-072](../../record/terms.d/TERM-072.md)] (also: distributed-agency)
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent [uses [TERM-072](../../record/terms.d/TERM-072.md); bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [uses [TERM-072](../../record/terms.d/TERM-072.md); bears_on [QUESTION-264](../../record/questions.d/QUESTION-264.md); complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)] (also: distributed-agency)
 - [CLAIM-416](../../record/claims.d/CLAIM-416.md), Active (interpretive, thesis), 4 rest on it: Perspectives compete over their tests [grounds [CASE-130](../../record/cases.d/CASE-130.md)] (also: distributed-agency)
-- [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [uses [TERM-072](../../record/terms.d/TERM-072.md); complements [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
 - [CLAIM-1527](../../record/claims.d/CLAIM-1527.md), Proposed (interpretive, thesis), 1 rest on it: Curation may be constitutive of a collective's identity, not a service to it [complements [CLAIM-329](../../record/claims.d/CLAIM-329.md)] (also: distributed-agency)
+- [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 0 rest on it: Organizational perspectives explain the self [uses [TERM-072](../../record/terms.d/TERM-072.md); complements [CLAIM-418](../../record/claims.d/CLAIM-418.md)] (also: distributed-agency)
 - [CLAIM-1564](../../record/claims.d/CLAIM-1564.md), Proposed (interpretive, thesis), 0 rest on it: Affective governance can transform its members' concerns, not only select among them (also: will-organization, self-correction)
 - [CLAIM-1864](../../record/claims.d/CLAIM-1864.md), Proposed (interpretive, thesis), 0 rest on it: An intermediary can improve access to distributed knowledge while depleting the resource flows that reproduce it (also: dependence-and-domination)
 
@@ -126,7 +126,7 @@ lines.
 
 ### TERM
 
-- [TERM-072](../../record/terms.d/TERM-072.md), Active, 55 rest on it: perspective (also: evidence-for-experience)
+- [TERM-072](../../record/terms.d/TERM-072.md), Active, 53 rest on it: perspective (also: evidence-for-experience)
 - [TERM-071](../../record/terms.d/TERM-071.md), Active, 16 rest on it: persistence [draws_on [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-418](../../record/theory.d/THEORY-418.md), [THEORY-465](../../record/theory.d/THEORY-465.md)] (also: distributed-agency)
 - [TERM-121](../../record/terms.d/TERM-121.md), Proposed, 0 rest on it: cultural reflexivity (also: distributed-agency)
 - [TERM-256](../../record/terms.d/TERM-256.md), Proposed, 0 rest on it: Dark curation (also: distributed-agency)

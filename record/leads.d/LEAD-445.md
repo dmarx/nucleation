@@ -1,5 +1,8 @@
 ---
+number: 445
 status: Open
+formerly:
+- LEAD-tmpqweye
 title: 'Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general'
 version: 1
 stage: idea
@@ -27,9 +30,9 @@ summary: >-
   specification and realization play different causal roles in the two
   domains.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 CLAIM-1529 LIT-3327 — Proposed or Deferred; the promotion rule, the claim this lead advances, the retreat that answers it, and a precedent it names -->
+<!-- inactive-ok-file: ADR-187 CLAIM-1529 LIT-3327 — Proposed or Deferred; the promotion rule, the claim this lead advances, the retreat that answers it, and a precedent it names -->
 
-# LEAD-tmpqweye: Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general
+# LEAD-445: Find a result that holds of reciprocal specification–realization processes and fails of coupled processes under budgets in general
 
 ## What it would do
 
@@ -71,6 +74,6 @@ The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. [CLAIM-1529](../claims.d/CLAIM-1529.md)'s attack is on a primacy reading the claim's "may be"
 does not make, so the defeater was the claim's hold; under that ruling it
-can be promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is
+can be promoted on its manuscript use ([ADR-187](../decisions.d/ADR-187.md)), and the test is
 kept here, as [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the
 entry it bears on, at stage idea unless it is worked out.

@@ -33,14 +33,14 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 192 rest on it, interpretive
-- [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 192 rest on it, interpretive
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 190 rest on it, interpretive
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md) — Possessing a regime is not its being effective *(Active)*: 191 rest on it, interpretive
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md) — The agent is independently warranted *(Active)*: 191 rest on it, interpretive
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md) — Effective regime set by maintained relations *(Active)*: 189 rest on it, interpretive
 - [CLAIM-025](../../record/claims.d/CLAIM-025.md) — Regime, governance and capacity fail separately *(Active)*: 111 rest on it, interpretive
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md) — Stability does not entail viability *(Active)*: 60 rest on it, demonstrated
-- [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 25 rest on it, demonstrated
 - [CLAIM-075](../../record/claims.d/CLAIM-075.md) — Viability does not settle what ought to persist *(Active)*: 25 rest on it, interpretive
-- [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 24 rest on it, interpretive
+- [CLAIM-057](../../record/claims.d/CLAIM-057.md) — Precedence, jurisdiction, suspension vary apart *(Active)*: 24 rest on it, demonstrated
+- [CLAIM-086](../../record/claims.d/CLAIM-086.md) — Constraints may not govern their own authority *(Active)*: 23 rest on it, interpretive
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md) — Acting and governing among regimes differ *(Active)*: 22 rest on it, interpretive
 - [CLAIM-122](../../record/claims.d/CLAIM-122.md) — Will-organization is no higher-order preference *(Active)*: 3 rest on it, interpretive
 
@@ -60,14 +60,14 @@ through it.
 
 - [THEORY-132](../../record/theory.d/THEORY-132.md) — Stability and resilience are distinct, can trade *(Active)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
 - [THEORY-134](../../record/theory.d/THEORY-134.md) — Viability kernel is the part that can persist *(Active)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
-- [THEORY-142](../../record/theory.d/THEORY-142.md) — Exploitation crowds out exploration *(Proposed)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
+- [THEORY-142](../../record/theory.d/THEORY-142.md) — Exploitation crowds out exploration *(Active)* ← [CLAIM-079](../../record/claims.d/CLAIM-079.md)
 - [THEORY-153](../../record/theory.d/THEORY-153.md) — Viability needs five recursive subsystems *(Proposed)* ← [CLAIM-099](../../record/claims.d/CLAIM-099.md)
-- [THEORY-223](../../record/theory.d/THEORY-223.md) — In-system rules rest on the system's restraint *(Proposed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
-- [THEORY-1787](../../record/theory.d/THEORY-1787.md) — Grammar types laws reliably, components less so *(Proposed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [THEORY-223](../../record/theory.d/THEORY-223.md) — In-system rules rest on the system's restraint *(Active)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [THEORY-1787](../../record/theory.d/THEORY-1787.md) — Grammar types laws reliably, components less so *(Active)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
 - [THEORY-1796](../../record/theory.d/THEORY-1796.md) — Autonomic elements run on human-set policy *(Proposed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
-- [THEORY-1809](../../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Proposed)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
-- [THEORY-1814](../../record/theory.d/THEORY-1814.md) — Group obligations pass to successor agents *(Proposed)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
-- [THEORY-1819](../../record/theory.d/THEORY-1819.md) — Organizations lack moral status; members have it *(Proposed)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
+- [THEORY-1809](../../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Active)* ← [CLAIM-086](../../record/claims.d/CLAIM-086.md)
+- [THEORY-1814](../../record/theory.d/THEORY-1814.md) — Group obligations pass to successor agents *(Active)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
+- [THEORY-1819](../../record/theory.d/THEORY-1819.md) — Organizations lack moral status; members have it *(Active)* ← [CLAIM-075](../../record/claims.d/CLAIM-075.md)
 - [THEORY-1915](../../record/theory.d/THEORY-1915.md) — AI support opens an attributability gap *(Proposed)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-292](../../record/literature.d/LIT-292.md) — Identification and Identity *(Active)* ← [CLAIM-022](../../record/claims.d/CLAIM-022.md)
 - [LIT-1861](../../record/literature.d/LIT-1861.md) — Can populations be healthy? Perspectives from Georges Canguilhem and Geoffrey Rose *(Active)* ← [CLAIM-018](../../record/claims.d/CLAIM-018.md)
@@ -95,14 +95,14 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 192 rest on it: Possessing a regime is not its being effective
-- [CLAIM-080](../../record/claims.d/CLAIM-080.md), Active (interpretive, supposed), 192 rest on it: The agent is independently warranted
-- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 190 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md)]
+- [CLAIM-047](../../record/claims.d/CLAIM-047.md), Active (interpretive, thesis), 191 rest on it: Possessing a regime is not its being effective
+- [CLAIM-080](../../record/claims.d/CLAIM-080.md), Active (interpretive, supposed), 191 rest on it: The agent is independently warranted
+- [CLAIM-027](../../record/claims.d/CLAIM-027.md), Active (interpretive, thesis), 189 rest on it: Effective regime set by maintained relations [rests_on [CLAIM-047](../../record/claims.d/CLAIM-047.md), [CLAIM-080](../../record/claims.d/CLAIM-080.md)]
 - [CLAIM-025](../../record/claims.d/CLAIM-025.md), Active (interpretive, thesis), 111 rest on it: Regime, governance and capacity fail separately
 - [CLAIM-079](../../record/claims.d/CLAIM-079.md), Active (demonstrated, thesis), 60 rest on it: Stability does not entail viability [grounds [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-134](../../record/theory.d/THEORY-134.md)]
-- [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 25 rest on it: Precedence, jurisdiction, suspension vary apart
 - [CLAIM-075](../../record/claims.d/CLAIM-075.md), Active (interpretive, disclaimed), 25 rest on it: Viability does not settle what ought to persist
-- [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 24 rest on it: Constraints may not govern their own authority
+- [CLAIM-057](../../record/claims.d/CLAIM-057.md), Active (demonstrated, thesis), 24 rest on it: Precedence, jurisdiction, suspension vary apart
+- [CLAIM-086](../../record/claims.d/CLAIM-086.md), Active (interpretive, thesis), 23 rest on it: Constraints may not govern their own authority
 - [CLAIM-099](../../record/claims.d/CLAIM-099.md), Active (interpretive, thesis), 22 rest on it: Acting and governing among regimes differ
 - [CLAIM-122](../../record/claims.d/CLAIM-122.md), Active (interpretive, thesis), 3 rest on it: Will-organization is no higher-order preference
 - [CLAIM-022](../../record/claims.d/CLAIM-022.md), Active (interpretive, disclaimed), 2 rest on it: Efficacy does not settle whose the will is [grounds [LIT-292](../../record/literature.d/LIT-292.md)]

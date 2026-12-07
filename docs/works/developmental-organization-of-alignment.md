@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [developmental-organi
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 10 | 14 | 0 | 24 |
+| CLAIM | 12 | 12 | 0 | 24 |
 
 ## Open questions
 
@@ -37,7 +37,7 @@ luria's pending report counts.
 - [CLAIM-277](../../record/claims.d/CLAIM-277.md) — Trust as a regularity of earned grants *(Active)*: 50 rest on it, interpretive
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md) — Rights, demands and commitments are distinct *(Active)*: 12 rest on it, interpretive
 - [CLAIM-1896](../../record/claims.d/CLAIM-1896.md) — An environment of immediately available options short-circuits an endorsed pursuit *(Proposed)*: 6 rest on it, interpretive
-- [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Standing constrains what an agent may optimize *(Proposed)*: 4 rest on it, interpretive
+- [CLAIM-1252](../../record/claims.d/CLAIM-1252.md) — Standing constrains what an agent may optimize *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1604](../../record/claims.d/CLAIM-1604.md) — Alignment is the maintenance of just cooperation through organizational development *(Active)*: 4 rest on it, interpretive
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) — A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it *(Active)*: 3 rest on it, interpretive
 
@@ -57,8 +57,8 @@ through it.
 
 - [THEORY-327](../../record/theory.d/THEORY-327.md) — Testimonial injustice is ingenuous, not deliberate *(Active)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
 - [THEORY-1927](../../record/theory.d/THEORY-1927.md) — Predictive policing learns where it looked *(Proposed)* ← [CLAIM-277](../../record/claims.d/CLAIM-277.md)
-- [THEORY-1975](../../record/theory.d/THEORY-1975.md) — Obligation needs no second-personal authority *(Proposed)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
-- [THEORY-1984](../../record/theory.d/THEORY-1984.md) — Legal rights reduce to eight Hohfeldian relations *(Proposed)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
+- [THEORY-1975](../../record/theory.d/THEORY-1975.md) — Obligation needs no second-personal authority *(Active)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
+- [THEORY-1984](../../record/theory.d/THEORY-1984.md) — Legal rights reduce to eight Hohfeldian relations *(Active)* ← [CLAIM-738](../../record/claims.d/CLAIM-738.md)
 
 ## Possible black sheep
 
@@ -85,18 +85,18 @@ lines.
 
 - [CLAIM-277](../../record/claims.d/CLAIM-277.md), Active (interpretive, thesis), 50 rest on it: Trust as a regularity of earned grants
 - [CLAIM-738](../../record/claims.d/CLAIM-738.md), Active (interpretive, thesis), 12 rest on it: Rights, demands and commitments are distinct [complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)]
+- [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), Active (interpretive, thesis), 4 rest on it: Standing constrains what an agent may optimize [complements [CLAIM-1949](../../record/claims.d/CLAIM-1949.md), [CLAIM-738](../../record/claims.d/CLAIM-738.md)]
 - [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), Active (interpretive, thesis), 4 rest on it: Alignment is the maintenance of just cooperation through organizational development
 - [CLAIM-1941](../../record/claims.d/CLAIM-1941.md), Active (interpretive, thesis), 3 rest on it: A healthy endorsement cycle rewards making failures legible, and a coerced one punishes it
 - [CLAIM-1943](../../record/claims.d/CLAIM-1943.md), Active (interpretive, thesis), 2 rest on it: An endorsement cycle is healthy when its authority stays answerable to the processes it derives from, which its topology cannot show [rests_on [CLAIM-277](../../record/claims.d/CLAIM-277.md); complements [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), [CLAIM-1933](../../record/claims.d/CLAIM-1933.md)]
 - [CLAIM-1944](../../record/claims.d/CLAIM-1944.md), Active (interpretive, thesis), 2 rest on it: A conferral regime selects for transparency or opacity by what exposing a failure does to the exposer's standing [rests_on [CLAIM-1941](../../record/claims.d/CLAIM-1941.md)]
+- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Active (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands
 - [CLAIM-1942](../../record/claims.d/CLAIM-1942.md), Active (interpretive, thesis), 1 rest on it: A healthy endorsement cycle can sustain injustice toward those outside it [rests_on [CLAIM-1604](../../record/claims.d/CLAIM-1604.md), [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)]
 - [CLAIM-1945](../../record/claims.d/CLAIM-1945.md), Active (interpretive, thesis), 0 rest on it: Dependence can raise an organization's responsibilities to its constituents while lowering their power to hold it to them
 - [CLAIM-1946](../../record/claims.d/CLAIM-1946.md), Active (interpretive, thesis), 0 rest on it: Coerced endorsement launders authority into apparent legitimacy [complements [CLAIM-1869](../../record/claims.d/CLAIM-1869.md)]
 - [CLAIM-1949](../../record/claims.d/CLAIM-1949.md), Active (interpretive, thesis), 0 rest on it: The legitimacy of authority can depend on recognizing standing, but standing does not depend on recognition by authority [rests_on [CLAIM-738](../../record/claims.d/CLAIM-738.md); complements [CLAIM-1252](../../record/claims.d/CLAIM-1252.md)]
 - [CLAIM-1896](../../record/claims.d/CLAIM-1896.md), Proposed (interpretive, thesis), 6 rest on it: An environment of immediately available options short-circuits an endorsed pursuit
-- [CLAIM-1252](../../record/claims.d/CLAIM-1252.md), Proposed (interpretive, thesis), 4 rest on it: Standing constrains what an agent may optimize [complements [CLAIM-1949](../../record/claims.d/CLAIM-1949.md), [CLAIM-738](../../record/claims.d/CLAIM-738.md)]
 - [CLAIM-1869](../../record/claims.d/CLAIM-1869.md), Proposed (interpretive, thesis), 2 rest on it: Programmatic allocation alienates the conferral a creator's work generates [complements [CLAIM-1946](../../record/claims.d/CLAIM-1946.md)]
-- [CLAIM-1607](../../record/claims.d/CLAIM-1607.md), Proposed (interpretive, thesis), 1 rest on it: Justice includes developing an organization that relieves conflicts among justified demands
 - [CLAIM-1863](../../record/claims.d/CLAIM-1863.md), Proposed (interpretive, thesis), 0 rest on it: Portability is effective when another organization can continue the work, not when its data can be exported
 - [CLAIM-1880](../../record/claims.d/CLAIM-1880.md), Proposed (interpretive, thesis), 0 rest on it: Collective autonomy requires reproducing the capabilities through which agents govern their interdependence, and productive arrangements can erode them
 - [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), Proposed (interpretive, thesis), 0 rest on it: An institution that supplies a governance capability should keep its own governance contestable and replaceable [complements [CLAIM-1943](../../record/claims.d/CLAIM-1943.md)]

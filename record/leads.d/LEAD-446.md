@@ -1,5 +1,8 @@
 ---
+number: 446
 status: Open
+formerly:
+- LEAD-tmpta9y5
 title: 'Compare drift and filing cost under first-occurrence and second-occurrence coding'
 version: 1
 stage: idea
@@ -21,9 +24,9 @@ summary: >-
   or only on request, beside this record's second-occurrence rule, and
   check whether the drift sits mostly in things said only once.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 CLAIM-176 CLAIM-483 CLAIM-776 — Proposed; the promotion rule, the claim this lead advances, its premise, and the qualification it names -->
+<!-- inactive-ok-file: ADR-187 CLAIM-176 CLAIM-483 CLAIM-776 — Proposed; the promotion rule, the claim this lead advances, its premise, and the qualification it names -->
 
-# LEAD-tmpta9y5: Compare drift and filing cost under first-occurrence and second-occurrence coding
+# LEAD-446: Compare drift and filing cost under first-occurrence and second-occurrence coding
 
 ## What it would do
 
@@ -64,6 +67,6 @@ The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 to LEADs. The claim's other holds, its premises [CLAIM-185](../claims.d/CLAIM-185.md) and [CLAIM-483](../claims.d/CLAIM-483.md),
 wait on [LEAD-079](LEAD-079.md); this comparison was the hold no lead carried. Under
 that ruling the claim can be promoted on its manuscript use
-([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here, as [ADR-109](../decisions.d/ADR-109.md) files a proposed
+([ADR-187](../decisions.d/ADR-187.md)), and the test is kept here, as [ADR-109](../decisions.d/ADR-109.md) files a proposed
 test: a lead that advances the entry it bears on, at stage idea unless it
 is worked out.

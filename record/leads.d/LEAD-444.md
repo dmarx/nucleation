@@ -1,5 +1,8 @@
 ---
+number: 444
 status: Open
+formerly:
+- LEAD-tmplnh63
 title: 'Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks'
 version: 1
 stage: specified
@@ -27,9 +30,9 @@ summary: >-
   thresholds at gaps keep stable ones; and a held source for the
   Davis–Kahan-type step.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 — Proposed; the promotion rule and the account this lead advances -->
+<!-- inactive-ok-file: ADR-187 — Proposed; the promotion rule and the account this lead advances -->
 
-# LEAD-tmplnh63: Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks
+# LEAD-444: Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks
 
 ## What it would do
 
@@ -72,6 +75,6 @@ it, since that is a different matrix in a different regime.
 The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. The account was held back on it; under that ruling it can be
-promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here,
+promoted on its manuscript use ([ADR-187](../decisions.d/ADR-187.md)), and the test is kept here,
 as [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the entry it bears
 on.

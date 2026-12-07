@@ -10,4 +10,4 @@
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [CLAIM-068](../../../record/claims.d/CLAIM-068.md) v5 | Transmission stabilizes pragmatic stances | A50 §3 and §6, A52 §5.5 and §7.4–7.5, recovered. The manuscript keeps the stable conventional endpoint and one stance-drift example, but not attraction, selection pressures or the extension of iterated learning to footing. Apparently dropped by inadvertence. | Proposed |
+| [CLAIM-068](../../../record/claims.d/CLAIM-068.md) v6 | Transmission stabilizes pragmatic stances | A50 §3 and §6, A52 §5.5 and §7.4–7.5, recovered. The manuscript keeps the stable conventional endpoint and one stance-drift example, but not attraction, selection pressures or the extension of iterated learning to footing. Apparently dropped by inadvertence. | Active |

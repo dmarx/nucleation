@@ -12,7 +12,7 @@ history:
     Narrowed under ADR-049, at the owner's word ("split 555 and 268, leave
     550 open"), in the follow-up to the promotion review of 2026-12-07.
     What record of conduct shows that an ordering prevails, and how to
-    read it, is QUESTION-tmpwxciy, Answered by CLAIM-899; LEAD-041 and
+    read it, is QUESTION-601, Answered by CLAIM-899; LEAD-041 and
     CASE-330 moved there with it. This question keeps whether actual and
     dispositional potential agree. Old title: What record of an
     organization's or an animal's conduct shows that one ordering prevails
@@ -231,4 +231,4 @@ count" asks for exists, but thinly, and only for an organization.
 
 ## Note of 2026-12-07: split
 
-Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-tmpwxciy](QUESTION-tmpwxciy.md), which refines this question and is Answered by [CLAIM-899](../claims.d/CLAIM-899.md). What stays here is the part no entry in force answers.
+Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-601](QUESTION-601.md), which refines this question and is Answered by [CLAIM-899](../claims.d/CLAIM-899.md). What stays here is the part no entry in force answers.

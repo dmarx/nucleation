@@ -435,7 +435,7 @@ Everything not listed here is at Luria's default.
 | key | this project | Luria's default |
 |---|---|---|
 | `issue_url` | `https://github.com/dmarx/nucleation/issues/{n}` | *empty* |
-| `code.globs` | `.claude/skills/**/*.md` | *empty* |
+| `code.globs` | `.claude/skills/**/*.md`, `.claude/briefs/*.md`, `.claude/briefs/**/*.j2`, `record/views.d/**/*.j2` | *empty* |
 | `chains.lineage` | *6 keys set* | *unset* |
 | `chains.theory` | *6 keys set* | *unset* |
 | `chains.argument` | *7 keys set* | *unset* |
@@ -463,6 +463,8 @@ Everything not listed here is at Luria's default.
 | `views.work` | *3 keys set* | *unset* |
 | `views.works` | *2 keys set* | *unset* |
 | `views.dialectic` | *2 keys set* | *unset* |
+| `views.brief` | *3 keys set* | *unset* |
+| `views.briefs-index` | *2 keys set* | *unset* |
 | `stale_days` | `14` | `90` |
 | `reliance` | `rests_on`, `grounds`, `uses`, `presupposes` | *empty* |
 | `load_bearing` | `5` | `None` |
@@ -492,3 +494,4 @@ Everything not listed here is at Luria's default.
 | `vocabularies.question-statuses` | *4 keys set* | *unset* |
 | `vocabularies.lines` | *4 keys set* | *unset* |
 | `vocabularies.works` | *4 keys set* | *unset* |
+| `vocabularies.briefs` | *4 keys set* | *unset* |

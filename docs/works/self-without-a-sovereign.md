@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [self-without-a-sover
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 2 | 7 | 0 | 9 |
+| CLAIM | 3 | 6 | 0 | 9 |
 
 ## Open questions
 
@@ -35,7 +35,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 12 rest on it, interpretive
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md) — A perspective does not make an agent *(Active)*: 11 rest on it, interpretive
 
 Promotion candidates (Proposed, 5 or more rest on it): none.
 
@@ -51,10 +51,10 @@ THEORY, LIT and NOTE entries a member names, or that name a member, with
 the members they touch. A member linked only through a reading is attached
 through it.
 
-- [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
-- [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-064](../../record/theory.d/THEORY-064.md) — Self is an unrecognised self-model's content *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-125](../../record/theory.d/THEORY-125.md) — Group emotion is possible, though none is shown *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-563](../../record/theory.d/THEORY-563.md) — Consciousness is a coarse real pattern *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
-- [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
+- [THEORY-691](../../record/theory.d/THEORY-691.md) — The self is a narrative centre of gravity *(Active)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [THEORY-872](../../record/theory.d/THEORY-872.md) — The self is real as a pattern, not a substance *(Proposed)* ← [CLAIM-355](../../record/claims.d/CLAIM-355.md)
 - [LIT-1396](../../record/literature.d/LIT-1396.md) — Hyperstition: An Introduction *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
 - [LIT-1397](../../record/literature.d/LIT-1397.md) — Fallibility, reflexivity, and the human uncertainty principle *(Active)* ← [CLAIM-426](../../record/claims.d/CLAIM-426.md)
@@ -76,10 +76,10 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 12 rest on it: A perspective does not make an agent [complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+- [CLAIM-418](../../record/claims.d/CLAIM-418.md), Active (interpretive, thesis), 11 rest on it: A perspective does not make an agent [complements [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+- [CLAIM-355](../../record/claims.d/CLAIM-355.md), Active (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); complements [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
 - [CLAIM-1128](../../record/claims.d/CLAIM-1128.md), Active (interpretive, thesis), 0 rest on it: Members are separable sites of intervention [rests_on [CLAIM-418](../../record/claims.d/CLAIM-418.md); complements [CLAIM-1039](../../record/claims.d/CLAIM-1039.md)]
-- [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 1 rest on it: Organizational perspectives explain the self [complements [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)]
-- [CLAIM-355](../../record/claims.d/CLAIM-355.md), Proposed (interpretive, thesis), 0 rest on it: The single owner of a response is constructed [grounds [THEORY-064](../../record/theory.d/THEORY-064.md), [THEORY-125](../../record/theory.d/THEORY-125.md), [THEORY-691](../../record/theory.d/THEORY-691.md); complements [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md)]
+- [CLAIM-417](../../record/claims.d/CLAIM-417.md), Proposed (interpretive, thesis), 0 rest on it: Organizational perspectives explain the self [complements [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-418](../../record/claims.d/CLAIM-418.md)]
 - [CLAIM-425](../../record/claims.d/CLAIM-425.md), Proposed (interpretive, thesis), 0 rest on it: Self-governance: authority from grounds
 - [CLAIM-426](../../record/claims.d/CLAIM-426.md), Proposed (interpretive, counter), 0 rest on it: Self-fulfilling judgements: visibility is evidence [grounds [LIT-1396](../../record/literature.d/LIT-1396.md), [LIT-1397](../../record/literature.d/LIT-1397.md); objects_to [CLAIM-425](../../record/claims.d/CLAIM-425.md)]
 - [CLAIM-1019](../../record/claims.d/CLAIM-1019.md), Proposed (interpretive, thesis), 0 rest on it: Self-like unity needs no singular perspective [rests_on [CLAIM-418](../../record/claims.d/CLAIM-418.md); complements [CLAIM-355](../../record/claims.d/CLAIM-355.md), [CLAIM-417](../../record/claims.d/CLAIM-417.md)]

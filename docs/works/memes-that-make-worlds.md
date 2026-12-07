@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [memes-that-make-worl
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 1 |
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -31,9 +31,9 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Transmission stabilizes pragmatic stances *(Proposed)*: 11 rest on it, interpretive
+- [CLAIM-068](../../record/claims.d/CLAIM-068.md) — Transmission stabilizes pragmatic stances *(Active)*: 11 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-068](../../record/claims.d/CLAIM-068.md).
+Promotion candidates (Proposed, 5 or more rest on it): none.
 
 ## Derived but not yet adopted
 
@@ -66,7 +66,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-068](../../record/claims.d/CLAIM-068.md), Proposed (interpretive, thesis), 11 rest on it: Transmission stabilizes pragmatic stances
+- [CLAIM-068](../../record/claims.d/CLAIM-068.md), Active (interpretive, thesis), 11 rest on it: Transmission stabilizes pragmatic stances
 
 ## Retired, bearing on members
 

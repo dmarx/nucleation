@@ -18,13 +18,12 @@ None yet. A work's summary is an EXEC that carries `works: [luria-beyond-softwar
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 4 | 3 | 0 | 7 |
+| CLAIM | 5 | 2 | 0 | 7 |
 
 ## Open questions
 
 Most relied on first; the roots are usually at the top. A work has no questions of its own: these are the open questions its members answer or bear on.
 
-- [QUESTION-037](../../record/questions.d/QUESTION-037.md) — When an argument is developed across sessions with collaborators who keep no memory, what makes it settle into a stable structure, and what can a project memory contribute? *(Open)* (not a member): answers offered: [CLAIM-176](../../record/claims.d/CLAIM-176.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-179](../../record/claims.d/CLAIM-179.md), [CLAIM-183](../../record/claims.d/CLAIM-183.md), [CLAIM-185](../../record/claims.d/CLAIM-185.md), [CLAIM-186](../../record/claims.d/CLAIM-186.md), [CLAIM-483](../../record/claims.d/CLAIM-483.md); bearing on it: [CLAIM-1677](../../record/claims.d/CLAIM-1677.md), [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)
 - [QUESTION-258](../../record/questions.d/QUESTION-258.md) — Should a manuscript drawn from the record be chosen as a well-supported connected part of its argument, or as a smallest set of claims that changes what the argument can conclude, and what else must the choice preserve? *(Open)* (not a member): bearing on it: [CLAIM-1306](../../record/claims.d/CLAIM-1306.md), [CLAIM-178](../../record/claims.d/CLAIM-178.md), [CLAIM-266](../../record/claims.d/CLAIM-266.md), [CLAIM-293](../../record/claims.d/CLAIM-293.md), [CLAIM-299](../../record/claims.d/CLAIM-299.md)
 - [QUESTION-098](../../record/questions.d/QUESTION-098.md) — How do the cost of keeping a filed inferential structure current and the risk of reusing it after it has gone stale change when it is worth filing, and when does the second-occurrence rule fail in each direction? *(Open)* (not a member): bearing on it: [CLAIM-303](../../record/claims.d/CLAIM-303.md), [CLAIM-308](../../record/claims.d/CLAIM-308.md), [CLAIM-314](../../record/claims.d/CLAIM-314.md), [CLAIM-630](../../record/claims.d/CLAIM-630.md)
 - [QUESTION-458](../../record/questions.d/QUESTION-458.md) — Is what distinguishes luria from ontology and metamodel evolution the coupling of schema change to recorded decision, migration and executable checks, and does that coupling do work that argumentation-governed or performance-gated evolution does not? *(Open)* (not a member): bearing on it: [CLAIM-1611](../../record/claims.d/CLAIM-1611.md), [CLAIM-664](../../record/claims.d/CLAIM-664.md), [CLAIM-665](../../record/claims.d/CLAIM-665.md), [CLAIM-666](../../record/claims.d/CLAIM-666.md), [CLAIM-667](../../record/claims.d/CLAIM-667.md)
@@ -83,9 +82,9 @@ lines.
 - [CLAIM-177](../../record/claims.d/CLAIM-177.md), Active (empirical, thesis), 38 rest on it: Memoryless collaboration loses the argument
 - [CLAIM-419](../../record/claims.d/CLAIM-419.md), Active (empirical, counter), 18 rest on it: Ungrammatical moves amend the grammar [objects_to [CLAIM-181](../../record/claims.d/CLAIM-181.md)]
 - [CLAIM-324](../../record/claims.d/CLAIM-324.md), Active (empirical, thesis), 14 rest on it: The drafted manuscript dropped items unargued
+- [CLAIM-667](../../record/claims.d/CLAIM-667.md), Active (empirical, thesis), 1 rest on it: Governed schema change helps where categories fail
 - [CLAIM-178](../../record/claims.d/CLAIM-178.md), Proposed (interpretive, thesis), 13 rest on it: A manuscript is a view over the argument [rests_on [CLAIM-177](../../record/claims.d/CLAIM-177.md), [CLAIM-324](../../record/claims.d/CLAIM-324.md)]
 - [CLAIM-181](../../record/claims.d/CLAIM-181.md), Proposed (interpretive, counter), 11 rest on it: Record fixes the grammar, not the shape [grounds [LIT-756](../../record/literature.d/LIT-756.md); objects_to [CLAIM-178](../../record/claims.d/CLAIM-178.md)]
-- [CLAIM-667](../../record/claims.d/CLAIM-667.md), Proposed (empirical, thesis), 1 rest on it: Governed schema change helps where categories fail
 
 ## Retired, bearing on members
 

@@ -10,7 +10,7 @@
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md) v3 | Corporations can bear affect without experience |  | Proposed |
+| [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md) v4 | Corporations can bear affect without experience |  | Current |
 | [SYNTHESIS-020](../../../record/syntheses.d/SYNTHESIS-020.md) | Organizational valence is a negotiated potential |  | Proposed |
 | [SYNTHESIS-021](../../../record/syntheses.d/SYNTHESIS-021.md) v3 | Organizational affect: seven parts on one root |  | Proposed |
 | [SYNTHESIS-022](../../../record/syntheses.d/SYNTHESIS-022.md) v2 | Being felt is held apart from being functional |  | Proposed |

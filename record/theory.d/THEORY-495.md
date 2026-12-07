@@ -26,12 +26,12 @@ history:
   date: '2026-12-07'
   note: >-
     Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
     the curation entry of 2026-12-07 08:56, section 10). The rival reading
     of Killen (THEORY-2110) attacks a claim it does not make, and the
     Schelling rival is answered at age three (ARG-123, CLAIM-766). The
     test below age three and outside WEIRD samples is carried by
-    LEAD-tmptym87. The premise check found nothing else on the record
+    LEAD-447. The premise check found nothing else on the record
     against holding it.
 tags:
 - moral-psychology

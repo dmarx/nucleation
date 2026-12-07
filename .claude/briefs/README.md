@@ -14,7 +14,7 @@ done. A brief is the message a worker gets for one part of that work.
   invoking message names the rendered file's path and gives only its parameters: the line, the segment, the
   working tree, the paths. Do not paste a paraphrase of a brief into a
   message. A paraphrase is a new, unreviewed version.
-- **Give each worker its findings file** (ADR-tmp27yye). Cut a branch
+- **Give each worker its findings file** (ADR-190). Cut a branch
   `claude/workers/<run>-<shard>` from the run's branch, add a worktree for
   it in the scratchpad, commit an empty
   `scratch/workers/<brief>/<run>/<shard>.md` and push the branch, with no
@@ -31,14 +31,14 @@ done. A brief is the message a worker gets for one part of that work.
 - **Cite each rule by its code** where the brief carries it (ADR-183),
   so that a search by code finds the brief when the rule changes.
 - **File the report's "For the retro" items** as devlog notes tagged
-  `retro`, in the run's pull request (ADR-115, ADR-tmp8hac8).
+  `retro`, in the run's pull request (ADR-115, ADR-189).
 - **Record each use** in the brief's `used:` list: the date, the pull
   request, and one line on how it went.
 
 ## Templates and standing instructions
 
 Each brief is a Jinja template, `<name>.md.j2`, rendered by luria as a view
-(ADR-tmp8hac8): the `brief` view renders one page per term of the `briefs`
+(ADR-189): the `brief` view renders one page per term of the `briefs`
 vocabulary in `luria.yaml`, into `docs/briefs/<name>.md`, and
 `briefs-index` lists them in `docs/briefs/README.md`. `render_brief.py`
 renders the same view from a branch. The worker reads the rendered brief,

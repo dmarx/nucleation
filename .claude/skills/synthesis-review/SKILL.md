@@ -141,7 +141,7 @@ out, and it does not ask for strictness or leniency. Then:
   under "Admission". The link is the reviewer's, so the summary ends: "The
   wording is the assistant's (Claude, in this session)." Prose does not
   restate status; a doubt that keeps it Proposed goes in
-  `status_note:`, and awaiting the owner is no such doubt (ADR-tmp9g6zh). Its scope's account integrates it.
+  `status_note:`, and awaiting the owner is no such doubt (ADR-188). Its scope's account integrates it.
 - **Arm B: the link is already stated.** File nothing new. The account
   records which entry states it.
 - **Arm B: the link fails for another reason** (a free parameter, a

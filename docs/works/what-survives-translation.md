@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [what-survives-transl
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 27 | 13 | 0 | 40 |
+| CLAIM | 28 | 12 | 0 | 40 |
 | ARG | 0 | 3 | 0 | 3 |
 
 ## Open questions
@@ -44,7 +44,7 @@ luria's pending report counts.
 
 - [CLAIM-107](../../record/claims.d/CLAIM-107.md) — Harmonic observables keep their expectation *(Active)*: 26 rest on it, demonstrated
 - [CLAIM-106](../../record/claims.d/CLAIM-106.md) — Pragmatic fidelity is graded, not equivalence *(Active)*: 17 rest on it, interpretive
-- [CLAIM-090](../../record/claims.d/CLAIM-090.md) — Stable endpoints can be far from the ancestor *(Proposed)*: 15 rest on it, empirical
+- [CLAIM-090](../../record/claims.d/CLAIM-090.md) — Stable endpoints can be far from the ancestor *(Active)*: 15 rest on it, empirical
 - [CLAIM-056](../../record/claims.d/CLAIM-056.md) — Sensitivity-weighted bound on chain drift *(Active)*: 11 rest on it, interpretive
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md) — Keeping the proposition is not sufficient *(Active)*: 11 rest on it, interpretive
 - [CLAIM-046](../../record/claims.d/CLAIM-046.md) — Define fidelity on observable responses *(Active)*: 10 rest on it, interpretive
@@ -59,7 +59,7 @@ luria's pending report counts.
 - [CLAIM-023](../../record/claims.d/CLAIM-023.md) — The contribution: a testable fidelity account *(Active)*: 3 rest on it, interpretive
 - [CLAIM-082](../../record/claims.d/CLAIM-082.md) — Value is fixed by contrasts within the system *(Proposed)*: 3 rest on it, interpretive
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-090](../../record/claims.d/CLAIM-090.md).
+Promotion candidates (Proposed, 5 or more rest on it): none.
 
 ## Derived but not yet adopted
 
@@ -161,6 +161,7 @@ lines.
 
 - [CLAIM-107](../../record/claims.d/CLAIM-107.md), Active (demonstrated, thesis), 26 rest on it: Harmonic observables keep their expectation [complements [CLAIM-093](../../record/claims.d/CLAIM-093.md)]
 - [CLAIM-106](../../record/claims.d/CLAIM-106.md), Active (interpretive, thesis), 17 rest on it: Pragmatic fidelity is graded, not equivalence
+- [CLAIM-090](../../record/claims.d/CLAIM-090.md), Active (empirical, thesis), 15 rest on it: Stable endpoints can be far from the ancestor [grounds [LIT-769](../../record/literature.d/LIT-769.md), [LIT-771](../../record/literature.d/LIT-771.md), [THEORY-155](../../record/theory.d/THEORY-155.md), [THEORY-489](../../record/theory.d/THEORY-489.md)]
 - [CLAIM-056](../../record/claims.d/CLAIM-056.md), Active (interpretive, thesis), 11 rest on it: Sensitivity-weighted bound on chain drift [rests_on [CLAIM-106](../../record/claims.d/CLAIM-106.md)]
 - [CLAIM-061](../../record/claims.d/CLAIM-061.md), Active (interpretive, thesis), 11 rest on it: Keeping the proposition is not sufficient [complements [CLAIM-084](../../record/claims.d/CLAIM-084.md), [CLAIM-486](../../record/claims.d/CLAIM-486.md)]
 - [CLAIM-046](../../record/claims.d/CLAIM-046.md), Active (interpretive, thesis), 10 rest on it: Define fidelity on observable responses
@@ -186,7 +187,6 @@ lines.
 - [CLAIM-321](../../record/claims.d/CLAIM-321.md), Active (empirical, thesis), 0 rest on it: Diffusion models meet conditions, fail binding [grounds [LIT-770](../../record/literature.d/LIT-770.md), [LIT-782](../../record/literature.d/LIT-782.md), [LIT-783](../../record/literature.d/LIT-783.md), [LIT-798](../../record/literature.d/LIT-798.md), [THEORY-405](../../record/theory.d/THEORY-405.md), [THEORY-522](../../record/theory.d/THEORY-522.md); corroborates [CLAIM-123](../../record/claims.d/CLAIM-123.md)]
 - [CLAIM-488](../../record/claims.d/CLAIM-488.md), Active (interpretive, thesis), 0 rest on it: Le Cam deficiency and Wyner-Ziv for translation [grounds [THEORY-602](../../record/theory.d/THEORY-602.md); complements [CLAIM-050](../../record/claims.d/CLAIM-050.md)]
 - [CLAIM-496](../../record/claims.d/CLAIM-496.md), Active (demonstrated, thesis), 0 rest on it: Route agreement measures coherence, not fidelity [complements [CLAIM-050](../../record/claims.d/CLAIM-050.md)]
-- [CLAIM-090](../../record/claims.d/CLAIM-090.md), Proposed (empirical, thesis), 15 rest on it: Stable endpoints can be far from the ancestor [grounds [LIT-769](../../record/literature.d/LIT-769.md), [LIT-771](../../record/literature.d/LIT-771.md), [THEORY-155](../../record/theory.d/THEORY-155.md), [THEORY-489](../../record/theory.d/THEORY-489.md)]
 - [CLAIM-082](../../record/claims.d/CLAIM-082.md), Proposed (interpretive, thesis), 3 rest on it: Value is fixed by contrasts within the system [grounds [THEORY-159](../../record/theory.d/THEORY-159.md)]
 - [CLAIM-052](../../record/claims.d/CLAIM-052.md), Proposed (interpretive, thesis), 1 rest on it: Framing operations generally do not commute
 - [CLAIM-220](../../record/claims.d/CLAIM-220.md), Proposed (interpretive, thesis), 1 rest on it: What survives is what receivers recover [rests_on [CLAIM-050](../../record/claims.d/CLAIM-050.md), [CLAIM-061](../../record/claims.d/CLAIM-061.md)]

@@ -6,11 +6,11 @@
 
 **Organizational affect** — affective states as properties of organized systems, read through Frijda — the line the will paper grew out of.
 
-25 of 439 LEAD documents. Back to the [full index](../README.md).
+25 of 447 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
-| [LEAD-041](../../../record/leads.d/LEAD-041.md) v2 | Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives | [CLAIM-440](../../../record/claims.d/CLAIM-440.md), the organizational-affect line's hub, says both things are owed. Named in [QUESTION-268](../../../record/questions.d/QUESTION-268.md) and [CLAIM-440](../../../record/claims.d/CLAIM-440.md). Filed by the backlog audit of 2026-11-19. | Open |
+| [LEAD-041](../../../record/leads.d/LEAD-041.md) v3 | Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives | [CLAIM-440](../../../record/claims.d/CLAIM-440.md), the organizational-affect line's hub, says both things are owed. Named in [QUESTION-268](../../../record/questions.d/QUESTION-268.md) and [CLAIM-440](../../../record/claims.d/CLAIM-440.md). Filed by the backlog audit of 2026-11-19. | Done |
 | [LEAD-054](../../../record/leads.d/LEAD-054.md) | Settle where flow's affect lies: in-episode reports of flow, and a measure that separates intrinsic pleasantness from goal-conduciveness valence | The main hold on [CLAIM-440](../../../record/claims.d/CLAIM-440.md), the line's hub. Named in [CLAIM-441](../../../record/claims.d/CLAIM-441.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-070](../../../record/leads.d/LEAD-070.md) | Find where the effort that positive affect frees goes, measured against an ordering that participants' own conflicts reveal, reading Carver first-hand | It settles the sign of clause 3 of [CLAIM-440](../../../record/claims.d/CLAIM-440.md). Named in [CLAIM-505](../../../record/claims.d/CLAIM-505.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-101](../../../record/leads.d/LEAD-101.md) v2 | Test whether corporations changed only by sanction keep weighing others' harms once the sanction is lifted, with reputation and benefit held fixed | Named in [CLAIM-431](../../../record/claims.d/CLAIM-431.md) and [SYNTHESIS-018](../../../record/syntheses.d/SYNTHESIS-018.md). Filed by the backlog audit of 2026-11-19. | Open |

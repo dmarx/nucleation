@@ -6,9 +6,10 @@
 
 **Moral psychology** — morality as a natural phenomenon — moral judgement, emotion and norms, and their evolution, development and variation across cultures; descriptive, where ethics is normative (group: philosophy; ADR-018).
 
-2 of 439 LEAD documents. Back to the [full index](../README.md).
+3 of 447 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [LEAD-150](../../../record/leads.d/LEAD-150.md) | Read the works on bidirectional violence | From the record's Deferred and Unfetched works. Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-198](../../../record/leads.d/LEAD-198.md) v2 | Test whether the joint commitment supplies the motive and the conspicuous split the content of children's equal division, by crossing commitment with the availability of a salient or known split | The crossed design that would test [CLAIM-766](../../../record/claims.d/CLAIM-766.md): commitment against no commitment, crossed at age five and over with a salient against no salient split, and at age three with a stated equality norm against a novel division with no stated norm. First step: search for published studies that already cross these factors. Filed with the developmental readings of 2026-11-20. | Open |
+| [LEAD-447](../../../record/leads.d/LEAD-447.md) | Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples | [THEORY-495](../../../record/theory.d/THEORY-495.md)'s promote_when, moved into a lead at the owner's word of 2026-12-07 ("promote them and move the untested defeaters into LEADs"): experiments that hold collaboration fixed and vary only whether a joint commitment was made, run before age three and in non-WEIRD populations, with protest at a knowing defection, leave-taking and equal division of joint spoils as outcomes. First step: search for such studies already published. | Open |

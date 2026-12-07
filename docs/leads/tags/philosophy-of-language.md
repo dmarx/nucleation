@@ -6,7 +6,7 @@
 
 **Philosophy of language** — meaning, content and reference as philosophy poses them — theories of meaning, meaning holism, assertion and whether machines assert, and conceptual change (group: philosophy).
 
-17 of 439 LEAD documents. Back to the [full index](../README.md).
+18 of 447 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -27,3 +27,4 @@
 | [LEAD-182](../../../record/leads.d/LEAD-182.md) v3 | Find or run an adequately powered Contextuality-by-Default test on human pragmatic judgements, with signalling accounted for and outcome coding fixed in advance | It decides the contextuality strand of the pragmatic-transport line. Named in [CLAIM-009](../../../record/claims.d/CLAIM-009.md) and [CLAIM-105](../../../record/claims.d/CLAIM-105.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-187](../../../record/leads.d/LEAD-187.md) v2 | Find or run a transmission chain whose endpoint is compared with a prior measured on its own transmitters before transmission, and chains started from different stances | [CLAIM-090](../../../record/claims.d/CLAIM-090.md) is the premise of [CLAIM-068](../../../record/claims.d/CLAIM-068.md), which is the premise of [CLAIM-059](../../../record/claims.d/CLAIM-059.md). Named in [CLAIM-090](../../../record/claims.d/CLAIM-090.md) and [CLAIM-068](../../../record/claims.d/CLAIM-068.md). Filed by the backlog audit of 2026-11-19. | Open |
 | [LEAD-191](../../../record/leads.d/LEAD-191.md) | Compare a sheaf route that allows signalling with Contextuality-by-Default 2.0 on one signalling data set, where their verdicts diverge | Named in [CLAIM-037](../../../record/claims.d/CLAIM-037.md). Filed by the backlog audit of 2026-11-19. | Open |
+| [LEAD-442](../../../record/leads.d/LEAD-442.md) | Look for a frame-independent truth variable in chat models, by reading the truth-probe literature and testing a probe across frames | [THEORY-1240](../../../record/theory.d/THEORY-1240.md)'s promote_when, moved into a lead at the owner's word of 2026-12-07 ("promote them and move the untested defeaters into LEADs"): evidence on whether deployed, instruction-tuned and preference-tuned chat models hold internal states that track whether a statement is true and stay fixed when the frame, role or story around the question changes. First, read the truth-probe papers, none of which the record holds; then, if they leave it open, test a probe across frames. | Open |

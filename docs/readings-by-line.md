@@ -17,33 +17,33 @@ that are Superseded or Rejected do not count. They are read off the
 relations when this page is built, so a reading gains or loses a line as
 the argument around it changes.
 
-Of 951 readings in force,
-825 serve at least one line and 126
+Of 1087 readings in force,
+949 serve at least one line and 138
 serve none.
 
 | line | readings it uses |
 |---|---|
-| Distributed agency | 382 |
-| Will-organization | 62 |
-| Normative judgment about organizations | 11 |
-| Wholes, parts and dependence | 6 |
-| Rightful power: restriction, answerability and rights | 2 |
-| Organizational affect | 12 |
-| Authenticity and concordance | 3 |
-| Contextual pragmatic information transport | 129 |
-| Nucleating an argument | 17 |
-| What a record of inquiry keeps | 13 |
-| The record as its own apparatus | 14 |
-| Learning and inquiry | 2 |
-| Evidence for experience | 12 |
-| How training finds structure | 124 |
-| Formal apparatus | 125 |
-| Readiness and slack | 15 |
-| Withdrawing transient support | 55 |
-| Resource-bounded realizability and individuation | 53 |
-| Flourishing and meaning in life | 1 |
+| Distributed agency | 418 |
+| Will-organization | 78 |
+| Normative judgment about organizations | 34 |
+| Wholes, parts and dependence | 29 |
+| Rightful power: restriction, answerability and rights | 14 |
+| Organizational affect | 16 |
+| Authenticity and concordance | 6 |
+| Contextual pragmatic information transport | 133 |
+| Nucleating an argument | 22 |
+| What a record of inquiry keeps | 20 |
+| The record as its own apparatus | 20 |
+| Learning and inquiry | 4 |
+| Evidence for experience | 15 |
+| How training finds structure | 149 |
+| Formal apparatus | 139 |
+| Readiness and slack | 17 |
+| Withdrawing transient support | 64 |
+| Resource-bounded realizability and individuation | 66 |
+| Flourishing and meaning in life | 4 |
 | The organization of perspective | 0 |
-| How an organization can know and fail to correct | 2 |
+| How an organization can know and fail to correct | 4 |
 | Governing possibility | 0 |
 | Scholarly publishing over governed records | 0 |
 | Gamed evaluators | 2 |
@@ -53,6 +53,7 @@ serve none.
 ## Distributed agency
 
 - [THEORY-004](../record/theory.d/THEORY-004.md): Centred kernel fixes representation up to rotation *(used by 6; also pragmatic-transport, formal-apparatus, learned-structure)*
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 3; also will-organization, flourishing-and-meaning)*
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also will-organization, organizational-affect, formal-apparatus, authenticity)*
 - [THEORY-028](../record/theory.d/THEORY-028.md): Generalisation error ≤ √(2σ²·I) *(used by 1)*
 - [THEORY-031](../record/theory.d/THEORY-031.md): Detection criteria differ only in threshold *(used by 3; also formal-apparatus)*
@@ -61,17 +62,24 @@ serve none.
 - [THEORY-073](../record/theory.d/THEORY-073.md): Blanket placement is fixed by prior modelling *(used by 3)*
 - [THEORY-081](../record/theory.d/THEORY-081.md): Reduced-model evidence is a prior-ratio average *(used by 1)*
 - [THEORY-082](../record/theory.d/THEORY-082.md): Natural-gradient efficiency needs full-rank Fisher *(used by 5; also learned-structure, pragmatic-transport, formal-apparatus)*
+- [THEORY-084](../record/theory.d/THEORY-084.md): Lazy Fisher inherits NTK harmonic blocks *(used by 3; also learned-structure, formal-apparatus)*
 - [THEORY-087](../record/theory.d/THEORY-087.md): Singular models pay λ log n, below d/2 *(used by 17; also pragmatic-transport, learned-structure, formal-apparatus)*
 - [THEORY-124](../record/theory.d/THEORY-124.md): Selectivity clusters in only 3 of ~20 areas *(used by 1)*
+- [THEORY-125](../record/theory.d/THEORY-125.md): Group emotion is possible, though none is shown *(used by 4; also evidence-for-experience, organizational-affect)*
 - [THEORY-127](../record/theory.d/THEORY-127.md): Robust group judgments can't be propositionwise *(used by 4; also will-organization)*
+- [THEORY-131](../record/theory.d/THEORY-131.md): CID structures make corporations agents *(used by 3)*
 - [THEORY-132](../record/theory.d/THEORY-132.md): Stability and resilience are distinct, can trade *(used by 4; also will-organization, nucleating-argument)*
 - [THEORY-133](../record/theory.d/THEORY-133.md): Higher-level properties can be the real causes *(used by 3)*
 - [THEORY-134](../record/theory.d/THEORY-134.md): Viability kernel is the part that can persist *(used by 14; also will-organization, nucleating-argument, realizability, readiness)*
 - [THEORY-136](../record/theory.d/THEORY-136.md): Abrupt change doesn't show alternative states *(used by 7; also nucleating-argument)*
 - [THEORY-138](../record/theory.d/THEORY-138.md): Causation is dependence under intervention *(used by 3; also pragmatic-transport, will-organization)*
+- [THEORY-139](../record/theory.d/THEORY-139.md): Corporations can be responsible agents *(used by 4)*
 - [THEORY-140](../record/theory.d/THEORY-140.md): Columbia repeated Challenger's causes *(used by 6; also organizational-normativity, will-organization)*
+- [THEORY-142](../record/theory.d/THEORY-142.md): Exploitation crowds out exploration *(used by 6; also will-organization)*
 - [THEORY-146](../record/theory.d/THEORY-146.md): Industry funding skews unbiased researchers *(used by 6; also self-correction)*
 - [THEORY-149](../record/theory.d/THEORY-149.md): Commons last under structural design principles *(used by 3; also will-organization)*
+- [THEORY-150](../record/theory.d/THEORY-150.md): Platforms decay in three stages *(used by 3; also dependence-and-domination, organizational-normativity)*
+- [THEORY-152](../record/theory.d/THEORY-152.md): Exit and voice both aid recovery *(used by 4; also will-organization, dependence-and-domination)*
 - [THEORY-158](../record/theory.d/THEORY-158.md): Conserved mean alone doesn't give a symmetry *(used by 4; also pragmatic-transport, formal-apparatus)*
 - [THEORY-194](../record/theory.d/THEORY-194.md): Mutual-information coarse-graining recovers RG *(used by 2; also formal-apparatus)*
 - [THEORY-198](../record/theory.d/THEORY-198.md): Info-preserving blocks keep couplings short-range *(used by 3; also formal-apparatus)*
@@ -111,8 +119,10 @@ serve none.
 - [THEORY-348](../record/theory.d/THEORY-348.md): Switch-when-paid-equals-price is 2-competitive *(used by 3; also nucleating-argument)*
 - [THEORY-349](../record/theory.d/THEORY-349.md): OI to bounded tests is multicalibration *(used by 3; also formal-apparatus)*
 - [THEORY-350](../record/theory.d/THEORY-350.md): View upkeep is non-additive; greedy can fail *(used by 1)*
+- [THEORY-351](../record/theory.d/THEORY-351.md): Speed bugs let the cockpit remember speeds *(used by 5; also realizability)*
 - [THEORY-354](../record/theory.d/THEORY-354.md): Refutation power depends on access to predictor *(used by 3; also realizability, formal-apparatus)*
 - [THEORY-356](../record/theory.d/THEORY-356.md): Greedy view selection gets 1 − 1/e of optimum *(used by 1)*
+- [THEORY-359](../record/theory.d/THEORY-359.md): Resource-rational analysis rederives heuristics *(used by 2; also readiness)*
 - [THEORY-360](../record/theory.d/THEORY-360.md): Tetris players rotate early and probe the wall *(used by 1)*
 - [THEORY-363](../record/theory.d/THEORY-363.md): Threshold algorithm is instance optimal *(used by 3)*
 - [THEORY-364](../record/theory.d/THEORY-364.md): Interval-cache SUM reads are a knapsack problem *(used by 1)*
@@ -141,6 +151,7 @@ serve none.
 - [THEORY-431](../record/theory.d/THEORY-431.md): Crooks symmetry holds for entropy production *(used by 1)*
 - [THEORY-439](../record/theory.d/THEORY-439.md): Test-time training beats in-context alone *(used by 4; also learned-structure, pragmatic-transport)*
 - [THEORY-466](../record/theory.d/THEORY-466.md): Hawk isn't stable; conventional fighting can be *(used by 1)*
+- [THEORY-470](../record/theory.d/THEORY-470.md): Enshittification follows weakened constraints *(used by 3; also dependence-and-domination, organizational-normativity)*
 - [THEORY-480](../record/theory.d/THEORY-480.md): Google must share search data, not models *(used by 2; also organizational-normativity)*
 - [THEORY-508](../record/theory.d/THEORY-508.md): BZ oscillation is a bromide-switched relaxation *(used by 1)*
 - [THEORY-527](../record/theory.d/THEORY-527.md): Causal game graphs recoverable by intervention *(used by 1)*
@@ -155,6 +166,7 @@ serve none.
 - [THEORY-649](../record/theory.d/THEORY-649.md): Peer averaging often leaves someone inconsistent *(used by 1)*
 - [THEORY-659](../record/theory.d/THEORY-659.md): State-attributed FIMI channels are a small core *(used by 1)*
 - [THEORY-661](../record/theory.d/THEORY-661.md): Near-decomposability separates fast and slow *(used by 5; also formal-apparatus)*
+- [THEORY-662](../record/theory.d/THEORY-662.md): Fluency is inferred processing precision *(used by 3; also organizational-affect, pragmatic-transport)*
 - [THEORY-672](../record/theory.d/THEORY-672.md): TIT FOR TAT is stable when w is high enough *(used by 1)*
 - [THEORY-679](../record/theory.d/THEORY-679.md): Replication heat grows with durability, not info *(used by 1)*
 - [THEORY-689](../record/theory.d/THEORY-689.md): Layered FSMs control a robot without a model *(used by 2)*
@@ -181,6 +193,7 @@ serve none.
 - [THEORY-770](../record/theory.d/THEORY-770.md): Price equation needs only population closure *(used by 1)*
 - [THEORY-771](../record/theory.d/THEORY-771.md): Below ε_c, contracting slow–fast stays O(ε) close *(used by 2)*
 - [THEORY-773](../record/theory.d/THEORY-773.md): Slow-manifold error is O(ε) under contraction *(used by 1)*
+- [THEORY-810](../record/theory.d/THEORY-810.md): Market prices keep arbitrary shocks for weeks *(used by 1)*
 - [THEORY-818](../record/theory.d/THEORY-818.md): NARMAX closure doubles Lorenz 96 forecast lead *(used by 3)*
 - [THEORY-819](../record/theory.d/THEORY-819.md): Wiener projection removes Mori–Zwanzig memory *(used by 2)*
 - [THEORY-820](../record/theory.d/THEORY-820.md): Informational closure equals causal closure *(used by 8; also formal-apparatus, will-organization)*
@@ -196,12 +209,17 @@ serve none.
 - [THEORY-846](../record/theory.d/THEORY-846.md): Computation can create V-information *(used by 6; also pragmatic-transport, learned-structure, formal-apparatus)*
 - [THEORY-850](../record/theory.d/THEORY-850.md): Connected Hungarian outlets got state ads *(used by 3; also dependence-and-domination)*
 - [THEORY-851](../record/theory.d/THEORY-851.md): Government ads cut Argentine corruption coverage *(used by 3)*
+- [THEORY-854](../record/theory.d/THEORY-854.md): Rankings can make their own noise real *(used by 3; also pragmatic-transport)*
 - [THEORY-855](../record/theory.d/THEORY-855.md): Selective sharing misleads policymakers *(used by 4)*
 - [THEORY-856](../record/theory.d/THEORY-856.md): Fixed-price commitment amplifies aligned interests *(used by 1)*
+- [THEORY-859](../record/theory.d/THEORY-859.md): Capture can work through evaluative frameworks *(used by 1)*
 - [THEORY-860](../record/theory.d/THEORY-860.md): Slant gap is ideology gap plus favor exchange *(used by 2; also formal-apparatus)*
 - [THEORY-863](../record/theory.d/THEORY-863.md): Increasing returns lock in a random winner *(used by 3)*
+- [THEORY-885](../record/theory.d/THEORY-885.md): Politics is more path dependent than markets *(used by 2; also rightful-power)*
+- [THEORY-887](../record/theory.d/THEORY-887.md): Rare attributes can look majority locally *(used by 3; also organizational-affect)*
 - [THEORY-889](../record/theory.d/THEORY-889.md): Slavery's legacy shapes white Southern politics *(used by 1)*
 - [THEORY-891](../record/theory.d/THEORY-891.md): Music and sight sync different dance movements *(used by 3)*
+- [THEORY-892](../record/theory.d/THEORY-892.md): Psychopathy is one dimension, not a type *(used by 2)*
 - [THEORY-894](../record/theory.d/THEORY-894.md): Every finite game is potential plus harmonic *(used by 6; also formal-apparatus, organizational-affect)*
 - [THEORY-896](../record/theory.d/THEORY-896.md): Finite improvement iff ordinal potential exists *(used by 5; also organizational-affect, formal-apparatus)*
 - [THEORY-898](../record/theory.d/THEORY-898.md): Locals ignored launches, feared a malfunction *(used by 1)*
@@ -335,6 +353,7 @@ serve none.
 - [THEORY-1273](../record/theory.d/THEORY-1273.md): Bistable chemical states are metastable *(used by 3; also transient-support)*
 - [THEORY-1274](../record/theory.d/THEORY-1274.md): MTP gradient equals self-distillation plus NTP *(used by 1)*
 - [THEORY-1276](../record/theory.d/THEORY-1276.md): Information is disparity, meaning is transduction *(used by 4; also pragmatic-transport)*
+- [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also organizational-normativity, authenticity, will-organization)*
 - [THEORY-1287](../record/theory.d/THEORY-1287.md): Mechanist experiments don't fix boundaries *(used by 2)*
 - [THEORY-1288](../record/theory.d/THEORY-1288.md): Mutual manipulability is unsatisfiable *(used by 5)*
 - [THEORY-1289](../record/theory.d/THEORY-1289.md): Clamping a part tests its componenthood *(used by 2; also evidence-for-experience)*
@@ -366,10 +385,13 @@ serve none.
 - [THEORY-1395](../record/theory.d/THEORY-1395.md): POMDP value is piecewise-linear and convex *(used by 1)*
 - [THEORY-1396](../record/theory.d/THEORY-1396.md): Coverage models moved toward explicit availability *(used by 3; also readiness)*
 - [THEORY-1416](../record/theory.d/THEORY-1416.md): Square-root staffing gives nontrivial waiting *(used by 2; also readiness)*
+- [THEORY-1429](../record/theory.d/THEORY-1429.md): Critical transitions leave slow manifolds *(used by 1)*
 - [THEORY-1468](../record/theory.d/THEORY-1468.md): Degraded-phase legacies block restoration *(used by 2; also transient-support)*
 - [THEORY-1474](../record/theory.d/THEORY-1474.md): Unreturnable aid gifts breed resentment *(used by 2; also transient-support)*
+- [THEORY-1500](../record/theory.d/THEORY-1500.md): Kerr solitons exist in a detuning window *(used by 4; also transient-support)*
 - [THEORY-1531](../record/theory.d/THEORY-1531.md): Communication as transduction dissolves scaling *(used by 2; also pragmatic-transport)*
 - [THEORY-1535](../record/theory.d/THEORY-1535.md): Persons and organizations coexist as levels *(used by 1)*
+- [THEORY-1558](../record/theory.d/THEORY-1558.md): Hierarchy levels vanish when their rates converge *(used by 1)*
 - [THEORY-1562](../record/theory.d/THEORY-1562.md): Goods are values only in a bounded life *(used by 1)*
 - [THEORY-1563](../record/theory.d/THEORY-1563.md): High existential risk lowers mitigation's value *(used by 1)*
 - [THEORY-1565](../record/theory.d/THEORY-1565.md): Death can harm by deprivation *(used by 1)*
@@ -427,28 +449,50 @@ serve none.
 - [THEORY-1633](../record/theory.d/THEORY-1633.md): Risk reduction outweighs settling acceleration *(used by 1)*
 - [THEORY-1634](../record/theory.d/THEORY-1634.md): Caterpillar odour aversion survives metamorphosis *(used by 1)*
 - [THEORY-1635](../record/theory.d/THEORY-1635.md): A we is not an enlarged I *(used by 1)*
+- [THEORY-1732](../record/theory.d/THEORY-1732.md): Unreliable channels can't create common knowledge *(used by 3; also record-as-apparatus)*
+- [THEORY-1808](../record/theory.d/THEORY-1808.md): Groups miss hidden profiles, discuss shared info *(used by 4; also self-correction)*
+- [THEORY-1809](../record/theory.d/THEORY-1809.md): IAD analyses rules-in-use at nested levels *(used by 4; also will-organization, record-as-apparatus)*
+- [THEORY-1814](../record/theory.d/THEORY-1814.md): Group obligations pass to successor agents *(used by 4; also organizational-normativity, dependence-and-domination)*
+- [THEORY-1819](../record/theory.d/THEORY-1819.md): Organizations lack moral status; members have it *(used by 3; also organizational-normativity, dependence-and-domination)*
 - [THEORY-1825](../record/theory.d/THEORY-1825.md): Shrub–grass shift is a first-order transition *(used by 2)*
 - [THEORY-1830](../record/theory.d/THEORY-1830.md): Biochemical function needs dissipation *(used by 1)*
+- [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, dependence-and-domination, will-organization, authenticity)*
 - [THEORY-1894](../record/theory.d/THEORY-1894.md): Repeated sampling raises coverage log-linearly *(used by 11; also learned-structure, realizability)*
+- [THEORY-1931](../record/theory.d/THEORY-1931.md): Oversight counts only if it can keep pace *(used by 5; also records-of-inquiry)*
+- [THEORY-1967](../record/theory.d/THEORY-1967.md): Contractualism explains rights' Hohfeldian form *(used by 5; also organizational-normativity, rightful-power)*
+- [THEORY-2041](../record/theory.d/THEORY-2041.md): Trainable depth is set by a correlation scale *(used by 5; also learned-structure, formal-apparatus)*
+- [THEORY-2044](../record/theory.d/THEORY-2044.md): Partial contraction yields synchronization *(used by 6; also nucleating-argument)*
+- [THEORY-2120](../record/theory.d/THEORY-2120.md): Focal points let people coordinate tacitly *(used by 2; also organizational-normativity)*
+- [THEORY-2168](../record/theory.d/THEORY-2168.md): Integration time moves optimum off criticality *(used by 4; also formal-apparatus)*
 - [THEORY-2287](../record/theory.d/THEORY-2287.md): Coexistence needs fitness ratio within overlap *(used by 5; also formal-apparatus)*
 - [THEORY-2295](../record/theory.d/THEORY-2295.md): Ott–Antonsen manifold reduces Kuramoto to ODEs *(used by 8; also formal-apparatus)*
+- [THEORY-2304](../record/theory.d/THEORY-2304.md): On-site monitors cut corporate violations *(used by 6; also organizational-affect)*
+- [THEORY-2322](../record/theory.d/THEORY-2322.md): Trained specification gaming generalizes, rarely, to reward tampering *(used by 3; also learned-structure, formal-apparatus)*
 - [THEORY-2408](../record/theory.d/THEORY-2408.md): Normally hyperbolic critical manifolds persist as slow manifolds *(used by 1)*
 - [THEORY-2435](../record/theory.d/THEORY-2435.md): A finite-POMDP environment has a linear predictive state of at most as many tests as states *(used by 2; also formal-apparatus)*
 
 ## Will-organization
 
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 3; also distributed-agency, flourishing-and-meaning)*
 - [THEORY-026](../record/theory.d/THEORY-026.md): Only nonpredictive memory wastes driven work *(used by 5; also learned-structure, formal-apparatus)*
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also distributed-agency, organizational-affect, formal-apparatus, authenticity)*
 - [THEORY-046](../record/theory.d/THEORY-046.md): Expected engagement rewards lower later interest *(used by 1)*
+- [THEORY-047](../record/theory.d/THEORY-047.md): Controlled internalization yields introjection *(used by 5; also authenticity, learned-structure)*
 - [THEORY-053](../record/theory.d/THEORY-053.md): Efficacy is not evidence for a theory of change *(used by 1)*
+- [THEORY-058](../record/theory.d/THEORY-058.md): Disorders are causal loops, not latent causes *(used by 1)*
+- [THEORY-064](../record/theory.d/THEORY-064.md): Self is an unrecognised self-model's content *(used by 3; also evidence-for-experience)*
 - [THEORY-068](../record/theory.d/THEORY-068.md): Leaky accumulators optimal only when balanced *(used by 7; also distributed-agency)*
+- [THEORY-070](../record/theory.d/THEORY-070.md): Control allocation is a cost-benefit computation *(used by 5)*
 - [THEORY-121](../record/theory.d/THEORY-121.md): Guidance control suffices for responsibility *(used by 5; also organizational-normativity, authenticity)*
 - [THEORY-127](../record/theory.d/THEORY-127.md): Robust group judgments can't be propositionwise *(used by 4; also distributed-agency)*
 - [THEORY-132](../record/theory.d/THEORY-132.md): Stability and resilience are distinct, can trade *(used by 4; also nucleating-argument, distributed-agency)*
 - [THEORY-134](../record/theory.d/THEORY-134.md): Viability kernel is the part that can persist *(used by 14; also nucleating-argument, distributed-agency, realizability, readiness)*
 - [THEORY-138](../record/theory.d/THEORY-138.md): Causation is dependence under intervention *(used by 3; also pragmatic-transport, distributed-agency)*
 - [THEORY-140](../record/theory.d/THEORY-140.md): Columbia repeated Challenger's causes *(used by 6; also organizational-normativity, distributed-agency)*
+- [THEORY-142](../record/theory.d/THEORY-142.md): Exploitation crowds out exploration *(used by 6; also distributed-agency)*
 - [THEORY-149](../record/theory.d/THEORY-149.md): Commons last under structural design principles *(used by 3; also distributed-agency)*
+- [THEORY-152](../record/theory.d/THEORY-152.md): Exit and voice both aid recovery *(used by 4; also dependence-and-domination, distributed-agency)*
+- [THEORY-223](../record/theory.d/THEORY-223.md): In-system rules rest on the system's restraint *(used by 1)*
 - [THEORY-285](../record/theory.d/THEORY-285.md): Precise harm priors can sustain themselves *(used by 5; also distributed-agency)*
 - [THEORY-318](../record/theory.d/THEORY-318.md): DP bounds max-information, hence overfitting *(used by 5; also gamed-evaluators, distributed-agency)*
 - [THEORY-324](../record/theory.d/THEORY-324.md): Adaptation needs a second, parameter-changing loop *(used by 5; also distributed-agency, organizational-affect)*
@@ -486,6 +530,7 @@ serve none.
 - [THEORY-1254](../record/theory.d/THEORY-1254.md): Uniformly safe controllers forfeit committed value *(used by 1)*
 - [THEORY-1256](../record/theory.d/THEORY-1256.md): Confidence-bound control stays safe, nears oracle *(used by 1)*
 - [THEORY-1264](../record/theory.d/THEORY-1264.md): Escape barriers are bracketed by entropy *(used by 2; also distributed-agency)*
+- [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also distributed-agency, organizational-normativity, authenticity)*
 - [THEORY-1303](../record/theory.d/THEORY-1303.md): Adjustable robust LPs are never more conservative *(used by 1)*
 - [THEORY-1306](../record/theory.d/THEORY-1306.md): Organizational levels split by rate asymmetry *(used by 2; also distributed-agency)*
 - [THEORY-1309](../record/theory.d/THEORY-1309.md): Quasi-potential minimizer is the escape path *(used by 1)*
@@ -497,6 +542,13 @@ serve none.
 - [THEORY-1341](../record/theory.d/THEORY-1341.md): Attention is prioritizing by one's interests *(used by 1)*
 - [THEORY-1344](../record/theory.d/THEORY-1344.md): Empowerment is action-to-sensor channel capacity *(used by 2)*
 - [THEORY-1348](../record/theory.d/THEORY-1348.md): Irruptions loosen behaviour but don't direct it *(used by 1)*
+- [THEORY-1787](../record/theory.d/THEORY-1787.md): Grammar types laws reliably, components less so *(used by 2)*
+- [THEORY-1809](../record/theory.d/THEORY-1809.md): IAD analyses rules-in-use at nested levels *(used by 4; also distributed-agency, record-as-apparatus)*
+- [THEORY-1837](../record/theory.d/THEORY-1837.md): Achievement society breeds self-exploitation *(used by 3; also dependence-and-domination)*
+- [THEORY-1843](../record/theory.d/THEORY-1843.md): Neoliberal power seduces rather than represses *(used by 3; also dependence-and-domination)*
+- [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, distributed-agency, dependence-and-domination, authenticity)*
+- [THEORY-1918](../record/theory.d/THEORY-1918.md): Platforms cheapen exit, lack effective voice *(used by 1)*
+- [THEORY-2147](../record/theory.d/THEORY-2147.md): Command–transition MI scores assistive interfaces *(used by 6; also realizability)*
 - [THEORY-2266](../record/theory.d/THEORY-2266.md): Frontal tDCS fails to raise mind-wandering *(used by 1)*
 - [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also organizational-affect)*
 
@@ -505,26 +557,84 @@ serve none.
 - [THEORY-012](../record/theory.d/THEORY-012.md): Negative probability does not mark contextuality *(used by 10; also pragmatic-transport, formal-apparatus)*
 - [THEORY-121](../record/theory.d/THEORY-121.md): Guidance control suffices for responsibility *(used by 5; also will-organization, authenticity)*
 - [THEORY-140](../record/theory.d/THEORY-140.md): Columbia repeated Challenger's causes *(used by 6; also will-organization, distributed-agency)*
+- [THEORY-150](../record/theory.d/THEORY-150.md): Platforms decay in three stages *(used by 3; also dependence-and-domination, distributed-agency)*
+- [THEORY-470](../record/theory.d/THEORY-470.md): Enshittification follows weakened constraints *(used by 3; also dependence-and-domination, distributed-agency)*
 - [THEORY-480](../record/theory.d/THEORY-480.md): Google must share search data, not models *(used by 2; also distributed-agency)*
+- [THEORY-495](../record/theory.d/THEORY-495.md): Obligation is internalized joint-agent pressure *(used by 2)*
 - [THEORY-835](../record/theory.d/THEORY-835.md): Firms adopt a shared ranking that hurts both *(used by 1)*
 - [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 6; also authenticity, will-organization)*
 - [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, dependence-and-domination)*
 - [THEORY-1165](../record/theory.d/THEORY-1165.md): Agency needs a self-revising standpoint *(used by 3; also distributed-agency)*
+- [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also distributed-agency, authenticity, will-organization)*
 - [THEORY-1463](../record/theory.d/THEORY-1463.md): Low-capability states need centuries to catch up *(used by 1)*
+- [THEORY-1814](../record/theory.d/THEORY-1814.md): Group obligations pass to successor agents *(used by 4; also dependence-and-domination, distributed-agency)*
 - [THEORY-1818](../record/theory.d/THEORY-1818.md): Universal vulnerability makes states answerable *(used by 3; also dependence-and-domination)*
+- [THEORY-1819](../record/theory.d/THEORY-1819.md): Organizations lack moral status; members have it *(used by 3; also dependence-and-domination, distributed-agency)*
+- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 4; also rightful-power, dependence-and-domination)*
+- [THEORY-1917](../record/theory.d/THEORY-1917.md): Fiduciaries are exposed to moral blackmail *(used by 6; also dependence-and-domination)*
+- [THEORY-1928](../record/theory.d/THEORY-1928.md): Operators absorb blame as moral crumple zones *(used by 3; also rightful-power, dependence-and-domination)*
+- [THEORY-1932](../record/theory.d/THEORY-1932.md): Uber safety culture contributed to Tempe crash *(used by 6; also rightful-power)*
+- [THEORY-1952](../record/theory.d/THEORY-1952.md): Nationality visa ban vacated as unlawful *(used by 1)*
+- [THEORY-1967](../record/theory.d/THEORY-1967.md): Contractualism explains rights' Hohfeldian form *(used by 5; also rightful-power, distributed-agency)*
+- [THEORY-1971](../record/theory.d/THEORY-1971.md): Wrongness is what unrejectable principles forbid *(used by 6; also rightful-power)*
+- [THEORY-1972](../record/theory.d/THEORY-1972.md): Seizure without prior hearing denies due process *(used by 4; also dependence-and-domination)*
+- [THEORY-1975](../record/theory.d/THEORY-1975.md): Obligation needs no second-personal authority *(used by 3; also dependence-and-domination, rightful-power)*
+- [THEORY-1977](../record/theory.d/THEORY-1977.md): Failing to help establish needed norms is a wrong *(used by 6; also rightful-power)*
+- [THEORY-1984](../record/theory.d/THEORY-1984.md): Legal rights reduce to eight Hohfeldian relations *(used by 3; also rightful-power)*
+- [THEORY-1988](../record/theory.d/THEORY-1988.md): Contractualism needs a multi-level rights theory *(used by 3; also rightful-power)*
+- [THEORY-2110](../record/theory.d/THEORY-2110.md): Cooperation is needed but not enough for morality *(used by 1)*
+- [THEORY-2111](../record/theory.d/THEORY-2111.md): Fairness signatures emerge in a set order *(used by 2)*
+- [THEORY-2112](../record/theory.d/THEORY-2112.md): Implicit false-belief findings fail replication *(used by 1)*
+- [THEORY-2120](../record/theory.d/THEORY-2120.md): Focal points let people coordinate tacitly *(used by 2; also distributed-agency)*
+- [THEORY-2234](../record/theory.d/THEORY-2234.md): Sign content comes from producer–consumer history *(used by 5; also learning-and-inquiry)*
 - [THEORY-2294](../record/theory.d/THEORY-2294.md): Leaders keep postmortems blameless *(used by 5; also rightful-power)*
 
 ## Wholes, parts and dependence
 
+- [THEORY-150](../record/theory.d/THEORY-150.md): Platforms decay in three stages *(used by 3; also organizational-normativity, distributed-agency)*
+- [THEORY-152](../record/theory.d/THEORY-152.md): Exit and voice both aid recovery *(used by 4; also will-organization, distributed-agency)*
+- [THEORY-225](../record/theory.d/THEORY-225.md): No single mechanism defines manipulation *(used by 1)*
+- [THEORY-235](../record/theory.d/THEORY-235.md): Covert exploitation always harms autonomy *(used by 1)*
 - [THEORY-404](../record/theory.d/THEORY-404.md): Senders can persuade fully Bayesian receivers *(used by 3; also distributed-agency)*
+- [THEORY-470](../record/theory.d/THEORY-470.md): Enshittification follows weakened constraints *(used by 3; also organizational-normativity, distributed-agency)*
 - [THEORY-850](../record/theory.d/THEORY-850.md): Connected Hungarian outlets got state ads *(used by 3; also distributed-agency)*
+- [THEORY-857](../record/theory.d/THEORY-857.md): Access and transparency remedies can backfire *(used by 2)*
 - [THEORY-1119](../record/theory.d/THEORY-1119.md): Minimal agency needs three sufficient marks *(used by 7; also distributed-agency, organizational-normativity)*
+- [THEORY-1814](../record/theory.d/THEORY-1814.md): Group obligations pass to successor agents *(used by 4; also organizational-normativity, distributed-agency)*
 - [THEORY-1818](../record/theory.d/THEORY-1818.md): Universal vulnerability makes states answerable *(used by 3; also organizational-normativity)*
+- [THEORY-1819](../record/theory.d/THEORY-1819.md): Organizations lack moral status; members have it *(used by 3; also organizational-normativity, distributed-agency)*
+- [THEORY-1823](../record/theory.d/THEORY-1823.md): Nested dependency grounds owed support, doulia *(used by 2)*
+- [THEORY-1837](../record/theory.d/THEORY-1837.md): Achievement society breeds self-exploitation *(used by 3; also will-organization)*
+- [THEORY-1842](../record/theory.d/THEORY-1842.md): Surveillance capitalism rivals democratic rule *(used by 2)*
+- [THEORY-1843](../record/theory.d/THEORY-1843.md): Neoliberal power seduces rather than represses *(used by 3; also will-organization)*
+- [THEORY-1851](../record/theory.d/THEORY-1851.md): New tech deepens racial hierarchies *(used by 2)*
+- [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, distributed-agency, will-organization, authenticity)*
+- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 4; also rightful-power, organizational-normativity)*
+- [THEORY-1917](../record/theory.d/THEORY-1917.md): Fiduciaries are exposed to moral blackmail *(used by 6; also organizational-normativity)*
+- [THEORY-1928](../record/theory.d/THEORY-1928.md): Operators absorb blame as moral crumple zones *(used by 3; also organizational-normativity, rightful-power)*
+- [THEORY-1957](../record/theory.d/THEORY-1957.md): Property rights unbundle into five rights *(used by 3; also rightful-power)*
+- [THEORY-1959](../record/theory.d/THEORY-1959.md): Legislative power is fiduciary, never arbitrary *(used by 4)*
+- [THEORY-1960](../record/theory.d/THEORY-1960.md): Legitimacy requires popular control of the state *(used by 2)*
+- [THEORY-1963](../record/theory.d/THEORY-1963.md): Marshmallow waits track the reward's reliability *(used by 1)*
+- [THEORY-1972](../record/theory.d/THEORY-1972.md): Seizure without prior hearing denies due process *(used by 4; also organizational-normativity)*
+- [THEORY-1975](../record/theory.d/THEORY-1975.md): Obligation needs no second-personal authority *(used by 3; also organizational-normativity, rightful-power)*
 - [THEORY-1979](../record/theory.d/THEORY-1979.md): Asset owners hold residual control rights *(used by 3)*
 - [THEORY-1985](../record/theory.d/THEORY-1985.md): Integrate when one side's investment dominates *(used by 3)*
 
 ## Rightful power: restriction, answerability and rights
 
+- [THEORY-885](../record/theory.d/THEORY-885.md): Politics is more path dependent than markets *(used by 2; also distributed-agency)*
+- [THEORY-1914](../record/theory.d/THEORY-1914.md): Unmeetable moral requirements still bind *(used by 4; also organizational-normativity, dependence-and-domination)*
+- [THEORY-1928](../record/theory.d/THEORY-1928.md): Operators absorb blame as moral crumple zones *(used by 3; also organizational-normativity, dependence-and-domination)*
+- [THEORY-1932](../record/theory.d/THEORY-1932.md): Uber safety culture contributed to Tempe crash *(used by 6; also organizational-normativity)*
+- [THEORY-1957](../record/theory.d/THEORY-1957.md): Property rights unbundle into five rights *(used by 3; also dependence-and-domination)*
+- [THEORY-1967](../record/theory.d/THEORY-1967.md): Contractualism explains rights' Hohfeldian form *(used by 5; also organizational-normativity, distributed-agency)*
+- [THEORY-1971](../record/theory.d/THEORY-1971.md): Wrongness is what unrejectable principles forbid *(used by 6; also organizational-normativity)*
+- [THEORY-1975](../record/theory.d/THEORY-1975.md): Obligation needs no second-personal authority *(used by 3; also organizational-normativity, dependence-and-domination)*
+- [THEORY-1977](../record/theory.d/THEORY-1977.md): Failing to help establish needed norms is a wrong *(used by 6; also organizational-normativity)*
+- [THEORY-1984](../record/theory.d/THEORY-1984.md): Legal rights reduce to eight Hohfeldian relations *(used by 3; also organizational-normativity)*
+- [THEORY-1988](../record/theory.d/THEORY-1988.md): Contractualism needs a multi-level rights theory *(used by 3; also organizational-normativity)*
+- [THEORY-1999](../record/theory.d/THEORY-1999.md): NTSB causal findings are barred from liability *(used by 3)*
 - [THEORY-2289](../record/theory.d/THEORY-2289.md): Tempe operator pleaded guilty to endangerment *(used by 5)*
 - [THEORY-2294](../record/theory.d/THEORY-2294.md): Leaders keep postmortems blameless *(used by 5; also organizational-normativity)*
 
@@ -533,21 +643,28 @@ serve none.
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also distributed-agency, will-organization, formal-apparatus, authenticity)*
 - [THEORY-102](../record/theory.d/THEORY-102.md): Ventral code is sustained; prefrontal is transient *(used by 1)*
 - [THEORY-123](../record/theory.d/THEORY-123.md): Moods spread through groups by contagion *(used by 1)*
+- [THEORY-125](../record/theory.d/THEORY-125.md): Group emotion is possible, though none is shown *(used by 4; also evidence-for-experience, distributed-agency)*
 - [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 5; also self-correction, distributed-agency)*
 - [THEORY-245](../record/theory.d/THEORY-245.md): Prefrontal cortex carries category, not identity *(used by 2; also evidence-for-experience)*
 - [THEORY-324](../record/theory.d/THEORY-324.md): Adaptation needs a second, parameter-changing loop *(used by 5; also distributed-agency, will-organization)*
+- [THEORY-662](../record/theory.d/THEORY-662.md): Fluency is inferred processing precision *(used by 3; also distributed-agency, pragmatic-transport)*
+- [THEORY-887](../record/theory.d/THEORY-887.md): Rare attributes can look majority locally *(used by 3; also distributed-agency)*
 - [THEORY-893](../record/theory.d/THEORY-893.md): Wanting can rise without liking *(used by 8)*
 - [THEORY-894](../record/theory.d/THEORY-894.md): Every finite game is potential plus harmonic *(used by 6; also formal-apparatus, distributed-agency)*
 - [THEORY-895](../record/theory.d/THEORY-895.md): Drugs sensitize wanting, not liking *(used by 6)*
 - [THEORY-896](../record/theory.d/THEORY-896.md): Finite improvement iff ordinal potential exists *(used by 5; also distributed-agency, formal-apparatus)*
 - [THEORY-902](../record/theory.d/THEORY-902.md): Past centrality raises closure to influence *(used by 2; also distributed-agency)*
+- [THEORY-2304](../record/theory.d/THEORY-2304.md): On-site monitors cut corporate violations *(used by 6; also distributed-agency)*
 - [THEORY-2334](../record/theory.d/THEORY-2334.md): Frijda characterizes emotion as action readiness with control precedence *(used by 3; also will-organization)*
 
 ## Authenticity and concordance
 
 - [THEORY-027](../record/theory.d/THEORY-027.md): Liberalism and Pareto clash despite comparability *(used by 5; also distributed-agency, will-organization, organizational-affect, formal-apparatus)*
+- [THEORY-047](../record/theory.d/THEORY-047.md): Controlled internalization yields introjection *(used by 5; also will-organization, learned-structure)*
 - [THEORY-121](../record/theory.d/THEORY-121.md): Guidance control suffices for responsibility *(used by 5; also will-organization, organizational-normativity)*
 - [THEORY-1118](../record/theory.d/THEORY-1118.md): Mesh accounts must accept manipulees or history *(used by 6; also will-organization, organizational-normativity)*
+- [THEORY-1285](../record/theory.d/THEORY-1285.md): Whose action it is results from individuation *(used by 5; also distributed-agency, organizational-normativity, will-organization)*
+- [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also flourishing-and-meaning, distributed-agency, dependence-and-domination, will-organization)*
 
 ## Contextual pragmatic information transport
 
@@ -602,6 +719,7 @@ serve none.
 - [THEORY-230](../record/theory.d/THEORY-230.md): Fisher–Rao geometry agrees across LM families *(used by 1)*
 - [THEORY-231](../record/theory.d/THEORY-231.md): Noncontextuality no-go refutes Leibnizianity *(used by 1)*
 - [THEORY-239](../record/theory.d/THEORY-239.md): Top singular functions minimize probe error *(used by 4; also distributed-agency)*
+- [THEORY-258](../record/theory.d/THEORY-258.md): Feedback optimization targets vulnerable users *(used by 3; also learned-structure, transient-support)*
 - [THEORY-261](../record/theory.d/THEORY-261.md): SDM capacity scales with hard locations *(used by 2; also formal-apparatus)*
 - [THEORY-270](../record/theory.d/THEORY-270.md): Shared nonsense enables unsupervised translation *(used by 1)*
 - [THEORY-271](../record/theory.d/THEORY-271.md): Parallelepipeds need equiprobable sentences *(used by 1)*
@@ -634,6 +752,7 @@ serve none.
 - [THEORY-611](../record/theory.d/THEORY-611.md): Guided field may be the gradient of no density *(used by 1)*
 - [THEORY-623](../record/theory.d/THEORY-623.md): Language-data contextuality is not secured *(used by 5; also formal-apparatus)*
 - [THEORY-652](../record/theory.d/THEORY-652.md): Semisimple algebras are sums of matrix algebras *(used by 1)*
+- [THEORY-662](../record/theory.d/THEORY-662.md): Fluency is inferred processing precision *(used by 3; also distributed-agency, organizational-affect)*
 - [THEORY-668](../record/theory.d/THEORY-668.md): Hierarchy-pruned IB is solved exactly bottom-up *(used by 2; also learned-structure)*
 - [THEORY-683](../record/theory.d/THEORY-683.md): Example order swings few-shot accuracy widely *(used by 1)*
 - [THEORY-697](../record/theory.d/THEORY-697.md): Attention approximates SDM reads only locally *(used by 1)*
@@ -652,6 +771,7 @@ serve none.
 - [THEORY-843](../record/theory.d/THEORY-843.md): Zero abstraction error iff τ-abstraction *(used by 4; also formal-apparatus, will-organization)*
 - [THEORY-846](../record/theory.d/THEORY-846.md): Computation can create V-information *(used by 6; also learned-structure, distributed-agency, formal-apparatus)*
 - [THEORY-848](../record/theory.d/THEORY-848.md): Marginalizing unintervened variables is exact *(used by 5; also formal-apparatus, will-organization)*
+- [THEORY-854](../record/theory.d/THEORY-854.md): Rankings can make their own noise real *(used by 3; also distributed-agency)*
 - [THEORY-861](../record/theory.d/THEORY-861.md): Repeated retraining converges if ε < γ/β *(used by 4; also learned-structure)*
 - [THEORY-862](../record/theory.d/THEORY-862.md): Law schools changed to move their U.S. News rank *(used by 1)*
 - [THEORY-961](../record/theory.d/THEORY-961.md): Degenerate actions don't create neighbour pairs *(used by 1)*
@@ -680,6 +800,7 @@ serve none.
 - [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 6; also gamed-evaluators, learned-structure)*
 - [THEORY-1531](../record/theory.d/THEORY-1531.md): Communication as transduction dissolves scaling *(used by 2; also distributed-agency)*
 - [THEORY-1586](../record/theory.d/THEORY-1586.md): Discourse meaning as gluing of sections *(used by 3)*
+- [THEORY-2316](../record/theory.d/THEORY-2316.md): Presentation alone costs language models accuracy, and activations tell which presentation it was *(used by 6; also learning-and-inquiry, learned-structure, records-of-inquiry)*
 
 ## Nucleating an argument
 
@@ -689,6 +810,7 @@ serve none.
 - [THEORY-155](../record/theory.d/THEORY-155.md): Bayesian iterated learning converges to the prior *(used by 5; also pragmatic-transport)*
 - [THEORY-178](../record/theory.d/THEORY-178.md): Attractor-switching genes reach positive circuits *(used by 2)*
 - [THEORY-272](../record/theory.d/THEORY-272.md): Hopfield nets recall up to about 0.15N *(used by 1)*
+- [THEORY-311](../record/theory.d/THEORY-311.md): Groupware fails without a benefit to its users *(used by 2; also records-of-inquiry)*
 - [THEORY-335](../record/theory.d/THEORY-335.md): Selective accessibility's key step is unmeasured *(used by 4; also pragmatic-transport)*
 - [THEORY-348](../record/theory.d/THEORY-348.md): Switch-when-paid-equals-price is 2-competitive *(used by 3; also distributed-agency)*
 - [THEORY-371](../record/theory.d/THEORY-371.md): CQ equivalence is homomorphism both ways *(used by 1)*
@@ -700,9 +822,14 @@ serve none.
 - [THEORY-960](../record/theory.d/THEORY-960.md): DeGroot consensus needs one aperiodic closed class *(used by 6; also distributed-agency, records-of-inquiry)*
 - [THEORY-1194](../record/theory.d/THEORY-1194.md): Coupled external stores can carry beliefs *(used by 2; also distributed-agency)*
 - [THEORY-1335](../record/theory.d/THEORY-1335.md): Enabling constraints yield top-down governance *(used by 3; also realizability)*
+- [THEORY-1771](../record/theory.d/THEORY-1771.md): Evolving note-linked memory beats fixed memory *(used by 2; also records-of-inquiry)*
+- [THEORY-2044](../record/theory.d/THEORY-2044.md): Partial contraction yields synchronization *(used by 6; also distributed-agency)*
+- [THEORY-2142](../record/theory.d/THEORY-2142.md): Ergodicity coefficients are induced seminorms *(used by 2)*
+- [THEORY-2143](../record/theory.d/THEORY-2143.md): Seminorm contraction leaves the kernel free *(used by 2)*
 
 ## What a record of inquiry keeps
 
+- [THEORY-311](../record/theory.d/THEORY-311.md): Groupware fails without a benefit to its users *(used by 2; also nucleating-argument)*
 - [THEORY-332](../record/theory.d/THEORY-332.md): Online index tuner is not three-competitive *(used by 3; also distributed-agency)*
 - [THEORY-337](../record/theory.d/THEORY-337.md): Comparative anchors pull estimates, and it lasts *(used by 2; also pragmatic-transport)*
 - [THEORY-347](../record/theory.d/THEORY-347.md): Equivalent belief bases can revise differently *(used by 2)*
@@ -712,10 +839,16 @@ serve none.
 - [THEORY-373](../record/theory.d/THEORY-373.md): Semiring provenance factors through polynomials *(used by 1)*
 - [THEORY-380](../record/theory.d/THEORY-380.md): Datalog provenance is formal power series *(used by 1)*
 - [THEORY-387](../record/theory.d/THEORY-387.md): Delete-and-rederive maintains recursive views *(used by 2)*
+- [THEORY-487](../record/theory.d/THEORY-487.md): Grounding and anchoring are separable questions *(used by 1)*
 - [THEORY-548](../record/theory.d/THEORY-548.md): Delay destabilizes Lotka–Volterra at τ_c *(used by 2; also formal-apparatus)*
 - [THEORY-884](../record/theory.d/THEORY-884.md): Exact answers under revision can need finer state *(used by 2; also formal-apparatus)*
 - [THEORY-960](../record/theory.d/THEORY-960.md): DeGroot consensus needs one aperiodic closed class *(used by 6; also distributed-agency, nucleating-argument)*
 - [THEORY-1161](../record/theory.d/THEORY-1161.md): Reflected appraisal yields a single leader *(used by 6; also distributed-agency)*
+- [THEORY-1758](../record/theory.d/THEORY-1758.md): Publications as claim-and-support graphs *(used by 2; also record-as-apparatus)*
+- [THEORY-1771](../record/theory.d/THEORY-1771.md): Evolving note-linked memory beats fixed memory *(used by 2; also nucleating-argument)*
+- [THEORY-1931](../record/theory.d/THEORY-1931.md): Oversight counts only if it can keep pace *(used by 5; also distributed-agency)*
+- [THEORY-2096](../record/theory.d/THEORY-2096.md): Convergent training enables innovation *(used by 2; also record-as-apparatus)*
+- [THEORY-2316](../record/theory.d/THEORY-2316.md): Presentation alone costs language models accuracy, and activations tell which presentation it was *(used by 6; also learning-and-inquiry, pragmatic-transport, learned-structure)*
 
 ## The record as its own apparatus
 
@@ -728,22 +861,33 @@ serve none.
 - [THEORY-1084](../record/theory.d/THEORY-1084.md): Ill-structured problems need no new mechanism *(used by 2)*
 - [THEORY-1090](../record/theory.d/THEORY-1090.md): Kron reduction fails for sheaves in general *(used by 7; also distributed-agency, realizability)*
 - [THEORY-1094](../record/theory.d/THEORY-1094.md): CEGAR revises the model, never the property *(used by 1)*
+- [THEORY-1374](../record/theory.d/THEORY-1374.md): Freedom spaces compose in parallel and series *(used by 2; also realizability)*
 - [THEORY-1564](../record/theory.d/THEORY-1564.md): Know an entity through its individuation *(used by 1)*
 - [THEORY-1628](../record/theory.d/THEORY-1628.md): Researchers individuate into what they study *(used by 1)*
+- [THEORY-1732](../record/theory.d/THEORY-1732.md): Unreliable channels can't create common knowledge *(used by 3; also distributed-agency)*
 - [THEORY-1733](../record/theory.d/THEORY-1733.md): Gated ontology evolution lifts data agents *(used by 3)*
+- [THEORY-1758](../record/theory.d/THEORY-1758.md): Publications as claim-and-support graphs *(used by 2; also records-of-inquiry)*
+- [THEORY-1797](../record/theory.d/THEORY-1797.md): Carnap's explication is conceptual engineering *(used by 3)*
+- [THEORY-1809](../record/theory.d/THEORY-1809.md): IAD analyses rules-in-use at nested levels *(used by 4; also will-organization, distributed-agency)*
 - [THEORY-2017](../record/theory.d/THEORY-2017.md): Explications are judged satisfactory, not true *(used by 2)*
+- [THEORY-2096](../record/theory.d/THEORY-2096.md): Convergent training enables innovation *(used by 2; also records-of-inquiry)*
 - [THEORY-2333](../record/theory.d/THEORY-2333.md): Barad holds that an intra-action enacts an agential cut within a phenomenon *(used by 1)*
 
 ## Learning and inquiry
 
 - [THEORY-419](../record/theory.d/THEORY-419.md): Observational equivalence leaves effects open *(used by 5; also pragmatic-transport, distributed-agency)*
 - [THEORY-1146](../record/theory.d/THEORY-1146.md): Causal IB recovers causal partition under confound *(used by 2; also formal-apparatus)*
+- [THEORY-2234](../record/theory.d/THEORY-2234.md): Sign content comes from producer–consumer history *(used by 5; also organizational-normativity)*
+- [THEORY-2316](../record/theory.d/THEORY-2316.md): Presentation alone costs language models accuracy, and activations tell which presentation it was *(used by 6; also pragmatic-transport, learned-structure, records-of-inquiry)*
 
 ## Evidence for experience
 
+- [THEORY-064](../record/theory.d/THEORY-064.md): Self is an unrecognised self-model's content *(used by 3; also will-organization)*
+- [THEORY-125](../record/theory.d/THEORY-125.md): Group emotion is possible, though none is shown *(used by 4; also organizational-affect, distributed-agency)*
 - [THEORY-227](../record/theory.d/THEORY-227.md): Mutual information doesn't fix representation *(used by 2; also learned-structure)*
 - [THEORY-245](../record/theory.d/THEORY-245.md): Prefrontal cortex carries category, not identity *(used by 2; also organizational-affect)*
 - [THEORY-296](../record/theory.d/THEORY-296.md): No sustained posterior–visual synchronization *(used by 3)*
+- [THEORY-691](../record/theory.d/THEORY-691.md): The self is a narrative centre of gravity *(used by 2)*
 - [THEORY-766](../record/theory.d/THEORY-766.md): Rubber hand reports may reflect expectation *(used by 1)*
 - [THEORY-865](../record/theory.d/THEORY-865.md): Verbalizable directions carry verbal report *(used by 3; also learned-structure)*
 - [THEORY-866](../record/theory.d/THEORY-866.md): Contentless meditation states retain content *(used by 1)*
@@ -761,8 +905,10 @@ serve none.
 - [THEORY-018](../record/theory.d/THEORY-018.md): LM final-layer inner product is not intrinsic *(used by 4; also pragmatic-transport, formal-apparatus)*
 - [THEORY-021](../record/theory.d/THEORY-021.md): Uniform superposition features form a POVM *(used by 2)*
 - [THEORY-026](../record/theory.d/THEORY-026.md): Only nonpredictive memory wastes driven work *(used by 5; also will-organization, formal-apparatus)*
+- [THEORY-047](../record/theory.d/THEORY-047.md): Controlled internalization yields introjection *(used by 5; also authenticity, will-organization)*
 - [THEORY-082](../record/theory.d/THEORY-082.md): Natural-gradient efficiency needs full-rank Fisher *(used by 5; also distributed-agency, pragmatic-transport, formal-apparatus)*
 - [THEORY-083](../record/theory.d/THEORY-083.md): Neural collapse forms, only partly on ImageNet *(used by 3)*
+- [THEORY-084](../record/theory.d/THEORY-084.md): Lazy Fisher inherits NTK harmonic blocks *(used by 3; also distributed-agency, formal-apparatus)*
 - [THEORY-086](../record/theory.d/THEORY-086.md): NTK fits eigenspaces at eigenvalue-set rates *(used by 5)*
 - [THEORY-087](../record/theory.d/THEORY-087.md): Singular models pay λ log n, below d/2 *(used by 17; also distributed-agency, pragmatic-transport, formal-apparatus)*
 - [THEORY-105](../record/theory.d/THEORY-105.md): Fine-tuned hull points beat their own members *(used by 1)*
@@ -774,6 +920,7 @@ serve none.
 - [THEORY-163](../record/theory.d/THEORY-163.md): Colour naming lies near the bottleneck bound *(used by 3; also pragmatic-transport)*
 - [THEORY-169](../record/theory.d/THEORY-169.md): In-context conditioning is training, in kind *(used by 2)*
 - [THEORY-176](../record/theory.d/THEORY-176.md): Stitching penalty is not Blackwell's order *(used by 7; also pragmatic-transport)*
+- [THEORY-180](../record/theory.d/THEORY-180.md): Weight decay is nuclear-norm on query–key map *(used by 1)*
 - [THEORY-181](../record/theory.d/THEORY-181.md): Addition generalises when pairs pin translation *(used by 2)*
 - [THEORY-184](../record/theory.d/THEORY-184.md): Equivariant updates keep coincident neurons *(used by 1)*
 - [THEORY-187](../record/theory.d/THEORY-187.md): Depth slows learning only from small strength *(used by 5)*
@@ -782,6 +929,7 @@ serve none.
 - [THEORY-197](../record/theory.d/THEORY-197.md): RBM training is RG only at a perfect fit *(used by 1)*
 - [THEORY-204](../record/theory.d/THEORY-204.md): Data-limited loss exponent overlaps γ/(2β) *(used by 2)*
 - [THEORY-206](../record/theory.d/THEORY-206.md): Flattening monomials costs exponential neurons *(used by 3; also formal-apparatus)*
+- [THEORY-209](../record/theory.d/THEORY-209.md): Converged SGD samples a modified Gibbs law *(used by 3)*
 - [THEORY-211](../record/theory.d/THEORY-211.md): SGD noise equalizes noise across symmetric groups *(used by 5; also pragmatic-transport)*
 - [THEORY-213](../record/theory.d/THEORY-213.md): Weight decay puts minima on mirror subspaces *(used by 3)*
 - [THEORY-227](../record/theory.d/THEORY-227.md): Mutual information doesn't fix representation *(used by 2; also evidence-for-experience)*
@@ -793,10 +941,12 @@ serve none.
 - [THEORY-248](../record/theory.d/THEORY-248.md): Rate-distortion bounds generalization error *(used by 1)*
 - [THEORY-253](../record/theory.d/THEORY-253.md): Sign descent learns skills in sequence *(used by 7)*
 - [THEORY-256](../record/theory.d/THEORY-256.md): Transformers embed factored states orthogonally *(used by 2)*
+- [THEORY-258](../record/theory.d/THEORY-258.md): Feedback optimization targets vulnerable users *(used by 3; also transient-support, pragmatic-transport)*
 - [THEORY-263](../record/theory.d/THEORY-263.md): Variable-rate bounds give PAC-Bayes *(used by 1)*
 - [THEORY-266](../record/theory.d/THEORY-266.md): Trajectory rate-distortion bounds generalization *(used by 1)*
 - [THEORY-269](../record/theory.d/THEORY-269.md): LRE causality tracks pretraining co-occurrence *(used by 1)*
 - [THEORY-278](../record/theory.d/THEORY-278.md): MSE training follows a central path to collapse *(used by 5)*
+- [THEORY-279](../record/theory.d/THEORY-279.md): Networks learn low-order statistics first *(used by 3)*
 - [THEORY-281](../record/theory.d/THEORY-281.md): Perfect erasure caps kept information at H(X|A) *(used by 3; also pragmatic-transport)*
 - [THEORY-283](../record/theory.d/THEORY-283.md): Hierarchical features emerge one at a time *(used by 3)*
 - [THEORY-284](../record/theory.d/THEORY-284.md): Manifold paths recover feature metric to scale *(used by 1)*
@@ -832,6 +982,7 @@ serve none.
 - [THEORY-753](../record/theory.d/THEORY-753.md): IB refinability is a convex-hull test *(used by 6)*
 - [THEORY-757](../record/theory.d/THEORY-757.md): IB refinable when Y=f(X) or both binary *(used by 4)*
 - [THEORY-758](../record/theory.d/THEORY-758.md): Diffusion-wavelet levels are spectral bands *(used by 2; also distributed-agency)*
+- [THEORY-759](../record/theory.d/THEORY-759.md): Network fits low frequencies first regardless *(used by 2)*
 - [THEORY-761](../record/theory.d/THEORY-761.md): Piecewise-linear Fourier decay is k^(−d−1) *(used by 1)*
 - [THEORY-774](../record/theory.d/THEORY-774.md): Hopping-model Fisher eigenvalues split by factor t *(used by 7; also formal-apparatus)*
 - [THEORY-775](../record/theory.d/THEORY-775.md): VAE slowness prior gives SFA only when whitened *(used by 1)*
@@ -868,6 +1019,7 @@ serve none.
 - [THEORY-1032](../record/theory.d/THEORY-1032.md): RM-bias training generalizes to held-out biases *(used by 1)*
 - [THEORY-1033](../record/theory.d/THEORY-1033.md): FF keys show patterns; values rarely predict *(used by 1)*
 - [THEORY-1125](../record/theory.d/THEORY-1125.md): Causal IB optimum is the causal macrovariables *(used by 3; also formal-apparatus)*
+- [THEORY-1240](../record/theory.d/THEORY-1240.md): Chat models follow narrative, not fixed truth *(used by 1)*
 - [THEORY-1253](../record/theory.d/THEORY-1253.md): Evidence heat capacity is half parameters or RLCT *(used by 4; also formal-apparatus)*
 - [THEORY-1255](../record/theory.d/THEORY-1255.md): Constant SGD's stationary law can match posterior *(used by 1)*
 - [THEORY-1257](../record/theory.d/THEORY-1257.md): Averaged SGD can match posterior covariance *(used by 1)*
@@ -878,8 +1030,25 @@ serve none.
 - [THEORY-1339](../record/theory.d/THEORY-1339.md): Assistant-axis drift follows latest user message *(used by 6; also gamed-evaluators, pragmatic-transport)*
 - [THEORY-1350](../record/theory.d/THEORY-1350.md): Post-training conditions a persona posterior *(used by 2; also distributed-agency)*
 - [THEORY-1357](../record/theory.d/THEORY-1357.md): Stroke programs match humans at one-shot letters *(used by 1)*
+- [THEORY-1880](../record/theory.d/THEORY-1880.md): RLVR sharpens sampling, doesn't expand reasoning *(used by 5; also realizability)*
 - [THEORY-1894](../record/theory.d/THEORY-1894.md): Repeated sampling raises coverage log-linearly *(used by 11; also realizability, distributed-agency)*
+- [THEORY-2006](../record/theory.d/THEORY-2006.md): Longer pre-training can worsen fine-tuned models *(used by 3; also transient-support, realizability)*
+- [THEORY-2027](../record/theory.d/THEORY-2027.md): Backprop loses plasticity over many tasks *(used by 2; also realizability)*
+- [THEORY-2041](../record/theory.d/THEORY-2041.md): Trainable depth is set by a correlation scale *(used by 5; also formal-apparatus, distributed-agency)*
+- [THEORY-2149](../record/theory.d/THEORY-2149.md): Spikes above 1+√c give own outlier eigenvalues *(used by 6)*
+- [THEORY-2152](../record/theory.d/THEORY-2152.md): Low-rank signal outlies above a fourth-root bar *(used by 5)*
+- [THEORY-2153](../record/theory.d/THEORY-2153.md): Spiked eigenvector overlap has a closed form *(used by 3)*
+- [THEORY-2155](../record/theory.d/THEORY-2155.md): Hyperribbon widths track Jacobian singular values *(used by 10; also formal-apparatus)*
+- [THEORY-2156](../record/theory.d/THEORY-2156.md): Fits fail at the model manifold's boundaries *(used by 7; also formal-apparatus)*
 - [THEORY-2157](../record/theory.d/THEORY-2157.md): LLC estimator is only calibrated in linear nets *(used by 2; also formal-apparatus)*
+- [THEORY-2160](../record/theory.d/THEORY-2160.md): LLC plateaus divide training into stages *(used by 7)*
+- [THEORY-2170](../record/theory.d/THEORY-2170.md): One update step leaves a spiked weight bulk *(used by 2)*
+- [THEORY-2171](../record/theory.d/THEORY-2171.md): Teacher spike detaches by a BBP transition *(used by 5)*
+- [THEORY-2185](../record/theory.d/THEORY-2185.md): Neural collapse hides fine-class sub-clusters *(used by 3)*
+- [THEORY-2186](../record/theory.d/THEORY-2186.md): Spike outliers can't increase with depth *(used by 2)*
+- [THEORY-2190](../record/theory.d/THEORY-2190.md): Hyperbolic cones make embeddings compatible *(used by 4)*
+- [THEORY-2316](../record/theory.d/THEORY-2316.md): Presentation alone costs language models accuracy, and activations tell which presentation it was *(used by 6; also learning-and-inquiry, pragmatic-transport, records-of-inquiry)*
+- [THEORY-2322](../record/theory.d/THEORY-2322.md): Trained specification gaming generalizes, rarely, to reward tampering *(used by 3; also formal-apparatus, distributed-agency)*
 
 ## Formal apparatus
 
@@ -896,6 +1065,7 @@ serve none.
 - [THEORY-031](../record/theory.d/THEORY-031.md): Detection criteria differ only in threshold *(used by 3; also distributed-agency)*
 - [THEORY-032](../record/theory.d/THEORY-032.md): Yoneda presupposes the relata *(used by 12; also pragmatic-transport, realizability)*
 - [THEORY-082](../record/theory.d/THEORY-082.md): Natural-gradient efficiency needs full-rank Fisher *(used by 5; also distributed-agency, learned-structure, pragmatic-transport)*
+- [THEORY-084](../record/theory.d/THEORY-084.md): Lazy Fisher inherits NTK harmonic blocks *(used by 3; also learned-structure, distributed-agency)*
 - [THEORY-087](../record/theory.d/THEORY-087.md): Singular models pay λ log n, below d/2 *(used by 17; also distributed-agency, pragmatic-transport, learned-structure)*
 - [THEORY-158](../record/theory.d/THEORY-158.md): Conserved mean alone doesn't give a symmetry *(used by 4; also pragmatic-transport, distributed-agency)*
 - [THEORY-160](../record/theory.d/THEORY-160.md): Bracket antisymmetry yields symmetry–conservation *(used by 2; also pragmatic-transport)*
@@ -972,6 +1142,7 @@ serve none.
 - [THEORY-754](../record/theory.d/THEORY-754.md): Energy transfer is local in scale *(used by 3; also distributed-agency)*
 - [THEORY-756](../record/theory.d/THEORY-756.md): Thermodynamic depth rate depends on macrostates *(used by 5; also distributed-agency)*
 - [THEORY-774](../record/theory.d/THEORY-774.md): Hopping-model Fisher eigenvalues split by factor t *(used by 7; also learned-structure)*
+- [THEORY-777](../record/theory.d/THEORY-777.md): Decimation keeps only relevant Fisher directions *(used by 9)*
 - [THEORY-820](../record/theory.d/THEORY-820.md): Informational closure equals causal closure *(used by 8; also distributed-agency, will-organization)*
 - [THEORY-822](../record/theory.d/THEORY-822.md): Strong lumpability gives informational closure *(used by 4; also distributed-agency)*
 - [THEORY-843](../record/theory.d/THEORY-843.md): Zero abstraction error iff τ-abstraction *(used by 4; also will-organization, pragmatic-transport)*
@@ -1004,14 +1175,27 @@ serve none.
 - [THEORY-1315](../record/theory.d/THEORY-1315.md): Early warnings mark thresholds, not their kind *(used by 2; also distributed-agency)*
 - [THEORY-1332](../record/theory.d/THEORY-1332.md): Chaos gives neither indeterminism nor freedom *(used by 2; also will-organization)*
 - [THEORY-1333](../record/theory.d/THEORY-1333.md): Large-scale contexts constrain without new powers *(used by 1)*
+- [THEORY-1431](../record/theory.d/THEORY-1431.md): Multistable origami can be a reservoir computer *(used by 3; also realizability)*
+- [THEORY-2041](../record/theory.d/THEORY-2041.md): Trainable depth is set by a correlation scale *(used by 5; also learned-structure, distributed-agency)*
+- [THEORY-2131](../record/theory.d/THEORY-2131.md): Hazard uncertainty yields hyperbolic discounting *(used by 3)*
+- [THEORY-2137](../record/theory.d/THEORY-2137.md): Metastable exit times are mass over capacity *(used by 3)*
+- [THEORY-2141](../record/theory.d/THEORY-2141.md): Ultrametric diffusion decays as a power law *(used by 1)*
+- [THEORY-2151](../record/theory.d/THEORY-2151.md): Predictive information grows as (K/2) log N *(used by 8)*
+- [THEORY-2155](../record/theory.d/THEORY-2155.md): Hyperribbon widths track Jacobian singular values *(used by 10; also learned-structure)*
+- [THEORY-2156](../record/theory.d/THEORY-2156.md): Fits fail at the model manifold's boundaries *(used by 7; also learned-structure)*
 - [THEORY-2157](../record/theory.d/THEORY-2157.md): LLC estimator is only calibrated in linear nets *(used by 2; also learned-structure)*
+- [THEORY-2158](../record/theory.d/THEORY-2158.md): Reservoir capacity sums to at most N *(used by 6)*
+- [THEORY-2168](../record/theory.d/THEORY-2168.md): Integration time moves optimum off criticality *(used by 4; also distributed-agency)*
+- [THEORY-2204](../record/theory.d/THEORY-2204.md): Random networks compute best near chaos line *(used by 3)*
 - [THEORY-2287](../record/theory.d/THEORY-2287.md): Coexistence needs fitness ratio within overlap *(used by 5; also distributed-agency)*
 - [THEORY-2295](../record/theory.d/THEORY-2295.md): Ott–Antonsen manifold reduces Kuramoto to ODEs *(used by 8; also distributed-agency)*
+- [THEORY-2322](../record/theory.d/THEORY-2322.md): Trained specification gaming generalizes, rarely, to reward tampering *(used by 3; also learned-structure, distributed-agency)*
 - [THEORY-2435](../record/theory.d/THEORY-2435.md): A finite-POMDP environment has a linear predictive state of at most as many tests as states *(used by 2; also distributed-agency)*
 
 ## Readiness and slack
 
 - [THEORY-134](../record/theory.d/THEORY-134.md): Viability kernel is the part that can persist *(used by 14; also will-organization, nucleating-argument, distributed-agency, realizability)*
+- [THEORY-359](../record/theory.d/THEORY-359.md): Resource-rational analysis rederives heuristics *(used by 2; also distributed-agency)*
 - [THEORY-1376](../record/theory.d/THEORY-1376.md): Metric spaces are categories enriched in [0,∞] *(used by 5; also realizability)*
 - [THEORY-1378](../record/theory.d/THEORY-1378.md): Short-term contracts force pooling or firing *(used by 2)*
 - [THEORY-1394](../record/theory.d/THEORY-1394.md): Hypercube Markov chain models busy units *(used by 3; also distributed-agency)*
@@ -1026,14 +1210,17 @@ serve none.
 - [THEORY-1426](../record/theory.d/THEORY-1426.md): Heterogeneous hypercube iteration converges *(used by 1)*
 - [THEORY-1496](../record/theory.d/THEORY-1496.md): Handover lasts with funded, early-linked hosts *(used by 2; also transient-support)*
 - [THEORY-1511](../record/theory.d/THEORY-1511.md): Controlled ventilation weakens the diaphragm *(used by 1)*
+- [THEORY-1522](../record/theory.d/THEORY-1522.md): Train skills before AI, inject AI failures *(used by 3; also transient-support)*
 
 ## Withdrawing transient support
 
+- [THEORY-258](../record/theory.d/THEORY-258.md): Feedback optimization targets vulnerable users *(used by 3; also learned-structure, pragmatic-transport)*
 - [THEORY-1048](../record/theory.d/THEORY-1048.md): Leaky functions are lost by individual selection *(used by 3; also distributed-agency)*
 - [THEORY-1103](../record/theory.d/THEORY-1103.md): Buchnera keeps only what its host lacks *(used by 2; also distributed-agency)*
 - [THEORY-1270](../record/theory.d/THEORY-1270.md): Entropy production doesn't select stable states *(used by 1)*
 - [THEORY-1273](../record/theory.d/THEORY-1273.md): Bistable chemical states are metastable *(used by 3; also distributed-agency)*
 - [THEORY-1458](../record/theory.d/THEORY-1458.md): Scarcity focus leads to costly borrowing *(used by 1)*
+- [THEORY-1459](../record/theory.d/THEORY-1459.md): Earned tax revenue builds state capacity *(used by 2)*
 - [THEORY-1461](../record/theory.d/THEORY-1461.md): TVA manufacturing gain was slow convergence *(used by 2)*
 - [THEORY-1464](../record/theory.d/THEORY-1464.md): One hatchery generation lowers wild fitness *(used by 1)*
 - [THEORY-1465](../record/theory.d/THEORY-1465.md): Asset threshold creates an ultra-poor trap *(used by 6)*
@@ -1067,11 +1254,15 @@ serve none.
 - [THEORY-1497](../record/theory.d/THEORY-1497.md): Burning Man gifts sustain generalized reciprocity *(used by 1)*
 - [THEORY-1498](../record/theory.d/THEORY-1498.md): Windfalls cut earnings 52 cents per dollar *(used by 2)*
 - [THEORY-1499](../record/theory.d/THEORY-1499.md): Bombed Japanese cities regained their size *(used by 1)*
+- [THEORY-1500](../record/theory.d/THEORY-1500.md): Kerr solitons exist in a detuning window *(used by 4; also distributed-agency)*
+- [THEORY-1501](../record/theory.d/THEORY-1501.md): Solitons survive collisions unchanged *(used by 1)*
 - [THEORY-1502](../record/theory.d/THEORY-1502.md): Only sine-Gordon breathers are exactly periodic *(used by 1)*
 - [THEORY-1503](../record/theory.d/THEORY-1503.md): Bombing data favour a single equilibrium *(used by 1)*
 - [THEORY-1504](../record/theory.d/THEORY-1504.md): Dissipative solitons are single attractors *(used by 1)*
 - [THEORY-1505](../record/theory.d/THEORY-1505.md): Portage cities stay dense by path dependence *(used by 1)*
+- [THEORY-1506](../record/theory.d/THEORY-1506.md): Bubbles settle into long-lived oscillons *(used by 1)*
 - [THEORY-1508](../record/theory.d/THEORY-1508.md): Early moves to low poverty raise child earnings *(used by 1)*
+- [THEORY-1509](../record/theory.d/THEORY-1509.md): Damped solitons shrink and shed a shelf *(used by 2)*
 - [THEORY-1510](../record/theory.d/THEORY-1510.md): Restoration must first break degraded feedbacks *(used by 1)*
 - [THEORY-1512](../record/theory.d/THEORY-1512.md): Most patients can stop ventilation abruptly *(used by 1)*
 - [THEORY-1513](../record/theory.d/THEORY-1513.md): Steroid adrenal suppression is common *(used by 1)*
@@ -1082,14 +1273,18 @@ serve none.
 - [THEORY-1518](../record/theory.d/THEORY-1518.md): Absorptive capacity rests on own R&D *(used by 1)*
 - [THEORY-1520](../record/theory.d/THEORY-1520.md): Tutoring favours more help, not less *(used by 2)*
 - [THEORY-1521](../record/theory.d/THEORY-1521.md): Automated subtasks' skills decay unnoticed *(used by 1)*
-- [THEORY-1522](../record/theory.d/THEORY-1522.md): Train skills before AI, inject AI failures *(used by 2)*
+- [THEORY-1522](../record/theory.d/THEORY-1522.md): Train skills before AI, inject AI failures *(used by 3; also readiness)*
 - [THEORY-1523](../record/theory.d/THEORY-1523.md): R&D also speeds frontier technology absorption *(used by 1)*
+- [THEORY-1847](../record/theory.d/THEORY-1847.md): Automated warfare risks moral deskilling *(used by 2; also flourishing-and-meaning)*
+- [THEORY-2006](../record/theory.d/THEORY-2006.md): Longer pre-training can worsen fine-tuned models *(used by 3; also learned-structure, realizability)*
+- [THEORY-2015](../record/theory.d/THEORY-2015.md): Pre-training loss misranks fine-tuned models *(used by 2; also realizability)*
 
 ## Resource-bounded realizability and individuation
 
 - [THEORY-032](../record/theory.d/THEORY-032.md): Yoneda presupposes the relata *(used by 12; also pragmatic-transport, formal-apparatus)*
 - [THEORY-134](../record/theory.d/THEORY-134.md): Viability kernel is the part that can persist *(used by 14; also will-organization, nucleating-argument, distributed-agency, readiness)*
 - [THEORY-247](../record/theory.d/THEORY-247.md): Bisimulation metric is optimal transport *(used by 2; also distributed-agency)*
+- [THEORY-351](../record/theory.d/THEORY-351.md): Speed bugs let the cockpit remember speeds *(used by 5; also distributed-agency)*
 - [THEORY-354](../record/theory.d/THEORY-354.md): Refutation power depends on access to predictor *(used by 3; also distributed-agency, formal-apparatus)*
 - [THEORY-391](../record/theory.d/THEORY-391.md): Non-Gaussian ℓ₁ transitions approach Gaussian's *(used by 3; also formal-apparatus)*
 - [THEORY-698](../record/theory.d/THEORY-698.md): Probe lattices are guaranteed by construction *(used by 4; also distributed-agency, learned-structure, pragmatic-transport)*
@@ -1099,6 +1294,7 @@ serve none.
 - [THEORY-1090](../record/theory.d/THEORY-1090.md): Kron reduction fails for sheaves in general *(used by 7; also distributed-agency, record-as-apparatus)*
 - [THEORY-1335](../record/theory.d/THEORY-1335.md): Enabling constraints yield top-down governance *(used by 3; also nucleating-argument)*
 - [THEORY-1372](../record/theory.d/THEORY-1372.md): Folding complexity ranges from FPT to undecidable *(used by 4)*
+- [THEORY-1374](../record/theory.d/THEORY-1374.md): Freedom spaces compose in parallel and series *(used by 2; also record-as-apparatus)*
 - [THEORY-1375](../record/theory.d/THEORY-1375.md): NP-complete reconfiguration is PSPACE-complete *(used by 2)*
 - [THEORY-1376](../record/theory.d/THEORY-1376.md): Metric spaces are categories enriched in [0,∞] *(used by 5; also readiness)*
 - [THEORY-1379](../record/theory.d/THEORY-1379.md): Concept lattices come from Galois connections *(used by 1)*
@@ -1117,6 +1313,7 @@ serve none.
 - [THEORY-1427](../record/theory.d/THEORY-1427.md): Flat triangulated origami traps misfolds *(used by 3)*
 - [THEORY-1428](../record/theory.d/THEORY-1428.md): Miura-ori soft modes are edge modes *(used by 1)*
 - [THEORY-1430](../record/theory.d/THEORY-1430.md): Persistence landscapes extend to multiparameter *(used by 2)*
+- [THEORY-1431](../record/theory.d/THEORY-1431.md): Multistable origami can be a reservoir computer *(used by 3; also formal-apparatus)*
 - [THEORY-1432](../record/theory.d/THEORY-1432.md): Bracket-spanning driftless systems are steerable *(used by 1)*
 - [THEORY-1434](../record/theory.d/THEORY-1434.md): Spare capacity bounds deadlock in PV programs *(used by 1)*
 - [THEORY-1435](../record/theory.d/THEORY-1435.md): Resource theories enrich in a quantale *(used by 2)*
@@ -1139,16 +1336,31 @@ serve none.
 - [THEORY-1455](../record/theory.d/THEORY-1455.md): Best-scored scaffold folded worst *(used by 1)*
 - [THEORY-1456](../record/theory.d/THEORY-1456.md): Scaffold and staples fold arbitrary DNA shapes *(used by 1)*
 - [THEORY-1457](../record/theory.d/THEORY-1457.md): Excess staples block folds past a turnover *(used by 2)*
+- [THEORY-1880](../record/theory.d/THEORY-1880.md): RLVR sharpens sampling, doesn't expand reasoning *(used by 5; also learned-structure)*
 - [THEORY-1894](../record/theory.d/THEORY-1894.md): Repeated sampling raises coverage log-linearly *(used by 11; also learned-structure, distributed-agency)*
+- [THEORY-1896](../record/theory.d/THEORY-1896.md): Forward-KL tuning forgets; KL-regularized RL keeps *(used by 2)*
+- [THEORY-1899](../record/theory.d/THEORY-1899.md): RLVR acts through a few high-divergence tokens *(used by 2)*
+- [THEORY-2006](../record/theory.d/THEORY-2006.md): Longer pre-training can worsen fine-tuned models *(used by 3; also transient-support, learned-structure)*
+- [THEORY-2015](../record/theory.d/THEORY-2015.md): Pre-training loss misranks fine-tuned models *(used by 2; also transient-support)*
+- [THEORY-2025](../record/theory.d/THEORY-2025.md): MAML works by feature reuse, not adaptation *(used by 1)*
+- [THEORY-2027](../record/theory.d/THEORY-2027.md): Backprop loses plasticity over many tasks *(used by 2; also learned-structure)*
+- [THEORY-2053](../record/theory.d/THEORY-2053.md): Label re-keying curbs meta-overfitting *(used by 1)*
+- [THEORY-2056](../record/theory.d/THEORY-2056.md): Meta-learners can memorize, ignoring support data *(used by 1)*
+- [THEORY-2147](../record/theory.d/THEORY-2147.md): Command–transition MI scores assistive interfaces *(used by 6; also will-organization)*
 
 ## Flourishing and meaning in life
 
+- [THEORY-025](../record/theory.d/THEORY-025.md): Neither utility nor resources track capabilities *(used by 3; also distributed-agency, will-organization)*
 - [THEORY-1836](../record/theory.d/THEORY-1836.md): Meaning is loving worthy objects actively *(used by 6)*
+- [THEORY-1847](../record/theory.d/THEORY-1847.md): Automated warfare risks moral deskilling *(used by 2; also transient-support)*
+- [THEORY-1853](../record/theory.d/THEORY-1853.md): False needs let administration contain change *(used by 10; also distributed-agency, dependence-and-domination, will-organization, authenticity)*
 
 ## How an organization can know and fail to correct
 
+- [THEORY-145](../record/theory.d/THEORY-145.md): Defensive routines block double-loop learning *(used by 1)*
 - [THEORY-146](../record/theory.d/THEORY-146.md): Industry funding skews unbiased researchers *(used by 6; also distributed-agency)*
 - [THEORY-242](../record/theory.d/THEORY-242.md): Silence can inflate a minority's apparent size *(used by 5; also organizational-affect, distributed-agency)*
+- [THEORY-1808](../record/theory.d/THEORY-1808.md): Groups miss hidden profiles, discuss shared info *(used by 4; also distributed-agency)*
 
 ## Gamed evaluators
 
@@ -1201,8 +1413,11 @@ where the argument has not yet built on what the record has read.
 
 ### complex-systems
 
+- [THEORY-307](../record/theory.d/THEORY-307.md): Adaptation needs parts separated by constancies
 - [THEORY-581](../record/theory.d/THEORY-581.md): Coarser scale can be more synergy-biased
 - [THEORY-608](../record/theory.d/THEORY-608.md): Ant groups improve with size; humans don't
+- [THEORY-1052](../record/theory.d/THEORY-1052.md): Rate tipping is failed time-scale separation
+- [THEORY-1073](../record/theory.d/THEORY-1073.md): Slow aggregates become environments parts tune to
 - [THEORY-1301](../record/theory.d/THEORY-1301.md): HKB switching raises then lowers phase spread
 
 ### compositionality
@@ -1218,6 +1433,10 @@ where the argument has not yet built on what the record has read.
 
 - [THEORY-524](../record/theory.d/THEORY-524.md): Čech obstruction is exact on cyclic scenarios
 
+### ecology
+
+- [THEORY-1542](../record/theory.d/THEORY-1542.md): Degraded-phase legacies need biotic manipulation
+
 ### emotion-and-affect
 
 - [THEORY-1282](../record/theory.d/THEORY-1282.md): Affect is a felt shift in capacity to act
@@ -1225,6 +1444,7 @@ where the argument has not yet built on what the record has read.
 ### ethics
 
 - [THEORY-677](../record/theory.d/THEORY-677.md): Precaution alone can't settle sentience errors
+- [THEORY-1649](../record/theory.d/THEORY-1649.md): Informed consent is a resilient core plus a rim
 
 ### game-theory
 
@@ -1246,6 +1466,10 @@ where the argument has not yet built on what the record has read.
 - [THEORY-617](../record/theory.d/THEORY-617.md): Mutual information's SNR derivative is MMSE/2
 - [THEORY-716](../record/theory.d/THEORY-716.md): Synergy as whole minus union information
 - [THEORY-1827](../record/theory.d/THEORY-1827.md): Linear guardedness iff class means are equal
+
+### learning-and-conditioning
+
+- [THEORY-914](../record/theory.d/THEORY-914.md): Extinction adds inhibition, does not erase
 
 ### learning-theory
 
@@ -1305,6 +1529,7 @@ where the argument has not yet built on what the record has read.
 - [THEORY-505](../record/theory.d/THEORY-505.md): Cooperation domains factor only by relevance
 - [THEORY-632](../record/theory.d/THEORY-632.md): Purity is moralized, against cooperation theory
 - [THEORY-653](../record/theory.d/THEORY-653.md): Cooperation is praised everywhere, weakly tested
+- [THEORY-2109](../record/theory.d/THEORY-2109.md): Human morality arose in two cooperative steps
 
 ### motivation
 
@@ -1332,6 +1557,10 @@ where the argument has not yet built on what the record has read.
 ### operations-research
 
 - [THEORY-501](../record/theory.d/THEORY-501.md): GA waste routes cheaper but bins costlier
+
+### philosophy-of-biology
+
+- [THEORY-2221](../record/theory.d/THEORY-2221.md): Regulation is second-order control
 
 ### philosophy-of-mathematics
 
@@ -1394,17 +1623,21 @@ where the argument has not yet built on what the record has read.
 ### social-science
 
 - [THEORY-329](../record/theory.d/THEORY-329.md): Fake Weibo posts carry more anger than true ones
+- [THEORY-429](../record/theory.d/THEORY-429.md): Institutions shape growth and are path dependent
 - [THEORY-450](../record/theory.d/THEORY-450.md): Scale raises the ceiling on wealth inequality
 - [THEORY-552](../record/theory.d/THEORY-552.md): Software job postings fell deepest of any sector
 - [THEORY-555](../record/theory.d/THEORY-555.md): Rule-breaking Airbnbs are 0.16% of London homes
 - [THEORY-601](../record/theory.d/THEORY-601.md): Philosophy majors score higher, not shown causal
 - [THEORY-674](../record/theory.d/THEORY-674.md): Causal-method share in economics rose to 31.7%
 - [THEORY-1462](../record/theory.d/THEORY-1462.md): Poverty stress may bias choice; no trap shown
+- [THEORY-1543](../record/theory.d/THEORY-1543.md): Absorptive capacity rests on prior R&D knowledge
+- [THEORY-2070](../record/theory.d/THEORY-2070.md): Links to missing subreddits precede creation
 
 ### society-and-governance
 
 - [THEORY-488](../record/theory.d/THEORY-488.md): Russian 'hybrid war' names an aim, not a means
 - [THEORY-651](../record/theory.d/THEORY-651.md): STIX holds disinformation, losing most detail
+- [THEORY-858](../record/theory.d/THEORY-858.md): Insulating regulators entrenches designers' aims
 
 ### thermodynamics
 

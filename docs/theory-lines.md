@@ -21,7 +21,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Autonomy is graded integration, not order
 
 - [THEORY-054](../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)*
-  - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Proposed)*
+  - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Active)*
 
 ### From Appraisal elicits emotion as action readiness
 
@@ -147,7 +147,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Momentum SGD's stationary spread follows Hessian
 
 - [THEORY-779](../record/theory.d/THEORY-779.md) — Momentum SGD's stationary spread follows Hessian *(Active)*
-  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Proposed)*
+  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Active)*
 
 ### From SGD noise equalizes noise across symmetric groups
 
@@ -178,7 +178,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Control allocation is a cost-benefit computation
 
-- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Proposed)*
+- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Active)*
   - [THEORY-1110](../record/theory.d/THEORY-1110.md) — dACC specifies control by its expected value *(Active)*
 
 ### From If-then plans outperform mere scheduling
@@ -254,7 +254,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Control allocation is a cost-benefit computation
 
-- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Proposed)*
+- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Active)*
   - [THEORY-1110](../record/theory.d/THEORY-1110.md) — dACC specifies control by its expected value *(Active)*
 
 ### From Haiku plans rhymes before writing the line
@@ -307,7 +307,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Idealized LMs track narrative, not truth
 
 - [THEORY-547](../record/theory.d/THEORY-547.md) — Idealized LMs track narrative, not truth *(Active)*
-  - [THEORY-1240](../record/theory.d/THEORY-1240.md) — Chat models follow narrative, not fixed truth *(Proposed)*
+  - [THEORY-1240](../record/theory.d/THEORY-1240.md) — Chat models follow narrative, not fixed truth *(Active)*
 
 ### From Ideal-observer stages locate perceptual losses
 
@@ -416,7 +416,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Organizational levels split by rate asymmetry
 
 - [THEORY-1306](../record/theory.d/THEORY-1306.md) — Organizational levels split by rate asymmetry *(Active)*
-  - [THEORY-1558](../record/theory.d/THEORY-1558.md) — Hierarchy levels vanish when their rates converge *(Proposed)*
+  - [THEORY-1558](../record/theory.d/THEORY-1558.md) — Hierarchy levels vanish when their rates converge *(Active)*
 
 ### From Task-trained neural subspaces govern from above
 
@@ -431,7 +431,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Degraded-phase legacies block restoration
 
 - [THEORY-1468](../record/theory.d/THEORY-1468.md) — Degraded-phase legacies block restoration *(Active)*
-  - [THEORY-1542](../record/theory.d/THEORY-1542.md) — Degraded-phase legacies need biotic manipulation *(Proposed)*
+  - [THEORY-1542](../record/theory.d/THEORY-1542.md) — Degraded-phase legacies need biotic manipulation *(Active)*
 
 ### From Dissipative solitons are single attractors
 
@@ -651,7 +651,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Degraded-phase legacies block restoration
 
 - [THEORY-1468](../record/theory.d/THEORY-1468.md) — Degraded-phase legacies block restoration *(Active)*
-  - [THEORY-1542](../record/theory.d/THEORY-1542.md) — Degraded-phase legacies need biotic manipulation *(Proposed)*
+  - [THEORY-1542](../record/theory.d/THEORY-1542.md) — Degraded-phase legacies need biotic manipulation *(Active)*
 
 ### From Hawaiian waterbirds need perpetual management
 
@@ -854,7 +854,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Price shocks persist in play-money markets
 
 - [THEORY-267](../record/theory.d/THEORY-267.md) — Price shocks persist in play-money markets *(Active)*
-  - [THEORY-810](../record/theory.d/THEORY-810.md) — Market prices keep arbitrary shocks for weeks *(Proposed)*
+  - [THEORY-810](../record/theory.d/THEORY-810.md) — Market prices keep arbitrary shocks for weeks *(Active)*
 
 ### From Reproducibility need not track truth
 
@@ -1219,7 +1219,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Weight decay on factors is nuclear-norm penalty
 
 - [THEORY-726](../record/theory.d/THEORY-726.md) — Weight decay on factors is nuclear-norm penalty *(Active)*
-  - [THEORY-180](../record/theory.d/THEORY-180.md) — Weight decay is nuclear-norm on query–key map *(Proposed)*
+  - [THEORY-180](../record/theory.d/THEORY-180.md) — Weight decay is nuclear-norm on query–key map *(Active)*
 
 ### From Addition generalises when pairs pin translation
 
@@ -1270,7 +1270,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Momentum SGD's stationary spread follows Hessian
 
 - [THEORY-779](../record/theory.d/THEORY-779.md) — Momentum SGD's stationary spread follows Hessian *(Active)*
-  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Proposed)*
+  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Active)*
 
 ### From SGD noise equalizes noise across symmetric groups
 
@@ -1423,7 +1423,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Momentum SGD's stationary spread follows Hessian
 
 - [THEORY-779](../record/theory.d/THEORY-779.md) — Momentum SGD's stationary spread follows Hessian *(Active)*
-  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Proposed)*
+  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Active)*
 
 ### From SGD noise equalizes noise across symmetric groups
 
@@ -1468,7 +1468,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Spectral degeneracy doesn't identify a symmetry
 
 - [THEORY-019](../record/theory.d/THEORY-019.md) — Spectral degeneracy doesn't identify a symmetry *(Active)*
-  - [THEORY-084](../record/theory.d/THEORY-084.md) — Lazy Fisher inherits NTK harmonic blocks *(Proposed)*
+  - [THEORY-084](../record/theory.d/THEORY-084.md) — Lazy Fisher inherits NTK harmonic blocks *(Active)*
 
 ### From Robust synchrony iff balanced partition
 
@@ -1546,7 +1546,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Weight decay on factors is nuclear-norm penalty
 
 - [THEORY-726](../record/theory.d/THEORY-726.md) — Weight decay on factors is nuclear-norm penalty *(Active)*
-  - [THEORY-180](../record/theory.d/THEORY-180.md) — Weight decay is nuclear-norm on query–key map *(Proposed)*
+  - [THEORY-180](../record/theory.d/THEORY-180.md) — Weight decay is nuclear-norm on query–key map *(Active)*
 
 ### From Lattice co-occurrence gives Fourier embeddings
 
@@ -1678,7 +1678,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Autonomy is graded integration, not order
 
 - [THEORY-054](../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)*
-  - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Proposed)*
+  - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Active)*
 
 ### From Self-control needs no faculty of will
 
@@ -1687,7 +1687,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Control allocation is a cost-benefit computation
 
-- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Proposed)*
+- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Active)*
   - [THEORY-1110](../record/theory.d/THEORY-1110.md) — dACC specifies control by its expected value *(Active)*
 
 ### From If-then plans outperform mere scheduling
@@ -1955,7 +1955,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Control allocation is a cost-benefit computation
 
-- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Proposed)*
+- [THEORY-070](../record/theory.d/THEORY-070.md) — Control allocation is a cost-benefit computation *(Active)*
   - [THEORY-1110](../record/theory.d/THEORY-1110.md) — dACC specifies control by its expected value *(Active)*
 
 ### From Ventral code is sustained; prefrontal is transient
@@ -2098,7 +2098,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Idealized LMs track narrative, not truth
 
 - [THEORY-547](../record/theory.d/THEORY-547.md) — Idealized LMs track narrative, not truth *(Active)*
-  - [THEORY-1240](../record/theory.d/THEORY-1240.md) — Chat models follow narrative, not fixed truth *(Proposed)*
+  - [THEORY-1240](../record/theory.d/THEORY-1240.md) — Chat models follow narrative, not fixed truth *(Active)*
 
 ### From Communication is transduction, not exchange
 
@@ -2138,7 +2138,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Organizational levels split by rate asymmetry
 
 - [THEORY-1306](../record/theory.d/THEORY-1306.md) — Organizational levels split by rate asymmetry *(Active)*
-  - [THEORY-1558](../record/theory.d/THEORY-1558.md) — Hierarchy levels vanish when their rates converge *(Proposed)*
+  - [THEORY-1558](../record/theory.d/THEORY-1558.md) — Hierarchy levels vanish when their rates converge *(Active)*
 
 ### From Sparse networks find truth when evidence is scarce
 
@@ -2575,7 +2575,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Autonomy is graded integration, not order
 
 - [THEORY-054](../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)*
-  - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Proposed)*
+  - [THEORY-047](../record/theory.d/THEORY-047.md) — Controlled internalization yields introjection *(Active)*
 
 ### From Agency needs a standpoint that revises standards
 
@@ -2703,7 +2703,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Absorptive capacity rests on own R&D
 
 - [THEORY-1518](../record/theory.d/THEORY-1518.md) — Absorptive capacity rests on own R&D *(Active)*
-  - [THEORY-1543](../record/theory.d/THEORY-1543.md) — Absorptive capacity rests on prior R&D knowledge *(Proposed)*
+  - [THEORY-1543](../record/theory.d/THEORY-1543.md) — Absorptive capacity rests on prior R&D knowledge *(Active)*
 
 ### From Tutoring favours more help, not less
 
@@ -2723,7 +2723,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Price shocks persist in play-money markets
 
 - [THEORY-267](../record/theory.d/THEORY-267.md) — Price shocks persist in play-money markets *(Active)*
-  - [THEORY-810](../record/theory.d/THEORY-810.md) — Market prices keep arbitrary shocks for weeks *(Proposed)*
+  - [THEORY-810](../record/theory.d/THEORY-810.md) — Market prices keep arbitrary shocks for weeks *(Active)*
 
 ### From Reproducibility need not track truth
 
@@ -2743,7 +2743,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Fixed-price commitment amplifies aligned interests
 
 - [THEORY-856](../record/theory.d/THEORY-856.md) — Fixed-price commitment amplifies aligned interests *(Active)*
-  - [THEORY-858](../record/theory.d/THEORY-858.md) — Insulating regulators entrenches designers' aims *(Proposed)*
+  - [THEORY-858](../record/theory.d/THEORY-858.md) — Insulating regulators entrenches designers' aims *(Active)*
 
 ## society-and-governance
 
@@ -2835,12 +2835,12 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 
 ### From Platforms decay in three stages
 
-- [THEORY-150](../record/theory.d/THEORY-150.md) — Platforms decay in three stages *(Proposed)*
-  - [THEORY-470](../record/theory.d/THEORY-470.md) — Enshittification follows weakened constraints *(Proposed)*
+- [THEORY-150](../record/theory.d/THEORY-150.md) — Platforms decay in three stages *(Active)*
+  - [THEORY-470](../record/theory.d/THEORY-470.md) — Enshittification follows weakened constraints *(Active)*
 
 ### From IAD analyses rules-in-use at nested levels
 
-- [THEORY-1809](../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Proposed)*
+- [THEORY-1809](../record/theory.d/THEORY-1809.md) — IAD analyses rules-in-use at nested levels *(Active)*
   - [THEORY-2487](../record/theory.d/THEORY-2487.md) — Social-ecological systems are diagnosed by a nested multitier framework of variables *(Proposed)*
 
 ### From Asset owners hold residual control rights
@@ -2866,7 +2866,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Fixed-price commitment amplifies aligned interests
 
 - [THEORY-856](../record/theory.d/THEORY-856.md) — Fixed-price commitment amplifies aligned interests *(Active)*
-  - [THEORY-858](../record/theory.d/THEORY-858.md) — Insulating regulators entrenches designers' aims *(Proposed)*
+  - [THEORY-858](../record/theory.d/THEORY-858.md) — Insulating regulators entrenches designers' aims *(Active)*
 
 ## software-engineering
 
@@ -2885,7 +2885,7 @@ Grouped by `tags`, which every line holds in common — a line about two things 
 ### From Momentum SGD's stationary spread follows Hessian
 
 - [THEORY-779](../record/theory.d/THEORY-779.md) — Momentum SGD's stationary spread follows Hessian *(Active)*
-  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Proposed)*
+  - [THEORY-209](../record/theory.d/THEORY-209.md) — Converged SGD samples a modified Gibbs law *(Active)*
 
 ### From SGD noise equalizes noise across symmetric groups
 

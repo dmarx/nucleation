@@ -17,7 +17,7 @@ history:
   note: >-
     Done, at the owner's word ("split 555 and 268, leave 550 open"), in
     the follow-up to the promotion review of 2026-12-07. Its procedure is
-    CLAIM-899, which answers QUESTION-tmpwxciy, split from QUESTION-268;
+    CLAIM-899, which answers QUESTION-601, split from QUESTION-268;
     its argument that the model's two channels are perspectives is
     CLAIM-897, with the alternative CLAIM-898, waiting on the owner's
     choice. Whether actual and dispositional potential agree stays with
@@ -39,7 +39,7 @@ line:
 - distributed-agency
 advances:
 - CLAIM-440
-- QUESTION-tmpwxciy
+- QUESTION-601
 summary: >-
   [CLAIM-440](../claims.d/CLAIM-440.md), the organizational-affect line's hub, says both things are
   owed. Named in [QUESTION-268](../questions.d/QUESTION-268.md) and [CLAIM-440](../claims.d/CLAIM-440.md). Filed by the backlog audit of

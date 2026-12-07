@@ -175,7 +175,7 @@ More recurring cases (ADR-093):
   converse (`bearing`, `corroborated_by`, `supports`) by hand. Bump the
   version and write the history entry on the entry that carries the
   relation yourself, naming the review and its date, not the decision it
-  ran under (ADR-tmpsvjli).
+  ran under (ADR-191).
 
 Watch for the free relation: a reading "relevant to" a claim is not
 evidence for it. Tie only where the claim's or question's own words meet

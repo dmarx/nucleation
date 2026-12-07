@@ -1,5 +1,8 @@
 ---
+number: 447
 status: Open
+formerly:
+- LEAD-tmptym87
 title: 'Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples'
 version: 1
 stage: idea
@@ -25,9 +28,9 @@ summary: >-
   joint spoils as outcomes. First step: search for such studies already
   published.
 ---
-<!-- inactive-ok-file: ADR-tmp0ao99 — Proposed; the promotion rule, the account this lead advances, and the claim its neighbour LEAD-198 advances -->
+<!-- inactive-ok-file: ADR-187 — Proposed; the promotion rule, the account this lead advances, and the claim its neighbour LEAD-198 advances -->
 
-# LEAD-tmptym87: Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples
+# LEAD-447: Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples
 
 ## What it would do
 
@@ -70,6 +73,6 @@ separate commitment from collaboration.
 The promotion review of 2026-12-07 (curation entry of 2026-12-07, section
 10) found this test carried by no LEAD; the owner ruled untested tests go
 to LEADs. The account was held back on it; under that ruling it can be
-promoted on its manuscript use ([ADR-tmp0ao99](../decisions.d/ADR-tmp0ao99.md)), and the test is kept here,
+promoted on its manuscript use ([ADR-187](../decisions.d/ADR-187.md)), and the test is kept here,
 as [ADR-109](../decisions.d/ADR-109.md) files a proposed test: a lead that advances the entry it bears
 on, at stage idea unless it is worked out.

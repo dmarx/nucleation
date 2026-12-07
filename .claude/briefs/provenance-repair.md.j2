@@ -1,5 +1,5 @@
 {% from ".claude/briefs/parts/standing.md.j2" import standing %}
-{#- .claude/briefs/provenance-repair.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/provenance-repair.md (ADR-tmp8hac8) -#}
+{#- .claude/briefs/provenance-repair.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/provenance-repair.md (ADR-189) -#}
 ---
 name: provenance-repair
 version: 3
@@ -93,7 +93,7 @@ then `FILES`: every file you changed, and `{FINDINGS}`.
 ## Changes
 
 - v3 (2026-12-07): the report is a file, `{FINDINGS}`, on the worker's own
-  branch, and the reply points to it (ADR-tmp27yye).
+  branch, and the reply points to it (ADR-190).
 - v2 (2026-12-02): report in the reply if the file fails; note stale
   text on the other end; check inbound edges. After its first run.
 - v1 (2026-12-02): first version, at the owner's word: "don't hesitate

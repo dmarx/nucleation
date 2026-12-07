@@ -11,6 +11,6 @@
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [SYNTHESIS-045](../../../record/syntheses.d/SYNTHESIS-045.md) v2 | Resource amount does not fix assembly success |  | Proposed |
-| [SYNTHESIS-078](../../../record/syntheses.d/SYNTHESIS-078.md) | Nothing simple identifies a productive nucleus |  | Proposed |
+| [SYNTHESIS-078](../../../record/syntheses.d/SYNTHESIS-078.md) v2 | Nothing simple identifies a productive nucleus |  | Current |
 | [SYNTHESIS-084](../../../record/syntheses.d/SYNTHESIS-084.md) | Whether info criteria find RG variables is open |  | Proposed |
-| [SYNTHESIS-119](../../../record/syntheses.d/SYNTHESIS-119.md) v2 | A power law does not identify its mechanism |  | Proposed |
+| [SYNTHESIS-119](../../../record/syntheses.d/SYNTHESIS-119.md) v3 | A power law does not identify its mechanism |  | Current |

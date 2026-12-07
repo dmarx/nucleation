@@ -11,5 +11,5 @@
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [SYNTHESIS-026](../../../record/syntheses.d/SYNTHESIS-026.md) v3 | Shared descent needs a chart-invariant test |  | Proposed |
-| [SYNTHESIS-119](../../../record/syntheses.d/SYNTHESIS-119.md) v2 | A power law does not identify its mechanism |  | Proposed |
-| [SYNTHESIS-120](../../../record/syntheses.d/SYNTHESIS-120.md) v2 | Drawing new distinctions: parts held, stages open |  | Proposed |
+| [SYNTHESIS-119](../../../record/syntheses.d/SYNTHESIS-119.md) v3 | A power law does not identify its mechanism |  | Current |
+| [SYNTHESIS-120](../../../record/syntheses.d/SYNTHESIS-120.md) v3 | Drawing new distinctions: parts held, stages open |  | Current |

@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [who-makes-the-promis
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 0 | 1 | 0 | 1 |
+| CLAIM | 1 | 0 | 0 | 1 |
 
 ## Open questions
 
@@ -65,7 +65,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-423](../../record/claims.d/CLAIM-423.md), Proposed (interpretive, thesis), 1 rest on it: Political timescales are not merely nested
+- [CLAIM-423](../../record/claims.d/CLAIM-423.md), Active (interpretive, thesis), 1 rest on it: Political timescales are not merely nested
 
 ## Retired, bearing on members
 

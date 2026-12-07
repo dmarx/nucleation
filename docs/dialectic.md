@@ -425,8 +425,8 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Non-domination is part of authenticity, not all
 
-- [CLAIM-362](../record/claims.d/CLAIM-362.md) — Non-domination is part of authenticity, not all *(thesis, Proposed)*
-  - [CLAIM-364](../record/claims.d/CLAIM-364.md) — Silenced and negotiating processes look alike *(counter, Proposed)* — through [ARG-030](../record/arguments.d/ARG-030.md)
+- [CLAIM-362](../record/claims.d/CLAIM-362.md) — Non-domination is part of authenticity, not all *(thesis, Active)*
+  - [CLAIM-364](../record/claims.d/CLAIM-364.md) — Silenced and negotiating processes look alike *(counter, Active)* — through [ARG-030](../record/arguments.d/ARG-030.md)
 
 ## From Fixed relata make judgments definite, not relative
 
@@ -540,7 +540,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Governed schema change helps where categories fail
 
-- [CLAIM-667](../record/claims.d/CLAIM-667.md) — Governed schema change helps where categories fail *(thesis, Proposed)*
+- [CLAIM-667](../record/claims.d/CLAIM-667.md) — Governed schema change helps where categories fail *(thesis, Active)*
   - [CLAIM-1956](../record/claims.d/CLAIM-1956.md) — A performance gate on schema change is governance's rival, not governance *(thesis, Active)* — through [ARG-098](../record/arguments.d/ARG-098.md)
 
 ## From Imposed vulnerability strengthens responsibility
@@ -591,7 +591,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Sloppiness and strata meet twice, part once
 
-- [CLAIM-812](../record/claims.d/CLAIM-812.md) — Sloppiness and strata meet twice, part once *(thesis, Proposed)*
+- [CLAIM-812](../record/claims.d/CLAIM-812.md) — Sloppiness and strata meet twice, part once *(thesis, Active)*
   - [CLAIM-1960](../record/claims.d/CLAIM-1960.md) — A local learning coefficient's finite-sample underestimate does not tell sloppy directions from an unsettled sampler *(thesis, Active)* — through [ARG-134](../record/arguments.d/ARG-134.md)
 
 ## From Discrimination peaks in a truncated band
@@ -642,7 +642,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Tempe: criminal law convicted only the operator
 
-- [CLAIM-1005](../record/claims.d/CLAIM-1005.md) — Tempe: criminal law convicted only the operator *(thesis, Proposed)*
+- [CLAIM-1005](../record/claims.d/CLAIM-1005.md) — Tempe: criminal law convicted only the operator *(thesis, Active)*
   - [CLAIM-1033](../record/claims.d/CLAIM-1033.md) — Tempe contrast is criminal law vs investigation *(counter, Active)*
 
 ## From Current function does not fix learnability
@@ -729,12 +729,12 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Suppressing standing wrongs beyond the harm
 
-- [CLAIM-1155](../record/claims.d/CLAIM-1155.md) — Suppressing standing wrongs beyond the harm *(thesis, Proposed)*
+- [CLAIM-1155](../record/claims.d/CLAIM-1155.md) — Suppressing standing wrongs beyond the harm *(thesis, Active)*
   - [CLAIM-1184](../record/claims.d/CLAIM-1184.md) — Standing matters only through harm, its thread above
 
 ## From Same answers, different effects of answering
 
-- [CLAIM-1156](../record/claims.d/CLAIM-1156.md) — Same answers, different effects of answering *(thesis, Proposed)*
+- [CLAIM-1156](../record/claims.d/CLAIM-1156.md) — Same answers, different effects of answering *(thesis, Active)*
   - [CLAIM-1095](../record/claims.d/CLAIM-1095.md) — Observe the post-state only through responses *(counter, Active)*
 
 ## From Where a budget enters matters more than its size
@@ -754,23 +754,23 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Regulations operationalize demand specifications
 
-- [CLAIM-1201](../record/claims.d/CLAIM-1201.md) — Regulations operationalize demand specifications *(thesis, Proposed)*
+- [CLAIM-1201](../record/claims.d/CLAIM-1201.md) — Regulations operationalize demand specifications *(thesis, Active)*
   - [CLAIM-1108](../record/claims.d/CLAIM-1108.md) — No optimum until commitments are declared *(counter, Proposed)*
 
 ## From Virality and generativity come apart
 
-- [CLAIM-1230](../record/claims.d/CLAIM-1230.md) — Virality and generativity come apart *(thesis, Proposed)*
+- [CLAIM-1230](../record/claims.d/CLAIM-1230.md) — Virality and generativity come apart *(thesis, Active)*
   - [CLAIM-1955](../record/claims.d/CLAIM-1955.md) — Memetic nucleation needs no order among the properties of memetic success *(thesis, Active)* — through [ARG-248](../record/arguments.d/ARG-248.md)
 
 ## From Seed, organization and perspective persist apart
 
-- [CLAIM-1275](../record/claims.d/CLAIM-1275.md) — Seed, organization and perspective persist apart *(thesis, Proposed)*
+- [CLAIM-1275](../record/claims.d/CLAIM-1275.md) — Seed, organization and perspective persist apart *(thesis, Active)*
   - [CLAIM-1955](../record/claims.d/CLAIM-1955.md) — Memetic nucleation needs no order among the properties of memetic success, its thread above — through [ARG-248](../record/arguments.d/ARG-248.md)
 
 ## From Reliance can stabilize a norm
 
-- [CLAIM-1284](../record/claims.d/CLAIM-1284.md) — Reliance can stabilize a norm *(thesis, Proposed)*
-  - [CLAIM-1245](../record/claims.d/CLAIM-1245.md) — Norms can outlast their justification *(thesis, Proposed)*
+- [CLAIM-1284](../record/claims.d/CLAIM-1284.md) — Reliance can stabilize a norm *(thesis, Active)*
+  - [CLAIM-1245](../record/claims.d/CLAIM-1245.md) — Norms can outlast their justification *(thesis, Active)*
 
 ## From Preservationism mistakes endurance for adequacy
 
@@ -789,13 +789,13 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Morality is not cooperation
 
-- [CLAIM-1316](../record/claims.d/CLAIM-1316.md) — Morality is not cooperation *(thesis, Proposed)*
+- [CLAIM-1316](../record/claims.d/CLAIM-1316.md) — Morality is not cooperation *(thesis, Active)*
   - [CLAIM-1957](../record/claims.d/CLAIM-1957.md) — The problems a cooperative solution creates are themselves cooperation problems *(thesis, Active)* — through [ARG-252](../record/arguments.d/ARG-252.md)
 
 ## From Sociopathy: legibility without standing
 
 - [CLAIM-1322](../record/claims.d/CLAIM-1322.md) — Sociopathy: legibility without standing *(thesis, Proposed)*
-  - [CLAIM-1320](../record/claims.d/CLAIM-1320.md) — Standing without authority *(thesis, Proposed)*
+  - [CLAIM-1320](../record/claims.d/CLAIM-1320.md) — Standing without authority *(thesis, Active)*
 
 ## From Productive misunderstanding detects a distinction
 
@@ -814,9 +814,9 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Alignment can be distributed across a governed organization
 
-- [CLAIM-1390](../record/claims.d/CLAIM-1390.md) — Alignment can be distributed across a governed organization *(thesis, Proposed)*
+- [CLAIM-1390](../record/claims.d/CLAIM-1390.md) — Alignment can be distributed across a governed organization *(thesis, Active)*
   - [CLAIM-1621](../record/claims.d/CLAIM-1621.md) — Distributing alignment across an organization only relocates the alignment problem *(counter, Proposed)*
-    - [CLAIM-1640](../record/claims.d/CLAIM-1640.md) — Distributing alignment differentiates the problem into separately governable relations rather than relocating it *(thesis, Proposed)*
+    - [CLAIM-1640](../record/claims.d/CLAIM-1640.md) — Distributing alignment differentiates the problem into separately governable relations rather than relocating it *(thesis, Active)*
 
 ## From Paperclip maximizing is already here, in which objectives may steer behaviour
 
@@ -827,9 +827,9 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Effective reach, not the objective, sets what an optimizer can harm
 
-- [CLAIM-1400](../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(thesis, Proposed)*
+- [CLAIM-1400](../record/claims.d/CLAIM-1400.md) — Effective reach, not the objective, sets what an optimizer can harm *(thesis, Active)*
   - [CLAIM-1648](../record/claims.d/CLAIM-1648.md) — An adequately specified objective could include every requirement the organization must meet *(counter, Proposed)*
-    - [CLAIM-1622](../record/claims.d/CLAIM-1622.md) — Writing a requirement into an objective does not give the organization what it requires *(thesis, Proposed)*
+    - [CLAIM-1622](../record/claims.d/CLAIM-1622.md) — Writing a requirement into an objective does not give the organization what it requires *(thesis, Active)*
 
 ## From Performative stability is the Campbell effect with the Goodhart effect retrained away
 
@@ -868,7 +868,7 @@ so an open objection is a counter still Proposed ([ADR-032](../record/decisions.
 
 ## From Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes
 
-- [CLAIM-1520](../record/claims.d/CLAIM-1520.md) — Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes *(thesis, Proposed)*
+- [CLAIM-1520](../record/claims.d/CLAIM-1520.md) — Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes *(thesis, Active)*
   - [CLAIM-1529](../record/claims.d/CLAIM-1529.md) — The coupled relations compose into one ecology; they are not reducible to one fundamental dyad *(counter, Proposed)*
 
 ## From The discourse on alignment is myopic and overdue for a course correction

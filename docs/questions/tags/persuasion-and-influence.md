@@ -6,7 +6,7 @@
 
 **Persuasion and influence** — changing what others believe or do — persuasion and its psychology, manipulation, coercion and coercive control, malign influence campaigns, and the definitions of lying, deception and misleading (ADR-155).
 
-3 of 599 QUESTION documents. Back to the [full index](../README.md).
+3 of 601 QUESTION documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

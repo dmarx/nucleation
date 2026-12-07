@@ -1,5 +1,8 @@
 ---
+number: 600
 status: Answered
+formerly:
+- QUESTION-tmp2yvyr
 title: "Can the analysis of the record's question–answer game be applied to the production–consumption relationship, as a coupling of resource-bounded processes that specify and realize each other?"
 version: 1
 history:
@@ -28,7 +31,7 @@ summary: >-
   manifestation of the same game or a member of a related family".
 ---
 
-# QUESTION-tmp2yvyr: Can the analysis of the record's question–answer game be applied to the production–consumption relationship, as a coupling of resource-bounded processes that specify and realize each other?
+# QUESTION-600: Can the analysis of the record's question–answer game be applied to the production–consumption relationship, as a coupling of resource-bounded processes that specify and realize each other?
 
 ## Why it was a question
 

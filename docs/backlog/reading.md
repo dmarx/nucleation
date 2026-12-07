@@ -8,7 +8,7 @@ most pressing first: by `priority`, lower first and 50 when unset, then by
 (`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter ([ADR-172](../../record/decisions.d/ADR-172.md)). Edit the
 leads, not this page.*
 
-119 Open leads.
+124 Open leads.
 
 | priority | urgency | stage | delegation | lead | advances |
 |---|---|---|---|---|---|
@@ -131,3 +131,8 @@ leads, not this page.*
 | 50 |  | idea |  | [LEAD-419](../../record/leads.d/LEAD-419.md): Study what lets online communities survive a change of platform | [CLAIM-1905](../../record/claims.d/CLAIM-1905.md), [TERM-259](../../record/terms.d/TERM-259.md), [QUESTION-592](../../record/questions.d/QUESTION-592.md), [CLAIM-617](../../record/claims.d/CLAIM-617.md) |
 | 50 |  | idea |  | [LEAD-438](../../record/leads.d/LEAD-438.md): Sort attempted gradual reforms by which capabilities were still present when they began | [CLAIM-1936](../../record/claims.d/CLAIM-1936.md), [QUESTION-597](../../record/questions.d/QUESTION-597.md) |
 | 50 |  | idea | human | [LEAD-439](../../record/leads.d/LEAD-439.md): Compare the career consequences of accurate negative evaluation under transparency- and opacity-reinforcing regimes | [CLAIM-1944](../../record/claims.d/CLAIM-1944.md), [CLAIM-1941](../../record/claims.d/CLAIM-1941.md) |
+| 50 |  | specified | agent | [LEAD-441](../../record/leads.d/LEAD-441.md): Simulate Ott–Grebogi–Yorke control on the Hénon map, holding an unstable orbit with small timed perturbations and losing it when control stops | [CLAIM-541](../../record/claims.d/CLAIM-541.md) |
+| 50 |  | idea | agent | [LEAD-442](../../record/leads.d/LEAD-442.md): Look for a frame-independent truth variable in chat models, by reading the truth-probe literature and testing a probe across frames | [THEORY-1240](../../record/theory.d/THEORY-1240.md) |
+| 50 |  | idea | agent | [LEAD-443](../../record/leads.d/LEAD-443.md): Find a self-like organization unified by harmonious integration without a single perspective | [CLAIM-1015](../../record/claims.d/CLAIM-1015.md) |
+| 50 |  | specified | agent | [LEAD-444](../../record/leads.d/LEAD-444.md): Compute the lazy-regime Gauss–Newton spectrum of wide ReLU networks on the sphere and test whether thresholds are stable only at gaps between harmonic blocks | [THEORY-084](../../record/theory.d/THEORY-084.md) |
+| 50 |  | idea | human | [LEAD-447](../../record/leads.d/LEAD-447.md): Test whether obligation-specific behaviours track joint commitment rather than collaboration before age three and in non-WEIRD samples | [THEORY-495](../../record/theory.d/THEORY-495.md) |

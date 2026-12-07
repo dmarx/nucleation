@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [cost-structure-of-po
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 16 | 5 | 0 | 21 |
+| CLAIM | 20 | 1 | 0 | 21 |
 | ARG | 0 | 1 | 0 | 1 |
 
 ## Open questions
@@ -46,7 +46,7 @@ Most relied on first; the roots are usually at the top. A work has no questions 
 Members on which three or more entries rest, counted through the chain as
 luria's pending report counts.
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 100 rest on it, demonstrated
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md) — Sufficiency-based boundaries are target-relative *(Active)*: 98 rest on it, demonstrated
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md) — Specifying is resource-bounded realization *(Active)*: 82 rest on it, interpretive
 - [CLAIM-303](../../record/claims.d/CLAIM-303.md) — Filing is worth it only when reuse covers cost *(Active)*: 55 rest on it, interpretive
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md) — Hard constraints cannot enlarge reach *(Active)*: 36 rest on it, demonstrated
@@ -60,16 +60,16 @@ luria's pending report counts.
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md) — Free will and autonomy come in degrees *(Active)*: 16 rest on it, interpretive
 - [CLAIM-463](../../record/claims.d/CLAIM-463.md) — Restoring conditions need not restore capacity *(Active)*: 16 rest on it, demonstrated
 - [CLAIM-455](../../record/claims.d/CLAIM-455.md) — Legibility regimes ordered only per task *(Active)*: 11 rest on it, demonstrated
-- [CLAIM-576](../../record/claims.d/CLAIM-576.md) — A system is its process repertoire *(Proposed)*: 9 rest on it, interpretive
+- [CLAIM-576](../../record/claims.d/CLAIM-576.md) — A system is its process repertoire *(Active)*: 9 rest on it, interpretive
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md) — Informational closure need not keep interventions *(Active)*: 3 rest on it, demonstrated
 
-Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-576](../../record/claims.d/CLAIM-576.md).
+Promotion candidates (Proposed, 5 or more rest on it): none.
 
 ## Derived but not yet adopted
 
 Proposed members whose warrant is demonstrated.
 
-- [CLAIM-756](../../record/claims.d/CLAIM-756.md) — Acquisitions valued by effects on later ones *(Proposed)*: 2 rest on it
+- None.
 
 ## Readings the work argues from
 
@@ -81,7 +81,7 @@ through it.
 - [THEORY-1852](../../record/theory.d/THEORY-1852.md) — Development is expanding substantive freedoms *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1894](../../record/theory.d/THEORY-1894.md) — Repeated sampling raises coverage log-linearly *(Active)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)
 - [THEORY-2094](../../record/theory.d/THEORY-2094.md) — Paradigms enable puzzles and expose anomalies *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md), [CLAIM-756](../../record/claims.d/CLAIM-756.md)
-- [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
+- [THEORY-025](../../record/theory.d/THEORY-025.md) — Neither utility nor resources track capabilities *(Active)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
 - [THEORY-054](../../record/theory.d/THEORY-054.md) — Autonomy is graded integration, not order *(Proposed)* ← [CLAIM-354](../../record/claims.d/CLAIM-354.md)
 - [THEORY-066](../../record/theory.d/THEORY-066.md) — Markov blankets exist around almost any set *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
 - [THEORY-073](../../record/theory.d/THEORY-073.md) — Blanket placement is fixed by prior modelling *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
@@ -91,7 +91,7 @@ through it.
 - [THEORY-178](../../record/theory.d/THEORY-178.md) — Attractor-switching genes reach positive circuits *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
 - [THEORY-194](../../record/theory.d/THEORY-194.md) — Mutual-information coarse-graining recovers RG *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
 - [THEORY-202](../../record/theory.d/THEORY-202.md) — Trace and partition conditions don't define RG *(Active)* ← [CLAIM-152](../../record/claims.d/CLAIM-152.md)
-- [THEORY-351](../../record/theory.d/THEORY-351.md) — Speed bugs let the cockpit remember speeds *(Proposed)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
+- [THEORY-351](../../record/theory.d/THEORY-351.md) — Speed bugs let the cockpit remember speeds *(Active)* ← [CLAIM-761](../../record/claims.d/CLAIM-761.md)
 - [THEORY-386](../../record/theory.d/THEORY-386.md) — Optimal cached interval width is a cube root *(Active)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [THEORY-389](../../record/theory.d/THEORY-389.md) — Rewriting queries using views is NP-complete *(Active)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [THEORY-424](../../record/theory.d/THEORY-424.md) — Mutual-information individuality is association *(Active)* ← [CLAIM-407](../../record/claims.d/CLAIM-407.md)
@@ -115,16 +115,16 @@ through it.
 - [THEORY-1522](../../record/theory.d/THEORY-1522.md) — Train skills before AI, inject AI failures *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1701](../../record/theory.d/THEORY-1701.md) — Platform quality collapse can be irreversible *(Proposed)* ← [CLAIM-463](../../record/claims.d/CLAIM-463.md)
 - [THEORY-1746](../../record/theory.d/THEORY-1746.md) — AI-Newton rediscovers laws without priors *(Proposed)* ← [CLAIM-475](../../record/claims.d/CLAIM-475.md)
-- [THEORY-1771](../../record/theory.d/THEORY-1771.md) — Evolving note-linked memory beats fixed memory *(Proposed)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
+- [THEORY-1771](../../record/theory.d/THEORY-1771.md) — Evolving note-linked memory beats fixed memory *(Active)* ← [CLAIM-184](../../record/claims.d/CLAIM-184.md)
 - [THEORY-1841](../../record/theory.d/THEORY-1841.md) — Technical codes embody dominant groups' values *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1844](../../record/theory.d/THEORY-1844.md) — Work is degraded by removing judgment *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1845](../../record/theory.d/THEORY-1845.md) — Living standard is capabilities, not opulence *(Proposed)* ← [CLAIM-352](../../record/claims.d/CLAIM-352.md)
-- [THEORY-1847](../../record/theory.d/THEORY-1847.md) — Automated warfare risks moral deskilling *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [THEORY-1847](../../record/theory.d/THEORY-1847.md) — Automated warfare risks moral deskilling *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1857](../../record/theory.d/THEORY-1857.md) — Algorithmic reliance deskills moral reasoning *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-1861](../../record/theory.d/THEORY-1861.md) — Tools replacing labour enslave their users *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
-- [THEORY-1880](../../record/theory.d/THEORY-1880.md) — RLVR sharpens sampling, doesn't expand reasoning *(Proposed)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md)
-- [THEORY-2006](../../record/theory.d/THEORY-2006.md) — Longer pre-training can worsen fine-tuned models *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
-- [THEORY-2015](../../record/theory.d/THEORY-2015.md) — Pre-training loss misranks fine-tuned models *(Proposed)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [THEORY-1880](../../record/theory.d/THEORY-1880.md) — RLVR sharpens sampling, doesn't expand reasoning *(Active)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md)
+- [THEORY-2006](../../record/theory.d/THEORY-2006.md) — Longer pre-training can worsen fine-tuned models *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
+- [THEORY-2015](../../record/theory.d/THEORY-2015.md) — Pre-training loss misranks fine-tuned models *(Active)* ← [CLAIM-675](../../record/claims.d/CLAIM-675.md)
 - [THEORY-2023](../../record/theory.d/THEORY-2023.md) — Learned adaptation routing doubles utility *(Proposed)* ← [CLAIM-303](../../record/claims.d/CLAIM-303.md)
 - [THEORY-2030](../../record/theory.d/THEORY-2030.md) — Collective capabilities matter intrinsically *(Proposed)* ← [CLAIM-760](../../record/claims.d/CLAIM-760.md)
 - [THEORY-2035](../../record/theory.d/THEORY-2035.md) — Abstract rules follow data diversity, not design *(Proposed)* ← [CLAIM-567](../../record/claims.d/CLAIM-567.md)
@@ -183,7 +183,7 @@ lines.
 
 ### CLAIM
 
-- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 100 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
+- [CLAIM-152](../../record/claims.d/CLAIM-152.md), Active (demonstrated, thesis), 98 rest on it: Sufficiency-based boundaries are target-relative [grounds [THEORY-066](../../record/theory.d/THEORY-066.md), [THEORY-073](../../record/theory.d/THEORY-073.md), [THEORY-194](../../record/theory.d/THEORY-194.md), [THEORY-202](../../record/theory.d/THEORY-202.md)]
 - [CLAIM-475](../../record/claims.d/CLAIM-475.md), Active (interpretive, thesis), 82 rest on it: Specifying is resource-bounded realization [complements [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
 - [CLAIM-303](../../record/claims.d/CLAIM-303.md), Active (interpretive, thesis), 55 rest on it: Filing is worth it only when reuse covers cost [grounds [THEORY-386](../../record/theory.d/THEORY-386.md), [THEORY-389](../../record/theory.d/THEORY-389.md)]
 - [CLAIM-582](../../record/claims.d/CLAIM-582.md), Active (demonstrated, thesis), 36 rest on it: Hard constraints cannot enlarge reach [complements [CLAIM-354](../../record/claims.d/CLAIM-354.md), [CLAIM-567](../../record/claims.d/CLAIM-567.md), [CLAIM-576](../../record/claims.d/CLAIM-576.md)]
@@ -197,12 +197,12 @@ lines.
 - [CLAIM-354](../../record/claims.d/CLAIM-354.md), Active (interpretive, thesis), 16 rest on it: Free will and autonomy come in degrees [grounds [THEORY-134](../../record/theory.d/THEORY-134.md), [THEORY-654](../../record/theory.d/THEORY-654.md); complements [CLAIM-352](../../record/claims.d/CLAIM-352.md), [CLAIM-582](../../record/claims.d/CLAIM-582.md)]
 - [CLAIM-463](../../record/claims.d/CLAIM-463.md), Active (demonstrated, thesis), 16 rest on it: Restoring conditions need not restore capacity
 - [CLAIM-455](../../record/claims.d/CLAIM-455.md), Active (demonstrated, thesis), 11 rest on it: Legibility regimes ordered only per task
+- [CLAIM-576](../../record/claims.d/CLAIM-576.md), Active (interpretive, thesis), 9 rest on it: A system is its process repertoire [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-407](../../record/claims.d/CLAIM-407.md), Active (demonstrated, thesis), 3 rest on it: Informational closure need not keep interventions [grounds [THEORY-424](../../record/theory.d/THEORY-424.md), [THEORY-820](../../record/theory.d/THEORY-820.md), [THEORY-848](../../record/theory.d/THEORY-848.md)]
+- [CLAIM-756](../../record/claims.d/CLAIM-756.md), Active (demonstrated, thesis), 2 rest on it: Acquisitions valued by effects on later ones [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
 - [CLAIM-760](../../record/claims.d/CLAIM-760.md), Active (interpretive, thesis), 2 rest on it: Cheaper is not work saved [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
-- [CLAIM-576](../../record/claims.d/CLAIM-576.md), Proposed (interpretive, thesis), 9 rest on it: A system is its process repertoire [complements [CLAIM-582](../../record/claims.d/CLAIM-582.md), [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
-- [CLAIM-756](../../record/claims.d/CLAIM-756.md), Proposed (demonstrated, thesis), 2 rest on it: Acquisitions valued by effects on later ones [rests_on [CLAIM-303](../../record/claims.d/CLAIM-303.md); complements [CLAIM-761](../../record/claims.d/CLAIM-761.md)]
-- [CLAIM-184](../../record/claims.d/CLAIM-184.md), Proposed (interpretive, counter), 1 rest on it: Anchors entrench early framings [grounds [LIT-920](../../record/literature.d/LIT-920.md), [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-136](../../record/theory.d/THEORY-136.md), [THEORY-178](../../record/theory.d/THEORY-178.md)]
-- [CLAIM-762](../../record/claims.d/CLAIM-762.md), Proposed (interpretive, thesis), 1 rest on it: Collapsed equivalences become new distinctions [rests_on [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
+- [CLAIM-184](../../record/claims.d/CLAIM-184.md), Active (interpretive, counter), 1 rest on it: Anchors entrench early framings [grounds [LIT-920](../../record/literature.d/LIT-920.md), [THEORY-132](../../record/theory.d/THEORY-132.md), [THEORY-136](../../record/theory.d/THEORY-136.md), [THEORY-178](../../record/theory.d/THEORY-178.md)]
+- [CLAIM-762](../../record/claims.d/CLAIM-762.md), Active (interpretive, thesis), 1 rest on it: Collapsed equivalences become new distinctions [rests_on [CLAIM-478](../../record/claims.d/CLAIM-478.md)]
 - [CLAIM-295](../../record/claims.d/CLAIM-295.md), Proposed (interpretive, thesis), 0 rest on it: Records of justification widen sufficiency
 
 ### ARG

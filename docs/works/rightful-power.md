@@ -18,7 +18,7 @@ None yet. A work's summary is an EXEC that carries `works: [rightful-power]`.
 
 | scheme | in force | Proposed | other | total |
 |---|---|---|---|---|
-| CLAIM | 0 | 10 | 0 | 10 |
+| CLAIM | 1 | 9 | 0 | 10 |
 
 ## Open questions
 
@@ -39,7 +39,7 @@ Promotion candidates (Proposed, 5 or more rest on it): [CLAIM-1894](../../record
 
 Proposed members whose warrant is demonstrated.
 
-- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md) — Raising recognition can lower timely correction at fixed review capacity, depending on the order of review *(Proposed)*: 0 rest on it
+- None.
 
 ## Readings the work argues from
 
@@ -67,10 +67,10 @@ lines.
 
 ### CLAIM
 
+- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md), Active (demonstrated, thesis), 0 rest on it: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 - [CLAIM-1894](../../record/claims.d/CLAIM-1894.md), Proposed (interpretive, thesis), 5 rest on it: Display advertising ignores the creator's standing over which advertisers they platform
 - [CLAIM-1874](../../record/claims.d/CLAIM-1874.md), Proposed (interpretive, thesis), 1 rest on it: Representation expands autonomy while the represented keep authority to contest and revise the terms of delegation [complements [CLAIM-1922](../../record/claims.d/CLAIM-1922.md)]
 - [CLAIM-1875](../../record/claims.d/CLAIM-1875.md), Proposed (interpretive, thesis), 1 rest on it: Independent ad curation with advertiser pools risks cartels that organizational design can counteract [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md); complements [CLAIM-1873](../../record/claims.d/CLAIM-1873.md)]
-- [CLAIM-1624](../../record/claims.d/CLAIM-1624.md), Proposed (demonstrated, thesis), 0 rest on it: Raising recognition can lower timely correction at fixed review capacity, depending on the order of review
 - [CLAIM-1873](../../record/claims.d/CLAIM-1873.md), Proposed (interpretive, thesis), 0 rest on it: Curators can pool evaluative knowledge without pooling the authority to act on it [complements [CLAIM-1875](../../record/claims.d/CLAIM-1875.md)]
 - [CLAIM-1889](../../record/claims.d/CLAIM-1889.md), Proposed (interpretive, thesis), 0 rest on it: Ad placement can wrong a creator by involuntary conferral, material frustration or governance displacement, not only by misattributed endorsement [rests_on [CLAIM-1894](../../record/claims.d/CLAIM-1894.md)]
 - [CLAIM-1903](../../record/claims.d/CLAIM-1903.md), Proposed (interpretive, thesis), 0 rest on it: An institution that supplies a governance capability should keep its own governance contestable and replaceable

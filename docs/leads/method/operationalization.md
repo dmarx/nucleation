@@ -6,7 +6,7 @@
 
 **Operationalization** — work out how a question or claim could be advanced at all.
 
-53 of 439 LEAD documents. Back to the [full index](../README.md).
+53 of 447 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

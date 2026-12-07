@@ -12,7 +12,7 @@ history:
     Narrowed under ADR-049, at the owner's word ("split 555 and 268, leave
     550 open"), in the follow-up to the promotion review of 2026-12-07.
     Whether the question–answer analysis applies to production–consumption
-    at all is QUESTION-tmp2yvyr, Answered by CLAIM-1520. This question
+    at all is QUESTION-600, Answered by CLAIM-1520. This question
     keeps which relation holds, with composition (CLAIM-1529) named as the
     third answer. Old title: Is the production–consumption relation a
     manifestation of the question–answer game, or a member of a wider
@@ -103,4 +103,4 @@ this session). No status change.
 
 ## Note of 2026-12-07: split
 
-Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-tmp2yvyr](QUESTION-tmp2yvyr.md), which refines this question and is Answered by [CLAIM-1520](../claims.d/CLAIM-1520.md). What stays here is the part no entry in force answers.
+Split under [ADR-049](../decisions.d/ADR-049.md), at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is [QUESTION-600](QUESTION-600.md), which refines this question and is Answered by [CLAIM-1520](../claims.d/CLAIM-1520.md). What stays here is the part no entry in force answers.

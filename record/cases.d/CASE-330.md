@@ -26,7 +26,7 @@ history:
 - version: 2
   date: '2026-12-07'
   note: >-
-    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    Active in the promotion review of 2026-12-07 (ADR-187; the
     curation entry of 2026-12-07 08:56), at the owner's word: "promote the
     652". A manuscript's argument works it in, so its wording is adopted,
     and the review found nothing on the record against holding it.
@@ -34,7 +34,7 @@ history:
   date: '2026-12-07'
   note: >-
     bears_on moved from QUESTION-268 to its Answered child
-    QUESTION-tmpwxciy, at the owner's word ("split 555 and 268, leave 550
+    QUESTION-601, at the owner's word ("split 555 and 268, leave 550
     open"), in the follow-up to the promotion review of 2026-12-07: the
     case applies the procedure that answers the child.
 standing: documented
@@ -50,7 +50,7 @@ line:
 illustrates:
 - CLAIM-897
 bears_on:
-- QUESTION-tmpwxciy
+- QUESTION-601
 summary: >-
   [LEAD-041](../leads.d/LEAD-041.md) asked for the procedure of [QUESTION-268](../questions.d/QUESTION-268.md) to be applied to one
   record of conduct. The record chosen is the FOMC's: public, kept in time

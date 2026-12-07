@@ -10,7 +10,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## Delegable to an agent
 
-259 Open leads an agent could carry out alone. The most pressing:
+266 Open leads an agent could carry out alone. The most pressing:
 
 | priority | urgency | method | lead |
 |---|---|---|---|
@@ -32,7 +32,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Reading](reading.md)
 
-119 Open leads. The most pressing:
+124 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -49,7 +49,7 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 
 ## [Conceptual](conceptual.md)
 
-41 Open leads. The most pressing:
+43 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -57,16 +57,16 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 10 |  | [LEAD-385](../../record/leads.d/LEAD-385.md): Separate the sources by which a cooperation's requirements change: discovery, capability-induced demands, relational obligations and preference formation |
 | 25 |  | [LEAD-376](../../record/leads.d/LEAD-376.md): Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact |
 | 50 | high | [LEAD-038](../../record/leads.d/LEAD-038.md): Construct a manipulated will and its unmanipulated twin and find a present-structure feature that tells them apart, or argue that none can and state what a record of the will's formation must contain |
-| 50 | high | [LEAD-041](../../record/leads.d/LEAD-041.md): Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives |
 | 50 | high | [LEAD-046](../../record/leads.d/LEAD-046.md): Settle the residue of the intention-based rival for teasing and reproach: read the intention-based line and run the elicited test the sounding case names, holding intention fixed and varying the audience's standing |
 | 50 | high | [LEAD-060](../../record/leads.d/LEAD-060.md): State the criterion that separates reframing a communicative act from changing it, and test it by having judges sort pairs of renderings into the two classes |
 | 50 | high | [LEAD-069](../../record/leads.d/LEAD-069.md): Decide whether the record individuates the Game of Life block and eater, so that the Life constructions meet both halves of the answer to the achievement question |
 | 50 | high | [LEAD-108](../../record/leads.d/LEAD-108.md): State one cost model for stored work and check whether it prices the cockpit's speed bugs, a filed argument and a LEGO bin with the same terms |
 | 50 | high | [LEAD-121](../../record/leads.d/LEAD-121.md): Decide whether share-dependent advantage counts as independent scoring, and close the term of the reinforcing-authority claim |
+| 50 | high | [LEAD-131](../../record/leads.d/LEAD-131.md): Fix who bears the duty not to reproduce projections and which sense of organization the claim uses |
 
 ## [Formal](formal.md)
 
-115 Open leads. The most pressing:
+118 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|
@@ -79,11 +79,11 @@ page with all its leads. Generated from the leads' frontmatter ([ADR-172](../../
 | 50 | high | [LEAD-015](../../record/leads.d/LEAD-015.md): Derive the two-institution version of the symmetry-breaking condition, building the coupled meaning-influence model for two regulators |
 | 50 | high | [LEAD-029](../../record/leads.d/LEAD-029.md): Derive a prediction that follows from the shared organizational variables and not from phenomenon-specific or central-executive models, and a joint prediction of two lines through the mapping |
 | 50 | high | [LEAD-037](../../record/leads.d/LEAD-037.md): Measure the dancing couple: is the pair a gap-isolated block during the dance and not after it, with direction, compensation and the time-lagged form of the block criterion |
-| 50 | high | [LEAD-041](../../record/leads.d/LEAD-041.md): Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives |
+| 50 | high | [LEAD-045](../../record/leads.d/LEAD-045.md): Separate the mechanisms that set acquisition order and timing by training the same unequal-frequency skills under gradient descent and under sign descent |
 
 ## [Empirical](empirical.md)
 
-233 Open leads. The most pressing:
+236 Open leads. The most pressing:
 
 | priority | urgency | lead |
 |---|---|---|

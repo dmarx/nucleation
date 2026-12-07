@@ -19,7 +19,7 @@ history:
   note: >-
     Active at the owner's word ("split 555 and 268, leave 550 open"), in
     the follow-up to the promotion review of 2026-12-07, in the promotion
-    review of 2026-12-07 (ADR-tmp0ao99): its premise CLAIM-1520 is Active
+    review of 2026-12-07 (ADR-187): its premise CLAIM-1520 is Active
     with the split of QUESTION-555, and the review found nothing against
     holding it.
 role: thesis

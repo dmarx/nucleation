@@ -6,6 +6,7 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [7 Dec 18:30 — Briefs as views: a wrong theory from a stale checkout, and a design the owner had to supply](2026-12.md#briefs-as-views-a-wrong-theory-from-a-stale-checkout-and-a-design-the-owner-had-to-supply)
 - [7 Dec 05:13 — Retiring is by status: removing a works value to hide an entry erased provenance](2026-12.md#retiring-is-by-status-removing-a-works-value-to-hide-an-entry-erased-provenance)
 - [7 Dec 03:26 — Provisional by default: gap fills held out, Proposed for everything, and a worker held back what the owner had already asked for](2026-12.md#provisional-by-default-gap-fills-held-out-proposed-for-everything-and-a-worker-held-back-what-the-owner-had-already-asked-for)
 - [7 Dec 00:21 — A membership sweep had no home: a LEAD was planned, its schema refused it, and the sweep went into an ADR's consequences and a pull request's checklist](2026-12.md#a-membership-sweep-had-no-home-a-lead-was-planned-its-schema-refused-it-and-the-sweep-went-into-an-adrs-consequences-and-a-pull-requests-checklist)
@@ -19,9 +20,9 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## All books
 
-53 entries across 2 books, newest first.
+54 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 10 | 2026-12-02 | 2026-12-07 |
+| [2026-12](2026-12.md) | 11 | 2026-12-02 | 2026-12-07 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

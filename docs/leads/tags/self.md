@@ -6,7 +6,7 @@
 
 **Self** — what a self is — the minimal, bodily and pre-reflective self, self-models and the sense of being a subject, the self as process or as context, and whether machines or groups can be selves. Not the person, which is personhood (group: philosophy; ADR-024).
 
-8 of 439 LEAD documents. Back to the [full index](../README.md).
+9 of 447 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
@@ -18,3 +18,4 @@
 | [LEAD-292](../../../record/leads.d/LEAD-292.md) | Read Callard's Aspiration against the record's self-formation and value-change questions | The owner, 2026-11-26: "file leads, including this", with the Oxford Academic page for Callard (2018). The record has no account of aspiration. Its nearest entries ask how an agent can rationally pursue, and become answerable for, values it does not yet hold. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Open |
 | [LEAD-317](../../../record/leads.d/LEAD-317.md) v2 | Test whether losing control of audience separation shifts repair onto the roles | Filed with [CLAIM-1447](../../../record/claims.d/CLAIM-1447.md) on 2026-11-26, whose prediction [CLAIM-317](../../../record/claims.d/CLAIM-317.md) does not state. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Open |
 | [LEAD-319](../../../record/leads.d/LEAD-319.md) | Read Goffman's The Presentation of Self in Everyday Life for audience segregation | Offered on 2026-11-26 in filing [CLAIM-1447](../../../record/claims.d/CLAIM-1447.md): Goffman's audience segregation is the classical source of the audience management that [CLAIM-317](../../../record/claims.d/CLAIM-317.md) states and [CLAIM-1447](../../../record/claims.d/CLAIM-1447.md) reads as control of the cover, and the record holds only Forms of Talk ([LIT-780](../../../record/literature.d/LIT-780.md)), Unavailable. The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Open |
+| [LEAD-443](../../../record/leads.d/LEAD-443.md) | Find a self-like organization unified by harmonious integration without a single perspective | The case [CLAIM-1015](../../../record/claims.d/CLAIM-1015.md)'s note of 2026-11-23 says it waits on, moved into a lead at the owner's word of 2026-12-07 ("promote them and move the untested defeaters into LEADs"): an organization that shows the phenomena the record attributes to a self (integrated governance of its own discrepancies, persistence of its organization through turnover of constituents) and is unified by harmonious integration, not by convergence on a single perspective. | Open |

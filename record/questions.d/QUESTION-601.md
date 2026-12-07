@@ -1,5 +1,8 @@
 ---
+number: 601
 status: Answered
+formerly:
+- QUESTION-tmpwxciy
 title: "What record of an organization's or an animal's conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption?"
 version: 1
 history:
@@ -27,7 +30,7 @@ summary: >-
   specified and [CASE-330](../cases.d/CASE-330.md) applied to the Fed's rate decisions.
 ---
 
-# QUESTION-tmpwxciy: What record of an organization's or an animal's conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption?
+# QUESTION-601: What record of an organization's or an animal's conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption?
 
 ## Why it was a question
 

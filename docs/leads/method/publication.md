@@ -6,7 +6,7 @@
 
 **Publication** — write up what the record already holds as a bounded work for readers outside it, such as a paper or a standalone note, with the write-manuscript skill (ADR-174).
 
-11 of 439 LEAD documents. Back to the [full index](../README.md).
+11 of 447 LEAD documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
