@@ -45,7 +45,7 @@ complements:
 - CLAIM-027
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-215 THEORY-2264 THEORY-2265 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-215 THEORY-2264 THEORY-2265 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmp6x6bd: Frontal stimulation that leaves meta-awareness unchanged has not blocked the agent model
 

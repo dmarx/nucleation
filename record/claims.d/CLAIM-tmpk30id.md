@@ -43,7 +43,7 @@ complements:
 - CLAIM-671
 ---
 
-<!-- inactive-ok-file: ADR-tmpwc5v5 ARG-099 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
+<!-- inactive-ok-file: ARG-099 — Rejected, Proposed or otherwise not in force; the route this claim states the finding of, and the entries around it -->
 
 # CLAIM-tmpk30id: Integration need not increase a member's vulnerability
 
