@@ -65,7 +65,6 @@ summary: >-
 bears_on:
 - QUESTION-137
 ---
-<!-- inactive-ok-file: CLAIM-191 — Proposed; the dependents a narrowing would not free, named in the note of 2026-11-20, cited as open -->
 
 # CLAIM-090: Stable endpoints can be far from the ancestor
 

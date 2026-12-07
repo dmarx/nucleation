@@ -49,7 +49,6 @@ summary: >-
   questions unasked without anyone being censored ([CLAIM-657](CLAIM-657.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1572 — not in force; named in the line-hygiene history note as relation targets -->
 
 <!-- inactive-ok-file: DISTINCTION-009 CLAIM-1532 — filed from the same exchange, Proposed, Open or Deferred -->
 

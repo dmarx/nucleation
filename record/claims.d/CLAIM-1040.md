@@ -55,7 +55,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1040: What counts as noise must be governed
 

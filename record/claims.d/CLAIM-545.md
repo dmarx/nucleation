@@ -113,7 +113,7 @@ summary: >-
   CLAIM-545 at the synthesis review of 2026-11-07 ([ADR-078](../decisions.d/ADR-078.md)),
   admitted as an independent hypothesis under [ADR-075](../decisions.d/ADR-075.md).
 ---
-<!-- inactive-ok-file: ADR-147 CLAIM-1712 CLAIM-1794 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1712 CLAIM-1794 SYNTHESIS-007 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-616 — Proposed or Superseded; cited in dated notes carried over from CLAIM-545 -->
 <!-- inactive-ok-file: TERM-086 THEORY-040 — Unavailable or Proposed; cited from the exchange "Assess SDT Coverage" as open, a work registered unread among them -->
 <!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13, the term proposed from this claim's domination clause and the claim that uses it -->

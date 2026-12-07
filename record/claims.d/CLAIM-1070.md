@@ -51,7 +51,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-711 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
