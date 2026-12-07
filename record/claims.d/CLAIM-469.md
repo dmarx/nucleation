@@ -103,6 +103,7 @@ summary: >-
   ontology.
 works:
 - atlas
+- hyperarticles
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim this was split from and the claim it complements -->

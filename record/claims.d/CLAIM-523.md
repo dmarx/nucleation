@@ -129,6 +129,7 @@ works:
 - governance-of-becoming
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- hyperarticles
 uses:
 - TERM-064
 - TERM-023
