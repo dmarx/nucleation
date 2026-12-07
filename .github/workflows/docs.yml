@@ -111,6 +111,10 @@ jobs:
       - uses: dmarx/luria/actions/lint@1.20.0
         with:
           pip-spec: luria==1.20.0
+      # Retired entries cited from briefs, skills and view templates fail
+      # here; luria's own `retired-citations` is a warning that also counts
+      # every citation of a Proposed entry (.github/scripts/retired_citations.py).
+      - run: pip install -q luria==1.20.0 && python .github/scripts/retired_citations.py
 
   back-merge:
     if: github.event_name == 'push'
@@ -147,6 +151,10 @@ jobs:
       - uses: dmarx/luria/actions/lint@1.20.0
         with:
           pip-spec: luria==1.20.0
+      # Retired entries cited from briefs, skills and view templates fail
+      # here; luria's own `retired-citations` is a warning that also counts
+      # every citation of a Proposed entry (.github/scripts/retired_citations.py).
+      - run: pip install -q luria==1.20.0 && python .github/scripts/retired_citations.py
 
   collect:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
