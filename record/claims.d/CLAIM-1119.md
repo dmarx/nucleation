@@ -98,7 +98,7 @@ Proposed, in A's voice.
 ## Note of 2026-12-07: cited by organizational-origins-of-misalignment, mispaired
 
 ChatGPT's sketch for the work, A48 (`motivating/sketch/A48.md`), cites this
-claim in its argumentative traceability table beside CLAIM-1016 for §2.11,
+claim in its argumentative traceability table beside [CLAIM-1016](CLAIM-1016.md) for §2.11,
 "Authorization as part of organizational realizability". That section draws
 on it for authorization as a stage of an inquiry's route (formulation,
 permission, investigation, evaluation and realization within a horizon) and
@@ -106,10 +106,10 @@ for §2.11.1's change of the unit of authorization, per-inquiry approval
 against a standing grant for a bounded domain. This claim holds neither: it
 says maintained alternative perspectives are alternative legibility regimes,
 each lowering the cost of making some questions intelligible, and the section
-says nothing of perspectives or legibility. What §2.11 draws on is CLAIM-1016,
-with CLAIM-996 and CLAIM-1065, as the work's outline already records (Chapter
-2, step 10, and §6: "CLAIM-1119 → CLAIM-1016"). The citation is a neighbour's
-claim; under ADR-tmpwc5v5 the claim is not a member of the work, and the pass
+says nothing of perspectives or legibility. What §2.11 draws on is [CLAIM-1016](CLAIM-1016.md),
+with [CLAIM-996](CLAIM-996.md) and [CLAIM-1065](CLAIM-1065.md), as the work's outline already records (Chapter
+2, step 10, and §6: "CLAIM-1119 → [CLAIM-1016](CLAIM-1016.md)"). The citation is a neighbour's
+claim; under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the claim is not a member of the work, and the pass
 recording this is the curation entry of the membership sweep of 2026-12-07.
 
 The note is the assistant's (Claude, in this session).

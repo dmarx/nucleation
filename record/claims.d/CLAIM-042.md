@@ -105,8 +105,8 @@ it "an illustrative lifecycle, not a mandatory transition sequence or the
 actual history of CLAIM-042 in Nucleation". The passage draws on the code as
 a placeholder for any entry; it draws on nothing this claim says about the
 levels of communicative observables. The work's outline already records the
-fault (§6: "real codes not used as hypotheticals (CLAIM-017, CLAIM-042)").
-Under ADR-tmpwc5v5 the citation is mispaired and the claim is not a member of
+fault (§6: "real codes not used as hypotheticals ([CLAIM-017](CLAIM-017.md), CLAIM-042)").
+Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation is mispaired and the claim is not a member of
 the work; the pass recording this is the curation entry of the membership
 sweep of 2026-12-07.
 
