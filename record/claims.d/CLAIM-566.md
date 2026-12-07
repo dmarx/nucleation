@@ -42,6 +42,7 @@ line:
 - realizability
 - distributed-agency
 works:
+- governance-of-possibility
 - from-obstruction-to-reorganization
 complements:
 - CLAIM-516

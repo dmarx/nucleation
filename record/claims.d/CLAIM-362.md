@@ -33,6 +33,8 @@ date: '2026-10-18'
 line:
 - authenticity
 - will-organization
+works:
+- governance-of-possibility
 complements:
 - CLAIM-016
 - CLAIM-358

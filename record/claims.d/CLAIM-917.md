@@ -26,6 +26,8 @@ tags:
 date: '2026-11-22'
 line:
 - will-organization
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-916
 grounds:

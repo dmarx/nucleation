@@ -45,6 +45,7 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-possibility
 complements:
 - CLAIM-679
 summary: >-

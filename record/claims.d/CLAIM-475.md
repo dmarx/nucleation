@@ -125,6 +125,7 @@ works:
 - conditions-of-correction
 - cost-structure-of-possibility
 - governance-of-becoming
+- governance-of-possibility
 - from-obstruction-to-reorganization
 rests_on:
 - CLAIM-470
