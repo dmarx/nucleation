@@ -103,6 +103,7 @@ summary: >-
   ontology.
 works:
 - atlas
+- hyperarticles
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim this was split from and the claim it complements -->
