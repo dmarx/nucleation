@@ -1,7 +1,17 @@
 ---
 status: Proposed
 title: 'A citation is membership: an entry a manuscript cites is a member of its work unless reading shows the citation mispaired'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    At the owner's word of 2026-12-07, "check context, this usually means
+    we should be making the superseding item": a citation of a Superseded
+    entry passes to its successor, which is the member; the superseded
+    entry stays a member only where the passage draws on what the
+    successor does not hold. First applied to CLAIM-1219, which the
+    governance-of-becoming sweep had made a member again.
 tags:
 - record
 date: '2026-12-06'
@@ -75,6 +85,13 @@ for its burden rule without arguing it rests on that claim more, not less.
   unargued use is a use. A rebutted citation is not a member, and the reading
   that rebuts it is written on the entry as a dated note, so the manuscript's
   error is visible where its next reviser will look.
+- **A citation of a Superseded entry passes to its successor** (added
+  2026-12-07, at the owner's word: "check context, this usually means we should be making the superseding item"). The entry that superseded it is the
+  member, read against the passage as any citation is. The superseded entry
+  is a member only where the passage draws on something its successor does
+  not hold. A passage that names a superseded entry only to say it was
+  superseded does not use it. Where the manuscript should cite the
+  successor, the curation entry says so.
 - **Reading still happens.** Every cited entry is read against its passage,
   to catch mispairings and to give each member its section. A cited entry
   whose use the passage does not show is a member, marked in the decision's

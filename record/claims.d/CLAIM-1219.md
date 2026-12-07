@@ -44,8 +44,6 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - distributed-agency
-works:
-- governance-of-becoming
 complements:
 - CLAIM-1210
 - CLAIM-1309
@@ -164,3 +162,14 @@ Superseded by [CLAIM-1270](CLAIM-1270.md) at the owner's word on duplicates
 (2026-11-24). The two state one proposition. That entry, from A16, came
 first and carries the separating case; this one's six probes are now listed
 there. The wording is the assistant's (Claude, in this session).
+
+## Note of 2026-12-07: out of governance-of-becoming again
+
+The membership sweep of 2026-12-07 (dmarx/nucleation#994) put this entry back
+in governance-of-becoming. It counted the citation in Article 3's apparatus,
+§1 and §5. That passage names this entry only to say that CLAIM-1270
+supersedes it and "carries its six probes". It draws nothing from this
+entry, and the successor is a member. Under ADR-tmpwc5v5 as revised on
+2026-12-07, a citation of a Superseded entry passes to its successor, so
+this entry leaves the work, as at its version 3. The note is the
+assistant's (Claude, in this session).
