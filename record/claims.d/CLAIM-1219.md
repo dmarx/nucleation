@@ -167,9 +167,9 @@ there. The wording is the assistant's (Claude, in this session).
 
 The membership sweep of 2026-12-07 (dmarx/nucleation#994) put this entry back
 in governance-of-becoming. It counted the citation in Article 3's apparatus,
-§1 and §5. That passage names this entry only to say that CLAIM-1270
+§1 and §5. That passage names this entry only to say that [CLAIM-1270](CLAIM-1270.md)
 supersedes it and "carries its six probes". It draws nothing from this
-entry, and the successor is a member. Under ADR-tmpwc5v5 as revised on
+entry, and the successor is a member. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on
 2026-12-07, a citation of a Superseded entry passes to its successor, so
 this entry leaves the work, as at its version 3. The note is the
 assistant's (Claude, in this session).

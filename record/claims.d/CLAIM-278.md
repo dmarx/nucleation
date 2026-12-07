@@ -183,8 +183,8 @@ This objection says the lab's evidence does not yet tell the shared-organization
 
 ## Note of 2026-12-07: out of self-as-recursive-ecology, which its successor holds
 
-Re-read at the owner's request under ADR-tmpwc5v5 as revised on 2026-12-07 (a
-citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-13 cites it as A7 §14's generality objection; its text moved unchanged into ARG-036 (ADR-061). The passage
-draws on nothing that ARG-036 does not hold, and ARG-036 is a member of self-as-recursive-ecology, so
+Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-13 cites it as A7 §14's generality objection; its text moved unchanged into [ARG-036](../arguments.d/ARG-036.md) ([ADR-061](../decisions.d/ADR-061.md)). The passage
+draws on nothing that [ARG-036](../arguments.d/ARG-036.md) does not hold, and [ARG-036](../arguments.d/ARG-036.md) is a member of self-as-recursive-ecology, so
 this entry leaves the work. The note is the assistant's (Claude, in this
 session).

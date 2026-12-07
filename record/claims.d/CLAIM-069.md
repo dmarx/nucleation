@@ -85,8 +85,8 @@ This claim reads a source and says the manuscript leans on the 2016 paper for a 
 
 ## Note of 2026-12-07: out of what-survives-translation, which its successor holds
 
-Re-read at the owner's request under ADR-tmpwc5v5 as revised on 2026-12-07 (a
-citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 cites it for Contextuality-by-Default's 2016 criterion; its text moved unchanged into ARG-022 (ADR-061). The passage
-draws on nothing that ARG-022 does not hold, and ARG-022 is a member of what-survives-translation, so
+Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 cites it for Contextuality-by-Default's 2016 criterion; its text moved unchanged into [ARG-022](../arguments.d/ARG-022.md) ([ADR-061](../decisions.d/ADR-061.md)). The passage
+draws on nothing that [ARG-022](../arguments.d/ARG-022.md) does not hold, and [ARG-022](../arguments.d/ARG-022.md) is a member of what-survives-translation, so
 this entry leaves the work. The note is the assistant's (Claude, in this
 session).

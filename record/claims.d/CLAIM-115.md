@@ -179,8 +179,8 @@ restatement.
 
 ## Note of 2026-12-07: out of what-survives-translation, which its successor holds
 
-Re-read at the owner's request under ADR-tmpwc5v5 as revised on 2026-12-07 (a
-citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 names it the work's central thesis; CLAIM-220 is the record's restatement of that thesis, indexed to named receivers, by the owner's delegated ruling of 2026-10-29. The passage
-draws on nothing that CLAIM-220 does not hold, and CLAIM-220 is a member of what-survives-translation, so
+Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-09 names it the work's central thesis; [CLAIM-220](CLAIM-220.md) is the record's restatement of that thesis, indexed to named receivers, by the owner's delegated ruling of 2026-10-29. The passage
+draws on nothing that [CLAIM-220](CLAIM-220.md) does not hold, and [CLAIM-220](CLAIM-220.md) is a member of what-survives-translation, so
 this entry leaves the work. The note is the assistant's (Claude, in this
 session).
