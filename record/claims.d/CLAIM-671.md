@@ -1,6 +1,6 @@
 ---
 number: 671
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpwn3wr
 title: 'Imposed vulnerability strengthens responsibility'
@@ -10,7 +10,7 @@ statement: >-
   that vulnerability grounds special obligations under an independently
   justified principle, the transformation can strengthen that agent's
   responsibilities toward the constituent
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-11-12'
@@ -77,6 +77,13 @@ history:
   date: '2026-11-28'
   note: >-
     Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+- version: 10
+  date: '2026-12-07'
+  note: >-
+    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"): one of the four premises that held entries of the
+    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    Active.
 role: supposed
 warrant: interpretive
 defeated_if: >-

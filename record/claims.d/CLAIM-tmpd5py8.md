@@ -1,5 +1,5 @@
 ---
-status: Proposed
+status: Active
 title: 'Dependence can raise an organization''s responsibilities to its constituents while lowering their power to hold it to them'
 statement: >-
   As an organization makes its constituents more dependent on it, their
@@ -10,7 +10,14 @@ statement: >-
   reasons weaken, and an organization that develops no answerability
   commensurate with its growing responsibilities widens the gap between
   what its constituents are owed and what they can enforce
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Its premise CLAIM-671 and CLAIM-690 was promoted by the owner on
+    2026-12-07, so under ADR-tmpt3it7, now adopted, the filer files it
+    Active. Status Proposed → Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -38,13 +45,13 @@ uses:
 summary: >-
   A55 §5 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   turns added 2026-12-07), "our dependency–responsibility inversion", first
-  drawn in A43 and A46 of the same exchange from [CLAIM-671](CLAIM-671.md) and [CLAIM-690](CLAIM-690.md);
-  the curation entry of 2026-12-06 noted that its "enforceability falls"
-  half was not held. It is filed now that A55 makes it a step of the
-  synthesis. The wording is A's (ChatGPT, at A43, A46 and A55 of the
-  exchange "Contemporary Advertising Ecosystem"); adopting it is the owner's
-  call. Filed Proposed under [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md): its premises [CLAIM-671](CLAIM-671.md) and
-  [CLAIM-690](CLAIM-690.md) are Proposed.
+  drawn in A43 and A46 of the same exchange from [CLAIM-671](CLAIM-671.md)
+  and [CLAIM-690](CLAIM-690.md); the curation entry of 2026-12-06 noted that
+  its "enforceability falls" half was not held. It is filed now that A55
+  makes it a step of the synthesis. The wording is A's (ChatGPT, at A43, A46
+  and A55 of the exchange "Contemporary Advertising Ecosystem"). Filed
+  Proposed under ADR-tmpt3it7 while a premise was Proposed; Active once the
+  owner promoted it on 2026-12-07.
 ---
 <!-- inactive-ok-file: CLAIM-671 CLAIM-690 TERM-tmpt6ba3 CLAIM-722 — Proposed; the two halves' claims and the remedy term -->
 

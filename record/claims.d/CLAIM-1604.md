@@ -1,6 +1,6 @@
 ---
 number: 1604
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpf62fr
 title: 'Alignment is the maintenance of just cooperation through organizational development'
@@ -13,7 +13,15 @@ statement: >-
   intelligence, effective cooperation, justice and alignment are distinct
   achievements, and an arrangement just at present can develop into one
   that is not
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"): one of the four premises that held entries of the
+    filing of 2026-12-07 at Proposed under ADR-tmpt3it7. Status Proposed →
+    Active.
 role: thesis
 warrant: interpretive
 defeated_if: >-

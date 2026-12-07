@@ -1,7 +1,14 @@
 ---
-status: Proposed
+status: Active
 title: 'File an entry Active when the filer holds it and its premises are in force; Proposed marks doubt'
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Adopted by the owner on 2026-12-07 ("adopt ADR-tmpt3it7 and promote
+    the four premises"). Status Proposed → Active. ADR-068's sixth
+    invariant is amended in the same change.
 tags:
 - record
 date: '2026-12-07'
