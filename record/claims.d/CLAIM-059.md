@@ -3,20 +3,20 @@ number: 59
 status: Proposed
 status_note: >-
   On 2026-10-29: Two things. The contracting regime in the title is
-  CLAIM-068's attraction toward conventions, which is Proposed and now a
+  [CLAIM-068](CLAIM-068.md)'s attraction toward conventions, which is Proposed and now a
   premise. And the record assigns no condition to any regime. The defeat
-  condition meets CLAIM-208's point, that the regime waits on a metric
+  condition meets [CLAIM-208](CLAIM-208.md)'s point, that the regime waits on a metric
   chosen afterwards, by fixing the metric in advance, but no metric is
   fixed and no condition is assigned, so the test it names has nothing
   yet to test. It moves when a metric and an assignment of conditions to
-  regimes are filed, or when CLAIM-068 is promoted.
+  regimes are filed, or when [CLAIM-068](CLAIM-068.md) is promoted.
 
-  On 2026-11-20: The moves the worklist names were checked. CLAIM-068
-  was not revised in substance and stays Proposed, behind CLAIM-090;
-  CLAIM-208's version 3 only gives this claim's restated condition in a
+  On 2026-11-20: The moves the worklist names were checked. [CLAIM-068](CLAIM-068.md)
+  was not revised in substance and stays Proposed, behind [CLAIM-090](CLAIM-090.md);
+  [CLAIM-208](CLAIM-208.md)'s version 3 only gives this claim's restated condition in a
   note. No metric is fixed in advance and no condition is assigned to a
   regime, so the test the defeat condition names still has nothing to
-  test (LEAD-174).
+  test ([LEAD-174](../leads.d/LEAD-174.md)).
 formerly:
 - CLAIM-tmph3w8f
 title: 'Reconstruction chains fall into three regimes'

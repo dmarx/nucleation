@@ -3,10 +3,10 @@ number: 87
 status: Proposed
 status_note: >-
   On 2026-10-30: The first clause is a prevalence, "often", and no
-  text→image→text chain has been run: CASE-009 is stipulated, and
-  CASE-062's documented gains are on content probes, not on the
+  text→image→text chain has been run: [CASE-009](../cases.d/CASE-009.md) is stipulated, and
+  [CASE-062](../cases.d/CASE-062.md)'s documented gains are on content probes, not on the
   interpersonal relation. The defeat condition's margin and rate are
-  still not fixed (CLAIM-238), so even a chain that was run could not
+  still not fixed ([CLAIM-238](CLAIM-238.md)), so even a chain that was run could not
   yet meet or miss it.
 formerly:
 - CLAIM-tmpovy47

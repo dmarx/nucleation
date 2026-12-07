@@ -5,23 +5,23 @@ status_note: >-
   On 2026-10-30: The second half of its defeat condition is missing a
   result: no population model shows operators bound by the two
   conditions delegating, or delegating to aligned others rather than at
-  random. CLAIM-375 shows the incentive exists under one hop. Beyond one
-  hop, CLAIM-502 keeps the first condition exactly, but the incentive is
+  random. [CLAIM-375](CLAIM-375.md) shows the incentive exists under one hop. Beyond one
+  hop, [CLAIM-502](CLAIM-502.md) keeps the first condition exactly, but the incentive is
   not guaranteed there. Raising a grant to an ally nearer than the
   decision moved the decision toward the granting operator in 1,772 of
   2,141 trials (p19/claim282_loo.py, C6b).
 
-  On 2026-11-06: Rechecked after the ADR-070 vocabulary revisions of
-  CLAIM-375 and CLAIM-502 (2026-11-04), which change no content. Still
+  On 2026-11-06: Rechecked after the [ADR-070](../decisions.d/ADR-070.md) vocabulary revisions of
+  [CLAIM-375](CLAIM-375.md) and [CLAIM-502](CLAIM-502.md) (2026-11-04), which change no content. Still
   missing: a population model in which operators bound by the two
   conditions delegate, and delegate to aligned others rather than at
   random.
 
   On 2026-11-23: The population model has been run, and it reproduces
-  (CASE-420, CLAIM- tmpdpnid). Bound operators delegated their whole
+  ([CASE-420](../cases.d/CASE-420.md), CLAIM- tmpdpnid). Bound operators delegated their whole
   budget, all of it to their own side, so neither disjunct of the defeat
   condition is met. What remains is the owner's choice between
-  CLAIM-1147's readings of 'aligned others'. On Reading A (one's own
+  [CLAIM-1147](CLAIM-1147.md)'s readings of 'aligned others'. On Reading A (one's own
   side of the decision) the claim goes Active. On Reading B (nearest in
   policy) operators chose their side's extremes and not its nearest
   members, so the claim needs a narrower decision rule or a cost on

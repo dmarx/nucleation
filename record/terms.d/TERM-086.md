@@ -2,13 +2,13 @@
 number: 86
 status: Proposed
 status_note: >-
-  On 2026-11-06: The two entries that use it name no mode: CLAIM-514
+  On 2026-11-06: The two entries that use it name no mode: [CLAIM-514](../claims.d/CLAIM-514.md)
   calls producing, maintaining and revising world-modeling capabilities
   "further achievements" without saying which mode each is, and
-  CLAIM-545 cites only A26's line that freedom is an organizational
+  [CLAIM-545](../claims.d/CLAIM-545.md) cites only A26's line that freedom is an organizational
   achievement, with no target or mode. And the definition does not say
   whether revising a capacity is its reproductive mode, which includes
-  "adapting the relations the capacity depends on", or, as QUESTION-362
+  "adapting the relations the capacity depends on", or, as [QUESTION-362](../questions.d/QUESTION-362.md)
   says of a modeling repertoire, "a fourth thing, distinct from
   reproduction".
 formerly:

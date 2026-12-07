@@ -2,7 +2,7 @@
 number: 117
 status: Proposed
 status_note: >-
-  On 2026-10-29: It rests on CLAIM-052, which is Proposed. No study has
+  On 2026-10-29: It rests on [CLAIM-052](CLAIM-052.md), which is Proposed. No study has
   yet tested its defeat condition: whether, among renderings matched on
   static judgement distributions, observed order effects add to the
   prediction of receivers' fidelity verdicts.

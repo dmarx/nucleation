@@ -3,8 +3,8 @@ number: 76
 status: Proposed
 status_note: >-
   On 2026-10-29: No cross-modal chain has been run against a text-only
-  chain of the same length (CASE-009 is a design), so the defeat
-  condition is untested. Tushnet's legal cases (NOTE-1016) show
+  chain of the same length ([CASE-009](../cases.d/CASE-009.md) is a design), so the defeat
+  condition is untested. Tushnet's legal cases ([NOTE-1016](../notes.d/NOTE-1016.md)) show
   describers adding to images, not that cross-modal chains add more
   relations than text-only ones.
 formerly:

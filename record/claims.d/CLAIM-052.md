@@ -3,10 +3,10 @@ number: 52
 status: Proposed
 status_note: >-
   On 2026-10-29: The record holds no observation of framing-order
-  effects on pragmatic judgements: CASE-021 and the manuscript's Case
+  effects on pragmatic judgements: [CASE-021](../cases.d/CASE-021.md) and the manuscript's Case
   II, which would test the defeat condition, have not been run. The
   nearest held result, question-order effects in the Pew surveys
-  (THEORY-166), concerns the order of survey questions, not of framing
+  ([THEORY-166](../theory.d/THEORY-166.md)), concerns the order of survey questions, not of framing
   prompts, and does not show that framing operations in general fail to
   commute.
 formerly:

@@ -3,10 +3,10 @@ number: 1262
 status: Proposed
 status_note: >-
   On 2026-11-29: Its ground, the SRE workbook's Alerting on SLOs
-  (LIT-3216), is Deferred and no NOTE reads it, so how burn-rate
+  ([LIT-3216](../literature.d/LIT-3216.md)), is Deferred and no NOTE reads it, so how burn-rate
   alerting ranks discrepancies in practice rests on a table checked but
   not on a reading. Nothing in the record argues from the claim yet:
-  CLAIM-1493 complements it, and CLAIM-1437 and CLAIM-1465 cite it as an
+  [CLAIM-1493](CLAIM-1493.md) complements it, and [CLAIM-1437](CLAIM-1437.md) and [CLAIM-1465](CLAIM-1465.md) cite it as an
   example.
 formerly:
 - CLAIM-tmpcet1g

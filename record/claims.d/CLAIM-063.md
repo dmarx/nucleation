@@ -2,16 +2,16 @@
 number: 63
 status: Proposed
 status_note: >-
-  On 2026-10-28: The fourth status review (ADR-057) took this claim
-  because ARG-006, which concludes it, is a sound argument: its
-  inference is Active and its one premise, CLAIM-373, is Active. The
+  On 2026-10-28: The fourth status review ([ADR-057](../decisions.d/ADR-057.md)) took this claim
+  because [ARG-006](../arguments.d/ARG-006.md), which concludes it, is a sound argument: its
+  inference is Active and its one premise, [CLAIM-373](CLAIM-373.md), is Active. The
   claim stays Proposed, because the inference carries less than the
   claim says, and the record already says where:
 
-  - **CLAIM-011 (Active)** limits the result to Φ's image. Preserving
+  - **[CLAIM-011](CLAIM-011.md) (Active)** limits the result to Φ's image. Preserving
   Φ's image of a commutator does not establish preservation of the whole
-  commutator structure unless Φ is informative enough. - **CLAIM-253
-  (Active)** is a live objection, and it undercuts ARG-006. The
+  commutator structure unless Φ is informative enough. - **[CLAIM-253](CLAIM-253.md)
+  (Active)** is a live objection, and it undercuts [ARG-006](../arguments.d/ARG-006.md). The
   intertwining defects are defined on interpretive-state spaces and are
   not identified from judgement data. The identity reaches *observed*
   order effects only with a readout-intertwining defect, O′Φ − O, which
@@ -26,7 +26,7 @@ status_note: >-
 
   On 2026-10-29: No study has measured the order effects of different
   renderings of the same sources under one outcome correspondence fixed
-  across items. CASE-065's two administrations change language and
+  across items. [CASE-065](../cases.d/CASE-065.md)'s two administrations change language and
   readership together, and report correlations rather than response
   distributions, so no ε can be computed from them.
 
@@ -34,12 +34,12 @@ status_note: >-
   note of 2026-10-29, cited as open --> Still no study of the order
   effects of different renderings of the same sources under one outcome
   correspondence fixed across items, which is what the defeat condition
-  tests; CLAIM-638, filed since the note of 2026-10-29, sharpens the
-  bound such a study would test against and measures nothing. ARG-006 is
-  sound and stays Active: its held undercutters, CLAIM-011 and
-  CLAIM-253, say what its inference does not carry (Φ's image only;
+  tests; [CLAIM-638](CLAIM-638.md), filed since the note of 2026-10-29, sharpens the
+  bound such a study would test against and measures nothing. [ARG-006](../arguments.d/ARG-006.md) is
+  sound and stays Active: its held undercutters, [CLAIM-011](CLAIM-011.md) and
+  [CLAIM-253](CLAIM-253.md), say what its inference does not carry (Φ's image only;
   observed order effects only with a readout defect), so the gap between
-  it and this title is written in, not a reason to promote (ADR-059).
+  it and this title is written in, not a reason to promote ([ADR-059](../decisions.d/ADR-059.md)).
 formerly:
 - CLAIM-tmphq3fu
 title: 'Intertwining transports preserve commutators'

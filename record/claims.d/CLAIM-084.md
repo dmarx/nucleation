@@ -2,7 +2,7 @@
 number: 84
 status: Proposed
 status_note: >-
-  On 2026-10-29: It has had no evidence of its own since ARG-039 was
+  On 2026-10-29: It has had no evidence of its own since [ARG-039](../arguments.d/ARG-039.md) was
   Rejected, and no validated footing measure exists to test the defeat
   condition.
 formerly:

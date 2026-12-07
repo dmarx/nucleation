@@ -4,9 +4,9 @@ status: Proposed
 status_note: >-
   On 2026-10-30: No fidelity profile has been measured for any compared
   pair of transports on any task. Only D_obs has a formula
-  (QUESTION-005), and whether components move together is QUESTION-013,
+  ([QUESTION-005](../questions.d/QUESTION-005.md)), and whether components move together is [QUESTION-013](../questions.d/QUESTION-013.md),
   so whether trade-offs occur at all, the first branch of the defeat
-  condition, has no observation. The order-theoretic part is CLAIM-371
+  condition, has no observation. The order-theoretic part is [CLAIM-371](CLAIM-371.md)
   and is Active.
 formerly:
 - CLAIM-tmp0d575

@@ -2,17 +2,17 @@
 number: 337
 status: Proposed
 status_note: >-
-  On 2026-10-29: Its grounds THEORY-662 and THEORY-564 are Proposed: no
+  On 2026-10-29: Its grounds [THEORY-662](../theory.d/THEORY-662.md) and [THEORY-564](../theory.d/THEORY-564.md) are Proposed: no
   fitted test of Brouillet and Friston's fluency inference, and Smith et
   al.'s structure learning is one simulation. It also grounds on
-  THEORY-577, Proposed, but uses only that reading's first clause, that
+  [THEORY-577](../theory.d/THEORY-577.md), Proposed, but uses only that reading's first clause, that
   problem reports are behaviour.
 
-  On 2026-11-06: Rechecked after the unread grounds of CLAIM-162 and
-  CLAIM-541 were removed (2026-10-30, 2026-11-06), CLAIM-358's
+  On 2026-11-06: Rechecked after the unread grounds of [CLAIM-162](CLAIM-162.md) and
+  [CLAIM-541](CLAIM-541.md) were removed (2026-10-30, 2026-11-06), [CLAIM-358](CLAIM-358.md)'s
   vocabulary revision (2026-11-04), and the reading of Gershman, Blei
-  and Niv (LIT-2011, 2026-11-04). None touches its grounds: THEORY-662
-  and THEORY-564 are still Proposed, for want of a fitted test of
+  and Niv ([LIT-2011](../literature.d/LIT-2011.md), 2026-11-04). None touches its grounds: [THEORY-662](../theory.d/THEORY-662.md)
+  and [THEORY-564](../theory.d/THEORY-564.md) are still Proposed, for want of a fitted test of
   fluency inference and for resting on one simulation of structure
   learning.
 formerly:

@@ -4,7 +4,7 @@ status: Proposed
 status_note: >-
   On 2026-10-30: The defeat condition's second branch appears met for
   the manuscript's experiments. There every framing is an assigned do(I)
-  (CLAIM-130), do(I = a) equals conditioning on I = a (the note of
+  ([CLAIM-130](CLAIM-130.md)), do(I = a) equals conditioning on I = a (the note of
   2026-10-10), and with I in every context the compatibility, signalling
   and contextuality verdicts equal the per-a verdicts (checked on the
   4-cycle at the status review of 2026-10-30). What the do-index still

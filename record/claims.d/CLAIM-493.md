@@ -2,7 +2,7 @@
 number: 493
 status: Proposed
 status_note: >-
-  On 2026-10-30: Its premise THEORY-1114 is Proposed: no study that
+  On 2026-10-30: Its premise [THEORY-1114](../theory.d/THEORY-1114.md) is Proposed: no study that
   varies only the comparative frame and measures who is judged typical
   has been read, and the two primary studies the record names are
   Unavailable. Neither step is tested in a fanbase: no measurement shows

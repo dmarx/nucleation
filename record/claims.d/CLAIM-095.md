@@ -2,9 +2,9 @@
 number: 95
 status: Proposed
 status_note: >-
-  On 2026-10-30: CLAIM-085, Active, states the limit the defeat
+  On 2026-10-30: [CLAIM-085](CLAIM-085.md), Active, states the limit the defeat
   condition names as its example: a framing effect in one model does not
-  generalize to human interpreters. CLAIM-238 and CASE-029 show that the
+  generalize to human interpreters. [CLAIM-238](CLAIM-238.md) and [CASE-029](../cases.d/CASE-029.md) show that the
   sweep this rule drove removed predefined decision rules that were not
   hedges. It needs a ruling on whether a precise scope statement counts
   as a definition, which leaves the claim standing, or as an explicit

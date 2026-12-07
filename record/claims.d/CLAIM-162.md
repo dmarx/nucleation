@@ -2,19 +2,19 @@
 number: 162
 status: Proposed
 status_note: >-
-  On 2026-10-29: Two premises are not held: CLAIM-169, which waits on
-  THEORY-067's mechanism; and, of THEORY-070, promote_when (1), a fit in
+  On 2026-10-29: Two premises are not held: [CLAIM-169](CLAIM-169.md), which waits on
+  [THEORY-067](../theory.d/THEORY-067.md)'s mechanism; and, of [THEORY-070](../theory.d/THEORY-070.md), promote_when (1), a fit in
   which control intensity falls with its cost. The claim explains
   effortlessness by the intrinsic cost of override going unpaid, not by
-  dACC's place as specifier, so THEORY-1110's proposal would not carry
+  dACC's place as specifier, so [THEORY-1110](../theory.d/THEORY-1110.md)'s proposal would not carry
   it. No choice probe or reversal measure taken during a flow episode,
   which its defeat condition asks for, is in the record.
 
   On 2026-11-23: The wait of 2026-10-29 stands. The works read since for
-  LEAD-078 (LIT-3113, LIT-3114, LIT-916) bear on bundling and
-  mindfulness and leave CLAIM-169 Proposed; THEORY-070 is still
-  Proposed, its promote_when (1) having only a candidate fit (CASE-382,
-  CLAIM-981) on a revealed-choice measure, not the accumulator parameter
+  [LEAD-078](../leads.d/LEAD-078.md) ([LIT-3113](../literature.d/LIT-3113.md), [LIT-3114](../literature.d/LIT-3114.md), [LIT-916](../literature.d/LIT-916.md)) bear on bundling and
+  mindfulness and leave [CLAIM-169](CLAIM-169.md) Proposed; [THEORY-070](../theory.d/THEORY-070.md) is still
+  Proposed, its promote_when (1) having only a candidate fit ([CASE-382](../cases.d/CASE-382.md),
+  [CLAIM-981](CLAIM-981.md)) on a revealed-choice measure, not the accumulator parameter
   it names. No choice probe within a flow episode is in the record.
 formerly:
 - CLAIM-tmpf301t

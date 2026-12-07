@@ -6,7 +6,7 @@ status_note: >-
   note of 2026-10-22 found the third disjunct of its defeat condition
   live: habitus and transposable schemas may explain the same
   transitions, and no model in the record out-predicts them at matched
-  complexity, which is the critical question ARG-025 fails. The same
+  complexity, which is the critical question [ARG-025](../arguments.d/ARG-025.md) fails. The same
   note found it citing Swidler and Wacquant, who disagree, for sense 2,
   and the claim has not said which it means.
 
@@ -14,9 +14,9 @@ status_note: >-
   competitor argument, unchanged --> The third disjunct of the defeat
   condition is still live: habitus and transposable schemas may explain
   the same transitions, and no model in the record out-predicts them at
-  matched complexity, the third grade ARG-025 does not meet. Checked
-  since the note of 2026-10-30: CLAIM-421's revisions (promoted on
-  2026-10-30; bears on QUESTION-257 since 2026-11-11) add a kind of
+  matched complexity, the third grade [ARG-025](../arguments.d/ARG-025.md) does not meet. Checked
+  since the note of 2026-10-30: [CLAIM-421](CLAIM-421.md)'s revisions (promoted on
+  2026-10-30; bears on [QUESTION-257](../questions.d/QUESTION-257.md) since 2026-11-11) add a kind of
   interruption to the perspective vocabulary and no comparison with the
   competitors, and A52 §16 (note of 2026-11-07) concedes the competitor
   without out-predicting it. The other point that note named, which of

@@ -4,13 +4,13 @@ status: Proposed
 status_note: >-
   On 2026-10-30: The defeat condition still cannot tell this claim from
   its rivals. Version 3 fixed a margin and a power before the data
-  (CLAIM-238), a named population of judges (CLAIM-226) and one outcome
-  correspondence across items (CLAIM-207), but it still sets the
+  ([CLAIM-238](CLAIM-238.md)), a named population of judges ([CLAIM-226](CLAIM-226.md)) and one outcome
+  correspondence across items ([CLAIM-207](CLAIM-207.md)), but it still sets the
   distance only against embedding or propositional similarity. Two
   rivals the record holds, Nida's dynamic equivalence and a proposition
-  with its illocutionary force, also predict a pass (CLAIM-233, narrowed
+  with its illocutionary force, also predict a pass ([CLAIM-233](CLAIM-233.md), narrowed
   on 2026-10-30), and so does Gutt's interpretive resemblance
-  (CLAIM-501, Active). CLAIM-244 (Proposed, unanswered) objects that the
+  ([CLAIM-501](CLAIM-501.md), Active). [CLAIM-244](CLAIM-244.md) (Proposed, unanswered) objects that the
   condition takes a task-free holistic judgement as ground truth.
   Restating it is put to the owner, with the other defeat conditions
   queued for restatement.

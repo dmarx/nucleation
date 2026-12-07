@@ -2,8 +2,8 @@
 number: 111
 status: Proposed
 status_note: >-
-  On 2026-10-30: It offers an answer to QUESTION-021, which is Open with
-  two rival offered answers, CLAIM-137 and CLAIM-151, both Proposed.
+  On 2026-10-30: It offers an answer to [QUESTION-021](../questions.d/QUESTION-021.md), which is Open with
+  two rival offered answers, [CLAIM-137](CLAIM-137.md) and [CLAIM-151](CLAIM-151.md), both Proposed.
   Promoting it would answer that question, which needs a showing that
   the distribution criterion predicts faithfulness judgements better
   than one act or a family of realizations does. The comparison in its

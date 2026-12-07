@@ -4,7 +4,7 @@ status: Proposed
 status_note: >-
   On 2026-10-29: Its defeat condition counts changes beyond sampling
   error, which needs a signalling estimator with bias correction and a
-  stated sampling error, and CLAIM-235 finds none in the line. CASE-053
+  stated sampling error, and [CLAIM-235](CLAIM-235.md) finds none in the line. [CASE-053](../cases.d/CASE-053.md)
   documents that no adequately powered CbD test on pragmatic judgements
   has been run.
 formerly:

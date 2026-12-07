@@ -2,12 +2,12 @@
 number: 170
 status: Proposed
 status_note: >-
-  On 2026-10-29: CLAIM-168 is unanswered in the part that bears on this
-  claim. CLAIM-174 turns the circle into a fixed-point condition, but it
+  On 2026-10-29: [CLAIM-168](CLAIM-168.md) is unanswered in the part that bears on this
+  claim. [CLAIM-174](CLAIM-174.md) turns the circle into a fixed-point condition, but it
   says itself that whether a fixed level and target can have several
   self-consistent factorizations is the objection's open part, and
   several that disagree on which regimes each will-organization governs
-  is this claim's `defeated_if`. CLAIM-174 is also Proposed, so even
+  is this claim's `defeated_if`. [CLAIM-174](CLAIM-174.md) is also Proposed, so even
   that reply is not held.
 formerly:
 - CLAIM-tmptd6s2

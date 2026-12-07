@@ -3,9 +3,9 @@ number: 91
 status: Proposed
 status_note: >-
   On 2026-10-29: No reader evidence that a compensating rendering keeps
-  stance and force better than one that keeps the wording. CASE-018 is
-  invented (ARG-013, Rejected), and CASE-066's judgements are the
-  translators' and Tolstoy's. The reader test CASE-066 sketches, Russian
+  stance and force better than one that keeps the wording. [CASE-018](../cases.d/CASE-018.md) is
+  invented ([ARG-013](../arguments.d/ARG-013.md), Rejected), and [CASE-066](../cases.d/CASE-066.md)'s judgements are the
+  translators' and Tolstoy's. The reader test [CASE-066](../cases.d/CASE-066.md) sketches, Russian
   readers as the reference against four English versions, would meet or
   defeat the claim.
 formerly:
