@@ -88,7 +88,7 @@ works:
 ---
 <!-- inactive-ok-file: THEORY-2137 THEORY-2141 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-780 CLAIM-770 CLAIM-772 — Proposed; filed in this contribution or the one it builds on -->
-<!-- inactive-ok-file: CLAIM-478 CLAIM-157 THEORY-1558 THEORY-1429 CLAIM-762 SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 LIT-1638 — Proposed or Unfetched; the claims and readings this joins -->
+<!-- inactive-ok-file: CLAIM-157 THEORY-1558 THEORY-1429 CLAIM-762 SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 LIT-1638 — Proposed or Unfetched; the claims and readings this joins -->
 
 # CLAIM-781: Rate ratios close levels and space the tree
 

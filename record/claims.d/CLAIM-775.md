@@ -78,7 +78,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: LIT-3032 THEORY-2170 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: THEORY-2133 THEORY-2135 THEORY-2138 THEORY-2134 THEORY-2139 THEORY-212 — Proposed; readings this claim now rests on -->
-<!-- inactive-ok-file: CLAIM-478 CLAIM-781 THEORY-813 THEORY-2077 CLAIM-774 CLAIM-780 — Proposed or Deferred; the claims this applies and the works it rests on until read -->
+<!-- inactive-ok-file: CLAIM-781 THEORY-813 THEORY-2077 CLAIM-774 CLAIM-780 — Proposed or Deferred; the claims this applies and the works it rests on until read -->
 
 # CLAIM-775: Parameterization allocates rates among modules
 

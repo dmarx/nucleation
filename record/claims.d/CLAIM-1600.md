@@ -44,7 +44,6 @@ summary: >-
   A34 of the exchange "Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; rate differences make structure, cited with its standing -->
 
 # CLAIM-1600: An obstruction is individuated by a generating relation that outlasts its manifestations
 

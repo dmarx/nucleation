@@ -39,7 +39,6 @@ summary: >-
   of slow modes in the Mori limit, so the gap "might not exist at all"
   outside sectors orthogonal to them.
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim the time-scale ratio bears on -->
 
 # THEORY-1343: Weak noise makes near-conserved Q slowest mode
 

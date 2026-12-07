@@ -63,7 +63,6 @@ summary: >-
   the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1161 CLAIM-1094 — new; the leaned-to alternative and the symmetry ruling filed with this claim for LEAD-195 -->
-<!-- inactive-ok-file: CLAIM-477 — Proposed; the frame this objects to -->
 
 # CLAIM-1037: Constructor theory meets the second defeater
 

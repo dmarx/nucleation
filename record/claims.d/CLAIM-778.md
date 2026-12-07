@@ -84,7 +84,7 @@ uses:
 <!-- inactive-ok-file: CLAIM-1721 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CASE-307 CLAIM-864 CLAIM-863 — Proposed; LEAD-199's study of 2026-11-22 and its two readings -->
 <!-- inactive-ok-file: CLAIM-785 CLAIM-783 TERM-134 — Proposed; filed on 2026-11-21 -->
-<!-- inactive-ok-file: CLAIM-478 CLAIM-184 CLAIM-191 CLAIM-114 — Proposed; open, cited for what each holds -->
+<!-- inactive-ok-file: CLAIM-184 CLAIM-191 CLAIM-114 — Proposed; open, cited for what each holds -->
 <!-- inactive-ok-file: CLAIM-768 CLAIM-772 CLAIM-779 TERM-132 — Proposed; filed in this contribution of 2026-11-20 -->
 
 # CLAIM-778: An entry's local freedoms narrow like a prior

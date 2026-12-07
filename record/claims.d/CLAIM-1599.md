@@ -46,7 +46,7 @@ summary: >-
   drawn. A32 adopted it at once and A34 §5.4 refined it with three
   conditions; the refinement and the electricity example are A's.
 ---
-<!-- inactive-ok-file: CLAIM-478 CLAIM-778 — Proposed; the record's rate-difference account of individuation and the owner's earlier framing of development as narrowing by added constraints, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-778 — Proposed; the record's rate-difference account of individuation and the owner's earlier framing of development as narrowing by added constraints, cited with their standing -->
 
 # CLAIM-1599: A simple service becomes complex over a long enough horizon
 

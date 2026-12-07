@@ -51,7 +51,7 @@ works:
 - governance-of-possibility
 ---
 
-<!-- inactive-ok-file: CLAIM-184 CLAIM-478 CLAIM-758 CLAIM-1066 CLAIM-1104 SYNTHESIS-046 TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
+<!-- inactive-ok-file: CLAIM-184 CLAIM-758 CLAIM-1066 CLAIM-1104 SYNTHESIS-046 TERM-167 — Proposed; cited in this filing of 2026-11-22 (second share) -->
 
 # CLAIM-1144: Identity stability and adaptability are in tension
 

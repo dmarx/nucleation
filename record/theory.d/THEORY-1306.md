@@ -77,7 +77,7 @@ summary: >-
 bears_on:
 - QUESTION-440
 ---
-<!-- inactive-ok-file: CLAIM-478 THEORY-1558 — Proposed or new; the claims it bears on and the wide form that extends it, cited as open -->
+<!-- inactive-ok-file: THEORY-1558 — Proposed or new; the claims it bears on and the wide form that extends it, cited as open -->
 
 # THEORY-1306: Organizational levels split by rate asymmetry
 

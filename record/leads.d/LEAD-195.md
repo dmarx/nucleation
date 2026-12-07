@@ -23,8 +23,7 @@ advances:
 summary: >-
   Named in [CLAIM-477](../claims.d/CLAIM-477.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-477 — Proposed; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-478 CLAIM-1058 CLAIM-1088 ARG-220 — Proposed or new; the rate-difference claim and LEAD-094's rulings on its defeater (a), cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 ARG-220 — Proposed or new; the rate-difference claim and LEAD-094's rulings on its defeater (a), cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
 
 # LEAD-195: Rule on whether a symmetry or conservation law, or a possibility fact in Deutsch and Marletto's sense, counts as realizing a constraint

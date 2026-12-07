@@ -56,7 +56,6 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1088 THEORY-2276 ARG-220 THEORY-2291 — Proposed or new; filed with this claim for LEAD-094 -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim this defends and the claim on critical slowing it cites -->
 
 # CLAIM-1058: Ott–Antonsen does not meet the first defeater
 

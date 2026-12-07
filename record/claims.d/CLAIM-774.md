@@ -63,7 +63,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-2191 — Proposed; the reading of Lee et al. filed 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2136 THEORY-2139 — Proposed, Unfetched or new; filed in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-771 CLAIM-767 — Proposed; the claims on depth this note points to -->
-<!-- inactive-ok-file: CLAIM-781 CLAIM-478 THEORY-186 — Proposed, Deferred or Open; the work this applies and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-781 THEORY-186 — Proposed, Deferred or Open; the work this applies and the claims it bears on -->
 
 # CLAIM-774: Spectral descent learns weakest modes first
 

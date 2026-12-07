@@ -29,7 +29,7 @@ summary: >-
   T ~ Ω, only that it can from then on, nor anything about systems that
   are not chemical.
 ---
-<!-- inactive-ok-file: CLAIM-478 THEORY-1052 — Proposed; the claim and the reading whose window this instance sharpens, cited as open -->
+<!-- inactive-ok-file: THEORY-1052 — Proposed; the claim and the reading whose window this instance sharpens, cited as open -->
 
 # THEORY-1250: A chemostat emerges from a closed network
 

@@ -36,7 +36,7 @@ summary: 'A gap of the manuscript governance-of-possibility, §3.1 and §7.2 (GB
   session); adopting it is the owner''s call.'
 ---
 
-<!-- inactive-ok-file: CLAIM-730 CLAIM-478 — Proposed; what this would test -->
+<!-- inactive-ok-file: CLAIM-730 — Proposed; what this would test -->
 
 # LEAD-222: Measure, in one institution with a documented history of a governing rule and of the practice it governs, how fast the practice settles after the rule changes against how often the rule is revised, to test whether the rule is a slow variable in the sense of rate differences
 

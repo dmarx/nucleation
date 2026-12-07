@@ -27,7 +27,7 @@ summary: >-
   Named in [CLAIM-478](../claims.d/CLAIM-478.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 ARG-220 THEORY-2291 THEORY-2300 THEORY-2292 THEORY-2301 THEORY-2298 THEORY-2288 THEORY-2279 — Proposed or new; filed for this lead on 2026-11-22 -->
-<!-- inactive-ok-file: CLAIM-478 LIT-1638 LIT-1642 LIT-2254 LIT-2255 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: LIT-1638 LIT-1642 LIT-2254 LIT-2255 — Deferred, Proposed, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-094: Read the dynamics batch on scale separation and localized structure, with Ott and Antonsen's reduction as a candidate defeater
 

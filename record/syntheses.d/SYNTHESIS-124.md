@@ -92,7 +92,7 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: CASE-200 CLAIM-758 TERM-131 CLAIM-757 TERM-164 CLAIM-684 CLAIM-1108 THEORY-1073 CLAIM-478 SYNTHESIS-024 SYNTHESIS-027 SYNTHESIS-031 SYNTHESIS-105 SYNTHESIS-123 SYNTHESIS-121 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- inactive-ok-file: CASE-200 CLAIM-758 TERM-131 CLAIM-757 TERM-164 CLAIM-684 CLAIM-1108 THEORY-1073 SYNTHESIS-024 SYNTHESIS-027 SYNTHESIS-031 SYNTHESIS-105 SYNTHESIS-123 SYNTHESIS-121 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-124: Use-based budgets keep routes only if drilled
 

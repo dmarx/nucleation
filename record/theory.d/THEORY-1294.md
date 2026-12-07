@@ -42,7 +42,6 @@ summary: >-
 corroborates:
 - CLAIM-528
 ---
-<!-- inactive-ok-file: CLAIM-477 — Open or Proposed; cited as open -->
 
 # THEORY-1294: Constitution is inferred only abductively
 

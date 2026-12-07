@@ -41,7 +41,6 @@ summary: >-
   confirmed independently.
 ---
 <!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 — Proposed or new; the 2008 reading and the verdict filed from these -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim this reading was read against -->
 
 # THEORY-2276: Ott–Antonsen manifold attracts when Δ > 0
 

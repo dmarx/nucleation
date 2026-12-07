@@ -53,7 +53,7 @@ summary: >-
   not coupling. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: ARG-125 TERM-138 CLAIM-478 CLAIM-826 — Proposed, Rejected or new; the route this states the finding of, and its users -->
+<!-- inactive-ok-file: ARG-125 TERM-138 CLAIM-826 — Proposed, Rejected or new; the route this states the finding of, and its users -->
 
 # CLAIM-819: Short correlation is not near-decomposability
 

@@ -38,7 +38,6 @@ summary: >-
   no general condition. It bears on [CLAIM-478](../claims.d/CLAIM-478.md), whose constraints hold
   over a window between time scales.
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; neighbours cited as open -->
 
 # THEORY-1052: Rate tipping is failed time-scale separation
 

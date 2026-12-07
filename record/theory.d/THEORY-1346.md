@@ -40,7 +40,6 @@ summary: >-
 corroborates:
 - CLAIM-478
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim this reading corroborates, as an instance it does not need -->
 
 # THEORY-1346: LFP-size fields phase-lock spikes, not counts
 

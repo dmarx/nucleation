@@ -48,7 +48,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the reading this fills a gap in and the claim the gap matters for -->
 
 # CLAIM-1145: Ott–Antonsen invariance needs first harmonic only
 

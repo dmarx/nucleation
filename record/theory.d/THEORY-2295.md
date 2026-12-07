@@ -56,7 +56,6 @@ summary: >-
   independently.
 ---
 <!-- inactive-ok-file: THEORY-2276 CLAIM-1058 CLAIM-1088 — Proposed or new; the sequel's reading and the verdict filed from this one -->
-<!-- inactive-ok-file: CLAIM-478 — Proposed; the claim this reading was read against -->
 
 # THEORY-2295: Ott–Antonsen manifold reduces Kuramoto to ODEs
 
