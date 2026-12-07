@@ -103,6 +103,7 @@ summary: >-
   ontology.
 works:
 - atlas
+- hyperarticles
 ---
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim this was split from and the claim it complements -->
 <!-- inactive-ok-file: THEORY-1758 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
