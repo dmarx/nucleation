@@ -2,9 +2,9 @@
 number: 480
 formerly:
 - QUESTION-tmpea19q
-status: Open
+status: Answered
 title: 'When is answerability required of an authority or governing capability: under what conditions is justification owed, to whom, and why?'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-17'
@@ -18,6 +18,12 @@ history:
     Takes the line rightful-power first, as one of its root questions;
     its earlier lines (dependence-and-domination, organizational-
     normativity) are kept after it. No other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-739 and
+    CLAIM-1681 are Active from the same change (ADR-049).
 tags:
 - ethics
 - society-and-governance

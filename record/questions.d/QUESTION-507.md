@@ -1,10 +1,10 @@
 ---
 number: 507
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmp2hhlc
 title: 'Do systems near a dynamical transition, or with scale-free dynamics, have a distinctive computational capacity, or does nearness to the transition only redistribute a bounded capacity among kinds of computation, by task?'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-22'
@@ -21,6 +21,12 @@ history:
     unreachable LIT-2991: the sentence in point 1 calling the edge-of-chaos
     paper unread is replaced; what the reading adds is in the dated note.
     The question and its status are unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-809 is Active
+    from the same change (ADR-049).
 tags:
 - complex-systems
 - information-theory

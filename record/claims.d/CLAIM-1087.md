@@ -1,6 +1,6 @@
 ---
 number: 1087
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpep410
 title: 'Co-adapting standard converges to no target'
@@ -11,7 +11,7 @@ statement: >-
   fixed by their initial conditions and not by any independent target; a
   pull of the standard toward an independently grounded target makes that
   target the stable equilibrium
-version: 2
+version: 3
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -28,6 +28,14 @@ history:
     #918): carries gamed-evaluators as well, as proposed in the black-
     sheep sections of the line summaries, rechecked and checked against
     ADR-085. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 tags:
 - control-theory
 - society-and-governance
@@ -105,4 +113,5 @@ is to d, never consulted.
 
 ## Standing
 
-Proposed, in A's voice; demonstrated, as checked.
+Active since the promotion review of 2026-12-07, in A's voice;
+demonstrated, as checked.

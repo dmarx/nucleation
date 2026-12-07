@@ -1,6 +1,6 @@
 ---
 number: 1851
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpo6ipc
 title: 'New tech deepens racial hierarchies'
@@ -10,7 +10,16 @@ statement: >-
   older discriminatory systems, because designers encode social judgments
   into technical systems, including by default, and then treat the results
   as external to the design
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 source:
 - LIT-2603
 bounds:

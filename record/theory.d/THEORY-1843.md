@@ -1,6 +1,6 @@
 ---
 number: 1843
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpclnon
 title: 'Neoliberal power seduces rather than represses'
@@ -10,7 +10,16 @@ statement: >-
   making people dependent and each a self-exploiting entrepreneur, so that
   there is no one to resist and the subjugated do not experience themselves
   as subjugated
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 source:
 - LIT-2573
 bounds:

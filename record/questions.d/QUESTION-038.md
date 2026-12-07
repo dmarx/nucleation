@@ -1,10 +1,10 @@
 ---
 number: 38
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmpw6fmc
 title: 'What turns a structure that persists into an anchor that later structure can be built on?'
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-10-14'
@@ -19,6 +19,12 @@ history:
     A dated note: the exchange 'Alignment consequences brainstorm'
     (ChatGPT, 2026-11-26), A33 §5 and A34's H1 (see the note). No
     other change.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-182 is Active
+    from the same change (ADR-049).
 tags:
 - design-rationale
 - epistemology

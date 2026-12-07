@@ -1,6 +1,6 @@
 ---
 number: 1853
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpoxssh
 title: 'False needs let administration contain change'
@@ -11,7 +11,16 @@ statement: >-
   comfortable administration in which technology rather than terror
   integrates people, the apparatus's apparent impersonality veils the
   interests that organize it, and its administrators are enclosed by it too
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    13". It is a premise of entries a manuscript's argument works in, and
+    the review of the premises found nothing on the record against holding
+    it.
 source:
 - LIT-2560
 bounds:

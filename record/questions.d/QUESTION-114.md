@@ -1,13 +1,20 @@
 ---
 number: 114
-status: Open
+status: Answered
 formerly:
 - QUESTION-tmplg07t
 title: Is sorting a collection amortized search, and does physical database design,
   where a table is stored in one order and every further index is paid for in space
   and upkeep, give the joint cost
   model that the question on amortized retrieval lacks?
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-891 is Active
+    from the same change (ADR-049).
 tags:
 - information-retrieval
 - databases

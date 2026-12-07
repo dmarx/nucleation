@@ -2,9 +2,9 @@
 number: 478
 formerly:
 - QUESTION-tmp9oq97
-status: Open
+status: Answered
 title: 'Under what conditions should a capability be restricted, and who may restrict it?'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-11-18'
@@ -12,6 +12,12 @@ history:
     Takes the line rightful-power first, as one of its root questions;
     its earlier lines (dependence-and-domination, organizational-
     normativity) are kept after it. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Answered, at the owner's word in the promotion review of 2026-12-07:
+    "mark the eight questions Answered". Its answer CLAIM-737 is Active
+    from the same change (ADR-049).
 tags:
 - ethics
 - society-and-governance

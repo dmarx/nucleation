@@ -1,6 +1,6 @@
 ---
 number: 186
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpvc1pj
 title: 'Drift tracks arrival rate over anchoring rate'
@@ -9,7 +9,7 @@ statement: >-
   material arrives relative to how fast it is anchored, so a fast, prolific
   exchange branches, as a crystal grown far from equilibrium does, and a
   project memory stabilizes an argument by keeping anchoring up with arrival
-version: 6
+version: 7
 history:
 - version: 2
   date: '2026-10-11'
@@ -63,6 +63,14 @@ history:
     A dated note: CLAIM-777 models arrival against anchoring as a
     queue, and CLAIM-782 locates the rival. No change of status or
     title.
+- version: 7
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    652". A manuscript's argument works it in, or it is a premise of
+    entries that are, and the review found nothing on the record against
+    holding it. It answers QUESTION-037, set Answered in the same change.
 role: thesis
 warrant: interpretive
 defeated_if: >-
