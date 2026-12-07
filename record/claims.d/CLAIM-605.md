@@ -104,6 +104,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-756 CLAIM-758 — Proposed; cited in this filing of 2026-11-19 -->

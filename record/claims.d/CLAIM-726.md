@@ -39,6 +39,8 @@ date: '2026-11-17'
 line:
 - dependence-and-domination
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-445
 uses:

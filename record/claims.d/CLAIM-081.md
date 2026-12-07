@@ -58,6 +58,7 @@ date: '2026-10-08'
 line: pragmatic-transport
 works:
 - what-survives-translation
+- governance-of-becoming
 - from-obstruction-to-reorganization
 rests_on:
 - CLAIM-056

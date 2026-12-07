@@ -41,6 +41,8 @@ tags:
 date: '2026-10-27'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 grounds:
 - CASE-161
 complements:

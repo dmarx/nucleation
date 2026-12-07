@@ -78,6 +78,7 @@ summary: >-
   adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CASE-194 CASE-207 CLAIM-573 — Proposed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->

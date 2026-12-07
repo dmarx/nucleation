@@ -52,6 +52,7 @@ summary: >-
   state over time.
 works:
 - conditions-of-correction
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->

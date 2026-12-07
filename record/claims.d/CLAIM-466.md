@@ -94,6 +94,7 @@ works:
 - governance-of-possibility
 - hyperarticles
 - atlas
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-1544 — not in force; named in the line-hygiene history note as relation targets -->

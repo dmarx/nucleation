@@ -74,6 +74,7 @@ line:
 - distributed-agency
 - will-organization
 works:
+- governance-of-becoming
 - from-obstruction-to-reorganization
 rests_on:
 - CLAIM-282

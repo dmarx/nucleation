@@ -83,6 +83,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- governance-of-becoming
 objects_to:
 - CLAIM-710
 complements:

@@ -65,6 +65,7 @@ line:
 - organizational-affect
 - distributed-agency
 works:
+- governance-of-becoming
 - from-obstruction-to-reorganization
 uses:
 - TERM-077

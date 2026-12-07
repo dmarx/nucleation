@@ -40,6 +40,7 @@ date: '2026-10-13'
 line:
 - formal-apparatus
 works:
+- governance-of-becoming
 - from-obstruction-to-reorganization
 grounds:
 - CASE-017

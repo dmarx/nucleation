@@ -95,6 +95,7 @@ works:
 - capability-restraint-relational-freedom
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 complements:
 - CLAIM-624
 - CLAIM-619

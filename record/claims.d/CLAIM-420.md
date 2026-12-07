@@ -64,6 +64,7 @@ complements:
 works:
 - organization-of-perspective
 - character-that-changed-parties
+- governance-of-becoming
 uses:
 - TERM-084
 bears_on:

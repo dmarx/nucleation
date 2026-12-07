@@ -71,6 +71,8 @@ date: '2026-11-05'
 line:
 - transient-support
 - distributed-agency
+works:
+- governance-of-becoming
 complements:
 - CLAIM-566
 - CLAIM-516

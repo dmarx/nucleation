@@ -119,6 +119,7 @@ summary: >-
   session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 

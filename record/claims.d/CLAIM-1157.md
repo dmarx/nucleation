@@ -25,6 +25,8 @@ date: '2026-11-23'
 line:
 - readiness
 - learning-and-inquiry
+works:
+- governance-of-becoming
 answers:
 - QUESTION-520
 rests_on:

@@ -55,6 +55,8 @@ date: '2026-11-04'
 line:
 - will-organization
 - formal-apparatus
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-347
 complements:

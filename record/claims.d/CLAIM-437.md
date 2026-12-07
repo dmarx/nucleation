@@ -64,6 +64,7 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 rests_on:
 - CLAIM-440
 complements:

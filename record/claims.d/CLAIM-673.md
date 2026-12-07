@@ -70,6 +70,7 @@ works:
 - cost-structure-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 - from-obstruction-to-reorganization
 rests_on:
 - CLAIM-605

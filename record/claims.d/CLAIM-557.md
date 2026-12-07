@@ -55,6 +55,7 @@ line:
 - formal-apparatus
 works:
 - theory-of-distinctions
+- governance-of-becoming
 - from-obstruction-to-reorganization
 rests_on:
 - CLAIM-574

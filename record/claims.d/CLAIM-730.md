@@ -70,6 +70,7 @@ summary: >-
   adopting it is the owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: CLAIM-711 — Proposed or Open; filed from the first share of the same exchange (PR 510) -->
 <!-- inactive-ok-file: CLAIM-478 CLAIM-423 TERM-124 — Proposed; the claims this rests on and the record's term for domination -->

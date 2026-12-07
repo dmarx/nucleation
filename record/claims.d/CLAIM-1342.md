@@ -24,6 +24,8 @@ tags:
 date: '2026-11-24'
 line:
 - records-of-inquiry
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-1324
 - CLAIM-1281

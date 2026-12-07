@@ -66,6 +66,8 @@ date: '2026-10-18'
 line:
 - will-organization
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-027
 grounds:

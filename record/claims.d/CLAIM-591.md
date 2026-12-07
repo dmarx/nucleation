@@ -90,6 +90,7 @@ bears_on:
 - QUESTION-375
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: THEORY-1415 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 <!-- ref::uses-file: TERM-114 — "the configurations affordable at a budget" and "the least budget for going from one configuration to another" are TERM-114's configurations and budget-indexed reachability -->

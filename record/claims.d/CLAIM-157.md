@@ -106,6 +106,8 @@ tags:
 - embodied-cognition
 date: '2026-10-11'
 line: distributed-agency
+works:
+- governance-of-becoming
 answers:
 - QUESTION-035
 rests_on:

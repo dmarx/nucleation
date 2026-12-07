@@ -74,6 +74,8 @@ date: '2026-10-23'
 line:
 - will-organization
 - distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-277
 complements:

@@ -25,6 +25,8 @@ tags:
 - philosophy-of-language
 date: '2026-10-11'
 line: pragmatic-transport
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-160
 grounds:

@@ -85,6 +85,7 @@ works:
 - atlas
 - hyperarticles
 - conditions-of-correction
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: ARG-028 — Proposed or Superseded; cited in the correction of 2026-11-07 -->

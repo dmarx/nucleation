@@ -82,6 +82,7 @@ works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
 - cost-structure-of-possibility
+- governance-of-becoming
 - from-obstruction-to-reorganization
 rests_on:
 - CLAIM-605

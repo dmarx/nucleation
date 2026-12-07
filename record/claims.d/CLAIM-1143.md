@@ -28,6 +28,8 @@ date: '2026-11-23'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-1146
 rests_on:

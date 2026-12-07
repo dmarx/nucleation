@@ -20,6 +20,8 @@ date: '2026-11-22'
 line:
 - organizational-normativity
 - distributed-agency
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-1155
 - CLAIM-614

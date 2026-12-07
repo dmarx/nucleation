@@ -36,6 +36,8 @@ tags:
 date: '2026-11-06'
 line:
 - organizational-normativity
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-518
 - CLAIM-363

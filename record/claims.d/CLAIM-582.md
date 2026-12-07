@@ -79,6 +79,7 @@ works:
 - governance-of-possibility
 - cost-structure-of-possibility
 - atlas
+- governance-of-becoming
 - from-obstruction-to-reorganization
 complements:
 - CLAIM-354

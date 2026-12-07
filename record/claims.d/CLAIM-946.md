@@ -36,6 +36,8 @@ tags:
 date: '2026-11-22'
 line:
 - distributed-agency
+works:
+- governance-of-becoming
 uses:
 - TERM-148
 bears_on:

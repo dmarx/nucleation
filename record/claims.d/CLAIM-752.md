@@ -22,6 +22,8 @@ tags:
 date: '2026-11-18'
 line:
 - organizational-normativity
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-729
 grounds:

@@ -148,6 +148,7 @@ summary: >-
 works:
 - conditions-of-correction
 - identity-and-development-of-organization
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-788 — Proposed; the dated note of 2026-11-21 -->

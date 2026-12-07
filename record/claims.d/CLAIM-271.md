@@ -39,6 +39,8 @@ tags:
 - agency
 date: '2026-10-13'
 line: distributed-agency
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-030
 grounds:

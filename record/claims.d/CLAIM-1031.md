@@ -25,6 +25,8 @@ date: '2026-11-23'
 line:
 - readiness
 - learning-and-inquiry
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-470
 bears_on:

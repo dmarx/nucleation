@@ -33,6 +33,8 @@ date: '2026-10-23'
 line:
 - formal-apparatus
 - organizational-affect
+works:
+- governance-of-becoming
 grounds:
 - THEORY-894
 summary: >-

@@ -84,6 +84,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- governance-of-becoming
 - from-obstruction-to-reorganization
 grounds:
 - CASE-176

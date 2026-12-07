@@ -35,6 +35,8 @@ tags:
 date: '2026-11-22'
 line:
 - will-organization
+works:
+- governance-of-becoming
 rests_on:
 - CLAIM-889
 grounds:

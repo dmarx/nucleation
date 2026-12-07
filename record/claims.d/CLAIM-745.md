@@ -70,6 +70,7 @@ summary: >-
   owner's call.
 works:
 - governance-of-possibility
+- governance-of-becoming
 ---
 <!-- inactive-ok-file: CASE-289 — filed from the exchange "Assess Depp Heard Abuse" (2026-11-17), new and Proposed -->
 

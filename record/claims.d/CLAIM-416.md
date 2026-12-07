@@ -60,6 +60,7 @@ line:
 - distributed-agency
 - organization-of-perspective
 works:
+- governance-of-becoming
 - from-obstruction-to-reorganization
 complements:
 - CLAIM-402

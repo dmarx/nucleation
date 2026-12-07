@@ -73,6 +73,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: TERM-124 TERM-086 — Proposed; the record's nearest entries, cited with their standing -->

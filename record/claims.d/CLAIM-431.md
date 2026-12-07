@@ -49,6 +49,8 @@ date: '2026-10-23'
 line:
 - distributed-agency
 - organizational-affect
+works:
+- governance-of-becoming
 objects_to:
 - CLAIM-432
 rests_on:

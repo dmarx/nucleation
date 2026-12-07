@@ -120,6 +120,7 @@ works:
 - governance-of-possibility
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-becoming
 - from-obstruction-to-reorganization
 ---
 
