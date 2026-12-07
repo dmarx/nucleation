@@ -61,24 +61,24 @@ summary: >-
 
 ## What it covers
 
-One session, from dmarx/nucleation#978 to #1004, with the dialectic regime
+One session, from dmarx/nucleation#978 to [#1004](https://github.com/dmarx/nucleation/issues/1004), with the dialectic regime
 on. In order:
 
-- **The advertising exchange** (#978–#987): the share-API fallback, eight
+- **The advertising exchange** ([#978](https://github.com/dmarx/nucleation/issues/978)–[#987](https://github.com/dmarx/nucleation/issues/987)): the share-API fallback, eight
   filers working one segment each, and the manuscripts placed as works.
-- **Citation is membership** (ADR-tmpwc5v5, superseding ADR-104) and its
-  sweep over every work (#988–#994, brief `membership-sweep` v1 and v2),
-  then the gap-fill ruling (#995) and U34–U39 (#996).
-- **Filing what the filer holds as Active** (ADR-tmpt3it7, #997), with a
-  new work (#998).
+- **Citation is membership** ([ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md), superseding [ADR-104](../decisions.d/ADR-104.md)) and its
+  sweep over every work ([#988](https://github.com/dmarx/nucleation/issues/988)–[#994](https://github.com/dmarx/nucleation/issues/994), brief `membership-sweep` v1 and v2),
+  then the gap-fill ruling ([#995](https://github.com/dmarx/nucleation/issues/995)) and U34–U39 ([#996](https://github.com/dmarx/nucleation/issues/996)).
+- **Filing what the filer holds as Active** ([ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md), [#997](https://github.com/dmarx/nucleation/issues/997)), with a
+  new work ([#998](https://github.com/dmarx/nucleation/issues/998)).
 - **Retired entries in works**: Superseded citations pass to the successor
-  (#999); work pages filter retired entries, with a status-tolerant
-  section for retired entries bearing on members (#1000, the owner's
+  ([#999](https://github.com/dmarx/nucleation/issues/999)); work pages filter retired entries, with a status-tolerant
+  section for retired entries bearing on members ([#1000](https://github.com/dmarx/nucleation/issues/1000), the owner's
   design); a manuscript's citation of a Rejected entry passes to an
-  in-force holder that acknowledges it (#1002); the sweep that applied it,
-  ten holder claims and six THEORYs promoted (#1003).
-- **CLAIM-478 and CLAIM-477 adopted** (#1001), and **QUESTION-284 split**
-  under ADR-049, now revised with the split procedure (#1004).
+  in-force holder that acknowledges it ([#1002](https://github.com/dmarx/nucleation/issues/1002)); the sweep that applied it,
+  ten holder claims and six THEORYs promoted ([#1003](https://github.com/dmarx/nucleation/issues/1003)).
+- **[CLAIM-478](../claims.d/CLAIM-478.md) and [CLAIM-477](../claims.d/CLAIM-477.md) adopted** ([#1001](https://github.com/dmarx/nucleation/issues/1001)), and **[QUESTION-284](../questions.d/QUESTION-284.md) split**
+  under [ADR-049](../decisions.d/ADR-049.md), now revised with the split procedure ([#1004](https://github.com/dmarx/nucleation/issues/1004)).
 
 ## What went well, and why
 
@@ -94,21 +94,21 @@ on. In order:
    owning filer, and every filer had the table. No duplicate entries came
    back. Keep it for any exchange split across workers.
 3. **Each owner ruling became rule text with its first application in the
-   same pull request.** "GAP FILLS ARE MEMBERS" went into ADR-144 v2 and
+   same pull request.** "GAP FILLS ARE MEMBERS" went into [ADR-144](../decisions.d/ADR-144.md) v2 and
    the brief's v2; "retiring in the status should be sufficient" into
-   ADR-tmpwc5v5 v3, the write-manuscript skill and the brief (#1002); the
-   split steps into ADR-049 v3 with QUESTION-284's split (#1004). A ruling
+   [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) v3, the write-manuscript skill and the brief ([#1002](https://github.com/dmarx/nucleation/issues/1002)); the
+   split steps into [ADR-049](../decisions.d/ADR-049.md) v3 with [QUESTION-284](../questions.d/QUESTION-284.md)'s split ([#1004](https://github.com/dmarx/nucleation/issues/1004)). A ruling
    given once does not have to be given again, which is the point of
-   ADR-163's "fix the brief in the run that showed its flaw".
+   [ADR-163](../decisions.d/ADR-163.md)'s "fix the brief in the run that showed its flaw".
 4. **Bounded checks before broad claims.** A script over every retired
    entry's history showed the nine claims stripped of works were the only
    ones, so the restoration was complete and could be said to be. The
-   same habit caught that QUESTION-284 was not answered before it was
+   same habit caught that [QUESTION-284](../questions.d/QUESTION-284.md) was not answered before it was
    marked so: read against its own wording, the claims answered two
    narrower questions, not the one asked.
 5. **The holder claims kept findings apart from failed routes.** Each of
-   the ten claims in #1003 states the finding a manuscript drew on as a
-   proposition, `undercuts` the Rejected ARG (ADR-061: the ARG is the
+   the ten claims in [#1003](https://github.com/dmarx/nucleation/issues/1003) states the finding a manuscript drew on as a
+   proposition, `undercuts` the Rejected ARG ([ADR-061](../decisions.d/ADR-061.md): the ARG is the
    route, the claim is the finding), and carries an "Acknowledgement" and a
    "What it does not say" section. The manuscripts now cite something in
    force without hiding what was rejected.
@@ -122,23 +122,23 @@ on. In order:
 ## What did not go well
 
 1. **Retiring entries by deleting their works** (the devlog note of
-   2026-12-07, 05:13). In #999 the assistant removed the work from nine
-   Superseded claims, and the first draft of #1002 removed ARG-125's, to
+   2026-12-07, 05:13). In [#999](https://github.com/dmarx/nucleation/issues/999) the assistant removed the work from nine
+   Superseded claims, and the first draft of [#1002](https://github.com/dmarx/nucleation/issues/1002) removed [ARG-125](../arguments.d/ARG-125.md)'s, to
    keep retired entries off the work pages. The pages already filtered by
-   status (#1000). Removing the value hid nothing more and erased the
-   record that the entries had been members. The habit was older: CLAIM-1219
+   status ([#1000](https://github.com/dmarx/nucleation/issues/1000)). Removing the value hid nothing more and erased the
+   record that the entries had been members. The habit was older: [CLAIM-1219](../claims.d/CLAIM-1219.md)
    first lost its work at its supersession on 2026-11-24. The owner
-   corrected it; all nine were restored and ADR-tmpwc5v5 v3 states that
+   corrected it; all nine were restored and [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) v3 states that
    retiring never changes `works`. The wrong theory: that membership is a
    fact about the present. It is a fact about what a manuscript drew on;
    standing is the status, and the views read it.
 2. **Provisional by default** (the devlog note of 2026-12-07, 03:26). A
    sweep worker held back seven claims filed for the manuscript, under an
-   ADR-144 clause that carried ADR-104's caution and survived its
+   [ADR-144](../decisions.d/ADR-144.md) clause that carried [ADR-104](../decisions.d/ADR-104.md)'s caution and survived its
    supersession; the assistant relayed the hold as a question the owner's
    earlier word ("take citations seriously") had already answered. The
    same reflex filed everything not the owner's as Proposed, which
-   ADR-tmpt3it7 then corrected. Cost: an owner's exasperated ruling, a
+   [ADR-tmpt3it7](../decisions.d/ADR-tmpt3it7.md) then corrected. Cost: an owner's exasperated ruling, a
    brief revision and a decision.
 3. **A planned LEAD was dropped silently** (the devlog note of 2026-12-07,
    00:21). The LEAD scheme's `advances` refused a membership sweep, which
@@ -151,11 +151,11 @@ on. In order:
    umbrella work. The owner: works can overlap and nest. A work is a view;
    two views may hold the same claims at different grains.
 5. **Statements of fact made from memory, then corrected.**
-   - CLAIM-1212 and CLAIM-1239 were described to the owner as the owner's;
+   - [CLAIM-1212](../claims.d/CLAIM-1212.md) and [CLAIM-1239](../claims.d/CLAIM-1239.md) were described to the owner as the owner's;
      their wording is A's.
-   - Kuehn's work was called a book; it is a paper (LIT-2048, read in
-     NOTE-1598), and THEORY-2408's note had to be corrected.
-   - ARG-266 was reported as a member of a work; it carries none, and only
+   - Kuehn's work was called a book; it is a paper ([LIT-2048](../literature.d/LIT-2048.md), read in
+     [NOTE-1598](../notes.d/NOTE-1598.md)), and [THEORY-2408](../theory.d/THEORY-2408.md)'s note had to be corrected.
+   - [ARG-266](../arguments.d/ARG-266.md) was reported as a member of a work; it carries none, and only
      its body quotes the manuscript. A grep had counted a mention as a
      membership.
 
@@ -163,7 +163,7 @@ on. In order:
    built on it. Each came from answering from a search hit or from memory
    instead of opening the entry.
 6. **Lint failures that a narrow local check would have caught.** Making
-   claims Active in #1001 and #1003 met `inverted_premise`,
+   claims Active in [#1001](https://github.com/dmarx/nucleation/issues/1001) and [#1003](https://github.com/dmarx/nucleation/issues/1003) met `inverted_premise`,
    `inverted_ground` and `answered_but_open`: an Active claim resting or
    grounding on Proposed entries, and an answer to a question left Open.
    Each cost a CI round of several minutes and, in two cases, a decision
@@ -179,19 +179,19 @@ on. In order:
 
 1. **When a rule is superseded, search for its caution under other
    names.** Grep the decisions, skills and briefs for the clauses that
-   carried the old rule (for ADR-104: "candidate member", "unless the owner
+   carried the old rule (for [ADR-104](../decisions.d/ADR-104.md): "candidate member", "unless the owner
    adds", "gap fill"), and revise them in the superseding pull request. A
    worker obeys whatever clause it meets.
 2. **When a view shows something unwanted, change the view's query, not
-   the data it reads.** ADR-tmpwc5v5 v3 already says so for `works`; the
+   the data it reads.** [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) v3 already says so for `works`; the
    same holds for any field a view filters on.
 3. **Before setting an entry Active, check what it rests on.** List its
    `rests_on`, `grounds` and `answers` targets and their statuses, and
    settle each Proposed one (promote it, re-edge, or keep the entry
    Proposed) before pushing. This is a narrow diagnosis on the pull
-   request's own entries, which ADR-054 allows, not a run of `luria lint`.
+   request's own entries, which [ADR-054](../decisions.d/ADR-054.md) allows, not a run of `luria lint`.
 4. **Open the entry before stating its voice, kind or membership.** A
-   search hit or a memory is a lead, not a finding (ADR-154 says this for
+   search hit or a memory is a lead, not a finding ([ADR-154](../decisions.d/ADR-154.md) says this for
    "not on the record"; it holds for every statement about an entry).
 5. **Say when a planned filing is dropped, and why, in the turn.** Whether
    the record should give upkeep a home (a LEAD that may advance an ADR,
@@ -203,7 +203,7 @@ on. In order:
 
 ## The devlog notes it answers
 
-No note was earmarked since RETRO-tmp9jbms.
+No note was earmarked since [RETRO-tmp9jbms](RETRO-tmp9jbms.md).
 
 - 2026-12-06, 20:32: the share API and the stubs. Went well 1 and 2.
 - 2026-12-06, 22:37: works can nest. Did not go well 4.
