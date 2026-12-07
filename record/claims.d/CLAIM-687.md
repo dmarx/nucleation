@@ -190,7 +190,6 @@ the agents [CLAIM-682](CLAIM-682.md)'s second condition names.
   open to a non-adopter, is the nearest the record has.
 
 ## Note of 2026-11-17: intensifiers, not grounds; a protected private domain; and a limit on challengers, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-739 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A83 §3D of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-17) relays this claim faithfully and calls it "an important candidate principle, but it requires care". A83 §6 then orders it. With Φ_N(x) the forms of answerability a power x requires, partially ordered, A's "proportionality hypothesis" lists four intensifiers, discretion, dependence, irreversibility and control over recourse: "These aren't four independent moral foundations. They are features that can make existing claims more vulnerable to interference." And: "**The grounds of answerability determine why something is owed; vulnerability and power asymmetry help determine what protections are required for it to be adequately honored.**" So indispensability is an intensifier, not a ground: it raises what is owed to those who already have a claim ([CLAIM-739](CLAIM-739.md)), and A warns "we shouldn't expect a simple monotone equation". The claim's "should rise with" is best read as an ordering with other features held fixed.
 

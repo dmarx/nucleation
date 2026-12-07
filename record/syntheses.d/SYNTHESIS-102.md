@@ -103,7 +103,7 @@ summary: >-
 <!-- inactive-ok-file: ARG-117 — filed with the readings of 2026-11-18, Proposed; a component at version 2 -->
 <!-- inactive-ok-file: CLAIM-747 SYNTHESIS-104 — filed on 2026-11-17, new and Proposed; citations, and the sibling part account -->
 <!-- inactive-ok-file: CLAIM-624 SYNTHESIS-094 ARG-063 — Proposed; citations, with their standing -->
-<!-- inactive-ok-file: THEORY-1959 THEORY-1962 THEORY-1964 THEORY-1994 THEORY-1954 THEORY-1992 THEORY-1970 THEORY-1965 — the readings of 2026-11-18, Proposed; cited as the support each component has -->
+<!-- inactive-ok-file: THEORY-1962 THEORY-1964 THEORY-1994 THEORY-1954 THEORY-1992 THEORY-1970 THEORY-1965 — the readings of 2026-11-18, Proposed; cited as the support each component has -->
 <!-- inactive-ok-file: NOTE-2077 — Skimmed; the reading of Locke -->
 <!-- inactive-ok-file: LIT-2756 LIT-2721 — Unavailable; the works two readings stand in for -->
 

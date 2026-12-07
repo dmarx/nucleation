@@ -60,7 +60,7 @@ summary: >-
   ([CLAIM-1275](CLAIM-1275.md), [CLAIM-1230](CLAIM-1230.md)). Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: CLAIM-184 CLAIM-185 LIT-3224 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
+<!-- inactive-ok-file: CLAIM-184 LIT-3224 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1218: A meme can be a nucleation site
 

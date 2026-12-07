@@ -37,7 +37,6 @@ summary: >-
   location, is analogy and is not filed as a relation. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-182 — a Proposed claim, cited as an analogy or as having no bearing -->
 
 # THEORY-1876: Circular convolution binds holographic vectors
 

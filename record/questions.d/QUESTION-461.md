@@ -57,7 +57,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-603 CLAIM-614 CLAIM-624 — Proposed; the record's nearest claims, cited with their standing -->
 <!-- inactive-ok-file: CASE-257 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-2528 LIT-2516 LIT-2536 LIT-2522 — Deferred; filed from the same exchange, unread -->
-<!-- inactive-ok-file: THEORY-1853 — filed from the readings of 2026-11-13, Proposed; Marcuse, read in full -->
 
 # QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it?
 

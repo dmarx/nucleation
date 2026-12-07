@@ -54,7 +54,6 @@ summary: >-
   call.
 ---
 <!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-185 — Proposed, Skimmed or new; entries cited as open -->
 
 # QUESTION-398: Under what conditions does a partial organization become independent of the intervention that originally established it?
 

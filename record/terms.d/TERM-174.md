@@ -41,7 +41,6 @@ summary: >-
   Normativity'); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1727 CLAIM-1768 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: CLAIM-739 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # TERM-174: operational standing
 

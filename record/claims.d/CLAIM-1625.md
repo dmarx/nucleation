@@ -65,7 +65,7 @@ summary: >-
   exchange "Branch · Branch · Propose Executive Summaries"); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-737 CLAIM-1541 — Proposed; a premise and the neighbours it is set beside -->
+<!-- inactive-ok-file: CLAIM-1541 — Proposed; a premise and the neighbours it is set beside -->
 
 # CLAIM-1625: A service should help its consumers acquire capabilities whose value they could not specify beforehand, without treating that advantage as a warrant for sovereignty
 

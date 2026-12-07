@@ -67,7 +67,7 @@ summary: >-
   [CLAIM-177](CLAIM-177.md) is Active. The derivation is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-176 CLAIM-182 CLAIM-185 CLAIM-186 SYNTHESIS-016 — Proposed; premises, citations and the account that integrates this claim -->
+<!-- inactive-ok-file: CLAIM-176 SYNTHESIS-016 — Proposed; premises, citations and the account that integrates this claim -->
 
 # CLAIM-630: Costly filing waits past the second occurrence
 

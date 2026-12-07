@@ -66,7 +66,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-739 — Proposed; the general split this claim instances, and the held claim that reliance alone grounds nothing -->
 
 # CLAIM-1681: A duty to a common beneficiary can ground a duty to a co-provider
 

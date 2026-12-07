@@ -60,7 +60,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-772 CLAIM-180 CLAIM-186 CLAIM-191 CLAIM-189 — Proposed; the results this extends, and the claims it bears on -->
+<!-- inactive-ok-file: CLAIM-772 CLAIM-180 CLAIM-191 CLAIM-189 — Proposed; the results this extends, and the claims it bears on -->
 
 # CLAIM-773: Drift splits by how each feature is copied
 

@@ -79,7 +79,7 @@ summary: >-
   convinced we've got it quite right"). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-772 CLAIM-182 CLAIM-191 — Proposed; the claim objected to and the anchoring claims it rests on -->
+<!-- inactive-ok-file: CLAIM-772 CLAIM-191 — Proposed; the claim objected to and the anchoring claims it rests on -->
 
 # CLAIM-793: Re-reading settles at a fixed offset
 

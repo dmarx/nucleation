@@ -144,6 +144,5 @@ hot.
 
 ## Note of 2026-11-27: Gupta, Liu and Zou, read
 
-<!-- inactive-ok-block: THEORY-2316 — new; the reading of Gupta, Liu and Zou and its account -->
 
 [THEORY-2316](../theory.d/THEORY-2316.md) corroborates this claim's term for "the attention it consumes in contexts that do not need it" and gives it a magnitude. On contract question answering, adding distractor documents from K=1 to K=50 lowers F1 from 74.3 to 47.5, averaged over four models including two frontier ones ([NOTE-2425](../notes.d/NOTE-2425.md)). For a record read into a model's context, entries the task does not need are this cost.

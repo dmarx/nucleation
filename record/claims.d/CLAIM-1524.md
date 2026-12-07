@@ -65,7 +65,7 @@ summary: >-
   structure ([CLAIM-1393](CLAIM-1393.md)). The wording is A's (ChatGPT, in the exchange "Explain Questions Answer Game"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1393 CLAIM-1087 — Proposed, Deferred or Skimmed; the held entries it names -->
+<!-- inactive-ok-file: CLAIM-1393 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1524: Evaluation is itself a question–answer game, and quality assurance governs where its recursion stops and who pays to stop it
 

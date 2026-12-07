@@ -52,7 +52,6 @@ summary: >-
   are satisfiable"; all three pairs are. Proposed because the construction
   is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-746 — filed from the same exchange, Proposed or new -->
 
 # CASE-282: The aquifer with private recycling
 

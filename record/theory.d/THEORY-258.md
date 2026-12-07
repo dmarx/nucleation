@@ -48,7 +48,6 @@ summary: >-
   minority. It is a case of influence fixed by selection, not a finding
   that anyone was manipulated.
 ---
-<!-- inactive-ok-file: THEORY-235 THEORY-225 — Proposed; accounts of manipulation this case is read against, named and not leaned on -->
 
 # THEORY-258: Feedback optimization targets vulnerable users
 

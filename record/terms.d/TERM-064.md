@@ -340,7 +340,6 @@ Two qualifications go beyond what the term says. First, the observer's errors al
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', U27 and A42
 
-<!-- inactive-ok-file: CLAIM-1296 — Proposed; filed from U27 and A42 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 The owner's U27 asks the record to account for "the vulnerability of
 legibility as a control surface for imposing coercive domination"

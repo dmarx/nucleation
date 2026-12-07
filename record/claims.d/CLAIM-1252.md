@@ -78,7 +78,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-739 CLAIM-1287 ARG-243 CLAIM-431 CLAIM-728 LIT-3220 LIT-3253 LIT-3217 LIT-3245 — Proposed or Deferred; the owner's thesis, the neighbours, the argument and the works A48 cites, unread -->
+<!-- inactive-ok-file: CLAIM-1287 ARG-243 CLAIM-431 CLAIM-728 LIT-3220 LIT-3253 LIT-3217 LIT-3245 — Proposed or Deferred; the owner's thesis, the neighbours, the argument and the works A48 cites, unread -->
 
 # CLAIM-1252: Standing constrains what an agent may optimize
 

@@ -77,7 +77,7 @@ summary: >-
   they do not) is control over the other party's terms. The account adds
   nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: ARG-116 CLAIM-364 CLAIM-680 CLAIM-726 CLAIM-728 CLAIM-734 CLAIM-737 CLAIM-746 SYNTHESIS-099 TERM-120 TERM-124 TERM-129 THEORY-1953 THEORY-1968 THEORY-1980 THEORY-1983 THEORY-1989 — Proposed; components, citations and the readings that support them, with their standing -->
+<!-- inactive-ok-file: ARG-116 CLAIM-364 CLAIM-680 CLAIM-726 CLAIM-728 CLAIM-734 SYNTHESIS-099 TERM-120 TERM-124 TERM-129 THEORY-1953 THEORY-1968 THEORY-1980 THEORY-1983 THEORY-1989 — Proposed; components, citations and the readings that support them, with their standing -->
 
 # SYNTHESIS-101: Grounds for a restriction are not authority
 

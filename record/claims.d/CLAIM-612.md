@@ -49,7 +49,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-056 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: CASE-231 — filed from the same exchange, Proposed -->
 
 # CLAIM-612: Survivor statistics settle while failure is sure
 

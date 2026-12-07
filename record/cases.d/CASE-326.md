@@ -63,7 +63,7 @@ summary: >-
   case differs, and that is the result [CLAIM-891](../claims.d/CLAIM-891.md) states. The wording is
   the assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-891 CLAIM-314 — Proposed or new; filed or cited in this run of 2026-11-22 -->
+<!-- inactive-ok-file: CLAIM-314 — Proposed or new; filed or cited in this run of 2026-11-22 -->
 
 # CASE-326: One cost model for stored work
 

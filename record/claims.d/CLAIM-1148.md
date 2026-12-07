@@ -59,7 +59,7 @@ summary: >-
   assistant's [CLAIM-1195](CLAIM-1195.md). The wording is A's (ChatGPT, at A54 of the
   exchange "Explain First Contact RL"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1195 CLAIM-182 — Proposed; the owner's conjecture, the gap fill and the held claims read against it -->
+<!-- inactive-ok-file: CLAIM-1195 — Proposed; the owner's conjecture, the gap fill and the held claims read against it -->
 
 # CLAIM-1148: Maintained nuclei shorten time to response
 

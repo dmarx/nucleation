@@ -47,7 +47,7 @@ summary: >-
   tasks by design, with no per-task optima, so it qualifies rather than
   defeats [CLAIM-809](../claims.d/CLAIM-809.md) ([ARG-196](../arguments.d/ARG-196.md)).
 ---
-<!-- inactive-ok-file: LIT-2991 ARG-196 CLAIM-809 CLAIM-850 — Unavailable, Proposed or new; the work this stands in for and the entries it bears on -->
+<!-- inactive-ok-file: LIT-2991 ARG-196 CLAIM-850 — Unavailable, Proposed or new; the work this stands in for and the entries it bears on -->
 
 # THEORY-2204: Random networks compute best near chaos line
 

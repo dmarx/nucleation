@@ -105,7 +105,7 @@ bears_on:
 <!-- inactive-ok-file: ARG-167 — Rejected; the route from Broido and Clauset to CLAIM-841 -->
 <!-- inactive-ok-file: ARG-141 — Proposed; the argument corrected on 2026-11-22 -->
 <!-- inactive-ok-file: ARG-125 ARG-127 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
-<!-- inactive-ok-file: CLAIM-803 CLAIM-817 CLAIM-830 CLAIM-824 CLAIM-795 CLAIM-815 CLAIM-796 CLAIM-806 CLAIM-841 CLAIM-846 CLAIM-810 CLAIM-850 ARG-129 TERM-142 CLAIM-840 CLAIM-845 CLAIM-829 ARG-136 CLAIM-832 CLAIM-805 CLAIM-820 CLAIM-836 CLAIM-809 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
+<!-- inactive-ok-file: CLAIM-803 CLAIM-817 CLAIM-830 CLAIM-824 CLAIM-795 CLAIM-815 CLAIM-796 CLAIM-806 CLAIM-841 CLAIM-846 CLAIM-810 CLAIM-850 ARG-129 TERM-142 CLAIM-840 CLAIM-845 CLAIM-829 ARG-136 CLAIM-832 CLAIM-805 CLAIM-820 CLAIM-836 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->
 <!-- inactive-ok-file: SYNTHESIS-088 SYNTHESIS-075 SYNTHESIS-084 — Proposed or new; accounts this one sits beside -->
 <!-- inactive-ok-file: THEORY-2150 — Proposed; the reading of 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 — Proposed; the readings of 2026-11-22 and the assistant's condition on the spread -->

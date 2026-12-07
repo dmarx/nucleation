@@ -134,7 +134,6 @@ renegotiate". Its workshop A is not.
   answerability without loss.
 
 ## Note of 2026-11-17: control over when action becomes irreversible, and first-order contestability against answerability, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-737 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 **Timing as a term.** A39 §6 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16) compares two institutions with identical rules and the same recognized objections, in one of which objections can suspend action before it becomes hard to reverse and in the other are heard only afterward: "the objection becomes a retrospective commentary on a foreclosed alternative." It proposes "a possible organizational characteristic of domination: **One party exercises relatively unilateral control over the temporal conditions under which another party's agency can become effective.**" "The issue is not speed itself. It's whose interests and standing determine when action becomes irreversible." The term's "terms on which the party can act, exit, contest or renegotiate" do not name timing. Read with A39 §6, when a contest can still take effect is one of those terms, and a holder who sets it unanswerably dominates in the term's sense. The owner's U27 turned this into a wrong ([CLAIM-723](../claims.d/CLAIM-723.md)).
 

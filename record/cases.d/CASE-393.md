@@ -48,7 +48,7 @@ summary: >-
   One coder, no agreement measure. The wording is the assistant's (Claude,
   in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-180 CLAIM-182 CLAIM-191 — Proposed; the claims this study was run to test, cited as under test -->
+<!-- inactive-ok-file: CLAIM-180 CLAIM-191 — Proposed; the claims this study was run to test, cited as under test -->
 <!-- inactive-ok-file: CASE-306 CASE-372 — Proposed; earlier studies of the same reconstructions, cited for comparison, nothing here rests on them -->
 <!-- inactive-ok-file: CLAIM-1068 CLAIM-1023 — new; filed by the lead run of 2026-11-23 -->
 

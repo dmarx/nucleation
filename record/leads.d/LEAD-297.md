@@ -27,7 +27,7 @@ summary: >-
   Registering and reading them is the owner's call. The wording is the
   assistant's (Claude, in this session).
 ---
-<!-- inactive-ok-file: CLAIM-1360 CLAIM-1408 CLAIM-1450 CLAIM-1404 — new; the claims this lead would advance -->
+<!-- inactive-ok-file: CLAIM-1408 CLAIM-1450 CLAIM-1404 — new; the claims this lead would advance -->
 
 # LEAD-297: Read cognitive load theory for its account of the three loads, element interactivity and the expertise reversal effect
 

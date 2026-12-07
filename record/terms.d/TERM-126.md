@@ -57,7 +57,7 @@ summary: >-
   mechanism side; the record has not read it. Proposed: adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-624 TERM-124 CLAIM-739 CLAIM-746 — Proposed or new; the entries that use the word, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed or new; the entries that use the word, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-016 — Deferred; the record's other use of "answerable", set aside -->
 
 # TERM-126: answerability

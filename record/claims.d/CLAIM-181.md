@@ -139,7 +139,6 @@ complements:
 - CLAIM-479
 ---
 <!-- inactive-ok-file: CLAIM-1049 — Proposed; filed from the exchange "Explain First Contact RL" of 2026-11-22 and cited in its dated note -->
-<!-- inactive-ok-file: CLAIM-185 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
 # CLAIM-181: Record fixes the grammar, not the shape
 

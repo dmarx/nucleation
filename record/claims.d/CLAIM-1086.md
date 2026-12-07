@@ -105,6 +105,5 @@ what A73's tests 2 and 3 are for. The alternative must say what
 
 ## Note of 2026-11-27: Gupta, Liu and Zou, read
 
-<!-- inactive-ok-block: THEORY-2316 — new; the reading of Gupta, Liu and Zou and its account -->
 
 [THEORY-2316](../theory.d/THEORY-2316.md) corroborates this claim with interventions of the kind it names. Each of CogLoadBench's factors keeps what makes the answer true and changes what accompanies it ([NOTE-2425](../notes.d/NOTE-2425.md)). Reliability over the family that includes those changes fails, most of all for analogies under similar distractors, where accuracy falls from 52.3 to 21.0.

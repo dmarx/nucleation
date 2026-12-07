@@ -41,7 +41,6 @@ summary: >-
   [LEAD-297](../leads.d/LEAD-297.md)) through it. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1360 — Proposed, Open or new; the claim it rests on, the lead, and the question on amortized retrieval -->
 
 # CLAIM-1450: Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others
 

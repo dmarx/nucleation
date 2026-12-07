@@ -42,7 +42,7 @@ summary: >-
   models, bears directly on its last clause. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1360 CLAIM-1403 CLAIM-1450 THEORY-2316 — Proposed or new; the claims it rests on, and the claim on germane load -->
+<!-- inactive-ok-file: CLAIM-1403 CLAIM-1450 — Proposed or new; the claims it rests on, and the claim on germane load -->
 
 # CLAIM-1408: Extraneous load is what a context costs in attention without serving the task, for minds, models and records alike
 

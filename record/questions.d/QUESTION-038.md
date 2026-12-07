@@ -41,7 +41,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1422 CLAIM-1362 — Proposed or Open; filed from the exchange 'Alignment consequences brainstorm' on 2026-11-26, cited in its dated note -->
 <!-- inactive-ok-file: CLAIM-180 — Proposed; cited in the note of 2026-11-07 -->
-<!-- inactive-ok-file: CLAIM-182 CLAIM-185 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 
 # QUESTION-038: What turns a structure that persists into an anchor that later structure can be built on?
 

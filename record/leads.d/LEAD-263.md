@@ -30,7 +30,7 @@ summary: >-
   yet. The selection is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-891 CLAIM-728 — Proposed; the cost model and the held neighbours -->
+<!-- inactive-ok-file: CLAIM-728 — Proposed; the cost model and the held neighbours -->
 
 # LEAD-263: Read the transaction-cost and dynamic-optimization literature that Article 3 of the manuscript governance-of-becoming must be compared against: Coase, Williamson, and resource-bounded planning
 

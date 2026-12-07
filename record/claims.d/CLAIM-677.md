@@ -99,7 +99,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
 <!-- inactive-ok-file: ARG-104 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-2576 LIT-2566 — Deferred; registered from the same exchange, unread -->
-<!-- inactive-ok-file: ARG-108 THEORY-1853 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-108 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 
 # CLAIM-677: Technology can become compulsory without a rule

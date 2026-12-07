@@ -84,7 +84,7 @@ summary: >-
   owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-680 THEORY-1845 — Proposed; cited with its standing -->
-<!-- inactive-ok-file: THEORY-1853 THEORY-1861 ARG-106 ARG-102 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1861 ARG-106 ARG-102 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: NOTE-1921 — Skimmed; the excerpt of Tools for Conviviality -->
 
 # CLAIM-674: Satisfied preferences do not show better lives

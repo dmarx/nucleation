@@ -50,7 +50,7 @@ summary: >-
   is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2051 — Proposed readings bearing on the question -->
-<!-- inactive-ok-file: CLAIM-805 CLAIM-809 — filed with this question from the same exchange, Proposed -->
+<!-- inactive-ok-file: CLAIM-805 — filed with this question from the same exchange, Proposed -->
 <!-- inactive-ok-file: LIT-2991 — Unavailable since 2026-11-22; read through its companion -->
 <!-- inactive-ok-file: ARG-196 — Proposed or new; the companion's reading and its argument, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-850 — Proposed; the reading of 2026-11-21 and a claim it bears on -->

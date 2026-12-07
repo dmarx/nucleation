@@ -72,7 +72,7 @@ bears_on:
 - QUESTION-137
 ---
 <!-- inactive-ok-file: LIT-768 — Unavailable; Bartlett, cited from the manuscript and said to be unread, no ground here -->
-<!-- inactive-ok-file: CLAIM-182 CLAIM-191 — Proposed; the dependents a narrowing would not free, named in the note of 2026-11-20, cited as open -->
+<!-- inactive-ok-file: CLAIM-191 — Proposed; the dependents a narrowing would not free, named in the note of 2026-11-20, cited as open -->
 
 # CLAIM-090: Stable endpoints can be far from the ancestor
 

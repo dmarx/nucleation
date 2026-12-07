@@ -109,7 +109,6 @@ summary: >-
   the owner's.
 ---
 <!-- inactive-ok-file: LIT-2532 — Unfetched; registered from the same exchange -->
-<!-- inactive-ok-file: THEORY-225 — Proposed; cited as on the record -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 <!-- inactive-ok-file: CLAIM-620 CLAIM-624 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
 

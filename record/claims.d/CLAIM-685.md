@@ -92,7 +92,7 @@ works:
 - governance-of-possibility
 - from-obstruction-to-reorganization
 ---
-<!-- inactive-ok-file: THEORY-1841 THEORY-1851 THEORY-1855 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: THEORY-1841 THEORY-1855 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-511 — Proposed; the record's nearest claims, cited with their standing -->
 
 # CLAIM-685: Self-revision beats monitoring when standards fail

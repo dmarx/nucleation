@@ -29,7 +29,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-263 CLAIM-681 TERM-120 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; held entries the recaps map to, cited with their standing -->
-<!-- inactive-ok-file: THEORY-1853 — filed from the readings of 2026-11-13, Proposed; Marcuse -->
 <!-- inactive-ok-file: CLAIM-680 CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-1852 THEORY-411 — Proposed; the readings the standard combines, cited with their standing -->
 

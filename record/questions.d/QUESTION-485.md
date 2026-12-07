@@ -33,7 +33,6 @@ summary: >-
   triad of legitimacy, adequacy and efficacy and five candidate sources,
   is carried in the body as A's.
 ---
-<!-- inactive-ok-file: CLAIM-737 CLAIM-746 — filed from the same exchange, Proposed or new -->
 <!-- inactive-ok-file: CLAIM-680 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
 
 # QUESTION-485: From where does a relationship, a capability or a restriction derive its legitimacy, and from where its adequacy?

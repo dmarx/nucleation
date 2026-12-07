@@ -121,7 +121,6 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-624 TERM-124 — Proposed; the record's nearest entries, cited with their standing -->
-<!-- inactive-ok-file: CLAIM-739 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-727: Authority over decision is not over challenge
 

@@ -64,7 +64,7 @@ summary: >-
   neighbour with a different reason. Interpretive. The wording is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1853 ARG-106 CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
+<!-- inactive-ok-file: ARG-106 CLAIM-683 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: THEORY-411 — Proposed; Sen's public reasoning, cited with its standing -->
 
 # CLAIM-680: Judged worth licenses cultivation, not coercion
@@ -90,7 +90,6 @@ Wolf supplies the first two parts. Asked "Who's to say?" what is worthwhile, her
 - Not how to tell cultivation from imposition in hard cases. Nudges and defaults sit between them; [CLAIM-683](CLAIM-683.md) says what goes wrong when an institution measures meaning.
 
 ## Note of 2026-11-17: permitted is not authorized, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: CLAIM-737 — filed from the exchange "Assess Depp Heard Abuse" on 2026-11-17, Proposed -->
 
 A90 II of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-17) separates Can(A, x | s, G, K), feasible action, from Permitted_N(A, x), permissible action under N, and from Authorized_N(A, B, x), "A's legitimate authority to make a consequential decision in relation to B", with Can ⇏ Permitted and Permitted ⇏ Authorized: "A may be morally permitted to pursue a beneficial outcome while lacking authority to compel B's participation. This is one of the strongest explanations of why well-intentioned paternalism can still be wrongful."
 

@@ -46,7 +46,7 @@ summary: >-
   wording is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1360 THEORY-330 THEORY-343 SYNTHESIS-024 — Proposed or new; the claim, the readings and the account it uses, and the record's claims on bounded inquiry -->
+<!-- inactive-ok-file: THEORY-330 THEORY-343 SYNTHESIS-024 — Proposed or new; the claim, the readings and the account it uses, and the record's claims on bounded inquiry -->
 
 # CLAIM-1404: Cognitive load theory prices peaks and resource-rational analysis prices totals; bounded inquiry needs both
 

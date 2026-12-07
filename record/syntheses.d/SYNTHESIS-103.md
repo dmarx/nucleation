@@ -80,7 +80,7 @@ summary: >-
   and put Darwall's answer to "why" on the record second-hand (Stern).
   The account adds nothing of its own; its standing is its components'.
 ---
-<!-- inactive-ok-file: ARG-114 CLAIM-624 CLAIM-710 CLAIM-734 CLAIM-739 CLAIM-746 SYNTHESIS-094 SYNTHESIS-098 TERM-124 THEORY-1941 THEORY-1947 THEORY-1959 THEORY-1965 THEORY-1970 THEORY-1974 THEORY-1976 — Proposed; components, citations and the readings that support them, with their standing -->
+<!-- inactive-ok-file: ARG-114 CLAIM-624 CLAIM-710 CLAIM-734 SYNTHESIS-094 SYNTHESIS-098 TERM-124 THEORY-1941 THEORY-1947 THEORY-1965 THEORY-1970 THEORY-1974 THEORY-1976 — Proposed; components, citations and the readings that support them, with their standing -->
 
 # SYNTHESIS-103: Answerability is proposed as a directed relation
 

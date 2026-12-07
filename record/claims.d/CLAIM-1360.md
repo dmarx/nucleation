@@ -52,7 +52,7 @@ summary: >-
   ([LEAD-297](../leads.d/LEAD-297.md)). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: SYNTHESIS-024 CLAIM-1404 THEORY-2316 — Proposed or new; the reading lead, the account of budgets, and the claims beside this one -->
+<!-- inactive-ok-file: SYNTHESIS-024 CLAIM-1404 — Proposed or new; the reading lead, the account of budgets, and the claims beside this one -->
 
 # CLAIM-1360: Intrinsic cognitive load is a task's least-peak threshold, and working memory is a peak budget
 
