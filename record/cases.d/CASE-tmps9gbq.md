@@ -21,7 +21,7 @@ line:
 reported_in:
 - THEORY-tmp870h9
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Known from the literature, unread: the experiment of Vaidya and
   colleagues (2012) on cooperative networks of Azoarcus ribozyme
@@ -55,7 +55,7 @@ reports are to be taken from it when it is read.
 
 ## What it shows
 
-It is an instance for [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md): catalytic closure, each member's
+It is an instance for [QUESTION-580](../questions.d/QUESTION-580.md): catalytic closure, each member's
 production catalysed by another member, realized chemically, with nothing
 else that organizational closure has been said to need. The set produces
 no boundary ([THEORY-tmpta0lc](../theory.d/THEORY-tmpta0lc.md), [THEORY-tmpxuwp8](../theory.d/THEORY-tmpxuwp8.md)), couples no energetic

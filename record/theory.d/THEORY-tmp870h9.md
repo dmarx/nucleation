@@ -21,7 +21,7 @@ date: '2026-12-05'
 source:
 - LIT-tmpida8h
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Vaidya et al., Spontaneous network formation among cooperative RNA
   replicators (2012). The account the record expects to draw from the
@@ -55,7 +55,7 @@ work, which is unread.
 ## Bearing on the record
 
 It is the documented case of a collectively autocatalytic chemical set
-that [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) asks about: catalytic closure realized in the
+that [QUESTION-580](../questions.d/QUESTION-580.md) asks about: catalytic closure realized in the
 laboratory, with no boundary and no regulation, so a test of whether such
 a set has whatever organizational closure asks beyond it. The record files
 it as [CASE-tmps9gbq](../cases.d/CASE-tmps9gbq.md).

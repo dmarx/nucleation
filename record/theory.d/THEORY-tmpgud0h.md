@@ -27,7 +27,7 @@ date: '2026-12-05'
 source:
 - LIT-tmpdcv7j
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Padgett and Powell, The Emergence of Organizations and Markets (2012).
   The account the record expects to draw from the work, attributed at
@@ -63,7 +63,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), whether catalytic closure suffices for
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md), whether catalytic closure suffices for
 organizational closure. Padgett and Powell take collective autocatalysis
 as what an organization is, so their cases are a test of the question
 outside chemistry: if their networks reproduce activities that turn over

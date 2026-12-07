@@ -54,7 +54,7 @@ through it.
 Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
-- [CLAIM-1672](../../record/claims.d/CLAIM-1672.md): 1 relation(s) inside, 24 outside; also on organizational-normativity, dependence-and-domination: Service responsibility includes keeping the grounds others will need
+- [CLAIM-1672](../../record/claims.d/CLAIM-1672.md): 1 relation(s) inside, 25 outside; also on organizational-normativity, dependence-and-domination: Service responsibility includes keeping the grounds others will need
 
 ## All members
 

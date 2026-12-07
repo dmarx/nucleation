@@ -9,7 +9,7 @@ history:
 - version: 2
   date: '2026-12-05'
   note: >-
-    Note of 2026-12-05 added: the owner's case CASE-tmpjffl6, a proposed
+    Note of 2026-12-05 added: the owner's case CASE-453, a proposed
     scheme merge caught by the decision that had rejected it, bears on
     part 2. The question is unchanged.
 tags:
@@ -208,11 +208,11 @@ The owner, at U21 of the exchange "Propose Executive Summaries" (ChatGPT, 2026-1
 
 This states the design intent behind the coupling this question asks about: luria couples schema change to governance because, on the owner's argument, no schema can be fixed in advance, so change must be expected and must be governed. The argument is filed as the owner's thesis ([CLAIM-1611](../claims.d/CLAIM-1611.md), bears_on this question), with A's development as [ARG-278](../arguments.d/ARG-278.md). It bears on the question's first half, what distinguishes luria from ontology and metamodel evolution, by giving the reason for the coupling. It does not answer the second half, whether the coupling does work that argumentation-governed or performance-gated evolution does not; that remains empirical, and [CLAIM-667](../claims.d/CLAIM-667.md)'s comparison is the design for it. A41 §7 of the same exchange puts the distinction as "a general framework for governed memory and a universal grammar of remembered content". The question stays Open. The wording is the assistant's (Claude, in this session); adopting it is the owner's call.
 
-<!-- inactive-ok-file: CASE-tmpjffl6 ADR-115 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
+<!-- inactive-ok-file: CASE-453 ADR-115 — new or Proposed; filed with the exchange "Consolidate Luria Config" -->
 
 ## Note of 2026-12-05: a proposal caught by a recorded decision
 
-The owner offered [CASE-tmpjffl6](../cases.d/CASE-tmpjffl6.md) as an instance of part 2, the work the coupling does:
+The owner offered [CASE-453](../cases.d/CASE-453.md) as an instance of part 2, the work the coupling does:
 a merge of POSTMORTEM and RETRO, proposed by A from the configuration
 alone, had been rejected by [ADR-115](../decisions.d/ADR-115.md) in the decision that made the schema
 change, with its reason. The filing found the decision and filed the
@@ -224,8 +224,8 @@ coupling with argumentation-governed evolution, which keeps reasons too.
 
 ## Note of 2026-12-05: Jayshree et al., read
 
-Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph" (2026), read in full ([THEORY-tmpwzios](../theory.d/THEORY-tmpwzios.md); [NOTE-tmpgu2hc](../notes.d/NOTE-tmpgu2hc.md)), at the owner's pointer of 2026-12-05 as concurrent work on whether recorded provenance helps. It comes from agent supervision, not a study of schema evolution. It was first filed as a parallel with no edge; the owner ruled on 2026-12-05 to "treat it as evidence, add the bears_on", so it is evidence on the second half, carried across domains, and [THEORY-tmpwzios](../theory.d/THEORY-tmpwzios.md) `bears_on` this question. It answers neither part.
+Jayshree, Sharma, Agrawal and Jiang, "Causal Claim-to-Trust Graph" (2026), read in full ([THEORY-2476](../theory.d/THEORY-2476.md); [NOTE-2449](../notes.d/NOTE-2449.md)), at the owner's pointer of 2026-12-05 as concurrent work on whether recorded provenance helps. It comes from agent supervision, not a study of schema evolution. It was first filed as a parallel with no edge; the owner ruled on 2026-12-05 to "treat it as evidence, add the bears_on", so it is evidence on the second half, carried across domains, and [THEORY-2476](../theory.d/THEORY-2476.md) `bears_on` this question. It answers neither part.
 
-The parallel is to the second half's shape. In the paper, a supervisor revises its trust in subagents after failures. Recording only the outcome miscalibrates the revision both ways. Recording each failure's cause helps unevenly: the model "does not map it onto the right magnitude". An explicit rule applying the recorded cause does most of the work, cutting regret about sixfold relative to the cause record alone. Read across, a change's recorded reason (luria's decision) does little work alone, and its coupling to something that executes on it (luria's checks) is where the gain is. Recorded lineage alone, the paper's parent links, "make almost no difference" in short episodes. And the gain shows in oversight decisions, not task accuracy, which says where part 2's study should measure. What part 2 can take from the paper is its design more than its result: [LEAD-tmp78iy5](../leads.d/LEAD-tmp78iy5.md) adapts it to [CASE-253](../cases.d/CASE-253.md).
+The parallel is to the second half's shape. In the paper, a supervisor revises its trust in subagents after failures. Recording only the outcome miscalibrates the revision both ways. Recording each failure's cause helps unevenly: the model "does not map it onto the right magnitude". An explicit rule applying the recorded cause does most of the work, cutting regret about sixfold relative to the cause record alone. Read across, a change's recorded reason (luria's decision) does little work alone, and its coupling to something that executes on it (luria's checks) is where the gain is. Recorded lineage alone, the paper's parent links, "make almost no difference" in short episodes. And the gain shows in oversight decisions, not task accuracy, which says where part 2's study should measure. What part 2 can take from the paper is its design more than its result: [LEAD-377](../leads.d/LEAD-377.md) adapts it to [CASE-253](../cases.d/CASE-253.md).
 
 The limits of the reading across: the sixfold figure needs oracle causes and is an upper bound; with an inferred cause the rule is worst exactly where the cause is misread, as missing context; and a supervisor's trust update is not a schema change. The comparison class here is outcome-only and skill-conditioned memory, not argumentation-governed or performance-gated evolution. The question stays Open. The reading across is the assistant's (Claude, in this session); adopting it is the owner's call.

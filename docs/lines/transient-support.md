@@ -15,7 +15,7 @@ when support that establishes or sustains a party can be withdrawn without its d
 | scheme | in force | Proposed | retired | other | total |
 |---|---|---|---|---|---|
 | CLAIM | 12 | 38 | 0 | 0 | 50 |
-| QUESTION | 33 | 0 | 0 | 0 | 33 |
+| QUESTION | 34 | 0 | 0 | 0 | 34 |
 | TERM | 0 | 2 | 0 | 0 | 2 |
 | CASE | 0 | 11 | 0 | 0 | 11 |
 | ARG | 0 | 3 | 1 | 0 | 4 |
@@ -58,6 +58,7 @@ Most relied on first; the roots are usually at the top.
 - [QUESTION-469](../../record/questions.d/QUESTION-469.md) — When a localized pattern persists on a carrier that is itself a persisting structure, as a soliton on a vortex filament or a vortex line on its worldsheet, can a model derive both persistences together, and does the pattern's identity then depend on the carrier's? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-490](../../record/questions.d/QUESTION-490.md) — Can degrees of freedom bound to a topological defect or interface come to maintain the order-parameter structure that localizes them, and if so, is the composite individuated as one organization rather than as a defect plus what it hosts? *(Open)*: no answer offered, no claim bearing on it
 - [QUESTION-504](../../record/questions.d/QUESTION-504.md) — Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? *(Open)*: no answer offered, no claim bearing on it
+- [QUESTION-580](../../record/questions.d/QUESTION-580.md) — Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks? *(Open)*: no answer offered, no claim bearing on it
 
 ## Load-bearing members
 
@@ -211,6 +212,9 @@ through it.
 - [THEORY-2354](../../record/theory.d/THEORY-2354.md) — A machine's perfection lies in its openness, not its automatism *(Proposed)* ← [CLAIM-1690](../../record/claims.d/CLAIM-1690.md)
 - [THEORY-2356](../../record/theory.d/THEORY-2356.md) — SRE implements DevOps, and its engineers automate this year's job away *(Proposed)* ← [CLAIM-1694](../../record/claims.d/CLAIM-1694.md)
 - [THEORY-2406](../../record/theory.d/THEORY-2406.md) — Special responsibilities rest on others' vulnerability to us *(Proposed)* ← [CLAIM-671](../../record/claims.d/CLAIM-671.md)
+- [THEORY-2471](../../record/theory.d/THEORY-2471.md) — Collectively autocatalytic sets are expected to emerge and to be minimal agents *(Proposed)* ← [QUESTION-580](../../record/questions.d/QUESTION-580.md)
+- [THEORY-2472](../../record/theory.d/THEORY-2472.md) — Constraints preserved through self-reconstitution represent the ends they serve *(Proposed)* ← [QUESTION-399](../../record/questions.d/QUESTION-399.md)
+- [THEORY-2474](../../record/theory.d/THEORY-2474.md) — Behaviour may have preceded and shaped the origin of organisms *(Proposed)* ← [QUESTION-399](../../record/questions.d/QUESTION-399.md)
 
 ## Lines implied by [ADR-085](../../record/decisions.d/ADR-085.md)
 
@@ -330,6 +334,7 @@ lines.
 - [QUESTION-504](../../record/questions.d/QUESTION-504.md), Open, 0 rest on it: Does help that maximizes the user's long-horizon influence, as a stabilizing shared-autonomy assistant does, erode the user's unassisted capacity, and can command-to-outcome information taken with the assistance present ever show it? (also: will-organization, distributed-agency)
 - [QUESTION-548](../../record/questions.d/QUESTION-548.md), Open, 0 rest on it: What makes extended conversation with a language model reinforce delusional belief in some users, where does the belief's content come from, and does the belief outlast the conversations? (also: pragmatic-transport, distributed-agency, gamed-evaluators)
 - [QUESTION-551](../../record/questions.d/QUESTION-551.md), Open, 0 rest on it: Does the record's account of supplied work eroding capacity commit a Luddite fallacy: how does it account for technological history, in which unaided competence fell while what people could do rose? (also: dependence-and-domination)
+- [QUESTION-580](../../record/questions.d/QUESTION-580.md), Open, 0 rest on it: Does catalytic closure suffice for organizational closure, or does organizational closure need causal architecture that a collectively autocatalytic set lacks? (also: distributed-agency)
 
 ### TERM
 

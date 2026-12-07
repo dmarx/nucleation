@@ -76,8 +76,8 @@ One session with the dialectic regime off ([ADR-127](../decisions.d/ADR-127.md))
   method and three novelty flags, with their sweeps.
 - **A reading.** Jayshree et al., "Causal Claim-to-Trust Graph", filed and
   read ([#965](https://github.com/dmarx/nucleation/issues/965)). At the owner's suggestion it gained a lead adapting its design
-  to [CASE-253](../cases.d/CASE-253.md) ([LEAD-tmp78iy5](../leads.d/LEAD-tmp78iy5.md)). At the owner's ruling it was treated as
-  evidence on [QUESTION-458](../questions.d/QUESTION-458.md) ([#968](https://github.com/dmarx/nucleation/issues/968)), and a note was added to [CASE-tmpjffl6](../cases.d/CASE-tmpjffl6.md)
+  to [CASE-253](../cases.d/CASE-253.md) ([LEAD-377](../leads.d/LEAD-377.md)). At the owner's ruling it was treated as
+  evidence on [QUESTION-458](../questions.d/QUESTION-458.md) ([#968](https://github.com/dmarx/nucleation/issues/968)), and a note was added to [CASE-453](../cases.d/CASE-453.md)
   ([#966](https://github.com/dmarx/nucleation/issues/966)).
 - **Merging.** At the owner's word ("merge whatever you think's ready"), ten
   pull requests merged into staging, five of them retargeted from stacks.
@@ -134,7 +134,7 @@ One session with the dialectic regime off ([ADR-127](../decisions.d/ADR-127.md))
    the same files, so each conflict was met in turn and cost a CI round.
 3. **Four lint failures were mine and avoidable.**
    - Quoted H1 headings from my lead generator ([#956](https://github.com/dmarx/nucleation/issues/956)).
-   - A code in a lead's title ([LEAD-tmp24mn0](../leads.d/LEAD-tmp24mn0.md), [#960](https://github.com/dmarx/nucleation/issues/960)), against the
+   - A code in a lead's title ([LEAD-374](../leads.d/LEAD-374.md), [#960](https://github.com/dmarx/nucleation/issues/960)), against the
      read-and-file skill's rule that titles carry no codes.
    - A history entry put first, not last ([LIT-3480](../literature.d/LIT-3480.md), [#969](https://github.com/dmarx/nucleation/issues/969)).
    - A scripted edit that matched text from before CI's repair. The repair

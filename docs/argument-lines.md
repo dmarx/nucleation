@@ -2,7 +2,7 @@
 
 # Lines of argument
 
-83 lines, walked from `rests_on:` and `argued_from` (`(c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM) WHERE NOT (g {status: 'Rejected'})`) on CLAIM documents. Each step explains itself; this page is the order they came in.
+84 lines, walked from `rests_on:` and `argued_from` (`(c:CLAIM)<-[:concludes]-(g:ARG)-[:rests_on]->(p:CLAIM) WHERE NOT (g {status: 'Rejected'})`) on CLAIM documents. Each step explains itself; this page is the order they came in.
 
 Grouped by `line`, which every line holds in common — a line about two things is listed under both.
 
@@ -455,6 +455,11 @@ Grouped by `line`, which every line holds in common — a line about two things 
 
 - [CLAIM-928](../record/claims.d/CLAIM-928.md) — Better improvers consult the record *(Proposed)*
   - [CLAIM-1815](../record/claims.d/CLAIM-1815.md) — Recursive developmental improvement needs no weight update, since an organization can retain its contextual achievements and build later contexts from them, so the safety question is whether improving its learning preserves its capacity to govern the conditions of that improvement *(Proposed)*
+
+### From A vocabulary value should become an entry when it acquires an identity governed on its own
+
+- [CLAIM-1834](../record/claims.d/CLAIM-1834.md) — A vocabulary value should become an entry when it acquires an identity governed on its own *(Proposed)*
+  - [CLAIM-1837](../record/claims.d/CLAIM-1837.md) — Part of the record's configuration is knowledge about the record that belongs on the record *(Proposed)*
 
 ## records-of-inquiry
 

@@ -6,7 +6,7 @@
 
 **The Developmental Dynamics of Evaluation** — The work ChatGPT added to its factorization later in the same paste (see ChatGPT's factorization of the research program, pasted by the owner on 2026-12-04): Benchmark Depreciation, Technical Inheritance, and the Organization of Scientific Progress. Evaluation as infrastructure that a community develops around; information-theoretic limits on adaptive reuse of a holdout; conditional laws of declining certifiable resolution; saturation told apart from overfitting and capability; adaptive exposure and organizational development as the clocks of research; technical inheritance and generational development rates; benchmark succession; and governing scientific progress.
 
-0 of 1832 CLAIM documents. Back to the [full index](../README.md).
+0 of 1837 CLAIM documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

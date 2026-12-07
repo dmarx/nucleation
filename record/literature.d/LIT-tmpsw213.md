@@ -37,7 +37,7 @@ summary: >-
   collectively autocatalytic, food-generated reaction sets; unverified
   until read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md), whose production-cycle result is
   known in substance from autocatalytic-set theory, on
-  [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), and on [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md)'s comparison of the record's
+  [QUESTION-580](../questions.d/QUESTION-580.md), and on [LEAD-393](../leads.d/LEAD-393.md)'s comparison of the record's
   formal account with formal work on closure.
 ---
 
@@ -51,4 +51,4 @@ Hordijk and Steel (2004), Journal of Theoretical Biology 227(4), 451–461 (onli
 
 ## Standing in the record
 
-Registered Deferred, unread. A5 offers it as the origin of the RAF framework; it bears on [CLAIM-516](../claims.d/CLAIM-516.md), [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) and [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md).
+Registered Deferred, unread. A5 offers it as the origin of the RAF framework; it bears on [CLAIM-516](../claims.d/CLAIM-516.md), [QUESTION-580](../questions.d/QUESTION-580.md) and [LEAD-393](../leads.d/LEAD-393.md).

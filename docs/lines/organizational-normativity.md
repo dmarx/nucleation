@@ -20,7 +20,7 @@ whether an organization's own dynamics ground norms of function and failure, and
 | CASE | 4 | 32 | 0 | 0 | 36 |
 | ARG | 0 | 25 | 4 | 1 | 30 |
 | DISTINCTION | 0 | 5 | 0 | 0 | 5 |
-| LEAD | 32 | 0 | 0 | 2 | 34 |
+| LEAD | 35 | 0 | 0 | 2 | 37 |
 
 ## Open questions
 
@@ -350,7 +350,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [LEAD-131](../../record/leads.d/LEAD-131.md): 1 relation(s) inside, 2 outside; also on dependence-and-domination, distributed-agency: Fix who bears the duty not to reproduce projections and which sense of organization the claim uses
 - [LEAD-268](../../record/leads.d/LEAD-268.md): 1 relation(s) inside, 2 outside; also on will-organization: Let directed tolerances and the conditions of a grant be learned from the history of interaction, extending the forager that learns its own warning signs, and test whether learned tolerances do anything a fixed threshold does not
 - [TERM-176](../../record/terms.d/TERM-176.md): 0 relation(s) inside, 1 outside; also on dependence-and-domination: organizational contract
-- No relation at all: [QUESTION-536](../../record/questions.d/QUESTION-536.md), [QUESTION-566](../../record/questions.d/QUESTION-566.md), [QUESTION-576](../../record/questions.d/QUESTION-576.md), [TERM-211](../../record/terms.d/TERM-211.md), [TERM-216](../../record/terms.d/TERM-216.md), [TERM-235](../../record/terms.d/TERM-235.md)
+- No relation at all: [QUESTION-536](../../record/questions.d/QUESTION-536.md), [QUESTION-576](../../record/questions.d/QUESTION-576.md), [TERM-211](../../record/terms.d/TERM-211.md), [TERM-216](../../record/terms.d/TERM-216.md), [TERM-235](../../record/terms.d/TERM-235.md)
 
 ## All members
 
@@ -678,6 +678,7 @@ lines.
 
 ### LEAD
 
+- [LEAD-386](../../record/leads.d/LEAD-386.md), Open, 1 rest on it: Test the argument for justificatory stewardship against the literature on professional ethics, epistemic dependence, collective responsibility, maintenance and repair [advances [CLAIM-1700](../../record/claims.d/CLAIM-1700.md)]
 - [LEAD-018](../../record/leads.d/LEAD-018.md), Open, 0 rest on it: Read Millikan's teleosemantics, owed by two claims [advances [CLAIM-648](../../record/claims.d/CLAIM-648.md), [CLAIM-650](../../record/claims.d/CLAIM-650.md), [QUESTION-128](../../record/questions.d/QUESTION-128.md)]
 - [LEAD-027](../../record/leads.d/LEAD-027.md), Open, 0 rest on it: Read the works on remedies and correction, Levinson first [advances [CLAIM-722](../../record/claims.d/CLAIM-722.md), [QUESTION-475](../../record/questions.d/QUESTION-475.md)] (also: distributed-agency)
 - [LEAD-031](../../record/leads.d/LEAD-031.md), Open, 0 rest on it: Read the works on obligation and repair [advances [QUESTION-460](../../record/questions.d/QUESTION-460.md), [QUESTION-470](../../record/questions.d/QUESTION-470.md)] (also: dependence-and-domination)
@@ -710,6 +711,8 @@ lines.
 - [LEAD-329](../../record/leads.d/LEAD-329.md), Open, 0 rest on it: Probe whether a whole's choices between performance-equivalent acts favour a constituent's welfare, with reputation, liability and reciprocity held fixed (also: organizational-affect)
 - [LEAD-345](../../record/leads.d/LEAD-345.md), Open, 0 rest on it: Do handover failures concentrate on interventions that hide their own indications [advances [CLAIM-1670](../../record/claims.d/CLAIM-1670.md), [CLAIM-1672](../../record/claims.d/CLAIM-1672.md)] (also: records-of-inquiry)
 - [LEAD-346](../../record/leads.d/LEAD-346.md), Open, 0 rest on it: Measure justificatory significance and reconstruction burden in a change history [advances [CLAIM-1669](../../record/claims.d/CLAIM-1669.md), [TERM-218](../../record/terms.d/TERM-218.md)] (also: records-of-inquiry)
+- [LEAD-376](../../record/leads.d/LEAD-376.md), Open, 0 rest on it: Specify an organization's order of amendment and order of precedence among its constitutional layers, and how the two interact [advances [QUESTION-566](../../record/questions.d/QUESTION-566.md)] (also: rightful-power)
+- [LEAD-384](../../record/leads.d/LEAD-384.md), Open, 0 rest on it: Write up justificatory stewardship as a bounded paper once its literature has been tested [advances [CLAIM-1672](../../record/claims.d/CLAIM-1672.md), [CLAIM-1700](../../record/claims.d/CLAIM-1700.md)]
 - [LEAD-110](../../record/leads.d/LEAD-110.md), Done, 0 rest on it: Work the part-whole case through to one of its three results: which relation of part to whole grounds a norm concerning the part, and who bears the obligation [advances [QUESTION-460](../../record/questions.d/QUESTION-460.md)] (also: dependence-and-domination)
 - [LEAD-181](../../record/leads.d/LEAD-181.md), Done, 0 rest on it: Use the tolerance-indexed simulation to test whether penalizing newly recognized violations produces avoidance of inquiry [advances [CLAIM-657](../../record/claims.d/CLAIM-657.md), [CLAIM-662](../../record/claims.d/CLAIM-662.md), [QUESTION-456](../../record/questions.d/QUESTION-456.md)] (also: distributed-agency)
 

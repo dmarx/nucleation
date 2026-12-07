@@ -79,7 +79,7 @@ Signals for reading, not verdicts. Relations are counted both ways; links
 to the readings count as inside.
 
 - [CLAIM-424](../../record/claims.d/CLAIM-424.md): 0 relation(s) inside, 15 outside; also on distributed-agency: Reflexive governance is a capacity some have
-- [CLAIM-423](../../record/claims.d/CLAIM-423.md): 0 relation(s) inside, 5 outside; also on distributed-agency, will-organization: Political timescales are not merely nested
+- [CLAIM-423](../../record/claims.d/CLAIM-423.md): 0 relation(s) inside, 6 outside; also on distributed-agency, will-organization: Political timescales are not merely nested
 - [ARG-025](../../record/arguments.d/ARG-025.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Matched trajectories → organizational self
 - [CLAIM-427](../../record/claims.d/CLAIM-427.md): 0 relation(s) inside, 1 outside; also on distributed-agency: Three grades of evidence for perspectives
 

@@ -6,9 +6,10 @@
 
 **Replaced** — a later account covers the same ground better, and this one names it.
 
-2 of 2470 THEORY documents. Back to the [full index](../README.md).
+3 of 2476 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|
 | [THEORY-964](../../../record/theory.d/THEORY-964.md) v3 | Partial monitoring has four regret rates | Bartók, Foster, Pál, Rakhlin and Szepesvári (2014), [LIT-1528](../../../record/literature.d/LIT-1528.md), read in [NOTE-1164](../../../record/notes.d/NOTE-1164.md). Four classes, trivial, easy, hard and hopeless, with conditions checkable from the matrices before play. It classifies the best policy for a fixed, known game. It does not cover a policy that is barred from some actions, a feedback structure that changes during play, or finite-horizon constants, and its adversarial half excludes degenerate games. | Superseded — by [THEORY-963](../../../record/theory.d/THEORY-963.md) |
 | [THEORY-1725](../../../record/theory.d/THEORY-1725.md) v2 | Structure measures alone link models to process | The central account of [LIT-2498](../../../record/literature.d/LIT-2498.md), skimmed in [NOTE-1802](../../../record/notes.d/NOTE-1802.md). Proposed until its promote_when is met. | Superseded — by [THEORY-1800](../../../record/theory.d/THEORY-1800.md) |
+| [THEORY-2465](../../../record/theory.d/THEORY-2465.md) v2 | Agents that set their own goals should internalize language and culture, using them to represent, imagine and receive guidance about goals | Colas, Karch, Moulin-Frier and Oudeyer, language and culture internalization for autotelic AI (2022). The account the record expects to draw from the work, attributed at the owner's direction of 2026-12-04 ("file anticipated readings from here forward. register the LITs deferred."). It is stated from the assistant's prior knowledge of the work. The work is unread, so the statement is unverified until read, and the record may build on it meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session); adopting it is the owner's call. | Superseded — by [THEORY-2448](../../../record/theory.d/THEORY-2448.md) |

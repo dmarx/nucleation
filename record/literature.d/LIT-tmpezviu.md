@@ -39,10 +39,10 @@ summary: >-
   exchange (its section on chemical reaction network theory and Petri
   nets), A says it identifies distinct autocatalytic core architectures
   and investigates how their structure influences viability; unverified
-  until read. It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does catalytic closure
+  until read. It bears on [QUESTION-580](../questions.d/QUESTION-580.md) (does catalytic closure
   suffice for organizational closure) and on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent
   capacities need a production cycle; a self-loop is not closure), and
-  is one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the
+  is one of the formal works [LEAD-393](../leads.d/LEAD-393.md) would set against the
   record's account.
 ---
 # LIT-tmpezviu: Universal motifs and the diversity of autocatalytic systems
@@ -59,7 +59,7 @@ Deferred, unread; it grounds nothing. In A7 of the exchange (its section on
 chemical reaction network theory and Petri nets), A says it identifies
 distinct autocatalytic core architectures and investigates how their
 structure influences viability; unverified until read. It bears on
-[QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md) (does catalytic closure suffice for organizational
+[QUESTION-580](../questions.d/QUESTION-580.md) (does catalytic closure suffice for organizational
 closure) and on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle; a
-self-loop is not closure), and is one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md)
+self-loop is not closure), and is one of the formal works [LEAD-393](../leads.d/LEAD-393.md)
 would set against the record's account.

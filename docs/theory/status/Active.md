@@ -6,7 +6,7 @@
 
 **The current account** — the account the record holds and argues in; how it is supported is its warrant, not its status.
 
-944 of 2470 THEORY documents. Back to the [full index](../README.md).
+944 of 2476 THEORY documents. Back to the [full index](../README.md).
 
 | # | Title | Summary | Status |
 |---|---|---|---|

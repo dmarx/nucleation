@@ -10,7 +10,7 @@ history:
   date: '2026-12-05'
   note: >-
     Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-tmp9ies6): untried, since the record's reading finds no one
+    (ADR-171): untried, since the record's reading finds no one
     has done this study: QUESTION-095: "The case asks how a change
     in per-use cost across model generations moves the break-even,
     which none of the readings above measures." No other change.

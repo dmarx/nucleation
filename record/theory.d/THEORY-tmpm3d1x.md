@@ -21,7 +21,7 @@ date: '2026-12-05'
 source:
 - LIT-tmpug7nh
 bears_on:
-- QUESTION-tmppb3lo
+- QUESTION-580
 summary: >-
   Cornish-Bowden and Cárdenas, Contrasting theories of life (2019). The
   account the record expects to draw from the work, attributed at the
@@ -54,7 +54,7 @@ work, which is unread.
 
 ## Bearing on the record
 
-It bears on [QUESTION-tmppb3lo](../questions.d/QUESTION-tmppb3lo.md), which asks whether catalytic closure
+It bears on [QUESTION-580](../questions.d/QUESTION-580.md), which asks whether catalytic closure
 suffices for organizational closure: on this account the theories
 converge, which, if right, narrows the gap the question asks about. It
 sets [TERM-070](../terms.d/TERM-070.md) in the company of the older theories.

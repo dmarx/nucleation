@@ -6,14 +6,15 @@ Notes taken during the work, to revisit at the next retrospective (RETRO) - what
 
 ## Currently — [December 2026](2026-12.md)
 
+- [5 Dec 05:33 — A converse on a relation that may name the anthology crashed luria repair: "luria skips remote codes" was checked against config load, not against the scan](2026-12.md#a-converse-on-a-relation-that-may-name-the-anthology-crashed-luria-repair-luria-skips-remote-codes-was-checked-against-config-load-not-against-the-scan)
 - [2 Dec 21:50 — Inherited the rule that an expected reading grounds nothing, and the owner overruled it](2026-12.md#inherited-the-rule-that-an-expected-reading-grounds-nothing-and-the-owner-overruled-it)
 - [2 Dec 03:29 — Readers as filers: one context from ledger to entries](2026-12.md#readers-as-filers-one-context-from-ledger-to-entries)
 
 ## All books
 
-45 entries across 2 books, newest first.
+46 entries across 2 books, newest first.
 
 | Book | Entries | First | Last |
 |---|--:|---|---|
-| [2026-12](2026-12.md) | 2 | 2026-12-02 | 2026-12-02 |
+| [2026-12](2026-12.md) | 3 | 2026-12-02 | 2026-12-05 |
 | [2026-11](2026-11.md) | 43 | 2026-11-21 | 2026-11-30 |

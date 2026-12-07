@@ -396,10 +396,10 @@ to the readings count as inside.
 - [CLAIM-725](../../record/claims.d/CLAIM-725.md): 1 relation(s) inside, 11 outside; also on organizational-normativity, rightful-power: Satisfaction conditions do not carry warrant
 - [CLAIM-400](../../record/claims.d/CLAIM-400.md): 0 relation(s) inside, 9 outside; also on distributed-agency, formal-apparatus: A legibility state adds a mode to the loop
 - [CLAIM-685](../../record/claims.d/CLAIM-685.md): 0 relation(s) inside, 6 outside; also on dependence-and-domination, organizational-normativity, self-correction: Self-revision beats monitoring when standards fail
+- [CLAIM-704](../../record/claims.d/CLAIM-704.md): 1 relation(s) inside, 6 outside; also on distributed-agency, rightful-power: Under overload, scheduling distributes rights
 - [CLAIM-747](../../record/claims.d/CLAIM-747.md): 1 relation(s) inside, 6 outside; also on dependence-and-domination, rightful-power: Options are not a neutral baseline
 - [CLAIM-559](../../record/claims.d/CLAIM-559.md): 1 relation(s) inside, 5 outside; also on readiness, formal-apparatus: Activate-then-cancel can both be optimal
 - [CLAIM-585](../../record/claims.d/CLAIM-585.md): 1 relation(s) inside, 5 outside; also on readiness, formal-apparatus: Sufficient budgets form a nonconvex up-set
-- [CLAIM-704](../../record/claims.d/CLAIM-704.md): 1 relation(s) inside, 5 outside; also on distributed-agency, rightful-power: Under overload, scheduling distributes rights
 - [CLAIM-1029](../../record/claims.d/CLAIM-1029.md): 1 relation(s) inside, 5 outside; also on distributed-agency: Role-indexed grants avoid factions and capture
 - [CLAIM-646](../../record/claims.d/CLAIM-646.md): 0 relation(s) inside, 4 outside; also on realizability, formal-apparatus: Peak thresholds do not fix cumulative costs
 - [CLAIM-879](../../record/claims.d/CLAIM-879.md): 1 relation(s) inside, 4 outside; also on distributed-agency, dependence-and-domination: Earlier irreversibility erodes oversight gradually

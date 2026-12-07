@@ -46,7 +46,7 @@ summary: >-
   It bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle)
   and on [CLAIM-604](../claims.d/CLAIM-604.md) (flux-repaired structures have an ignition point, and
   an outage after which restoring supply does not relight them), and is
-  one of the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's
+  one of the formal works [LEAD-393](../leads.d/LEAD-393.md) would set against the record's
   account.
 ---
 # LIT-tmp8gsop: A Petri net approach to the study of persistence in chemical reaction networks
@@ -68,4 +68,4 @@ test of which losses are organizationally irreversible; unverified until
 read. It bears on [CLAIM-516](../claims.d/CLAIM-516.md) (persistent capacities need a production cycle)
 and on [CLAIM-604](../claims.d/CLAIM-604.md) (flux-repaired structures have an ignition point, and an
 outage after which restoring supply does not relight them), and is one of
-the formal works [LEAD-tmpprt7l](../leads.d/LEAD-tmpprt7l.md) would set against the record's account.
+the formal works [LEAD-393](../leads.d/LEAD-393.md) would set against the record's account.

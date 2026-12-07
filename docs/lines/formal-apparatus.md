@@ -19,7 +19,7 @@ results that hold whatever any substantive line concludes — gluing and context
 | TERM | 9 | 19 | 0 | 0 | 28 |
 | CASE | 9 | 39 | 0 | 0 | 48 |
 | ARG | 1 | 57 | 18 | 0 | 76 |
-| LEAD | 22 | 0 | 0 | 3 | 25 |
+| LEAD | 25 | 0 | 0 | 3 | 28 |
 
 ## Open questions
 
@@ -779,6 +779,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [CLAIM-1758](../../record/claims.d/CLAIM-1758.md): 1 relation(s) inside, 3 outside; also on learning-and-inquiry: Where developmental returns are diminishing given what has been observed, one-step valuation loses at most a factor 1−1/e against full foresight, and where they increase the loss is unbounded
 - [TERM-143](../../record/terms.d/TERM-143.md): 0 relation(s) inside, 3 outside; also on learned-structure: bulk
 - [CASE-242](../../record/cases.d/CASE-242.md): 1 relation(s) inside, 3 outside; also on record-as-apparatus, distributed-agency: Fire-alarm chain probed at four points
+- [LEAD-379](../../record/leads.d/LEAD-379.md): 1 relation(s) inside, 3 outside; also on pragmatic-transport: Write up the open problems of directed transport across a change of cover, with the counterexamples the record proved, as a bounded note
 - [CLAIM-040](../../record/claims.d/CLAIM-040.md): 0 relation(s) inside, 2 outside; also on pragmatic-transport: Symmetry is invariance; Noether is the point
 - [CLAIM-371](../../record/claims.d/CLAIM-371.md): 0 relation(s) inside, 2 outside: Incomparable profiles are trade-offs
 - [CLAIM-380](../../record/claims.d/CLAIM-380.md): 1 relation(s) inside, 2 outside; also on pragmatic-transport: Bayes-risk increase on finite states and outcomes
@@ -801,6 +802,7 @@ to the readings count as inside. Members [ADR-085](../../record/decisions.d/ADR-
 - [ARG-276](../../record/arguments.d/ARG-276.md): 1 relation(s) inside, 2 outside; also on will-organization: The exchange's regulation model, by formal application, shows an activity producing the demand it relieves
 - [LEAD-205](../../record/leads.d/LEAD-205.md): 0 relation(s) inside, 2 outside; also on nucleating-argument: Read the two semicontraction papers, to see whether contraction with respect to a seminorm states in one theory what the record puts together from Markov retention and partial contraction, and whether its conditions say which features a restatement conserves
 - [LEAD-371](../../record/leads.d/LEAD-371.md): 1 relation(s) inside, 2 outside; also on learning-and-inquiry: Read the system-identification and experimental-design results that would say when a family of formative interventions is separating
+- [LEAD-393](../../record/leads.d/LEAD-393.md): 0 relation(s) inside, 2 outside; also on distributed-agency: Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure
 - [CLAIM-759](../../record/claims.d/CLAIM-759.md): 0 relation(s) inside, 1 outside; also on learned-structure: Data symmetry partitions units only by permutation
 - [CLAIM-1508](../../record/claims.d/CLAIM-1508.md): 0 relation(s) inside, 1 outside; also on organizational-affect: Under continuing fresh supply, recirculation bounds the odds unless a class is supercritical
 - No relation at all: [CLAIM-1661](../../record/claims.d/CLAIM-1661.md), [CLAIM-1739](../../record/claims.d/CLAIM-1739.md), [QUESTION-578](../../record/questions.d/QUESTION-578.md), [TERM-228](../../record/terms.d/TERM-228.md)
@@ -1430,6 +1432,9 @@ lines.
 - [LEAD-338](../../record/leads.d/LEAD-338.md), Open, 0 rest on it: Characterize correction-safe condensation when a conclusion has alternative sufficient grounds: retention requirements stated on sets of entries, and the least safe condensation under them [advances [CLAIM-1427](../../record/claims.d/CLAIM-1427.md), [CLAIM-1448](../../record/claims.d/CLAIM-1448.md)] (also: records-of-inquiry, record-as-apparatus)
 - [LEAD-352](../../record/leads.d/LEAD-352.md), Open, 0 rest on it: Formalize control over the development of channel-specific susceptibility, and construct a system whose capacity to act grows while its capacity to govern its own architecture contracts [advances [CLAIM-1777](../../record/claims.d/CLAIM-1777.md), [CLAIM-542](../../record/claims.d/CLAIM-542.md)] (also: governing-possibility)
 - [LEAD-371](../../record/leads.d/LEAD-371.md), Open, 0 rest on it: Read the system-identification and experimental-design results that would say when a family of formative interventions is separating [advances [CLAIM-1776](../../record/claims.d/CLAIM-1776.md)] (also: learning-and-inquiry)
+- [LEAD-379](../../record/leads.d/LEAD-379.md), Open, 0 rest on it: Write up the open problems of directed transport across a change of cover, with the counterexamples the record proved, as a bounded note [advances [CLAIM-245](../../record/claims.d/CLAIM-245.md)] (also: pragmatic-transport)
+- [LEAD-389](../../record/leads.d/LEAD-389.md), Open, 0 rest on it: Write up robust compatibility indexed by what an agent reads and by what it spends as one bounded note [advances [CLAIM-537](../../record/claims.d/CLAIM-537.md), [CLAIM-572](../../record/claims.d/CLAIM-572.md)] (also: readiness)
+- [LEAD-393](../../record/leads.d/LEAD-393.md), Open, 0 rest on it: Compare the record's formal account of closure and production cycles with the recent formal and experimental work on organizational closure (also: distributed-agency)
 - [LEAD-030](../../record/leads.d/LEAD-030.md), Done, 0 rest on it: Run the laboratory of genres, which separates classes inferred, classes used and classes that reshape preferences [advances [CLAIM-762](../../record/claims.d/CLAIM-762.md), [QUESTION-113](../../record/questions.d/QUESTION-113.md)] (also: distributed-agency)
 - [LEAD-200](../../record/leads.d/LEAD-200.md), Done, 0 rest on it: Check whether a hierarchy of time scales, seen from one level, decays hyperbolically rather than exponentially: whether relaxation summed over the levels of an ultrametric tree gives a power law, and whether hyperbolic discounting is exponential discounting averaged over a spread of hazard rates, which would tie Ainslie's account of will to the time geometry of a hierarchy [advances [CLAIM-781](../../record/claims.d/CLAIM-781.md), [THEORY-1117](../../record/theory.d/THEORY-1117.md)] (also: will-organization)
 - [LEAD-205](../../record/leads.d/LEAD-205.md), Done, 0 rest on it: Read the two semicontraction papers, to see whether contraction with respect to a seminorm states in one theory what the record puts together from Markov retention and partial contraction, and whether its conditions say which features a restatement conserves (also: nucleating-argument)
