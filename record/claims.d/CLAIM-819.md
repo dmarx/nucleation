@@ -84,19 +84,19 @@ Near-decomposability, in Simon's sense, is the first. A finite correlation lengt
 
 The wording is the assistant's (Claude, in this session).
 
-## Note of 2026-12-07: the member of from-obstruction-to-reorganization in place of ARG-125
+## Note of 2026-12-07: the member of from-obstruction-to-reorganization in place of [ARG-125](../arguments.d/ARG-125.md)
 
-From-obstruction-to-reorganization cites the failed route, ARG-125, in
+From-obstruction-to-reorganization cites the failed route, [ARG-125](../arguments.d/ARG-125.md), in
 01-theory §2.3 ("Levels are not classes"): "a finite correlation length
 does not by itself yield levels in Simon's sense". That sentence draws on
-the finding, which is this claim. Under ADR-tmpwc5v5 as revised on
+the finding, which is this claim. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on
 2026-12-07, at the owner's word, the citation passes here: this claim
 becomes Active and the work's member, and the manuscript now cites it.
 
-ARG-125 is acknowledged as the route this finding came from. It was A's
+[ARG-125](../arguments.d/ARG-125.md) is acknowledged as the route this finding came from. It was A's
 bridge (the other assistant, A13 §9 of the exchange "Rich Get Richer Power
 Laws") from a finite correlation length to Simon's near-decomposability
-(THEORY-661), toward CLAIM-478. The assistant's verdict of 2026-11-21
-rejected that step for the reason this claim states. CLAIM-478's own
+([THEORY-661](../theory.d/THEORY-661.md)), toward [CLAIM-478](CLAIM-478.md). The assistant's verdict of 2026-11-21
+rejected that step for the reason this claim states. [CLAIM-478](CLAIM-478.md)'s own
 standing does not depend on it: it rests on a gap in rates, and holds by
 its own premises. The note is the assistant's (Claude, in this session).

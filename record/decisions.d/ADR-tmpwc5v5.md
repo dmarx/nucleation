@@ -111,7 +111,7 @@ for its burden rule without arguing it rests on that claim more, not less.
   full context"). A manuscript that cites a Rejected argument or claim is
   drawing on what the rejection found, or on the failed route as an example.
   That finding gets an in-force entry: a CLAIM or CASE filed Active
-  (ADR-tmpt3it7), or the held one that already states it, as ADR-136
+  ([ADR-tmpt3it7](ADR-tmpt3it7.md)), or the held one that already states it, as [ADR-136](ADR-136.md)
   already requires of a finding other entries build on. That entry is the
   member. Its body cites the retired entry, acknowledges it, and gives the
   full context: whose route it was, why it failed, and where the
