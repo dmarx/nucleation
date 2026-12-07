@@ -64,7 +64,7 @@ line:
 - pragmatic-transport
 works:
 - organizational-origins-of-misalignment
-answers:
+bears_on:
 - QUESTION-284
 grounds:
 - LIT-582
@@ -526,3 +526,15 @@ universality as an established conclusion." Its three relations of a
 specification to an entity (classifying, constituting, producing) are
 filed as [DISTINCTION-013](../distinctions.d/DISTINCTION-013.md), with this claim as the constitutive side.
 No change to the claim.
+
+## Note of 2026-12-07: bears on QUESTION-284, does not answer it
+
+Made Active with CLAIM-478, this claim met the lint's rule that an Open
+question with an Active answer is Answered or split (ADR-049). It answers
+QUESTION-284 "in general and only in part", as the question's summary says:
+it holds that constraints partly constitute what an entity is, and gives no
+criterion for when, which is what the question asks for. Its relation is
+changed from `answers` to `bears_on`, as the question's other partial
+contributors have it, and the question stays Open. At the owner's question
+of 2026-12-07 whether QUESTION-284 is satisfactorily answered. The note is
+the assistant's (Claude, in this session).
