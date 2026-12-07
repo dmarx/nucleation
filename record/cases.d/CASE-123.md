@@ -58,7 +58,6 @@ draws_on:
 - THEORY-850
 - THEORY-837
 ---
-<!-- inactive-ok-file: CLAIM-656 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: LIT-1324 — Unavailable; Stigler, named as a source the replies cited that no lawful copy reached -->
 
 # CASE-123: The regulator and two accounts

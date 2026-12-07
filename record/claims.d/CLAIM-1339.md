@@ -103,7 +103,6 @@ withdrawal of circulation after formation is the knockout that tells which.
   says.
 
 ## Note of 2026-11-25: when the withdrawal reads provenance, from the manuscript governance-of-becoming
-<!-- inactive-ok-file: CLAIM-953 CASE-365 — not in force; cited in the note of 2026-11-25 with their standing -->
 
 A tension the digest of Article 7's sources (d7) found, with no relation
 on the record (the audit of what was left out (2026-11-25), B25). This claim tells the two outcomes apart "by

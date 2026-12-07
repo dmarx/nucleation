@@ -1,6 +1,6 @@
 ---
 number: 541
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpp8p4i
 title: 'Wu-wei as well-placed control'
@@ -14,7 +14,7 @@ statement: >-
   no conflict to override, conflict settled cheaply by learned
   accommodation, and conflict met as it arises by small well-timed feedback,
   which may feel alike and differ in mechanism
-version: 3
+version: 4
 history:
 - version: 2
   date: '2026-11-06'
@@ -34,6 +34,15 @@ history:
     the classical texts on which wu-wei excludes ongoing monitored
     correction now bears on whether the name fits, and no longer defeats
     the claim. Title, body and status unchanged.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). The sinological
+    wait is over (CLAIM-1187); the OGY simulation is carried by
+    LEAD-tmp1oetj. The premise check found nothing else on the record
+    against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -116,7 +125,7 @@ the APS makes those free it should be Unfetched.
 
 The record has read no account of wu-wei: Slingerland ([LIT-1994](../literature.d/LIT-1994.md)) and Bruya ([LIT-910](../literature.d/LIT-910.md)) are Unavailable, so the sinological test its defeater names has not been run. Its formal instance, Ott, Grebogi and Yorke's method, is known here only second-hand ([LIT-1997](../literature.d/LIT-1997.md), [LIT-1972](../literature.d/LIT-1972.md), Unavailable). A reading of either would let the ruling be made.
 
-<!-- inactive-ok-file: CLAIM-998 CLAIM-1061 CLAIM-1122 CLAIM-711 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
+<!-- inactive-ok-file: CLAIM-1061 CLAIM-1122 CLAIM-711 — Proposed or Open; cited in the assistant's answer of 2026-11-23 on wu-wei -->
 
 ## Note of 2026-11-23: wu-wei across the exchange "Explain First Contact RL"
 

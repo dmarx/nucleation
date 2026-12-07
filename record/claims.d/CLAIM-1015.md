@@ -1,6 +1,6 @@
 ---
 number: 1015
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmp37le7
 title: 'Ecological unity of a self-like organization'
@@ -9,7 +9,7 @@ statement: >-
   perspective: it can be unified ecologically, by a historically maintained
   regime in which differentiated perspectives stay viable, mutually
   consequential and able to reorganize their relations
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -24,6 +24,14 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §12.3, §12.7. No other
     change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its only hold is
+    a missing case, carried by LEAD-tmpd5uvb. The premise check found
+    nothing else on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

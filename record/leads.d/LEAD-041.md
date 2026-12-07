@@ -1,10 +1,10 @@
 ---
 number: 41
-status: Open
+status: Done
 formerly:
 - LEAD-tmp4q1hz
 title: 'Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model''s two channels are perspectives'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
@@ -12,6 +12,16 @@ history:
     Flagged in the sweep of the Open leads of 2026-12-05
     (ADR-171): novelty-unchecked, since nothing the record
     holds says what others have done on it. No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Done, at the owner's word ("split 555 and 268, leave 550 open"), in
+    the follow-up to the promotion review of 2026-12-07. Its procedure is
+    CLAIM-899, which answers QUESTION-tmpwxciy, split from QUESTION-268;
+    its argument that the model's two channels are perspectives is
+    CLAIM-897, with the alternative CLAIM-898, waiting on the owner's
+    choice. Whether actual and dispositional potential agree stays with
+    QUESTION-268. advances moved from QUESTION-268 to the child.
 stage: idea
 delegation: human
 urgency: high
@@ -28,15 +38,15 @@ line:
 - organizational-affect
 - distributed-agency
 advances:
-- QUESTION-268
 - CLAIM-440
+- QUESTION-tmpwxciy
 summary: >-
   [CLAIM-440](../claims.d/CLAIM-440.md), the organizational-affect line's hub, says both things are
   owed. Named in [QUESTION-268](../questions.d/QUESTION-268.md) and [CLAIM-440](../claims.d/CLAIM-440.md). Filed by the backlog audit of
   2026-11-19.
 ---
 <!-- inactive-ok-file: TERM-076 — Proposed; the term the argument is stated in, cited in the dated note -->
-<!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
+<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-440 — Proposed; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-041: Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model's two channels are perspectives

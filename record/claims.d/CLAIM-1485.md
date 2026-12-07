@@ -57,7 +57,7 @@ summary: >-
   exchange "Explain Questions Answer Game"); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: ARG-272 CLAIM-1323 CLAIM-656 CLAIM-1475 CLAIM-1483 CLAIM-1489 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
+<!-- inactive-ok-file: ARG-272 CLAIM-1323 CLAIM-1475 CLAIM-1483 CLAIM-1489 — Proposed, Rejected or new; filed or cited in the filing of 2026-11-28 from the exchange "Explain Questions Answer Game" -->
 
 # CLAIM-1485: Generative abundance turns evaluation into assurance, and production follows
 

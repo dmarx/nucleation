@@ -1,6 +1,6 @@
 ---
 number: 495
-status: Proposed
+status: Active
 formerly:
 - THEORY-tmpc6rib
 promote_when: >-
@@ -20,7 +20,19 @@ statement: >-
   joint commitments, where children, unlike chimpanzees, protest, repair,
   take leave and share equally with a committed partner as they do not with
   others
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). The rival reading
+    of Killen (THEORY-2110) attacks a claim it does not make, and the
+    Schelling rival is answered at age three (ARG-123, CLAIM-766). The
+    test below age three and outside WEIRD samples is carried by
+    LEAD-tmptym87. The premise check found nothing else on the record
+    against holding it.
 tags:
 - moral-psychology
 - agency
@@ -146,7 +158,7 @@ bear on the rival; whether they exclude it is not settled by either
 reading.
 
 ## Note of 2026-11-20: developmental readings of 2026-11-20
-<!-- inactive-ok-file: CLAIM-766 THEORY-2121 THEORY-2108 THEORY-2113 LIT-2909 THEORY-2122 THEORY-2118 — Proposed or newly filed; readings and the claim cited -->
+<!-- inactive-ok-file: THEORY-2121 THEORY-2108 THEORY-2113 LIT-2909 THEORY-2122 THEORY-2118 — Proposed or newly filed; readings and the claim cited -->
 
 Readings filed for the owner's question whether three-year-olds have the
 theory of mind a mutual-expectation reading of equal sharing needs. They

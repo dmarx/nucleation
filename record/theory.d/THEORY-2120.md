@@ -57,7 +57,7 @@ expectations. Tacit limits in war must be qualitative to be recognized.
 Informal questionnaires and historical examples.
 
 ## Note of 2026-11-20: not available at age three
-<!-- inactive-ok-file: THEORY-2121 LIT-2909 THEORY-2113 CLAIM-766 — Proposed, Unavailable or newly filed; readings and the claim cited -->
+<!-- inactive-ok-file: THEORY-2121 LIT-2909 THEORY-2113 — Proposed, Unavailable or newly filed; readings and the claim cited -->
 
 Read against the developmental literature of 2026-11-20, this account's
 coordination by mutual expectation is not available to three-year-olds:

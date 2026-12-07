@@ -14,7 +14,7 @@ statement: >-
   the miscalibrated cue the counter describes, as in delusions with no
   motivational role; so whether false insight belongs to the gamed-evaluator
   structure is settled case by case, by whether a motive selects it
-version: 3
+version: 4
 history:
 - version: 1
   date: '2026-11-27'
@@ -36,6 +36,15 @@ history:
     The body and defeated_if brought into line with version 2, which had
     widened only the statement and title. Found while writing the line's
     SYNTHESIS.
+- version: 4
+  date: '2026-12-07'
+  note: >-
+    CLAIM-1441 moved from rests_on to complements, in the follow-up to the
+    promotion review of 2026-12-07, at the owner's word ("open the
+    follow-up PR as recommended"; the curation entry of 2026-12-07 08:56,
+    section 10): it contradicts CLAIM-1441's thesis and borrows its
+    description only for the no-motive case. The premise check found the
+    edge misplaced. No change to the statement.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -56,10 +65,11 @@ works:
 - organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1393
-- CLAIM-1441
 - CLAIM-1374
 uses:
 - DISTINCTION-001
+complements:
+- CLAIM-1441
 summary: >-
   Filed when the owner asked on 2026-11-27, "remind me what the pitch/options
   are here", about whether false insight belongs to [CLAIM-1393](CLAIM-1393.md)'s

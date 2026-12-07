@@ -94,7 +94,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-162 CLAIM-1015 CLAIM-1014 TERM-166 CLAIM-1024 SYNTHESIS-122 SYNTHESIS-043 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
+<!-- inactive-ok-file: TERM-162 TERM-166 CLAIM-1024 SYNTHESIS-122 SYNTHESIS-043 SYNTHESIS-103 SYNTHESIS-111 SYNTHESIS-124 — Proposed; components and neighbouring accounts, cited with their standing -->
 
 # SYNTHESIS-121: Correcting a regulator: separate achievements
 

@@ -71,7 +71,7 @@ works:
 - governance-of-possibility
 ---
 <!-- inactive-ok-file: CASE-215 — Proposed or new; cited from the note on A's predictions -->
-<!-- inactive-ok-file: THEORY-1368 CLAIM-184 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
+<!-- inactive-ok-file: THEORY-1368 — Proposed; the readings' accounts and A's proposals of 2026-11-04, cited as filed, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CLAIM-1085 CLAIM-1205 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CASE-406 CLAIM-1160 CLAIM-1107 CLAIM-1063 THEORY-2296 — new; filed by the lead run of 2026-11-23 on equal budgets -->
 

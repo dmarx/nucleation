@@ -46,7 +46,7 @@ summary: >-
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-656 ARG-088 THEORY-1665 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: ARG-088 THEORY-1665 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1891: Subsidy displacement and objective displacement are complementary mechanisms of the loss of investigative capacity, not rival explanations
 

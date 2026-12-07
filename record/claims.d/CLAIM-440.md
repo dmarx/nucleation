@@ -150,7 +150,7 @@ summary: >-
   fixed as one over the system's own states, and five consequences drawn.
 ---
 <!-- inactive-ok-file: CLAIM-1482 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: CLAIM-897 CLAIM-898 CLAIM-899 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
+<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; LEAD-041's argument, alternative, procedure and application, cited in the dated note -->
 <!-- inactive-ok-file: CLAIM-437 — Proposed; the owner's relativizing claim, cited as open -->
 <!-- inactive-ok-file: LIT-1433 — Unavailable, unread; Moors 2022, named as the book the novelty claim must be checked against -->
 <!-- inactive-ok-file: LIT-1441 LIT-1453 LIT-1456 LIT-1445 — Unavailable or Deferred, unread; the papers that state the accounts read here through later work by the same authors, and the one to read next -->

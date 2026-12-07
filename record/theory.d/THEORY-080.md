@@ -82,7 +82,6 @@ bears_on:
 bounds:
 - CLAIM-384
 ---
-<!-- inactive-ok-file: THEORY-084 — Proposed; THEORY-087 is extended in its regular half, which is derived, and THEORY-084 is named in Connections -->
 
 # THEORY-080: NTK eigenvalues schedule the Occam penalty
 

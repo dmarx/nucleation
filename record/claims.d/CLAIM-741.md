@@ -207,7 +207,7 @@ not why it is a wrong. Whether it is one stays with [CLAIM-723](CLAIM-723.md),
 [CLAIM-1155](CLAIM-1155.md) and the owner's ruling on [CLAIM-1184](CLAIM-1184.md). The join has not yet
 been put to an independent reader under [ADR-075](../decisions.d/ADR-075.md).
 
-<!-- inactive-ok-file: CLAIM-745 SYNTHESIS-102 — Proposed; the categorical gate and the account whose Arm B declined its join with this claim, cited as precedent -->
+<!-- inactive-ok-file: SYNTHESIS-102 — Proposed; the categorical gate and the account whose Arm B declined its join with this claim, cited as precedent -->
 
 **Correction of 2026-11-25 (the review of Part III, Part B).** The
 second bullet above is wrong. The review's independent reader of the

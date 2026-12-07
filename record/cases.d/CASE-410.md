@@ -1,6 +1,6 @@
 ---
 number: 410
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpktyr7
 title: 'The Juggernaut line''s route to the reshoot'
@@ -11,7 +11,7 @@ statement: >-
   gives favours circulation over a list that names the distributors by at
   most about five to one, and by under two if the case is known for the
   video's fame
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-23'
@@ -20,6 +20,15 @@ history:
     coding rules (written before reading), the coded testimony with each
     source's address and the date read, the model, its tests, the results
     and a sensitivity sweep are committed under scratch/studies/lead-188/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its only hold is
+    the testimony recheck, a wait carried by LEAD-252 and LEAD-188; the
+    model reproduces. The premise check found nothing else on the record
+    against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -57,7 +66,7 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-332 — Proposed; the thesis whose defeater this tests -->
-<!-- inactive-ok-file: CLAIM-1006 CLAIM-1026 CLAIM-1022 CLAIM-1052 NOTE-2396 NOTE-2412 NOTE-2411 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 NOTE-2396 NOTE-2412 NOTE-2411 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-410: The Juggernaut line's route to the reshoot
 

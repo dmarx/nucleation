@@ -32,7 +32,7 @@ summary: >-
   A6's fifth case, refined from A3, A4 §4 and A5. The design [QUESTION-108](../questions.d/QUESTION-108.md) asks
   for. Not run.
 ---
-<!-- inactive-ok-file: CLAIM-184 CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
+<!-- inactive-ok-file: CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: LIT-2497 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 <!-- inactive-ok-file: LIT-2272 — Deferred; cited in the note of 2026-11-12 for what each holds, not as settled -->
 <!-- inactive-ok-file: THEORY-1736 THEORY-1737 THEORY-1748 THEORY-1752 THEORY-1780 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->

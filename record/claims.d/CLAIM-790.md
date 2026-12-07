@@ -58,7 +58,7 @@ summary: >-
   they differ in what the reference is tied to. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-191 CLAIM-184 CLAIM-772 CLAIM-217 SYNTHESIS-066 CLAIM-315 CLAIM-793 CLAIM-789 — Proposed; the anchoring claims and readings this joins, and the objections it generalizes -->
+<!-- inactive-ok-file: CLAIM-191 CLAIM-772 CLAIM-217 SYNTHESIS-066 CLAIM-315 CLAIM-793 CLAIM-789 — Proposed; the anchoring claims and readings this joins, and the objections it generalizes -->
 
 # CLAIM-790: Anchoring secures what its reference is tied to
 

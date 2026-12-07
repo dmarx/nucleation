@@ -51,7 +51,7 @@ summary: >-
   the lean is not a choice. The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-365 CLAIM-958 — new; the run this reading is of, and the alternative reading -->
+<!-- inactive-ok-file: CLAIM-958 — new; the run this reading is of, and the alternative reading -->
 
 # CLAIM-956: Closing-nucleus loop is organizational closure
 

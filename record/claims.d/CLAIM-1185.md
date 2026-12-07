@@ -104,7 +104,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 
-<!-- inactive-ok-file: CLAIM-184 — Proposed or Open; cited in this filing of 2026-11-23 -->
 
 # CLAIM-1185: A miscalibrated protected beacon bounds correction
 

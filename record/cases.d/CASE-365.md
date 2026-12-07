@@ -1,6 +1,6 @@
 ---
 number: 365
-status: Proposed
+status: Active
 formerly:
 - CASE-tmpy4orj
 title: 'Nuclei that make their own teachers'
@@ -13,13 +13,31 @@ statement: >-
   still needed; nuclei that only repair teachers cut the supply needed but
   never to zero; and in finite numbers closure is a lifetime that grows with
   size
-version: 1
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-093. The code,
     tests and outputs are under scratch/studies/lead-093/.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Corrected the halving time with the supply kept on, in "What marks
+    closure": "8 to 39" misstated the range, which is 8.4 to 105.6 over
+    e4's eleven schedules, 8 to 39 holding only for σ ≥ 0.05, as the note
+    of 2026-11-25 gives from the rerun and as results/e4_founding.jsonl
+    holds. Corrected in the follow-up to the promotion review of
+    2026-12-07, at the owner's word: 'open the follow-up PR as
+    recommended'. No other change; status unchanged.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its hold, the
+    misstated range, is corrected in this change. The premise check found
+    nothing else on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -59,7 +77,7 @@ summary: >-
   model and its rates are the assistant's, invented. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-953 CLAIM-952 CLAIM-951 CLAIM-957 CLAIM-956 CLAIM-958 CASE-311 — new or Proposed; the claims filed from this run, and the neighbouring constructions it is compared with -->
+<!-- inactive-ok-file: CLAIM-956 CLAIM-958 CASE-311 — new or Proposed; the claims filed from this run, and the neighbouring constructions it is compared with -->
 
 # CASE-365: Nuclei that make their own teachers
 
@@ -187,7 +205,11 @@ the nucleus persists:
   point where the nucleus has hardly formed: its formation is still
   ahead, and it completes on teachers that the nuclei themselves make.
   After withdrawal at t_w, N takes about 120 to 275 time units to reach
-  half its maintained value. With the supply kept on it takes 8 to 39.
+  half its maintained value. With the supply kept on it takes 8.4 to
+  105.6 over e4's eleven schedules: 105.6 at σ = 0.01 and 55.7 at
+  σ = 0.02, both at k_T = 0.1, and 8 to 39 for σ ≥ 0.05. In every
+  schedule the supply kept on is faster than withdrawal (105.6 against
+  189.0 at σ = 0.01).
 - **Productive nucleus.** At the bistable base point the empty state never
   forms nuclei without a founding. Where the loop self-ignites
   (k_T = 0.02, β = 0.06), half the maintained N takes 120 time units
@@ -310,3 +332,7 @@ The figures above were compared. All match but one:
 - **Does not match.** "With the supply kept on it takes 8 to 39." Over e4's eleven schedules, the time for N to reach half its maintained value with the supply kept on runs from 8.4 to 105.6: it is 105.6 at σ = 0.01 and 55.7 at σ = 0.02, both at k_T = 0.1, and the first of these is the table's first row. The range 8 to 39 holds for σ ≥ 0.05. The point the sentence serves stands, since in every schedule the supply kept on is faster than withdrawal (105.6 against 189.0 at σ = 0.01).
 
 What holds it back: the one misstated figure. The run reproduces; the case's text does not, at that sentence. The correction is this note; whether that suffices for the case to go Active, or the sentence is to be revised first, is left to the owner or the next status pass. No status change. The note is the assistant's (Claude, in this session).
+
+## Note of 2026-12-07: corrected
+
+The hold the note of 2026-11-25 named, the one misstated figure, is met. The sentence in "What marks closure" now gives 8.4 to 105.6 over e4's eleven schedules, and 8 to 39 only for σ ≥ 0.05. Checked against the stored `results/e4_founding.jsonl`, which the rerun reproduced: `t_half_supply_kept` is 105.6, 55.7, 28.3, 17.4 and 8.4 at k_T = 0.1 and σ = 0.01, 0.02, 0.05, 0.1 and 0.3, and 22.1 to 38.7 at σ = 0.05 over k_T = 0.03 to 0.18. Written in by the assistant (Claude, in this session) in the follow-up to the promotion review of 2026-12-07 (curation entry of 2026-12-07, section 10), at the owner's word: "open the follow-up PR as recommended". Whether the case goes Active is the next status pass's; no status change here.

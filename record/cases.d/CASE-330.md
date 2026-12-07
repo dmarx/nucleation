@@ -13,7 +13,7 @@ statement: >-
   of holding prevails in two, ambivalence is shown only for Burns's tenure
   and 1980–81 and only under some readings, and no persistence or resumption
   can be read
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -30,6 +30,13 @@ history:
     curation entry of 2026-12-07 08:56), at the owner's word: "promote the
     652". A manuscript's argument works it in, so its wording is adopted,
     and the review found nothing on the record against holding it.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    bears_on moved from QUESTION-268 to its Answered child
+    QUESTION-tmpwxciy, at the owner's word ("split 555 and 268, leave 550
+    open"), in the follow-up to the promotion review of 2026-12-07: the
+    case applies the procedure that answers the child.
 standing: documented
 kind: executed-study
 tags:
@@ -40,10 +47,10 @@ date: '2026-11-22'
 line:
 - organizational-affect
 - distributed-agency
-bears_on:
-- QUESTION-268
 illustrates:
 - CLAIM-897
+bears_on:
+- QUESTION-tmpwxciy
 summary: >-
   [LEAD-041](../leads.d/LEAD-041.md) asked for the procedure of [QUESTION-268](../questions.d/QUESTION-268.md) to be applied to one
   record of conduct. The record chosen is the FOMC's: public, kept in time
@@ -62,7 +69,7 @@ summary: >-
   noise. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-897 CLAIM-899 CLAIM-898 — new on 2026-11-22; the argument, the procedure and the alternative reading filed with this case for LEAD-041 -->
+<!-- inactive-ok-file: CLAIM-897 CLAIM-898 — new on 2026-11-22; the argument, the procedure and the alternative reading filed with this case for LEAD-041 -->
 
 # CASE-330: Fed rate decisions as two perspectives
 

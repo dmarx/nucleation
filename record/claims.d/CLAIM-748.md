@@ -99,7 +99,6 @@ summary: >-
   opposing party's conduct in the dispute changes what pursuing
   correction costs the other side.
 ---
-<!-- inactive-ok-file: CLAIM-731 — filed from the same exchange, Proposed or new -->
 
 # CLAIM-748: Litigation as siege
 

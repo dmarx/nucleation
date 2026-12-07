@@ -52,7 +52,6 @@ summary: >-
   in general ([THEORY-429](THEORY-429.md)) to a claim about politics as a domain. It does not
   show that any political outcome was locked in by an early contingent event.
 ---
-<!-- inactive-ok-file: CLAIM-184 — Proposed; the accounts and claims it bears on, named, not leaned on -->
 
 # THEORY-885: Politics is more path dependent than markets
 

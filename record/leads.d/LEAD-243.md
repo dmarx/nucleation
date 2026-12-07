@@ -47,7 +47,7 @@ summary: >-
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1219 CLAIM-364 — Proposed; the claims filed with this from A20–A24 it would test, and the held equivalence claim -->
+<!-- inactive-ok-file: CLAIM-1219 — Proposed; the claims filed with this from A20–A24 it would test, and the held equivalence claim -->
 
 # LEAD-243: Build a multi-agent environment in which cooperation can change the participants' capacities and dependencies, implicit contracts can form and governance can be revised, and compare regimes matched on joint production and ordinary behaviour by their responses to withdrawal, disagreement, renegotiation and unforeseen contingencies
 

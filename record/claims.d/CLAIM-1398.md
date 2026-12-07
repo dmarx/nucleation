@@ -58,7 +58,7 @@ summary: >-
 <!-- inactive-ok-file: TERM-181 CLAIM-1443 CLAIM-1704 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: CLAIM-1808 CLAIM-1810 LIT-3524 — Proposed, Rejected or new; entries this filing cites as open -->
 
-<!-- inactive-ok-file: CLAIM-656 CLAIM-1287 — Proposed; the owner's and A's held neighbours -->
+<!-- inactive-ok-file: CLAIM-1287 — Proposed; the owner's and A's held neighbours -->
 <!-- inactive-ok-file: CLAIM-1359 ARG-264 LIT-3277 LIT-3268 — filed with this claim from the same exchange, Proposed or Deferred -->
 
 # CLAIM-1398: Paperclip maximizing is already here, in which objectives may steer behaviour

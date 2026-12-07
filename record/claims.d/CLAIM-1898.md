@@ -53,7 +53,7 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-656 CLAIM-1525 THEORY-1665 ARG-088 — Proposed; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1525 THEORY-1665 ARG-088 — Proposed; entries this filing cites as open -->
 
 # CLAIM-1898: Journalism is a constituent process of collective volition, not only a product
 

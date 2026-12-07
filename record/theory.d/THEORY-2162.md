@@ -38,7 +38,6 @@ summary: >-
   matters as much in total. The record's best evidence that [CLAIM-835](../claims.d/CLAIM-835.md)'s
   disagreement occurs in trained models.
 ---
-<!-- inactive-ok-file: CLAIM-835 — Proposed or new; the reading this account comes from and the claim it bears on -->
 
 # THEORY-2162: Low-amplified directions sway predictions most
 

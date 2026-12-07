@@ -63,7 +63,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; THEORY-056 is the account this one is weighed against, THEORY-029 is named to say this one does not bear on it -->
 <!-- inactive-ok-file: LIT-600 — Unavailable, unread; Norman & Shallice named as the tradition EVC formalises, not leaned on -->
 <!-- inactive-ok-file: THEORY-067 THEORY-062 THEORY-061 — new in this batch; accounts this one is set beside -->
-<!-- inactive-ok-file: CASE-382 CLAIM-981 — new on 2026-11-22; the cost-side fit and its finding, cited in the note of 2026-11-22 -->
 
 # THEORY-070: Control allocation is a cost-benefit computation
 

@@ -64,7 +64,7 @@ summary: >-
   evolves only as far as the user can reach a revision. The wording is A's (ChatGPT, at A64 of the exchange "Branch ·
   Branch · Propose Executive Summaries"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1378 CLAIM-731 — Proposed; the readiness and friction claims it sits beside -->
+<!-- inactive-ok-file: CLAIM-1378 — Proposed; the readiness and friction claims it sits beside -->
 
 # CLAIM-1616: Formal amendment authority and constitutional reach can diverge
 

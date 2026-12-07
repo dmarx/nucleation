@@ -1,6 +1,6 @@
 ---
 number: 382
-status: Proposed
+status: Active
 formerly:
 - CASE-tmprt0hl
 title: 'Effort-cost model of control'
@@ -11,7 +11,16 @@ statement: >-
   reward-only model, so for about three-quarters of agents the control
   intensity elected falls as its cost rises, while a need-for-cognition
   minority seek effort
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("open the follow-up PR as recommended"),
+    in the follow-up to the promotion review of 2026-12-07 (ADR-tmp0ao99;
+    the curation entry of 2026-12-07 08:56, section 10). Its only hold is
+    the rerun of the fit on refetched data, a wait carried by LEAD-252.
+    The premise check found nothing else on the record against holding it.
 standing: documented
 kind: executed-study
 tags:
@@ -29,7 +38,6 @@ illustrates:
 - CLAIM-162
 ---
 <!-- inactive-ok-file: CLAIM-162 — Proposed; the claims this study illustrates and the EVC account it fits, all open -->
-<!-- inactive-ok-file: CLAIM-981 — new in this batch; the finding this study grounds -->
 
 # CASE-382: Effort-cost model of control
 

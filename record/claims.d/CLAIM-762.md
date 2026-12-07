@@ -204,7 +204,6 @@ within the class of aligned configurations, not uniformity over the sphere.
 A note, no relation.
 
 ## Note of 2026-11-22: the laboratory of genres, run in simulation
-<!-- inactive-ok-file: CASE-367 CLAIM-954 — new; the simulated laboratory of 2026-11-22 and the claim filed from it -->
 
 [LEAD-030](../leads.d/LEAD-030.md) said what would count for this claim's reading: classes that
 reshape preferences only when used. In [CASE-367](../cases.d/CASE-367.md) they did

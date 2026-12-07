@@ -42,7 +42,6 @@ summary: >-
   Named in [QUESTION-115](../questions.d/QUESTION-115.md) and [QUESTION-116](../questions.d/QUESTION-116.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-347 CLAIM-926 — new, filed 2026-11-22 from LEAD-026's study -->
 
 # LEAD-026: Simulate populations with the same turnover and aggregate statistics where the criteria of individuality disagree, and test a search procedure and a lagged block criterion against them
 

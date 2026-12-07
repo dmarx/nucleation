@@ -62,7 +62,6 @@ draws_on:
 - THEORY-1267
 - THEORY-1290
 ---
-<!-- inactive-ok-file: CASE-365 — new, filed under LEAD-093 on 2026-11-22 -->
 
 # CASE-190: Kinetic self-maintaining reconstruction
 

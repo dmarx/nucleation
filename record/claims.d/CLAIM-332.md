@@ -53,7 +53,7 @@ summary: >-
   owner's word, with A7's defeater priced by [CLAIM-154](CLAIM-154.md), which A7 said it
   needed. It does not say the fandom was the efficacious unit.
 ---
-<!-- inactive-ok-file: CASE-410 CLAIM-1006 CLAIM-1026 CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-332: Populations can steer institutions unintended
 

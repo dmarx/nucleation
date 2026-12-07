@@ -23,7 +23,7 @@ summary: >-
   orientation" is weaker than [CLAIM-030](../claims.d/CLAIM-030.md)'s operative intention.
 ---
 
-<!-- inactive-ok-file: CASE-410 CLAIM-1006 CLAIM-1026 CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-192 — Proposed; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # QUESTION-119: When a diffusely organized population with no procedure for collective judgment is credited with a stance, or with an effect on an outside institution, when is the credit due to the population as organized, and when is it a biased sample of what some members said or did?
 
