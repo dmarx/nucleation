@@ -3,13 +3,22 @@ number: 284
 status: Open
 formerly:
 - QUESTION-tmptrgg1
-title: 'In any domain, when do the constraints on an entity''s relations only characterize an entity individuated without them, and when do they partly constitute its identity, its boundary or what it can do; and are a boundary a process detects, one it maintains and one it constitutes three different things?'
-version: 2
+title: 'In any domain, for a stated kind of entity, what tells when the constraints on its relations partly constitute its identity, its boundary or what it can do, rather than only characterizing an entity individuated without them; and are a boundary a process detects, one it maintains and one it constitutes three different things?'
+version: 3
 history:
 - version: 2
   date: '2026-11-22'
   note: >-
     A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Narrowed under ADR-049 at the owner's word of 2026-12-07:
+    QUESTION-tmp3wwvo (part–whole constitution and interventions) and
+    QUESTION-tmpngeeb (constitution by an apparatus on CASE-321's model)
+    are split off as Answered children; the title now asks for a criterion
+    for a stated kind, which is what remains open. The question stays
+    Open.
 tags:
 - metaphysics
 - individuation
@@ -31,7 +40,7 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-477 CLAIM-157 — Proposed or Open; the partial answers and neighbouring questions, cited as open -->
 <!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
 
-# QUESTION-284: In any domain, when do the constraints on an entity's relations only characterize an entity individuated without them, and when do they partly constitute its identity, its boundary or what it can do; and are a boundary a process detects, one it maintains and one it constitutes three different things?
+# QUESTION-284: In any domain, for a stated kind of entity, what tells when the constraints on its relations partly constitute its identity, its boundary or what it can do, rather than only characterizing an entity individuated without them; and are a boundary a process detects, one it maintains and one it constitutes three different things?
 
 ## Why it is a question
 
@@ -211,3 +220,26 @@ members belong to. A fundamental symmetry, if any is, fixes its kinds
 without being realized, so for those kinds the question has no
 constitutive answer to give. Neither reading supplies the criterion this
 question asks for. The question is unchanged and stays Open.
+
+## Note of 2026-12-07: split under ADR-049
+
+At the owner's word ("go ahead and split QUESTION-284"), after the
+assistant's reading that the question is not answered as a whole. Two
+parts that Active entries settle are filed as children, each Answered:
+
+- QUESTION-tmp3wwvo: for part–whole constitution, interventions cannot in general
+  tell constitution from causal production, and one restricted
+  intervention can given the parts and their levels (CLAIM-528,
+  THEORY-1288, THEORY-1293).
+- QUESTION-tmpngeeb: on CASE-321's model, no evidence tells a partition an apparatus
+  constitutes from the one recovered from the dynamics it produces
+  (CLAIM-887).
+
+What stays open here is the core: for a stated kind, a criterion for when
+relations constitute a relatum's identity or boundary (TERM-088's
+constitutive individuation), with what evidence bears on it, and the three
+boundaries. CLAIM-477 and CLAIM-529 bear on it without a criterion; the
+removal test of THEORY-2269 and THEORY-2270 tells an imposed boundary from
+a maintained one, and nothing yet tells a detected boundary from a
+maintained one. Constitution by an apparatus beyond CASE-321's model also
+stays here. The question stays Open.

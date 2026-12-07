@@ -1,6 +1,6 @@
 ---
 number: 887
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpy1gmq
 title: 'Apparatus constitution predicts nothing of its own'
@@ -14,13 +14,20 @@ statement: >-
   dominating the coupling, so that constitution by an apparatus, as distinct
   from causal modification followed by discovery, makes no prediction of its
   own that survives
-version: 1
+version: 2
 history:
 - version: 1
   date: '2026-11-22'
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-057 as a
     delegated lead worker, from the study filed beside it.
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Promoted to Active under ADR-tmpt3it7 at the owner's word of
+    2026-12-07 splitting QUESTION-284: the assistant's result from running
+    LEAD-057 on CASE-321, resting on no claim, now the answer to
+    QUESTION-tmpngeeb.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -48,6 +55,8 @@ complements:
 - CLAIM-150
 - CLAIM-194
 - CLAIM-528
+answers:
+- QUESTION-tmpngeeb
 bears_on:
 - QUESTION-284
 summary: >-
@@ -64,7 +73,8 @@ summary: >-
   refuted reading, is not empirical, as [CLAIM-150](CLAIM-150.md) says of identification
   and [THEORY-1288](../theory.d/THEORY-1288.md) of part–whole constitution. It is about the third
   relation of [QUESTION-284](../questions.d/QUESTION-284.md)'s note of 2026-11-07 only. The wording is the
-  assistant's (Claude, in this session); adopting it is the owner's call.
+  assistant's (Claude, in this session); filed Active on 2026-12-07 under
+  ADR-tmpt3it7.
 ---
 <!-- inactive-ok-file: CASE-321 — new; the study this claim is grounded in -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the record's constitutive claim for its own objects, cited as open -->
