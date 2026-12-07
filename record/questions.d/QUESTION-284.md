@@ -35,7 +35,7 @@ summary: >-
   from characterization and from ordinary causal modification.
 ---
 <!-- inactive-ok-file: THEORY-2270 THEORY-2269 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: CASE-321 CLAIM-887 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
+<!-- inactive-ok-file: CASE-321 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed; cited in the note of 2026-11-07 -->
 <!-- inactive-ok-file: CLAIM-477 CLAIM-157 — Proposed or Open; the partial answers and neighbouring questions, cited as open -->
 <!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
@@ -221,25 +221,25 @@ without being realized, so for those kinds the question has no
 constitutive answer to give. Neither reading supplies the criterion this
 question asks for. The question is unchanged and stays Open.
 
-## Note of 2026-12-07: split under ADR-049
+## Note of 2026-12-07: split under [ADR-049](../decisions.d/ADR-049.md)
 
 At the owner's word ("go ahead and split QUESTION-284"), after the
 assistant's reading that the question is not answered as a whole. Two
 parts that Active entries settle are filed as children, each Answered:
 
-- QUESTION-tmp3wwvo: for part–whole constitution, interventions cannot in general
+- [QUESTION-tmp3wwvo](QUESTION-tmp3wwvo.md): for part–whole constitution, interventions cannot in general
   tell constitution from causal production, and one restricted
-  intervention can given the parts and their levels (CLAIM-528,
-  THEORY-1288, THEORY-1293).
-- QUESTION-tmpngeeb: on CASE-321's model, no evidence tells a partition an apparatus
+  intervention can given the parts and their levels ([CLAIM-528](../claims.d/CLAIM-528.md),
+  [THEORY-1288](../theory.d/THEORY-1288.md), [THEORY-1293](../theory.d/THEORY-1293.md)).
+- [QUESTION-tmpngeeb](QUESTION-tmpngeeb.md): on [CASE-321](../cases.d/CASE-321.md)'s model, no evidence tells a partition an apparatus
   constitutes from the one recovered from the dynamics it produces
-  (CLAIM-887).
+  ([CLAIM-887](../claims.d/CLAIM-887.md)).
 
 What stays open here is the core: for a stated kind, a criterion for when
-relations constitute a relatum's identity or boundary (TERM-088's
+relations constitute a relatum's identity or boundary ([TERM-088](../terms.d/TERM-088.md)'s
 constitutive individuation), with what evidence bears on it, and the three
-boundaries. CLAIM-477 and CLAIM-529 bear on it without a criterion; the
-removal test of THEORY-2269 and THEORY-2270 tells an imposed boundary from
+boundaries. [CLAIM-477](../claims.d/CLAIM-477.md) and [CLAIM-529](../claims.d/CLAIM-529.md) bear on it without a criterion; the
+removal test of [THEORY-2269](../theory.d/THEORY-2269.md) and [THEORY-2270](../theory.d/THEORY-2270.md) tells an imposed boundary from
 a maintained one, and nothing yet tells a detected boundary from a
-maintained one. Constitution by an apparatus beyond CASE-321's model also
+maintained one. Constitution by an apparatus beyond [CASE-321](../cases.d/CASE-321.md)'s model also
 stays here. The question stays Open.

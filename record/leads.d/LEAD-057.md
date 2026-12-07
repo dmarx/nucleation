@@ -39,7 +39,7 @@ advances:
 summary: >-
   Named in [QUESTION-284](../questions.d/QUESTION-284.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-321 CLAIM-887 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
+<!-- inactive-ok-file: CASE-321 — new; the study and claim filed for LEAD-057 on 2026-11-22 -->
 
 # LEAD-057: On one dynamical model, compare a fixed preexisting partition, one recovered from measured dynamics, and one produced by coupling to an apparatus, and ask whether they make different counterfactual predictions
 
@@ -69,8 +69,8 @@ What remains: the other two relations (relations helping fix their relata, synch
 ## Note of 2026-12-07: Done
 
 At the owner's word ("set LEAD-057 to done"). Its result answers
-QUESTION-tmpngeeb, split from QUESTION-284 on 2026-12-07, which it now
-advances: CLAIM-887, Active, on CASE-321's model. What the note above says
+[QUESTION-tmpngeeb](../questions.d/QUESTION-tmpngeeb.md), split from [QUESTION-284](../questions.d/QUESTION-284.md) on 2026-12-07, which it now
+advances: [CLAIM-887](../claims.d/CLAIM-887.md), Active, on [CASE-321](../cases.d/CASE-321.md)'s model. What the note above says
 remains (the other two relations, other licences, nonlinear models) stays
-with QUESTION-284 and its other leads. The note is the assistant's (Claude,
+with [QUESTION-284](../questions.d/QUESTION-284.md) and its other leads. The note is the assistant's (Claude,
 in this session).

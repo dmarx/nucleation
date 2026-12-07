@@ -25,17 +25,17 @@ refines:
 
 ## Why it is a question
 
-It is A5's test from QUESTION-284 ("compare a fixed preexisting partition,
+It is A5's test from [QUESTION-284](QUESTION-284.md) ("compare a fixed preexisting partition,
 a partition recovered from measured dynamics, and an arrangement-dependent
 partition produced through coupling to an apparatus"), asked of the one
-model on which LEAD-057 ran it (CASE-321). It is the third of the three
-relations of the note of 2026-11-07 on QUESTION-284, dependence on an
+model on which [LEAD-057](../leads.d/LEAD-057.md) ran it ([CASE-321](../cases.d/CASE-321.md)). It is the third of the three
+relations of the note of 2026-11-07 on [QUESTION-284](QUESTION-284.md), dependence on an
 apparatus, worded to that model: an answer for one model does not answer
-the question for all (ADR-049).
+the question for all ([ADR-049](../decisions.d/ADR-049.md)).
 
 ## The answer
 
-**No.** CLAIM-887 (Active, the assistant's, run for LEAD-057) answers it.
+**No.** [CLAIM-887](../claims.d/CLAIM-887.md) (Active, the assistant's, run for [LEAD-057](../leads.d/LEAD-057.md)) answers it.
 On the model, the fixed and the recovered partitions make different
 counterfactual predictions whenever an intervention moves the coupling, so
 measurement decides between them. A partition the apparatus constitutes
@@ -44,11 +44,11 @@ the dynamics the apparatus produces, and so read it predicts worse wherever
 the apparatus is in place without dominating the coupling; tracking the
 dynamics, it predicts exactly what causal modification and discovery
 predict, and with the apparatus given states of its own, the recovered
-partition puts it inside the unit. This is the outcome QUESTION-284
+partition puts it inside the unit. This is the outcome [QUESTION-284](QUESTION-284.md)
 foresaw ("If none does, that is itself an answer").
 
 ## What the answer leaves to the parent
 
 Whether the same holds for other models, nonlinear ones or apparatus with
 memory, and whether any evidence tells constitution by an arrangement from
-causal modification in general, stays with QUESTION-284.
+causal modification in general, stays with [QUESTION-284](QUESTION-284.md).

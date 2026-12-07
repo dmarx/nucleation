@@ -26,9 +26,9 @@ refines:
 ## Why it is a question
 
 It is the second of the three relations the note of 2026-11-07 on
-QUESTION-284 found under the one word "constitution": the mechanists'
+[QUESTION-284](QUESTION-284.md) found under the one word "constitution": the mechanists'
 synchronic part–whole relation, as distinct from constitutive
-individuation (TERM-088) and from dependence on an apparatus. It is asked
+individuation ([TERM-088](../terms.d/TERM-088.md)) and from dependence on an apparatus. It is asked
 for this relation only. Its evidential form carries over to the others;
 that it is the same problem there has not been shown.
 
@@ -37,23 +37,23 @@ that it is the same problem there has not been shown.
 **In general, no; given the parts and their levels, one restricted
 intervention can.**
 
-- **CLAIM-528** (Active, the record's) answers it: interventions show
+- **[CLAIM-528](../claims.d/CLAIM-528.md)** (Active, the record's) answers it: interventions show
   production, not constitution. A pathway whose disabling changes the
   capacity after a delay is a cause and can be intervened on surgically,
   whereas every intervention on a capacity that consists in its parts also
   changes some part along another path, so that relation is
   underdetermined by intervention.
-- **THEORY-1288** (Active; Baumgartner and Casini) is the result it rests
+- **[THEORY-1288](../theory.d/THEORY-1288.md)** (Active; Baumgartner and Casini) is the result it rests
   on: if the whole supervenes on its parts and constitution is not causal,
   mutual manipulability by ideal interventions is unsatisfiable, and every
   model with constitutive dependence has a common-cause model with the same
   correlations under manipulation.
-- **THEORY-1293** (Active) is the qualification: a single intervention
+- **[THEORY-1293](../theory.d/THEORY-1293.md)** (Active) is the qualification: a single intervention
   that changes a part and the phenomenon simultaneously, directly changing
   at most one behaviour on each lower level, shows that the part is a
   constituent, given that the parts and their levels are already known.
 
-THEORY-1294 (Proposed), that constitution is inferred only abductively
+[THEORY-1294](../theory.d/THEORY-1294.md) (Proposed), that constitution is inferred only abductively
 from the failure to break a coupling, bears on it and is not needed for
 the answer.
 
@@ -61,4 +61,4 @@ the answer.
 
 Every route here presupposes the boundary and the level hierarchy. Where a
 boundary comes from, and whether constituting relations fix a relatum's
-identity at all, stays with QUESTION-284.
+identity at all, stays with [QUESTION-284](QUESTION-284.md).

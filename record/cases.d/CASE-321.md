@@ -49,7 +49,7 @@ summary: >-
   the pair it couples. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-887 CLAIM-157 — new or Proposed; the claim this case grounds and neighbours cited as open -->
+<!-- inactive-ok-file: CLAIM-157 — new or Proposed; the claim this case grounds and neighbours cited as open -->
 
 # CASE-321: Partitions of a four-unit beam-like model
 
