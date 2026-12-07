@@ -1,6 +1,6 @@
 ---
 name: exchange-filing
-version: 3
+version: 4
 status: current
 purpose: >-
   Have the worker who ledgered a segment file its assigned entries and dated notes in a shared tree, listing its files for the lead to commit.
@@ -70,12 +70,16 @@ Other workers write in the same tree at the same time.
   - Owner's ideas: quote the owner verbatim; summary says it is the
     owner's, with turn ("the owner, U16 of the exchange "{EXCHANGE}"
     (ChatGPT, {DATE})").
-  - A's ideas: Proposed; summary ends "The wording is A's (ChatGPT, at
-    A<n> of the exchange "{EXCHANGE}"); adopting it is the
-    owner's call."
+  - A's ideas: summary ends "The wording is A's (ChatGPT, at A<n> of the
+    exchange "{EXCHANGE}")." Active if you hold it, Proposed if unsure
+    (ADR-179).
   - A gap you fill yourself (an unstated premise, a correction): the
     assistant's voice; summary ends "The wording is the assistant's
-    (Claude, in this session); adopting it is the owner's call."
+    (Claude, in this session)."
+  - Prose does not restate status (ADR-tmp9g6zh): no "adopting it is the
+    owner's call", no "Proposed because". A Proposed entry's doubt, or the
+    premise holding it back, goes in `status_note:`; an entry with no
+    doubt beyond awaiting the owner carries no `status_note`.
 - **Relations**: `rests_on` / `complements` / `corroborates` point to CLAIMs
   only; `grounds` to THEORY/CASE/LIT; `bears_on`/`answers` to QUESTIONs; a
   QUESTION needs `line:`; a LEAD `advances` the question or claim it would
@@ -137,6 +141,7 @@ added, anything skipped and why, findings the lead must know, then FILES.
 
 ## Changes
 
+- v4: the voice lines drop "adopting it is the owner's call", and a Proposed entry's reason goes in `status_note:` (ADR-tmp9g6zh). A's ideas are no longer filed Proposed by default: Active if held, Proposed if unsure, as ADR-179 says.
 - v3 (2026-12-05): the dated-note heading takes `{DATE}` instead of a
   literal date. For "Universal Memory Schema Argument".
 

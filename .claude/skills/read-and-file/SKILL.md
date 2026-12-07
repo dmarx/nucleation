@@ -371,10 +371,12 @@ the ledger found, not only when the owner asks.
   - *a question*: when the gap is open and the record should hold it so;
   - *a lead* (ADR-109): for a test or reading that would settle it.
 - **Say which gap it fills** and which turn or passage it answers. The
-  summary ends "The wording is the assistant's (Claude, in this session);
-  adopting it is the owner's call."
-- **File without offering first**, in the filing's pull request. Proposed
-  standing and the voice line keep adoption the owner's call. What only the
+  summary ends "The wording is the assistant's (Claude, in this session)."
+  Prose does not restate status: a Proposed fill's doubt goes in
+  `status_note:`, and a fill with no doubt beyond awaiting the owner
+  carries none (ADR-tmp9g6zh).
+- **File without offering first**, in the filing's pull request. The
+  owner adopts or demotes by status. What only the
   whole filing shows, across sources, is step 12's and is still offered
   first.
 - **Support judgements a fill makes** (a fill that narrows, qualifies or
