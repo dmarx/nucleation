@@ -46,6 +46,7 @@ line:
 - governing-possibility
 works:
 - governance-of-becoming
+- governance-of-possibility
 rests_on:
 - CLAIM-475
 - CLAIM-761

@@ -40,6 +40,8 @@ line:
 - realizability
 - will-organization
 - governing-possibility
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-1192
 - CLAIM-1051

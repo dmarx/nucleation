@@ -36,6 +36,7 @@ line:
 - organizational-affect
 works:
 - governance-of-becoming
+- governance-of-possibility
 complements:
 - CLAIM-731
 - CLAIM-1343

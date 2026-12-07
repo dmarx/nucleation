@@ -58,6 +58,8 @@ date: '2026-11-13'
 line:
 - distributed-agency
 - flourishing-and-meaning
+works:
+- governance-of-possibility
 grounds:
 - THEORY-863
 complements:

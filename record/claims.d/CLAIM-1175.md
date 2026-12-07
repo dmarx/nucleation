@@ -50,6 +50,8 @@ date: '2026-11-22'
 line:
 - distributed-agency
 - realizability
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-284
 - CLAIM-532

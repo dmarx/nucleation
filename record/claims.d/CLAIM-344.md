@@ -72,6 +72,7 @@ line:
 works:
 - political-economy-of-alignment
 - organizational-origins-of-misalignment
+- governance-of-possibility
 rests_on:
 - CLAIM-277
 - CLAIM-331
