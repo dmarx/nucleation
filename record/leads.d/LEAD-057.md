@@ -1,10 +1,10 @@
 ---
 number: 57
-status: Open
+status: Done
 formerly:
 - LEAD-tmp9h08b
 title: 'On one dynamical model, compare a fixed preexisting partition, one recovered from measured dynamics, and one produced by coupling to an apparatus, and ask whether they make different counterfactual predictions'
-version: 2
+version: 3
 history:
 - version: 2
   date: '2026-12-05'
@@ -12,7 +12,14 @@ history:
     Flagged in the sweep of the Open leads of 2026-12-05
     (ADR-171): novelty-unchecked, since nothing the record
     holds says what others have done on it. No other change.
-stage: idea
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Done, at the owner's word of 2026-12-07: carried out on one model on
+    2026-11-22, and its result now answers QUESTION-tmpngeeb, split from
+    QUESTION-284. Its stage is set to underway, the furthest the
+    vocabulary has, since the work was carried out.
+stage: underway
 delegation: agent
 urgency: high
 method:
@@ -58,3 +65,12 @@ empirical.
 Done by a delegated lead worker. The model: a four-unit linear Gaussian VAR(1) with intrinsic pairs and an apparatus that pairs the units the other way, chosen as the smallest system with two disjoint pairings and a coupling an apparatus can turn up or down. Five interventions, a gain sweep and a variant with probe states, filed as [CASE-321](../cases.d/CASE-321.md); script, tests and results under scratch/studies/lead-057/. The reading, a dilemma for the apparatus-dependent account, is [CLAIM-887](../claims.d/CLAIM-887.md). Every answer is said to be about dependence on an arrangement, the third relation of [QUESTION-284](../questions.d/QUESTION-284.md)'s note of 2026-11-07.
 
 What remains: the other two relations (relations helping fix their relata, synchronic part–whole constitution) are not touched; only one licence a partition gives, block-local prediction, is tested; and the model is linear with stipulated parameters. Whether the lead is done is the owner's call.
+
+## Note of 2026-12-07: Done
+
+At the owner's word ("set LEAD-057 to done"). Its result answers
+QUESTION-tmpngeeb, split from QUESTION-284 on 2026-12-07, which it now
+advances: CLAIM-887, Active, on CASE-321's model. What the note above says
+remains (the other two relations, other licences, nonlinear models) stays
+with QUESTION-284 and its other leads. The note is the assistant's (Claude,
+in this session).
