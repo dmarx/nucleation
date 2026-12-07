@@ -61,6 +61,8 @@ tags:
 date: '2026-10-31'
 line:
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 objects_to:
 - 'CLAIM-518'
 - 'CLAIM-608'

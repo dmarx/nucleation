@@ -64,6 +64,7 @@ summary: 'A44 §3 and §7 of the exchange "Explain First Contact RL" (ChatGPT,
   2026-11-22); adopting it is the owner''s call.'
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 

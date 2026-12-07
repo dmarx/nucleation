@@ -25,6 +25,8 @@ tags:
 line:
 - learning-and-inquiry
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-402
 - CLAIM-797

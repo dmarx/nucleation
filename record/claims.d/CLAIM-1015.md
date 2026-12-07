@@ -65,6 +65,7 @@ summary: >-
   the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-362 — Proposed; the term this claim is stated in, filed with it on 2026-11-22, and the non-domination criterion it cites -->
 

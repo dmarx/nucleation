@@ -35,6 +35,8 @@ date: '2026-11-26'
 line:
 - realizability
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-563
 - CLAIM-581

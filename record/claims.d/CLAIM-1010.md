@@ -60,6 +60,7 @@ summary: 'A38 §4 of the exchange "Explain First Contact RL" (ChatGPT, second
   2026-11-22); adopting it is the owner''s call.'
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-1010: Slow revision fails short-horizon demands

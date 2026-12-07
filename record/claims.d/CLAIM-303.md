@@ -88,6 +88,7 @@ line: nucleating-argument
 works:
 - luria-beyond-software
 - cost-structure-of-possibility
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-489
 bears_on:

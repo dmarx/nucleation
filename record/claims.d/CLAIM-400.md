@@ -101,6 +101,7 @@ summary: >-
   parameters reproduce.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: THEORY-936 — Proposed; cited in the note of 2026-10-25, nothing here rests on their being settled -->

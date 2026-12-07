@@ -76,6 +76,8 @@ date: '2026-10-31'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-414
 - CLAIM-194

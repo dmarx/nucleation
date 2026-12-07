@@ -45,6 +45,7 @@ line:
 - distributed-agency
 works:
 - architecture-of-will
+- organizational-origins-of-misalignment
 grounds:
 - CASE-325
 bears_on:

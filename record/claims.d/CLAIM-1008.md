@@ -26,6 +26,8 @@ date: '2026-11-23'
 line:
 - readiness
 - learning-and-inquiry
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-520
 rests_on:

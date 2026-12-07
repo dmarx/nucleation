@@ -57,6 +57,7 @@ summary: A40 §3 of the exchange "Explain First Contact RL" (ChatGPT, second
   call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 <!-- inactive-ok-file: THEORY-1052 — Proposed; cited in this filing of 2026-11-22 (second share) -->

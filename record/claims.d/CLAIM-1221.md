@@ -34,6 +34,7 @@ line:
 - readiness
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-124
 complements:

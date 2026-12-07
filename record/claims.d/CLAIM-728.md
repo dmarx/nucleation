@@ -67,6 +67,7 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-744 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-690 TERM-124 CLAIM-364 CLAIM-670 — Proposed; the record's nearest entries, cited with their standing -->

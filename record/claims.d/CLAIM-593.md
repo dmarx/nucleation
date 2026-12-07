@@ -98,6 +98,7 @@ summary: >-
   A's; the status review adopted it on 2026-11-06.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: ARG-075 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-615 — filed from the same exchange, Proposed -->

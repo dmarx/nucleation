@@ -43,6 +43,8 @@ date: '2026-11-04'
 line:
 - will-organization
 - organizational-affect
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-283
 complements:

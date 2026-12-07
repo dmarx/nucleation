@@ -86,6 +86,8 @@ date: '2026-10-23'
 line:
 - organizational-affect
 - will-organization
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-283
 - CLAIM-437

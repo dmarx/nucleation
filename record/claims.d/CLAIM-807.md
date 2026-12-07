@@ -38,6 +38,8 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-148
 - CLAIM-811

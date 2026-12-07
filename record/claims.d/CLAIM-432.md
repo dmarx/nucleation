@@ -86,6 +86,8 @@ date: '2026-10-23'
 line:
 - distributed-agency
 - organizational-affect
+works:
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-265
 rests_on:

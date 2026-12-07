@@ -59,6 +59,8 @@ date: '2026-10-22'
 line:
 - distributed-agency
 - organization-of-perspective
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-402
 grounds:

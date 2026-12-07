@@ -34,6 +34,8 @@ line:
 - learning-and-inquiry
 - readiness
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1004
 - CLAIM-287

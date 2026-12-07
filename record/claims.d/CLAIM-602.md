@@ -119,6 +119,7 @@ summary: >-
   session); adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-602: Supplied work erodes learned capacity

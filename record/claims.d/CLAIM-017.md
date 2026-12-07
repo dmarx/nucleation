@@ -59,3 +59,18 @@ capacities of the receiving system" third. The move is a change of emphasis, but
 it decides which of the two is the criterion, and nothing in the transcript
 argues it. A100's conclusion ("for particular observers and communicative
 purposes") is its nearest precedent.
+
+## Note of 2026-12-07: cited by organizational-origins-of-misalignment, mispaired
+
+ChatGPT's sketch for the work, A67 §11.5.1, "An epistemic example"
+(`motivating/sketch/A67.md`), opens "Consider a proposition recorded as
+CLAIM-017" and walks it from Proposed to Active to show that an entry keeps
+its identity while its standing changes. The passage draws on the code as a
+placeholder for any proposition; it draws on nothing this claim says, and the
+lifecycle it narrates is not this claim's (it is Superseded, not promoted).
+The work's outline already records the fault (§6: "real codes not used as
+hypotheticals (CLAIM-017, CLAIM-042)"). Under ADR-tmpwc5v5 the citation is
+mispaired and the claim is not a member of the work; the pass recording this
+is the curation entry of the membership sweep of 2026-12-07.
+
+The note is the assistant's (Claude, in this session).

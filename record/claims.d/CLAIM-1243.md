@@ -42,6 +42,7 @@ line:
 - realizability
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-531
 complements:

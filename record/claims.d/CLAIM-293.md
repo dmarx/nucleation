@@ -61,6 +61,7 @@ bears_on:
 - QUESTION-258
 works:
 - atlas
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-250 CLAIM-295 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-1761 THEORY-1778 THEORY-1780 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->

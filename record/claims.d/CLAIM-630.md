@@ -45,6 +45,8 @@ tags:
 date: '2026-11-08'
 line:
 - nucleating-argument
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-176
 - CLAIM-308

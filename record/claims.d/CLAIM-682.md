@@ -79,6 +79,7 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-461
 complements:

@@ -52,6 +52,8 @@ date: '2026-11-27'
 line:
 - gamed-evaluators
 - pragmatic-transport
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1393
 - CLAIM-1441

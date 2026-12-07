@@ -118,6 +118,7 @@ works:
 - atlas
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 grounds:
 - LIT-756
 objects_to:

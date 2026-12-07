@@ -59,6 +59,8 @@ date: '2026-10-30'
 line:
 - formal-apparatus
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-204
 grounds:

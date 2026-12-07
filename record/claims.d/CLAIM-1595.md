@@ -30,6 +30,8 @@ date: '2026-12-02'
 line:
 - learning-and-inquiry
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-761
 uses:

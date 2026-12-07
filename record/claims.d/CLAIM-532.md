@@ -148,6 +148,7 @@ summary: >-
 works:
 - conditions-of-correction
 - identity-and-development-of-organization
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-788 — Proposed; the dated note of 2026-11-21 -->
 <!-- inactive-ok-file: ARG-060 — filed from the same exchange, Proposed -->

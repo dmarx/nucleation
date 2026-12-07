@@ -85,6 +85,7 @@ line:
 works:
 - governance-of-possibility
 - cost-structure-of-possibility
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-477
 - CLAIM-331

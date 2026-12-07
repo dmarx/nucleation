@@ -61,6 +61,8 @@ date: '2026-10-11'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-154
 grounds:

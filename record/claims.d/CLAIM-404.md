@@ -176,6 +176,7 @@ bears_on:
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: LIT-2453 — Unfetched; filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 CLAIM-656 CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->

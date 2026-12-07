@@ -44,6 +44,8 @@ date: '2026-11-24'
 line:
 - transient-support
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1333
 complements:

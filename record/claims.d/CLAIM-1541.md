@@ -29,6 +29,8 @@ date: '2026-11-28'
 line:
 - readiness
 - learning-and-inquiry
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1003
 - CLAIM-1054

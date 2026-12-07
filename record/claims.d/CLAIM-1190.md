@@ -61,6 +61,8 @@ date: '2026-11-23'
 line:
 - learning-and-inquiry
 - realizability
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-092
 - TERM-095

@@ -126,6 +126,7 @@ line:
 - distributed-agency
 works:
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-624
 - CLAIM-709

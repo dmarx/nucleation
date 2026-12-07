@@ -27,6 +27,7 @@ line: will-organization
 works:
 - atlas
 - organization-of-will
+- organizational-origins-of-misalignment
 uses:
 - TERM-017
 summary: >-

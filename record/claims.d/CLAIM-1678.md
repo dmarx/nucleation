@@ -27,6 +27,8 @@ date: '2026-12-02'
 line:
 - dependence-and-domination
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-538
 - QUESTION-532

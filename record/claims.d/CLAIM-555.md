@@ -47,6 +47,8 @@ tags:
 date: '2026-11-04'
 line:
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-347
 complements:

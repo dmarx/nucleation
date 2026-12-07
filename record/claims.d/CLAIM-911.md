@@ -43,6 +43,8 @@ line:
 - rightful-power
 - organizational-normativity
 - dependence-and-domination
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-336
 - THEORY-1967

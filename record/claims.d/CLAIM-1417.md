@@ -28,6 +28,8 @@ date: '2026-11-27'
 line:
 - learning-and-inquiry
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-455
 - CLAIM-1450

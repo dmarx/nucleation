@@ -64,6 +64,8 @@ date: '2026-11-25'
 line:
 - dependence-and-domination
 - transient-support
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-605
 grounds:

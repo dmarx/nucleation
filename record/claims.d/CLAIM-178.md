@@ -87,6 +87,7 @@ works:
 - hyperarticles
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-037
 rests_on:

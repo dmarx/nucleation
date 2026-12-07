@@ -84,6 +84,7 @@ line:
 works:
 - atlas
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-152
 - CLAIM-075

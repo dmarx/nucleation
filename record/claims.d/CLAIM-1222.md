@@ -30,6 +30,7 @@ line:
 - distributed-agency
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-996
 - CLAIM-523

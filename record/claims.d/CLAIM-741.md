@@ -39,6 +39,8 @@ line:
 - organizational-normativity
 - will-organization
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-283
 complements:

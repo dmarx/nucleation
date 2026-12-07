@@ -41,6 +41,7 @@ line:
 - readiness
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-075
 summary: >-

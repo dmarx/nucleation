@@ -83,6 +83,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-710
 complements:

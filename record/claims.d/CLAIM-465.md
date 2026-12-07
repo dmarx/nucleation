@@ -40,6 +40,8 @@ tags:
 date: '2026-10-27'
 line:
 - will-organization
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-135
 complements:

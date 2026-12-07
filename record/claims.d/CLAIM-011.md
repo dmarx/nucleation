@@ -19,6 +19,8 @@ date: '2026-10-08'
 line:
 - pragmatic-transport
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-117
 undercuts:

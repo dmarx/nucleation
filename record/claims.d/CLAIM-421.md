@@ -96,6 +96,7 @@ bears_on:
 - QUESTION-257
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-421: Ceased enactment need not lose a perspective

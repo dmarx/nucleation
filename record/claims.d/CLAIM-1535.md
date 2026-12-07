@@ -30,6 +30,8 @@ line:
 - organizational-normativity
 - distributed-agency
 - scholarly-publishing
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1540
 statement: >-

@@ -28,6 +28,8 @@ date: '2026-12-02'
 line:
 - dependence-and-domination
 - flourishing-and-meaning
+works:
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-2376
 complements:

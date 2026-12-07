@@ -30,6 +30,7 @@ line:
 - learning-and-inquiry
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-064
 complements:

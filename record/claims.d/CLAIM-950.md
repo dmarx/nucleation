@@ -39,6 +39,8 @@ line:
 - dependence-and-domination
 - transient-support
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-605
 grounds:

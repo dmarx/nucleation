@@ -56,6 +56,8 @@ date: '2026-11-12'
 line:
 - organizational-normativity
 - pragmatic-transport
+works:
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-444
 - CASE-243

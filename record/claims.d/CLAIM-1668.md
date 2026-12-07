@@ -32,6 +32,8 @@ date: '2026-12-02'
 line:
 - dependence-and-domination
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1672
 - CLAIM-1681

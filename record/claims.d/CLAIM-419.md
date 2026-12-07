@@ -75,6 +75,7 @@ works:
 - atlas
 - luria-beyond-software
 - from-obstruction-to-reorganization
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-181
 grounds:

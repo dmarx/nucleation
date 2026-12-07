@@ -23,6 +23,8 @@ date: '2026-11-28'
 line:
 - dependence-and-domination
 - self-correction
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-713
 complements:

@@ -95,3 +95,19 @@ its one objects_to target, [CLAIM-008](CLAIM-008.md), is Superseded by it. Nothi
 record holds meets defeated_if: no reading shows a communicative category
 fixed by one level's observables ([NOTE-680](../notes.d/NOTE-680.md) calls its own bearing weak).
 The title was narrowed in the same revision, as the history says.
+
+## Note of 2026-12-07: cited by organizational-origins-of-misalignment, mispaired
+
+ChatGPT's sketch for the work, A83 §2.1, "Identity is independent of
+standing" (`motivating/sketch/A83.md`), shows **CLAIM-042** as an
+"Illustrative persistent intellectual object" in a figure whose caption calls
+it "an illustrative lifecycle, not a mandatory transition sequence or the
+actual history of CLAIM-042 in Nucleation". The passage draws on the code as
+a placeholder for any entry; it draws on nothing this claim says about the
+levels of communicative observables. The work's outline already records the
+fault (§6: "real codes not used as hypotheticals (CLAIM-017, CLAIM-042)").
+Under ADR-tmpwc5v5 the citation is mispaired and the claim is not a member of
+the work; the pass recording this is the curation entry of the membership
+sweep of 2026-12-07.
+
+The note is the assistant's (Claude, in this session).

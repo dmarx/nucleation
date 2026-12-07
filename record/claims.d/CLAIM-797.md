@@ -28,6 +28,8 @@ tags:
 date: '2026-11-21'
 line:
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-515
 uses:

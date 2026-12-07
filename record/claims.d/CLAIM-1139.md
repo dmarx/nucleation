@@ -50,6 +50,8 @@ date: '2026-11-22'
 line:
 - will-organization
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-519
 - QUESTION-034

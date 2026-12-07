@@ -37,6 +37,7 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-2110
 complements:

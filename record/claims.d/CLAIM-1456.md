@@ -23,6 +23,8 @@ date: '2026-11-26'
 line:
 - transient-support
 - dependence-and-domination
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-551
 complements:

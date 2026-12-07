@@ -31,6 +31,8 @@ line:
 - organizational-normativity
 - dependence-and-domination
 - organizational-affect
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-1320
 - CLAIM-680

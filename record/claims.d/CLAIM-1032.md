@@ -28,6 +28,8 @@ date: '2026-11-23'
 line:
 - readiness
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1012
 bears_on:

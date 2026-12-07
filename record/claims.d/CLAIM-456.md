@@ -41,6 +41,8 @@ tags:
 date: '2026-10-27'
 line:
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-161
 complements:

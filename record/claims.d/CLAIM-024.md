@@ -51,6 +51,8 @@ tags:
 - philosophy-of-science
 date: '2026-10-04'
 line: will-organization
+works:
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-487
 summary: >-

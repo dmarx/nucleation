@@ -30,6 +30,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-624
 bears_on:

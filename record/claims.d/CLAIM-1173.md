@@ -66,6 +66,7 @@ summary: A34 of the exchange "Explain First Contact RL" (ChatGPT, second share
 works:
 - atlas
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 
 

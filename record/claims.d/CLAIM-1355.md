@@ -22,6 +22,8 @@ date: '2026-11-26'
 line:
 - readiness
 - governing-possibility
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-180
 statement: >-

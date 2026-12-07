@@ -57,6 +57,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-479
 complements:

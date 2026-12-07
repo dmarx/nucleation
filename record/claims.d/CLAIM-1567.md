@@ -24,6 +24,8 @@ date: '2026-11-28'
 line:
 - will-organization
 - organizational-affect
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-445
 - CLAIM-446

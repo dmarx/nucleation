@@ -82,6 +82,7 @@ works:
 - atlas
 - capability-restraint-relational-freedom
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-603
 complements:

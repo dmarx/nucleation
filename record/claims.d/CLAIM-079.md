@@ -31,6 +31,7 @@ line:
 works:
 - governance-of-possibility
 - organization-of-will
+- organizational-origins-of-misalignment
 grounds:
 - THEORY-134
 - THEORY-132

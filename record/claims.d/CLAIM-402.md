@@ -76,6 +76,7 @@ line:
 works:
 - hyperarticles
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-342
 grounds:

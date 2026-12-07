@@ -71,6 +71,8 @@ date: '2026-10-23'
 line:
 - formal-apparatus
 - organizational-affect
+works:
+- organizational-origins-of-misalignment
 grounds:
 - LIT-1435
 summary: >-

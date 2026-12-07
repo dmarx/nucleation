@@ -34,6 +34,8 @@ tags:
 date: '2026-12-02'
 line:
 - dependence-and-domination
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-713
 - CLAIM-690

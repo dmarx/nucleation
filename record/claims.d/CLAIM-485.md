@@ -41,6 +41,8 @@ tags:
 date: '2026-10-28'
 line:
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-025
 grounds:

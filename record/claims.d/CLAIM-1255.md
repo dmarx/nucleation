@@ -41,6 +41,7 @@ line:
 - dependence-and-domination
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 uses:
 - TERM-100
 bears_on:

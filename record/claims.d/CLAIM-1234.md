@@ -23,6 +23,8 @@ tags:
 date: '2026-11-25'
 line:
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1247
 - CLAIM-1300

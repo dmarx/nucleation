@@ -34,6 +34,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - rightful-power
+works:
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-480
 rests_on:

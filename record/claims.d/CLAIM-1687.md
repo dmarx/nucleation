@@ -18,6 +18,8 @@ tags:
 date: '2026-12-02'
 line:
 - organizational-normativity
+works:
+- organizational-origins-of-misalignment
 objects_to:
 - CLAIM-1672
 summary: >-

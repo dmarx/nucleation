@@ -33,6 +33,8 @@ date: '2026-11-22'
 line:
 - record-as-apparatus
 - distributed-agency
+works:
+- organizational-origins-of-misalignment
 answers:
 - QUESTION-519
 rests_on:

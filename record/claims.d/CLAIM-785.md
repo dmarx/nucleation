@@ -40,6 +40,8 @@ date: '2026-11-21'
 line:
 - nucleating-argument
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-783
 - CLAIM-778

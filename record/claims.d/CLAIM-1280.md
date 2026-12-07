@@ -35,6 +35,8 @@ date: '2026-11-24'
 line:
 - dependence-and-domination
 - pragmatic-transport
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1243
 - CLAIM-1329

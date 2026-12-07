@@ -32,6 +32,8 @@ tags:
 - phenomenal-unity
 date: '2026-10-11'
 line: distributed-agency
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-046
 - TERM-045

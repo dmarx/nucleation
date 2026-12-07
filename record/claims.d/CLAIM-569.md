@@ -74,6 +74,7 @@ works:
 - governance-of-possibility
 - cost-structure-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-571
 uses:

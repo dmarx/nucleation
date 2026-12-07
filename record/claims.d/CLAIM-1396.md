@@ -30,6 +30,8 @@ date: '2026-11-26'
 line:
 - distributed-agency
 - will-organization
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-482
 - CLAIM-1359

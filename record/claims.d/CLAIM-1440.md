@@ -31,6 +31,8 @@ date: '2026-11-26'
 line:
 - records-of-inquiry
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-552
 summary: >-

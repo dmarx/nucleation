@@ -35,6 +35,8 @@ date: '2026-11-28'
 line:
 - organizational-affect
 - will-organization
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-193
 - TERM-208

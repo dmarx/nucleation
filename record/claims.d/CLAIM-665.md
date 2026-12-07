@@ -43,6 +43,8 @@ tags:
 date: '2026-11-12'
 line:
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 bears_on:
 - QUESTION-458
 summary: >-

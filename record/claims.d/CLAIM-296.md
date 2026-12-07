@@ -57,6 +57,8 @@ date: '2026-10-15'
 line:
 - distributed-agency
 - readiness
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-055
 grounds:

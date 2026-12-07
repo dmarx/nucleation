@@ -73,6 +73,7 @@ summary: >-
   reader's; adopting it is the owner's call.
 works:
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-545 THEORY-468 ARG-052 — Proposed, Rejected or new; cited as open, or as the verdict on a reading -->
 

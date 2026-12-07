@@ -48,6 +48,8 @@ date: '2026-11-15'
 line:
 - realizability
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-118
 complements:

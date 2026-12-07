@@ -54,6 +54,8 @@ date: '2026-11-21'
 line:
 - formal-apparatus
 - learned-structure
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-813
 grounds:

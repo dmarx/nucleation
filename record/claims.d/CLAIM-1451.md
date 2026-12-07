@@ -30,6 +30,8 @@ tags:
 date: '2026-11-26'
 line:
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-131
 summary: >-

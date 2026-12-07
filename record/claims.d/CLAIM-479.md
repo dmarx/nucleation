@@ -32,6 +32,8 @@ tags:
 date: '2026-10-27'
 line:
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 grounds:
 - CASE-131
 complements:

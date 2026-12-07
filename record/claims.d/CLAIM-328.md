@@ -83,6 +83,7 @@ summary: >-
 works:
 - atlas
 - governance-of-possibility
+- organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-617 — filed from the same exchange, Proposed -->
 

@@ -57,6 +57,7 @@ corroborates:
 - CLAIM-405
 works:
 - atlas
+- organizational-origins-of-misalignment
 ---
 # CLAIM-387: Deterministic IB optima need not nest
 

@@ -33,6 +33,7 @@ line:
 - will-organization
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - LIT-3252
 summary: >-

@@ -84,6 +84,7 @@ line:
 works:
 - governance-of-possibility
 - capability-restraint-relational-freedom
+- organizational-origins-of-misalignment
 grounds:
 - CASE-176
 - CASE-175

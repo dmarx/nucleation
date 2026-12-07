@@ -27,6 +27,8 @@ tags:
 date: '2026-11-25'
 line:
 - learning-and-inquiry
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1337
 summary: >-

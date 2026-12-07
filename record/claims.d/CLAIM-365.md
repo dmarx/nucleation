@@ -52,6 +52,8 @@ date: '2026-10-18'
 line:
 - distributed-agency
 - formal-apparatus
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-347
 - CLAIM-538

@@ -34,6 +34,8 @@ tags:
 date: '2026-11-30'
 line:
 - governing-possibility
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-099
 - CLAIM-1350

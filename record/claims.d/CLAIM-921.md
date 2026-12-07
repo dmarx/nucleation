@@ -119,6 +119,7 @@ summary: >-
 works:
 - governance-of-possibility
 - governance-of-becoming
+- organizational-origins-of-misalignment
 ---
 
 # CLAIM-921: Use-following budgets can lose a capability

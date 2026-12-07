@@ -33,6 +33,8 @@ date: '2026-12-02'
 line:
 - dependence-and-domination
 - transient-support
+works:
+- organizational-origins-of-misalignment
 rests_on:
 - CLAIM-1672
 - CLAIM-761

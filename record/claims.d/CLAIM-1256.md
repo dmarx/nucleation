@@ -30,6 +30,7 @@ line:
 - readiness
 works:
 - governance-of-becoming
+- organizational-origins-of-misalignment
 grounds:
 - CASE-424
 - LIT-3234

@@ -23,6 +23,7 @@ date: '2026-10-05'
 line: will-organization
 works:
 - organization-of-will
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-024
 - CLAIM-487

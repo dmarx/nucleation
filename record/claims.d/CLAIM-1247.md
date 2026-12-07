@@ -25,6 +25,8 @@ tags:
 date: '2026-11-25'
 line:
 - record-as-apparatus
+works:
+- organizational-origins-of-misalignment
 complements:
 - CLAIM-469
 summary: >-

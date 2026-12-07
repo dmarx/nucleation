@@ -29,6 +29,8 @@ date: '2026-12-02'
 line:
 - organizational-normativity
 - records-of-inquiry
+works:
+- organizational-origins-of-misalignment
 uses:
 - TERM-218
 summary: >-

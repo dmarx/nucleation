@@ -30,6 +30,8 @@ line:
 - learning-and-inquiry
 - distributed-agency
 - organizational-affect
+works:
+- organizational-origins-of-misalignment
 statement: >-
   Production–consumption, supply–demand, wanting–liking, question–answer
   and curation are distinguishable relations, each possibly
