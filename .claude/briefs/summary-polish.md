@@ -8,10 +8,10 @@ used:
 - date: '2026-12-02'
   pr: https://github.com/dmarx/nucleation/pull/913
   outcome: >-
-    Twenty-one drafts polished; found most syntheses lagging their lines, which led to ADR-tmprvith.
+    Twenty-one drafts polished; found most syntheses lagging their lines, which led to ADR-162.
 ---
 
-> Retired 2026-12-02: replaced by `summary-from-view.md` when ADR-tmprvith made the line view the map of a line. Kept as it was used.
+> Retired 2026-12-02: replaced by `summary-from-view.md` when ADR-162 made the line view the map of a line. Kept as it was used.
 
 # Brief: polish executive-summary drafts, one per line
 
@@ -53,8 +53,8 @@ to write the polished draft for each line assigned to you.
   accounts in another pull request (https://github.com/dmarx/nucleation/pull/912),
   not yet on staging. Read them in the tree /home/user/nucleation
   (read only): self-correction is
-  `record/syntheses.d/SYNTHESIS-tmp5yrlq.md`; organization-of-perspective
-  is `record/syntheses.d/SYNTHESIS-tmphlnvx.md`. In the frontmatter
+  `record/syntheses.d/SYNTHESIS-134.md`; organization-of-perspective
+  is `record/syntheses.d/SYNTHESIS-135.md`. In the frontmatter
   `summarizes:` field, give their temporary codes and add a YAML comment
   saying they are in #912.
 

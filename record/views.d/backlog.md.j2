@@ -1,5 +1,5 @@
 {#- record/views.d/backlog.md.j2: the backlog of one method, one page per
-    term of `lead-methods` (ADR-tmpd32ny). -#}
+    term of `lead-methods` (ADR-172). -#}
 {%- set method = term.value -%}
 {%- set delegation = none -%}
 {%- set rows = [] -%}
@@ -9,7 +9,7 @@
 *The Open leads whose method is {{ term.label | lower }} ({{ term.blurb }}),
 most pressing first: by `priority`, lower first and 50 when unset, then by
 `urgency`. Delegation says whether an agent could carry a lead out alone
-(`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter (ADR-tmpd32ny). Edit the
+(`agent`) or it needs a person (`human`); blank is not yet judged. Generated from the leads' frontmatter (ADR-172). Edit the
 leads, not this page.*
 
 {{ rows | length }} Open leads.

@@ -2836,8 +2836,14 @@ journals:
       going right and why, what is going wrong, the wrong theories and how they were found out. Each
       retrospective reads the entries filed since the last (the decision adding the RETRO scheme).
 code:
+  # Files outside the record that cite its codes, rewritten when promotion
+  # concretizes temporary codes. Views and briefs joined at the owner's
+  # word of 2026-12-07, after the promotion of that day left temporary codes
+  # in both (ADR-183: a rule cited by code must stay findable by its code).
   globs:
   - .claude/skills/**/*.md
+  - .claude/briefs/*.md
+  - record/views.d/**/*.j2
   historical:
   - CHANGELOG.md
 # `luria repair` in CI also drops acknowledgement codes and directives that

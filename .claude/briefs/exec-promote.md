@@ -43,7 +43,7 @@ used:
 - Do not commit, stage, push, pull or check out. Do not run `luria repair`,
   `link`, `index` or `lint`. The one luria command you run is `luria new
   exec`. You need no network.
-- Read ADR-156, ADR-tmprvith and `docs/record.md`'s EXEC section. Read
+- Read ADR-156, ADR-162 and `docs/record.md`'s EXEC section. Read
   `record/summaries.d/EXEC-004.md` as the model of an EXEC entry's shape.
 - Do not open any SYNTHESIS. The summary was written without one, and
   promotion does not change that.

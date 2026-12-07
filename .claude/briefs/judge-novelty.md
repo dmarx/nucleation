@@ -28,7 +28,7 @@ used:
 
 ## The brief
 
-ADR-tmp9ies6 (`record/decisions.d/ADR-tmp9ies6.md`) adds three curation
+ADR-171 (`record/decisions.d/ADR-171.md`) adds three curation
 flags. Two of them go on leads. Read the ADR first.
 
 - `untried`: the lead proposes a study or experiment (a simulation counts)
@@ -78,7 +78,7 @@ prior-art notes go (search them for "prior art", "precursor", "novel",
 - **A formal or conceptual lead** is never `untried` (that flag is for
   studies and experiments); it is `novelty-unchecked` or `neither`. When
   its nearest precursors have been read, it is `neither`: a check, even a
-  partial one, removes `novelty-unchecked` (ADR-tmp9ies6).
+  partial one, removes `novelty-unchecked` (ADR-171).
 - **What counts for `untried`.** A sentence about the works the record has
   read or holds counts, whether it names them ("Xu does not test it") or
   speaks of them together ("No work the record holds has run the
@@ -105,7 +105,7 @@ line, and anything about the brief that did not fit.
 ## Changes
 
 - v1 (2026-12-05): first version, for the sweep of the Open leads after
-  ADR-tmp9ies6.
+  ADR-171.
 - v2 (2026-12-05): what counts for `untried`, studies run on the record
   itself, and formal leads whose precursor was read, after the first
   run's workers split on them.

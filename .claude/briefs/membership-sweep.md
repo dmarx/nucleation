@@ -3,7 +3,7 @@ name: membership-sweep
 version: 5
 status: current
 purpose: >-
-  Apply ADR-tmpwc5v5 (a citation is membership) to one work: find every
+  Apply ADR-178 (a citation is membership) to one work: find every
   CLAIM or ARG its manuscript cites that is not yet a member, read each
   citation against the entry, and add the members, note the mispairings,
   and record the pass in a curation entry, in one pull request.
@@ -38,7 +38,7 @@ used:
 ## Read first
 
 1. `CLAUDE.md`, then `docs/record.md` on the `works` field.
-2. ADR-tmpwc5v5 (the rule) and ADR-tmpq7oos (an application of it, with its
+2. ADR-178 (the rule) and ADR-177 (an application of it, with its
    table). ADR-104 is the superseded rule; read its reasons so you know what
    changed.
 3. `{DECISION}` and the work's curation entry or entries (search
@@ -61,7 +61,7 @@ visible**. Membership says nothing of status: a Proposed or Rejected
 entry that is cited is a member; list retired ones separately in your
 report.
 
-**A citation of a Superseded entry passes to its successor** (ADR-tmpwc5v5 as
+**A citation of a Superseded entry passes to its successor** (ADR-178 as
 revised 2026-12-07). Read the passage in context. Make the entry named in its
 `superseded_by` the member. Do not add the work to the Superseded entry, unless the
 passage draws on something only the superseded entry holds. A passage that
@@ -69,7 +69,7 @@ names a superseded entry only to record its supersession does not use it.
 List each such citation in the report, so the manuscript can be repointed.
 
 **A citation of a Rejected entry passes to an entry that holds its finding**
-(ADR-tmpwc5v5 as revised 2026-12-07). A manuscript that cites a Rejected
+(ADR-178 as revised 2026-12-07). A manuscript that cites a Rejected
 argument or claim, as an example or for its rejection, draws on what the
 rejection found. Find the in-force CLAIM or CASE that states it (ADR-136
 often filed one; the Rejected entry's summary names it). If one exists, make
@@ -77,7 +77,7 @@ it the member. If none does, do not file one yourself: list the citation in
 the report as "needs a holder", with what the passage draws on, for the
 lead to file. Do not add the work to the Rejected entry.
 
-**Never remove a work from a retired entry** (ADR-tmpwc5v5, at the owner's
+**Never remove a work from a retired entry** (ADR-178, at the owner's
 word of 2026-12-07). Retiring is by status, and the views filter retired
 entries out. A `works` value a retired entry already carries is provenance.
 
@@ -94,7 +94,7 @@ does not draw on the entry. Do not count it, and say in the report how many
 you set aside so.
 
 If `{WORK}`'s blurb declares it part of another work, each member you add also
-gets the umbrella term (ADR-tmpq7oos's rule). The reverse does not hold.
+gets the umbrella term (ADR-177's rule). The reverse does not hold.
 
 ## Steps
 
@@ -152,7 +152,7 @@ as manuscript text.
 
 - v1: first version.
 - v5: cites ADR-054 and ADR-008 where it carried them uncited, the first
-  application of ADR-tmpqtcdk (a brief cites by code each rule it carries).
+  application of ADR-183 (a brief cites by code each rule it carries).
 - v4: a citation of a Rejected entry passes to an in-force entry that
   holds its finding, and no work is ever removed from a retired entry, both
   at the owner's word of 2026-12-07.
