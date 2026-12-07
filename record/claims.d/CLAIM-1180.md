@@ -64,6 +64,8 @@ date: '2026-11-23'
 line:
 - readiness
 - realizability
+works:
+- governance-of-possibility
 rests_on:
 - CLAIM-571
 - CLAIM-577
