@@ -39,7 +39,7 @@ summary: >-
   before anything is run; they are the assistant's. The study is A's;
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1239 CLAIM-1270 CLAIM-1216 CASE-427 — Proposed or Open; the claims this advances, the constructions it starts from, and the neighbouring leads -->
+<!-- inactive-ok-file: CLAIM-1270 CLAIM-1216 CASE-427 — Proposed or Open; the claims this advances, the constructions it starts from, and the neighbouring leads -->
 
 # LEAD-262: Build four systems matched on the ordinary course, mere coupling, unilateral dependence, coordinated adaptation and maintained conditional commitment, and test whether the probes for implicit contracts part them as predicted
 

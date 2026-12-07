@@ -137,7 +137,7 @@ summary: >-
 <!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-2519 — Unavailable; registered from the same exchange -->
 <!-- inactive-ok-file: THEORY-1823 THEORY-1818 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: ARG-099 — filed from the same exchange, Rejected -->
-<!-- inactive-ok-file: CLAIM-603 CLAIM-428 TERM-083 — Proposed; cited with their standing -->
+<!-- inactive-ok-file: CLAIM-603 TERM-083 — Proposed; cited with their standing -->
 <!-- inactive-ok-file: CLAIM-096 QUESTION-007 — Deferred; the authenticity line's reciprocal agency and its question, cited for the note that interdependence does not entail obligation -->
 
 # CLAIM-671: Imposed vulnerability strengthens responsibility

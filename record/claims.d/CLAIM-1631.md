@@ -81,7 +81,7 @@ summary: >-
   Propose Executive Summaries"), and the derivation is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-1212 CLAIM-1239 CLAIM-1284 CLAIM-1293 CLAIM-1319 TERM-174 CLAIM-1279 — Proposed; the components this derivation joins and their neighbours, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-1284 CLAIM-1319 TERM-174 CLAIM-1279 — Proposed; the components this derivation joins and their neighbours, cited with their standing -->
 
 # CLAIM-1631: Operational standing can be acquired by repetition alone, and settles nothing about normative standing
 

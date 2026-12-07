@@ -73,7 +73,7 @@ superseded_by:
 - CLAIM-1270
 ---
 
-<!-- inactive-ok-file: CLAIM-1210 CLAIM-1309 CLAIM-364 — Proposed; the owner's theses this develops and the held equivalence claim -->
+<!-- inactive-ok-file: CLAIM-1309 CLAIM-364 — Proposed; the owner's theses this develops and the held equivalence claim -->
 
 # CLAIM-1219: Implicit contracts can't be read off behaviour
 
@@ -143,7 +143,7 @@ propose, is [LEAD-243](../leads.d/LEAD-243.md).
 
 ## Note of 2026-11-24: the separating point was stated earlier, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1270 CLAIM-1239 ARG-241 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1270 ARG-241 — Proposed; filed from the same exchange -->
 
 A22 §15's "a contract's ordinary fulfillment may reveal less about its
 organization than its response to disagreement, nonperformance or

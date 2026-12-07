@@ -104,7 +104,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: SYNTHESIS-095 SYNTHESIS-093 — Proposed; the split of organizational-normativity and the new line's account, cited at version 2 -->
 <!-- inactive-ok-file: SYNTHESIS-038 — Proposed; the line's account -->
-<!-- inactive-ok-file: CASE-256 CASE-257 CASE-261 CASE-264 CLAIM-428 CLAIM-545 CLAIM-603 CLAIM-624 CLAIM-669 CLAIM-670 CLAIM-682 TERM-083 TERM-123 TERM-124 ARG-100 ARG-109 ARG-110 THEORY-1817 THEORY-1818 — Proposed; components and citations, with their standing -->
+<!-- inactive-ok-file: CASE-256 CASE-257 CASE-261 CASE-264 CLAIM-545 CLAIM-603 CLAIM-624 CLAIM-669 CLAIM-670 CLAIM-682 TERM-083 TERM-123 TERM-124 ARG-100 ARG-109 ARG-110 THEORY-1817 THEORY-1818 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: ARG-099 — Rejected; a component, with its standing -->
 <!-- inactive-ok-file: CASE-436 CLAIM-1548 CLAIM-1552 SYNTHESIS-018 — not in force; cited in version 3 from the exchange "Hyper Palatable Foods Explained" -->
 

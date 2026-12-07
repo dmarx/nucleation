@@ -46,7 +46,7 @@ summary: >-
   (ChatGPT, in the exchange 'Memes, Contracts, and Systemic Normativity');
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-358 CLAIM-1239 — Proposed; cited as filed or held beside this entry, whatever its standing -->
+<!-- inactive-ok-file: CLAIM-358 — Proposed; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1341: A heuristic can be a compiled contract
 

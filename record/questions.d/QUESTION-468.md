@@ -65,7 +65,7 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: TERM-123 TERM-124 CASE-264 — filed with this question, Proposed -->
-<!-- inactive-ok-file: CLAIM-428 CLAIM-545 CLAIM-669 CLAIM-670 CLAIM-603 CLAIM-624 CASE-256 TERM-083 — Proposed; the record's nearest entries, cited with their standing -->
+<!-- inactive-ok-file: CLAIM-545 CLAIM-669 CLAIM-670 CLAIM-603 CLAIM-624 CASE-256 TERM-083 — Proposed; the record's nearest entries, cited with their standing -->
 <!-- inactive-ok-file: LIT-2264 — Deferred; Berenstain, the record's one work on exploitation by name, unread -->
 <!-- inactive-ok-file: LIT-2522 until 2027-02-13 — Unavailable; Alicea, the organizational case of predatory inclusion; ask again whether a lawful copy has appeared -->
 

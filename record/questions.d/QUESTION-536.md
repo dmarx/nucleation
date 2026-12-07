@@ -24,7 +24,7 @@ summary: >-
   test. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1239 CLAIM-1270 TERM-176 — Proposed; the contract-likeness claim whose proposed condition this inverts, the probe it would use, and the term -->
+<!-- inactive-ok-file: CLAIM-1270 TERM-176 — Proposed; the contract-likeness claim whose proposed condition this inverts, the probe it would use, and the term -->
 
 # QUESTION-536: What makes an organizational contract persist as the same contract through renegotiation, a change of the processes party to it and a substitution of how it is implemented, and is it that its terms and its responses to deviation survive when the processes are replaced?
 

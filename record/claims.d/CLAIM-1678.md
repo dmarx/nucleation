@@ -44,7 +44,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1212 — Proposed; the held claim that reliance alone makes nothing owed -->
 
 # CLAIM-1678: Dependence can fix what a duty requires without grounding the duty
 

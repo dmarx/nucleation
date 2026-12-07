@@ -160,7 +160,7 @@ stakeholder-oriented corporations necessarily avoid it" (A48 §14).
 
 ## Note of 2026-11-24: normative agnotology and the exchange's earlier agnotology, the closing pass
 
-<!-- inactive-ok-file: CLAIM-1286 CLAIM-1249 TERM-171 TERM-174 CLAIM-1293 TERM-083 — Proposed; filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1286 CLAIM-1249 TERM-171 TERM-174 TERM-083 — Proposed; filed from the same exchange -->
 
 A48's "normative agnotology" is not the same idea as A6's transmitted
 agnotological character ([CLAIM-1286](CLAIM-1286.md), [TERM-171](../terms.d/TERM-171.md)), though both say
