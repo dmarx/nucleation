@@ -176,6 +176,68 @@ The rest of the session [RETRO-017](RETRO-017.md) reviewed, from dmarx/nucleatio
 7. **File devlog notes as the work goes.** [ADR-115](../decisions.d/ADR-115.md) already says so; this
    stretch shows why: the retro had to be written from the transcript.
 
+## The owner's response
+
+The owner's notes on the pull request, 2026-12-07, quoted against the
+points they answer, with what each changes.
+
+- **Point 2, the brief flaws.** "this wasn't the first time we'd done a
+  promotion audit like this, so there should have been prior evidence upon
+  which to design the brief (if not an already persisted brief to
+  leverage). I wonder if we should look at brief compositionality." So it
+  was. ADR-047's promotion audit, which ADR-057's status review superseded,
+  and ADR-124's adoption review (the `adoption-review` skill) are the same
+  procedure for other kinds. The `promotion-review` skill and its brief
+  were written fresh, without consulting either. That is a failure of its
+  own, the search before filing that ADR-154 asks for in readings, here
+  skipped for tooling. The owner's question, whether a brief can be
+  composed from shared parts, is taken up below.
+- **Point 5, promoted entries that speak as Proposed.** "again, I think this
+  is probably a style guide thing. Promoting an item shouldn't necessitate
+  changing prose." This moves the fault upstream: status belongs in the
+  field, and prose that restates it goes stale when the field changes.
+  Recommendation 4 is answered the same way.
+- **Point 6, worker reports.** "workers are supposed to be persisting their
+  notes into ephemeral per-worker branches. It's unclear to me where the
+  opportunity for confusion even is here. Maybe we need something like the
+  style guide mechanism for identifying instructions that should appear in
+  certain classes of briefs or all briefs?" Where the confusion came in:
+  ADR-108's running notes are written for readers of works, and the
+  read-and-file skill says a subagent "may be refused when it writes a file
+  named as a report; ask for the report as its reply". So every brief in
+  this run asked for the report as a reply, and the lead dug it out of a
+  transcript. Neither rule reached these briefs as a rule for all workers.
+  The owner's mechanism fits that: instructions tagged for a class of
+  briefs, the way a decision is tagged for the style guide.
+- **Point 8, no devlog notes.** "as you noted, this is already our policy.
+  the question is why it wasn't followed. I suspect we need to add this
+  instruction to some briefs." Why it was not followed: ADR-115's devlog
+  rule sits in CLAUDE.md, which the lead reads once, while the run's own
+  steps were all in the skill and its briefs, which say nothing of it. A
+  rule the working document does not carry is a rule a long run forgets.
+  The same class-of-briefs mechanism would carry it.
+- **Recommendation 1, lint consequences on every compile.** "I'm a fan."
+- **Recommendation 4, a sweep of promoted entries' text.** "I guess it's
+  worth checking, but I'd prefer if we fixed this upstream. Most of the
+  examples here I think are text that shouldn't have been added to those
+  items to begin with." Taken as for point 5: the fix is a style rule
+  against status in prose, not a sweep after each promotion.
+- **Recommendation 5, the linter on briefs.** "make it so". Finding while
+  carrying it out: the linter already scans briefs, which have been in
+  `code.globs` since dmarx/nucleation#1010. It reports their citations
+  under `retired-citations`, ADR-047 in `restatement-proposals` among them.
+  But that class is a warning, and it counts every citation of an entry
+  not in force, Proposed entries included: 9,282 sites across the record.
+  The brief's fault was reported and invisible. Making it fail needs a
+  check that sees only retired documents (Superseded, Rejected) cited from
+  briefs and skills. Nine such sites exist today, in three files. The
+  check does not exist in luria's configuration as it stands.
+- **Recommendation 6, a fixed first line.** "sure I guess that works too,
+  but I would've thought they'd be writing their reports to clearly
+  labeled file names instead of making the lead guess at an entry in a
+  shared document." Taken: a report is a file named for its brief and
+  shard, on the worker's branch, as point 6 says.
+
 ## The devlog notes it answers
 
 None. No note was filed or earmarked since [RETRO-017](RETRO-017.md) (point 8 above).
