@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/exchange-filing.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-filing.md (ADR-tmp8hac8) -#}
 ---
 name: exchange-filing
 version: 4
@@ -16,6 +18,8 @@ used:
 ---
 
 # Brief: file the entries of one segment you read
+
+{{ standing("writer") }}
 
 ## Parameters
 

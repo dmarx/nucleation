@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/owner-choice-lean.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/owner-choice-lean.md (ADR-tmp8hac8) -#}
 ---
 name: owner-choice-lean
 version: 1
@@ -10,6 +12,8 @@ used: []
 ---
 
 # Brief: where the owner stands on a set of alternatives
+
+{{ standing("reader") }}
 
 ## Parameters
 

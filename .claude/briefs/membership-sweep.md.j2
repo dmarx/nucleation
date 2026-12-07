@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/membership-sweep.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/membership-sweep.md (ADR-tmp8hac8) -#}
 ---
 name: membership-sweep
 version: 5
@@ -24,6 +26,8 @@ used:
 <!-- inactive-ok-file: ADR-104 CLAIM-1219 — Superseded; the rule ADR-178 replaced, and the entry a known failure mode is about -->
 
 # Brief: a membership sweep of one work
+
+{{ standing("committer") }}
 
 ## Parameters
 

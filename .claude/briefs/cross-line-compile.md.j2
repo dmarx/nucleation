@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/cross-line-compile.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/cross-line-compile.md (ADR-tmp8hac8) -#}
 ---
 name: cross-line-compile
 version: 1
@@ -25,6 +27,8 @@ used:
 ---
 
 # Brief: compile the cross-line proposals of a set of summaries
+
+{{ standing("reader") }}
 
 ## Parameters
 

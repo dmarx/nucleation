@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/restatement-proposals.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/restatement-proposals.md (ADR-tmp8hac8) -#}
 ---
 name: restatement-proposals
 version: 3
@@ -11,6 +13,8 @@ used: []
 <!-- inactive-ok-file: ADR-047 — Superseded by ADR-057; named as the rule ADR-057 replaced -->
 
 # Brief: restatement proposals
+
+{{ standing("reader") }}
 
 ## Parameters
 

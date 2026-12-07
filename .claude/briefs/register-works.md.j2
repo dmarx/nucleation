@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/register-works.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/register-works.md (ADR-tmp8hac8) -#}
 ---
 name: register-works
 version: 2
@@ -20,9 +22,9 @@ used:
     dozen calls.
 ---
 
-<!-- .claude/briefs/register-works.md -->
-
 # Brief: register the works a source names, Deferred
+
+{{ standing("writer") }}
 
 ## Parameters
 

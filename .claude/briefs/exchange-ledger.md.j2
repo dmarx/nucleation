@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/exchange-ledger.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exchange-ledger.md (ADR-tmp8hac8) -#}
 ---
 name: exchange-ledger
 version: 2
@@ -17,6 +19,8 @@ used:
 ---
 
 # Brief: idea ledger for one segment of a long exchange
+
+{{ standing("reader") }}
 
 ## Parameters
 

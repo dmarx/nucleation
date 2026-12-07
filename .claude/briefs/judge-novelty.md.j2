@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/judge-novelty.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/judge-novelty.md (ADR-tmp8hac8) -#}
 ---
 name: judge-novelty
 version: 2
@@ -16,9 +18,9 @@ used:
     27 untried, 215 novelty-unchecked, 54 neither.
 ---
 
-<!-- .claude/briefs/judge-novelty.md -->
-
 # Brief: judge whether a lead proposes untried work, or work nobody has checked for
+
+{{ standing("reader") }}
 
 ## Parameters
 

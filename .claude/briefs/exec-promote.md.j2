@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/exec-promote.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/exec-promote.md (ADR-tmp8hac8) -#}
 ---
 name: exec-promote
 version: 2
@@ -24,6 +26,8 @@ used:
 ---
 
 # Brief: promote a workshop summary to an EXEC entry
+
+{{ standing("writer") }}
 
 ## Parameters
 

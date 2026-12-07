@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/expected-readings.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/expected-readings.md (ADR-tmp8hac8) -#}
 ---
 name: expected-readings
 version: 4
@@ -24,9 +26,9 @@ used:
     helper scripts collided in the shared scratchpad (fixed in v3).
 ---
 
-<!-- .claude/briefs/expected-readings.md -->
-
 # Brief: file the readings the record expects from unread works
+
+{{ standing("writer") }}
 
 ## Parameters
 

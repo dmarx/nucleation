@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/manuscript-outline.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/manuscript-outline.md (ADR-tmp8hac8) -#}
 ---
 name: manuscript-outline
 version: 2
@@ -42,6 +44,8 @@ used:
 ---
 
 # Brief: draft a manuscript's outline
+
+{{ standing("reader") }}
 
 ## Parameters
 

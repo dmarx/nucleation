@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/judge-delegation.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/judge-delegation.md (ADR-tmp8hac8) -#}
 ---
 name: judge-delegation
 version: 3
@@ -17,9 +19,9 @@ used:
     `human` were changed to `agent` (v3).
 ---
 
-<!-- .claude/briefs/judge-delegation.md -->
-
 # Brief: judge whether a lead can be delegated to an agent
+
+{{ standing("writer") }}
 
 ## Parameters
 

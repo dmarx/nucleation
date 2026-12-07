@@ -222,9 +222,9 @@ Bare codes only. Never write a link target, and do not run `luria repair`,
 
 - **Delegate one reader per work**, in parallel, using the brief below.
   For an exchange too long to read alone, use the persisted briefs
-  (ADR-163): `.claude/briefs/exchange-ledger.md` for one reader per
-  segment, then `.claude/briefs/exchange-filing.md` for the same worker
-  to file its segment.
+  (ADR-163): the brief `exchange-ledger` for one reader per segment, then
+  `exchange-filing` for the same worker to file its segment, each
+  rendered with `scratch/tools/render_brief.py` (ADR-tmp8hac8).
   A subagent may be refused when it writes a file named as a report;
   ask for the report as its reply, and save it yourself.
 - **Running notes, visible in flight** (ADR-108). Before starting a

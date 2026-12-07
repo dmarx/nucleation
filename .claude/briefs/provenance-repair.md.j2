@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/provenance-repair.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/provenance-repair.md (ADR-tmp8hac8) -#}
 ---
 name: provenance-repair
 version: 2
@@ -19,6 +21,8 @@ used:
 ---
 
 # Brief: repair missing provenance edges
+
+{{ standing("writer") }}
 
 ## Parameters
 

@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/black-sheep-recheck.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/black-sheep-recheck.md (ADR-tmp8hac8) -#}
 ---
 name: black-sheep-recheck
 version: 3
@@ -20,6 +22,8 @@ used:
 ---
 
 # Brief: re-check a summary's black-sheep section
+
+{{ standing("reader") }}
 
 ## Parameters
 

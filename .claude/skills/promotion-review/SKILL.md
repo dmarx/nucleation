@@ -28,7 +28,8 @@ gathers; it decides nothing (ADR-181).
 
 Split the rows into shards of about 100 to 250, by the work that cites
 each most, and the blocking premises as a shard of their own. Give each to
-a worker under `.claude/briefs/promotion-look.md`, which returns a verdict
+a worker under the brief `promotion-look`, rendered with
+`scratch/tools/render_brief.py` (ADR-tmp8hac8), which returns a verdict
 and a reason per entry. Every row is read, the pre-sorted `promote` ones
 included: the script cannot read a dated note.
 

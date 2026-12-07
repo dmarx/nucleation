@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/promotion-look.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/promotion-look.md (ADR-tmp8hac8) -#}
 ---
 name: promotion-look
 version: 3
@@ -10,6 +12,8 @@ used: []
 ---
 
 # Brief: a promotion review, one shard
+
+{{ standing("reader") }}
 
 ## Parameters
 

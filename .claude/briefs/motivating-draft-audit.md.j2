@@ -1,3 +1,5 @@
+{% from ".claude/briefs/parts/standing.md.j2" import standing %}
+{#- .claude/briefs/motivating-draft-audit.md.j2: the brief's template, rendered with its standing instructions into docs/briefs/motivating-draft-audit.md (ADR-tmp8hac8) -#}
 ---
 name: motivating-draft-audit
 version: 2
@@ -23,6 +25,8 @@ used:
 ---
 
 # Brief: audit one chunk of a motivating draft
+
+{{ standing("reader") }}
 
 ## Parameters
 
