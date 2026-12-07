@@ -3,14 +3,12 @@ status: Proposed
 title: "Say when a planned filing is dropped, and why, in the turn it is dropped"
 version: 1
 tags:
-- style
 - mechanism
 date: '2026-12-07'
 summary: >-
   A filing the assistant or a worker planned, announced or began and then
   does not make is reported in the same turn, with the reason. Rejected:
-  dropping it silently, as a LEAD was dropped on 2026-12-07. Tagged style
-  at the owner's word.
+  dropping it silently, as a LEAD was dropped on 2026-12-07.
 ---
 
 # ADR-tmpsyaz4: Say when a planned filing is dropped, and why, in the turn it is dropped
