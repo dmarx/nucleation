@@ -120,22 +120,22 @@ update ([CASE-437](../cases.d/CASE-437.md)) and runs it. Its output, 2026-11-28:
 That the model is wrong about organizations. It is A's illustration,
 uncalibrated, as A says; the check is of what it shows.
 
-## Note of 2026-12-07: the member of organizational-origins-of-misalignment for ARG-275's citation
+## Note of 2026-12-07: the member of organizational-origins-of-misalignment for [ARG-275](../arguments.d/ARG-275.md)'s citation
 
 The manuscript's OUTLINE (Part III, on suppression and lost learning)
-cites ARG-275, Rejected, for its finding: run, the exchange's recursive
+cites [ARG-275](../arguments.d/ARG-275.md), Rejected, for its finding: run, the exchange's recursive
 voice model does not show voice recovering slowly after reform. That
-finding is this claim. ARG-275 took A16 §15 of the exchange "Hyper
-Palatable Foods Explained" (ChatGPT, 2026-11-28) as support for CLAIM-1561,
+finding is this claim. [ARG-275](../arguments.d/ARG-275.md) took A16 §15 of the exchange "Hyper
+Palatable Foods Explained" (ChatGPT, 2026-11-28) as support for [CLAIM-1561](CLAIM-1561.md),
 that an organization may be unable to restore its lost learning capacities
 by revoking the policies that undermined them; the verdict, the
 assistant's, rejected that application because the model, run, shows a
 transient lag and the same long-run state from every history, which is
-what this claim states. CLAIM-1561's standing is its own, Proposed, resting
-on CLAIM-1559; a lasting loss needs a model with a capacity that decays or
+what this claim states. [CLAIM-1561](CLAIM-1561.md)'s standing is its own, Proposed, resting
+on [CLAIM-1559](CLAIM-1559.md); a lasting loss needs a model with a capacity that decays or
 an expectation that stops updating.
 
-Under ADR-tmpwc5v5 as revised on 2026-12-07, at the owner's word, the
+Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07, at the owner's word, the
 citation passes here: this claim becomes Active and a member of the work,
-and the OUTLINE cites it. ARG-275 keeps its `works` as provenance. The note
+and the OUTLINE cites it. [ARG-275](../arguments.d/ARG-275.md) keeps its `works` as provenance. The note
 is the assistant's (Claude, in this session).

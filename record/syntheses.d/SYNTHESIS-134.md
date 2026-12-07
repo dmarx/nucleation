@@ -69,7 +69,7 @@ summary: >-
   exchange "Propose Executive Summaries"), as checked by the assistant
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-431 ARG-062 SYNTHESIS-132 CLAIM-1571 CLAIM-1371 CLAIM-624 CLAIM-1559 CLAIM-1561 CLAIM-1564 CLAIM-1544 CLAIM-1545 CLAIM-1546 CLAIM-1550 CLAIM-1553 CLAIM-1549 CLAIM-1558 CLAIM-1563 CASE-437 ARG-275 SYNTHESIS-111 SYNTHESIS-121 — not in force (Proposed or Rejected); components and the entries the argument names -->
+<!-- inactive-ok-file: CASE-431 ARG-062 SYNTHESIS-132 CLAIM-1571 CLAIM-1371 CLAIM-624 CLAIM-1559 CLAIM-1561 CLAIM-1564 CLAIM-1544 CLAIM-1545 CLAIM-1546 CLAIM-1550 CLAIM-1553 CLAIM-1558 CLAIM-1563 CASE-437 ARG-275 SYNTHESIS-111 SYNTHESIS-121 — not in force (Proposed or Rejected); components and the entries the argument names -->
 
 # SYNTHESIS-134: Knowing, acting and remaining correctable
 

@@ -52,7 +52,7 @@ summary: >-
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1544 CLAIM-1549 LIT-3342 LIT-3344 THEORY-1918 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1544 LIT-3342 LIT-3344 THEORY-1918 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1545: Silence from fear and silence from futility are separate, and so are actual protection and perceived safety
 

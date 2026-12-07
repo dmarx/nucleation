@@ -53,21 +53,21 @@ complements:
 
 An intervention tests whether blocking the agent model of one's own control lets other regimes take over only if it is shown to block that model and holds the competing contents fixed; frontal transcranial direct-current stimulation that raises reported mind-wandering while measured meta-awareness is unchanged, with the competing thoughts neither fixed nor measured, does neither, and the effect itself failed a pre-registered three-lab replication.
 
-## Acknowledgement: ARG-215
+## Acknowledgement: [ARG-215](../arguments.d/ARG-215.md)
 
-This claim states the finding of ARG-215, Rejected, which the record
-filed as the reason a route to its conclusion failed. ARG-215 was filed on 2026-11-22 for LEAD-141. Metzinger (LIT-1945, p. 14) cites Axelrod and colleagues (2015, THEORY-2264) among the "early examples of relevant studies" for his H1, the test of whether blocking the agent model of one's own control starts mind-wandering; if it were such a test, it would be the intervention CLAIM-027's defeat condition asks for, at the scale of thought. The verdict, the assistant's, rejected that reading: the one study that measured meta-awareness found it unchanged (THEORY-2265), the competing thoughts are neither held fixed nor measured, and the effect failed a pre-registered three-lab replication (THEORY-2266). This claim holds that finding. CLAIM-027 is Active and unchanged; the test it most owes is still owed, and Metzinger's H1 and H3 remain untested.
+This claim states the finding of [ARG-215](../arguments.d/ARG-215.md), Rejected, which the record
+filed as the reason a route to its conclusion failed. [ARG-215](../arguments.d/ARG-215.md) was filed on 2026-11-22 for [LEAD-141](../leads.d/LEAD-141.md). Metzinger ([LIT-1945](../literature.d/LIT-1945.md), p. 14) cites Axelrod and colleagues (2015, [THEORY-2264](../theory.d/THEORY-2264.md)) among the "early examples of relevant studies" for his H1, the test of whether blocking the agent model of one's own control starts mind-wandering; if it were such a test, it would be the intervention [CLAIM-027](CLAIM-027.md)'s defeat condition asks for, at the scale of thought. The verdict, the assistant's, rejected that reading: the one study that measured meta-awareness found it unchanged ([THEORY-2265](../theory.d/THEORY-2265.md)), the competing thoughts are neither held fixed nor measured, and the effect failed a pre-registered three-lab replication ([THEORY-2266](../theory.d/THEORY-2266.md)). This claim holds that finding. [CLAIM-027](CLAIM-027.md) is Active and unchanged; the test it most owes is still owed, and Metzinger's H1 and H3 remain untested.
 
-The manuscript cited ARG-215 for that finding: governance-of-becoming, in Article 4 §4.1.3 ("the frontal stimulation study cited as an early test of this kind (Axelrod et al. 2015) is not one"). Under
-ADR-tmpwc5v5 as revised on 2026-12-07, at the owner's word, a manuscript's
+The manuscript cited [ARG-215](../arguments.d/ARG-215.md) for that finding: governance-of-becoming, in Article 4 §4.1.3 ("the frontal stimulation study cited as an early test of this kind (Axelrod et al. 2015) is not one"). Under
+[ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07, at the owner's word, a manuscript's
 citation of a Rejected entry for its finding passes to an in-force entry
 that holds it, whose body acknowledges the retired entry. This is that
-entry, and the manuscript now cites it. ARG-215 keeps its `works` as
+entry, and the manuscript now cites it. [ARG-215](../arguments.d/ARG-215.md) keeps its `works` as
 provenance. The wording is the assistant's (Claude, in this session),
 restating a verdict the record already held.
 
 ## What it does not say
 
-It does not say that ARG-215's conclusion is false: that conclusion's
+It does not say that [ARG-215](../arguments.d/ARG-215.md)'s conclusion is false: that conclusion's
 standing lives where the acknowledgement above says. It says only what the
 rejection found.
