@@ -119,16 +119,16 @@ change of status.
 One of the citations of this claim in the article series is mispaired.
 The series overview (scratch/manuscripts/governance-of-becoming/00-overview.md,
 Movement III) says that a meme, as a seed carrying one characteristic
-value of a perspective (CLAIM-1227), has a persistent reproduction that
+value of a perspective ([CLAIM-1227](CLAIM-1227.md)), has a persistent reproduction that
 "can seed related but distinct perspectives", and cites this claim for
-that second clause. That proposition is CLAIM-1232's, the owner's further
+that second clause. That proposition is [CLAIM-1232](CLAIM-1232.md)'s, the owner's further
 point of 2026-11-24. This claim holds the other reading of U4, that a meme
 is a character in the representation-theoretic sense, a
 realization-independent invariant by which a perspective is recognized.
-The overview's citation should be CLAIM-1232. The mispairing does not
+The overview's citation should be [CLAIM-1232](CLAIM-1232.md). The mispairing does not
 decide membership: Article 1 (§1.11.3) quotes this claim's statement as
 the companion conjecture and Article 7 (§7.3) cites it as the rival
-reading kept beside CLAIM-1227, so under ADR-tmpwc5v5 it is a member of
+reading kept beside [CLAIM-1227](CLAIM-1227.md), so under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) it is a member of
 governance-of-becoming by those citations. The note is the assistant's
 (Claude, in this session).
 

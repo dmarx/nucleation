@@ -199,6 +199,6 @@ stabilize, not of how memes or norms do. No section of the article's
 outline concerns a record's entries. The audit of A49 (curation entry of
 2026-11-24 20:56, "Misplaced anchors") reached the same reading, and the
 written Article 7's apparatus lists the claim among its points of contact
-not cited for that reason. Under ADR-tmpwc5v5 the citation is rebutted as
+not cited for that reason. Under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) the citation is rebutted as
 a mispairing, so this claim is not a member of governance-of-becoming by
 it. The note is the assistant's (Claude, in this session).
