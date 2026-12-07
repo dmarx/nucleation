@@ -1,6 +1,6 @@
 ---
 number: 1450
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpxg0zs
 title: 'Germane load is past inquiry stored so later tasks need a lower peak, and it can raise the peak of others'
@@ -13,7 +13,15 @@ statement: >-
   in which guidance that lowers a novice's load raises an expert's, since the
   expert must now reconcile the guidance with a schema that already does its
   work
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    seven". It was held only by premises the review has since promoted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

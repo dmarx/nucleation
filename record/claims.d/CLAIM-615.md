@@ -1,6 +1,6 @@
 ---
 number: 615
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpcdshj
 title: 'Identity is carried by causal transmission'
@@ -14,7 +14,7 @@ statement: >-
   transmitting organization may lie outside the individual, and when those
   relations part at a succession, different successors can continue
   different respects of it
-version: 9
+version: 10
 history:
 - version: 2
   date: '2026-11-07'
@@ -85,6 +85,13 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §3.0. No other change.
+- version: 10
+  date: '2026-12-07'
+  note: >-
+    Active in the promotion review of 2026-12-07 (ADR-tmp0ao99; the
+    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
+    seven". It was held only by premises the review has since promoted,
+    and the review found nothing on the record against holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-
