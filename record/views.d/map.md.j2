@@ -18,6 +18,7 @@
 {%- set ORDER = ["CLAIM", "QUESTION", "TERM", "CASE", "ARG", "DISTINCTION", "LEAD", "THEORY"] -%}
 {%- set RELATIONS = ["rests_on", "grounds", "uses", "answers", "bears_on", "complements", "corroborates", "objects_to", "undercuts", "illustrates", "counterexample_to", "concludes", "advances", "between", "draws_on", "refines", "source", "paper"] -%}
 {%- set ADR085 = ["answers", "objects_to", "bears_on"] -%}
+{%- set TOLERANT = ["concludes", "objects_to", "undercuts", "counterexample_to"] -%}
 {%- set ADR085_EXCEPTIONS = ["CLAIM-534"] -%}
 {%- set PROMOTE_AT = 5 -%}
 {%- macro sch(code) -%}{{ code.split("-")[0] }}{%- endmacro -%}
@@ -254,6 +255,24 @@ lines.
 
 {% endif %}
 {% endfor %}
+{% if not is_line %}
+## Retired, bearing on members
+
+A work's members leave out retired entries. These are the retired entries
+that still argue about a member, by a relation that tolerates retirement
+(`concludes`, `objects_to`, `undercuts`, `counterexample_to`): a Rejected
+argument for a member, a Superseded objection to one. They are listed
+whether or not they carry the work.
+
+{% set T = namespace(rows=[], seen=[]) %}
+{% for d in M.all %}{% for e in in_e[d.code] if e.relation in TOLERANT and e.doc.status is defined and e.doc.status in RETIRED and e.doc.code not in M.codes %}{% set T.rows = T.rows + [{"x": e.doc, "rel": e.relation, "to": d.code, "key": [sch(e.doc.code), num(e.doc.code) | int, e.doc.code, e.relation, d.code]}] %}{% endfor %}{% endfor %}
+{% for r in T.rows | sort(attribute="key") %}
+- {{ r.x.code }}, {{ r.x.status }}, {{ r.rel }} {{ r.to }}: {{ r.x.title }}
+{% else %}
+None.
+{% endfor %}
+
+{% endif %}
 {% if is_line %}
 ## Existing accounts
 
