@@ -1,6 +1,11 @@
 ---
 number: 1489
 status: Proposed
+status_note: >-
+  On 2026-11-29: The owner's thesis, which CLAIM-1482 and CLAIM-1571
+  rest on, but its first part rests on CLAIM-649 and CLAIM-651, both
+  Proposed and grounded on the stipulated CASE-240; it goes Active when
+  they do.
 formerly:
 - CLAIM-tmpndl8b
 title: 'Any process can signal obstruction, but only some can register pleasantness'
@@ -113,7 +118,3 @@ That negative appraisal is simple and positive appraisal complex; A15 §2
 puts the asymmetry instead in obstruction's having a generic organizational
 manifestation, "the interruption of an existing functional relationship",
 which pleasantness lacks.
-
-## Note of 2026-11-29: what holds it back
-
-The owner's thesis, which [CLAIM-1482](CLAIM-1482.md) and [CLAIM-1571](CLAIM-1571.md) rest on, but its first part rests on [CLAIM-649](CLAIM-649.md) and [CLAIM-651](CLAIM-651.md), both Proposed and grounded on the stipulated [CASE-240](../cases.d/CASE-240.md); it goes Active when they do.

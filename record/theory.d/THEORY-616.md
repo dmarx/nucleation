@@ -1,6 +1,15 @@
 ---
 number: 616
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. NOTE-138
+  read the preprint in full, and neither result promote_when names is in
+  the record. There is no operational measure and weighting of
+  tractability under which belief–desire hypotheses are scored against
+  the token-level predictor. There is no HHH- against-HHH+0 test of
+  whether instances trade helpfulness, harmlessness and honesty for a
+  prompted goal. The whole account is conditional on objective
+  interpretationism, which the authors do not defend.
 formerly:
 - THEORY-tmpqr2ow
 promote_when: >-
@@ -137,13 +146,3 @@ contexts. Neither is reported, but neither was tested.
 - On [QUESTION-032](../questions.d/QUESTION-032.md), it gives one answer to what makes a factor of a system an
   agent: the factor whose behaviour is best predicted as the rational
   pursuit of a few intrinsic ends, here individuated by context.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-138](../notes.d/NOTE-138.md) read the preprint in
-full, and neither result promote_when names is in the record. There is no
-operational measure and weighting of tractability under which belief–desire
-hypotheses are scored against the token-level predictor. There is no HHH-
-against-HHH+0 test of whether instances trade helpfulness, harmlessness and
-honesty for a prompted goal. The whole account is conditional on objective
-interpretationism, which the authors do not defend.

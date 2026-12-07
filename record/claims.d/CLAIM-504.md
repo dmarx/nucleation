@@ -1,6 +1,10 @@
 ---
 number: 504
 status: Proposed
+status_note: >-
+  On 2026-10-30: The baseline is not specified beyond the reading's
+  table. No argument in the record shows it to be the strongest
+  operationalization the rivals license, rather than one strong one.
 formerly:
 - CLAIM-tmpnw3vv
 title: 'Strongest rival: rich contextual baseline'
@@ -57,9 +61,3 @@ such a baseline.
 
 - It does not say the transport structure will fail against the baseline.
 - It does not specify the baseline beyond the reading's table.
-
-## Note of 2026-10-30: what holds it back
-
-The baseline is not specified beyond the reading's table. No argument in
-the record shows it to be the strongest operationalization the rivals
-license, rather than one strong one.

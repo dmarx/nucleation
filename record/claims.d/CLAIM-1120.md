@@ -1,6 +1,11 @@
 ---
 number: 1120
 status: Proposed
+status_note: >-
+  On 2026-11-23: CASE-396 is now Active and reproduces, and this claim's
+  figures match it. It was filed with CLAIM-997 as alternative answers
+  to LEAD-181's test, and which one answers it is the owner's choice
+  under ADR-127; the review finds the two consistent as measurements.
 formerly:
 - CLAIM-tmpjz94s
 title: 'Penalty without discovery reward deters inquiry'
@@ -117,10 +122,3 @@ That the penalty is the only difference that matters. This comparison
 changes two things at once, the penalty on newly recognized violations
 and the counting of violations not yet recognized. [CLAIM-997](CLAIM-997.md)
 separates them.
-
-## Note of 2026-11-23: what holds it back
-
-[CASE-396](../cases.d/CASE-396.md) is now Active and reproduces, and this claim's figures match
-it. It was filed with [CLAIM-997](CLAIM-997.md) as alternative answers to [LEAD-181](../leads.d/LEAD-181.md)'s
-test, and which one answers it is the owner's choice under [ADR-127](../decisions.d/ADR-127.md); the
-review finds the two consistent as measurements.

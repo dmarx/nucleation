@@ -1,6 +1,12 @@
 ---
 number: 1560
 status: Proposed
+status_note: >-
+  On 2026-11-29: Its selection clause has no result on the record: no
+  case or model shows a whole that scores interruptions by their
+  coordination cost missing problems its members could see, which is the
+  comparison its second defeater names. CLAIM-1563, whose selection it
+  explains, is Proposed, and no held entry argues from it.
 formerly:
 - CLAIM-tmpcyu83
 title: "What a whole counts as friction can be a part's attempt at regulation"
@@ -95,11 +101,3 @@ correctability ([TERM-085](../terms.d/TERM-085.md)), detection and communication
 bears the mismatch. "Legitimate" in A's first row is not established by
 the classification; the claim needs only that the communication carries
 the member's concern, whether or not the concern is justified.
-
-## Note of 2026-11-29: what holds it back
-
-Its selection clause has no result on the record: no case or model
-shows a whole that scores interruptions by their coordination cost
-missing problems its members could see, which is the comparison its
-second defeater names. [CLAIM-1563](CLAIM-1563.md), whose selection it explains, is
-Proposed, and no held entry argues from it.

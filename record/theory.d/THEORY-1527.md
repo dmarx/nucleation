@@ -1,6 +1,13 @@
 ---
 number: 1527
 status: Proposed
+status_note: >-
+  On 2026-11-06: Proposition 37 is re-derived and checked for
+  Q-profunctors; the condition also asks for Corollary 38, in the
+  co-Kleisli categories of the free constructions, where the closure
+  argument needs composition to preserve joins and nobody has checked
+  that it does. It waits on that check, or on a reading of a full
+  version's proof.
 formerly:
 - THEORY-tmpif6q2
 promote_when: >-
@@ -87,7 +94,3 @@ clauses above.
 - That the free constructions of Theorems 27–28 hold; their proofs are also
   sketched.
 - Anything beyond static resources and one quantale per theory.
-
-## Note of 2026-11-06: what holds it back
-
-Proposition 37 is re-derived and checked for Q-profunctors; the condition also asks for Corollary 38, in the co-Kleisli categories of the free constructions, where the closure argument needs composition to preserve joins and nobody has checked that it does. It waits on that check, or on a reading of a full version's proof.

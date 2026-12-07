@@ -1,6 +1,24 @@
 ---
 number: 171
 status: Proposed
+status_note: >-
+  On 2026-10-30: Unanswered: whether a writer's projected receiver can
+  be identified other than by a reading. Two filed candidates say it
+  can, and neither is held: CLAIM-151 version 2's role-based
+  constituents, which no entry argues fix the projected receiver rather
+  than the addressee position (QUESTION-031); and Grice's analysis
+  (THEORY-444, read in full in NOTE-735), on which what an utterer means
+  is fixed by the utterer's intention toward an audience and read by
+  public criteria, so that being identified through a reading would not
+  make it constituted by one. The reception-side readings this objection
+  needs (QUESTION-073: Austin on uptake, Goffman on keying) are unread.
+
+  On 2026-11-06: Rechecked after the Bencherki readings were filed on
+  2026-10-31 (LIT-1901, LIT-1902, LIT-1922; NOTE-1483). As the note of
+  that date says, they do not ask whether a writer's projected receiver
+  can be identified other than by a reading. That wait of 2026-10-30 is
+  unanswered, and the reception-side readings of QUESTION-073 are still
+  unread.
 formerly:
 - CLAIM-tmptmxjl
 title: 'An unread text has no fixed meaning'
@@ -88,19 +106,6 @@ sources there is no source audience at all". [QUESTION-073](../questions.d/QUEST
 reception-side readings this claim says the record lacks, Austin on uptake
 and Goffman on keying, both unread.
 
-## Note of 2026-10-30: what holds it back
-
-Unanswered: whether a writer's projected receiver can be identified
-other than by a reading. Two filed candidates say it can, and neither is
-held: [CLAIM-151](CLAIM-151.md) version 2's role-based constituents, which no entry argues
-fix the projected receiver rather than the addressee position
-([QUESTION-031](../questions.d/QUESTION-031.md)); and Grice's analysis ([THEORY-444](../theory.d/THEORY-444.md), read in full in
-[NOTE-735](../notes.d/NOTE-735.md)), on which what an utterer means is fixed by the utterer's
-intention toward an audience and read by public criteria, so that being
-identified through a reading would not make it constituted by one. The
-reception-side readings this objection needs ([QUESTION-073](../questions.d/QUESTION-073.md): Austin on
-uptake, Goffman on keying) are unread.
-
 ## Note of 2026-10-31: held readings on this side, and what they cost
 
 <!-- inactive-ok-file: THEORY-1278 — Proposed; readings filed on 2026-10-31 that take a systemic form of this claim's position -->
@@ -147,7 +152,3 @@ They are conceptual and are not evidence for it. The open point is
 unchanged.
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the Bencherki readings were filed on 2026-10-31 ([LIT-1901](../literature.d/LIT-1901.md), [LIT-1902](../literature.d/LIT-1902.md), [LIT-1922](../literature.d/LIT-1922.md); [NOTE-1483](../notes.d/NOTE-1483.md)). As the note of that date says, they do not ask whether a writer's projected receiver can be identified other than by a reading. That wait of 2026-10-30 is unanswered, and the reception-side readings of [QUESTION-073](../questions.d/QUESTION-073.md) are still unread.

@@ -1,6 +1,16 @@
 ---
 number: 255
 status: Proposed
+status_note: >-
+  On 2026-10-30: Two of its three clauses are premises the record does
+  not hold: intended meaning fixed at production is CLAIM-160, and the
+  act partly constituted by roles, standing and norms is CLAIM-151, both
+  Proposed.
+
+  On 2026-11-06: Rechecked after the Bencherki readings of 2026-10-31
+  (LIT-1901, LIT-1902; NOTE-1482, NOTE-1484). As the note of that date
+  says, they are an outside instance, not evidence. The claim is still
+  held by its unheld premises CLAIM-160 and CLAIM-151, both Proposed.
 formerly:
 - CLAIM-tmpwi9o5
 title: 'Intention, act and recognition are distinct'
@@ -66,14 +76,7 @@ It partly answers [QUESTION-073](../questions.d/QUESTION-073.md): teasing and re
 
 It does not decide which variable [QUESTION-029](../questions.d/QUESTION-029.md) asks about, so it leaves open whether [CLAIM-160](CLAIM-160.md) answers that question.
 
-## Note of 2026-10-30: what holds it back
-
-Two of its three clauses are premises the record does not hold: intended
-meaning fixed at production is [CLAIM-160](CLAIM-160.md), and the act partly constituted by
-roles, standing and norms is [CLAIM-151](CLAIM-151.md), both Proposed.
-
 ## Note of 2026-10-31: a theory that merges the variables, and a critique that needs them apart
-
 
 Bencherki 2017 ([LIT-1901](../literature.d/LIT-1901.md), read in [NOTE-1482](../notes.d/NOTE-1482.md) and [THEORY-1285](../theory.d/THEORY-1285.md))
 makes authorship an outcome: deciding on an author "is the outcome of
@@ -111,7 +114,3 @@ are a documentary, watched as second-hand ethnography with one side heard
 (pp. 784–785).
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the Bencherki readings of 2026-10-31 ([LIT-1901](../literature.d/LIT-1901.md), [LIT-1902](../literature.d/LIT-1902.md); [NOTE-1482](../notes.d/NOTE-1482.md), [NOTE-1484](../notes.d/NOTE-1484.md)). As the note of that date says, they are an outside instance, not evidence. The claim is still held by its unheld premises [CLAIM-160](CLAIM-160.md) and [CLAIM-151](CLAIM-151.md), both Proposed.

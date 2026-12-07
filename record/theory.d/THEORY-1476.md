@@ -1,6 +1,15 @@
 ---
 number: 1476
 status: Proposed
+status_note: >-
+  On 2026-11-06: The full paper is unread: the short version read in
+  NOTE-1680 defers its model and complete results to it. The version of
+  record, which is open access, was blocked by a bot check, and its
+  abstract says black neighbourhoods were "twice as likely" to be
+  cleared where the title says two to three times; the draft's income
+  gain is 16% or 18% on two different pretreatment means. Reading that
+  version is what is missing; its re-estimation clause then moves to a
+  QUESTION.
 formerly:
 - THEORY-tmpcqo5a
 promote_when: >-
@@ -78,11 +87,3 @@ LaVoice (2024), [LIT-2142](../literature.d/LIT-2142.md); read from a short 2021 
 - That city-level gains were absent: it takes Collins and Shester's as
   given and locates who bore the costs.
 - Anything outside 28 large cities, or about projects funded after 1965.
-
-## Note of 2026-11-06: what holds it back
-
-The full paper is unread: the short version read in [NOTE-1680](../notes.d/NOTE-1680.md) defers its model and complete results to it.
-The version of record, which is open access, was blocked by a bot check, and its abstract says black
-neighbourhoods were "twice as likely" to be cleared where the title says two to three times; the draft's
-income gain is 16% or 18% on two different pretreatment means. Reading that version is what is missing; its
-re-estimation clause then moves to a QUESTION.

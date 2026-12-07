@@ -1,6 +1,21 @@
 ---
 number: 54
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the eighth status review. No reading
+  separates integrated from identified regulation: the SDT sources say
+  the forms are usually combined, and the self-concordance study
+  (NOTE-448) pools identified and intrinsic reasons. Nor does the record
+  hold a case in which a motive endorsed at a higher order behaves like
+  a controlled one. THEORY-074's overlap index (NOTE-469) is a candidate
+  measure of integration apart from endorsement, untested as one.
+
+  On 2026-11-06: NOTE-1500 (2026-11-03) reports, at second hand, that
+  Howard et al. 2017 (LIT-1996, Unfetched) and Van den Broeck et al.
+  2021 did not separate integrated from identified regulation, which
+  leaves the first half of the promote_when unmet; NOTE-1531 states the
+  "not order" half but gives no case of a higher-order endorsement
+  behaving as a controlled motive. Neither result is in the record.
 formerly:
 - THEORY-tmpk0q6m
 promote_when: >-
@@ -173,16 +188,6 @@ this one, autonomy is graded integration, and an endorsement that is not
 integrated is introjection. The two give opposite verdicts on resigned
 identification.
 
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the eighth status review. No reading separates integrated from
-identified regulation: the SDT sources say the forms are usually combined,
-and the self-concordance study ([NOTE-448](../notes.d/NOTE-448.md)) pools identified and intrinsic
-reasons. Nor does the record hold a case in which a motive endorsed at a
-higher order behaves like a controlled one. [THEORY-074](THEORY-074.md)'s overlap index
-([NOTE-469](../notes.d/NOTE-469.md)) is a candidate measure of integration apart from endorsement,
-untested as one.
-
 ## Note of 2026-11-02: the evidence its promote_when asks for
 
 In the exchange "Assess SDT Coverage" (2026-11-02), A2 named Howard, Gagné and Bureau 2017 ([LIT-1996](../literature.d/LIT-1996.md)), a
@@ -205,10 +210,6 @@ events count as controls, is an early SDT statement of the claim's "not order"
 half.
 
 The status is unchanged.
-
-## Note of 2026-11-06: what holds it back
-
-[NOTE-1500](../notes.d/NOTE-1500.md) (2026-11-03) reports, at second hand, that Howard et al. 2017 ([LIT-1996](../literature.d/LIT-1996.md), Unfetched) and Van den Broeck et al. 2021 did not separate integrated from identified regulation, which leaves the first half of the promote_when unmet; [NOTE-1531](../notes.d/NOTE-1531.md) states the "not order" half but gives no case of a higher-order endorsement behaving as a controlled motive. Neither result is in the record.
 
 ## Note of 2026-11-22: Howard, Gagné and Bureau, read
 

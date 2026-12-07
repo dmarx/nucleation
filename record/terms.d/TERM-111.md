@@ -1,6 +1,12 @@
 ---
 number: 111
 status: Proposed
+status_note: >-
+  On 2026-11-06: Its definition was edited on 2026-11-06 to place the
+  later pastes' divisions, and the placement is the reviewer's reading
+  of A's fourth paste, which the record does not hold beyond its note of
+  2026-11-05; adoption waits a pass for the edited definition to settle.
+  CLAIM-573 is stated in it, as its settle condition asks.
 formerly:
 - TERM-tmpckwjg
 title: 'universality'
@@ -197,10 +203,6 @@ From [THEORY-1054](../theory.d/THEORY-1054.md), where one arrangement gives a wa
 ## Note of 2026-11-05: A's fourth paste, and the assistant's contributions
 
 A's fourth paste splits universality into five classifications, constraint, process, resource, observational and organizational, and three regimes for the translation overhead (polynomial, bounded multiplicative distortion, exact interface): "There is no reason to assume these notions coincide." A recommends looking for implications and separations among them; the interface separations are asked in [QUESTION-382](../questions.d/QUESTION-382.md). No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Its definition was edited on 2026-11-06 to place the later pastes' divisions, and the placement is the reviewer's reading of A's fourth paste, which the record does not hold beyond its note of 2026-11-05; adoption waits a pass for the edited definition to settle. [CLAIM-573](../claims.d/CLAIM-573.md) is stated in it, as its settle condition asks.
 
 ## Note of 2026-12-05: the exchange "Universal Memory Schema Argument", A3 §6
 

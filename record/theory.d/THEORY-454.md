@@ -1,6 +1,14 @@
 ---
 number: 454
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. NOTE-498
+  read the précis in full, but the main thesis's arguments are in the
+  book (LIT-636), unread. The promote_when's result is not in the
+  record: no test of whether working- memory contents fail the tracking
+  and mirroring conditions for iconicity that the corresponding percepts
+  meet. Block grants that his nine lines of evidence "do not show a
+  change in format".
 formerly:
 - THEORY-tmp6rcgc
 promote_when: >-
@@ -132,12 +140,3 @@ whether the difference is one of format is left open.
   on the cognitive side.
 - **Framing without penetration.** Ivy and Mroczko-Wąsowicz ([LIT-099](../literature.d/LIT-099.md),
   [NOTE-150](../notes.d/NOTE-150.md)) cite the book for a border without cognitive penetration.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-498](../notes.d/NOTE-498.md) read the précis in
-full, but the main thesis's arguments are in the book ([LIT-636](../literature.d/LIT-636.md)), unread.
-The promote_when's result is not in the record: no test of whether working-
-memory contents fail the tracking and mirroring conditions for iconicity
-that the corresponding percepts meet. Block grants that his nine lines of
-evidence "do not show a change in format".

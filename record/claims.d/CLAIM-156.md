@@ -1,6 +1,23 @@
 ---
 number: 156
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its premise CLAIM-169 is Proposed until THEORY-067's
+  bundling by self-prediction is tested. The bundling studies Rung and
+  Madden report impose the bundle, which does not meet that. And no
+  study the record has read measures discounting and choice under
+  temptation before and after practice and asks whether discounting
+  mediates the change. Morrison et al. measured discounting only and
+  found it moved. Dixon et al. (LIT-906) and Ge et al. (LIT-916) are
+  known only as summaries.
+
+  On 2026-11-06: Rechecked after Metzinger's LIT-1941 and LIT-1942 were
+  read on 2026-11-01. They describe meditation as cultivating a veto
+  over trains of thought and measure neither discounting nor choice
+  under temptation. The wait of the note of 2026-10-30 stands: CLAIM-169
+  is Proposed until THEORY-067's bundling by self-prediction is tested,
+  and no study read asks whether discounting mediates a change in
+  self-control after practice.
 formerly:
 - CLAIM-tmp7lzto
 title: 'Mindfulness changes which interests may act'
@@ -153,18 +170,7 @@ internal and reversible.
 
 Neither takes an edge ([ADR-058](../decisions.d/ADR-058.md)).
 
-## Note of 2026-10-30: what holds it back
-
-Its premise [CLAIM-169](CLAIM-169.md) is Proposed until [THEORY-067](../theory.d/THEORY-067.md)'s bundling by
-self-prediction is tested. The bundling studies Rung and Madden report
-impose the bundle, which does not meet that. And no study the record has
-read measures discounting and choice under temptation before and after
-practice and asks whether discounting mediates the change. Morrison et
-al. measured discounting only and found it moved. Dixon et al. ([LIT-906](../literature.d/LIT-906.md))
-and Ge et al. ([LIT-916](../literature.d/LIT-916.md)) are known only as summaries.
-
 ## Note of 2026-11-01: Metzinger, meditation as cultivating M-autonomy
-
 
 Metzinger ([LIT-1942](../literature.d/LIT-1942.md), p. 15; [LIT-1941](../literature.d/LIT-1941.md), p. 288) calls classical
 mindfulness meditation "a systematic and formal mental practice of
@@ -195,10 +201,6 @@ this claim.
   apart" already asks, not from reports of noticing.
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after Metzinger's [LIT-1941](../literature.d/LIT-1941.md) and [LIT-1942](../literature.d/LIT-1942.md) were read on 2026-11-01. They describe meditation as cultivating a veto over trains of thought and measure neither discounting nor choice under temptation. The wait of the note of 2026-10-30 stands: [CLAIM-169](CLAIM-169.md) is Proposed until [THEORY-067](../theory.d/THEORY-067.md)'s bundling by self-prediction is tested, and no study read asks whether discounting mediates a change in self-control after practice.
 
 ## Note of 2026-11-22: [LEAD-078](../leads.d/LEAD-078.md), Ge et al. read; no mediation study found
 

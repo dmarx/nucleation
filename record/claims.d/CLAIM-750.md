@@ -1,6 +1,20 @@
 ---
 number: 750
 status: Proposed
+status_note: >-
+  On 2026-11-18: The claim is empirical and untested: no reading codes
+  postmortems by the highest organizational level their contributing
+  causes and action items reach, internal against independent, and
+  CASE-293 is the proposed study. The SRE chapter (THEORY-2000) and
+  Dekker and Nyce (THEORY-1997) bear on the mechanism only.
+
+  On 2026-11-23: Rechecked after the moves of 2026-11-22: CASE-293's
+  revision, CASE-335's pilot (CLAIM-905), the readings NOTE-2386 and
+  NOTE-2391, and THEORY-2000's note. The prediction is still untested
+  where its defeat condition asks: the pilot does not hold domain fixed
+  and its one coder knew the prediction, and CASE-293 has not been run.
+  CLAIM-1062's objection to the unit (single postmortems rather than the
+  practice across incidents) is unanswered.
 formerly:
 - CLAIM-tmp5g7xc
 title: 'Blameless review''s trace stops at its governor'
@@ -142,10 +156,6 @@ proposed study.
 - That "the system" is never the right answer. It is incomplete when the
   system has authors whose decisions it omits.
 
-## Note of 2026-11-18: what holds it back
-
-The claim is empirical and untested: no reading codes postmortems by the highest organizational level their contributing causes and action items reach, internal against independent, and [CASE-293](../cases.d/CASE-293.md) is the proposed study. The SRE chapter ([THEORY-2000](../theory.d/THEORY-2000.md)) and Dekker and Nyce ([THEORY-1997](../theory.d/THEORY-1997.md)) bear on the mechanism only.
-
 ## Note of 2026-11-22: a pilot coding runs in the predicted direction
 
 The first coded corpus bearing on this claim's prediction is [CASE-335](../cases.d/CASE-335.md), run for [LEAD-119](../leads.d/LEAD-119.md). Causes above the engineering team appear in 2 of 30 public postmortems against 7 of 10 CSB reports, and action items above it in 4 against 9. No postmortem names corporate leadership, while 5 of the reports do. That meets the "prediction holds" rule fixed before coding. The finding is filed separately as [CLAIM-905](CLAIM-905.md), which corroborates this claim. One coder, the assistant (Claude, Opus 5.5), of the same model family that wrote the claim tested and the codebook, coding with the prediction known: the pilot is not independent. The arms differ in domain and severity (software outages against chemical accidents) as well as in who reviews. So the defeater is not tested yet: the pilot does not hold domain fixed. An observation made after coding fits the mechanism: the four postmortems whose action items reach above the team were written by the organization's leadership (a CEO, founders, and two authors the coder recalls as CTOs).
@@ -163,13 +173,3 @@ Read for [LEAD-189](../leads.d/LEAD-189.md) on 2026-11-22: Google's SRE workbook
 - **An objection, filed as a claim.** [CLAIM-1062](CLAIM-1062.md) objects to the unit of the prediction: the workbook routes upstream questions ("Is feature velocity trumping reliability fixes?") to reviews of repeated incidents and to a process review with "organizational leaders", so a practice could keep upstream provenance across incidents while each postmortem stops at the team. The pilot ([CASE-335](../cases.d/CASE-335.md)) and the proposed study ([CASE-293](../cases.d/CASE-293.md)) code single postmortems. The objection concedes that the workbook gives no evidence those channels reach above the teams.
 
 No status changes.
-
-## Note of 2026-11-23: what holds it back
-
-Rechecked after the moves of 2026-11-22: [CASE-293](../cases.d/CASE-293.md)'s revision, [CASE-335](../cases.d/CASE-335.md)'s
-pilot ([CLAIM-905](CLAIM-905.md)), the readings [NOTE-2386](../notes.d/NOTE-2386.md) and [NOTE-2391](../notes.d/NOTE-2391.md), and
-[THEORY-2000](../theory.d/THEORY-2000.md)'s note. The prediction is still untested where its defeat
-condition asks: the pilot does not hold domain fixed and its one coder knew
-the prediction, and [CASE-293](../cases.d/CASE-293.md) has not been run. [CLAIM-1062](CLAIM-1062.md)'s objection to
-the unit (single postmortems rather than the practice across incidents) is
-unanswered.

@@ -1,6 +1,17 @@
 ---
 number: 51
 status: Proposed
+status_note: >-
+  On 2026-10-30: The gap is now confirmed, not only observed. Stockton
+  et al.'s systematic review of ACT mediation trials from 2006 to 2015
+  (LIT-1844, NOTE-1456) found that "self as context has been
+  consistently overlooked as a potential mediator". No study the record
+  holds gives self-as-context exercises apart from defusion and
+  acceptance or measures the process separately. Morrison et al.'s
+  object-in-hand exercise (NOTE-1425) went to some participants only and
+  was not measured. LIT-543 is Unavailable, and the premise THEORY-050
+  is Proposed. CLAIM-156 and CLAIM-349 cite this reading as
+  corroboration, not as a ground.
 formerly:
 - THEORY-tmpghm0v
 promote_when: >-
@@ -183,16 +194,3 @@ is borrowed.
   one of them. Nothing in the record tests that, and on [THEORY-053](THEORY-053.md)'s
   standard it would take a measure of Self-access in IFS, and of the self as
   context in ACT, that changes first and specifically.
-
-## Note of 2026-10-30: what holds it back
-
-The gap is now confirmed, not only observed. Stockton et al.'s
-systematic review of ACT mediation trials from 2006 to 2015
-([LIT-1844](../literature.d/LIT-1844.md), [NOTE-1456](../notes.d/NOTE-1456.md)) found that "self as context has been
-consistently overlooked as a potential mediator". No study the record
-holds gives self-as-context exercises apart from defusion and acceptance
-or measures the process separately. Morrison et al.'s object-in-hand
-exercise ([NOTE-1425](../notes.d/NOTE-1425.md)) went to some participants only and was not
-measured. [LIT-543](../literature.d/LIT-543.md) is Unavailable, and the premise [THEORY-050](THEORY-050.md) is
-Proposed. [CLAIM-156](../claims.d/CLAIM-156.md) and [CLAIM-349](../claims.d/CLAIM-349.md) cite this reading as corroboration, not
-as a ground.

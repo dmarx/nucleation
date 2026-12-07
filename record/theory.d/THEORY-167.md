@@ -1,6 +1,13 @@
 ---
 number: 167
 status: Proposed
+status_note: >-
+  On 2026-10-29: No coding of wondertales by analysts other than Propp,
+  with agreement between coders measured, is held. And the corpus does
+  not yet carry the title's fixed order: it is shown on 45 schemes
+  chosen after setting aside tales whose order was not strictly kept,
+  and those schemes are unchecked. What Propp proposes is held Active in
+  THEORY-1164.
 formerly:
 - THEORY-tmpdu50e
 promote_when: >-
@@ -135,11 +142,3 @@ are on a fold-out insert that neither text reproduces.
   English edition's introduction, sets this morphology as the syntagmatic
   analysis, an order of functions read off the text, against Lévi-Strauss's
   paradigmatic regrouping.
-
-## Note of 2026-10-29: what holds it back
-
-No coding of wondertales by analysts other than Propp, with agreement
-between coders measured, is held. And the corpus does not yet carry the
-title's fixed order: it is shown on 45 schemes chosen after setting aside
-tales whose order was not strictly kept, and those schemes are unchecked.
-What Propp proposes is held Active in [THEORY-1164](THEORY-1164.md).

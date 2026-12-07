@@ -1,6 +1,19 @@
 ---
 number: 242
 status: Proposed
+status_note: >-
+  On 2026-10-29: Of its premises, THEORY-172 and CLAIM-106 are held.
+  THEORY-159 is Proposed, but the claim takes from it only what Saussure
+  proposes, and a "Saussure proposes" split of THEORY-159 on
+  THEORY-1110's pattern would hold that premise once the claim is
+  otherwise promotable. The title says contrast with the speaker's
+  alternatives plays, for stance and footing, the role value plays for
+  terms. The record shows that contrast only in THEORY-172's artificial
+  games with given alternatives, and the general account, THEORY-785, is
+  Proposed. No comparison in the record tests whether renderings that
+  keep a source's contrast with its alternatives keep its judged stance
+  or footing more often than renderings that change it, which is its
+  defeat condition.
 formerly:
 - CLAIM-tmpon3g9
 title: 'Values do not cross between languages'
@@ -149,20 +162,6 @@ alternatives plays value's role at the level of use, not that it is value.
   experiment the contrast works only because one alternative is tied to an
   object by resemblance, so use-level contrast comes with reference, not
   instead of it.
-
-## Note of 2026-10-29: what holds it back
-
-Of its premises, [THEORY-172](../theory.d/THEORY-172.md) and [CLAIM-106](CLAIM-106.md) are held. [THEORY-159](../theory.d/THEORY-159.md) is
-Proposed, but the claim takes from it only what Saussure proposes, and a
-"Saussure proposes" split of [THEORY-159](../theory.d/THEORY-159.md) on [THEORY-1110](../theory.d/THEORY-1110.md)'s pattern would hold
-that premise once the claim is otherwise promotable. The title says
-contrast with the speaker's alternatives plays, for stance and footing, the
-role value plays for terms. The record shows that contrast only in
-[THEORY-172](../theory.d/THEORY-172.md)'s artificial games with given alternatives, and the general
-account, [THEORY-785](../theory.d/THEORY-785.md), is Proposed. No comparison in the record tests whether
-renderings that keep a source's contrast with its alternatives keep its
-judged stance or footing more often than renderings that change it, which
-is its defeat condition.
 
 ## Note of 2026-11-22: [LEAD-056](../leads.d/LEAD-056.md), nothing for this claim's condition
 

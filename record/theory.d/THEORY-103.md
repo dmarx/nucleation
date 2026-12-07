@@ -1,6 +1,14 @@
 ---
 number: 103
 status: Proposed
+status_note: >-
+  On 2026-10-29: The step from held surplus to experienced surplus has
+  no result behind it. The record holds no recording showing that the
+  uncued items' representations are recurrent like seen items' rather
+  than feedforward like masked ones, and no first-hand reading of
+  Sperling, Landman et al., Sligte et al. or the critics Block answers.
+  Block calls the issue "certainly still open" and rests the step on a
+  plausibility argument (C5 in NOTE-500).
 formerly:
 - THEORY-tmpxca03
 promote_when: >-
@@ -211,13 +219,3 @@ unaccessed surplus is experienced, which is the premise each adopts.
   image while it stays on. Fragile VSTM is placed in V4, the same
   territory, but after offset and for unaccessed items, which that study
   does not test.
-
-## Note of 2026-10-29: what holds it back
-
-The step from held surplus to experienced surplus has no result behind
-it. The record holds no recording showing that the uncued items'
-representations are recurrent like seen items' rather than feedforward
-like masked ones, and no first-hand reading of Sperling, Landman et al.,
-Sligte et al. or the critics Block answers. Block calls the issue
-"certainly still open" and rests the step on a plausibility argument (C5
-in [NOTE-500](../notes.d/NOTE-500.md)).

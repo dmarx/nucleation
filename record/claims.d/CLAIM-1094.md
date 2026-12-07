@@ -1,6 +1,13 @@
 ---
 number: 1094
 status: Proposed
+status_note: >-
+  On 2026-11-23: It is one of two alternatives filed for LEAD-195, and
+  the choice between it and CLAIM-1105, whether defeater (b) asks for a
+  result that a law is fundamental or is met by the best current theory,
+  is the owner's under ADR-127. CLAIM-1105's objection is answered only
+  by this claim's own text, not by a held counter. It answers
+  QUESTION-450, which is Open.
 formerly:
 - CLAIM-tmpfbofs
 title: 'Fundamental symmetries are maintained by nothing'
@@ -209,11 +216,3 @@ them. The two differ on whether a defeater about laws may be met by the
 best current theory or needs a result. Choosing is the owner's. The
 possibility-fact rulings, [CLAIM-1161](CLAIM-1161.md) and [CLAIM-1037](CLAIM-1037.md), can be
 combined with either.
-
-## Note of 2026-11-23: what holds it back
-
-It is one of two alternatives filed for [LEAD-195](../leads.d/LEAD-195.md), and the choice between it
-and [CLAIM-1105](CLAIM-1105.md), whether defeater (b) asks for a result that a law is
-fundamental or is met by the best current theory, is the owner's under
-[ADR-127](../decisions.d/ADR-127.md). [CLAIM-1105](CLAIM-1105.md)'s objection is answered only by this claim's own
-text, not by a held counter. It answers [QUESTION-450](../questions.d/QUESTION-450.md), which is Open.

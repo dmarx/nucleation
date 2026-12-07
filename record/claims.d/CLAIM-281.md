@@ -1,6 +1,36 @@
 ---
 number: 281
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its title asserts that role indexing keeps disagreement
+  working "instead of sorting into factions", and that rests on A2's
+  argument alone: the comparison it names, role-indexed against scalar
+  grants in a population model (CASE-092), has not been run. The first
+  clause holds by construction: a process can back another as a critic
+  without backing its policy (CASE-080), and evidence-based subjective
+  logic already keeps referral and functional trust apart (NOTE-1354).
+
+  On 2026-10-30: Rechecked after NOTE-1354's version 2 (2026-10-30),
+  which corrects only its paraphrase of CLAIM-282; what it says of this
+  claim, that subjective logic already keeps referral and functional
+  trust apart, is unchanged. The clause on factions still rests on A2's
+  argument alone, since the population comparison CASE-092 names,
+  role-indexed against scalar grants, has not been run.
+
+  On 2026-11-06: Rechecked after the ADR-070 vocabulary revisions of
+  CASE-092 and CLAIM-282 (2026-11-04), which change no content. The
+  population comparison CASE-092 names, role-indexed against scalar
+  grants, has still not been run, so the clause on factions rests on
+  A2's argument alone.
+
+  On 2026-11-23: The population comparison has been run, and it
+  reproduces (CASE-420, CLAIM-1029). Whether it meets this claim's
+  defeat condition turns on a reading the owner has not yet chosen:
+  role-indexed grants scored by agreement sorted into factions exactly
+  as scalar grants did. That meets the first disjunct unless 'indexed by
+  role' already carries a role-specific score (CLAIM-1029's Reading A).
+  On Reading A the claim goes Active; on Reading B it is first restated
+  to name the critic score.
 formerly:
 - CLAIM-tmpny1e4
 title: 'Role grants keep disagreement working inside'
@@ -96,39 +126,6 @@ with authority attached. The worked case is [CASE-080](../cases.d/CASE-080.md).
 - It does not say the order of a grant settles anything. [THEORY-029](../theory.d/THEORY-029.md)'s
   regress stands.
 
-## Note of 2026-10-29: what holds it back
-
-Its title asserts that role indexing keeps disagreement working "instead
-of sorting into factions", and that rests on A2's argument alone: the
-comparison it names, role-indexed against scalar grants in a
-population model ([CASE-092](../cases.d/CASE-092.md)), has not been run. The first clause holds by
-construction: a process can back another as a critic without backing its
-policy ([CASE-080](../cases.d/CASE-080.md)), and evidence-based subjective logic already keeps
-referral and functional trust apart ([NOTE-1354](../notes.d/NOTE-1354.md)).
-
-## Note of 2026-10-30: what holds it back
-
-Rechecked after [NOTE-1354](../notes.d/NOTE-1354.md)'s version 2 (2026-10-30), which corrects only
-its paraphrase of [CLAIM-282](CLAIM-282.md); what it says of this claim, that subjective
-logic already keeps referral and functional trust apart, is unchanged.
-The clause on factions still rests on A2's argument alone, since the
-population comparison [CASE-092](../cases.d/CASE-092.md) names, role-indexed against scalar
-grants, has not been run.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the [ADR-070](../decisions.d/ADR-070.md) vocabulary revisions of [CASE-092](../cases.d/CASE-092.md) and [CLAIM-282](CLAIM-282.md) (2026-11-04), which change no content. The population comparison [CASE-092](../cases.d/CASE-092.md) names, role-indexed against scalar grants, has still not been run, so the clause on factions rests on A2's argument alone.
-
 ## Note of 2026-11-23: the population comparison, run
 
 The comparison this claim's notes said was missing has been run as [CASE-420](../cases.d/CASE-420.md) ([CLAIM-1029](CLAIM-1029.md)). There, role-indexed grants whose critic role is scored by observed relevance formed no factions and no capture, while scalar grants did. The clause on factions therefore has a population result under it, with a condition: the critic score must read agreement weakly enough, gζσ²/2 < 1 − φ′ − φ_s′. Role-indexed grants scored by agreement sorted into factions exactly as scalar ones did, which meets the first disjunct of the defeat condition for that scheme. Scoring both roles by relevance handed opponents 53% of decision grants, and role indexing removed that transfer. [CLAIM-1029](CLAIM-1029.md) sets out two readings for the owner: whether this claim's role indexing already includes a role-specific score (the assistant's lean), or must be restated to name it. Belief did not stay diverse under role indexing: the meanings converged on a value set by where competence sits ([CLAIM-1150](CLAIM-1150.md)). The claim is unchanged.
-
-## Note of 2026-11-23: what holds it back
-
-The population comparison has been run, and it reproduces ([CASE-420](../cases.d/CASE-420.md),
-[CLAIM-1029](CLAIM-1029.md)). Whether it meets this claim's defeat condition turns on a
-reading the owner has not yet chosen: role-indexed grants scored by
-agreement sorted into factions exactly as scalar grants did. That meets the
-first disjunct unless 'indexed by role' already carries a role-specific
-score ([CLAIM-1029](CLAIM-1029.md)'s Reading A). On Reading A the claim goes Active; on
-Reading B it is first restated to name the critic score.

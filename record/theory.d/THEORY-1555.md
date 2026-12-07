@@ -1,6 +1,16 @@
 ---
 number: 1555
 status: Proposed
+status_note: >-
+  On 2026-11-06: The review derives the family result, not the absence
+  of isolated breathers, which its own numerics make only "unlikely";
+  and its leading radiation coefficient vanishes at isolated parameters
+  (ν3 = 0 at g5 = 0.26495, §2.9.4), where the next order it derives
+  carries a factor d − 1, so in one dimension the orders computed give
+  no nonzero rate. The 1 and 2 dimensional clause holds for small and
+  moderate amplitudes only, and "a few thousand oscillations at most" is
+  stated, not derived. A proof for isolated solutions, or a source
+  deriving a nonzero rate in those cases, is what must come first.
 formerly:
 - THEORY-tmplbj45
 promote_when: >-
@@ -69,13 +79,3 @@ existence of isolated breathers is unlikely, even for large amplitudes"
   Krackow (2019) argue and the review denies.
 - Anything for non-analytic potentials, complex fields with a conserved
   charge, coupled environments or oscillatons.
-
-## Note of 2026-11-06: what holds it back
-
-The review derives the family result, not the absence of isolated breathers, which its own
-numerics make only "unlikely"; and its leading radiation coefficient vanishes at isolated
-parameters (ν3 = 0 at g5 = 0.26495, §2.9.4), where the next order it derives carries a factor
-d − 1, so in one dimension the orders computed give no nonzero rate. The 1 and 2 dimensional
-clause holds for small and moderate amplitudes only, and "a few thousand oscillations at most" is
-stated, not derived. A proof for isolated solutions, or a source deriving a nonzero rate in those
-cases, is what must come first.

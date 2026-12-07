@@ -1,6 +1,12 @@
 ---
 number: 1091
 status: Proposed
+status_note: >-
+  On 2026-11-23: It and CLAIM-1018 are alternative readings of
+  CASE-415's adaptive arm, on the same numbers, which reproduce. Which
+  reading the record takes, whether suspending the honest but mistaken
+  majority counts as suppressing honest participation, is the owner's
+  choice and has not been made. The assistant leaned to CLAIM-1091.
 formerly:
 - CLAIM-tmpf0b31
 title: 'Revisable safeguards beat fixed role-limited audit'
@@ -94,11 +100,3 @@ attacker, A41's "manipulation of the revision mechanism itself".
   it to the monitor ([CLAIM-1077](CLAIM-1077.md) moves it to the thinnest block).
 - It does not say suspending honest members is free. It costs 0.01 of main
   capability without an attack, and it is a cost of the safeguard.
-
-## Note of 2026-11-23: what holds it back
-
-It and [CLAIM-1018](CLAIM-1018.md) are alternative readings of [CASE-415](../cases.d/CASE-415.md)'s adaptive
-arm, on the same numbers, which reproduce. Which reading the record takes,
-whether suspending the honest but mistaken majority counts as suppressing
-honest participation, is the owner's choice and has not been made. The
-assistant leaned to CLAIM-1091.

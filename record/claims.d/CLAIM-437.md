@@ -1,6 +1,31 @@
 ---
 number: 437
 status: Proposed
+status_note: >-
+  On 2026-10-29: It rests on CLAIM-440, which is held by CLAIM-441's
+  unanswered flow case and by clause 3's open sign (CLAIM-468). Its
+  grounds THEORY-893 and THEORY-895 hold the dissociation and
+  sensitization, which its overlap clause and its reading of the
+  relapsing addict use as facts, only through their authors' reviews.
+  Its second defeater, pursuit and consummation individuated apart from
+  the dissociations they explain, is unanswered: TERM-072 takes
+  perspectives as given.
+
+  On 2026-10-30: Rechecked after CLAIM-441's version 3 and CLAIM-468's
+  version 3 (both 2026-10-30), which add read grounds to both and a
+  defeated_if to CLAIM-468. Both are still Proposed objections to
+  CLAIM-440. CLAIM-440, this claim's premise, stays Proposed on them and
+  on CLAIM-039, as its own note of 2026-10-30 says. THEORY-893 and
+  THEORY-895 are still Proposed, and TERM-072 still takes perspectives
+  as given, so the second defeater is unanswered.
+
+  On 2026-11-29: Its premise CLAIM-440 stays Proposed on CLAIM-441,
+  CLAIM-468 and CLAIM-1411. Its second defeater is unanswered: no entry
+  individuates the pursuit and consummatory processes apart from the
+  dissociations they are invoked to explain, since TERM-072 and TERM-104
+  both leave individuation open (QUESTION-276). Its overlap clause and
+  its relapsing addict also stand on THEORY-893 and THEORY-895, which
+  are not held.
 formerly:
 - CLAIM-tmp8ci5a
 title: 'Wanting and liking are perspective-relative'
@@ -214,25 +239,6 @@ relations are stipulated and are not evidence about incentive
 sensitization ([THEORY-895](../theory.d/THEORY-895.md)). It neither meets nor defeats the claim. The
 claim is unchanged.
 
-## Note of 2026-10-29: what holds it back
-
-It rests on [CLAIM-440](CLAIM-440.md), which is held by [CLAIM-441](CLAIM-441.md)'s unanswered flow case
-and by clause 3's open sign ([CLAIM-468](CLAIM-468.md)). Its grounds [THEORY-893](../theory.d/THEORY-893.md) and
-[THEORY-895](../theory.d/THEORY-895.md) hold the dissociation and sensitization, which its overlap
-clause and its reading of the relapsing addict use as facts, only through
-their authors' reviews. Its second defeater, pursuit and consummation
-individuated apart from the dissociations they explain, is unanswered:
-[TERM-072](../terms.d/TERM-072.md) takes perspectives as given.
-
-## Note of 2026-10-30: what holds it back
-
-Rechecked after [CLAIM-441](CLAIM-441.md)'s version 3 and [CLAIM-468](CLAIM-468.md)'s version 3 (both
-2026-10-30), which add read grounds to both and a defeated_if to [CLAIM-468](CLAIM-468.md).
-Both are still Proposed objections to [CLAIM-440](CLAIM-440.md). [CLAIM-440](CLAIM-440.md), this claim's
-premise, stays Proposed on them and on [CLAIM-039](CLAIM-039.md), as its own note of
-2026-10-30 says. [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) are still Proposed, and [TERM-072](../terms.d/TERM-072.md)
-still takes perspectives as given, so the second defeater is unanswered.
-
 ## Note of 2026-11-28: the exchange "Explain Questions Answer Game", U6–A13, U9–A16
 
 The owner's U6 ([CLAIM-1487](CLAIM-1487.md)) gives liking an operational face in the pursuit
@@ -282,15 +288,6 @@ perspective-relative valence and its ambivalence, illustrated, with the
 level-conditional framing of [CLAIM-1471](CLAIM-1471.md). A22 §12 prefers this claim's
 reading, constituent-relative valence, as the answer to [QUESTION-267](../questions.d/QUESTION-267.md) (see
 the note there). An illustration, not evidence; part of [CLAIM-1566](CLAIM-1566.md).
-
-## Note of 2026-11-29: what holds it back
-
-Its premise [CLAIM-440](CLAIM-440.md) stays Proposed on [CLAIM-441](CLAIM-441.md), [CLAIM-468](CLAIM-468.md) and
-[CLAIM-1411](CLAIM-1411.md). Its second defeater is unanswered: no entry individuates the
-pursuit and consummatory processes apart from the dissociations they are
-invoked to explain, since [TERM-072](../terms.d/TERM-072.md) and [TERM-104](../terms.d/TERM-104.md) both leave individuation
-open ([QUESTION-276](../questions.d/QUESTION-276.md)). Its overlap clause and its relapsing addict also stand
-on [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md), which are not held.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A13 §1, U11 and A14
 

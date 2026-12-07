@@ -1,6 +1,16 @@
 ---
 number: 228
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed by the sixth status review. Its premises
+  are held and no objection is live. What holds it is a missing result:
+  CASE-055 has not been run, so nothing yet shows held-out D_obs, with
+  one kernel family fixed across items, separating rendering procedures
+  that receivers' task-indexed recovery separates. ARG-017 carries the
+  clauses that one pair does not identify the score and that a constant
+  kernel fails across items, not this one. The title now says so;
+  version 3's said only what the measure is a property of, which
+  CLAIM-207 and CLAIM-381 hold.
 formerly:
 - CLAIM-tmpeqvy4
 title: 'Procedure-level D_obs is informative'
@@ -207,14 +217,3 @@ garbling never helps a decision-maker free to choose any rule. Both hold
 on any outcome spaces, with the proof written out there. [THEORY-156](../theory.d/THEORY-156.md)'s
 general converse, which stays Proposed, is not used. Quotations of
 [THEORY-156](../theory.d/THEORY-156.md) above are of the definitions it states.
-
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. Its premises are held and no
-objection is live. What holds it is a missing result: [CASE-055](../cases.d/CASE-055.md) has not
-been run, so nothing yet shows held-out D_obs, with one kernel family
-fixed across items, separating rendering procedures that receivers'
-task-indexed recovery separates. [ARG-017](../arguments.d/ARG-017.md) carries the clauses that one pair
-does not identify the score and that a constant kernel fails across items,
-not this one. The title now says so; version 3's said only what the
-measure is a property of, which [CLAIM-207](CLAIM-207.md) and [CLAIM-381](CLAIM-381.md) hold.

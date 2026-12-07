@@ -1,6 +1,14 @@
 ---
 number: 116
 status: Proposed
+status_note: >-
+  On 2026-10-29: The stated direction, a barrier surviving alignment ⇒ a
+  different mechanism, is tested nowhere on deep networks trained on the
+  same data. The deep-network evidence is co-occurrence in one
+  synthetic-cue fine-tuning protocol, LIT-669's proof (App. F.3) runs in
+  the converse direction for one hidden layer, and the residual barriers
+  that same-data seeds keep at 1× width (THEORY-112) have never been
+  tested for shared invariances.
 formerly:
 - THEORY-tmptd1hh
 promote_when: >-
@@ -198,13 +206,3 @@ sense.
   permutations before averaging) assumes that what remains after alignment
   is benign. On this account it is benign only when the two models share
   a mechanism.
-
-## Note of 2026-10-29: what holds it back
-
-The stated direction, a barrier surviving alignment ⇒ a different
-mechanism, is tested nowhere on deep networks trained on the same data.
-The deep-network evidence is co-occurrence in one synthetic-cue
-fine-tuning protocol, [LIT-669](../literature.d/LIT-669.md)'s proof (App. F.3) runs in the converse
-direction for one hidden layer, and the residual barriers that same-data
-seeds keep at 1× width ([THEORY-112](THEORY-112.md)) have never been tested for shared
-invariances.

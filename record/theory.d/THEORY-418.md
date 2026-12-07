@@ -1,6 +1,21 @@
 ---
 number: 418
 status: Proposed
+status_note: >-
+  On 2026-10-30: The record has no operational criteria that sort real
+  groups into collection, conexus and community. Nor does it have a
+  worked case showing the new level of individuality at the
+  conexus–community step, with benefit that cannot be booked per member
+  and a knockout effect. NOTE-173 found none in the paper: "No data were
+  reported". CASE-171 and QUESTION-277 name the mealybug patchwork as a
+  place to test it, and its reports are unread.
+
+  On 2026-11-06: NOTE-173's re-reading of 2026-11-01 corrected this
+  entry's title (version 3) but found no data or operational criteria in
+  the paper. The record still has no criteria that sort real groups into
+  collection, conexus and community, and no worked case at the
+  conexus–community step; the mealybug reports CASE-171 and QUESTION-277
+  name are unread.
 formerly:
 - THEORY-tmp2hovt
 promote_when: >-
@@ -187,19 +202,6 @@ this sketch" in this title asserts the account, as "as X proposes" would.
 So this entry keeps the question whether the account holds, and its
 promote_when. The entries that test it ([CASE-171](../cases.d/CASE-171.md), [QUESTION-277](../questions.d/QUESTION-277.md)) cite this
 one.
-
-## Note of 2026-10-30: what holds it back
-
-The record has no operational criteria that sort real groups into
-collection, conexus and community. Nor does it have a worked case showing
-the new level of individuality at the conexus–community step, with benefit
-that cannot be booked per member and a knockout effect. [NOTE-173](../notes.d/NOTE-173.md) found none
-in the paper: "No data were reported". [CASE-171](../cases.d/CASE-171.md) and [QUESTION-277](../questions.d/QUESTION-277.md) name the
-mealybug patchwork as a place to test it, and its reports are unread.
-
-## Note of 2026-11-06: what holds it back
-
-[NOTE-173](../notes.d/NOTE-173.md)'s re-reading of 2026-11-01 corrected this entry's title (version 3) but found no data or operational criteria in the paper. The record still has no criteria that sort real groups into collection, conexus and community, and no worked case at the conexus–community step; the mealybug reports [CASE-171](../cases.d/CASE-171.md) and [QUESTION-277](../questions.d/QUESTION-277.md) name are unread.
 
 ## Note of 2026-11-22: the companion paper and the scaffolding sources, read
 

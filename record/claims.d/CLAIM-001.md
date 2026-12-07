@@ -1,6 +1,12 @@
 ---
 number: 1
 status: Proposed
+status_note: >-
+  On 2026-10-29: The changing-covers clause is unshown: no
+  conditional-diffusion work the record has read maps between empirical
+  models on different covers, and the cover-changing part of CLAIM-100
+  that this counter answered is, for no-signalling models, settled from
+  the sheaf side instead (CLAIM-125's "What it does not say", NOTE-650).
 formerly:
 - CLAIM-tmp06kdp
 title: 'Conditional diffusion already covers transport'
@@ -53,11 +59,3 @@ shows sheaf contextuality, and "How it was answered" has quoted that limit
 since both were filed from A97 on 2026-10-08. The title keeps the owner's
 counter as made at U34, changing covers included, because a counter is put
 at full strength; the body says which part was not shown.
-
-## Note of 2026-10-29: what holds it back
-
-The changing-covers clause is unshown: no conditional-diffusion work the
-record has read maps between empirical models on different covers, and the
-cover-changing part of [CLAIM-100](CLAIM-100.md) that this counter answered is, for
-no-signalling models, settled from the sheaf side instead ([CLAIM-125](CLAIM-125.md)'s
-"What it does not say", [NOTE-650](../notes.d/NOTE-650.md)).

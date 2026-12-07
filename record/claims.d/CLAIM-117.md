@@ -1,6 +1,11 @@
 ---
 number: 117
 status: Proposed
+status_note: >-
+  On 2026-10-29: It rests on CLAIM-052, which is Proposed. No study has
+  yet tested its defeat condition: whether, among renderings matched on
+  static judgement distributions, observed order effects add to the
+  prediction of receivers' fidelity verdicts.
 formerly:
 - CLAIM-tmpx6akp
 title: 'Fidelity preserves interpretation dynamics'
@@ -103,10 +108,3 @@ preserving the dynamics of interpretation and that a good transport
 approximately intertwines framing operations, and stays interpretive.
 The identity is quoted above as what the claim was developed into, not
 as part of what it states. Its title is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-It rests on [CLAIM-052](CLAIM-052.md), which is Proposed. No study has yet tested its defeat
-condition: whether, among renderings matched on static judgement
-distributions, observed order effects add to the prediction of receivers'
-fidelity verdicts.

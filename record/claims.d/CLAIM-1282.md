@@ -1,6 +1,10 @@
 ---
 number: 1282
 status: Proposed
+status_note: >-
+  On 2026-11-24: One model is its evidence. Whether a system can find
+  its anchor's error from inside by some route the model lacks, such as
+  disagreement among several independent anchors, is unexamined.
 formerly:
 - CLAIM-tmpjdml5
 title: 'Correction is relative to its anchors'
@@ -79,9 +83,3 @@ protected. The regress stops at whatever is not revised, the entrenchment
   survey.
 - How fast correction of an anchor can be; in [CLAIM-1185](CLAIM-1185.md)'s model it runs at
   the survey's rate.
-
-## Note of 2026-11-24: what holds it back
-
-One model is its evidence. Whether a system can find its anchor's error
-from inside by some route the model lacks, such as disagreement among
-several independent anchors, is unexamined.

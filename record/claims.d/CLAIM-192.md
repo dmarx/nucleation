@@ -1,6 +1,23 @@
 ---
 number: 192
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its first clause is CLAIM-177's finding, which is
+  Active. Its second clause is not shown. Nothing in the record
+  separates an unannounced move carried by restatement from the owner's
+  own unrecorded change of mind, which is its defeat condition's first
+  clause and the doubt its summary names. The intervention that would
+  separate them, changing the anchoring rate with the participants fixed
+  (CLAIM-186), has not been run.
+
+  On 2026-11-18: Rechecked after CLAIM-177's revision of 2026-11-07,
+  which corrected its summary and left its finding as it was, and
+  CLAIM-186's of 2026-11-11, which dropped grounds and left the claim
+  unchanged. Neither separates an unannounced move carried by
+  restatement from the owner's own unrecorded change of mind, and the
+  intervention CLAIM-186 proposes, changing the anchoring rate with the
+  participants fixed, has still not been run. The second clause is still
+  not shown.
 formerly:
 - CLAIM-tmppevte
 title: 'Thesis moves with no one arguing it'
@@ -116,22 +133,3 @@ group's judgment set is a function of the members' whole sets. The claim
 needs nothing more. [THEORY-127](../theory.d/THEORY-127.md), from which [THEORY-725](../theory.d/THEORY-725.md) was split, keeps the
 general impossibility for proposition-wise rules, Propositions 2–3, which
 the source cites without proof. This claim does not use it.
-
-## Note of 2026-10-30: what holds it back
-
-Its first clause is [CLAIM-177](CLAIM-177.md)'s finding, which is Active. Its second
-clause is not shown. Nothing in the record separates an unannounced move
-carried by restatement from the owner's own unrecorded change of mind,
-which is its defeat condition's first clause and the doubt its summary
-names. The intervention that would separate them, changing the anchoring
-rate with the participants fixed ([CLAIM-186](CLAIM-186.md)), has not been run.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CLAIM-177](CLAIM-177.md)'s revision of 2026-11-07, which corrected its
-summary and left its finding as it was, and [CLAIM-186](CLAIM-186.md)'s of 2026-11-11, which
-dropped grounds and left the claim unchanged. Neither separates an
-unannounced move carried by restatement from the owner's own unrecorded
-change of mind, and the intervention [CLAIM-186](CLAIM-186.md) proposes, changing the
-anchoring rate with the participants fixed, has still not been run. The
-second clause is still not shown.

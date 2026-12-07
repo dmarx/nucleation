@@ -1,6 +1,16 @@
 ---
 number: 1516
 status: Proposed
+status_note: >-
+  On 2026-11-29: <!-- inactive-ok-file: CLAIM-1512 — Proposed, Open or
+  new; cited in the note of 2026-11-29 -->
+
+  No entry argues from it, and the owner's U13 ("I'm not confident I
+  agree with all of the distinctions you're drawing here") and U14's
+  simplification, in which a curator differs from other nodes only by
+  having more influence (CLAIM-1512), stand unanswered against dividing
+  that influence five ways. A24 §10's revision to five kinds of effect
+  on one network has not been put to the owner.
 formerly:
 - CLAIM-tmptkgd9
 title: 'An influential node has several centralities that can come apart'
@@ -103,17 +113,6 @@ That the five are exhaustive, or that any is measured. A22 §11's list of hub
 specializations (discovery, amplification, interpretation, evaluation,
 translation, integration, preservation) is a finer division of the same
 space and is left in the curation entry.
-
-## Note of 2026-11-29: what holds it back
-
-<!-- inactive-ok-file: CLAIM-1512 — Proposed, Open or new; cited in the note of 2026-11-29 -->
-
-No entry argues from it, and the owner's U13 ("I'm not confident I agree
-with all of the distinctions you're drawing here") and U14's
-simplification, in which a curator differs from other nodes only by having
-more influence ([CLAIM-1512](CLAIM-1512.md)), stand unanswered against dividing that
-influence five ways. A24 §10's revision to five kinds of effect on one
-network has not been put to the owner.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A11 §3
 

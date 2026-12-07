@@ -1,6 +1,19 @@
 ---
 number: 220
 status: Proposed
+status_note: >-
+  On 2026-10-29: The comparative clause is a prediction about CASE-055,
+  a study designed and not run: no result in the record sets human-rated
+  stance, footing, alignment and uptake against propositional sameness,
+  or proposition with force, as predictors of named receivers' choices
+  of act and continuation. Its first clause, that survival is what the
+  named receivers recover, is stated by CLAIM-223, and nothing waits on
+  this entry for it.
+
+  On 2026-11-20: The move the worklist names was checked: CASE-055's
+  version 2 added only a bearing on QUESTION-075. The study is still
+  designed and not run, with its margins unfixed, so the comparative
+  clause still has no result under it.
 formerly:
 - CLAIM-tmpc1o4m
 title: 'What survives is what receivers recover'
@@ -163,19 +176,3 @@ interlingual arm). It meets them as the restatement that superseded [CLAIM-115](
   data.
 - It does not say the result for one population carries to another. That is
   [CLAIM-074](CLAIM-074.md)'s question, and [QUESTION-075](../questions.d/QUESTION-075.md)'s.
-
-## Note of 2026-10-29: what holds it back
-
-The comparative clause is a prediction about [CASE-055](../cases.d/CASE-055.md), a study designed
-and not run: no result in the record sets human-rated stance, footing,
-alignment and uptake against propositional sameness, or proposition with
-force, as predictors of named receivers' choices of act and continuation.
-Its first clause, that survival is what the named receivers recover, is
-stated by [CLAIM-223](CLAIM-223.md), and nothing waits on this entry for it.
-
-## Note of 2026-11-20: what holds it back
-
-The move the worklist names was checked: [CASE-055](../cases.d/CASE-055.md)'s version 2 added only
-a bearing on [QUESTION-075](../questions.d/QUESTION-075.md). The study is still designed and not run, with
-its margins unfixed, so the comparative clause still has no result under
-it.

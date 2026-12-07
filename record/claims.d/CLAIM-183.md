@@ -1,6 +1,18 @@
 ---
 number: 183
 status: Proposed
+status_note: >-
+  On 2026-10-29: It is one instance, U40, and its defeat condition is
+  stated over further exchanges: no later exchange is recorded in which
+  a fed-back view produced a move the participants acted on that
+  rereading the source entries would not have given. Its premise
+  CLAIM-178 is Proposed.
+
+  On 2026-11-18: Rechecked after CLAIM-178's revisions (versions 3 to 5,
+  line bookkeeping and a bears_on edge). CLAIM-178 stays Proposed at
+  this review, and no later exchange is recorded in which a fed-back
+  view produced a move the participants acted on that rereading the
+  source entries would not have given.
 formerly:
 - CLAIM-tmpors2p
 title: 'Generated views become argument instruments'
@@ -86,18 +98,3 @@ knowledge to an institution work largely by shaping the institution. "What
 the record holds", read back through its generated views, is such an
 ascription: it shapes the argument it describes. The analogy is the
 filer's; [THEORY-137](../theory.d/THEORY-137.md) is about corporate criminal law.
-
-## Note of 2026-10-29: what holds it back
-
-It is one instance, U40, and its defeat condition is stated over further
-exchanges: no later exchange is recorded in which a fed-back view
-produced a move the participants acted on that rereading the source
-entries would not have given. Its premise [CLAIM-178](CLAIM-178.md) is Proposed.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CLAIM-178](CLAIM-178.md)'s revisions (versions 3 to 5, line bookkeeping and
-a bears_on edge). [CLAIM-178](CLAIM-178.md) stays Proposed at this review, and no later
-exchange is recorded in which a fed-back view produced a move the
-participants acted on that rereading the source entries would not have
-given.

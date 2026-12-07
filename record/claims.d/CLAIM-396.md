@@ -1,6 +1,12 @@
 ---
 number: 396
 status: Proposed
+status_note: >-
+  On 2026-10-30: It generalizes one linear Gaussian pair, and the test
+  it names is a second system with a known reciprocal coupling driven at
+  graded strengths (QUESTION-186), which has not been found. The
+  computation of 2026-10-30 confirms that the drive sets the direction
+  within that model class and reaches no further.
 formerly:
 - CLAIM-tmp3gd3i
 title: 'Information direction follows drive, not coupling'
@@ -104,11 +110,3 @@ coupling gives zero MI and TE, the moments match a simulation).
 
 This is [THEORY-275](../theory.d/THEORY-275.md)'s model class, linear, Gaussian and two-body, so it is
 not [QUESTION-186](../questions.d/QUESTION-186.md)'s second system.
-
-## Note of 2026-10-30: what holds it back
-
-It generalizes one linear Gaussian pair, and the test it names is a second
-system with a known reciprocal coupling driven at graded strengths
-([QUESTION-186](../questions.d/QUESTION-186.md)), which has not been found. The computation of 2026-10-30
-confirms that the drive sets the direction within that model class and
-reaches no further.

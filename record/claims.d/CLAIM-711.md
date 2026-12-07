@@ -1,6 +1,14 @@
 ---
 number: 711
 status: Proposed
+status_note: >-
+  On 2026-11-23: Whether its counterexample removes friction or
+  relocates it, the first clause of its defeated_if, turns on whether an
+  independent execution gate is procedural friction in CLAIM-710's
+  sense, which TERM-125 leaves open and CLAIM-710's note of 2026-11-22
+  on CASE-316 leaves to the owner. Promoting it would also make its
+  concession due on CLAIM-710, the owner's own claim, so the sense must
+  be settled first.
 formerly:
 - CLAIM-tmpwpvbz
 title: 'Frictionless processes can be interruptible'
@@ -190,7 +198,6 @@ without slowing each decision, as CLAIM-711 says is possible. Relation: corrobor
 
 Background, not evidence ([LIT-3136](../literature.d/LIT-3136.md), [NOTE-2359](../notes.d/NOTE-2359.md)). The content-neutral regulations Frischmann and Benesch sketch are standing rules set in advance, with triggers (a count of forwards, a border, social-graph distance) that delay what they catch and leave the rest alone (pp. 437–42): the shape this claim describes. They justify them by the deliberation they allow, not by interruptibility, and report no test. Relation: none. No status changes.
 
-
 ## Note of 2026-11-23: the slow commitment applied fast
 
 A42 §3 and A44 §4 of the exchange "Explain First Contact RL" (third share,
@@ -203,12 +210,3 @@ residual case, an emergency outside the preauthorized categories, which
 needs "an escalation or revision pathway rather than merely faster
 execution of obsolete rules". [CLAIM-1051](CLAIM-1051.md) and [CLAIM-1070](CLAIM-1070.md) cite this
 claim.
-
-## Note of 2026-11-23: what holds it back
-
-Whether its counterexample removes friction or relocates it, the first
-clause of its defeated_if, turns on whether an independent execution gate is
-procedural friction in [CLAIM-710](CLAIM-710.md)'s sense, which [TERM-125](../terms.d/TERM-125.md) leaves open and
-[CLAIM-710](CLAIM-710.md)'s note of 2026-11-22 on [CASE-316](../cases.d/CASE-316.md) leaves to the owner. Promoting it
-would also make its concession due on [CLAIM-710](CLAIM-710.md), the owner's own claim, so
-the sense must be settled first.

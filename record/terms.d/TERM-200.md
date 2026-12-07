@@ -1,6 +1,17 @@
 ---
 number: 200
 status: Proposed
+status_note: >-
+  On 2026-11-29: <!-- inactive-ok-file: TERM-201 DISTINCTION-008 —
+  Proposed, Open or new; cited in the note of 2026-11-29 -->
+
+  TERM-201 refines this term while doing what its clause 3 excludes: by
+  DISTINCTION-008, consummatory curation changes what consuming an
+  output accomplishes without changing which outputs others encounter or
+  acquire. Either clause 3 is widened to take in changes to the
+  conditions of later consumption, which goes past the owner's U5
+  ("drives additional consumption"), or TERM-201's refines edge is
+  moved; until one is ruled, the definition is not settled.
 formerly:
 - TERM-tmpecif9
 title: 'curation (consumption that redistributes further consumption)'
@@ -31,7 +42,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1532 — Proposed; cited in the note of 2026-12-06 -->
 
-
 # TERM-200: curation (consumption that redistributes further consumption)
 
 ## Definition
@@ -60,18 +70,6 @@ what is released, which is quality assurance ([TERM-202](TERM-202.md),
 The record's own curation journal, which logs how the record took in its
 sources. That is curation in the archivist's sense, of the record by its
 keepers; this term is about consumers who redirect others' consumption.
-
-## Note of 2026-11-29: what holds it back
-
-<!-- inactive-ok-file: TERM-201 DISTINCTION-008 — Proposed, Open or new; cited in the note of 2026-11-29 -->
-
-[TERM-201](TERM-201.md) refines this term while doing what its clause 3 excludes:
-by [DISTINCTION-008](../distinctions.d/DISTINCTION-008.md), consummatory curation changes what consuming an
-output accomplishes without changing which outputs others encounter or
-acquire. Either clause 3 is widened to take in changes to the conditions of
-later consumption, which goes past the owner's U5 ("drives additional
-consumption"), or [TERM-201](TERM-201.md)'s refines edge is moved; until one is
-ruled, the definition is not settled.
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §7 and A8 §2
 

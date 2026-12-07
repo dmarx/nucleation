@@ -1,6 +1,11 @@
 ---
 number: 472
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its first half rests on CLAIM-476, which is Proposed:
+  no consequence of an apparatus constituting its objects has been shown
+  beyond CLAIM-469's operational facts, and QUESTION-284's criterion for
+  telling constitution from characterization is Open.
 formerly:
 - CLAIM-tmpdr90u
 title: 'Apparatus choice is evaluable, not just verifiable'
@@ -156,13 +161,6 @@ missing category, has authority to add it, or can do so without costly
 consequences". That is [CLAIM-419](CLAIM-419.md)'s limit ("whether every such move is caught is
 not shown") made a question of who can act, which is [QUESTION-072](../questions.d/QUESTION-072.md)'s.
 
-## Note of 2026-10-30: what holds it back
-
-Its first half rests on [CLAIM-476](CLAIM-476.md), which is Proposed: no consequence of an
-apparatus constituting its objects has been shown beyond [CLAIM-469](CLAIM-469.md)'s
-operational facts, and [QUESTION-284](../questions.d/QUESTION-284.md)'s criterion for telling constitution
-from characterization is Open.
-
 ## Note of 2026-11-12: criteria for evaluating a change of grammar, from "luria experiment design"
 
 A50 §8 of the exchange "luria experiment design" (2026-11-10, https://chatgpt.com/share/6af35bfc-35f8-83e9-a63d-d594703eabda), from Carnap's explication and the conceptual-engineering
@@ -193,7 +191,6 @@ Rubel, Castro & Pham 2021, ch. 7, read as the stand-in for [LIT-2659](../literat
 No status changes.
 
 ## Note of 2026-11-19: Carnap, read
-
 
 Carnap's *Logical Foundations of Probability* (1950), chapter I, sections
 2 and 3, read at the owner's request ([NOTE-2110](../notes.d/NOTE-2110.md), [THEORY-2017](../theory.d/THEORY-2017.md),

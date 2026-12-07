@@ -1,6 +1,20 @@
 ---
 number: 82
 status: Proposed
+status_note: >-
+  On 2026-10-29: Held by THEORY-159's promote_when: no study in the
+  record adds, loses or merges a term in a language's inventory and
+  measures whether its neighbours' use shifts, against terms outside the
+  field, and that is also the second clause of this claim's defeat
+  condition.
+
+  On 2026-10-30: THEORY-159 is a premise here, not corroboration or an
+  attribution (ADR-058). The title asserts Saussure's account, and the
+  second clause of `defeated_if` is THEORY-159's promote_when. A
+  "Saussure proposes" split of THEORY-159 would not free it, since the
+  claim needs the account true, not only proposed. It waits on a study
+  that adds, loses or merges a term in a language's inventory and
+  measures the neighbouring terms' use against terms outside the field.
 formerly:
 - CLAIM-tmpnt2nd
 title: 'Value is fixed by contrasts within the system'
@@ -182,23 +196,6 @@ The sixth status review narrowed this claim to what Saussure's value
 carries, recording [CLAIM-072](CLAIM-072.md)'s concession, which [ARG-034](../arguments.d/ARG-034.md) judged. The first
 title is [CLAIM-489](CLAIM-489.md). Kept Proposed: its reading of Saussure,
 [THEORY-159](../theory.d/THEORY-159.md), is Proposed, and nothing in the record meets `defeated_if`.
-
-## Note of 2026-10-29: what holds it back
-
-Held by [THEORY-159](../theory.d/THEORY-159.md)'s promote_when: no study in the record adds, loses or
-merges a term in a language's inventory and measures whether its
-neighbours' use shifts, against terms outside the field, and that is also
-the second clause of this claim's defeat condition.
-
-## Note of 2026-10-30: what holds it back
-
-[THEORY-159](../theory.d/THEORY-159.md) is a premise here, not corroboration or an attribution
-([ADR-058](../decisions.d/ADR-058.md)). The title asserts Saussure's account, and the second clause of
-`defeated_if` is [THEORY-159](../theory.d/THEORY-159.md)'s promote_when. A "Saussure proposes" split of
-[THEORY-159](../theory.d/THEORY-159.md) would not free it, since the claim needs the account true, not
-only proposed. It waits on a study that adds, loses or merges a term in a
-language's inventory and measures the neighbouring terms' use against
-terms outside the field.
 
 ## Note of 2026-11-22: [LEAD-056](../leads.d/LEAD-056.md), three readings
 

@@ -1,6 +1,17 @@
 ---
 number: 610
 status: Proposed
+status_note: >-
+  On 2026-11-20: CLAIM-545, the governance of one's own governability,
+  is the one premise not held, now that CLAIM-329 is Active. And the
+  section "Admission" states, in the indicative and with every component
+  holding, a firm whose precedence and jurisdiction relations decide
+  which of a worker's interventions become effective and lie outside the
+  worker under every criterion that picks the worker out, which is the
+  case the defeat condition names; until the claim says why that case is
+  not one (for instance, that the interventions the firm's relations
+  order are the firm's, enacted through the worker), the defeater reads
+  as met.
 formerly:
 - CLAIM-tmp2ka9y
 title: 'Agency and autonomy organize the same unit'
@@ -210,7 +221,3 @@ the account forward instead of supposing it.
 ## Admission
 
 Under [ADR-075](../decisions.d/ADR-075.md)'s admission test, the integration must be able to fail while every component holds. Two of the three links between levels cannot: "persistence is the transmission of what produces the individual" is [CLAIM-329](CLAIM-329.md), and "autonomy governs the conditions of agency's efficacy" is [CLAIM-545](CLAIM-545.md) by definition. The third can. [CLAIM-405](CLAIM-405.md) lets differently fixed criteria pick out units whose boundaries cross. A firm's precedence and jurisdiction relations, which [CLAIM-027](CLAIM-027.md) says the firm has, decide which of a worker's interventions become effective, and they belong to a unit whose boundary crosses the worker's under every criterion that picks out the worker. Every component holds, and agency is not a further organization of the individual whose interventions it orders. The claim is admitted on that link alone, and the title says so.
-
-## Note of 2026-11-20: what holds it back
-
-[CLAIM-545](CLAIM-545.md), the governance of one's own governability, is the one premise not held, now that [CLAIM-329](CLAIM-329.md) is Active. And the section "Admission" states, in the indicative and with every component holding, a firm whose precedence and jurisdiction relations decide which of a worker's interventions become effective and lie outside the worker under every criterion that picks the worker out, which is the case the defeat condition names; until the claim says why that case is not one (for instance, that the interventions the firm's relations order are the firm's, enacted through the worker), the defeater reads as met.

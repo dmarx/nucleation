@@ -1,6 +1,11 @@
 ---
 number: 174
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its first condition is CLAIM-157, which is Proposed,
+  and the necessary half of that criterion is unanswered (CLAIM-157's
+  note of 2026-10-29). With CLAIM-194 and CLAIM-393 written in, nothing
+  else on file holds it back.
 formerly:
 - CLAIM-tmpwv313
 title: 'Three tests for agency, a fourth for will'
@@ -275,12 +280,6 @@ agent*".
 [CLAIM-154](CLAIM-154.md) now holds only where the candidate's model stays regular at its
 switch-off. Where it is singular the rule overcharges ([CLAIM-188](CLAIM-188.md)), so a
 candidate it rejects may still earn a name.
-
-## Note of 2026-10-29: what holds it back
-
-Its first condition is [CLAIM-157](CLAIM-157.md), which is Proposed, and the necessary half
-of that criterion is unanswered ([CLAIM-157](CLAIM-157.md)'s note of 2026-10-29). With
-[CLAIM-194](CLAIM-194.md) and [CLAIM-393](CLAIM-393.md) written in, nothing else on file holds it back.
 
 ## Note of 2026-11-22: test 4 priced on training data alone
 

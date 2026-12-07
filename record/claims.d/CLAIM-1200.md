@@ -1,6 +1,14 @@
 ---
 number: 1200
 status: Proposed
+status_note: >-
+  On 2026-11-23: <!-- inactive-ok-block: CLAIM-169 — Proposed; what
+  holds it --> Its premise CLAIM-162 is Proposed: CLAIM-169 and
+  THEORY-070 are not held, and no choice probe within a flow episode is
+  in the record. Its own first clause, that a governed record narrows
+  the gap between a contribution's immediate reward and the inquiry's
+  longer-run value, has no measure in the record; LEAD-227 would supply
+  one.
 formerly:
 - CLAIM-tmpywoih
 title: 'A governed record can align reward with value'
@@ -81,15 +89,6 @@ dynamical mechanism. And A20 §7: coordinated, uninterrupted collaboration
 does not show that any collaborator experiences flow; [CLAIM-872](CLAIM-872.md)'s
 experience-sampling evidence bears on flow and affect, not on this.
 [LEAD-227](../leads.d/LEAD-227.md) measures experienced flow separately from coordination.
-
-## Note of 2026-11-23: what holds it back
-
-<!-- inactive-ok-block: CLAIM-169 — Proposed; what holds it -->
-Its premise [CLAIM-162](CLAIM-162.md) is Proposed: [CLAIM-169](CLAIM-169.md) and [THEORY-070](../theory.d/THEORY-070.md) are not held,
-and no choice probe within a flow episode is in the record. Its own first
-clause, that a governed record narrows the gap between a contribution's
-immediate reward and the inquiry's longer-run value, has no measure in the
-record; [LEAD-227](../leads.d/LEAD-227.md) would supply one.
 
 ## Note of 2026-11-25: the owner's account of their motivation
 

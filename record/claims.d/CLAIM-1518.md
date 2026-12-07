@@ -1,6 +1,12 @@
 ---
 number: 1518
 status: Proposed
+status_note: >-
+  On 2026-11-29: Whether it objects to CLAIM-1512 at all turns on what
+  the owner meant by "affect of this network" at U14: if the affective
+  environment, the two agree and CLAIM-1512's last clause can be
+  narrowed to say so; if affect in CLAIM-1386's action-readiness sense,
+  the response K is needed. The owner has not said which.
 formerly:
 - CLAIM-tmpwrata
 title: "A feed's prospective encounters are an affective environment, not yet affect"
@@ -80,12 +86,3 @@ each giving a different statistic, and that "Whether the entire network also
 possesses affect as an integrated collective organization, in the sense of"
 [CLAIM-1376](CLAIM-1376.md) (A cites it by the code it has on the default branch) "remains
 a separate question".
-
-## Note of 2026-11-29: what holds it back
-
-
-Whether it objects to [CLAIM-1512](CLAIM-1512.md) at all turns on what the owner meant
-by "affect of this network" at U14: if the affective environment, the two
-agree and [CLAIM-1512](CLAIM-1512.md)'s last clause can be narrowed to say so; if affect
-in [CLAIM-1386](CLAIM-1386.md)'s action-readiness sense, the response K is needed. The
-owner has not said which.

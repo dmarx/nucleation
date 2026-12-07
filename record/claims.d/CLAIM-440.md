@@ -1,6 +1,36 @@
 ---
 number: 440
 status: Proposed
+status_note: >-
+  On 2026-10-30: Three things. CLAIM-441's flow case is unanswered:
+  Abuhamdeh's review (LIT-1853, NOTE-1429) shows the flow literature
+  divided on whether flow is positive during the episode, and settles it
+  by definition, not data. The third defeater is now met in part: Orehek
+  et al. (LIT-1854) find that positive affect lowers a goal's priority
+  when competing goals are salient, which is the contested case where
+  this claim defines valence; whether that is intensity failing to track
+  control precedence turns on whether a focal goal's priority is the
+  potential ordering's hold, which clause 3 has not argued (CLAIM-468).
+  If it cannot be argued, clause 3 is narrowed to negative valence or
+  dropped. And the premise CLAIM-039 is held by THEORY-101's
+  identification of valence with a felt state, which no claim in the
+  record answers.
+
+  On 2026-11-29: Three objections are unanswered: CLAIM-441's flow case,
+  which presses through exits 1, 2 and 4 now that CLAIM-872 has removed
+  exit 3; CLAIM-468, which holds clause 3 open for both signs,
+  CLAIM-505's reply being Proposed; and the owner's CLAIM-1411, which
+  holds that consequence 1's "undefined" should read "unobserved" where
+  the rankings disagree on a pair the window did not present, neither
+  conceded nor answered. Its term TERM-076 is Proposed on the same
+  three. The note of 2026-10-30 named the premise CLAIM-039 as held by
+  THEORY-101's identification of valence with a felt state; CLAIM-039
+  goes Active at this review, so that no longer holds the claim back.
+
+  On 2026-11-30: The owner's CLAIM-1411 is written into consequence 1
+  (version 8). Two objections are unanswered: CLAIM-441's flow case,
+  through exits 1, 2 and 4, and CLAIM-468 on clause 3, CLAIM-505's reply
+  being Proposed. Its term TERM-076 is Proposed on the same two.
 formerly:
 - CLAIM-tmpz8lli
 title: 'Appraisal is negotiation among perspectives'
@@ -431,21 +461,6 @@ valence" where they read "hedonic", and "The objection it faces, and the
 reply" says the objection was conceded and the revision made, with
 [CLAIM-433](CLAIM-433.md) as the reply. The claim is unchanged.
 
-## Note of 2026-10-30: what holds it back
-
-Three things. [CLAIM-441](CLAIM-441.md)'s flow case is unanswered: Abuhamdeh's review
-([LIT-1853](../literature.d/LIT-1853.md), [NOTE-1429](../notes.d/NOTE-1429.md)) shows the flow literature divided on whether
-flow is positive during the episode, and settles it by definition, not
-data. The third defeater is now met in part: Orehek et al. ([LIT-1854](../literature.d/LIT-1854.md))
-find that positive affect lowers a goal's priority when competing goals are
-salient, which is the contested case where this claim defines valence;
-whether that is intensity failing to track control precedence turns on
-whether a focal goal's priority is the potential ordering's hold, which
-clause 3 has not argued ([CLAIM-468](CLAIM-468.md)). If it cannot be argued, clause 3 is
-narrowed to negative valence or dropped. And the premise [CLAIM-039](CLAIM-039.md) is held
-by [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt state, which no
-claim in the record answers.
-
 ## Note of 2026-11-22: the flow objection, after in-episode reports ([LEAD-054](../leads.d/LEAD-054.md))
 
 [CLAIM-441](CLAIM-441.md)'s third exit, that flow's positivity comes only after the
@@ -501,26 +516,6 @@ assessed as neutral ([LEAD-323](../leads.d/LEAD-323.md)). The assistant's [CLAIM
 with a neutral reference inside the acceptable region, any positive
 appraisal of an acceptable encounter already orders that region, as the
 owner's [CLAIM-1482](CLAIM-1482.md) requires. A parallel, noted; the claim is unchanged.
-
-## Note of 2026-11-29: what holds it back
-
-Three objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, which presses
-through exits 1, 2 and 4 now that [CLAIM-872](CLAIM-872.md) has removed exit 3; [CLAIM-468](CLAIM-468.md),
-which holds clause 3 open for both signs, [CLAIM-505](CLAIM-505.md)'s reply being Proposed;
-and the owner's [CLAIM-1411](CLAIM-1411.md), which holds that consequence 1's "undefined"
-should read "unobserved" where the rankings disagree on a pair the window
-did not present, neither conceded nor answered. Its term [TERM-076](../terms.d/TERM-076.md) is
-Proposed on the same three. The note of 2026-10-30 named the premise
-[CLAIM-039](CLAIM-039.md) as held by [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt
-state; [CLAIM-039](CLAIM-039.md) goes Active at this review, so that no longer holds the
-claim back.
-
-## Note of 2026-11-30: what holds it back
-
-The owner's [CLAIM-1411](CLAIM-1411.md) is written into consequence 1 (version 8). Two
-objections are unanswered: [CLAIM-441](CLAIM-441.md)'s flow case, through exits 1, 2 and
-4, and [CLAIM-468](CLAIM-468.md) on clause 3, [CLAIM-505](CLAIM-505.md)'s reply being Proposed. Its term
-[TERM-076](../terms.d/TERM-076.md) is Proposed on the same two.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §3
 

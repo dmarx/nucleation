@@ -1,6 +1,19 @@
 ---
 number: 483
 status: Proposed
+status_note: >-
+  On 2026-10-29: The comparison was counted in one exchange and the
+  population is one owner and one assistant family. It waits on the
+  move-by-move reading its defeat condition names, done on a second
+  exchange and on one with another owner or assistant family; none is in
+  the record.
+
+  On 2026-11-18: Rechecked after CASE-252 and CASE-253 were revised on
+  2026-11-12. Both are proposed studies, not run, and the note of
+  2026-11-12 already says they would test what the tool does for agents,
+  not whether such an argument fails mainly at identity. The
+  move-by-move reading of a second exchange, and of one with another
+  owner or assistant family, is still not in the record.
 formerly:
 - CLAIM-tmpuhp12
 title: 'Memoryless collaboration fails at identity'
@@ -68,13 +81,6 @@ What would settle it is the move-by-move reading the defeater names, done
 on a second exchange and on an exchange with another owner or another
 assistant family.
 
-## Note of 2026-10-29: what holds it back
-
-The comparison was counted in one exchange and the population is one owner
-and one assistant family. It waits on the move-by-move reading its defeat
-condition names, done on a second exchange and on one with another owner or
-assistant family; none is in the record.
-
 ## Note of 2026-11-12: the owner's journal article, and what an evaluation of the tool would and would not test, from "luria experiment design"
 
 At U7 of the exchange "luria experiment design" (2026-11-10, https://chatgpt.com/share/6af35bfc-35f8-83e9-a63d-d594703eabda), the owner said he was "considering writing up luria and
@@ -98,14 +104,6 @@ owner and one assistant family". They would test what the tool does for
 agents, not whether an argument developed with memoryless collaborators
 fails mainly at identity, so they would not settle this claim. Status
 unchanged.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CASE-252](../cases.d/CASE-252.md) and [CASE-253](../cases.d/CASE-253.md) were revised on 2026-11-12. Both are
-proposed studies, not run, and the note of 2026-11-12 already says they
-would test what the tool does for agents, not whether such an argument fails
-mainly at identity. The move-by-move reading of a second exchange, and of
-one with another owner or assistant family, is still not in the record.
 
 ## Note of 2026-11-22: a second exchange, coded move by move
 

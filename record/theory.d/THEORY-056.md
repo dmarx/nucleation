@@ -1,6 +1,32 @@
 ---
 number: 56
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed. Both sources argue it and neither tests
+  it (NOTE-433 C5, NOTE-434 C8). The record holds no result that
+  `promote_when` names: no dissociation of regulation from generation,
+  no measured regulation without a competing concern, and no evidence
+  that reappraisal works through a second, competing readiness or that
+  effortless regulation spares the control networks. THEORY-878's
+  regions selective for reappraisal are a difference in network
+  activation, which `promote_when` says cannot settle it, and THEORY-871
+  fits either account. Gross and Barrett (2011) remains unfiled.
+
+  On 2026-10-30: No result that `promote_when` names is held. There is
+  no dissociation of regulation from generation, no measured regulation
+  without a competing concern, and no evidence that reappraisal works
+  through a competing readiness or that effortless regulation spares the
+  control networks. Gross and Barrett (2011) is still unfiled.
+  THEORY-871 was revised on 2026-10-30 only in its edge to CLAIM-412,
+  which became corroborates (ADR-058), and its result still fits either
+  account.
+
+  On 2026-11-06: CLAIM-412 was revised on 2026-11-01 only by a note from
+  the Metzinger readings, adding no evidence. No result the promote_when
+  names is held: no dissociation of regulation from generation, no
+  measured regulation without a competing concern, no reappraisal shown
+  to work through a competing readiness. Gross and Barrett (2011) is
+  still unfiled.
 formerly:
 - THEORY-tmppzrsd
 promote_when: >-
@@ -237,29 +263,3 @@ control networks that deliberate regulation recruits.
   does the work generally would.
 - **It does not say which state wins.** Neither source predicts that, and
   it is the account's largest gap.
-
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed. Both sources argue it and neither tests it ([NOTE-433](../notes.d/NOTE-433.md) C5,
-[NOTE-434](../notes.d/NOTE-434.md) C8). The record holds no result that `promote_when` names: no
-dissociation of regulation from generation, no measured regulation without
-a competing concern, and no evidence that reappraisal works through a
-second, competing readiness or that effortless regulation spares the
-control networks. [THEORY-878](THEORY-878.md)'s regions selective for reappraisal are a
-difference in network activation, which `promote_when` says cannot settle
-it, and [THEORY-871](THEORY-871.md) fits either account. Gross and Barrett (2011) remains
-unfiled.
-
-## Note of 2026-10-30: what holds it back
-
-No result that `promote_when` names is held. There is no dissociation of
-regulation from generation, no measured regulation without a competing
-concern, and no evidence that reappraisal works through a competing
-readiness or that effortless regulation spares the control networks. Gross
-and Barrett (2011) is still unfiled. [THEORY-871](THEORY-871.md) was revised on 2026-10-30
-only in its edge to [CLAIM-412](../claims.d/CLAIM-412.md), which became corroborates ([ADR-058](../decisions.d/ADR-058.md)), and its
-result still fits either account.
-
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-412](../claims.d/CLAIM-412.md) was revised on 2026-11-01 only by a note from the Metzinger readings, adding no evidence. No result the promote_when names is held: no dissociation of regulation from generation, no measured regulation without a competing concern, no reappraisal shown to work through a competing readiness. Gross and Barrett (2011) is still unfiled.

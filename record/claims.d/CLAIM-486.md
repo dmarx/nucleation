@@ -1,6 +1,21 @@
 ---
 number: 486
 status: Proposed
+status_note: >-
+  On 2026-10-29: The one documented case, CASE-056, is answered by the
+  defender's reply that its defeat condition states: the handshake keeps
+  the coarser proposition "greet one another warmly". No case in the
+  record changes the proposition at every grain a defender could choose,
+  with independent evidence that the act was kept.
+
+  On 2026-10-30: No case in the record changes the proposition at every
+  grain a defender could choose, with independent evidence that the act
+  was kept. CASE-056, the one documented case, still meets the reply its
+  defeat condition states: the handshake keeps "greet one another
+  warmly". CASE-056 was revised on 2026-10-30 when Nida's passages were
+  read first-hand in the Reader reprint. That confirms the quotations
+  and, as its own note says, adds no reader evidence, so its condition
+  (c) still rests on divided expert verdicts.
 formerly:
 - CLAIM-tmp6rohb
 title: 'Communicative act survives a changed proposition'
@@ -77,21 +92,3 @@ and tone and keep Marot's propositions (its note of 2026-10-10).
 
 It goes Active if a documented case changes the proposition at every
 grain a defender could choose, with independent evidence the act was kept.
-
-## Note of 2026-10-29: what holds it back
-
-The one documented case, [CASE-056](../cases.d/CASE-056.md), is answered by the defender's reply that
-its defeat condition states: the handshake keeps the coarser proposition
-"greet one another warmly". No case in the record changes the proposition at
-every grain a defender could choose, with independent evidence that the act
-was kept.
-
-## Note of 2026-10-30: what holds it back
-
-No case in the record changes the proposition at every grain a defender
-could choose, with independent evidence that the act was kept. [CASE-056](../cases.d/CASE-056.md), the
-one documented case, still meets the reply its defeat condition states: the
-handshake keeps "greet one another warmly". [CASE-056](../cases.d/CASE-056.md) was revised on
-2026-10-30 when Nida's passages were read first-hand in the Reader reprint.
-That confirms the quotations and, as its own note says, adds no reader
-evidence, so its condition (c) still rests on divided expert verdicts.

@@ -1,6 +1,13 @@
 ---
 number: 1531
 status: Proposed
+status_note: >-
+  On 2026-11-29: Only entries filed from the same exchange on 2026-11-28
+  argue from the four-dimension split, and the record holds no case in
+  which a consumption's functional or developmental outcome was measured
+  apart from its pleasantness; the disturbing-report and programmer
+  examples are A's illustrations, not observations. The dissociation it
+  extends (THEORY-893) is itself Proposed.
 formerly:
 - CLAIM-tmpfbglx
 title: 'Consumption has motivational, hedonic, functional and developmental dimensions, and liking measures only one'
@@ -79,7 +86,3 @@ capacity models, the programmer case being [CLAIM-602](CLAIM-602.md) and [CLAIM-
 substituted capacity. That revealed demand fails as evidence of service
 once shaped is [CLAIM-1430](CLAIM-1430.md); this claim says it fails even unshaped,
 because it measures the first dimension only.
-
-## Note of 2026-11-29: what holds it back
-
-Only entries filed from the same exchange on 2026-11-28 argue from the four-dimension split, and the record holds no case in which a consumption's functional or developmental outcome was measured apart from its pleasantness; the disturbing-report and programmer examples are A's illustrations, not observations. The dissociation it extends ([THEORY-893](../theory.d/THEORY-893.md)) is itself Proposed.

@@ -1,6 +1,23 @@
 ---
 number: 151
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its premise CLAIM-004 lacks the criterion that tells
+  reframing an act from changing it, and CLAIM-221's residue is
+  unanswered: whether standing that enters through the content of the
+  speaker's intention, as in Strawson's orders, is a relation in this
+  claim's sense, which decides whether the defeat condition's "intention
+  held fixed" can be met for reproach at all. CLAIM-224's residue,
+  whether a target culture's norms define the same participant roles, is
+  also open; CASE-069 and CASE-073 move the first dispute onto
+  documented cases without settling it.
+
+  On 2026-10-30: CLAIM-221's residue is unanswered: whether standing
+  that enters through the content of the speaker's intention, as in
+  Strawson's orders, is a relation in this claim's sense, which decides
+  whether the defeat condition's "intention held fixed" can be met for
+  reproach at all. For reprimand CLAIM-221 grants the claim through
+  Searle, but the claim's dependents need it beyond institutional acts.
 formerly:
 - CLAIM-tmpw83rc
 title: 'Changing relations can change the act'
@@ -196,23 +213,3 @@ manuscript already takes that position "without saying so".
 The wording is not new. "Partly constituted" was the superseded [CLAIM-055](CLAIM-055.md)'s,
 about the transformations an utterance induces. Here it returns as a claim
 about the act's relations.
-
-## Note of 2026-10-29: what holds it back
-
-Its premise [CLAIM-004](CLAIM-004.md) lacks the criterion that tells reframing an act from
-changing it, and [CLAIM-221](CLAIM-221.md)'s residue is unanswered: whether standing that
-enters through the content of the speaker's intention, as in Strawson's
-orders, is a relation in this claim's sense, which decides whether the
-defeat condition's "intention held fixed" can be met for reproach at all.
-[CLAIM-224](CLAIM-224.md)'s residue, whether a target culture's norms define the same
-participant roles, is also open; [CASE-069](../cases.d/CASE-069.md) and [CASE-073](../cases.d/CASE-073.md) move the first
-dispute onto documented cases without settling it.
-
-## Note of 2026-10-30: what holds it back
-
-[CLAIM-221](CLAIM-221.md)'s residue is unanswered: whether standing that enters through
-the content of the speaker's intention, as in Strawson's orders, is a
-relation in this claim's sense, which decides whether the defeat
-condition's "intention held fixed" can be met for reproach at all. For
-reprimand [CLAIM-221](CLAIM-221.md) grants the claim through Searle, but the claim's
-dependents need it beyond institutional acts.

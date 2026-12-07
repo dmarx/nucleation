@@ -1,6 +1,18 @@
 ---
 number: 29
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its defeat condition is met as written by an Active
+  reading. On Lu et al.'s results (THEORY-683), reordering a fixed set
+  of examples moves accuracy between near chance and near the state of
+  the art, and the good orders do not transfer across model sizes. That
+  is a prompt effect failing invariance to surface form and failing
+  transfer. The note of 2026-10-15 holds that this defeats a stronger
+  hypothesis than the claim. The one finding that separates the two,
+  Kirsanov et al.'s stable class representations (THEORY-251), is
+  Proposed and did not vary order. Until the defeat condition is
+  restated at the level the claim means and that separation is held, the
+  claim is not promoted.
 formerly:
 - CLAIM-tmp98mw2
 title: 'A model''s response is a pragmatic frame'
@@ -122,20 +134,6 @@ claim, equivalence over decision consequences, is [CLAIM-050](CLAIM-050.md) appl
 prompts and is not filed. Its question about activation steering is
 [QUESTION-106](../questions.d/QUESTION-106.md).
 
-## Note of 2026-10-29: what holds it back
-
-Its defeat condition is met as written by an Active reading. On Lu et
-al.'s results ([THEORY-683](../theory.d/THEORY-683.md)), reordering a fixed set of examples moves
-accuracy between near chance and near the state of the art, and the good
-orders do not transfer across model sizes. That is a prompt effect failing
-invariance to surface form and failing transfer. The note of 2026-10-15
-holds that this defeats a stronger hypothesis than the claim. The one
-finding that separates the two, Kirsanov et al.'s stable class
-representations ([THEORY-251](../theory.d/THEORY-251.md)), is Proposed and did not vary order. Until
-the defeat condition is restated at the level the claim means and that
-separation is held, the claim is not promoted.
-
 ## Note of 2026-11-27: Gupta, Liu and Zou, read
-
 
 A qualification toward this claim's defeater, without meeting it. Implicit reference, close to a paraphrase of the explicit version, costs 23.5 to 46 points of reasoning accuracy in Gupta, Liu and Zou's contextual tasks ([NOTE-2425](../notes.d/NOTE-2425.md)). That is a loss of accuracy under the same content, not a change of interpretation.

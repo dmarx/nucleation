@@ -1,6 +1,12 @@
 ---
 number: 1018
 status: Proposed
+status_note: >-
+  On 2026-11-23: It and CLAIM-1091 are alternative readings of
+  CASE-415's adaptive arm, on the same numbers, which reproduce. Which
+  reading the record takes, whether suspending the honest but mistaken
+  majority counts as suppressing honest participation, is the owner's
+  choice and has not been made. The assistant leaned to CLAIM-1091.
 formerly:
 - CLAIM-tmp3t5y3
 title: 'Revisable safeguards relocate the trade-off'
@@ -87,11 +93,3 @@ that lowered attack success did so by suppressing honest members
 - It does not deny that the cooperatives are wrong on the minority's
   tasks. It says the organization's warrant for treating them as wrong
   is one monitor's evidence, and that is the judgement in question.
-
-## Note of 2026-11-23: what holds it back
-
-It and [CLAIM-1091](CLAIM-1091.md) are alternative readings of [CASE-415](../cases.d/CASE-415.md)'s adaptive
-arm, on the same numbers, which reproduce. Which reading the record takes,
-whether suspending the honest but mistaken majority counts as suppressing
-honest participation, is the owner's choice and has not been made. The
-assistant leaned to [CLAIM-1091](CLAIM-1091.md).

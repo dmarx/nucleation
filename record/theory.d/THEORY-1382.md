@@ -1,6 +1,13 @@
 ---
 number: 1382
 status: Proposed
+status_note: >-
+  On 2026-11-06: "Bulatov shows" asserts a correct proof of the
+  tractability half, and its proof, Theorems 68–69 with the lemmas of
+  Part II (about 80 pages, with a gap in Lemma 46 patched between v1 and
+  v2), has not been read, nor any refereed account that checks it. The
+  statement and the algorithm (§§1–3) have been read and match the
+  title.
 formerly:
 - THEORY-tmp99dad
 promote_when: >-
@@ -81,11 +88,3 @@ Bulatov (2017), [LIT-2115](../literature.d/LIT-2115.md); read in [NOTE-1572](../
   solution exists, the first of [CLAIM-567](../claims.d/CLAIM-567.md)'s three properties.
 - That the Pol–Inv correspondence is a Galois connection: true and
   standard, but not stated in the paper.
-
-## Note of 2026-11-06: what holds it back
-
-"Bulatov shows" asserts a correct proof of the tractability half, and
-its proof, Theorems 68–69 with the lemmas of Part II (about 80 pages,
-with a gap in Lemma 46 patched between v1 and v2), has not been read, nor
-any refereed account that checks it. The statement and the algorithm
-(§§1–3) have been read and match the title.

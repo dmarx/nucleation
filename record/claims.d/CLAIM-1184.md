@@ -1,6 +1,12 @@
 ---
 number: 1184
 status: Proposed
+status_note: >-
+  On 2026-11-23: The argument that answers it, ARG-228, is Proposed, and
+  it rests on CLAIM-723 and grounds on THEORY-1972, both Proposed. So
+  the objection is neither answered by a held argument nor shown sound.
+  Whether the matched- outcome construction defeats premise 1, and so
+  whether this objection goes Rejected, is the owner's call.
 formerly:
 - CLAIM-tmpvv7fw
 title: 'Standing matters only through harm'
@@ -89,14 +95,6 @@ What would revive the objection: a showing that the record's judgements in
 [CLAIM-723](CLAIM-723.md) and [THEORY-1972](../theory.d/THEORY-1972.md) are themselves only judgements of expected harm
 under uncertainty, so that once the uncertainty is removed, as the
 construction removes it, the judgement goes with it.
-
-## Note of 2026-11-23: what holds it back
-
-The argument that answers it, [ARG-228](../arguments.d/ARG-228.md), is Proposed, and it rests on
-[CLAIM-723](CLAIM-723.md) and grounds on [THEORY-1972](../theory.d/THEORY-1972.md), both Proposed. So the objection is
-neither answered by a held argument nor shown sound. Whether the matched-
-outcome construction defeats premise 1, and so whether this objection goes
-Rejected, is the owner's call.
 
 ## Note of 2026-11-25: a parallel instrumentalism, from the manuscript governance-of-becoming, Article 8
 <!-- inactive-ok-file: CLAIM-911 CLAIM-913 — Proposed; the two constructions, their instrumentalist readings and the alternatives the owner has not ruled on, cited with their standing -->

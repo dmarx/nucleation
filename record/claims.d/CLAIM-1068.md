@@ -1,6 +1,13 @@
 ---
 number: 1068
 status: Proposed
+status_note: >-
+  On 2026-11-23: CASE-393 is now Active and reproduces; this is one of
+  two readings of its counts, with CLAIM-1023, and the choice between
+  them is the owner's under ADR-127. Its causal clause, that the
+  collaborator had to find the code by what the content said, is not
+  measured by the study, which cannot see what the collaborator had to
+  hand.
 formerly:
 - CLAIM-tmpc5mmp
 title: 'Codes did not bypass retrieval by content'
@@ -80,14 +87,6 @@ describes. So a code moves the retrieval failure; it does not remove it.
   that ([CLAIM-1023](CLAIM-1023.md), [CLAIM-1056](CLAIM-1056.md)).
 - It does not deny the critical-distance account of drift. It denies only
   the bypass clause, as a description of the exchanges.
-
-## Note of 2026-11-23: what holds it back
-
-[CASE-393](../cases.d/CASE-393.md) is now Active and reproduces; this is one of two readings of
-its counts, with [CLAIM-1023](CLAIM-1023.md), and the choice between them is the owner's
-under [ADR-127](../decisions.d/ADR-127.md). Its causal clause, that the collaborator had to find the code
-by what the content said, is not measured by the study, which cannot see
-what the collaborator had to hand.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U15–A29), cooled entries are found by content
 <!-- inactive-ok-file: TERM-186 CLAIM-1395 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->

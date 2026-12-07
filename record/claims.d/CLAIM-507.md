@@ -1,6 +1,13 @@
 ---
 number: 507
 status: Proposed
+status_note: >-
+  On 2026-10-30: The comparison puts Kendall τ and Pearson r on one
+  scale, and under MQM's ties that holds only for τ_b, which WMT22 used;
+  neither the paper nor NOTE-1341 says which τ Table 2a reports. Under
+  τ_a the en-ru score's gap can close. A reading that records the
+  variant, or a recomputation on the released WMT22 scores, would free
+  it.
 formerly:
 - CLAIM-tmp2um57
 title: 'xCOMET heads agree with each other, not experts'
@@ -104,11 +111,3 @@ humans alone do not settle it, since the claim is about the gap.
   than GPT-4 prompting did ([THEORY-1134](../theory.d/THEORY-1134.md)).
 - **That the shared encoder is the mechanism.** That is the authors'
   hypothesis; no experiment isolates it.
-
-## Note of 2026-10-30: what holds it back
-
-The comparison puts Kendall τ and Pearson r on one scale, and under MQM's
-ties that holds only for τ_b, which WMT22 used; neither the paper nor
-[NOTE-1341](../notes.d/NOTE-1341.md) says which τ Table 2a reports. Under τ_a the en-ru score's gap
-can close. A reading that records the variant, or a recomputation on the
-released WMT22 scores, would free it.

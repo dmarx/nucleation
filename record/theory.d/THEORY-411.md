@@ -1,6 +1,20 @@
 ---
 number: 411
 status: Proposed
+status_note: >-
+  On 2026-10-29: The intersection and ranges-of-weights devices the
+  title gives Sen are attributed to him only by the IEP entry (LIT-284),
+  without a citation; the Sen text read (LIT-289) says "conventions of
+  relative importance", not public reasoning. It waits on a first-hand
+  reading of a Sen text that states the devices, and on the applied case
+  its promote_when names; a narrowing to the IEP's reading would free
+  neither CLAIM-352 nor CLAIM-354, whose other readings (THEORY-025,
+  THEORY-054) are Proposed.
+
+  On 2026-11-06: CLAIM-354 was revised on 2026-11-04 for vocabulary only
+  (ADR-070). The intersection and ranges-of-weights devices are still
+  attributed to Sen only by the IEP entry; no Sen text that states them
+  is filed, and no applied case is held.
 formerly:
 - THEORY-tmp1lae7
 promote_when: >-
@@ -143,20 +157,6 @@ comparisons is not examined.
 - Valentini's defence of categorical principles ([THEORY-434](THEORY-434.md)) concerns
   Sen's method in *The Idea of Justice*; the partial-ordering idea is what
   that book's comparative approach would rest on.
-
-## Note of 2026-10-29: what holds it back
-
-The intersection and ranges-of-weights devices the title gives Sen are
-attributed to him only by the IEP entry ([LIT-284](../literature.d/LIT-284.md)), without a citation; the
-Sen text read ([LIT-289](../literature.d/LIT-289.md)) says "conventions of relative importance", not
-public reasoning. It waits on a first-hand reading of a Sen text that
-states the devices, and on the applied case its promote_when names; a
-narrowing to the IEP's reading would free neither [CLAIM-352](../claims.d/CLAIM-352.md) nor [CLAIM-354](../claims.d/CLAIM-354.md),
-whose other readings ([THEORY-025](THEORY-025.md), [THEORY-054](THEORY-054.md)) are Proposed.
-
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-354](../claims.d/CLAIM-354.md) was revised on 2026-11-04 for vocabulary only ([ADR-070](../decisions.d/ADR-070.md)). The intersection and ranges-of-weights devices are still attributed to Sen only by the IEP entry; no Sen text that states them is filed, and no applied case is held.
 
 ## Note of 2026-11-13: readings for the exchange "Analyze technological civilization trap"
 

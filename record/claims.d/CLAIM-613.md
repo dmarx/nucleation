@@ -1,6 +1,14 @@
 ---
 number: 613
 status: Proposed
+status_note: >-
+  On 2026-11-18: It is stated in TERM-118, which is not adopted: the
+  term's settle condition, that every use of "disposition" says which
+  bearer and which sense, is unmet in ARG-069, which leaves the forking
+  disposition's bearer open, in ARG-059, which still calls CLAIM-619 a
+  fink against the term's finking row, and in CLAIM-697, which names its
+  bearer but not its sense. The claim's premises CLAIM-047 and CLAIM-287
+  are held, and no objection is filed.
 formerly:
 - CLAIM-tmp7fzb9
 title: 'A fork can empower a suppressed disposition'
@@ -135,10 +143,6 @@ of his 1970 book. A does not cite it.
 The paper's "entrepreneurial exit" (Gofen), forking a community or codebase, is this claim's fork as the
 construction of a new organization; with Eghbal's caution that "Forking is a technical right. Socially,
 it’s much harder to execute". Relation: bears_on.
-
-## Note of 2026-11-18: what holds it back
-
-It is stated in [TERM-118](../terms.d/TERM-118.md), which is not adopted: the term's settle condition, that every use of "disposition" says which bearer and which sense, is unmet in [ARG-069](../arguments.d/ARG-069.md), which leaves the forking disposition's bearer open, in [ARG-059](../arguments.d/ARG-059.md), which still calls [CLAIM-619](CLAIM-619.md) a fink against the term's finking row, and in [CLAIM-697](CLAIM-697.md), which names its bearer but not its sense. The claim's premises [CLAIM-047](CLAIM-047.md) and [CLAIM-287](CLAIM-287.md) are held, and no objection is filed.
 
 ## Note of 2026-11-19: Hessel, Tan and Lee, read
 A parallel ([NOTE-2164](../notes.d/NOTE-2164.md)): Hessel, Tan and Lee's "better" and schism pairs are fork-like ("Politic was created because some users" disliked the rules of politics), yet users who try a "true" community become more active in the original, so such a fork is not exit there. Nothing on efficacy.

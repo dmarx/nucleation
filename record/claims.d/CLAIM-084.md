@@ -1,6 +1,10 @@
 ---
 number: 84
 status: Proposed
+status_note: >-
+  On 2026-10-29: It has had no evidence of its own since ARG-039 was
+  Rejected, and no validated footing measure exists to test the defeat
+  condition.
 formerly:
 - CLAIM-tmpo21gq
 title: 'Measure frame retention, not lexical similarity'
@@ -81,8 +85,3 @@ analyst's own labels of [CASE-012](../cases.d/CASE-012.md)'s refrains changed be
 Until such a measure exists, the outcome this claim recommends is not yet a
 measurement, and a test of its defeat condition would test the categories as
 much as the claim. [QUESTION-076](../questions.d/QUESTION-076.md) asks whether one can be had.
-
-## Note of 2026-10-29: what holds it back
-
-It has had no evidence of its own since [ARG-039](../arguments.d/ARG-039.md) was Rejected, and no
-validated footing measure exists to test the defeat condition.

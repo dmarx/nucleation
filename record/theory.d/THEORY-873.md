@@ -1,6 +1,12 @@
 ---
 number: 873
 status: Proposed
+status_note: >-
+  On 2026-10-30: No manipulation of the attention schema with attention
+  held fixed, or of attention with the model held, is in the record. The
+  identification of the modelled process with attention rests on
+  covariation with report cited from others, and the paper reports no
+  such manipulation (NOTE-1071).
 formerly:
 - THEORY-tmpncy2z
 promote_when: >-
@@ -138,10 +144,3 @@ reports that they mostly do not.
 - **[CLAIM-411](../claims.d/CLAIM-411.md).** A candidate for the further condition, being
   modelled by the attention schema. That condition is represented, not
   organizational, and the paper states it only through report.
-
-## Note of 2026-10-30: what holds it back
-
-No manipulation of the attention schema with attention held fixed, or of
-attention with the model held, is in the record. The identification of the
-modelled process with attention rests on covariation with report cited
-from others, and the paper reports no such manipulation ([NOTE-1071](../notes.d/NOTE-1071.md)).

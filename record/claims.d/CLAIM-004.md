@@ -1,6 +1,31 @@
 ---
 number: 4
 status: Proposed
+status_note: >-
+  On 2026-10-28: The fourth status review (ADR-057) took this claim
+  second among the Proposed claims with their premises held and no live
+  objection: it has 9 dependents. It stays Proposed. Its defeater is the
+  absence of the very thing the body says it lacks: a reliable criterion
+  that separates reframing an act from changing it. The body's own
+  candidate is that an active transformation changes the
+  decision-relevant observables (stance, force) beyond what the change
+  of target context requires. What would promote it is that criterion
+  stated, and judges sorting pairs of renderings by it above chance.
+  CASE-012's two renderings would be a first pair.
+
+  The fifth review (2026-10-28) found the blocker still holds, with one
+  refinement: CASE-012 is fictional, and its footing labels changed
+  between passes (CLAIM-227), so a first pair should be a documented one
+  judged by people who did not write it.
+
+  On 2026-10-30: The criterion is still missing. CASE-056 supplies the
+  documented first pair the fifth review asked for: Phillips's
+  handshake, which Nida judges keeps the greeting, against a literal
+  "kiss" the UBS handbooks judge amorous where kissing is. What would
+  promote it is the criterion stated so that it sorts more pairs than
+  this one, and shows the classes disjoint even though TERM-030 counts
+  norms and audience in the configuration and CLAIM-151 counts them
+  among the act's constituents.
 formerly:
 - CLAIM-tmp0talu
 title: 'Some translation differences change the act'
@@ -109,31 +134,3 @@ None of these gives the criterion this claim lacks.
 The status review of this date ([ADR-057](../decisions.d/ADR-057.md)) found this claim using [TERM-016](../terms.d/TERM-016.md),
 which is Superseded. It now uses [TERM-030](../terms.d/TERM-030.md): the passive/active distinction is between a change in the configuration of the communicative situation and a change in the act configured, which is [TERM-030](../terms.d/TERM-030.md)'s sense. The claim's status is not
 changed by this.
-
-## Note of 2026-10-28: what holds it back
-
-The fourth status review ([ADR-057](../decisions.d/ADR-057.md)) took this claim second among the
-Proposed claims with their premises held and no live objection: it has 9
-dependents. It stays Proposed. Its defeater is the absence of the very
-thing the body says it lacks: a reliable criterion that separates
-reframing an act from changing it. The body's own candidate is
-that an active transformation changes the decision-relevant observables
-(stance, force) beyond what the change of target context requires. What
-would promote it is that criterion stated, and judges sorting pairs of
-renderings by it above chance. [CASE-012](../cases.d/CASE-012.md)'s two renderings would be a first
-pair.
-
-The fifth review (2026-10-28) found the blocker still holds, with one
-refinement: [CASE-012](../cases.d/CASE-012.md) is fictional, and its footing labels changed between
-passes ([CLAIM-227](CLAIM-227.md)), so a first pair should be a documented one judged by
-people who did not write it.
-
-## Note of 2026-10-30: what holds it back
-
-The criterion is still missing. [CASE-056](../cases.d/CASE-056.md) supplies the documented first
-pair the fifth review asked for: Phillips's handshake, which Nida judges
-keeps the greeting, against a literal "kiss" the UBS handbooks judge
-amorous where kissing is. What would promote it is the criterion stated
-so that it sorts more pairs than this one, and shows the classes
-disjoint even though [TERM-030](../terms.d/TERM-030.md) counts norms and audience in the
-configuration and [CLAIM-151](CLAIM-151.md) counts them among the act's constituents.
