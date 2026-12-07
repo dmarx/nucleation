@@ -29,7 +29,7 @@ line:
 - distributed-agency
 - formal-apparatus
 bears_on:
-- QUESTION-284
+- QUESTION-tmpngeeb
 summary: >-
   [LEAD-057](../leads.d/LEAD-057.md) asks, for one model, whether the three partitions of
   [QUESTION-284](../questions.d/QUESTION-284.md) (A5's "a fixed preexisting partition, a partition

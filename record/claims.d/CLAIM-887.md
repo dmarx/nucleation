@@ -57,8 +57,6 @@ complements:
 - CLAIM-528
 answers:
 - QUESTION-tmpngeeb
-bears_on:
-- QUESTION-284
 summary: >-
   [LEAD-057](../leads.d/LEAD-057.md)'s test, run on one model ([CASE-321](../cases.d/CASE-321.md)), and read. The fixed
   and recovered partitions disagree under any intervention that moves the

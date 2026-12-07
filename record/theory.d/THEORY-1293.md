@@ -23,8 +23,6 @@ source:
 - LIT-1924
 answers:
 - QUESTION-tmp3wwvo
-bears_on:
-- QUESTION-284
 summary: >-
   Baumgartner, Casini & Krickel (2020), [LIT-1924](../literature.d/LIT-1924.md), §§3–4, read in
   [NOTE-1494](../notes.d/NOTE-1494.md). Active as a conditional: the eight-line reductio is valid

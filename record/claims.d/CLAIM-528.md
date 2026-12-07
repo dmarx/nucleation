@@ -68,8 +68,6 @@ complements:
 - CLAIM-194
 answers:
 - QUESTION-tmp3wwvo
-bears_on:
-- QUESTION-284
 summary: >-
   Filed on reading the fat-handedness debate after Craver: Baumgartner &
   Gebharter 2016, Baumgartner & Casini 2017 and Baumgartner, Casini &
