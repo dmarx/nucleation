@@ -21,7 +21,7 @@ Consequences and a checklist without saying so; it surfaced only because
 the owner asked (the devlog note of 2026-12-07, 00:21). The owner, of the
 recommendation: "definitely."
 
-RETRO-tmplq2rz reviewed the session of 2026-12-06 and 07, and the owner
+[RETRO-tmplq2rz](../retrospectives.d/RETRO-tmplq2rz.md) reviewed the session of 2026-12-06 and 07, and the owner
 answered its recommendations on 2026-12-07 (the RETRO quotes the answers).
 At the owner's review of the first filing (dmarx/nucleation#1008), each
 practice is its own decision, since none is expected to change with
@@ -32,7 +32,7 @@ changes would impact all members of the group together."
 
 When a filing that was planned, announced or begun is not made, the turn
 in which that is decided says so and why: in the reply, and in the Filed
-block when the regime of ADR-127 is on. A worker's report does the same.
+block when the regime of [ADR-127](ADR-127.md) is on. A worker's report does the same.
 
 ## Alternatives considered
 
