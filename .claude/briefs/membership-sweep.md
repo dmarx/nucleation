@@ -1,6 +1,6 @@
 ---
 name: membership-sweep
-version: 2
+version: 3
 status: current
 purpose: >-
   Apply ADR-tmpwc5v5 (a citation is membership) to one work: find every
@@ -57,9 +57,16 @@ against the entry shows the entry does not hold what the passage draws on it
 for (a wrong code, a neighbour's claim, a passage on another subject). A weak,
 partial, hedging or unargued use is a use. When the passage does not show the
 use at all but the subject fits, the entry is a member, classed **use not
-visible**. Membership says nothing of status: a Proposed, Superseded or
-Rejected entry that is cited is a member; list retired ones separately in
-your report.
+visible**. Membership says nothing of status: a Proposed or Rejected
+entry that is cited is a member; list retired ones separately in your
+report.
+
+**A citation of a Superseded entry passes to its successor** (ADR-tmpwc5v5 as
+revised 2026-12-07). Read the passage in context. Make the entry named in its
+`superseded_by` the member, and leave the Superseded entry out, unless the
+passage draws on something only the superseded entry holds. A passage that
+names a superseded entry only to record its supersession does not use it.
+List each such citation in the report, so the manuscript can be repointed.
 
 **A claim filed for the manuscript is a member** like any other: a gap
 fill, a join, a counter. An older decision or skill clause that kept gap
@@ -131,6 +138,9 @@ as manuscript text.
 ## Changes
 
 - v1: first version.
+- v3: a citation of a Superseded entry passes to its successor, after the
+  run of 2026-12-07 made CLAIM-1219 a member again on a passage that only
+  recorded its supersession.
 - v2: claims filed for the manuscript are members, and "not cited" lists
   are not citations; both after the run of 2026-12-07, where v1's silence
   on the first split two workers. The report is returned as the reply.
@@ -140,5 +150,8 @@ as manuscript text.
 - **Silence on claims filed for the manuscript** (v1, 2026-12-07): a worker
   that found an older decision excluding gap fills held them back, another
   added them. Fixed in v2 by the owner's ruling.
+- **Superseded entries counted as cited** (v2, 2026-12-07): CLAIM-1219 rejoined
+  governance-of-becoming on a passage that named it only as superseded by
+  CLAIM-1270. Fixed in v3.
 - **Report files refused**: every v1 worker was refused `{SCRATCH}/report.md`.
   Fixed in v2.

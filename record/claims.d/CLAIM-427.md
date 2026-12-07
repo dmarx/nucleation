@@ -85,8 +85,6 @@ tags:
 date: '2026-10-23'
 line:
 - distributed-agency
-works:
-- organization-of-perspective
 rests_on:
 - CLAIM-414
 summary: >-
@@ -301,3 +299,11 @@ is now [ARG-025](../arguments.d/ARG-025.md), from [CLAIM-414](CLAIM-414.md), [CA
 the form's critical questions there, and the argument's body carries this
 claim's work and its defeat condition, which the argument scheme has no
 field for.
+
+## Note of 2026-12-07: out of organization-of-perspective, which its successor holds
+
+Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the workbench entry of 2026-10-23 cites it for A4's three grades of evidence; [ARG-025](../arguments.d/ARG-025.md) carries its work and its defeat condition. The passage
+draws on nothing that [ARG-025](../arguments.d/ARG-025.md) does not hold, and [ARG-025](../arguments.d/ARG-025.md) is a member of organization-of-perspective, so
+this entry leaves the work. The note is the assistant's (Claude, in this
+session).

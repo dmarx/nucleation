@@ -46,7 +46,9 @@ under this skill.
   A citation is rebutted only when reading shows it mispaired (the entry
   does not hold what the passage draws on it for); write the rebuttal on
   the entry as a dated note. A cited entry whose use the passage does not
-  show is a member, marked "use not visible". Membership says nothing of
+  show is a member, marked "use not visible". A citation of a Superseded
+  entry passes to its successor, which is the member; repoint the
+  manuscript's citation when you next revise it. Membership says nothing of
   status (ADR-032).
 - **Membership is revisited.** When a successor draft takes over a work,
   or a refresh adds steps, run a membership pass under ADR-tmpwc5v5 in its own

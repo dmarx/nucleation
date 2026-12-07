@@ -27,8 +27,6 @@ tags:
 - epistemology
 date: '2026-10-12'
 line: nucleating-argument
-works:
-- from-obstruction-to-reorganization
 rests_on:
 - CLAIM-181
 - CLAIM-264
@@ -106,3 +104,11 @@ from the measure to the thesis, with the failing critical question in its
 body. This claim is now [ARG-028](../arguments.d/ARG-028.md), from [CASE-183](../cases.d/CASE-183.md) to [CLAIM-185](CLAIM-185.md) and
 [CLAIM-186](CLAIM-186.md), form evidence, Proposed, and its title is the answer there to
 "Does the measure measure what it is said to?".
+
+## Note of 2026-12-07: out of from-obstruction-to-reorganization, which its successor holds
+
+Re-read at the owner's request under [ADR-tmpwc5v5](../decisions.d/ADR-tmpwc5v5.md) as revised on 2026-12-07 (a
+citation of a Superseded entry passes to its successor): the manuscript cites [ARG-028](../arguments.d/ARG-028.md), not this entry (08-results §15, 11-threats); the curation entry of 2026-11-20 names this entry only as the origin of [ARG-028](../arguments.d/ARG-028.md)'s open question. The passage
+draws on nothing that [ARG-028](../arguments.d/ARG-028.md) does not hold, and [ARG-028](../arguments.d/ARG-028.md) is a member of from-obstruction-to-reorganization, so
+this entry leaves the work. The note is the assistant's (Claude, in this
+session).
