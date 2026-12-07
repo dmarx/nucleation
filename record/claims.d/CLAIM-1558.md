@@ -101,3 +101,12 @@ organization's capacity to correct itself, and the selection is against
 the dispositions that capacity needs, the same loss [CLAIM-1561](CLAIM-1561.md)
 describes when it comes by suppression. A20 offers no evidence and its
 figure is "conceptual trajectories, not empirical burnout data".
+
+## Note of 2026-12-07: A54's "distribution of corrective labor", in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A54 §7, "Justice includes the distribution of corrective labor", is this claim applied to whole communities:
+"Open-source maintainers, security researchers, journalists and whistleblowers can perform enormous amounts of
+regulatory labor that benefits others without receiving proportionate resources. A community might possess strong
+epistemic norms and nevertheless organize the burdens of maintaining those norms unjustly." A54 joins it to
+CLAIM-1244 (regulatory surplus can be captured asymmetrically). It is held here, so the filing gave it no entry of
+its own; CLAIM-tmpxttfc cites this claim as the cost the pathology puts on those who refuse its terms. The note is the assistant's (Claude, in this session).

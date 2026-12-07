@@ -157,3 +157,11 @@ operational standing, and A73's chain is otherwise asserted.
 
 Proposed. A's chain, the assistant's derivation ([ADR-075](../decisions.d/ADR-075.md)'s derived-result
 route: valid, not held as a claim).
+
+## Note of 2026-12-07: the converse, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A54 distinguishes moral, relational normative and operational standing and a gap between standing and authority,
+and A55 §4 states the converse of this claim: "the legitimacy of authority can depend upon recognizing standing,
+but standing does not generally depend upon recognition by authority." It is filed as CLAIM-tmpxe8j8, which rests on
+this claim: operational standing settles nothing about normative standing, and normative standing is not removed
+by operational standing's mechanisms. The note is the assistant's (Claude, in this session).

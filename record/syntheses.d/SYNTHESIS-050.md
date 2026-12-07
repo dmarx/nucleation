@@ -813,3 +813,11 @@ independent scoring does ([CLAIM-429](../claims.d/CLAIM-429.md)).
 - That governance beats routing anywhere ([CLAIM-467](../claims.d/CLAIM-467.md)).
 - Which standard tells capture from merited trust ([QUESTION-087](../questions.d/QUESTION-087.md)).
 - Anything with standing of its own.
+
+## Note of 2026-12-07: the standard it leaves unsupplied, proposed, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A49 and A55 §2 take up this account's last clause, "the standard that would tell capture from merited trust is not
+supplied". They propose two answers at two levels, filed apart: answerability for a cycle's health (CLAIM-tmp69icj:
+authority "durable without becoming sovereign over the conditions of its own renewal", which topology cannot show),
+and justice for what the cycle sustains (CLAIM-tmp4sfuf: health falls short of it). The term "endorsement cycle"
+(TERM-tmp4fu2g) names this account's loop. Neither entry is integrated here yet; that waits on their standing. The note is the assistant's (Claude, in this session).

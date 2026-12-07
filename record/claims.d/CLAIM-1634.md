@@ -110,3 +110,12 @@ in p in both, and the burden each reporter bears tells them apart.
 - That fewer corrections means the model is worse. In A79's example the
   model's ordinary evaluation may truly improve while the relationship
   becomes less governed. The claim is about the relationship.
+
+## Note of 2026-12-07: restated from the reporter's standing, in the exchange "Contemporary Advertising Ecosystem" (ChatGPT, turns U34 to U39, added 2026-12-07)
+
+A52 makes this claim's point from the other side: "The department reporting more errors might possess a healthier
+corrective organization", citing Edmondson's study of patient-care teams (LIT-1823). A50 and A55 add the
+mechanism of the reporter's standing, filed as CLAIM-tmp6kujw: disclosure follows what it does to the discloser's
+standing, as this claim has reporting follow what it costs the reporter. The two are complementary, not the same:
+here the reporter's capacity is depleted; there the reporter is deterred. A55 also offers a constructive case this
+claim lacks, confidential reporting (CLAIM-tmppea1f). Neither changes this claim's standing. The note is the assistant's (Claude, in this session).
