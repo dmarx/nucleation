@@ -1,6 +1,6 @@
 ---
 number: 899
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpkcsp7
 title: 'Six verdicts from a record of conduct'
@@ -14,7 +14,7 @@ statement: >-
   record's own departures on uncontested decisions would produce, and
   prevalence is a lead over every rival that survives resampling; it
   measures actual potential, the conflicts won, not dispositional potential
-version: 2
+version: 3
 history:
 - version: 1
   date: '2026-11-22'
@@ -33,6 +33,14 @@ history:
     section 10): it is a measurement procedure the objections to CLAIM-440
     do not touch; it cites CLAIM-440 as a neighbour. The premise check
     found the edge misplaced. No change to the statement.
+- version: 3
+  date: '2026-12-07'
+  note: >-
+    Active with the split of QUESTION-268 (ADR-049), at the owner's word
+    ("split 555 and 268, leave 550 open"), in the follow-up to the
+    promotion review of 2026-12-07, in the promotion review of 2026-12-07
+    (ADR-tmp0ao99), where it was held back only by the Open question it
+    answered. answers moved from QUESTION-268 to QUESTION-tmpwxciy.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -54,8 +62,6 @@ line:
 - formal-apparatus
 works:
 - governance-of-becoming
-answers:
-- QUESTION-268
 rests_on:
 - CLAIM-434
 complements:
@@ -69,6 +75,8 @@ uses:
 - TERM-077
 - TERM-078
 - TERM-076
+answers:
+- QUESTION-tmpwxciy
 summary: >-
   [QUESTION-268](../questions.d/QUESTION-268.md) asks for a procedure that, applied to a record of conduct,
   returns which ranking prevails and how strongly, separates ambivalence

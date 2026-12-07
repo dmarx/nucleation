@@ -1,6 +1,6 @@
 ---
 number: 1642
-status: Proposed
+status: Active
 formerly:
 - CLAIM-tmpl6kgr
 title: 'Helping to specify a request can be part of the service'
@@ -12,7 +12,16 @@ statement: >-
   contributions, so reconsidering a request is not by itself a departure
   from faithful assistance; this confers no authority on the producer to
   settle what the consumer ought to want, which is a separate question
-version: 1
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Active at the owner's word ("split 555 and 268, leave 550 open"), in
+    the follow-up to the promotion review of 2026-12-07, in the promotion
+    review of 2026-12-07 (ADR-tmp0ao99): its premise CLAIM-1520 is Active
+    with the split of QUESTION-555, and the review found nothing against
+    holding it.
 role: thesis
 warrant: interpretive
 defeated_if: >-

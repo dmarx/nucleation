@@ -3,8 +3,23 @@ number: 268
 status: Open
 formerly:
 - QUESTION-tmpsqwu5
-title: 'What record of an organization''s or an animal''s conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption, and does potential measured on conflicts actually won give the same verdicts as potential read as a disposition?'
-version: 1
+title: 'Does potential measured on the conflicts an organization or an animal actually wins give the same verdicts as potential read as a disposition?'
+version: 2
+history:
+- version: 2
+  date: '2026-12-07'
+  note: >-
+    Narrowed under ADR-049, at the owner's word ("split 555 and 268, leave
+    550 open"), in the follow-up to the promotion review of 2026-12-07.
+    What record of conduct shows that an ordering prevails, and how to
+    read it, is QUESTION-tmpwxciy, Answered by CLAIM-899; LEAD-041 and
+    CASE-330 moved there with it. This question keeps whether actual and
+    dispositional potential agree. Old title: What record of an
+    organization's or an animal's conduct shows that one ordering prevails
+    in the negotiation among its perspectives, which conflicts it wins,
+    for how long, and whether it returns after interruption, and does
+    potential measured on conflicts actually won give the same verdicts as
+    potential read as a disposition?
 tags:
 - emotion-and-affect
 - self-governance
@@ -24,7 +39,7 @@ summary: >-
 <!-- inactive-ok-file: LIT-1469 — Unavailable, abstract only; DynAffect, named for its attractor-strength parameter -->
 <!-- inactive-ok-file: CLAIM-440 THEORY-252 — Proposed; the term and claim this asks about, and the dilemma it bears on, cited as open -->
 
-# QUESTION-268: What record of an organization's or an animal's conduct shows that one ordering prevails in the negotiation among its perspectives, which conflicts it wins, for how long, and whether it returns after interruption, and does potential measured on conflicts actually won give the same verdicts as potential read as a disposition?
+# QUESTION-268: Does potential measured on the conflicts an organization or an animal actually wins give the same verdicts as potential read as a disposition?
 
 ## Why it is a question
 
@@ -214,3 +229,7 @@ open. Applied to the FOMC ([CASE-330](../cases.d/CASE-330.md)), it separates amb
 a prevailing compromise and from no contest; it returns neutrality only
 once, on four contests. The question stays open: the case its "What would
 count" asks for exists, but thinly, and only for an organization.
+
+## Note of 2026-12-07: split
+
+Split under ADR-049, at the owner's word ("split 555 and 268, leave 550 open"), in the follow-up to the promotion review of 2026-12-07. The answered part is QUESTION-tmpwxciy, which refines this question and is Answered by CLAIM-899. What stays here is the part no entry in force answers.
