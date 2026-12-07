@@ -6,13 +6,6 @@ formerly:
 title: 'How can the set of demands an organization''s compatibility is judged against be established defensibly, when who counts as a claimant, what each demand is inferred to require and what it is taken to mean are themselves shaped by the organization''s own governance?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-17'
-  note: >-
-    A dated note: A85 §9 and A97 IV of the exchange "Assess Depp Heard
-    Abuse" separate the demands an institution recognizes from those
-    warranted under its standard, with a guard against normative
-    closure. No other change.
 - version: 3
   date: '2026-11-18'
   note: >-
@@ -43,8 +36,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2218 THEORY-1693 — Proposed; the reading of Caliari, 2026-11-22, and Freer and Nosratabadi's beside it -->
-<!-- inactive-ok-file: NOTE-1747 NOTE-1793 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1746 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-663 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-627 — Proposed; jurisdiction over a concept's contexts, which A42 cites as held -->
 

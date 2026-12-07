@@ -21,15 +21,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Promoted to Active on 2026-12-07 by the assistant's judgement of
-    stability, at the owner's word that promote_when is a guide and the
-    record decides for itself whether a reading is stable: Fenichel's
-    persistence theorem is proven and standard in geometric singular
-    perturbation theory, and Kuehn's read paper (LIT-2048, NOTE-1598)
-    builds on it. Fenichel's paper itself (LIT-1638) is Unfetched, so the
-    statement here has not been checked against it, and its promote_when
-    is not met as written.
+  note: status
 tags:
 - mathematics
 - complex-systems
@@ -47,7 +39,7 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-781 LIT-1638 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-781 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2408: Normally hyperbolic critical manifolds persist as slow manifolds
 

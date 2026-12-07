@@ -37,7 +37,7 @@ summary: >-
   [CLAIM-949](../claims.d/CLAIM-949.md)'s reading of Kleene's realizer as a realization with its
   witness kept, and [ARG-244](../arguments.d/ARG-244.md) says how far.
 ---
-<!-- inactive-ok-file: CLAIM-949 LIT-3213 ARG-244 — Proposed or Unavailable; the claim this bears on, the work it reports, and the argument that weighs it -->
+<!-- inactive-ok-file: CLAIM-949 ARG-244 — Proposed or Unavailable; the claim this bears on, the work it reports, and the argument that weighs it -->
 
 # THEORY-2309: Realizers carry information, not proofs
 

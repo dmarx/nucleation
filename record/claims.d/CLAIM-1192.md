@@ -13,20 +13,9 @@ statement: >-
   renewal of a mode's supports are three timescales that need not coincide
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: its premise CLAIM-345 is Active; the
-    Gramian formula and the monotonicity of x/(1 - e^{-x}) re-checked; its
-    complements do not block.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §5.2
-    states it: persistence, control and reproduction are different
-    timescales. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: An error in the formula or its monotonicity. As a reading of

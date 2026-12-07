@@ -1,6 +1,14 @@
 ---
 number: 1420
 status: Proposed
+status_note: >-
+  On 2026-11-06: The bar counts are re-derived and checked; the
+  condition's third part also asks for the paper's lengths, "the rest of
+  one finite length", which rest on the skimmed appendix A. It waits on
+  a reading of appendix A (or appendix C's Künneth formula) in full, or
+  on a checked derivation of the lengths; a derivation by the Künneth
+  formula for sums, drafted by the second checker and not yet on the
+  record, is an available route once a third reader has checked it.
 formerly:
 - THEORY-tmpqzxwh
 promote_when: >-
@@ -120,7 +128,3 @@ Second check of 2026-11-06: steps 1 to 5 followed and re-run by the script
 scratch/formal/theory1420_barcode_check.py (run: python3 -I
 scratch/formal/theory1420_barcode_check.py), with controls; the counts hold
 for n = 1 to 4. The bar lengths are not derived.
-
-## Note of 2026-11-06: what holds it back
-
-The bar counts are re-derived and checked; the condition's third part also asks for the paper's lengths, "the rest of one finite length", which rest on the skimmed appendix A. It waits on a reading of appendix A (or appendix C's Künneth formula) in full, or on a checked derivation of the lengths; a derivation by the Künneth formula for sums, drafted by the second checker and not yet on the record, is an available route once a third reader has checked it.

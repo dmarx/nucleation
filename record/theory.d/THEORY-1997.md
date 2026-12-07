@@ -37,7 +37,6 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-750 — new; the reading and the claim this corroborates -->
-<!-- inactive-ok-file: LIT-2781 — Unavailable; the book this stands in for -->
 
 # THEORY-1997: Just-culture sorting can carry blame along power
 

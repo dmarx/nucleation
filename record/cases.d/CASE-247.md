@@ -14,11 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: stipulated
 kind: thought-experiment
 tags:
@@ -46,8 +42,6 @@ summary: >-
   investigating." Stipulated; a constructed case, not an allegation about
   any newsroom. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-1761 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1750 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-624 — Proposed; the duty of answerability the stipulated commitment would engage -->
 
 # CASE-247: The newsroom that defunds investigations

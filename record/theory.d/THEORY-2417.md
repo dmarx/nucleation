@@ -37,7 +37,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1222 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2417: No rule turns individual orderings into a social one fairly
 

@@ -1,6 +1,19 @@
 ---
 number: 510
 status: Proposed
+status_note: >-
+  On 2026-10-30: No held case checks a measured correspondence against
+  evidence the measurement did not produce: Singer's are validated only
+  by cycle consistency under a noise model (NOTE-1224), Robinson's are
+  trusted (NOTE-1221), and Hansen and Ghrist adjust relationships until
+  a section exists (NOTE-1233). One such case would promote it.
+
+  On 2026-11-23: Checked the moves since 2026-10-30: CASE-390 is put
+  Active by this review, which meets the condition only under reading A
+  of the note of 2026-11-22; under the leaned-to reading B the case is
+  CASE-387, Proposed, whose reading NOTE-2371 is Skimmed and whose
+  THEORY-2281 awaits a check of the uncertainty budgets. Which reading
+  the condition means is the owner's call.
 formerly:
 - CLAIM-tmp665pn
 title: 'Measurement can establish correspondence'
@@ -37,7 +50,7 @@ summary: >-
   it to be possible, since the order asks for correspondences that are
   independently validated. No held case meets it yet.
 ---
-<!-- inactive-ok-file: CASE-387 NOTE-2371 THEORY-2281 — new; the case LEAD-164 filed and its reading -->
+<!-- inactive-ok-file: CASE-387 THEORY-2281 — new; the case LEAD-164 filed and its reading -->
 
 # CLAIM-510: Measurement can establish correspondence
 
@@ -68,14 +81,6 @@ signal exchange and then checked against a co-located reference that took
 no part in the exchange. An argument that every check reduces to
 consistency would defeat it. The pragmatic-transport form of the question
 is [QUESTION-005](../questions.d/QUESTION-005.md).
-
-## Note of 2026-10-30: what holds it back
-
-No held case checks a measured correspondence against evidence the
-measurement did not produce: Singer's are validated only by cycle
-consistency under a noise model ([NOTE-1224](../notes.d/NOTE-1224.md)), Robinson's are trusted
-([NOTE-1221](../notes.d/NOTE-1221.md)), and Hansen and Ghrist adjust relationships until a section
-exists ([NOTE-1233](../notes.d/NOTE-1233.md)). One such case would promote it.
 
 ## Note of 2026-11-22: three candidate cases, under three readings of the condition, from [LEAD-164](../leads.d/LEAD-164.md)
 
@@ -151,12 +156,3 @@ consists in (a channel the estimate can neither rewrite nor refuse). On
 that lean the condition the 2026-10-30 note set, "One such case would
 promote it", looks met. Promotion is the owner's call. The wording is the
 assistant's (Claude, in this session); adopting it is the owner's call.
-
-## Note of 2026-11-23: what holds it back
-
-Checked the moves since 2026-10-30: [CASE-390](../cases.d/CASE-390.md) is put Active by this
-review, which meets the condition only under reading A of the note of
-2026-11-22; under the leaned-to reading B the case is [CASE-387](../cases.d/CASE-387.md),
-Proposed, whose reading [NOTE-2371](../notes.d/NOTE-2371.md) is Skimmed and whose [THEORY-2281](../theory.d/THEORY-2281.md)
-awaits a check of the uncertainty budgets. Which reading the condition means
-is the owner's call.

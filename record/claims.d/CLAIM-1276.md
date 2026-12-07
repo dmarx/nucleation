@@ -19,12 +19,7 @@ complements:
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Carries learning-and-inquiry as well, at ADR-085: it objects to
-    CLAIM-1329, whose first line is learning-and-inquiry, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 tags:
 - epistemology
 - society-and-governance
@@ -49,7 +44,6 @@ summary: >-
   (Claude, in this session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-1329 — not in force; named in the history note of the ADR-085 sweep as the entries this one relates to -->
-<!-- inactive-ok-file: LIT-2243 — Proposed, Deferred or new; the thesis objected to and the entries the objection draws on -->
 
 # CLAIM-1276: Unresolved misunderstanding can be productive
 

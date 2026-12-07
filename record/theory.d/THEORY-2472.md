@@ -42,7 +42,7 @@ summary: >-
   pasted on 2026-12-05. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3534 THEORY-072 — Deferred, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: THEORY-072 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-2472: Constraints preserved through self-reconstitution represent the ends they serve
 

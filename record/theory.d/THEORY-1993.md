@@ -37,7 +37,7 @@ summary: >-
   others. Equal voice in the allocating bears on [QUESTION-487](../questions.d/QUESTION-487.md). The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2669 CLAIM-707 — Unavailable, Proposed or new; the work this stands in for, the slides and their reading, and the entries it bears on -->
+<!-- inactive-ok-file: CLAIM-707 — Unavailable, Proposed or new; the work this stands in for, the slides and their reading, and the entries it bears on -->
 
 # THEORY-1993: Democracy is allocating caring responsibilities
 

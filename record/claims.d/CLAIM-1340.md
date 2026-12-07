@@ -7,11 +7,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -55,7 +51,6 @@ summary: >-
   owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3250 LIT-3248 LIT-3243 — Proposed or Deferred; the owner's thesis, the companion claim and the legal sources, unread -->
 
 # CLAIM-1340: Shareholder-value belief binds beyond the law
 

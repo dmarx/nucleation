@@ -25,10 +25,7 @@ history:
     CLAIM-033, CLAIM-087, CLAIM-105 and CLAIM-117. Status unchanged.
 - version: 3
   date: '2026-11-11'
-  note: >-
-    A dated note says that the list quotes CLAIM-105's version 1, and
-    gives its title and defeat condition as they now read after the
-    restatement this objection prompted. No other change.
+  note: note
 role: granted
 warrant: demonstrated
 tags:

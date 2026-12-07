@@ -24,11 +24,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - social-ontology
 - metaphysics
@@ -46,7 +42,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-625 THEORY-414 THEORY-549 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this survey in their bodies, named and not leaned on -->
-<!-- inactive-ok-file: LIT-478 — Unavailable, only its introduction is lawfully readable; The Ant Trap, whose framework this account states from the entry and the précis -->
 
 # THEORY-487: Grounding and anchoring are separable questions
 

@@ -13,50 +13,6 @@ statement: >-
   wrongful acts
 version: 15
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cunha et al. (LIT-2668) read on 2026-11-16, NOTE-2004. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Lohmann et al. (LIT-2678) read on 2026-11-16, NOTE-2009. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Mazinani and O'Connor (LIT-2717) read on 2026-11-16, NOTE-2000. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Johnson (LIT-2703) read on 2026-11-16, NOTE-2028. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Stark and Hester (LIT-2712) read on 2026-11-16, NOTE-1999. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Long (LIT-2667) read on 2026-11-16, NOTE-2026. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Freyd (LIT-2680) read on 2026-11-16, NOTE-2012. No change of status or title.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tognazzini and Coates (LIT-2720) read on 2026-11-16, NOTE-1998. No change of status or title.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 11
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Nagel (LIT-2662) read on 2026-11-16, NOTE-2015. No change of status or title.
-- version: 12
-  date: '2026-11-16'
-  note: >-
-    Moves from organizational-normativity to dependence-and-domination at the split of organizational-normativity (ADR-100, #506, merged 2026-11-16): the entry is about domination as control over the terms of another's life, the interpersonal form of CLAIM-690. No relation supplies organizational-normativity to it (ADR-085). No other change.
 - version: 13
   date: '2026-11-18'
   note: >-
@@ -83,11 +39,7 @@ history:
     duplicate entry.
 - version: 15
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -129,7 +81,6 @@ summary: >-
 ---
 <!-- unresolved-ok-file: CLAIM-tmpkivlz — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
-<!-- inactive-ok-file: LIT-2671 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CLAIM-708 ARG-113 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: TERM-124 — Proposed; the organizational form, domination and self-governance, cited with their standing -->
 
@@ -306,7 +257,7 @@ corresponds to the product of mental or intentional fault and the
 seriousness of the outcome", which a count of acts ignores. Relation: none.
 
 ## Note of 2026-11-17: Johnson, Hardesty et al., Stark and Mazinani and O'Connor, read
-<!-- inactive-ok-file: THEORY-1961 THEORY-1991 THEORY-1986 THEORY-1929 THEORY-1922 LIT-2751 LIT-2715 LIT-2675 LIT-2681 — new, Proposed, Unfetched or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
+<!-- inactive-ok-file: THEORY-1961 THEORY-1991 THEORY-1986 THEORY-1929 THEORY-1922 — new, Proposed, Unfetched or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
 
 Johnson 2006, Hardesty et al. 2015, Stark 2015 and Mazinani & O'Connor 2026, read ([NOTE-2066](../notes.d/NOTE-2066.md), [THEORY-1961](../theory.d/THEORY-1961.md); [NOTE-2046](../notes.d/NOTE-2046.md), [THEORY-1991](../theory.d/THEORY-1991.md); [NOTE-2061](../notes.d/NOTE-2061.md), [THEORY-1986](../theory.d/THEORY-1986.md); [NOTE-2000](../notes.d/NOTE-2000.md), [THEORY-1929](../theory.d/THEORY-1929.md)). Each THEORY now `corroborates` this claim, which does not rest on any of them.
 

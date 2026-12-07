@@ -57,7 +57,6 @@ summary: >-
   that information has no quantitative sense, or that meaning can be
   identified before the resolution occurs.
 ---
-<!-- inactive-ok-file: LIT-1648 LIT-1900 — Unavailable; Simondon's own texts, whose reading would settle this -->
 <!-- inactive-ok-file: THEORY-1534 — Proposed; the wide form, whether Simondon himself holds this -->
 
 # THEORY-1276: Information is disparity, meaning is transduction

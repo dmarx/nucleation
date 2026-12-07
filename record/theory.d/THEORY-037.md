@@ -21,20 +21,7 @@ history:
     condition is still unmet.
 - version: 3
   date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-037.yaml,
-    batch 009, ADR-047). The promote_when asked for a held source proving
-    that Sub_cl(Σ) is Heyting, with the laws checked, and ruled out the
-    general fact that Sub(X) is Heyting in a topos. Under ADR-047 v2 (the
-    owner's rule of 2026-10-19), a checked step-by-step re-derivation meets
-    a request for a proof the record does not hold. The re-derivation, now
-    in the note of 2026-10-19 below, is internal to Sub_cl(Σ) and uses the
-    extremal disconnectedness of each Σ_V, so it meets the promote_when's
-    objection. Sub_cl(Σ) is a frame, hence a complete Heyting algebra. Its
-    pseudo-complement is (2.39). In the ℂ² case excluded middle fails. The
-    restriction-stability of the interior in part 2 rests on NOTE-292's
-    check. The promote_when is removed. The claim is unchanged.
+  note: status
 tags:
 - logic
 - quantum-foundations

@@ -37,11 +37,7 @@ history:
     (ARG-188). The thesis and status are unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -81,7 +77,7 @@ summary: >-
   the exchange "Rich Get Richer Power Laws", A31 and A32); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: ARG-166 ARG-171 CLAIM-837 TERM-143 LIT-3032 LIT-3037 LIT-3034 — Proposed, Deferred or new; the readings of 2026-11-22, their arguments and the works registered from them -->
+<!-- inactive-ok-file: ARG-166 ARG-171 CLAIM-837 TERM-143 — Proposed, Deferred or new; the readings of 2026-11-22, their arguments and the works registered from them -->
 <!-- inactive-ok-file: THEORY-2148 ARG-145 ARG-151 ARG-143 — Proposed; the readings and arguments of 2026-11-21 -->
 <!-- inactive-ok-file: CLAIM-804 THEORY-078 — new and Proposed, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21; Deferred works registered from that exchange and not read; Proposed entries the record already held, cited for context -->
 <!-- inactive-ok-file: ARG-188 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->

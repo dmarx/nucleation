@@ -20,13 +20,6 @@ history:
     garbling can raise. CLAIM-087 v2 is stated for receivers, and
     CLAIM-050 v2's condition no longer counts a bounded receiver's
     gain as a defeat of the order.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the reading of Xu et al. on usable
-    information (NOTE-1048): the objection's two standards are
-    Shannon and V-information, which that paper relates without
-    mentioning Blackwell. The claim is unchanged.
 - version: 4
   date: '2026-10-28'
   note: >-

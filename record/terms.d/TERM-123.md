@@ -12,22 +12,9 @@ statement: >-
   standard fixed the verdict can be false
 version: 3
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - ethics
 - society-and-governance
@@ -52,7 +39,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: TERM-124 — filed with this term, Proposed -->
 <!-- inactive-ok-file: CLAIM-670 CLAIM-624 — Proposed; the record's entries that use the word, or that this term relies on, cited with their standing -->
-<!-- inactive-ok-file: LIT-2264 — Deferred; Berenstain, the record's one work on exploitation by name, unread -->
 
 # TERM-123: exploitation
 

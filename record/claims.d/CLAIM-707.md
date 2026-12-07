@@ -1,6 +1,11 @@
 ---
 number: 707
 status: Proposed
+status_note: >-
+  On 2026-11-23: Three premises are not held: CLAIM-708 and TERM-127,
+  each with a blocker note of 2026-11-18, and THEORY-1928, Elish's
+  argument, which has been read in full and is Proposed. The claim goes
+  Active when they do; CLAIM-715 waits on it.
 formerly:
 - CLAIM-tmpnfjln
 title: 'Blame can fall where control is least'
@@ -11,46 +16,6 @@ statement: >-
   can be those with the least control over the conditions that produced it
 version: 18
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Ozer, Waggoner and Kennedy (LIT-2701) read on 2026-11-16, NOTE-2001. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cerrato, Sahlgren and Heilmann (LIT-2713) read on 2026-11-16, NOTE-1996. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tognazzini and Coates (LIT-2720) read on 2026-11-16, NOTE-1998. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Nelkin (LIT-2695) read on 2026-11-16, NOTE-2023. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Parra Jounou and Tronto (LIT-2709) read on 2026-11-16, NOTE-2027. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tronto (LIT-2711) read on 2026-11-16, NOTE-2010. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Elish (LIT-2665) read on 2026-11-16, NOTE-2019. No change of status or title.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Choroszewicz (LIT-2689) read on 2026-11-16, NOTE-2032. No change of status or title.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Liedo, van Grunsven and Marin (LIT-2683) read on 2026-11-16, NOTE-2011. No change of status or title.
-- version: 11
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 12
   date: '2026-11-16'
   note: >-
@@ -96,24 +61,9 @@ history:
     case filed from the NTSB's final report as an illustration.
     Carried over at the reconciliation of 2026-11-18 from the
     continuation filing's duplicate entry.
-- version: 16
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11.1 states its proposition. No other
-    change.
-- version: 17
-  date: '2026-11-18'
-  note: >-
-    A dated note added: Cook (LIT-2783) read, corroborates; Dekker
-    and Nyce (LIT-2786) read; the blame-the-system hypothesis
-    (CLAIM-750) filed as a complement. No change of status or title.
 - version: 18
   date: '2026-11-22'
-  note: >-
-    A dated note added: the Tempe prosecution read for LEAD-189; a claim
-    filed from it corroborates this one. No change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -167,7 +117,6 @@ summary: >-
   specimen. The wording is A's; adopting it is the owner's call.
 ---
 <!-- unresolved-ok-file: CLAIM-tmpb47ul — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
-<!-- inactive-ok-file: LIT-2708 LIT-2669 — Deferred; registered unread from the same exchange -->
 <!-- inactive-ok-file: CLAIM-708 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: TERM-127 CLAIM-715 — filed from the continuation of the same exchange on 2026-11-17, Proposed or Open -->
 <!-- inactive-ok-file: CASE-261 — Proposed; a stipulated neighbour, cited with its standing -->
@@ -424,7 +373,7 @@ pedestrian's impaired crossing.
 Relation: none (cite as the case, not as grounds).
 
 ## Note of 2026-11-17: Elish read, with the NTSB, Choroszewicz, Santoni de Sio, Rubel and Tronto: the blame part grounded, the control-and-duty part corroborated, the conscience part unsupported
-<!-- inactive-ok-file: THEORY-1916 THEORY-1939 THEORY-1946 LIT-2659 THEORY-1921 THEORY-1993 THEORY-1915 — new, Unfetched or Unavailable; the readings filed on 2026-11-18, the case filed from one, and the two Tronto books they stand in for -->
+<!-- inactive-ok-file: THEORY-1916 THEORY-1939 THEORY-1946 THEORY-1921 THEORY-1993 THEORY-1915 — new, Unfetched or Unavailable; the readings filed on 2026-11-18, the case filed from one, and the two Tronto books they stand in for -->
 
 Elish 2019, read ([NOTE-2019](../notes.d/NOTE-2019.md), [THEORY-1928](../theory.d/THEORY-1928.md)). The claim is built on her concept, and the reading supports its blame part: responsibility "may be misattributed to a human actor who had limited control over the behavior of an automated or autonomous system", and "the moral crumple zone protects the integrity of the technological system, at the expense of the nearest human operator" (p. 40). It also supports two further parts. Credit goes to the arrangement: regulators, engineers and managers "have created contradictory dynamics in which automation is seen as safer and superior in most instances" (p. 49). Those upstream set the standards: "Because the autopilot did not malfunction in a way recognized through its certification process, the only possible malfunction, systemically, is the human pilot" (p. 50). She also supports "can contain someone who is partly responsible": "Without a doubt, actions taken by the plant operators led to the accident" (p. 44). The claim needs the reading, so [THEORY-1928](../theory.d/THEORY-1928.md) is proposed for its `grounds`. It does not support "conscience does double duty", which is A's (and rests on [CLAIM-713](CLAIM-713.md), not on Elish).
 
@@ -467,10 +416,3 @@ credit to the top and blame to the bottom. No edge.
 ## Note of 2026-11-22: the Tempe prosecution, read
 
 [CASE-292](../cases.d/CASE-292.md) left open whether blame landed on the Tempe operator. In the criminal law it did: she alone was charged and convicted, and prosecutors found "no basis for criminal liability for the Uber corporation" ([THEORY-2289](../theory.d/THEORY-2289.md)). [CLAIM-1005](CLAIM-1005.md), filed for [LEAD-189](../leads.d/LEAD-189.md), `corroborates` this claim: control over the conditions of action lay with the company ([CASE-292](../cases.d/CASE-292.md)), and the criminal law's blame lay where the failure became visible. The operator's own fault, which the NTSB found and this claim allows, does not change that. A civil settlement and the state's suspension of Uber's testing reached the company by other routes ([CLAIM-1033](CLAIM-1033.md)). No status changes.
-
-## Note of 2026-11-23: what holds it back
-
-Three premises are not held: [CLAIM-708](CLAIM-708.md) and [TERM-127](../terms.d/TERM-127.md), each with a blocker
-note of 2026-11-18, and [THEORY-1928](../theory.d/THEORY-1928.md), Elish's argument, which has been read
-in full and is Proposed. The claim goes Active when they do; [CLAIM-715](CLAIM-715.md) waits
-on it.

@@ -15,12 +15,7 @@ history:
     false?". The forward bound is still open.
 - version: 3
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2 listed accuracy without
-    independence among non-implications "already established" on THEORY-771
-    alone; the record bounds the dependence but holds no construction of it.
-    The question is unchanged.
+  note: note
 tags:
 - complex-systems
 - information-theory

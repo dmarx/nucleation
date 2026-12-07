@@ -1,6 +1,12 @@
 ---
 number: 1482
 status: Proposed
+status_note: >-
+  On 2026-11-29: It rests on CLAIM-1489, which is Proposed. A16's graded
+  obstruction detector, which orders encounters by severity without
+  appraising any positively, is unanswered for the unrestricted ordering
+  in the title; restricting it to an ordering within an adequacy class
+  would answer it, and CLAIM-1481 shows that form is met.
 formerly:
 - CLAIM-tmpfn2fg
 title: 'Forming a positive appraisal takes the capacity to impose a partial ordering'
@@ -86,7 +92,3 @@ epistemic; A16 leaves that as "What distinguishes a consummatory ordering
 whose positive evaluations constitute pleasantness from the other
 evaluative orderings an organization is capable of forming?", held in
 [QUESTION-554](../questions.d/QUESTION-554.md).
-
-## Note of 2026-11-29: what holds it back
-
-It rests on [CLAIM-1489](CLAIM-1489.md), which is Proposed. A16's graded obstruction detector, which orders encounters by severity without appraising any positively, is unanswered for the unrestricted ordering in the title; restricting it to an ordering within an adequacy class would answer it, and [CLAIM-1481](CLAIM-1481.md) shows that form is met.

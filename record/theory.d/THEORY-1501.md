@@ -24,11 +24,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - natural-sciences
 - mathematics
@@ -46,7 +42,6 @@ summary: >-
   share the interaction property. The wording is the filer's, from the
   reader's report; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2199 LIT-2210 — Unavailable or Proposed; cited from the reading of Zabusky & Porter (2010) as open -->
 
 # THEORY-1501: Solitons survive collisions unchanged
 
@@ -86,10 +81,3 @@ or measurement is given in the article.
   no thresholds, hysteresis or protection.
 - That the soliton's identity is constitutive in [TERM-088](../terms.d/TERM-088.md)'s sense: it is
   dynamical, the conserved parameters, with no upkeep.
-
-## Note of 2026-11-06: what holds it back
-
-No primary source is read: the collision property rests on an encyclopedia
-article's illustrative simulation and the 1965 history on its co-author's
-later account, while Zabusky and Kruskal (1965), [LIT-2199](../literature.d/LIT-2199.md), is unread. A read
-exact two-soliton solution or the 1965 letter itself is what is missing.

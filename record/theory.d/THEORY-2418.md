@@ -38,7 +38,6 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3368 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2418: Alignment's target is a question of fair principles, not only of technique
 

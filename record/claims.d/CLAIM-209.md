@@ -1,6 +1,11 @@
 ---
 number: 209
 status: Proposed
+status_note: >-
+  On 2026-10-30: No signature, family of decisions or class of
+  transformations is stated. QUESTION-052's eigenspace candidate is
+  unproved for the directed case, and no held-out test across
+  realizations, media or languages has been run.
 formerly:
 - CLAIM-tmp7gigk
 title: 'Signature identifiable when factors are not'
@@ -149,13 +154,6 @@ and leaves open the directed case, for which [THEORY-009](../theory.d/THEORY-009
 [CLAIM-193](CLAIM-193.md) is the linear-case form of this thesis's first clause: a linear
 probe family separates only what the normalized kernel separates. The two
 are now related by `complements`.
-
-## Note of 2026-10-30: what holds it back
-
-No signature, family of decisions or class of transformations is
-stated. [QUESTION-052](../questions.d/QUESTION-052.md)'s eigenspace candidate is unproved for the directed
-case, and no held-out test across realizations, media or languages has
-been run.
 
 ## Note of 2026-11-22: the directed signature stated, by [LEAD-142](../leads.d/LEAD-142.md)
 

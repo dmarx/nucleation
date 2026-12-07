@@ -22,11 +22,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - learning-theory
 - loss-landscapes
@@ -46,7 +42,7 @@ summary: >-
   the coefficient's decreases are unexplained; the estimator is run at one
   fixed nβ and γ per setting.
 ---
-<!-- inactive-ok-file: THEORY-2191 LIT-3049 — Proposed or Deferred; the reading of Lee et al. filed 2026-11-22, and Carroll et al., registered from it and unread -->
+<!-- inactive-ok-file: THEORY-2191 — Proposed or Deferred; the reading of Lee et al. filed 2026-11-22, and Carroll et al., registered from it and unread -->
 
 # THEORY-2160: LLC plateaus divide training into stages
 

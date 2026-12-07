@@ -36,7 +36,6 @@ summary: >-
   his own lab, on WEIRD children versus chimpanzees; the paper runs no new
   experiment.
 ---
-<!-- inactive-ok-file: LIT-117 — Unavailable: a related work named by a 2026-09-26 close reading on the agency tag; lapses when the cited work is read -->
 
 # NOTE-185: The moral psychology of obligation
 

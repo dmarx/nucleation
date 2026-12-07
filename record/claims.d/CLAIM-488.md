@@ -28,22 +28,7 @@ history:
     against them.'
 - version: 3
   date: '2026-10-30'
-  note: >-
-    Promoted at the twenty-first status review, at the status review's
-    ruling (the owner delegated these rulings). Its note of 2026-10-30
-    said the first step lacked Le Cam's randomization criterion for
-    finite experiments: "the converse, which makes deficiency the
-    approximate Blackwell order and not only a bound on it, is neither
-    read nor re-derived". The converse is now re-derived step by step
-    and checked (CLAIM-503, on Han's lecture, LIT-1847, and van
-    Rooyen's fixed-prior Theorem 26, LIT-1859), and the first step
-    rests on it. The second step is the definition of a Wyner–Ziv
-    problem under its own condition. Every premise is Active, no
-    objection is live, and nothing meets defeated_if (ADR-057). "Why it
-    is Proposed", which ended "It goes Active when the first step's link
-    from deficiency to the order is held; the note of 2026-10-30 says
-    what that needs", becomes "Why it is Active", and the blocker notes
-    of 2026-10-29 and 2026-10-30 are removed.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -74,7 +59,6 @@ summary: >-
   form of decoder side information. Split off when [CLAIM-050](CLAIM-050.md) was narrowed
   to what its read sources support ([ADR-047](../decisions.d/ADR-047.md)'s third ruling).
 ---
-<!-- inactive-ok-file: LIT-778 LIT-767 until 2027-01-28 — Unavailable; the works these steps cite, unread here, which is why this claim is Proposed -->
 
 # CLAIM-488: Le Cam deficiency and Wyner-Ziv for translation
 

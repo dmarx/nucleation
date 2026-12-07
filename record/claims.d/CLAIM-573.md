@@ -1,6 +1,12 @@
 ---
 number: 573
 status: Proposed
+status_note: >-
+  On 2026-11-06: It is stated in TERM-111's computational sense, and
+  TERM-111 is not adopted. And no nontrivial two-way resource simulation
+  that carries the costs of processes, not only the yes or no of
+  reachability, is on the record between two of the families A names;
+  that is QUESTION-385's test, with no result yet.
 formerly:
 - CLAIM-tmpe18y0
 title: 'Substrates can share process structures'
@@ -138,7 +144,3 @@ which budgets, which can be driven by the inputs, and which regenerate.
 ## Note of 2026-11-05: the resource-bounded realizability readings
 
 The second paste of the pasted synthesis on resource-bounded realizability revises the hypothesis. A universality theory "should classify the structures preserved when configurations, processes, and constraint-maintenance mechanisms are translated across substrates, relative to declared computational and observational regimes", and its central problem is when composition and reconfiguration "create new effective possibilities, representations, or obstructions that persist across those translations". The revision adds maintenance mechanisms to what is translated, and makes the classification relative to a declared regime, as in [TERM-065](../terms.d/TERM-065.md)'s effective-description regimes. The third paste states the hypothesis for relational profiles, in the conjecture [QUESTION-393](../questions.d/QUESTION-393.md) records. A still offers it as a conjecture. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-It is stated in [TERM-111](../terms.d/TERM-111.md)'s computational sense, and [TERM-111](../terms.d/TERM-111.md) is not adopted. And no nontrivial two-way resource simulation that carries the costs of processes, not only the yes or no of reachability, is on the record between two of the families A names; that is [QUESTION-385](../questions.d/QUESTION-385.md)'s test, with no result yet.

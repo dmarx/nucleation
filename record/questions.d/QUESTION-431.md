@@ -6,12 +6,6 @@ formerly:
 title: 'Does an independent pooled analysis or large cohort of adult corticosteroid users, tested at least 24 hours after the last dose, reproduce the route ordering, the rise of adrenal suppression with dose and duration and a persisting fraction of about 15–25% weeks to months after stopping, and does a comparative trial show any withdrawal scheme effective or safe?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 3
   date: '2026-11-11'
   note: >-

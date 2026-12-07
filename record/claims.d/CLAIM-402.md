@@ -34,28 +34,9 @@ history:
     rulings): the body cites it only under "What it does not say", for
     A27's conclusion, which this claim does not draw. The body citation
     stays. The claim is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Promoted by the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). THEORY-273
-    moves from grounds to corroborated_by (ADR-058): the body cites it
-    only under "What it does not say", and the argument runs through
-    CLAIM-342, THEORY-839, THEORY-862 and CASE-103, all Active. No
-    objection is on file, and nothing held meets the defeat condition.
-    The claim is unchanged.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 7 illustrative case (ADR-147). No
-    change of title or status.
 - version: 7
   date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition or uses
-    it as a step, in §8. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -99,7 +80,6 @@ complements:
 bears_on:
 - QUESTION-028
 ---
-<!-- inactive-ok-file: LIT-2533 — Deferred; filed from the exchange of 2026-11-12, unread -->
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named only in the owner's question as quoted -->
 <!-- inactive-ok-file: THEORY-273 — Proposed; corroborates this claim, cited under what it does not say -->
@@ -206,13 +186,6 @@ different interventions to separate: change the reporting regime with the
 policy fixed, or change the policy with raw outcomes observed
 independently.
 
-## Note of 2026-10-29: what holds it back
-
-Its remaining Proposed ground, [THEORY-273](../theory.d/THEORY-273.md), waits on readings of Lemeire
-(2018) and Slater (2015). The body cites it only under "What it does not
-say", as it cited [THEORY-036](../theory.d/THEORY-036.md), so the edge may be corroboration; the next
-pass should rule on it.
-
 ## Note of 2026-11-07: the loop as an equation, and a third reading, from "Individuation, Possibility, and Disposition"
 
 In the exchange "Individuation, Possibility, and Disposition" (2026-11-06 to 07), A41 §4 and §9 set Hacking's loop into the meaning–authority model as a fourth equation, z_{t+1} = Q(…), in which the classified population responds, and cited survey and qualitative evidence for parts of the loop (named in [CASE-222](../cases.d/CASE-222.md), not registered). A41 §9 added a third reading of later evidence beside prediction and causation: "the label is applied retrospectively to behavior that had independent causes." This supports the claim's warning; it does not test it, since no study cited separates the readings, and A says "The full causal loop therefore remains a research hypothesis." A did not cite this claim. No status changes.
@@ -266,7 +239,6 @@ through that use. Bearing: an extension to heuristics, held here rather
 than filed apart ([ADR-072](../decisions.d/ADR-072.md)). The claim is unchanged.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §5
-
 
 A44 §5, on the owner's U28 ("the tyranny of metrics"), restates this claim
 for public rankings after Espeland and Sauder ([NOTE-1050](../notes.d/NOTE-1050.md)): "The metric can

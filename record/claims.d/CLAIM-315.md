@@ -1,6 +1,13 @@
 ---
 number: 315
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its readings are held, but its second clause asserts
+  what THEORY-335 says is not shown: that anchor-consistent knowledge
+  made more accessible carries the shift. No design with a retrieval
+  measure first shown sensitive to direct priming has found that
+  accessibility difference, or tied it to the size of the shift
+  (QUESTION-323).
 formerly:
 - CLAIM-tmp3bdbx
 title: 'Anchoring shifts estimates without evidence'
@@ -12,14 +19,6 @@ statement: >-
   measured
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Carries nucleating-argument as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names:
-    nucleating-argument, since it bears on QUESTION-109. No other
-    change.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -92,16 +91,7 @@ missed direct priming, so the test failed rather than the account.
 - That all anchoring runs through accessibility. Insufficient adjustment
   and response effects are rival or additional pathways.
 
-## Note of 2026-10-29: what holds it back
-
-Its readings are held, but its second clause asserts what [THEORY-335](../theory.d/THEORY-335.md) says
-is not shown: that anchor-consistent knowledge made more accessible
-carries the shift. No design with a retrieval measure first shown
-sensitive to direct priming has found that accessibility difference, or
-tied it to the size of the shift ([QUESTION-323](../questions.d/QUESTION-323.md)).
-
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11
-
 
 A11 §7 proposes a third mechanism of anchoring beside insufficient
 adjustment and selective accessibility: nucleation, in which the anchor

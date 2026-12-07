@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries realizability as well, as proposed in the black-sheep
-    sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - ecology
@@ -33,7 +29,6 @@ summary: >-
   protecting every existing business." The wording is A's (ChatGPT, in
   the exchange of 2026-11-22); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1219 — Proposed or Unavailable; cited in this filing of 2026-11-22 -->
 
 # QUESTION-525: Can a regulation work in an industrial ecosystem as a stabilizing mechanism does in coexistence theory, so that a capability reduced to rarity recovers when demand for it returns without continuing support, and what separates that from regulation that holds visible diversity in place or that protects incumbent firms?
 
@@ -74,7 +69,6 @@ states such a model.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-Restatement and a partial answer. A48 §12 of the owner's manuscript (ADR-
-tmpsfjxu) restates this question's contrast of mechanism against
+Restatement and a partial answer. A48 §12 of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md)) restates this question's contrast of mechanism against
 compensation, and answers part of it: conserve a capability and its
 conditions of reproduction, not its occupant ([CLAIM-1198](../claims.d/CLAIM-1198.md)).

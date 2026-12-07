@@ -14,17 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-30'
-  note: >-
-    Promoted to Active by the twenty-third status review, at the status
-    review's ruling (the owner delegated these rulings; ADR-057), an
-    interpretive ruling listed for the owner. Its premises, THEORY-1104
-    and THEORY-1105, are Active, and no objection is live. Nothing in the
-    record meets the defeat condition. The known partnerships Sørensen
-    and colleagues review (NOTE-1241) bear its premise out: a partner's
-    trace in the host genome can be small or absent, and genes from
-    bacteria that were not partners can outnumber it. Those cases are
-    added to the body, and THEORY-1100 joins corroborated_by (ADR-058).
-    The claim is unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -32,10 +32,6 @@ history:
     narrowed title does not claim. It moves unchanged to
     QUESTION-322, as THEORY-285's did to QUESTION-303. Bears on
     QUESTION-072 added, which the body already said (ADR-060).
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Harsey and Freyd (LIT-2710) read on 2026-11-16, NOTE-2020. No change of status or title.
 - version: 4
   date: '2026-12-02'
   note: >-
@@ -77,7 +73,6 @@ bears_on:
 - QUESTION-072
 - QUESTION-322
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; the book, read only through its précis, named as what would settle this -->
 <!-- inactive-ok-file: THEORY-317 THEORY-326 — Proposed; the précis-based account this one refines on the testimonial side, and the hermeneutical account filed with it -->
 
 # THEORY-327: Testimonial injustice is ingenuous, not deliberate

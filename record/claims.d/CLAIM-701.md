@@ -13,10 +13,6 @@ statement: >-
   them, and the reasons are no larger than the circumstances support
 version: 5
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
 - version: 3
   date: '2026-11-16'
   note: >-

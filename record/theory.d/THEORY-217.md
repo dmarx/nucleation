@@ -1,6 +1,17 @@
 ---
 number: 217
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed by the sixth status review. No normative
+  field has been computed for a model richer than the paper's
+  one-variable toy (several traits, one regulatory, a regime switch), so
+  the classification test in `promote_when` has not been run. CLAIM-368
+  now cites this reading as corroboration, not as a ground.
+
+  On 2026-11-06: CLAIM-368 was revised on 2026-11-04 for vocabulary only
+  (ADR-070). No normative field has been computed for a model richer
+  than the paper's one-variable toy, so the classification test of the
+  promote_when is unrun.
 formerly:
 - THEORY-tmp9epie
 promote_when: >-
@@ -53,7 +64,6 @@ summary: >-
 bears_on:
 - QUESTION-087
 ---
-<!-- inactive-ok-file: LIT-536 — Unavailable; Moreno & Mossio's book, the source of the definitions criticized, cited as Barandiaran quotes it -->
 
 # THEORY-217: Malfunction needs no second-order norms
 
@@ -152,14 +162,3 @@ range, and argues that compensation does not hide a dysfunction, because
 - **Di Paolo (2005, [LIT-1017](../literature.d/LIT-1017.md)).** The precarious region is where Di Paolo's
   adaptivity acts. This account turns his graded inner norm into a field
   that a part can be judged against.
-
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. No normative field has been computed for a model richer than the paper's
-one-variable toy (several traits, one regulatory, a regime switch), so the
-classification test in `promote_when` has not been run.
-[CLAIM-368](../claims.d/CLAIM-368.md) now cites this reading as corroboration, not as a ground.
-
-## Note of 2026-11-06: what holds it back
-
-[CLAIM-368](../claims.d/CLAIM-368.md) was revised on 2026-11-04 for vocabulary only ([ADR-070](../decisions.d/ADR-070.md)). No normative field has been computed for a model richer than the paper's one-variable toy, so the classification test of the promote_when is unrun.

@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -60,7 +56,6 @@ grounds:
 ---
 <!-- inactive-ok-file: ARG-146 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
 
-<!-- inactive-ok-file: LIT-2991 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
 
 # CLAIM-814: Reservoir gain does not trade memory for noise
 

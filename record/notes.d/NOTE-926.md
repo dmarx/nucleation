@@ -37,7 +37,6 @@ summary: >-
   (1, …, 1)/√d, and that this vector's moments are at most the Gaussian
   ones.
 ---
-<!-- inactive-ok-file: LIT-1158 — Unavailable; the fly paper, named for what this reading says about it -->
 
 # NOTE-926: Achlioptas — database-friendly random projections
 

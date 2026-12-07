@@ -68,7 +68,6 @@ summary: >-
 bears_on:
 - QUESTION-066
 ---
-<!-- inactive-ok-file: LIT-545 — Unavailable; Bandura, named for the rival side's self-efficacy, not leaned on -->
 <!-- inactive-ok-file: THEORY-054 THEORY-154 — Proposed; a neighbour named in Connections, and the rival account -->
 
 # THEORY-049: Control lowers motivation; competence info raises

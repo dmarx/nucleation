@@ -11,20 +11,9 @@ statement: >-
   as races, are resolved
 version: 3
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Promoted to Active at the owner's go-ahead of 2026-12-07, under
-    ADR-179: the owner's thesis, Proposed only by the old provisional
-    default, with its premises in force; CLAIM-1631 or CLAIM-690 rests on
-    it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

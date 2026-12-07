@@ -11,10 +11,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Siegel's oral history (LIT-1142) read; it
-    dates the line to reshoots but gives no production testimony on why it
-    was added.
+  note: note
 standing: documented
 kind: specimen
 tags:
@@ -36,7 +33,7 @@ reported_in:
 - NOTE-2412
 - NOTE-2411
 ---
-<!-- inactive-ok-file: NOTE-2396 NOTE-2412 NOTE-2411 CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 
 # CASE-100: The "I'm the Juggernaut, bitch!" fan redub
 

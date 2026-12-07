@@ -6,18 +6,9 @@ formerly:
 title: 'Compute Bourrat''s individuality measures on a model of an evolutionary transition'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: carried out on a minimal scaffolding model
-    (CASE-320, CLAIM-884); what remains is listed. Status and
-    stage unchanged.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: high
@@ -39,7 +30,6 @@ summary: >-
   of 2026-11-19.
 ---
 <!-- inactive-ok-file: CASE-320 CLAIM-884 LIT-005 LIT-049 THEORY-607 — new, filed 2026-11-22 from LEAD-167's computation, and the Proposed papers and reading it bears on -->
-<!-- inactive-ok-file: LIT-1940 — Deferred; Black et al.'s own model, named as not reproduced -->
 
 # LEAD-167: Compute Bourrat's individuality measures on a model of an evolutionary transition
 

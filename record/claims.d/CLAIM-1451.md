@@ -16,11 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -58,7 +54,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: ARG-268 CLAIM-472 CLAIM-181 — Proposed; the argument filed beside this claim, and held claims cited -->
-<!-- inactive-ok-file: NOTE-147 NOTE-832 NOTE-1437 LIT-536 LIT-1004 — Skimmed notes and unreached works, cited in the note of 2026-12-02 as the perturbations of the Δ run -->
 
 # CLAIM-1451: A grammar revision can make an inert distinction consequential
 

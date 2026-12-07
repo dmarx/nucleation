@@ -19,8 +19,7 @@ history:
     Edited in place on 2026-11-22 after Newman's review, Clauset,
     Shalizi and Newman, and Broido and Clauset were read: the summary no
     longer calls those works unread, THEORY-2173 replaces LIT-2987
-    in grounds (ARG-172) and THEORY-2172 joins them (ARG-
-    tmpmt4gj). The thesis and status are unchanged.
+    in grounds (ARG-172) and THEORY-2172 joins them (ARG-170). The thesis and status are unchanged.
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -60,9 +59,8 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2202 THEORY-2201 — Proposed or new; readings of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 ARG-172 ARG-170 CLAIM-817 CLAIM-806 — Proposed; the readings of 2026-11-22, their arguments, and neighbouring claims -->
-<!-- inactive-ok-file: LIT-3041 — Deferred; registered and unread -->
 <!-- inactive-ok-file: CLAIM-824 CLAIM-830 THEORY-789 THEORY-2150 ARG-141 CLAIM-795 — Proposed or new; claims and the lead filed with this one, and held readings cited as neighbours -->
-<!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 LIT-3040 LIT-3005 — Proposed, Deferred or Unfetched; the readings of 2026-11-22, the assistant's condition on the spread, Miller's work, and Kesten's, read through neighbours -->
+<!-- inactive-ok-file: THEORY-2176 THEORY-2175 THEORY-2177 CLAIM-857 — Proposed, Deferred or Unfetched; the readings of 2026-11-22, the assistant's condition on the spread, Miller's work, and Kesten's, read through neighbours -->
 
 # CLAIM-803: A power law does not identify its mechanism
 

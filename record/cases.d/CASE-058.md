@@ -38,7 +38,6 @@ summary: >-
 bears_on:
 - QUESTION-076
 ---
-<!-- inactive-ok-file: LIT-780 — Unavailable; Goffman, unread here, named as the source of the footing construct and not leaned on -->
 
 # CASE-058: FactBank and stance-triangle annotation
 

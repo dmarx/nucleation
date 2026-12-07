@@ -17,16 +17,6 @@ history:
     grounds gains THEORY-661, which states the near-decomposability
     result (slow, aggregate dynamics between weakly coupled blocks) this
     claim cites Simon for. The claim is unchanged.
-- version: 3
-  date: '2026-10-19'
-  note: >-
-    Note of 2026-10-19 added, from the exchange on coarse-to-fine
-    processes: three sources of a timescale hierarchy that the claim's
-    "characteristically" runs together. The claim is unchanged.
-- version: 4
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added, from the readings of that day: in turbulence the ordering of time scales is graded and moves with the analyst's cut (THEORY-747), and weak coupling alone does not make an aggregate slower (NOTE-977). The claim is unchanged.
 - version: 5
   date: '2026-10-20'
   note: >-
@@ -35,13 +25,6 @@ history:
   date: '2026-10-20'
   note: >-
     The third point of the note of 2026-10-20 adds that probabilistic slow feature analysis assumes slowness in its prior (NOTE-1015). The claim is unchanged.
-- version: 7
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A16's caution not to mistake
-    second-order for slower is this claim's sharp edge, uncited. The claim
-    is unchanged.
 - version: 8
   date: '2026-10-29'
   note: >-
@@ -51,26 +34,9 @@ history:
     outlast ...': 'because' made slowness what makes them levels,
     which the title denies and CASE-116's arm A refutes. The claim is
     otherwise unchanged. Status Proposed to Active.
-- version: 9
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Flack 2012
-    (NOTE-1351) and Medrano, Friston and Zeidman
-    (NOTE-1383). The claim is unchanged.
-- version: 10
-  date: '2026-11-02'
-  note: >-
-    Note of 2026-11-02 added, from the reading of Yang and Abanin
-    (NOTE-1534): what slowness marks is relative to an environment
-    and a measure of size, and moves with the environment's strength.
-    The claim is unchanged.
 - version: 11
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §3.1 and
-    §3.2 use it as a step: levels are slower, and slowness alone does not
-    establish identity. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -111,9 +77,7 @@ works:
 ---
 <!-- inactive-ok-file: THEORY-2301 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-747 — Proposed; the measured memory length cited for the graded ordering, open -->
-<!-- inactive-ok-file: LIT-1252 — Deferred; works registered unread, cited as open, nothing here rests on them -->
 <!-- inactive-ok-file: CLAIM-157 CLAIM-327 THEORY-571 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-923 — Unavailable; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # CLAIM-331: Levels have a temporal facet
 
 ## The claim

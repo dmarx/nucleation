@@ -30,8 +30,6 @@ summary: >-
   orderings; refined functionings. A stand-in for Commodities and
   Capabilities ([LIT-2583](../literature.d/LIT-2583.md)).
 ---
-<!-- inactive-ok-file: LIT-2583 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
-<!-- inactive-ok-file: NOTE-1925 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1845: Living standard is capabilities, not opulence
 

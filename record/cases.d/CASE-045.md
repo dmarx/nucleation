@@ -24,9 +24,7 @@ history:
     shows causal decoupling, beyond the lead driving the follow.
 - version: 4
   date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: an external study meets part of this
-    design's aim. The proposal is unchanged.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:
@@ -47,7 +45,6 @@ summary: >-
   the dance and not after, whether it compensates under a perturbation,
   and whether the coupling runs both ways.
 ---
-<!-- inactive-ok-file: LIT-902 — Unavailable, unread; the source of the compensation test the design borrows, not leaned on -->
 <!-- inactive-ok-file: CLAIM-157 CLAIM-167 — Proposed; the claim the study would test and the reply that rereads its direction measurement -->
 <!-- inactive-ok-file: CLAIM-173 — Rejected; cited as the objection the measurement was first designed for -->
 

@@ -33,8 +33,7 @@ summary: >-
   criterion as a theorem of spin models ([ARG-200](../arguments.d/ARG-200.md)). Proposed until
   the originals are read.
 ---
-<!-- inactive-ok-file: NOTE-2290 ARG-200 — Skimmed or new; this reading and the argument it joins -->
-<!-- inactive-ok-file: LIT-2985 — Unavailable or Deferred; Mermin and Wagner, and Cassi -->
+<!-- inactive-ok-file: ARG-200 — Skimmed or new; this reading and the argument it joins -->
 <!-- inactive-ok-file: CLAIM-842 — Proposed -->
 
 # THEORY-2194: No magnetic order in D ≤ 2 Heisenberg models

@@ -44,7 +44,6 @@ summary: >-
 bears_on:
 - QUESTION-113
 ---
-<!-- inactive-ok-file: LIT-1081 — Unavailable; the rival account, cited as unread -->
 
 # THEORY-358: Conjunction search is serial, feature search not
 

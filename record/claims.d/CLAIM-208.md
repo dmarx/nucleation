@@ -20,10 +20,7 @@ history:
     loose bound fails, so it can fail as stated and is unchanged.
 - version: 3
   date: '2026-11-11'
-  note: >-
-    A dated note gives CLAIM-078's and CLAIM-059's defeat conditions as
-    restated after the concession of 2026-10-10; the body quotes them as
-    they stood before it. No other change.
+  note: note
 role: counter
 warrant: demonstrated
 tags:

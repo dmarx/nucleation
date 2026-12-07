@@ -6,14 +6,6 @@ formerly:
 title: 'When an organized whole''s operative course moves apart from what its members intend, what channels from the members keep that course correctable, and is losing them the loss of the whole''s capacity to transform its own organization?'
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A23 named as its most important
-    unresolved choice whether maintaining legibility is constitutive of
-    self-governance, which is this question's second half asked of
-    recognition; no answer is added. The question is unchanged.
 - version: 3
   date: '2026-12-02'
   note: >-

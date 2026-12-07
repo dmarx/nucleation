@@ -30,7 +30,6 @@ summary: >-
   [CLAIM-675](../claims.d/CLAIM-675.md).
 ---
 <!-- inactive-ok-file: THEORY-1859 — filed from the stand-ins of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1927 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1841: Technical codes embody dominant groups' values
 

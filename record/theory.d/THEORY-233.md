@@ -11,18 +11,6 @@ statement: >-
   the other with a dimension-free constant
 version: 3
 history:
-- version: 2
-  date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-233.yaml,
-    batch 007). The promote_when asked for a close reading of App. A.3. It
-    is met instead by a direct derivation of the envelope (eq. 24) and of
-    eqs. 27–28, written out below and in the decision file. The owner's rule of 2026-10-19 (ADR-047): a checked step-by-step re-derivation recorded in the decision file meets a promote_when that asks for a proof the record does not hold, and the THEORY is promoted. Its
-    second clause, a measurement on trained networks of how far CKA and NBS
-    disagree, tests something the THEORY does not claim. It moves unchanged
-    to QUESTION-140. The promote_when is removed. The claim is
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -16,11 +16,7 @@ kind: proposed-study
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries flourishing-and-meaning as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 tags:
 - altruism
 - self
@@ -59,7 +55,7 @@ summary: >-
   Not run. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2212 LIT-3083 LIT-3084 — new; the reading and works registered by the LEAD-062 search -->
+<!-- inactive-ok-file: THEORY-2212 — new; the reading and works registered by the LEAD-062 search -->
 <!-- inactive-ok-file: CLAIM-491 — Proposed; the owner's thesis the design tests -->
 
 # CASE-323: Giving to a group's cause and its future fund

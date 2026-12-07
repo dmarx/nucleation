@@ -21,11 +21,7 @@ history:
     fill that the metric is a valuation metric; checked with python3 -I.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): proof checked (distributivity, the valuation
-    identity, the basic theorem of formal concept analysis); premise
-    CLAIM-1167 promoted in the same change.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

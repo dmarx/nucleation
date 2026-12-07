@@ -1,6 +1,14 @@
 ---
 number: 431
 status: Proposed
+status_note: >-
+  On 2026-10-30: The objection's own second answer is unmet: the record
+  does not call a person's installed remorse prudence because of its
+  origin, and nothing in the record says what about a corporation,
+  unlike a person, keeps an installed concern answerable to the end it
+  was installed for. Its first answer, whether corporations keep
+  weighing others' harms once the external sanction is lifted, is a test
+  nobody has run.
 formerly:
 - CLAIM-tmp4d358
 title: 'Corporate remorse cannot be told from prudence'
@@ -36,8 +44,7 @@ history:
     was checked for a root question (2026-11-10). No other change.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+  note: note
 role: counter
 warrant: interpretive
 tags:
@@ -69,11 +76,9 @@ summary: >-
 answers:
 - QUESTION-265
 ---
-<!-- inactive-ok-file: NOTE-2392 — new, Proposed or Skimmed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 
 <!-- inactive-ok-file: CLAIM-432 — Proposed; the claims and reading this objection argues from or against, cited as open -->
-<!-- inactive-ok-file: LIT-1432 — Unavailable, no lawful full text; its abstract's "as if", not leaned on as read -->
 
 # CLAIM-431: Corporate remorse cannot be told from prudence
 
@@ -135,15 +140,6 @@ Three things, any of which would do.
    so a person's remorse is told from its display by what the record of
    their conduct and statements shows. If a corporation's record can show
    the same difference, the distinction is drawable for it too.
-
-## Note of 2026-10-30: what holds it back
-
-The objection's own second answer is unmet: the record does not call
-a person's installed remorse prudence because of its origin, and
-nothing in the record says what about a corporation, unlike a person,
-keeps an installed concern answerable to the end it was installed
-for. Its first answer, whether corporations keep weighing others'
-harms once the external sanction is lifted, is a test nobody has run.
 
 ## Note of 2026-11-22: Mulgan, read
 

@@ -58,7 +58,6 @@ corroborates:
 bears_on:
 - QUESTION-427
 ---
-<!-- inactive-ok-file: LIT-2146 — Unavailable; cited from the reading of Brown et al. (2019) as open -->
 
 # THEORY-1482: Kirtland's warbler stays conservation-reliant
 

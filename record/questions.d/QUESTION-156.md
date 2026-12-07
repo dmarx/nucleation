@@ -29,7 +29,6 @@ summary: >-
   Bruza's ([LIT-316](../literature.d/LIT-316.md), unavailable) and Franco's among them, has not been
   read.
 ---
-<!-- inactive-ok-file: LIT-316 — Unavailable; named as one of the models an answer would read, not leaned on -->
 
 # QUESTION-156: Which published models of concept combination reproduce overextension by dropping conjunction-as-meet, and which by dropping an order-preserving membership weight?
 

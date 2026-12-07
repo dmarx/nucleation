@@ -13,10 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Merton read (NOTE-1409); he names
-    both routes the case joins, the self-fulfilling prophecy and moral
-    alchemy, and does not join them. The case is unchanged.
+  note: note
 standing: fictional
 kind: thought-experiment
 tags:
@@ -38,7 +35,6 @@ summary: >-
   judgement without the answer being read as evidence for it.
 ---
 <!-- inactive-ok-file: CASE-222 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-1394 — Proposed, Deferred or Unavailable; claims, terms and works cited as open or unread, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CLAIM-415 CLAIM-425 — Proposed; claims, cases and terms cited as open, nothing here rests on their being settled -->
 
 # CASE-142: The label confirmed by resistance

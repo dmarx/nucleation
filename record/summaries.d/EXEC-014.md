@@ -9,10 +9,7 @@ date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Set Current at the owner's word of 2026-12-02: "set the execs
-    current". Promoted the same day from the line's workshop summary,
-    written from its line view (ADR-162). The text is unchanged.
+  note: status
 tags:
 - society-and-governance
 - ethics
@@ -29,7 +26,6 @@ bears_on:
 - QUESTION-532
 ---
 <!-- inactive-ok-file: CASE-257 TERM-124 ARG-109 CLAIM-728 CLAIM-670 CLAIM-747 CLAIM-707 CLAIM-960 CLAIM-959 CLAIM-876 CLAIM-877 CASE-436 CLAIM-1287 CLAIM-1443 CLAIM-1398 ARG-264 TERM-181 CLAIM-1331 CLAIM-1358 DISTINCTION-001 CLAIM-1393 TERM-129 CLAIM-730 CLAIM-978 CLAIM-979 CLAIM-1377 CLAIM-1364 TERM-122 CLAIM-1436 CLAIM-1409 CLAIM-1438 CLAIM-1476 CLAIM-1570 CLAIM-1276 CLAIM-1449 — Proposed; entries the summary reports, cited where it reports them -->
-<!-- inactive-ok-file: LEAD-110 — Done; a lead whose work the summary reports -->
 <!-- inactive-ok-file: ARG-099 — Rejected; arguments the summary reports as rejected -->
 
 # EXEC-014: Wholes, parts and dependence

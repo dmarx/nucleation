@@ -31,8 +31,6 @@ summary: >-
   inequality. Secondary harms include lost epistemic confidence and the
   social construction of identity.
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; the book, read only through its précis, whose final chapter this paper is drawn from -->
-<!-- inactive-ok-file: NOTE-832 — Skimmed; the reading of the précis -->
 <!-- inactive-ok-file: THEORY-317 THEORY-326 — Proposed; the account from the précis and the account filed from this reading -->
 
 # NOTE-859: Fricker — Powerlessness and Social Interpretation

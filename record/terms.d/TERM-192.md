@@ -1,6 +1,13 @@
 ---
 number: 192
 status: Proposed
+status_note: >-
+  On 2026-11-29: Its definition carries CLAIM-1471's thesis, that affect
+  is not inherited across levels ("each transition between levels is a
+  fresh question of constitution"), and that claim is not held. Its one
+  user, CLAIM-1467, writes "composite affect" rather than this term. It
+  goes Active when CLAIM-1471 does and CLAIM-1467 names the term at its
+  point of use.
 formerly:
 - TERM-tmpu7s9n
 title: 'compositional affect'
@@ -72,12 +79,3 @@ contingent on the organization of the receiving level."
 - **A strict hierarchy is not assumed.** A9's figure caption: "Actual
   perspectives may overlap or cross organizational boundaries, rather than
   forming a strict hierarchy."
-
-## Note of 2026-11-29: what holds it back
-
-Its definition carries [CLAIM-1471](../claims.d/CLAIM-1471.md)'s thesis, that affect is not
-inherited across levels ("each transition between levels is a fresh
-question of constitution"), and that claim is not held. Its one user,
-[CLAIM-1467](../claims.d/CLAIM-1467.md), writes "composite affect" rather than this term. It
-goes Active when [CLAIM-1471](../claims.d/CLAIM-1471.md) does and [CLAIM-1467](../claims.d/CLAIM-1467.md) names the term
-at its point of use.

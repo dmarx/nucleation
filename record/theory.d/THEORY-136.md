@@ -70,7 +70,6 @@ bounds:
 - CLAIM-521
 - CLAIM-626
 ---
-<!-- inactive-ok-file: LIT-720 — Unavailable, unread; the 2001 Nature paper, named as what the 2003 review restates -->
 <!-- inactive-ok-file: THEORY-128 — Proposed; the reef-recovery account, named for the Hughes case -->
 
 # THEORY-136: Abrupt change doesn't show alternative states

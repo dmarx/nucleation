@@ -6,12 +6,6 @@ formerly:
 title: 'Can an empirical model that genuinely fails to glue, under a specified cover and correspondence between its contexts, take part in one phenomenally unified process, given that a unified experience can contain conflicting interpretations or demands and that such conflicts are not by themselves gluing obstructions?'
 version: 7
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from U8–U9 of the same exchange: a candidate
-    answer, and the record's constraints on any sheaf model of it. The
-    question is unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -23,28 +17,6 @@ history:
     correspondence, and phenomenal unity, and asks whether the second can take
     part in the third. The frustration complex is kept, with a caution that
     infeasible demands and failure of global sections are different things.
-- version: 4
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the readings of that day: what
-    Lee-Youngzie et al. formalize, and a candidate case of kind (2). Isaac is
-    Unavailable. The question is unchanged.
-- version: 5
-  date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: its dynamical structure is material for kind (1), not
-    kind (2). The Note of 2026-10-22 said Isaac could not be reached and was
-    Unavailable; that sentence now points to the new note, and LIT-1361 is
-    dropped from the inactive-ok comment, as it is now Active. The question
-    is unchanged.
-- version: 6
-  date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): his minimal case lacks
-    phenomenal oneness and local contexts, so it is neither kind (1)
-    nor kind (2). The question is unchanged.
 - version: 7
   date: '2026-12-02'
   note: >-

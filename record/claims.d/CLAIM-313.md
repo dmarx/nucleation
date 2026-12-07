@@ -14,16 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/CLAIM-313.yaml,
-    batch 002, ADR-047). The core needs no theorem: an item stored in several
-    bins is in several partitions. THEORY-388 and THEORY-372, both Active,
-    are cited only for the costed case, and no objection to this claim is
-    filed. The lower-bound sentence now says what THEORY-372 says: list-of-
-    points structures, on random instances with d = ω(log n), a bound the
-    paper calls conditional. CLAIM-310, which this counter opposed, takes the
-    one-copy condition in the same change.
+  note: status
 role: counter
 warrant: demonstrated
 tags:

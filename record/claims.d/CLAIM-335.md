@@ -17,14 +17,6 @@ history:
   date: '2026-10-17'
   note: >-
     The robustness sentence extends to Ince's I_ccs (NOTE-968): both examples have the same values under a fourth measure. The claim is unchanged.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A6 and A7 called THEORY-820's
-    three-bit chain synergistic without this claim; there the synergy is in
-    the target's components, the dual of this claim's arrangement. The claim
-    is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

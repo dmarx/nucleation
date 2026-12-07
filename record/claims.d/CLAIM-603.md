@@ -1,6 +1,20 @@
 ---
 number: 603
 status: Proposed
+status_note: >-
+  On 2026-11-06: Two holds stand. First, the title states the favoured
+  loss generally, though the counterpoint readings it records
+  (NOTE-1685, NOTE-1684, NOTE-1669) find no such response in poor
+  households. The title should be narrowed to the organizational case it
+  concedes. Second, Moore's thesis (THEORY-1459) is not held. The third
+  hold, that its Samaritan's-dilemma ground was read only in part, is
+  met. THEORY-1480 is now Active on a reading of every part of the
+  report its title uses (NOTE-1647). That reading supports the claim's
+  one-way supply set from outside: a recipient turns to another donor
+  when one threatens to withdraw ("Bad Samaritans drive the good ones
+  out of the market", p. 74), and Gardner and Waller find donors "stuck
+  ... in partial success equilibria with their attendant aid dependency"
+  (Appendix B, p. 326).
 formerly:
 - CLAIM-tmpqa0qu
 title: 'The supply, not the loss, decides dependency'
@@ -26,19 +40,6 @@ history:
     The syntheses this pointed at returned to CLAIM at the decision that
     a SYNTHESIS is an account (ADR-084), so `corroborates` names
     CLAIM-600 for SYNTHESIS-010. No other change.
-- version: 4
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: distributed-agency,
-    since it bears on QUESTION-277. No other change.
-- version: 5
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -54,12 +55,6 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §12.4. No other change.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 2 abstract; Article 9 abstract (ADR-
-    tmpenzcn). No change of title or status.
 - version: 9
   date: '2026-11-26'
   note: >-
@@ -135,7 +130,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: THEORY-2224 — Proposed; the reading of the 10 Principles, 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1658 THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
+<!-- inactive-ok-file: THEORY-1351 — Skimmed, Proposed or Unavailable; readings cited as open -->
 
 # CLAIM-603: The supply, not the loss, decides dependency
 
@@ -292,21 +287,6 @@ Supports. In Knack's estimates ([NOTE-1707](../notes.d/NOTE-1707.md)), aid's har
 ## Note of 2026-11-05: the readings on assistance and skill
 
 Two qualifications on incentives. Koedinger and Aleven's tutors put a designed cost on asking for help, and some learners game the system anyway ([NOTE-1708](../notes.d/NOTE-1708.md)). Macnamara et al. cite a crossover near 70 % automation accuracy, below which relying on the aid stops paying ([NOTE-1710](../notes.d/NOTE-1710.md)): the favoured loss depends on how reliable the supply is. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Two holds stand. First, the title states the favoured loss generally,
-though the counterpoint readings it records ([NOTE-1685](../notes.d/NOTE-1685.md), [NOTE-1684](../notes.d/NOTE-1684.md),
-[NOTE-1669](../notes.d/NOTE-1669.md)) find no such response in poor households. The title should be
-narrowed to the organizational case it concedes. Second, Moore's thesis
-([THEORY-1459](../theory.d/THEORY-1459.md)) is not held. The third hold, that its Samaritan's-dilemma
-ground was read only in part, is met. [THEORY-1480](../theory.d/THEORY-1480.md) is now Active on a
-reading of every part of the report its title uses ([NOTE-1647](../notes.d/NOTE-1647.md)). That
-reading supports the claim's one-way supply set from outside: a recipient
-turns to another donor when one threatens to withdraw ("Bad Samaritans
-drive the good ones out of the market", p. 74), and Gardner and Waller
-find donors "stuck ... in partial success equilibria with their attendant
-aid dependency" (Appendix B, p. 326).
 
 ## Note of 2026-11-12: Strand and Burke (2012), Polydnaviruses as Symbionts and Gene Delivery Systems, read
 

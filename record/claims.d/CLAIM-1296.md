@@ -7,12 +7,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    13". It is a premise of entries a manuscript's argument works in, and
-    the review of the premises found nothing on the record against holding
-    it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -53,8 +48,7 @@ statement: >-
   consequential when monitoring cheapens its exercise
 summary: >-
   A42 §§2–3 and 10–12 of the exchange "Memes, Contracts, and Systemic
-  Normativity" (ChatGPT, 2026-11-24), answering the owner's U27 (CLAIM-
-  tmp9xge5). It names a legibility-mediated control surface, "the set of
+  Normativity" (ChatGPT, 2026-11-24), answering the owner's U27 (CLAIM-1251). It names a legibility-mediated control surface, "the set of
   distinctions about a process that another process can use to make
   consequential interventions upon it", and argues that investments in
   observability "amortize the cost of cooperation and the cost of coercion".
@@ -65,7 +59,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: LIT-3199 — Proposed or Deferred; the owner's thesis, the held parts and Carpenter, registered unread -->
 
 # CLAIM-1296: Legibility cheapens coercion too
 

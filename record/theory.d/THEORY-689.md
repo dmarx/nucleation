@@ -28,7 +28,6 @@ summary: >-
   assertion or labelled hypothesis.
 ---
 <!-- inactive-ok-file: THEORY-043 THEORY-056 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-429 — Unavailable; a related work named by the reading, not leaned on for its content -->
 
 # THEORY-689: Layered FSMs control a robot without a model
 

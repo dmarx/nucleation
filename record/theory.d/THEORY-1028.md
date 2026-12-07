@@ -24,11 +24,7 @@ history:
     curves causally, generally and purely, is THEORY-1022, Proposed.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: the later article that "What this does not say"
-    calls not read, Curve Circuits, was registered and read on 2026-10-27
-    (LIT-1629); how the units are computed is now THEORY-1038. Title
-    and status unchanged.
+  note: note
 tags:
 - representation-learning
 date: '2026-10-27'

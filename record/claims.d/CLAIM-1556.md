@@ -56,7 +56,7 @@ summary: >-
   (ChatGPT, in the exchange "Hyper Palatable Foods Explained"); adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-276 LIT-3351 — Proposed or Deferred; filed from the same exchange, and the held claim it gives a mechanism for -->
+<!-- inactive-ok-file: CLAIM-276 — Proposed or Deferred; filed from the same exchange, and the held claim it gives a mechanism for -->
 
 # CLAIM-1556: An interpretation's evidential, motivational, governance and reproductive fitness can diverge
 

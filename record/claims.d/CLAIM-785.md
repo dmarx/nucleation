@@ -18,9 +18,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note: the claim carried by analogy to regulation, from the
-    exchange 'Explain First Contact RL' (2026-11-22). No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

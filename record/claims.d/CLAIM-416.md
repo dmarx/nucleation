@@ -12,12 +12,6 @@ statement: >-
   change what later success shows
 version: 5
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after the readings: documented instances
-    from Penglase, Rogers and Abbott, and Sewell's general mechanism.
-    The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -35,12 +29,7 @@ history:
     on 2026-10-22. The claim is unchanged.
 - version: 5
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries organization-of-perspective as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

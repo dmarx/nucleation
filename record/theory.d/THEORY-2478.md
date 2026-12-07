@@ -35,7 +35,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3559 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2478: A glider's self-producing network of processes and its boundary can be made precise
 

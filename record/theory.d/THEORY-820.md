@@ -29,13 +29,7 @@ history:
     numerically.
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A7, A12, A14, A16 and A17 restated
-    the refinement counterexample as a Blackwell corollary and explained it:
-    closure's target is the description's own future, which refinement
-    changes (CLAIM-409); the meet/join convention is fixed in
-    TERM-068. The reading is unchanged.
+  note: note
 tags:
 - complex-systems
 - information-theory

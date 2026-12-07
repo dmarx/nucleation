@@ -17,17 +17,6 @@ history:
     THEORY-419 now states, from the skim of LIT-894, the surgery
     this claim relies on: do() replaces a variable's own equation and
     leaves the rest. It is added to the grounds. The claim is unchanged.
-- version: 3
-  date: '2026-10-28'
-  note: >-
-    Promoted to Active at the status review of 2026-10-28 (ADR-057). Its
-    grounds, THEORY-419 and THEORY-138, are Active; nothing objects to
-    it; nothing in the record meets its defeated_if. CLAIM-127 moves
-    from rests_on to complements only: this claim needs that do(I) and
-    do(S) act on different variables, which Pearl and Woodward ground
-    directly, not CLAIM-127's open proposal to index the empirical
-    model by intervention. It now answers QUESTION-296, split from
-    QUESTION-030, whose remaining halves it bears on.
 - version: 4
   date: '2026-10-28'
   note: >-
@@ -82,7 +71,6 @@ summary: >-
   study every manipulation is a do(I).
 ---
 <!-- inactive-ok-file: CLAIM-220 — Proposed; cited beside this claim, not as a premise -->
-<!-- inactive-ok-file: NOTE-696 — Skimmed; the reading of four excerpts of Pearl, cited as a partial reading, which it is -->
 <!-- inactive-ok-file: CLAIM-127 — Proposed; open, cited beside this claim, not as premises -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
 <!-- inactive-ok-file: CLAIM-151 — Proposed; the constitution thesis this claim complements, cited as open -->

@@ -35,7 +35,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3592 — Deferred; the unread source of the expected account -->
 
 # THEORY-2516: Confidence bands cannot in general be both honest over a range of smoothness classes and adaptive in width to the unknown smoothness
 

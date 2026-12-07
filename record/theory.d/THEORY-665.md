@@ -1,6 +1,16 @@
 ---
 number: 665
 status: Proposed
+status_note: >-
+  On 2026-10-29: Not read in full. NOTE-622 is a skim of the Preface and
+  chapter 3. Chapters 1–2, 4 and 8, which hold the arguments for the
+  model and the cases its promote_when names, are unread.
+
+  On 2026-11-06: Chapters 1–2, 4 and 8, which hold the arguments for the
+  model and the cases the promote_when names, are still unread. The
+  author's copy was located on 2026-11-06 and could not be fetched by
+  this client (a TLS failure, and a reset on its Wayback capture;
+  LIT-794), so the obstacle is the client's, not the copy's.
 formerly:
 - THEORY-tmpx81wa
 promote_when: >-
@@ -50,8 +60,6 @@ corroborates:
 - CLAIM-363
 ---
 <!-- inactive-ok-file: THEORY-162 THEORY-444 THEORY-511 — Proposed; neighbouring accounts of context change, meaning and illocution, cited as open -->
-<!-- inactive-ok-file: LIT-106 — Unavailable; Marabini on Brandom, a seeded skim, named and not leaned on -->
-<!-- inactive-ok-file: NOTE-622 — Skimmed; the reading this account rests on, named as a skim -->
 <!-- inactive-ok-file: CLAIM-014 CLAIM-054 — Proposed; open claims this model bears on, cited as open -->
 
 # THEORY-665: Assertion is commitment in deontic scorekeeping
@@ -138,16 +146,3 @@ it are in chapters not read.
 - Marabini ([LIT-106](../literature.d/LIT-106.md), a seeded skim) argues that Brandom's material
   inferences are non-monotonic, so one can grasp a concept while refusing
   its inferences. Not read closely enough to lean on.
-
-## Note of 2026-10-29: what holds it back
-
-Not read in full. [NOTE-622](../notes.d/NOTE-622.md) is a skim of the Preface and chapter 3.
-Chapters 1–2, 4 and 8, which hold the arguments for the model and the
-cases its promote_when names, are unread.
-
-## Note of 2026-11-06: what holds it back
-
-Chapters 1–2, 4 and 8, which hold the arguments for the model and the cases the promote_when names,
-are still unread. The author's copy was located on 2026-11-06 and could not be fetched by this
-client (a TLS failure, and a reset on its Wayback capture; [LIT-794](../literature.d/LIT-794.md)), so the obstacle is the
-client's, not the copy's.

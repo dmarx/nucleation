@@ -1,6 +1,12 @@
 ---
 number: 989
 status: Proposed
+status_note: >-
+  On 2026-10-30: The title states held-out likelihoods that the paper
+  estimated only by the harmonic-mean estimator, which can overestimate
+  and have infinite variance, with no interval given. A re-estimate with
+  a controlled estimator is the missing result. Narrowing to what the
+  paper reports would free nothing, so it is not narrowed (ADR-065 §7).
 formerly:
 - THEORY-tmpi9pkg
 promote_when: >-
@@ -96,11 +102,3 @@ on the estimator is given. One corpus was used.
   corpus, by an estimator that needs replacing. A hierarchy over members'
   activity would need the same test against a flat mixed-membership
   model, with held-out data the inference did not see.
-
-## Note of 2026-10-30: what holds it back
-
-The title states held-out likelihoods that the paper estimated only by the
-harmonic-mean estimator, which can overestimate and have infinite variance,
-with no interval given. A re-estimate with a controlled estimator is the
-missing result. Narrowing to what the paper reports would free nothing, so
-it is not narrowed ([ADR-065](../decisions.d/ADR-065.md) §7).

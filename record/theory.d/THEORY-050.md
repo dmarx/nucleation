@@ -1,6 +1,19 @@
 ---
 number: 50
 status: Proposed
+status_note: >-
+  On 2026-10-30: The record holds none of the three results promote_when
+  names. Stockton et al. (LIT-1844, NOTE-1456) find overall flexibility
+  mediating mental-health outcomes in four of five trials against an
+  active treatment, across several disorders. But only three of their
+  twelve studies checked that the mediator changed first, the measures
+  are mostly self-report and not named in the copy read, and it is not
+  the 2024 meta-analysis (LIT-543) that test (1) names, which stays
+  Unavailable. Morrison et al. (LIT-1870, NOTE-1425) weigh slightly
+  against: an acceptance session lowered discounting while the AAQ-II
+  did not change against a waitlist. The sample was 30 non-clinical
+  students, on the global self-report that promote_when sets aside.
+  CLAIM-349 cites this reading as corroboration, not as a ground.
 formerly:
 - THEORY-tmpdbe64
 promote_when: >-
@@ -53,7 +66,6 @@ bears_on:
 corroborates:
 - CLAIM-349
 ---
-<!-- inactive-ok-file: LIT-543 LIT-551 LIT-549 — Unavailable; the 2024 meta-analysis, the 1996 avoidance paper and the RFT book, named as unread sources of the model or tests of it, none leaned on -->
 <!-- inactive-ok-file: THEORY-048 THEORY-044 — Proposed; the loop account, the implementation account and the account of the self, named as neighbours -->
 
 # THEORY-050: Psychological inflexibility is transdiagnostic
@@ -172,18 +184,3 @@ situations (C6). Both are reasons for Proposed.
   having them. Gross's process model of regulation ([LIT-554](../literature.d/LIT-554.md)) intervenes
   elsewhere, on how an emotion is generated. This account does not take a
   side on emotion theory.
-
-## Note of 2026-10-30: what holds it back
-
-The record holds none of the three results promote_when names. Stockton
-et al. ([LIT-1844](../literature.d/LIT-1844.md), [NOTE-1456](../notes.d/NOTE-1456.md)) find overall flexibility mediating
-mental-health outcomes in four of five trials against an active
-treatment, across several disorders. But only three of their twelve
-studies checked that the mediator changed first, the measures are mostly
-self-report and not named in the copy read, and it is not the 2024
-meta-analysis ([LIT-543](../literature.d/LIT-543.md)) that test (1) names, which stays Unavailable.
-Morrison et al. ([LIT-1870](../literature.d/LIT-1870.md), [NOTE-1425](../notes.d/NOTE-1425.md)) weigh slightly against: an
-acceptance session lowered discounting while the AAQ-II did not change
-against a waitlist. The sample was 30 non-clinical students, on the
-global self-report that promote_when sets aside. [CLAIM-349](../claims.d/CLAIM-349.md) cites this
-reading as corroboration, not as a ground.

@@ -23,11 +23,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - mathematics
 - mathematical-statistics
@@ -44,7 +40,6 @@ summary: >-
   the spiked covariance model ([ARG-135](../arguments.d/ARG-135.md)). Proposed until §3.1 and the
   theorems behind it are confirmed.
 ---
-<!-- inactive-ok-file: NOTE-2246 — Skimmed; the reading this account is filed from -->
 <!-- inactive-ok-file: ARG-135 — Proposed; the entries that use this reading, and the argument of 2026-11-21 -->
 
 # THEORY-2152: Low-rank signal outlies above a fourth-root bar

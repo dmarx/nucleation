@@ -34,11 +34,7 @@ history:
     the paper reports none, and no error bars.
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - information-geometry
 - natural-sciences
@@ -151,16 +147,6 @@ empirical part it leans on. The same paper's diffusion half is
 [THEORY-774](THEORY-774.md), which is proved. On [QUESTION-217](../questions.d/QUESTION-217.md), the contraction order
 here is an order of relevance to the bare couplings along a refinement
 chain of sublattices. It says nothing about acquisition.
-
-## Note of 2026-10-30: what holds it back
-
-The eigenvalues reported as falling by up to six decades come from Monte
-Carlo covariances with no estimate of the estimator's noise floor and no
-per-step error, and the rates are bands the authors drew, read off the
-figure by eye. Whether the lowest groups' decay is signal is a question
-about the study's internal validity ([ADR-065](../decisions.d/ADR-065.md) §7), so the condition stays.
-Nothing rests on this entry, so narrowing it to what Machta et al. report
-would free nothing.
 
 ## Note of 2026-11-21: Transtrum et al. (2015), read
 

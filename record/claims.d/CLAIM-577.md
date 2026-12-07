@@ -22,19 +22,6 @@ history:
     B*(q, q') − r(q), not the term's threshold less the costlier endpoint;
     they now name the one-sided form, the slack from q, which TERM-106
     defines in the same change. The construction is unchanged.
-- version: 3
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-seventh status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). TERM-110 leaves
-    uses: the claim is not stated in it. TERM-110's ratchet effect is an
-    agent's distortion of its performance under a principal that cannot
-    commit, while the organization here does not respond to the rule, and
-    the term itself sets aside "one-way mechanisms with no strategic
-    party"; a sentence under "What it does not say" now says so. Its
-    premises, CLAIM-571 and TERM-106, are Active, no objection is filed,
-    and the construction was re-checked step by step. Nothing in the
-    record meets its defeated_if.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -56,26 +43,9 @@ history:
     condition it needs: a budget rule that does not pin the reserve to the
     holding cost." Carries realizability, QUESTION-373's first line, after
     its own (ADR-085). No other change.
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §9.1
-    states its mechanism, the utilization-matched budget that loses the
-    transition. No other change.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Gains the line governing-possibility (atlas scope 14) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 14. No other
-    change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -238,8 +208,7 @@ cheaper transition architecture. Each acts through a different mechanism.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-Restatement and an objection. A48 §9.1 of the owner's manuscript (ADR-
-tmpsfjxu) restates A36's case of this claim. Its §9.3 redesigned route, with
+Restatement and an objection. A48 §9.1 of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md)) restates A36's case of this claim. Its §9.3 redesigned route, with
 a staging path of peak 2, is lost under this claim's own rule after one
 period unless a reserve is also held, which [CLAIM-1099](CLAIM-1099.md) derives and
 scratch/formal/redesign_reserve_check.py checks.

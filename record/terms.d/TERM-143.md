@@ -41,7 +41,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2161 — Proposed or new; the readings of 2026-11-22 that use the term, and the claim they qualify -->
 <!-- inactive-ok-file: CLAIM-832 — Proposed or new; the senses this term separates and the claim that uses it -->
-<!-- inactive-ok-file: LIT-3047 — Proposed, Deferred or new; the readings of 2026-11-22 (Wang, Wu and Fan; Yang, Steinhardt and Hu; Ansuini and colleagues; Cai and colleagues; Martínez-Sánchez and colleagues), their arguments, and the entries they bear on -->
 
 # TERM-143: bulk
 

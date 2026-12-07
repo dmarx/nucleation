@@ -1,6 +1,14 @@
 ---
 number: 95
 status: Proposed
+status_note: >-
+  On 2026-10-29: Two premises are argued, not settled: that the
+  traveller's colour contents shift with long embedding, and that his
+  phenomenal character stays the same. The record holds no externalist
+  reply (Burge's reply to Block is unread, and none of Harman, Tye,
+  Lycan or Dretske is held), so neither the shift nor the case against
+  Lycan's gradual-shift reply has been tested against the side it
+  attacks.
 formerly:
 - THEORY-tmpdtf2t
 promote_when: >-
@@ -226,12 +234,3 @@ source: this account would stand without it.
   and the short-arm role, the twins' shared internal factor, does not.
   This account asks the functionalist to do for qualia what the two-factor
   theory does for content, and says nobody has.
-
-## Note of 2026-10-29: what holds it back
-
-Two premises are argued, not settled: that the traveller's colour
-contents shift with long embedding, and that his phenomenal character
-stays the same. The record holds no externalist reply (Burge's reply to
-Block is unread, and none of Harman, Tye, Lycan or Dretske is held), so
-neither the shift nor the case against Lycan's gradual-shift reply has
-been tested against the side it attacks.

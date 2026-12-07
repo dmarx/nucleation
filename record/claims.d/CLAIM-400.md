@@ -33,11 +33,6 @@ history:
     only varied κ′ (κ′ = κ′₀ + c r), its effect on authority would be
     4ηs c r m, second order at symmetry, and would move no linear threshold.
     The result is unchanged.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    A dated note added: a slow reduction needs the fast authority dynamics
-    to converge. The claim is unchanged.
 - version: 4
   date: '2026-11-04'
   note: >-

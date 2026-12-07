@@ -34,11 +34,7 @@ history:
     ADR-085. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - complex-systems
 - motivation
@@ -67,7 +63,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-169 — not in force; named in the line-hygiene history note as relation targets -->
-<!-- inactive-ok-file: LIT-2954 LEAD-200 CLAIM-781 — Proposed, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: CLAIM-781 — Proposed, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 <!-- inactive-ok-file: CLAIM-795 CLAIM-840 CLAIM-829 THEORY-2150 — Proposed or new; cited in the note of 2026-11-21 on the exchange "Rich Get Richer Power Laws" -->
 <!-- inactive-ok-file: THEORY-2176 CLAIM-857 — Proposed; the reading of Beck and Cohen and the assistant's condition on the spread, 2026-11-22 -->
 

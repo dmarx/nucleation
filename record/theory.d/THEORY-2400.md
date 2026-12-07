@@ -37,7 +37,7 @@ summary: >-
   work sooner (the owner, 2026-12-02). The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3377 CLAIM-511 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-511 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2400: A robot uncertain of the human's objective has an incentive to allow being switched off, which certainty removes
 
@@ -66,8 +66,7 @@ work, which is unread.
 
 It is the interlocutor of [CLAIM-1641](../claims.d/CLAIM-1641.md) (a corrigible model does not make a
 correctable organization), at the outline's Chapter 16 step 2: the off-
-switch game gives a model a reason to cooperate with correction, and CLAIM-
-tmpl5inv grants that and argues that correction also needs the inadequacy
+switch game gives a model a reason to cooperate with correction, and [CLAIM-1641](../claims.d/CLAIM-1641.md) grants that and argues that correction also needs the inadequacy
 recognized, the change authorized and the intervention available,
 [CLAIM-523](../claims.d/CLAIM-523.md)'s three achievements, none of which the game models. The game
 takes the human with the switch as given; it has no account of who holds the

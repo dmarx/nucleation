@@ -42,7 +42,7 @@ summary: >-
   pasted on 2026-12-05. The wording is the assistant's (Claude, in this
   session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3541 TERM-241 TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
+<!-- inactive-ok-file: TERM-241 TERM-249 — Deferred, Proposed or new; entries this filing cites as open -->
 
 # THEORY-2474: Behaviour may have preceded and shaped the origin of organisms
 

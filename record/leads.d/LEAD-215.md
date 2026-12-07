@@ -6,21 +6,9 @@ formerly:
 title: 'Read the type-theoretic sources for the account of specification, propositions as problems, realizability, refinement types and bidirectional typing, to test the correspondences the record states from memory'
 version: 4
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    A dated note added: Freeman and Pfenning read. The lead's text is
-    unchanged.
-- version: 3
-  date: '2026-11-22'
-  note: >-
-    A dated note added: Davies and Pfenning 2000 read. The lead's text is
-    unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note added: Rondon, Kawaguchi and Jhala read. The lead's text
-    is unchanged.
+  note: note
 stage: underway
 delegation: agent
 urgency: medium
@@ -45,7 +33,7 @@ summary: >-
   the readings on 2026-11-22, one delegated reader per work, each filed in
   its own pull request into staging.
 ---
-<!-- inactive-ok-file: LIT-3213 THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
+<!-- inactive-ok-file: THEORY-2309 ARG-244 — Proposed or Unavailable; the reading of Kleene through van Oosten that the dated note of 2026-11-22 cites -->
 
 <!-- inactive-ok-file: THEORY-2310 ARG-247 CLAIM-1327 — Proposed; the reading of Dunfield and Krishnaswami (2021) and the entries filed from it, or the entries it bears on -->
 <!-- inactive-ok-file: CLAIM-949 — Proposed; the claim this lead tests -->
@@ -165,7 +153,7 @@ one attribution corrected. The other four readings remain. Status and
 stage unchanged.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 ADR-108 — Proposed or Skimmed; filed from this reading, and the decision on running notes -->
+<!-- inactive-ok-file: THEORY-2307 ARG-249 ARG-253 ARG-255 CLAIM-1208 CLAIM-1289 ADR-108 — Proposed or Skimmed; filed from this reading, and the decision on running notes -->
 
 The third item, Martin-Löf (1984), is read, Skimmed: [LIT-3232](../literature.d/LIT-3232.md),
 [NOTE-2419](../notes.d/NOTE-2419.md), [THEORY-2307](../theory.d/THEORY-2307.md), with [ARG-249](../arguments.d/ARG-249.md), [ARG-253](../arguments.d/ARG-253.md),

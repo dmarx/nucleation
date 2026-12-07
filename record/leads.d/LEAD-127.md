@@ -13,11 +13,7 @@ method:
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries flourishing-and-meaning as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 tags:
 - motivation
 - psychometrics
@@ -33,7 +29,6 @@ summary: >-
   Named in [QUESTION-369](../questions.d/QUESTION-369.md). Filed by the backlog audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: THEORY-2214 THEORY-2213 — Proposed; the readings of Martela and Ryan 2019 and 2021, 2026-11-22 -->
-<!-- inactive-ok-file: LIT-1954 LIT-1968 LIT-1980 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-127: Search for evidence that thwarting a candidate basic need causes a functional deficit, and thwarting a matched enhancer does not, under intervention
 

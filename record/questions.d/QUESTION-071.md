@@ -43,21 +43,9 @@ history:
     outline, from two of them quoted in Pereboom's later wordings, and
     what they bear on in part 2. THEORY-328, the argument as filed
     from them, is named. The question stays open.
-- version: 6
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A20 asked this question at the scale
-    of an institution (reflexive control), and A16 and A27 restated part 1
-    as a present-organization indistinguishability argument that is true by
-    stipulation; A27's five things an ownership theory might need are mapped
-    to the record. The question is unchanged.
 - version: 7
   date: '2026-11-17'
-  note: >-
-    A dated note: A5 §4 and A11 §6 of the exchange "Assess Depp Heard
-    Abuse" give four evidential conditions and a warning, as a
-    candidate schema for part of the question. No other change.
+  note: note
 tags:
 - self-governance
 - persuasion-and-influence
@@ -76,11 +64,9 @@ summary: >-
   worked on without reopening the set-aside authenticity line, where
   [CLAIM-016](../claims.d/CLAIM-016.md)'s manipulation defeater sits.
 ---
-<!-- inactive-ok-file: CLAIM-1705 NOTE-823 THEORY-040 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1705 THEORY-040 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: THEORY-1849 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1504 — new or Proposed; readings of 2026-11-03 cited as open -->
 <!-- inactive-ok-file: CLAIM-016 QUESTION-011 — Deferred; named as where the problem sits on the set-aside authenticity line, not leaned on -->
-<!-- inactive-ok-file: LIT-1006 LIT-1003 — Unavailable; readings filed with this question, LIT-1006 read only in part and LIT-1003 not reached -->
 <!-- inactive-ok-file: THEORY-328 — Proposed; the four-case argument filed 2026-10-14 from two surveys, named in a dated note -->
 <!-- inactive-ok-file: THEORY-316 — Proposed; the account filed from the partial reading of LIT-1006, named and not leaned on -->
 <!-- inactive-ok-file: QUESTION-057 — Deferred; cited in the note of 2026-10-21, nothing here rests on it -->

@@ -6,16 +6,9 @@ formerly:
 title: 'Run the robust-governance study: four governance architectures over cooperative, honestly dissenting and adversarial specialists, including an evaluator-capture variant'
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    A dated note added: the lead carried out in reduced form. The lead is otherwise unchanged.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: specified
 delegation: agent
 urgency: medium

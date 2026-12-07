@@ -31,7 +31,6 @@ summary: >-
   Prigogine conceding that "the search for a universal kinetic potential
   has proved to be unsuccessful".
 ---
-<!-- inactive-ok-file: NOTE-418 — Skimmed; the second source is a skim, and the account is stated from the sections it read -->
 <!-- inactive-ok-file: THEORY-072 THEORY-412 THEORY-532 THEORY-671 — Proposed; candidate selection principles and a neighbouring account named for context, nothing here rests on their being settled -->
 
 # THEORY-692: Far from equilibrium, fluctuations can grow

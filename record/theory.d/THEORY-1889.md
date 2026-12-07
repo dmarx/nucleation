@@ -34,7 +34,6 @@ summary: >-
   and 10 were read. The wording is the reader's; adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-2625 NOTE-1983 — Unfetched or Skimmed; the unread original and the skimmed reading -->
 
 # THEORY-1889: Bound states in continuum need zero coupling
 

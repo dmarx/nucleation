@@ -1,6 +1,12 @@
 ---
 number: 1144
 status: Proposed
+status_note: >-
+  On 2026-11-23: Which reading of 'inherent' the owner means is unruled,
+  and is already among the owner's open choices; A38 section 5 tells
+  against the strong reading, and promoting the wording as it stands
+  would assert both. The review leans to the weak one: stabilization and
+  adaptability always bear on each other.
 formerly:
 - CLAIM-tmpntzjo
 title: 'Identity stability and adaptability are in tension'
@@ -10,20 +16,9 @@ statement: >-
   demand depends on the timescale of that demand
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 the
-    abstract and §15 state it, on its weak reading, without naming it as
-    the owner's. No other change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility as well, as proposed in the black-sheep
-    section of the realizability executive summary, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: 'Read strongly, that stabilizing identity always costs adaptability:
@@ -78,13 +73,6 @@ slow modes ([CLAIM-1066](CLAIM-1066.md)).
 Identity over time as transmission of organization: [CLAIM-287](CLAIM-287.md),
 [SYNTHESIS-046](../syntheses.d/SYNTHESIS-046.md). Rate differences that make constraints: [CLAIM-478](CLAIM-478.md).
 Overconsolidation: [CLAIM-758](CLAIM-758.md). Anchors that entrench: [CLAIM-184](CLAIM-184.md).
-
-## Note of 2026-11-23: what holds it back
-
-Which reading of 'inherent' the owner means is unruled, and is already among
-the owner's open choices; A38 section 5 tells against the strong reading,
-and promoting the wording as it stands would assert both. The review leans
-to the weak one: stabilization and adaptability always bear on each other.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 

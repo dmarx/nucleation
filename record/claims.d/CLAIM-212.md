@@ -1,6 +1,14 @@
 ---
 number: 212
 status: Proposed
+status_note: >-
+  On 2026-10-30: The result its defeat condition names is missing: no
+  receivers have been given a report task and a re-performance task on
+  the same renderings, and the line's central cases are not classified
+  as reports or re-performances. CLAIM-461's objection, that
+  compensation also serves report fidelity, is unanswered: the history
+  note of 2026-10-27 names it, but the sentence it targets under "What
+  it does not say" is unchanged.
 formerly:
 - CLAIM-tmp95pjv
 title: 'Report and re-performance are different targets'
@@ -67,7 +75,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-258 — Proposed; open, and cited as the objection this replies to, which stands for re-performance -->
 <!-- inactive-ok-file: CLAIM-091 CLAIM-128 — Proposed; the Blackwell thesis, the compensation claim and the profile claim, cited as open -->
-<!-- inactive-ok-file: LIT-778 — Unavailable; Torgersen, unread here, named and not leaned on -->
 <!-- inactive-ok-file: CLAIM-240 — Proposed; the weighting claim, cited in a dated note as the rival reading of a reception split, open -->
 
 # CLAIM-212: Report and re-performance are different targets
@@ -192,15 +199,6 @@ garbling never helps a decision-maker free to choose any rule. Both hold
 on any outcome spaces, with the proof written out there. [THEORY-156](../theory.d/THEORY-156.md)'s
 general converse, which stays Proposed, is not used. Quotations of
 [THEORY-156](../theory.d/THEORY-156.md) above are of the definitions it states.
-
-## Note of 2026-10-30: what holds it back
-
-The result its defeat condition names is missing: no receivers have been
-given a report task and a re-performance task on the same renderings, and
-the line's central cases are not classified as reports or re-performances.
-[CLAIM-461](CLAIM-461.md)'s objection, that compensation also serves report fidelity, is
-unanswered: the history note of 2026-10-27 names it, but the sentence it
-targets under "What it does not say" is unchanged.
 
 ## Note of 2026-11-19: Carnap, read
 A parallel from Carnap ([NOTE-2110](../notes.d/NOTE-2110.md)), not evidence: an order defined by agreement across every admissible measure, with incomparability where they disagree (§§81–82), as Blackwell's is across decision problems. The claim is unchanged.

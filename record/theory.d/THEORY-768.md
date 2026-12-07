@@ -59,7 +59,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-765 THEORY-769 THEORY-767 — Proposed; filed from the same batch, named -->
 <!-- inactive-ok-file: THEORY-458 — Proposed; accounts this one is compared with, not leaned on -->
-<!-- inactive-ok-file: LIT-1186 — Unavailable; the attempted out-of-body study, named for the line it would need, not leaned on -->
 
 # THEORY-768: Minimal self is whole-body identification
 

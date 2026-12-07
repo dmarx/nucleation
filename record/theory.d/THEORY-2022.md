@@ -45,7 +45,6 @@ summary: >-
   defect's persistence. Skimmed in its NOTE.
 ---
 <!-- inactive-ok-file: CLAIM-606 CLAIM-694 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-2124 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2022: Defects classified by symmetry class and d − D
 

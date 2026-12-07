@@ -32,7 +32,6 @@ summary: >-
   wholly about the end user; a multistakeholder evaluation assesses "the
   quality of recommendations ... across multiple groups of stakeholders".
 ---
-<!-- inactive-ok-file: NOTE-1793 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1708: Evaluate recommenders per stakeholder outcome
 

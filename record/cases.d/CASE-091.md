@@ -12,9 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
+  note: metadata
 standing: stipulated
 kind: proposed-study
 tags:
@@ -33,8 +31,6 @@ summary: >-
   for. Not run.
 ---
 <!-- inactive-ok-file: CLAIM-190 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-2497 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
-<!-- inactive-ok-file: LIT-2272 — Deferred; cited in the note of 2026-11-12 for what each holds, not as settled -->
 <!-- inactive-ok-file: THEORY-1736 THEORY-1737 THEORY-1748 THEORY-1752 THEORY-1780 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-091: A memory ablation for revision

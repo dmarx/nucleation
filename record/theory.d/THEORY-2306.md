@@ -36,7 +36,6 @@ summary: >-
   non-orthogonal. It gives no error bound, does not read the levels as
   spectral bands, and reports conditioning on one example.
 ---
-<!-- inactive-ok-file: NOTE-2414 LIT-3195 — new, Unfetched and new; the reading, the report it stands in for, and the bound filed by the lead run of 2026-11-23 -->
 
 # THEORY-2306: Diffusion wavelets extend to directed graphs
 

@@ -43,7 +43,6 @@ summary: >-
   "Branch · Branch · Propose Executive Summaries"); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3309 — Deferred; the one alignment-side work of A85's on the record -->
 
 # CLAIM-1630: The institutional turn is already under way in alignment research
 

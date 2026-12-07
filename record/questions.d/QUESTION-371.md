@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note: the industrial counterpart filed as a question of its
-    own, from the exchange 'Explain First Contact RL' (2026-11-22). No
-    other change.
+  note: note
 tags:
 - society-and-governance
 - ethics
@@ -27,7 +24,6 @@ summary: >-
   A stabilizing mechanism makes each type limit itself more than it
   limits others, which is what lets a type recover from rarity.
 ---
-<!-- inactive-ok-file: LIT-1219 — Proposed or Unavailable; the claim that raises the question and Chesson's distinction, cited unread -->
 
 # QUESTION-371: Can a moral norm work among cooperating groups as a stabilizing mechanism does in coexistence theory, limiting a dominant group more than it limits its rivals so that a group reduced to rarity can increase again; and is that what separates norms that keep several groups in being from norms that serve only one group's internal cooperation?
 

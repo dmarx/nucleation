@@ -30,7 +30,6 @@ summary: >-
   gives under [ADR-172](../decisions.d/ADR-172.md). The wording of the plan is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-3398 — Proposed, Unavailable or Deferred; entries this lead cites as open -->
 
 # LEAD-395: Read the literature on vulnerability-based obligation and on reasonable reliance, assurance and legitimate expectations, for the ground of an owed reliance
 

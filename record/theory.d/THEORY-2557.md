@@ -42,7 +42,7 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3628 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2557: What evolution selects for depends on an ecosystem's rules: where encapsulation forbids theft, as in markets and designed computational systems, entities prosper by serving others
 

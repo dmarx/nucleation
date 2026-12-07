@@ -12,16 +12,6 @@ statement: >-
   lost judgement from a lost channel
 version: 3
 history:
-- version: 2
-  date: '2026-10-30'
-  note: >-
-    Promoted at the nineteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its one ground,
-    CASE-107, is Active and states the asymmetry. Nothing objects to it,
-    and nothing in the record meets its defeated_if: the command-
-    following studies the case reads answer through imagined action, a
-    channel the patient drives, and by their authors' own account their
-    null results cannot be interpreted. The claim is unchanged.
 - version: 3
   date: '2026-12-02'
   note: >-

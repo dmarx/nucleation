@@ -119,7 +119,6 @@ summary: >-
 <!-- inactive-ok-file: ARG-052 ARG-071 — Rejected; a component, the verdict on a reading, and a rejected inference a component records -->
 <!-- inactive-ok-file: TERM-053 CLAIM-427 — Superseded; named only as members name them, TERM-053 by ADR-070 and CLAIM-427 by ARG-025 -->
 <!-- inactive-ok-file: SYNTHESIS-008 — Superseded by CLAIM-631 (ADR-084); named as CLAIM-631's former code -->
-<!-- inactive-ok-file: QUESTION-295 — Answered; the split-off first part of QUESTION-083 -->
 
 # SYNTHESIS-051: Frustration is ordinal; relief enlarges it
 

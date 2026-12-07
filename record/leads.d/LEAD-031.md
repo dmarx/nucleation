@@ -24,7 +24,6 @@ summary: >-
   Named in the curation entry of 2026-11-15 (221646). Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-2246 LIT-2543 LIT-2545 LIT-2714 — Deferred, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-031: Read the works on obligation and repair
 

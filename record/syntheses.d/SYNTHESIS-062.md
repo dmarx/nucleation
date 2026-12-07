@@ -92,7 +92,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-052 CLAIM-127 CLAIM-336 CLAIM-337 CLAIM-338 CLAIM-620 CLAIM-151 CLAIM-009 CLAIM-005 CLAIM-091 CLAIM-117 CLAIM-037 CLAIM-220 CLAIM-298 CLAIM-286 CLAIM-627 CLAIM-447 ARG-065 CASE-222 CASE-226 SYNTHESIS-025 SYNTHESIS-036 SYNTHESIS-041 — Proposed; components and citations, with their standing -->
 <!-- inactive-ok-file: CLAIM-073 ARG-002 ARG-012 — Rejected; components kept as the history the part answers -->
 <!-- inactive-ok-file: CLAIM-109 SYNTHESIS-011 SYNTHESIS-005 — Superseded; cited as history, not integrated -->
-<!-- inactive-ok-file: QUESTION-296 — Answered; a component, the part of QUESTION-030 that CLAIM-130 settles -->
 <!-- inactive-ok-file: CLAIM-111 — Proposed; cited with its standing -->
 
 # SYNTHESIS-062: Frames act on interpreters, judgements act back

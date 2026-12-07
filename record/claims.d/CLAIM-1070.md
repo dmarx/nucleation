@@ -15,27 +15,9 @@ statement: >-
   spectrum without losing the conditions for viable organization
 version: 4
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §1 and
-    §15 state it: the spectrum and the capacity to transform it as objects
-    of governance. No other change.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility as well, as proposed in the black-sheep
-    section of the realizability executive summary, rechecked and
-    checked against ADR-085. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: An organization that meets every declared demand across timescales
@@ -69,7 +51,6 @@ works:
 - governance-of-possibility
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: ADR-144 — Proposed, Rejected or new; entries this filing cites as open -->
 
 <!-- inactive-ok-file: CLAIM-711 TERM-167 — Proposed; cited in this filing of 2026-11-23 (third share) -->
 
@@ -117,8 +98,7 @@ governance.
 
 ## Note of 2026-11-23: the manuscript governance-of-possibility
 
-Restatement. The central formulation of the owner's manuscript (ADR-
-tmpsfjxu, A48 §15), "adaptive governance as the maintained viability of a
+Restatement. The central formulation of the owner's manuscript ([ADR-144](../decisions.d/ADR-144.md), A48 §15), "adaptive governance as the maintained viability of a
 demand-appropriate temporal response repertoire", restates this claim with
 [CLAIM-1066](CLAIM-1066.md) and [TERM-167](../terms.d/TERM-167.md)'s second-order kernel,
 adding only "justified" demands. Audited ([ADR-075](../decisions.d/ADR-075.md)): no separating case,

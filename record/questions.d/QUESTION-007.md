@@ -8,13 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A27 reached the same endpoint as A25
-    of 2026-10-17: reciprocal governance explains how obligations become
-    recognizable, and equal standing must enter as a normative premise; one
-    new point is a condition on participation (CLAIM-403). The question
-    is unchanged.
+  note: note
 tags:
 - ethics
 - social-ontology
@@ -25,7 +19,6 @@ summary: >-
   all, gives it downward from an agent to its constituents, and not
   sideways between peers. Set aside with the authenticity line.
 ---
-<!-- inactive-ok-file: LIT-1904 — Unavailable; Lapoujade, the source of the parent's 'lesser existences', unread -->
 <!-- inactive-ok-file: CLAIM-016 CLAIM-096 CLAIM-104 — Deferred; set aside, and cited to say what was set aside with it -->
 <!-- inactive-ok-file: THEORY-151 THEORY-414 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 

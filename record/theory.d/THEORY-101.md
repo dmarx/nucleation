@@ -1,6 +1,20 @@
 ---
 number: 101
 status: Proposed
+status_note: >-
+  On 2026-10-29: The thesis is argued in Veit 2023, which the record has
+  not read; the reply read in NOTE-187 presupposes it. Beyond the
+  reading, the comparative result its promote_when names, motivational
+  trade-offs appearing where and only where other marks of felt valence
+  appear and among the earliest of them, is not in the record. LIT-1466
+  gives one species at one cost, which cannot show where trade-offs
+  begin.
+
+  On 2026-11-29: Veit 2023, where the thesis is argued, is unread;
+  NOTE-187 reads only the reply, which presupposes it. The record holds
+  no comparative result placing motivational trade-offs where, and only
+  where, other marks of felt valence appear; LIT-1466 gives one species
+  at one cost.
 formerly:
 - THEORY-tmpsf9qk
 promote_when: >-
@@ -205,16 +219,3 @@ goes through; a graded override has none, and in that form it does not.
 [CLAIM-435](../claims.d/CLAIM-435.md) recasts the rivalry as one question, whether the earliest
 trade-off curves are continuous, and if not, which form the override
 takes. The statement is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-The thesis is argued in Veit 2023, which the record has not read; the reply
-read in [NOTE-187](../notes.d/NOTE-187.md) presupposes it. Beyond the reading, the comparative result
-its promote_when names, motivational trade-offs appearing where and only
-where other marks of felt valence appear and among the earliest of them, is
-not in the record. [LIT-1466](../literature.d/LIT-1466.md) gives one species at one cost, which cannot
-show where trade-offs begin.
-
-## Note of 2026-11-29: what holds it back
-
-Veit 2023, where the thesis is argued, is unread; [NOTE-187](../notes.d/NOTE-187.md) reads only the reply, which presupposes it. The record holds no comparative result placing motivational trade-offs where, and only where, other marks of felt valence appear; [LIT-1466](../literature.d/LIT-1466.md) gives one species at one cost.

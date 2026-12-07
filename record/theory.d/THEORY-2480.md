@@ -39,7 +39,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3552 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2480: Collective autocatalysis is defined by RAF sets and detected in polynomial time
 

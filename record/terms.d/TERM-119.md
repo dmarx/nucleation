@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - epistemology
 - social-ontology
@@ -43,7 +39,6 @@ summary: >-
   perspective from a collective agent. The wording is A's; adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1060 LIT-2243 — not in force (Deferred or Unavailable); cited as the predecessors A named -->
 <!-- inactive-ok-file: THEORY-1739 THEORY-1749 THEORY-1779 THEORY-1783 THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # TERM-119: shared epistemic state

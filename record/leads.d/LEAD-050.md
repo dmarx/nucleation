@@ -25,7 +25,6 @@ summary: >-
   audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: THEORY-2217 — Proposed; the reading of Dorsch, Coeckelbergh and Vierkant, 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2403 LIT-2432 LIT-2448 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-050: Read the works on epistemic governance
 

@@ -30,7 +30,6 @@ summary: >-
   The central account of [LIT-2489](../literature.d/LIT-2489.md), skimmed in [NOTE-1859](../notes.d/NOTE-1859.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1859 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1806: PROV-O has no terms for evidential standing
 

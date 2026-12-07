@@ -16,11 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 source:
 - LIT-2575
 corroborates:
@@ -41,8 +37,6 @@ summary: >-
   Mirror ([LIT-2591](../literature.d/LIT-2591.md)). Corroborates [CLAIM-675](../claims.d/CLAIM-675.md)'s premise
   first-hand, which Adewuyi's review ([THEORY-1857](THEORY-1857.md)) gave second-hand.
 ---
-<!-- inactive-ok-file: LIT-2599 until 2027-05-13 — Unfetched; the paper this one stands in for -->
-<!-- inactive-ok-file: LIT-2591 until 2027-05-13 — Unavailable; the book this paper partly stands in for -->
 <!-- inactive-ok-file: THEORY-1857 — Proposed; cited with its standing -->
 
 # THEORY-1847: Automated warfare risks moral deskilling

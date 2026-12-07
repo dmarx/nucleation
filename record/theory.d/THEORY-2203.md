@@ -37,7 +37,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2197 — Proposed; the reading of Drouin-Touchette -->
 <!-- inactive-ok-file: ARG-200 — new; this reading and the argument it joins -->
-<!-- inactive-ok-file: LIT-2985 — Unavailable; the original this reading stands in for -->
 <!-- inactive-ok-file: CLAIM-841 CLAIM-842 — Proposed -->
 
 # THEORY-2203: Mermin–Wagner forbids only true long-range order

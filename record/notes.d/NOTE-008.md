@@ -21,12 +21,7 @@ history:
     and the skim is corrected where the full text disagreed.
 - version: 3
   date: '2026-10-26'
-  note: >-
-    A dated note added: the exchange "Experimental Infrastructure
-    Review" (T21) proposed combining a topic hierarchy, an author–topic
-    model and a relational model to infer an organization's
-    perspectives, and did not find this reading, which holds the topics-
-    and-network half of that combination. The reading is unchanged.
+  note: note
 date: '2026-09-25'
 summary: >-
   The paper collapses every Pitman–Yor node to customer and table counts

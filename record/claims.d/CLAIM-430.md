@@ -1,6 +1,18 @@
 ---
 number: 430
 status: Proposed
+status_note: >-
+  On 2026-10-30: Neither defeat condition has been tested: no
+  within-study comparison sets taking part against information of equal
+  favourable content, and none sets an anonymous favour against one done
+  in an encounter. The nearest evidence leans toward the second defeater
+  (Lemmer and Wagner, between studies), and Scacco and Warren show
+  conduct moving without a later measure of the reinterpretation.
+
+  On 2026-11-06: Rechecked after LIT-1913 (Tsoukas and Chia) and
+  LIT-1902 were filed on 2026-10-31 and NOTE-173 was re-read on
+  2026-11-01. They offer a mechanism and a parallel. Neither is a
+  within-study test of either defeat condition, and none has been run.
 formerly:
 - CLAIM-tmprti7p
 title: 'Taking part can precede reinterpretation'
@@ -58,7 +70,6 @@ summary: >-
 bears_on:
 - QUESTION-259
 ---
-<!-- inactive-ok-file: LIT-1829 — Unfetched since 2026-10-29; Cernat 2011, cited in the note of that date from its abstract as not read, nothing here rests on it -->
 
 # CLAIM-430: Taking part can precede reinterpretation
 
@@ -211,15 +222,6 @@ The amended sentence of the earlier note stands: the defeater has no
 within-study test. Neither defeater is met. The claim is unchanged and
 stays Proposed.
 
-## Note of 2026-10-30: what holds it back
-
-Neither defeat condition has been tested: no within-study comparison
-sets taking part against information of equal favourable content, and
-none sets an anonymous favour against one done in an encounter. The
-nearest evidence leans toward the second defeater (Lemmer and Wagner,
-between studies), and Scacco and Warren show conduct moving without
-a later measure of the reinterpretation.
-
 ## Note of 2026-10-31: the MSF meeting, and a mechanism from Tsoukas and Chia
 
 Two readings filed today bear on this claim. One is an episode and the
@@ -275,11 +277,6 @@ about the formation of groups, and this claim is about an encounter's
 effect on its participants' perspectives.
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [LIT-1913](../literature.d/LIT-1913.md) (Tsoukas and Chia) and [LIT-1902](../literature.d/LIT-1902.md) were filed on 2026-10-31 and [NOTE-173](../notes.d/NOTE-173.md) was re-read on 2026-11-01. They offer a mechanism and a parallel. Neither is a within-study test of either defeat condition, and none has been run.
-
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A32
 

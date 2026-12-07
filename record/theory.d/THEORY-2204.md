@@ -23,11 +23,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - neuroscience
 - complex-systems
@@ -47,7 +43,7 @@ summary: >-
   tasks by design, with no per-task optima, so it qualifies rather than
   defeats [CLAIM-809](../claims.d/CLAIM-809.md) ([ARG-196](../arguments.d/ARG-196.md)).
 ---
-<!-- inactive-ok-file: LIT-2991 ARG-196 CLAIM-850 — Unavailable, Proposed or new; the work this stands in for and the entries it bears on -->
+<!-- inactive-ok-file: ARG-196 CLAIM-850 — Unavailable, Proposed or new; the work this stands in for and the entries it bears on -->
 
 # THEORY-2204: Random networks compute best near chaos line
 

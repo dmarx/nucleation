@@ -29,7 +29,6 @@ summary: >-
   [LIT-2587](../literature.d/LIT-2587.md); it qualifies [CLAIM-675](../claims.d/CLAIM-675.md)'s framing through
   [ARG-105](../arguments.d/ARG-105.md).
 ---
-<!-- inactive-ok-file: LIT-2587 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 <!-- inactive-ok-file: THEORY-434 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: ARG-105 — filed with this reading, Proposed -->
 

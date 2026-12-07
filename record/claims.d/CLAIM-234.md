@@ -52,7 +52,6 @@ summary: >-
   chains, and it does not say stances are not stabilized by transmission.
 ---
 <!-- inactive-ok-file: THEORY-167 THEORY-173 — Proposed; the readings whose scope is described, cited for what they measure, not as settled -->
-<!-- inactive-ok-file: LIT-768 until 2027-02-10 — Unavailable; a premise this entry depends on (`grounds`): no lawful copy was reached, so the grounds it gives are unread; ask again whether this entry still holds -->
 <!-- inactive-ok-file: CLAIM-059 — Proposed; cited as the claim CLAIM-068 feeds, not as settled -->
 <!-- inactive-ok-file: CLAIM-115 CLAIM-139 — Superseded, by CLAIM-220 and CLAIM-204 respectively; the central theses CLAIM-068 does not feed, cited as they stood -->
 <!-- inactive-ok-file: ARG-027 — Rejected; the argument this claim moved to -->

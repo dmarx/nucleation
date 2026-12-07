@@ -25,24 +25,9 @@ history:
   note: >-
     Carries rightful-power after its own line(s) under ADR-085, taking
     part in its argument: bears_on QUESTION-476. No other change.
-- version: 4
-  date: '2026-11-18'
-  note: >-
-    A dated note added: the statute the report cites, 49 U.S.C. 1154(b),
-    read, and the report's recommendations rechecked. No change of status
-    or title.
-- version: 5
-  date: '2026-11-22'
-  note: >-
-    A dated note added: the prosecution read for LEAD-189, which the
-    case had left unread. No change of status or title.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: documented
 kind: specimen
 tags:

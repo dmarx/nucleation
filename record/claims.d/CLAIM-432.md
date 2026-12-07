@@ -1,6 +1,13 @@
 ---
 number: 432
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its premises CLAIM-039 and CLAIM-271 are Proposed: the
+  first waits on an answer to THEORY-101's identification of valence
+  with a felt state, the second on French's and Pettit's readings
+  (THEORY-131, THEORY-139). Its live objection CLAIM-431 is unanswered
+  here, and part 5's test, whether a corporation changed only by
+  sanction reverts when the sanction lifts, has not been run.
 formerly:
 - CLAIM-tmpi98gg
 title: 'A corporation can lack remorse functionally'
@@ -59,8 +66,7 @@ history:
     unchanged. No other change.
 - version: 6
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U7–A10, U8–A12. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -120,10 +126,9 @@ summary: >-
   psychopathic across the construct, not in part. Wells Fargo's sales
   practices ([CASE-151](../cases.d/CASE-151.md)) are its documented case.
 ---
-<!-- inactive-ok-file: CLAIM-1178 CLAIM-1113 NOTE-2392 — new, Proposed, Read or Skimmed; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1178 CLAIM-1113 — new, Proposed, Read or Skimmed; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: THEORY-2216 — Proposed; the reading of Mulgan, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-055 — Proposed; the readings and claims this claim rests on or is grounded in, cited as open; the claim is Proposed with them -->
-<!-- inactive-ok-file: LIT-1426 LIT-1429 LIT-1430 LIT-1431 LIT-1432 — Unavailable, no lawful full text; named for what its description or abstract says, not leaned on as read -->
 <!-- inactive-ok-file: CLAIM-442 — Proposed; a reading of remorse that disagrees with this claim's, and the objection whose condition CLAIM-440 took in, cited in the note of 2026-11-11 -->
 
 # CLAIM-432: A corporation can lack remorse functionally
@@ -259,15 +264,6 @@ for it is [QUESTION-267](../questions.d/QUESTION-267.md). On this reading, wheth
 valence at all becomes a question about its dynamics, not about whether
 it is conscious, and the Veit–List route above loses its force against
 the functional claim, whatever it says about feeling.
-
-## Note of 2026-10-30: what holds it back
-
-Its premises [CLAIM-039](CLAIM-039.md) and [CLAIM-271](CLAIM-271.md) are Proposed: the first waits on an
-answer to [THEORY-101](../theory.d/THEORY-101.md)'s identification of valence with a felt state, the
-second on French's and Pettit's readings ([THEORY-131](../theory.d/THEORY-131.md), [THEORY-139](../theory.d/THEORY-139.md)). Its
-live objection [CLAIM-431](CLAIM-431.md) is unanswered here, and part 5's test, whether a
-corporation changed only by sanction reverts when the sanction lifts, has
-not been run.
 
 ## Note of 2026-11-11: remorse on claims or on grants, and the admission condition
 

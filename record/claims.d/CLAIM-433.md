@@ -27,11 +27,7 @@ history:
     says what holds it back. The claim and its status are unchanged.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -180,15 +176,6 @@ positive, the abstaining perspective's negative, and the system's is the
 prevailing one's. The asymmetry of the kind clause goes the same way:
 both saliences rank states by their bearing on their own process's
 concerns.
-
-## Note of 2026-10-29: what holds it back
-
-Its "so" clause asserts the wanting–liking dissociation, which its one
-Proposed ground, [THEORY-893](../theory.d/THEORY-893.md), holds only through Berridge and Kringelbach's
-review. Its third defeater is untested: whether the relapsing addict's
-goal-conduciveness appraisal, measured apart from choice, is positive at
-the moment of taking, which [NOTE-1109](../notes.d/NOTE-1109.md) says the paper does not report; the
-record's only answer is [CLAIM-437](CLAIM-437.md)'s relativized sign, which is Proposed.
 
 ## Note of 2026-12-06: the addict's "goal", reread (the assistant's)
 

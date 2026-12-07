@@ -67,9 +67,7 @@ bears_on:
 ---
 <!-- inactive-ok-file: THEORY-2169 THEORY-2173 THEORY-2172 — Proposed; the readings of 2026-11-22 cited in the notes -->
 <!-- inactive-ok-file: TERM-144 — Proposed; the term filed on the name Gibrat -->
-<!-- inactive-ok-file: LIT-3005 — Unfetched; Kesten, located and not read -->
-<!-- inactive-ok-file: THEORY-2183 THEORY-2182 NOTE-2271 NOTE-2273 ARG-183 — Proposed, Skimmed or new; the neighbours' readings of 2026-11-22 and the argument on them -->
-<!-- inactive-ok-file: LIT-3044 — Deferred; Goldie (1991), registered and unread -->
+<!-- inactive-ok-file: THEORY-2183 THEORY-2182 ARG-183 — Proposed, Skimmed or new; the neighbours' readings of 2026-11-22 and the argument on them -->
 <!-- inactive-ok-file: CLAIM-830 CLAIM-795 CLAIM-803 THEORY-2150 ARG-140 — Proposed or new; claims filed with this one from the same exchange, and the reading and argument of 2026-11-21 -->
 
 # CLAIM-824: Growth with a floor gives a power-law tail

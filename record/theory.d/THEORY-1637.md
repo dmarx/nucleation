@@ -31,7 +31,6 @@ summary: >-
   unbounded, and bounded by a language its designers wrote. Proposed until
   the paper is read in full.
 ---
-<!-- inactive-ok-file: NOTE-1716 — Skimmed; the reading of the source -->
 
 # THEORY-1637: Cross-cutting concerns need woven aspect languages
 

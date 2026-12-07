@@ -12,29 +12,6 @@ statement: >-
   training is not thereby a condition of the network
 version: 6
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A8 and A9 reached this claim's case
-    unprompted and added the timescale of adaptation as a variable this
-    claim leaves implicit. The claim is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: a theory of transformer learning dynamics read on
-    2026-10-26 for the exchange "Experimental Infrastructure Review"
-    gives two exact cases of this claim's division, a circuit's gradient
-    set by the data and by another circuit's state, and a learned
-    structure kept by one optimizer and not another. The claim is
-    unchanged.
-- version: 4
-  date: '2026-10-27'
-  note: >-
-    A dated note added: the IOI circuit's backup heads, read on
-    2026-10-26, with the authors' untested explanation by dropout,
-    are a candidate case of a network property sourced in the
-    training regime. The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -46,11 +23,7 @@ history:
     No other change.
 - version: 6
   date: '2026-11-23'
-  note: >-
-    A dated note added: the crossed intervention of the defeat condition,
-    run on one small conventionally trained network. The condition is
-    not met; two readings of the run are filed as alternatives. The
-    claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

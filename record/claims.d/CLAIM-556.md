@@ -13,25 +13,9 @@ statement: >-
   each with its own repair
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings); interpretive, so
-    listed for the owner. Its premises, CLAIM-568 (promoted in the same
-    change) and CLAIM-566, are Active, no objection is on file, and its
-    defeat condition already sets the failure of information aside.
-    CLAIM-347 moves from complements to rests_on and CLAIM-586 joins it:
-    the body uses them for the repair of compatibility, that dropping a
-    demand is not relief and that no resource relieves a non-face while the
-    architecture is fixed.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §10
-    states a capability that succeeds once while the capacity to repeat it
-    deteriorates. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

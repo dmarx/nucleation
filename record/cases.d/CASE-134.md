@@ -10,17 +10,9 @@ statement: >-
   continues without disruption and with no one continuous through it
 version: 3
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after NIMS was skimmed: its
-    transfer-of-command procedure. The case is unchanged.
 - version: 3
   date: '2026-10-26'
-  note: >-
-    A dated note added: a simulated run of this handoff with the team's
-    records kept or erased, reported at T20 of the exchange
-    "Experimental Infrastructure Review" and not reproduced (CASE-166). The case is unchanged.
+  note: note
 standing: fictional
 kind: thought-experiment
 tags:

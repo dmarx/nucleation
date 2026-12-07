@@ -19,7 +19,6 @@ summary: >-
   simulated experiment's outcome given its posterior, so [THEORY-156](../theory.d/THEORY-156.md) was
   narrowed to standard Borel spaces and promoted.
 ---
-<!-- inactive-ok-file: LIT-778 — Unavailable; named as a route to an answer, not leaned on -->
 
 # QUESTION-321: For finitely many states, does "at least as informative in every bounded decision problem" imply simulation by a Markov kernel when the simulated experiment's outcome space is not standard Borel?
 

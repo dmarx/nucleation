@@ -6,10 +6,6 @@ formerly:
 title: 'In any domain, for a stated kind of entity, what tells when the constraints on its relations partly constitute its identity, its boundary or what it can do, rather than only characterizing an entity individuated without them; and are a boundary a process detects, one it maintains and one it constitutes three different things?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
 - version: 3
   date: '2026-12-07'
   note: >-

@@ -10,12 +10,6 @@ statement: >-
   act on it
 version: 3
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Gioia, Schultz and Corley read; their
-    identity–image model is the insider-identification path, without
-    the selection path. The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-

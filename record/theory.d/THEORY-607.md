@@ -28,10 +28,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: what the computed accuracy-plus-cost
-    objective does on a minimal scaffolding model (CASE-320). Status
-    unchanged.
+  note: note
 tags:
 - complex-systems
 - individuation

@@ -14,11 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 source:
 - LIT-3087
 tags:
@@ -39,7 +35,6 @@ summary: >-
   depends on one constraint; closure is the mutual dependence of several.
   A stand-in, in part, for [LIT-536](../literature.d/LIT-536.md).
 ---
-<!-- inactive-ok-file: LIT-536 — Unfetched; the book this reading stands in for, in part -->
 <!-- inactive-ok-file: THEORY-072 — Proposed; the account this one bears on -->
 
 # THEORY-2221: Regulation is second-order control

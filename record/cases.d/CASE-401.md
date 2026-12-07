@@ -22,15 +22,7 @@ history:
     scratch/studies/lead-015/.
 - version: 2
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057, status-review README
-    section 2): a CASE goes Active when it is demonstrated, and its run
-    has been checked by a session other than its filer's. Rerun on
-    2026-11-24 from a copy of scratch/studies/lead-015/ (with
-    ../lead-090/): the 14 tests pass, and run.py regenerates every file
-    in results/ identically except the seconds timings in e4.json (the
-    note of that date).
+  note: status
 standing: documented
 kind: executed-study
 tags:

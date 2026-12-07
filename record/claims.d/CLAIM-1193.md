@@ -12,19 +12,9 @@ statement: >-
   history, and a regime can improve either without the other
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: its premise CLAIM-347 is Active; the
-    two-history construction separates the complex from P_D in both
-    directions; no objection; the defeated_if is not met.
 - version: 3
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §2.1 uses
-    it: reliably reaching as a separate dimension. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

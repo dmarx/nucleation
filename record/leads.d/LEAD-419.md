@@ -25,8 +25,7 @@ summary: >-
   A48 §3 of the exchange "Contemporary Advertising Ecosystem" (ChatGPT,
   2026-12-06), on the owner's U33: compare communities that migrated
   between platforms successfully with those that did not, starting from
-  Fiesler and Dym (2020), "Moving Across Lands" (unregistered; LEAD-
-  tmpcqu6f). It would carry [CASE-411](../cases.d/CASE-411.md)'s open-source successions over to
+  Fiesler and Dym (2020), "Moving Across Lands" (unregistered; LEAD-418). It would carry [CASE-411](../cases.d/CASE-411.md)'s open-source successions over to
   social communities. The wording is A's (ChatGPT, at A48 of the exchange
   "Contemporary Advertising Ecosystem"); adopting it is the owner's call.
 ---

@@ -9,15 +9,6 @@ statement: >-
   nonlinear-dynamics perspectives take precedence over the sinological one
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted by the status review (ADR-057), at the status review's ruling
-    (the owner delegated these rulings): it has no premise and no
-    objection, and nothing in the record meets its defeated_if; the title
-    is the owner's ruling of 2026-11-23, quoted. The body's choice of the
-    stronger reading of "take precedence" is unchanged and is listed for
-    the owner.
 - version: 3
   date: '2026-12-02'
   note: >-

@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: documented
 kind: reported-study
 tags:
@@ -42,7 +38,6 @@ summary: >-
   assistant's (Claude, in this session), from its prior knowledge of Torn
   Apart; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3412 — Deferred or Proposed; the unread work the case is known from and the held claim it illustrates -->
 
 # CASE-451: Family policing under a protective mandate
 

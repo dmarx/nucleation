@@ -28,12 +28,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-17'
-  note: >-
-    A dated note: the exchange "Assess Depp Heard Abuse" links the
-    Reason View to the record's institutional normative governability
-    at the owner's U46 and uses JoJo for the owner's distinction
-    between blame and accountability at U47; the primary texts are
-    still unread. No other change.
+  note: note
 tags:
 - free-will
 - agency
@@ -63,7 +58,6 @@ answers:
 - QUESTION-068
 ---
 <!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account, declared this one's rival on JoJo -->
-<!-- inactive-ok-file: LIT-690 LIT-685 LIT-688 — Unavailable, unread; Wolf's own works, named as sources because the account is theirs, and nothing is quoted from them -->
 <!-- inactive-ok-file: THEORY-118 — Proposed; the asymmetry and Fischer and Ravizza's account, filed in the same batch -->
 <!-- inactive-ok-file: THEORY-029 THEORY-040 THEORY-054 — Proposed; the accounts this one bears on, named in prose, nothing here rests on them -->
 

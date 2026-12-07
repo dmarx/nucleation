@@ -27,11 +27,7 @@ history:
     n = 256 and 512, and a three-cluster example like §8.4).
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added, from the lead run of that date: the error
-    bound asked for under Open questions is proved (CLAIM-1083), and
-    the biorthogonal report is Unfetched, with a neighbour read. The
-    reading is unchanged.
+  note: note
 date: '2026-10-20'
 summary: >-
   A self-adjoint diffusion operator T with spectrum in [0, 1] defines a
@@ -47,7 +43,6 @@ summary: >-
   the near-linear complexity are argued or observed, not proved for the
   compressed algorithm.
 ---
-<!-- inactive-ok-file: LIT-3195 NOTE-2414 — new and Unfetched, filed by the lead run of 2026-11-23 and cited in the note of that date -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; open claims and accounts this reading bears on, nothing here rests on their being settled -->
 
 # NOTE-984: Coifman and Maggioni — Diffusion wavelets

@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -62,7 +58,7 @@ summary: >-
   ([LIT-3352](../literature.d/LIT-3352.md), unread). The wording is A's (ChatGPT, in the exchange
   "Hyper Palatable Foods Explained"); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1569 LIT-3352 — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
+<!-- inactive-ok-file: CLAIM-1569 — Proposed or Deferred; the held neighbours, and entries filed from the same exchange -->
 
 # CLAIM-1567: An activity can make itself indispensable by producing the demand it relieves
 

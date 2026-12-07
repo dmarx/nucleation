@@ -7,11 +7,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 complements:
 - TERM-122
 - TERM-108
@@ -43,7 +39,7 @@ summary: >-
   is the owner's call.
 ---
 
-<!-- inactive-ok-file: TERM-122 CLAIM-1287 LIT-3245 — Proposed or Deferred; the neighbouring terms, the claims that use it and Jensen, unread -->
+<!-- inactive-ok-file: TERM-122 CLAIM-1287 — Proposed or Deferred; the neighbouring terms, the claims that use it and Jensen, unread -->
 
 # TERM-179: greedy agency
 

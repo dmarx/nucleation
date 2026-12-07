@@ -82,7 +82,7 @@ summary: >-
   construction is the filer's, from A's question and the readings; adopting
   it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-1555 NOTE-1572 THEORY-1380 THEORY-1382 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
+<!-- inactive-ok-file: THEORY-1380 THEORY-1382 — Proposed or Skimmed; A's proposals of 2026-11-04 and 2026-11-05, the readings' accounts and partial readings, and the entries filed beside them, cited as filed, nothing here resting on their being settled -->
 
 # CLAIM-565: Reconfiguration complexity cuts across clones
 
@@ -166,10 +166,6 @@ the pair shows.
 - **That A's Pol–Inv connection is wrong.** It is the standard one,
   Γ ⊆ Inv(F) ⟺ F ⊆ Pol(Γ); neither proof names it a Galois connection, a
   naming the field's and not these papers'.
-
-## Note of 2026-11-06: what holds it back
-
-The pair rests on Gopalan et al.'s classification of positive 1-in-3 SAT and positive NAE-3SAT ([THEORY-1407](../theory.d/THEORY-1407.md)) and on Schwerdtfeger's correction leaving them on their sides ([THEORY-1413](../theory.d/THEORY-1413.md)), and both readings are skimmed: the PSPACE-hardness for NAE-3SAT (§3.2–3.3 of Gopalan et al.) and Schwerdtfeger's own proofs were not checked. A full reading of either, or a checked re-derivation of NAE-3SAT's hardness, is what is missing.
 
 ## Note of 2026-11-06: Claude, read
 

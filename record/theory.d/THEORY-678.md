@@ -1,6 +1,15 @@
 ---
 number: 678
 status: Proposed
+status_note: >-
+  On 2026-10-29: No per-subject presence rate is in the record. The
+  paper scores CLIP and caption similarity and a preference study, which
+  its promote_when rules out, and T2I-CompBench++ (LIT-798) measures
+  binding, not presence. GenEval's detector scores two-object presence
+  (THEORY-522), but not for this method and not against early attention.
+  Narrowing to what was measured would leave only the method's scores,
+  which are machine-learning practice and belong to the anthology
+  (NOTE-639).
 formerly:
 - THEORY-tmpy5vxl
 promote_when: >-
@@ -127,13 +136,3 @@ that.
 - [CLAIM-321](../claims.d/CLAIM-321.md) cites this paper for a conjunction failing by omission of a
   conjunct, before any misbinding. That reading is [NOTE-639](../notes.d/NOTE-639.md)'s.
 - Classifier-free guidance ([LIT-839](../literature.d/LIT-839.md)) is on throughout at scale 7.5.
-
-## Note of 2026-10-29: what holds it back
-
-No per-subject presence rate is in the record. The paper scores CLIP and
-caption similarity and a preference study, which its promote_when rules
-out, and T2I-CompBench++ ([LIT-798](../literature.d/LIT-798.md)) measures binding, not presence.
-GenEval's detector scores two-object presence ([THEORY-522](THEORY-522.md)), but not for
-this method and not against early attention. Narrowing to what was
-measured would leave only the method's scores, which are machine-learning
-practice and belong to the anthology ([NOTE-639](../notes.d/NOTE-639.md)).

@@ -44,7 +44,6 @@ summary: >-
   usage; the record holds it as hers, in two papers read in full. Whether
   the book states it so, and whether it is right about the wrong, is open.
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; the book, named in the inherited promote_when as what would settle this -->
 
 # THEORY-1173: Testimonial injustice is unwitting prejudice
 

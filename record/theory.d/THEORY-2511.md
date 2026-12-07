@@ -41,7 +41,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3577 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2511: A cell's self-manufacture closes through three reciprocally dependent kinds of cause, one of them uncatalysed self-assembly
 

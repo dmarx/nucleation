@@ -40,7 +40,6 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3588 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2534: For biomedicine, pretraining from scratch on in-domain text with an in-domain vocabulary beats adapting a general-domain model
 

@@ -6,11 +6,6 @@ formerly:
 title: 'When does a chosen family of observational probes separate the communicative realizations a task needs told apart, and when does it collapse distinct ones, beyond the cases in which the task''s target and the probes'' outcome laws are linear in one state?'
 version: 5
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: experimental design as the choice of probes, with
-    CASE-159. The question is unchanged.
 - version: 3
   date: '2026-10-25'
   note: >-
@@ -32,12 +27,7 @@ history:
     ones?'
 - version: 5
   date: '2026-10-26'
-  note: >-
-    A dated note added: a nonlinear case with a known catalog (CASE-163), where one probe collapses two mechanisms and a pair
-    separates them. Extended the same day with the lab's v2.4 and v2.5
-    (dmarx/PerspectiveLab@f392084), in which probes change the
-    organization and a misfit alarm depends on the probes chosen. The
-    question is unchanged.
+  note: note
 tags:
 - mathematics
 - pragmatics
@@ -183,7 +173,6 @@ the organization's own choices decide.
 ## Note of 2026-10-26: a nonlinear case, with a known catalog
 
 <!-- inactive-ok-file: CASE-163 — Proposed; the lab's identification runs filed 2026-10-26, cited as bearing on the remainder, not as settling it -->
-<!-- inactive-ok-file: QUESTION-272 — Answered; the linear child, named to say this case is not in it -->
 
 [CASE-163](../cases.d/CASE-163.md) is a case of the remainder: nonlinear production laws,
 noisy readouts, and a catalog of four known mechanisms

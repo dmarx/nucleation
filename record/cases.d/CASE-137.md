@@ -11,12 +11,6 @@ statement: >-
   he has just become conscious for the first time
 version: 4
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added: both Wilson papers are Unavailable, and
-    their abstracts were read. The case's sourcing of preserved musical
-    skill to the 1995 paper is unchecked. The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-
@@ -24,11 +18,7 @@ history:
     First application of draws_on (ADR-095). No other change.
 - version: 4
   date: '2026-11-25'
-  note: >-
-    Gains the line organization-of-perspective (atlas scope 09) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 standing: documented
 kind: specimen
 tags:
@@ -56,7 +46,6 @@ reported_in:
 draws_on:
 - THEORY-060
 ---
-<!-- inactive-ok-file: LIT-1368 LIT-1369 — Deferred; works registered unread, or entries set aside, cited as such -->
 <!-- inactive-ok-file: CLAIM-417 THEORY-060 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 
 # CASE-137: Clive Wearing

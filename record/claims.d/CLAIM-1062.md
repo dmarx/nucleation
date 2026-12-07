@@ -1,6 +1,12 @@
 ---
 number: 1062
 status: Proposed
+status_note: >-
+  On 2026-11-23: The result its own 'What would settle it' names is
+  missing: evidence of what Google's reviews of repeated incidents and
+  its cross-functional process review produce, that is, whether any
+  finding or action reaches decisions above the teams. THEORY-2294,
+  promoted at this review, says only that these channels exist.
 formerly:
 - CLAIM-tmpauu5r
 title: 'One postmortem is the wrong unit'
@@ -101,11 +107,3 @@ objection fails and [CLAIM-750](CLAIM-750.md)'s unit stands.
 - It applies to [CLAIM-905](CLAIM-905.md) and [CASE-335](../cases.d/CASE-335.md) as well, which code single
   postmortems; it does not touch their CSB arm, whose reports are each a
   whole investigation.
-
-## Note of 2026-11-23: what holds it back
-
-The result its own 'What would settle it' names is missing: evidence of what
-Google's reviews of repeated incidents and its cross-functional process
-review produce, that is, whether any finding or action reaches decisions
-above the teams. [THEORY-2294](../theory.d/THEORY-2294.md), promoted at this review, says only that
-these channels exist.

@@ -15,18 +15,6 @@ statement: >-
   questions, and a coexistence criterion answers only the first
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings).
-    LIT-1219 leaves grounds: it is Unavailable, and Chesson's
-    criterion is cited for its definition, so the body citation is the
-    link (ADR-058). The Hawk–Dove computation was re-checked: the
-    payoff difference is (V − pC)/2, positive as p → 0, negative as p
-    → 1, zero at p* = V/C. THEORY-1048, THEORY-567 and CASE-118 are
-    Active. No objection is on file, and nothing in the record meets
-    the defeat condition. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -83,7 +71,6 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: LIT-1219 — Unavailable; Chesson's criterion, cited for the definition, not read here -->
 <!-- inactive-ok-file: TERM-124 — Proposed; filed 2026-11-13 from A's predicates kept in the note of 2026-11-12 -->
 
 # CLAIM-546: Coexistence does not make cooperation

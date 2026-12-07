@@ -71,7 +71,6 @@ summary: >-
   test of its extension to AI assistants.
 ---
 <!-- inactive-ok-file: THEORY-1545 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
-<!-- inactive-ok-file: LIT-2225 — Unavailable; the unread original this reading stands in for -->
 
 # THEORY-1521: Automated subtasks' skills decay unnoticed
 

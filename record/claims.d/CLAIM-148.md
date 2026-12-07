@@ -26,22 +26,9 @@ history:
     with its synthesis across works. The grounds and citations now name the
     Active entries, and the directive for the two Proposed ones is removed.
     The minimizer step is added as a note. The claim is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the dynamic beta–Bernoulli model of T23 of the
-    exchange "Experimental Infrastructure Review" (CASE-165) has
-    this claim's gauge in five forms, three of which the exchange
-    missed, including the confounding of having a feature with using it;
-    extended the same day with three works read for the exchange, whose
-    models carry the gauge beyond the permutations they name. The claim
-    is unchanged.
 - version: 4
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of Sengupta et al.
-    (NOTE-1350): its gauge freedom is reparameterization. The
-    claim is unchanged.
+  note: note
 role: granted
 warrant: demonstrated
 tags:

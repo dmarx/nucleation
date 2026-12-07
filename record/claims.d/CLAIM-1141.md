@@ -1,6 +1,9 @@
 ---
 number: 1141
 status: Proposed
+status_note: >-
+  On 2026-11-23: CASE-421 is now Active and reproduces; what holds this
+  claim is the owner's choice between it and CLAIM-1110 under ADR-127.
 formerly:
 - CLAIM-tmpnc1mf
 title: 'Forager''s gains track a supplied variable'
@@ -81,8 +84,3 @@ standard.
 That the learner revises only estimates; the run shows it revises which
 features count. Nor that a physical self-maintaining system would fail the
 same test: the claim is about the construction.
-
-## Note of 2026-11-23: what holds it back
-
-[CASE-421](../cases.d/CASE-421.md) is now Active and reproduces; what holds this claim is the
-owner's choice between it and [CLAIM-1110](CLAIM-1110.md) under [ADR-127](../decisions.d/ADR-127.md).

@@ -43,7 +43,6 @@ summary: >-
 bears_on:
 - QUESTION-281
 ---
-<!-- inactive-ok-file: NOTE-418 — Skimmed; cited only for the later chemical realisations and the status of morphogens, which the skim read -->
 <!-- inactive-ok-file: THEORY-072 THEORY-088 — Proposed; neighbouring accounts named for context, nothing here rests on their being settled -->
 
 # THEORY-543: Diffusion can destabilise a stable steady state

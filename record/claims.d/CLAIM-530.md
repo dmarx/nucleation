@@ -25,22 +25,6 @@ history:
     manipulability is taken as its successors and reviewers state it
     (LIT-832's body, LIT-1931's abstract), because neither Craver
     2007 text was reached.
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings).
-    Version 1 kept it Proposed because mutual manipulability "is taken
-    as its successors and reviewers state it (LIT-832's body,
-    LIT-1931's abstract), because neither Craver 2007 text was
-    reached". Baumgartner and Gebharter, read in full in NOTE-1493,
-    state MM at p. 8 with the same three conditions, parthood among
-    them, and no discrepancy with Craver's text is named (ADR-065 §4).
-    The criterion is now cited as they state it; Craver's own texts
-    stay unread and take no edge. NOTE-1493 and NOTE-1494 record that
-    both successor accounts take parthood as given, so nothing meets
-    the defeat condition. Every premise is Active and no objection is
-    on file. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -98,7 +82,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: LIT-832 LIT-1930 LIT-1931 LIT-1929 — Unavailable, Unfetched, Open or Proposed; the unread texts that state the criterion, the questions this bears on, and a proposed account of production, cited as open -->
 
 # CLAIM-530: Where maintenance is realized turns on parthood
 

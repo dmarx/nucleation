@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: QUESTION-274: "No work the record holds has
-    run the comparison." No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium

@@ -50,7 +50,6 @@ summary: >-
 bears_on:
 - QUESTION-412
 ---
-<!-- inactive-ok-file: LIT-2147 — Unavailable, Proposed or new; cited from the reading of Camerer et al. (2018) as open -->
 
 # THEORY-1469: Scarcity attention effect failed to replicate
 

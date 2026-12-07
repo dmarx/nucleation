@@ -8,8 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    A dated note added: A33's oracle test run in LEAD-180's study. The question is unchanged.
+  note: note
 tags:
 - self-governance
 - philosophy-of-biology

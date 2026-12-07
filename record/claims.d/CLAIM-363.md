@@ -11,59 +11,14 @@ statement: >-
   they are fixed, the judgment can be false
 version: 8
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A8 and A9 carried this claim's
-    structure to individuation without citing it; filed as CLAIM-405.
-    The claim is unchanged.
 - version: 3
   date: '2026-10-28'
   note: >-
     THEORY-162 moved from grounds to corroborated_by at the status
     review of 2026-10-28 (ADR-058). The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Promoted by the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises
-    CLAIM-152 and CLAIM-075 and its term TERM-059 are Active, it has
-    no objection, and nothing in the record meets its defeat
-    condition. THEORY-220, THEORY-625 and THEORY-665 move from grounds
-    to corroborated_by (ADR-058): the note of 2026-10-28 already calls
-    them illustrations of the general form, and the claim uses none of
-    their contested theses (Bickhard's function from dynamics,
-    Searle's deontology, Brandom's model as argued). The claim is
-    unchanged.
-- version: 5
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
-- version: 6
-  date: '2026-11-17'
-  note: >-
-    A dated note: A49 §2 of the exchange "Assess Depp Heard Abuse"
-    lists six elements of a judgment about governing a capability,
-    which add a holder, affected parties and a horizon to the claim's
-    relata; A49's provenance table wrongly pairs the claim with Sen
-    and Pettit, and A70 drops scale from its relata. No other change.
-- version: 7
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §2 states its proposition. No other change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 11. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -262,7 +217,6 @@ open part, which standard has authority when standards conflict. No
 status changes.
 
 ## Note of 2026-11-17: the relata of a judgment about a capability, and a citation error, from "Assess Depp Heard Abuse"
-<!-- inactive-ok-file: LIT-1614 — Unavailable, named as A paired it -->
 
 A49 §2 of the exchange "Assess Depp Heard Abuse" (https://chatgpt.com/share/6afcb46d-83a8-83e9-9c85-4a0c3604405b, 2026-11-16), the method section of A's manuscript, lists what "a capability-governance judgment" involves: "1. An actor or institution holding a capability. 2. The action, power, or capacity being governed. 3. The parties affected, including those with relevant moral standing. 4. The arrangement of roles, dependencies, resources, and authority. 5. The independently specified normative standard under which restriction is considered. 6. The history and temporal horizon over which the restriction and its consequences are evaluated." Against this claim's relata (organization or standpoint, standard, scale, context), the arrangement and the standard are the claim's; the holder and the affected parties split its "organization or standpoint" into two roles; the horizon is a specification of context; and scale has no item. A keeps the claim's edge: "This approach does not make normative judgments merely subjective. Once the relevant parties, standards, and circumstances are specified, there remain factual questions", while "determining which standards ought to govern remains a separate task". [CLAIM-718](CLAIM-718.md), the owner's method from the same exchange, rests on this claim for exactly that.
 

@@ -1,6 +1,13 @@
 ---
 number: 1068
 status: Proposed
+status_note: >-
+  On 2026-11-23: CASE-393 is now Active and reproduces; this is one of
+  two readings of its counts, with CLAIM-1023, and the choice between
+  them is the owner's under ADR-127. Its causal clause, that the
+  collaborator had to find the code by what the content said, is not
+  measured by the study, which cannot see what the collaborator had to
+  hand.
 formerly:
 - CLAIM-tmpc5mmp
 title: 'Codes did not bypass retrieval by content'
@@ -13,9 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §§3 and 11 and A29 §6 (see the note). No other change.
+  note: note
 role: counter
 warrant: empirical
 defeated_if: >-
@@ -83,15 +88,7 @@ describes. So a code moves the retrieval failure; it does not remove it.
 - It does not deny the critical-distance account of drift. It denies only
   the bypass clause, as a description of the exchanges.
 
-## Note of 2026-11-23: what holds it back
-
-[CASE-393](../cases.d/CASE-393.md) is now Active and reproduces; this is one of two readings of
-its counts, with [CLAIM-1023](CLAIM-1023.md), and the choice between them is the owner's
-under [ADR-127](../decisions.d/ADR-127.md). Its causal clause, that the collaborator had to find the code
-by what the content said, is not measured by the study, which cannot see
-what the collaborator had to hand.
-
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U15–A29), cooled entries are found by content
-<!-- inactive-ok-file: TERM-186 CLAIM-1395 LIT-3310 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
+<!-- inactive-ok-file: TERM-186 CLAIM-1395 — Proposed or Deferred; filed from the same exchange on 2026-11-26 -->
 
 The availability tiers proposed in the exchange ([TERM-186](../terms.d/TERM-186.md)) leave a cold entry "Recoverable by identity", by its code, and take it out of default search. This claim is the reason that is not enough: in the record's exchanges content held under codes was re-derived without them in 20 of 48 reconstructed exchanges, "because the collaborator had to find the code by what the content said". A collaborator who does not know a cold entry's code meets it only through something that matches its content. A29 §6's ghost representation, after ARC's ghost lists ([LIT-3310](../literature.d/LIT-3310.md)), is the remedy that fits: a cooled entry keeps its keywords in a cheap second index that every search consults, so an inquiry that meets cooled material is told so. A27 §11's retrieval contract (default search excludes cold entries) would, without it, turn this claim's failure into policy. Cooling that keeps dependencies visible ([CLAIM-1395](CLAIM-1395.md)) does not cover this case, which is about finding, not about review. A bearing on a design; no edge. The note is the assistant's (Claude, in this session). No status change.

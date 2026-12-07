@@ -46,7 +46,6 @@ summary: >-
 bears_on:
 - QUESTION-071
 ---
-<!-- inactive-ok-file: NOTE-1504 — Proposed, Open, Deferred, Unfetched, Unavailable or new; cited as open -->
 
 # THEORY-1309: Quasi-potential minimizer is the escape path
 

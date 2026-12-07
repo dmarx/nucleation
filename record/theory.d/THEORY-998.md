@@ -25,13 +25,6 @@ history:
     LIT-968 contradicts the storage inference drawn from them, which is
     the Proposed THEORY-1011, not these results. The record recomputed
     Table 4's scores and checked the closed-form update.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: Hase et al. and MEMIT, registered and read on
-    2026-10-27, are placed against these measurements; neither
-    contradicts them, and MEMIT's traces extend them to GPT-J. Title,
-    scope and status unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

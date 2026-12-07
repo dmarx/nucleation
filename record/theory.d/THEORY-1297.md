@@ -1,6 +1,12 @@
 ---
 number: 1297
 status: Proposed
+status_note: >-
+  On 2026-11-06: No within-person measure of the ability to end a train
+  of thought during unaware mind-wandering is in the record; the
+  identification rests on Metzinger's claim that an episode cannot be
+  ended from inside it, and the 30–50% figures, unread, count
+  task-unrelated thought without separating deliberate daydreaming.
 formerly:
 - THEORY-tmpcq8bx
 promote_when: >-
@@ -127,7 +133,3 @@ figures.
   nothing about valuation.
 - **[THEORY-064](THEORY-064.md).** The self-model theory supplies the EAM, whose collapse
   marks each episode; this account does not test it.
-
-## Note of 2026-11-06: what holds it back
-
-No within-person measure of the ability to end a train of thought during unaware mind-wandering is in the record; the identification rests on Metzinger's claim that an episode cannot be ended from inside it, and the 30–50% figures, unread, count task-unrelated thought without separating deliberate daydreaming.

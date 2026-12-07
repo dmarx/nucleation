@@ -16,11 +16,6 @@ history:
   date: '2026-10-05'
   note: >-
     Filed.
-- version: 2
-  date: '2026-10-31'
-  note: >-
-    Tagged control-theory beside the existing tags (ADR-066). Nothing
-    else changes.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -47,7 +42,6 @@ bounds:
 - CLAIM-571
 ---
 <!-- inactive-ok-file: THEORY-128 — Proposed; the reef-recovery account, named for a parallel -->
-<!-- inactive-ok-file: LIT-738 — Unavailable, unread; Aubin's monograph, named as the general theory the notes restrict -->
 
 # THEORY-134: Viability kernel is the part that can persist
 

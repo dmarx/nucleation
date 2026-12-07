@@ -20,13 +20,6 @@ history:
     last of four missing warrants, and A25 re-derived its second clause for
     legibility (who participates in fixing the query family, who pays to
     become legible). Lan, sought the same day, is Unavailable; Espeland and Sauder's reading adds an instance. The claim is unchanged.
-- version: 3
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 added, from the exchange "About the Chagossians":
-    CASE-110's construction met in two documented settings, a sovereignty
-    settlement and a reclassified contract, and the replies' distinction
-    between merging a claim and overriding it. The claim is unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-
@@ -46,23 +39,9 @@ history:
     identity description meets as worded. It now asks for a criterion
     choosing a coarse-graining that merges some states, and names the
     identity as not defeating. Title unchanged.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 11 abstract (ADR-147). No change
-    of title or status.
-- version: 7
-  date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
 - version: 8
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -109,14 +88,11 @@ complements:
 - CLAIM-518
 ---
 <!-- inactive-ok-file: THEORY-2272 — Proposed; the reading of Monnier et al., 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1893 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1813 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
-<!-- inactive-ok-file: LIT-2544 — Deferred; filed from the exchange of 2026-11-12, unread -->
 <!-- inactive-ok-file: CASE-228 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-614 — filed from the same exchange, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-1328 — Unavailable; cited in the note of 2026-10-21, sought the same day and not reached, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-2205 — Proposed; the reading of Shalizi and Moore, 2026-11-22 -->
 
 # CLAIM-348: No coarse-graining is normatively adequate per se
@@ -368,7 +344,6 @@ The wording of this note is the assistant's (Claude, in this session), reporting
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §§2 and 8, A46 §4 and A48 §4
 
-<!-- inactive-ok-file: LIT-3200 — Deferred or Proposed; registered or filed from A44, A46 and A48 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 Three more applications in the same exchange. A44 §2 cites the claim
 rightly with [CLAIM-350](CLAIM-350.md) and [CASE-110](../cases.d/CASE-110.md) ("Management cannot establish that only

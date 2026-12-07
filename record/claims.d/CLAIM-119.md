@@ -1,6 +1,14 @@
 ---
 number: 119
 status: Proposed
+status_note: >-
+  On 2026-10-30: No judged communicative categories have been tested for
+  closure under formal concept analysis's attribute–object
+  correspondence, or for lattice-predicted confusions against a flat
+  feature list, which is what the defeat condition asks. The claim's own
+  source disclaims applying the lattice to human concepts, and
+  [QUESTION-025](../questions.d/QUESTION-025.md), whether constraint-structured attributes still give
+  linear directions, is open.
 formerly:
 - CLAIM-tmpykenz
 title: 'Communicative categories form a concept lattice'
@@ -46,9 +54,7 @@ summary: >-
   A81, C6 and the manuscript without critique. The record holds Ganter
   and Wille unread.
 ---
-<!-- inactive-ok-file: QUESTION-025 — not in force; named in the line-hygiene history note as relation targets -->
 <!-- inactive-ok-file: LIT-267 — Proposed or open; cited as a qualification and an open question, not as settled -->
-<!-- inactive-ok-file: LIT-344 — Unavailable; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
 
 # CLAIM-119: Communicative categories form a concept lattice
 
@@ -107,12 +113,3 @@ in or out. Whether distributional statistics with that structure still give
 linear attribute directions is open ([QUESTION-025](../questions.d/QUESTION-025.md)). Until it is
 answered, the embedding results neither support nor tell against this
 claim.
-
-## Note of 2026-10-30: what holds it back
-
-No judged communicative categories have been tested for closure under
-formal concept analysis's attribute–object correspondence, or for
-lattice-predicted confusions against a flat feature list, which is what
-the defeat condition asks. The claim's own source disclaims applying the
-lattice to human concepts, and [QUESTION-025](../questions.d/QUESTION-025.md), whether constraint-structured
-attributes still give linear directions, is open.

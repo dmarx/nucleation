@@ -21,9 +21,7 @@ history:
     keeps what A10 left: a decision family that changes with the inquiry.
 - version: 4
   date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
+  note: metadata
 tags:
 - epistemology
 - mathematical-statistics

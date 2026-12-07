@@ -11,20 +11,6 @@ statement: >-
   influence early
 version: 9
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A22, A24 and A26 re-derived this
-    claim's loop and its 2026-10-18 note, adding legibility as the first
-    link (TERM-064) and Fricker's pre-emptive testimonial injustice and
-    Longino's uptake as cases; the owner's U24 heard it as perpetuated
-    privilege (CLAIM-406). The claim is unchanged.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A42's entrenchment loop, which A47's
-    frozen-competence design cannot show. The claim is unchanged.
 - version: 4
   date: '2026-10-27'
   note: >-
@@ -38,27 +24,9 @@ history:
     Vocabulary only, under ADR-070: "endorse" in TERM-053's sense now
     reads conferral (TERM-103) or grant (TERM-101). The
     content is unchanged.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Ensign et al. (LIT-2688) read on 2026-11-16, NOTE-2025. No change of status or title.
-- version: 7
-  date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
-- version: 8
-  date: '2026-11-24'
-  note: >-
-    A dated note added: A20 §10 of the exchange "Memes, Contracts, and
-    Systemic Normativity" extends the loop to authority acquired through
-    others' reliance. No change of status or title.
 - version: 9
   date: '2026-11-28'
-  note: >-
-    A dated note: A18 §9 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) reads the claim's loop as
-    selection acting on its own future conditions. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

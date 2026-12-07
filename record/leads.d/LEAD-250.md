@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: medium
@@ -42,7 +39,6 @@ summary: >-
   model is not. The wording is A's (ChatGPT, in the exchange 'Memes,
   Contracts, and Systemic Normativity'); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3241 — Deferred; cited as filed or held beside this entry, whatever its standing -->
 
 # LEAD-250: Build a contract-governed distributed agent under matched architectures, from fixed priority to a reflexive contract ecology, and test whether revising contracts enlarges the set of jointly realizable demands and the joint inquiry frontier or only suppresses the demands that interfere
 

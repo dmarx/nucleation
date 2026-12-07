@@ -35,7 +35,6 @@ summary: >-
   survey's landscape and cycle-space results, and its own list of what its
   methods do not cover. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2343 — Skimmed reading and Proposed claim, filed by LEAD-023 -->
 
 # THEORY-2252: S¹-synchronizing graphs have one stable state
 

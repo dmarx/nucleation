@@ -1,6 +1,22 @@
 ---
 number: 87
 status: Proposed
+status_note: >-
+  On 2026-10-30: The core of the agential sense is now confirmed in
+  Barad's words (2012, p. 32; NOTE-1458). What is not confirmed is that
+  an apparatus enacts the cut, Barad's definition of an apparatus, and
+  the cut's movability: these rest only on Faye and Jaksland's
+  quotations of Barad 2007 (NOTE-1220, NOTE-1230). The 2012 essay says
+  "a specific intra-action enacts an agential cut" and uses "apparatus"
+  only of the two-slit set-up. Those clauses, which CLAIM-476 uses, wait
+  on a reading of LIT-1657.
+
+  On 2026-11-06: Bencherki, Brummans and Vézy (LIT-1902, read
+  2026-10-31) cite Barad for the agential cut, but at second hand and in
+  two senses (note of 2026-10-31), so they confirm nothing of the third
+  sense. That an apparatus enacts the cut, Barad's definition of an
+  apparatus and the cut's movability still rest on Faye and Jaksland's
+  quotations; they wait on a reading of LIT-1657, which is Unavailable.
 formerly:
 - TERM-tmp0est4
 title: 'cut'
@@ -25,11 +41,6 @@ history:
     unavailable" corrected, in place, as the term is unadopted, at the
     status review's ruling (the owner delegated these rulings; ADR-057).
     The definition's content is unchanged.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-12'
   note: >-
@@ -70,7 +81,6 @@ draws_on:
 - THEORY-1076
 - THEORY-2333
 ---
-<!-- inactive-ok-file: LIT-1653 LIT-1657 — Unavailable or Deferred; Barad's texts, unread; the agential sense is the exchange's account of her and the readings' quotations -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed; the claim stated in the agential sense -->
 
 # TERM-087: cut
@@ -160,18 +170,7 @@ corrected in place, the TERM being unadopted. Barad 2012 ([NOTE-1458](../notes.d
 read 2026-10-30, confirms the cut in her own words and leaves the apparatus
 clause and the movability where they were.
 
-## Note of 2026-10-30: what holds it back
-
-The core of the agential sense is now confirmed in Barad's words (2012, p.
-32; [NOTE-1458](../notes.d/NOTE-1458.md)). What is not confirmed is that an apparatus enacts the
-cut, Barad's definition of an apparatus, and the cut's movability: these
-rest only on Faye and Jaksland's quotations of Barad 2007 ([NOTE-1220](../notes.d/NOTE-1220.md),
-[NOTE-1230](../notes.d/NOTE-1230.md)). The 2012 essay says "a specific intra-action enacts an
-agential cut" and uses "apparatus" only of the two-slit set-up. Those
-clauses, which [CLAIM-476](../claims.d/CLAIM-476.md) uses, wait on a reading of [LIT-1657](../literature.d/LIT-1657.md).
-
 ## Note of 2026-10-31: one paper, two senses
-
 
 Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md)) cite Barad (2003, p. 815) for
 the agential cut and use it in two senses. At p. 1357: "Describing an
@@ -188,7 +187,3 @@ to. The paper does not separate the two, and [NOTE-1484](../notes.d/NOTE-1484.md
 that perspectivism and realism pull against each other in it, is this
 ambiguity. A citation of the paper for "agential cut" should say which
 page it means. No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Bencherki, Brummans and Vézy ([LIT-1902](../literature.d/LIT-1902.md), read 2026-10-31) cite Barad for the agential cut, but at second hand and in two senses (note of 2026-10-31), so they confirm nothing of the third sense. That an apparatus enacts the cut, Barad's definition of an apparatus and the cut's movability still rest on Faye and Jaksland's quotations; they wait on a reading of [LIT-1657](../literature.d/LIT-1657.md), which is Unavailable.

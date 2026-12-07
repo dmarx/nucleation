@@ -25,8 +25,6 @@ summary: >-
   Kuramoto update, with the conditioning input acting as a symmetry-breaking
   field. Here as context for the architecture of [LIT-2787](../literature.d/LIT-2787.md).
 ---
-<!-- inactive-ok-file: NOTE-2107 — Skimmed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 
 # THEORY-2036: Kuramoto layers need symmetry-breaking bias
 

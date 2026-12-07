@@ -19,11 +19,7 @@ history:
     First Contact RL" (ChatGPT, shared 2026-11-22); checked with python3 -I.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): rests on CLAIM-1186, promoted in the same
-    change; the identity is the dual norm's definition, and the example
-    checks.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

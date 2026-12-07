@@ -1,6 +1,10 @@
 ---
 number: 1023
 status: Proposed
+status_note: >-
+  On 2026-11-23: CASE-393 is now Active and reproduces; this is one of
+  two readings of its counts, with CLAIM-1068, and the choice between
+  them is the owner's under ADR-127.
 formerly:
 - CLAIM-tmp49ilj
 title: 'Re-derivation shows undiscovered codes'
@@ -72,9 +76,3 @@ reconstructions cannot measure that.
   whatever the cause.
 - It does not say the record's views made codes discoverable. That is
   what the counts call into question.
-
-## Note of 2026-11-23: what holds it back
-
-[CASE-393](../cases.d/CASE-393.md) is now Active and reproduces; this is one of two readings of
-its counts, with [CLAIM-1068](CLAIM-1068.md), and the choice between them is the owner's
-under [ADR-127](../decisions.d/ADR-127.md).

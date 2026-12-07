@@ -35,7 +35,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3614 — Deferred; the unread source of the expected account -->
 
 # THEORY-2519: The Rényi efficiency of a tokenization's token distribution predicts translation quality better than its compressed length does
 

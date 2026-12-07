@@ -36,7 +36,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3593 — Deferred; the unread source of the expected account -->
 
 # THEORY-2518: Letting the kernel bandwidth vary as the inverse square root of the density lowers the bias of a kernel density estimate by two orders
 

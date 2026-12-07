@@ -1,6 +1,15 @@
 ---
 number: 1476
 status: Proposed
+status_note: >-
+  On 2026-11-06: The full paper is unread: the short version read in
+  NOTE-1680 defers its model and complete results to it. The version of
+  record, which is open access, was blocked by a bot check, and its
+  abstract says black neighbourhoods were "twice as likely" to be
+  cleared where the title says two to three times; the draft's income
+  gain is 16% or 18% on two different pretreatment means. Reading that
+  version is what is missing; its re-estimation clause then moves to a
+  QUESTION.
 formerly:
 - THEORY-tmpcqo5a
 promote_when: >-
@@ -41,7 +50,6 @@ summary: >-
   measurement. It does not track the displaced or measure the social ties
   the clearances broke. It complements the city-level [THEORY-1470](THEORY-1470.md).
 ---
-<!-- inactive-ok-file: NOTE-1680 — Skimmed, Proposed or new; cited from the reading of LaVoice (2024) as open -->
 
 # THEORY-1476: Urban renewal targeted black neighbourhoods
 
@@ -79,11 +87,3 @@ LaVoice (2024), [LIT-2142](../literature.d/LIT-2142.md); read from a short 2021 
 - That city-level gains were absent: it takes Collins and Shester's as
   given and locates who bore the costs.
 - Anything outside 28 large cities, or about projects funded after 1965.
-
-## Note of 2026-11-06: what holds it back
-
-The full paper is unread: the short version read in [NOTE-1680](../notes.d/NOTE-1680.md) defers its model and complete results to it.
-The version of record, which is open access, was blocked by a bot check, and its abstract says black
-neighbourhoods were "twice as likely" to be cleared where the title says two to three times; the draft's
-income gain is 16% or 18% on two different pretreatment means. Reading that version is what is missing; its
-re-estimation clause then moves to a QUESTION.

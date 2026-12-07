@@ -26,33 +26,9 @@ history:
     checked in scratch/formal/claim582_witness.py, with the control w ≡ 2,
     re-run by the coordinator before the ruling. The claim has no premise,
     no objection is filed, and nothing in the record meets its defeater.
-- version: 3
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §4.2 states its proposition, and §11 its third
-    limit. No other change.
-- version: 4
-  date: '2026-11-22'
-  note: >-
-    A dated note: the regulatory corollary, filed as a claim resting on
-    this one, from the exchange 'Explain First Contact RL' (2026-11-22).
-    No other change.
-- version: 5
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §2 states
-    its proposition, and §9.3 uses it for the redesigned route. No other
-    change.
 - version: 6
   date: '2026-11-25'
-  note: >-
-    Gains the line governing-possibility (atlas scope 14) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -223,7 +199,6 @@ of the original demands needs a change of model. No status change.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A11 and A13
 
-<!-- inactive-ok-file: LIT-3215 — Deferred; registered from the exchange of 2026-11-24, unread -->
 
 The exchange's integrating principle comes in two wordings. A11 §18: "A
 constraint does not merely prevent something from occurring. By

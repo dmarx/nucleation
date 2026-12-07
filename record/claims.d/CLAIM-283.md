@@ -28,10 +28,7 @@ history:
     content is unchanged.
 - version: 4
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract, §4 (ADR-147). No
-    change of title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

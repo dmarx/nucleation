@@ -1,6 +1,29 @@
 ---
 number: 317
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its ground THEORY-406 is Proposed and rests on Skimmed
+  readings of boyd: Chapters 1, 4 and 7 are now read in full
+  (NOTE-1432), the methods chapter and Chapters 5–6 are not, and no
+  study the record holds makes the comparison its promote_when asks for,
+  conflict while the audiences are kept apart against conflict when a
+  channel joins them. The same reading narrows the evidence for the
+  title's last clause. The collisions boyd documents among teenagers are
+  mostly one presentation read by an unintended audience without its
+  context, not presentations that differ by audience meeting
+  (THEORY-406, "What this does not say"), and CASE-064 is of that kind
+  too. The one case of differing presentations colliding is
+  Carmichael's, which the record has only through Meyrowitz, unread.
+
+  On 2026-11-06: Its ground THEORY-406 is still Proposed. boyd's methods
+  chapter is now read (NOTE-1432): interviews and profile observation,
+  with no comparison of conflict while audiences are kept apart against
+  conflict when a channel joins them, which is what THEORY-406's
+  promote_when asks for. No study the record holds makes that
+  comparison. The one case of differing presentations colliding is still
+  Carmichael's, which the record has only through Meyrowitz, unread. The
+  2026-11-06 reading note above qualifies the title's last clause and
+  does not meet the defeated_if.
 formerly:
 - CLAIM-tmp2zbbq
 title: 'Networked media collapse kept-apart audiences'
@@ -47,7 +70,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-406 — Proposed; the reading of boyd this claim grounds in, resting on the same skim -->
 <!-- inactive-ok-file: CLAIM-196 — Proposed; the claim this was split from, which rests on it, cited as open -->
-<!-- inactive-ok-file: NOTE-1432 — Skimmed; the reading of boyd the dated notes cite -->
 
 # CLAIM-317: Networked media collapse kept-apart audiences
 
@@ -87,20 +109,6 @@ distinct contexts are how people "properly locate their performances".
   examples, and the Carmichael case is Meyrowitz's, which the record has not
   read.
 
-## Note of 2026-10-30: what holds it back
-
-Its ground [THEORY-406](../theory.d/THEORY-406.md) is Proposed and rests on Skimmed readings of boyd:
-Chapters 1, 4 and 7 are now read in full ([NOTE-1432](../notes.d/NOTE-1432.md)), the methods chapter
-and Chapters 5–6 are not, and no study the record holds makes the
-comparison its promote_when asks for, conflict while the audiences are kept
-apart against conflict when a channel joins them. The same reading narrows
-the evidence for the title's last clause. The collisions boyd documents
-among teenagers are mostly one presentation read by an unintended audience
-without its context, not presentations that differ by audience meeting
-([THEORY-406](../theory.d/THEORY-406.md), "What this does not say"), and [CASE-064](../cases.d/CASE-064.md) is of that kind too.
-The one case of differing presentations colliding is Carmichael's, which
-the record has only through Meyrowitz, unread.
-
 ## Note of 2026-11-06: boyd, read further
 
 boyd's household chapter ([NOTE-1432](../notes.d/NOTE-1432.md), §6.2.1) qualifies "which is when the
@@ -115,17 +123,6 @@ from their house over her MySpace profile (p. 289). boyd states the
 premise directly: "teens want to be able to interact with their peers
 differently from how they interact with their parents" (p. 287). No
 status change.
-
-## Note of 2026-11-06: what holds it back
-
-Its ground [THEORY-406](../theory.d/THEORY-406.md) is still Proposed. boyd's methods chapter is now read
-([NOTE-1432](../notes.d/NOTE-1432.md)): interviews and profile observation, with no comparison of
-conflict while audiences are kept apart against conflict when a channel
-joins them, which is what [THEORY-406](../theory.d/THEORY-406.md)'s promote_when asks for. No study the
-record holds makes that comparison. The one case of differing presentations
-colliding is still Carmichael's, which the record has only through
-Meyrowitz, unread. The 2026-11-06 reading note above qualifies the title's
-last clause and does not meet the defeated_if.
 
 ## Note of 2026-11-26: tautology, and where the content is
 
@@ -146,4 +143,3 @@ describes ("people keep them apart and script the occasions where they must
 meet") as control of the cover, and draws a consequence this claim does not
 state. Where collapse removes that control, the pressure to repair falls on
 the roles. No status change.
-

@@ -35,20 +35,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.4. No other change.
-- version: 5
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 8 §4 (ADR-147). No change of
-    title or status.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-480, set Answered in the same change.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -190,7 +179,6 @@ further grounds.
   it." [CASE-229](../cases.d/CASE-229.md) shows a matched pair with and without effective review.
 
 ## Note of 2026-11-17: Darwall, one of the claim's three unread grounds, read through a critic
-<!-- inactive-ok-file: LIT-2756 — new or Unavailable; the reading filed on 2026-11-18 and the unread book -->
 
 Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), standing in for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md)). No relation to this claim is written.
 

@@ -25,7 +25,6 @@ promote_when: >-
 summary: >-
   Fuentes (2016), skimmed in [NOTE-1893](../notes.d/NOTE-1893.md) (a permitted excerpt and an interview). The archive as a product of the violence it records.
 ---
-<!-- inactive-ok-file: NOTE-1893 — filed from the exchange "About Plantation Paradise" (2026-11-12), Skimmed -->
 
 # THEORY-1813: Slave archive's violence erases enslaved women
 

@@ -20,10 +20,7 @@ history:
     all"; the question names it as "a real absence". No other change.
 - version: 3
   date: '2026-11-17'
-  note: >-
-    A dated note: A25 of the exchange "Assess Depp Heard Abuse" adds a
-    dissent to the court history this case keeps as an exchange's,
-    unverified. No other change.
+  note: note
 standing: documented
 kind: specimen
 tags:

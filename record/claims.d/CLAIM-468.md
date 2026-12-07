@@ -1,6 +1,23 @@
 ---
 number: 468
 status: Proposed
+status_note: >-
+  On 2026-10-30: The positive half is now read, and holds where goals
+  compete (Orehek et al.). What is unanswered is whether a goal whose
+  priority falls under positive affect shows a weaker hold of the
+  prevailing ordering, or that ordering moving effort to the goal
+  furthest behind, which is how Carver's satisficing account reads the
+  shift (Fulford et al., p. 1021), and which CLAIM-505 presses as an
+  objection. The claim does not argue the first, and until it does its
+  positive half shows a goal losing priority, not the ordering losing
+  its hold.
+
+  On 2026-11-29: CLAIM-505's reply is unanswered: on Carver's
+  satisficing reading a goal's lowered priority under positive affect is
+  the prevailing ordering moving effort to the goal furthest behind, and
+  this claim does not argue that it is instead a weaker hold of the
+  ordering, which its positive half needs. Its negative half rests on
+  one model, Hesp et al.'s T-maze agent.
 formerly:
 - CLAIM-tmpra2cf
 title: 'Valence intensity need not be potential strength'
@@ -131,22 +148,3 @@ raise mood (their Table 1: −0.09 and −0.06, against −0.04 in the control),
 so the affect in that path is not shown to be positive. None of the three
 measured graded affect, so they bear on positive valence against neutral,
 not on intensity within a sign.
-
-## Note of 2026-10-30: what holds it back
-
-The positive half is now read, and holds where goals compete (Orehek et
-al.). What is unanswered is whether a goal whose priority falls under
-positive affect shows a weaker hold of the prevailing ordering, or that
-ordering moving effort to the goal furthest behind, which is how Carver's
-satisficing account reads the shift (Fulford et al., p. 1021), and which
-[CLAIM-505](CLAIM-505.md) presses as an objection. The claim does not argue the
-first, and until it does its positive half shows a goal losing priority,
-not the ordering losing its hold.
-
-## Note of 2026-11-29: what holds it back
-
-[CLAIM-505](CLAIM-505.md)'s reply is unanswered: on Carver's satisficing reading a goal's
-lowered priority under positive affect is the prevailing ordering moving
-effort to the goal furthest behind, and this claim does not argue that it is
-instead a weaker hold of the ordering, which its positive half needs. Its
-negative half rests on one model, Hesp et al.'s T-maze agent.

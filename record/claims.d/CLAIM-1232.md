@@ -23,11 +23,7 @@ history:
     No other change; no change of status.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -65,7 +61,6 @@ summary: >-
   registered as LIT-3225 (Deferred, not read).
 ---
 <!-- inactive-ok-file: CLAIM-171 — Proposed; the owner's readings and the held claims this extends -->
-<!-- inactive-ok-file: LIT-3225 — Deferred; Barthes's essay, registered for this claim and not read -->
 
 # CLAIM-1232: Memes can diversify the perspectives they touch
 

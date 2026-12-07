@@ -1,6 +1,14 @@
 ---
 number: 436
 status: Proposed
+status_note: >-
+  On 2026-11-06: The title asserts the functional hypothesis itself, so
+  it needs what its promote_when names: one pain predicate shown to
+  apply across physically different organisms by the same functional
+  criteria, and an independent reason for condition (3). Neither is in
+  the record. The text is read only in an excerpt (NOTE-335); the
+  located course copy of the reprint, and its archived capture, could
+  not be fetched on 2026-11-06 (LIT-396).
 formerly:
 - THEORY-tmp4k9ec
 promote_when: >-
@@ -46,8 +54,6 @@ summary: >-
   comparative plausibility, not evidence.
 ---
 <!-- inactive-ok-file: THEORY-043 THEORY-095 THEORY-638 — Proposed; named as related or rival accounts in Connections and prose, not leaned on as settled -->
-<!-- inactive-ok-file: LIT-396 — Unavailable; the original is closed, and this account rests on the reprint excerpt read in NOTE-335, which quotes the hypothesis verbatim -->
-<!-- inactive-ok-file: NOTE-335 — Skimmed; the excerpt this account rests on, and it says so -->
 
 # THEORY-436: Pain is a functional state, not a brain state
 
@@ -135,11 +141,3 @@ no such search; its support is plausibility.
   case pressed against functionalism about experience as such.
 - **The causal-powers alternative.** Searle ([THEORY-638](THEORY-638.md)) rejects the
   functional route for intentionality.
-
-## Note of 2026-11-06: what holds it back
-
-The title asserts the functional hypothesis itself, so it needs what its promote_when names: one
-pain predicate shown to apply across physically different organisms by the same functional
-criteria, and an independent reason for condition (3). Neither is in the record. The text is read
-only in an excerpt ([NOTE-335](../notes.d/NOTE-335.md)); the located course copy of the reprint, and its archived capture,
-could not be fetched on 2026-11-06 ([LIT-396](../literature.d/LIT-396.md)).

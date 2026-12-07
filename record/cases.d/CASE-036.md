@@ -10,11 +10,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from A22 of the exchange "Graph Learning
-    Applications": the self-sustaining emergency as a loss of the
-    evidence needed to lift it, and release as a separate capacity. The
-    case is unchanged.
+  note: note
 standing: fictional
 kind: thought-experiment
 tags:

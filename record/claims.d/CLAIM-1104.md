@@ -14,33 +14,9 @@ statement: >-
   demands, conserving selectively what enables later transformation
 version: 5
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §5, §6
-    and §15 state it: not one scale, adequacy relative to the demands. No
-    other change.
-- version: 3
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 14 formal centre (ADR-147). No
-    change of title or status.
-- version: 4
-  date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility as well, as proposed in the black-sheep
-    section of the realizability executive summary, rechecked and
-    checked against ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: An organization in which every identity-conserving constraint

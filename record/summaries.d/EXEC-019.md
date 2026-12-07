@@ -9,10 +9,7 @@ date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Set Current at the owner's word of 2026-12-02: "set the execs
-    current". Promoted the same day from the line's workshop summary,
-    written from its line view (ADR-162). The text is unchanged.
+  note: status
 tags:
 - agency
 - self-governance
@@ -33,7 +30,7 @@ bears_on:
 - QUESTION-488
 - QUESTION-440
 ---
-<!-- inactive-ok-file: QUESTION-015 CLAIM-010 CLAIM-012 ARG-240 — Answered, Rejected or Superseded; the root question the thesis answers, two early readings the line gave up, and an argument left on the line -->
+<!-- inactive-ok-file: CLAIM-010 CLAIM-012 ARG-240 — Answered, Rejected or Superseded; the root question the thesis answers, two early readings the line gave up, and an argument left on the line -->
 <!-- inactive-ok-file: CLAIM-1566 CLAIM-1555 CLAIM-1570 DISTINCTION-011 CLAIM-169 CLAIM-156 CLAIM-162 CLAIM-868 CASE-310 CASE-309 CLAIM-866 CLAIM-867 CLAIM-024 CLAIM-487 CLAIM-890 CLAIM-1415 CLAIM-1459 TERM-118 TERM-086 CLAIM-1569 CLAIM-1491 CLAIM-1490 — Proposed; the line's members the summary reports, cited with their standing -->
 <!-- inactive-ok-file: CLAIM-661 CASE-195 CLAIM-1487 TERM-207 CLAIM-1323 CLAIM-1325 CLAIM-620 CLAIM-1072 CLAIM-1480 CLAIM-1489 CLAIM-1493 CLAIM-441 CLAIM-872 CASE-419 CLAIM-1122 CLAIM-1191 — Proposed; members linked, or proposed to leave the line, in Membership -->
 

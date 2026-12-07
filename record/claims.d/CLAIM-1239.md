@@ -16,10 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Promoted to Active at the owner's go-ahead of 2026-12-07, under
-    ADR-179, which adopts A's wording: its premises are in force, and
-    CLAIM-1631 rests on it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -64,7 +61,6 @@ summary: >-
   2026-12-07.
 ---
 <!-- inactive-ok-file: CLAIM-728 — Proposed; cited as filed or held beside this entry, whatever its standing -->
-<!-- inactive-ok-file: LIT-3241 — Deferred; cited as filed or held beside this entry, whatever its standing -->
 
 # CLAIM-1239: Contract-like relations govern deviation
 

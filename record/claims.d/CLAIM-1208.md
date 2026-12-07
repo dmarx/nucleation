@@ -13,9 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §1 and A29 §11 (see the note). No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -50,7 +48,7 @@ summary: >-
   are a case on the proof-relevant side. The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 CLAIM-949 — Proposed or Skimmed; the reading this rests on and the entries it is stated against -->
+<!-- inactive-ok-file: THEORY-2307 CLAIM-949 — Proposed or Skimmed; the reading this rests on and the entries it is stated against -->
 
 # CLAIM-1208: Proof relevance turns on later use of evidence
 

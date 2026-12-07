@@ -1,6 +1,26 @@
 ---
 number: 317
 status: Proposed
+status_note: >-
+  On 2026-10-30: The book (LIT-1004) is still unread, and the
+  promote_when says secondary summaries cannot settle it. Maitra
+  (LIT-1852, read in NOTE-1428) reports the book, with its pages, as
+  differing from the précis on both of the promote_when's points:
+  testimonial injustice needs identity prejudice (book pp. 35, 42), and
+  hermeneutical injustice is defined through hermeneutical
+  marginalization, which may be "systematic, or incidental" (pp. 153,
+  158). With Fricker's own 2006 paper (THEORY-326), two sources now
+  place the book's definitions where this account's caveats expected a
+  narrowing. If a reading of the book confirms them, this account is
+  refuted as a statement of Fricker, as its promote_when says.
+
+  On 2026-11-06: The book (LIT-1004) is still unread: on 2026-11-06 no
+  lawful copy of it or of chapters 1 and 7 was found, and the one full
+  copy located is an upload of the whole in-copyright book, which
+  ADR-074 excludes. The promote_when's test, the book's own definitions,
+  is therefore unmet. Two read sources (THEORY-326, LIT-1852) still
+  place those definitions where this title would be refuted as a
+  statement of Fricker.
 formerly:
 - THEORY-tmplo3ff
 promote_when: >-
@@ -41,14 +61,9 @@ history:
     CLAIM-406's grounds, which cites it only under "Where it bears", so
     CLAIM-406 is removed from this reading's supports list. The account
     and its status are unchanged.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Long (LIT-2667) read on 2026-11-16, NOTE-2026. No change of status or title.
 - version: 5
   date: '2026-11-16'
-  note: >-
-    A dated note added: Harsey and Freyd (LIT-2710) read on 2026-11-16, NOTE-2020. No change of status or title.
+  note: note
 tags:
 - epistemology
 - ethics
@@ -68,8 +83,6 @@ summary: >-
 bears_on:
 - QUESTION-072
 ---
-<!-- inactive-ok-file: LIT-1004 — Unavailable; read only through the author's précis, filed with that skim on 2026-10-14 -->
-<!-- inactive-ok-file: NOTE-832 — Skimmed; the reading of the précis this account rests on -->
 
 # THEORY-317: Epistemic injustice wrongs one as a knower
 
@@ -158,27 +171,6 @@ conceptual account with two examples, offered in summary.
   making sense of a social experience and to a group's powerlessness in
   shaping the shared resources. The gloss is Leonelli's use, not
   Fricker's definition.
-
-## Note of 2026-10-30: what holds it back
-
-The book ([LIT-1004](../literature.d/LIT-1004.md)) is still unread, and the promote_when says secondary
-summaries cannot settle it. Maitra ([LIT-1852](../literature.d/LIT-1852.md), read in [NOTE-1428](../notes.d/NOTE-1428.md))
-reports the book, with its pages, as differing from the précis on both of
-the promote_when's points: testimonial injustice needs identity prejudice
-(book pp. 35, 42), and hermeneutical injustice is defined through
-hermeneutical marginalization, which may be "systematic, or incidental"
-(pp. 153, 158). With Fricker's own 2006 paper ([THEORY-326](THEORY-326.md)), two sources
-now place the book's definitions where this account's caveats expected a
-narrowing. If a reading of the book confirms them, this account is refuted
-as a statement of Fricker, as its promote_when says.
-
-## Note of 2026-11-06: what holds it back
-
-The book ([LIT-1004](../literature.d/LIT-1004.md)) is still unread: on 2026-11-06 no lawful copy of it or of chapters 1 and 7 was
-found, and the one full copy located is an upload of the whole in-copyright book, which [ADR-074](../decisions.d/ADR-074.md)
-excludes. The promote_when's test, the book's own definitions, is therefore unmet. Two read sources
-([THEORY-326](THEORY-326.md), [LIT-1852](../literature.d/LIT-1852.md)) still place those definitions where this title would be refuted as a
-statement of Fricker.
 
 ## Note of 2026-11-16: Long, read
 

@@ -38,12 +38,7 @@ history:
     The title, the thesis and the status are unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, or it is a premise of
-    entries that are, and the review found nothing on the record against
-    holding it. It answers QUESTION-507, set Answered in the same change.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -100,11 +95,9 @@ bears_on:
 - QUESTION-507
 ---
 <!-- inactive-ok-file: THEORY-2179 — Proposed; the reading of Bak, Tang and Wiesenfeld cited in the note of 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2991 until 2027-05-22 — Unavailable since 2026-11-22, registered 2026-11-21 from the exchange; read through its companion -->
 <!-- inactive-ok-file: ARG-196 ARG-199 — Proposed or new; the companion's reading, the supplement and their arguments, 2026-11-22 -->
-<!-- inactive-ok-file: ARG-163 LIT-3028 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
+<!-- inactive-ok-file: ARG-163 — Proposed, Deferred or new; the finite-window reading, its argument and the work it names, 2026-11-22 -->
 <!-- inactive-ok-file: ARG-128 — Proposed; the reading of Dambre and colleagues and its argument, 2026-11-21 -->
-<!-- inactive-ok-file: NOTE-2292 — Skimmed; the passage of Calvet, Reulet and Rouat read 2026-11-22 -->
 
 # CLAIM-809: Criticality reshapes, not raises, computation
 

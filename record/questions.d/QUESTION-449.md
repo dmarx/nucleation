@@ -6,12 +6,6 @@ formerly:
 title: 'When an organization reproduces a mechanism that keeps its harm non-legible, does it matter to whether the counter-normativity is the organization''s own that another installed the mechanism, or does only whose process now maintains it decide?'
 version: 4
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    A dated note: Thompson's lecture and Stute's story, read at the
-    owner's request, and CASE-232, a mechanism installed by one
-    party and reproduced through a host's routine. No other change.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -19,11 +13,7 @@ history:
     `bears_on` to this question, since ADR-092. No other change.
 - version: 4
   date: '2026-11-17'
-  note: >-
-    A dated note: A7 §7–8 and A9 §3 and §5 of the exchange "Assess
-    Depp Heard Abuse" propose, for persons, a split between
-    responsibility for forming a disposition and for the act it
-    produces. No other change.
+  note: note
 tags:
 - ethics
 - self-governance

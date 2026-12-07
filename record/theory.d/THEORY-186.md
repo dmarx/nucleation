@@ -1,6 +1,17 @@
 ---
 number: 186
 status: Proposed
+status_note: >-
+  On 2026-10-29: No held result proves that a two-layer linear network
+  started from small random, unbalanced weights converges to the
+  decoupled solution as the initial scale goes to zero; LIT-862 shows it
+  in simulation (Fig. 3C), and LIT-864 solves unbalanced starts only
+  when already decoupled. A simulation run at the fifteenth status
+  review agrees (four modes, five seeds per scale: as the scale falls
+  from 10⁻¹ to 10⁻⁴, the off-diagonal part of the product falls from 15%
+  to 2% of the largest strength, and the deviation from the aligned
+  logistic from 33% to 0.1%), which the promote_when rules out as
+  settling it.
 formerly:
 - THEORY-tmpuusea
 promote_when: >-
@@ -49,9 +60,7 @@ history:
     supports edge here is removed. The claim and status are unchanged.
 - version: 5
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-774 shows the staged order
-    depends on the update rule. No change of status or title.
+  note: note
 tags:
 - representation-learning
 - learning-theory
@@ -169,18 +178,6 @@ So balance is less special under SGD than under gradient flow. But the
 attraction acts over the long run, at stationarity. It does not supply
 balance during the stage-like transitions this account describes, which
 still need the balanced start, or something close to it.
-
-## Note of 2026-10-29: what holds it back
-
-No held result proves that a two-layer linear network started from small
-random, unbalanced weights converges to the decoupled solution as the
-initial scale goes to zero; [LIT-862](../literature.d/LIT-862.md) shows it in simulation (Fig. 3C), and
-[LIT-864](../literature.d/LIT-864.md) solves unbalanced starts only when already decoupled. A simulation
-run at the fifteenth status review agrees (four modes, five seeds per
-scale: as the scale falls from 10⁻¹ to 10⁻⁴, the off-diagonal part of the
-product falls from 15% to 2% of the largest strength, and the deviation
-from the aligned logistic from 33% to 0.1%), which the promote_when rules
-out as settling it.
 
 ## Note of 2026-11-19: Chen, Kunin, Yamamura and Ganguli, read
 Background ([NOTE-2127](../notes.d/NOTE-2127.md)): Chen and colleagues extend this line of deep linear analysis to stochastic gradient flow, where collapse keeps weak noisy singular modes from being learned (§6).

@@ -75,7 +75,7 @@ The evidence base throughout is second-hand: press reports, Reddit posts, and co
 
 ## Note of 2026-11-27: the ideas filed
 
-<!-- inactive-ok-block: DISTINCTION-006 DISTINCTION-005 TERM-191 TERM-187 ARG-270 LIT-3275 — new; filed at the owner's word -->
+<!-- inactive-ok-block: DISTINCTION-006 DISTINCTION-005 TERM-191 TERM-187 ARG-270 — new; filed at the owner's word -->
 
 At the owner's word ("file the ideas"), four offers from the reading are filed:
 - [DISTINCTION-006](../distinctions.d/DISTINCTION-006.md), between a delusion about a chatbot ([TERM-191](../terms.d/TERM-191.md)) and one co-created with it ([TERM-187](../terms.d/TERM-187.md)). This question is about the second.

@@ -45,7 +45,6 @@ summary: >-
 bounds:
 - CLAIM-525
 ---
-<!-- inactive-ok-file: LIT-1648 LIT-1900 — Unavailable; Simondon's own texts, whose reading would settle this -->
 
 # THEORY-1534: Information is disparity, not a signal
 

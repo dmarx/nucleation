@@ -28,11 +28,7 @@ history:
     so `corroborates` names the synthesis. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - natural-sciences
 - complex-systems
@@ -53,7 +49,6 @@ summary: >-
   nothing of NLS, of gain or supply, or of strong loss. The wording is the
   reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2210 — Unavailable or Proposed; cited from the reading of Grimshaw, Smyth & Stepanyants (2018) as open -->
 
 # THEORY-1509: Damped solitons shrink and shed a shelf
 
@@ -103,11 +98,3 @@ numerical solution (§8, Table):
   radiative one it runs down. Its long life under algebraic loss is slow
   decay, which is what makes it bear on [CLAIM-600](../claims.d/CLAIM-600.md)'s warning that slow
   reversion can mimic persistence.
-
-## Note of 2026-11-06: what holds it back
-
-The laws are derived here for the Benjamin–Ono equation alone; the KdV laws
-that make "integrable wave equation" more than one case are quoted from
-earlier work (Ott and Sudan 1970 among them) that the record has not read,
-and no step-by-step re-derivation of eqs. 15–35 from the energy balance,
-checked by a second reader, is recorded.

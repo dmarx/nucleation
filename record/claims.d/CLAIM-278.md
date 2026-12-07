@@ -10,19 +10,6 @@ statement: >-
   shared-organization thesis has not yet said what it forbids
 version: 6
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A47's router result, reported for the objection, and
-    CASE-158. The claim is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the router result reproduced and run with equal
-    audit delay and cost (CASE-162), the lab's later restrictions,
-    and a comparator pilot. Extended the same day with the lab's v2.3
-    matched comparator (dmarx/PerspectiveLab@e9efcf4). The claim is
-    unchanged.
 - version: 4
   date: '2026-10-26'
   note: >-

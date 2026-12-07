@@ -41,7 +41,6 @@ summary: >-
   not say that the wasp's control of the virus is complete: a wasp
   polymerase and wasp-derived virulence genes are part of the system.
 ---
-<!-- inactive-ok-file: NOTE-2323 — Unfetched or new; the work and its reading -->
 
 # THEORY-2233: Wasps deliver domesticated viruses to hosts
 

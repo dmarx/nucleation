@@ -38,18 +38,9 @@ history:
     "What the record holds" now names the THEORYs filed from the two
     cases' own readings, THEORY-627 (LIT-179) and THEORY-659
     (LIT-084). Neither answers the question.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Rubel, Castro and Pham (LIT-2691) read on 2026-11-16, NOTE-2031. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
 - version: 8
   date: '2026-11-16'
-  note: >-
-    A dated note added: Nagel (LIT-2662) read on 2026-11-16, NOTE-2015. No change of status or title.
+  note: note
 tags:
 - persuasion-and-influence
 - social-ontology

@@ -1,6 +1,15 @@
 ---
 number: 498
 status: Proposed
+status_note: >-
+  On 2026-10-30: The measurement its defeated_if names has not been
+  made: no reading in the record compares an averaged network's layer
+  features with the average of its members' features, for soups of many
+  fine-tuned models or for SWA iterates (QUESTION-318). Its ground,
+  THEORY-111, measured pairs at three interpolation points and found
+  features proportional to the interpolation in nearly every layer, not
+  equal to it in every layer, so a reading that answers this should test
+  proportionality layer by layer.
 formerly:
 - CLAIM-tmp4vtm7
 title: 'Averaging weights in a basin averages features'
@@ -12,17 +21,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Zhou et al. (2024), LIT-2646, read in
-    NOTE-1973, assert the step from weight averaging to feature
-    averaging and measure it for soups of 5 CIFAR-10 and 10 ImageNet
-    ViT-B/32 fine-tunes, finding approximate equality; THEORY-1890
-    corroborates the claim. SWA iterates and decoder-only language models
-    are not measured. In the summary, the sentence "No source measured or
-    asserts it: it is the record's step from pairs to many-model averages,
-    and its defeater is the averaging half of the old promote_when.", now
-    false, is replaced by one naming the reading and what it leaves. No
-    status change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,16 +72,6 @@ interpolation between two endpoints. A many-model average needs the
 conditions of Zhou et al.'s Theorem 1 to hold jointly for every member,
 and nothing in the record tests that. Nor does it say why averaging
 improves accuracy where it does.
-
-## Note of 2026-10-30: what holds it back
-
-The measurement its defeated_if names has not been made: no reading in the
-record compares an averaged network's layer features with the average of
-its members' features, for soups of many fine-tuned models or for SWA
-iterates ([QUESTION-318](../questions.d/QUESTION-318.md)). Its ground, [THEORY-111](../theory.d/THEORY-111.md), measured pairs at three
-interpolation points and found features proportional to the interpolation
-in nearly every layer, not equal to it in every layer, so a reading that
-answers this should test proportionality layer by layer.
 
 ## Note of 2026-11-15: Zhou, Chen, Chen, Zhang & Yan (2024), read
 

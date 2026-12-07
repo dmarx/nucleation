@@ -93,7 +93,6 @@ summary: >-
   Cam's deficiency.
 ---
 <!-- inactive-ok-file: CLAIM-258 — Proposed; the proposal this was split from, the objection whose worked case it measures, and the directed-fidelity thesis, cited as open -->
-<!-- inactive-ok-file: LIT-778 — Unavailable; Torgersen, unread here, named for the constants and not leaned on -->
 
 # CLAIM-326: Positive Bayes-risk increase tracks Blackwell
 

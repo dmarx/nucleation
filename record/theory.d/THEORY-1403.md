@@ -28,7 +28,6 @@ summary: >-
   place without an external laser and field, nor anything about an
   actuator coupling to and decoupling from a separate structure.
 ---
-<!-- inactive-ok-file: LIT-2113 — Unfetched and new; the original Deng et al. (2020) stand in for, cited as open -->
 
 # THEORY-1403: Laser-rewritable magnetization reprograms films
 

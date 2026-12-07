@@ -18,10 +18,6 @@ history:
     Citron (2008) read; automation lowers the cost of deciding while
     challenge comes to need costly decoding of the system, which
     corroborates the claim.
-- version: 3
-  date: '2026-11-22'
-  note: >-
-    A dated note added: Frischmann and Benesch (LIT-3136) registered and read on 2026-11-22 for LEAD-152, NOTE-2359. No change of status or title.
 - version: 4
   date: '2026-11-23'
   note: >-
@@ -29,12 +25,6 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §13.3. No other change.
-- version: 5
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract (ADR-147). No change
-    of title or status.
 - version: 6
   date: '2026-12-07'
   note: >-
@@ -46,12 +36,7 @@ history:
     No change to the statement.
 - version: 7
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

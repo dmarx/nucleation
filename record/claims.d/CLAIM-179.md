@@ -1,6 +1,16 @@
 ---
 number: 179
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its premise, Grudin's disparity account (THEORY-311),
+  is Proposed: no study in the record measures, member by member, the
+  extra work asked and the benefit received across groupware. The
+  record's own reading of LIT-757 finds the one issue-based system
+  Grudin cites abandoned for a political reason, not the disparity, and
+  LIT-758 reports IBIS adopted. The title says the disparity is removed,
+  while the body says it moves to the owner's reviewing, which is the
+  mechanism the defeat condition names. Nothing beyond the record's own
+  five weeks says whether that sinks agent-filed records.
 formerly:
 - CLAIM-tmp6b44r
 title: 'Agent filing removes the cost disparity'
@@ -63,9 +73,7 @@ summary: >-
   flooding. This claim states why. Proposed: the record has run for one
   week.
 ---
-<!-- inactive-ok-file: LIT-930 — Unavailable; no copy could be obtained, cited for what it is standardly cited for, and marked unread in the text -->
 <!-- inactive-ok-file: CLAIM-176 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
-<!-- inactive-ok-file: LIT-759 LIT-760 LIT-761 — Unavailable; no copy could be obtained, cited for the argument ADR-030 summarises them for, not for a reading here -->
 <!-- inactive-ok-file: THEORY-1726 THEORY-1739 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-179: Agent filing removes the cost disparity
@@ -166,18 +174,6 @@ qualifies the claim twice.
 
 What Lee's seven issues are ([LIT-760](../literature.d/LIT-760.md)) remains unknown here: the paper is
 Unavailable.
-
-## Note of 2026-10-30: what holds it back
-
-Its premise, Grudin's disparity account ([THEORY-311](../theory.d/THEORY-311.md)), is Proposed: no
-study in the record measures, member by member, the extra work asked and
-the benefit received across groupware. The record's own reading of
-[LIT-757](../literature.d/LIT-757.md) finds the one issue-based system Grudin cites abandoned for a
-political reason, not the disparity, and [LIT-758](../literature.d/LIT-758.md) reports IBIS adopted. The
-title says the disparity is removed, while the body says it moves to the
-owner's reviewing, which is the mechanism the defeat condition names.
-Nothing beyond the record's own five weeks says whether that sinks
-agent-filed records.
 
 ## Note of 2026-11-12: Tempich, Pinto, Sure and Staab and Chesñevar et al., read
 

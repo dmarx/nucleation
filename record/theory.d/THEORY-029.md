@@ -1,6 +1,16 @@
 ---
 number: 29
 status: Proposed
+status_note: >-
+  On 2026-10-30: "Identification and Wholeheartedness" (LIT-575) is
+  still Unavailable, and the promote_when asks for it first-hand.
+  Holton's handout (NOTE-1455) reports a resonance condition in the
+  checking case and none in the conflict case, so whether Velleman's
+  unwitting decision reaches the 1987/88 view turns on the conflict
+  case, which has not been run against the essay's text. The other
+  replies the promote_when names (LIT-695, LIT-596, Watson 1975) are
+  unread. <!-- inactive-ok-file: CLAIM-281 — Proposed; cited in the
+  history note of 2026-11-11, the first application of bounds -->
 formerly:
 - THEORY-tmp82qc5
 promote_when: >-
@@ -116,7 +126,6 @@ bounds:
 <!-- inactive-ok-file: THEORY-120 — Proposed; the hierarchical account this one argues against, declared its rival -->
 <!-- inactive-ok-file: THEORY-056 THEORY-040 — Proposed or Deferred; named as the theory or work this one bears on, from the lint report of 2026-10-03 -->
 <!-- inactive-ok-file: THEORY-054 — Proposed; the SDT account named in Connections, nothing here rests on it -->
-<!-- inactive-ok-file: LIT-575 LIT-596 — Unavailable; Frankfurt's 1987/88 essay and Bratman's "Three Theories", named as the unread replies that would move this, not leaned on -->
 <!-- inactive-ok-file: THEORY-076 THEORY-065 THEORY-075 — Proposed; Bratman's and Korsgaard's accounts, named in Connections as candidate stopping points, nothing here rests on them -->
 
 # THEORY-029: Higher-order attitudes can't confer ownership
@@ -224,14 +233,3 @@ Frankfurt's own stopping point there is the decisive commitment, which
 "resounds" through the higher orders (p. 16). On this account it is either
 disownable or specified so as to include the agent's participation, so it
 lands on the dilemma like the others.
-
-## Note of 2026-10-30: what holds it back
-
-"Identification and Wholeheartedness" ([LIT-575](../literature.d/LIT-575.md)) is still Unavailable, and
-the promote_when asks for it first-hand. Holton's handout ([NOTE-1455](../notes.d/NOTE-1455.md))
-reports a resonance condition in the checking case and none in the
-conflict case, so whether Velleman's unwitting decision reaches the
-1987/88 view turns on the conflict case, which has not been run against
-the essay's text. The other replies the promote_when names ([LIT-695](../literature.d/LIT-695.md),
-[LIT-596](../literature.d/LIT-596.md), Watson 1975) are unread.
-<!-- inactive-ok-file: CLAIM-281 — Proposed; cited in the history note of 2026-11-11, the first application of bounds -->

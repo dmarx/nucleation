@@ -14,10 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Promoted to Active at the owner's go-ahead of 2026-12-07, under
-    ADR-179, which adopts A's wording: its premises are in force, and
-    CLAIM-1631 rests on it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -67,7 +64,6 @@ summary: >-
   2026-12-07.
 ---
 
-<!-- inactive-ok-file: LIT-3259 — Proposed or Deferred; the owner's thesis, the held claims on exploited commitment, compensation and vulnerability, the question and the work filed with this, and the regulatory-surplus claim -->
 
 # CLAIM-1212: Reliance alone does not make something owed
 

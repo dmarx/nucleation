@@ -42,42 +42,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.1. No other change.
-- version: 4
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 3 abstract, §1 (ADR-147). No
-    change of title or status.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 05. No other
-    change.
-- version: 6
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A34's H3 (see the note). No other change.
-- version: 7
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A25 §1 (see the note). No other change.
-- version: 8
-  date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-095, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 9
   date: '2026-12-05'
-  note: >-
-    Flagged at the owner's direction of 2026-12-05 (ADR-171):
-    novelty-unchecked: proposed for publication, and no one has
-    checked whether others have written it. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -144,7 +111,7 @@ summary: >-
   fixed mechanism ([CLAIM-582](CLAIM-582.md)). No claim joined constraint, amortization and
   capability.
 ---
-<!-- inactive-ok-file: ADR-144 ADR-147 ADR-149 CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: ADR-144 CLAIM-1693 CLAIM-1694 CLAIM-1740 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 
 # CLAIM-761: Stabilized constraints as stored work

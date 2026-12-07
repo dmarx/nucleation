@@ -68,7 +68,6 @@ summary: >-
   with no partner specificity, cohesion or control.
 ---
 <!-- inactive-ok-file: THEORY-1200 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: LIT-1597 — Open, Deferred, Unavailable, Proposed or unmerged; the question this answers in part, the reading it comes from and the works and account set beside it, nothing here rests on them -->
 
 # THEORY-1108: Asgard ancestor was likely syntrophic
 

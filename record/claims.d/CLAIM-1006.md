@@ -19,12 +19,7 @@ history:
     reading.
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -57,7 +52,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 NOTE-2396 NOTE-2412 NOTE-2411 — new; filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1022 CLAIM-1052 — new; filed by the lead run of 2026-11-23 -->
 <!-- inactive-ok-file: CLAIM-332 — Proposed; the claim whose note this finding revises -->
 
 # CLAIM-1006: Only the actor testifies on the Juggernaut line

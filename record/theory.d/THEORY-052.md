@@ -1,6 +1,22 @@
 ---
 number: 52
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed by the sixth status review. The record
+  holds no prospective or interventional study in which need
+  frustration, measured other than by a self-report sharing content with
+  distress, precedes or mediates symptoms of more than one disorder.
+  Campbell et al. (2018a), the one longitudinal study cited, is unread.
+  CLAIM-368 now cites this reading as corroboration, not as a ground.
+
+  On 2026-11-06: The works read on 2026-11-03 (NOTE-1533, NOTE-1510,
+  NOTE-1530, NOTE-1527, NOTE-1526, NOTE-1500) give one prospective
+  result for one disorder, all self-report and with reverse prediction
+  at one lag, and a measure whose satisfaction–frustration split may be
+  item keying, which the promote_when now excludes (version 2). No study
+  shows frustration, measured apart from self-report sharing content
+  with distress and not as a keying split, preceding or mediating
+  symptoms of more than one disorder.
 formerly:
 - THEORY-tmpgm24m
 promote_when: >-
@@ -134,14 +150,6 @@ The transdiagnostic claim is the 2020 authors' proposal, which they call
   need frustration as the process; it does not yet meet that paper's standard
   of a process shown to mediate change.
 
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. The record holds no prospective or interventional study in which need
-frustration, measured other than by a self-report sharing content with
-distress, precedes or mediates symptoms of more than one disorder. Campbell
-et al. (2018a), the one longitudinal study cited, is unread.
-[CLAIM-368](../claims.d/CLAIM-368.md) now cites this reading as corroboration, not as a ground.
-
 ## Note of 2026-11-02: two separate objections to its evidence
 
 In the exchange "Assess SDT Coverage" (2026-11-02), A3 asked for the evidence to be "reassess[ed] separately".
@@ -185,10 +193,6 @@ None meets the promote_when.
   frustration–ill-being link "has yet to be meta-analytically investigated".
 
 The status is unchanged.
-
-## Note of 2026-11-06: what holds it back
-
-The works read on 2026-11-03 ([NOTE-1533](../notes.d/NOTE-1533.md), [NOTE-1510](../notes.d/NOTE-1510.md), [NOTE-1530](../notes.d/NOTE-1530.md), [NOTE-1527](../notes.d/NOTE-1527.md), [NOTE-1526](../notes.d/NOTE-1526.md), [NOTE-1500](../notes.d/NOTE-1500.md)) give one prospective result for one disorder, all self-report and with reverse prediction at one lag, and a measure whose satisfaction–frustration split may be item keying, which the promote_when now excludes (version 2). No study shows frustration, measured apart from self-report sharing content with distress and not as a keying split, preceding or mediating symptoms of more than one disorder.
 
 ## Note of 2026-11-22: Martela and Ryan (2019), read
 

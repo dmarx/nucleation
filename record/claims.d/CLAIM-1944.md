@@ -41,8 +41,7 @@ uses:
 - TERM-260
 summary: >-
   A50 and A55 §3 of the exchange "Contemporary Advertising Ecosystem"
-  (ChatGPT, turns added 2026-12-07), developing the owner's U35 (CLAIM-
-  tmp3zk35). A50's diagnostic: "What happens to the standing of someone who
+  (ChatGPT, turns added 2026-12-07), developing the owner's U35 (CLAIM-1941). A50's diagnostic: "What happens to the standing of someone who
   makes a consequential failure of the organization legible?" and "It is the
   governance of legibility" rather than the amount of visibility. A55 calls
   it "endogenous legibility". The wording is A's (ChatGPT, at A50 and A55 of

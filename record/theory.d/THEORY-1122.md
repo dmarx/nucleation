@@ -41,7 +41,6 @@ summary: >-
 bears_on:
 - QUESTION-035
 ---
-<!-- inactive-ok-file: LIT-902 — Proposed or Unavailable; cited in the reading review's history note of 2026-11-14, LIT-902 as QUESTION-035 names it -->
 
 # THEORY-1122: Weiss's variance mark is trivial for averages
 

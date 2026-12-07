@@ -68,7 +68,6 @@ summary: >-
 corroborates:
 - CLAIM-520
 ---
-<!-- inactive-ok-file: LIT-2085 — Unavailable; the unread original the tutorial reports, cited as open -->
 
 # THEORY-1416: Square-root staffing gives nontrivial waiting
 

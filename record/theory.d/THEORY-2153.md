@@ -21,11 +21,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - mathematics
 - mathematical-statistics
@@ -38,7 +34,6 @@ summary: >-
   γ < 1, which [CLAIM-799](../claims.d/CLAIM-799.md) and [CASE-301](../cases.d/CASE-301.md) state and the BBP paper
   does not prove ([ARG-143](../arguments.d/ARG-143.md)). Proposed until Theorem 4 is confirmed.
 ---
-<!-- inactive-ok-file: NOTE-2238 — Skimmed; the reading this account is filed from -->
 <!-- inactive-ok-file: ARG-143 — Proposed; the entries this reading carries, and the argument of 2026-11-21 -->
 
 # THEORY-2153: Spiked eigenvector overlap has a closed form

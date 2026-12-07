@@ -1,6 +1,22 @@
 ---
 number: 1507
 status: Proposed
+status_note: >-
+  On 2026-11-06: NOTE-1694 is Skimmed (four passages of 139 pages), and
+  the title is stated for any field theory with a kink, while the parts
+  read treat instantons, monopoles and domain walls in gauge theories
+  and never work through the plain kink. A full reading of a standard
+  treatment of kinks and topological charge, or of the rest of these
+  lectures, is what must come first; CLAIM-606's topological route waits
+  on it.
+
+  On 2026-11-06: A fuller reading (NOTE-1694 v2) confirms the title only
+  for the four solitons of Tong's supersymmetric gauge theories, where
+  the bound is saturated because the couplings are "tuned to critical
+  values"; the general wording, and saturation beyond such tuning, need
+  a standard treatment of kinks and topological solitons, which the
+  record has not read. CLAIM-606's topological route waits on that
+  reading.
 formerly:
 - THEORY-tmpt325u
 promote_when: >-
@@ -94,20 +110,3 @@ Tong (2005), [LIT-2207](../literature.d/LIT-2207.md); read in [NOTE-1694](../not
   on a finite domain; the classification assumes them fixed.
 - Anything about dynamics beyond the vortex picture: how fast or under what
   conditions pairs annihilate.
-
-## Note of 2026-11-06: what holds it back
-
-[NOTE-1694](../notes.d/NOTE-1694.md) is Skimmed (four passages of 139 pages), and the title is stated
-for any field theory with a kink, while the parts read treat instantons,
-monopoles and domain walls in gauge theories and never work through the
-plain kink. A full reading of a standard treatment of kinks and topological
-charge, or of the rest of these lectures, is what must come first;
-[CLAIM-606](../claims.d/CLAIM-606.md)'s topological route waits on it.
-
-## Note of 2026-11-06: what holds it back
-
-A fuller reading ([NOTE-1694](../notes.d/NOTE-1694.md) v2) confirms the title only for the four solitons of Tong's
-supersymmetric gauge theories, where the bound is saturated because the couplings are "tuned to
-critical values"; the general wording, and saturation beyond such tuning, need a standard
-treatment of kinks and topological solitons, which the record has not read. [CLAIM-606](../claims.d/CLAIM-606.md)'s
-topological route waits on that reading.

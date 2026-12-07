@@ -13,16 +13,6 @@ statement: >-
   benefit
 version: 5
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what those who govern an arrangement
-    others depend on owe. It keeps organizational-normativity second,
-    because it bears on QUESTION-128, whose first line it is
-    (ADR-085). No other change.
 - version: 3
   date: '2026-11-23'
   note: >-
@@ -39,13 +29,7 @@ history:
     ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. Its
-    untested defeater is carried by LEAD-129, at the owner's ruling:
-    "promote them and move the untested defeaters into LEADs".
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -153,7 +137,3 @@ record) leave open and which a comparison could tell against.
 - **Feenberg** ([THEORY-1841](../theory.d/THEORY-1841.md)): governing standards (the technical code) are contingent and revisable through social struggle, and inherited codes undervalue some goods. That supports the premise; it is not evidence for the comparative prediction. No relation.
 - **Morozov** ([THEORY-1855](../theory.d/THEORY-1855.md)): optimizing behaviour within a system against reforming "the system itself" parallels this claim's contrast between outcome monitoring and revising standards; no comparative evidence. No relation.
 - **Benjamin** ([THEORY-1851](../theory.d/THEORY-1851.md)): inherited defaults causing persistent failure is consistent with the premise that inadequate standards cause persistent failure.
-
-## Note of 2026-11-18: what holds it back
-
-The claim is empirical and untested: the record holds no comparison of institutions with and without effective means to revise their governing standards, matched on resources and on the independence of their evidence, on problems their inherited standards cannot represent. Feenberg, Morozov and Benjamin bear on the premise, not on the comparative prediction.

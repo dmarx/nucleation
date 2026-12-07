@@ -29,7 +29,7 @@ summary: >-
   is a synthesis without a fitted model, and it leaves open how EVC is
   computed and what the cost function is.
 ---
-<!-- inactive-ok-file: LIT-600 THEORY-029 THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->
+<!-- inactive-ok-file: THEORY-029 THEORY-056 — Proposed theories and Unavailable works, named as accounts this reading bears on; written from the lint report -->
 
 # NOTE-446: The Expected Value of Control: An Integrative Theory of Anterior Cingulate Cortex Function
 

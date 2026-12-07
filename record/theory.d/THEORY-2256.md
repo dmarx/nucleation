@@ -29,7 +29,6 @@ summary: >-
   way to describe a changing correspondence structure over time; the change
   is given, not generated. Proposed until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2347 — Skimmed; the reading this account comes from -->
 
 # THEORY-2256: Switching agent networks form sheaf narratives
 

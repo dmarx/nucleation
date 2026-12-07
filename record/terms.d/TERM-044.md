@@ -15,15 +15,6 @@ history:
     the will paper and the authenticity line use "agent": supposed, not
     tested (CLAIM-080), and already relative to a level in CLAIM-104. The
     definition is unchanged.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2 proposed this term's content as a
-    paper (CLAIM-170, note of 2026-10-21); A11–A14 proposed competing
-    definitions, one filed as the rival TERM-063, the other (an
-    adaptive policy mechanism) being this term's test 3, which this term
-    refines. The definition is unchanged.
 - version: 4
   date: '2026-11-12'
   note: >-

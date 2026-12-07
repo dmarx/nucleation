@@ -20,20 +20,9 @@ history:
     ADR-085, which it takes part in: bears_on QUESTION-129
     (organizational-normativity). Found at the line audit of
     2026-11-18. No other change.
-- version: 3
-  date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -70,10 +59,7 @@ summary: >-
 works:
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: NOTE-1747 NOTE-1793 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1746 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-653 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2452 — Deferred; registered from the same exchange, unread -->
 
 # CLAIM-658: A responsive minority can set a revenue design
 

@@ -1,6 +1,12 @@
 ---
 number: 33
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its title is a claim of prevalence, and no sample of
+  published translations has been drawn by a rule stated in advance and
+  rated by independent judges, which is what its defeat condition tests.
+  Jakobson's examples ([THEORY-170](../theory.d/THEORY-170.md)) and [CASE-012](../cases.d/CASE-012.md) show only that such a
+  rendering occurs.
 formerly:
 - CLAIM-tmpa4al1
 title: 'Translation loss is not one-dimensional'
@@ -105,10 +111,3 @@ Jakobson's example alone settles. The title now states the rate the
 condition tests. The possibility is not given up: it is Jakobson's
 point, [THEORY-170](../theory.d/THEORY-170.md), and the examples above are its instances. The warrant
 stays interpretive, because no sample has been drawn.
-
-## Note of 2026-10-29: what holds it back
-
-Its title is a claim of prevalence, and no sample of published
-translations has been drawn by a rule stated in advance and rated by
-independent judges, which is what its defeat condition tests. Jakobson's
-examples ([THEORY-170](../theory.d/THEORY-170.md)) and [CASE-012](../cases.d/CASE-012.md) show only that such a rendering occurs.

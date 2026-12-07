@@ -1,6 +1,16 @@
 ---
 number: 137
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its promote_when is unmet: the paper assumes the
+  regulative view rather than defending it, and asserts without
+  documenting that banks built compliance systems because of the Bank of
+  New England ruling; no comparative case has been read in which an
+  institution attributed a state it lacked then built the structure that
+  made the attribution true, beyond what the penalty alone explains. It
+  could be narrowed to what Tollefsen argues, keeping the wide form as a
+  Proposed THEORY under ADR-047's kind 1, if a claim comes to need only
+  that.
 formerly:
 - THEORY-tmpab84w
 promote_when: >-
@@ -65,7 +75,6 @@ corroborates:
 bounds:
 - CLAIM-271
 ---
-<!-- inactive-ok-file: LIT-483 — Unavailable, unread; Groups as Agents, named as unread -->
 
 # THEORY-137: Mind attributions shape the institutions
 
@@ -136,17 +145,6 @@ Tollefsen ([LIT-736](../literature.d/LIT-736.md)) argues it in a short paper, in
   hope to "take control of the intentional spiral" (p. 9) is close to the
   essay's recursive self-governance (§8.3), though Tollefsen gives no
   mechanism for it.
-
-## Note of 2026-10-29: what holds it back
-
-Its promote_when is unmet: the paper assumes the regulative view rather
-than defending it, and asserts without documenting that banks built
-compliance systems because of the Bank of New England ruling; no
-comparative case has been read in which an institution attributed a
-state it lacked then built the structure that made the attribution true,
-beyond what the penalty alone explains. It could be narrowed to what
-Tollefsen argues, keeping the wide form as a Proposed THEORY under
-[ADR-047](../decisions.d/ADR-047.md)'s kind 1, if a claim comes to need only that.
 
 ## Note of 2026-11-22: Mulgan, read
 

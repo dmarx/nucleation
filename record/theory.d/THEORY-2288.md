@@ -37,7 +37,7 @@ summary: >-
   predictions are tested; the promote_when asks for intervention evidence
   for the constraint it names.
 ---
-<!-- inactive-ok-file: THEORY-2292 CLAIM-327 NOTE-2402 — Proposed or Skimmed; a reading it is set against, a claim it bears on, and the reading of this work -->
+<!-- inactive-ok-file: THEORY-2292 CLAIM-327 — Proposed or Skimmed; a reading it is set against, a claim it bears on, and the reading of this work -->
 
 # THEORY-2288: Interaction self-organizes across layers
 

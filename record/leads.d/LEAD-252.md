@@ -48,7 +48,7 @@ summary: >-
   all. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-755 CLAIM-1248 LEAD-089 LEAD-181 — Done, Proposed; cited in prose with their standing, whatever it is -->
+<!-- inactive-ok-file: CLAIM-755 CLAIM-1248 — Done, Proposed; cited in prose with their standing, whatever it is -->
 
 # LEAD-252: Recompute, in a session other than the filer's, the demonstrated claims and executed studies the manuscript governance-of-becoming leans on that only their filers have checked, from their kept scripts where there are scripts and from their stated derivations where there are none, recording each result on its entry
 

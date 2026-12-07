@@ -13,11 +13,7 @@ method:
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organizational-normativity as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - ethics
@@ -34,7 +30,6 @@ advances:
 summary: >-
   Named in [QUESTION-475](../questions.d/QUESTION-475.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-1587 LIT-1592 LIT-1599 LIT-1613 LIT-1618 LIT-1832 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-027: Read the works on remedies and correction, Levinson first
 

@@ -27,8 +27,8 @@ summary: >-
   The main hold on [CLAIM-440](../claims.d/CLAIM-440.md), the line's hub. Named in [CLAIM-441](../claims.d/CLAIM-441.md). Filed by
   the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CLAIM-440 CLAIM-441 LIT-910 LIT-912 LIT-914 — Proposed, Unavailable; cited in the backlog audit of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 LIT-3063 LIT-3066 LIT-3072 LIT-3069 LIT-3068 LIT-3065 LIT-3064 LIT-3067 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- inactive-ok-file: CLAIM-440 CLAIM-441 — Proposed, Unavailable; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
 
 # LEAD-054: Settle where flow's affect lies: in-episode reports of flow, and a measure that separates intrinsic pleasantness from goal-conduciveness valence
 

@@ -30,7 +30,6 @@ summary: >-
   ways, more choices. A foil to [CLAIM-677](../claims.d/CLAIM-677.md): it measures the
   adopter's options.
 ---
-<!-- inactive-ok-file: NOTE-1943 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1838: Technology has tendencies of its own
 

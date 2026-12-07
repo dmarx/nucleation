@@ -12,8 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-16'
-  note: >-
-    A dated note added: Herd and Moynihan (LIT-2699) read on 2026-11-16, NOTE-2021. No change of status or title.
+  note: note
 tags:
 - agency
 - cognition
@@ -29,8 +28,6 @@ complements:
 - TERM-085
 - TERM-115
 ---
-<!-- inactive-ok-file: LIT-1065 — Unavailable; works registered unread, cited for what they would be read for, not leaned on -->
-<!-- inactive-ok-file: LIT-1609 — Deferred; its introduction read on 2026-10-29 and cited in the note of that date for that part, nothing here rests on it -->
 <!-- inactive-ok-file: TERM-113 TERM-112 CASE-203 — Proposed or new; entries of 2026-11-04 from the emergency-readiness readings, cited as open -->
 
 # TERM-055: operational availability

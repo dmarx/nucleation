@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: its ground THEORY-2287, which
-    supplies a step (Chesson's Table 1 definitions), promoted in the same
-    change; CLAIM-369 Active; no objection.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

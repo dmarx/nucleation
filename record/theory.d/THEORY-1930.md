@@ -26,7 +26,6 @@ source:
 bears_on:
 - QUESTION-461
 ---
-<!-- inactive-ok-file: LIT-2686 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1930: Ride-hail drivers make meaning through games
 
 ## Source

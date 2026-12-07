@@ -18,20 +18,6 @@ history:
     Carries distributed-agency after its own line(s) under ADR-085,
     which it takes part in: bears_on QUESTION-369 (distributed-
     agency). Found at the line audit of 2026-11-18. No other change.
-- version: 3
-  date: '2026-11-18'
-  note: >-
-    Active, at the status review's ruling (the owner delegated these
-    rulings; ADR-057). Its one ground, THEORY-1836, went Active in the
-    same review on its full reading (NOTE-1949). The claim is one of
-    possibility, and the body carries it: Wolf separates fulfilment from
-    meaning, and the stipulated separating case meets every premise. No
-    objection is filed, and nothing in the record meets its defeated_if;
-    the record holds no account on which how well a life goes is
-    exhausted by preference satisfaction. Marcuse and Illich
-    (THEORY-1853, THEORY-1861) stay corroboration, and ARG-106's
-    inference, Proposed, is not a premise. Interpretive, listed for the
-    owner.
 - version: 4
   date: '2026-11-26'
   note: >-
@@ -85,7 +71,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-680 THEORY-1845 — Proposed; cited with its standing -->
 <!-- inactive-ok-file: THEORY-1861 ARG-106 ARG-102 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1921 — Skimmed; the excerpt of Tools for Conviviality -->
 
 # CLAIM-674: Satisfied preferences do not show better lives
 
@@ -119,7 +104,6 @@ On the flourishing-and-meaning line ([ADR-099](../decisions.d/ADR-099.md)). It c
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U10–A17, U12–A21)
 
-<!-- inactive-ok-file: LIT-3290 — Proposed or Deferred; filed and registered from the exchange of 2026-11-26 -->
 
 A21 §10 cites this claim as one that, "drawing on Susan Wolf, establishes the possibility that preference satisfaction and reported well-being improve while opportunities for worthwhile engagement contract". That is accurate.
 

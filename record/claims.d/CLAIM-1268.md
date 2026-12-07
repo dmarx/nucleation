@@ -5,19 +5,9 @@ formerly:
 - CLAIM-tmpefeb7
 version: 3
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A6 §2's attention-economy form of the
-    mechanism; Chaney et al. registered unread. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -67,7 +57,6 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3261 — Proposed or Deferred; the owner's thesis, the held neighbours and Penney, unread -->
 
 # CLAIM-1268: Monitoring can produce the conformity it records
 
@@ -119,7 +108,7 @@ closing pass.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U4–A6)
 
-<!-- inactive-ok-file: CLAIM-1398 LIT-3268 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
+<!-- inactive-ok-file: CLAIM-1398 — filed from the exchange of 2026-11-26, Proposed or Deferred -->
 
 A6 §2 gives this claim's mechanism for the attention economy, at the
 owner's U4 ([CLAIM-1398](CLAIM-1398.md)): "The attention economy goes beyond ordinary

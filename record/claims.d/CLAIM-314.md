@@ -1,6 +1,24 @@
 ---
 number: 314
 status: Proposed
+status_note: >-
+  On 2026-10-30: CLAIM-308 concedes it at this review, and it keeps the
+  status its evidence gives it (ADR-059). Its title says without
+  condition that each filing raises the cost of later reuse, while its
+  body says most of the record's reuse is lookup by code and that the
+  conjunctive case does not model prose. Nothing in the record measures
+  the cost of recognizing what a filed argument answers in the record's
+  own reuse, or shows that coverage for prose arguments is at least as
+  hard as the conjunctive case.
+
+  On 2026-11-18: Rechecked after CLAIM-308's revision of 2026-11-10 and
+  its promotion at this review, and after CLAIM-576's note of
+  2026-11-15. CLAIM-308 concedes this objection, which keeps the status
+  its evidence gives it (ADR-059). The title still says without
+  condition that each filing raises the cost of later reuse, while the
+  body says most of the record's reuse is lookup by code; nothing
+  measures the cost of recognition in the record's own reuse, and
+  CLAIM-576's readings generalize the point without measuring it.
 formerly:
 - CLAIM-tmpze74h
 title: 'Reusing a filed argument has a recognition cost'
@@ -28,16 +46,9 @@ history:
     decisions are not independent" bears on when filing is worth it.
     Found when the costs part was checked for a root question
     (2026-11-10). No other change.
-- version: 4
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A34's H2 (see the note). No other change.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §4 (see the note). No other change.
+  note: note
 role: counter
 warrant: interpretive
 tags:
@@ -137,29 +148,9 @@ store rather than the item, and ask whether a rent-or-buy rule over the
 whole store keeps a bound. The readings give no such bound: the nearest,
 [THEORY-350](../theory.d/THEORY-350.md), has guarantees only for restricted structures.
 
-## Note of 2026-10-30: what holds it back
-
-[CLAIM-308](CLAIM-308.md) concedes it at this review, and it keeps the status its
-evidence gives it ([ADR-059](../decisions.d/ADR-059.md)). Its title says without condition that each
-filing raises the cost of later reuse, while its body says most of the
-record's reuse is lookup by code and that the conjunctive case does not
-model prose. Nothing in the record measures the cost of recognizing what a
-filed argument answers in the record's own reuse, or shows that coverage
-for prose arguments is at least as hard as the conjunctive case.
-
 ## Note of 2026-11-05: the resource-bounded realizability readings
 
 The second paste of the pasted synthesis on resource-bounded realizability generalizes this claim: a system may hold a capability, or information sufficient for a task, without an affordable procedure for recognizing when and how to use it. A writes "Available information ⇏ Computationally accessible information" and "Existing solution ⇏ Affordable discovery of that solution", and would add recognition and reuse to the resource accounting. The claim holds the narrow case, certifying exact coverage of conjunctive queries by stored views ([THEORY-389](../theory.d/THEORY-389.md); [THEORY-371](../theory.d/THEORY-371.md)), and its disclaimers stand: the hardness is worst case and says nothing about prose. Read beside [CLAIM-576](CLAIM-576.md), the generalization says that a repertoire of realizable processes should count the cost of recognizing which process applies; that connection is the filer's. No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CLAIM-308](CLAIM-308.md)'s revision of 2026-11-10 and its promotion at this
-review, and after [CLAIM-576](CLAIM-576.md)'s note of 2026-11-15. [CLAIM-308](CLAIM-308.md) concedes this
-objection, which keeps the status its evidence gives it ([ADR-059](../decisions.d/ADR-059.md)). The title
-still says without condition that each filing raises the cost of later
-reuse, while the body says most of the record's reuse is lookup by code;
-nothing measures the cost of recognition in the record's own reuse, and
-[CLAIM-576](CLAIM-576.md)'s readings generalize the point without measuring it.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U17–A34)
 

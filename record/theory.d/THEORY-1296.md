@@ -1,6 +1,12 @@
 ---
 number: 1296
 status: Proposed
+status_note: >-
+  On 2026-11-06: No result shows that deliberate thought's contents are
+  drawn from the mind-wandering that preceded them, or that interfering
+  with the mind-wandering network narrows what deliberate thought takes
+  up next; the chapter offers the cognitive affordance hypothesis with
+  no data, and does not define what makes a candidate "best".
 formerly:
 - THEORY-tmp92dsq
 promote_when: >-
@@ -136,10 +142,6 @@ proposed tests; the chapter cites Axelrod et al. (2015) and Broadway et al.
   required; here agency is the special case where precision is controlled
   under a self-model.
 - **[QUESTION-367](../questions.d/QUESTION-367.md)** takes the open clause as the record's question.
-
-## Note of 2026-11-06: what holds it back
-
-No result shows that deliberate thought's contents are drawn from the mind-wandering that preceded them, or that interfering with the mind-wandering network narrows what deliberate thought takes up next; the chapter offers the cognitive affordance hypothesis with no data, and does not define what makes a candidate "best".
 
 ## Note of 2026-11-22: the "early examples" for H1, read
 

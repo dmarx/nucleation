@@ -13,12 +13,6 @@ history:
     QUESTION-248, Answered by CLAIM-398. The title gains "Beyond the
     scalar linear Gaussian case" and asks for error bounded in terms of
     the eliminated dynamics.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: three finite-state results on history against
-    state from the Perspective Population Lab, none a bound in terms of
-    the eliminated dynamics. The question is unchanged.
 - version: 4
   date: '2026-10-27'
   note: >-
@@ -27,19 +21,9 @@ history:
     QUESTION-287, Answered by THEORY-773: no memory coordinate, and
     an O(ε) error bound uniform in time. The title gains "and the
     deterministic case of a fast, contracting eliminated variable".
-- version: 5
-  date: '2026-11-11'
-  note: >-
-    A dated note added citing QUESTION-116, the time-lagged block
-    criterion that this question's CLAIM-157 bullet says is not
-    built. Reported by the synthesis review of 2026-11-11 (seventh
-    round). No other change.
 - version: 6
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added, from the lead run of that date: a bound on
-    the coupling a computed diffusion-wavelet level leaves (CLAIM-
-    tmpdsu37). The question is unchanged.
+  note: note
 tags:
 - complex-systems
 - mathematics
@@ -55,7 +39,6 @@ summary: >-
   them, and [CLAIM-327](../claims.d/CLAIM-327.md) already locates a collective in a variable members
   read from the past.
 ---
-<!-- inactive-ok-file: LIT-1251 — Unavailable; a work registered and not read, cited as open, nothing here rests on it -->
 <!-- inactive-ok-file: CLAIM-157 CLAIM-327 THEORY-257 — Proposed; open claims and readings named for context, nothing here rests on their being settled -->
 # QUESTION-222: Beyond the scalar linear Gaussian case and the deterministic case of a fast, contracting eliminated variable, when a coarse variable's reduced dynamics carry memory of the eliminated variables, does it admit a finite-dimensional Markovian augmentation whose prediction error is bounded in terms of the eliminated dynamics, and is a level whose history, not its present state, does the predicting still a level?
 

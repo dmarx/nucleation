@@ -12,19 +12,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-30'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057, ADR-058). Its blocker note of 2026-10-30 said no
-    reading of Gutt existed. Gutt's 1989 thesis, Translation and Relevance
-    (LIT-1845), is now skimmed in NOTE-1435, through the chapters
-    that define interpretive resemblance (pp. 57, 70–76), faithfulness
-    (pp. 160–193) and direct translation (pp. 194–257). Its defeat
-    condition is not met: the thesis says resemblance between utterances
-    is overlap in what each communicates in its own context, and that
-    identity of propositional form does not secure identity of
-    interpretation (p. 72). The thesis joins grounds. The body's "The
-    record knows Gutt only by his book's standard description" is
-    replaced, and the blocker note is removed.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -51,7 +39,6 @@ summary: >-
   predict a pass on the central defeat test. This claim adds Gutt's
   relevance-theoretic account. The book ([LIT-784](../literature.d/LIT-784.md)) stays unread.
 ---
-<!-- inactive-ok-file: LIT-784 — Unavailable; Gutt's book, unread here, of which the thesis read is the precursor -->
 
 # CLAIM-501: Defeat conditions can't exclude relevance theory
 

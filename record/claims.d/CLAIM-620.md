@@ -56,13 +56,6 @@ history:
     among them named by the claim it returned to; its standing is kept,
     Proposed becoming Proposed. The synthesis's own history stays on
     SYNTHESIS-005.
-- version: 6
-  date: '2026-11-10'
-  note: >-
-    Carries learned-structure as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: learned-structure,
-    since it bears on QUESTION-360. No other change.
 - version: 7
   date: '2026-11-11'
   note: >-

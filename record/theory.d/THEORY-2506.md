@@ -41,7 +41,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3574 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2506: A network's transfer function does not fix its internal structure without prior structural knowledge
 

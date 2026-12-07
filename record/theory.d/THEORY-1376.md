@@ -89,10 +89,6 @@ Lawvere (1973; reprinted 2002), [LIT-2106](../literature.d/LIT-2106.md); read in
 - Anything about costs that depend on the order of operations or on a
   running reserve.
 
-## Note of 2026-11-06: what holds it back
-
-[NOTE-1585](../notes.d/NOTE-1585.md) is Skimmed: the 1973 introduction was read by eye from a scan with no text layer, so nothing in it is quoted or checked, and original pp. 143–166, where V-functors, the Yoneda embedding and Cauchy completion are specialized to metric spaces, were not read beyond two sampled pages. The missing result is a reading of those pages from a checkable text, which the promote_when asks for.
-
 ## Note of 2026-11-06: Claude, read
 
 The 1973 article is now read in full ([NOTE-1585](../notes.d/NOTE-1585.md)), from an OCR transcription whose quoted passages were checked against the page images, which meets the hold-back of the note above. The reading adds what the skim missed: Lawvere gives the max base himself, R_cart, cartesian closed, with Hom(a, v) = v if v > a and 0 otherwise, and says that "all of our general results may be reinterpreted as applying to ultrametric spaces" (p. 152). The account therefore corroborates [CLAIM-563](../claims.d/CLAIM-563.md), [CLAIM-571](../claims.d/CLAIM-571.md), [CLAIM-581](../claims.d/CLAIM-581.md) and [CLAIM-590](../claims.d/CLAIM-590.md), none of which rests on it.

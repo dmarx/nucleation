@@ -1,6 +1,14 @@
 ---
 number: 655
 status: Proposed
+status_note: >-
+  On 2026-10-29: Read in full (NOTE-410), but its promote_when is unmet.
+  The record holds no comparative test with relatedness measured and
+  predictions fixed in advance, whether of kin discrimination, of
+  escalation against measured r, or of worker altruism against measured
+  sister relatedness. Hamilton's evidence is anecdotal, and he reports
+  multiple mating and the Australian halictines as running against the
+  hymenopteran hypothesis.
 formerly:
 - THEORY-tmpwdh1f
 promote_when: >-
@@ -131,12 +139,3 @@ cases where it did not fit and explains them away (§7).
   account's group domain rests on shared payoffs among non-kin ([NOTE-410](../notes.d/NOTE-410.md)).
 - The clones-and-colonies section is an early case of the units-of-selection
   question that Lloyd's entry ([LIT-160](../literature.d/LIT-160.md)) treats.
-
-## Note of 2026-10-29: what holds it back
-
-Read in full ([NOTE-410](../notes.d/NOTE-410.md)), but its promote_when is unmet. The record holds
-no comparative test with relatedness measured and predictions fixed in
-advance, whether of kin discrimination, of escalation against measured r,
-or of worker altruism against measured sister relatedness. Hamilton's
-evidence is anecdotal, and he reports multiple mating and the Australian
-halictines as running against the hymenopteran hypothesis.

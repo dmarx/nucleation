@@ -45,7 +45,6 @@ summary: >-
   perhaps counterfactually, from having avoided; they also say the signal
   that avoidance is available may itself be read as a danger cue.
 ---
-<!-- inactive-ok-file: LIT-1498 — Deferred; the work on danger inferred from safety behaviour, named for comparison -->
 
 # THEORY-920: Avoidance of safe stimuli raises expectancy
 

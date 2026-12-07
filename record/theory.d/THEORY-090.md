@@ -1,6 +1,17 @@
 ---
 number: 90
 status: Proposed
+status_note: >-
+  On 2026-10-29: No marker that tells a felt alarm from an unfelt one
+  has been fixed in advance and applied to animals or patients without
+  functioning cortex. No comparative or lesion result shows one-trial
+  generalised avoidance and protection of an injury vanishing with basic
+  arousal while reflex withdrawal survives. Both sources argue from
+  cited findings whose feltness is the point at issue, and the function
+  clause is argued from felt pain's advantages, which presupposes that
+  the pain is felt. Once CLAIM-435's other premises are held, a split on
+  THEORY-1110's pattern, an Active reading of what Newen and Montemayor
+  propose, is the route that would make CLAIM-435's ground held.
 formerly:
 - THEORY-tmp8epx6
 promote_when: >-
@@ -67,7 +78,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-045 — Proposed; the account this one extends, named in prose, and this account's subcortical clause leans on its sources rather than on its status -->
 <!-- inactive-ok-file: THEORY-101 — Proposed; the rival account of what consciousness was first for, declared and explained in prose -->
 <!-- inactive-ok-file: THEORY-100 — Proposed; the avian account, named for its bearing on ALARM's cortical clause, which this account leaves out -->
-<!-- inactive-ok-file: LIT-387 — Unavailable; Damasio & Damasio, named as an unread statement of the same affect-first origin, not leaned on -->
 
 # THEORY-090: Basic affective consciousness is subcortical
 
@@ -226,19 +236,6 @@ goes through; a graded override has none, and in that form it does not.
 [CLAIM-435](../claims.d/CLAIM-435.md) recasts the rivalry as one question, whether the earliest
 trade-off curves are continuous, and if not, which form the override
 takes. The statement is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-No marker that tells a felt alarm from an unfelt one has been fixed in
-advance and applied to animals or patients without functioning cortex. No
-comparative or lesion result shows one-trial generalised avoidance and
-protection of an injury vanishing with basic arousal while reflex
-withdrawal survives. Both sources argue from cited findings whose
-feltness is the point at issue, and the function clause is argued from
-felt pain's advantages, which presupposes that the pain is felt. Once
-[CLAIM-435](../claims.d/CLAIM-435.md)'s other premises are held, a split on [THEORY-1110](THEORY-1110.md)'s pattern, an
-Active reading of what Newen and Montemayor propose, is the route that
-would make [CLAIM-435](../claims.d/CLAIM-435.md)'s ground held.
 
 ## Note of 2026-11-20: works cited in the Tomasello interview, read
 <!-- inactive-ok-file: THEORY-2098 — Proposed; the reading's account -->

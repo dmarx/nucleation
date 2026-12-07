@@ -18,23 +18,9 @@ history:
   note: >-
     Filed 2026-11-22 by the assistant, carrying out LEAD-080. The code,
     tests and outputs are under scratch/studies/lead-080/.
-- version: 2
-  date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057, status-review README
-    section 2): a CASE goes Active when it is demonstrated, and its run
-    has been checked by a session other than its filer's. Rerun on
-    2026-11-24 from a copy of scratch/studies/lead-080/: sim.py
-    regenerates results.json byte for byte and results.txt unchanged,
-    and the 13 tests of test_sim.py pass (the note of that date).
 - version: 3
   date: '2026-11-25'
-  note: >-
-    Gains the line governing-possibility (atlas scope 14) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 standing: documented
 kind: executed-study
 tags:

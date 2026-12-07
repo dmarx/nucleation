@@ -23,16 +23,6 @@ history:
     Where the record applies it now names LIT-971's closed-form case of
     the bounded regime (THEORY-289), prompted by NOTE-815. The
     claim is unchanged.
-- version: 3
-  date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/CLAIM-267.yaml,
-    batch 001, ADR-047). The derivation was checked: one triangle inequality
-    per step. The indices are pinned to one map: ε_i is measured at the
-    reference point and L_i is the Lipschitz constant of the actual chain's
-    map f_i. A section of witnesses for the three regimes is added. The
-    claim is otherwise unchanged.
 - version: 4
   date: '2026-12-02'
   note: >-

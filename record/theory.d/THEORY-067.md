@@ -1,6 +1,28 @@
 ---
 number: 67
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed. Both sources are read in full (NOTE-443,
+  NOTE-452), so reading is not the blocker. The blocker is a missing
+  result, which is what `promote_when` asks for: no study the record
+  holds varies only whether a single choice is perceived as a precedent,
+  compares a precedent lapse with an equal forced or excepted lapse, or
+  orders lapse districts after a first failure. The précis concedes the
+  mechanism is "hard to study directly by controlled experiment".
+  LIT-1389 (Bénabou and Tirole), unfetched, models personal rules and
+  would not meet the condition by itself. CLAIM-344 now cites this
+  reading as corroboration, not as a ground.
+
+  On 2026-10-30: No study the record holds meets `promote_when`. None
+  varies only whether a single choice is perceived as a precedent,
+  compares a precedent lapse with an equal forced or excepted lapse, or
+  orders lapse districts after a first failure. Rung and Madden's review
+  (NOTE-1440, skimmed 2026-10-30) reports, at second hand, that bundling
+  reduces impulsive choice in humans and rats. Those bundles are
+  imposed, a choice made for a whole series, which `promote_when` (1)
+  sets aside. CLAIM-159 and CLAIM-344 went Active on 2026-10-29,
+  CLAIM-159 on THEORY-1117 and CLAIM-344 with this reading as
+  corroboration, and neither bears on whether the mechanism holds.
 formerly:
 - THEORY-tmpgx68d
 promote_when: >-
@@ -58,10 +80,9 @@ corroborates:
 - CLAIM-344
 ---
 <!-- inactive-ok-file: THEORY-076 — Proposed; the rival account, declared -->
-<!-- inactive-ok-file: LIT-583 LIT-573 — Unavailable; the book behind the précis and Schelling's 1984 lecture, named as unread originals, not leaned on -->
 <!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; accounts this one bears on, with the bearing stated and nothing resting on them -->
 <!-- inactive-ok-file: THEORY-062 — new in this batch; accounts this one is set against or beside -->
-<!-- inactive-ok-file: THEORY-2236 THEORY-2237 LIT-3115 LIT-3116 — new or Unavailable; the LEAD-078 readings and the two works it registered unread, cited in the dated note -->
+<!-- inactive-ok-file: THEORY-2236 THEORY-2237 — new or Unavailable; the LEAD-078 readings and the two works it registered unread, cited in the dated note -->
 
 # THEORY-067: Self-control needs no faculty of will
 
@@ -206,18 +227,6 @@ name over-control. The link between the will line's account of resolve and
 the clinical account of overcontrol is therefore in the record's note, not
 in this reading, and no entry tests it.
 
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed. Both sources are read in full ([NOTE-443](../notes.d/NOTE-443.md), [NOTE-452](../notes.d/NOTE-452.md)), so
-reading is not the blocker. The blocker is a missing result, which is what
-`promote_when` asks for: no study the record holds varies only whether a
-single choice is perceived as a precedent, compares a precedent lapse with
-an equal forced or excepted lapse, or orders lapse districts after a first
-failure. The précis concedes the mechanism is "hard to study directly by
-controlled experiment". [LIT-1389](../literature.d/LIT-1389.md) (Bénabou and Tirole), unfetched, models
-personal rules and would not meet the condition by itself. [CLAIM-344](../claims.d/CLAIM-344.md) now
-cites this reading as corroboration, not as a ground.
-
 ## Note of 2026-10-29: the proposal split off
 
 What the précis proposes, as distinct from whether it is true, is now
@@ -227,18 +236,6 @@ alone. [CLAIM-169](../claims.d/CLAIM-169.md) and [CLAIM-198](../claims.d/CLAIM-1
 condition is this account's first refutation clause, and [CLAIM-198](../claims.d/CLAIM-198.md) asserts
 that self-prediction creates the overlap. This entry keeps the question
 whether the proposal holds, and its `promote_when`.
-
-## Note of 2026-10-30: what holds it back
-
-No study the record holds meets `promote_when`. None varies only whether a
-single choice is perceived as a precedent, compares a precedent lapse with
-an equal forced or excepted lapse, or orders lapse districts after a first
-failure. Rung and Madden's review ([NOTE-1440](../notes.d/NOTE-1440.md), skimmed 2026-10-30)
-reports, at second hand, that bundling reduces impulsive choice in humans
-and rats. Those bundles are imposed, a choice made for a whole series, which
-`promote_when` (1) sets aside. [CLAIM-159](../claims.d/CLAIM-159.md) and [CLAIM-344](../claims.d/CLAIM-344.md) went Active on
-2026-10-29, [CLAIM-159](../claims.d/CLAIM-159.md) on [THEORY-1117](THEORY-1117.md) and [CLAIM-344](../claims.d/CLAIM-344.md) with this reading as
-corroboration, and neither bears on whether the mechanism holds.
 
 ## Note of 2026-11-22: [LEAD-078](../leads.d/LEAD-078.md), bundling by self-prediction
 

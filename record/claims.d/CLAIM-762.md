@@ -13,11 +13,6 @@ statement: >-
   system's own operations and are reused
 version: 5
 history:
-- version: 2
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-781 reads the classes of a
-    tree of time scales as the equivalence classes this claim describes. No change of status or title.
 - version: 3
   date: '2026-11-26'
   note: >-
@@ -25,18 +20,9 @@ history:
     (ChatGPT, 2026-11-26), A23: cited as the owner's, correctly, and
     restated as a redistribution of consequentiality across scales. No
     change of status or statement.
-- version: 4
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A27 §15 and A29 §IX (see the note). No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

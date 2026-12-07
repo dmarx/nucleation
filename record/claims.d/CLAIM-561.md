@@ -11,14 +11,6 @@ statement: >-
   cancellation rate alone therefore cannot identify waste
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings); ADR-057. Its only unheld premise, CASE-213, is Active in the
-    same change. Its threshold and its example (H = 10, c0 = 1, c1 = 0.5,
-    g = 0.5, threshold 1.5/10.5, ΔV = 0.6 at p = 0.2) were re-run with
-    python3 -I. No objection is filed.
 - version: 3
   date: '2026-11-23'
   note: >-

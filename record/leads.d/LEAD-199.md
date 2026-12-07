@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    A dated note: the owner's U18 and A34's first pilot in the
-    exchange 'Alignment consequences brainstorm' (ChatGPT, 2026-11-26)
-    build on this lead's scripts (see the note). No other change.
+  note: note
 stage: specified
 delegation: agent
 urgency: medium

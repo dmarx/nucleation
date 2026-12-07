@@ -24,12 +24,7 @@ history:
     first, so this note records what the sparse model adds.
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Bruna and Mallat's scattering networks, which
-    the Connections section calls not held, were registered and read on
-    2026-11-15 (LIT-2632, NOTE-1957). The reading supports this
-    note's use of them as the deformation side, with two qualifications. The
-    reading above is unchanged.
+  note: note
 date: '2026-10-09'
 summary: >-
   Adds sparsity to the Random Hierarchy Model, so that labels are unchanged

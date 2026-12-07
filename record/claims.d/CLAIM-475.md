@@ -30,11 +30,6 @@ history:
     Its premise CLAIM-470 and the terms it uses are Active, TERM-092
     adopted at this review; nothing objects to it, and nothing in the
     record meets either defeater.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -51,43 +46,11 @@ history:
     recognized set cannot improve conjunctive compliance or lower the count
     of recognized violations, not that every score against the recognized
     set can only fall. No status change.
-- version: 6
-  date: '2026-11-15'
-  note: >-
-    A dated note added from the exchange "Assess Depp Heard Abuse"
-    (2026-11-15): A35 §5 applies this claim to the governance of fast
-    automated systems. Title, defeater and status unchanged.
-- version: 7
-  date: '2026-11-17'
-  note: >-
-    A dated note: A79 §2 of the exchange "Assess Depp Heard Abuse"
-    applies the claim to contestation, where it becomes the first
-    stage of an effective objection. No other change.
-- version: 8
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §4.3, §9 and §12 state its proposition. No other
-    change.
 - version: 9
   date: '2026-11-19'
   note: >-
     Wording only, at the owner's request (review of dmarx/nucleation#528,
     2026-11-19): "dear" replaced by "costly" in one sentence. No other change.
-- version: 10
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 5 abstract (ADR-147). No change
-    of title or status.
-- version: 11
-  date: '2026-11-25'
-  note: >-
-    Gains the line learning-and-inquiry (atlas scope 01) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 12
   date: '2026-11-25'
   note: >-
@@ -96,10 +59,7 @@ history:
     proposition or uses it as a step, in §2. No other change.
 - version: 13
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 01, section V.
-    No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -155,7 +115,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-1056 — Proposed, Open or Rejected; cited in the note on the U15–U23 readings, as open -->
-<!-- inactive-ok-file: LIT-1643 LIT-1662 LIT-1060 — Deferred or Unavailable; registered from the exchange, unread, cited for what they are standardly cited for -->
 <!-- inactive-ok-file: TERM-111 — Proposed or new; the resource-bounded realizability readings of 2026-11-05, cited as open -->
 <!-- inactive-ok-file: THEORY-1746 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 

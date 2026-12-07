@@ -47,7 +47,7 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3626 CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1359 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2552: Competition among AI developers and agents is a Darwinian process that favours selfish AI traits and tends toward human disempowerment
 

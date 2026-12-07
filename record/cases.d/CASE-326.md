@@ -21,14 +21,7 @@ history:
     scratch/studies/lead-108/, with results.json and results.md.
 - version: 2
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("promote the
-    ten", under the dialectic regime; ADR-057, status-review README
-    section 2): a CASE goes Active when it is demonstrated, and its run
-    has been checked by a session other than its filer's. Rerun on
-    2026-11-24 from a copy of scratch/studies/lead-108/: the 7 tests of
-    test_costmodel.py pass, and price_cases.py regenerates results.json
-    and results.md byte for byte (the note of that date).
+  note: status
 standing: documented
 kind: executed-study
 tags:

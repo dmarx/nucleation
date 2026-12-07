@@ -13,18 +13,9 @@ history:
     Chapters 10–11 as a direct ancestor, with his isolation-by-constancies
     condition and his situation-keyed access, and THEORY-307 and
     THEORY-324. The question stays open.
-- version: 3
-  date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A33 §5 and A34's H1 (see the note). No
-    other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Answered, at the owner's word in the promotion review of 2026-12-07:
-    "mark the eight questions Answered". Its answer CLAIM-182 is Active
-    from the same change (ADR-049).
+  note: status
 tags:
 - design-rationale
 - epistemology

@@ -47,7 +47,6 @@ summary: >-
   characterise the left adjoints.
 ---
 
-<!-- inactive-ok-file: NOTE-601 — Skimmed; the reading this account rests on, which is why it is Proposed -->
 <!-- inactive-ok-file: CLAIM-119 — Proposed; named for the vocabulary it uses, not leaned on -->
 
 # THEORY-686: Join-preserving observations are left adjoints

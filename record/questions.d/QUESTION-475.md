@@ -14,11 +14,7 @@ history:
     judgment.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organizational-normativity as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - ethics
@@ -40,7 +36,6 @@ summary: >-
   is registered and Unfetched, and should be read before anything is filed
   as an answer. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-1592 — Unfetched; the work on remedial equilibration, registered and not read -->
 <!-- inactive-ok-file: THEORY-1824 — Proposed; the reading of Ahmed A68 pairs with Fiss -->
 
 # QUESTION-475: Can a party's capacity to make remedies costly or unavailable change, over time, the standard those remedies are measured against, so that what correction is understood to require bends toward what correction can achieve?

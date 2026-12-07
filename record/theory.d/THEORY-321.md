@@ -23,11 +23,6 @@ history:
     suffice, which was not checked against the paper. The former
     promote_when, a case outside the model, moves to QUESTION-184
     with that check.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the theorem's condition in variance form, in
-    CASE-160. The reading is unchanged.
 - version: 4
   date: '2026-10-25'
   note: >-
@@ -46,11 +41,7 @@ history:
     ADR-065). No other change.
 - version: 6
   date: '2026-11-22'
-  note: >-
-    A dated note added after LEAD-061 reread the source: the
-    several-closed-groups case of QUESTION-184 is settled against the
-    paper's Proposition 2 in its if direction (CLAIM-914,
-    CASE-340). The reading is unchanged.
+  note: note
 tags:
 - network-science
 - social-science

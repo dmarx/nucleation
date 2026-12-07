@@ -34,9 +34,6 @@ summary: >-
   Barbara Corpus excerpts; no counts are reported.
 ---
 
-<!-- inactive-ok-file: LIT-780 — Unavailable, no lawful full text; Goffman's book, named as what the chapter sets aside, not leaned on -->
-<!-- inactive-ok-file: LIT-504 — Unavailable; Tomasello, named as a neighbouring account of shared orientation, no relation claimed -->
-<!-- inactive-ok-file: LIT-477 — Unavailable; Gilbert, named as a neighbouring account of shared activity, no relation claimed -->
 <!-- inactive-ok-file: THEORY-693 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-590: The stance triangle

@@ -17,15 +17,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Status Proposed → Active at the status review's ruling (the owner
-    delegated these rulings), under ADR-057. Its premises CLAIM-347,
-    CLAIM-538, CLAIM-357 and CLAIM-079, its ground THEORY-134 and its term
-    TERM-060 are Active, among them the claim its summary names as "its
-    formal half". Nothing objects to it. Its defeater is not met: the
-    nearest rival, Frankfurt's integration by wholehearted identification
-    (THEORY-120), is Proposed, so the record has no reason to count an
-    agent integrated by ranking its demands.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

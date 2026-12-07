@@ -1,6 +1,12 @@
 ---
 number: 105
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its defeat condition counts changes beyond sampling
+  error, which needs a signalling estimator with bias correction and a
+  stated sampling error, and [CLAIM-235](CLAIM-235.md) finds none in the line. [CASE-053](../cases.d/CASE-053.md)
+  documents that no adequately powered CbD test on pragmatic judgements
+  has been run.
 formerly:
 - CLAIM-tmpukbg3
 title: 'Local meanings kept, global structure changed'
@@ -60,9 +66,7 @@ history:
     (CLAIM-896, CASE-328). The claim is unchanged.
 - version: 6
   date: '2026-11-22'
-  note: >-
-    A dated note points to the signalling interval LEAD-072 built
-    (CLAIM-937). The claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -226,14 +230,6 @@ It now states the thesis this entry keeps, about documented chains. The
 manuscript's wording quoted above is unchanged. The warrant stays
 interpretive: [CASE-053](../cases.d/CASE-053.md) documents that the adequate test has not been
 run.
-
-## Note of 2026-10-29: what holds it back
-
-Its defeat condition counts
-changes beyond sampling error, which needs a signalling estimator with bias
-correction and a stated sampling error, and [CLAIM-235](CLAIM-235.md) finds none in the
-line. [CASE-053](../cases.d/CASE-053.md) documents that no adequately powered CbD test on pragmatic
-judgements has been run.
 
 ## Note of 2026-11-22: what the signalling estimator costs
 

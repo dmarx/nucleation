@@ -18,11 +18,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -60,7 +56,6 @@ summary: >-
   Palatable Foods Explained"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3342 LIT-3344 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1545: Silence from fear and silence from futility are separate, and so are actual protection and perceived safety
 

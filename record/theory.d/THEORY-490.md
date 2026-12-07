@@ -1,6 +1,13 @@
 ---
 number: 490
 status: Proposed
+status_note: >-
+  On 2026-10-29: No sample of deployed conversations has been coded for
+  the referent of 'I'. The two conceptions rest on Shanahan's two
+  invented usages, and no regeneration study shows which self-conception
+  a fine-tuned assistant enacts. Products with memory across
+  conversations, which could restore one persisting referent, are
+  outside both papers.
 formerly:
 - THEORY-tmpb08ha
 promote_when: >-
@@ -167,11 +174,3 @@ behaves so is untested.
   framing stated above.
 - **[THEORY-173](THEORY-173.md)** treats large models as a cultural technology rather than
   agents and calls the simulator account compatible from the other side.
-
-## Note of 2026-10-29: what holds it back
-
-No sample of deployed conversations has been coded for the referent of 'I'.
-The two conceptions rest on Shanahan's two invented usages, and no
-regeneration study shows which self-conception a fine-tuned assistant
-enacts. Products with memory across conversations, which could restore one
-persisting referent, are outside both papers.

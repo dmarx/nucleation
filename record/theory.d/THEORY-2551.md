@@ -40,7 +40,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3630 THEORY-2398 THEORY-2419 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: THEORY-2398 THEORY-2419 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2551: A singleton, a world order with one decision-making agency at the highest level, is a coherent and plausible long-run outcome that could arise by several routes
 

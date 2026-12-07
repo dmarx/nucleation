@@ -8,12 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A27 offered equivalence under a
-    declared probe family as an answer to two-thirds of this question; it is
-    CLAIM-142 with CLAIM-135's split, which this question already says is
-    QUESTION-002 again (TERM-069). The question is unchanged.
+  note: note
 tags:
 - philosophy-of-language
 - individuation

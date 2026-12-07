@@ -1,6 +1,14 @@
 ---
 number: 224
 status: Proposed
+status_note: >-
+  On 2026-10-29: Read in full (NOTE-725), but its promote_when is unmet.
+  The paper has no persistence baseline, no error bars and no
+  coordination data, and its split into two kinds rests on one
+  illustrated six-hour reconstruction. No test on a crowd-built canvas
+  has compared a local model with a copy-the- last-state baseline and a
+  coordination-aware model. Narrowing to what Adams et al. report would
+  free nothing, since CLAIM-273 now cites it as corroboration.
 formerly:
 - THEORY-tmpy8l36
 promote_when: >-
@@ -112,13 +120,3 @@ anything else. What it points at:
   oppose their neighbours. That fits the claim and adds nothing to it.
 - Litherland & Mørch ([LIT-1037](../literature.d/LIT-1037.md)), whose Mona Lisa case this paper
   invokes, show the off-canvas design work directly ([THEORY-218](THEORY-218.md)).
-
-## Note of 2026-10-29: what holds it back
-
-Read in full ([NOTE-725](../notes.d/NOTE-725.md)), but its promote_when is unmet. The paper has no
-persistence baseline, no error bars and no coordination data, and its
-split into two kinds rests on one illustrated six-hour reconstruction. No
-test on a crowd-built canvas has compared a local model with a copy-the-
-last-state baseline and a coordination-aware model. Narrowing to what
-Adams et al. report would free nothing, since [CLAIM-273](../claims.d/CLAIM-273.md) now cites it as
-corroboration.

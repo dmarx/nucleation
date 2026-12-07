@@ -8,16 +8,10 @@ title: When a structured record does better than a summary, a transcript or a po
   to reach, or because the operations a reviser needs are easier to perform on it?
 version: 3
 history:
-- version: 2
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 3
   date: '2026-11-08'
   note: >-
-    Carries nucleating-argument again beside its new line, at ADR-
-    tmpyb8vm's rule (version 2): an entry the split moved keeps the old
+    Carries nucleating-argument again beside its new line, at ADR-082's rule (version 2): an entry the split moved keeps the old
     line when it answers, refines or objects to one of that line's
     entries, and it refines QUESTION-038. No other change.
 tags:
@@ -40,7 +34,6 @@ summary: >-
 <!-- inactive-ok-file: SYNTHESIS-015 — Deferred, Proposed; cited in the note of 2026-11-12 for what each holds, not as settled -->
 <!-- inactive-ok-file: CASE-251 — filed from the exchange "luria experiment design", Proposed or Deferred; cited in the note of 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1736 THEORY-1737 THEORY-1748 THEORY-1752 THEORY-1767 THEORY-1773 THEORY-1780 THEORY-1781 THEORY-1802 THEORY-1803 THEORY-1811 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: LIT-3269 — Deferred or Proposed; MemGPT unread and the reading of A-MEM, cited in the note of 2026-12-02 -->
 
 # QUESTION-108: When a structured record does better than a summary, a transcript or a posterior on revision tasks, is it because it retains more, because what it retains is easier to reach, or because the operations a reviser needs are easier to perform on it?
 

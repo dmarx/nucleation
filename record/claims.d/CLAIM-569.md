@@ -11,28 +11,6 @@ statement: >-
   sustain it is not having enough to acquire it
 version: 6
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its premises,
-    CLAIM-571 and TERM-105, are Active, and no objection is on file. The
-    construction was re-checked step by step: X's construction and
-    maintenance costs (24, 2) and Y's (6, 4) rank in opposite orders; X's
-    upkeep of 2 fits the surplus of 3 while its construction of 24 exceeds
-    the surplus and the budget of 10 within a year and takes 8 years at 3;
-    Y is built from two years' surplus and its upkeep of 4 exceeds 3; the
-    conversion cost of 14 is below 24. The DNA origami readings in which
-    construction and maintenance rank alike (Aksel et al., Shirt-Ediss et
-    al.) are what its defeat condition excludes. TERM-106 is cited in the
-    body in its two-sided sense and takes no edge.
-- version: 3
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §3.3 and §5.3 state its proposition. No other
-    change.
 - version: 4
   date: '2026-11-19'
   note: >-
@@ -40,18 +18,9 @@ history:
     2026-11-19): "dear" and "dearer" replaced by "costly" and "costs
     more" in the title and four passages. The claim is unchanged.
     Version 2's title read: 'A form has at least three resource requirements, to construct it, to maintain it, and to move into or out of it, and none fixes another: a capability can be cheap to keep and dear to acquire, so having enough to sustain it is not having enough to acquire it'.
-- version: 5
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §9 uses
-    it: endpoints cheap to keep, switching costly. No other change.
 - version: 6
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 3 abstract, §2 (ADR-147). No
-    change of title or status.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

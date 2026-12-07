@@ -16,11 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -58,7 +54,7 @@ summary: >-
   Systemic Normativity'); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-315 CLAIM-298 LIT-3210 — Proposed, Deferred or new; the held anchoring and framing claims, the framing work and the test -->
+<!-- inactive-ok-file: CLAIM-315 CLAIM-298 — Proposed, Deferred or new; the held anchoring and framing claims, the framing work and the test -->
 
 # CLAIM-1272: Anchoring by nucleation outlasts the anchor
 

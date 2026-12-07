@@ -1,6 +1,15 @@
 ---
 number: 579
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. Both
+  papers are read in full, but promote_when's result is not in the
+  record: no account of constitution, stated apart from the Otto case,
+  that puts the notebook inside and an ordinary reliably consulted tool
+  outside by one procedure. Adams and Aizawa's coupling–constitution
+  objection (LIT-438, LIT-455) and Rupert's objection that the
+  differences "below the level" do explanatory work (LIT-422) are
+  unanswered here.
 formerly:
 - THEORY-tmplw3dq
 promote_when: >-
@@ -189,13 +198,3 @@ What Clark and Chalmers argue, as distinct from whether it is true, is now
 [THEORY-1194](THEORY-1194.md), Active, so that [CLAIM-175](../claims.d/CLAIM-175.md), which argues on the thesis's
 own terms, can stand on the statement alone. This entry keeps the question
 whether the conditional holds, and its promote_when.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. Both papers are read in full,
-but promote_when's result is not in the record: no account of constitution,
-stated apart from the Otto case, that puts the notebook inside and an
-ordinary reliably consulted tool outside by one procedure. Adams and
-Aizawa's coupling–constitution objection ([LIT-438](../literature.d/LIT-438.md), [LIT-455](../literature.d/LIT-455.md)) and Rupert's
-objection that the differences "below the level" do explanatory work
-([LIT-422](../literature.d/LIT-422.md)) are unanswered here.

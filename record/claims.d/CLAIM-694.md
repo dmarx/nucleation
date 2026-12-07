@@ -24,11 +24,7 @@ defeated_if: >-
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries transient-support as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - individuation
 - mathematics
@@ -57,11 +53,10 @@ summary: >-
   field-theoretic instance of [CLAIM-593](CLAIM-593.md)'s "Structural isomorphism ⇏ token
   identity". The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2969 THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2022 THEORY-2026 THEORY-2032 THEORY-2038 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2812 — Unfetched; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: CLAIM-606 CASE-266 NOTE-1950 — Proposed, Skimmed or new; the claim this narrows and the construction and readings it rests on -->
+<!-- inactive-ok-file: CLAIM-606 CASE-266 — Proposed, Skimmed or new; the claim this narrows and the construction and readings it rests on -->
 
 # CLAIM-694: Topological charge individuates kinds, not tokens
 

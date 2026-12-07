@@ -1,6 +1,12 @@
 ---
 number: 1161
 status: Proposed
+status_note: >-
+  On 2026-11-23: It is one of two alternatives filed for LEAD-195.
+  Whether CLAIM-477's 'maintained by something' is met by what the laws
+  admit or needs an actual maintainer is the owner's reading to give
+  (ADR-127), and CLAIM-1037's points 3 and 4 are answered only by this
+  claim's own text.
 formerly:
 - CLAIM-tmpr0sfe
 title: 'Possibility facts are not a second defeater'
@@ -134,10 +140,3 @@ possibility facts, and so reducing possibility to the laws reduces it to
 itself. A modal maintainability is not maintenance. The exact property is
 then a constraint realized by no actual thing, and (b) is met for
 constructor-theoretic kinds. Choosing is the owner's.
-
-## Note of 2026-11-23: what holds it back
-
-It is one of two alternatives filed for [LEAD-195](../leads.d/LEAD-195.md). Whether [CLAIM-477](CLAIM-477.md)'s
-'maintained by something' is met by what the laws admit or needs an actual
-maintainer is the owner's reading to give ([ADR-127](../decisions.d/ADR-127.md)), and [CLAIM-1037](CLAIM-1037.md)'s
-points 3 and 4 are answered only by this claim's own text.

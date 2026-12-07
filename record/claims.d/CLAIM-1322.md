@@ -5,17 +5,9 @@ formerly:
 - CLAIM-tmptrn75
 version: 3
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U6–A11: A11 §6
-    applies the claim to surveillance-based business models and to
-    models of human psychology. The claim is unchanged.
 - version: 3
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U7–A10, U8–A12. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -66,7 +58,7 @@ summary: >-
   Normativity"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-432 CLAIM-431 CLAIM-624 LIT-1430 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
+<!-- inactive-ok-file: CLAIM-432 CLAIM-431 CLAIM-624 — Proposed or Unavailable; the rival answers, the owner's thread and Bakan, cited by A46 -->
 
 # CLAIM-1322: Sociopathy: legibility without standing
 

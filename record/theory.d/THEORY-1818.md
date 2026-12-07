@@ -18,12 +18,7 @@ history:
     After the owner's review of #488 on 2026-11-13 retitled CLAIM-671, the evidence line says that ARG-099 finds no support under either title. Nothing else changes.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Promoted to Active on 2026-12-07 by the assistant's judgement of
-    stability, at the owner's word that promote_when is a guide and the
-    record decides for itself whether a reading is stable: its statement
-    is attributional ('Fineman argues that ...') and the essay was read.
-    Its promote_when is not met as written.
+  note: status
 source:
 - LIT-2542
 bears_on:

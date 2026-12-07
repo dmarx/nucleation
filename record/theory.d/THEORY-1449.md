@@ -47,7 +47,6 @@ summary: >-
   design, and monomers, temperatures and UV are supplied every cycle, so
   it says nothing of a population that maintains its own conditions.
 ---
-<!-- inactive-ok-file: LIT-2132 — Unavailable or Proposed; cited from the reading of Zhou et al. (2021) as open -->
 
 # THEORY-1449: Faster-growing mutant dominates DNA replicator
 

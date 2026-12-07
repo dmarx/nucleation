@@ -27,12 +27,7 @@ history:
     2026-12-07 08:56, section 10).
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10): the review found
-    nothing against holding it, and the premises that held it are now in
-    force.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -70,7 +65,7 @@ summary: >-
   of the exchange "Philosophical Discourse on Care Transfer"); adopting it
   is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1551 LIT-2225 SYNTHESIS-010 — Proposed reading, Unfetched work and Superseded synthesis cited for provenance -->
+<!-- inactive-ok-file: THEORY-1551 SYNTHESIS-010 — Proposed reading, Unfetched work and Superseded synthesis cited for provenance -->
 
 # CLAIM-1690: Automation can transfer execution without transferring judgment
 

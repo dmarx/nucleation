@@ -56,8 +56,6 @@ bears_on:
 - QUESTION-137
 ---
 
-<!-- inactive-ok-file: NOTE-596 — Skimmed; cited for what Kirby, Cornish & Smith's chains do and do not test, not leaned on -->
-<!-- inactive-ok-file: LIT-768 — Unavailable, no lawful full text; named as the classical case the claim would have to meet, not leaned on -->
 
 # THEORY-155: Bayesian iterated learning converges to the prior
 

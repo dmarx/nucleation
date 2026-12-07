@@ -38,7 +38,6 @@ summary: >-
   expansion, is the open half. Read in its NOTE (skimmed in part).
 ---
 <!-- inactive-ok-file: THEORY-564 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-2092 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2002: Structure learning's problem is generating models
 

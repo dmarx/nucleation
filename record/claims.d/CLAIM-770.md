@@ -12,18 +12,9 @@ statement: >-
   cannot be told apart in the time geometry
 version: 3
 history:
-- version: 2
-  date: '2026-11-21'
-  note: >-
-    A dated note: Bovier and colleagues' genericity condition excludes the
-    near-crossings this claim describes. No change of status or title.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

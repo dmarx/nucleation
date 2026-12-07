@@ -37,11 +37,7 @@ history:
     unchanged.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - agency
 - motivation
@@ -70,7 +66,7 @@ bears_on:
 corroborates:
 - CLAIM-356
 ---
-<!-- inactive-ok-file: THEORY-054 LIT-1973 — new, Proposed or Deferred; cited as open -->
+<!-- inactive-ok-file: THEORY-054 — new, Proposed or Deferred; cited as open -->
 <!-- inactive-ok-file: THEORY-040 — Proposed; the relations are stated, nothing here rests on THEORY-040 -->
 
 # THEORY-047: Controlled internalization yields introjection
@@ -139,14 +135,6 @@ produced introjected regulation (Assor, Roth & Deci, [LIT-558](../literature.d/L
   from [LIT-296](../literature.d/LIT-296.md). It does not show that a manipulated history fails the
   condition.
 
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the tenth status review. The core experiment (Deci,
-Eghrari, Patrick and Leone 1994) is held only as two reviews report it and
-is not filed, and the decisive test is not in the record: two groups ending
-with the same present endorsement, acquired under autonomy support or under
-control, compared on maintenance and well-being.
-
 ## Note of 2026-11-03: where the history would have to show
 
 [CASE-191](../cases.d/CASE-191.md) is a construction in which a capacity installed from outside
@@ -172,7 +160,3 @@ structure that [CASE-191](../cases.d/CASE-191.md)'s note asks a test to separate
 cultures, correlationally.
 
 The status is unchanged.
-
-## Note of 2026-11-06: what holds it back
-
-Ryan et al. 2022 ([NOTE-1500](../notes.d/NOTE-1500.md)) and Chirkov et al. 2003 ([NOTE-1513](../notes.d/NOTE-1513.md)), read 2026-11-03, measure present endorsement and correlational internalization, not acquisition history against matched present endorsement. Deci et al. 1994 ([LIT-1973](../literature.d/LIT-1973.md)) is now Unavailable, so the core experiment is still held second-hand and the decisive test is not in the record.

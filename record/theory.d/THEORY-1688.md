@@ -36,7 +36,6 @@ summary: >-
   mitochondria from neurons to cancer cells; and cancer pain feeds a loop
   that raises sympathetic tone.
 ---
-<!-- inactive-ok-file: NOTE-1758 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1688: Tumours hijack the host's nerves
 

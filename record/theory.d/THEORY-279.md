@@ -23,21 +23,9 @@ statement: >-
   later lose that sensitivity as they come to use higher-order structure
 version: 3
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: two transformer training-dynamics works read on
-    2026-10-26 for the exchange "Experimental Infrastructure Review"
-    show the same low-order-first shape inside one network, at the
-    level of heads and of features; neither meets the promote_when. The
-    account is unchanged.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - learning-theory
 - shortcut-learning

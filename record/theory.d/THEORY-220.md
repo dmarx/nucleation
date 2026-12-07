@@ -1,6 +1,15 @@
 ---
 number: 220
 status: Proposed
+status_note: >-
+  On 2026-10-29: No model defines contribution to self-maintenance from
+  the dynamics in a way that tells functions from mere causal
+  contributions to persistence. The one the record holds, A16's Δ_p (the
+  note of 2026-10-18 above), scores every component whose removal
+  shortens persistence as positive, and it was applied to none of the
+  flame, the protocell or the controller. Having a function, which
+  malfunction needs, is deferred by the source to Christensen & Bickhard
+  (2002), which the record does not hold.
 formerly:
 - THEORY-tmpidvlt
 promote_when: >-
@@ -217,16 +226,6 @@ step A16 takes from self-maintenance to "endogenous conditions of success
 and failure": persistence against cessation is an all-or-nothing norm
 "available to an observer, not to the system", and a graded norm needs
 adaptivity. Δ_p measures the all-or-nothing norm. The status is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-No model defines contribution to self-maintenance from the dynamics in a
-way that tells functions from mere causal contributions to persistence.
-The one the record holds, A16's Δ_p (the note of 2026-10-18 above), scores
-every component whose removal shortens persistence as positive, and it
-was applied to none of the flame, the protocell or the controller. Having
-a function, which malfunction needs, is deferred by the source to
-Christensen & Bickhard (2002), which the record does not hold.
 
 ## Note of 2026-11-12: the system's own expected profile, from "Meaning Transmission Explained"
 

@@ -14,11 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-10'
-  note: >-
-    Carries learned-structure as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: learned-structure,
-    since it bears on QUESTION-217. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

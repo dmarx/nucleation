@@ -29,7 +29,7 @@ summary: >-
   The question is the owner's, in the owner's voice; its sharper form is
   drawn from A19's answer.
 ---
-<!-- inactive-ok-file: LIT-3274 LIT-3280 LIT-3282 LIT-3288 LIT-3303 LIT-3305 LIT-3306 LIT-3311 LIT-3315 LIT-3317 SYNTHESIS-040 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
+<!-- inactive-ok-file: SYNTHESIS-040 — Deferred, Proposed; filed, registered or cited in the filing of 2026-11-26 from the exchange "Alignment consequences brainstorm" -->
 
 # QUESTION-546: How are the record's several geometries of possibility related, and can a modal logic whose accessibility is indexed by resources, actors and authority state them in one language, including changes of the language itself?
 

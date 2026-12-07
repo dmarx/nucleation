@@ -108,7 +108,7 @@ bears_on:
 - QUESTION-514
 - QUESTION-510
 ---
-<!-- inactive-ok-file: LIT-2985 LIT-3061 LIT-3051 THEORY-2194 THEORY-2203 THEORY-2199 ARG-200 — Unavailable, Deferred, Proposed or new; the Mermin–Wagner neighbours and their argument, 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2194 THEORY-2203 THEORY-2199 ARG-200 — Unavailable, Deferred, Proposed or new; the Mermin–Wagner neighbours and their argument, 2026-11-22 -->
 <!-- inactive-ok-file: ARG-169 THEORY-2174 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: CLAIM-802 CLAIM-823 CLAIM-833 ARG-126 ARG-137 ARG-130 ARG-142 — Proposed or Rejected; filed 2026-11-21 after the coverage check -->
 <!-- inactive-ok-file: CLAIM-798 CLAIM-842 CLAIM-847 CLAIM-848 CLAIM-804 CLAIM-816 ARG-153 CLAIM-808 ARG-138 CLAIM-811 CLAIM-843 CLAIM-844 TERM-137 ARG-139 CLAIM-807 CLAIM-828 CLAIM-837 — new and Proposed or Open; components filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->

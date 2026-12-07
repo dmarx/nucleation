@@ -18,10 +18,7 @@ history:
     disagreed.
 - version: 3
   date: '2026-10-20'
-  note: >-
-    A dated note under Bearing on the record: one of the cited accounts,
-    Chalmers and McQueen, has been read in part (NOTE-1012), and the
-    paper's representation of it checked. The reading is unchanged.
+  note: note
 date: '2026-09-26'
 summary: >-
   A closure principle has two tacit parameters, its domain and its
@@ -35,7 +32,6 @@ summary: >-
   nomological and dispositional readings.
 ---
 <!-- inactive-ok-file: LIT-200 — Proposed: read in full and unproven; cited by a close reading as a related account, not as an established result -->
-<!-- inactive-ok-file: LIT-144 — Unavailable: a related work named by a 2026-09-26 close reading on the metaphysics tag; lapses when the cited work is read -->
 <!-- inactive-ok-file: THEORY-485 — Proposed; named in the dated note of 2026-10-16 as citing this paper, nothing in the reading rests on it -->
 
 # NOTE-112: Poltorak — Wave-function realism and causal closure

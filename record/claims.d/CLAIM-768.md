@@ -29,9 +29,7 @@ history:
     quality".
 - version: 3
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm'
-    (ChatGPT, 2026-11-26), A33 §4 (see the note). No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

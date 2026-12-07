@@ -40,7 +40,6 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3556 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2489: Biological robustness is achieved by control, redundancy, modularity and buffering, and trades off with fragility
 

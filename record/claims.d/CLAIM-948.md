@@ -21,11 +21,7 @@ history:
     executed study CASE-363.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its grounds CASE-363 (Active at this review)
-    and THEORY-1161 are Active; the loop widths reproduce for every
-    kernel; no objection.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

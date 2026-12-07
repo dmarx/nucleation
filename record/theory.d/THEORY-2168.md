@@ -24,11 +24,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - neuroscience
 - complex-systems
@@ -49,8 +45,7 @@ summary: >-
   the transition. Grounds [CLAIM-809](../claims.d/CLAIM-809.md)'s window- and task-dependence
   ([ARG-163](../arguments.d/ARG-163.md)).
 ---
-<!-- inactive-ok-file: LIT-3027 LIT-3028 ARG-163 — Proposed, Deferred or new; the reading, the works it names and the claims it bears on -->
-<!-- inactive-ok-file: LIT-2991 — Proposed or Unavailable; the reading of the NIPS 2004 companion and the work it stands in for, 2026-11-22 -->
+<!-- inactive-ok-file: ARG-163 — Proposed, Deferred or new; the reading, the works it names and the claims it bears on -->
 
 # THEORY-2168: Integration time moves optimum off criticality
 

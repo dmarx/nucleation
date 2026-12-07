@@ -1,6 +1,28 @@
 ---
 number: 157
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its `defeated_if` makes clearing the threshold
+  necessary for one system, not only sufficient, and that half is
+  unanswered. CLAIM-388's closed mode has no block, Toner and Tu's flock
+  (NOTE-1228) keeps its order while no grouping of members persists, and
+  the notebook's coupling needs the time-lagged test QUESTION-116 asks
+  for; whether any of these is one system is QUESTION-218, and a yes
+  would meet the `defeated_if`. The duration clause also has no window
+  or tolerance, and it holds only if "persists" is read on the
+  trajectory (NOTE-1215).
+
+  On 2026-11-23: Rechecked after CASE-334 and CLAIM-904, CASE-311 and
+  CLAIM-869, CASE-347 and CLAIM-926, CLAIM-780 and CLAIM-781, NOTE-2385,
+  and the notes of 2026-11-22 and 2026-11-23 on QUESTION-218 and
+  QUESTION-116. The necessity half of the defeated_if is still
+  unanswered and now pressed: CLAIM-904 measures two closed modes that
+  compensate (and one entrains) and that the test on member groupings
+  does not single out, and CLAIM-869 a Life block that compensates and
+  fails it, each one model at one setting and both Proposed;
+  QUESTION-218 is still Open on whether such a mode is one system, and
+  QUESTION-116 leaves to the owner whether CASE-347's lagged test
+  answers it. The duration clause still has no window or tolerance.
 formerly:
 - CLAIM-tmp8tsw5
 title: 'A combined form is a gap-isolated block'
@@ -36,17 +58,6 @@ history:
     grounds gains THEORY-661, which states Simon's
     near-decomposability result that the criterion relies on. The claim
     is unchanged.
-- version: 5
-  date: '2026-10-19'
-  note: >-
-    Note of 2026-10-19 added, from the exchange on coarse-to-fine
-    processes: closure without a block (CLAIM-388), and the two
-    questions it opens (QUESTION-218, QUESTION-219). The
-    criterion is unchanged.
-- version: 6
-  date: '2026-10-20'
-  note: >-
-    Note of 2026-10-20 added, from the readings of that day: bounds on how block tests and closure relate (CLAIM-390, CLAIM-386), equitable partitions (THEORY-755), the spectral reading of near-decomposability (NOTE-977), and scale locality (THEORY-754). The criterion is unchanged.
 - version: 7
   date: '2026-10-20'
   note: >-
@@ -80,17 +91,9 @@ history:
     this test misses is QUESTION-219". The three questions' first line,
     distributed-agency, is already this claim's (ADR-085). Reading review of
     2026-11-11, by question. No other change.
-- version: 11
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-781 reads the gap-isolated block
-    as a class of the tree of time scales. No change of status or title.
 - version: 12
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the time-lagged, priced block test run on
-    CASE-101's populations (CASE-347, CLAIM-926). The claim is
-    unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -145,12 +148,10 @@ bears_on:
 <!-- inactive-ok-file: CASE-334 CLAIM-904 — new; LEAD-083's study and claim of 2026-11-22 -->
 <!-- inactive-ok-file: CASE-311 CLAIM-869 — new; LEAD-069's study and claims of 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
-<!-- inactive-ok-file: LIT-1642 — the question the pressures are filed in (Open) and its sources, registered unread (Deferred) -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the broader agent question this claim sets apart from its own -->
 <!-- inactive-ok-file: CLAIM-161 CLAIM-167 — Proposed; the neighbouring tests, the owner's claims and the reply that defends this criterion, open -->
 <!-- inactive-ok-file: THEORY-257 THEORY-268 THEORY-254 — Proposed; readings of 2026-10-14 set beside the criterion, open -->
 <!-- inactive-ok-file: CLAIM-173 — Rejected; cited as the answered objection, not as standing -->
-<!-- inactive-ok-file: LIT-902 — cited for the compensation test (unread) and the extended-mind case; not leaned on beyond what is said -->
 
 # CLAIM-157: A combined form is a gap-isolated block
 
@@ -333,17 +334,6 @@ grouping.
 switch-off. Where it is singular the rule overcharges ([CLAIM-188](CLAIM-188.md)), so a
 candidate it rejects may still earn a name.
 
-## Note of 2026-10-29: what holds it back
-
-Its `defeated_if` makes clearing the threshold necessary for one system, not
-only sufficient, and that half is unanswered. [CLAIM-388](CLAIM-388.md)'s closed mode has no
-block, Toner and Tu's flock ([NOTE-1228](../notes.d/NOTE-1228.md)) keeps its order while no grouping of
-members persists, and the notebook's coupling needs the time-lagged test
-[QUESTION-116](../questions.d/QUESTION-116.md) asks for; whether any of these is one system is [QUESTION-218](../questions.d/QUESTION-218.md),
-and a yes would meet the `defeated_if`. The duration clause also has no
-window or tolerance, and it holds only if "persists" is read on the
-trajectory ([NOTE-1215](../notes.d/NOTE-1215.md)).
-
 ## Note of 2026-11-20: the blocks nest into one tree
 
 This claim's unit is the gap-isolated block. Under [CLAIM-780](CLAIM-780.md), where a
@@ -457,16 +447,3 @@ members desynchronize and resynchronize under the slower modes. The
 gap-isolated block is the unit, with a numerical threshold for one network
 family; the paper does not compare the gap with an Occam factor. The
 criterion is unchanged.
-
-## Note of 2026-11-23: what holds it back
-
-Rechecked after [CASE-334](../cases.d/CASE-334.md) and [CLAIM-904](CLAIM-904.md), [CASE-311](../cases.d/CASE-311.md) and [CLAIM-869](CLAIM-869.md), [CASE-347](../cases.d/CASE-347.md) and
-[CLAIM-926](CLAIM-926.md), [CLAIM-780](CLAIM-780.md) and [CLAIM-781](CLAIM-781.md), [NOTE-2385](../notes.d/NOTE-2385.md), and the notes of
-2026-11-22 and 2026-11-23 on [QUESTION-218](../questions.d/QUESTION-218.md) and [QUESTION-116](../questions.d/QUESTION-116.md). The necessity
-half of the defeated_if is still unanswered and now pressed: [CLAIM-904](CLAIM-904.md)
-measures two closed modes that compensate (and one entrains) and that the
-test on member groupings does not single out, and [CLAIM-869](CLAIM-869.md) a Life block
-that compensates and fails it, each one model at one setting and both
-Proposed; [QUESTION-218](../questions.d/QUESTION-218.md) is still Open on whether such a mode is one system,
-and [QUESTION-116](../questions.d/QUESTION-116.md) leaves to the owner whether [CASE-347](../cases.d/CASE-347.md)'s lagged test answers
-it. The duration clause still has no window or tolerance.

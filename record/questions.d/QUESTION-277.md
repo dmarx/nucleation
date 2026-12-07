@@ -6,12 +6,6 @@ formerly:
 title: 'When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host''s regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual?'
 version: 7
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Retagged under ADR-055: `endosymbiosis` replaces `ecology`. Note of
-    2026-10-27 (later) added: the six CASEs and the works of the second
-    pass. The question is unchanged.
 - version: 3
   date: '2026-10-27'
   note: >-
@@ -20,12 +14,6 @@ history:
   date: '2026-10-27'
   note: >-
     Note of 2026-10-27 (batch 2) added: what ten more readings say of the routes, the dimensions and the eukaryogenesis framing. The "Why it is a question" section's account of the transfer-and-import route, and of the eukaryogenesis disagreement, is corrected there. The question is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Cooper and West read (NOTE-1369);
-    their route ends at dependence and has no higher-level unit. The
-    question is unchanged.
 - version: 6
   date: '2026-11-11'
   note: >-
@@ -37,8 +25,7 @@ history:
     (seventh round). No other change.
 - version: 7
   date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
+  note: note
 tags:
 - individuation
 - philosophy-of-biology
@@ -62,13 +49,10 @@ summary: >-
   NOTE-1211), and the others are Unfetched or Unavailable.
 ---
 <!-- inactive-ok-file: THEORY-2271 — Proposed; LEAD-176's readings of 2026-11-22, cited in its dated note -->
-<!-- inactive-ok-file: NOTE-1738 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: CLAIM-603 NOTE-1658 THEORY-1351 — new or Proposed; the assistant's claim on specialization and dependency and a reading it cites, cited as open -->
-<!-- inactive-ok-file: LIT-1573 — Proposed THEORYs and readings filed in the same contribution, or an Unfetched work; cited in the note of 2026-10-27 (batch 2) -->
+<!-- inactive-ok-file: CLAIM-603 THEORY-1351 — new or Proposed; the assistant's claim on specialization and dependency and a reading it cites, cited as open -->
 
-<!-- inactive-ok-file: LIT-1559 LIT-1562 LIT-1565 LIT-1563 LIT-1557 LIT-1569 LIT-1572 — Deferred; filed unread and cited as what would answer the question, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-141 THEORY-418 THEORY-443 — Proposed; accounts the question would test, cited as open -->
-<!-- inactive-ok-file: LIT-1588 LIT-1611 LIT-1616 LIT-1585 LIT-1608 LIT-1603 LIT-1617 LIT-1605 LIT-1597 CASE-173 CASE-171 CASE-177 — Deferred works and Proposed cases of the second pass, cited in the note of 2026-10-27 (later), nothing here rests on them -->
+<!-- inactive-ok-file: CASE-173 CASE-171 CASE-177 — Deferred works and Proposed cases of the second pass, cited in the note of 2026-10-27 (later), nothing here rests on them -->
 
 # QUESTION-277: When formerly autonomous partners come to depend on one another, which of mutual dependence, reproductive cohesion, the distribution of essential functions across genomes, the host's regulatory control and the alignment of selection does each route to dependence bring about, and which of them, alone or together, make the partnership a new evolutionary individual?
 

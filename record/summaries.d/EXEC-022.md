@@ -9,10 +9,7 @@ date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Set Current at the owner's word of 2026-12-02: "set the execs
-    current". Promoted the same day from the line's workshop summary,
-    written from its line view (ADR-162). The text is unchanged.
+  note: status
 tags:
 - operations-research
 - society-and-governance
@@ -26,7 +23,7 @@ bears_on:
 - QUESTION-392
 - QUESTION-404
 ---
-<!-- inactive-ok-file: ARG-053 CLAIM-584 CLAIM-1259 QUESTION-498 TERM-164 CLAIM-1060 CASE-201 CLAIM-1195 CLAIM-1378 CLAIM-1541 CASE-203 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1050 CLAIM-1534 CLAIM-1523 CASE-205 CASE-432 — Proposed, except ARG-053 (Rejected, the argument the line rejects) and QUESTION-498 (Answered); the entries the summary reports, counts as promotion candidates, or names in its membership proposals -->
+<!-- inactive-ok-file: ARG-053 CLAIM-584 CLAIM-1259 TERM-164 CLAIM-1060 CASE-201 CLAIM-1195 CLAIM-1378 CLAIM-1541 CASE-203 CLAIM-1576 CLAIM-1577 CLAIM-1578 CLAIM-1050 CLAIM-1534 CLAIM-1523 CASE-205 CASE-432 — Proposed, except ARG-053 (Rejected, the argument the line rejects) and QUESTION-498 (Answered); the entries the summary reports, counts as promotion candidates, or names in its membership proposals -->
 
 # EXEC-022: Readiness and slack
 

@@ -9,26 +9,9 @@ statement: >-
   govern among regimes are not the same achievement
 version: 4
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §8 uses
-    its distinction between keeping a regime and governing among regimes.
-    No other change.
-- version: 3
-  date: '2026-11-25'
-  note: >-
-    Gains the line governing-possibility (atlas scope 14) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 4
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 14. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-

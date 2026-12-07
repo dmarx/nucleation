@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-28'
-  note: >-
-    A dated note: A22 §§11-12 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) develops the metric-fixation
-    analogy and offers three candidate answers, the second of which it
-    prefers. The question stays Open. No other change.
+  note: note
 tags:
 - emotion-and-affect
 - motivation
@@ -134,7 +130,6 @@ test.
 
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A44 §6
 
-<!-- inactive-ok-file: LIT-3264 — Proposed or Deferred; filed or registered from A44 of the exchange 'Memes, Contracts, and Systemic Normativity' -->
 
 A44 §6, on the owner's U28 ("the tyranny of metrics", Muller,
 [LIT-3264](../literature.d/LIT-3264.md), registered unread), names "**metric-mediated motivational

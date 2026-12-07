@@ -26,11 +26,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - social-science
 date: '2026-10-05'
@@ -45,7 +41,6 @@ summary: >-
   other. Proposed: the evidence is the author's own workshops, and the
   universality claim is asserted from earlier work.
 ---
-<!-- inactive-ok-file: LIT-739 — Unavailable, unread; the 1977 article, named as unread -->
 <!-- inactive-ok-file: THEORY-144 — Proposed; Rasmussen, named for a contrast -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; Longino, named for a contrast -->
 

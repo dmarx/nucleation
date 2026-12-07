@@ -18,13 +18,6 @@ history:
   note: >-
     Filed 2026-11-23 by the assistant, carrying out LEAD-180, from the
     executed study CASE-415.
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its ground CASE-415 went Active on a
-    reproduced rerun; the symmetry argument was rechecked (attack
-    successes x and 1 - x under relabelling).
 - version: 3
   date: '2026-11-23'
   note: >-

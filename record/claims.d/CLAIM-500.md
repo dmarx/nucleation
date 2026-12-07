@@ -1,6 +1,17 @@
 ---
 number: 500
 status: Proposed
+status_note: >-
+  On 2026-10-30: No case has been tested. The discriminating experiment
+  A39 proposed, CASE-099 with declared demands and a feasible-update
+  oracle, intervening on the allocation of influence with search and
+  information held fixed, has not been run.
+
+  On 2026-11-06: CASE-099 was revised on 2026-11-04 for vocabulary only
+  (ADR-070). The discriminating experiment of the note of 2026-10-30 is
+  still unrun: CASE-099 with declared demands and a feasible-update
+  oracle, intervening on the allocation of influence with search and
+  information held fixed.
 formerly:
 - CLAIM-tmp4u6xx
 title: 'Governance-induced frustration is not idle'
@@ -95,17 +106,6 @@ curvature, noise, conditioning or a fixed weighting rule produce.
   ([QUESTION-087](../questions.d/QUESTION-087.md)).
 - That the multipliers certifying infeasibility should be governance's
   weights ([QUESTION-126](../questions.d/QUESTION-126.md)).
-
-## Note of 2026-10-30: what holds it back
-
-No case has been tested. The discriminating experiment A39 proposed,
-[CASE-099](../cases.d/CASE-099.md) with declared demands and a feasible-update oracle, intervening on
-the allocation of influence with search and information held fixed, has not
-been run.
-
-## Note of 2026-11-06: what holds it back
-
-[CASE-099](../cases.d/CASE-099.md) was revised on 2026-11-04 for vocabulary only ([ADR-070](../decisions.d/ADR-070.md)). The discriminating experiment of the note of 2026-10-30 is still unrun: [CASE-099](../cases.d/CASE-099.md) with declared demands and a feasible-update oracle, intervening on the allocation of influence with search and information held fixed.
 
 ## Note of 2026-11-22: the discriminating experiment run
 

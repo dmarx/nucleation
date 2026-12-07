@@ -14,10 +14,7 @@ history:
     normativity) are kept after it. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Answered, at the owner's word in the promotion review of 2026-12-07:
-    "mark the eight questions Answered". Its answer CLAIM-737 is Active
-    from the same change (ADR-049).
+  note: status
 tags:
 - ethics
 - society-and-governance

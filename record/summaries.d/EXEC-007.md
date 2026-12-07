@@ -9,10 +9,7 @@ date: '2026-12-02'
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Set Current at the owner's word of 2026-12-02: "set the execs
-    current". Promoted the same day from the line's workshop summary,
-    written from its line view (ADR-162). The text is unchanged.
+  note: status
 tags:
 - self-governance
 - epistemology
@@ -26,7 +23,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: ARG-277 CLAIM-1571 CLAIM-1553 CLAIM-1546 CLAIM-1556 CLAIM-1568 CLAIM-1563 TERM-206 CLAIM-1564 CASE-437 — Proposed; the line's offered members, reported with their standing -->
 <!-- inactive-ok-file: ARG-275 — Rejected; the argument from the model check to CLAIM-1561, reported as rejected -->
-<!-- inactive-ok-file: LIT-3344 LIT-3342 LIT-3340 LIT-3333 — Deferred; the works the empirical claims cite, not yet read -->
 
 # EXEC-007: How an organization can know and fail to correct
 

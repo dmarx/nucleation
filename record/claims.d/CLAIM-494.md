@@ -1,6 +1,17 @@
 ---
 number: 494
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its evidence, Batson et al. 1997 (LIT-1700), is
+  Unavailable and known only from the SEP's report (NOTE-1274), which
+  gives no numbers. The paper it answers, Cialdini et al. (LIT-1728), is
+  now read (NOTE-1444) and cuts against it: with oneness controlled,
+  empathic concern predicted no willingness to help in any of twelve
+  relationship conditions, near strangers included. That weighs against
+  the objection without defeating it, because the helping was imagined
+  and the reply criticised that paradigm. What would settle it is a read
+  result, the reply or a later study, in which empathic concern predicts
+  real helping with oneness measured as Cialdini et al. measured it.
 formerly:
 - CLAIM-tmpybc4k
 title: 'Empathic concern aims at the other''s welfare'
@@ -25,11 +36,7 @@ history:
     them. The body keeps both citations. The text is unchanged.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries flourishing-and-meaning as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 role: counter
 warrant: empirical
 tags:
@@ -55,7 +62,6 @@ summary: >-
   unread, so the record holds the disagreement, not its resolution.
 ---
 <!-- inactive-ok-file: CLAIM-491 — Proposed or Open; the thesis objected to and its question -->
-<!-- inactive-ok-file: LIT-1700 LIT-1683 until 2027-04-29 — Unavailable, cited and read at second hand (NOTE-1274, NOTE-1282), not grounds; ask again whether the objection holds once they are read, or by this date -->
 
 # CLAIM-494: Empathic concern aims at the other's welfare
 
@@ -90,19 +96,6 @@ view only that would make helping egoistic, so neither side measured what
 egoism needs. The owner's thesis claims less than identity, an extended
 self-identification, so the argument leaves it open. It does put the
 thesis to saying why such a self counts as the agent's own.
-
-## Note of 2026-10-30: what holds it back
-
-Its evidence, Batson et al. 1997 ([LIT-1700](../literature.d/LIT-1700.md)), is Unavailable and known
-only from the SEP's report ([NOTE-1274](../notes.d/NOTE-1274.md)), which gives no numbers. The paper
-it answers, Cialdini et al. ([LIT-1728](../literature.d/LIT-1728.md)), is now read ([NOTE-1444](../notes.d/NOTE-1444.md)) and
-cuts against it: with oneness controlled, empathic concern predicted no
-willingness to help in any of twelve relationship conditions, near
-strangers included. That weighs against the objection without defeating
-it, because the helping was imagined and the reply criticised that
-paradigm. What would settle it is a read result, the reply or a later
-study, in which empathic concern predicts real helping with oneness
-measured as Cialdini et al. measured it.
 
 ## Note of 2026-11-11: the count of experiments, and the new reading
 

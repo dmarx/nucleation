@@ -32,7 +32,6 @@ summary: >-
   (MMc). Cells cross the placenta both ways; maternal cells enter the fetus
   from the second trimester and persist into adulthood.
 ---
-<!-- inactive-ok-file: NOTE-1785 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1715: Maternal cells may aid tolerance; role unclear
 

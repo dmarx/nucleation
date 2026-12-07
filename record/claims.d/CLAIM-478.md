@@ -25,18 +25,6 @@ history:
     whether it reduces to a separation by time scale is open." Carries
     realizability, QUESTION-391's first line, after its own (ADR-085). No
     other change.
-- version: 3
-  date: '2026-11-19'
-  note: >-
-    Joins the work cost-structure-of-possibility (ADR-106), the
-    owner's manuscript from the exchange "Topological protection
-    explained": A43 §2.2 states its proposition, and §1 and §13
-    restate it. No other change.
-- version: 4
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-780 and CLAIM-781 give the
-    structure scale separation makes a shape, a tree. No change of status or title.
 - version: 5
   date: '2026-11-20'
   note: >-
@@ -52,20 +40,9 @@ history:
     section says what the new wording changes. The claim is in the work
     cost-structure-of-possibility, whose §2.2 states the old wording; the
     manuscript is the owner's to revise. Version 4's title: "Scale separation helps make structure and not only marks it: where some degrees of freedom settle fast relative to others, the relation they settle into is a constraint on the system over the window between the two time scales, so what is a realization at one scale works as a constraint at another; and organization can make new separations in turn, as when modes slow near an instability and become order parameters, so time-scale hierarchies and constraints can produce one another".
-- version: 6
-  date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §3.1
-    states its proposition, that fast settling makes a slow constraint. No
-    other change.
 - version: 7
   date: '2026-12-07'
-  note: >-
-    Promoted to Active at the owner's word of 2026-12-07 ("claim-478
-    should probably be adopted"), under ADR-179: the owner's claim,
-    Proposed only by the old provisional default; its premises CLAIM-331
-    (Active) and CLAIM-477 (promoted with it) are in force.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -130,14 +107,12 @@ bears_on:
 ---
 <!-- inactive-ok-file: THEORY-2291 THEORY-2300 THEORY-2301 THEORY-2292 THEORY-2298 THEORY-2279 — Proposed; readings of LEAD-094's batch, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-1058 CLAIM-1088 THEORY-2276 ARG-220 — Proposed or new; the reading of Ott and Antonsen for LEAD-094 and the verdict filed from it -->
-<!-- inactive-ok-file: THEORY-2199 NOTE-2285 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2199 — Proposed or Skimmed; the reading of Toner and Tu (1998), 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-781 — Proposed; filed in the contribution of 2026-11-20 on hierarchy and hyperbolicity -->
 <!-- inactive-ok-file: CLAIM-755 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-1536 — new or Proposed; readings of 2026-11-03 cited as open -->
 <!-- inactive-ok-file: CLAIM-473 — Proposed, Open, Rejected, Deferred or new; cited in the note of U15–U23, as open -->
 <!-- inactive-ok-file: CLAIM-327 — Proposed; the claims this rests on and sits beside, cited as open -->
 <!-- inactive-ok-file: THEORY-1343 — Proposed; the large-system argument of a reading cited as open -->
-<!-- inactive-ok-file: LIT-1638 LIT-1671 LIT-1632 — Deferred; registered from the same exchange, unread, cited for what they are standardly cited for -->
 <!-- inactive-ok-file: CASE-207 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 <!-- inactive-ok-file: CLAIM-805 — Proposed; filed 2026-11-21 from the exchange "Rich Get Richer Power Laws" -->
 <!-- inactive-ok-file: ARG-125 — new and Proposed or Rejected, filed from the exchange "Rich Get Richer Power Laws" on 2026-11-21 -->

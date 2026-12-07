@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-26'
-  note: >-
-    Dated note from the exchange "Alignment consequences brainstorm"
-    (ChatGPT, 2026-11-26), A19: modal indistinguishability added to the
-    equivalences this question compares. Open.
+  note: note
 tags:
 - mathematics
 - individuation

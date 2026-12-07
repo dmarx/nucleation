@@ -37,7 +37,6 @@ summary: >-
   vagal/ENS, barrier), grades the evidence per disorder, and reviews
   translation (psychobiotics, diet, FMT, biomarkers).
 ---
-<!-- inactive-ok-file: NOTE-1773 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1673: Gut microbes contribute to, not cause, disorders
 

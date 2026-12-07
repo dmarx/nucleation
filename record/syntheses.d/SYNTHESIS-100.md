@@ -59,8 +59,7 @@ history:
   date: '2026-11-23'
   note: >-
     At the synthesis review of 2026-11-23, coverage: added CLAIM-750,
-    CLAIM-751, CLAIM-905, CLAIM-1005, CLAIM-1033 and CLAIM-
-    tmpauu5r, claims filed since this account that bear on the root
+    CLAIM-751, CLAIM-905, CLAIM-1005, CLAIM-1033 and CLAIM-1062, claims filed since this account that bear on the root
     question QUESTION-476 and that no account integrated, to the entry for
     QUESTION-476 in the section on the line rightful-power. The title is
     unchanged.

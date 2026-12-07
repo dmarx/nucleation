@@ -1,6 +1,26 @@
 ---
 number: 465
 status: Proposed
+status_note: >-
+  On 2026-10-30: CASE-135, the one case, shows a release that policy
+  provided for and that was not carried out (Command was to announce
+  when the Mayday was complete, LIT-1374 p. 63), not escalation without
+  a release condition; the second case the body asks for would need one
+  where no release condition existed. The defeat condition's second
+  clause is unanswered: TERM-017's suspension, when an applicable
+  constraint may be disabled, applies to the escalated regime as well as
+  the incumbent, and the claim does not say why release is not that. Its
+  first clause also contradicts "What it does not say", which counts a
+  lapse built into the escalation as a release condition, so the
+  condition needs restating.
+
+  On 2026-11-06: CASE-112 and CLAIM-286 were revised on 2026-11-04 for
+  vocabulary only (ADR-070), and the exchange note of 2026-11-04 adds
+  rumination and hysteresis but no case. The first defeat clause is
+  restated today to match "What it does not say" (version 2). Two holds
+  stand: a second case in which no release condition existed, built in
+  or explicit, and an answer to why release is not TERM-017's suspension
+  applied to the escalated regime.
 formerly:
 - CLAIM-tmpgs4b8
 title: 'Flexibility needs release conditions'
@@ -94,19 +114,6 @@ authority stays where the emergency put it.
   in another domain (an emergency power, a crisis team), is what would
   move it.
 
-## Note of 2026-10-30: what holds it back
-
-[CASE-135](../cases.d/CASE-135.md), the one case, shows a release that policy provided for and that
-was not carried out (Command was to announce when the Mayday was complete,
-[LIT-1374](../literature.d/LIT-1374.md) p. 63), not escalation without a release condition; the second
-case the body asks for would need one where no release condition existed.
-The defeat condition's second clause is unanswered: [TERM-017](../terms.d/TERM-017.md)'s suspension,
-when an applicable constraint may be disabled, applies to the escalated
-regime as well as the incumbent, and the claim does not say why release is
-not that. Its first clause also contradicts "What it does not say", which
-counts a lapse built into the escalation as a release condition, so the
-condition needs restating.
-
 ## Note of 2026-11-04: rumination as failed release, and hysteresis, from "Organizational Nucleation and SLT"
 
 A19 and A26 cited this claim. A29 §3 applied it to rumination without
@@ -130,10 +137,6 @@ relinquish jurisdiction", means the persistence of authority, not [TERM-017](../
 or [TERM-047](../terms.d/TERM-047.md)'s jurisdiction. (b) Read as intended: the absence of a release
 condition in this claim's sense. (c) The owner made no correction.
 No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-[CASE-112](../cases.d/CASE-112.md) and [CLAIM-286](CLAIM-286.md) were revised on 2026-11-04 for vocabulary only ([ADR-070](../decisions.d/ADR-070.md)), and the exchange note of 2026-11-04 adds rumination and hysteresis but no case. The first defeat clause is restated today to match "What it does not say" (version 2). Two holds stand: a second case in which no release condition existed, built in or explicit, and an answer to why release is not [TERM-017](../terms.d/TERM-017.md)'s suspension applied to the escalated regime.
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A5 §6
 

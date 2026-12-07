@@ -51,7 +51,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-167 — Proposed; the Propp account this one is set beside, cited as open -->
 <!-- inactive-ok-file: ARG-014 — Rejected; the verdict that labels written to fit their examples cannot validate the account -->
-<!-- inactive-ok-file: LIT-775 — Unavailable; Lévi-Strauss's Structural Anthropology, unread, named and not leaned on -->
 
 # THEORY-432: Myth transformation groups are cut by the analyst
 

@@ -11,39 +11,6 @@ statement: >-
   not its continuation, and a lapse in its coherence need not end it
 version: 12
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A10 re-derived this claim's
-    persistences without citing it, and A13–A14 proposed a TERM
-    "organizational reconstitution" that would merge what this claim
-    separates; filed instead as TERM-071. The claim is unchanged.
-- version: 3
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 (later) added, from the exchange "Graph Learning
-    Applications": two cases that sharpen the claim, party realignment
-    (organization transmitted, perspective not) and descent through
-    opposition (causal connection without transmission), filed as CASE-133 and CLAIM-420. The claim is unchanged.
-- version: 4
-  date: '2026-10-26'
-  note: >-
-    A dated note added: T24 of the exchange "Experimental Infrastructure
-    Review" cited this claim for transformer features across
-    checkpoints, at the grain of TERM-071, and then asked its question
-    without it; in training, causal connection is total, so the verdict
-    falls to what is transmitted. Extended the same day: the three
-    training-dynamics works read for the exchange judge persistence by
-    resemblance (a shared dictionary index, the same tokens affected,
-    node and edge overlap). The claim is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Feldman and
-    Pentland, Marquis and Tilcsik, and Gioia, Schultz and Corley;
-    none separates a particular organization's continuity from
-    reproduction of its kind. The claim is unchanged.
 - version: 6
   date: '2026-11-03'
   note: >-
@@ -63,15 +30,6 @@ history:
     narrative and place, not a continuation; and the limit to a
     carrier's persistence, from the note of 2026-10-22, is now stated
     under "What it does not say". The title is unchanged.
-- version: 8
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added: open-source successions coded by the lead run
-    of that date; recognition followed the producers. The claim is unchanged.
-- version: 9
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 (later) added: the 2005 Nationals' test, read from public statements by the lead run of that date; two readings of its bearing filed for the owner. The claim is unchanged.
 - version: 10
   date: '2026-11-23'
   note: >-
@@ -79,19 +37,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §3.0. No other change.
-- version: 11
-  date: '2026-11-25'
-  note: >-
-    Gains the line organization-of-perspective (atlas scope 09) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
 - version: 12
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 04, scope 09,
-    section V. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -143,7 +91,6 @@ summary: >-
   §4.3's of 2026-10-13 and did not file it. It does not say what must be
   transmitted, or settle branching successors.
 ---
-<!-- inactive-ok-file: LIT-1381 — Deferred; works registered unread, or entries set aside, cited as such -->
 <!-- inactive-ok-file: CLAIM-417 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: THEORY-418 — Proposed; cited in the note of 2026-10-21, nothing here rests on them -->
 <!-- ref::uses-file: TERM-084 — persistence "by causal transmission of the organization that produces it", as against being merely "any causal descendant" ("Causal descent ⇏ Perspectival inheritance"), is stated against TERM-084's causal descent -->
@@ -339,18 +286,6 @@ criterion.
   puzzles, not answered.
 
 So the distinction remains the record's own. The claim stays Proposed.
-
-## Note of 2026-10-30: what holds it back
-
-Kept Proposed by the eighteenth status review. Without an answer to
-[QUESTION-118](../questions.d/QUESTION-118.md), on what must be transmitted, the claim cannot tell
-continuation from causal descent where every candidate is causally
-continuous, as in training (note of 2026-10-26) and [CASE-105](../cases.d/CASE-105.md)'s three
-successors. [CASE-105](../cases.d/CASE-105.md)'s 2005 Nationals, continuity by name and place with
-no causal path from the original club, is the test its defeat condition
-names, and nothing in the record says whether the league, the club or its
-supporters count it as continuation. The note of 2026-10-22 limited the
-criterion to a carrier's persistence, and the title does not say so.
 
 ## Note of 2026-11-07: re-derived, and two new tests, from "Individuation, Possibility, and Disposition"
 

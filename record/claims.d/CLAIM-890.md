@@ -64,7 +64,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-024 CLAIM-487 — Proposed; the objection and the gain this reading bears on, open -->
 <!-- inactive-ok-file: THEORY-076 — Proposed; held readings of what Bratman, Polski and Ostrom, and Basurto et al. propose, used for what the theories say, not for whether it is true -->
 <!-- inactive-ok-file: THEORY-048 — Proposed; Kendler's implement-or-replace relation, which QUESTION-056 already applies -->
-<!-- inactive-ok-file: LIT-488 — Unavailable; Bratman's account of shared agency, not read, named as the reading that could change the planning verdict -->
 
 # CLAIM-890: Existing theories give Northstar's difference
 

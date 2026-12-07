@@ -1,6 +1,11 @@
 ---
 number: 472
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its first half rests on CLAIM-476, which is Proposed:
+  no consequence of an apparatus constituting its objects has been shown
+  beyond CLAIM-469's operational facts, and QUESTION-284's criterion for
+  telling constitution from characterization is Open.
 formerly:
 - CLAIM-tmpdr90u
 title: 'Apparatus choice is evaluable, not just verifiable'
@@ -24,11 +29,6 @@ history:
     CLAIM-476, on which the first half rests. The body keeps the
     citation. CLAIM-363 moves from complements to rests_on: the second
     half is its indexing applied. The text is unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -84,9 +84,7 @@ complements:
 bears_on:
 - QUESTION-072
 ---
-<!-- inactive-ok-file: LIT-1631 — Deferred; registered unread -->
 <!-- inactive-ok-file: CLAIM-476 — Proposed or Open; the apparatus claim this rests on and the neighbours it is set beside, cited as open -->
-<!-- inactive-ok-file: LIT-1657 — Deferred; registered from the same exchange, unread -->
 
 # CLAIM-472: Apparatus choice is evaluable, not just verifiable
 
@@ -163,13 +161,6 @@ missing category, has authority to add it, or can do so without costly
 consequences". That is [CLAIM-419](CLAIM-419.md)'s limit ("whether every such move is caught is
 not shown") made a question of who can act, which is [QUESTION-072](../questions.d/QUESTION-072.md)'s.
 
-## Note of 2026-10-30: what holds it back
-
-Its first half rests on [CLAIM-476](CLAIM-476.md), which is Proposed: no consequence of an
-apparatus constituting its objects has been shown beyond [CLAIM-469](CLAIM-469.md)'s
-operational facts, and [QUESTION-284](../questions.d/QUESTION-284.md)'s criterion for telling constitution
-from characterization is Open.
-
 ## Note of 2026-11-12: criteria for evaluating a change of grammar, from "luria experiment design"
 
 A50 §8 of the exchange "luria experiment design" (2026-11-10, https://chatgpt.com/share/6af35bfc-35f8-83e9-a63d-d594703eabda), from Carnap's explication and the conceptual-engineering
@@ -193,14 +184,13 @@ Read on 2026-11-12 among the works of the exchange "luria experiment design"; ea
 The claim is unchanged.
 
 ## Note of 2026-11-17: Rubel, Castro and Pham read: the decision to deploy a system is what must be answered for
-<!-- inactive-ok-file: THEORY-1946 LIT-2659 — new or Unfetched; the reading filed on 2026-11-18 and the article it stands in for -->
+<!-- inactive-ok-file: THEORY-1946 — new or Unfetched; the reading filed on 2026-11-18 and the article it stands in for -->
 
 Rubel, Castro & Pham 2021, ch. 7, read as the stand-in for [LIT-2659](../literature.d/LIT-2659.md) ([NOTE-2031](../notes.d/NOTE-2031.md), [THEORY-1946](../theory.d/THEORY-1946.md), corroborates). Of an agency that deploys a risk-assessment system while acknowledging its biases: "it is the decision to deploy the system that requires an account, and that decision is not obscured" (p. 157). Agency laundering is the failure to answer for that choice: ascribing "morally relevant qualities" such as "relevance, neutrality, reliability" to the process, and so failing "to adequately account" (p. 143). That supports the claim's first half, that choosing an apparatus is open to evaluation, from the side of accountability. The chapter does not address the claim's second half, which exclusions matter.
 
 No status changes.
 
 ## Note of 2026-11-19: Carnap, read
-
 
 Carnap's *Logical Foundations of Probability* (1950), chapter I, sections
 2 and 3, read at the owner's request ([NOTE-2110](../notes.d/NOTE-2110.md), [THEORY-2017](../theory.d/THEORY-2017.md),

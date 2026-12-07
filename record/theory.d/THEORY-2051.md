@@ -36,7 +36,6 @@ summary: >-
   but their use is not shown. A stand-in for the thesis of [LIT-2787](../literature.d/LIT-2787.md),
   the owner's U6 example.
 ---
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 
 # THEORY-2051: Equivariant symmetry-broken phase trains deep
 

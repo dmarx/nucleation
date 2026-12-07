@@ -12,11 +12,6 @@ statement: >-
   specialist uniquely competent
 version: 5
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A47 ran the design with a router arm, filed as the
-    variant CASE-158. The case is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

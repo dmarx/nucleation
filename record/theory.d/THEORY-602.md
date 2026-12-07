@@ -29,7 +29,6 @@ summary: >-
   and say nothing about meaning.
 ---
 
-<!-- inactive-ok-file: LIT-317 — Unavailable; named for what it adds to this paper, not leaned on -->
 
 # THEORY-602: Coding theorems, not axioms, justify entropy
 

@@ -21,11 +21,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - complex-systems
 - probabilistic-modeling
@@ -39,7 +35,6 @@ summary: >-
   state over time: a power law, not an exponential. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: LIT-2954 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 
 # THEORY-2141: Ultrametric diffusion decays as a power law
 

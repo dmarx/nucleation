@@ -63,7 +63,6 @@ summary: >-
   not loss caused by ventilation.
 ---
 <!-- inactive-ok-file: THEORY-1537 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
-<!-- inactive-ok-file: LIT-2212 — Unavailable; the unread original, cited as open -->
 
 # THEORY-1514: Ventilate to quiet-breathing diaphragm effort
 

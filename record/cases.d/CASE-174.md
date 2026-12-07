@@ -33,17 +33,9 @@ history:
     Bears on QUESTION-277, now that a case can carry `bears_on`
     (ADR-092); added as that decision's demonstration. Its text cites the question: "This is the route the mealybug (CASE-171) and aphid (CASE-173) cases do not take (QUESTION-277)." No line changes
     (ADR-085). No other change.
-- version: 5
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added for LEAD-138: its primary sources were not reached, so the facts it takes from them stay unverified. No other change.
 - version: 6
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: documented
 kind: specimen
 tags:
@@ -60,7 +52,6 @@ summary: >-
 bears_on:
 - QUESTION-277
 ---
-<!-- inactive-ok-file: LIT-1621 LIT-1557 — Deferred; the unread works that report the case, provenance only (ADR-051) -->
 
 # CASE-174: Paulinella chromatophora
 

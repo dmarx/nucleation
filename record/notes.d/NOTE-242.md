@@ -34,13 +34,7 @@ history:
     otherwise unchanged.
 - version: 3
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: "Neuroscience holdings" says the record holds
-    no Hopfield-network or Ramsauer et al. paper; it now holds both
-    (LIT-2651, read 2026-11-15; Hopfield 1982 as LIT-918), and Geva et
-    al. (LIT-1576). The paper's comparison with Ramsauer et al.'s BERT
-    analysis can now be read against the source. The reading above is
-    unchanged.
+  note: note
 date: '2026-09-27'
 summary: >-
   Kanerva's SDM read weights each stored pointer by the number of neurons

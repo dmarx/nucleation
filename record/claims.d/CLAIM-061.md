@@ -34,10 +34,7 @@ history:
     and LIT-780 are removed. The claim is unchanged.
 - version: 4
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 07. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,13 +70,11 @@ complements:
 - CLAIM-084
 - CLAIM-486
 ---
-<!-- inactive-ok-file: LIT-766 — Unavailable; Hofstadter, unread here, named as the reading the necessity candidate waits on -->
 
 <!-- ref::uses-file: TERM-030 — footing and the speaker's position are components of TERM-030's configuration c = (u, s, a, k, n, g, h), which is where the delivery frame's who-to-whom-from-what-position went; until 2026-10-27 it used TERM-035, now Superseded -->
 <!-- inactive-ok-file: THEORY-162 CLAIM-486 — Proposed; the reading that corroborates this claim, and the necessity half split from it, cited as open -->
 <!-- inactive-ok-file: CLAIM-006 TERM-035 — Superseded; replaced, and cited as the history this entry answers or replaces -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: LIT-780 LIT-785 — Unavailable; the work is unread here, cited as what the exchange or manuscript cites and not leaned on -->
 
 # CLAIM-061: Keeping the proposition is not sufficient
 

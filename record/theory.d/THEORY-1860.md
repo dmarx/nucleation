@@ -22,7 +22,6 @@ summary: >-
   Benjamin (2024), opening excerpt, Skimmed in [NOTE-1923](../notes.d/NOTE-1923.md).
   Imagination as a field of struggle.
 ---
-<!-- inactive-ok-file: NOTE-1923 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Skimmed -->
 
 # THEORY-1860: Imagination is a collective political field
 

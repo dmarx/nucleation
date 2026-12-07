@@ -13,13 +13,6 @@ statement: >-
   that motivates guidance is not shown to be what is sampled
 version: 4
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: MultiDiffusion and LoRA Composite apply guidance
-    inside each component and combine the guided fields convexly, and
-    spatial masking adds a second source of non-conservativeness. The
-    account is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

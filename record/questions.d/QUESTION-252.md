@@ -6,17 +6,6 @@ formerly:
 title: 'For the conditions an effective description is asked to meet (predictive sufficiency for a declared target, dynamical independence of the omitted variables, memory closure under a declared projection, approximation fidelity in a declared metric and horizon, and tractability within a declared budget), which can fail while all the others hold, and which such configurations are impossible in which model classes?'
 version: 6
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: A36's predictive-closure test for a population. The
-    question is unchanged.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: pairwise separations on one exactly known kernel
-    (CASE-164), not leave-one-out witnesses. The question is
-    unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-
@@ -27,19 +16,9 @@ history:
     "..., which such configurations are impossible in which model classes,
     and which conditions turn out to be parameters of the others rather
     than conditions in their own right?". It stays Open.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Eberhardt and Lee read
-    (NOTE-1413), context and not a witness; Pfante et al. 2014
-    registered, Unavailable. The question is unchanged.
 - version: 6
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: causal feature learning read
-    (NOTE-1420, NOTE-1415), context and not a witness;
-    predictive sufficiency for a declared target can hold where
-    the causal reading fails. The question is unchanged.
+  note: note
 tags:
 - complex-systems
 - mathematics
@@ -61,7 +40,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2276 — Proposed; the readings of Ott and Antonsen, 2026-11-22 -->
 <!-- inactive-ok-file: CLAIM-396 — Proposed; record precedents and partial witnesses, cited as open -->
-<!-- inactive-ok-file: LIT-1837 — Unavailable since 2026-10-29; Pfante et al., cited in the note of that date as not reached, nothing here rests on it -->
 
 # QUESTION-252: For the conditions an effective description is asked to meet (predictive sufficiency for a declared target, dynamical independence of the omitted variables, memory closure under a declared projection, approximation fidelity in a declared metric and horizon, and tractability within a declared budget), which can fail while all the others hold, and which such configurations are impossible in which model classes?
 

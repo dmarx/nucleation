@@ -13,18 +13,9 @@ history:
     CLAIM-427 is Superseded by ARG-025, which holds it. Reported by
     the synthesis review of 2026-11-11 (seventh round). No other
     change.
-- version: 3
-  date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organization-of-perspective as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 tags:
 - social-ontology
 - individuation

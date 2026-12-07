@@ -11,13 +11,6 @@ statement: >-
   system was little used in between
 version: 4
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after the Rogers report (skimmed: volume 1,
-    chapters V to VIII and the recommendations) and GAO-02-195 were read
-    (NOTE-1090, NOTE-1088). Two of the case's sourced details
-    are not in the cited works. The case is otherwise unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -66,7 +59,6 @@ reported_in:
 bears_on:
 - QUESTION-264
 ---
-<!-- inactive-ok-file: LIT-715 — Unavailable; works sought and not reached, cited as unread -->
 
 # CASE-138: Challenger to Columbia
 

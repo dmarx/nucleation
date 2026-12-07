@@ -41,7 +41,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3269 TERM-186 — the unread source and the entries not in force that the expected account is read against -->
+<!-- inactive-ok-file: TERM-186 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2394: A language model can page its own context like virtual memory
 

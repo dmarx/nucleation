@@ -20,11 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - motivation
 - probabilistic-modeling
@@ -37,9 +33,8 @@ summary: >-
   hazard rates, read through Fedus and colleagues because Sozou could not
   be fetched. Proposed until Sozou is read.
 ---
-<!-- inactive-ok-file: NOTE-2221 NOTE-2234 — Skimmed; cited in the readings of 2026-11-21 -->
 <!-- inactive-ok-file: THEORY-2150 — Proposed; the reading of Mitzenmacher, 2026-11-21 -->
-<!-- inactive-ok-file: LIT-2949 THEORY-067 CLAIM-198 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
+<!-- inactive-ok-file: THEORY-067 CLAIM-198 — Proposed, Deferred, Unfetched or new; filed in this contribution of 2026-11-21 or the ones it builds on -->
 <!-- inactive-ok-file: THEORY-2176 CLAIM-857 — Proposed; the reading of Beck and Cohen and the assistant's condition on the spread, 2026-11-22 -->
 
 # THEORY-2131: Hazard uncertainty yields hyperbolic discounting

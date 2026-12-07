@@ -46,8 +46,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-549 — Proposed; the account this one extends, filed in the same batch -->
 <!-- inactive-ok-file: THEORY-667 THEORY-648 — Proposed; a sibling account filed in the same batch, named in Connections and not leaned on -->
 <!-- inactive-ok-file: THEORY-043 — Proposed; the group-agency accounts this distinction scopes, not leaned on -->
-<!-- inactive-ok-file: LIT-491 — Unavailable, no lawful full text; Ásta's Categories We Live By, named because Ritchie reinterprets conferralism from earlier papers, not leaned on -->
-<!-- inactive-ok-file: LIT-391 — Unavailable, paywalled; List & Pettit's Group Agency, named for which side of the distinction its group agents fall on, not leaned on -->
 
 # THEORY-575: Social groups are two kinds of thing
 

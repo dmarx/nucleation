@@ -33,7 +33,6 @@ summary: >-
   cities whose controllers hold discretion over captive, dependent
   citizens.
 ---
-<!-- inactive-ok-file: LIT-2574 until 2027-05-13 — Unavailable; the book this interview stands in for -->
 
 # THEORY-1839: Attention is a commons to protect
 

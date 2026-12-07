@@ -8,15 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active with the split of QUESTION-555 (ADR-049), at the owner's word
-    ("split 555 and 268, leave 550 open"), in the follow-up to the
-    promotion review of 2026-12-07, in the promotion review of 2026-12-07
-    (ADR-187), where it was held back only by the Open question it
-    answered. It answers QUESTION-600, that the analysis applies, and
-    bears on QUESTION-555. The objection CLAIM-1529 attacks a primacy
-    reading its "may be" does not make; the test its defeated_if names is
-    carried by LEAD-445.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -67,7 +59,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1931 — new; community appropriation, where the contrast belongs -->
 
-<!-- inactive-ok-file: CLAIM-1529 LIT-3327 — filed from the same exchange, Proposed, Open or Deferred -->
+<!-- inactive-ok-file: CLAIM-1529 — filed from the same exchange, Proposed, Open or Deferred -->
 <!-- inactive-ok-file: CLAIM-1073 — Proposed, Deferred or Skimmed; the held entries it names -->
 
 # CLAIM-1520: Questioning and answering, production and consumption, may be members of one family of reciprocal specification–realization processes

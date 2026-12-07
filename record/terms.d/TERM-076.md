@@ -1,6 +1,27 @@
 ---
 number: 76
 status: Proposed
+status_note: >-
+  On 2026-10-30: CLAIM-441's flow case is still unanswered. Abuhamdeh's
+  review (LIT-1853) shows the literature divided on whether flow is
+  positive during the episode and settles it by definition, so which
+  exit holds is open; its fourth exit would change this definition's
+  nonvacuity condition. The intensity clause is CLAIM-440's clause 3,
+  and Orehek et al. (LIT-1854) find positive affect lowering a goal's
+  priority where goals compete, which CLAIM-468 presses against it.
+
+  On 2026-11-29: The nonvacuity condition is disputed by the owner's
+  CLAIM-1411, which reads a window with no contested pair as leaving
+  valence unobserved, not undefined, wherever the rankings disagree on a
+  pair the window did not present; which reading the definition takes is
+  the owner's choice, not yet made. CLAIM-441's flow case, whose fourth
+  exit would change the same condition, and CLAIM-468's objection to the
+  intensity clause are unanswered.
+
+  On 2026-11-30: The owner's CLAIM-1411 is written into the nonvacuity
+  condition (version 6). CLAIM-441's flow case, whose fourth exit would
+  change the same condition, and CLAIM-468's objection to the intensity
+  clause are unanswered.
 formerly:
 - TERM-tmp8gbrt
 title: 'goal-conduciveness valence'
@@ -94,9 +115,6 @@ draws_on:
 ---
 <!-- inactive-ok-file: THEORY-045 THEORY-055 THEORY-101 THEORY-628 — Proposed; readings this term draws on, and the decision its history note of 2026-11-12 applies -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
-<!-- inactive-ok-file: LIT-1462 — Unavailable or Proposed; Monderer and Shapley, read second-hand, and its reading -->
-<!-- inactive-ok-file: LIT-1437 — Unavailable, abstract only; Fontaine et al. 2007, cited for the dimension it names -->
-<!-- inactive-ok-file: LIT-1441 — Unavailable, unread; Carver and Scheier 1990, read through Carver 2018 (LIT-1449) -->
 
 # TERM-076: goal-conduciveness valence
 
@@ -330,29 +348,3 @@ record is scored on held-out contests (above).
   the potential ranking is continuous it has a numerical representation;
   where it is a graded lexicographic override it has none
   ([CLAIM-436](../claims.d/CLAIM-436.md)).
-
-## Note of 2026-10-30: what holds it back
-
-[CLAIM-441](../claims.d/CLAIM-441.md)'s flow case is still unanswered. Abuhamdeh's review
-([LIT-1853](../literature.d/LIT-1853.md)) shows the literature divided on whether flow is positive
-during the episode and settles it by definition, so which exit holds is
-open; its fourth exit would change this definition's nonvacuity
-condition. The intensity clause is [CLAIM-440](../claims.d/CLAIM-440.md)'s clause 3, and Orehek et al.
-([LIT-1854](../literature.d/LIT-1854.md)) find positive affect lowering a goal's priority where goals
-compete, which [CLAIM-468](../claims.d/CLAIM-468.md) presses against it.
-
-## Note of 2026-11-29: what holds it back
-
-The nonvacuity condition is disputed by the owner's [CLAIM-1411](../claims.d/CLAIM-1411.md), which
-reads a window with no contested pair as leaving valence unobserved, not
-undefined, wherever the rankings disagree on a pair the window did not
-present; which reading the definition takes is the owner's choice, not yet
-made. [CLAIM-441](../claims.d/CLAIM-441.md)'s flow case, whose fourth exit would change the same
-condition, and [CLAIM-468](../claims.d/CLAIM-468.md)'s objection to the intensity clause are unanswered.
-
-## Note of 2026-11-30: what holds it back
-
-The owner's [CLAIM-1411](../claims.d/CLAIM-1411.md) is written into the nonvacuity condition (version
-6). [CLAIM-441](../claims.d/CLAIM-441.md)'s flow case, whose fourth exit would change the same
-condition, and [CLAIM-468](../claims.d/CLAIM-468.md)'s objection to the intensity clause are
-unanswered.

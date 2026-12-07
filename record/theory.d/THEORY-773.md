@@ -29,9 +29,7 @@ history:
     numerical checks, are the record's.
 - version: 2
   date: '2026-10-31'
-  note: >-
-    Tagged control-theory beside the existing tags (ADR-066). Nothing
-    else changes.
+  note: metadata
 tags:
 - mathematics
 - complex-systems

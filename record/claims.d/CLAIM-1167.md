@@ -21,12 +21,7 @@ history:
     python3 -I.
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): rests_on CLAIM-1186 dropped, unused by
-    the body, which takes the measure as given; the proof (the integral of
-    the minimum is one minus the total variation) is checked; no premise,
-    nothing objects.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

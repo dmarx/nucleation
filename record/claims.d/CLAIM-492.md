@@ -29,12 +29,7 @@ history:
     about" as what the agent is moved to promote. The title is unchanged.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries flourishing-and-meaning as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 role: counter
 warrant: interpretive
 defeated_if: >-
@@ -63,7 +58,6 @@ summary: >-
   alone.
 ---
 <!-- inactive-ok-file: CLAIM-491 THEORY-1114 — Proposed, Open or Deferred; the thesis objected to, its question, an unread work and a reading named as an example -->
-<!-- inactive-ok-file: LIT-1683 — Unavailable; Sober and Wilson, named for the objection's lineage and read at second hand in Stich (NOTE-1282), nothing here rests on it -->
 
 # CLAIM-492: Self-interest by definition rules nothing out
 

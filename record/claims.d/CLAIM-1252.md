@@ -5,20 +5,9 @@ formerly:
 - CLAIM-tmpa61rf
 version: 3
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -78,7 +67,7 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: CLAIM-1287 CLAIM-431 CLAIM-728 LIT-3220 LIT-3253 LIT-3217 LIT-3245 — Proposed or Deferred; the owner's thesis, the neighbours, the argument and the works A48 cites, unread -->
+<!-- inactive-ok-file: CLAIM-1287 CLAIM-431 CLAIM-728 — Proposed or Deferred; the owner's thesis, the neighbours, the argument and the works A48 cites, unread -->
 
 # CLAIM-1252: Standing constrains what an agent may optimize
 

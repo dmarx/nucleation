@@ -43,7 +43,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-464 THEORY-590 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
 <!-- inactive-ok-file: LIT-126 — Rejected; cited for the position it states, not leaned on -->
-<!-- inactive-ok-file: LIT-174 — Unavailable; a related work named by the reading, not leaned on for its content -->
 
 # THEORY-525: Refusing persona change denies recognition
 

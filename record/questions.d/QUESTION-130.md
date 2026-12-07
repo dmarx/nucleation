@@ -13,27 +13,9 @@ history:
     LIT-1820, which carries this question's construction to the forced
     form of an equivariant update and does not answer it, since its
     transports are given. The question is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of Sengupta et al.
-    (NOTE-1350): its connection is fixed by the Fisher metric
-    and not about context. The question is unchanged.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added, from the continuation of the exchange "Explain
-    String Theory" (A7): the abelian Higgs model, held through Tong
-    (NOTE-1694), as a positive control that shows the three declarations a
-    gauge-theoretic account of transport between evaluative contexts would
-    need. The question is unchanged.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added, from LEAD-067: the finite construction
-    built (CLAIM-907, CASE-339). The null is met by
-    construction; nontrivial holonomy is derived, not chosen, when every
-    overlap determines its fit. The question is unchanged.
+  note: note
 tags:
 - mathematics
 - ethics

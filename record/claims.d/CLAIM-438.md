@@ -85,7 +85,6 @@ complements:
 ---
 <!-- inactive-ok-file: CLAIM-440 TERM-076 CLAIM-439 — Proposed; the claim this objects to, the reading it rests on, and the term and candidate it bears on, cited as open -->
 
-
 # CLAIM-438: The potential tracks wanting, not liking
 
 ## The objection
@@ -157,23 +156,11 @@ since 2026-10-27 (the note of that date).
 
 The owner conceded this objection on 2026-10-23, and [CLAIM-433](CLAIM-433.md) is the revision it produced. On 2026-10-27 the owner ruled that a concession is not credence: the counter is Proposed, because its evidence ([THEORY-893](../theory.d/THEORY-893.md)) is Proposed. The concession is carried by the target's revision, not by this entry's status. [ADR-059](../decisions.d/ADR-059.md) makes that the general rule.
 
-## Note of 2026-10-29: what holds it back
-
-Its evidence is the wanting–liking dissociation and the persistence of
-sensitized 'wanting', which the record holds only through Berridge and
-colleagues' reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)); no primary study the record
-reads raises incentive salience while taste reactivity stays flat. It has
-no premise claim and no objection, so those readings are all that hold it.
-
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U1–A5
 
-<!-- inactive-ok-file: CASE-433 LIT-3325 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
+<!-- inactive-ok-file: CASE-433 — filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28, Proposed or Open -->
 
 A5 §5 (ChatGPT, 2026-11-28) cites this claim correctly ("Drawing on Berridge's research, it distinguishes incentive motivation from hedonic impact") and extends it with hyper-palatable food ([CASE-433](../cases.d/CASE-433.md)) into four quantities, homeostatic, hedonic and motivational value and granted authority, "A fifth quantity would be conscious access": "It is conceivable for a person to continue eating something that they no longer particularly enjoy, do not physiologically need, and would reflectively prefer not to consume." A applies the claim without testing it. The registered DiFeliceantonio et al. ([LIT-3325](../literature.d/LIT-3325.md)), unread, would bear on it only if its valuation measure is 'wanting'. No change.
-
-## Note of 2026-11-29: what holds it back
-
-The record argues from this counter ([CLAIM-433](CLAIM-433.md) is its revision and [CLAIM-1494](CLAIM-1494.md) rests on it), but its evidence is still only the two Berridge reviews ([THEORY-893](../theory.d/THEORY-893.md), [THEORY-895](../theory.d/THEORY-895.md)), and no primary study the record reads shows sensitized 'wanting' winning conflicts while taste reactivity stays flat. It goes Active when [THEORY-893](../theory.d/THEORY-893.md) and [THEORY-895](../theory.d/THEORY-895.md) do.
 
 ## Note of 2026-11-29: held under [ADR-161](../decisions.d/ADR-161.md)
 

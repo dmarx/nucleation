@@ -1,6 +1,14 @@
 ---
 number: 263
 status: Proposed
+status_note: >-
+  On 2026-10-29: Step 2 is THEORY-116's stated direction, that a barrier
+  surviving alignment marks a different mechanism, which no held source
+  tests on deep networks trained on the same data: the evidence is
+  co-occurrence in one synthetic-cue protocol and a one-layer proof of
+  the converse. Step 4's "only when the objectives share structure" is
+  THEORY-115's, whose breaking cases plot raw loss that the endpoint's
+  forgetting largely explains.
 formerly:
 - CLAIM-tmp3uhl1
 title: 'Barrier after alignment marks another mechanism'
@@ -20,13 +28,6 @@ history:
     trained networks, as measured in the record's mode-connectivity
     readings, without CLAIM-187's carry-over to communicative kinds.
     CLAIM-187 now rests on this claim.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: Zoom In's universality hypothesis, read on
-    2026-10-26, is the hypothesis this claim's test would probe
-    across models; Zoom In itself offers anecdote. The claim is
-    unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -157,15 +158,6 @@ measurement the record holds is Towards Monosemanticity's agreement of
 features across two seeds of one architecture ([NOTE-1191](../notes.d/NOTE-1191.md)), which
 compares features by their activations, not by the quotient this claim
 asks for. The claim is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-Step 2 is [THEORY-116](../theory.d/THEORY-116.md)'s stated direction, that a barrier surviving
-alignment marks a different mechanism, which no held source tests on deep
-networks trained on the same data: the evidence is co-occurrence in one
-synthetic-cue protocol and a one-layer proof of the converse. Step 4's
-"only when the objectives share structure" is [THEORY-115](../theory.d/THEORY-115.md)'s, whose breaking
-cases plot raw loss that the endpoint's forgetting largely explains.
 
 ## Note of 2026-11-22: a toy test of the defeater
 

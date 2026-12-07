@@ -49,13 +49,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-30'
-  note: >-
-    Status Proposed → Rejected at the owner's direction of 2026-10-30
-    ("reject it and adopt the proportionality thesis"), on THEORY-1167 and
-    THEORY-1169; replaced in the record's voice by CLAIM-497. The body
-    is unchanged: it is the account as filed, with its two dated notes of
-    2026-10-29.
-
+  note: status
 # One or more topics from luria.yaml, primary first — the same table the
 # reading list uses. Take the topic of what the account is about.
 tags:

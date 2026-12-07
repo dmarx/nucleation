@@ -39,7 +39,6 @@ summary: >-
   paper gives no criterion separating sagely uptake from virality.
 ---
 <!-- inactive-ok-file: THEORY-525 — Proposed; related or rival accounts named in Connections, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-174 — Unavailable; a related work named by the reading, not leaned on for its content -->
 
 # THEORY-428: Ritual protest can be harmonizing incivility
 

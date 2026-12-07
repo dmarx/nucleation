@@ -29,7 +29,6 @@ summary: >-
   repair. Here, in mice, a reparative FMC subset is CD11b+ CD34+ CD31+
   (fetal "MPCs") and highly expresses CCR2.
 ---
-<!-- inactive-ok-file: LIT-2439 — Unfetched; filed from the same exchange -->
 
 # THEORY-1687: Fetal microchimeric cells heal maternal wounds
 

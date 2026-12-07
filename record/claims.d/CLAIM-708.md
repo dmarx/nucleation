@@ -1,6 +1,14 @@
 ---
 number: 708
 status: Proposed
+status_note: >-
+  On 2026-11-18: It is stated in TERM-127, which is not adopted: the
+  term's list of senses has unanswered readings against it, and this
+  claim does not say which sense its "answer for that wrong" means for
+  the structuring party, culpability, remedial or constitutive
+  responsibility, which the term's own rule, that a verdict in one sense
+  does not settle another, makes the claim's content turn on. No
+  objection is filed.
 formerly:
 - CLAIM-tmpnw7ez
 title: 'Who structures a wrong answers for it too'
@@ -14,54 +22,6 @@ statement: >-
   whether or not they comply
 version: 17
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Gaboriaud et al. (LIT-2677) read on 2026-11-16, NOTE-2013. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Mazinani and O'Connor (LIT-2717) read on 2026-11-16, NOTE-2000. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Santoni de Sio and van den Hoven (LIT-2705) read on 2026-11-16, NOTE-2024. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tognazzini and Coates (LIT-2720) read on 2026-11-16, NOTE-1998. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Smith (LIT-2658) read on 2026-11-16, NOTE-2008. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Anderson (LIT-2673) read on 2026-11-16, NOTE-2014. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Nagel (LIT-2662) read on 2026-11-16, NOTE-2015. No change of status or title.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Bell (LIT-2700) read on 2026-11-16, NOTE-2006. No change of status or title.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tessman (LIT-2702) read on 2026-11-16, NOTE-2002. No change of status or title.
-- version: 11
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tronto (LIT-2711) read on 2026-11-16, NOTE-2010. No change of status or title.
-- version: 12
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Elish (LIT-2665) read on 2026-11-16, NOTE-2019. No change of status or title.
-- version: 13
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 14
   date: '2026-11-16'
   note: >-
@@ -96,11 +56,7 @@ history:
     continuation filing's duplicate entry.
 - version: 17
   date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11.1 and A59 state its proposition. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -151,7 +107,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-1685 — filed from the exchange "Philosophical Discourse on Care Transfer" (2026-12-02), Proposed; cited in its note -->
 <!-- unresolved-ok-file: CLAIM-tmpa2l21 — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: THEORY-1919 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: LIT-2246 — Deferred; Young, unread -->
 <!-- inactive-ok-file: TERM-127 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CLAIM-624 THEORY-147 — Proposed; the neighbours, cited with their standing -->
 
@@ -417,7 +372,7 @@ the claim's factual premise, not its normative conclusion. Relation: none on the
 drawn from the report would be a fair specimen, if the owner wants one.
 
 ## Note of 2026-11-17: Strawson, Watson through King, and Miller through Shaw-Young, read: qualifications at the actor's end
-<!-- inactive-ok-file: THEORY-1973 THEORY-1987 NOTE-2064 THEORY-1958 LIT-2718 LIT-2755 — new or Unavailable; the readings filed on 2026-11-18 and the unread works two of them stand in for -->
+<!-- inactive-ok-file: THEORY-1973 THEORY-1987 THEORY-1958 — new or Unavailable; the readings filed on 2026-11-18 and the unread works two of them stand in for -->
 
 Strawson 1962, read ([NOTE-2058](../notes.d/NOTE-2058.md), [THEORY-1973](../theory.d/THEORY-1973.md)); King 2013 for Watson 1996 ([NOTE-2053](../notes.d/NOTE-2053.md), [THEORY-1987](../theory.d/THEORY-1987.md); [LIT-2718](../literature.d/LIT-2718.md) unread); Shaw-Young 2008 for Miller ([NOTE-2064](../notes.d/NOTE-2064.md), [THEORY-1958](../theory.d/THEORY-1958.md); [LIT-2755](../literature.d/LIT-2755.md) unread). None writes a relation to this claim; each qualifies the actor's side, and none treats the claim's core, the arranger's wrong against the person structured.
 
@@ -428,7 +383,7 @@ Strawson 1962, read ([NOTE-2058](../notes.d/NOTE-2058.md), [THEORY-1973](../theo
 No status changes.
 
 ## Note of 2026-11-17: Keller and Eggert read: the wrong to the person placed in a predicament, without the induced wrongdoing
-<!-- inactive-ok-file: THEORY-1982 LIT-2698 — new or Unavailable; the readings filed on 2026-11-18 and a registered source not reached -->
+<!-- inactive-ok-file: THEORY-1982 — new or Unavailable; the readings filed on 2026-11-18 and a registered source not reached -->
 
 Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory.d/THEORY-1917.md), corroborates). The claim's relational part, that structuring another's circumstances wrongs "that person", is Keller's for moral blackmail: "I mistreat you by placing you in a difficult moral predicament" (p. 20), and the victim's complaint is coherent: "it is morally wrong that I have this moral obligation" (p. 26). But his victim is pressed to do what is right (mind the dog, keep teaching), not to commit a wrong. So he supports the wrong to the person placed in the predicament, not the claim's case of pressure "to commit a wrong".
 
@@ -437,10 +392,6 @@ Eggert 2023, read ([NOTE-2040](../notes.d/NOTE-2040.md), [THEORY-1982](../theory
 Tessman's Burdened Virtues ([LIT-2698](../literature.d/LIT-2698.md)) is Unavailable.
 
 No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-It is stated in [TERM-127](../terms.d/TERM-127.md), which is not adopted: the term's list of senses has unanswered readings against it, and this claim does not say which sense its "answer for that wrong" means for the structuring party, culpability, remedial or constitutive responsibility, which the term's own rule, that a verdict in one sense does not settle another, makes the claim's content turn on. No objection is filed.
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A7 §I
 

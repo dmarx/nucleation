@@ -15,14 +15,6 @@ statement: >-
   coupling's gap is still ≈ 0.989
 version: 6
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    A dated note added saying how the case illustrates CLAIM-456:
-    its knockouts end the self-produced organization, CLAIM-456's
-    "interruption of the work that produces it"; it has no outside
-    reset, so it does not illustrate the comparison. Reported by the
-    synthesis review of 2026-11-11 (seventh round). No other change.
 - version: 3
   date: '2026-11-12'
   note: >-
@@ -52,9 +44,7 @@ history:
     would test CLAIM-604's signatures; not computed. No other change.
 - version: 6
   date: '2026-11-25'
-  note: >-
-    A dated note closing the gap note of 2026-11-24: the supply parameter
-    was computed, and CLAIM-1332 holds the result. No other change.
+  note: note
 standing: fictional
 kind: construction
 tags:
@@ -88,7 +78,6 @@ draws_on:
 - THEORY-134
 - THEORY-1265
 ---
-<!-- inactive-ok-file: NOTE-1562 — Skimmed; Freidlin and Wentzell's front matter, cited from the reading of 2026-11-04 as open -->
 
 # CASE-189: Two constructions of a maintained organization
 

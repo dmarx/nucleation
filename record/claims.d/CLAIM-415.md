@@ -1,6 +1,16 @@
 ---
 number: 415
 status: Proposed
+status_note: >-
+  On 2026-10-30: The first clause now has one read field result
+  (LIT-1857). Its mechanism is compliance under fear of censure, so the
+  claim must still say which side of its defeat condition such conduct
+  falls on, and the result rests on one interaction at p = .05 with no
+  untreated control. The third clause, that resisting a judgement makes
+  it consequential, has no read result: it rests on Cooley's statement
+  and the constructed CASE-142. The one cited case of private change,
+  Prentice and Miller's men (LIT-1370), is unread, and the authors' 1998
+  cohort did not reproduce it.
 formerly:
 - CLAIM-tmp3gvbj
 title: 'Organized by a judgement no collective holds'
@@ -11,13 +21,6 @@ statement: >-
   makes it consequential
 version: 7
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Lerman et al. were read and Cooley
-    skimmed, with Prentice and Miller not reached: the network paper
-    supports step 1 only in part, and Cooley holds more of the claim
-    than credited but less than attributed. The claim is unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -68,10 +71,7 @@ history:
     2026-11-11 (seventh round). No other change.
 - version: 7
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 7 §7 (ADR-147). No change of
-    title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -116,7 +116,6 @@ summary: >-
   common attitudes, [CASE-104](../cases.d/CASE-104.md)); what is new is its place in a person's own
   organization.
 ---
-<!-- inactive-ok-file: LIT-1370 — Unavailable; works registered unread, or entries set aside, cited as such -->
 
 # CLAIM-415: Organized by a judgement no collective holds
 
@@ -246,19 +245,7 @@ was written to keep apart.
   underestimation of the variability of the group" (p. 2174). This is
   close to step 1, and unmeasured.
 
-## Note of 2026-10-30: what holds it back
-
-The first clause now has one read field result ([LIT-1857](../literature.d/LIT-1857.md)). Its
-mechanism is compliance under fear of censure, so the claim must still
-say which side of its defeat condition such conduct falls on, and the
-result rests on one interaction at p = .05 with no untreated control.
-The third clause, that resisting a judgement makes it consequential, has
-no read result: it rests on Cooley's statement and the constructed
-[CASE-142](../cases.d/CASE-142.md). The one cited case of private change, Prentice and Miller's men
-([LIT-1370](../literature.d/LIT-1370.md)), is unread, and the authors' 1998 cohort did not reproduce it.
-
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A12 and A13
-
 
 A12 §12 offers affect as the mechanism of this claim's second clause:
 "External characterization need not acquire authority through belief
@@ -276,7 +263,7 @@ unchanged.
 
 ## Note of 2026-11-24: the exchange "Memes, Contracts, and Systemic Normativity", U7/A8 and A10 §8
 
-<!-- inactive-ok-file: CLAIM-425 CLAIM-426 CLAIM-332 LIT-1394 — Proposed, Open or Unfetched; filed from or read against the exchange of 2026-11-24 -->
+<!-- inactive-ok-file: CLAIM-425 CLAIM-426 CLAIM-332 — Proposed, Open or Unfetched; filed from or read against the exchange of 2026-11-24 -->
 
 At U7 the owner asked to "apply this framework to probe the phrase 'I am
 whatever you say I am'". A8 found this claim and its neighbours ([LIT-1394](../literature.d/LIT-1394.md),

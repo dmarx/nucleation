@@ -14,36 +14,6 @@ statement: >-
   experience is real
 version: 11
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the readings of the exchange on
-    experience and interpretation: support for the split between a real
-    pattern and a constructed owner, a sharper form of Drayson's objection, and
-    a case in which the owner attribution fails while experience stays. The
-    claim is unchanged.
-- version: 3
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 (later) added, from U20-U40 of the exchange
-    "Graph Learning Applications": the owner's thesis at U26 that unity
-    of self is an illusion, as A26 restricted it; Clive Wearing; the
-    commander handoff; and the extension to an imagined social audience,
-    filed as CLAIM-415. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Revonsuo read (NOTE-1406); A27's five
-    bindings are not his, but his split of stimulus-related from
-    consciousness-related binding supports the claim's separation. The
-    claim is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Revonsuo and Newman's introduction of
-    1999 registered, Unfetched (LIT-1835); A27's scheme is not
-    to be credited to either 1999 paper until it is read. The claim
-    is unchanged.
 - version: 6
   date: '2026-10-29'
   note: >-
@@ -56,13 +26,6 @@ history:
     note of 2026-10-22 cites as supporting the split, is added to
     corroborated_by. The body now cites LIT-220 for the sense; it read
     "real in THEORY-563's sense". The claim is unchanged.
-- version: 7
-  date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): the epistemic agent model and
-    the contraction principle, a finer statement of the owner as a
-    content; no evidence added. The claim is unchanged.
 - version: 8
   date: '2026-11-11'
   note: >-
@@ -84,28 +47,9 @@ history:
     which places "the single owner" in a self-model's attribution. A
     premise of the question, which links the two and does not test
     either. No other change.
-- version: 10
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added, from LEAD-134: CASE-114's test is now
-    built and run (CASE-376, finding CLAIM-971). The note of
-    2026-11-06 is answered: a matched-capacity centralized self-model
-    misdescribes who controls what. The claim is unchanged.
 - version: 11
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: The prior reason is out of date. CASE-114's test has
-    been run (LEAD-134 → CASE-376, finding CLAIM-971; note of 2026-11-22),
-    and it meets LEAD-134's own "What would count", so Drayson's objection
-    (THEORY-646) is answered for the model. Veit (THEORY-101,
-    QUESTION-059) is already covered by the statement's "where there is
-    one". Its premise CLAIM-039 is Active; its grounds THEORY-064,
-    THEORY-691 and THEORY-125 are Proposed. What remains (the modeller
-    writes both self-models) needs a LEAD.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -172,7 +116,6 @@ rests_on:
 <!-- inactive-ok-file: CLAIM-415 — Proposed; claims, questions, terms and readings cited as open, nothing here rests on their being settled -->
 <!-- inactive-ok-file: CLAIM-003 — Proposed; the organizational-affect line, reopened by the owner on 2026-10-23: the claim this one rests on, and a claim cited for a note -->
 <!-- inactive-ok-file: CLAIM-165 CLAIM-155 THEORY-563 THEORY-055 THEORY-646 THEORY-101 THEORY-633 THEORY-063 — Proposed; readings and claims cited as open -->
-<!-- inactive-ok-file: LIT-1835 — Unfetched since 2026-10-29; Revonsuo and Newman 1999, cited in the note of that date as not read, nothing here rests on it -->
 <!-- inactive-ok-file: CASE-376 CLAIM-971 — the executed study and its finding, filed from LEAD-134 on 2026-11-22 and cited in the note of that date (new; CLAIM-971 Proposed) -->
 
 # CLAIM-355: The single owner of a response is constructed
@@ -373,7 +316,6 @@ the only misleading entity in the self-model. The imagined social audience
 may also be organized into a false unity." That extension is filed as its
 own claim, [CLAIM-415](CLAIM-415.md), which complements this one.
 
-
 ## Note of 2026-10-27: the concept, not the account
 
 The status review of this date ([ADR-057](../decisions.d/ADR-057.md)) moved this claim from grounding
@@ -417,16 +359,6 @@ or gives A27's five-part list, is what a reading would settle. Until then
 the scheme this claim quotes from A27 is not to be credited to either 1999
 paper. The claim is unchanged.
 
-## Note of 2026-10-29: what holds it back
-
-Its working grounds are Proposed: [THEORY-064](../theory.d/THEORY-064.md) or [THEORY-691](../theory.d/THEORY-691.md) for the owner as
-a content, and [THEORY-125](../theory.d/THEORY-125.md) for a group state that is not its members' in
-aggregation. Drayson's objection ([THEORY-646](../theory.d/THEORY-646.md)), sharpened by Gładziejewski's
-lossy-compression reading (the note of 2026-10-22), is answered only
-conditionally: no case in the record shows a unified self-model
-misdescribing who controls what, which is what [CASE-114](../cases.d/CASE-114.md) is built to test
-and has not run.
-
 ## Note of 2026-11-01: Metzinger's later account
 
 The claim leans on [THEORY-064](../theory.d/THEORY-064.md)'s transparent self-model for "the owner as a
@@ -469,10 +401,6 @@ report were recorded apart. His 2017 chapter ([LIT-1945](../literature.d/LIT-194
 leaves open whether such self-representations constitute, enable or only
 accompany control. That is A26's reply to plain fictionalism, now
 [QUESTION-367](../questions.d/QUESTION-367.md). No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the Metzinger readings of 2026-11-01 ([LIT-1941](../literature.d/LIT-1941.md), [LIT-1943](../literature.d/LIT-1943.md), [LIT-1945](../literature.d/LIT-1945.md), [LIT-1946](../literature.d/LIT-1946.md)). They propose the misdescription the note of 2026-10-29 says the record lacks, but give no case with the cause and the report recorded apart. Drayson's objection is still answered only conditionally, [CASE-114](../cases.d/CASE-114.md)'s test has not run, and [THEORY-064](../theory.d/THEORY-064.md), [THEORY-691](../theory.d/THEORY-691.md) and [THEORY-125](../theory.d/THEORY-125.md) are still Proposed.
 
 ## Note of 2026-11-22: Metzinger, read
 

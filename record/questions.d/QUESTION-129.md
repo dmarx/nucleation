@@ -6,21 +6,9 @@ formerly:
 title: 'Can relationally indexed normative judgments be objective about the standards and perspectives themselves, so that some conflicts between standpoints have objectively better resolutions, without presupposing the normativity they were meant to explain?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 3
   date: '2026-11-17'
-  note: >-
-    A dated note: A90 XIII of the exchange "Assess Depp Heard Abuse"
-    offers fallibilism about independent rights as a response to the
-    question, and the owner's proposal to take inalienable rights as
-    independent criteria is filed beside it. No other change.
+  note: note
 tags:
 - ethics
 - metaphysics
@@ -42,7 +30,6 @@ summary: >-
   authority that does not presuppose a normative standard.
 ---
 <!-- inactive-ok-file: THEORY-2268 THEORY-2274 THEORY-2272 CLAIM-987 — Proposed; the readings and the objection filed for LEAD-158 -->
-<!-- inactive-ok-file: LIT-1228 — Unfetched; Massimi's book, read through its author's primer -->
 <!-- inactive-ok-file: CLAIM-624 — filed from the same exchange, Proposed -->
 
 <!-- inactive-ok-file: QUESTION-007 CLAIM-104 CLAIM-096 — Deferred; set aside with the authenticity line, cited to say what this question meets there -->

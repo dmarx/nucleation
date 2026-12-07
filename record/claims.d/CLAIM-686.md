@@ -15,15 +15,6 @@ statement: >-
   failure of exit, and is not those failures restated
 version: 5
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
 - version: 3
   date: '2026-11-18'
   note: >-
@@ -47,10 +38,7 @@ history:
     change.
 - version: 5
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract (ADR-147). No change
-    of title or status.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

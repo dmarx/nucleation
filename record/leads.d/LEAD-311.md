@@ -28,7 +28,7 @@ summary: >-
   and reading them is the owner's call. The wording is the assistant's
   (Claude, in this session).
 ---
-<!-- inactive-ok-file: DISTINCTION-003 CLAIM-1397 LIT-3284 — Proposed, Open, Deferred or new; the entries this lead would advance, and the registered work -->
+<!-- inactive-ok-file: DISTINCTION-003 CLAIM-1397 — Proposed, Open, Deferred or new; the entries this lead would advance, and the registered work -->
 
 # LEAD-311: Read Goodhart, Strathern, Campbell, and Manheim and Garrabrant on what governing by an indicator does
 

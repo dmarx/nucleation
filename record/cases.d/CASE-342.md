@@ -18,21 +18,9 @@ history:
     Filed 2026-11-22 by the assistant, carrying out LEAD-053 as a
     delegated lead worker. Script, tests and results under
     scratch/studies/lead-053/.
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries organizational-normativity as well, at ADR-085: it bears on
-    QUESTION-128, whose first line is organizational-normativity, so it
-    takes part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 standing: documented
 kind: executed-study
 tags:

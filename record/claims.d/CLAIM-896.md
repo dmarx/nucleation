@@ -49,7 +49,7 @@ summary: >-
   cuts. The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: CASE-328 LIT-3099 — new; the simulation this claim rests on and a study cited as an example -->
+<!-- inactive-ok-file: CASE-328 — new; the simulation this claim rests on and a study cited as an example -->
 <!-- inactive-ok-file: CLAIM-105 — Proposed; the claim whose defeat condition asks for this estimator -->
 
 # CLAIM-896: Signalling bias costs power, not validity

@@ -37,7 +37,6 @@ superseded_by:
 ---
 <!-- inactive-ok-file: NOTE-1802 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 <!-- inactive-ok-file: THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
-<!-- inactive-ok-file: LIT-2330 — Unavailable; cited for what each holds, not as settled -->
 
 # THEORY-1725: Structure measures alone link models to process
 

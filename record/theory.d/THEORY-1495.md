@@ -73,7 +73,6 @@ corroborates:
 bears_on:
 - QUESTION-417
 ---
-<!-- inactive-ok-file: LIT-2159 — Unavailable; cited from the reading of Araki et al. (2008) as open -->
 
 # THEORY-1495: Hatchery fish are less fit in the wild
 

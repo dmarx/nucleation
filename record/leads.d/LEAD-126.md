@@ -30,7 +30,6 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-1030 LIT-1925 LIT-1931 LIT-1933 LIT-1938 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-126: Read the work on constitutive relevance for where maintenance is realized
 

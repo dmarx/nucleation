@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries rightful-power as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - ethics
 - personhood
@@ -34,8 +30,6 @@ summary: >-
   directives. The record held no question on surrogate authority. The
   wording is A's.
 ---
-<!-- inactive-ok-file: NOTE-1799 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1733 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-464 — Proposed; Dufner's reading that identity is not what decides -->
 
 # QUESTION-454: What makes one agent's authority to decide about another's body legitimate when the other has standing but cannot decide: the other's welfare, their earlier wishes, their projected future wishes, or the relation between them, and why do these differ between a parent's consent for an infant and an advance directive for one's own later self?

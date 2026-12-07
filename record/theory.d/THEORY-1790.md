@@ -23,7 +23,6 @@ summary: >-
   The central account of [LIT-2299](../literature.d/LIT-2299.md), skimmed in [NOTE-1870](../notes.d/NOTE-1870.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1870 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1790: Agents handle literature understanding fairly well
 

@@ -25,10 +25,7 @@ history:
     THEORY-990.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: the causal scrubbing induction result,
-    registered and read on 2026-10-27, is placed under Connections; it
-    is compatible with this entry. Title and status unchanged.
+  note: note
 tags:
 - representation-learning
 - learning-theory

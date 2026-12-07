@@ -36,11 +36,7 @@ history:
     user who does the work a benefit of their own". It stays Proposed.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - design-rationale
 - social-science
@@ -56,7 +52,6 @@ summary: >-
   the disparity does not guarantee use.
 ---
 <!-- inactive-ok-file: CLAIM-179 CLAIM-176 — Proposed; the claims this account bears on, open -->
-<!-- inactive-ok-file: LIT-759 — Unavailable; Grudin 1988, the earlier statement, not read here -->
 
 # THEORY-311: Groupware fails without a benefit to its users
 
@@ -131,10 +126,3 @@ forced critical mass, not as a counterexample.
 - **[CLAIM-176](../claims.d/CLAIM-176.md).** Grudin's advice to add group features to an application
   already in use (p. 100) agrees with capture inside work already being
   done. It says nothing about when to capture.
-
-## Note of 2026-10-30: what holds it back
-
-No study in the record measures, member by member, the extra work asked
-and the benefit received across groupware applications, with mandate and
-critical mass held apart. Grudin's evidence is cases chosen to
-illustrate, with no base rate of failures ([NOTE-835](../notes.d/NOTE-835.md)).

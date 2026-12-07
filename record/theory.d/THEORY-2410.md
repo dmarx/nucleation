@@ -40,14 +40,13 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3380 CLAIM-1457 CLAIM-1406 TERM-184 DISTINCTION-002 CLAIM-1428 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1457 CLAIM-1406 TERM-184 DISTINCTION-002 CLAIM-1428 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2410: Many failures of deep networks are shortcut learning, rules that pass standard tests and fail to transfer
 
 Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel,
 Wieland Brendel, Matthias Bethge and Felix A. Wichmann, "Shortcut Learning
-in Deep Neural Networks", Nature Machine Intelligence 2(11), 2020, LIT-
-tmpumlu7.
+in Deep Neural Networks", Nature Machine Intelligence 2(11), 2020, [LIT-3380](../literature.d/LIT-3380.md).
 
 ## The account, as expected
 

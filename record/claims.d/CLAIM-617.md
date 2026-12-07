@@ -21,15 +21,7 @@ history:
     its proposition or uses it as a step, in §3.0. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: ARG-067's finding is that the instances so far do not
-    tell the claim from CLAIM-329 alone. That is a study not yet run, not
-    a defeat. CASE-411 is neutral, and its survey arm has not been run.
-    Open LEAD-185 carries the test, and LEAD-419 also advances it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -73,7 +65,6 @@ works:
 - from-obstruction-to-reorganization
 ---
 <!-- inactive-ok-file: CLAIM-426 — Proposed; the reflexive mechanism this claim combines -->
-<!-- inactive-ok-file: ARG-067 — Proposed; the argument from the study to this claim, cited as open -->
 
 # CLAIM-617: Judging succession helps make succession
 
@@ -121,10 +112,6 @@ study that would test the claim.
 
 ## Note of 2026-11-19: Krohn and Weninger, read
 A parallel ([NOTE-2140](../notes.d/NOTE-2140.md)): participants' acts of reference may produce the community referred to, as judgements of legitimacy are here said to produce succession.
-
-## Note of 2026-11-20: what holds it back
-
-The claim is causal, and its ground [CASE-223](../cases.d/CASE-223.md) is a proposed study that has not been run ([LEAD-185](../leads.d/LEAD-185.md)): verdicts measured apart from the move and timed against it, with cost and incentive controlled. Its instances are A's reports, unverified. Until it is run, [ARG-067](../arguments.d/ARG-067.md)'s finding stands that the Freenode move is expected under [CLAIM-329](CLAIM-329.md)'s criterion alone, with no causal work done by the verdicts, which is the restatement half of the defeat condition.
 
 ## Note of 2026-11-23: the study run on public records
 

@@ -35,7 +35,6 @@ summary: >-
   assistant's (Claude, in this session), from its prior knowledge of the
   work; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3566 — Deferred or Proposed; the unread work the case is known from and the entries it is read against -->
 
 # CASE-455: A chemically fuelled transient gel
 

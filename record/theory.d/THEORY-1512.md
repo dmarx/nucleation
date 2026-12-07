@@ -57,7 +57,6 @@ summary: >-
   T-tube trials, on which the two trials disagree.
 ---
 <!-- inactive-ok-file: THEORY-1552 — Proposed; the wide form of this reading, split off by the status review of 2026-11-06 -->
-<!-- inactive-ok-file: LIT-2213 — Unavailable or Proposed; the unread original and the claims this account bears on, cited as open -->
 
 # THEORY-1512: Most patients can stop ventilation abruptly
 

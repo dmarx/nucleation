@@ -39,7 +39,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3358 — not in force; the unread source and the entries the expected account is read against, cited as not settled -->
 
 # THEORY-2395: Cooperation among many agents is an open problem for AI, beside aligning one
 

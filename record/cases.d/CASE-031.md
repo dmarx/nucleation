@@ -35,7 +35,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-220 — Proposed; the claim this case illustrates, open -->
 <!-- inactive-ok-file: CLAIM-115 — Superseded by CLAIM-220; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: LIT-766 — Unavailable; the work is unread here, cited as what the exchange or manuscript cites and not leaned on -->
 
 # CASE-031: Marot's "A une Damoyselle malade"
 

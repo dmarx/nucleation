@@ -36,10 +36,7 @@ history:
     unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Promoted to Active with CLAIM-478, which rests on it, at the owner's
-    word of 2026-12-07 adopting CLAIM-478, under ADR-179: the owner's
-    claim, with its premise CLAIM-405 Active.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -91,7 +88,7 @@ summary: >-
   It is not a structural realism that eliminates relata, and satisfying a
   specification is not being produced by it.
 ---
-<!-- inactive-ok-file: CLAIM-137 LIT-1019 LIT-1632 — claims the note connects (Proposed) and works unread here (Unavailable or Deferred) -->
+<!-- inactive-ok-file: CLAIM-137 — claims the note connects (Proposed) and works unread here (Unavailable or Deferred) -->
 <!-- inactive-ok-file: THEORY-1086 — Proposed; Jaksland's conditional, cited as open -->
 <!-- inactive-ok-file: CLAIM-136 CLAIM-151 — Proposed; the domain cases, neighbours and objection this frame sits beside, cited as open -->
 <!-- inactive-ok-file: CLAIM-1094 CLAIM-1105 CLAIM-1161 CLAIM-1037 — new; LEAD-195's rulings on symmetries, conservation laws and possibility facts, 2026-11-22 -->
@@ -350,33 +347,6 @@ This claim is in the last group. Its interpretive warrant stands.
   commutative subalgebra, and a whole system may hold none. The relata are
   still assumed.
 
-## Note of 2026-10-29: what holds it back
-
-Defeater (b) has a candidate the record holds and has not ruled on. A
-symmetry or conservation law individuates kinds (Wigner's classification,
-discussed in [CLAIM-134](CLAIM-134.md)), and Deutsch and Marletto's possibility facts do the
-same ([THEORY-1066](../theory.d/THEORY-1066.md)), with nothing obviously realizing them. The claim has not
-said whether such a law counts as realizing a constraint, which its notes of
-2026-10-27 ask. It rests on [CLAIM-405](CLAIM-405.md) for "partly fixed", which the same review
-promoted.
-
-A second hold, independent of (b): by its note of 2026-10-27 the claim is a
-template, warranted domain by domain, and the record holds no domain where
-constraints are shown to constitute, not only characterize, identity. Its
-filed domain cases, [CLAIM-136](CLAIM-136.md) and [CLAIM-151](CLAIM-151.md), are Proposed. [CLAIM-480](CLAIM-480.md), the
-one held case, shows only the recursion: a constraint realized by an
-interior.
-
-## Note of 2026-10-30: what holds it back
-
-Defeater (b)'s candidate is still unruled: whether a symmetry or
-conservation law, or Deutsch and Marletto's possibility facts ([THEORY-1066](../theory.d/THEORY-1066.md)),
-counts as realizing a constraint. The template still has no held domain
-case either, since [CLAIM-136](CLAIM-136.md) and [CLAIM-151](CLAIM-151.md) are Proposed. [CLAIM-151](CLAIM-151.md) was
-revised on 2026-10-30 only in its edges ([CLAIM-004](CLAIM-004.md) left rests_on, [CLAIM-255](CLAIM-255.md)
-left complements), and it stays Proposed, held by [CLAIM-221](CLAIM-221.md)'s unanswered
-residue.
-
 ## Note of 2026-10-31: transduction, and a priority that is logical but not chronological
 
 Two things in the Simondonian readings filed today bear on this claim's
@@ -444,10 +414,6 @@ A's synthesis gives the claim a physical instance. In A's words, "binding change
 
 No status changes.
 
-## Note of 2026-11-06: what holds it back
-
-The readings since (Bencherki 2017 and Bencherki and Iliadis on 2026-10-31, Baumgartner and Casini on 2026-11-01, the DNA origami works [NOTE-1631](../notes.d/NOTE-1631.md), [NOTE-1641](../notes.d/NOTE-1641.md) and [NOTE-1643](../notes.d/NOTE-1643.md) on 2026-11-05) give instances of the structure but no ruling on defeater (b): whether a symmetry, a conservation law or [THEORY-1066](../theory.d/THEORY-1066.md)'s possibility facts count as realized constraints. Origami shows the wiring fixing a folding path, not constraints constituting identity, so the template still has no held domain case; [CLAIM-136](CLAIM-136.md) and [CLAIM-151](CLAIM-151.md) remain Proposed.
-
 ## Note of 2026-11-22: defeater (b)'s candidate, ruled as alternatives
 
 [LEAD-195](../leads.d/LEAD-195.md) asked for the ruling the notes of 2026-10-27, 2026-10-29,
@@ -500,16 +466,6 @@ whose constraints are effective, or have actual realizers. That is a
 change of scope, and it is the owner's to make.
 
 No status, title or warrant changes.
-
-## Note of 2026-11-23: what holds it back
-
-Checked the revisions since the note of 2026-11-06 ([CLAIM-136](CLAIM-136.md), [CLAIM-151](CLAIM-151.md),
-[TERM-070](../terms.d/TERM-070.md), [THEORY-1066](../theory.d/THEORY-1066.md), [THEORY-1078](../theory.d/THEORY-1078.md), [THEORY-158](../theory.d/THEORY-158.md)): each moved an edge only,
-and [CLAIM-136](CLAIM-136.md) and [CLAIM-151](CLAIM-151.md) remain Proposed, so the template still has no
-held domain case. [CLAIM-1105](CLAIM-1105.md) and [CLAIM-1037](CLAIM-1037.md) are live objections
-answered only by the Proposed [CLAIM-1094](CLAIM-1094.md) and [CLAIM-1161](CLAIM-1161.md); which
-reading of defeater (b) the claim intends, and whether to adopt the
-Reframing of 2026-11-22, are the owner's.
 
 ## Note of 2026-12-02: the exchange "Propose Executive Summaries", A20 §1
 

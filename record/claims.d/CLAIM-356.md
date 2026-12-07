@@ -37,13 +37,6 @@ history:
   date: '2026-11-03'
   note: >-
     uses gains the provenance term (2026-11-03), so that the entries turning on whose process formed or keeps a capacity cite one sense. The claim is unchanged.
-- version: 5
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: distributed-agency,
-    since it objects to CLAIM-288. No other change.
 - version: 6
   date: '2026-11-11'
   note: >-

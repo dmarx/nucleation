@@ -1,6 +1,24 @@
 ---
 number: 158
 status: Proposed
+status_note: >-
+  On 2026-10-30: Kept Proposed by the eighteenth status review. No
+  system in the record has had its drive profile estimated: LIT-025
+  reports its applications without values and restates a primary the
+  record has not read, so that systems in fact differ, rather than that
+  the formalism allows them to, is not shown. For three or more parts
+  the D and G terms that separate the kinds depend on which axiom the
+  redundancy function drops (CLAIM-343, Active), and the graded reading
+  of "fully top-down" extends THEORY-133, whose criterion is an "exactly
+  when", without a measure; the claim says neither.
+
+  On 2026-11-23: Rechecked after CLAIM-343's note of 2026-11-22 (SURD
+  does not say which axiom it drops) and THEORY-133's revision of
+  2026-11-11 (an edge only). No system has had its drive profile
+  estimated (LEAD-088, Open), and TERM-051's note of 2026-11-07 finds
+  the decomposition separates three regions, not four: top-down and
+  bidirectional are not told apart by the D and G terms this claim's
+  grounding names, so its four kinds are not yet each separable.
 formerly:
 - CLAIM-tmp99nuu
 title: '"Who drives?" answers form a spectrum'
@@ -82,23 +100,3 @@ checked.
 - **That any particular system sits where intuition puts it.** That is
   measurement, relative to a chosen macro-variable.
 - **That a driving level is an agent.**
-
-## Note of 2026-10-30: what holds it back
-
-Kept Proposed by the eighteenth status review. No system in the record has
-had its drive profile estimated: [LIT-025](../literature.d/LIT-025.md) reports its applications without
-values and restates a primary the record has not read, so that systems in
-fact differ, rather than that the formalism allows them to, is not shown.
-For three or more parts the D and G terms that separate the kinds depend on
-which axiom the redundancy function drops ([CLAIM-343](CLAIM-343.md), Active), and the
-graded reading of "fully top-down" extends [THEORY-133](../theory.d/THEORY-133.md), whose criterion is
-an "exactly when", without a measure; the claim says neither.
-
-## Note of 2026-11-23: what holds it back
-
-Rechecked after [CLAIM-343](CLAIM-343.md)'s note of 2026-11-22 (SURD does not say which
-axiom it drops) and [THEORY-133](../theory.d/THEORY-133.md)'s revision of 2026-11-11 (an edge only). No
-system has had its drive profile estimated ([LEAD-088](../leads.d/LEAD-088.md), Open), and [TERM-051](../terms.d/TERM-051.md)'s
-note of 2026-11-07 finds the decomposition separates three regions, not
-four: top-down and bidirectional are not told apart by the D and G terms
-this claim's grounding names, so its four kinds are not yet each separable.

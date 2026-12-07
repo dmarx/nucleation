@@ -27,12 +27,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-26'
-  note: >-
-    A dated note added: two works on transformer learning dynamics read
-    on 2026-10-26 for the exchange "Experimental Infrastructure Review"
-    give a measured case of the other source, dependency, and a third
-    source under plain gradient descent, redundancy; neither triggers
-    the refutation clause. The account is unchanged.
+  note: note
 tags:
 - learning-theory
 date: '2026-10-20'

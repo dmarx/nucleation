@@ -15,34 +15,6 @@ statement: >-
   procedural friction
 version: 12
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cuéllar (LIT-2706) read on 2026-11-16, NOTE-2029. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Hong Kong Monetary Authority (LIT-2696) read on 2026-11-16, NOTE-2018. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Natali et al. (LIT-2687) read on 2026-11-16, NOTE-2033. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Alfrink et al. (LIT-2684) read on 2026-11-16, NOTE-2016. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Herd and Moynihan (LIT-2699) read on 2026-11-16, NOTE-2021. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Citron (LIT-2719) read on 2026-11-16, NOTE-2003. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Bovens and Zouridis (LIT-2661) read on 2026-11-16, NOTE-2030. No change of status or title.
 - version: 9
   date: '2026-11-16'
   note: >-
@@ -65,17 +37,9 @@ history:
     compared with this term and judged distinct, an entitlement of an
     affected party and not a property of a step; a sentence on the
     difference added. No change of status or title.
-- version: 11
-  date: '2026-11-22'
-  note: >-
-    A dated note added: Frischmann and Benesch (LIT-3136) registered and read on 2026-11-22 for LEAD-152, NOTE-2359. No change of status or title.
 - version: 12
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 - philosophy-of-technology
@@ -99,7 +63,6 @@ summary: >-
   in this session); adopting it is the owner's call.
 
 ---
-<!-- inactive-ok-file: LIT-1609 LIT-2660 — Deferred; Herd and Moynihan, unread -->
 <!-- inactive-ok-file: CLAIM-710 CLAIM-711 — filed from the exchange "Assess Depp Heard Abuse", Proposed -->
 
 # TERM-125: independent execution gate

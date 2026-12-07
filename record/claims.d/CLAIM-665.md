@@ -24,13 +24,7 @@ history:
     showing them defeats this claim and only this one.
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. Its
-    untested defeater is carried by LEAD-085, at the owner's ruling:
-    "promote them and move the untested defeaters into LEADs".
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-
@@ -100,9 +94,3 @@ without touching the interaction.
 - Not that governance should be dropped where categories fit. A cost with
   no benefit on routine tasks could still be worth paying for its value on
   the rest, if a collective cannot tell in advance which tasks are which.
-
-## Note of 2026-11-18: what holds it back
-
-An empirical prediction with no evidence in the record. The study that would
-test it is [CASE-253](../cases.d/CASE-253.md)'s secondary estimand on tasks where no schema change is
-warranted, a proposed design that has not been run.

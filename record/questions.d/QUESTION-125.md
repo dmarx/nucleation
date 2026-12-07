@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-016's run (CASE-341) ran no
-    parameter sweep and does not bear on it. The question is
-    unchanged.
+  note: note
 tags:
 - individuation
 - complex-systems
@@ -31,7 +28,6 @@ summary: >-
   individual and function.
 ---
 <!-- inactive-ok-file: THEORY-2014 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 
 # QUESTION-125: When a candidate block gains or loses the gap that isolates it as a parameter varies, does the change in its identifiable boundary coincide with a bifurcation of its dynamics, and what does each way of their coming apart show?
 

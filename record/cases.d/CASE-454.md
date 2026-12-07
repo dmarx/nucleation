@@ -35,7 +35,6 @@ summary: >-
   assistant's (Claude, in this session), from its prior knowledge of the
   work; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3548 — Deferred; the unread work the case is known from -->
 
 # CASE-454: A cooperative ribozyme network
 

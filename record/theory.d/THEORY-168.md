@@ -22,22 +22,6 @@ history:
     second proof: the disagreement of maximal and multimaximal couplings on
     larger connections, and Theorem 4.6. The title, the promote_when and the
     status are unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Promoted by the twelfth status review (ADR-057; ADR-047's ruling on
-    re-derivations, and the owner's ruling of the tenth pass). The
-    promote_when asked for "Two things together. First, a checked second
-    proof of the nominal-dominance theorem for one pair of content-sharing
-    variables, for example from later Contextuality-by-Default work.
-    Second, a worked system that shows the remaining asserted case: an
-    inconsistently connected system that is noncontextual under maximal
-    (CbD 1.0) couplings and has a contextual subsystem." Both are in the
-    note of this date, each checked by a numpy script the reviewing
-    session ran. Item 1 names the worked case, and the summary says that
-    binary connections first disagree at four contexts; it said "Maximal
-    and multimaximal couplings disagree when a content appears in three or
-    more contexts." Title unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

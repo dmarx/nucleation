@@ -44,7 +44,6 @@ summary: >-
   (skimmed).
 ---
 <!-- inactive-ok-file: CLAIM-1368 THEORY-2428 THEORY-2436 THEORY-2439 THEORY-2444 THEORY-2455 THEORY-2468 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: NOTE-2118 — Skimmed; cited in this filing of 2026-11-19 -->
 
 # THEORY-2045: Active learning usually but not reliably helps
 

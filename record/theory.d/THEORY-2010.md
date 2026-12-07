@@ -45,7 +45,6 @@ summary: >-
   use. Read in its NOTE.
 ---
 <!-- inactive-ok-file: THEORY-1408 THEORY-1893 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 
 # THEORY-2010: Buckled beams ratchet bits one cell per cycle
 

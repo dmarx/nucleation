@@ -48,7 +48,6 @@ summary: >-
 corroborates:
 - CLAIM-404
 ---
-<!-- inactive-ok-file: QUESTION-253 — Proposed or Answered; cited in the reading review's history note of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-838 — Proposed; the causal hypothesis these correlations are offered for, filed beside this one -->
 
 # THEORY-842: Voters' issue emphasis tracks news emphasis

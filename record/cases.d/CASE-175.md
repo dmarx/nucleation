@@ -11,19 +11,6 @@ statement: >-
   transfers out showed the two governments together could
 version: 4
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the Abrego Garcia order and El-Masri
-    read (NOTE-1376, NOTE-1391); El-Masri does not raise
-    which government could undo a transfer while the person was
-    held. The case is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the district court's remand orders
-    read (LIT-1841, NOTE-1417), with the finding of 11 April
-    and the custody conflict of footnote 3. The case is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-

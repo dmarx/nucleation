@@ -1,6 +1,19 @@
 ---
 number: 178
 status: Proposed
+status_note: >-
+  On 2026-10-29: It generalizes from one exchange ([CLAIM-324](CLAIM-324.md)) to any
+  draft written straight from an exchange, and the comparison its defeat
+  condition names has not been made: no draft written against the record
+  has been checked, beside one written straight from an exchange, for
+  dropped commitments and unannounced changes of thesis.
+
+  On 2026-11-18: Reviewed again. Its revisions since the note of
+  2026-10-29 (versions 3 to 5) are line bookkeeping and a bears_on edge.
+  The general form still rests on one exchange ([CLAIM-324](CLAIM-324.md)), and the
+  comparison its defeat condition names, a draft written against the
+  record checked beside one written straight from an exchange, has not
+  been made.
 formerly:
 - CLAIM-tmp5o4dd
 title: 'A manuscript is a view over the argument'
@@ -19,16 +32,10 @@ history:
     of what its grammar held. The title says such losses become
     visible only against a record, not that all do, so it is
     unchanged.
-- version: 3
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by records-of-inquiry, at the split of that
-    line (ADR-082). No other change.
 - version: 4
   date: '2026-11-08'
   note: >-
-    Carries nucleating-argument again beside its new line, at ADR-
-    tmpyb8vm's rule (version 2): an entry the split moved keeps the old
+    Carries nucleating-argument again beside its new line, at ADR-082's rule (version 2): an entry the split moved keeps the old
     line when it answers, refines or objects to one of that line's
     entries, and it answers QUESTION-037, the line's root question, and
     rests on CLAIM-177 and CLAIM-324. No other change.
@@ -41,31 +48,9 @@ history:
     straight from an exchange "drops commitments and changes its
     thesis without saying so", which bears on what a selection must
     preserve. No other change.
-- version: 6
-  date: '2026-11-25'
-  note: >-
-    Gains the line scholarly-publishing (atlas scope 15) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    or uses it as a step, in §6. No other change.
-- version: 8
-  date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition or uses
-    it as a step, in §2. No other change.
 - version: 9
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 15, section V.
-    No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -177,22 +162,6 @@ keeps the rest and stays interpretive: the general form, that a draft
 written straight from an exchange behaves this way, generalizes from
 one case, and the remedy is a proposal. Its title already states the
 general form, so it was kept.
-
-## Note of 2026-10-29: what holds it back
-
-It generalizes from one exchange ([CLAIM-324](CLAIM-324.md)) to any draft written straight
-from an exchange, and the comparison its defeat condition names has not been
-made: no draft written against the record has been checked, beside one
-written straight from an exchange, for dropped commitments and unannounced
-changes of thesis.
-
-## Note of 2026-11-18: what holds it back
-
-Reviewed again. Its revisions since the note of 2026-10-29 (versions 3 to 5)
-are line bookkeeping and a bears_on edge. The general form still rests on
-one exchange ([CLAIM-324](CLAIM-324.md)), and the comparison its defeat condition names, a
-draft written against the record checked beside one written straight from an
-exchange, has not been made.
 
 ## Note of 2026-11-25: the exchange "Hyper article interpretation", U16 and U19
 

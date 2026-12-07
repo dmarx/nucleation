@@ -24,8 +24,6 @@ summary: >-
   From the record's Deferred and Unfetched works. Filed by the backlog
   audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: NOTE-1375 NOTE-1355 — Skimmed; the skims the lead asks for -->
-<!-- inactive-ok-file: LIT-1206 LIT-1216 LIT-1409 — Deferred, Unfetched; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-179: Read the robustness and insider-threat sources for the governance trade-off
 

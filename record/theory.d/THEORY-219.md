@@ -1,6 +1,14 @@
 ---
 number: 219
 status: Proposed
+status_note: >-
+  On 2026-10-29: No positive case. The paper gives none, and the line
+  every verdict turns on, between settling a revised frame and selecting
+  among revisions an antecedent criterion already ranks, is not drawn
+  precisely. The record holds no system shown to settle a revision not
+  ranked in advance, together with an independent reason to hold it
+  responsible. What Kahl proposes, as he states it, is held in
+  THEORY-1165.
 formerly:
 - THEORY-tmpbt4lq
 promote_when: >-
@@ -72,7 +80,6 @@ bounds:
 - CLAIM-485
 ---
 <!-- inactive-ok-file: CLAIM-285 THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
-<!-- inactive-ok-file: LIT-1031 — Unavailable; Benthall and Salge, named as the neighbouring enactive argument about legal responsibility, not leaned on -->
 
 # THEORY-219: Agency needs a standpoint that revises standards
 
@@ -193,12 +200,3 @@ At the owner's ruling on the fourth status review, this account bears on
 responsibility, and the question fixes [TERM-045](../terms.d/TERM-045.md)'s sense 5, self-governing.
 The bridge between the two is the record's own claim, filed the same day,
 which answers the question and is grounded in this account.
-
-## Note of 2026-10-29: what holds it back
-
-No positive case. The paper gives none, and the line every verdict turns
-on, between settling a revised frame and selecting among revisions an
-antecedent criterion already ranks, is not drawn precisely. The record
-holds no system shown to settle a revision not ranked in advance, together
-with an independent reason to hold it responsible. What Kahl proposes, as
-he states it, is held in [THEORY-1165](THEORY-1165.md).

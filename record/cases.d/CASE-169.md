@@ -12,18 +12,6 @@ statement: >-
   the islands was settled between states
 version: 4
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: the ICJ advisory opinion and the Human
-    Rights Watch report read (NOTE-1361, NOTE-1365);
-    Jeffery's works Unavailable. The case is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Bancoult No 1 registered, Unfetched
-    (LIT-1832); the quotations of the UK files stay at Human
-    Rights Watch's remove. The case is unchanged.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -65,8 +53,6 @@ summary: >-
 bears_on:
 - QUESTION-257
 ---
-<!-- inactive-ok-file: LIT-1598 LIT-1620 — Unavailable since 2026-10-29; Jeffery's works, sources of particulars kept as the exchange's, cited in the note of that date as not reached -->
-<!-- inactive-ok-file: LIT-1832 — Unfetched since 2026-10-29; Bancoult No 1, cited in the note of that date as not read, nothing here rests on it -->
 
 # CASE-169: The Chagossians, 1965 to now
 

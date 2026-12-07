@@ -1,6 +1,14 @@
 ---
 number: 170
 status: Proposed
+status_note: >-
+  On 2026-10-29: [CLAIM-168](CLAIM-168.md) is unanswered in the part that bears on this
+  claim. [CLAIM-174](CLAIM-174.md) turns the circle into a fixed-point condition, but it
+  says itself that whether a fixed level and target can have several
+  self-consistent factorizations is the objection's open part, and
+  several that disagree on which regimes each will-organization governs
+  is this claim's `defeated_if`. [CLAIM-174](CLAIM-174.md) is also Proposed, so even
+  that reply is not held.
 formerly:
 - CLAIM-tmptd6s2
 title: 'Agents are factorizations relative to a target'
@@ -20,13 +28,6 @@ history:
     governance over several regimes. Individuation by will-organization now
     applies to willed agents (TERM-048). The factorization half is
     unchanged.
-- version: 3
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A2 proposed as a paper that agency
-    attribution needs a choice of boundary, variables and intervention
-    class, which is this claim and TERM-044. The claim is unchanged.
 - version: 4
   date: '2026-10-29'
   note: >-
@@ -150,12 +151,3 @@ requires a choice of system boundary, causal variables, and
 counterfactual intervention class", from [THEORY-527](../theory.d/THEORY-527.md) and [THEORY-801](../theory.d/THEORY-801.md). That is
 this claim and [TERM-044](../terms.d/TERM-044.md), which the exchange did not cite. The same
 exchange filed the organizational rival to [TERM-044](../terms.d/TERM-044.md) as [TERM-063](../terms.d/TERM-063.md).
-
-## Note of 2026-10-29: what holds it back
-
-[CLAIM-168](CLAIM-168.md) is unanswered in the part that bears on this claim. [CLAIM-174](CLAIM-174.md) turns
-the circle into a fixed-point condition, but it says itself that whether a
-fixed level and target can have several self-consistent factorizations is the
-objection's open part, and several that disagree on which regimes each
-will-organization governs is this claim's `defeated_if`. [CLAIM-174](CLAIM-174.md) is also
-Proposed, so even that reply is not held.

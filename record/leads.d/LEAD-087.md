@@ -6,26 +6,9 @@ formerly:
 title: 'Run the study of perspective without collective agency, after saying in advance what distinguishes a shared perspective from correlated responses'
 version: 4
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the criterion stated in advance
-    (TERM-149, TERM-148) and CASE-145 run (CASE-362,
-    CLAIM-945, CLAIM-946). Status and stage are unchanged;
-    marking the lead Done is the owner's call.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organization-of-perspective as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
 - version: 4
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: specified
 delegation: agent
 urgency: medium

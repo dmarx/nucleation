@@ -13,11 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - philosophy-of-language
 - epistemology
@@ -140,7 +136,7 @@ directions: the survey's modes can be reversed without changing who must
 fit (§6.5).
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A parallel (no edge). Martin-Löf's table of readings ([THEORY-2307](../theory.d/THEORY-2307.md);
 [NOTE-2419](../notes.d/NOTE-2419.md)) reads one form of judgement, a ∈ A, both as "a is an

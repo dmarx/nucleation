@@ -12,20 +12,9 @@ statement: >-
   hold and a source of systematic error where they no longer do
 version: 3
 history:
-- version: 2
-  date: '2026-11-28'
-  note: >-
-    A dated note: A22 §9 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) reads addiction as governance
-    learning and states what would show it, which LEAD-333
-    designs. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -63,7 +52,6 @@ summary: >-
   the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3263 — Deferred; the work A11 cites for the conditions of valid intuition -->
 <!-- inactive-ok-file: CLAIM-1566 — Proposed or Open; filed from the exchange "Hyper Palatable Foods Explained" on 2026-11-28 -->
 
 # CLAIM-1303: Governance heuristics allocate authority

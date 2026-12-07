@@ -25,11 +25,7 @@ history:
     draws_on (ADR-095). No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 - operations-research
@@ -54,8 +50,6 @@ draws_on:
 - THEORY-1421
 - THEORY-1416
 ---
-<!-- inactive-ok-file: LIT-2076 — Unfetched; cited for its published abstract, nothing here rests on it -->
-<!-- inactive-ok-file: LIT-2085 — Unavailable; Halfin and Whitt, cited through the neighbour that stands in for it -->
 <!-- inactive-ok-file: TERM-113 — Proposed; terms of the same filing, cited as filed -->
 <!-- inactive-ok-file: THEORY-1421 — Proposed; the readings' accounts, cited as filed, nothing here rests on their being settled -->
 

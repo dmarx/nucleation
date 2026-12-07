@@ -1,6 +1,12 @@
 ---
 number: 1474
 status: Proposed
+status_note: >-
+  On 2026-11-29: It rests on CLAIM-1471, which is not held. Its
+  distinctive step, that what the receiver does is constituted by the
+  communication rather than caused by it (its second defeater, against
+  CLAIM-283), has no argument on the record beyond A7's examples; only
+  CLAIM-1466, itself Proposed, argues from it.
 formerly:
 - CLAIM-tmptjo0d
 title: 'Inter-level affective communication translates significance between action repertoires'
@@ -130,11 +136,3 @@ responding to the concerns that originally generated the emotion".
 That translation is good. Attenuation, amplification, inversion and
 exclusion are translations too, and A9 §7 and §10 are about the ways they
 fail the sender ([CLAIM-361](CLAIM-361.md), [CLAIM-060](CLAIM-060.md)).
-
-## Note of 2026-11-29: what holds it back
-
-It rests on [CLAIM-1471](CLAIM-1471.md), which is not held. Its distinctive step,
-that what the receiver does is constituted by the communication rather
-than caused by it (its second defeater, against [CLAIM-283](CLAIM-283.md)), has no
-argument on the record beyond A7's examples; only [CLAIM-1466](CLAIM-1466.md),
-itself Proposed, argues from it.

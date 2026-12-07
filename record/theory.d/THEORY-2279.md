@@ -41,7 +41,6 @@ summary: >-
   near saddles. Proposed until the definition is confirmed in another
   source.
 ---
-<!-- inactive-ok-file: NOTE-2373 — Skimmed; the reading this account comes from -->
 
 # THEORY-2279: Metastability is dynamics, not noise switching
 

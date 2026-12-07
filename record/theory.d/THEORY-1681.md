@@ -37,7 +37,6 @@ summary: >-
   they find regular players value loot boxes mostly for gameplay and whales
   mostly for the direct utility.
 ---
-<!-- inactive-ok-file: NOTE-1747 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1681: Whales value loot boxes for opening them
 

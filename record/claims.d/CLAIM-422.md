@@ -35,10 +35,6 @@ history:
     procedure. The body's attribution to GAO is corrected as its note of
     2026-10-22 said, and "What it does not say" no longer calls THEORY-140
     Proposed.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: the National Transportation Safety Board (LIT-2664) read on 2026-11-16, NOTE-2034. No change of status or title.
 - version: 5
   date: '2026-11-23'
   note: >-
@@ -93,7 +89,6 @@ complements:
 - CLAIM-587
 ---
 <!-- inactive-ok-file: CASE-314 THEORY-2211 — new; filed for LEAD-124 on 2026-11-22 -->
-<!-- inactive-ok-file: LIT-2088 — Unfetched; Tatel and Ackerman (2025), cited from the reading of 2026-11-04 as the article the dissertation precedes -->
 
 # CLAIM-422: A recorded correction is not a maintained one
 

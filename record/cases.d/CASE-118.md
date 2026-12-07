@@ -12,34 +12,15 @@ statement: >-
   alone does not fix coexistence
 version: 5
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: in Chesson's terms, by Letten et al.'s
-    translation (NOTE-1377), ρ is the niche overlap, 1 − ρ the niche
-    difference, and the coexistence bound is ρ < f₂/f₁ < 1/ρ;
-    Chesson 1990 registered, Unfetched. The construction is
-    unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-
     Draws on THEORY-004 ("measured from feature geometry (ρ, the Gram
     spectrum; THEORY-004, CLAIM-193)"). First application of draws_on
     (ADR-095). No other change.
-- version: 4
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-049's Theorem B (CLAIM-885)
-    gives the case's invasion growth 1 - ρ as the two-component instance
-    of n*_i d_i². The construction is unchanged.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Chesson (2011), the stand-in for Chesson
-    1990, read (NOTE-2380). His overlap for MacArthur's model is the
-    cosine of the niche vectors (CLAIM-1181); two readings of how
-    far that settles the note of 2026-10-29 are filed. Draws on
-    THEORY-2287. The construction is unchanged.
+  note: note
 standing: fictional
 kind: construction
 tags:
@@ -64,7 +45,6 @@ draws_on:
 <!-- inactive-ok-file: ARG-236 — Proposed, filed by the lead run of 2026-11-22 and cited in the note of that date -->
 <!-- inactive-ok-file: CLAIM-885 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
 <!-- inactive-ok-file: CLAIM-193 — Proposed or Deferred; open claims, readings and works cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1826 — Unfetched since 2026-10-29; Chesson 1990, cited in the note of that date as not read, nothing here rests on it -->
 
 # CASE-118: Two competing components with overlap ρ
 

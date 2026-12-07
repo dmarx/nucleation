@@ -1,6 +1,14 @@
 ---
 number: 274
 status: Proposed
+status_note: >-
+  On 2026-10-30: The test its own text names has not been run.
+  CASE-078's survival analysis of the released logs would ask whether a
+  participant's hazard of not returning depends on the survival of the
+  art they placed into, using destruction they did not cause against
+  reverse causality, and whether the rate of placements fitting no
+  artwork falls over the event. THEORY-216's consolidation is what
+  selective retention would produce, but it does not show it.
 formerly:
 - CLAIM-tmp6phbn
 title: 'A shared canvas sets its own cooling schedule'
@@ -116,13 +124,3 @@ same selection that decides what remains.
 - It does not say the cooling is good for the canvas. A schedule set by
   who stays favours whatever their art is, which is [CLAIM-277](CLAIM-277.md)'s
   entrenchment loop at the level of the population.
-
-## Note of 2026-10-30: what holds it back
-
-The test its own text names has not been run. [CASE-078](../cases.d/CASE-078.md)'s survival
-analysis of the released logs would ask whether a participant's hazard of
-not returning depends on the survival of the art they placed into, using
-destruction they did not cause against reverse causality, and whether the
-rate of placements fitting no artwork falls over the event. [THEORY-216](../theory.d/THEORY-216.md)'s
-consolidation is what selective retention would produce, but it does not
-show it.

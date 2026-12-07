@@ -19,10 +19,7 @@ history:
     No other change.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - operations-research
@@ -48,7 +45,6 @@ summary: >-
   choice is learned. No run joins them. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LEAD-181 — Done; cited in prose with their standing, whatever it is -->
 
 # LEAD-279: Join learned excision to self-certification: let the institution that learns to stop inquiring choose whether to excise or to revise a demand the specification does not name, and score each run against the original specification, its own and the true demands
 

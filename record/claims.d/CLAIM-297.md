@@ -11,12 +11,6 @@ statement: >-
   any gain in fidelity to independent evidence
 version: 8
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: two running realizations of the circuit without
-    retrieval (CASE-162), and why they are not the analysis the
-    defeater names. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -36,19 +30,6 @@ history:
     (CASE-092) is analysed. If the influence field adds nothing to
     ordinary adaptive retrieval, CLAIM-278 stands against it." is
     updated. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the reading of DeMarzo, Vayanos
-    and Zwiebel (NOTE-1392): fixed weights are a second route,
-    and their unregistered 2001 companion paper states the loop. The
-    claim is unchanged.
-- version: 5
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: DeMarzo, Vayanos and Zwiebel 2001,
-    which the earlier note calls not registered, is registered and
-    Unavailable (LIT-1825). The claim is unchanged.
 - version: 6
   date: '2026-11-04'
   note: >-
@@ -113,7 +94,6 @@ works:
 ---
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: CLAIM-276 CLAIM-278 CLAIM-281 CLAIM-285 — Proposed; open claims and accounts cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1825 — Unavailable since 2026-10-29; DeMarzo, Vayanos and Zwiebel 2001, cited in the note of that date as not reached, nothing here rests on it -->
 
 # CLAIM-297: Authority feedback amplifies early advantage
 

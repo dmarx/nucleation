@@ -1,6 +1,27 @@
 ---
 number: 159
 status: Proposed
+status_note: >-
+  On 2026-10-28: Kept Proposed by the sixth status review. Part Two ch.
+  IV is read in full (NOTE-594), so reading is not the blocker. No study
+  the record holds adds, loses or merges a term in a language's
+  inventory and measures how its neighbours' use shifts, against terms
+  outside the field. The embedding readings that cite this account
+  (THEORY-182, THEORY-185, LIT-860) concern what a model learns from
+  co-occurrence, and THEORY-518 concerns distributional neighbourhoods
+  from four hand-picked words. ARG-033 and ARG-034 judge the record's
+  use of this reading, not the reading.
+
+  On 2026-10-30: Its promote_when is unmet: no study in the record
+  changes a language's inventory and measures the neighbouring terms'
+  use against a control. A split of what Saussure proposes, on
+  THEORY-1110's pattern, would be Active at once, since Part Two ch. IV
+  is read in full (NOTE-594), but it frees nothing yet. CLAIM-082
+  asserts the account, and needs this entry promoted, not split.
+  CLAIM-242 needs only the proposal: value as a concept, and that values
+  do not cross between languages. The split is due when CLAIM-242 is
+  otherwise promotable. CLAIM-242 then grounds on the split and drops
+  this entry from its grounds.
 formerly:
 - THEORY-tmpsqomf
 promote_when: >-
@@ -34,8 +55,6 @@ summary: >-
   argument by example.
 ---
 <!-- inactive-ok-file: THEORY-2238, THEORY-2239, THEORY-2240 — Proposed; readings filed by LEAD-056, cited for what they show -->
-<!-- inactive-ok-file: LIT-3106 — Unfetched; the Nafaanra paper, not reached -->
-<!-- inactive-ok-file: LIT-3109, LIT-3110, LIT-3112, LIT-3111 — Deferred; registered by LEAD-056, unread -->
 <!-- inactive-ok-file: ARG-205 — Proposed; the support judgement filed by LEAD-056 -->
 
 # THEORY-159: A term's value is set by its coexisting terms
@@ -94,29 +113,6 @@ does not, and no test in which it might have.
 - **Not a statement about distributional models.** That co-occurrence
   statistics recover word meaning is a later and different claim; this
   account may be read as its ancestor, but nothing here tests it.
-
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. Part Two ch. IV is read in full
-([NOTE-594](../notes.d/NOTE-594.md)), so reading is not the blocker. No study the record holds adds,
-loses or merges a term in a language's inventory and measures how its
-neighbours' use shifts, against terms outside the field. The embedding
-readings that cite this account ([THEORY-182](THEORY-182.md), [THEORY-185](THEORY-185.md), [LIT-860](../literature.d/LIT-860.md)) concern
-what a model learns from co-occurrence, and [THEORY-518](THEORY-518.md) concerns
-distributional neighbourhoods from four hand-picked words. [ARG-033](../arguments.d/ARG-033.md) and
-[ARG-034](../arguments.d/ARG-034.md) judge the record's use of this reading, not the reading.
-
-## Note of 2026-10-30: what holds it back
-
-Its promote_when is unmet: no study in the record changes a language's
-inventory and measures the neighbouring terms' use against a control. A
-split of what Saussure proposes, on [THEORY-1110](THEORY-1110.md)'s pattern, would be Active
-at once, since Part Two ch. IV is read in full ([NOTE-594](../notes.d/NOTE-594.md)), but it frees
-nothing yet. [CLAIM-082](../claims.d/CLAIM-082.md) asserts the account, and needs this entry promoted,
-not split. [CLAIM-242](../claims.d/CLAIM-242.md) needs only the proposal: value as a concept, and that
-values do not cross between languages. The split is due when [CLAIM-242](../claims.d/CLAIM-242.md) is
-otherwise promotable. [CLAIM-242](../claims.d/CLAIM-242.md) then grounds on the split and drops this
-entry from its grounds.
 
 ## Note of 2026-11-22: [LEAD-056](../leads.d/LEAD-056.md)'s search, and three readings
 

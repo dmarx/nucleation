@@ -10,13 +10,6 @@ delegation: agent
 method:
 - formal
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    At the line-hygiene pilot of 2026-12-02 (ADR-162): carries
-    governing-possibility as well, as proposed in the black-sheep
-    section of the readiness executive summary, rechecked and checked
-    against ADR-085. No other change.
 - version: 3
   date: '2026-12-02'
   note: >-
@@ -26,10 +19,7 @@ history:
     change.
 - version: 4
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 tags:
 - society-and-governance
 - law

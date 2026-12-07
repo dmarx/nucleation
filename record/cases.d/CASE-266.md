@@ -16,11 +16,7 @@ kind: construction
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries transient-support as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 tags:
 - mathematics
 - individuation
@@ -46,7 +42,7 @@ summary: >-
   A's statement, not checked against a read source. Proposed because the
   construction is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: THEORY-1507 NOTE-1950 — Proposed, Skimmed or new; the readings the construction uses and the claim it grounds -->
+<!-- inactive-ok-file: THEORY-1507 — Proposed, Skimmed or new; the readings the construction uses and the claim it grounds -->
 
 # CASE-266: Equal charge, different tokens
 

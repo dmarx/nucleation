@@ -1,6 +1,13 @@
 ---
 number: 447
 status: Proposed
+status_note: >-
+  On 2026-10-29: It rests on CLAIM-437, Proposed, and grounds its two
+  levels in THEORY-062's arbitration of model-based and model-free
+  control and in incentive sensitization (THEORY-895), both Proposed. No
+  reading the record holds dissociates cue-triggered from model-based
+  wanting by a manipulation that leaves desirability and cue
+  associations fixed, which its first two defeaters turn on.
 formerly:
 - CLAIM-tmp9ry8f
 title: 'Model-based wanting ranks predicted futures'
@@ -139,12 +146,3 @@ without changing the concern behind it.
 - That the cached level descends from the model-based one.
 - How a pursuit process is individuated apart from the dissociations it is
   invoked to explain. That is still [TERM-072](../terms.d/TERM-072.md)'s open problem.
-
-## Note of 2026-10-29: what holds it back
-
-It rests on [CLAIM-437](CLAIM-437.md), Proposed, and grounds its two levels in
-[THEORY-062](../theory.d/THEORY-062.md)'s arbitration of model-based and model-free control and in
-incentive sensitization ([THEORY-895](../theory.d/THEORY-895.md)), both Proposed. No reading the record
-holds dissociates cue-triggered from model-based wanting by a manipulation
-that leaves desirability and cue associations fixed, which its first two
-defeaters turn on.

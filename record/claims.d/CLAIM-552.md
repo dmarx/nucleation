@@ -15,17 +15,6 @@ statement: >-
   grants influence on it
 version: 4
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Status Proposed → Active at the status review's ruling (the owner
-    delegated these rulings), under ADR-057, in the same change that
-    promotes CLAIM-534, the premise that alone held it back. CLAIM-347 and
-    its terms TERM-103, TERM-101, TERM-060 and TERM-064 are Active, and
-    nothing objects to it. Its tolerance is the acceptance sense, which
-    CLAIM-553 keeps apart from CLAIM-550's activation sense; CLAIM-550's
-    non-activation region is "not automatically an endorsement region",
-    which this claim does not contradict.
 - version: 3
   date: '2026-11-10'
   note: >-
@@ -36,10 +25,7 @@ history:
     recovered. No other change.
 - version: 4
   date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 formal centre (ADR-147). No
-    change of title or status.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -206,7 +192,6 @@ takes precedence is fixed jointly, not by the reliability concern alone.
 Bearing: an extension from a directed tolerance to an agreed one. The
 claim is unchanged. The wording of this note is the assistant's (Claude, in this session), reporting A's (ChatGPT's) text; adopting what it reports is the owner's call.
 
-<!-- inactive-ok-file: LIT-3260 — Proposed or Deferred; cited in the note of 2026-11-24 from the exchange 'Memes, Contracts, and Systemic Normativity', whatever its standing -->
 
 ## Note of 2026-12-06: the exchange "Contemporary Advertising Ecosystem", A5 §3
 

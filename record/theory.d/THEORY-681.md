@@ -42,7 +42,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-546 THEORY-650 — Proposed; filed in the same batch and named as a rival, a parallel or a contrast, not leaned on -->
 <!-- inactive-ok-file: THEORY-043 THEORY-044 — Proposed; named as a neighbouring account, nothing here rests on its being settled -->
-<!-- inactive-ok-file: LIT-387 — Unavailable; named as the reading's candidate for Hume's missing connexion, not leaned on -->
 
 # THEORY-681: The self is a bundle of perceptions
 

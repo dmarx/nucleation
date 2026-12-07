@@ -44,7 +44,7 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the
   assistant's (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3631 CLAIM-1664 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1664 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2558: Machines, bureaucracies and markets are kindred artificial intelligences, so experience in governing the older two applies to the newest
 

@@ -20,22 +20,9 @@ history:
     derivation QUESTION-025's first limb asks for. The closed form is
     checked numerically in scratch/studies/lead-147/ (tree_pmi.py and its
     tests).
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): a demonstrated derivation grounded on
-    THEORY-185 (Active), tests re-run; point 3 now states the strict
-    threshold and the tie at b = 2; QUESTION-025 is marked Answered in the
-    same change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries learned-structure as well, as proposed in the black-sheep
-    sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -36,7 +36,6 @@ summary: >-
   reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3404 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
 
 # THEORY-2372: The core of care ethics is a dependency principle that grounds duties in being well placed to meet another's important interest
 

@@ -18,20 +18,9 @@ defeated_if: >-
   form around a meme form at the same rate and in the same shape where
   the meme is absent.
 history:
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    Carries realizability as well, at ADR-085: it bears on QUESTION-380,
-    whose first line is realizability, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - cultural-evolution
 - complex-systems
@@ -60,7 +49,6 @@ summary: >-
   ([CLAIM-1275](CLAIM-1275.md), [CLAIM-1230](CLAIM-1230.md)). Filed in the owner's voice.
 ---
 
-<!-- inactive-ok-file: LIT-3224 — Proposed, Deferred or Rejected; entries filed from the exchange 'Memes, Contracts, and Systemic Normativity' and held entries it is read against, cited whatever their standing -->
 
 # CLAIM-1218: A meme can be a nucleation site
 

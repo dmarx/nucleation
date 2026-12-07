@@ -52,11 +52,6 @@ history:
     of NOTE-1020), so the condition is met under ADR-047 v2. Lemma 4 is
     bypassed, not repaired. "What this does not say" gains the two
     precisions R2 makes explicit.
-- version: 4
-  date: '2026-10-31'
-  note: >-
-    Tagged control-theory beside the existing tags (ADR-066). Nothing
-    else changes.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -85,7 +80,6 @@ bears_on:
 - QUESTION-221
 - QUESTION-218
 ---
-<!-- inactive-ok-file: LIT-1127 LIT-1294 — Unavailable; the works this result stands in for, nothing rests on them -->
 
 # THEORY-771: Below ε_c, contracting slow–fast stays O(ε) close
 

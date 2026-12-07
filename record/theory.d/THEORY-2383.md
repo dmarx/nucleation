@@ -41,7 +41,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3374 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2383: Sustained human-AI relationships call for socioaffective alignment, since system and user shape each other
 
@@ -75,8 +74,7 @@ are formed in the relationship with it, which is the premise that makes
 [CLAIM-1615](../claims.d/CLAIM-1615.md)'s target move. [CLAIM-1615](../claims.d/CLAIM-1615.md) does not rest on it; it stands
 on its own argument from the outline's Chapter 1 step 7.
 
-It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
-tmpoobn7): a strand that already treats alignment as a relationship rather
+It is part of the discourse the outline's Chapter 1 step 6 surveys ([LEAD-343](../leads.d/LEAD-343.md)): a strand that already treats alignment as a relationship rather
 than a fixed target, though between a system and one person rather than
 within an organization. It bears so on [CLAIM-1601](../claims.d/CLAIM-1601.md), without a written
 relation.

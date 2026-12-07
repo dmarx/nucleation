@@ -12,13 +12,6 @@ statement: >-
   term shows a durable relation among its uses, not one concept
 version: 5
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-439, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
 - version: 3
   date: '2026-11-10'
   note: >-
@@ -30,19 +23,9 @@ history:
     is pragmatic-transport and which carries distributed-agency
     second. Its resting on distributed-agency claims stays a
     crossing the argument chain reports. No other change.
-- version: 4
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 7 abstract, §7 (ADR-147). No
-    change of title or status.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -40,7 +40,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3373 CLAIM-1393 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1393 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2396: Amplifying a human with copies of the model builds a training signal for tasks the human cannot evaluate
 
@@ -74,8 +74,7 @@ evaluator's; amplification is designed to keep the two in step. The record
 has no entry on whether it does, so this filing opens [QUESTION-571](../questions.d/QUESTION-571.md),
 which this account bears on.
 
-It is part of the discourse the outline's Chapter 1 step 6 surveys (LEAD-
-tmpoobn7) and of scalable oversight beside debate ([THEORY-2411](THEORY-2411.md)).
+It is part of the discourse the outline's Chapter 1 step 6 surveys ([LEAD-343](../leads.d/LEAD-343.md)) and of scalable oversight beside debate ([THEORY-2411](THEORY-2411.md)).
 
 ## What it does not show
 

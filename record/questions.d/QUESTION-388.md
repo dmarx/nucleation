@@ -8,11 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Gains the line learning-and-inquiry (atlas scope 01) under ADR-
-    tmpd3ckn: the entry is in that scope's core fiber in the hyperarticle
-    atlas v0.3 (scratch/atlas/atlas-v0.3.md), and each atlas scope is
-    documented as a line. No other change.
+  note: metadata
 tags:
 - complex-systems
 - self-governance
@@ -35,7 +31,7 @@ summary: >-
   mechanical readings external; it does not ask what would make it the
   system's own. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: NOTE-1716 THEORY-1637 NOTE-1718 THEORY-1636 — readings filed 2026-11-12, Skimmed and Proposed -->
+<!-- inactive-ok-file: THEORY-1637 THEORY-1636 — readings filed 2026-11-12, Skimmed and Proposed -->
 <!-- inactive-ok-file: THEORY-1731 THEORY-1743 THEORY-1757 THEORY-1776 THEORY-1793 THEORY-1796 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-388: What distinguishes a programmable system from one that governs its own reconfiguration?

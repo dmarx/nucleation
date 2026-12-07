@@ -50,12 +50,6 @@ history:
     ARG-025's: CLAIM-427 is Superseded by ARG-025, which holds the
     grading. Reported by the synthesis review of 2026-11-11 (seventh
     round). No other change.
-- version: 5
-  date: '2026-11-17'
-  note: >-
-    A dated note: A9 §6 of the exchange "Assess Depp Heard Abuse"
-    gives the mechanism between two persons, and a claim filed from it
-    rests on this one. No other change.
 - version: 6
   date: '2026-11-23'
   note: >-
@@ -64,19 +58,9 @@ history:
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §11.4, §13.7. No other
     change.
-- version: 7
-  date: '2026-11-28'
-  note: >-
-    A dated note: A22 §7 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) gives the pursuit-side form of
-    the claim, filed as CLAIM-1567. No other change.
 - version: 8
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -207,7 +191,6 @@ or by the institution's control of evidence and revision? Independent
 oversight, changes of jurisdiction and exogenous changes of threat
 separate them.
 
-
 Read on 2026-10-24: Juhász ([NOTE-1122](../notes.d/NOTE-1122.md)); Bjørnskov, Voigt and Khesali ([NOTE-1125](../notes.d/NOTE-1125.md), [THEORY-911](../theory.d/THEORY-911.md)), whose 115 cases are "suspected to be unlawful" from news and NGO coding, unlawful emergencies lasting on average 321 days against 115, and whose untested hypothesis, executives prolonging an emergency to postpone review of their own conduct, is this claim's mechanism stated for emergencies, with no data on measures outliving the emergency; the IDI summary ([NOTE-1129](../notes.d/NOTE-1129.md), [THEORY-906](../theory.d/THEORY-906.md)), with no stated sources or method and cases chosen because they autocratized, which reads the channels as deliberate exploitation, where this claim needs no bad faith; and Ku and Finch ([NOTE-1133](../notes.d/NOTE-1133.md), [THEORY-898](../theory.d/THEORY-898.md)). Sought and not read: Unavailable, Buzan, Wæver and de Wilde ([LIT-1499](../literature.d/LIT-1499.md)), Pierson 1993 ([LIT-1493](../literature.d/LIT-1493.md); [THEORY-885](../theory.d/THEORY-885.md) reads his 2000 paper through its 1997 working-paper precursor) and Jervis ([LIT-1475](../literature.d/LIT-1475.md)); Unfetched, the publisher's free copy refused to this client, Scheuerman ([LIT-1495](../literature.d/LIT-1495.md)), Tilly ([LIT-1481](../literature.d/LIT-1481.md)) and Rooney's emergency-powers dataset ([LIT-1485](../literature.d/LIT-1485.md)).
 
 ## What it does not say
@@ -229,16 +212,6 @@ Read on 2026-10-24: Juhász ([NOTE-1122](../notes.d/NOTE-1122.md)); Bjørnskov, 
   audience's side. It cuts the other way once: when the military itself
   disrupted routines, the public blamed the military and the
   government's secrecy.
-
-## Note of 2026-10-30: what holds it back
-
-Its premise [CLAIM-446](CLAIM-446.md) is Proposed: no result in the record measures
-defensive authority apart from threat belief. Its own test, whether
-protective authority declines when an independently measured threat
-declines, with the residue divided among genuine risk, switching costs and
-the regime's control of evidence, has not been run on any case the record
-holds; Bjørnskov, Voigt and Khesali ([THEORY-911](../theory.d/THEORY-911.md)) state the prolongation
-mechanism as a hypothesis and do not test it.
 
 ## Note of 2026-11-07: a reproductive structure called new, from the second share of "Individuation, Possibility, and Disposition"
 

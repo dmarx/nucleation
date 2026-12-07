@@ -30,7 +30,6 @@ summary: >-
   and more, read in [NOTE-1733](../notes.d/NOTE-1733.md) (Skimmed). Greely revisits his 2022
   prediction that IVF would survive Dobbs. In LePage v.
 ---
-<!-- inactive-ok-file: NOTE-1733 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1713: LePage wouldn't have ended IVF; law overreacted
 

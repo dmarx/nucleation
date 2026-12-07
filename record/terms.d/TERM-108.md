@@ -18,11 +18,7 @@ history:
     draws_on (ADR-095). No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - operations-research
 - society-and-governance
@@ -43,7 +39,6 @@ summary: >-
 draws_on:
 - THEORY-1384
 ---
-<!-- inactive-ok-file: LIT-2090 — Unavailable; cited for its published abstract, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-1384 — Proposed; Erkut and colleagues' account and the ratchet term of the same filing, cited as filed -->
 <!-- inactive-ok-file: THEORY-1775 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 

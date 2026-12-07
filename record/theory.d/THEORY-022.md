@@ -44,11 +44,7 @@ history:
     unchanged.
 - version: 4
   date: '2026-10-27'
-  note: >-
-    A dated note added: Circuit Tracing, read on 2026-10-26, finds
-    addition in a language model computed partly by features that
-    are not Fourier, and shows why some combining step is forced.
-    Status and title are unchanged.
+  note: note
 tags:
 - representation-learning
 - learning-theory

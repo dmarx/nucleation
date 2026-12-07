@@ -6,12 +6,6 @@ formerly:
 title: 'Does an independent or better-powered estimate of manufacturing agglomeration on comparable US county data also find no density range with a higher elasticity, and was the Tennessee Valley Authority region''s 1960–2000 manufacturing gain caused by the TVA?'
 version: 3
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 3
   date: '2026-11-11'
   note: >-

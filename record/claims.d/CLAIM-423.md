@@ -15,13 +15,6 @@ statement: >-
   changes under it
 version: 7
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Pierson's 1997 precursor, Abbott's
-    precursor and Sewell were read: none states the claim, and Abbott
-    and Sewell are added to the accounts it must answer. Putnam was not
-    reached. The claim is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-
@@ -40,12 +33,6 @@ history:
     others", and it "denies that slowness alone settles which level
     governs". It gains will-organization, the question's first line,
     after its own (ADR-085). No other change.
-- version: 5
-  date: '2026-11-17'
-  note: >-
-    A dated note: A25 of the exchange "Assess Depp Heard Abuse" states
-    for the separation of powers that control over pace is a source of
-    authority among institutions. No other change.
 - version: 6
   date: '2026-11-23'
   note: >-
@@ -55,16 +42,7 @@ history:
     its proposition or uses it as a step, in §7.0, §10.3. No other change.
 - version: 7
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it. The
-    review's note: Both holds are waits: Pierson 2000 (LIT-1372) is
-    unread, and no case is filed. Open LEAD-396 carries the reading of
-    Pierson. The case of a component's horizon deciding authority needs a
-    LEAD (the A25 instance could be filed as one). Its premise CLAIM-331
-    is Active.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -231,15 +209,6 @@ as a plural of contending decision-makers ("the state, they", p. 432), and
 authority over a deal shifting with "the balance of power at Level II"
 (p. 457). The state's continuity across successive coalitions is outside
 his one-negotiation frame.
-
-## Note of 2026-10-30: what holds it back
-
-Putnam is now checked and does not state the claim. Pierson's 2000
-article ([LIT-1372](../literature.d/LIT-1372.md)) is still unread, and [THEORY-885](../theory.d/THEORY-885.md) reads only the 1997
-precursor, so the path-dependence half of the defeat condition is checked
-only against the precursor. No case in the record shows a component's
-temporal horizon, rather than the formal rule that gives an event its
-consequence, deciding which component holds authority.
 
 ## Note of 2026-11-07: one U29 case filed, from "Individuation, Possibility, and Disposition"
 

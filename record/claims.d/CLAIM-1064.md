@@ -18,36 +18,9 @@ history:
   note: >-
     Filed 2026-11-23 by the assistant, carrying out LEAD-181, from the
     model and runs of CASE-396.
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): its ground CASE-396 went Active on a
-    reproduced rerun; the coupling argument was rechecked and the path-by-
-    path test passes.
-- version: 3
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 11 abstract, §7 (ADR-147). No
-    change of title or status.
-- version: 4
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U6–A11, U7–A13
-    and U8–A15: A11 §8 applies the claim to AI laboratories, citing
-    CLAIM-662; A13 §4 offers Luria's acknowledgements as a partial
-    answer, which the assistant checks against the claim's
-    conditions; A15's R6 states its outcome ladder. The claim is
-    unchanged.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    Joins the work organizational-origins-of-misalignment (ADR-152) at
-    its filing, under ADR-104's rule: the outline A11 §IX of the exchange
-    "Alignment consequences brainstorm" uses its proposition as a step.
-    No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-

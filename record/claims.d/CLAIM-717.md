@@ -28,11 +28,7 @@ history:
     under ADR-085. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -149,7 +145,7 @@ for repairing the institution".
   ([CLAIM-733](CLAIM-733.md)); the claim is only that it does not do repair's work.
 
 ## Note of 2026-11-17: Miller's capacity connection, through Shaw-Young: repair without fault
-<!-- inactive-ok-file: NOTE-2064 THEORY-1958 LIT-2755 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread article it stands in for -->
+<!-- inactive-ok-file: THEORY-1958 — Skimmed, new or Unavailable; the reading filed on 2026-11-18 and the unread article it stands in for -->
 
 Shaw-Young 2008, read in part ([NOTE-2064](../notes.d/NOTE-2064.md), [THEORY-1958](../theory.d/THEORY-1958.md)), standing in weakly for Miller 2001 ([LIT-2755](../literature.d/LIT-2755.md)). The THEORY now `corroborates` this claim, which does not rest on it.
 

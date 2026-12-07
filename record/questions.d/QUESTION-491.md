@@ -26,10 +26,7 @@ summary: >-
   learned feature. The wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2003 THEORY-2008 THEORY-2021 THEORY-2026 THEORY-2028 THEORY-2048 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2812 — Unfetched; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-694 THEORY-1507 THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: NOTE-2107 — Skimmed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 
 # QUESTION-491: In a trained recurrent network with symmetry-related ordered phases, do domain walls, local causal-state coherent structures, concentrations of local transfer entropy and intervention-identified operative structures pick out the same features, and where do they come apart?
 

@@ -1,6 +1,11 @@
 ---
 number: 202
 status: Proposed
+status_note: >-
+  On 2026-10-30: The discriminating study (CASE-055) has not been run
+  and its margin is not fixed. The rival-set objection is unanswered:
+  CLAIM-205 undercuts ARG-031, and no strong contextual baseline has
+  been specified against which the thesis is restated.
 formerly:
 - CLAIM-tmp351uu
 title: 'Context-indexed profile beats static pragmatics'
@@ -65,7 +70,6 @@ bears_on:
 ---
 <!-- inactive-ok-file: CLAIM-220 CLAIM-228 — Proposed; the record's other replies of 2026-10-10, open, cited for the revised thesis and the measures this one tests -->
 <!-- inactive-ok-file: CLAIM-083 — Superseded; cited as the earlier thesis whose body first noticed the weak baseline -->
-<!-- inactive-ok-file: LIT-784 — Unavailable; unread here, cited as the rival CLAIM-023 names and not leaned on -->
 
 # CLAIM-202: Context-indexed profile beats static pragmatics
 
@@ -153,10 +157,3 @@ from a win over the static profile to what the line adds, is Rejected. A
 win over the static profile would therefore not tell the line from those
 accounts. The proposed stronger rival is [CLAIM-504](CLAIM-504.md), Proposed. The
 text above is unchanged.
-
-## Note of 2026-10-30: what holds it back
-
-The discriminating study ([CASE-055](../cases.d/CASE-055.md)) has not been run and its margin is
-not fixed. The rival-set objection is unanswered: [CLAIM-205](CLAIM-205.md) undercuts
-[ARG-031](../arguments.d/ARG-031.md), and no strong contextual baseline has been specified against
-which the thesis is restated.

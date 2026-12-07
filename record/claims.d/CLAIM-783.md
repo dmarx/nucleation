@@ -23,11 +23,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -243,7 +239,7 @@ tested against weaker ones it entails (§4.6), which is part 1's
 shrinking seen from the other side.
 
 ## Note of 2026-11-25: Martin-Löf, read
-<!-- inactive-ok-file: THEORY-2307 NOTE-2419 ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
+<!-- inactive-ok-file: THEORY-2307 ARG-253 — Proposed or Skimmed; filed for LEAD-215 -->
 
 A parallel to part 6 (no edge; this claim is demonstrated and needs no
 reading). In Martin-Löf's type theory ([THEORY-2307](../theory.d/THEORY-2307.md); [NOTE-2419](../notes.d/NOTE-2419.md))

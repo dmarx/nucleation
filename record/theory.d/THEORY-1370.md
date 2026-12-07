@@ -20,10 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-21'
-  note: >-
-    A dated note: Bovier, Eckhoff, Gayrard and Klein 2000 read; it is not
-    the 2004 paper this reading's promote_when names. No change of status
-    or title.
+  note: note
 tags:
 - mathematics
 - probabilistic-modeling
@@ -40,7 +37,6 @@ summary: >-
   that in the cycling case it has no limit.
 ---
 <!-- inactive-ok-file: THEORY-2193 — Proposed; the reading of Yang filed 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-1562 — Skimmed and new; the front-matter reading of the book this survey stands in for, cited as open -->
 
 # THEORY-1370: Large deviations fix only exit time's exponent
 

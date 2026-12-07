@@ -6,13 +6,6 @@ formerly:
 title: 'What separates an interpretive organization that constitutes an experiential perspective from one that only processes information, or only represents a perspective, when the separation must not require an episode''s current contents to be veridically constrained by their referents, must not be drawn from the verdict it gives on groups and machines, and must justify the queries, interventions and timescales by which it individuates a perspective without appeal to the phenomenal unity it is meant to explain?'
 version: 6
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from U8–U11 of the same exchange: the
-    candidates it tried and what the record already says against them, and
-    the question's split into an organizational and a phenomenal half. The
-    question is unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -31,21 +24,9 @@ history:
     the read works offer, each on the organizational side only. The IWMT
     bullet is corrected: it does not require current coupling. The question
     is unchanged.
-- version: 5
-  date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: its group-theoretic layer offers a structural mark of a
-    perspective but no criterion against a perspective-free invariant
-    extractor. The question is unchanged.
 - version: 6
   date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): his model of the system's
-    epistemic openness, tested against the question's conditions; a
-    candidate of the right form that does not answer it. The question
-    is unchanged.
+  note: note
 tags:
 - consciousness
 - phenomenal-unity

@@ -13,37 +13,6 @@ statement: >-
   order in which supply and capacity are used, not the amount of supply
 version: 6
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated
-    these rulings), under ADR-057 and ADR-058. The disuse term it
-    took from CLAIM-558 is now a stated condition, so CLAIM-558
-    moves from rests_on to complements, a demonstrated conclusion
-    that borrows a premise's framing being conditional. The readings
-    it grounded on are prior art, instances or the readings' form of
-    the assumption, and move to corroborated_by, except THEORY-1463,
-    cited only for what the model leaves out, which takes no edge.
-    The steady state is said to need τC* ≥ 1 − A, in the defeated_if
-    and in claim 1, since for small τ the model settles elsewhere.
-    Old title: 'Where an organization's capacity is learned by doing
-    the work it serves, outside supply that does the work first
-    lowers the capacity kept, and the longer it does all of it the
-    longer recovery takes once it stops, while supply that covers
-    only what the organization cannot yet do leaves its learning
-    untouched, so what decides dependence is the order in which
-    supply and capacity are used, not the amount of supply'. The
-    twenty-fifth status review re-ran
-    scratch/formal/supplied_maintenance_toys.py and checked the
-    shortfall figures it does not assert.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. It keeps readiness beside it, because it bears
-    on QUESTION-386, whose first line is readiness (ADR-085). No
-    other change.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -61,10 +30,7 @@ history:
     change.
 - version: 6
   date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A2 §7's use and A4 §8's model,
-    checked; the owner's U2 and the two-capacity fill. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

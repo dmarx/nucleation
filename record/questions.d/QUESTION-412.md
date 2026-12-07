@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
+  note: metadata
 tags:
 - social-science
 - philosophy-of-science

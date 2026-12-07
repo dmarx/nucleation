@@ -23,15 +23,6 @@ history:
     text-model rival is placed in the central tests (CLAIM-204),
     since CLAIM-129 concerns what factorizations of a relation family
     show.
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the lesson in general form recurred three times
-    in the exchange "Experimental Infrastructure Review" (T21–T23):
-    recovering a latent structure from data generated under its own
-    prior tests the inference, not the structure; the hLDA paper's
-    planted-tree recovery, read the same day, is cited as a published
-    instance. The claim is unchanged.
 - version: 4
   date: '2026-10-28'
   note: >-

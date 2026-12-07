@@ -1,6 +1,11 @@
 ---
 number: 1547
 status: Proposed
+status_note: >-
+  On 2026-11-29: No entry argues from it and the owner has not adopted
+  A's reading. It names no defeater, and no measure on the record
+  separates compassionate concern from instrumental concern in a person.
+  DISTINCTION-010, which is Proposed, is the nearest held distinction.
 formerly:
 - CLAIM-tmpa170k
 title: 'Self-compassion can be read as a regime of cross-level regulation'
@@ -87,11 +92,3 @@ relevant normative principles."
 
 That self-compassion as psychologists measure it is this regime; the
 reading is A's and no measure on the record tests it.
-
-## Note of 2026-11-29: what holds it back
-
-No entry argues from it and the owner has not adopted A's reading. It
-names no defeater, and no measure on the record separates
-compassionate concern from instrumental concern in a person.
-[DISTINCTION-010](../distinctions.d/DISTINCTION-010.md), which is Proposed, is the nearest held
-distinction.

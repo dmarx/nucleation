@@ -33,19 +33,9 @@ history:
     its three results, is stated in the body and filed as
     CASE-256. The paraphrase of CLAIM-671 follows that claim's
     retitling. The question stays Open.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    It keeps organizational-normativity second, because it refines
-    QUESTION-128, whose first line it is (ADR-085). No other change.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
+  note: note
 tags:
 - ethics
 - mereology
@@ -78,17 +68,11 @@ summary: >-
   CASE-256.
 ---
 <!-- inactive-ok-file: TERM-122 — filed from the exchange "Analyze technological civilization trap" (2026-11-13), Proposed -->
-<!-- inactive-ok-file: LIT-2531 LIT-2535 LIT-2519 — Unavailable; registered from the same exchange -->
 <!-- inactive-ok-file: THEORY-1822 THEORY-1821 — Proposed, filed 2026-11-12; the readings this note places -->
 <!-- inactive-ok-file: ARG-099 — filed 2026-11-12, Rejected -->
-<!-- inactive-ok-file: LIT-2543 LIT-2545 — Unfetched; registered from the same exchange -->
-<!-- inactive-ok-file: NOTE-1892 NOTE-1898 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: CLAIM-104 QUESTION-007 — Deferred; the set-aside authenticity line, cited for the direction it named -->
 <!-- inactive-ok-file: SYNTHESIS-023 — Proposed; the authenticity line's account, cited for what it leaves open -->
 <!-- inactive-ok-file: CLAIM-511 CLAIM-624 — Proposed; cited as the record's nearest entries, nothing here rests on them -->
-<!-- inactive-ok-file: LIT-1426 — Unavailable; Collins, Group Duties, cited by A12 -->
-<!-- inactive-ok-file: LIT-2246 — Deferred; Young, cited by A12 as registered and unread -->
-<!-- inactive-ok-file: LIT-2523 LIT-2538 — Deferred; filed from the same exchange, unread -->
 
 # QUESTION-460: Does an organized whole ground norms concerning its own constituent parts, and if it does, who bears the obligations those norms establish: the whole, where it is the kind of thing that can owe, or the agents and roles that maintain, control or benefit from the arrangement; and on what ground: that the parts constitute it, contribute to it, are vulnerable to it or are governed by it, its commitments to them, or its history with them?
 

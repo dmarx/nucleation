@@ -1,6 +1,22 @@
 ---
 number: 136
 status: Proposed
+status_note: >-
+  On 2026-10-29: The owner has not chosen between the strict and the
+  weak version, and the objections bite them differently. [CLAIM-134](CLAIM-134.md)
+  (Chakravartty's dilemma, through [THEORY-034](../theory.d/THEORY-034.md)) and [CLAIM-138](CLAIM-138.md) (the Newman
+  objection) are live, Proposed and unanswered. [CLAIM-132](CLAIM-132.md) is no longer
+  filed as an objection here: it denies only that the character analogy
+  supports this claim, which "Why character theory does not carry it"
+  already says. [THEORY-032](../theory.d/THEORY-032.md) moves from the grounds to `corroborated_by`
+  ([ADR-058](../decisions.d/ADR-058.md)), since the Yoneda lemma "is no help either way".
+
+  On 2026-10-30: Rechecked after [CLAIM-132](CLAIM-132.md)'s version 2 (2026-10-30),
+  which swaps the unread [LIT-893](../literature.d/LIT-893.md) for [LIT-329](../literature.d/LIT-329.md) in its grounds and adds a
+  derivation; its bearing here is unchanged. The wait is the same: the
+  owner has not chosen between the strict and the weak version, and
+  [CLAIM-134](CLAIM-134.md) (Chakravartty's dilemma) and [CLAIM-138](CLAIM-138.md) (the Newman
+  objection) are still live, Proposed and unanswered.
 formerly:
 - CLAIM-tmp8yo01
 title: 'Structural realism without primitive identity'
@@ -49,7 +65,6 @@ summary: >-
   plurality without differentiation (A194 §5, A198 §3, A203 §2). The owner
   has not chosen between the two versions.
 ---
-<!-- inactive-ok-file: LIT-1647 — the general frame (Proposed) and a registered, unread source (Deferred), cited as open -->
 <!-- inactive-ok-file: CLAIM-137 CLAIM-134 CLAIM-138 — Proposed; the companion thesis and the two objections to this one, all open -->
 
 # CLAIM-136: Structural realism without primitive identity
@@ -195,22 +210,3 @@ with objects emergent, and is not this claim's. The non-eliminative
 precedent in the same neighbourhood is Bohr on Faye and Jaksland's reading,
 whose relational properties are properties of real relata
 ([THEORY-1076](../theory.d/THEORY-1076.md)).
-
-## Note of 2026-10-29: what holds it back
-
-The owner has not chosen between the strict and the weak version, and the
-objections bite them differently. [CLAIM-134](CLAIM-134.md) (Chakravartty's dilemma, through
-[THEORY-034](../theory.d/THEORY-034.md)) and [CLAIM-138](CLAIM-138.md) (the Newman objection) are live, Proposed and
-unanswered. [CLAIM-132](CLAIM-132.md) is no longer filed as an objection here: it denies
-only that the character analogy supports this claim, which "Why character
-theory does not carry it" already says. [THEORY-032](../theory.d/THEORY-032.md) moves from the grounds
-to `corroborated_by` ([ADR-058](../decisions.d/ADR-058.md)), since the Yoneda lemma "is no help either
-way".
-
-## Note of 2026-10-30: what holds it back
-
-Rechecked after [CLAIM-132](CLAIM-132.md)'s version 2 (2026-10-30), which swaps the unread
-[LIT-893](../literature.d/LIT-893.md) for [LIT-329](../literature.d/LIT-329.md) in its grounds and adds a derivation; its bearing here
-is unchanged. The wait is the same: the owner has not chosen between the
-strict and the weak version, and [CLAIM-134](CLAIM-134.md) (Chakravartty's dilemma) and
-[CLAIM-138](CLAIM-138.md) (the Newman objection) are still live, Proposed and unanswered.

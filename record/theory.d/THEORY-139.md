@@ -45,11 +45,7 @@ history:
     claim is unchanged.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - social-ontology
 - agency
@@ -72,7 +68,6 @@ bears_on:
 - QUESTION-070
 ---
 <!-- inactive-ok-file: THEORY-536 — Proposed; the authors' replies and the realization-insensitivity account, named in Connections, not leaned on -->
-<!-- inactive-ok-file: LIT-742 — Unavailable, unread; Responsibility Incorporated, named as the paper the 2017 chapter restates -->
 
 # THEORY-139: Corporations can be responsible agents
 
@@ -141,17 +136,6 @@ judgments, it can give itself those means, so the excuse expires.
 - **The owner's essay.** It gives §7.1 a non-regressive ground for
   corporate endorsement, authorised avowal plus corrective procedure, and
   gives §8 an argued source for corporate normative competence.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the eleventh status review. Read in full ([NOTE-569](../notes.d/NOTE-569.md)). The
-record holds no case of a corporation whose avowed judgment departs from
-every mechanical aggregation of its members' views and which acts on it,
-the promote_when's first half. The objection that a corporation is not an
-agent at all, Velasquez's ([LIT-1429](../literature.d/LIT-1429.md), [LIT-1432](../literature.d/LIT-1432.md)), is registered and unread.
-[CASE-151](../cases.d/CASE-151.md) bears on the second half, but only once and in the record's
-reading. Firing members did not stop the conduct; after sanction the
-corporation abolished the sales goals and centralized risk.
 
 ## Note of 2026-11-22: Mulgan, read
 

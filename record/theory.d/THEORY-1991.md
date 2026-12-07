@@ -34,7 +34,6 @@ summary: >-
   violent groups track the control context, not the amount of violence.
   The wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2715 — Unavailable; the work this stands in for -->
 
 # THEORY-1991: High-control violence differs at equal severity
 

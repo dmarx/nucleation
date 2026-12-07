@@ -1,6 +1,25 @@
 ---
 number: 671
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. NOTE-423
+  and NOTE-426 read both sources in full, but neither result the
+  promote_when asks for is in the record. Dewar's derivation needs a
+  mean-field step and an unargued assumption on path counts, and does
+  not reach the far-from-equilibrium regime (THEORY-676, Active). No
+  system has had its degrees of freedom fixed before its steady state
+  was predicted and found. A split into what Kleidon proposes would free
+  nothing: THEORY-517, which presupposes it, also asks for a planetary
+  test that does not assume MEP.
+
+  On 2026-11-06: The Schlögl readings of 2026-10-31 (THEORY-1270,
+  Active) count against the principle: the more stable state can carry
+  the lower entropy production, and extremum principles hold only near
+  detailed balance or under "peculiar conditions". They do not refute
+  it, since a one-species model does not meet "enough internal degrees
+  of freedom" and THEORY-1270 says so itself, but they make the missing
+  definition of that condition the crux. Neither a far-from-equilibrium
+  derivation nor a prospective test is in the record.
 formerly:
 - THEORY-tmpxjvy1
 promote_when: >-
@@ -150,17 +169,6 @@ no new prediction checked against data ([NOTE-426](../notes.d/NOTE-426.md)).
   selection principle for steady states.
 - **Life and Gaia ([THEORY-517](THEORY-517.md))** takes this account as its premise.
 
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-423](../notes.d/NOTE-423.md) and [NOTE-426](../notes.d/NOTE-426.md) read
-both sources in full, but neither result the promote_when asks for is in
-the record. Dewar's derivation needs a mean-field step and an unargued
-assumption on path counts, and does not reach the far-from-equilibrium
-regime ([THEORY-676](THEORY-676.md), Active). No system has had its degrees of freedom
-fixed before its steady state was predicted and found. A split into what
-Kleidon proposes would free nothing: [THEORY-517](THEORY-517.md), which presupposes it,
-also asks for a planetary test that does not assume MEP.
-
 ## Note of 2026-10-31: counterevidence from the Schlögl model
 
 The readings of Vellela and Qian ([LIT-1890](../literature.d/LIT-1890.md)) and of Falasco and
@@ -172,7 +180,3 @@ production:
   balance or under "peculiar conditions".
 
 A status review should weigh this. Nothing here changes its status.
-
-## Note of 2026-11-06: what holds it back
-
-The Schlögl readings of 2026-10-31 ([THEORY-1270](THEORY-1270.md), Active) count against the principle: the more stable state can carry the lower entropy production, and extremum principles hold only near detailed balance or under "peculiar conditions". They do not refute it, since a one-species model does not meet "enough internal degrees of freedom" and [THEORY-1270](THEORY-1270.md) says so itself, but they make the missing definition of that condition the crux. Neither a far-from-equilibrium derivation nor a prospective test is in the record.

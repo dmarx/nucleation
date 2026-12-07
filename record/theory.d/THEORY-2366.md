@@ -42,7 +42,6 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3412 — Deferred or Proposed; the unread source and the held entries the expected account is read against -->
 
 # THEORY-2366: The child welfare system polices and separates Black and poor families under a protective mandate, and should be abolished
 

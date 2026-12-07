@@ -10,19 +10,6 @@ statement: >-
   and adding an intervention to a successful set can make it fail
 version: 3
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the twenty-sixth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings), under ADR-057's
-    four criteria. THEORY-1368 moves from grounds to corroborated_by
-    (ADR-058): the body cites Chen, Choi and Mahadevan as "A structural
-    instance", and the claim stands on THEORY-1418, Active, read in full
-    in NOTE-1571, which carries both findings on one pattern; "can" asks
-    no more. No objection is filed, and nothing in the record meets its
-    defeater: the supplement's energy model and noise were not read, and
-    nothing reports the failure disappearing. A duplicated "No status
-    changes." line removed.
 - version: 3
   date: '2026-11-23'
   note: >-

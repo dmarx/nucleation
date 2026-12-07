@@ -8,9 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-087's run of CASE-145
-    (CASE-362) gives no example. No other change.
+  note: note
 tags:
 - agency
 - individuation

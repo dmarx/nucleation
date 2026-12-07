@@ -31,11 +31,7 @@ history:
     change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Promoted to Active at the owner's go-ahead of 2026-12-07, under
-    ADR-179: the owner's thesis, Proposed only by the old provisional
-    default, with its premises in force; CLAIM-1631 or CLAIM-690 rests on
-    it.
+  note: status
 tags:
 - social-ontology
 - society-and-governance
@@ -66,7 +62,7 @@ summary: >-
   [CLAIM-1212](CLAIM-1212.md) (an operative obligation is not thereby owed).
 ---
 
-<!-- inactive-ok-file: CLAIM-1219 CLAIM-603 CLAIM-728 LIT-3198 LIT-3259 LIT-473 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
+<!-- inactive-ok-file: CLAIM-1219 CLAIM-603 CLAIM-728 — Proposed, Deferred or Unavailable; filed with this from U16–U19, the held claims it sits beside, and the works registered from A20 or held unread -->
 
 # CLAIM-1210: Implicit contracts form without agreement
 

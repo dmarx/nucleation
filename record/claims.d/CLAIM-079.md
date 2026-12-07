@@ -11,11 +11,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §1, §8
-    and §15 state its proposition, a system stable while losing its
-    capacity to reorganize. No other change.
+  note: metadata
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -46,7 +42,6 @@ complements:
 - CLAIM-612
 - CLAIM-625
 ---
-<!-- inactive-ok-file: NOTE-1562 — Skimmed; Freidlin and Wentzell's front matter, cited from the reading of 2026-11-04 as open -->
 
 # CLAIM-079: Stability does not entail viability
 

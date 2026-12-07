@@ -41,7 +41,7 @@ summary: >-
   The wording is the assistant's (Claude, in this session); adopting it is
   the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3434 CLAIM-1364 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1364 — Deferred, Proposed or Open; the unread source and the entries the expected account is read against -->
 
 # THEORY-2352: The automation of work is desirable and the automation of life beyond it a threat
 

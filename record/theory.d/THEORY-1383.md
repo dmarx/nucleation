@@ -33,7 +33,6 @@ summary: >-
 corroborates:
 - CLAIM-568
 ---
-<!-- inactive-ok-file: LIT-2108 — Unavailable and new; the original Obayashi et al. (2016) stand in for, cited as open -->
 
 # THEORY-1383: Saddle instability thins passive walker's basin
 

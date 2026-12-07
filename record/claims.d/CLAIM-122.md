@@ -10,15 +10,6 @@ statement: >-
   stay fixed
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A15–A17 re-derived the supervisory
-    test, this time cited, and gave it parameters, noise, a closure
-    statement and a 0.5-bit deficiency (CASE-125, CLAIM-407); A17
-    made it a Proposition without this claim's note of 2026-10-18. The claim
-    is unchanged.
 - version: 3
   date: '2026-10-30'
   note: >-

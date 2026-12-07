@@ -1,6 +1,13 @@
 ---
 number: 166
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its ground THEORY-560 is Proposed, and its own body
+  says it stays Proposed because everyday drive in a person is not
+  shown. No study in the record shows a change in a person's own
+  microbiome, rather than an added strain or a delivered metabolite,
+  originating a change in human hunger or affect, which is what its
+  defeated_if turns on.
 formerly:
 - CLAIM-tmpkdc9t
 title: 'Microbiome can drive behaviour; human data modest'
@@ -63,11 +70,7 @@ summary: >-
 bears_on:
 - QUESTION-033
 ---
-<!-- inactive-ok-file: NOTE-1767 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1773 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: NOTE-1738 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: LIT-2393 LIT-2459 — Deferred; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: THEORY-560 — Proposed; the account of the gut–brain evidence this claim relied on, added to its grounds -->
 <!-- ref::uses-file: TERM-045 — stated in "self, and which sense"; the body applies the term without naming it -->
 <!-- inactive-ok-file: THEORY-045 — Proposed; the felt-affect reading through which microbial influence reaches experience, untested -->
@@ -147,14 +150,6 @@ which led with "'Who drives' is not constant", was changed to state the
 microbiome part with the scope the evidence gives it; the second
 disjunct of its defeat condition, stable drive profiles over successive
 windows, is [CLAIM-316](CLAIM-316.md)'s.
-
-## Note of 2026-10-29: what holds it back
-
-Its ground [THEORY-560](../theory.d/THEORY-560.md) is Proposed, and its own body says it stays Proposed
-because everyday drive in a person is not shown. No study in the record
-shows a change in a person's own microbiome, rather than an added strain
-or a delivered metabolite, originating a change in human hunger or affect,
-which is what its defeated_if turns on.
 
 ## Note of 2026-11-12: the owner's gut-brain question, from "Medical Ethics and Media Enshitification"
 

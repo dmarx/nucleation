@@ -1,6 +1,16 @@
 ---
 number: 564
 status: Proposed
+status_note: >-
+  On 2026-10-29: Kept Proposed by the sixteenth status review. NOTE-485
+  read the paper in full, but the first clause, that a bounded
+  generative model can learn its own structure with no further
+  machinery, generalises past one toy domain of eight concepts and six
+  binary features under one symmetry-breaking initialisation. No larger
+  runs compared with a non-parametric learner are in the record.
+  Narrowing it to the toy runs would make it promotable on one study,
+  but would free nothing while CLAIM-337's other grounds, THEORY-662 and
+  THEORY-577, are Proposed.
 formerly:
 - THEORY-tmpk6k4p
 promote_when: >-
@@ -126,17 +136,6 @@ learned.
   posterior it is given.
 - The Raja et al. critique ([LIT-598](../literature.d/LIT-598.md)) bears on it: what the agent "learns" is
   bounded by slots and features the modeller supplied.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the sixteenth status review. [NOTE-485](../notes.d/NOTE-485.md) read the paper in
-full, but the first clause, that a bounded generative model can learn its
-own structure with no further machinery, generalises past one toy domain
-of eight concepts and six binary features under one symmetry-breaking
-initialisation. No larger runs compared with a non-parametric learner are
-in the record. Narrowing it to the toy runs would make it promotable on
-one study, but would free nothing while [CLAIM-337](../claims.d/CLAIM-337.md)'s other grounds,
-[THEORY-662](THEORY-662.md) and [THEORY-577](THEORY-577.md), are Proposed.
 
 ## Note of 2026-11-19: readings for the exchange "Topological protection explained"
 

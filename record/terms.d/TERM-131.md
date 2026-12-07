@@ -1,6 +1,12 @@
 ---
 number: 131
 status: Proposed
+status_note: >-
+  On 2026-11-23: The definition is not settled: a candidate version 3,
+  asking each claim that uses the term to say whether the retention it
+  means is localized or identified but distributed (the owner's proposal
+  of 2026-11-19, in this entry's note of that date), waits on the
+  owner's ruling. CLAIM-758 waits on it.
 formerly:
 - TERM-tmp1ix99
 title: 'learning'
@@ -155,14 +161,6 @@ which alters what one can later do and leaves the knowledge in the
 organization rather than in statable rules, corrigible through further
 education and misfits with the environment.
 
-## Note of 2026-11-23: what holds it back
-
-The definition is not settled: a candidate version 3, asking each claim that
-uses the term to say whether the retention it means is localized or
-identified but distributed (the owner's proposal of 2026-11-19, in this
-entry's note of that date), waits on the owner's ruling. [CLAIM-758](../claims.d/CLAIM-758.md) waits on
-it.
-
 ## Note of 2026-11-25: from the review of the manuscript governance-of-becoming, Part II
 
 Article 5's join J5.1 read inquiry as a way the inquirer learns, in this
@@ -175,7 +173,6 @@ The wording is the assistant's (Claude, in this session).
 
 ## Note of 2026-11-26: von Oswald et al. (2023), read
 
-
 Consistent with version 2. [LIT-3313](../literature.d/LIT-3313.md) ([NOTE-2426](../notes.d/NOTE-2426.md)) is a case where
 the same network learns on two horizons. Over a sequence, fast weights Φ
 change in activations: the model running in an episode learns over the
@@ -185,7 +182,6 @@ sequence, the network does not learn. Read over the episode, it does. The
 term's declared system and horizon decide which. No change to the term.
 
 ## Note of 2026-11-26: Veeriah et al. (2019), read
-
 
 Consistent. In [LIT-3295](../literature.d/LIT-3295.md) ([NOTE-2427](../notes.d/NOTE-2427.md)), the random-questions baseline
 is a clean counterfactual of the kind this term asks for: the same

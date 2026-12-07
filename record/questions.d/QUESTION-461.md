@@ -6,29 +6,9 @@ formerly:
 title: 'When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it?'
 version: 5
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Cameron (LIT-2707) read on 2026-11-16, NOTE-2022. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Liedo, van Grunsven and Marin (LIT-2683) read on 2026-11-16, NOTE-2011. No change of status or title.
 - version: 5
   date: '2026-11-17'
-  note: >-
-    A dated note: the exchange "Assess Depp Heard Abuse" gives a
-    candidate mechanism for the question's second branch, filed as a
-    claim, and a question that refines this one. No other change.
+  note: note
 tags:
 - society-and-governance
 - social-ontology
@@ -51,12 +31,10 @@ summary: >-
   Saint-Domingue ([CASE-257](../cases.d/CASE-257.md)) is its case.
 ---
 <!-- inactive-ok-file: CLAIM-1727 — Proposed, Rejected or new; entries this filing cites as open -->
-<!-- inactive-ok-file: LIT-2686 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 <!-- inactive-ok-file: CASE-261 — filed on 2026-11-13 from the remaining items of the exchange "Analyze technological civilization trap", Proposed -->
 <!-- inactive-ok-file: THEORY-1820 THEORY-1816 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: CLAIM-603 CLAIM-614 CLAIM-624 — Proposed; the record's nearest claims, cited with their standing -->
 <!-- inactive-ok-file: CASE-257 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2528 LIT-2516 LIT-2536 LIT-2522 — Deferred; filed from the same exchange, unread -->
 
 # QUESTION-461: When an organization comes to depend on the contributions of participants it subordinates, under what conditions does that dependence increase their effective authority over it, and under what conditions does the organization instead reproduce the arrangements that keep their indispensable contributions from becoming effective claims on it?
 

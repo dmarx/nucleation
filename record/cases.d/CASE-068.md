@@ -30,7 +30,6 @@ summary: >-
   by questionnaire, predicts the direction of the change. Documented
   chain evidence for evaluative stance; none for footing.
 ---
-<!-- inactive-ok-file: LIT-768 — Unavailable; Bartlett, unread here, named as the paradigm the studies follow and not leaned on -->
 
 # CASE-068: Risk messages passed down diffusion chains
 

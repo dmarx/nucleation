@@ -14,12 +14,6 @@ statement: >-
   suppression of a latent capacity are three things
 version: 4
 history:
-- version: 2
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 3
   date: '2026-12-02'
   note: >-
@@ -29,11 +23,7 @@ history:
     ADR-085. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: fictional
 kind: construction
 tags:
@@ -60,7 +50,6 @@ summary: >-
   numbers. A's caveat is kept: none of this says whether the control is
   coercive. The wording is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2234 — filed from the same exchange, Deferred -->
 
 # CASE-225: Forced Stuart–Landau oscillator
 

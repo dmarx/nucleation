@@ -13,10 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Merton read (NOTE-1409); the essay
-    supports reading the mechanism as working through others' treatment.
-    The case is unchanged.
+  note: note
 standing: fictional
 kind: thought-experiment
 tags:

@@ -44,10 +44,7 @@ history:
     fulfil" is the UN treaty bodies' later wording.
 - version: 5
   date: '2026-11-28'
-  note: >-
-    A dated note: A20 §12 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) reads the term's stages as the
-    places affective governance acts. No other change.
+  note: note
 tags:
 - society-and-governance
 - agency
@@ -193,7 +190,7 @@ The term covers recovery only. The record has no term for prevention; S_r is a c
 No status changes.
 
 ## Note of 2026-11-17: Shue's triad is avoidance, protection and aid
-<!-- inactive-ok-file: NOTE-2076 THEORY-1990 — new readings and theory of 2026-11-18, Proposed or Skimmed -->
+<!-- inactive-ok-file: THEORY-1990 — new readings and theory of 2026-11-18, Proposed or Skimmed -->
 
 Shue, Basic Rights, skimmed ([NOTE-2076](../notes.d/NOTE-2076.md), [THEORY-1990](../theory.d/THEORY-1990.md)): the term says "the duties to respect, protect and fulfil (Shue's Basic Rights, 1980, and the UN treaty bodies' usage)". That runs two triads together. Shue's, by the book's index, is "correlative duties (of avoidance, protection and aid)", with a "tripartite analysis" at pp. 54–55 and entries "duty to aid", "to avoid deprivation", "to protect rights"; "respect, protect and fulfil" is the treaty bodies' later wording. A suggested repair: "the duties to avoid depriving, to protect and to aid (Shue, Basic Rights, 1980), and the UN treaty bodies' later duties to respect, protect and fulfil". The SEP entry "Human Rights" ([NOTE-2042](../notes.d/NOTE-2042.md)) gives a third list, "respect, protection, facilitation, and provision". Chapter 2, where Shue argues the triad, is unread, so his own wording of each duty is unconfirmed. The term's content does not depend on the attribution. No status changes.
 

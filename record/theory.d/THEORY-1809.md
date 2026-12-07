@@ -17,11 +17,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 date: '2026-11-12'
@@ -40,7 +36,6 @@ summary: >-
   The central account of [LIT-2482](../literature.d/LIT-2482.md), skimmed in [NOTE-1842](../notes.d/NOTE-1842.md). Proposed
   until its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1842 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1809: IAD analyses rules-in-use at nested levels
 

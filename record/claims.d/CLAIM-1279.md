@@ -14,11 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -62,7 +58,7 @@ summary: >-
   adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: CLAIM-942 LIT-493 — Proposed or Unavailable; the term this is stated in, the held claim on predicates, the stabilization claim filed with this, and Bicchieri's book -->
+<!-- inactive-ok-file: CLAIM-942 — Proposed or Unavailable; the term this is stated in, the held claim on predicates, the stabilization claim filed with this, and Bicchieri's book -->
 
 # CLAIM-1279: Norm, not prediction, when deviation is corrected
 

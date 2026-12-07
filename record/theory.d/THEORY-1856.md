@@ -29,7 +29,6 @@ summary: >-
   stand-in for the stance of The AI Mirror ([LIT-2591](../literature.d/LIT-2591.md)), not for its
   deskilling thesis.
 ---
-<!-- inactive-ok-file: LIT-2591 until 2027-05-13 — Unavailable; the book this essay partly stands in for -->
 
 # THEORY-1856: Superhuman AI is an ideology devaluing agency
 

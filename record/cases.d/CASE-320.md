@@ -53,7 +53,6 @@ summary: >-
   it is the owner's call.
 ---
 <!-- inactive-ok-file: LIT-005 LIT-049 — Proposed; the measures computed here, and the reading whose promote_when the result bears on -->
-<!-- inactive-ok-file: LIT-1940 — Deferred; Black et al.'s own model, named as not reproduced -->
 <!-- inactive-ok-file: CLAIM-884 — new, filed with this case -->
 
 # CASE-320: Bourrat's individuality measures computed

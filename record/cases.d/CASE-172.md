@@ -11,12 +11,6 @@ statement: >-
   organization and scientific capacity could be restored, or not, separately
 version: 3
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Jasanoff and Fiss read, and Herd and
-    Moynihan's introduction (NOTE-1357, NOTE-1364,
-    NOTE-1382). The case is unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-
@@ -52,7 +46,6 @@ draws_on:
 
 <!-- inactive-ok-file: CLAIM-1927 CLAIM-1912 — new, filed from the exchange "Contemporary Advertising Ecosystem" -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; the decision this entry's draws_on first applies and the readings it draws on, cited as open; nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1609 — Deferred; its introduction read on 2026-10-29 and cited in the note of that date for that part, nothing here rests on it -->
 
 # CASE-172: US federal science cuts, 2025–2026
 

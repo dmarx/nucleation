@@ -1,6 +1,12 @@
 ---
 number: 505
 status: Proposed
+status_note: >-
+  On 2026-10-30: No reading measures where the effort released by
+  positive affect goes relative to an ordering of the system's states:
+  Fulford et al. measured no other goal, and Thürmer et al. and Orehek
+  et al. had two goals set by the experimenter, not an ordering the
+  participants' own conflicts reveal.
 formerly:
 - CLAIM-tmpv9vjj
 title: 'Lowered priority need not weaken the ordering'
@@ -41,7 +47,6 @@ summary: >-
   priorities among goals, satisficing across them, which the prevailing
   ordering may itself direct.
 ---
-<!-- inactive-ok-file: LIT-1445 — Unfetched, unread; Carver 2003, read through Fulford et al.'s restatement -->
 <!-- inactive-ok-file: CLAIM-468 CLAIM-440 — Proposed; the objection this answers and the account it bears on, cited as open -->
 <!-- ref::uses-file: TERM-076 — the "valence" and the "prevailing ordering" of "the system's own states by their bearing on its maintenance", whose hold the claim separates from one goal's priority, are TERM-076's goal-conduciveness valence and its potential -->
 
@@ -78,10 +83,3 @@ ordering loses its hold is a further fact, and [CLAIM-468](CLAIM-468.md) needs i
   all, with habit taking over, and this claim says nothing against it.
 - **That the prevailing ordering does direct the shift.** It says only
   that it may, and that nothing read rules it out.
-
-## Note of 2026-10-30: what holds it back
-
-No reading measures where the effort released by positive affect goes
-relative to an ordering of the system's states: Fulford et al. measured no
-other goal, and Thürmer et al. and Orehek et al. had two goals set by the
-experimenter, not an ordering the participants' own conflicts reveal.

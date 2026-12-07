@@ -29,11 +29,7 @@ history:
     ADR-085. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - society-and-governance
 - emotion-and-affect
@@ -60,7 +56,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-1343 — not in force; named in the line-hygiene history note as relation targets -->
 
-<!-- inactive-ok-file: LIT-3218 — Proposed, Deferred or new; filed or registered with the exchange 'Memes, Contracts, and Systemic Normativity', cited whatever their standing -->
 
 # CLAIM-1211: Emergency regimes are cheaper to enter than leave
 

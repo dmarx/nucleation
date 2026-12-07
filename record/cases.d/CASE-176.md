@@ -14,10 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Cover and Fiss read (NOTE-1384,
-    NOTE-1364); Cover's account of judicial words becoming deeds
-    through others fits the case closely. The case is unchanged.
+  note: note
 standing: documented
 kind: specimen
 tags:

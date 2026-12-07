@@ -6,20 +6,9 @@ formerly:
 title: 'Prove a projection perturbation bound for the coarse-graining claim, reading the biorthogonal diffusion wavelets first'
 version: 3
 history:
-- version: 2
-  date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added: the lead run of that date. The 2005
-    biorthogonal report is Unfetched and its neighbour was read; the
-    bound is proved for any T with norm at most one and filed as a
-    Proposed claim, with a numerical check. The lead's status and stage
-    are unchanged.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium
@@ -39,7 +28,7 @@ advances:
 summary: >-
   Named in [NOTE-984](../notes.d/NOTE-984.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-3195 NOTE-2414 THEORY-2306 — new and Unfetched, filed by the lead run of 2026-11-23 and cited in the note of that date -->
+<!-- inactive-ok-file: THEORY-2306 — new and Unfetched, filed by the lead run of 2026-11-23 and cited in the note of that date -->
 
 # LEAD-192: Prove a projection perturbation bound for the coarse-graining claim, reading the biorthogonal diffusion wavelets first
 

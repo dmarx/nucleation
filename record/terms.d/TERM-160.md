@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-25'
-  note: >-
-    Active at the owner's ruling of 2026-11-25, "keep TERM-092 and add the
-    joint term beside it for now": alternative (b) is adopted. TERM-092
-    keeps its name and sense as the askable set, and this term names the
-    joint object beside it. The definition is unchanged.
+  note: status
 complements:
 - TERM-092
 - TERM-095

@@ -17,11 +17,7 @@ history:
     gets a code the second time it turns up.
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: an observation of dictionary-relativity from
-    Marks et al., registered and read on 2026-10-27, where the
-    dictionary's training data decided whether the features of
-    interest came out separate. The question is unchanged.
+  note: note
 tags:
 - representation-learning
 - causality

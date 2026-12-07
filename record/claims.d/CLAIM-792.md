@@ -13,28 +13,9 @@ statement: >-
   judgment about revision
 version: 4
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U7–A13: A13 §7
-    reads the record as a counterexample to the claim that
-    externalizing capabilities disempowers; this claim is half of
-    what that reading needs. The claim is unchanged.
-- version: 3
-  date: '2026-12-02'
-  note: >-
-    Carries realizability as well, at ADR-085: it bears on QUESTION-388,
-    whose first line is realizability, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: empirical
 defeated_if: >-

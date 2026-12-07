@@ -26,14 +26,9 @@ statement: >-
   perceive, understand and appreciate the world as we do
 version: 3
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Zeiser (LIT-2666) read on 2026-11-16, NOTE-2007. No change of status or title.
 - version: 3
   date: '2026-11-16'
-  note: >-
-    A dated note added: Smith (LIT-2658) read on 2026-11-16, NOTE-2008. No change of status or title.
+  note: note
 tags:
 - free-will
 - moral-psychology
@@ -52,7 +47,6 @@ summary: >-
 answers:
 - QUESTION-068
 ---
-<!-- inactive-ok-file: LIT-685 LIT-684 — Unavailable, unread; Wolf's book and Fischer and Ravizza's book, named as unread, nothing is quoted from them -->
 <!-- inactive-ok-file: THEORY-122 THEORY-118 — Proposed; Wolf's Reason View, her asymmetry and Fischer and Ravizza's account, named for how this account bears on them -->
 
 # THEORY-147: Attributability and accountability are independent

@@ -1,6 +1,15 @@
 ---
 number: 72
 status: Proposed
+status_note: >-
+  On 2026-10-30: The two analyses the promote_when asks for are undone:
+  no canonical dissipative structure has been analysed under Definitions
+  1–4 of LIT-582, and no protocell model shown to realise closure under
+  them. Mossio and Bich (NOTE-1443) answer the promote_when's question
+  about the authors' view, folding the division of labour into closure,
+  but deny dissipative structures closure without analysing one;
+  Biological Autonomy's chapters 1 and 3 (LIT-536) are unread beyond the
+  Introduction (NOTE-1437).
 formerly:
 - THEORY-tmpm2o1r
 promote_when: >-
@@ -105,7 +114,6 @@ bounds:
 - CLAIM-273
 ---
 <!-- inactive-ok-file: THEORY-2220 — Proposed; the readings of the two stand-ins, 2026-11-22 -->
-<!-- inactive-ok-file: LIT-536 LIT-529 — Unfetched or Unavailable; Biological Autonomy (Unfetched for its chapters; the Introduction is read in NOTE-1437), Deacon and Nicolis & Prigogine are named as the unread works that would bear on this, not leaned on -->
 <!-- inactive-ok-file: THEORY-071 — Proposed; the bearing of this account on them is stated, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-658 — Proposed; Nahas and Sachs's reply, cited in the note of 2026-12-05 -->
 
@@ -279,16 +287,6 @@ record's interpretation.
 - **"What Lives?" ([LIT-211](../literature.d/LIT-211.md), [NOTE-109](../notes.d/NOTE-109.md)).** Its "Dissipative
   Self-Organizing Systems" and "Cognitive Autonomy" clusters map onto the
   two sides of this line, and this account says what separates them.
-
-## Note of 2026-10-30: what holds it back
-
-The two analyses the promote_when asks for are undone: no canonical
-dissipative structure has been analysed under Definitions 1–4 of [LIT-582](../literature.d/LIT-582.md),
-and no protocell model shown to realise closure under them. Mossio and
-Bich ([NOTE-1443](../notes.d/NOTE-1443.md)) answer the promote_when's question about the authors'
-view, folding the division of labour into closure, but deny dissipative
-structures closure without analysing one; Biological Autonomy's chapters 1
-and 3 ([LIT-536](../literature.d/LIT-536.md)) are unread beyond the Introduction ([NOTE-1437](../notes.d/NOTE-1437.md)).
 
 ## Note of 2026-11-22: Mossio and Moreno (2010) and Bich, Mossio, Ruiz-Mirazo and Moreno (2016), read
 

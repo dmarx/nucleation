@@ -102,10 +102,6 @@ Gopalan et al. (2009), [LIT-2114](../literature.d/LIT-2114.md), read in [NOTE-15
 - That navigation is always harder than finding: for positive 1-in-3 SAT
   it is easier.
 
-## Note of 2026-11-06: what holds it back
-
-Both sources are Skimmed ([NOTE-1584](../notes.d/NOTE-1584.md), [NOTE-1613](../notes.d/NOTE-1613.md)). The hard side of the dichotomy, the faithful-expressibility proof and the PSPACE-hardness and exponential-diameter constructions of Gopalan et al. §§3.2–3.3, was read only in outline, and the corrected boundary rests on Schwerdtfeger's §3 with the rest of his §3.2 and his §4 unread. The missing result is a full reading of those sections; the SIAM comparison is owed only if that version differs in a statement, and [NOTE-1584](../notes.d/NOTE-1584.md) names only a change of term.
-
 ## Note of 2026-11-06: Claude, read
 
 Both sources are now read in full ([NOTE-1584](../notes.d/NOTE-1584.md), [NOTE-1613](../notes.d/NOTE-1613.md)), so the hold-back of the note above is met. The hard side's proofs, Lemmas 3.4 to 3.7, were read; the Turing-machine reduction was checked for the functional-graph argument, and Lemma 3.7's path was rebuilt by script (scratch/formal/gopalan_schwerdtfeger_checks.py). Promoted under [ADR-065](../decisions.d/ADR-065.md). Whether a navigation dichotomy holds beyond Boolean single-flip languages stays with [QUESTION-376](../questions.d/QUESTION-376.md).

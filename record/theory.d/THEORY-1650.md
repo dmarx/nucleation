@@ -33,7 +33,6 @@ summary: >-
   adopts, but a mereology chosen to fit a commitment is then no independent
   evidence for it.
 ---
-<!-- inactive-ok-file: LIT-2409 — Unavailable; filed from the same exchange -->
 
 # THEORY-1650: Mereology fit to a norm can't support it
 

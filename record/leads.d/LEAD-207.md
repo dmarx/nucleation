@@ -18,13 +18,7 @@ history:
     (App. H), since an unsettled sampler underestimates.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): untried, since the record's reading finds no one
-    has done this study: LEAD-207, on Hoogland et al.: "the
-    separation this lead proposes ... is not made there"; on Lee et
-    al.: "CLAIM-828's order by dependency stays untested". No other
-    change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: medium

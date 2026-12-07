@@ -18,11 +18,6 @@ statement: >-
   past authority
 version: 4
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the response geometry of the mixture, filed as
-    CASE-159. The claim is unchanged.
 - version: 3
   date: '2026-11-06'
   note: >-

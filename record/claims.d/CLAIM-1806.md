@@ -41,7 +41,7 @@ summary: >-
 complements:
 - CLAIM-1423
 ---
-<!-- inactive-ok-file: CLAIM-1036 CLAIM-1786 LIT-3287 LIT-3304 THEORY-2317 THEORY-2460 — Proposed, Rejected or new; entries this filing cites as open -->
+<!-- inactive-ok-file: CLAIM-1036 CLAIM-1786 THEORY-2317 THEORY-2460 — Proposed, Rejected or new; entries this filing cites as open -->
 
 # CLAIM-1806: The paradox of aspiration loosens if developmental agency is governing the conditions of becoming rather than specifying the completed state
 

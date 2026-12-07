@@ -34,7 +34,7 @@ summary: >-
   from inheritance, for a non-traumatic exposure. Filed Proposed; the
   reading is the lead run's.
 ---
-<!-- inactive-ok-file: CLAIM-1017 NOTE-2370 — filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: CLAIM-1017 — filed by the lead run of 2026-11-23 -->
 
 # THEORY-2280: Parent depression transmits environmentally
 

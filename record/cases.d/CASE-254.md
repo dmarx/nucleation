@@ -39,7 +39,6 @@ summary: >-
   after the owner's U21, named model-based diagnosis as its prior art. Not
   run. The design is A's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2316 — Deferred; registered from the same exchange, not read -->
 <!-- inactive-ok-file: THEORY-1724 THEORY-1741 THEORY-1761 THEORY-1778 THEORY-1796 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-254: One surface failure, several hidden causes

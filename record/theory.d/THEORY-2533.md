@@ -41,7 +41,7 @@ summary: >-
   (the owner, 2026-12-02). The wording is the assistant's (Claude, in
   this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3585 CLAIM-1721 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
+<!-- inactive-ok-file: CLAIM-1721 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2533: Adaptive gradient methods can converge to solutions that generalize worse than those of gradient descent
 

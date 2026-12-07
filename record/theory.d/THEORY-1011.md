@@ -32,15 +32,6 @@ history:
     full, as the hypothesis the paper draws from what it measured
     (THEORY-998). The record already holds the argument that the
     edits do not establish it (LIT-968).
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: Hase et al. (2023), registered and read on
-    2026-10-27 as LIT-1578, meet this entry's own refutation
-    clause for its localization part; the conjecture that any middle
-    layer could store a fact is not refuted. Geva et al. and MEMIT,
-    also now held, are placed. Status and title unchanged; the
-    disposition is left for the owner.
 - version: 3
   date: '2026-10-27'
   note: >-

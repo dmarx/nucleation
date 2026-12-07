@@ -6,17 +6,9 @@ formerly:
 title: 'Run the imagined owner: a case with cause and report recorded apart, in which a unified self-model misdescribes who controls what'
 version: 3
 history:
-- version: 2
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: the build was carried out (CASE-376,
-    finding CLAIM-971). The status and stage are left for the owner.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: specified
 delegation: human
 urgency: medium

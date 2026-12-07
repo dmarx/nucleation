@@ -13,27 +13,9 @@ statement: >-
   keeps the separation of a learning and a suppressing organization
 version: 3
 history:
-- version: 2
-  date: '2026-11-24'
-  note: >-
-    Promoted to Active at the owner's word of 2026-11-24 ("handle the
-    fixes for the twelve ... use your best judgement", under the
-    dialectic regime; ADR-057). Its stated fix was that TERM-165 go
-    first: TERM-165 is adopted in this pass, its ground THEORY-247 is
-    Active, no objection targets it, and nothing meets its defeated_if.
-    The construction's script was not kept, so a session other than the
-    filer's reconstructed it from the entry as
-    scratch/formal/response_kernel_bisimulation_check.py and ran it with
-    python3 -I: the table reproduces (s, t: 0, 1, 0; u, v: 0, 1, 5.4). A
-    counter: its concession is written on CLAIM-1156 in the same pass
-    (ADR-059).
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries realizability as well, at ADR-085: it bears on QUESTION-384,
-    whose first line is realizability, so it takes part in that line's
-    argument. Applied in the ADR-085 sweep of 2026-12-02, which brought
-    the record into line with the rule. No other change.
+  note: metadata
 role: counter
 warrant: demonstrated
 defeated_if: >-

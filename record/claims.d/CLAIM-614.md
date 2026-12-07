@@ -1,6 +1,14 @@
 ---
 number: 614
 status: Proposed
+status_note: >-
+  On 2026-11-18: The body states the thesis as the owner's
+  presupposition and gives no argument that reproducing the projections
+  wrongs those affected beyond the harm's continuation, which is the
+  defeat condition's first clause; it says itself that "the parts are on
+  the record; the wrong is not". What the wrong is, and so whether it is
+  distinct from the harm, is QUESTION-441, and A's answer, CLAIM-624, is
+  Proposed.
 formerly:
 - CLAIM-tmpagkxi
 title: 'Reproducing non-legibility is a further wrong'
@@ -29,14 +37,6 @@ history:
     reading, not the owner's, and it had been cited as the owner's
     position. The owner's U27 does not settle it, so the clause now
     leaves it open.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -53,8 +53,7 @@ history:
     2026-11-11 (seventh round). No other change.
 - version: 6
   date: '2026-11-16'
-  note: >-
-    A dated note added: Parra Jounou and Tronto (LIT-2709) read on 2026-11-16, NOTE-2027. No change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -108,7 +107,6 @@ summary: >-
   answers are [CLAIM-624](CLAIM-624.md) and [CLAIM-619](CLAIM-619.md), which are A's and not
   the owner's.
 ---
-<!-- inactive-ok-file: LIT-2532 — Unfetched; registered from the same exchange -->
 <!-- inactive-ok-file: CASE-257 — filed from the exchange of 2026-11-12, Proposed -->
 <!-- inactive-ok-file: CLAIM-620 CLAIM-624 — filed from the same exchange, Proposed; the synthesis this complements and A's answers -->
 
@@ -248,15 +246,6 @@ The same passage is a non-legibility produced by position: privilege that keeps 
 by others out of view. The claim's organization reproduces the projections that hide its harm;
 Tronto's privileged hold a "delusion" that moderates "fellow feeling ... into a distant and
 philosophical compassion" (p. 278). Relation: none.
-
-## Note of 2026-11-18: what holds it back
-
-The body states the thesis as the owner's presupposition and gives no
-argument that reproducing the projections wrongs those affected beyond the
-harm's continuation, which is the defeat condition's first clause; it says
-itself that "the parts are on the record; the wrong is not". What the wrong
-is, and so whether it is distinct from the harm, is [QUESTION-441](../questions.d/QUESTION-441.md), and A's
-answer, [CLAIM-624](CLAIM-624.md), is Proposed.
 
 ## Note of 2026-11-22: an argument for the wrong apart from the harm, for [LEAD-097](../leads.d/LEAD-097.md)
 <!-- inactive-ok-block: CLAIM-1184 — new or Proposed; filed for LEAD-097, and the held form of the wrong it argues from -->

@@ -20,17 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Promoted by the twenty-fifth status review (ADR-057), at the
-    status review's ruling (the owner delegated these rulings).
-    THEORY-1294 moves from grounds to corroborated_by (ADR-058): the
-    body cites No De-Coupling as one route to a synchronic
-    constitutive inference, and the claim's own directive says nothing
-    here rests on it; the underdetermination is THEORY-1288's and the
-    other route THEORY-1293's, both Active. CLAIM-480, THEORY-1288,
-    THEORY-1293 and CASE-189 are Active. No objection is on file, and
-    nothing in the record meets the defeat condition. The claim is
-    unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -80,7 +70,7 @@ summary: >-
   or that the record's organizations have constituents in the mechanists'
   sense.
 ---
-<!-- inactive-ok-file: CASE-163 THEORY-1294 LIT-1925 — Proposed, Open or Unfetched; neighbours and readings cited as open, nothing here rests on them -->
+<!-- inactive-ok-file: CASE-163 THEORY-1294 — Proposed, Open or Unfetched; neighbours and readings cited as open, nothing here rests on them -->
 
 # CLAIM-528: Interventions show production, not constitution
 

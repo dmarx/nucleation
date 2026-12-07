@@ -19,10 +19,7 @@ history:
     the domain of AI decision support.
 - version: 4
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 08. No other
-    change.
+  note: metadata
 role: disclaimed
 warrant: interpretive
 tags:
@@ -42,7 +39,7 @@ summary: >-
   ownership." What the authenticity line tried to supply, the paper now
   disclaims; [QUESTION-011](../questions.d/QUESTION-011.md) holds the question.
 ---
-<!-- inactive-ok-file: LIT-1985 THEORY-316 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
+<!-- inactive-ok-file: THEORY-316 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 <!-- inactive-ok-file: QUESTION-011 — Deferred; set aside, and cited to say what was set aside with it -->
 
 # CLAIM-022: Efficacy does not settle whose the will is

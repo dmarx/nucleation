@@ -11,18 +11,6 @@ statement: >-
   not a property of any one of them
 version: 4
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Promoted by the sixteenth status review (ADR-057), at the status
-    review's ruling (the owner delegated these rulings). Its term
-    TERM-055 and its ground THEORY-346 are Active, it has no
-    objection, and nothing in the record meets its defeat condition.
-    THEORY-351 moves from grounds to corroborated_by (ADR-058): the
-    claim is A17's, argued from CASE-085, and its note of 2026-10-15
-    cites Hutchins's cockpit as the closest case the record holds, a
-    stylized task analysis with no measurements. The claim is
-    unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -35,12 +23,7 @@ history:
     different": evidence that the two come apart. No other change.
 - version: 4
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, version 5, which
-    applies a summary's proposals to held entries as to Proposed ones):
-    carries readiness as well, as proposed in the black-sheep sections
-    of the line summaries, rechecked and checked against ADR-085. No
-    other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -77,8 +60,6 @@ bears_on:
 - QUESTION-101
 - QUESTION-097
 ---
-<!-- inactive-ok-file: LIT-2105 LIT-2098 LIT-2075 — Unavailable; the unread originals of the location-model readings of 2026-11-04, cited as open -->
-<!-- inactive-ok-file: LIT-1060 LIT-1065 — Unavailable; held without a reading, cited for what they would be read for, not leaned on -->
 <!-- inactive-ok-file: CASE-201 — Proposed or new; entries of 2026-11-05 from the pasted synthesis on constraint architectures, cited as open -->
 
 # CLAIM-296: Deployability is a relation, not a property

@@ -39,7 +39,6 @@ summary: >-
   assistant in the exchange "Rich Get Richer Power Laws", A7 and A8);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3035 — Proposed, Deferred or new; the readings of 2026-11-22 and the entries they bear on -->
 <!-- inactive-ok-file: CLAIM-840 CLAIM-829 — Proposed or new; the case and claims filed with this one from the same exchange -->
 
 # CLAIM-832: With τ < 2 the typical event misleads

@@ -34,7 +34,6 @@ summary: >-
   calcium oscillations, shaped by mechanical forces, coordinate cells across
   a tissue.
 ---
-<!-- inactive-ok-file: NOTE-1772 — Skimmed; the reading filed from the same exchange -->
 
 # THEORY-1670: Ion channels regulate development; how is unclear
 

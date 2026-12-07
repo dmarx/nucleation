@@ -6,22 +6,6 @@ formerly:
 title: 'Can a party''s ability to activate another''s genuine moral obligations constitute control over the terms of that other''s dependence, so that the moral cost of withdrawal does what a contractual or material barrier to exit does, and if so, what separates it from ordinary reliance on someone''s conscientiousness?'
 version: 7
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Freyd (LIT-2680) read on 2026-11-16, NOTE-2012. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Tessman (LIT-2702) read on 2026-11-16, NOTE-2002. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Keller (LIT-2670) read on 2026-11-16, NOTE-2005. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    Moves from organizational-normativity to dependence-and-domination at the split of organizational-normativity (ADR-100, #506, merged 2026-11-16): the entry is about control over the terms of a dependence. No relation supplies organizational-normativity to it (ADR-085). No other change.
 - version: 6
   date: '2026-11-18'
   note: >-
@@ -147,7 +131,6 @@ and ordinary reliance on conscientiousness is that the act is wrongful, which he
 the question's second half stays open. Relation: bears_on ([THEORY-1917](../theory.d/THEORY-1917.md)).
 
 ## Note of 2026-11-17: Keller read: for fiduciaries, activating obligations weakens their hand in bargaining
-<!-- inactive-ok-file: LIT-2682 LIT-2692 — new, Unfetched or Unavailable; the reading filed on 2026-11-18 and the works not reached -->
 
 Keller 2016, read ([NOTE-2005](../notes.d/NOTE-2005.md), [THEORY-1917](../theory.d/THEORY-1917.md), bears_on). Evidence toward yes, for fiduciaries. Whoever can influence a fiduciary's circumstances "will be able to influence the facts about what special obligations you have" (p. 22), and the exposure makes it "more difficult, morally, to keep control over her time and energy, and to bargain for better conditions at work" (p. 26). His teachers case uses the moral cost of withdrawal as leverage in bargaining over pay and conditions: their "sense of obligation to their students ... will make it very difficult for them to exercise" the right to strike (p. 24). That is the question's moral cost of withdrawing doing the work of control over exit. Keller does not frame it as dependence, and his cases are deliberate.
 

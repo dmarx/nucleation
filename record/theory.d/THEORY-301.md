@@ -13,19 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-10-19'
-  note: >-
-    Promoted from Proposed to Active at the owner's direction, carrying out
-    the promotion audit's decision (record/promotion-audit/decisions/THEORY-301.yaml,
-    batch 013). The promote_when asked for a second close reading of
-    App. A.1: Lemma 1, the partial-trace monotonicity and the
-    Powers–Størmer step. It is met instead by a direct derivation of
-    eqs. 25–26 for real matrices, written out below and in the decision
-    file, which also re-derives Cor. 1 so that nothing here rests on
-    THEORY-008. The owner's rule of 2026-10-19 (ADR-047): a checked
-    step-by-step re-derivation recorded in the decision file meets a
-    promote_when that asks for a proof the record does not hold, and the
-    THEORY is promoted. The promote_when is removed. The claim is
-    unchanged.
+  note: status
 tags:
 - representation-learning
 - mathematics

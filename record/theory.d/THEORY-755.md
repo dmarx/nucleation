@@ -28,11 +28,7 @@ history:
     Connections gain strong lumpability (THEORY-822, from the reading of Rosas et al.). The account is unchanged.
 - version: 3
   date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the reading of Rubenstein et al.
-    (NOTE-1037): the same column condition is their criterion for
-    averaging linear variables to be an exact causal transformation. The
-    account is unchanged.
+  note: note
 tags:
 - complex-systems
 - mathematics

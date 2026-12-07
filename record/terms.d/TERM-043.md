@@ -9,15 +9,6 @@ statement: >-
   component
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the readings of that day of the
-    causal-abstraction papers: D_causal is a graded form of Rubenstein et
-    al.'s exact transformation and is zero for the hidden governance bit,
-    so the governance-response profile filed the same day is not this
-    component with the identity correspondence. The definition is
-    unchanged.
 - version: 3
   date: '2026-11-12'
   note: >-

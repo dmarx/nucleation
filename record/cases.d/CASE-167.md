@@ -10,10 +10,6 @@ statement: >-
   host-encoded proteins, reclassified as an early-stage organelle in 2024
 version: 5
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Note of 2026-10-27 (batch 2) added from the reading of LIT-1560.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -29,11 +25,7 @@ history:
     other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 standing: documented
 kind: specimen
 tags:
@@ -51,8 +43,6 @@ bears_on:
 draws_on:
 - THEORY-1100
 ---
-<!-- inactive-ok-file: NOTE-1738 — Skimmed; the reading filed from the same exchange -->
-<!-- inactive-ok-file: LIT-1562 — Deferred; the unread works that report the case, provenance only (ADR-051) -->
 
 # CASE-167: The nitroplast (UCYN-A)
 

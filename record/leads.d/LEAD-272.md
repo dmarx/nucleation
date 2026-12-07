@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium
@@ -40,7 +37,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: LIT-3244 LIT-3211 — Proposed, Deferred or new; the claims this lead tests, the design it extends and the works it is set against -->
 
 # LEAD-272: Test whether one intervention on an independently measured constraint, the concern-relative significance of a domain or the provenance of selected evidence, moves several named bias measures together with the information held fixed, against noisy-processing and resource-rational accounts of their co-variation
 

@@ -39,7 +39,6 @@ summary: >-
   extension is [THEORY-156](THEORY-156.md), still Proposed. A qualitative order: most pairs
   are incomparable, and it says nothing about how far apart they are.
 ---
-<!-- inactive-ok-file: LIT-778 — Unavailable; named as where the quantitative question lives, not read -->
 
 # THEORY-717: More informative iff reproducible by garbling
 

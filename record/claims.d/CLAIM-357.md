@@ -25,11 +25,6 @@ history:
     requirement is met. None of them establishes thwarting or a governance
     cause; governance-induced frustration is narrowed to shortfall the
     allocation of influence is shown to cause.
-- version: 3
-  date: '2026-10-25'
-  note: >-
-    A dated note added: Blackwell approachability as the repeated version of
-    the worst residual, and the cost of averaging. The claim is unchanged.
 - version: 4
   date: '2026-10-25'
   note: >-
@@ -75,12 +70,6 @@ history:
     governance assigns", and its body: "Whether they coincide is
     QUESTION-126." The question reads it as "governance-induced
     frustration seen from the weights". No other change.
-- version: 8
-  date: '2026-11-22'
-  note: >-
-    A dated note: an industrial reading of the three cases, with a looser
-    gloss of the third, from the exchange 'Explain First Contact RL'
-    (2026-11-22). No other change.
 - version: 9
   date: '2026-11-23'
   note: >-

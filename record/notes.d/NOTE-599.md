@@ -33,7 +33,6 @@ summary: >-
   fitness has the same equilibrium.
 ---
 
-<!-- inactive-ok-file: LIT-768 — Unavailable, no lawful full text; named as the ancestor of the method, not leaned on -->
 
 # NOTE-599: Language Evolution by Iterated Learning With Bayesian Agents
 

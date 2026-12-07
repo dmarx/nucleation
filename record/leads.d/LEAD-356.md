@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: medium
@@ -32,8 +29,7 @@ summary: >-
   learning the owner pasted on 2026-12-04: "It may be possible to train or
   evaluate reasoning models on whether they can anticipate the
   developmental value of generating an intermediate thinking span." Held
-  to the across-problem scope that Russell and Wefald defer (THEORY-
-  tmpai69u), since within one problem their value of computation already
+  to the across-problem scope that Russell and Wefald defer ([THEORY-2432](../theory.d/THEORY-2432.md)), since within one problem their value of computation already
   counts enabling steps. The wording is A's; adopting it is the owner's
   call.
 ---

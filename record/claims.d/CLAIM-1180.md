@@ -39,14 +39,7 @@ history:
     run by a session other than the filer's (section The check).
 - version: 3
   date: '2026-11-24'
-  note: >-
-    Promoted to Active at the same word (ADR-057): its premises
-    CLAIM-571, CLAIM-577 and CLAIM-1099 are Active (CLAIM-1099 promoted
-    in this pass), no objection targets it, nothing meets its
-    defeated_if, and the derivation was re-derived step by step and its
-    check rerun by a session other than the filer's (ADR-047: a checked
-    step-by-step re-derivation meets a request for a proof). CASE-397,
-    promoted in this pass, reports its discriminating prediction.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

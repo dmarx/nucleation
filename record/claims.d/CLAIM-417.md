@@ -1,6 +1,26 @@
 ---
 number: 417
 status: Proposed
+status_note: >-
+  On 2026-10-30: Kept Proposed by the eighteenth status review. Its own
+  note of 2026-10-22 found the third disjunct of its defeat condition
+  live: habitus and transposable schemas may explain the same
+  transitions, and no model in the record out-predicts them at matched
+  complexity, which is the critical question [ARG-025](../arguments.d/ARG-025.md) fails. The same
+  note found it citing Swidler and Wacquant, who disagree, for sense 2,
+  and the claim has not said which it means.
+
+  On 2026-11-20: <!-- inactive-ok-block: ARG-025 — Proposed; the
+  competitor argument, unchanged --> The third disjunct of the defeat
+  condition is still live: habitus and transposable schemas may explain
+  the same transitions, and no model in the record out-predicts them at
+  matched complexity, the third grade [ARG-025](../arguments.d/ARG-025.md) does not meet. Checked
+  since the note of 2026-10-30: [CLAIM-421](CLAIM-421.md)'s revisions (promoted on
+  2026-10-30; bears on [QUESTION-257](../questions.d/QUESTION-257.md) since 2026-11-11) add a kind of
+  interruption to the perspective vocabulary and no comparison with the
+  competitors, and A52 §16 (note of 2026-11-07) concedes the competitor
+  without out-predicting it. The other point that note named, which of
+  Swidler and Wacquant sense 2 means, is answered in this version.
 formerly:
 - CLAIM-tmp8lheg
 title: 'Organizational perspectives explain the self'
@@ -14,12 +34,6 @@ statement: >-
   owner, none of them the perspective itself
 version: 8
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added after Swidler, Wacquant, Sewell and Abbott
-    were read: two sources cited together disagree, and the defeater
-    about established accounts is live. The claim is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -28,13 +42,6 @@ history:
     left the choice open read: Whether TERM-072 should take this as a
     note or as further senses is the owner's decision, and its note of
     2026-10-22 (later) sets out the choice. The claim is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Pettigrew 1998 and Pettigrew and Tropp
-    2008 read; deprovincialization is the nearest contact process, its
-    evidence is thin, and the 2008 meta-analysis leaves it untested.
-    The claim is unchanged.
 - version: 5
   date: '2026-11-11'
   note: >-
@@ -53,19 +60,9 @@ history:
     The text was: "becomes a perspective's dispositional repertoire and
     the resources coupled to it (habitus, in the sociology the exchange
     leaned on: LIT-1377, LIT-1367)". The claim stays Proposed.
-- version: 7
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 1 §4, Article 14 §8 (ADR-147). No
-    change of title or status.
 - version: 8
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries organization-of-perspective as well, as proposed in
-    the black-sheep sections of the line summaries, rechecked and
-    checked against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -289,21 +286,7 @@ the mediators not tested. Its perspective-taking leg, the nearest it
 comes, could not be separated from empathy, and nothing in it tests a
 change in how one's own view is held. The claim is unchanged.
 
-## Note of 2026-10-30: what holds it back
-
-Kept Proposed by the eighteenth status review. Its own note of 2026-10-22
-found the third disjunct of its defeat condition live: habitus and
-transposable schemas may explain the same transitions, and no model in the
-record out-predicts them at matched complexity, which is the critical
-question [ARG-025](../arguments.d/ARG-025.md) fails. The same note found it citing Swidler and Wacquant,
-who disagree, for sense 2, and the claim has not said which it means.
-
 ## Note of 2026-11-07: a fifth object, and the habitus pairing again, from "Individuation, Possibility, and Disposition"
 
 <!-- inactive-ok-block: ARG-025 — Proposed; the competitor argument, unchanged -->
 A50 §5 adds a "dispositional basis" ([CLAIM-421](CLAIM-421.md)) beside realization, character and lineage; A52 §7 restores representation, which makes five objects. A50 again pairs habitus with Swidler, calling *Culture in Action* "a complementary account", the pairing this claim's note of 2026-10-22 flagged: Swidler's repertoire is not dispositional. A52 §16 concedes the competitor ("The novel contribution cannot be simply renaming those phenomena") and offers nothing that out-predicts it, so [ARG-025](../arguments.d/ARG-025.md) is unchanged.
-
-## Note of 2026-11-20: what holds it back
-
-<!-- inactive-ok-block: ARG-025 — Proposed; the competitor argument, unchanged -->
-The third disjunct of the defeat condition is still live: habitus and transposable schemas may explain the same transitions, and no model in the record out-predicts them at matched complexity, the third grade [ARG-025](../arguments.d/ARG-025.md) does not meet. Checked since the note of 2026-10-30: [CLAIM-421](CLAIM-421.md)'s revisions (promoted on 2026-10-30; bears on [QUESTION-257](../questions.d/QUESTION-257.md) since 2026-11-11) add a kind of interruption to the perspective vocabulary and no comparison with the competitors, and A52 §16 (note of 2026-11-07) concedes the competitor without out-predicting it. The other point that note named, which of Swidler and Wacquant sense 2 means, is answered in this version.

@@ -14,11 +14,6 @@ statement: >-
   experience
 version: 4
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from the readings of that day: which uses in
-    the read works are this sense. The definition is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-

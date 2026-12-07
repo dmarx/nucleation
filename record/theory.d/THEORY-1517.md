@@ -53,7 +53,6 @@ summary: >-
   not tax effort or revenue, and has no withdrawal episodes. It stands in
   only in part for Bräutigam & Knack (2004), [LIT-2221](../literature.d/LIT-2221.md).
 ---
-<!-- inactive-ok-file: LIT-2221 — Unavailable; the article this reading partly stands in for -->
 
 # THEORY-1517: More aid goes with worse governance gains
 

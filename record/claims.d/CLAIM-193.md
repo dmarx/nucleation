@@ -1,6 +1,13 @@
 ---
 number: 193
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its premises are now Active (CLAIM-264, CLAIM-269), and
+  its defeat condition was restated today to its own step: that a linear
+  family used on communicative realizations reads them through one
+  representation with a kernel. The restated test has not yet been
+  weighed against the record's probe families on communicative
+  realizations, so nothing yet says whether any of them meets it.
 formerly:
 - CLAIM-tmppqir6
 title: 'Beyond kernel symmetry, the analyst decides'
@@ -51,10 +58,7 @@ history:
     unchanged and the status stays Proposed.
 - version: 5
   date: '2026-11-11'
-  note: >-
-    A dated note says that the note of 2026-10-13 names CLAIM-142 as a
-    premise, which version 4 replaced with CLAIM-264, and gives the
-    premises now. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -166,15 +170,6 @@ communicative realizations read through a probe family have a kernel that
 plays the same role. That step is argued, not proved, and whether human
 judges are a probe family at all is the open dispute between [CLAIM-142](CLAIM-142.md) and
 [CLAIM-206](CLAIM-206.md). So the warrant is interpretive.
-
-## Note of 2026-10-29: what holds it back
-
-Its premises are now Active ([CLAIM-264](CLAIM-264.md), [CLAIM-269](CLAIM-269.md)), and its defeat condition
-was restated today to its own step: that a linear family used on
-communicative realizations reads them through one representation with a
-kernel. The restated test has not yet been weighed against the record's
-probe families on communicative realizations, so nothing yet says whether
-any of them meets it.
 
 ## Note of 2026-11-11: its premises now
 

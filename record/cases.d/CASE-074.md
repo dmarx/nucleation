@@ -9,12 +9,6 @@ statement: >-
   the votes come in
 version: 4
 history:
-- version: 2
-  date: '2026-10-25'
-  note: >-
-    A dated note added: the crowd formalized as a network of accumulators
-    (CASE-160), its conditions held by CLAIM-453, and a reported
-    run of the visible tally. The case is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

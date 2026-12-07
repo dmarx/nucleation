@@ -27,7 +27,6 @@ summary: >-
   assistant's prior knowledge, unverified until read, and the record may build on it meanwhile: a claim resting on it carries its Proposed standing, and is a reason to read the work sooner (the owner, 2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3287 — Deferred; the unread source -->
 
 # THEORY-2317: Aspiration is rational self-transformation by proleptic reasons
 

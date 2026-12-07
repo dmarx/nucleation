@@ -8,8 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-22'
-  note: >-
-    A dated note saying what LEAD-176's worker did and what remains. Status and stage unchanged.
+  note: note
 stage: idea
 delegation: agent
 urgency: medium
@@ -34,8 +33,6 @@ summary: >-
   audit of 2026-11-19.
 ---
 <!-- inactive-ok-file: THEORY-2270 THEORY-2271 THEORY-2269 THEORY-2273 THEORY-2275 THEORY-418 — Proposed; the readings this lead filed, and the account it notes -->
-<!-- inactive-ok-file: NOTE-2367 — Skimmed; the partial reading of the Griesemer neighbour -->
-<!-- inactive-ok-file: LIT-1926 LIT-1932 LIT-1937 LIT-1940 — Unavailable or Unfetched since the reading of 2026-11-22; cited in the backlog audit of 2026-11-19 -->
 
 # LEAD-176: Read the scaffolding and individuality works
 

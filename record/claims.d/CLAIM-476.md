@@ -1,6 +1,22 @@
 ---
 number: 476
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its first defeater is unanswered: no consequence of
+  "constituted" has been shown that does not follow from CLAIM-469's
+  operational facts, QUESTION-284 is Open, and the two-apparatus
+  experiment is unbuilt. Barad's 2012 essay, now read, supplies the cut
+  but no account of the apparatus, so the constitutive sense the title
+  names rests on TERM-087's second-hand clause, which waits on a reading
+  of LIT-1657.
+
+  On 2026-11-06: LIT-1902 and LIT-1922, read on 2026-10-31, give
+  Simondon's co-genesis as a second constitutive template (note of
+  2026-10-31) but, as that note says, derive no consequence of
+  "constituted" that CLAIM-469's operational facts miss. The first
+  defeater stays unanswered, QUESTION-284 and QUESTION-366 are Open, the
+  two-apparatus experiment is unbuilt, and TERM-087's apparatus clause
+  still waits on LIT-1657, which is Unavailable.
 formerly:
 - CLAIM-tmpl228b
 title: 'Luria constitutes its record''s objects'
@@ -56,9 +72,7 @@ history:
     unchanged.
 - version: 5
   date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -105,8 +119,6 @@ summary: >-
   agential realism as a template. Of Barad, only her 2012 essay is read here
   (NOTE-1458), and it gives no general account of an apparatus.
 ---
-<!-- inactive-ok-file: LIT-1665 — Deferred; registered unread -->
-<!-- inactive-ok-file: LIT-1653 LIT-1657 LIT-1650 — Deferred or Unavailable; registered from the same exchange, unread, cited for what they are standardly cited for -->
 
 # CLAIM-476: Luria constitutes its record's objects
 
@@ -355,18 +367,9 @@ abstraction (§2, p. 4), so the apparatus constitutes only the abstract
 objects. That is the part of this claim A7 called demonstrable, and the
 reading supports nothing beyond it.
 
-## Note of 2026-10-30: what holds it back
-
-Its first defeater is unanswered: no consequence of "constituted" has been
-shown that does not follow from [CLAIM-469](CLAIM-469.md)'s operational facts,
-[QUESTION-284](../questions.d/QUESTION-284.md) is Open, and the two-apparatus experiment is unbuilt. Barad's
-2012 essay, now read, supplies the cut but no account of the apparatus, so
-the constitutive sense the title names rests on [TERM-087](../terms.d/TERM-087.md)'s second-hand
-clause, which waits on a reading of [LIT-1657](../literature.d/LIT-1657.md).
-
 ## Note of 2026-10-31: Simondon's method as a second constitutive template
 
-<!-- inactive-ok-file: LIT-1648 TERM-087 — Unavailable, Open or Proposed; Simondon's book unread, the question filed from this note, and the term's senses -->
+<!-- inactive-ok-file: TERM-087 — Unavailable, Open or Proposed; Simondon's book unread, the question filed from this note, and the term's senses -->
 
 The parent paper ([LIT-1902](../literature.d/LIT-1902.md), p. 1366) quotes Simondon's English
 translation ([LIT-1648](../literature.d/LIT-1648.md), unread here, p. 14). Research "consists in
@@ -412,10 +415,6 @@ What this does for the claim:
   ([TERM-087](../terms.d/TERM-087.md), note of this date).
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-[LIT-1902](../literature.d/LIT-1902.md) and [LIT-1922](../literature.d/LIT-1922.md), read on 2026-10-31, give Simondon's co-genesis as a second constitutive template (note of 2026-10-31) but, as that note says, derive no consequence of "constituted" that [CLAIM-469](CLAIM-469.md)'s operational facts miss. The first defeater stays unanswered, [QUESTION-284](../questions.d/QUESTION-284.md) and [QUESTION-366](../questions.d/QUESTION-366.md) are Open, the two-apparatus experiment is unbuilt, and [TERM-087](../terms.d/TERM-087.md)'s apparatus clause still waits on [LIT-1657](../literature.d/LIT-1657.md), which is Unavailable.
 
 ## Note of 2026-11-19: Carnap, read
 Background, not corroboration. Carnap makes possible cases relative to a language: "Our first step in making this vague concept more precise and specific consists in realizing that it must be taken as relative to a language sys- tem" (§18A), and "the same sentence may have different meanings in different systems" (§15A). That is a formal precedent for the same material yielding different objects under a different apparatus. Carnap would not call it constitutive in Barad's sense, so it does not bear on what makes this claim more than [CLAIM-469](CLAIM-469.md)'s operational facts ([NOTE-2110](../notes.d/NOTE-2110.md)). The claim is unchanged.

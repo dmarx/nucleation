@@ -47,9 +47,7 @@ history:
     support, and THEORY-1780 corroborates it. The text is unchanged.
 - version: 4
   date: '2026-11-26'
-  note: >-
-    A dated note: the exchange 'Alignment consequences brainstorm' (ChatGPT,
-    2026-11-26), A25 §12 (see the note). No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -97,7 +95,7 @@ summary: >-
   graph cannot tell apart. The wording is A's; adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-2291 THEORY-1778 THEORY-1753 THEORY-1810 — LIT-2291 Unfetched, Doyle's IJCAI-79 summary read in its place; the readings are Proposed, filed 2026-11-12 -->
+<!-- inactive-ok-file: THEORY-1778 THEORY-1753 THEORY-1810 — LIT-2291 Unfetched, Doyle's IJCAI-79 summary read in its place; the readings are Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1737 THEORY-1741 THEORY-1763 THEORY-1780 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CLAIM-664: The record computes no withdrawals

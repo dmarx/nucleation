@@ -40,7 +40,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2531 — the unread source and the entries not in force that the expected account is read against -->
 
 # THEORY-2406: Special responsibilities rest on others' vulnerability to us
 

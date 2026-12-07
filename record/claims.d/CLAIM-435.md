@@ -1,6 +1,12 @@
 ---
 number: 435
 status: Proposed
+status_note: >-
+  On 2026-10-29: It rests on CLAIM-440, the owner's reframing of valence
+  as ordering-potential, which the record does not hold. It grounds on
+  THEORY-101 for Veit's common currency and on THEORY-090 for ALARM's
+  override, readings still Proposed on whether each account is true, and
+  no held reading states either author's proposal alone.
 formerly:
 - CLAIM-tmp83ge2
 title: 'Common currency and override as two regimes'
@@ -68,7 +74,6 @@ summary: >-
   Debreu before filing: a threshold override still has a (discontinuous)
   currency; only a graded override has none ([CLAIM-436](CLAIM-436.md), part 3a).
 ---
-<!-- inactive-ok-file: LIT-1470 LIT-1472 — Unavailable, unread; cited from their abstracts or as the design, not leaned on as read -->
 <!-- inactive-ok-file: THEORY-090 THEORY-101 CLAIM-440 — Proposed; the accounts whose rivalry this recasts and the claims it rests on, cited as open -->
 
 # CLAIM-435: Common currency and override as two regimes
@@ -171,11 +176,3 @@ be separate mechanisms, which is the first defeater.
   part 1), so the test needs enough pairs to tell a steep curve from a
   discontinuity, and a design showing that the discontinuity does not
   move with the size of the resource.
-
-## Note of 2026-10-29: what holds it back
-
-It rests on [CLAIM-440](CLAIM-440.md), the owner's reframing of valence as
-ordering-potential, which the record does not hold. It grounds on
-[THEORY-101](../theory.d/THEORY-101.md) for Veit's common currency and on [THEORY-090](../theory.d/THEORY-090.md) for ALARM's
-override, readings still Proposed on whether each account is true, and
-no held reading states either author's proposal alone.

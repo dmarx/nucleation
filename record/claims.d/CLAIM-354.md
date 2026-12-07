@@ -13,13 +13,6 @@ statement: >-
   and a gradient only of a declared measure
 version: 4
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A18's prisoner's dilemma gives a
-    two-agent route to this claim's non-monotonicity, in which the shrinking
-    of the set is imposed and not chosen. The claim is unchanged.
 - version: 3
   date: '2026-11-04'
   note: >-
@@ -100,10 +93,8 @@ summary: >-
 ---
 
 <!-- inactive-ok-file: CLAIM-1722 TERM-237 CLAIM-1896 — Proposed or new; cited in the note of 2026-12-06 -->
-<!-- inactive-ok-file: NOTE-1786 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: TERM-053 — Superseded by ADR-070 (conferral, TERM-103; grant, TERM-101); cited as the term of its time -->
 <!-- inactive-ok-file: CLAIM-465 TERM-006 — Proposed, Deferred, Unavailable or new; cited from the exchange "Organizational Nucleation and SLT" of 2026-11-04 as open -->
-<!-- inactive-ok-file: LIT-1614 — Proposed, Open, Deferred or Unavailable; cited from the exchange "Assess SDT Coverage" of 2026-11-02 as open, works registered unread among them -->
 <!-- inactive-ok-file: THEORY-1280 CLAIM-527 — Proposed; the parent paper's agency, and the claim that separates its quantity -->
 
 # CLAIM-354: Free will and autonomy come in degrees

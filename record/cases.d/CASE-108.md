@@ -11,28 +11,9 @@ statement: >-
   compromises the evaluators
 version: 5
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Note of 2026-10-23 added: external analogues for the honest-dissent
-    arm, from abstracts. The proposal is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Castro and Liskov, zero trust and the
-    SEI guide read; the role-limited arm can report against PBFT's
-    collusion bound. The design is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 (Edmondson) added: read (NOTE-1404); evidence
-    for protecting honest dissent in cooperative teams, none on its cost
-    or on compromised members. The design is unchanged.
 - version: 5
   date: '2026-11-23'
-  note: >-
-    A dated note added: run in reduced form. The case is
-    unchanged.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:
@@ -58,7 +39,6 @@ summary: >-
   independent scoring. Federated learning is the natural testbed. Not run.
 ---
 
-<!-- inactive-ok-file: LIT-1216 — Deferred; skimmed on 2026-10-29 and cited in the note of that date for the part read, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-1738 THEORY-1801 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-108: Robust governance under internal compromise

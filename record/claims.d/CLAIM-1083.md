@@ -16,14 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings; ADR-057): proof checked step by step (Lemma 2, Theorems
-    3 and 3', Corollaries 4 and 5, the gap step and the attainment
-    example) and lead-192 re-run by a second checker, its tests passing
-    (ADR-065); no premises, nothing objects to it. Whether it corroborates
-    or complements CLAIM-164 stays the owner's choice and does not bear on
-    its status.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -62,7 +55,7 @@ bears_on:
 corroborates:
 - CLAIM-164
 ---
-<!-- inactive-ok-file: THEORY-2306 LIT-3195 NOTE-2414 — new, Unfetched and new; the directed construction read for this bound, the report it stands in for, and its reading, filed by the lead run of 2026-11-23 -->
+<!-- inactive-ok-file: THEORY-2306 — new, Unfetched and new; the directed construction read for this bound, the report it stands in for, and its reading, filed by the lead run of 2026-11-23 -->
 
 # CLAIM-1083: Kept levels are definite above the residual
 

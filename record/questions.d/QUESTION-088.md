@@ -6,14 +6,6 @@ formerly:
 title: 'Does modelling psychological organization as processes that allocate influence to one another predict habit, rumination, rigidity, akrasia and insight better, with one shared set of organizational variables, than models built for each phenomenon or around a central executive?'
 version: 4
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: the Perspective Population Lab is a tool for
-    this comparison and not an answer to it. Extended the same day with
-    the lab's v2.6 affective dissociation (dmarx/PerspectiveLab@74621fb):
-    one phenomenon within a known catalog, which leaves the lab a tool.
-    The question is unchanged.
 - version: 3
   date: '2026-10-26'
   note: >-
@@ -25,11 +17,7 @@ history:
     still a tool for this comparison. The question is unchanged.
 - version: 4
   date: '2026-11-10'
-  note: >-
-    Carries will-organization as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: will-organization,
-    since it refines QUESTION-056. No other change.
+  note: metadata
 tags:
 - self-governance
 - behavioral-integration

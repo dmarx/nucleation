@@ -11,19 +11,9 @@ statement: >-
   precondition of coordinating on it, not evidence that they have
 version: 3
 history:
-- version: 2
-  date: '2026-11-25'
-  note: >-
-    Joins the work hyperarticles (ADR-145): Article 3 of A45 in the
-    exchange "Hyper article interpretation" states its proposition or uses
-    it as a step, in §9. No other change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-

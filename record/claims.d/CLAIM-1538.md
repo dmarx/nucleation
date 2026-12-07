@@ -1,6 +1,12 @@
 ---
 number: 1538
 status: Proposed
+status_note: >-
+  On 2026-11-29: Its reading rests on CLAIM-437's account of wanting and
+  liking as saliences relative to pursuit and consummation, which is
+  Proposed, and on A's CLAIM-1543. The owner has not said whether U5's
+  lever was meant to separate the two relations or the two curatorial
+  effects, which is the question the claim answers (QUESTION-556).
 formerly:
 - CLAIM-tmppqshj
 title: 'The wanting–liking distinction separates two appraisals within consumption, not supply–demand from production–consumption'
@@ -110,7 +116,3 @@ relative to the process that incorporates the output. Then a speculative
 buyer is wanting without liking in a structural sense, and biological
 uptake is incorporation without wanting. That reading is open; the
 record's account does not draw it, and it is the defeater above.
-
-## Note of 2026-11-29: what holds it back
-
-Its reading rests on [CLAIM-437](CLAIM-437.md)'s account of wanting and liking as saliences relative to pursuit and consummation, which is Proposed, and on A's [CLAIM-1543](CLAIM-1543.md). The owner has not said whether U5's lever was meant to separate the two relations or the two curatorial effects, which is the question the claim answers ([QUESTION-556](../questions.d/QUESTION-556.md)).

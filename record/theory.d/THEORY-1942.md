@@ -23,7 +23,6 @@ promote_when: >-
 source:
 - LIT-2695 (the new LIT for SEP "Moral Luck")
 ---
-<!-- inactive-ok-file: LIT-2714 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # THEORY-1942: Agent-regret fits faultless harm
 
 ## Source

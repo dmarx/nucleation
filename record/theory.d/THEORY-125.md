@@ -33,11 +33,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - emotion-and-affect
 - social-ontology
@@ -68,9 +64,6 @@ corroborates:
 - CLAIM-039
 - CLAIM-432
 ---
-<!-- inactive-ok-file: LIT-701 — Unavailable, no lawful full text; Gilbert's plural-subject account, named as the other "need not be felt" view and known only through Huebner's report, not leaned on -->
-<!-- inactive-ok-file: LIT-697 — Unavailable, no lawful full text; Schmid, named from his abstract as the view that groups can feel, not leaned on -->
-<!-- inactive-ok-file: LIT-426 — Unavailable, unread; Huebner's Macrocognition, named as the book-length programme, not leaned on -->
 <!-- inactive-ok-file: THEORY-126 — Proposed; filed in the same batch, the convergence account this is compatible with and the group-judgment result this parallels, no relation declared -->
 <!-- inactive-ok-file: THEORY-043 THEORY-045 THEORY-055 THEORY-057 — Proposed; named in Connections for how this bears on them, nothing here rests on them -->
 
@@ -214,12 +207,3 @@ has been shown to be in an emotional state.
   about felt affect, the experience of a body's regulatory state, and this
   account claims nothing about it: a group's emotion, on this account, is
   exactly an emotion without that.
-
-## Note of 2026-10-29: what holds it back
-
-Read in full ([NOTE-553](../notes.d/NOTE-553.md)). The paper argues a possibility and withdraws its
-one worked case, the USS Palau, as detection without fear. Its replacement,
-the McCain–Palin campaign, waits on anthropological data the paper says it
-lacks. The record holds no group-level study of the kind `promote_when`
-names, and no computational definition of agitation that can be applied to
-a group without reading it off members' feelings.

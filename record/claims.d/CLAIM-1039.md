@@ -1,6 +1,11 @@
 ---
 number: 1039
 status: Proposed
+status_note: >-
+  On 2026-11-23: Its target CLAIM-1133, the owner's thesis, keeps two
+  readings for the owner to choose between; promoting this objection
+  would settle that choice by conceding the stronger one. Its premise
+  CLAIM-418 is Active and its demonstration checks.
 formerly:
 - CLAIM-tmp7580l
 title: 'Members separable, perspectives not'
@@ -107,10 +112,3 @@ The weaker reading of U10, that a team's perspectives can be addressed one
 member at a time, A grants and builds on ([CLAIM-1128](CLAIM-1128.md)): "The team gives
 us separable sites of intervention, not necessarily separable units of
 perspective."
-
-## Note of 2026-11-23: what holds it back
-
-Its target [CLAIM-1133](CLAIM-1133.md), the owner's thesis, keeps two readings for the
-owner to choose between; promoting this objection would settle that choice
-by conceding the stronger one. Its premise [CLAIM-418](CLAIM-418.md) is Active and its
-demonstration checks.

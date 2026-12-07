@@ -15,18 +15,9 @@ history:
     conserved part is distinguished from a seminorm's kernel, which
     semicontraction leaves uncontrolled; the conserved part is the exact
     invariants. Those readings join draws_on.
-- version: 3
-  date: '2026-11-21'
-  note: >-
-    A dated note: TERM-134 and CLAIM-783 sort this term's parts by
-    the predicates on a feature. No change to the definition.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - design-rationale
 - complex-systems

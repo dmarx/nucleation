@@ -26,21 +26,6 @@ history:
     from masking or a change of access; defeated_if says the claim does
     not rest on which; the body's section on finking is rewritten. The
     mechanism, inversion and the test are unchanged.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: the entry takes
-    part in that line's argument, since it bears on QUESTION-441, a
-    question of that line. Found by the lint sweep of 2026-11-10 as a
-    `rests_on` step across lines. No other change.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 5
   date: '2026-11-18'
   note: >-
@@ -60,23 +45,9 @@ history:
     membership pass of 2026-11-23, under ADR-104's rule: the revised
     manuscript in scratch/manuscripts/governance-of-possibility/ states
     its proposition or uses it as a step, in §4.1, §13.3. No other change.
-- version: 7
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 §7; Part IV figure (ADR-147).
-    No change of title or status.
-- version: 8
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 - version: 9
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -132,10 +103,8 @@ works:
 - from-obstruction-to-reorganization
 - organizational-origins-of-misalignment
 ---
-<!-- inactive-ok-file: NOTE-1901 — Skimmed; filed 2026-11-12 -->
 <!-- inactive-ok-file: THEORY-1824 — Proposed, filed 2026-11-12 -->
 <!-- inactive-ok-file: TERM-118 CLAIM-614 — filed from the same exchange, Proposed; the term it is stated in, A's companion thesis and the owner's question and claim -->
-<!-- inactive-ok-file: LIT-1311 — Proposed or Unavailable; cited with their standing -->
 
 # CLAIM-619: Suppressed challenge reads as success
 
@@ -264,12 +233,8 @@ a control, so it cannot show that a credible challenge causally lowers the
 chance of effective future challenge. Filed as `corroborates`. Chapters 1
 and 2 are the next reading. No status change.
 
-## Note of 2026-11-18: what holds it back
-
-It is stated in [TERM-118](../terms.d/TERM-118.md), which is not adopted: the term's settle condition, that every use of "disposition" says which bearer and which sense, is unmet in [ARG-069](../arguments.d/ARG-069.md), which leaves its bearer open, in [ARG-059](../arguments.d/ARG-059.md), which still calls this claim a fink of the disposition to be corrected though the term's finking row and this claim's version 2 say the diagnostic does not establish one, and in [CLAIM-697](CLAIM-697.md), which names its bearer but not its sense. Its premises [CLAIM-402](CLAIM-402.md) and [CLAIM-406](CLAIM-406.md) and its grounds are held, and no objection is filed.
-
 ## Note of 2026-11-28: the exchange "Hyper Palatable Foods Explained", U10–A16
 
-<!-- inactive-ok-file: CLAIM-1553 LIT-3333 LIT-3338 LIT-3344 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
+<!-- inactive-ok-file: CLAIM-1553 — Proposed, Deferred, Unfetched or new; cited in this note from the exchange "Hyper Palatable Foods Explained" -->
 
 A16 §2 (ChatGPT) cites this claim accurately, "organizations that respond to credible challenges by diminishing the capacity for future challenge", and offers psychological safety research as "a plausible, empirically investigable mechanism through which such self-immunization can occur", with the self-immunizing organization in whose sequence "The communicator is penalized", "Subsequent failures remain unreported", "Existing governance appears increasingly successful". A16 §8's "The organization can effectively transform a communication *about a problem* into a problem *about the communicator*" is this claim's "classifying the challenge as the problem", which A reads as a cross-level translation of the communication's significance (A16 §8's table of receiving interpretations). The exchange adds two entries beside it: [CLAIM-1553](CLAIM-1553.md), that a response's effect on the problem and its effect on future reporting are separate, so an organization can act on every report and still be this claim's; and [CLAIM-1544](CLAIM-1544.md), the counting identity under "absence reads as success". The mechanism A cites is registered, unread ([LIT-3333](../literature.d/LIT-3333.md), [LIT-3338](../literature.d/LIT-3338.md), [LIT-3344](../literature.d/LIT-3344.md)). The reading is the assistant's (Claude, in this session). No status change.

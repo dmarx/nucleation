@@ -73,7 +73,7 @@ summary: >-
   literature around it"); adopting it is the owner's call.
 ---
 
-<!-- inactive-ok-file: THEORY-072 THEORY-514 LIT-3546 — Proposed readings, cited for the limits of this distinction -->
+<!-- inactive-ok-file: THEORY-072 THEORY-514 — Proposed readings, cited for the limits of this distinction -->
 
 # DISTINCTION-020: Supplied, self-maintaining and organizationally closed structures differ by the architecture of constraint production
 

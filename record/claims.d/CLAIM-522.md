@@ -28,23 +28,6 @@ history:
     Gebharter's statement of the criterion. A dated correction at
     the end of that item says so; the note is otherwise kept as
     written. No other change.
-- version: 4
-  date: '2026-11-11'
-  note: >-
-    A dated note: Thompson's compiler attack and Stute's story of it
-    (CASE-232), which illustrates the claim in software. No other
-    change.
-- version: 5
-  date: '2026-11-15'
-  note: >-
-    A dated note: a mutual-maintenance construction (CASE-265) whose
-    outside controller is constant, and so is found out by interventions
-    on state, marking where the claim's ideal case begins. No other
-    change.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    A dated note: the LEAD-176 readings of 2026-11-22 (see the note). No other change.
 - version: 7
   date: '2026-11-24'
   note: >-
@@ -55,11 +38,7 @@ history:
     other change.
 - version: 8
   date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A2 §3's reading for alignment audits,
-    with how far its table is supported; A5's institutional and population
-    applications. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -141,7 +120,7 @@ or interrupting the controller (B loses it, A does not). [CASE-161](../cases.d/C
 
 ## Note of 2026-11-01: constitutive relevance needs the boundary too
 
-<!-- inactive-ok-file: THEORY-1292 LIT-1931 LIT-1930 — Proposed, Unfetched or Unavailable; the claim and readings filed from the mechanism literature, cited as open -->
+<!-- inactive-ok-file: THEORY-1292 — Proposed, Unfetched or Unavailable; the claim and readings filed from the mechanism literature, cited as open -->
 
 Read beside Craver and Bechtel ([LIT-1928](../literature.d/LIT-1928.md), [NOTE-1491](../notes.d/NOTE-1491.md)) and Bechtel
 and Abrahamsen ([LIT-1936](../literature.d/LIT-1936.md), [NOTE-1492](../notes.d/NOTE-1492.md)). Craver's own statements of

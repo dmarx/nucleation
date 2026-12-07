@@ -15,12 +15,6 @@ history:
     to what is left: the nonlinear dynamics, and expertise against
     capture. Version 1's title lacked "Beyond the linearization at
     symmetry".
-- version: 3
-  date: '2026-10-26'
-  note: >-
-    A dated note added: a nonlinear fold with history dependence, and
-    capture without fidelity in a population (CASE-162), neither of
-    them CASE-092. The question is unchanged.
 - version: 4
   date: '2026-11-04'
   note: >-

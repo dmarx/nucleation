@@ -10,14 +10,6 @@ statement: >-
   limit
 version: 3
 history:
-- version: 2
-  date: '2026-10-28'
-  note: >-
-    Promoted at the status review of 2026-10-28 (ADR-057). Its grounds
-    and the terms it uses are Active, and nothing in the record meets
-    its defeated_if. Its one objection, CLAIM-218, says the record's
-    measure D_Q is symmetric, not that this claim is false; the claim
-    now says it does not hold that D_Q realizes it.
 - version: 3
   date: '2026-10-29'
   note: >-

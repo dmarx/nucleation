@@ -34,7 +34,6 @@ summary: >-
   processes, and is direct. It is necessary for an organism, not
   sufficient. A stand-in, in part, for [LIT-536](../literature.d/LIT-536.md).
 ---
-<!-- inactive-ok-file: LIT-536 — Unfetched; the book this reading stands in for, in part -->
 <!-- inactive-ok-file: THEORY-072 — Proposed; the account this one bears on -->
 
 # THEORY-2220: A flame self-maintains without closure

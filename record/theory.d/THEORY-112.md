@@ -43,13 +43,7 @@ history:
     application of the bounds relation (ADR-094). No other change.
 - version: 4
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: OrthoMerge's orthogonal matrices are the
-    adaptation itself, not a function-preserving symmetry, and OSRM's
-    orthogonality is a third sense; FREE-Merging's Fourier spectrum over the
-    row and column grid is changed by the permutations this account aligns
-    over, while singular-value quantities are not. No relation added. No
-    status change.
+  note: note
 tags:
 - loss-landscapes
 - anthology-candidate

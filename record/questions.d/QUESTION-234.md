@@ -6,22 +6,9 @@ formerly:
 title: 'Do interchange interventions leave the mediating direction underdetermined in trained networks: do two basis-related alignments in a trained model tie on every interchange drawn from the data, and for which networks are alignments that agree on all such interventions unique up to a stated symmetry?'
 version: 3
 history:
-- version: 2
-  date: '2026-10-26'
-  note: >-
-    A dated note added: two works read on 2026-10-26 for the exchange
-    "Experimental Infrastructure Review" bear on the choice of units: a
-    theory that fixes them by the data's symmetries in an idealized
-    transformer, and a benchmark whose scoring cannot see ties. Neither
-    answers the question, which is unchanged.
 - version: 3
   date: '2026-10-27'
-  note: >-
-    A dated note added: four facts about instruments from the
-    circuits works read on 2026-10-26, none a trained-network tie of
-    the kind asked for, and a neighbouring question about
-    dictionaries filed as QUESTION-274. The question is
-    unchanged.
+  note: note
 tags:
 - causality
 - philosophy-of-science

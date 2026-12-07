@@ -38,7 +38,6 @@ summary: >-
   2026-12-02). The wording is the assistant's (Claude, in this session);
   adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-3621 — Deferred or Proposed; the unread source and the entries the expected account is read against -->
 
 # THEORY-2535: A hierarchical network that learns its own segmentation end to end matches or beats a tokenized transformer, most where tokenization heuristics are weak
 

@@ -1,6 +1,21 @@
 ---
 number: 412
 status: Proposed
+status_note: >-
+  On 2026-10-30: The qualifying organization is not stated: part 3 names
+  it only as perspectival organization, and no statement of it
+  independent of report meets CLAIM-411's defeater (QUESTION-254). Two
+  objections the body records are unanswered: that the identity is
+  eliminativism by another name (Negro, THEORY-868), and that nothing
+  means anything to a system unless there is already something it is
+  like to be it, which is the circularity its own defeated_if names.
+
+  On 2026-11-06: Rechecked after the Metzinger readings and
+  QUESTION-254's note of 2026-11-01. Metzinger's modelled tonic
+  alertness is a candidate organization of the right form, stated
+  without report-independent evidence, so QUESTION-254 stays Open. The
+  two objections the note of 2026-10-30 names, eliminativism
+  (THEORY-868) and the circularity, are still unanswered.
 formerly:
 - CLAIM-tmpdga80
 title: 'Experience is constituted by interpretation'
@@ -11,12 +26,6 @@ statement: >-
   experience becomes whether it can sustain that organization
 version: 9
 history:
-- version: 2
-  date: '2026-10-22'
-  note: >-
-    Note of 2026-10-22 added, from U8–U11 of the same exchange: the claim's
-    terms are now stated as TERM-073 and TERM-072, and its bridge
-    is restated in their words. The claim is unchanged.
 - version: 3
   date: '2026-10-22'
   note: >-
@@ -34,14 +43,6 @@ history:
     where each bears. Two passages are corrected: representationalism is
     nearest the claim only on the character of experience, and Negro's
     objection includes a charge of eliminativism. The claim is unchanged.
-- version: 5
-  date: '2026-10-25'
-  note: >-
-    Note of 2026-10-25 added, from the reading of Isaac (LIT-1361) in
-    NOTE-1163: like Lyre he addresses the character of experience only,
-    and his three layers are a structural analogue of interpretive
-    organization. Nothing is added to the claim's grounds. The claim is
-    unchanged.
 - version: 6
   date: '2026-10-28'
   note: >-
@@ -73,11 +74,7 @@ history:
     Proposed is dropped, since both are Active. The claim is unchanged.
 - version: 9
   date: '2026-11-01'
-  note: >-
-    Note of 2026-11-01 added, from the readings of Metzinger 2020 and
-    2024 (LIT-1946, LIT-1943): a candidate for part 3's
-    organization, which is aperspectival, so part 3's wording is
-    pressed; nothing added to the grounds. The claim is unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -121,7 +118,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-1299 — Proposed; Metzinger's account, cited in the note of 2026-11-01 as a candidate, nothing here rests on it -->
 <!-- inactive-ok-file: THEORY-056 THEORY-063 THEORY-095 THEORY-101 THEORY-507 THEORY-633 THEORY-680 THEORY-767 — Proposed; claims, questions and readings cited as open, nothing here rests on their being settled -->
-<!-- inactive-ok-file: LIT-1343 — Unavailable; a work registered and not read, cited as such -->
 <!-- inactive-ok-file: THEORY-959 — Proposed; the reading of Isaac's constancy layer, cited as open, nothing here rests on it -->
 <!-- inactive-ok-file: ARG-018 — Rejected; the argument this claim's support verdict moved to -->
 # CLAIM-412: Experience is constituted by interpretation
@@ -426,16 +422,6 @@ claim owes the further organizational condition, which it names as
 perspectival organization and has not yet stated in a form that meets
 [CLAIM-411](CLAIM-411.md)'s defeater.
 
-## Note of 2026-10-30: what holds it back
-
-The qualifying organization is not stated: part 3 names it only as
-perspectival organization, and no statement of it independent of report
-meets [CLAIM-411](CLAIM-411.md)'s defeater ([QUESTION-254](../questions.d/QUESTION-254.md)). Two objections the body
-records are unanswered: that the identity is eliminativism by another
-name (Negro, [THEORY-868](../theory.d/THEORY-868.md)), and that nothing means anything to a system
-unless there is already something it is like to be it, which is the
-circularity its own defeated_if names.
-
 ## Note of 2026-11-01: Metzinger on minimal phenomenal experience
 
 The body cites Metzinger's unity without a self-model ([THEORY-063](../theory.d/THEORY-063.md)) as
@@ -473,7 +459,3 @@ places. None of them meets the defeater.
 The evidence for the minimal case is retrospective report, and the 2024
 book grants that such reports cannot show that the state was selfless when
 it occurred ([THEORY-1295](../theory.d/THEORY-1295.md)). No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after the Metzinger readings and [QUESTION-254](../questions.d/QUESTION-254.md)'s note of 2026-11-01. Metzinger's modelled tonic alertness is a candidate organization of the right form, stated without report-independent evidence, so [QUESTION-254](../questions.d/QUESTION-254.md) stays Open. The two objections the note of 2026-10-30 names, eliminativism ([THEORY-868](../theory.d/THEORY-868.md)) and the circularity, are still unanswered.

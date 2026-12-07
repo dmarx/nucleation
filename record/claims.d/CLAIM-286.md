@@ -1,6 +1,44 @@
 ---
 number: 286
 status: Proposed
+status_note: >-
+  On 2026-10-29: No prediction in the record follows from the shared
+  organizational variables and not from phenomenon-specific or
+  central-executive models with flexibility penalized, which is this
+  claim's defeated_if and QUESTION-088's test. The one argument
+  concluding it, ARG-036, fails its own critical question (the lab's
+  matched comparators find the organizational vocabulary adds no
+  constraint), and CLAIM-467 undercuts it.
+
+  On 2026-10-30: Rechecked after CLAIM-467 went Active (2026-10-30).
+  That firms the undercut of ARG-036, the one argument concluding this
+  claim, and does not supply what the claim waits on: a prediction that
+  follows from the shared organizational variables and not from
+  phenomenon-specific or central-executive models with flexibility
+  penalized (its defeated_if; QUESTION-088's test).
+
+  On 2026-11-06: Rechecked after CLAIM-551 went Active (2026-11-06) and
+  after the ADR-070 sweep (ARG-036, CASE-153, TERM-053; 2026-11-04).
+  CLAIM-551's prediction tells two organizational readings of cognitive
+  dysregulation apart, for one phenomenon. It does not set the shared
+  organizational variables against phenomenon-specific or
+  central-executive models with flexibility penalized, which the
+  defeated_if and QUESTION-088's test still need.
+
+  On 2026-11-22: <!-- inactive-ok-block: CASE-324 CLAIM-888 CLAIM-336 —
+  new or Proposed; LEAD-029's study and its finding, and the unification
+  it tests --> Rechecked after LEAD-029's run (CASE-324, CLAIM-888). In
+  a simulated organization whose operators' authority is scored against
+  the interpretation they help make dominant, a model with that loop
+  predicted the effects of held-out compositions of governance
+  interventions and frame changes better than models of matched
+  flexibility whose authority is set only from outside, the nearest the
+  construction has to a central executive; with no loop it gained
+  nothing and its BIC was the worse. That bears on CLAIM-336's joint
+  test, not on this claim's: the construction has operators, frames and
+  interventions but no habit, akrasia, rumination, rigidity or insight,
+  and no model built for any of them. The defeated_if and QUESTION-088's
+  test are still unanswered. No status change.
 formerly:
 - CLAIM-tmpzi3da
 title: 'Habit to insight as regimes of one organization'
@@ -30,9 +68,7 @@ history:
     content is unchanged.
 - version: 4
   date: '2026-11-22'
-  note: >-
-    A dated note added: LEAD-077's run of CASE-158's design. The entry
-    is otherwise unchanged.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -113,24 +149,6 @@ concentration of authority and cross-regional transport. It bears on
 - It is under A7 §14's objection, which A7 granted, filed as [CLAIM-278](CLAIM-278.md)
   and now [ARG-036](../arguments.d/ARG-036.md), which finds the lab's evidence does not yet support it.
 
-## Note of 2026-10-29: what holds it back
-
-No prediction in the record follows from the shared organizational
-variables and not from phenomenon-specific or central-executive models
-with flexibility penalized, which is this claim's defeated_if and
-[QUESTION-088](../questions.d/QUESTION-088.md)'s test. The one argument concluding it, [ARG-036](../arguments.d/ARG-036.md), fails its
-own critical question (the lab's matched comparators find the
-organizational vocabulary adds no constraint), and [CLAIM-467](CLAIM-467.md) undercuts
-it.
-
-## Note of 2026-10-30: what holds it back
-
-Rechecked after [CLAIM-467](CLAIM-467.md) went Active (2026-10-30). That firms the undercut
-of [ARG-036](../arguments.d/ARG-036.md), the one argument concluding this claim, and does not supply what
-the claim waits on: a prediction that follows from the shared organizational
-variables and not from phenomenon-specific or central-executive models with
-flexibility penalized (its defeated_if; [QUESTION-088](../questions.d/QUESTION-088.md)'s test).
-
 ## Note of 2026-11-04: an application to maladaptation, from "Organizational Nucleation and SLT"
 
 The owner's U29: "apply our framework interpretively to explain maladaptive
@@ -160,15 +178,6 @@ detecting and resolving problems", and that attention and control are
 
 The wording is A's, sharpened by the reader; adopting it is the owner's
 call. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [CLAIM-551](CLAIM-551.md) went Active (2026-11-06) and after the [ADR-070](../decisions.d/ADR-070.md) sweep ([ARG-036](../arguments.d/ARG-036.md), [CASE-153](../cases.d/CASE-153.md), [TERM-053](../terms.d/TERM-053.md); 2026-11-04). [CLAIM-551](CLAIM-551.md)'s prediction tells two organizational readings of cognitive dysregulation apart, for one phenomenon. It does not set the shared organizational variables against phenomenon-specific or central-executive models with flexibility penalized, which the defeated_if and [QUESTION-088](../questions.d/QUESTION-088.md)'s test still need.
-
-## Note of 2026-11-22: what holds it back
-
-<!-- inactive-ok-block: CASE-324 CLAIM-888 CLAIM-336 — new or Proposed; LEAD-029's study and its finding, and the unification it tests -->
-Rechecked after [LEAD-029](../leads.d/LEAD-029.md)'s run ([CASE-324](../cases.d/CASE-324.md), [CLAIM-888](CLAIM-888.md)). In a simulated organization whose operators' authority is scored against the interpretation they help make dominant, a model with that loop predicted the effects of held-out compositions of governance interventions and frame changes better than models of matched flexibility whose authority is set only from outside, the nearest the construction has to a central executive; with no loop it gained nothing and its BIC was the worse. That bears on [CLAIM-336](CLAIM-336.md)'s joint test, not on this claim's: the construction has operators, frames and interventions but no habit, akrasia, rumination, rigidity or insight, and no model built for any of them. The defeated_if and [QUESTION-088](../questions.d/QUESTION-088.md)'s test are still unanswered. No status change.
 
 ## Note of 2026-11-22: a run in which governance adds nothing over a router
 

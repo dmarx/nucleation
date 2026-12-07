@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Joins the work governance-of-possibility (ADR-144), the owner's
-    manuscript from the exchange "Explain First Contact RL": A48 §6, §9.5
-    and §14 state it: a profile and not a scalar, with no universal
-    ranking. No other change.
+  note: metadata
 role: counter
 warrant: interpretive
 defeated_if: >-

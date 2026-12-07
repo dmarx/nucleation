@@ -48,11 +48,7 @@ history:
     provenance repair of 2026-12-02. The account is unchanged.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - ethics
 - society-and-governance
@@ -123,17 +119,6 @@ Robeyns ([LIT-287](../literature.d/LIT-287.md)) makes conversion one of the eigh
 - [LIT-202](../literature.d/LIT-202.md) (Pettigrew) discusses adaptive preferences in the context of consent. It cites Elster and Khader, not Sen, so the link is thematic.
 - [LIT-146](../literature.d/LIT-146.md) treats Nussbaum's capabilities as a value theory for animals.
 - [THEORY-411](THEORY-411.md) states what Sen puts in place of the metrics this account rejects: weights left to public reasoning, and a partial ordering where admissible weightings agree.
-
-## Note of 2026-10-29: what holds it back
-
-Its promote_when is unmet: the resourcist reply (Pogge 2002, or Rawls on
-special needs) is unread, so whether a resource index specified without
-reference to individual conversion can register the contented disabled
-person's claim is untested here, and no controlled comparison showing
-income and achieved functionings coming apart at the individual level
-has been read. It could be narrowed to Sen's argument, which is held
-first-hand in [NOTE-258](../notes.d/NOTE-258.md), keeping the wide form as a Proposed THEORY under
-[ADR-047](../decisions.d/ADR-047.md)'s kind 1, if a claim comes to need only that.
 
 ## Note of 2026-11-13: readings for the exchange "Analyze technological civilization trap"
 

@@ -1,6 +1,13 @@
 ---
 number: 681
 status: Proposed
+status_note: >-
+  On 2026-11-18: The body carries the limit that time under necessity
+  puts on what a person can viably reach, by CLAIM-352, and that
+  productivity gains taken wholly as output leave it unchanged; it gives
+  no mechanism for the title's "or smaller", which is A's assertion. A
+  mechanism, such as intensified or less predictable hours, or a
+  narrowing of the clause to "unchanged", is what is missing.
 formerly:
 - CLAIM-tmph4j5r
 title: 'Time surrendered to necessity limits freedom'
@@ -116,10 +123,6 @@ use it. The two futures illustrate; they do not argue.
   noted here and not filed.
 - Not how productivity gains should be divided. A11 §18 leaves it "an
   empirical and political question".
-
-## Note of 2026-11-18: what holds it back
-
-The body carries the limit that time under necessity puts on what a person can viably reach, by [CLAIM-352](CLAIM-352.md), and that productivity gains taken wholly as output leave it unchanged; it gives no mechanism for the title's "or smaller", which is A's assertion. A mechanism, such as intensified or less predictable hours, or a narrowing of the clause to "unchanged", is what is missing.
 
 ## Note of 2026-12-02: the exchange "Philosophical Discourse on Care Transfer", A12 §8
 

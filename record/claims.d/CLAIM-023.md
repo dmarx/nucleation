@@ -24,11 +24,7 @@ history:
     claim is removed. The claim is unchanged.
 - version: 3
   date: '2026-11-11'
-  note: >-
-    A dated note says that "What was lost" describes the record when
-    filed: Krifka is read, Nida and Nord were read on 2026-10-30 and
-    Gutt's 1989 thesis skimmed, while Translation and Relevance
-    (LIT-784) stays unread. No other change.
+  note: note
 role: disclaimed
 warrant: interpretive
 tags:
@@ -51,7 +47,6 @@ complements:
 - CLAIM-146
 ---
 <!-- inactive-ok-file: CLAIM-095 — Proposed; open, and cited as open: the claim, argument or reading is under test, not settled -->
-<!-- inactive-ok-file: LIT-784 — Unavailable; unread here or set aside, cited as what the exchange or manuscript names and not leaned on -->
 
 # CLAIM-023: The contribution: a testable fidelity account
 

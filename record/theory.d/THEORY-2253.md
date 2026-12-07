@@ -33,7 +33,6 @@ summary: >-
   history-dependent validity does not glue. Proposed until its
   promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-2344 — Skimmed; the reading this account comes from -->
 
 # THEORY-2253: Wired sheaf machines are again machines
 

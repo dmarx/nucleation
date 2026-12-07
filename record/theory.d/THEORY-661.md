@@ -63,7 +63,6 @@ summary: >-
 bears_on:
 - QUESTION-218
 ---
-<!-- inactive-ok-file: LIT-1127 — Deferred; works registered unread, cited as open, nothing here rests on them -->
 <!-- inactive-ok-file: CLAIM-157 THEORY-257 — Proposed; claims that rest on this result and neighbouring accounts, named for context -->
 <!-- inactive-ok-file: CLAIM-173 — Rejected; the objection named for what the theorem does not settle -->
 

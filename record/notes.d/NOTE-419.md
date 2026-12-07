@@ -29,7 +29,6 @@ summary: >-
   logarithm has its argument inverted.
 ---
 
-<!-- inactive-ok-file: LIT-328 — Unavailable: Landauer 1961 is unread; named because the paper compares its bound with it, not leaned on -->
 
 # NOTE-419: Statistical physics of self-replication
 

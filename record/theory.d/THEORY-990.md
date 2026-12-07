@@ -32,10 +32,7 @@ history:
     evidence for this "preliminary and indirect".
 - version: 2
   date: '2026-10-27'
-  note: >-
-    A dated note added: the causal scrubbing induction result,
-    registered and read on 2026-10-27, qualifies the small-model
-    anchor this account argues from. Status unchanged.
+  note: note
 tags:
 - representation-learning
 - learning-theory

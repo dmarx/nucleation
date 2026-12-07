@@ -14,15 +14,6 @@ statement: >-
   abstractions
 version: 3
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: the circuits works read on 2026-10-26 give a
-    trained-network case of refinement, not of a change of basis;
-    constructed and instrument-level cases of the thesis's shape;
-    the source of the basis freedom in transformers; and its form
-    for dictionaries, filed as QUESTION-274. None meets the
-    promote_when. Status, title and promote_when are unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

@@ -10,15 +10,6 @@ statement: >-
   observables in more than two contexts
 version: 3
 history:
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    Moved to Proposed by the owner's ruling of 2026-10-27 on the
-    status review (ADR-057). Its second clause, that the change
-    matters for observables in more than two contexts, is the part
-    THEORY-168 keeps Proposed: LIT-831 asserts it with no worked
-    example. THEORY-722 (Active) shows only that the change can bite
-    in three or more contexts, not that it does.
 - version: 3
   date: '2026-10-28'
   note: >-

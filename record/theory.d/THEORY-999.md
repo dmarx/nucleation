@@ -20,13 +20,6 @@ history:
     features, the inequality and the numbers are the record's, re-derived
     below step by step and checked numerically, which meets the condition
     for Active under ADR-047 v2.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: the stick-breaking construction this account
-    compares against was registered and read on 2026-10-27 (LIT-1627);
-    its 8.97 is confirmed exactly (THEORY-1041) and the reason given for
-    its closeness qualified. Title and status unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-

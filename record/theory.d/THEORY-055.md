@@ -1,6 +1,26 @@
 ---
 number: 55
 status: Proposed
+status_note: >-
+  On 2026-10-30: The record holds none of the results promote_when
+  names. Kuppens et al. (LIT-1872, NOTE-1423), read in full, find no
+  appraisal and no action tendency singly necessary or sufficient for
+  anger in recalled episodes. That weighs against the claim that
+  emotions differ by mode: the nearest item to Frijda's hostility,
+  wanting to express opposition, was only marginally associated with
+  anger. But the study varies which episodes are recalled, not an
+  event's pertinence. Every variable is the same person's report. Every
+  situation was unpleasant, so concern pertinence may have held
+  throughout. The rival predicts the same result, and promote_when sets
+  this kind of evidence aside. LIT-546 and LIT-550 remain Unavailable.
+
+  On 2026-11-29: The record holds no result that only the order of
+  explanation can account for: no mode of readiness found common to an
+  emotion category's instances across contexts and absent from other
+  categories, and no event held fixed while its pertinence to a concern
+  switches the emotion. Kuppens et al. (LIT-1872) weigh against modes
+  but are the kind of evidence the promote_when sets aside, and LIT-546
+  and LIT-550 remain Unavailable.
 formerly:
 - THEORY-tmplvap0
 promote_when: >-
@@ -70,7 +90,6 @@ summary: >-
 answers:
 - QUESTION-044
 ---
-<!-- inactive-ok-file: LIT-546 LIT-550 — Unavailable, no lawful full text; named as the fuller statements of appraisal theory that this account cannot lean on -->
 <!-- inactive-ok-file: THEORY-057 THEORY-045 THEORY-056 — Proposed; the rival and the neighbours, stated as such -->
 
 # THEORY-055: Appraisal elicits emotion as action readiness
@@ -194,21 +213,3 @@ well as substance.
 - **Lazarus's version is not held.** Concern pertinence here is Frijda's
   term. Whether Lazarus's relational themes are the same account is not
   something the record can say until [LIT-550](../literature.d/LIT-550.md) is read.
-
-## Note of 2026-10-30: what holds it back
-
-The record holds none of the results promote_when names. Kuppens et al.
-([LIT-1872](../literature.d/LIT-1872.md), [NOTE-1423](../notes.d/NOTE-1423.md)), read in full, find no appraisal and no
-action tendency singly necessary or sufficient for anger in recalled
-episodes. That weighs against the claim that emotions differ by mode:
-the nearest item to Frijda's hostility, wanting to express opposition,
-was only marginally associated with anger. But the study varies which
-episodes are recalled, not an event's pertinence. Every variable is the
-same person's report. Every situation was unpleasant, so concern
-pertinence may have held throughout. The rival predicts the same result,
-and promote_when sets this kind of evidence aside. [LIT-546](../literature.d/LIT-546.md) and [LIT-550](../literature.d/LIT-550.md)
-remain Unavailable.
-
-## Note of 2026-11-29: what holds it back
-
-The record holds no result that only the order of explanation can account for: no mode of readiness found common to an emotion category's instances across contexts and absent from other categories, and no event held fixed while its pertinence to a concern switches the emotion. Kuppens et al. ([LIT-1872](../literature.d/LIT-1872.md)) weigh against modes but are the kind of evidence the promote_when sets aside, and [LIT-546](../literature.d/LIT-546.md) and [LIT-550](../literature.d/LIT-550.md) remain Unavailable.

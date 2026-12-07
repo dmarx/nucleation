@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Promoted to Active at the status review's ruling (the owner delegated
-    these rulings), under ADR-057: THEORY-2295 moved from grounds to
-    corroborated_by (ADR-058: the derivation re-derives the H_2 = 0 case
-    it cites); derivation and scripts re-checked; no objection.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-

@@ -1,6 +1,17 @@
 ---
 number: 221
 status: Proposed
+status_note: >-
+  On 2026-10-30: For teasing, the intention-based reading is still
+  missing. Harnish (LIT-1850) confirms that Bach and Harnish individuate
+  communicative acts by the attitude the speaker R-intends to be
+  recognized, with context only as input to the hearer's inference.
+  Berdini (LIT-1877) quotes them that acts "at best ... create mutual
+  beliefs ... about rights and obligations" (1979, p. 124). Neither text
+  mentions teasing, reproach or standing, and the book (LIT-1040) is
+  unread. Harnish's suggestion that expressed attitude and liability to
+  censure coincide (p. 38) leaves open whether QUESTION-073's dispute is
+  verbal.
 formerly:
 - CLAIM-tmpc25sn
 title: 'Intention-based rivals meet the defeat condition'
@@ -55,11 +66,9 @@ summary: >-
 bears_on:
 - QUESTION-073
 ---
-<!-- inactive-ok-file: LIT-1041 LIT-1040 — Unavailable; Grice 1975 read only in part and Bach and Harnish unread, no full lawful copy reached, named in the note of 2026-10-13 as filed, not leaned on -->
 <!-- inactive-ok-file: CLAIM-151 — Proposed; open, and cited as the claim this objection is to -->
 <!-- inactive-ok-file: CLAIM-111 CLAIM-137 — Proposed; cited as the claim that uses that model and the theses that rest on CLAIM-151, not as settled -->
 <!-- inactive-ok-file: CLAIM-139 — Superseded by CLAIM-204; cited as it stood, not as what the record now holds -->
-<!-- inactive-ok-file: LIT-780 LIT-785 — Unavailable; Goffman and Austin, unread here, cited as named and not leaned on -->
 <!-- inactive-ok-file: CLAIM-160 CLAIM-171 — Proposed; cited in a note of 2026-10-12 as open, for what each holds, not as settled -->
 
 # CLAIM-221: Intention-based rivals meet the defeat condition
@@ -239,15 +248,3 @@ of the speaker's intention counts as a relation in [CLAIM-151](CLAIM-151.md)'s s
 Neither text decides that. For teasing neither text says anything, and
 Bach and Harnish, the work most likely to, is unread. The objection stays
 open.
-
-## Note of 2026-10-30: what holds it back
-
-For teasing, the intention-based reading is still missing. Harnish
-([LIT-1850](../literature.d/LIT-1850.md)) confirms that Bach and Harnish individuate communicative
-acts by the attitude the speaker R-intends to be recognized, with context
-only as input to the hearer's inference. Berdini ([LIT-1877](../literature.d/LIT-1877.md)) quotes
-them that acts "at best ... create mutual beliefs ... about rights and
-obligations" (1979, p. 124). Neither text mentions teasing, reproach or
-standing, and the book ([LIT-1040](../literature.d/LIT-1040.md)) is unread. Harnish's suggestion that
-expressed attitude and liability to censure coincide (p. 38) leaves open
-whether [QUESTION-073](../questions.d/QUESTION-073.md)'s dispute is verbal.

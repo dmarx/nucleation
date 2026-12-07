@@ -11,12 +11,6 @@ statement: >-
   any mechanism for collective decision or coordinated intervention
 version: 5
 history:
-- version: 2
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: Seeley et al. read (NOTE-1411);
-    supports decision without a controller by cross-inhibition, with
-    two precisions. The design is unchanged.
 - version: 3
   date: '2026-11-11'
   note: >-
@@ -37,10 +31,7 @@ history:
     (ADR-085). No other change.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: run by LEAD-087 after a criterion was
-    stated in advance (TERM-149, TERM-148); the executed
-    study is CASE-362. The design is unchanged. No other change.
+  note: note
 standing: stipulated
 kind: proposed-study
 tags:
@@ -67,7 +58,6 @@ bears_on:
 - QUESTION-260
 ---
 <!-- inactive-ok-file: TERM-149 TERM-148 — new, filed by LEAD-087's run -->
-<!-- inactive-ok-file: LIT-2330 — Deferred; cited in the note of 2026-11-12 for what each holds, not as settled -->
 <!-- inactive-ok-file: THEORY-1800 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # CASE-145: Perspective without collective agency

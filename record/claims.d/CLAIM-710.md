@@ -11,42 +11,6 @@ statement: >-
   which an unfolding decision can still be interrupted
 version: 15
 history:
-- version: 2
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Hong Kong Monetary Authority (LIT-2696) read on 2026-11-16, NOTE-2018. No change of status or title.
-- version: 3
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Natali et al. (LIT-2687) read on 2026-11-16, NOTE-2033. No change of status or title.
-- version: 4
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Alfrink et al. (LIT-2684) read on 2026-11-16, NOTE-2016. No change of status or title.
-- version: 5
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Herd and Moynihan (LIT-2699) read on 2026-11-16, NOTE-2021. No change of status or title.
-- version: 6
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Frey and Schneider (LIT-2704) read on 2026-11-16, NOTE-1995. No change of status or title.
-- version: 7
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Citron (LIT-2719) read on 2026-11-16, NOTE-2003. No change of status or title.
-- version: 8
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Bovens and Zouridis (LIT-2661) read on 2026-11-16, NOTE-2030. No change of status or title.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: de Boer and Raaphorst (LIT-2674) read on 2026-11-16, NOTE-1997. No change of status or title.
-- version: 10
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Elish (LIT-2665) read on 2026-11-16, NOTE-2019. No change of status or title.
 - version: 11
   date: '2026-11-18'
   note: >-
@@ -67,23 +31,9 @@ history:
     citizen must open, which corroborates the claim. Carried over at
     the reconciliation of 2026-11-18 from the continuation filing's
     duplicate entry.
-- version: 13
-  date: '2026-11-22'
-  note: >-
-    A dated note added: Frischmann and Benesch (LIT-3136) registered and read on 2026-11-22 for LEAD-152, NOTE-2359. No change of status or title.
-- version: 14
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 13 abstract, §5 (ADR-147). No
-    change of title or status.
 - version: 15
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries dependence-and-domination as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -129,8 +79,6 @@ summary: >-
 <!-- unresolved-ok-file: CLAIM-tmp11xvc — the continuation filing's entries, folded into this record's at the reconciliation of 2026-11-18 and never merged; named for provenance -->
 <!-- inactive-ok-file: CLAIM-715 CLAIM-730 — filed from the continuation of the same exchange on 2026-11-17, Proposed -->
 <!-- inactive-ok-file: CASE-250 — Proposed; a case that uses "friction" in another sense -->
-<!-- inactive-ok-file: LIT-2660 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
-<!-- inactive-ok-file: LIT-2676 — Proposed or Deferred; filed from the exchange "Assess Depp Heard Abuse" or its readings, cited with its standing -->
 # CLAIM-710: Removing friction can remove interruptibility
 
 ## The claim

@@ -58,14 +58,6 @@ history:
     among them named by the claim it returned to; its standing is kept,
     Proposed becoming Proposed. The synthesis's own history stays on
     SYNTHESIS-002.
-- version: 7
-  date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
 - version: 8
   date: '2026-11-11'
   note: >-
@@ -86,56 +78,9 @@ history:
     second, as ADR-085 supplies it through `bears_on` QUESTION-041.
     Reported by the synthesis review of 2026-11-11 (seventh round).
     No other change.
-- version: 9
-  date: '2026-11-16'
-  note: >-
-    A dated note added: Rubel, Castro and Pham (LIT-2691) read on 2026-11-16, NOTE-2031. No change of status or title.
-- version: 10
-  date: '2026-11-17'
-  note: >-
-    A dated note: A41 §6 of the exchange "Assess Depp Heard Abuse"
-    draws from the claim a rule of restriction, that capabilities
-    needed to make justified objections effective deserve special
-    protection against restriction by those whose conduct the
-    objections would constrain. No other change. A dated note: four
-    turns of the exchange "Assess Depp Heard Abuse" restate the
-    second-order duty, widen it to every capability an authority needs
-    for the duties that justify it, and ground it in that
-    justification. No other change. A dated note: the exchange "Assess
-    Depp Heard Abuse" restates the claim's antecedent as a second-
-    order principle and derives its duty from a means–end principle
-    and four conditions (ARG-114); A's uses of the claim are
-    checked. No other change.
-- version: 11
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §14.4 and A59 use its proposition as a step;
-    A59 cites it. No other change.
-- version: 12
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract, §7 (ADR-147). No
-    change of title or status.
-- version: 13
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 11. No other
-    change.
-- version: 14
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12, U9–A14, U10–A16. No other change.
 - version: 15
   date: '2026-11-28'
-  note: >-
-    A dated note: A18 §16 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) extends the duty from criticism
-    now available to criticism still possible, filed as QUESTION-
-    tmplss33. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-

@@ -83,7 +83,6 @@ bounds:
 - CLAIM-509
 ---
 <!-- inactive-ok-file: THEORY-1203 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: LIT-1597 — Open, Deferred, Unavailable, Proposed or unmerged; the question this answers in part, the reading it comes from and the works set beside it, nothing here rests on them -->
 
 # THEORY-1099: Host complexity predates the mitochondrion
 

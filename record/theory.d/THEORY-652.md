@@ -28,7 +28,6 @@ summary: >-
   cases.
 ---
 
-<!-- inactive-ok-file: LIT-331 — Unavailable; named as the later generalisation, not read -->
 
 # THEORY-652: Semisimple algebras are sums of matrix algebras
 

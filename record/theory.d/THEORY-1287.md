@@ -40,7 +40,7 @@ summary: >-
   system's edge is. That leaves the mechanism's boundary to be fixed some
   other way.
 ---
-<!-- inactive-ok-file: LIT-832 LIT-1930 LIT-1931 CASE-163 — Proposed, Open, Unavailable or Unfetched; the claim drawn from this reading, the question it bears on, and the unread texts that state the criterion, cited as open -->
+<!-- inactive-ok-file: CASE-163 — Proposed, Open, Unavailable or Unfetched; the claim drawn from this reading, the question it bears on, and the unread texts that state the criterion, cited as open -->
 
 # THEORY-1287: Mechanist experiments don't fix boundaries
 

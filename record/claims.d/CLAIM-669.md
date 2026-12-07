@@ -36,40 +36,9 @@ history:
     encumbrance within an existing dependency; this claim is the second,
     and the first, A's original sense, which the record does not hold
     elsewhere, is filed as CLAIM-670 and named in `complements`.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 5
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §6 states its proposition. No other change.
-- version: 6
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 §2 (ADR-147). No change of
-    title or status.
-- version: 7
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 12. No other
-    change.
 - version: 8
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -118,7 +87,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CASE-257 — filed from the exchange "About Plantation Paradise" (2026-11-12), Proposed -->
 <!-- inactive-ok-file: CLAIM-603 — Proposed; the record's claims this one joins or sets beside, cited with their standing -->
-<!-- inactive-ok-file: LIT-2522 — Unavailable; registered from the same exchange, unread -->
 <!-- inactive-ok-file: THEORY-1817 ARG-100 CLAIM-670 — filed with the readings of 2026-11-12, Proposed -->
 
 # CLAIM-669: Exploitation through successful inclusion

@@ -32,13 +32,6 @@ history:
     it is what control over recourse, one of the grounds of answerability,
     generates; carries rightful-power after its own line under ADR-085.
     No other change.
-- version: 5
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §11 and A76's concise thesis for the
-    manuscript state its proposition. No other change.
 - version: 6
   date: '2026-11-18'
   note: >-
@@ -64,10 +57,7 @@ history:
     change.
 - version: 8
   date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 13. No other
-    change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -205,7 +195,6 @@ conduct.
   demand answers".
 
 ## Note of 2026-11-17: Schlager and Ostrom, and Locke, read
-<!-- inactive-ok-file: NOTE-2077 — new readings and theory of 2026-11-18, Proposed or Skimmed -->
 
 Schlager & Ostrom 1992, read ([NOTE-2062](../notes.d/NOTE-2062.md), [THEORY-1957](../theory.d/THEORY-1957.md)): corroboration of the claim's structural premise, which the THEORY carries. Authority over one level does not carry authority over the next: "The five property rights are independent of one another" (p. 252); "It is possible ... to have management rights without exclusion rights" (p. 252); and holding collective-choice rights is "the difference between exercising a right and participating in the definition of future rights to be exercised" (p. 251), with a constitutional level above that, at which "Constitutional-choice actions entail devising collective-choice rules" (n. 2). What the paper does not address is challenge: its upper levels devise operational rules; they are not the cost, timing, forum or remedy of contesting a decision. It adds an observation the claim may use: "Since authorized users do not design the rules they are expected to follow, they are less likely to agree to the necessity and legitimacy of the rules" (p. 257). Locke's Second Treatise, skimmed ([NOTE-2077](../notes.d/NOTE-2077.md)), gives a classical form of the claim's refusal of self-certification: to "who shall be judge whether his trustee or deputy acts well", "The people shall be judge" (§240), not the trustee. No status changes.
 

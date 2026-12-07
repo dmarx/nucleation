@@ -13,19 +13,9 @@ history:
     exchange "Alignment consequences brainstorm" (ChatGPT, 2026-11-26).
     The checks against luria 1.11.0, the trial's arms and its criteria
     are the assistant's (Claude, in this session).
-- version: 2
-  date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries records-of-inquiry as well, as proposed in the black-
-    sheep sections of the line summaries, rechecked and checked against
-    ADR-085. No other change.
 - version: 3
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: costed
 delegation: human
 method:
@@ -62,7 +52,7 @@ summary: >-
   the assistant's (Claude, in this session), and adopting them is the
   owner's call.
 ---
-<!-- inactive-ok-file: CLAIM-1394 CLAIM-1369 CLAIM-1068 TERM-186 LIT-3310 — Proposed, or cited for its design; the hypotheses this trial tests and the measures it borrows, cited on 2026-11-26 -->
+<!-- inactive-ok-file: CLAIM-1394 CLAIM-1369 CLAIM-1068 TERM-186 — Proposed, or cited for its design; the hypotheses this trial tests and the measures it borrows, cited on 2026-11-26 -->
 
 # LEAD-307: Pilot logical cooling with ghost retrieval on one research line: a retention field independent of standing, working views that stand in for tiers without moving files, a catalogue of cooled entries, and a log of every recovery
 

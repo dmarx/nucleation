@@ -19,13 +19,6 @@ history:
     scanned, not read. Read together with the reply, LIT-961, and
     Huang et al., LIT-987, as one dispute. The toy-network arithmetic of
     §3.3 and A.3 was re-computed by script.
-- version: 2
-  date: '2026-10-27'
-  note: >-
-    A dated note added: ROME, the IOI circuit and DAS, which this
-    reading names, were registered and read on 2026-10-26 and are
-    cited by code; the random-MLP DAS control is set beside DAS's
-    own random-network control. The reading is unchanged.
 - version: 3
   date: '2026-10-27'
   note: >-

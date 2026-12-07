@@ -6,54 +6,9 @@ formerly:
 title: 'Under what conditions do initially equivalent adaptive operators differentiate into functionally complementary specialists that each have positive recovery growth when rare, rather than into roles kept in place by external load balancing or by persistent authority asymmetries?'
 version: 8
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A19 §5 asked this question's
-    alternative of institutions. The question is unchanged.
-- version: 3
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added, from the readings of Hofbauer and
-    Schreiber, Chizat and Bach, Marsland et al., Power et al. and
-    Letten et al. The question is unchanged.
-- version: 4
-  date: '2026-10-29'
-  note: >-
-    Note of 2026-10-29 added: in the symmetric potential case the
-    invasion graph is acyclic (THEORY-1168); Ito and Kaneko a
-    candidate case, not evidence; Chesson 1990 Unfetched and 1994
-    Unavailable. The question is unchanged.
-- version: 5
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-065 run; Ito and Kaneko's core is
-    refilled when removed and recovered when made rare (CASE-313,
-    CLAIM-875). The question is unchanged.
-- version: 6
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-049's restricted theorem
-    (CLAIM-885) and counterexample (CLAIM-886), checked in
-    CASE-322. With residents frozen, recovery is assured under the
-    theorem's conditions; against residents that re-adapt it can fail.
-    The question is unchanged.
-- version: 7
-  date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: LEAD-016's run of CASE-117
-    (CASE-341); the recovery exponent at rarity under
-    softmax-gradient routing (CLAIM-918); refill pre-empts
-    recovery (CLAIM-919). The question is unchanged.
 - version: 8
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added: Chesson (2011), the stand-in for Chesson
-    1990, read (NOTE-2380, THEORY-2287). Stable coexistence is
-    recovery from low density; in the potential case the two-component
-    recovery test is Chesson's criterion (CLAIM-1181). The question
-    is unchanged.
+  note: note
 tags:
 - complex-systems
 - ecology
@@ -77,8 +32,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-918 CLAIM-919 — Proposed, filed 2026-11-22 by LEAD-016's study and cited in the note of that date -->
 <!-- inactive-ok-file: CLAIM-885 CLAIM-886 CASE-322 — Proposed, filed 2026-11-22 by LEAD-049 and cited in the note of that date -->
-<!-- inactive-ok-file: LIT-1219 — Unavailable since 2026-10-29; Chesson's stabilizing mechanisms, cited as the source of the first outcome's name, not reached, nothing here rests on it -->
-<!-- inactive-ok-file: LIT-1826 LIT-1827 — Unfetched and Unavailable since 2026-10-29; Chesson 1990 and 1994, cited in the note of that date as not read, nothing here rests on them -->
 
 # QUESTION-132: Under what conditions do initially equivalent adaptive operators differentiate into functionally complementary specialists that each have positive recovery growth when rare, rather than into roles kept in place by external load balancing or by persistent authority asymmetries?
 

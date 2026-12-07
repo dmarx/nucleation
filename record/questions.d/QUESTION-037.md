@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Answered, at the owner's word in the promotion review of 2026-12-07:
-    "mark the eight questions Answered". Its answer CLAIM-186 and
-    CLAIM-185 are Active from the same change (ADR-049).
+  note: status
 tags:
 - design-rationale
 - epistemology
@@ -61,7 +58,6 @@ over time, which is what this question asks.
 
 ## Note of 2026-10-31: the metaphor's ancestor, and who individuates
 
-<!-- inactive-ok-file: LIT-1648 — Unavailable, Open or Proposed; Simondon's book unread, the question filed the same day, and the candidate answer -->
 
 This question's metaphor, a supersaturated solution that holds more than
 it fixes until a site forms, is Simondon's paradigm of individuation from

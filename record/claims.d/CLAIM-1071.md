@@ -1,6 +1,14 @@
 ---
 number: 1071
 status: Proposed
+status_note: >-
+  On 2026-11-23: The causal-state clause was shown false at this review
+  and corrected the same day (version 2): a two-state Markov drive with
+  rows (0.9, 0.1) and (0.2, 0.8) keeps about 0.38 nats it does not carry
+  to the next input. The corrected reading, and the bound it states from
+  THEORY-026 for kernels that keep their equilibrium stationary, want a
+  checked re-derivation in scratch/ before the ruling is made; nothing
+  else holds it back.
 formerly:
 - CLAIM-tmpcbdgm
 title: 'Effortlessness as predictive economy'
@@ -28,12 +36,7 @@ history:
     date.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    Carries learned-structure as well, at ADR-085: it bears on
-    QUESTION-494, whose first line is learned-structure, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 role: supposed
 warrant: interpretive
 defeated_if: A model of acting with feedback in which the efficient agents
@@ -117,15 +120,6 @@ about effortless action.
 [THEORY-026](../theory.d/THEORY-026.md) is Active, but its feedback result is one channel. The step
 from dissipated work to felt or organizational effort is a reading, not
 a derivation.
-
-## Note of 2026-11-23: what holds it back
-
-The causal-state clause was shown false at this review and corrected the
-same day (version 2): a two-state Markov drive with rows (0.9, 0.1) and
-(0.2, 0.8) keeps about 0.38 nats it does not carry to the next input. The
-corrected reading, and the bound it states from [THEORY-026](../theory.d/THEORY-026.md) for kernels that
-keep their equilibrium stationary, want a checked re-derivation in scratch/
-before the ruling is made; nothing else holds it back.
 
 ## Note of 2026-11-23: the re-derivation checked in scratch/
 

@@ -15,11 +15,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - philosophy-of-science
 - epistemology
@@ -39,7 +35,6 @@ summary: >-
   The central account of [LIT-2322](../literature.d/LIT-2322.md), skimmed in [NOTE-1827](../notes.d/NOTE-1827.md). Proposed until
   its promote_when is met.
 ---
-<!-- inactive-ok-file: NOTE-1827 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # THEORY-1797: Carnap's explication is conceptual engineering
 

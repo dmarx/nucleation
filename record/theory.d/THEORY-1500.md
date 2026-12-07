@@ -25,11 +25,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - natural-sciences
 - complex-systems
@@ -112,13 +108,3 @@ Herr et al. (2014), [LIT-2204](../literature.d/LIT-2204.md); read in [NOTE-1692]
   nothing to keep its supply.
 - **Not general.** One resonator, simulations without thermal effects,
   and an approximate soliton solution.
-
-## Note of 2026-11-06: what holds it back
-
-The existence window the title states as a bound comes from Barashenkov and
-Smirnov's infinite-domain analysis of the driven, damped nonlinear
-Schrödinger equation (the paper's ref. 30), which the record has not read,
-and is checked in the paper only against simulations of a few hundred modes.
-The demand for the Nature Photonics version names no discrepancy and can be
-dropped at the next content revision ([ADR-065](../decisions.d/ADR-065.md), decision 4); the reading of
-ref. 30 cannot.

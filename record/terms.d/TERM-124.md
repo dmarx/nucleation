@@ -1,6 +1,15 @@
 ---
 number: 124
 status: Proposed
+status_note: >-
+  On 2026-11-18: Not adopted: one use departs from the definition.
+  CLAIM-730's title says "the rule dominates them without anyone
+  actively intervening", making a rule the holder where relatum 2
+  requires an agent or role, which is this term's first condition under
+  "What would unsettle it". Either CLAIM-730 names the holder, whoever
+  controls the slow level's revision, or the term widens relatum 2.
+  Every other user means the term's one sense, and CLAIM-727 was found
+  not to be stated in it and no longer lists it.
 formerly:
 - TERM-tmpc9uv8
 title: 'domination'
@@ -12,26 +21,9 @@ statement: >-
   standard declared with the judgment
 version: 3
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
 - version: 3
   date: '2026-11-17'
-  note: >-
-    A dated note: A39 §6 of the exchange "Assess Depp Heard Abuse"
-    proposes control over the timing of irreversibility as one of the
-    terms whose unanswerable control is domination, and A71 §10
-    separates first-order contestability from the answerability the
-    term requires. No other change. A dated note: A81 §4 of the
-    exchange "Assess Depp Heard Abuse" restricts the term to the
-    conditions of effective contestation and proposes a counterfactual
-    test for the capacity it names. No other change.
+  note: note
 tags:
 - ethics
 - society-and-governance
@@ -60,7 +52,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: ADR-167 CLAIM-730 CLAIM-1706 CLAIM-1722 THEORY-2379 — Proposed, Rejected or new; entries this filing cites as open -->
 <!-- inactive-ok-file: CLAIM-624 CLAIM-603 — Proposed; the record's entries this term draws its wording from or sets beside, cited with their standing -->
-<!-- inactive-ok-file: LIT-1614 until 2027-02-13 — Unavailable; Pettit, the source CLAIM-545's clause follows, unread; ask again whether a lawful copy has appeared -->
 
 # TERM-124: domination
 
@@ -150,10 +141,6 @@ A adds a test for the capacity: Δ_A α_J(u_A) = α_J(u_A) − α_J(u_A^0), B's 
 The term's "declared standard of answerability" had no definition on the record. [TERM-126](TERM-126.md), filed from the same exchange, proposes one.
 
 No status changes.
-
-## Note of 2026-11-18: what holds it back
-
-Not adopted: one use departs from the definition. [CLAIM-730](../claims.d/CLAIM-730.md)'s title says "the rule dominates them without anyone actively intervening", making a rule the holder where relatum 2 requires an agent or role, which is this term's first condition under "What would unsettle it". Either [CLAIM-730](../claims.d/CLAIM-730.md) names the holder, whoever controls the slow level's revision, or the term widens relatum 2. Every other user means the term's one sense, and [CLAIM-727](../claims.d/CLAIM-727.md) was found not to be stated in it and no longer lists it.
 
 ## Note of 2026-12-02: grounded on an expected reading
 

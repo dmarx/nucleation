@@ -35,7 +35,6 @@ summary: >-
   Named in [QUESTION-297](../questions.d/QUESTION-297.md) and [NOTE-1291](../notes.d/NOTE-1291.md). Filed by the backlog audit of
   2026-11-19.
 ---
-<!-- inactive-ok-file: LIT-1678 LIT-1692 LIT-1715 LIT-1764 — Unfetched; cited in the backlog audit of 2026-11-19 -->
 <!-- inactive-ok-file: CLAIM-644 CLAIM-1017 CLAIM-1182 CLAIM-1103 ARG-229 THEORY-2297 THEORY-2280 THEORY-2299 THEORY-2303 THEORY-2293 — filed by the lead run of 2026-11-23 -->
 
 # LEAD-156: Search for human studies that separate the germline route of intergenerational trauma from the uterine, parenting and cultural routes, and for studies of descendants' distress against group identification

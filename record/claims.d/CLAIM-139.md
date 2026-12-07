@@ -35,17 +35,7 @@ history:
     CLAIM-204 is the restatement that keeps both. Status unchanged.
 - version: 3
   date: '2026-10-29'
-  note: >-
-    Superseded by CLAIM-204 by the owner's delegated ruling of
-    2026-10-29, open since 2026-10-10. CLAIM-204 keeps the four
-    clauses, takes CLAIM-217's standard into the first and CLAIM-223's
-    reading into the fourth, so the receiver is back and the analyst
-    certifies the identifiable part (CLAIM-140, CLAIM-211), and
-    replaces the third defeat disjunct that CLAIM-206 showed always
-    met or undecidable. CLAIM-215 now complements CLAIM-204. ARG-029,
-    whose verdict is that the exchange stepped from class to kind
-    without an argument, still concludes this claim. The text below is
-    unchanged.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -208,13 +198,6 @@ thesis that way. Both are proposals. This entry keeps A218's words, and its
 defeat condition is now bound to a margin, a power and observables fixed
 before the data ([CLAIM-238](CLAIM-238.md)), with transfer tested between languages
 ([CLAIM-222](CLAIM-222.md)).
-
-## Note of 2026-10-29: what holds it back
-
-Four of its five premises are Proposed: [CLAIM-151](CLAIM-151.md), [CLAIM-142](CLAIM-142.md), [CLAIM-135](CLAIM-135.md) and
-[CLAIM-077](CLAIM-077.md). [CASE-055](../cases.d/CASE-055.md) has not been run, and [CLAIM-206](CLAIM-206.md) and [CLAIM-216](CLAIM-216.md) have no
-Active counter. Whether [CLAIM-204](CLAIM-204.md) supersedes it is an owner ruling open since
-2026-10-10.
 
 ## Note of 2026-10-29: superseded
 

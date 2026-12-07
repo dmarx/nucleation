@@ -26,12 +26,7 @@ history:
     change.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active at the owner's word ("open the follow-up PR as recommended"),
-    in the follow-up to the promotion review of 2026-12-07 (ADR-187;
-    the curation entry of 2026-12-07 08:56, section 10). Its only hold is
-    a missing case, carried by LEAD-443. The premise check found
-    nothing else on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -129,12 +124,3 @@ That a team or an ecosystem is a self, or that a harmonious organization
 has a subject of experience. A24 §7 calls the ecological mode of
 flow-like coordination "an analogy to psychological flow, not evidence
 that the team experiences a flow state as a subject".
-
-## Note of 2026-11-23: what holds it back
-
-<!-- inactive-ok-block: TERM-162 — Proposed; the term it uses -->
-It uses [TERM-162](../terms.d/TERM-162.md), not adopted, and its defeated_if is stated in that
-term's conjuncts; no case in the record shows a self-like organization
-(integrated governance of its discrepancies, persistence through turnover)
-unified by harmonious integration without a single perspective, which the
-'can be unified' needs.

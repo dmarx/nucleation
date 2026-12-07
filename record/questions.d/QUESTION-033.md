@@ -28,7 +28,6 @@ summary: >-
   answer changes over time. It sharpens [QUESTION-009](QUESTION-009.md) by asking about
   drive before asking about agency.
 ---
-<!-- inactive-ok-file: NOTE-1773 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: CASE-244 CLAIM-660 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
 <!-- inactive-ok-file: CLAIM-158 CLAIM-167 — Proposed; the owner's claims and the reply this question follows from, open -->
 <!-- inactive-ok-file: QUESTION-009 — Deferred; the agency question this sharpens -->

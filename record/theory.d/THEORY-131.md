@@ -33,11 +33,7 @@ history:
     thesis and not only that French argues it. The claim is unchanged.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - social-ontology
 - personhood
@@ -127,17 +123,6 @@ private reason differs from the corporation's.
   what a corporation wills: its established policy. For the unwilling
   corporation that ground is a difficulty, since in his account a radical
   change of policy makes a new corporation.
-
-## Note of 2026-10-29: what holds it back
-
-Kept Proposed by the eleventh status review. Read in full ([NOTE-568](../notes.d/NOTE-568.md)), but
-the title states French's conclusion, which the paper reaches by licensed
-redescription with no test. The record's nearest case, [CASE-151](../cases.d/CASE-151.md), does not
-meet the promote_when's first half. There conduct persisted through some
-5,300 firings and was traced to the sales model, but it broke the bank's
-own rules, so on French's criterion it was not a corporate intentional
-act. The classic objection, Velasquez's ([LIT-1429](../literature.d/LIT-1429.md), [LIT-1432](../literature.d/LIT-1432.md)), is
-registered and unread, so it is unanswered.
 
 ## Note of 2026-11-22: Mulgan, read
 

@@ -1,6 +1,15 @@
 ---
 number: 135
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its promote_when is unmet: the review classifies
+  published reports and adds no data, and no experiment has been read in
+  which disrupting suppression in a lineage without described
+  cancer-like growth lets cheating cells arise and spread, nor
+  comparative work showing suppression scaling with body size across
+  independent origins of multicellularity. It could be narrowed to what
+  Aktipis et al. report and propose, keeping the wide form as a Proposed
+  THEORY under ADR-047's kind 1, if a claim comes to need only that.
 formerly:
 - THEORY-tmp66bwr
 promote_when: >-
@@ -53,7 +62,6 @@ corroborates:
 - CLAIM-060
 - CLAIM-359
 ---
-<!-- inactive-ok-file: NOTE-1758 — Skimmed; the reading filed from the same exchange -->
 <!-- inactive-ok-file: THEORY-141 — Proposed; cited for context or as the source of this reading, nothing here rests on its being settled -->
 
 # THEORY-135: Multicellularity is a cheater-suppression system
@@ -111,17 +119,6 @@ classify reports and add no data.
   cancer is also "a matter of being in an environment that has poor
   cheater detection and suppression" puts part of the failure in the
   collective, not only in the defecting units.
-
-## Note of 2026-10-29: what holds it back
-
-Its promote_when is unmet: the review classifies published reports and
-adds no data, and no experiment has been read in which disrupting
-suppression in a lineage without described cancer-like growth lets
-cheating cells arise and spread, nor comparative work showing
-suppression scaling with body size across independent origins of
-multicellularity. It could be narrowed to what Aktipis et al. report and
-propose, keeping the wide form as a Proposed THEORY under [ADR-047](../decisions.d/ADR-047.md)'s kind
-1, if a claim comes to need only that.
 
 ## Note of 2026-11-12: Neuron–tumor crosstalk in cancer: molecular mechanisms and translational advances (Jia, Zhao, Tang, Xie, Huang, Liang, Yang, Wu, Sun, Kwan, Sun, Xu 2026), read
 

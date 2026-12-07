@@ -11,11 +11,6 @@ statement: >-
   sums, and then the whole defect is ε·QC(I − VQ)
 version: 3
 history:
-- version: 2
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-781 identifies this claim's
-    coupling ratio with the spacing of a level in a tree-like time geometry. No change of status or title.
 - version: 3
   date: '2026-11-23'
   note: >-

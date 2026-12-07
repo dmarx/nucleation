@@ -24,7 +24,6 @@ summary: >-
 ---
 <!-- inactive-ok-file: THEORY-2216 CLAIM-431 CLAIM-432 — Proposed; the reading of Mulgan, 2026-11-22, and the claims it is set beside -->
 <!-- inactive-ok-file: THEORY-147 — Proposed; open, and cited as open: nothing here rests on its being settled -->
-<!-- inactive-ok-file: LIT-698 LIT-1429 LIT-1430 LIT-1431 LIT-1432 — Unavailable, no lawful full text; named for what its description or abstract says, not leaned on as read -->
 
 # QUESTION-265: Is "psychopathic" a category error when said of a corporation, or can the construct, its affective features included, be assigned to a corporation functionally, and if so, what in a corporation would remorse, or its absence, be?
 

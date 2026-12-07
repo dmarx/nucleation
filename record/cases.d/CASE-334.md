@@ -41,7 +41,6 @@ summary: >-
   session); adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: CLAIM-157 CASE-269 CASE-266 — Proposed; the criterion tested and the testbed whose kink is used -->
-<!-- inactive-ok-file: LIT-902 — Unavailable; cited for the design of the compensation test, which is described here in full -->
 
 # CASE-334: Block test on a phi4 kink and Kuramoto cluster
 

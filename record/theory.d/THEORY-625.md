@@ -1,6 +1,18 @@
 ---
 number: 625
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its promote_when is still unmet. Searle's 1990 paper
+  (LIT-490) is still unread, but Zaibert (LIT-1875, read in NOTE-1431)
+  quotes it page by page, and on his quotations it gives no
+  irreducibility argument: Searle offers irreducibility as an intuition
+  his arguments "suggest" (CIA 401), says "I have not demonstrated that
+  no such analysis could ever succeed" (CIA 406), and rejects Tuomela
+  and Miller by one counterexample (CIA 404). So the first deferred
+  argument is unlikely to come from LIT-490 either; the second, that a
+  status's deontology exceeds what a regulative rule in equilibrium
+  gives (THEORY-414), is still missing, and the record holds no
+  institution the analysis cannot state.
 formerly:
 - THEORY-tmprd3gk
 promote_when: >-
@@ -59,8 +71,6 @@ corroborates:
 <!-- inactive-ok-file: THEORY-414 — Proposed; the rival account, named as one end of the rivalry -->
 <!-- inactive-ok-file: QUESTION-007 — Deferred; named to say why no answers edge is filed -->
 <!-- inactive-ok-file: THEORY-043 THEORY-057 — Proposed; accounts that use this paper in their bodies, named and not leaned on -->
-<!-- inactive-ok-file: LIT-485 — Unavailable, no lawful full text; Searle's 1995 book, which this paper restates; nothing here is taken from the book itself -->
-<!-- inactive-ok-file: LIT-490 — Unavailable, no lawful full text; Searle's 1990 paper, cited by this paper for collective intentionality and not read -->
 
 # THEORY-625: Institutions are accepted status functions
 
@@ -160,16 +170,3 @@ failed for corporations and ledger money.
   only because its members represent it; a brain's parts do not represent
   the brain. [NOTE-388](../notes.d/NOTE-388.md) notes this could be the kind of asymmetry
   [THEORY-043](THEORY-043.md) asks for, as the reader's inference, not Searle's.
-
-## Note of 2026-10-30: what holds it back
-
-Its promote_when is still unmet. Searle's 1990 paper ([LIT-490](../literature.d/LIT-490.md)) is still
-unread, but Zaibert ([LIT-1875](../literature.d/LIT-1875.md), read in [NOTE-1431](../notes.d/NOTE-1431.md)) quotes it page
-by page, and on his quotations it gives no irreducibility argument: Searle
-offers irreducibility as an intuition his arguments "suggest" (CIA 401),
-says "I have not demonstrated that no such analysis could ever succeed"
-(CIA 406), and rejects Tuomela and Miller by one counterexample (CIA 404).
-So the first deferred argument is unlikely to come from [LIT-490](../literature.d/LIT-490.md) either;
-the second, that a status's deontology exceeds what a regulative rule in
-equilibrium gives ([THEORY-414](THEORY-414.md)), is still missing, and the record holds no
-institution the analysis cannot state.

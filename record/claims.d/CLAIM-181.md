@@ -1,6 +1,24 @@
 ---
 number: 181
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its own test is unmet, and no reading can meet it: a
+  move that mattered in an exchange and that the record still cannot
+  hold, or holds only by distorting it. CASE-131's distortion was caught
+  and the grammar amended, and ADR-032's literature roles were left in
+  prose by decision, which Shipman and Marshall would call informality
+  kept until formalizing pays, not loss.
+
+  On 2026-11-18: Rechecked after CASE-131's revision of 2026-11-07, line
+  bookkeeping only. Its own test is still unmet: no move that mattered
+  in an exchange is recorded that the record still cannot hold, or holds
+  only by distorting it.
+
+  On 2026-11-23: Checked CASE-300's correction of 2026-11-21 (one row
+  reclassified, counts unchanged) and NOTE-2353's reading (a parallel
+  from type inference): neither supplies the test still unmet, a move
+  that mattered in an exchange and that the record still cannot hold or
+  holds only by distorting it.
 formerly:
 - CLAIM-tmpas8q0
 title: 'Record fixes the grammar, not the shape'
@@ -45,52 +63,13 @@ history:
     structure that results belongs to the system and not to them", which
     goes beyond the text. No edge: the claim's evidence is the record's
     own, and the paper is a parallel. The title is unchanged.
-- version: 5
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 6
   date: '2026-11-08'
   note: >-
-    Carries nucleating-argument again beside its new line, at ADR-
-    tmpyb8vm's rule (version 2): an entry the split moved keeps the old
+    Carries nucleating-argument again beside its new line, at ADR-082's rule (version 2): an entry the split moved keeps the old
     line when it answers, refines or objects to one of that line's
     entries, and it objects to CLAIM-176, so it belongs to that claim's
     thread. No other change.
-- version: 7
-  date: '2026-11-10'
-  note: >-
-    Carries records-of-inquiry as well, at the sweep of ADR-085's
-    rule (2026-11-10): the entry takes part in that line's argument,
-    through the first line of an entry it names: records-of-inquiry,
-    since it objects to CLAIM-178. No other change.
-- version: 8
-  date: '2026-11-20'
-  note: >-
-    Note of 2026-11-20: the decision census (CASE-300) finds the
-    claim's mechanism in the misfits that were noticed. No change to the
-    claim.
-- version: 9
-  date: '2026-11-25'
-  note: >-
-    Joins the work luria-beyond-software (ADR-145): Article 2 of A45
-    in the exchange "Hyper article interpretation" states its proposition
-    or uses it as a step, in §4. No other change.
-- version: 10
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 03. No other
-    change.
-- version: 11
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment
-    consequences brainstorm" (ChatGPT, 2026-11-26), U7–A13: A13 §§5
-    and 8 read the claim as the record's own form of the risk the
-    exchange discussed, and list four further ways a record could
-    optimize its own upkeep. The claim is unchanged.
 - version: 12
   date: '2026-12-02'
   note: >-
@@ -267,21 +246,6 @@ category where it fits two. The paper studies formalisms imposed on users,
 not a vocabulary its users amend, and its remedy, formalization "as people
 reconceptualize their tasks", is what [CLAIM-419](CLAIM-419.md) says this record does.
 
-## Note of 2026-10-30: what holds it back
-
-Its own test is unmet, and no reading can meet it: a move that mattered in
-an exchange and that the record still cannot hold, or holds only by
-distorting it. [CASE-131](../cases.d/CASE-131.md)'s distortion was caught and the grammar amended,
-and [ADR-032](../decisions.d/ADR-032.md)'s literature roles were left in prose by decision, which
-Shipman and Marshall would call informality kept until formalizing pays,
-not loss.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CASE-131](../cases.d/CASE-131.md)'s revision of 2026-11-07, line bookkeeping only.
-Its own test is still unmet: no move that mattered in an exchange is
-recorded that the record still cannot hold, or holds only by distorting it.
-
 ## Note of 2026-11-20: the forcing, counted, in the decisions that answered it
 
 The decision census ([CASE-300](../cases.d/CASE-300.md)) coded the form each misfit took before the decision that answered it. Of the 88 decisions that changed the grammar, 71 answered a misfit. In 63 of those 71, the move had first been forced into the nearest category (43) or kept only in prose (20). Four more were cases where the grammar had made the record assert something false.
@@ -319,13 +283,6 @@ norms into mechanisms ([DP-3](../../docs/design-principles.md#dp-3)) makes the r
 a governed record synchronizes without convergence, and [CLAIM-1075](CLAIM-1075.md)
 (Proposed) as the reason a record must keep the interruptions that change
 its grammar. The claim is unchanged.
-
-## Note of 2026-11-23: what holds it back
-
-Checked [CASE-300](../cases.d/CASE-300.md)'s correction of 2026-11-21 (one row reclassified, counts
-unchanged) and [NOTE-2353](../notes.d/NOTE-2353.md)'s reading (a parallel from type inference): neither
-supplies the test still unmet, a move that mattered in an exchange and that
-the record still cannot hold or holds only by distorting it.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U7–A13)
 

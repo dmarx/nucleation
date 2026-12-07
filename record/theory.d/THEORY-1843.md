@@ -14,12 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    13". It is a premise of entries a manuscript's argument works in, and
-    the review of the premises found nothing on the record against holding
-    it.
+  note: status
 source:
 - LIT-2573
 bounds:
@@ -38,7 +33,6 @@ summary: >-
 bears_on:
 - QUESTION-071
 ---
-<!-- inactive-ok-file: LIT-2567 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Unavailable -->
 
 # THEORY-1843: Neoliberal power seduces rather than represses
 

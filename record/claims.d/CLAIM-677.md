@@ -22,12 +22,6 @@ history:
     narrows the lives open to people, the line's last clause. Its
     mechanisms stay with distributed-agency. CLAIM-674 complements
     its measure. Its own lines are unchanged.
-- version: 3
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A5 §2's automobile and AI
-    restatement. No other change.
 - version: 4
   date: '2026-12-02'
   note: >-
@@ -37,11 +31,7 @@ history:
     ADR-085. No other change.
 - version: 5
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -98,9 +88,7 @@ summary: >-
 <!-- inactive-ok-file: THEORY-1835 THEORY-1838 THEORY-1840 THEORY-1841 THEORY-1844 THEORY-1855 THEORY-1858 THEORY-1862 THEORY-1864 THEORY-1865 THEORY-1867 — filed from the exchange "Analyze technological civilization trap" or its readings of 2026-11-13, Proposed -->
 <!-- inactive-ok-file: CLAIM-670 — Proposed; the record's nearest claims, cited with their standing -->
 <!-- inactive-ok-file: ARG-104 — filed from the same exchange, Proposed -->
-<!-- inactive-ok-file: LIT-2576 LIT-2566 — Deferred; registered from the same exchange, unread -->
 <!-- inactive-ok-file: ARG-108 THEORY-1861 — filed from the readings of 2026-11-13, Proposed -->
-<!-- inactive-ok-file: NOTE-1921 — filed from the readings of 2026-11-13, Skimmed; Illich, a two-page excerpt -->
 
 # CLAIM-677: Technology can become compulsory without a rule
 

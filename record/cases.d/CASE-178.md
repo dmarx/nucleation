@@ -28,11 +28,6 @@ history:
     The thirteenth status review (ADR-057). Now illustrates CLAIM-470,
     whose body cites this case as the measure of an inquiry revising its
     own grammar in this record. The measurements are unchanged.
-- version: 4
-  date: '2026-11-07'
-  note: >-
-    Line nucleating-argument replaced by record-as-apparatus, at the split of that
-    line (ADR-082). No other change.
 - version: 5
   date: '2026-11-12'
   note: >-

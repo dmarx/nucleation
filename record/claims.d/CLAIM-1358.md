@@ -25,12 +25,7 @@ defeated_if: >-
 history:
 - version: 2
   date: '2026-12-02'
-  note: >-
-    Carries distributed-agency as well, at ADR-085: it bears on
-    QUESTION-070, whose first line is distributed-agency, so it takes
-    part in that line's argument. Applied in the ADR-085 sweep of
-    2026-12-02, which brought the record into line with the rule. No
-    other change.
+  note: metadata
 tags:
 - persuasion-and-influence
 - cognition

@@ -6,12 +6,6 @@ formerly:
 title: 'Specify a procedure that reads from a record of conduct which ordering prevails, how strongly and whether it resumes, separating ambivalence from neutrality; and argue that the model''s two channels are perspectives'
 version: 3
 history:
-- version: 2
-  date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
 - version: 3
   date: '2026-12-07'
   note: >-

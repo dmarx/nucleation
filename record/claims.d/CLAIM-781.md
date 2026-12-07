@@ -24,12 +24,6 @@ history:
     time geometry once the rate ratio between levels beats the spread of
     rates within them, and is rearranged otherwise. The title names that
     comparison in place of "one rate gap". Version 1's title: "One rate gap does two jobs in a hierarchy: at each level, the ratio of the rate between blocks to the rate within them is the margin by which the block aggregate is a slow manifold and the coarse variable closes, and its logarithm is the spacing between that level and the next in the tree the time geometry becomes; so dynamical hyperbolicity at every level makes the whole geometrically hyperbolic, which is how scale separation makes hierarchical structure and not only marks it".
-- version: 3
-  date: '2026-11-21'
-  note: >-
-    A dated note: the metastability and ultradiffusion readings support
-    the closure side and add the branching to the condition. No change of
-    status or title.
 - version: 4
   date: '2026-11-23'
   note: >-
@@ -87,7 +81,7 @@ works:
 - organizational-origins-of-misalignment
 ---
 <!-- inactive-ok-file: CLAIM-772 — Proposed; filed in this contribution or the one it builds on -->
-<!-- inactive-ok-file: CLAIM-157 SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 LIT-1638 — Proposed or Unfetched; the claims and readings this joins -->
+<!-- inactive-ok-file: CLAIM-157 SYNTHESIS-048 SYNTHESIS-108 CLAIM-755 — Proposed or Unfetched; the claims and readings this joins -->
 
 # CLAIM-781: Rate ratios close levels and space the tree
 

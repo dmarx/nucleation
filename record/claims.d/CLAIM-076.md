@@ -1,6 +1,12 @@
 ---
 number: 76
 status: Proposed
+status_note: >-
+  On 2026-10-29: No cross-modal chain has been run against a text-only
+  chain of the same length ([CASE-009](../cases.d/CASE-009.md) is a design), so the defeat
+  condition is untested. Tushnet's legal cases ([NOTE-1016](../notes.d/NOTE-1016.md)) show
+  describers adding to images, not that cross-modal chains add more
+  relations than text-only ones.
 formerly:
 - CLAIM-tmplwgbk
 title: 'Cross-modal chains expose reconstruction'
@@ -61,10 +67,3 @@ C7 Appendix D: "For cross-modal chains, do not let captioners see the source tex
 or the intended communicative condition unless testing a specified
 side-information intervention." That is the control the affordance argument
 implies, kept without its argument. The improving direction is [CLAIM-087](CLAIM-087.md).
-
-## Note of 2026-10-29: what holds it back
-
-No cross-modal chain has been run against a text-only chain of the same
-length ([CASE-009](../cases.d/CASE-009.md) is a design), so the defeat condition is untested.
-Tushnet's legal cases ([NOTE-1016](../notes.d/NOTE-1016.md)) show describers adding to images, not
-that cross-modal chains add more relations than text-only ones.

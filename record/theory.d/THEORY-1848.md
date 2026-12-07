@@ -28,7 +28,6 @@ summary: >-
   ([LIT-2574](../literature.d/LIT-2574.md)). The reviewer's own call for authority is his, not
   Crawford's.
 ---
-<!-- inactive-ok-file: LIT-2574 until 2027-05-13 — Unavailable; the book this review stands in for -->
 
 # THEORY-1848: Skilled practice is the remedy for distraction
 

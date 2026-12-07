@@ -1,6 +1,13 @@
 ---
 number: 36
 status: Proposed
+status_note: >-
+  On 2026-10-29: Neither Every Thing Must Go (LIT-301) nor Ross 2000 is
+  read, so nothing held shows the projectibility, perspective or scale
+  clause excluding a pattern that Dennett's compressibility criterion
+  admits. The two criteria are read in full (NOTE-190, NOTE-191); the
+  claim that the added clauses do the ontological work is the part no
+  held text settles.
 formerly:
 - THEORY-tmpenmyw
 promote_when: >-
@@ -134,11 +141,3 @@ them.
   total information cannot rise under coarse-graining but its composition
   can shift toward synergy. That is a candidate precisification of "lossy
   but real", and it is not drawn in any source.
-
-## Note of 2026-10-29: what holds it back
-
-Neither Every Thing Must Go ([LIT-301](../literature.d/LIT-301.md)) nor Ross 2000 is read, so nothing
-held shows the projectibility, perspective or scale clause excluding a
-pattern that Dennett's compressibility criterion admits. The two criteria
-are read in full ([NOTE-190](../notes.d/NOTE-190.md), [NOTE-191](../notes.d/NOTE-191.md)); the claim that the added clauses do
-the ontological work is the part no held text settles.

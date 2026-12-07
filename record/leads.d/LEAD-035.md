@@ -8,10 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: human
 urgency: medium
@@ -29,8 +26,7 @@ advances:
 summary: >-
   Named in [NOTE-783](../notes.d/NOTE-783.md). Filed by the backlog audit of 2026-11-19.
 ---
-<!-- inactive-ok-file: CASE-352 CLAIM-933 LIT-3126 — new; the study, the claim and the registration this lead filed on 2026-11-22 -->
-<!-- inactive-ok-file: NOTE-772 — Skimmed; cited in the backlog audit of 2026-11-19 -->
+<!-- inactive-ok-file: CASE-352 CLAIM-933 — new; the study, the claim and the registration this lead filed on 2026-11-22 -->
 
 # LEAD-035: Check the SNR singular values against the predicted quarter-power law for neural collapse
 

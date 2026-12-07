@@ -124,15 +124,6 @@ had to correct a title that ran two of its senses together. What would settle
 it: adoption if claims cite the sense they mean; supersession if [TERM-074](TERM-074.md)'s
 senses of "organization" are found to carry it.
 
-## Note of 2026-10-29: what holds it back
-
-Its settle condition is that claims cite the sense they mean, and only
-[CLAIM-474](../claims.d/CLAIM-474.md) does ([TERM-095](TERM-095.md) cites the descriptive sense). [CLAIM-477](../claims.d/CLAIM-477.md)'s "a
-constraint that does individuating work" is the constitutive sense and
-[CLAIM-478](../claims.d/CLAIM-478.md)'s "scale separation as a mechanism of individuation" the
-dynamical one, and neither says so; whether those two senses differ in
-a given case is [QUESTION-284](../questions.d/QUESTION-284.md)'s question.
-
 ## Note of 2026-10-31: the sense Simondon's readers use, which this term does not list
 
 The readings filed today on Bencherki, Brummans and Vézy 2024 and its
@@ -222,10 +213,6 @@ The third paste of the pasted synthesis on resource-bounded realizability gives 
 ## Note of 2026-11-05: A's fourth paste, and the assistant's contributions
 
 A's fourth paste proposes a division of labour among the senses: Yoneda characterizes relational identity, resource-enriched process theory says what is affordable, and dynamical and organizational theories say how individuals form and persist; "None reduces entirely to the others." On the genetic sense, a category of architectural transformations "may help describe processes of genetic individuation", but "the existence of such a category doesn't itself show that a process creates a new individual." A's proposed synthesis, "Effective individuation is the stabilization of a system of distinctions across a declared repertoire of computationally and physically realizable interactions", is offered as "not a replacement for the existing definitions" here, and is the descriptive sense made resource-relative. [CLAIM-557](../claims.d/CLAIM-557.md) adds that the descriptive sense and the reachable classes run in opposite directions with resources. The term is unchanged. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-Every entry that uses this term now names its sense: [CLAIM-474](../claims.d/CLAIM-474.md), [CLAIM-529](../claims.d/CLAIM-529.md) (since its version 2 of today, for both its routes), [CLAIM-544](../claims.d/CLAIM-544.md), and [CLAIM-606](../claims.d/CLAIM-606.md), whose three grounds of identity (history, conditions, conserved charge) sit within the dynamical sense and add no new one. The definition was edited on 2026-11-06 (version 2) to exclude the genetic sense of Simondon's readers, which names the process and is not a claim about a candidate. Adoption waits for the next pass to confirm that the edited definition has settled.
 
 ## Note of 2026-11-07: "individuated concept", from "Individuation, Possibility, and Disposition"
 

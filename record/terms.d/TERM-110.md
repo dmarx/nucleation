@@ -23,11 +23,7 @@ history:
     application of draws_on (ADR-095). No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 tags:
 - game-theory
 - society-and-governance
@@ -50,7 +46,6 @@ summary: >-
 draws_on:
 - THEORY-1378
 ---
-<!-- inactive-ok-file: LIT-2062 LIT-1573 — Unfetched; works cited for their published abstract or as the source of a sense, nothing here rests on them -->
 <!-- inactive-ok-file: THEORY-1371 CASE-173 — Proposed; an account and a case cited as filed, nothing here rests on their being settled -->
 
 # TERM-110: ratchet effect
@@ -165,10 +160,6 @@ In the constructed [CASE-200](../cases.d/CASE-200.md), any cut on unspent funds 
 ## Note of 2026-11-05: a test for the pinning claim
 
 [CLAIM-577](../claims.d/CLAIM-577.md) gives a ratchet's effect on reachability in its pure form: a budget set to last period's peak spending falls to the holding cost and stays there, so every transition that needs reconfiguration slack is lost without any choice to give it up. No status changes.
-
-## Note of 2026-11-06: what holds it back
-
-No claim of the record's own is stated in it, its settle condition, and Freixas, Guesnerie and Tirole ([LIT-2062](../literature.d/LIT-2062.md)) are Unfetched; [CLAIM-577](../claims.d/CLAIM-577.md) left its uses because its spend-matching organization does not anticipate the rule. Its uses now say which part they mean: [TERM-106](TERM-106.md) and [CASE-200](../cases.d/CASE-200.md) cite its revision rule alone.
 
 ## Note of 2026-11-06: Gerardi and Maestri, read
 

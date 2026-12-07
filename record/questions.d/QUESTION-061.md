@@ -39,12 +39,7 @@ history:
     the directive say so. The question is unchanged. No other change.
 - version: 5
   date: '2026-11-22'
-  note: >-
-    Note of 2026-11-22 added, from LEAD-134: the third quantity this
-    question's note of 2026-10-18 names, self-attribution, is shown
-    separable from true control in a constructed model (CASE-376).
-    It bears on the third quantity, not on the brain-access question
-    itself. The question is unchanged.
+  note: note
 tags:
 - consciousness
 - neuroscience
@@ -62,7 +57,7 @@ summary: >-
 ---
 <!-- inactive-ok-file: CLAIM-003 — Proposed; the compartmented-access claim this question bears on, its line reopened on 2026-10-23 -->
 <!-- inactive-ok-file: THEORY-240 — Proposed; readings listed with their limits -->
-<!-- inactive-ok-file: LIT-3091 THEORY-2229 THEORY-2228 — Proposed or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2229 THEORY-2228 — Proposed or Unfetched; readings and registrations of LEAD-112, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: CASE-376 — the executed study of LEAD-134, cited in the note of 2026-11-22 on the third quantity (new) -->
 
 # QUESTION-061: In a brain, is conscious access one exclusive broadcast that reaches every specialised processor at once, or can a content be accessed by some consumers and not others?

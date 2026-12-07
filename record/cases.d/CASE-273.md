@@ -13,10 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-18'
-  note: >-
-    Note of 2026-11-18 added: Zhu, Li and Cai (2026), read, as an
-    empirical instance of composition that depends on the inputs. No other
-    change.
+  note: note
 standing: stipulated
 kind: construction
 tags:

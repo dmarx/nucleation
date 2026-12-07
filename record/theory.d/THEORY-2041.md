@@ -14,18 +14,9 @@ statement: >-
   that dropout removes the transition and so caps trainable depth
 version: 3
 history:
-- version: 2
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-767 reads the ordered phase as
-    the contracting row of the record's drift model. No change of status or title.
 - version: 3
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". It is a premise of entries a manuscript's argument works in, and
-    the review found nothing on the record against holding it.
+  note: status
 source:
 - LIT-2825
 tags:
@@ -52,14 +43,12 @@ summary: >-
   very deep networks train only near criticality, and dropout, which
   removes the transition, caps trainable depth. Here because A15 set it
   against domain walls as a way of keeping information through depth: it
-  is the fine-tuned edge-of-chaos route that the read stand-in LIT-
-  tmpyahtz ([THEORY-2051](THEORY-2051.md)) claims to avoid over a whole symmetry-broken
+  is the fine-tuned edge-of-chaos route that the read stand-in LIT-2840 ([THEORY-2051](THEORY-2051.md)) claims to avoid over a whole symmetry-broken
   phase. Read in its NOTE.
 ---
 <!-- inactive-ok-file: CLAIM-767 — Proposed; filed in the contribution of 2026-11-20 on μP, depth scaling and modular duality -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
 
-<!-- inactive-ok-file: LIT-3028 — Proposed or new; the reading of Azizpour and colleagues, 2026-11-22, and the Deferred work it names -->
 
 # THEORY-2041: Trainable depth is set by a correlation scale
 

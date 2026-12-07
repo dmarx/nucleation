@@ -1,6 +1,11 @@
 ---
 number: 608
 status: Proposed
+status_note: >-
+  On 2026-11-06: None of A27 §10's three tests has been carried out on
+  the record. Bencherki's checklist and daycare (ARG-043) separate two
+  histories by a standard of authorship, not by the organizational
+  description (NOTE-1482).
 formerly:
 - CLAIM-tmpp3odb
 title: 'History is a further relatum of judgment'
@@ -15,12 +20,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-11'
-  note: >-
-    Moves from will-organization to organizational-normativity, at
-    the split of will-organization (ADR-089, 2026-11-11): the
-    entry is in the account of normative judgment about
-    organizations. No relation supplies will-organization to it
-    (ADR-085). No other change.
+  note: metadata
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -81,9 +81,3 @@ difference between histories counts as a change in some organization, the
 relatum is trivial, so this claim holds only where the organizational
 description passes one of A27's three tests, and it does not assert that
 any has been passed.
-
-## Note of 2026-11-06: what holds it back
-
-None of A27 §10's three tests has been carried out on the record.
-Bencherki's checklist and daycare ([ARG-043](../arguments.d/ARG-043.md)) separate two histories by a
-standard of authorship, not by the organizational description ([NOTE-1482](../notes.d/NOTE-1482.md)).

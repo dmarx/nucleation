@@ -38,8 +38,6 @@ summary: >-
   to macroscopic thermodynamics only "in the linear region".
 ---
 <!-- inactive-ok-file: THEORY-072 — Proposed; named as the account that now covers this note's candidate, nothing here rests on it -->
-<!-- inactive-ok-file: LIT-537 — Unavailable, no lawful full text; Glansdorff & Prigogine, cited as the source the lecture defers its proofs to, and for its own p. 108 sentence quoted in Cross & Hohenberg -->
-<!-- inactive-ok-file: LIT-524 — Unavailable, no lawful full text; Nicolis & Prigogine, cited as the source of the Brusselator chapter the lecture defers to -->
 
 # NOTE-424: Time, Structure and Fluctuations
 

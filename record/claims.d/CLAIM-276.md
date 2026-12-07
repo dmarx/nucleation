@@ -1,6 +1,14 @@
 ---
 number: 276
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its last clause says a collective interpretation's
+  stability is no evidence of its truth, but Active readings give
+  regimes where consensus does track the truth: THEORY-321's DeGroot
+  consensus when the largest influence weight vanishes, and THEORY-422's
+  pooling problems. The argument supports "not by itself evidence of its
+  truth", and the claim is not promoted until the clause is restated at
+  that strength.
 formerly:
 - CLAIM-tmpejpqc
 title: 'Stable interpretation is no evidence of truth'
@@ -19,16 +27,9 @@ history:
     (the owner delegated these rulings): the body cites Zollman's
     model as a reading that bears on the claim, and its argument is
     A1's. The claim is unchanged.
-- version: 3
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U10–A16. No other change.
 - version: 4
   date: '2026-11-28'
-  note: >-
-    A dated note: A18 §7 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) offers a mechanism for the claim,
-    filed as CLAIM-1556. No other change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -118,15 +119,6 @@ challenges and, through it, fidelity to evidence. A42's revised thesis keeps
 governance. Filed as [CLAIM-359](CLAIM-359.md), which complements this claim, and
 [CLAIM-349](CLAIM-349.md). Neither measures fidelity where there is no ground
 truth, the gap this claim names.
-
-## Note of 2026-10-29: what holds it back
-
-Its last clause says a collective interpretation's stability is no
-evidence of its truth, but Active readings give regimes where consensus
-does track the truth: [THEORY-321](../theory.d/THEORY-321.md)'s DeGroot consensus when the largest
-influence weight vanishes, and [THEORY-422](../theory.d/THEORY-422.md)'s pooling problems. The
-argument supports "not by itself evidence of its truth", and the claim
-is not promoted until the clause is restated at that strength.
 
 ## Note of 2026-11-27: Morrin et al. 2025, read
 

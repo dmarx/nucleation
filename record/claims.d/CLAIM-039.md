@@ -10,15 +10,6 @@ statement: >-
   experience
 version: 6
 history:
-- version: 2
-  date: '2026-10-23'
-  note: >-
-    Status Deferred → Proposed at the owner's word, 2026-10-23, answering
-    the reading of corporate psychopathy that conceded a corporation could
-    show only psychopathy's conduct: "one of the specific things our
-    framework equips us to do is to assign affect to corporation-like
-    things". The claim's notes had left reopening the line to the owner.
-    Used the same day as a premise of CLAIM-432.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -36,22 +27,9 @@ history:
     The summary names CLAIM-355 among the claims resting on it,
     since CLAIM-355's rests_on was written on 2026-11-11. No other
     change.
-- version: 5
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 4 abstract, §1 (ADR-147). No
-    change of title or status.
 - version: 6
   date: '2026-11-29'
-  note: >-
-    Status Proposed → Active at the status review's ruling; the owner
-    asked for this audit on 2026-11-29 and assents by merging (ADR-057).
-    THEORY-101, named in the notes as the objection to answer first,
-    carries no objects_to edge and its title is the origin thesis; the
-    identity it reports is answered in the note of this date. Summary
-    sentence was: The objection to answer first is THEORY-101's identity
-    of valence with a felt state.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -156,7 +134,6 @@ discriminating design holds reputation, sanctions and commercial benefit
 roughly fixed and asks whether others' harms keep independent authority
 in the organization's decisions.
 
-
 ## Note of 2026-10-27: the concept, not the account
 
 The status review of this date ([ADR-057](../decisions.d/ADR-057.md)) moved this claim from grounding
@@ -164,15 +141,6 @@ in [THEORY-055](../theory.d/THEORY-055.md) to using [TERM-094](../terms.d/TERM-0
 control precedence. The claim uses the concept. It does not need the
 account's thesis about what elicits an emotion, which [THEORY-057](../theory.d/THEORY-057.md) contests
 and which stays Proposed.
-
-## Note of 2026-10-29: what holds it back
-
-[THEORY-101](../theory.d/THEORY-101.md)'s identification of hedonic valence with a felt regulatory state
-is still unanswered, as the notes of 2026-10-12 and 2026-10-23 say. The
-record holds no claim showing either that action readiness with control
-precedence ([TERM-094](../terms.d/TERM-094.md)) can be had without hedonic valence, or that Veit's
-identity, argued for animal valence and rated a sketch in [THEORY-101](../theory.d/THEORY-101.md), does
-not extend to it. A claim that settles either would answer it.
 
 ## Note of 2026-10-31: Massumi's affect is a different characterization, and neither grounds nor defeats this one
 
@@ -189,10 +157,6 @@ quantity this line had no name for, a change in what an organization can
 do. [CLAIM-527](CLAIM-527.md) places it beside emotion and valence.
 
 No status, title or warrant changes.
-
-## Note of 2026-11-06: what holds it back
-
-Rechecked after [LIT-1905](../literature.d/LIT-1905.md) (Massumi) was filed and read on 2026-10-31. As the note of that date says, Massumi's affect is not a Frijda-style characterization and says nothing about action readiness, so it does not answer [THEORY-101](../theory.d/THEORY-101.md)'s identity of hedonic valence with a felt regulatory state. That objection still holds the claim, as the note of 2026-10-29 states.
 
 ## Note of 2026-11-22: what [LEAD-112](../leads.d/LEAD-112.md) found for the separation this claim needs
 

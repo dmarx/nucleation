@@ -1,6 +1,20 @@
 ---
 number: 441
 status: Proposed
+status_note: >-
+  On 2026-10-30: Its premise CLAIM-162 is Proposed. And none of its
+  exits is shown: whether flow is positive during the episode, rather
+  than in retrospect, needs in-episode reports, and Abuhamdeh's review
+  names no such study; whether flow's enjoyment is intrinsic
+  pleasantness rather than goal-conduciveness valence needs a measure
+  that separates them.
+
+  On 2026-11-29: Its premise CLAIM-162, that in flow nothing is
+  contested, is Proposed. With exit 3 removed by CLAIM-872, the
+  objection stands or falls on exits 1 and 2: no measure separating
+  intrinsic pleasantness from goal conduciveness in flow is on the
+  record, and no conflict record of a flow episode shows whether its
+  pairs are contested and settled locally.
 formerly:
 - CLAIM-tmp0eikz
 title: 'Flow tells against no-contest, no-valence'
@@ -73,8 +87,7 @@ summary: >-
   until one is shown.
 ---
 <!-- inactive-ok-file: CLAIM-1490 — Proposed or new; cited in the note of 2026-11-28 on the exchange "Explain Questions Answer Game" -->
-<!-- inactive-ok-file: LIT-914 — Unavailable, unread; the flow literature, cited for the report this objection rests on and named as its weakest footing -->
-<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 LIT-3072 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
+<!-- inactive-ok-file: CLAIM-872 THEORY-2208 THEORY-2207 — new on 2026-11-22; the LEAD-054 search's readings, claim and registered works, cited in the dated note -->
 
 # CLAIM-441: Flow tells against no-contest, no-valence
 
@@ -149,14 +162,6 @@ against them; that puts flow's positivity off the maintenance ordering
 [TERM-076](../terms.d/TERM-076.md) names, which is half of exit 1, but does not show that it is
 intrinsic pleasantness. [LIT-914](../literature.d/LIT-914.md) stays unread.
 
-## Note of 2026-10-30: what holds it back
-
-Its premise [CLAIM-162](CLAIM-162.md) is Proposed. And none of its exits is shown: whether
-flow is positive during the episode, rather than in retrospect, needs
-in-episode reports, and Abuhamdeh's review names no such study; whether
-flow's enjoyment is intrinsic pleasantness rather than goal-conduciveness
-valence needs a measure that separates them.
-
 ## Note of 2026-11-22: in-episode reports, found and read ([LEAD-054](../leads.d/LEAD-054.md))
 
 The in-episode reports this claim asked for exist. A search of Europe PMC
@@ -193,11 +198,3 @@ organizational conflict." A cites this objection and [CLAIM-872](CLAIM-872.md) f
 they hold. The contrast restates this claim's first exit, that flow's
 positivity is intrinsic pleasantness, and adds no evidence on which exit
 holds; the claim is unchanged.
-
-## Note of 2026-11-29: what holds it back
-
-Its premise [CLAIM-162](CLAIM-162.md), that in flow nothing is contested, is Proposed. With
-exit 3 removed by [CLAIM-872](CLAIM-872.md), the objection stands or falls on exits 1 and 2:
-no measure separating intrinsic pleasantness from goal conduciveness in flow
-is on the record, and no conflict record of a flow episode shows whether its
-pairs are contested and settled locally.

@@ -56,7 +56,6 @@ summary: >-
 corroborates:
 - CLAIM-600
 ---
-<!-- inactive-ok-file: LIT-2173 — Unavailable; cited from the reading of Morris et al. (2021) as open -->
 
 # THEORY-1478: Captive-bred releases decline on average
 

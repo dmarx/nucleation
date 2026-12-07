@@ -31,7 +31,6 @@ summary: >-
   which does not rest on it: the pattern is not a tally of its acts. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2675 — Unavailable; the work this stands in for -->
 
 # THEORY-1986: Coercive control is the typical partner abuse
 

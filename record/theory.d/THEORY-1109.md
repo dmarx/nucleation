@@ -91,7 +91,6 @@ summary: >-
   symbiogenetic models.
 ---
 <!-- inactive-ok-file: THEORY-1205 — Proposed; filed beside this reading by the twenty-second status review: the wider thesis it reports -->
-<!-- inactive-ok-file: LIT-1597 — Open or Unavailable; the question this bears on and an unavailable work it is set beside, nothing here rests on them -->
 # THEORY-1109: LECA central carbon metabolism was chimeric
 
 ## Source

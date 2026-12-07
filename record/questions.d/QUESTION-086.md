@@ -6,23 +6,9 @@ formerly:
 title: 'Can two systems with matching behaviour and persistence be told apart by whether their own processes generate and revise the constraints that keep them going, and by what intervention?'
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the exchange of 2026-10-20 on effective
-    description, agency and legibility: A16's hidden governance bit
-    (CASE-125) meets the condition A7 set on 2026-10-17 but says
-    nothing about self- against externally maintained constraints. The
-    question is unchanged.
 - version: 3
   date: '2026-10-26'
-  note: >-
-    A dated note added: a seventh appearance, with CASE-126 and
-    CLAIM-414 named, and interventions that separate stipulated
-    arrangements in a population (CASE-161, CASE-163); the
-    boundary is still stipulated. Extended the same day with the lab's
-    v2.5 (dmarx/PerspectiveLab@f392084), where a catalog missing the
-    true law makes the diagnosis brittle. The question is unchanged.
+  note: note
 tags:
 - self-governance
 - individuation
@@ -39,7 +25,7 @@ summary: >-
   removal.
 ---
 <!-- inactive-ok-file: THEORY-1658 — Proposed; cited in the note of 2026-11-12 from the exchange of 2026-11-11 -->
-<!-- inactive-ok-file: NOTE-2435 THEORY-2443 LIT-1030 — new or Unfetched; cited in the note of 2026-12-04 -->
+<!-- inactive-ok-file: THEORY-2443 — new or Unfetched; cited in the note of 2026-12-04 -->
 <!-- inactive-ok-file: CASE-356 — new; the comparison case and the reading of LIT-2462, cited in the note of 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-071 — Proposed or Unavailable; open claims, unread works and readings cited as open, nothing here rests on their being settled -->
 

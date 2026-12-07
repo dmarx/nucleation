@@ -40,7 +40,6 @@ summary: >-
   assistant's (Claude, in this session); adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-3615 — Deferred; the unread source of the expected account -->
 
 # THEORY-2520: Chunking, which stores the result of each resolved impasse as a production, is a general learning mechanism
 

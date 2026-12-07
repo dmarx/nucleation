@@ -16,11 +16,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 role: thesis
 warrant: demonstrated
 defeated_if: >-
@@ -62,7 +58,6 @@ summary: >-
   call.
 ---
 
-<!-- inactive-ok-file: LIT-1823 until 2027-02-28 — Unfetched; a premise this claim depends on (`grounds`): Edmondson 1996 is not read, so ask again whether the claim holds once it is -->
 <!-- inactive-ok-file: CLAIM-1553 — Proposed, Deferred, Unfetched or new; filed or cited in the filing of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" -->
 
 # CLAIM-1544: A count of reports cannot tell fewer problems from less reporting

@@ -13,26 +13,6 @@ statement: >-
   deadline; covering needs through the delay buys the time
 version: 5
 history:
-- version: 2
-  date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated
-    these rulings), under ADR-057, once TERM-105 was adopted in the
-    same review. The claim names the types it means: the buffer is
-    TERM-105's replenishable reserve, and its depth sets a deadline.
-    CLAIM-595's distinction between eventual success and success by
-    a deadline is framing, so it moves from rests_on to complements;
-    THEORY-1462, a second route to the same choices, is a rival
-    account and takes no edge; THEORY-1465 and THEORY-1486, which
-    the model fits, move from grounds to corroborated_by (ADR-058).
-    The twenty-fifth status review re-ran
-    scratch/formal/deprivation_horizon_toy.py.
-- version: 3
-  date: '2026-11-10'
-  note: >-
-    Moves from readiness to transient-support, at the split of
-    readiness (ADR-087, 2026-11-10): the entry is in that
-    part's account. No other change.
 - version: 4
   date: '2026-11-11'
   note: >-
@@ -42,10 +22,7 @@ history:
     other change.
 - version: 5
   date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A5 §2's reading of class as
-    developmental possibilities. No other change.
+  note: note
 role: thesis
 warrant: demonstrated
 defeated_if: >-

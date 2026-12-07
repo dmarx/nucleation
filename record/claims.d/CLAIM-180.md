@@ -1,6 +1,28 @@
 ---
 number: 180
 status: Proposed
+status_note: >-
+  On 2026-10-30: The test it proposes has not been run: no restatement
+  in the reconstructed exchanges has had its distance from the original
+  measured and set against whether it was re-derived as though new, and
+  no count compares re-derivation of coded and uncoded items. Its
+  premise CLAIM-182 is Proposed for the same want. The critical distance
+  no longer waits on a reading: LIT-1848 states it first-hand, and its
+  derivation in Kanerva's book (LIT-928), still unread, is not something
+  the claim uses.
+
+  On 2026-11-18: Rechecked after CLAIM-182's revision of 2026-11-15, a
+  note of analogies from keyed retrieval that is not evidence about
+  records. CLAIM-182 stays Proposed at this review, and the test this
+  claim proposes, restatement distance set against re-derivation and a
+  count of coded against uncoded items, has not been run.
+
+  On 2026-11-23: Checked CLAIM-772's revisions of 2026-11-20 and
+  2026-11-21, which bear on the mechanism of drift and not on this
+  claim's test, and CASE-393, which cannot run it: the reconstructions
+  report almost only failed restatements (CLAIM-1056). Its test still
+  wants transcripts coded for every restatement; CLAIM-182 is Proposed,
+  and CLAIM-1068 is a live objection to the bypass clause.
 formerly:
 - CLAIM-tmp7vmnc
 title: 'Drift is retrieval failure beyond a distance'
@@ -44,17 +66,9 @@ history:
     holds only the derivation, which the claim does not use. The
     Capacity point gains the report's dependence of the critical
     distance on load. The claim is unchanged.
-- version: 5
-  date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-779 and CLAIM-772 give a mechanism
-    for the drift this claim describes. No change of status or title.
 - version: 6
   date: '2026-11-20'
-  note: >-
-    A dated note: CLAIM-773 turns the critical distance into a
-    number of restatements, and CLAIM-776 draws a prediction. No
-    change of status or title.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -93,7 +107,6 @@ bears_on:
 <!-- inactive-ok-file: CLAIM-772 — Proposed; filed in the contribution of 2026-11-20 on an entry's life cycle -->
 <!-- inactive-ok-file: CLAIM-024 CLAIM-179 — Proposed; open, and cited as open: the theses and objections of the nucleating-argument line are under test, not settled -->
 <!-- inactive-ok-file: ARG-004 — Rejected; cited as an analogy that came back after it was rejected, which is the point -->
-<!-- inactive-ok-file: LIT-928 — Unavailable; Kanerva's book, no copy obtainable, named as where the critical distance comes from, not leaned on beyond that -->
 <!-- inactive-ok-file: CLAIM-1068 CLAIM-1023 — new; filed by the lead run of 2026-11-23 -->
 
 # CLAIM-180: Drift is retrieval failure beyond a distance
@@ -182,24 +195,6 @@ Two further points follow from the models, both untested here:
   claim's concern that a distant one is taken for new. Both follow from
   retrieval by content, and a code avoids both. Analogy only.
 
-## Note of 2026-10-30: what holds it back
-
-The test it proposes has not been run: no restatement in the reconstructed
-exchanges has had its distance from the original measured and set against
-whether it was re-derived as though new, and no count compares re-derivation
-of coded and uncoded items. Its premise [CLAIM-182](CLAIM-182.md) is Proposed for the same
-want. The critical distance no longer waits on a reading: [LIT-1848](../literature.d/LIT-1848.md)
-states it first-hand, and its derivation in Kanerva's book ([LIT-928](../literature.d/LIT-928.md)), still
-unread, is not something the claim uses.
-
-## Note of 2026-11-18: what holds it back
-
-Rechecked after [CLAIM-182](CLAIM-182.md)'s revision of 2026-11-15, a note of analogies from
-keyed retrieval that is not evidence about records. [CLAIM-182](CLAIM-182.md) stays Proposed
-at this review, and the test this claim proposes, restatement distance set
-against re-derivation and a count of coded against uncoded items, has not
-been run.
-
 ## Note of 2026-11-20: a mechanism for drift, and for why a code bypasses it
 
 [CLAIM-772](CLAIM-772.md) reads a restatement from memory or a summary as a copy with
@@ -240,12 +235,3 @@ retrieval by content altogether": the collaborator reaches the code by
 content. [CLAIM-1023](CLAIM-1023.md) reads the same counts as failures to find the
 code, which "What it does not say" already allows. The lead worker leans
 to the second. No change of status or title.
-
-## Note of 2026-11-23: what holds it back
-
-Checked [CLAIM-772](CLAIM-772.md)'s revisions of 2026-11-20 and 2026-11-21, which bear on
-the mechanism of drift and not on this claim's test, and [CASE-393](../cases.d/CASE-393.md),
-which cannot run it: the reconstructions report almost only failed
-restatements ([CLAIM-1056](CLAIM-1056.md)). Its test still wants transcripts coded for
-every restatement; [CLAIM-182](CLAIM-182.md) is Proposed, and [CLAIM-1068](CLAIM-1068.md) is a live
-objection to the bypass clause.

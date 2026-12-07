@@ -6,26 +6,6 @@ formerly:
 title: 'Index the resource-bounded constraint system''s reachability by actor and by authority, and construct a cooperation in which repeated successful coordination enlarges what the participants can reach together while contracting what one of them can reach alone, separating physical feasibility, affordability, authorization and permissibility of each transition'
 version: 6
 history:
-- version: 2
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A4 §5's actor-indexed readiness and
-    kernels and A5 §4's orders of power; the assistant's statement of what
-    the indexing must fix. Scope and stage unchanged.
-- version: 3
-  date: '2026-11-26'
-  note: >-
-    Dated note from the exchange "Alignment consequences brainstorm"
-    (ChatGPT, 2026-11-26), A19: resource-bounded coalition logic as a
-    language for the lead's indexed reachability, and the worker example's
-    five modalities. Scope and stage unchanged.
-- version: 4
-  date: '2026-11-28'
-  note: >-
-    A dated note: A20 §16 of the exchange 'Hyper Palatable Foods
-    Explained' (ChatGPT, 2026-11-28) adds a constituent's inquiry
-    repertoire to the reach the lead would index. No other change.
 - version: 5
   date: '2026-12-02'
   note: >-
@@ -35,10 +15,7 @@ history:
     ADR-085. No other change.
 - version: 6
   date: '2026-12-05'
-  note: >-
-    Flagged in the sweep of the Open leads of 2026-12-05
-    (ADR-171): novelty-unchecked, since nothing the record
-    holds says what others have done on it. No other change.
+  note: metadata
 stage: idea
 delegation: agent
 urgency: medium
@@ -308,7 +285,6 @@ The lead is unchanged in scope and stage.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U11–A19)
 
-<!-- inactive-ok-file: LIT-3288 LIT-3282 LIT-3303 LIT-3274 — Deferred or Proposed; registered and filed from the exchange of 2026-11-26, and a held claim -->
 
 Answering the owner's U11 ([QUESTION-546](../questions.d/QUESTION-546.md)), A19 §7 points this lead at a formal language: alternating-time temporal logic and coalition logic, whose ⟨⟨C⟩⟩Fφ "means that coalition C has a strategy ensuring that φ eventually holds, regardless of the modeled choices of other agents", with resource-bounded variants: Alechina, Logan, Nguyen and Rakib's coalition logic with bounded resources ([LIT-3288](../literature.d/LIT-3288.md)) and resource-bounded ATL ([LIT-3282](../literature.d/LIT-3282.md)), and the journal ATL with resource bounds ([LIT-3303](../literature.d/LIT-3303.md)). All registered, unread. "This is remarkably close to what we have been describing as actor-indexed reorganization readiness."
 

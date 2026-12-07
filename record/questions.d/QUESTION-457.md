@@ -26,8 +26,6 @@ summary: >-
   improver and correctability is A's, and adopting it is the owner's
   call.
 ---
-<!-- inactive-ok-file: LIT-2287 — Deferred; registered from the same exchange, not read -->
-<!-- inactive-ok-file: LIT-2488 — Deferred; registered from the same exchange, not read -->
 <!-- inactive-ok-file: THEORY-1731 THEORY-1734 THEORY-1743 THEORY-1754 THEORY-1757 THEORY-1769 THEORY-1772 THEORY-1784 THEORY-1789 THEORY-1793 THEORY-1794 THEORY-1799 THEORY-1802 — filed from the exchange "luria experiment design", Proposed or Deferred; cited as filed alongside this entry -->
 
 # QUESTION-457: Can a collective that keeps its inquiry in a governed record become better at improving its own procedures, a later improver doing better than an earlier one from the same starting state at the same budget, without losing the capacity to detect failures in that apparatus?

@@ -21,11 +21,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - ethics
 - moral-psychology
@@ -45,7 +41,6 @@ summary: >-
   [CLAIM-738](../claims.d/CLAIM-738.md) that an asserted demand has no warrant of its own. The
   wording is the reader's; adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2756 — Unavailable; the work this stands in for -->
 
 # THEORY-1975: Obligation needs no second-personal authority
 

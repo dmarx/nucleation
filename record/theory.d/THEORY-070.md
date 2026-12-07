@@ -33,11 +33,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - behavioral-integration
 - neuroscience
@@ -61,7 +57,6 @@ summary: >-
   regulation.
 ---
 <!-- inactive-ok-file: THEORY-056 THEORY-029 — Proposed; THEORY-056 is the account this one is weighed against, THEORY-029 is named to say this one does not bear on it -->
-<!-- inactive-ok-file: LIT-600 — Unavailable, unread; Norman & Shallice named as the tradition EVC formalises, not leaned on -->
 <!-- inactive-ok-file: THEORY-067 THEORY-062 THEORY-061 — new in this batch; accounts this one is set beside -->
 
 # THEORY-070: Control allocation is a cost-benefit computation
@@ -174,33 +169,12 @@ this account describes.
   of habitual responses that EVC formalises descends from that tradition;
   the paper as retrieved does not cite them.
 
-## Note of 2026-10-28: what holds it back
-
-Kept Proposed by the sixth status review. [NOTE-446](../notes.d/NOTE-446.md) read the paper in full,
-and it "reports no new data". Neither promotion result is in the record: no
-fit of the EVC computation in which control intensity tracks payoff and
-cost better than a model without the cost term, and no dACC/lateral-PFC
-dissociation of specifying from implementing beyond the cingulotomy
-half-result. [THEORY-878](THEORY-878.md)'s selective regions are co-activation, not that
-dissociation. It now bears on [QUESTION-054](../questions.d/QUESTION-054.md), whose summary already said it
-asserts one answer.
-
 ## Note of 2026-10-28: the proposal split off
 
 What the paper proposes, as distinct from whether it is true, is now
 [THEORY-1110](THEORY-1110.md), Active, so that [CLAIM-159](../claims.d/CLAIM-159.md), which places this account in
 the top-down cell, can stand on the proposal alone. This entry keeps the
 question whether the proposal holds, and its `promote_when`.
-
-## Note of 2026-10-30: what holds it back
-
-Neither promotion result is held. There is no fit of the EVC computation in
-which control intensity tracks payoff and cost better than a model without
-the cost term, and no dACC/lateral-PFC dissociation of specifying from
-implementing beyond the cingulotomy half-result. [CLAIM-159](../claims.d/CLAIM-159.md) went Active on
-2026-10-29 on [THEORY-1110](THEORY-1110.md), the proposal split off; that bears on what the
-paper proposes, not on whether it holds. The title asserts the thesis, not
-a report of it, so it keeps its condition ([ADR-065](../decisions.d/ADR-065.md) §6).
 
 ## Note of 2026-11-22: a cost-side fit is now in the record (promote_when (1))
 

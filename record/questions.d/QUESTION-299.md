@@ -21,11 +21,7 @@ history:
     2026-11-11.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries flourishing-and-meaning as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 tags:
 - future-generations
 - ethics
@@ -45,7 +41,7 @@ summary: >-
   judgement reaches the far future only when prompted. Which ground holds
   decides whether the owner's thesis has a counterexample here.
 ---
-<!-- inactive-ok-file: CLAIM-491 LIT-469 LIT-1754 LIT-1716 LIT-1724 LIT-1769 LIT-1712 LIT-1741 LIT-1747 LIT-1678 — Open, Proposed, Deferred or Unavailable; the questions, thesis and works the question is organised around, cited as open -->
+<!-- inactive-ok-file: CLAIM-491 — Open, Proposed, Deferred or Unavailable; the questions, thesis and works the question is organised around, cited as open -->
 
 # QUESTION-299: What, if anything, do the living owe people who will live in the far future, and does that obligation rest on the good of those people, on an impersonal good, or on what the living themselves value?
 
@@ -208,7 +204,7 @@ and Syropoulos and Markowitz were read through other works, and Scheffler
   does not run the thesis's test.
 
 ## Note of 2026-11-22: the thesis's test, searched for
-<!-- inactive-ok-file: LIT-3083 LIT-3084 CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
+<!-- inactive-ok-file: CASE-323 — new; filed by LEAD-062 on 2026-11-22 -->
 
 [LEAD-062](../leads.d/LEAD-062.md) searched Europe PMC and arXiv for a study of whether concern for
 future people varies with a measured continuity between the self and the

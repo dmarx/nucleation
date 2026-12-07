@@ -17,39 +17,6 @@ statement: >-
   vulnerability, the strengthened responsibility falls
 version: 7
 history:
-- version: 2
-  date: '2026-11-15'
-  note: >-
-    Moves from organizational-normativity to
-    dependence-and-domination, at the split of
-    organizational-normativity (ADR-100, 2026-11-15): the entry
-    is in the part of the line on what wholes and parts owe and claim.
-    No relation supplies organizational-normativity to it (ADR-085).
-    No other change.
-- version: 3
-  date: '2026-11-18'
-  note: >-
-    Joins the work capability-restraint-relational-freedom
-    (ADR-104), the owner's manuscript from the exchange "Assess
-    Depp Heard Abuse": A49 §6 states its proposition. No other change.
-- version: 4
-  date: '2026-11-24'
-  note: >-
-    Joins the work governance-of-becoming under ADR-104's rule, as
-    stated or used in A49 Article 9 abstract (ADR-147). No change
-    of title or status.
-- version: 5
-  date: '2026-11-25'
-  note: >-
-    Joins the work atlas (ADR-149): the hyperarticle atlas v0.3
-    states its proposition or uses it as a step, in scope 12. No other
-    change.
-- version: 6
-  date: '2026-11-26'
-  note: >-
-    Dated note of 2026-11-26 from the exchange "Alignment consequences
-    brainstorm" (ChatGPT, 2026-11-26): A4 §10's citation, checked; Emerson
-    registered unread. No other change.
 - version: 7
   date: '2026-12-07'
   note: >-
@@ -122,7 +89,6 @@ summary: >-
 <!-- inactive-ok-file: CLAIM-603 — Proposed; cited in the note of 2026-12-06 -->
 <!-- inactive-ok-file: TERM-124 — filed with this claim, Proposed -->
 <!-- inactive-ok-file: CASE-257 — Proposed; the record's entries this claim joins or sets beside, cited with their standing -->
-<!-- inactive-ok-file: LIT-2531 until 2027-02-13 — Unavailable; Goodin, whose principle the obligation clause is conditional on; ask again whether a lawful copy has appeared -->
 
 # CLAIM-690: Control of terms sorts dependence, not magnitude
 
@@ -240,7 +206,7 @@ pair in a toy model. What would go against it is (a) in `defeated_if`.
 
 ## Note of 2026-11-26: the exchange "Alignment consequences brainstorm" (ChatGPT, U2–A4, U3–A5)
 
-<!-- inactive-ok-file: CLAIM-1364 LIT-3270 — filed from the exchange of 2026-11-26, Proposed, Deferred or Open -->
+<!-- inactive-ok-file: CLAIM-1364 — filed from the exchange of 2026-11-26, Proposed, Deferred or Open -->
 
 A4 §10 cites this claim accurately: "what distinguishes different forms of
 dependence is not merely their magnitude, but who controls the terms

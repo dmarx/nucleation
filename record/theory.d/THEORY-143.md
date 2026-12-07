@@ -1,6 +1,15 @@
 ---
 number: 143
 status: Proposed
+status_note: >-
+  On 2026-10-29: Its promote_when is unmet: all of the evidence is
+  simulation of one model family, and no laboratory or field study has
+  been read that varies communication structure in groups learning by
+  trying options and measures accuracy and speed against the difficulty
+  of the problem. It could be narrowed to the result within the bandit
+  models, as THEORY-422 states the wider survey, keeping the wide form
+  as a Proposed THEORY under ADR-047's kind 1, if a claim comes to need
+  only that.
 formerly:
 - THEORY-tmpgo526
 promote_when: >-
@@ -21,14 +30,6 @@ statement: >-
   plentiful, sparsity only slows learning
 version: 3
 history:
-- version: 2
-  date: '2026-10-21'
-  note: >-
-    Note of 2026-10-21 added, from the reading of Weatherall, O'Connor
-    and Bruner (NOTE-1038): the effect concerns the community's own
-    learning; with an outside audience and a propagandist, or a biased
-    agent among the scientists, sparse communication can hurt. The account
-    is unchanged.
 - version: 3
   date: '2026-10-29'
   note: >-
@@ -58,7 +59,6 @@ bears_on:
 corroborates:
 - CLAIM-276
 ---
-<!-- inactive-ok-file: LIT-751 — Unavailable; Holman and Bruner, reported second-hand in the note of 2026-10-21 -->
 <!-- inactive-ok-file: THEORY-148 — Proposed; the transient-diversity account filed in this batch -->
 <!-- inactive-ok-file: THEORY-151 — Proposed; Longino's account filed in this batch -->
 
@@ -135,13 +135,3 @@ Holman and Bruner's finding ([LIT-751](../literature.d/LIT-751.md), Unavailable,
 biased agent among the scientists it is best for them to be highly
 connected. Neither contradicts the account, whose condition is a community
 of unbiased agents learning for itself. The account is unchanged.
-
-## Note of 2026-10-29: what holds it back
-
-Its promote_when is unmet: all of the evidence is simulation of one
-model family, and no laboratory or field study has been read that varies
-communication structure in groups learning by trying options and
-measures accuracy and speed against the difficulty of the problem. It
-could be narrowed to the result within the bandit models, as [THEORY-422](THEORY-422.md)
-states the wider survey, keeping the wide form as a Proposed THEORY
-under [ADR-047](../decisions.d/ADR-047.md)'s kind 1, if a claim comes to need only that.

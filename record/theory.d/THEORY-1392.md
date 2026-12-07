@@ -71,7 +71,6 @@ summary: >-
 corroborates:
 - CLAIM-520
 ---
-<!-- inactive-ok-file: LIT-2045 — Unfetched; the unread original the neighbour reports, cited as open -->
 
 # THEORY-1392: Long chain keeps most of full flexibility's sales
 

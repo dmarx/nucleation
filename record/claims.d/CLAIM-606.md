@@ -1,6 +1,22 @@
 ---
 number: 606
 status: Proposed
+status_note: >-
+  On 2026-11-06: Its three routes are the findings of seven Proposed
+  readings, none yet promoted, and it uses TERM-088, not adopted; two of
+  its supports are by its own account thin (no reverse sweep in Herr et
+  al., a reader's derivation for the integrable formation threshold).
+
+  On 2026-11-06: TERM-088, which the note above calls not adopted, was
+  adopted on 2026-11-06 and is Active, so it no longer holds the claim.
+  What holds it is its readings: the topological route rests on
+  THEORY-1507, whose source is only Skimmed (NOTE-1694), and
+  THEORY-1500, THEORY-1501, THEORY-1506 and THEORY-1509 state the
+  conservative, dissipative and oscillon routes generally and stay
+  Proposed under their strict conditions, as THEORY-1502 does on a
+  Skimmed reading; the dissipative contrast is now grounded on
+  THEORY-1548, the Proposed general form of Grelu and Akhmediev's
+  account.
 formerly:
 - CLAIM-tmp5d91s
 title: 'Three ways a localized structure persists'
@@ -36,22 +52,9 @@ history:
     longer carries realizability (ADR-085); it keeps
     distributed-agency, through QUESTION-085 and QUESTION-281. No
     other change.
-- version: 4
-  date: '2026-11-15'
-  note: >-
-    A dated note from the exchange "Explain String Theory" (2026-11-15):
-    the topological row's identity column read as the kind, not the
-    token (CLAIM-694), and three new readings that corroborate the
-    routes (THEORY-1869, THEORY-1868). No status change.
 - version: 5
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: Zhang et al. (2019) realize the topological
-    route in a buckled mechanical metamaterial, whose domain walls persist
-    only while a standing compression keeps the states degenerate. The
-    table's "How it ends" for the topological row should allow the lifting
-    of that constraint. A qualification of the sorting, not of the three
-    routes. No status change.
+  note: note
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -115,10 +118,9 @@ summary: >-
   and by whether an outflow is measured. The wording is the assistant's
   (Claude, in this session); adopting it is the owner's call.
 ---
-<!-- inactive-ok-file: LIT-2969 THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
+<!-- inactive-ok-file: THEORY-2206 — Unfetched or new; Kosterlitz and Thouless and the lecture read in their place, 2026-11-22 -->
 <!-- inactive-ok-file: THEORY-2010 THEORY-2022 THEORY-2032 THEORY-2040 — Proposed; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-2051 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2787 — Unfetched; cited in this filing of 2026-11-19 -->
 <!-- inactive-ok-file: THEORY-1507 THEORY-1548 THEORY-1555 — Proposed; the readings that hold this claim back, cited as open -->
 <!-- inactive-ok-file: CLAIM-157 — Proposed; claims, a term and readings this one rests on or extends, cited as open -->
 
@@ -173,24 +175,6 @@ summary: >-
 - **That organizations are solitons.** The routes are structural analogies. Real organizations lose energy, so the integrable route is an idealization for them. Topological protection's social analogue, if any, is not argued here.
 - **That the physics is settled where the readings are thin.** Hysteresis is not named in Herr et al., and no reverse sweep is shown. The formation threshold for integrable solitons rests on a reader's derivation. Whether fine-tuned oscillons live forever is unresolved between Fodor and Gleiser and Krackow. Kivshar and Malomed, Zabusky and Kruskal, Satsuma and Yajima and the dissipative-soliton reviews by Purwins et al. and Akhmediev and Ankiewicz were not read.
 
-## Note of 2026-11-06: what holds it back
-
-Its three routes are the findings of seven Proposed readings, none yet
-promoted, and it uses [TERM-088](../terms.d/TERM-088.md), not adopted; two of its supports are by
-its own account thin (no reverse sweep in Herr et al., a reader's
-derivation for the integrable formation threshold).
-
-## Note of 2026-11-06: what holds it back
-
-[TERM-088](../terms.d/TERM-088.md), which the note above calls not adopted, was adopted on 2026-11-06
-and is Active, so it no longer holds the claim. What holds it is its
-readings: the topological route rests on [THEORY-1507](../theory.d/THEORY-1507.md), whose source is only
-Skimmed ([NOTE-1694](../notes.d/NOTE-1694.md)), and [THEORY-1500](../theory.d/THEORY-1500.md), [THEORY-1501](../theory.d/THEORY-1501.md), [THEORY-1506](../theory.d/THEORY-1506.md) and
-[THEORY-1509](../theory.d/THEORY-1509.md) state the conservative, dissipative and oscillon routes
-generally and stay Proposed under their strict conditions, as [THEORY-1502](../theory.d/THEORY-1502.md)
-does on a Skimmed reading; the dissipative contrast is now grounded on
-[THEORY-1548](../theory.d/THEORY-1548.md), the Proposed general form of Grelu and Akhmediev's account.
-
 ## Note of 2026-11-06: the Kerr case and [CLAIM-604](CLAIM-604.md)'s scoped clause
 
 The twenty-fifth status review promoted [CLAIM-604](CLAIM-604.md) with its "lacks" clause scoped to repair supplied at a rate set by the supply alone, whatever the structure's state. Read that way, the Kerr soliton is not a counterexample to it: the pump does not depend on the soliton, but the soliton's uptake of it does, since its gain is parametric and drawn through its own field ([NOTE-1692](../notes.d/NOTE-1692.md)). That is [CLAIM-604](CLAIM-604.md)'s first case, state-dependent uptake from a fixed flux. So the qualification above rests on the oscillon, which shows a formation window and an abrupt end with no supply at all, and on the Kerr case only as an instance of thresholds and path dependence arising under a supply the structure does not control. The point that the signatures do not by themselves identify self-maintenance stands on the oscillon. No status changes.
@@ -209,7 +193,7 @@ annihilate, and whether they do is a fact about the theory, not about topology. 
 Proposed, so the topological route still holds the claim. No status changes.
 
 ## Note of 2026-11-15: the charge carries the kind, and two vortex readings
-<!-- inactive-ok-file: CLAIM-694 CASE-266 THEORY-1869 THEORY-1868 NOTE-1950 NOTE-1951 LIT-2613 LIT-2611 — Proposed, Skimmed, Unavailable or new; the entries filed from the exchange of 2026-11-15, cited in its note -->
+<!-- inactive-ok-file: CLAIM-694 CASE-266 THEORY-1869 THEORY-1868 — Proposed, Skimmed, Unavailable or new; the entries filed from the exchange of 2026-11-15, cited in its note -->
 
 From the exchange "Explain String Theory" (2026-11-15, A3–A5), filed with Czubak & Jerrard ([NOTE-1950](../notes.d/NOTE-1950.md)) and Van Gorder ([NOTE-1951](../notes.d/NOTE-1951.md)), each read as a stand-in for a work not reached (Nielsen & Olesen 1973, [LIT-2613](../literature.d/LIT-2613.md); Hasimoto 1972, [LIT-2611](../literature.d/LIT-2611.md)).
 

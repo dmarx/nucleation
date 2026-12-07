@@ -36,7 +36,7 @@ summary: >-
   is the assistant's (Claude, in this session); adopting it is the
   owner's call.
 ---
-<!-- inactive-ok-file: LIT-3547 THEORY-514 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
+<!-- inactive-ok-file: THEORY-514 — Deferred or Proposed; the unread source and the held accounts the expected account is read against -->
 
 # THEORY-2496: The intercellular space is a functional organization that integrates a multicellular individual
 

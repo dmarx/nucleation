@@ -24,20 +24,9 @@ history:
     (2007) read; his accountability is the term's mechanism side, but
     he nests answerability inside accountability, so the term's
     nesting is the record's own.
-- version: 3
-  date: '2026-11-25'
-  note: >-
-    Gains the line rightful-power (atlas scope 13) under ADR-146: the
-    entry is in that scope's core fiber in the hyperarticle atlas v0.3
-    (scratch/atlas/atlas-v0.3.md), and each atlas scope is documented as a
-    line. No other change.
 - version: 4
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 tags:
 - ethics
 - society-and-governance
@@ -134,7 +123,7 @@ needs that does not fit the relation, for instance an answerability owed
 by an arrangement that is not an agent, which [QUESTION-460](../questions.d/QUESTION-460.md) leaves open.
 
 ## Note of 2026-11-17: Shoemaker's answerability is a homonym; Darwall's is this term's sense
-<!-- inactive-ok-file: NOTE-2048 THEORY-1974 LIT-2777 LIT-2756 — new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
+<!-- inactive-ok-file: THEORY-1974 — new or Unavailable; the readings filed on 2026-11-18 and the unread works they stand in for -->
 
 Shoemaker 2019, read in part ([NOTE-2048](../notes.d/NOTE-2048.md), [THEORY-1974](../theory.d/THEORY-1974.md)), for Shoemaker 2011 ([LIT-2777](../literature.d/LIT-2777.md), unread); Stern 2014, read ([NOTE-2065](../notes.d/NOTE-2065.md), [THEORY-1975](../theory.d/THEORY-1975.md)), for Darwall 2006 ([LIT-2756](../literature.d/LIT-2756.md), unread).
 

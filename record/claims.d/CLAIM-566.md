@@ -14,12 +14,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-06'
-  note: >-
-    Promoted at the status review's ruling (the owner delegated these
-    rulings; ADR-057): THEORY-1398 moved from grounds to
-    corroborated_by (ADR-058), since the claim cites DeLuca et al. as
-    an instance and nothing in it rests on that account; its remaining
-    premise, TERM-070, is Active, and no objection is live.
+  note: status
 role: thesis
 warrant: interpretive
 defeated_if: >-
@@ -71,7 +66,6 @@ summary: >-
   wording is A's; adopting it is the owner's call.
 ---
 <!-- inactive-ok-file: THEORY-2008 THEORY-2024 — Proposed; cited in this filing of 2026-11-19 -->
-<!-- inactive-ok-file: LIT-2132 — Proposed, Unavailable or new; cited from the readings on correction, repair and replication -->
 
 # CLAIM-566: Assembly, persistence, regeneration differ
 

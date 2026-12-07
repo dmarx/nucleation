@@ -31,11 +31,7 @@ version: 2
 history:
 - version: 2
   date: '2026-12-07'
-  note: >-
-    Active in the promotion review of 2026-12-07 (ADR-187; the
-    curation entry of 2026-12-07 08:56), at the owner's word: "promote the
-    652". A manuscript's argument works it in, so its wording is adopted,
-    and the review found nothing on the record against holding it.
+  note: status
 corroborates:
 - CLAIM-1253
 tags:
@@ -120,13 +116,6 @@ Nothing was tested. The account is argued in two steps.
 - **[CLAIM-423](../claims.d/CLAIM-423.md).** The horizon half of that claim has its nearest source
   here; the authority half does not.
 
-## Note of 2026-10-30: what holds it back
-
-No comparison in the record measures how often and how cheaply matched
-political and market arrangements are reversed. Pierson argues the
-contrast, with one illustration chosen after the event, and this reading
-has only his 1997 working paper ([NOTE-1076](../notes.d/NOTE-1076.md)).
-
 ## Note of 2026-11-24: the exchange 'Memes, Contracts, and Systemic Normativity', A40 §4.2
 
 A40 §4.2 cites Pierson: his work "demonstrates why initially contingent
@@ -142,4 +131,3 @@ persistence cannot by itself tell path dependence from persisting causes.
 No status change. The wording of this note is the assistant's (Claude, in
 this session), reporting A's (ChatGPT's) text; adopting what it reports is
 the owner's call.
-

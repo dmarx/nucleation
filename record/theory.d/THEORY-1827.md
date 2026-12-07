@@ -27,12 +27,7 @@ history:
     all 200 random inner-product norms.
 - version: 2
   date: '2026-11-15'
-  note: >-
-    Note of 2026-11-15 added: INLP (LIT-2619) reaches the same linear
-    target by iteration and measures what it leaves, and Goodfire's paper
-    (LIT-2620) says a quadratic reader recovers what projection and
-    LEACE leave in the covariance. Both are consistent with this entry,
-    which claims linear guardedness only. No status change.
+  note: note
 tags:
 - information-theory
 - representation-learning

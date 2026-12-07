@@ -33,7 +33,6 @@ summary: >-
 <!-- inactive-ok-file: THEORY-655 — Proposed; Hamilton's generalization, named beside the threshold this account restates -->
 
 <!-- inactive-ok-file: LIT-503 — Proposed: Curry 2016, the statement of morality-as-cooperation; cited for listing this review as incomplete -->
-<!-- inactive-ok-file: LIT-495 — Unavailable: Alexander 1987, The Biology of Moral Systems; cited as the source of the review's one sentence on morality -->
 
 # THEORY-567: Five mechanisms each stabilise cooperation
 

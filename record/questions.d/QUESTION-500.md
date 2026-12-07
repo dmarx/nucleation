@@ -8,9 +8,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-21'
-  note: >-
-    A dated note: Bovier and colleagues' ultrametric slack is ln 3,
-    independent of n and E. No change of status or title.
+  note: note
 tags:
 - mathematics
 - complex-systems

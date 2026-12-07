@@ -13,8 +13,7 @@ version: 2
 history:
 - version: 2
   date: '2026-11-23'
-  note: >-
-    Note of 2026-11-23 added: the respect the case left open for the 2005 Nationals, read from public statements by the lead run of that date. The case is unchanged.
+  note: note
 standing: documented
 kind: specimen
 tags:
@@ -32,7 +31,6 @@ summary: >-
   does not show that a fandom's identity branched.
 ---
 
-<!-- inactive-ok-file: LIT-1140 — Deferred; open claims, readings and works registered unread, cited as open, nothing here rests on their being settled -->
 # CASE-105: The Washington Senators and their successors
 
 ## The case

@@ -6,17 +6,9 @@ formerly:
 title: "Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups?"
 version: 3
 history:
-- version: 2
-  date: '2026-11-28'
-  note: >-
-    Dated note of 2026-11-28 from the exchange "Hyper Palatable Foods Explained" (ChatGPT, 2026-11-28), U8–A12. No other change.
 - version: 3
   date: '2026-12-02'
-  note: >-
-    At the line hygiene of 2026-12-02 (ADR-162, after the pilot of
-    #918): carries flourishing-and-meaning as well, as proposed in the
-    black-sheep sections of the line summaries, rechecked and checked
-    against ADR-085. No other change.
+  note: metadata
 tags:
 - altruism
 - self
@@ -35,7 +27,7 @@ summary: >-
   evidence on whether other-directed motivation survives once that extent
   is controlled.
 ---
-<!-- inactive-ok-file: CLAIM-491 CLAIM-494 THEORY-1114 THEORY-1115 THEORY-655 THEORY-464 LIT-1700 LIT-1782 LIT-1759 — Proposed, Deferred or Unavailable; the candidate answers, objections and works the question is organised around, cited as open -->
+<!-- inactive-ok-file: CLAIM-491 CLAIM-494 THEORY-1114 THEORY-1115 THEORY-655 THEORY-464 — Proposed, Deferred or Unavailable; the candidate answers, objections and works the question is organised around, cited as open -->
 
 # QUESTION-300: Is any motivation aimed at another's good and at the good of no self, however far a self can extend to include others and groups?
 
